@@ -14,6 +14,7 @@
 - [[notes-on-rag-wikipedia|Rag - Wikipedia]]
 - [[notes-on-llm-wiki-is-not-a-rag-replacement-it-s-a-synthesis-time-decision|LLM Wiki Is Not a RAG Replacement - It's a Synthesis-Time Decision]]
 - [[notes-on-llm-wiki-v2-what-breaks-at-scale|LLM Wiki v2: What Breaks at Scale]]
+- [[notes-on-grasp-query-adaptive-graph-retrieval-framework-with-cross-attention-scoring-and-path|GRASP: Query-Adaptive Graph Retrieval framework with Cross-Attention Scoring and Path Sufficiency Verification for Question Answering]]
 
 ## Notes
 

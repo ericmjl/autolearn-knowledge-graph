@@ -412,6 +412,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "grasp-query-adaptive-graph-retrieval-framework-with-cross-attention-scoring-and-path": {
+  "title": "GRASP: Query-Adaptive Graph Retrieval framework with Cross-Attention Scoring and Path Sufficiency Verification for Question Answering",
+  "url": "https://arxiv.org/html/2611.19441v1",
+  "authors": "Rui Xu organization=Department, Karolinska Institutet, City=Stockholm, Country=Sweden",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "guard-stabilizing-recursive-self-improvement-with-regret-guidance": {
   "title": "GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance",
   "url": "https://arxiv.org/html/2611.23476v1",
