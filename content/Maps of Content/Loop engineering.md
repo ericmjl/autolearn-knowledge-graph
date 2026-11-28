@@ -43,6 +43,7 @@
 - [[notes-on-detecting-intent-drift-in-ai-agents-with-runtime-behavioral-data-armo|Detecting Intent Drift in AI Agents With Runtime Behavioral Data - ARMO]]
 - [[notes-on-transharness-from-benchmark-overfitting-to-transferable-harness-evolution|TransHarness: From Benchmark Overfitting to Transferable Harness Evolution]]
 - [[notes-on-introspection-adapters-training-llms-to-report-their-learned-behaviors|Introspection Adapters: Training LLMs to Report Their Learned Behaviors]]
+- [[notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning|Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning]]
 
 ## Notes
 

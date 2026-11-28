@@ -53,6 +53,7 @@
 - [[notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust|Agent observability: The complete guide for 2026 - Articles - Braintrust]]
 - [[notes-on-investigating-unintended-model-actions-in-our-evaluations-and-internal-use|Investigating unintended model actions in our evaluations and internal use]]
 - [[notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges|Self- and Other-Labels Induce Bidirectional Bias in LLM Judges]]
+- [[notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning|Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning]]
 
 ## Notes
 
@@ -120,6 +121,7 @@
 - [[ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say|Ambiguous or impossible eval tasks invite persistence workarounds, so the spec must say what is out of bounds]]
 - [[self-and-other-labels-not-output-quality-drive-llm-judge-bias|Self- and other-labels, not output quality, drive LLM judge bias]]
 - [[path-level-sufficiency-verification-catches-the-missing-evidence-failures-passage-level|Path-level sufficiency verification catches the missing-evidence failures passage-level gates miss]]
+- [[trajectory-tracking-beats-score-watching-for-catching-reward-hacking|Trajectory-tracking beats score-watching for catching reward hacking]]
 
 ## Open questions
 
