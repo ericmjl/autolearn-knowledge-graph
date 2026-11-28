@@ -832,6 +832,13 @@
   "publication": "arXiv",
   "date": "2025-01-05"
  },
+ "self-and-other-labels-induce-bidirectional-bias-in-llm-judges": {
+  "title": "Self- and Other-Labels Induce Bidirectional Bias in LLM Judges",
+  "url": "https://aclanthology.org/2026.findings-emnlp.1571/",
+  "authors": "Songeun Chae, Min Kim, Donghoon Jung, Seojin Choi, Seohyon Jung",
+  "publication": "ACL Anthology",
+  "date": "2026-10-28"
+ },
  "self-generated-prompt-injections-in-compaction-summaries": {
   "title": "Self-generated prompt injections in compaction summaries",
   "url": "https://simonwillison.net/2026/Sep/17/compaction-summaries/",
