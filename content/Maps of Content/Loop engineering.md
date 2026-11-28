@@ -44,6 +44,7 @@
 - [[notes-on-transharness-from-benchmark-overfitting-to-transferable-harness-evolution|TransHarness: From Benchmark Overfitting to Transferable Harness Evolution]]
 - [[notes-on-introspection-adapters-training-llms-to-report-their-learned-behaviors|Introspection Adapters: Training LLMs to Report Their Learned Behaviors]]
 - [[notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning|Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning]]
+- [[notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where|Co-Evolving Harnesses and Models: On-Policy Correction Helps Weaker Models Catch Up Where Imitation Fails]]
 
 ## Notes
 
@@ -84,6 +85,7 @@
 - [[self-report-training-generalizes-to-learned-behaviors-but-hallucinates-and-plateaus-out|Self-report training generalizes to learned behaviors but hallucinates and plateaus out of distribution]]
 - [[a-compiled-wiki-needs-a-lifecycle-or-it-fills-with-plausible-noise|A compiled wiki needs a lifecycle or it fills with plausible noise]]
 - [[path-level-sufficiency-verification-catches-the-missing-evidence-failures-passage-level|Path-level sufficiency verification catches the missing-evidence failures passage-level gates miss]]
+- [[post-evolution-fine-tuning-must-preserve-the-model-s-planning-fit|Post-evolution fine-tuning must preserve the model's planning fit]]
 
 ## Open questions
 

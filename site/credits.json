@@ -265,6 +265,13 @@
   "publication": "arXiv",
   "date": "2026-10-01"
  },
+ "co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where": {
+  "title": "Co-Evolving Harnesses and Models: On-Policy Correction Helps Weaker Models Catch Up Where Imitation Fails",
+  "url": "https://arxiv.org/html/2609.09134v1",
+  "authors": "Zhou Yu † † thanks Corresponding author zhou yu com",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "codeagent-enhancing-code-generation-with-tool-integrated-agent-systems-for-real": {
   "title": "CodeAgent: Enhancing Code Generation with Tool-Integrated Agent Systems for Real-World Repo-level Coding Challenges",
   "url": "https://arxiv.org/abs/2401.07339",
