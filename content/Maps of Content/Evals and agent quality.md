@@ -56,6 +56,7 @@
 - [[notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning|Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning]]
 - [[notes-on-more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test|More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs]]
 - [[notes-on-quantifying-and-mitigating-self-preference-bias-of-llm-judges|Quantifying and Mitigating Self-Preference Bias of LLM Judges]]
+- [[notes-on-uncovering-errors-in-ai-s-most-popular-benchmarks|Uncovering errors in AI’s most popular benchmarks]]
 
 ## Notes
 
@@ -126,6 +127,7 @@
 - [[trajectory-tracking-beats-score-watching-for-catching-reward-hacking|Trajectory-tracking beats score-watching for catching reward hacking]]
 - [[budget-matched-baselines-and-scaffold-accounting-separate-coordination-gains-from|Budget-matched baselines and scaffold accounting separate coordination gains from sampling effects]]
 - [[judge-selection-needs-discriminability-and-low-self-preference-not-reputation|Judge selection needs discriminability and low self-preference, not reputation]]
+- [[audit-benchmark-instructions-and-graders-before-trusting-scores|Audit benchmark instructions and graders before trusting scores]]
 
 ## Open questions
 
