@@ -1105,6 +1105,13 @@
   "publication": "Microsoft Security Blog",
   "date": "2026-06-04"
  },
+ "verification-as-an-architectural-layer-for-llm-agents": {
+  "title": "Verification as an Architectural Layer for LLM Agents",
+  "url": "https://arxiv.org/html/2609.31937v1",
+  "authors": "",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "verifier-harness-co-evolution-for-training-free-self-improvement-on-open-ended-tasks": {
   "title": "Verifier–Harness Co-Evolution for Training-Free Self-Improvement on Open-Ended Tasks",
   "url": "https://arxiv.org/html/2610.17609v1",

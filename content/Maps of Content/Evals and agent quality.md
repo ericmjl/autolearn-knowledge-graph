@@ -58,6 +58,7 @@
 - [[notes-on-quantifying-and-mitigating-self-preference-bias-of-llm-judges|Quantifying and Mitigating Self-Preference Bias of LLM Judges]]
 - [[notes-on-uncovering-errors-in-ai-s-most-popular-benchmarks|Uncovering errors in AI’s most popular benchmarks]]
 - [[notes-on-llm-judges-vs-slm-judges-when-to-use-which-splunk|LLM Judges vs. SLM Judges: When To Use Which | Splunk]]
+- [[notes-on-verification-as-an-architectural-layer-for-llm-agents|Verification as an Architectural Layer for LLM Agents]]
 
 ## Notes
 
@@ -132,6 +133,7 @@
 - [[purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria|Purpose-built SLM judges beat LLM judges at high volume and stable criteria]]
 - [[multi-agent-debate-separates-ambiguity-from-misinformation-in-rag|Multi-agent debate separates ambiguity from misinformation in RAG]]
 - [[tight-price-gaps-make-the-evaluation-trust-tax-erase-routing-savings|Tight price gaps make the evaluation trust tax erase routing savings]]
+- [[gates-automate-ending-the-run-but-semantics-need-an-external-check|Gates automate ending the run, but semantics need an external check]]
 
 ## Open questions
 
