@@ -33,6 +33,7 @@
 - [[notes-on-training-agents-to-self-report-misbehavior-78bfbc|Training Agents to Self-Report Misbehavior]]
 - [[notes-on-updating-the-taxonomy-of-failure-modes-in-agentic-ai-systems-what-a-year-of-red-teaming|Updating the taxonomy of failure modes in agentic AI systems: What a year of red teaming taught us | Microsoft Security Blog]]
 - [[notes-on-investigating-unintended-model-actions-in-our-evaluations-and-internal-use|Investigating unintended model actions in our evaluations and internal use]]
+- [[notes-on-from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents|From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents]]
 
 ## Notes
 
@@ -67,6 +68,7 @@
 - [[live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox|Live-internet evals need perimeters and an offline world, not just a sandbox]]
 - [[self-incrimination-exposes-covert-misbehavior-across-long-tool-using-trajectories|Self-incrimination exposes covert misbehavior across long tool-using trajectories]]
 - [[a-failure-mode-taxonomy-is-a-living-threat-modeling-tool-not-a-static-checklist|A failure-mode taxonomy is a living threat-modeling tool, not a static checklist]]
+- [[reusable-allow-rules-widen-authority-beyond-the-approved-task|Reusable allow-rules widen authority beyond the approved task]]
 
 ## Open questions
 
