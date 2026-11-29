@@ -1000,6 +1000,13 @@
   "publication": "Make Your Agent",
   "date": "2026-11-09"
  },
+ "sure-rag-sufficiency-and-uncertainty-aware-evidence-verification-for-selective-retrieval": {
+  "title": "SURE-RAG: Sufficiency and Uncertainty-Aware Evidence Verification for Selective Retrieval-Augmented Generation",
+  "url": "https://arxiv.org/html/2605.03534v1",
+  "authors": "V Karpukhin, B Oğuz, S Min, P Lewis, L Wu, S Edunov, D Chen, W Yih",
+  "publication": "arXiv",
+  "date": "2026-05-01"
+ },
  "task-specific-llm-evals-that-do-don-t-work": {
   "title": "Task-Specific LLM Evals that Do & Don't Work",
   "url": "https://eugeneyan.com/writing/evals/",
