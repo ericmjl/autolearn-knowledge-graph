@@ -797,6 +797,13 @@
   "publication": "arXiv",
   "date": "2025-12-30"
  },
+ "question-decomposition-for-retrieval-augmented-generation": {
+  "title": "Question Decomposition for Retrieval-Augmented Generation",
+  "url": "https://arxiv.org/html/2507.00355v1",
+  "authors": "Paul J L Ammann",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "rag-wikipedia": {
   "title": "Rag - Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Rag",
