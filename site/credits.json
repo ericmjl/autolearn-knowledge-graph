@@ -1119,6 +1119,13 @@
   "publication": "arXiv",
   "date": "2025-01-31"
  },
+ "verifying-the-verifiers-towards-autonomous-policy-evaluation": {
+  "title": "Verifying the Verifiers: Towards Autonomous Policy Evaluation",
+  "url": "https://ape.socialcatalystlab.org/verify",
+  "authors": "",
+  "publication": "ape.socialcatalystlab.org",
+  "date": "2026-09-25"
+ },
  "what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous": {
   "title": "What we learned evaluating an LLM classifier and a code parser against their previous results | Endor Labs",
   "url": "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
