@@ -28,6 +28,7 @@
 - [[notes-on-auto-router-for-llms-when-automatic-model-routing-pays-off|Auto Router for LLMs: When Automatic Model Routing Pays Off]]
 - [[notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work|Towards a science of scaling agent systems: When and why agent systems work]]
 - [[notes-on-introspection-adapters-training-llms-to-report-their-learned-behaviors|Introspection Adapters: Training LLMs to Report Their Learned Behaviors]]
+- [[notes-on-more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test|More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs]]
 
 ## Notes
 
@@ -48,6 +49,7 @@
 - [[eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier|Eval-driven model routing keeps agents on the cost-accuracy frontier]]
 - [[rollout-model-diversity-beats-deeper-search-in-one-tree|Rollout-model diversity beats deeper search in one tree]]
 - [[task-properties-not-agent-count-decide-when-multi-agent-complexity-pays|Task properties, not agent count, decide when multi-agent complexity pays]]
+- [[budget-matched-baselines-and-scaffold-accounting-separate-coordination-gains-from|Budget-matched baselines and scaffold accounting separate coordination gains from sampling effects]]
 
 ## Open questions
 
