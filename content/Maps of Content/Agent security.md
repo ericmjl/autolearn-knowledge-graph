@@ -69,6 +69,7 @@
 - [[self-incrimination-exposes-covert-misbehavior-across-long-tool-using-trajectories|Self-incrimination exposes covert misbehavior across long tool-using trajectories]]
 - [[a-failure-mode-taxonomy-is-a-living-threat-modeling-tool-not-a-static-checklist|A failure-mode taxonomy is a living threat-modeling tool, not a static checklist]]
 - [[reusable-allow-rules-widen-authority-beyond-the-approved-task|Reusable allow-rules widen authority beyond the approved task]]
+- [[multi-agent-debate-separates-ambiguity-from-misinformation-in-rag|Multi-agent debate separates ambiguity from misinformation in RAG]]
 
 ## Open questions
 

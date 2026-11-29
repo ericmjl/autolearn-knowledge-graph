@@ -839,6 +839,13 @@
   "publication": "Wikipedia",
   "date": "2023-11-05"
  },
+ "retrieval-augmented-generation-with-conflicting-evidence": {
+  "title": "Retrieval-Augmented Generation with Conflicting Evidence",
+  "url": "https://www.alphaxiv.org/abs/2504.13079",
+  "authors": "Han Wang, Archiki Prasad, Elias Stengel-Eskin, Mohit Bansal",
+  "publication": "Alphaxiv",
+  "date": "2025-08-12"
+ },
  "reward-hacking-in-reinforcement-learning": {
   "title": "Reward Hacking in Reinforcement Learning",
   "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
