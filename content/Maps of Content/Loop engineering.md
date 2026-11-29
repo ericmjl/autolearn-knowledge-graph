@@ -46,6 +46,7 @@
 - [[notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning|Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning]]
 - [[notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where|Co-Evolving Harnesses and Models: On-Policy Correction Helps Weaker Models Catch Up Where Imitation Fails]]
 - [[notes-on-measuring-the-impact-of-early-2025-ai-on-experienced-open-source-developer-productivity|Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity]]
+- [[notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog|Routing Cuts AI Costs But the Model Still Needs Watching | Fiddler AI Blog]]
 
 ## Notes
 
