@@ -34,6 +34,7 @@
 - [[notes-on-updating-the-taxonomy-of-failure-modes-in-agentic-ai-systems-what-a-year-of-red-teaming|Updating the taxonomy of failure modes in agentic AI systems: What a year of red teaming taught us | Microsoft Security Blog]]
 - [[notes-on-investigating-unintended-model-actions-in-our-evaluations-and-internal-use|Investigating unintended model actions in our evaluations and internal use]]
 - [[notes-on-from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents|From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents]]
+- [[notes-on-stealing-reasoning-traces-from-proprietary-llm-apis-f48808|Stealing Reasoning Traces from Proprietary LLM APIs]]
 
 ## Notes
 
@@ -70,6 +71,7 @@
 - [[a-failure-mode-taxonomy-is-a-living-threat-modeling-tool-not-a-static-checklist|A failure-mode taxonomy is a living threat-modeling tool, not a static checklist]]
 - [[reusable-allow-rules-widen-authority-beyond-the-approved-task|Reusable allow-rules widen authority beyond the approved task]]
 - [[multi-agent-debate-separates-ambiguity-from-misinformation-in-rag|Multi-agent debate separates ambiguity from misinformation in RAG]]
+- [[leak-detection-must-live-at-the-decoder-and-gateway-not-the-conversation|Leak detection must live at the decoder and gateway, not the conversation]]
 
 ## Open questions
 

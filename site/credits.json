@@ -958,6 +958,13 @@
   "publication": "Simon Willison’s Weblog",
   "date": "2026-08-11"
  },
+ "stealing-reasoning-traces-from-proprietary-llm-apis-f48808": {
+  "title": "Stealing Reasoning Traces from Proprietary LLM APIs",
+  "url": "https://arxiv.org/html/2608.09867v1",
+  "authors": "Ilia Shumailov Affiliation AI Sequrity Company",
+  "publication": "arXiv",
+  "date": "2026-07-16"
+ },
  "stolen-thoughts-how-encrypted-ai-reasoning-leaked-api-keys-and-passwords": {
   "title": "Stolen Thoughts: How Encrypted AI Reasoning Leaked API Keys and Passwords",
   "url": "https://profero.io/blog/stolen-thoughts/",
