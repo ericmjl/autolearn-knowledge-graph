@@ -60,6 +60,7 @@
 - [[notes-on-llm-judges-vs-slm-judges-when-to-use-which-splunk|LLM Judges vs. SLM Judges: When To Use Which | Splunk]]
 - [[notes-on-verification-as-an-architectural-layer-for-llm-agents|Verification as an Architectural Layer for LLM Agents]]
 - [[notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation|Verifying the Verifiers: Towards Autonomous Policy Evaluation]]
+- [[notes-on-evaluation-how-do-you-know-any-of-this-is-working|Evaluation: how do you know any of this is working?]]
 
 ## Notes
 
@@ -136,6 +137,7 @@
 - [[tight-price-gaps-make-the-evaluation-trust-tax-erase-routing-savings|Tight price gaps make the evaluation trust tax erase routing savings]]
 - [[gates-automate-ending-the-run-but-semantics-need-an-external-check|Gates automate ending the run, but semantics need an external check]]
 - [[per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved|Per-question verification lift is brittle even when aggregate recall looks solved]]
+- [[calibrated-judges-not-trusted-ones-keep-evaluation-honest|Judges need calibration against human labels and re-calibration after upgrades]]
 
 ## Open questions
 

@@ -412,6 +412,13 @@
   "publication": "Weights & Biases",
   "date": "2026-06-03"
  },
+ "evaluation-how-do-you-know-any-of-this-is-working": {
+  "title": "Evaluation: how do you know any of this is working?",
+  "url": "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+  "authors": "Ratko Nikolić",
+  "publication": "The Knowledge Layer",
+  "date": "2026-10-06"
+ },
  "fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow": {
   "title": "Fix LLM Judge Consistency for Engineers: MVVP + MLflow | MLflow",
   "url": "https://mlflow.org/articles/judge-consistency-llm/",
