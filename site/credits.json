@@ -622,6 +622,13 @@
   "publication": "MLflow AI Platform",
   "date": "2026-10-29"
  },
+ "llm-judges-vs-slm-judges-when-to-use-which-splunk": {
+  "title": "LLM Judges vs. SLM Judges: When To Use Which | Splunk",
+  "url": "https://www.splunk.com/en_us/blog/learn/llm-judges-vs-slm-judges.html",
+  "authors": "Pratik Bhavsar",
+  "publication": "Splunk",
+  "date": "2026-09-11"
+ },
  "llm-knowledge-base-freshness-scoring-metrics-and-framework": {
   "title": "LLM Knowledge Base Freshness Scoring: Metrics and Framework",
   "url": "https://atlan.com/know/llm-knowledge-base-freshness-scoring/",

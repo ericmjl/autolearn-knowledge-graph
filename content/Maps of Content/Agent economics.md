@@ -8,6 +8,7 @@
 - [[notes-on-paper-page-trace-a-unified-rollout-budget-allocation-framework-for-efficient-agentic|Paper page - TRACE: A Unified Rollout Budget Allocation Framework for Efficient Agentic Reinforcement Learning]]
 - [[notes-on-optimal-context-window-for-coding-agents-langwatch|Optimal Context Window for Coding Agents | LangWatch]]
 - [[notes-on-single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal|Single-Agent LLMs Outperform Multi-Agent Systems on Multi-Hop Reasoning Under Equal Thinking Token Budgets]]
+- [[notes-on-llm-judges-vs-slm-judges-when-to-use-which-splunk|LLM Judges vs. SLM Judges: When To Use Which | Splunk]]
 
 ## Notes
 
