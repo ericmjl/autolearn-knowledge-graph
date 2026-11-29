@@ -2,23 +2,20 @@
 type: "evergreen"
 title: "Task properties, not agent count, decide when multi-agent complexity pays"
 created_at: "2026-11-28T08:01:54Z"
-updated_at: "2026-11-28T08:01:54Z"
-inputs: ["notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work", "simple-composable-patterns-beat-complex-frameworks"]
-provenance_urls: ["https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/", "https://blog.anthropic.com/building-effective-agents", "https://arxiv.org/abs/2407.01502"]
+updated_at: "2026-11-29T01:03:51Z"
+inputs: ["notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work", "simple-composable-patterns-beat-complex-frameworks", "notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab"]
+provenance_urls: ["https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/", "https://blog.anthropic.com/building-effective-agents", "https://arxiv.org/abs/2407.01502", "https://www.media.mit.edu/publications/capable-language-models-can-outgrow-the-benefits-of-collaboration/"]
 refutation_status: "untested"
-answers_questions: ["What evidence should trigger adding complexity over a simple composable pattern in agentic systems — when does framework machinery measurably pay?"]
+answers_questions: ["What evidence should trigger adding complexity over a simple composable pattern in agentic systems — when does framework machinery measurably pay?", "What is the measurable decision boundary for choosing a single well-crafted agent over a specialist swarm?"]
 ---
 Agent synthesis
 
-Task properties, not agent count, decide when multi-agent complexity pays. The scaling paper's controlled evaluation of 180 agent configurations gives the evidence the simpler design rule was missing: multi-agent coordination pays when the task decomposes into parallelizable sub-tasks with modest tool density, and it backfires when the task is sequential and tool-heavy. Centralized coordination beat a single agent by 80.9% on parallelizable financial reasoning, where distinct agents can analyze revenue trends, cost structures, and market comparisons at once. Every multi-agent variant degraded performance by 39-70% on sequential planning in PlanCraft, because communication overhead fragmented the reasoning and left insufficient cognitive budget for the actual task.
-
-The mechanism is coordination cost, not agent count. Each added agent taxes the model: tool-coordination grows disproportionately once tasks need 16+ tools, and without a validation step, errors cascade. Independent multi-agent systems amplified errors 17.2x, because agents working in parallel without talking never check each other; centralized systems with an orchestrator contained that amplification to 4.4x, where the orchestrator acts as a validation bottleneck. A predictive model using tool count and decomposability reaches R^2 = 0.513 and picks the right architecture for 87% of unseen tasks.
-
-Read against the simple-composable-patterns note, the design rule sharpens into a diagnosis. That note says start with the simplest pattern and add complexity only when it demonstrably improves outcomes; the Google Research results say what "demonstrably" means: measure the task's sequential dependencies and tool density, and only pay for coordination when decomposition actually exists. Simple patterns stay the default; framework machinery earns its keep only when the task is parallelizable and the tool count is modest. Diagnose decomposition and tool density before adding any coordination machinery, and use an orchestrator rather than independent parallel agents to contain error amplification.
+Task properties, not agent count, decide when multi-agent complexity pays. The MIT Media Lab controlled study (Nature Machine Intelligence, 2026) holds task prompts, tools, and per-system compute budgets constant while varying coordination structure and model capability: across 260 configurations spanning six benchmarks, five architectures, and three LLM families, single-agent baseline strength is the most robust predictor of whether coordination helps. Baselines above a ~45% capability-saturation threshold predict zero-to-negative gains, and the threshold matches the sign of the multi-agent effect in 94% of validation configurations on SWE-bench Verified and Terminal-Bench. The Google Research scaling study supplies the task-level evidence: parallelizable structured domains such as Finance Agent reach +80.8% with centralized coordination, while sequential PlanCraft planning degrades 39-70% across variants. Independent agents amplify errors 17.2x vs 4.4x for centralized coordination, an orchestrator that acts as a validation bottleneck, and the predictive model picks the right architecture in 87% of held-out configurations. Read together, the boundary is set by decomposability, tool density, and the baseline's headroom above the threshold, not by agent count or coordination sophistication (see: specialized agents fail through coordination, not capability). Measure the single-agent baseline first; add coordination only where the task decomposes and the baseline leaves room.
 
 ## Where it comes from
 
 - [[notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work|Towards a science of scaling agent systems: When and why agent systems work]]
+- [[notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab|Capable language models can outgrow the benefits of collaboration – MIT Media Lab]]
 
 ## What this builds on
 

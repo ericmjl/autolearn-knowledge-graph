@@ -29,6 +29,7 @@
 - [[notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work|Towards a science of scaling agent systems: When and why agent systems work]]
 - [[notes-on-introspection-adapters-training-llms-to-report-their-learned-behaviors|Introspection Adapters: Training LLMs to Report Their Learned Behaviors]]
 - [[notes-on-more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test|More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs]]
+- [[notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab|Capable language models can outgrow the benefits of collaboration – MIT Media Lab]]
 
 ## Notes
 

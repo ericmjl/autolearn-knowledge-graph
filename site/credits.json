@@ -244,6 +244,13 @@
   "publication": "Amazon Web Services",
   "date": "2026-10-16"
  },
+ "capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab": {
+  "title": "Capable language models can outgrow the benefits of collaboration – MIT Media Lab",
+  "url": "https://www.media.mit.edu/publications/capable-language-models-can-outgrow-the-benefits-of-collaboration/",
+  "authors": "Hae Won Park",
+  "publication": "MIT Media Lab",
+  "date": "2026-07-24"
+ },
  "chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al": {
   "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)",
   "url": "https://arxiv.org/abs/2201.11903",
