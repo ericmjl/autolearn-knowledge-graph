@@ -755,6 +755,13 @@
   "publication": "arXiv",
   "date": "2026-06-23"
  },
+ "quantifying-and-mitigating-self-preference-bias-of-llm-judges": {
+  "title": "Quantifying and Mitigating Self-Preference Bias of LLM Judges",
+  "url": "https://arxiv.org/html/2604.22891v4",
+  "authors": "AI",
+  "publication": "arXiv",
+  "date": "2025-12-30"
+ },
  "rag-wikipedia": {
   "title": "Rag - Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Rag",
