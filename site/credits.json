@@ -48,6 +48,13 @@
   "publication": "LangChain Blog",
   "date": "2026-03-27"
  },
+ "agent-handoff-protocols-4-patterns-for-multi-ai-systems": {
+  "title": "Agent Handoff Protocols: 4 Patterns for Multi-AI Systems",
+  "url": "https://peppereffect.com/blog/agent-handoff-protocols",
+  "authors": "Peter Vogel, Clwyd Probert",
+  "publication": "Peppereffect",
+  "date": "2026-04-13"
+ },
  "agent-observability-patterns-for-production-ai-agents-mlflow": {
   "title": "Agent Observability Patterns for Production AI Agents | MLflow",
   "url": "https://mlflow.org/articles/agent-observability-patterns/",

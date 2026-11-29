@@ -30,6 +30,7 @@
 - [[notes-on-introspection-adapters-training-llms-to-report-their-learned-behaviors|Introspection Adapters: Training LLMs to Report Their Learned Behaviors]]
 - [[notes-on-more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test|More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs]]
 - [[notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab|Capable language models can outgrow the benefits of collaboration – MIT Media Lab]]
+- [[notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems|Agent Handoff Protocols: 4 Patterns for Multi-AI Systems]]
 
 ## Notes
 
