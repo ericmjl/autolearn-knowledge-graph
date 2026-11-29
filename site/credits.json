@@ -888,6 +888,13 @@
   "publication": "arXiv",
   "date": "2025-05-19"
  },
+ "single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal": {
+  "title": "Single-Agent LLMs Outperform Multi-Agent Systems on Multi-Hop Reasoning Under Equal Thinking Token Budgets",
+  "url": "https://arxiv.org/html/2604.02460v1",
+  "authors": "Dat Tran Affiliation Stanford University Douwe Kiela Affiliation dattran, Dkiela Edu",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "skill-atrophy-when-ai-reliance-erodes-developer-capability-agentpatterns-ai": {
   "title": "Skill Atrophy: When AI Reliance Erodes Developer Capability — AgentPatterns.ai",
   "url": "https://agentpatterns.ai/human/skill-atrophy/",
