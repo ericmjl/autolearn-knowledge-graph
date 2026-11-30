@@ -73,6 +73,7 @@
 - [[multi-agent-debate-separates-ambiguity-from-misinformation-in-rag|Multi-agent debate separates ambiguity from misinformation in RAG]]
 - [[leak-detection-must-live-at-the-decoder-and-gateway-not-the-conversation|Leak detection must live at the decoder and gateway, not the conversation]]
 - [[typed-handoff-payloads-validated-at-both-ends-carry-state-without-transcripts|Typed handoff payloads, validated at both ends, carry state without transcripts]]
+- [[typed-invariants-turn-compaction-boundaries-into-testable-checkpoints|Typed invariants turn compaction boundaries into testable checkpoints]]
 
 ## Open questions
 

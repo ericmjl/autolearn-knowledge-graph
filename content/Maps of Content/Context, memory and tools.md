@@ -17,6 +17,7 @@
 - [[notes-on-optimal-context-window-for-coding-agents-langwatch|Optimal Context Window for Coding Agents | LangWatch]]
 - [[notes-on-llm-wiki-v2-what-breaks-at-scale|LLM Wiki v2: What Breaks at Scale]]
 - [[notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab|Capable language models can outgrow the benefits of collaboration – MIT Media Lab]]
+- [[notes-on-trueforge-context-compaction-explained|TrueForge Context Compaction, Explained]]
 
 ## Notes
 

@@ -1126,6 +1126,13 @@
   "publication": "arXiv",
   "date": "2023-05-17"
  },
+ "trueforge-context-compaction-explained": {
+  "title": "TrueForge Context Compaction, Explained",
+  "url": "https://www.truefoundry.com/blog/trueforge-context-compaction-explained",
+  "authors": "Boyu Wang",
+  "publication": "TrueFoundry",
+  "date": "2026-10-15"
+ },
  "types-of-multi-agent-system-failures-7-common-failures-splunk": {
   "title": "Types of Multi-Agent System Failures: 7 Common Failures | Splunk",
   "url": "https://www.splunk.com/en_us/blog/artificial-intelligence/multi-agent-system-failures.html",
