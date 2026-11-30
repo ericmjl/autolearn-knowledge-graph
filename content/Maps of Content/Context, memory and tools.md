@@ -18,6 +18,7 @@
 - [[notes-on-llm-wiki-v2-what-breaks-at-scale|LLM Wiki v2: What Breaks at Scale]]
 - [[notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab|Capable language models can outgrow the benefits of collaboration – MIT Media Lab]]
 - [[notes-on-trueforge-context-compaction-explained|TrueForge Context Compaction, Explained]]
+- [[notes-on-acm-agentic-context-management-for-long-horizon-tasks|ACM: Agentic Context Management for Long Horizon Tasks]]
 
 ## Notes
 
@@ -34,6 +35,7 @@
 - [[grounding-holds-only-when-every-rag-stage-fails-closed|Grounding holds only when every RAG stage fails closed]]
 - [[tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation|Tool definitions are a three-layer problem: discovery, execution, and invocation]]
 - [[set-the-compaction-threshold-by-task-type-and-preserve-a-verbatim-tail-rather-than-a-wide|Set the compaction threshold by task type, and preserve a verbatim tail rather than a wide window]]
+- [[long-horizon-agents-need-agent-initiated-context-management-not-just-bigger-windows|Long-horizon agents need agent-initiated context management, not just bigger windows]]
 
 ## Open questions
 

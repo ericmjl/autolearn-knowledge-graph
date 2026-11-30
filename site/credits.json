@@ -34,6 +34,13 @@
   "publication": "arXiv",
   "date": "2023-08-22"
  },
+ "acm-agentic-context-management-for-long-horizon-tasks": {
+  "title": "ACM: Agentic Context Management for Long Horizon Tasks",
+  "url": "https://arxiv.org/html/2607.23809v1",
+  "authors": "Search Strategy",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended": {
   "title": "Agent Drift: Quantifying Behavioral Degradation in Multi-Agent LLM Systems Over Extended Interactions",
   "url": "https://arxiv.org/abs/2601.04170",
