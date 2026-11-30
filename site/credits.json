@@ -433,6 +433,13 @@
   "publication": "The Knowledge Layer",
   "date": "2026-10-06"
  },
+ "faithfulness-evaluator": {
+  "title": "Faithfulness evaluator",
+  "url": "https://strandsagents.com/docs/user-guide/evals-sdk/evaluators/faithfulness_evaluator/",
+  "authors": "",
+  "publication": "Strands Agents",
+  "date": "2026-10-16"
+ },
  "fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow": {
   "title": "Fix LLM Judge Consistency for Engineers: MVVP + MLflow | MLflow",
   "url": "https://mlflow.org/articles/judge-consistency-llm/",
