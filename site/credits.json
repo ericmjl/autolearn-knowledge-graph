@@ -419,6 +419,13 @@
   "publication": "Weights & Biases",
   "date": "2026-06-03"
  },
+ "evaluation-drift": {
+  "title": "Evaluation drift",
+  "url": "https://arize.com/glossary/evaluation-drift/",
+  "authors": "",
+  "publication": "Arize AI",
+  "date": "2026-09-09"
+ },
  "evaluation-how-do-you-know-any-of-this-is-working": {
   "title": "Evaluation: how do you know any of this is working?",
   "url": "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",

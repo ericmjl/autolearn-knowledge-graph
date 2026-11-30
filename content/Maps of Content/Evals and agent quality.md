@@ -62,6 +62,7 @@
 - [[notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation|Verifying the Verifiers: Towards Autonomous Policy Evaluation]]
 - [[notes-on-evaluation-how-do-you-know-any-of-this-is-working|Evaluation: how do you know any of this is working?]]
 - [[notes-on-bench-benchmarking-ai-agents-for-the-real-world|𝜏-Bench: Benchmarking AI agents for the real-world]]
+- [[notes-on-evaluation-drift|Evaluation drift]]
 
 ## Notes
 
@@ -142,6 +143,7 @@
 - [[set-level-sufficiency-gates-built-from-construction-metadata|Set-level sufficiency gates, built from construction metadata]]
 - [[decomposition-transfers-to-real-rag-only-with-a-precision-filter|Decomposition transfers to real RAG only with a precision filter]]
 - [[reliability-aware-evals-must-score-pass-k-and-end-state-outcomes|Reliability-aware evals must score pass^k and end-state outcomes]]
+- [[frozen-replay-and-falling-human-agreement-catch-judge-drift-the-score-cannot-see|Frozen replay and falling human agreement catch judge drift the score cannot see]]
 
 ## Open questions
 
