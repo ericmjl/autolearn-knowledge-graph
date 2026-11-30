@@ -475,6 +475,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents": {
+  "title": "HackBench: Detecting and Localizing Reward Hacking in Autoresearch Agents",
+  "url": "https://facebookresearch.github.io/RAM/blogs/hackbench/",
+  "authors": "",
+  "publication": "RAM @ Meta AI",
+  "date": "2024-11-28"
+ },
  "harness-engineering-for-self-improvement": {
   "title": "Harness Engineering for Self-Improvement",
   "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",

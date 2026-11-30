@@ -48,6 +48,7 @@
 - [[notes-on-measuring-the-impact-of-early-2025-ai-on-experienced-open-source-developer-productivity|Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity]]
 - [[notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog|Routing Cuts AI Costs But the Model Still Needs Watching | Fiddler AI Blog]]
 - [[notes-on-verification-as-an-architectural-layer-for-llm-agents|Verification as an Architectural Layer for LLM Agents]]
+- [[notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents|HackBench: Detecting and Localizing Reward Hacking in Autoresearch Agents]]
 
 ## Notes
 
@@ -91,6 +92,7 @@
 - [[post-evolution-fine-tuning-must-preserve-the-model-s-planning-fit|Post-evolution fine-tuning must preserve the model's planning fit]]
 - [[ai-helps-juniors-on-familiar-work-slows-experienced-engineers|AI helps juniors on familiar work, slows experienced engineers]]
 - [[gates-automate-ending-the-run-but-semantics-need-an-external-check|Gates automate ending the run, but semantics need an external check]]
+- [[trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts|Trajectory monitors catch hack presence but localize it poorly in long rollouts]]
 
 ## Open questions
 
