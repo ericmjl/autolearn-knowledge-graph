@@ -61,6 +61,7 @@
 - [[notes-on-verification-as-an-architectural-layer-for-llm-agents|Verification as an Architectural Layer for LLM Agents]]
 - [[notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation|Verifying the Verifiers: Towards Autonomous Policy Evaluation]]
 - [[notes-on-evaluation-how-do-you-know-any-of-this-is-working|Evaluation: how do you know any of this is working?]]
+- [[notes-on-bench-benchmarking-ai-agents-for-the-real-world|𝜏-Bench: Benchmarking AI agents for the real-world]]
 
 ## Notes
 
@@ -140,6 +141,7 @@
 - [[calibrated-judges-not-trusted-ones-keep-evaluation-honest|Judges need calibration against human labels and re-calibration after upgrades]]
 - [[set-level-sufficiency-gates-built-from-construction-metadata|Set-level sufficiency gates, built from construction metadata]]
 - [[decomposition-transfers-to-real-rag-only-with-a-precision-filter|Decomposition transfers to real RAG only with a precision filter]]
+- [[reliability-aware-evals-must-score-pass-k-and-end-state-outcomes|Reliability-aware evals must score pass^k and end-state outcomes]]
 
 ## Open questions
 

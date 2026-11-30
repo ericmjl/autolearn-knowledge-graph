@@ -188,6 +188,13 @@
   "publication": "arXiv.org",
   "date": "2026-09-16"
  },
+ "bench-benchmarking-ai-agents-for-the-real-world": {
+  "title": "𝜏-Bench: Benchmarking AI agents for the real-world",
+  "url": "https://sierra.ai/blog/benchmarking-ai-agents",
+  "authors": "Karthik Narasimhan",
+  "publication": "Sierra",
+  "date": "2026-10-26"
+ },
  "benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code": {
   "title": "Benchmarking LLMs and LLM-based Agents in Practical Vulnerability Detection for Code Repositories",
   "url": "https://arxiv.org/html/2503.03586",
