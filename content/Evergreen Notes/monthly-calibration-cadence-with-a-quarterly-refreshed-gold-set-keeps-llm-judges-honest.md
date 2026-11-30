@@ -7,6 +7,8 @@ inputs: ["notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost
 provenance_urls: ["https://futureagi.com/blog/llm-as-judge-best-practices-2026/", "https://arxiv.org/html/2606.19544v1", "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How often should claim-level faithfulness judges be re-validated, and what does the literature say about re-validation cadence?"]
+created: "2026-11-25T11:01:49Z"
+date: "2026-11-25"
 ---
 Agent synthesis
 

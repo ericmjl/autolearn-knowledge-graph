@@ -5,6 +5,8 @@ raw: "evaluating-llms-in-production-from-drift-detection-to-continuous-monitorin
 url: "https://wandb.ai/site/articles/evaluating-llms-in-production/"
 created_at: "2026-11-27T03:01:40Z"
 updated_at: "2026-11-27T03:01:40Z"
+created: "2026-11-27T03:01:40Z"
+date: "2026-11-27"
 ---
 - Archived full text: [[evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring|Full archived text, with credits]]
 - Link: <https://wandb.ai/site/articles/evaluating-llms-in-production/>

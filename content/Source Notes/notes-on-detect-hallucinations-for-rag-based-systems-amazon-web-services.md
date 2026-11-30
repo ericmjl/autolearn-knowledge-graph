@@ -5,6 +5,8 @@ raw: "detect-hallucinations-for-rag-based-systems-amazon-web-services"
 url: "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/"
 created_at: "2026-11-21T15:01:39Z"
 updated_at: "2026-11-21T15:01:39Z"
+created: "2026-11-21T15:01:39Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[detect-hallucinations-for-rag-based-systems-amazon-web-services|Full archived text, with credits]]
 - Link: <https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/>

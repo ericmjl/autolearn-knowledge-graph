@@ -6,6 +6,8 @@ updated_at: "2026-11-21T03:02:24Z"
 inputs: ["notes-on-building-effective-agents-anthropic", "notes-on-codeagent-enhancing-code-generation-with-tool-integrated-agent-systems-for-real"]
 provenance_urls: ["https://blog.anthropic.com/building-effective-agents", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
+created: "2026-11-21T03:02:24Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

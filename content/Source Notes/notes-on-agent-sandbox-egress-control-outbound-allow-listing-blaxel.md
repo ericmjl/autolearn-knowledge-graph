@@ -5,6 +5,8 @@ raw: "agent-sandbox-egress-control-outbound-allow-listing-blaxel"
 url: "https://blaxel.ai/blog/sandbox-egress-control-outbound-allow-listing"
 created_at: "2026-11-22T21:01:20Z"
 updated_at: "2026-11-22T21:01:20Z"
+created: "2026-11-22T21:01:20Z"
+date: "2026-11-22"
 ---
 - Archived full text: [[agent-sandbox-egress-control-outbound-allow-listing-blaxel|Full archived text, with credits]]
 - Link: <https://blaxel.ai/blog/sandbox-egress-control-outbound-allow-listing>

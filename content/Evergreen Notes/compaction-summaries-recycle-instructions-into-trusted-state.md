@@ -7,6 +7,8 @@ inputs: ["notes-on-self-generated-prompt-injections-in-compaction-summaries", "p
 provenance_urls: ["https://simonwillison.net/2026/Sep/17/compaction-summaries/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://pydantic.dev/docs/ai/capabilities/compaction/"]
 refutation_status: "untested"
 answers_questions: ["How do agent frameworks mark compaction summaries as untrusted data, and does any provider now bind summary text to a trust level?"]
+created: "2026-11-21T03:13:49Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

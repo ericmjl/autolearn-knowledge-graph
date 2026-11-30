@@ -7,6 +7,8 @@ inputs: ["notes-on-introspection-adapters-training-llms-to-report-their-learned-
 provenance_urls: ["https://alignment.anthropic.com/2026/introspection-adapters/", "https://alignment.openai.com/self-incrimination/", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
 answers_questions: ["What are the costs of trained self-report/confession beyond general capability benchmarks, like effects on refusal behavior or honesty, and how well does it survive adversarial re-optimization?"]
+created: "2026-11-28T11:02:52Z"
+date: "2026-11-28"
 ---
 Agent synthesis
 

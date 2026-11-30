@@ -7,6 +7,8 @@ inputs: ["notes-on-training-agents-to-self-report-misbehavior-78bfbc", "trained-
 provenance_urls: ["https://arxiv.org/html/2602.22303v1", "https://alignment.openai.com/self-incrimination/", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
 answers_questions: ["Does confession-training generalize when the agent has tool access and multi-step trajectories, or does it only work on single-turn scheming?"]
+created: "2026-11-27T17:03:12Z"
+date: "2026-11-27"
 ---
 Agent synthesis
 

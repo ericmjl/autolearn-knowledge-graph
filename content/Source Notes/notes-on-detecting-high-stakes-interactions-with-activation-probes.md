@@ -5,6 +5,8 @@ raw: "detecting-high-stakes-interactions-with-activation-probes"
 url: "https://arxiv.org/html/2506.10805v1"
 created_at: "2026-11-27T16:02:11Z"
 updated_at: "2026-11-27T16:02:11Z"
+created: "2026-11-27T16:02:11Z"
+date: "2026-11-27"
 ---
 - Archived full text: [[detecting-high-stakes-interactions-with-activation-probes|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2506.10805v1>

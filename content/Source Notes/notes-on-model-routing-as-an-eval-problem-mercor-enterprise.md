@@ -5,6 +5,8 @@ raw: "model-routing-as-an-eval-problem-mercor-enterprise"
 url: "https://www.mercor.com/blog/mercor-model-routing-eval-problem/"
 created_at: "2026-11-27T07:02:24Z"
 updated_at: "2026-11-27T07:02:24Z"
+created: "2026-11-27T07:02:24Z"
+date: "2026-11-27"
 ---
 - Archived full text: [[model-routing-as-an-eval-problem-mercor-enterprise|Full archived text, with credits]]
 - Link: <https://www.mercor.com/blog/mercor-model-routing-eval-problem/>

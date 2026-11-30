@@ -5,6 +5,8 @@ raw: "self-generated-prompt-injections-in-compaction-summaries"
 url: "https://simonwillison.net/2026/Sep/17/compaction-summaries/"
 created_at: "2026-11-21T03:12:37Z"
 updated_at: "2026-11-21T03:12:37Z"
+created: "2026-11-21T03:12:37Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[self-generated-prompt-injections-in-compaction-summaries|Full archived text, with credits]]
 - Link: <https://simonwillison.net/2026/Sep/17/compaction-summaries/>

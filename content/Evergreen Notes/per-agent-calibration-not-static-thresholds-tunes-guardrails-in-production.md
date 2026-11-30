@@ -7,6 +7,8 @@ inputs: ["notes-on-securing-ai-agents-lessons-from-real-world-deployment", "per-
 provenance_urls: ["https://www.uber.com/re/en/blog/securing-ai-agents/", "https://eugeneyan.com/writing/evals/", "https://galileo.ai/blog/llm-evaluation-step-by-step-guide", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
 answers_questions: ["How do teams calibrate the risk bar for per-call judge guardrails in production?"]
+created: "2026-11-27T12:02:54Z"
+date: "2026-11-27"
 ---
 Agent synthesis
 

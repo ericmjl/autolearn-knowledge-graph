@@ -5,6 +5,8 @@ raw: "llm-judge-calibration-measure-correct-and-report-mlflow"
 url: "https://mlflow.org/articles/llm-judge-calibration/"
 created_at: "2026-11-22T23:01:55Z"
 updated_at: "2026-11-22T23:01:55Z"
+created: "2026-11-22T23:01:55Z"
+date: "2026-11-22"
 ---
 - Archived full text: [[llm-judge-calibration-measure-correct-and-report-mlflow|Full archived text, with credits]]
 - Link: <https://mlflow.org/articles/llm-judge-calibration/>

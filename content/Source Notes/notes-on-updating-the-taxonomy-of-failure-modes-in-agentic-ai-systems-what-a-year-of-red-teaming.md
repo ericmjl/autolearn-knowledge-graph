@@ -5,6 +5,8 @@ raw: "updating-the-taxonomy-of-failure-modes-in-agentic-ai-systems-what-a-year-o
 url: "https://www.microsoft.com/en-us/security/blog/2026/06/04/updating-taxonomy-failure-modes-agentic-ai-systems-year-red-teaming-taught-us/"
 created_at: "2026-11-28T06:01:20Z"
 updated_at: "2026-11-28T06:01:20Z"
+created: "2026-11-28T06:01:20Z"
+date: "2026-11-28"
 ---
 - Archived full text: [[updating-the-taxonomy-of-failure-modes-in-agentic-ai-systems-what-a-year-of-red-teaming|Full archived text, with credits]]
 - Link: <https://www.microsoft.com/en-us/security/blog/2026/06/04/updating-taxonomy-failure-modes-agentic-ai-systems-year-red-teaming-taught-us/>

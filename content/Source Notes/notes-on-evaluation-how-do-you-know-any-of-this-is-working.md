@@ -5,6 +5,8 @@ raw: "evaluation-how-do-you-know-any-of-this-is-working"
 url: "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of"
 created_at: "2026-11-29T14:01:41Z"
 updated_at: "2026-11-29T14:01:41Z"
+created: "2026-11-29T14:01:41Z"
+date: "2026-11-29"
 ---
 - Archived full text: [[evaluation-how-do-you-know-any-of-this-is-working|Full archived text, with credits]]
 - Link: <https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of>

@@ -5,6 +5,8 @@ raw: "how-cresta-grades-its-ai-agent-evaluators"
 url: "https://cresta.com/blog/how-cresta-grades-its-agents-evaluators-in-an-llm-world"
 created_at: "2026-11-23T21:02:59Z"
 updated_at: "2026-11-23T21:02:59Z"
+created: "2026-11-23T21:02:59Z"
+date: "2026-11-23"
 ---
 - Archived full text: [[how-cresta-grades-its-ai-agent-evaluators|Full archived text, with credits]]
 - Link: <https://cresta.com/blog/how-cresta-grades-its-agents-evaluators-in-an-llm-world>

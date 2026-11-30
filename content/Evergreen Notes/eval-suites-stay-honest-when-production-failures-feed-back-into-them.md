@@ -7,6 +7,8 @@ inputs: ["notes-on-agent-observability-the-complete-guide-for-2026-articles-brai
 provenance_urls: ["https://www.braintrust.dev/articles/agent-observability-complete-guide-2026", "https://www.mercor.com/blog/mercor-model-routing-eval-problem/", "https://arxiv.org/abs/2407.01502", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["When the eval suite drives routing, how do you keep the suite itself honest as the workload drifts?"]
+created: "2026-11-28T10:01:21Z"
+date: "2026-11-28"
 ---
 Agent synthesis
 

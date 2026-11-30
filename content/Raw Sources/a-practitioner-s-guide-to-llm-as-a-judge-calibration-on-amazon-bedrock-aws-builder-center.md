@@ -6,6 +6,8 @@ author: "Ester Koilis"
 publication: "AWS Builder Center"
 published: "2026-07-29"
 archived: "2026-11-23T18:01:30Z"
+created: "2026-11-23T18:01:30Z"
+date: "2026-11-23"
 ---
 
 > [!quote] Original source

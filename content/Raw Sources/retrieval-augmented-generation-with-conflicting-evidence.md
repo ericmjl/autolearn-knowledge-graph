@@ -6,6 +6,8 @@ author: "Han Wang, Archiki Prasad, Elias Stengel-Eskin, Mohit Bansal"
 publication: "Alphaxiv"
 published: "2025-08-12"
 archived: "2026-11-29T08:00:59Z"
+created: "2026-11-29T08:00:59Z"
+date: "2026-11-29"
 ---
 
 > [!quote] Original source

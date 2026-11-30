@@ -6,6 +6,8 @@ author: "ape.socialcatalystlab.org (no individual author named)"
 publication: "ape.socialcatalystlab.org"
 published: "2026-09-25"
 archived: "2026-11-29T13:03:09Z"
+created: "2026-11-29T13:03:09Z"
+date: "2026-11-29"
 ---
 
 > [!quote] Original source

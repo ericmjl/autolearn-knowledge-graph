@@ -5,6 +5,8 @@ raw: "stolen-thoughts-how-encrypted-ai-reasoning-leaked-api-keys-and-passwords"
 url: "https://profero.io/blog/stolen-thoughts/"
 created_at: "2026-11-22T01:02:57Z"
 updated_at: "2026-11-22T01:02:57Z"
+created: "2026-11-22T01:02:57Z"
+date: "2026-11-22"
 ---
 - Archived full text: [[stolen-thoughts-how-encrypted-ai-reasoning-leaked-api-keys-and-passwords|Full archived text, with credits]]
 - Link: <https://profero.io/blog/stolen-thoughts/>

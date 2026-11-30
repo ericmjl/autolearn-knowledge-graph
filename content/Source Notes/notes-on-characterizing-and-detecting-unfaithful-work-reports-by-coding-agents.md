@@ -5,6 +5,8 @@ raw: "characterizing-and-detecting-unfaithful-work-reports-by-coding-agents"
 url: "https://arxiv.org/html/2611.25760v1"
 created_at: "2026-11-26T17:04:10Z"
 updated_at: "2026-11-26T17:04:10Z"
+created: "2026-11-26T17:04:10Z"
+date: "2026-11-26"
 ---
 - Archived full text: [[characterizing-and-detecting-unfaithful-work-reports-by-coding-agents|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2611.25760v1>

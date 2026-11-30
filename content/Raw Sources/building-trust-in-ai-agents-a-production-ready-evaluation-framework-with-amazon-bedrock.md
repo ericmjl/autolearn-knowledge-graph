@@ -6,6 +6,8 @@ author: "Amazon Web Services (no individual author named)"
 publication: "Amazon Web Services"
 published: "2026-10-16"
 archived: "2026-11-26T08:02:13Z"
+created: "2026-11-26T08:02:13Z"
+date: "2026-11-26"
 ---
 
 > [!quote] Original source

@@ -6,6 +6,8 @@ updated_at: "2026-11-21T07:02:12Z"
 inputs: ["notes-on-how-to-use-decision-models-for-evals-hamel-s-blog", "product-specific-evals-beat-generic-benchmarks"]
 provenance_urls: ["https://hamel.dev/blog/posts/decision-model-evals/", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
+created: "2026-11-21T07:02:12Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

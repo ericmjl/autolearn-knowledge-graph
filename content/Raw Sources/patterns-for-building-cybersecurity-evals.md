@@ -6,6 +6,8 @@ author: "Eugene Yan"
 publication: "eugeneyan.com"
 published: "2026-06-21"
 archived: "2026-11-21T06:01:13Z"
+created: "2026-11-21T06:01:13Z"
+date: "2026-11-21"
 ---
 
 > [!quote] Original source

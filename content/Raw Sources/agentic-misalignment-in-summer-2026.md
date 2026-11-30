@@ -6,6 +6,8 @@ author: "Aengus Lynch, 1, John Hughes"
 publication: "alignment.anthropic.com"
 published: "2025-12-18"
 archived: "2026-11-23T15:01:18Z"
+created: "2026-11-23T15:01:18Z"
+date: "2026-11-23"
 ---
 
 > [!quote] Original source

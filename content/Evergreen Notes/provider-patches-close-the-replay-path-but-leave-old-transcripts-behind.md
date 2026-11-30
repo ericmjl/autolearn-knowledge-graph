@@ -7,6 +7,8 @@ inputs: ["notes-on-stolen-thoughts-how-encrypted-ai-reasoning-leaked-api-keys-an
 provenance_urls: ["https://profero.io/blog/stolen-thoughts/", "https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/", "https://simonwillison.net/2026/Sep/17/compaction-summaries/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["What concrete mitigations do providers use to stop replayable encrypted reasoning traces from being treated as trusted state?"]
+created: "2026-11-22T01:06:29Z"
+date: "2026-11-22"
 ---
 Agent synthesis
 

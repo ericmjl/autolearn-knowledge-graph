@@ -5,6 +5,8 @@ raw: "securing-our-frontier-model-training-environment"
 url: "https://openai.com/index/securing-our-frontier-model-training-environment/"
 created_at: "2026-11-26T16:03:02Z"
 updated_at: "2026-11-26T16:03:02Z"
+created: "2026-11-26T16:03:02Z"
+date: "2026-11-26"
 ---
 - Archived full text: [[securing-our-frontier-model-training-environment|Full archived text, with credits]]
 - Link: <https://openai.com/index/securing-our-frontier-model-training-environment/>

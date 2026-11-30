@@ -5,6 +5,8 @@ raw: "combatting-adversarial-distillation"
 url: "https://openai.com/index/combatting-adversarial-distillation/"
 created_at: "2026-11-25T14:01:27Z"
 updated_at: "2026-11-25T14:01:27Z"
+created: "2026-11-25T14:01:27Z"
+date: "2026-11-25"
 ---
 - Archived full text: [[combatting-adversarial-distillation|Full archived text, with credits]]
 - Link: <https://openai.com/index/combatting-adversarial-distillation/>

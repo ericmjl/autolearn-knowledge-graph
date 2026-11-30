@@ -5,6 +5,8 @@ raw: "routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog"
 url: "https://www.fiddler.ai/blog/llm-routers-cost-vs-quality"
 created_at: "2026-11-29T10:01:23Z"
 updated_at: "2026-11-29T10:01:23Z"
+created: "2026-11-29T10:01:23Z"
+date: "2026-11-29"
 ---
 - Archived full text: [[routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog|Full archived text, with credits]]
 - Link: <https://www.fiddler.ai/blog/llm-routers-cost-vs-quality>

@@ -6,6 +6,8 @@ author: "arthur.ai (no individual author named)"
 publication: "arthur.ai"
 published: "2026-06-12"
 archived: "2026-11-27T02:00:58Z"
+created: "2026-11-27T02:00:58Z"
+date: "2026-11-27"
 ---
 
 > [!quote] Original source

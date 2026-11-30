@@ -5,6 +5,8 @@ raw: "deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient
 url: "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/"
 created_at: "2026-11-26T05:01:45Z"
 updated_at: "2026-11-26T05:01:45Z"
+created: "2026-11-26T05:01:45Z"
+date: "2026-11-26"
 ---
 - Archived full text: [[deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context|Full archived text, with credits]]
 - Link: <https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/>

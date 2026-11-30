@@ -7,6 +7,8 @@ inputs: ["notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly
 provenance_urls: ["https://www.csoonline.com/article/4240662/openais-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed.html", "https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/", "https://simonwillison.net/2026/Sep/17/compaction-summaries/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["What concrete mitigations do providers and clients adopt after replayable encrypted reasoning traces are shown to cross models and sessions?"]
+created: "2026-11-23T02:01:43Z"
+date: "2026-11-23"
 ---
 Agent synthesis
 

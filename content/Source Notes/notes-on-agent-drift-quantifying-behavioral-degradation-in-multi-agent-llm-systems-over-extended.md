@@ -5,6 +5,8 @@ raw: "agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-
 url: "https://arxiv.org/abs/2601.04170"
 created_at: "2026-11-22T14:01:00Z"
 updated_at: "2026-11-22T14:01:00Z"
+created: "2026-11-22T14:01:00Z"
+date: "2026-11-22"
 ---
 - Archived full text: [[agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended|Full archived text, with credits]]
 - Link: <https://arxiv.org/abs/2601.04170>

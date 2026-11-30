@@ -7,6 +7,8 @@ inputs: ["notes-on-building-a-golden-eval-dataset-from-production-traffic", "pro
 provenance_urls: ["https://openrouter.ai/blog/tutorials/building-a-golden-eval-dataset-from-production-traffic/", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
 answers_questions: ["How do teams build and maintain product-specific eval sets when labeled data is scarce, and what does overfitting to a benchmark cost in production?"]
+created: "2026-11-28T04:01:45Z"
+date: "2026-11-28"
 ---
 Agent synthesis
 

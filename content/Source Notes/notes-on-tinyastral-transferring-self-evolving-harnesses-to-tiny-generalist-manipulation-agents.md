@@ -5,6 +5,8 @@ raw: "tinyastral-transferring-self-evolving-harnesses-to-tiny-generalist-manipul
 url: "https://arxiv.org/html/2610.41216v1"
 created_at: "2026-11-27T10:01:29Z"
 updated_at: "2026-11-27T10:01:29Z"
+created: "2026-11-27T10:01:29Z"
+date: "2026-11-27"
 ---
 - Archived full text: [[tinyastral-transferring-self-evolving-harnesses-to-tiny-generalist-manipulation-agents|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2610.41216v1>

@@ -5,6 +5,8 @@ raw: "building-a-least-privilege-ai-agent-gateway-for-infrastructure-automation-
 url: "https://www.infoq.com/articles/building-ai-agent-gateway-mcp/"
 created_at: "2026-11-25T06:01:47Z"
 updated_at: "2026-11-25T06:01:47Z"
+created: "2026-11-25T06:01:47Z"
+date: "2026-11-25"
 ---
 - Archived full text: [[building-a-least-privilege-ai-agent-gateway-for-infrastructure-automation-with-mcp-opa|Full archived text, with credits]]
 - Link: <https://www.infoq.com/articles/building-ai-agent-gateway-mcp/>

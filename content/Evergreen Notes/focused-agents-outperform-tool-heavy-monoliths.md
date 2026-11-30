@@ -6,6 +6,8 @@ updated_at: "2026-11-21T03:02:24Z"
 inputs: ["notes-on-langgraph-multi-agent-workflows-langchain", "notes-on-multi-agent-system-wikipedia"]
 provenance_urls: ["https://blog.langchain.dev/langgraph-multi-agent-workflows/", "https://en.wikipedia.org/wiki/Multi-agent_system"]
 refutation_status: "untested"
+created: "2026-11-21T03:02:24Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

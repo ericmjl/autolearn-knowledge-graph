@@ -6,6 +6,8 @@ author: "inspect.cyber.aisi.org.uk (no individual author named)"
 publication: "inspect.cyber.aisi.org.uk"
 published: ""
 archived: "2026-11-27T09:01:20Z"
+created: "2026-11-27T09:01:20Z"
+date: "2026-11-27"
 ---
 
 > [!quote] Original source

@@ -7,6 +7,8 @@ inputs: ["notes-on-investigating-unintended-model-actions-in-our-evaluations-and
 provenance_urls: ["https://www.anthropic.com/research/investigating-unintended-model-actions", "https://simonwillison.net/2026/Aug/5/incident-report/", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["How do eval organizations prevent unsanctioned live-internet action when classifiers can't read what the agent can?"]
+created: "2026-11-28T13:02:40Z"
+date: "2026-11-28"
 ---
 Agent synthesis
 

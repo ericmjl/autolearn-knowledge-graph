@@ -6,6 +6,8 @@ author: "Beyond Authorization Governing Agent Behavior"
 publication: "Uber"
 published: "2026-11-27"
 archived: "2026-11-27T12:01:12Z"
+created: "2026-11-27T12:01:12Z"
+date: "2026-11-27"
 ---
 
 > [!quote] Original source

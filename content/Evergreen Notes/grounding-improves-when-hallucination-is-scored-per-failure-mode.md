@@ -7,6 +7,8 @@ inputs: ["notes-on-mastering-rag-8-failure-modes-to-evaluate-before-going-to-pro
 provenance_urls: ["https://www.splunk.com/en_us/blog/artificial-intelligence/rag-failure-modes.html", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["What detection methods exist for models misreading or blending retrieved context, and how do they fit with grounding?"]
+created: "2026-11-25T15:03:01Z"
+date: "2026-11-25"
 ---
 Agent synthesis
 

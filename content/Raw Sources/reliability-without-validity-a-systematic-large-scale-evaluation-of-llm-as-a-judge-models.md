@@ -6,6 +6,8 @@ author: "Justin D Norman Affiliation justin norman, Michaelrivera, Dhughes Edu"
 publication: "arXiv"
 published: "2025-05-14"
 archived: "2026-11-25T04:01:23Z"
+created: "2026-11-25T04:01:23Z"
+date: "2026-11-25"
 ---
 
 > [!quote] Original source

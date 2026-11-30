@@ -6,6 +6,8 @@ author: "Pratik Bhavsar"
 publication: "Splunk"
 published: "2026-09-07"
 archived: "2026-11-25T15:01:12Z"
+created: "2026-11-25T15:01:12Z"
+date: "2026-11-25"
 ---
 
 > [!quote] Original source

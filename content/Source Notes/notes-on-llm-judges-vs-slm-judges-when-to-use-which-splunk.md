@@ -5,6 +5,8 @@ raw: "llm-judges-vs-slm-judges-when-to-use-which-splunk"
 url: "https://www.splunk.com/en_us/blog/learn/llm-judges-vs-slm-judges.html"
 created_at: "2026-11-29T06:01:17Z"
 updated_at: "2026-11-29T06:01:17Z"
+created: "2026-11-29T06:01:17Z"
+date: "2026-11-29"
 ---
 - Archived full text: [[llm-judges-vs-slm-judges-when-to-use-which-splunk|Full archived text, with credits]]
 - Link: <https://www.splunk.com/en_us/blog/learn/llm-judges-vs-slm-judges.html>

@@ -5,6 +5,8 @@ raw: "are-ai-agents-already-more-expensive-than-the-humans-they-replace-managed-
 url: "https://managed-code.com/blog-post/are-ai-agents-more-expensive-than-humans"
 created_at: "2026-11-22T19:01:08Z"
 updated_at: "2026-11-22T19:01:08Z"
+created: "2026-11-22T19:01:08Z"
+date: "2026-11-22"
 ---
 - Archived full text: [[are-ai-agents-already-more-expensive-than-the-humans-they-replace-managed-code-blog|Full archived text, with credits]]
 - Link: <https://managed-code.com/blog-post/are-ai-agents-more-expensive-than-humans>

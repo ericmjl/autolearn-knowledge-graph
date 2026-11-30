@@ -5,6 +5,8 @@ raw: "grasp-query-adaptive-graph-retrieval-framework-with-cross-attention-scorin
 url: "https://arxiv.org/html/2611.19441v1"
 created_at: "2026-11-28T15:02:16Z"
 updated_at: "2026-11-28T15:02:16Z"
+created: "2026-11-28T15:02:16Z"
+date: "2026-11-28"
 ---
 - Archived full text: [[grasp-query-adaptive-graph-retrieval-framework-with-cross-attention-scoring-and-path|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2611.19441v1>

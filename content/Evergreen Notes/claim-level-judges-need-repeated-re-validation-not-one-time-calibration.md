@@ -7,6 +7,8 @@ inputs: ["notes-on-reliability-without-validity-a-systematic-large-scale-evaluat
 provenance_urls: ["https://arxiv.org/html/2606.19544v1", "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How should the claim-level faithfulness judge be kept calibrated as the model, prompt, or retrieved-document distribution drifts over time?"]
+created: "2026-11-25T04:02:34Z"
+date: "2026-11-25"
 ---
 Agent synthesis
 

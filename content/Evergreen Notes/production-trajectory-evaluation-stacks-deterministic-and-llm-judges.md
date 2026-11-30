@@ -7,6 +7,8 @@ inputs: ["notes-on-how-cresta-grades-its-ai-agent-evaluators", "trajectory-level
 provenance_urls: ["https://cresta.com/blog/how-cresta-grades-its-agents-evaluators-in-an-llm-world", "https://arxiv.org/html/2512.20798v1", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
 answers_questions: ["How do trajectory-level evals scale beyond bash-like environments to web, data-science, or multi-agent trajectories?"]
+created: "2026-11-23T21:03:44Z"
+date: "2026-11-23"
 ---
 Agent synthesis
 

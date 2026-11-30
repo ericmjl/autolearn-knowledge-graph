@@ -7,6 +7,8 @@ inputs: ["notes-on-deeper-insights-into-retrieval-augmented-generation-the-role-
 provenance_urls: ["https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How can grounded agents detect when retrieved context is insufficient or misleading?"]
+created: "2026-11-26T05:02:33Z"
+date: "2026-11-26"
 ---
 Agent synthesis
 

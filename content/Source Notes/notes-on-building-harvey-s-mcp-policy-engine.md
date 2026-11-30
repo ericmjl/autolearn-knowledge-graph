@@ -5,6 +5,8 @@ raw: "building-harvey-s-mcp-policy-engine"
 url: "https://www.harvey.ai/blog/building-harveys-mcp-policy-engine"
 created_at: "2026-11-26T11:01:20Z"
 updated_at: "2026-11-26T11:01:20Z"
+created: "2026-11-26T11:01:20Z"
+date: "2026-11-26"
 ---
 - Archived full text: [[building-harvey-s-mcp-policy-engine|Full archived text, with credits]]
 - Link: <https://www.harvey.ai/blog/building-harveys-mcp-policy-engine>

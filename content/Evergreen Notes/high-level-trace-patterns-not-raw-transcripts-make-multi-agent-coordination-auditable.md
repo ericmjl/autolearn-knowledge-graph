@@ -7,6 +7,8 @@ inputs: ["notes-on-how-we-built-our-multi-agent-research-system", "unstructured-
 provenance_urls: ["https://www.anthropic.com/research/multi-agent-research-system", "https://en.wikipedia.org/wiki/Multi-agent_system", "https://blog.langchain.dev/langgraph-multi-agent-workflows/", "https://www.orzed.com/insights/multi-agent-handoff-patterns-that-actually-work"]
 refutation_status: "untested"
 answers_questions: ["How can multi-agent systems keep natural-language coordination flexible while still producing an auditable record (e.g. trace layers, structured logging, supervisor patterns)?", "How can multi-agent systems keep unstructured dialogue flexible while producing auditable, non-bloated shared state?"]
+created: "2026-11-21T14:02:33Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

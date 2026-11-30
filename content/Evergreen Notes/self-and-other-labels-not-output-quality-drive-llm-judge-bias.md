@@ -7,6 +7,8 @@ inputs: ["notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges
 provenance_urls: ["https://aclanthology.org/2026.findings-emnlp.1571/", "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How does the sentence-level LLM judge fail when it shares the model, prompt, or context with the Q&A call it is judging?"]
+created: "2026-11-28T14:02:00Z"
+date: "2026-11-28"
 ---
 Agent synthesis
 

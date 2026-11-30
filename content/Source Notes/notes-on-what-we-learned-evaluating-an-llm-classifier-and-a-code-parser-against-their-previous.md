@@ -5,6 +5,8 @@ raw: "what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-the
 url: "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing"
 created_at: "2026-11-25T00:01:19Z"
 updated_at: "2026-11-25T00:01:19Z"
+created: "2026-11-25T00:01:19Z"
+date: "2026-11-25"
 ---
 - Archived full text: [[what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous|Full archived text, with credits]]
 - Link: <https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing>

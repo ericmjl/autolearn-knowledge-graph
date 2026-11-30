@@ -6,6 +6,8 @@ author: "Vllm Team, Vllm Semantic Router Team"
 publication: "Vllm Project"
 published: "2025-12-14"
 archived: "2026-11-23T16:00:49Z"
+created: "2026-11-23T16:00:49Z"
+date: "2026-11-23"
 ---
 
 > [!quote] Original source

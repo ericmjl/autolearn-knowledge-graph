@@ -5,6 +5,8 @@ raw: "auto-router-for-llms-when-automatic-model-routing-pays-off"
 url: "https://www.orcarouter.ai/blog/auto-router"
 created_at: "2026-11-27T18:01:54Z"
 updated_at: "2026-11-27T18:01:54Z"
+created: "2026-11-27T18:01:54Z"
+date: "2026-11-27"
 ---
 - Archived full text: [[auto-router-for-llms-when-automatic-model-routing-pays-off|Full archived text, with credits]]
 - Link: <https://www.orcarouter.ai/blog/auto-router>

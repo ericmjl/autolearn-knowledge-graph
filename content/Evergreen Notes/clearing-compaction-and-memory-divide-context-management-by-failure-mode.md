@@ -7,6 +7,8 @@ inputs: ["notes-on-context-engineering-memory-compaction-and-tool-clearing-claud
 provenance_urls: ["https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools", "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents", "https://addyosmani.com/blog/ai-coding-workflow/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How should long-horizon agents combine compaction, structured note-taking, and just-in-time retrieval as context grows?"]
+created: "2026-11-25T08:05:01Z"
+date: "2026-11-25"
 ---
 Agent synthesis
 

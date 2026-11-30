@@ -5,6 +5,8 @@ raw: "agent-evaluation-readiness-checklist"
 url: "https://www.langchain.com/blog/agent-evaluation-readiness-checklist"
 created_at: "2026-11-25T18:05:57Z"
 updated_at: "2026-11-25T18:05:57Z"
+created: "2026-11-25T18:05:57Z"
+date: "2026-11-25"
 ---
 - Archived full text: [[agent-evaluation-readiness-checklist|Full archived text, with credits]]
 - Link: <https://www.langchain.com/blog/agent-evaluation-readiness-checklist>

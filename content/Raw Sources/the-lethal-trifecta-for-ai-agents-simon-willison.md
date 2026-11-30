@@ -6,6 +6,8 @@ author: "Simon Willison"
 publication: "Simon Willison’s Weblog"
 published: "2025-06-16"
 archived: "2026-11-21T03:02:23Z"
+created: "2026-07-12T07:00:00Z"
+date: "2026-07-12"
 ---
 
 > [!quote] Original source

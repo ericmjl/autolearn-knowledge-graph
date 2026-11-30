@@ -7,6 +7,8 @@ inputs: ["notes-on-llm-judges-vs-slm-judges-when-to-use-which-splunk", "purpose-
 provenance_urls: ["https://www.splunk.com/en_us/blog/learn/llm-judges-vs-slm-judges.html", "https://galileo.ai/blog/llm-evaluation-step-by-step-guide", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502", "https://galileo.ai/blog/multi-agent-ai-system-failure-recovery", "https://en.wikipedia.org/wiki/Test", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["What failure modes do purpose-built small evaluators miss that frontier judges catch?"]
+created: "2026-11-29T06:01:36Z"
+date: "2026-11-29"
 ---
 Agent synthesis
 

@@ -5,6 +5,8 @@ raw: "question-decomposition-for-retrieval-augmented-generation"
 url: "https://arxiv.org/html/2507.00355v1"
 created_at: "2026-11-29T16:03:55Z"
 updated_at: "2026-11-29T16:03:55Z"
+created: "2026-11-29T16:03:55Z"
+date: "2026-11-29"
 ---
 - Archived full text: [[question-decomposition-for-retrieval-augmented-generation|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2507.00355v1>

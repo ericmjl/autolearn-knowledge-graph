@@ -6,6 +6,8 @@ updated_at: "2026-11-21T03:02:25Z"
 inputs: ["notes-on-codeagent-enhancing-code-generation-with-tool-integrated-agent-systems-for-real", "notes-on-my-llm-coding-workflow-going-into-2026-addy-osmani"]
 provenance_urls: ["https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
+created: "2026-11-21T03:02:25Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

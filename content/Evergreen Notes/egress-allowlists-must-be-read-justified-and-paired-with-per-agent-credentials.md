@@ -7,6 +7,8 @@ inputs: ["notes-on-what-your-agent-sandbox-can-reach-by-default-workos", "safety
 provenance_urls: ["https://workos.com/blog/agent-sandbox-egress-defaults", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["What concrete containment and network-egress controls do unattended coding agents need beyond sandboxing?"]
+created: "2026-11-23T06:02:32Z"
+date: "2026-11-23"
 ---
 Agent synthesis
 

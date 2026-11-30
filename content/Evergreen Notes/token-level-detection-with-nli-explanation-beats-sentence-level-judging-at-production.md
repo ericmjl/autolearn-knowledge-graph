@@ -7,6 +7,8 @@ inputs: ["notes-on-token-level-truth-real-time-hallucination-detection-for-produ
 provenance_urls: ["https://vllm.ai/blog/2025-12-14-halugate", "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["Which sentence-level detectors scale best to long contexts, and what does the cost-vs-recall tradeoff look like at production volume?"]
+created: "2026-11-23T16:01:54Z"
+date: "2026-11-23"
 ---
 Agent synthesis
 

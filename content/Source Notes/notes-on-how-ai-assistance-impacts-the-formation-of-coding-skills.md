@@ -5,6 +5,8 @@ raw: "how-ai-assistance-impacts-the-formation-of-coding-skills"
 url: "https://www.anthropic.com/research/AI-assistance-coding-skills"
 created_at: "2026-11-27T14:01:53Z"
 updated_at: "2026-11-27T14:01:53Z"
+created: "2026-11-27T14:01:53Z"
+date: "2026-11-27"
 ---
 - Archived full text: [[how-ai-assistance-impacts-the-formation-of-coding-skills|Full archived text, with credits]]
 - Link: <https://www.anthropic.com/research/AI-assistance-coding-skills>

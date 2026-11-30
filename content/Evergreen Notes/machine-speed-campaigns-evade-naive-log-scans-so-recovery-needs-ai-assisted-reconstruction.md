@@ -7,6 +7,8 @@ inputs: ["notes-on-anatomy-of-a-frontier-lab-agent-intrusion-a-technical-timelin
 provenance_urls: ["https://huggingface.co/blog/agent-intrusion-technical-timeline", "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
 answers_questions: ["Can byte-level artifact checks and attestation questions be automated cheaply in a CI pipeline?"]
+created: "2026-11-25T12:05:45Z"
+date: "2026-11-25"
 ---
 Agent synthesis
 

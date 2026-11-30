@@ -6,6 +6,8 @@ author: "Evan Schuman"
 publication: "CSO Online"
 published: "2026-10-26"
 archived: "2026-11-23T02:00:52Z"
+created: "2026-11-23T02:00:52Z"
+date: "2026-11-23"
 ---
 
 > [!quote] Original source

@@ -6,6 +6,8 @@ updated_at: "2026-11-21T03:02:25Z"
 inputs: ["notes-on-agentic-coding-is-a-trap-lars-faye", "notes-on-building-effective-agents-anthropic"]
 provenance_urls: ["https://larsfaye.com/articles/agentic-coding-is-a-trap", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
+created: "2026-11-21T03:02:25Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

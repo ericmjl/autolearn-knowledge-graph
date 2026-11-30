@@ -6,6 +6,8 @@ author: "trychroma.com (no individual author named)"
 publication: "trychroma.com"
 published: "2025-07-14"
 archived: "2026-11-21T20:01:09Z"
+created: "2026-11-21T20:01:09Z"
+date: "2026-11-21"
 ---
 
 > [!quote] Original source

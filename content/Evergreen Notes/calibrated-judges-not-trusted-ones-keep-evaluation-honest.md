@@ -7,6 +7,8 @@ inputs: ["notes-on-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazo
 provenance_urls: ["https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/", "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/", "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of", "https://arxiv.org/html/2604.22891v4", "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How do automated judges stay independent enough of the failure modes they grade that motivated mislabeling cannot fool them?", "How should a production faithfulness judge be calibrated before it sits on a gate: what thresholds for discriminability and self-preference, and how often should the check be re-run as models and promps drift?"]
+created: "2026-11-23T18:03:35Z"
+date: "2026-11-23"
 ---
 Agent synthesis
 

@@ -5,6 +5,8 @@ raw: "detecting-intent-drift-in-ai-agents-with-runtime-behavioral-data-armo"
 url: "https://www.armosec.io/blog/detecting-intent-drift-in-ai-agents-with-runtime-behavioral-data/"
 created_at: "2026-11-28T07:01:25Z"
 updated_at: "2026-11-28T07:01:25Z"
+created: "2026-11-28T07:01:25Z"
+date: "2026-11-28"
 ---
 - Archived full text: [[detecting-intent-drift-in-ai-agents-with-runtime-behavioral-data-armo|Full archived text, with credits]]
 - Link: <https://www.armosec.io/blog/detecting-intent-drift-in-ai-agents-with-runtime-behavioral-data/>

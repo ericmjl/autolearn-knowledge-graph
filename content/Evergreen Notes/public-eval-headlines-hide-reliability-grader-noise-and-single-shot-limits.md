@@ -6,6 +6,8 @@ updated_at: "2026-11-21T05:03:04Z"
 inputs: ["notes-on-how-public-evals-work-and-fail-and-what-should-change", "simple-benchmark-scores-overstate-real-world-agent-reliability"]
 provenance_urls: ["https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
+created: "2026-11-21T05:03:04Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

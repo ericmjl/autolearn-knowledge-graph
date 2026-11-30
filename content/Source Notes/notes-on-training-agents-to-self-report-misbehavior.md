@@ -5,6 +5,8 @@ raw: "training-agents-to-self-report-misbehavior"
 url: "https://alignment.openai.com/self-incrimination/"
 created_at: "2026-11-27T04:03:09Z"
 updated_at: "2026-11-27T04:03:09Z"
+created: "2026-11-27T04:03:09Z"
+date: "2026-11-27"
 ---
 - Archived full text: [[training-agents-to-self-report-misbehavior|Full archived text, with credits]]
 - Link: <https://alignment.openai.com/self-incrimination/>

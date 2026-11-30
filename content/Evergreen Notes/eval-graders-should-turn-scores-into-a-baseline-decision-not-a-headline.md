@@ -7,6 +7,8 @@ inputs: ["notes-on-what-we-learned-evaluating-an-llm-classifier-and-a-code-parse
 provenance_urls: ["https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["How should eval graders be designed to avoid failing correct work and passing wrong work at scale?"]
+created: "2026-11-25T00:01:57Z"
+date: "2026-11-25"
 ---
 Agent synthesis
 

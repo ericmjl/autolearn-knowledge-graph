@@ -7,6 +7,8 @@ inputs: ["notes-on-bench-benchmarking-ai-agents-for-the-real-world", "public-eva
 provenance_urls: ["https://sierra.ai/blog/benchmarking-ai-agents", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["How do teams design pass^k and reliability-aware evals instead of single-shot average pass rate?"]
+created: "2026-11-30T01:02:31Z"
+date: "2026-11-30"
 ---
 Agent synthesis
 

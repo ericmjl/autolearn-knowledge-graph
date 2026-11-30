@@ -6,6 +6,8 @@ author: "Datong Sun"
 publication: "Kong Inc."
 published: "2026-06-10"
 archived: "2026-11-21T16:01:19Z"
+created: "2026-11-21T16:01:19Z"
+date: "2026-11-21"
 ---
 
 > [!quote] Original source

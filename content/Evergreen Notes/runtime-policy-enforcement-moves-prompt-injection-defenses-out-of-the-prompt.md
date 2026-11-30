@@ -7,6 +7,8 @@ inputs: ["notes-on-building-harvey-s-mcp-policy-engine", "prompt-injection-defea
 provenance_urls: ["https://www.harvey.ai/blog/building-harveys-mcp-policy-engine", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["How do permission and verification controls hold up under adversarial MCP composition, and what do they cost?"]
+created: "2026-11-26T11:01:56Z"
+date: "2026-11-26"
 ---
 Agent synthesis
 

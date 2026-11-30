@@ -7,6 +7,8 @@ inputs: ["notes-on-how-to-evaluate-rag-faithfulness-with-llm-as-a-judge-langfuse
 provenance_urls: ["https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How can you verify that a grounded model actually used the retrieved context rather than blending it with prior knowledge?"]
+created: "2026-11-22T18:03:39Z"
+date: "2026-11-22"
 ---
 Agent synthesis
 

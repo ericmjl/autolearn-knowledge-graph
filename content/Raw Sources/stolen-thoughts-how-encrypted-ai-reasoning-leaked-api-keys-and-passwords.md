@@ -6,6 +6,8 @@ author: "Guy Barnhart-Magen"
 publication: "Profero | Rapid-IR"
 published: "2026-08-13"
 archived: "2026-11-22T01:02:20Z"
+created: "2026-11-22T01:02:20Z"
+date: "2026-11-22"
 ---
 
 > [!quote] Original source

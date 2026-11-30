@@ -5,6 +5,8 @@ raw: "more-agents-more-samples-or-more-thinking-untangling-coordination-ensembli
 url: "https://arxiv.org/html/2611.17610v1"
 created_at: "2026-11-29T00:03:17Z"
 updated_at: "2026-11-29T00:03:17Z"
+created: "2026-11-29T00:03:17Z"
+date: "2026-11-29"
 ---
 - Archived full text: [[more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2611.17610v1>

@@ -5,6 +5,8 @@ raw: "how-to-evaluate-rag-faithfulness-with-llm-as-a-judge-langfuse"
 url: "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation"
 created_at: "2026-11-22T18:01:08Z"
 updated_at: "2026-11-22T18:01:08Z"
+created: "2026-11-22T18:01:08Z"
+date: "2026-11-22"
 ---
 - Archived full text: [[how-to-evaluate-rag-faithfulness-with-llm-as-a-judge-langfuse|Full archived text, with credits]]
 - Link: <https://langfuse.com/resources/engineering/rag-faithfulness-evaluation>

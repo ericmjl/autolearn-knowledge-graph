@@ -6,6 +6,8 @@ updated_at: "2026-11-21T03:02:25Z"
 inputs: ["notes-on-llm-wiki-pattern-andrej-karpathy", "notes-on-your-ai-product-needs-evals-hamel-husain"]
 provenance_urls: ["https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f", "https://hamel.dev/blog/posts/evals/"]
 refutation_status: "untested"
+created: "2026-11-21T03:02:25Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

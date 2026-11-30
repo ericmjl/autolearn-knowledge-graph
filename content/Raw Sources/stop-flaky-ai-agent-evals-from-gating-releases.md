@@ -6,6 +6,8 @@ author: "Make Your Agent (no individual author named)"
 publication: "Make Your Agent"
 published: "2026-11-09"
 archived: "2026-11-25T01:00:47Z"
+created: "2026-11-25T01:00:47Z"
+date: "2026-11-25"
 ---
 
 > [!quote] Original source

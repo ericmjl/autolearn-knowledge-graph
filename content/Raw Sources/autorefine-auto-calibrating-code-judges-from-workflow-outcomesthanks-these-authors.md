@@ -6,6 +6,8 @@ author: "Shervin Shahidi Affiliation Meta Platforms shervin com"
 publication: "arXiv"
 published: "2026-01-31"
 archived: "2026-11-27T00:02:05Z"
+created: "2026-11-27T00:02:05Z"
+date: "2026-11-27"
 ---
 
 > [!quote] Original source

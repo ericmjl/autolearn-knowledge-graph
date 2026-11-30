@@ -6,6 +6,8 @@ author: "Chase W Hughes"
 publication: "Stackoverflow"
 published: "2026-10-08"
 archived: "2026-11-28T01:00:56Z"
+created: "2026-11-28T01:00:56Z"
+date: "2026-11-28"
 ---
 
 > [!quote] Original source

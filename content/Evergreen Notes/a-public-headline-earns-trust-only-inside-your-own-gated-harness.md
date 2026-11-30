@@ -7,6 +7,8 @@ inputs: ["notes-on-agent-evaluation-readiness-checklist", "public-eval-headlines
 provenance_urls: ["https://www.langchain.com/blog/agent-evaluation-readiness-checklist", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["What gates should a small internal eval harness run before trusting a public benchmark headline, beyond pass^k and raw error analysis?"]
+created: "2026-11-25T18:07:18Z"
+date: "2026-11-25"
 ---
 Agent synthesis
 

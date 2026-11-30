@@ -5,6 +5,8 @@ raw: "from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-c
 url: "https://arxiv.org/html/2610.22987v1"
 created_at: "2026-11-29T07:01:27Z"
 updated_at: "2026-11-29T07:01:27Z"
+created: "2026-11-29T07:01:27Z"
+date: "2026-11-29"
 ---
 - Archived full text: [[from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2610.22987v1>

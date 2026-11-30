@@ -6,6 +6,8 @@ author: "Ratko Nikolić"
 publication: "The Knowledge Layer"
 published: "2026-10-06"
 archived: "2026-11-29T14:01:09Z"
+created: "2026-11-29T14:01:09Z"
+date: "2026-11-29"
 ---
 
 > [!quote] Original source

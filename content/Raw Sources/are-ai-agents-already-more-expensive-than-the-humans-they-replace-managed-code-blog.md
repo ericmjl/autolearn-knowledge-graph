@@ -6,6 +6,8 @@ author: "Konstantin Semenenko"
 publication: "Managed Code"
 published: "2026-07-08"
 archived: "2026-11-22T19:00:51Z"
+created: "2026-11-22T19:00:51Z"
+date: "2026-11-22"
 ---
 
 > [!quote] Original source

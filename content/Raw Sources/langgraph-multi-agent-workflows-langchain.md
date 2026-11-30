@@ -6,6 +6,8 @@ author: "LangChain"
 publication: "LangChain Blog"
 published: "2024-01-23"
 archived: "2026-11-21T03:02:23Z"
+created: "2026-07-30T06:45:00Z"
+date: "2026-07-30"
 ---
 
 > [!quote] Original source

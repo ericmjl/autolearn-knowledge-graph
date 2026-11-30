@@ -7,6 +7,8 @@ inputs: ["notes-on-ai-agent-evaluations-task-suites-and-pass-criteria", "product
 provenance_urls: ["https://levystreet.com/engineering/ai-agent-evaluations/", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
 answers_questions: ["How do product teams structure holdout sets and task-specific eval suites to avoid agent overfitting, and what cadence keeps them honest?"]
+created: "2026-11-25T16:02:02Z"
+date: "2026-11-25"
 ---
 Agent synthesis
 

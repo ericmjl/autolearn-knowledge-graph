@@ -5,6 +5,8 @@ raw: "verification-as-an-architectural-layer-for-llm-agents"
 url: "https://arxiv.org/html/2609.31937v1"
 created_at: "2026-11-29T12:02:09Z"
 updated_at: "2026-11-29T12:02:09Z"
+created: "2026-11-29T12:02:09Z"
+date: "2026-11-29"
 ---
 - Archived full text: [[verification-as-an-architectural-layer-for-llm-agents|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2609.31937v1>

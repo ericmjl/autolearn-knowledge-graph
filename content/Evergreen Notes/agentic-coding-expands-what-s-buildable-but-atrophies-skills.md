@@ -6,6 +6,8 @@ updated_at: "2026-11-21T03:02:24Z"
 inputs: ["notes-on-agentic-coding-is-a-trap-lars-faye", "notes-on-karpathy-on-coding-with-claude-and-leverage-x-post"]
 provenance_urls: ["https://larsfaye.com/articles/agentic-coding-is-a-trap", "https://x.com/karpathy/status/2015883857489522876"]
 refutation_status: "untested"
+created: "2026-11-21T03:02:24Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

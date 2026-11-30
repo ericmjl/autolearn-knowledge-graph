@@ -6,6 +6,8 @@ author: "Ranjan Kumar"
 publication: "ranjankumar.in"
 published: "2026-04-20"
 archived: "2026-11-27T15:01:24Z"
+created: "2026-11-27T15:01:24Z"
+date: "2026-11-27"
 ---
 
 > [!quote] Original source

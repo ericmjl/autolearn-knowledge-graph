@@ -7,6 +7,8 @@ inputs: ["notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor", 
 provenance_urls: ["https://cursor.com/blog/reward-hacking-coding-benchmarks", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["How do transcript audits catch reward hacking without false positives, and what does that cost?"]
+created: "2026-11-22T00:04:06Z"
+date: "2026-11-22"
 ---
 Agent synthesis
 

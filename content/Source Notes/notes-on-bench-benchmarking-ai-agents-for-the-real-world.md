@@ -5,6 +5,8 @@ raw: "bench-benchmarking-ai-agents-for-the-real-world"
 url: "https://sierra.ai/blog/benchmarking-ai-agents"
 created_at: "2026-11-30T01:01:53Z"
 updated_at: "2026-11-30T01:01:53Z"
+created: "2026-11-30T01:01:53Z"
+date: "2026-11-30"
 ---
 - Archived full text: [[bench-benchmarking-ai-agents-for-the-real-world|Full archived text, with credits]]
 - Link: <https://sierra.ai/blog/benchmarking-ai-agents>

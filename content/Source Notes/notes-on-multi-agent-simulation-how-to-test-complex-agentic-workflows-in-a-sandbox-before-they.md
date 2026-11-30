@@ -5,6 +5,8 @@ raw: "multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-
 url: "https://agentswarms.fyi/blog/multi-agent-simulation-testing-agentic-workflows-sandbox"
 created_at: "2026-11-22T15:00:57Z"
 updated_at: "2026-11-22T15:00:57Z"
+created: "2026-11-22T15:00:57Z"
+date: "2026-11-22"
 ---
 - Archived full text: [[multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they|Full archived text, with credits]]
 - Link: <https://agentswarms.fyi/blog/multi-agent-simulation-testing-agentic-workflows-sandbox>

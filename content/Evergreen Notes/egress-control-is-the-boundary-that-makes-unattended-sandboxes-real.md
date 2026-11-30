@@ -7,6 +7,8 @@ inputs: ["notes-on-agent-sandbox-egress-control-outbound-allow-listing-blaxel", 
 provenance_urls: ["https://blaxel.ai/blog/sandbox-egress-control-outbound-allow-listing", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["What does a real sandbox for unattended coding agents look like beyond containers, and what network/credential controls are needed?"]
+created: "2026-11-22T21:01:50Z"
+date: "2026-11-22"
 ---
 Agent synthesis
 

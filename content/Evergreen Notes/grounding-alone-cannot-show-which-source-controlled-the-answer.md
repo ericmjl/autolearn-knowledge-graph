@@ -7,6 +7,8 @@ inputs: ["notes-on-does-rag-know-when-retrieval-is-wrong-diagnosing-context-comp
 provenance_urls: ["https://arxiv.org/html/2605.14473v4", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How can a system detect that a model misread retrieved context after grounding?"]
+created: "2026-11-26T10:02:35Z"
+date: "2026-11-26"
 ---
 Agent synthesis
 

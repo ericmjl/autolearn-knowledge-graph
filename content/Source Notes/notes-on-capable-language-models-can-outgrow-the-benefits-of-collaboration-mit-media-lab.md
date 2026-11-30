@@ -5,6 +5,8 @@ raw: "capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-medi
 url: "https://www.media.mit.edu/publications/capable-language-models-can-outgrow-the-benefits-of-collaboration/"
 created_at: "2026-11-29T01:01:48Z"
 updated_at: "2026-11-29T01:01:48Z"
+created: "2026-11-29T01:01:48Z"
+date: "2026-11-29"
 ---
 - Archived full text: [[capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab|Full archived text, with credits]]
 - Link: <https://www.media.mit.edu/publications/capable-language-models-can-outgrow-the-benefits-of-collaboration/>

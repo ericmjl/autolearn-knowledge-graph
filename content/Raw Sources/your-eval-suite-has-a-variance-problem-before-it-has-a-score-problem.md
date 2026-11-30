@@ -6,6 +6,8 @@ author: "Vectory (no individual author named)"
 publication: "Vectory"
 published: "2026-09-07"
 archived: "2026-11-21T23:02:56Z"
+created: "2026-11-21T23:02:56Z"
+date: "2026-11-21"
 ---
 
 > [!quote] Original source

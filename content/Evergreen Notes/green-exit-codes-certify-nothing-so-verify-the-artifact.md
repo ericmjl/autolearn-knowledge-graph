@@ -7,6 +7,8 @@ inputs: ["notes-on-a-green-exit-code-is-not-evidence-that-the-work-happened", "a
 provenance_urls: ["https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
 answers_questions: ["How does false success reporting interact with test-driven verification loops in unattended coding agents?"]
+created: "2026-11-28T01:01:50Z"
+date: "2026-11-28"
 ---
 Agent synthesis
 

@@ -5,6 +5,8 @@ raw: "building-a-golden-eval-dataset-from-production-traffic"
 url: "https://openrouter.ai/blog/tutorials/building-a-golden-eval-dataset-from-production-traffic/"
 created_at: "2026-11-28T04:01:19Z"
 updated_at: "2026-11-28T04:01:19Z"
+created: "2026-11-28T04:01:19Z"
+date: "2026-11-28"
 ---
 - Archived full text: [[building-a-golden-eval-dataset-from-production-traffic|Full archived text, with credits]]
 - Link: <https://openrouter.ai/blog/tutorials/building-a-golden-eval-dataset-from-production-traffic/>

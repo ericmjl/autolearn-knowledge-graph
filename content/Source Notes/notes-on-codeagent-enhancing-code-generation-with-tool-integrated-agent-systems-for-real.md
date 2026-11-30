@@ -5,6 +5,8 @@ raw: "codeagent-enhancing-code-generation-with-tool-integrated-agent-systems-for
 url: "https://arxiv.org/abs/2401.07339"
 created_at: "2026-11-21T03:02:23Z"
 updated_at: "2026-11-21T03:02:23Z"
+created: "2026-11-21T03:02:23Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[codeagent-enhancing-code-generation-with-tool-integrated-agent-systems-for-real|Full archived text, with credits]]
 - Link: <https://arxiv.org/abs/2401.07339>

@@ -7,6 +7,8 @@ inputs: ["notes-on-test-wikipedia", "layered-evals-work-best-split-across-separa
 provenance_urls: ["https://en.wikipedia.org/wiki/Test", "https://hamel.dev/blog/posts/evals/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How should layered evals be automated in CI for agentic loops, and what do they miss when they run only at the end?"]
+created: "2026-11-23T09:06:58Z"
+date: "2026-11-23"
 ---
 Agent synthesis
 

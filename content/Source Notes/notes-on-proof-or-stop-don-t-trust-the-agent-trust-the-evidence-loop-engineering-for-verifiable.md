@@ -5,6 +5,8 @@ raw: "proof-or-stop-don-t-trust-the-agent-trust-the-evidence-loop-engineering-fo
 url: "https://arxiv.org/html/2607.14890v1"
 created_at: "2026-11-28T02:02:23Z"
 updated_at: "2026-11-28T02:02:23Z"
+created: "2026-11-28T02:02:23Z"
+date: "2026-11-28"
 ---
 - Archived full text: [[proof-or-stop-don-t-trust-the-agent-trust-the-evidence-loop-engineering-for-verifiable|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2607.14890v1>

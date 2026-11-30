@@ -7,6 +7,8 @@ inputs: ["notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fidd
 provenance_urls: ["https://www.fiddler.ai/blog/llm-routers-cost-vs-quality", "https://www.langchain.com/blog/switchyard-agent-routing-benchmark", "https://managed-code.com/blog-post/are-ai-agents-more-expensive-than-humans", "https://larsfaye.com/articles/agentic-coding-is-a-trap", "https://blog.anthropic.com/building-effective-agents", "https://www.orcarouter.ai/blog/auto-router"]
 refutation_status: "untested"
 answers_questions: ["How does the judge tax in model routing change as models converge in price?"]
+created: "2026-11-29T10:01:55Z"
+date: "2026-11-29"
 ---
 Agent synthesis
 

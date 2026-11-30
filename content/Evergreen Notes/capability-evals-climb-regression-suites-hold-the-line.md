@@ -7,6 +7,8 @@ inputs: ["notes-on-demystifying-evals-for-ai-agents", "layered-evals-work-best-s
 provenance_urls: ["https://www.anthropic.com/research/demystifying-evals-for-ai-agents", "https://hamel.dev/blog/posts/evals/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How do teams implement layered evals split across separate calls in practice, and what does that look like for eval cadence?"]
+created: "2026-11-21T13:03:16Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

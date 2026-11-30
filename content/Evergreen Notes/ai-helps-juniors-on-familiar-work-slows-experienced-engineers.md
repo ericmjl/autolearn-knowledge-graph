@@ -7,6 +7,8 @@ inputs: ["notes-on-measuring-the-impact-of-early-2025-ai-on-experienced-open-sou
 provenance_urls: ["https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/", "https://www.anthropic.com/research/AI-assistance-coding-skills", "https://larsfaye.com/articles/agentic-coding-is-a-trap", "https://x.com/karpathy/status/2015883857489522876"]
 refutation_status: "untested"
 answers_questions: ["Does the skill-atrophy effect from AI delegation hold for experienced engineers, or is it concentrated in juniors?"]
+created: "2026-11-29T05:02:15Z"
+date: "2026-11-29"
 ---
 Agent synthesis
 

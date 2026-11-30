@@ -5,6 +5,8 @@ raw: "the-agent-access-model"
 url: "https://blog.cloudflare.com/the-agent-access-model"
 created_at: "2026-11-23T17:01:56Z"
 updated_at: "2026-11-23T17:01:56Z"
+created: "2026-11-23T17:01:56Z"
+date: "2026-11-23"
 ---
 - Archived full text: [[the-agent-access-model|Full archived text, with credits]]
 - Link: <https://blog.cloudflare.com/the-agent-access-model>

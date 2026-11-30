@@ -5,6 +5,8 @@ raw: "skill-atrophy-when-ai-reliance-erodes-developer-capability-agentpatterns-a
 url: "https://agentpatterns.ai/human/skill-atrophy/"
 created_at: "2026-11-23T20:02:00Z"
 updated_at: "2026-11-23T20:02:00Z"
+created: "2026-11-23T20:02:00Z"
+date: "2026-11-23"
 ---
 - Archived full text: [[skill-atrophy-when-ai-reliance-erodes-developer-capability-agentpatterns-ai|Full archived text, with credits]]
 - Link: <https://agentpatterns.ai/human/skill-atrophy/>

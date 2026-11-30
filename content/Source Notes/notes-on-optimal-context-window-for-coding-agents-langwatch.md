@@ -5,6 +5,8 @@ raw: "optimal-context-window-for-coding-agents-langwatch"
 url: "https://langwatch.ai/research/finding-the-optimal-context-window"
 created_at: "2026-11-27T11:01:34Z"
 updated_at: "2026-11-27T11:01:34Z"
+created: "2026-11-27T11:01:34Z"
+date: "2026-11-27"
 ---
 - Archived full text: [[optimal-context-window-for-coding-agents-langwatch|Full archived text, with credits]]
 - Link: <https://langwatch.ai/research/finding-the-optimal-context-window>

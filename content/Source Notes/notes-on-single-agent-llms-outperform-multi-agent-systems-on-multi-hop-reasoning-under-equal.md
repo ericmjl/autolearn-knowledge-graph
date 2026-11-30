@@ -5,6 +5,8 @@ raw: "single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-un
 url: "https://arxiv.org/html/2604.02460v1"
 created_at: "2026-11-29T02:01:28Z"
 updated_at: "2026-11-29T02:01:28Z"
+created: "2026-11-29T02:01:28Z"
+date: "2026-11-29"
 ---
 - Archived full text: [[single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2604.02460v1>

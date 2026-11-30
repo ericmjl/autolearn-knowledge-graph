@@ -5,6 +5,8 @@ raw: "agent-observability-the-complete-guide-for-2026-articles-braintrust"
 url: "https://www.braintrust.dev/articles/agent-observability-complete-guide-2026"
 created_at: "2026-11-28T10:01:03Z"
 updated_at: "2026-11-28T10:01:03Z"
+created: "2026-11-28T10:01:03Z"
+date: "2026-11-28"
 ---
 - Archived full text: [[agent-observability-the-complete-guide-for-2026-articles-braintrust|Full archived text, with credits]]
 - Link: <https://www.braintrust.dev/articles/agent-observability-complete-guide-2026>

@@ -7,6 +7,8 @@ inputs: ["notes-on-rag-wikipedia", "sufficiency-gates-not-relevance-scores-keep-
 provenance_urls: ["https://en.wikipedia.org/wiki/Rag", "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How well do sufficiency gates hold up on multi-hop retrieval, where no single passage contains the full answer?"]
+created: "2026-11-26T18:06:54Z"
+date: "2026-11-26"
 ---
 Agent synthesis
 

@@ -5,6 +5,8 @@ raw: "sure-rag-sufficiency-and-uncertainty-aware-evidence-verification-for-selec
 url: "https://arxiv.org/html/2605.03534v1"
 created_at: "2026-11-29T15:01:29Z"
 updated_at: "2026-11-29T15:01:29Z"
+created: "2026-11-29T15:01:29Z"
+date: "2026-11-29"
 ---
 - Archived full text: [[sure-rag-sufficiency-and-uncertainty-aware-evidence-verification-for-selective-retrieval|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2605.03534v1>

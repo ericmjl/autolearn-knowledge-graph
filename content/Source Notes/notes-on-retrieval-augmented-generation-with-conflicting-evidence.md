@@ -5,6 +5,8 @@ raw: "retrieval-augmented-generation-with-conflicting-evidence"
 url: "https://www.alphaxiv.org/abs/2504.13079"
 created_at: "2026-11-29T08:01:20Z"
 updated_at: "2026-11-29T08:01:20Z"
+created: "2026-11-29T08:01:20Z"
+date: "2026-11-29"
 ---
 - Archived full text: [[retrieval-augmented-generation-with-conflicting-evidence|Full archived text, with credits]]
 - Link: <https://www.alphaxiv.org/abs/2504.13079>

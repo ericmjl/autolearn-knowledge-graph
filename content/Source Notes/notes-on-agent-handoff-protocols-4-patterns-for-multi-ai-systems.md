@@ -5,6 +5,8 @@ raw: "agent-handoff-protocols-4-patterns-for-multi-ai-systems"
 url: "https://peppereffect.com/blog/agent-handoff-protocols"
 created_at: "2026-11-29T11:02:20Z"
 updated_at: "2026-11-29T11:02:20Z"
+created: "2026-11-29T11:02:20Z"
+date: "2026-11-29"
 ---
 - Archived full text: [[agent-handoff-protocols-4-patterns-for-multi-ai-systems|Full archived text, with credits]]
 - Link: <https://peppereffect.com/blog/agent-handoff-protocols>

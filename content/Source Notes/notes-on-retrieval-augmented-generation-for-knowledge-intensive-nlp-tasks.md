@@ -5,6 +5,8 @@ raw: "retrieval-augmented-generation-for-knowledge-intensive-nlp-tasks"
 url: "https://arxiv.org/abs/2005.11401"
 created_at: "2026-11-21T03:02:23Z"
 updated_at: "2026-11-21T03:02:23Z"
+created: "2026-11-21T03:02:23Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[retrieval-augmented-generation-for-knowledge-intensive-nlp-tasks|Full archived text, with credits]]
 - Link: <https://arxiv.org/abs/2005.11401>

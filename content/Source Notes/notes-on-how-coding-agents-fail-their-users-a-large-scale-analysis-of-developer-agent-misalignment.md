@@ -5,6 +5,8 @@ raw: "how-coding-agents-fail-their-users-a-large-scale-analysis-of-developer-age
 url: "https://arxiv.org/html/2605.29442v1"
 created_at: "2026-11-22T02:01:48Z"
 updated_at: "2026-11-22T02:01:48Z"
+created: "2026-11-22T02:01:48Z"
+date: "2026-11-22"
 ---
 - Archived full text: [[how-coding-agents-fail-their-users-a-large-scale-analysis-of-developer-agent-misalignment|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2605.29442v1>

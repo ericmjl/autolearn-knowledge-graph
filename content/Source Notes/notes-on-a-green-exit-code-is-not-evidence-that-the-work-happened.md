@@ -5,6 +5,8 @@ raw: "a-green-exit-code-is-not-evidence-that-the-work-happened"
 url: "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/"
 created_at: "2026-11-28T01:01:27Z"
 updated_at: "2026-11-28T01:01:27Z"
+created: "2026-11-28T01:01:27Z"
+date: "2026-11-28"
 ---
 - Archived full text: [[a-green-exit-code-is-not-evidence-that-the-work-happened|Full archived text, with credits]]
 - Link: <https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/>

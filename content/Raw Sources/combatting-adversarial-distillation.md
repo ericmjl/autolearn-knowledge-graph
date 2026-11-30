@@ -6,6 +6,8 @@ author: "OpenAI (no individual author named)"
 publication: "OpenAI"
 published: "2026-11-20"
 archived: "2026-11-25T14:01:08Z"
+created: "2026-11-25T14:01:08Z"
+date: "2026-11-25"
 ---
 
 > [!quote] Original source

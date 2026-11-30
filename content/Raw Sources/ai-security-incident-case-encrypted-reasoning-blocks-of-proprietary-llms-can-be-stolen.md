@@ -6,6 +6,8 @@ author: "NSFOCUS (no individual author named)"
 publication: "NSFOCUS"
 published: "2026-08-20"
 archived: "2026-11-21T13:20:48Z"
+created: "2026-11-21T13:20:48Z"
+date: "2026-11-21"
 ---
 
 > [!quote] Original source

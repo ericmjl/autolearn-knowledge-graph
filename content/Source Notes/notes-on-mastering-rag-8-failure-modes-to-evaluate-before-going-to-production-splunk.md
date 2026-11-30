@@ -5,6 +5,8 @@ raw: "mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splun
 url: "https://www.splunk.com/en_us/blog/artificial-intelligence/rag-failure-modes.html"
 created_at: "2026-11-25T15:01:40Z"
 updated_at: "2026-11-25T15:01:40Z"
+created: "2026-11-25T15:01:40Z"
+date: "2026-11-25"
 ---
 - Archived full text: [[mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk|Full archived text, with credits]]
 - Link: <https://www.splunk.com/en_us/blog/artificial-intelligence/rag-failure-modes.html>

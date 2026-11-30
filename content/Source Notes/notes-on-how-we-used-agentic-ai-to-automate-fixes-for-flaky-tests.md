@@ -5,6 +5,8 @@ raw: "how-we-used-agentic-ai-to-automate-fixes-for-flaky-tests"
 url: "https://konghq.com/blog/engineering/how-we-used-agentic-ai-to-fix-kong-gateways-flakiest-tests"
 created_at: "2026-11-21T16:02:28Z"
 updated_at: "2026-11-21T16:02:28Z"
+created: "2026-11-21T16:02:28Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[how-we-used-agentic-ai-to-automate-fixes-for-flaky-tests|Full archived text, with credits]]
 - Link: <https://konghq.com/blog/engineering/how-we-used-agentic-ai-to-fix-kong-gateways-flakiest-tests>

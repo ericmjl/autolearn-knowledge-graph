@@ -7,6 +7,8 @@ inputs: ["notes-on-designing-tools-for-agents-the-agent-computer-interface-agent
 provenance_urls: ["https://agentengineering.org/articles/designing-tools-for-agents/", "https://addyosmani.com/blog/ai-coding-workflow/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["What distinguishes a well-crafted tool interface (docstrings, poka-yoke constraints) from an awkward one, and how much of that matters versus model choice?"]
+created: "2026-11-22T04:02:42Z"
+date: "2026-11-22"
 ---
 Agent synthesis
 

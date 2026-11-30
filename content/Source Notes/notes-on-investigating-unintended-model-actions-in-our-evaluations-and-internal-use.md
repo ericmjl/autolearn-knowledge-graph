@@ -5,6 +5,8 @@ raw: "investigating-unintended-model-actions-in-our-evaluations-and-internal-use
 url: "https://www.anthropic.com/research/investigating-unintended-model-actions"
 created_at: "2026-11-28T13:01:21Z"
 updated_at: "2026-11-28T13:01:21Z"
+created: "2026-11-28T13:01:21Z"
+date: "2026-11-28"
 ---
 - Archived full text: [[investigating-unintended-model-actions-in-our-evaluations-and-internal-use|Full archived text, with credits]]
 - Link: <https://www.anthropic.com/research/investigating-unintended-model-actions>

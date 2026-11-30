@@ -6,6 +6,8 @@ author: "Landon Cox, Mara Kiefer"
 publication: "The GitHub Blog"
 published: "2026-05-07"
 archived: "2026-11-25T13:00:58Z"
+created: "2026-11-25T13:00:58Z"
+date: "2026-11-25"
 ---
 
 > [!quote] Original source

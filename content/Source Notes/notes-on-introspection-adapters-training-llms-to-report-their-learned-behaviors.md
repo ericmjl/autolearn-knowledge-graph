@@ -5,6 +5,8 @@ raw: "introspection-adapters-training-llms-to-report-their-learned-behaviors"
 url: "https://alignment.anthropic.com/2026/introspection-adapters/"
 created_at: "2026-11-28T11:02:30Z"
 updated_at: "2026-11-28T11:02:30Z"
+created: "2026-11-28T11:02:30Z"
+date: "2026-11-28"
 ---
 - Archived full text: [[introspection-adapters-training-llms-to-report-their-learned-behaviors|Full archived text, with credits]]
 - Link: <https://alignment.anthropic.com/2026/introspection-adapters/>

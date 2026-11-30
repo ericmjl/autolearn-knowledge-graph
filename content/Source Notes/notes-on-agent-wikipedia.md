@@ -5,6 +5,8 @@ raw: "agent-wikipedia"
 url: "https://en.wikipedia.org/wiki/Agent"
 created_at: "2026-11-22T09:02:40Z"
 updated_at: "2026-11-22T09:02:40Z"
+created: "2026-11-22T09:02:40Z"
+date: "2026-11-22"
 ---
 - Archived full text: [[agent-wikipedia|Full archived text, with credits]]
 - Link: <https://en.wikipedia.org/wiki/Agent>

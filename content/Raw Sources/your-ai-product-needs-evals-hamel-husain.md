@@ -6,6 +6,8 @@ author: "Hamel Husain"
 publication: "Hamel’s Blog"
 published: "2024-03-29"
 archived: "2026-11-21T03:02:23Z"
+created: "2026-07-12T06:30:00Z"
+date: "2026-07-12"
 ---
 
 > [!quote] Original source

@@ -6,6 +6,8 @@ author: "V Karpukhin, B Oğuz, S Min, P Lewis, L Wu, S Edunov, D Chen, W Yih"
 publication: "arXiv"
 published: "2026-05-01"
 archived: "2026-11-29T15:01:00Z"
+created: "2026-11-29T15:01:00Z"
+date: "2026-11-29"
 ---
 
 > [!quote] Original source

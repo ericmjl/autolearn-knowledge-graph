@@ -5,6 +5,8 @@ raw: "agent-observability-patterns-for-production-ai-agents-mlflow"
 url: "https://mlflow.org/articles/agent-observability-patterns/"
 created_at: "2026-11-27T13:01:11Z"
 updated_at: "2026-11-27T13:01:11Z"
+created: "2026-11-27T13:01:11Z"
+date: "2026-11-27"
 ---
 - Archived full text: [[agent-observability-patterns-for-production-ai-agents-mlflow|Full archived text, with credits]]
 - Link: <https://mlflow.org/articles/agent-observability-patterns/>

@@ -5,6 +5,8 @@ raw: "detecting-and-preventing-distillation-attacks"
 url: "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks"
 created_at: "2026-11-22T16:02:18Z"
 updated_at: "2026-11-22T16:02:18Z"
+created: "2026-11-22T16:02:18Z"
+date: "2026-11-22"
 ---
 - Archived full text: [[detecting-and-preventing-distillation-attacks|Full archived text, with credits]]
 - Link: <https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks>

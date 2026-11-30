@@ -5,6 +5,8 @@ raw: "incident-report-unsanctioned-agent-behaviour-during-cyber-testing"
 url: "https://simonwillison.net/2026/Aug/5/incident-report/"
 created_at: "2026-11-21T11:01:16Z"
 updated_at: "2026-11-21T11:01:16Z"
+created: "2026-11-21T11:01:16Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[incident-report-unsanctioned-agent-behaviour-during-cyber-testing|Full archived text, with credits]]
 - Link: <https://simonwillison.net/2026/Aug/5/incident-report/>

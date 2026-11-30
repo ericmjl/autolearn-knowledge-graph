@@ -7,6 +7,8 @@ inputs: ["notes-on-building-a-least-privilege-ai-agent-gateway-for-infrastructur
 provenance_urls: ["https://www.infoq.com/articles/building-ai-agent-gateway-mcp/", "https://martinfowler.com/articles/agentic-ai-security.html", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["What does a staged MCP workflow with per-stage least privilege look like in deployed practice?"]
+created: "2026-11-25T06:02:20Z"
+date: "2026-11-25"
 ---
 Agent synthesis
 

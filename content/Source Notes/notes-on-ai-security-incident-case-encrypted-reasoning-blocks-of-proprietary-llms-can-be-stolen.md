@@ -5,6 +5,8 @@ raw: "ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-c
 url: "https://nsfocusglobal.com/ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen-via-cross-model-replay/"
 created_at: "2026-11-21T13:21:45Z"
 updated_at: "2026-11-21T13:21:45Z"
+created: "2026-11-21T13:21:45Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen|Full archived text, with credits]]
 - Link: <https://nsfocusglobal.com/ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen-via-cross-model-replay/>

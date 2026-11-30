@@ -7,6 +7,8 @@ inputs: ["notes-on-sure-rag-sufficiency-and-uncertainty-aware-evidence-verificat
 provenance_urls: ["https://arxiv.org/html/2605.03534v1", "https://en.wikipedia.org/wiki/Rag", "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How do you build a multi-hop union-level sufficiency gold set that avoids atomic-question benchmark traps?"]
+created: "2026-11-29T15:02:03Z"
+date: "2026-11-29"
 ---
 Agent synthesis
 

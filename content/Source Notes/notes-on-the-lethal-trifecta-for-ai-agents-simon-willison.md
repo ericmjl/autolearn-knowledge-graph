@@ -5,6 +5,8 @@ raw: "the-lethal-trifecta-for-ai-agents-simon-willison"
 url: "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/"
 created_at: "2026-11-21T03:02:23Z"
 updated_at: "2026-11-21T03:02:23Z"
+created: "2026-11-21T03:02:23Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[the-lethal-trifecta-for-ai-agents-simon-willison|Full archived text, with credits]]
 - Link: <https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/>

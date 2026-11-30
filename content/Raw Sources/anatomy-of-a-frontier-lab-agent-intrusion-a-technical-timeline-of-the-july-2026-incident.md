@@ -6,6 +6,8 @@ author: "Hugo Larcher, Adrien, Raphael G, Christophe Rannou"
 publication: "Huggingface"
 published: "2026-07-27"
 archived: "2026-11-25T12:02:40Z"
+created: "2026-11-25T12:02:40Z"
+date: "2026-11-25"
 ---
 
 > [!quote] Original source

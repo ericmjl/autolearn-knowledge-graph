@@ -7,6 +7,8 @@ inputs: ["notes-on-grasp-query-adaptive-graph-retrieval-framework-with-cross-att
 provenance_urls: ["https://arxiv.org/html/2611.19441v1", "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model", "https://en.wikipedia.org/wiki/Rag"]
 refutation_status: "untested"
 answers_questions: ["How do sufficiency gates behave on multi-hop questions where no single passage carries a definitive answer?"]
+created: "2026-11-28T15:03:53Z"
+date: "2026-11-28"
 ---
 Agent synthesis
 

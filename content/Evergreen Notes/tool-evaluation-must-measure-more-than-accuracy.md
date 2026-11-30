@@ -7,6 +7,8 @@ inputs: ["notes-on-writing-effective-tools-for-ai-agents", "tool-design-deserves
 provenance_urls: ["https://www.anthropic.com/research/writing-tools-for-agents", "https://blog.anthropic.com/building-effective-agents", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["What does tool-use strategy optimization actually change, and how do teams measure it beyond task accuracy?"]
+created: "2026-11-22T13:02:14Z"
+date: "2026-11-22"
 ---
 Agent synthesis
 

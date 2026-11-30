@@ -5,6 +5,8 @@ raw: "guard-stabilizing-recursive-self-improvement-with-regret-guidance"
 url: "https://arxiv.org/html/2611.23476v1"
 created_at: "2026-11-26T04:02:50Z"
 updated_at: "2026-11-26T04:02:50Z"
+created: "2026-11-26T04:02:50Z"
+date: "2026-11-26"
 ---
 - Archived full text: [[guard-stabilizing-recursive-self-improvement-with-regret-guidance|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2611.23476v1>

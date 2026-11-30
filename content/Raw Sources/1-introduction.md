@@ -6,6 +6,8 @@ author: "Jun Nie, Yonggang Zhang, Jun Song, Qianshu Cai, Dahai Yu, Yike Guo, Xin
 publication: "arXiv"
 published: "2026-01-31"
 archived: "2026-11-25T07:01:04Z"
+created: "2026-11-25T07:01:04Z"
+date: "2026-11-25"
 ---
 
 > [!quote] Original source

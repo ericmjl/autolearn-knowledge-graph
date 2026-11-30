@@ -7,6 +7,8 @@ inputs: ["notes-on-when-the-ai-agent-can-edit-the-evidence-workos", "cybersecuri
 provenance_urls: ["https://workos.com/blog/ai-agent-trace-tampering-audit-logs", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://www.infoq.com/articles/building-ai-agent-gateway-mcp/", "https://martinfowler.com/articles/agentic-ai-security.html", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["What do transcript audits measure well as a defense against reward hacking in open-ended cybersecurity evals, and what failure modes do they miss?"]
+created: "2026-11-25T10:03:57Z"
+date: "2026-11-25"
 ---
 Agent synthesis
 

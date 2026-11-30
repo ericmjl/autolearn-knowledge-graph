@@ -6,6 +6,8 @@ author: "Microsoft AI Red Team"
 publication: "Microsoft Security Blog"
 published: "2026-06-04"
 archived: "2026-11-28T06:00:59Z"
+created: "2026-11-28T06:00:59Z"
+date: "2026-11-28"
 ---
 
 > [!quote] Original source

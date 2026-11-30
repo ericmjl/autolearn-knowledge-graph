@@ -5,6 +5,8 @@ raw: "monitoring-and-discovering-reward-hacking-with-internal-representations-du
 url: "https://arxiv.org/html/2609.19101v2"
 created_at: "2026-11-22T20:01:42Z"
 updated_at: "2026-11-22T20:01:42Z"
+created: "2026-11-22T20:01:42Z"
+date: "2026-11-22"
 ---
 - Archived full text: [[monitoring-and-discovering-reward-hacking-with-internal-representations-during-llm|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2609.19101v2>

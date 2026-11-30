@@ -5,6 +5,8 @@ raw: "your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem"
 url: "https://vectoryai.com/blog/eval-variance-pass-at-k-and-suite-saturation/"
 created_at: "2026-11-21T23:04:17Z"
 updated_at: "2026-11-21T23:04:17Z"
+created: "2026-11-21T23:04:17Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem|Full archived text, with credits]]
 - Link: <https://vectoryai.com/blog/eval-variance-pass-at-k-and-suite-saturation/>

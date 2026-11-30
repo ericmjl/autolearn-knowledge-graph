@@ -5,6 +5,8 @@ raw: "uncovering-errors-in-ai-s-most-popular-benchmarks"
 url: "https://www.withbeaker.ai/blog/benchmark-defects-before-the-first-rollout"
 created_at: "2026-11-29T04:01:25Z"
 updated_at: "2026-11-29T04:01:25Z"
+created: "2026-11-29T04:01:25Z"
+date: "2026-11-29"
 ---
 - Archived full text: [[uncovering-errors-in-ai-s-most-popular-benchmarks|Full archived text, with credits]]
 - Link: <https://www.withbeaker.ai/blog/benchmark-defects-before-the-first-rollout>

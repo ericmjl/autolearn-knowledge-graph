@@ -6,6 +6,8 @@ author: "Keshav Shenoy April , Abhay Sheshadri, Soren Mindermann Jack Lindsey, S
 publication: "alignment.anthropic.com"
 published: "2026-04-28"
 archived: "2026-11-28T11:01:18Z"
+created: "2026-11-28T11:01:18Z"
+date: "2026-11-28"
 ---
 
 > [!quote] Original source

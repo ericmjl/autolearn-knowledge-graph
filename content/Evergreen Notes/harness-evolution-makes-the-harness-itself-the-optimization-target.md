@@ -6,6 +6,8 @@ updated_at: "2026-11-21T08:03:13Z"
 inputs: ["notes-on-harness-engineering-for-self-improvement", "self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models", "cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure"]
 provenance_urls: ["https://lilianweng.github.io/posts/2026-07-04-harness/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
+created: "2026-11-21T08:03:13Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

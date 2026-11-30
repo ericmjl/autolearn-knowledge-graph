@@ -7,6 +7,8 @@ inputs: ["notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk
 provenance_urls: ["https://www.splunk.com/en_us/blog/artificial-intelligence/multi-agent-system-failures.html", "https://blog.langchain.dev/langgraph-multi-agent-workflows/", "https://en.wikipedia.org/wiki/Multi-agent_system"]
 refutation_status: "untested"
 answers_questions: ["What are the failure modes of focused multi-agent graphs compared to tool-heavy monoliths, and how do you verify them?"]
+created: "2026-11-25T09:03:36Z"
+date: "2026-11-25"
 ---
 Agent synthesis
 

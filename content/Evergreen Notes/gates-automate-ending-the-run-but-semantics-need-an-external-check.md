@@ -7,6 +7,8 @@ inputs: ["notes-on-verification-as-an-architectural-layer-for-llm-agents", "gree
 provenance_urls: ["https://arxiv.org/html/2609.31937v1", "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
 answers_questions: ["Can artifact-side success checks be fully automated, or does distinguishing real success from zero-effect success ultimately require human review?"]
+created: "2026-11-29T12:03:05Z"
+date: "2026-11-29"
 ---
 Agent synthesis
 

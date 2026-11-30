@@ -5,6 +5,8 @@ raw: "paper-page-trace-a-unified-rollout-budget-allocation-framework-for-efficie
 url: "https://huggingface.co/papers/2606.11119"
 created_at: "2026-11-27T06:02:01Z"
 updated_at: "2026-11-27T06:02:01Z"
+created: "2026-11-27T06:02:01Z"
+date: "2026-11-27"
 ---
 - Archived full text: [[paper-page-trace-a-unified-rollout-budget-allocation-framework-for-efficient-agentic|Full archived text, with credits]]
 - Link: <https://huggingface.co/papers/2606.11119>

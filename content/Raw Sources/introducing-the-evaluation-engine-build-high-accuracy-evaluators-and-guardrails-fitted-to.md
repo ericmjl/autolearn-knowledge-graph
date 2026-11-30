@@ -6,6 +6,8 @@ author: "Paul Lacey, Pratik Bhavsar"
 publication: "Splunk"
 published: "2026-11-10"
 archived: "2026-11-23T03:01:18Z"
+created: "2026-11-23T03:01:18Z"
+date: "2026-11-23"
 ---
 
 > [!quote] Original source

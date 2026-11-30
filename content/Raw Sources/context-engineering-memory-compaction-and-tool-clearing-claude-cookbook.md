@@ -6,6 +6,8 @@ author: "Claude Cookbook (no individual author named)"
 publication: "Claude Cookbook"
 published: "2025-06-27"
 archived: "2026-11-25T08:01:53Z"
+created: "2026-11-25T08:01:53Z"
+date: "2026-11-25"
 ---
 
 > [!quote] Original source

@@ -5,6 +5,8 @@ raw: "self-and-other-labels-induce-bidirectional-bias-in-llm-judges"
 url: "https://aclanthology.org/2026.findings-emnlp.1571/"
 created_at: "2026-11-28T14:01:24Z"
 updated_at: "2026-11-28T14:01:24Z"
+created: "2026-11-28T14:01:24Z"
+date: "2026-11-28"
 ---
 - Archived full text: [[self-and-other-labels-induce-bidirectional-bias-in-llm-judges|Full archived text, with credits]]
 - Link: <https://aclanthology.org/2026.findings-emnlp.1571/>

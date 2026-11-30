@@ -7,6 +7,8 @@ inputs: ["notes-on-single-agent-llms-outperform-multi-agent-systems-on-multi-hop
 provenance_urls: ["https://arxiv.org/html/2604.02460v1", "https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/", "https://blog.anthropic.com/building-effective-agents", "https://arxiv.org/abs/2407.01502", "https://www.media.mit.edu/publications/capable-language-models-can-outgrow-the-benefits-of-collaboration/"]
 refutation_status: "untested"
 answers_questions: ["How do practitioners measure the single-agent baseline capability-saturation threshold in practice, and when should a team add coordination?"]
+created: "2026-11-29T02:02:07Z"
+date: "2026-11-29"
 ---
 Agent synthesis
 

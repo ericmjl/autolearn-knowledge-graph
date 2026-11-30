@@ -5,6 +5,8 @@ raw: "context-rot-how-increasing-input-tokens-impacts-llm-performance"
 url: "https://www.trychroma.com/research/context-rot"
 created_at: "2026-11-21T20:01:56Z"
 updated_at: "2026-11-21T20:01:56Z"
+created: "2026-11-21T20:01:56Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[context-rot-how-increasing-input-tokens-impacts-llm-performance|Full archived text, with credits]]
 - Link: <https://www.trychroma.com/research/context-rot>

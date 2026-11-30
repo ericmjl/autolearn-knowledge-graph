@@ -5,6 +5,8 @@ raw: "verifier-harness-co-evolution-for-training-free-self-improvement-on-open-e
 url: "https://arxiv.org/html/2610.17609v1"
 created_at: "2026-11-28T05:01:44Z"
 updated_at: "2026-11-28T05:01:44Z"
+created: "2026-11-28T05:01:44Z"
+date: "2026-11-28"
 ---
 - Archived full text: [[verifier-harness-co-evolution-for-training-free-self-improvement-on-open-ended-tasks|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2610.17609v1>

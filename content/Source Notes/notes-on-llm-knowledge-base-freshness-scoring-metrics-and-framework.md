@@ -5,6 +5,8 @@ raw: "llm-knowledge-base-freshness-scoring-metrics-and-framework"
 url: "https://atlan.com/know/llm-knowledge-base-freshness-scoring/"
 created_at: "2026-11-23T22:01:52Z"
 updated_at: "2026-11-23T22:01:52Z"
+created: "2026-11-23T22:01:52Z"
+date: "2026-11-23"
 ---
 - Archived full text: [[llm-knowledge-base-freshness-scoring-metrics-and-framework|Full archived text, with credits]]
 - Link: <https://atlan.com/know/llm-knowledge-base-freshness-scoring/>

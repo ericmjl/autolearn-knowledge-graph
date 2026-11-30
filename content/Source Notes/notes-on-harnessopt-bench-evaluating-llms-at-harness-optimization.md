@@ -5,6 +5,8 @@ raw: "harnessopt-bench-evaluating-llms-at-harness-optimization"
 url: "https://arxiv.org/html/2608.06301v1"
 created_at: "2026-11-22T17:01:12Z"
 updated_at: "2026-11-22T17:01:12Z"
+created: "2026-11-22T17:01:12Z"
+date: "2026-11-22"
 ---
 - Archived full text: [[harnessopt-bench-evaluating-llms-at-harness-optimization|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2608.06301v1>

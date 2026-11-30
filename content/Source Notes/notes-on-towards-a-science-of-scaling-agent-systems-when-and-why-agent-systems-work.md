@@ -5,6 +5,8 @@ raw: "towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work
 url: "https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/"
 created_at: "2026-11-28T08:01:24Z"
 updated_at: "2026-11-28T08:01:24Z"
+created: "2026-11-28T08:01:24Z"
+date: "2026-11-28"
 ---
 - Archived full text: [[towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work|Full archived text, with credits]]
 - Link: <https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/>

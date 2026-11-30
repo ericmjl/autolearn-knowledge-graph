@@ -6,6 +6,8 @@ author: "Pydantic Docs (no individual author named)"
 publication: "Pydantic Docs"
 published: "2025-01-01"
 archived: "2026-11-21T17:01:23Z"
+created: "2026-11-21T17:01:23Z"
+date: "2026-11-21"
 ---
 
 > [!quote] Original source

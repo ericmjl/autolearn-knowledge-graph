@@ -5,6 +5,8 @@ raw: "how-to-use-decision-models-for-evals-hamel-s-blog"
 url: "https://hamel.dev/blog/posts/decision-model-evals/"
 created_at: "2026-11-21T07:01:28Z"
 updated_at: "2026-11-21T07:01:28Z"
+created: "2026-11-21T07:01:28Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[how-to-use-decision-models-for-evals-hamel-s-blog|Full archived text, with credits]]
 - Link: <https://hamel.dev/blog/posts/decision-model-evals/>

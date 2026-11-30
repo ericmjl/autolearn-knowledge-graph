@@ -6,6 +6,8 @@ author: "OpenRouter Blog (no individual author named)"
 publication: "OpenRouter Blog"
 published: "2026-09-30"
 archived: "2026-11-28T04:00:54Z"
+created: "2026-11-28T04:00:54Z"
+date: "2026-11-28"
 ---
 
 > [!quote] Original source

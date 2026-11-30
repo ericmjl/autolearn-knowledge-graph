@@ -5,6 +5,8 @@ raw: "building-effective-agents-anthropic"
 url: "https://blog.anthropic.com/building-effective-agents"
 created_at: "2026-11-21T03:02:23Z"
 updated_at: "2026-11-21T03:02:23Z"
+created: "2026-11-21T03:02:23Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[building-effective-agents-anthropic|Full archived text, with credits]]
 - Link: <https://blog.anthropic.com/building-effective-agents>

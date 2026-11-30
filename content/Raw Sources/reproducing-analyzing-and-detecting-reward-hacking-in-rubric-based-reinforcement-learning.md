@@ -6,6 +6,8 @@ author: "Xuekang Wang † † thanks Equal contribution Affiliation Tsinghua Uni
 publication: "arXiv"
 published: "2026-01-31"
 archived: "2026-11-28T16:01:25Z"
+created: "2026-11-28T16:01:25Z"
+date: "2026-11-28"
 ---
 
 > [!quote] Original source

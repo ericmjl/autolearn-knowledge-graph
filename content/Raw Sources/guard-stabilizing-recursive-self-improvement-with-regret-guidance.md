@@ -6,6 +6,8 @@ author: "Minghe Zhang Affiliation Google Cloud Affiliation Equal contribution"
 publication: "arXiv"
 published: "2026-01-31"
 archived: "2026-11-26T04:01:47Z"
+created: "2026-11-26T04:01:47Z"
+date: "2026-11-26"
 ---
 
 > [!quote] Original source

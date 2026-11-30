@@ -6,6 +6,8 @@ author: "Andrej Karpathy"
 publication: "Gist"
 published: "2026-10-05"
 archived: "2026-11-21T03:02:23Z"
+created: "2026-07-12T07:00:00Z"
+date: "2026-07-12"
 ---
 
 > [!quote] Original source

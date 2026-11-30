@@ -6,6 +6,8 @@ updated_at: "2026-11-21T10:02:12Z"
 inputs: ["notes-on-stealing-reasoning-traces-from-proprietary-llm-apis", "compaction-summaries-recycle-instructions-into-trusted-state"]
 provenance_urls: ["https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/", "https://simonwillison.net/2026/Sep/17/compaction-summaries/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
+created: "2026-11-21T10:02:12Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

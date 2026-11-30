@@ -5,6 +5,8 @@ raw: "reward-hacking-is-swamping-model-intelligence-gains-cursor"
 url: "https://cursor.com/blog/reward-hacking-coding-benchmarks"
 created_at: "2026-11-22T00:02:16Z"
 updated_at: "2026-11-22T00:02:16Z"
+created: "2026-11-22T00:02:16Z"
+date: "2026-11-22"
 ---
 - Archived full text: [[reward-hacking-is-swamping-model-intelligence-gains-cursor|Full archived text, with credits]]
 - Link: <https://cursor.com/blog/reward-hacking-coding-benchmarks>

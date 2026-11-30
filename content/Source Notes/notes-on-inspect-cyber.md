@@ -5,6 +5,8 @@ raw: "inspect-cyber"
 url: "https://inspect.cyber.aisi.org.uk/configuration-validation.html"
 created_at: "2026-11-27T09:01:50Z"
 updated_at: "2026-11-27T09:01:50Z"
+created: "2026-11-27T09:01:50Z"
+date: "2026-11-27"
 ---
 - Archived full text: [[inspect-cyber|Full archived text, with credits]]
 - Link: <https://inspect.cyber.aisi.org.uk/configuration-validation.html>

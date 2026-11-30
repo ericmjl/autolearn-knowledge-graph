@@ -6,6 +6,8 @@ author: "Korny Sietsma Geek, Parent, Coder, Aussie living"
 publication: "martinfowler.com"
 published: "2025-10-28"
 archived: "2026-11-25T05:01:03Z"
+created: "2026-11-25T05:01:03Z"
+date: "2026-11-25"
 ---
 
 > [!quote] Original source

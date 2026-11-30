@@ -6,6 +6,8 @@ author: "Lars Faye"
 publication: "larsfaye.com"
 published: "2026-04-26"
 archived: "2026-11-21T03:02:23Z"
+created: "2026-07-12T07:00:00Z"
+date: "2026-07-12"
 ---
 
 > [!quote] Original source

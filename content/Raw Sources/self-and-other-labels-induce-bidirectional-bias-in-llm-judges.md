@@ -6,6 +6,8 @@ author: "Songeun Chae, Min Kim, Donghoon Jung, Seojin Choi, Seohyon Jung"
 publication: "ACL Anthology"
 published: "2026-10-28"
 archived: "2026-11-28T14:01:07Z"
+created: "2026-11-28T14:01:07Z"
+date: "2026-11-28"
 ---
 
 > [!quote] Original source

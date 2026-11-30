@@ -5,6 +5,8 @@ raw: "chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-
 url: "https://arxiv.org/abs/2201.11903"
 created_at: "2026-11-21T03:02:23Z"
 updated_at: "2026-11-21T03:02:23Z"
+created: "2026-11-21T03:02:23Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al|Full archived text, with credits]]
 - Link: <https://arxiv.org/abs/2201.11903>

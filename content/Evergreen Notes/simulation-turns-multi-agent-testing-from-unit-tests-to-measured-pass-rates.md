@@ -7,6 +7,8 @@ inputs: ["notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-
 provenance_urls: ["https://agentswarms.fyi/blog/multi-agent-simulation-testing-agentic-workflows-sandbox", "https://en.wikipedia.org/wiki/Multi-agent_system", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How do you design a sandboxed evaluation harness for redundant multi-agent systems when emergent drift is what you're testing for?"]
+created: "2026-11-22T15:01:18Z"
+date: "2026-11-22"
 ---
 Agent synthesis
 

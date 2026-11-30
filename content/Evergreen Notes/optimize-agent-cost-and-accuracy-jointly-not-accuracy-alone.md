@@ -6,6 +6,8 @@ updated_at: "2026-11-21T03:02:24Z"
 inputs: ["notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan", "notes-on-building-effective-agents-anthropic"]
 provenance_urls: ["https://arxiv.org/abs/2407.01502", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
+created: "2026-11-21T03:02:24Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

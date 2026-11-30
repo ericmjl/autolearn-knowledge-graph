@@ -6,6 +6,8 @@ author: "Lilian Weng"
 publication: "Lil'Log"
 published: "2024-11-28"
 archived: "2026-11-21T12:00:50Z"
+created: "2026-11-21T12:00:50Z"
+date: "2026-11-21"
 ---
 
 > [!quote] Original source

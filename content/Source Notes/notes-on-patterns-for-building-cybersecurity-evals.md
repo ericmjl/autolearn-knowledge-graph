@@ -5,6 +5,8 @@ raw: "patterns-for-building-cybersecurity-evals"
 url: "https://eugeneyan.com/writing/cybersecurity-evals"
 created_at: "2026-11-21T06:02:29Z"
 updated_at: "2026-11-21T06:02:29Z"
+created: "2026-11-21T06:02:29Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[patterns-for-building-cybersecurity-evals|Full archived text, with credits]]
 - Link: <https://eugeneyan.com/writing/cybersecurity-evals>

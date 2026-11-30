@@ -7,6 +7,8 @@ inputs: ["notes-on-quantifying-and-mitigating-self-preference-bias-of-llm-judges
 provenance_urls: ["https://arxiv.org/html/2604.22891v4", "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How should you choose and prompt the claim-extraction faithfulness judge, and does it still work when the judge is the same model family as the generator?"]
+created: "2026-11-29T03:02:24Z"
+date: "2026-11-29"
 ---
 Agent synthesis
 

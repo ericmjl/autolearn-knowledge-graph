@@ -5,6 +5,8 @@ raw: "scaling-test-time-compute-for-llm-agents"
 url: "https://arxiv.org/html/2506.12928v1"
 created_at: "2026-11-28T03:03:05Z"
 updated_at: "2026-11-28T03:03:05Z"
+created: "2026-11-28T03:03:05Z"
+date: "2026-11-28"
 ---
 - Archived full text: [[scaling-test-time-compute-for-llm-agents|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2506.12928v1>

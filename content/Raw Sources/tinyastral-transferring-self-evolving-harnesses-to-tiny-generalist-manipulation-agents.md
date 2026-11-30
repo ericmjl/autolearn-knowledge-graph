@@ -6,6 +6,8 @@ author: "Kehong Gong"
 publication: "arXiv"
 published: "2026-10-22"
 archived: "2026-11-27T10:01:01Z"
+created: "2026-11-27T10:01:01Z"
+date: "2026-11-27"
 ---
 
 > [!quote] Original source

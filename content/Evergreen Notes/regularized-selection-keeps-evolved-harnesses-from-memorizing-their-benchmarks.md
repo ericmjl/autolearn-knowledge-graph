@@ -7,6 +7,8 @@ inputs: ["notes-on-rrsi-regularized-recursive-self-improvement-of-agent-harnesse
 provenance_urls: ["https://arxiv.org/html/2609.24972v1", "https://lilianweng.github.io/posts/2026-07-04-harness/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["How do self-evolving harnesses avoid overfitting to their own eval signal beyond held-out splits?"]
+created: "2026-11-26T13:03:41Z"
+date: "2026-11-26"
 ---
 Agent synthesis
 

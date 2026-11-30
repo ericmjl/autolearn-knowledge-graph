@@ -5,6 +5,8 @@ raw: "task-specific-llm-evals-that-do-don-t-work"
 url: "https://eugeneyan.com/writing/evals/"
 created_at: "2026-11-23T05:02:32Z"
 updated_at: "2026-11-23T05:02:32Z"
+created: "2026-11-23T05:02:32Z"
+date: "2026-11-23"
 ---
 - Archived full text: [[task-specific-llm-evals-that-do-don-t-work|Full archived text, with credits]]
 - Link: <https://eugeneyan.com/writing/evals/>

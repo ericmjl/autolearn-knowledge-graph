@@ -5,6 +5,8 @@ raw: "securing-ai-agents-lessons-from-real-world-deployment"
 url: "https://www.uber.com/re/en/blog/securing-ai-agents/"
 created_at: "2026-11-27T12:01:36Z"
 updated_at: "2026-11-27T12:01:36Z"
+created: "2026-11-27T12:01:36Z"
+date: "2026-11-27"
 ---
 - Archived full text: [[securing-ai-agents-lessons-from-real-world-deployment|Full archived text, with credits]]
 - Link: <https://www.uber.com/re/en/blog/securing-ai-agents/>

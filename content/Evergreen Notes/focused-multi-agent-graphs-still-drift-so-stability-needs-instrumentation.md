@@ -7,6 +7,8 @@ inputs: ["notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent
 provenance_urls: ["https://arxiv.org/abs/2601.04170", "https://blog.langchain.dev/langgraph-multi-agent-workflows/", "https://en.wikipedia.org/wiki/Multi-agent_system", "https://arxiv.org/html/2505.24201v1"]
 refutation_status: "untested"
 answers_questions: ["What mechanisms keep multi-agent graphs from drifting into emergent dialects and protocol divergence as agents get stronger?", "How does protocol drift in multi-agent systems get detected or contained in production long-horizon runs?"]
+created: "2026-11-22T14:01:23Z"
+date: "2026-11-22"
 ---
 Agent synthesis
 

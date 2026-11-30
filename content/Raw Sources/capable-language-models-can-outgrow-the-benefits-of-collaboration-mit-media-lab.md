@@ -6,6 +6,8 @@ author: "Hae Won Park"
 publication: "MIT Media Lab"
 published: "2026-07-24"
 archived: "2026-11-29T01:01:16Z"
+created: "2026-11-29T01:01:16Z"
+date: "2026-11-29"
 ---
 
 > [!quote] Original source

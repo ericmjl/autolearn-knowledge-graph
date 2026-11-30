@@ -5,6 +5,8 @@ raw: "the-lifecycle-of-llm-as-a-judge-for-large-scale-recommendation-explanation
 url: "https://arxiv.org/html/2608.18300v3"
 created_at: "2026-11-27T01:01:21Z"
 updated_at: "2026-11-27T01:01:21Z"
+created: "2026-11-27T01:01:21Z"
+date: "2026-11-27"
 ---
 - Archived full text: [[the-lifecycle-of-llm-as-a-judge-for-large-scale-recommendation-explanations|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2608.18300v3>

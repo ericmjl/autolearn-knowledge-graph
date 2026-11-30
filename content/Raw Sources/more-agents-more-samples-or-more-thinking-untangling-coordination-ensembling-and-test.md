@@ -6,6 +6,8 @@ author: "Pace"
 publication: "arXiv"
 published: "2026-01-31"
 archived: "2026-11-29T00:01:48Z"
+created: "2026-11-29T00:01:48Z"
+date: "2026-11-29"
 ---
 
 > [!quote] Original source

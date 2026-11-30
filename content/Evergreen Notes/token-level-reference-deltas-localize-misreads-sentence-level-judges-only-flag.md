@@ -7,6 +7,8 @@ inputs: ["notes-on-cortex-token-level-hallucination-detection-in-rag-via-compara
 provenance_urls: ["https://arxiv.org/html/2606.31033v1", "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["When does sentence-level grounding judging beat or lose to single-pass answer-level judging for grounded RAG agents?"]
+created: "2026-11-21T19:03:33Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

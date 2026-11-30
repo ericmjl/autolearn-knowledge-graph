@@ -5,6 +5,8 @@ raw: "types-of-multi-agent-system-failures-7-common-failures-splunk"
 url: "https://www.splunk.com/en_us/blog/artificial-intelligence/multi-agent-system-failures.html"
 created_at: "2026-11-25T09:02:38Z"
 updated_at: "2026-11-25T09:02:38Z"
+created: "2026-11-25T09:02:38Z"
+date: "2026-11-25"
 ---
 - Archived full text: [[types-of-multi-agent-system-failures-7-common-failures-splunk|Full archived text, with credits]]
 - Link: <https://www.splunk.com/en_us/blog/artificial-intelligence/multi-agent-system-failures.html>

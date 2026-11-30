@@ -6,6 +6,8 @@ author: "Nicolas Lecomte"
 publication: "Blaxel"
 published: "2026-06-30"
 archived: "2026-11-22T21:00:47Z"
+created: "2026-11-22T21:00:47Z"
+date: "2026-11-22"
 ---
 
 > [!quote] Original source

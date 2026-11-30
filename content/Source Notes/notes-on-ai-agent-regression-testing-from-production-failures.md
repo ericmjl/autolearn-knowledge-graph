@@ -5,6 +5,8 @@ raw: "ai-agent-regression-testing-from-production-failures"
 url: "https://www.arthur.ai/column/regression-test-datasets-ai-agents-production-failures"
 created_at: "2026-11-27T02:01:14Z"
 updated_at: "2026-11-27T02:01:14Z"
+created: "2026-11-27T02:01:14Z"
+date: "2026-11-27"
 ---
 - Archived full text: [[ai-agent-regression-testing-from-production-failures|Full archived text, with credits]]
 - Link: <https://www.arthur.ai/column/regression-test-datasets-ai-agents-production-failures>

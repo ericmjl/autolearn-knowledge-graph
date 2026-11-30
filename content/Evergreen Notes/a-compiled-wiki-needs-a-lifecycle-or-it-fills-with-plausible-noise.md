@@ -7,6 +7,8 @@ inputs: ["notes-on-llm-wiki-v2-what-breaks-at-scale", "compiled-wiki-trades-per-
 provenance_urls: ["https://rohitghumare.com/blog/llm-wiki-v2/", "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation"]
 refutation_status: "untested"
 answers_questions: ["How does a compiled wiki stay current as sources change, and what breaks when the maintenance pass lags behind the source?"]
+created: "2026-11-28T12:01:56Z"
+date: "2026-11-28"
 ---
 Agent synthesis
 

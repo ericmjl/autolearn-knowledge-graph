@@ -7,6 +7,8 @@ inputs: ["notes-on-inspect-cyber-a-new-standard-for-agentic-cyber-evaluations-ai
 provenance_urls: ["https://www.aisi.gov.uk/blog/inspect-cyber", "https://simonwillison.net/2026/Aug/5/incident-report/", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["What do sandboxed cyber eval designs look like in practice, and how does the grader distinguish a contained attack from a live one?"]
+created: "2026-11-23T23:02:32Z"
+date: "2026-11-23"
 ---
 Agent synthesis
 

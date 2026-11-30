@@ -5,6 +5,8 @@ raw: "how-we-built-our-multi-agent-research-system"
 url: "https://www.anthropic.com/research/multi-agent-research-system"
 created_at: "2026-11-21T14:01:56Z"
 updated_at: "2026-11-21T14:01:56Z"
+created: "2026-11-21T14:01:56Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[how-we-built-our-multi-agent-research-system|Full archived text, with credits]]
 - Link: <https://www.anthropic.com/research/multi-agent-research-system>

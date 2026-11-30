@@ -5,6 +5,8 @@ raw: "openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed"
 url: "https://www.csoonline.com/article/4240662/openais-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed.html"
 created_at: "2026-11-23T02:01:11Z"
 updated_at: "2026-11-23T02:01:11Z"
+created: "2026-11-23T02:01:11Z"
+date: "2026-11-23"
 ---
 - Archived full text: [[openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed|Full archived text, with credits]]
 - Link: <https://www.csoonline.com/article/4240662/openais-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed.html>

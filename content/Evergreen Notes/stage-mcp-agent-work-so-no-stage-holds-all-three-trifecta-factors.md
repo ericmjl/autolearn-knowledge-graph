@@ -7,6 +7,8 @@ inputs: ["notes-on-agentic-ai-and-security", "mcp-tool-mixing-expands-capability
 provenance_urls: ["https://martinfowler.com/articles/agentic-ai-security.html", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["Beyond avoiding the lethal trifecta entirely, what practical mitigations work for agents that must combine private data access, untrusted content, and external communication?"]
+created: "2026-11-25T05:02:28Z"
+date: "2026-11-25"
 ---
 Agent synthesis
 

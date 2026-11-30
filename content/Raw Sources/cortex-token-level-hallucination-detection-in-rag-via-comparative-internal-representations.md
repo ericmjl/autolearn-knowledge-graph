@@ -6,6 +6,8 @@ author: "Kazuaki Furumai"
 publication: "arXiv"
 published: "2026-01-31"
 archived: "2026-11-21T19:01:16Z"
+created: "2026-11-21T19:01:16Z"
+date: "2026-11-21"
 ---
 
 > [!quote] Original source

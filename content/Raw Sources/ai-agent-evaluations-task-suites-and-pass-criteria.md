@@ -6,6 +6,8 @@ author: "Levy Street (no individual author named)"
 publication: "Levy Street"
 published: "2026-10-19"
 archived: "2026-11-25T16:01:18Z"
+created: "2026-11-25T16:01:18Z"
+date: "2026-11-25"
 ---
 
 > [!quote] Original source

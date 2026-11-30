@@ -6,6 +6,8 @@ author: "Hyojung Han Affiliation ThakiCloud"
 publication: "arXiv"
 published: "2026-11-08"
 archived: "2026-11-27T05:02:29Z"
+created: "2026-11-27T05:02:29Z"
+date: "2026-11-27"
 ---
 
 > [!quote] Original source

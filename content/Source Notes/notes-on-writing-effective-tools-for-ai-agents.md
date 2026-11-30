@@ -5,6 +5,8 @@ raw: "writing-effective-tools-for-ai-agents"
 url: "https://www.anthropic.com/research/writing-tools-for-agents"
 created_at: "2026-11-22T13:01:56Z"
 updated_at: "2026-11-22T13:01:56Z"
+created: "2026-11-22T13:01:56Z"
+date: "2026-11-22"
 ---
 - Archived full text: [[writing-effective-tools-for-ai-agents|Full archived text, with credits]]
 - Link: <https://www.anthropic.com/research/writing-tools-for-agents>

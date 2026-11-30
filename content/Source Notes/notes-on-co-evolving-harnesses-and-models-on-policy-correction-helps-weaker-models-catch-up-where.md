@@ -5,6 +5,8 @@ raw: "co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-
 url: "https://arxiv.org/html/2609.09134v1"
 created_at: "2026-11-28T17:02:04Z"
 updated_at: "2026-11-28T17:02:04Z"
+created: "2026-11-28T17:02:04Z"
+date: "2026-11-28"
 ---
 - Archived full text: [[co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2609.09134v1>

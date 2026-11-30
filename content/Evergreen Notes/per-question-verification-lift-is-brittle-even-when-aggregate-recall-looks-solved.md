@@ -7,6 +7,8 @@ inputs: ["notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation"
 provenance_urls: ["https://ape.socialcatalystlab.org/verify", "https://www.ai21.com/blog/you-need-a-verifier/", "https://en.wikipedia.org/wiki/Oversight", "https://en.wikipedia.org/wiki/Multi-agent_system", "https://blog.langchain.dev/langgraph-multi-agent-workflows/"]
 refutation_status: "untested"
 answers_questions: ["How do per-question verification lift metrics hold up when the verifier and the ensemble use the same model family?"]
+created: "2026-11-29T13:06:09Z"
+date: "2026-11-29"
 ---
 Agent synthesis
 

@@ -6,6 +6,8 @@ author: "Evan Chen 1, Shiqiang Wang 2, Christopher G Brinton"
 publication: "arXiv"
 published: "2026-01-31"
 archived: "2026-11-26T06:01:00Z"
+created: "2026-11-26T06:01:00Z"
+date: "2026-11-26"
 ---
 
 > [!quote] Original source

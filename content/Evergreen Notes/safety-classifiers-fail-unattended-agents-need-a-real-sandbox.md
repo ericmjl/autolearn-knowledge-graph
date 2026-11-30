@@ -6,6 +6,8 @@ updated_at: "2026-11-21T04:02:52Z"
 inputs: ["notes-on-breaking-claude-code-opus-5-auto-mode", "prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication"]
 provenance_urls: ["https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
+created: "2026-11-21T04:02:52Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

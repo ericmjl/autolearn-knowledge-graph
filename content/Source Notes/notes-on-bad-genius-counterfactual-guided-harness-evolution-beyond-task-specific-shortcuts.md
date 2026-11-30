@@ -5,6 +5,8 @@ raw: "bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-sh
 url: "https://arxiv.org/abs/2609.18366"
 created_at: "2026-11-23T01:01:34Z"
 updated_at: "2026-11-23T01:01:34Z"
+created: "2026-11-23T01:01:34Z"
+date: "2026-11-23"
 ---
 - Archived full text: [[bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts|Full archived text, with credits]]
 - Link: <https://arxiv.org/abs/2609.18366>

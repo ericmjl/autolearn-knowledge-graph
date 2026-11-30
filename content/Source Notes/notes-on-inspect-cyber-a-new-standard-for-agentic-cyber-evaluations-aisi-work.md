@@ -5,6 +5,8 @@ raw: "inspect-cyber-a-new-standard-for-agentic-cyber-evaluations-aisi-work"
 url: "https://www.aisi.gov.uk/blog/inspect-cyber"
 created_at: "2026-11-23T23:01:25Z"
 updated_at: "2026-11-23T23:01:25Z"
+created: "2026-11-23T23:01:25Z"
+date: "2026-11-23"
 ---
 - Archived full text: [[inspect-cyber-a-new-standard-for-agentic-cyber-evaluations-aisi-work|Full archived text, with credits]]
 - Link: <https://www.aisi.gov.uk/blog/inspect-cyber>

@@ -5,6 +5,8 @@ raw: "seeing-the-whole-elephant-a-benchmark-for-failure-attribution-in-llm-based
 url: "https://arxiv.org/html/2604.22708v1"
 created_at: "2026-11-26T07:01:17Z"
 updated_at: "2026-11-26T07:01:17Z"
+created: "2026-11-26T07:01:17Z"
+date: "2026-11-26"
 ---
 - Archived full text: [[seeing-the-whole-elephant-a-benchmark-for-failure-attribution-in-llm-based-multi-agent|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2604.22708v1>

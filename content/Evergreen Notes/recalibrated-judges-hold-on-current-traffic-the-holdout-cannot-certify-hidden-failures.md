@@ -7,6 +7,8 @@ inputs: ["notes-on-autorefine-auto-calibrating-code-judges-from-workflow-outcome
 provenance_urls: ["https://arxiv.org/html/2611.09291v1", "https://mlflow.org/articles/llm-judge-calibration/", "https://hamel.dev/blog/posts/decision-model-evals/", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
 answers_questions: ["Once a rare-failure calibration set is rebalanced, how do you recalibrate the judge and report the tuned threshold's uncertainty, and does the natural-distribution holdout fully de-risk the decision?"]
+created: "2026-11-27T00:04:45Z"
+date: "2026-11-27"
 ---
 Agent synthesis
 

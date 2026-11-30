@@ -5,6 +5,8 @@ raw: "improving-token-efficiency-in-github-agentic-workflows"
 url: "https://github.blog/ai-and-ml/github-copilot/improving-token-efficiency-in-github-agentic-workflows/"
 created_at: "2026-11-25T13:01:34Z"
 updated_at: "2026-11-25T13:01:34Z"
+created: "2026-11-25T13:01:34Z"
+date: "2026-11-25"
 ---
 - Archived full text: [[improving-token-efficiency-in-github-agentic-workflows|Full archived text, with credits]]
 - Link: <https://github.blog/ai-and-ml/github-copilot/improving-token-efficiency-in-github-agentic-workflows/>

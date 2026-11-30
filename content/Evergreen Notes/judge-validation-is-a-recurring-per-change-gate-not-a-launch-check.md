@@ -7,6 +7,8 @@ inputs: ["notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow", 
 provenance_urls: ["https://mlflow.org/articles/judge-consistency-llm/", "https://arxiv.org/html/2606.19544v1", "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model", "https://mlflow.org/articles/continuous-llm-evaluation/", "https://arxiv.org/html/2608.18300v3", "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/", "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"]
 refutation_status: "untested"
 answers_questions: ["How often should claim-level faithfulness judges be re-validated, and what specific triggers should start a re-validation?", "How do calibration loops for eval judges degrade over time as production agents drift, and what maintenance cadence do production teams use?", "When should a calibrated judge be re-validated after the generator, prompt distribution, or catalogue changes, and what signals should trigger re-calibration?"]
+created: "2026-11-26T01:01:57Z"
+date: "2026-11-26"
 ---
 Agent synthesis
 

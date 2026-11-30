@@ -6,6 +6,8 @@ author: "Kou Misaki"
 publication: "arXiv"
 published: "2024-08-06"
 archived: "2026-11-26T02:00:54Z"
+created: "2026-11-26T02:00:54Z"
+date: "2026-11-26"
 ---
 
 > [!quote] Original source

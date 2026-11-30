@@ -5,6 +5,8 @@ raw: "test-wikipedia"
 url: "https://en.wikipedia.org/wiki/Test"
 created_at: "2026-11-23T09:05:55Z"
 updated_at: "2026-11-23T09:05:55Z"
+created: "2026-11-23T09:05:55Z"
+date: "2026-11-23"
 ---
 - Archived full text: [[test-wikipedia|Full archived text, with credits]]
 - Link: <https://en.wikipedia.org/wiki/Test>

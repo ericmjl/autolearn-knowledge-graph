@@ -5,6 +5,8 @@ raw: "oversight-wikipedia"
 url: "https://en.wikipedia.org/wiki/Oversight"
 created_at: "2026-11-23T11:05:22Z"
 updated_at: "2026-11-23T11:05:22Z"
+created: "2026-11-23T11:05:22Z"
+date: "2026-11-23"
 ---
 - Archived full text: [[oversight-wikipedia|Full archived text, with credits]]
 - Link: <https://en.wikipedia.org/wiki/Oversight>

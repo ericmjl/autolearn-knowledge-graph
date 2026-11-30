@@ -7,6 +7,8 @@ inputs: ["notes-on-introducing-advanced-tool-use-for-claude", "tool-design-deser
 provenance_urls: ["https://www.anthropic.com/research/advanced-tool-use", "https://blog.anthropic.com/building-effective-agents", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["How much does tool-definition design affect token cost and agent accuracy in practice, and what is the evidence?"]
+created: "2026-11-26T15:02:13Z"
+date: "2026-11-26"
 ---
 Agent synthesis
 

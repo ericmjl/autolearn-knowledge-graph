@@ -6,6 +6,8 @@ author: "Addy Osmani"
 publication: "AddyOsmani.com"
 published: "2026-01-04"
 archived: "2026-11-21T03:02:23Z"
+created: "2026-07-12T07:00:00Z"
+date: "2026-07-12"
 ---
 
 > [!quote] Original source

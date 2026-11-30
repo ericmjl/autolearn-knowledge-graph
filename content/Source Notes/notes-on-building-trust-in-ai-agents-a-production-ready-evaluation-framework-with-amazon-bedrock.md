@@ -5,6 +5,8 @@ raw: "building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-a
 url: "https://aws.amazon.com/blogs/machine-learning/building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock-agentcore/"
 created_at: "2026-11-26T08:03:21Z"
 updated_at: "2026-11-26T08:03:21Z"
+created: "2026-11-26T08:03:21Z"
+date: "2026-11-26"
 ---
 - Archived full text: [[building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock|Full archived text, with credits]]
 - Link: <https://aws.amazon.com/blogs/machine-learning/building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock-agentcore/>

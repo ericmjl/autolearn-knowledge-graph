@@ -5,6 +5,8 @@ raw: "agentic-verification"
 url: "https://addyo.substack.com/p/agentic-verification"
 created_at: "2026-11-21T03:07:01Z"
 updated_at: "2026-11-21T03:07:01Z"
+created: "2026-11-21T03:07:01Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[agentic-verification|Full archived text, with credits]]
 - Link: <https://addyo.substack.com/p/agentic-verification>

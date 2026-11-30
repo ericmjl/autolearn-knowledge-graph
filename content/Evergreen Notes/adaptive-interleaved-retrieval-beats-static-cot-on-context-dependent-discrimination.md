@@ -7,6 +7,8 @@ inputs: ["notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerabi
 provenance_urls: ["https://arxiv.org/html/2503.03586", "https://arxiv.org/abs/2210.03629", "https://arxiv.org/abs/2005.11401"]
 refutation_status: "untested"
 answers_questions: ["Does interleaving reasoning and retrieval actions still beat plain chain-of-thought on current models, or has long-context CoT caught up?"]
+created: "2026-11-21T12:56:26Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

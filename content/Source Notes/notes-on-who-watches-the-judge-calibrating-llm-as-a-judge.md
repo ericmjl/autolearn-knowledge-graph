@@ -5,6 +5,8 @@ raw: "who-watches-the-judge-calibrating-llm-as-a-judge"
 url: "https://www.tekstream.com/blog/llm-as-a-judge-calibration-ai-quality/"
 created_at: "2026-11-27T08:01:54Z"
 updated_at: "2026-11-27T08:01:54Z"
+created: "2026-11-27T08:01:54Z"
+date: "2026-11-27"
 ---
 - Archived full text: [[who-watches-the-judge-calibrating-llm-as-a-judge|Full archived text, with credits]]
 - Link: <https://www.tekstream.com/blog/llm-as-a-judge-calibration-ai-quality/>

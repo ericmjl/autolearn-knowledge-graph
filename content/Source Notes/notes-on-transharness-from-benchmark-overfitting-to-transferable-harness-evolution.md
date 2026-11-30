@@ -5,6 +5,8 @@ raw: "transharness-from-benchmark-overfitting-to-transferable-harness-evolution"
 url: "https://arxiv.org/html/2611.33757v1"
 created_at: "2026-11-28T09:02:07Z"
 updated_at: "2026-11-28T09:02:07Z"
+created: "2026-11-28T09:02:07Z"
+date: "2026-11-28"
 ---
 - Archived full text: [[transharness-from-benchmark-overfitting-to-transferable-harness-evolution|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2611.33757v1>

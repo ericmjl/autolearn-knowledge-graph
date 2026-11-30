@@ -6,6 +6,8 @@ author: "Addy Osmani"
 publication: "Elevate"
 published: "2026-09-14"
 archived: "2026-11-21T09:01:21Z"
+created: "2026-11-21T09:01:21Z"
+date: "2026-11-21"
 ---
 
 > [!quote] Original source

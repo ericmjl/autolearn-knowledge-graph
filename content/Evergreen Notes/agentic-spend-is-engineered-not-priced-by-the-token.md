@@ -7,6 +7,8 @@ inputs: ["notes-on-are-ai-agents-already-more-expensive-than-the-humans-they-rep
 provenance_urls: ["https://managed-code.com/blog-post/are-ai-agents-more-expensive-than-humans", "https://larsfaye.com/articles/agentic-coding-is-a-trap", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How should a team plan for rising token costs against fixed human salaries in agentic workflows?"]
+created: "2026-11-22T19:01:46Z"
+date: "2026-11-22"
 ---
 Agent synthesis
 

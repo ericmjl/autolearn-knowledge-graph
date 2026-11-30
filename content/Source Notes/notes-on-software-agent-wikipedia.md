@@ -5,6 +5,8 @@ raw: "software-agent-wikipedia"
 url: "https://en.wikipedia.org/wiki/Software_agent"
 created_at: "2026-11-21T03:02:23Z"
 updated_at: "2026-11-21T03:02:23Z"
+created: "2026-11-21T03:02:23Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[software-agent-wikipedia|Full archived text, with credits]]
 - Link: <https://en.wikipedia.org/wiki/Software_agent>

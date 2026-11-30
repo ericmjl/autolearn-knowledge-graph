@@ -5,6 +5,8 @@ raw: "agentic-coding-is-a-trap-lars-faye"
 url: "https://larsfaye.com/articles/agentic-coding-is-a-trap"
 created_at: "2026-11-21T03:02:23Z"
 updated_at: "2026-11-21T03:02:23Z"
+created: "2026-11-21T03:02:23Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[agentic-coding-is-a-trap-lars-faye|Full archived text, with credits]]
 - Link: <https://larsfaye.com/articles/agentic-coding-is-a-trap>

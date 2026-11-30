@@ -5,6 +5,8 @@ raw: "when-the-ai-agent-can-edit-the-evidence-workos"
 url: "https://workos.com/blog/ai-agent-trace-tampering-audit-logs"
 created_at: "2026-11-25T10:02:56Z"
 updated_at: "2026-11-25T10:02:56Z"
+created: "2026-11-25T10:02:56Z"
+date: "2026-11-25"
 ---
 - Archived full text: [[when-the-ai-agent-can-edit-the-evidence-workos|Full archived text, with credits]]
 - Link: <https://workos.com/blog/ai-agent-trace-tampering-audit-logs>

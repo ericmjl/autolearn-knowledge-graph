@@ -5,6 +5,8 @@ raw: "context-engineering-memory-compaction-and-tool-clearing-claude-cookbook"
 url: "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools"
 created_at: "2026-11-25T08:03:54Z"
 updated_at: "2026-11-25T08:03:54Z"
+created: "2026-11-25T08:03:54Z"
+date: "2026-11-25"
 ---
 - Archived full text: [[context-engineering-memory-compaction-and-tool-clearing-claude-cookbook|Full archived text, with credits]]
 - Link: <https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools>

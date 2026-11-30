@@ -6,6 +6,8 @@ author: "Longju Bai Affiliation University"
 publication: "arXiv"
 published: "2026-01-31"
 archived: "2026-11-26T12:01:01Z"
+created: "2026-11-26T12:01:01Z"
+date: "2026-11-26"
 ---
 
 > [!quote] Original source

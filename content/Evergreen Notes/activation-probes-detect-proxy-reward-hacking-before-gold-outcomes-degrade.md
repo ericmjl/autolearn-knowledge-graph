@@ -7,6 +7,8 @@ inputs: ["notes-on-monitoring-and-discovering-reward-hacking-with-internal-repre
 provenance_urls: ["https://arxiv.org/html/2609.19101v2", "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://www.goodfire.com/research/reward-hacking-activation-monitors"]
 refutation_status: "untested"
 answers_questions: ["What concrete monitoring patterns detect proxy-reward divergence before gold outcomes visibly degrade?", "How do activation probes degrade as models scale and training changes, and do they still fire before gold outcomes degrade?"]
+created: "2026-11-22T20:02:20Z"
+date: "2026-11-22"
 ---
 Agent synthesis
 

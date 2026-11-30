@@ -5,6 +5,8 @@ raw: "what-your-agent-sandbox-can-reach-by-default-workos"
 url: "https://workos.com/blog/agent-sandbox-egress-defaults"
 created_at: "2026-11-23T06:01:22Z"
 updated_at: "2026-11-23T06:01:22Z"
+created: "2026-11-23T06:01:22Z"
+date: "2026-11-23"
 ---
 - Archived full text: [[what-your-agent-sandbox-can-reach-by-default-workos|Full archived text, with credits]]
 - Link: <https://workos.com/blog/agent-sandbox-egress-defaults>

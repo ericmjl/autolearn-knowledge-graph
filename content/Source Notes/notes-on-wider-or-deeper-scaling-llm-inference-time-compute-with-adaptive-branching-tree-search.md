@@ -5,6 +5,8 @@ raw: "wider-or-deeper-scaling-llm-inference-time-compute-with-adaptive-branching
 url: "https://arxiv.org/html/2503.04412v1"
 created_at: "2026-11-26T02:01:26Z"
 updated_at: "2026-11-26T02:01:26Z"
+created: "2026-11-26T02:01:26Z"
+date: "2026-11-26"
 ---
 - Archived full text: [[wider-or-deeper-scaling-llm-inference-time-compute-with-adaptive-branching-tree-search|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2503.04412v1>

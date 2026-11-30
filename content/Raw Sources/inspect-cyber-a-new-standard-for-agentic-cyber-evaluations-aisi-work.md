@@ -6,6 +6,8 @@ author: "AI Security Institute (no individual author named)"
 publication: "AI Security Institute"
 published: "2025-06-26"
 archived: "2026-11-23T23:01:05Z"
+created: "2026-11-23T23:01:05Z"
+date: "2026-11-23"
 ---
 
 > [!quote] Original source

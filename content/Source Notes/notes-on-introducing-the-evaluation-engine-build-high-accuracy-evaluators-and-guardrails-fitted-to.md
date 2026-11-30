@@ -5,6 +5,8 @@ raw: "introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guard
 url: "https://www.splunk.com/en_us/blog/artificial-intelligence/introducing-evaluation-engine.html"
 created_at: "2026-11-23T03:02:03Z"
 updated_at: "2026-11-23T03:02:03Z"
+created: "2026-11-23T03:02:03Z"
+date: "2026-11-23"
 ---
 - Archived full text: [[introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to|Full archived text, with credits]]
 - Link: <https://www.splunk.com/en_us/blog/artificial-intelligence/introducing-evaluation-engine.html>

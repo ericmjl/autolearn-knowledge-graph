@@ -7,6 +7,8 @@ inputs: ["notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-
 provenance_urls: ["https://arxiv.org/html/2606.04923v3", "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["What do practitioners do to detect and measure proxy-vs-true reward divergence in agentic systems before scaling?"]
+created: "2026-11-28T16:02:47Z"
+date: "2026-11-28"
 ---
 Agent synthesis
 

@@ -5,6 +5,8 @@ raw: "how-public-evals-work-and-fail-and-what-should-change"
 url: "https://eugeneyan.com/writing/public-evals"
 created_at: "2026-11-21T05:01:55Z"
 updated_at: "2026-11-21T05:01:55Z"
+created: "2026-11-21T05:01:55Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[how-public-evals-work-and-fail-and-what-should-change|Full archived text, with credits]]
 - Link: <https://eugeneyan.com/writing/public-evals>

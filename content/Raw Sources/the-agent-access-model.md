@@ -6,6 +6,8 @@ author: "Cloudflare Blog (no individual author named)"
 publication: "Cloudflare Blog"
 published: "2026-08-05"
 archived: "2026-11-23T17:01:12Z"
+created: "2026-11-23T17:01:12Z"
+date: "2026-11-23"
 ---
 
 > [!quote] Original source

@@ -5,6 +5,8 @@ raw: "forest-of-thought-scaling-test-time-compute-for-enhancing-llm-reasoning"
 url: "https://arxiv.org/html/2412.09078v5"
 created_at: "2026-11-22T03:01:53Z"
 updated_at: "2026-11-22T03:01:53Z"
+created: "2026-11-22T03:01:53Z"
+date: "2026-11-22"
 ---
 - Archived full text: [[forest-of-thought-scaling-test-time-compute-for-enhancing-llm-reasoning|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2412.09078v5>

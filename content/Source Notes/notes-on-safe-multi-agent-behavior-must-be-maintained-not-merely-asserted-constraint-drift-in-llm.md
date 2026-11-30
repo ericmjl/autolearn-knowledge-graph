@@ -5,6 +5,8 @@ raw: "safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constrain
 url: "https://arxiv.org/html/2605.10481v1"
 created_at: "2026-11-23T19:01:54Z"
 updated_at: "2026-11-23T19:01:54Z"
+created: "2026-11-23T19:01:54Z"
+date: "2026-11-23"
 ---
 - Archived full text: [[safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2605.10481v1>

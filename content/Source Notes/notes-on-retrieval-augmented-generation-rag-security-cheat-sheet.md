@@ -5,6 +5,8 @@ raw: "retrieval-augmented-generation-rag-security-cheat-sheet"
 url: "https://cheatsheetseries.owasp.org/cheatsheets/RAG_Security_Cheat_Sheet.html"
 created_at: "2026-11-25T17:01:44Z"
 updated_at: "2026-11-25T17:01:44Z"
+created: "2026-11-25T17:01:44Z"
+date: "2026-11-25"
 ---
 - Archived full text: [[retrieval-augmented-generation-rag-security-cheat-sheet|Full archived text, with credits]]
 - Link: <https://cheatsheetseries.owasp.org/cheatsheets/RAG_Security_Cheat_Sheet.html>

@@ -7,6 +7,8 @@ inputs: ["notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-propr
 provenance_urls: ["https://nsfocusglobal.com/ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen-via-cross-model-replay/", "https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/", "https://simonwillison.net/2026/Sep/17/compaction-summaries/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["How do shared-key reasoning traces change the attack surface when an agent's trace crosses model families?"]
+created: "2026-11-21T13:23:15Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

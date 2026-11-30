@@ -6,6 +6,8 @@ author: "Fiddler Team"
 publication: "Fiddler AI"
 published: "2026-10-22"
 archived: "2026-11-29T10:01:00Z"
+created: "2026-11-29T10:01:00Z"
+date: "2026-11-29"
 ---
 
 > [!quote] Original source

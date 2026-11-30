@@ -7,6 +7,8 @@ inputs: ["notes-on-agentic-misalignment-in-summer-2026", "benchmarks-miss-intera
 provenance_urls: ["https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
 answers_questions: ["What automated mechanisms can detect interaction-level misalignment (agent self-reports vs artifacts) beyond benchmark success checks?"]
+created: "2026-11-23T15:03:01Z"
+date: "2026-11-23"
 ---
 Agent synthesis
 

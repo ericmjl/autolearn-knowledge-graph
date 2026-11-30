@@ -6,6 +6,8 @@ author: "langfuse.com (no individual author named)"
 publication: "langfuse.com"
 published: "2026-11-11"
 archived: "2026-11-22T18:00:49Z"
+created: "2026-11-22T18:00:49Z"
+date: "2026-11-22"
 ---
 
 > [!quote] Original source

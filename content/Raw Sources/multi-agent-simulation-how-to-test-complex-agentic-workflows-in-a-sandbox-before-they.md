@@ -6,6 +6,8 @@ author: "AgentSwarms Authors"
 publication: "AgentSwarms"
 published: "2026-07-05"
 archived: "2026-11-22T15:00:37Z"
+created: "2026-11-22T15:00:37Z"
+date: "2026-11-22"
 ---
 
 > [!quote] Original source

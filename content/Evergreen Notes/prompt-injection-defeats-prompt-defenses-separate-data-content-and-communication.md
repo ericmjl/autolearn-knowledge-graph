@@ -6,6 +6,8 @@ updated_at: "2026-11-21T03:02:24Z"
 inputs: ["notes-on-the-lethal-trifecta-for-ai-agents-simon-willison", "notes-on-software-agent-wikipedia"]
 provenance_urls: ["https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
+created: "2026-11-21T03:02:24Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

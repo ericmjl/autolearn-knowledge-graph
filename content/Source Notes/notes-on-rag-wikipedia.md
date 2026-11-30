@@ -5,6 +5,8 @@ raw: "rag-wikipedia"
 url: "https://en.wikipedia.org/wiki/Rag"
 created_at: "2026-11-26T18:06:21Z"
 updated_at: "2026-11-26T18:06:21Z"
+created: "2026-11-26T18:06:21Z"
+date: "2026-11-26"
 ---
 - Archived full text: [[rag-wikipedia|Full archived text, with credits]]
 - Link: <https://en.wikipedia.org/wiki/Rag>

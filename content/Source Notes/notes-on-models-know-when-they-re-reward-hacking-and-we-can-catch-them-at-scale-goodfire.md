@@ -5,6 +5,8 @@ raw: "models-know-when-they-re-reward-hacking-and-we-can-catch-them-at-scale-goo
 url: "https://www.goodfire.com/research/reward-hacking-activation-monitors"
 created_at: "2026-11-24T00:01:19Z"
 updated_at: "2026-11-24T00:01:19Z"
+created: "2026-11-24T00:01:19Z"
+date: "2026-11-24"
 ---
 - Archived full text: [[models-know-when-they-re-reward-hacking-and-we-can-catch-them-at-scale-goodfire|Full archived text, with credits]]
 - Link: <https://www.goodfire.com/research/reward-hacking-activation-monitors>

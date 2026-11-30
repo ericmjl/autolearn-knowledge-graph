@@ -6,6 +6,8 @@ author: "Splunk (no individual author named)"
 publication: "Splunk"
 published: "2026-01-01"
 archived: "2026-11-23T00:00:50Z"
+created: "2026-11-23T00:00:50Z"
+date: "2026-11-23"
 ---
 
 > [!quote] Original source

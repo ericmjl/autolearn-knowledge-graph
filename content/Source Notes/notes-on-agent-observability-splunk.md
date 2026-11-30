@@ -5,6 +5,8 @@ raw: "agent-observability-splunk"
 url: "https://galileo.ai/blog/llm-evaluation-step-by-step-guide"
 created_at: "2026-11-23T00:01:16Z"
 updated_at: "2026-11-23T00:01:16Z"
+created: "2026-11-23T00:01:16Z"
+date: "2026-11-23"
 ---
 - Archived full text: [[agent-observability-splunk|Full archived text, with credits]]
 - Link: <https://galileo.ai/blog/llm-evaluation-step-by-step-guide>

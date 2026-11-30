@@ -5,6 +5,8 @@ raw: "cortex-token-level-hallucination-detection-in-rag-via-comparative-internal
 url: "https://arxiv.org/html/2606.31033v1"
 created_at: "2026-11-21T19:02:19Z"
 updated_at: "2026-11-21T19:02:19Z"
+created: "2026-11-21T19:02:19Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2606.31033v1>

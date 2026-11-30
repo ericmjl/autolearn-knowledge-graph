@@ -7,6 +7,8 @@ inputs: ["notes-on-safe-multi-agent-behavior-must-be-maintained-not-merely-asser
 provenance_urls: ["https://arxiv.org/html/2605.10481v1", "https://en.wikipedia.org/wiki/Multi-agent_system", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How do teams detect and bound emergent protocol drift between LLM agents before deployment, and what sandbox tests actually catch it?"]
+created: "2026-11-23T19:02:32Z"
+date: "2026-11-23"
 ---
 Agent synthesis
 

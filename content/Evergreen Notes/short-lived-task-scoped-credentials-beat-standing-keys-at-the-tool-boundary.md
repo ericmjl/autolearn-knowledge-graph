@@ -7,6 +7,8 @@ inputs: ["notes-on-the-agent-access-model", "egress-allowlists-must-be-read-just
 provenance_urls: ["https://blog.cloudflare.com/the-agent-access-model", "https://workos.com/blog/agent-sandbox-egress-defaults", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["How do agent frameworks enforce per-agent credentials and default-deny tool maps at the tool boundary today?"]
+created: "2026-11-23T17:03:09Z"
+date: "2026-11-23"
 ---
 Agent synthesis
 

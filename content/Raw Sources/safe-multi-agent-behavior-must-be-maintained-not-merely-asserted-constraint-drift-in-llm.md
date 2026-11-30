@@ -6,6 +6,8 @@ author: "J Achiam, D Held, A Tamar, P Abbeel"
 publication: "arXiv"
 published: "2012-11-23"
 archived: "2026-11-23T19:01:15Z"
+created: "2026-11-23T19:01:15Z"
+date: "2026-11-23"
 ---
 
 > [!quote] Original source

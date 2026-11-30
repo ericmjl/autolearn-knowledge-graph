@@ -6,6 +6,8 @@ author: "Naman Jain"
 publication: "Cursor"
 published: "2026-06-25"
 archived: "2026-11-22T00:01:19Z"
+created: "2026-11-22T00:01:19Z"
+date: "2026-11-22"
 ---
 
 > [!quote] Original source

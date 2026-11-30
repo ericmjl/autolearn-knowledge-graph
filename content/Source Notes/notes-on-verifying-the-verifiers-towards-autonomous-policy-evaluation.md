@@ -5,6 +5,8 @@ raw: "verifying-the-verifiers-towards-autonomous-policy-evaluation"
 url: "https://ape.socialcatalystlab.org/verify"
 created_at: "2026-11-29T13:05:03Z"
 updated_at: "2026-11-29T13:05:03Z"
+created: "2026-11-29T13:05:03Z"
+date: "2026-11-29"
 ---
 - Archived full text: [[verifying-the-verifiers-towards-autonomous-policy-evaluation|Full archived text, with credits]]
 - Link: <https://ape.socialcatalystlab.org/verify>

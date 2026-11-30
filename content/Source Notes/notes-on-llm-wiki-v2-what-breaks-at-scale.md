@@ -5,6 +5,8 @@ raw: "llm-wiki-v2-what-breaks-at-scale"
 url: "https://rohitghumare.com/blog/llm-wiki-v2/"
 created_at: "2026-11-28T12:01:23Z"
 updated_at: "2026-11-28T12:01:23Z"
+created: "2026-11-28T12:01:23Z"
+date: "2026-11-28"
 ---
 - Archived full text: [[llm-wiki-v2-what-breaks-at-scale|Full archived text, with credits]]
 - Link: <https://rohitghumare.com/blog/llm-wiki-v2/>

@@ -6,6 +6,8 @@ author: "Anthropic (no individual author named)"
 publication: "Anthropic"
 published: "2026-10-09"
 archived: "2026-11-28T13:00:56Z"
+created: "2026-11-28T13:00:56Z"
+date: "2026-11-28"
 ---
 
 > [!quote] Original source

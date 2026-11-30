@@ -6,6 +6,8 @@ author: "Endor Labs"
 publication: "Endor Labs"
 published: "2026-11-18"
 archived: "2026-11-25T00:00:55Z"
+created: "2026-11-25T00:00:55Z"
+date: "2026-11-25"
 ---
 
 > [!quote] Original source

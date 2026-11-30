@@ -5,6 +5,8 @@ raw: "agentic-misalignment-in-summer-2026"
 url: "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"
 created_at: "2026-11-23T15:02:30Z"
 updated_at: "2026-11-23T15:02:30Z"
+created: "2026-11-23T15:02:30Z"
+date: "2026-11-23"
 ---
 - Archived full text: [[agentic-misalignment-in-summer-2026|Full archived text, with credits]]
 - Link: <https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/>

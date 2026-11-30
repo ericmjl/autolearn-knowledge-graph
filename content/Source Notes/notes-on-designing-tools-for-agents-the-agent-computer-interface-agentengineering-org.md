@@ -5,6 +5,8 @@ raw: "designing-tools-for-agents-the-agent-computer-interface-agentengineering-o
 url: "https://agentengineering.org/articles/designing-tools-for-agents/"
 created_at: "2026-11-22T04:01:18Z"
 updated_at: "2026-11-22T04:01:18Z"
+created: "2026-11-22T04:01:18Z"
+date: "2026-11-22"
 ---
 - Archived full text: [[designing-tools-for-agents-the-agent-computer-interface-agentengineering-org|Full archived text, with credits]]
 - Link: <https://agentengineering.org/articles/designing-tools-for-agents/>

@@ -6,6 +6,8 @@ author: "AgentEngineering.org (no individual author named)"
 publication: "AgentEngineering.org"
 published: "2026-10-12"
 archived: "2026-11-22T04:00:49Z"
+created: "2026-11-22T04:00:49Z"
+date: "2026-11-22"
 ---
 
 > [!quote] Original source

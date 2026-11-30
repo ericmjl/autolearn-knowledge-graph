@@ -7,6 +7,8 @@ inputs: ["notes-on-context-rot-how-increasing-input-tokens-impacts-llm-performan
 provenance_urls: ["https://www.trychroma.com/research/context-rot", "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents", "https://addyosmani.com/blog/ai-coding-workflow/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How do you measure and verify 'context signal' so selection can be automated, not hand-curated?"]
+created: "2026-11-21T20:03:57Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

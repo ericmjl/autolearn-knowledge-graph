@@ -5,6 +5,8 @@ raw: "measuring-the-impact-of-early-2025-ai-on-experienced-open-source-developer
 url: "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
 created_at: "2026-11-29T05:01:31Z"
 updated_at: "2026-11-29T05:01:31Z"
+created: "2026-11-29T05:01:31Z"
+date: "2026-11-29"
 ---
 - Archived full text: [[measuring-the-impact-of-early-2025-ai-on-experienced-open-source-developer-productivity|Full archived text, with credits]]
 - Link: <https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/>

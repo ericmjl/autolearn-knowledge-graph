@@ -5,6 +5,8 @@ raw: "llm-wiki-is-not-a-rag-replacement-it-s-a-synthesis-time-decision"
 url: "https://ranjankumar.in/llm-wiki-synthesis-time-decision-rag-agentic-memory"
 created_at: "2026-11-27T15:02:21Z"
 updated_at: "2026-11-27T15:02:21Z"
+created: "2026-11-27T15:02:21Z"
+date: "2026-11-27"
 ---
 - Archived full text: [[llm-wiki-is-not-a-rag-replacement-it-s-a-synthesis-time-decision|Full archived text, with credits]]
 - Link: <https://ranjankumar.in/llm-wiki-synthesis-time-decision-rag-agentic-memory>

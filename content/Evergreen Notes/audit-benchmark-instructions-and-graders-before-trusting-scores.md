@@ -7,6 +7,8 @@ inputs: ["notes-on-uncovering-errors-in-ai-s-most-popular-benchmarks", "public-e
 provenance_urls: ["https://www.withbeaker.ai/blog/benchmark-defects-before-the-first-rollout", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["How do you detect grader failures and unstated requirements in public benchmarks, and what does a reliable eval harness do instead?"]
+created: "2026-11-29T04:01:58Z"
+date: "2026-11-29"
 ---
 Agent synthesis
 

@@ -6,6 +6,8 @@ updated_at: "2026-11-21T03:02:24Z"
 inputs: ["notes-on-react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2023", "notes-on-retrieval-augmented-generation-for-knowledge-intensive-nlp-tasks"]
 provenance_urls: ["https://arxiv.org/abs/2210.03629", "https://arxiv.org/abs/2005.11401"]
 refutation_status: "untested"
+created: "2026-11-21T03:02:24Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

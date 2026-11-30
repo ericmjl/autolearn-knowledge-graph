@@ -5,6 +5,8 @@ raw: "fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow"
 url: "https://mlflow.org/articles/judge-consistency-llm/"
 created_at: "2026-11-26T01:01:17Z"
 updated_at: "2026-11-26T01:01:17Z"
+created: "2026-11-26T01:01:17Z"
+date: "2026-11-26"
 ---
 - Archived full text: [[fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow|Full archived text, with credits]]
 - Link: <https://mlflow.org/articles/judge-consistency-llm/>

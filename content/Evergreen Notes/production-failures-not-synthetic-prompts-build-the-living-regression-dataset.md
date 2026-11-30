@@ -7,6 +7,8 @@ inputs: ["notes-on-ai-agent-regression-testing-from-production-failures", "groun
 provenance_urls: ["https://www.arthur.ai/column/regression-test-datasets-ai-agents-production-failures", "https://www.splunk.com/en_us/blog/artificial-intelligence/rag-failure-modes.html", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How does a team refresh a living test dataset of grounding failures as production failures appear?"]
+created: "2026-11-27T02:01:43Z"
+date: "2026-11-27"
 ---
 Agent synthesis
 

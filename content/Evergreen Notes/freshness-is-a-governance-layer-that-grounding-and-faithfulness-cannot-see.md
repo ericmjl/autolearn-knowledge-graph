@@ -7,6 +7,8 @@ inputs: ["notes-on-llm-knowledge-base-freshness-scoring-metrics-and-framework", 
 provenance_urls: ["https://atlan.com/know/llm-knowledge-base-freshness-scoring/", "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model", "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"]
 refutation_status: "untested"
 answers_questions: ["What mechanisms exist today to keep retrieved or compiled knowledge current (provenance, world-knowledge updating), and do they transfer from RAG to a compiled wiki?"]
+created: "2026-11-23T22:02:37Z"
+date: "2026-11-23"
 ---
 Agent synthesis
 

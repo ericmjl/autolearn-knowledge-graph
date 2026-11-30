@@ -5,6 +5,8 @@ raw: "llm-as-judge-best-practices-in-2026-calibration-bias-and-cost"
 url: "https://futureagi.com/blog/llm-as-judge-best-practices-2026/"
 created_at: "2026-11-25T11:01:23Z"
 updated_at: "2026-11-25T11:01:23Z"
+created: "2026-11-25T11:01:23Z"
+date: "2026-11-25"
 ---
 - Archived full text: [[llm-as-judge-best-practices-in-2026-calibration-bias-and-cost|Full archived text, with credits]]
 - Link: <https://futureagi.com/blog/llm-as-judge-best-practices-2026/>

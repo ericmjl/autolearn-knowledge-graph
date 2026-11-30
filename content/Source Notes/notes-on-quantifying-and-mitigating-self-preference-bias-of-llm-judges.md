@@ -5,6 +5,8 @@ raw: "quantifying-and-mitigating-self-preference-bias-of-llm-judges"
 url: "https://arxiv.org/html/2604.22891v4"
 created_at: "2026-11-29T03:01:34Z"
 updated_at: "2026-11-29T03:01:34Z"
+created: "2026-11-29T03:01:34Z"
+date: "2026-11-29"
 ---
 - Archived full text: [[quantifying-and-mitigating-self-preference-bias-of-llm-judges|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2604.22891v4>

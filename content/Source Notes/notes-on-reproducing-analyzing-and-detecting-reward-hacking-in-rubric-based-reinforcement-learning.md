@@ -5,6 +5,8 @@ raw: "reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinfor
 url: "https://arxiv.org/html/2606.04923v3"
 created_at: "2026-11-28T16:02:05Z"
 updated_at: "2026-11-28T16:02:05Z"
+created: "2026-11-28T16:02:05Z"
+date: "2026-11-28"
 ---
 - Archived full text: [[reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2606.04923v3>

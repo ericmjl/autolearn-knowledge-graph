@@ -5,6 +5,8 @@ raw: "does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-
 url: "https://arxiv.org/html/2605.14473v4"
 created_at: "2026-11-26T10:02:06Z"
 updated_at: "2026-11-26T10:02:06Z"
+created: "2026-11-26T10:02:06Z"
+date: "2026-11-26"
 ---
 - Archived full text: [[does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-knowledge|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2605.14473v4>

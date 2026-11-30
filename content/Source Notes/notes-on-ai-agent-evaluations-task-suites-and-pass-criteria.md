@@ -5,6 +5,8 @@ raw: "ai-agent-evaluations-task-suites-and-pass-criteria"
 url: "https://levystreet.com/engineering/ai-agent-evaluations/"
 created_at: "2026-11-25T16:01:37Z"
 updated_at: "2026-11-25T16:01:37Z"
+created: "2026-11-25T16:01:37Z"
+date: "2026-11-25"
 ---
 - Archived full text: [[ai-agent-evaluations-task-suites-and-pass-criteria|Full archived text, with credits]]
 - Link: <https://levystreet.com/engineering/ai-agent-evaluations/>

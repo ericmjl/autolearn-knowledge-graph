@@ -7,6 +7,8 @@ inputs: ["notes-on-detect-hallucinations-for-rag-based-systems-amazon-web-servic
 provenance_urls: ["https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How can you detect or measure when a grounded/RAG agent is misreading the retrieved context, rather than just trusting that retrieval happened?"]
+created: "2026-11-21T15:02:34Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

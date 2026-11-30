@@ -6,6 +6,8 @@ author: "cheatsheetseries.owasp.org (no individual author named)"
 publication: "cheatsheetseries.owasp.org"
 published: "2004-01-01"
 archived: "2026-11-25T17:01:16Z"
+created: "2026-11-25T17:01:16Z"
+date: "2026-11-25"
 ---
 
 > [!quote] Original source

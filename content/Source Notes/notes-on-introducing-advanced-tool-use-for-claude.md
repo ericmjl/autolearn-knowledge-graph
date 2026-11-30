@@ -5,6 +5,8 @@ raw: "introducing-advanced-tool-use-for-claude"
 url: "https://www.anthropic.com/research/advanced-tool-use"
 created_at: "2026-11-26T15:01:29Z"
 updated_at: "2026-11-26T15:01:29Z"
+created: "2026-11-26T15:01:29Z"
+date: "2026-11-26"
 ---
 - Archived full text: [[introducing-advanced-tool-use-for-claude|Full archived text, with credits]]
 - Link: <https://www.anthropic.com/research/advanced-tool-use>

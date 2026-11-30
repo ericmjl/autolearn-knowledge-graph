@@ -5,6 +5,8 @@ raw: "compaction"
 url: "https://pydantic.dev/docs/ai/capabilities/compaction/"
 created_at: "2026-11-21T17:02:18Z"
 updated_at: "2026-11-21T17:02:18Z"
+created: "2026-11-21T17:02:18Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[compaction|Full archived text, with credits]]
 - Link: <https://pydantic.dev/docs/ai/capabilities/compaction/>

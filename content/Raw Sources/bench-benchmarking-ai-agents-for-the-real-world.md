@@ -6,6 +6,8 @@ author: "Karthik Narasimhan"
 publication: "Sierra"
 published: "2026-10-26"
 archived: "2026-11-30T01:01:22Z"
+created: "2026-11-30T01:01:22Z"
+date: "2026-11-30"
 ---
 
 > [!quote] Original source

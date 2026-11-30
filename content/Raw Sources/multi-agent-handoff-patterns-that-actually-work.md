@@ -6,6 +6,8 @@ author: "ORZED LLC"
 publication: "Orzed"
 published: "2026-04-18"
 archived: "2026-11-22T05:02:18Z"
+created: "2026-11-22T05:02:18Z"
+date: "2026-11-22"
 ---
 
 > [!quote] Original source

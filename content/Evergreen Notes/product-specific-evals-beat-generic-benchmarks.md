@@ -6,6 +6,8 @@ updated_at: "2026-11-21T03:02:24Z"
 inputs: ["notes-on-your-ai-product-needs-evals-hamel-husain", "notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan"]
 provenance_urls: ["https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
+created: "2026-11-21T03:02:24Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

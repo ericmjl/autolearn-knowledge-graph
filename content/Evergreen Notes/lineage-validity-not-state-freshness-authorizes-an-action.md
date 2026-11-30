@@ -7,6 +7,8 @@ inputs: ["notes-on-fresh-memory-stale-plans-dependency-scoped-validation-for-dis
 provenance_urls: ["https://arxiv.org/html/2609.03340v1", "https://en.wikipedia.org/wiki/Agent", "https://arxiv.org/abs/2210.03629", "https://arxiv.org/abs/2005.11401"]
 refutation_status: "untested"
 answers_questions: ["How do you detect and repair a stale or wrong external source that an agent loop keeps re-reading?"]
+created: "2026-11-26T06:01:54Z"
+date: "2026-11-26"
 ---
 Agent synthesis
 

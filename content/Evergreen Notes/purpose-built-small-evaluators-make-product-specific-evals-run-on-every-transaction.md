@@ -7,6 +7,8 @@ inputs: ["notes-on-agent-observability-splunk", "product-specific-evals-beat-gen
 provenance_urls: ["https://galileo.ai/blog/llm-evaluation-step-by-step-guide", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502", "https://galileo.ai/blog/multi-agent-ai-system-failure-recovery", "https://en.wikipedia.org/wiki/Test", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How do teams decide which tasks warrant product-specific evals vs generic benchmarks, and what is the cost of building each?", "How do you wire layered evals into CI so unit-scope checks run on every change without blowing the budget?"]
+created: "2026-11-23T00:02:00Z"
+date: "2026-11-23"
 ---
 Agent synthesis
 

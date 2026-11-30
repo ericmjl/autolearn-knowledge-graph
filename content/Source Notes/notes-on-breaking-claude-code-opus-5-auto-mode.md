@@ -5,6 +5,8 @@ raw: "breaking-claude-code-opus-5-auto-mode"
 url: "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/"
 created_at: "2026-11-21T04:01:43Z"
 updated_at: "2026-11-21T04:01:43Z"
+created: "2026-11-21T04:01:43Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[breaking-claude-code-opus-5-auto-mode|Full archived text, with credits]]
 - Link: <https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/>

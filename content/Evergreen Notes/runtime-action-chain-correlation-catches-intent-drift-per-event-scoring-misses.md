@@ -7,6 +7,8 @@ inputs: ["notes-on-detecting-intent-drift-in-ai-agents-with-runtime-behavioral-d
 provenance_urls: ["https://www.armosec.io/blog/detecting-intent-drift-in-ai-agents-with-runtime-behavioral-data/", "https://arxiv.org/abs/2601.04170", "https://blog.langchain.dev/langgraph-multi-agent-workflows/", "https://en.wikipedia.org/wiki/Multi-agent_system", "https://arxiv.org/html/2505.24201v1"]
 refutation_status: "untested"
 answers_questions: ["How do multi-agent systems detect and attribute drift mid-run without halting execution?"]
+created: "2026-11-28T07:01:58Z"
+date: "2026-11-28"
 ---
 Agent synthesis
 

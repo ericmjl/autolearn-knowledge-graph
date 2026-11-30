@@ -5,6 +5,8 @@ raw: "how-we-detect-frontier-model-misalignment"
 url: "https://openai.com/index/how-we-detect-frontier-model-misalignment/"
 created_at: "2026-11-25T02:02:21Z"
 updated_at: "2026-11-25T02:02:21Z"
+created: "2026-11-25T02:02:21Z"
+date: "2026-11-25"
 ---
 - Archived full text: [[how-we-detect-frontier-model-misalignment|Full archived text, with credits]]
 - Link: <https://openai.com/index/how-we-detect-frontier-model-misalignment/>

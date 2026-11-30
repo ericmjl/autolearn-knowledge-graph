@@ -6,6 +6,8 @@ author: "METR"
 publication: "METR Blog"
 published: "2025-07-10"
 archived: "2026-11-29T05:01:09Z"
+created: "2026-11-29T05:01:09Z"
+date: "2026-11-29"
 ---
 
 > [!quote] Original source

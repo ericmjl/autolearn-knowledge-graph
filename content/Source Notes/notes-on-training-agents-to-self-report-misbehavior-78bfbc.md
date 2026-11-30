@@ -5,6 +5,8 @@ raw: "training-agents-to-self-report-misbehavior-78bfbc"
 url: "https://arxiv.org/html/2602.22303v1"
 created_at: "2026-11-27T17:01:36Z"
 updated_at: "2026-11-27T17:01:36Z"
+created: "2026-11-27T17:01:36Z"
+date: "2026-11-27"
 ---
 - Archived full text: [[training-agents-to-self-report-misbehavior-78bfbc|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2602.22303v1>

@@ -5,6 +5,8 @@ raw: "autorefine-auto-calibrating-code-judges-from-workflow-outcomesthanks-these
 url: "https://arxiv.org/html/2611.09291v1"
 created_at: "2026-11-27T00:03:15Z"
 updated_at: "2026-11-27T00:03:15Z"
+created: "2026-11-27T00:03:15Z"
+date: "2026-11-27"
 ---
 - Archived full text: [[autorefine-auto-calibrating-code-judges-from-workflow-outcomesthanks-these-authors|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2611.09291v1>

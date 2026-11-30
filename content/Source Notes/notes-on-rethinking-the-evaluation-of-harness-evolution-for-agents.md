@@ -5,6 +5,8 @@ raw: "rethinking-the-evaluation-of-harness-evolution-for-agents"
 url: "https://arxiv.org/html/2607.12227v4"
 created_at: "2026-11-21T21:03:30Z"
 updated_at: "2026-11-21T21:03:30Z"
+created: "2026-11-21T21:03:30Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[rethinking-the-evaluation-of-harness-evolution-for-agents|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2607.12227v4>

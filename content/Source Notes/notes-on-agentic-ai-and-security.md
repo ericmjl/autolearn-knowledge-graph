@@ -5,6 +5,8 @@ raw: "agentic-ai-and-security"
 url: "https://martinfowler.com/articles/agentic-ai-security.html"
 created_at: "2026-11-25T05:01:38Z"
 updated_at: "2026-11-25T05:01:38Z"
+created: "2026-11-25T05:01:38Z"
+date: "2026-11-25"
 ---
 - Archived full text: [[agentic-ai-and-security|Full archived text, with credits]]
 - Link: <https://martinfowler.com/articles/agentic-ai-security.html>

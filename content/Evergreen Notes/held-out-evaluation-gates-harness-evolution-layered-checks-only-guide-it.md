@@ -7,6 +7,8 @@ inputs: ["notes-on-harnessopt-bench-evaluating-llms-at-harness-optimization", "l
 provenance_urls: ["https://arxiv.org/html/2608.06301v1", "https://hamel.dev/blog/posts/evals/", "https://blog.anthropic.com/building-effective-agents", "https://lilianweng.github.io/posts/2026-07-04-harness/", "https://addyo.substack.com/p/agentic-verification", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["How do layered evals interact with agentic harness evolution, where the harness itself is being optimized?"]
+created: "2026-11-22T17:01:52Z"
+date: "2026-11-22"
 ---
 Agent synthesis
 

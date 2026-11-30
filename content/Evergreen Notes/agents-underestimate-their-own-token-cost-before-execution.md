@@ -7,6 +7,8 @@ inputs: ["notes-on-how-do-ai-agents-spend-your-money-analyzing-and-predicting-to
 provenance_urls: ["https://arxiv.org/html/2604.22750v3", "https://larsfaye.com/articles/agentic-coding-is-a-trap", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How do teams measure and forecast token cost fluctuation for agentic workflows over time?"]
+created: "2026-11-26T12:02:05Z"
+date: "2026-11-26"
 ---
 Agent synthesis
 

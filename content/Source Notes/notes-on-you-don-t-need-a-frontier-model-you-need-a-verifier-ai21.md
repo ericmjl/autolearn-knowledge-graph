@@ -5,6 +5,8 @@ raw: "you-don-t-need-a-frontier-model-you-need-a-verifier-ai21"
 url: "https://www.ai21.com/blog/you-need-a-verifier/"
 created_at: "2026-11-26T14:01:24Z"
 updated_at: "2026-11-26T14:01:24Z"
+created: "2026-11-26T14:01:24Z"
+date: "2026-11-26"
 ---
 - Archived full text: [[you-don-t-need-a-frontier-model-you-need-a-verifier-ai21|Full archived text, with credits]]
 - Link: <https://www.ai21.com/blog/you-need-a-verifier/>

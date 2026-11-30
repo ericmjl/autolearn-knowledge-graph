@@ -5,6 +5,8 @@ raw: "disrupting-a-coordinated-model-distillation-campaign"
 url: "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/"
 created_at: "2026-11-21T22:01:32Z"
 updated_at: "2026-11-21T22:03:48Z"
+created: "2026-11-21T22:01:32Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[disrupting-a-coordinated-model-distillation-campaign|Full archived text, with credits]]
 - Link: <https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/>

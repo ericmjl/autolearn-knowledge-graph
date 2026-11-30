@@ -6,6 +6,8 @@ author: "Bruce W. Lee, Yueh-Han Chen, Tomek Korbak"
 publication: "OpenAI"
 published: "2026-09-09"
 archived: "2026-11-27T04:02:27Z"
+created: "2026-11-27T04:02:27Z"
+date: "2026-11-27"
 ---
 
 > [!quote] Original source

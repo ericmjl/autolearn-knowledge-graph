@@ -7,6 +7,8 @@ inputs: ["notes-on-from-approval-to-abuse-privilege-escalation-attacks-on-harnes
 provenance_urls: ["https://arxiv.org/html/2610.22987v1", "https://blog.cloudflare.com/the-agent-access-model", "https://workos.com/blog/agent-sandbox-egress-defaults", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["Do harness-enforced tool boundaries survive when the model is given read-only credentials but the harness bug lets it escalate?"]
+created: "2026-11-29T07:02:01Z"
+date: "2026-11-29"
 ---
 Agent synthesis
 

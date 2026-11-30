@@ -5,6 +5,8 @@ raw: "how-many-of-your-agent-s-calls-actually-need-a-frontier-model"
 url: "https://www.langchain.com/blog/switchyard-agent-routing-benchmark"
 created_at: "2026-11-25T03:02:01Z"
 updated_at: "2026-11-25T03:02:01Z"
+created: "2026-11-25T03:02:01Z"
+date: "2026-11-25"
 ---
 - Archived full text: [[how-many-of-your-agent-s-calls-actually-need-a-frontier-model|Full archived text, with credits]]
 - Link: <https://www.langchain.com/blog/switchyard-agent-routing-benchmark>

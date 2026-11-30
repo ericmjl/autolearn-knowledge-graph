@@ -7,6 +7,8 @@ inputs: ["notes-on-retrieval-augmented-generation-with-conflicting-evidence", "r
 provenance_urls: ["https://www.alphaxiv.org/abs/2504.13079", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://arxiv.org/abs/2005.11401"]
 refutation_status: "untested"
 answers_questions: ["How do agents detect conflicting or outdated retrieved sources in RAG, and does grounding ever substitute for verification of the retrieved documents?"]
+created: "2026-11-29T08:01:47Z"
+date: "2026-11-29"
 ---
 Agent synthesis
 

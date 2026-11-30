@@ -5,6 +5,8 @@ raw: "stop-flaky-ai-agent-evals-from-gating-releases"
 url: "https://makeyouragent.ai/blog/stop-flaky-ai-agent-evals-release-gates"
 created_at: "2026-11-25T01:01:06Z"
 updated_at: "2026-11-25T01:01:06Z"
+created: "2026-11-25T01:01:06Z"
+date: "2026-11-25"
 ---
 - Archived full text: [[stop-flaky-ai-agent-evals-from-gating-releases|Full archived text, with credits]]
 - Link: <https://makeyouragent.ai/blog/stop-flaky-ai-agent-evals-release-gates>

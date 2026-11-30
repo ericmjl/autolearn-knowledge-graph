@@ -5,6 +5,8 @@ raw: "a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws
 url: "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock"
 created_at: "2026-11-23T18:02:21Z"
 updated_at: "2026-11-23T18:02:21Z"
+created: "2026-11-23T18:02:21Z"
+date: "2026-11-23"
 ---
 - Archived full text: [[a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center|Full archived text, with credits]]
 - Link: <https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock>

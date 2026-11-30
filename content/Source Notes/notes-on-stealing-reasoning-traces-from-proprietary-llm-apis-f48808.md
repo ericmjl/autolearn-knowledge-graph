@@ -5,6 +5,8 @@ raw: "stealing-reasoning-traces-from-proprietary-llm-apis-f48808"
 url: "https://arxiv.org/html/2608.09867v1"
 created_at: "2026-11-29T09:01:41Z"
 updated_at: "2026-11-29T09:01:41Z"
+created: "2026-11-29T09:01:41Z"
+date: "2026-11-29"
 ---
 - Archived full text: [[stealing-reasoning-traces-from-proprietary-llm-apis-f48808|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2608.09867v1>

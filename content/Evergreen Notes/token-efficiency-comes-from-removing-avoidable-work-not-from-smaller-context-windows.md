@@ -7,6 +7,8 @@ inputs: ["notes-on-improving-token-efficiency-in-github-agentic-workflows", "age
 provenance_urls: ["https://github.blog/ai-and-ml/github-copilot/improving-token-efficiency-in-github-agentic-workflows/", "https://larsfaye.com/articles/agentic-coding-is-a-trap", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How do teams manage the fluctuating token cost burden of agentic workflows once the human costs stay fixed?"]
+created: "2026-11-25T13:02:20Z"
+date: "2026-11-25"
 ---
 Agent synthesis
 

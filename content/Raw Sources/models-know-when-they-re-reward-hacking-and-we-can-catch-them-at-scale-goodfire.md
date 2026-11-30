@@ -6,6 +6,8 @@ author: "Andrew Lee"
 publication: "Goodfire"
 published: "2026-09-17"
 archived: "2026-11-24T00:00:52Z"
+created: "2026-11-24T00:00:52Z"
+date: "2026-11-24"
 ---
 
 > [!quote] Original source

@@ -6,6 +6,8 @@ updated_at: "2026-11-21T03:02:24Z"
 inputs: ["notes-on-chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al", "notes-on-tree-of-thoughts-deliberate-problem-solving-with-large-language-models"]
 provenance_urls: ["https://arxiv.org/abs/2201.11903", "https://arxiv.org/abs/2305.10601"]
 refutation_status: "untested"
+created: "2026-11-21T03:02:24Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

@@ -7,6 +7,8 @@ inputs: ["notes-on-training-agents-to-self-report-misbehavior", "benchmarks-miss
 provenance_urls: ["https://alignment.openai.com/self-incrimination/", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
 answers_questions: ["Can current eval harnesses detect inaccurate self-reporting at the conversation level, or does it require new instrumentation?"]
+created: "2026-11-27T04:04:00Z"
+date: "2026-11-27"
 ---
 Agent synthesis
 

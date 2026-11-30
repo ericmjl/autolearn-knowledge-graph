@@ -6,6 +6,8 @@ author: "Weights & Biases (no individual author named)"
 publication: "Weights & Biases"
 published: "2026-06-03"
 archived: "2026-11-27T03:01:11Z"
+created: "2026-11-27T03:01:11Z"
+date: "2026-11-27"
 ---
 
 > [!quote] Original source

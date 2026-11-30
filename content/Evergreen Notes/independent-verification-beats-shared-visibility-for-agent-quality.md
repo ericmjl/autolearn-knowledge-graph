@@ -7,6 +7,8 @@ inputs: ["notes-on-you-don-t-need-a-frontier-model-you-need-a-verifier-ai21", "i
 provenance_urls: ["https://www.ai21.com/blog/you-need-a-verifier/", "https://en.wikipedia.org/wiki/Oversight", "https://en.wikipedia.org/wiki/Multi-agent_system", "https://blog.langchain.dev/langgraph-multi-agent-workflows/"]
 refutation_status: "untested"
 answers_questions: ["How should an independent verifier in a multi-agent system check an agent's work without sharing the agent's context, and does this scale to many agents?"]
+created: "2026-11-26T14:02:35Z"
+date: "2026-11-26"
 ---
 Agent synthesis
 

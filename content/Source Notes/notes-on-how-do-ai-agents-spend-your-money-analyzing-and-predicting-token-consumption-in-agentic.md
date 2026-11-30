@@ -5,6 +5,8 @@ raw: "how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumpti
 url: "https://arxiv.org/html/2604.22750v3"
 created_at: "2026-11-26T12:01:29Z"
 updated_at: "2026-11-26T12:01:29Z"
+created: "2026-11-26T12:01:29Z"
+date: "2026-11-26"
 ---
 - Archived full text: [[how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2604.22750v3>

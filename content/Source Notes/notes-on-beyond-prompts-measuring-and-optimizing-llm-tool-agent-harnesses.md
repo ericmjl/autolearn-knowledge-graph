@@ -5,6 +5,8 @@ raw: "beyond-prompts-measuring-and-optimizing-llm-tool-agent-harnesses"
 url: "https://arxiv.org/html/2609.05736v2"
 created_at: "2026-11-23T13:03:25Z"
 updated_at: "2026-11-23T13:03:25Z"
+created: "2026-11-23T13:03:25Z"
+date: "2026-11-23"
 ---
 - Archived full text: [[beyond-prompts-measuring-and-optimizing-llm-tool-agent-harnesses|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2609.05736v2>

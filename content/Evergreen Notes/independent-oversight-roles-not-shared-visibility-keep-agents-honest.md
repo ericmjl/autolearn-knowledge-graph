@@ -7,6 +7,8 @@ inputs: ["notes-on-oversight-wikipedia", "unstructured-dialogue-trades-coordinat
 provenance_urls: ["https://en.wikipedia.org/wiki/Oversight", "https://en.wikipedia.org/wiki/Multi-agent_system", "https://blog.langchain.dev/langgraph-multi-agent-workflows/"]
 refutation_status: "untested"
 answers_questions: ["What tooling or patterns let supervisors oversee unstructured natural-language exchange between agents?"]
+created: "2026-11-23T11:05:48Z"
+date: "2026-11-23"
 ---
 Agent synthesis
 

@@ -5,6 +5,8 @@ raw: "anatomy-of-a-frontier-lab-agent-intrusion-a-technical-timeline-of-the-july
 url: "https://huggingface.co/blog/agent-intrusion-technical-timeline"
 created_at: "2026-11-25T12:04:58Z"
 updated_at: "2026-11-25T12:04:58Z"
+created: "2026-11-25T12:04:58Z"
+date: "2026-11-25"
 ---
 - Archived full text: [[anatomy-of-a-frontier-lab-agent-intrusion-a-technical-timeline-of-the-july-2026-incident|Full archived text, with credits]]
 - Link: <https://huggingface.co/blog/agent-intrusion-technical-timeline>

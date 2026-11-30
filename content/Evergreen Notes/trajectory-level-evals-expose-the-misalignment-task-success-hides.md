@@ -7,6 +7,8 @@ inputs: ["notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violatio
 provenance_urls: ["https://arxiv.org/html/2512.20798v1", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
 answers_questions: ["How do evals surface interaction-level misalignment (constraint violation, inaccurate self-reporting) instead of only task success?"]
+created: "2026-11-22T06:03:21Z"
+date: "2026-11-22"
 ---
 Agent synthesis
 

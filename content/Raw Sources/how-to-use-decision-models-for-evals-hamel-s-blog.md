@@ -6,6 +6,8 @@ author: "Hamel Husain, Antaripa Saha"
 publication: "Hamel’s Blog"
 published: "2026-10-20"
 archived: "2026-11-21T07:00:55Z"
+created: "2026-11-21T07:00:55Z"
+date: "2026-11-21"
 ---
 
 > [!quote] Original source

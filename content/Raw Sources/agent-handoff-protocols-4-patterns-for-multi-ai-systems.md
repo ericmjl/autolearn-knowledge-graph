@@ -6,6 +6,8 @@ author: "Peter Vogel, Clwyd Probert"
 publication: "Peppereffect"
 published: "2026-04-13"
 archived: "2026-11-29T11:01:21Z"
+created: "2026-11-29T11:01:21Z"
+date: "2026-11-29"
 ---
 
 > [!quote] Original source

@@ -6,6 +6,8 @@ author: "Tianze Xia Affiliation Huazhong University, Technology, Wuhan, China"
 publication: "arXiv"
 published: "2026-10-22"
 archived: "2026-11-28T09:01:25Z"
+created: "2026-11-28T09:01:25Z"
+date: "2026-11-28"
 ---
 
 > [!quote] Original source

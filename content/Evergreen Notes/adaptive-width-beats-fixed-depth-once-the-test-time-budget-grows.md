@@ -7,6 +7,8 @@ inputs: ["notes-on-wider-or-deeper-scaling-llm-inference-time-compute-with-adapt
 provenance_urls: ["https://arxiv.org/html/2503.04412v1", "https://arxiv.org/html/2412.09078v5", "https://arxiv.org/abs/2201.11903", "https://arxiv.org/abs/2305.10601"]
 refutation_status: "untested"
 answers_questions: ["When do parallel reasoning trees stop adding value over a single deeper tree in test-time compute scaling?"]
+created: "2026-11-26T02:01:51Z"
+date: "2026-11-26"
 ---
 Agent synthesis
 

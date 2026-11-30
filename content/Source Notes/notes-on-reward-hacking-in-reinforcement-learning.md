@@ -5,6 +5,8 @@ raw: "reward-hacking-in-reinforcement-learning"
 url: "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/"
 created_at: "2026-11-21T12:01:26Z"
 updated_at: "2026-11-21T12:01:26Z"
+created: "2026-11-21T12:01:26Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[reward-hacking-in-reinforcement-learning|Full archived text, with credits]]
 - Link: <https://lilianweng.github.io/posts/2024-11-28-reward-hacking/>

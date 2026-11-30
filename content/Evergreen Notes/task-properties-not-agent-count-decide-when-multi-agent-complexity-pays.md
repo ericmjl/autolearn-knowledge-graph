@@ -7,6 +7,8 @@ inputs: ["notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent
 provenance_urls: ["https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/", "https://blog.anthropic.com/building-effective-agents", "https://arxiv.org/abs/2407.01502", "https://www.media.mit.edu/publications/capable-language-models-can-outgrow-the-benefits-of-collaboration/"]
 refutation_status: "untested"
 answers_questions: ["What evidence should trigger adding complexity over a simple composable pattern in agentic systems — when does framework machinery measurably pay?", "What is the measurable decision boundary for choosing a single well-crafted agent over a specialist swarm?"]
+created: "2026-11-28T08:01:54Z"
+date: "2026-11-28"
 ---
 Agent synthesis
 

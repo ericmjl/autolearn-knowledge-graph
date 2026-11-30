@@ -5,6 +5,8 @@ raw: "token-level-truth-real-time-hallucination-detection-for-production-llms"
 url: "https://vllm.ai/blog/2025-12-14-halugate"
 created_at: "2026-11-23T16:01:14Z"
 updated_at: "2026-11-23T16:01:14Z"
+created: "2026-11-23T16:01:14Z"
+date: "2026-11-23"
 ---
 - Archived full text: [[token-level-truth-real-time-hallucination-detection-for-production-llms|Full archived text, with credits]]
 - Link: <https://vllm.ai/blog/2025-12-14-halugate>

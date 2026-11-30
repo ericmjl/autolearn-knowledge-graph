@@ -7,6 +7,8 @@ inputs: ["notes-on-who-watches-the-judge-calibrating-llm-as-a-judge", "calibrate
 provenance_urls: ["https://www.tekstream.com/blog/llm-as-a-judge-calibration-ai-quality/", "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/", "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"]
 refutation_status: "untested"
 answers_questions: ["How often does a calibrated judge drift out of agreement in production, and what keeps it honest after re-calibration?"]
+created: "2026-11-27T08:03:02Z"
+date: "2026-11-27"
 ---
 Agent synthesis
 

@@ -7,6 +7,8 @@ inputs: ["notes-on-agentic-verification", "notes-on-your-ai-product-needs-evals-
 provenance_urls: ["https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://konghq.com/blog/engineering/how-we-used-agentic-ai-to-fix-kong-gateways-flakiest-tests"]
 refutation_status: "untested"
 answers_questions: ["How do self-verifying agents handle flaky tests and oracle rot in fast feedback loops?"]
+created: "2026-11-21T03:07:58Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

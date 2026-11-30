@@ -5,6 +5,8 @@ raw: "rrsi-regularized-recursive-self-improvement-of-agent-harnesses"
 url: "https://arxiv.org/html/2609.24972v1"
 created_at: "2026-11-26T13:02:12Z"
 updated_at: "2026-11-26T13:02:12Z"
+created: "2026-11-26T13:02:12Z"
+date: "2026-11-26"
 ---
 - Archived full text: [[rrsi-regularized-recursive-self-improvement-of-agent-harnesses|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2609.24972v1>

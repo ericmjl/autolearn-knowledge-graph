@@ -7,6 +7,8 @@ inputs: ["notes-on-how-we-detect-frontier-model-misalignment", "activation-probe
 provenance_urls: ["https://openai.com/index/how-we-detect-frontier-model-misalignment/", "https://arxiv.org/html/2609.19101v2", "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://www.goodfire.com/research/reward-hacking-activation-monitors"]
 refutation_status: "untested"
 answers_questions: ["When an activation probe fires inside a running agent loop, does the system suppress or escalate the action, or just log it, and does any production system actually act on the flag?"]
+created: "2026-11-25T02:03:48Z"
+date: "2026-11-25"
 ---
 Agent synthesis
 

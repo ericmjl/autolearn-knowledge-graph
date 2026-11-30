@@ -7,6 +7,8 @@ inputs: ["notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-
 provenance_urls: ["https://vectoryai.com/blog/eval-variance-pass-at-k-and-suite-saturation/", "https://www.anthropic.com/research/demystifying-evals-for-ai-agents", "https://hamel.dev/blog/posts/evals/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["When capability eval tasks saturate, is there a principled rule for graduating them into regression suites, and what happens when they don't?"]
+created: "2026-11-21T23:06:23Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

@@ -5,6 +5,8 @@ raw: "fresh-memory-stale-plans-dependency-scoped-validation-for-distributed-llm-
 url: "https://arxiv.org/html/2609.03340v1"
 created_at: "2026-11-26T06:01:27Z"
 updated_at: "2026-11-26T06:01:27Z"
+created: "2026-11-26T06:01:27Z"
+date: "2026-11-26"
 ---
 - Archived full text: [[fresh-memory-stale-plans-dependency-scoped-validation-for-distributed-llm-agent-memory|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2609.03340v1>

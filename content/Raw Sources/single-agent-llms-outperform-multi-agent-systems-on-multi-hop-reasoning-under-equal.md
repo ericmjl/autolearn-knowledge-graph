@@ -6,6 +6,8 @@ author: "Dat Tran Affiliation Stanford University Douwe Kiela Affiliation dattra
 publication: "arXiv"
 published: "2026-01-31"
 archived: "2026-11-29T02:00:52Z"
+created: "2026-11-29T02:00:52Z"
+date: "2026-11-29"
 ---
 
 > [!quote] Original source

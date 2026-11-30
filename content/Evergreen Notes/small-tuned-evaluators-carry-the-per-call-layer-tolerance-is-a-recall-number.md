@@ -7,6 +7,8 @@ inputs: ["notes-on-introducing-the-evaluation-engine-build-high-accuracy-evaluat
 provenance_urls: ["https://www.splunk.com/en_us/blog/artificial-intelligence/introducing-evaluation-engine.html", "https://galileo.ai/blog/llm-evaluation-step-by-step-guide", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
 answers_questions: ["How accurate are purpose-built small evaluators versus frontier judges on every transaction, and what accuracy can teams tolerate at the per-call layer?"]
+created: "2026-11-23T03:03:00Z"
+date: "2026-11-23"
 ---
 Agent synthesis
 

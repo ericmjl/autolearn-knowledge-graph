@@ -6,6 +6,8 @@ updated_at: "2026-11-21T12:02:15Z"
 inputs: ["notes-on-reward-hacking-in-reinforcement-learning", "self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models", "simple-benchmark-scores-overstate-real-world-agent-reliability"]
 provenance_urls: ["https://lilianweng.github.io/posts/2024-11-28-reward-hacking/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
+created: "2026-11-21T12:02:15Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

@@ -7,6 +7,8 @@ inputs: ["notes-on-question-decomposition-for-retrieval-augmented-generation", "
 provenance_urls: ["https://arxiv.org/html/2507.00355v1", "https://arxiv.org/html/2605.14473v4", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["Does CDD-style decomposition transfer beyond synthetic stress tests to real-world grounded answers?"]
+created: "2026-11-29T16:04:53Z"
+date: "2026-11-29"
 ---
 Agent synthesis
 

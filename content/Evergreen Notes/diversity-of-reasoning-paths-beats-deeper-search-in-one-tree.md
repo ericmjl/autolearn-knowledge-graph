@@ -7,6 +7,8 @@ inputs: ["notes-on-forest-of-thought-scaling-test-time-compute-for-enhancing-llm
 provenance_urls: ["https://arxiv.org/html/2412.09078v5", "https://arxiv.org/abs/2201.11903", "https://arxiv.org/abs/2305.10601"]
 refutation_status: "untested"
 answers_questions: ["Does tree-of-thought multi-path search pay for itself at scale, where does the token cost outweigh the accuracy gain?"]
+created: "2026-11-22T03:02:36Z"
+date: "2026-11-22"
 ---
 Agent synthesis
 

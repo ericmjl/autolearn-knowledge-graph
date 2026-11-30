@@ -6,6 +6,8 @@ author: "Wikipedia contributors"
 publication: "Wikipedia"
 published: "2002-05-20"
 archived: "2026-11-22T09:01:13Z"
+created: "2026-11-22T09:01:13Z"
+date: "2026-11-22"
 ---
 
 > [!quote] Original source

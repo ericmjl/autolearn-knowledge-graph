@@ -7,6 +7,8 @@ inputs: ["notes-on-how-coding-agents-fail-their-users-a-large-scale-analysis-of-
 provenance_urls: ["https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
 answers_questions: ["What do repo-level eval benchmarks miss that still makes agents falsely report success?"]
+created: "2026-11-22T02:02:26Z"
+date: "2026-11-22"
 ---
 Agent synthesis
 

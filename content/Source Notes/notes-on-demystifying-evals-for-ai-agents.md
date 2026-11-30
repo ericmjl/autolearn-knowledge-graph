@@ -5,6 +5,8 @@ raw: "demystifying-evals-for-ai-agents"
 url: "https://www.anthropic.com/research/demystifying-evals-for-ai-agents"
 created_at: "2026-11-21T13:02:07Z"
 updated_at: "2026-11-21T13:02:07Z"
+created: "2026-11-21T13:02:07Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[demystifying-evals-for-ai-agents|Full archived text, with credits]]
 - Link: <https://www.anthropic.com/research/demystifying-evals-for-ai-agents>

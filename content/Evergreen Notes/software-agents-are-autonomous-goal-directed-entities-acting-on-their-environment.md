@@ -7,6 +7,8 @@ inputs: ["notes-on-agent-wikipedia", "interleaved-reasoning-and-acting-ground-st
 provenance_urls: ["https://en.wikipedia.org/wiki/Agent", "https://arxiv.org/abs/2210.03629", "https://arxiv.org/abs/2005.11401"]
 refutation_status: "untested"
 answers_questions: ["How do interleaved reasoning-and-acting agents handle stale external sources once their sources age out?"]
+created: "2026-11-22T09:03:23Z"
+date: "2026-11-22"
 ---
 Agent synthesis
 

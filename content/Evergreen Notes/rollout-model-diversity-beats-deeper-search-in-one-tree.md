@@ -7,6 +7,8 @@ inputs: ["notes-on-scaling-test-time-compute-for-llm-agents", "diversity-of-reas
 provenance_urls: ["https://arxiv.org/html/2506.12928v1", "https://arxiv.org/html/2412.09078v5", "https://arxiv.org/abs/2201.11903", "https://arxiv.org/abs/2305.10601"]
 refutation_status: "untested"
 answers_questions: ["Does the diversity-beats-depth reasoning result hold across model families, or is it an artifact of QwQ-class models?"]
+created: "2026-11-28T03:04:13Z"
+date: "2026-11-28"
 ---
 Agent synthesis
 

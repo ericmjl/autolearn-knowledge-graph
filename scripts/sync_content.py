@@ -75,6 +75,35 @@ def yq(s: str) -> str:
     return json.dumps(s, ensure_ascii=False)
 
 
+def addition_date(fm: str) -> str:
+    """When the wiki added this page, not the original publication date.
+
+    Prefer the pipeline's `added` (set at ingest, or recovered for pre-restructure
+    seed sources). Fall back to `fetched_at` / `created_at`.
+    """
+    return fm_get(fm, "added") or fm_get(fm, "fetched_at") or fm_get(fm, "created_at") or fm_get(fm, "created")
+
+
+def date_only(iso: str) -> str:
+    return iso[:10] if re.match(r"\d{4}-\d{2}-\d{2}", iso or "") else iso
+
+
+def ensure_created_frontmatter(text: str) -> str:
+    """Quartz CreatedModifiedDate only reads `created`/`modified`/`published`.
+
+    Wiki notes use `created_at`, so copy that into `created` (and `date`) on the
+    published copy without changing the original note.
+    """
+    fm, body = split_frontmatter(text)
+    if not fm or fm_get(fm, "created"):
+        return text
+    src = addition_date(fm)
+    if not src:
+        return text
+    fm = fm.rstrip() + f"\ncreated: {yq(src)}\ndate: {yq(date_only(src))}"
+    return f"---\n{fm}\n---\n{body}"
+
+
 def fix_links(text: str, published: set[str]) -> str:
     """Turn wikilinks to unpublished targets into plain text."""
 
@@ -207,6 +236,7 @@ def drop_leading_h1(text: str) -> str:
 
 def render_raw(stem: str, text: str, published: set[str], cache: dict, use_llm: bool) -> str:
     fm, body = split_frontmatter(text)
+    added = addition_date(fm)
     c = credit_for(stem, fm, body, cache, use_llm)
     # drop the wiki's own header block (title + bullets) before the first ---
     parts = re.split(r"^---\s*$", body, maxsplit=1, flags=re.M)
@@ -226,6 +256,8 @@ def render_raw(stem: str, text: str, published: set[str], cache: dict, use_llm: 
         f"publication: {yq(c['publication'])}",
         f"published: {yq(c['date'])}",
         f"archived: {yq(fm_get(fm, 'fetched_at'))}",
+        f"created: {yq(added)}",
+        f"date: {yq(date_only(added))}",
         "---",
         "",
         '> [!quote] Original source',
@@ -328,6 +360,7 @@ def main() -> int:
                 text = fix_links(text, published)
             if src != "raw":
                 text = drop_leading_h1(text)
+                text = ensure_created_frontmatter(text)
             (out / p.name).write_text(text, encoding="utf-8")
 
     hits = scan_secrets(stage)

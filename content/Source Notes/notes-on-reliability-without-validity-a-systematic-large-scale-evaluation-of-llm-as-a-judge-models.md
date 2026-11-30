@@ -5,6 +5,8 @@ raw: "reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as
 url: "https://arxiv.org/html/2606.19544v1"
 created_at: "2026-11-25T04:01:49Z"
 updated_at: "2026-11-25T04:01:49Z"
+created: "2026-11-25T04:01:49Z"
+date: "2026-11-25"
 ---
 - Archived full text: [[reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2606.19544v1>

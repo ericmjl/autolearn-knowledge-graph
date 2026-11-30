@@ -5,6 +5,8 @@ raw: "sentinelagent-graph-based-anomaly-detection-in-llm-based-multi-agent-syste
 url: "https://arxiv.org/html/2505.24201v1"
 created_at: "2026-11-23T14:01:59Z"
 updated_at: "2026-11-23T14:01:59Z"
+created: "2026-11-23T14:01:59Z"
+date: "2026-11-23"
 ---
 - Archived full text: [[sentinelagent-graph-based-anomaly-detection-in-llm-based-multi-agent-systems|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2505.24201v1>

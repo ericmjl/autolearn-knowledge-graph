@@ -5,6 +5,8 @@ raw: "react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2
 url: "https://arxiv.org/abs/2210.03629"
 created_at: "2026-11-21T03:02:23Z"
 updated_at: "2026-11-21T03:02:23Z"
+created: "2026-11-21T03:02:23Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2023|Full archived text, with credits]]
 - Link: <https://arxiv.org/abs/2210.03629>

@@ -5,6 +5,8 @@ raw: "chaincheck-near-perfect-evidence-sufficiency-scores-can-conceal-sensitivit
 url: "https://arxiv.org/html/2611.11965v1"
 created_at: "2026-11-27T05:04:20Z"
 updated_at: "2026-11-27T05:04:20Z"
+created: "2026-11-27T05:04:20Z"
+date: "2026-11-27"
 ---
 - Archived full text: [[chaincheck-near-perfect-evidence-sufficiency-scores-can-conceal-sensitivity-to|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2611.11965v1>

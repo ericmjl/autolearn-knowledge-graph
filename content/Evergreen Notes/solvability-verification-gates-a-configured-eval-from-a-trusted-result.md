@@ -7,6 +7,8 @@ inputs: ["notes-on-inspect-cyber", "two-config-files-make-sandboxed-cyber-evals-
 provenance_urls: ["https://inspect.cyber.aisi.org.uk/configuration-validation.html", "https://www.aisi.gov.uk/blog/inspect-cyber", "https://simonwillison.net/2026/Aug/5/incident-report/", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["How does Inspect Cyber's two-file sandbox structure verify solvability before a result is trusted?"]
+created: "2026-11-27T09:02:35Z"
+date: "2026-11-27"
 ---
 Agent synthesis
 

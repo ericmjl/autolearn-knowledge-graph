@@ -6,6 +6,8 @@ author: "AgentPatterns.ai (no individual author named)"
 publication: "AgentPatterns.ai"
 published: "2026-03-28"
 archived: "2026-11-23T20:01:11Z"
+created: "2026-11-23T20:01:11Z"
+date: "2026-11-23"
 ---
 
 > [!quote] Original source

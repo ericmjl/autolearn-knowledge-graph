@@ -6,6 +6,8 @@ author: "AI"
 publication: "arXiv"
 published: "2025-12-30"
 archived: "2026-11-29T03:00:58Z"
+created: "2026-11-29T03:00:58Z"
+date: "2026-11-29"
 ---
 
 > [!quote] Original source

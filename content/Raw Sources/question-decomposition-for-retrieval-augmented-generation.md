@@ -6,6 +6,8 @@ author: "Paul J L Ammann"
 publication: "arXiv"
 published: "2026-01-31"
 archived: "2026-11-29T16:02:50Z"
+created: "2026-11-29T16:02:50Z"
+date: "2026-11-29"
 ---
 
 > [!quote] Original source

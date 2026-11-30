@@ -6,6 +6,8 @@ author: "Vrinda Damani"
 publication: "Future AGI"
 published: "2025-12-08"
 archived: "2026-11-25T11:00:56Z"
+created: "2026-11-25T11:00:56Z"
+date: "2026-11-25"
 ---
 
 > [!quote] Original source

@@ -6,6 +6,8 @@ author: "Maria Paktiti"
 publication: "workos.com"
 published: "2026-10-02"
 archived: "2026-11-25T10:02:26Z"
+created: "2026-11-25T10:02:26Z"
+date: "2026-11-25"
 ---
 
 > [!quote] Original source

@@ -5,6 +5,8 @@ raw: "1-introduction"
 url: "https://arxiv.org/html/2607.08124v3"
 created_at: "2026-11-25T07:01:47Z"
 updated_at: "2026-11-25T07:01:47Z"
+created: "2026-11-25T07:01:47Z"
+date: "2026-11-25"
 ---
 - Archived full text: [[1-introduction|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2607.08124v3>

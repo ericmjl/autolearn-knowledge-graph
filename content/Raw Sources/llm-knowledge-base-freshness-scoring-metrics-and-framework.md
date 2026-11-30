@@ -6,6 +6,8 @@ author: "Emily Winks"
 publication: "Atlan"
 published: "2026-04-14"
 archived: "2026-11-23T22:01:18Z"
+created: "2026-11-23T22:01:18Z"
+date: "2026-11-23"
 ---
 
 > [!quote] Original source

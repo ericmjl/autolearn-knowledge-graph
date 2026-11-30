@@ -6,6 +6,8 @@ updated_at: "2026-11-21T06:05:03Z"
 inputs: ["notes-on-patterns-for-building-cybersecurity-evals", "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits", "safety-classifiers-fail-unattended-agents-need-a-real-sandbox"]
 provenance_urls: ["https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
+created: "2026-11-21T06:05:03Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

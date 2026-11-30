@@ -7,6 +7,8 @@ inputs: ["notes-on-effective-context-engineering-for-ai-agents", "context-packin
 provenance_urls: ["https://www.anthropic.com/research/effective-context-engineering-for-ai-agents", "https://addyosmani.com/blog/ai-coding-workflow/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How do you decide what context to pack for an agent: what signals should drive selection once the model sees all of a repo?"]
+created: "2026-11-21T18:02:57Z"
+date: "2026-11-21"
 ---
 Agent synthesis
 

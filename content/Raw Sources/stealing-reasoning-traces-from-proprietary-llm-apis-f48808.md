@@ -6,6 +6,8 @@ author: "Ilia Shumailov Affiliation AI Sequrity Company"
 publication: "arXiv"
 published: "2026-07-16"
 archived: "2026-11-29T09:01:06Z"
+created: "2026-11-29T09:01:06Z"
+date: "2026-11-29"
 ---
 
 > [!quote] Original source

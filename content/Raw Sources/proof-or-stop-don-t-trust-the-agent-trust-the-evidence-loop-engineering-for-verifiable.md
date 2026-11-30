@@ -6,6 +6,8 @@ author: "Jek Huang † † thanks Corresponding author jek huang ai"
 publication: "arXiv"
 published: "2026-06-23"
 archived: "2026-11-28T02:01:39Z"
+created: "2026-11-28T02:01:39Z"
+date: "2026-11-28"
 ---
 
 > [!quote] Original source

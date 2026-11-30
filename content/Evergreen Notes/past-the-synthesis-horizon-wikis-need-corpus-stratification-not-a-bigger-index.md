@@ -7,6 +7,8 @@ inputs: ["notes-on-llm-wiki-is-not-a-rag-replacement-it-s-a-synthesis-time-decis
 provenance_urls: ["https://ranjankumar.in/llm-wiki-synthesis-time-decision-rag-agentic-memory", "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation"]
 refutation_status: "untested"
 answers_questions: ["At what scale does a compiled wiki stop beating per-query RAG, and at what point do the lint and re-ingestion costs outweigh the upfront integration gains?"]
+created: "2026-11-27T15:03:41Z"
+date: "2026-11-27"
 ---
 Agent synthesis
 

@@ -7,6 +7,8 @@ inputs: ["notes-on-seeing-the-whole-elephant-a-benchmark-for-failure-attribution
 provenance_urls: ["https://arxiv.org/html/2604.22708v1", "https://blog.langchain.dev/langgraph-multi-agent-workflows/", "https://en.wikipedia.org/wiki/Multi-agent_system"]
 refutation_status: "untested"
 answers_questions: ["When tool-heavy monoliths fail, what does decomposition change about evaluation: which agent gets blamed when the graph fails?"]
+created: "2026-11-26T07:01:53Z"
+date: "2026-11-26"
 ---
 Agent synthesis
 

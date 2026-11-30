@@ -5,6 +5,8 @@ raw: "the-80-problem-in-agentic-coding"
 url: "https://addyo.substack.com/p/the-80-problem-in-agentic-coding"
 created_at: "2026-11-23T04:01:17Z"
 updated_at: "2026-11-23T04:01:17Z"
+created: "2026-11-23T04:01:17Z"
+date: "2026-11-23"
 ---
 - Archived full text: [[the-80-problem-in-agentic-coding|Full archived text, with credits]]
 - Link: <https://addyo.substack.com/p/the-80-problem-in-agentic-coding>

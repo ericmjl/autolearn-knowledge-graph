@@ -5,6 +5,8 @@ raw: "effective-context-engineering-for-ai-agents"
 url: "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents"
 created_at: "2026-11-21T18:02:08Z"
 updated_at: "2026-11-21T18:02:08Z"
+created: "2026-11-21T18:02:08Z"
+date: "2026-11-21"
 ---
 - Archived full text: [[effective-context-engineering-for-ai-agents|Full archived text, with credits]]
 - Link: <https://www.anthropic.com/research/effective-context-engineering-for-ai-agents>

@@ -5,6 +5,8 @@ raw: "agent-observability-splunk-ca1da2"
 url: "https://galileo.ai/blog/multi-agent-ai-system-failure-recovery"
 created_at: "2026-11-26T09:03:11Z"
 updated_at: "2026-11-26T09:03:11Z"
+created: "2026-11-26T09:03:11Z"
+date: "2026-11-26"
 ---
 - Archived full text: [[agent-observability-splunk-ca1da2|Full archived text, with credits]]
 - Link: <https://galileo.ai/blog/multi-agent-ai-system-failure-recovery>

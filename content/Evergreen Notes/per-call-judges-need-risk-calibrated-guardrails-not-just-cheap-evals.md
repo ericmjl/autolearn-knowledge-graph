@@ -7,6 +7,8 @@ inputs: ["notes-on-task-specific-llm-evals-that-do-don-t-work", "purpose-built-s
 provenance_urls: ["https://eugeneyan.com/writing/evals/", "https://galileo.ai/blog/llm-evaluation-step-by-step-guide", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
 answers_questions: ["Does per-transaction product-specific evaluation hold up in high-stakes deployments where a false negative matters more than cost?"]
+created: "2026-11-23T05:03:43Z"
+date: "2026-11-23"
 ---
 Agent synthesis
 

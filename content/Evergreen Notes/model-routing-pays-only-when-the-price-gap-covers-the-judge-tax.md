@@ -7,6 +7,8 @@ inputs: ["notes-on-how-many-of-your-agent-s-calls-actually-need-a-frontier-model
 provenance_urls: ["https://www.langchain.com/blog/switchyard-agent-routing-benchmark", "https://managed-code.com/blog-post/are-ai-agents-more-expensive-than-humans", "https://larsfaye.com/articles/agentic-coding-is-a-trap", "https://blog.anthropic.com/building-effective-agents", "https://www.orcarouter.ai/blog/auto-router"]
 refutation_status: "untested"
 answers_questions: ["How do teams decide which tasks warrant expensive model routing versus cheap models, and what signals predict a task will fail automated verification?", "When does model routing pay off for a team with a small model price gap, and does the judge tax shrink with better judge models?"]
+created: "2026-11-25T03:02:47Z"
+date: "2026-11-25"
 ---
 Agent synthesis
 

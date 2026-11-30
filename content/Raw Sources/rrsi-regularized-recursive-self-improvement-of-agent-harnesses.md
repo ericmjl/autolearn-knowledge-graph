@@ -6,6 +6,8 @@ author: "Peng Xia Affiliation \\thepa Cloud AI Research"
 publication: "arXiv"
 published: "2026-07-04"
 archived: "2026-11-26T13:01:32Z"
+created: "2026-11-26T13:01:32Z"
+date: "2026-11-26"
 ---
 
 > [!quote] Original source

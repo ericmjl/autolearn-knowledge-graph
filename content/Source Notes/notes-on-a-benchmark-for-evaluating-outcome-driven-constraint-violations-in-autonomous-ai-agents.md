@@ -5,6 +5,8 @@ raw: "a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonom
 url: "https://arxiv.org/html/2512.20798v1"
 created_at: "2026-11-22T06:02:22Z"
 updated_at: "2026-11-22T06:02:22Z"
+created: "2026-11-22T06:02:22Z"
+date: "2026-11-22"
 ---
 - Archived full text: [[a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2512.20798v1>

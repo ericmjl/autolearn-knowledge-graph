@@ -5,6 +5,8 @@ raw: "continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow"
 url: "https://mlflow.org/articles/continuous-llm-evaluation/"
 created_at: "2026-11-26T03:01:23Z"
 updated_at: "2026-11-26T03:01:23Z"
+created: "2026-11-26T03:01:23Z"
+date: "2026-11-26"
 ---
 - Archived full text: [[continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow|Full archived text, with credits]]
 - Link: <https://mlflow.org/articles/continuous-llm-evaluation/>

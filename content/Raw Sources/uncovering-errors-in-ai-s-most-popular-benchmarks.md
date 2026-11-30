@@ -6,6 +6,8 @@ author: "Ella Hofmann-Coyle"
 publication: "Beaker"
 published: "2026-11-19"
 archived: "2026-11-29T04:01:02Z"
+created: "2026-11-29T04:01:02Z"
+date: "2026-11-29"
 ---
 
 > [!quote] Original source

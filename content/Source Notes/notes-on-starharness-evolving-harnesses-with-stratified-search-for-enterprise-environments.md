@@ -5,6 +5,8 @@ raw: "starharness-evolving-harnesses-with-stratified-search-for-enterprise-envir
 url: "https://arxiv.org/html/2608.24804v1"
 created_at: "2026-11-22T22:01:30Z"
 updated_at: "2026-11-22T22:01:30Z"
+created: "2026-11-22T22:01:30Z"
+date: "2026-11-22"
 ---
 - Archived full text: [[starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments|Full archived text, with credits]]
 - Link: <https://arxiv.org/html/2608.24804v1>

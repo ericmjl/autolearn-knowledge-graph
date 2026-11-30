@@ -7,6 +7,8 @@ inputs: ["notes-on-how-ai-assistance-impacts-the-formation-of-coding-skills", "a
 provenance_urls: ["https://www.anthropic.com/research/AI-assistance-coding-skills", "https://larsfaye.com/articles/agentic-coding-is-a-trap", "https://x.com/karpathy/status/2015883857489522876"]
 refutation_status: "untested"
 answers_questions: ["What does the evidence say about skill atrophy and supervision quality when overuse of agentic coding replaces direct code work?"]
+created: "2026-11-27T14:02:39Z"
+date: "2026-11-27"
 ---
 Agent synthesis
 

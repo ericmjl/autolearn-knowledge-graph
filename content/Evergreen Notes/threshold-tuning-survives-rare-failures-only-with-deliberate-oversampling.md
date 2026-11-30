@@ -7,6 +7,8 @@ inputs: ["notes-on-llm-judge-calibration-measure-correct-and-report-mlflow", "tu
 provenance_urls: ["https://mlflow.org/articles/llm-judge-calibration/", "https://hamel.dev/blog/posts/decision-model-evals/", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
 answers_questions: ["Does decision-model threshold tuning still hold when failures are rare and classes are extremely imbalanced?"]
+created: "2026-11-22T23:02:54Z"
+date: "2026-11-22"
 ---
 Agent synthesis
 

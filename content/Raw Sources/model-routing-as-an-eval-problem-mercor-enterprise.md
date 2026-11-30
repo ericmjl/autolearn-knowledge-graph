@@ -6,6 +6,8 @@ author: "Brandon Lei"
 publication: "Mercor"
 published: "2026-07-09"
 archived: "2026-11-27T07:01:45Z"
+created: "2026-11-27T07:01:45Z"
+date: "2026-11-27"
 ---
 
 > [!quote] Original source

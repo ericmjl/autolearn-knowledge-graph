@@ -7,6 +7,8 @@ inputs: ["notes-on-the-80-problem-in-agentic-coding", "agentic-coding-expands-wh
 provenance_urls: ["https://addyo.substack.com/p/the-80-problem-in-agentic-coding", "https://larsfaye.com/articles/agentic-coding-is-a-trap", "https://x.com/karpathy/status/2015883857489522876", "https://agentpatterns.ai/human/skill-atrophy/"]
 refutation_status: "untested"
 answers_questions: ["What supervision patterns preserve manual coding skills while delegating to agents?", "What interventions actually preserve human debugging and coding skills when implementation work is delegated to coding agents?"]
+created: "2026-11-23T04:01:53Z"
+date: "2026-11-23"
 ---
 Agent synthesis
 

@@ -6,6 +6,8 @@ author: "Victor Moreira"
 publication: "LangChain Blog"
 published: "2026-03-27"
 archived: "2026-11-25T18:05:16Z"
+created: "2026-11-25T18:05:16Z"
+date: "2026-11-25"
 ---
 
 > [!quote] Original source

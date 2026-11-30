@@ -7,6 +7,8 @@ inputs: ["notes-on-chaincheck-near-perfect-evidence-sufficiency-scores-can-conce
 provenance_urls: ["https://arxiv.org/html/2611.11965v1", "https://en.wikipedia.org/wiki/Rag", "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How do you implement a union-level sufficiency gate for multi-hop retrieval, and what does multi-hop gold labeling cost?"]
+created: "2026-11-27T05:05:37Z"
+date: "2026-11-27"
 ---
 Agent synthesis
 

@@ -5,6 +5,8 @@ raw: "multi-agent-handoff-patterns-that-actually-work"
 url: "https://www.orzed.com/insights/multi-agent-handoff-patterns-that-actually-work"
 created_at: "2026-11-22T05:03:26Z"
 updated_at: "2026-11-22T05:03:26Z"
+created: "2026-11-22T05:03:26Z"
+date: "2026-11-22"
 ---
 - Archived full text: [[multi-agent-handoff-patterns-that-actually-work|Full archived text, with credits]]
 - Link: <https://www.orzed.com/insights/multi-agent-handoff-patterns-that-actually-work>

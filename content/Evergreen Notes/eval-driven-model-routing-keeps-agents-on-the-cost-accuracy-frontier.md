@@ -7,6 +7,8 @@ inputs: ["notes-on-model-routing-as-an-eval-problem-mercor-enterprise", "optimiz
 provenance_urls: ["https://www.mercor.com/blog/mercor-model-routing-eval-problem/", "https://arxiv.org/abs/2407.01502", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["What optimization methods do practitioners use to find the cost-accuracy Pareto frontier for agent workloads?"]
+created: "2026-11-27T07:03:09Z"
+date: "2026-11-27"
 ---
 Agent synthesis
 
