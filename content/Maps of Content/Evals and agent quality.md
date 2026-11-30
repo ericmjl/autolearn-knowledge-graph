@@ -63,6 +63,7 @@
 - [[notes-on-evaluation-how-do-you-know-any-of-this-is-working|Evaluation: how do you know any of this is working?]]
 - [[notes-on-bench-benchmarking-ai-agents-for-the-real-world|𝜏-Bench: Benchmarking AI agents for the real-world]]
 - [[notes-on-evaluation-drift|Evaluation drift]]
+- [[notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial|How to align LLM judge with human labels: a hands-on tutorial]]
 
 ## Notes
 
@@ -144,6 +145,7 @@
 - [[decomposition-transfers-to-real-rag-only-with-a-precision-filter|Decomposition transfers to real RAG only with a precision filter]]
 - [[reliability-aware-evals-must-score-pass-k-and-end-state-outcomes|Reliability-aware evals must score pass^k and end-state outcomes]]
 - [[frozen-replay-and-falling-human-agreement-catch-judge-drift-the-score-cannot-see|Frozen replay and falling human agreement catch judge drift the score cannot see]]
+- [[judges-need-recalibration-when-their-model-prompt-or-product-changes|Judges need recalibration when their model, prompt, or product changes]]
 
 ## Open questions
 

@@ -531,6 +531,13 @@
   "publication": "eugeneyan.com",
   "date": "2026-11-19"
  },
+ "how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial": {
+  "title": "How to align LLM judge with human labels: a hands-on tutorial",
+  "url": "https://www.evidentlyai.com/blog/how-to-align-llm-judge-with-human-labels",
+  "authors": "Elena Samuylova Co-founder, CEO Evidently AI ai-evaluation code-example share on",
+  "publication": "evidentlyai.com",
+  "date": "2025-12-03"
+ },
  "how-to-evaluate-rag-faithfulness-with-llm-as-a-judge-langfuse": {
   "title": "How to evaluate RAG faithfulness with LLM-as-a-judge - Langfuse",
   "url": "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
