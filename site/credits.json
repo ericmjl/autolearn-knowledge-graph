@@ -503,6 +503,13 @@
   "publication": "Anthropic",
   "date": "2026-01-29"
  },
+ "how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana": {
+  "title": "How Asana built a custom LLM evaluation framework for AI Teammates • Asana",
+  "url": "https://asana.com/inside-asana/custom-llm-evaluation-ai-teammates",
+  "authors": "",
+  "publication": "Asana",
+  "date": "2026-11-17"
+ },
  "how-coding-agents-fail-their-users-a-large-scale-analysis-of-developer-agent-misalignment": {
   "title": "How Coding Agents Fail Their Users: A Large-Scale Analysis of Developer-Agent Misalignment in 20,574 Real-World Sessions",
   "url": "https://arxiv.org/html/2605.29442v1",

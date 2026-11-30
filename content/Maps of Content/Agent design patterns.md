@@ -31,6 +31,7 @@
 - [[notes-on-more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test|More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs]]
 - [[notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab|Capable language models can outgrow the benefits of collaboration – MIT Media Lab]]
 - [[notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems|Agent Handoff Protocols: 4 Patterns for Multi-AI Systems]]
+- [[notes-on-how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana|How Asana built a custom LLM evaluation framework for AI Teammates • Asana]]
 
 ## Notes
 
@@ -53,6 +54,7 @@
 - [[task-properties-not-agent-count-decide-when-multi-agent-complexity-pays|Task properties, not agent count, decide when multi-agent complexity pays]]
 - [[budget-matched-baselines-and-scaffold-accounting-separate-coordination-gains-from|Budget-matched baselines and scaffold accounting separate coordination gains from sampling effects]]
 - [[single-agent-reasoning-wins-on-matched-budgets-until-context-degrades|Single-agent reasoning wins on matched budgets until context degrades]]
+- [[layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]]
 
 ## Open questions
 

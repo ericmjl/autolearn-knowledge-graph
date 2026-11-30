@@ -65,6 +65,7 @@
 - [[notes-on-evaluation-drift|Evaluation drift]]
 - [[notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial|How to align LLM judge with human labels: a hands-on tutorial]]
 - [[notes-on-tell-me-about-yourself-llms-are-aware-of-their-learned-behaviors|Tell me about yourself: LLMs are aware of their learned behaviors]]
+- [[notes-on-how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana|How Asana built a custom LLM evaluation framework for AI Teammates • Asana]]
 
 ## Notes
 

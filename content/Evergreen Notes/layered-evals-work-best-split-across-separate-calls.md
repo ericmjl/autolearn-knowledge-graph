@@ -2,25 +2,29 @@
 type: "evergreen"
 title: "Layered evals work best split across separate calls"
 created_at: "2026-11-21T03:02:25Z"
-updated_at: "2026-11-21T03:02:25Z"
-inputs: ["notes-on-your-ai-product-needs-evals-hamel-husain", "notes-on-building-effective-agents-anthropic"]
-provenance_urls: ["https://hamel.dev/blog/posts/evals/", "https://blog.anthropic.com/building-effective-agents"]
+updated_at: "2026-11-30T07:04:21Z"
+inputs: ["notes-on-your-ai-product-needs-evals-hamel-husain", "notes-on-building-effective-agents-anthropic", "notes-on-how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana"]
+provenance_urls: ["https://hamel.dev/blog/posts/evals/", "https://blog.anthropic.com/building-effective-agents", "https://asana.com/inside-asana/custom-llm-evaluation-ai-teammates"]
 refutation_status: "untested"
+answers_questions: ["What does splitting guardrails and evals across separate LLM calls cost in latency and token spend, and when is it not worth it?"]
 created: "2026-11-21T03:02:25Z"
 date: "2026-11-21"
 ---
 Agent synthesis
 
-Evals work best as a layered stack of unit tests, model/human eval, and A/B testing, with guardrails and evals split across separate LLM calls rather than embedded in a single prompt. The mechanism is that each layer has different cost and cadence: fast, scoped unit tests run on every change, model and human eval runs on a set cadence, and A/B testing is reserved for significant changes. Keeping evaluation as its own layer, and separating guardrails and evals from the main generation call, lets each check do its job without being diluted inside one prompt.
+Evals work best as a layered stack of unit tests, model/human eval, and A/B testing, split across separate LLM calls rather than embedded in one prompt, and split again at the call-type level when a single execution fans out. The mechanism is that each layer and each call type carries a distinct cost and cadence: fast, scoped unit tests run on every change, model and human eval runs on a set cadence, and A/B testing is reserved for significant changes, while an agent execution may hide up to seven different kinds of LLM calls behind one user-facing reply. One aggregate pass rate averages away exactly the differences that decide which model wins per call.
 
-Hamel Husain's "Your AI Product Needs Evals" supplies the layered stack: Level 1 unit tests, Level 2 model and human eval, Level 3 A/B testing, with rising cost and cadence, plus product-specific evals rather than generic benchmarks, and eval infrastructure reused for debugging, data curation, and fine-tuning. Anthropic's "Building effective agents" supplies the call-separation principle: guardrails and evals work better when split across separate LLM calls, and parallelization across independent subtasks with voting improves complex tasks. Anthropic also stresses simple, composable patterns over complex frameworks, and careful testing in sandboxed environments for agents.
+Hamel Husain's "Your AI Product Needs Evals" supplies the layered stack, with product-specific evals over generic benchmarks. Anthropic's "Building effective agents" supplies the call-separation principle: guardrails and evals work better when they are their own call, with parallelization across independent subtasks. The Asana source supplies the fan-out mechanism: a single AI Teammates execution can involve up to seven distinct types of LLM calls, each with its own prompt, job, and latency-cost-quality weights, so models are evaluated separately per execution type, with a four-stage pipeline (code-run evals, end-to-end benchmarks, roll-up analysis, internal dogfooding) that turns results into per-call-type model recommendations. Asana also holds its models to "fix the mistake with prompts and context before holding it accountable," since optimizations that worked for older models may not suit newer ones and provider defaults differ.
 
-Together, the two sources show that evaluation is not a bolt-on checklist but an architectural layer: a stack of progressively costlier checks, each run as its own step rather than folded into the generation prompt. No single source alone makes this full claim—Husain describes the layers but not the separate-call mechanism, while Anthropic describes separate calls but not the three-level stack. The combination yields the stronger design rule: build the layered eval stack, and implement each layer as its own LLM call or check, so evals stay cheap, frequent, and honest about what they measure.
+Together, the three inputs show that separation is a rule at two scales: the layered eval stack separated from the generation call, and the per-call-type split when execution fans out. The practical floor is the code-run eval, which absorbs the simpler, deterministic interactions and produces cost, latency, and correctness summaries fast enough for every change. The split is not worth it for those simple calls; it is worth it for the fan-out, where the aggregate hides the expensive or slow path.
+
+Build the layered stack, run each layer as its own check, give the fan-out its own per-call-type eval surface, and let the cheap code-run stage absorb the simple calls.
 
 ## Where it comes from
 
 - [[notes-on-your-ai-product-needs-evals-hamel-husain|Your AI Product Needs Evals (Hamel Husain)]]
 - [[notes-on-building-effective-agents-anthropic|Building effective agents (Anthropic)]]
+- [[notes-on-how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana|How Asana built a custom LLM evaluation framework for AI Teammates • Asana]]
 
 ## What this builds on
 
