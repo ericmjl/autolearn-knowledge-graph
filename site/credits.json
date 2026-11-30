@@ -1056,6 +1056,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "stealing-openai-reasoning-traces-via-compaction-smuggling-xint-blog-insights-from": {
+  "title": "Stealing OpenAI Reasoning Traces via Compaction Smuggling - Xint Blog | Insights from Offensive Security Researchers",
+  "url": "https://xint.io/blog/compaction-smuggling-reasoning-traces",
+  "authors": "Tim Becker",
+  "publication": "Xint Blog | Insights from Offensive Security Researchers",
+  "date": "2026-10-26"
+ },
  "stealing-reasoning-traces-from-proprietary-llm-apis": {
   "title": "Stealing Reasoning Traces from Proprietary LLM APIs",
   "url": "https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/",

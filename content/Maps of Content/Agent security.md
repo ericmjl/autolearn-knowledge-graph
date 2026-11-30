@@ -37,6 +37,7 @@
 - [[notes-on-stealing-reasoning-traces-from-proprietary-llm-apis-f48808|Stealing Reasoning Traces from Proprietary LLM APIs]]
 - [[notes-on-tell-me-about-yourself-llms-are-aware-of-their-learned-behaviors|Tell me about yourself: LLMs are aware of their learned behaviors]]
 - [[notes-on-one-shot-dominance-knowledge-poisoning-attack-on-retrieval-augmented-generation-systems|One Shot Dominance: Knowledge Poisoning Attack on Retrieval-Augmented Generation Systems]]
+- [[notes-on-stealing-openai-reasoning-traces-via-compaction-smuggling-xint-blog-insights-from|Stealing OpenAI Reasoning Traces via Compaction Smuggling - Xint Blog | Insights from Offensive Security Researchers]]
 
 ## Notes
 
