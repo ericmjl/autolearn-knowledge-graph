@@ -49,6 +49,7 @@
 - [[notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog|Routing Cuts AI Costs But the Model Still Needs Watching | Fiddler AI Blog]]
 - [[notes-on-verification-as-an-architectural-layer-for-llm-agents|Verification as an Architectural Layer for LLM Agents]]
 - [[notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents|HackBench: Detecting and Localizing Reward Hacking in Autoresearch Agents]]
+- [[notes-on-how-we-monitor-internal-coding-agents-for-misalignment|How we monitor internal coding agents for misalignment]]
 
 ## Notes
 

@@ -68,6 +68,7 @@
 - [[notes-on-how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana|How Asana built a custom LLM evaluation framework for AI Teammates • Asana]]
 - [[notes-on-part-2-evals-as-a-deployment-gate-and-how-to-know-when-they-drift|Part 2: Evals as a deployment gate — and how to know when they drift]]
 - [[notes-on-faithfulness-evaluator|Faithfulness evaluator]]
+- [[notes-on-how-we-monitor-internal-coding-agents-for-misalignment|How we monitor internal coding agents for misalignment]]
 
 ## Notes
 
@@ -153,6 +154,7 @@
 - [[behavioral-self-awareness-transfers-across-personas-but-not-across-trigger-directions|Behavioral self-awareness transfers across personas but not across trigger directions]]
 - [[a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them|A CI gate misses slow leaks; baselines and shadow evals catch them]]
 - [[agent-faithfulness-is-trace-level-the-last-turn-is-judged-against-the-whole-history|Agent faithfulness is trace-level: the last turn is judged against the whole history]]
+- [[trajectory-level-evals-expose-the-misalignment-task-success-hides|Trajectory-level evals and production monitoring expose what task success hides]]
 
 ## Open questions
 

@@ -587,6 +587,13 @@
   "publication": "OpenAI",
   "date": "2026-10-29"
  },
+ "how-we-monitor-internal-coding-agents-for-misalignment": {
+  "title": "How we monitor internal coding agents for misalignment",
+  "url": "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment/",
+  "authors": "",
+  "publication": "OpenAI",
+  "date": "2026-03-19"
+ },
  "how-we-used-agentic-ai-to-automate-fixes-for-flaky-tests": {
   "title": "How We Used Agentic AI to Automate Fixes for Flaky Tests",
   "url": "https://konghq.com/blog/engineering/how-we-used-agentic-ai-to-fix-kong-gateways-flakiest-tests",
