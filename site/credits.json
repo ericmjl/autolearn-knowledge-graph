@@ -783,6 +783,13 @@
   "publication": "AddyOsmani.com",
   "date": "2026-01-04"
  },
+ "one-shot-dominance-knowledge-poisoning-attack-on-retrieval-augmented-generation-systems": {
+  "title": "One Shot Dominance: Knowledge Poisoning Attack on Retrieval-Augmented Generation Systems",
+  "url": "https://arxiv.org/html/2505.11548v1",
+  "authors": "Zhiyuan Chang",
+  "publication": "arXiv",
+  "date": "2024-05-31"
+ },
  "openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed": {
   "title": "OpenAI’s August fix for theft of reasoning traces was quickly bypassed",
   "url": "https://www.csoonline.com/article/4240662/openais-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed.html",

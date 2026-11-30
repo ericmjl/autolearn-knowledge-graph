@@ -36,6 +36,7 @@
 - [[notes-on-from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents|From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents]]
 - [[notes-on-stealing-reasoning-traces-from-proprietary-llm-apis-f48808|Stealing Reasoning Traces from Proprietary LLM APIs]]
 - [[notes-on-tell-me-about-yourself-llms-are-aware-of-their-learned-behaviors|Tell me about yourself: LLMs are aware of their learned behaviors]]
+- [[notes-on-one-shot-dominance-knowledge-poisoning-attack-on-retrieval-augmented-generation-systems|One Shot Dominance: Knowledge Poisoning Attack on Retrieval-Augmented Generation Systems]]
 
 ## Notes
 
@@ -77,6 +78,7 @@
 - [[typed-invariants-turn-compaction-boundaries-into-testable-checkpoints|Typed invariants turn compaction boundaries into testable checkpoints]]
 - [[behavioral-self-awareness-transfers-across-personas-but-not-across-trigger-directions|Behavioral self-awareness transfers across personas but not across trigger directions]]
 - [[trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts|Trajectory monitors catch hack presence but localize it poorly in long rollouts]]
+- [[grounding-cannot-defend-against-poisoned-evidence-built-like-chains|Grounding cannot defend against poisoned evidence built like chains]]
 
 ## Open questions
 

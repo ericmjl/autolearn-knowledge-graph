@@ -18,6 +18,7 @@
 - [[notes-on-retrieval-augmented-generation-with-conflicting-evidence|Retrieval-Augmented Generation with Conflicting Evidence]]
 - [[notes-on-sure-rag-sufficiency-and-uncertainty-aware-evidence-verification-for-selective-retrieval|SURE-RAG: Sufficiency and Uncertainty-Aware Evidence Verification for Selective Retrieval-Augmented Generation]]
 - [[notes-on-question-decomposition-for-retrieval-augmented-generation|Question Decomposition for Retrieval-Augmented Generation]]
+- [[notes-on-one-shot-dominance-knowledge-poisoning-attack-on-retrieval-augmented-generation-systems|One Shot Dominance: Knowledge Poisoning Attack on Retrieval-Augmented Generation Systems]]
 
 ## Notes
 
