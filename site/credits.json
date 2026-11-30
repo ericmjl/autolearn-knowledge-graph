@@ -1042,6 +1042,13 @@
   "publication": "eugeneyan.com",
   "date": "2024-03-31"
  },
+ "tell-me-about-yourself-llms-are-aware-of-their-learned-behaviors": {
+  "title": "Tell me about yourself: LLMs are aware of their learned behaviors",
+  "url": "https://arxiv.org/html/2501.11120v1",
+  "authors": "Jan Betley Affiliation Truthful AI",
+  "publication": "arXiv",
+  "date": "2024-09-11"
+ },
  "test-wikipedia": {
   "title": "Test - Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Test",

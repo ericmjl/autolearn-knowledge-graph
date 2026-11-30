@@ -64,6 +64,7 @@
 - [[notes-on-bench-benchmarking-ai-agents-for-the-real-world|𝜏-Bench: Benchmarking AI agents for the real-world]]
 - [[notes-on-evaluation-drift|Evaluation drift]]
 - [[notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial|How to align LLM judge with human labels: a hands-on tutorial]]
+- [[notes-on-tell-me-about-yourself-llms-are-aware-of-their-learned-behaviors|Tell me about yourself: LLMs are aware of their learned behaviors]]
 
 ## Notes
 
@@ -146,6 +147,7 @@
 - [[reliability-aware-evals-must-score-pass-k-and-end-state-outcomes|Reliability-aware evals must score pass^k and end-state outcomes]]
 - [[frozen-replay-and-falling-human-agreement-catch-judge-drift-the-score-cannot-see|Frozen replay and falling human agreement catch judge drift the score cannot see]]
 - [[judges-need-recalibration-when-their-model-prompt-or-product-changes|Judges need recalibration when their model, prompt, or product changes]]
+- [[behavioral-self-awareness-transfers-across-personas-but-not-across-trigger-directions|Behavioral self-awareness transfers across personas but not across trigger directions]]
 
 ## Open questions
 
