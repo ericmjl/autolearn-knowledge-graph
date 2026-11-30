@@ -19,6 +19,7 @@
 - [[notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab|Capable language models can outgrow the benefits of collaboration – MIT Media Lab]]
 - [[notes-on-trueforge-context-compaction-explained|TrueForge Context Compaction, Explained]]
 - [[notes-on-acm-agentic-context-management-for-long-horizon-tasks|ACM: Agentic Context Management for Long Horizon Tasks]]
+- [[notes-on-before-the-tool-call-deterministic-pre-action-authorization-for-autonomous-ai-agents|Before the Tool Call: Deterministic Pre-Action Authorization for Autonomous AI Agents]]
 
 ## Notes
 

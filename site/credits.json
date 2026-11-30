@@ -195,6 +195,13 @@
   "publication": "arXiv.org",
   "date": "2026-09-16"
  },
+ "before-the-tool-call-deterministic-pre-action-authorization-for-autonomous-ai-agents": {
+  "title": "Before the Tool Call: Deterministic Pre-Action Authorization for Autonomous AI Agents",
+  "url": "https://arxiv.org/html/2603.20953v1",
+  "authors": "Uchi Uchibeke Affiliation APort Technologies Inc Affiliation Toronto, Canada Email uchi io",
+  "publication": "arXiv",
+  "date": "2025-01-01"
+ },
  "bench-benchmarking-ai-agents-for-the-real-world": {
   "title": "𝜏-Bench: Benchmarking AI agents for the real-world",
   "url": "https://sierra.ai/blog/benchmarking-ai-agents",
