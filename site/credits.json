@@ -811,6 +811,13 @@
   "publication": "Huggingface",
   "date": "2026-06-11"
  },
+ "part-2-evals-as-a-deployment-gate-and-how-to-know-when-they-drift": {
+  "title": "Part 2: Evals as a deployment gate — and how to know when they drift",
+  "url": "https://stackoverflow.blog/2026/10/07/evals-as-a-deployment-gate-and-how-to-know-when-they-drift/",
+  "authors": "Varun Jindal",
+  "publication": "Stackoverflow",
+  "date": "2026-10-07"
+ },
  "patterns-for-building-cybersecurity-evals": {
   "title": "Patterns for Building Cybersecurity Evals",
   "url": "https://eugeneyan.com/writing/cybersecurity-evals",

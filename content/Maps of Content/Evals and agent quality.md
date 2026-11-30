@@ -66,6 +66,7 @@
 - [[notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial|How to align LLM judge with human labels: a hands-on tutorial]]
 - [[notes-on-tell-me-about-yourself-llms-are-aware-of-their-learned-behaviors|Tell me about yourself: LLMs are aware of their learned behaviors]]
 - [[notes-on-how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana|How Asana built a custom LLM evaluation framework for AI Teammates • Asana]]
+- [[notes-on-part-2-evals-as-a-deployment-gate-and-how-to-know-when-they-drift|Part 2: Evals as a deployment gate — and how to know when they drift]]
 
 ## Notes
 
@@ -149,6 +150,7 @@
 - [[frozen-replay-and-falling-human-agreement-catch-judge-drift-the-score-cannot-see|Frozen replay and falling human agreement catch judge drift the score cannot see]]
 - [[judges-need-recalibration-when-their-model-prompt-or-product-changes|Judges need recalibration when their model, prompt, or product changes]]
 - [[behavioral-self-awareness-transfers-across-personas-but-not-across-trigger-directions|Behavioral self-awareness transfers across personas but not across trigger directions]]
+- [[a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them|A CI gate misses slow leaks; baselines and shadow evals catch them]]
 
 ## Open questions
 
