@@ -895,6 +895,13 @@
   "publication": "Wikipedia",
   "date": "2004-07-07"
  },
+ "ragshield-provenance-verified-defense-in-depth-against-knowledge-base-poisoning-in": {
+  "title": "RAGShield: Provenance-Verified Defense-in-Depth Against Knowledge Base Poisoning in Government Retrieval-Augmented Generation Systems",
+  "url": "https://arxiv.org/html/2604.00387v1",
+  "authors": "KrishnaSaiReddy Patil",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2023": {
   "title": "ReAct: Synergizing Reasoning and Acting in Language Models (Yao et al., ICLR 2023)",
   "url": "https://arxiv.org/abs/2210.03629",
