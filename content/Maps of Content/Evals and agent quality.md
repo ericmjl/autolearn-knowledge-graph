@@ -70,6 +70,7 @@
 - [[notes-on-faithfulness-evaluator|Faithfulness evaluator]]
 - [[notes-on-how-we-monitor-internal-coding-agents-for-misalignment|How we monitor internal coding agents for misalignment]]
 - [[notes-on-sentinel-preneurialworks-research|SENTINEL — PreneurialWorks Research]]
+- [[notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive|Online vs offline evaluation for LLM apps | HoneyHive]]
 
 ## Notes
 
