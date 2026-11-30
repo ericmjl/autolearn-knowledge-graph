@@ -50,6 +50,7 @@
 - [[notes-on-verification-as-an-architectural-layer-for-llm-agents|Verification as an Architectural Layer for LLM Agents]]
 - [[notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents|HackBench: Detecting and Localizing Reward Hacking in Autoresearch Agents]]
 - [[notes-on-how-we-monitor-internal-coding-agents-for-misalignment|How we monitor internal coding agents for misalignment]]
+- [[notes-on-sentinel-preneurialworks-research|SENTINEL — PreneurialWorks Research]]
 
 ## Notes
 
@@ -94,6 +95,7 @@
 - [[ai-helps-juniors-on-familiar-work-slows-experienced-engineers|AI helps juniors on familiar work, slows experienced engineers]]
 - [[gates-automate-ending-the-run-but-semantics-need-an-external-check|Gates automate ending the run, but semantics need an external check]]
 - [[trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts|Trajectory monitors catch hack presence but localize it poorly in long rollouts]]
+- [[group-diversity-not-identity-probes-is-the-drift-signal|Group diversity, not identity probes, is the drift signal]]
 
 ## Open questions
 

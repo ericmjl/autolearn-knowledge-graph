@@ -1007,6 +1007,13 @@
   "publication": "Simon Willison’s Weblog",
   "date": "2026-09-17"
  },
+ "sentinel-preneurialworks-research": {
+  "title": "SENTINEL — PreneurialWorks Research",
+  "url": "https://preneurial.works/research/sentinel.html",
+  "authors": "",
+  "publication": "preneurial.works",
+  "date": "2026-04-29"
+ },
  "sentinelagent-graph-based-anomaly-detection-in-llm-based-multi-agent-systems": {
   "title": "SentinelAgent: Graph-based Anomaly Detection in LLM-based Multi-Agent Systems",
   "url": "https://arxiv.org/html/2505.24201v1",
