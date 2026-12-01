@@ -79,6 +79,7 @@
 - [[notes-on-verification-trap-understanding-test-time-selection-failures-under-false-premises-in-code|Verification Trap: Understanding Test-Time Selection Failures under False Premises in Code Generation]]
 - [[notes-on-measuring-the-self-reported-impact-of-early-2026-ai-on-technical-worker-productivity|Measuring the Self-Reported Impact of Early-2026 AI on Technical Worker Productivity]]
 - [[notes-on-your-agent-aced-the-task-will-it-do-it-again|Your Agent Aced the Task. Will It Do It Again?]]
+- [[notes-on-can-we-trust-llm-judges-a-study-of-capability-dependent-biases-and-multi-judge-ensemble|Can We Trust LLM Judges: A Study of Capability-Dependent Biases and Multi-Judge Ensemble for Bias Calibration]]
 
 ## Notes
 
@@ -174,6 +175,7 @@
 - [[high-abstention-means-the-holdout-is-not-certifying-the-judge|High abstention means the holdout is not certifying the judge]]
 - [[choose-verifiers-by-decoupled-evidence-not-aggregate-recall|Choose verifiers by decoupled evidence, not aggregate recall]]
 - [[surveys-overstate-ai-productivity-because-they-measure-speed-not-value|Surveys overstate AI productivity because they measure speed, not value]]
+- [[capability-dependent-judge-leniency-calls-for-calibrated-multi-judge-ensembles|Capability-dependent judge leniency calls for calibrated multi-judge ensembles]]
 
 ## Open questions
 

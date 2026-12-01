@@ -279,6 +279,13 @@
   "publication": "Amazon Web Services",
   "date": "2026-10-16"
  },
+ "can-we-trust-llm-judges-a-study-of-capability-dependent-biases-and-multi-judge-ensemble": {
+  "title": "Can We Trust LLM Judges: A Study of Capability-Dependent Biases and Multi-Judge Ensemble for Bias Calibration",
+  "url": "https://arxiv.org/html/2609.12002v1",
+  "authors": "Gemma Zhang † † thanks Equal contribution Affiliation Microsoft",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab": {
   "title": "Capable language models can outgrow the benefits of collaboration – MIT Media Lab",
   "url": "https://www.media.mit.edu/publications/capable-language-models-can-outgrow-the-benefits-of-collaboration/",
