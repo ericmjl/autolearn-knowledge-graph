@@ -71,6 +71,7 @@
 - [[notes-on-how-we-monitor-internal-coding-agents-for-misalignment|How we monitor internal coding agents for misalignment]]
 - [[notes-on-sentinel-preneurialworks-research|SENTINEL — PreneurialWorks Research]]
 - [[notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive|Online vs offline evaluation for LLM apps | HoneyHive]]
+- [[notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection|RH-Detect: A Unified Benchmark for Reward Hacking Detection]]
 
 ## Notes
 
@@ -158,6 +159,7 @@
 - [[agent-faithfulness-is-trace-level-the-last-turn-is-judged-against-the-whole-history|Agent faithfulness is trace-level: the last turn is judged against the whole history]]
 - [[trajectory-level-evals-expose-the-misalignment-task-success-hides|Trajectory-level evals and production monitoring expose what task success hides]]
 - [[group-diversity-not-identity-probes-is-the-drift-signal|Group diversity, not identity probes, is the drift signal]]
+- [[source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors|Source-stratified validation exposes the false-positive gap in reward-hacking monitors]]
 
 ## Open questions
 

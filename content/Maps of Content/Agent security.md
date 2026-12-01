@@ -40,6 +40,7 @@
 - [[notes-on-stealing-openai-reasoning-traces-via-compaction-smuggling-xint-blog-insights-from|Stealing OpenAI Reasoning Traces via Compaction Smuggling - Xint Blog | Insights from Offensive Security Researchers]]
 - [[notes-on-before-the-tool-call-deterministic-pre-action-authorization-for-autonomous-ai-agents|Before the Tool Call: Deterministic Pre-Action Authorization for Autonomous AI Agents]]
 - [[notes-on-ragshield-provenance-verified-defense-in-depth-against-knowledge-base-poisoning-in|RAGShield: Provenance-Verified Defense-in-Depth Against Knowledge Base Poisoning in Government Retrieval-Augmented Generation Systems]]
+- [[notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection|RH-Detect: A Unified Benchmark for Reward Hacking Detection]]
 
 ## Notes
 

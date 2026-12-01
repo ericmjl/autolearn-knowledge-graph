@@ -972,6 +972,13 @@
   "publication": "Cursor",
   "date": "2026-06-25"
  },
+ "rh-detect-a-unified-benchmark-for-reward-hacking-detection": {
+  "title": "RH-Detect: A Unified Benchmark for Reward Hacking Detection",
+  "url": "https://arxiv.org/html/2610.10947v1",
+  "authors": "Junwei Quan Evgenii Opryshko Rohan Subramani Igor Gilitschenski",
+  "publication": "arXiv",
+  "date": "2025-10-14"
+ },
  "routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog": {
   "title": "Routing Cuts AI Costs But the Model Still Needs Watching | Fiddler AI Blog",
   "url": "https://www.fiddler.ai/blog/llm-routers-cost-vs-quality",
