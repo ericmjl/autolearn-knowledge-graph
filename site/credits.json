@@ -1294,6 +1294,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "verification-trap-understanding-test-time-selection-failures-under-false-premises-in-code": {
+  "title": "Verification Trap: Understanding Test-Time Selection Failures under False Premises in Code Generation",
+  "url": "https://aclanthology.org/2026.emnlp-main.157/",
+  "authors": "Feng He, Hejia Wang, Linghao Meng, Ming Gao, Qiankun Li",
+  "publication": "ACL Anthology",
+  "date": "2026-10-01"
+ },
  "verifier-harness-co-evolution-for-training-free-self-improvement-on-open-ended-tasks": {
   "title": "Verifier–Harness Co-Evolution for Training-Free Self-Improvement on Open-Ended Tasks",
   "url": "https://arxiv.org/html/2610.17609v1",
