@@ -83,6 +83,7 @@
 - [[notes-on-the-evaluation-crisis-why-nobody-actually-knowsif-their-llm-is-getting-better|The Evaluation Crisis:Why Nobody Actually KnowsIf Their LLM Is Getting Better]]
 - [[notes-on-beyond-pass-1-a-reliability-science-framework-for-long-horizon-llm-agents|Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents]]
 - [[notes-on-ears-explanatory-abstention-for-reliable-sub-agent-modeling-in-large-scale-multi-agent|EARS: Explanatory Abstention for Reliable Sub-Agent Modeling in Large-Scale Multi-Agent Systems]]
+- [[notes-on-calibration-set-size-for-llm-as-judge-when-50-traces-is-enough-and-when-200-is-mandatory|Calibration set size for LLM-as-judge: when 50 traces is enough and when 200 is mandatory]]
 
 ## Notes
 
@@ -184,6 +185,7 @@
 - [[reliability-decays-super-linearly-with-duration-so-pass-k-must-be-reported-per-bucket|Reliability decays super-linearly with duration, so pass^k must be reported per bucket]]
 - [[first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals|First-mistake localization is the missing signal in reliability-aware evals]]
 - [[structured-abstention-rationales-turn-judge-refusal-into-a-coordination-signal|Structured abstention rationales turn judge refusal into a coordination signal]]
+- [[judge-calibration-sets-must-be-sized-by-the-rarest-class-not-a-round-number|Judge calibration sets must be sized by the rarest class, not a round number]]
 
 ## Open questions
 

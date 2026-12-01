@@ -286,6 +286,13 @@
   "publication": "Amazon Web Services",
   "date": "2026-10-16"
  },
+ "calibration-set-size-for-llm-as-judge-when-50-traces-is-enough-and-when-200-is-mandatory": {
+  "title": "Calibration set size for LLM-as-judge: when 50 traces is enough and when 200 is mandatory",
+  "url": "https://dev.to/maya_andersson_dev/calibration-set-size-for-llm-as-judge-when-50-traces-is-enough-and-when-200-is-mandatory-d1d",
+  "authors": "Maya Andersson",
+  "publication": "DEV Community",
+  "date": "2026-06-04"
+ },
  "can-we-trust-llm-judges-a-study-of-capability-dependent-biases-and-multi-judge-ensemble": {
   "title": "Can We Trust LLM Judges: A Study of Capability-Dependent Biases and Multi-Judge Ensemble for Bias Calibration",
   "url": "https://arxiv.org/html/2609.12002v1",
