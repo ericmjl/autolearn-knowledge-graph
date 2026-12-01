@@ -292,6 +292,88 @@ def render_source_note(text: str, published: set[str]) -> str:
     return fix_links(text, published)
 
 
+# ---------- typed links and status marks (evergreens) ----------
+
+REVERSE = {"supports": "Supported by", "extends": "Extended by", "contradicts": "Contradicted by",
+           "supersedes": "Superseded by"}
+CALLOUT = {
+    "superseded": ("warning", "Superseded"),
+    "disputed": ("caution", "Disputed"),
+    "stale-review": ("info", "Due for review"),
+}
+
+
+def fm_json(fm: str, key: str):
+    """Frontmatter values are one JSON value per line (see kg_lib.fm_block)."""
+    m = re.search(rf"^{key}:\s*(.*)$", fm, re.M)
+    if not m:
+        return None
+    try:
+        return json.loads(m.group(1))
+    except ValueError:
+        return m.group(1).strip().strip('"')
+
+
+def load_relations(wiki: Path) -> dict:
+    """{stem: {title, links, status, ...}} for every evergreen, plus reverse typed links under 'incoming'."""
+    rel = {}
+    for p in sorted((wiki / "evergreen").glob("*.md")):
+        fm, _ = split_frontmatter(p.read_text(encoding="utf-8"))
+        rel[p.stem] = {"title": fm_json(fm, "title") or p.stem, "links": fm_json(fm, "links") or [],
+                       "status": fm_json(fm, "status") or "current", "status_reason": fm_json(fm, "status_reason") or "",
+                       "superseded_by": fm_json(fm, "superseded_by"), "disputed_with": fm_json(fm, "disputed_with") or [],
+                       "incoming": []}
+    for st, r in rel.items():
+        for ln in r["links"]:
+            if isinstance(ln, dict) and ln.get("to") in rel and ln.get("rel") in REVERSE:
+                rel[ln["to"]]["incoming"].append({"from": st, "rel": ln["rel"], "why": ln.get("why", "")})
+    return rel
+
+
+def _title(rel: dict, stem: str, published: set[str]) -> str:
+    return rel.get(stem, {}).get("title", stem)
+
+
+def render_evergreen_relations(stem: str, text: str, rel: dict, published: set[str]) -> str:
+    """Add a status callout, status tag and a 'Referenced by' section to the published copy.
+
+    Notes with no status mark and no incoming typed links come back unchanged.
+    """
+    r = rel.get(stem)
+    if not r or (r["status"] == "current" and not r["incoming"]):
+        return text
+    fm, body = split_frontmatter(text)
+    if r["status"] in CALLOUT:
+        kind, label = CALLOUT[r["status"]]
+        lines = [f"> [!{kind}] {label}"]
+        if r["status"] == "superseded" and r["superseded_by"]:
+            sb = r["superseded_by"]
+            lines.append(f"> A newer note replaces this one: [[{sb}|{_title(rel, sb, published)}]].")
+        elif r["status"] == "disputed" and r["disputed_with"]:
+            others = ", ".join(f"[[{o}|{_title(rel, o, published)}]]" for o in r["disputed_with"])
+            lines.append(f"> Another note in this wiki contradicts this one: {others}. Both are kept; read them together.")
+        if r["status_reason"]:
+            lines.append(f"> {r['status_reason']}")
+        lines.append("> This page is kept for the record. Marks come from the wiki's nightly check, not from a person.")
+        h1 = re.match(r"\A\s*# [^\n]*\n+", body)
+        head, rest = (body[: h1.end()], body[h1.end():]) if h1 else ("\n", body)
+        body = head + "\n".join(lines) + "\n\n" + rest
+        tag = f"status/{r['status']}"
+        if re.search(r"^tags:", fm, re.M):
+            tags = fm_json(fm, "tags") or []
+            tags = tags if isinstance(tags, list) else [tags]
+            fm = re.sub(r"^tags:.*$", "tags: " + json.dumps(sorted(set(tags) | {tag})), fm, flags=re.M)
+        else:
+            fm = fm.rstrip() + "\ntags: " + json.dumps([tag])
+    if r["incoming"]:
+        out = ["", "## Referenced by", ""]
+        for inc in sorted(r["incoming"], key=lambda x: (x["rel"], x["from"])):
+            why = f": {inc['why'].strip()}" if inc["why"].strip() else ""
+            out.append(f"- {REVERSE[inc['rel']]} [[{inc['from']}|{_title(rel, inc['from'], published)}]]{why}")
+        body = body.rstrip("\n") + "\n" + "\n".join(out) + "\n"
+    return f"---\n{fm}\n---\n{body}"
+
+
 def render_index(text: str, wiki: Path) -> str:
     theme = json.loads(THEME.read_text()) if THEME.exists() else {}
     tagline = theme.get("tagline", "")
@@ -338,6 +420,7 @@ def main() -> int:
     wiki = args.wiki
     published = {"Index"} | {p.stem for k in FOLDERS for p in (wiki / k).glob("*.md")}
     cache = json.loads(CREDITS.read_text()) if CREDITS.exists() else {}
+    relations = load_relations(wiki)
 
     stage = REPO / ".content-staging"
     shutil.rmtree(stage, ignore_errors=True)
@@ -357,6 +440,8 @@ def main() -> int:
             elif src == "source-notes":
                 text = render_source_note(text, published)
             else:
+                if src == "evergreen":
+                    text = render_evergreen_relations(p.stem, text, relations, published)
                 text = fix_links(text, published)
             if src != "raw":
                 text = drop_leading_h1(text)

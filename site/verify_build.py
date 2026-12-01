@@ -40,6 +40,28 @@ def main(public: Path) -> int:
     for bad in ("archive", ".kg-tmp", "pipeline", "webapp", ".venv"):
         if (public / bad).exists():
             fails.append(f"{bad} leaked into the site")
+    # Status marks: every marked evergreen shows its callout, and typed-link targets resolve.
+    content = public.parent / "content" / "Evergreen Notes"
+    marked = 0
+    if content.is_dir():
+        import re as _re
+        names = {p.stem for p in content.glob("*.md")}
+        for md in content.glob("*.md"):
+            t = md.read_text(errors="replace")
+            m = _re.search(r'^status:\s*"([a-z-]+)"', t, _re.M)
+            if m and m.group(1) != "current":
+                marked += 1
+                page = public / "Evergreen-Notes" / (md.stem + ".html")
+                html = page.read_text(errors="replace") if page.exists() else ""
+                if "callout" not in html:
+                    fails.append(f"{md.stem} is marked {m.group(1)} but its page has no callout")
+            for sect in ("## How it relates", "## Referenced by"):
+                if sect in t:
+                    block = t.split(sect, 1)[1].split("\n## ", 1)[0]
+                    for target in _re.findall(r"\[\[([^\]|#]+)", block):
+                        if target not in names and not target.startswith("notes-on-"):
+                            fails.append(f"{md.stem}: typed link to missing note {target}")
+    print(f"status-marked evergreens: {marked}")
     ci = json.loads((public / "static" / "contentIndex.json").read_text())
     nodes = len(ci)
     edges = sum(len(r.get("links", [])) for r in ci.values() if isinstance(r, dict))
