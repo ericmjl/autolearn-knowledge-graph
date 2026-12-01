@@ -314,6 +314,13 @@
   "publication": "arXiv",
   "date": "2026-10-01"
  },
+ "claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks": {
+  "title": "Claw-SWE-Bench: A Benchmark for Evaluating OpenClaw-style Agent Harnesses on Coding Tasks",
+  "url": "https://arxiv.org/html/2606.12344v2",
+  "authors": "Mengyu Zheng Affiliation TokenRhythm Technologies",
+  "publication": "arXiv",
+  "date": "2026-04-16"
+ },
  "co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where": {
   "title": "Co-Evolving Harnesses and Models: On-Policy Correction Helps Weaker Models Catch Up Where Imitation Fails",
   "url": "https://arxiv.org/html/2609.09134v1",

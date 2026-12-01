@@ -42,6 +42,7 @@
 - [[notes-on-ragshield-provenance-verified-defense-in-depth-against-knowledge-base-poisoning-in|RAGShield: Provenance-Verified Defense-in-Depth Against Knowledge Base Poisoning in Government Retrieval-Augmented Generation Systems]]
 - [[notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection|RH-Detect: A Unified Benchmark for Reward Hacking Detection]]
 - [[notes-on-probes-in-production|Probes in Production]]
+- [[notes-on-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks|Claw-SWE-Bench: A Benchmark for Evaluating OpenClaw-style Agent Harnesses on Coding Tasks]]
 
 ## Notes
 
@@ -86,6 +87,7 @@
 - [[grounding-cannot-defend-against-poisoned-evidence-built-like-chains|Grounding cannot defend against poisoned evidence built like chains]]
 - [[per-call-authorization-leaves-sequential-structuring-attacks-open|Per-call authorization leaves sequential structuring attacks open]]
 - [[provenance-attestation-blocks-forged-retrieval-but-cannot-stop-in-place-insider-edits|Provenance attestation blocks forged retrieval but cannot stop in-place insider edits]]
+- [[future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks|Future-commit leakage hides reference fixes inside coding-agent benchmarks]]
 
 ## Open questions
 
