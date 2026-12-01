@@ -11,6 +11,7 @@
 - [[notes-on-llm-judges-vs-slm-judges-when-to-use-which-splunk|LLM Judges vs. SLM Judges: When To Use Which | Splunk]]
 - [[notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog|Routing Cuts AI Costs But the Model Still Needs Watching | Fiddler AI Blog]]
 - [[notes-on-agent-that-matters-an-attribution-framework-for-multi-agent-llms|Agent That Matters: An Attribution Framework for Multi-Agent LLMs]]
+- [[notes-on-what-does-it-cost-to-run-an-ai-agent-in-production|What does it cost to run an AI agent in production?]]
 
 ## Notes
 
@@ -25,6 +26,7 @@
 - [[eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier|Eval-driven model routing keeps agents on the cost-accuracy frontier]]
 - [[single-agent-reasoning-wins-on-matched-budgets-until-context-degrades|Single-agent reasoning wins on matched budgets until context degrades]]
 - [[release-gates-need-pass-k-and-cost-per-successful-task-not-one-run-success|Release gates need Pass^k and cost per successful task, not one-run success]]
+- [[the-cost-of-an-agent-includes-review-and-ownership-not-just-its-tokens|The cost of an agent includes review and ownership, not just its tokens]]
 
 ## Open questions
 

@@ -1378,6 +1378,13 @@
   "publication": "ape.socialcatalystlab.org",
   "date": "2026-09-25"
  },
+ "what-does-it-cost-to-run-an-ai-agent-in-production": {
+  "title": "What does it cost to run an AI agent in production?",
+  "url": "https://www.minglabs.com/insights/answers/what-does-it-cost-to-run-an-ai-agent-in-production",
+  "authors": "MING Labs · Editorial team",
+  "publication": "MING Labs",
+  "date": "2026-10-01"
+ },
  "what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous": {
   "title": "What we learned evaluating an LLM classifier and a code parser against their previous results | Endor Labs",
   "url": "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
