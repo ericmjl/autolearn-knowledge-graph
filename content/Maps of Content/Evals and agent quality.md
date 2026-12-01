@@ -166,6 +166,7 @@
 - [[a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie|A routing audit trail must be re-verified or it reports a lie]]
 - [[contribution-attribution-turns-multi-agent-traces-into-a-work-ledger|Contribution attribution turns multi-agent traces into a work ledger]]
 - [[extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing|Extreme fidelity loss, not average accuracy, exposes degraded hosted routing]]
+- [[prepare-the-reward-hacking-monitor-before-the-update-not-after|Prepare the reward-hacking monitor before the update, not after]]
 
 ## Open questions
 

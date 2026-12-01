@@ -51,6 +51,7 @@
 - [[notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents|HackBench: Detecting and Localizing Reward Hacking in Autoresearch Agents]]
 - [[notes-on-how-we-monitor-internal-coding-agents-for-misalignment|How we monitor internal coding agents for misalignment]]
 - [[notes-on-sentinel-preneurialworks-research|SENTINEL — PreneurialWorks Research]]
+- [[notes-on-proactive-monitoring-and-mitigation-of-reward-hacking-in-recursively-improving-ai-via|Proactive Monitoring and Mitigation of Reward Hacking in Recursively Improving AI via Representational Effective Theory]]
 
 ## Notes
 
