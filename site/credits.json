@@ -510,6 +510,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "genai-drift-monitoring-why-your-model-s-behavior-changes-even-when-you-don-t-touch-it": {
+  "title": "GenAI Drift Monitoring: Why Your Model's Behavior Changes Even When You Don't Touch It",
+  "url": "https://agility-at-scale.com/ai/generative/continuous-evaluation-and-drift-monitoring/",
+  "authors": "Morne Wiggins",
+  "publication": "Agility at Scale",
+  "date": "2026-08-07"
+ },
  "grasp-query-adaptive-graph-retrieval-framework-with-cross-attention-scoring-and-path": {
   "title": "GRASP: Query-Adaptive Graph Retrieval framework with Cross-Attention Scoring and Path Sufficiency Verification for Question Answering",
   "url": "https://arxiv.org/html/2611.19441v1",
