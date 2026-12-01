@@ -489,6 +489,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented": {
+  "title": "GAUGE: When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents",
+  "url": "https://arxiv.org/html/2609.12191v1",
+  "authors": "Umesh Bodhwani Thanh Tran Kai Wei Affiliation Amazon Affiliation bodhwani, Tdt, Kaiwe Com",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "grasp-query-adaptive-graph-retrieval-framework-with-cross-attention-scoring-and-path": {
   "title": "GRASP: Query-Adaptive Graph Retrieval framework with Cross-Attention Scoring and Path Sufficiency Verification for Question Answering",
   "url": "https://arxiv.org/html/2611.19441v1",
