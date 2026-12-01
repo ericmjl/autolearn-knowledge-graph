@@ -181,6 +181,7 @@
 - [[sealing-traffic-derived-holdouts-stops-eval-set-overfitting|Sealing traffic-derived holdouts stops eval-set overfitting]]
 - [[eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation|Eval baselines need a re-baseline cadence matched to the domain, not a one-time validation]]
 - [[reliability-decays-super-linearly-with-duration-so-pass-k-must-be-reported-per-bucket|Reliability decays super-linearly with duration, so pass^k must be reported per bucket]]
+- [[first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals|First-mistake localization is the missing signal in reliability-aware evals]]
 
 ## Open questions
 

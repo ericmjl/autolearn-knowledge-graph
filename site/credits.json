@@ -783,6 +783,13 @@
   "publication": "Rohit Ghumare",
   "date": "2026-08-03"
  },
+ "locating-hidden-failures-makes-long-horizon-agents-more-reliable": {
+  "title": "Locating Hidden Failures Makes Long-Horizon Agents More Reliable",
+  "url": "https://arxiv.org/html/2609.17930v1",
+  "authors": "Salman Rahman Affiliation University, Los Angeles Affiliation New York University",
+  "publication": "arXiv",
+  "date": "2026-06-22"
+ },
  "mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk": {
   "title": "Mastering RAG: 8 Failure Modes to Evaluate Before Going to Production | Splunk",
   "url": "https://www.splunk.com/en_us/blog/artificial-intelligence/rag-failure-modes.html",

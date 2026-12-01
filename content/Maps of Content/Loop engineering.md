@@ -56,6 +56,7 @@
 - [[notes-on-measuring-the-self-reported-impact-of-early-2026-ai-on-technical-worker-productivity|Measuring the Self-Reported Impact of Early-2026 AI on Technical Worker Productivity]]
 - [[notes-on-genai-drift-monitoring-why-your-model-s-behavior-changes-even-when-you-don-t-touch-it|GenAI Drift Monitoring: Why Your Model's Behavior Changes Even When You Don't Touch It]]
 - [[notes-on-beyond-pass-1-a-reliability-science-framework-for-long-horizon-llm-agents|Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents]]
+- [[notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable|Locating Hidden Failures Makes Long-Horizon Agents More Reliable]]
 
 ## Notes
 
