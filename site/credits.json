@@ -223,6 +223,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "beyond-pass-1-a-reliability-science-framework-for-long-horizon-llm-agents": {
+  "title": "Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents",
+  "url": "https://arxiv.org/html/2603.29231v1",
+  "authors": "Aaditya Khanal Affiliation School, Analytics",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "beyond-prompts-measuring-and-optimizing-llm-tool-agent-harnesses": {
   "title": "Beyond Prompts: Measuring and Optimizing LLM Tool-Agent Harnesses",
   "url": "https://arxiv.org/html/2609.05736v2",
