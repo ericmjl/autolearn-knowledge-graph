@@ -57,6 +57,7 @@
 - [[notes-on-genai-drift-monitoring-why-your-model-s-behavior-changes-even-when-you-don-t-touch-it|GenAI Drift Monitoring: Why Your Model's Behavior Changes Even When You Don't Touch It]]
 - [[notes-on-beyond-pass-1-a-reliability-science-framework-for-long-horizon-llm-agents|Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents]]
 - [[notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable|Locating Hidden Failures Makes Long-Horizon Agents More Reliable]]
+- [[notes-on-path-dependence-under-adaptive-ai-delegation-oscholar|Path Dependence under Adaptive AI Delegation | Oscholar]]
 
 ## Notes
 
@@ -106,6 +107,7 @@
 - [[probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix|Probe recall collapses under sequence-length drift; aggregation architecture is the fix]]
 - [[surveys-overstate-ai-productivity-because-they-measure-speed-not-value|Surveys overstate AI productivity because they measure speed, not value]]
 - [[release-gates-need-pass-k-and-cost-per-successful-task-not-one-run-success|Release gates need Pass^k and cost per successful task, not one-run success]]
+- [[adaptive-delegation-compounds-skill-loss-past-the-single-session-effect|Adaptive delegation compounds skill loss past the single-session effect]]
 
 ## Open questions
 
