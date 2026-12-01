@@ -80,6 +80,7 @@
 - [[notes-on-measuring-the-self-reported-impact-of-early-2026-ai-on-technical-worker-productivity|Measuring the Self-Reported Impact of Early-2026 AI on Technical Worker Productivity]]
 - [[notes-on-your-agent-aced-the-task-will-it-do-it-again|Your Agent Aced the Task. Will It Do It Again?]]
 - [[notes-on-can-we-trust-llm-judges-a-study-of-capability-dependent-biases-and-multi-judge-ensemble|Can We Trust LLM Judges: A Study of Capability-Dependent Biases and Multi-Judge Ensemble for Bias Calibration]]
+- [[notes-on-the-evaluation-crisis-why-nobody-actually-knowsif-their-llm-is-getting-better|The Evaluation Crisis:Why Nobody Actually KnowsIf Their LLM Is Getting Better]]
 
 ## Notes
 
@@ -176,6 +177,7 @@
 - [[choose-verifiers-by-decoupled-evidence-not-aggregate-recall|Choose verifiers by decoupled evidence, not aggregate recall]]
 - [[surveys-overstate-ai-productivity-because-they-measure-speed-not-value|Surveys overstate AI productivity because they measure speed, not value]]
 - [[capability-dependent-judge-leniency-calls-for-calibrated-multi-judge-ensembles|Capability-dependent judge leniency calls for calibrated multi-judge ensembles]]
+- [[sealing-traffic-derived-holdouts-stops-eval-set-overfitting|Sealing traffic-derived holdouts stops eval-set overfitting]]
 
 ## Open questions
 
