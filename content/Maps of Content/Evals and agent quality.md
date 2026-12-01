@@ -74,6 +74,7 @@
 - [[notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection|RH-Detect: A Unified Benchmark for Reward Hacking Detection]]
 - [[notes-on-which-model-is-actually-serving-you-iris-budgeted-black-box-auditing-of-model|Which Model Is Actually Serving You? IRIS: Budgeted Black-Box Auditing of Model Substitution and Routing Dilution in LLM Gateways]]
 - [[notes-on-agent-that-matters-an-attribution-framework-for-multi-agent-llms|Agent That Matters: An Attribution Framework for Multi-Agent LLMs]]
+- [[notes-on-paper-page-ventor-qtest-threat-model-driven-verification-of-vendor-hosted-llm-apis|Paper page - Ventor-QTest: Threat-Model-Driven Verification of Vendor-Hosted LLM APIs]]
 
 ## Notes
 
@@ -164,6 +165,7 @@
 - [[source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors|Source-stratified validation exposes the false-positive gap in reward-hacking monitors]]
 - [[a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie|A routing audit trail must be re-verified or it reports a lie]]
 - [[contribution-attribution-turns-multi-agent-traces-into-a-work-ledger|Contribution attribution turns multi-agent traces into a work ledger]]
+- [[extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing|Extreme fidelity loss, not average accuracy, exposes degraded hosted routing]]
 
 ## Open questions
 
