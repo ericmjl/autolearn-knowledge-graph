@@ -1378,6 +1378,13 @@
   "publication": "AI21 Labs",
   "date": "2026-08-19"
  },
+ "your-agent-aced-the-task-will-it-do-it-again": {
+  "title": "Your Agent Aced the Task. Will It Do It Again?",
+  "url": "https://huggingface.co/blog/ibm-research/altk-evolve-consistency",
+  "authors": "Evelyn Duesterwald, Lilian Ngweta, Vatche Isahagian, Jayaram Radhakrishnan, Vinod Muthusamy, Gaodan Fang, Ashwath Vaithinathan Aravindan, Punleuk Oum, G Thomas, Merve Unuvar, Ayhan Sebin, Michał Ulewicz",
+  "publication": "Huggingface",
+  "date": "2026-09-15"
+ },
  "your-ai-product-needs-evals-hamel-husain": {
   "title": "Your AI Product Needs Evals (Hamel Husain)",
   "url": "https://hamel.dev/blog/posts/evals/",
