@@ -21,3 +21,7 @@ Overuse of coding agents degrades debugging ability within months and compounds 
 ## What this builds on
 
 - None yet.
+
+## Referenced by
+
+- Supported by [[agentic-coding-expands-what-s-buildable-but-atrophies-skills|Agentic coding expands what's buildable but atrophies skills]]: Both report skill loss from heavy agent use; this one adds the gain side of the trade.

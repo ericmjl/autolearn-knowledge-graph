@@ -7,6 +7,7 @@ inputs: ["notes-on-paper-page-trace-a-unified-rollout-budget-allocation-framewor
 provenance_urls: ["https://huggingface.co/papers/2606.11119", "https://arxiv.org/html/2503.04412v1", "https://arxiv.org/html/2412.09078v5", "https://arxiv.org/abs/2201.11903", "https://arxiv.org/abs/2305.10601"]
 refutation_status: "untested"
 answers_questions: ["Does the adaptive width/depth split for test-time search still hold when the search is a multi-turn agentic loop rather than one generation?"]
+links: [{"to": "adaptive-width-beats-fixed-depth-once-the-test-time-budget-grows", "rel": "extends", "why": "Carries the width-over-depth result from single answers into multi-turn agent loops."}]
 created: "2026-11-27T06:02:51Z"
 date: "2026-11-27"
 ---
@@ -27,3 +28,7 @@ Treat the turn as the smallest budget-bearing unit in agentic loops. At small bu
 ## What this builds on
 
 - [[adaptive-width-beats-fixed-depth-once-the-test-time-budget-grows|Adaptive width beats fixed depth once the test-time budget grows]]
+
+## How it relates
+
+- Extends [[adaptive-width-beats-fixed-depth-once-the-test-time-budget-grows|Adaptive width beats fixed depth once the test-time budget grows]]: Carries the width-over-depth result from single answers into multi-turn agent loops.

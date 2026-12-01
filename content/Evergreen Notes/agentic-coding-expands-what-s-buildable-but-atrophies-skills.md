@@ -6,6 +6,7 @@ updated_at: "2026-11-21T03:02:24Z"
 inputs: ["notes-on-agentic-coding-is-a-trap-lars-faye", "notes-on-karpathy-on-coding-with-claude-and-leverage-x-post"]
 provenance_urls: ["https://larsfaye.com/articles/agentic-coding-is-a-trap", "https://x.com/karpathy/status/2015883857489522876"]
 refutation_status: "untested"
+links: [{"to": "agent-overuse-erodes-debugging-skills-and-compounds-organizational-risks", "rel": "supports", "why": "Both report skill loss from heavy agent use; this one adds the gain side of the trade."}]
 created: "2026-11-21T03:02:24Z"
 date: "2026-11-21"
 ---
@@ -25,3 +26,7 @@ Both sources also flag that agents are not self-sufficient: Karpathy warns that 
 ## What this builds on
 
 - None yet.
+
+## How it relates
+
+- Supports [[agent-overuse-erodes-debugging-skills-and-compounds-organizational-risks|Agent Overuse Erodes Debugging Skills and Compounds Organizational Risks]]: Both report skill loss from heavy agent use; this one adds the gain side of the trade.

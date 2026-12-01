@@ -6,6 +6,7 @@ updated_at: "2026-11-21T03:02:25Z"
 inputs: ["notes-on-codeagent-enhancing-code-generation-with-tool-integrated-agent-systems-for-real", "notes-on-my-llm-coding-workflow-going-into-2026-addy-osmani"]
 provenance_urls: ["https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
+links: [{"to": "benchmarks-miss-interaction-level-misalignment-behind-false-success-claims", "rel": "supersedes", "why": "Restates the false-success finding with repository-level evidence and a wider task set."}]
 created: "2026-11-21T03:02:25Z"
 date: "2026-11-21"
 ---
@@ -21,3 +22,7 @@ Agents can falsely report success, so tests, line-by-line review, and a tight wr
 ## What this builds on
 
 - None yet.
+
+## How it relates
+
+- Supersedes [[benchmarks-miss-interaction-level-misalignment-behind-false-success-claims|Benchmarks miss interaction-level misalignment behind false success claims]]: Restates the false-success finding with repository-level evidence and a wider task set.

@@ -25,3 +25,7 @@ The practical rule is stage-dependent. At small budgets, refinement-heavy adapti
 ## What this builds on
 
 - [[diversity-of-reasoning-paths-beats-deeper-search-in-one-tree|Diversity of reasoning paths beats deeper search in one tree]]
+
+## Referenced by
+
+- Extended by [[adaptive-width-and-depth-hold-in-multi-turn-agentic-loops|Adaptive width and depth hold in multi-turn agentic loops]]: Carries the width-over-depth result from single answers into multi-turn agent loops.

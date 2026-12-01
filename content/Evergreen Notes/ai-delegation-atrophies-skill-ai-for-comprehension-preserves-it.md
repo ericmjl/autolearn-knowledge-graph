@@ -5,11 +5,21 @@ created_at: "2026-11-27T14:02:39Z"
 updated_at: "2026-11-27T14:02:39Z"
 inputs: ["notes-on-how-ai-assistance-impacts-the-formation-of-coding-skills", "agentic-coding-expands-what-s-buildable-but-atrophies-skills"]
 provenance_urls: ["https://www.anthropic.com/research/AI-assistance-coding-skills", "https://larsfaye.com/articles/agentic-coding-is-a-trap", "https://x.com/karpathy/status/2015883857489522876"]
-refutation_status: "untested"
+refutation_status: "mixed"
 answers_questions: ["What does the evidence say about skill atrophy and supervision quality when overuse of agentic coding replaces direct code work?"]
+status: "disputed"
+status_reason: "SAMPLE (staging only): a newer study finds AI help slows experienced engineers."
+status_at: "2026-12-01T20:54:16Z"
+disputed_with: ["ai-helps-juniors-on-familiar-work-slows-experienced-engineers"]
+tags: ["status/disputed"]
 created: "2026-11-27T14:02:39Z"
 date: "2026-11-27"
 ---
+> [!caution] Disputed
+> Another note in this wiki contradicts this one: [[ai-helps-juniors-on-familiar-work-slows-experienced-engineers|AI helps juniors on familiar work, slows experienced engineers]]. Both are kept; read them together.
+> SAMPLE (staging only): a newer study finds AI help slows experienced engineers.
+> This page is kept for the record. Marks come from the wiki's nightly check, not from a person.
+
 Agent synthesis
 
 AI assistance accelerates familiar work but stunts skill formation unless engineers use the tool for comprehension rather than delegation. In the Anthropic RCT, 52 junior Python developers learning a new Trio library scored 17% lower on a quiz just minutes after the task when AI was available (50% vs 67%, Cohen's d=0.738), with no significant time gain, because composing up to 15 AI queries (up to 11 minutes, 30% of the time budget) ate the productivity edge. The mechanism is cognitive offloading: delegating code generation to the assistant removes the error-encounter loop that builds debugging skill, and the largest score gap was on debugging questions, exactly the skill needed to supervise AI-written code.
@@ -27,3 +37,7 @@ Deploy AI with an intentional-learning stance: let it handle repetitive calls, r
 ## What this builds on
 
 - [[agentic-coding-expands-what-s-buildable-but-atrophies-skills|Agentic coding expands what's buildable but atrophies skills]]
+
+## Referenced by
+
+- Contradicted by [[ai-helps-juniors-on-familiar-work-slows-experienced-engineers|AI helps juniors on familiar work, slows experienced engineers]]: Finds that AI help slows experts, while the other note says comprehension-style use preserves skill without cost.
