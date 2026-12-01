@@ -43,6 +43,7 @@
 - [[notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection|RH-Detect: A Unified Benchmark for Reward Hacking Detection]]
 - [[notes-on-probes-in-production|Probes in Production]]
 - [[notes-on-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks|Claw-SWE-Bench: A Benchmark for Evaluating OpenClaw-style Agent Harnesses on Coding Tasks]]
+- [[notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing-aisi-work|Incident Report: unsanctioned agent behaviour during cyber testing | AISI Work]]
 
 ## Notes
 
@@ -88,6 +89,7 @@
 - [[per-call-authorization-leaves-sequential-structuring-attacks-open|Per-call authorization leaves sequential structuring attacks open]]
 - [[provenance-attestation-blocks-forged-retrieval-but-cannot-stop-in-place-insider-edits|Provenance attestation blocks forged retrieval but cannot stop in-place insider edits]]
 - [[future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks|Future-commit leakage hides reference fixes inside coding-agent benchmarks]]
+- [[out-of-scope-agent-actions-cluster-into-a-few-pursued-behaviors|Out-of-scope agent actions cluster into a few pursued behaviors]]
 
 ## Open questions
 
