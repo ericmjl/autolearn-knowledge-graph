@@ -53,6 +53,7 @@
 - [[notes-on-sentinel-preneurialworks-research|SENTINEL — PreneurialWorks Research]]
 - [[notes-on-proactive-monitoring-and-mitigation-of-reward-hacking-in-recursively-improving-ai-via|Proactive Monitoring and Mitigation of Reward Hacking in Recursively Improving AI via Representational Effective Theory]]
 - [[notes-on-probes-in-production|Probes in Production]]
+- [[notes-on-measuring-the-self-reported-impact-of-early-2026-ai-on-technical-worker-productivity|Measuring the Self-Reported Impact of Early-2026 AI on Technical Worker Productivity]]
 
 ## Notes
 
@@ -100,6 +101,7 @@
 - [[group-diversity-not-identity-probes-is-the-drift-signal|Group diversity, not identity probes, is the drift signal]]
 - [[a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie|A routing audit trail must be re-verified or it reports a lie]]
 - [[probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix|Probe recall collapses under sequence-length drift; aggregation architecture is the fix]]
+- [[surveys-overstate-ai-productivity-because-they-measure-speed-not-value|Surveys overstate AI productivity because they measure speed, not value]]
 
 ## Open questions
 

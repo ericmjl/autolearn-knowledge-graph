@@ -77,6 +77,7 @@
 - [[notes-on-paper-page-ventor-qtest-threat-model-driven-verification-of-vendor-hosted-llm-apis|Paper page - Ventor-QTest: Threat-Model-Driven Verification of Vendor-Hosted LLM APIs]]
 - [[notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented|GAUGE: When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents]]
 - [[notes-on-verification-trap-understanding-test-time-selection-failures-under-false-premises-in-code|Verification Trap: Understanding Test-Time Selection Failures under False Premises in Code Generation]]
+- [[notes-on-measuring-the-self-reported-impact-of-early-2026-ai-on-technical-worker-productivity|Measuring the Self-Reported Impact of Early-2026 AI on Technical Worker Productivity]]
 
 ## Notes
 
@@ -171,6 +172,7 @@
 - [[prepare-the-reward-hacking-monitor-before-the-update-not-after|Prepare the reward-hacking monitor before the update, not after]]
 - [[high-abstention-means-the-holdout-is-not-certifying-the-judge|High abstention means the holdout is not certifying the judge]]
 - [[choose-verifiers-by-decoupled-evidence-not-aggregate-recall|Choose verifiers by decoupled evidence, not aggregate recall]]
+- [[surveys-overstate-ai-productivity-because-they-measure-speed-not-value|Surveys overstate AI productivity because they measure speed, not value]]
 
 ## Open questions
 
