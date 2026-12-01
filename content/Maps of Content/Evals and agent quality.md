@@ -73,6 +73,7 @@
 - [[notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive|Online vs offline evaluation for LLM apps | HoneyHive]]
 - [[notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection|RH-Detect: A Unified Benchmark for Reward Hacking Detection]]
 - [[notes-on-which-model-is-actually-serving-you-iris-budgeted-black-box-auditing-of-model|Which Model Is Actually Serving You? IRIS: Budgeted Black-Box Auditing of Model Substitution and Routing Dilution in LLM Gateways]]
+- [[notes-on-agent-that-matters-an-attribution-framework-for-multi-agent-llms|Agent That Matters: An Attribution Framework for Multi-Agent LLMs]]
 
 ## Notes
 
@@ -162,6 +163,7 @@
 - [[group-diversity-not-identity-probes-is-the-drift-signal|Group diversity, not identity probes, is the drift signal]]
 - [[source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors|Source-stratified validation exposes the false-positive gap in reward-hacking monitors]]
 - [[a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie|A routing audit trail must be re-verified or it reports a lie]]
+- [[contribution-attribution-turns-multi-agent-traces-into-a-work-ledger|Contribution attribution turns multi-agent traces into a work ledger]]
 
 ## Open questions
 

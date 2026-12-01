@@ -97,6 +97,13 @@
   "publication": "Blaxel",
   "date": "2026-06-30"
  },
+ "agent-that-matters-an-attribution-framework-for-multi-agent-llms": {
+  "title": "Agent That Matters: An Attribution Framework for Multi-Agent LLMs",
+  "url": "https://iclr.cc/virtual/2026/10016292",
+  "authors": "",
+  "publication": "iclr.cc",
+  "date": "2017-01-01"
+ },
  "agent-wikipedia": {
   "title": "Agent - Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Agent",
