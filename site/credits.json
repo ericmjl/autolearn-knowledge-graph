@@ -895,6 +895,13 @@
   "publication": "arXiv",
   "date": "2022-06-27"
  },
+ "probes-in-production": {
+  "title": "Probes in Production",
+  "url": "https://learnmechinterp.com/topics/probes-in-production/",
+  "authors": "Ivan Arcuschin",
+  "publication": "Learn Mechanistic Interpretability",
+  "date": "2026-02-17"
+ },
  "proof-or-stop-don-t-trust-the-agent-trust-the-evidence-loop-engineering-for-verifiable": {
   "title": "Proof-or-Stop: Don’t Trust the Agent, Trust the Evidence Loop Engineering for Verifiable Evidence-Gated Lifecycle Control",
   "url": "https://arxiv.org/html/2607.14890v1",

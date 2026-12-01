@@ -52,6 +52,7 @@
 - [[notes-on-how-we-monitor-internal-coding-agents-for-misalignment|How we monitor internal coding agents for misalignment]]
 - [[notes-on-sentinel-preneurialworks-research|SENTINEL — PreneurialWorks Research]]
 - [[notes-on-proactive-monitoring-and-mitigation-of-reward-hacking-in-recursively-improving-ai-via|Proactive Monitoring and Mitigation of Reward Hacking in Recursively Improving AI via Representational Effective Theory]]
+- [[notes-on-probes-in-production|Probes in Production]]
 
 ## Notes
 
@@ -98,6 +99,7 @@
 - [[trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts|Trajectory monitors catch hack presence but localize it poorly in long rollouts]]
 - [[group-diversity-not-identity-probes-is-the-drift-signal|Group diversity, not identity probes, is the drift signal]]
 - [[a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie|A routing audit trail must be re-verified or it reports a lie]]
+- [[probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix|Probe recall collapses under sequence-length drift; aggregation architecture is the fix]]
 
 ## Open questions
 
