@@ -1294,6 +1294,13 @@
   "publication": "workos.com",
   "date": "2026-10-02"
  },
+ "which-model-is-actually-serving-you-iris-budgeted-black-box-auditing-of-model": {
+  "title": "Which Model Is Actually Serving You? IRIS: Budgeted Black-Box Auditing of Model Substitution and Routing Dilution in LLM Gateways",
+  "url": "https://arxiv.org/abs/2607.20860",
+  "authors": "Zhang, Yuewei, Zhi-Hai, Qin, Hanzhang",
+  "publication": "arXiv.org",
+  "date": "2026-07-23"
+ },
  "who-watches-the-judge-calibrating-llm-as-a-judge": {
   "title": "Who Watches the Judge? Calibrating LLM-as-a-Judge",
   "url": "https://www.tekstream.com/blog/llm-as-a-judge-calibration-ai-quality/",
