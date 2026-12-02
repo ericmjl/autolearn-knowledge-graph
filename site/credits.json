@@ -468,6 +468,13 @@
   "publication": "Anthropic",
   "date": "2025-09-29"
  },
+ "eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog": {
+  "title": "Eval Drift: Why Your LLM Evaluations Stop Working (And How to Detect It) | Composo Blog",
+  "url": "https://www.composo.ai/post/eval-drift/",
+  "authors": "Seb Fox",
+  "publication": "Composo",
+  "date": "2025-03-18"
+ },
  "evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring": {
   "title": "Evaluating LLMs in production: From drift detection to continuous monitoring",
   "url": "https://wandb.ai/site/articles/evaluating-llms-in-production/",
