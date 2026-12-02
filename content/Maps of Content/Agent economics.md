@@ -12,6 +12,7 @@
 - [[notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog|Routing Cuts AI Costs But the Model Still Needs Watching | Fiddler AI Blog]]
 - [[notes-on-agent-that-matters-an-attribution-framework-for-multi-agent-llms|Agent That Matters: An Attribution Framework for Multi-Agent LLMs]]
 - [[notes-on-what-does-it-cost-to-run-an-ai-agent-in-production|What does it cost to run an AI agent in production?]]
+- [[notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters|Why AI Agent Benchmarks Ignore Cost (And Why It Matters)]]
 
 ## Notes
 

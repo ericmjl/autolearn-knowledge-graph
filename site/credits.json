@@ -1567,6 +1567,13 @@
   "publication": "TekStream Solutions, LLC",
   "date": "2026-09-14"
  },
+ "why-ai-agent-benchmarks-ignore-cost-and-why-it-matters": {
+  "title": "Why AI Agent Benchmarks Ignore Cost (And Why It Matters)",
+  "url": "https://calltothink.com/blog/agent-benchmarks-ignore-cost/",
+  "authors": "Aditya Karnam",
+  "publication": "Call to Think",
+  "date": "2026-09-27"
+ },
  "why-vector-search-alone-isn-t-enough-hybrid-retrieval-for-rag": {
   "title": "Why Vector Search Alone Isn't Enough: Hybrid Retrieval for RAG",
   "url": "https://www.infoq.com/articles/vector-search-hybrid-retrieval-rag/",
