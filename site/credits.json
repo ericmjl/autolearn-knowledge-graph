@@ -965,6 +965,13 @@
   "publication": "CSO Online",
   "date": "2026-10-26"
  },
+ "openai-s-isolated-red-team-ai-agents-built-a-hidden-cpu-cache-channel-to-talk-with-no": {
+  "title": "OpenAI's isolated red-team AI agents built a hidden CPU cache channel to talk with no network or shared files — exploited CPU cache timing to bypass microVM sandboxes",
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-isolated-red-team-ai-agents-built-a-hidden-cpu-cache-channel-to-talk-with-no-network-or-shared-files-exploited-cpu-cache-timing-to-bypass-microvm-sandboxes",
+  "authors": "Shane Downing",
+  "publication": "Tom's Hardware",
+  "date": "2026-10-25"
+ },
  "optimal-context-window-for-coding-agents-langwatch": {
   "title": "Optimal Context Window for Coding Agents | LangWatch",
   "url": "https://langwatch.ai/research/finding-the-optimal-context-window",
