@@ -93,6 +93,7 @@
 - [[notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts|Your Agent Returned 200 and Did Nothing: Detecting Silent Failures with Token Counts]]
 - [[notes-on-tencent-workbuddy-bench-a-multi-domain-coding-agent-benchmark-with-contamination|Tencent WorkBuddy Bench: A Multi-Domain Coding-Agent Benchmark with Contamination-Resistant Task Construction]]
 - [[notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic|The Anatomy of an AI Agent: Architecting Reliable Quality Gates for Non-Deterministic Workflows]]
+- [[notes-on-llm-judges-are-measurement-systems-not-oracles-opentrain-ai|LLM Judges Are Measurement Systems, Not Oracles | OpenTrain AI]]
 
 ## Notes
 
@@ -204,6 +205,7 @@
 - [[zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it|Zero-effect success hides behind HTTP 200, so token counts and content length trip it]]
 - [[claim-ledger-auditing-extends-across-agents-through-the-subagent-report|Claim-ledger auditing extends across agents through the subagent report]]
 - [[semantic-gates-need-an-independent-calibrated-judge-not-the-actor-s-own-check|Semantic gates need an independent, calibrated judge, not the actor's own check]]
+- [[judge-calibration-re-baselines-on-judge-change-task-mix-shift-or-slice-failure|Judge calibration re-baselines on judge change, task-mix shift, or slice failure]]
 
 ## Open questions
 

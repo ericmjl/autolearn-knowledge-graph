@@ -811,6 +811,13 @@
   "publication": "MLflow AI Platform",
   "date": "2026-10-29"
  },
+ "llm-judges-are-measurement-systems-not-oracles-opentrain-ai": {
+  "title": "LLM Judges Are Measurement Systems, Not Oracles | OpenTrain AI",
+  "url": "https://www.opentrain.ai/blog/llm-judge-reliability/",
+  "authors": "OpenTrain AI",
+  "publication": "OpenTrain AI",
+  "date": "2026-06-01"
+ },
  "llm-judges-vs-slm-judges-when-to-use-which-splunk": {
   "title": "LLM Judges vs. SLM Judges: When To Use Which | Splunk",
   "url": "https://www.splunk.com/en_us/blog/learn/llm-judges-vs-slm-judges.html",
