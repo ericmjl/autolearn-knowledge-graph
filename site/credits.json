@@ -1504,6 +1504,13 @@
   "publication": "MING Labs",
   "date": "2026-10-01"
  },
+ "what-is-rag-poisoning-attacks-risks-2026-defenses": {
+  "title": "What Is RAG Poisoning? Attacks, Risks & 2026 Defenses",
+  "url": "https://aithinkerlab.com/rag-poisoning-attacks-risks-defenses/",
+  "authors": "Navneet Bhalodiya",
+  "publication": "AIThinkerLab",
+  "date": "2026-05-30"
+ },
  "what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous": {
   "title": "What we learned evaluating an LLM classifier and a code parser against their previous results | Endor Labs",
   "url": "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
