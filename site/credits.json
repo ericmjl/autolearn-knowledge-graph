@@ -545,6 +545,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "from-delegation-to-coordination-learning-efficient-multi-agent-deep-research": {
+  "title": "From Delegation to Coordination: Learning Efficient Multi-Agent Deep Research",
+  "url": "https://arxiv.org/html/2611.17041",
+  "authors": "Yuyang Wu Yang Liu Zequn Xie Junjie Wang Dan Yang Zhehao Tan Ding-Chu Zhang Junming Yang Yue Shen Jian Wang Jinjie Gu",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented": {
   "title": "GAUGE: When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents",
   "url": "https://arxiv.org/html/2609.12191v1",
