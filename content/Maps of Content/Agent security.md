@@ -48,6 +48,7 @@
 - [[notes-on-flaky-tests-poison-agent-loops-faster-than-they-ever-hurt-humans-tianpan-co|Flaky Tests Poison Agent Loops Faster Than They Ever Hurt Humans - TianPan.co]]
 - [[notes-on-tencent-workbuddy-bench-a-multi-domain-coding-agent-benchmark-with-contamination|Tencent WorkBuddy Bench: A Multi-Domain Coding-Agent Benchmark with Contamination-Resistant Task Construction]]
 - [[notes-on-openai-s-isolated-red-team-ai-agents-built-a-hidden-cpu-cache-channel-to-talk-with-no|OpenAI's isolated red-team AI agents built a hidden CPU cache channel to talk with no network or shared files — exploited CPU cache timing to bypass microVM sandboxes]]
+- [[notes-on-semantic-chameleon-corpus-dependent-poisoning-attacks-and-defenses-in-rag-systems|Semantic Chameleon: Corpus-Dependent Poisoning Attacks and Defenses in RAG Systems]]
 
 ## Notes
 
@@ -97,6 +98,7 @@
 - [[code-level-provenance-checks-catch-laundered-compaction-summaries|Code-level provenance checks catch laundered compaction summaries]]
 - [[contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model|Contamination can come from the prompt itself, not only from the harness around the model]]
 - [[covert-channels-defeat-microvm-isolation-containment-lives-in-placement-and-monitoring|Covert channels defeat microVM isolation; containment lives in placement and monitoring]]
+- [[hybrid-retrieval-is-the-first-line-defense-against-rag-poisoning|Hybrid retrieval is the first-line defense against RAG poisoning]]
 
 ## Open questions
 
