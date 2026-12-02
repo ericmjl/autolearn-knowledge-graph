@@ -110,6 +110,7 @@
 - [[release-gates-need-pass-k-and-cost-per-successful-task-not-one-run-success|Release gates need Pass^k and cost per successful task, not one-run success]]
 - [[adaptive-delegation-compounds-skill-loss-past-the-single-session-effect|Adaptive delegation compounds skill loss past the single-session effect]]
 - [[code-level-provenance-checks-catch-laundered-compaction-summaries|Code-level provenance checks catch laundered compaction summaries]]
+- [[subtle-and-spread-first-mistakes-remain-the-hardest-error-to-localize|Subtle and spread first mistakes remain the hardest error to localize]]
 
 ## Open questions
 

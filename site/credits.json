@@ -1441,6 +1441,13 @@
   "publication": "workos.com",
   "date": "2026-10-02"
  },
+ "where-do-deep-research-agents-go-wrong-span-level-error-localization-in-agent-trajectories": {
+  "title": "Where Do Deep-Research Agents Go Wrong? Span-Level Error Localization in Agent Trajectories",
+  "url": "https://arxiv.org/html/2606.02060",
+  "authors": "Jiaming Wang Email liujiaheng edu cn",
+  "publication": "arXiv",
+  "date": "2026-05-24"
+ },
  "which-model-is-actually-serving-you-iris-budgeted-black-box-auditing-of-model": {
   "title": "Which Model Is Actually Serving You? IRIS: Budgeted Black-Box Auditing of Model Substitution and Routing Dilution in LLM Gateways",
   "url": "https://arxiv.org/abs/2607.20860",

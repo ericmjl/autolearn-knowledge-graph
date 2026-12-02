@@ -87,6 +87,7 @@
 - [[notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co|LLM-as-Judge Drift: When Your Evaluator Upgrades and All Your Numbers Move - TianPan.co]]
 - [[notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai|Your held-out cases get spent the moment the agent sees them, Blog, SygentAI]]
 - [[notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog|Eval Drift: Why Your LLM Evaluations Stop Working (And How to Detect It) | Composo Blog]]
+- [[notes-on-where-do-deep-research-agents-go-wrong-span-level-error-localization-in-agent-trajectories|Where Do Deep-Research Agents Go Wrong? Span-Level Error Localization in Agent Trajectories]]
 
 ## Notes
 
@@ -192,6 +193,7 @@
 - [[monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest|Calibration cadence and snapshot pinning keep LLM judges honest over time]]
 - [[held-out-cases-are-finite-inventory-never-a-renewable-service|Held-out cases are finite inventory, never a renewable service]]
 - [[small-tuned-evaluators-carry-the-per-call-layer-tolerance-is-a-recall-number|Small tuned evaluators carry the per-call layer; tolerance is a re-measured recall number]]
+- [[subtle-and-spread-first-mistakes-remain-the-hardest-error-to-localize|Subtle and spread first mistakes remain the hardest error to localize]]
 
 ## Open questions
 
