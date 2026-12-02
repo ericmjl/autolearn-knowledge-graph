@@ -965,6 +965,13 @@
   "publication": "Huggingface",
   "date": "2026-08-18"
  },
+ "paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag": {
+  "title": "Paper page - Verification Without Sufficiency: Per-Chunk Filtering Fails on Multi-Hop RAG, and Decomposition Repairs It",
+  "url": "https://huggingface.co/papers/2608.00585",
+  "authors": "Randhir Kumar",
+  "publication": "Huggingface",
+  "date": "2026-08-04"
+ },
  "part-2-evals-as-a-deployment-gate-and-how-to-know-when-they-drift": {
   "title": "Part 2: Evals as a deployment gate — and how to know when they drift",
   "url": "https://stackoverflow.blog/2026/10/07/evals-as-a-deployment-gate-and-how-to-know-when-they-drift/",

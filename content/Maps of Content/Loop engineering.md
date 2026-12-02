@@ -112,6 +112,7 @@
 - [[code-level-provenance-checks-catch-laundered-compaction-summaries|Code-level provenance checks catch laundered compaction summaries]]
 - [[subtle-and-spread-first-mistakes-remain-the-hardest-error-to-localize|Subtle and spread first mistakes remain the hardest error to localize]]
 - [[pass-rate-over-seeds-is-noise-until-failures-are-grouped-by-cause|Pass-rate over seeds is noise until failures are grouped by cause]]
+- [[decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag|Decomposition-conditioned verification repairs chunk-level gating in multi-hop RAG]]
 
 ## Open questions
 
