@@ -1287,6 +1287,13 @@
   "publication": "arXiv",
   "date": "2024-09-11"
  },
+ "tencent-workbuddy-bench-a-multi-domain-coding-agent-benchmark-with-contamination": {
+  "title": "Tencent WorkBuddy Bench: A Multi-Domain Coding-Agent Benchmark with Contamination-Resistant Task Construction",
+  "url": "https://arxiv.org/abs/2607.20911",
+  "authors": "Tencent WorkBuddy Bench Team, Cai, Siqi, Chen, Shaopeng, Fei, Xiang, Mao, Yong, Xu, Zihan, Lyu, Zhiheng, Zhijian, Shi, Yuchen, Zhang, Shuwen, Qiu, Chaofan, Linjie, Zhao, Xiaoxi, Wu, Feng, Kai, Zhu, Yubin, Liang, Xiaoyun, Dong, Peijie, Yunhao, Yuanjie, Jiang, Ling, Xianjun, Chu, Zhehang, Sang, Anyuan, Zhen, Nie, Sen, Yuanzhen, Yang, Ning, Zhiqiang, Hande, Qiang, Liu, Yi, Yunsheng, Ke, Sun, Xing",
+  "publication": "arXiv.org",
+  "date": "2026-07-23"
+ },
  "test-wikipedia": {
   "title": "Test - Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Test",

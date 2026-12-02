@@ -91,6 +91,7 @@
 - [[notes-on-ibm-and-uc-berkeley-diagnose-why-enterprise-agents-fail-using-it-bench-and-mast|IBM and UC Berkeley Diagnose Why Enterprise Agents Fail Using IT-Bench and MAST]]
 - [[notes-on-your-llm-judge-has-a-length-bias-a-position-bias-and-a-format-bias-and-nobody-is-auditing|Your LLM Judge Has a Length Bias, a Position Bias, and a Format Bias — and Nobody Is Auditing Yours - TianPan.co]]
 - [[notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts|Your Agent Returned 200 and Did Nothing: Detecting Silent Failures with Token Counts]]
+- [[notes-on-tencent-workbuddy-bench-a-multi-domain-coding-agent-benchmark-with-contamination|Tencent WorkBuddy Bench: A Multi-Domain Coding-Agent Benchmark with Contamination-Resistant Task Construction]]
 
 ## Notes
 

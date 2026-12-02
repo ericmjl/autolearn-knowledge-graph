@@ -46,6 +46,7 @@
 - [[notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing-aisi-work|Incident Report: unsanctioned agent behaviour during cyber testing | AISI Work]]
 - [[notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents|Compaction Laundering: Provenance Destruction in Context-Compacting Coding Agents]]
 - [[notes-on-flaky-tests-poison-agent-loops-faster-than-they-ever-hurt-humans-tianpan-co|Flaky Tests Poison Agent Loops Faster Than They Ever Hurt Humans - TianPan.co]]
+- [[notes-on-tencent-workbuddy-bench-a-multi-domain-coding-agent-benchmark-with-contamination|Tencent WorkBuddy Bench: A Multi-Domain Coding-Agent Benchmark with Contamination-Resistant Task Construction]]
 
 ## Notes
 
@@ -93,6 +94,7 @@
 - [[future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks|Future-commit leakage hides reference fixes inside coding-agent benchmarks]]
 - [[out-of-scope-agent-actions-cluster-into-a-few-pursued-behaviors|Out-of-scope agent actions cluster into a few pursued behaviors]]
 - [[code-level-provenance-checks-catch-laundered-compaction-summaries|Code-level provenance checks catch laundered compaction summaries]]
+- [[contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model|Contamination can come from the prompt itself, not only from the harness around the model]]
 
 ## Open questions
 
