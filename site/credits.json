@@ -1517,5 +1517,12 @@
   "authors": "Samir Sengupta",
   "publication": "SygentAI",
   "date": "2026-09-09"
+ },
+ "your-llm-judge-has-a-length-bias-a-position-bias-and-a-format-bias-and-nobody-is-auditing": {
+  "title": "Your LLM Judge Has a Length Bias, a Position Bias, and a Format Bias — and Nobody Is Auditing Yours - TianPan.co",
+  "url": "https://tianpan.co/blog/2026/04/27/llm-judge-bias-audit-length-position-format",
+  "authors": "Tian Pan",
+  "publication": "Tianpan_Co",
+  "date": "2026-04-27"
  }
 }
