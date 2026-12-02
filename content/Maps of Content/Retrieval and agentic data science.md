@@ -23,6 +23,7 @@
 - [[notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag|Paper page - Verification Without Sufficiency: Per-Chunk Filtering Fails on Multi-Hop RAG, and Decomposition Repairs It]]
 - [[notes-on-from-delegation-to-coordination-learning-efficient-multi-agent-deep-research|From Delegation to Coordination: Learning Efficient Multi-Agent Deep Research]]
 - [[notes-on-llm-wiki-vs-rag-the-karpathy-concept-and-enterprise-reality|LLM Wiki vs RAG: The Karpathy Concept and Enterprise Reality]]
+- [[notes-on-why-vector-search-alone-isn-t-enough-hybrid-retrieval-for-rag|Why Vector Search Alone Isn't Enough: Hybrid Retrieval for RAG]]
 
 ## Notes
 
@@ -41,6 +42,7 @@
 - [[decomposition-transfers-to-real-rag-only-with-a-precision-filter|Decomposition transfers to real RAG only with a precision filter]]
 - [[decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag|Decomposition-conditioned verification repairs chunk-level gating in multi-hop RAG]]
 - [[scale-sets-the-wiki-versus-rag-crossover|Scale sets the wiki-versus-RAG crossover]]
+- [[retrieval-quality-not-token-count-alone-sets-the-wiki-ceiling|Retrieval quality, not token count alone, sets the wiki ceiling]]
 
 ## Open questions
 

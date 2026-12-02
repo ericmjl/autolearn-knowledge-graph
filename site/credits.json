@@ -1553,6 +1553,13 @@
   "publication": "TekStream Solutions, LLC",
   "date": "2026-09-14"
  },
+ "why-vector-search-alone-isn-t-enough-hybrid-retrieval-for-rag": {
+  "title": "Why Vector Search Alone Isn't Enough: Hybrid Retrieval for RAG",
+  "url": "https://www.infoq.com/articles/vector-search-hybrid-retrieval-rag/",
+  "authors": "Aaditya Chauhan",
+  "publication": "InfoQ",
+  "date": "2026-06-02"
+ },
  "wider-or-deeper-scaling-llm-inference-time-compute-with-adaptive-branching-tree-search": {
   "title": "Wider or Deeper? Scaling LLM Inference-Time Compute with Adaptive Branching Tree Search",
   "url": "https://arxiv.org/html/2503.04412v1",
