@@ -1224,6 +1224,13 @@
   "publication": "Simon Willison’s Weblog",
   "date": "2026-09-17"
  },
+ "self-preference-bias-in-llm-as-a-judge": {
+  "title": "Self-Preference Bias in LLM-as-a-Judge",
+  "url": "https://arxiv.org/abs/2410.21819",
+  "authors": "Wataoka, Koki, Takahashi, Tsubasa, Ri, Ryokan",
+  "publication": "arXiv.org",
+  "date": "2024-10-29"
+ },
  "sentinel-preneurialworks-research": {
   "title": "SENTINEL — PreneurialWorks Research",
   "url": "https://preneurial.works/research/sentinel.html",
