@@ -101,6 +101,7 @@
 - [[covert-channels-defeat-microvm-isolation-containment-lives-in-placement-and-monitoring|Covert channels defeat microVM isolation; containment lives in placement and monitoring]]
 - [[hybrid-retrieval-is-the-first-line-defense-against-rag-poisoning|Hybrid retrieval is the first-line defense against RAG poisoning]]
 - [[rag-poisoning-is-a-corpus-attack-not-a-model-failure|RAG poisoning is a corpus attack, not a model failure]]
+- [[reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants|Reasoning safeguards are per-call boundary checks, not class-level invariants]]
 
 ## Open questions
 

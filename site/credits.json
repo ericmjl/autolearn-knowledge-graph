@@ -1098,6 +1098,13 @@
   "publication": "arXiv",
   "date": "2022-10-06"
  },
+ "reasoning-models-openai-api": {
+  "title": "Reasoning models | OpenAI API",
+  "url": "https://developers.openai.com/api/docs/guides/reasoning",
+  "authors": "",
+  "publication": "OpenAI Developers",
+  "date": "2019-01-01"
+ },
  "reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models": {
   "title": "Reliability without Validity: A Systematic, Large-Scale Evaluation of LLM-as-a-Judge Models Across Agreement, Consistency, and Bias",
   "url": "https://arxiv.org/html/2606.19544v1",

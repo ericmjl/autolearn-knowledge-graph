@@ -63,6 +63,7 @@
 - [[notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic|The Anatomy of an AI Agent: Architecting Reliable Quality Gates for Non-Deterministic Workflows]]
 - [[notes-on-performance-drift-in-agent-systems|Performance Drift in Agent Systems]]
 - [[notes-on-do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in|Do Synthetic Trajectories Reflect Real Reward Hacking? A Systematic Study on Monitoring In-the-Wild Hacking in Code Generation]]
+- [[notes-on-reasoning-models-openai-api|Reasoning models | OpenAI API]]
 
 ## Notes
 

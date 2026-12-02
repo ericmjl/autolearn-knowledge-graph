@@ -21,6 +21,7 @@
 - [[notes-on-acm-agentic-context-management-for-long-horizon-tasks|ACM: Agentic Context Management for Long Horizon Tasks]]
 - [[notes-on-before-the-tool-call-deterministic-pre-action-authorization-for-autonomous-ai-agents|Before the Tool Call: Deterministic Pre-Action Authorization for Autonomous AI Agents]]
 - [[notes-on-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks|Claw-SWE-Bench: A Benchmark for Evaluating OpenClaw-style Agent Harnesses on Coding Tasks]]
+- [[notes-on-reasoning-models-openai-api|Reasoning models | OpenAI API]]
 
 ## Notes
 
