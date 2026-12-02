@@ -58,6 +58,7 @@
 - [[notes-on-beyond-pass-1-a-reliability-science-framework-for-long-horizon-llm-agents|Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents]]
 - [[notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable|Locating Hidden Failures Makes Long-Horizon Agents More Reliable]]
 - [[notes-on-path-dependence-under-adaptive-ai-delegation-oscholar|Path Dependence under Adaptive AI Delegation | Oscholar]]
+- [[notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co|LLM-as-Judge Drift: When Your Evaluator Upgrades and All Your Numbers Move - TianPan.co]]
 
 ## Notes
 
