@@ -33,6 +33,7 @@
 - [[notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems|Agent Handoff Protocols: 4 Patterns for Multi-AI Systems]]
 - [[notes-on-how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana|How Asana built a custom LLM evaluation framework for AI Teammates • Asana]]
 - [[notes-on-which-model-is-actually-serving-you-iris-budgeted-black-box-auditing-of-model|Which Model Is Actually Serving You? IRIS: Budgeted Black-Box Auditing of Model Substitution and Routing Dilution in LLM Gateways]]
+- [[notes-on-ibm-and-uc-berkeley-diagnose-why-enterprise-agents-fail-using-it-bench-and-mast|IBM and UC Berkeley Diagnose Why Enterprise Agents Fail Using IT-Bench and MAST]]
 
 ## Notes
 

@@ -685,6 +685,13 @@
   "publication": "Kong Inc.",
   "date": "2026-06-10"
  },
+ "ibm-and-uc-berkeley-diagnose-why-enterprise-agents-fail-using-it-bench-and-mast": {
+  "title": "IBM and UC Berkeley Diagnose Why Enterprise Agents Fail Using IT-Bench and MAST",
+  "url": "https://huggingface.co/blog/ibm-research/itbenchandmast",
+  "authors": "Ayhan Sebin, Rohan Arora, Saurabh Jha",
+  "publication": "Huggingface",
+  "date": "2026-02-18"
+ },
  "improving-token-efficiency-in-github-agentic-workflows": {
   "title": "Improving token efficiency in GitHub Agentic Workflows",
   "url": "https://github.blog/ai-and-ml/github-copilot/improving-token-efficiency-in-github-agentic-workflows/",
