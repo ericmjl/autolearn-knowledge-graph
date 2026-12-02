@@ -853,6 +853,13 @@
   "publication": "Rohit Ghumare",
   "date": "2026-08-03"
  },
+ "llm-wiki-vs-rag-the-karpathy-concept-and-enterprise-reality": {
+  "title": "LLM Wiki vs RAG: The Karpathy Concept and Enterprise Reality",
+  "url": "https://atlan.com/know/llm-wiki-vs-rag-knowledge-base/",
+  "authors": "Emily Winks",
+  "publication": "Atlan",
+  "date": "2026-04-07"
+ },
  "locating-hidden-failures-makes-long-horizon-agents-more-reliable": {
   "title": "Locating Hidden Failures Makes Long-Horizon Agents More Reliable",
   "url": "https://arxiv.org/html/2609.17930v1",
