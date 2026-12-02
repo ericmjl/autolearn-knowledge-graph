@@ -94,6 +94,7 @@
 - [[notes-on-tencent-workbuddy-bench-a-multi-domain-coding-agent-benchmark-with-contamination|Tencent WorkBuddy Bench: A Multi-Domain Coding-Agent Benchmark with Contamination-Resistant Task Construction]]
 - [[notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic|The Anatomy of an AI Agent: Architecting Reliable Quality Gates for Non-Deterministic Workflows]]
 - [[notes-on-llm-judges-are-measurement-systems-not-oracles-opentrain-ai|LLM Judges Are Measurement Systems, Not Oracles | OpenTrain AI]]
+- [[notes-on-performance-drift-in-agent-systems|Performance Drift in Agent Systems]]
 
 ## Notes
 
@@ -206,6 +207,7 @@
 - [[claim-ledger-auditing-extends-across-agents-through-the-subagent-report|Claim-ledger auditing extends across agents through the subagent report]]
 - [[semantic-gates-need-an-independent-calibrated-judge-not-the-actor-s-own-check|Semantic gates need an independent, calibrated judge, not the actor's own check]]
 - [[judge-calibration-re-baselines-on-judge-change-task-mix-shift-or-slice-failure|Judge calibration re-baselines on judge change, task-mix shift, or slice failure]]
+- [[frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest|Trigger-based re-audits, not calendar re-checks, keep judges honest]]
 
 ## Open questions
 

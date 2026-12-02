@@ -1,31 +1,30 @@
 ---
 type: "evergreen"
-title: "Frozen reference sets and scheduled re-checks keep drifting judges honest"
+title: "Trigger-based re-audits, not calendar re-checks, keep judges honest"
 created_at: "2026-11-27T08:03:02Z"
-updated_at: "2026-11-27T08:03:02Z"
-inputs: ["notes-on-who-watches-the-judge-calibrating-llm-as-a-judge", "calibrated-judges-not-trusted-ones-keep-evaluation-honest"]
-provenance_urls: ["https://www.tekstream.com/blog/llm-as-a-judge-calibration-ai-quality/", "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/", "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"]
+updated_at: "2026-12-02T15:05:32Z"
+inputs: ["notes-on-who-watches-the-judge-calibrating-llm-as-a-judge", "calibrated-judges-not-trusted-ones-keep-evaluation-honest", "notes-on-performance-drift-in-agent-systems"]
+provenance_urls: ["https://www.tekstream.com/blog/llm-as-a-judge-calibration-ai-quality/", "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/", "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/", "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of", "https://arxiv.org/html/2604.22891v4", "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model", "https://metix.ai/research/agent-performance-drift"]
 refutation_status: "untested"
-answers_questions: ["How often does a calibrated judge drift out of agreement in production, and what keeps it honest after re-calibration?"]
+answers_questions: ["How often does a calibrated judge drift out of agreement in production, and what keeps it honest after re-calibration?", "What triggers should fire a re-audit of a recalibrated judge, and is there evidence for a cadence beyond calendar-based checks?"]
 created: "2026-11-27T08:03:02Z"
 date: "2026-11-27"
 ---
 Agent synthesis
 
-A calibrated judge stays honest only through scheduled re-checks, because agreement decays through five distinct drift modes rather than a single slow slope.
+Trigger-based re-audits, not calendar re-checks, keep judges honest. The mechanism is that evaluation drift is structural and multi-layered, not a single failure: prompt edits, model or tool-schema changes, new eval sets, and context growth all shift the behavior the judge scores. A judge graded yesterday was tuned to yesterday's criteria, so a holdout that certifies it today says nothing about the criteria it faces tomorrow. Calendar re-checks freeze a baseline that silently stops being the right baseline; the triggers that break it, judge or simulator change, candidate-pool shift, near-equal candidate set, behavioral-snapshot divergence, SPC departure, fire faster than any schedule.
 
-The mechanism is instrument drift. The sampled evergreen treats the judge as a measurement instrument selected and validated on a seed dataset before it is allowed to grade, with chance-corrected agreement and structured bias probes. The new source supplies what happens after selection: the judge's numbers track humans imperfectly and stop tracking them as the world moves. Its five drift modes are model updates (the provider ships a new version and the scoring shifts with no announcement tied to your rubric), traffic shift (new use cases arrive that the rubric never anticipated), rubric rot (what good means changes as the product and policy evolve), known biases (length preference, first-position preference, self-enhancement, agreeable phrasing), and gaming (a judge that gates releases becomes a target the system learns to satisfy rather than the user). None of the five alerts you; the judge keeps emitting confident scores while it is going wrong, which is exactly why the schedule is the part teams abandon first.
+The sampled abstention note supplies the falsifier and the trigger set: a recalibrated judge with a rising holdout and high abstention has rewritten its criteria in-sample, and the certified region stays narrower than the decision it feeds. Re-audit on judge or simulator change, candidate-pool shift, and near-equal candidate sets, never on a calendar. The frozen-reference note adds the five drift modes a schedule alone cannot catch: model updates, traffic shift, rubric rot, known biases, and gaming. None of the five alerts you; a judge keeps emitting confident scores while it goes wrong.
 
-The evidence runs one way, not another. The picked note says to re-run calibration when the generator model, prompt distribution, or catalog changes; the new source says the same thing and adds the cheapest version of it: a few hundred well-weighted labeled examples per cycle beats ten thousand random ones, a frozen reference set makes drift detectable independently of traffic shift (if the judge's scores on a fixed set move, the judge moved), ensemble judges turn disagreement into an uncertainty signal for high-stakes scoring, and the rubric should read like an onboarding guide for a new human reviewer because the judge is being onboarded the same way.
+The new source note makes the cadence operational. Prompts live in version control bound to model, tool-schema, and judge versions, and any change to those triggers a regression run against a 50-300 case behavioral snapshot (30% happy path, 30% boundary, 20% historical incidents, 20% adversarial perturbations) diffed by distribution, not by pass/fail. Evaluation splits into four layers, model capability at swap, component at change, system at release, business continuously; the golden set, 100-500 human-adjudicated cases frozen at least six months, stays as the absolute reference when every other metric drifts. Judges freeze for at least one quarter within an evaluation cycle, re-baseline on the golden set before any upgrade, run as a 2-3 judge ensemble drawn from different families for high-stakes calls, and get 5-10% human spot-checks per cycle. SPC on output-format conformance, tool-call success rate, mean trajectory length, and judge score distribution, control charts rather than threshold alerts, catches gradual departure early.
 
-Together the two inputs say that calibration is not a gate you pass once but a permanent, low-grade operational practice. The sampled note builds the initial check; the new source shows why that check must keep running and what a cheap, reliable cadence looks like. A green quality SLO on top of an unwatched judge is a convincing simulation of an AI quality program, not one (see: calibrated judges, not trusted ones, keep evaluation honest).
-
-Keep a frozen reference set, score the judge on a schedule weighted toward hard and high-stakes cases, and treat any movement on the frozen set as a drift event that reopens calibration.
+Pin the versions, diff the snapshot on every trigger, treat any movement on the frozen set as a drift event, and spot-check at 5-10% per cycle. A re-check that runs on a date, not on an event, certifies the past.
 
 ## Where it comes from
 
 - [[notes-on-who-watches-the-judge-calibrating-llm-as-a-judge|Who Watches the Judge? Calibrating LLM-as-a-Judge]]
+- [[notes-on-performance-drift-in-agent-systems|Performance Drift in Agent Systems]]
 
 ## What this builds on
 
-- [[calibrated-judges-not-trusted-ones-keep-evaluation-honest|Calibrated judges, not trusted ones, keep evaluation honest]]
+- [[calibrated-judges-not-trusted-ones-keep-evaluation-honest|Judges need calibration against human labels and re-calibration after upgrades]]

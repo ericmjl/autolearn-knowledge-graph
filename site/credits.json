@@ -1021,6 +1021,13 @@
   "publication": "eugeneyan.com",
   "date": "2026-06-21"
  },
+ "performance-drift-in-agent-systems": {
+  "title": "Performance Drift in Agent Systems",
+  "url": "https://metix.ai/research/agent-performance-drift",
+  "authors": "Kin Fu, Zhilin Wang, Gene Dai",
+  "publication": "Metix AI",
+  "date": "2026-06-02"
+ },
  "proactive-monitoring-and-mitigation-of-reward-hacking-in-recursively-improving-ai-via": {
   "title": "Proactive Monitoring and Mitigation of Reward Hacking in Recursively Improving AI via Representational Effective Theory",
   "url": "https://arxiv.org/html/2611.37159v1",
