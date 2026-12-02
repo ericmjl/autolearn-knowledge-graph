@@ -90,6 +90,7 @@
 - [[notes-on-where-do-deep-research-agents-go-wrong-span-level-error-localization-in-agent-trajectories|Where Do Deep-Research Agents Go Wrong? Span-Level Error Localization in Agent Trajectories]]
 - [[notes-on-ibm-and-uc-berkeley-diagnose-why-enterprise-agents-fail-using-it-bench-and-mast|IBM and UC Berkeley Diagnose Why Enterprise Agents Fail Using IT-Bench and MAST]]
 - [[notes-on-your-llm-judge-has-a-length-bias-a-position-bias-and-a-format-bias-and-nobody-is-auditing|Your LLM Judge Has a Length Bias, a Position Bias, and a Format Bias — and Nobody Is Auditing Yours - TianPan.co]]
+- [[notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts|Your Agent Returned 200 and Did Nothing: Detecting Silent Failures with Token Counts]]
 
 ## Notes
 
@@ -198,6 +199,7 @@
 - [[subtle-and-spread-first-mistakes-remain-the-hardest-error-to-localize|Subtle and spread first mistakes remain the hardest error to localize]]
 - [[pass-rate-over-seeds-is-noise-until-failures-are-grouped-by-cause|Pass-rate over seeds is noise until failures are grouped by cause]]
 - [[judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument|Judge bias audits convert a biased oracle into a calibrated instrument]]
+- [[zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it|Zero-effect success hides behind HTTP 200, so token counts and content length trip it]]
 
 ## Open questions
 

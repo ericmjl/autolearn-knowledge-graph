@@ -1504,6 +1504,13 @@
   "publication": "Huggingface",
   "date": "2026-09-15"
  },
+ "your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts": {
+  "title": "Your Agent Returned 200 and Did Nothing: Detecting Silent Failures with Token Counts",
+  "url": "https://dev.to/opsveritas/your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts-1nc2",
+  "authors": "Babar Hayat",
+  "publication": "DEV Community",
+  "date": "2026-08-03"
+ },
  "your-ai-product-needs-evals-hamel-husain": {
   "title": "Your AI Product Needs Evals (Hamel Husain)",
   "url": "https://hamel.dev/blog/posts/evals/",
