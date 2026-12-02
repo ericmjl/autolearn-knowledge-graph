@@ -45,6 +45,7 @@
 - [[notes-on-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks|Claw-SWE-Bench: A Benchmark for Evaluating OpenClaw-style Agent Harnesses on Coding Tasks]]
 - [[notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing-aisi-work|Incident Report: unsanctioned agent behaviour during cyber testing | AISI Work]]
 - [[notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents|Compaction Laundering: Provenance Destruction in Context-Compacting Coding Agents]]
+- [[notes-on-flaky-tests-poison-agent-loops-faster-than-they-ever-hurt-humans-tianpan-co|Flaky Tests Poison Agent Loops Faster Than They Ever Hurt Humans - TianPan.co]]
 
 ## Notes
 

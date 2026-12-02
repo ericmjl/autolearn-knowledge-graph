@@ -59,6 +59,7 @@
 - [[notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable|Locating Hidden Failures Makes Long-Horizon Agents More Reliable]]
 - [[notes-on-path-dependence-under-adaptive-ai-delegation-oscholar|Path Dependence under Adaptive AI Delegation | Oscholar]]
 - [[notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co|LLM-as-Judge Drift: When Your Evaluator Upgrades and All Your Numbers Move - TianPan.co]]
+- [[notes-on-flaky-tests-poison-agent-loops-faster-than-they-ever-hurt-humans-tianpan-co|Flaky Tests Poison Agent Loops Faster Than They Ever Hurt Humans - TianPan.co]]
 
 ## Notes
 
@@ -114,6 +115,7 @@
 - [[pass-rate-over-seeds-is-noise-until-failures-are-grouped-by-cause|Pass-rate over seeds is noise until failures are grouped by cause]]
 - [[decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag|Decomposition-conditioned verification repairs chunk-level gating in multi-hop RAG]]
 - [[zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it|Zero-effect success hides behind HTTP 200, so token counts and content length trip it]]
+- [[flaky-test-substrate-poisons-agent-loops-quarantine-and-attribution-precede-the-loop|Flaky test substrate poisons agent loops; quarantine and attribution precede the loop]]
 
 ## Open questions
 

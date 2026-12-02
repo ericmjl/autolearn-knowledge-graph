@@ -517,6 +517,13 @@
   "publication": "MLflow AI Platform",
   "date": "2026-09-28"
  },
+ "flaky-tests-poison-agent-loops-faster-than-they-ever-hurt-humans-tianpan-co": {
+  "title": "Flaky Tests Poison Agent Loops Faster Than They Ever Hurt Humans - TianPan.co",
+  "url": "https://tianpan.co/blog/2026-07-02-flaky-tests-poison-agent-loops",
+  "authors": "Tian Pan",
+  "publication": "Tianpan_Co",
+  "date": "2026-07-02"
+ },
  "forest-of-thought-scaling-test-time-compute-for-enhancing-llm-reasoning": {
   "title": "Forest-of-Thought: Scaling Test-Time Compute for Enhancing LLM Reasoning",
   "url": "https://arxiv.org/html/2412.09078v5",
