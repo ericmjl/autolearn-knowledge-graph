@@ -454,6 +454,13 @@
   "publication": "OpenAI",
   "date": "2026-09-30"
  },
+ "do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in": {
+  "title": "Do Synthetic Trajectories Reflect Real Reward Hacking? A Systematic Study on Monitoring In-the-Wild Hacking in Code Generation",
+  "url": "https://arxiv.org/html/2604.23488v1",
+  "authors": "Lichen Li Affiliation Peking University Email lilichen pku edu cn",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-knowledge": {
   "title": "Does RAG Know When Retrieval Is Wrong? Diagnosing Context Compliance under Knowledge Conflict",
   "url": "https://arxiv.org/html/2605.14473v4",
