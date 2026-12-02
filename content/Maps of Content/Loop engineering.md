@@ -109,6 +109,7 @@
 - [[surveys-overstate-ai-productivity-because-they-measure-speed-not-value|Surveys overstate AI productivity because they measure speed, not value]]
 - [[release-gates-need-pass-k-and-cost-per-successful-task-not-one-run-success|Release gates need Pass^k and cost per successful task, not one-run success]]
 - [[adaptive-delegation-compounds-skill-loss-past-the-single-session-effect|Adaptive delegation compounds skill loss past the single-session effect]]
+- [[code-level-provenance-checks-catch-laundered-compaction-summaries|Code-level provenance checks catch laundered compaction summaries]]
 
 ## Open questions
 

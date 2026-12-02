@@ -363,6 +363,13 @@
   "publication": "Pydantic Docs",
   "date": "2025-01-01"
  },
+ "compaction-laundering-provenance-destruction-in-context-compacting-coding-agents": {
+  "title": "Compaction Laundering: Provenance Destruction in Context-Compacting Coding Agents",
+  "url": "https://arxiv.org/html/2610.29869v1",
+  "authors": "Arshan Dabirsiaghi Pixee",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "context-engineering-memory-compaction-and-tool-clearing-claude-cookbook": {
   "title": "Context engineering: memory, compaction, and tool clearing | Claude Cookbook",
   "url": "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",

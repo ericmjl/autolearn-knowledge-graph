@@ -44,6 +44,7 @@
 - [[notes-on-probes-in-production|Probes in Production]]
 - [[notes-on-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks|Claw-SWE-Bench: A Benchmark for Evaluating OpenClaw-style Agent Harnesses on Coding Tasks]]
 - [[notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing-aisi-work|Incident Report: unsanctioned agent behaviour during cyber testing | AISI Work]]
+- [[notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents|Compaction Laundering: Provenance Destruction in Context-Compacting Coding Agents]]
 
 ## Notes
 
@@ -90,6 +91,7 @@
 - [[provenance-attestation-blocks-forged-retrieval-but-cannot-stop-in-place-insider-edits|Provenance attestation blocks forged retrieval but cannot stop in-place insider edits]]
 - [[future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks|Future-commit leakage hides reference fixes inside coding-agent benchmarks]]
 - [[out-of-scope-agent-actions-cluster-into-a-few-pursued-behaviors|Out-of-scope agent actions cluster into a few pursued behaviors]]
+- [[code-level-provenance-checks-catch-laundered-compaction-summaries|Code-level provenance checks catch laundered compaction summaries]]
 
 ## Open questions
 
