@@ -37,6 +37,7 @@
 - [[notes-on-from-delegation-to-coordination-learning-efficient-multi-agent-deep-research|From Delegation to Coordination: Learning Efficient Multi-Agent Deep Research]]
 - [[notes-on-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision|Standard RAG vs. Agentic RAG: Moving Retrieval From Pipeline Stage to Runtime Decision]]
 - [[notes-on-agent-runtime-budget-one-ceiling-retries-included-len-p-van-der-hof|Agent runtime budget: one ceiling, retries included | Len P. van der Hof]]
+- [[notes-on-multi-agent-coordination-drift-the-cheapest-fix-is-not-fanning-out|Multi Agent Coordination Drift: The Cheapest Fix Is Not Fanning Out]]
 
 ## Notes
 
@@ -61,6 +62,7 @@
 - [[single-agent-reasoning-wins-on-matched-budgets-until-context-degrades|Single-agent reasoning wins on matched budgets until context degrades]]
 - [[layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]]
 - [[checkable-goals-replace-imperative-steps-for-agents|Checkable goals replace imperative steps for agents]]
+- [[focused-agents-hold-together-through-artifacts-not-prose|Focused agents hold together through artifacts, not prose]]
 
 ## Open questions
 
