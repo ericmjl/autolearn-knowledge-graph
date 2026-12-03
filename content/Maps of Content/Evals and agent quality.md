@@ -96,6 +96,7 @@
 - [[notes-on-llm-judges-are-measurement-systems-not-oracles-opentrain-ai|LLM Judges Are Measurement Systems, Not Oracles | OpenTrain AI]]
 - [[notes-on-performance-drift-in-agent-systems|Performance Drift in Agent Systems]]
 - [[notes-on-self-preference-bias-in-llm-as-a-judge|Self-Preference Bias in LLM-as-a-Judge]]
+- [[notes-on-agentv-rl-scaling-reward-modeling-with-agentic-verifier|AgentV-RL: Scaling Reward Modeling with Agentic Verifier]]
 
 ## Notes
 
@@ -211,6 +212,7 @@
 - [[frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest|Trigger-based re-audits, not calendar re-checks, keep judges honest]]
 - [[faithfulness-judges-inflate-familiar-outputs-regardless-of-which-model-wrote-them|Faithfulness judges inflate familiar outputs regardless of which model wrote them]]
 - [[optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone|Optimize agent cost and accuracy jointly, not accuracy alone]]
+- [[sft-on-synthetic-multi-turn-trajectories-lifts-small-verifiers-past-large-outcome-reward|SFT on synthetic multi-turn trajectories lifts small verifiers past large outcome reward models]]
 
 ## Open questions
 

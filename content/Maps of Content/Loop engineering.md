@@ -124,6 +124,7 @@
 - [[synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data|Synthetic-trained reward-hacking monitors fail on in-the-wild data]]
 - [[hold-the-held-out-set-untouched-until-the-final-evaluation-never-during-the-loop|Hold the held-out set untouched until the final evaluation, never during the loop]]
 - [[compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger|Compaction timing is a per-model measurement, not a fixed harness trigger]]
+- [[sft-on-synthetic-multi-turn-trajectories-lifts-small-verifiers-past-large-outcome-reward|SFT on synthetic multi-turn trajectories lifts small verifiers past large outcome reward models]]
 
 ## Open questions
 
