@@ -503,6 +503,13 @@
   "publication": "ARMO",
   "date": "2026-04-01"
  },
+ "detecting-proxy-gaming-in-rl-and-llm-alignment-via-evaluator-stress-tests": {
+  "title": "Detecting Proxy Gaming in RL and LLM Alignment via Evaluator Stress Tests",
+  "url": "https://arxiv.org/html/2507.05619v2",
+  "authors": "Affiliation Department, Iowa State University Email ishihab edu",
+  "publication": "arXiv",
+  "date": "2018-12-01"
+ },
  "disrupting-a-coordinated-model-distillation-campaign": {
   "title": "Disrupting a coordinated model-distillation campaign",
   "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/",

@@ -102,6 +102,7 @@
 - [[notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow|Why Did Your LLM Golden Dataset Go Stale? A Maintenance and Sampling Workflow]]
 - [[notes-on-llm-judge-model-frontier-small-or-decision-model-trueiq|LLM Judge Model: Frontier, Small or Decision Model? | TrueIQ]]
 - [[notes-on-ai-agent-goals-how-to-define-and-test-success|AI Agent Goals: How to Define and Test Success]]
+- [[notes-on-detecting-proxy-gaming-in-rl-and-llm-alignment-via-evaluator-stress-tests|Detecting Proxy Gaming in RL and LLM Alignment via Evaluator Stress Tests]]
 
 ## Notes
 

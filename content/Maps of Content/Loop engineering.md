@@ -142,6 +142,7 @@
 - [[a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic|A calibrated judge needs a golden set that refreshes with production traffic]]
 - [[non-regression-gating-lives-on-the-evolution-split-not-the-held-out-oracle|Non-regression gating lives on the evolution split, not the held-out oracle]]
 - [[checkable-goals-replace-imperative-steps-for-agents|Checkable goals replace imperative steps for agents]]
+- [[when-a-stress-test-gain-evaporates-the-gain-lives-in-the-protocol|When a stress-test gain evaporates, the gain lives in the protocol]]
 
 ## Open questions
 
