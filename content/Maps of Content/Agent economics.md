@@ -13,6 +13,7 @@
 - [[notes-on-agent-that-matters-an-attribution-framework-for-multi-agent-llms|Agent That Matters: An Attribution Framework for Multi-Agent LLMs]]
 - [[notes-on-what-does-it-cost-to-run-an-ai-agent-in-production|What does it cost to run an AI agent in production?]]
 - [[notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters|Why AI Agent Benchmarks Ignore Cost (And Why It Matters)]]
+- [[notes-on-a-token-is-not-a-unit-of-work|A token is not a unit of work]]
 
 ## Notes
 
@@ -29,6 +30,7 @@
 - [[release-gates-need-pass-k-and-cost-per-successful-task-not-one-run-success|Release gates need Pass^k and cost per successful task, not one-run success]]
 - [[the-cost-of-an-agent-includes-review-and-ownership-not-just-its-tokens|The cost of an agent includes review and ownership, not just its tokens]]
 - [[runtime-budget-caps-not-self-prediction-keep-agent-cost-inside-a-per-task-ceiling|Runtime budget caps, not self-prediction, keep agent cost inside a per-task ceiling]]
+- [[cost-per-accepted-unit-not-per-token-is-the-number-to-manage|Cost per accepted unit, not per token, is the number to manage]]
 
 ## Open questions
 

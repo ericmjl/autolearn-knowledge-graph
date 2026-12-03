@@ -34,6 +34,13 @@
   "publication": "arXiv",
   "date": "2023-08-22"
  },
+ "a-token-is-not-a-unit-of-work": {
+  "title": "A token is not a unit of work",
+  "url": "https://www.paterhn.ai/impact-and-insights/a-token-is-not-a-unit-of-work",
+  "authors": "Paterhn Ai, Frederik Bonde",
+  "publication": "Paterhn",
+  "date": "2026-08-28"
+ },
  "acm-agentic-context-management-for-long-horizon-tasks": {
   "title": "ACM: Agentic Context Management for Long Horizon Tasks",
   "url": "https://arxiv.org/html/2607.23809v1",
