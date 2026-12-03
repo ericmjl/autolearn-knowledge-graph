@@ -64,6 +64,7 @@
 - [[notes-on-performance-drift-in-agent-systems|Performance Drift in Agent Systems]]
 - [[notes-on-do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in|Do Synthetic Trajectories Reflect Real Reward Hacking? A Systematic Study on Monitoring In-the-Wild Hacking in Code Generation]]
 - [[notes-on-reasoning-models-openai-api|Reasoning models | OpenAI API]]
+- [[notes-on-meta-harness-end-to-end-optimization-of-model-harnesses|Meta-Harness: End-to-End Optimization of Model Harnesses]]
 
 ## Notes
 
@@ -121,6 +122,7 @@
 - [[zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it|Zero-effect success hides behind HTTP 200, so token counts and content length trip it]]
 - [[flaky-test-substrate-poisons-agent-loops-quarantine-and-attribution-precede-the-loop|Flaky test substrate poisons agent loops; quarantine and attribution precede the loop]]
 - [[synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data|Synthetic-trained reward-hacking monitors fail on in-the-wild data]]
+- [[hold-the-held-out-set-untouched-until-the-final-evaluation-never-during-the-loop|Hold the held-out set untouched until the final evaluation, never during the loop]]
 
 ## Open questions
 
