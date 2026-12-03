@@ -23,6 +23,7 @@
 - [[notes-on-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks|Claw-SWE-Bench: A Benchmark for Evaluating OpenClaw-style Agent Harnesses on Coding Tasks]]
 - [[notes-on-reasoning-models-openai-api|Reasoning models | OpenAI API]]
 - [[notes-on-should-the-model-decide-when-to-compact-its-context|Should the Model Decide When to Compact Its Context?]]
+- [[notes-on-stop-summarizing-your-context-start-querying-it|Stop Summarizing Your Context. Start Querying It.]]
 
 ## Notes
 
@@ -42,6 +43,7 @@
 - [[long-horizon-agents-need-agent-initiated-context-management-not-just-bigger-windows|Long-horizon agents need agent-initiated context management, not just bigger windows]]
 - [[future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks|Future-commit leakage hides reference fixes inside coding-agent benchmarks]]
 - [[compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger|Compaction timing is a per-model measurement, not a fixed harness trigger]]
+- [[long-horizon-context-keep-raw-material-addressable-and-defer-compression|Long-horizon context: keep raw material addressable and defer compression]]
 
 ## Open questions
 

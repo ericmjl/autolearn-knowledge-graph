@@ -1350,6 +1350,13 @@
   "publication": "Make Your Agent",
   "date": "2026-11-09"
  },
+ "stop-summarizing-your-context-start-querying-it": {
+  "title": "Stop Summarizing Your Context. Start Querying It.",
+  "url": "https://abnershang.com/blog/prime-intellect-rlm",
+  "authors": "Abner Shang",
+  "publication": "Abner Shang",
+  "date": "2026-05-29"
+ },
  "sure-rag-sufficiency-and-uncertainty-aware-evidence-verification-for-selective-retrieval": {
   "title": "SURE-RAG: Sufficiency and Uncertainty-Aware Evidence Verification for Selective Retrieval-Augmented Generation",
   "url": "https://arxiv.org/html/2605.03534v1",
