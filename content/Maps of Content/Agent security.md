@@ -50,6 +50,7 @@
 - [[notes-on-openai-s-isolated-red-team-ai-agents-built-a-hidden-cpu-cache-channel-to-talk-with-no|OpenAI's isolated red-team AI agents built a hidden CPU cache channel to talk with no network or shared files — exploited CPU cache timing to bypass microVM sandboxes]]
 - [[notes-on-semantic-chameleon-corpus-dependent-poisoning-attacks-and-defenses-in-rag-systems|Semantic Chameleon: Corpus-Dependent Poisoning Attacks and Defenses in RAG Systems]]
 - [[notes-on-what-is-rag-poisoning-attacks-risks-2026-defenses|What Is RAG Poisoning? Attacks, Risks & 2026 Defenses]]
+- [[notes-on-benchmarking-reward-hack-detection-in-code-environments-via-contrastive-analysis|Benchmarking Reward Hack Detection in Code Environments via Contrastive Analysis]]
 
 ## Notes
 

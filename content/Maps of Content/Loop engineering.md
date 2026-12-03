@@ -66,6 +66,7 @@
 - [[notes-on-reasoning-models-openai-api|Reasoning models | OpenAI API]]
 - [[notes-on-meta-harness-end-to-end-optimization-of-model-harnesses|Meta-Harness: End-to-End Optimization of Model Harnesses]]
 - [[notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook|Tuning the harness, not the model: a Nemotron 3 Ultra playbook]]
+- [[notes-on-benchmarking-reward-hack-detection-in-code-environments-via-contrastive-analysis|Benchmarking Reward Hack Detection in Code Environments via Contrastive Analysis]]
 
 ## Notes
 
@@ -127,6 +128,7 @@
 - [[compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger|Compaction timing is a per-model measurement, not a fixed harness trigger]]
 - [[sft-on-synthetic-multi-turn-trajectories-lifts-small-verifiers-past-large-outcome-reward|SFT on synthetic multi-turn trajectories lifts small verifiers past large outcome reward models]]
 - [[harness-configuration-is-per-model-across-every-knob|Harness configuration is per-model across every knob]]
+- [[reward-hack-detection-benchmarks-change-the-number-you-trust|Reward-hack detection benchmarks change the number you trust]]
 
 ## Open questions
 

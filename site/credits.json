@@ -230,6 +230,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "benchmarking-reward-hack-detection-in-code-environments-via-contrastive-analysis": {
+  "title": "Benchmarking Reward Hack Detection in Code Environments via Contrastive Analysis",
+  "url": "https://www.patronus.ai/research/trace",
+  "authors": "Darshan Deshpande, Anand Kannappan, Rebecca Qian",
+  "publication": "patronus.ai",
+  "date": "2026-01-27"
+ },
  "beyond-pass-1-a-reliability-science-framework-for-long-horizon-llm-agents": {
   "title": "Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents",
   "url": "https://arxiv.org/html/2603.29231v1",
