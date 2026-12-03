@@ -1490,6 +1490,13 @@
   "publication": "TrueFoundry",
   "date": "2026-10-15"
  },
+ "tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook": {
+  "title": "Tuning the harness, not the model: a Nemotron 3 Ultra playbook",
+  "url": "https://www.langchain.com/blog/tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook",
+  "authors": "Nick Hollon Srimanth Tangedipalli",
+  "publication": "LangChain Blog",
+  "date": "2026-07-08"
+ },
  "types-of-multi-agent-system-failures-7-common-failures-splunk": {
   "title": "Types of Multi-Agent System Failures: 7 Common Failures | Splunk",
   "url": "https://www.splunk.com/en_us/blog/artificial-intelligence/multi-agent-system-failures.html",

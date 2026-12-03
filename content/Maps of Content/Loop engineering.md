@@ -65,6 +65,7 @@
 - [[notes-on-do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in|Do Synthetic Trajectories Reflect Real Reward Hacking? A Systematic Study on Monitoring In-the-Wild Hacking in Code Generation]]
 - [[notes-on-reasoning-models-openai-api|Reasoning models | OpenAI API]]
 - [[notes-on-meta-harness-end-to-end-optimization-of-model-harnesses|Meta-Harness: End-to-End Optimization of Model Harnesses]]
+- [[notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook|Tuning the harness, not the model: a Nemotron 3 Ultra playbook]]
 
 ## Notes
 
@@ -125,6 +126,7 @@
 - [[hold-the-held-out-set-untouched-until-the-final-evaluation-never-during-the-loop|Hold the held-out set untouched until the final evaluation, never during the loop]]
 - [[compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger|Compaction timing is a per-model measurement, not a fixed harness trigger]]
 - [[sft-on-synthetic-multi-turn-trajectories-lifts-small-verifiers-past-large-outcome-reward|SFT on synthetic multi-turn trajectories lifts small verifiers past large outcome reward models]]
+- [[harness-configuration-is-per-model-across-every-knob|Harness configuration is per-model across every knob]]
 
 ## Open questions
 
