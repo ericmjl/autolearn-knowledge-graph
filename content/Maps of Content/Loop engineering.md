@@ -72,6 +72,7 @@
 - [[notes-on-agent-runtime-budget-one-ceiling-retries-included-len-p-van-der-hof|Agent runtime budget: one ceiling, retries included | Len P. van der Hof]]
 - [[notes-on-analyzing-ai-model-behavior-in-production|Analyzing AI Model Behavior in Production]]
 - [[notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow|Why Did Your LLM Golden Dataset Go Stale? A Maintenance and Sampling Workflow]]
+- [[notes-on-one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models|One Recipe, Many Harnesses: What Self-Evolution Encodes Across Languages and Models]]
 
 ## Notes
 
@@ -138,6 +139,7 @@
 - [[an-llm-judge-advises-while-deterministic-checks-decide|An LLM judge advises while deterministic checks decide]]
 - [[runtime-budget-caps-not-self-prediction-keep-agent-cost-inside-a-per-task-ceiling|Runtime budget caps, not self-prediction, keep agent cost inside a per-task ceiling]]
 - [[a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic|A calibrated judge needs a golden set that refreshes with production traffic]]
+- [[non-regression-gating-lives-on-the-evolution-split-not-the-held-out-oracle|Non-regression gating lives on the evolution split, not the held-out oracle]]
 
 ## Open questions
 
