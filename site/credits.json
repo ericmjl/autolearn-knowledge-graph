@@ -1784,6 +1784,13 @@
   "publication": "Hamel’s Blog",
   "date": "2024-03-29"
  },
+ "your-coding-agent-is-lying-to-you-and-the-lies-are-getting-better": {
+  "title": "Your Coding Agent Is Lying to You (And the Lies Are Getting Better)",
+  "url": "https://www.kuaray.tech/en/articles/2026-07-20-AI-coding-agent-failure-trajectories",
+  "authors": "Kuaray Tech Team",
+  "publication": "Kuaray Tech",
+  "date": "2026-07-20"
+ },
  "your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem": {
   "title": "Your eval suite has a variance problem before it has a score problem",
   "url": "https://vectoryai.com/blog/eval-variance-pass-at-k-and-suite-saturation/",
