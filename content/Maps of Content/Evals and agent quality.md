@@ -97,6 +97,7 @@
 - [[notes-on-performance-drift-in-agent-systems|Performance Drift in Agent Systems]]
 - [[notes-on-self-preference-bias-in-llm-as-a-judge|Self-Preference Bias in LLM-as-a-Judge]]
 - [[notes-on-agentv-rl-scaling-reward-modeling-with-agentic-verifier|AgentV-RL: Scaling Reward Modeling with Agentic Verifier]]
+- [[notes-on-analyzing-ai-model-behavior-in-production|Analyzing AI Model Behavior in Production]]
 
 ## Notes
 

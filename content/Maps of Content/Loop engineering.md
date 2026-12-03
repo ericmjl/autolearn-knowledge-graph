@@ -70,6 +70,7 @@
 - [[notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity|Agents Explore but Agents Ignore: LLMs Lack Environmental Curiosity]]
 - [[notes-on-llm-as-a-judge-is-not-an-oracle-why-self-improving-agents-need-deterministic-guardrails|LLM-as-a-Judge Is Not an Oracle: Why Self-Improving Agents Need Deterministic Guardrails]]
 - [[notes-on-agent-runtime-budget-one-ceiling-retries-included-len-p-van-der-hof|Agent runtime budget: one ceiling, retries included | Len P. van der Hof]]
+- [[notes-on-analyzing-ai-model-behavior-in-production|Analyzing AI Model Behavior in Production]]
 
 ## Notes
 
