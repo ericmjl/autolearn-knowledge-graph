@@ -1273,6 +1273,13 @@
   "publication": "arXiv",
   "date": "2025-05-19"
  },
+ "should-the-model-decide-when-to-compact-its-context": {
+  "title": "Should the Model Decide When to Compact Its Context?",
+  "url": "https://www.ahood.dev/blog/model-managed-context-compaction",
+  "authors": "",
+  "publication": "Ahood",
+  "date": "2026-11-26"
+ },
  "single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal": {
   "title": "Single-Agent LLMs Outperform Multi-Agent Systems on Multi-Hop Reasoning Under Equal Thinking Token Budgets",
   "url": "https://arxiv.org/html/2604.02460v1",
