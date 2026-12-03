@@ -139,6 +139,13 @@
   "publication": "Elevate",
   "date": "2026-10-14"
  },
+ "agents-explore-but-agents-ignore-llms-lack-environmental-curiosity": {
+  "title": "Agents Explore but Agents Ignore: LLMs Lack Environmental Curiosity",
+  "url": "https://arxiv.org/html/2604.17609",
+  "authors": "Leon Engländer Affiliation Cohere Email leon com",
+  "publication": "arXiv",
+  "date": "2025-12-28"
+ },
  "agentv-rl-scaling-reward-modeling-with-agentic-verifier": {
   "title": "AgentV-RL: Scaling Reward Modeling with Agentic Verifier",
   "url": "https://arxiv.org/html/2604.16004v1",

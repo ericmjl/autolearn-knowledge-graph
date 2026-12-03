@@ -67,6 +67,7 @@
 - [[notes-on-meta-harness-end-to-end-optimization-of-model-harnesses|Meta-Harness: End-to-End Optimization of Model Harnesses]]
 - [[notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook|Tuning the harness, not the model: a Nemotron 3 Ultra playbook]]
 - [[notes-on-benchmarking-reward-hack-detection-in-code-environments-via-contrastive-analysis|Benchmarking Reward Hack Detection in Code Environments via Contrastive Analysis]]
+- [[notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity|Agents Explore but Agents Ignore: LLMs Lack Environmental Curiosity]]
 
 ## Notes
 
