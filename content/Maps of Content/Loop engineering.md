@@ -140,6 +140,7 @@
 - [[runtime-budget-caps-not-self-prediction-keep-agent-cost-inside-a-per-task-ceiling|Runtime budget caps, not self-prediction, keep agent cost inside a per-task ceiling]]
 - [[a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic|A calibrated judge needs a golden set that refreshes with production traffic]]
 - [[non-regression-gating-lives-on-the-evolution-split-not-the-held-out-oracle|Non-regression gating lives on the evolution split, not the held-out oracle]]
+- [[checkable-goals-replace-imperative-steps-for-agents|Checkable goals replace imperative steps for agents]]
 
 ## Open questions
 

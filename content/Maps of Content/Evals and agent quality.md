@@ -101,6 +101,7 @@
 - [[notes-on-can-debate-style-multi-agent-systems-be-trusted-on-contested-factual-domains-research|Can debate-style multi-agent systems be trusted on contested factual domains? · research question answered from AI papers]]
 - [[notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow|Why Did Your LLM Golden Dataset Go Stale? A Maintenance and Sampling Workflow]]
 - [[notes-on-llm-judge-model-frontier-small-or-decision-model-trueiq|LLM Judge Model: Frontier, Small or Decision Model? | TrueIQ]]
+- [[notes-on-ai-agent-goals-how-to-define-and-test-success|AI Agent Goals: How to Define and Test Success]]
 
 ## Notes
 

@@ -60,6 +60,7 @@
 - [[budget-matched-baselines-and-scaffold-accounting-separate-coordination-gains-from|Budget-matched baselines and scaffold accounting separate coordination gains from sampling effects]]
 - [[single-agent-reasoning-wins-on-matched-budgets-until-context-degrades|Single-agent reasoning wins on matched budgets until context degrades]]
 - [[layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]]
+- [[checkable-goals-replace-imperative-steps-for-agents|Checkable goals replace imperative steps for agents]]
 
 ## Open questions
 

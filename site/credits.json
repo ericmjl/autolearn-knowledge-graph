@@ -167,6 +167,13 @@
   "publication": "Levy Street",
   "date": "2026-10-19"
  },
+ "ai-agent-goals-how-to-define-and-test-success": {
+  "title": "AI Agent Goals: How to Define and Test Success",
+  "url": "https://www.cloudspress.com/ai-agent-goals-define-success-before-you-refine-the-prompt/",
+  "authors": "CloudsPress Team",
+  "publication": "CloudsPress",
+  "date": "2026-10-10"
+ },
  "ai-agent-regression-testing-from-production-failures": {
   "title": "AI Agent Regression Testing From Production Failures",
   "url": "https://www.arthur.ai/column/regression-test-datasets-ai-agents-production-failures",
