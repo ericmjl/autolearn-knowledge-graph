@@ -1602,6 +1602,13 @@
   "publication": "workos.com",
   "date": "2026-09-15"
  },
+ "when-debate-amplifies-risk-social-bias-vulnerabilities-in-multi-agent-safety": {
+  "title": "When Debate Amplifies Risk: Social-Bias Vulnerabilities in Multi-Agent Safety DeliberationThanks: Preprint. Under review.",
+  "url": "https://arxiv.org/html/2611.04289v1",
+  "authors": "Qinghua Mao Affiliation Shanghai Jiao Tong University, China email mmmm",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "when-the-ai-agent-can-edit-the-evidence-workos": {
   "title": "When the AI agent can edit the evidence — WorkOS",
   "url": "https://workos.com/blog/ai-agent-trace-tampering-audit-logs",

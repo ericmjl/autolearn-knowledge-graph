@@ -51,6 +51,7 @@
 - [[notes-on-semantic-chameleon-corpus-dependent-poisoning-attacks-and-defenses-in-rag-systems|Semantic Chameleon: Corpus-Dependent Poisoning Attacks and Defenses in RAG Systems]]
 - [[notes-on-what-is-rag-poisoning-attacks-risks-2026-defenses|What Is RAG Poisoning? Attacks, Risks & 2026 Defenses]]
 - [[notes-on-benchmarking-reward-hack-detection-in-code-environments-via-contrastive-analysis|Benchmarking Reward Hack Detection in Code Environments via Contrastive Analysis]]
+- [[notes-on-when-debate-amplifies-risk-social-bias-vulnerabilities-in-multi-agent-safety|When Debate Amplifies Risk: Social-Bias Vulnerabilities in Multi-Agent Safety DeliberationThanks: Preprint. Under review.]]
 
 ## Notes
 
@@ -104,6 +105,7 @@
 - [[rag-poisoning-is-a-corpus-attack-not-a-model-failure|RAG poisoning is a corpus attack, not a model failure]]
 - [[reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants|Reasoning safeguards are per-call boundary checks, not class-level invariants]]
 - [[agents-discover-solutions-but-rarely-act-on-them|Agents discover solutions but rarely act on them]]
+- [[multi-agent-debate-amplifies-latent-hazards-unless-arbitration-anchors-on-evidence-first|Multi-agent debate amplifies latent hazards unless arbitration anchors on evidence first]]
 
 ## Open questions
 
