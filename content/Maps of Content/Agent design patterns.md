@@ -36,6 +36,7 @@
 - [[notes-on-ibm-and-uc-berkeley-diagnose-why-enterprise-agents-fail-using-it-bench-and-mast|IBM and UC Berkeley Diagnose Why Enterprise Agents Fail Using IT-Bench and MAST]]
 - [[notes-on-from-delegation-to-coordination-learning-efficient-multi-agent-deep-research|From Delegation to Coordination: Learning Efficient Multi-Agent Deep Research]]
 - [[notes-on-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision|Standard RAG vs. Agentic RAG: Moving Retrieval From Pipeline Stage to Runtime Decision]]
+- [[notes-on-agent-runtime-budget-one-ceiling-retries-included-len-p-van-der-hof|Agent runtime budget: one ceiling, retries included | Len P. van der Hof]]
 
 ## Notes
 

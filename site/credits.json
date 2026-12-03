@@ -90,6 +90,13 @@
   "publication": "Braintrust",
   "date": "2026-06-21"
  },
+ "agent-runtime-budget-one-ceiling-retries-included-len-p-van-der-hof": {
+  "title": "Agent runtime budget: one ceiling, retries included | Len P. van der Hof",
+  "url": "https://lenvanderhof.com/en/blog/agent-runtime-budget/",
+  "authors": "Len P van der Hof",
+  "publication": "Len P. van der Hof",
+  "date": "2026-10-03"
+ },
  "agent-sandbox-egress-control-outbound-allow-listing-blaxel": {
   "title": "Agent Sandbox Egress Control & Outbound Allow-Listing | Blaxel",
   "url": "https://blaxel.ai/blog/sandbox-egress-control-outbound-allow-listing",
