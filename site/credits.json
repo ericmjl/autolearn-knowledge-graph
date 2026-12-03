@@ -1672,6 +1672,13 @@
   "publication": "Call to Think",
   "date": "2026-09-27"
  },
+ "why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow": {
+  "title": "Why Did Your LLM Golden Dataset Go Stale? A Maintenance and Sampling Workflow",
+  "url": "https://oneuptime.com/blog/post/2026-08-31-maintain-stale-llm-golden-dataset/view",
+  "authors": "Nawaz Dhandala",
+  "publication": "OneUptime | One Complete Observability platform.",
+  "date": "2026-08-31"
+ },
  "why-vector-search-alone-isn-t-enough-hybrid-retrieval-for-rag": {
   "title": "Why Vector Search Alone Isn't Enough: Hybrid Retrieval for RAG",
   "url": "https://www.infoq.com/articles/vector-search-hybrid-retrieval-rag/",

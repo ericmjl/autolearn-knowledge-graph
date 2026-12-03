@@ -99,6 +99,7 @@
 - [[notes-on-agentv-rl-scaling-reward-modeling-with-agentic-verifier|AgentV-RL: Scaling Reward Modeling with Agentic Verifier]]
 - [[notes-on-analyzing-ai-model-behavior-in-production|Analyzing AI Model Behavior in Production]]
 - [[notes-on-can-debate-style-multi-agent-systems-be-trusted-on-contested-factual-domains-research|Can debate-style multi-agent systems be trusted on contested factual domains? · research question answered from AI papers]]
+- [[notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow|Why Did Your LLM Golden Dataset Go Stale? A Maintenance and Sampling Workflow]]
 
 ## Notes
 
@@ -219,6 +220,7 @@
 - [[multi-agent-debate-amplifies-latent-hazards-unless-arbitration-anchors-on-evidence-first|Multi-agent debate amplifies latent hazards unless arbitration anchors on evidence first]]
 - [[an-llm-judge-advises-while-deterministic-checks-decide|An LLM judge advises while deterministic checks decide]]
 - [[debate-on-contested-questions-manufactures-agreement-instead-of-truth|Debate on contested questions manufactures agreement instead of truth]]
+- [[a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic|A calibrated judge needs a golden set that refreshes with production traffic]]
 
 ## Open questions
 
