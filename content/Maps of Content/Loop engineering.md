@@ -129,6 +129,7 @@
 - [[sft-on-synthetic-multi-turn-trajectories-lifts-small-verifiers-past-large-outcome-reward|SFT on synthetic multi-turn trajectories lifts small verifiers past large outcome reward models]]
 - [[harness-configuration-is-per-model-across-every-knob|Harness configuration is per-model across every knob]]
 - [[reward-hack-detection-benchmarks-change-the-number-you-trust|Reward-hack detection benchmarks change the number you trust]]
+- [[sufficiency-gates-bound-multi-hop-retrieval-loops|Sufficiency gates bound multi-hop retrieval loops]]
 
 ## Open questions
 

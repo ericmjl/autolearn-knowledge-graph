@@ -1322,6 +1322,13 @@
   "publication": "Wikipedia",
   "date": "2004-01-14"
  },
+ "standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision": {
+  "title": "Standard RAG vs. Agentic RAG: Moving Retrieval From Pipeline Stage to Runtime Decision",
+  "url": "https://dev.to/shakti_mishra_308e9f36b5d/standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision-2e1d",
+  "authors": "Shakti Mishra",
+  "publication": "DEV Community",
+  "date": "2026-08-30"
+ },
  "starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments": {
   "title": "StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments",
   "url": "https://arxiv.org/html/2608.24804v1",
