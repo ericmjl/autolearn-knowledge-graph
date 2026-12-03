@@ -328,6 +328,13 @@
   "publication": "DEV Community",
   "date": "2026-06-04"
  },
+ "can-debate-style-multi-agent-systems-be-trusted-on-contested-factual-domains-research": {
+  "title": "Can debate-style multi-agent systems be trusted on contested factual domains? · research question answered from AI papers",
+  "url": "https://inquiringlines.com/inquiring-lines/can-debate-style-multi-agent-systems-be-trusted-on-contested-factual-domains/",
+  "authors": "Adrian Chan",
+  "publication": "Inquiring Lines",
+  "date": "2026-09-26"
+ },
  "can-we-trust-llm-judges-a-study-of-capability-dependent-biases-and-multi-judge-ensemble": {
   "title": "Can We Trust LLM Judges: A Study of Capability-Dependent Biases and Multi-Judge Ensemble for Bias Calibration",
   "url": "https://arxiv.org/html/2609.12002v1",

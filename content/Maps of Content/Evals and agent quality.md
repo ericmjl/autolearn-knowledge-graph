@@ -98,6 +98,7 @@
 - [[notes-on-self-preference-bias-in-llm-as-a-judge|Self-Preference Bias in LLM-as-a-Judge]]
 - [[notes-on-agentv-rl-scaling-reward-modeling-with-agentic-verifier|AgentV-RL: Scaling Reward Modeling with Agentic Verifier]]
 - [[notes-on-analyzing-ai-model-behavior-in-production|Analyzing AI Model Behavior in Production]]
+- [[notes-on-can-debate-style-multi-agent-systems-be-trusted-on-contested-factual-domains-research|Can debate-style multi-agent systems be trusted on contested factual domains? · research question answered from AI papers]]
 
 ## Notes
 
@@ -217,6 +218,7 @@
 - [[reward-hack-detection-benchmarks-change-the-number-you-trust|Reward-hack detection benchmarks change the number you trust]]
 - [[multi-agent-debate-amplifies-latent-hazards-unless-arbitration-anchors-on-evidence-first|Multi-agent debate amplifies latent hazards unless arbitration anchors on evidence first]]
 - [[an-llm-judge-advises-while-deterministic-checks-decide|An LLM judge advises while deterministic checks decide]]
+- [[debate-on-contested-questions-manufactures-agreement-instead-of-truth|Debate on contested questions manufactures agreement instead of truth]]
 
 ## Open questions
 
