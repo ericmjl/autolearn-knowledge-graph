@@ -215,6 +215,7 @@
 - [[sft-on-synthetic-multi-turn-trajectories-lifts-small-verifiers-past-large-outcome-reward|SFT on synthetic multi-turn trajectories lifts small verifiers past large outcome reward models]]
 - [[reward-hack-detection-benchmarks-change-the-number-you-trust|Reward-hack detection benchmarks change the number you trust]]
 - [[multi-agent-debate-amplifies-latent-hazards-unless-arbitration-anchors-on-evidence-first|Multi-agent debate amplifies latent hazards unless arbitration anchors on evidence first]]
+- [[an-llm-judge-advises-while-deterministic-checks-decide|An LLM judge advises while deterministic checks decide]]
 
 ## Open questions
 

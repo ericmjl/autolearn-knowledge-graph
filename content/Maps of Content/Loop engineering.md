@@ -68,6 +68,7 @@
 - [[notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook|Tuning the harness, not the model: a Nemotron 3 Ultra playbook]]
 - [[notes-on-benchmarking-reward-hack-detection-in-code-environments-via-contrastive-analysis|Benchmarking Reward Hack Detection in Code Environments via Contrastive Analysis]]
 - [[notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity|Agents Explore but Agents Ignore: LLMs Lack Environmental Curiosity]]
+- [[notes-on-llm-as-a-judge-is-not-an-oracle-why-self-improving-agents-need-deterministic-guardrails|LLM-as-a-Judge Is Not an Oracle: Why Self-Improving Agents Need Deterministic Guardrails]]
 
 ## Notes
 
@@ -131,6 +132,7 @@
 - [[harness-configuration-is-per-model-across-every-knob|Harness configuration is per-model across every knob]]
 - [[reward-hack-detection-benchmarks-change-the-number-you-trust|Reward-hack detection benchmarks change the number you trust]]
 - [[sufficiency-gates-bound-multi-hop-retrieval-loops|Sufficiency gates bound multi-hop retrieval loops]]
+- [[an-llm-judge-advises-while-deterministic-checks-decide|An LLM judge advises while deterministic checks decide]]
 
 ## Open questions
 
