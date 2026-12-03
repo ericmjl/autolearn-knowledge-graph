@@ -24,6 +24,7 @@
 - [[notes-on-reasoning-models-openai-api|Reasoning models | OpenAI API]]
 - [[notes-on-should-the-model-decide-when-to-compact-its-context|Should the Model Decide When to Compact Its Context?]]
 - [[notes-on-stop-summarizing-your-context-start-querying-it|Stop Summarizing Your Context. Start Querying It.]]
+- [[notes-on-how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies|How to sandbox AI agents in 2026: Firecracker, gVisor, runtimes & isolation strategies]]
 
 ## Notes
 

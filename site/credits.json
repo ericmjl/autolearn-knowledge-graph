@@ -727,6 +727,13 @@
   "publication": "langfuse.com",
   "date": "2026-11-11"
  },
+ "how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies": {
+  "title": "How to sandbox AI agents in 2026: Firecracker, gVisor, runtimes & isolation strategies",
+  "url": "https://dev.to/aiagentengineering/how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies-14pk",
+  "authors": "Manveer Chawla",
+  "publication": "DEV Community",
+  "date": "2026-02-17"
+ },
  "how-to-use-decision-models-for-evals-hamel-s-blog": {
   "title": "How To Use Decision Models for Evals – Hamel’s Blog",
   "url": "https://hamel.dev/blog/posts/decision-model-evals/",
