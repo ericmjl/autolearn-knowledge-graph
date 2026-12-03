@@ -73,6 +73,7 @@
 - [[notes-on-analyzing-ai-model-behavior-in-production|Analyzing AI Model Behavior in Production]]
 - [[notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow|Why Did Your LLM Golden Dataset Go Stale? A Maintenance and Sampling Workflow]]
 - [[notes-on-one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models|One Recipe, Many Harnesses: What Self-Evolution Encodes Across Languages and Models]]
+- [[notes-on-llm-model-routing-cost-optimization-without-the-quality-hit|LLM Model Routing: Cost Optimization Without the Quality Hit]]
 
 ## Notes
 

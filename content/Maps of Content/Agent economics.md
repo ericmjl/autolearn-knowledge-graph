@@ -14,6 +14,7 @@
 - [[notes-on-what-does-it-cost-to-run-an-ai-agent-in-production|What does it cost to run an AI agent in production?]]
 - [[notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters|Why AI Agent Benchmarks Ignore Cost (And Why It Matters)]]
 - [[notes-on-a-token-is-not-a-unit-of-work|A token is not a unit of work]]
+- [[notes-on-llm-model-routing-cost-optimization-without-the-quality-hit|LLM Model Routing: Cost Optimization Without the Quality Hit]]
 
 ## Notes
 

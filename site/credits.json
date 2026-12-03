@@ -916,6 +916,13 @@
   "publication": "Atlan",
   "date": "2026-04-14"
  },
+ "llm-model-routing-cost-optimization-without-the-quality-hit": {
+  "title": "LLM Model Routing: Cost Optimization Without the Quality Hit",
+  "url": "https://beforeyouship.dev/blog/model-routing-cost-optimization",
+  "authors": "",
+  "publication": "Beforeyouship",
+  "date": "2026-07-03"
+ },
  "llm-wiki-is-not-a-rag-replacement-it-s-a-synthesis-time-decision": {
   "title": "LLM Wiki Is Not a RAG Replacement - It's a Synthesis-Time Decision",
   "url": "https://ranjankumar.in/llm-wiki-synthesis-time-decision-rag-agentic-memory",
