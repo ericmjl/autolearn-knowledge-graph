@@ -100,6 +100,7 @@
 - [[notes-on-analyzing-ai-model-behavior-in-production|Analyzing AI Model Behavior in Production]]
 - [[notes-on-can-debate-style-multi-agent-systems-be-trusted-on-contested-factual-domains-research|Can debate-style multi-agent systems be trusted on contested factual domains? · research question answered from AI papers]]
 - [[notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow|Why Did Your LLM Golden Dataset Go Stale? A Maintenance and Sampling Workflow]]
+- [[notes-on-llm-judge-model-frontier-small-or-decision-model-trueiq|LLM Judge Model: Frontier, Small or Decision Model? | TrueIQ]]
 
 ## Notes
 
@@ -221,6 +222,7 @@
 - [[an-llm-judge-advises-while-deterministic-checks-decide|An LLM judge advises while deterministic checks decide]]
 - [[debate-on-contested-questions-manufactures-agreement-instead-of-truth|Debate on contested questions manufactures agreement instead of truth]]
 - [[a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic|A calibrated judge needs a golden set that refreshes with production traffic]]
+- [[costly-per-call-judges-should-escalate-only-miscalibrated-cases|Costly per-call judges should escalate only miscalibrated cases]]
 
 ## Open questions
 

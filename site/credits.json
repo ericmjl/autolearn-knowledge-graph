@@ -867,6 +867,13 @@
   "publication": "MLflow AI Platform",
   "date": "2026-10-29"
  },
+ "llm-judge-model-frontier-small-or-decision-model-trueiq": {
+  "title": "LLM Judge Model: Frontier, Small or Decision Model? | TrueIQ",
+  "url": "https://trueiq.si/guides/llm-judge-model",
+  "authors": "Written by",
+  "publication": "Ahzy Capital",
+  "date": "2026-11-09"
+ },
  "llm-judges-are-measurement-systems-not-oracles-opentrain-ai": {
   "title": "LLM Judges Are Measurement Systems, Not Oracles | OpenTrain AI",
   "url": "https://www.opentrain.ai/blog/llm-judge-reliability/",
