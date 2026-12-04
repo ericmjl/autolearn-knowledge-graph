@@ -1168,6 +1168,13 @@
   "publication": "HoneyHive",
   "date": "2026-11-11"
  },
+ "openai-compaction-smuggling-reasoning-trace-exposure-fix-status-and-agent-security": {
+  "title": "OpenAI Compaction Smuggling: Reasoning-Trace Exposure, Fix Status and Agent Security",
+  "url": "https://aicybr.com/blog/openai-compaction-smuggling-reasoning-trace-disclosure-security",
+  "authors": "",
+  "publication": "AiCybr",
+  "date": "2026-10-28"
+ },
  "openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed": {
   "title": "OpenAI’s August fix for theft of reasoning traces was quickly bypassed",
   "url": "https://www.csoonline.com/article/4240662/openais-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed.html",
