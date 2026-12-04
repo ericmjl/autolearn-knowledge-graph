@@ -238,6 +238,7 @@
 - [[escalation-thresholds-come-from-measured-error-rates-per-score-band|Escalation thresholds come from measured error rates per score band]]
 - [[local-calibration-not-headline-accuracy-gates-sentence-level-grounding-judges|Local calibration, not headline accuracy, gates sentence-level grounding judges]]
 - [[ground-truth-free-control-tasks-expose-judge-bias-that-blind-evaluation-hides|Ground-truth-free control tasks expose judge bias that blind evaluation hides]]
+- [[credit-a-harness-gain-only-when-a-valid-protocol-transform-says-what-survives|Credit a harness gain only when a valid protocol transform says what survives]]
 
 ## Open questions
 

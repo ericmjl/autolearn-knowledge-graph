@@ -79,6 +79,7 @@
 - [[notes-on-agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever-hackernoon|Agentic RAG Needs a Search Budget: Stop Letting Retrieval Loop Forever | HackerNoon]]
 - [[notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution|Harness-Delta Attribution: What Evolves When We Talk About Harness Evolution?]]
 - [[notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz|Knowing When to Stop: The Art of Making a Loop Converge | Andreessen Horowitz]]
+- [[notes-on-bad-genius-when-counterfactual-protocols-expose-harness-evolution-cheats|Bad Genius: When Counterfactual Protocols Expose Harness Evolution Cheats]]
 
 ## Notes
 
@@ -152,6 +153,7 @@
 - [[harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer|Harness-evolution gains decompose into shortcuts, compute, and small residual transfer]]
 - [[loops-converge-only-on-re-represented-tasks-with-real-stop-conditions|Loops converge only on re-represented tasks with real stop conditions]]
 - [[decay-is-per-page-type-and-access-resets-the-clock|Decay is per page type, and access resets the clock]]
+- [[credit-a-harness-gain-only-when-a-valid-protocol-transform-says-what-survives|Credit a harness gain only when a valid protocol transform says what survives]]
 
 ## Open questions
 
