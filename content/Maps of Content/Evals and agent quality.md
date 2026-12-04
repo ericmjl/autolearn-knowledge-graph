@@ -232,6 +232,7 @@
 - [[eval-gates-at-the-onset-seam-not-end-of-run-catch-trajectory-failure|Eval gates at the onset seam, not end of run, catch trajectory failure]]
 - [[fine-tuned-decision-models-improve-request-screening-not-answer-grading|Fine-tuned decision models improve request screening, not answer grading]]
 - [[statistical-calibration-corrects-error-rate-bias-but-not-authorship-bias|Statistical calibration corrects error-rate bias but not authorship bias]]
+- [[escalation-thresholds-come-from-measured-error-rates-per-score-band|Escalation thresholds come from measured error rates per score band]]
 
 ## Open questions
 

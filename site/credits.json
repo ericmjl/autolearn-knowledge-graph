@@ -426,6 +426,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "confidence-thresholds-for-model-escalation-routing": {
+  "title": "Confidence Thresholds for Model Escalation Routing",
+  "url": "https://openrouter.ai/blog/insights/confidence-thresholds-for-model-escalation-routing/",
+  "authors": "",
+  "publication": "OpenRouter Blog",
+  "date": "2026-10-01"
+ },
  "context-engineering-memory-compaction-and-tool-clearing-claude-cookbook": {
   "title": "Context engineering: memory, compaction, and tool clearing | Claude Cookbook",
   "url": "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
