@@ -734,6 +734,13 @@
   "publication": "evidentlyai.com",
   "date": "2025-12-03"
  },
+ "how-to-build-agent-evals-from-traces": {
+  "title": "How to build agent evals from traces",
+  "url": "https://arize.com/resources/agent-evals-from-traces/",
+  "authors": "",
+  "publication": "Arize AI",
+  "date": "2026-09-10"
+ },
  "how-to-evaluate-rag-faithfulness-with-llm-as-a-judge-langfuse": {
   "title": "How to evaluate RAG faithfulness with LLM-as-a-judge - Langfuse",
   "url": "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",

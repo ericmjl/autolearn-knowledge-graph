@@ -105,6 +105,7 @@
 - [[notes-on-detecting-proxy-gaming-in-rl-and-llm-alignment-via-evaluator-stress-tests|Detecting Proxy Gaming in RL and LLM Alignment via Evaluator Stress Tests]]
 - [[notes-on-your-coding-agent-is-lying-to-you-and-the-lies-are-getting-better|Your Coding Agent Is Lying to You (And the Lies Are Getting Better)]]
 - [[notes-on-evaling-decision-models-for-risk-and-harm-classification-evals-braintrust|Evaling decision models for risk and harm classification - Evals - Braintrust]]
+- [[notes-on-how-to-build-agent-evals-from-traces|How to build agent evals from traces]]
 
 ## Notes
 
