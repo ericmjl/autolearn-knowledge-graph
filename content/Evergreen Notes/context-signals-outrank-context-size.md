@@ -7,6 +7,7 @@ inputs: ["notes-on-effective-context-engineering-for-ai-agents", "context-packin
 provenance_urls: ["https://www.anthropic.com/research/effective-context-engineering-for-ai-agents", "https://addyosmani.com/blog/ai-coding-workflow/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How do you decide what context to pack for an agent: what signals should drive selection once the model sees all of a repo?"]
+links: [{"to": "context-packing-and-tailored-interfaces-rival-model-choice", "rel": "extends", "why": "A builds on B's claim that context packing rivals model choice by adding the sharper mechanism/scope: the unit of packing is signal, not document size."}]
 created: "2026-11-21T18:02:57Z"
 date: "2026-11-21"
 ---
@@ -25,3 +26,13 @@ Concretely, start with a minimal prompt and a bare set of tools, measure, then a
 ## What this builds on
 
 - [[context-packing-and-tailored-interfaces-rival-model-choice|Context packing and tailored interfaces rival model choice]]
+
+## How it relates
+
+- Extends [[context-packing-and-tailored-interfaces-rival-model-choice|Context packing and tailored interfaces rival model choice]]: A builds on B's claim that context packing rivals model choice by adding the sharper mechanism/scope: the unit of packing is signal, not document size.
+
+## Referenced by
+
+- Extended by [[clearing-compaction-and-memory-divide-context-management-by-failure-mode|Clearing, compaction, and memory divide context management by failure mode]]: Note A builds on Note B's signal-over-size claim and adds concrete mechanisms, division of labor, and tuning details.
+- Extended by [[long-horizon-context-keep-raw-material-addressable-and-defer-compression|Long-horizon context: keep raw material addressable and defer compression]]: A builds on B’s just-in-time/signal-selection idea by adding the timing of compression and the need to keep raw material queryable rather than replaced by summaries.
+- Extended by [[the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal|The focused-vs-full prompt gap is the metric that tells you which tokens carry signal]]: A builds on B’s selection-cue claim by adding a measurement instrument (the focused-vs-full gap) for whether those tokens carry signal.

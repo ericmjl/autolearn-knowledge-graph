@@ -7,6 +7,7 @@ inputs: ["notes-on-writing-effective-tools-for-ai-agents", "tool-design-deserves
 provenance_urls: ["https://www.anthropic.com/research/writing-tools-for-agents", "https://blog.anthropic.com/building-effective-agents", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["What does tool-use strategy optimization actually change, and how do teams measure it beyond task accuracy?"]
+links: [{"to": "tool-design-deserves-prompt-engineering-attention", "rel": "extends", "why": "Note A builds on Note B's claim about tool definitions and joint use strategies, adding a new evaluation condition: measure runtime, call counts, tokens, errors, and verifier-checked outcomes beyond accuracy."}]
 created: "2026-11-22T13:02:14Z"
 date: "2026-11-22"
 ---
@@ -21,3 +22,7 @@ Tool evaluation must measure more than accuracy, because tools, calls, and conte
 ## What this builds on
 
 - [[tool-design-deserves-prompt-engineering-attention|Tool design deserves prompt-engineering attention]]
+
+## How it relates
+
+- Extends [[tool-design-deserves-prompt-engineering-attention|Tool design deserves prompt-engineering attention]]: Note A builds on Note B's claim about tool definitions and joint use strategies, adding a new evaluation condition: measure runtime, call counts, tokens, errors, and verifier-checked outcomes beyond accuracy.

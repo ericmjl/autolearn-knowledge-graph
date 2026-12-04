@@ -7,6 +7,7 @@ inputs: ["notes-on-semantic-chameleon-corpus-dependent-poisoning-attacks-and-def
 provenance_urls: ["https://arxiv.org/html/2603.18034v1", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["What defenses exist against RAG poisoning, where retrieval returns factually correct but misleading sources?"]
+links: [{"to": "grounding-reduces-hallucination-but-cannot-eliminate-it", "rel": "extends", "why": "Note A builds on Note B's partial-mitigation claim by adding a concrete adversarial failure mode, a retrieval-layer fix, and a practical recipe."}]
 created: "2026-12-02T18:02:21Z"
 date: "2026-12-02"
 ---
@@ -25,3 +26,7 @@ The evidence is corpus-dependent: detection difficulty varies 13-62x between tec
 ## What this builds on
 
 - [[grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]]
+
+## How it relates
+
+- Extends [[grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]]: Note A builds on Note B's partial-mitigation claim by adding a concrete adversarial failure mode, a retrieval-layer fix, and a practical recipe.

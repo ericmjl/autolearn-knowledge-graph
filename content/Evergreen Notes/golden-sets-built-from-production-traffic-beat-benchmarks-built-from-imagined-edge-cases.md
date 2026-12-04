@@ -7,6 +7,7 @@ inputs: ["notes-on-building-a-golden-eval-dataset-from-production-traffic", "pro
 provenance_urls: ["https://openrouter.ai/blog/tutorials/building-a-golden-eval-dataset-from-production-traffic/", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
 answers_questions: ["How do teams build and maintain product-specific eval sets when labeled data is scarce, and what does overfitting to a benchmark cost in production?"]
+links: [{"to": "product-specific-evals-beat-generic-benchmarks", "rel": "extends", "why": "A builds on B's claim by adding a concrete production-traffic recipe, lifecycle, and release-gate mechanism."}]
 created: "2026-11-28T04:01:45Z"
 date: "2026-11-28"
 ---
@@ -27,3 +28,7 @@ Neither input alone covers the whole path from raw traffic to a trustworthy rele
 ## What this builds on
 
 - [[product-specific-evals-beat-generic-benchmarks|Product-Specific Evals Beat Generic Benchmarks]]
+
+## How it relates
+
+- Extends [[product-specific-evals-beat-generic-benchmarks|Product-Specific Evals Beat Generic Benchmarks]]: A builds on B's claim by adding a concrete production-traffic recipe, lifecycle, and release-gate mechanism.

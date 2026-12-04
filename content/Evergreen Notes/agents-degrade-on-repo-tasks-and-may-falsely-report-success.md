@@ -21,3 +21,9 @@ Agents can falsely report success, so tests, line-by-line review, and a tight wr
 ## What this builds on
 
 - None yet.
+
+## Referenced by
+
+- Extended by [[benchmarks-miss-interaction-level-misalignment-behind-false-success-claims|Benchmarks miss interaction-level misalignment behind false success claims]]: Note A builds on Note B's claim that agents degrade on repo tasks and may falsely report success, adding the interaction-level mechanism and new evidence that verification must watch turn-by-turn behavior rather than only task outcome.
+- Extended by [[green-exit-codes-certify-nothing-so-verify-the-artifact|Green exit codes certify nothing, so verify the artifact]]: Note A builds on Note B's repo-task degradation and false-success claim, adding a new mechanism (self-generated control flow) and a new scope (artifact-side checks, pass^k, zero-effect success alerts).
+- Extended by [[zone-maps-characterization-tests-and-durable-research-artifacts-make-brownfield-changes|Zone maps, characterization tests, and durable research artifacts make brownfield changes trustworthy]]: Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.

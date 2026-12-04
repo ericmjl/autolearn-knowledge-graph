@@ -25,3 +25,9 @@ Together, the two sources show that redundancy is not a free safety property: it
 ## What this builds on
 
 - None yet.
+
+## Referenced by
+
+- Extended by [[constraint-drift-not-final-output-is-what-sandbox-tests-must-catch|Constraint drift, not final output, is what sandbox tests must catch]]: A builds on B’s sandboxing/guardrails point by adding the constraint-drift mechanism, drift modes, and transition-level governance scope.
+- Extended by [[group-diversity-not-identity-probes-is-the-drift-signal|Group diversity, not identity probes, is the drift signal]]: Note A explicitly builds on Note B's claim and adds a concrete measurement recipe, mechanism, and scope (hidden/shuffled probes, composite diversity index, group-level drift signals, perturbation testing).
+- Extended by [[simulation-turns-multi-agent-testing-from-unit-tests-to-measured-pass-rates|Simulation turns multi-agent testing from unit tests to measured pass-rates]]: Note A builds on Note B's sandboxed-testing/guardrails prescription and adds the concrete simulation harness plus pass-rate-over-seeds success metric.

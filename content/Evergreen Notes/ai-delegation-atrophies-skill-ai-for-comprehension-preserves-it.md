@@ -7,6 +7,7 @@ inputs: ["notes-on-how-ai-assistance-impacts-the-formation-of-coding-skills", "a
 provenance_urls: ["https://www.anthropic.com/research/AI-assistance-coding-skills", "https://larsfaye.com/articles/agentic-coding-is-a-trap", "https://x.com/karpathy/status/2015883857489522876"]
 refutation_status: "untested"
 answers_questions: ["What does the evidence say about skill atrophy and supervision quality when overuse of agentic coding replaces direct code work?"]
+links: [{"to": "agentic-coding-expands-what-s-buildable-but-atrophies-skills", "rel": "extends", "why": "Note A builds on Note B's skill-atrophy/supervision claim by adding a mechanism and a new RCT/typology-based account."}]
 created: "2026-11-27T14:02:39Z"
 date: "2026-11-27"
 ---
@@ -27,3 +28,12 @@ Deploy AI with an intentional-learning stance: let it handle repetitive calls, r
 ## What this builds on
 
 - [[agentic-coding-expands-what-s-buildable-but-atrophies-skills|Agentic coding expands what's buildable but atrophies skills]]
+
+## How it relates
+
+- Extends [[agentic-coding-expands-what-s-buildable-but-atrophies-skills|Agentic coding expands what's buildable but atrophies skills]]: Note A builds on Note B's skill-atrophy/supervision claim by adding a mechanism and a new RCT/typology-based account.
+
+## Referenced by
+
+- Extended by [[adaptive-delegation-compounds-skill-loss-past-the-single-session-effect|Adaptive delegation compounds skill loss past the single-session effect]]: Note A builds on Note B's skill-atrophy/comprehension distinction and adds a feedback-loop mechanism showing how delegation compounds across tasks.
+- Extended by [[ai-helps-juniors-on-familiar-work-slows-experienced-engineers|AI helps juniors on familiar work, slows experienced engineers]]: Note A builds on Note B's skill-atrophy/comprehension claim by adding the METR experienced-engineer trial, perception gaps, and benchmark overstatement.

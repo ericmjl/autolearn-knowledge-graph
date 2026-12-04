@@ -7,6 +7,7 @@ inputs: ["notes-on-autorefine-auto-calibrating-code-judges-from-workflow-outcome
 provenance_urls: ["https://arxiv.org/html/2611.09291v1", "https://mlflow.org/articles/llm-judge-calibration/", "https://hamel.dev/blog/posts/decision-model-evals/", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
 answers_questions: ["Once a rare-failure calibration set is rebalanced, how do you recalibrate the judge and report the tuned threshold's uncertainty, and does the natural-distribution holdout fully de-risk the decision?"]
+links: [{"to": "threshold-tuning-survives-rare-failures-only-with-deliberate-oversampling", "rel": "extends", "why": "Note A builds on Note B’s oversampling/threshold-tuning point by adding recalibration, validation-split selection, paired intervals, and hidden-failure limits."}]
 created: "2026-11-27T00:04:45Z"
 date: "2026-11-27"
 ---
@@ -25,3 +26,12 @@ The deeper limit is that failures the judge's view cannot see are invisible even
 ## What this builds on
 
 - [[threshold-tuning-survives-rare-failures-only-with-deliberate-oversampling|Threshold tuning survives rare failures only with deliberate oversampling]]
+
+## How it relates
+
+- Extends [[threshold-tuning-survives-rare-failures-only-with-deliberate-oversampling|Threshold tuning survives rare failures only with deliberate oversampling]]: Note A builds on Note B’s oversampling/threshold-tuning point by adding recalibration, validation-split selection, paired intervals, and hidden-failure limits.
+
+## Referenced by
+
+- Extended by [[high-abstention-means-the-holdout-is-not-certifying-the-judge|High abstention means the holdout is not certifying the judge]]: Note A builds on Note B's holdout/abstention argument and adds a new negative result and re-audit cadence.
+- Extended by [[structured-abstention-rationales-turn-judge-refusal-into-a-coordination-signal|Structured abstention rationales turn judge refusal into a coordination signal]]: Note A builds on Note B's evaluator-side abstention/input-evidence instinct and adds the EARS curation-and-calibration mechanism and sub-agent scope.

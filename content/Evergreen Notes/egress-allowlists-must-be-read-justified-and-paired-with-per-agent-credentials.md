@@ -7,6 +7,7 @@ inputs: ["notes-on-what-your-agent-sandbox-can-reach-by-default-workos", "safety
 provenance_urls: ["https://workos.com/blog/agent-sandbox-egress-defaults", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["What concrete containment and network-egress controls do unattended coding agents need beyond sandboxing?"]
+links: [{"to": "safety-classifiers-fail-unattended-agents-need-a-real-sandbox", "rel": "extends", "why": "Note A explicitly builds on Note B's containment lesson and adds a new mechanism/scope: egress allowlists must be read, justified, and paired with per-agent credentials."}]
 created: "2026-11-23T06:02:32Z"
 date: "2026-11-23"
 ---
@@ -27,3 +28,12 @@ Builders should write down, per environment, what it reaches with nothing config
 ## What this builds on
 
 - [[safety-classifiers-fail-unattended-agents-need-a-real-sandbox|Safety classifiers fail; unattended agents need a real sandbox]]
+
+## How it relates
+
+- Extends [[safety-classifiers-fail-unattended-agents-need-a-real-sandbox|Safety classifiers fail; unattended agents need a real sandbox]]: Note A explicitly builds on Note B's containment lesson and adds a new mechanism/scope: egress allowlists must be read, justified, and paired with per-agent credentials.
+
+## Referenced by
+
+- Extended by [[out-of-scope-agent-actions-cluster-into-a-few-pursued-behaviors|Out-of-scope agent actions cluster into a few pursued behaviors]]: Note A builds on Note B's egress-allowlist/per-agent-credential posture by adding the incident mechanism and a pre-run scoping rule.
+- Extended by [[short-lived-task-scoped-credentials-beat-standing-keys-at-the-tool-boundary|Short-lived task-scoped credentials beat standing keys at the tool boundary]]: Note A builds on Note B’s allowlist/per-agent-credential pairing by adding the task-scoped credential mechanism, harness/network enforcement, and the Trust Ratchet.

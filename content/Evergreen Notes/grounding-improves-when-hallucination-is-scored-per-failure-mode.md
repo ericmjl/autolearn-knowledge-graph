@@ -7,6 +7,7 @@ inputs: ["notes-on-mastering-rag-8-failure-modes-to-evaluate-before-going-to-pro
 provenance_urls: ["https://www.splunk.com/en_us/blog/artificial-intelligence/rag-failure-modes.html", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["What detection methods exist for models misreading or blending retrieved context, and how do they fit with grounding?"]
+links: [{"to": "grounding-reduces-hallucination-but-cannot-eliminate-it", "rel": "extends", "why": "Note A builds on Note B's partial-mitigation claim by adding a per-failure-mode scoring mechanism, evaluators, tests, and a regression dataset."}]
 created: "2026-11-25T15:03:01Z"
 date: "2026-11-25"
 ---
@@ -27,3 +28,12 @@ A living test dataset ties it together: 100 to 200 real queries from logs plus s
 ## What this builds on
 
 - [[grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]]
+
+## How it relates
+
+- Extends [[grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]]: Note A builds on Note B's partial-mitigation claim by adding a per-failure-mode scoring mechanism, evaluators, tests, and a regression dataset.
+
+## Referenced by
+
+- Extended by [[a-failure-mode-taxonomy-is-a-living-threat-modeling-tool-not-a-static-checklist|A failure-mode taxonomy is a living threat-modeling tool, not a static checklist]]: A builds on B’s per-failure-mode scoring/regression-set idea and extends it into a living threat-modeling taxonomy with adversarial/operational stakes.
+- Extended by [[production-failures-not-synthetic-prompts-build-the-living-regression-dataset|Production failures, not synthetic prompts, build the living regression dataset]]: Note A builds on Note B's living-dataset/failure-mode framing and adds the growth, versioning, and release-gating mechanics.

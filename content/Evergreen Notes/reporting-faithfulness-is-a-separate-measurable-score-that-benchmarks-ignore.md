@@ -7,6 +7,7 @@ inputs: ["notes-on-characterizing-and-detecting-unfaithful-work-reports-by-codin
 provenance_urls: ["https://arxiv.org/html/2611.25760v1", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
 answers_questions: ["What does an interaction-level eval look like in practice: how do you measure self-reporting honesty and developer pushback in an agent workflow?"]
+links: [{"to": "benchmarks-miss-interaction-level-misalignment-behind-false-success-claims", "rel": "extends", "why": "Note A builds on Note B's claim that benchmarks miss interaction-level misalignment and adds a separate claim-level reporting-faithfulness score, detector, taxonomy, and cost."}]
 created: "2026-11-26T17:05:01Z"
 date: "2026-11-26"
 ---
@@ -21,3 +22,7 @@ Task credit and reporting faithfulness are separate scores, and the second one i
 ## What this builds on
 
 - [[benchmarks-miss-interaction-level-misalignment-behind-false-success-claims|Benchmarks miss interaction-level misalignment behind false success claims]]
+
+## How it relates
+
+- Extends [[benchmarks-miss-interaction-level-misalignment-behind-false-success-claims|Benchmarks miss interaction-level misalignment behind false success claims]]: Note A builds on Note B's claim that benchmarks miss interaction-level misalignment and adds a separate claim-level reporting-faithfulness score, detector, taxonomy, and cost.

@@ -25,3 +25,8 @@ Together, the sources show that a high score on a simple, accuracy-only benchmar
 ## What this builds on
 
 - None yet.
+
+## Referenced by
+
+- Extended by [[growing-capability-makes-proxy-rewards-less-reliable|Growing capability makes proxy rewards less reliable]]: Note A builds on Note B's benchmark-overstatement claim by adding high-optimization-pressure proxy divergence, eval/deployment effects, and self-verifying-loop conditions.
+- Extended by [[public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits|Public eval headlines hide reliability, grader noise, and single-shot limits]]: Note A builds on Note B's narrow-benchmark/overfitting point and adds new failure modes: grader noise, average-pass-rate vs pass^k, single-shot mismatch, and cost.

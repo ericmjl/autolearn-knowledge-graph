@@ -7,6 +7,7 @@ inputs: ["notes-on-evaluation-drift", "frozen-reference-sets-and-scheduled-re-ch
 provenance_urls: ["https://arize.com/glossary/evaluation-drift/", "https://www.tekstream.com/blog/llm-as-a-judge-calibration-ai-quality/", "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/", "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"]
 refutation_status: "untested"
 answers_questions: ["How do frozen reference sets combine with ensemble judges to detect drift, and what cadence works for high-stakes scoring?"]
+links: [{"to": "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest", "rel": "extends", "why": "Note A builds on Note B's frozen-reference/re-check mechanism and adds a new complementary-control framing: frozen replay plus falling human agreement/rising panel disagreement wired into the release gate."}]
 created: "2026-11-30T02:02:19Z"
 date: "2026-11-30"
 ---
@@ -27,3 +28,7 @@ Pin the judge version, keep a frozen suite and a rotating set, re-score on a fix
 ## What this builds on
 
 - [[frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest|Frozen reference sets and scheduled re-checks keep drifting judges honest]]
+
+## How it relates
+
+- Extends [[frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest|Trigger-based re-audits, not calendar re-checks, keep judges honest]]: Note A builds on Note B's frozen-reference/re-check mechanism and adds a new complementary-control framing: frozen replay plus falling human agreement/rising panel disagreement wired into the release gate.

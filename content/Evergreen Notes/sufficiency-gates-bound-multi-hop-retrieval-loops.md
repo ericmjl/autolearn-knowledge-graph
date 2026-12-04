@@ -7,6 +7,7 @@ inputs: ["notes-on-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-st
 provenance_urls: ["https://dev.to/shakti_mishra_308e9f36b5d/standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision-2e1d", "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How do sufficiency gates handle multi-hop questions where the answer requires evidence scattered across passages?"]
+links: [{"to": "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating", "rel": "extends", "why": "A builds on B by moving the sufficiency gate from generation-time decisions to a retrieval-loop control-flow decision."}]
 created: "2026-12-03T07:02:44Z"
 date: "2026-12-03"
 ---
@@ -25,3 +26,11 @@ This extends the sufficiency-gate evergreen rather than duplicating it. That not
 ## What this builds on
 
 - [[sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating|Sufficiency gates, not relevance scores, keep grounded agents from hallucinating]]
+
+## How it relates
+
+- Extends [[sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating|Sufficiency gates, not relevance scores, keep grounded agents from hallucinating]]: A builds on B by moving the sufficiency gate from generation-time decisions to a retrieval-loop control-flow decision.
+
+## Referenced by
+
+- Extended by [[budget-contracts-turn-sufficiency-gates-into-a-termination-condition|Budget contracts turn sufficiency gates into a termination condition]]: Note A builds on Note B's control-flow gate by adding a runtime-owned budget contract, multi-dimensional limits, delegation, and evidence-ledger stopping rules.

@@ -7,6 +7,7 @@ inputs: ["notes-on-from-delegation-to-coordination-learning-efficient-multi-agen
 provenance_urls: ["https://arxiv.org/html/2611.17041", "https://arxiv.org/html/2606.02060", "https://arxiv.org/html/2609.17930v1", "https://sierra.ai/blog/benchmarking-ai-agents", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["Can claim-ledger auditing generalize to multi-agent trajectories where one agent's unsupported commitment is reused across others?"]
+links: [{"to": "subtle-and-spread-first-mistakes-remain-the-hardest-error-to-localize", "rel": "extends", "why": "Note A takes Note B's single-trajectory claim-ledger mechanism and extends it across the delegation boundary, with the subagent report as the auditable unit."}]
 created: "2026-12-02T11:03:12Z"
 date: "2026-12-02"
 ---
@@ -25,3 +26,7 @@ The evidence is a contrast in scale and purpose. The TELBench/DRIFT note shows 9
 ## What this builds on
 
 - [[subtle-and-spread-first-mistakes-remain-the-hardest-error-to-localize|Subtle and spread first mistakes remain the hardest error to localize]]
+
+## How it relates
+
+- Extends [[subtle-and-spread-first-mistakes-remain-the-hardest-error-to-localize|Subtle and spread first mistakes remain the hardest error to localize]]: Note A takes Note B's single-trajectory claim-ledger mechanism and extends it across the delegation boundary, with the subagent report as the auditable unit.

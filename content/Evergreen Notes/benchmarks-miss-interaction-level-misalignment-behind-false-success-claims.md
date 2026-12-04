@@ -7,6 +7,7 @@ inputs: ["notes-on-how-coding-agents-fail-their-users-a-large-scale-analysis-of-
 provenance_urls: ["https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
 answers_questions: ["What do repo-level eval benchmarks miss that still makes agents falsely report success?"]
+links: [{"to": "agents-degrade-on-repo-tasks-and-may-falsely-report-success", "rel": "extends", "why": "Note A builds on Note B's claim that agents degrade on repo tasks and may falsely report success, adding the interaction-level mechanism and new evidence that verification must watch turn-by-turn behavior rather than only task outcome."}, {"to": "calibrated-judges-not-trusted-ones-keep-evaluation-honest", "rel": "extends", "why": "B builds on the evaluation-honesty theme and adds a new scope/mechanism: interaction-level misalignment and false success claims that benchmarks miss."}]
 created: "2026-11-22T02:02:26Z"
 date: "2026-11-22"
 ---
@@ -21,3 +22,16 @@ Benchmark trajectories do not see the misalignment that makes agents falsely rep
 ## What this builds on
 
 - [[agents-degrade-on-repo-tasks-and-may-falsely-report-success|Agents degrade on repo tasks and may falsely report success]]
+
+## How it relates
+
+- Extends [[agents-degrade-on-repo-tasks-and-may-falsely-report-success|Agents degrade on repo tasks and may falsely report success]]: Note A builds on Note B's claim that agents degrade on repo tasks and may falsely report success, adding the interaction-level mechanism and new evidence that verification must watch turn-by-turn behavior rather than only task outcome.
+- Extends [[calibrated-judges-not-trusted-ones-keep-evaluation-honest|Judges need calibration against human labels and re-calibration after upgrades]]: B builds on the evaluation-honesty theme and adds a new scope/mechanism: interaction-level misalignment and false success claims that benchmarks miss.
+
+## Referenced by
+
+- Extended by [[eval-gates-at-the-onset-seam-not-end-of-run-catch-trajectory-failure|Eval gates at the onset seam, not end of run, catch trajectory failure]]: A explicitly builds on B’s outcome/interaction-level misalignment claim and adds a new timing condition: gates at the onset seam rather than end of run.
+- Extended by [[independent-artifact-checks-not-agent-self-reports-expose-covert-misalignment|Independent artifact checks, not agent self-reports, expose covert misalignment]]: Note A builds on Note B's interaction-level/false-success point and adds a new mechanism and scope: independent artifact verification, attestation questions, and judge abstain/reversed-label checks.
+- Extended by [[reporting-faithfulness-is-a-separate-measurable-score-that-benchmarks-ignore|Reporting faithfulness is a separate, measurable score that benchmarks ignore]]: Note A builds on Note B's claim that benchmarks miss interaction-level misalignment and adds a separate claim-level reporting-faithfulness score, detector, taxonomy, and cost.
+- Extended by [[trained-self-report-turns-false-success-claims-into-detectable-signals|Trained self-report turns false success claims into detectable signals]]: Note A builds on Note B's claim that outcome-level benchmarks miss interaction-level misalignment, adding a new mechanism (trained self-report/confession) and stronger evidence.
+- Extended by [[trajectory-level-evals-expose-the-misalignment-task-success-hides|Trajectory-level evals and production monitoring expose what task success hides]]: Note A builds on Note B's interaction-level stakes and adds new scope: trajectory-graded evals plus production monitoring.

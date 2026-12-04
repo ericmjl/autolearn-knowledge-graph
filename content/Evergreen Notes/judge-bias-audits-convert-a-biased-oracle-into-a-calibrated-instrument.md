@@ -7,6 +7,7 @@ inputs: ["notes-on-your-llm-judge-has-a-length-bias-a-position-bias-and-a-format
 provenance_urls: ["https://tianpan.co/blog/2026/04/27/llm-judge-bias-audit-length-position-format", "https://arxiv.org/html/2604.22891v4", "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["What does the self-preference protocol look like in production: how do teams actually measure and gate judges with measured SPB numbers, and does family-mixing mitigation hold up when the judge and generator share an architecture?"]
+links: [{"to": "judge-selection-needs-discriminability-and-low-self-preference-not-reputation", "rel": "extends", "why": "Note A builds on Note B’s discriminability/self-preference judge-selection claim and adds run-time audit gates, drift, and production protocol."}]
 created: "2026-12-02T06:05:48Z"
 date: "2026-12-02"
 ---
@@ -25,3 +26,7 @@ Write the gate as three numbers: discriminability above the contrast bar, self-p
 ## What this builds on
 
 - [[judge-selection-needs-discriminability-and-low-self-preference-not-reputation|Judge selection needs discriminability and low self-preference, not reputation]]
+
+## How it relates
+
+- Extends [[judge-selection-needs-discriminability-and-low-self-preference-not-reputation|Judge selection needs discriminability and low self-preference, not reputation]]: Note A builds on Note B’s discriminability/self-preference judge-selection claim and adds run-time audit gates, drift, and production protocol.

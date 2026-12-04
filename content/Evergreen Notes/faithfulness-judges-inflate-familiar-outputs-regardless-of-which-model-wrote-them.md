@@ -7,6 +7,7 @@ inputs: ["notes-on-self-preference-bias-in-llm-as-a-judge", "judge-selection-nee
 provenance_urls: ["https://arxiv.org/abs/2410.21819", "https://arxiv.org/html/2604.22891v4", "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How robust are claim-level faithfulness judges when the judge shares a model family with the generator, and does that degrade calibration?"]
+links: [{"to": "judge-selection-needs-discriminability-and-low-self-preference-not-reputation", "rel": "extends", "why": "Note A builds on Note B’s discriminability/self-preference screening by adding the perplexity/familiarity mechanism and a familiarity probe."}, {"to": "claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context", "rel": "extends", "why": "Note A builds on Note B by adding the perplexity/familiarity mechanism and a familiarity probe to the claim-level faithfulness check."}]
 created: "2026-12-02T17:03:14Z"
 date: "2026-12-02"
 ---
@@ -26,3 +27,8 @@ The practical fix is to combine the two guardrails. Keep the judge out of the ge
 
 - [[judge-selection-needs-discriminability-and-low-self-preference-not-reputation|Judge selection needs discriminability and low self-preference, not reputation]]
 - [[claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context|Claim-level faithfulness is the actionable check that a grounded model used its context]]
+
+## How it relates
+
+- Extends [[judge-selection-needs-discriminability-and-low-self-preference-not-reputation|Judge selection needs discriminability and low self-preference, not reputation]]: Note A builds on Note B’s discriminability/self-preference screening by adding the perplexity/familiarity mechanism and a familiarity probe.
+- Extends [[claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context|Claim-level faithfulness is the actionable check that a grounded model used its context]]: Note A builds on Note B by adding the perplexity/familiarity mechanism and a familiarity probe to the claim-level faithfulness check.

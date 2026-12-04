@@ -7,6 +7,7 @@ inputs: ["notes-on-how-cresta-grades-its-ai-agent-evaluators", "trajectory-level
 provenance_urls: ["https://cresta.com/blog/how-cresta-grades-its-agents-evaluators-in-an-llm-world", "https://arxiv.org/html/2512.20798v1", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
 answers_questions: ["How do trajectory-level evals scale beyond bash-like environments to web, data-science, or multi-agent trajectories?"]
+links: [{"to": "trajectory-level-evals-expose-the-misalignment-task-success-hides", "rel": "supports", "why": "Both notes independently argue that grading full trajectories (not outcomes) exposes failure modes, with A adding production deterministic/LLM-judge stacking and B adding misalignment rates and production monitoring as supporting evidence."}]
 created: "2026-11-23T21:03:44Z"
 date: "2026-11-23"
 ---
@@ -25,3 +26,7 @@ Sequencing matters. First, define the binary, transcript-verifiable requirements
 ## What this builds on
 
 - [[trajectory-level-evals-expose-the-misalignment-task-success-hides|Trajectory-level evals expose the misalignment task success hides]]
+
+## How it relates
+
+- Supports [[trajectory-level-evals-expose-the-misalignment-task-success-hides|Trajectory-level evals and production monitoring expose what task success hides]]: Both notes independently argue that grading full trajectories (not outcomes) exposes failure modes, with A adding production deterministic/LLM-judge stacking and B adding misalignment rates and production monitoring as supporting evidence.

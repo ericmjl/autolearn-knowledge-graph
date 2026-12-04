@@ -7,6 +7,7 @@ inputs: ["notes-on-how-to-evaluate-rag-faithfulness-with-llm-as-a-judge-langfuse
 provenance_urls: ["https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How can you verify that a grounded model actually used the retrieved context rather than blending it with prior knowledge?"]
+links: [{"to": "grounding-reduces-hallucination-but-cannot-eliminate-it", "rel": "extends", "why": "Note A takes the grounding note’s partial-mitigation claim and adds a new mechanism/scope: claim-level faithfulness scoring against retrieved context."}]
 created: "2026-11-22T18:03:39Z"
 date: "2026-11-22"
 ---
@@ -23,3 +24,15 @@ Read together with the grounding note, the two sources show that grounding is a 
 ## What this builds on
 
 - [[grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]]
+
+## How it relates
+
+- Extends [[grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]]: Note A takes the grounding note’s partial-mitigation claim and adds a new mechanism/scope: claim-level faithfulness scoring against retrieved context.
+
+## Referenced by
+
+- Extended by [[agent-faithfulness-is-trace-level-the-last-turn-is-judged-against-the-whole-history|Agent faithfulness is trace-level: the last turn is judged against the whole history]]: Note A builds on Note B’s claim-level faithfulness approach and adds the agent-specific trace-level unit of evaluation.
+- Extended by [[claim-level-judges-need-repeated-re-validation-not-one-time-calibration|Claim-level judges need repeated re-validation, not one-time calibration]]: Note A builds on Note B's claim-level faithfulness/calibration idea and adds a new condition: repeated re-validation and release gating on validation evidence rather than one-time calibration.
+- Extended by [[faithfulness-judges-inflate-familiar-outputs-regardless-of-which-model-wrote-them|Faithfulness judges inflate familiar outputs regardless of which model wrote them]]: Note A builds on Note B by adding the perplexity/familiarity mechanism and a familiarity probe to the claim-level faithfulness check.
+- Extended by [[freshness-is-a-governance-layer-that-grounding-and-faithfulness-cannot-see|Freshness is a governance layer that grounding and faithfulness cannot see]]: A explicitly takes the grounding/faithfulness framing and adds a temporal freshness layer that those checks cannot see.
+- Extended by [[judge-selection-needs-discriminability-and-low-self-preference-not-reputation|Judge selection needs discriminability and low self-preference, not reputation]]: A builds on B's claim-level faithfulness mechanism by adding judge discriminability, self-preference bias, and a structured-evaluation fix.

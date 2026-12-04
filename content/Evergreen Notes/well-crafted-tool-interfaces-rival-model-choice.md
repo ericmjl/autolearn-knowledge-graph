@@ -7,6 +7,7 @@ inputs: ["notes-on-designing-tools-for-agents-the-agent-computer-interface-agent
 provenance_urls: ["https://agentengineering.org/articles/designing-tools-for-agents/", "https://addyosmani.com/blog/ai-coding-workflow/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["What distinguishes a well-crafted tool interface (docstrings, poka-yoke constraints) from an awkward one, and how much of that matters versus model choice?"]
+links: [{"to": "context-packing-and-tailored-interfaces-rival-model-choice", "rel": "extends", "why": "Note A builds on Note B's parallel context/interface-vs-model-choice claim by adding a concrete mechanism, failure stages, fixes, and a stronger ranking."}]
 created: "2026-11-22T04:02:42Z"
 date: "2026-11-22"
 ---
@@ -25,3 +26,11 @@ Start with tool design as prompt engineering under version control: one tool per
 ## What this builds on
 
 - [[context-packing-and-tailored-interfaces-rival-model-choice|Context packing and tailored interfaces rival model choice]]
+
+## How it relates
+
+- Extends [[context-packing-and-tailored-interfaces-rival-model-choice|Context packing and tailored interfaces rival model choice]]: Note A builds on Note B's parallel context/interface-vs-model-choice claim by adding a concrete mechanism, failure stages, fixes, and a stronger ranking.
+
+## Referenced by
+
+- Extended by [[held-out-tool-tests-not-end-to-end-scores-prove-tool-selection-quality|Held-out tool tests, not end-to-end scores, prove tool-selection quality]]: Note A builds on Note B’s claim about tool surfaces by adding a concrete held-out/sentinel measurement layer around that surface.

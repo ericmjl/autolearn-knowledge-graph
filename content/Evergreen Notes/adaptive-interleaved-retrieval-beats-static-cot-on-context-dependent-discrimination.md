@@ -7,6 +7,7 @@ inputs: ["notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerabi
 provenance_urls: ["https://arxiv.org/html/2503.03586", "https://arxiv.org/abs/2210.03629", "https://arxiv.org/abs/2005.11401"]
 refutation_status: "untested"
 answers_questions: ["Does interleaving reasoning and retrieval actions still beat plain chain-of-thought on current models, or has long-context CoT caught up?"]
+links: [{"to": "interleaved-reasoning-and-acting-ground-steps-in-external-sources", "rel": "extends", "why": "Note A explicitly builds on Note B's ReAct/external-grounding evidence and adds a new setting/scope: current strong models on a context-dependent task."}]
 created: "2026-11-21T12:56:26Z"
 date: "2026-11-21"
 ---
@@ -25,3 +26,7 @@ The old ReAct evidence said interleaving grounds steps in external sources and r
 ## What this builds on
 
 - [[interleaved-reasoning-and-acting-ground-steps-in-external-sources|Interleaved reasoning and acting ground steps in external sources]]
+
+## How it relates
+
+- Extends [[interleaved-reasoning-and-acting-ground-steps-in-external-sources|Interleaved reasoning and acting ground steps in external sources]]: Note A explicitly builds on Note B's ReAct/external-grounding evidence and adds a new setting/scope: current strong models on a context-dependent task.

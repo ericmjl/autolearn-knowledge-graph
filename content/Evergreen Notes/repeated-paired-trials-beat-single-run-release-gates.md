@@ -7,6 +7,7 @@ inputs: ["notes-on-stop-flaky-ai-agent-evals-from-gating-releases", "eval-grader
 provenance_urls: ["https://makeyouragent.ai/blog/stop-flaky-ai-agent-evals-release-gates", "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["How do non-deterministic graders behave under repeat sampling: what flip rates are tolerable and when should a regression be auto-blocked?"]
+links: [{"to": "eval-graders-should-turn-scores-into-a-baseline-decision-not-a-headline", "rel": "extends", "why": "Note A builds on Note B’s grader-design baseline rule and adds release-gate/measurement-instrument conditions, pairing, slice accounting, and an inconclusive policy."}]
 created: "2026-11-25T01:01:30Z"
 date: "2026-11-25"
 ---
@@ -25,3 +26,11 @@ The operational sequence is concrete: run the release against itself first with 
 ## What this builds on
 
 - [[eval-graders-should-turn-scores-into-a-baseline-decision-not-a-headline|Eval graders should turn scores into a baseline decision, not a headline]]
+
+## How it relates
+
+- Extends [[eval-graders-should-turn-scores-into-a-baseline-decision-not-a-headline|Eval graders should turn scores into a baseline decision, not a headline]]: Note A builds on Note B’s grader-design baseline rule and adds release-gate/measurement-instrument conditions, pairing, slice accounting, and an inconclusive policy.
+
+## Referenced by
+
+- Extended by [[fresh-state-bound-receipts-gate-release-not-green-tests|Fresh state-bound receipts gate release, not green tests]]: A builds on B’s paired-trial design and adds the fresh state-bound receipt/evidence-binding layer.

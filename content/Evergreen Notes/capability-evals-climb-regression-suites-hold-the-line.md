@@ -7,6 +7,7 @@ inputs: ["notes-on-demystifying-evals-for-ai-agents", "layered-evals-work-best-s
 provenance_urls: ["https://www.anthropic.com/research/demystifying-evals-for-ai-agents", "https://hamel.dev/blog/posts/evals/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How do teams implement layered evals split across separate calls in practice, and what does that look like for eval cadence?"]
+links: [{"to": "layered-evals-work-best-split-across-separate-calls", "rel": "extends", "why": "Note A builds on Note B's layered/separate-call placement and adds the capability-to-regression lifecycle and promotion rule."}]
 created: "2026-11-21T13:03:16Z"
 date: "2026-11-21"
 ---
@@ -27,3 +28,11 @@ Start with 20-50 simple tasks drawn from real failures and run both roles side b
 ## What this builds on
 
 - [[layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]]
+
+## How it relates
+
+- Extends [[layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]]: Note A builds on Note B's layered/separate-call placement and adds the capability-to-regression lifecycle and promotion rule.
+
+## Referenced by
+
+- Extended by [[graduate-saturated-capability-tasks-on-discrimination-not-mean-pass-rate|Graduate saturated capability tasks on discrimination, not mean pass rate]]: A builds on B’s capability-to-regression lifecycle and adds a sharper graduation condition (discrimination/separation, not mean pass rate) plus operational layers.

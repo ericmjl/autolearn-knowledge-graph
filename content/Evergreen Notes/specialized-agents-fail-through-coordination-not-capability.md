@@ -7,6 +7,7 @@ inputs: ["notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk
 provenance_urls: ["https://www.splunk.com/en_us/blog/artificial-intelligence/multi-agent-system-failures.html", "https://blog.langchain.dev/langgraph-multi-agent-workflows/", "https://en.wikipedia.org/wiki/Multi-agent_system"]
 refutation_status: "untested"
 answers_questions: ["What are the failure modes of focused multi-agent graphs compared to tool-heavy monoliths, and how do you verify them?"]
+links: [{"to": "focused-agents-outperform-tool-heavy-monoliths", "rel": "extends", "why": "Note A builds on Note B's focused-agent decomposition claim and adds the coordination-failure mechanism, conditions, and scope."}]
 created: "2026-11-25T09:03:36Z"
 date: "2026-11-25"
 ---
@@ -25,3 +26,7 @@ Together with the focused-agents note, the synthesis is that the graph structure
 ## What this builds on
 
 - [[focused-agents-outperform-tool-heavy-monoliths|Focused agents outperform tool-heavy monoliths]]
+
+## How it relates
+
+- Extends [[focused-agents-outperform-tool-heavy-monoliths|Focused agents outperform tool-heavy monoliths]]: Note A builds on Note B's focused-agent decomposition claim and adds the coordination-failure mechanism, conditions, and scope.

@@ -7,6 +7,7 @@ inputs: ["notes-on-are-ai-agents-already-more-expensive-than-the-humans-they-rep
 provenance_urls: ["https://managed-code.com/blog-post/are-ai-agents-more-expensive-than-humans", "https://larsfaye.com/articles/agentic-coding-is-a-trap", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How should a team plan for rising token costs against fixed human salaries in agentic workflows?"]
+links: [{"to": "agentic-workflows-trade-latency-and-cost-for-performance", "rel": "extends", "why": "Note A builds on Note B's latency/cost-for-performance trade and adds new 2026 evidence, levers, and a concrete accounting rule."}]
 created: "2026-11-22T19:01:46Z"
 date: "2026-11-22"
 ---
@@ -27,3 +28,13 @@ Start with the smallest bounded, verifiable workflow you can, route routine step
 ## What this builds on
 
 - [[agentic-workflows-trade-latency-and-cost-for-performance|Agentic workflows trade latency and cost for performance]]
+
+## How it relates
+
+- Extends [[agentic-workflows-trade-latency-and-cost-for-performance|Agentic workflows trade latency and cost for performance]]: Note A builds on Note B's latency/cost-for-performance trade and adds new 2026 evidence, levers, and a concrete accounting rule.
+
+## Referenced by
+
+- Extended by [[cost-per-accepted-unit-not-per-token-is-the-number-to-manage|Cost per accepted unit, not per token, is the number to manage]]: Note A builds on Note B by adding the accepted-unit metric discipline, crossover arithmetic, and budget-by-consequence structure.
+- Extended by [[model-routing-pays-only-when-the-price-gap-covers-the-judge-tax|Model routing pays only when the price gap covers the judge tax]]: A builds on B’s routing lever and adds a concrete condition/mechanism: the price gap must cover the judge tax while escalation stays low and measurable.
+- Extended by [[the-cost-of-an-agent-includes-review-and-ownership-not-just-its-tokens|The cost of an agent includes review and ownership, not just its tokens]]: Note A builds on Note B’s cost-per-accepted-result framing by adding the review/ownership budget, acceptance standard, and Quarter Rule threshold.

@@ -7,6 +7,7 @@ inputs: ["notes-on-llm-judge-bias-and-reliability-learnixo", "self-and-other-lab
 provenance_urls: ["https://learnixo.io/blog/eval-judge-bias", "https://aclanthology.org/2026.findings-emnlp.1571/", "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How do production LLM judge pipelines mitigate self/other-label bias when blind evaluation hides it, and what ground-truth-free control tasks can expose it?"]
+links: [{"to": "self-and-other-labels-not-output-quality-drive-llm-judge-bias", "rel": "extends", "why": "Note A builds on Note B's label-driven bias claim by adding a concrete battery of ground-truth-free control tasks to expose and correct it."}]
 created: "2026-12-04T09:02:25Z"
 date: "2026-12-04"
 ---
@@ -21,3 +22,7 @@ Judge bias is invisible when you only score real outputs against real criteria; 
 ## What this builds on
 
 - [[self-and-other-labels-not-output-quality-drive-llm-judge-bias|Self- and other-labels, not output quality, drive LLM judge bias]]
+
+## How it relates
+
+- Extends [[self-and-other-labels-not-output-quality-drive-llm-judge-bias|Self- and other-labels, not output quality, drive LLM judge bias]]: Note A builds on Note B's label-driven bias claim by adding a concrete battery of ground-truth-free control tasks to expose and correct it.

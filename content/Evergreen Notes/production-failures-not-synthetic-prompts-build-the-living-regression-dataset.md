@@ -7,6 +7,7 @@ inputs: ["notes-on-ai-agent-regression-testing-from-production-failures", "groun
 provenance_urls: ["https://www.arthur.ai/column/regression-test-datasets-ai-agents-production-failures", "https://www.splunk.com/en_us/blog/artificial-intelligence/rag-failure-modes.html", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How does a team refresh a living test dataset of grounding failures as production failures appear?"]
+links: [{"to": "grounding-improves-when-hallucination-is-scored-per-failure-mode", "rel": "extends", "why": "Note A builds on Note B's living-dataset/failure-mode framing and adds the growth, versioning, and release-gating mechanics."}]
 created: "2026-11-27T02:01:43Z"
 date: "2026-11-27"
 ---
@@ -27,3 +28,7 @@ Start with 20 to 50 high-signal cases from your highest-impact incidents, classi
 ## What this builds on
 
 - [[grounding-improves-when-hallucination-is-scored-per-failure-mode|Grounding improves when hallucination is scored per failure mode]]
+
+## How it relates
+
+- Extends [[grounding-improves-when-hallucination-is-scored-per-failure-mode|Grounding improves when hallucination is scored per failure mode]]: Note A builds on Note B's living-dataset/failure-mode framing and adds the growth, versioning, and release-gating mechanics.

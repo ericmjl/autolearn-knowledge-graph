@@ -7,6 +7,7 @@ inputs: ["notes-on-retrieval-augmented-generation-rag-security-cheat-sheet", "gr
 provenance_urls: ["https://cheatsheetseries.owasp.org/cheatsheets/RAG_Security_Cheat_Sheet.html", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["What controls hold up against RAG poisoning beyond citation verification?"]
+links: [{"to": "grounding-reduces-hallucination-but-cannot-eliminate-it", "rel": "extends", "why": "Note A builds on Note B’s partial-mitigation claim by adding concrete pre-model controls and fail-closed conditions."}]
 created: "2026-11-25T17:02:32Z"
 date: "2026-11-25"
 ---
@@ -21,3 +22,7 @@ Grounding holds only when every RAG stage fails closed. The grounding evidence s
 ## What this builds on
 
 - [[grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]]
+
+## How it relates
+
+- Extends [[grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]]: Note A builds on Note B’s partial-mitigation claim by adding concrete pre-model controls and fail-closed conditions.

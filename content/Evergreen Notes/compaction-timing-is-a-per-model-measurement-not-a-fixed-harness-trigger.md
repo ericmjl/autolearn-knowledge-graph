@@ -7,6 +7,7 @@ inputs: ["notes-on-should-the-model-decide-when-to-compact-its-context", "cleari
 provenance_urls: ["https://www.ahood.dev/blog/model-managed-context-compaction", "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools", "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents", "https://addyosmani.com/blog/ai-coding-workflow/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["What metrics best measure what a compaction summary loses, and how do you tune the compaction trigger so it preserves the high-value details a probe shows are at risk?"]
+links: [{"to": "clearing-compaction-and-memory-divide-context-management-by-failure-mode", "rel": "extends", "why": "A builds on B's compaction/clearing/memory division of labor by adding a per-model measurement of compaction timing and showing how the same instruction moves models very differently."}]
 created: "2026-12-03T01:04:40Z"
 date: "2026-12-03"
 ---
@@ -25,3 +26,11 @@ Read against the existing compaction-and-memory note, the two sources fit. The c
 ## What this builds on
 
 - [[clearing-compaction-and-memory-divide-context-management-by-failure-mode|Clearing, compaction, and memory divide context management by failure mode]]
+
+## How it relates
+
+- Extends [[clearing-compaction-and-memory-divide-context-management-by-failure-mode|Clearing, compaction, and memory divide context management by failure mode]]: A builds on B's compaction/clearing/memory division of labor by adding a per-model measurement of compaction timing and showing how the same instruction moves models very differently.
+
+## Referenced by
+
+- Extended by [[harness-configuration-is-per-model-across-every-knob|Harness configuration is per-model across every knob]]: Note A generalizes Note B’s per-model compaction-timing measurement into a broader per-model harness-configuration rule across every knob.

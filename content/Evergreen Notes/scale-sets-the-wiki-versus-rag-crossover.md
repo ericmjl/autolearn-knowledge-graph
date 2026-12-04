@@ -7,6 +7,7 @@ inputs: ["notes-on-llm-wiki-vs-rag-the-karpathy-concept-and-enterprise-reality",
 provenance_urls: ["https://atlan.com/know/llm-wiki-vs-rag-knowledge-base/", "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation"]
 refutation_status: "untested"
 answers_questions: ["Where does the compiled-wiki vs per-query RAG crossover actually happen as corpus grows past thousands of sources?"]
+links: [{"to": "compiled-wikis-beat-per-query-rag-at-moderate-scale", "rel": "extends", "why": "A builds on B’s moderate-scale wiki-versus-RAG claim and adds a hard token ceiling, enterprise-scale limits, and a governed-metadata alternative."}]
 created: "2026-12-02T14:02:07Z"
 date: "2026-12-02"
 ---
@@ -27,3 +28,11 @@ Practical rule: treat the wiki as a bounded-scale tool with a hard token ceiling
 ## What this builds on
 
 - [[compiled-wikis-beat-per-query-rag-at-moderate-scale|Compiled wikis beat per-query RAG at moderate scale]]
+
+## How it relates
+
+- Extends [[compiled-wikis-beat-per-query-rag-at-moderate-scale|Compiled wikis pay off when recurring synthesis outweighs ingest cost]]: A builds on B’s moderate-scale wiki-versus-RAG claim and adds a hard token ceiling, enterprise-scale limits, and a governed-metadata alternative.
+
+## Referenced by
+
+- Extended by [[retrieval-quality-not-token-count-alone-sets-the-wiki-ceiling|Retrieval quality, not token count alone, sets the wiki ceiling]]: Note A builds on Note B's hard 50,000-100,000-token crossover and adds a new mechanism/scope: the ceiling depends on the fused retrieval stack and exact-entity task success, not token count alone.

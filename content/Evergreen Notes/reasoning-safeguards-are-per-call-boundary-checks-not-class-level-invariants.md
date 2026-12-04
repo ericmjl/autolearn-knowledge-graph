@@ -7,6 +7,7 @@ inputs: ["notes-on-reasoning-models-openai-api", "vendor-reasoning-trace-fixes-l
 provenance_urls: ["https://developers.openai.com/api/docs/guides/reasoning", "https://www.csoonline.com/article/4240662/openais-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed.html", "https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/", "https://simonwillison.net/2026/Sep/17/compaction-summaries/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://xint.io/blog/compaction-smuggling-reasoning-traces"]
 refutation_status: "untested"
 answers_questions: ["How do vendors design compaction endpoints to avoid becoming a decryption oracle for encrypted reasoning traces?"]
+links: [{"to": "vendor-reasoning-trace-fixes-leave-the-weakness-class-open", "rel": "extends", "why": "Note A builds on Note B’s attack-side observation by adding the per-call boundary-check/class-invariant framing and broader containment model."}]
 created: "2026-12-02T22:04:52Z"
 date: "2026-12-02"
 ---
@@ -27,3 +28,7 @@ Treat every encrypted reasoning or compaction item as portable ciphertext, test 
 ## What this builds on
 
 - [[vendor-reasoning-trace-fixes-leave-the-weakness-class-open|Vendor reasoning-trace fixes leave the weakness class open]]
+
+## How it relates
+
+- Extends [[vendor-reasoning-trace-fixes-leave-the-weakness-class-open|Vendor reasoning-trace fixes leave the weakness class open]]: Note A builds on Note B’s attack-side observation by adding the per-call boundary-check/class-invariant framing and broader containment model.

@@ -7,6 +7,7 @@ inputs: ["notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-
 provenance_urls: ["https://sygentai.com/blog/2026-09-09-your-held-out-cases-get-spent-the-moment-the-agent-sees-them", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
 answers_questions: ["How do you design holdout sets for product-specific evals without overfitting while keeping cost-accuracy optimization practical?"]
+links: [{"to": "product-specific-evals-beat-generic-benchmarks", "rel": "extends", "why": "Note A builds on Note B's held-out/cost-accuracy claim and adds a new inventory/accounting mechanism and route-control/read-only rules."}]
 created: "2026-12-02T01:02:51Z"
 date: "2026-12-02"
 ---
@@ -27,3 +28,11 @@ Start with an exposure ledger before the harness: count genuinely hard cases, sp
 ## What this builds on
 
 - [[product-specific-evals-beat-generic-benchmarks|Product-Specific Evals Beat Generic Benchmarks]]
+
+## How it relates
+
+- Extends [[product-specific-evals-beat-generic-benchmarks|Product-Specific Evals Beat Generic Benchmarks]]: Note A builds on Note B's held-out/cost-accuracy claim and adds a new inventory/accounting mechanism and route-control/read-only rules.
+
+## Referenced by
+
+- Extended by [[an-llm-judge-advises-while-deterministic-checks-decide|An LLM judge advises while deterministic checks decide]]: Note A builds on Note B by adding the condition that frozen holdouts and leak prohibition only hold when the holdout is metered as a finite supply.

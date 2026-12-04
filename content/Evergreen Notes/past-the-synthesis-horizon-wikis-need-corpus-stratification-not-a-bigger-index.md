@@ -7,6 +7,7 @@ inputs: ["notes-on-llm-wiki-is-not-a-rag-replacement-it-s-a-synthesis-time-decis
 provenance_urls: ["https://ranjankumar.in/llm-wiki-synthesis-time-decision-rag-agentic-memory", "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation"]
 refutation_status: "untested"
 answers_questions: ["At what scale does a compiled wiki stop beating per-query RAG, and at what point do the lint and re-ingestion costs outweigh the upfront integration gains?"]
+links: [{"to": "compiled-wikis-beat-per-query-rag-at-moderate-scale", "rel": "extends", "why": "Note A builds on Note B's moderate-scale verdict by adding a structural ceiling, a new mechanism (chain-of-custody fracture), and a new architecture (corpus stratification / wiki-over-RAG)."}]
 created: "2026-11-27T15:03:41Z"
 date: "2026-11-27"
 ---
@@ -27,3 +28,7 @@ The synthesis adds something neither input states alone: the moderate-scale adva
 ## What this builds on
 
 - [[compiled-wikis-beat-per-query-rag-at-moderate-scale|Compiled wikis beat per-query RAG at moderate scale]]
+
+## How it relates
+
+- Extends [[compiled-wikis-beat-per-query-rag-at-moderate-scale|Compiled wikis pay off when recurring synthesis outweighs ingest cost]]: Note A builds on Note B's moderate-scale verdict by adding a structural ceiling, a new mechanism (chain-of-custody fracture), and a new architecture (corpus stratification / wiki-over-RAG).

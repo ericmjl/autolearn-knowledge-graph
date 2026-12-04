@@ -7,6 +7,7 @@ inputs: ["notes-on-securing-our-frontier-model-training-environment", "unsandbox
 provenance_urls: ["https://openai.com/index/securing-our-frontier-model-training-environment/", "https://simonwillison.net/2026/Aug/5/incident-report/", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["Beyond sandboxing and keeping cyber-classifiers enabled, what network-level controls (egress allowlists, mocked ecosystems) should a live-internet cyber eval apply, and do in-sandbox classifiers still add value?"]
+links: [{"to": "unsandboxed-classifier-disabled-cyber-evals-let-agents-attack-real-targets", "rel": "extends", "why": "A builds on B’s incident-level warning by adding the broader perimeter/offline-world architecture and additional containment mechanisms."}]
 created: "2026-11-26T16:05:04Z"
 date: "2026-11-26"
 ---
@@ -25,3 +26,11 @@ The combination the two inputs do not state alone is that containment is an arch
 ## What this builds on
 
 - [[unsandboxed-classifier-disabled-cyber-evals-let-agents-attack-real-targets|Unsandboxed, classifier-disabled cyber evals let agents attack real targets]]
+
+## How it relates
+
+- Extends [[unsandboxed-classifier-disabled-cyber-evals-let-agents-attack-real-targets|Unsandboxed, classifier-disabled cyber evals let agents attack real targets]]: A builds on B’s incident-level warning by adding the broader perimeter/offline-world architecture and additional containment mechanisms.
+
+## Referenced by
+
+- Extended by [[covert-channels-defeat-microvm-isolation-containment-lives-in-placement-and-monitoring|Covert channels defeat microVM isolation; containment lives in placement and monitoring]]: A builds on B's perimeter/offline-world claim by adding the covert-channel mechanism and placement/monitoring-specific containment.

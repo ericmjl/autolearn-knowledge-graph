@@ -475,6 +475,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "dat-dynamic-alpha-tuning-for-hybrid-retrieval-in-retrieval-augmented-generation": {
+  "title": "DAT: Dynamic Alpha Tuning for Hybrid Retrieval in Retrieval-Augmented Generation",
+  "url": "https://arxiv.org/abs/2503.23013",
+  "authors": "Hsu, Hsin-Ling, Wang, Jerry, Tzeng, Jengnan",
+  "publication": "arXiv.org",
+  "date": "2025-03-29"
+ },
  "deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context": {
   "title": "Deeper insights into retrieval augmented generation: The role of sufficient context",
   "url": "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/",

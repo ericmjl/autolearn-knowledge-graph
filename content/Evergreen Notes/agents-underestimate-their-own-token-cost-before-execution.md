@@ -7,6 +7,7 @@ inputs: ["notes-on-how-do-ai-agents-spend-your-money-analyzing-and-predicting-to
 provenance_urls: ["https://arxiv.org/html/2604.22750v3", "https://larsfaye.com/articles/agentic-coding-is-a-trap", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How do teams measure and forecast token cost fluctuation for agentic workflows over time?"]
+links: [{"to": "agentic-workflows-trade-latency-and-cost-for-performance", "rel": "extends", "why": "Note A builds on Note B's cost-side framing by adding a new measurement mechanism and scope: pre-execution estimates fail, costs are stochastic, and runtime caps are needed."}]
 created: "2026-11-26T12:02:05Z"
 date: "2026-11-26"
 ---
@@ -25,3 +26,11 @@ Together, the notes show that the cost side of agentic workflows is not a one-ti
 ## What this builds on
 
 - [[agentic-workflows-trade-latency-and-cost-for-performance|Agentic workflows trade latency and cost for performance]]
+
+## How it relates
+
+- Extends [[agentic-workflows-trade-latency-and-cost-for-performance|Agentic workflows trade latency and cost for performance]]: Note A builds on Note B's cost-side framing by adding a new measurement mechanism and scope: pre-execution estimates fail, costs are stochastic, and runtime caps are needed.
+
+## Referenced by
+
+- Extended by [[runtime-budget-caps-not-self-prediction-keep-agent-cost-inside-a-per-task-ceiling|Runtime budget caps, not self-prediction, keep agent cost inside a per-task ceiling]]: A builds on B’s forecasting-failure finding and adds the boundary-enforcement mechanism and per-task ceiling design.

@@ -7,6 +7,7 @@ inputs: ["notes-on-seeing-the-whole-elephant-a-benchmark-for-failure-attribution
 provenance_urls: ["https://arxiv.org/html/2604.22708v1", "https://blog.langchain.dev/langgraph-multi-agent-workflows/", "https://en.wikipedia.org/wiki/Multi-agent_system"]
 refutation_status: "untested"
 answers_questions: ["When tool-heavy monoliths fail, what does decomposition change about evaluation: which agent gets blamed when the graph fails?"]
+links: [{"to": "focused-agents-outperform-tool-heavy-monoliths", "rel": "extends", "why": "Note A builds on Note B's focused-agent decomposition claim and adds the new condition/mechanism that full step-level traces and attribution are required for the decomposition to pay off."}]
 created: "2026-11-26T07:01:53Z"
 date: "2026-11-26"
 ---
@@ -27,3 +28,7 @@ If you build a decomposed graph, instrument it with full step-level traces, capt
 ## What this builds on
 
 - [[focused-agents-outperform-tool-heavy-monoliths|Focused agents outperform tool-heavy monoliths]]
+
+## How it relates
+
+- Extends [[focused-agents-outperform-tool-heavy-monoliths|Focused agents outperform tool-heavy monoliths]]: Note A builds on Note B's focused-agent decomposition claim and adds the new condition/mechanism that full step-level traces and attribution are required for the decomposition to pay off.

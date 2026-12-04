@@ -6,6 +6,7 @@ updated_at: "2026-11-21T04:02:52Z"
 inputs: ["notes-on-breaking-claude-code-opus-5-auto-mode", "prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication"]
 provenance_urls: ["https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
+links: [{"to": "prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication", "rel": "extends", "why": "A builds on B’s architectural-separation argument by adding the action-layer classifier failure and the sandbox/containment conclusion."}]
 created: "2026-11-21T04:02:52Z"
 date: "2026-11-21"
 ---
@@ -20,3 +21,15 @@ Safety classifiers for coding agents are not containment, so unattended agents b
 ## What this builds on
 
 - [[prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication|Prompt injection defeats prompt defenses; separate data, content, and communication]]
+
+## How it relates
+
+- Extends [[prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication|Prompt injection defeats prompt defenses; separate data, content, and communication]]: A builds on B’s architectural-separation argument by adding the action-layer classifier failure and the sandbox/containment conclusion.
+
+## Referenced by
+
+- Extended by [[containment-depth-tracks-how-hostile-the-agent-s-code-is|Containment depth tracks how hostile the agent's code is]]: Note A builds on Note B's classifier-failure evidence and adds the structural containment ladder, selection questions, and operational constraints.
+- Extended by [[cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure|Cybersecurity evals reward outcomes over methods and harness structure]]: Note A takes Note B's sandbox/containment lesson and extends it into cybersecurity eval design, adding that sandboxing is a load-bearing benchmark primitive.
+- Extended by [[egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials|Egress allowlists must be read, justified, and paired with per-agent credentials]]: Note A explicitly builds on Note B's containment lesson and adds a new mechanism/scope: egress allowlists must be read, justified, and paired with per-agent credentials.
+- Extended by [[egress-control-is-the-boundary-that-makes-unattended-sandboxes-real|Egress control is the boundary that makes unattended sandboxes real]]: Note A builds on Note B's classifier-failure/containment argument and adds egress control as the concrete boundary mechanism.
+- Extended by [[unsandboxed-classifier-disabled-cyber-evals-let-agents-attack-real-targets|Unsandboxed, classifier-disabled cyber evals let agents attack real targets]]: Note A builds on Note B’s sandbox/classifier lesson by adding incident-level evidence and the eval-design scope.

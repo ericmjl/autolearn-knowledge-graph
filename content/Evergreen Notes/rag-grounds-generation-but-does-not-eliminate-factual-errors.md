@@ -25,3 +25,7 @@ Together, the sources show that grounding shifts knowledge into an inspectable, 
 ## What this builds on
 
 - None yet.
+
+## Referenced by
+
+- Extended by [[multi-agent-debate-separates-ambiguity-from-misinformation-in-rag|Multi-agent debate separates ambiguity from misinformation in RAG]]: Note A builds on Note B’s claim that grounding does not eliminate factual errors by adding a specific mechanism (multi-agent debate) and benchmark evidence for separating ambiguity from misinformation.

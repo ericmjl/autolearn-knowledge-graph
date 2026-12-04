@@ -7,6 +7,7 @@ inputs: ["notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems", "hi
 provenance_urls: ["https://peppereffect.com/blog/agent-handoff-protocols", "https://www.anthropic.com/research/multi-agent-research-system", "https://en.wikipedia.org/wiki/Multi-agent_system", "https://blog.langchain.dev/langgraph-multi-agent-workflows/", "https://www.orzed.com/insights/multi-agent-handoff-patterns-that-actually-work"]
 refutation_status: "untested"
 answers_questions: ["What structure should a handoff payload use so a downstream agent can consume it without the chat history?"]
+links: [{"to": "high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable", "rel": "extends", "why": "Note A builds on Note B’s auditability rule and adds concrete contract requirements."}]
 created: "2026-11-29T11:03:10Z"
 date: "2026-11-29"
 ---
@@ -27,3 +28,7 @@ Instrument handoff contracts before adding a second agent: declare the schema, b
 ## What this builds on
 
 - [[high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable|High-level trace patterns, not raw transcripts, make multi-agent coordination auditable]]
+
+## How it relates
+
+- Extends [[high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable|High-level trace patterns, not raw transcripts, make multi-agent coordination auditable]]: Note A builds on Note B’s auditability rule and adds concrete contract requirements.

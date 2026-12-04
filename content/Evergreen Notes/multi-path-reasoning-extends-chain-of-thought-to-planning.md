@@ -25,3 +25,7 @@ The reported Game of 24 comparison is especially direct: GPT-4 with chain-of-tho
 ## What this builds on
 
 - None yet.
+
+## Referenced by
+
+- Extended by [[diversity-of-reasoning-paths-beats-deeper-search-in-one-tree|Diversity of reasoning paths beats deeper search in one tree]]: Note A builds on Note B’s CoT→ToT multi-path mechanism and adds a new budget/diversity condition.

@@ -7,6 +7,7 @@ inputs: ["notes-on-detecting-proxy-gaming-in-rl-and-llm-alignment-via-evaluator-
 provenance_urls: ["https://arxiv.org/html/2507.05619v2", "https://arxiv.org/abs/2609.18366", "https://arxiv.org/html/2607.12227v4", "https://lilianweng.github.io/posts/2026-07-04-harness/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["When a protocol stress-test evaporates a harness gain, what should the evolver do: re-encode the harness, archive the loss, or change the protocol itself?"]
+links: [{"to": "held-out-tasks-still-share-one-protocol-so-harness-gains-need-protocol-stress-tests", "rel": "extends", "why": "Note A builds on Note B's protocol-stress-test point and adds a new compounding rule/mechanism linking Challenger-style perturbation and EST-style audits."}]
 created: "2026-12-03T22:05:05Z"
 date: "2026-12-03"
 ---
@@ -21,3 +22,11 @@ When a protocol stress-test evaporates an update's gain, the gain lives in the p
 ## What this builds on
 
 - [[held-out-tasks-still-share-one-protocol-so-harness-gains-need-protocol-stress-tests|Held-out tasks still share one protocol, so harness gains need protocol stress-tests]]
+
+## How it relates
+
+- Extends [[held-out-tasks-still-share-one-protocol-so-harness-gains-need-protocol-stress-tests|Held-out tasks still share one protocol, so harness gains need protocol stress-tests]]: Note A builds on Note B's protocol-stress-test point and adds a new compounding rule/mechanism linking Challenger-style perturbation and EST-style audits.
+
+## Referenced by
+
+- Extended by [[credit-a-harness-gain-only-when-a-valid-protocol-transform-says-what-survives|Credit a harness gain only when a valid protocol transform says what survives]]: A builds on B's stress-test/protocol-bound claim and adds the credit rule and evidence for when a harness gain may be credited.

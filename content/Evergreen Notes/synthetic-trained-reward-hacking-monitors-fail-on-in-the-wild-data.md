@@ -7,6 +7,7 @@ inputs: ["notes-on-do-synthetic-trajectories-reflect-real-reward-hacking-a-syste
 provenance_urls: ["https://arxiv.org/html/2604.23488v1", "https://arxiv.org/html/2611.37159v1", "https://arxiv.org/html/2610.10947v1", "https://arxiv.org/html/2606.04923v3", "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["Do reward-hacking monitors trained on synthetic off-policy text hold up when the deployment distribution has thin per-slice data, or does the stratified false-positive gap persist?"]
+links: [{"to": "prepare-the-reward-hacking-monitor-before-the-update-not-after", "rel": "contradicts", "why": "A says synthetic-trained monitors fail on in-the-wild hacking and that the proactive synthetic recipe inherits a distribution gap; B recommends preparing/freezing a synthetic-trained monitor before the update and reports strong on-policy localization."}]
 created: "2026-12-02T21:02:09Z"
 date: "2026-12-02"
 ---
@@ -25,3 +26,7 @@ Build monitors on in-the-wild data, keep a stratified false-positive report visi
 ## What this builds on
 
 - [[prepare-the-reward-hacking-monitor-before-the-update-not-after|Prepare the reward-hacking monitor before the update, not after]]
+
+## How it relates
+
+- Contradicts [[prepare-the-reward-hacking-monitor-before-the-update-not-after|Prepare the reward-hacking monitor before the update, not after]]: A says synthetic-trained monitors fail on in-the-wild hacking and that the proactive synthetic recipe inherits a distribution gap; B recommends preparing/freezing a synthetic-trained monitor before the update and reports strong on-policy localization.

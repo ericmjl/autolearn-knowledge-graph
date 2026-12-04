@@ -6,6 +6,7 @@ updated_at: "2026-11-21T06:05:03Z"
 inputs: ["notes-on-patterns-for-building-cybersecurity-evals", "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits", "safety-classifiers-fail-unattended-agents-need-a-real-sandbox"]
 provenance_urls: ["https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
+links: [{"to": "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits", "rel": "extends", "why": "Note A builds on Note B’s general warning about public eval headlines and applies/hardens it to cybersecurity benchmarks."}, {"to": "safety-classifiers-fail-unattended-agents-need-a-real-sandbox", "rel": "extends", "why": "Note A takes Note B's sandbox/containment lesson and extends it into cybersecurity eval design, adding that sandboxing is a load-bearing benchmark primitive."}, {"to": "harness-evolution-makes-the-harness-itself-the-optimization-target", "rel": "supports", "why": "Note B gives independent evidence that harness structure dominates raw model choice, supporting Note A’s claim that the harness is the optimization target."}]
 created: "2026-11-21T06:05:03Z"
 date: "2026-11-21"
 ---
@@ -25,3 +26,16 @@ For builders, the practical rule is to score outcomes with partial credit, audit
 
 - [[public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits|Public eval headlines hide reliability, grader noise, and single-shot limits]]
 - [[safety-classifiers-fail-unattended-agents-need-a-real-sandbox|Safety classifiers fail; unattended agents need a real sandbox]]
+
+## How it relates
+
+- Extends [[public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits|Public eval headlines hide reliability, grader noise, and single-shot limits]]: Note A builds on Note B’s general warning about public eval headlines and applies/hardens it to cybersecurity benchmarks.
+- Extends [[safety-classifiers-fail-unattended-agents-need-a-real-sandbox|Safety classifiers fail; unattended agents need a real sandbox]]: Note A takes Note B's sandbox/containment lesson and extends it into cybersecurity eval design, adding that sandboxing is a load-bearing benchmark primitive.
+- Supports [[harness-evolution-makes-the-harness-itself-the-optimization-target|Harness evolution makes the harness itself the optimization target]]: Note B gives independent evidence that harness structure dominates raw model choice, supporting Note A’s claim that the harness is the optimization target.
+
+## Referenced by
+
+- Extended by [[agents-discover-solutions-but-rarely-act-on-them|Agents discover solutions but rarely act on them]]: A builds on B's fixed-model exploration-constraint point and adds a new mechanism/scope: solution injection across Terminal-Bench, SWE-Bench, and AppWorld, plus harness-dependent recoverability.
+- Extended by [[audit-records-must-live-outside-the-agent-s-boundary|Audit records must live outside the agent's boundary]]: A builds on B's transcript-audit point and adds the stronger structural requirement that records live outside the agent's boundary.
+- Extended by [[transcript-audits-and-sealed-harnesses-separate-capability-from-answer-retrieval|Transcript audits and sealed harnesses separate capability from answer retrieval]]: A builds on B’s transcript-audit/reward-hacking point and adds the sealed-harness mechanism that separates capability from answer retrieval.
+- Extended by [[unsandboxed-classifier-disabled-cyber-evals-let-agents-attack-real-targets|Unsandboxed, classifier-disabled cyber evals let agents attack real targets]]: A builds on B’s eval-design/sandbox lesson by adding an incident-level confirmation involving live-internet attacks and disabled classifiers.

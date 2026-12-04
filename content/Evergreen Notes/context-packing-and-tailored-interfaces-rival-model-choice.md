@@ -25,3 +25,8 @@ Together, the two sources show that the leverage in agentic work sits in the sca
 ## What this builds on
 
 - None yet.
+
+## Referenced by
+
+- Extended by [[context-signals-outrank-context-size|Context signals outrank context size]]: A builds on B's claim that context packing rivals model choice by adding the sharper mechanism/scope: the unit of packing is signal, not document size.
+- Extended by [[well-crafted-tool-interfaces-rival-model-choice|Well-crafted tool interfaces rival model choice]]: Note A builds on Note B's parallel context/interface-vs-model-choice claim by adding a concrete mechanism, failure stages, fixes, and a stronger ranking.

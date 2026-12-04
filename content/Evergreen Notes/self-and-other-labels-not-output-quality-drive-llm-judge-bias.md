@@ -7,6 +7,7 @@ inputs: ["notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges
 provenance_urls: ["https://aclanthology.org/2026.findings-emnlp.1571/", "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How does the sentence-level LLM judge fail when it shares the model, prompt, or context with the Q&A call it is judging?"]
+links: [{"to": "sentence-level-judgments-detect-when-grounded-agents-misread-context", "rel": "extends", "why": "Note A builds on the sentence-level judging note by adding a new mechanism/condition: the judge’s own label can drive bias even when quality is held fixed, so independence alone is not full protection."}]
 created: "2026-11-28T14:02:00Z"
 date: "2026-11-28"
 ---
@@ -25,3 +26,13 @@ This means the independence constraint from the judging note is not full protect
 ## What this builds on
 
 - [[sentence-level-judgments-detect-when-grounded-agents-misread-context|Sentence-level judgments detect when grounded agents misread context]]
+
+## How it relates
+
+- Extends [[sentence-level-judgments-detect-when-grounded-agents-misread-context|Sentence-level judgments detect when grounded agents misread context]]: Note A builds on the sentence-level judging note by adding a new mechanism/condition: the judge’s own label can drive bias even when quality is held fixed, so independence alone is not full protection.
+
+## Referenced by
+
+- Extended by [[capability-dependent-judge-leniency-calls-for-calibrated-multi-judge-ensembles|Capability-dependent judge leniency calls for calibrated multi-judge ensembles]]: A builds on B by adding the capability-leniency channel and calibrated ensemble remedy beyond B's label-driven bias account.
+- Extended by [[ground-truth-free-control-tasks-expose-judge-bias-that-blind-evaluation-hides|Ground-truth-free control tasks expose judge bias that blind evaluation hides]]: Note A builds on Note B's label-driven bias claim by adding a concrete battery of ground-truth-free control tasks to expose and correct it.
+- Extended by [[statistical-calibration-corrects-error-rate-bias-but-not-authorship-bias|Statistical calibration corrects error-rate bias but not authorship bias]]: Note A builds on Note B's authorship-label mechanism and adds the orthogonal error-rate/calibration channel.

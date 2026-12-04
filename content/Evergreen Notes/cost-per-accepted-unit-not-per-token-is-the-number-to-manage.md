@@ -7,6 +7,7 @@ inputs: ["notes-on-a-token-is-not-a-unit-of-work", "agentic-spend-is-engineered-
 provenance_urls: ["https://www.paterhn.ai/impact-and-insights/a-token-is-not-a-unit-of-work", "https://managed-code.com/blog-post/are-ai-agents-more-expensive-than-humans", "https://larsfaye.com/articles/agentic-coding-is-a-trap", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How should an organization measure cost per accepted agent result, and which metrics are the early warning signals?"]
+links: [{"to": "agentic-spend-is-engineered-not-priced-by-the-token", "rel": "extends", "why": "Note A builds on Note B by adding the accepted-unit metric discipline, crossover arithmetic, and budget-by-consequence structure."}]
 created: "2026-12-03T18:02:22Z"
 date: "2026-12-03"
 ---
@@ -27,3 +28,7 @@ Start by writing the accepted-unit contract for your highest-volume workflow, on
 ## What this builds on
 
 - [[agentic-spend-is-engineered-not-priced-by-the-token|Agentic spend is engineered, not priced by the token]]
+
+## How it relates
+
+- Extends [[agentic-spend-is-engineered-not-priced-by-the-token|Agentic spend is engineered, not priced by the token]]: Note A builds on Note B by adding the accepted-unit metric discipline, crossover arithmetic, and budget-by-consequence structure.

@@ -7,6 +7,7 @@ inputs: ["notes-on-before-the-tool-call-deterministic-pre-action-authorization-f
 provenance_urls: ["https://arxiv.org/html/2603.20953v1", "https://www.harvey.ai/blog/building-harveys-mcp-policy-engine", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["How do runtime policy engines implement trajectory-aware enforcement for sequential risks like the lethal trifecta, and what are the false-positive costs?"]
+links: [{"to": "runtime-policy-enforcement-moves-prompt-injection-defenses-out-of-the-prompt", "rel": "extends", "why": "Note A builds on Note B’s orchestration/trajectory-risk framing and adds the per-call vs trajectory boundary gap, aggregate-state need, and v1.1 sliding-window control."}]
 created: "2026-11-30T15:02:29Z"
 date: "2026-11-30"
 ---
@@ -27,3 +28,7 @@ Follow the sampled note's prescription for per-call orchestration policy, but tr
 ## What this builds on
 
 - [[runtime-policy-enforcement-moves-prompt-injection-defenses-out-of-the-prompt|Runtime policy enforcement moves prompt-injection defenses out of the prompt]]
+
+## How it relates
+
+- Extends [[runtime-policy-enforcement-moves-prompt-injection-defenses-out-of-the-prompt|Runtime policy enforcement moves prompt-injection defenses out of the prompt]]: Note A builds on Note B’s orchestration/trajectory-risk framing and adds the per-call vs trajectory boundary gap, aggregate-state need, and v1.1 sliding-window control.

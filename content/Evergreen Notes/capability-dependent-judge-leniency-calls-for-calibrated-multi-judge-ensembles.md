@@ -7,6 +7,7 @@ inputs: ["notes-on-can-we-trust-llm-judges-a-study-of-capability-dependent-biase
 provenance_urls: ["https://arxiv.org/html/2609.12002v1", "https://aclanthology.org/2026.findings-emnlp.1571/", "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How do you detect label-induced judge bias in production without a ground-truth-free control, and can statistical calibration remove it?"]
+links: [{"to": "self-and-other-labels-not-output-quality-drive-llm-judge-bias", "rel": "extends", "why": "A builds on B by adding the capability-leniency channel and calibrated ensemble remedy beyond B's label-driven bias account."}]
 created: "2026-12-01T11:03:31Z"
 date: "2026-12-01"
 ---
@@ -25,3 +26,7 @@ This sharpens the self-and-other-labels note: that study found the label alone s
 ## What this builds on
 
 - [[self-and-other-labels-not-output-quality-drive-llm-judge-bias|Self- and other-labels, not output quality, drive LLM judge bias]]
+
+## How it relates
+
+- Extends [[self-and-other-labels-not-output-quality-drive-llm-judge-bias|Self- and other-labels, not output quality, drive LLM judge bias]]: A builds on B by adding the capability-leniency channel and calibrated ensemble remedy beyond B's label-driven bias account.

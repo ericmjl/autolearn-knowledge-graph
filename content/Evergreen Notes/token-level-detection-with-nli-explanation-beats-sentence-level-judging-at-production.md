@@ -7,6 +7,7 @@ inputs: ["notes-on-token-level-truth-real-time-hallucination-detection-for-produ
 provenance_urls: ["https://vllm.ai/blog/2025-12-14-halugate", "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["Which sentence-level detectors scale best to long contexts, and what does the cost-vs-recall tradeoff look like at production volume?"]
+links: [{"to": "sentence-level-judgments-detect-when-grounded-agents-misread-context", "rel": "extends", "why": "Note A builds on Note B's grounding-plus-detection loop and adds a token-level/NLI mechanism and production-volume framing."}]
 created: "2026-11-23T16:01:54Z"
 date: "2026-11-23"
 ---
@@ -21,3 +22,7 @@ Token-level detection with an NLI explanation layer beats sentence-level LLM jud
 ## What this builds on
 
 - [[sentence-level-judgments-detect-when-grounded-agents-misread-context|Sentence-level judgments detect when grounded agents misread context]]
+
+## How it relates
+
+- Extends [[sentence-level-judgments-detect-when-grounded-agents-misread-context|Sentence-level judgments detect when grounded agents misread context]]: Note A builds on Note B's grounding-plus-detection loop and adds a token-level/NLI mechanism and production-volume framing.

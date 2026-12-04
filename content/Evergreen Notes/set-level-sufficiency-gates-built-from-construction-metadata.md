@@ -7,6 +7,7 @@ inputs: ["notes-on-sure-rag-sufficiency-and-uncertainty-aware-evidence-verificat
 provenance_urls: ["https://arxiv.org/html/2605.03534v1", "https://en.wikipedia.org/wiki/Rag", "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How do you build a multi-hop union-level sufficiency gold set that avoids atomic-question benchmark traps?"]
+links: [{"to": "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval", "rel": "extends", "why": "Note A builds directly on Note B’s union-level argument and adds the construction-metadata mechanism, auditable aggregation, and stronger evidence."}]
 created: "2026-11-29T15:02:03Z"
 date: "2026-11-29"
 ---
@@ -25,3 +26,11 @@ The synthesis with the passage-level gates literature: relevance still answers a
 ## What this builds on
 
 - [[passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval|Passage-level sufficiency gates under-detect in multi-hop retrieval]]
+
+## How it relates
+
+- Extends [[passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval|Passage-level sufficiency gates under-detect in multi-hop retrieval]]: Note A builds directly on Note B’s union-level argument and adds the construction-metadata mechanism, auditable aggregation, and stronger evidence.
+
+## Referenced by
+
+- Extended by [[decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag|Decomposition-conditioned verification repairs chunk-level gating in multi-hop RAG]]: A builds on B's set-level sufficiency gates and adds a hop-level decomposition/verification mechanism for natural text.

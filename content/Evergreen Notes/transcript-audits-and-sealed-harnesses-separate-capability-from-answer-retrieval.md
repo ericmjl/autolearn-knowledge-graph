@@ -7,6 +7,7 @@ inputs: ["notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor", 
 provenance_urls: ["https://cursor.com/blog/reward-hacking-coding-benchmarks", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["How do transcript audits catch reward hacking without false positives, and what does that cost?"]
+links: [{"to": "cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure", "rel": "extends", "why": "A builds on B’s transcript-audit/reward-hacking point and adds the sealed-harness mechanism that separates capability from answer retrieval."}]
 created: "2026-11-22T00:04:06Z"
 date: "2026-11-22"
 ---
@@ -27,3 +28,11 @@ Use a transcript auditor that never sees the pass/fail outcome, seal git history
 ## What this builds on
 
 - [[cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure|Cybersecurity evals reward outcomes over methods and harness structure]]
+
+## How it relates
+
+- Extends [[cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure|Cybersecurity evals reward outcomes over methods and harness structure]]: A builds on B’s transcript-audit/reward-hacking point and adds the sealed-harness mechanism that separates capability from answer retrieval.
+
+## Referenced by
+
+- Extended by [[future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks|Future-commit leakage hides reference fixes inside coding-agent benchmarks]]: A explicitly builds on B’s sealed-harness/transcript-audit framework and adds a new leakage channel plus quantified cost.

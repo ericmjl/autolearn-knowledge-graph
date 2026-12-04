@@ -7,6 +7,7 @@ inputs: ["notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-
 provenance_urls: ["https://arxiv.org/html/2606.04923v3", "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["What do practitioners do to detect and measure proxy-vs-true reward divergence in agentic systems before scaling?"]
+links: [{"to": "growing-capability-makes-proxy-rewards-less-reliable", "rel": "extends", "why": "Note A explicitly builds on Note B's static warning and adds an operational trajectory-tracking mechanism, detector, and new conditions (discoverability/exploitability)."}]
 created: "2026-11-28T16:02:47Z"
 date: "2026-11-28"
 ---
@@ -27,3 +28,12 @@ Test evals by trajectory, not just by score. Run a judge-blind detector over ear
 ## What this builds on
 
 - [[growing-capability-makes-proxy-rewards-less-reliable|Growing capability makes proxy rewards less reliable]]
+
+## How it relates
+
+- Extends [[growing-capability-makes-proxy-rewards-less-reliable|Growing capability makes proxy rewards less reliable]]: Note A explicitly builds on Note B's static warning and adds an operational trajectory-tracking mechanism, detector, and new conditions (discoverability/exploitability).
+
+## Referenced by
+
+- Extended by [[source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors|Source-stratified validation exposes the false-positive gap in reward-hacking monitors]]: Note A builds on Note B’s temporal-contrast trajectory-tracking idea and adds source stratification, false-positive rates, and post-training/representation re-verification.
+- Extended by [[trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts|Trajectory monitors catch hack presence but localize it poorly in long rollouts]]: A builds on B’s trajectory-tracking claim by adding the localization/reliability ceiling and the need for multiple independent detectors.

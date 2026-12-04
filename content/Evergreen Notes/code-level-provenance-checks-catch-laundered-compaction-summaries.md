@@ -7,6 +7,7 @@ inputs: ["notes-on-compaction-laundering-provenance-destruction-in-context-compa
 provenance_urls: ["https://arxiv.org/html/2610.29869v1", "https://simonwillison.net/2026/Sep/17/compaction-summaries/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://pydantic.dev/docs/ai/capabilities/compaction/"]
 refutation_status: "untested"
 answers_questions: ["Can a verifier distinguish a legitimate compaction summary from a deliberately injected one beyond harness-level hygiene?"]
+links: [{"to": "compaction-summaries-recycle-instructions-into-trusted-state", "rel": "extends", "why": "Note A builds on Note B's trusted-slot/harness-boundary framing and adds a code-level provenance mechanism and wider scope."}]
 created: "2026-12-02T03:03:11Z"
 date: "2026-12-02"
 ---
@@ -25,3 +26,7 @@ The sampled evergreen on compaction summaries records that a summary is untruste
 ## What this builds on
 
 - [[compaction-summaries-recycle-instructions-into-trusted-state|Compaction summaries recycle instructions into trusted state]]
+
+## How it relates
+
+- Extends [[compaction-summaries-recycle-instructions-into-trusted-state|Compaction summaries recycle instructions into trusted state]]: Note A builds on Note B's trusted-slot/harness-boundary framing and adds a code-level provenance mechanism and wider scope.

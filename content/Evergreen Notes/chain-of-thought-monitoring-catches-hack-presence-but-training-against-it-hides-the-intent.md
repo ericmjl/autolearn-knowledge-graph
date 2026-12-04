@@ -7,6 +7,7 @@ inputs: ["notes-on-detecting-misbehavior-in-frontier-reasoning-models", "traject
 provenance_urls: ["https://openai.com/index/chain-of-thought-monitoring/", "https://facebookresearch.github.io/RAM/blogs/hackbench/", "https://arxiv.org/html/2606.04923v3", "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["What is the cheapest reliable way to give a monitoring stack multiple independent detectors for reward hacking detection?"]
+links: [{"to": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts", "rel": "extends", "why": "Note A builds on Note B’s trajectory-monitoring finding by adding CoT monitoring as a separate presence detector and a new fragility constraint."}]
 created: "2026-12-04T05:02:21Z"
 date: "2026-12-04"
 ---
@@ -25,3 +26,7 @@ The practical recipe: add a simple LLM CoT monitor as a second detector next to 
 ## What this builds on
 
 - [[trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts|Trajectory monitors catch hack presence but localize it poorly in long rollouts]]
+
+## How it relates
+
+- Extends [[trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts|Trajectory monitors catch hack presence but localize it poorly in long rollouts]]: Note A builds on Note B’s trajectory-monitoring finding by adding CoT monitoring as a separate presence detector and a new fragility constraint.

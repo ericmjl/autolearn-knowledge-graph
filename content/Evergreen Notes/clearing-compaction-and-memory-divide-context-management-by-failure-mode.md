@@ -7,6 +7,7 @@ inputs: ["notes-on-context-engineering-memory-compaction-and-tool-clearing-claud
 provenance_urls: ["https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools", "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents", "https://addyosmani.com/blog/ai-coding-workflow/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How should long-horizon agents combine compaction, structured note-taking, and just-in-time retrieval as context grows?"]
+links: [{"to": "context-signals-outrank-context-size", "rel": "extends", "why": "Note A builds on Note B's signal-over-size claim and adds concrete mechanisms, division of labor, and tuning details."}]
 created: "2026-11-25T08:05:01Z"
 date: "2026-11-25"
 ---
@@ -27,3 +28,12 @@ Diagnose which slice of context growth your workload actually has before adding 
 ## What this builds on
 
 - [[context-signals-outrank-context-size|Context signals outrank context size]]
+
+## How it relates
+
+- Extends [[context-signals-outrank-context-size|Context signals outrank context size]]: Note A builds on Note B's signal-over-size claim and adds concrete mechanisms, division of labor, and tuning details.
+
+## Referenced by
+
+- Extended by [[compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger|Compaction timing is a per-model measurement, not a fixed harness trigger]]: A builds on B's compaction/clearing/memory division of labor by adding a per-model measurement of compaction timing and showing how the same instruction moves models very differently.
+- Extended by [[set-the-compaction-threshold-by-task-type-and-preserve-a-verbatim-tail-rather-than-a-wide|Set the compaction threshold by task type, and preserve a verbatim tail rather than a wide window]]: A builds on B’s clearing/compaction/memory division by adding a per-task-type threshold, verbatim-tail preservation, and new behavioral/cost evidence.

@@ -7,6 +7,7 @@ inputs: ["notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost
 provenance_urls: ["https://futureagi.com/blog/llm-as-judge-best-practices-2026/", "https://arxiv.org/html/2606.19544v1", "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model", "https://tianpan.co/blog/2026/04/23/llm-judge-drift-evaluator-upgrade-phantom-regression"]
 refutation_status: "untested"
 answers_questions: ["How often should claim-level faithfulness judges be re-validated, and what does the literature say about re-validation cadence?", "How often must a calibrated LLM judge be re-checked in production, and what does the cheapest reliable re-check cadence look like?"]
+links: [{"to": "claim-level-judges-need-repeated-re-validation-not-one-time-calibration", "rel": "contradicts", "why": "A explicitly rejects Cohen's kappa for agreement, while B prescribes Cohen's kappa for chance-correction."}]
 created: "2026-11-25T11:01:49Z"
 date: "2026-11-25"
 ---
@@ -26,3 +27,7 @@ Together the two inputs say that calibration is a permanent, layered practice wi
 ## What this builds on
 
 - [[claim-level-judges-need-repeated-re-validation-not-one-time-calibration|Claim-level judges need repeated re-validation, not one-time calibration]]
+
+## How it relates
+
+- Contradicts [[claim-level-judges-need-repeated-re-validation-not-one-time-calibration|Claim-level judges need repeated re-validation, not one-time calibration]]: A explicitly rejects Cohen's kappa for agreement, while B prescribes Cohen's kappa for chance-correction.

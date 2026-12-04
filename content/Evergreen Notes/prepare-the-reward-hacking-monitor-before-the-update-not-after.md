@@ -7,6 +7,7 @@ inputs: ["notes-on-proactive-monitoring-and-mitigation-of-reward-hacking-in-recu
 provenance_urls: ["https://arxiv.org/html/2611.37159v1", "https://arxiv.org/html/2610.10947v1", "https://arxiv.org/html/2606.04923v3", "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["How should reward-hacking monitors be validated on multi-turn tool-use traces with only ~43 examples?"]
+links: [{"to": "source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors", "rel": "extends", "why": "Note A builds on Note B’s stratified-validation requirement and adds a pre-update, fixed-monitor preparation path plus an earlier behavioral tripwire."}]
 created: "2026-12-01T05:02:22Z"
 date: "2026-12-01"
 ---
@@ -27,3 +28,11 @@ Prepare the monitor before the update from synthetic slice-relevant data, keep i
 ## What this builds on
 
 - [[source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors|Source-stratified validation exposes the false-positive gap in reward-hacking monitors]]
+
+## How it relates
+
+- Extends [[source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors|Source-stratified validation exposes the false-positive gap in reward-hacking monitors]]: Note A builds on Note B’s stratified-validation requirement and adds a pre-update, fixed-monitor preparation path plus an earlier behavioral tripwire.
+
+## Referenced by
+
+- Contradicted by [[synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data|Synthetic-trained reward-hacking monitors fail on in-the-wild data]]: A says synthetic-trained monitors fail on in-the-wild hacking and that the proactive synthetic recipe inherits a distribution gap; B recommends preparing/freezing a synthetic-trained monitor before the update and reports strong on-policy localization.

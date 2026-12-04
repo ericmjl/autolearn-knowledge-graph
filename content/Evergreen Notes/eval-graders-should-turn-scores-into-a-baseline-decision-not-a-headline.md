@@ -7,6 +7,7 @@ inputs: ["notes-on-what-we-learned-evaluating-an-llm-classifier-and-a-code-parse
 provenance_urls: ["https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["How should eval graders be designed to avoid failing correct work and passing wrong work at scale?"]
+links: [{"to": "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits", "rel": "extends", "why": "Note A builds on Note B’s diagnosis by adding an operational grader-fix framework: repeat sampling, person-gated losses, stability gating, and missing results kept out of scoring."}]
 created: "2026-11-25T00:01:57Z"
 date: "2026-11-25"
 ---
@@ -29,3 +30,12 @@ Start with twenty to thirty real cases, each with a reason, a baseline file in v
 ## What this builds on
 
 - [[public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits|Public eval headlines hide reliability, grader noise, and single-shot limits]]
+
+## How it relates
+
+- Extends [[public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits|Public eval headlines hide reliability, grader noise, and single-shot limits]]: Note A builds on Note B’s diagnosis by adding an operational grader-fix framework: repeat sampling, person-gated losses, stability gating, and missing results kept out of scoring.
+
+## Referenced by
+
+- Extended by [[eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation|Eval baselines need a re-baseline cadence matched to the domain, not a one-time validation]]: Note A builds on Note B’s baseline/decision rule and adds the domain-matched re-baseline cadence and drift mechanism.
+- Extended by [[repeated-paired-trials-beat-single-run-release-gates|Repeated paired trials beat single-run release gates]]: Note A builds on Note B’s grader-design baseline rule and adds release-gate/measurement-instrument conditions, pairing, slice accounting, and an inconclusive policy.

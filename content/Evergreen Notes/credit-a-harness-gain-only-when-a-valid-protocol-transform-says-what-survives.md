@@ -7,6 +7,7 @@ inputs: ["notes-on-bad-genius-when-counterfactual-protocols-expose-harness-evolu
 provenance_urls: ["https://redreamality.com/blog/bad-genius-counterfactual-harness-evolution/", "https://arxiv.org/html/2507.05619v2", "https://arxiv.org/abs/2609.18366", "https://arxiv.org/html/2607.12227v4", "https://lilianweng.github.io/posts/2026-07-04-harness/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["What threshold separates a real harness gain from a protocol-bound gain, and is there an evidence-based rule for when retained gain still counts as a credit?"]
+links: [{"to": "when-a-stress-test-gain-evaporates-the-gain-lives-in-the-protocol", "rel": "extends", "why": "A builds on B's stress-test/protocol-bound claim and adds the credit rule and evidence for when a harness gain may be credited."}]
 created: "2026-12-04T11:02:53Z"
 date: "2026-12-04"
 ---
@@ -27,3 +28,7 @@ Report gains in pairs, released over the initial harness plus surviving gain or 
 ## What this builds on
 
 - [[when-a-stress-test-gain-evaporates-the-gain-lives-in-the-protocol|When a stress-test gain evaporates, the gain lives in the protocol]]
+
+## How it relates
+
+- Extends [[when-a-stress-test-gain-evaporates-the-gain-lives-in-the-protocol|When a stress-test gain evaporates, the gain lives in the protocol]]: A builds on B's stress-test/protocol-bound claim and adds the credit rule and evidence for when a harness gain may be credited.

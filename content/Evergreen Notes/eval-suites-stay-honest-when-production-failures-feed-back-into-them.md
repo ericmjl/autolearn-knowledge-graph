@@ -29,3 +29,7 @@ Start with a small offline set before launch, add online scoring on a sample of 
 ## What this builds on
 
 - [[eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier|Eval-driven model routing keeps agents on the cost-accuracy frontier]]
+
+## Referenced by
+
+- Extended by [[eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier|Eval-driven model routing keeps agents on the cost-accuracy frontier]]: Note B builds on the eval-suite idea and adds a new scope: routing/model-selection decisions judged against that suite for cost-accuracy.

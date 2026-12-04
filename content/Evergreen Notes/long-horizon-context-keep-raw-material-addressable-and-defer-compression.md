@@ -7,6 +7,7 @@ inputs: ["notes-on-stop-summarizing-your-context-start-querying-it", "context-si
 provenance_urls: ["https://abnershang.com/blog/prime-intellect-rlm", "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents", "https://addyosmani.com/blog/ai-coding-workflow/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["Does minimal-prompt Goldilocks discipline hold for long-horizon multi-step agents, or does step count change the optimal context size?"]
+links: [{"to": "context-signals-outrank-context-size", "rel": "extends", "why": "A builds on B’s just-in-time/signal-selection idea by adding the timing of compression and the need to keep raw material queryable rather than replaced by summaries."}]
 created: "2026-12-03T03:04:37Z"
 date: "2026-12-03"
 ---
@@ -27,3 +28,7 @@ Concretely, keep the raw artifacts on disk or in an indexed store, give the agen
 ## What this builds on
 
 - [[context-signals-outrank-context-size|Context signals outrank context size]]
+
+## How it relates
+
+- Extends [[context-signals-outrank-context-size|Context signals outrank context size]]: A builds on B’s just-in-time/signal-selection idea by adding the timing of compression and the need to keep raw material queryable rather than replaced by summaries.

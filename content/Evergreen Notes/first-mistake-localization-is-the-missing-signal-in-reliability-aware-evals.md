@@ -7,6 +7,7 @@ inputs: ["notes-on-locating-hidden-failures-makes-long-horizon-agents-more-relia
 provenance_urls: ["https://arxiv.org/html/2609.17930v1", "https://sierra.ai/blog/benchmarking-ai-agents", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["How does pass^k evolve under repeated runs with realistic error recovery, and does it still predict reliability in long-horizon agent episodes?"]
+links: [{"to": "reliability-aware-evals-must-score-pass-k-and-end-state-outcomes", "rel": "extends", "why": "A builds on B by adding first-mistake localization and verifier-based gating beyond pass^k/end-state scoring."}]
 created: "2026-12-01T16:01:50Z"
 date: "2026-12-01"
 ---
@@ -27,3 +28,11 @@ Add a first-mistake or process-level check to the reliability suite, report it n
 ## What this builds on
 
 - [[reliability-aware-evals-must-score-pass-k-and-end-state-outcomes|Reliability-aware evals must score pass^k and end-state outcomes]]
+
+## How it relates
+
+- Extends [[reliability-aware-evals-must-score-pass-k-and-end-state-outcomes|Reliability-aware evals must score pass^k and end-state outcomes]]: A builds on B by adding first-mistake localization and verifier-based gating beyond pass^k/end-state scoring.
+
+## Referenced by
+
+- Extended by [[subtle-and-spread-first-mistakes-remain-the-hardest-error-to-localize|Subtle and spread first mistakes remain the hardest error to localize]]: A builds on B’s first-mistake localization framing by adding the harder subtle/spread-error case and a claim-centric auditing mechanism.

@@ -6,6 +6,7 @@ updated_at: "2026-11-21T09:03:22Z"
 inputs: ["notes-on-brownfield-agentic-engineering", "agents-degrade-on-repo-tasks-and-may-falsely-report-success", "self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models"]
 provenance_urls: ["https://addyo.substack.com/p/brownfield-agentic-engineering", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/"]
 refutation_status: "untested"
+links: [{"to": "agents-degrade-on-repo-tasks-and-may-falsely-report-success", "rel": "extends", "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow."}]
 created: "2026-11-21T09:03:22Z"
 date: "2026-11-21"
 ---
@@ -27,3 +28,11 @@ Once behavior is pinned and the map is durable, parallelize last: one unit with 
 
 - [[agents-degrade-on-repo-tasks-and-may-falsely-report-success|Agents degrade on repo tasks and may falsely report success]]
 - [[self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models|Self-verifying agents need fast, oracle-backed loops, not just stronger models]]
+
+## How it relates
+
+- Extends [[agents-degrade-on-repo-tasks-and-may-falsely-report-success|Agents degrade on repo tasks and may falsely report success]]: Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.
+
+## Referenced by
+
+- Extended by [[self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models|Self-verifying agents need fast, oracle-backed loops, not just stronger models]]: B builds on A's characterization-test/pinning idea and adds the oracle-backed fast-loop mechanism and verification bottleneck.

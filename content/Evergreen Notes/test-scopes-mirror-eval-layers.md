@@ -7,6 +7,7 @@ inputs: ["notes-on-test-wikipedia", "layered-evals-work-best-split-across-separa
 provenance_urls: ["https://en.wikipedia.org/wiki/Test", "https://hamel.dev/blog/posts/evals/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How should layered evals be automated in CI for agentic loops, and what do they miss when they run only at the end?"]
+links: [{"to": "layered-evals-work-best-split-across-separate-calls", "rel": "extends", "why": "A builds on B’s layered-eval stack and adds the test-scope taxonomy, scope/cost mapping, and CI/agent-loop assignment."}]
 created: "2026-11-23T09:06:58Z"
 date: "2026-11-23"
 ---
@@ -25,3 +26,11 @@ An agent loop benefits the same way: a unit-scope check inside the loop, a struc
 ## What this builds on
 
 - [[layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]]
+
+## How it relates
+
+- Extends [[layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]]: A builds on B’s layered-eval stack and adds the test-scope taxonomy, scope/cost mapping, and CI/agent-loop assignment.
+
+## Referenced by
+
+- Extended by [[purpose-built-small-evaluators-make-product-specific-evals-run-on-every-transaction|Purpose-built small evaluators make product-specific evals run on every transaction]]: Note A builds on Note B's scope/layer structure and adds the product-specific, always-on cost/guardrail mechanism.

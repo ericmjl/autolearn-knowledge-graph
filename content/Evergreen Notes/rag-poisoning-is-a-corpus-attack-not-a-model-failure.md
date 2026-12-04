@@ -7,6 +7,7 @@ inputs: ["notes-on-what-is-rag-poisoning-attacks-risks-2026-defenses", "groundin
 provenance_urls: ["https://aithinkerlab.com/rag-poisoning-attacks-risks-defenses/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How does RAG poisoning differ from ordinary retrieval misinterpretation, and can a guardrail distinguish them?"]
+links: [{"to": "grounding-reduces-hallucination-but-cannot-eliminate-it", "rel": "extends", "why": "A builds on B’s partial-mitigation limit and adds the poisoning-specific mechanism and data-pipeline defense."}]
 created: "2026-12-02T19:02:03Z"
 date: "2026-12-02"
 ---
@@ -27,3 +28,7 @@ Pin source authentication and ingestion validation at the boundary, treat a conf
 ## What this builds on
 
 - [[grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]]
+
+## How it relates
+
+- Extends [[grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]]: A builds on B’s partial-mitigation limit and adds the poisoning-specific mechanism and data-pipeline defense.

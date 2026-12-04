@@ -25,3 +25,11 @@ Together, the sources show that product-specific evals with holdouts and cost-ac
 ## What this builds on
 
 - None yet.
+
+## Referenced by
+
+- Extended by [[golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases|Golden sets built from production traffic beat benchmarks built from imagined edge cases]]: A builds on B's claim by adding a concrete production-traffic recipe, lifecycle, and release-gate mechanism.
+- Extended by [[held-out-cases-are-finite-inventory-never-a-renewable-service|Held-out cases are finite inventory, never a renewable service]]: Note A builds on Note B's held-out/cost-accuracy claim and adds a new inventory/accounting mechanism and route-control/read-only rules.
+- Extended by [[purpose-built-small-evaluators-make-product-specific-evals-run-on-every-transaction|Purpose-built small evaluators make product-specific evals run on every transaction]]: Note A builds on Note B's product-specific-evals claim and adds a new mechanism/scope: always-on purpose-built small evaluators per transaction, with per-call judge cost gating releases.
+- Extended by [[sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest|Sealed holdouts and real-case task suites keep agent evals honest]]: Note A builds on Note B's task-aligned/held-out evaluation claim by adding a concrete cadence, real-case sampling, deterministic seeds, grading of final state/trace, and pass^k/cost reporting.
+- Extended by [[tune-decision-model-thresholds-and-calibration-before-trusting-eval-scores|Tune decision-model thresholds and calibration before trusting eval scores]]: Note A builds on Note B’s product-specific evals argument by adding concrete operating mechanics: threshold tuning, precision-recall minimums, calibration checks, and cost-versus-performance accounting.

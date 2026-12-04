@@ -7,6 +7,7 @@ inputs: ["notes-on-llm-judge-calibration-measure-correct-and-report-mlflow", "tu
 provenance_urls: ["https://mlflow.org/articles/llm-judge-calibration/", "https://hamel.dev/blog/posts/decision-model-evals/", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
 answers_questions: ["Does decision-model threshold tuning still hold when failures are rare and classes are extremely imbalanced?"]
+links: [{"to": "tune-decision-model-thresholds-and-calibration-before-trusting-eval-scores", "rel": "extends", "why": "Note A builds on Note B's threshold/calibration loop and adds a new rare-failure condition: oversample failures, tune on rebalanced data, then validate on a natural-distribution holdout."}]
 created: "2026-11-22T23:02:54Z"
 date: "2026-11-22"
 ---
@@ -25,3 +26,11 @@ A rare-failure decision model tuned on natural traffic hides exactly the failure
 ## What this builds on
 
 - [[tune-decision-model-thresholds-and-calibration-before-trusting-eval-scores|Tune decision-model thresholds and calibration before trusting eval scores]]
+
+## How it relates
+
+- Extends [[tune-decision-model-thresholds-and-calibration-before-trusting-eval-scores|Tune decision-model thresholds and calibration before trusting eval scores]]: Note A builds on Note B's threshold/calibration loop and adds a new rare-failure condition: oversample failures, tune on rebalanced data, then validate on a natural-distribution holdout.
+
+## Referenced by
+
+- Extended by [[recalibrated-judges-hold-on-current-traffic-the-holdout-cannot-certify-hidden-failures|Recalibrated judges hold on current traffic; the holdout cannot certify hidden failures]]: Note A builds on Note B’s oversampling/threshold-tuning point by adding recalibration, validation-split selection, paired intervals, and hidden-failure limits.

@@ -7,6 +7,7 @@ inputs: ["notes-on-introducing-advanced-tool-use-for-claude", "tool-design-deser
 provenance_urls: ["https://www.anthropic.com/research/advanced-tool-use", "https://blog.anthropic.com/building-effective-agents", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["How much does tool-definition design affect token cost and agent accuracy in practice, and what is the evidence?"]
+links: [{"to": "tool-design-deserves-prompt-engineering-attention", "rel": "extends", "why": "Note A explicitly builds on Note B's qualitative rule by adding a quantitative three-layer stack and measured token/accuracy effects."}]
 created: "2026-11-26T15:02:13Z"
 date: "2026-11-26"
 ---
@@ -27,3 +28,7 @@ Start with the largest bottleneck. For context bloat, defer discovery; for large
 ## What this builds on
 
 - [[tool-design-deserves-prompt-engineering-attention|Tool design deserves prompt-engineering attention]]
+
+## How it relates
+
+- Extends [[tool-design-deserves-prompt-engineering-attention|Tool design deserves prompt-engineering attention]]: Note A explicitly builds on Note B's qualitative rule by adding a quantitative three-layer stack and measured token/accuracy effects.

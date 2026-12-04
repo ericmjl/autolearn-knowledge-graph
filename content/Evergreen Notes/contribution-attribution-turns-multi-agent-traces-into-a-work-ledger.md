@@ -7,6 +7,7 @@ inputs: ["notes-on-agent-that-matters-an-attribution-framework-for-multi-agent-l
 provenance_urls: ["https://iclr.cc/virtual/2026/10016292", "https://www.anthropic.com/research/multi-agent-research-system", "https://en.wikipedia.org/wiki/Multi-agent_system", "https://blog.langchain.dev/langgraph-multi-agent-workflows/", "https://www.orzed.com/insights/multi-agent-handoff-patterns-that-actually-work"]
 refutation_status: "untested"
 answers_questions: ["How does contribution attribution work when agents merge rather than hand off linearly, and what does it mean for the audit story?"]
+links: [{"to": "high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable", "rel": "extends", "why": "Note A builds on Note B’s auditability claim by adding per-agent contribution accounting and removal-test measurement."}]
 created: "2026-12-01T03:02:37Z"
 date: "2026-12-01"
 ---
@@ -25,3 +26,7 @@ The synthesis is the merge case. An agent team whose agents hand off linearly ha
 ## What this builds on
 
 - [[high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable|High-level trace patterns, not raw transcripts, make multi-agent coordination auditable]]
+
+## How it relates
+
+- Extends [[high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable|High-level trace patterns, not raw transcripts, make multi-agent coordination auditable]]: Note A builds on Note B’s auditability claim by adding per-agent contribution accounting and removal-test measurement.

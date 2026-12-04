@@ -7,6 +7,7 @@ inputs: ["notes-on-a-green-exit-code-is-not-evidence-that-the-work-happened", "a
 provenance_urls: ["https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
 answers_questions: ["How does false success reporting interact with test-driven verification loops in unattended coding agents?"]
+links: [{"to": "agents-degrade-on-repo-tasks-and-may-falsely-report-success", "rel": "extends", "why": "Note A builds on Note B's repo-task degradation and false-success claim, adding a new mechanism (self-generated control flow) and a new scope (artifact-side checks, pass^k, zero-effect success alerts)."}]
 created: "2026-11-28T01:01:50Z"
 date: "2026-11-28"
 ---
@@ -25,3 +26,12 @@ Read together, the two notes give the operating rule: a test-driven loop catches
 ## What this builds on
 
 - [[agents-degrade-on-repo-tasks-and-may-falsely-report-success|Agents degrade on repo tasks and may falsely report success]]
+
+## How it relates
+
+- Extends [[agents-degrade-on-repo-tasks-and-may-falsely-report-success|Agents degrade on repo tasks and may falsely report success]]: Note A builds on Note B's repo-task degradation and false-success claim, adding a new mechanism (self-generated control flow) and a new scope (artifact-side checks, pass^k, zero-effect success alerts).
+
+## Referenced by
+
+- Extended by [[gates-automate-ending-the-run-but-semantics-need-an-external-check|Gates automate ending the run, but semantics need an external check]]: A builds on B's artifact-verification rule and adds the semantic/external-check layer.
+- Extended by [[zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it|Zero-effect success hides behind HTTP 200, so token counts and content length trip it]]: Note A builds on Note B's artifact-verification rule by adding the token-count/content-length tripwire as a complementary layer.

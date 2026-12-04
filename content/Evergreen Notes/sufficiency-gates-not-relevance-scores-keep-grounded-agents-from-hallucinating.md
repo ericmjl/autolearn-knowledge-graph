@@ -7,6 +7,7 @@ inputs: ["notes-on-deeper-insights-into-retrieval-augmented-generation-the-role-
 provenance_urls: ["https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How can grounded agents detect when retrieved context is insufficient or misleading?"]
+links: [{"to": "grounding-reduces-hallucination-but-cannot-eliminate-it", "rel": "extends", "why": "Note A builds on Note B by adding a sufficiency-gate mechanism that detects the missing-information gap grounding leaves open."}]
 created: "2026-11-26T05:02:33Z"
 date: "2026-11-26"
 ---
@@ -27,3 +28,13 @@ Run a sufficiency check before generation, retrieve or re-rank context when the 
 ## What this builds on
 
 - [[grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]]
+
+## How it relates
+
+- Extends [[grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]]: Note A builds on Note B by adding a sufficiency-gate mechanism that detects the missing-information gap grounding leaves open.
+
+## Referenced by
+
+- Extended by [[passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval|Passage-level sufficiency gates under-detect in multi-hop retrieval]]: Note A builds on Note B’s sufficiency-gate claim by adding the multi-hop union-level condition and mechanism.
+- Extended by [[path-level-sufficiency-verification-catches-the-missing-evidence-failures-passage-level|Path-level sufficiency verification catches the missing-evidence failures passage-level gates miss]]: Note A builds on the passage-level sufficiency-gate idea and adds a path-level verification mechanism, scope, and limits.
+- Extended by [[sufficiency-gates-bound-multi-hop-retrieval-loops|Sufficiency gates bound multi-hop retrieval loops]]: A builds on B by moving the sufficiency gate from generation-time decisions to a retrieval-loop control-flow decision.

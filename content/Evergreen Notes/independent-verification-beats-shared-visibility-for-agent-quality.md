@@ -7,6 +7,7 @@ inputs: ["notes-on-you-don-t-need-a-frontier-model-you-need-a-verifier-ai21", "i
 provenance_urls: ["https://www.ai21.com/blog/you-need-a-verifier/", "https://en.wikipedia.org/wiki/Oversight", "https://en.wikipedia.org/wiki/Multi-agent_system", "https://blog.langchain.dev/langgraph-multi-agent-workflows/"]
 refutation_status: "untested"
 answers_questions: ["How should an independent verifier in a multi-agent system check an agent's work without sharing the agent's context, and does this scale to many agents?"]
+links: [{"to": "independent-oversight-roles-not-shared-visibility-keep-agents-honest", "rel": "extends", "why": "Note A builds on Note B’s separation-of-oversight claim and adds a concrete mechanism, metrics, and empirical results."}]
 created: "2026-11-26T14:02:35Z"
 date: "2026-11-26"
 ---
@@ -27,3 +28,11 @@ The synthesis: the governance analogue is not "watch the agents" but "send the w
 ## What this builds on
 
 - [[independent-oversight-roles-not-shared-visibility-keep-agents-honest|Independent oversight roles, not shared visibility, keep agents honest]]
+
+## How it relates
+
+- Extends [[independent-oversight-roles-not-shared-visibility-keep-agents-honest|Independent oversight roles, not shared visibility, keep agents honest]]: Note A builds on Note B’s separation-of-oversight claim and adds a concrete mechanism, metrics, and empirical results.
+
+## Referenced by
+
+- Extended by [[per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved|Per-question verification lift is brittle even when aggregate recall looks solved]]: A builds on B’s independent-verification claim by adding a new caveat: per-question verdicts are noisy and reliability is not one axis.

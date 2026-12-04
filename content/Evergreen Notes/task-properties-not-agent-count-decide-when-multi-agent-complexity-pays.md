@@ -7,6 +7,7 @@ inputs: ["notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent
 provenance_urls: ["https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/", "https://blog.anthropic.com/building-effective-agents", "https://arxiv.org/abs/2407.01502", "https://www.media.mit.edu/publications/capable-language-models-can-outgrow-the-benefits-of-collaboration/"]
 refutation_status: "untested"
 answers_questions: ["What evidence should trigger adding complexity over a simple composable pattern in agentic systems — when does framework machinery measurably pay?", "What is the measurable decision boundary for choosing a single well-crafted agent over a specialist swarm?"]
+links: [{"to": "simple-composable-patterns-beat-complex-frameworks", "rel": "extends", "why": "A keeps B’s “add complexity only when it pays” rule but adds a more specific mechanism/scope: baseline capability headroom, decomposability, and tool density determine whether coordination helps."}]
 created: "2026-11-28T08:01:54Z"
 date: "2026-11-28"
 ---
@@ -22,3 +23,12 @@ Task properties, not agent count, decide when multi-agent complexity pays. The M
 ## What this builds on
 
 - [[simple-composable-patterns-beat-complex-frameworks|Simple composable patterns beat complex frameworks]]
+
+## How it relates
+
+- Extends [[simple-composable-patterns-beat-complex-frameworks|Simple composable patterns beat complex frameworks]]: A keeps B’s “add complexity only when it pays” rule but adds a more specific mechanism/scope: baseline capability headroom, decomposability, and tool density determine whether coordination helps.
+
+## Referenced by
+
+- Extended by [[budget-matched-baselines-and-scaffold-accounting-separate-coordination-gains-from|Budget-matched baselines and scaffold accounting separate coordination gains from sampling effects]]: A builds on B's task-property/baseline-strength boundary and adds scaffold accounting, equal-compute baselines, and an audit protocol.
+- Supported by [[single-agent-reasoning-wins-on-matched-budgets-until-context-degrades|Single-agent reasoning wins on matched budgets until context degrades]]: Both notes independently converge on the same boundary: measure the single-agent baseline first and add coordination only under specific task/context conditions.

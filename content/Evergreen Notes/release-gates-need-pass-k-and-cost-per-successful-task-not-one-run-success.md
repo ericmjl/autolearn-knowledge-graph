@@ -7,6 +7,7 @@ inputs: ["notes-on-your-agent-aced-the-task-will-it-do-it-again", "sealed-holdou
 provenance_urls: ["https://huggingface.co/blog/ibm-research/altk-evolve-consistency", "https://levystreet.com/engineering/ai-agent-evaluations/", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
 answers_questions: ["What does pass^k consistency and cost per successful task mean in practice for choosing a release gate?"]
+links: [{"to": "sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest", "rel": "extends", "why": "A builds on B’s real-case/sealed-holdout gate by adding the Pass^k consistency mechanism, the consistency-gap headline, and the diagnostic loop."}]
 created: "2026-12-01T10:01:48Z"
 date: "2026-12-01"
 ---
@@ -25,3 +26,7 @@ The synthesis is a two-axis gate: Mean@k and cost per successful task for afford
 ## What this builds on
 
 - [[sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest|Sealed holdouts and real-case task suites keep agent evals honest]]
+
+## How it relates
+
+- Extends [[sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest|Sealed holdouts and real-case task suites keep agent evals honest]]: A builds on B’s real-case/sealed-holdout gate by adding the Pass^k consistency mechanism, the consistency-gap headline, and the diagnostic loop.

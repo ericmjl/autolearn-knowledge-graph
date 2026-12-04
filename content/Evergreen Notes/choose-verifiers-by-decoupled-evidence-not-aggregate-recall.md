@@ -7,6 +7,7 @@ inputs: ["notes-on-verification-trap-understanding-test-time-selection-failures-
 provenance_urls: ["https://aclanthology.org/2026.emnlp-main.157/", "https://ape.socialcatalystlab.org/verify", "https://www.ai21.com/blog/you-need-a-verifier/", "https://en.wikipedia.org/wiki/Oversight", "https://en.wikipedia.org/wiki/Multi-agent_system", "https://blog.langchain.dev/langgraph-multi-agent-workflows/"]
 refutation_status: "untested"
 answers_questions: ["How should a verifier be chosen when aggregate recall looks solved but per-question lift is brittle?"]
+links: [{"to": "per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved", "rel": "extends", "why": "A builds on B’s per-question brittleness finding and adds the Verification Trap mechanism, premise-blindness, and a decoupled-evidence selection rule."}]
 created: "2026-12-01T08:01:28Z"
 date: "2026-12-01"
 ---
@@ -21,3 +22,7 @@ Aggregate recall over a verifier says almost nothing about which questions it wi
 ## What this builds on
 
 - [[per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved|Per-question verification lift is brittle even when aggregate recall looks solved]]
+
+## How it relates
+
+- Extends [[per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved|Per-question verification lift is brittle even when aggregate recall looks solved]]: A builds on B’s per-question brittleness finding and adds the Verification Trap mechanism, premise-blindness, and a decoupled-evidence selection rule.

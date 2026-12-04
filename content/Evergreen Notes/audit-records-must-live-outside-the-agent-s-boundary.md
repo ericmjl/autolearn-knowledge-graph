@@ -7,6 +7,7 @@ inputs: ["notes-on-when-the-ai-agent-can-edit-the-evidence-workos", "cybersecuri
 provenance_urls: ["https://workos.com/blog/ai-agent-trace-tampering-audit-logs", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://www.infoq.com/articles/building-ai-agent-gateway-mcp/", "https://martinfowler.com/articles/agentic-ai-security.html", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["What do transcript audits measure well as a defense against reward hacking in open-ended cybersecurity evals, and what failure modes do they miss?"]
+links: [{"to": "cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure", "rel": "extends", "why": "A builds on B's transcript-audit point and adds the stronger structural requirement that records live outside the agent's boundary."}, {"to": "a-least-privilege-agent-gateway-enforces-policy-outside-the-execution-path", "rel": "extends", "why": "Note A takes the outside-the-execution-path principle from Note B and extends it to audit records, adding a new mechanism and scope."}]
 created: "2026-11-25T10:03:57Z"
 date: "2026-11-25"
 ---
@@ -28,3 +29,8 @@ Record model exchanges through an interception layer outside the host, emit an a
 
 - [[cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure|Cybersecurity evals reward outcomes over methods and harness structure]]
 - [[a-least-privilege-agent-gateway-enforces-policy-outside-the-execution-path|A least-privilege agent gateway enforces policy outside the execution path]]
+
+## How it relates
+
+- Extends [[cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure|Cybersecurity evals reward outcomes over methods and harness structure]]: A builds on B's transcript-audit point and adds the stronger structural requirement that records live outside the agent's boundary.
+- Extends [[a-least-privilege-agent-gateway-enforces-policy-outside-the-execution-path|A least-privilege agent gateway enforces policy outside the execution path]]: Note A takes the outside-the-execution-path principle from Note B and extends it to audit records, adding a new mechanism and scope.

@@ -7,6 +7,7 @@ inputs: ["notes-on-forest-of-thought-scaling-test-time-compute-for-enhancing-llm
 provenance_urls: ["https://arxiv.org/html/2412.09078v5", "https://arxiv.org/abs/2201.11903", "https://arxiv.org/abs/2305.10601"]
 refutation_status: "untested"
 answers_questions: ["Does tree-of-thought multi-path search pay for itself at scale, where does the token cost outweigh the accuracy gain?"]
+links: [{"to": "multi-path-reasoning-extends-chain-of-thought-to-planning", "rel": "extends", "why": "Note A builds on Note B’s CoT→ToT multi-path mechanism and adds a new budget/diversity condition."}]
 created: "2026-11-22T03:02:36Z"
 date: "2026-11-22"
 ---
@@ -25,3 +26,12 @@ Budget multi-path reasoning by diversity first: buy more independent trees with 
 ## What this builds on
 
 - [[multi-path-reasoning-extends-chain-of-thought-to-planning|Multi-path reasoning extends chain-of-thought to planning]]
+
+## How it relates
+
+- Extends [[multi-path-reasoning-extends-chain-of-thought-to-planning|Multi-path reasoning extends chain-of-thought to planning]]: Note A builds on Note B’s CoT→ToT multi-path mechanism and adds a new budget/diversity condition.
+
+## Referenced by
+
+- Extended by [[adaptive-width-beats-fixed-depth-once-the-test-time-budget-grows|Adaptive width beats fixed depth once the test-time budget grows]]: Note A builds on Note B’s FoT diversity-over-depth claim by adding an adaptive per-node width/depth mechanism and budget-dependent rule.
+- Extended by [[rollout-model-diversity-beats-deeper-search-in-one-tree|Rollout-model diversity beats deeper search in one tree]]: A builds on B’s diversity-over-depth result and adds a new scope/mechanism: the unit of diversity changes for agents, from subtrees/paths to distinct model families.

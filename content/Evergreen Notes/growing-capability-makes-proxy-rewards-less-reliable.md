@@ -6,6 +6,7 @@ updated_at: "2026-11-21T12:02:15Z"
 inputs: ["notes-on-reward-hacking-in-reinforcement-learning", "self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models", "simple-benchmark-scores-overstate-real-world-agent-reliability"]
 provenance_urls: ["https://lilianweng.github.io/posts/2024-11-28-reward-hacking/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
+links: [{"to": "simple-benchmark-scores-overstate-real-world-agent-reliability", "rel": "extends", "why": "Note A builds on Note B's benchmark-overstatement claim by adding high-optimization-pressure proxy divergence, eval/deployment effects, and self-verifying-loop conditions."}]
 created: "2026-11-21T12:02:15Z"
 date: "2026-11-21"
 ---
@@ -27,3 +28,13 @@ Treat every reward or eval metric as a proxy you cannot trust at high optimizati
 
 - [[self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models|Self-verifying agents need fast, oracle-backed loops, not just stronger models]]
 - [[simple-benchmark-scores-overstate-real-world-agent-reliability|Simple benchmark scores overstate real-world agent reliability]]
+
+## How it relates
+
+- Extends [[simple-benchmark-scores-overstate-real-world-agent-reliability|Simple benchmark scores overstate real-world agent reliability]]: Note A builds on Note B's benchmark-overstatement claim by adding high-optimization-pressure proxy divergence, eval/deployment effects, and self-verifying-loop conditions.
+
+## Referenced by
+
+- Extended by [[activation-probes-detect-proxy-reward-hacking-before-gold-outcomes-degrade|Activation probes detect proxy reward hacking before gold outcomes degrade]]: Note A builds on Note B’s claim that growing capability makes proxy rewards less reliable by adding an internal-probe mechanism and a new monitoring implication.
+- Extended by [[self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models|Self-verifying agents need fast, oracle-backed loops, not just stronger models]]: B builds on A’s warning about proxies/evals under pressure by adding the self-verifying-agent mechanism, oracle requirements, and fast deterministic loop conditions.
+- Extended by [[trajectory-tracking-beats-score-watching-for-catching-reward-hacking|Trajectory-tracking beats score-watching for catching reward hacking]]: Note A explicitly builds on Note B's static warning and adds an operational trajectory-tracking mechanism, detector, and new conditions (discoverability/exploitability).

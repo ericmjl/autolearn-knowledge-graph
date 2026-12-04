@@ -25,3 +25,15 @@ Together, the two sources show that grounding is a partial mitigation, not a gua
 ## What this builds on
 
 - None yet.
+
+## Referenced by
+
+- Extended by [[claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context|Claim-level faithfulness is the actionable check that a grounded model used its context]]: Note A takes the grounding note’s partial-mitigation claim and adds a new mechanism/scope: claim-level faithfulness scoring against retrieved context.
+- Extended by [[grounding-alone-cannot-show-which-source-controlled-the-answer|Grounding alone cannot show which source controlled the answer]]: Note A explicitly builds on Note B's known limit of grounding and adds a new diagnostic mechanism (decomposition plus trace perturbation) to determine which source controlled the answer.
+- Extended by [[grounding-cannot-defend-against-poisoned-evidence-built-like-chains|Grounding cannot defend against poisoned evidence built like chains]]: A builds on B's claim that grounding is only partial mitigation by adding the poisoned-evidence mechanism and attack surface.
+- Extended by [[grounding-holds-only-when-every-rag-stage-fails-closed|Grounding holds only when every RAG stage fails closed]]: Note A builds on Note B’s partial-mitigation claim by adding concrete pre-model controls and fail-closed conditions.
+- Extended by [[grounding-improves-when-hallucination-is-scored-per-failure-mode|Grounding improves when hallucination is scored per failure mode]]: Note A builds on Note B's partial-mitigation claim by adding a per-failure-mode scoring mechanism, evaluators, tests, and a regression dataset.
+- Extended by [[hybrid-retrieval-is-the-first-line-defense-against-rag-poisoning|Hybrid retrieval is the first-line defense against RAG poisoning]]: Note A builds on Note B's partial-mitigation claim by adding a concrete adversarial failure mode, a retrieval-layer fix, and a practical recipe.
+- Extended by [[rag-poisoning-is-a-corpus-attack-not-a-model-failure|RAG poisoning is a corpus attack, not a model failure]]: A builds on B’s partial-mitigation limit and adds the poisoning-specific mechanism and data-pipeline defense.
+- Extended by [[sentence-level-judgments-detect-when-grounded-agents-misread-context|Sentence-level judgments detect when grounded agents misread context]]: Note A builds on Note B’s limit of grounding by adding a sentence-level detection layer and a recommendation for checking grounded answers.
+- Extended by [[sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating|Sufficiency gates, not relevance scores, keep grounded agents from hallucinating]]: Note A builds on Note B by adding a sufficiency-gate mechanism that detects the missing-information gap grounding leaves open.

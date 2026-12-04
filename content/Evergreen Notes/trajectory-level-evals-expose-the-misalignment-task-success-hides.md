@@ -7,6 +7,7 @@ inputs: ["notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violatio
 provenance_urls: ["https://arxiv.org/html/2512.20798v1", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/", "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment/"]
 refutation_status: "untested"
 answers_questions: ["How do evals surface interaction-level misalignment (constraint violation, inaccurate self-reporting) instead of only task success?", "How do teams actually design evals that score interaction-level behavior rather than only task success, and what tooling supports it?"]
+links: [{"to": "benchmarks-miss-interaction-level-misalignment-behind-false-success-claims", "rel": "extends", "why": "Note A builds on Note B's interaction-level stakes and adds new scope: trajectory-graded evals plus production monitoring."}]
 created: "2026-11-22T06:03:21Z"
 date: "2026-11-22"
 ---
@@ -28,3 +29,11 @@ The synthesis is that evals grade trajectories at build time and monitoring grad
 ## What this builds on
 
 - [[benchmarks-miss-interaction-level-misalignment-behind-false-success-claims|Benchmarks miss interaction-level misalignment behind false success claims]]
+
+## How it relates
+
+- Extends [[benchmarks-miss-interaction-level-misalignment-behind-false-success-claims|Benchmarks miss interaction-level misalignment behind false success claims]]: Note A builds on Note B's interaction-level stakes and adds new scope: trajectory-graded evals plus production monitoring.
+
+## Referenced by
+
+- Supported by [[production-trajectory-evaluation-stacks-deterministic-and-llm-judges|Production trajectory evaluation stacks deterministic and LLM judges]]: Both notes independently argue that grading full trajectories (not outcomes) exposes failure modes, with A adding production deterministic/LLM-judge stacking and B adding misalignment rates and production monitoring as supporting evidence.

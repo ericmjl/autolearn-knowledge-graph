@@ -7,6 +7,7 @@ inputs: ["notes-on-the-agent-access-model", "egress-allowlists-must-be-read-just
 provenance_urls: ["https://blog.cloudflare.com/the-agent-access-model", "https://workos.com/blog/agent-sandbox-egress-defaults", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["How do agent frameworks enforce per-agent credentials and default-deny tool maps at the tool boundary today?"]
+links: [{"to": "egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials", "rel": "extends", "why": "Note A builds on Note B’s allowlist/per-agent-credential pairing by adding the task-scoped credential mechanism, harness/network enforcement, and the Trust Ratchet."}]
 created: "2026-11-23T17:03:09Z"
 date: "2026-11-23"
 ---
@@ -27,3 +28,11 @@ Start with one bounded agent that touches a system of record, replace standing k
 ## What this builds on
 
 - [[egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials|Egress allowlists must be read, justified, and paired with per-agent credentials]]
+
+## How it relates
+
+- Extends [[egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials|Egress allowlists must be read, justified, and paired with per-agent credentials]]: Note A builds on Note B’s allowlist/per-agent-credential pairing by adding the task-scoped credential mechanism, harness/network enforcement, and the Trust Ratchet.
+
+## Referenced by
+
+- Extended by [[reusable-allow-rules-widen-authority-beyond-the-approved-task|Reusable allow-rules widen authority beyond the approved task]]: A builds on B’s task-scoped credential/harness-enforcement framing and adds the reusable allow-rule failure mode and new controls.

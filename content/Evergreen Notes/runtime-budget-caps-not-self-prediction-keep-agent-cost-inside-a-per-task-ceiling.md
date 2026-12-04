@@ -7,6 +7,7 @@ inputs: ["notes-on-agent-runtime-budget-one-ceiling-retries-included-len-p-van-d
 provenance_urls: ["https://lenvanderhof.com/en/blog/agent-runtime-budget/", "https://arxiv.org/html/2604.22750v3", "https://larsfaye.com/articles/agentic-coding-is-a-trap", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["Should agents get runtime budget caps, or does self-prediction become useful once agents are given realized cost feedback?"]
+links: [{"to": "agents-underestimate-their-own-token-cost-before-execution", "rel": "extends", "why": "A builds on B’s forecasting-failure finding and adds the boundary-enforcement mechanism and per-task ceiling design."}]
 created: "2026-12-03T11:02:49Z"
 date: "2026-12-03"
 ---
@@ -27,3 +28,7 @@ Start one budget per task, keep every attempt inside it, and treat the cap as th
 ## What this builds on
 
 - [[agents-underestimate-their-own-token-cost-before-execution|Agents underestimate their own token cost before execution]]
+
+## How it relates
+
+- Extends [[agents-underestimate-their-own-token-cost-before-execution|Agents underestimate their own token cost before execution]]: A builds on B’s forecasting-failure finding and adds the boundary-enforcement mechanism and per-task ceiling design.

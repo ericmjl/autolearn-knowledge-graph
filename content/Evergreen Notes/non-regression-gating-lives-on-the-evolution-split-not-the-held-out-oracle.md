@@ -7,6 +7,7 @@ inputs: ["notes-on-one-recipe-many-harnesses-what-self-evolution-encodes-across-
 provenance_urls: ["https://arxiv.org/html/2608.10178", "https://arxiv.org/html/2611.23476v1", "https://arxiv.org/html/2607.12227v4", "https://lilianweng.github.io/posts/2026-07-04-harness/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://arxiv.org/html/2607.08124v3"]
 refutation_status: "untested"
 answers_questions: ["Can the non-regression gate in harness evolution work when the held-out oracle is expensive or unavailable, and what substitutes for it?"]
+links: [{"to": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision", "rel": "extends", "why": "A builds on B by adding the evolution-split checkpoint contract and demoting the held-out oracle to a final audit."}]
 created: "2026-12-03T15:02:48Z"
 date: "2026-12-03"
 ---
@@ -27,3 +28,7 @@ Build the selector on the evolution split and treat the held-out oracle as the f
 ## What this builds on
 
 - [[regret-guided-gating-turns-harness-selection-into-a-non-regression-decision|Regret-guided gating turns harness selection into a non-regression decision]]
+
+## How it relates
+
+- Extends [[regret-guided-gating-turns-harness-selection-into-a-non-regression-decision|Regret-guided gating turns harness selection into a non-regression decision]]: A builds on B by adding the evolution-split checkpoint contract and demoting the held-out oracle to a final audit.

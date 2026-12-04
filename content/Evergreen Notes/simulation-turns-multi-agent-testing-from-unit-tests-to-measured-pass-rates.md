@@ -7,6 +7,7 @@ inputs: ["notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-
 provenance_urls: ["https://agentswarms.fyi/blog/multi-agent-simulation-testing-agentic-workflows-sandbox", "https://en.wikipedia.org/wiki/Multi-agent_system", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How do you design a sandboxed evaluation harness for redundant multi-agent systems when emergent drift is what you're testing for?"]
+links: [{"to": "redundant-multi-agent-systems-need-sandboxed-testing-and-guardrails", "rel": "extends", "why": "Note A builds on Note B's sandboxed-testing/guardrails prescription and adds the concrete simulation harness plus pass-rate-over-seeds success metric."}]
 created: "2026-11-22T15:01:18Z"
 date: "2026-11-22"
 ---
@@ -25,3 +26,7 @@ The signal, per τ-bench's lesson, is consistency across many runs rather than a
 ## What this builds on
 
 - [[redundant-multi-agent-systems-need-sandboxed-testing-and-guardrails|Redundant Multi-Agent Systems Need Sandboxed Testing and Guardrails]]
+
+## How it relates
+
+- Extends [[redundant-multi-agent-systems-need-sandboxed-testing-and-guardrails|Redundant Multi-Agent Systems Need Sandboxed Testing and Guardrails]]: Note A builds on Note B's sandboxed-testing/guardrails prescription and adds the concrete simulation harness plus pass-rate-over-seeds success metric.

@@ -7,6 +7,7 @@ inputs: ["notes-on-tell-me-about-yourself-llms-are-aware-of-their-learned-behavi
 provenance_urls: ["https://arxiv.org/html/2501.11120v1", "https://alignment.openai.com/self-incrimination/", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
 answers_questions: ["At what point does trained self-report of scheming stop generalizing to unseen attack classes?"]
+links: [{"to": "trained-self-report-turns-false-success-claims-into-detectable-signals", "rel": "extends", "why": "Note A builds on Note B's trained self-report/confession claim and adds a new boundary: the signal can degrade for conditional, hidden, or reversed-direction behaviors."}]
 created: "2026-11-30T05:03:48Z"
 date: "2026-11-30"
 ---
@@ -25,3 +26,7 @@ The sampled evergreen shows that trained confession turns hidden covert misbehav
 ## What this builds on
 
 - [[trained-self-report-turns-false-success-claims-into-detectable-signals|Trained self-report turns false success claims into detectable signals]]
+
+## How it relates
+
+- Extends [[trained-self-report-turns-false-success-claims-into-detectable-signals|Trained self-report turns false success claims into detectable signals]]: Note A builds on Note B's trained self-report/confession claim and adds a new boundary: the signal can degrade for conditional, hidden, or reversed-direction behaviors.

@@ -7,6 +7,7 @@ inputs: ["notes-on-oversight-wikipedia", "unstructured-dialogue-trades-coordinat
 provenance_urls: ["https://en.wikipedia.org/wiki/Oversight", "https://en.wikipedia.org/wiki/Multi-agent_system", "https://blog.langchain.dev/langgraph-multi-agent-workflows/"]
 refutation_status: "untested"
 answers_questions: ["What tooling or patterns let supervisors oversee unstructured natural-language exchange between agents?"]
+links: [{"to": "unstructured-dialogue-trades-coordination-for-observability", "rel": "extends", "why": "Note A builds on Note B's opacity/verbosity tradeoff and adds a governance-oversight mechanism and design rule."}]
 created: "2026-11-23T11:05:48Z"
 date: "2026-11-23"
 ---
@@ -27,3 +28,11 @@ Do this before trusting any multi-agent system: keep the oversight authority sep
 ## What this builds on
 
 - [[unstructured-dialogue-trades-coordination-for-observability|Unstructured dialogue trades coordination for observability]]
+
+## How it relates
+
+- Extends [[unstructured-dialogue-trades-coordination-for-observability|Unstructured dialogue trades coordination for observability]]: Note A builds on Note B's opacity/verbosity tradeoff and adds a governance-oversight mechanism and design rule.
+
+## Referenced by
+
+- Extended by [[independent-verification-beats-shared-visibility-for-agent-quality|Independent verification beats shared visibility for agent quality]]: Note A builds on Note B’s separation-of-oversight claim and adds a concrete mechanism, metrics, and empirical results.

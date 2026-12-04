@@ -7,6 +7,7 @@ inputs: ["notes-on-more-agents-more-samples-or-more-thinking-untangling-coordina
 provenance_urls: ["https://arxiv.org/html/2611.17610v1", "https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/", "https://blog.anthropic.com/building-effective-agents", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
 answers_questions: ["Does error amplification in multi-agent systems generalize beyond financial reasoning and planning, and how do engineering teams measure task decomposability in practice?"]
+links: [{"to": "task-properties-not-agent-count-decide-when-multi-agent-complexity-pays", "rel": "extends", "why": "A builds on B's task-property/baseline-strength boundary and adds scaffold accounting, equal-compute baselines, and an audit protocol."}]
 created: "2026-11-29T00:04:43Z"
 date: "2026-11-29"
 ---
@@ -21,3 +22,7 @@ Real gains from multi-agent coordination survive only when the baseline receives
 ## What this builds on
 
 - [[task-properties-not-agent-count-decide-when-multi-agent-complexity-pays|Task properties, not agent count, decide when multi-agent complexity pays]]
+
+## How it relates
+
+- Extends [[task-properties-not-agent-count-decide-when-multi-agent-complexity-pays|Task properties, not agent count, decide when multi-agent complexity pays]]: A builds on B's task-property/baseline-strength boundary and adds scaffold accounting, equal-compute baselines, and an audit protocol.

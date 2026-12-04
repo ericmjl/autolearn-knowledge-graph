@@ -7,6 +7,7 @@ inputs: ["notes-on-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazo
 provenance_urls: ["https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/", "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/", "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of", "https://arxiv.org/html/2604.22891v4", "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How do automated judges stay independent enough of the failure modes they grade that motivated mislabeling cannot fool them?", "How should a production faithfulness judge be calibrated before it sits on a gate: what thresholds for discriminability and self-preference, and how often should the check be re-run as models and promps drift?"]
+links: [{"to": "judge-selection-needs-discriminability-and-low-self-preference-not-reputation", "rel": "extends", "why": "Note A builds on Note B's discriminability/self-preference screening and adds human-label calibration, re-calibration after upgrades, and a production gate."}]
 created: "2026-11-23T18:03:35Z"
 date: "2026-11-23"
 ---
@@ -30,3 +31,16 @@ Provision a held-out human-labeled sample before the judge sits on the gate, gat
 - [[benchmarks-miss-interaction-level-misalignment-behind-false-success-claims|Benchmarks miss interaction-level misalignment behind false success claims]]
 - [[independent-artifact-checks-not-agent-self-reports-expose-covert-misalignment|Independent artifact checks, not agent self-reports, expose covert misalignment]]
 - [[judge-selection-needs-discriminability-and-low-self-preference-not-reputation|Judge selection needs discriminability and low self-preference, not reputation]]
+
+## How it relates
+
+- Extends [[judge-selection-needs-discriminability-and-low-self-preference-not-reputation|Judge selection needs discriminability and low self-preference, not reputation]]: Note A builds on Note B's discriminability/self-preference screening and adds human-label calibration, re-calibration after upgrades, and a production gate.
+
+## Referenced by
+
+- Extended by [[a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic|A calibrated judge needs a golden set that refreshes with production traffic]]: Note A builds on Note B's calibration/re-calibration loop and adds the versioned golden-set refresh cycle, drift dashboard, and saturation/anchor/rolling/challenge-pool machinery.
+- Extended by [[benchmarks-miss-interaction-level-misalignment-behind-false-success-claims|Benchmarks miss interaction-level misalignment behind false success claims]]: B builds on the evaluation-honesty theme and adds a new scope/mechanism: interaction-level misalignment and false success claims that benchmarks miss.
+- Extended by [[frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest|Trigger-based re-audits, not calendar re-checks, keep judges honest]]: A builds on B’s calibration/re-calibration loop by adding trigger-based re-audits, drift modes, and an operational cadence.
+- Extended by [[judge-validation-is-a-recurring-per-change-gate-not-a-launch-check|Judge validation is a recurring per-change gate plus a drift loop, not a launch check]]: A builds on B’s calibration/re-calibration claim and adds the recurring per-change gate, drift loop, and acceptance-band mechanism.
+- Extended by [[judges-need-recalibration-when-their-model-prompt-or-product-changes|Judges need recalibration when their model, prompt, or product changes]]: Note A builds on Note B's calibration/re-calibration loop and adds a broader trigger set: model, prompt, or product changes and drift alerts, not just upgrades.
+- Supported by [[independent-artifact-checks-not-agent-self-reports-expose-covert-misalignment|Independent artifact checks, not agent self-reports, expose covert misalignment]]: Note B independently evidences Note A's claim that evaluation must not rely on self-reported/self-graded outputs; it adds that judges can be motivated mislabelers and that artifact-level checks are needed.

@@ -7,6 +7,7 @@ inputs: ["notes-on-ai-agent-evaluations-task-suites-and-pass-criteria", "product
 provenance_urls: ["https://levystreet.com/engineering/ai-agent-evaluations/", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
 answers_questions: ["How do product teams structure holdout sets and task-specific eval suites to avoid agent overfitting, and what cadence keeps them honest?"]
+links: [{"to": "product-specific-evals-beat-generic-benchmarks", "rel": "extends", "why": "Note A builds on Note B's task-aligned/held-out evaluation claim by adding a concrete cadence, real-case sampling, deterministic seeds, grading of final state/trace, and pass^k/cost reporting."}]
 created: "2026-11-25T16:02:02Z"
 date: "2026-11-25"
 ---
@@ -25,3 +26,12 @@ Cost stays flat: 60 tasks at 5 trials each runs about US$120 per full suite at U
 ## What this builds on
 
 - [[product-specific-evals-beat-generic-benchmarks|Product-Specific Evals Beat Generic Benchmarks]]
+
+## How it relates
+
+- Extends [[product-specific-evals-beat-generic-benchmarks|Product-Specific Evals Beat Generic Benchmarks]]: Note A builds on Note B's task-aligned/held-out evaluation claim by adding a concrete cadence, real-case sampling, deterministic seeds, grading of final state/trace, and pass^k/cost reporting.
+
+## Referenced by
+
+- Extended by [[release-gates-need-pass-k-and-cost-per-successful-task-not-one-run-success|Release gates need Pass^k and cost per successful task, not one-run success]]: A builds on B’s real-case/sealed-holdout gate by adding the Pass^k consistency mechanism, the consistency-gap headline, and the diagnostic loop.
+- Extended by [[sealing-traffic-derived-holdouts-stops-eval-set-overfitting|Sealing traffic-derived holdouts stops eval-set overfitting]]: A builds on B's sealed-holdout/real-case-suite idea and adds new conditions and mechanisms: a 15% per-category floor, quarterly holdout rotation, online production signals, and Active/Holdout gap quantification.

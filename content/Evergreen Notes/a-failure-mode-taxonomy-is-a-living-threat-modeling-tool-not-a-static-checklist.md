@@ -7,6 +7,7 @@ inputs: ["notes-on-updating-the-taxonomy-of-failure-modes-in-agentic-ai-systems-
 provenance_urls: ["https://www.microsoft.com/en-us/security/blog/2026/06/04/updating-taxonomy-failure-modes-agentic-ai-systems-year-red-teaming-taught-us/", "https://www.splunk.com/en_us/blog/artificial-intelligence/rag-failure-modes.html", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How should a failure-mode eval taxonomy be refreshed as models and workloads drift?"]
+links: [{"to": "grounding-improves-when-hallucination-is-scored-per-failure-mode", "rel": "extends", "why": "A builds on B’s per-failure-mode scoring/regression-set idea and extends it into a living threat-modeling taxonomy with adversarial/operational stakes."}]
 created: "2026-11-28T06:01:51Z"
 date: "2026-11-28"
 ---
@@ -27,3 +28,7 @@ Take every category and ask whether it can occur in your system, under what cond
 ## What this builds on
 
 - [[grounding-improves-when-hallucination-is-scored-per-failure-mode|Grounding improves when hallucination is scored per failure mode]]
+
+## How it relates
+
+- Extends [[grounding-improves-when-hallucination-is-scored-per-failure-mode|Grounding improves when hallucination is scored per failure mode]]: A builds on B’s per-failure-mode scoring/regression-set idea and extends it into a living threat-modeling taxonomy with adversarial/operational stakes.

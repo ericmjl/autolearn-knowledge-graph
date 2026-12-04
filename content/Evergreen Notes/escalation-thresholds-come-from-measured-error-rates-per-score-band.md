@@ -7,6 +7,7 @@ inputs: ["notes-on-confidence-thresholds-for-model-escalation-routing", "costly-
 provenance_urls: ["https://openrouter.ai/blog/insights/confidence-thresholds-for-model-escalation-routing/", "https://trueiq.si/guides/llm-judge-model", "https://eugeneyan.com/writing/evals/", "https://galileo.ai/blog/llm-evaluation-step-by-step-guide", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
 answers_questions: ["How do production teams set the escalation band for a cheap per-call judge without ground-truth labels at scale?"]
+links: [{"to": "costly-per-call-judges-should-escalate-only-miscalibrated-cases", "rel": "extends", "why": "Note B supplies the cascade/routing mechanism and evidence; Note A builds on it by adding the measured-error-rate-per-band setting, live re-derivation, and per-task-type thresholds."}]
 created: "2026-12-04T03:02:21Z"
 date: "2026-12-04"
 ---
@@ -21,3 +22,7 @@ Escalation thresholds must be set from measured error rates per score band on th
 ## What this builds on
 
 - [[costly-per-call-judges-should-escalate-only-miscalibrated-cases|Costly per-call judges should escalate only miscalibrated cases]]
+
+## How it relates
+
+- Extends [[costly-per-call-judges-should-escalate-only-miscalibrated-cases|Costly per-call judges should escalate only miscalibrated cases]]: Note B supplies the cascade/routing mechanism and evidence; Note A builds on it by adding the measured-error-rate-per-band setting, live re-derivation, and per-task-type thresholds.

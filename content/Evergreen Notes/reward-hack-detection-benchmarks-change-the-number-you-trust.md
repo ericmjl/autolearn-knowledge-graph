@@ -7,6 +7,7 @@ inputs: ["notes-on-benchmarking-reward-hack-detection-in-code-environments-via-c
 provenance_urls: ["https://www.patronus.ai/research/trace", "https://facebookresearch.github.io/RAM/blogs/hackbench/", "https://arxiv.org/html/2606.04923v3", "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["For trajectory monitors, what would ground-truth labeled hack benchmarks need to fix localization?"]
+links: [{"to": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts", "rel": "extends", "why": "Note A builds on Note B’s detection-vs-localization split and adds a new benchmark-design condition/mechanism for the held-back ability."}]
 created: "2026-12-03T05:01:52Z"
 date: "2026-12-03"
 ---
@@ -27,3 +28,7 @@ Report detection numbers as contrastive results with the benign ratio and cluste
 ## What this builds on
 
 - [[trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts|Trajectory monitors catch hack presence but localize it poorly in long rollouts]]
+
+## How it relates
+
+- Extends [[trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts|Trajectory monitors catch hack presence but localize it poorly in long rollouts]]: Note A builds on Note B’s detection-vs-localization split and adds a new benchmark-design condition/mechanism for the held-back ability.

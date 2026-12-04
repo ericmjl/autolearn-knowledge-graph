@@ -7,6 +7,7 @@ inputs: ["notes-on-github-bradduy-wiki-knowledge-compiler-wiki-knowledge-compile
 provenance_urls: ["https://github.com/bradduy/wiki-knowledge-compiler", "https://rohitghumare.com/blog/llm-wiki-v2/", "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation"]
 refutation_status: "untested"
 answers_questions: ["How should retention decay constants be set per fact type in a compiled wiki, and how does confirmation against a new source interact with decay?"]
+links: [{"to": "a-compiled-wiki-needs-a-lifecycle-or-it-fills-with-plausible-noise", "rel": "extends", "why": "Note A builds on Note B’s lifecycle/decay idea by adding concrete per-page-type half-lives and the access/reinforcement reset mechanism."}]
 created: "2026-12-04T10:01:51Z"
 date: "2026-12-04"
 ---
@@ -27,3 +28,7 @@ Set half-lives by page type, wire access and reinforcement as resets, and review
 ## What this builds on
 
 - [[a-compiled-wiki-needs-a-lifecycle-or-it-fills-with-plausible-noise|A compiled wiki needs a lifecycle or it fills with plausible noise]]
+
+## How it relates
+
+- Extends [[a-compiled-wiki-needs-a-lifecycle-or-it-fills-with-plausible-noise|A compiled wiki needs a lifecycle or it fills with plausible noise]]: Note A builds on Note B’s lifecycle/decay idea by adding concrete per-page-type half-lives and the access/reinforcement reset mechanism.

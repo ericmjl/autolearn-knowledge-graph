@@ -7,6 +7,7 @@ inputs: ["notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent
 provenance_urls: ["https://arxiv.org/abs/2601.04170", "https://blog.langchain.dev/langgraph-multi-agent-workflows/", "https://en.wikipedia.org/wiki/Multi-agent_system", "https://arxiv.org/html/2505.24201v1"]
 refutation_status: "untested"
 answers_questions: ["What mechanisms keep multi-agent graphs from drifting into emergent dialects and protocol divergence as agents get stronger?", "How does protocol drift in multi-agent systems get detected or contained in production long-horizon runs?"]
+links: [{"to": "focused-agents-outperform-tool-heavy-monoliths", "rel": "extends", "why": "Note A builds on Note B’s focused-agent/graph-structure claim by adding drift instrumentation and always-on oversight as the stability mechanism."}]
 created: "2026-11-22T14:01:23Z"
 date: "2026-11-22"
 ---
@@ -26,3 +27,11 @@ The combination shows something neither source states alone: stability is not a 
 ## What this builds on
 
 - [[focused-agents-outperform-tool-heavy-monoliths|Focused agents outperform tool-heavy monoliths]]
+
+## How it relates
+
+- Extends [[focused-agents-outperform-tool-heavy-monoliths|Focused agents outperform tool-heavy monoliths]]: Note A builds on Note B’s focused-agent/graph-structure claim by adding drift instrumentation and always-on oversight as the stability mechanism.
+
+## Referenced by
+
+- Extended by [[runtime-action-chain-correlation-catches-intent-drift-per-event-scoring-misses|Runtime action-chain correlation catches intent drift per-event scoring misses]]: A builds on B's multi-agent drift/graph-oversight argument and adds a concrete runtime mechanism and deployment-level scope.

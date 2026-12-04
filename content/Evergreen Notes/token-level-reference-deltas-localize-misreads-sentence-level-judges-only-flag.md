@@ -7,6 +7,7 @@ inputs: ["notes-on-cortex-token-level-hallucination-detection-in-rag-via-compara
 provenance_urls: ["https://arxiv.org/html/2606.31033v1", "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["When does sentence-level grounding judging beat or lose to single-pass answer-level judging for grounded RAG agents?"]
+links: [{"to": "sentence-level-judgments-detect-when-grounded-agents-misread-context", "rel": "extends", "why": "Note A builds on Note B’s sentence-level misread detection by adding token-level localization of ungrounded spans."}]
 created: "2026-11-21T19:03:33Z"
 date: "2026-11-21"
 ---
@@ -27,3 +28,7 @@ Use a token-level reference-delta detector when long-form RAG output mixes faith
 ## What this builds on
 
 - [[sentence-level-judgments-detect-when-grounded-agents-misread-context|Sentence-level judgments detect when grounded agents misread context]]
+
+## How it relates
+
+- Extends [[sentence-level-judgments-detect-when-grounded-agents-misread-context|Sentence-level judgments detect when grounded agents misread context]]: Note A builds on Note B’s sentence-level misread detection by adding token-level localization of ungrounded spans.

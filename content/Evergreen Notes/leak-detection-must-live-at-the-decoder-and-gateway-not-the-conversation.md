@@ -7,6 +7,7 @@ inputs: ["notes-on-stealing-reasoning-traces-from-proprietary-llm-apis-f48808", 
 provenance_urls: ["https://arxiv.org/html/2608.09867v1", "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/", "https://nsfocusglobal.com/ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen-via-cross-model-replay/", "https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/", "https://simonwillison.net/2026/Sep/17/compaction-summaries/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks", "https://openai.com/index/combatting-adversarial-distillation/"]
 refutation_status: "untested"
 answers_questions: ["How do you detect encrypted reasoning leaks through tool-call arguments in production?"]
+links: [{"to": "server-side-binding-controls-close-replayable-encrypted-reasoning", "rel": "extends", "why": "Note A builds on Note B’s binding/fingerprinting defense and adds a new scope: decoder-side, gateway-level, and public-trace leak surfaces beyond the conversation."}]
 created: "2026-11-29T09:03:12Z"
 date: "2026-11-29"
 ---
@@ -25,3 +26,7 @@ In practice this means treating encrypted reasoning as one threat surface across
 ## What this builds on
 
 - [[server-side-binding-controls-close-replayable-encrypted-reasoning|Binding and fingerprinting together close replayable reasoning attacks]]
+
+## How it relates
+
+- Extends [[server-side-binding-controls-close-replayable-encrypted-reasoning|Binding and fingerprinting together close replayable reasoning attacks]]: Note A builds on Note B’s binding/fingerprinting defense and adds a new scope: decoder-side, gateway-level, and public-trace leak surfaces beyond the conversation.

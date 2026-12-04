@@ -7,6 +7,7 @@ inputs: ["notes-on-where-do-deep-research-agents-go-wrong-span-level-error-local
 provenance_urls: ["https://arxiv.org/html/2606.02060", "https://arxiv.org/html/2609.17930v1", "https://sierra.ai/blog/benchmarking-ai-agents", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["How does a first-mistake verifier behave when the first mistake is subtle or spread across steps instead of one decisive error?"]
+links: [{"to": "first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals", "rel": "extends", "why": "A builds on B’s first-mistake localization framing by adding the harder subtle/spread-error case and a claim-centric auditing mechanism."}]
 created: "2026-12-02T04:04:03Z"
 date: "2026-12-02"
 ---
@@ -27,3 +28,11 @@ The evidence is blunt. 97.3% of failed trajectories contain at least one error s
 ## What this builds on
 
 - [[first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals|First-mistake localization is the missing signal in reliability-aware evals]]
+
+## How it relates
+
+- Extends [[first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals|First-mistake localization is the missing signal in reliability-aware evals]]: A builds on B’s first-mistake localization framing by adding the harder subtle/spread-error case and a claim-centric auditing mechanism.
+
+## Referenced by
+
+- Extended by [[claim-ledger-auditing-extends-across-agents-through-the-subagent-report|Claim-ledger auditing extends across agents through the subagent report]]: Note A takes Note B's single-trajectory claim-ledger mechanism and extends it across the delegation boundary, with the subagent report as the auditable unit.

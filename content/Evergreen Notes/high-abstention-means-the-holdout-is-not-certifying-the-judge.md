@@ -7,6 +7,7 @@ inputs: ["notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-eval
 provenance_urls: ["https://arxiv.org/html/2609.12191v1", "https://arxiv.org/html/2611.09291v1", "https://mlflow.org/articles/llm-judge-calibration/", "https://hamel.dev/blog/posts/decision-model-evals/", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
 answers_questions: ["When a recalibrated judge's holdout shows gains but its abstention rate is high, does the recalibration still hold, or does abstention invalidate it?"]
+links: [{"to": "recalibrated-judges-hold-on-current-traffic-the-holdout-cannot-certify-hidden-failures", "rel": "extends", "why": "Note A builds on Note B's holdout/abstention argument and adds a new negative result and re-audit cadence."}]
 created: "2026-12-01T06:01:51Z"
 date: "2026-12-01"
 ---
@@ -25,3 +26,7 @@ When a recalibrated judge's holdout shows gains but abstention runs high, do not
 ## What this builds on
 
 - [[recalibrated-judges-hold-on-current-traffic-the-holdout-cannot-certify-hidden-failures|Recalibrated judges hold on current traffic; the holdout cannot certify hidden failures]]
+
+## How it relates
+
+- Extends [[recalibrated-judges-hold-on-current-traffic-the-holdout-cannot-certify-hidden-failures|Recalibrated judges hold on current traffic; the holdout cannot certify hidden failures]]: Note A builds on Note B's holdout/abstention argument and adds a new negative result and re-audit cadence.

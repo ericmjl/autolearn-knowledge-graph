@@ -7,6 +7,7 @@ inputs: ["notes-on-monitoring-and-discovering-reward-hacking-with-internal-repre
 provenance_urls: ["https://arxiv.org/html/2609.19101v2", "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://www.goodfire.com/research/reward-hacking-activation-monitors"]
 refutation_status: "untested"
 answers_questions: ["What concrete monitoring patterns detect proxy-reward divergence before gold outcomes visibly degrade?", "How do activation probes degrade as models scale and training changes, and do they still fire before gold outcomes degrade?"]
+links: [{"to": "growing-capability-makes-proxy-rewards-less-reliable", "rel": "extends", "why": "Note A builds on Note B’s claim that growing capability makes proxy rewards less reliable by adding an internal-probe mechanism and a new monitoring implication."}]
 created: "2026-11-22T20:02:20Z"
 date: "2026-11-22"
 ---
@@ -26,3 +27,11 @@ The practical implication is an always-on, near-free probe layer that escalates 
 ## What this builds on
 
 - [[growing-capability-makes-proxy-rewards-less-reliable|Growing capability makes proxy rewards less reliable]]
+
+## How it relates
+
+- Extends [[growing-capability-makes-proxy-rewards-less-reliable|Growing capability makes proxy rewards less reliable]]: Note A builds on Note B’s claim that growing capability makes proxy rewards less reliable by adding an internal-probe mechanism and a new monitoring implication.
+
+## Referenced by
+
+- Extended by [[probe-flags-trigger-pauses-and-escalations-in-production-not-just-logs|Probe flags trigger pauses and escalations in production, not just logs]]: Note A builds on Note B's probe-detection claim and adds a new operational scope: flagged probes become enforceable pauses/escalations in production.

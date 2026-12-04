@@ -7,6 +7,7 @@ inputs: ["notes-on-one-shot-dominance-knowledge-poisoning-attack-on-retrieval-au
 provenance_urls: ["https://arxiv.org/html/2505.11548v1", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How does RAG poisoning work and how can an agent detect when retrieved context is insufficient to answer?"]
+links: [{"to": "grounding-reduces-hallucination-but-cannot-eliminate-it", "rel": "extends", "why": "A builds on B's claim that grounding is only partial mitigation by adding the poisoned-evidence mechanism and attack surface."}]
 created: "2026-11-30T09:03:31Z"
 date: "2026-11-30"
 ---
@@ -25,3 +26,11 @@ The practical corollary: judge evidence, not authority. Evaluate the credibility
 ## What this builds on
 
 - [[grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]]
+
+## How it relates
+
+- Extends [[grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]]: A builds on B's claim that grounding is only partial mitigation by adding the poisoned-evidence mechanism and attack surface.
+
+## Referenced by
+
+- Extended by [[provenance-attestation-blocks-forged-retrieval-but-cannot-stop-in-place-insider-edits|Provenance attestation blocks forged retrieval but cannot stop in-place insider edits]]: A adds a new failure condition to the same structural lesson: in-place insider edits bypass ingestion-time provenance checks, extending B's claim that grounding/provenance cannot defend the retrieved channel.

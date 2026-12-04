@@ -7,6 +7,7 @@ inputs: ["notes-on-quantifying-and-mitigating-self-preference-bias-of-llm-judges
 provenance_urls: ["https://arxiv.org/html/2604.22891v4", "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How should you choose and prompt the claim-extraction faithfulness judge, and does it still work when the judge is the same model family as the generator?"]
+links: [{"to": "claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context", "rel": "extends", "why": "A builds on B's claim-level faithfulness mechanism by adding judge discriminability, self-preference bias, and a structured-evaluation fix."}]
 created: "2026-11-29T03:02:24Z"
 date: "2026-11-29"
 ---
@@ -27,3 +28,13 @@ Choosing a faithfulness judge therefore means screening for discriminability fir
 ## What this builds on
 
 - [[claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context|Claim-level faithfulness is the actionable check that a grounded model used its context]]
+
+## How it relates
+
+- Extends [[claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context|Claim-level faithfulness is the actionable check that a grounded model used its context]]: A builds on B's claim-level faithfulness mechanism by adding judge discriminability, self-preference bias, and a structured-evaluation fix.
+
+## Referenced by
+
+- Extended by [[calibrated-judges-not-trusted-ones-keep-evaluation-honest|Judges need calibration against human labels and re-calibration after upgrades]]: Note A builds on Note B's discriminability/self-preference screening and adds human-label calibration, re-calibration after upgrades, and a production gate.
+- Extended by [[faithfulness-judges-inflate-familiar-outputs-regardless-of-which-model-wrote-them|Faithfulness judges inflate familiar outputs regardless of which model wrote them]]: Note A builds on Note B’s discriminability/self-preference screening by adding the perplexity/familiarity mechanism and a familiarity probe.
+- Extended by [[judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument|Judge bias audits convert a biased oracle into a calibrated instrument]]: Note A builds on Note B’s discriminability/self-preference judge-selection claim and adds run-time audit gates, drift, and production protocol.

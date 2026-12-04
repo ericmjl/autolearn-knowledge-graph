@@ -25,3 +25,8 @@ In "ReAct: Synergizing Reasoning and Acting in Language Models," this interleavi
 ## What this builds on
 
 - None yet.
+
+## Referenced by
+
+- Extended by [[adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination|Adaptive interleaved retrieval beats static CoT on context-dependent discrimination]]: Note A explicitly builds on Note B's ReAct/external-grounding evidence and adds a new setting/scope: current strong models on a context-dependent task.
+- Extended by [[software-agents-are-autonomous-goal-directed-entities-acting-on-their-environment|Software agents are autonomous goal-directed entities acting on their environment]]: A builds on B's external-grounding mechanism and adds the loop/freshness design stance for autonomous agents.

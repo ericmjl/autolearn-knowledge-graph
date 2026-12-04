@@ -7,6 +7,7 @@ inputs: ["notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-fail
 provenance_urls: ["https://dev.to/opsveritas/your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts-1nc2", "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
 answers_questions: ["How do teams detect and alert on zero-effect success, where an agent reports done having changed nothing?"]
+links: [{"to": "green-exit-codes-certify-nothing-so-verify-the-artifact", "rel": "extends", "why": "Note A builds on Note B's artifact-verification rule by adding the token-count/content-length tripwire as a complementary layer."}]
 created: "2026-12-02T08:02:48Z"
 date: "2026-12-02"
 ---
@@ -25,3 +26,7 @@ The synthesis is concrete. Log output token count as a metric on every response,
 ## What this builds on
 
 - [[green-exit-codes-certify-nothing-so-verify-the-artifact|Green exit codes certify nothing, so verify the artifact]]
+
+## How it relates
+
+- Extends [[green-exit-codes-certify-nothing-so-verify-the-artifact|Green exit codes certify nothing, so verify the artifact]]: Note A builds on Note B's artifact-verification rule by adding the token-count/content-length tripwire as a complementary layer.

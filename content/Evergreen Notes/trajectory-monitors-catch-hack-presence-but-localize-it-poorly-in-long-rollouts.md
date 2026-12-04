@@ -7,6 +7,7 @@ inputs: ["notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autorese
 provenance_urls: ["https://facebookresearch.github.io/RAM/blogs/hackbench/", "https://arxiv.org/html/2606.04923v3", "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["How does trajectory-based reward hacking detection hold up in production multi-turn agent sessions, where rollouts are long, partial, and proxies drift?"]
+links: [{"to": "trajectory-tracking-beats-score-watching-for-catching-reward-hacking", "rel": "extends", "why": "A builds on B’s trajectory-tracking claim by adding the localization/reliability ceiling and the need for multiple independent detectors."}]
 created: "2026-11-30T06:03:02Z"
 date: "2026-11-30"
 ---
@@ -27,3 +28,12 @@ Test evals by trajectory, but budget for the fact that precision-localizing moni
 ## What this builds on
 
 - [[trajectory-tracking-beats-score-watching-for-catching-reward-hacking|Trajectory-tracking beats score-watching for catching reward hacking]]
+
+## How it relates
+
+- Extends [[trajectory-tracking-beats-score-watching-for-catching-reward-hacking|Trajectory-tracking beats score-watching for catching reward hacking]]: A builds on B’s trajectory-tracking claim by adding the localization/reliability ceiling and the need for multiple independent detectors.
+
+## Referenced by
+
+- Extended by [[chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent|Chain-of-thought monitoring catches hack presence, but training against it hides the intent]]: Note A builds on Note B’s trajectory-monitoring finding by adding CoT monitoring as a separate presence detector and a new fragility constraint.
+- Extended by [[reward-hack-detection-benchmarks-change-the-number-you-trust|Reward-hack detection benchmarks change the number you trust]]: Note A builds on Note B’s detection-vs-localization split and adds a new benchmark-design condition/mechanism for the held-back ability.

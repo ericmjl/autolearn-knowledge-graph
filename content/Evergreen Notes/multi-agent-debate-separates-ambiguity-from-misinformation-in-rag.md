@@ -7,6 +7,7 @@ inputs: ["notes-on-retrieval-augmented-generation-with-conflicting-evidence", "r
 provenance_urls: ["https://www.alphaxiv.org/abs/2504.13079", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://arxiv.org/abs/2005.11401"]
 refutation_status: "untested"
 answers_questions: ["How do agents detect conflicting or outdated retrieved sources in RAG, and does grounding ever substitute for verification of the retrieved documents?"]
+links: [{"to": "rag-grounds-generation-but-does-not-eliminate-factual-errors", "rel": "extends", "why": "Note A builds on Note B’s claim that grounding does not eliminate factual errors by adding a specific mechanism (multi-agent debate) and benchmark evidence for separating ambiguity from misinformation."}]
 created: "2026-11-29T08:01:47Z"
 date: "2026-11-29"
 ---
@@ -25,3 +26,12 @@ Rag does not verify the retrieved documents; it only retrieves them. MADAM-RAG a
 ## What this builds on
 
 - [[rag-grounds-generation-but-does-not-eliminate-factual-errors|RAG grounds generation but does not eliminate factual errors]]
+
+## How it relates
+
+- Extends [[rag-grounds-generation-but-does-not-eliminate-factual-errors|RAG grounds generation but does not eliminate factual errors]]: Note A builds on Note B’s claim that grounding does not eliminate factual errors by adding a specific mechanism (multi-agent debate) and benchmark evidence for separating ambiguity from misinformation.
+
+## Referenced by
+
+- Extended by [[debate-on-contested-questions-manufactures-agreement-instead-of-truth|Debate on contested questions manufactures agreement instead of truth]]: A builds on B’s claim that adjudication is a separate layer and adds a stronger prescription: unstructured debate manufactures false consensus, so contested domains need forced friction and a contestable output map rather than a verdict.
+- Extended by [[multi-agent-debate-amplifies-latent-hazards-unless-arbitration-anchors-on-evidence-first|Multi-agent debate amplifies latent hazards unless arbitration anchors on evidence first]]: Note A builds on Note B's claim about debate separating ambiguity from misinformation and adds a new condition/mechanism: debate can amplify latent hazards unless arbitration anchors on evidence first.

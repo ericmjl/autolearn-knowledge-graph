@@ -7,6 +7,7 @@ inputs: ["notes-on-building-a-least-privilege-ai-agent-gateway-for-infrastructur
 provenance_urls: ["https://www.infoq.com/articles/building-ai-agent-gateway-mcp/", "https://martinfowler.com/articles/agentic-ai-security.html", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["What does a staged MCP workflow with per-stage least privilege look like in deployed practice?"]
+links: [{"to": "stage-mcp-agent-work-so-no-stage-holds-all-three-trifecta-factors", "rel": "extends", "why": "Note A builds on Note B’s staging idea by adding gateway enforcement, policy-as-code, SLOs, and enterprise controls."}]
 created: "2026-11-25T06:02:20Z"
 date: "2026-11-25"
 ---
@@ -21,3 +22,11 @@ A least-privilege agent gateway moves governance outside the execution path so a
 ## What this builds on
 
 - [[stage-mcp-agent-work-so-no-stage-holds-all-three-trifecta-factors|Stage MCP agent work so no stage holds all three trifecta factors]]
+
+## How it relates
+
+- Extends [[stage-mcp-agent-work-so-no-stage-holds-all-three-trifecta-factors|Stage MCP agent work so no stage holds all three trifecta factors]]: Note A builds on Note B’s staging idea by adding gateway enforcement, policy-as-code, SLOs, and enterprise controls.
+
+## Referenced by
+
+- Extended by [[audit-records-must-live-outside-the-agent-s-boundary|Audit records must live outside the agent's boundary]]: Note A takes the outside-the-execution-path principle from Note B and extends it to audit records, adding a new mechanism and scope.

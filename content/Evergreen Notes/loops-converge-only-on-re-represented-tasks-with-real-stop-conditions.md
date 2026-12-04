@@ -7,6 +7,7 @@ inputs: ["notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andree
 provenance_urls: ["https://a16z.com/knowing-when-to-stop-the-art-of-making-a-loop-converge/", "https://blog.anthropic.com/building-effective-agents", "https://x.com/karpathy/status/2015883857489522876"]
 refutation_status: "untested"
 answers_questions: ["How do teams write machine-checkable success criteria for agents instead of imperative step lists?"]
+links: [{"to": "workflows-encode-fixed-paths-agents-need-declarative-criteria", "rel": "extends", "why": "Note A builds on Note B's declarative-criteria/target framing and adds the required contents of that target, the verifier-proxy gap, the editability axis, and stopping as infrastructure."}]
 created: "2026-12-04T08:04:17Z"
 date: "2026-12-04"
 ---
@@ -27,3 +28,7 @@ Stopping is an infrastructure problem, not a prompting trick. Returns are logari
 ## What this builds on
 
 - [[workflows-encode-fixed-paths-agents-need-declarative-criteria|Workflows encode fixed paths; agents need declarative criteria]]
+
+## How it relates
+
+- Extends [[workflows-encode-fixed-paths-agents-need-declarative-criteria|Workflows encode fixed paths; agents need declarative criteria]]: Note A builds on Note B's declarative-criteria/target framing and adds the required contents of that target, the verifier-proxy gap, the editability axis, and stopping as infrastructure.

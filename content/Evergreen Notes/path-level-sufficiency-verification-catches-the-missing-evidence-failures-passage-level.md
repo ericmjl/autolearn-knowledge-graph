@@ -7,6 +7,7 @@ inputs: ["notes-on-grasp-query-adaptive-graph-retrieval-framework-with-cross-att
 provenance_urls: ["https://arxiv.org/html/2611.19441v1", "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model", "https://en.wikipedia.org/wiki/Rag"]
 refutation_status: "untested"
 answers_questions: ["How do sufficiency gates behave on multi-hop questions where no single passage carries a definitive answer?"]
+links: [{"to": "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating", "rel": "extends", "why": "Note A builds on the passage-level sufficiency-gate idea and adds a path-level verification mechanism, scope, and limits."}, {"to": "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval", "rel": "extends", "why": "Note A builds on Note B’s union-level passage gate by moving the same sufficiency problem to the assembled path and adding GRASP’s verification mechanism and limits."}]
 created: "2026-11-28T15:03:53Z"
 date: "2026-11-28"
 ---
@@ -26,3 +27,8 @@ The mechanism is the watchpoint: the structural proxy that trains the classifier
 
 - [[sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating|Sufficiency gates, not relevance scores, keep grounded agents from hallucinating]]
 - [[passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval|Passage-level sufficiency gates under-detect in multi-hop retrieval]]
+
+## How it relates
+
+- Extends [[sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating|Sufficiency gates, not relevance scores, keep grounded agents from hallucinating]]: Note A builds on the passage-level sufficiency-gate idea and adds a path-level verification mechanism, scope, and limits.
+- Extends [[passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval|Passage-level sufficiency gates under-detect in multi-hop retrieval]]: Note A builds on Note B’s union-level passage gate by moving the same sufficiency problem to the assembled path and adding GRASP’s verification mechanism and limits.

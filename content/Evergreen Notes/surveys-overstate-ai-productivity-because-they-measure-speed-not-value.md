@@ -7,6 +7,7 @@ inputs: ["notes-on-measuring-the-self-reported-impact-of-early-2026-ai-on-techni
 provenance_urls: ["https://metr.org/blog/2026-05-11-ai-usage-survey/", "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/", "https://www.anthropic.com/research/AI-assistance-coding-skills", "https://larsfaye.com/articles/agentic-coding-is-a-trap", "https://x.com/karpathy/status/2015883857489522876"]
 refutation_status: "untested"
 answers_questions: ["Does the AI productivity gap for experienced engineers hold for frontier models released after the METR trial, and what interventions close it?"]
+links: [{"to": "ai-helps-juniors-on-familiar-work-slows-experienced-engineers", "rel": "extends", "why": "Note A builds on Note B’s junior/expert setting-dependence finding and adds the survey/value/decision-maker synthesis and broader metric recommendation."}]
 created: "2026-12-01T09:02:01Z"
 date: "2026-12-01"
 ---
@@ -25,3 +26,7 @@ The synthesis point none of the inputs says alone: perceived uplift and realized
 ## What this builds on
 
 - [[ai-helps-juniors-on-familiar-work-slows-experienced-engineers|AI helps juniors on familiar work, slows experienced engineers]]
+
+## How it relates
+
+- Extends [[ai-helps-juniors-on-familiar-work-slows-experienced-engineers|AI helps juniors on familiar work, slows experienced engineers]]: Note A builds on Note B’s junior/expert setting-dependence finding and adds the survey/value/decision-maker synthesis and broader metric recommendation.

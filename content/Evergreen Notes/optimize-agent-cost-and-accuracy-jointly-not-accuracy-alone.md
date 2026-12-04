@@ -29,3 +29,7 @@ Start with a retry or escalate baseline, measure accuracy per dollar rather than
 ## What this builds on
 
 - None yet.
+
+## Referenced by
+
+- Extended by [[eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier|Eval-driven model routing keeps agents on the cost-accuracy frontier]]: Note A builds on Note B's joint cost/accuracy framing by adding the eval suite as the decision layer and concrete routing strategies.

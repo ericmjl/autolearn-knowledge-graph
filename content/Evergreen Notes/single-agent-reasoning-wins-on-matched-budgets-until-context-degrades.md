@@ -7,6 +7,7 @@ inputs: ["notes-on-single-agent-llms-outperform-multi-agent-systems-on-multi-hop
 provenance_urls: ["https://arxiv.org/html/2604.02460v1", "https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/", "https://blog.anthropic.com/building-effective-agents", "https://arxiv.org/abs/2407.01502", "https://www.media.mit.edu/publications/capable-language-models-can-outgrow-the-benefits-of-collaboration/"]
 refutation_status: "untested"
 answers_questions: ["How do practitioners measure the single-agent baseline capability-saturation threshold in practice, and when should a team add coordination?"]
+links: [{"to": "task-properties-not-agent-count-decide-when-multi-agent-complexity-pays", "rel": "supports", "why": "Both notes independently converge on the same boundary: measure the single-agent baseline first and add coordination only under specific task/context conditions."}]
 created: "2026-11-29T02:02:07Z"
 date: "2026-11-29"
 ---
@@ -21,3 +22,7 @@ A single-agent system beats multi-agent coordination on matched thinking-token b
 ## What this builds on
 
 - [[task-properties-not-agent-count-decide-when-multi-agent-complexity-pays|Task properties, not agent count, decide when multi-agent complexity pays]]
+
+## How it relates
+
+- Supports [[task-properties-not-agent-count-decide-when-multi-agent-complexity-pays|Task properties, not agent count, decide when multi-agent complexity pays]]: Both notes independently converge on the same boundary: measure the single-agent baseline first and add coordination only under specific task/context conditions.

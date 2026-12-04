@@ -7,6 +7,7 @@ inputs: ["notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guid
 provenance_urls: ["https://arxiv.org/html/2611.23476v1", "https://arxiv.org/html/2607.12227v4", "https://lilianweng.github.io/posts/2026-07-04-harness/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://arxiv.org/html/2607.08124v3"]
 refutation_status: "untested"
 answers_questions: ["How does the judge-vs-oracle selection regret in harness evolution (50.0% judge vs 64.0%/70.0% oracle) translate into a concrete selection method?"]
+links: [{"to": "harness-evolution-pays-off-only-with-a-dense-held-out-oracle", "rel": "extends", "why": "Note A builds on Note B's held-out-oracle/dense-trace framing and adds a concrete regret-guided gating mechanism and results."}]
 created: "2026-11-26T04:03:51Z"
 date: "2026-11-26"
 ---
@@ -27,3 +28,11 @@ Build the selector before you tune the harness: run paired-regret analysis on a 
 ## What this builds on
 
 - [[harness-evolution-pays-off-only-with-a-dense-held-out-oracle|Harness evolution adapts on dense execution traces, gated by held-out oracles]]
+
+## How it relates
+
+- Extends [[harness-evolution-pays-off-only-with-a-dense-held-out-oracle|Harness evolution adapts on dense execution traces, gated by held-out oracles]]: Note A builds on Note B's held-out-oracle/dense-trace framing and adds a concrete regret-guided gating mechanism and results.
+
+## Referenced by
+
+- Extended by [[non-regression-gating-lives-on-the-evolution-split-not-the-held-out-oracle|Non-regression gating lives on the evolution split, not the held-out oracle]]: A builds on B by adding the evolution-split checkpoint contract and demoting the held-out oracle to a final audit.

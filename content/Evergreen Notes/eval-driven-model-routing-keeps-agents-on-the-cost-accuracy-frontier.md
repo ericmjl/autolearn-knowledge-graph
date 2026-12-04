@@ -7,6 +7,7 @@ inputs: ["notes-on-model-routing-as-an-eval-problem-mercor-enterprise", "optimiz
 provenance_urls: ["https://www.mercor.com/blog/mercor-model-routing-eval-problem/", "https://arxiv.org/abs/2407.01502", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["What optimization methods do practitioners use to find the cost-accuracy Pareto frontier for agent workloads?"]
+links: [{"to": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone", "rel": "extends", "why": "Note A builds on Note B's joint cost/accuracy framing by adding the eval suite as the decision layer and concrete routing strategies."}, {"to": "eval-suites-stay-honest-when-production-failures-feed-back-into-them", "rel": "extends", "why": "Note B builds on the eval-suite idea and adds a new scope: routing/model-selection decisions judged against that suite for cost-accuracy."}]
 created: "2026-11-27T07:03:09Z"
 date: "2026-11-27"
 ---
@@ -27,3 +28,8 @@ Build the eval suite first: the verifiers need the production workload's tasks, 
 ## What this builds on
 
 - [[optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone|Optimize agent cost and accuracy jointly, not accuracy alone]]
+
+## How it relates
+
+- Extends [[optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone|Optimize agent cost and accuracy jointly, not accuracy alone]]: Note A builds on Note B's joint cost/accuracy framing by adding the eval suite as the decision layer and concrete routing strategies.
+- Extends [[eval-suites-stay-honest-when-production-failures-feed-back-into-them|Eval suites stay honest when production failures feed back into them]]: Note B builds on the eval-suite idea and adds a new scope: routing/model-selection decisions judged against that suite for cost-accuracy.

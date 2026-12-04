@@ -7,6 +7,7 @@ inputs: ["notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly
 provenance_urls: ["https://www.csoonline.com/article/4240662/openais-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed.html", "https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/", "https://simonwillison.net/2026/Sep/17/compaction-summaries/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://xint.io/blog/compaction-smuggling-reasoning-traces"]
 refutation_status: "untested"
 answers_questions: ["What concrete mitigations do providers and clients adopt after replayable encrypted reasoning traces are shown to cross models and sessions?", "What server-side or client-side fixes do providers ship after shared-key reasoning block decryption is demonstrated?"]
+links: [{"to": "encrypted-reasoning-traces-replay-as-trusted-state-across-sessions", "rel": "extends", "why": "A builds on B’s replay/trust-gap mechanism and adds the compaction-smuggling channel and operational details."}]
 created: "2026-11-23T02:01:43Z"
 date: "2026-11-23"
 ---
@@ -26,3 +27,11 @@ The takeaway from the Xint disclosure: any server-side step that reads decrypted
 ## What this builds on
 
 - [[encrypted-reasoning-traces-replay-as-trusted-state-across-sessions|Encrypted reasoning traces replay as trusted state across sessions]]
+
+## How it relates
+
+- Extends [[encrypted-reasoning-traces-replay-as-trusted-state-across-sessions|Encrypted reasoning traces replay as trusted state across sessions]]: A builds on B’s replay/trust-gap mechanism and adds the compaction-smuggling channel and operational details.
+
+## Referenced by
+
+- Extended by [[reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants|Reasoning safeguards are per-call boundary checks, not class-level invariants]]: Note A builds on Note B’s attack-side observation by adding the per-call boundary-check/class-invariant framing and broader containment model.

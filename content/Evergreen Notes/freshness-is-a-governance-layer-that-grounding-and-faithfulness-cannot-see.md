@@ -7,6 +7,7 @@ inputs: ["notes-on-llm-knowledge-base-freshness-scoring-metrics-and-framework", 
 provenance_urls: ["https://atlan.com/know/llm-knowledge-base-freshness-scoring/", "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model", "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"]
 refutation_status: "untested"
 answers_questions: ["What mechanisms exist today to keep retrieved or compiled knowledge current (provenance, world-knowledge updating), and do they transfer from RAG to a compiled wiki?"]
+links: [{"to": "claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context", "rel": "extends", "why": "A explicitly takes the grounding/faithfulness framing and adds a temporal freshness layer that those checks cannot see."}, {"to": "compiled-wiki-trades-per-query-retrieval-for-persistent-knowledge", "rel": "extends", "why": "Note A builds directly on Note B's compiled-wiki framing and adds a new governance/freshness condition and mechanism that the wiki's lint pass cannot provide."}]
 created: "2026-11-23T22:02:37Z"
 date: "2026-11-23"
 ---
@@ -28,3 +29,8 @@ Start with a last_verified timestamp, an owner, and a staleness threshold for ev
 
 - [[claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context|Claim-level faithfulness is the actionable check that a grounded model used its context]]
 - [[compiled-wiki-trades-per-query-retrieval-for-persistent-knowledge|Compiled wiki trades per-query retrieval for persistent knowledge]]
+
+## How it relates
+
+- Extends [[claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context|Claim-level faithfulness is the actionable check that a grounded model used its context]]: A explicitly takes the grounding/faithfulness framing and adds a temporal freshness layer that those checks cannot see.
+- Extends [[compiled-wiki-trades-per-query-retrieval-for-persistent-knowledge|Compiled wiki trades per-query retrieval for persistent knowledge]]: Note A builds directly on Note B's compiled-wiki framing and adds a new governance/freshness condition and mechanism that the wiki's lint pass cannot provide.

@@ -7,6 +7,7 @@ inputs: ["notes-on-proof-or-stop-don-t-trust-the-agent-trust-the-evidence-loop-e
 provenance_urls: ["https://arxiv.org/html/2607.14890v1", "https://makeyouragent.ai/blog/stop-flaky-ai-agent-evals-release-gates", "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["How do teams implement paired-trial release gates with heterogeneous graders and fixtures, and what does a tamper-evident evidence receipt contain?"]
+links: [{"to": "repeated-paired-trials-beat-single-run-release-gates", "rel": "extends", "why": "A builds on B’s paired-trial design and adds the fresh state-bound receipt/evidence-binding layer."}]
 created: "2026-11-28T02:03:20Z"
 date: "2026-11-28"
 ---
@@ -25,3 +26,7 @@ What this rules out is convergence of two tempting shortcuts: adding another ret
 ## What this builds on
 
 - [[repeated-paired-trials-beat-single-run-release-gates|Repeated paired trials beat single-run release gates]]
+
+## How it relates
+
+- Extends [[repeated-paired-trials-beat-single-run-release-gates|Repeated paired trials beat single-run release gates]]: A builds on B’s paired-trial design and adds the fresh state-bound receipt/evidence-binding layer.

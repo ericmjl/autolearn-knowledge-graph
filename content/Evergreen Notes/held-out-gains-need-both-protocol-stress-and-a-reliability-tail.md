@@ -7,6 +7,7 @@ inputs: ["notes-on-beyond-prompts-measuring-and-optimizing-llm-tool-agent-harnes
 provenance_urls: ["https://arxiv.org/html/2609.05736v2", "https://arxiv.org/abs/2609.18366", "https://arxiv.org/html/2607.12227v4", "https://lilianweng.github.io/posts/2026-07-04-harness/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["How do harness-evolution methods like CHASE systematically generate protocol perturbations that preserve task semantics, and does the approach help when a benchmark has no known shortcuts?"]
+links: [{"to": "held-out-tasks-still-share-one-protocol-so-harness-gains-need-protocol-stress-tests", "rel": "extends", "why": "A builds on B's protocol-stress blind spot and adds a second selection/reliability-tail axis."}]
 created: "2026-11-23T13:03:34Z"
 date: "2026-11-23"
 ---
@@ -25,3 +26,7 @@ The synthesis is a two-axis gate for harness claims. First, perturb the protocol
 ## What this builds on
 
 - [[held-out-tasks-still-share-one-protocol-so-harness-gains-need-protocol-stress-tests|Held-out tasks still share one protocol, so harness gains need protocol stress-tests]]
+
+## How it relates
+
+- Extends [[held-out-tasks-still-share-one-protocol-so-harness-gains-need-protocol-stress-tests|Held-out tasks still share one protocol, so harness gains need protocol stress-tests]]: A builds on B's protocol-stress blind spot and adds a second selection/reliability-tail axis.

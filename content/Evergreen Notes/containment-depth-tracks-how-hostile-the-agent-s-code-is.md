@@ -7,6 +7,7 @@ inputs: ["notes-on-how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-
 provenance_urls: ["https://dev.to/aiagentengineering/how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies-14pk", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["What concrete sandbox controls (gVisor, Firecracker, network egress filtering, read-only mounts) make unattended coding agents safe, and how do they compare?"]
+links: [{"to": "safety-classifiers-fail-unattended-agents-need-a-real-sandbox", "rel": "extends", "why": "Note A builds on Note B's classifier-failure evidence and adds the structural containment ladder, selection questions, and operational constraints."}]
 created: "2026-12-03T19:03:28Z"
 date: "2026-12-03"
 ---
@@ -21,3 +22,7 @@ Containment depth should track how hostile the agent's code is, because no class
 ## What this builds on
 
 - [[safety-classifiers-fail-unattended-agents-need-a-real-sandbox|Safety classifiers fail; unattended agents need a real sandbox]]
+
+## How it relates
+
+- Extends [[safety-classifiers-fail-unattended-agents-need-a-real-sandbox|Safety classifiers fail; unattended agents need a real sandbox]]: Note A builds on Note B's classifier-failure evidence and adds the structural containment ladder, selection questions, and operational constraints.

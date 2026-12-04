@@ -7,6 +7,7 @@ inputs: ["notes-on-question-decomposition-for-retrieval-augmented-generation", "
 provenance_urls: ["https://arxiv.org/html/2507.00355v1", "https://arxiv.org/html/2605.14473v4", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["Does CDD-style decomposition transfer beyond synthetic stress tests to real-world grounded answers?"]
+links: [{"to": "grounding-alone-cannot-show-which-source-controlled-the-answer", "rel": "extends", "why": "A builds on B’s decompose-then-filter framing and adds a new condition/scope: real-RAG coverage only works when paired with a precision filter/reranker."}]
 created: "2026-11-29T16:04:53Z"
 date: "2026-11-29"
 ---
@@ -27,3 +28,7 @@ Decompose only questions whose evidence is genuinely multi-hop, always re-rank a
 ## What this builds on
 
 - [[grounding-alone-cannot-show-which-source-controlled-the-answer|Grounding alone cannot show which source controlled the answer]]
+
+## How it relates
+
+- Extends [[grounding-alone-cannot-show-which-source-controlled-the-answer|Grounding alone cannot show which source controlled the answer]]: A builds on B’s decompose-then-filter framing and adds a new condition/scope: real-RAG coverage only works when paired with a precision filter/reranker.

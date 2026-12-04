@@ -7,6 +7,7 @@ inputs: ["notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection", 
 provenance_urls: ["https://arxiv.org/html/2610.10947v1", "https://arxiv.org/html/2606.04923v3", "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["How do you validate and calibrate a trajectory-tracking reward-hacking detector, and what are its false positive and false negative rates at scale?"]
+links: [{"to": "trajectory-tracking-beats-score-watching-for-catching-reward-hacking", "rel": "extends", "why": "Note A builds on Note B’s temporal-contrast trajectory-tracking idea and adds source stratification, false-positive rates, and post-training/representation re-verification."}]
 created: "2026-12-01T01:03:19Z"
 date: "2026-12-01"
 ---
@@ -27,3 +28,11 @@ The practical rule: do not ship a monitor on a pooled score. Stratify by source 
 ## What this builds on
 
 - [[trajectory-tracking-beats-score-watching-for-catching-reward-hacking|Trajectory-tracking beats score-watching for catching reward hacking]]
+
+## How it relates
+
+- Extends [[trajectory-tracking-beats-score-watching-for-catching-reward-hacking|Trajectory-tracking beats score-watching for catching reward hacking]]: Note A builds on Note B’s temporal-contrast trajectory-tracking idea and adds source stratification, false-positive rates, and post-training/representation re-verification.
+
+## Referenced by
+
+- Extended by [[prepare-the-reward-hacking-monitor-before-the-update-not-after|Prepare the reward-hacking monitor before the update, not after]]: Note A builds on Note B’s stratified-validation requirement and adds a pre-update, fixed-monitor preparation path plus an earlier behavioral tripwire.

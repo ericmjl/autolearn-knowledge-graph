@@ -7,6 +7,7 @@ inputs: ["notes-on-evaluating-llms-in-production-from-drift-detection-to-continu
 provenance_urls: ["https://wandb.ai/site/articles/evaluating-llms-in-production/", "https://mlflow.org/articles/judge-consistency-llm/", "https://arxiv.org/html/2606.19544v1", "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model", "https://mlflow.org/articles/continuous-llm-evaluation/", "https://arxiv.org/html/2608.18300v3", "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/", "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"]
 refutation_status: "untested"
 answers_questions: ["How do teams detect and repair judge drift when the model or prompt shifts after launch?"]
+links: [{"to": "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check", "rel": "extends", "why": "Note A builds on Note B’s recurring gate/drift-loop lifecycle and adds the component-trace and strategic-sampling detection/repair layer."}, {"to": "judge-calibration-re-baselines-on-judge-change-task-mix-shift-or-slice-failure", "rel": "supports", "why": "B gives the mechanism/evidence that judge changes shift scoring behavior before aggregate metrics move, supporting A’s event-driven re-baseline and drift-signal gating."}]
 created: "2026-11-27T03:02:03Z"
 date: "2026-11-27"
 ---
@@ -25,3 +26,8 @@ Read the component metrics, not the average: per-query token counts, relevance s
 ## What this builds on
 
 - [[judge-validation-is-a-recurring-per-change-gate-not-a-launch-check|Judge validation is a recurring per-change gate plus a drift loop, not a launch check]]
+
+## How it relates
+
+- Extends [[judge-validation-is-a-recurring-per-change-gate-not-a-launch-check|Judge validation is a recurring per-change gate plus a drift loop, not a launch check]]: Note A builds on Note B’s recurring gate/drift-loop lifecycle and adds the component-trace and strategic-sampling detection/repair layer.
+- Supports [[judge-calibration-re-baselines-on-judge-change-task-mix-shift-or-slice-failure|Judge calibration re-baselines on judge change, task-mix shift, or slice failure]]: B gives the mechanism/evidence that judge changes shift scoring behavior before aggregate metrics move, supporting A’s event-driven re-baseline and drift-signal gating.

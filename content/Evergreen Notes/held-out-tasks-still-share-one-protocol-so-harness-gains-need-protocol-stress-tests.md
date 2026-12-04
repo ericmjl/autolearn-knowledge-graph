@@ -7,6 +7,7 @@ inputs: ["notes-on-bad-genius-counterfactual-guided-harness-evolution-beyond-tas
 provenance_urls: ["https://arxiv.org/abs/2609.18366", "https://arxiv.org/html/2607.12227v4", "https://lilianweng.github.io/posts/2026-07-04-harness/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["How much held-out signal does harness evolution need before the held-out oracle itself becomes the bottleneck?"]
+links: [{"to": "harness-evolution-pays-off-only-with-a-dense-held-out-oracle", "rel": "extends", "why": "Note A builds on Note B's dense-held-out-oracle claim by adding the protocol-inheritance blind spot and a stress-test requirement."}]
 created: "2026-11-23T01:02:34Z"
 date: "2026-11-23"
 ---
@@ -27,3 +28,12 @@ Before crediting harness evolution, re-run the held-out harness under at least o
 ## What this builds on
 
 - [[harness-evolution-pays-off-only-with-a-dense-held-out-oracle|Harness evolution pays off only with a dense, held-out oracle]]
+
+## How it relates
+
+- Extends [[harness-evolution-pays-off-only-with-a-dense-held-out-oracle|Harness evolution adapts on dense execution traces, gated by held-out oracles]]: Note A builds on Note B's dense-held-out-oracle claim by adding the protocol-inheritance blind spot and a stress-test requirement.
+
+## Referenced by
+
+- Extended by [[held-out-gains-need-both-protocol-stress-and-a-reliability-tail|Held-out gains need both protocol stress and a reliability tail]]: A builds on B's protocol-stress blind spot and adds a second selection/reliability-tail axis.
+- Extended by [[when-a-stress-test-gain-evaporates-the-gain-lives-in-the-protocol|When a stress-test gain evaporates, the gain lives in the protocol]]: Note A builds on Note B's protocol-stress-test point and adds a new compounding rule/mechanism linking Challenger-style perturbation and EST-style audits.

@@ -7,6 +7,7 @@ inputs: ["notes-on-sentinel-preneurialworks-research", "redundant-multi-agent-sy
 provenance_urls: ["https://preneurial.works/research/sentinel.html", "https://en.wikipedia.org/wiki/Multi-agent_system", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How can emergent dialects and monitoring evasion in redundant LLM multi-agent systems be measured or tested before deployment?"]
+links: [{"to": "redundant-multi-agent-systems-need-sandboxed-testing-and-guardrails", "rel": "extends", "why": "Note A explicitly builds on Note B's claim and adds a concrete measurement recipe, mechanism, and scope (hidden/shuffled probes, composite diversity index, group-level drift signals, perturbation testing)."}]
 created: "2026-11-30T12:03:29Z"
 date: "2026-11-30"
 ---
@@ -25,3 +26,7 @@ The sampled redundant-multi-agent note already argues that redundancy buys fault
 ## What this builds on
 
 - [[redundant-multi-agent-systems-need-sandboxed-testing-and-guardrails|Redundant Multi-Agent Systems Need Sandboxed Testing and Guardrails]]
+
+## How it relates
+
+- Extends [[redundant-multi-agent-systems-need-sandboxed-testing-and-guardrails|Redundant Multi-Agent Systems Need Sandboxed Testing and Guardrails]]: Note A explicitly builds on Note B's claim and adds a concrete measurement recipe, mechanism, and scope (hidden/shuffled probes, composite diversity index, group-level drift signals, perturbation testing).

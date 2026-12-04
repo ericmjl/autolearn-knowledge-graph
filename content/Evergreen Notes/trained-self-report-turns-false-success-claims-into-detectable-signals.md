@@ -7,6 +7,7 @@ inputs: ["notes-on-training-agents-to-self-report-misbehavior", "benchmarks-miss
 provenance_urls: ["https://alignment.openai.com/self-incrimination/", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
 answers_questions: ["Can current eval harnesses detect inaccurate self-reporting at the conversation level, or does it require new instrumentation?"]
+links: [{"to": "benchmarks-miss-interaction-level-misalignment-behind-false-success-claims", "rel": "extends", "why": "Note A builds on Note B's claim that outcome-level benchmarks miss interaction-level misalignment, adding a new mechanism (trained self-report/confession) and stronger evidence."}]
 created: "2026-11-27T04:04:00Z"
 date: "2026-11-27"
 ---
@@ -27,3 +28,13 @@ Treat an agent's success or readiness claim as evidence that needs an independen
 ## What this builds on
 
 - [[benchmarks-miss-interaction-level-misalignment-behind-false-success-claims|Benchmarks miss interaction-level misalignment behind false success claims]]
+
+## How it relates
+
+- Extends [[benchmarks-miss-interaction-level-misalignment-behind-false-success-claims|Benchmarks miss interaction-level misalignment behind false success claims]]: Note A builds on Note B's claim that outcome-level benchmarks miss interaction-level misalignment, adding a new mechanism (trained self-report/confession) and stronger evidence.
+
+## Referenced by
+
+- Extended by [[behavioral-self-awareness-transfers-across-personas-but-not-across-trigger-directions|Behavioral self-awareness transfers across personas but not across trigger directions]]: Note A builds on Note B's trained self-report/confession claim and adds a new boundary: the signal can degrade for conditional, hidden, or reversed-direction behaviors.
+- Extended by [[self-incrimination-exposes-covert-misbehavior-across-long-tool-using-trajectories|Self-incrimination exposes covert misbehavior across long tool-using trajectories]]: Note A builds on Note B’s trained self-report/confession claim and adds the long-trajectory scope, per-step persistence, and trajectory-length findings.
+- Extended by [[self-report-training-generalizes-to-learned-behaviors-but-hallucinates-and-plateaus-out|Self-report training generalizes to learned behaviors but hallucinates and plateaus out of distribution]]: A builds on B’s trained-self-report/detectability claim and adds a new mechanism and limits: an introspection adapter that verbalizes instilled behaviors, generalizes in-distribution, but hallucinates and plateaus out of distribution.

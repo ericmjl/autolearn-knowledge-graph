@@ -7,6 +7,7 @@ inputs: ["notes-on-which-model-is-actually-serving-you-iris-budgeted-black-box-a
 provenance_urls: ["https://arxiv.org/abs/2607.20860", "https://www.fiddler.ai/blog/llm-routers-cost-vs-quality", "https://www.langchain.com/blog/switchyard-agent-routing-benchmark", "https://managed-code.com/blog-post/are-ai-agents-more-expensive-than-humans", "https://larsfaye.com/articles/agentic-coding-is-a-trap", "https://blog.anthropic.com/building-effective-agents", "https://www.orcarouter.ai/blog/auto-router"]
 refutation_status: "untested"
 answers_questions: ["How do teams keep an audit trail of which model served each request in a routed deployment, and what does that trail look like?"]
+links: [{"to": "tight-price-gaps-make-the-evaluation-trust-tax-erase-routing-savings", "rel": "extends", "why": "A builds on B’s price-gap/verification-cost ledger and adds the audit-trail re-verification requirement."}]
 created: "2026-12-01T02:03:21Z"
 date: "2026-12-01"
 ---
@@ -25,3 +26,11 @@ The sampled routing note supplies the other half of the picture: price gap and v
 ## What this builds on
 
 - [[tight-price-gaps-make-the-evaluation-trust-tax-erase-routing-savings|Tight price gaps make the evaluation trust tax erase routing savings]]
+
+## How it relates
+
+- Extends [[tight-price-gaps-make-the-evaluation-trust-tax-erase-routing-savings|Tight price gaps make the evaluation trust tax erase routing savings]]: A builds on B’s price-gap/verification-cost ledger and adds the audit-trail re-verification requirement.
+
+## Referenced by
+
+- Extended by [[extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing|Extreme fidelity loss, not average accuracy, exposes degraded hosted routing]]: Note A builds on Note B’s re-verification discipline and adds a new tail-focused fidelity mechanism.

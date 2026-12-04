@@ -25,3 +25,7 @@ Together, the two notes show that the same composition is both the source of cap
 ## What this builds on
 
 - None yet.
+
+## Referenced by
+
+- Extended by [[stage-mcp-agent-work-so-no-stage-holds-all-three-trifecta-factors|Stage MCP agent work so no stage holds all three trifecta factors]]: Note A builds on Note B’s capability/risk framing by adding an operational staging mechanism, sandboxing, and human review.

@@ -7,6 +7,7 @@ inputs: ["notes-on-how-many-of-your-agent-s-calls-actually-need-a-frontier-model
 provenance_urls: ["https://www.langchain.com/blog/switchyard-agent-routing-benchmark", "https://managed-code.com/blog-post/are-ai-agents-more-expensive-than-humans", "https://larsfaye.com/articles/agentic-coding-is-a-trap", "https://blog.anthropic.com/building-effective-agents", "https://www.orcarouter.ai/blog/auto-router", "https://beforeyouship.dev/blog/model-routing-cost-optimization"]
 refutation_status: "untested"
 answers_questions: ["How do teams decide which tasks warrant expensive model routing versus cheap models, and what signals predict a task will fail automated verification?", "When does model routing pay off for a team with a small model price gap, and does the judge tax shrink with better judge models?", "What evidence should a team collect before enabling model routing, and what is the measurable quality floor?"]
+links: [{"to": "agentic-spend-is-engineered-not-priced-by-the-token", "rel": "extends", "why": "A builds on B’s routing lever and adds a concrete condition/mechanism: the price gap must cover the judge tax while escalation stays low and measurable."}]
 created: "2026-11-25T03:02:47Z"
 date: "2026-11-25"
 ---
@@ -23,3 +24,11 @@ Model routing pays only when the price gap between cheap and frontier models cov
 ## What this builds on
 
 - [[agentic-spend-is-engineered-not-priced-by-the-token|Agentic spend is engineered, not priced by the token]]
+
+## How it relates
+
+- Extends [[agentic-spend-is-engineered-not-priced-by-the-token|Agentic spend is engineered, not priced by the token]]: A builds on B’s routing lever and adds a concrete condition/mechanism: the price gap must cover the judge tax while escalation stays low and measurable.
+
+## Referenced by
+
+- Extended by [[tight-price-gaps-make-the-evaluation-trust-tax-erase-routing-savings|Tight price gaps make the evaluation trust tax erase routing savings]]: Note A builds on Note B’s price-gap/judge-tax arithmetic by adding in-environment evaluation, per-model monitoring, and audit-trail requirements.

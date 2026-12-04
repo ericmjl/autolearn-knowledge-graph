@@ -7,6 +7,7 @@ inputs: ["notes-on-trueforge-context-compaction-explained", "compaction-summarie
 provenance_urls: ["https://www.truefoundry.com/blog/trueforge-context-compaction-explained", "https://simonwillison.net/2026/Sep/17/compaction-summaries/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://pydantic.dev/docs/ai/capabilities/compaction/"]
 refutation_status: "untested"
 answers_questions: ["How do harness-side compaction controls verify that a carried-over summary is not injected or poisoned, and what do they check at the boundary?"]
+links: [{"to": "compaction-summaries-recycle-instructions-into-trusted-state", "rel": "extends", "why": "Note A builds on Note B’s origin/position-gap account and adds typed invariants, repeated-compaction loss, milestone rebuilds, and monitoring."}]
 created: "2026-11-30T04:02:09Z"
 date: "2026-11-30"
 ---
@@ -25,3 +26,7 @@ The synthesis is that the harness boundary and the checkpoint are the same contr
 ## What this builds on
 
 - [[compaction-summaries-recycle-instructions-into-trusted-state|Compaction summaries recycle instructions into trusted state]]
+
+## How it relates
+
+- Extends [[compaction-summaries-recycle-instructions-into-trusted-state|Compaction summaries recycle instructions into trusted state]]: Note A builds on Note B’s origin/position-gap account and adds typed invariants, repeated-compaction loss, milestone rebuilds, and monitoring.

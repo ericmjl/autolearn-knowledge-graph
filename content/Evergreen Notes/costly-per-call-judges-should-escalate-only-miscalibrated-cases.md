@@ -7,6 +7,7 @@ inputs: ["notes-on-llm-judge-model-frontier-small-or-decision-model-trueiq", "pe
 provenance_urls: ["https://trueiq.si/guides/llm-judge-model", "https://eugeneyan.com/writing/evals/", "https://galileo.ai/blog/llm-evaluation-step-by-step-guide", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
 answers_questions: ["How do per-call judges handle the 5-10% residual failures on noisy RAG systems?"]
+links: [{"to": "per-call-judges-need-risk-calibrated-guardrails-not-just-cheap-evals", "rel": "extends", "why": "A builds on B's complement claim and adds the escalation-band/cascade mechanism and evidence."}]
 created: "2026-12-03T16:01:41Z"
 date: "2026-12-03"
 ---
@@ -27,3 +28,11 @@ Label 100 to 200 real outputs for the failure mode you care about, check that hi
 ## What this builds on
 
 - [[per-call-judges-need-risk-calibrated-guardrails-not-just-cheap-evals|Per-call judges need risk-calibrated guardrails, not just cheap evals]]
+
+## How it relates
+
+- Extends [[per-call-judges-need-risk-calibrated-guardrails-not-just-cheap-evals|Per-call judges need risk-calibrated guardrails, not just cheap evals]]: A builds on B's complement claim and adds the escalation-band/cascade mechanism and evidence.
+
+## Referenced by
+
+- Extended by [[escalation-thresholds-come-from-measured-error-rates-per-score-band|Escalation thresholds come from measured error rates per score band]]: Note B supplies the cascade/routing mechanism and evidence; Note A builds on it by adding the measured-error-rate-per-band setting, live re-derivation, and per-task-type thresholds.

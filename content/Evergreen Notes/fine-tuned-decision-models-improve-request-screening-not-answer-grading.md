@@ -7,6 +7,7 @@ inputs: ["notes-on-evaling-decision-models-for-risk-and-harm-classification-eval
 provenance_urls: ["https://www.braintrust.dev/evals/evaling-decision-models-risk-harm-classification", "https://hamel.dev/blog/posts/decision-model-evals/", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
 answers_questions: ["How do threshold-tuned decision-model classifiers compare against LLM judges for agent evals, and where does the cost crossover happen?"]
+links: [{"to": "tune-decision-model-thresholds-and-calibration-before-trusting-eval-scores", "rel": "extends", "why": "Note A explicitly builds on Note B’s threshold/calibration lesson and adds a new scope condition: request-tuned fine-tunes cannot be treated as covering answer grading."}]
 created: "2026-12-04T00:04:35Z"
 date: "2026-12-04"
 ---
@@ -27,3 +28,7 @@ Treat request screening, answer screening, and refusal detection as separate eva
 ## What this builds on
 
 - [[tune-decision-model-thresholds-and-calibration-before-trusting-eval-scores|Tune decision-model thresholds and calibration before trusting eval scores]]
+
+## How it relates
+
+- Extends [[tune-decision-model-thresholds-and-calibration-before-trusting-eval-scores|Tune decision-model thresholds and calibration before trusting eval scores]]: Note A explicitly builds on Note B’s threshold/calibration lesson and adds a new scope condition: request-tuned fine-tunes cannot be treated as covering answer grading.

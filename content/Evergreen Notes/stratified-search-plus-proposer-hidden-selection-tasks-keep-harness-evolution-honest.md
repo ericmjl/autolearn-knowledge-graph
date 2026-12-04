@@ -7,6 +7,7 @@ inputs: ["notes-on-starharness-evolving-harnesses-with-stratified-search-for-ent
 provenance_urls: ["https://arxiv.org/html/2608.24804v1", "https://arxiv.org/html/2607.12227v4", "https://lilianweng.github.io/posts/2026-07-04-harness/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["How do harness-evolution systems choose the held-in selection set and the held-out verifier, and does the split hold when the eval tasks overlap in distribution?"]
+links: [{"to": "harness-evolution-pays-off-only-with-a-dense-held-out-oracle", "rel": "extends", "why": "A builds on B’s held-out-oracle/post-selection framing by adding a concrete stratified proposer-hidden selection mechanism."}]
 created: "2026-11-22T22:02:33Z"
 date: "2026-11-22"
 ---
@@ -21,3 +22,13 @@ Harness evolution stays trustworthy only when the tasks that steer the search st
 ## What this builds on
 
 - [[harness-evolution-pays-off-only-with-a-dense-held-out-oracle|Harness evolution pays off only with a dense, held-out oracle]]
+
+## How it relates
+
+- Extends [[harness-evolution-pays-off-only-with-a-dense-held-out-oracle|Harness evolution adapts on dense execution traces, gated by held-out oracles]]: A builds on B’s held-out-oracle/post-selection framing by adding a concrete stratified proposer-hidden selection mechanism.
+
+## Referenced by
+
+- Extended by [[a-fixed-verifier-goes-stale-as-the-harness-evolves|A fixed verifier goes stale as the harness evolves]]: Note A builds on Note B's proposer-hidden/stratified-selection discipline and adds the verifier-drift/co-evolution gate and the combined two-gate requirement.
+- Extended by [[hold-the-held-out-set-untouched-until-the-final-evaluation-never-during-the-loop|Hold the held-out set untouched until the final evaluation, never during the loop]]: Note A builds on Note B's split by adding the Meta-Harness/ACE-style mechanism and the final-evaluation holdout framing.
+- Extended by [[post-evolution-fine-tuning-must-preserve-the-model-s-planning-fit|Post-evolution fine-tuning must preserve the model's planning fit]]: Note A builds on Note B’s harness-evolution discipline and adds the model-side planning-fit condition and on-policy correction mechanism.

@@ -7,6 +7,7 @@ inputs: ["notes-on-optimal-context-window-for-coding-agents-langwatch", "clearin
 provenance_urls: ["https://langwatch.ai/research/finding-the-optimal-context-window", "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools", "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents", "https://addyosmani.com/blog/ai-coding-workflow/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How do you choose compaction trigger and keep thresholds for a specific workload, and what does lossy compaction cost in probe-verifiable detail fidelity?"]
+links: [{"to": "clearing-compaction-and-memory-divide-context-management-by-failure-mode", "rel": "extends", "why": "A builds on B’s clearing/compaction/memory division by adding a per-task-type threshold, verbatim-tail preservation, and new behavioral/cost evidence."}]
 created: "2026-11-27T11:02:09Z"
 date: "2026-11-27"
 ---
@@ -25,3 +26,7 @@ The largest cost driver is where the agent starts, not where it compacts. A fres
 ## What this builds on
 
 - [[clearing-compaction-and-memory-divide-context-management-by-failure-mode|Clearing, compaction, and memory divide context management by failure mode]]
+
+## How it relates
+
+- Extends [[clearing-compaction-and-memory-divide-context-management-by-failure-mode|Clearing, compaction, and memory divide context management by failure mode]]: A builds on B’s clearing/compaction/memory division by adding a per-task-type threshold, verbatim-tail preservation, and new behavioral/cost evidence.

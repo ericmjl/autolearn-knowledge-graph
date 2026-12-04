@@ -7,6 +7,7 @@ inputs: ["notes-on-context-rot-how-increasing-input-tokens-impacts-llm-performan
 provenance_urls: ["https://www.trychroma.com/research/context-rot", "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents", "https://addyosmani.com/blog/ai-coding-workflow/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How do you measure and verify 'context signal' so selection can be automated, not hand-curated?"]
+links: [{"to": "context-signals-outrank-context-size", "rel": "extends", "why": "A builds on B’s selection-cue claim by adding a measurement instrument (the focused-vs-full gap) for whether those tokens carry signal."}]
 created: "2026-11-21T20:03:57Z"
 date: "2026-11-21"
 ---
@@ -27,3 +28,11 @@ Measure each candidate context set with the focused-vs-full gap before you let i
 ## What this builds on
 
 - [[context-signals-outrank-context-size|Context signals outrank context size]]
+
+## How it relates
+
+- Extends [[context-signals-outrank-context-size|Context signals outrank context size]]: A builds on B’s selection-cue claim by adding a measurement instrument (the focused-vs-full gap) for whether those tokens carry signal.
+
+## Referenced by
+
+- Extended by [[long-horizon-agents-need-agent-initiated-context-management-not-just-bigger-windows|Long-horizon agents need agent-initiated context management, not just bigger windows]]: Note A builds on Note B’s focused-vs-full gap metric by applying the same failure mode to multi-turn agent context management and adding agent-initiated compression/archive mechanisms.

@@ -6,6 +6,7 @@ updated_at: "2026-11-21T10:02:12Z"
 inputs: ["notes-on-stealing-reasoning-traces-from-proprietary-llm-apis", "compaction-summaries-recycle-instructions-into-trusted-state"]
 provenance_urls: ["https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/", "https://simonwillison.net/2026/Sep/17/compaction-summaries/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
+links: [{"to": "compaction-summaries-recycle-instructions-into-trusted-state", "rel": "extends", "why": "A explicitly builds on B's trust-gap shape and adds a new scope: portability across models and users rather than one session."}]
 created: "2026-11-21T10:02:12Z"
 date: "2026-11-21"
 ---
@@ -24,3 +25,13 @@ Treat reasoning traces as untrusted data to verify, not as trusted or hidden sta
 ## What this builds on
 
 - [[compaction-summaries-recycle-instructions-into-trusted-state|Compaction summaries recycle instructions into trusted state]]
+
+## How it relates
+
+- Extends [[compaction-summaries-recycle-instructions-into-trusted-state|Compaction summaries recycle instructions into trusted state]]: A explicitly builds on B's trust-gap shape and adds a new scope: portability across models and users rather than one session.
+
+## Referenced by
+
+- Extended by [[provider-patches-close-the-replay-path-but-leave-old-transcripts-behind|Provider patches close the replay path but leave old transcripts behind]]: A builds on B's replayable-trace claim by adding the patch/retention/structural-fix scope.
+- Extended by [[shared-key-reasoning-blocks-turn-weak-siblings-into-decryption-oracles|Shared-key reasoning blocks turn weak siblings into decryption oracles]]: A keeps B's core replay/shared-key claim and adds new scope: cost, PII/credential recovery, and harmful-content replay.
+- Extended by [[vendor-reasoning-trace-fixes-leave-the-weakness-class-open|Vendor reasoning-trace fixes leave the weakness class open]]: A builds on B’s replay/trust-gap mechanism and adds the compaction-smuggling channel and operational details.

@@ -7,6 +7,7 @@ inputs: ["notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook"
 provenance_urls: ["https://www.langchain.com/blog/tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook", "https://www.ahood.dev/blog/model-managed-context-compaction", "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools", "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents", "https://addyosmani.com/blog/ai-coding-workflow/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["Does the per-model compaction timing measurement generalize to other harness knobs like context clearing or memory writes?"]
+links: [{"to": "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger", "rel": "extends", "why": "Note A generalizes Note B’s per-model compaction-timing measurement into a broader per-model harness-configuration rule across every knob."}]
 created: "2026-12-03T04:02:44Z"
 date: "2026-12-03"
 ---
@@ -27,3 +28,7 @@ Measure tau and compression per model, then apply the same screen-and-promote lo
 ## What this builds on
 
 - [[compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger|Compaction timing is a per-model measurement, not a fixed harness trigger]]
+
+## How it relates
+
+- Extends [[compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger|Compaction timing is a per-model measurement, not a fixed harness trigger]]: Note A generalizes Note B’s per-model compaction-timing measurement into a broader per-model harness-configuration rule across every knob.

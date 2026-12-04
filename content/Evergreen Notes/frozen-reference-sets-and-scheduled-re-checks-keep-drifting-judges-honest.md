@@ -7,6 +7,7 @@ inputs: ["notes-on-who-watches-the-judge-calibrating-llm-as-a-judge", "calibrate
 provenance_urls: ["https://www.tekstream.com/blog/llm-as-a-judge-calibration-ai-quality/", "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/", "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/", "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of", "https://arxiv.org/html/2604.22891v4", "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model", "https://metix.ai/research/agent-performance-drift"]
 refutation_status: "untested"
 answers_questions: ["How often does a calibrated judge drift out of agreement in production, and what keeps it honest after re-calibration?", "What triggers should fire a re-audit of a recalibrated judge, and is there evidence for a cadence beyond calendar-based checks?"]
+links: [{"to": "calibrated-judges-not-trusted-ones-keep-evaluation-honest", "rel": "extends", "why": "A builds on B’s calibration/re-calibration loop by adding trigger-based re-audits, drift modes, and an operational cadence."}]
 created: "2026-11-27T08:03:02Z"
 date: "2026-11-27"
 ---
@@ -28,3 +29,11 @@ Pin the versions, diff the snapshot on every trigger, treat any movement on the 
 ## What this builds on
 
 - [[calibrated-judges-not-trusted-ones-keep-evaluation-honest|Judges need calibration against human labels and re-calibration after upgrades]]
+
+## How it relates
+
+- Extends [[calibrated-judges-not-trusted-ones-keep-evaluation-honest|Judges need calibration against human labels and re-calibration after upgrades]]: A builds on B’s calibration/re-calibration loop by adding trigger-based re-audits, drift modes, and an operational cadence.
+
+## Referenced by
+
+- Extended by [[frozen-replay-and-falling-human-agreement-catch-judge-drift-the-score-cannot-see|Frozen replay and falling human agreement catch judge drift the score cannot see]]: Note A builds on Note B's frozen-reference/re-check mechanism and adds a new complementary-control framing: frozen replay plus falling human agreement/rising panel disagreement wired into the release gate.

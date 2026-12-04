@@ -7,6 +7,7 @@ inputs: ["notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gate
 provenance_urls: ["https://www.desplega.ai/blog/deep-dive-ai-agent-quality-gates", "https://arxiv.org/html/2609.31937v1", "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
 answers_questions: ["What does the semantic-judge layer need to be structurally different from the executor to be trustworthy, and does it hold up when judge and executor share a base model?"]
+links: [{"to": "gates-automate-ending-the-run-but-semantics-need-an-external-check", "rel": "extends", "why": "A builds on B’s external-check claim and adds new conditions: calibration, abstain state, multiple independent judgments, disagreement routing, and separate false-accept/false-reject tracking."}]
 created: "2026-12-02T12:04:26Z"
 date: "2026-12-02"
 ---
@@ -27,3 +28,11 @@ Run the deterministic gates first, then the judge, then review: start with check
 ## What this builds on
 
 - [[gates-automate-ending-the-run-but-semantics-need-an-external-check|Gates automate ending the run, but semantics need an external check]]
+
+## How it relates
+
+- Extends [[gates-automate-ending-the-run-but-semantics-need-an-external-check|Gates automate ending the run, but semantics need an external check]]: A builds on B’s external-check claim and adds new conditions: calibration, abstain state, multiple independent judgments, disagreement routing, and separate false-accept/false-reject tracking.
+
+## Referenced by
+
+- Extended by [[an-llm-judge-advises-while-deterministic-checks-decide|An LLM judge advises while deterministic checks decide]]: A builds on B's independent-judge claim by adding ordered authority, deterministic-check precedence, canary/holdout metering, and the point that calibration alone is not the fix.

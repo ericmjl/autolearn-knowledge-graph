@@ -7,6 +7,7 @@ inputs: ["notes-on-rag-wikipedia", "sufficiency-gates-not-relevance-scores-keep-
 provenance_urls: ["https://en.wikipedia.org/wiki/Rag", "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How well do sufficiency gates hold up on multi-hop retrieval, where no single passage contains the full answer?"]
+links: [{"to": "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating", "rel": "extends", "why": "Note A builds on Note B’s sufficiency-gate claim by adding the multi-hop union-level condition and mechanism."}]
 created: "2026-11-26T18:06:54Z"
 date: "2026-11-26"
 ---
@@ -25,3 +26,13 @@ Build the gate at the union level: label, for each retrieved set, whether the fu
 ## What this builds on
 
 - [[sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating|Sufficiency gates, not relevance scores, keep grounded agents from hallucinating]]
+
+## How it relates
+
+- Extends [[sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating|Sufficiency gates, not relevance scores, keep grounded agents from hallucinating]]: Note A builds on Note B’s sufficiency-gate claim by adding the multi-hop union-level condition and mechanism.
+
+## Referenced by
+
+- Extended by [[a-passing-sufficiency-gate-can-be-an-edit-detector|A passing sufficiency gate can be an edit detector]]: Note A builds on Note B’s union-level gate proposal and adds a new failure mode/scope: the gate can certify text-construction traces rather than chain support.
+- Extended by [[path-level-sufficiency-verification-catches-the-missing-evidence-failures-passage-level|Path-level sufficiency verification catches the missing-evidence failures passage-level gates miss]]: Note A builds on Note B’s union-level passage gate by moving the same sufficiency problem to the assembled path and adding GRASP’s verification mechanism and limits.
+- Extended by [[set-level-sufficiency-gates-built-from-construction-metadata|Set-level sufficiency gates, built from construction metadata]]: Note A builds directly on Note B’s union-level argument and adds the construction-metadata mechanism, auditable aggregation, and stronger evidence.

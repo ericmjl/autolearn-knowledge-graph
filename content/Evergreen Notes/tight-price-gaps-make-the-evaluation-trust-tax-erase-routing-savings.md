@@ -7,6 +7,7 @@ inputs: ["notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fidd
 provenance_urls: ["https://www.fiddler.ai/blog/llm-routers-cost-vs-quality", "https://www.langchain.com/blog/switchyard-agent-routing-benchmark", "https://managed-code.com/blog-post/are-ai-agents-more-expensive-than-humans", "https://larsfaye.com/articles/agentic-coding-is-a-trap", "https://blog.anthropic.com/building-effective-agents", "https://www.orcarouter.ai/blog/auto-router"]
 refutation_status: "untested"
 answers_questions: ["How does the judge tax in model routing change as models converge in price?"]
+links: [{"to": "model-routing-pays-only-when-the-price-gap-covers-the-judge-tax", "rel": "extends", "why": "Note A builds on Note B’s price-gap/judge-tax arithmetic by adding in-environment evaluation, per-model monitoring, and audit-trail requirements."}]
 created: "2026-11-29T10:01:55Z"
 date: "2026-11-29"
 ---
@@ -25,3 +26,11 @@ Read together, the two notes answer the price question from opposite sides. The 
 ## What this builds on
 
 - [[model-routing-pays-only-when-the-price-gap-covers-the-judge-tax|Model routing pays only when the price gap covers the judge tax]]
+
+## How it relates
+
+- Extends [[model-routing-pays-only-when-the-price-gap-covers-the-judge-tax|Model routing pays only when the price gap covers the judge tax]]: Note A builds on Note B’s price-gap/judge-tax arithmetic by adding in-environment evaluation, per-model monitoring, and audit-trail requirements.
+
+## Referenced by
+
+- Extended by [[a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie|A routing audit trail must be re-verified or it reports a lie]]: A builds on B’s price-gap/verification-cost ledger and adds the audit-trail re-verification requirement.

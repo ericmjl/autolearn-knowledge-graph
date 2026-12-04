@@ -25,3 +25,9 @@ Together, the two sources show more than either alone: Anthropic supplies the ge
 ## What this builds on
 
 - None yet.
+
+## Referenced by
+
+- Extended by [[agentic-spend-is-engineered-not-priced-by-the-token|Agentic spend is engineered, not priced by the token]]: Note A builds on Note B's latency/cost-for-performance trade and adds new 2026 evidence, levers, and a concrete accounting rule.
+- Extended by [[agents-underestimate-their-own-token-cost-before-execution|Agents underestimate their own token cost before execution]]: Note A builds on Note B's cost-side framing by adding a new measurement mechanism and scope: pre-execution estimates fail, costs are stochastic, and runtime caps are needed.
+- Extended by [[token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows|Token efficiency comes from removing avoidable work, not from smaller context windows]]: Note A builds on Note B’s performance-for-latency/cost trade and adds a mechanism for making the cost side manageable.

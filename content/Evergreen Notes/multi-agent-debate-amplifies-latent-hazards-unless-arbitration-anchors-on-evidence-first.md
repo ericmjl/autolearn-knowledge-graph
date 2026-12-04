@@ -7,6 +7,7 @@ inputs: ["notes-on-when-debate-amplifies-risk-social-bias-vulnerabilities-in-mul
 provenance_urls: ["https://arxiv.org/html/2611.04289v1", "https://www.alphaxiv.org/abs/2504.13079", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://arxiv.org/abs/2005.11401"]
 refutation_status: "untested"
 answers_questions: ["What happens to multi-agent debate RAG when the ambiguity is itself misinformation, i.e. when the source says the ambiguity is manufactured rather than real?"]
+links: [{"to": "multi-agent-debate-separates-ambiguity-from-misinformation-in-rag", "rel": "extends", "why": "Note A builds on Note B's claim about debate separating ambiguity from misinformation and adds a new condition/mechanism: debate can amplify latent hazards unless arbitration anchors on evidence first."}]
 created: "2026-12-03T09:02:37Z"
 date: "2026-12-03"
 ---
@@ -25,3 +26,7 @@ The pairing means debate quality is measured by whether arbitration survives adv
 ## What this builds on
 
 - [[multi-agent-debate-separates-ambiguity-from-misinformation-in-rag|Multi-agent debate separates ambiguity from misinformation in RAG]]
+
+## How it relates
+
+- Extends [[multi-agent-debate-separates-ambiguity-from-misinformation-in-rag|Multi-agent debate separates ambiguity from misinformation in RAG]]: Note A builds on Note B's claim about debate separating ambiguity from misinformation and adds a new condition/mechanism: debate can amplify latent hazards unless arbitration anchors on evidence first.

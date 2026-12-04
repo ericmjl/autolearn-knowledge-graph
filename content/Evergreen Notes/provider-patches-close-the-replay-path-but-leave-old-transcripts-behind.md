@@ -7,6 +7,7 @@ inputs: ["notes-on-stolen-thoughts-how-encrypted-ai-reasoning-leaked-api-keys-an
 provenance_urls: ["https://profero.io/blog/stolen-thoughts/", "https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/", "https://simonwillison.net/2026/Sep/17/compaction-summaries/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["What concrete mitigations do providers use to stop replayable encrypted reasoning traces from being treated as trusted state?"]
+links: [{"to": "encrypted-reasoning-traces-replay-as-trusted-state-across-sessions", "rel": "extends", "why": "A builds on B's replayable-trace claim by adding the patch/retention/structural-fix scope."}]
 created: "2026-11-22T01:06:29Z"
 date: "2026-11-22"
 ---
@@ -27,3 +28,7 @@ The structural fix is per-session or per-account key management, and it cannot r
 ## What this builds on
 
 - [[encrypted-reasoning-traces-replay-as-trusted-state-across-sessions|Encrypted reasoning traces replay as trusted state across sessions]]
+
+## How it relates
+
+- Extends [[encrypted-reasoning-traces-replay-as-trusted-state-across-sessions|Encrypted reasoning traces replay as trusted state across sessions]]: A builds on B's replayable-trace claim by adding the patch/retention/structural-fix scope.

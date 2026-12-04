@@ -7,6 +7,7 @@ inputs: ["notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sa
 provenance_urls: ["https://oneuptime.com/blog/post/2026-08-31-maintain-stale-llm-golden-dataset/view", "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/", "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/", "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of", "https://arxiv.org/html/2604.22891v4", "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["What happens to a calibrated judge when the golden set goes stale from real production failures?"]
+links: [{"to": "calibrated-judges-not-trusted-ones-keep-evaluation-honest", "rel": "extends", "why": "Note A builds on Note B's calibration/re-calibration loop and adds the versioned golden-set refresh cycle, drift dashboard, and saturation/anchor/rolling/challenge-pool machinery."}]
 created: "2026-12-03T14:02:04Z"
 date: "2026-12-03"
 ---
@@ -27,3 +28,7 @@ Gate the judge on the delta of the refreshed dataset, not the frozen baseline; p
 ## What this builds on
 
 - [[calibrated-judges-not-trusted-ones-keep-evaluation-honest|Judges need calibration against human labels and re-calibration after upgrades]]
+
+## How it relates
+
+- Extends [[calibrated-judges-not-trusted-ones-keep-evaluation-honest|Judges need calibration against human labels and re-calibration after upgrades]]: Note A builds on Note B's calibration/re-calibration loop and adds the versioned golden-set refresh cycle, drift dashboard, and saturation/anchor/rolling/challenge-pool machinery.

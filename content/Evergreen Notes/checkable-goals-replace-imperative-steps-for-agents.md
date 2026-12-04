@@ -7,6 +7,7 @@ inputs: ["notes-on-ai-agent-goals-how-to-define-and-test-success", "workflows-en
 provenance_urls: ["https://www.cloudspress.com/ai-agent-goals-define-success-before-you-refine-the-prompt/", "https://blog.anthropic.com/building-effective-agents", "https://x.com/karpathy/status/2015883857489522876"]
 refutation_status: "untested"
 answers_questions: ["What does a declarative success criterion need to contain for an agent to be able to work without imperative step-by-step instructions?"]
+links: [{"to": "workflows-encode-fixed-paths-agents-need-declarative-criteria", "rel": "extends", "why": "Note A builds on Note B's workflow/agent distinction and adds checkable-goal criteria, failure modes, and evaluation requirements."}]
 created: "2026-12-03T17:01:48Z"
 date: "2026-12-03"
 ---
@@ -23,3 +24,7 @@ Make the goal observable before you build: state the end state, the evidence, th
 ## What this builds on
 
 - [[workflows-encode-fixed-paths-agents-need-declarative-criteria|Workflows encode fixed paths; agents need declarative criteria]]
+
+## How it relates
+
+- Extends [[workflows-encode-fixed-paths-agents-need-declarative-criteria|Workflows encode fixed paths; agents need declarative criteria]]: Note A builds on Note B's workflow/agent distinction and adds checkable-goal criteria, failure modes, and evaluation requirements.

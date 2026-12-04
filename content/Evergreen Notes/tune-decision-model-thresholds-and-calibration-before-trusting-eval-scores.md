@@ -6,6 +6,7 @@ updated_at: "2026-11-21T07:02:12Z"
 inputs: ["notes-on-how-to-use-decision-models-for-evals-hamel-s-blog", "product-specific-evals-beat-generic-benchmarks"]
 provenance_urls: ["https://hamel.dev/blog/posts/decision-model-evals/", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
+links: [{"to": "product-specific-evals-beat-generic-benchmarks", "rel": "extends", "why": "Note A builds on Note B’s product-specific evals argument by adding concrete operating mechanics: threshold tuning, precision-recall minimums, calibration checks, and cost-versus-performance accounting."}]
 created: "2026-11-21T07:02:12Z"
 date: "2026-11-21"
 ---
@@ -26,3 +27,12 @@ Start by writing the binary criteria, saving model scores and labels, then tune 
 ## What this builds on
 
 - [[product-specific-evals-beat-generic-benchmarks|Product-Specific Evals Beat Generic Benchmarks]]
+
+## How it relates
+
+- Extends [[product-specific-evals-beat-generic-benchmarks|Product-Specific Evals Beat Generic Benchmarks]]: Note A builds on Note B’s product-specific evals argument by adding concrete operating mechanics: threshold tuning, precision-recall minimums, calibration checks, and cost-versus-performance accounting.
+
+## Referenced by
+
+- Extended by [[fine-tuned-decision-models-improve-request-screening-not-answer-grading|Fine-tuned decision models improve request screening, not answer grading]]: Note A explicitly builds on Note B’s threshold/calibration lesson and adds a new scope condition: request-tuned fine-tunes cannot be treated as covering answer grading.
+- Extended by [[threshold-tuning-survives-rare-failures-only-with-deliberate-oversampling|Threshold tuning survives rare failures only with deliberate oversampling]]: Note A builds on Note B's threshold/calibration loop and adds a new rare-failure condition: oversample failures, tune on rebalanced data, then validate on a natural-distribution holdout.

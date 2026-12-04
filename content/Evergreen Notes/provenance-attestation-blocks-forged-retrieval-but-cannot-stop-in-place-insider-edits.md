@@ -7,6 +7,7 @@ inputs: ["notes-on-ragshield-provenance-verified-defense-in-depth-against-knowle
 provenance_urls: ["https://arxiv.org/html/2604.00387v1", "https://arxiv.org/html/2505.11548v1", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["Can provenance or chain-of-evidence structure itself be used as a defense against poisoned retrieval, or do we have to trust it?"]
+links: [{"to": "grounding-cannot-defend-against-poisoned-evidence-built-like-chains", "rel": "extends", "why": "A adds a new failure condition to the same structural lesson: in-place insider edits bypass ingestion-time provenance checks, extending B's claim that grounding/provenance cannot defend the retrieved channel."}]
 created: "2026-11-30T17:02:12Z"
 date: "2026-11-30"
 ---
@@ -25,3 +26,7 @@ RAGShield reports 0.0% attack success rate across six adversary tiers, including
 ## What this builds on
 
 - [[grounding-cannot-defend-against-poisoned-evidence-built-like-chains|Grounding cannot defend against poisoned evidence built like chains]]
+
+## How it relates
+
+- Extends [[grounding-cannot-defend-against-poisoned-evidence-built-like-chains|Grounding cannot defend against poisoned evidence built like chains]]: A adds a new failure condition to the same structural lesson: in-place insider edits bypass ingestion-time provenance checks, extending B's claim that grounding/provenance cannot defend the retrieved channel.

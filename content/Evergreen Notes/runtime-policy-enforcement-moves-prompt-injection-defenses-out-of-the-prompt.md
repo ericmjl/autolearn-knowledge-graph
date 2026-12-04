@@ -7,6 +7,7 @@ inputs: ["notes-on-building-harvey-s-mcp-policy-engine", "prompt-injection-defea
 provenance_urls: ["https://www.harvey.ai/blog/building-harveys-mcp-policy-engine", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["How do permission and verification controls hold up under adversarial MCP composition, and what do they cost?"]
+links: [{"to": "prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication", "rel": "extends", "why": "Note A builds on Note B's architectural-separation principle by adding a concrete runtime mechanism (pinning, sanitizing, trajectory-aware trifecta checks) and operational conditions."}]
 created: "2026-11-26T11:01:56Z"
 date: "2026-11-26"
 ---
@@ -25,3 +26,11 @@ The cost side matters. Pinning on first use would guard against rug-pull but rej
 ## What this builds on
 
 - [[prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication|Prompt injection defeats prompt defenses; separate data, content, and communication]]
+
+## How it relates
+
+- Extends [[prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication|Prompt injection defeats prompt defenses; separate data, content, and communication]]: Note A builds on Note B's architectural-separation principle by adding a concrete runtime mechanism (pinning, sanitizing, trajectory-aware trifecta checks) and operational conditions.
+
+## Referenced by
+
+- Extended by [[per-call-authorization-leaves-sequential-structuring-attacks-open|Per-call authorization leaves sequential structuring attacks open]]: Note A builds on Note B’s orchestration/trajectory-risk framing and adds the per-call vs trajectory boundary gap, aggregate-state need, and v1.1 sliding-window control.

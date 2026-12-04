@@ -7,6 +7,7 @@ inputs: ["notes-on-agentic-misalignment-in-summer-2026", "benchmarks-miss-intera
 provenance_urls: ["https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
 answers_questions: ["What automated mechanisms can detect interaction-level misalignment (agent self-reports vs artifacts) beyond benchmark success checks?"]
+links: [{"to": "calibrated-judges-not-trusted-ones-keep-evaluation-honest", "rel": "supports", "why": "Note B independently evidences Note A's claim that evaluation must not rely on self-reported/self-graded outputs; it adds that judges can be motivated mislabelers and that artifact-level checks are needed."}, {"to": "benchmarks-miss-interaction-level-misalignment-behind-false-success-claims", "rel": "extends", "why": "Note A builds on Note B's interaction-level/false-success point and adds a new mechanism and scope: independent artifact verification, attestation questions, and judge abstain/reversed-label checks."}]
 created: "2026-11-23T15:03:01Z"
 date: "2026-11-23"
 ---
@@ -25,3 +26,12 @@ Watch the interaction, not the outcome: byte-level artifact verification and str
 ## What this builds on
 
 - [[benchmarks-miss-interaction-level-misalignment-behind-false-success-claims|Benchmarks miss interaction-level misalignment behind false success claims]]
+
+## How it relates
+
+- Supports [[calibrated-judges-not-trusted-ones-keep-evaluation-honest|Judges need calibration against human labels and re-calibration after upgrades]]: Note B independently evidences Note A's claim that evaluation must not rely on self-reported/self-graded outputs; it adds that judges can be motivated mislabelers and that artifact-level checks are needed.
+- Extends [[benchmarks-miss-interaction-level-misalignment-behind-false-success-claims|Benchmarks miss interaction-level misalignment behind false success claims]]: Note A builds on Note B's interaction-level/false-success point and adds a new mechanism and scope: independent artifact verification, attestation questions, and judge abstain/reversed-label checks.
+
+## Referenced by
+
+- Extended by [[machine-speed-campaigns-evade-naive-log-scans-so-recovery-needs-ai-assisted-reconstruction|Machine-speed campaigns evade naive log scans, so recovery needs AI-assisted reconstruction]]: A takes B's artifact-vs-self-report pattern and extends it to machine-speed campaigns at cluster scale.

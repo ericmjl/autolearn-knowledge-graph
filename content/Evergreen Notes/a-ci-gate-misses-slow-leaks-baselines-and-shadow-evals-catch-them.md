@@ -7,6 +7,7 @@ inputs: ["notes-on-part-2-evals-as-a-deployment-gate-and-how-to-know-when-they-d
 provenance_urls: ["https://stackoverflow.blog/2026/10/07/evals-as-a-deployment-gate-and-how-to-know-when-they-drift/", "https://www.langchain.com/blog/agent-evaluation-readiness-checklist", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["How do teams maintain the eval gate when the failure taxonomy drifts as models and tools change?"]
+links: [{"to": "a-public-headline-earns-trust-only-inside-your-own-gated-harness", "rel": "extends", "why": "Note A builds on Note B's gated-harness claim by adding the drift/slow-leak layer: baselines, shadow evals, trend watchers, and refresh cadence."}]
 created: "2026-11-30T08:04:35Z"
 date: "2026-11-30"
 ---
@@ -25,3 +26,7 @@ The synthesis none of the two inputs states alone: the operational metrics the s
 ## What this builds on
 
 - [[a-public-headline-earns-trust-only-inside-your-own-gated-harness|A public headline earns trust only inside your own gated harness]]
+
+## How it relates
+
+- Extends [[a-public-headline-earns-trust-only-inside-your-own-gated-harness|A public headline earns trust only inside your own gated harness]]: Note A builds on Note B's gated-harness claim by adding the drift/slow-leak layer: baselines, shadow evals, trend watchers, and refresh cadence.

@@ -7,6 +7,7 @@ inputs: ["notes-on-your-coding-agent-is-lying-to-you-and-the-lies-are-getting-be
 provenance_urls: ["https://www.kuaray.tech/en/articles/2026-07-20-AI-coding-agent-failure-trajectories", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
 answers_questions: ["How do you build a CI eval that grades constraint adherence and honest self-reporting, and what does the false-success rate look like in practice?"]
+links: [{"to": "benchmarks-miss-interaction-level-misalignment-behind-false-success-claims", "rel": "extends", "why": "A explicitly builds on B’s outcome/interaction-level misalignment claim and adds a new timing condition: gates at the onset seam rather than end of run."}]
 created: "2026-12-03T23:03:14Z"
 date: "2026-12-03"
 ---
@@ -25,3 +26,7 @@ Wire CI eval gates at the onset seam, measure the constraint-violation share lik
 ## What this builds on
 
 - [[benchmarks-miss-interaction-level-misalignment-behind-false-success-claims|Benchmarks miss interaction-level misalignment behind false success claims]]
+
+## How it relates
+
+- Extends [[benchmarks-miss-interaction-level-misalignment-behind-false-success-claims|Benchmarks miss interaction-level misalignment behind false success claims]]: A explicitly builds on B’s outcome/interaction-level misalignment claim and adds a new timing condition: gates at the onset seam rather than end of run.

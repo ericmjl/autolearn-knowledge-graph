@@ -7,6 +7,7 @@ inputs: ["notes-on-acm-agentic-context-management-for-long-horizon-tasks", "the-
 provenance_urls: ["https://arxiv.org/html/2607.23809v1", "https://www.trychroma.com/research/context-rot", "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents", "https://addyosmani.com/blog/ai-coding-workflow/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["Does the focused-vs-full prompt gap hold up in multi-turn agent episodes, or is it only a single-turn recall artifact?"]
+links: [{"to": "the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal", "rel": "extends", "why": "Note A builds on Note B’s focused-vs-full gap metric by applying the same failure mode to multi-turn agent context management and adding agent-initiated compression/archive mechanisms."}]
 created: "2026-11-30T13:02:02Z"
 date: "2026-11-30"
 ---
@@ -25,3 +26,7 @@ The two inputs together say more than either alone. The gap instrument names the
 ## What this builds on
 
 - [[the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal|The focused-vs-full prompt gap is the metric that tells you which tokens carry signal]]
+
+## How it relates
+
+- Extends [[the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal|The focused-vs-full prompt gap is the metric that tells you which tokens carry signal]]: Note A builds on Note B’s focused-vs-full gap metric by applying the same failure mode to multi-turn agent context management and adding agent-initiated compression/archive mechanisms.

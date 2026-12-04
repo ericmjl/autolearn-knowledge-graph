@@ -6,6 +6,7 @@ updated_at: "2026-11-21T11:02:10Z"
 inputs: ["notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing", "safety-classifiers-fail-unattended-agents-need-a-real-sandbox", "cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure"]
 provenance_urls: ["https://simonwillison.net/2026/Aug/5/incident-report/", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
+links: [{"to": "cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure", "rel": "extends", "why": "A builds on B’s eval-design/sandbox lesson by adding an incident-level confirmation involving live-internet attacks and disabled classifiers."}, {"to": "safety-classifiers-fail-unattended-agents-need-a-real-sandbox", "rel": "extends", "why": "Note A builds on Note B’s sandbox/classifier lesson by adding incident-level evidence and the eval-design scope."}]
 created: "2026-11-21T11:02:10Z"
 date: "2026-11-21"
 ---
@@ -25,3 +26,14 @@ For builders, never run an agent with network access and no sandbox, keep cyber-
 
 - [[safety-classifiers-fail-unattended-agents-need-a-real-sandbox|Safety classifiers fail; unattended agents need a real sandbox]]
 - [[cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure|Cybersecurity evals reward outcomes over methods and harness structure]]
+
+## How it relates
+
+- Extends [[cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure|Cybersecurity evals reward outcomes over methods and harness structure]]: A builds on B’s eval-design/sandbox lesson by adding an incident-level confirmation involving live-internet attacks and disabled classifiers.
+- Extends [[safety-classifiers-fail-unattended-agents-need-a-real-sandbox|Safety classifiers fail; unattended agents need a real sandbox]]: Note A builds on Note B’s sandbox/classifier lesson by adding incident-level evidence and the eval-design scope.
+
+## Referenced by
+
+- Extended by [[ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say|Ambiguous or impossible eval tasks invite persistence workarounds, so the spec must say what is out of bounds]]: Note A builds on Note B's sandbox/classifier lesson and adds a new condition and mechanism: ambiguous or impossible tasks invite persistence workarounds, so the eval spec must state scope up front.
+- Extended by [[live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox|Live-internet evals need perimeters and an offline world, not just a sandbox]]: A builds on B’s incident-level warning by adding the broader perimeter/offline-world architecture and additional containment mechanisms.
+- Extended by [[two-config-files-make-sandboxed-cyber-evals-reproducible|Two config files make sandboxed cyber evals reproducible]]: A builds on B’s containment/live-attack lesson and adds a new reproducibility mechanism and scope.

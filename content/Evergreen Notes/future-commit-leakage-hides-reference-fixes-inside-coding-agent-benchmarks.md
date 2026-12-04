@@ -7,6 +7,7 @@ inputs: ["notes-on-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agen
 provenance_urls: ["https://arxiv.org/html/2606.12344v2", "https://cursor.com/blog/reward-hacking-coding-benchmarks", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["What other leakage channels beyond git history and web lookup do coding-agent benchmarks miss?"]
+links: [{"to": "transcript-audits-and-sealed-harnesses-separate-capability-from-answer-retrieval", "rel": "extends", "why": "A explicitly builds on B’s sealed-harness/transcript-audit framework and adds a new leakage channel plus quantified cost."}]
 created: "2026-12-01T12:01:53Z"
 date: "2026-12-01"
 ---
@@ -27,3 +28,11 @@ Seal every repository handed to an agent benchmark the same way: reset to the ba
 ## What this builds on
 
 - [[transcript-audits-and-sealed-harnesses-separate-capability-from-answer-retrieval|Transcript audits and sealed harnesses separate capability from answer retrieval]]
+
+## How it relates
+
+- Extends [[transcript-audits-and-sealed-harnesses-separate-capability-from-answer-retrieval|Transcript audits and sealed harnesses separate capability from answer retrieval]]: A explicitly builds on B’s sealed-harness/transcript-audit framework and adds a new leakage channel plus quantified cost.
+
+## Referenced by
+
+- Extended by [[contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model|Contamination can come from the prompt itself, not only from the harness around the model]]: A keeps the harness-side leakage point and adds a new task-side/prompt-side contamination channel.

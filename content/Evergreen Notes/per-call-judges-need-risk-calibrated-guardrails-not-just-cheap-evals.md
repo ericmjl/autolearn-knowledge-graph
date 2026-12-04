@@ -7,6 +7,7 @@ inputs: ["notes-on-task-specific-llm-evals-that-do-don-t-work", "purpose-built-s
 provenance_urls: ["https://eugeneyan.com/writing/evals/", "https://galileo.ai/blog/llm-evaluation-step-by-step-guide", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
 answers_questions: ["Does per-transaction product-specific evaluation hold up in high-stakes deployments where a false negative matters more than cost?"]
+links: [{"to": "purpose-built-small-evaluators-make-product-specific-evals-run-on-every-transaction", "rel": "extends", "why": "A builds on B's purpose-built small-evaluator/100%-traffic mechanism and adds the missing risk-calibrated guardrail layer for residual failures."}]
 created: "2026-11-23T05:03:43Z"
 date: "2026-11-23"
 ---
@@ -25,3 +26,12 @@ When false negatives matter more than cost, run the cheap judge on every call an
 ## What this builds on
 
 - [[purpose-built-small-evaluators-make-product-specific-evals-run-on-every-transaction|Purpose-built small evaluators make product-specific evals run on every transaction]]
+
+## How it relates
+
+- Extends [[purpose-built-small-evaluators-make-product-specific-evals-run-on-every-transaction|Purpose-built small evaluators make product-specific evals run on every transaction]]: A builds on B's purpose-built small-evaluator/100%-traffic mechanism and adds the missing risk-calibrated guardrail layer for residual failures.
+
+## Referenced by
+
+- Extended by [[costly-per-call-judges-should-escalate-only-miscalibrated-cases|Costly per-call judges should escalate only miscalibrated cases]]: A builds on B's complement claim and adds the escalation-band/cascade mechanism and evidence.
+- Extended by [[per-agent-calibration-not-static-thresholds-tunes-guardrails-in-production|Per-agent calibration, not static thresholds, tunes guardrails in production]]: Note A builds on Note B’s complementarity claim and adds concrete production mechanisms and scope from the Uber source.

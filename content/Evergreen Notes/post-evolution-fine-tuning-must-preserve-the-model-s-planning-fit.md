@@ -7,6 +7,7 @@ inputs: ["notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-w
 provenance_urls: ["https://arxiv.org/html/2609.09134v1", "https://arxiv.org/html/2608.24804v1", "https://arxiv.org/html/2607.12227v4", "https://lilianweng.github.io/posts/2026-07-04-harness/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["What does the current evidence say about harness evolution transferring across model families without re-evolution, and when does it fail?"]
+links: [{"to": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest", "rel": "extends", "why": "Note A builds on Note B’s harness-evolution discipline and adds the model-side planning-fit condition and on-policy correction mechanism."}]
 created: "2026-11-28T17:03:09Z"
 date: "2026-11-28"
 ---
@@ -27,3 +28,7 @@ The two together show that harness evolution is one half of a joint system. Hone
 ## What this builds on
 
 - [[stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest|Stratified search plus proposer-hidden selection tasks keep harness evolution honest]]
+
+## How it relates
+
+- Extends [[stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest|Stratified search plus proposer-hidden selection tasks keep harness evolution honest]]: Note A builds on Note B’s harness-evolution discipline and adds the model-side planning-fit condition and on-policy correction mechanism.

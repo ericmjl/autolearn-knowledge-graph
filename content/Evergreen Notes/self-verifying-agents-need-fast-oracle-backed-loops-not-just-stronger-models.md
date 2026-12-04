@@ -7,6 +7,7 @@ inputs: ["notes-on-agentic-verification", "notes-on-your-ai-product-needs-evals-
 provenance_urls: ["https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://konghq.com/blog/engineering/how-we-used-agentic-ai-to-fix-kong-gateways-flakiest-tests"]
 refutation_status: "untested"
 answers_questions: ["How do self-verifying agents handle flaky tests and oracle rot in fast feedback loops?"]
+links: [{"to": "growing-capability-makes-proxy-rewards-less-reliable", "rel": "extends", "why": "B builds on A’s warning about proxies/evals under pressure by adding the self-verifying-agent mechanism, oracle requirements, and fast deterministic loop conditions."}, {"to": "harness-evolution-makes-the-harness-itself-the-optimization-target", "rel": "extends", "why": "Note B adds the fast, deterministic, oracle-backed loop mechanism and conditions to the self-verifying/evaluator-outside-the-loop idea in Note A."}, {"to": "zone-maps-characterization-tests-and-durable-research-artifacts-make-brownfield-changes", "rel": "extends", "why": "B builds on A's characterization-test/pinning idea and adds the oracle-backed fast-loop mechanism and verification bottleneck."}]
 created: "2026-11-21T03:07:58Z"
 date: "2026-11-21"
 ---
@@ -27,3 +28,13 @@ Together, the two sources show that oracle rot is a verification-design problem,
 ## What this builds on
 
 - None yet.
+
+## How it relates
+
+- Extends [[growing-capability-makes-proxy-rewards-less-reliable|Growing capability makes proxy rewards less reliable]]: B builds on A’s warning about proxies/evals under pressure by adding the self-verifying-agent mechanism, oracle requirements, and fast deterministic loop conditions.
+- Extends [[harness-evolution-makes-the-harness-itself-the-optimization-target|Harness evolution makes the harness itself the optimization target]]: Note B adds the fast, deterministic, oracle-backed loop mechanism and conditions to the self-verifying/evaluator-outside-the-loop idea in Note A.
+- Extends [[zone-maps-characterization-tests-and-durable-research-artifacts-make-brownfield-changes|Zone maps, characterization tests, and durable research artifacts make brownfield changes trustworthy]]: B builds on A's characterization-test/pinning idea and adds the oracle-backed fast-loop mechanism and verification bottleneck.
+
+## Referenced by
+
+- Extended by [[flaky-test-substrate-poisons-agent-loops-quarantine-and-attribution-precede-the-loop|Flaky test substrate poisons agent loops; quarantine and attribution precede the loop]]: A builds on B's fast/deterministic oracle loop and adds the quarantine-and-attribution pre-loop mechanism.

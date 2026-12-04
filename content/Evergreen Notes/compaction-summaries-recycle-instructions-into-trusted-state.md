@@ -7,6 +7,7 @@ inputs: ["notes-on-self-generated-prompt-injections-in-compaction-summaries", "p
 provenance_urls: ["https://simonwillison.net/2026/Sep/17/compaction-summaries/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://pydantic.dev/docs/ai/capabilities/compaction/"]
 refutation_status: "untested"
 answers_questions: ["How do agent frameworks mark compaction summaries as untrusted data, and does any provider now bind summary text to a trust level?"]
+links: [{"to": "prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication", "rel": "supports", "why": "Note A gives a concrete mechanism/example of untrusted content being consumed as trusted state, independently evidencing Note B's claim that prompt-based instructions cannot reliably separate trusted from untrusted content."}]
 created: "2026-11-21T03:13:49Z"
 date: "2026-11-21"
 ---
@@ -26,3 +27,13 @@ This is the same trust gap as the encrypted reasoning blocks documented in the r
 ## What this builds on
 
 - [[prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication|Prompt injection defeats prompt defenses; separate data, content, and communication]]
+
+## How it relates
+
+- Supports [[prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication|Prompt injection defeats prompt defenses; separate data, content, and communication]]: Note A gives a concrete mechanism/example of untrusted content being consumed as trusted state, independently evidencing Note B's claim that prompt-based instructions cannot reliably separate trusted from untrusted content.
+
+## Referenced by
+
+- Extended by [[code-level-provenance-checks-catch-laundered-compaction-summaries|Code-level provenance checks catch laundered compaction summaries]]: Note A builds on Note B's trusted-slot/harness-boundary framing and adds a code-level provenance mechanism and wider scope.
+- Extended by [[encrypted-reasoning-traces-replay-as-trusted-state-across-sessions|Encrypted reasoning traces replay as trusted state across sessions]]: A explicitly builds on B's trust-gap shape and adds a new scope: portability across models and users rather than one session.
+- Extended by [[typed-invariants-turn-compaction-boundaries-into-testable-checkpoints|Typed invariants turn compaction boundaries into testable checkpoints]]: Note A builds on Note B’s origin/position-gap account and adds typed invariants, repeated-compaction loss, milestone rebuilds, and monitoring.

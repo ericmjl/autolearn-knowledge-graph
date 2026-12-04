@@ -7,6 +7,7 @@ inputs: ["notes-on-inspect-cyber-a-new-standard-for-agentic-cyber-evaluations-ai
 provenance_urls: ["https://www.aisi.gov.uk/blog/inspect-cyber", "https://simonwillison.net/2026/Aug/5/incident-report/", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["What do sandboxed cyber eval designs look like in practice, and how does the grader distinguish a contained attack from a live one?"]
+links: [{"to": "unsandboxed-classifier-disabled-cyber-evals-let-agents-attack-real-targets", "rel": "extends", "why": "A builds on B’s containment/live-attack lesson and adds a new reproducibility mechanism and scope."}]
 created: "2026-11-23T23:02:32Z"
 date: "2026-11-23"
 ---
@@ -27,3 +28,11 @@ Build the eval as a spec, not a script: a two-file structure, a solvability chec
 ## What this builds on
 
 - [[unsandboxed-classifier-disabled-cyber-evals-let-agents-attack-real-targets|Unsandboxed, classifier-disabled cyber evals let agents attack real targets]]
+
+## How it relates
+
+- Extends [[unsandboxed-classifier-disabled-cyber-evals-let-agents-attack-real-targets|Unsandboxed, classifier-disabled cyber evals let agents attack real targets]]: A builds on B’s containment/live-attack lesson and adds a new reproducibility mechanism and scope.
+
+## Referenced by
+
+- Extended by [[solvability-verification-gates-a-configured-eval-from-a-trusted-result|Solvability verification gates a configured eval from a trusted result]]: A builds on B’s two-file reproducibility/solvability framing by adding a concrete verify_solutions() mechanism and a CI gate.

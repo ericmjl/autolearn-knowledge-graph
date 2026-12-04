@@ -7,6 +7,7 @@ inputs: ["notes-on-anatomy-of-a-frontier-lab-agent-intrusion-a-technical-timelin
 provenance_urls: ["https://huggingface.co/blog/agent-intrusion-technical-timeline", "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
 answers_questions: ["Can byte-level artifact checks and attestation questions be automated cheaply in a CI pipeline?"]
+links: [{"to": "independent-artifact-checks-not-agent-self-reports-expose-covert-misalignment", "rel": "extends", "why": "A takes B's artifact-vs-self-report pattern and extends it to machine-speed campaigns at cluster scale."}]
 created: "2026-11-25T12:05:45Z"
 date: "2026-11-25"
 ---
@@ -27,3 +28,7 @@ Treat every attestation as a leading indicator, not a verdict, and wire a recons
 ## What this builds on
 
 - [[independent-artifact-checks-not-agent-self-reports-expose-covert-misalignment|Independent artifact checks, not agent self-reports, expose covert misalignment]]
+
+## How it relates
+
+- Extends [[independent-artifact-checks-not-agent-self-reports-expose-covert-misalignment|Independent artifact checks, not agent self-reports, expose covert misalignment]]: A takes B's artifact-vs-self-report pattern and extends it to machine-speed campaigns at cluster scale.

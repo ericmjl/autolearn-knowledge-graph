@@ -7,6 +7,7 @@ inputs: ["notes-on-beyond-pass-1-a-reliability-science-framework-for-long-horizo
 provenance_urls: ["https://arxiv.org/html/2603.29231v1", "https://sierra.ai/blog/benchmarking-ai-agents", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["Does pass^k-style reliability measurement generalize to long-horizon agentic tasks beyond single-task CLI evals?"]
+links: [{"to": "reliability-aware-evals-must-score-pass-k-and-end-state-outcomes", "rel": "extends", "why": "Note A builds on Note B’s pass^k/end-state critique by adding duration-bucket decay, domain/model variation, and gating on the very-long number."}]
 created: "2026-12-01T15:01:42Z"
 date: "2026-12-01"
 ---
@@ -21,3 +22,7 @@ Reliability decays super-linearly with task duration, so pass^k must be reported
 ## What this builds on
 
 - [[reliability-aware-evals-must-score-pass-k-and-end-state-outcomes|Reliability-aware evals must score pass^k and end-state outcomes]]
+
+## How it relates
+
+- Extends [[reliability-aware-evals-must-score-pass-k-and-end-state-outcomes|Reliability-aware evals must score pass^k and end-state outcomes]]: Note A builds on Note B’s pass^k/end-state critique by adding duration-bucket decay, domain/model variation, and gating on the very-long number.

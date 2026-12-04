@@ -7,6 +7,7 @@ inputs: ["notes-on-llm-as-a-judge-is-not-an-oracle-why-self-improving-agents-nee
 provenance_urls: ["https://arxiv.org/abs/2609.02246", "https://www.desplega.ai/blog/deep-dive-ai-agent-quality-gates", "https://arxiv.org/html/2609.31937v1", "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/", "https://sygentai.com/blog/2026-09-09-your-held-out-cases-get-spent-the-moment-the-agent-sees-them", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
 answers_questions: ["How do independent semantic judges get calibrated against human-labeled sets, and what false-accept and false-reject rates are achievable?"]
+links: [{"to": "semantic-gates-need-an-independent-calibrated-judge-not-the-actor-s-own-check", "rel": "extends", "why": "A builds on B's independent-judge claim by adding ordered authority, deterministic-check precedence, canary/holdout metering, and the point that calibration alone is not the fix."}, {"to": "held-out-cases-are-finite-inventory-never-a-renewable-service", "rel": "extends", "why": "Note A builds on Note B by adding the condition that frozen holdouts and leak prohibition only hold when the holdout is metered as a finite supply."}]
 created: "2026-12-03T10:04:13Z"
 date: "2026-12-03"
 ---
@@ -28,3 +29,8 @@ Start with the deterministic layer: freeze the holdout, install canary cases, de
 
 - [[semantic-gates-need-an-independent-calibrated-judge-not-the-actor-s-own-check|Semantic gates need an independent, calibrated judge, not the actor's own check]]
 - [[held-out-cases-are-finite-inventory-never-a-renewable-service|Held-out cases are finite inventory, never a renewable service]]
+
+## How it relates
+
+- Extends [[semantic-gates-need-an-independent-calibrated-judge-not-the-actor-s-own-check|Semantic gates need an independent, calibrated judge, not the actor's own check]]: A builds on B's independent-judge claim by adding ordered authority, deterministic-check precedence, canary/holdout metering, and the point that calibration alone is not the fix.
+- Extends [[held-out-cases-are-finite-inventory-never-a-renewable-service|Held-out cases are finite inventory, never a renewable service]]: Note A builds on Note B by adding the condition that frozen holdouts and leak prohibition only hold when the holdout is metered as a finite supply.

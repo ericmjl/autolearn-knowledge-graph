@@ -7,6 +7,7 @@ inputs: ["notes-on-paper-page-ventor-qtest-threat-model-driven-verification-of-v
 provenance_urls: ["https://huggingface.co/papers/2608.16391", "https://arxiv.org/abs/2607.20860", "https://www.fiddler.ai/blog/llm-routers-cost-vs-quality", "https://www.langchain.com/blog/switchyard-agent-routing-benchmark", "https://managed-code.com/blog-post/are-ai-agents-more-expensive-than-humans", "https://larsfaye.com/articles/agentic-coding-is-a-trap", "https://blog.anthropic.com/building-effective-agents", "https://www.orcarouter.ai/blog/auto-router"]
 refutation_status: "untested"
 answers_questions: ["How does a black-box backend audit extend to multi-provider routing where the served model varies per request?"]
+links: [{"to": "a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie", "rel": "extends", "why": "Note A builds on Note B’s re-verification discipline and adds a new tail-focused fidelity mechanism."}]
 created: "2026-12-01T04:02:04Z"
 date: "2026-12-01"
 ---
@@ -27,3 +28,7 @@ The sampled routing note supplies the other half: the served-backend trail is a 
 ## What this builds on
 
 - [[a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie|A routing audit trail must be re-verified or it reports a lie]]
+
+## How it relates
+
+- Extends [[a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie|A routing audit trail must be re-verified or it reports a lie]]: Note A builds on Note B’s re-verification discipline and adds a new tail-focused fidelity mechanism.

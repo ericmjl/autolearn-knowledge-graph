@@ -7,6 +7,7 @@ inputs: ["notes-on-detecting-high-stakes-interactions-with-activation-probes", "
 provenance_urls: ["https://arxiv.org/html/2506.10805v1", "https://openai.com/index/how-we-detect-frontier-model-misalignment/", "https://arxiv.org/html/2609.19101v2", "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://www.goodfire.com/research/reward-hacking-activation-monitors"]
 refutation_status: "untested"
 answers_questions: ["What false-alarm rates and responder bandwidth justify auto-pausing a workload on an activation-probe flag?"]
+links: [{"to": "probe-flags-trigger-pauses-and-escalations-in-production-not-just-logs", "rel": "extends", "why": "Note A builds on Note B’s production escalation pipeline and adds the precise division of labor: probes as the cheap first-stage filter, with reviewers/high-priority pauses deciding what happens."}]
 created: "2026-11-27T16:03:16Z"
 date: "2026-11-27"
 ---
@@ -27,3 +28,11 @@ Run probes tuned for high recall as an 80-90%-of-traffic filter at a deliberate 
 ## What this builds on
 
 - [[probe-flags-trigger-pauses-and-escalations-in-production-not-just-logs|Probe flags trigger pauses and escalations in production, not just logs]]
+
+## How it relates
+
+- Extends [[probe-flags-trigger-pauses-and-escalations-in-production-not-just-logs|Probe flags trigger pauses and escalations in production, not just logs]]: Note A builds on Note B’s production escalation pipeline and adds the precise division of labor: probes as the cheap first-stage filter, with reviewers/high-priority pauses deciding what happens.
+
+## Referenced by
+
+- Extended by [[probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix|Probe recall collapses under sequence-length drift; aggregation architecture is the fix]]: A keeps B’s filter-stage claim but adds a new condition/mechanism: recall must match the deployment distribution, with aggregation architecture as the fix.

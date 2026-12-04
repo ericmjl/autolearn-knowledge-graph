@@ -7,6 +7,7 @@ inputs: ["notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-fra
 provenance_urls: ["https://aws.amazon.com/blogs/machine-learning/building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock-agentcore/", "https://agentengineering.org/articles/designing-tools-for-agents/", "https://addyosmani.com/blog/ai-coding-workflow/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["What does a first-call tool-selection eval against held-out cases look like in practice — how do you build the held-out set and what do you measure?"]
+links: [{"to": "well-crafted-tool-interfaces-rival-model-choice", "rel": "extends", "why": "Note A builds on Note B’s claim about tool surfaces by adding a concrete held-out/sentinel measurement layer around that surface."}]
 created: "2026-11-26T08:04:02Z"
 date: "2026-11-26"
 ---
@@ -27,3 +28,7 @@ Put tool-level held-out tests in front of every end-to-end score: freeze validat
 ## What this builds on
 
 - [[well-crafted-tool-interfaces-rival-model-choice|Well-crafted tool interfaces rival model choice]]
+
+## How it relates
+
+- Extends [[well-crafted-tool-interfaces-rival-model-choice|Well-crafted tool interfaces rival model choice]]: Note A builds on Note B’s claim about tool surfaces by adding a concrete held-out/sentinel measurement layer around that surface.

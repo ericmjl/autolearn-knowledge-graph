@@ -7,6 +7,7 @@ inputs: ["notes-on-why-vector-search-alone-isn-t-enough-hybrid-retrieval-for-rag
 provenance_urls: ["https://www.infoq.com/articles/vector-search-hybrid-retrieval-rag/", "https://atlan.com/know/llm-wiki-vs-rag-knowledge-base/", "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation"]
 refutation_status: "untested"
 answers_questions: ["Where exactly does the 50,000-100,000 token wiki ceiling land in practice — does the crossover shift with retrieval quality (hybrid vs pure vector)?"]
+links: [{"to": "scale-sets-the-wiki-versus-rag-crossover", "rel": "extends", "why": "Note A builds on Note B's hard 50,000-100,000-token crossover and adds a new mechanism/scope: the ceiling depends on the fused retrieval stack and exact-entity task success, not token count alone."}]
 created: "2026-12-02T20:02:29Z"
 date: "2026-12-02"
 ---
@@ -25,3 +26,7 @@ The synthesis is that the wiki ceiling is a property of the retrieval stack stac
 ## What this builds on
 
 - [[scale-sets-the-wiki-versus-rag-crossover|Scale sets the wiki-versus-RAG crossover]]
+
+## How it relates
+
+- Extends [[scale-sets-the-wiki-versus-rag-crossover|Scale sets the wiki-versus-RAG crossover]]: Note A builds on Note B's hard 50,000-100,000-token crossover and adds a new mechanism/scope: the ceiling depends on the fused retrieval stack and exact-entity task success, not token count alone.

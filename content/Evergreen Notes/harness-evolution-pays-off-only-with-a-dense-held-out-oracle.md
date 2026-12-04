@@ -7,6 +7,7 @@ inputs: ["notes-on-rethinking-the-evaluation-of-harness-evolution-for-agents", "
 provenance_urls: ["https://arxiv.org/html/2607.12227v4", "https://lilianweng.github.io/posts/2026-07-04-harness/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://arxiv.org/html/2607.08124v3"]
 refutation_status: "untested"
 answers_questions: ["What do the harness-evolution methods say about drift when the oracle signal is slow or flaky, and how does the verifier stay outside the evolver's loop in practice?", "How do held-out oracles get constructed for harness evolution, and what makes them dense enough to guide revisions?"]
+links: [{"to": "harness-evolution-makes-the-harness-itself-the-optimization-target", "rel": "extends", "why": "A adds the dense-trace/proxy mechanism and post-selection-gate condition to B's broader claim that the harness is the optimization target with controls outside the loop."}]
 created: "2026-11-21T21:07:17Z"
 date: "2026-11-21"
 ---
@@ -28,3 +29,15 @@ Run adaptation on trace and proxy evidence, keep the held-out scorer outside the
 ## What this builds on
 
 - [[harness-evolution-makes-the-harness-itself-the-optimization-target|Harness evolution makes the harness itself the optimization target]]
+
+## How it relates
+
+- Extends [[harness-evolution-makes-the-harness-itself-the-optimization-target|Harness evolution makes the harness itself the optimization target]]: A adds the dense-trace/proxy mechanism and post-selection-gate condition to B's broader claim that the harness is the optimization target with controls outside the loop.
+
+## Referenced by
+
+- Extended by [[evolved-harnesses-transfer-to-compact-agents-when-the-state-they-encode-is-frozen-not|Evolved harnesses transfer to compact agents when the state they encode is frozen, not just the model]]: A builds on B’s finding that batch-specific evolved harnesses transfer across models by adding the frozen-harness-state mechanism and compact-student distillation scope.
+- Extended by [[harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer|Harness-evolution gains decompose into shortcuts, compute, and small residual transfer]]: Note A builds on Note B's post-selection-oracle framing and adds HDA decomposition plus benchmark-specific evidence for what the gate must measure.
+- Extended by [[held-out-tasks-still-share-one-protocol-so-harness-gains-need-protocol-stress-tests|Held-out tasks still share one protocol, so harness gains need protocol stress-tests]]: Note A builds on Note B's dense-held-out-oracle claim by adding the protocol-inheritance blind spot and a stress-test requirement.
+- Extended by [[regret-guided-gating-turns-harness-selection-into-a-non-regression-decision|Regret-guided gating turns harness selection into a non-regression decision]]: Note A builds on Note B's held-out-oracle/dense-trace framing and adds a concrete regret-guided gating mechanism and results.
+- Extended by [[stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest|Stratified search plus proposer-hidden selection tasks keep harness evolution honest]]: A builds on B’s held-out-oracle/post-selection framing by adding a concrete stratified proposer-hidden selection mechanism.

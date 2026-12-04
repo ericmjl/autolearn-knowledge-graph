@@ -7,6 +7,7 @@ inputs: ["notes-on-faithfulness-evaluator", "claim-level-faithfulness-is-the-act
 provenance_urls: ["https://strandsagents.com/docs/user-guide/evals-sdk/evaluators/faithfulness_evaluator/", "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["What does claim-level faithfulness add for agents, not just single-shot QA, where the answer is composed across many tool calls?"]
+links: [{"to": "claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context", "rel": "extends", "why": "Note A builds on Note B’s claim-level faithfulness approach and adds the agent-specific trace-level unit of evaluation."}]
 created: "2026-11-30T10:01:38Z"
 date: "2026-11-30"
 ---
@@ -25,3 +26,7 @@ The synthesis goes beyond either input: the claim-level faithfulness note tells 
 ## What this builds on
 
 - [[claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context|Claim-level faithfulness is the actionable check that a grounded model used its context]]
+
+## How it relates
+
+- Extends [[claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context|Claim-level faithfulness is the actionable check that a grounded model used its context]]: Note A builds on Note B’s claim-level faithfulness approach and adds the agent-specific trace-level unit of evaluation.

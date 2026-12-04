@@ -25,3 +25,8 @@ Together, the two sources show that the same flexibility that makes unstructured
 ## What this builds on
 
 - None yet.
+
+## Referenced by
+
+- Extended by [[high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable|High-level trace patterns, not raw transcripts, make multi-agent coordination auditable]]: Note A builds on Note B’s opacity/verbosity diagnosis and adds the auditable mechanism: typed artifacts, supervisor/independent-scratchpad structure, confidence routing, and concrete audit hooks.
+- Extended by [[independent-oversight-roles-not-shared-visibility-keep-agents-honest|Independent oversight roles, not shared visibility, keep agents honest]]: Note A builds on Note B's opacity/verbosity tradeoff and adds a governance-oversight mechanism and design rule.

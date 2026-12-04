@@ -7,6 +7,7 @@ inputs: ["notes-on-agent-evaluation-readiness-checklist", "public-eval-headlines
 provenance_urls: ["https://www.langchain.com/blog/agent-evaluation-readiness-checklist", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["What gates should a small internal eval harness run before trusting a public benchmark headline, beyond pass^k and raw error analysis?"]
+links: [{"to": "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits", "rel": "extends", "why": "A builds on B’s shortlist-not-verdict point by adding the internal gate machinery, grader design, error analysis, and operational metrics."}]
 created: "2026-11-25T18:07:18Z"
 date: "2026-11-25"
 ---
@@ -27,3 +28,11 @@ The synthesis none of the two inputs states alone: the public headline note teac
 ## What this builds on
 
 - [[public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits|Public eval headlines hide reliability, grader noise, and single-shot limits]]
+
+## How it relates
+
+- Extends [[public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits|Public eval headlines hide reliability, grader noise, and single-shot limits]]: A builds on B’s shortlist-not-verdict point by adding the internal gate machinery, grader design, error analysis, and operational metrics.
+
+## Referenced by
+
+- Extended by [[a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them|A CI gate misses slow leaks; baselines and shadow evals catch them]]: Note A builds on Note B's gated-harness claim by adding the drift/slow-leak layer: baselines, shadow evals, trend watchers, and refresh cadence.

@@ -7,6 +7,7 @@ inputs: ["notes-on-does-rag-know-when-retrieval-is-wrong-diagnosing-context-comp
 provenance_urls: ["https://arxiv.org/html/2605.14473v4", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How can a system detect that a model misread retrieved context after grounding?"]
+links: [{"to": "grounding-reduces-hallucination-but-cannot-eliminate-it", "rel": "extends", "why": "Note A explicitly builds on Note B's known limit of grounding and adds a new diagnostic mechanism (decomposition plus trace perturbation) to determine which source controlled the answer."}]
 created: "2026-11-26T10:02:35Z"
 date: "2026-11-26"
 ---
@@ -27,3 +28,11 @@ Use CDD-style decomposition as a diagnostic layer alongside faithfulness scoring
 ## What this builds on
 
 - [[grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]]
+
+## How it relates
+
+- Extends [[grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]]: Note A explicitly builds on Note B's known limit of grounding and adds a new diagnostic mechanism (decomposition plus trace perturbation) to determine which source controlled the answer.
+
+## Referenced by
+
+- Extended by [[decomposition-transfers-to-real-rag-only-with-a-precision-filter|Decomposition transfers to real RAG only with a precision filter]]: A builds on B’s decompose-then-filter framing and adds a new condition/scope: real-RAG coverage only works when paired with a precision filter/reranker.

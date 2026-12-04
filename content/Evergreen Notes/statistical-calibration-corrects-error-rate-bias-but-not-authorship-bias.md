@@ -7,6 +7,7 @@ inputs: ["notes-on-how-to-correctly-report-llm-as-a-judge-evaluations", "self-an
 provenance_urls: ["https://arxiv.org/html/2511.21140", "https://aclanthology.org/2026.findings-emnlp.1571/", "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["Does self/other-label bias in LLM judges persist after calibration pipelines, and does judge independence hold when outputs are produced by the same underlying model as the judge?"]
+links: [{"to": "self-and-other-labels-not-output-quality-drive-llm-judge-bias", "rel": "extends", "why": "Note A builds on Note B's authorship-label mechanism and adds the orthogonal error-rate/calibration channel."}]
 created: "2026-12-04T02:03:26Z"
 date: "2026-12-04"
 ---
@@ -21,3 +22,7 @@ Statistical calibration corrects error-rate bias in LLM judge scores but leaves 
 ## What this builds on
 
 - [[self-and-other-labels-not-output-quality-drive-llm-judge-bias|Self- and other-labels, not output quality, drive LLM judge bias]]
+
+## How it relates
+
+- Extends [[self-and-other-labels-not-output-quality-drive-llm-judge-bias|Self- and other-labels, not output quality, drive LLM judge bias]]: Note A builds on Note B's authorship-label mechanism and adds the orthogonal error-rate/calibration channel.

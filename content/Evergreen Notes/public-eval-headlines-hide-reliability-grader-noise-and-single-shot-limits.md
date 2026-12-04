@@ -6,6 +6,7 @@ updated_at: "2026-11-21T05:03:04Z"
 inputs: ["notes-on-how-public-evals-work-and-fail-and-what-should-change", "simple-benchmark-scores-overstate-real-world-agent-reliability"]
 provenance_urls: ["https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
+links: [{"to": "simple-benchmark-scores-overstate-real-world-agent-reliability", "rel": "extends", "why": "Note A builds on Note B's narrow-benchmark/overfitting point and adds new failure modes: grader noise, average-pass-rate vs pass^k, single-shot mismatch, and cost."}]
 created: "2026-11-21T05:03:04Z"
 date: "2026-11-21"
 ---
@@ -26,3 +27,15 @@ Use public scores to narrow the models worth testing, then run the final check i
 ## What this builds on
 
 - [[simple-benchmark-scores-overstate-real-world-agent-reliability|Simple benchmark scores overstate real-world agent reliability]]
+
+## How it relates
+
+- Extends [[simple-benchmark-scores-overstate-real-world-agent-reliability|Simple benchmark scores overstate real-world agent reliability]]: Note A builds on Note B's narrow-benchmark/overfitting point and adds new failure modes: grader noise, average-pass-rate vs pass^k, single-shot mismatch, and cost.
+
+## Referenced by
+
+- Extended by [[a-public-headline-earns-trust-only-inside-your-own-gated-harness|A public headline earns trust only inside your own gated harness]]: A builds on B’s shortlist-not-verdict point by adding the internal gate machinery, grader design, error analysis, and operational metrics.
+- Extended by [[audit-benchmark-instructions-and-graders-before-trusting-scores|Audit benchmark instructions and graders before trusting scores]]: A builds on B's warning about headline scores and grader noise by adding a concrete mechanical audit procedure and examples.
+- Extended by [[cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure|Cybersecurity evals reward outcomes over methods and harness structure]]: Note A builds on Note B’s general warning about public eval headlines and applies/hardens it to cybersecurity benchmarks.
+- Extended by [[eval-graders-should-turn-scores-into-a-baseline-decision-not-a-headline|Eval graders should turn scores into a baseline decision, not a headline]]: Note A builds on Note B’s diagnosis by adding an operational grader-fix framework: repeat sampling, person-gated losses, stability gating, and missing results kept out of scoring.
+- Extended by [[reliability-aware-evals-must-score-pass-k-and-end-state-outcomes|Reliability-aware evals must score pass^k and end-state outcomes]]: Note A builds on Note B’s critique of public headline scores by adding the pass^k mechanism and end-state scoring.

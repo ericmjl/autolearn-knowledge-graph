@@ -7,6 +7,7 @@ inputs: ["notes-on-the-evaluation-crisis-why-nobody-actually-knowsif-their-llm-i
 provenance_urls: ["https://www.theaiproductmarketer.com/post/the-evaluation-crisis-why-nobody-actually-knowsif-their-llm-is-getting-better", "https://levystreet.com/engineering/ai-agent-evaluations/", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
 answers_questions: ["How do sealed holdouts interact with production traffic sampling to keep eval suites honest?"]
+links: [{"to": "sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest", "rel": "extends", "why": "A builds on B's sealed-holdout/real-case-suite idea and adds new conditions and mechanisms: a 15% per-category floor, quarterly holdout rotation, online production signals, and Active/Holdout gap quantification."}]
 created: "2026-12-01T13:01:38Z"
 date: "2026-12-01"
 ---
@@ -21,3 +22,7 @@ Sealing a 30% holdout of traffic-derived cases stops eval-set overfitting, becau
 ## What this builds on
 
 - [[sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest|Sealed holdouts and real-case task suites keep agent evals honest]]
+
+## How it relates
+
+- Extends [[sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest|Sealed holdouts and real-case task suites keep agent evals honest]]: A builds on B's sealed-holdout/real-case-suite idea and adds new conditions and mechanisms: a 15% per-category floor, quarterly holdout rotation, online production signals, and Active/Holdout gap quantification.

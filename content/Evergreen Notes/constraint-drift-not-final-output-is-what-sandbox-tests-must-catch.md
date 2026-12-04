@@ -7,6 +7,7 @@ inputs: ["notes-on-safe-multi-agent-behavior-must-be-maintained-not-merely-asser
 provenance_urls: ["https://arxiv.org/html/2605.10481v1", "https://en.wikipedia.org/wiki/Multi-agent_system", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How do teams detect and bound emergent protocol drift between LLM agents before deployment, and what sandbox tests actually catch it?"]
+links: [{"to": "redundant-multi-agent-systems-need-sandboxed-testing-and-guardrails", "rel": "extends", "why": "A builds on B’s sandboxing/guardrails point by adding the constraint-drift mechanism, drift modes, and transition-level governance scope."}]
 created: "2026-11-23T19:02:32Z"
 date: "2026-11-23"
 ---
@@ -25,3 +26,7 @@ The practical rule is to test at the trajectory level: check memory writes, dele
 ## What this builds on
 
 - [[redundant-multi-agent-systems-need-sandboxed-testing-and-guardrails|Redundant Multi-Agent Systems Need Sandboxed Testing and Guardrails]]
+
+## How it relates
+
+- Extends [[redundant-multi-agent-systems-need-sandboxed-testing-and-guardrails|Redundant Multi-Agent Systems Need Sandboxed Testing and Guardrails]]: A builds on B’s sandboxing/guardrails point by adding the constraint-drift mechanism, drift modes, and transition-level governance scope.

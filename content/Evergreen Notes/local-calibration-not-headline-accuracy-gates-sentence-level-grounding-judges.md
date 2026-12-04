@@ -7,6 +7,7 @@ inputs: ["notes-on-llm-judge-groundedness-evaluation-calibration-protocol", "sen
 provenance_urls: ["https://reliablecontext.com/articles/llm-judge-groundedness-calibration-protocol", "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How does a sentence-level grounding judge calibrate its threshold across domains?"]
+links: [{"to": "sentence-level-judgments-detect-when-grounded-agents-misread-context", "rel": "extends", "why": "Note A builds on Note B's sentence-level detection approach by adding a local calibration gate and release conditions."}]
 created: "2026-12-04T04:02:35Z"
 date: "2026-12-04"
 ---
@@ -27,3 +28,7 @@ Start with the simplest gate: four-label local set, crossed judge runs, per-clas
 ## What this builds on
 
 - [[sentence-level-judgments-detect-when-grounded-agents-misread-context|Sentence-level judgments detect when grounded agents misread context]]
+
+## How it relates
+
+- Extends [[sentence-level-judgments-detect-when-grounded-agents-misread-context|Sentence-level judgments detect when grounded agents misread context]]: Note A builds on Note B's sentence-level detection approach by adding a local calibration gate and release conditions.

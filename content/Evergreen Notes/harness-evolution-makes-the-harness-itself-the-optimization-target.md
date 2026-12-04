@@ -27,3 +27,11 @@ The synthesis with existing wiki notes is sharp: self-verifying agents need fast
 
 - [[self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models|Self-verifying agents need fast, oracle-backed loops, not just stronger models]]
 - [[cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure|Cybersecurity evals reward outcomes over methods and harness structure]]
+
+## Referenced by
+
+- Extended by [[harness-evolution-pays-off-only-with-a-dense-held-out-oracle|Harness evolution adapts on dense execution traces, gated by held-out oracles]]: A adds the dense-trace/proxy mechanism and post-selection-gate condition to B's broader claim that the harness is the optimization target with controls outside the loop.
+- Extended by [[held-out-evaluation-gates-harness-evolution-layered-checks-only-guide-it|Held-out evaluation gates harness evolution, layered checks only guide it]]: Note A builds on Note B's harness-evolution framing and adds the held-out-evaluation gating mechanism/scope.
+- Extended by [[regularized-selection-keeps-evolved-harnesses-from-memorizing-their-benchmarks|Regularized selection keeps evolved harnesses from memorizing their benchmarks]]: Note A builds on Note B's harness-evolution framing and adds a new selection/regularization mechanism and discipline for the evaluation signal.
+- Extended by [[self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models|Self-verifying agents need fast, oracle-backed loops, not just stronger models]]: Note B adds the fast, deterministic, oracle-backed loop mechanism and conditions to the self-verifying/evaluator-outside-the-loop idea in Note A.
+- Supported by [[cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure|Cybersecurity evals reward outcomes over methods and harness structure]]: Note B gives independent evidence that harness structure dominates raw model choice, supporting Note A’s claim that the harness is the optimization target.

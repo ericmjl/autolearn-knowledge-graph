@@ -7,6 +7,7 @@ inputs: ["notes-on-disrupting-a-coordinated-model-distillation-campaign", "share
 provenance_urls: ["https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/", "https://nsfocusglobal.com/ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen-via-cross-model-replay/", "https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/", "https://simonwillison.net/2026/Sep/17/compaction-summaries/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks", "https://openai.com/index/combatting-adversarial-distillation/"]
 refutation_status: "untested"
 answers_questions: ["What server-side mitigations did AI providers deploy after the shared-key reasoning block replay attack?", "What server-side controls close replayable encrypted-reasoning attacks, and what do partner-hosted deployments need to replicate them?", "How do providers intend to stop encrypted reasoning traces from being replayed across sessions and models, and is the fix architectural or protocol-level?"]
+links: [{"to": "shared-key-reasoning-blocks-turn-weak-siblings-into-decryption-oracles", "rel": "extends", "why": "A builds on B’s portable-block/replay threat by adding the binding/fingerprinting and request-level protections that close that surface."}]
 created: "2026-11-21T22:03:11Z"
 date: "2026-11-21"
 ---
@@ -29,3 +30,11 @@ Treat reasoning blocks and extraction traffic as one threat surface: bind each b
 ## What this builds on
 
 - [[shared-key-reasoning-blocks-turn-weak-siblings-into-decryption-oracles|Shared-key reasoning blocks turn weak siblings into decryption oracles]]
+
+## How it relates
+
+- Extends [[shared-key-reasoning-blocks-turn-weak-siblings-into-decryption-oracles|Shared-key reasoning blocks turn weak siblings into decryption oracles]]: A builds on B’s portable-block/replay threat by adding the binding/fingerprinting and request-level protections that close that surface.
+
+## Referenced by
+
+- Extended by [[leak-detection-must-live-at-the-decoder-and-gateway-not-the-conversation|Leak detection must live at the decoder and gateway, not the conversation]]: Note A builds on Note B’s binding/fingerprinting defense and adds a new scope: decoder-side, gateway-level, and public-trace leak surfaces beyond the conversation.

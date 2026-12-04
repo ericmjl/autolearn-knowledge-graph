@@ -7,6 +7,7 @@ inputs: ["notes-on-agent-wikipedia", "interleaved-reasoning-and-acting-ground-st
 provenance_urls: ["https://en.wikipedia.org/wiki/Agent", "https://arxiv.org/abs/2210.03629", "https://arxiv.org/abs/2005.11401"]
 refutation_status: "untested"
 answers_questions: ["How do interleaved reasoning-and-acting agents handle stale external sources once their sources age out?"]
+links: [{"to": "interleaved-reasoning-and-acting-ground-steps-in-external-sources", "rel": "extends", "why": "A builds on B's external-grounding mechanism and adds the loop/freshness design stance for autonomous agents."}]
 created: "2026-11-22T09:03:23Z"
 date: "2026-11-22"
 ---
@@ -25,3 +26,11 @@ For the reader: build the agent as a loop over live external state, where the lo
 ## What this builds on
 
 - [[interleaved-reasoning-and-acting-ground-steps-in-external-sources|Interleaved reasoning and acting ground steps in external sources]]
+
+## How it relates
+
+- Extends [[interleaved-reasoning-and-acting-ground-steps-in-external-sources|Interleaved reasoning and acting ground steps in external sources]]: A builds on B's external-grounding mechanism and adds the loop/freshness design stance for autonomous agents.
+
+## Referenced by
+
+- Extended by [[lineage-validity-not-state-freshness-authorizes-an-action|Lineage validity, not state freshness, authorizes an action]]: Note A builds on Note B’s loop-over-live-state stance by adding a new action-boundary lineage condition.

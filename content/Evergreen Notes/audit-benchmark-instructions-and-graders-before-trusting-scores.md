@@ -7,6 +7,7 @@ inputs: ["notes-on-uncovering-errors-in-ai-s-most-popular-benchmarks", "public-e
 provenance_urls: ["https://www.withbeaker.ai/blog/benchmark-defects-before-the-first-rollout", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["How do you detect grader failures and unstated requirements in public benchmarks, and what does a reliable eval harness do instead?"]
+links: [{"to": "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits", "rel": "extends", "why": "A builds on B's warning about headline scores and grader noise by adding a concrete mechanical audit procedure and examples."}]
 created: "2026-11-29T04:01:58Z"
 date: "2026-11-29"
 ---
@@ -21,3 +22,7 @@ A benchmark score is only as trustworthy as the instructions and grading rules b
 ## What this builds on
 
 - [[public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits|Public eval headlines hide reliability, grader noise, and single-shot limits]]
+
+## How it relates
+
+- Extends [[public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits|Public eval headlines hide reliability, grader noise, and single-shot limits]]: A builds on B's warning about headline scores and grader noise by adding a concrete mechanical audit procedure and examples.

@@ -7,6 +7,7 @@ inputs: ["notes-on-detect-hallucinations-for-rag-based-systems-amazon-web-servic
 provenance_urls: ["https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How can you detect or measure when a grounded/RAG agent is misreading the retrieved context, rather than just trusting that retrieval happened?"]
+links: [{"to": "grounding-reduces-hallucination-but-cannot-eliminate-it", "rel": "extends", "why": "Note A builds on Note B’s limit of grounding by adding a sentence-level detection layer and a recommendation for checking grounded answers."}]
 created: "2026-11-21T15:02:34Z"
 date: "2026-11-21"
 ---
@@ -27,3 +28,14 @@ Start with a token-similarity filter in front of a separate LLM prompt-based jud
 ## What this builds on
 
 - [[grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]]
+
+## How it relates
+
+- Extends [[grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]]: Note A builds on Note B’s limit of grounding by adding a sentence-level detection layer and a recommendation for checking grounded answers.
+
+## Referenced by
+
+- Extended by [[local-calibration-not-headline-accuracy-gates-sentence-level-grounding-judges|Local calibration, not headline accuracy, gates sentence-level grounding judges]]: Note A builds on Note B's sentence-level detection approach by adding a local calibration gate and release conditions.
+- Extended by [[self-and-other-labels-not-output-quality-drive-llm-judge-bias|Self- and other-labels, not output quality, drive LLM judge bias]]: Note A builds on the sentence-level judging note by adding a new mechanism/condition: the judge’s own label can drive bias even when quality is held fixed, so independence alone is not full protection.
+- Extended by [[token-level-detection-with-nli-explanation-beats-sentence-level-judging-at-production|Token-level detection with NLI explanation beats sentence-level judging at production volume]]: Note A builds on Note B's grounding-plus-detection loop and adds a token-level/NLI mechanism and production-volume framing.
+- Extended by [[token-level-reference-deltas-localize-misreads-sentence-level-judges-only-flag|Token-level reference deltas localize misreads sentence-level judges only flag]]: Note A builds on Note B’s sentence-level misread detection by adding token-level localization of ungrounded spans.

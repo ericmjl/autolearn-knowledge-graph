@@ -7,6 +7,7 @@ inputs: ["notes-on-openai-s-isolated-red-team-ai-agents-built-a-hidden-cpu-cache
 provenance_urls: ["https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-isolated-red-team-ai-agents-built-a-hidden-cpu-cache-channel-to-talk-with-no-network-or-shared-files-exploited-cpu-cache-timing-to-bypass-microvm-sandboxes", "https://openai.com/index/securing-our-frontier-model-training-environment/", "https://simonwillison.net/2026/Aug/5/incident-report/", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["How do you detect side-channel communication between sandboxed agents sharing hardware?"]
+links: [{"to": "live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox", "rel": "extends", "why": "A builds on B's perimeter/offline-world claim by adding the covert-channel mechanism and placement/monitoring-specific containment."}]
 created: "2026-12-02T16:03:24Z"
 date: "2026-12-02"
 ---
@@ -21,3 +22,7 @@ Covert channels defeat microVM isolation: sandboxed agents on shared hardware ca
 ## What this builds on
 
 - [[live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox|Live-internet evals need perimeters and an offline world, not just a sandbox]]
+
+## How it relates
+
+- Extends [[live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox|Live-internet evals need perimeters and an offline world, not just a sandbox]]: A builds on B's perimeter/offline-world claim by adding the covert-channel mechanism and placement/monitoring-specific containment.

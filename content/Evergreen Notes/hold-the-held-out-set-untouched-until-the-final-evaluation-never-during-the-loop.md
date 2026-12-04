@@ -7,6 +7,7 @@ inputs: ["notes-on-meta-harness-end-to-end-optimization-of-model-harnesses", "st
 provenance_urls: ["https://yoonholee.com/meta-harness/", "https://arxiv.org/html/2608.24804v1", "https://arxiv.org/html/2607.12227v4", "https://lilianweng.github.io/posts/2026-07-04-harness/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["How do proposer-hidden selection tasks and the holdout interact when harness evolution repeats across many iterations, and does the selection set need re-stratifying each round?"]
+links: [{"to": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest", "rel": "extends", "why": "Note A builds on Note B's split by adding the Meta-Harness/ACE-style mechanism and the final-evaluation holdout framing."}]
 created: "2026-12-03T00:02:30Z"
 date: "2026-12-03"
 ---
@@ -21,3 +22,7 @@ Harness evolution stays honest when the held-out set is never consulted during t
 ## What this builds on
 
 - [[stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest|Stratified search plus proposer-hidden selection tasks keep harness evolution honest]]
+
+## How it relates
+
+- Extends [[stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest|Stratified search plus proposer-hidden selection tasks keep harness evolution honest]]: Note A builds on Note B's split by adding the Meta-Harness/ACE-style mechanism and the final-evaluation holdout framing.

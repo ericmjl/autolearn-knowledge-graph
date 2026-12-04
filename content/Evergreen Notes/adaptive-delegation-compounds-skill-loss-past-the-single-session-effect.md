@@ -7,6 +7,7 @@ inputs: ["notes-on-path-dependence-under-adaptive-ai-delegation-oscholar", "ai-d
 provenance_urls: ["https://oscholar.cn/paper/967057", "https://www.anthropic.com/research/AI-assistance-coding-skills", "https://larsfaye.com/articles/agentic-coding-is-a-trap", "https://x.com/karpathy/status/2015883857489522876"]
 refutation_status: "untested"
 answers_questions: ["Does the skill-atrophy effect from AI delegation grow over weeks of repeated use, or is it a one-shot effect?"]
+links: [{"to": "ai-delegation-atrophies-skill-ai-for-comprehension-preserves-it", "rel": "extends", "why": "Note A builds on Note B's skill-atrophy/comprehension distinction and adds a feedback-loop mechanism showing how delegation compounds across tasks."}]
 created: "2026-12-01T20:04:24Z"
 date: "2026-12-01"
 ---
@@ -27,3 +28,7 @@ Measure independent skill directly, not AI-assisted speed, cap reliance on new-s
 ## What this builds on
 
 - [[ai-delegation-atrophies-skill-ai-for-comprehension-preserves-it|AI delegation atrophies skill; AI-for-comprehension preserves it]]
+
+## How it relates
+
+- Extends [[ai-delegation-atrophies-skill-ai-for-comprehension-preserves-it|AI delegation atrophies skill; AI-for-comprehension preserves it]]: Note A builds on Note B's skill-atrophy/comprehension distinction and adds a feedback-loop mechanism showing how delegation compounds across tasks.

@@ -7,6 +7,7 @@ inputs: ["notes-on-agentic-ai-and-security", "mcp-tool-mixing-expands-capability
 provenance_urls: ["https://martinfowler.com/articles/agentic-ai-security.html", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["Beyond avoiding the lethal trifecta entirely, what practical mitigations work for agents that must combine private data access, untrusted content, and external communication?"]
+links: [{"to": "mcp-tool-mixing-expands-capability-but-risks-the-lethal-trifecta", "rel": "extends", "why": "Note A builds on Note B’s capability/risk framing by adding an operational staging mechanism, sandboxing, and human review."}]
 created: "2026-11-25T05:02:28Z"
 date: "2026-11-25"
 ---
@@ -27,3 +28,11 @@ What this means in practice is that MCP capability and lethal-trifecta risk are 
 ## What this builds on
 
 - [[mcp-tool-mixing-expands-capability-but-risks-the-lethal-trifecta|MCP tool mixing expands capability but risks the lethal trifecta]]
+
+## How it relates
+
+- Extends [[mcp-tool-mixing-expands-capability-but-risks-the-lethal-trifecta|MCP tool mixing expands capability but risks the lethal trifecta]]: Note A builds on Note B’s capability/risk framing by adding an operational staging mechanism, sandboxing, and human review.
+
+## Referenced by
+
+- Extended by [[a-least-privilege-agent-gateway-enforces-policy-outside-the-execution-path|A least-privilege agent gateway enforces policy outside the execution path]]: Note A builds on Note B’s staging idea by adding gateway enforcement, policy-as-code, SLOs, and enterprise controls.

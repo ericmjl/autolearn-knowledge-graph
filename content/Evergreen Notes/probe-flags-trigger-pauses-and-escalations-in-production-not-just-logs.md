@@ -7,6 +7,7 @@ inputs: ["notes-on-how-we-detect-frontier-model-misalignment", "activation-probe
 provenance_urls: ["https://openai.com/index/how-we-detect-frontier-model-misalignment/", "https://arxiv.org/html/2609.19101v2", "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://www.goodfire.com/research/reward-hacking-activation-monitors"]
 refutation_status: "untested"
 answers_questions: ["When an activation probe fires inside a running agent loop, does the system suppress or escalate the action, or just log it, and does any production system actually act on the flag?"]
+links: [{"to": "activation-probes-detect-proxy-reward-hacking-before-gold-outcomes-degrade", "rel": "extends", "why": "Note A builds on Note B's probe-detection claim and adds a new operational scope: flagged probes become enforceable pauses/escalations in production."}]
 created: "2026-11-25T02:03:48Z"
 date: "2026-11-25"
 ---
@@ -25,3 +26,11 @@ The probe note shows internal probes detect contemplated hacks before gold outco
 ## What this builds on
 
 - [[activation-probes-detect-proxy-reward-hacking-before-gold-outcomes-degrade|Activation probes detect proxy reward hacking before gold outcomes degrade]]
+
+## How it relates
+
+- Extends [[activation-probes-detect-proxy-reward-hacking-before-gold-outcomes-degrade|Activation probes detect proxy reward hacking before gold outcomes degrade]]: Note A builds on Note B's probe-detection claim and adds a new operational scope: flagged probes become enforceable pauses/escalations in production.
+
+## Referenced by
+
+- Extended by [[high-recall-probes-justify-20-40-false-alarm-rates-as-filters-not-pause-triggers|High-recall probes justify 20-40% false-alarm rates as filters, not pause triggers]]: Note A builds on Note B’s production escalation pipeline and adds the precise division of labor: probes as the cheap first-stage filter, with reviewers/high-priority pauses deciding what happens.

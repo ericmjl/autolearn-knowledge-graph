@@ -7,6 +7,7 @@ inputs: ["notes-on-how-we-built-our-multi-agent-research-system", "unstructured-
 provenance_urls: ["https://www.anthropic.com/research/multi-agent-research-system", "https://en.wikipedia.org/wiki/Multi-agent_system", "https://blog.langchain.dev/langgraph-multi-agent-workflows/", "https://www.orzed.com/insights/multi-agent-handoff-patterns-that-actually-work"]
 refutation_status: "untested"
 answers_questions: ["How can multi-agent systems keep natural-language coordination flexible while still producing an auditable record (e.g. trace layers, structured logging, supervisor patterns)?", "How can multi-agent systems keep unstructured dialogue flexible while producing auditable, non-bloated shared state?"]
+links: [{"to": "unstructured-dialogue-trades-coordination-for-observability", "rel": "extends", "why": "Note A builds on Note B’s opacity/verbosity diagnosis and adds the auditable mechanism: typed artifacts, supervisor/independent-scratchpad structure, confidence routing, and concrete audit hooks."}]
 created: "2026-11-21T14:02:33Z"
 date: "2026-11-21"
 ---
@@ -28,3 +29,12 @@ Instrument the handoff contract, per-agent latency and cost, confidence, and tra
 ## What this builds on
 
 - [[unstructured-dialogue-trades-coordination-for-observability|Unstructured dialogue trades coordination for observability]]
+
+## How it relates
+
+- Extends [[unstructured-dialogue-trades-coordination-for-observability|Unstructured dialogue trades coordination for observability]]: Note A builds on Note B’s opacity/verbosity diagnosis and adds the auditable mechanism: typed artifacts, supervisor/independent-scratchpad structure, confidence routing, and concrete audit hooks.
+
+## Referenced by
+
+- Extended by [[contribution-attribution-turns-multi-agent-traces-into-a-work-ledger|Contribution attribution turns multi-agent traces into a work ledger]]: Note A builds on Note B’s auditability claim by adding per-agent contribution accounting and removal-test measurement.
+- Extended by [[typed-handoff-payloads-validated-at-both-ends-carry-state-without-transcripts|Typed handoff payloads, validated at both ends, carry state without transcripts]]: Note A builds on Note B’s auditability rule and adds concrete contract requirements.

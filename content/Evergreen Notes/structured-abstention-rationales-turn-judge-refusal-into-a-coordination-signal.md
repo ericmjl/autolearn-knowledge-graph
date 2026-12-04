@@ -7,6 +7,7 @@ inputs: ["notes-on-ears-explanatory-abstention-for-reliable-sub-agent-modeling-i
 provenance_urls: ["https://arxiv.org/html/2606.18668", "https://arxiv.org/html/2611.09291v1", "https://mlflow.org/articles/llm-judge-calibration/", "https://hamel.dev/blog/posts/decision-model-evals/", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
 answers_questions: ["What does 'better inputs' mean for a judge that abstains at scale, and how does abstention share track with observed failures?"]
+links: [{"to": "recalibrated-judges-hold-on-current-traffic-the-holdout-cannot-certify-hidden-failures", "rel": "extends", "why": "Note A builds on Note B's evaluator-side abstention/input-evidence instinct and adds the EARS curation-and-calibration mechanism and sub-agent scope."}]
 created: "2026-12-01T22:03:40Z"
 date: "2026-12-01"
 ---
@@ -27,3 +28,7 @@ Instrument the abstention path as a first-class protocol: taxonomize failures, r
 ## What this builds on
 
 - [[recalibrated-judges-hold-on-current-traffic-the-holdout-cannot-certify-hidden-failures|Recalibrated judges hold on current traffic; the holdout cannot certify hidden failures]]
+
+## How it relates
+
+- Extends [[recalibrated-judges-hold-on-current-traffic-the-holdout-cannot-certify-hidden-failures|Recalibrated judges hold on current traffic; the holdout cannot certify hidden failures]]: Note A builds on Note B's evaluator-side abstention/input-evidence instinct and adds the EARS curation-and-calibration mechanism and sub-agent scope.

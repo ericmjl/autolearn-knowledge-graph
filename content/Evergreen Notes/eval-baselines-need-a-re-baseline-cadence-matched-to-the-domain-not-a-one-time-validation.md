@@ -7,6 +7,7 @@ inputs: ["notes-on-genai-drift-monitoring-why-your-model-s-behavior-changes-even
 provenance_urls: ["https://agility-at-scale.com/ai/generative/continuous-evaluation-and-drift-monitoring/", "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["How often should an eval baseline be re-baselined as model behavior drifts, and what breaks when you never do?"]
+links: [{"to": "eval-graders-should-turn-scores-into-a-baseline-decision-not-a-headline", "rel": "extends", "why": "Note A builds on Note B’s baseline/decision rule and adds the domain-matched re-baseline cadence and drift mechanism."}]
 created: "2026-12-01T14:02:44Z"
 date: "2026-12-01"
 ---
@@ -25,3 +26,7 @@ Start with a baseline file in version control, re-establish it on a cadence matc
 ## What this builds on
 
 - [[eval-graders-should-turn-scores-into-a-baseline-decision-not-a-headline|Eval graders should turn scores into a baseline decision, not a headline]]
+
+## How it relates
+
+- Extends [[eval-graders-should-turn-scores-into-a-baseline-decision-not-a-headline|Eval graders should turn scores into a baseline decision, not a headline]]: Note A builds on Note B’s baseline/decision rule and adds the domain-matched re-baseline cadence and drift mechanism.

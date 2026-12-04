@@ -7,6 +7,7 @@ inputs: ["notes-on-paper-page-verification-without-sufficiency-per-chunk-filteri
 provenance_urls: ["https://huggingface.co/papers/2608.00585", "https://arxiv.org/html/2605.03534v1", "https://en.wikipedia.org/wiki/Rag", "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["Why do set-level sufficiency gates fail on natural hallucination detection while passing on controlled construction-metadata benchmarks?"]
+links: [{"to": "set-level-sufficiency-gates-built-from-construction-metadata", "rel": "extends", "why": "A builds on B's set-level sufficiency gates and adds a hop-level decomposition/verification mechanism for natural text."}]
 created: "2026-12-02T07:02:05Z"
 date: "2026-12-02"
 ---
@@ -21,3 +22,7 @@ Decomposition-conditioned verification restores the accuracy that per-chunk filt
 ## What this builds on
 
 - [[set-level-sufficiency-gates-built-from-construction-metadata|Set-level sufficiency gates, built from construction metadata]]
+
+## How it relates
+
+- Extends [[set-level-sufficiency-gates-built-from-construction-metadata|Set-level sufficiency gates, built from construction metadata]]: A builds on B's set-level sufficiency gates and adds a hop-level decomposition/verification mechanism for natural text.

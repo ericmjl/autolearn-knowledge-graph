@@ -7,6 +7,7 @@ inputs: ["notes-on-probes-in-production", "high-recall-probes-justify-20-40-fals
 provenance_urls: ["https://learnmechinterp.com/topics/probes-in-production/", "https://arxiv.org/html/2506.10805v1", "https://openai.com/index/how-we-detect-frontier-model-misalignment/", "https://arxiv.org/html/2609.19101v2", "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://www.goodfire.com/research/reward-hacking-activation-monitors"]
 refutation_status: "untested"
 answers_questions: ["How do high-recall activation probes degrade in accuracy as agent deployment contexts drift away from the training distribution?"]
+links: [{"to": "high-recall-probes-justify-20-40-false-alarm-rates-as-filters-not-pause-triggers", "rel": "extends", "why": "A keeps B’s filter-stage claim but adds a new condition/mechanism: recall must match the deployment distribution, with aggregation architecture as the fix."}]
 created: "2026-12-01T07:02:15Z"
 date: "2026-12-01"
 ---
@@ -27,3 +28,7 @@ Read against the runtime-policy note, the same honesty applies: the probe is a c
 ## What this builds on
 
 - [[high-recall-probes-justify-20-40-false-alarm-rates-as-filters-not-pause-triggers|High-recall probes justify 20-40% false-alarm rates as filters, not pause triggers]]
+
+## How it relates
+
+- Extends [[high-recall-probes-justify-20-40-false-alarm-rates-as-filters-not-pause-triggers|High-recall probes justify 20-40% false-alarm rates as filters, not pause triggers]]: A keeps B’s filter-stage claim but adds a new condition/mechanism: recall must match the deployment distribution, with aggregation architecture as the fix.

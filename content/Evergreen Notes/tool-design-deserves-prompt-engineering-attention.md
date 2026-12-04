@@ -21,3 +21,8 @@ Tool definitions need the same prompt-engineering attention as prompts, and tool
 ## What this builds on
 
 - None yet.
+
+## Referenced by
+
+- Extended by [[tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation|Tool definitions are a three-layer problem: discovery, execution, and invocation]]: Note A explicitly builds on Note B's qualitative rule by adding a quantitative three-layer stack and measured token/accuracy effects.
+- Extended by [[tool-evaluation-must-measure-more-than-accuracy|Tool evaluation must measure more than accuracy]]: Note A builds on Note B's claim about tool definitions and joint use strategies, adding a new evaluation condition: measure runtime, call counts, tokens, errors, and verifier-checked outcomes beyond accuracy.

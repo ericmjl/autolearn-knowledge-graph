@@ -7,6 +7,7 @@ inputs: ["notes-on-agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop
 provenance_urls: ["https://hackernoon.com/agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever", "https://dev.to/shakti_mishra_308e9f36b5d/standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision-2e1d", "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How do sufficiency gates interact with token budgets in agentic retrieval loops?"]
+links: [{"to": "sufficiency-gates-bound-multi-hop-retrieval-loops", "rel": "extends", "why": "Note A builds on Note B's control-flow gate by adding a runtime-owned budget contract, multi-dimensional limits, delegation, and evidence-ledger stopping rules."}]
 created: "2026-12-04T06:01:49Z"
 date: "2026-12-04"
 ---
@@ -21,3 +22,7 @@ Sufficiency gates become reliable only when the loop has a budget contract the r
 ## What this builds on
 
 - [[sufficiency-gates-bound-multi-hop-retrieval-loops|Sufficiency gates bound multi-hop retrieval loops]]
+
+## How it relates
+
+- Extends [[sufficiency-gates-bound-multi-hop-retrieval-loops|Sufficiency gates bound multi-hop retrieval loops]]: Note A builds on Note B's control-flow gate by adding a runtime-owned budget contract, multi-dimensional limits, delegation, and evidence-ledger stopping rules.

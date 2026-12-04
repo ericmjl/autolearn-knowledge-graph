@@ -7,6 +7,7 @@ inputs: ["notes-on-reliability-without-validity-a-systematic-large-scale-evaluat
 provenance_urls: ["https://arxiv.org/html/2606.19544v1", "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How should the claim-level faithfulness judge be kept calibrated as the model, prompt, or retrieved-document distribution drifts over time?"]
+links: [{"to": "claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context", "rel": "extends", "why": "Note A builds on Note B's claim-level faithfulness/calibration idea and adds a new condition: repeated re-validation and release gating on validation evidence rather than one-time calibration."}]
 created: "2026-11-25T04:02:34Z"
 date: "2026-11-25"
 ---
@@ -21,3 +22,12 @@ Calibrating a faithfulness judge once and treating it as durable instrumentation
 ## What this builds on
 
 - [[claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context|Claim-level faithfulness is the actionable check that a grounded model used its context]]
+
+## How it relates
+
+- Extends [[claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context|Claim-level faithfulness is the actionable check that a grounded model used its context]]: Note A builds on Note B's claim-level faithfulness/calibration idea and adds a new condition: repeated re-validation and release gating on validation evidence rather than one-time calibration.
+
+## Referenced by
+
+- Contradicted by [[monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest|Calibration cadence and snapshot pinning keep LLM judges honest over time]]: A explicitly rejects Cohen's kappa for agreement, while B prescribes Cohen's kappa for chance-correction.
+- Extended by [[judge-validation-is-a-recurring-per-change-gate-not-a-launch-check|Judge validation is a recurring per-change gate plus a drift loop, not a launch check]]: Note A builds on Note B's claim that judges need repeated re-validation and adds a concrete per-change/drift-loop mechanism, acceptance band, and release-gating scope.

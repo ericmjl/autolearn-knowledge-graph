@@ -28,3 +28,7 @@ Run the tuned evaluator on 100% of traffic for the categories where a miss is ir
 ## What this builds on
 
 - [[purpose-built-small-evaluators-make-product-specific-evals-run-on-every-transaction|Purpose-built small evaluators make product-specific evals run on every transaction]]
+
+## Referenced by
+
+- Extended by [[purpose-built-small-evaluators-make-product-specific-evals-run-on-every-transaction|Purpose-built small evaluators make product-specific evals run on every transaction]]: Note B builds on Note A's per-call small-evaluator mechanism and adds CI/test-scope wiring and release-gating scope.

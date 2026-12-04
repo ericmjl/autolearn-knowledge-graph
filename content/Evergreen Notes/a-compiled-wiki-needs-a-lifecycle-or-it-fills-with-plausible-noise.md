@@ -7,6 +7,7 @@ inputs: ["notes-on-llm-wiki-v2-what-breaks-at-scale", "compiled-wiki-trades-per-
 provenance_urls: ["https://rohitghumare.com/blog/llm-wiki-v2/", "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation"]
 refutation_status: "untested"
 answers_questions: ["How does a compiled wiki stay current as sources change, and what breaks when the maintenance pass lags behind the source?"]
+links: [{"to": "compiled-wiki-trades-per-query-retrieval-for-persistent-knowledge", "rel": "extends", "why": "Note A builds on Note B's compiled-wiki/persistence framing and adds a new mechanism: confidence scoring, supersession, retention decay, and consolidation tiers."}]
 created: "2026-11-28T12:01:56Z"
 date: "2026-11-28"
 ---
@@ -27,3 +28,11 @@ Start with the minimal wiki, then add confidence, supersession, and decay when t
 ## What this builds on
 
 - [[compiled-wiki-trades-per-query-retrieval-for-persistent-knowledge|Compiled wiki trades per-query retrieval for persistent knowledge]]
+
+## How it relates
+
+- Extends [[compiled-wiki-trades-per-query-retrieval-for-persistent-knowledge|Compiled wiki trades per-query retrieval for persistent knowledge]]: Note A builds on Note B's compiled-wiki/persistence framing and adds a new mechanism: confidence scoring, supersession, retention decay, and consolidation tiers.
+
+## Referenced by
+
+- Extended by [[decay-is-per-page-type-and-access-resets-the-clock|Decay is per page type, and access resets the clock]]: Note A builds on Note B’s lifecycle/decay idea by adding concrete per-page-type half-lives and the access/reinforcement reset mechanism.

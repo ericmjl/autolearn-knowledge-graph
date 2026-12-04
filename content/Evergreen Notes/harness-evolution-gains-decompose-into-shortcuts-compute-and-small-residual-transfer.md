@@ -7,6 +7,7 @@ inputs: ["notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-har
 provenance_urls: ["https://wenwen-d.github.io/blog/harness-delta-attribution/", "https://arxiv.org/html/2607.12227v4", "https://lilianweng.github.io/posts/2026-07-04-harness/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://arxiv.org/html/2607.08124v3"]
 refutation_status: "untested"
 answers_questions: ["How much selection regret does harness evolution leave on the table, and what fixes it?"]
+links: [{"to": "harness-evolution-pays-off-only-with-a-dense-held-out-oracle", "rel": "extends", "why": "Note A builds on Note B's post-selection-oracle framing and adds HDA decomposition plus benchmark-specific evidence for what the gate must measure."}]
 created: "2026-12-04T07:02:57Z"
 date: "2026-12-04"
 ---
@@ -27,3 +28,7 @@ Report the HDA split and held-out performance, not the search-set delta, before 
 ## What this builds on
 
 - [[harness-evolution-pays-off-only-with-a-dense-held-out-oracle|Harness evolution adapts on dense execution traces, gated by held-out oracles]]
+
+## How it relates
+
+- Extends [[harness-evolution-pays-off-only-with-a-dense-held-out-oracle|Harness evolution adapts on dense execution traces, gated by held-out oracles]]: Note A builds on Note B's post-selection-oracle framing and adds HDA decomposition plus benchmark-specific evidence for what the gate must measure.

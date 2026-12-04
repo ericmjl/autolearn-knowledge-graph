@@ -7,6 +7,7 @@ inputs: ["notes-on-wider-or-deeper-scaling-llm-inference-time-compute-with-adapt
 provenance_urls: ["https://arxiv.org/html/2503.04412v1", "https://arxiv.org/html/2412.09078v5", "https://arxiv.org/abs/2201.11903", "https://arxiv.org/abs/2305.10601"]
 refutation_status: "untested"
 answers_questions: ["When do parallel reasoning trees stop adding value over a single deeper tree in test-time compute scaling?"]
+links: [{"to": "diversity-of-reasoning-paths-beats-deeper-search-in-one-tree", "rel": "extends", "why": "Note A builds on Note B’s FoT diversity-over-depth claim by adding an adaptive per-node width/depth mechanism and budget-dependent rule."}]
 created: "2026-11-26T02:01:51Z"
 date: "2026-11-26"
 ---
@@ -25,3 +26,11 @@ The practical rule is stage-dependent. At small budgets, refinement-heavy adapti
 ## What this builds on
 
 - [[diversity-of-reasoning-paths-beats-deeper-search-in-one-tree|Diversity of reasoning paths beats deeper search in one tree]]
+
+## How it relates
+
+- Extends [[diversity-of-reasoning-paths-beats-deeper-search-in-one-tree|Diversity of reasoning paths beats deeper search in one tree]]: Note A builds on Note B’s FoT diversity-over-depth claim by adding an adaptive per-node width/depth mechanism and budget-dependent rule.
+
+## Referenced by
+
+- Extended by [[adaptive-width-and-depth-hold-in-multi-turn-agentic-loops|Adaptive width and depth hold in multi-turn agentic loops]]: Note A builds on Note B's AB-MCTS/adaptive-width claim and adds the multi-turn agentic-loop setting, prefix-level refinement, and new evidence.

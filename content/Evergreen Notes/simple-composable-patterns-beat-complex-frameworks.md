@@ -27,3 +27,7 @@ Together, the two sources show that complexity is often an artifact of accuracy-
 ## What this builds on
 
 - None yet.
+
+## Referenced by
+
+- Extended by [[task-properties-not-agent-count-decide-when-multi-agent-complexity-pays|Task properties, not agent count, decide when multi-agent complexity pays]]: A keeps B’s “add complexity only when it pays” rule but adds a more specific mechanism/scope: baseline capability headroom, decomposability, and tool density determine whether coordination helps.

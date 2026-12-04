@@ -22,3 +22,7 @@ Judge calibration re-baselines on judge change, task-mix shift, or slice failure
 ## What this builds on
 
 - [[judge-drift-is-caught-by-strategic-sampling-over-component-level-traces|Judge drift is caught by strategic sampling over component-level traces]]
+
+## Referenced by
+
+- Supported by [[judge-drift-is-caught-by-strategic-sampling-over-component-level-traces|Judge drift is caught by strategic sampling over component-level traces]]: B gives the mechanism/evidence that judge changes shift scoring behavior before aggregate metrics move, supporting A’s event-driven re-baseline and drift-signal gating.

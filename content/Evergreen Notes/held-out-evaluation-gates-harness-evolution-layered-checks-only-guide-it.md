@@ -7,6 +7,7 @@ inputs: ["notes-on-harnessopt-bench-evaluating-llms-at-harness-optimization", "l
 provenance_urls: ["https://arxiv.org/html/2608.06301v1", "https://hamel.dev/blog/posts/evals/", "https://blog.anthropic.com/building-effective-agents", "https://lilianweng.github.io/posts/2026-07-04-harness/", "https://addyo.substack.com/p/agentic-verification", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["How do layered evals interact with agentic harness evolution, where the harness itself is being optimized?"]
+links: [{"to": "layered-evals-work-best-split-across-separate-calls", "rel": "extends", "why": "Note A builds on Note B’s layered/separate-call eval discipline and adds the held-out gating mechanism for harness optimization."}, {"to": "harness-evolution-makes-the-harness-itself-the-optimization-target", "rel": "extends", "why": "Note A builds on Note B's harness-evolution framing and adds the held-out-evaluation gating mechanism/scope."}]
 created: "2026-11-22T17:01:52Z"
 date: "2026-11-22"
 ---
@@ -26,3 +27,12 @@ The synthesis is a two-tier design: layered, cheap, frequent evals inside the lo
 
 - [[layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]]
 - [[harness-evolution-makes-the-harness-itself-the-optimization-target|Harness evolution makes the harness itself the optimization target]]
+
+## How it relates
+
+- Extends [[layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]]: Note A builds on Note B’s layered/separate-call eval discipline and adds the held-out gating mechanism for harness optimization.
+- Extends [[harness-evolution-makes-the-harness-itself-the-optimization-target|Harness evolution makes the harness itself the optimization target]]: Note A builds on Note B's harness-evolution framing and adds the held-out-evaluation gating mechanism/scope.
+
+## Referenced by
+
+- Extended by [[a-held-out-partition-inside-the-benchmark-hides-harness-overfitting|A held-out partition inside the benchmark hides harness overfitting]]: Note A builds on Note B's held-out/layered-check split and adds a stricter source-independence rule plus new evidence and mechanism.

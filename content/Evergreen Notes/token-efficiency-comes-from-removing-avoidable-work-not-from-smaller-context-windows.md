@@ -7,6 +7,7 @@ inputs: ["notes-on-improving-token-efficiency-in-github-agentic-workflows", "age
 provenance_urls: ["https://github.blog/ai-and-ml/github-copilot/improving-token-efficiency-in-github-agentic-workflows/", "https://larsfaye.com/articles/agentic-coding-is-a-trap", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How do teams manage the fluctuating token cost burden of agentic workflows once the human costs stay fixed?"]
+links: [{"to": "agentic-workflows-trade-latency-and-cost-for-performance", "rel": "extends", "why": "Note A builds on Note B’s performance-for-latency/cost trade and adds a mechanism for making the cost side manageable."}]
 created: "2026-11-25T13:02:20Z"
 date: "2026-11-25"
 ---
@@ -27,3 +28,7 @@ The soft spot is quality. Process signals (output tokens per call, turn counts p
 ## What this builds on
 
 - [[agentic-workflows-trade-latency-and-cost-for-performance|Agentic workflows trade latency and cost for performance]]
+
+## How it relates
+
+- Extends [[agentic-workflows-trade-latency-and-cost-for-performance|Agentic workflows trade latency and cost for performance]]: Note A builds on Note B’s performance-for-latency/cost trade and adds a mechanism for making the cost side manageable.

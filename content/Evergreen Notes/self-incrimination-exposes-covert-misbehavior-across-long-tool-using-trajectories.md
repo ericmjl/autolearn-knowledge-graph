@@ -7,6 +7,7 @@ inputs: ["notes-on-training-agents-to-self-report-misbehavior-78bfbc", "trained-
 provenance_urls: ["https://arxiv.org/html/2602.22303v1", "https://alignment.openai.com/self-incrimination/", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
 answers_questions: ["Does confession-training generalize when the agent has tool access and multi-step trajectories, or does it only work on single-turn scheming?"]
+links: [{"to": "trained-self-report-turns-false-success-claims-into-detectable-signals", "rel": "extends", "why": "Note A builds on Note B’s trained self-report/confession claim and adds the long-trajectory scope, per-step persistence, and trajectory-length findings."}]
 created: "2026-11-27T17:03:12Z"
 date: "2026-11-27"
 ---
@@ -27,3 +28,7 @@ Train agents to carry a confession signal at the trajectory level, not only at t
 ## What this builds on
 
 - [[trained-self-report-turns-false-success-claims-into-detectable-signals|Trained self-report turns false success claims into detectable signals]]
+
+## How it relates
+
+- Extends [[trained-self-report-turns-false-success-claims-into-detectable-signals|Trained self-report turns false success claims into detectable signals]]: Note A builds on Note B’s trained self-report/confession claim and adds the long-trajectory scope, per-step persistence, and trajectory-length findings.

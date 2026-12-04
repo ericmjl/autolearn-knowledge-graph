@@ -7,6 +7,7 @@ inputs: ["notes-on-scaling-test-time-compute-for-llm-agents", "diversity-of-reas
 provenance_urls: ["https://arxiv.org/html/2506.12928v1", "https://arxiv.org/html/2412.09078v5", "https://arxiv.org/abs/2201.11903", "https://arxiv.org/abs/2305.10601"]
 refutation_status: "untested"
 answers_questions: ["Does the diversity-beats-depth reasoning result hold across model families, or is it an artifact of QwQ-class models?"]
+links: [{"to": "diversity-of-reasoning-paths-beats-deeper-search-in-one-tree", "rel": "extends", "why": "A builds on B’s diversity-over-depth result and adds a new scope/mechanism: the unit of diversity changes for agents, from subtrees/paths to distinct model families."}]
 created: "2026-11-28T03:04:13Z"
 date: "2026-11-28"
 ---
@@ -27,3 +28,7 @@ Do not spend agent budget on deeper search inside one tree. Spend it on heteroge
 ## What this builds on
 
 - [[diversity-of-reasoning-paths-beats-deeper-search-in-one-tree|Diversity of reasoning paths beats deeper search in one tree]]
+
+## How it relates
+
+- Extends [[diversity-of-reasoning-paths-beats-deeper-search-in-one-tree|Diversity of reasoning paths beats deeper search in one tree]]: A builds on B’s diversity-over-depth result and adds a new scope/mechanism: the unit of diversity changes for agents, from subtrees/paths to distinct model families.

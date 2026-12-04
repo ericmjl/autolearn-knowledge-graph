@@ -7,6 +7,7 @@ inputs: ["notes-on-flaky-tests-poison-agent-loops-faster-than-they-ever-hurt-hum
 provenance_urls: ["https://tianpan.co/blog/2026-07-02-flaky-tests-poison-agent-loops", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://konghq.com/blog/engineering/how-we-used-agentic-ai-to-fix-kong-gateways-flakiest-tests"]
 refutation_status: "untested"
 answers_questions: ["How does verification-by-streak filter flaky failures, and what happens when the streak converges?"]
+links: [{"to": "self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models", "rel": "extends", "why": "A builds on B's fast/deterministic oracle loop and adds the quarantine-and-attribution pre-loop mechanism."}]
 created: "2026-12-02T09:02:18Z"
 date: "2026-12-02"
 ---
@@ -27,3 +28,7 @@ Treat test determinism as an SLO next to build reproducibility: set a flakiness 
 ## What this builds on
 
 - [[self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models|Self-verifying agents need fast, oracle-backed loops, not just stronger models]]
+
+## How it relates
+
+- Extends [[self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models|Self-verifying agents need fast, oracle-backed loops, not just stronger models]]: A builds on B's fast/deterministic oracle loop and adds the quarantine-and-attribution pre-loop mechanism.

@@ -7,6 +7,7 @@ inputs: ["notes-on-can-debate-style-multi-agent-systems-be-trusted-on-contested-
 provenance_urls: ["https://inquiringlines.com/inquiring-lines/can-debate-style-multi-agent-systems-be-trusted-on-contested-factual-domains/", "https://www.alphaxiv.org/abs/2504.13079", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://arxiv.org/abs/2005.11401"]
 refutation_status: "untested"
 answers_questions: ["What happens when multi-agent debate runs with few valid answers but many contradictory sources, and does it help benchmark such cases?"]
+links: [{"to": "multi-agent-debate-separates-ambiguity-from-misinformation-in-rag", "rel": "extends", "why": "A builds on B’s claim that adjudication is a separate layer and adds a stronger prescription: unstructured debate manufactures false consensus, so contested domains need forced friction and a contestable output map rather than a verdict."}]
 created: "2026-12-03T13:02:13Z"
 date: "2026-12-03"
 ---
@@ -25,3 +26,7 @@ The RAG evergreen reaches the same boundary from the model side: retrieval suppl
 ## What this builds on
 
 - [[multi-agent-debate-separates-ambiguity-from-misinformation-in-rag|Multi-agent debate separates ambiguity from misinformation in RAG]]
+
+## How it relates
+
+- Extends [[multi-agent-debate-separates-ambiguity-from-misinformation-in-rag|Multi-agent debate separates ambiguity from misinformation in RAG]]: A builds on B’s claim that adjudication is a separate layer and adds a stronger prescription: unstructured debate manufactures false consensus, so contested domains need forced friction and a contestable output map rather than a verdict.

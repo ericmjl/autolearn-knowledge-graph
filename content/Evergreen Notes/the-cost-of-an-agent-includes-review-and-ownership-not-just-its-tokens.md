@@ -7,6 +7,7 @@ inputs: ["notes-on-what-does-it-cost-to-run-an-ai-agent-in-production", "agentic
 provenance_urls: ["https://www.minglabs.com/insights/answers/what-does-it-cost-to-run-an-ai-agent-in-production", "https://managed-code.com/blog-post/are-ai-agents-more-expensive-than-humans", "https://larsfaye.com/articles/agentic-coding-is-a-trap", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How do teams measure cost per accepted result in production, and which signals (escalation rate, review queue) act as early warnings?"]
+links: [{"to": "agentic-spend-is-engineered-not-priced-by-the-token", "rel": "extends", "why": "Note A builds on Note B’s cost-per-accepted-result framing by adding the review/ownership budget, acceptance standard, and Quarter Rule threshold."}]
 created: "2026-12-01T21:03:45Z"
 date: "2026-12-01"
 ---
@@ -27,3 +28,7 @@ Define the acceptance standard with a named reviewer before the trial, budget ru
 ## What this builds on
 
 - [[agentic-spend-is-engineered-not-priced-by-the-token|Agentic spend is engineered, not priced by the token]]
+
+## How it relates
+
+- Extends [[agentic-spend-is-engineered-not-priced-by-the-token|Agentic spend is engineered, not priced by the token]]: Note A builds on Note B’s cost-per-accepted-result framing by adding the review/ownership budget, acceptance standard, and Quarter Rule threshold.
