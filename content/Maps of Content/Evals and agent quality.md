@@ -110,6 +110,7 @@
 - [[notes-on-llm-judge-groundedness-evaluation-calibration-protocol|LLM Judge Groundedness Evaluation Calibration Protocol]]
 - [[notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution|Harness-Delta Attribution: What Evolves When We Talk About Harness Evolution?]]
 - [[notes-on-llm-judge-bias-and-reliability-learnixo|LLM Judge Bias and Reliability | Learnixo]]
+- [[notes-on-your-static-evals-are-lying-to-you-the-llm-production-drift-problem-codexical|Your Static Evals Are Lying to You: The LLM Production Drift Problem — Codexical]]
 
 ## Notes
 
@@ -239,6 +240,7 @@
 - [[local-calibration-not-headline-accuracy-gates-sentence-level-grounding-judges|Local calibration, not headline accuracy, gates sentence-level grounding judges]]
 - [[ground-truth-free-control-tasks-expose-judge-bias-that-blind-evaluation-hides|Ground-truth-free control tasks expose judge bias that blind evaluation hides]]
 - [[credit-a-harness-gain-only-when-a-valid-protocol-transform-says-what-survives|Credit a harness gain only when a valid protocol transform says what survives]]
+- [[reference-datasets-on-a-cadence-turn-static-evals-into-a-production-watch|Reference datasets on a cadence turn static evals into a production watch]]
 
 ## Open questions
 

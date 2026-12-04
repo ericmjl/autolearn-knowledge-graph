@@ -1909,5 +1909,12 @@
   "authors": "Tian Pan",
   "publication": "Tianpan_Co",
   "date": "2026-04-27"
+ },
+ "your-static-evals-are-lying-to-you-the-llm-production-drift-problem-codexical": {
+  "title": "Your Static Evals Are Lying to You: The LLM Production Drift Problem — Codexical",
+  "url": "https://www.codexical.com/posts/2026-06-18-llm-production-drift-reference-dataset",
+  "authors": "",
+  "publication": "Codexical",
+  "date": "2026-06-18"
  }
 }
