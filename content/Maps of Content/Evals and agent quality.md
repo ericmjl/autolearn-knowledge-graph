@@ -107,6 +107,7 @@
 - [[notes-on-evaling-decision-models-for-risk-and-harm-classification-evals-braintrust|Evaling decision models for risk and harm classification - Evals - Braintrust]]
 - [[notes-on-how-to-build-agent-evals-from-traces|How to build agent evals from traces]]
 - [[notes-on-how-to-correctly-report-llm-as-a-judge-evaluations|How to Correctly Report LLM-as-a-Judge Evaluations]]
+- [[notes-on-llm-judge-groundedness-evaluation-calibration-protocol|LLM Judge Groundedness Evaluation Calibration Protocol]]
 
 ## Notes
 
@@ -233,6 +234,7 @@
 - [[fine-tuned-decision-models-improve-request-screening-not-answer-grading|Fine-tuned decision models improve request screening, not answer grading]]
 - [[statistical-calibration-corrects-error-rate-bias-but-not-authorship-bias|Statistical calibration corrects error-rate bias but not authorship bias]]
 - [[escalation-thresholds-come-from-measured-error-rates-per-score-band|Escalation thresholds come from measured error rates per score band]]
+- [[local-calibration-not-headline-accuracy-gates-sentence-level-grounding-judges|Local calibration, not headline accuracy, gates sentence-level grounding judges]]
 
 ## Open questions
 

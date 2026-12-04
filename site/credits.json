@@ -923,6 +923,13 @@
   "publication": "MLflow AI Platform",
   "date": "2026-10-29"
  },
+ "llm-judge-groundedness-evaluation-calibration-protocol": {
+  "title": "LLM Judge Groundedness Evaluation Calibration Protocol",
+  "url": "https://reliablecontext.com/articles/llm-judge-groundedness-calibration-protocol",
+  "authors": "",
+  "publication": "Reliable Context",
+  "date": "2026-12-01"
+ },
  "llm-judge-model-frontier-small-or-decision-model-trueiq": {
   "title": "LLM Judge Model: Frontier, Small or Decision Model? | TrueIQ",
   "url": "https://trueiq.si/guides/llm-judge-model",
