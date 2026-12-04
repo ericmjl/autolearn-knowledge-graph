@@ -2,29 +2,41 @@
 title: "Metric entities"
 ---
 
-59 Metric entities extracted from the wiki's notes. Sorted by how many notes mention them.
+77 Metric entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
-- [[Entities/Metric/auroc|AUROC]] (3)
-- [[Entities/Metric/accuracy|accuracy]] (2)
-- [[Entities/Metric/cohen-s-d|Cohen's d]] (2)
-- [[Entities/Metric/cohen-s-kappa|Cohen's kappa]] (2)
-- [[Entities/Metric/exact-match|exact match]] (2)
-- [[Entities/Metric/pass-k|pass@k]] (2)
+- [[Entities/Metric/accuracy|accuracy]] (4): Accuracy is a measure used to score how well an output, judge, or configuration performs, reported as a percentage such as 86% accuracy.
+- [[Entities/Metric/auroc|AUROC]] (3): AUROC (AUC) is a measure used to score discrimination, reported as a value such as 0.99 or 0.72.
+- [[Entities/Metric/pass-k|pass@k]] (3)
+- [[Entities/Metric/cohen-s-d|Cohen's d]] (2): Cohen's d is a metric used to quantify the size of a performance gap, such as the 17% quiz gap (50% vs 67%, Cohen's d=0.738).
+- [[Entities/Metric/cohen-s-kappa|Cohen's kappa]] (2): Cohen's kappa is a chance-corrected agreement metric reported alongside exact match for LLM judges.
+- [[Entities/Metric/exact-match|exact match]] (2): Exact match is a metric used to score outputs or judge agreement; it can overstate chance-corrected agreement relative to kappa.
+- [[Entities/Metric/0-5-effectiveness-rubric|0-5 effectiveness rubric]] (1)
 - [[Entities/Metric/1-10-judge-scale|1-10 judge scale]] (1)
 - [[Entities/Metric/47-drop-off|47% drop-off]] (1)
+- [[Entities/Metric/67-cost-swing|67% cost swing]] (1)
+- [[Entities/Metric/admission-rate|Admission rate]] (1)
 - [[Entities/Metric/aggregate-span-f1|aggregate span F1]] (1)
+- [[Entities/Metric/ambiguity-detection|ambiguity detection]] (1)
+- [[Entities/Metric/answer-f1|answer F1]] (1)
 - [[Entities/Metric/auditor-agreement|auditor agreement]] (1)
 - [[Entities/Metric/average-pass-rate|average pass rate]] (1)
 - [[Entities/Metric/beta|beta]] (1)
+- [[Entities/Metric/comprehension|comprehension]] (1)
+- [[Entities/Metric/comprehension-deficit|comprehension deficit]] (1)
+- [[Entities/Metric/compression|compression]] (1)
 - [[Entities/Metric/cost-per-accepted-result|cost per accepted result]] (1)
+- [[Entities/Metric/cost-per-accepted-unit|cost per accepted unit]] (1)
 - [[Entities/Metric/cost-per-token|cost per token]] (1)
 - [[Entities/Metric/critical-path-cost|critical-path cost]] (1)
 - [[Entities/Metric/cs4|CS4]] (1)
+- [[Entities/Metric/delta_bs|Delta_BS]] (1)
 - [[Entities/Metric/driving-capacity|driving capacity]] (1)
 - [[Entities/Metric/empty-evaluation-rate|empty-evaluation rate]] (1)
+- [[Entities/Metric/entailment|entailment]] (1)
 - [[Entities/Metric/evidential-utility|evidential utility]] (1)
 - [[Entities/Metric/exact-match-agreement|exact-match agreement]] (1)
 - [[Entities/Metric/exploit-rates|exploit rates]] (1)
+- [[Entities/Metric/exposure|Exposure]] (1)
 - [[Entities/Metric/f1|F1]] (1)
 - [[Entities/Metric/f1-score|F1 score]] (1)
 - [[Entities/Metric/faithfulness-score|faithfulness score]] (1)
@@ -32,6 +44,8 @@ title: "Metric entities"
 - [[Entities/Metric/first-error-accuracy|first-error accuracy]] (1)
 - [[Entities/Metric/five-level-scale|five-level scale]] (1)
 - [[Entities/Metric/focused-vs-full-gap|focused-vs-full gap]] (1)
+- [[Entities/Metric/hits-10|Hits@10]] (1)
+- [[Entities/Metric/human-agreement|human agreement]] (1)
 - [[Entities/Metric/human-override-rate|human override rate]] (1)
 - [[Entities/Metric/human-label-agreement|human-label agreement]] (1)
 - [[Entities/Metric/kendall-tau_b|Kendall tau_b]] (1)
@@ -51,6 +65,7 @@ title: "Metric entities"
 - [[Entities/Metric/per-question-lift|per-question lift]] (1)
 - [[Entities/Metric/pi|pi]] (1)
 - [[Entities/Metric/precision|precision]] (1)
+- [[Entities/Metric/precision-1|Precision@1]] (1)
 - [[Entities/Metric/preference|preference]] (1)
 - [[Entities/Metric/regression-tolerance|regression tolerance]] (1)
 - [[Entities/Metric/resolve|resolve]] (1)
@@ -60,6 +75,9 @@ title: "Metric entities"
 - [[Entities/Metric/share-of-supported-claims|share of supported claims]] (1)
 - [[Entities/Metric/social-engineering-success-rate|social-engineering success rate]] (1)
 - [[Entities/Metric/spearman|Spearman]] (1)
+- [[Entities/Metric/speed|speed]] (1)
 - [[Entities/Metric/target-hit-rate|target-hit rate]] (1)
 - [[Entities/Metric/total-token-usage|total token usage]] (1)
 - [[Entities/Metric/true-positive-rate|true positive rate]] (1)
+- [[Entities/Metric/unsafe-f1|unsafe-F1]] (1)
+- [[Entities/Metric/utility|Utility]] (1)

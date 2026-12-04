@@ -26,3 +26,21 @@ Decomposition-conditioned verification restores the accuracy that per-chunk filt
 ## How it relates
 
 - Extends [[set-level-sufficiency-gates-built-from-construction-metadata|Set-level sufficiency gates, built from construction metadata]]: A builds on B's set-level sufficiency gates and adds a hop-level decomposition/verification mechanism for natural text.
+
+## Entities mentioned
+
+- [[Entities/Concept/decomposition|decomposition]] (Concept)
+- [[Entities/Concept/multi-hop-rag|Multi-Hop RAG]] (Concept)
+- [[Entities/Method/decomposition-conditioned-verification|Decomposition-conditioned verification]] (Method)
+- [[Entities/Method/per-chunk-filtering|Per-Chunk Filtering]] (Method)
+- [[Entities/Method/per-chunk-verification|Per-chunk verification]] (Method)
+- [[Entities/Method/set-level-gates|Set-level gates]] (Method)
+- [[Entities/Tool/gpt-4o|GPT-4o]] (Tool)
+- [[Entities/Tool/qwen2.5-7b|Qwen2.5-7B]] (Tool)
+- [[Entities/Dataset/2wikimultihopqa|2WikiMultiHopQA]] (Dataset)
+- [[Entities/Dataset/halubench|HaluBench]] (Dataset)
+- [[Entities/Dataset/hotpotqa|HotpotQA]] (Dataset)
+- [[Entities/Dataset/musique|MuSiQue]] (Dataset)
+- [[Entities/Dataset/squad|SQuAD]] (Dataset)
+- [[Entities/Metric/entailment|entailment]] (Metric)
+- [[Entities/Metric/unsafe-f1|unsafe-F1]] (Metric)

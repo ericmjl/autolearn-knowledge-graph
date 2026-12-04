@@ -32,3 +32,15 @@ Start by writing the accepted-unit contract for your highest-volume workflow, on
 ## How it relates
 
 - Extends [[agentic-spend-is-engineered-not-priced-by-the-token|Agentic spend is engineered, not priced by the token]]: Note A builds on Note B by adding the accepted-unit metric discipline, crossover arithmetic, and budget-by-consequence structure.
+
+## Entities mentioned
+
+- [[Entities/Concept/accepted-unit-contract|accepted-unit contract]] (Concept)
+- [[Entities/Concept/agentic-spend|agentic spend]] (Concept)
+- [[Entities/Concept/escalation-frequency|escalation frequency]] (Concept)
+- [[Entities/Concept/token-volume|token volume]] (Concept)
+- [[Entities/Method/crossover-arithmetic|crossover arithmetic]] (Method)
+- [[Entities/Dataset/145-task-routing-benchmark|145-task routing benchmark]] (Dataset)
+- [[Entities/Metric/67-cost-swing|67% cost swing]] (Metric)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/cost-per-accepted-unit|cost per accepted unit]] (Metric)

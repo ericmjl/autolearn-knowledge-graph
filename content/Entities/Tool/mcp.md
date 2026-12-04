@@ -2,13 +2,16 @@
 title: "MCP"
 ---
 
+MCP is a protocol through which agents discover capabilities and through which models receive relevant code, docs, constraints and pitfalls.
+
 **Type:** Tool  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/a-failure-mode-taxonomy-is-a-living-threat-modeling-tool-not-a-static-checklist|A failure-mode taxonomy is a living threat-modeling tool, not a static checklist]] — "MCP ecosystems plus computer-use agents adding attack surfaces with no pre-agent precedent"
 - [[Evergreen Notes/a-least-privilege-agent-gateway-enforces-policy-outside-the-execution-path|A least-privilege agent gateway enforces policy outside the execution path]] — "the agent discovers capabilities over MCP, submits a structured request"
+- [[Evergreen Notes/context-packing-and-tailored-interfaces-rival-model-choice|Context packing and tailored interfaces rival model choice]] — "feed the model relevant code, docs, constraints, and pitfalls (via MCP, gitingest, or repo2txt)"
 
 ## Relations
 

@@ -2,6 +2,8 @@
 title: "confidence scoring"
 ---
 
+Confidence scoring is a layer in a memory lifecycle for a compiled wiki, alongside supersession and retention decay.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

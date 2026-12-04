@@ -23,3 +23,11 @@ OpenHands documents a warm sandbox pool as a way to keep a pool of pre-initializ
 - **Refill stops after consecutive failures.** MAX_FAILURES stops refilling after that many provisioning failures in a row (default 3); a failed sandbox is deleted immediately so a broken init script cannot silently spawn sandboxes forever.
 - **Warm pools are the alternative to custom images on SaaS.** Custom images are not yet supported on OpenHands SaaS, so the same API-driven preparation approach serves as a viable alternative.
 - **Idle cost is handled by shrinking pools, idle timeouts, or peak-only pooling.** For high resource usage the docs suggest reducing POOL_SIZE, implementing an idle timeout (destroy sandboxes after 30 min unused), or using the pool only at peak hours with JIT as fallback.
+
+## Entities mentioned
+
+- [[Entities/Concept/custom-images|custom images]] (Concept)
+- [[Entities/Concept/jit-startup|JIT startup]] (Concept)
+- [[Entities/Concept/warm-pools|warm pools]] (Concept)
+- [[Entities/Tool/openhands|OpenHands]] (Tool)
+- [[Entities/Tool/openhands-saas|OpenHands SaaS]] (Tool)

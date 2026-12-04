@@ -2,6 +2,8 @@
 title: "SWE-Bench Verified"
 ---
 
+SWE-Bench Verified is a benchmark used to measure agent resolve rates on software-engineering tasks.
+
 **Type:** Dataset  
 **Also called:** SWE-Bench  
 **Mentioned in:** 4 notes

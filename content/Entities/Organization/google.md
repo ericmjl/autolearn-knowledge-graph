@@ -2,6 +2,8 @@
 title: "Google"
 ---
 
+Google is an organization behind chain-of-thought prompting research and one of the labs using encrypted reasoning-model blocks.
+
 **Type:** Organization  
 **Mentioned in:** 2 notes
 

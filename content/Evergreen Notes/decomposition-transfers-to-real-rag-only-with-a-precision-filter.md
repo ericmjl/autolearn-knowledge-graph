@@ -32,3 +32,16 @@ Decompose only questions whose evidence is genuinely multi-hop, always re-rank a
 ## How it relates
 
 - Extends [[grounding-alone-cannot-show-which-source-controlled-the-answer|Grounding alone cannot show which source controlled the answer]]: A builds on B’s decompose-then-filter framing and adds a new condition/scope: real-RAG coverage only works when paired with a precision filter/reranker.
+
+## Entities mentioned
+
+- [[Entities/Concept/decomposition|decomposition]] (Concept)
+- [[Entities/Method/cdd|CDD]] (Method)
+- [[Entities/Method/naive-rag|naive RAG]] (Method)
+- [[Entities/Method/qd|QD]] (Method)
+- [[Entities/Tool/cross-encoder|cross-encoder]] (Tool)
+- [[Entities/Dataset/hotpotqa|HotpotQA]] (Dataset)
+- [[Entities/Dataset/multihop-rag|MultiHop-RAG]] (Dataset)
+- [[Entities/Metric/answer-f1|answer F1]] (Metric)
+- [[Entities/Metric/hits-10|Hits@10]] (Metric)
+- [[Entities/Paper/qd-for-rag|QD-for-RAG]] (Paper)

@@ -1,0 +1,16 @@
+---
+title: "crossover arithmetic"
+---
+
+**Type:** Method  
+**Mentioned in:** 1 note
+
+## Notes that mention it
+
+- [[Evergreen Notes/cost-per-accepted-unit-not-per-token-is-the-number-to-manage|Cost per accepted unit, not per token, is the number to manage]] — "The mechanism is crossover arithmetic."
+
+## Relations
+
+No verified relations yet.
+
+Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

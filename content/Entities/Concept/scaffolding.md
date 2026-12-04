@@ -3,11 +3,12 @@ title: "scaffolding"
 ---
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/budget-matched-baselines-and-scaffold-accounting-separate-coordination-gains-from|Budget-matched baselines and scaffold accounting separate coordination gains from sampling effects]] — "samples, scaffolding)"
+- [[Evergreen Notes/context-packing-and-tailored-interfaces-rival-model-choice|Context packing and tailored interfaces rival model choice]] — "the leverage in agentic work sits in the scaffolding around the model—context packaging, rules and examples, documented and tested tools"
 
 ## Relations
 

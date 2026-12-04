@@ -30,3 +30,10 @@ The combination shows something neither source states alone: the compiled wiki m
 
 - Extended by [[a-compiled-wiki-needs-a-lifecycle-or-it-fills-with-plausible-noise|A compiled wiki needs a lifecycle or it fills with plausible noise]]: Note A builds on Note B's compiled-wiki/persistence framing and adds a new mechanism: confidence scoring, supersession, retention decay, and consolidation tiers.
 - Extended by [[freshness-is-a-governance-layer-that-grounding-and-faithfulness-cannot-see|Freshness is a governance layer that grounding and faithfulness cannot see]]: Note A builds directly on Note B's compiled-wiki framing and adds a new governance/freshness condition and mechanism that the wiki's lint pass cannot provide.
+
+## Entities mentioned
+
+- [[Entities/Concept/rag|RAG]] (Concept)
+- [[Entities/Concept/retrieval|retrieval]] (Concept)
+- [[Entities/Method/compilation|compilation]] (Method)
+- [[Entities/Person/andrej-karpathy|Andrej Karpathy]] (Person)

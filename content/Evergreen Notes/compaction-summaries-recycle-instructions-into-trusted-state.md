@@ -40,8 +40,14 @@ This is the same trust gap as the encrypted reasoning blocks documented in the r
 
 ## Entities mentioned
 
+- [[Entities/Concept/compaction-summaries|Compaction summaries]] (Concept)
+- [[Entities/Concept/trusted-state|trusted state]] (Concept)
 - [[Entities/Method/compaction|Compaction]] (Method)
+- [[Entities/Tool/anthropic-on-demand-compaction|Anthropic on-demand compaction]] (Tool)
 - [[Entities/Tool/claude-code|Claude Code]] (Tool)
 - [[Entities/Tool/codex|Codex]] (Tool)
+- [[Entities/Tool/openai-responses-compact|OpenAI /responses/compact]] (Tool)
+- [[Entities/Tool/opencode|OpenCode]] (Tool)
+- [[Entities/Tool/pydantic-ai|Pydantic AI]] (Tool)
 - [[Entities/Organization/anthropic|Anthropic]] (Organization)
 - [[Entities/Organization/openai|OpenAI]] (Organization)

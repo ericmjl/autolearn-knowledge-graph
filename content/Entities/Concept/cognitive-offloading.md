@@ -3,11 +3,12 @@ title: "cognitive offloading"
 ---
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/ai-delegation-atrophies-skill-ai-for-comprehension-preserves-it|AI delegation atrophies skill; AI-for-comprehension preserves it]] — "The mechanism is cognitive offloading: delegating code generation to the assistant removes the error-encounter loop"
+- [[Evergreen Notes/deliberate-supervision-patterns-keep-manual-coding-skills-alive-while-delegating-to-agents|Deliberate supervision patterns keep manual coding skills alive while delegating to agents]] — "Delegation is cognitive offloading: handing a task to an agent bypasses the effortful practice that builds durable skill"
 
 ## Relations
 

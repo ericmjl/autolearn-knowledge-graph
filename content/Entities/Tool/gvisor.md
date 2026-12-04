@@ -2,11 +2,14 @@
 title: "gVisor"
 ---
 
+gVisor is a sandbox used for LLM-generated code, in a containment ladder alongside containers and microVMs.
+
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
+- [[Evergreen Notes/containment-depth-tracks-how-hostile-the-agent-s-code-is|Containment depth tracks how hostile the agent's code is]] — "gVisor for LLM-generated code"
 - [[Source Notes/notes-on-securing-our-frontier-model-training-environment|Notes on: Securing our frontier model training environment]] — "Findings led to patches (Kata Containers, gVisor, Moby/Docker, kernel CVEs)"
 
 ## Relations

@@ -27,3 +27,20 @@ Deliberate supervision patterns keep manual coding skill alive while delegating 
 ## How it relates
 
 - Extends [[agentic-coding-expands-what-s-buildable-but-atrophies-skills|Agentic coding expands what's buildable but atrophies skills]]: A builds on B's atrophy/supervision-paradox claim by adding concrete mechanisms, interventions, and a supervision rule.
+
+## Entities mentioned
+
+- [[Entities/Concept/cognitive-offloading|cognitive offloading]] (Concept)
+- [[Entities/Concept/delegation|Delegation]] (Concept)
+- [[Entities/Concept/full-delegation|full delegation]] (Concept)
+- [[Entities/Concept/interventions|interventions]] (Concept)
+- [[Entities/Concept/skill-atrophy|skill atrophy]] (Concept)
+- [[Entities/Concept/supervision-strategy|supervision strategy]] (Concept)
+- [[Entities/Concept/80-problem-in-agentic-coding|The 80% Problem in Agentic Coding]] (Concept)
+- [[Entities/Method/deliberate-practice-blocks|deliberate practice blocks]] (Method)
+- [[Entities/Method/dual-mode-competency|dual-mode competency]] (Method)
+- [[Entities/Method/explain-then-code|explain-then-code]] (Method)
+- [[Entities/Method/review-as-skill-exercise|review-as-skill-exercise]] (Method)
+- [[Entities/Metric/comprehension|comprehension]] (Metric)
+- [[Entities/Metric/comprehension-deficit|comprehension deficit]] (Metric)
+- [[Entities/Metric/speed|speed]] (Metric)

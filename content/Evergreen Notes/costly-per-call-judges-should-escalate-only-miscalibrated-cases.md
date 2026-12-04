@@ -36,3 +36,19 @@ Label 100 to 200 real outputs for the failure mode you care about, check that hi
 ## Referenced by
 
 - Extended by [[escalation-thresholds-come-from-measured-error-rates-per-score-band|Escalation thresholds come from measured error rates per score band]]: Note B supplies the cascade/routing mechanism and evidence; Note A builds on it by adding the measured-error-rate-per-band setting, live re-derivation, and per-task-type thresholds.
+
+## Entities mentioned
+
+- [[Entities/Concept/calibration|calibration]] (Concept)
+- [[Entities/Concept/escalation-band|escalation band]] (Concept)
+- [[Entities/Method/cascade|cascade]] (Method)
+- [[Entities/Tool/claude-opus-5.5|Claude Opus 5.5]] (Tool)
+- [[Entities/Tool/gpt-4|GPT-4]] (Tool)
+- [[Entities/Tool/jev|Jev]] (Tool)
+- [[Entities/Tool/luna|Luna]] (Tool)
+- [[Entities/Dataset/chatbot-arena|Chatbot Arena]] (Dataset)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/human-agreement|human agreement]] (Metric)
+- [[Entities/Paper/trust-or-escalate|Trust or Escalate]] (Paper)
+- [[Entities/Organization/red-hat|Red Hat]] (Organization)
+- [[Entities/Organization/trueiq|TrueIQ]] (Organization)

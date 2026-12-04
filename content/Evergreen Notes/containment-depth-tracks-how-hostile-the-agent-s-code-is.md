@@ -26,3 +26,15 @@ Containment depth should track how hostile the agent's code is, because no class
 ## How it relates
 
 - Extends [[safety-classifiers-fail-unattended-agents-need-a-real-sandbox|Safety classifiers fail; unattended agents need a real sandbox]]: Note A builds on Note B's classifier-failure evidence and adds the structural containment ladder, selection questions, and operational constraints.
+
+## Entities mentioned
+
+- [[Entities/Concept/cni-networking-overhead|CNI/networking overhead]] (Concept)
+- [[Entities/Concept/containment-depth|Containment depth]] (Concept)
+- [[Entities/Concept/microvm-fleet|microVM fleet]] (Concept)
+- [[Entities/Concept/safety-classifiers|safety-classifiers]] (Concept)
+- [[Entities/Concept/warm-pool-idle-cost|warm-pool idle cost]] (Concept)
+- [[Entities/Tool/firecracker-microvms|Firecracker microVMs]] (Tool)
+- [[Entities/Tool/gvisor|gVisor]] (Tool)
+- [[Entities/Tool/litebox|LiteBox]] (Tool)
+- [[Entities/Tool/sev-snp-tdx|SEV-SNP/TDX]] (Tool)

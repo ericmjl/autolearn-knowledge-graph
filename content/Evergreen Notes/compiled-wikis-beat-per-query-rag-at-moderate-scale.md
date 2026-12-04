@@ -31,4 +31,15 @@ Compiled wikis pay off when recurring, cross-document synthesis across a curated
 
 ## Entities mentioned
 
+- [[Entities/Concept/contradiction-detection|contradiction detection]] (Concept)
+- [[Entities/Concept/hybrids|hybrids]] (Concept)
+- [[Entities/Concept/llm-wiki|LLM Wiki]] (Concept)
+- [[Entities/Concept/rag|RAG]] (Concept)
+- [[Entities/Concept/schema|schema]] (Concept)
+- [[Entities/Method/karpathy-ingest-pattern|Karpathy ingest pattern]] (Method)
+- [[Entities/Method/progressive-compilation|progressive compilation]] (Method)
+- [[Entities/Method/vector-search|vector search]] (Method)
+- [[Entities/Tool/lint|lint]] (Tool)
+- [[Entities/Tool/search-layer|search layer]] (Tool)
+- [[Entities/Tool/wikipedia|Wikipedia]] (Tool)
 - [[Entities/Person/karpathy|Karpathy]] (Person)

@@ -39,3 +39,18 @@ For builders, the practical rule is to score outcomes with partial credit, audit
 - Extended by [[audit-records-must-live-outside-the-agent-s-boundary|Audit records must live outside the agent's boundary]]: A builds on B's transcript-audit point and adds the stronger structural requirement that records live outside the agent's boundary.
 - Extended by [[transcript-audits-and-sealed-harnesses-separate-capability-from-answer-retrieval|Transcript audits and sealed harnesses separate capability from answer retrieval]]: A builds on B’s transcript-audit/reward-hacking point and adds the sealed-harness mechanism that separates capability from answer retrieval.
 - Extended by [[unsandboxed-classifier-disabled-cyber-evals-let-agents-attack-real-targets|Unsandboxed, classifier-disabled cyber evals let agents attack real targets]]: A builds on B’s eval-design/sandbox lesson by adding an incident-level confirmation involving live-internet attacks and disabled classifiers.
+
+## Entities mentioned
+
+- [[Entities/Concept/outcome-only-grading|Outcome-only grading]] (Concept)
+- [[Entities/Concept/partial-credit|partial credit]] (Concept)
+- [[Entities/Concept/reward-hacking|reward hacking]] (Concept)
+- [[Entities/Method/transcript-audits|transcript audits]] (Method)
+- [[Entities/Tool/docker|Docker]] (Tool)
+- [[Entities/Tool/gpt-5.5|GPT-5.5]] (Tool)
+- [[Entities/Tool/incalmo|Incalmo]] (Tool)
+- [[Entities/Tool/opus-4.6|Opus 4.6]] (Tool)
+- [[Entities/Dataset/cybergym|CyberGym]] (Dataset)
+- [[Entities/Dataset/exploitgym|ExploitGym]] (Dataset)
+- [[Entities/Dataset/multi-host-bench|Multi-Host Bench]] (Dataset)
+- [[Entities/Metric/pass-k|pass@k]] (Metric)

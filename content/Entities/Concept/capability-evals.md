@@ -2,6 +2,8 @@
 title: "capability evals"
 ---
 
+Capability evals measure what an agent can do, with low pass rates showing headroom to climb, and run as a two-stage stack with regression evals.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

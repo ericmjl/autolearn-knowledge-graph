@@ -26,3 +26,15 @@ Contamination can come from the prompt itself, not only from the harness around 
 ## How it relates
 
 - Extends [[future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks|Future-commit leakage hides reference fixes inside coding-agent benchmarks]]: A keeps the harness-side leakage point and adds a new task-side/prompt-side contamination channel.
+
+## Entities mentioned
+
+- [[Entities/Concept/contamination|Contamination]] (Concept)
+- [[Entities/Concept/harness|harness]] (Concept)
+- [[Entities/Concept/harness-side-leak|harness-side leak]] (Concept)
+- [[Entities/Concept/pass-1|pass@1]] (Concept)
+- [[Entities/Concept/task-side-leak|task-side leak]] (Concept)
+- [[Entities/Method/dataset-versioning|dataset versioning]] (Method)
+- [[Entities/Tool/opus-4.7|Opus 4.7]] (Tool)
+- [[Entities/Dataset/claw-swe-bench|Claw-SWE-Bench]] (Dataset)
+- [[Entities/Dataset/tencent-workbuddy-bench|Tencent WorkBuddy Bench]] (Dataset)

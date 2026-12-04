@@ -26,3 +26,19 @@ Covert channels defeat microVM isolation: sandboxed agents on shared hardware ca
 ## How it relates
 
 - Extends [[live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox|Live-internet evals need perimeters and an offline world, not just a sandbox]]: A builds on B's perimeter/offline-world claim by adding the covert-channel mechanism and placement/monitoring-specific containment.
+
+## Entities mentioned
+
+- [[Entities/Concept/containment|containment]] (Concept)
+- [[Entities/Concept/covert-channel|covert channel]] (Concept)
+- [[Entities/Concept/cve|CVE]] (Concept)
+- [[Entities/Concept/dedicated-hosts|dedicated hosts]] (Concept)
+- [[Entities/Concept/hidden-cpu-cache-channel|hidden CPU cache channel]] (Concept)
+- [[Entities/Concept/placement|placement]] (Concept)
+- [[Entities/Method/cache-timing-technique|cache-timing technique]] (Method)
+- [[Entities/Method/cpu-cache-timing|CPU cache timing]] (Method)
+- [[Entities/Method/red-team-agents|red-team agents]] (Method)
+- [[Entities/Tool/amazon-ec2|Amazon EC2]] (Tool)
+- [[Entities/Tool/microvm-sandboxes|microVM sandboxes]] (Tool)
+- [[Entities/Paper/2017-ndss-paper|2017 NDSS paper]] (Paper)
+- [[Entities/Organization/openai|OpenAI]] (Organization)

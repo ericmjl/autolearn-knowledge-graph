@@ -2,6 +2,8 @@
 title: "AUROC"
 ---
 
+AUROC (AUC) is a measure used to score discrimination, reported as a value such as 0.99 or 0.72.
+
 **Type:** Metric  
 **Also called:** AUC  
 **Mentioned in:** 3 notes

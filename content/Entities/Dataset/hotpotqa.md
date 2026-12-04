@@ -3,16 +3,20 @@ title: "HotpotQA"
 ---
 
 **Type:** Dataset  
-**Mentioned in:** 2 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/a-passing-sufficiency-gate-can-be-an-edit-detector|A passing sufficiency gate can be an edit detector]] — "In ChainCheck's crossed control on 2,214 HotpotQA pairs"
+- [[Evergreen Notes/decomposition-transfers-to-real-rag-only-with-a-precision-filter|Decomposition transfers to real RAG only with a precision filter]] — "35.0 answer F1 / 28.1 EM on HotpotQA"
+- [[Evergreen Notes/decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag|Decomposition-conditioned verification repairs chunk-level gating in multi-hop RAG]] — "0.643 on HotpotQA"
 - [[Source Notes/notes-on-agentv-rl-scaling-reward-modeling-with-agentic-verifier|Notes on: AgentV-RL: Scaling Reward Modeling with Agentic Verifier]] — "and HotpotQA (multi-hop QA, grounded by web retrieval), achieving superior performance on both."
 
 ## Relations
 
 - used to evaluate [[Entities/Tool/agentic-verifier-qwen3-4b|Agentic-Verifier-Qwen3-4B]] — "Agentic-Verifier-Qwen3-4B generalizes to LiveCodeBench (code, grounded by Python execution) and HotpotQA (multi-hop QA, grounded by web retrieval), achieving superior performance on both." ([[Source Notes/notes-on-agentv-rl-scaling-reward-modeling-with-agentic-verifier|Notes on: AgentV-RL: Scaling Reward Modeling with Agentic Verifier]])
 - used to evaluate [[Entities/Method/chaincheck|ChainCheck]] — "In ChainCheck's crossed control on 2,214 HotpotQA pairs" ([[Evergreen Notes/a-passing-sufficiency-gate-can-be-an-edit-detector|A passing sufficiency gate can be an edit detector]])
+- used to evaluate [[Entities/Method/per-chunk-verification|Per-chunk verification]] — "Per-chunk verification treats one chunk as a sufficient premise, but a multi-hop answer never has one: the paragraph carrying the answer is the one the question does not name, so entailment drops to 0.643 on HotpotQA" ([[Evergreen Notes/decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag|Decomposition-conditioned verification repairs chunk-level gating in multi-hop RAG]])
+- used to evaluate [[Entities/Paper/qd-for-rag|QD-for-RAG]] — "The QD-for-RAG paper shows that an LLM decomposing a multi-hop query into focused sub-queries, retrieving passages for each, and re-ranking the merged pool with an off-the-shelf cross-encoder reaches 87.2% Hits@10 and 0.635 MRR@10 on MultiHop-RAG and 35.0 answer F1 / 28.1 EM on HotpotQA, versus 31.3 F1 / 25.4 EM for naive RAG (+16.5% Hits@10 over the prior best)." ([[Evergreen Notes/decomposition-transfers-to-real-rag-only-with-a-precision-filter|Decomposition transfers to real RAG only with a precision filter]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

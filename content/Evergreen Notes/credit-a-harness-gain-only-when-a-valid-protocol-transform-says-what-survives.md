@@ -32,3 +32,17 @@ Report gains in pairs, released over the initial harness plus surviving gain or 
 ## How it relates
 
 - Extends [[when-a-stress-test-gain-evaporates-the-gain-lives-in-the-protocol|When a stress-test gain evaporates, the gain lives in the protocol]]: A builds on B's stress-test/protocol-bound claim and adds the credit rule and evidence for when a harness gain may be credited.
+
+## Entities mentioned
+
+- [[Entities/Concept/neutralized-benchmark|neutralized benchmark]] (Concept)
+- [[Entities/Concept/proposer|Proposer]] (Concept)
+- [[Entities/Concept/validity-firewall|validity firewall]] (Concept)
+- [[Entities/Method/challenger|Challenger]] (Method)
+- [[Entities/Method/chase|CHASE]] (Method)
+- [[Entities/Method/harnessevolve|HarnessEvolve]] (Method)
+- [[Entities/Method/protocol-perturbations|protocol perturbations]] (Method)
+- [[Entities/Tool/rawharness|RawHarness]] (Tool)
+- [[Entities/Dataset/officeqa|OfficeQA]] (Dataset)
+- [[Entities/Dataset/syn-ledger|Syn-Ledger]] (Dataset)
+- [[Entities/Metric/delta_bs|Delta_BS]] (Metric)

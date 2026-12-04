@@ -36,3 +36,16 @@ Concretely, start with a minimal prompt and a bare set of tools, measure, then a
 - Extended by [[clearing-compaction-and-memory-divide-context-management-by-failure-mode|Clearing, compaction, and memory divide context management by failure mode]]: Note A builds on Note B's signal-over-size claim and adds concrete mechanisms, division of labor, and tuning details.
 - Extended by [[long-horizon-context-keep-raw-material-addressable-and-defer-compression|Long-horizon context: keep raw material addressable and defer compression]]: A builds on B’s just-in-time/signal-selection idea by adding the timing of compression and the need to keep raw material queryable rather than replaced by summaries.
 - Extended by [[the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal|The focused-vs-full prompt gap is the metric that tells you which tokens carry signal]]: A builds on B’s selection-cue claim by adding a measurement instrument (the focused-vs-full gap) for whether those tokens carry signal.
+
+## Entities mentioned
+
+- [[Entities/Concept/context-rot|context rot]] (Concept)
+- [[Entities/Concept/context-signals|context signals]] (Concept)
+- [[Entities/Concept/context-size|context size]] (Concept)
+- [[Entities/Concept/goldilocks-altitude|Goldilocks altitude]] (Concept)
+- [[Entities/Concept/sub-agents|sub-agents]] (Concept)
+- [[Entities/Tool/claude-code|Claude Code]] (Tool)
+- [[Entities/Tool/claude.md|CLAUDE.md]] (Tool)
+- [[Entities/Tool/glob|glob]] (Tool)
+- [[Entities/Tool/grep|grep]] (Tool)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)

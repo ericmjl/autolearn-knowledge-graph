@@ -3,11 +3,13 @@ title: "Qwen3.8-27B"
 ---
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Also called:** Qwen3.6-27B  
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/a-fixed-verifier-goes-stale-as-the-harness-evolves|A fixed verifier goes stale as the harness evolves]] — "with Qwen3.8-27B"
+- [[Evergreen Notes/compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger|Compaction timing is a per-model measurement, not a fixed harness trigger]] — "a suffix-KV-reuse prototype cut prefill compute 4-15% per request in SGLang with Qwen3.6-27B."
 
 ## Relations
 

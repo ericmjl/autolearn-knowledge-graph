@@ -3,7 +3,7 @@ title: "Anthropic"
 ---
 
 **Type:** Organization  
-**Mentioned in:** 10 notes
+**Mentioned in:** 13 notes
 
 ## Notes that mention it
 
@@ -15,6 +15,9 @@ title: "Anthropic"
 - [[Evergreen Notes/ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say|Ambiguous or impossible eval tasks invite persistence workarounds, so the spec must say what is out of bounds]] — "Anthropic's October 2026 report groups its unintended-action cases by the task, not the model"
 - [[Evergreen Notes/capability-evals-climb-regression-suites-hold-the-line|Capability evals climb; regression suites hold the line]] — "The new source note (Anthropic's eval guide) supplies the two-role structure directly"
 - [[Evergreen Notes/compaction-summaries-recycle-instructions-into-trusted-state|Compaction summaries recycle instructions into trusted state]] — "The provider-native APIs, OpenAI's /responses/compact and Anthropic's on-demand compaction, stay opaque state"
+- [[Evergreen Notes/context-packing-and-tailored-interfaces-rival-model-choice|Context packing and tailored interfaces rival model choice]] — "Anthropic's guide makes the interface side explicit"
+- [[Evergreen Notes/context-signals-outrank-context-size|Context signals outrank context size]] — "Anthropic's context engineering evidence says context rot degrades recall as window size grows"
+- [[Evergreen Notes/egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials|Egress allowlists must be read, justified, and paired with per-agent credentials]] — "Anthropic's own verdict, that sandboxed Bash alone is not sufficient for fully unattended runs"
 - [[Source Notes/notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen|Notes on: AI Security Incident Case: Encrypted Reasoning Blocks of Proprietary LLMs Can Be Stolen via Cross-Model Replay - NSFOCUS]] — "Anthropic, OpenAI, and Google all use the same architectural compromise for reasoning models"
 - [[Source Notes/notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive|Notes on: Online vs offline evaluation for LLM apps \| HoneyHive]] — "Anthropic describes automated evals as especially useful pre-launch and in CI/CD, with production monitoring as the layer that kicks in post-launch to detect distribution drift and unanticipated real-world failures"
 

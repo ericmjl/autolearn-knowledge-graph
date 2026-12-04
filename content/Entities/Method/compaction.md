@@ -2,6 +2,8 @@
 title: "Compaction"
 ---
 
+Compaction is a context-management process where an agent summarizes prior work to free token headroom; the same model that writes the summary later reads it as trusted state.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

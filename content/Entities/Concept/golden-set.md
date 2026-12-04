@@ -2,6 +2,8 @@
 title: "golden set"
 ---
 
+A golden set is a versioned reference dataset used to calibrate and evaluate judges, refreshed from production traffic so it stays a representative model of the product.
+
 **Type:** Concept  
 **Mentioned in:** 3 notes
 

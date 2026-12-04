@@ -30,3 +30,16 @@ The practical rule is to test at the trajectory level: check memory writes, dele
 ## How it relates
 
 - Extends [[redundant-multi-agent-systems-need-sandboxed-testing-and-guardrails|Redundant Multi-Agent Systems Need Sandboxed Testing and Guardrails]]: A builds on B’s sandboxing/guardrails point by adding the constraint-drift mechanism, drift modes, and transition-level governance scope.
+
+## Entities mentioned
+
+- [[Entities/Concept/constraint-drift|Constraint drift]] (Concept)
+- [[Entities/Concept/redundant-multi-agent-designs|Redundant multi-agent designs]] (Concept)
+- [[Entities/Method/output-only-filtering|Output-only filtering]] (Method)
+- [[Entities/Method/sandbox-tests|Sandbox tests]] (Method)
+- [[Entities/Method/sandboxed-evaluation|Sandboxed evaluation]] (Method)
+- [[Entities/Method/transition-level-governance|Transition-level governance]] (Method)
+- [[Entities/Dataset/agentleak|AgentLeak]] (Dataset)
+- [[Entities/Metric/admission-rate|Admission rate]] (Metric)
+- [[Entities/Metric/exposure|Exposure]] (Metric)
+- [[Entities/Metric/utility|Utility]] (Metric)

@@ -2,6 +2,8 @@
 title: "retention decay"
 ---
 
+Retention decay is the time-based weakening of a fact's confidence after it was last confirmed, with the half-life set by fact or page type and reset by access or reinforcement.
+
 **Type:** Concept  
 **Mentioned in:** 3 notes
 

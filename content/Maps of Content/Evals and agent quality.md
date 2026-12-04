@@ -112,6 +112,7 @@
 - [[notes-on-llm-judge-bias-and-reliability-learnixo|LLM Judge Bias and Reliability | Learnixo]]
 - [[notes-on-your-static-evals-are-lying-to-you-the-llm-production-drift-problem-codexical|Your Static Evals Are Lying to You: The LLM Production Drift Problem — Codexical]]
 - [[notes-on-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt|GitHub - paradime-io/dbt-llm-evals: The warehouse-native LLM evaluation package for dbt™ - monitor AI quality without data egress]]
+- [[notes-on-your-users-drift-while-your-model-stands-still-tianpan-co|Your Users Drift While Your Model Stands Still - TianPan.co]]
 
 ## Notes
 
@@ -243,6 +244,7 @@
 - [[credit-a-harness-gain-only-when-a-valid-protocol-transform-says-what-survives|Credit a harness gain only when a valid protocol transform says what survives]]
 - [[reference-datasets-on-a-cadence-turn-static-evals-into-a-production-watch|Reference datasets on a cadence turn static evals into a production watch]]
 - [[thresholds-baselines-and-ownership-turn-drift-watches-into-gates|Thresholds, baselines, and ownership turn drift watches into gates]]
+- [[user-drift-not-system-drift-ages-the-eval-set|User drift, not system drift, ages the eval set]]
 
 ## Open questions
 

@@ -22,3 +22,16 @@ Warm pools buy fast startup with idle sandbox capacity. OpenHands keeps a pool o
 ## What this builds on
 
 - None yet.
+
+## Entities mentioned
+
+- [[Entities/Concept/cold-start|cold start]] (Concept)
+- [[Entities/Concept/containment-ladder|containment ladder]] (Concept)
+- [[Entities/Concept/idle-sandbox-capacity|idle sandbox capacity]] (Concept)
+- [[Entities/Concept/max_failures|MAX_FAILURES]] (Concept)
+- [[Entities/Concept/microvm-fleet|microVM fleet]] (Concept)
+- [[Entities/Concept/warm-pools|warm pools]] (Concept)
+- [[Entities/Concept/warm-start|warm start]] (Concept)
+- [[Entities/Method/auto-refill|Auto-refill]] (Method)
+- [[Entities/Method/idle-timeouts|idle timeouts]] (Method)
+- [[Entities/Tool/openhands|OpenHands]] (Tool)

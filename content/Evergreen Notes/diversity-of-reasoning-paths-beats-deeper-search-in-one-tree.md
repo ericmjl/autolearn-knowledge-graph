@@ -35,3 +35,18 @@ Budget multi-path reasoning by diversity first: buy more independent trees with 
 
 - Extended by [[adaptive-width-beats-fixed-depth-once-the-test-time-budget-grows|Adaptive width beats fixed depth once the test-time budget grows]]: Note A builds on Note B’s FoT diversity-over-depth claim by adding an adaptive per-node width/depth mechanism and budget-dependent rule.
 - Extended by [[rollout-model-diversity-beats-deeper-search-in-one-tree|Rollout-model diversity beats deeper search in one tree]]: A builds on B’s diversity-over-depth result and adds a new scope/mechanism: the unit of diversity changes for agents, from subtrees/paths to distinct model families.
+
+## Entities mentioned
+
+- [[Entities/Concept/sparse-activation|sparse activation]] (Concept)
+- [[Entities/Method/cged|CGED]] (Method)
+- [[Entities/Method/cot|CoT]] (Method)
+- [[Entities/Method/fot|FoT]] (Method)
+- [[Entities/Method/mctsr|MCTSr]] (Method)
+- [[Entities/Method/tot|ToT]] (Method)
+- [[Entities/Tool/gpt-4o|GPT-4o]] (Tool)
+- [[Entities/Tool/qwq|QwQ]] (Tool)
+- [[Entities/Tool/rstar-math|rStar-Math]] (Tool)
+- [[Entities/Dataset/game-of-24|Game of 24]] (Dataset)
+- [[Entities/Dataset/gsm8k|GSM8K]] (Dataset)
+- [[Entities/Organization/huawei-noah-s-ark-lab|Huawei Noah's Ark Lab]] (Organization)

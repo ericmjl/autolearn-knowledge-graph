@@ -2,6 +2,8 @@
 title: "LLM-as-a-judge"
 ---
 
+LLM-as-a-judge is a technique where a language model grades or labels outputs, used for subjective assessments and for checking whether claims are supported by retrieved context.
+
 **Type:** Method  
 **Also called:** LLM judge, LLM judges, LLM-as-judge  
 **Mentioned in:** 9 notes

@@ -1,0 +1,17 @@
+---
+title: "OpenHands"
+---
+
+**Type:** Tool  
+**Mentioned in:** 2 notes
+
+## Notes that mention it
+
+- [[Source Notes/notes-on-warm-sandbox-pool-openhands-docs|Notes on: Warm Sandbox Pool - OpenHands Docs]] — "OpenHands documents a warm sandbox pool as a way to keep a pool of pre-initialized sandboxes"
+- [[Evergreen Notes/warm-pools-buy-fast-startup-with-idle-sandbox-capacity|Warm pools buy fast startup with idle sandbox capacity]] — "OpenHands keeps a pool of pre-initialized sandboxes (default 3)"
+
+## Relations
+
+No verified relations yet.
+
+Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

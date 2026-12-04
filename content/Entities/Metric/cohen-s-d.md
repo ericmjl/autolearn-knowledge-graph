@@ -2,6 +2,8 @@
 title: "Cohen's d"
 ---
 
+Cohen's d is a metric used to quantify the size of a performance gap, such as the 17% quiz gap (50% vs 67%, Cohen's d=0.738).
+
 **Type:** Metric  
 **Mentioned in:** 2 notes
 

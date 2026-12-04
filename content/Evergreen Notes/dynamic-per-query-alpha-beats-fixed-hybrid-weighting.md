@@ -27,3 +27,17 @@ The caveat is that the judge is an LLM: scoring quality depends on the judge's a
 ## What this builds on
 
 - [[hybrid-retrieval-is-the-first-line-defense-against-rag-poisoning|Hybrid retrieval is the first-line defense against RAG poisoning]]
+
+## Entities mentioned
+
+- [[Entities/Concept/fixed-alpha-0.6-baseline|fixed alpha = 0.6 baseline]] (Concept)
+- [[Entities/Concept/rag-poisoning|RAG poisoning]] (Concept)
+- [[Entities/Method/dat|DAT]] (Method)
+- [[Entities/Method/dynamic-per-query-alpha|Dynamic per-query alpha]] (Method)
+- [[Entities/Method/fixed-hybrid-weighting|fixed hybrid weighting]] (Method)
+- [[Entities/Method/v2-frontier-dat-extension|v2 Frontier-DAT extension]] (Method)
+- [[Entities/Tool/14b-open-model|14B open model]] (Tool)
+- [[Entities/Tool/llm|LLM]] (Tool)
+- [[Entities/Dataset/hybrid-sensitive-subset|hybrid-sensitive subset]] (Dataset)
+- [[Entities/Metric/0-5-effectiveness-rubric|0-5 effectiveness rubric]] (Metric)
+- [[Entities/Metric/precision-1|Precision@1]] (Metric)

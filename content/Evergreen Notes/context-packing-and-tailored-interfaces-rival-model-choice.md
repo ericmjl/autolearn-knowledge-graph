@@ -30,3 +30,17 @@ Together, the two sources show that the leverage in agentic work sits in the sca
 
 - Extended by [[context-signals-outrank-context-size|Context signals outrank context size]]: A builds on B's claim that context packing rivals model choice by adding the sharper mechanism/scope: the unit of packing is signal, not document size.
 - Extended by [[well-crafted-tool-interfaces-rival-model-choice|Well-crafted tool interfaces rival model choice]]: Note A builds on Note B's parallel context/interface-vs-model-choice claim by adding a concrete mechanism, failure stages, fixes, and a stronger ranking.
+
+## Entities mentioned
+
+- [[Entities/Concept/augmented-llm|augmented LLM]] (Concept)
+- [[Entities/Concept/model-choice|model choice]] (Concept)
+- [[Entities/Concept/poka-yoke-constraints|poka-yoke constraints]] (Concept)
+- [[Entities/Concept/scaffolding|scaffolding]] (Concept)
+- [[Entities/Concept/tailored-interfaces|tailored interfaces]] (Concept)
+- [[Entities/Method/2026-workflow|2026 workflow]] (Method)
+- [[Entities/Tool/gitingest|gitingest]] (Tool)
+- [[Entities/Tool/mcp|MCP]] (Tool)
+- [[Entities/Tool/model-context-protocol|Model Context Protocol]] (Tool)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Person/addy-osmani|Addy Osmani]] (Person)

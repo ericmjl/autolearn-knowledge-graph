@@ -37,4 +37,13 @@ Read against the existing compaction-and-memory note, the two sources fit. The c
 
 ## Entities mentioned
 
+- [[Entities/Method/harness-driven-compaction|Harness-driven compaction]] (Method)
+- [[Entities/Method/model-driven-management|Model-driven management]] (Method)
+- [[Entities/Tool/claude-opus-5.5|Claude Opus 5.5]] (Tool)
+- [[Entities/Tool/deepseek|DeepSeek]] (Tool)
+- [[Entities/Tool/gpt-6.1-sol|GPT-6.1 Sol]] (Tool)
 - [[Entities/Tool/kimi|Kimi]] (Tool)
+- [[Entities/Tool/qwen3.8-27b|Qwen3.8-27B]] (Tool)
+- [[Entities/Tool/sglang|SGLang]] (Tool)
+- [[Entities/Dataset/officeqa-pro-v2|OfficeQA Pro v2]] (Dataset)
+- [[Entities/Metric/compression|compression]] (Metric)

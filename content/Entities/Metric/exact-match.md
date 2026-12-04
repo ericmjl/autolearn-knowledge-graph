@@ -2,6 +2,8 @@
 title: "exact match"
 ---
 
+Exact match is a metric used to score outputs or judge agreement; it can overstate chance-corrected agreement relative to kappa.
+
 **Type:** Metric  
 **Mentioned in:** 2 notes
 

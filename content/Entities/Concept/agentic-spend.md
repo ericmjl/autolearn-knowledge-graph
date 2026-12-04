@@ -2,12 +2,15 @@
 title: "agentic spend"
 ---
 
+Agentic spend is the engineered cost of an agent owning a bounded task end to end, managed as cost per accepted unit of work rather than token volume.
+
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/agentic-spend-is-engineered-not-priced-by-the-token|Agentic spend is engineered, not priced by the token]] — "Agentic spend is engineered, not priced by the token"
+- [[Evergreen Notes/cost-per-accepted-unit-not-per-token-is-the-number-to-manage|Cost per accepted unit, not per token, is the number to manage]] — "Agentic spend should be managed as cost per accepted unit of work"
 
 ## Relations
 

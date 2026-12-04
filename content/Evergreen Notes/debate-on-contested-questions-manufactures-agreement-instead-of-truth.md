@@ -30,3 +30,18 @@ The RAG evergreen reaches the same boundary from the model side: retrieval suppl
 ## How it relates
 
 - Extends [[multi-agent-debate-separates-ambiguity-from-misinformation-in-rag|Multi-agent debate separates ambiguity from misinformation in RAG]]: A builds on B’s claim that adjudication is a separate layer and adds a stronger prescription: unstructured debate manufactures false consensus, so contested domains need forced friction and a contestable output map rather than a verdict.
+
+## Entities mentioned
+
+- [[Entities/Concept/confident-verdict|confident verdict]] (Concept)
+- [[Entities/Concept/contestable-map|contestable map]] (Concept)
+- [[Entities/Concept/rag|RAG]] (Concept)
+- [[Entities/Concept/resolved-disagreement|resolved disagreement]] (Concept)
+- [[Entities/Concept/social-accommodation|social accommodation]] (Concept)
+- [[Entities/Method/chain-of-thought-probability-ranking|chain-of-thought probability ranking]] (Method)
+- [[Entities/Method/devil-s-advocate-roles|devil's-advocate roles]] (Method)
+- [[Entities/Method/rlhf|RLHF]] (Method)
+- [[Entities/Method/unstructured-debate-layer|unstructured debate layer]] (Method)
+- [[Entities/Method/verified-debate|verified debate]] (Method)
+- [[Entities/Tool/mistral-7b|Mistral-7B]] (Tool)
+- [[Entities/Metric/ambiguity-detection|ambiguity detection]] (Metric)

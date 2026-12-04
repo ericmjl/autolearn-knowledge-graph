@@ -1,0 +1,16 @@
+---
+title: "CLAUDE.md"
+---
+
+**Type:** Tool  
+**Mentioned in:** 1 note
+
+## Notes that mention it
+
+- [[Evergreen Notes/context-signals-outrank-context-size|Context signals outrank context size]] — "The hybrid Claude Code pattern drops CLAUDE.md up front and uses glob and grep to retrieve just-in-time"
+
+## Relations
+
+No verified relations yet.
+
+Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

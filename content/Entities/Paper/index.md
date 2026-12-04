@@ -2,8 +2,9 @@
 title: "Paper entities"
 ---
 
-30 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
+33 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
+- [[Entities/Paper/2017-ndss-paper|2017 NDSS paper]] (1)
 - [[Entities/Paper/agentic-coding-is-a-trap|Agentic Coding is a Trap]] (1)
 - [[Entities/Paper/agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever|Agentic RAG Needs a Search Budget: Stop Letting Retrieval Loop Forever]] (1)
 - [[Entities/Paper/agentv-rl|AgentV-RL]] (1)
@@ -27,10 +28,12 @@ title: "Paper entities"
 - [[Entities/Paper/path-dependence-under-adaptive-ai-delegation|Path Dependence under Adaptive AI Delegation]] (1)
 - [[Entities/Paper/proctor-field-report|PROCTOR field report]] (1)
 - [[Entities/Paper/progent|Progent]] (1)
+- [[Entities/Paper/qd-for-rag|QD-for-RAG]] (1)
 - [[Entities/Paper/reliability-without-validity|Reliability without Validity]] (1)
 - [[Entities/Paper/reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models-across-agreement-consistency-and-bias|Reliability without Validity: A Systematic, Large-Scale Evaluation of LLM-as-a-Judge Models Across Agreement, Consistency, and Bias]] (1)
 - [[Entities/Paper/software-agent|Software agent]] (1)
 - [[Entities/Paper/sondera|Sondera]] (1)
 - [[Entities/Paper/tree-of-thoughts-deliberate-problem-solving-with-large-language-models|Tree of Thoughts: Deliberate Problem Solving with Large Language Models]] (1)
+- [[Entities/Paper/trust-or-escalate|Trust or Escalate]] (1)
 - [[Entities/Paper/updating-the-taxonomy-of-failure-modes-in-agentic-ai-systems|Updating the taxonomy of failure modes in agentic AI systems]] (1)
 - [[Entities/Paper/workos-study|WorkOS study]] (1)

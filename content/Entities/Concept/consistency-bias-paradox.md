@@ -2,6 +2,8 @@
 title: "consistency-bias paradox"
 ---
 
+The consistency-bias paradox is the gap between output stability and decision-process correctness, where high test-retest can coexist with position bias.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

@@ -37,3 +37,8 @@ Builders should write down, per environment, what it reaches with nothing config
 
 - Extended by [[out-of-scope-agent-actions-cluster-into-a-few-pursued-behaviors|Out-of-scope agent actions cluster into a few pursued behaviors]]: Note A builds on Note B's egress-allowlist/per-agent-credential posture by adding the incident mechanism and a pre-run scoping rule.
 - Extended by [[short-lived-task-scoped-credentials-beat-standing-keys-at-the-tool-boundary|Short-lived task-scoped credentials beat standing keys at the tool boundary]]: Note A builds on Note B’s allowlist/per-agent-credential pairing by adding the task-scoped credential mechanism, harness/network enforcement, and the Trust Ratchet.
+
+## Entities mentioned
+
+- [[Entities/Tool/claude-code|Claude Code]] (Tool)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)

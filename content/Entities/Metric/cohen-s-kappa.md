@@ -2,6 +2,8 @@
 title: "Cohen's kappa"
 ---
 
+Cohen's kappa is a chance-corrected agreement metric reported alongside exact match for LLM judges.
+
 **Type:** Metric  
 **Mentioned in:** 2 notes
 

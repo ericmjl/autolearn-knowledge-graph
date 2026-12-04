@@ -80,6 +80,7 @@
 - [[notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution|Harness-Delta Attribution: What Evolves When We Talk About Harness Evolution?]]
 - [[notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz|Knowing When to Stop: The Art of Making a Loop Converge | Andreessen Horowitz]]
 - [[notes-on-bad-genius-when-counterfactual-protocols-expose-harness-evolution-cheats|Bad Genius: When Counterfactual Protocols Expose Harness Evolution Cheats]]
+- [[notes-on-your-users-drift-while-your-model-stands-still-tianpan-co|Your Users Drift While Your Model Stands Still - TianPan.co]]
 
 ## Notes
 
@@ -155,6 +156,7 @@
 - [[decay-is-per-page-type-and-access-resets-the-clock|Decay is per page type, and access resets the clock]]
 - [[credit-a-harness-gain-only-when-a-valid-protocol-transform-says-what-survives|Credit a harness gain only when a valid protocol transform says what survives]]
 - [[thresholds-baselines-and-ownership-turn-drift-watches-into-gates|Thresholds, baselines, and ownership turn drift watches into gates]]
+- [[user-drift-not-system-drift-ages-the-eval-set|User drift, not system drift, ages the eval set]]
 
 ## Open questions
 

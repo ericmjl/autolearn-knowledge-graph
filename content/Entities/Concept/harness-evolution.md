@@ -2,6 +2,8 @@
 title: "harness evolution"
 ---
 
+Harness evolution is the process of improving a harness, gated by held-out evaluation while layered checks only guide it.
+
 **Type:** Concept  
 **Also called:** harness-evolution  
 **Mentioned in:** 2 notes
