@@ -7,6 +7,12 @@ Reads the entity layer's source-of-truth files in the wiki repo
   Entities/<Type>/<slug>.md         one page per canonical entity
 and appends an "Entities mentioned" section to each staged note page that has extracted entities.
 
+Definitions (GM-9): knowledge-graph/entities/definitions.json holds a short definition per canonical entity,
+written by Inkling from the passages that mention the entity and checked by a second Inkling pass. Only
+definitions with verdict "supported" are shown, at the top of the entity page and as one line in the index lists.
+Definitions are keyed by canonical entity id, so they follow aliases and merges (a merged entity keeps the
+canonical id's page).
+
 Only verified relations are shown (verifier verdict "supported"); quarantined relations (`uses`) are left out.
 Everything is regenerated from the files on every sync, so the pages follow the backfill and repeated runs
 produce the same output.
@@ -119,8 +125,13 @@ def load_entity_layer(wiki: Path) -> dict | None:
                 continue
             relations.append({"s": s, "rel": r["relation"], "t": t, "note": note, "kind": kind,
                               "quote": r.get("quote", "")})
+    defs = _read_json(ent_dir / "definitions.json") or {}
+    definitions = {}
+    for eid, d in (defs.get("definitions") or {}).items():
+        if eid in ents and isinstance(d, dict) and d.get("verdict") == "supported" and (d.get("text") or "").strip():
+            definitions[eid] = re.sub(r"\s+", " ", d["text"]).strip()
     return {"entities": ents, "mentions": mentions, "note_entities": note_entities, "relations": relations,
-            "extracted_notes": extracted_notes}
+            "extracted_notes": extracted_notes, "definitions": definitions}
 
 
 def entity_path(ents: dict, eid: str) -> str:
@@ -146,7 +157,11 @@ def note_titles(wiki: Path) -> dict:
 def render_entity_page(eid: str, data: dict, titles: dict) -> str:
     ents = data["entities"]
     e = ents[eid]
-    lines = ["---", f"title: {_yq(e['name'])}", "---", "", f"**Type:** {e['type']}  "]
+    lines = ["---", f"title: {_yq(e['name'])}", "---", ""]
+    definition = data.get("definitions", {}).get(eid)
+    if definition:
+        lines += [_esc(definition), ""]
+    lines += [f"**Type:** {e['type']}  "]
     aliases = [a for a in e.get("aliases", []) if _norm(a) != _norm(e["name"])]
     if aliases:
         lines.append(f"**Also called:** {', '.join(_esc(a) for a in sorted(set(aliases)))}  ")
@@ -178,6 +193,14 @@ def render_entity_page(eid: str, data: dict, titles: dict) -> str:
     return "\n".join(lines)
 
 
+def _def_suffix(data: dict, eid: str) -> str:
+    d = data.get("definitions", {}).get(eid)
+    if not d:
+        return ""
+    first = re.split(r"(?<=[.!?])\s+(?=[A-Z0-9\"(])", d)[0]
+    return f": {_esc(first)}"
+
+
 def _counts(data: dict) -> dict:
     return {eid: len({m[0] for m in ms}) for eid, ms in data["mentions"].items()}
 
@@ -188,7 +211,7 @@ def render_type_index(typ: str, data: dict) -> str:
     lines = ["---", f"title: {_yq(typ + ' entities')}", "---", "",
              f"{len(ids)} {typ} entities extracted from the wiki's notes. Sorted by how many notes mention them.", ""]
     for eid in ids:
-        lines.append(f"- [[{entity_path(ents, eid)}|{_esc(ents[eid]['name'])}]] ({counts[eid]})")
+        lines.append(f"- [[{entity_path(ents, eid)}|{_esc(ents[eid]['name'])}]] ({counts[eid]}){_def_suffix(data, eid)}")
     lines.append("")
     return "\n".join(lines)
 
@@ -209,7 +232,7 @@ def render_entities_index(data: dict) -> str:
                      key=lambda i: (-counts[i], ents[i]["name"].lower()))
         lines += [f"## [[{'Entities/' + typ + '/index'}|{typ}]] ({len(ids)})", ""]
         for eid in ids:
-            lines.append(f"- [[{entity_path(ents, eid)}|{_esc(ents[eid]['name'])}]] ({counts[eid]})")
+            lines.append(f"- [[{entity_path(ents, eid)}|{_esc(ents[eid]['name'])}]] ({counts[eid]}){_def_suffix(data, eid)}")
         lines.append("")
     return "\n".join(lines)
 
