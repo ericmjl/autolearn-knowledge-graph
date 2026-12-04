@@ -1574,6 +1574,13 @@
   "publication": "arXiv",
   "date": "2026-05-01"
  },
+ "swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for": {
+  "title": "SWE-MeM and the Case for Learned Compaction: What Adaptive Memory Management Means for Codex CLI Sessions",
+  "url": "https://codex.danielvaughan.com/2026/07/17/swe-mem-adaptive-memory-management-coding-agents-codex-cli-compaction-learned-compression-grpo/",
+  "authors": "Daniel Vaughan",
+  "publication": "Codex Knowledge Base",
+  "date": "2026-07-17"
+ },
  "task-specific-llm-evals-that-do-don-t-work": {
   "title": "Task-Specific LLM Evals that Do & Don't Work",
   "url": "https://eugeneyan.com/writing/evals/",
