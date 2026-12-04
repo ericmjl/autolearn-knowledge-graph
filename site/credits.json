@@ -944,6 +944,13 @@
   "publication": "Tianpan_Co",
   "date": "2026-04-23"
  },
+ "llm-judge-bias-and-reliability-learnixo": {
+  "title": "LLM Judge Bias and Reliability | Learnixo",
+  "url": "https://learnixo.io/blog/eval-judge-bias",
+  "authors": "",
+  "publication": "Learnixo",
+  "date": "2026-05-16"
+ },
  "llm-judge-calibration-measure-correct-and-report-mlflow": {
   "title": "LLM Judge Calibration: Measure, Correct and Report | MLflow",
   "url": "https://mlflow.org/articles/llm-judge-calibration/",

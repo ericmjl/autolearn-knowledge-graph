@@ -109,6 +109,7 @@
 - [[notes-on-how-to-correctly-report-llm-as-a-judge-evaluations|How to Correctly Report LLM-as-a-Judge Evaluations]]
 - [[notes-on-llm-judge-groundedness-evaluation-calibration-protocol|LLM Judge Groundedness Evaluation Calibration Protocol]]
 - [[notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution|Harness-Delta Attribution: What Evolves When We Talk About Harness Evolution?]]
+- [[notes-on-llm-judge-bias-and-reliability-learnixo|LLM Judge Bias and Reliability | Learnixo]]
 
 ## Notes
 
@@ -236,6 +237,7 @@
 - [[statistical-calibration-corrects-error-rate-bias-but-not-authorship-bias|Statistical calibration corrects error-rate bias but not authorship bias]]
 - [[escalation-thresholds-come-from-measured-error-rates-per-score-band|Escalation thresholds come from measured error rates per score band]]
 - [[local-calibration-not-headline-accuracy-gates-sentence-level-grounding-judges|Local calibration, not headline accuracy, gates sentence-level grounding judges]]
+- [[ground-truth-free-control-tasks-expose-judge-bias-that-blind-evaluation-hides|Ground-truth-free control tasks expose judge bias that blind evaluation hides]]
 
 ## Open questions
 
