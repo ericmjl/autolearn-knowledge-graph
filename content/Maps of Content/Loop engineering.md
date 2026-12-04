@@ -77,6 +77,7 @@
 - [[notes-on-confidence-thresholds-for-model-escalation-routing|Confidence Thresholds for Model Escalation Routing]]
 - [[notes-on-detecting-misbehavior-in-frontier-reasoning-models|Detecting misbehavior in frontier reasoning models]]
 - [[notes-on-agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever-hackernoon|Agentic RAG Needs a Search Budget: Stop Letting Retrieval Loop Forever | HackerNoon]]
+- [[notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution|Harness-Delta Attribution: What Evolves When We Talk About Harness Evolution?]]
 
 ## Notes
 
@@ -147,6 +148,7 @@
 - [[checkable-goals-replace-imperative-steps-for-agents|Checkable goals replace imperative steps for agents]]
 - [[when-a-stress-test-gain-evaporates-the-gain-lives-in-the-protocol|When a stress-test gain evaporates, the gain lives in the protocol]]
 - [[chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent|Chain-of-thought monitoring catches hack presence, but training against it hides the intent]]
+- [[harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer|Harness-evolution gains decompose into shortcuts, compute, and small residual transfer]]
 
 ## Open questions
 

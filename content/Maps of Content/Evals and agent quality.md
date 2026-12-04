@@ -108,6 +108,7 @@
 - [[notes-on-how-to-build-agent-evals-from-traces|How to build agent evals from traces]]
 - [[notes-on-how-to-correctly-report-llm-as-a-judge-evaluations|How to Correctly Report LLM-as-a-Judge Evaluations]]
 - [[notes-on-llm-judge-groundedness-evaluation-calibration-protocol|LLM Judge Groundedness Evaluation Calibration Protocol]]
+- [[notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution|Harness-Delta Attribution: What Evolves When We Talk About Harness Evolution?]]
 
 ## Notes
 
