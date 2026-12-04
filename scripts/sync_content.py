@@ -416,6 +416,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--wiki", type=Path, default=Path.home() / "autolearn-knowledge-graph")
     ap.add_argument("--no-llm", action="store_true")
+    ap.add_argument("--out", type=Path, help="stage into this content folder instead of ./content (for previews)")
     args = ap.parse_args()
     wiki = args.wiki
     published = {"Index"} | {p.stem for k in FOLDERS for p in (wiki / k).glob("*.md")}
@@ -448,13 +449,22 @@ def main() -> int:
                 text = ensure_created_frontmatter(text)
             (out / p.name).write_text(text, encoding="utf-8")
 
+    # Entity pages (phase 2b-2): generated from knowledge-graph/entities/ on every sync.
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from entity_pages import write_entity_pages
+    ent_stats = write_entity_pages(stage, wiki)
+
     hits = scan_secrets(stage)
     if hits:
         print("[sync] possible secrets found, not publishing:\n  " + "\n  ".join(hits), file=sys.stderr)
         shutil.rmtree(stage)
         return 3
-    shutil.rmtree(CONTENT, ignore_errors=True)
-    stage.rename(CONTENT)
+    dest = args.out or CONTENT
+    shutil.rmtree(dest, ignore_errors=True)
+    stage.rename(dest)
+    if args.out:
+        print(f"[sync] preview: staged {sum(1 for _ in dest.rglob('*.md'))} pages into {dest}")
+        return 0
     CREDITS.write_text(json.dumps(dict(sorted(cache.items())), indent=1, ensure_ascii=False) + "\n")
     print(f"[sync] staged {sum(1 for _ in CONTENT.rglob('*.md'))} pages into {CONTENT}")
     return 0
