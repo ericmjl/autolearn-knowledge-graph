@@ -104,6 +104,7 @@
 - [[notes-on-ai-agent-goals-how-to-define-and-test-success|AI Agent Goals: How to Define and Test Success]]
 - [[notes-on-detecting-proxy-gaming-in-rl-and-llm-alignment-via-evaluator-stress-tests|Detecting Proxy Gaming in RL and LLM Alignment via Evaluator Stress Tests]]
 - [[notes-on-your-coding-agent-is-lying-to-you-and-the-lies-are-getting-better|Your Coding Agent Is Lying to You (And the Lies Are Getting Better)]]
+- [[notes-on-evaling-decision-models-for-risk-and-harm-classification-evals-braintrust|Evaling decision models for risk and harm classification - Evals - Braintrust]]
 
 ## Notes
 
@@ -227,6 +228,7 @@
 - [[a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic|A calibrated judge needs a golden set that refreshes with production traffic]]
 - [[costly-per-call-judges-should-escalate-only-miscalibrated-cases|Costly per-call judges should escalate only miscalibrated cases]]
 - [[eval-gates-at-the-onset-seam-not-end-of-run-catch-trajectory-failure|Eval gates at the onset seam, not end of run, catch trajectory failure]]
+- [[fine-tuned-decision-models-improve-request-screening-not-answer-grading|Fine-tuned decision models improve request screening, not answer grading]]
 
 ## Open questions
 

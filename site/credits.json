@@ -552,6 +552,13 @@
   "publication": "Composo",
   "date": "2025-03-18"
  },
+ "evaling-decision-models-for-risk-and-harm-classification-evals-braintrust": {
+  "title": "Evaling decision models for risk and harm classification - Evals - Braintrust",
+  "url": "https://www.braintrust.dev/evals/evaling-decision-models-risk-harm-classification",
+  "authors": "Izzy Hurley",
+  "publication": "Braintrust",
+  "date": "2026-10-22"
+ },
  "evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring": {
   "title": "Evaluating LLMs in production: From drift detection to continuous monitoring",
   "url": "https://wandb.ai/site/articles/evaluating-llms-in-production/",
