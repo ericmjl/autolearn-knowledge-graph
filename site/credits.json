@@ -510,6 +510,13 @@
   "publication": "ARMO",
   "date": "2026-04-01"
  },
+ "detecting-misbehavior-in-frontier-reasoning-models": {
+  "title": "Detecting misbehavior in frontier reasoning models",
+  "url": "https://openai.com/index/chain-of-thought-monitoring/",
+  "authors": "",
+  "publication": "OpenAI",
+  "date": "2025-03-10"
+ },
  "detecting-proxy-gaming-in-rl-and-llm-alignment-via-evaluator-stress-tests": {
   "title": "Detecting Proxy Gaming in RL and LLM Alignment via Evaluator Stress Tests",
   "url": "https://arxiv.org/html/2507.05619v2",

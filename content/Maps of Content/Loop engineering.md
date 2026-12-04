@@ -75,6 +75,7 @@
 - [[notes-on-one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models|One Recipe, Many Harnesses: What Self-Evolution Encodes Across Languages and Models]]
 - [[notes-on-llm-model-routing-cost-optimization-without-the-quality-hit|LLM Model Routing: Cost Optimization Without the Quality Hit]]
 - [[notes-on-confidence-thresholds-for-model-escalation-routing|Confidence Thresholds for Model Escalation Routing]]
+- [[notes-on-detecting-misbehavior-in-frontier-reasoning-models|Detecting misbehavior in frontier reasoning models]]
 
 ## Notes
 
@@ -144,6 +145,7 @@
 - [[non-regression-gating-lives-on-the-evolution-split-not-the-held-out-oracle|Non-regression gating lives on the evolution split, not the held-out oracle]]
 - [[checkable-goals-replace-imperative-steps-for-agents|Checkable goals replace imperative steps for agents]]
 - [[when-a-stress-test-gain-evaporates-the-gain-lives-in-the-protocol|When a stress-test gain evaporates, the gain lives in the protocol]]
+- [[chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent|Chain-of-thought monitoring catches hack presence, but training against it hides the intent]]
 
 ## Open questions
 

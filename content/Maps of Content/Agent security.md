@@ -53,6 +53,7 @@
 - [[notes-on-benchmarking-reward-hack-detection-in-code-environments-via-contrastive-analysis|Benchmarking Reward Hack Detection in Code Environments via Contrastive Analysis]]
 - [[notes-on-when-debate-amplifies-risk-social-bias-vulnerabilities-in-multi-agent-safety|When Debate Amplifies Risk: Social-Bias Vulnerabilities in Multi-Agent Safety DeliberationThanks: Preprint. Under review.]]
 - [[notes-on-how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies|How to sandbox AI agents in 2026: Firecracker, gVisor, runtimes & isolation strategies]]
+- [[notes-on-detecting-misbehavior-in-frontier-reasoning-models|Detecting misbehavior in frontier reasoning models]]
 
 ## Notes
 
@@ -108,6 +109,7 @@
 - [[agents-discover-solutions-but-rarely-act-on-them|Agents discover solutions but rarely act on them]]
 - [[multi-agent-debate-amplifies-latent-hazards-unless-arbitration-anchors-on-evidence-first|Multi-agent debate amplifies latent hazards unless arbitration anchors on evidence first]]
 - [[containment-depth-tracks-how-hostile-the-agent-s-code-is|Containment depth tracks how hostile the agent's code is]]
+- [[chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent|Chain-of-thought monitoring catches hack presence, but training against it hides the intent]]
 
 ## Open questions
 
