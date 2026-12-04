@@ -30,3 +30,18 @@ The old ReAct evidence said interleaving grounds steps in external sources and r
 ## How it relates
 
 - Extends [[interleaved-reasoning-and-acting-ground-steps-in-external-sources|Interleaved reasoning and acting ground steps in external sources]]: Note A explicitly builds on Note B's ReAct/external-grounding evidence and adds a new setting/scope: current strong models on a context-dependent task.
+
+## Entities mentioned
+
+- [[Entities/Method/adaptive-interleaving|Adaptive interleaving]] (Method)
+- [[Entities/Method/dep-aug|Dep-Aug]] (Method)
+- [[Entities/Method/plain-llms|Plain LLMs]] (Method)
+- [[Entities/Method/react|ReAct]] (Method)
+- [[Entities/Method/static-chain-of-thought|static chain-of-thought]] (Method)
+- [[Entities/Tool/gpt-4o|GPT-4o]] (Tool)
+- [[Entities/Tool/gpt-4o-mini|GPT-4o-mini]] (Tool)
+- [[Entities/Tool/llama-3.1-8b|Llama-3.1-8B]] (Tool)
+- [[Entities/Dataset/jitvul|JitVul]] (Dataset)
+- [[Entities/Metric/f1|F1]] (Metric)
+- [[Entities/Metric/pacc|pAcc]] (Metric)
+- [[Entities/Metric/pairwise-accuracy|Pairwise accuracy]] (Metric)

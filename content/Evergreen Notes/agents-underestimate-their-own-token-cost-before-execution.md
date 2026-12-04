@@ -46,6 +46,5 @@ Together, the notes show that the cost side of agentic workflows is not a one-ti
 - [[Entities/Tool/claude-sonnet-4.5|Claude Sonnet-4.5]] (Tool)
 - [[Entities/Tool/gpt-5|GPT-5]] (Tool)
 - [[Entities/Tool/kimi-k2|Kimi-K2]] (Tool)
-- [[Entities/Tool/sonnet-4.5|Sonnet 4.5]] (Tool)
 - [[Entities/Metric/kendall-tau_b|Kendall tau_b]] (Metric)
 - [[Entities/Paper/how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic-coding-tasks|How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks]] (Paper)

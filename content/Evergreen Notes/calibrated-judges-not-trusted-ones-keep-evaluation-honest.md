@@ -44,3 +44,18 @@ Provision a held-out human-labeled sample before the judge sits on the gate, gat
 - Extended by [[judge-validation-is-a-recurring-per-change-gate-not-a-launch-check|Judge validation is a recurring per-change gate plus a drift loop, not a launch check]]: A builds on B’s calibration/re-calibration claim and adds the recurring per-change gate, drift loop, and acceptance-band mechanism.
 - Extended by [[judges-need-recalibration-when-their-model-prompt-or-product-changes|Judges need recalibration when their model, prompt, or product changes]]: Note A builds on Note B's calibration/re-calibration loop and adds a broader trigger set: model, prompt, or product changes and drift alerts, not just upgrades.
 - Supported by [[independent-artifact-checks-not-agent-self-reports-expose-covert-misalignment|Independent artifact checks, not agent self-reports, expose covert misalignment]]: Note B independently evidences Note A's claim that evaluation must not rely on self-reported/self-graded outputs; it adds that judges can be motivated mislabelers and that artifact-level checks are needed.
+
+## Entities mentioned
+
+- [[Entities/Concept/discriminability|Discriminability]] (Concept)
+- [[Entities/Concept/faithfulness-judge|Faithfulness judge]] (Concept)
+- [[Entities/Concept/human-labels|Human labels]] (Concept)
+- [[Entities/Concept/self-preference|Self-preference]] (Concept)
+- [[Entities/Method/chain-of-thought-prompting|Chain-of-thought prompting]] (Method)
+- [[Entities/Method/structured-multi-dimensional-forced-choice-evaluation|Structured multi-dimensional forced-choice evaluation]] (Method)
+- [[Entities/Tool/deepseek-v3-0324|DeepSeek-V3-0324]] (Tool)
+- [[Entities/Tool/deepseek-v3.2|DeepSeek-V3.2]] (Tool)
+- [[Entities/Tool/longcat-flash-chat|LongCat-Flash-Chat]] (Tool)
+- [[Entities/Metric/beta|beta]] (Metric)
+- [[Entities/Metric/krippendorff-s-alpha|Krippendorff's alpha]] (Metric)
+- [[Entities/Metric/pi|pi]] (Metric)

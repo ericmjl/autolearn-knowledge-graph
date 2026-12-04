@@ -36,3 +36,16 @@ Read together with the grounding note, the two sources show that grounding is a 
 - Extended by [[faithfulness-judges-inflate-familiar-outputs-regardless-of-which-model-wrote-them|Faithfulness judges inflate familiar outputs regardless of which model wrote them]]: Note A builds on Note B by adding the perplexity/familiarity mechanism and a familiarity probe to the claim-level faithfulness check.
 - Extended by [[freshness-is-a-governance-layer-that-grounding-and-faithfulness-cannot-see|Freshness is a governance layer that grounding and faithfulness cannot see]]: A explicitly takes the grounding/faithfulness framing and adds a temporal freshness layer that those checks cannot see.
 - Extended by [[judge-selection-needs-discriminability-and-low-self-preference-not-reputation|Judge selection needs discriminability and low self-preference, not reputation]]: A builds on B's claim-level faithfulness mechanism by adding judge discriminability, self-preference bias, and a structured-evaluation fix.
+
+## Entities mentioned
+
+- [[Entities/Concept/faithfulness|faithfulness]] (Concept)
+- [[Entities/Concept/grounding|grounding]] (Concept)
+- [[Entities/Concept/hallucination|hallucination]] (Concept)
+- [[Entities/Method/ci-gate|CI gate]] (Method)
+- [[Entities/Method/claim-decomposition|claim decomposition]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Tool/managed-evaluator|managed evaluator]] (Tool)
+- [[Entities/Metric/share-of-supported-claims|share of supported claims]] (Metric)
+- [[Entities/Paper/how-to-evaluate-rag-faithfulness-with-llm-as-a-judge---langfuse|How to evaluate RAG faithfulness with LLM-as-a-judge - Langfuse]] (Paper)
+- [[Entities/Organization/langfuse|Langfuse]] (Organization)

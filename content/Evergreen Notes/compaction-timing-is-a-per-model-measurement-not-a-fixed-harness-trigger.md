@@ -34,3 +34,7 @@ Read against the existing compaction-and-memory note, the two sources fit. The c
 ## Referenced by
 
 - Extended by [[harness-configuration-is-per-model-across-every-knob|Harness configuration is per-model across every knob]]: Note A generalizes Note B’s per-model compaction-timing measurement into a broader per-model harness-configuration rule across every knob.
+
+## Entities mentioned
+
+- [[Entities/Tool/kimi|Kimi]] (Tool)

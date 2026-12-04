@@ -43,6 +43,6 @@ Measure what the agent does with what it finds, not what it finds. Treat interac
 - [[Entities/Method/narrow-in-distribution-fine-tuning|narrow in-distribution fine-tuning]] (Method)
 - [[Entities/Tool/str_replace_editor|str_replace_editor]] (Tool)
 - [[Entities/Dataset/appworld|AppWorld]] (Dataset)
-- [[Entities/Dataset/swe-bench|SWE-Bench]] (Dataset)
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)
 - [[Entities/Dataset/terminal-bench|Terminal-Bench]] (Dataset)
 - [[Entities/Metric/pass-k|pass@k]] (Metric)

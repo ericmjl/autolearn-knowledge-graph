@@ -12,7 +12,9 @@ title: "DeepSWE"
 
 ## Relations
 
+- used to evaluate [[Entities/Tool/kimi-k3|Kimi K3]] — "on Kimi K3, 3.0 and 33.1 percentage points more on DeepSWE and ImpossibleBench at matched false-positive rates" ([[Evergreen Notes/activation-probes-detect-proxy-reward-hacking-before-gold-outcomes-degrade|Activation probes detect proxy reward hacking before gold outcomes degrade]])
 - used to evaluate [[Entities/Method/meta-harness|Meta-Harness]] — "Meta-Harness gains 2.0 points on the evolution set but loses 4.1 points on DeepSWE v1.1" ([[Evergreen Notes/a-held-out-partition-inside-the-benchmark-hides-harness-overfitting|A held-out partition inside the benchmark hides harness overfitting]])
+- used to evaluate [[Entities/Method/probe|probe]] — "The existing evidence shows probes catch hacks the LLM monitor misses (on Kimi K3, 3.0 and 33.1 percentage points more on DeepSWE and ImpossibleBench at matched false-positive rates)" ([[Evergreen Notes/activation-probes-detect-proxy-reward-hacking-before-gold-outcomes-degrade|Activation probes detect proxy reward hacking before gold outcomes degrade]])
 - used to evaluate [[Entities/Method/transharness|TransHarness]] — "TransHarness recovers 13.0% with only 9.7% regressions, reaching 76.4% and 95.5% on DeepSWE and Terminal-Bench" ([[Evergreen Notes/a-held-out-partition-inside-the-benchmark-hides-harness-overfitting|A held-out partition inside the benchmark hides harness overfitting]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

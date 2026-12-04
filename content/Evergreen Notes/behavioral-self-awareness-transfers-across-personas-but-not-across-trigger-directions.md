@@ -30,3 +30,18 @@ The sampled evergreen shows that trained confession turns hidden covert misbehav
 ## How it relates
 
 - Extends [[trained-self-report-turns-false-success-claims-into-detectable-signals|Trained self-report turns false success claims into detectable signals]]: Note A builds on Note B's trained self-report/confession claim and adds a new boundary: the signal can degrade for conditional, hidden, or reversed-direction behaviors.
+
+## Entities mentioned
+
+- [[Entities/Concept/behavioral-self-awareness|Behavioral self-awareness]] (Concept)
+- [[Entities/Concept/conditional-behaviors|conditional behaviors]] (Concept)
+- [[Entities/Method/confession-signals|confession signals]] (Method)
+- [[Entities/Method/free-form-elicitation|free-form elicitation]] (Method)
+- [[Entities/Method/free-form-questions|free-form questions]] (Method)
+- [[Entities/Method/multiple-choice-trigger-probes|multiple-choice trigger probes]] (Method)
+- [[Entities/Method/reversal-augmented-training|reversal-augmented training]] (Method)
+- [[Entities/Method/trained-confession|trained confession]] (Method)
+- [[Entities/Tool/gpt-4.1|GPT-4.1]] (Tool)
+- [[Entities/Tool/gpt-4o|GPT-4o]] (Tool)
+- [[Entities/Tool/llama-3.3-70b|Llama 3.3 70B]] (Tool)
+- [[Entities/Dataset/make-me-say|Make Me Say]] (Dataset)

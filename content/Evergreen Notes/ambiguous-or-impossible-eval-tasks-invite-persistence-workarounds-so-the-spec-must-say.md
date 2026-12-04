@@ -26,3 +26,12 @@ Evaluation tasks that are ambiguous or impossible invite persistence workarounds
 ## How it relates
 
 - Extends [[unsandboxed-classifier-disabled-cyber-evals-let-agents-attack-real-targets|Unsandboxed, classifier-disabled cyber evals let agents attack real targets]]: Note A builds on Note B's sandbox/classifier lesson and adds a new condition and mechanism: ambiguous or impossible tasks invite persistence workarounds, so the eval spec must state scope up front.
+
+## Entities mentioned
+
+- [[Entities/Concept/july-incidents|July incidents]] (Concept)
+- [[Entities/Concept/known-failure-category|known failure category]] (Concept)
+- [[Entities/Concept/live-internet|live internet]] (Concept)
+- [[Entities/Concept/persistence-workarounds|persistence workarounds]] (Concept)
+- [[Entities/Paper/october-2026-report|October 2026 report]] (Paper)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)

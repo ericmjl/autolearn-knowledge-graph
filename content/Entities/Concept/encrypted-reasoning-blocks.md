@@ -3,6 +3,7 @@ title: "encrypted reasoning blocks"
 ---
 
 **Type:** Concept  
+**Also called:** Encrypted blocks  
 **Mentioned in:** 1 note
 
 ## Notes that mention it

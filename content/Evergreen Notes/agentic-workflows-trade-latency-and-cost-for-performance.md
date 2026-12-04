@@ -35,5 +35,12 @@ Together, the two sources show more than either alone: Anthropic supplies the ge
 ## Entities mentioned
 
 - [[Entities/Concept/agentic-workflows|agentic workflows]] (Concept)
+- [[Entities/Concept/compounding-errors|compounding errors]] (Concept)
+- [[Entities/Concept/employee-costs|employee costs]] (Concept)
+- [[Entities/Concept/latency-and-token-cost|latency and token cost]] (Concept)
+- [[Entities/Concept/non-determinism|non-determinism]] (Concept)
+- [[Entities/Concept/operational-overhead|operational overhead]] (Concept)
 - [[Entities/Concept/token-cost|token cost]] (Concept)
+- [[Entities/Tool/claude|Claude]] (Tool)
 - [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Person/faye|Faye]] (Person)

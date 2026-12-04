@@ -26,3 +26,18 @@ Real gains from multi-agent coordination survive only when the baseline receives
 ## How it relates
 
 - Extends [[task-properties-not-agent-count-decide-when-multi-agent-complexity-pays|Task properties, not agent count, decide when multi-agent complexity pays]]: A builds on B's task-property/baseline-strength boundary and adds scaffold accounting, equal-compute baselines, and an audit protocol.
+
+## Entities mentioned
+
+- [[Entities/Concept/baseline-strength|baseline strength]] (Concept)
+- [[Entities/Concept/budget-matched-baselines|budget-matched baselines]] (Concept)
+- [[Entities/Concept/decomposition|decomposition]] (Concept)
+- [[Entities/Concept/greedy-pass|greedy pass]] (Concept)
+- [[Entities/Concept/independent-parallel-agents|independent parallel agents]] (Concept)
+- [[Entities/Concept/multi-agent-coordination|multi-agent coordination]] (Concept)
+- [[Entities/Concept/multi-agent-systems|multi-agent systems]] (Concept)
+- [[Entities/Concept/scaffold-tax|scaffold tax]] (Concept)
+- [[Entities/Concept/scaffolding|scaffolding]] (Concept)
+- [[Entities/Method/orchestrator|orchestrator]] (Method)
+- [[Entities/Method/six-dimension-resource-vector|six-dimension resource vector]] (Method)
+- [[Entities/Paper/pace-synthesis|PACE synthesis]] (Paper)

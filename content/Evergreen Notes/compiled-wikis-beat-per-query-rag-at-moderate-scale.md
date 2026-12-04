@@ -28,3 +28,7 @@ Compiled wikis pay off when recurring, cross-document synthesis across a curated
 
 - Extended by [[past-the-synthesis-horizon-wikis-need-corpus-stratification-not-a-bigger-index|Past the Synthesis Horizon, wikis need corpus stratification, not a bigger index]]: Note A builds on Note B's moderate-scale verdict by adding a structural ceiling, a new mechanism (chain-of-custody fracture), and a new architecture (corpus stratification / wiki-over-RAG).
 - Extended by [[scale-sets-the-wiki-versus-rag-crossover|Scale sets the wiki-versus-RAG crossover]]: A builds on B’s moderate-scale wiki-versus-RAG claim and adds a hard token ceiling, enterprise-scale limits, and a governed-metadata alternative.
+
+## Entities mentioned
+
+- [[Entities/Person/karpathy|Karpathy]] (Person)

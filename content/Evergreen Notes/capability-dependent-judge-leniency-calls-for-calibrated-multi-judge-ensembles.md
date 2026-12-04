@@ -30,3 +30,15 @@ This sharpens the self-and-other-labels note: that study found the label alone s
 ## How it relates
 
 - Extends [[self-and-other-labels-not-output-quality-drive-llm-judge-bias|Self- and other-labels, not output quality, drive LLM judge bias]]: A builds on B by adding the capability-leniency channel and calibrated ensemble remedy beyond B's label-driven bias account.
+
+## Entities mentioned
+
+- [[Entities/Concept/capability-dependent-leniency|capability-dependent leniency]] (Concept)
+- [[Entities/Concept/inter-judge-agreement-patterns|inter-judge agreement patterns]] (Concept)
+- [[Entities/Concept/single-judge-gating|single-judge gating]] (Concept)
+- [[Entities/Method/calibrated-weighted-majority-voting|calibrated weighted majority voting]] (Method)
+- [[Entities/Method/disagreement-based-estimator|disagreement-based estimator]] (Method)
+- [[Entities/Method/static-unweighted-majority-voting|static unweighted majority voting]] (Method)
+- [[Entities/Dataset/gsm8k|GSM8K]] (Dataset)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/leniency|leniency]] (Metric)

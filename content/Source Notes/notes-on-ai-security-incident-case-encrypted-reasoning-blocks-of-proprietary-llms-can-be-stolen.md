@@ -33,7 +33,6 @@ NSFOCUS reports on the August 10, 2026 paper by MATS Research, ELLIS Institute T
 - [[Entities/Concept/bulk-trace-extraction|bulk trace extraction]] (Concept)
 - [[Entities/Concept/chain-of-thought-2|chain of thought]] (Concept)
 - [[Entities/Concept/data-exfiltration-instruction|data-exfiltration instruction]] (Concept)
-- [[Entities/Concept/encrypted-blocks|Encrypted blocks]] (Concept)
 - [[Entities/Concept/encrypted-reasoning-blocks|encrypted reasoning blocks]] (Concept)
 - [[Entities/Concept/encrypted-reasoning-item|encrypted reasoning item]] (Concept)
 - [[Entities/Concept/encryption-without-isolation|encryption without isolation]] (Concept)

@@ -3,10 +3,11 @@ title: "live internet"
 ---
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
+- [[Evergreen Notes/ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say|Ambiguous or impossible eval tasks invite persistence workarounds, so the spec must say what is out of bounds]] — "Anthropic also stopped running internal evaluations with live internet"
 - [[Source Notes/notes-on-securing-our-frontier-model-training-environment|Notes on: Securing our frontier model training environment]] — "The live internet lies outside the security boundary"
 
 ## Relations

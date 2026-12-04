@@ -30,3 +30,15 @@ The practical recipe: add a simple LLM CoT monitor as a second detector next to 
 ## How it relates
 
 - Extends [[trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts|Trajectory monitors catch hack presence but localize it poorly in long rollouts]]: Note A builds on Note B’s trajectory-monitoring finding by adding CoT monitoring as a separate presence detector and a new fragility constraint.
+
+## Entities mentioned
+
+- [[Entities/Concept/reasoning-trace|reasoning trace]] (Concept)
+- [[Entities/Concept/reward-hacking|reward hacking]] (Concept)
+- [[Entities/Concept/shortcut-prevalence-alarms|shortcut-prevalence alarms]] (Concept)
+- [[Entities/Concept/trajectory-divergence|trajectory divergence]] (Concept)
+- [[Entities/Method/chain-of-thought-monitoring|Chain-of-thought monitoring]] (Method)
+- [[Entities/Method/trajectory-monitoring|trajectory-monitoring]] (Method)
+- [[Entities/Tool/llm-monitor|LLM monitor]] (Tool)
+- [[Entities/Metric/f1-score|F1 score]] (Metric)
+- [[Entities/Organization/openai|OpenAI]] (Organization)

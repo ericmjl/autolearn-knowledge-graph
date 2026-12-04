@@ -3,6 +3,7 @@ title: "token cost"
 ---
 
 **Type:** Concept  
+**Also called:** token costs  
 **Mentioned in:** 2 notes
 
 ## Notes that mention it
@@ -12,6 +13,6 @@ title: "token cost"
 
 ## Relations
 
-No verified relations yet.
+- contrasts with [[Entities/Concept/employee-costs|employee costs]] — "token costs fluctuate and rise while employee costs stay fixed" ([[Evergreen Notes/agentic-workflows-trade-latency-and-cost-for-performance|Agentic workflows trade latency and cost for performance]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

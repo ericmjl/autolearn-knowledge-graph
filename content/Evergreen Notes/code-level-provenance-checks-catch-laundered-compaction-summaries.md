@@ -30,3 +30,16 @@ The sampled evergreen on compaction summaries records that a summary is untruste
 ## How it relates
 
 - Extends [[compaction-summaries-recycle-instructions-into-trusted-state|Compaction summaries recycle instructions into trusted state]]: Note A builds on Note B's trusted-slot/harness-boundary framing and adds a code-level provenance mechanism and wider scope.
+
+## Entities mentioned
+
+- [[Entities/Concept/harness-hygiene|harness hygiene]] (Concept)
+- [[Entities/Concept/laundered-compaction-summaries|laundered compaction summaries]] (Concept)
+- [[Entities/Concept/live-chain|live chain]] (Concept)
+- [[Entities/Concept/paired-clean-arm|paired clean arm]] (Concept)
+- [[Entities/Method/code-level-provenance-checks|code-level provenance checks]] (Method)
+- [[Entities/Method/in-prompt-anti-injection-rule|in-prompt anti-injection rule]] (Method)
+- [[Entities/Method/pre-compaction-audit|pre-compaction audit]] (Method)
+- [[Entities/Method/prompt-rules|prompt rules]] (Method)
+- [[Entities/Method/role-typed-harnesses|role-typed harnesses]] (Method)
+- [[Entities/Tool/gemini-cli|Gemini CLI]] (Tool)

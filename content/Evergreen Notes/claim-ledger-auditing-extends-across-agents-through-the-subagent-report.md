@@ -30,3 +30,16 @@ The evidence is a contrast in scale and purpose. The TELBench/DRIFT note shows 9
 ## How it relates
 
 - Extends [[subtle-and-spread-first-mistakes-remain-the-hardest-error-to-localize|Subtle and spread first mistakes remain the hardest error to localize]]: Note A takes Note B's single-trajectory claim-ledger mechanism and extends it across the delegation boundary, with the subagent report as the auditable unit.
+
+## Entities mentioned
+
+- [[Entities/Concept/claim-ledger-auditing|Claim-ledger auditing]] (Concept)
+- [[Entities/Concept/sft-checkpoint|SFT checkpoint]] (Concept)
+- [[Entities/Concept/subagent-report|Subagent report]] (Concept)
+- [[Entities/Method/dependency-tracer|Dependency Tracer]] (Method)
+- [[Entities/Method/lead-rl|LEAD-RL]] (Method)
+- [[Entities/Dataset/browsecomp|BrowseComp]] (Dataset)
+- [[Entities/Metric/aggregate-span-f1|aggregate span F1]] (Metric)
+- [[Entities/Metric/critical-path-cost|critical-path cost]] (Metric)
+- [[Entities/Metric/evidential-utility|evidential utility]] (Metric)
+- [[Entities/Metric/first-error-accuracy|first-error accuracy]] (Metric)

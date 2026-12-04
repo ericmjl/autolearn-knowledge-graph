@@ -3,14 +3,19 @@ title: "AUROC"
 ---
 
 **Type:** Metric  
-**Mentioned in:** 1 note
+**Also called:** AUC  
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
+- [[Evergreen Notes/a-passing-sufficiency-gate-can-be-an-edit-detector|A passing sufficiency gate can be an edit detector]] — "reaches a nominal AUC of 0.997"
 - [[Evergreen Notes/a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie|A routing audit trail must be re-verified or it reports a lie]] — "IRIS verifies the backend at 0.99 AUROC"
+- [[Evergreen Notes/choose-verifiers-by-decoupled-evidence-not-aggregate-recall|Choose verifiers by decoupled evidence, not aggregate recall]] — "scores 0.72 AUROC on confidence discrimination while Fable 5 med, at lower recall, reaches 0.85"
 
 ## Relations
 
-No verified relations yet.
+- measures [[Entities/Tool/codex-5.6-sol|Codex 5.6 Sol]] — "the best recall configuration (Codex 5.6 Sol, 99% recall) scores 0.72 AUROC on confidence discrimination" ([[Evergreen Notes/choose-verifiers-by-decoupled-evidence-not-aggregate-recall|Choose verifiers by decoupled evidence, not aggregate recall]])
+- measures [[Entities/Tool/fable-5-med|Fable 5 med]] — "scores 0.72 AUROC on confidence discrimination while Fable 5 med, at lower recall, reaches 0.85" ([[Evergreen Notes/choose-verifiers-by-decoupled-evidence-not-aggregate-recall|Choose verifiers by decoupled evidence, not aggregate recall]])
+- measures [[Entities/Method/gold-free-verifier-visible-features|gold-free verifier-visible features]] — "gold-free verifier-visible features predict the trap at 0.846 AUROC" ([[Evergreen Notes/choose-verifiers-by-decoupled-evidence-not-aggregate-recall|Choose verifiers by decoupled evidence, not aggregate recall]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

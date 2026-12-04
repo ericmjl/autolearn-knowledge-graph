@@ -21,3 +21,18 @@ Drift watches become enforceable gates only when thresholds, baselines, and an o
 ## What this builds on
 
 - [[reference-datasets-on-a-cadence-turn-static-evals-into-a-production-watch|Reference datasets on a cadence turn static evals into a production watch]]
+
+## Entities mentioned
+
+- [[Entities/Concept/baseline-distribution|baseline distribution]] (Concept)
+- [[Entities/Concept/baselines|baselines]] (Concept)
+- [[Entities/Concept/drift-watches|drift watches]] (Concept)
+- [[Entities/Concept/judge-calibration-cadence|judge calibration cadence]] (Concept)
+- [[Entities/Concept/model-register|model register]] (Concept)
+- [[Entities/Concept/pass-warn-thresholds|pass/warn thresholds]] (Concept)
+- [[Entities/Method/quarterly-anchor-review|quarterly anchor review]] (Method)
+- [[Entities/Tool/dbt|dbt]] (Tool)
+- [[Entities/Tool/dbt-llm-evals|dbt-llm-evals]] (Tool)
+- [[Entities/Metric/1-10-judge-scale|1-10 judge scale]] (Metric)
+- [[Entities/Metric/llm_evals_drift_stddev_threshold|llm_evals_drift_stddev_threshold]] (Metric)
+- [[Entities/Organization/paradime-io|paradime-io]] (Organization)

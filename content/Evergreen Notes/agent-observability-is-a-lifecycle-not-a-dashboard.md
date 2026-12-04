@@ -30,4 +30,12 @@ Read the component metrics, not the average, and open the trace for any low-scor
 
 ## Entities mentioned
 
+- [[Entities/Concept/agent-observability|Agent observability]] (Concept)
+- [[Entities/Concept/behavior-drift|behavior drift]] (Concept)
+- [[Entities/Concept/dashboard|dashboard]] (Concept)
+- [[Entities/Concept/opentelemetry-genai-conventions|OpenTelemetry GenAI conventions]] (Concept)
+- [[Entities/Concept/span-tree|span tree]] (Concept)
 - [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/trace|TRACE]] (Method)
+- [[Entities/Tool/mlflow|MLflow]] (Tool)
+- [[Entities/Metric/p95|p95]] (Metric)

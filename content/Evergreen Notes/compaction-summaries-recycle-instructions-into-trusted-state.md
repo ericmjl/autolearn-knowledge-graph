@@ -37,3 +37,11 @@ This is the same trust gap as the encrypted reasoning blocks documented in the r
 - Extended by [[code-level-provenance-checks-catch-laundered-compaction-summaries|Code-level provenance checks catch laundered compaction summaries]]: Note A builds on Note B's trusted-slot/harness-boundary framing and adds a code-level provenance mechanism and wider scope.
 - Extended by [[encrypted-reasoning-traces-replay-as-trusted-state-across-sessions|Encrypted reasoning traces replay as trusted state across sessions]]: A explicitly builds on B's trust-gap shape and adds a new scope: portability across models and users rather than one session.
 - Extended by [[typed-invariants-turn-compaction-boundaries-into-testable-checkpoints|Typed invariants turn compaction boundaries into testable checkpoints]]: Note A builds on Note B’s origin/position-gap account and adds typed invariants, repeated-compaction loss, milestone rebuilds, and monitoring.
+
+## Entities mentioned
+
+- [[Entities/Method/compaction|Compaction]] (Method)
+- [[Entities/Tool/claude-code|Claude Code]] (Tool)
+- [[Entities/Tool/codex|Codex]] (Tool)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Organization/openai|OpenAI]] (Organization)

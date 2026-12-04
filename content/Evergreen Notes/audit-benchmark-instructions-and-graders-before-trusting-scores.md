@@ -26,3 +26,17 @@ A benchmark score is only as trustworthy as the instructions and grading rules b
 ## How it relates
 
 - Extends [[public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits|Public eval headlines hide reliability, grader noise, and single-shot limits]]: A builds on B's warning about headline scores and grader noise by adding a concrete mechanical audit procedure and examples.
+
+## Entities mentioned
+
+- [[Entities/Concept/benchmark-score|benchmark score]] (Concept)
+- [[Entities/Concept/fixed-harness|fixed harness]] (Concept)
+- [[Entities/Concept/grader-noise|grader noise]] (Concept)
+- [[Entities/Concept/grading-rules|grading rules]] (Concept)
+- [[Entities/Concept/missing-check|missing check]] (Concept)
+- [[Entities/Concept/task-instructions|task instructions]] (Concept)
+- [[Entities/Concept/unstated-requirements|unstated requirements]] (Concept)
+- [[Entities/Concept/vendor-s-headline|vendor's headline]] (Concept)
+- [[Entities/Concept/wrong-answer-key|wrong answer key]] (Concept)
+- [[Entities/Method/audit|audit]] (Method)
+- [[Entities/Organization/beaker|Beaker]] (Organization)

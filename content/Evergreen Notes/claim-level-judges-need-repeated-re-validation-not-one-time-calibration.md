@@ -31,3 +31,15 @@ Calibrating a faithfulness judge once and treating it as durable instrumentation
 
 - Contradicted by [[monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest|Calibration cadence and snapshot pinning keep LLM judges honest over time]]: A explicitly rejects Cohen's kappa for agreement, while B prescribes Cohen's kappa for chance-correction.
 - Extended by [[judge-validation-is-a-recurring-per-change-gate-not-a-launch-check|Judge validation is a recurring per-change gate plus a drift loop, not a launch check]]: Note A builds on Note B's claim that judges need repeated re-validation and adds a concrete per-change/drift-loop mechanism, acceptance band, and release-gating scope.
+
+## Entities mentioned
+
+- [[Entities/Concept/claim-level-judges|claim-level judges]] (Concept)
+- [[Entities/Concept/consistency-bias-paradox|consistency-bias paradox]] (Concept)
+- [[Entities/Concept/one-time-calibration|one-time calibration]] (Concept)
+- [[Entities/Concept/standing-validation-loop|standing validation loop]] (Concept)
+- [[Entities/Concept/validation-evidence|validation evidence]] (Concept)
+- [[Entities/Method/paired-ab+ba-position-swaps|paired AB+BA position swaps]] (Method)
+- [[Entities/Metric/cohen-s-kappa|Cohen's kappa]] (Metric)
+- [[Entities/Metric/faithfulness-score|faithfulness score]] (Metric)
+- [[Entities/Paper/reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models-across-agreement-consistency-and-bias|Reliability without Validity: A Systematic, Large-Scale Evaluation of LLM-as-a-Judge Models Across Agreement, Consistency, and Bias]] (Paper)

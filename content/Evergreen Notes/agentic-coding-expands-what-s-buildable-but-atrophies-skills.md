@@ -33,5 +33,12 @@ Both sources also flag that agents are not self-sufficient: Karpathy warns that 
 
 ## Entities mentioned
 
+- [[Entities/Concept/agentic-coding|agentic coding]] (Concept)
+- [[Entities/Concept/programming-in-english|programming in English]] (Concept)
+- [[Entities/Concept/skill-atrophy|skill atrophy]] (Concept)
+- [[Entities/Concept/stamina|stamina]] (Concept)
 - [[Entities/Concept/supervision-paradox|supervision paradox]] (Concept)
+- [[Entities/Metric/47-drop-off|47% drop-off]] (Metric)
+- [[Entities/Paper/anthropic-study|Anthropic study]] (Paper)
+- [[Entities/Person/karpathy|Karpathy]] (Person)
 - [[Entities/Person/lars-faye|Lars Faye]] (Person)

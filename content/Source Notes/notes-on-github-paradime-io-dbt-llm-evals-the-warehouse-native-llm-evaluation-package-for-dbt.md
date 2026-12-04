@@ -23,3 +23,16 @@ dbt-llm-evals is a warehouse-native dbt package that evaluates LLM outputs insid
 - **Drift alerts use a stddev threshold over a lookback window.** Drift detection is a built-in model queried for WARNING and ALERT drift_status, configured via llm_evals_drift_stddev_threshold (default 2) and llm_evals_drift_lookback_days (default 7).
 - **Pass and warning thresholds gate quality.** The default llm_evals_pass_threshold is 7 (score >= 7 is pass) and llm_evals_warn_threshold is 5 (score 5-6 is warning), with model-level overrides and critical models able to sample 100% of outputs.
 - **Sampling and batch size control cost.** Default llm_evals_sampling_rate is 0.1 (10% of outputs), adjustable per model (0.01 = 1% for cost control, 1.0 = 100% for critical models), with llm_evals_batch_size: 100 available to reduce cost.
+
+## Entities mentioned
+
+- [[Entities/Concept/baseline-examples|baseline examples]] (Concept)
+- [[Entities/Concept/drift-monitoring|drift monitoring]] (Concept)
+- [[Entities/Concept/llm_evals_pass_threshold|llm_evals_pass_threshold]] (Concept)
+- [[Entities/Concept/llm_evals_sampling_rate|llm_evals_sampling_rate]] (Concept)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Tool/bigquery-vertex-ai|BigQuery Vertex AI]] (Tool)
+- [[Entities/Tool/databricks-ai-functions|Databricks AI Functions]] (Tool)
+- [[Entities/Tool/dbt-llm-evals|dbt-llm-evals]] (Tool)
+- [[Entities/Tool/snowflake-cortex|Snowflake Cortex]] (Tool)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)

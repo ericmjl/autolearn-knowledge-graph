@@ -26,3 +26,17 @@ Sufficiency gates become reliable only when the loop has a budget contract the r
 ## How it relates
 
 - Extends [[sufficiency-gates-bound-multi-hop-retrieval-loops|Sufficiency gates bound multi-hop retrieval loops]]: Note A builds on Note B's control-flow gate by adding a runtime-owned budget contract, multi-dimensional limits, delegation, and evidence-ledger stopping rules.
+
+## Entities mentioned
+
+- [[Entities/Concept/budget-contract|Budget contract]] (Concept)
+- [[Entities/Concept/deadline|Deadline]] (Concept)
+- [[Entities/Concept/evidence-ledger|Evidence ledger]] (Concept)
+- [[Entities/Concept/marginal-coverage|Marginal coverage]] (Concept)
+- [[Entities/Concept/max_hops|MAX_HOPS]] (Concept)
+- [[Entities/Concept/redundant-evidence|Redundant evidence]] (Concept)
+- [[Entities/Concept/retry|Retry]] (Concept)
+- [[Entities/Concept/sufficiency-gates|Sufficiency gates]] (Concept)
+- [[Entities/Method/bounded-agentic-plan|Bounded agentic plan]] (Method)
+- [[Entities/Method/vector-rag|Vector RAG]] (Method)
+- [[Entities/Paper/agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever|Agentic RAG Needs a Search Budget: Stop Letting Retrieval Loop Forever]] (Paper)

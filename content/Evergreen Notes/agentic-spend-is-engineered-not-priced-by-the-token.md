@@ -41,5 +41,16 @@ Start with the smallest bounded, verifiable workflow you can, route routine step
 
 ## Entities mentioned
 
+- [[Entities/Concept/agentic-spend|agentic spend]] (Concept)
 - [[Entities/Concept/agentic-workflows|agentic workflows]] (Concept)
+- [[Entities/Concept/scope|scope]] (Concept)
+- [[Entities/Method/routing|routing]] (Method)
+- [[Entities/Method/token-control|token control]] (Method)
+- [[Entities/Tool/chatbot|chatbot]] (Tool)
+- [[Entities/Metric/cost-per-accepted-result|cost per accepted result]] (Metric)
+- [[Entities/Metric/cost-per-token|cost per token]] (Metric)
+- [[Entities/Metric/focused-vs-full-gap|focused-vs-full gap]] (Metric)
 - [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Organization/managed-code|Managed Code]] (Organization)
+- [[Entities/Organization/managed-code-blog|Managed Code Blog]] (Organization)
+- [[Entities/Person/faye|Faye]] (Person)

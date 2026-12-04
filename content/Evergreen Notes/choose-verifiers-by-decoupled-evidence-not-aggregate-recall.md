@@ -26,3 +26,18 @@ Aggregate recall over a verifier says almost nothing about which questions it wi
 ## How it relates
 
 - Extends [[per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved|Per-question verification lift is brittle even when aggregate recall looks solved]]: A builds on B’s per-question brittleness finding and adds the Verification Trap mechanism, premise-blindness, and a decoupled-evidence selection rule.
+
+## Entities mentioned
+
+- [[Entities/Concept/aggregate-recall|aggregate recall]] (Concept)
+- [[Entities/Concept/false-premise|false premise]] (Concept)
+- [[Entities/Concept/verification-trap|Verification Trap]] (Concept)
+- [[Entities/Concept/verifier-visible-verdicts|verifier-visible verdicts]] (Concept)
+- [[Entities/Method/coupled-scaling|coupled scaling]] (Method)
+- [[Entities/Method/decoupled-evidence-channel|decoupled evidence channel]] (Method)
+- [[Entities/Method/gold-free-verifier-visible-features|gold-free verifier-visible features]] (Method)
+- [[Entities/Method/premise-agnostic-robustness-auditors|premise-agnostic robustness auditors]] (Method)
+- [[Entities/Tool/codex-5.6-sol|Codex 5.6 Sol]] (Tool)
+- [[Entities/Tool/fable-5-med|Fable 5 med]] (Tool)
+- [[Entities/Metric/auroc|AUROC]] (Metric)
+- [[Entities/Metric/per-question-lift|per-question lift]] (Metric)

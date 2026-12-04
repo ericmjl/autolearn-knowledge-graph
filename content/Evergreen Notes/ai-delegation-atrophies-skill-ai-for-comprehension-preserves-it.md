@@ -40,5 +40,14 @@ Deploy AI with an intentional-learning stance: let it handle repetitive calls, r
 
 ## Entities mentioned
 
+- [[Entities/Concept/ai-for-comprehension|AI-for-comprehension]] (Concept)
+- [[Entities/Concept/cognitive-offloading|cognitive offloading]] (Concept)
+- [[Entities/Concept/error-encounter|error-encounter]] (Concept)
+- [[Entities/Concept/intentional-learning-stance|intentional-learning stance]] (Concept)
+- [[Entities/Method/ai-delegation|AI delegation]] (Method)
+- [[Entities/Method/conceptual-inquiry|conceptual inquiry]] (Method)
+- [[Entities/Method/generation-then-comprehension|generation-then-comprehension]] (Method)
+- [[Entities/Tool/trio-library|Trio library]] (Tool)
 - [[Entities/Metric/cohen-s-d|Cohen's d]] (Metric)
 - [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Person/karpathy|Karpathy]] (Person)

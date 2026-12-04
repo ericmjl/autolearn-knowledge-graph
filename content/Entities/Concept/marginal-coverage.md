@@ -1,0 +1,16 @@
+---
+title: "Marginal coverage"
+---
+
+**Type:** Concept  
+**Mentioned in:** 1 note
+
+## Notes that mention it
+
+- [[Evergreen Notes/budget-contracts-turn-sufficiency-gates-into-a-termination-condition|Budget contracts turn sufficiency gates into a termination condition]] — "the gate rewards marginal coverage"
+
+## Relations
+
+- contrasts with [[Entities/Concept/redundant-evidence|Redundant evidence]] — "Redundant evidence is the hidden cost of the loop: ten pages repeating one press release do not count as ten independent sources, so the gate rewards marginal coverage" ([[Evergreen Notes/budget-contracts-turn-sufficiency-gates-into-a-termination-condition|Budget contracts turn sufficiency gates into a termination condition]])
+
+Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

@@ -34,3 +34,17 @@ Start with the deterministic layer: freeze the holdout, install canary cases, de
 
 - Extends [[semantic-gates-need-an-independent-calibrated-judge-not-the-actor-s-own-check|Semantic gates need an independent, calibrated judge, not the actor's own check]]: A builds on B's independent-judge claim by adding ordered authority, deterministic-check precedence, canary/holdout metering, and the point that calibration alone is not the fix.
 - Extends [[held-out-cases-are-finite-inventory-never-a-renewable-service|Held-out cases are finite inventory, never a renewable service]]: Note A builds on Note B by adding the condition that frozen holdouts and leak prohibition only hold when the holdout is metered as a finite supply.
+
+## Entities mentioned
+
+- [[Entities/Concept/canary-cases|canary cases]] (Concept)
+- [[Entities/Concept/deterministic-checks|deterministic checks]] (Concept)
+- [[Entities/Concept/frozen-holdouts|frozen holdouts]] (Concept)
+- [[Entities/Concept/stateful-orchestrator|stateful orchestrator]] (Concept)
+- [[Entities/Concept/stateless-subagents|stateless subagents]] (Concept)
+- [[Entities/Method/forcing-the-rationale-to-precede-the-score|forcing the rationale to precede the score]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/rubric-rewording|rubric rewording]] (Method)
+- [[Entities/Metric/exact-match-agreement|exact-match agreement]] (Metric)
+- [[Entities/Metric/mean-absolute-error|mean absolute error]] (Metric)
+- [[Entities/Paper/proctor-field-report|PROCTOR field report]] (Paper)

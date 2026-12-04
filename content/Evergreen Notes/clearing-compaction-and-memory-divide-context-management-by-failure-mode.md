@@ -37,3 +37,15 @@ Diagnose which slice of context growth your workload actually has before adding 
 
 - Extended by [[compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger|Compaction timing is a per-model measurement, not a fixed harness trigger]]: A builds on B's compaction/clearing/memory division of labor by adding a per-model measurement of compaction timing and showing how the same instruction moves models very differently.
 - Extended by [[set-the-compaction-threshold-by-task-type-and-preserve-a-verbatim-tail-rather-than-a-wide|Set the compaction threshold by task type, and preserve a verbatim tail rather than a wide window]]: A builds on B’s clearing/compaction/memory division by adding a per-task-type threshold, verbatim-tail preservation, and new behavioral/cost evidence.
+
+## Entities mentioned
+
+- [[Entities/Concept/context-management|context management]] (Concept)
+- [[Entities/Concept/context-signals|context signals]] (Concept)
+- [[Entities/Concept/context-size|context size]] (Concept)
+- [[Entities/Concept/hard-wall|hard wall]] (Concept)
+- [[Entities/Concept/silent-recall-decay|silent recall decay]] (Concept)
+- [[Entities/Method/clearing|Clearing]] (Method)
+- [[Entities/Method/compaction|Compaction]] (Method)
+- [[Entities/Method/memory|Memory]] (Method)
+- [[Entities/Metric/peak|peak]] (Metric)

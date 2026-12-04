@@ -28,3 +28,18 @@ Make the goal observable before you build: state the end state, the evidence, th
 ## How it relates
 
 - Extends [[workflows-encode-fixed-paths-agents-need-declarative-criteria|Workflows encode fixed paths; agents need declarative criteria]]: Note A builds on Note B's workflow/agent distinction and adds checkable-goal criteria, failure modes, and evaluation requirements.
+
+## Entities mentioned
+
+- [[Entities/Concept/checkable-outcome|checkable outcome]] (Concept)
+- [[Entities/Concept/declarative-criteria|declarative criteria]] (Concept)
+- [[Entities/Concept/goal-misgeneralisation|goal misgeneralisation]] (Concept)
+- [[Entities/Concept/imperative-steps|imperative steps]] (Concept)
+- [[Entities/Concept/multi-agent-coordination|multi-agent coordination]] (Concept)
+- [[Entities/Concept/reward-tampering|reward tampering]] (Concept)
+- [[Entities/Concept/specification-gaming|specification gaming]] (Concept)
+- [[Entities/Method/workflows|workflows]] (Method)
+- [[Entities/Tool/predictive-model|predictive model]] (Tool)
+- [[Entities/Dataset/2026-reward-hacking-benchmark|2026 Reward Hacking Benchmark]] (Dataset)
+- [[Entities/Metric/exploit-rates|exploit rates]] (Metric)
+- [[Entities/Organization/google-research|Google Research]] (Organization)

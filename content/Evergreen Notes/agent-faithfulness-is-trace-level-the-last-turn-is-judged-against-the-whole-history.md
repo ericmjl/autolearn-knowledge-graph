@@ -30,3 +30,16 @@ The synthesis goes beyond either input: the claim-level faithfulness note tells 
 ## How it relates
 
 - Extends [[claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context|Claim-level faithfulness is the actionable check that a grounded model used its context]]: Note A builds on Note B’s claim-level faithfulness approach and adds the agent-specific trace-level unit of evaluation.
+
+## Entities mentioned
+
+- [[Entities/Concept/agent-faithfulness|Agent faithfulness]] (Concept)
+- [[Entities/Concept/fabricated-claim|fabricated claim]] (Concept)
+- [[Entities/Concept/multi-turn-drift|multi-turn drift]] (Concept)
+- [[Entities/Concept/single-shot-qa-check|single-shot QA check]] (Concept)
+- [[Entities/Concept/tool-result-misstated-as-ground-truth|tool result misstated as ground truth]] (Concept)
+- [[Entities/Method/trace-level-faithfulness-judge|trace-level faithfulness judge]] (Method)
+- [[Entities/Tool/opentelemetry|OpenTelemetry]] (Tool)
+- [[Entities/Tool/strands-agents-faithfulnessevaluator|Strands Agents FaithfulnessEvaluator]] (Tool)
+- [[Entities/Metric/empty-evaluation-rate|empty-evaluation rate]] (Metric)
+- [[Entities/Metric/five-level-scale|five-level scale]] (Metric)

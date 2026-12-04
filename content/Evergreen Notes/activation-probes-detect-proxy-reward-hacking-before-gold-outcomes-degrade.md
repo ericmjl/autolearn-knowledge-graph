@@ -38,4 +38,12 @@ The practical implication is an always-on, near-free probe layer that escalates 
 
 ## Entities mentioned
 
+- [[Entities/Concept/proxy-reward-hacking|proxy reward hacking]] (Concept)
+- [[Entities/Concept/residual-stream|residual stream]] (Concept)
+- [[Entities/Method/probe|probe]] (Method)
+- [[Entities/Tool/kimi-k3|Kimi K3]] (Tool)
+- [[Entities/Tool/llm-monitor|LLM monitor]] (Tool)
 - [[Entities/Dataset/deepswe|DeepSWE]] (Dataset)
+- [[Entities/Metric/precision|precision]] (Metric)
+- [[Entities/Metric/true-positive-rate|true positive rate]] (Metric)
+- [[Entities/Organization/goodfire|Goodfire]] (Organization)

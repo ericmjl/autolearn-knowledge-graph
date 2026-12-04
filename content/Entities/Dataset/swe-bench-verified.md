@@ -3,10 +3,13 @@ title: "SWE-Bench Verified"
 ---
 
 **Type:** Dataset  
-**Mentioned in:** 2 notes
+**Also called:** SWE-Bench  
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
+- [[Evergreen Notes/agents-discover-solutions-but-rarely-act-on-them|Agents discover solutions but rarely act on them]] — "over 96 percent of SWE-Bench no-interaction cases show the reasoning never mentioning the solution at all."
+- [[Evergreen Notes/capability-evals-climb-regression-suites-hold-the-line|Capability evals climb; regression suites hold the line]] — "citing SWE-Bench Verified rising from 30% to above 80%"
 - [[Source Notes/notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for|Notes on: SWE-MeM and the Case for Learned Compaction: What Adaptive Memory Management Means for Codex CLI Sessions]] — "On SWE-Bench Verified with a 32K budget"
 - [[Evergreen Notes/proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse|Proactive selective compaction beats fixed thresholds on cache reuse]] — "reaches 60.2% resolve on SWE-Bench Verified at 32K"
 

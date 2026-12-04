@@ -34,3 +34,16 @@ Both studies also expose perception gaps that hide the truth. Developers believe
 ## Referenced by
 
 - Extended by [[surveys-overstate-ai-productivity-because-they-measure-speed-not-value|Surveys overstate AI productivity because they measure speed, not value]]: Note A builds on Note B’s junior/expert setting-dependence finding and adds the survey/value/decision-maker synthesis and broader metric recommendation.
+
+## Entities mentioned
+
+- [[Entities/Concept/error-encounter-loop|error-encounter loop]] (Concept)
+- [[Entities/Concept/perception-gaps|perception gaps]] (Concept)
+- [[Entities/Concept/setting-dependence|setting-dependence]] (Concept)
+- [[Entities/Concept/skill-atrophy-research|skill-atrophy research]] (Concept)
+- [[Entities/Method/comprehension-first-patterns|comprehension-first patterns]] (Method)
+- [[Entities/Tool/trio|Trio]] (Tool)
+- [[Entities/Paper/anthropic-rct|Anthropic RCT]] (Paper)
+- [[Entities/Paper/metr-trial|METR trial]] (Paper)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Organization/metr|METR]] (Organization)

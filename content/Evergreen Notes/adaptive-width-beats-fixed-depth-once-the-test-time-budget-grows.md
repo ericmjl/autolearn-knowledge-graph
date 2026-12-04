@@ -34,3 +34,18 @@ The practical rule is stage-dependent. At small budgets, refinement-heavy adapti
 ## Referenced by
 
 - Extended by [[adaptive-width-and-depth-hold-in-multi-turn-agentic-loops|Adaptive width and depth hold in multi-turn agentic loops]]: Note A builds on Note B's AB-MCTS/adaptive-width claim and adds the multi-turn agentic-loop setting, prefix-level refinement, and new evidence.
+
+## Entities mentioned
+
+- [[Entities/Concept/bayesian-posterior|Bayesian posterior]] (Concept)
+- [[Entities/Concept/diversity-of-reasoning-trees|diversity of reasoning trees]] (Concept)
+- [[Entities/Concept/fixed-branching-factor|fixed branching factor]] (Concept)
+- [[Entities/Method/ab-mcts|AB-MCTS]] (Method)
+- [[Entities/Method/ab-mcts-a|AB-MCTS-A]] (Method)
+- [[Entities/Method/ab-mcts-m|AB-MCTS-M]] (Method)
+- [[Entities/Method/fot|FoT]] (Method)
+- [[Entities/Method/thompson-sampling|Thompson sampling]] (Method)
+- [[Entities/Tool/deepseek-v3|DeepSeek-V3]] (Tool)
+- [[Entities/Tool/gpt-4o|GPT-4o]] (Tool)
+- [[Entities/Dataset/code-contest|Code Contest]] (Dataset)
+- [[Entities/Dataset/mle-bench|MLE-Bench]] (Dataset)

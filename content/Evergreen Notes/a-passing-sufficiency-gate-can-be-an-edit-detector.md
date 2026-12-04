@@ -40,7 +40,7 @@ Do not trust a gate on the strength of its nominal accuracy alone. Build it at t
 - [[Entities/Dataset/2wikimultihopqa|2WikiMultiHopQA]] (Dataset)
 - [[Entities/Dataset/hotpotqa|HotpotQA]] (Dataset)
 - [[Entities/Dataset/musique|MuSiQue]] (Dataset)
-- [[Entities/Metric/auc|AUC]] (Metric)
+- [[Entities/Metric/auroc|AUROC]] (Metric)
 - [[Entities/Metric/cs4|CS4]] (Metric)
 - [[Entities/Metric/false-pass-rate|false-pass rate]] (Metric)
 - [[Entities/Metric/spearman|Spearman]] (Metric)

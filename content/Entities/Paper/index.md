@@ -2,22 +2,35 @@
 title: "Paper entities"
 ---
 
-17 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
+30 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Paper/agentic-coding-is-a-trap|Agentic Coding is a Trap]] (1)
+- [[Entities/Paper/agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever|Agentic RAG Needs a Search Budget: Stop Letting Retrieval Loop Forever]] (1)
 - [[Entities/Paper/agentv-rl|AgentV-RL]] (1)
 - [[Entities/Paper/ai-security-incident-case|AI Security Incident Case]] (1)
+- [[Entities/Paper/anthropic-rct|Anthropic RCT]] (1)
+- [[Entities/Paper/anthropic-study|Anthropic study]] (1)
+- [[Entities/Paper/anthropic-s-eval-guide|Anthropic's eval guide]] (1)
 - [[Entities/Paper/august-10-2026-paper|August 10, 2026 paper]] (1)
 - [[Entities/Paper/before-the-tool-call-deterministic-pre-action-authorization-for-autonomous-ai-agents|Before the Tool Call: Deterministic Pre-Action Authorization for Autonomous AI Agents]] (1)
 - [[Entities/Paper/camel|CaMeL]] (1)
 - [[Entities/Paper/chain-of-thought-prompting-elicits-reasoning-in-large-language-models|Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)]] (1)
+- [[Entities/Paper/codeagent|CodeAgent]] (1)
 - [[Entities/Paper/etdi|ETDI]] (1)
 - [[Entities/Paper/gauge|GAUGE]] (1)
 - [[Entities/Paper/how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic-coding-tasks|How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks]] (1)
+- [[Entities/Paper/how-to-evaluate-rag-faithfulness-with-llm-as-a-judge---langfuse|How to evaluate RAG faithfulness with LLM-as-a-judge - Langfuse]] (1)
+- [[Entities/Paper/metr-and-redwood-investigation|METR and Redwood investigation]] (1)
+- [[Entities/Paper/metr-trial|METR trial]] (1)
+- [[Entities/Paper/october-2026-report|October 2026 report]] (1)
+- [[Entities/Paper/pace-synthesis|PACE synthesis]] (1)
 - [[Entities/Paper/path-dependence-under-adaptive-ai-delegation|Path Dependence under Adaptive AI Delegation]] (1)
+- [[Entities/Paper/proctor-field-report|PROCTOR field report]] (1)
 - [[Entities/Paper/progent|Progent]] (1)
 - [[Entities/Paper/reliability-without-validity|Reliability without Validity]] (1)
+- [[Entities/Paper/reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models-across-agreement-consistency-and-bias|Reliability without Validity: A Systematic, Large-Scale Evaluation of LLM-as-a-Judge Models Across Agreement, Consistency, and Bias]] (1)
 - [[Entities/Paper/software-agent|Software agent]] (1)
 - [[Entities/Paper/sondera|Sondera]] (1)
 - [[Entities/Paper/tree-of-thoughts-deliberate-problem-solving-with-large-language-models|Tree of Thoughts: Deliberate Problem Solving with Large Language Models]] (1)
 - [[Entities/Paper/updating-the-taxonomy-of-failure-modes-in-agentic-ai-systems|Updating the taxonomy of failure modes in agentic AI systems]] (1)
+- [[Entities/Paper/workos-study|WorkOS study]] (1)

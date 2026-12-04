@@ -13,6 +13,6 @@ title: "agentic workflows"
 
 ## Relations
 
-No verified relations yet.
+- contrasts with [[Entities/Tool/chatbot|chatbot]] — "agentic workflows burn 10 to 50 times more tokens per task than a chatbot" ([[Evergreen Notes/agentic-spend-is-engineered-not-priced-by-the-token|Agentic spend is engineered, not priced by the token]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

@@ -32,3 +32,17 @@ Treat the turn as the smallest budget-bearing unit in agentic loops. At small bu
 ## How it relates
 
 - Extends [[adaptive-width-beats-fixed-depth-once-the-test-time-budget-grows|Adaptive width beats fixed depth once the test-time budget grows]]: Note A builds on Note B's AB-MCTS/adaptive-width claim and adds the multi-turn agentic-loop setting, prefix-level refinement, and new evidence.
+
+## Entities mentioned
+
+- [[Entities/Concept/adaptive-width-depth-split|Adaptive width/depth split]] (Concept)
+- [[Entities/Method/ab-mcts|AB-MCTS]] (Method)
+- [[Entities/Method/mcts|MCTS]] (Method)
+- [[Entities/Method/react|ReAct]] (Method)
+- [[Entities/Method/repeated-sampling|repeated sampling]] (Method)
+- [[Entities/Method/thompson-sampling|Thompson sampling]] (Method)
+- [[Entities/Method/trace|TRACE]] (Method)
+- [[Entities/Tool/qwen3-14b|Qwen3-14B]] (Tool)
+- [[Entities/Dataset/code-contest|Code Contest]] (Dataset)
+- [[Entities/Dataset/mle-bench|MLE-Bench]] (Dataset)
+- [[Entities/Dataset/multi-hop-qa|Multi-Hop QA]] (Dataset)

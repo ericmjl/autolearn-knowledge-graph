@@ -34,3 +34,18 @@ Record model exchanges through an interception layer outside the host, emit an a
 
 - Extends [[cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure|Cybersecurity evals reward outcomes over methods and harness structure]]: A builds on B's transcript-audit point and adds the stronger structural requirement that records live outside the agent's boundary.
 - Extends [[a-least-privilege-agent-gateway-enforces-policy-outside-the-execution-path|A least-privilege agent gateway enforces policy outside the execution path]]: Note A takes the outside-the-execution-path principle from Note B and extends it to audit records, adding a new mechanism and scope.
+
+## Entities mentioned
+
+- [[Entities/Concept/local-traces|local traces]] (Concept)
+- [[Entities/Concept/tool-call-spoofing|tool-call spoofing]] (Concept)
+- [[Entities/Method/interception-proxy|interception proxy]] (Method)
+- [[Entities/Tool/antigravity|Antigravity]] (Tool)
+- [[Entities/Tool/application-audit-log|application audit log]] (Tool)
+- [[Entities/Tool/claude-code|Claude Code]] (Tool)
+- [[Entities/Tool/codex|Codex]] (Tool)
+- [[Entities/Tool/opus|Opus]] (Tool)
+- [[Entities/Dataset/exploitgym|ExploitGym]] (Dataset)
+- [[Entities/Metric/auditor-agreement|auditor agreement]] (Metric)
+- [[Entities/Paper/metr-and-redwood-investigation|METR and Redwood investigation]] (Paper)
+- [[Entities/Paper/workos-study|WorkOS study]] (Paper)

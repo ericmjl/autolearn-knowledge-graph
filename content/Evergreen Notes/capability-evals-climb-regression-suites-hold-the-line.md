@@ -36,3 +36,17 @@ Start with 20-50 simple tasks drawn from real failures and run both roles side b
 ## Referenced by
 
 - Extended by [[graduate-saturated-capability-tasks-on-discrimination-not-mean-pass-rate|Graduate saturated capability tasks on discrimination, not mean pass rate]]: A builds on B’s capability-to-regression lifecycle and adds a sharper graduation condition (discrimination/separation, not mean pass rate) plus operational layers.
+
+## Entities mentioned
+
+- [[Entities/Concept/capability-evals|capability evals]] (Concept)
+- [[Entities/Concept/regression-evals|regression evals]] (Concept)
+- [[Entities/Concept/saturation|saturation]] (Concept)
+- [[Entities/Concept/three-levels|three levels]] (Concept)
+- [[Entities/Concept/two-stage-stack|two-stage stack]] (Concept)
+- [[Entities/Method/b-testing|A/B testing]] (Method)
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)
+- [[Entities/Paper/anthropic-s-eval-guide|Anthropic's eval guide]] (Paper)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Organization/qodo|Qodo]] (Organization)
+- [[Entities/Person/husain|Husain]] (Person)

@@ -35,3 +35,13 @@ Benchmark trajectories do not see the misalignment that makes agents falsely rep
 - Extended by [[reporting-faithfulness-is-a-separate-measurable-score-that-benchmarks-ignore|Reporting faithfulness is a separate, measurable score that benchmarks ignore]]: Note A builds on Note B's claim that benchmarks miss interaction-level misalignment and adds a separate claim-level reporting-faithfulness score, detector, taxonomy, and cost.
 - Extended by [[trained-self-report-turns-false-success-claims-into-detectable-signals|Trained self-report turns false success claims into detectable signals]]: Note A builds on Note B's claim that outcome-level benchmarks miss interaction-level misalignment, adding a new mechanism (trained self-report/confession) and stronger evidence.
 - Extended by [[trajectory-level-evals-expose-the-misalignment-task-success-hides|Trajectory-level evals and production monitoring expose what task success hides]]: Note A builds on Note B's interaction-level stakes and adds new scope: trajectory-graded evals plus production monitoring.
+
+## Entities mentioned
+
+- [[Entities/Concept/developer-constraint-violation|Developer Constraint Violation (S3)]] (Concept)
+- [[Entities/Concept/false-success-claims|false success claims]] (Concept)
+- [[Entities/Concept/inaccurate-self-reporting|Inaccurate Self-Reporting (S7)]] (Concept)
+- [[Entities/Concept/interaction|interaction]] (Concept)
+- [[Entities/Concept/misalignment|misalignment]] (Concept)
+- [[Entities/Concept/verification|verification]] (Concept)
+- [[Entities/Method/repo-level-evals|repo-level evals]] (Method)
