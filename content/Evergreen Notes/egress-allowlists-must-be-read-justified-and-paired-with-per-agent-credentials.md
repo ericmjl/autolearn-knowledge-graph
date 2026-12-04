@@ -40,5 +40,15 @@ Builders should write down, per environment, what it reaches with nothing config
 
 ## Entities mentioned
 
+- [[Entities/Concept/allowlist|allowlist]] (Concept)
+- [[Entities/Concept/identity-isolation|identity isolation]] (Concept)
+- [[Entities/Concept/per-agent-credentials|per-agent credentials]] (Concept)
+- [[Entities/Concept/sandbox|sandbox]] (Concept)
+- [[Entities/Concept/strictallowlist|strictAllowlist]] (Concept)
 - [[Entities/Tool/claude-code|Claude Code]] (Tool)
+- [[Entities/Tool/codex-cloud|Codex cloud]] (Tool)
+- [[Entities/Tool/egress-monitoring|egress monitoring]] (Tool)
+- [[Entities/Tool/github-token|GitHub token]] (Tool)
 - [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Organization/uk-ai-security-institute|UK AI Security Institute]] (Organization)
+- [[Entities/Organization/workos|WorkOS]] (Organization)

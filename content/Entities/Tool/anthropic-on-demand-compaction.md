@@ -2,6 +2,8 @@
 title: "Anthropic on-demand compaction"
 ---
 
+Anthropic on-demand compaction is a provider-native API that stays opaque state the server cannot inspect and that a client can replay from any prior request.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

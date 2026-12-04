@@ -2,6 +2,8 @@
 title: "Anthropic RCT"
 ---
 
+The Anthropic RCT is a randomized controlled trial of 52 junior Python developers learning a new Trio library, showing that delegation removes the error-encounter loop and scores 50% vs 67% on quizzes, with the largest gaps on debugging questions.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

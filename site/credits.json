@@ -951,6 +951,13 @@
   "publication": "Wikipedia",
   "date": "2023-03-09"
  },
+ "llm-agent-evals-graders-metrics-and-release-gates": {
+  "title": "LLM Agent Evals: Graders, Metrics, and Release Gates",
+  "url": "https://igor-ya.com/posts/llm-agent-evals-production-framework/",
+  "authors": "Igor Yakushev",
+  "publication": "Igor Yakushev",
+  "date": "2026-06-09"
+ },
  "llm-as-a-judge-is-not-an-oracle-why-self-improving-agents-need-deterministic-guardrails": {
   "title": "LLM-as-a-Judge Is Not an Oracle: Why Self-Improving Agents Need Deterministic Guardrails",
   "url": "https://arxiv.org/abs/2609.02246",

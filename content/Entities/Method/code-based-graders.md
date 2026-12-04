@@ -2,6 +2,8 @@
 title: "code-based graders"
 ---
 
+Code-based graders are graders used for objective checks; the checklist defaults to them.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

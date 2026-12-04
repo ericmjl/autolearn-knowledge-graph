@@ -2,6 +2,8 @@
 title: "hybrid search"
 ---
 
+Hybrid search is a retrieval approach that replaces a single index file by fusing BM25 keyword matching, vector search and graph traversal with reciprocal rank fusion, used once a wiki grows past a few hundred pages.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

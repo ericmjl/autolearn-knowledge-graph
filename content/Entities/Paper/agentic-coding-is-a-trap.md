@@ -2,6 +2,8 @@
 title: "Agentic Coding is a Trap"
 ---
 
+Lars Faye's paper argues that skills can atrophy and dissipate within months, citing a 47% drop-off in debugging skills, and that replacing direct code work with review truncates juniors' learning.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

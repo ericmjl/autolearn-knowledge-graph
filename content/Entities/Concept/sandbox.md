@@ -1,0 +1,16 @@
+---
+title: "sandbox"
+---
+
+**Type:** Concept  
+**Mentioned in:** 1 note
+
+## Notes that mention it
+
+- [[Evergreen Notes/egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials|Egress allowlists must be read, justified, and paired with per-agent credentials]] — "the sandbox bounds the blast radius"
+
+## Relations
+
+- contrasts with [[Entities/Concept/allowlist|allowlist]] — "the sandbox bounds the blast radius, but the egress allowlist is the only layer that can make an exfiltration path impossible rather than unlikely." ([[Evergreen Notes/egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials|Egress allowlists must be read, justified, and paired with per-agent credentials]])
+
+Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

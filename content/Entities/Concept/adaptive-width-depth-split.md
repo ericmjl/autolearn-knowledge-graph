@@ -2,6 +2,8 @@
 title: "Adaptive width/depth split"
 ---
 
+Adaptive width/depth split is the choice of whether to generate a new candidate or refine an existing one; in a multi-turn agentic loop the allocator instead chooses where to spend budget across turns of a ReAct rollout.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

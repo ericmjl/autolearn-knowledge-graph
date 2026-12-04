@@ -3,10 +3,11 @@ title: "Faithfulness judge"
 ---
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
+- [[Evergreen Notes/faithfulness-judges-inflate-familiar-outputs-regardless-of-which-model-wrote-them|Faithfulness judges inflate familiar outputs regardless of which model wrote them]] — "A claim-level faithfulness judge scores a grounded answer against its retrieved context"
 - [[Evergreen Notes/calibrated-judges-not-trusted-ones-keep-evaluation-honest|Judges need calibration against human labels and re-calibration after upgrades]] — "A production faithfulness judge is calibrated against human labels and re-checked after every upgrade"
 
 ## Relations

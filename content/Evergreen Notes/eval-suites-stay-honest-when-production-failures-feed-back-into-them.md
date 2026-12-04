@@ -33,3 +33,14 @@ Start with a small offline set before launch, add online scoring on a sample of 
 ## Referenced by
 
 - Extended by [[eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier|Eval-driven model routing keeps agents on the cost-accuracy frontier]]: Note B builds on the eval-suite idea and adds a new scope: routing/model-selection decisions judged against that suite for cost-accuracy.
+
+## Entities mentioned
+
+- [[Entities/Concept/agent-behavior|agent behavior]] (Concept)
+- [[Entities/Concept/calibration|calibration]] (Concept)
+- [[Entities/Concept/offline-evals|offline evals]] (Concept)
+- [[Entities/Concept/online-evals|online evals]] (Concept)
+- [[Entities/Concept/production-failure|production failure]] (Concept)
+- [[Entities/Concept/regression-suite|regression suite]] (Concept)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/python-evaluators|Python evaluators]] (Method)

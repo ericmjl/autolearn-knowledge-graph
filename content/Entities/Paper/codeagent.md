@@ -2,6 +2,8 @@
 title: "CodeAgent"
 ---
 
+CodeAgent is a paper that reports nine leading LLMs show declining performance on repo-level tasks compared with simpler standalone-code settings.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

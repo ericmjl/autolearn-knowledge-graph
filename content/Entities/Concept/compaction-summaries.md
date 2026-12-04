@@ -2,6 +2,8 @@
 title: "Compaction summaries"
 ---
 
+Compaction summaries are summaries an agent writes about its own prior work that become the context it reads next, produced during compaction when agent systems run low on tokens in their context window.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

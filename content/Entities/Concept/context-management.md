@@ -2,6 +2,8 @@
 title: "context management"
 ---
 
+Context management is divided by failure mode into clearing, compaction, and memory.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

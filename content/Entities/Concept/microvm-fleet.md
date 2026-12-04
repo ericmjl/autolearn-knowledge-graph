@@ -2,6 +2,8 @@
 title: "microVM fleet"
 ---
 
+A microVM fleet is a set of microVM sandboxes whose sub-second cold starts depend on image distribution, networking overhead and warm-pool idle cost.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

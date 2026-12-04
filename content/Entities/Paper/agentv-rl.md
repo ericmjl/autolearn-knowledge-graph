@@ -2,6 +2,8 @@
 title: "AgentV-RL"
 ---
 
+AgentV-RL is a paper that reframes reward modeling as a multi-turn, tool-augmented deliberative process, pairing a forward agent with a backward agent and distilling that bidirectional behavior into a single model.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

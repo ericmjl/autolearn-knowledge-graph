@@ -2,7 +2,7 @@
 title: "encrypted reasoning blocks"
 ---
 
-Encrypted reasoning blocks are hidden reasoning artifacts from proprietary LLMs that can carry invisible instructions and be replayed across models.
+Encrypted reasoning blocks are hidden reasoning content in proprietary LLMs that can carry harmful or instruction-bearing content behind safe visible answers. They can be replayed across models to inject invisible instructions that the receiving agent executes, undetectable by users and visible-conversation monitors.
 
 **Type:** Concept  
 **Also called:** Encrypted blocks  

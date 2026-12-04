@@ -32,3 +32,18 @@ Treat request screening, answer screening, and refusal detection as separate eva
 ## How it relates
 
 - Extends [[tune-decision-model-thresholds-and-calibration-before-trusting-eval-scores|Tune decision-model thresholds and calibration before trusting eval scores]]: Note A explicitly builds on Note B’s threshold/calibration lesson and adds a new scope condition: request-tuned fine-tunes cannot be treated as covering answer grading.
+
+## Entities mentioned
+
+- [[Entities/Concept/answer-grading|answer grading]] (Concept)
+- [[Entities/Concept/request-screening|request screening]] (Concept)
+- [[Entities/Method/lora|LoRA]] (Method)
+- [[Entities/Tool/gpt-5.6-luna|GPT-5.6 Luna]] (Tool)
+- [[Entities/Tool/jev|Jev]] (Tool)
+- [[Entities/Tool/qwen3.5-4b|Qwen3.5-4B]] (Tool)
+- [[Entities/Dataset/aegis|Aegis]] (Dataset)
+- [[Entities/Dataset/wildguardtest|WildGuardTest]] (Dataset)
+- [[Entities/Dataset/xstest|XSTest]] (Dataset)
+- [[Entities/Metric/f2|F2]] (Metric)
+- [[Entities/Metric/refusal-detection-accuracy|refusal-detection accuracy]] (Metric)
+- [[Entities/Organization/braintrust|Braintrust]] (Organization)

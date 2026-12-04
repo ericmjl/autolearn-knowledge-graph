@@ -2,6 +2,8 @@
 title: "Self-GC"
 ---
 
+Self-GC is a context-management technique that prunes prefix tokens while leaving most future continuations unaffected, complementing a learned compaction policy.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

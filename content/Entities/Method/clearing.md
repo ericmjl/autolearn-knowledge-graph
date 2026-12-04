@@ -2,6 +2,8 @@
 title: "Clearing"
 ---
 
+Clearing is a context-management method that drops stale re-fetchable tool results without inference cost.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

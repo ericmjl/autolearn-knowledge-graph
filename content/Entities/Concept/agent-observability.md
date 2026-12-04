@@ -2,6 +2,8 @@
 title: "Agent observability"
 ---
 
+Agent observability is a lifecycle, not a dashboard: watching only latency, error rate and throughput can miss an agent that answers wrong while the service looks healthy.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

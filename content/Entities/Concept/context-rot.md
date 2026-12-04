@@ -2,6 +2,8 @@
 title: "context rot"
 ---
 
+Context rot is the degradation of recall as window size grows.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

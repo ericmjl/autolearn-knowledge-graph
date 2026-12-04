@@ -2,6 +2,8 @@
 title: "MLE-Bench"
 ---
 
+MLE-Bench is a benchmark used to compare generation-budget strategies; AB-MCTS beats repeated sampling and standard MCTS on it past 2^6 generation budgets.
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

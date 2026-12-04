@@ -2,6 +2,8 @@
 title: "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)"
 ---
 
+Chain-of-Thought Prompting Elicits Reasoning in Large Language Models is a paper showing that generating a chain of thought significantly improves large language models on arithmetic, commonsense, and symbolic reasoning, with reasoning emerging naturally in sufficiently large models and strong GSM8K results.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

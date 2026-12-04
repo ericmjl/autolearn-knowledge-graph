@@ -2,6 +2,8 @@
 title: "cache-timing technique"
 ---
 
+A cache-timing technique is a microarchitectural covert-channel method in which one process evicts selected data from the cache while another times the reloads, with fast and slow reads carrying the bits.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "blinded randomized overlap set"
 ---
 
+A blinded randomized overlap set is a set sent to multiple reviewers for subjective criteria, used to track raw agreement and disagreements by class and recalibrate the LLM judge.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

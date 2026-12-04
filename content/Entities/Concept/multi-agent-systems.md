@@ -3,14 +3,16 @@ title: "multi-agent systems"
 ---
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/budget-matched-baselines-and-scaffold-accounting-separate-coordination-gains-from|Budget-matched baselines and scaffold accounting separate coordination gains from sampling effects]] — "found multi-agent systems trailing sample-matched or budget-matched baselines"
+- [[Evergreen Notes/focused-agents-outperform-tool-heavy-monoliths|Focused agents outperform tool-heavy monoliths]] — "multi-agent systems can solve problems that are difficult or impossible for an individual agent or a monolithic system"
 
 ## Relations
 
 - contrasts with [[Entities/Concept/budget-matched-baselines|budget-matched baselines]] — "found multi-agent systems trailing sample-matched or budget-matched baselines" ([[Evergreen Notes/budget-matched-baselines-and-scaffold-accounting-separate-coordination-gains-from|Budget-matched baselines and scaffold accounting separate coordination gains from sampling effects]])
+- improved on by [[Entities/Concept/llm-based-mas|LLM-based MAS]] — "multi-agent systems can solve problems that are difficult or impossible for an individual agent or a monolithic system, with LLM-based MAS extending this through more sophisticated interaction and coordination." ([[Evergreen Notes/focused-agents-outperform-tool-heavy-monoliths|Focused agents outperform tool-heavy monoliths]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

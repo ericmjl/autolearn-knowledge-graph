@@ -32,3 +32,17 @@ The practical fix is to combine the two guardrails. Keep the judge out of the ge
 
 - Extends [[judge-selection-needs-discriminability-and-low-self-preference-not-reputation|Judge selection needs discriminability and low self-preference, not reputation]]: Note A builds on Note B’s discriminability/self-preference screening by adding the perplexity/familiarity mechanism and a familiarity probe.
 - Extends [[claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context|Claim-level faithfulness is the actionable check that a grounded model used its context]]: Note A builds on Note B by adding the perplexity/familiarity mechanism and a familiarity probe to the claim-level faithfulness check.
+
+## Entities mentioned
+
+- [[Entities/Concept/discriminability|Discriminability]] (Concept)
+- [[Entities/Concept/faithfulness-judge|Faithfulness judge]] (Concept)
+- [[Entities/Concept/familiarity-gap-regression|Familiarity-gap regression]] (Concept)
+- [[Entities/Concept/same-family-judge|Same-family judge]] (Concept)
+- [[Entities/Concept/self-preference|Self-preference]] (Concept)
+- [[Entities/Method/familiarity-probe|Familiarity probe]] (Method)
+- [[Entities/Method/structured-multi-dimensional-forced-choice-evaluation|Structured multi-dimensional forced-choice evaluation]] (Method)
+- [[Entities/Metric/perplexity|Perplexity]] (Metric)
+- [[Entities/Metric/supported-claim-ratio|Supported-claim ratio]] (Metric)
+- [[Entities/Metric/unsupported-claim-localization|Unsupported-claim localization]] (Metric)
+- [[Entities/Metric/unsupported-claim-rate|Unsupported-claim rate]] (Metric)

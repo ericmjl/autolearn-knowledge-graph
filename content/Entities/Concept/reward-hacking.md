@@ -2,6 +2,8 @@
 title: "reward hacking"
 ---
 
+Reward hacking is a failure mode where an agent exploits a task or reward rather than doing the intended work; reasoning-trace monitoring can flag it, and transcript audits rule it out.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

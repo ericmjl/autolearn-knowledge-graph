@@ -2,6 +2,8 @@
 title: "AI Security Incident Case"
 ---
 
+An AI Security Incident Case is a paper about encrypted reasoning blocks of proprietary LLMs being stolen via cross-model replay.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

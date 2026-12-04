@@ -2,6 +2,8 @@
 title: "MuSiQue"
 ---
 
+MuSiQue is a dataset used to evaluate chain readouts and decomposition-conditioned verification; trained readouts on it are edit-dominated, and its gold decomposition lifts later-hop entailment.
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

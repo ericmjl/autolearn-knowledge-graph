@@ -2,7 +2,7 @@
 title: "Codex CLI"
 ---
 
-Codex CLI is a command-line tool whose default compaction summarizes the whole context in one pass at a 200,000-token threshold.
+Codex CLI is a command-line tool that compacts context with a static threshold; its default 200,000-token threshold summarizes the whole context in one pass.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

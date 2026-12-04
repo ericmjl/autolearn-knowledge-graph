@@ -2,6 +2,8 @@
 title: "Connector Library"
 ---
 
+Connector Library is Harvey's library, rebuilt around an MCP Policy Engine that enforces runtime controls beyond initial connector review.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

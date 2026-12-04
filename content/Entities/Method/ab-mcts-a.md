@@ -2,6 +2,8 @@
 title: "AB-MCTS-A"
 ---
 
+AB-MCTS-A is a variant that aggregates refinements under a CONT node and uses a Beta prior for bounded scores; it wins at larger budgets.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

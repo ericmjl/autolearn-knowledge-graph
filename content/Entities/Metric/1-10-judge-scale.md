@@ -2,6 +2,8 @@
 title: "1-10 judge scale"
 ---
 
+The 1-10 judge scale is a scoring scale used for explicit pass/warn thresholds, with pass at 7 and warn at 5.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

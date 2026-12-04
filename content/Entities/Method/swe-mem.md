@@ -2,6 +2,8 @@
 title: "SWE-MeM"
 ---
 
+SWE-MeM is a learned compression policy that trains agents to pick when and which span of a trajectory to compress, replacing fixed-threshold compaction.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

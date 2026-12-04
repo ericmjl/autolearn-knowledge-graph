@@ -2,6 +2,8 @@
 title: "GSM8K"
 ---
 
+GSM8K is a dataset or benchmark used to score model accuracy on arithmetic reasoning.
+
 **Type:** Dataset  
 **Mentioned in:** 3 notes
 

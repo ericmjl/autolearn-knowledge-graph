@@ -32,3 +32,16 @@ Run evolution on harness code, freeze it, and measure transfer by distilling int
 ## How it relates
 
 - Extends [[harness-evolution-pays-off-only-with-a-dense-held-out-oracle|Harness evolution adapts on dense execution traces, gated by held-out oracles]]: A builds on B’s finding that batch-specific evolved harnesses transfer across models by adding the frozen-harness-state mechanism and compact-student distillation scope.
+
+## Entities mentioned
+
+- [[Entities/Concept/4b-student|4B student]] (Concept)
+- [[Entities/Concept/552b-planner|552B planner]] (Concept)
+- [[Entities/Concept/frozen-harness|frozen harness]] (Concept)
+- [[Entities/Concept/harness-evolution|harness evolution]] (Concept)
+- [[Entities/Method/master-guided-loop|master-guided loop]] (Method)
+- [[Entities/Method/pre-registered-paired-statistical-tests|pre-registered paired statistical tests]] (Method)
+- [[Entities/Method/tinyastral|TinyAstral]] (Method)
+- [[Entities/Dataset/libero-pro|LIBERO-PRO]] (Dataset)
+- [[Entities/Dataset/robotwin|RoboTwin]] (Dataset)
+- [[Entities/Metric/strict-success|strict success]] (Metric)

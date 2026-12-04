@@ -2,6 +2,8 @@
 title: "TraceLab"
 ---
 
+TraceLab is an organization that studied 350,000 LLM steps, measuring compaction frequency, prefix-token cost share and average prefill amplification.
+
 **Type:** Organization  
 **Mentioned in:** 2 notes
 

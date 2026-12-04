@@ -2,6 +2,8 @@
 title: "warm pools"
 ---
 
+Warm pools are pre-initialized sandbox pools that keep dependencies installed and conversations late-bound, so users wait only for conversation start rather than boot or init.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

@@ -37,3 +37,7 @@ Pin the versions, diff the snapshot on every trigger, treat any movement on the 
 ## Referenced by
 
 - Extended by [[frozen-replay-and-falling-human-agreement-catch-judge-drift-the-score-cannot-see|Frozen replay and falling human agreement catch judge drift the score cannot see]]: Note A builds on Note B's frozen-reference/re-check mechanism and adds a new complementary-control framing: frozen replay plus falling human agreement/rising panel disagreement wired into the release gate.
+
+## Entities mentioned
+
+- [[Entities/Concept/golden-set|golden set]] (Concept)

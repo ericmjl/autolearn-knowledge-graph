@@ -2,6 +2,8 @@
 title: "Anthropic one-shot 17% gap"
 ---
 
+The Anthropic one-shot 17% gap is the 50% vs 67% difference (Cohen's d=0.738) that is the visible first step of the adaptive-delegation skill-loss loop.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

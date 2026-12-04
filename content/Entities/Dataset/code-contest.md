@@ -2,7 +2,7 @@
 title: "Code Contest"
 ---
 
-Code Contest is a benchmark used to compare test-time generation strategies, including AB-MCTS, repeated sampling and standard MCTS, across generation budgets.
+Code Contest is a benchmark used to compare generation and search strategies, including AB-MCTS against repeated sampling and standard MCTS.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

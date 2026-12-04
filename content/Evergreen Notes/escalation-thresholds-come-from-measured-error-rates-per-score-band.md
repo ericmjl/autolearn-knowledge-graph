@@ -26,3 +26,18 @@ Escalation thresholds must be set from measured error rates per score band on th
 ## How it relates
 
 - Extends [[costly-per-call-judges-should-escalate-only-miscalibrated-cases|Costly per-call judges should escalate only miscalibrated cases]]: Note B supplies the cascade/routing mechanism and evidence; Note A builds on it by adding the measured-error-rate-per-band setting, live re-derivation, and per-task-type thresholds.
+
+## Entities mentioned
+
+- [[Entities/Concept/escalation-thresholds|Escalation thresholds]] (Concept)
+- [[Entities/Concept/one-global-cutoff|One global cutoff]] (Concept)
+- [[Entities/Concept/per-task-type-thresholds|Per-task-type thresholds]] (Concept)
+- [[Entities/Concept/score-band|Score band]] (Concept)
+- [[Entities/Method/cheap-calibrated-decision-model|Cheap calibrated decision model]] (Method)
+- [[Entities/Method/structured-confidence-field|Structured confidence field]] (Method)
+- [[Entities/Tool/frontier-judge|Frontier judge]] (Tool)
+- [[Entities/Tool/jev|Jev]] (Tool)
+- [[Entities/Tool/opus|Opus]] (Tool)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/error-rate|Error rate]] (Metric)
+- [[Entities/Paper/openrouter-guide|OpenRouter guide]] (Paper)

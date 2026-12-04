@@ -2,6 +2,8 @@
 title: "145-task routing benchmark"
 ---
 
+The 145-task routing benchmark is a benchmark of 145 routing tasks used to compare frontier-only, routed, and efficient-model configurations by cost and accuracy.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

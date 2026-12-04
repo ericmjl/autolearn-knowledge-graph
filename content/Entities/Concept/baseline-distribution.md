@@ -2,6 +2,8 @@
 title: "baseline distribution"
 ---
 
+Baseline distribution is the reference distribution a team calibrates its own thresholds against.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

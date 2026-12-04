@@ -2,6 +2,8 @@
 title: "ChainCheck"
 ---
 
+ChainCheck is a method for auditing a gate score before trusting it: it checks near-ceiling scores against artifact-only baselines, certifies cells in code, confirms the gate on an independent document-disjoint set, and reports the records' dependence structure next to the verdict.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

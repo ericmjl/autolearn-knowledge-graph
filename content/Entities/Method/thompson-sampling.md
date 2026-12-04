@@ -2,6 +2,8 @@
 title: "Thompson sampling"
 ---
 
+Thompson sampling is a technique that uses a Bayesian posterior over scores to decide whether to generate a new candidate or refine an existing one.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

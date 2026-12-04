@@ -2,6 +2,8 @@
 title: "calibration gate"
 ---
 
+A calibration gate is the screening supplied by sampled judges: discriminability screening, self-preference screening, and human-label agreement above roughly 0.80, re-checked after every model upgrade.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

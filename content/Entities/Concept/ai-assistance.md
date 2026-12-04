@@ -2,6 +2,8 @@
 title: "AI assistance"
 ---
 
+AI assistance is the use of AI that can improve short-run performance while producing worse long-run performance than a no-AI baseline.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

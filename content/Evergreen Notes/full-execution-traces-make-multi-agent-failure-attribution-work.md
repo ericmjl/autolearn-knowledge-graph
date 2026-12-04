@@ -32,3 +32,7 @@ If you build a decomposed graph, instrument it with full step-level traces, capt
 ## How it relates
 
 - Extends [[focused-agents-outperform-tool-heavy-monoliths|Focused agents outperform tool-heavy monoliths]]: Note A builds on Note B's focused-agent decomposition claim and adds the new condition/mechanism that full step-level traces and attribution are required for the decomposition to pay off.
+
+## Entities mentioned
+
+- [[Entities/Concept/focused-agents|Focused agents]] (Concept)

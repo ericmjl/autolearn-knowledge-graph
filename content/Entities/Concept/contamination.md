@@ -2,6 +2,8 @@
 title: "Contamination"
 ---
 
+Contamination is a leak that can come from the prompt itself, not only from the harness around the model, so anything recoverable in an issue thread, pull request description, or commit message survives a sealed container.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

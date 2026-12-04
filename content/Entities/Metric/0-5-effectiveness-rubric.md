@@ -2,6 +2,8 @@
 title: "0-5 effectiveness rubric"
 ---
 
+The 0-5 effectiveness rubric is a metric that DAT uses to score the top-1 result from each retriever with an LLM.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

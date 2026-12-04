@@ -2,6 +2,8 @@
 title: "Bounded agentic plan"
 ---
 
+A bounded agentic plan is a routing target for ambiguous multi-part questions, with the human acting as reviewer.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

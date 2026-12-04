@@ -2,7 +2,7 @@
 title: "dbt-llm-evals"
 ---
 
-dbt-llm-evals is a warehouse-native dbt package that evaluates LLM outputs inside the data warehouse with an LLM-as-a-Judge framework and drift monitoring.
+dbt-llm-evals is a warehouse-native dbt package that evaluates LLM outputs inside the data warehouse with an LLM-as-a-Judge framework and drift monitoring. It auto-creates and versions baselines, sets pass/warn thresholds, and alerts on score drift using a stddev threshold over a recent lookback window, with zero external API calls.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

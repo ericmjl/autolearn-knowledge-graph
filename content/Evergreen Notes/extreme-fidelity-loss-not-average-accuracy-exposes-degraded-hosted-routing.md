@@ -32,3 +32,16 @@ The sampled routing note supplies the other half: the served-backend trail is a 
 ## How it relates
 
 - Extends [[a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie|A routing audit trail must be re-verified or it reports a lie]]: Note A builds on Note B’s re-verification discipline and adds a new tail-focused fidelity mechanism.
+
+## Entities mentioned
+
+- [[Entities/Method/black-box-audit|black-box audit]] (Method)
+- [[Entities/Tool/ventor-qtest|Ventor-QTest]] (Tool)
+- [[Entities/Dataset/gpqa-diamond|GPQA-Diamond]] (Dataset)
+- [[Entities/Dataset/terminal-bench|Terminal-Bench]] (Dataset)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/afl|AFL]] (Metric)
+- [[Entities/Metric/coarsened-kl-statistic|coarsened-KL statistic]] (Metric)
+- [[Entities/Metric/efl|EFL]] (Metric)
+- [[Entities/Metric/pass-rate|pass rate]] (Metric)
+- [[Entities/Metric/reference-centered-surprisal-statistic|reference-centered-surprisal statistic]] (Metric)

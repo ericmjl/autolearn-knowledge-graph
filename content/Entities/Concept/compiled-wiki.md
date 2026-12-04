@@ -2,6 +2,8 @@
 title: "Compiled wiki"
 ---
 
+A compiled wiki is a wiki that needs a lifecycle; without one it fills with plausible noise because every page is treated as equally true, so stale claims, weak evidence, and old contradictions pile up.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

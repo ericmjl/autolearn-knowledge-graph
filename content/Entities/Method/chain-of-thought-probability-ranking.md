@@ -2,6 +2,8 @@
 title: "chain-of-thought probability ranking"
 ---
 
+Chain-of-thought probability ranking is a method that, without an external evidence check, lets the most persuasively framed argument win.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

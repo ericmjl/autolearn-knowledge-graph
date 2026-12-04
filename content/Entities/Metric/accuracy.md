@@ -2,21 +2,29 @@
 title: "accuracy"
 ---
 
-Accuracy is a measure used to score how well an output, judge, or configuration performs, reported as a percentage such as 86% accuracy.
+Accuracy is a measure of how well a system, judge, or configuration performs, reported as a percentage or score across tasks and outputs.
 
 **Type:** Metric  
-**Mentioned in:** 4 notes
+**Mentioned in:** 8 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/capability-dependent-judge-leniency-calls-for-calibrated-multi-judge-ensembles|Capability-dependent judge leniency calls for calibrated multi-judge ensembles]] — "Static unweighted majority voting already lifts accuracy 5-14 points"
 - [[Evergreen Notes/cost-per-accepted-unit-not-per-token-is-the-number-to-manage|Cost per accepted unit, not per token, is the number to manage]] — "frontier-only cost $11.45 at 86% accuracy"
 - [[Evergreen Notes/costly-per-call-judges-should-escalate-only-miscalibrated-cases|Costly per-call judges should escalate only miscalibrated cases]] — "reached 98.8% accuracy"
+- [[Evergreen Notes/escalation-thresholds-come-from-measured-error-rates-per-score-band|Escalation thresholds come from measured error rates per score band]] — "reaching 98.8% accuracy on an easy set"
+- [[Evergreen Notes/eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation|Eval baselines need a re-baseline cadence matched to the domain, not a one-time validation]] — "A model whose accuracy quietly erodes still returns plausible outputs"
+- [[Evergreen Notes/eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier|Eval-driven model routing keeps agents on the cost-accuracy frontier]] — "which lowers accuracy while raising cost"
+- [[Evergreen Notes/extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing|Extreme fidelity loss, not average accuracy, exposes degraded hosted routing]] — "GPQA-Diamond accuracy"
 - [[Source Notes/notes-on-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt|Notes on: GitHub - paradime-io/dbt-llm-evals: The warehouse-native LLM evaluation package for dbt™ - monitor AI quality without data egress]] — "scores across criteria such as accuracy, relevance, tone, completeness and consistency"
 
 ## Relations
 
+- measures [[Entities/Method/cheap-calibrated-decision-model|Cheap calibrated decision model]] — "a cheap calibrated decision model routes only the uncertain band to a frontier judge, reaching 98.8% accuracy on an easy set" ([[Evergreen Notes/escalation-thresholds-come-from-measured-error-rates-per-score-band|Escalation thresholds come from measured error rates per score band]])
 - measures [[Entities/Tool/claude-opus-5.5|Claude Opus 5.5]] — "sending only cases where Jev's probability sat between 30% and 90% to Claude Opus 5.5 reached 98.8% accuracy" ([[Evergreen Notes/costly-per-call-judges-should-escalate-only-miscalibrated-cases|Costly per-call judges should escalate only miscalibrated cases]])
+- measures [[Entities/Dataset/gpqa-diamond|GPQA-Diamond]] — "GPQA-Diamond accuracy" ([[Evergreen Notes/extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing|Extreme fidelity loss, not average accuracy, exposes degraded hosted routing]])
+- measures [[Entities/Tool/jev|Jev]] — "reaching 98.8% accuracy on an easy set at $0.88 per 1,000 profiles with Jev, versus 89.1% for Jev alone" ([[Evergreen Notes/escalation-thresholds-come-from-measured-error-rates-per-score-band|Escalation thresholds come from measured error rates per score band]])
+- measures [[Entities/Tool/opus|Opus]] — "reaching 98.8% accuracy on an easy set at $0.88 per 1,000 profiles with Jev, versus 89.1% for Jev alone and 95.1% for Opus alone" ([[Evergreen Notes/escalation-thresholds-come-from-measured-error-rates-per-score-band|Escalation thresholds come from measured error rates per score band]])
 - measures [[Entities/Method/static-unweighted-majority-voting|static unweighted majority voting]] — "Static unweighted majority voting already lifts accuracy 5-14 points" ([[Evergreen Notes/capability-dependent-judge-leniency-calls-for-calibrated-multi-judge-ensembles|Capability-dependent judge leniency calls for calibrated multi-judge ensembles]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

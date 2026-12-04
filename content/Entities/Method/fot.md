@@ -2,6 +2,8 @@
 title: "FoT"
 ---
 
+FoT is a reasoning method that grows a forest of parallel reasoning trees rather than deepening one tree, using sparse activation, dynamic self-correction and consensus-guided expert decision.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

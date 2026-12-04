@@ -2,6 +2,8 @@
 title: "budget-matched baselines"
 ---
 
+Budget-matched baselines are comparison baselines matched for budget, used to judge whether multi-agent gains are visible rather than just variance reduction from repeated sampling.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "artifact-only baseline"
 ---
 
+An artifact-only baseline is a baseline against which a near-ceiling gate score is audited before it is trusted.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

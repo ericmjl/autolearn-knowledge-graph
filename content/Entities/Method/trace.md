@@ -2,6 +2,8 @@
 title: "TRACE"
 ---
 
+TRACE is a method for multi-turn agentic loops that models each thought-action-observation step as a node and allocates budget to prompt roots and turn-level prefixes.
+
 **Type:** Method  
 **Also called:** traces  
 **Mentioned in:** 2 notes

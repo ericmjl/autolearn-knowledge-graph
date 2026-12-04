@@ -2,6 +2,8 @@
 title: "Containment depth"
 ---
 
+Containment depth is a property that should track how hostile the agent's code is, because no classifier survives a kernel it trusts.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

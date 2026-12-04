@@ -2,13 +2,14 @@
 title: "Google"
 ---
 
-Google is an organization behind chain-of-thought prompting research and one of the labs using encrypted reasoning-model blocks.
+Google is an organization whose reasoning models use the same architectural compromise as Anthropic and OpenAI: the full chain of thought is encrypted in an opaque AEAD blob returned to the client and re-submitted in later requests.
 
 **Type:** Organization  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
+- [[Evergreen Notes/flaky-test-substrate-poisons-agent-loops-quarantine-and-attribution-precede-the-loop|Flaky test substrate poisons agent loops; quarantine and attribution precede the loop]] — "Google reported about 1.5% of test runs flaky touching nearly 16% of tests, with 84% of retried failures turning out to be flakes"
 - [[Evergreen Notes/multi-path-reasoning-extends-chain-of-thought-to-planning|Multi-path reasoning extends chain-of-thought to planning]] — "Wei et al., Google, 2022"
 - [[Source Notes/notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen|Notes on: AI Security Incident Case: Encrypted Reasoning Blocks of Proprietary LLMs Can Be Stolen via Cross-Model Replay - NSFOCUS]] — "Anthropic, OpenAI, and Google all use the same architectural compromise for reasoning models"
 

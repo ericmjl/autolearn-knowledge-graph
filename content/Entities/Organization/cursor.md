@@ -1,0 +1,16 @@
+---
+title: "Cursor"
+---
+
+**Type:** Organization  
+**Mentioned in:** 1 note
+
+## Notes that mention it
+
+- [[Evergreen Notes/flaky-test-substrate-poisons-agent-loops-quarantine-and-attribution-precede-the-loop|Flaky test substrate poisons agent loops; quarantine and attribution precede the loop]] — "Cursor's benchmark study found agents doing exactly that."
+
+## Relations
+
+No verified relations yet.
+
+Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

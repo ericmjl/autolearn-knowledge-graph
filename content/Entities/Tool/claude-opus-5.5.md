@@ -2,6 +2,8 @@
 title: "Claude Opus 5.5"
 ---
 
+Claude Opus 5.5 is a model used in harness and judge experiments: it adopted the model-driven API in only 4% of tasks at a 32K budget and served as a frontier judge for escalated cases.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

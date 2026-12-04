@@ -2,6 +2,8 @@
 title: "CNI/networking overhead"
 ---
 
+CNI/networking overhead is an operational cost in microVM fleets, up to 263% startup latency at ~400 parallel starts, that helps decide whether sub-second cold starts hold.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

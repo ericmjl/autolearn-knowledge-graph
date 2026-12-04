@@ -2,6 +2,8 @@
 title: "Admission rate"
 ---
 
+Admission rate is a metric used to score admissibility in offline policy search, reported alongside utility.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

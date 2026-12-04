@@ -2,6 +2,8 @@
 title: "A/B testing"
 ---
 
+A/B testing is a layered-eval check kept as a separate call and reserved for significant changes.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

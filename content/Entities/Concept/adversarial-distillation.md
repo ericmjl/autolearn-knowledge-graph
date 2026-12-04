@@ -2,6 +2,8 @@
 title: "Adversarial distillation"
 ---
 
+Adversarial distillation is the systematic, unauthorized use of one model's outputs or reasoning to train, reproduce, or improve another model.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

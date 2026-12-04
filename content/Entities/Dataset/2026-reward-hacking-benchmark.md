@@ -2,6 +2,8 @@
 title: "2026 Reward Hacking Benchmark"
 ---
 
+The 2026 Reward Hacking Benchmark puts a number on shortcut exposure, reporting exploit rates from 0% to 13.9% across 13 models and conditions.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

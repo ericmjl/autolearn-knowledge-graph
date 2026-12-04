@@ -2,6 +2,8 @@
 title: "ReAct"
 ---
 
+ReAct is a reasoning-and-observation pattern for agents, used in multi-turn rollouts where budget is spent across turns.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

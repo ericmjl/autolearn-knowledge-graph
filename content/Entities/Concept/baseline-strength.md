@@ -2,6 +2,8 @@
 title: "baseline strength"
 ---
 
+Baseline strength is the property of a baseline that decides whether a multi-agent effect is visible.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "application audit log"
 ---
 
+The application audit log is a record that fires the state change and names the agent, the delegating user, and the time; it captures what changed but not the reasoning.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

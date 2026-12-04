@@ -2,6 +2,8 @@
 title: "bulk trace extraction"
 ---
 
+Bulk trace extraction is the decoding of many reasoning traces with weak models as decryption oracles, costing roughly USD 720 per 10,000 traces and letting attackers bypass anti-distillation protections without attacking the strong model directly.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

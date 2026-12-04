@@ -2,6 +2,8 @@
 title: "comprehension deficit"
 ---
 
+A comprehension deficit is the drop in understanding produced by full delegation, reported as roughly a 17 percentage-point deficit with junior developers.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

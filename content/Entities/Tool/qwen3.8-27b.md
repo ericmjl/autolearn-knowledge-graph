@@ -2,6 +2,8 @@
 title: "Qwen3.8-27B"
 ---
 
+Qwen3.8-27B is a model used in benchmark comparisons and serving-cost measurements.
+
 **Type:** Tool  
 **Also called:** Qwen3.6-27B  
 **Mentioned in:** 2 notes

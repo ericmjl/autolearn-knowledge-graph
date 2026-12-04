@@ -25,3 +25,18 @@ Tian Pan argues that an LLM product's quality dashboard sags after launch even t
 - **Eval sets go stale from user habituation, not the calendar.** A carefully curated suite can sit at 95% green while production degrades, because it tests a dialect nobody speaks anymore; the fix is a refresh loop that samples production traces, auto-curates interesting ones (high disagreement, negative feedback, novel clusters), annotates them, folds them in and retires cases that no longer match live traffic clusters.
 - **Refresh cadence should track user-base turnover.** High-growth products with weekly new cohorts need monthly refresh as a floor; stable enterprise deployments with the same 500 seats may refresh quarterly, but a stable base habituates faster, so compression metrics must be watched. Semantic drift, the gap between the frozen launch-era eval and the refreshed one, is itself a clean measurement of drift.
 - **Treat the surviving traffic as the product's real job description.** After the novelty cliff, re-tune prompts and re-weight evals toward the workload that survives; launch is the start of distribution shift, not the end of development.
+
+## Entities mentioned
+
+- [[Entities/Concept/clustered-embeddings|clustered embeddings]] (Concept)
+- [[Entities/Concept/metric-decay|metric decay]] (Concept)
+- [[Entities/Concept/production-traces|production traces]] (Concept)
+- [[Entities/Concept/semantic-drift|semantic drift]] (Concept)
+- [[Entities/Concept/user-drift|user drift]] (Concept)
+- [[Entities/Method/refresh-loop|refresh loop]] (Method)
+- [[Entities/Tool/copilot|Copilot]] (Tool)
+- [[Entities/Metric/jensen-shannon-divergence|Jensen-Shannon divergence]] (Metric)
+- [[Entities/Metric/prompt-length|prompt length]] (Metric)
+- [[Entities/Metric/wasserstein-distance|Wasserstein distance]] (Metric)
+- [[Entities/Organization/microsoft|Microsoft]] (Organization)
+- [[Entities/Person/tian-pan|Tian Pan]] (Person)

@@ -2,6 +2,8 @@
 title: "baseline examples"
 ---
 
+Baseline examples are examples of good outputs that a judge model compares AI-generated output against when scoring.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

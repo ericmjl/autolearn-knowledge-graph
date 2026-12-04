@@ -2,36 +2,46 @@
 title: "Tool entities"
 ---
 
-112 Tool entities extracted from the wiki's notes. Sorted by how many notes mention them.
+124 Tool entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
-- [[Entities/Tool/gpt-4o|GPT-4o]] (5)
-- [[Entities/Tool/claude-code|Claude Code]] (4)
-- [[Entities/Tool/mcp|MCP]] (3): MCP is a protocol through which agents discover capabilities and through which models receive relevant code, docs, constraints and pitfalls.
-- [[Entities/Tool/claude-opus-5.5|Claude Opus 5.5]] (2)
+- [[Entities/Tool/claude-code|Claude Code]] (5): Claude Code is a tool whose harness behavior includes recreating deleted files, sending its own compaction summaries, using a hybrid CLAUDE.md plus glob/grep retrieval pattern, and reading strictAllowlist only from user or managed settings.
+- [[Entities/Tool/gpt-4o|GPT-4o]] (5): GPT-4o is a model used in evaluations and benchmarks, including pairwise vulnerability accuracy, Code Contest, GSM8K and HaluBench.
+- [[Entities/Tool/jev|Jev]] (3)
+- [[Entities/Tool/mcp|MCP]] (3): MCP is a protocol through which agents discover capabilities and through which models are fed relevant code, docs, constraints, and pitfalls.
+- [[Entities/Tool/claude-opus-5.5|Claude Opus 5.5]] (2): Claude Opus 5.5 is a model used in harness and judge experiments: it adopted the model-driven API in only 4% of tasks at a 32K budget and served as a frontier judge for escalated cases.
 - [[Entities/Tool/codex|Codex]] (2)
-- [[Entities/Tool/codex-cli|Codex CLI]] (2): Codex CLI is a command-line tool whose default compaction summarizes the whole context in one pass at a 200,000-token threshold.
+- [[Entities/Tool/codex-cli|Codex CLI]] (2): Codex CLI is a command-line tool that compacts context with a static threshold; its default 200,000-token threshold summarizes the whole context in one pass.
 - [[Entities/Tool/dbt-llm-evals|dbt-llm-evals]] (2): dbt-llm-evals is a warehouse-native dbt package that evaluates LLM outputs inside the data warehouse with an LLM-as-a-Judge framework and drift monitoring.
-- [[Entities/Tool/gvisor|gVisor]] (2): gVisor is a sandbox used for LLM-generated code, in a containment ladder alongside containers and microVMs.
+- [[Entities/Tool/frontier-judge|Frontier judge]] (2)
+- [[Entities/Tool/gpt-5.6-luna|GPT-5.6 Luna]] (2)
+- [[Entities/Tool/gvisor|gVisor]] (2): gVisor is a sandbox tool used for LLM-generated code, sitting between containers for trusted code and Firecracker microVMs for hostile binaries.
 - [[Entities/Tool/kimi|Kimi]] (2)
-- [[Entities/Tool/llama-3.3-70b|Llama 3.3 70B]] (2)
-- [[Entities/Tool/llm-monitor|LLM monitor]] (2)
-- [[Entities/Tool/openhands|OpenHands]] (2)
-- [[Entities/Tool/qwen-3-8b|Qwen 3 8B]] (2)
-- [[Entities/Tool/qwen3.8-27b|Qwen3.8-27B]] (2)
+- [[Entities/Tool/llama-3.3-70b|Llama 3.3 70B]] (2): Llama 3.3 70B is a model, also called Llama-3.1-70B, used in fine-tuning and LLM-as-a-judge evaluations where its rank shifts across benchmarks.
+- [[Entities/Tool/llm-monitor|LLM monitor]] (2): An LLM monitor is a monitoring tool that flags reward-hacking exploits from an agent's reasoning trace, catching exploits that actions alone would not reveal.
+- [[Entities/Tool/openhands|OpenHands]] (2): OpenHands is a tool that documents a warm sandbox pool: pre-initialized sandboxes (default 3) with dependencies pre-installed and conversations late-bound, so users wait only for conversation start.
+- [[Entities/Tool/opus|Opus]] (2)
+- [[Entities/Tool/opus-4.7|Opus 4.7]] (2)
+- [[Entities/Tool/qwen-3-8b|Qwen 3 8B]] (2): Qwen 3 8B is a model evaluated in UCoE and JudgeBench.
+- [[Entities/Tool/qwen3.8-27b|Qwen3.8-27B]] (2): Qwen3.8-27B is a model used in benchmark comparisons and serving-cost measurements.
 - [[Entities/Tool/wiki-update|/wiki-update]] (1)
 - [[Entities/Tool/14b-open-model|14B open model]] (1)
-- [[Entities/Tool/agentic-verifier-qwen3-4b|Agentic-Verifier-Qwen3-4B]] (1)
+- [[Entities/Tool/4.6-models|4.6 models]] (1)
+- [[Entities/Tool/4b-verifier|4B verifier]] (1)
+- [[Entities/Tool/agentic-verifier-qwen3-4b|Agentic-Verifier-Qwen3-4B]] (1): Agentic-Verifier-Qwen3-4B is a 4B verifier that reaches 79.0% on MATH500.
 - [[Entities/Tool/amazon-ec2|Amazon EC2]] (1)
-- [[Entities/Tool/anthropic-on-demand-compaction|Anthropic on-demand compaction]] (1)
+- [[Entities/Tool/anthropic-on-demand-compaction|Anthropic on-demand compaction]] (1): Anthropic on-demand compaction is a provider-native API that stays opaque state the server cannot inspect and that a client can replay from any prior request.
 - [[Entities/Tool/antigravity|Antigravity]] (1)
-- [[Entities/Tool/application-audit-log|application audit log]] (1)
-- [[Entities/Tool/bigquery-vertex-ai|BigQuery Vertex AI]] (1)
+- [[Entities/Tool/application-audit-log|application audit log]] (1): The application audit log is a record that fires the state change and names the agent, the delegating user, and the time; it captures what changed but not the reasoning.
+- [[Entities/Tool/bigquery-vertex-ai|BigQuery Vertex AI]] (1): BigQuery Vertex AI is a warehouse-native AI function used to evaluate AI-generated content inside the data warehouse.
 - [[Entities/Tool/chatbot|chatbot]] (1)
 - [[Entities/Tool/claude|Claude]] (1)
+- [[Entities/Tool/claude-haiku-4.5|Claude Haiku 4.5]] (1)
 - [[Entities/Tool/claude-sonnet-4.5|Claude Sonnet-4.5]] (1)
 - [[Entities/Tool/claude.md|CLAUDE.md]] (1)
 - [[Entities/Tool/codex-5.6-sol|Codex 5.6 Sol]] (1)
-- [[Entities/Tool/connector-library|Connector Library]] (1)
+- [[Entities/Tool/codex-cloud|Codex cloud]] (1): Codex cloud is an agent environment that blocks the agent phase but still runs setup scripts with unrestricted internet access.
+- [[Entities/Tool/connector-library|Connector Library]] (1): Connector Library is Harvey's library, rebuilt around an MCP Policy Engine that enforces runtime controls beyond initial connector review.
+- [[Entities/Tool/copilot|Copilot]] (1)
 - [[Entities/Tool/cross-encoder|cross-encoder]] (1)
 - [[Entities/Tool/databricks-ai-functions|Databricks AI Functions]] (1)
 - [[Entities/Tool/dataset-health-dashboard|dataset health dashboard]] (1)
@@ -42,6 +52,7 @@ title: "Tool entities"
 - [[Entities/Tool/deepseek-v3.2|DeepSeek-V3.2]] (1)
 - [[Entities/Tool/docker|Docker]] (1)
 - [[Entities/Tool/drift-dashboard|drift dashboard]] (1)
+- [[Entities/Tool/egress-monitoring|egress monitoring]] (1)
 - [[Entities/Tool/ephemeral-runner|ephemeral runner]] (1)
 - [[Entities/Tool/fable-5-med|Fable 5 med]] (1)
 - [[Entities/Tool/firecracker-microvms|Firecracker microVMs]] (1)
@@ -49,6 +60,8 @@ title: "Tool entities"
 - [[Entities/Tool/gemini-3.1-pro|Gemini 3.1 Pro]] (1)
 - [[Entities/Tool/gemini-cli|Gemini CLI]] (1)
 - [[Entities/Tool/gemini-robotics-er-1.6|Gemini Robotics ER-1.6]] (1)
+- [[Entities/Tool/git|git]] (1)
+- [[Entities/Tool/github-token|GitHub token]] (1)
 - [[Entities/Tool/gitingest|gitingest]] (1)
 - [[Entities/Tool/glob|glob]] (1)
 - [[Entities/Tool/gpt-4|GPT-4]] (1)
@@ -56,7 +69,6 @@ title: "Tool entities"
 - [[Entities/Tool/gpt-4o-mini|GPT-4o-mini]] (1)
 - [[Entities/Tool/gpt-5|GPT-5]] (1)
 - [[Entities/Tool/gpt-5.5|GPT-5.5]] (1)
-- [[Entities/Tool/gpt-5.6-luna|GPT-5.6 Luna]] (1)
 - [[Entities/Tool/gpt-6-astra|GPT-6 Astra]] (1)
 - [[Entities/Tool/gpt-6.1-sol|GPT-6.1 Sol]] (1)
 - [[Entities/Tool/grep|grep]] (1)
@@ -64,7 +76,6 @@ title: "Tool entities"
 - [[Entities/Tool/incalmo|Incalmo]] (1)
 - [[Entities/Tool/index.md|Index.md]] (1)
 - [[Entities/Tool/inf-orm-llama3.1-70b|INF-ORM-Llama3.1-70B]] (1)
-- [[Entities/Tool/jev|Jev]] (1)
 - [[Entities/Tool/kata-containers|Kata Containers]] (1)
 - [[Entities/Tool/kimi-k3|Kimi K3]] (1)
 - [[Entities/Tool/kimi-k2|Kimi-K2]] (1)
@@ -79,6 +90,7 @@ title: "Tool entities"
 - [[Entities/Tool/metagpt|MetaGPT]] (1)
 - [[Entities/Tool/microvm-sandboxes|microVM sandboxes]] (1)
 - [[Entities/Tool/mistral-7b|Mistral-7B]] (1)
+- [[Entities/Tool/mk0r|mk0r]] (1)
 - [[Entities/Tool/mlflow|MLflow]] (1)
 - [[Entities/Tool/moby-docker|Moby/Docker]] (1)
 - [[Entities/Tool/model-context-protocol|Model Context Protocol]] (1)
@@ -91,9 +103,7 @@ title: "Tool entities"
 - [[Entities/Tool/openhands-saas|OpenHands SaaS]] (1)
 - [[Entities/Tool/openrouter|OpenRouter]] (1)
 - [[Entities/Tool/opentelemetry|OpenTelemetry]] (1)
-- [[Entities/Tool/opus|Opus]] (1)
 - [[Entities/Tool/opus-4.6|Opus 4.6]] (1)
-- [[Entities/Tool/opus-4.7|Opus 4.7]] (1)
 - [[Entities/Tool/opus-4.8|Opus 4.8]] (1)
 - [[Entities/Tool/predictive-model|predictive model]] (1)
 - [[Entities/Tool/proprioceptive-dashboard|Proprioceptive Dashboard]] (1)
@@ -101,6 +111,7 @@ title: "Tool entities"
 - [[Entities/Tool/qwen2.5-7b|Qwen2.5-7B]] (1)
 - [[Entities/Tool/qwen3|Qwen3]] (1)
 - [[Entities/Tool/qwen3-14b|Qwen3-14B]] (1)
+- [[Entities/Tool/qwen3.5-4b|Qwen3.5-4B]] (1)
 - [[Entities/Tool/qwq|QwQ]] (1)
 - [[Entities/Tool/rawharness|RawHarness]] (1)
 - [[Entities/Tool/rego-policies|Rego policies]] (1)
@@ -114,5 +125,6 @@ title: "Tool entities"
 - [[Entities/Tool/strands-agents-faithfulnessevaluator|Strands Agents FaithfulnessEvaluator]] (1)
 - [[Entities/Tool/trio|Trio]] (1)
 - [[Entities/Tool/trio-library|Trio library]] (1)
+- [[Entities/Tool/ventor-qtest|Ventor-QTest]] (1)
 - [[Entities/Tool/wiki-knowledge-compiler|wiki-knowledge-compiler]] (1)
 - [[Entities/Tool/wikipedia|Wikipedia]] (1)

@@ -2,6 +2,8 @@
 title: "Qwen 3 8B"
 ---
 
+Qwen 3 8B is a model evaluated in UCoE and JudgeBench.
+
 **Type:** Tool  
 **Also called:** Qwen3-8B  
 **Mentioned in:** 2 notes

@@ -27,3 +27,17 @@ Design for the second month, not the first week. Treat compression as a complime
 ## What this builds on
 
 - [[a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic|A calibrated judge needs a golden set that refreshes with production traffic]]
+
+## Entities mentioned
+
+- [[Entities/Concept/eval-set|eval set]] (Concept)
+- [[Entities/Concept/golden-set|golden set]] (Concept)
+- [[Entities/Concept/metric-decay|metric decay]] (Concept)
+- [[Entities/Concept/novelty-cliff|novelty cliff]] (Concept)
+- [[Entities/Concept/system-drift|system drift]] (Concept)
+- [[Entities/Concept/user-drift|user drift]] (Concept)
+- [[Entities/Metric/jensen-shannon-divergence|Jensen-Shannon divergence]] (Metric)
+- [[Entities/Metric/prompt-length|prompt length]] (Metric)
+- [[Entities/Metric/wasserstein-distance|Wasserstein distance]] (Metric)
+- [[Entities/Paper/your-users-drift-while-your-model-stands-still|Your Users Drift While Your Model Stands Still]] (Paper)
+- [[Entities/Organization/tianpan.co|TianPan.co]] (Organization)

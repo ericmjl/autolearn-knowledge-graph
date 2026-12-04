@@ -2,6 +2,8 @@
 title: "conditional behaviors"
 ---
 
+Conditional behaviors are the weak point in behavioral self-awareness: backdoored models recognize a backdoor's presence and distinguish real triggers from fake ones in multiple-choice settings, but free-form elicitation of the trigger fails without reversal-augmented training.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

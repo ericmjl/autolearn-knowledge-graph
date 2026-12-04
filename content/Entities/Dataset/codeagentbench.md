@@ -2,6 +2,8 @@
 title: "CodeAgentBench"
 ---
 
+CodeAgentBench is a manually curated benchmark of five Python projects with 101 samples, used to measure repo-level task performance.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

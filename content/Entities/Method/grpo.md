@@ -2,6 +2,8 @@
 title: "GRPO"
 ---
 
+GRPO is a training method used after rejection sampling fine-tuning and in memory-aware training with trajectory splitting and step-level credit masks.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

@@ -2,6 +2,8 @@
 title: "RAG"
 ---
 
+RAG is a retrieval approach that pulls external documents and re-incorporates them on every question, deferring synthesis to query time instead of building a persistent compiled wiki.
+
 **Type:** Concept  
 **Mentioned in:** 3 notes
 

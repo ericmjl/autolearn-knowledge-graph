@@ -2,8 +2,6 @@
 title: "Faye"
 ---
 
-Faye is a person who argues that agentic coding is a trap, showing token costs rising while employee costs stay fixed.
-
 **Type:** Person  
 **Mentioned in:** 2 notes
 

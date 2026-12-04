@@ -30,3 +30,18 @@ Start with a baseline file in version control, re-establish it on a cadence matc
 ## How it relates
 
 - Extends [[eval-graders-should-turn-scores-into-a-baseline-decision-not-a-headline|Eval graders should turn scores into a baseline decision, not a headline]]: Note A builds on Note B’s baseline/decision rule and adds the domain-matched re-baseline cadence and drift mechanism.
+
+## Entities mentioned
+
+- [[Entities/Concept/baseline-trust|Baseline trust]] (Concept)
+- [[Entities/Concept/concept-drift|Concept drift]] (Concept)
+- [[Entities/Concept/continuous-evaluation|Continuous evaluation]] (Concept)
+- [[Entities/Concept/data-drift|Data drift]] (Concept)
+- [[Entities/Concept/drift|drift]] (Concept)
+- [[Entities/Concept/eval-baseline|Eval baseline]] (Concept)
+- [[Entities/Concept/feature-drift|Feature drift]] (Concept)
+- [[Entities/Concept/one-time-validation|One-time validation]] (Concept)
+- [[Entities/Concept/re-baseline-cadence|Re-baseline cadence]] (Concept)
+- [[Entities/Method/champion-challenger-shadow-runs|Champion-challenger shadow runs]] (Method)
+- [[Entities/Method/scheduled-re-baseline|Scheduled re-baseline]] (Method)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)

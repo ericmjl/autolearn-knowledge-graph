@@ -2,6 +2,8 @@
 title: "audit"
 ---
 
+An audit is a mechanical check of task instructions, graders, and source records, verifying each check by running the examples yourself.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

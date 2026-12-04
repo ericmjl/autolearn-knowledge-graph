@@ -36,3 +36,9 @@ Seal every repository handed to an agent benchmark the same way: reset to the ba
 ## Referenced by
 
 - Extended by [[contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model|Contamination can come from the prompt itself, not only from the harness around the model]]: A keeps the harness-side leakage point and adds a new task-side/prompt-side contamination channel.
+
+## Entities mentioned
+
+- [[Entities/Concept/pass-1|pass@1]] (Concept)
+- [[Entities/Tool/opus-4.7|Opus 4.7]] (Tool)
+- [[Entities/Dataset/claw-swe-bench|Claw-SWE-Bench]] (Dataset)

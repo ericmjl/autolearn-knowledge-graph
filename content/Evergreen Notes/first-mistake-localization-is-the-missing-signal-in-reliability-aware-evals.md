@@ -36,3 +36,17 @@ Add a first-mistake or process-level check to the reliability suite, report it n
 ## Referenced by
 
 - Extended by [[subtle-and-spread-first-mistakes-remain-the-hardest-error-to-localize|Subtle and spread first mistakes remain the hardest error to localize]]: A builds on B’s first-mistake localization framing by adding the harder subtle/spread-error case and a claim-centric auditing mechanism.
+
+## Entities mentioned
+
+- [[Entities/Concept/end-state-scoring|end-state scoring]] (Concept)
+- [[Entities/Concept/failure-localization|failure localization]] (Concept)
+- [[Entities/Concept/first-mistake-localization|First-mistake localization]] (Concept)
+- [[Entities/Concept/reliability-aware-evals|reliability-aware evals]] (Concept)
+- [[Entities/Tool/4b-verifier|4B verifier]] (Tool)
+- [[Entities/Tool/frontier-judge|Frontier judge]] (Tool)
+- [[Entities/Dataset/human-labeled-first-mistake-annotations|human-labeled first-mistake annotations]] (Dataset)
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)
+- [[Entities/Dataset/terminal-bench-2.0|Terminal-Bench 2.0]] (Dataset)
+- [[Entities/Metric/pass-k|pass@k]] (Metric)
+- [[Entities/Paper/traverse|Traverse]] (Paper)

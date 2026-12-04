@@ -2,7 +2,7 @@
 title: "context signals"
 ---
 
-Context signals are the tokens and signals that determine what to select for a prompt; the notes argue they outrank raw context size.
+Context signals are the tokens or signals that determine what an agent keeps in context; which tokens you select outranks how many you fit.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

@@ -30,3 +30,16 @@ What this rules out is convergence of two tempting shortcuts: adding another ret
 ## How it relates
 
 - Extends [[repeated-paired-trials-beat-single-run-release-gates|Repeated paired trials beat single-run release gates]]: A builds on B’s paired-trial design and adds the fresh state-bound receipt/evidence-binding layer.
+
+## Entities mentioned
+
+- [[Entities/Concept/fresh-state-bound-receipts|Fresh state-bound receipts]] (Concept)
+- [[Entities/Concept/green-tests|green tests]] (Concept)
+- [[Entities/Concept/near-compute-a3-contrast|Near-compute A3 contrast]] (Concept)
+- [[Entities/Concept/one-green-test-run|one green test run]] (Concept)
+- [[Entities/Concept/receipt|receipt]] (Concept)
+- [[Entities/Concept/release-gate|Release gate]] (Concept)
+- [[Entities/Method/compute-budgeted-naive-loop|compute-budgeted naive loop]] (Method)
+- [[Entities/Method/gated-review|Gated review (A4)]] (Method)
+- [[Entities/Method/paired-trials|paired trials]] (Method)
+- [[Entities/Metric/visible-pass-hidden-fail-amplification|visible-pass/hidden-fail amplification]] (Metric)

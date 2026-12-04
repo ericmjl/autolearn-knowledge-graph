@@ -113,6 +113,7 @@
 - [[notes-on-your-static-evals-are-lying-to-you-the-llm-production-drift-problem-codexical|Your Static Evals Are Lying to You: The LLM Production Drift Problem — Codexical]]
 - [[notes-on-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt|GitHub - paradime-io/dbt-llm-evals: The warehouse-native LLM evaluation package for dbt™ - monitor AI quality without data egress]]
 - [[notes-on-your-users-drift-while-your-model-stands-still-tianpan-co|Your Users Drift While Your Model Stands Still - TianPan.co]]
+- [[notes-on-llm-agent-evals-graders-metrics-and-release-gates|LLM Agent Evals: Graders, Metrics, and Release Gates]]
 
 ## Notes
 

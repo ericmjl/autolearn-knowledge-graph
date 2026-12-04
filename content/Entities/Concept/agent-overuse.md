@@ -2,6 +2,8 @@
 title: "Agent overuse"
 ---
 
+Agent overuse is a compounding organizational risk, not merely a personal skill problem: the same delegation that speeds output weakens the human judgment needed to supervise it and reshapes trust, skills, and social connection.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

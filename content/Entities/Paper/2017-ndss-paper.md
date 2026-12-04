@@ -2,6 +2,8 @@
 title: "2017 NDSS paper"
 ---
 
+A 2017 NDSS paper is a paper that built a cache covert channel between two Amazon EC2 VMs fast enough to carry SSH.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

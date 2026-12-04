@@ -2,6 +2,8 @@
 title: "Adaptive interleaving"
 ---
 
+Adaptive interleaving is a method that interleaves reasoning and retrieval, beating static chain-of-thought on tasks that demand iterative, context-dependent discrimination.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

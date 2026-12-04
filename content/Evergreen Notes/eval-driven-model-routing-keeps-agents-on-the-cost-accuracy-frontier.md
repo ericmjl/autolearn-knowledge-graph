@@ -33,3 +33,17 @@ Build the eval suite first: the verifiers need the production workload's tasks, 
 
 - Extends [[optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone|Optimize agent cost and accuracy jointly, not accuracy alone]]: Note A builds on Note B's joint cost/accuracy framing by adding the eval suite as the decision layer and concrete routing strategies.
 - Extends [[eval-suites-stay-honest-when-production-failures-feed-back-into-them|Eval suites stay honest when production failures feed back into them]]: Note B builds on the eval-suite idea and adds a new scope: routing/model-selection decisions judged against that suite for cost-accuracy.
+
+## Entities mentioned
+
+- [[Entities/Concept/cost-accuracy-frontier|cost-accuracy frontier]] (Concept)
+- [[Entities/Concept/evaluation-suite|evaluation suite]] (Concept)
+- [[Entities/Concept/leaderboard-score|leaderboard score]] (Concept)
+- [[Entities/Concept/production-workload|production workload]] (Concept)
+- [[Entities/Method/dynamic-delegation|dynamic delegation]] (Method)
+- [[Entities/Method/query-classification|query classification]] (Method)
+- [[Entities/Method/static-selection|static selection]] (Method)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/cost|cost]] (Metric)
+- [[Entities/Paper/model-routing-as-an-eval-problem|Model Routing as an Eval Problem]] (Paper)
+- [[Entities/Organization/mercor-enterprise|Mercor Enterprise]] (Organization)

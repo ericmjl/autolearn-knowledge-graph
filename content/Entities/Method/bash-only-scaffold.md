@@ -2,6 +2,8 @@
 title: "bash-only scaffold"
 ---
 
+A bash-only scaffold is a minimal tool harness in which the agent interacts roughly twice as often as with a str_replace_editor, because the specialized editor anchors the agent to a learned pattern.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

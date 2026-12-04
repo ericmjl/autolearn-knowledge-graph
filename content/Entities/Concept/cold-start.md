@@ -2,6 +2,8 @@
 title: "cold start"
 ---
 
+A cold start is the sandbox start path that costs conversation start plus warm-up, as opposed to a warm start, which only costs conversation start.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

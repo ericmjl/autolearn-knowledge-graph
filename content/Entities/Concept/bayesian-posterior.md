@@ -2,6 +2,8 @@
 title: "Bayesian posterior"
 ---
 
+A Bayesian posterior is the model of a score distribution that AB-MCTS uses to support Thompson Sampling for choosing whether to go wider or deeper.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

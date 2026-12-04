@@ -2,6 +2,8 @@
 title: "access or reinforcement"
 ---
 
+Access or reinforcement resets the clock for retention decay.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

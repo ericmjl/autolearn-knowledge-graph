@@ -2,6 +2,8 @@
 title: "supervision paradox"
 ---
 
+The supervision paradox is the tension where delegation to agents speeds output but weakens the human judgment needed to supervise it.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

@@ -34,3 +34,15 @@ Start with a last_verified timestamp, an owner, and a staleness threshold for ev
 
 - Extends [[claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context|Claim-level faithfulness is the actionable check that a grounded model used its context]]: A explicitly takes the grounding/faithfulness framing and adds a temporal freshness layer that those checks cannot see.
 - Extends [[compiled-wiki-trades-per-query-retrieval-for-persistent-knowledge|Compiled wiki trades per-query retrieval for persistent knowledge]]: Note A builds directly on Note B's compiled-wiki framing and adds a new governance/freshness condition and mechanism that the wiki's lint pass cannot provide.
+
+## Entities mentioned
+
+- [[Entities/Concept/claim-level-faithfulness|Claim-level faithfulness]] (Concept)
+- [[Entities/Concept/freshness|Freshness]] (Concept)
+- [[Entities/Concept/grounding|grounding]] (Concept)
+- [[Entities/Concept/wiki|Wiki]] (Concept)
+- [[Entities/Method/lint-pass|Lint pass]] (Method)
+- [[Entities/Method/per-query-rag-retrieval|Per-query RAG retrieval]] (Method)
+- [[Entities/Metric/corpus-drift|Corpus drift]] (Metric)
+- [[Entities/Metric/coverage-drift|Coverage drift]] (Metric)
+- [[Entities/Metric/stale-retrieval-rate|Stale retrieval rate]] (Metric)

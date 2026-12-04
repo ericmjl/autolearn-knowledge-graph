@@ -1,0 +1,16 @@
+---
+title: "mk0r"
+---
+
+**Type:** Tool  
+**Mentioned in:** 1 note
+
+## Notes that mention it
+
+- [[Evergreen Notes/focused-agents-hold-together-through-artifacts-not-prose|Focused agents hold together through artifacts, not prose]] — "mk0r writes the contract into its source: one Claude Code subprocess per session, one git tree at /app, one commit per turn via commitTurn in src/core/e2b.ts:1759 that runs git add -A, commit -q -m, and rev-parse HEAD"
+
+## Relations
+
+No verified relations yet.
+
+Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

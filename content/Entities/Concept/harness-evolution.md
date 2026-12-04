@@ -2,15 +2,16 @@
 title: "harness evolution"
 ---
 
-Harness evolution is the process of improving a harness, gated by held-out evaluation while layered checks only guide it.
+Harness evolution is the evolution of a harness that must gate the holdout tasks and the verifier before the loop starts; held-out evaluation gates it, while layered checks only guide it.
 
 **Type:** Concept  
 **Also called:** harness-evolution  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/a-fixed-verifier-goes-stale-as-the-harness-evolves|A fixed verifier goes stale as the harness evolves]] — "a harness-evolution system must gate two surfaces before the loop starts"
+- [[Evergreen Notes/evolved-harnesses-transfer-to-compact-agents-when-the-state-they-encode-is-frozen-not|Evolved harnesses transfer to compact agents when the state they encode is frozen, not just the model]] — "Harness evolution produces gains that survive distillation and planner swaps"
 - [[Evergreen Notes/held-out-evaluation-gates-harness-evolution-layered-checks-only-guide-it|Held-out evaluation gates harness evolution, layered checks only guide it]] — "Held-out evaluation gates harness evolution, layered checks only guide it"
 
 ## Relations

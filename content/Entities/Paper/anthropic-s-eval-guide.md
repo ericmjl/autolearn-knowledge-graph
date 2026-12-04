@@ -2,6 +2,8 @@
 title: "Anthropic's eval guide"
 ---
 
+Anthropic's eval guide is a source note that lays out two eval roles: capability evals start at a low pass rate on tasks the agent struggles with, regression evals demand nearly 100% pass rates, and high-pass capability evals graduate into continuously run regression suites.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

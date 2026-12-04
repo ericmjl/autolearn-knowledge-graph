@@ -3,11 +3,12 @@ title: "Microsoft"
 ---
 
 **Type:** Organization  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/a-failure-mode-taxonomy-is-a-living-threat-modeling-tool-not-a-static-checklist|A failure-mode taxonomy is a living threat-modeling tool, not a static checklist]] — "Microsoft's v1.0 taxonomy for agentic AI was forward-looking"
+- [[Source Notes/notes-on-your-users-drift-while-your-model-stands-still-tianpan-co|Notes on: Your Users Drift While Your Model Stands Still - TianPan.co]] — "Microsoft observed Copilot feature interactions drop roughly 64% over nine weeks"
 
 ## Relations
 

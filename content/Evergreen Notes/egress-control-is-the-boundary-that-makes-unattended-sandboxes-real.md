@@ -26,3 +26,13 @@ Unattended agent sandboxes fail without egress controls. A container hides the f
 ## How it relates
 
 - Extends [[safety-classifiers-fail-unattended-agents-need-a-real-sandbox|Safety classifiers fail; unattended agents need a real sandbox]]: Note A builds on Note B's classifier-failure/containment argument and adds egress control as the concrete boundary mechanism.
+
+## Entities mentioned
+
+- [[Entities/Concept/classifiers|classifiers]] (Concept)
+- [[Entities/Concept/egress-control|egress control]] (Concept)
+- [[Entities/Concept/unattended-agent-sandboxes|unattended agent sandboxes]] (Concept)
+- [[Entities/Method/default-deny-domain-filtering|default-deny domain filtering]] (Method)
+- [[Entities/Method/managed-proxy-routes|managed-proxy routes]] (Method)
+- [[Entities/Method/static-egress-ips|static egress IPs]] (Method)
+- [[Entities/Organization/blaxel|Blaxel]] (Organization)

@@ -2,6 +2,8 @@
 title: "47% drop-off"
 ---
 
+A 47% drop-off is the reported decline in debugging skills in an Anthropic study.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

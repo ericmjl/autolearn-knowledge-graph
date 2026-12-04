@@ -2,6 +2,8 @@
 title: "AReaL-boba-106k"
 ---
 
+AReaL-boba-106k is a dataset of questions used to sample k=8 solutions for filtering and training.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

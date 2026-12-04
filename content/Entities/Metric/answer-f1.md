@@ -2,6 +2,8 @@
 title: "answer F1"
 ---
 
+Answer F1 is a metric used to score answers.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "baselines"
 ---
 
-Baselines are reference values used to compare behavior over time and catch slow drift that a deploy-time gate can miss; eval tooling auto-creates and versions them from sample outputs.
+Baselines are reference values used to compare behavior over time and catch slow drift that a deploy-time gate can miss; they can be auto-created from sample outputs and versioned.
 
 **Type:** Concept  
 **Also called:** baseline  

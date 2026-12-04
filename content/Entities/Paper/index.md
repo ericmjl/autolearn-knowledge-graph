@@ -2,28 +2,32 @@
 title: "Paper entities"
 ---
 
-33 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
+41 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
-- [[Entities/Paper/2017-ndss-paper|2017 NDSS paper]] (1)
-- [[Entities/Paper/agentic-coding-is-a-trap|Agentic Coding is a Trap]] (1)
+- [[Entities/Paper/2017-ndss-paper|2017 NDSS paper]] (1): A 2017 NDSS paper is a paper that built a cache covert channel between two Amazon EC2 VMs fast enough to carry SSH.
+- [[Entities/Paper/2026-agent-drift-paper|2026 Agent Drift paper]] (1)
+- [[Entities/Paper/agent-drift|Agent Drift]] (1)
+- [[Entities/Paper/agentic-coding-is-a-trap|Agentic Coding is a Trap]] (1): Lars Faye's paper argues that skills can atrophy and dissipate within months, citing a 47% drop-off in debugging skills, and that replacing direct code work with review truncates juniors' learning.
 - [[Entities/Paper/agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever|Agentic RAG Needs a Search Budget: Stop Letting Retrieval Loop Forever]] (1)
-- [[Entities/Paper/agentv-rl|AgentV-RL]] (1)
-- [[Entities/Paper/ai-security-incident-case|AI Security Incident Case]] (1)
-- [[Entities/Paper/anthropic-rct|Anthropic RCT]] (1)
+- [[Entities/Paper/agentv-rl|AgentV-RL]] (1): AgentV-RL is a paper that reframes reward modeling as a multi-turn, tool-augmented deliberative process, pairing a forward agent with a backward agent and distilling that bidirectional behavior into a single model.
+- [[Entities/Paper/ai-security-incident-case|AI Security Incident Case]] (1): An AI Security Incident Case is a paper about encrypted reasoning blocks of proprietary LLMs being stolen via cross-model replay.
+- [[Entities/Paper/anthropic-rct|Anthropic RCT]] (1): The Anthropic RCT is a randomized controlled trial of 52 junior Python developers learning a new Trio library, showing that delegation removes the error-encounter loop and scores 50% vs 67% on quizzes, with the largest gaps on debugging questions.
 - [[Entities/Paper/anthropic-study|Anthropic study]] (1)
-- [[Entities/Paper/anthropic-s-eval-guide|Anthropic's eval guide]] (1)
-- [[Entities/Paper/august-10-2026-paper|August 10, 2026 paper]] (1)
+- [[Entities/Paper/anthropic-s-eval-guide|Anthropic's eval guide]] (1): Anthropic's eval guide is a source note that lays out two eval roles: capability evals start at a low pass rate on tasks the agent struggles with, regression evals demand nearly 100% pass rates, and high-pass capability evals graduate into continuously run regression suites.
+- [[Entities/Paper/august-10-2026-paper|August 10, 2026 paper]] (1): A paper by MATS Research, ELLIS Institute Tübingen, and the Max Planck Institute for Intelligent Systems showing that Anthropic, OpenAI and Google use the same architectural compromise for reasoning models: the full chain of thought is encrypted in an opaque AEAD blob.
 - [[Entities/Paper/before-the-tool-call-deterministic-pre-action-authorization-for-autonomous-ai-agents|Before the Tool Call: Deterministic Pre-Action Authorization for Autonomous AI Agents]] (1)
 - [[Entities/Paper/camel|CaMeL]] (1)
-- [[Entities/Paper/chain-of-thought-prompting-elicits-reasoning-in-large-language-models|Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)]] (1)
-- [[Entities/Paper/codeagent|CodeAgent]] (1)
+- [[Entities/Paper/chain-of-thought-prompting-elicits-reasoning-in-large-language-models|Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)]] (1): Chain-of-Thought Prompting Elicits Reasoning in Large Language Models is a paper showing that generating a chain of thought significantly improves large language models on arithmetic, commonsense, and symbolic reasoning, with reasoning emerging naturally in sufficiently large models and strong GSM8K results.
+- [[Entities/Paper/codeagent|CodeAgent]] (1): CodeAgent is a paper that reports nine leading LLMs show declining performance on repo-level tasks compared with simpler standalone-code settings.
 - [[Entities/Paper/etdi|ETDI]] (1)
 - [[Entities/Paper/gauge|GAUGE]] (1)
 - [[Entities/Paper/how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic-coding-tasks|How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks]] (1)
 - [[Entities/Paper/how-to-evaluate-rag-faithfulness-with-llm-as-a-judge---langfuse|How to evaluate RAG faithfulness with LLM-as-a-judge - Langfuse]] (1)
 - [[Entities/Paper/metr-and-redwood-investigation|METR and Redwood investigation]] (1)
 - [[Entities/Paper/metr-trial|METR trial]] (1)
+- [[Entities/Paper/model-routing-as-an-eval-problem|Model Routing as an Eval Problem]] (1)
 - [[Entities/Paper/october-2026-report|October 2026 report]] (1)
+- [[Entities/Paper/openrouter-guide|OpenRouter guide]] (1)
 - [[Entities/Paper/pace-synthesis|PACE synthesis]] (1)
 - [[Entities/Paper/path-dependence-under-adaptive-ai-delegation|Path Dependence under Adaptive AI Delegation]] (1)
 - [[Entities/Paper/proctor-field-report|PROCTOR field report]] (1)
@@ -31,9 +35,13 @@ title: "Paper entities"
 - [[Entities/Paper/qd-for-rag|QD-for-RAG]] (1)
 - [[Entities/Paper/reliability-without-validity|Reliability without Validity]] (1)
 - [[Entities/Paper/reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models-across-agreement-consistency-and-bias|Reliability without Validity: A Systematic, Large-Scale Evaluation of LLM-as-a-Judge Models Across Agreement, Consistency, and Bias]] (1)
+- [[Entities/Paper/sentinelagent|SentinelAgent]] (1)
 - [[Entities/Paper/software-agent|Software agent]] (1)
 - [[Entities/Paper/sondera|Sondera]] (1)
+- [[Entities/Paper/traverse|Traverse]] (1)
 - [[Entities/Paper/tree-of-thoughts-deliberate-problem-solving-with-large-language-models|Tree of Thoughts: Deliberate Problem Solving with Large Language Models]] (1)
 - [[Entities/Paper/trust-or-escalate|Trust or Escalate]] (1)
 - [[Entities/Paper/updating-the-taxonomy-of-failure-modes-in-agentic-ai-systems|Updating the taxonomy of failure modes in agentic AI systems]] (1)
+- [[Entities/Paper/what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous-results|What we learned evaluating an LLM classifier and a code parser against their previous results]] (1)
 - [[Entities/Paper/workos-study|WorkOS study]] (1)
+- [[Entities/Paper/your-users-drift-while-your-model-stands-still|Your Users Drift While Your Model Stands Still]] (1)

@@ -2,43 +2,57 @@
 title: "Metric entities"
 ---
 
-77 Metric entities extracted from the wiki's notes. Sorted by how many notes mention them.
+99 Metric entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
-- [[Entities/Metric/accuracy|accuracy]] (4): Accuracy is a measure used to score how well an output, judge, or configuration performs, reported as a percentage such as 86% accuracy.
-- [[Entities/Metric/auroc|AUROC]] (3): AUROC (AUC) is a measure used to score discrimination, reported as a value such as 0.99 or 0.72.
-- [[Entities/Metric/pass-k|pass@k]] (3)
-- [[Entities/Metric/cohen-s-d|Cohen's d]] (2): Cohen's d is a metric used to quantify the size of a performance gap, such as the 17% quiz gap (50% vs 67%, Cohen's d=0.738).
-- [[Entities/Metric/cohen-s-kappa|Cohen's kappa]] (2): Cohen's kappa is a chance-corrected agreement metric reported alongside exact match for LLM judges.
-- [[Entities/Metric/exact-match|exact match]] (2): Exact match is a metric used to score outputs or judge agreement; it can overstate chance-corrected agreement relative to kappa.
-- [[Entities/Metric/0-5-effectiveness-rubric|0-5 effectiveness rubric]] (1)
-- [[Entities/Metric/1-10-judge-scale|1-10 judge scale]] (1)
-- [[Entities/Metric/47-drop-off|47% drop-off]] (1)
-- [[Entities/Metric/67-cost-swing|67% cost swing]] (1)
-- [[Entities/Metric/admission-rate|Admission rate]] (1)
+- [[Entities/Metric/accuracy|accuracy]] (8): Accuracy is a measure of how well a system, judge, or configuration performs, reported as a percentage or score across tasks and outputs.
+- [[Entities/Metric/pass-k|pass@k]] (4): pass@k is a metric for task success in evals; it scores a task that succeeded by rigid plan execution the same as one that adapted to what was found.
+- [[Entities/Metric/auroc|AUROC]] (3): AUROC (AUC) is a metric used to score discrimination, such as a scorer's nominal AUC, a backend verification score, or confidence discrimination.
+- [[Entities/Metric/pass-rate|pass rate]] (3)
+- [[Entities/Metric/cohen-s-d|Cohen's d]] (2): Cohen's d is a metric used to quantify the size of a score gap, reported alongside percentage differences such as 50% vs 67%.
+- [[Entities/Metric/cohen-s-kappa|Cohen's kappa]] (2): Cohen's kappa is a metric used to chance-correct agreement and to report alongside exact match when validating judges.
+- [[Entities/Metric/exact-match|exact match]] (2): Exact match is a metric used to score outputs and judge agreement.
+- [[Entities/Metric/jensen-shannon-divergence|Jensen-Shannon divergence]] (2): Jensen-Shannon divergence is a metric used to compare distributions of clustered embeddings, such as a stable baseline window of production prompts against the current window.
+- [[Entities/Metric/prompt-length|prompt length]] (2): Prompt length is a cheap proxy tracked per returning-user cohort.
+- [[Entities/Metric/wasserstein-distance|Wasserstein distance]] (2): Wasserstein distance is a metric used to compare distributions, such as clustered embeddings of a stable baseline window and the current window of production prompts.
+- [[Entities/Metric/0-5-effectiveness-rubric|0-5 effectiveness rubric]] (1): The 0-5 effectiveness rubric is a metric that DAT uses to score the top-1 result from each retriever with an LLM.
+- [[Entities/Metric/1-10-judge-scale|1-10 judge scale]] (1): The 1-10 judge scale is a scoring scale used for explicit pass/warn thresholds, with pass at 7 and warn at 5.
+- [[Entities/Metric/47-drop-off|47% drop-off]] (1): A 47% drop-off is the reported decline in debugging skills in an Anthropic study.
+- [[Entities/Metric/67-cost-swing|67% cost swing]] (1): The 67% cost swing is a benchmark cost measure showing how much cost varies across five runs; it highlights escalation frequency as the sharpest line in the budget.
+- [[Entities/Metric/admission-rate|Admission rate]] (1): Admission rate is a metric used to score admissibility in offline policy search, reported alongside utility.
+- [[Entities/Metric/afl|AFL]] (1)
+- [[Entities/Metric/agent-stability-index|Agent Stability Index]] (1)
 - [[Entities/Metric/aggregate-span-f1|aggregate span F1]] (1)
 - [[Entities/Metric/ambiguity-detection|ambiguity detection]] (1)
-- [[Entities/Metric/answer-f1|answer F1]] (1)
+- [[Entities/Metric/answer-f1|answer F1]] (1): Answer F1 is a metric used to score answers.
 - [[Entities/Metric/auditor-agreement|auditor agreement]] (1)
-- [[Entities/Metric/average-pass-rate|average pass rate]] (1)
+- [[Entities/Metric/average-pass-rate|average pass rate]] (1): Average pass rate is an aggregate metric that hides the difference between an agent that passes every time and one that passes only sometimes.
 - [[Entities/Metric/beta|beta]] (1)
+- [[Entities/Metric/coarsened-kl-statistic|coarsened-KL statistic]] (1)
 - [[Entities/Metric/comprehension|comprehension]] (1)
-- [[Entities/Metric/comprehension-deficit|comprehension deficit]] (1)
+- [[Entities/Metric/comprehension-deficit|comprehension deficit]] (1): A comprehension deficit is the drop in understanding produced by full delegation, reported as roughly a 17 percentage-point deficit with junior developers.
 - [[Entities/Metric/compression|compression]] (1)
+- [[Entities/Metric/constraint-violation-share|constraint-violation share]] (1)
+- [[Entities/Metric/corpus-drift|Corpus drift]] (1)
+- [[Entities/Metric/cost|cost]] (1)
 - [[Entities/Metric/cost-per-accepted-result|cost per accepted result]] (1)
 - [[Entities/Metric/cost-per-accepted-unit|cost per accepted unit]] (1)
 - [[Entities/Metric/cost-per-token|cost per token]] (1)
+- [[Entities/Metric/coverage-drift|Coverage drift]] (1)
 - [[Entities/Metric/critical-path-cost|critical-path cost]] (1)
 - [[Entities/Metric/cs4|CS4]] (1)
 - [[Entities/Metric/delta_bs|Delta_BS]] (1)
 - [[Entities/Metric/driving-capacity|driving capacity]] (1)
+- [[Entities/Metric/efl|EFL]] (1)
 - [[Entities/Metric/empty-evaluation-rate|empty-evaluation rate]] (1)
 - [[Entities/Metric/entailment|entailment]] (1)
+- [[Entities/Metric/error-rate|Error rate]] (1)
 - [[Entities/Metric/evidential-utility|evidential utility]] (1)
 - [[Entities/Metric/exact-match-agreement|exact-match agreement]] (1)
 - [[Entities/Metric/exploit-rates|exploit rates]] (1)
 - [[Entities/Metric/exposure|Exposure]] (1)
 - [[Entities/Metric/f1|F1]] (1)
 - [[Entities/Metric/f1-score|F1 score]] (1)
+- [[Entities/Metric/f2|F2]] (1)
 - [[Entities/Metric/faithfulness-score|faithfulness score]] (1)
 - [[Entities/Metric/false-pass-rate|false-pass rate]] (1)
 - [[Entities/Metric/first-error-accuracy|first-error accuracy]] (1)
@@ -60,13 +74,15 @@ title: "Metric entities"
 - [[Entities/Metric/p95|p95]] (1)
 - [[Entities/Metric/pacc|pAcc]] (1)
 - [[Entities/Metric/pairwise-accuracy|Pairwise accuracy]] (1)
-- [[Entities/Metric/pass-rate|pass rate]] (1)
 - [[Entities/Metric/peak|peak]] (1)
 - [[Entities/Metric/per-question-lift|per-question lift]] (1)
+- [[Entities/Metric/perplexity|Perplexity]] (1)
 - [[Entities/Metric/pi|pi]] (1)
 - [[Entities/Metric/precision|precision]] (1)
 - [[Entities/Metric/precision-1|Precision@1]] (1)
 - [[Entities/Metric/preference|preference]] (1)
+- [[Entities/Metric/reference-centered-surprisal-statistic|reference-centered-surprisal statistic]] (1)
+- [[Entities/Metric/refusal-detection-accuracy|refusal-detection accuracy]] (1)
 - [[Entities/Metric/regression-tolerance|regression tolerance]] (1)
 - [[Entities/Metric/resolve|resolve]] (1)
 - [[Entities/Metric/resolve-rate|resolve rate]] (1)
@@ -76,8 +92,14 @@ title: "Metric entities"
 - [[Entities/Metric/social-engineering-success-rate|social-engineering success rate]] (1)
 - [[Entities/Metric/spearman|Spearman]] (1)
 - [[Entities/Metric/speed|speed]] (1)
+- [[Entities/Metric/stale-retrieval-rate|Stale retrieval rate]] (1)
+- [[Entities/Metric/strict-success|strict success]] (1)
+- [[Entities/Metric/supported-claim-ratio|Supported-claim ratio]] (1)
 - [[Entities/Metric/target-hit-rate|target-hit rate]] (1)
 - [[Entities/Metric/total-token-usage|total token usage]] (1)
 - [[Entities/Metric/true-positive-rate|true positive rate]] (1)
 - [[Entities/Metric/unsafe-f1|unsafe-F1]] (1)
+- [[Entities/Metric/unsupported-claim-localization|Unsupported-claim localization]] (1)
+- [[Entities/Metric/unsupported-claim-rate|Unsupported-claim rate]] (1)
 - [[Entities/Metric/utility|Utility]] (1)
+- [[Entities/Metric/visible-pass-hidden-fail-amplification|visible-pass/hidden-fail amplification]] (1)

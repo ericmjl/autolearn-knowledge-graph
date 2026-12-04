@@ -2,7 +2,7 @@
 title: "agentic spend"
 ---
 
-Agentic spend is the engineered cost of an agent owning a bounded task end to end, managed as cost per accepted unit of work rather than token volume.
+Agentic spend is the cost of an agent's work, managed as cost per accepted unit of work rather than token volume, including model calls, routing, failed runs, review time and rework.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

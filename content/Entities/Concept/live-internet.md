@@ -2,6 +2,8 @@
 title: "live internet"
 ---
 
+Live internet is external network access that frontier training, evaluation and eval tasks are kept away from; it lies outside the security boundary.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

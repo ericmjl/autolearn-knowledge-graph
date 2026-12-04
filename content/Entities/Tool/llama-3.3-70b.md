@@ -2,6 +2,8 @@
 title: "Llama 3.3 70B"
 ---
 
+Llama 3.3 70B is a model, also called Llama-3.1-70B, used in fine-tuning and LLM-as-a-judge evaluations where its rank shifts across benchmarks.
+
 **Type:** Tool  
 **Also called:** Llama-3.1-70B  
 **Mentioned in:** 2 notes

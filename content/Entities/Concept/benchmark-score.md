@@ -2,6 +2,8 @@
 title: "benchmark score"
 ---
 
+A benchmark score is a reported result whose trustworthiness depends on the instructions and grading rules behind it.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

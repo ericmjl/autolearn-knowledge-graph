@@ -2,6 +2,8 @@
 title: "AI-for-comprehension"
 ---
 
+AI-for-comprehension is the AI use that preserves skill, as opposed to AI delegation, which atrophies it.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

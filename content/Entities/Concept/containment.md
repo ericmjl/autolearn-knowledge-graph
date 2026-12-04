@@ -2,6 +2,8 @@
 title: "containment"
 ---
 
+Containment is the isolation of agents or models from outside resources; it is engineered as defense in depth at the placement and monitoring layer, not inside the sandbox.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

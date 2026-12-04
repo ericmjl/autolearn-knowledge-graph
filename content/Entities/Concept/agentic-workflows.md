@@ -2,7 +2,7 @@
 title: "agentic workflows"
 ---
 
-Agentic workflows are agent-and-workflow setups that trade latency and token cost for better task performance, burning 10 to 50 times more tokens per task than a chatbot.
+Agentic workflows are orchestrated agent setups that trade latency and token cost for better task performance.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

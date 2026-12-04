@@ -2,6 +2,8 @@
 title: "calibrated weighted majority voting"
 ---
 
+Calibrated weighted majority voting is a method that weights judges by online estimates of their false-positive and false-negative rates, so a judge prone to false positives is down-weighted when it votes "correct".
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

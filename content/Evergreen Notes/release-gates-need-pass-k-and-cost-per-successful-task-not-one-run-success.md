@@ -2,26 +2,29 @@
 type: "evergreen"
 title: "Release gates need Pass^k and cost per successful task, not one-run success"
 created_at: "2026-12-01T10:01:48Z"
-updated_at: "2026-12-01T10:01:48Z"
-inputs: ["notes-on-your-agent-aced-the-task-will-it-do-it-again", "sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest"]
-provenance_urls: ["https://huggingface.co/blog/ibm-research/altk-evolve-consistency", "https://levystreet.com/engineering/ai-agent-evaluations/", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
+updated_at: "2026-12-04T19:06:03Z"
+inputs: ["notes-on-your-agent-aced-the-task-will-it-do-it-again", "sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest", "notes-on-llm-agent-evals-graders-metrics-and-release-gates"]
+provenance_urls: ["https://huggingface.co/blog/ibm-research/altk-evolve-consistency", "https://levystreet.com/engineering/ai-agent-evaluations/", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502", "https://igor-ya.com/posts/llm-agent-evals-production-framework/"]
 refutation_status: "untested"
-answers_questions: ["What does pass^k consistency and cost per successful task mean in practice for choosing a release gate?"]
+answers_questions: ["What does pass^k consistency and cost per successful task mean in practice for choosing a release gate?", "How do teams pick k and the cost budget for Pass^k release gates on hard tasks?"]
 links: [{"to": "sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest", "rel": "extends", "why": "A builds on B’s real-case/sealed-holdout gate by adding the Pass^k consistency mechanism, the consistency-gap headline, and the diagnostic loop."}]
 created: "2026-12-01T10:01:48Z"
 date: "2026-12-01"
 ---
 Agent synthesis
 
-A release gate should require Pass^k consistency alongside Mean@k success rate and a cost-per-successful-task budget, because a single-run pass rate hides exactly the unreliability a user meets on the second identical request. The mechanism comes from two directions that only hold together. The sealed-holdouts note says a real-case suite reports cost per successful task and rejects two-point moves as noise at 50 tasks; the ALTK-Evolve source adds the quantitative reason one-run rates cannot hold a gate: a ReAct agent on AppWorld GPT-4.1 averages 77.4% (Mean@5) yet passes all five runs for only 53.0% of tasks, a consistency gap that reaches 30 points on hard tasks. Pass^k is the pessimistic mirror of pass@k, the fraction of tasks where all k runs succeed, and it widens with difficulty precisely where the release risk concentrates.
+A release gate should read Pass^k as a statistical estimate, not as a fixed number: k sets the consistency target, and the trial budget decides whether the estimate is trustworthy. The sampled gate note draws the two-axis structure it needs: Mean@k and cost per successful task for affordability, Pass^k (k=3 minimum, k=5 for hard-tier tasks) for reliability, and the consistency gap itself as the headline. The new source adds how to set k and spend the budget: Igor Yakushev allocates trials by criticality, 1-3 trials per task in the per-commit smoke suite and 5-10 trials on critical scenarios in the nightly run and before release, with extra trials added wherever a metric sits within its error of a gate threshold. The math is binomial: five trials on one task with a true 0.8 pass rate give roughly 18 points of error, while 40 tasks with 5 trials each give 200 observations and about three points of suite-average error. A gate that passes a metric sitting inside that error bar is a coin flip, and the fix is extra trials on the contested tasks, not a bigger model.
 
-The two notes together make the gate operational: a gate that only sees one-run success looks strong on easy tasks and silent on hard ones, where the same prompt can flip on a near-tied decision. Greedy decoding and fixed seeds do not fix this, because they govern how a distribution becomes a token, not the distribution itself; only a flat decision point changed by platform nudges, compounded across dozens of steps, produces it. The diagnosis is cheap: one extra call per recorded decision step, sampling k=5 completions by default, no logits and no ground truth needed, and the flagged steps convert into consistency guidelines that halved the gap (24.4pp to 12.0pp same-task, with similar-scenario transfer of +13.0pp and mean accuracy preserved).
+The synthesis goes past either input alone. The sampled note treats k as a tier choice and the diagnostic loop as the mechanical fix; the new source shows that k is a budget allocation problem. Halving an interval requires four times more runs, so precision is always expensive, and a team that wants a hard answer on hard tasks must spend more where the uncertainty concentrates. Weighing two agent versions deserves the same care: the new source recommends paired comparison on identical tasks and fixtures, because the per-pair delta has lower variance than the difference of two independent means and needs noticeably fewer runs for the same conclusion. That is the operational form of the sampled note's claim that two-point moves are noise at 50 tasks.
 
-The synthesis is a two-axis gate: Mean@k and cost per successful task for affordability, Pass^k (k=3 minimum, k=5 for hard-tier tasks) for reliability, plus the consistency gap itself as the headline number. A gate that passes Mean@k but with a closing gap is not a release pass; it is a lucky rehearsal. Keep the suite versioned and run it on every prompt, tool or model change, and treat any new improvement as noise until two or more adjacent runs clear the bar. Do not reach for a bigger model first: consistency is orthogonal to capability, and the fix that survives both axes is the diagnostic loop of find-the-flip-prone-step, generate-the-guideline, re-run.
+The economics side is one formula from both inputs. Cost per successful task collects LLM, tools, infrastructure, and human review in the numerator and divides by successful tasks in the denominator, so the same ledger holds the price gap and the verification cost. A red reliability gate or a red cost gate blocks the promote, and the reliability side is where an under-budgeted trial set hides: a cheap run with 2 trials can pass a gate and still report a pass^3 that is mostly noise.
+
+Set k per task tier, spend trials by criticality, and re-run on exactly the tasks that sit at the threshold before trusting the number. Pair versions on identical fixtures rather than comparing independent means. The gate should fail loudly when the evidence cannot settle it, not quietly when the budget is thin.
 
 ## Where it comes from
 
 - [[notes-on-your-agent-aced-the-task-will-it-do-it-again|Your Agent Aced the Task. Will It Do It Again?]]
+- [[notes-on-llm-agent-evals-graders-metrics-and-release-gates|LLM Agent Evals: Graders, Metrics, and Release Gates]]
 
 ## What this builds on
 

@@ -2,6 +2,8 @@
 title: "capability-dependent leniency"
 ---
 
+Capability-dependent leniency is a property of judges in which they accept wrong answers from stronger examinees more readily, so a judge that scores accurately overall can still over-credit frontier models and single-judge gating becomes unreliable.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

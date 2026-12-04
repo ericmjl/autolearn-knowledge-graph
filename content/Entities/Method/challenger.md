@@ -2,6 +2,8 @@
 title: "Challenger"
 ---
 
+Challenger is the CHASE component that searches executable protocol transforms to maximize gain destruction, looking for changes that preserve the tasks while cutting the updated harness's gain over the initial harness.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

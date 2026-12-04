@@ -2,6 +2,8 @@
 title: "conceptual inquiry"
 ---
 
+Conceptual inquiry is a high-scoring mode in an interaction typology, with n=7 and average scores of 65% or higher.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

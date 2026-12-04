@@ -2,6 +2,8 @@
 title: "code-level provenance checks"
 ---
 
+Code-level provenance checks catch laundered compaction summaries that prompt rules and harness hygiene cannot, by checking message origin in code rather than relying on in-band text labels.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

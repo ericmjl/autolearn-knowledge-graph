@@ -2,6 +2,8 @@
 title: "LLM monitor"
 ---
 
+An LLM monitor is a monitoring tool that flags reward-hacking exploits from an agent's reasoning trace, catching exploits that actions alone would not reveal.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

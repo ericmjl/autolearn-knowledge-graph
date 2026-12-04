@@ -2,6 +2,8 @@
 title: "claim decomposition"
 ---
 
+Claim decomposition is a method that splits an answer into atomic factual statements, labels each as supported or unsupported by the retrieved context, and scores the share of supported claims.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

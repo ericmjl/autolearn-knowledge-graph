@@ -2,6 +2,8 @@
 title: "AI delegation"
 ---
 
+AI delegation is a low-scoring mode of AI use that means minimal independent thinking.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

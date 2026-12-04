@@ -2,6 +2,8 @@
 title: "2WikiMultiHopQA"
 ---
 
+2WikiMultiHopQA is a multi-hop question-answering dataset used to evaluate entailment and retrieval on multi-hop questions.
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

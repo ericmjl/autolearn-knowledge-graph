@@ -2,6 +2,8 @@
 title: "Claim-ledger auditing"
 ---
 
+Claim-ledger auditing is a method for auditing multi-agent trajectories: build a claim ledger across the delegation boundary, grade each report's evidential contribution, and gate downstream use or training credit on that grade rather than on the final answer.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

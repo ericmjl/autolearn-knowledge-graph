@@ -2,7 +2,7 @@
 title: "exact match"
 ---
 
-Exact match is a metric used to score outputs or judge agreement; it can overstate chance-corrected agreement relative to kappa.
+Exact match is a metric used to score outputs and judge agreement. It can slide even when pass rate stays high, and it overstates chance-corrected judge agreement by 33-41 points.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

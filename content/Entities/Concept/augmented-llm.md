@@ -2,6 +2,8 @@
 title: "augmented LLM"
 ---
 
+An augmented LLM is the foundational building block for tailored agent capabilities: a model fed relevant code, docs, constraints and pitfalls through a well-documented interface.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

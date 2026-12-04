@@ -35,3 +35,13 @@ Treat reasoning traces as untrusted data to verify, not as trusted or hidden sta
 - Extended by [[provider-patches-close-the-replay-path-but-leave-old-transcripts-behind|Provider patches close the replay path but leave old transcripts behind]]: A builds on B's replayable-trace claim by adding the patch/retention/structural-fix scope.
 - Extended by [[shared-key-reasoning-blocks-turn-weak-siblings-into-decryption-oracles|Shared-key reasoning blocks turn weak siblings into decryption oracles]]: A keeps B's core replay/shared-key claim and adds new scope: cost, PII/credential recovery, and harmful-content replay.
 - Extended by [[vendor-reasoning-trace-fixes-leave-the-weakness-class-open|Vendor reasoning-trace fixes leave the weakness class open]]: A builds on B’s replay/trust-gap mechanism and adds the compaction-smuggling channel and operational details.
+
+## Entities mentioned
+
+- [[Entities/Concept/encrypted-reasoning-traces|encrypted reasoning traces]] (Concept)
+- [[Entities/Concept/encrypted-track|encrypted track]] (Concept)
+- [[Entities/Concept/hidden-chain-of-thought|hidden chain-of-thought]] (Concept)
+- [[Entities/Method/prompt-injection|prompt-injection]] (Method)
+- [[Entities/Method/thinking-copy-tags|thinking-copy tags]] (Method)
+- [[Entities/Tool/4.6-models|4.6 models]] (Tool)
+- [[Entities/Tool/claude-haiku-4.5|Claude Haiku 4.5]] (Tool)

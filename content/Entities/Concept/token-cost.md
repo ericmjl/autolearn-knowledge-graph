@@ -2,6 +2,8 @@
 title: "token cost"
 ---
 
+Token cost is the token-spending expense of agentic workflows; it fluctuates and rises, and agents often underestimate it before execution.
+
 **Type:** Concept  
 **Also called:** token costs  
 **Mentioned in:** 2 notes

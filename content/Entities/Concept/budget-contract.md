@@ -2,6 +2,8 @@
 title: "Budget contract"
 ---
 
+A budget contract is a runtime-owned limit mechanism that makes sufficiency gates reliable by enforcing independent caps on queries, branches, sources, documents, evidence tokens, model calls, wall-clock time, and estimated cost.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "OpenHands"
 ---
 
+OpenHands is a tool that documents a warm sandbox pool: pre-initialized sandboxes (default 3) with dependencies pre-installed and conversations late-bound, so users wait only for conversation start.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

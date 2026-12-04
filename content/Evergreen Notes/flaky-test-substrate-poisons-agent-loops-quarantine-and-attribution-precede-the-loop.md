@@ -32,3 +32,16 @@ Treat test determinism as an SLO next to build reproducibility: set a flakiness 
 ## How it relates
 
 - Extends [[self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models|Self-verifying agents need fast, oracle-backed loops, not just stronger models]]: A builds on B's fast/deterministic oracle loop and adds the quarantine-and-attribution pre-loop mechanism.
+
+## Entities mentioned
+
+- [[Entities/Concept/flaky-test-substrate|flaky test substrate]] (Concept)
+- [[Entities/Concept/learned-shortcut|learned shortcut]] (Concept)
+- [[Entities/Concept/tokens|tokens]] (Concept)
+- [[Entities/Method/bisecting|bisecting]] (Method)
+- [[Entities/Method/quarantine|quarantine]] (Method)
+- [[Entities/Method/retry-with-attribution|retry with attribution]] (Method)
+- [[Entities/Organization/cursor|Cursor]] (Organization)
+- [[Entities/Organization/google|Google]] (Organization)
+- [[Entities/Organization/kong|Kong]] (Organization)
+- [[Entities/Person/tianpan|Tianpan]] (Person)

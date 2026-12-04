@@ -2,6 +2,8 @@
 title: "accepted-unit contract"
 ---
 
+An accepted-unit contract is one sentence for a workflow that engineering can validate, finance can price, and operations can reject.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

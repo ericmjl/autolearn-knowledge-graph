@@ -2,6 +2,8 @@
 title: "confidence"
 ---
 
+Confidence is a page's score showing how many sources support it.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

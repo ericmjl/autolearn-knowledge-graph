@@ -2,6 +2,8 @@
 title: "abstention"
 ---
 
+Abstention is the falsifier of the holdout's claim.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

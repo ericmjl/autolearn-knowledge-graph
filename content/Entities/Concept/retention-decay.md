@@ -2,7 +2,7 @@
 title: "retention decay"
 ---
 
-Retention decay is the time-based weakening of a fact's confidence after it was last confirmed, with the half-life set by fact or page type and reset by access or reinforcement.
+Retention decay is the time-based weakening of stored knowledge, with half-lives set by fact or page type and resets on access or reinforcement, so architecture decisions last months while transient bugs fade in weeks.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

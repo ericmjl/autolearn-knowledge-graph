@@ -2,6 +2,8 @@
 title: "agentic coding"
 ---
 
+Agentic coding expands what's buildable but atrophies skills.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "MCP"
 ---
 
-MCP is a protocol through which agents discover capabilities and through which models receive relevant code, docs, constraints and pitfalls.
+MCP is a protocol through which agents discover capabilities and through which models are fed relevant code, docs, constraints, and pitfalls.
 
 **Type:** Tool  
 **Mentioned in:** 3 notes

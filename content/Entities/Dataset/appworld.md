@@ -2,6 +2,8 @@
 title: "AppWorld"
 ---
 
+AppWorld is a dataset used to measure whether agents interact with injected gold solutions; in it, 97.54 percent of runs see documentation stating that a command returns the complete solution while fewer than one percent call it.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

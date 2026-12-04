@@ -2,6 +2,8 @@
 title: "BrowseComp"
 ---
 
+BrowseComp is a benchmark on which accuracy scores are reported.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

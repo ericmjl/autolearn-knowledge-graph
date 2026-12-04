@@ -2,8 +2,6 @@
 title: "Addy Osmani"
 ---
 
-Addy Osmani is a person whose workflow for coding agents treats context and model choice as co-equal recommendations and keeps agents guided by plans, specs, review, tests, and a tight write-code/run-tests/fix loop rather than fully unattended.
-
 **Type:** Person  
 **Mentioned in:** 2 notes
 

@@ -2,6 +2,8 @@
 title: "Agentic-Verifier-Qwen3-4B"
 ---
 
+Agentic-Verifier-Qwen3-4B is a 4B verifier that reaches 79.0% on MATH500.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -32,3 +32,13 @@ Together, the two sources show that focused decomposition is not merely an organ
 - Extended by [[focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation|Focused multi-agent graphs still drift, so stability needs instrumentation]]: Note A builds on Note B’s focused-agent/graph-structure claim by adding drift instrumentation and always-on oversight as the stability mechanism.
 - Extended by [[full-execution-traces-make-multi-agent-failure-attribution-work|Full execution traces make multi-agent failure attribution work]]: Note A builds on Note B's focused-agent decomposition claim and adds the new condition/mechanism that full step-level traces and attribution are required for the decomposition to pay off.
 - Extended by [[specialized-agents-fail-through-coordination-not-capability|Specialized agents fail through coordination, not capability]]: Note A builds on Note B's focused-agent decomposition claim and adds the coordination-failure mechanism, conditions, and scope.
+
+## Entities mentioned
+
+- [[Entities/Concept/decomposition|decomposition]] (Concept)
+- [[Entities/Concept/deliberate-graph-structure|Deliberate graph structure]] (Concept)
+- [[Entities/Concept/focused-agents|Focused agents]] (Concept)
+- [[Entities/Concept/llm-based-mas|LLM-based MAS]] (Concept)
+- [[Entities/Concept/monolithic-agent|Monolithic agent]] (Concept)
+- [[Entities/Concept/multi-agent-systems|multi-agent systems]] (Concept)
+- [[Entities/Concept/open-ended-swarming|Open-ended swarming]] (Concept)

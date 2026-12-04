@@ -2,6 +2,8 @@
 title: "checkable outcome"
 ---
 
+A checkable outcome is a goal that lets an agent work without imperative steps, defining the end state, evidence of completion, constraints and permissions, available context and tools, and the response for ambiguity or failure.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

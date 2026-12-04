@@ -2,6 +2,8 @@
 title: "August 10, 2026 paper"
 ---
 
+A paper by MATS Research, ELLIS Institute Tübingen, and the Max Planck Institute for Intelligent Systems showing that Anthropic, OpenAI and Google use the same architectural compromise for reasoning models: the full chain of thought is encrypted in an opaque AEAD blob.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

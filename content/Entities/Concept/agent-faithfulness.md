@@ -2,6 +2,8 @@
 title: "Agent faithfulness"
 ---
 
+Agent faithfulness is trace-level: the last agent turn is judged against the full conversation history, not a single retrieved context window.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

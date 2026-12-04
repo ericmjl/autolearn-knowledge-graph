@@ -2,6 +2,8 @@
 title: "2026 workflow"
 ---
 
+Addy Osmani's 2026 workflow treats context and model choice as parallel, co-equal recommendations: feed the model relevant code, docs, constraints, and pitfalls, while also swapping or running models per task and using the newest pro-tier versions when quality matters.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "CGED"
 ---
 
+CGED is a consensus-guided expert decision method used to pick the final answer.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

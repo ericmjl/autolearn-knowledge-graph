@@ -2,6 +2,8 @@
 title: "compilation"
 ---
 
+Compilation is the mechanism of building a wiki as a compounding artifact rather than retrieving per query, with cross-references and contradictions already flagged and good query answers filed back as new pages.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

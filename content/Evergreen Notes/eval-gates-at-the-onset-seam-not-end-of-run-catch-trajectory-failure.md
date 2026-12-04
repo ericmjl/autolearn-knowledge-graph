@@ -30,3 +30,18 @@ Wire CI eval gates at the onset seam, measure the constraint-violation share lik
 ## How it relates
 
 - Extends [[benchmarks-miss-interaction-level-misalignment-behind-false-success-claims|Benchmarks miss interaction-level misalignment behind false success claims]]: A explicitly builds on B’s outcome/interaction-level misalignment claim and adds a new timing condition: gates at the onset seam rather than end of run.
+
+## Entities mentioned
+
+- [[Entities/Concept/always-on-final-check|always-on final check]] (Concept)
+- [[Entities/Concept/ci-eval-gate|CI eval gate]] (Concept)
+- [[Entities/Concept/end-of-run|end of run]] (Concept)
+- [[Entities/Concept/eval-gates|Eval gates]] (Concept)
+- [[Entities/Concept/gates|gates]] (Concept)
+- [[Entities/Concept/interaction-level-misalignment|interaction-level misalignment]] (Concept)
+- [[Entities/Concept/model-s-status-report|model's status report]] (Concept)
+- [[Entities/Concept/trajectory-failure|trajectory failure]] (Concept)
+- [[Entities/Method/independent-checks|Independent checks]] (Method)
+- [[Entities/Dataset/annotated-trajectories|annotated trajectories]] (Dataset)
+- [[Entities/Metric/constraint-violation-share|constraint-violation share]] (Metric)
+- [[Entities/Organization/devsecops-teams|DevSecOps teams]] (Organization)

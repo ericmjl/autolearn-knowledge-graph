@@ -2,6 +2,8 @@
 title: "Chain-of-thought monitoring"
 ---
 
+Chain-of-thought monitoring is a method where a plain LLM monitor given the reasoning trace flags reward-hacking exploits that actions alone would not reveal.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

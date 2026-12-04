@@ -2,8 +2,6 @@
 title: "context size"
 ---
 
-Context size is the number of tokens that fit in a prompt or context, which the notes say is outranked by context signals.
-
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

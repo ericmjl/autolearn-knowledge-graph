@@ -2,6 +2,8 @@
 title: "average pass rate"
 ---
 
+Average pass rate is an aggregate metric that hides the difference between an agent that passes every time and one that passes only sometimes.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

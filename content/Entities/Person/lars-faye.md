@@ -2,6 +2,8 @@
 title: "Lars Faye"
 ---
 
+Lars Faye is a person whose essay argues that agentic coding can make skills atrophy within months and shift priorities away from understanding toward raw speed.
+
 **Type:** Person  
 **Mentioned in:** 2 notes
 

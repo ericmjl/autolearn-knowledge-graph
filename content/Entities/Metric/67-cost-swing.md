@@ -2,6 +2,8 @@
 title: "67% cost swing"
 ---
 
+The 67% cost swing is a benchmark cost measure showing how much cost varies across five runs; it highlights escalation frequency as the sharpest line in the budget.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

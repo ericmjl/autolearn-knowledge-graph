@@ -39,3 +39,16 @@ Start with twenty to thirty real cases, each with a reason, a baseline file in v
 
 - Extended by [[eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation|Eval baselines need a re-baseline cadence matched to the domain, not a one-time validation]]: Note A builds on Note B’s baseline/decision rule and adds the domain-matched re-baseline cadence and drift mechanism.
 - Extended by [[repeated-paired-trials-beat-single-run-release-gates|Repeated paired trials beat single-run release gates]]: Note A builds on Note B’s grader-design baseline rule and adds release-gate/measurement-instrument conditions, pairing, slice accounting, and an inconclusive policy.
+
+## Entities mentioned
+
+- [[Entities/Concept/baseline-decision|baseline decision]] (Concept)
+- [[Entities/Concept/headline|headline]] (Concept)
+- [[Entities/Concept/missing-results|missing results]] (Concept)
+- [[Entities/Concept/operational-fix|operational fix]] (Concept)
+- [[Entities/Concept/person-gated-losses|person-gated losses]] (Concept)
+- [[Entities/Concept/stability-gating|stability gating]] (Concept)
+- [[Entities/Method/repeated-sampling|repeated sampling]] (Method)
+- [[Entities/Metric/pass-rate|pass rate]] (Metric)
+- [[Entities/Paper/what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous-results|What we learned evaluating an LLM classifier and a code parser against their previous results]] (Paper)
+- [[Entities/Organization/endor-labs|Endor Labs]] (Organization)

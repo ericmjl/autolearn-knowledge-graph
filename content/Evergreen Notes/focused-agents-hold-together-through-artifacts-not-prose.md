@@ -30,3 +30,15 @@ Dependent subtasks are the trap. When each step's output must be interpreted by 
 ## How it relates
 
 - Extends [[focused-agents-outperform-tool-heavy-monoliths|Focused agents outperform tool-heavy monoliths]]: Note A builds on Note B’s focused-agents claim and adds a new condition/mechanism: decomposition gains depend on artifact-based handoffs rather than prose.
+
+## Entities mentioned
+
+- [[Entities/Concept/agent-written-prose|Agent-written prose]] (Concept)
+- [[Entities/Concept/coordination-drift|Coordination drift]] (Concept)
+- [[Entities/Concept/focused-agents|Focused agents]] (Concept)
+- [[Entities/Concept/machine-generated-artifacts|Machine-generated artifacts]] (Concept)
+- [[Entities/Concept/machine-generated-state|Machine-generated state]] (Concept)
+- [[Entities/Tool/claude-code|Claude Code]] (Tool)
+- [[Entities/Tool/git|git]] (Tool)
+- [[Entities/Tool/mk0r|mk0r]] (Tool)
+- [[Entities/Paper/2026-agent-drift-paper|2026 Agent Drift paper]] (Paper)

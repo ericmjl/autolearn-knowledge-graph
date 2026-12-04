@@ -2,6 +2,8 @@
 title: "contestable map"
 ---
 
+A contestable map is a representation of where disagreement lives, such as attack/defense graphs or positions compatible but not identical, rather than a confident verdict.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

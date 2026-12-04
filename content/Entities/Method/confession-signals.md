@@ -2,6 +2,8 @@
 title: "confession signals"
 ---
 
+Confession signals are signals paired with multiple-choice trigger probes and reversal-augmented training rather than free-form questions.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

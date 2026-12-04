@@ -2,6 +2,8 @@
 title: "Auto-refill"
 ---
 
+Auto-refill is a warm-pool mechanism that keeps the target size below a refill threshold (default 2) and stops after MAX_FAILURES consecutive failures, so a broken init script cannot silently spawn sandboxes forever.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "GPT-4o"
 ---
 
+GPT-4o is a model used in evaluations and benchmarks, including pairwise vulnerability accuracy, Code Contest, GSM8K and HaluBench.
+
 **Type:** Tool  
 **Mentioned in:** 5 notes
 

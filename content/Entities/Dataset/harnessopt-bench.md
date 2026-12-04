@@ -2,6 +2,8 @@
 title: "HarnessOpt-Bench"
 ---
 
+HarnessOpt-Bench is a benchmark for harness optimization that separates development feedback for diagnosis, validation feedback for selection and an inaccessible held-out test partition, with optimizer budget measured in case passes.
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

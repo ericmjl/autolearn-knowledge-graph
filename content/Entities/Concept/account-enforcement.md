@@ -2,6 +2,8 @@
 title: "account enforcement"
 ---
 
+Account enforcement is the part of a response that bans or restricts fraudulent accounts.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 
