@@ -902,6 +902,13 @@
   "publication": "X (formerly Twitter)",
   "date": "2026-01-26"
  },
+ "knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz": {
+  "title": "Knowing When to Stop: The Art of Making a Loop Converge | Andreessen Horowitz",
+  "url": "https://a16z.com/knowing-when-to-stop-the-art-of-making-a-loop-converge/",
+  "authors": "Yoko Li",
+  "publication": "Andreessen Horowitz",
+  "date": "2026-08-06"
+ },
  "langgraph-multi-agent-workflows-langchain": {
   "title": "LangGraph: Multi-Agent Workflows (LangChain)",
   "url": "https://blog.langchain.dev/langgraph-multi-agent-workflows/",

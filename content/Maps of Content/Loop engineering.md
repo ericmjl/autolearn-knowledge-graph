@@ -78,6 +78,7 @@
 - [[notes-on-detecting-misbehavior-in-frontier-reasoning-models|Detecting misbehavior in frontier reasoning models]]
 - [[notes-on-agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever-hackernoon|Agentic RAG Needs a Search Budget: Stop Letting Retrieval Loop Forever | HackerNoon]]
 - [[notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution|Harness-Delta Attribution: What Evolves When We Talk About Harness Evolution?]]
+- [[notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz|Knowing When to Stop: The Art of Making a Loop Converge | Andreessen Horowitz]]
 
 ## Notes
 
@@ -149,6 +150,7 @@
 - [[when-a-stress-test-gain-evaporates-the-gain-lives-in-the-protocol|When a stress-test gain evaporates, the gain lives in the protocol]]
 - [[chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent|Chain-of-thought monitoring catches hack presence, but training against it hides the intent]]
 - [[harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer|Harness-evolution gains decompose into shortcuts, compute, and small residual transfer]]
+- [[loops-converge-only-on-re-represented-tasks-with-real-stop-conditions|Loops converge only on re-represented tasks with real stop conditions]]
 
 ## Open questions
 
