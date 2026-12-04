@@ -25,6 +25,7 @@
 - [[notes-on-llm-wiki-vs-rag-the-karpathy-concept-and-enterprise-reality|LLM Wiki vs RAG: The Karpathy Concept and Enterprise Reality]]
 - [[notes-on-why-vector-search-alone-isn-t-enough-hybrid-retrieval-for-rag|Why Vector Search Alone Isn't Enough: Hybrid Retrieval for RAG]]
 - [[notes-on-llm-wiki-vs-rag-when-does-each-approach-win-learnai|LLM Wiki vs RAG: When Does Each Approach Win? | LearnAI]]
+- [[notes-on-github-bradduy-wiki-knowledge-compiler-wiki-knowledge-compiler-turn-your-documents-into-a|GitHub - bradduy/wiki-knowledge-compiler: Wiki Knowledge Compiler: Turn your documents into a personal LLM knowledge base]]
 
 ## Notes
 
@@ -45,6 +46,7 @@
 - [[scale-sets-the-wiki-versus-rag-crossover|Scale sets the wiki-versus-RAG crossover]]
 - [[retrieval-quality-not-token-count-alone-sets-the-wiki-ceiling|Retrieval quality, not token count alone, sets the wiki ceiling]]
 - [[compiled-wikis-beat-per-query-rag-at-moderate-scale|Compiled wikis pay off when recurring synthesis outweighs ingest cost]]
+- [[decay-is-per-page-type-and-access-resets-the-clock|Decay is per page type, and access resets the clock]]
 
 ## Open questions
 

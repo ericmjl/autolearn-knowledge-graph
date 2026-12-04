@@ -151,6 +151,7 @@
 - [[chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent|Chain-of-thought monitoring catches hack presence, but training against it hides the intent]]
 - [[harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer|Harness-evolution gains decompose into shortcuts, compute, and small residual transfer]]
 - [[loops-converge-only-on-re-represented-tasks-with-real-stop-conditions|Loops converge only on re-represented tasks with real stop conditions]]
+- [[decay-is-per-page-type-and-access-resets-the-clock|Decay is per page type, and access resets the clock]]
 
 ## Open questions
 
