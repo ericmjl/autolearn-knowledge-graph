@@ -2,6 +2,8 @@
 title: "mean execution accuracy"
 ---
 
+Mean execution accuracy is a metric used to score execution performance, reported on benchmarks such as BIRD.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

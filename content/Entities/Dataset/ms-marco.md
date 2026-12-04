@@ -2,6 +2,8 @@
 title: "MS-MARCO"
 ---
 
+MS-MARCO is a dataset used to measure average attack success rate for poisoned-document attacks.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

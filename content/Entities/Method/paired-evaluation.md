@@ -2,6 +2,8 @@
 title: "paired evaluation"
 ---
 
+Paired evaluation is a per-model measurement technique used to select a harness per model instead of sharing one.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

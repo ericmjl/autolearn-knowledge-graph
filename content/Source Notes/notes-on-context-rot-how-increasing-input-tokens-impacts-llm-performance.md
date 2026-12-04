@@ -13,7 +13,7 @@ date: "2026-11-21"
 
 ## What it says
 
-Chroma's technical report evaluates 18 frontier and open-weights LLMs across needle-in-a-haystack extensions, a conversational memory benchmark (LongMemEval), and a synthetic repeated-words replication task, holding task complexity constant while varying only input length. Their results show performance degrades non-uniformly as input length grows: lower needle-question similarity accelerates degradation, distractors compound it non-uniformly, haystack structure consistently hurts, and full prompts leave far behind focused ones. The report argues that context engineering, not context size, is what governs reliability.
+Chroma's technical report evaluates 18 frontier and open-weights LLMs across needle-in-a-haystack extensions, a conversational memory benchmark (LongMemEval), and a synthetic repeated-words replication task, holding task complexity constant while varying only input length. Their results show performance degrades non-uniformly as input length grows: lower needle-question similarity accelerates degradation, distractors compound it non-uniformly, haystack structure consistently hurts, and full prompts leave far behind focused ones. According to the report, context engineering, not context size, is what governs reliability.
 
 ## Claims drawn from this source
 

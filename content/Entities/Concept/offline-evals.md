@@ -2,6 +2,8 @@
 title: "offline evals"
 ---
 
+Offline evals run the app on a fixed set before release and answer whether a change broke known behavior.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

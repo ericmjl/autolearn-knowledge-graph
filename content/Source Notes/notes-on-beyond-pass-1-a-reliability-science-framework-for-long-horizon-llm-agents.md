@@ -13,7 +13,7 @@ date: "2026-12-01"
 
 ## What it says
 
-The paper argues that capability (pass@1) and reliability diverge systematically as task duration increases, so benchmarks that report only short-horizon pass@1 are structurally blind to reliability. It defines four metrics (Reliability Decay Curve, Variance Amplification Factor, Graceful Degradation Score, Meltdown Onset Point) and evaluates 10 open-source models across 396 tasks in four duration buckets and three domains (software engineering, web research, multi-file document processing), 23,392 episodes. Across the four buckets, aggregate pass@1 falls from 76.3% to 52.1%, SE collapses (GDS 0.90 to 0.44) while document processing stays flat, capability and reliability rankings diverge with multi-rank inversions, frontier models show the highest meltdown rates, and memory scaffolds universally hurt long-horizon GDS.
+According to the paper, capability (pass@1) and reliability diverge systematically as task duration increases, so benchmarks that report only short-horizon pass@1 are structurally blind to reliability. It defines four metrics (Reliability Decay Curve, Variance Amplification Factor, Graceful Degradation Score, Meltdown Onset Point) and evaluates 10 open-source models across 396 tasks in four duration buckets and three domains (software engineering, web research, multi-file document processing), 23,392 episodes. Across the four buckets, aggregate pass@1 falls from 76.3% to 52.1%, SE collapses (GDS 0.90 to 0.44) while document processing stays flat, capability and reliability rankings diverge with multi-rank inversions, frontier models show the highest meltdown rates, and memory scaffolds universally hurt long-horizon GDS.
 
 ## Claims drawn from this source
 

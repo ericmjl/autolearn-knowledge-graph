@@ -2,6 +2,8 @@
 title: "outcome-side checks"
 ---
 
+Outcome-side checks are checks on artifacts the agent did not author that make success claims trustworthy.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

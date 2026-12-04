@@ -2,6 +2,8 @@
 title: "model/human eval"
 ---
 
+Model/human eval is a layer of a layered eval stack, run on a set cadence alongside unit tests and A/B testing.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

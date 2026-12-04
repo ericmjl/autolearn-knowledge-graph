@@ -2,6 +2,8 @@
 title: "Mean@k"
 ---
 
+Mean@k is a metric used in release gates for affordability, alongside cost per successful task.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Judge bias"
 ---
 
+Judge bias is a failure mode of evaluation judges that is invisible when real outputs are scored against real criteria; it is detected with control tasks where the correct verdict is known by construction, such as a self-comparison tie test that exposes position bias.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

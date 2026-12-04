@@ -2,6 +2,8 @@
 title: "Lineage validity"
 ---
 
+Lineage validity is the invariant that the protected action is based on the exact current lineage, separating safety from cost policy.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

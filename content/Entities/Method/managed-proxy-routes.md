@@ -2,6 +2,8 @@
 title: "managed-proxy routes"
 ---
 
+Managed-proxy routes are a pattern that injects credentials server-side so secrets never touch the execution environment, closing the outbound exfiltration path.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

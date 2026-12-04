@@ -13,7 +13,7 @@ date: "2026-11-21"
 
 ## What it says
 
-The source argues that LLM agents combining three capabilities—access to private data, exposure to untrusted content, and external communication—are vulnerable to prompt injection attacks that can exfiltrate private data. Because LLMs follow instructions in content regardless of source, malicious text in web pages, emails, or images can hijack the agent. Vendors fix production systems but cannot protect users who mix and match tools (e.g., via MCP), and guardrails are unreliable, so the only safe approach is to avoid the trifecta combination entirely.
+According to the source, LLM agents combining three capabilities, access to private data, exposure to untrusted content, and external communication, are vulnerable to prompt injection attacks that can exfiltrate private data. Because LLMs follow instructions in content regardless of source, malicious text in web pages, emails, or images can hijack the agent. Vendors fix production systems but cannot protect users who mix and match tools (e.g., via MCP), and guardrails are unreliable, so the only safe approach is to avoid the trifecta combination entirely.
 
 ## Claims drawn from this source
 

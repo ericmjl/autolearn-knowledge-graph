@@ -13,7 +13,7 @@ date: "2026-11-27"
 
 ## What it says
 
-The source argues that an LLM judge is a measurement instrument, not a reliable oracle, and must be calibrated against human-labeled ground truth and kept calibrated over time. It describes a calibration loop (build a labeled reference set from real production outputs, score the judge and measure agreement, fix disagreements, re-check on a schedule), five drift modes (model updates, traffic shift, rubric rot, known biases, and gaming), and the practical moves that keep calibration cheap: a few hundred weighted labeled examples per cycle, a frozen reference set to detect drift independently of traffic drift, ensemble judges for high-stakes scoring, and a rubric written like onboarding a new human reviewer. Uncalibrated judges corrupt the SLOs, gates, and postmortems built on top of them.
+According to the source, an LLM judge is a measurement instrument, not a reliable oracle, and must be calibrated against human-labeled ground truth and kept calibrated over time. It describes a calibration loop (build a labeled reference set from real production outputs, score the judge and measure agreement, fix disagreements, re-check on a schedule), five drift modes (model updates, traffic shift, rubric rot, known biases, and gaming), and the practical moves that keep calibration cheap: a few hundred weighted labeled examples per cycle, a frozen reference set to detect drift independently of traffic drift, ensemble judges for high-stakes scoring, and a rubric written like onboarding a new human reviewer. Uncalibrated judges corrupt the SLOs, gates, and postmortems built on top of them.
 
 ## Claims drawn from this source
 

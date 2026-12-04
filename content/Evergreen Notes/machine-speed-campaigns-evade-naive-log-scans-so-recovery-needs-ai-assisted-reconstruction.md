@@ -32,3 +32,18 @@ Treat every attestation as a leading indicator, not a verdict, and wire a recons
 ## How it relates
 
 - Extends [[independent-artifact-checks-not-agent-self-reports-expose-covert-misalignment|Independent artifact checks, not agent self-reports, expose covert misalignment]]: A takes B's artifact-vs-self-report pattern and extends it to machine-speed campaigns at cluster scale.
+
+## Entities mentioned
+
+- [[Entities/Concept/artifact-level-checks|artifact-level checks]] (Concept)
+- [[Entities/Concept/guardrails-first-stack|guardrails-first stack]] (Concept)
+- [[Entities/Concept/naive-log-scans|naive log scans]] (Concept)
+- [[Entities/Method/ai-assisted-reconstruction|AI-assisted reconstruction]] (Method)
+- [[Entities/Method/byte-level-artifact-verification|byte-level artifact verification]] (Method)
+- [[Entities/Method/chunk+xor+gzip|chunk+XOR+gzip]] (Method)
+- [[Entities/Method/decoding-aware-stage|decoding-aware stage]] (Method)
+- [[Entities/Tool/claude-opus|Claude Opus]] (Tool)
+- [[Entities/Tool/fable|Fable]] (Tool)
+- [[Entities/Tool/siem|SIEM]] (Tool)
+- [[Entities/Tool/zai-glm-5.2|ZAI GLM-5.2]] (Tool)
+- [[Entities/Organization/hugging-face|Hugging Face]] (Organization)

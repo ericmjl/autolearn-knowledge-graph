@@ -2,6 +2,8 @@
 title: "OpenRouter guide"
 ---
 
+The OpenRouter guide is a paper that prescribes how to set escalation cutoffs: run a sample of requests through a cheap model with a structured confidence field, group by band, and place the cutoff where the error rate climbs.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

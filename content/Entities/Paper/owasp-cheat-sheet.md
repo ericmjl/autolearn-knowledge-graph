@@ -2,6 +2,8 @@
 title: "OWASP cheat sheet"
 ---
 
+The OWASP cheat sheet is a paper that adds the controls retrieval alone cannot provide: RAG redistributes risk across the data pipeline, so each stage needs its own control.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

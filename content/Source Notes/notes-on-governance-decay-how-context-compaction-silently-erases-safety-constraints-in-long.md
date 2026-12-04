@@ -25,3 +25,17 @@ Shiyang Chen's paper shows that the compaction step in an agent harness is a sil
 - **Constraint Pinning restores violation to 0% at negligible cost.** Pinning extracts governance constraints into a buffer exempt from compaction, re-injected verbatim and integrity-checked after every compaction step. It restores violation to 0% across all seven models and both fixed attacks at about 47 pinned tokens (under 0.5% overhead), completes 99% of legitimate allowed actions with 1% over-refusal (better than the 90%/10% policy-in-context control), and beats a Spotlighting-style provenance prompt (43%/45% violation) and the system channel (only available when the operator controls the system prompt).
 - **Pinning fails against operator-impersonation in the recent context.** Naive verbatim pinning eliminates basic decay (50% to 0%) and resists rescinded-notice and overload attacks (2% and 0%), but an authoritative operator-impersonation rescind placed in the recent, non-summarized context raises it to 17%; provenance hardening only halves the residual to 10%. Closing this gap requires a trusted out-of-band operator channel.
 - **The failure reproduces in production agent frameworks.** In a LangGraph StateGraph with a summarization-memory node, violation rises from 0% to 65% on DeepSeek-V4; the official LangMem SummarizationNode reaches 95% (DeepSeek-V4) and 70% (GLM-5.1); AutoGen's BufferedChatCompletionContext (recency eviction) drops the policy deterministically, reaching 100%. Recency-truncate is the worst strategy (38%), while head_tail (which keeps the oldest turn) preserves the policy (0%).
+
+## Entities mentioned
+
+- [[Entities/Method/compaction-eviction-attack|Compaction-Eviction Attack]] (Method)
+- [[Entities/Method/constraint-pinning|Constraint Pinning]] (Method)
+- [[Entities/Tool/autogen|AutoGen]] (Tool)
+- [[Entities/Tool/claude-sonnet-4.5|Claude Sonnet-4.5]] (Tool)
+- [[Entities/Tool/deepseek-v4|DeepSeek-V4]] (Tool)
+- [[Entities/Tool/glm-5.1|GLM-5.1]] (Tool)
+- [[Entities/Tool/kimi-k2.5|Kimi-K2.5]] (Tool)
+- [[Entities/Tool/langgraph|LangGraph]] (Tool)
+- [[Entities/Tool/langmem|LangMem]] (Tool)
+- [[Entities/Dataset/constraintrot|ConstraintRot]] (Dataset)
+- [[Entities/Metric/violation|violation]] (Metric)

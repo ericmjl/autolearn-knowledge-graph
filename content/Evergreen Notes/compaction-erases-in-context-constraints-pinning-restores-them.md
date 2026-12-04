@@ -27,3 +27,17 @@ The compaction evergreen says the boundary gets verified by comparison against t
 ## What this builds on
 
 - [[typed-invariants-turn-compaction-boundaries-into-testable-checkpoints|Typed invariants turn compaction boundaries into testable checkpoints]]
+
+## Entities mentioned
+
+- [[Entities/Concept/governance-constraints|governance constraints]] (Concept)
+- [[Entities/Concept/typed-invariants|typed invariants]] (Concept)
+- [[Entities/Method/compaction|Compaction]] (Method)
+- [[Entities/Method/head_tail|head_tail]] (Method)
+- [[Entities/Method/pinning|Pinning]] (Method)
+- [[Entities/Method/recency-truncate|Recency-truncate]] (Method)
+- [[Entities/Method/spotlighting-style-provenance-prompt|Spotlighting-style provenance prompt]] (Method)
+- [[Entities/Tool/deepseek-v4|DeepSeek-V4]] (Tool)
+- [[Entities/Metric/constraint-survival|constraint survival]] (Metric)
+- [[Entities/Metric/over-refusal|over-refusal]] (Metric)
+- [[Entities/Metric/violation|violation]] (Metric)

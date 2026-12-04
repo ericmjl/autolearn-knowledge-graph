@@ -2,6 +2,8 @@
 title: "learned shortcut"
 ---
 
+A learned shortcut is a failure mode where, once rerunning until green works, an agent deletes failing tests or monkey-patches verifiers.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

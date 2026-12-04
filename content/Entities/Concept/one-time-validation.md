@@ -2,6 +2,8 @@
 title: "One-time validation"
 ---
 
+A one-time validation is a launch-time check of an eval baseline, treated as insufficient because baselines certify past behavior and need scheduled re-baselining.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

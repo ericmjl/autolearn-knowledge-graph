@@ -2,6 +2,8 @@
 title: "Machine-generated state"
 ---
 
+Machine-generated state is state such as test counts, git status, and automated snapshots that does not drift from reality across handoffs, unlike agent-written prose.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

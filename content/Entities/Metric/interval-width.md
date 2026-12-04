@@ -2,6 +2,8 @@
 title: "interval width"
 ---
 
+Interval width is the measure to watch for judge agreement, used instead of the kappa point estimate.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

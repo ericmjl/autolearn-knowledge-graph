@@ -13,7 +13,7 @@ date: "2026-12-03"
 
 ## What it says
 
-The source argues that the default fixes for an agent that forgets (bigger context windows, summarizing old turns) miss the problem. Summarization is lossy compression performed in advance: a model at turn 40 guesses what turns 41 through 400 will need, and on long tasks that guess becomes risky. Prime Intellect's Recursive Language Models frame flips the relationship: the model operates on context as a resource instead of passively shrinking it, delegating to Python scripts and sub-LLMs that fetch, filter, or recompute the relevant slice once a concrete question exists. The piece concludes that for long-horizon agents it is often safer to keep raw context addressable and defer compression until a question is asked, using summaries as navigation maps rather than as the only remaining copy of the territory.
+According to the source, the default fixes for an agent that forgets (bigger context windows, summarizing old turns) miss the problem. Summarization is lossy compression performed in advance: a model at turn 40 guesses what turns 41 through 400 will need, and on long tasks that guess becomes risky. Prime Intellect's Recursive Language Models frame flips the relationship: the model operates on context as a resource instead of passively shrinking it, delegating to Python scripts and sub-LLMs that fetch, filter, or recompute the relevant slice once a concrete question exists. The piece concludes that for long-horizon agents it is often safer to keep raw context addressable and defer compression until a question is asked, using summaries as navigation maps rather than as the only remaining copy of the territory.
 
 ## Claims drawn from this source
 

@@ -2,6 +2,8 @@
 title: "KL divergence"
 ---
 
+KL divergence is a metric used to measure how far a policy has moved from the initial policy; in RLHF, gold reward falls as it grows.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

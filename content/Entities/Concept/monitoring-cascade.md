@@ -2,6 +2,8 @@
 title: "monitoring cascade"
 ---
 
+A monitoring cascade is a staged monitoring pipeline in which high-recall activation probes sit in the filter stage, not at the user-facing pause gate.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Median stall"
 ---
 
+Median stall is a metric measured in ms/action.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

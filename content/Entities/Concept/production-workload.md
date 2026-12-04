@@ -2,6 +2,8 @@
 title: "production workload"
 ---
 
+The workload a system runs in production, whose tasks, failure costs, and domain-expert acceptance criteria the verifiers need.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

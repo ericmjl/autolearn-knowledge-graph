@@ -13,7 +13,7 @@ date: "2026-12-02"
 
 ## What it says
 
-The source argues that LLM-as-judge scores in production are measurement of how well a prompt has learned to game the judge, not a quality signal: judges carry length, position, and format (familiarity/self-preference) biases that compose across prompt-iteration loops into a Goodhart machine. It lays out three afternoon-scale audits (length-controlled pairs, position-swapped controls, format-stripped comparisons) to expose the bias floor, and argues a one-time audit cannot hold: the judge itself drifts with provider updates and the eval set drifts as traffic shifts, so a recurring held-out human-preference panel is needed.
+According to the source, LLM-as-judge scores in production are measurement of how well a prompt has learned to game the judge, not a quality signal: judges carry length, position, and format (familiarity/self-preference) biases that compose across prompt-iteration loops into a Goodhart machine. It lays out three afternoon-scale audits (length-controlled pairs, position-swapped controls, format-stripped comparisons) to expose the bias floor, and argues a one-time audit cannot hold: the judge itself drifts with provider updates and the eval set drifts as traffic shifts, so a recurring held-out human-preference panel is needed.
 
 ## Claims drawn from this source
 

@@ -5,14 +5,18 @@ title: "classifiers"
 Classifiers are defenses that read the same environment the agent does, so they fail on the same inputs.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Also called:** classifier  
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/egress-control-is-the-boundary-that-makes-unattended-sandboxes-real|Egress control is the boundary that makes unattended sandboxes real]] — "the safety-sandbox note shows that classifiers read the same environment the agent does, so they fail on the same inputs, while egress control binds the network to a fixed destination list"
+- [[Evergreen Notes/live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox|Live-internet evals need perimeters and an offline world, not just a sandbox]] — "classifiers stay enabled for the record without being mistaken for containment"
+- [[Evergreen Notes/model-routing-pays-only-when-the-price-gap-covers-the-judge-tax|Model routing pays only when the price gap covers the judge tax]] — "The mechanism is a per-request classifier that sends easy calls to a cheap model and escalates hard ones"
 
 ## Relations
 
+- contrasts with [[Entities/Concept/containment|containment]] — "classifiers stay enabled for the record without being mistaken for containment" ([[Evergreen Notes/live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox|Live-internet evals need perimeters and an offline world, not just a sandbox]])
 - contrasts with [[Entities/Concept/egress-control|egress control]] — "the safety-sandbox note shows that classifiers read the same environment the agent does, so they fail on the same inputs, while egress control binds the network to a fixed destination list" ([[Evergreen Notes/egress-control-is-the-boundary-that-makes-unattended-sandboxes-real|Egress control is the boundary that makes unattended sandboxes real]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

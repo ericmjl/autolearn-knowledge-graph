@@ -2,6 +2,8 @@
 title: "pre-merge CI gate"
 ---
 
+A pre-merge CI gate is a per-change check over a versioned golden set used in judge validation.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "joint sparse + dense optimization"
 ---
 
+Joint sparse + dense optimization is an optimization approach against hybrid retrieval; it succeeds 20-44% of the time, showing hybrid retrieval is a raised bar, not a wall.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

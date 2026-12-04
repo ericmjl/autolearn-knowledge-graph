@@ -2,6 +2,8 @@
 title: "post-training"
 ---
 
+Post-training is the lever indicated when a failure stays flat through every harness change and lives in the weights, rather than another hook.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

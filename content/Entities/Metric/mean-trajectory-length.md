@@ -2,6 +2,8 @@
 title: "mean trajectory length"
 ---
 
+Mean trajectory length is a metric tracked with SPC control charts to catch gradual departure early.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

@@ -13,7 +13,7 @@ date: "2026-12-02"
 
 ## What it says
 
-An LLM-as-judge pipeline runs two clocks, not one: the candidate clock ticks on prompt edits, rebuilds, and pin rotations, and the judge clock ticks on vendor behavioral refreshes that ship without a version bump. Score deltas across either clock stop measuring the same thing, so a dashboard flattens two different measurements into one line. The article argues that drift is directional (self-preference, family bias, positional/length bias all shift at once on an upgrade), that phantom wins are worse than phantom regressions, and that the fix is boring discipline: pin judges by snapshot ID, version judge metadata as a first-class column, and re-check judge-vs-judge on a weekly stratified sample with threshold-based alerting.
+An LLM-as-judge pipeline runs two clocks, not one: the candidate clock ticks on prompt edits, rebuilds, and pin rotations, and the judge clock ticks on vendor behavioral refreshes that ship without a version bump. Score deltas across either clock stop measuring the same thing, so a dashboard flattens two different measurements into one line. According to the article, drift is directional (self-preference, family bias, positional/length bias all shift at once on an upgrade), phantom wins are worse than phantom regressions, and the fix is boring discipline: pin judges by snapshot ID, version judge metadata as a first-class column, and re-check judge-vs-judge on a weekly stratified sample with threshold-based alerting.
 
 ## Claims drawn from this source
 

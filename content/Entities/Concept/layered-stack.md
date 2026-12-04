@@ -2,6 +2,8 @@
 title: "layered stack"
 ---
 
+A layered stack is an eval design that splits unit tests, model/human eval, and A/B testing across separate LLM calls and call types, with each layer carrying a distinct cost and cadence.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

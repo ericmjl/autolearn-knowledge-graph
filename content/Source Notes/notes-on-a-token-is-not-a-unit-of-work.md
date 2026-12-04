@@ -13,7 +13,7 @@ date: "2026-12-03"
 
 ## What it says
 
-A token is a unit of consumption, not a unit of work, and the number that decides whether agent investment works is cost per accepted unit of work. The article argues that organizations should define the accepted unit per workflow first (what must be complete, correct, and evidenced before a result counts), price consequence with crossover arithmetic from public benchmark data (routing cuts cost ~74% but shifts the winner based on what an escaped failure costs), and budget machine cognition by consequence across three pools: routine throughput on low-cost models, exception capacity for frontier escalation and accountable review, and learning capacity for evaluation sets, observability, and evidence retention. Every run should leave a record that sharpens crossover points and routing thresholds into measurements.
+A token is a unit of consumption, not a unit of work, and the number that decides whether agent investment works is cost per accepted unit of work. According to the article, organizations should define the accepted unit per workflow first (what must be complete, correct, and evidenced before a result counts), price consequence with crossover arithmetic from public benchmark data (routing cuts cost ~74% but shifts the winner based on what an escaped failure costs), and budget machine cognition by consequence across three pools: routine throughput on low-cost models, exception capacity for frontier escalation and accountable review, and learning capacity for evaluation sets, observability, and evidence retention. Every run should leave a record that sharpens crossover points and routing thresholds into measurements.
 
 ## Claims drawn from this source
 

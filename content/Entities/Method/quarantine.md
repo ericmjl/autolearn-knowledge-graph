@@ -2,6 +2,8 @@
 title: "quarantine"
 ---
 
+Quarantine is a technique that keeps known-flaky tests out of the agent's feedback, or labels them advisory, before the agent runs.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

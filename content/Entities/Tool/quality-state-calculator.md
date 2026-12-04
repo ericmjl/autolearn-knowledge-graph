@@ -2,6 +2,8 @@
 title: "Quality-State Calculator"
 ---
 
+The Quality-State Calculator is a tool that surfaces deviations in minutes from sampled live traffic through evaluators.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

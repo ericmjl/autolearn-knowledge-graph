@@ -2,6 +2,8 @@
 title: "Per-tenant isolation"
 ---
 
+Per-tenant isolation is tenant-level access control enforced at retrieval time rather than at ingestion, with access control metadata traveling with every vector chunk.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

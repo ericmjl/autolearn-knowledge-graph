@@ -2,14 +2,15 @@
 title: "Organization entities"
 ---
 
-46 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
+48 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
-- [[Entities/Organization/anthropic|Anthropic]] (15)
-- [[Entities/Organization/openai|OpenAI]] (6)
+- [[Entities/Organization/anthropic|Anthropic]] (16)
+- [[Entities/Organization/openai|OpenAI]] (7)
 - [[Entities/Organization/google|Google]] (3)
 - [[Entities/Organization/microsoft|Microsoft]] (2)
 - [[Entities/Organization/tracelab|TraceLab]] (2): TraceLab is an organization that studied 350,000 LLM steps, measuring compaction frequency, prefix-token cost share and average prefill amplification.
 - [[Entities/Organization/ai21|AI21]] (1)
+- [[Entities/Organization/andreessen-horowitz|Andreessen Horowitz]] (1)
 - [[Entities/Organization/arize|Arize]] (1)
 - [[Entities/Organization/asana|Asana]] (1): An organization whose source describes a fan-out mechanism for AI Teammates executions, with up to seven distinct types of LLM calls evaluated separately per execution type.
 - [[Entities/Organization/beaker|Beaker]] (1)
@@ -31,6 +32,7 @@ title: "Organization entities"
 - [[Entities/Organization/harvey|Harvey]] (1): Harvey is an organization that rebuilt its Connector Library around an MCP Policy Engine enforcing runtime controls beyond initial connector review.
 - [[Entities/Organization/honeyhive|HoneyHive]] (1): HoneyHive is an organization that argues offline evaluation and online evaluation catch different failures, with offline checks for known regressions and online checks for live-traffic drift and unanticipated failures.
 - [[Entities/Organization/huawei-noah-s-ark-lab|Huawei Noah's Ark Lab]] (1)
+- [[Entities/Organization/hugging-face|Hugging Face]] (1)
 - [[Entities/Organization/kong|Kong]] (1)
 - [[Entities/Organization/langfuse|Langfuse]] (1)
 - [[Entities/Organization/managed-code|Managed Code]] (1)

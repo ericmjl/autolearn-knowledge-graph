@@ -17,7 +17,7 @@ The source introduces CodeAgent, an LLM-based agent framework for real-world rep
 
 ## Claims drawn from this source
 
-- **LLMs struggle with repo-level coding.** The source argues that LLMs typically excel at simpler tasks like generating standalone code units, while real-world repositories involve complex dependencies and extensive documentation.
+- **LLMs struggle with repo-level coding.** According to the source, LLMs typically excel at simpler tasks like generating standalone code units, while real-world repositories involve complex dependencies and extensive documentation.
 - **CodeAgentBench measures realistic repo tasks.** CodeAgentBench is a manually curated benchmark for repo-level code generation comprising five high-quality Python projects and 101 samples.
 - **Nine leading LLMs degrade on repo-level tasks.** The authors assess nine leading LLMs on repo-level tasks and observe a decline in their performance.
 - **CodeAgent uses five external programming tools.** CodeAgent integrates five programming tools that let the agent interact with software artifacts for information retrieval, code symbol navigation, and code testing.

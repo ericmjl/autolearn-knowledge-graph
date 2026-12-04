@@ -2,6 +2,8 @@
 title: "Machine-generated artifacts"
 ---
 
+Machine-generated artifacts are the handoff payloads focused agents pass between agents; prose handoffs lose fidelity.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

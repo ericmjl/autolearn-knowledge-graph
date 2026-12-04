@@ -3,15 +3,18 @@ title: "Gemini-2.5-Flash"
 ---
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Also called:** Gemini 2.5 Flash  
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/grounding-alone-cannot-show-which-source-controlled-the-answer|Grounding alone cannot show which source controlled the answer]] — "Gemini-2.5-Flash accuracy"
+- [[Evergreen Notes/model-routing-pays-only-when-the-price-gap-covers-the-judge-tax|Model routing pays only when the price gap covers the judge tax]] — "The classifier must run on the cheapest capable model, Gemini 2.5 Flash at ~$4/mo versus Sonnet at ~$36/mo"
 
 ## Relations
 
 - contrasts with [[Entities/Tool/claude-family|Claude-family]] — "mistake injection drops Gemini-2.5-Flash accuracy from 78.1% to 28.0% (64.1% causal sensitivity), while Claude-family sensitivities fall in [-3%, +7%]" ([[Evergreen Notes/grounding-alone-cannot-show-which-source-controlled-the-answer|Grounding alone cannot show which source controlled the answer]])
+- contrasts with [[Entities/Tool/sonnet|Sonnet]] — "The classifier must run on the cheapest capable model, Gemini 2.5 Flash at ~$4/mo versus Sonnet at ~$36/mo" ([[Evergreen Notes/model-routing-pays-only-when-the-price-gap-covers-the-judge-tax|Model routing pays only when the price gap covers the judge tax]])
 - measured by [[Entities/Metric/causal-sensitivity|causal sensitivity]] — "mistake injection drops Gemini-2.5-Flash accuracy from 78.1% to 28.0% (64.1% causal sensitivity)" ([[Evergreen Notes/grounding-alone-cannot-show-which-source-controlled-the-answer|Grounding alone cannot show which source controlled the answer]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

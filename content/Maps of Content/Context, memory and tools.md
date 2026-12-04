@@ -54,6 +54,7 @@
 - [[warm-pools-buy-fast-startup-with-idle-sandbox-capacity|Warm pools buy fast startup with idle sandbox capacity]]
 - [[re-measure-per-model-harness-fit-when-models-or-the-task-mix-change|Re-measure per-model harness fit when models or the task mix change]]
 - [[compaction-erases-in-context-constraints-pinning-restores-them|Compaction erases in-context constraints; pinning restores them]]
+- [[in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions|In-window tails keep precision; artifacts carry the commitment across sessions]]
 
 ## Open questions
 

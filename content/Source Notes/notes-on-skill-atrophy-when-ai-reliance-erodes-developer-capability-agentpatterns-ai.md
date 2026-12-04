@@ -13,7 +13,7 @@ date: "2026-11-23"
 
 ## What it says
 
-This source argues that prolonged delegation of coding work to AI agents erodes a developer's ability to independently review, debug, and architect code. The mechanism is cognitive offloading: handing a task to a tool bypasses the effortful practice that builds durable skill. Because AI output is non-deterministic, code can compile and pass tests while still breaking requirements in ways the reviewer cannot see. How the developer uses the agent matters more than whether they use it: thinking-partner patterns preserve skill, code-dispenser patterns erode it. The page lists mitigations for preserving the skill while delegating, and warns that the loss is invisible to the developer.
+According to this source, prolonged delegation of coding work to AI agents erodes a developer's ability to independently review, debug, and architect code. The mechanism is cognitive offloading: handing a task to a tool bypasses the effortful practice that builds durable skill. Because AI output is non-deterministic, code can compile and pass tests while still breaking requirements in ways the reviewer cannot see. How the developer uses the agent matters more than whether they use it: thinking-partner patterns preserve skill, code-dispenser patterns erode it. The page lists mitigations for preserving the skill while delegating, and warns that the loss is invisible to the developer.
 
 ## Claims drawn from this source
 

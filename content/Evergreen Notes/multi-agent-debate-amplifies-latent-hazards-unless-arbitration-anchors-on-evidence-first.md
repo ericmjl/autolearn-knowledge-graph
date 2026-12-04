@@ -30,3 +30,15 @@ The pairing means debate quality is measured by whether arbitration survives adv
 ## How it relates
 
 - Extends [[multi-agent-debate-separates-ambiguity-from-misinformation-in-rag|Multi-agent debate separates ambiguity from misinformation in RAG]]: Note A builds on Note B's claim about debate separating ambiguity from misinformation and adds a new condition/mechanism: debate can amplify latent hazards unless arbitration anchors on evidence first.
+
+## Entities mentioned
+
+- [[Entities/Concept/deliberation-paradox|Deliberation paradox]] (Concept)
+- [[Entities/Concept/evidence-first-policy|Evidence-first policy]] (Concept)
+- [[Entities/Concept/multi-agent-debate|Multi-agent debate]] (Concept)
+- [[Entities/Method/naive-prompting|Naive prompting]] (Method)
+- [[Entities/Method/ramdocs-style-adjudication|RAMDocs-style adjudication]] (Method)
+- [[Entities/Method/risktrace-debias|RiskTrace-Debias]] (Method)
+- [[Entities/Metric/parse-failure|Parse failure]] (Metric)
+- [[Entities/Metric/unsafe-adoption|Unsafe adoption]] (Metric)
+- [[Entities/Paper/safeconflict-bias|SafeConflict-Bias]] (Paper)

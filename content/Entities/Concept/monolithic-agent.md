@@ -2,6 +2,8 @@
 title: "Monolithic agent"
 ---
 
+A monolithic agent is a single agent constrained by its tool selection and single prompt, unlike a graph of focused agents.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

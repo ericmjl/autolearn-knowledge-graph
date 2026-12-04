@@ -13,7 +13,7 @@ date: "2026-12-03"
 
 ## What it says
 
-The article argues that debate-style multi-agent systems are two different machines: they boost accuracy on verifiable tasks but reverse on contested factual domains, where silent agreement and persuasive framing manufacture false consensus. The failures are structural, not tuning problems, and forced friction (rotating roles, agreement detection, devil's-advocate structure) recovers some trust.
+According to the article, debate-style multi-agent systems are two different machines: they boost accuracy on verifiable tasks but reverse on contested factual domains, where silent agreement and persuasive framing manufacture false consensus. The failures are structural, not tuning problems, and forced friction (rotating roles, agreement detection, devil's-advocate structure) recovers some trust.
 
 ## Claims drawn from this source
 

@@ -2,6 +2,8 @@
 title: "independent verification"
 ---
 
+Independent verification is an approach where a verifier starts from the question and the candidate answer rather than re-reading the shared record, so it can rule independently and improve agent quality.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

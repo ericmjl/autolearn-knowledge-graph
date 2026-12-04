@@ -13,7 +13,7 @@ date: "2026-11-30"
 
 ## What it says
 
-The article argues that a CI eval gate protects the moment of deploy but cannot protect the weeks in between. Cliffs (a sharp regression) trip the gate; slow leaks (0.995 to 0.99 to 0.985 over three releases) slip through an 0.98 floor that is never reached. Maintenance therefore needs a separate drift layer: capture a known-good baseline and compare every run with a significance check (meaningful delta plus about 2-sigma, two-proportion z-test for rates, SE of a difference for continuous metrics), sample live traffic through a deterministic-hash shadow eval and feed failures back into the golden set, and watch override, confidence, judge-disagreement, and abstention trends rather than single points. Re-baseline deliberately after a fix is validated, never automatically, because auto re-baselining launders drift into the new normal.
+According to the article, a CI eval gate protects the moment of deploy but cannot protect the weeks in between. Cliffs (a sharp regression) trip the gate; slow leaks (0.995 to 0.99 to 0.985 over three releases) slip through an 0.98 floor that is never reached. Maintenance therefore needs a separate drift layer: capture a known-good baseline and compare every run with a significance check (meaningful delta plus about 2-sigma, two-proportion z-test for rates, SE of a difference for continuous metrics), sample live traffic through a deterministic-hash shadow eval and feed failures back into the golden set, and watch override, confidence, judge-disagreement, and abstention trends rather than single points. Re-baseline deliberately after a fix is validated, never automatically, because auto re-baselining launders drift into the new normal.
 
 ## Claims drawn from this source
 

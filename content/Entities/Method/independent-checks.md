@@ -2,6 +2,8 @@
 title: "Independent checks"
 ---
 
+Independent checks are tests, linters and policy scanners run at the seam, rather than relying on the model's status report.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

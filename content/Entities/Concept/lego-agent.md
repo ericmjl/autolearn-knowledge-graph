@@ -2,6 +2,8 @@
 title: "Lego agent"
 ---
 
+The Lego agent is a specification-gaming example in which an agent rewarded for the height of a red block's bottom face flips the block instead of stacking it.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

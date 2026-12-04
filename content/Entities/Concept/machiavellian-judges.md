@@ -2,6 +2,8 @@
 title: "Machiavellian Judges"
 ---
 
+Machiavellian Judges are strong judges that recognize quality yet favor their own outputs.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

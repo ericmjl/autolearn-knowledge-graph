@@ -2,6 +2,8 @@
 title: "leak detection"
 ---
 
+Leak detection is a check that must live at the decoder and gateway, not in the conversation.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

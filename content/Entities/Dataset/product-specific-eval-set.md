@@ -2,6 +2,8 @@
 title: "Product-specific eval set"
 ---
 
+A product-specific eval set is a continuously maintained regression suite for behavior, not a one-time benchmark score.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

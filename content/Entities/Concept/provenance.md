@@ -2,6 +2,8 @@
 title: "provenance"
 ---
 
+Provenance is an open problem in retrieval-augmented generation, alongside world-knowledge updating.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

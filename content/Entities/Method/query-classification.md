@@ -2,6 +2,8 @@
 title: "query classification"
 ---
 
+Query classification is a routing technique that assigns tasks to models from the query text; it struggles when difficulty is not visible in the text.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

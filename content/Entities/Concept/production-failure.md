@@ -2,6 +2,8 @@
 title: "production failure"
 ---
 
+A confirmed failure in production whose redacted trace is added to the regression suite.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

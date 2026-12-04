@@ -2,6 +2,8 @@
 title: "keep-reading rule"
 ---
 
+The keep-reading rule is an instruction whose effect depends on placement: it did nothing in the read_file tool description but worked unchanged in the tool result.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

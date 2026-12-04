@@ -2,6 +2,8 @@
 title: "LoRA"
 ---
 
+LoRA is a fine-tuning method; small LoRA fine-tunes can move request-harm F2 without moving answer-harm F2.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Llama-70B"
 ---
 
+Llama-70B is a prompted baseline that probes are compared against; probes trained with even ~256 deployment samples outperform it.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

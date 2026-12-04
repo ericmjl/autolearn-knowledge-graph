@@ -13,7 +13,7 @@ date: "2026-11-29"
 
 ## What it says
 
-The paper argues that current RAG systems handle conflicting evidence in isolation, treating ambiguity, misinformation, and noise separately, which fails on real queries where all three occur at once. It introduces RAMDocs, a benchmark of 500 ambiguous queries with multiple valid answers, imbalanced support, and 0-2 misinformation and noise documents each, and MADAM-RAG, a multi-agent debate framework in which independent per-document agents debate through an aggregator that distinguishes ambiguity from misinformation. MADAM-RAG improves over strong baselines by up to 11.40% absolute on AmbigDocs and 15.80% on FaithEval, stays stable under document support imbalance, and still reaches only 34.40% exact match on RAMDocs with Llama3.3-70B-Instruct, showing a large remaining gap.
+According to the paper, current RAG systems handle conflicting evidence in isolation, treating ambiguity, misinformation, and noise separately, which fails on real queries where all three occur at once. It introduces RAMDocs, a benchmark of 500 ambiguous queries with multiple valid answers, imbalanced support, and 0-2 misinformation and noise documents each, and MADAM-RAG, a multi-agent debate framework in which independent per-document agents debate through an aggregator that distinguishes ambiguity from misinformation. MADAM-RAG improves over strong baselines by up to 11.40% absolute on AmbigDocs and 15.80% on FaithEval, stays stable under document support imbalance, and still reaches only 34.40% exact match on RAMDocs with Llama3.3-70B-Instruct, showing a large remaining gap.
 
 ## Claims drawn from this source
 

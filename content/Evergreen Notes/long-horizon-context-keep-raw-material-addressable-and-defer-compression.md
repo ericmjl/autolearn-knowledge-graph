@@ -32,3 +32,18 @@ Concretely, keep the raw artifacts on disk or in an indexed store, give the agen
 ## How it relates
 
 - Extends [[context-signals-outrank-context-size|Context signals outrank context size]]: A builds on B’s just-in-time/signal-selection idea by adding the timing of compression and the need to keep raw material queryable rather than replaced by summaries.
+
+## Entities mentioned
+
+- [[Entities/Concept/defer-compression|defer compression]] (Concept)
+- [[Entities/Concept/just-in-time|just-in-time]] (Concept)
+- [[Entities/Concept/metadata|metadata]] (Concept)
+- [[Entities/Concept/raw-material|raw material]] (Concept)
+- [[Entities/Concept/sub-agents|sub-agents]] (Concept)
+- [[Entities/Concept/summaries|summaries]] (Concept)
+- [[Entities/Concept/upfront-summarization|upfront summarization]] (Concept)
+- [[Entities/Method/python-scripts|Python scripts]] (Method)
+- [[Entities/Method/querying|Querying]] (Method)
+- [[Entities/Method/recursive-language-models|Recursive Language Models]] (Method)
+- [[Entities/Tool/grep|grep]] (Tool)
+- [[Entities/Tool/indexed-store|indexed store]] (Tool)

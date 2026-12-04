@@ -2,6 +2,8 @@
 title: "neural retriever"
 ---
 
+A neural retriever is a method that accesses a dense Wikipedia index to give a parametric seq2seq model external factual knowledge.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

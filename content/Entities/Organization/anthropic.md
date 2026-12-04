@@ -3,7 +3,7 @@ title: "Anthropic"
 ---
 
 **Type:** Organization  
-**Mentioned in:** 15 notes
+**Mentioned in:** 16 notes
 
 ## Notes that mention it
 
@@ -20,6 +20,7 @@ title: "Anthropic"
 - [[Evergreen Notes/egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials|Egress allowlists must be read, justified, and paired with per-agent credentials]] — "Anthropic's own verdict, that sandboxed Bash alone is not sufficient for fully unattended runs"
 - [[Evergreen Notes/high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable|High-level trace patterns, not raw transcripts, make multi-agent coordination auditable]] — "Anthropic's research-system note supplies the first half of the mechanism: subagents work in fresh context windows"
 - [[Evergreen Notes/layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]] — "Anthropic's "Building effective agents" supplies the call-separation principle"
+- [[Evergreen Notes/mcp-tool-mixing-expands-capability-but-risks-the-lethal-trifecta|MCP tool mixing expands capability but risks the lethal trifecta]] — "Anthropic treats MCP-style tooling as the practical way to build useful agents"
 - [[Source Notes/notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen|Notes on: AI Security Incident Case: Encrypted Reasoning Blocks of Proprietary LLMs Can Be Stolen via Cross-Model Replay - NSFOCUS]] — "Anthropic, OpenAI, and Google all use the same architectural compromise for reasoning models"
 - [[Source Notes/notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive|Notes on: Online vs offline evaluation for LLM apps \| HoneyHive]] — "Anthropic describes automated evals as especially useful pre-launch and in CI/CD, with production monitoring as the layer that kicks in post-launch to detect distribution drift and unanticipated real-world failures"
 

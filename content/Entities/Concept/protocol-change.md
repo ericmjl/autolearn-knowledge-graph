@@ -2,6 +2,8 @@
 title: "protocol change"
 ---
 
+A protocol change is a modification that preserves the tasks while cutting the updated harness's gain over the initial harness.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

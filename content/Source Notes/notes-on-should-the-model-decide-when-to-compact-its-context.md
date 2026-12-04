@@ -13,7 +13,7 @@ date: "2026-12-03"
 
 ## What it says
 
-NVIDIA's NOOA experiments test whether the model, rather than the harness, should decide when and what to compact. In harness-driven management the harness triggers summarization at 80% of the budget and keeps the initial instructions plus the 10 most recent events. In model-driven management the model gets a context API with two operations: collapse, which replaces a range of events with a summary, and self.events[tag], which retrieves any archived original. The model sees a live usage indicator, an instruction to consider compacting only at 85% usage, and a warning near the limit. The article argues that timing is a harness choice you can move, that results differ per model, and that compaction edits have a serving cost because they invalidate the KV cache after the edit point.
+NVIDIA's NOOA experiments test whether the model, rather than the harness, should decide when and what to compact. In harness-driven management the harness triggers summarization at 80% of the budget and keeps the initial instructions plus the 10 most recent events. In model-driven management the model gets a context API with two operations: collapse, which replaces a range of events with a summary, and self.events[tag], which retrieves any archived original. The model sees a live usage indicator, an instruction to consider compacting only at 85% usage, and a warning near the limit. According to the article, timing is a harness choice you can move, results differ per model, and compaction edits have a serving cost because they invalidate the KV cache after the edit point.
 
 ## Claims drawn from this source
 

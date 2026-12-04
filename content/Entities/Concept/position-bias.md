@@ -2,6 +2,8 @@
 title: "Position bias"
 ---
 
+Position bias is a judge bias in pairwise comparisons, exposed when the same response is placed in both positions and a non-tie result appears; it sits at 65-75% of verdicts for GPT-4 at equal quality.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

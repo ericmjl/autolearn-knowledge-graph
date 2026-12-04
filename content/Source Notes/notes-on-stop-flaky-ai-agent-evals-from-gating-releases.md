@@ -13,7 +13,7 @@ date: "2026-11-25"
 
 ## What it says
 
-The article argues that a single stochastic eval run cannot support a release verdict and prescribes a paired, repeated, slice-aware gate: separate statistical trials from retries, pin the eval in an immutable manifest, pair baseline and candidate trials on the same cases and fixtures, measure risk slices before the aggregate, spend extra trials only where uncertainty remains, and return pass/fail/inconclusive from a tamper-evident evidence receipt rather than an average score.
+According to the article, a single stochastic eval run cannot support a release verdict, and the prescribed gate is paired, repeated, and slice-aware: separate statistical trials from retries, pin the eval in an immutable manifest, pair baseline and candidate trials on the same cases and fixtures, measure risk slices before the aggregate, spend extra trials only where uncertainty remains, and return pass/fail/inconclusive from a tamper-evident evidence receipt rather than an average score.
 
 ## Claims drawn from this source
 

@@ -2,6 +2,8 @@
 title: "Near-compute A3 contrast"
 ---
 
+The near-compute A3 contrast is an experimental comparison showing that the review signal alone, treated as advice, still amplifies 14/1800 injected cells.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

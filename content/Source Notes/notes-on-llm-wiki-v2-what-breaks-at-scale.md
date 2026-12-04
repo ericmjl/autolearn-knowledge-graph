@@ -13,7 +13,7 @@ date: "2026-11-28"
 
 ## What it says
 
-The source argues that the simple LLM wiki pattern (raw sources, LLM-owned pages, three operations: ingest, query, lint) works but sags at scale past a few hundred pages and across multiple writers. It builds on the original with six additions: a memory lifecycle (confidence scoring, supersession, retention decay), consolidation tiers, a typed graph, hybrid search, event-driven hooks, and quality controls (scoring, self-healing lint, contradiction resolution), with the schema document as the real product.
+According to the source, the simple LLM wiki pattern (raw sources, LLM-owned pages, three operations: ingest, query, lint) works but sags at scale past a few hundred pages and across multiple writers. It builds on the original with six additions: a memory lifecycle (confidence scoring, supersession, retention decay), consolidation tiers, a typed graph, hybrid search, event-driven hooks, and quality controls (scoring, self-healing lint, contradiction resolution), with the schema document as the real product.
 
 ## Claims drawn from this source
 

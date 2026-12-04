@@ -2,6 +2,8 @@
 title: "Nemotron playbook"
 ---
 
+The Nemotron playbook is a method that tunes the prompt, tool descriptions, middleware, and compaction guidance against a behavioral suite, promoting changes through a cheap screen then a broad run only when they repeat across trials and regress nothing.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

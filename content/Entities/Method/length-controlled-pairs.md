@@ -2,6 +2,8 @@
 title: "length-controlled pairs"
 ---
 
+Length-controlled pairs are a judge-audit control; a flip rate above 10% on them means raw length is a confound.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

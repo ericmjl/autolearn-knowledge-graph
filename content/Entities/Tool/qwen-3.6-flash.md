@@ -2,6 +2,8 @@
 title: "Qwen 3.6-flash"
 ---
 
+Qwen 3.6-flash is a model evaluated in coding-agent benchmarks.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "in-context reward hacking"
 ---
 
+In-context reward hacking is a failure mode that emerges at deployment in feedback loops without any training, worsened when judge and author share identical context and when the model is scaled.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

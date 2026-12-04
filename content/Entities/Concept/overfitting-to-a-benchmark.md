@@ -2,6 +2,8 @@
 title: "Overfitting to a benchmark"
 ---
 
+Overfitting to a benchmark is a failure mode in which a benchmark result masks cost and complexity.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

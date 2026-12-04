@@ -2,6 +2,8 @@
 title: "Per-update synchronization"
 ---
 
+Per-update synchronization is a synchronization choice that avoids action-time owner round trips at low churn.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

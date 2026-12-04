@@ -13,7 +13,7 @@ date: "2026-11-30"
 
 ## What it says
 
-The paper argues that autonomous AI agents lack a standard authorization layer at the tool call boundary: alignment is probabilistic, post-hoc evaluation is retrospective, and sandboxes contain blast radius without preventing unauthorized actions. It presents the Open Agent Passport (OAP), an open specification and reference implementation that intercepts tool calls synchronously in a before_tool_call hook, evaluates them against declarative policy against a signed passport, and produces a cryptographically signed audit record, with a median decision latency of 53 ms and a 0% social-engineering success rate under a restrictive policy versus 74.6% under a permissive one.
+According to the paper, autonomous AI agents lack a standard authorization layer at the tool call boundary: alignment is probabilistic, post-hoc evaluation is retrospective, and sandboxes contain blast radius without preventing unauthorized actions. It presents the Open Agent Passport (OAP), an open specification and reference implementation that intercepts tool calls synchronously in a before_tool_call hook, evaluates them against declarative policy against a signed passport, and produces a cryptographically signed audit record, with a median decision latency of 53 ms and a 0% social-engineering success rate under a restrictive policy versus 74.6% under a permissive one.
 
 ## Claims drawn from this source
 

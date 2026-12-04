@@ -2,6 +2,8 @@
 title: "monthly cadence"
 ---
 
+A monthly cadence is the recurring schedule that calibration-drift events bypass in favor of immediate re-calibration.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

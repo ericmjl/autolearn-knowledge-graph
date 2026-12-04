@@ -13,7 +13,7 @@ date: "2026-12-03"
 
 ## What it says
 
-The article argues that standard RAG, which decides how to retrieve at design time, fails on multi-hop questions because a single vector search hands the model topically adjacent but factually useless chunks, while agentic RAG moves the retrieval decision to runtime: a planner decomposes the question, retrieval fans out across heterogeneous backends, memory carries state across turns, and the whole thing loops with a termination condition. A sufficiency gate, a hard ceiling on hops and tokens, and a queryable trace are what make the agentic loop viable in production.
+According to the article, standard RAG, which decides how to retrieve at design time, fails on multi-hop questions because a single vector search hands the model topically adjacent but factually useless chunks, while agentic RAG moves the retrieval decision to runtime: a planner decomposes the question, retrieval fans out across heterogeneous backends, memory carries state across turns, and the whole thing loops with a termination condition. A sufficiency gate, a hard ceiling on hops and tokens, and a queryable trace are what make the agentic loop viable in production.
 
 ## Claims drawn from this source
 

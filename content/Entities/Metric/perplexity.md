@@ -2,6 +2,8 @@
 title: "Perplexity"
 ---
 
+Perplexity is a metric used to score outputs; lower-perplexity outputs receive significantly higher evaluations from LLMs than human evaluators.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

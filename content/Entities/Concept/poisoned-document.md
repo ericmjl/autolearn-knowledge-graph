@@ -2,6 +2,8 @@
 title: "poisoned document"
 ---
 
+A poisoned document is a self-contained evidence chain with authority signals that can out-compete authentic documents and override a model's internal knowledge.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

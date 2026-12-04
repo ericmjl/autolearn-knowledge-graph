@@ -2,6 +2,8 @@
 title: "macro"
 ---
 
+Macro is a metric used to score CDD and Standard RAG on the Epi-Scale synthetic stress test.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

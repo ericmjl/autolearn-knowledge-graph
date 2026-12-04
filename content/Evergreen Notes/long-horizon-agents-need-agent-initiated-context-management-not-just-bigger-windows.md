@@ -30,3 +30,14 @@ The two inputs together say more than either alone. The gap instrument names the
 ## How it relates
 
 - Extends [[the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal|The focused-vs-full prompt gap is the metric that tells you which tokens carry signal]]: Note A builds on Note B’s focused-vs-full gap metric by applying the same failure mode to multi-turn agent context management and adding agent-initiated compression/archive mechanisms.
+
+## Entities mentioned
+
+- [[Entities/Method/acm-post-trained|ACM-Post-Trained]] (Method)
+- [[Entities/Method/agent-initiated-compression|agent-initiated compression]] (Method)
+- [[Entities/Method/heuristic-compression|heuristic compression]] (Method)
+- [[Entities/Method/react|ReAct]] (Method)
+- [[Entities/Dataset/browsecomp-plus|BrowseComp-Plus]] (Dataset)
+- [[Entities/Dataset/deepsearchqa|DeepSearchQA]] (Dataset)
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)
+- [[Entities/Metric/pass-4|Pass@4]] (Metric)

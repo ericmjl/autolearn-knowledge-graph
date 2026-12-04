@@ -2,6 +2,8 @@
 title: "per-model selection"
 ---
 
+Per-model selection is a method that runs paired evaluation per model and selects a harness per model instead of sharing a single harness.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

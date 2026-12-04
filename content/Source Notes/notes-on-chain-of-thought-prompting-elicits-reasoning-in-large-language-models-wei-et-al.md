@@ -13,7 +13,7 @@ date: "2026-11-21"
 
 ## What it says
 
-The source argues that generating a chain of thought—a series of intermediate reasoning steps—significantly improves large language models' ability to perform complex reasoning. It introduces chain-of-thought prompting, where a few chain-of-thought demonstrations are provided as exemplars in the prompt, and shows that this reasoning ability emerges naturally in sufficiently large models. Experiments on three large language models report improved performance across arithmetic, commonsense, and symbolic reasoning tasks, with striking gains on benchmarks such as GSM8K. In particular, a 540B-parameter model prompted with eight chain-of-thought exemplars reaches state-of-the-art accuracy on GSM8K, surpassing even finetuned GPT-3 with a verifier.
+According to the source, generating a chain of thought, a series of intermediate reasoning steps, significantly improves large language models' ability to perform complex reasoning. It introduces chain-of-thought prompting, where a few chain-of-thought demonstrations are provided as exemplars in the prompt, and shows that this reasoning ability emerges naturally in sufficiently large models. Experiments on three large language models report improved performance across arithmetic, commonsense, and symbolic reasoning tasks, with striking gains on benchmarks such as GSM8K. In particular, a 540B-parameter model prompted with eight chain-of-thought exemplars reaches state-of-the-art accuracy on GSM8K, surpassing even finetuned GPT-3 with a verifier.
 
 ## Claims drawn from this source
 

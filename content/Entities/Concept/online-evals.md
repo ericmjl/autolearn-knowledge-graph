@@ -2,6 +2,8 @@
 title: "online evals"
 ---
 
+Online evals score live traces after launch and answer what is happening to users right now.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

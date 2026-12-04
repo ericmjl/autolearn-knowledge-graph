@@ -2,6 +2,8 @@
 title: "quality score"
 ---
 
+A quality score is a judge score used to measure quality.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

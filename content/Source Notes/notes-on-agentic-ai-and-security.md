@@ -13,7 +13,7 @@ date: "2026-11-25"
 
 ## What it says
 
-The article argues that agentic LLM systems are fundamentally vulnerable because LLMs cannot reliably separate instructions from data: anything they read is potentially an instruction. The risk concentrates in the lethal trifecta of sensitive data, untrusted content, and external communication. The practical fix is not a single control but a stack of mitigations that each break one leg of the trifecta: limit what sensitive data the agent can reach, allow-list what untrusted content it may read, and control external communication. Run LLM applications inside containers, split work into small stages where each sub-task blocks at least one trifecta factor, and keep a human in the loop to review every stage.
+According to the article, agentic LLM systems are fundamentally vulnerable because LLMs cannot reliably separate instructions from data: anything they read is potentially an instruction. The risk concentrates in the lethal trifecta of sensitive data, untrusted content, and external communication. The practical fix is not a single control but a stack of mitigations that each break one leg of the trifecta: limit what sensitive data the agent can reach, allow-list what untrusted content it may read, and control external communication. Run LLM applications inside containers, split work into small stages where each sub-task blocks at least one trifecta factor, and keep a human in the loop to review every stage.
 
 ## Claims drawn from this source
 

@@ -2,6 +2,8 @@
 title: "paired trials"
 ---
 
+Paired trials are repeated paired runs used with fresh state-bound receipts to make a release gate honest.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

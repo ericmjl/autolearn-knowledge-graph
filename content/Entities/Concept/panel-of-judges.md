@@ -2,6 +2,8 @@
 title: "panel of judges"
 ---
 
+A panel of judges is a set of judges whose rising disagreement rate flags a rubric that has become ambiguous before the score moves.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

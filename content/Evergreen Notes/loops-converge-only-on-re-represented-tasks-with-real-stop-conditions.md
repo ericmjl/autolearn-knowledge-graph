@@ -32,3 +32,17 @@ Stopping is an infrastructure problem, not a prompting trick. Returns are logari
 ## How it relates
 
 - Extends [[workflows-encode-fixed-paths-agents-need-declarative-criteria|Workflows encode fixed paths; agents need declarative criteria]]: Note A builds on Note B's declarative-criteria/target framing and adds the required contents of that target, the verifier-proxy gap, the editability axis, and stopping as infrastructure.
+
+## Entities mentioned
+
+- [[Entities/Concept/editability-axis|editability axis]] (Concept)
+- [[Entities/Concept/open-ended-image-generation|Open-ended image generation]] (Concept)
+- [[Entities/Concept/re-represented-tasks|re-represented tasks]] (Concept)
+- [[Entities/Concept/real-stop-conditions|real stop conditions]] (Concept)
+- [[Entities/Concept/user-s-intent|user's intent]] (Concept)
+- [[Entities/Concept/verifier|verifier]] (Concept)
+- [[Entities/Method/coding-loops|coding loops]] (Method)
+- [[Entities/Method/loop-engineering|loop engineering]] (Method)
+- [[Entities/Dataset/specbench|SpecBench]] (Dataset)
+- [[Entities/Metric/web-agent-success|web-agent success]] (Metric)
+- [[Entities/Organization/andreessen-horowitz|Andreessen Horowitz]] (Organization)

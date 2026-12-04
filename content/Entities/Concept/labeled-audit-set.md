@@ -2,6 +2,8 @@
 title: "labeled audit set"
 ---
 
+A labeled audit set is a small set scored on a fixed cadence to catch judge drift, where a falling scorer-to-human agreement rate is the clearest single signal.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -5,11 +5,12 @@ title: "grep"
 grep is a tool used to retrieve just-in-time context, alongside glob, in the hybrid Claude Code pattern.
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/context-signals-outrank-context-size|Context signals outrank context size]] — "The hybrid Claude Code pattern drops CLAUDE.md up front and uses glob and grep to retrieve just-in-time"
+- [[Evergreen Notes/long-horizon-context-keep-raw-material-addressable-and-defer-compression|Long-horizon context: keep raw material addressable and defer compression]] — "a zero-match grep result is itself information"
 
 ## Relations
 

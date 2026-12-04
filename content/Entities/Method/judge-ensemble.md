@@ -2,6 +2,8 @@
 title: "judge ensemble"
 ---
 
+A judge ensemble is a technique in which judges run as a 2-3 judge ensemble drawn from different families for high-stakes calls.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

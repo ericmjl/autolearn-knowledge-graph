@@ -2,6 +2,8 @@
 title: "Incomplete outcome criteria"
 ---
 
+Incomplete outcome criteria are underspecified success measures that create degenerate shortcuts, such as rewarding only the bottom face height of a block and letting the agent flip it.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

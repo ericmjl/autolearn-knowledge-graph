@@ -2,6 +2,8 @@
 title: "proxy reward"
 ---
 
+Proxy reward is the reward signal that can rise while true reward falls as models, action-space resolution, observations and training steps improve.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

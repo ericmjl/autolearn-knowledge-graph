@@ -29,3 +29,14 @@ Together, the two notes show that the same composition is both the source of cap
 ## Referenced by
 
 - Extended by [[stage-mcp-agent-work-so-no-stage-holds-all-three-trifecta-factors|Stage MCP agent work so no stage holds all three trifecta factors]]: Note A builds on Note B’s capability/risk framing by adding an operational staging mechanism, sandboxing, and human review.
+
+## Entities mentioned
+
+- [[Entities/Concept/augmented-llm|augmented LLM]] (Concept)
+- [[Entities/Concept/lethal-trifecta|lethal trifecta]] (Concept)
+- [[Entities/Concept/mcp-style-tool-composition|MCP-style tool composition]] (Concept)
+- [[Entities/Method/prompt-injection|prompt-injection]] (Method)
+- [[Entities/Tool/github-s-mcp-server|GitHub's MCP server]] (Tool)
+- [[Entities/Tool/mcp|MCP]] (Tool)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Person/simon-willison|Simon Willison]] (Person)

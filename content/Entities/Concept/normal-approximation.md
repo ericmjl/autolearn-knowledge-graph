@@ -2,6 +2,8 @@
 title: "normal approximation"
 ---
 
+The normal approximation is a statistical approximation that fails when n is small or the proportion is near 0 or 1, making reported precision untrustworthy.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

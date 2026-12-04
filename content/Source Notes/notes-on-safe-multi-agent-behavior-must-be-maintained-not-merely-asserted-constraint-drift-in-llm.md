@@ -13,7 +13,7 @@ date: "2026-11-23"
 
 ## What it says
 
-The paper argues that many failures in LLM-based multi-agent systems share a common structure: safety-critical constraints lose their operational force as they pass through memory, delegation, communication, tool use, audit, and optimization. It names this 'constraint drift' and distinguishes it from reward hacking and goal misgeneralization, which concern flawed objectives rather than preservation failures. It proposes Constraint State Governance (CSG): constraints as signed, versioned tokens with identity, scope, predicate, priority, and expiry, checked against the current signed state digest before critical actions, recorded for audit, and supplied to learning. An AgentLeak replay of 4,979 traces shows output-only filtering leaves internal exposure almost unchanged while transition-level governance catches it.
+According to the paper, many failures in LLM-based multi-agent systems share a common structure: safety-critical constraints lose their operational force as they pass through memory, delegation, communication, tool use, audit, and optimization. It names this 'constraint drift' and distinguishes it from reward hacking and goal misgeneralization, which concern flawed objectives rather than preservation failures. It proposes Constraint State Governance (CSG): constraints as signed, versioned tokens with identity, scope, predicate, priority, and expiry, checked against the current signed state digest before critical actions, recorded for audit, and supplied to learning. An AgentLeak replay of 4,979 traces shows output-only filtering leaves internal exposure almost unchanged while transition-level governance catches it.
 
 ## Claims drawn from this source
 

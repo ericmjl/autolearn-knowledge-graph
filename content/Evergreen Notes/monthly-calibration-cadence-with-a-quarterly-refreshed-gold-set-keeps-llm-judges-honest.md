@@ -31,3 +31,15 @@ Together the two inputs say that calibration is a permanent, layered practice wi
 ## How it relates
 
 - Contradicts [[claim-level-judges-need-repeated-re-validation-not-one-time-calibration|Claim-level judges need repeated re-validation, not one-time calibration]]: A explicitly rejects Cohen's kappa for agreement, while B prescribes Cohen's kappa for chance-correction.
+
+## Entities mentioned
+
+- [[Entities/Concept/judge-drift|judge drift]] (Concept)
+- [[Entities/Concept/phantom-win|phantom win]] (Concept)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/monthly-calibration-run|monthly calibration run]] (Method)
+- [[Entities/Method/quarterly-refresh|quarterly refresh]] (Method)
+- [[Entities/Dataset/human-gold-set|human gold-set]] (Dataset)
+- [[Entities/Metric/cohen-s-kappa|Cohen's kappa]] (Metric)
+- [[Entities/Metric/gwet-s-ac2|Gwet's AC2]] (Metric)
+- [[Entities/Paper/future-agi-guide|Future AGI guide]] (Paper)

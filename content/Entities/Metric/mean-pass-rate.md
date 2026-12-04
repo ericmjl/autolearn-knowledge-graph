@@ -2,6 +2,8 @@
 title: "mean pass rate"
 ---
 
+Mean pass rate is a metric for capability suites; a high average can hide little separation between candidate and baseline.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

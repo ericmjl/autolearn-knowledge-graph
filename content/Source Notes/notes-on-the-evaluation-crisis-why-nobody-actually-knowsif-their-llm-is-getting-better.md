@@ -13,7 +13,7 @@ date: "2026-12-01"
 
 ## What it says
 
-The article argues that LLM teams chase an evaluation crisis: synthetic benchmark suites, BLEU/ROUGE-style metrics, and unversioned eval sets measure the wrong things, so teams ship degraded changes and feel fine. The fix is the SCORE framework: segmented eval suites, contamination control via holdout rotation (30% sealed, 90-day rotation), online production signals, multi-reference golden sets, and ensemble LLM-as-judge with explicit rubrics, built as an eval pyramid with deterministic tests at the bottom and online satisfaction signals at the top.
+According to the article, LLM teams chase an evaluation crisis: synthetic benchmark suites, BLEU/ROUGE-style metrics, and unversioned eval sets measure the wrong things, so teams ship degraded changes and feel fine. The fix is the SCORE framework: segmented eval suites, contamination control via holdout rotation (30% sealed, 90-day rotation), online production signals, multi-reference golden sets, and ensemble LLM-as-judge with explicit rubrics, built as an eval pyramid with deterministic tests at the bottom and online satisfaction signals at the top.
 
 ## Claims drawn from this source
 

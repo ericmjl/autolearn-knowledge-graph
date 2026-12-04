@@ -2,6 +2,8 @@
 title: "Per-failure-mode scoring"
 ---
 
+Per-failure-mode scoring is a method that answers what broke after a response is generated.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

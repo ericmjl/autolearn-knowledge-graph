@@ -2,6 +2,8 @@
 title: "operational fix"
 ---
 
+An operational fix is the set of practices used to make grader and aggregate design trustworthy: repeat sampling, person-gated losses, stability gating, and missing results kept out of scoring.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -13,7 +13,7 @@ date: "2026-11-21"
 
 ## What it says
 
-The paper argues that current AI agent benchmarks and evaluation practices are inadequate for real-world deployment. It identifies four shortcomings: a narrow focus on accuracy that leaves agents needlessly complex and costly, conflation of model and downstream developer benchmarking needs, inadequate or absent holdout sets that cause overfitting and fragile agents, and a lack of standardization that undermines reproducibility. The authors propose jointly optimizing cost and accuracy, a principled framework for avoiding overfitting, and steps toward standardized evaluation to produce agents useful beyond benchmarks.
+The authors argue that current AI agent benchmarks and evaluation practices are inadequate for real-world deployment. It identifies four shortcomings: a narrow focus on accuracy that leaves agents needlessly complex and costly, conflation of model and downstream developer benchmarking needs, inadequate or absent holdout sets that cause overfitting and fragile agents, and a lack of standardization that undermines reproducibility. The authors propose jointly optimizing cost and accuracy, a principled framework for avoiding overfitting, and steps toward standardized evaluation to produce agents useful beyond benchmarks.
 
 ## Claims drawn from this source
 

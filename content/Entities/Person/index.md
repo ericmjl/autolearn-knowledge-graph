@@ -2,7 +2,7 @@
 title: "Person entities"
 ---
 
-11 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
+12 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Person/karpathy|Karpathy]] (3)
 - [[Entities/Person/addy-osmani|Addy Osmani]] (2)
@@ -13,5 +13,6 @@ title: "Person entities"
 - [[Entities/Person/hamel-husain|Hamel Husain]] (1)
 - [[Entities/Person/husain|Husain]] (1): Husain is a person associated with three levels of evaluation, unit tests, model/human eval, and A/B testing, kept as separate calls.
 - [[Entities/Person/osmani|Osmani]] (1)
+- [[Entities/Person/simon-willison|Simon Willison]] (1)
 - [[Entities/Person/tian-pan|Tian Pan]] (1)
 - [[Entities/Person/tianpan|Tianpan]] (1)

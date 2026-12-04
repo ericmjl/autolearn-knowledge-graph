@@ -13,7 +13,7 @@ date: "2026-11-29"
 
 ## What it says
 
-The article argues that LLM routers cut per-request cost by sending each request to the cheapest model that clears a quality bar, but that routing only survives if someone defines, measures, and verifies that bar continuously. It names the Evaluation Trust Tax: when verifying routed traffic means sending every response to an external LLM-as-a-judge, the savings leak back out as evaluation cost. It positions a model-agnostic AI control plane (cost gateway, adaptive routing, continuous evaluation, monitoring, audit) as the layer that makes routing safe to adopt, with purpose-built in-environment evaluators like Fiddler Centor closing the verification gap.
+According to the article, LLM routers cut per-request cost by sending each request to the cheapest model that clears a quality bar, but routing only survives if someone defines, measures, and verifies that bar continuously. It names the Evaluation Trust Tax: when verifying routed traffic means sending every response to an external LLM-as-a-judge, the savings leak back out as evaluation cost. It positions a model-agnostic AI control plane (cost gateway, adaptive routing, continuous evaluation, monitoring, audit) as the layer that makes routing safe to adopt, with purpose-built in-environment evaluators like Fiddler Centor closing the verification gap.
 
 ## Claims drawn from this source
 

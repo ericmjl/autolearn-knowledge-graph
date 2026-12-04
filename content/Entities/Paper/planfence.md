@@ -2,6 +2,8 @@
 title: "PlanFence"
 ---
 
+PlanFence is a paper showing the failure mode in live five-agent systems, where reading a newly revised requirement without checking the plan produces stale actions, while a lineage-validated executor completes the tasks.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

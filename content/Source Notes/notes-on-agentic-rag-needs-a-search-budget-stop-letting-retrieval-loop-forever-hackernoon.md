@@ -13,7 +13,7 @@ date: "2026-12-04"
 
 ## What it says
 
-The article argues that agentic RAG turns retrieval into an adaptive search policy, and that production systems need a budget and a stop contract instead of letting the loop run until the model feels done. The runtime, not the model, owns the budget, tool access, and termination, while the model only prioritizes the next evidence gap.
+According to the article, agentic RAG turns retrieval into an adaptive search policy, and production systems need a budget and a stop contract instead of letting the loop run until the model feels done. The runtime, not the model, owns the budget, tool access, and termination, while the model only prioritizes the next evidence gap.
 
 ## Claims drawn from this source
 

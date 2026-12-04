@@ -17,7 +17,7 @@ ReAct interleaves reasoning traces and task-specific actions so an LLM can both 
 
 ## Claims drawn from this source
 
-- **Reasoning and acting should be interleaved.** The paper argues that LLMs should generate reasoning traces and task-specific actions in an interleaved manner to get synergy between the two.
+- **Reasoning and acting should be interleaved.** According to the paper, LLMs should generate reasoning traces and task-specific actions in an interleaved manner to get synergy between the two.
 - **Reasoning traces support action-plan management.** Reasoning traces help the model induce, track, and update action plans and handle exceptions.
 - **Actions ground the model in external sources.** Actions allow the model to interface with external sources such as knowledge bases or environments to gather additional information.
 - **ReAct reduces hallucination and error propagation.** On HotpotQA and Fever, interacting with a simple Wikipedia API helps overcome hallucination and error propagation prevalent in chain-of-thought reasoning.

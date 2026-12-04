@@ -2,6 +2,8 @@
 title: "output-format conformance"
 ---
 
+Output-format conformance is a metric tracked with control charts alongside tool-call success rate, mean trajectory length, and judge score distribution to catch gradual departure early.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

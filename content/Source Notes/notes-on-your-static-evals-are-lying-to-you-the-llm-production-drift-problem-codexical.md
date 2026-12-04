@@ -13,7 +13,7 @@ date: "2026-12-04"
 
 ## What it says
 
-Static evals go stale at deployment: the source argues production LLM behavior drifts through provider updates, shifting input distributions, prompt accumulation, and context-length mismatch, so teams need a reference dataset of behavioral anchors evaluated continuously against the model's own baseline rather than a frozen golden set.
+Static evals go stale at deployment: according to the source, production LLM behavior drifts through provider updates, shifting input distributions, prompt accumulation, and context-length mismatch, so teams need a reference dataset of behavioral anchors evaluated continuously against the model's own baseline rather than a frozen golden set.
 
 ## Claims drawn from this source
 

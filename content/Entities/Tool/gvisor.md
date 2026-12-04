@@ -5,11 +5,12 @@ title: "gVisor"
 gVisor is a sandbox tool used for LLM-generated code, sitting between containers for trusted code and Firecracker microVMs for hostile binaries.
 
 **Type:** Tool  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/containment-depth-tracks-how-hostile-the-agent-s-code-is|Containment depth tracks how hostile the agent's code is]] — "gVisor for LLM-generated code"
+- [[Evergreen Notes/live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox|Live-internet evals need perimeters and an offline world, not just a sandbox]] — "as OpenAI's red-team agents found in Kata Containers, gVisor, and Moby/Docker syscall filters"
 - [[Source Notes/notes-on-securing-our-frontier-model-training-environment|Notes on: Securing our frontier model training environment]] — "Findings led to patches (Kata Containers, gVisor, Moby/Docker, kernel CVEs)"
 
 ## Relations

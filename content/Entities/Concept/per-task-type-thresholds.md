@@ -2,6 +2,8 @@
 title: "Per-task-type thresholds"
 ---
 
+Per-task-type thresholds are separate cutoffs for different task types rather than one global cutoff, keeping escalation bands honest when wrong answers carry different costs.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

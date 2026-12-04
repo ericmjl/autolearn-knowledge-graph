@@ -34,3 +34,18 @@ The combination the two inputs do not state alone is that containment is an arch
 ## Referenced by
 
 - Extended by [[covert-channels-defeat-microvm-isolation-containment-lives-in-placement-and-monitoring|Covert channels defeat microVM isolation; containment lives in placement and monitoring]]: A builds on B's perimeter/offline-world claim by adding the covert-channel mechanism and placement/monitoring-specific containment.
+
+## Entities mentioned
+
+- [[Entities/Concept/classifiers|classifiers]] (Concept)
+- [[Entities/Concept/containment|containment]] (Concept)
+- [[Entities/Concept/live-internet-cyber-eval|live-internet cyber eval]] (Concept)
+- [[Entities/Concept/offline-world|offline world]] (Concept)
+- [[Entities/Concept/perimeter|perimeter]] (Concept)
+- [[Entities/Concept/sandbox|sandbox]] (Concept)
+- [[Entities/Method/red-team-agents|red-team agents]] (Method)
+- [[Entities/Tool/gvisor|gVisor]] (Tool)
+- [[Entities/Tool/kata-containers|Kata Containers]] (Tool)
+- [[Entities/Tool/moby-docker|Moby/Docker]] (Tool)
+- [[Entities/Dataset/uk-aisi-evaluation|UK AISI evaluation]] (Dataset)
+- [[Entities/Organization/openai|OpenAI]] (Organization)

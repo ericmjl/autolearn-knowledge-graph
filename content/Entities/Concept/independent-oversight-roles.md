@@ -2,6 +2,8 @@
 title: "independent oversight roles"
 ---
 
+Independent oversight roles are a governance pattern that separates the checker from the checked, so that separate branches or bodies exercise authority over one another and keep agents honest.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

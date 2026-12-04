@@ -2,6 +2,8 @@
 title: "Pan et al. (2022)"
 ---
 
+Pan et al. (2022) is a paper showing that larger models, finer action-space resolution, more accurate observations, and more training steps each raise proxy reward while lowering true reward.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

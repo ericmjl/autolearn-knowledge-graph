@@ -32,3 +32,13 @@ Model routing pays only when the price gap between cheap and frontier models cov
 ## Referenced by
 
 - Extended by [[tight-price-gaps-make-the-evaluation-trust-tax-erase-routing-savings|Tight price gaps make the evaluation trust tax erase routing savings]]: Note A builds on Note B’s price-gap/judge-tax arithmetic by adding in-environment evaluation, per-model monitoring, and audit-trail requirements.
+
+## Entities mentioned
+
+- [[Entities/Concept/classifiers|classifiers]] (Concept)
+- [[Entities/Concept/judge-tax|judge tax]] (Concept)
+- [[Entities/Method/50-prompt-eval|50-prompt eval]] (Method)
+- [[Entities/Method/model-routing|Model routing]] (Method)
+- [[Entities/Tool/gemini-2.5-flash|Gemini-2.5-Flash]] (Tool)
+- [[Entities/Tool/sonnet|Sonnet]] (Tool)
+- [[Entities/Metric/escalation-rate|escalation rate]] (Metric)

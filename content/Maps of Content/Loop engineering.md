@@ -82,6 +82,7 @@
 - [[notes-on-bad-genius-when-counterfactual-protocols-expose-harness-evolution-cheats|Bad Genius: When Counterfactual Protocols Expose Harness Evolution Cheats]]
 - [[notes-on-your-users-drift-while-your-model-stands-still-tianpan-co|Your Users Drift While Your Model Stands Still - TianPan.co]]
 - [[notes-on-specification-gaming-the-flip-side-of-ai-ingenuity|Specification gaming: the flip side of AI ingenuity]]
+- [[notes-on-harness-design-for-long-running-apps|Harness design for long-running apps]]
 
 ## Notes
 

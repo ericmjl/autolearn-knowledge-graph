@@ -2,6 +2,8 @@
 title: "mini-SWE-agent"
 ---
 
+mini-SWE-agent is a harness whose 1.x version parses actions from output strings and whose 2.x version uses tool calling.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Logical Contradiction"
 ---
 
+Logical Contradiction is a category of adversarial records in the Epi-Scale synthetic stress test, where CDD scores 83.2% versus 75.4% for Standard RAG.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

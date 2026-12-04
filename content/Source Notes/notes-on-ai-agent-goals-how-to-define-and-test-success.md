@@ -13,7 +13,7 @@ date: "2026-12-03"
 
 ## What it says
 
-The article argues that agent goals fail when they describe an activity instead of a checkable outcome. A useful goal defines the end state, the evidence that counts as completion, the constraints and permissions, the available context and tools, and the response for ambiguity or failure. It covers specification gaming, goal misgeneralisation, and reward tampering as distinct failure modes, and argues for whole-task evaluation over single-answer scoring, with architecture chosen by task structure rather than agent count.
+According to the article, agent goals fail when they describe an activity instead of a checkable outcome. A useful goal defines the end state, the evidence that counts as completion, the constraints and permissions, the available context and tools, and the response for ambiguity or failure. It covers specification gaming, goal misgeneralisation, and reward tampering as distinct failure modes, and argues for whole-task evaluation over single-answer scoring, with architecture chosen by task structure rather than agent count.
 
 ## Claims drawn from this source
 

@@ -2,6 +2,8 @@
 title: "judge score distribution"
 ---
 
+Judge score distribution is a metric monitored with SPC and control charts to catch gradual departure early.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

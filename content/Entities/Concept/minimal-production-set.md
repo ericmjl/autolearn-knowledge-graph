@@ -2,6 +2,8 @@
 title: "minimal production set"
 ---
 
+The minimal production set for evals on LLM agents is a set of components: a capability suite for target scenarios, a regression suite built from incidents, trajectory checks at the tool-call level, a calibrated LLM-as-judge, and online monitoring on a traffic sample.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

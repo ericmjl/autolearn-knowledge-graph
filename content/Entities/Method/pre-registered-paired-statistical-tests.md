@@ -2,6 +2,8 @@
 title: "pre-registered paired statistical tests"
 ---
 
+Pre-registered paired statistical tests are paired statistical tests fixed in advance, used to evaluate harness evolution.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

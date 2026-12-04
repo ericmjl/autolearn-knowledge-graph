@@ -13,7 +13,7 @@ date: "2026-12-02"
 
 ## What it says
 
-This article argues that pure vector search is a systematically inadequate retriever for production RAG because embeddings are approximation engines that collapse small but critical distinctions between entities. It shows that production queries are mostly hybrid (semantic intent plus exact identifiers), that BM25 plus vector search fused with Reciprocal Rank Fusion is the architecturally correct answer, and that a cross-encoder reranking stage adds a final precision gain.
+The author argues that pure vector search is a systematically inadequate retriever for production RAG because embeddings are approximation engines that collapse small but critical distinctions between entities. It shows that production queries are mostly hybrid (semantic intent plus exact identifiers), that BM25 plus vector search fused with Reciprocal Rank Fusion is the architecturally correct answer, and that a cross-encoder reranking stage adds a final precision gain.
 
 ## Claims drawn from this source
 

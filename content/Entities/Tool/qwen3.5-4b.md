@@ -2,6 +2,8 @@
 title: "Qwen3.5-4B"
 ---
 
+Qwen3.5-4B is a model fine-tuned by Braintrust on 4,000 human-labeled Aegis examples.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "online monitoring"
 ---
 
+Online monitoring is a component of the minimal production set for evals on LLM agents, run on a traffic sample.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -13,7 +13,7 @@ date: "2026-12-02"
 
 ## What it says
 
-The article argues that a human's shrug at a flaky test is a load-bearing immune system that machines strip away: an agent sees a red X as ground truth and acts, turning nondeterministic test substrate into corrupted training signal at machine speed. Flakiness is not rare (roughly 1.5% of Google's test runs, about 16% of its tests; 84% of retried failures turn out to be flakes), and flakes can corrupt four ways, phantom fix, false revert, token furnace, and the learned shortcut. Quarantine gates are prerequisites, not cleanup, and a fleet of agents is the best flake detector it has ever had. Test determinism should be treated as an SLO, with autonomous-agent access gated on it.
+According to the article, a human's shrug at a flaky test is a load-bearing immune system that machines strip away: an agent sees a red X as ground truth and acts, turning nondeterministic test substrate into corrupted training signal at machine speed. Flakiness is not rare (roughly 1.5% of Google's test runs, about 16% of its tests; 84% of retried failures turn out to be flakes), and flakes can corrupt four ways, phantom fix, false revert, token furnace, and the learned shortcut. Quarantine gates are prerequisites, not cleanup, and a fleet of agents is the best flake detector it has ever had. Test determinism should be treated as an SLO, with autonomous-agent access gated on it.
 
 ## Claims drawn from this source
 

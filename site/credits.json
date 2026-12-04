@@ -734,6 +734,13 @@
   "publication": "Wenxuan Ding",
   "date": "2026-08-06"
  },
+ "harness-design-for-long-running-apps": {
+  "title": "Harness design for long-running apps",
+  "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+  "authors": "",
+  "publication": "Anthropic",
+  "date": "2026-03-24"
+ },
  "harness-engineering-for-self-improvement": {
   "title": "Harness Engineering for Self-Improvement",
   "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",

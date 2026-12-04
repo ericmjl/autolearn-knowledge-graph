@@ -2,6 +2,8 @@
 title: "mean score"
 ---
 
+Mean score is a metric used to compare harnesses and rank them under a delivery objective.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

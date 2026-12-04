@@ -13,7 +13,7 @@ date: "2026-11-22"
 
 ## What it says
 
-Managed Code's 2026 write-up argues that AI agents are often already more expensive than the humans they replace: heavy agentic setups run $60,000 to $300,000 a year in compute, comparable to a developer's salary, while teams also pay a hidden second bill for the humans who still monitor, correct, and review agent output. The fix is not abandoning agents but scoping them to bounded, verifiable tasks, routing routine work to cheap models, replacing manual review with automated verification, and controlling tokens, all measured as cost per accepted result rather than cost per token.
+According to Managed Code's 2026 write-up, AI agents are often already more expensive than the humans they replace: heavy agentic setups run $60,000 to $300,000 a year in compute, comparable to a developer's salary, while teams also pay a hidden second bill for the humans who still monitor, correct, and review agent output. The fix is not abandoning agents but scoping them to bounded, verifiable tasks, routing routine work to cheap models, replacing manual review with automated verification, and controlling tokens, all measured as cost per accepted result rather than cost per token.
 
 ## Claims drawn from this source
 

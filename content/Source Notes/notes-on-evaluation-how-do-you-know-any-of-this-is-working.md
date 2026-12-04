@@ -13,7 +13,7 @@ date: "2026-11-29"
 
 ## What it says
 
-The article argues that evaluation, not demo feel, is what makes a knowledge layer or agent system trustworthy: measure retrieval and generation separately, gate releases on a golden set, and instrument production so silent regressions surface before users do. It treats the LLM judge and the golden set as maintained assets rather than one-off fixtures, with calibration against human labels and re-calibration after judge-model upgrades, paired significance testing for deltas, and refresh of the golden set against real production failures. It distinguishes tools for the offline half (golden set, offline metrics) from the online half ( traces, sampled answers, thumbs and escalations as labels), and warns that an eval rig is only worth building when the blast radius (customers, money, compliance) justifies it.
+According to the article, evaluation, not demo feel, is what makes a knowledge layer or agent system trustworthy: measure retrieval and generation separately, gate releases on a golden set, and instrument production so silent regressions surface before users do. It treats the LLM judge and the golden set as maintained assets rather than one-off fixtures, with calibration against human labels and re-calibration after judge-model upgrades, paired significance testing for deltas, and refresh of the golden set against real production failures. It distinguishes tools for the offline half (golden set, offline metrics) from the online half ( traces, sampled answers, thumbs and escalations as labels), and warns that an eval rig is only worth building when the blast radius (customers, money, compliance) justifies it.
 
 ## Claims drawn from this source
 

@@ -2,6 +2,8 @@
 title: "Production inputs"
 ---
 
+Real inputs sent by users, used to build golden datasets paired with reviewed expected outputs.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 
