@@ -2,6 +2,8 @@
 title: "green exit code"
 ---
 
+A green exit code is an unattended agent's self-assessment, not a measurement: the model exits a loop with a "done" token, the orchestrator trusts it, and nothing checks the work.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

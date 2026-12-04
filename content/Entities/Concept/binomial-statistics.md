@@ -2,6 +2,8 @@
 title: "binomial statistics"
 ---
 
+Binomial statistics describe the error of a pass-rate estimate, with standard error sqrt(p(1-p)/n).
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

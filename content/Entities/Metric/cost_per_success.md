@@ -2,6 +2,8 @@
 title: "cost_per_success"
 ---
 
+cost_per_success is a metric used to measure the economics of LLM-agent evals.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

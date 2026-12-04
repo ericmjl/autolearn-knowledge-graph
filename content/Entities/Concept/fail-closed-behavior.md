@@ -2,6 +2,8 @@
 title: "Fail-closed behavior"
 ---
 
+Fail-closed behavior is a property in which failures return an error or nothing rather than answering from model memory or stale data.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

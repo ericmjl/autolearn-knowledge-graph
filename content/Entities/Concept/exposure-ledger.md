@@ -2,6 +2,8 @@
 title: "Exposure ledger"
 ---
 
+An exposure ledger is a pre-harness inventory of genuinely hard cases: count them, split dev and holdout hard, budget the looks, refill from production, and keep holdout cases away from models.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

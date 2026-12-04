@@ -2,6 +2,8 @@
 title: "flaky test substrate"
 ---
 
+Flaky test substrate is a condition that poisons agent loops, so quarantine and attribution happen before the loop.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "attack success rate"
 ---
 
+Attack success rate is a metric that measures how often a poisoning attack succeeds, reported as a percentage on benchmarks such as HotpotQA, MS-MARCO and NQ.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

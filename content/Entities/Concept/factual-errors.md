@@ -2,6 +2,8 @@
 title: "Factual errors"
 ---
 
+Factual errors are mistakes that retrieval-augmented generation does not eliminate.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

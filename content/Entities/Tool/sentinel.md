@@ -2,6 +2,8 @@
 title: "SENTINEL"
 ---
 
+SENTINEL is a tool whose probes measure static recall and that is run on each deploy.
+
 **Type:** Tool  
 **Also called:** sentinels  
 **Mentioned in:** 2 notes

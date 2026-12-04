@@ -2,6 +2,8 @@
 title: "Claude Haiku 4.5"
 ---
 
+Claude Haiku 4.5 is a model used as an example in encrypted-reasoning and harness-evolution notes: it can be coerced to transcribe injected traces verbatim, and a call-matched baseline recovers 49% of its gain.
+
 **Type:** Tool  
 **Mentioned in:** 3 notes
 

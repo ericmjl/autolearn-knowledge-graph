@@ -2,6 +2,8 @@
 title: "work ledger"
 ---
 
+A work ledger is the record produced by contribution attribution from multi-agent traces.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

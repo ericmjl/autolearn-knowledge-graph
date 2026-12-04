@@ -2,6 +2,8 @@
 title: "Escalation thresholds"
 ---
 
+Escalation thresholds are cutoffs set from measured error rates per score band on the team's own traffic, not copied from a guide or guessed from a raw confidence number.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

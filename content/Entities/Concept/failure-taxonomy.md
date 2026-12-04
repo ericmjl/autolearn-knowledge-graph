@@ -2,7 +2,7 @@
 title: "failure taxonomy"
 ---
 
-A failure taxonomy groups issues from error analysis into categories such as prompt problems, tool design problems, model limitations, tool failures, and data gaps until no new category surfaces.
+A failure taxonomy is a grouping of issues into categories such as prompt problems, tool design problems, model limitations, tool failures and data gaps, used to organize error analysis and score hallucination.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

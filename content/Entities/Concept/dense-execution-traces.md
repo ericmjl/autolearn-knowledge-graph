@@ -2,6 +2,8 @@
 title: "dense execution traces"
 ---
 
+Dense execution traces are the traces and execution-derived proxies that harness evolution adapts on, with proposers and judges reasoning over them instead of a correctness oracle in the loop.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

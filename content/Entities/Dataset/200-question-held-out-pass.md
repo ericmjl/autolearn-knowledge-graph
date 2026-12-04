@@ -2,6 +2,8 @@
 title: "200-question held-out pass"
 ---
 
+A 200-question held-out evaluation pass that runs the full candidate end-to-end and is scored by an LLM-as-judge to gate on aggregate regression, loss to the production baseline, or a per-question threshold breach.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

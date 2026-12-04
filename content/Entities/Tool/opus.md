@@ -2,6 +2,8 @@
 title: "Opus"
 ---
 
+Opus is a frontier model; it reaches 95.1% accuracy alone in a sampled escalation note and is used as a reference for harness-updating capability.
+
 **Type:** Tool  
 **Mentioned in:** 3 notes
 

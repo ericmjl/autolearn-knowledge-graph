@@ -2,6 +2,8 @@
 title: "compaction guidance"
 ---
 
+Compaction guidance is explicit profile guidance that keeps runs from skipping compaction on new large tasks or answering from summarized conversation instead of reading the offloaded history file.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

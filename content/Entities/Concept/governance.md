@@ -2,6 +2,8 @@
 title: "governance"
 ---
 
+Governance is the constraints applied to agents; it is not a dial that improves things monotonically, and more constraints are not the fix.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

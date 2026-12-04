@@ -2,6 +2,8 @@
 title: "causal sensitivity"
 ---
 
+Causal sensitivity is a metric that measures how much a model's accuracy drops when mistakes are injected into a trace.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

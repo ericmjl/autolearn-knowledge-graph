@@ -2,6 +2,8 @@
 title: "4B student"
 ---
 
+A 4B student is a compact model that runs the same frozen harness after teacher reasoning and injected-failure recovery are distilled into it.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

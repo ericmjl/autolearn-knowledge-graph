@@ -2,6 +2,8 @@
 title: "audit-style probe"
 ---
 
+An audit-style probe is a verification technique used before trusting a benchmark score.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

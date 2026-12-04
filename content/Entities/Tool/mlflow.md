@@ -2,7 +2,7 @@
 title: "MLflow"
 ---
 
-MLflow is a tool that supplies the mechanics for tracing agent runs, propagating OpenTelemetry GenAI conventions, collecting traces, metrics, logs and evaluations, keeping artifacts, attaching sampled LLM-as-a-judge scores, and alerting on behavior drift.
+MLflow is a tool that supplies mechanics for tracing agent runs, including span trees, OpenTelemetry GenAI conventions, traces, metrics, logs, evaluations, artifact retention, judge scores, drift alerts, and sampling, redaction and retention decisions.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

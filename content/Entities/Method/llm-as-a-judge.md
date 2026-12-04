@@ -2,7 +2,7 @@
 title: "LLM-as-a-judge"
 ---
 
-LLM-as-a-judge is a method that uses an LLM to evaluate or label outputs, such as subjective assessments, traces and atomic claims, while deterministic checks decide.
+LLM-as-a-judge is a method that uses a language model to score or label outputs, traces and claims, such as subjective assessments and supported/unsupported claim checks, while deterministic checks decide final outcomes.
 
 **Type:** Method  
 **Also called:** LLM judge, LLM judges, LLM-as-judge  

@@ -2,6 +2,8 @@
 title: "wrong answer key"
 ---
 
+A wrong answer key is a faulty expected-answer record that makes a correct answer look like an agent failure.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

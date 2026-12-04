@@ -2,6 +2,8 @@
 title: "Feature drift"
 ---
 
+Feature drift is the shift in schemas, one of the drift modes alongside data drift and concept drift.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

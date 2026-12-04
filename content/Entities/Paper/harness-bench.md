@@ -2,6 +2,8 @@
 title: "Harness-Bench"
 ---
 
+Harness-Bench is a paper evaluating agent harnesses across models and realistic workflows, reporting results on 274 general tasks and 1,408 scored modules.
+
 **Type:** Paper  
 **Mentioned in:** 2 notes
 

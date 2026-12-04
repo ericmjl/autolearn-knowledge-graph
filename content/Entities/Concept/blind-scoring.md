@@ -2,6 +2,8 @@
 title: "Blind scoring"
 ---
 
+Blind scoring is a way of scoring outputs that conflates authorship, style, and quality.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

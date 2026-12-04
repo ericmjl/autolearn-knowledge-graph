@@ -2,6 +2,8 @@
 title: "Nanobot"
 ---
 
+Nanobot is an agent harness compared with other harnesses on API cost, requests per task and full-credit attainment.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

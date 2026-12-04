@@ -34,4 +34,15 @@ Read the component metrics, not the average: per-query token counts, relevance s
 
 ## Entities mentioned
 
+- [[Entities/Concept/aggregate-quality-scores|aggregate quality scores]] (Concept)
+- [[Entities/Concept/component-level-trace-visibility|component-level trace visibility]] (Concept)
+- [[Entities/Concept/drift-loop|drift loop]] (Concept)
+- [[Entities/Concept/human-review-gate|human review gate]] (Concept)
 - [[Entities/Concept/judge-drift|judge drift]] (Concept)
+- [[Entities/Concept/total-tokens|total tokens]] (Concept)
+- [[Entities/Method/staged-rubric-change|staged rubric change]] (Method)
+- [[Entities/Method/strategic-manual-sampling|strategic manual sampling]] (Method)
+- [[Entities/Tool/evaluation-api|Evaluation API]] (Tool)
+- [[Entities/Dataset/calibration-set|calibration set]] (Dataset)
+- [[Entities/Metric/average-relevance|average relevance]] (Metric)
+- [[Entities/Metric/quality-score|quality score]] (Metric)

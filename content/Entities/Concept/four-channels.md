@@ -2,6 +2,8 @@
 title: "Four channels"
 ---
 
+Four channels are the ways held-out evaluation cases get consumed: vendor training, direct exposure during development, fitting through the human loop, and persistence inside agent workspaces.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

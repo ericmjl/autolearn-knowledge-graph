@@ -2,7 +2,7 @@
 title: "pass rate"
 ---
 
-Pass rate is the measure a deploy-time CI gate checks against a bar, failing the build when it drops below that bar.
+Pass rate is a metric used to score performance; it is checked against bars and baselines to detect drops, and average pass rate can hide gaps between models.
 
 **Type:** Metric  
 **Mentioned in:** 3 notes

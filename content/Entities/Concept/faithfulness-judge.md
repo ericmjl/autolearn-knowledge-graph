@@ -2,6 +2,8 @@
 title: "Faithfulness judge"
 ---
 
+A faithfulness judge scores a grounded answer against its retrieved context; in production it is calibrated against human labels and re-checked after every upgrade.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

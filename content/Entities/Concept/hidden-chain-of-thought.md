@@ -2,6 +2,8 @@
 title: "hidden chain-of-thought"
 ---
 
+A hidden chain-of-thought is a frontier model's encrypted reasoning trace that can be replayed as trusted, authoritative state across sessions, users, and models.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

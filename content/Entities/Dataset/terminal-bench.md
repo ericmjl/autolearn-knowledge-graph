@@ -2,7 +2,7 @@
 title: "Terminal-Bench"
 ---
 
-Terminal-Bench is a benchmark used to measure agent performance, with scores reported for agents on its tasks.
+Terminal-Bench is a benchmark used to measure agent pass rates and long-horizon agent performance.
 
 **Type:** Dataset  
 **Mentioned in:** 3 notes

@@ -2,6 +2,8 @@
 title: "artifact"
 ---
 
+The concrete output of an agent run, such as a row, file, branch or work actually done, that checks and judges must assert on rather than the transcript.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

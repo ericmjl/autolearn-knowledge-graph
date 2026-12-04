@@ -2,6 +2,8 @@
 title: "complete traces"
 ---
 
+Complete traces are full execution traces that let TracElephant attribute which agent and which step failed, yielding 65.9% agent-level and 30.3% step-level attribution accuracy.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

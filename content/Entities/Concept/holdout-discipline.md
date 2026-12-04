@@ -2,6 +2,8 @@
 title: "Holdout discipline"
 ---
 
+Holdout discipline is the practice of counting, splitting, budgeting, refilling, routing and keeping holdouts read-only, treating them as a finite supply.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

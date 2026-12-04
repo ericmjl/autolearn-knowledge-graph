@@ -2,6 +2,8 @@
 title: "cost per success"
 ---
 
+Cost per success is the full cost of LLM, tools, infrastructure, and human review divided by successful tasks.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

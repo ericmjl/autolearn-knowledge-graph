@@ -2,6 +2,8 @@
 title: "Coverage drift"
 ---
 
+Coverage drift is a metric that catches corpus decay before stale documents surface in live queries, acting as a leading indicator ahead of stale retrieval rate.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

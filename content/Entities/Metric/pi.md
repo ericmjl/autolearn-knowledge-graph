@@ -2,7 +2,7 @@
 title: "pi"
 ---
 
-pi is a metric reported alongside beta for models in a faithfulness-judge evaluation.
+pi is a metric for judge discriminability, reported alongside beta self-preference in evaluation of judges.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

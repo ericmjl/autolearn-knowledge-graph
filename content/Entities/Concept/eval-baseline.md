@@ -2,6 +2,8 @@
 title: "Eval baseline"
 ---
 
+An eval baseline is a borrowed reference that certifies the behavior of some past day, so it needs a scheduled re-baseline cadence matched to how fast the world moves.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

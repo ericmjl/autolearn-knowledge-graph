@@ -2,6 +2,8 @@
 title: "Concept drift"
 ---
 
+Concept drift is a shift in the inputs-to-outputs relationship, distinct from data drift and feature drift.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "warm-pool idle cost"
 ---
 
+Warm-pool idle cost is the idle-capacity cost of warm pools that, with image distribution and networking overhead, decides whether a microVM fleet holds sub-second cold starts.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

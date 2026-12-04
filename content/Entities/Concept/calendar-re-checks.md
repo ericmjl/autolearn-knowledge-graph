@@ -2,6 +2,8 @@
 title: "calendar re-checks"
 ---
 
+Calendar re-checks are scheduled baseline re-checks that can silently stop being the right baseline, since triggers such as judge or simulator change, candidate-pool shift, near-equal candidate set, behavioral-snapshot divergence and SPC departure fire faster than any schedule.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "kappa"
 ---
 
-Kappa is a chance-corrected measure of judge agreement used alongside exact match for LLM-as-a-judge models.
+Kappa is a chance-corrected measure of judge agreement, used to size calibration sets and compare judges; exact match overstates it by 33-41 points.
 
 **Type:** Method  
 **Mentioned in:** 2 notes
@@ -14,6 +14,9 @@ Kappa is a chance-corrected measure of judge agreement used alongside exact matc
 
 ## Relations
 
+- depends on [[Entities/Concept/chance-correction-denominator|chance-correction denominator]] — "The mechanism is the chance-correction denominator. Cohen's kappa is (p_o - p_e)/(1 - p_e), and p_e is a function of the label marginals." ([[Evergreen Notes/judge-calibration-sets-must-be-sized-by-the-rarest-class-not-a-round-number|Judge calibration sets must be sized by the rarest class, not a round number]])
 - contrasts with [[Entities/Metric/exact-match|exact match]] — "the best-performing Gemini 3.1 Pro shows exact match 0.849 versus kappa 0.511" ([[Source Notes/notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models|Notes on: Reliability without Validity: A Systematic, Large-Scale Evaluation of LLM-as-a-Judge Models Across Agreement, Consistency, and Bias]])
+- contrasts with [[Entities/Metric/interval-width|interval width]] — "interval width instead of the kappa point estimate as the number to watch" ([[Evergreen Notes/judge-calibration-sets-must-be-sized-by-the-rarest-class-not-a-round-number|Judge calibration sets must be sized by the rarest class, not a round number]])
+- measures [[Entities/Method/balanced-binary-criteria|balanced binary criteria]] — "decomposing the same traces into three balanced binary criteria gives kappa 0.78 on 50 examples" ([[Evergreen Notes/judge-calibration-sets-must-be-sized-by-the-rarest-class-not-a-round-number|Judge calibration sets must be sized by the rarest class, not a round number]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

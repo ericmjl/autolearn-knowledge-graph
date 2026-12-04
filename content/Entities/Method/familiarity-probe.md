@@ -2,6 +2,8 @@
 title: "Familiarity probe"
 ---
 
+A familiarity probe is a set of held-out answers from other tools, styles, or domains that a faithfulness judge must grade fairly, confirming that its verdict does not swing with perplexity.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

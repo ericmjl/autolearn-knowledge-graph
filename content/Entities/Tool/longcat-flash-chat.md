@@ -2,6 +2,8 @@
 title: "LongCat-Flash-Chat"
 ---
 
+LongCat-Flash-Chat is a judge model with high discriminability but heavy self-preference.
+
 **Type:** Tool  
 **Mentioned in:** 3 notes
 

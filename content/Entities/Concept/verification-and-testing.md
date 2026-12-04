@@ -2,6 +2,8 @@
 title: "verification and testing"
 ---
 
+Verification and testing is a structural requirement rather than a courtesy, used to keep agent weakness from becoming silent failure.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

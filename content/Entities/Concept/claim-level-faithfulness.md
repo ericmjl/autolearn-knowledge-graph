@@ -2,6 +2,8 @@
 title: "Claim-level faithfulness"
 ---
 
+Claim-level faithfulness checks that an answer stayed inside the retrieved context.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

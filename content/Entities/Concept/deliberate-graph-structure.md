@@ -2,6 +2,8 @@
 title: "Deliberate graph structure"
 ---
 
+Deliberate graph structure is the organized arrangement of focused agents that makes their benefit depend on structure rather than open-ended swarming.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

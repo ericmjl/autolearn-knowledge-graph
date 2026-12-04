@@ -2,6 +2,8 @@
 title: "economics"
 ---
 
+Economics is the cost side of LLM-agent evaluation, measured with cost_per_success.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

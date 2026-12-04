@@ -2,6 +2,8 @@
 title: "unstructured debate layer"
 ---
 
+An unstructured debate layer is a debate approach that, on contested material, manufactures false consensus instead of resolving ambiguity.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

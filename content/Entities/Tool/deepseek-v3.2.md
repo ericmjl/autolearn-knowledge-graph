@@ -2,7 +2,7 @@
 title: "DeepSeek-V3.2"
 ---
 
-DeepSeek-V3.2 is a model that scores pi=0.82 and beta=0.226.
+DeepSeek-V3.2 is a model scored for judge discriminability and self-preference, with pi=0.82 and beta=0.226.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

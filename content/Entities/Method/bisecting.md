@@ -2,6 +2,8 @@
 title: "bisecting"
 ---
 
+Bisecting is a technique for telling whether a diff broke a failure or it was already broken, by checking against the base commit.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

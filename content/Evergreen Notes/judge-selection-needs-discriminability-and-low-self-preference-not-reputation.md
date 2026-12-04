@@ -42,11 +42,14 @@ Choosing a faithfulness judge therefore means screening for discriminability fir
 ## Entities mentioned
 
 - [[Entities/Concept/discriminability|Discriminability]] (Concept)
+- [[Entities/Concept/machiavellian-judges|Machiavellian Judges]] (Concept)
 - [[Entities/Concept/self-preference|Self-preference]] (Concept)
+- [[Entities/Concept/split-preference|split preference]] (Concept)
 - [[Entities/Method/chain-of-thought-prompting|Chain-of-thought prompting]] (Method)
 - [[Entities/Method/structured-multi-dimensional-forced-choice-evaluation|Structured multi-dimensional forced-choice evaluation]] (Method)
 - [[Entities/Tool/deepseek-v3-0324|DeepSeek-V3-0324]] (Tool)
 - [[Entities/Tool/deepseek-v3.2|DeepSeek-V3.2]] (Tool)
 - [[Entities/Tool/longcat-flash-chat|LongCat-Flash-Chat]] (Tool)
+- [[Entities/Tool/qwen3-235b-a22b-thinking-2507|Qwen3-235B-A22B-Thinking-2507]] (Tool)
 - [[Entities/Metric/beta|beta]] (Metric)
 - [[Entities/Metric/pi|pi]] (Metric)

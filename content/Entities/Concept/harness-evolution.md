@@ -2,7 +2,7 @@
 title: "harness evolution"
 ---
 
-Harness evolution is the evolution of a harness that must gate the holdout tasks and the verifier before the loop starts; held-out evaluation gates it, while layered checks only guide it.
+Harness evolution is the optimization of the harness itself, adapting tools, feedback, memory, recovery logic and workflow through a loop while evaluator and permission controls stay outside it.
 
 **Type:** Concept  
 **Also called:** harness-evolution  

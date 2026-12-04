@@ -2,6 +2,8 @@
 title: "Eval gates"
 ---
 
+Eval gates are checks placed at the onset seam where a trajectory first drifts, not at end of run.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

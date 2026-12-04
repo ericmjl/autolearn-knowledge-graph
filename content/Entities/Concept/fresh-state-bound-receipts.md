@@ -2,6 +2,8 @@
 title: "Fresh state-bound receipts"
 ---
 
+Fresh state-bound receipts are receipts bound to the exact tracked source tree that gate release rather than green tests; an admissible receipt carries the command, arguments, working directory, exit code, output digest, and hashes of the tree, policy and command set.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

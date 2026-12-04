@@ -2,6 +2,8 @@
 title: "regression suite"
 ---
 
+A regression suite is a continuously maintained set of confirmed failures and incidents used to check behavior and support release decisions.
+
 **Type:** Concept  
 **Mentioned in:** 3 notes
 

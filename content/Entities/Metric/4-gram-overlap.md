@@ -2,6 +2,8 @@
 title: "4-gram overlap"
 ---
 
+A measure of vocabulary overlap used to quantify convergence among conversing agents, with conversing agents reaching 80% 4-gram overlap versus 14-18% for isolated agents.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

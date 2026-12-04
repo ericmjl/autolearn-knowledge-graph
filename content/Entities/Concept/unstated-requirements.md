@@ -2,6 +2,8 @@
 title: "unstated requirements"
 ---
 
+Unstated requirements are requirements left implicit in a benchmark or task, which can make public scores hide grader noise and errors.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

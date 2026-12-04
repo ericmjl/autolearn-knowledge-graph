@@ -2,6 +2,8 @@
 title: "unsafe-F1"
 ---
 
+unsafe-F1 is a metric reported for hallucination detection, such as on HaluBench.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

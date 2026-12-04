@@ -2,6 +2,8 @@
 title: "Binary or analytic rubrics"
 ---
 
+Binary or analytic rubrics are expected-output checks written so that two reviewers grade them the same way.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "group-level diversity metrics"
 ---
 
+Group-level diversity metrics are the drift signal that catches redundant multi-agent failure before deployment.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

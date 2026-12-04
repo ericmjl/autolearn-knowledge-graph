@@ -2,6 +2,8 @@
 title: "Frozen set"
 ---
 
+A frozen set is a fixed evaluation set, recorded with a commit hash, used to compare models through one API rather than trusting a public benchmark.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

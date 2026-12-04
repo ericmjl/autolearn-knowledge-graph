@@ -2,6 +2,8 @@
 title: "agent oversight"
 ---
 
+Agent oversight is the practice of mirroring governance oversight, with a dedicated authority that checks the work rather than sitting inside the shared context.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

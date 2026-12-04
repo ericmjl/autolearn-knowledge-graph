@@ -2,7 +2,7 @@
 title: "black-box audit"
 ---
 
-A black-box audit is a technique for checking the served backend on a self-sized budget, used to catch silent substitution-attack effects on reported savings.
+A black-box audit is a re-verification technique that checks the served backend inside the environment on a self-sized budget, rather than trusting a routing log as evidence.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

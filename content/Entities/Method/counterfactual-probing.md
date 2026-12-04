@@ -2,6 +2,8 @@
 title: "counterfactual probing"
 ---
 
+Counterfactual probing is a technique that probes candidate failure steps in a replayable environment to improve step-level failure attribution.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

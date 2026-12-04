@@ -2,6 +2,8 @@
 title: "Epi-Scale"
 ---
 
+Epi-Scale is a synthetic stress test with 2,250 adversarial records.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "faithfulness scoring"
 ---
 
+Faithfulness scoring is a check that measures whether an answer stayed inside the retrieved context; it is necessary but incomplete.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

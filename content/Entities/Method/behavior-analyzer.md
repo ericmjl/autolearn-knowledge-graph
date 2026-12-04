@@ -2,6 +2,8 @@
 title: "Behavior Analyzer"
 ---
 
+The Behavior Analyzer judges node and edge status at runtime.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

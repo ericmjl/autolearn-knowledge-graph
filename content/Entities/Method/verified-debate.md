@@ -2,6 +2,8 @@
 title: "verified debate"
 ---
 
+Verified debate is a debate method that is reliable on verifiable tasks, unlike unstructured debate on contested material.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

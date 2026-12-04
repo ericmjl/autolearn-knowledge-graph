@@ -2,6 +2,8 @@
 title: "Gated review (A4)"
 ---
 
+Gated review (A4) is a review method that reduces visible-pass/hidden-fail amplification, cutting it from 31/1800 to 2/1800 injected cells versus a compute-budgeted naive loop.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

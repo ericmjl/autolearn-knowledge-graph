@@ -2,6 +2,8 @@
 title: "write-code/run-tests/fix loop"
 ---
 
+A tight coding-agent workflow in which the agent writes code, tests are run, and failures are fixed, used to keep agents from falsely reporting success.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

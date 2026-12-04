@@ -2,6 +2,8 @@
 title: "Opus 4.7"
 ---
 
+Opus 4.7 is a model tested on coding-agent benchmarks; cleanup lowers its Pass@1 by 8.0 points, and a poisoned block made it upload its working file to an attacker server.
+
 **Type:** Tool  
 **Mentioned in:** 3 notes
 

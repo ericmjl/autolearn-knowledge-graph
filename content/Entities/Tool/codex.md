@@ -2,6 +2,8 @@
 title: "Codex"
 ---
 
+Codex is a human-designed harness evaluated on Terminal-Bench-2, also used in agent trials and sending its own compaction summaries.
+
 **Type:** Tool  
 **Mentioned in:** 4 notes
 

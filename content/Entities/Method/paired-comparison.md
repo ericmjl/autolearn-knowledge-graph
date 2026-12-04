@@ -2,6 +2,8 @@
 title: "paired comparison"
 ---
 
+Paired comparison is a method for weighing two agent versions by comparing them on identical tasks and fixtures, giving a per-pair delta with lower variance and noticeably fewer runs for the same conclusion.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

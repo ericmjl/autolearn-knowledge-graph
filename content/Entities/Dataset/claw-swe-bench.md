@@ -2,6 +2,8 @@
 title: "Claw-SWE-Bench"
 ---
 
+Claw-SWE-Bench is a coding-agent benchmark whose cleanup lowers Pass@1 for every model tested, showing inflated scores can be answer retrieval rather than coding ability.
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

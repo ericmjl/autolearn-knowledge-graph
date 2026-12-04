@@ -2,6 +2,8 @@
 title: "Agent-written prose"
 ---
 
+Agent-written prose is prose written by agents that drifts from reality within 3-4 handoffs.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

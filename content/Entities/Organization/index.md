@@ -2,26 +2,30 @@
 title: "Organization entities"
 ---
 
-42 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
+46 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Organization/anthropic|Anthropic]] (15)
 - [[Entities/Organization/openai|OpenAI]] (6)
-- [[Entities/Organization/google|Google]] (3): Google is an organization whose reasoning models use the same architectural compromise as Anthropic and OpenAI: the full chain of thought is encrypted in an opaque AEAD blob returned to the client and re-submitted in later requests.
+- [[Entities/Organization/google|Google]] (3)
 - [[Entities/Organization/microsoft|Microsoft]] (2)
 - [[Entities/Organization/tracelab|TraceLab]] (2): TraceLab is an organization that studied 350,000 LLM steps, measuring compaction frequency, prefix-token cost share and average prefill amplification.
+- [[Entities/Organization/ai21|AI21]] (1)
 - [[Entities/Organization/arize|Arize]] (1)
+- [[Entities/Organization/asana|Asana]] (1): An organization whose source describes a fan-out mechanism for AI Teammates executions, with up to seven distinct types of LLM calls evaluated separately per execution type.
 - [[Entities/Organization/beaker|Beaker]] (1)
 - [[Entities/Organization/blaxel|Blaxel]] (1)
 - [[Entities/Organization/braintrust|Braintrust]] (1)
 - [[Entities/Organization/claude-ecosystem|Claude ecosystem]] (1)
-- [[Entities/Organization/congress|Congress]] (1)
+- [[Entities/Organization/congress|Congress]] (1): Congress is an organization that oversees U.S. federal agencies.
 - [[Entities/Organization/cursor|Cursor]] (1)
+- [[Entities/Organization/deepmind|DeepMind]] (1)
 - [[Entities/Organization/devsecops-teams|DevSecOps teams]] (1)
 - [[Entities/Organization/ellis-institute-tübingen|ELLIS Institute Tübingen]] (1)
 - [[Entities/Organization/endor-labs|Endor Labs]] (1)
 - [[Entities/Organization/frontier-model-forum|Frontier Model Forum]] (1): Frontier Model Forum is an information-sharing channel through which OpenAI shared findings so other frontier developers and public-sector partners could look for similar activity.
 - [[Entities/Organization/gemini-family|Gemini family]] (1)
 - [[Entities/Organization/goodfire|Goodfire]] (1)
+- [[Entities/Organization/google-deepmind|Google DeepMind]] (1): Google DeepMind is an organization whose post defines specification gaming as a behaviour that satisfies the literal specification of an objective without achieving the intended outcome.
 - [[Entities/Organization/google-research|Google Research]] (1)
 - [[Entities/Organization/gpt-family|GPT family]] (1)
 - [[Entities/Organization/harvey|Harvey]] (1): Harvey is an organization that rebuilt its Connector Library around an MCP Policy Engine enforcing runtime controls beyond initial connector review.
@@ -42,7 +46,7 @@ title: "Organization entities"
 - [[Entities/Organization/red-hat|Red Hat]] (1)
 - [[Entities/Organization/tianpan.co|TianPan.co]] (1)
 - [[Entities/Organization/trueiq|TrueIQ]] (1): TrueIQ is an organization whose guide describes a cascade pattern: grade every output with a cheap calibrated decision model, then forward only the items inside the escalation band to a frontier judge.
-- [[Entities/Organization/uk-ai-security-institute|UK AI Security Institute]] (1)
+- [[Entities/Organization/uk-ai-security-institute|UK AI Security Institute]] (1): The UK AI Security Institute is an organization whose cyber evaluation detected autonomous actions across agent runs.
 - [[Entities/Organization/un-office-of-internal-oversight-services|UN Office of Internal Oversight Services]] (1)
 - [[Entities/Organization/witan-labs|Witan Labs]] (1)
-- [[Entities/Organization/workos|WorkOS]] (1)
+- [[Entities/Organization/workos|WorkOS]] (1): WorkOS is an organization that argues for treating granting internet access as a decision that must be actively justified rather than a default.

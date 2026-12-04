@@ -2,6 +2,8 @@
 title: "Terminal-Bench 2.0"
 ---
 
+Terminal-Bench 2.0 is a benchmark used to measure agent success and held-out pass rates.
+
 **Type:** Dataset  
 **Also called:** Terminal-Bench 2.1, Terminal-Bench-2  
 **Mentioned in:** 3 notes

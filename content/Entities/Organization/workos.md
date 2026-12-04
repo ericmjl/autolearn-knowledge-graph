@@ -2,6 +2,8 @@
 title: "WorkOS"
 ---
 
+WorkOS is an organization that argues for treating granting internet access as a decision that must be actively justified rather than a default.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "RAG poisoning"
 ---
 
-RAG poisoning is the adversarial-document problem that hybrid retrieval helps defend against, with alpha <= 0.5 a safe default for detecting adversarial documents.
+RAG poisoning is a failure mode in retrieval-augmented generation that can mislead models into retrieving factually correct but misleading sources.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

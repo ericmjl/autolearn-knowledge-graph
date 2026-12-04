@@ -2,6 +2,8 @@
 title: "ACE"
 ---
 
+Agentic Context Engineering (ACE) keeps context as a playbook of (identifier, description) bullets that a generator, reflector, and curator merge deterministically, so context grows as structured state instead of a lengthening prompt.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

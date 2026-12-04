@@ -2,6 +2,8 @@
 title: "behavioral snapshot"
 ---
 
+A behavioral snapshot is a 50-300 case set used for regression runs when prompts, model, tool-schema, or judge versions change, diffed by distribution rather than pass/fail.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

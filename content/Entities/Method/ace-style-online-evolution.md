@@ -2,6 +2,8 @@
 title: "ACE-style online evolution"
 ---
 
+ACE-style online evolution is an online evolution loop that processes labeled examples one at a time, updates memory, and tries two candidates per iteration across 20 iterations.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -39,5 +39,14 @@ The synthesis: the governance analogue is not "watch the agents" but "send the w
 
 ## Entities mentioned
 
+- [[Entities/Concept/independent-verification|independent verification]] (Concept)
+- [[Entities/Concept/re-inspection|re-inspection]] (Concept)
+- [[Entities/Concept/re-research|re-research]] (Concept)
 - [[Entities/Concept/shared-visibility|shared visibility]] (Concept)
+- [[Entities/Method/search-and-veto-loop|search-and-veto loop]] (Method)
+- [[Entities/Method/sft|SFT]] (Method)
+- [[Entities/Tool/claude-opus|Claude Opus]] (Tool)
 - [[Entities/Tool/qwen-3-8b|Qwen 3 8B]] (Tool)
+- [[Entities/Dataset/facts-search|FACTS-Search]] (Dataset)
+- [[Entities/Metric/rollout-level-metrics|rollout-level metrics]] (Metric)
+- [[Entities/Organization/ai21|AI21]] (Organization)

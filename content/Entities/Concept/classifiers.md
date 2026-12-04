@@ -2,6 +2,8 @@
 title: "classifiers"
 ---
 
+Classifiers are defenses that read the same environment the agent does, so they fail on the same inputs.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

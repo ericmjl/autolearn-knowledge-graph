@@ -2,6 +2,8 @@
 title: "First-mistake localization"
 ---
 
+First-mistake localization is the missing signal in reliability-aware evals.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

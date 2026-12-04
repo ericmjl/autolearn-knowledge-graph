@@ -2,6 +2,8 @@
 title: "gates"
 ---
 
+Gates are checks keyed to the onset rather than only an always-on final check, and they must account for statistical uncertainty.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

@@ -2,6 +2,8 @@
 title: "central orchestrator"
 ---
 
+A central orchestrator is a coordination point that can misclassify and propagate the error through every worker even when each behaves per spec.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

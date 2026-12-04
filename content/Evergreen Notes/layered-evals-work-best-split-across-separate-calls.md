@@ -38,5 +38,15 @@ Build the layered stack, run each layer as its own check, give the fan-out its o
 
 ## Entities mentioned
 
+- [[Entities/Concept/layered-stack|layered stack]] (Concept)
+- [[Entities/Concept/model-human-eval|model/human eval]] (Concept)
+- [[Entities/Concept/separate-llm-calls|separate LLM calls]] (Concept)
 - [[Entities/Method/b-testing|A/B testing]] (Method)
+- [[Entities/Method/four-stage-pipeline|four-stage pipeline]] (Method)
+- [[Entities/Method/unit-tests|unit tests]] (Method)
+- [[Entities/Tool/ai-teammates|AI Teammates]] (Tool)
+- [[Entities/Paper/building-effective-agents|Building effective agents]] (Paper)
+- [[Entities/Paper/your-ai-product-needs-evals|Your AI Product Needs Evals]] (Paper)
 - [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Organization/asana|Asana]] (Organization)
+- [[Entities/Person/hamel-husain|Hamel Husain]] (Person)

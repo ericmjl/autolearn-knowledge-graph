@@ -55,6 +55,7 @@
 - [[notes-on-how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies|How to sandbox AI agents in 2026: Firecracker, gVisor, runtimes & isolation strategies]]
 - [[notes-on-detecting-misbehavior-in-frontier-reasoning-models|Detecting misbehavior in frontier reasoning models]]
 - [[notes-on-openai-compaction-smuggling-reasoning-trace-exposure-fix-status-and-agent-security|OpenAI Compaction Smuggling: Reasoning-Trace Exposure, Fix Status and Agent Security]]
+- [[notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long|Governance Decay: How Context Compaction Silently Erases Safety Constraints in Long-Horizon LLM Agents]]
 
 ## Notes
 

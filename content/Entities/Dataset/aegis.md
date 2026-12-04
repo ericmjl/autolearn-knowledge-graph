@@ -2,6 +2,8 @@
 title: "Aegis"
 ---
 
+Aegis is a dataset of human-labeled examples used to fine-tune models.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

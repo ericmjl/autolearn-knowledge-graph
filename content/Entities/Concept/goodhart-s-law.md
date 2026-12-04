@@ -2,6 +2,8 @@
 title: "Goodhart's law"
 ---
 
+Goodhart's law is the mechanism by which selecting for a proxy fails in four Garrabrant variants: regressional, extremal, causal and adversarial.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

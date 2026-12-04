@@ -2,6 +2,8 @@
 title: "v2 Frontier-DAT extension"
 ---
 
+v2 Frontier-DAT extension is a method that replaces weight prediction with selection over executable outcomes.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

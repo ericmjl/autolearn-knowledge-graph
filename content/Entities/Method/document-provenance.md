@@ -2,6 +2,8 @@
 title: "Document provenance"
 ---
 
+Document provenance is a technique that wraps a corpus in a separate signed manifest of SHA-256 digests, verified before retrieval, so a poisoned document fails consistency checks against the approved baseline.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

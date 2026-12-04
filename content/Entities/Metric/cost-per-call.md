@@ -2,6 +2,8 @@
 title: "Cost per call"
 ---
 
+Cost per call is the per-call cost watched when comparing models on the same frozen set.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

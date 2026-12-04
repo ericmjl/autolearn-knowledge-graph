@@ -2,6 +2,8 @@
 title: "Gao et al. (2022)"
 ---
 
+Gao et al. (2022) is a paper showing overoptimization in RLHF, with gold reward falling as KL divergence from the initial policy grows.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

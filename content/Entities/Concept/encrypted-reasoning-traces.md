@@ -2,6 +2,8 @@
 title: "encrypted reasoning traces"
 ---
 
+Encrypted reasoning traces are hidden chain-of-thought blocks returned to clients that can be replayed across sessions, users, and models as trusted state.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

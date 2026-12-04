@@ -29,5 +29,17 @@ Judge calibration re-baselines on judge change, task-mix shift, or slice failure
 
 ## Entities mentioned
 
+- [[Entities/Concept/calibration-drift|Calibration drift]] (Concept)
 - [[Entities/Concept/judge-calibration|judge calibration]] (Concept)
+- [[Entities/Concept/monthly-cadence|monthly cadence]] (Concept)
+- [[Entities/Concept/re-calibration|re-calibration]] (Concept)
+- [[Entities/Concept/slice-failure|slice failure]] (Concept)
+- [[Entities/Concept/task-mix-shift|task-mix shift]] (Concept)
+- [[Entities/Concept/upstream-judge-model-update|upstream judge-model update]] (Concept)
+- [[Entities/Concept/versioned-tuple|versioned tuple]] (Concept)
 - [[Entities/Metric/agreement|agreement]] (Metric)
+- [[Entities/Metric/chance-corrected-agreement|chance-corrected agreement]] (Metric)
+- [[Entities/Metric/matthews|Matthews]] (Metric)
+- [[Entities/Metric/rank-correlation|rank correlation]] (Metric)
+- [[Entities/Metric/separability|separability]] (Metric)
+- [[Entities/Metric/single-average-score|single average score]] (Metric)

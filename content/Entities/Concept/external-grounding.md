@@ -2,6 +2,8 @@
 title: "external grounding"
 ---
 
+External grounding is the use of external sources to ground reasoning, operationalized by interleaving retrieval with generation rather than only retrieving at the end.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

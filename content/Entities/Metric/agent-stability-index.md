@@ -2,6 +2,8 @@
 title: "Agent Stability Index"
 ---
 
+The Agent Stability Index is a composite metric across twelve dimensions proposed by the Agent Drift source.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Git history"
 ---
 
+Git history is the retained repository history beyond the specified base commit that can let agents locate repair commits and copy reference patches.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

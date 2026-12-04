@@ -2,7 +2,7 @@
 title: "ReAct"
 ---
 
-ReAct is a reasoning-and-observation pattern for agents, used in multi-turn rollouts where budget is spent across turns.
+ReAct is a method that interleaves reasoning and acting/observation in language models, improving over plain LLMs and chain-of-thought on tasks such as question answering, fact verification, and interactive decision-making.
 
 **Type:** Method  
 **Mentioned in:** 3 notes

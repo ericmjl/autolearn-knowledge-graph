@@ -2,6 +2,8 @@
 title: "frozen replay"
 ---
 
+Frozen replay is one of two signals that catch judge drift that the headline score cannot see.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

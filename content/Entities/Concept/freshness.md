@@ -2,6 +2,8 @@
 title: "Freshness"
 ---
 
+Freshness is a governance layer with a temporal component that grounding and claim-level faithfulness cannot see, catching answers that score high on faithfulness, context recall and answer relevance while returning superseded documents.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

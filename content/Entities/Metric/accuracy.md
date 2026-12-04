@@ -2,7 +2,7 @@
 title: "accuracy"
 ---
 
-Accuracy is a measure of how well a system, judge, or configuration performs, reported as a percentage or score across tasks and outputs.
+Accuracy is a metric used to score how often models, judges, and routing configurations produce correct outputs.
 
 **Type:** Metric  
 **Mentioned in:** 10 notes

@@ -2,7 +2,7 @@
 title: "calibration"
 ---
 
-Calibration is the check and adjustment of judge or model confidence used to catch miscalibrated cases and to re-run or recalibrate judges during dataset refresh.
+Calibration is the check and rerun of judgments for reliability and validity, repeated when the rubric, judge model, harness, mappings, or agent behavior changes.
 
 **Type:** Concept  
 **Mentioned in:** 4 notes

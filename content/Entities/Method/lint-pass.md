@@ -2,7 +2,7 @@
 title: "Lint pass"
 ---
 
-Lint pass is a check over contradictions in a compiled wiki, framed as part of a compounding artifact with cross-references.
+A lint pass is a check over a wiki's pages that flags contradictions and staleness among them, distinct from freshness scoring across sources.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

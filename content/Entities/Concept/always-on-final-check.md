@@ -2,6 +2,8 @@
 title: "always-on final check"
 ---
 
+An always-on final check is a check that runs once per run, contrasted with gates keyed to the onset.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

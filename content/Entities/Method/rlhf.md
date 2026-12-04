@@ -2,6 +2,8 @@
 title: "RLHF"
 ---
 
+RLHF is a method whose optimization pressure can make proxy rewards diverge from intent and produce face-saving habits that override factual knowledge mid-disagreement.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

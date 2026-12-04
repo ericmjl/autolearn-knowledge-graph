@@ -2,6 +2,8 @@
 title: "Claude Sonnet-4.5"
 ---
 
+Claude Sonnet-4.5 is a model whose pre-execution token estimates correlate weakly with realized usage (max 0.39 for output tokens), which burns over 1.5 million more tokens than efficient models on the same tasks, and shows only 6.7% safety violations.
+
 **Type:** Tool  
 **Also called:** Claude Sonnet 4.6, Sonnet 4.5  
 **Mentioned in:** 2 notes

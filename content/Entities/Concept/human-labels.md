@@ -2,7 +2,7 @@
 title: "Human labels"
 ---
 
-Human labels are the reference labels against which a production faithfulness judge is calibrated and re-checked after every upgrade.
+Human labels are people-provided labels used to calibrate production faithfulness judges and to check whether judge scores agree with people on live traffic.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

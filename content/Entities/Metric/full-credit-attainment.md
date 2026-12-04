@@ -2,6 +2,8 @@
 title: "full-credit attainment"
 ---
 
+Full-credit attainment is a measure of full credit on tasks, used to compare harnesses.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

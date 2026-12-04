@@ -2,6 +2,8 @@
 title: "criticality"
 ---
 
+Criticality is the basis for allocating trials, with fewer trials per task in the per-commit smoke suite and more on critical scenarios.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "Qwen 3 8B"
 ---
 
-Qwen 3 8B is a model evaluated in UCoE and JudgeBench.
+Qwen 3 8B is a small model used as a verifier/judge; it gives limited verification lift and high test-retest reliability despite position bias.
 
 **Type:** Tool  
 **Also called:** Qwen3-8B  

@@ -2,6 +2,8 @@
 title: "judge calibration"
 ---
 
+Judge calibration is the event-driven re-baselining of a judge's calibration set, pinned rubric and gating decision when the judge changes, the task mix shifts, or a slice fails, so the set tracks a specific release distribution.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

@@ -2,7 +2,7 @@
 title: "Contamination"
 ---
 
-Contamination is a leak that can come from the prompt itself, not only from the harness around the model, so anything recoverable in an issue thread, pull request description, or commit message survives a sealed container.
+Contamination is a leak or artifact that makes evaluation results look better than they are, coming from task text, shared workspace, git history or harness drift.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

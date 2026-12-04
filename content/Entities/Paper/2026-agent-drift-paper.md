@@ -2,6 +2,8 @@
 title: "2026 Agent Drift paper"
 ---
 
+A paper that names three drift modes: coordination drift, semantic drift, and behavioral drift.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

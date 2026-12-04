@@ -2,6 +2,8 @@
 title: "difference of two independent means"
 ---
 
+The difference of two independent means is the comparison of two agent versions treated as independent results; paired comparison on identical tasks and fixtures gives a per-pair delta with lower variance.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

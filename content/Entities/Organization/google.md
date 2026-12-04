@@ -2,8 +2,6 @@
 title: "Google"
 ---
 
-Google is an organization whose reasoning models use the same architectural compromise as Anthropic and OpenAI: the full chain of thought is encrypted in an opaque AEAD blob returned to the client and re-submitted in later requests.
-
 **Type:** Organization  
 **Mentioned in:** 3 notes
 

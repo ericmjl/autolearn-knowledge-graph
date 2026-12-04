@@ -2,6 +2,8 @@
 title: "coarsened-KL statistic"
 ---
 
+The coarsened-KL statistic is a measure used to report AFL as a null-bias-corrected, within-window mean.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

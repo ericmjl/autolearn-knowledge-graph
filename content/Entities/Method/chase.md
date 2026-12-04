@@ -2,7 +2,7 @@
 title: "CHASE"
 ---
 
-CHASE is a method that credits harness gain by pairing a Proposer that edits a harness around a fixed model with a Challenger that searches executable protocol transforms, while a validity firewall rejects transforms that alter the semantic task, ground truth, or scoring.
+CHASE is a method that stress-tests harness gains: a Proposer edits a harness around a fixed model while a Challenger searches executable protocol transforms to maximize gain destruction, accepting only transforms that preserve the task and keep destruction at or below epsilon.
 
 **Type:** Method  
 **Mentioned in:** 3 notes

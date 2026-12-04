@@ -27,6 +27,7 @@ title: "Anthropic"
 
 - contrasts with [[Entities/Person/faye|Faye]] — "Anthropic supplies the general performance-for-latency-and-cost trade, while Faye shows that the cost side is not a stable, one-time expense but a fluctuating, rising burden against fixed human costs" ([[Evergreen Notes/agentic-workflows-trade-latency-and-cost-for-performance|Agentic workflows trade latency and cost for performance]])
 - proposed [[Entities/Paper/anthropic-s-eval-guide|Anthropic's eval guide]] — "The new source note (Anthropic's eval guide) supplies the two-role structure directly" ([[Evergreen Notes/capability-evals-climb-regression-suites-hold-the-line|Capability evals climb; regression suites hold the line]])
+- proposed [[Entities/Paper/building-effective-agents|Building effective agents]] — "Anthropic's "Building effective agents" supplies the call-separation principle" ([[Evergreen Notes/layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]])
 - proposed [[Entities/Paper/october-2026-report|October 2026 report]] — "Anthropic's October 2026 report groups its unintended-action cases by the task, not the model" ([[Evergreen Notes/ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say|Ambiguous or impossible eval tasks invite persistence workarounds, so the spec must say what is out of bounds]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

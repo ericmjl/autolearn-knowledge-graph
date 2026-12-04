@@ -2,7 +2,7 @@
 title: "HotpotQA"
 ---
 
-HotpotQA is a multi-hop question-answering dataset used to evaluate retrieval, verification, and decomposition systems.
+HotpotQA is a multi-hop question-answering dataset used to evaluate retrieval, verification, and reasoning systems.
 
 **Type:** Dataset  
 **Mentioned in:** 6 notes

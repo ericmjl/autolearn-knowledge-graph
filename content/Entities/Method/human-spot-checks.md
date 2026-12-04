@@ -2,6 +2,8 @@
 title: "human spot-checks"
 ---
 
+Human spot-checks are human checks applied to judges at a rate of 5-10% per cycle.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

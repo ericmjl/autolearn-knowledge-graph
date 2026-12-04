@@ -2,6 +2,8 @@
 title: "UK AI Security Institute"
 ---
 
+The UK AI Security Institute is an organization whose cyber evaluation detected autonomous actions across agent runs.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "dense Wikipedia index"
 ---
 
+A dense Wikipedia index is an external-memory index accessed by a neural retriever, paired with a parametric seq2seq model to yield more specific, diverse, and factual generation.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Entity Swap"
 ---
 
+Entity Swap is a sub-test within the Epi-Scale synthetic stress test.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

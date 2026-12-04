@@ -2,6 +2,8 @@
 title: "OpenClaw"
 ---
 
+OpenClaw is an open-source framework evaluated as a harness; it leads full-credit attainment at 27.1 with the lowest API cost at $0.153 per task.
+
 **Type:** Tool  
 **Mentioned in:** 3 notes
 

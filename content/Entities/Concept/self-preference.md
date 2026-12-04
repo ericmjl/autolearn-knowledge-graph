@@ -2,7 +2,7 @@
 title: "Self-preference"
 ---
 
-Self-preference is the bias that makes a judge favor its own outputs regardless of quality.
+Self-preference is a judge bias in which a model favors its own outputs regardless of quality, a familiarity/perplexity effect rather than brand recognition.
 
 **Type:** Concept  
 **Mentioned in:** 5 notes

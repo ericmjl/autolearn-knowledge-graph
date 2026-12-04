@@ -2,6 +2,8 @@
 title: "hybrid BM25 + vector retriever"
 ---
 
+A hybrid BM25 + vector retriever re-ranks by exact term overlap, which a gradient-guided optimizer cannot control.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

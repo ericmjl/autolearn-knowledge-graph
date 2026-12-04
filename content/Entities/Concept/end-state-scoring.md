@@ -2,6 +2,8 @@
 title: "end-state scoring"
 ---
 
+End-state scoring measures whether an agent finishes k episodes, but cannot say where a run went wrong or whether the final state was earned.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

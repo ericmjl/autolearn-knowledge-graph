@@ -2,6 +2,8 @@
 title: "dynamic delegation"
 ---
 
+Dynamic delegation is a routing pattern that moves the model-routing decision inside the agent, keeping a frontier model for the plan, ambiguous calls and final review while cheaper models handle token-heavy work.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

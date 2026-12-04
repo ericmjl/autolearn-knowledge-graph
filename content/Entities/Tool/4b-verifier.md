@@ -2,6 +2,8 @@
 title: "4B verifier"
 ---
 
+A 4B verifier is a small model trained on human-labeled first-mistake annotations that selects among candidate trajectories at test time.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

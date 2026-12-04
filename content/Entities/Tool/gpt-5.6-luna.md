@@ -2,7 +2,7 @@
 title: "GPT-5.6 Luna"
 ---
 
-GPT-5.6 Luna is a weak model in the GPT family used as a decoder for strong models.
+GPT-5.6 Luna is a model in the GPT family, a weaker sibling used as a decoder to transcribe injected traces and extract reasoning from stronger models.
 
 **Type:** Tool  
 **Also called:** GPT-6 Luna  

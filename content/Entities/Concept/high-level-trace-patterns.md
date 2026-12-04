@@ -2,6 +2,8 @@
 title: "high-level trace patterns"
 ---
 
+High-level trace patterns are the structured units around exchanges that make multi-agent coordination auditable, rather than raw transcripts.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

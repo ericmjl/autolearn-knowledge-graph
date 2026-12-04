@@ -2,6 +2,8 @@
 title: "GPT-5.3"
 ---
 
+GPT-5.3 is a model that still succumbs to 47% of attacks despite safety training.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

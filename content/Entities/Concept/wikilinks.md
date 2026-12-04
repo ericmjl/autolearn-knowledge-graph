@@ -2,6 +2,8 @@
 title: "wikilinks"
 ---
 
+Wikilinks are links used for navigation.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

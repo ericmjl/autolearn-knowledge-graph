@@ -2,6 +2,8 @@
 title: "Focused agents"
 ---
 
+Focused agents are a decomposition pattern that splits tools and responsibilities across agents with separate prompts, represented as nodes in a graph, so each agent can be evaluated and improved independently.
+
 **Type:** Concept  
 **Mentioned in:** 3 notes
 

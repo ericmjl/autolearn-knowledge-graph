@@ -2,6 +2,8 @@
 title: "encrypted track"
 ---
 
+An encrypted track is a trace that can be replayed into another model.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

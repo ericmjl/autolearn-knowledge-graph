@@ -2,6 +2,8 @@
 title: "Held-out cases"
 ---
 
+Held-out cases are finite inventory, not a renewable service: every exposure spends one.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

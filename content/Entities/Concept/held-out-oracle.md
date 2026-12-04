@@ -2,6 +2,8 @@
 title: "held-out oracle"
 ---
 
+A held-out oracle is a correctness check kept outside the adaptation loop, used as a post-selection gate after proposers and judges reason over traces and execution-derived proxies.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

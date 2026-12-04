@@ -2,6 +2,8 @@
 title: "Continuous evaluation"
 ---
 
+Continuous evaluation is ongoing checking of production models against shifting inputs, relationships and schemas, using batch comparisons, real-time monitoring and shadow runs.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

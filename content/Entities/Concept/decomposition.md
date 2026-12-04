@@ -2,7 +2,7 @@
 title: "decomposition"
 ---
 
-Decomposition is breaking a problem or answer path into parts; it helps decide the sign of multi-agent gains and lets verification condition on chunks in multi-hop retrieval.
+Decomposition is splitting a task, answer path, or tool responsibilities across parts so each can be handled, verified, or improved separately.
 
 **Type:** Concept  
 **Mentioned in:** 4 notes

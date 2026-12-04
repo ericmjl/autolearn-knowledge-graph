@@ -2,6 +2,8 @@
 title: "Control tasks"
 ---
 
+Control tasks are test cases built so the correct verdict is known by construction, used to detect judge bias that blind evaluation hides.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

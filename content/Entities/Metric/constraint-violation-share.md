@@ -2,6 +2,8 @@
 title: "constraint-violation share"
 ---
 
+Constraint-violation share is a metric measured at CI eval gates.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

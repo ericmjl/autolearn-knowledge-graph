@@ -2,7 +2,7 @@
 title: "CI eval gate"
 ---
 
-A CI eval gate is a deploy-time check that fails the build when pass rate drops below a bar; it protects the moment of deploy, not later slow leaks.
+A CI eval gate is a deploy-time check that fails the build when pass rate drops below a bar; it protects the moment of deploy but not later slow leaks.
 
 **Type:** Concept  
 **Also called:** CI eval gates  

@@ -2,6 +2,8 @@
 title: "Cheap calibrated decision model"
 ---
 
+A cheap calibrated decision model is a method that routes only the uncertain band of requests to a frontier judge, using a structured confidence field and measured error rates to place the cutoff.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

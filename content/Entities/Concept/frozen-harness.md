@@ -2,6 +2,8 @@
 title: "frozen harness"
 ---
 
+A frozen harness is a fixed harness that encodes how an action is executed, not what a step does, and is reused unchanged across teacher and student.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

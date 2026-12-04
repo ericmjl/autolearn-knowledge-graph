@@ -30,4 +30,15 @@ Split ordinal judge scales into balanced binary criteria, size the set by the ra
 
 ## Entities mentioned
 
+- [[Entities/Concept/5-class-likert-scale|5-class Likert scale]] (Concept)
+- [[Entities/Concept/6-percent-minority-class|6 percent minority class]] (Concept)
+- [[Entities/Concept/chance-correction-denominator|chance-correction denominator]] (Concept)
+- [[Entities/Concept/fixed-round-size|fixed round size]] (Concept)
+- [[Entities/Concept/normal-approximation|normal approximation]] (Concept)
+- [[Entities/Concept/quality-slo|quality SLO]] (Concept)
+- [[Entities/Method/balanced-binary-criteria|balanced binary criteria]] (Method)
 - [[Entities/Method/kappa|kappa]] (Method)
+- [[Entities/Method/rare-class-oversampling|rare-class oversampling]] (Method)
+- [[Entities/Method/weekly-stratified-sampling|weekly stratified sampling]] (Method)
+- [[Entities/Method/wilson-interval|Wilson interval]] (Method)
+- [[Entities/Metric/interval-width|interval width]] (Metric)

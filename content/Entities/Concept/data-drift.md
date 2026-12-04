@@ -2,6 +2,8 @@
 title: "Data drift"
 ---
 
+Data drift is the shift in input distributions over time, one of the drifts that can make an eval scored against a stale baseline misleading.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "default-deny domain filtering"
 ---
 
+Default-deny domain filtering is a network-layer egress control that binds outbound traffic to a fixed destination list, closing the exfiltration path for unattended sandboxes.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

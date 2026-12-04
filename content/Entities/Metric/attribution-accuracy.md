@@ -2,6 +2,8 @@
 title: "attribution accuracy"
 ---
 
+Attribution accuracy is a metric that measures how accurately a system identifies which agent and which step failed, reported at agent and step level.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

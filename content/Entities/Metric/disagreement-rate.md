@@ -2,6 +2,8 @@
 title: "disagreement rate"
 ---
 
+Disagreement rate is a measure of how much a panel of judges disagrees; a rising rate flags a rubric that has become ambiguous before the score moves.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

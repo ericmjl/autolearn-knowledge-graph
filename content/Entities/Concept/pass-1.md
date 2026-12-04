@@ -2,6 +2,8 @@
 title: "pass@1"
 ---
 
+pass@1 is a benchmark score for coding-agent runs, used to compare prompts, cleanup, and harness strategies.
+
 **Type:** Concept  
 **Mentioned in:** 4 notes
 

@@ -2,7 +2,7 @@
 title: "AUROC"
 ---
 
-AUROC (AUC) is a metric used to score discrimination, such as a scorer's nominal AUC, a backend verification score, or confidence discrimination.
+AUROC (AUC) is a metric used to score discrimination, such as confidence discrimination and backend verification.
 
 **Type:** Metric  
 **Also called:** AUC  

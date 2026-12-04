@@ -2,6 +2,8 @@
 title: "failure localization"
 ---
 
+Failure localization is reporting where a run failed, alongside whether it passed, so a team can see which early step sank the run rather than only the final outcome.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

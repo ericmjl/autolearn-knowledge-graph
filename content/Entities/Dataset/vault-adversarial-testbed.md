@@ -2,6 +2,8 @@
 title: "Vault adversarial testbed"
 ---
 
+The Vault adversarial testbed is a testbed of authorization decisions used to measure social-engineering success against a model under permissive and restrictive policies.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

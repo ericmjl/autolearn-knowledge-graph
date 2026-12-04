@@ -2,6 +2,8 @@
 title: "attack success"
 ---
 
+A metric for how often an attack succeeds, reported as a percentage across attacks.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

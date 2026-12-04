@@ -2,6 +2,8 @@
 title: "Error rate"
 ---
 
+Error rate is a measure used to place escalation cutoffs, measured per score band on a representative batch.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

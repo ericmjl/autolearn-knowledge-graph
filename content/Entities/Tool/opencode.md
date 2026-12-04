@@ -2,7 +2,7 @@
 title: "OpenCode"
 ---
 
-OpenCode is a framework that sends its own compaction summaries the same way as Claude Code and Codex.
+OpenCode is a human-designed agent harness evaluated on Terminal-Bench-2 and general-task benchmarks, where it leads mean score at 66.3.
 
 **Type:** Tool  
 **Mentioned in:** 4 notes

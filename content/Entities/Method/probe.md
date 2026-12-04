@@ -2,7 +2,7 @@
 title: "probe"
 ---
 
-A probe is a method that reads a coherent direction in the residual stream token by token at near-zero cost to detect proxy reward hacking before the model acts.
+A probe is a method that reads residual-stream activations to detect proxy reward hacking before gold outcomes degrade, at near-zero cost, and is used as a high-recall filter rather than a pause trigger.
 
 **Type:** Method  
 **Also called:** probes  

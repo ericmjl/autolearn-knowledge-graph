@@ -2,7 +2,7 @@
 title: "hallucination"
 ---
 
-Hallucination is a failure mode where a grounded model still misreads, blends, or ignores the retrieved context.
+Hallucination is the failure mode that grounding and interleaved reasoning with retrieval reduce but cannot eliminate.
 
 **Type:** Concept  
 **Mentioned in:** 4 notes

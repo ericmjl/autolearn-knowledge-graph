@@ -2,6 +2,8 @@
 title: "hybrid retrieval"
 ---
 
+Hybrid retrieval is a sparse + dense retrieval approach deployed with alpha <= 0.5; it raises the bar but is not a wall.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

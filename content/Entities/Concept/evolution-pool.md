@@ -2,6 +2,8 @@
 title: "evolution pool"
 ---
 
+An evolution pool is built from baseline failure mode, baseline score, and verifier pass rate, then split into proposer-visible search tasks and proposer-hidden selection tasks with matched distributions, with a holdout no proposal may read.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

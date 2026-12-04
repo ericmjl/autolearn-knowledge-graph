@@ -2,7 +2,7 @@
 title: "Jev"
 ---
 
-Jev is a decision model whose probability is used to decide which cases to escalate to a frontier judge, with only cases in the 30% to 90% band forwarded.
+Jev is a calibrated decision model used to score outputs and route uncertain cases to a frontier judge.
 
 **Type:** Tool  
 **Mentioned in:** 3 notes

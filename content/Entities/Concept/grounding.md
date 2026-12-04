@@ -2,7 +2,7 @@
 title: "grounding"
 ---
 
-Grounding anchors a model in external documents and lowers hallucination, but cannot guarantee it; the model can still misread, blend, or ignore retrieved context.
+Grounding is anchoring a model in external documents before responding, which lowers hallucination but cannot eliminate it or detect uncertainty.
 
 **Type:** Concept  
 **Mentioned in:** 6 notes

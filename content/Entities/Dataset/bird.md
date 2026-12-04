@@ -2,6 +2,8 @@
 title: "BIRD"
 ---
 
+BIRD is a dataset used to measure mean execution accuracy.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

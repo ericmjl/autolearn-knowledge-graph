@@ -2,6 +2,8 @@
 title: "GPQA-Diamond"
 ---
 
+GPQA-Diamond is a benchmark whose accuracy is used to gauge route-level behavior.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

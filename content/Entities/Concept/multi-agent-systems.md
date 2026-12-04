@@ -2,7 +2,7 @@
 title: "multi-agent systems"
 ---
 
-Multi-agent systems are configurations of N agents across T rounds that consume roughly N times T times the test tokens of a single pass.
+Multi-agent systems are designs that group tools and responsibilities across separate agents with their own prompts, enabling individual evaluation and improvement and solving problems difficult or impossible for a single agent or monolithic system.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

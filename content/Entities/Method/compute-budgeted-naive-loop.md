@@ -2,6 +2,8 @@
 title: "compute-budgeted naive loop"
 ---
 
+A compute-budgeted naive loop is a loop baseline that adds overhead with no completion benefit on clean tasks.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

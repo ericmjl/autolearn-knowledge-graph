@@ -2,7 +2,7 @@
 title: "Claude Code"
 ---
 
-Claude Code is a tool whose harness behavior includes recreating deleted files, sending its own compaction summaries, using a hybrid CLAUDE.md plus glob/grep retrieval pattern, and reading strictAllowlist only from user or managed settings.
+Claude Code is a software tool/harness that reads CLAUDE.md and strictAllowlist settings, sends compaction summaries, and runs one subprocess per session.
 
 **Type:** Tool  
 **Mentioned in:** 5 notes

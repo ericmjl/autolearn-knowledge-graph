@@ -2,6 +2,8 @@
 title: "Event Monitor"
 ---
 
+Event Monitor is a component of SentinelAgent that streams traces into the graph.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

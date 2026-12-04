@@ -2,7 +2,7 @@
 title: "Python evaluators"
 ---
 
-Python evaluators are evaluators that can often run at 100% while LLM judges are sampled, because LLM evaluators cost model calls for every evaluation.
+Python evaluators are evaluators that match traces by event type, name and properties, and can run at 100% while LLM judges are sampled.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

@@ -2,6 +2,8 @@
 title: "verification"
 ---
 
+Verification is a structural check that watches the interaction rather than the outcome.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

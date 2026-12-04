@@ -2,6 +2,8 @@
 title: "HDA"
 ---
 
+HDA is a method that decomposes the score gap between a baseline and an evolved harness into overfitting, test-time scaling, and a residual.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

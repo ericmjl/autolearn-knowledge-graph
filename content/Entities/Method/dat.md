@@ -2,6 +2,8 @@
 title: "DAT"
 ---
 
+DAT is a method that scores the top-1 result from each retriever with an LLM on a 0-5 effectiveness rubric and normalizes the two scores into a per-query alpha.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

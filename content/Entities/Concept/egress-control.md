@@ -2,6 +2,8 @@
 title: "egress control"
 ---
 
+Egress control is the outbound-call restriction that keeps unattended agent sandboxes from becoming exfiltration paths.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

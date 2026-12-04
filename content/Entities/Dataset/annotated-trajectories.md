@@ -2,6 +2,8 @@
 title: "annotated trajectories"
 ---
 
+Annotated trajectories are labeled agent trajectories used to study failure as a process with an onset, an evolution, and a point of unrecoverability.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

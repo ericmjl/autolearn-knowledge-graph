@@ -2,6 +2,8 @@
 title: "visible output"
 ---
 
+Visible output is the part of an agent's response that appears in the visible conversation logs, which can look benign even when hidden reasoning carries harmful content.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

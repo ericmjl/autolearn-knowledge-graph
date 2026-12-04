@@ -32,3 +32,17 @@ Build the loop so the action boundary is the only freshness check that matters: 
 ## How it relates
 
 - Extends [[software-agents-are-autonomous-goal-directed-entities-acting-on-their-environment|Software agents are autonomous goal-directed entities acting on their environment]]: Note A builds on Note B’s loop-over-live-state stance by adding a new action-boundary lineage condition.
+
+## Entities mentioned
+
+- [[Entities/Concept/controlled-replay|Controlled replay]] (Concept)
+- [[Entities/Concept/lineage-validity|Lineage validity]] (Concept)
+- [[Entities/Concept/stale-action|Stale action]] (Concept)
+- [[Entities/Concept/state-freshness|State freshness]] (Concept)
+- [[Entities/Method/dependency-scoping|Dependency scoping]] (Method)
+- [[Entities/Method/exact-lineage-policy|Exact-lineage policy]] (Method)
+- [[Entities/Method/freshness-only-policy|Freshness-only policy]] (Method)
+- [[Entities/Method/per-update-synchronization|Per-update synchronization]] (Method)
+- [[Entities/Metric/median-stall|Median stall]] (Metric)
+- [[Entities/Metric/traffic|Traffic]] (Metric)
+- [[Entities/Paper/planfence|PlanFence]] (Paper)

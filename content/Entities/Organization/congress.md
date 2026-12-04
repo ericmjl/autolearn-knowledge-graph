@@ -2,6 +2,8 @@
 title: "Congress"
 ---
 
+Congress is an organization that oversees U.S. federal agencies.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

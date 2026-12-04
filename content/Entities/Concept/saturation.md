@@ -2,7 +2,7 @@
 title: "saturation"
 ---
 
-Saturation is a quiet failure mode in evaluation suites where tuning against the same visible cases makes every candidate pass and the offline ceiling looks like quality while the dataset stops separating anything.
+Saturation is a failure mode where a suite stops separating candidates from baselines, so every candidate passes and the offline ceiling looks like quality.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

@@ -33,6 +33,14 @@ In practice this means treating encrypted reasoning as one threat surface across
 
 ## Entities mentioned
 
+- [[Entities/Concept/decoder|decoder]] (Concept)
+- [[Entities/Concept/encrypted-reasoning-attacks|encrypted-reasoning attacks]] (Concept)
+- [[Entities/Concept/gateway|gateway]] (Concept)
+- [[Entities/Concept/leak-detection|leak detection]] (Concept)
+- [[Entities/Concept/replayable-reasoning-attacks|replayable reasoning attacks]] (Concept)
+- [[Entities/Method/binding-and-fingerprinting|binding and fingerprinting]] (Method)
 - [[Entities/Tool/claude-haiku-4.5|Claude Haiku 4.5]] (Tool)
+- [[Entities/Tool/gemini-robotics-er-1.6|Gemini Robotics ER-1.6]] (Tool)
 - [[Entities/Tool/gpt-5.6-luna|GPT-5.6 Luna]] (Tool)
 - [[Entities/Tool/opus-4.7|Opus 4.7]] (Tool)
+- [[Entities/Dataset/posttrainbench|PostTrainBench]] (Dataset)

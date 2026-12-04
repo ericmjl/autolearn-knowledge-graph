@@ -2,7 +2,7 @@
 title: "golden set"
 ---
 
-A golden set is a versioned evaluation and calibration dataset that must refresh with production traffic; as traffic, system, knowledge, policy, label, saturation and contamination drift, it ages while gates stay green.
+A golden set is a versioned reference set of human-adjudicated cases used to calibrate judges, run regression checks, and detect drift.
 
 **Type:** Concept  
 **Also called:** golden-set  

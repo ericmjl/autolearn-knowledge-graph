@@ -37,4 +37,15 @@ Judge validation is a recurring per-change gate plus a drift loop, not a launch 
 
 ## Entities mentioned
 
+- [[Entities/Concept/drift-loop|drift loop]] (Concept)
+- [[Entities/Concept/human-review-gate|human review gate]] (Concept)
+- [[Entities/Concept/judge-validation|Judge validation]] (Concept)
+- [[Entities/Concept/tuned-judge|tuned judge]] (Concept)
+- [[Entities/Method/human-in-the-loop-loop|human-in-the-loop loop]] (Method)
+- [[Entities/Method/pre-merge-ci-gate|pre-merge CI gate]] (Method)
 - [[Entities/Tool/mlflow|MLflow]] (Tool)
+- [[Entities/Dataset/calibration-set|calibration set]] (Dataset)
+- [[Entities/Dataset/versioned-golden-set|versioned golden set]] (Dataset)
+- [[Entities/Metric/chance-corrected-agreement|chance-corrected agreement]] (Metric)
+- [[Entities/Metric/k-0-pass-rate|k=0 pass rate]] (Metric)
+- [[Entities/Metric/raw-agreement|Raw agreement]] (Metric)

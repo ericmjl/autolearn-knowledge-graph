@@ -2,6 +2,8 @@
 title: "composite diversity"
 ---
 
+Composite diversity is a measure of vocabulary, sentiment and stance, tracked as a group-level signal rather than per-agent compliance.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

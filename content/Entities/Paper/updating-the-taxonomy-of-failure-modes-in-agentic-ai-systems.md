@@ -2,6 +2,8 @@
 title: "Updating the taxonomy of failure modes in agentic AI systems"
 ---
 
+Updating the taxonomy of failure modes in agentic AI systems is a Microsoft Security Blog post about what a year of red teaming taught us.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

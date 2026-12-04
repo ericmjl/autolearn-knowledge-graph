@@ -2,6 +2,8 @@
 title: "Baseline trust"
 ---
 
+Baseline trust is the trust in a baseline earned by a scheduled re-baseline that names what drifted and why.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

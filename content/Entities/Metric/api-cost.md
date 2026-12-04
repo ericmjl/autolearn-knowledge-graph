@@ -2,6 +2,8 @@
 title: "API cost"
 ---
 
+API cost is a measure of cost per task.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

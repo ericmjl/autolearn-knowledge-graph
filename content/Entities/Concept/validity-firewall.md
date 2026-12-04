@@ -2,6 +2,8 @@
 title: "validity firewall"
 ---
 
+A validity firewall is a check that rejects any transform that alters the semantic task, ground truth, or scoring.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

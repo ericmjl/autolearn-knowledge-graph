@@ -2,7 +2,7 @@
 title: "CDD"
 ---
 
-CDD is a method that decomposes the answer path into context-implied and parametric answers to make the locus of control auditable, then perturbs the trace to ask whether the resolution was load-bearing.
+CDD is a method that decomposes an answer path into context-implied and parametric answers, isolates and resolves conflicts, then perturbs the trace to test whether the resolution changes the answer.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

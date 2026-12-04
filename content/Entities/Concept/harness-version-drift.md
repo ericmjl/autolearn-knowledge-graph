@@ -2,6 +2,8 @@
 title: "harness version drift"
 ---
 
+Harness version drift is a change in harness behavior that can manufacture gains and look like improvement.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

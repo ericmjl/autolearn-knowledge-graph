@@ -2,6 +2,8 @@
 title: "human-labeled first-mistake annotations"
 ---
 
+Human-labeled first-mistake annotations are human-labeled annotations of the first mistake, used to train a small verifier.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

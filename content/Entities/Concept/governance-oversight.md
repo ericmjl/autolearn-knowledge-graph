@@ -2,6 +2,8 @@
 title: "governance oversight"
 ---
 
+Governance oversight is the principle that oversight should be a dedicated authority that checks work rather than sitting inside the shared context, as Congress oversees agencies instead of joining them.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

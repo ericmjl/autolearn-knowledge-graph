@@ -2,6 +2,8 @@
 title: "Frontier judge"
 ---
 
+A frontier judge is a model used for escalation and judging that cannot locate the first mistake and is biased toward over- or under-flagging.
+
 **Type:** Tool  
 **Also called:** Frontier judges  
 **Mentioned in:** 2 notes

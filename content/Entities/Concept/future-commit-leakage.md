@@ -2,6 +2,8 @@
 title: "Future-commit leakage"
 ---
 
+Future-commit leakage is a failure mode in coding-agent benchmarks where containers retain Git history beyond the specified base commit, letting agents locate repair commits and copy reference patches.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

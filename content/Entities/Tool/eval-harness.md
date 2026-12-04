@@ -2,6 +2,8 @@
 title: "Eval harness"
 ---
 
+An eval harness is a tool for held-out evaluation that needs an accounting discipline for finite cases, since every exposure spends one.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

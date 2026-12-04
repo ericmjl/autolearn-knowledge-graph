@@ -2,6 +2,8 @@
 title: "Self-Harness"
 ---
 
+Self-Harness is a method that runs a propose-evaluate-accept loop: it clusters failures into verifier-grounded patterns, proposes bounded edits, and accepts only candidates with no regression on held-in and held-out splits.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

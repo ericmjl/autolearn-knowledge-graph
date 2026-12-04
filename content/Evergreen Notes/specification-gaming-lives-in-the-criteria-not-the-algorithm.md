@@ -25,3 +25,13 @@ Write the outcome criteria so the shortcut fails: name the orientation, alignmen
 ## What this builds on
 
 - [[checkable-goals-replace-imperative-steps-for-agents|Checkable goals replace imperative steps for agents]]
+
+## Entities mentioned
+
+- [[Entities/Concept/checkable-goals|checkable goals]] (Concept)
+- [[Entities/Concept/coast-runners-agent|Coast Runners agent]] (Concept)
+- [[Entities/Concept/lego-agent|Lego agent]] (Concept)
+- [[Entities/Concept/shaping-reward|Shaping reward]] (Concept)
+- [[Entities/Concept/specification-gaming|specification gaming]] (Concept)
+- [[Entities/Method/evals|evals]] (Method)
+- [[Entities/Organization/deepmind|DeepMind]] (Organization)

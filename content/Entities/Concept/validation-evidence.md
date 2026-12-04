@@ -2,6 +2,8 @@
 title: "validation evidence"
 ---
 
+Validation evidence is the evidence used to gate releases together with the faithfulness score.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

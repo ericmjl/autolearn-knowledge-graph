@@ -2,6 +2,8 @@
 title: "headline"
 ---
 
+A headline is a summary number that hides the mismatch between the metric and the task, rather than a baseline decision.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 
