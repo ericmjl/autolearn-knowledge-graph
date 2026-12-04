@@ -25,3 +25,18 @@ The article argues that a golden dataset can remain perfectly valid JSON while b
 - **Refresh is a versioned cycle, not a one-shot edit.** Freeze a production sampling window, generate privacy-safe candidates, cluster and deduplicate, select a stratified review batch, label independently under the current rubric, re-run a calibration subset, publish a new immutable version with the prior one retained.
 - **Judges must be recalibrated against freshly adjudicated samples.** For subjective criteria, send a blinded randomized overlap set to multiple reviewers, track raw agreement and disagreements by class, and recalibrate the LLM judge against the newly adjudicated sample before scaling it.
 - **Retire cases conservatively and keep an audit report.** Retire obsolete, duplicated, or irreproducible rows to an archive with a reason, and every dataset release should carry a report of source window, sampling plan, counts by slice, additions and removals, label changes, and scorer versions.
+
+## Entities mentioned
+
+- [[Entities/Concept/calibration|calibration]] (Concept)
+- [[Entities/Concept/dataset-maintenance|dataset maintenance]] (Concept)
+- [[Entities/Concept/drift|drift]] (Concept)
+- [[Entities/Concept/golden-set|golden set]] (Concept)
+- [[Entities/Concept/immutable-version|immutable version]] (Concept)
+- [[Entities/Concept/staleness|staleness]] (Concept)
+- [[Entities/Method/blinded-randomized-overlap-set|blinded randomized overlap set]] (Method)
+- [[Entities/Method/refresh-cycle|refresh cycle]] (Method)
+- [[Entities/Method/rolling-stratified-sample|rolling stratified sample]] (Method)
+- [[Entities/Method/three-explicit-pools|three explicit pools]] (Method)
+- [[Entities/Tool/dataset-health-dashboard|dataset health dashboard]] (Tool)
+- [[Entities/Tool/llm-judges|LLM judges]] (Tool)

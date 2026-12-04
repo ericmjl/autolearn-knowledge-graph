@@ -34,3 +34,18 @@ Together, the notes show that the cost side of agentic workflows is not a one-ti
 ## Referenced by
 
 - Extended by [[runtime-budget-caps-not-self-prediction-keep-agent-cost-inside-a-per-task-ceiling|Runtime budget caps, not self-prediction, keep agent cost inside a per-task ceiling]]: A builds on B’s forecasting-failure finding and adds the boundary-enforcement mechanism and per-task ceiling design.
+
+## Entities mentioned
+
+- [[Entities/Concept/agentic-workflows|agentic workflows]] (Concept)
+- [[Entities/Concept/forecasting-failure-mode|forecasting failure mode]] (Concept)
+- [[Entities/Concept/pre-execution-estimates|pre-execution estimates]] (Concept)
+- [[Entities/Concept/runtime-budget-caps|runtime budget caps]] (Concept)
+- [[Entities/Concept/self-prediction|self-prediction]] (Concept)
+- [[Entities/Concept/token-cost|token cost]] (Concept)
+- [[Entities/Tool/claude-sonnet-4.5|Claude Sonnet-4.5]] (Tool)
+- [[Entities/Tool/gpt-5|GPT-5]] (Tool)
+- [[Entities/Tool/kimi-k2|Kimi-K2]] (Tool)
+- [[Entities/Tool/sonnet-4.5|Sonnet 4.5]] (Tool)
+- [[Entities/Metric/kendall-tau_b|Kendall tau_b]] (Metric)
+- [[Entities/Paper/how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic-coding-tasks|How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks]] (Paper)

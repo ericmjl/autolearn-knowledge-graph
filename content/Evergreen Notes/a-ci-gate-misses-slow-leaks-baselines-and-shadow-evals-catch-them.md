@@ -30,3 +30,17 @@ The synthesis none of the two inputs states alone: the operational metrics the s
 ## How it relates
 
 - Extends [[a-public-headline-earns-trust-only-inside-your-own-gated-harness|A public headline earns trust only inside your own gated harness]]: Note A builds on Note B's gated-harness claim by adding the drift/slow-leak layer: baselines, shadow evals, trend watchers, and refresh cadence.
+
+## Entities mentioned
+
+- [[Entities/Concept/auto-re-baselining|auto re-baselining]] (Concept)
+- [[Entities/Concept/baselines|baselines]] (Concept)
+- [[Entities/Concept/ci-eval-gate|CI eval gate]] (Concept)
+- [[Entities/Concept/golden-set|golden set]] (Concept)
+- [[Entities/Concept/known-good-baseline|known-good baseline]] (Concept)
+- [[Entities/Method/shadow-eval|shadow eval]] (Method)
+- [[Entities/Method/trend-watchers|trend watchers]] (Method)
+- [[Entities/Method/two-proportion-z-test|two-proportion z-test]] (Method)
+- [[Entities/Metric/exact-match|exact match]] (Metric)
+- [[Entities/Metric/human-override-rate|human override rate]] (Metric)
+- [[Entities/Metric/pass-rate|pass rate]] (Metric)

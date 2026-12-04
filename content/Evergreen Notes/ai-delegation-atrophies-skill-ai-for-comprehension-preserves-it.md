@@ -37,3 +37,8 @@ Deploy AI with an intentional-learning stance: let it handle repetitive calls, r
 
 - Extended by [[adaptive-delegation-compounds-skill-loss-past-the-single-session-effect|Adaptive delegation compounds skill loss past the single-session effect]]: Note A builds on Note B's skill-atrophy/comprehension distinction and adds a feedback-loop mechanism showing how delegation compounds across tasks.
 - Extended by [[ai-helps-juniors-on-familiar-work-slows-experienced-engineers|AI helps juniors on familiar work, slows experienced engineers]]: Note A builds on Note B's skill-atrophy/comprehension claim by adding the METR experienced-engineer trial, perception gaps, and benchmark overstatement.
+
+## Entities mentioned
+
+- [[Entities/Metric/cohen-s-d|Cohen's d]] (Metric)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)

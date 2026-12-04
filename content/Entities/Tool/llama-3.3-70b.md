@@ -1,0 +1,17 @@
+---
+title: "Llama 3.3 70B"
+---
+
+**Type:** Tool  
+**Mentioned in:** 1 note
+
+## Notes that mention it
+
+- [[Source Notes/notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models|Notes on: Reliability without Validity: A Systematic, Large-Scale Evaluation of LLM-as-a-Judge Models Across Agreement, Consistency, and Bias]] — "the largest shift is Llama 3.3 70B moving 15 positions (MT rank 5 to JudgeBench rank 19)"
+
+## Relations
+
+- evaluated on [[Entities/Dataset/judgebench|JudgeBench]] — "the largest shift is Llama 3.3 70B moving 15 positions (MT rank 5 to JudgeBench rank 19)" ([[Source Notes/notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models|Notes on: Reliability without Validity: A Systematic, Large-Scale Evaluation of LLM-as-a-Judge Models Across Agreement, Consistency, and Bias]])
+- evaluated on [[Entities/Dataset/mt-bench|MT-Bench]] — "Seven of the 16 judges in the consistency protocol show position flip-rate increases of at least 1.5x from MT-Bench to JudgeBench (Llama 3.3 70B 3.3x, GPT-4o-mini 3.0x, GLM-5 2.4x)" ([[Source Notes/notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models|Notes on: Reliability without Validity: A Systematic, Large-Scale Evaluation of LLM-as-a-Judge Models Across Agreement, Consistency, and Bias]])
+
+Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

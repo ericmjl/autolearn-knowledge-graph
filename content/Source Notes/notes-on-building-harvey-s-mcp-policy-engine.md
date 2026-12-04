@@ -25,3 +25,18 @@ Harvey rebuilt its Connector Library around an MCP Policy Engine that enforces r
 - **The Tool Pinner flags catalog drift but is alert-heavy.** MCP does not require versioning of individual tool definitions, so a tool can change after approval; the pinner records approved tools including model-facing descriptions and input schemas and flags additions, removals, and changes, but generates a substantial volume of alerts.
 - **Policies evaluate agent trajectories, not just single calls.** A proposed tool call carries different risks depending on what happened earlier in the workflow, so the engine evaluates sequences of calls; the interpreter never inspects prompt content or customer data.
 - **Agent-to-agent cycles and salami-slicing are explicit threat models.** MCP tools that create or invoke agents can form implicit multi-agent systems, where one agent's response prompts another delegation; policies aim to detect and interrupt these cycles, and cumulative changes across many small edits are a modeled attack.
+
+## Entities mentioned
+
+- [[Entities/Concept/read-write-labels|Read/write labels]] (Concept)
+- [[Entities/Concept/rug-pull|rug-pull]] (Concept)
+- [[Entities/Concept/tool-poisoning|tool poisoning]] (Concept)
+- [[Entities/Method/tool-pinner|Tool Pinner]] (Method)
+- [[Entities/Tool/connector-library|Connector Library]] (Tool)
+- [[Entities/Tool/mcp-policy-engine|MCP Policy Engine]] (Tool)
+- [[Entities/Tool/rego-policies|Rego policies]] (Tool)
+- [[Entities/Paper/camel|CaMeL]] (Paper)
+- [[Entities/Paper/etdi|ETDI]] (Paper)
+- [[Entities/Paper/progent|Progent]] (Paper)
+- [[Entities/Paper/sondera|Sondera]] (Paper)
+- [[Entities/Organization/harvey|Harvey]] (Organization)

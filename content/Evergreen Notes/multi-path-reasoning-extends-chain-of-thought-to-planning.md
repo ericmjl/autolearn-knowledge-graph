@@ -29,3 +29,14 @@ The reported Game of 24 comparison is especially direct: GPT-4 with chain-of-tho
 ## Referenced by
 
 - Extended by [[diversity-of-reasoning-paths-beats-deeper-search-in-one-tree|Diversity of reasoning paths beats deeper search in one tree]]: Note A builds on Note B’s CoT→ToT multi-path mechanism and adds a new budget/diversity condition.
+
+## Entities mentioned
+
+- [[Entities/Concept/chain-of-thought-2|chain of thought]] (Concept)
+- [[Entities/Concept/multi-path-exploration|Multi-path exploration]] (Concept)
+- [[Entities/Method/tree-of-thoughts|Tree of Thoughts]] (Method)
+- [[Entities/Dataset/game-of-24|Game of 24]] (Dataset)
+- [[Entities/Dataset/gsm8k|GSM8K]] (Dataset)
+- [[Entities/Paper/chain-of-thought-prompting-elicits-reasoning-in-large-language-models|Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)]] (Paper)
+- [[Entities/Paper/tree-of-thoughts-deliberate-problem-solving-with-large-language-models|Tree of Thoughts: Deliberate Problem Solving with Large Language Models]] (Paper)
+- [[Entities/Organization/google|Google]] (Organization)

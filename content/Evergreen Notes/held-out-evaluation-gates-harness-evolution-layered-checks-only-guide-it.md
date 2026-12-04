@@ -36,3 +36,15 @@ The synthesis is a two-tier design: layered, cheap, frequent evals inside the lo
 ## Referenced by
 
 - Extended by [[a-held-out-partition-inside-the-benchmark-hides-harness-overfitting|A held-out partition inside the benchmark hides harness overfitting]]: Note A builds on Note B's held-out/layered-check split and adds a stricter source-independence rule plus new evidence and mechanism.
+
+## Entities mentioned
+
+- [[Entities/Concept/case-passes|case passes]] (Concept)
+- [[Entities/Concept/evaluation-calls|evaluation calls]] (Concept)
+- [[Entities/Concept/evolver-loop|evolver loop]] (Concept)
+- [[Entities/Concept/harness-evolution|harness evolution]] (Concept)
+- [[Entities/Concept/harness-optimization|harness optimization]] (Concept)
+- [[Entities/Concept/held-out-evaluation|held-out evaluation]] (Concept)
+- [[Entities/Concept/self-verifying-agents|self-verifying agents]] (Concept)
+- [[Entities/Method/layered-evals|layered evals]] (Method)
+- [[Entities/Dataset/harnessopt-bench|HarnessOpt-Bench]] (Dataset)

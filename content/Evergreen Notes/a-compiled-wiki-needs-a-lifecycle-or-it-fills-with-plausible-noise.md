@@ -36,3 +36,17 @@ Start with the minimal wiki, then add confidence, supersession, and decay when t
 ## Referenced by
 
 - Extended by [[decay-is-per-page-type-and-access-resets-the-clock|Decay is per page type, and access resets the clock]]: Note A builds on Note B’s lifecycle/decay idea by adding concrete per-page-type half-lives and the access/reinforcement reset mechanism.
+
+## Entities mentioned
+
+- [[Entities/Concept/compiled-wiki|Compiled wiki]] (Concept)
+- [[Entities/Concept/compounding-artifact|Compounding artifact]] (Concept)
+- [[Entities/Concept/confidence-scoring|confidence scoring]] (Concept)
+- [[Entities/Concept/flat-index|Flat index]] (Concept)
+- [[Entities/Concept/hybrid-search|hybrid search]] (Concept)
+- [[Entities/Concept/lifecycle|Lifecycle]] (Concept)
+- [[Entities/Concept/plausible-noise|Plausible noise]] (Concept)
+- [[Entities/Concept/retention-decay|retention decay]] (Concept)
+- [[Entities/Concept/schema-document|Schema document]] (Concept)
+- [[Entities/Concept/supersession|supersession]] (Concept)
+- [[Entities/Method/lint-pass|Lint pass]] (Method)

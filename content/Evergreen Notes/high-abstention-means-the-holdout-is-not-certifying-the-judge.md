@@ -30,3 +30,16 @@ When a recalibrated judge's holdout shows gains but abstention runs high, do not
 ## How it relates
 
 - Extends [[recalibrated-judges-hold-on-current-traffic-the-holdout-cannot-certify-hidden-failures|Recalibrated judges hold on current traffic; the holdout cannot certify hidden failures]]: Note A builds on Note B's holdout/abstention argument and adds a new negative result and re-audit cadence.
+
+## Entities mentioned
+
+- [[Entities/Concept/abstention|abstention]] (Concept)
+- [[Entities/Concept/holdout|holdout]] (Concept)
+- [[Entities/Method/free-completion-tripwire|free completion tripwire]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/re-audit-on-triggers|re-audit on triggers]] (Method)
+- [[Entities/Method/recalibration|recalibration]] (Method)
+- [[Entities/Metric/near-equal-error-rate|near-equal error rate]] (Metric)
+- [[Entities/Metric/rho|rho]] (Metric)
+- [[Entities/Metric/satisfied-but-failed-rate|satisfied-but-failed rate]] (Metric)
+- [[Entities/Paper/gauge|GAUGE]] (Paper)

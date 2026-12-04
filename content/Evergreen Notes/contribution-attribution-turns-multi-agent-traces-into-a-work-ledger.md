@@ -30,3 +30,16 @@ The synthesis is the merge case. An agent team whose agents hand off linearly ha
 ## How it relates
 
 - Extends [[high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable|High-level trace patterns, not raw transcripts, make multi-agent coordination auditable]]: Note A builds on Note B’s auditability claim by adding per-agent contribution accounting and removal-test measurement.
+
+## Entities mentioned
+
+- [[Entities/Concept/contribution-attribution|Contribution attribution]] (Concept)
+- [[Entities/Concept/exact-removal|exact removal]] (Concept)
+- [[Entities/Concept/multi-agent-traces|multi-agent traces]] (Concept)
+- [[Entities/Concept/shapley-and-banzhaf-values|Shapley and Banzhaf values]] (Concept)
+- [[Entities/Concept/work-ledger|work ledger]] (Concept)
+- [[Entities/Method/in-context-ablation|in-context ablation]] (Method)
+- [[Entities/Method/leave-one-out-testing|leave-one-out testing]] (Method)
+- [[Entities/Tool/metagpt|MetaGPT]] (Tool)
+- [[Entities/Dataset/humaneval|HumanEval]] (Dataset)
+- [[Entities/Dataset/mbpp|MBPP]] (Dataset)

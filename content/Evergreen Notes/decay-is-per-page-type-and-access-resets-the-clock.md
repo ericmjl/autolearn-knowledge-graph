@@ -32,3 +32,13 @@ Set half-lives by page type, wire access and reinforcement as resets, and review
 ## How it relates
 
 - Extends [[a-compiled-wiki-needs-a-lifecycle-or-it-fills-with-plausible-noise|A compiled wiki needs a lifecycle or it fills with plausible noise]]: Note A builds on Note B’s lifecycle/decay idea by adding concrete per-page-type half-lives and the access/reinforcement reset mechanism.
+
+## Entities mentioned
+
+- [[Entities/Concept/access-or-reinforcement|access or reinforcement]] (Concept)
+- [[Entities/Concept/confidence|confidence]] (Concept)
+- [[Entities/Concept/freshness-sort-key|freshness sort key]] (Concept)
+- [[Entities/Concept/half-life|half-life]] (Concept)
+- [[Entities/Concept/retention-decay|retention decay]] (Concept)
+- [[Entities/Tool/wiki-update|/wiki-update]] (Tool)
+- [[Entities/Tool/wiki-knowledge-compiler|wiki-knowledge-compiler]] (Tool)

@@ -27,3 +27,7 @@ Read the component metrics, not the average, and open the trace for any low-scor
 ## What this builds on
 
 - [[judge-drift-is-caught-by-strategic-sampling-over-component-level-traces|Judge drift is caught by strategic sampling over component-level traces]]
+
+## Entities mentioned
+
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)

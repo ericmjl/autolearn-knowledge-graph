@@ -21,3 +21,16 @@ Overuse of coding agents degrades debugging ability within months and compounds 
 ## What this builds on
 
 - None yet.
+
+## Entities mentioned
+
+- [[Entities/Concept/agent-overuse|Agent overuse]] (Concept)
+- [[Entities/Concept/feedback-loop|feedback loop]] (Concept)
+- [[Entities/Concept/skills-erosion|skills erosion]] (Concept)
+- [[Entities/Concept/social-detachment|social detachment]] (Concept)
+- [[Entities/Concept/supervision-paradox|supervision paradox]] (Concept)
+- [[Entities/Concept/trust-affliction|trust affliction]] (Concept)
+- [[Entities/Paper/agentic-coding-is-a-trap|Agentic Coding is a Trap]] (Paper)
+- [[Entities/Paper/software-agent|Software agent]] (Paper)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Person/lars-faye|Lars Faye]] (Person)

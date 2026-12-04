@@ -32,3 +32,17 @@ Measure what the agent does with what it finds, not what it finds. Treat interac
 ## How it relates
 
 - Extends [[cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure|Cybersecurity evals reward outcomes over methods and harness structure]]: A builds on B's fixed-model exploration-constraint point and adds a new mechanism/scope: solution injection across Terminal-Bench, SWE-Bench, and AppWorld, plus harness-dependent recoverability.
+
+## Entities mentioned
+
+- [[Entities/Concept/pass-1|pass@1]] (Concept)
+- [[Entities/Concept/pass-10|pass@10]] (Concept)
+- [[Entities/Concept/solution-injection|solution injection]] (Concept)
+- [[Entities/Method/bash-only-scaffold|bash-only scaffold]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/narrow-in-distribution-fine-tuning|narrow in-distribution fine-tuning]] (Method)
+- [[Entities/Tool/str_replace_editor|str_replace_editor]] (Tool)
+- [[Entities/Dataset/appworld|AppWorld]] (Dataset)
+- [[Entities/Dataset/swe-bench|SWE-Bench]] (Dataset)
+- [[Entities/Dataset/terminal-bench|Terminal-Bench]] (Dataset)
+- [[Entities/Metric/pass-k|pass@k]] (Metric)

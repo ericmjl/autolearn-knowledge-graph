@@ -154,6 +154,7 @@
 - [[loops-converge-only-on-re-represented-tasks-with-real-stop-conditions|Loops converge only on re-represented tasks with real stop conditions]]
 - [[decay-is-per-page-type-and-access-resets-the-clock|Decay is per page type, and access resets the clock]]
 - [[credit-a-harness-gain-only-when-a-valid-protocol-transform-says-what-survives|Credit a harness gain only when a valid protocol transform says what survives]]
+- [[thresholds-baselines-and-ownership-turn-drift-watches-into-gates|Thresholds, baselines, and ownership turn drift watches into gates]]
 
 ## Open questions
 

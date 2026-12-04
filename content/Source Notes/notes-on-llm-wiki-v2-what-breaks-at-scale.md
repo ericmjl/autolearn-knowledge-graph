@@ -25,3 +25,18 @@ The source argues that the simple LLM wiki pattern (raw sources, LLM-owned pages
 - **A typed graph beats wikilinks for navigation.** On ingest the LLM should extract typed entities with typed relations (uses, depends on, contradicts, caused, fixed, supersedes), so a query like what breaks if we upgrade Redis becomes a traversal that surfaces downstream connections keyword search would never find.
 - **Hybrid search replaces a single index file.** Index.md works to one or two hundred pages, then the model cannot read it in one pass; past that, fuse BM25 keyword matching, vector search, and graph traversal with reciprocal rank fusion, and keep index.md as a human-readable catalog.
 - **Automation shifts bookkeeping into event hooks.** On new source, on session start, on session end, on query, on memory write, and on schedule: auto-ingest, context load, session compression, answer filing, contradiction checks, and periodic lint with consolidation and decay, with the human keeping curation and direction.
+
+## Entities mentioned
+
+- [[Entities/Concept/confidence-scoring|confidence scoring]] (Concept)
+- [[Entities/Concept/contradiction-resolution|contradiction resolution]] (Concept)
+- [[Entities/Concept/ebbinghaus-decay|Ebbinghaus decay]] (Concept)
+- [[Entities/Concept/hybrid-search|hybrid search]] (Concept)
+- [[Entities/Concept/memory-lifecycle|memory lifecycle]] (Concept)
+- [[Entities/Concept/quality-controls|quality controls]] (Concept)
+- [[Entities/Concept/retention-decay|retention decay]] (Concept)
+- [[Entities/Concept/supersession|supersession]] (Concept)
+- [[Entities/Concept/typed-graph|typed graph]] (Concept)
+- [[Entities/Concept/wikilinks|wikilinks]] (Concept)
+- [[Entities/Method/reciprocal-rank-fusion|reciprocal rank fusion]] (Method)
+- [[Entities/Tool/index.md|Index.md]] (Tool)

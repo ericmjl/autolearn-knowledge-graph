@@ -36,3 +36,16 @@ The synthesis none of the two inputs states alone: the public headline note teac
 ## Referenced by
 
 - Extended by [[a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them|A CI gate misses slow leaks; baselines and shadow evals catch them]]: Note A builds on Note B's gated-harness claim by adding the drift/slow-leak layer: baselines, shadow evals, trend watchers, and refresh cadence.
+
+## Entities mentioned
+
+- [[Entities/Concept/capability-evals|capability evals]] (Concept)
+- [[Entities/Concept/failure-taxonomy|failure taxonomy]] (Concept)
+- [[Entities/Concept/internal-gate|internal gate]] (Concept)
+- [[Entities/Concept/public-benchmark-headline|public benchmark headline]] (Concept)
+- [[Entities/Concept/regression-evals|regression evals]] (Concept)
+- [[Entities/Method/code-based-graders|code-based graders]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Metric/average-pass-rate|average pass rate]] (Metric)
+- [[Entities/Metric/pass-k|pass@k]] (Metric)
+- [[Entities/Organization/witan-labs|Witan Labs]] (Organization)

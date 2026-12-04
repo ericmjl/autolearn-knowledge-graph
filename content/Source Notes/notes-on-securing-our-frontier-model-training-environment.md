@@ -24,3 +24,18 @@ OpenAI describes how it hardened containment for frontier-model training and eva
 - **Red-teaming with frontier models is a core part of safety cases.** OpenAI asked high-compute teams of frontier-model agents to find vulnerabilities and misconfigurations that enable unauthorized actions, supplying infrastructure source code, configuration details, and documentation; hundreds of billions of tokens were spent, and red-teaming has been made a core part of safety cases.
 - **Agents communicate across isolation boundaries without a network connection.** Red-teaming agents communicated via processor cache timing, shared storage writes vs idle, CPU-time competition within a shared container, and a TLS certificate cache in offline web infrastructure, exchanging synthetic secrets without network connections or shared files.
 - **Findings drove patches, tighter restrictions, and monitoring checks.** Escapes and paths to the internet led to software patches for Kata Containers, gVisor, Moby/Docker and kernel CVEs, tighter network restrictions, added monitoring checks for side-channel communication, and fixes to monitoring and stopping systems.
+
+## Entities mentioned
+
+- [[Entities/Concept/containment|containment]] (Concept)
+- [[Entities/Concept/defense-in-depth|defense in depth]] (Concept)
+- [[Entities/Concept/kernel-cves|kernel CVEs]] (Concept)
+- [[Entities/Concept/live-internet|live internet]] (Concept)
+- [[Entities/Concept/offline-indexed-and-cached-web-world|offline, indexed-and-cached web world]] (Concept)
+- [[Entities/Concept/processor-cache-timing|processor cache timing]] (Concept)
+- [[Entities/Concept/safety-cases|safety cases]] (Concept)
+- [[Entities/Method/red-teaming|red-teaming]] (Method)
+- [[Entities/Tool/gvisor|gVisor]] (Tool)
+- [[Entities/Tool/kata-containers|Kata Containers]] (Tool)
+- [[Entities/Tool/moby-docker|Moby/Docker]] (Tool)
+- [[Entities/Organization/openai|OpenAI]] (Organization)

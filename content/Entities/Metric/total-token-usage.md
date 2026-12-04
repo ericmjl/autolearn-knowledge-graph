@@ -1,0 +1,16 @@
+---
+title: "total token usage"
+---
+
+**Type:** Metric  
+**Mentioned in:** 1 note
+
+## Notes that mention it
+
+- [[Source Notes/notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for|Notes on: SWE-MeM and the Case for Learned Compaction: What Adaptive Memory Management Means for Codex CLI Sessions]] — "doubles total token usage"
+
+## Relations
+
+- measures [[Entities/Method/threshold-based-compression|threshold-based compression]] — "threshold-based compression doubles total token usage (about 203.9% of baseline)" ([[Source Notes/notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for|Notes on: SWE-MeM and the Case for Learned Compaction: What Adaptive Memory Management Means for Codex CLI Sessions]])
+
+Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

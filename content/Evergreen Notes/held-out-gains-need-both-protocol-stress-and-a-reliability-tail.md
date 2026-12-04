@@ -30,3 +30,18 @@ The synthesis is a two-axis gate for harness claims. First, perturb the protocol
 ## How it relates
 
 - Extends [[held-out-tasks-still-share-one-protocol-so-harness-gains-need-protocol-stress-tests|Held-out tasks still share one protocol, so harness gains need protocol stress-tests]]: A builds on B's protocol-stress blind spot and adds a second selection/reliability-tail axis.
+
+## Entities mentioned
+
+- [[Entities/Concept/dense-oracle-rule|dense-oracle rule]] (Concept)
+- [[Entities/Concept/protocol-stress-test|protocol stress-test]] (Concept)
+- [[Entities/Concept/reliability-tail|reliability tail]] (Concept)
+- [[Entities/Concept/rellift95|RelLift95(B)]] (Concept)
+- [[Entities/Concept/worstlift|WorstLift]] (Concept)
+- [[Entities/Method/betterharness|BetterHarness]] (Method)
+- [[Entities/Method/challenger|Challenger]] (Method)
+- [[Entities/Method/chase|CHASE]] (Method)
+- [[Entities/Method/harnessevolve|HarnessEvolve]] (Method)
+- [[Entities/Method/prism|PRISM]] (Method)
+- [[Entities/Dataset/swe-bench-pro-v2|SWE-Bench Pro V2]] (Dataset)
+- [[Entities/Dataset/tau-2-domains|tau^2 domains]] (Dataset)

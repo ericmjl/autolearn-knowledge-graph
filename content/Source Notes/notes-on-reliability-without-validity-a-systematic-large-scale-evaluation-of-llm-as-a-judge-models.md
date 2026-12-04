@@ -23,3 +23,18 @@ A large-scale study of 21 judge models from nine providers, run across MT-Bench,
 - **The recommended Minimum Viable Validation Protocol: chance-correct, swap positions, replicate, cross-validate, audit the paradox.** Before deploying a judge: report Cohen's kappa or Krippendorff's alpha alongside exact match; measure position bias as |P(A wins)-0.5| from paired AB+BA evaluations; measure test-retest over at least 3 runs at temperature 0 with response caching disabled; evaluate on at least 2 benchmarks spanning preference-style and correctness-style label distributions; and when test-retest exceeds 0.95, verify position bias is below 0.10 before claiming reliability.
 - **Consistency falls on hard benchmarks.** Seven of the 16 judges in the consistency protocol show position flip-rate increases of at least 1.5x from MT-Bench to JudgeBench (Llama 3.3 70B 3.3x, GPT-4o-mini 3.0x, GLM-5 2.4x), and cohort mean test-retest drops from 0.943 on MT-Bench to 0.911 on JudgeBench.
 - **Verbosity bias is small under a single pairwise rubric.** All 21 judges register verbosity bias below 0.011 on MT-Bench under a fixed length-differential operationalization, with 17 of 21 below 0.005; the authors caution against generalizing this beyond their single-template setting.
+
+## Entities mentioned
+
+- [[Entities/Concept/consistency-bias-paradox|consistency-bias paradox]] (Concept)
+- [[Entities/Method/kappa|kappa]] (Method)
+- [[Entities/Method/minimum-viable-validation-protocol|Minimum Viable Validation Protocol]] (Method)
+- [[Entities/Tool/gemini-3.1-pro|Gemini 3.1 Pro]] (Tool)
+- [[Entities/Tool/llama-3.3-70b|Llama 3.3 70B]] (Tool)
+- [[Entities/Tool/qwen-3-8b|Qwen 3 8B]] (Tool)
+- [[Entities/Dataset/judgebench|JudgeBench]] (Dataset)
+- [[Entities/Dataset/mt-bench|MT-Bench]] (Dataset)
+- [[Entities/Dataset/rewardbench|RewardBench]] (Dataset)
+- [[Entities/Metric/cohen-s-kappa|Cohen's kappa]] (Metric)
+- [[Entities/Metric/exact-match|exact match]] (Metric)
+- [[Entities/Paper/reliability-without-validity|Reliability without Validity]] (Paper)

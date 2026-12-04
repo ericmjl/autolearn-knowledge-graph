@@ -23,3 +23,17 @@ HoneyHive argues that offline evaluation (a fixed dataset scored before release)
 - **Python evaluators run at 100% while LLM judges are sampled.** Because LLM evaluators cost model calls for every evaluation, Python evaluators can often run at 100% while LLM judges are sampled.
 - **Online evaluators cannot block unsafe responses in flight.** Online evaluators run asynchronously after ingestion, so they add no latency but scores appear after a short delay; checks that must happen during execution, such as guardrails, go to client-side evaluators.
 - **Production failures become offline test cases through error analysis.** The cycle is: an online score drops or a user complains, you read the failing traces, you add those cases to the offline dataset, you fix the prompt or pipeline, and the offline run now guards against the same failure.
+
+## Entities mentioned
+
+- [[Entities/Concept/guardrails|guardrails]] (Concept)
+- [[Entities/Concept/offline-evaluation|offline evaluation]] (Concept)
+- [[Entities/Concept/online-evaluation|online evaluation]] (Concept)
+- [[Entities/Method/error-analysis|error analysis]] (Method)
+- [[Entities/Method/online-evaluators|online evaluators]] (Method)
+- [[Entities/Method/python-evaluators|Python evaluators]] (Method)
+- [[Entities/Tool/llm-judges|LLM judges]] (Tool)
+- [[Entities/Dataset/fixed-dataset|fixed dataset]] (Dataset)
+- [[Entities/Dataset/offline-test-cases|offline test cases]] (Dataset)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Organization/honeyhive|HoneyHive]] (Organization)

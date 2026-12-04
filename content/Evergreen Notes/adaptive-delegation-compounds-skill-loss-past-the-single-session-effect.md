@@ -32,3 +32,14 @@ Measure independent skill directly, not AI-assisted speed, cap reliance on new-s
 ## How it relates
 
 - Extends [[ai-delegation-atrophies-skill-ai-for-comprehension-preserves-it|AI delegation atrophies skill; AI-for-comprehension preserves it]]: Note A builds on Note B's skill-atrophy/comprehension distinction and adds a feedback-loop mechanism showing how delegation compounds across tasks.
+
+## Entities mentioned
+
+- [[Entities/Concept/adaptive-delegation|Adaptive delegation]] (Concept)
+- [[Entities/Concept/ai-assistance|AI assistance]] (Concept)
+- [[Entities/Concept/anthropic-one-shot-17-gap|Anthropic one-shot 17% gap]] (Concept)
+- [[Entities/Concept/fixed-delegation|Fixed delegation]] (Concept)
+- [[Entities/Concept/no-ai-baseline|no-AI baseline]] (Concept)
+- [[Entities/Concept/skill-loss|Skill loss]] (Concept)
+- [[Entities/Metric/cohen-s-d|Cohen's d]] (Metric)
+- [[Entities/Paper/path-dependence-under-adaptive-ai-delegation|Path Dependence under Adaptive AI Delegation]] (Paper)

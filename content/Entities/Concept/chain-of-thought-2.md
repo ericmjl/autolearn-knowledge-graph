@@ -1,0 +1,19 @@
+---
+title: "chain of thought"
+---
+
+**Type:** Concept  
+**Also called:** Chain-of-thought  
+**Mentioned in:** 2 notes
+
+## Notes that mention it
+
+- [[Evergreen Notes/multi-path-reasoning-extends-chain-of-thought-to-planning|Multi-path reasoning extends chain-of-thought to planning]] — "Chain-of-thought reasoning improves complex tasks"
+- [[Source Notes/notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen|Notes on: AI Security Incident Case: Encrypted Reasoning Blocks of Proprietary LLMs Can Be Stolen via Cross-Model Replay - NSFOCUS]] — "the full chain of thought is encrypted in an opaque AEAD blob returned to the client"
+
+## Relations
+
+- improved on by [[Entities/Concept/multi-path-exploration|Multi-path exploration]] — "Chain-of-thought reasoning improves complex tasks, but deliberate multi-path exploration with lookahead and backtracking extends it to planning problems." ([[Evergreen Notes/multi-path-reasoning-extends-chain-of-thought-to-planning|Multi-path reasoning extends chain-of-thought to planning]])
+- improved on by [[Entities/Method/tree-of-thoughts|Tree of Thoughts]] — "Chain-of-thought prompting elicits intermediate reasoning steps that help large models on complex reasoning, while Tree of Thoughts generalizes that approach" ([[Evergreen Notes/multi-path-reasoning-extends-chain-of-thought-to-planning|Multi-path reasoning extends chain-of-thought to planning]])
+
+Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

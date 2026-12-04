@@ -32,3 +32,15 @@ Do not trust a gate on the strength of its nominal accuracy alone. Build it at t
 ## How it relates
 
 - Extends [[passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval|Passage-level sufficiency gates under-detect in multi-hop retrieval]]: Note A builds on Note B’s union-level gate proposal and adds a new failure mode/scope: the gate can certify text-construction traces rather than chain support.
+
+## Entities mentioned
+
+- [[Entities/Concept/artifact-only-baseline|artifact-only baseline]] (Concept)
+- [[Entities/Method/chaincheck|ChainCheck]] (Method)
+- [[Entities/Dataset/2wikimultihopqa|2WikiMultiHopQA]] (Dataset)
+- [[Entities/Dataset/hotpotqa|HotpotQA]] (Dataset)
+- [[Entities/Dataset/musique|MuSiQue]] (Dataset)
+- [[Entities/Metric/auc|AUC]] (Metric)
+- [[Entities/Metric/cs4|CS4]] (Metric)
+- [[Entities/Metric/false-pass-rate|false-pass rate]] (Metric)
+- [[Entities/Metric/spearman|Spearman]] (Metric)

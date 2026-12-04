@@ -34,3 +34,16 @@ The sampled routing note supplies the other half of the picture: price gap and v
 ## Referenced by
 
 - Extended by [[extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing|Extreme fidelity loss, not average accuracy, exposes degraded hosted routing]]: Note A builds on Note B’s re-verification discipline and adds a new tail-focused fidelity mechanism.
+
+## Entities mentioned
+
+- [[Entities/Concept/routing-audit-trail|routing audit trail]] (Concept)
+- [[Entities/Concept/routing-savings|routing savings]] (Concept)
+- [[Entities/Method/adaptive-allocation|adaptive allocation]] (Method)
+- [[Entities/Method/black-box-audit|black-box audit]] (Method)
+- [[Entities/Method/iris|IRIS]] (Method)
+- [[Entities/Tool/openrouter|OpenRouter]] (Tool)
+- [[Entities/Tool/qwen3|Qwen3]] (Tool)
+- [[Entities/Dataset/met-traces|MET traces]] (Dataset)
+- [[Entities/Metric/auroc|AUROC]] (Metric)
+- [[Entities/Metric/target-hit-rate|target-hit rate]] (Metric)

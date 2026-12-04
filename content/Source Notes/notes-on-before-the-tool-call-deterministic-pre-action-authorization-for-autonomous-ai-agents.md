@@ -23,3 +23,15 @@ The paper argues that autonomous AI agents lack a standard authorization layer a
 - **Per-call evaluation misses sequential structuring attacks.** OAP evaluates each tool call independently; a sequence of individually-permitted calls could collectively achieve an unauthorized outcome (e.g., multiple small transfers exceeding an aggregate limit, a structuring attack), and the OAP v1.1 draft adds sliding-window policy packs that maintain per-agent aggregate state to detect this.
 - **Pre-action authorization, sandboxing, and screening are complementary layers.** Pre-action authorization blocks unauthorized tool calls deterministically before execution, sandboxed execution contains the blast radius of actions that pass authorization, and model-based screening adds defense-in-depth; a production deployment requires at least pre-action authorization and sandboxed execution, and removing any layer leaves a structural gap.
 - **Malformed contexts are rejected at the policy boundary.** 173 evaluation_error denials (7.1% of all denials) represented malformed tool call contexts with missing required fields, incorrect parameter types, or incomplete context objects, and the engine deterministically returns DENY with oap.evaluation_error when it cannot evaluate incomplete input rather than executing the call.
+
+## Entities mentioned
+
+- [[Entities/Concept/model-based-screening|model-based screening]] (Concept)
+- [[Entities/Concept/sandboxed-execution|sandboxed execution]] (Concept)
+- [[Entities/Method/before_tool_call-hook|before_tool_call hook]] (Method)
+- [[Entities/Tool/oap|OAP]] (Tool)
+- [[Entities/Tool/oap-v1.1-draft|OAP v1.1 draft]] (Tool)
+- [[Entities/Dataset/vault-adversarial-testbed|Vault adversarial testbed]] (Dataset)
+- [[Entities/Metric/median-decision-latency|median decision latency]] (Metric)
+- [[Entities/Metric/social-engineering-success-rate|social-engineering success rate]] (Metric)
+- [[Entities/Paper/before-the-tool-call-deterministic-pre-action-authorization-for-autonomous-ai-agents|Before the Tool Call: Deterministic Pre-Action Authorization for Autonomous AI Agents]] (Paper)

@@ -25,3 +25,18 @@ AgentV-RL reframes reward modeling as a multi-turn, tool-augmented deliberative 
 - **The bidirectional design is synergistic.** Ablations show forward-only and backward-only variants are competitive on both Best-of-N and verifier-revision, but the combined Agentic Verifier achieves state-of-the-art performance, and tool use adds gains on top of the structured verification process itself.
 - **The paradigm generalizes beyond math.** Agentic-Verifier-Qwen3-4B generalizes to LiveCodeBench (code, grounded by Python execution) and HotpotQA (multi-hop QA, grounded by web retrieval), achieving superior performance on both.
 - **Multi-turn verification costs compute.** Agentic Verifier achieves the highest accuracy at the expense of increased tokens and latency; the forward-only and backward-only variants provide scalable trade-offs for resource-constrained settings.
+
+## Entities mentioned
+
+- [[Entities/Method/grpo|GRPO]] (Method)
+- [[Entities/Tool/agentic-verifier-qwen3-4b|Agentic-Verifier-Qwen3-4B]] (Tool)
+- [[Entities/Tool/inf-orm-llama3.1-70b|INF-ORM-Llama3.1-70B]] (Tool)
+- [[Entities/Tool/skywork-v2-llama-8b|Skywork-V2-Llama-8B]] (Tool)
+- [[Entities/Dataset/areal-boba-106k|AReaL-boba-106k]] (Dataset)
+- [[Entities/Dataset/deepscaler-40k|DeepScaleR-40K]] (Dataset)
+- [[Entities/Dataset/gaokao2023|Gaokao2023]] (Dataset)
+- [[Entities/Dataset/hotpotqa|HotpotQA]] (Dataset)
+- [[Entities/Dataset/livecodebench|LiveCodeBench]] (Dataset)
+- [[Entities/Dataset/math500|MATH500]] (Dataset)
+- [[Entities/Dataset/polaris|Polaris]] (Dataset)
+- [[Entities/Paper/agentv-rl|AgentV-RL]] (Paper)

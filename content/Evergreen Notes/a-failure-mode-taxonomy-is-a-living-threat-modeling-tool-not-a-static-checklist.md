@@ -32,3 +32,17 @@ Take every category and ask whether it can occur in your system, under what cond
 ## How it relates
 
 - Extends [[grounding-improves-when-hallucination-is-scored-per-failure-mode|Grounding improves when hallucination is scored per failure mode]]: A builds on B’s per-failure-mode scoring/regression-set idea and extends it into a living threat-modeling taxonomy with adversarial/operational stakes.
+
+## Entities mentioned
+
+- [[Entities/Concept/failure-mode-taxonomy|failure-mode taxonomy]] (Concept)
+- [[Entities/Concept/frozen-taxonomy|frozen taxonomy]] (Concept)
+- [[Entities/Concept/grounding-per-failure-mode-discipline|grounding-per-failure-mode discipline]] (Concept)
+- [[Entities/Concept/live-operational-evidence|live operational evidence]] (Concept)
+- [[Entities/Concept/living-taxonomy|living taxonomy]] (Concept)
+- [[Entities/Concept/red-team-taxonomy|red-team taxonomy]] (Concept)
+- [[Entities/Concept/v1.0-taxonomy|v1.0 taxonomy]] (Concept)
+- [[Entities/Tool/mcp|MCP]] (Tool)
+- [[Entities/Tool/openclaw|OpenClaw]] (Tool)
+- [[Entities/Paper/updating-the-taxonomy-of-failure-modes-in-agentic-ai-systems|Updating the taxonomy of failure modes in agentic AI systems]] (Paper)
+- [[Entities/Organization/microsoft|Microsoft]] (Organization)

@@ -27,3 +27,17 @@ The durable rule is fewer, larger, surgically placed compressions instead of fre
 ## What this builds on
 
 - [[compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger|Compaction timing is a per-model measurement, not a fixed harness trigger]]
+
+## Entities mentioned
+
+- [[Entities/Concept/fixed-thresholds|fixed thresholds]] (Concept)
+- [[Entities/Concept/prefix-tokens|prefix tokens]] (Concept)
+- [[Entities/Method/learned-policy|learned policy]] (Method)
+- [[Entities/Method/proactive-selective-compaction|proactive selective compaction]] (Method)
+- [[Entities/Method/self-gc|Self-GC]] (Method)
+- [[Entities/Method/swe-mem|SWE-MeM]] (Method)
+- [[Entities/Tool/codex-cli|Codex CLI]] (Tool)
+- [[Entities/Tool/flex-tier|flex tier]] (Tool)
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)
+- [[Entities/Metric/resolve|resolve]] (Metric)
+- [[Entities/Organization/tracelab|TraceLab]] (Organization)

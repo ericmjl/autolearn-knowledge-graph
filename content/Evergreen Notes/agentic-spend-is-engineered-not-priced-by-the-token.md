@@ -38,3 +38,8 @@ Start with the smallest bounded, verifiable workflow you can, route routine step
 - Extended by [[cost-per-accepted-unit-not-per-token-is-the-number-to-manage|Cost per accepted unit, not per token, is the number to manage]]: Note A builds on Note B by adding the accepted-unit metric discipline, crossover arithmetic, and budget-by-consequence structure.
 - Extended by [[model-routing-pays-only-when-the-price-gap-covers-the-judge-tax|Model routing pays only when the price gap covers the judge tax]]: A builds on B’s routing lever and adds a concrete condition/mechanism: the price gap must cover the judge tax while escalation stays low and measurable.
 - Extended by [[the-cost-of-an-agent-includes-review-and-ownership-not-just-its-tokens|The cost of an agent includes review and ownership, not just its tokens]]: Note A builds on Note B’s cost-per-accepted-result framing by adding the review/ownership budget, acceptance standard, and Quarter Rule threshold.
+
+## Entities mentioned
+
+- [[Entities/Concept/agentic-workflows|agentic workflows]] (Concept)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)

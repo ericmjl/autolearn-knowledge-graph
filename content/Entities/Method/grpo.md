@@ -1,0 +1,17 @@
+---
+title: "GRPO"
+---
+
+**Type:** Method  
+**Mentioned in:** 2 notes
+
+## Notes that mention it
+
+- [[Source Notes/notes-on-agentv-rl-scaling-reward-modeling-with-agentic-verifier|Notes on: AgentV-RL: Scaling Reward Modeling with Agentic Verifier]] — "then Group Relative Policy Optimization (GRPO)"
+- [[Source Notes/notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for|Notes on: SWE-MeM and the Case for Learned Compaction: What Adaptive Memory Management Means for Codex CLI Sessions]] — "memory-aware GRPO with trajectory splitting and step-level credit masks"
+
+## Relations
+
+No verified relations yet.
+
+Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

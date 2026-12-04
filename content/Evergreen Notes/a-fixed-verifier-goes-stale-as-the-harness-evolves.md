@@ -30,3 +30,18 @@ Deploy the two gates as one discipline: run the baseline, stratify the search an
 ## How it relates
 
 - Extends [[stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest|Stratified search plus proposer-hidden selection tasks keep harness evolution honest]]: Note A builds on Note B's proposer-hidden/stratified-selection discipline and adds the verifier-drift/co-evolution gate and the combined two-gate requirement.
+
+## Entities mentioned
+
+- [[Entities/Concept/co-evolution|co-evolution]] (Concept)
+- [[Entities/Concept/fixed-verifier|fixed verifier]] (Concept)
+- [[Entities/Concept/harness-evolution|harness evolution]] (Concept)
+- [[Entities/Concept/stale-verifier|stale verifier]] (Concept)
+- [[Entities/Method/contrast-based-gate|contrast-based gate]] (Method)
+- [[Entities/Method/matched-direct-generation|matched direct generation]] (Method)
+- [[Entities/Method/ucoe|UCoE]] (Method)
+- [[Entities/Tool/qwen-3-8b|Qwen 3 8B]] (Tool)
+- [[Entities/Tool/qwen3.8-27b|Qwen3.8-27B]] (Tool)
+- [[Entities/Metric/driving-capacity|driving capacity]] (Metric)
+- [[Entities/Metric/preference|preference]] (Metric)
+- [[Entities/Metric/regression-tolerance|regression tolerance]] (Metric)

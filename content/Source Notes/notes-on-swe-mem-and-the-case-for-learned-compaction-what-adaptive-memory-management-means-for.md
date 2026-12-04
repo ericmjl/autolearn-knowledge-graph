@@ -25,3 +25,18 @@ Codex CLI's static threshold-based compaction pays cache invalidation, informati
 - **A real-time token budget display elicits self-managed context with no training.** The Proprioceptive Dashboard provides agents with a real-time token budget display and obtains self-managed context decisions without any additional training.
 - **Codex CLI config can encode SWE-MeM principles today.** Raise model_auto_compact_token_limit toward 90% of the window, set scope to body_after_prefix so the system prompt persists without counting against the budget, cap tool output with tool_output_token_limit, route sessions with named profiles, and use service_tier=flex for the 90% cached-input discount.
 - **For long sessions, fewer larger compressions beat frequent small ones.** Every compaction resets the prefix cache, so fewer, larger compressions are cheaper than frequent small ones.
+
+## Entities mentioned
+
+- [[Entities/Concept/prefix-tokens|prefix tokens]] (Concept)
+- [[Entities/Method/curriculum-sft|curriculum SFT]] (Method)
+- [[Entities/Method/grpo|GRPO]] (Method)
+- [[Entities/Method/self-gc|Self-GC]] (Method)
+- [[Entities/Method/swe-mem|SWE-MeM]] (Method)
+- [[Entities/Method/threshold-based-compression|threshold-based compression]] (Method)
+- [[Entities/Tool/codex-cli|Codex CLI]] (Tool)
+- [[Entities/Tool/proprioceptive-dashboard|Proprioceptive Dashboard]] (Tool)
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)
+- [[Entities/Metric/resolve-rate|resolve rate]] (Metric)
+- [[Entities/Metric/total-token-usage|total token usage]] (Metric)
+- [[Entities/Organization/tracelab|TraceLab]] (Organization)

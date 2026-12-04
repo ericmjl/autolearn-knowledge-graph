@@ -32,3 +32,13 @@ Gate the judge on the delta of the refreshed dataset, not the frozen baseline; p
 ## How it relates
 
 - Extends [[calibrated-judges-not-trusted-ones-keep-evaluation-honest|Judges need calibration against human labels and re-calibration after upgrades]]: Note A builds on Note B's calibration/re-calibration loop and adds the versioned golden-set refresh cycle, drift dashboard, and saturation/anchor/rolling/challenge-pool machinery.
+
+## Entities mentioned
+
+- [[Entities/Concept/calibration-gate|calibration gate]] (Concept)
+- [[Entities/Concept/golden-set|golden set]] (Concept)
+- [[Entities/Concept/saturation|saturation]] (Concept)
+- [[Entities/Method/refresh-cycle|refresh cycle]] (Method)
+- [[Entities/Tool/drift-dashboard|drift dashboard]] (Tool)
+- [[Entities/Dataset/llm-golden-dataset|LLM Golden Dataset]] (Dataset)
+- [[Entities/Metric/human-label-agreement|human-label agreement]] (Metric)

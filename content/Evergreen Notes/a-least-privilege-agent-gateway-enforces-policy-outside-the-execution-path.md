@@ -30,3 +30,14 @@ A least-privilege agent gateway moves governance outside the execution path so a
 ## Referenced by
 
 - Extended by [[audit-records-must-live-outside-the-agent-s-boundary|Audit records must live outside the agent's boundary]]: Note A takes the outside-the-execution-path principle from Note B and extends it to audit records, adding a new mechanism and scope.
+
+## Entities mentioned
+
+- [[Entities/Concept/least-privilege-agent-gateway|least-privilege agent gateway]] (Concept)
+- [[Entities/Concept/observable-slos|observable SLOs]] (Concept)
+- [[Entities/Concept/policy-as-code|policy as code]] (Concept)
+- [[Entities/Concept/rbac|RBAC]] (Concept)
+- [[Entities/Tool/ephemeral-runner|ephemeral runner]] (Tool)
+- [[Entities/Tool/mcp|MCP]] (Tool)
+- [[Entities/Tool/opa|OPA]] (Tool)
+- [[Entities/Metric/latency|latency]] (Metric)

@@ -685,6 +685,13 @@
   "publication": "GitHub",
   "date": "2026-04-05"
  },
+ "github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt": {
+  "title": "GitHub - paradime-io/dbt-llm-evals: The warehouse-native LLM evaluation package for dbt™ - monitor AI quality without data egress",
+  "url": "https://github.com/paradime-io/dbt-llm-evals",
+  "authors": "",
+  "publication": "GitHub",
+  "date": "2026-01-19"
+ },
  "grasp-query-adaptive-graph-retrieval-framework-with-cross-attention-scoring-and-path": {
   "title": "GRASP: Query-Adaptive Graph Retrieval framework with Cross-Attention Scoring and Path Sufficiency Verification for Question Answering",
   "url": "https://arxiv.org/html/2611.19441v1",

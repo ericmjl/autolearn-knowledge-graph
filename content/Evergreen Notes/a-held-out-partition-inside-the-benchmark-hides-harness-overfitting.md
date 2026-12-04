@@ -30,3 +30,18 @@ The mechanism is regression economics. Net change equals (1-p0) times recovery m
 ## How it relates
 
 - Extends [[held-out-evaluation-gates-harness-evolution-layered-checks-only-guide-it|Held-out evaluation gates harness evolution, layered checks only guide it]]: Note A builds on Note B's held-out/layered-check split and adds a stricter source-independence rule plus new evidence and mechanism.
+
+## Entities mentioned
+
+- [[Entities/Concept/harness-overfitting|Harness overfitting]] (Concept)
+- [[Entities/Concept/held-out-partition|Held-out partition]] (Concept)
+- [[Entities/Concept/regression-economics|Regression economics]] (Concept)
+- [[Entities/Method/meta-harness|Meta-Harness]] (Method)
+- [[Entities/Method/rrsi|RRSI]] (Method)
+- [[Entities/Method/self-harness|Self-Harness]] (Method)
+- [[Entities/Method/transharness|TransHarness]] (Method)
+- [[Entities/Tool/gpt-6-astra|GPT-6 Astra]] (Tool)
+- [[Entities/Dataset/deepswe|DeepSWE]] (Dataset)
+- [[Entities/Dataset/harnessopt-bench|HarnessOpt-Bench]] (Dataset)
+- [[Entities/Dataset/terminal-bench|Terminal-Bench]] (Dataset)
+- [[Entities/Metric/net-change|Net change]] (Metric)

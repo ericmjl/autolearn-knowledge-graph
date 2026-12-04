@@ -30,3 +30,8 @@ Both sources also flag that agents are not self-sufficient: Karpathy warns that 
 
 - Extended by [[ai-delegation-atrophies-skill-ai-for-comprehension-preserves-it|AI delegation atrophies skill; AI-for-comprehension preserves it]]: Note A builds on Note B's skill-atrophy/supervision claim by adding a mechanism and a new RCT/typology-based account.
 - Extended by [[deliberate-supervision-patterns-keep-manual-coding-skills-alive-while-delegating-to-agents|Deliberate supervision patterns keep manual coding skills alive while delegating to agents]]: A builds on B's atrophy/supervision-paradox claim by adding concrete mechanisms, interventions, and a supervision rule.
+
+## Entities mentioned
+
+- [[Entities/Concept/supervision-paradox|supervision paradox]] (Concept)
+- [[Entities/Person/lars-faye|Lars Faye]] (Person)
