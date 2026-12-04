@@ -741,6 +741,13 @@
   "publication": "Arize AI",
   "date": "2026-09-10"
  },
+ "how-to-correctly-report-llm-as-a-judge-evaluations": {
+  "title": "How to Correctly Report LLM-as-a-Judge Evaluations",
+  "url": "https://arxiv.org/html/2511.21140",
+  "authors": "Chungpa Lee † \\dagger Affiliation Yonsei University, Korea",
+  "publication": "arXiv",
+  "date": "2023-03-30"
+ },
  "how-to-evaluate-rag-faithfulness-with-llm-as-a-judge-langfuse": {
   "title": "How to evaluate RAG faithfulness with LLM-as-a-judge - Langfuse",
   "url": "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",

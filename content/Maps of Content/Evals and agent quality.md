@@ -106,6 +106,7 @@
 - [[notes-on-your-coding-agent-is-lying-to-you-and-the-lies-are-getting-better|Your Coding Agent Is Lying to You (And the Lies Are Getting Better)]]
 - [[notes-on-evaling-decision-models-for-risk-and-harm-classification-evals-braintrust|Evaling decision models for risk and harm classification - Evals - Braintrust]]
 - [[notes-on-how-to-build-agent-evals-from-traces|How to build agent evals from traces]]
+- [[notes-on-how-to-correctly-report-llm-as-a-judge-evaluations|How to Correctly Report LLM-as-a-Judge Evaluations]]
 
 ## Notes
 
@@ -230,6 +231,7 @@
 - [[costly-per-call-judges-should-escalate-only-miscalibrated-cases|Costly per-call judges should escalate only miscalibrated cases]]
 - [[eval-gates-at-the-onset-seam-not-end-of-run-catch-trajectory-failure|Eval gates at the onset seam, not end of run, catch trajectory failure]]
 - [[fine-tuned-decision-models-improve-request-screening-not-answer-grading|Fine-tuned decision models improve request screening, not answer grading]]
+- [[statistical-calibration-corrects-error-rate-bias-but-not-authorship-bias|Statistical calibration corrects error-rate bias but not authorship bias]]
 
 ## Open questions
 
