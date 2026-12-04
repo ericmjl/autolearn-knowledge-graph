@@ -2,6 +2,8 @@
 title: "harness optimization"
 ---
 
+Harness optimization is the process of improving a harness, gated by held-out evaluation rather than by the checks the harness itself runs.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

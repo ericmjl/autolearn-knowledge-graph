@@ -40,4 +40,15 @@ Pin the versions, diff the snapshot on every trigger, treat any movement on the 
 
 ## Entities mentioned
 
+- [[Entities/Concept/behavioral-snapshot|behavioral snapshot]] (Concept)
+- [[Entities/Concept/calendar-re-checks|calendar re-checks]] (Concept)
+- [[Entities/Concept/evaluation-drift|evaluation drift]] (Concept)
 - [[Entities/Concept/golden-set|golden set]] (Concept)
+- [[Entities/Method/human-spot-checks|human spot-checks]] (Method)
+- [[Entities/Method/judge-ensemble|judge ensemble]] (Method)
+- [[Entities/Method/spc|SPC]] (Method)
+- [[Entities/Method/trigger-based-re-audits|trigger-based re-audits]] (Method)
+- [[Entities/Metric/judge-score-distribution|judge score distribution]] (Metric)
+- [[Entities/Metric/mean-trajectory-length|mean trajectory length]] (Metric)
+- [[Entities/Metric/output-format-conformance|output-format conformance]] (Metric)
+- [[Entities/Metric/tool-call-success-rate|tool-call success rate]] (Metric)

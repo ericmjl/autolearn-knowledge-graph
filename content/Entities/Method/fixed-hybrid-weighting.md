@@ -2,6 +2,8 @@
 title: "fixed hybrid weighting"
 ---
 
+Fixed hybrid weighting is a retrieval weighting scheme that uses the same alpha across queries and fails to adjust to different queries.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

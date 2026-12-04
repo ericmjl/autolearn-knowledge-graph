@@ -2,6 +2,8 @@
 title: "Delegation"
 ---
 
+Delegation is cognitive offloading: handing a task to an agent bypasses the effortful practice that builds durable skill, and AI output is non-deterministic, so code can compile and pass tests while still breaking requirements.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

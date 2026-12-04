@@ -2,6 +2,8 @@
 title: "escalation band"
 ---
 
+An escalation band is the set of items, such as cases whose probability sits between 30% and 90%, that a cascade forwards to a frontier judge while the rest are handled by a cheap calibrated model.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -26,3 +26,18 @@ Judge bias is invisible when you only score real outputs against real criteria; 
 ## How it relates
 
 - Extends [[self-and-other-labels-not-output-quality-drive-llm-judge-bias|Self- and other-labels, not output quality, drive LLM judge bias]]: Note A builds on Note B's label-driven bias claim by adding a concrete battery of ground-truth-free control tasks to expose and correct it.
+
+## Entities mentioned
+
+- [[Entities/Concept/blind-evaluation|Blind evaluation]] (Concept)
+- [[Entities/Concept/blind-scoring|Blind scoring]] (Concept)
+- [[Entities/Concept/calibration|calibration]] (Concept)
+- [[Entities/Concept/control-tasks|Control tasks]] (Concept)
+- [[Entities/Concept/judge-bias|Judge bias]] (Concept)
+- [[Entities/Concept/position-bias|Position bias]] (Concept)
+- [[Entities/Concept/self-enhancement|Self-enhancement]] (Concept)
+- [[Entities/Concept/sycophancy|Sycophancy]] (Concept)
+- [[Entities/Concept/verbosity|Verbosity]] (Concept)
+- [[Entities/Method/self-comparison-tie-test|Self-comparison tie test]] (Method)
+- [[Entities/Tool/gpt-4|GPT-4]] (Tool)
+- [[Entities/Metric/standard-deviation|Standard deviation]] (Metric)

@@ -2,6 +2,8 @@
 title: "JudgeBench"
 ---
 
+JudgeBench is a benchmark that discriminates across judges via kappa, spreading the cohort over 60.4 pp of kappa.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

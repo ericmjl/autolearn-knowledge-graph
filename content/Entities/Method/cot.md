@@ -2,6 +2,8 @@
 title: "CoT"
 ---
 
+CoT is a reasoning method that gives the reasoning scaffold for multi-path exploration.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

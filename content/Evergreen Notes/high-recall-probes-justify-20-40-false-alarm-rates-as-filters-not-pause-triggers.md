@@ -36,3 +36,9 @@ Run probes tuned for high recall as an 80-90%-of-traffic filter at a deliberate 
 ## Referenced by
 
 - Extended by [[probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix|Probe recall collapses under sequence-length drift; aggregation architecture is the fix]]: A keeps B’s filter-stage claim but adds a new condition/mechanism: recall must match the deployment distribution, with aggregation architecture as the fix.
+
+## Entities mentioned
+
+- [[Entities/Method/probe|probe]] (Method)
+- [[Entities/Tool/llm-monitor|LLM monitor]] (Tool)
+- [[Entities/Metric/auroc|AUROC]] (Metric)

@@ -2,6 +2,8 @@
 title: "dbt"
 ---
 
+dbt is a tool in which evals run as models, so whoever owns the pipeline owns drift detection.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

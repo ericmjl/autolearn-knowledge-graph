@@ -2,6 +2,8 @@
 title: "judge calibration cadence"
 ---
 
+Judge calibration cadence is the schedule for calibrating judges, monthly or weekly for high-stakes settings.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "dataset health dashboard"
 ---
 
+A dataset health dashboard is a tool that compares a recent production window against the golden set.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Discriminability"
 ---
 
+Discriminability is a screen for a judge showing whether it can tell apart good answers from bad.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

@@ -2,6 +2,8 @@
 title: "deterministic checks"
 ---
 
+Deterministic checks are the checks that decide, while an LLM judge advises.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

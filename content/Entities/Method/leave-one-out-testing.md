@@ -2,6 +2,8 @@
 title: "leave-one-out testing"
 ---
 
+Leave-one-out testing is a cheap way to keep a contribution-attribution ledger of who did the work in multi-agent traces honest.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

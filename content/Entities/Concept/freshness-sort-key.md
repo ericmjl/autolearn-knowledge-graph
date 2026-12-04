@@ -2,6 +2,8 @@
 title: "freshness sort key"
 ---
 
+A freshness sort key is the role decay plays: it ranks pages by freshness rather than punishing them, with access separating pages worth keeping from decayed noise.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

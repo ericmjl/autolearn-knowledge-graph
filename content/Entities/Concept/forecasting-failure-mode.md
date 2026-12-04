@@ -2,6 +2,8 @@
 title: "forecasting failure mode"
 ---
 
+Forecasting failure mode is the pattern where runs on the same task differ up to 30x in total tokens, making token cost hard to predict.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -36,3 +36,18 @@ Use CDD-style decomposition as a diagnostic layer alongside faithfulness scoring
 ## Referenced by
 
 - Extended by [[decomposition-transfers-to-real-rag-only-with-a-precision-filter|Decomposition transfers to real RAG only with a precision filter]]: A builds on B’s decompose-then-filter framing and adds a new condition/scope: real-RAG coverage only works when paired with a precision filter/reranker.
+
+## Entities mentioned
+
+- [[Entities/Concept/faithfulness-scoring|faithfulness scoring]] (Concept)
+- [[Entities/Concept/grounding|grounding]] (Concept)
+- [[Entities/Method/cdd|CDD]] (Method)
+- [[Entities/Method/standard-rag|Standard RAG]] (Method)
+- [[Entities/Tool/claude-family|Claude-family]] (Tool)
+- [[Entities/Tool/gemini-2.5-flash|Gemini-2.5-Flash]] (Tool)
+- [[Entities/Dataset/entity-swap|Entity Swap]] (Dataset)
+- [[Entities/Dataset/epi-scale|Epi-Scale]] (Dataset)
+- [[Entities/Dataset/logical-contradiction|Logical Contradiction]] (Dataset)
+- [[Entities/Dataset/truthfulqa|TruthfulQA]] (Dataset)
+- [[Entities/Metric/causal-sensitivity|causal sensitivity]] (Metric)
+- [[Entities/Metric/macro|macro]] (Metric)

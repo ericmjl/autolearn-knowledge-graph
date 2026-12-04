@@ -2,6 +2,8 @@
 title: "entailment"
 ---
 
+Entailment is a metric for whether a chunk is a sufficient premise for an answer, reported as a score that drops on multi-hop datasets.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

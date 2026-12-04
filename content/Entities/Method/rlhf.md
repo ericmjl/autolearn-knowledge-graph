@@ -3,11 +3,12 @@ title: "RLHF"
 ---
 
 **Type:** Method  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/debate-on-contested-questions-manufactures-agreement-instead-of-truth|Debate on contested questions manufactures agreement instead of truth]] — "Face-saving habits from RLHF override factual knowledge mid-disagreement"
+- [[Evergreen Notes/growing-capability-makes-proxy-rewards-less-reliable|Growing capability makes proxy rewards less reliable]] — "RLHF, language models, and iterative self-refinement all exhibit the same pattern"
 
 ## Relations
 

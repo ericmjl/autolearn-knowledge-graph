@@ -27,6 +27,7 @@
 - [[notes-on-how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies|How to sandbox AI agents in 2026: Firecracker, gVisor, runtimes & isolation strategies]]
 - [[notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for|SWE-MeM and the Case for Learned Compaction: What Adaptive Memory Management Means for Codex CLI Sessions]]
 - [[notes-on-warm-sandbox-pool-openhands-docs|Warm Sandbox Pool - OpenHands Docs]]
+- [[notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows|Harness-Bench: Evaluating Agent Harnesses across Models and Realistic Workflows]]
 
 ## Notes
 
@@ -50,6 +51,7 @@
 - [[harness-configuration-is-per-model-across-every-knob|Harness configuration is per-model across every knob]]
 - [[proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse|Proactive selective compaction beats fixed thresholds on cache reuse]]
 - [[warm-pools-buy-fast-startup-with-idle-sandbox-capacity|Warm pools buy fast startup with idle sandbox capacity]]
+- [[re-measure-per-model-harness-fit-when-models-or-the-task-mix-change|Re-measure per-model harness fit when models or the task mix change]]
 
 ## Open questions
 

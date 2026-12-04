@@ -2,6 +2,8 @@
 title: "Decomposition-conditioned verification"
 ---
 
+Decomposition-conditioned verification is a technique that restores the accuracy that per-chunk filtering destroys in multi-hop retrieval, where no single chunk is a sufficient premise.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

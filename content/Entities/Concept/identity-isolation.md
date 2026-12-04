@@ -2,6 +2,8 @@
 title: "identity isolation"
 ---
 
+Identity isolation is the practice of giving each agent its own credentials, so a compromised agent can be revoked without touching user sessions.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "false premise"
 ---
 
+A false premise is a shared assumption that leads a generator to produce premise-consistent shortcuts and a verifier to inherit the same premise-level blind spot.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "exact-match agreement"
 ---
 
+Exact-match agreement is a benchmark measure that improved when the rationale was forced to precede the score.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

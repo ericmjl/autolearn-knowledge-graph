@@ -36,3 +36,14 @@ Start with an exposure ledger before the harness: count genuinely hard cases, sp
 ## Referenced by
 
 - Extended by [[an-llm-judge-advises-while-deterministic-checks-decide|An LLM judge advises while deterministic checks decide]]: Note A builds on Note B by adding the condition that frozen holdouts and leak prohibition only hold when the holdout is metered as a finite supply.
+
+## Entities mentioned
+
+- [[Entities/Concept/exposure-ledger|Exposure ledger]] (Concept)
+- [[Entities/Concept/four-channels|Four channels]] (Concept)
+- [[Entities/Concept/held-out-cases|Held-out cases]] (Concept)
+- [[Entities/Concept/holdout-discipline|Holdout discipline]] (Concept)
+- [[Entities/Concept/read-only-rules|Read-only rules]] (Concept)
+- [[Entities/Concept/route-control|Route-control]] (Concept)
+- [[Entities/Method/refill-from-production|Refill from production]] (Method)
+- [[Entities/Tool/eval-harness|Eval harness]] (Tool)

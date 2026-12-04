@@ -2,6 +2,8 @@
 title: "hard wall"
 ---
 
+A hard wall is a failure mode for long-horizon agents on smaller context windows.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

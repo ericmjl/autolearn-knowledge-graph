@@ -2,6 +2,8 @@
 title: "fixed branching factor"
 ---
 
+A fixed branching factor is a constant branching factor that FoT and AB-MCTS reject in favor of adaptive choices.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "CS4"
 ---
 
+CS4 is a crossed chain-sensitivity statistic used to measure how sensitive a scorer is to the chain.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

@@ -39,6 +39,13 @@ Seal every repository handed to an agent benchmark the same way: reset to the ba
 
 ## Entities mentioned
 
+- [[Entities/Concept/future-commit-leakage|Future-commit leakage]] (Concept)
+- [[Entities/Concept/git-history|Git history]] (Concept)
 - [[Entities/Concept/pass-1|pass@1]] (Concept)
+- [[Entities/Method/audit-style-probe|audit-style probe]] (Method)
+- [[Entities/Method/sealed-harness|sealed harness]] (Method)
+- [[Entities/Tool/kimi-2.6|Kimi 2.6]] (Tool)
 - [[Entities/Tool/opus-4.7|Opus 4.7]] (Tool)
+- [[Entities/Tool/qwen-3.6-flash|Qwen 3.6-flash]] (Tool)
 - [[Entities/Dataset/claw-swe-bench|Claw-SWE-Bench]] (Dataset)
+- [[Entities/Dataset/swe-bench-multilingual|SWE-bench Multilingual]] (Dataset)

@@ -2,6 +2,8 @@
 title: "laundered compaction summaries"
 ---
 
+Laundered compaction summaries are summaries of prior work that carry no marker distinguishing real user turns from forged ones.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

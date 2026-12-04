@@ -2,6 +2,8 @@
 title: "error-encounter"
 ---
 
+Error-encounter is the loop of encountering errors that builds debugging skill, which delegating code generation to an assistant removes.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

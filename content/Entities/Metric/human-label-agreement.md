@@ -2,6 +2,8 @@
 title: "human-label agreement"
 ---
 
+Human-label agreement is a calibration gate for sampled judges, requiring agreement above roughly 0.80 and re-checked after every model upgrade.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

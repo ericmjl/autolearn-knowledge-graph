@@ -2,6 +2,8 @@
 title: "evolver loop"
 ---
 
+The evolver loop is the fast, oracle-backed loop that self-verifying agents need, where held-out outcome grading stops the evolver from overfitting its own signal.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

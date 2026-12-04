@@ -41,3 +41,9 @@ Run adaptation on trace and proxy evidence, keep the held-out scorer outside the
 - Extended by [[held-out-tasks-still-share-one-protocol-so-harness-gains-need-protocol-stress-tests|Held-out tasks still share one protocol, so harness gains need protocol stress-tests]]: Note A builds on Note B's dense-held-out-oracle claim by adding the protocol-inheritance blind spot and a stress-test requirement.
 - Extended by [[regret-guided-gating-turns-harness-selection-into-a-non-regression-decision|Regret-guided gating turns harness selection into a non-regression decision]]: Note A builds on Note B's held-out-oracle/dense-trace framing and adds a concrete regret-guided gating mechanism and results.
 - Extended by [[stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest|Stratified search plus proposer-hidden selection tasks keep harness evolution honest]]: A builds on B’s held-out-oracle/post-selection framing by adding a concrete stratified proposer-hidden selection mechanism.
+
+## Entities mentioned
+
+- [[Entities/Concept/harness-evolution|harness evolution]] (Concept)
+- [[Entities/Concept/pass-1|pass@1]] (Concept)
+- [[Entities/Method/trace|TRACE]] (Method)

@@ -2,6 +2,8 @@
 title: "Deadline"
 ---
 
+A deadline is a shared budget limit for delegated work: retries spend from it, and the gate stops on explicit reasons such as DEADLINE_EXCEEDED.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

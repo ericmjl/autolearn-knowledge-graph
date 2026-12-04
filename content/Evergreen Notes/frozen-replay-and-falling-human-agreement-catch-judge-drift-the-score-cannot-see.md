@@ -32,3 +32,13 @@ Pin the judge version, keep a frozen suite and a rotating set, re-score on a fix
 ## How it relates
 
 - Extends [[frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest|Trigger-based re-audits, not calendar re-checks, keep judges honest]]: Note A builds on Note B's frozen-reference/re-check mechanism and adds a new complementary-control framing: frozen replay plus falling human agreement/rising panel disagreement wired into the release gate.
+
+## Entities mentioned
+
+- [[Entities/Concept/judge-drift|judge drift]] (Concept)
+- [[Entities/Concept/labeled-audit-set|labeled audit set]] (Concept)
+- [[Entities/Concept/panel-of-judges|panel of judges]] (Concept)
+- [[Entities/Method/frozen-replay|frozen replay]] (Method)
+- [[Entities/Metric/disagreement-rate|disagreement rate]] (Metric)
+- [[Entities/Metric/scorer-to-human-agreement-rate|scorer-to-human agreement rate]] (Metric)
+- [[Entities/Organization/arize|Arize]] (Organization)

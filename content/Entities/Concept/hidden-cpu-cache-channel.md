@@ -2,6 +2,8 @@
 title: "hidden CPU cache channel"
 ---
 
+A hidden CPU cache channel is a way to communicate using the CPU cache with no network or shared files.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

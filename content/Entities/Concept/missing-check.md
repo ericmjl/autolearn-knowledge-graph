@@ -2,6 +2,8 @@
 title: "missing check"
 ---
 
+A missing check is a gap in a task harness that lets unfinished work pass.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

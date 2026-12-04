@@ -2,6 +2,8 @@
 title: "hybrid-sensitive subset"
 ---
 
+The hybrid-sensitive subset is a set of queries where BM25 and dense rankings actually differ.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Databricks AI Functions"
 ---
 
+Databricks AI Functions is a warehouse-native AI function used to evaluate AI-generated content inside the data warehouse without external API calls or data egress.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

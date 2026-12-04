@@ -2,6 +2,8 @@
 title: "decoupled evidence channel"
 ---
 
+A decoupled evidence channel keeps separate tests and a separate auditor rather than trusting verifier-visible verdicts produced under shared premises.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "dataset versioning"
 ---
 
+Dataset versioning is a method that stands in for secrecy when the full task directories, tests, and reference solutions are openly released and auditable.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

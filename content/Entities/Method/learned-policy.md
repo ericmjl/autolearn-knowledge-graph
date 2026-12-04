@@ -2,6 +2,8 @@
 title: "learned policy"
 ---
 
+The learned policy is a compaction approach that combines proactive triggers with selective span compression; it reaches 60.2% resolve on SWE-Bench Verified at 32K with fewer total tokens than the uncompressed baseline.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

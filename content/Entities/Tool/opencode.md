@@ -3,11 +3,12 @@ title: "OpenCode"
 ---
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/compaction-summaries-recycle-instructions-into-trusted-state|Compaction summaries recycle instructions into trusted state]] — "Claude Code, Codex, and OpenCode send their own summaries the same way."
+- [[Evergreen Notes/harness-evolution-makes-the-harness-itself-the-optimization-target|Harness evolution makes the harness itself the optimization target]] — "AHE beats human-designed harnesses (OpenCode, Terminus-2, Codex) on Terminal-Bench-2 except in the Hard tier"
 
 ## Relations
 

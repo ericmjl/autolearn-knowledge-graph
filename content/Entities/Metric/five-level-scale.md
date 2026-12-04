@@ -2,6 +2,8 @@
 title: "five-level scale"
 ---
 
+A five-level scale is a scoring metric with levels Not At All 0.0, Not Generally 0.25, Neutral/Mixed 0.5, Generally Yes 0.75 and Completely Yes 1.0, used to score a response against prior messages and tool executions, passing at 0.5.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

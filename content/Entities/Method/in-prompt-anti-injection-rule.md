@@ -2,6 +2,8 @@
 title: "in-prompt anti-injection rule"
 ---
 
+An in-prompt anti-injection rule is a prompt-level rule, of the kind Gemini CLI includes, meant to stop laundered or injected content; it stops only 13-25%.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

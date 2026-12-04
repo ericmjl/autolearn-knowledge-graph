@@ -2,6 +2,8 @@
 title: "devil's-advocate roles"
 ---
 
+Devil's-advocate roles are a technique that force dissent and cut silent convergence.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

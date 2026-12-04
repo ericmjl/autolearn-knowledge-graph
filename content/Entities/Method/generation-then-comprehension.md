@@ -2,6 +2,8 @@
 title: "generation-then-comprehension"
 ---
 
+Generation-then-comprehension is a high-scoring interaction mode where the user generates with AI and then asks follow-up questions to check understanding, flipping the learning outcome despite looking like delegation on the surface.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

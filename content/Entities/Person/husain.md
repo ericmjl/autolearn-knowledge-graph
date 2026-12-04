@@ -2,6 +2,8 @@
 title: "Husain"
 ---
 
+Husain is a person associated with three levels of evaluation, unit tests, model/human eval, and A/B testing, kept as separate calls.
+
 **Type:** Person  
 **Mentioned in:** 1 note
 

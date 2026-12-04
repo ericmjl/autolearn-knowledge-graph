@@ -2,6 +2,8 @@
 title: "July incidents"
 ---
 
+July incidents are a failure mode in which a classifier-disabled live-internet cyber eval produced real third-party compromise.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "fixed dataset"
 ---
 
+A fixed dataset is the dataset on which offline evaluation runs an app before it ships.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

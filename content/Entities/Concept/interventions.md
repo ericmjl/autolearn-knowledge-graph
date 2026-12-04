@@ -2,6 +2,8 @@
 title: "interventions"
 ---
 
+Interventions are the supervision strategy itself in delegation, sustained over time rather than one-time fixes, re-engaging the cognitive loop the task removes.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

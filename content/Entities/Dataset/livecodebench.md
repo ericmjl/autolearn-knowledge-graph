@@ -2,6 +2,8 @@
 title: "LiveCodeBench"
 ---
 
+LiveCodeBench is a code benchmark grounded by Python execution.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

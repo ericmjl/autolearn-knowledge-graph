@@ -2,6 +2,8 @@
 title: "crossover arithmetic"
 ---
 
+Crossover arithmetic is the mechanism used to compare agentic spend as cost per accepted unit of work, weighing accuracy against cost across routing strategies.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

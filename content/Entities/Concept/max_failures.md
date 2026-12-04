@@ -2,6 +2,8 @@
 title: "MAX_FAILURES"
 ---
 
+MAX_FAILURES is a limit on consecutive failures after which auto-refill stops, so a broken init script cannot silently spawn sandboxes forever.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

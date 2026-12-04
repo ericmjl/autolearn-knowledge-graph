@@ -2,6 +2,8 @@
 title: "Kimi-K2"
 ---
 
+Kimi-K2 is a model that burns over 1.5 million more tokens than GPT-5 and GPT-5.2 on the same tasks.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

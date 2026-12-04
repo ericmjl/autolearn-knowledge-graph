@@ -2,6 +2,8 @@
 title: "diversity of reasoning trees"
 ---
 
+Diversity of reasoning trees is the property that spreading search across multiple reasoning trees beats deeper search in one tree.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

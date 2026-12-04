@@ -2,6 +2,8 @@
 title: "Goldilocks altitude"
 ---
 
+Goldilocks altitude is the prompt level that is neither brittle if-elses nor vagueness, where minimal prompts sit.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

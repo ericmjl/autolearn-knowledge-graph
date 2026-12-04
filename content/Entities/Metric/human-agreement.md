@@ -2,6 +2,8 @@
 title: "human agreement"
 ---
 
+Human agreement is a measure of how closely judges agree with human judgments, used to give statistical guarantees in cascades of cheaper judges first and stronger ones only when needed.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

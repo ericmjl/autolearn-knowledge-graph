@@ -2,6 +2,8 @@
 title: "intentional-learning stance"
 ---
 
+An intentional-learning stance is a way of deploying AI where it handles repetitive calls, new-skill work is reserved for error-encounter with verification questions, and reviewers are audited for conceptual inquiry rather than delegation.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

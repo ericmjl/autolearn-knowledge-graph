@@ -2,6 +2,8 @@
 title: "faithfulness score"
 ---
 
+A faithfulness score is a metric used to check whether a grounded model used its context; releases are gated on it together with validation evidence.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

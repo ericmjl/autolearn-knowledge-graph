@@ -2,6 +2,8 @@
 title: "LLM Wiki"
 ---
 
+LLM Wiki is a wiki approach that wins for active accumulation over weeks or months, recurring queries on the same base, cross-document synthesis, contradiction detection over time, and human-selected ingestion.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

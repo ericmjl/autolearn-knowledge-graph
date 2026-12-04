@@ -25,3 +25,32 @@ Igor Yakushev lays out the minimal production set for evals on LLM agents: a cap
 - **Weak gates are cheap and wrong; the suite should degrade loudly.** The article warns against a 100% pass rate as a goal (a rigorous suite with a 60-80% pass rate is more informative), and against outcome metrics alone, which let trajectory degradations accumulate invisibly.
 - **Release gates are binary with a red gate blocking the promote.** A minimal gate set checks capability_suite, regression_suite (1.0 pass rate), reliability (pass^3 >= 0.7 on critical scenarios), trajectory (zero schema and allowlist violations), judge calibration (agreement >= 0.8, verified within 30 days), and economics (cost_per_success <= baseline * 1.15). Any red gate blocks the promote without debate.
 - **Suite replenishment comes from production logs, and the suite needs an owner.** A suite that is not replenished goes stale within a quarter. Failed sessions, escalations, and anomalous trajectory lengths become new regression tasks, clustered to avoid duplicates, with fixtures anonymized.
+
+## Entities mentioned
+
+- [[Entities/Concept/binomial-statistics|binomial statistics]] (Concept)
+- [[Entities/Concept/capability-suite|capability suite]] (Concept)
+- [[Entities/Concept/difference-of-two-independent-means|difference of two independent means]] (Concept)
+- [[Entities/Concept/economics|economics]] (Concept)
+- [[Entities/Concept/gates|gates]] (Concept)
+- [[Entities/Concept/judge-calibration|judge calibration]] (Concept)
+- [[Entities/Concept/llm-agent-evals|LLM Agent Evals]] (Concept)
+- [[Entities/Concept/minimal-production-set|minimal production set]] (Concept)
+- [[Entities/Concept/production-logs|production logs]] (Concept)
+- [[Entities/Concept/regression-suite|regression suite]] (Concept)
+- [[Entities/Concept/regression-tasks|regression tasks]] (Concept)
+- [[Entities/Concept/release-gate|Release gate]] (Concept)
+- [[Entities/Concept/suite-replenishment|suite replenishment]] (Concept)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/online-monitoring|online monitoring]] (Method)
+- [[Entities/Method/paired-comparison|paired comparison]] (Method)
+- [[Entities/Method/trajectory-checks|trajectory checks]] (Method)
+- [[Entities/Dataset/capability_suite|capability_suite]] (Dataset)
+- [[Entities/Dataset/regression_suite|regression_suite]] (Dataset)
+- [[Entities/Metric/agreement|agreement]] (Metric)
+- [[Entities/Metric/cost-per-success|cost per success]] (Metric)
+- [[Entities/Metric/cost_per_success|cost_per_success]] (Metric)
+- [[Entities/Metric/pass-k|pass@k]] (Metric)
+- [[Entities/Metric/pass-3|pass^3]] (Metric)
+- [[Entities/Metric/reliability|Reliability]] (Metric)
+- [[Entities/Person/igor-yakushev|Igor Yakushev]] (Person)

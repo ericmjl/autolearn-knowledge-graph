@@ -2,6 +2,8 @@
 title: "interception proxy"
 ---
 
+An interception proxy is a component between the harness and the model API that logs each request and response before forwarding and fails closed when it cannot.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

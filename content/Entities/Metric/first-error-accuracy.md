@@ -2,6 +2,8 @@
 title: "first-error accuracy"
 ---
 
+First-error accuracy is a metric that stays much lower than aggregate span F1.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

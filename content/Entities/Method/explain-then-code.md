@@ -2,6 +2,8 @@
 title: "explain-then-code"
 ---
 
+Explain-then-code is a supervision pattern that asks the agent to explain the approach before requesting implementation.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Contribution attribution"
 ---
 
+Contribution attribution turns multi-agent traces into a ledger of who did the work, with leave-one-out testing used to keep that ledger honest.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

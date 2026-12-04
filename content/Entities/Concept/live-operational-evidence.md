@@ -2,6 +2,8 @@
 title: "live operational evidence"
 ---
 
+Live operational evidence is the evidence a failure-mode taxonomy is refreshed against so it survives drift, rather than being frozen at design time.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "free-form elicitation"
 ---
 
+Free-form elicitation is a way of eliciting a backdoor trigger in free-form rather than multiple-choice settings; it fails without reversal-augmented training, which lifts elicitation to roughly 30%.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

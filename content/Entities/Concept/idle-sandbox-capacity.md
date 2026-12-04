@@ -2,6 +2,8 @@
 title: "idle sandbox capacity"
 ---
 
+Idle sandbox capacity is the idle time cost of keeping a pool of pre-initialized sandboxes ready for fast startup.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

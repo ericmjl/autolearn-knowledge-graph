@@ -2,6 +2,8 @@
 title: "Held-out partition"
 ---
 
+Held-out partition is the deployment-gating split kept separate from fast in-loop checks; merely inaccessible partitions still share the benchmark's task distribution, repositories, and failure modes.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

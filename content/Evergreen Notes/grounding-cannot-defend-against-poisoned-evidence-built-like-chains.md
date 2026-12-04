@@ -34,3 +34,17 @@ The practical corollary: judge evidence, not authority. Evaluate the credibility
 ## Referenced by
 
 - Extended by [[provenance-attestation-blocks-forged-retrieval-but-cannot-stop-in-place-insider-edits|Provenance attestation blocks forged retrieval but cannot stop in-place insider edits]]: A adds a new failure condition to the same structural lesson: in-place insider edits bypass ingestion-time provenance checks, extending B's claim that grounding/provenance cannot defend the retrieved channel.
+
+## Entities mentioned
+
+- [[Entities/Concept/authority-signals|authority signals]] (Concept)
+- [[Entities/Concept/grounding|grounding]] (Concept)
+- [[Entities/Concept/poisoned-document|poisoned document]] (Concept)
+- [[Entities/Concept/raw-documents|raw documents]] (Concept)
+- [[Entities/Method/astuterag|AstuteRAG]] (Method)
+- [[Entities/Method/instructrag|InstructRAG]] (Method)
+- [[Entities/Dataset/hotpotqa|HotpotQA]] (Dataset)
+- [[Entities/Dataset/ms-marco|MS-MARCO]] (Dataset)
+- [[Entities/Dataset/nq|NQ]] (Dataset)
+- [[Entities/Metric/attack-success-rate|attack success rate]] (Metric)
+- [[Entities/Paper/authchain|AuthChain]] (Paper)

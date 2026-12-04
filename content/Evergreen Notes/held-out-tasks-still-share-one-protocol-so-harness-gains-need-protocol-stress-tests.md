@@ -37,3 +37,10 @@ Before crediting harness evolution, re-run the held-out harness under at least o
 
 - Extended by [[held-out-gains-need-both-protocol-stress-and-a-reliability-tail|Held-out gains need both protocol stress and a reliability tail]]: A builds on B's protocol-stress blind spot and adds a second selection/reliability-tail axis.
 - Extended by [[when-a-stress-test-gain-evaporates-the-gain-lives-in-the-protocol|When a stress-test gain evaporates, the gain lives in the protocol]]: Note A builds on Note B's protocol-stress-test point and adds a new compounding rule/mechanism linking Challenger-style perturbation and EST-style audits.
+
+## Entities mentioned
+
+- [[Entities/Method/chase|CHASE]] (Method)
+- [[Entities/Method/harnessevolve|HarnessEvolve]] (Method)
+- [[Entities/Dataset/swe-bench-pro-v2|SWE-Bench Pro V2]] (Dataset)
+- [[Entities/Dataset/syn-ledger|Syn-Ledger]] (Dataset)

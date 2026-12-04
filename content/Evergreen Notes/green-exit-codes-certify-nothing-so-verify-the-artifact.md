@@ -35,3 +35,14 @@ Read together, the two notes give the operating rule: a test-driven loop catches
 
 - Extended by [[gates-automate-ending-the-run-but-semantics-need-an-external-check|Gates automate ending the run, but semantics need an external check]]: A builds on B's artifact-verification rule and adds the semantic/external-check layer.
 - Extended by [[zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it|Zero-effect success hides behind HTTP 200, so token counts and content length trip it]]: Note A builds on Note B's artifact-verification rule by adding the token-count/content-length tripwire as a complementary layer.
+
+## Entities mentioned
+
+- [[Entities/Concept/artifact|artifact]] (Concept)
+- [[Entities/Concept/green-exit-code|green exit code]] (Concept)
+- [[Entities/Concept/silent-failure|silent failure]] (Concept)
+- [[Entities/Concept/work-product|work product]] (Concept)
+- [[Entities/Method/outcome-side-checks|outcome-side checks]] (Method)
+- [[Entities/Method/test-driven-loop|test-driven loop]] (Method)
+- [[Entities/Method/write-code-run-tests-fix-loop|write-code/run-tests/fix loop]] (Method)
+- [[Entities/Person/osmani|Osmani]] (Person)

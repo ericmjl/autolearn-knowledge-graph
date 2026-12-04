@@ -2,6 +2,8 @@
 title: "kappa"
 ---
 
+Kappa is a chance-corrected measure of judge agreement used alongside exact match for LLM-as-a-judge models.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

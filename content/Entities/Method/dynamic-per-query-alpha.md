@@ -2,6 +2,8 @@
 title: "Dynamic per-query alpha"
 ---
 
+Dynamic per-query alpha is a retrieval method that adjusts the balance between BM25 keyword matching and dense semantic similarity for each query instead of using one fixed weighting.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

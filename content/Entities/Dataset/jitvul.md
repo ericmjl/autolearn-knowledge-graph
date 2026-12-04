@@ -2,6 +2,8 @@
 title: "JitVul"
 ---
 
+JitVul is a pairwise vulnerability benchmark that measures pairwise accuracy, the ability to tell a vulnerable function apart from its patched benign version.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

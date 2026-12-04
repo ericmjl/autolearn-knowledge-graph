@@ -33,3 +33,17 @@ Set k per task tier, spend trials by criticality, and re-run on exactly the task
 ## How it relates
 
 - Extends [[sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest|Sealed holdouts and real-case task suites keep agent evals honest]]: A builds on B’s real-case/sealed-holdout gate by adding the Pass^k consistency mechanism, the consistency-gap headline, and the diagnostic loop.
+
+## Entities mentioned
+
+- [[Entities/Concept/criticality|criticality]] (Concept)
+- [[Entities/Concept/independent-means|independent means]] (Concept)
+- [[Entities/Concept/one-run-success|one-run success]] (Concept)
+- [[Entities/Concept/release-gate|Release gate]] (Concept)
+- [[Entities/Concept/trial-budget|trial budget]] (Concept)
+- [[Entities/Concept/two-axis-structure|two-axis structure]] (Concept)
+- [[Entities/Method/paired-comparison|paired comparison]] (Method)
+- [[Entities/Metric/cost-per-successful-task|cost per successful task]] (Metric)
+- [[Entities/Metric/mean-k|Mean@k]] (Metric)
+- [[Entities/Metric/pass-k|pass@k]] (Metric)
+- [[Entities/Person/igor-yakushev|Igor Yakushev]] (Person)

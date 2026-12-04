@@ -3,11 +3,12 @@ title: "GPT-4"
 ---
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/costly-per-call-judges-should-escalate-only-miscalibrated-cases|Costly per-call judges should escalate only miscalibrated cases]] — "where GPT-4 almost never reached 80% agreement"
+- [[Evergreen Notes/ground-truth-free-control-tasks-expose-judge-bias-that-blind-evaluation-hides|Ground-truth-free control tasks expose judge bias that blind evaluation hides]] — "position bias, which sits at 65-75% of verdicts for GPT-4 at equal quality"
 
 ## Relations
 

@@ -2,6 +2,8 @@
 title: "Gemini 3.1 Pro"
 ---
 
+Gemini 3.1 Pro is a judge model in the LLM-as-a-judge cohort.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

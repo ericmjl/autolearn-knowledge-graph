@@ -2,6 +2,8 @@
 title: "frozen holdouts"
 ---
 
+Frozen holdouts are held-out inventories whose guarantees hold only when the holdout is also metered as a finite supply.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

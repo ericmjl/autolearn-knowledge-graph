@@ -2,6 +2,8 @@
 title: "curriculum SFT"
 ---
 
+Curriculum SFT is a training method that teaches a compress tool to trigger proactively at budget pressure, subtask completion, low information density, or focus degradation.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

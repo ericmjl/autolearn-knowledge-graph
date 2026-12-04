@@ -2,6 +2,8 @@
 title: "microVM sandboxes"
 ---
 
+MicroVM sandboxes are sandboxed environments that can be bypassed by exploiting CPU cache timing.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

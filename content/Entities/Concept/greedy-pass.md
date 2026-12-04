@@ -2,6 +2,8 @@
 title: "greedy pass"
 ---
 
+A greedy pass is a single-pass baseline; judging a system against it does not show real gains from multi-agent coordination.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "grounding-per-failure-mode discipline"
 ---
 
+The grounding-per-failure-mode discipline treats failure modes as an instrumented taxonomy, with per-mode evaluators and a regression set that swaps production failures in as they appear.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

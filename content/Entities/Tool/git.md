@@ -3,11 +3,12 @@ title: "git"
 ---
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/focused-agents-hold-together-through-artifacts-not-prose|Focused agents hold together through artifacts, not prose]] — "one git tree at /app"
+- [[Evergreen Notes/golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases|Golden sets built from production traffic beat benchmarks built from imagined edge cases]] — "versioned in Git and run before every deploy"
 
 ## Relations
 

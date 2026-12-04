@@ -2,6 +2,8 @@
 title: "false-pass rate"
 ---
 
+A false-pass rate is a reported measure for a full-hop set gated as one set, with retrieval treated as a separate control from passage relevance.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

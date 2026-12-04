@@ -2,6 +2,8 @@
 title: "internal gate"
 ---
 
+An internal gate is a check that turns a public benchmark headline into signal by separating errors a headline folds together, such as a wrong aggregate, a flawed grader, and a mismatched task.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

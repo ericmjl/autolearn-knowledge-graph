@@ -2,6 +2,8 @@
 title: "exact removal"
 ---
 
+Exact removal is the audit method of re-running a system with the agent removed, rather than prompting the agent to pretend it was removed.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

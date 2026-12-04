@@ -2,6 +2,8 @@
 title: "GitHub token"
 ---
 
+A GitHub token is a credential held by a separate proxy outside the sandbox, so it never enters the blast radius and dies at revocation.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

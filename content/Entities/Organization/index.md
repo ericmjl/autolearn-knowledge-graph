@@ -2,13 +2,14 @@
 title: "Organization entities"
 ---
 
-39 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
+40 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
-- [[Entities/Organization/anthropic|Anthropic]] (13)
+- [[Entities/Organization/anthropic|Anthropic]] (14)
 - [[Entities/Organization/openai|OpenAI]] (6)
 - [[Entities/Organization/google|Google]] (3): Google is an organization whose reasoning models use the same architectural compromise as Anthropic and OpenAI: the full chain of thought is encrypted in an opaque AEAD blob returned to the client and re-submitted in later requests.
 - [[Entities/Organization/microsoft|Microsoft]] (2)
 - [[Entities/Organization/tracelab|TraceLab]] (2): TraceLab is an organization that studied 350,000 LLM steps, measuring compaction frequency, prefix-token cost share and average prefill amplification.
+- [[Entities/Organization/arize|Arize]] (1)
 - [[Entities/Organization/beaker|Beaker]] (1)
 - [[Entities/Organization/blaxel|Blaxel]] (1)
 - [[Entities/Organization/braintrust|Braintrust]] (1)
@@ -17,13 +18,13 @@ title: "Organization entities"
 - [[Entities/Organization/devsecops-teams|DevSecOps teams]] (1)
 - [[Entities/Organization/ellis-institute-tübingen|ELLIS Institute Tübingen]] (1)
 - [[Entities/Organization/endor-labs|Endor Labs]] (1)
-- [[Entities/Organization/frontier-model-forum|Frontier Model Forum]] (1)
+- [[Entities/Organization/frontier-model-forum|Frontier Model Forum]] (1): Frontier Model Forum is an information-sharing channel through which OpenAI shared findings so other frontier developers and public-sector partners could look for similar activity.
 - [[Entities/Organization/gemini-family|Gemini family]] (1)
 - [[Entities/Organization/goodfire|Goodfire]] (1)
 - [[Entities/Organization/google-research|Google Research]] (1)
 - [[Entities/Organization/gpt-family|GPT family]] (1)
-- [[Entities/Organization/harvey|Harvey]] (1)
-- [[Entities/Organization/honeyhive|HoneyHive]] (1)
+- [[Entities/Organization/harvey|Harvey]] (1): Harvey is an organization that rebuilt its Connector Library around an MCP Policy Engine enforcing runtime controls beyond initial connector review.
+- [[Entities/Organization/honeyhive|HoneyHive]] (1): HoneyHive is an organization that argues offline evaluation and online evaluation catch different failures, with offline checks for known regressions and online checks for live-traffic drift and unanticipated failures.
 - [[Entities/Organization/huawei-noah-s-ark-lab|Huawei Noah's Ark Lab]] (1)
 - [[Entities/Organization/kong|Kong]] (1)
 - [[Entities/Organization/langfuse|Langfuse]] (1)

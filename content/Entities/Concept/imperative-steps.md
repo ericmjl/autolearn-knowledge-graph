@@ -2,6 +2,8 @@
 title: "imperative steps"
 ---
 
+Imperative steps are the instructions that tell an agent what to do, as opposed to a checkable goal that defines the end state.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

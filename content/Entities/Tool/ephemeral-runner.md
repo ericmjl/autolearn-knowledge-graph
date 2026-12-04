@@ -2,6 +2,8 @@
 title: "ephemeral runner"
 ---
 
+An ephemeral runner is a short-lived execution unit queued by a least-privilege agent gateway; it runs in a unique namespace that is deleted even on failure.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

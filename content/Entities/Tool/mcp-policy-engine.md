@@ -2,6 +2,8 @@
 title: "MCP Policy Engine"
 ---
 
+MCP Policy Engine is a runtime policy layer for a connector library that enforces controls beyond initial connector review, including policies outside the model, limited tool privileges, and controlled information flow.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

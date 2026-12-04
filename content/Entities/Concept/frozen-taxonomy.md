@@ -2,6 +2,8 @@
 title: "frozen taxonomy"
 ---
 
+A frozen taxonomy is a failure-mode taxonomy that is not kept current; it reports clean on yesterday's failures rather than naming what can occur in the system and whether a control would detect or prevent it.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

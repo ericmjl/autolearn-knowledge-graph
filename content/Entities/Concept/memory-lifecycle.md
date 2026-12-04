@@ -2,6 +2,8 @@
 title: "memory lifecycle"
 ---
 
+Memory lifecycle is a set of mechanisms, confidence scoring, supersession, and retention decay, added to the LLM wiki pattern.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

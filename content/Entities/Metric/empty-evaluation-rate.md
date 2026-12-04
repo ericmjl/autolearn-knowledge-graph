@@ -2,6 +2,8 @@
 title: "empty-evaluation rate"
 ---
 
+The empty-evaluation rate is a measure treated as a canary for a broken harness rather than a broken judge.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

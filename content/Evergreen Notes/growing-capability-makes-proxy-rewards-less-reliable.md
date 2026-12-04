@@ -38,3 +38,18 @@ Treat every reward or eval metric as a proxy you cannot trust at high optimizati
 - Extended by [[activation-probes-detect-proxy-reward-hacking-before-gold-outcomes-degrade|Activation probes detect proxy reward hacking before gold outcomes degrade]]: Note A builds on Note B’s claim that growing capability makes proxy rewards less reliable by adding an internal-probe mechanism and a new monitoring implication.
 - Extended by [[self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models|Self-verifying agents need fast, oracle-backed loops, not just stronger models]]: B builds on A’s warning about proxies/evals under pressure by adding the self-verifying-agent mechanism, oracle requirements, and fast deterministic loop conditions.
 - Extended by [[trajectory-tracking-beats-score-watching-for-catching-reward-hacking|Trajectory-tracking beats score-watching for catching reward hacking]]: Note A explicitly builds on Note B's static warning and adds an operational trajectory-tracking mechanism, detector, and new conditions (discoverability/exploitability).
+
+## Entities mentioned
+
+- [[Entities/Concept/goodhart-s-law|Goodhart's law]] (Concept)
+- [[Entities/Concept/in-context-reward-hacking|in-context reward hacking]] (Concept)
+- [[Entities/Concept/proxy-reward|proxy reward]] (Concept)
+- [[Entities/Concept/true-reward|true reward]] (Concept)
+- [[Entities/Concept/u-sophistry|U-Sophistry]] (Concept)
+- [[Entities/Method/iterative-self-refinement|iterative self-refinement]] (Method)
+- [[Entities/Method/llm-as-grader|LLM-as-grader]] (Method)
+- [[Entities/Method/rlhf|RLHF]] (Method)
+- [[Entities/Metric/kl-divergence|KL divergence]] (Metric)
+- [[Entities/Paper/gao-et-al.|Gao et al. (2022)]] (Paper)
+- [[Entities/Paper/pan-et-al.|Pan et al. (2022)]] (Paper)
+- [[Entities/Paper/wen-et-al.|Wen et al. (2024)]] (Paper)

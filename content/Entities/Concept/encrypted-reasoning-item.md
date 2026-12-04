@@ -2,6 +2,8 @@
 title: "encrypted reasoning item"
 ---
 
+An encrypted reasoning item is the client-held AEAD blob that carries a model's full chain of thought, returned by providers and sent back unchanged in later requests.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

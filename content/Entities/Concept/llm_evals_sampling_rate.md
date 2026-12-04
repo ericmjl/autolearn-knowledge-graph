@@ -2,6 +2,8 @@
 title: "llm_evals_sampling_rate"
 ---
 
+llm_evals_sampling_rate is the sampling setting in dbt-llm-evals that controls cost; the default is 0.1 (10% of outputs), adjustable per model.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

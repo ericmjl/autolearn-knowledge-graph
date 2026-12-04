@@ -2,6 +2,8 @@
 title: "harness-side leak"
 ---
 
+Harness-side leak is leakage through the harness around the model, such as git history, network, and egress, which the harness is meant to strip.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "HaluBench"
 ---
 
+HaluBench is a natural hallucination detection benchmark.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

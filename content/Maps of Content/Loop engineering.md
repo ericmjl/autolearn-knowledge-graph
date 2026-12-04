@@ -157,6 +157,7 @@
 - [[credit-a-harness-gain-only-when-a-valid-protocol-transform-says-what-survives|Credit a harness gain only when a valid protocol transform says what survives]]
 - [[thresholds-baselines-and-ownership-turn-drift-watches-into-gates|Thresholds, baselines, and ownership turn drift watches into gates]]
 - [[user-drift-not-system-drift-ages-the-eval-set|User drift, not system drift, ages the eval set]]
+- [[re-measure-per-model-harness-fit-when-models-or-the-task-mix-change|Re-measure per-model harness fit when models or the task mix change]]
 
 ## Open questions
 

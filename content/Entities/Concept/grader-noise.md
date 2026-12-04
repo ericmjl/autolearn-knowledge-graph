@@ -2,6 +2,8 @@
 title: "grader noise"
 ---
 
+Grader noise is the unstated or erroneous grading signal hidden behind public benchmark scores, where the headline can read clean while the underlying check is wrong.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

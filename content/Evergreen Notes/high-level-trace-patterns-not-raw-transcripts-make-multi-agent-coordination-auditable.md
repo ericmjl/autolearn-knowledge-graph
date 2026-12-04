@@ -38,3 +38,7 @@ Instrument the handoff contract, per-agent latency and cost, confidence, and tra
 
 - Extended by [[contribution-attribution-turns-multi-agent-traces-into-a-work-ledger|Contribution attribution turns multi-agent traces into a work ledger]]: Note A builds on Note B’s auditability claim by adding per-agent contribution accounting and removal-test measurement.
 - Extended by [[typed-handoff-payloads-validated-at-both-ends-carry-state-without-transcripts|Typed handoff payloads, validated at both ends, carry state without transcripts]]: Note A builds on Note B’s auditability rule and adds concrete contract requirements.
+
+## Entities mentioned
+
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)

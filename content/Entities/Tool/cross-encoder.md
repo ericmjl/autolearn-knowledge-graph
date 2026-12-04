@@ -2,6 +2,8 @@
 title: "cross-encoder"
 ---
 
+A cross-encoder is a model used to re-rank a merged pool of passages against the original query, restoring ranking quality after retrieval.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

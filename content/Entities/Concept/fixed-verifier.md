@@ -2,6 +2,8 @@
 title: "fixed verifier"
 ---
 
+A fixed verifier is a checking criterion that stays unchanged as the actor, harness state and task demands evolve; when it goes stale it can decide which response is served and which experience the agent keeps.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "forcing the rationale to precede the score"
 ---
 
+Forcing the rationale to precede the score is a calibration technique that makes the rationale come before the score, improving exact-match agreement and reducing mean absolute error across a benchmark.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

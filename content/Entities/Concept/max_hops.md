@@ -2,6 +2,8 @@
 title: "MAX_HOPS"
 ---
 
+MAX_HOPS is a worst-case limit on hops, alongside a token budget, used by a planner to check whether the context already in hand is enough before any hop.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

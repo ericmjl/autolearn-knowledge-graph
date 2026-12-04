@@ -713,6 +713,13 @@
   "publication": "RAM @ Meta AI",
   "date": "2024-11-28"
  },
+ "harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows": {
+  "title": "Harness-Bench: Evaluating Agent Harnesses across Models and Realistic Workflows",
+  "url": "https://arxiv.org/html/2605.27922",
+  "authors": "Yilun Yao Affiliation Peking University",
+  "publication": "arXiv",
+  "date": "2026-09-23"
+ },
  "harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution": {
   "title": "Harness-Delta Attribution: What Evolves When We Talk About Harness Evolution?",
   "url": "https://wenwen-d.github.io/blog/harness-delta-attribution/",

@@ -37,3 +37,14 @@ Together, the two sources show that grounding is a partial mitigation, not a gua
 - Extended by [[rag-poisoning-is-a-corpus-attack-not-a-model-failure|RAG poisoning is a corpus attack, not a model failure]]: A builds on B’s partial-mitigation limit and adds the poisoning-specific mechanism and data-pipeline defense.
 - Extended by [[sentence-level-judgments-detect-when-grounded-agents-misread-context|Sentence-level judgments detect when grounded agents misread context]]: Note A builds on Note B’s limit of grounding by adding a sentence-level detection layer and a recommendation for checking grounded answers.
 - Extended by [[sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating|Sufficiency gates, not relevance scores, keep grounded agents from hallucinating]]: Note A builds on Note B by adding a sufficiency-gate mechanism that detects the missing-information gap grounding leaves open.
+
+## Entities mentioned
+
+- [[Entities/Concept/factual-errors|Factual errors]] (Concept)
+- [[Entities/Concept/grounding|grounding]] (Concept)
+- [[Entities/Concept/hallucination|hallucination]] (Concept)
+- [[Entities/Concept/rag-poisoning|RAG poisoning]] (Concept)
+- [[Entities/Concept/static-training-data|Static training data]] (Concept)
+- [[Entities/Concept/uncertainty|Uncertainty]] (Concept)
+- [[Entities/Method/retrieval-augmented-generation|Retrieval-augmented generation]] (Method)
+- [[Entities/Tool/llm|LLM]] (Tool)

@@ -2,6 +2,8 @@
 title: "Dep-Aug"
 ---
 
+Dep-Aug is a method that uses fixed Top-5 similarity-ranked context; that fixed context can inject noise and sometimes lowers pAcc below Plain LLM.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

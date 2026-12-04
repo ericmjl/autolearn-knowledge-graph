@@ -2,6 +2,8 @@
 title: "Frontier Model Forum"
 ---
 
+Frontier Model Forum is an information-sharing channel through which OpenAI shared findings so other frontier developers and public-sector partners could look for similar activity.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

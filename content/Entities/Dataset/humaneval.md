@@ -2,6 +2,8 @@
 title: "HumanEval"
 ---
 
+HumanEval is a benchmark used to evaluate MetaGPT.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

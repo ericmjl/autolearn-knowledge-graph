@@ -2,6 +2,8 @@
 title: "eval set"
 ---
 
+An eval set is a frozen set of queries used to measure a system; user drift, not system drift, ages it as people change the queries they send.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

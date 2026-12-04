@@ -2,6 +2,8 @@
 title: "in-context ablation"
 ---
 
+In-context ablation is a removal-testing shortcut that asks an agent to pretend it was removed; it fails as a faithful substitute for exact removal and costs significantly more tokens.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

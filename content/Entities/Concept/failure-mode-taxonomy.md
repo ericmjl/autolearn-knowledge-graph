@@ -2,6 +2,8 @@
 title: "failure-mode taxonomy"
 ---
 
+A failure-mode taxonomy is a set of failure categories for agentic AI that is refreshed against live operational evidence rather than frozen at design time.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

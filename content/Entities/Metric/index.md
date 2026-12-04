@@ -2,11 +2,11 @@
 title: "Metric entities"
 ---
 
-99 Metric entities extracted from the wiki's notes. Sorted by how many notes mention them.
+128 Metric entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
-- [[Entities/Metric/accuracy|accuracy]] (8): Accuracy is a measure of how well a system, judge, or configuration performs, reported as a percentage or score across tasks and outputs.
-- [[Entities/Metric/pass-k|pass@k]] (4): pass@k is a metric for task success in evals; it scores a task that succeeded by rigid plan execution the same as one that adapted to what was found.
-- [[Entities/Metric/auroc|AUROC]] (3): AUROC (AUC) is a metric used to score discrimination, such as a scorer's nominal AUC, a backend verification score, or confidence discrimination.
+- [[Entities/Metric/accuracy|accuracy]] (9): Accuracy is a measure of how well a system, judge, or configuration performs, reported as a percentage or score across tasks and outputs.
+- [[Entities/Metric/pass-k|pass@k]] (7): pass@k is a metric for task success in evals; it scores a task that succeeded by rigid plan execution the same as one that adapted to what was found.
+- [[Entities/Metric/auroc|AUROC]] (4): AUROC (AUC) is a metric used to score discrimination, such as a scorer's nominal AUC, a backend verification score, or confidence discrimination.
 - [[Entities/Metric/pass-rate|pass rate]] (3)
 - [[Entities/Metric/cohen-s-d|Cohen's d]] (2): Cohen's d is a metric used to quantify the size of a score gap, reported alongside percentage differences such as 50% vs 67%.
 - [[Entities/Metric/cohen-s-kappa|Cohen's kappa]] (2): Cohen's kappa is a metric used to chance-correct agreement and to report alongside exact match when validating judges.
@@ -16,64 +16,86 @@ title: "Metric entities"
 - [[Entities/Metric/wasserstein-distance|Wasserstein distance]] (2): Wasserstein distance is a metric used to compare distributions, such as clustered embeddings of a stable baseline window and the current window of production prompts.
 - [[Entities/Metric/0-5-effectiveness-rubric|0-5 effectiveness rubric]] (1): The 0-5 effectiveness rubric is a metric that DAT uses to score the top-1 result from each retriever with an LLM.
 - [[Entities/Metric/1-10-judge-scale|1-10 judge scale]] (1): The 1-10 judge scale is a scoring scale used for explicit pass/warn thresholds, with pass at 7 and warn at 5.
+- [[Entities/Metric/4-gram-overlap|4-gram overlap]] (1)
 - [[Entities/Metric/47-drop-off|47% drop-off]] (1): A 47% drop-off is the reported decline in debugging skills in an Anthropic study.
 - [[Entities/Metric/67-cost-swing|67% cost swing]] (1): The 67% cost swing is a benchmark cost measure showing how much cost varies across five runs; it highlights escalation frequency as the sharpest line in the budget.
 - [[Entities/Metric/admission-rate|Admission rate]] (1): Admission rate is a metric used to score admissibility in offline policy search, reported alongside utility.
 - [[Entities/Metric/afl|AFL]] (1)
 - [[Entities/Metric/agent-stability-index|Agent Stability Index]] (1)
 - [[Entities/Metric/aggregate-span-f1|aggregate span F1]] (1)
+- [[Entities/Metric/agreement|agreement]] (1)
 - [[Entities/Metric/ambiguity-detection|ambiguity detection]] (1)
 - [[Entities/Metric/answer-f1|answer F1]] (1): Answer F1 is a metric used to score answers.
+- [[Entities/Metric/attack-success-rate|attack success rate]] (1)
+- [[Entities/Metric/attribution-accuracy|attribution accuracy]] (1)
 - [[Entities/Metric/auditor-agreement|auditor agreement]] (1)
 - [[Entities/Metric/average-pass-rate|average pass rate]] (1): Average pass rate is an aggregate metric that hides the difference between an agent that passes every time and one that passes only sometimes.
 - [[Entities/Metric/beta|beta]] (1)
+- [[Entities/Metric/causal-sensitivity|causal sensitivity]] (1)
+- [[Entities/Metric/chunk-relevance|Chunk Relevance]] (1)
 - [[Entities/Metric/coarsened-kl-statistic|coarsened-KL statistic]] (1)
+- [[Entities/Metric/completeness|Completeness]] (1)
+- [[Entities/Metric/composite-diversity|composite diversity]] (1)
 - [[Entities/Metric/comprehension|comprehension]] (1)
 - [[Entities/Metric/comprehension-deficit|comprehension deficit]] (1): A comprehension deficit is the drop in understanding produced by full delegation, reported as roughly a 17 percentage-point deficit with junior developers.
 - [[Entities/Metric/compression|compression]] (1)
 - [[Entities/Metric/constraint-violation-share|constraint-violation share]] (1)
+- [[Entities/Metric/context-adherence|Context Adherence]] (1)
 - [[Entities/Metric/corpus-drift|Corpus drift]] (1)
 - [[Entities/Metric/cost|cost]] (1)
-- [[Entities/Metric/cost-per-accepted-result|cost per accepted result]] (1)
-- [[Entities/Metric/cost-per-accepted-unit|cost per accepted unit]] (1)
+- [[Entities/Metric/cost-per-accepted-result|cost per accepted result]] (1): Cost per accepted result is a metric for managing agentic spend: the unit to manage, rather than cost per token.
+- [[Entities/Metric/cost-per-accepted-unit|cost per accepted unit]] (1): Cost per accepted unit is a metric for managing agentic spend: the full cost of an accepted unit of work, including model calls, routing, failed runs, review time and rework, rather than token volume.
+- [[Entities/Metric/cost-per-call|Cost per call]] (1)
+- [[Entities/Metric/cost-per-success|cost per success]] (1)
+- [[Entities/Metric/cost-per-successful-task|cost per successful task]] (1)
 - [[Entities/Metric/cost-per-token|cost per token]] (1)
+- [[Entities/Metric/cost_per_success|cost_per_success]] (1)
 - [[Entities/Metric/coverage-drift|Coverage drift]] (1)
 - [[Entities/Metric/critical-path-cost|critical-path cost]] (1)
-- [[Entities/Metric/cs4|CS4]] (1)
+- [[Entities/Metric/cs4|CS4]] (1): CS4 is a crossed chain-sensitivity statistic used to measure how sensitive a scorer is to the chain.
 - [[Entities/Metric/delta_bs|Delta_BS]] (1)
-- [[Entities/Metric/driving-capacity|driving capacity]] (1)
+- [[Entities/Metric/disagreement-rate|disagreement rate]] (1)
+- [[Entities/Metric/driving-capacity|driving capacity]] (1): Driving capacity is a metric used to score candidate verifier programs by worst-family performance across contrasts grouped by declared property family.
 - [[Entities/Metric/efl|EFL]] (1)
-- [[Entities/Metric/empty-evaluation-rate|empty-evaluation rate]] (1)
-- [[Entities/Metric/entailment|entailment]] (1)
+- [[Entities/Metric/empty-evaluation-rate|empty-evaluation rate]] (1): The empty-evaluation rate is a measure treated as a canary for a broken harness rather than a broken judge.
+- [[Entities/Metric/entailment|entailment]] (1): Entailment is a metric for whether a chunk is a sufficient premise for an answer, reported as a score that drops on multi-hop datasets.
 - [[Entities/Metric/error-rate|Error rate]] (1)
-- [[Entities/Metric/evidential-utility|evidential utility]] (1)
-- [[Entities/Metric/exact-match-agreement|exact-match agreement]] (1)
-- [[Entities/Metric/exploit-rates|exploit rates]] (1)
-- [[Entities/Metric/exposure|Exposure]] (1)
-- [[Entities/Metric/f1|F1]] (1)
+- [[Entities/Metric/evidential-utility|evidential utility]] (1): Evidential utility is the measure LEAD-RL uses to grade each report as helpful, neutral, or harmful.
+- [[Entities/Metric/exact-match-agreement|exact-match agreement]] (1): Exact-match agreement is a benchmark measure that improved when the rationale was forced to precede the score.
+- [[Entities/Metric/exploit-rates|exploit rates]] (1): Exploit rates measure shortcut exposure across models and conditions, reported by the 2026 Reward Hacking Benchmark from 0% to 13.9% across 13 models.
+- [[Entities/Metric/exposure|Exposure]] (1): Exposure is a metric for how much content passes through final outputs, inter-agent messages, or shared-memory writes; output-only filtering reduced final-output exposure to 2.9% while leaving inter-agent messages at 68.8% and shared-memory writes at 46.7%.
+- [[Entities/Metric/f1|F1]] (1): F1 is a scoring metric; in the JitVul pairwise vulnerability benchmark it is inflated by over-predicting the vulnerable label while precision stays near 50%, so it hides the discrimination the benchmark measures.
 - [[Entities/Metric/f1-score|F1 score]] (1)
 - [[Entities/Metric/f2|F2]] (1)
-- [[Entities/Metric/faithfulness-score|faithfulness score]] (1)
-- [[Entities/Metric/false-pass-rate|false-pass rate]] (1)
-- [[Entities/Metric/first-error-accuracy|first-error accuracy]] (1)
-- [[Entities/Metric/five-level-scale|five-level scale]] (1)
-- [[Entities/Metric/focused-vs-full-gap|focused-vs-full gap]] (1)
-- [[Entities/Metric/hits-10|Hits@10]] (1)
-- [[Entities/Metric/human-agreement|human agreement]] (1)
-- [[Entities/Metric/human-override-rate|human override rate]] (1)
-- [[Entities/Metric/human-label-agreement|human-label agreement]] (1)
-- [[Entities/Metric/kendall-tau_b|Kendall tau_b]] (1)
-- [[Entities/Metric/krippendorff-s-alpha|Krippendorff's alpha]] (1)
-- [[Entities/Metric/latency|latency]] (1)
+- [[Entities/Metric/faithfulness-score|faithfulness score]] (1): A faithfulness score is a metric used to check whether a grounded model used its context; releases are gated on it together with validation evidence.
+- [[Entities/Metric/false-pass-rate|false-pass rate]] (1): A false-pass rate is a reported measure for a full-hop set gated as one set, with retrieval treated as a separate control from passage relevance.
+- [[Entities/Metric/first-error-accuracy|first-error accuracy]] (1): First-error accuracy is a metric that stays much lower than aggregate span F1.
+- [[Entities/Metric/five-level-scale|five-level scale]] (1): A five-level scale is a scoring metric with levels Not At All 0.0, Not Generally 0.25, Neutral/Mixed 0.5, Generally Yes 0.75 and Completely Yes 1.0, used to score a response against prior messages and tool executions, passing at 0.5.
+- [[Entities/Metric/focused-vs-full-gap|focused-vs-full gap]] (1): The focused-vs-full gap is a metric that tells you which tokens carry signal.
+- [[Entities/Metric/hits-10|Hits@10]] (1): Hits@10 is a metric used to score retrieval results.
+- [[Entities/Metric/human-agreement|human agreement]] (1): Human agreement is a measure of how closely judges agree with human judgments, used to give statistical guarantees in cascades of cheaper judges first and stronger ones only when needed.
+- [[Entities/Metric/human-override-rate|human override rate]] (1): Human override rate is a metric tracked by early-warning trend watchers alongside confidence distribution, judge disagreement and abstention to catch slow leaks.
+- [[Entities/Metric/human-label-agreement|human-label agreement]] (1): Human-label agreement is a calibration gate for sampled judges, requiring agreement above roughly 0.80 and re-checked after every model upgrade.
+- [[Entities/Metric/judge-score-distribution|judge score distribution]] (1)
+- [[Entities/Metric/kendall-tau_b|Kendall tau_b]] (1): Kendall tau_b is a correlation metric used to measure how strongly expert difficulty relates to actual token cost.
+- [[Entities/Metric/kl-divergence|KL divergence]] (1)
+- [[Entities/Metric/krippendorff-s-alpha|Krippendorff's alpha]] (1): Krippendorff's alpha is a metric used to grade judge calibration, with a usual 0.80 bar.
+- [[Entities/Metric/latency|latency]] (1): Latency is one of the observable SLO targets alongside denial-rate, teardown, and audit-availability.
 - [[Entities/Metric/leniency|leniency]] (1)
-- [[Entities/Metric/llm_evals_drift_stddev_threshold|llm_evals_drift_stddev_threshold]] (1)
+- [[Entities/Metric/llm_evals_drift_stddev_threshold|llm_evals_drift_stddev_threshold]] (1): llm_evals_drift_stddev_threshold is the statistical threshold used by dbt-llm-evals for drift alerting, set to 2 over a 7-day lookback.
+- [[Entities/Metric/macro|macro]] (1)
 - [[Entities/Metric/mean-absolute-error|mean absolute error]] (1)
+- [[Entities/Metric/mean-pass-rate|mean pass rate]] (1)
+- [[Entities/Metric/mean-trajectory-length|mean trajectory length]] (1)
+- [[Entities/Metric/mean-k|Mean@k]] (1)
 - [[Entities/Metric/median-decision-latency|median decision latency]] (1)
 - [[Entities/Metric/near-equal-error-rate|near-equal error rate]] (1)
 - [[Entities/Metric/net-change|Net change]] (1)
+- [[Entities/Metric/output-format-conformance|output-format conformance]] (1)
 - [[Entities/Metric/p95|p95]] (1)
 - [[Entities/Metric/pacc|pAcc]] (1)
 - [[Entities/Metric/pairwise-accuracy|Pairwise accuracy]] (1)
+- [[Entities/Metric/pass-3|pass^3]] (1)
 - [[Entities/Metric/peak|peak]] (1)
 - [[Entities/Metric/per-question-lift|per-question lift]] (1)
 - [[Entities/Metric/perplexity|Perplexity]] (1)
@@ -84,18 +106,24 @@ title: "Metric entities"
 - [[Entities/Metric/reference-centered-surprisal-statistic|reference-centered-surprisal statistic]] (1)
 - [[Entities/Metric/refusal-detection-accuracy|refusal-detection accuracy]] (1)
 - [[Entities/Metric/regression-tolerance|regression tolerance]] (1)
+- [[Entities/Metric/reliability|Reliability]] (1)
 - [[Entities/Metric/resolve|resolve]] (1)
 - [[Entities/Metric/resolve-rate|resolve rate]] (1)
 - [[Entities/Metric/rho|rho]] (1)
 - [[Entities/Metric/satisfied-but-failed-rate|satisfied-but-failed rate]] (1)
+- [[Entities/Metric/scorer-to-human-agreement-rate|scorer-to-human agreement rate]] (1)
+- [[Entities/Metric/separation|separation]] (1)
 - [[Entities/Metric/share-of-supported-claims|share of supported claims]] (1)
 - [[Entities/Metric/social-engineering-success-rate|social-engineering success rate]] (1)
 - [[Entities/Metric/spearman|Spearman]] (1)
 - [[Entities/Metric/speed|speed]] (1)
 - [[Entities/Metric/stale-retrieval-rate|Stale retrieval rate]] (1)
+- [[Entities/Metric/standard-deviation|Standard deviation]] (1)
 - [[Entities/Metric/strict-success|strict success]] (1)
 - [[Entities/Metric/supported-claim-ratio|Supported-claim ratio]] (1)
 - [[Entities/Metric/target-hit-rate|target-hit rate]] (1)
+- [[Entities/Metric/tau|tau]] (1)
+- [[Entities/Metric/tool-call-success-rate|tool-call success rate]] (1)
 - [[Entities/Metric/total-token-usage|total token usage]] (1)
 - [[Entities/Metric/true-positive-rate|true positive rate]] (1)
 - [[Entities/Metric/unsafe-f1|unsafe-F1]] (1)
@@ -103,3 +131,4 @@ title: "Metric entities"
 - [[Entities/Metric/unsupported-claim-rate|Unsupported-claim rate]] (1)
 - [[Entities/Metric/utility|Utility]] (1)
 - [[Entities/Metric/visible-pass-hidden-fail-amplification|visible-pass/hidden-fail amplification]] (1)
+- [[Entities/Metric/vocabulary-diversity|vocabulary diversity]] (1)

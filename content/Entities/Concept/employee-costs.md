@@ -2,6 +2,8 @@
 title: "employee costs"
 ---
 
+Employee costs are the fixed costs of people in agentic workflows, which stay fixed while token costs fluctuate and rise.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

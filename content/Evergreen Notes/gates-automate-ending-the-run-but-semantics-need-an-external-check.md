@@ -36,3 +36,14 @@ Start with gates that read state the agent did not author, add asymmetric or gro
 ## Referenced by
 
 - Extended by [[semantic-gates-need-an-independent-calibrated-judge-not-the-actor-s-own-check|Semantic gates need an independent, calibrated judge, not the actor's own check]]: A builds on B’s external-check claim and adds new conditions: calibration, abstain state, multiple independent judgments, disagreement routing, and separate false-accept/false-reject tracking.
+
+## Entities mentioned
+
+- [[Entities/Concept/external-check|external check]] (Concept)
+- [[Entities/Concept/passing-artifact-check|passing-artifact check]] (Concept)
+- [[Entities/Concept/self-assessment|self-assessment]] (Concept)
+- [[Entities/Concept/semantic-class|semantic class]] (Concept)
+- [[Entities/Concept/semantic-correctness|semantic correctness]] (Concept)
+- [[Entities/Concept/syntactic-correctness|syntactic correctness]] (Concept)
+- [[Entities/Concept/zero-effect-detection|zero-effect detection]] (Concept)
+- [[Entities/Method/deterministic-gates|deterministic gates]] (Method)

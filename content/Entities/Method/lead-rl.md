@@ -2,6 +2,8 @@
 title: "LEAD-RL"
 ---
 
+LEAD-RL is a method in which the unit of commitment is the subagent report rather than a sentence, with the report re-attributed in the training signal rather than only in the trace.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

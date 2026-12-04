@@ -30,3 +30,17 @@ The layers converge on one rule the two inputs do not state alone: saturation is
 ## How it relates
 
 - Extends [[capability-evals-climb-regression-suites-hold-the-line|Capability evals climb; regression suites hold the line]]: A builds on B’s capability-to-regression lifecycle and adds a sharper graduation condition (discrimination/separation, not mean pass rate) plus operational layers.
+
+## Entities mentioned
+
+- [[Entities/Concept/capability-suite|capability suite]] (Concept)
+- [[Entities/Concept/contamination|Contamination]] (Concept)
+- [[Entities/Concept/floor-score|floor score]] (Concept)
+- [[Entities/Concept/harness-version-drift|harness version drift]] (Concept)
+- [[Entities/Concept/headline-failure|headline failure]] (Concept)
+- [[Entities/Concept/saturation|saturation]] (Concept)
+- [[Entities/Method/tool-calling|tool calling]] (Method)
+- [[Entities/Tool/mini-swe-agent|mini-SWE-agent]] (Tool)
+- [[Entities/Metric/mean-pass-rate|mean pass rate]] (Metric)
+- [[Entities/Metric/pass-k|pass@k]] (Metric)
+- [[Entities/Metric/separation|separation]] (Metric)

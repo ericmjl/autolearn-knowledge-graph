@@ -2,6 +2,8 @@
 title: "CPU cache timing"
 ---
 
+CPU cache timing is a technique used to bypass microVM sandboxes.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

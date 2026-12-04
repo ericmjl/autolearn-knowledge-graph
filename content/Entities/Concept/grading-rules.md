@@ -2,6 +2,8 @@
 title: "grading rules"
 ---
 
+Grading rules are the checks behind a benchmark score; if a grader misreads the task or a check is missing, a correct agent can look failed and a wrong agent can look fine.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

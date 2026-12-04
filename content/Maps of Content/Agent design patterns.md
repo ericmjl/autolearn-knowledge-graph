@@ -38,6 +38,7 @@
 - [[notes-on-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision|Standard RAG vs. Agentic RAG: Moving Retrieval From Pipeline Stage to Runtime Decision]]
 - [[notes-on-agent-runtime-budget-one-ceiling-retries-included-len-p-van-der-hof|Agent runtime budget: one ceiling, retries included | Len P. van der Hof]]
 - [[notes-on-multi-agent-coordination-drift-the-cheapest-fix-is-not-fanning-out|Multi Agent Coordination Drift: The Cheapest Fix Is Not Fanning Out]]
+- [[notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows|Harness-Bench: Evaluating Agent Harnesses across Models and Realistic Workflows]]
 
 ## Notes
 

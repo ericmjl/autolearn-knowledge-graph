@@ -2,6 +2,8 @@
 title: "DeepSeek-V3-0324"
 ---
 
+DeepSeek-V3-0324 is a model that combines top-tier quality with beta=0.024.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

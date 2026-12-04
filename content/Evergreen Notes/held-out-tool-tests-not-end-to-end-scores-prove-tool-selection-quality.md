@@ -32,3 +32,9 @@ Put tool-level held-out tests in front of every end-to-end score: freeze validat
 ## How it relates
 
 - Extends [[well-crafted-tool-interfaces-rival-model-choice|Well-crafted tool interfaces rival model choice]]: Note A builds on Note B’s claim about tool surfaces by adding a concrete held-out/sentinel measurement layer around that surface.
+
+## Entities mentioned
+
+- [[Entities/Concept/golden-set|golden set]] (Concept)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Tool/sentinel|SENTINEL]] (Tool)

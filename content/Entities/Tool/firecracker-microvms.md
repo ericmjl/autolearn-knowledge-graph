@@ -2,6 +2,8 @@
 title: "Firecracker microVMs"
 ---
 
+Firecracker microVMs are a containment option for hostile binaries, with about 125ms boot, about 5MB overhead, and a dedicated kernel per workload.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

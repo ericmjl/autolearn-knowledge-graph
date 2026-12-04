@@ -2,6 +2,8 @@
 title: "Minimum Viable Validation Protocol"
 ---
 
+The Minimum Viable Validation Protocol is a recommended set of checks for validating LLM-as-a-judge models before deployment, including chance-correction, position swapping, replication, cross-validation, and auditing the consistency-bias paradox.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

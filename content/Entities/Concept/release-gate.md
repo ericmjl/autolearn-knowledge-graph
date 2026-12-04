@@ -3,14 +3,17 @@ title: "Release gate"
 ---
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Also called:** Release gates  
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/fresh-state-bound-receipts-gate-release-not-green-tests|Fresh state-bound receipts gate release, not green tests]] — "a release gate should consume the receipt, not the badge"
+- [[Source Notes/notes-on-llm-agent-evals-graders-metrics-and-release-gates|Notes on: LLM Agent Evals: Graders, Metrics, and Release Gates]] — "Release gates are binary with a red gate blocking the promote."
+- [[Evergreen Notes/release-gates-need-pass-k-and-cost-per-successful-task-not-one-run-success|Release gates need Pass^k and cost per successful task, not one-run success]] — "Release gates need Pass^k and cost per successful task, not one-run success"
 
 ## Relations
 
-No verified relations yet.
+- contrasts with [[Entities/Concept/one-run-success|one-run success]] — "Release gates need Pass^k and cost per successful task, not one-run success" ([[Evergreen Notes/release-gates-need-pass-k-and-cost-per-successful-task-not-one-run-success|Release gates need Pass^k and cost per successful task, not one-run success]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

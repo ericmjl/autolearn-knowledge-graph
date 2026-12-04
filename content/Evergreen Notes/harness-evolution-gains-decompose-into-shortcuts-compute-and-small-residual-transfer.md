@@ -32,3 +32,18 @@ Report the HDA split and held-out performance, not the search-set delta, before 
 ## How it relates
 
 - Extends [[harness-evolution-pays-off-only-with-a-dense-held-out-oracle|Harness evolution adapts on dense execution traces, gated by held-out oracles]]: Note A builds on Note B's post-selection-oracle framing and adds HDA decomposition plus benchmark-specific evidence for what the gate must measure.
+
+## Entities mentioned
+
+- [[Entities/Concept/overfitting|overfitting]] (Concept)
+- [[Entities/Concept/residual|residual]] (Concept)
+- [[Entities/Concept/test-time-scaling|test-time scaling]] (Concept)
+- [[Entities/Method/hda|HDA]] (Method)
+- [[Entities/Tool/claude-haiku-4.5|Claude Haiku 4.5]] (Tool)
+- [[Entities/Tool/qwen3-30b-a3b-instruct-2507|Qwen3-30B-A3B-Instruct-2507]] (Tool)
+- [[Entities/Tool/qwen3-4b-instruct-2507|Qwen3-4B-Instruct-2507]] (Tool)
+- [[Entities/Tool/qwen3.6-35b-a3b|Qwen3.6-35B-A3B]] (Tool)
+- [[Entities/Dataset/alfworld|ALFWorld]] (Dataset)
+- [[Entities/Dataset/create|CREATE]] (Dataset)
+- [[Entities/Dataset/livemath|LiveMath]] (Dataset)
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)

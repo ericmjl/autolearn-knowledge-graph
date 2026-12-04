@@ -2,6 +2,8 @@
 title: "cost per accepted result"
 ---
 
+Cost per accepted result is a metric for managing agentic spend: the unit to manage, rather than cost per token.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

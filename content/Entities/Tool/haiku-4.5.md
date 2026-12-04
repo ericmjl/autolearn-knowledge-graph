@@ -2,6 +2,8 @@
 title: "Haiku 4.5"
 ---
 
+Haiku 4.5 is a Claude-ecosystem model selected as a decoder for strong models.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

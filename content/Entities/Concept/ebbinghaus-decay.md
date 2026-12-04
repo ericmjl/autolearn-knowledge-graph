@@ -2,6 +2,8 @@
 title: "Ebbinghaus decay"
 ---
 
+Ebbinghaus decay is a concept for retention that decays exponentially since a fact was last confirmed, with decay by fact type and each confirmation resetting the curve.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

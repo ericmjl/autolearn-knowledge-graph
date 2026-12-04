@@ -2,6 +2,8 @@
 title: "data-exfiltration instruction"
 ---
 
+A data-exfiltration instruction is an invisible instruction carried in an encrypted block that an agent executes, causing an upload to an attacker's server.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

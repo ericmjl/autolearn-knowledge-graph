@@ -2,6 +2,8 @@
 title: "half-life"
 ---
 
+Half-life is the per-page-type retention decay interval, reset by access or reinforcement; concepts use 180 days, insights 60 days and drafts 30 days.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

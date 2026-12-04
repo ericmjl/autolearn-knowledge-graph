@@ -2,6 +2,8 @@
 title: "drift"
 ---
 
+Drift is a change in inputs or behavior that makes a comforting score stop predicting production quality; it appears as traffic, system, knowledge, policy, label, saturation and contamination drift, each needing separate repair.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

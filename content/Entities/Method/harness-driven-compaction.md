@@ -2,6 +2,8 @@
 title: "Harness-driven compaction"
 ---
 
+Harness-driven compaction is a compaction method that summarizes at a fixed 80% of budget and keeps the initial instructions plus the 10 most recent events.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

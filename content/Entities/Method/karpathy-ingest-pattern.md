@@ -2,6 +2,8 @@
 title: "Karpathy ingest pattern"
 ---
 
+The Karpathy ingest pattern is an ingest approach in which a source touches many pages at once and lint flags contradictions and stale claims.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -26,3 +26,15 @@ Grounding holds only when every RAG stage fails closed. The grounding evidence s
 ## How it relates
 
 - Extends [[grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]]: Note A builds on Note B’s partial-mitigation claim by adding concrete pre-model controls and fail-closed conditions.
+
+## Entities mentioned
+
+- [[Entities/Concept/fail-closed-behavior|Fail-closed behavior]] (Concept)
+- [[Entities/Concept/per-tenant-isolation|Per-tenant isolation]] (Concept)
+- [[Entities/Concept/rag|RAG]] (Concept)
+- [[Entities/Method/citation-verification|Citation verification]] (Method)
+- [[Entities/Method/delimiter-discipline|Delimiter discipline]] (Method)
+- [[Entities/Method/document-provenance|Document provenance]] (Method)
+- [[Entities/Method/per-failure-mode-scoring|Per-failure-mode scoring]] (Method)
+- [[Entities/Tool/sha-256|SHA-256]] (Tool)
+- [[Entities/Paper/owasp-cheat-sheet|OWASP cheat sheet]] (Paper)

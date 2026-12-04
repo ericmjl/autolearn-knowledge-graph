@@ -2,6 +2,8 @@
 title: "dataset maintenance"
 ---
 
+Dataset maintenance is a controlled process that detects drift, refreshes representative samples, preserves important historical regressions, and distinguishes a changed product contract from a degraded model.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "inter-judge agreement patterns"
 ---
 
+Inter-judge agreement patterns are the patterns from which a disagreement-based estimator derives judge false-positive and false-negative rates.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

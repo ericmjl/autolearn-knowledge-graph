@@ -2,6 +2,8 @@
 title: "Harvey"
 ---
 
+Harvey is an organization that rebuilt its Connector Library around an MCP Policy Engine enforcing runtime controls beyond initial connector review.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

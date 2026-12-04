@@ -35,4 +35,15 @@ If you build a decomposed graph, instrument it with full step-level traces, capt
 
 ## Entities mentioned
 
+- [[Entities/Concept/complete-traces|complete traces]] (Concept)
 - [[Entities/Concept/focused-agents|Focused agents]] (Concept)
+- [[Entities/Concept/monolith|monolith]] (Concept)
+- [[Entities/Concept/output-only-traces|output-only traces]] (Concept)
+- [[Entities/Concept/replayable-environment|replayable environment]] (Concept)
+- [[Entities/Method/counterfactual-probing|counterfactual probing]] (Method)
+- [[Entities/Tool/agentracer|AgenTracer]] (Tool)
+- [[Entities/Tool/echo|ECHO]] (Tool)
+- [[Entities/Tool/magentic-one|Magentic-One]] (Tool)
+- [[Entities/Tool/tracelephant|TracElephant]] (Tool)
+- [[Entities/Dataset/who-when-benchmark|Who&When benchmark]] (Dataset)
+- [[Entities/Metric/attribution-accuracy|attribution accuracy]] (Metric)

@@ -37,3 +37,15 @@ A living test dataset ties it together: 100 to 200 real queries from logs plus s
 
 - Extended by [[a-failure-mode-taxonomy-is-a-living-threat-modeling-tool-not-a-static-checklist|A failure-mode taxonomy is a living threat-modeling tool, not a static checklist]]: A builds on B’s per-failure-mode scoring/regression-set idea and extends it into a living threat-modeling taxonomy with adversarial/operational stakes.
 - Extended by [[production-failures-not-synthetic-prompts-build-the-living-regression-dataset|Production failures, not synthetic prompts, build the living regression dataset]]: Note A builds on Note B's living-dataset/failure-mode framing and adds the growth, versioning, and release-gating mechanics.
+
+## Entities mentioned
+
+- [[Entities/Concept/failure-taxonomy|failure taxonomy]] (Concept)
+- [[Entities/Concept/grounding|grounding]] (Concept)
+- [[Entities/Concept/hallucination|hallucination]] (Concept)
+- [[Entities/Concept/rag|RAG]] (Concept)
+- [[Entities/Dataset/living-test-dataset|living test dataset]] (Dataset)
+- [[Entities/Metric/chunk-relevance|Chunk Relevance]] (Metric)
+- [[Entities/Metric/completeness|Completeness]] (Metric)
+- [[Entities/Metric/context-adherence|Context Adherence]] (Metric)
+- [[Entities/Paper/mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk|Mastering RAG: 8 Failure Modes to Evaluate Before Going to Production \| Splunk]] (Paper)

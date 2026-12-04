@@ -2,6 +2,8 @@
 title: "lint"
 ---
 
+Lint is a tool that flags contradictions and stale claims that vector search cannot see.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

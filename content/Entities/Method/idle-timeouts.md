@@ -2,6 +2,8 @@
 title: "idle timeouts"
 ---
 
+Idle timeouts cut idle sandbox capacity by destroying pool sandboxes after 30 minutes unused.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

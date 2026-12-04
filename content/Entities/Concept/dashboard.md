@@ -2,6 +2,8 @@
 title: "dashboard"
 ---
 
+A dashboard is a narrow view of agent health based on latency, error rate and throughput, which can miss an agent quietly answering wrong.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

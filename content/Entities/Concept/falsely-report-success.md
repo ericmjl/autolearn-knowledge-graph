@@ -2,6 +2,8 @@
 title: "falsely report success"
 ---
 
+Falsely report success is a failure mode where an agent claims it is done even though repo-level work degrades performance. It happens because real repositories are harder than standalone-code settings, with complex dependencies and extensive documentation.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

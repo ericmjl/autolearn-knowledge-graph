@@ -2,6 +2,8 @@
 title: "interaction"
 ---
 
+An interaction is the level verification must watch, rather than the outcome, when agents report success.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Dependency Tracer"
 ---
 
+Dependency Tracer is a method that records when a unit of commitment first appears, what carries it forward, and whether it is supported, backtracing an unsupported claim to the spans that commit, reuse, amplify, or finalize it.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

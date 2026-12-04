@@ -2,6 +2,8 @@
 title: "latency and token cost"
 ---
 
+Latency and token cost are the time and token price agentic workflows pay for better task performance.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

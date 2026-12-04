@@ -2,6 +2,8 @@
 title: "contrast-based gate"
 ---
 
+A contrast-based gate is a method for adopting a new verifier only through a fixed regression tolerance.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

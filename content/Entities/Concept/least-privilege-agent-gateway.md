@@ -2,6 +2,8 @@
 title: "least-privilege agent gateway"
 ---
 
+A least-privilege agent gateway moves governance outside the execution path so agents never hold credentials or call infrastructure APIs directly; agents submit structured requests and the gateway validates, authorizes via OPA policy as code, queues an ephemeral runner, and emits traces.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

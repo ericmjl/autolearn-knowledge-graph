@@ -2,6 +2,8 @@
 title: "llm_evals_drift_stddev_threshold"
 ---
 
+llm_evals_drift_stddev_threshold is the statistical threshold used by dbt-llm-evals for drift alerting, set to 2 over a 7-day lookback.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

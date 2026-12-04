@@ -2,6 +2,8 @@
 title: "Lint pass"
 ---
 
+Lint pass is a check over contradictions in a compiled wiki, framed as part of a compounding artifact with cross-references.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

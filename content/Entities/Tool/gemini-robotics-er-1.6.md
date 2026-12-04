@@ -2,6 +2,8 @@
 title: "Gemini Robotics ER-1.6"
 ---
 
+Gemini Robotics ER-1.6 is a weak model in the Gemini family used as a decoder for strong models.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

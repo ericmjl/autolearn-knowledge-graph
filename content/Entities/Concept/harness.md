@@ -2,6 +2,8 @@
 title: "harness"
 ---
 
+The harness is the setup around the model that can carry contamination, separate from the prompt itself.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

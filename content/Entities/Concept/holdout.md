@@ -2,6 +2,8 @@
 title: "holdout"
 ---
 
+A holdout is an independent check that answers reliability questions, not whether the judge's inputs carry the evidence.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

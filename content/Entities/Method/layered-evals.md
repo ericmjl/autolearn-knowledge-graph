@@ -2,6 +2,8 @@
 title: "layered evals"
 ---
 
+Layered evals are unit tests, model eval, and A/B checks that deliver cheap, frequent signal inside the product loop.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

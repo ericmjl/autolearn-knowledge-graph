@@ -2,6 +2,8 @@
 title: "encryption without isolation"
 ---
 
+Encryption without isolation is the condition where encrypted reasoning blocks are not bound to session, user, or model, and provides neither privacy nor security.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

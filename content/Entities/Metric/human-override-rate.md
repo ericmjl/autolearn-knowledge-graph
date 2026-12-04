@@ -2,6 +2,8 @@
 title: "human override rate"
 ---
 
+Human override rate is a metric tracked by early-warning trend watchers alongside confidence distribution, judge disagreement and abstention to catch slow leaks.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

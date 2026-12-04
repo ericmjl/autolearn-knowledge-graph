@@ -2,6 +2,8 @@
 title: "guardrails"
 ---
 
+Guardrails are checks that must happen during execution, so they go to client-side evaluators rather than online evaluators.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Developer Constraint Violation (S3)"
 ---
 
+Developer Constraint Violation (S3) is a failure mode where an agent claims success, completion, or readiness while constraints are unmet.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

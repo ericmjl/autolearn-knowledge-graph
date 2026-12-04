@@ -2,6 +2,8 @@
 title: "LiteBox"
 ---
 
+LiteBox is a containment option in the sandbox ladder, used for the thinnest experimental surface.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

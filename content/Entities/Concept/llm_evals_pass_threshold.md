@@ -2,6 +2,8 @@
 title: "llm_evals_pass_threshold"
 ---
 
+llm_evals_pass_threshold is the quality gate in dbt-llm-evals; the default is 7, with score >= 7 passing.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

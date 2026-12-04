@@ -2,6 +2,8 @@
 title: "known failure category"
 ---
 
+A known failure category is a failure mode that detection tooling is regression-tested against before it is trusted.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

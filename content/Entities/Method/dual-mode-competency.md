@@ -2,6 +2,8 @@
 title: "dual-mode competency"
 ---
 
+Dual-mode competency is an intervention where developers code without AI periodically, like pilots flying manual approaches, while still delegating to agents.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

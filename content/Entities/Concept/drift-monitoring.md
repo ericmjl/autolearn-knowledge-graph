@@ -2,6 +2,8 @@
 title: "drift monitoring"
 ---
 
+Drift monitoring is the practice of detecting score drift in LLM evaluation, alerting when scores diverge from a versioned baseline using a stddev threshold over a recent lookback window.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

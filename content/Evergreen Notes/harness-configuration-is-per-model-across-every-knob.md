@@ -32,3 +32,18 @@ Measure tau and compression per model, then apply the same screen-and-promote lo
 ## How it relates
 
 - Extends [[compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger|Compaction timing is a per-model measurement, not a fixed harness trigger]]: Note A generalizes Note B’s per-model compaction-timing measurement into a broader per-model harness-configuration rule across every knob.
+
+## Entities mentioned
+
+- [[Entities/Concept/compaction-guidance|compaction guidance]] (Concept)
+- [[Entities/Concept/keep-reading-rule|keep-reading rule]] (Concept)
+- [[Entities/Concept/post-training|post-training]] (Concept)
+- [[Entities/Concept/wait-until-85-instruction|wait-until-85% instruction]] (Concept)
+- [[Entities/Method/nemotron-playbook|Nemotron playbook]] (Method)
+- [[Entities/Method/screen-and-promote-loop|screen-and-promote loop]] (Method)
+- [[Entities/Tool/gpt|GPT]] (Tool)
+- [[Entities/Tool/kimi|Kimi]] (Tool)
+- [[Entities/Tool/opus-4.8|Opus 4.8]] (Tool)
+- [[Entities/Tool/read_file|read_file]] (Tool)
+- [[Entities/Dataset/behavioral-suite|behavioral suite]] (Dataset)
+- [[Entities/Metric/tau|tau]] (Metric)

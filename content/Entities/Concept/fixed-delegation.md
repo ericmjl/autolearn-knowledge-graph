@@ -2,6 +2,8 @@
 title: "Fixed delegation"
 ---
 
+Fixed delegation is a delegation pattern that yields a one-dimensional learning-decay process with a single stable equilibrium.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

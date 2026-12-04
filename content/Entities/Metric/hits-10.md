@@ -2,6 +2,8 @@
 title: "Hits@10"
 ---
 
+Hits@10 is a metric used to score retrieval results.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

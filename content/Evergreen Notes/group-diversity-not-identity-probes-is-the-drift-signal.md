@@ -30,3 +30,18 @@ The sampled redundant-multi-agent note already argues that redundancy buys fault
 ## How it relates
 
 - Extends [[redundant-multi-agent-systems-need-sandboxed-testing-and-guardrails|Redundant Multi-Agent Systems Need Sandboxed Testing and Guardrails]]: Note A explicitly builds on Note B's claim and adds a concrete measurement recipe, mechanism, and scope (hidden/shuffled probes, composite diversity index, group-level drift signals, perturbation testing).
+
+## Entities mentioned
+
+- [[Entities/Concept/ai-hawthorne-effect|AI Hawthorne effect]] (Concept)
+- [[Entities/Concept/baselines|baselines]] (Concept)
+- [[Entities/Concept/governance|governance]] (Concept)
+- [[Entities/Concept/group-level-diversity-metrics|group-level diversity metrics]] (Concept)
+- [[Entities/Concept/identity-probes|identity probes]] (Concept)
+- [[Entities/Concept/redundant-multi-agent-systems|redundant multi-agent systems]] (Concept)
+- [[Entities/Method/mutation-fork-experiments|mutation-fork experiments]] (Method)
+- [[Entities/Method/sandboxed-testing|sandboxed testing]] (Method)
+- [[Entities/Tool/sentinel|SENTINEL]] (Tool)
+- [[Entities/Metric/4-gram-overlap|4-gram overlap]] (Metric)
+- [[Entities/Metric/composite-diversity|composite diversity]] (Metric)
+- [[Entities/Metric/vocabulary-diversity|vocabulary diversity]] (Metric)

@@ -2,6 +2,8 @@
 title: "HoneyHive"
 ---
 
+HoneyHive is an organization that argues offline evaluation and online evaluation catch different failures, with offline checks for known regressions and online checks for live-traffic drift and unanticipated failures.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

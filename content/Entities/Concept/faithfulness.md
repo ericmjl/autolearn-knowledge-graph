@@ -2,6 +2,8 @@
 title: "faithfulness"
 ---
 
+Faithfulness is a check that scores an answer against the exact documents retrieved for it, splitting the answer into atomic claims and measuring the share supported by that context.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

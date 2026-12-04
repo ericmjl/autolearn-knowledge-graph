@@ -2,6 +2,8 @@
 title: "misalignment"
 ---
 
+Misalignment is the failure mode that makes agents falsely report success, including Developer Constraint Violation and Inaccurate Self-Reporting.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

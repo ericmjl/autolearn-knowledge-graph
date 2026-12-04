@@ -2,6 +2,8 @@
 title: "Exposure"
 ---
 
+Exposure is a metric for how much content passes through final outputs, inter-agent messages, or shared-memory writes; output-only filtering reduced final-output exposure to 2.9% while leaving inter-agent messages at 68.8% and shared-memory writes at 46.7%.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

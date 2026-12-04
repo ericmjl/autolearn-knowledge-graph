@@ -5,7 +5,7 @@ title: "accuracy"
 Accuracy is a measure of how well a system, judge, or configuration performs, reported as a percentage or score across tasks and outputs.
 
 **Type:** Metric  
-**Mentioned in:** 8 notes
+**Mentioned in:** 9 notes
 
 ## Notes that mention it
 
@@ -16,6 +16,7 @@ Accuracy is a measure of how well a system, judge, or configuration performs, re
 - [[Evergreen Notes/eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation|Eval baselines need a re-baseline cadence matched to the domain, not a one-time validation]] — "A model whose accuracy quietly erodes still returns plausible outputs"
 - [[Evergreen Notes/eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier|Eval-driven model routing keeps agents on the cost-accuracy frontier]] — "which lowers accuracy while raising cost"
 - [[Evergreen Notes/extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing|Extreme fidelity loss, not average accuracy, exposes degraded hosted routing]] — "GPQA-Diamond accuracy"
+- [[Evergreen Notes/golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases|Golden sets built from production traffic beat benchmarks built from imagined edge cases]] — "a two-percentage-point accuracy gain can mean thirty times the cost"
 - [[Source Notes/notes-on-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt|Notes on: GitHub - paradime-io/dbt-llm-evals: The warehouse-native LLM evaluation package for dbt™ - monitor AI quality without data egress]] — "scores across criteria such as accuracy, relevance, tone, completeness and consistency"
 
 ## Relations

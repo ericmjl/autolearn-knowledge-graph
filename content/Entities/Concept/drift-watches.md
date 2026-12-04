@@ -2,6 +2,8 @@
 title: "drift watches"
 ---
 
+Drift watches are explicit checks that alert when behavior diverges in length, tone, semantic distance, or factual density; they become enforceable gates only when thresholds, baselines and an owning loop are all explicit.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

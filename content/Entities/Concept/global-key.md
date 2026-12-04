@@ -2,6 +2,8 @@
 title: "global key"
 ---
 
+A global key is a key inferred by researchers to underlie encrypted reasoning blocks that are not bound to the session, user, or model that produced them.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

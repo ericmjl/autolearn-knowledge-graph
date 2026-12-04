@@ -2,6 +2,8 @@
 title: "managed evaluator"
 ---
 
+A managed evaluator is a tool that samples 5-10% of production traffic, alerts when the average drops, and routes low-scoring traces to review.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "evidential utility"
 ---
 
+Evidential utility is the measure LEAD-RL uses to grade each report as helpful, neutral, or harmful.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

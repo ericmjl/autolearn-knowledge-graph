@@ -32,3 +32,18 @@ Neither input alone covers the whole path from raw traffic to a trustworthy rele
 ## How it relates
 
 - Extends [[product-specific-evals-beat-generic-benchmarks|Product-Specific Evals Beat Generic Benchmarks]]: A builds on B's claim by adding a concrete production-traffic recipe, lifecycle, and release-gate mechanism.
+
+## Entities mentioned
+
+- [[Entities/Concept/distribution-match|Distribution match]] (Concept)
+- [[Entities/Concept/frozen-set|Frozen set]] (Concept)
+- [[Entities/Concept/overfitting-to-a-benchmark|Overfitting to a benchmark]] (Concept)
+- [[Entities/Concept/production-inputs|Production inputs]] (Concept)
+- [[Entities/Concept/public-benchmark|Public benchmark]] (Concept)
+- [[Entities/Concept/regression-suite|regression suite]] (Concept)
+- [[Entities/Method/binary-or-analytic-rubrics|Binary or analytic rubrics]] (Method)
+- [[Entities/Tool/git|git]] (Tool)
+- [[Entities/Dataset/golden-dataset|Golden dataset]] (Dataset)
+- [[Entities/Dataset/product-specific-eval-set|Product-specific eval set]] (Dataset)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/cost-per-call|Cost per call]] (Metric)

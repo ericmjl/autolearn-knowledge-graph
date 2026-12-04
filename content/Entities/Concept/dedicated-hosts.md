@@ -2,6 +2,8 @@
 title: "dedicated hosts"
 ---
 
+Dedicated hosts are a placement choice for isolation: giving the agent its own host rather than shared hardware, alongside core pinning and no co-tenancy.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

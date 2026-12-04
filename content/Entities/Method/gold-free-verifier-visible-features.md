@@ -2,6 +2,8 @@
 title: "gold-free verifier-visible features"
 ---
 
+Gold-free verifier-visible features are features used to grade a verifier that predict the trap at 0.846 AUROC.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

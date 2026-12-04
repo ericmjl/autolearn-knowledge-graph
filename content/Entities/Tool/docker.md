@@ -2,6 +2,8 @@
 title: "Docker"
 ---
 
+Docker is a software tool used to run vulnerable targets in a sandbox for benchmarks.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

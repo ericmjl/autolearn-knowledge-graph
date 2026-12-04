@@ -2,6 +2,8 @@
 title: "latency"
 ---
 
+Latency is one of the observable SLO targets alongside denial-rate, teardown, and audit-availability.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

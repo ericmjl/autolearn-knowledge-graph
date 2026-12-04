@@ -2,6 +2,8 @@
 title: "known-good baseline"
 ---
 
+A known-good baseline is a reference captured when a release is blessed, used to catch slow leaks in evaluation rates.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

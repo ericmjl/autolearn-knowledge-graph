@@ -2,6 +2,8 @@
 title: "local traces"
 ---
 
+Local traces are a debugging aid, not the only record.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

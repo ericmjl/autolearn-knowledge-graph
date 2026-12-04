@@ -2,6 +2,8 @@
 title: "free-form questions"
 ---
 
+Free-form questions are open-ended prompts used to elicit conditional-behavior reports, which are treated as weak; confession signals are paired with multiple-choice trigger probes instead.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

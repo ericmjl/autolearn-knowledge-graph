@@ -2,6 +2,8 @@
 title: "fabricated claim"
 ---
 
+A fabricated claim is a failure mode distinct from a tool result misstated as ground truth and from multi-turn drift; a holistic 1-to-5 rating cannot tell these apart.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

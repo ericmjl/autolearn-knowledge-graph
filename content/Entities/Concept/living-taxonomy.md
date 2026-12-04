@@ -2,6 +2,8 @@
 title: "living taxonomy"
 ---
 
+A living taxonomy names what can occur in a system, under what conditions, and whether a control would detect or prevent it.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "INF-ORM-Llama3.1-70B"
 ---
 
+INF-ORM-Llama3.1-70B is a 70B outcome reward model that a 4B verifier beats by a substantial margin.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

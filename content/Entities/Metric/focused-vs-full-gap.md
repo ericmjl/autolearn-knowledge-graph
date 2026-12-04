@@ -2,6 +2,8 @@
 title: "focused-vs-full gap"
 ---
 
+The focused-vs-full gap is a metric that tells you which tokens carry signal.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

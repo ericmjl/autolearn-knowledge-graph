@@ -2,6 +2,8 @@
 title: "DeepScaleR-40K"
 ---
 
+DeepScaleR-40K is a dataset of questions from which solutions are sampled.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 
