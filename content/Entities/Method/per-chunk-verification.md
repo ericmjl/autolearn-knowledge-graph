@@ -2,6 +2,8 @@
 title: "Per-chunk verification"
 ---
 
+Per-chunk verification is a method that treats one chunk as a sufficient premise, a shortcut that breaks down in multi-hop retrieval.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

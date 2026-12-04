@@ -2,6 +2,8 @@
 title: "OPA"
 ---
 
+OPA is a policy-as-code tool used by a least-privilege agent gateway to authorize requests, returning 403 on denial.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "routing audit trail"
 ---
 
+A routing audit trail is a record of which model served what requests, trustworthy only as much as the independent check behind it.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -5,16 +5,20 @@ title: "ReAct"
 ReAct is a reasoning-and-observation pattern for agents, used in multi-turn rollouts where budget is spent across turns.
 
 **Type:** Method  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination|Adaptive interleaved retrieval beats static CoT on context-dependent discrimination]] — "ReAct agents that reason, pull callers/callees, and observe beat plain LLMs"
 - [[Evergreen Notes/adaptive-width-and-depth-hold-in-multi-turn-agentic-loops|Adaptive width and depth hold in multi-turn agentic loops]] — "the allocator chooses where to spend budget across turns of a ReAct rollout"
+- [[Evergreen Notes/interleaved-reasoning-and-acting-ground-steps-in-external-sources|Interleaved reasoning and acting ground steps in external sources]] — "In "ReAct: Synergizing Reasoning and Acting in Language Models," this interleaving improves"
 
 ## Relations
 
+- evaluated on [[Entities/Dataset/fever|Fever]] — "In "ReAct: Synergizing Reasoning and Acting in Language Models," this interleaving improves over strong baselines across question answering, fact verification, and interactive decision-making, produces more interpretable human-like trajectories, and on HotpotQA and Fever helps overcome hallucination and error propagation prevalent in chain-of-thought reasoning by interacting with a simple Wikipedia API." ([[Evergreen Notes/interleaved-reasoning-and-acting-ground-steps-in-external-sources|Interleaved reasoning and acting ground steps in external sources]])
+- evaluated on [[Entities/Dataset/hotpotqa|HotpotQA]] — "In "ReAct: Synergizing Reasoning and Acting in Language Models," this interleaving improves over strong baselines across question answering, fact verification, and interactive decision-making, produces more interpretable human-like trajectories, and on HotpotQA and Fever helps overcome hallucination and error propagation prevalent in chain-of-thought reasoning by interacting with a simple Wikipedia API." ([[Evergreen Notes/interleaved-reasoning-and-acting-ground-steps-in-external-sources|Interleaved reasoning and acting ground steps in external sources]])
 - evaluated on [[Entities/Dataset/jitvul|JitVul]] — "In the JitVul pairwise vulnerability benchmark, ReAct agents that reason, pull callers/callees, and observe beat plain LLMs" ([[Evergreen Notes/adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination|Adaptive interleaved retrieval beats static CoT on context-dependent discrimination]])
+- improves on [[Entities/Method/chain-of-thought-reasoning|chain-of-thought reasoning]] — "In "ReAct: Synergizing Reasoning and Acting in Language Models," this interleaving improves over strong baselines across question answering, fact verification, and interactive decision-making, produces more interpretable human-like trajectories, and on HotpotQA and Fever helps overcome hallucination and error propagation prevalent in chain-of-thought reasoning by interacting with a simple Wikipedia API." ([[Evergreen Notes/interleaved-reasoning-and-acting-ground-steps-in-external-sources|Interleaved reasoning and acting ground steps in external sources]])
 - measured by [[Entities/Metric/pairwise-accuracy|Pairwise accuracy]] — "ReAct agents that reason, pull callers/callees, and observe beat plain LLMs and dependency-augmented LLMs on pairwise accuracy" ([[Evergreen Notes/adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination|Adaptive interleaved retrieval beats static CoT on context-dependent discrimination]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

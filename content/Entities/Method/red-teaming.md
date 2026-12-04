@@ -2,6 +2,8 @@
 title: "red-teaming"
 ---
 
+Red-teaming is the practice of probing infrastructure with frontier-model agent teams to find microVM escapes, paths to the live internet and cross-boundary data-exchange channels.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

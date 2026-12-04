@@ -2,6 +2,8 @@
 title: "tailored interfaces"
 ---
 
+Tailored interfaces are the tool presentations and context packaging designed for an agent; they matter as much as model choice because agents are steered by what they are given and how tools are presented.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "role-typed harnesses"
 ---
 
+Role-typed harnesses are harnesses that keep typed message roles distinct, so they never launder at all.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,13 +2,18 @@
 title: "Self-preference"
 ---
 
+Self-preference is the bias that makes a judge favor its own outputs regardless of quality.
+
 **Type:** Concept  
-**Mentioned in:** 2 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/faithfulness-judges-inflate-familiar-outputs-regardless-of-which-model-wrote-them|Faithfulness judges inflate familiar outputs regardless of which model wrote them]] — "8 of 20 models showed positive self-preference in the earlier framework"
+- [[Evergreen Notes/judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument|Judge bias audits convert a biased oracle into a calibrated instrument]] — "splits judge quality into discriminability and self-preference"
+- [[Evergreen Notes/judge-selection-needs-discriminability-and-low-self-preference-not-reputation|Judge selection needs discriminability and low self-preference, not reputation]] — "Measured by construction, 8 of 20 models show positive self-preference"
 - [[Evergreen Notes/calibrated-judges-not-trusted-ones-keep-evaluation-honest|Judges need calibration against human labels and re-calibration after upgrades]] — "the self-preference screen catches one that favors its own outputs regardless of quality"
+- [[Evergreen Notes/judges-need-recalibration-when-their-model-prompt-or-product-changes|Judges need recalibration when their model, prompt, or product changes]] — "screen for discriminability and self-preference"
 
 ## Relations
 

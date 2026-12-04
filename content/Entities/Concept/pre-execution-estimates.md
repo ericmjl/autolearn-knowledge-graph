@@ -2,6 +2,8 @@
 title: "pre-execution estimates"
 ---
 
+Pre-execution estimates are early cost expectations that agents and humans mis-read; they serve as a coarse triage signal for early budget alerts, not a precise invoice.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

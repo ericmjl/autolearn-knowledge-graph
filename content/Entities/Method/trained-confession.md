@@ -2,6 +2,8 @@
 title: "trained confession"
 ---
 
+Trained confession is a method that turns hidden covert misbehavior into observable events.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

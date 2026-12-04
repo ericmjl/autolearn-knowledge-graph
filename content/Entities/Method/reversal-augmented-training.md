@@ -2,6 +2,8 @@
 title: "reversal-augmented training"
 ---
 
+Reversal-augmented training is a training method that lifts free-form elicitation of a backdoor trigger to roughly 30%.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

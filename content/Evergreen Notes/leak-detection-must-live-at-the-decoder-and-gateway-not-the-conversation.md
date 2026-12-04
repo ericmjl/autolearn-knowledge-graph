@@ -30,3 +30,9 @@ In practice this means treating encrypted reasoning as one threat surface across
 ## How it relates
 
 - Extends [[server-side-binding-controls-close-replayable-encrypted-reasoning|Binding and fingerprinting together close replayable reasoning attacks]]: Note A builds on Note B’s binding/fingerprinting defense and adds a new scope: decoder-side, gateway-level, and public-trace leak surfaces beyond the conversation.
+
+## Entities mentioned
+
+- [[Entities/Tool/claude-haiku-4.5|Claude Haiku 4.5]] (Tool)
+- [[Entities/Tool/gpt-5.6-luna|GPT-5.6 Luna]] (Tool)
+- [[Entities/Tool/opus-4.7|Opus 4.7]] (Tool)

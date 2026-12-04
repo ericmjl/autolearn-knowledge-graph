@@ -2,6 +2,8 @@
 title: "reliability tail"
 ---
 
+A reliability tail is the extra check, alongside a protocol stress-test, that held-out harness gains need so gains are not hidden in the protocol or rewarded for occasional strong harnesses.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

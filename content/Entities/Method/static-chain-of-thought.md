@@ -2,6 +2,8 @@
 title: "static chain-of-thought"
 ---
 
+Static chain-of-thought is a reasoning pattern that adaptive interleaving of reasoning and retrieval beats on tasks demanding iterative, context-dependent discrimination.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

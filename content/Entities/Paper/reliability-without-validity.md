@@ -2,6 +2,8 @@
 title: "Reliability without Validity"
 ---
 
+Reliability without Validity is a systematic, large-scale evaluation of LLM-as-a-Judge models across agreement, consistency, and bias.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

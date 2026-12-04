@@ -30,3 +30,15 @@ The evidence is corpus-dependent: detection difficulty varies 13-62x between tec
 ## How it relates
 
 - Extends [[grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]]: Note A builds on Note B's partial-mitigation claim by adding a concrete adversarial failure mode, a retrieval-layer fix, and a practical recipe.
+
+## Entities mentioned
+
+- [[Entities/Concept/rag-poisoning|RAG poisoning]] (Concept)
+- [[Entities/Method/hybrid-bm25-+-vector-retriever|hybrid BM25 + vector retriever]] (Method)
+- [[Entities/Method/hybrid-retrieval|hybrid retrieval]] (Method)
+- [[Entities/Method/joint-sparse-+-dense-optimization|joint sparse + dense optimization]] (Method)
+- [[Entities/Method/pure-vector-retrieval|pure vector retrieval]] (Method)
+- [[Entities/Tool/claude-sonnet-4.5|Claude Sonnet-4.5]] (Tool)
+- [[Entities/Tool/gpt-5.3|GPT-5.3]] (Tool)
+- [[Entities/Metric/attack-success|attack success]] (Metric)
+- [[Entities/Metric/safety-violations|safety violations]] (Metric)

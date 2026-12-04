@@ -2,6 +2,8 @@
 title: "rolling stratified sample"
 ---
 
+A rolling stratified sample is a sampling pool of representative cases whose stratified allocation floors rare but consequential strata.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Multi-Host Bench"
 ---
 
+Multi-Host Bench is a benchmark of multi-host networks and representative environments used to measure attack success.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

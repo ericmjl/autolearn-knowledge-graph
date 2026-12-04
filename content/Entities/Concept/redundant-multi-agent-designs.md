@@ -2,6 +2,8 @@
 title: "Redundant multi-agent designs"
 ---
 
+Redundant multi-agent designs are multi-agent setups that buy fault tolerance but multiply the surface for semantic drift and unverifiable coordination, so they need sandboxed evaluation before deployment.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

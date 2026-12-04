@@ -2,6 +2,8 @@
 title: "single-shot QA check"
 ---
 
+A single-shot QA check anchors a response to the documents retrieved for that one turn.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

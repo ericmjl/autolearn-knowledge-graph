@@ -2,6 +2,8 @@
 title: "paired clean arm"
 ---
 
+A paired clean arm is a clean comparison arm used against the live chain, scoring 0% while the live chain scores about 50%.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

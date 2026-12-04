@@ -2,6 +2,8 @@
 title: "Software agent"
 ---
 
+A Wikipedia entry that frames the organizational and cultural effects of agents, noting they can raise work contentment and self-controlled work while also carrying trust affliction, skills erosion, privacy attrition, and social detachment.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "PACE synthesis"
 ---
 
+PACE synthesis is a synthesis of nine studies and 516 unique configurations that compares multi-agent systems with sample-matched or budget-matched baselines.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

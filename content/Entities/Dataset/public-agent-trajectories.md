@@ -2,6 +2,8 @@
 title: "public agent trajectories"
 ---
 
+Public agent trajectories are a dataset of agent trajectories with decoded reasoning blocks.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

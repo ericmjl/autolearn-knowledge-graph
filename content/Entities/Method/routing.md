@@ -2,6 +2,8 @@
 title: "routing"
 ---
 
+Routing is a cost-management lever that sends routine work to cheap models and escalates hard cases.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

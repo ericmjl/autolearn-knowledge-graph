@@ -2,6 +2,8 @@
 title: "repo-level evals"
 ---
 
+Repo-level evals score whether an agent completes a pre-specified task.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "safety cases"
 ---
 
+Safety cases are the cases in which red-teaming with frontier models is made a core part.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "two-stage stack"
 ---
 
+A two-stage stack is an eval setup where capability evals and regression evals run together: low-pass capability runs measure headroom while high-pass regression suites catch backsliding.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

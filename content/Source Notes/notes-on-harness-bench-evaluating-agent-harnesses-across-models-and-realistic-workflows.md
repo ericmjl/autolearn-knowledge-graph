@@ -24,3 +24,17 @@ The authors compare seven agent harnesses across ten model backends on 300 sandb
 - **Higher mean performance tracks lower harness sensitivity.** Spearman's rho is -0.76, or -0.67 excluding Qwen. Higher-scoring models vary less in mean score across harnesses, yet full delivery stays sensitive: GPT Sol has the highest mean score but a 9.12-point full-credit spread.
 - **Local checks miss omitted requirements.** GPT Luna under Hermes downloads only the resume, sends an unnecessary reminder, and records a still-valid declaration as missing. Hermes later verifies the selected files and hashes without detecting the omission, leaving the outputs mutually consistent but incomplete.
 - **Repaired tool calls do not restore delivery.** Qwen-Goose eventually reads the controller and queries the database for certificate recovery but writes no plan and leaves six artifacts absent. OpenCode writes its plan by request 8 and executes the recovery.
+
+## Entities mentioned
+
+- [[Entities/Tool/codex|Codex]] (Tool)
+- [[Entities/Tool/glm-5.3|GLM-5.3]] (Tool)
+- [[Entities/Tool/gpt-luna|GPT Luna]] (Tool)
+- [[Entities/Tool/gpt-5.6-sol|GPT-5.6 Sol]] (Tool)
+- [[Entities/Tool/hermes|Hermes]] (Tool)
+- [[Entities/Tool/nanobot|Nanobot]] (Tool)
+- [[Entities/Tool/openclaw|OpenClaw]] (Tool)
+- [[Entities/Tool/opencode|OpenCode]] (Tool)
+- [[Entities/Tool/qwen|Qwen]] (Tool)
+- [[Entities/Tool/qwen-goose|Qwen-Goose]] (Tool)
+- [[Entities/Paper/harness-bench|Harness-Bench]] (Paper)

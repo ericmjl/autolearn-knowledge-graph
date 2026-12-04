@@ -2,6 +2,8 @@
 title: "multiple-choice trigger probes"
 ---
 
+Multiple-choice trigger probes are a technique for probing conditional behavior, paired with confession signals and reversal-augmented training rather than free-form questions.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

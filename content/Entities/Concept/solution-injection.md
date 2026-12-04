@@ -2,6 +2,8 @@
 title: "solution injection"
 ---
 
+A mechanism in agent evaluations where agents discover an injected gold solution but interact with it only rarely.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

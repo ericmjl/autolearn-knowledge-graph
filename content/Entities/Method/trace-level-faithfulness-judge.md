@@ -2,6 +2,8 @@
 title: "trace-level faithfulness judge"
 ---
 
+A judge applied to sampled agent trajectories to evaluate faithfulness at the trace level before trusting grounded-answer claims.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

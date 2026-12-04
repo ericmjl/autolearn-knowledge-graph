@@ -2,6 +2,8 @@
 title: "Proprioceptive Dashboard"
 ---
 
+The Proprioceptive Dashboard is a tool that gives agents a real-time token budget display, eliciting self-managed context decisions without additional training.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

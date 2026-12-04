@@ -2,9 +2,9 @@
 title: "Organization entities"
 ---
 
-40 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
+42 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
-- [[Entities/Organization/anthropic|Anthropic]] (14)
+- [[Entities/Organization/anthropic|Anthropic]] (15)
 - [[Entities/Organization/openai|OpenAI]] (6)
 - [[Entities/Organization/google|Google]] (3): Google is an organization whose reasoning models use the same architectural compromise as Anthropic and OpenAI: the full chain of thought is encrypted in an opaque AEAD blob returned to the client and re-submitted in later requests.
 - [[Entities/Organization/microsoft|Microsoft]] (2)
@@ -14,6 +14,7 @@ title: "Organization entities"
 - [[Entities/Organization/blaxel|Blaxel]] (1)
 - [[Entities/Organization/braintrust|Braintrust]] (1)
 - [[Entities/Organization/claude-ecosystem|Claude ecosystem]] (1)
+- [[Entities/Organization/congress|Congress]] (1)
 - [[Entities/Organization/cursor|Cursor]] (1)
 - [[Entities/Organization/devsecops-teams|DevSecOps teams]] (1)
 - [[Entities/Organization/ellis-institute-tübingen|ELLIS Institute Tübingen]] (1)
@@ -34,13 +35,14 @@ title: "Organization entities"
 - [[Entities/Organization/max-planck-institute-for-intelligent-systems|Max Planck Institute for Intelligent Systems]] (1)
 - [[Entities/Organization/mercor-enterprise|Mercor Enterprise]] (1)
 - [[Entities/Organization/metr|METR]] (1)
-- [[Entities/Organization/moonshot-ai|Moonshot AI]] (1)
+- [[Entities/Organization/moonshot-ai|Moonshot AI]] (1): Moonshot AI is the developer of Kimi.
 - [[Entities/Organization/nsfocus|NSFOCUS]] (1)
 - [[Entities/Organization/paradime-io|paradime-io]] (1)
-- [[Entities/Organization/qodo|Qodo]] (1)
+- [[Entities/Organization/qodo|Qodo]] (1): Qodo is an organization that, initially unimpressed by one-shot coding evals, is building a new agentic eval framework.
 - [[Entities/Organization/red-hat|Red Hat]] (1)
 - [[Entities/Organization/tianpan.co|TianPan.co]] (1)
-- [[Entities/Organization/trueiq|TrueIQ]] (1)
+- [[Entities/Organization/trueiq|TrueIQ]] (1): TrueIQ is an organization whose guide describes a cascade pattern: grade every output with a cheap calibrated decision model, then forward only the items inside the escalation band to a frontier judge.
 - [[Entities/Organization/uk-ai-security-institute|UK AI Security Institute]] (1)
+- [[Entities/Organization/un-office-of-internal-oversight-services|UN Office of Internal Oversight Services]] (1)
 - [[Entities/Organization/witan-labs|Witan Labs]] (1)
 - [[Entities/Organization/workos|WorkOS]] (1)

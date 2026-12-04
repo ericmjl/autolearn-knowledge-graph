@@ -2,6 +2,8 @@
 title: "protocol perturbations"
 ---
 
+Protocol perturbations are a technique that hold task semantics fixed, so a gain that evaporates under one reveals itself as protocol-bound.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

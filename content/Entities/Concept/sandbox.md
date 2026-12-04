@@ -2,6 +2,8 @@
 title: "sandbox"
 ---
 
+A sandbox is a containment boundary for unattended agents that bounds the blast radius.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

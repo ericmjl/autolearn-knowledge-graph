@@ -2,6 +2,8 @@
 title: "sparse activation"
 ---
 
+Sparse activation is a selection mechanism that activates only trees whose nodes produce valid outputs.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

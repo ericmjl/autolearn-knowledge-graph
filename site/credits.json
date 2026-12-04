@@ -1532,6 +1532,13 @@
   "publication": "Wikipedia",
   "date": "2004-01-14"
  },
+ "specification-gaming-the-flip-side-of-ai-ingenuity": {
+  "title": "Specification gaming: the flip side of AI ingenuity",
+  "url": "https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
+  "authors": "Victoria Krakovna, Jonathan Uesato, Vladimir Mikulik, Matthew Rahtz, Tom Everitt, Ramana Kumar, Zac Kenton, Jan Leike, Shane Legg, Zachary Kenton",
+  "publication": "Google DeepMind",
+  "date": "2020-04-21"
+ },
  "standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision": {
   "title": "Standard RAG vs. Agentic RAG: Moving Retrieval From Pipeline Stage to Runtime Decision",
   "url": "https://dev.to/shakti_mishra_308e9f36b5d/standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision-2e1d",

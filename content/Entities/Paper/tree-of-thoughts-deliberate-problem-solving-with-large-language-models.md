@@ -2,6 +2,8 @@
 title: "Tree of Thoughts: Deliberate Problem Solving with Large Language Models"
 ---
 
+Tree of Thoughts: Deliberate Problem Solving with Large Language Models is a paper showing that standard token-level left-to-right decoding falls short for tasks needing exploration, strategic lookahead, or pivotal early decisions, and that ToT lets models self-evaluate choices, look ahead, and backtrack.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

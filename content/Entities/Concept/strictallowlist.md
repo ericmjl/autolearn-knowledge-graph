@@ -2,6 +2,8 @@
 title: "strictAllowlist"
 ---
 
+strictAllowlist is a Claude Code setting read only from user or managed settings; a hardening block committed to a repository produces a silent no-op.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

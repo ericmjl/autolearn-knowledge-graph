@@ -2,6 +2,8 @@
 title: "Snowflake Cortex"
 ---
 
+Snowflake Cortex is a warehouse-native AI function.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

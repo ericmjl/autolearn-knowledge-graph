@@ -2,6 +2,8 @@
 title: "offline, indexed-and-cached web world"
 ---
 
+An offline, indexed-and-cached web world is a training and evaluation environment with no live internet access, with the live internet outside the security boundary.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

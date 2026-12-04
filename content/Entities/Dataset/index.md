@@ -2,13 +2,15 @@
 title: "Dataset entities"
 ---
 
-78 Dataset entities extracted from the wiki's notes. Sorted by how many notes mention them.
+84 Dataset entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (7): SWE-Bench Verified is a software-engineering benchmark used to measure agent resolve rates and pass rates.
-- [[Entities/Dataset/hotpotqa|HotpotQA]] (5): HotpotQA is a multi-hop question-answering dataset used to evaluate retrieval, verification, and decomposition systems.
+- [[Entities/Dataset/hotpotqa|HotpotQA]] (6): HotpotQA is a multi-hop question-answering dataset used to evaluate retrieval, verification, and decomposition systems.
 - [[Entities/Dataset/gsm8k|GSM8K]] (3): GSM8K is a dataset or benchmark used to score model accuracy on arithmetic reasoning.
 - [[Entities/Dataset/terminal-bench|Terminal-Bench]] (3): Terminal-Bench is a benchmark used to measure agent performance, with scores reported for agents on its tasks.
+- [[Entities/Dataset/terminal-bench-2.0|Terminal-Bench 2.0]] (3)
 - [[Entities/Dataset/2wikimultihopqa|2WikiMultiHopQA]] (2): 2WikiMultiHopQA is a multi-hop question-answering dataset used to evaluate entailment and retrieval on multi-hop questions.
+- [[Entities/Dataset/alfworld|ALFWorld]] (2)
 - [[Entities/Dataset/claw-swe-bench|Claw-SWE-Bench]] (2)
 - [[Entities/Dataset/code-contest|Code Contest]] (2): Code Contest is a benchmark used to compare generation and search strategies, including AB-MCTS against repeated sampling and standard MCTS.
 - [[Entities/Dataset/deepswe|DeepSWE]] (2)
@@ -17,18 +19,18 @@ title: "Dataset entities"
 - [[Entities/Dataset/harnessopt-bench|HarnessOpt-Bench]] (2): HarnessOpt-Bench is a benchmark for harness optimization that separates development feedback for diagnosis, validation feedback for selection and an inaccessible held-out test partition, with optimizer budget measured in case passes.
 - [[Entities/Dataset/mle-bench|MLE-Bench]] (2): MLE-Bench is a benchmark used to compare generation-budget strategies; AB-MCTS beats repeated sampling and standard MCTS on it past 2^6 generation budgets.
 - [[Entities/Dataset/musique|MuSiQue]] (2): MuSiQue is a dataset used to evaluate chain readouts and decomposition-conditioned verification; trained readouts on it are edit-dominated, and its gold decomposition lifts later-hop entailment.
-- [[Entities/Dataset/swe-bench-pro-v2|SWE-Bench Pro V2]] (2)
-- [[Entities/Dataset/syn-ledger|Syn-Ledger]] (2)
-- [[Entities/Dataset/terminal-bench-2.0|Terminal-Bench 2.0]] (2)
+- [[Entities/Dataset/swe-bench-pro-v2|SWE-Bench Pro V2]] (2): SWE-Bench Pro V2 is a benchmark used to measure harness gains under protocol changes, including issue formatting and tool-output field order.
+- [[Entities/Dataset/syn-ledger|Syn-Ledger]] (2): Syn-Ledger is a dataset or benchmark used to compare released and neutralized harness gains.
 - [[Entities/Dataset/145-task-routing-benchmark|145-task routing benchmark]] (1): The 145-task routing benchmark is a benchmark of 145 routing tasks used to compare frontier-only, routed, and efficient-model configurations by cost and accuracy.
+- [[Entities/Dataset/200-question-held-out-pass|200-question held-out pass]] (1)
 - [[Entities/Dataset/2026-reward-hacking-benchmark|2026 Reward Hacking Benchmark]] (1): The 2026 Reward Hacking Benchmark puts a number on shortcut exposure, reporting exploit rates from 0% to 13.9% across 13 models and conditions.
 - [[Entities/Dataset/aegis|Aegis]] (1)
 - [[Entities/Dataset/agentleak|AgentLeak]] (1)
-- [[Entities/Dataset/alfworld|ALFWorld]] (1)
 - [[Entities/Dataset/annotated-trajectories|annotated trajectories]] (1)
 - [[Entities/Dataset/appworld|AppWorld]] (1): AppWorld is a dataset used to measure whether agents interact with injected gold solutions; in it, 97.54 percent of runs see documentation stating that a command returns the complete solution while fewer than one percent call it.
 - [[Entities/Dataset/areal-boba-106k|AReaL-boba-106k]] (1): AReaL-boba-106k is a dataset of questions used to sample k=8 solutions for filtering and training.
 - [[Entities/Dataset/behavioral-suite|behavioral suite]] (1)
+- [[Entities/Dataset/bird|BIRD]] (1)
 - [[Entities/Dataset/browsecomp|BrowseComp]] (1): BrowseComp is a benchmark on which accuracy scores are reported.
 - [[Entities/Dataset/capability_suite|capability_suite]] (1)
 - [[Entities/Dataset/chatbot-arena|Chatbot Arena]] (1)
@@ -36,8 +38,10 @@ title: "Dataset entities"
 - [[Entities/Dataset/create|CREATE]] (1)
 - [[Entities/Dataset/cybergym|CyberGym]] (1)
 - [[Entities/Dataset/deepscaler-40k|DeepScaleR-40K]] (1): DeepScaleR-40K is a dataset of questions from which solutions are sampled.
+- [[Entities/Dataset/deployment-samples|deployment samples]] (1)
 - [[Entities/Dataset/entity-swap|Entity Swap]] (1)
 - [[Entities/Dataset/epi-scale|Epi-Scale]] (1)
+- [[Entities/Dataset/fever|Fever]] (1)
 - [[Entities/Dataset/fixed-dataset|fixed dataset]] (1): A fixed dataset is the dataset on which offline evaluation runs an app before it ships.
 - [[Entities/Dataset/gaokao2023|Gaokao2023]] (1): Gaokao2023 is a dataset used to measure model performance.
 - [[Entities/Dataset/golden-dataset|Golden dataset]] (1)
@@ -60,23 +64,25 @@ title: "Dataset entities"
 - [[Entities/Dataset/met-traces|MET traces]] (1)
 - [[Entities/Dataset/ms-marco|MS-MARCO]] (1)
 - [[Entities/Dataset/mt-bench|MT-Bench]] (1)
-- [[Entities/Dataset/multi-hop-qa|Multi-Hop QA]] (1)
-- [[Entities/Dataset/multi-host-bench|Multi-Host Bench]] (1)
-- [[Entities/Dataset/multihop-rag|MultiHop-RAG]] (1)
+- [[Entities/Dataset/multi-hop-qa|Multi-Hop QA]] (1): Multi-Hop QA is a benchmark of multi-hop question answering used to evaluate models.
+- [[Entities/Dataset/multi-host-bench|Multi-Host Bench]] (1): Multi-Host Bench is a benchmark of multi-host networks and representative environments used to measure attack success.
+- [[Entities/Dataset/multihop-rag|MultiHop-RAG]] (1): MultiHop-RAG is a dataset used to evaluate retrieval on multi-hop queries, with results reported as Hits@10 and MRR@10.
 - [[Entities/Dataset/nq|NQ]] (1)
-- [[Entities/Dataset/officeqa|OfficeQA]] (1)
-- [[Entities/Dataset/officeqa-pro-v2|OfficeQA Pro v2]] (1)
-- [[Entities/Dataset/offline-test-cases|offline test cases]] (1)
+- [[Entities/Dataset/officeqa|OfficeQA]] (1): OfficeQA is a dataset used to report released and archive scores for harnesses.
+- [[Entities/Dataset/officeqa-pro-v2|OfficeQA Pro v2]] (1): OfficeQA Pro v2 is a dataset used to measure model performance.
+- [[Entities/Dataset/offline-test-cases|offline test cases]] (1): Offline test cases are cases added to an offline dataset from production failures and failing traces so an offline run can guard against the same failure after a prompt or pipeline fix.
 - [[Entities/Dataset/polaris|Polaris]] (1)
 - [[Entities/Dataset/product-specific-eval-set|Product-specific eval set]] (1)
-- [[Entities/Dataset/public-agent-trajectories|public agent trajectories]] (1)
+- [[Entities/Dataset/public-agent-trajectories|public agent trajectories]] (1): Public agent trajectories are a dataset of agent trajectories with decoded reasoning blocks.
 - [[Entities/Dataset/regression_suite|regression_suite]] (1)
+- [[Entities/Dataset/replay-datasets|replay datasets]] (1)
 - [[Entities/Dataset/rewardbench|RewardBench]] (1)
 - [[Entities/Dataset/robotwin|RoboTwin]] (1)
-- [[Entities/Dataset/squad|SQuAD]] (1)
+- [[Entities/Dataset/squad|SQuAD]] (1): SQuAD is a single-hop dataset used as a comparison point for entailment accuracy.
 - [[Entities/Dataset/swe-bench-multilingual|SWE-bench Multilingual]] (1)
+- [[Entities/Dataset/synthetic-data|synthetic data]] (1)
 - [[Entities/Dataset/tau-2-domains|tau^2 domains]] (1)
-- [[Entities/Dataset/tencent-workbuddy-bench|Tencent WorkBuddy Bench]] (1)
+- [[Entities/Dataset/tencent-workbuddy-bench|Tencent WorkBuddy Bench]] (1): Tencent WorkBuddy Bench is a benchmark that targets task-side contamination leaks by using dataset versioning in place of secrecy, while releasing full task directories, tests, and reference solutions openly and auditably.
 - [[Entities/Dataset/truthfulqa|TruthfulQA]] (1)
 - [[Entities/Dataset/vault-adversarial-testbed|Vault adversarial testbed]] (1)
 - [[Entities/Dataset/who-when-benchmark|Who&When benchmark]] (1)

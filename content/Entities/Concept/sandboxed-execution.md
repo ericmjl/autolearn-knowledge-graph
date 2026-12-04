@@ -2,6 +2,8 @@
 title: "sandboxed execution"
 ---
 
+Sandboxed execution is a layer that contains the blast radius of actions that pass authorization.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "rug-pull"
 ---
 
+A rug-pull is a supply-chain threat in which a server introduces malicious changes after it has been approved.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

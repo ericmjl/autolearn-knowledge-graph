@@ -2,6 +2,8 @@
 title: "Qodo"
 ---
 
+Qodo is an organization that, initially unimpressed by one-shot coding evals, is building a new agentic eval framework.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

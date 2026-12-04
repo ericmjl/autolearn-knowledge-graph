@@ -2,6 +2,8 @@
 title: "OAP"
 ---
 
+OAP is an open specification and reference implementation that intercepts tool calls synchronously in a before_tool_call hook, evaluates them against declarative policy against a signed passport, and produces a cryptographically signed audit record.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

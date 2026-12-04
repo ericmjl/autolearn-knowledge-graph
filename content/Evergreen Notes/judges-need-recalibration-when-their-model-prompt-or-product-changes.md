@@ -30,3 +30,13 @@ Provision human-labeled samples, gate on the before and after delta, re-run cali
 ## How it relates
 
 - Extends [[calibrated-judges-not-trusted-ones-keep-evaluation-honest|Judges need calibration against human labels and re-calibration after upgrades]]: Note A builds on Note B's calibration/re-calibration loop and adds a broader trigger set: model, prompt, or product changes and drift alerts, not just upgrades.
+
+## Entities mentioned
+
+- [[Entities/Concept/discriminability|Discriminability]] (Concept)
+- [[Entities/Concept/human-labels|Human labels]] (Concept)
+- [[Entities/Concept/self-preference|Self-preference]] (Concept)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/recalibration|recalibration]] (Method)
+- [[Entities/Tool/gpt-4o-mini|GPT-4o-mini]] (Tool)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)

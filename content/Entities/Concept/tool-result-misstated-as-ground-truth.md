@@ -2,6 +2,8 @@
 title: "tool result misstated as ground truth"
 ---
 
+A failure mode where a tool result is misstated as ground truth.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

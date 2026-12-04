@@ -2,6 +2,8 @@
 title: "trajectory-monitoring"
 ---
 
+Trajectory-monitoring is a method that detects presence well in long rollouts but localizes it poorly.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

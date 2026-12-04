@@ -2,6 +2,8 @@
 title: "total token usage"
 ---
 
+Total token usage is the total number of tokens used, compared across compression strategies.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

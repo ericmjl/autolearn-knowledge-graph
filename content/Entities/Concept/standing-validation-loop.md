@@ -2,6 +2,8 @@
 title: "standing validation loop"
 ---
 
+A standing validation loop is a recurring set of checks for a judge or model, not a one-time calibration, run when the model, prompt or retrieved-document distribution changes.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

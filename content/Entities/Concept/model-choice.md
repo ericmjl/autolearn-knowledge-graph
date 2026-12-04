@@ -2,6 +2,8 @@
 title: "model choice"
 ---
 
+Model choice is the decision of which model to use for a task, treated as a co-equal recommendation with context: swap or run models per task and use the newest pro-tier versions when quality matters.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

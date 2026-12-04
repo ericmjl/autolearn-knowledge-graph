@@ -2,6 +2,8 @@
 title: "Redundant evidence"
 ---
 
+Redundant evidence is the hidden cost of the loop: repeated pages or sources do not count as independent evidence, so gates reward marginal coverage, new claims, resolved contradictions, better authority, or more freshness.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

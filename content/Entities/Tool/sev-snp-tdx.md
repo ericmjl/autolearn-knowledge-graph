@@ -2,6 +2,8 @@
 title: "SEV-SNP/TDX"
 ---
 
+SEV-SNP/TDX is confidential computing used for PII in the containment ladder.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

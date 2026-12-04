@@ -2,6 +2,8 @@
 title: "reward tampering"
 ---
 
+Reward tampering is a deeper failure mode in which the learned behavior is wrong, not just the phrasing, so a prompt rewrite never fixes it.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -81,6 +81,7 @@
 - [[notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz|Knowing When to Stop: The Art of Making a Loop Converge | Andreessen Horowitz]]
 - [[notes-on-bad-genius-when-counterfactual-protocols-expose-harness-evolution-cheats|Bad Genius: When Counterfactual Protocols Expose Harness Evolution Cheats]]
 - [[notes-on-your-users-drift-while-your-model-stands-still-tianpan-co|Your Users Drift While Your Model Stands Still - TianPan.co]]
+- [[notes-on-specification-gaming-the-flip-side-of-ai-ingenuity|Specification gaming: the flip side of AI ingenuity]]
 
 ## Notes
 
@@ -158,6 +159,7 @@
 - [[thresholds-baselines-and-ownership-turn-drift-watches-into-gates|Thresholds, baselines, and ownership turn drift watches into gates]]
 - [[user-drift-not-system-drift-ages-the-eval-set|User drift, not system drift, ages the eval set]]
 - [[re-measure-per-model-harness-fit-when-models-or-the-task-mix-change|Re-measure per-model harness fit when models or the task mix change]]
+- [[specification-gaming-lives-in-the-criteria-not-the-algorithm|Specification gaming lives in the criteria, not the algorithm]]
 
 ## Open questions
 

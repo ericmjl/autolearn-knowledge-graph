@@ -2,6 +2,8 @@
 title: "residual stream"
 ---
 
+The residual stream is the representation in which hacking appears as a coherent direction, read token by token by activation probes.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Regression economics"
 ---
 
+Regression economics is the mechanism behind net change, where net change equals (1-p0) times recovery minus p0 times regression.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

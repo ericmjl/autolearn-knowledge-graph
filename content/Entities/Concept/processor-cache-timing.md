@@ -2,6 +2,8 @@
 title: "processor cache timing"
 ---
 
+Processor cache timing is a side-channel way for agents to communicate across isolation boundaries without a network connection.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

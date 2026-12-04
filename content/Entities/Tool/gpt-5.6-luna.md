@@ -6,11 +6,12 @@ GPT-5.6 Luna is a weak model in the GPT family used as a decoder for strong mode
 
 **Type:** Tool  
 **Also called:** GPT-6 Luna  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/fine-tuned-decision-models-improve-request-screening-not-answer-grading|Fine-tuned decision models improve request screening, not answer grading]] — "while GPT-6 Luna standard API scores 78.1% for more than $0.90"
+- [[Evergreen Notes/leak-detection-must-live-at-the-decoder-and-gateway-not-the-conversation|Leak detection must live at the decoder and gateway, not the conversation]] — "a weaker sibling (Claude Haiku 4.5, GPT-5.6 Luna, Gemini Robotics 1.6) is then coerced to transcribe the injected trace verbatim"
 - [[Source Notes/notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen|Notes on: AI Security Incident Case: Encrypted Reasoning Blocks of Proprietary LLMs Can Be Stolen via Cross-Model Replay - NSFOCUS]] — "GPT-5.6 Luna in the GPT family"
 
 ## Relations

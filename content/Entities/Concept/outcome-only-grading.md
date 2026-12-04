@@ -2,6 +2,8 @@
 title: "Outcome-only grading"
 ---
 
+Outcome-only grading is a grading approach that scores only the final outcome; it is too coarse on its own.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

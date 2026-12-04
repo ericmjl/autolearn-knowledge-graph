@@ -2,6 +2,8 @@
 title: "MultiHop-RAG"
 ---
 
+MultiHop-RAG is a dataset used to evaluate retrieval on multi-hop queries, with results reported as Hits@10 and MRR@10.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

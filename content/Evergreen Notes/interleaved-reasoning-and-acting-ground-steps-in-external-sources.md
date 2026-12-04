@@ -30,3 +30,18 @@ In "ReAct: Synergizing Reasoning and Acting in Language Models," this interleavi
 
 - Extended by [[adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination|Adaptive interleaved retrieval beats static CoT on context-dependent discrimination]]: Note A explicitly builds on Note B's ReAct/external-grounding evidence and adds a new setting/scope: current strong models on a context-dependent task.
 - Extended by [[software-agents-are-autonomous-goal-directed-entities-acting-on-their-environment|Software agents are autonomous goal-directed entities acting on their environment]]: A builds on B's external-grounding mechanism and adds the loop/freshness design stance for autonomous agents.
+
+## Entities mentioned
+
+- [[Entities/Concept/external-grounding|external grounding]] (Concept)
+- [[Entities/Concept/hallucination|hallucination]] (Concept)
+- [[Entities/Concept/provenance|provenance]] (Concept)
+- [[Entities/Method/chain-of-thought-reasoning|chain-of-thought reasoning]] (Method)
+- [[Entities/Method/neural-retriever|neural retriever]] (Method)
+- [[Entities/Method/react|ReAct]] (Method)
+- [[Entities/Method/retrieval-augmented-generation|Retrieval-augmented generation]] (Method)
+- [[Entities/Tool/dense-wikipedia-index|dense Wikipedia index]] (Tool)
+- [[Entities/Tool/wikipedia-api|Wikipedia API]] (Tool)
+- [[Entities/Dataset/alfworld|ALFWorld]] (Dataset)
+- [[Entities/Dataset/fever|Fever]] (Dataset)
+- [[Entities/Dataset/hotpotqa|HotpotQA]] (Dataset)

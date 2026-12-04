@@ -41,4 +41,15 @@ Instrument the handoff contract, per-agent latency and cost, confidence, and tra
 
 ## Entities mentioned
 
+- [[Entities/Concept/cheap-primary|cheap primary]] (Concept)
+- [[Entities/Concept/high-level-trace-patterns|high-level trace patterns]] (Concept)
+- [[Entities/Concept/independent-scratchpads|independent scratchpads]] (Concept)
+- [[Entities/Concept/raw-transcripts|raw transcripts]] (Concept)
+- [[Entities/Concept/specialists|specialists]] (Concept)
+- [[Entities/Concept/typed-payload|typed payload]] (Concept)
+- [[Entities/Method/confidence-routed-fallback|confidence-routed fallback]] (Method)
+- [[Entities/Method/structured-baton-pass-contract|structured baton-pass contract]] (Method)
+- [[Entities/Method/subagents|subagents]] (Method)
+- [[Entities/Method/supervisor-with-specialists|supervisor-with-specialists]] (Method)
+- [[Entities/Tool/langgraph|LangGraph]] (Tool)
 - [[Entities/Organization/anthropic|Anthropic]] (Organization)

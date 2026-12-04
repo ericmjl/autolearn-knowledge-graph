@@ -2,6 +2,8 @@
 title: "satisfied-but-failed rate"
 ---
 
+The satisfied-but-failed rate is a metric paired with human-validated satisfaction in a gate; a high rate means the holdout can look clean while the judge certifies the wrong construct.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

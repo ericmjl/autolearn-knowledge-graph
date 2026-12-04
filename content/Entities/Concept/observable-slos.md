@@ -2,6 +2,8 @@
 title: "observable SLOs"
 ---
 
+Observable SLOs are latency, denial-rate, teardown, and audit-availability targets that pause automation when governance degrades.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

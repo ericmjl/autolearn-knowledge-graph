@@ -36,3 +36,15 @@ Do this before trusting any multi-agent system: keep the oversight authority sep
 ## Referenced by
 
 - Extended by [[independent-verification-beats-shared-visibility-for-agent-quality|Independent verification beats shared visibility for agent quality]]: Note A builds on Note B’s separation-of-oversight claim and adds a concrete mechanism, metrics, and empirical results.
+
+## Entities mentioned
+
+- [[Entities/Concept/agent-oversight|agent oversight]] (Concept)
+- [[Entities/Concept/governance-oversight|governance oversight]] (Concept)
+- [[Entities/Concept/independent-oversight-roles|independent oversight roles]] (Concept)
+- [[Entities/Concept/independent-scratchpads|independent scratchpads]] (Concept)
+- [[Entities/Concept/shared-context|shared context]] (Concept)
+- [[Entities/Concept/shared-scratchpad|shared scratchpad]] (Concept)
+- [[Entities/Concept/shared-visibility|shared visibility]] (Concept)
+- [[Entities/Organization/congress|Congress]] (Organization)
+- [[Entities/Organization/un-office-of-internal-oversight-services|UN Office of Internal Oversight Services]] (Organization)

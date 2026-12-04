@@ -2,6 +2,8 @@
 title: "preference"
 ---
 
+Preference is a percentage measure reported for a comparison between two approaches.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

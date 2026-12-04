@@ -2,6 +2,8 @@
 title: "OpenAI /responses/compact"
 ---
 
+OpenAI /responses/compact is a provider-native compaction API that keeps opaque state the server cannot inspect and that a client can replay from any prior request.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -3,10 +3,11 @@ title: "judge calibration"
 ---
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
+- [[Evergreen Notes/judge-calibration-re-baselines-on-judge-change-task-mix-shift-or-slice-failure|Judge calibration re-baselines on judge change, task-mix shift, or slice failure]] — "Judge calibration re-baselines on judge change, task-mix shift, or slice failure, not on a calendar."
 - [[Source Notes/notes-on-llm-agent-evals-graders-metrics-and-release-gates|Notes on: LLM Agent Evals: Graders, Metrics, and Release Gates]] — "judge calibration (agreement >= 0.8, verified within 30 days)"
 
 ## Relations

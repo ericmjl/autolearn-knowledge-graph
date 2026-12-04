@@ -2,6 +2,8 @@
 title: "perception gaps"
 ---
 
+Perception gaps are mismatches between what people believe and what is true, hiding the actual effect of AI in casual self-report.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

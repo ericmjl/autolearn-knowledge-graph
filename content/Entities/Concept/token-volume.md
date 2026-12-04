@@ -2,6 +2,8 @@
 title: "token volume"
 ---
 
+Token volume is the per-token measure of agentic spend that should not be managed as the primary number; spend should be managed as cost per accepted unit of work.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "re-audit on triggers"
 ---
 
+Re-audit on triggers is a cadence for re-auditing when triggers occur, such as judge or simulator change, candidate-pool shift, or a near-equal candidate set, rather than on a calendar.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

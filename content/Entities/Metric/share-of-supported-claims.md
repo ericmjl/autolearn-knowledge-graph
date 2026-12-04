@@ -2,6 +2,8 @@
 title: "share of supported claims"
 ---
 
+Share of supported claims is the score for an answer, computed as the fraction of atomic factual claims labeled supported by the retrieved context.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

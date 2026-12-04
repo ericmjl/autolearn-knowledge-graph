@@ -2,6 +2,8 @@
 title: "Skill loss"
 ---
 
+Skill loss is the decline in a learner's ability that grows as successful AI-assisted tasks increase delegation and reduce the skill available for the next independent task.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

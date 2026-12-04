@@ -2,8 +2,9 @@
 title: "Paper entities"
 ---
 
-47 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
+49 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
+- [[Entities/Paper/harness-bench|Harness-Bench]] (2)
 - [[Entities/Paper/2017-ndss-paper|2017 NDSS paper]] (1): A 2017 NDSS paper is a paper that built a cache covert channel between two Amazon EC2 VMs fast enough to carry SSH.
 - [[Entities/Paper/2026-agent-drift-paper|2026 Agent Drift paper]] (1)
 - [[Entities/Paper/agent-drift|Agent Drift]] (1)
@@ -17,6 +18,7 @@ title: "Paper entities"
 - [[Entities/Paper/august-10-2026-paper|August 10, 2026 paper]] (1): A paper by MATS Research, ELLIS Institute Tübingen, and the Max Planck Institute for Intelligent Systems showing that Anthropic, OpenAI and Google use the same architectural compromise for reasoning models: the full chain of thought is encrypted in an opaque AEAD blob.
 - [[Entities/Paper/authchain|AuthChain]] (1)
 - [[Entities/Paper/before-the-tool-call-deterministic-pre-action-authorization-for-autonomous-ai-agents|Before the Tool Call: Deterministic Pre-Action Authorization for Autonomous AI Agents]] (1)
+- [[Entities/Paper/building-trust-in-ai-agents|Building trust in AI agents]] (1)
 - [[Entities/Paper/camel|CaMeL]] (1)
 - [[Entities/Paper/chain-of-thought-prompting-elicits-reasoning-in-large-language-models|Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)]] (1): Chain-of-Thought Prompting Elicits Reasoning in Large Language Models is a paper showing that generating a chain of thought significantly improves large language models on arithmetic, commonsense, and symbolic reasoning, with reasoning emerging naturally in sufficiently large models and strong GSM8K results.
 - [[Entities/Paper/codeagent|CodeAgent]] (1): CodeAgent is a paper that reports nine leading LLMs show declining performance on repo-level tasks compared with simpler standalone-code settings.
@@ -29,23 +31,23 @@ title: "Paper entities"
 - [[Entities/Paper/metr-and-redwood-investigation|METR and Redwood investigation]] (1)
 - [[Entities/Paper/metr-trial|METR trial]] (1)
 - [[Entities/Paper/model-routing-as-an-eval-problem|Model Routing as an Eval Problem]] (1)
-- [[Entities/Paper/october-2026-report|October 2026 report]] (1)
+- [[Entities/Paper/october-2026-report|October 2026 report]] (1): The October 2026 report is Anthropic's report that groups its unintended-action cases by the task, not the model.
 - [[Entities/Paper/openrouter-guide|OpenRouter guide]] (1)
 - [[Entities/Paper/owasp-cheat-sheet|OWASP cheat sheet]] (1)
-- [[Entities/Paper/pace-synthesis|PACE synthesis]] (1)
+- [[Entities/Paper/pace-synthesis|PACE synthesis]] (1): PACE synthesis is a synthesis of nine studies and 516 unique configurations that compares multi-agent systems with sample-matched or budget-matched baselines.
 - [[Entities/Paper/pan-et-al.|Pan et al. (2022)]] (1)
 - [[Entities/Paper/path-dependence-under-adaptive-ai-delegation|Path Dependence under Adaptive AI Delegation]] (1)
-- [[Entities/Paper/proctor-field-report|PROCTOR field report]] (1)
+- [[Entities/Paper/proctor-field-report|PROCTOR field report]] (1): The PROCTOR field report is a paper showing that in a closed optimization loop the judge sits in the position of final authority while measuring something narrower than the task.
 - [[Entities/Paper/progent|Progent]] (1)
-- [[Entities/Paper/qd-for-rag|QD-for-RAG]] (1)
-- [[Entities/Paper/reliability-without-validity|Reliability without Validity]] (1)
+- [[Entities/Paper/qd-for-rag|QD-for-RAG]] (1): QD-for-RAG is a paper showing that decomposing a multi-hop query into focused sub-queries, retrieving passages for each, and re-ranking the merged pool with an off-the-shelf cross-encoder improves retrieval and answer quality.
+- [[Entities/Paper/reliability-without-validity|Reliability without Validity]] (1): Reliability without Validity is a systematic, large-scale evaluation of LLM-as-a-Judge models across agreement, consistency, and bias.
 - [[Entities/Paper/reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models-across-agreement-consistency-and-bias|Reliability without Validity: A Systematic, Large-Scale Evaluation of LLM-as-a-Judge Models Across Agreement, Consistency, and Bias]] (1)
 - [[Entities/Paper/sentinelagent|SentinelAgent]] (1)
-- [[Entities/Paper/software-agent|Software agent]] (1)
+- [[Entities/Paper/software-agent|Software agent]] (1): A Wikipedia entry that frames the organizational and cultural effects of agents, noting they can raise work contentment and self-controlled work while also carrying trust affliction, skills erosion, privacy attrition, and social detachment.
 - [[Entities/Paper/sondera|Sondera]] (1)
 - [[Entities/Paper/traverse|Traverse]] (1)
-- [[Entities/Paper/tree-of-thoughts-deliberate-problem-solving-with-large-language-models|Tree of Thoughts: Deliberate Problem Solving with Large Language Models]] (1)
-- [[Entities/Paper/trust-or-escalate|Trust or Escalate]] (1)
+- [[Entities/Paper/tree-of-thoughts-deliberate-problem-solving-with-large-language-models|Tree of Thoughts: Deliberate Problem Solving with Large Language Models]] (1): Tree of Thoughts: Deliberate Problem Solving with Large Language Models is a paper showing that standard token-level left-to-right decoding falls short for tasks needing exploration, strategic lookahead, or pivotal early decisions, and that ToT lets models self-evaluate choices, look ahead, and backtrack.
+- [[Entities/Paper/trust-or-escalate|Trust or Escalate]] (1): Trust or Escalate is a 2024 paper that generalizes the cascade pattern: cheaper judges first, stronger ones only when needed, with statistical guarantees of human agreement.
 - [[Entities/Paper/updating-the-taxonomy-of-failure-modes-in-agentic-ai-systems|Updating the taxonomy of failure modes in agentic AI systems]] (1)
 - [[Entities/Paper/wen-et-al.|Wen et al. (2024)]] (1)
 - [[Entities/Paper/what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous-results|What we learned evaluating an LLM classifier and a code parser against their previous results]] (1)

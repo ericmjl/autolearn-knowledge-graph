@@ -2,6 +2,8 @@
 title: "Plausible noise"
 ---
 
+Plausible noise is the confident-looking junk that piles up when a compiled wiki treats every page as equally true, from stale claims, weak evidence, and old contradictions.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

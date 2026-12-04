@@ -2,6 +2,8 @@
 title: "plans and specs"
 ---
 
+plans and specs are the guidance used to steer coding agents so they are not left fully unattended, alongside review, tests and a write-code/run-tests/fix loop.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

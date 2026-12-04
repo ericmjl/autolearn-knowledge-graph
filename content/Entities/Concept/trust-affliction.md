@@ -2,6 +2,8 @@
 title: "trust affliction"
 ---
 
+Trust affliction is one of the organizational and cultural costs that agents carry, alongside skills erosion, privacy attrition, and social detachment.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

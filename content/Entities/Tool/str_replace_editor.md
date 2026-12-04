@@ -2,6 +2,8 @@
 title: "str_replace_editor"
 ---
 
+str_replace_editor is a specialized editor tool that anchors an agent to a learned pattern instead of letting it look around.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

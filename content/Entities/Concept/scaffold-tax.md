@@ -2,6 +2,8 @@
 title: "scaffold tax"
 ---
 
+Scaffold tax is the accounting cost of multi-agent coordination, including extra tokens, a smaller effective reasoning budget from echoed histories, and accuracy gains that may come from repeated sampling rather than communication.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

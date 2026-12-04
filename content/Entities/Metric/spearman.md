@@ -2,6 +2,8 @@
 title: "Spearman"
 ---
 
+Spearman is a metric used as a minimum reproducibility threshold for judge scores.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

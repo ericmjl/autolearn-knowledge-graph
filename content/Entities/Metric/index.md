@@ -2,16 +2,19 @@
 title: "Metric entities"
 ---
 
-128 Metric entities extracted from the wiki's notes. Sorted by how many notes mention them.
+137 Metric entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
-- [[Entities/Metric/accuracy|accuracy]] (9): Accuracy is a measure of how well a system, judge, or configuration performs, reported as a percentage or score across tasks and outputs.
+- [[Entities/Metric/accuracy|accuracy]] (10): Accuracy is a measure of how well a system, judge, or configuration performs, reported as a percentage or score across tasks and outputs.
 - [[Entities/Metric/pass-k|pass@k]] (7): pass@k is a metric for task success in evals; it scores a task that succeeded by rigid plan execution the same as one that adapted to what was found.
 - [[Entities/Metric/auroc|AUROC]] (4): AUROC (AUC) is a metric used to score discrimination, such as a scorer's nominal AUC, a backend verification score, or confidence discrimination.
-- [[Entities/Metric/pass-rate|pass rate]] (3)
+- [[Entities/Metric/pass-rate|pass rate]] (3): Pass rate is the measure a deploy-time CI gate checks against a bar, failing the build when it drops below that bar.
+- [[Entities/Metric/agreement|agreement]] (2)
+- [[Entities/Metric/beta|beta]] (2)
 - [[Entities/Metric/cohen-s-d|Cohen's d]] (2): Cohen's d is a metric used to quantify the size of a score gap, reported alongside percentage differences such as 50% vs 67%.
 - [[Entities/Metric/cohen-s-kappa|Cohen's kappa]] (2): Cohen's kappa is a metric used to chance-correct agreement and to report alongside exact match when validating judges.
 - [[Entities/Metric/exact-match|exact match]] (2): Exact match is a metric used to score outputs and judge agreement.
 - [[Entities/Metric/jensen-shannon-divergence|Jensen-Shannon divergence]] (2): Jensen-Shannon divergence is a metric used to compare distributions of clustered embeddings, such as a stable baseline window of production prompts against the current window.
+- [[Entities/Metric/pi|pi]] (2): pi is a metric reported alongside beta for models in a faithfulness-judge evaluation.
 - [[Entities/Metric/prompt-length|prompt length]] (2): Prompt length is a cheap proxy tracked per returning-user cohort.
 - [[Entities/Metric/wasserstein-distance|Wasserstein distance]] (2): Wasserstein distance is a metric used to compare distributions, such as clustered embeddings of a stable baseline window and the current window of production prompts.
 - [[Entities/Metric/0-5-effectiveness-rubric|0-5 effectiveness rubric]] (1): The 0-5 effectiveness rubric is a metric that DAT uses to score the top-1 result from each retriever with an LLM.
@@ -23,14 +26,14 @@ title: "Metric entities"
 - [[Entities/Metric/afl|AFL]] (1)
 - [[Entities/Metric/agent-stability-index|Agent Stability Index]] (1)
 - [[Entities/Metric/aggregate-span-f1|aggregate span F1]] (1)
-- [[Entities/Metric/agreement|agreement]] (1)
 - [[Entities/Metric/ambiguity-detection|ambiguity detection]] (1)
 - [[Entities/Metric/answer-f1|answer F1]] (1): Answer F1 is a metric used to score answers.
+- [[Entities/Metric/api-cost|API cost]] (1)
+- [[Entities/Metric/attack-success|attack success]] (1)
 - [[Entities/Metric/attack-success-rate|attack success rate]] (1)
 - [[Entities/Metric/attribution-accuracy|attribution accuracy]] (1)
 - [[Entities/Metric/auditor-agreement|auditor agreement]] (1)
 - [[Entities/Metric/average-pass-rate|average pass rate]] (1): Average pass rate is an aggregate metric that hides the difference between an agent that passes every time and one that passes only sometimes.
-- [[Entities/Metric/beta|beta]] (1)
 - [[Entities/Metric/causal-sensitivity|causal sensitivity]] (1)
 - [[Entities/Metric/chunk-relevance|Chunk Relevance]] (1)
 - [[Entities/Metric/coarsened-kl-statistic|coarsened-KL statistic]] (1)
@@ -72,6 +75,8 @@ title: "Metric entities"
 - [[Entities/Metric/first-error-accuracy|first-error accuracy]] (1): First-error accuracy is a metric that stays much lower than aggregate span F1.
 - [[Entities/Metric/five-level-scale|five-level scale]] (1): A five-level scale is a scoring metric with levels Not At All 0.0, Not Generally 0.25, Neutral/Mixed 0.5, Generally Yes 0.75 and Completely Yes 1.0, used to score a response against prior messages and tool executions, passing at 0.5.
 - [[Entities/Metric/focused-vs-full-gap|focused-vs-full gap]] (1): The focused-vs-full gap is a metric that tells you which tokens carry signal.
+- [[Entities/Metric/full-credit-attainment|full-credit attainment]] (1)
+- [[Entities/Metric/gain|gain]] (1)
 - [[Entities/Metric/hits-10|Hits@10]] (1): Hits@10 is a metric used to score retrieval results.
 - [[Entities/Metric/human-agreement|human agreement]] (1): Human agreement is a measure of how closely judges agree with human judgments, used to give statistical guarantees in cascades of cheaper judges first and stronger ones only when needed.
 - [[Entities/Metric/human-override-rate|human override rate]] (1): Human override rate is a metric tracked by early-warning trend watchers alongside confidence distribution, judge disagreement and abstention to catch slow leaks.
@@ -85,50 +90,54 @@ title: "Metric entities"
 - [[Entities/Metric/llm_evals_drift_stddev_threshold|llm_evals_drift_stddev_threshold]] (1): llm_evals_drift_stddev_threshold is the statistical threshold used by dbt-llm-evals for drift alerting, set to 2 over a 7-day lookback.
 - [[Entities/Metric/macro|macro]] (1)
 - [[Entities/Metric/mean-absolute-error|mean absolute error]] (1)
+- [[Entities/Metric/mean-execution-accuracy|mean execution accuracy]] (1)
 - [[Entities/Metric/mean-pass-rate|mean pass rate]] (1)
+- [[Entities/Metric/mean-score|mean score]] (1)
 - [[Entities/Metric/mean-trajectory-length|mean trajectory length]] (1)
 - [[Entities/Metric/mean-k|Mean@k]] (1)
 - [[Entities/Metric/median-decision-latency|median decision latency]] (1)
 - [[Entities/Metric/near-equal-error-rate|near-equal error rate]] (1)
-- [[Entities/Metric/net-change|Net change]] (1)
+- [[Entities/Metric/net-change|Net change]] (1): Net change is a metric equal to (1-p0) times recovery minus p0 times regression.
 - [[Entities/Metric/output-format-conformance|output-format conformance]] (1)
-- [[Entities/Metric/p95|p95]] (1)
-- [[Entities/Metric/pacc|pAcc]] (1)
-- [[Entities/Metric/pairwise-accuracy|Pairwise accuracy]] (1)
+- [[Entities/Metric/p95|p95]] (1): p95 is a percentile used to flag eval-score drops in behavior-drift alerts.
+- [[Entities/Metric/pacc|pAcc]] (1): pAcc is the pairwise accuracy measure used to compare LLMs and context strategies; it can drop below Plain LLM when fixed context injects noise.
+- [[Entities/Metric/pairwise-accuracy|Pairwise accuracy]] (1): Pairwise accuracy is a metric that exposes the gap that single-label F1 hides.
+- [[Entities/Metric/pass-5|pass@5]] (1)
 - [[Entities/Metric/pass-3|pass^3]] (1)
 - [[Entities/Metric/peak|peak]] (1)
-- [[Entities/Metric/per-question-lift|per-question lift]] (1)
+- [[Entities/Metric/per-question-lift|per-question lift]] (1): Per-question lift is a metric used to grade a verifier, and it can be brittle even when aggregate recall looks solved.
 - [[Entities/Metric/perplexity|Perplexity]] (1)
-- [[Entities/Metric/pi|pi]] (1)
-- [[Entities/Metric/precision|precision]] (1)
-- [[Entities/Metric/precision-1|Precision@1]] (1)
-- [[Entities/Metric/preference|preference]] (1)
+- [[Entities/Metric/precision|precision]] (1): Precision is the score used to judge probe-plus-LLM monitoring cascades, with the fire threshold acting as a precision dial.
+- [[Entities/Metric/precision-1|Precision@1]] (1): Precision@1 is the metric used to compare DAT and fixed hybrid retrieval on hybrid-sensitive queries.
+- [[Entities/Metric/preference|preference]] (1): Preference is a percentage measure reported for a comparison between two approaches.
 - [[Entities/Metric/reference-centered-surprisal-statistic|reference-centered-surprisal statistic]] (1)
 - [[Entities/Metric/refusal-detection-accuracy|refusal-detection accuracy]] (1)
-- [[Entities/Metric/regression-tolerance|regression tolerance]] (1)
+- [[Entities/Metric/regression-tolerance|regression tolerance]] (1): Regression tolerance is the fixed tolerance used in a contrast-based gate for adopting a new verifier.
 - [[Entities/Metric/reliability|Reliability]] (1)
-- [[Entities/Metric/resolve|resolve]] (1)
-- [[Entities/Metric/resolve-rate|resolve rate]] (1)
-- [[Entities/Metric/rho|rho]] (1)
-- [[Entities/Metric/satisfied-but-failed-rate|satisfied-but-failed rate]] (1)
+- [[Entities/Metric/resolve|resolve]] (1): Resolve is the measure reported on SWE-Bench Verified.
+- [[Entities/Metric/resolve-rate|resolve rate]] (1): Resolve rate is the measure of how often tasks resolve, reported on SWE-Bench Verified.
+- [[Entities/Metric/rho|rho]] (1): Rho is a measure of ranking validity.
+- [[Entities/Metric/safety-violations|safety violations]] (1)
+- [[Entities/Metric/satisfied-but-failed-rate|satisfied-but-failed rate]] (1): The satisfied-but-failed rate is a metric paired with human-validated satisfaction in a gate; a high rate means the holdout can look clean while the judge certifies the wrong construct.
 - [[Entities/Metric/scorer-to-human-agreement-rate|scorer-to-human agreement rate]] (1)
 - [[Entities/Metric/separation|separation]] (1)
-- [[Entities/Metric/share-of-supported-claims|share of supported claims]] (1)
-- [[Entities/Metric/social-engineering-success-rate|social-engineering success rate]] (1)
-- [[Entities/Metric/spearman|Spearman]] (1)
+- [[Entities/Metric/share-of-supported-claims|share of supported claims]] (1): Share of supported claims is the score for an answer, computed as the fraction of atomic factual claims labeled supported by the retrieved context.
+- [[Entities/Metric/social-engineering-success-rate|social-engineering success rate]] (1): A metric measuring how often social-engineering attempts succeed, reported as 0% under a restrictive policy versus 74.6% under a permissive one.
+- [[Entities/Metric/spearman|Spearman]] (1): Spearman is a metric used as a minimum reproducibility threshold for judge scores.
 - [[Entities/Metric/speed|speed]] (1)
 - [[Entities/Metric/stale-retrieval-rate|Stale retrieval rate]] (1)
 - [[Entities/Metric/standard-deviation|Standard deviation]] (1)
 - [[Entities/Metric/strict-success|strict success]] (1)
 - [[Entities/Metric/supported-claim-ratio|Supported-claim ratio]] (1)
-- [[Entities/Metric/target-hit-rate|target-hit rate]] (1)
+- [[Entities/Metric/target-hit-rate|target-hit rate]] (1): Target-hit rate is a matched-budget measure of hitting a target.
 - [[Entities/Metric/tau|tau]] (1)
 - [[Entities/Metric/tool-call-success-rate|tool-call success rate]] (1)
-- [[Entities/Metric/total-token-usage|total token usage]] (1)
+- [[Entities/Metric/total-token-usage|total token usage]] (1): Total token usage is the total number of tokens used, compared across compression strategies.
 - [[Entities/Metric/true-positive-rate|true positive rate]] (1)
 - [[Entities/Metric/unsafe-f1|unsafe-F1]] (1)
 - [[Entities/Metric/unsupported-claim-localization|Unsupported-claim localization]] (1)
 - [[Entities/Metric/unsupported-claim-rate|Unsupported-claim rate]] (1)
 - [[Entities/Metric/utility|Utility]] (1)
+- [[Entities/Metric/verifier-pass-rate|verifier pass rate]] (1)
 - [[Entities/Metric/visible-pass-hidden-fail-amplification|visible-pass/hidden-fail amplification]] (1)
 - [[Entities/Metric/vocabulary-diversity|vocabulary diversity]] (1)

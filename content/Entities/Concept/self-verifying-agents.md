@@ -2,6 +2,8 @@
 title: "self-verifying agents"
 ---
 
+Self-verifying agents are agents that need fast, oracle-backed loops.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

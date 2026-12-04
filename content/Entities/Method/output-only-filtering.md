@@ -2,6 +2,8 @@
 title: "Output-only filtering"
 ---
 
+Output-only filtering is a filtering approach that reduces final-output exposure while leaving inter-agent messages and shared-memory writes exposed.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

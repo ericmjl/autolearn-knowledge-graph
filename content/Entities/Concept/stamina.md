@@ -2,6 +2,8 @@
 title: "stamina"
 ---
 
+Stamina is the capacity for long stretches of work that agents gain because they never get tired or demoralized.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

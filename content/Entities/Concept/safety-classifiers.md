@@ -2,6 +2,8 @@
 title: "safety-classifiers"
 ---
 
+Safety-classifiers are classifiers that read the same environment the agent does; because they can be tricked and fail, containment must be structural rather than behavioral.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

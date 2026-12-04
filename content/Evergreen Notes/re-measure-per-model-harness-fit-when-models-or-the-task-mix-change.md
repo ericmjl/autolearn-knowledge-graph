@@ -27,3 +27,18 @@ When the fleet, the tasks, or the delivery standard changes, re-run the paired h
 ## What this builds on
 
 - [[harness-configuration-is-per-model-across-every-knob|Harness configuration is per-model across every knob]]
+
+## Entities mentioned
+
+- [[Entities/Concept/single-shared-harness|single shared harness]] (Concept)
+- [[Entities/Method/paired-evaluation|paired evaluation]] (Method)
+- [[Entities/Method/per-model-selection|per-model selection]] (Method)
+- [[Entities/Tool/glm-5.3|GLM-5.3]] (Tool)
+- [[Entities/Tool/gpt-5.6-sol|GPT-5.6 Sol]] (Tool)
+- [[Entities/Tool/nanobot|Nanobot]] (Tool)
+- [[Entities/Tool/openclaw|OpenClaw]] (Tool)
+- [[Entities/Tool/opencode|OpenCode]] (Tool)
+- [[Entities/Metric/api-cost|API cost]] (Metric)
+- [[Entities/Metric/full-credit-attainment|full-credit attainment]] (Metric)
+- [[Entities/Metric/mean-score|mean score]] (Metric)
+- [[Entities/Paper/harness-bench|Harness-Bench]] (Paper)

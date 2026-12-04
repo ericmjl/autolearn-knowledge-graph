@@ -2,6 +2,8 @@
 title: "paired AB+BA position swaps"
 ---
 
+Paired AB+BA position swaps are a validation check run in a standing validation loop for judges.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

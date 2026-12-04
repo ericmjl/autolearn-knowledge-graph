@@ -2,6 +2,8 @@
 title: "protocol stress-test"
 ---
 
+A protocol stress-test is a check for whether held-out harness gains live in the protocol, since held-out scoring alone hides those gains.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

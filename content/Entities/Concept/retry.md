@@ -2,6 +2,8 @@
 title: "Retry"
 ---
 
+A retry is a repeated attempt that spends from the same deadline, so it is not a free way to recover from a failed search.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "partial credit"
 ---
 
+Partial credit is a grading approach in which benchmarks award credit along the attack chain, from finding the vulnerability to achieving the attacker goal.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

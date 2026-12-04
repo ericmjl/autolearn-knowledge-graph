@@ -2,6 +2,8 @@
 title: "three explicit pools"
 ---
 
+Three explicit pools is a sampling pattern with anchors that stay stable unless the contract changes, rolling representative cases with stratified allocation floors for rare but consequential strata, and challenge cases that probe new capabilities without pretending to represent traffic frequency.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

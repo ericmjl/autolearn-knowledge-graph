@@ -2,6 +2,8 @@
 title: "model-based screening"
 ---
 
+Model-based screening is a complementary layer that adds defense-in-depth alongside pre-action authorization and sandboxed execution.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

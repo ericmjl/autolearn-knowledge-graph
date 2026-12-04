@@ -36,3 +36,8 @@ The synthesis: the governance analogue is not "watch the agents" but "send the w
 ## Referenced by
 
 - Extended by [[per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved|Per-question verification lift is brittle even when aggregate recall looks solved]]: A builds on B’s independent-verification claim by adding a new caveat: per-question verdicts are noisy and reliability is not one axis.
+
+## Entities mentioned
+
+- [[Entities/Concept/shared-visibility|shared visibility]] (Concept)
+- [[Entities/Tool/qwen-3-8b|Qwen 3 8B]] (Tool)

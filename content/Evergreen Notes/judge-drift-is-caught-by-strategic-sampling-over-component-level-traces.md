@@ -31,3 +31,7 @@ Read the component metrics, not the average: per-query token counts, relevance s
 
 - Extends [[judge-validation-is-a-recurring-per-change-gate-not-a-launch-check|Judge validation is a recurring per-change gate plus a drift loop, not a launch check]]: Note A builds on Note B’s recurring gate/drift-loop lifecycle and adds the component-trace and strategic-sampling detection/repair layer.
 - Supports [[judge-calibration-re-baselines-on-judge-change-task-mix-shift-or-slice-failure|Judge calibration re-baselines on judge change, task-mix shift, or slice failure]]: B gives the mechanism/evidence that judge changes shift scoring behavior before aggregate metrics move, supporting A’s event-driven re-baseline and drift-signal gating.
+
+## Entities mentioned
+
+- [[Entities/Concept/judge-drift|judge drift]] (Concept)

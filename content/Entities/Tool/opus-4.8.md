@@ -2,6 +2,8 @@
 title: "Opus 4.8"
 ---
 
+Opus 4.8 is a model whose hidden reasoning can carry harmful content even when its visible output is benign.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

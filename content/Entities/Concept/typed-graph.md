@@ -2,6 +2,8 @@
 title: "typed graph"
 ---
 
+A typed graph is a knowledge structure of typed entities and typed relations that supports traversal-based navigation and surfaces downstream connections keyword search would miss.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

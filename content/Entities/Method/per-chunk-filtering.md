@@ -2,6 +2,8 @@
 title: "Per-Chunk Filtering"
 ---
 
+Per-Chunk Filtering is a method that treats one chunk as a sufficient premise; in multi-hop retrieval it destroys accuracy.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

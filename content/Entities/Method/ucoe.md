@@ -2,6 +2,8 @@
 title: "UCoE"
 ---
 
+UCoE is a verifier co-evolution method that re-evolves the verifier at checkpoints by synthesizing candidate programs from task diagnostics and replacing the active verifier only when a candidate wins.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

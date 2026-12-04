@@ -2,6 +2,8 @@
 title: "SQuAD"
 ---
 
+SQuAD is a single-hop dataset used as a comparison point for entailment accuracy.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

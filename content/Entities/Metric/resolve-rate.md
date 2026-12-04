@@ -2,6 +2,8 @@
 title: "resolve rate"
 ---
 
+Resolve rate is the measure of how often tasks resolve, reported on SWE-Bench Verified.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

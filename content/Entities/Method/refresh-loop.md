@@ -2,6 +2,8 @@
 title: "refresh loop"
 ---
 
+A refresh loop samples production traces, auto-curates interesting ones, annotates them, folds them in, and retires cases that no longer match live traffic clusters.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

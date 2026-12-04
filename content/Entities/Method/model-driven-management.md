@@ -2,6 +2,8 @@
 title: "Model-driven management"
 ---
 
+Model-driven management is a compaction policy that hands the agent a collapse operation, retrieve-by-tag access to archived originals, a live usage indicator, an instruction to compact only at 85% usage, and a warning near the limit.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

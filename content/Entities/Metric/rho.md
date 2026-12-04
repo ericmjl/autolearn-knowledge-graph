@@ -2,6 +2,8 @@
 title: "rho"
 ---
 
+Rho is a measure of ranking validity.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

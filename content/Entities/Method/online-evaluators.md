@@ -2,6 +2,8 @@
 title: "online evaluators"
 ---
 
+Online evaluators score traces asynchronously after ingestion, add no latency, return scores after a short delay, and cannot block unsafe responses in flight.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

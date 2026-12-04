@@ -2,6 +2,8 @@
 title: "offline evaluation"
 ---
 
+Offline evaluation runs the app on a fixed dataset before you ship and gates releases.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

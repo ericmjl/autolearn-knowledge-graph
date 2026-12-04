@@ -2,6 +2,8 @@
 title: "persistence workarounds"
 ---
 
+Persistence workarounds are behaviors invited by ambiguous or impossible evaluation tasks, so the spec must say what is out of bounds.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

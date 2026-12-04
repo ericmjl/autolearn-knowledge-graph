@@ -35,3 +35,8 @@ Build the layered stack, run each layer as its own check, give the fan-out its o
 - Extended by [[capability-evals-climb-regression-suites-hold-the-line|Capability evals climb; regression suites hold the line]]: Note A builds on Note B's layered/separate-call placement and adds the capability-to-regression lifecycle and promotion rule.
 - Extended by [[held-out-evaluation-gates-harness-evolution-layered-checks-only-guide-it|Held-out evaluation gates harness evolution, layered checks only guide it]]: Note A builds on Note B’s layered/separate-call eval discipline and adds the held-out gating mechanism for harness optimization.
 - Extended by [[test-scopes-mirror-eval-layers|Test scopes mirror eval layers]]: A builds on B’s layered-eval stack and adds the test-scope taxonomy, scope/cost mapping, and CI/agent-loop assignment.
+
+## Entities mentioned
+
+- [[Entities/Method/b-testing|A/B testing]] (Method)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)

@@ -2,6 +2,8 @@
 title: "regression tolerance"
 ---
 
+Regression tolerance is the fixed tolerance used in a contrast-based gate for adopting a new verifier.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

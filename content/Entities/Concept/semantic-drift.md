@@ -2,6 +2,8 @@
 title: "semantic drift"
 ---
 
+Semantic drift is the gap between the frozen launch-era eval and the refreshed one, a clean measurement of drift.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

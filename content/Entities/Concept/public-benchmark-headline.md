@@ -2,6 +2,8 @@
 title: "public benchmark headline"
 ---
 
+A public benchmark headline is a shortlist, not a verdict. It folds together errors an internal harness can separate, such as a wrong aggregate, a flawed grader and a mismatched task, and only an internal gate turns it into signal.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Tool Pinner"
 ---
 
+Tool Pinner is a component of Harvey's MCP policy engine that compares advertised tool catalogs against approved baselines, flagging additions, removals, and changes.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

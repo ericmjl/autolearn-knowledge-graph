@@ -3,10 +3,11 @@ title: "Chain-of-thought prompting"
 ---
 
 **Type:** Method  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
+- [[Evergreen Notes/judge-selection-needs-discriminability-and-low-self-preference-not-reputation|Judge selection needs discriminability and low self-preference, not reputation]] — "Chain-of-thought prompting of the judge can sometimes raise SPB rather than lower it."
 - [[Evergreen Notes/calibrated-judges-not-trusted-ones-keep-evaluation-honest|Judges need calibration against human labels and re-calibration after upgrades]] — "chain-of-thought prompting can raise it"
 
 ## Relations

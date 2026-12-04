@@ -2,6 +2,8 @@
 title: "Schema document"
 ---
 
+A schema document is the load-bearing specification of what entities exist, how ingest works, the quality bar, how contradictions resolve, and the consolidation schedule; it encodes the judgment rather than the prompt.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

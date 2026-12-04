@@ -2,6 +2,8 @@
 title: "Precision@1"
 ---
 
+Precision@1 is the metric used to compare DAT and fixed hybrid retrieval on hybrid-sensitive queries.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

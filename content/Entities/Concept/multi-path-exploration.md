@@ -2,6 +2,8 @@
 title: "Multi-path exploration"
 ---
 
+Multi-path exploration is a deliberate search strategy that explores multiple reasoning paths with lookahead and backtracking, extending chain-of-thought reasoning to planning problems.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

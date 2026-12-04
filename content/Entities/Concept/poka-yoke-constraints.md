@@ -2,6 +2,8 @@
 title: "poka-yoke constraints"
 ---
 
+Poka-yoke constraints are constraints in tool definitions, such as absolute filepaths, alongside easy-to-write formats, docstring-style documentation and testing.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

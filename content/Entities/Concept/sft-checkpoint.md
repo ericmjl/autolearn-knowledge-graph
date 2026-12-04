@@ -2,6 +2,8 @@
 title: "SFT checkpoint"
 ---
 
+An SFT checkpoint is the BrowseComp reference level, 72.50%, below which freezing subagents or broadcasting team credit regress.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

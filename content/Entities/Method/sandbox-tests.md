@@ -2,6 +2,8 @@
 title: "Sandbox tests"
 ---
 
+Sandbox tests check whether safety-critical constraints hold across an agent trajectory, not only in the final output.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

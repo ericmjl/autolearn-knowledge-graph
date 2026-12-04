@@ -2,6 +2,8 @@
 title: "retrieval"
 ---
 
+Retrieval is the step in retrieval-augmented generation that fetches external documents so responses can be grounded in them, reducing hallucinations and retraining costs but requiring the model to re-interpret retrieved context each query.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

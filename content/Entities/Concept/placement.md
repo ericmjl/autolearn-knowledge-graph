@@ -2,6 +2,8 @@
 title: "placement"
 ---
 
+placement is the isolation choice of dedicated hosts, core pinning and no co-tenancy used to reduce covert-channel leakage from shared silicon.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

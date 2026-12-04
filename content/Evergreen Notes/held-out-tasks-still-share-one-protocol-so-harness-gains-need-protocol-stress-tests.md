@@ -40,7 +40,11 @@ Before crediting harness evolution, re-run the held-out harness under at least o
 
 ## Entities mentioned
 
+- [[Entities/Concept/held-out-task-scoring|held-out task scoring]] (Concept)
+- [[Entities/Concept/protocol-change|protocol change]] (Concept)
+- [[Entities/Concept/shortcuts|shortcuts]] (Concept)
 - [[Entities/Method/chase|CHASE]] (Method)
 - [[Entities/Method/harnessevolve|HarnessEvolve]] (Method)
 - [[Entities/Dataset/swe-bench-pro-v2|SWE-Bench Pro V2]] (Dataset)
 - [[Entities/Dataset/syn-ledger|Syn-Ledger]] (Dataset)
+- [[Entities/Metric/gain|gain]] (Metric)

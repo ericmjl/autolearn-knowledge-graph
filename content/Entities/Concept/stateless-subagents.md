@@ -2,6 +2,8 @@
 title: "stateless subagents"
 ---
 
+Stateless subagents are subagents that diagnose failures and draft mutations but cannot apply them.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

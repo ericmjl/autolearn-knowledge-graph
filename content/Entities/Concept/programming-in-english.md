@@ -2,6 +2,8 @@
 title: "programming in English"
 ---
 
+Programming in English is the shift from writing code to orchestrating agents, generating specs and reviewing output, where the main gain is expansion of what is buildable rather than speedup.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

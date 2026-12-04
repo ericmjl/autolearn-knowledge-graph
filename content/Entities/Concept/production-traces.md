@@ -2,6 +2,8 @@
 title: "production traces"
 ---
 
+Production traces are live production prompts and traffic sampled by a refresh loop to auto-curate, annotate and fold interesting cases into evaluation sets.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "SWE-Bench Pro V2"
 ---
 
+SWE-Bench Pro V2 is a benchmark used to measure harness gains under protocol changes, including issue formatting and tool-output field order.
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

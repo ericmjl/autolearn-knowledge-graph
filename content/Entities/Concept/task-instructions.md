@@ -2,6 +2,8 @@
 title: "task instructions"
 ---
 
+Task instructions are the stated requirements behind an evaluation that an audit pulls and verifies alongside the grader and source records.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

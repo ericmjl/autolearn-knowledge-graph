@@ -2,6 +2,8 @@
 title: "Net change"
 ---
 
+Net change is a metric equal to (1-p0) times recovery minus p0 times regression.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

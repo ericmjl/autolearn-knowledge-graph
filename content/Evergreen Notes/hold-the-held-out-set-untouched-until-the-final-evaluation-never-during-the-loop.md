@@ -26,3 +26,16 @@ Harness evolution stays honest when the held-out set is never consulted during t
 ## How it relates
 
 - Extends [[stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest|Stratified search plus proposer-hidden selection tasks keep harness evolution honest]]: Note A builds on Note B's split by adding the Meta-Harness/ACE-style mechanism and the final-evaluation holdout framing.
+
+## Entities mentioned
+
+- [[Entities/Concept/adaptation-to-instances|adaptation to instances]] (Concept)
+- [[Entities/Concept/evolution-pool|evolution pool]] (Concept)
+- [[Entities/Concept/held-out-set|held-out set]] (Concept)
+- [[Entities/Concept/reusable-design|reusable design]] (Concept)
+- [[Entities/Concept/search-slice|search slice]] (Concept)
+- [[Entities/Concept/search-tasks|search tasks]] (Concept)
+- [[Entities/Concept/selection-tasks|selection tasks]] (Concept)
+- [[Entities/Method/ace-style-online-evolution|ACE-style online evolution]] (Method)
+- [[Entities/Method/meta-harness|Meta-Harness]] (Method)
+- [[Entities/Metric/verifier-pass-rate|verifier pass rate]] (Metric)

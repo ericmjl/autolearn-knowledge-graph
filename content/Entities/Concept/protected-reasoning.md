@@ -2,6 +2,8 @@
 title: "Protected reasoning"
 ---
 
+Protected reasoning is the model's internal record for working through a task; extracting it can reveal information withheld from the final answer and help others reproduce the model's capabilities.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

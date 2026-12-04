@@ -2,6 +2,8 @@
 title: "resolve"
 ---
 
+Resolve is the measure reported on SWE-Bench Verified.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

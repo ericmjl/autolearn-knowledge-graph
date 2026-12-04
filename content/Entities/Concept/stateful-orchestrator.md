@@ -2,6 +2,8 @@
 title: "stateful orchestrator"
 ---
 
+A stateful orchestrator holds every tool and applies an approved patch, while stateless subagents diagnose failures and draft mutations but cannot apply them.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

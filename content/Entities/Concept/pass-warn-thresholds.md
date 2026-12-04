@@ -2,6 +2,8 @@
 title: "pass/warn thresholds"
 ---
 
+Pass/warn thresholds are explicit cutoffs on a judge scale, such as pass 7 and warn 5 on a 1-10 scale, with per-model overrides.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

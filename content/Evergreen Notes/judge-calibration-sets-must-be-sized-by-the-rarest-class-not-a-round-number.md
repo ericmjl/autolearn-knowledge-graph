@@ -27,3 +27,7 @@ Split ordinal judge scales into balanced binary criteria, size the set by the ra
 ## What this builds on
 
 - [[frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest|Frozen reference sets and scheduled re-checks keep drifting judges honest]]
+
+## Entities mentioned
+
+- [[Entities/Method/kappa|kappa]] (Method)

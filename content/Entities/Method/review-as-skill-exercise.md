@@ -2,6 +2,8 @@
 title: "review-as-skill-exercise"
 ---
 
+Review-as-skill-exercise is a deliberate-practice pattern in which a developer predicts what an agent's output does and verifies edge cases before accepting it.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

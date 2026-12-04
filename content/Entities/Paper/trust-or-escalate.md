@@ -2,6 +2,8 @@
 title: "Trust or Escalate"
 ---
 
+Trust or Escalate is a 2024 paper that generalizes the cascade pattern: cheaper judges first, stronger ones only when needed, with statistical guarantees of human agreement.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

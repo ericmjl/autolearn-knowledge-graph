@@ -1,0 +1,16 @@
+---
+title: "GPT-5.3"
+---
+
+**Type:** Tool  
+**Mentioned in:** 1 note
+
+## Notes that mention it
+
+- [[Evergreen Notes/hybrid-retrieval-is-the-first-line-defense-against-rag-poisoning|Hybrid retrieval is the first-line defense against RAG poisoning]] — "GPT-5.3 still succumbs to 47% of attacks"
+
+## Relations
+
+- contrasts with [[Entities/Tool/claude-sonnet-4.5|Claude Sonnet-4.5]] — "Strong safety training narrows the gap (Claude Sonnet 4.6 shows only 6.7% safety violations) but never closes it (GPT-5.3 still succumbs to 47% of attacks)" ([[Evergreen Notes/hybrid-retrieval-is-the-first-line-defense-against-rag-poisoning|Hybrid retrieval is the first-line defense against RAG poisoning]])
+
+Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

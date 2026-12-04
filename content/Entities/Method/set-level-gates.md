@@ -2,6 +2,8 @@
 title: "Set-level gates"
 ---
 
+Set-level gates are checks built from construction metadata; they pass controlled benchmarks that mirror the gate's unit but can reverse on natural hallucination detection.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "orchestrator"
 ---
 
+An orchestrator is a coordination approach that contains error amplification in multi-agent systems.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

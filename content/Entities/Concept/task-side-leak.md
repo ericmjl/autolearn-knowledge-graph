@@ -2,6 +2,8 @@
 title: "task-side leak"
 ---
 
+Task-side leak is contamination from the task set itself, where tasks can be replayed or memorized from their source.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

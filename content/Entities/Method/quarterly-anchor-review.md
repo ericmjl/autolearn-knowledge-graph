@@ -2,6 +2,8 @@
 title: "quarterly anchor review"
 ---
 
+A quarterly anchor review is a scaffold that keeps reference inputs fixed so behavior can be compared, with drift alerting when behavior diverges in length, tone, semantic distance, or factual density.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

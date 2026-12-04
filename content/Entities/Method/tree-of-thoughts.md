@@ -2,6 +2,8 @@
 title: "Tree of Thoughts"
 ---
 
+Tree of Thoughts is a reasoning method that treats coherent units of text as intermediate problem-solving steps and explores multiple reasoning paths.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

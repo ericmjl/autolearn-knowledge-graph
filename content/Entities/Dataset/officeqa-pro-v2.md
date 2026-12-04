@@ -2,6 +2,8 @@
 title: "OfficeQA Pro v2"
 ---
 
+OfficeQA Pro v2 is a dataset used to measure model performance.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

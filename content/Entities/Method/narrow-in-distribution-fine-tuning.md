@@ -2,6 +2,8 @@
 title: "narrow in-distribution fine-tuning"
 ---
 
+Narrow in-distribution fine-tuning is a fine-tuning method that lifts pass@1 while compressing the explored solution space, lowering pass@10 and interaction rate.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

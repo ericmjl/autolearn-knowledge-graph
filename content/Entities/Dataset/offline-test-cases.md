@@ -2,6 +2,8 @@
 title: "offline test cases"
 ---
 
+Offline test cases are cases added to an offline dataset from production failures and failing traces so an offline run can guard against the same failure after a prompt or pipeline fix.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

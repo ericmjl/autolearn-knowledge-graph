@@ -2,6 +2,8 @@
 title: "Pairwise accuracy"
 ---
 
+Pairwise accuracy is a metric that exposes the gap that single-label F1 hides.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

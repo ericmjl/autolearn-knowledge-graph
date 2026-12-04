@@ -2,6 +2,8 @@
 title: "TrueIQ"
 ---
 
+TrueIQ is an organization whose guide describes a cascade pattern: grade every output with a cheap calibrated decision model, then forward only the items inside the escalation band to a frontier judge.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

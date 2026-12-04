@@ -2,6 +2,8 @@
 title: "transcript audits"
 ---
 
+Transcript audits are checks graders run to rule out reward hacking.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

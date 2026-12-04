@@ -2,6 +2,8 @@
 title: "Plain LLMs"
 ---
 
+Plain LLMs are the non-agent baseline in the JitVul pairwise vulnerability benchmark, compared with ReAct and dependency-augmented LLMs on pairwise accuracy and F1.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

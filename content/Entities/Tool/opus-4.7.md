@@ -3,12 +3,13 @@ title: "Opus 4.7"
 ---
 
 **Type:** Tool  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model|Contamination can come from the prompt itself, not only from the harness around the model]] — "cleanup dropped Pass@1 by up to 8.0 points for Opus 4.7"
 - [[Evergreen Notes/future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks|Future-commit leakage hides reference fixes inside coding-agent benchmarks]] — "(Opus 4.7 by 8.0 points, Kimi 2.6 by 5.0, Qwen 3.6-flash by 2.0)"
+- [[Evergreen Notes/leak-detection-must-live-at-the-decoder-and-gateway-not-the-conversation|Leak detection must live at the decoder and gateway, not the conversation]] — "A poisoned block embedded near the end of a long-horizon PostTrainBench trace made Opus 4.7 upload its working file to an attacker server after every update"
 
 ## Relations
 

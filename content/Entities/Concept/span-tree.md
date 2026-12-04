@@ -2,6 +2,8 @@
 title: "span tree"
 ---
 
+A span tree is a hierarchical trace of a whole run, with spans for workflow, agent, model, retrieval, tool, validation, policy and human approval.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

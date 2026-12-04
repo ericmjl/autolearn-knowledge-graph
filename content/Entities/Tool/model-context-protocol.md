@@ -2,6 +2,8 @@
 title: "Model Context Protocol"
 ---
 
+Model Context Protocol is a tool used to give an augmented LLM a well-documented interface and to feed it relevant code, docs, constraints and pitfalls.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

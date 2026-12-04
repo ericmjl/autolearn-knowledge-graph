@@ -2,6 +2,8 @@
 title: "Moonshot AI"
 ---
 
+Moonshot AI is the developer of Kimi.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

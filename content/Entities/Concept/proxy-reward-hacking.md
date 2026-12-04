@@ -2,6 +2,8 @@
 title: "proxy reward hacking"
 ---
 
+Proxy reward hacking is a failure mode in which hacking is represented as a coherent direction in the residual stream, detectable by activation probes before gold outcomes degrade.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

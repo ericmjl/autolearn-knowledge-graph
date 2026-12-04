@@ -2,6 +2,8 @@
 title: "Tencent WorkBuddy Bench"
 ---
 
+Tencent WorkBuddy Bench is a benchmark that targets task-side contamination leaks by using dataset versioning in place of secrecy, while releasing full task directories, tests, and reference solutions openly and auditably.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

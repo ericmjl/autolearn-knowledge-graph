@@ -2,6 +2,8 @@
 title: "proactive selective compaction"
 ---
 
+Proactive selective compaction is a method that beats fixed thresholds on cache reuse.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

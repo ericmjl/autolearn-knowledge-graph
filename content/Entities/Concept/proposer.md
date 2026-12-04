@@ -2,6 +2,8 @@
 title: "Proposer"
 ---
 
+A Proposer is the role that edits the harness around a fixed model.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

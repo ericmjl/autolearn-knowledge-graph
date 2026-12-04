@@ -2,6 +2,8 @@
 title: "QD-for-RAG"
 ---
 
+QD-for-RAG is a paper showing that decomposing a multi-hop query into focused sub-queries, retrieving passages for each, and re-ranking the merged pool with an off-the-shelf cross-encoder improves retrieval and answer quality.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

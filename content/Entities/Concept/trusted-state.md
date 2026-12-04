@@ -2,6 +2,8 @@
 title: "trusted state"
 ---
 
+Trusted state is the context an agent reads next after compaction, where a summary the agent writes about its own prior work is consumed as trusted, even if it contains untrusted or deliberately injected content.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

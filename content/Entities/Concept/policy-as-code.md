@@ -2,6 +2,8 @@
 title: "policy as code"
 ---
 
+Policy as code is a control approach where declarative RBAC, integrity, safety, and change-window checks hold regardless of agent behavior.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Subagent report"
 ---
 
+A subagent report is an atomic unit of commitment that a main agent reuses across the delegation boundary, analogous to a claim ledger entry.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Rego policies"
 ---
 
+Rego policies (Regorus) are policies used by Harvey's trajectory-level policy evaluator to judge each proposed call, permitting, denying, or pausing for approval.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

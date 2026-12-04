@@ -2,6 +2,8 @@
 title: "per-question lift"
 ---
 
+Per-question lift is a metric used to grade a verifier, and it can be brittle even when aggregate recall looks solved.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

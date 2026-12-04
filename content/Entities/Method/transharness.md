@@ -2,6 +2,8 @@
 title: "TransHarness"
 ---
 
+TransHarness is a method that quantifies the failure of benchmark selection correlated with the source distribution, showing gains on an evolution set can fail to transfer.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

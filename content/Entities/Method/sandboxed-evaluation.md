@@ -2,6 +2,8 @@
 title: "Sandboxed evaluation"
 ---
 
+Sandboxed evaluation is a pre-deployment check for redundant multi-agent designs that exposes semantic drift and unverifiable coordination.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

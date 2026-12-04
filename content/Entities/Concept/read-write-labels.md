@@ -2,6 +2,8 @@
 title: "Read/write labels"
 ---
 
+Read/write labels are labels for tools that do not capture a tool's blast radius; tools are instead assessed for capacity and authority.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

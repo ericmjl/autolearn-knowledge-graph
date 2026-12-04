@@ -2,6 +2,8 @@
 title: "shadow eval"
 ---
 
+A shadow eval is a deterministic-hash check that scores a small share of live decisions off the hot path to catch slow leaks; failures become new golden cases.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

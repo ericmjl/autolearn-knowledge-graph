@@ -2,6 +2,8 @@
 title: "rubric rewording"
 ---
 
+Rubric rewording is a technique of rephrasing a rubric; across months of attempts it did not help, while forcing the rationale to precede the score did.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

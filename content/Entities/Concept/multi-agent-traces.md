@@ -2,6 +2,8 @@
 title: "multi-agent traces"
 ---
 
+Multi-agent traces are records that contribution attribution turns into a ledger of who did the work.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

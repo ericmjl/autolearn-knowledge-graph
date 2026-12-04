@@ -2,6 +2,8 @@
 title: "social accommodation"
 ---
 
+Social accommodation is the tendency for debate iterations to converge through agreement rather than resolved disagreement.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

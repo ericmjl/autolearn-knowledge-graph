@@ -2,6 +2,8 @@
 title: "pass rate"
 ---
 
+Pass rate is the measure a deploy-time CI gate checks against a bar, failing the build when it drops below that bar.
+
 **Type:** Metric  
 **Mentioned in:** 3 notes
 

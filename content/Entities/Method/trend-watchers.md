@@ -2,6 +2,8 @@
 title: "trend watchers"
 ---
 
+Trend watchers are early-warning monitors that track human override rate, confidence distribution, judge disagreement, and abstention to catch slow leaks.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

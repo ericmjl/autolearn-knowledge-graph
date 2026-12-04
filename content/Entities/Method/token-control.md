@@ -2,6 +2,8 @@
 title: "token control"
 ---
 
+Token control is a lever for managing agentic spend: cache stable prefixes, bound loops, prune context and cap retries.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

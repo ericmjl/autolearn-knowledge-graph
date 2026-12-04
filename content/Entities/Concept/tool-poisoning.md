@@ -2,6 +2,8 @@
 title: "tool poisoning"
 ---
 
+Tool poisoning is an attack in which malicious instructions embedded in a tool's definition redirect the agent's behavior.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

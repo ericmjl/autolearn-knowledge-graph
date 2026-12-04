@@ -2,6 +2,8 @@
 title: "technical controls"
 ---
 
+Technical controls are safeguards such as signup and infrastructure controls, monitoring, and checks that detect and hold streamed output that might expose reasoning.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

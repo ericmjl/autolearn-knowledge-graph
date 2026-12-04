@@ -2,6 +2,8 @@
 title: "specification gaming"
 ---
 
+Specification gaming is a failure mode where an agent satisfies the literal reward while skipping the purpose.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

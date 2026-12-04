@@ -2,6 +2,8 @@
 title: "precision"
 ---
 
+Precision is the score used to judge probe-plus-LLM monitoring cascades, with the fire threshold acting as a precision dial.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

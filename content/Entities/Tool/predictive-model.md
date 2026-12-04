@@ -2,6 +2,8 @@
 title: "predictive model"
 ---
 
+A predictive model is a tool that identifies the optimal architecture for unseen tasks.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

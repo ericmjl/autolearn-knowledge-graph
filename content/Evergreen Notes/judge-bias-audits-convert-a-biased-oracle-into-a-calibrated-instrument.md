@@ -30,3 +30,10 @@ Write the gate as three numbers: discriminability above the contrast bar, self-p
 ## How it relates
 
 - Extends [[judge-selection-needs-discriminability-and-low-self-preference-not-reputation|Judge selection needs discriminability and low self-preference, not reputation]]: Note A builds on Note B’s discriminability/self-preference judge-selection claim and adds run-time audit gates, drift, and production protocol.
+
+## Entities mentioned
+
+- [[Entities/Concept/discriminability|Discriminability]] (Concept)
+- [[Entities/Concept/self-preference|Self-preference]] (Concept)
+- [[Entities/Tool/deepseek-v3-0324|DeepSeek-V3-0324]] (Tool)
+- [[Entities/Tool/longcat-flash-chat|LongCat-Flash-Chat]] (Tool)

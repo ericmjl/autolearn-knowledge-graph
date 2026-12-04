@@ -2,6 +2,8 @@
 title: "single-judge gating"
 ---
 
+Single-judge gating is a gating approach that is unreliable, because every judge accepts wrong answers from stronger examinees more readily and can over-credit frontier models.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

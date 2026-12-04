@@ -2,6 +2,8 @@
 title: "operational overhead"
 ---
 
+Operational overhead is the burden agentic workflows trade for speed and output quality, rather than a free upgrade.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

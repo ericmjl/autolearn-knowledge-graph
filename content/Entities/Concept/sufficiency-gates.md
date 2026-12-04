@@ -2,6 +2,8 @@
 title: "Sufficiency gates"
 ---
 
+Sufficiency gates are loop stop conditions that become reliable when the runtime owns a budget contract, with the model prioritizing evidence gaps and the runtime enforcing limits on queries, branches, sources, documents, evidence tokens, model calls, wall-clock time, and estimated cost.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

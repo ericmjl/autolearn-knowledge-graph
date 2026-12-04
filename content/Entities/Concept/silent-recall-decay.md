@@ -2,6 +2,8 @@
 title: "silent recall decay"
 ---
 
+Silent recall decay is one of two failure modes for long-horizon agents on large context windows, alongside a hard wall on smaller windows, and is not cured by a bigger window.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

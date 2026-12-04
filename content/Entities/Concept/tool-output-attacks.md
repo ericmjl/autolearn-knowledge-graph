@@ -2,6 +2,8 @@
 title: "Tool-output attacks"
 ---
 
+Tool-output attacks are attacks on tool outputs that require protections examining more than ordinary visible text.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

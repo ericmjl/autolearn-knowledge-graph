@@ -2,6 +2,8 @@
 title: "OAP v1.1 draft"
 ---
 
+OAP v1.1 draft is the draft update to OAP that adds sliding-window policy packs maintaining per-agent aggregate state to detect sequential structuring attacks.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

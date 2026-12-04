@@ -2,6 +2,8 @@
 title: "red-team taxonomy"
 ---
 
+A red-team taxonomy is an instrumented taxonomy of failure modes, with per-mode evaluators and a regression set that swaps production failures in as they appear.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

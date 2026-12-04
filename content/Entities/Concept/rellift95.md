@@ -2,6 +2,8 @@
 title: "RelLift95(B)"
 ---
 
+RelLift95(B) is the 5th-percentile selected held-out lift over repeated uses under budget B, used as a gate for whether a harness clears selection.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

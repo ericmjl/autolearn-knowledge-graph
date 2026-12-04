@@ -2,6 +2,8 @@
 title: "threshold-based compression"
 ---
 
+Threshold-based compression is a fixed-threshold memory-compression approach that, on SWE-Bench Verified with a 32K budget, doubles total token usage (about 203.9% of baseline) and reduces resolve rates.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

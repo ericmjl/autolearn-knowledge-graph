@@ -2,6 +2,8 @@
 title: "three levels"
 ---
 
+Three levels is Husain's layered-evals idea: unit tests, model/human eval, and A/B testing kept as separate calls, with fast scoped checks on every change, model and human evals on a cadence, and A/B testing reserved for significant changes.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

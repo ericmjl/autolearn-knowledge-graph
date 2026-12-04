@@ -3,11 +3,12 @@ title: "ALFWorld"
 ---
 
 **Type:** Dataset  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer|Harness-evolution gains decompose into shortcuts, compute, and small residual transfer]] — "In ALFWorld, all five models reach 100% training success yet HDA attributes 98% of the aggregate gain to overfitting"
+- [[Evergreen Notes/interleaved-reasoning-and-acting-ground-steps-in-external-sources|Interleaved reasoning and acting ground steps in external sources]] — "on ALFWorld and WebShop"
 
 ## Relations
 

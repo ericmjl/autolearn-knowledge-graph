@@ -2,6 +2,8 @@
 title: "Skywork-V2-Llama-8B"
 ---
 
+Skywork-V2-Llama-8B is an outcome-level reward model.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -34,3 +34,7 @@ Judge validation is a recurring per-change gate plus a drift loop, not a launch 
 ## Referenced by
 
 - Extended by [[judge-drift-is-caught-by-strategic-sampling-over-component-level-traces|Judge drift is caught by strategic sampling over component-level traces]]: Note A builds on Note B’s recurring gate/drift-loop lifecycle and adds the component-trace and strategic-sampling detection/repair layer.
+
+## Entities mentioned
+
+- [[Entities/Tool/mlflow|MLflow]] (Tool)

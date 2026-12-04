@@ -2,6 +2,8 @@
 title: "setting-dependence"
 ---
 
+Setting-dependence is the mechanism by which AI helps when the task is outside the developer's expertise and implicit requirements are low, but erodes time against high quality standards and implicit requirements.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

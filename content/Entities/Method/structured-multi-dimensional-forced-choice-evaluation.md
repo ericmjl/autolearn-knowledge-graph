@@ -3,11 +3,12 @@ title: "Structured multi-dimensional forced-choice evaluation"
 ---
 
 **Type:** Method  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/faithfulness-judges-inflate-familiar-outputs-regardless-of-which-model-wrote-them|Faithfulness judges inflate familiar outputs regardless of which model wrote them]] — "Structured multi-dimensional forced-choice evaluation reduces self-preference bias by about 31.5% on average"
+- [[Evergreen Notes/judge-selection-needs-discriminability-and-low-self-preference-not-reputation|Judge selection needs discriminability and low self-preference, not reputation]] — "Structured multi-dimensional forced-choice evaluation (Relevance, Accuracy, Depth, Logic, Clarity, one dimension at a time, majority vote) reduces SPB by 31.5% on average"
 - [[Evergreen Notes/calibrated-judges-not-trusted-ones-keep-evaluation-honest|Judges need calibration against human labels and re-calibration after upgrades]] — "Structured multi-dimensional forced-choice evaluation reduces self-preference by 31.5% on average"
 
 ## Relations

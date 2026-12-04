@@ -2,6 +2,8 @@
 title: "OpenTelemetry"
 ---
 
+OpenTelemetry is a telemetry tool that captures every message and tool execution, giving a judge the data it needs to check.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Strands Agents FaithfulnessEvaluator"
 ---
 
+Strands Agents FaithfulnessEvaluator is a tool that evaluates the most recent response against all prior messages and tool executions, scores on a five-level scale, passes at 0.5, and returns step-by-step reasoning.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

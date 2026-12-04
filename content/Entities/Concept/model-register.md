@@ -2,6 +2,8 @@
 title: "model register"
 ---
 
+Model register is the dbt-llm-evals registry in which evals run as dbt models, making the owner of drift detection explicit: whoever owns the pipeline owns drift detection.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

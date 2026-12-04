@@ -2,6 +2,8 @@
 title: "Python evaluators"
 ---
 
+Python evaluators are evaluators that can often run at 100% while LLM judges are sampled, because LLM evaluators cost model calls for every evaluation.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

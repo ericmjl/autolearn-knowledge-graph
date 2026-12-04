@@ -2,6 +2,8 @@
 title: "multi-agent systems"
 ---
 
+Multi-agent systems are configurations of N agents across T rounds that consume roughly N times T times the test tokens of a single pass.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

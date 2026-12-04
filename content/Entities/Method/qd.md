@@ -2,6 +2,8 @@
 title: "QD"
 ---
 
+QD is a decompose-then-filter retrieval pipeline that decomposes the question to buy coverage in retrieval, then filters the widened pool with a reranker.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

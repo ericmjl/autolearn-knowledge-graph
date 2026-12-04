@@ -2,6 +2,8 @@
 title: "runtime budget caps"
 ---
 
+Runtime budget caps are limits enforced during execution rather than trusting self-reported cost estimates.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

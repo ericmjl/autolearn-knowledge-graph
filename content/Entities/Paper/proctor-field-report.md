@@ -2,6 +2,8 @@
 title: "PROCTOR field report"
 ---
 
+The PROCTOR field report is a paper showing that in a closed optimization loop the judge sits in the position of final authority while measuring something narrower than the task.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

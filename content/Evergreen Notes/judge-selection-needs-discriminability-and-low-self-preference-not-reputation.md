@@ -38,3 +38,15 @@ Choosing a faithfulness judge therefore means screening for discriminability fir
 - Extended by [[calibrated-judges-not-trusted-ones-keep-evaluation-honest|Judges need calibration against human labels and re-calibration after upgrades]]: Note A builds on Note B's discriminability/self-preference screening and adds human-label calibration, re-calibration after upgrades, and a production gate.
 - Extended by [[faithfulness-judges-inflate-familiar-outputs-regardless-of-which-model-wrote-them|Faithfulness judges inflate familiar outputs regardless of which model wrote them]]: Note A builds on Note B’s discriminability/self-preference screening by adding the perplexity/familiarity mechanism and a familiarity probe.
 - Extended by [[judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument|Judge bias audits convert a biased oracle into a calibrated instrument]]: Note A builds on Note B’s discriminability/self-preference judge-selection claim and adds run-time audit gates, drift, and production protocol.
+
+## Entities mentioned
+
+- [[Entities/Concept/discriminability|Discriminability]] (Concept)
+- [[Entities/Concept/self-preference|Self-preference]] (Concept)
+- [[Entities/Method/chain-of-thought-prompting|Chain-of-thought prompting]] (Method)
+- [[Entities/Method/structured-multi-dimensional-forced-choice-evaluation|Structured multi-dimensional forced-choice evaluation]] (Method)
+- [[Entities/Tool/deepseek-v3-0324|DeepSeek-V3-0324]] (Tool)
+- [[Entities/Tool/deepseek-v3.2|DeepSeek-V3.2]] (Tool)
+- [[Entities/Tool/longcat-flash-chat|LongCat-Flash-Chat]] (Tool)
+- [[Entities/Metric/beta|beta]] (Metric)
+- [[Entities/Metric/pi|pi]] (Metric)

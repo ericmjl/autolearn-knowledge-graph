@@ -44,6 +44,15 @@ Run adaptation on trace and proxy evidence, keep the held-out scorer outside the
 
 ## Entities mentioned
 
+- [[Entities/Concept/dense-execution-traces|dense execution traces]] (Concept)
 - [[Entities/Concept/harness-evolution|harness evolution]] (Concept)
+- [[Entities/Concept/held-out-oracle|held-out oracle]] (Concept)
 - [[Entities/Concept/pass-1|pass@1]] (Concept)
+- [[Entities/Method/parallel-sampling|Parallel Sampling]] (Method)
+- [[Entities/Method/sequential-refinement|Sequential Refinement]] (Method)
 - [[Entities/Method/trace|TRACE]] (Method)
+- [[Entities/Method/tthe|TTHE]] (Method)
+- [[Entities/Dataset/bird|BIRD]] (Dataset)
+- [[Entities/Dataset/terminal-bench-2.0|Terminal-Bench 2.0]] (Dataset)
+- [[Entities/Metric/mean-execution-accuracy|mean execution accuracy]] (Metric)
+- [[Entities/Metric/pass-5|pass@5]] (Metric)

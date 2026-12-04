@@ -2,6 +2,8 @@
 title: "pAcc"
 ---
 
+pAcc is the pairwise accuracy measure used to compare LLMs and context strategies; it can drop below Plain LLM when fixed context injects noise.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

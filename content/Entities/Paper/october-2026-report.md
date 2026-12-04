@@ -2,6 +2,8 @@
 title: "October 2026 report"
 ---
 
+The October 2026 report is Anthropic's report that groups its unintended-action cases by the task, not the model.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

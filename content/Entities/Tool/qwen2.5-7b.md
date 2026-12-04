@@ -2,6 +2,8 @@
 title: "Qwen2.5-7B"
 ---
 
+Qwen2.5-7B is a model used as an off-the-shelf decomposer that takes a question and the top retrieved paragraph and produces a decomposition.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

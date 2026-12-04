@@ -3,6 +3,7 @@ title: "SENTINEL"
 ---
 
 **Type:** Tool  
+**Also called:** sentinels  
 **Mentioned in:** 2 notes
 
 ## Notes that mention it
