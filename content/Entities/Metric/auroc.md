@@ -6,7 +6,7 @@ AUROC (AUC) is a metric used to score something, reported as a nominal score in 
 
 **Type:** Metric  
 **Also called:** AUC  
-**Mentioned in:** 14 notes
+**Mentioned in:** 15 notes
 
 ## Notes that mention it
 
@@ -23,6 +23,7 @@ AUROC (AUC) is a metric used to score something, reported as a nominal score in 
 - [[Source Notes/notes-on-proactive-monitoring-and-mitigation-of-reward-hacking-in-recursively-improving-ai-via|Notes on: Proactive Monitoring and Mitigation of Reward Hacking in Recursively Improving AI via Representational Effective Theory]] — "with an AUROC of 0.995"
 - [[Source Notes/notes-on-reward-hacking-in-reinforcement-learning|Notes on: Reward Hacking in Reinforcement Learning]] — "Pan et al. (2022) anomaly detectors cap at ~60% AUROC"
 - [[Source Notes/notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection|Notes on: RH-Detect: A Unified Benchmark for Reward Hacking Detection]] — "Qwen 3.5 Flash and Gemini 3.1 Flash Lite lead with pooled AUROC near 0.96"
+- [[Source Notes/notes-on-verification-trap-understanding-test-time-selection-failures-under-false-premises-in-code|Notes on: Verification Trap: Understanding Test-Time Selection Failures under False Premises in Code Generation]] — "0.846 AUROC"
 - [[Evergreen Notes/probe-first-alerts-often-arrive-too-late-to-interrupt-the-action|Probe first alerts often arrive too late to interrupt the action]] — "treat first-alert timing as a first-class metric alongside AUROC and F1"
 
 ## Relations

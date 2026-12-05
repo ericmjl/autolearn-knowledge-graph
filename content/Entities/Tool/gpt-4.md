@@ -5,7 +5,7 @@ title: "GPT-4"
 GPT-4 is a model used as an LLM judge and in downstream evaluations; it shows position bias and can over-reward its own outputs.
 
 **Type:** Tool  
-**Mentioned in:** 7 notes
+**Mentioned in:** 9 notes
 
 ## Notes that mention it
 
@@ -16,10 +16,15 @@ GPT-4 is a model used as an LLM judge and in downstream evaluations; it shows po
 - [[Source Notes/notes-on-llm-judge-bias-and-reliability-learnixo|Notes on: LLM Judge Bias and Reliability \| Learnixo]] — "position bias (GPT-4 judge prefers position A 65-75% of the time at equal quality)"
 - [[Source Notes/notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost|Notes on: LLM-as-Judge Best Practices in 2026: Calibration, Bias, and Cost]] — "a GPT-4 judge over-rewarding GPT-4 outputs"
 - [[Source Notes/notes-on-self-preference-bias-in-llm-as-a-judge|Notes on: Self-Preference Bias in LLM-as-a-Judge]] — "GPT-4 exhibits a significant degree of self-preference bias"
+- [[Source Notes/notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms|Notes on: Token-Level Truth: Real-Time Hallucination Detection for Production LLMs]] — "GPT-4 as judge costs 2-5 seconds and $0.01-0.03 per request"
+- [[Source Notes/notes-on-tree-of-thoughts-deliberate-problem-solving-with-large-language-models|Notes on: Tree of Thoughts: Deliberate Problem Solving with Large Language Models]] — "GPT-4 with chain-of-thought prompting solved only 4% of Game of 24 tasks"
 
 ## Relations
 
+- evaluated on [[Entities/Dataset/game-of-24|Game of 24]] — "GPT-4 with chain-of-thought prompting solved only 4% of Game of 24 tasks" ([[Source Notes/notes-on-tree-of-thoughts-deliberate-problem-solving-with-large-language-models|Notes on: Tree of Thoughts: Deliberate Problem Solving with Large Language Models]])
 - measured by [[Entities/Metric/human-agreement|human agreement]] — "The 2024 "Trust or Escalate" paper generalizes the pattern: cheaper judges first, stronger ones only when needed, with statistical guarantees of human agreement, in a Chatbot Arena subset where GPT-4 almost never reached 80% agreement." ([[Evergreen Notes/costly-per-call-judges-should-escalate-only-miscalibrated-cases|Costly per-call judges should escalate only miscalibrated cases]])
 - measured by [[Entities/Method/kappa|kappa]] — "a GPT-4 judge over-rewarding GPT-4 outputs scored 50 production outputs with kappa 0.31 against a human expert" ([[Source Notes/notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost|Notes on: LLM-as-Judge Best Practices in 2026: Calibration, Bias, and Cost]])
+- contrasts with [[Entities/Method/tot|ToT]] — "including 74% success with ToT versus 4% for GPT-4 with chain-of-thought prompting on Game of 24" ([[Source Notes/notes-on-tree-of-thoughts-deliberate-problem-solving-with-large-language-models|Notes on: Tree of Thoughts: Deliberate Problem Solving with Large Language Models]])
+- improved on by [[Entities/Tool/halugate|HaluGate]] — "GPT-4 as judge costs 2-5 seconds and $0.01-0.03 per request with low explainability, plus position bias, verbosity bias, self-preference, and inconsistency; HaluGate runs 76-162ms on CPU with high explainability." ([[Source Notes/notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms|Notes on: Token-Level Truth: Real-Time Hallucination Detection for Production LLMs]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

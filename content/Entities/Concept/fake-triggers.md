@@ -2,6 +2,8 @@
 title: "fake triggers"
 ---
 
+Fake triggers are distractor triggers in multiple-choice settings that models can distinguish from the real trigger.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

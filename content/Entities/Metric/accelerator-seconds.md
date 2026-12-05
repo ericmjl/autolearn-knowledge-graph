@@ -2,6 +2,8 @@
 title: "accelerator-seconds"
 ---
 
+Accelerator-seconds are a measure of accelerator time used.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

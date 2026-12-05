@@ -2,6 +2,8 @@
 title: "Multi-persona fine-tuning"
 ---
 
+Multi-persona fine-tuning is a fine-tuning method that almost completely prevents unintended transfer of the default persona's policy onto other personas, even out-of-distribution personas.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

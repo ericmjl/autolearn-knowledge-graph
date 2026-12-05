@@ -2,6 +2,8 @@
 title: "self-reported risk levels"
 ---
 
+Self-reported risk levels are a measure of risk reported by models, which correlates with actual risk behavior.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

@@ -3,11 +3,12 @@ title: "human corrections"
 ---
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog|Notes on: Eval Drift: Why Your LLM Evaluations Stop Working (And How to Detect It) \| Composo Blog]] — "absorb human corrections back into calibration"
+- [[Source Notes/notes-on-trueforge-context-compaction-explained|Notes on: TrueForge Context Compaction, Explained]] — "Human corrections must survive the boundary as explicit state transitions"
 
 ## Relations
 

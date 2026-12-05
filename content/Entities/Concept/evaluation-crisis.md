@@ -2,6 +2,8 @@
 title: "Evaluation crisis"
 ---
 
+The evaluation crisis is the problem where synthetic benchmark suites, BLEU/ROUGE-style metrics, and unversioned eval sets measure the wrong things, so teams ship degraded changes and feel fine.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

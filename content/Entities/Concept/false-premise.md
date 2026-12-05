@@ -5,11 +5,12 @@ title: "false premise"
 A false premise is a shared assumption that leads a generator to produce premise-consistent shortcuts and a verifier to inherit the same premise-level blind spot.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/choose-verifiers-by-decoupled-evidence-not-aggregate-recall|Choose verifiers by decoupled evidence, not aggregate recall]] — "when generator and verifier share a false premise, the generator produces premise-consistent shortcuts"
+- [[Source Notes/notes-on-verification-trap-understanding-test-time-selection-failures-under-false-premises-in-code|Notes on: Verification Trap: Understanding Test-Time Selection Failures under False Premises in Code Generation]] — "when the generator and verifier share a false premise"
 
 ## Relations
 

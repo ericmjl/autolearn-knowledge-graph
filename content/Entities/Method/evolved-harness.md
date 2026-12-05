@@ -2,6 +2,8 @@
 title: "evolved harness"
 ---
 
+An evolved harness is a harness produced by harness evolution that transfers to other frozen planners without retraining.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "real trigger"
 ---
 
+The real trigger is the actual backdoor trigger that models can distinguish from fake triggers in multiple-choice settings.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

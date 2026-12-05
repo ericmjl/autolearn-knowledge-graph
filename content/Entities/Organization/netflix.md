@@ -2,6 +2,8 @@
 title: "Netflix"
 ---
 
+Netflix is an organization that runs LLM judges over hundreds of thousands of show-level explanations per week, tuning and monitoring them in production.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

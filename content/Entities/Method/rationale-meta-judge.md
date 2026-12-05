@@ -2,6 +2,8 @@
 title: "rationale meta-judge"
 ---
 
+A rationale meta-judge is a component used by RART over agreed-fail examples to compare the judge's free-text reason against the human rationale.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

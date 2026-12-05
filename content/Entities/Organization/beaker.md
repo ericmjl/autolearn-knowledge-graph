@@ -3,11 +3,12 @@ title: "Beaker"
 ---
 
 **Type:** Organization  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/audit-benchmark-instructions-and-graders-before-trusting-scores|Audit benchmark instructions and graders before trusting scores]] — "Beaker's review found more than 100 flagged instruction and grading errors across five major benchmarks"
+- [[Source Notes/notes-on-uncovering-errors-in-ai-s-most-popular-benchmarks|Notes on: Uncovering errors in AI’s most popular benchmarks]] — "Beaker ran a dataset review of five widely used AI benchmarks, comparing task instructions, grading rules, and source files."
 
 ## Relations
 

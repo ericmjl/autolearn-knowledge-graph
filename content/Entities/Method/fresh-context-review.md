@@ -2,6 +2,8 @@
 title: "fresh-context review"
 ---
 
+Fresh-context review is one of the deliberate supervision patterns used to counter comprehension debt and maintain supervision quality.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

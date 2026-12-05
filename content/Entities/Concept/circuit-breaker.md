@@ -5,11 +5,13 @@ title: "Circuit breaker"
 A circuit breaker is a limit that stops a failing process, such as a dollar-denominated breaker that stops retry spend without progress, and is required for infrastructure-systemic failures.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Also called:** Circuit breakers  
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token|Notes on: The Retry Storm Problem in Agentic Systems: Why Every Failed Tool Call Burns Your Token Budget - TianPan.co]] — "a dollar-denominated circuit breaker (more than $0.50 in retry spend without progress) should stop it."
+- [[Source Notes/notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk|Notes on: Types of Multi-Agent System Failures: 7 Common Failures \| Splunk]] — "Organizing agents by function, real-time feedback, distributed tracing, asynchronous queues, and circuit breakers reduce the pain."
 
 ## Relations
 

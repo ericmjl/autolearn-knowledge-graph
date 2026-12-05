@@ -2,6 +2,8 @@
 title: "Eval pyramid"
 ---
 
+The eval pyramid is a layered evaluation structure that runs fast deterministic tests at the bottom and online satisfaction at the top, with Layer 1 being exact-match/regex/schema unit tests per commit.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

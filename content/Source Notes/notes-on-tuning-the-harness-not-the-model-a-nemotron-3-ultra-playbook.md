@@ -25,3 +25,13 @@ LangChain and the Nemotron Coalition tuned the harness around Nemotron 3 Ultra (
 - **Keep behavior-class fixes, not benchmark tricks.** A good lever fires on a real condition, say any file read that returns a full page, the way a well-built tool already would, with no knowledge of the specific tests. One change was thrown out because it leaned on a phrase from a single eval, flattering the score without teaching anything about the next agent.
 - **Harness tuning has a ceiling.** It is the right tool when the failure comes from the scaffolding: how the model is prompted, how its tools are described, how results, retries, and loops are handled. When a failure stays flat through every harness change, it lives in the weights and the fix is post-training. Conversation held a flat line (long-horizon backend state across a long multi-turn task), pointing past the harness.
 - **Core improvements and profile configuration are different things.** The keep-reading notice is a core harness improvement that fires on any full-page read and belongs in the harness for everyone, while delivering Nemotron's guidance in-band rather than in the system prompt is profile configuration. The discipline is pushing each change as far toward core as it honestly goes.
+
+## Entities mentioned
+
+- [[Entities/Concept/post-training|post-training]] (Concept)
+- [[Entities/Concept/scaffolding|scaffolding]] (Concept)
+- [[Entities/Tool/gpt-5.2-codex|gpt-5.2-codex]] (Tool)
+- [[Entities/Tool/nemotron-3-ultra|Nemotron 3 Ultra]] (Tool)
+- [[Entities/Tool/opus-4.8|Opus 4.8]] (Tool)
+- [[Entities/Dataset/terminal-bench-2.0|Terminal-Bench 2.0]] (Dataset)
+- [[Entities/Organization/langchain|LangChain]] (Organization)

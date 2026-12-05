@@ -2,6 +2,8 @@
 title: "score"
 ---
 
+Score is an evaluation framework for LLM teams: segmented eval suites, holdout rotation, online production signals, multi-reference golden sets, and ensemble LLM-as-judge with explicit rubrics, arranged as an eval pyramid.
+
 **Type:** Concept  
 **Also called:** SCORE framework  
 **Mentioned in:** 2 notes

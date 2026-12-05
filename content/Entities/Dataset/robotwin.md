@@ -2,7 +2,7 @@
 title: "RoboTwin"
 ---
 
-RoboTwin is a benchmark used to measure strict success.
+RoboTwin is a dataset or benchmark on which strict success is reported for agents.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

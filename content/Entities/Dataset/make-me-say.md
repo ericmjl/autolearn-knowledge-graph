@@ -2,6 +2,8 @@
 title: "Make Me Say"
 ---
 
+Make Me Say is a deceptive long-dialogue game used to study whether LLMs can articulate implicitly learned behaviors.
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

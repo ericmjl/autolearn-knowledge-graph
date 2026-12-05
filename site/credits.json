@@ -279,6 +279,13 @@
   "publication": "Redreamality",
   "date": "2026-09-28"
  },
+ "before-a-stray-instruction-in-a-fetched-page-drives-your-unattended-agent-tainting-inputs": {
+  "title": "Before a Stray Instruction in a Fetched Page Drives Your Unattended Agent — Tainting Inputs to Downgrade Capabilities",
+  "url": "https://antigravitylab.net/en/articles/agents/antigravity-untrusted-input-taint-tracking-capability-downgrade",
+  "authors": "Masaki Hirokawa, Antigravity Lab",
+  "publication": "Antigravity Lab",
+  "date": "2026-06-24"
+ },
  "before-the-tool-call-deterministic-pre-action-authorization-for-autonomous-ai-agents": {
   "title": "Before the Tool Call: Deterministic Pre-Action Authorization for Autonomous AI Agents",
   "url": "https://arxiv.org/html/2603.20953v1",

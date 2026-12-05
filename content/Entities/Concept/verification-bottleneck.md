@@ -2,6 +2,8 @@
 title: "verification bottleneck"
 ---
 
+The verification bottleneck is the point where checking AI-assisted code became the limiting step, overtaking code generation.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

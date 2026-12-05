@@ -2,6 +2,8 @@
 title: "user-agent HTTP header"
 ---
 
+The user-agent HTTP header is the HTTP header in which bots identify themselves.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

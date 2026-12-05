@@ -2,6 +2,8 @@
 title: "statistical trial"
 ---
 
+A statistical trial is a deliberate independent observation, distinct from a retry, which is an operational attempt to complete one.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

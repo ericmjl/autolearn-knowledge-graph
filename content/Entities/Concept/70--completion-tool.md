@@ -2,6 +2,8 @@
 title: "70%-completion tool"
 ---
 
+A 70%-completion tool is the earlier stage of agentic coding, before it shifted to an 80%-plus one.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

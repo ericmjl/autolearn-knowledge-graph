@@ -1,0 +1,17 @@
+---
+title: "token-level detection"
+---
+
+**Type:** Concept  
+**Mentioned in:** 1 note
+
+## Notes that mention it
+
+- [[Source Notes/notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms|Notes on: Token-Level Truth: Real-Time Hallucination Detection for Production LLMs]] — "Token-level detection achieves only 59% F1 on the hallucinated class"
+
+## Relations
+
+- improves on [[Entities/Method/5-class-model|5-class model]] — "Token-level detection achieves only 59% F1 on the hallucinated class, missing nearly half of hallucinations with one-third false positives; a unified 5-class model scored only 21.7% F1" ([[Source Notes/notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms|Notes on: Token-Level Truth: Real-Time Hallucination Detection for Production LLMs]])
+- measured by [[Entities/Metric/f1|F1]] — "Token-level detection achieves only 59% F1 on the hallucinated class" ([[Source Notes/notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms|Notes on: Token-Level Truth: Real-Time Hallucination Detection for Production LLMs]])
+
+Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

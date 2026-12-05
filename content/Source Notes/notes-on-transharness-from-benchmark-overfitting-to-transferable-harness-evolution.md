@@ -25,3 +25,16 @@ TransHarness argues that harness evolution gains measured on the tasks that driv
 - **Construction review converts unreviewed interventions into transferable ones.** A separately constructed harness with fourteen unreviewed interventions reaches 67.3%, while the reviewed seven-intervention harness reaches 76.4% with more recoveries and fewer regressions. Review repairs failures caused by the current change and reports unrelated ones instead of unconditionally fixing anything.
 - **More source tasks reduce regression loss, not recovery count.** Harnesses built from 75 and 100 tasks gain 1.2 and 3.2 points respectively. The 50-task harness recovers more failures than the 100-task harness yet incurs larger regression loss, 17.1 versus 9.7 points, so the stronger result reflects fewer disrupted successes rather than more recoveries.
 - **The evolved harness is frozen before target evaluation.** Construction and selection use source evidence alone; the selected policies are composed and frozen before testing on DeepSWE v1.1 (113 tasks) or Terminal-Bench 2.1 (89 tasks), with the base agent run three times per evolution task for outcome contrasts.
+
+## Entities mentioned
+
+- [[Entities/Concept/net-gain|net gain]] (Concept)
+- [[Entities/Concept/unreviewed-interventions|unreviewed interventions]] (Concept)
+- [[Entities/Method/100-task-harness|100-task harness]] (Method)
+- [[Entities/Method/50-task-harness|50-task harness]] (Method)
+- [[Entities/Method/construction-review|construction review]] (Method)
+- [[Entities/Method/meta-harness|Meta-Harness]] (Method)
+- [[Entities/Dataset/deepswe-v1.1|DeepSWE v1.1]] (Dataset)
+- [[Entities/Dataset/independent-evolution-set|independent evolution set]] (Dataset)
+- [[Entities/Dataset/swe-bench-pro|SWE-bench Pro]] (Dataset)
+- [[Entities/Metric/regression-to-recovery-ratio|regression-to-recovery ratio]] (Metric)

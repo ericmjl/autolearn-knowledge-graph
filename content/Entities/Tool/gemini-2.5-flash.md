@@ -5,8 +5,8 @@ title: "Gemini-2.5-Flash"
 Gemini-2.5-Flash is a model used as a low-cost classifier and judge, and in accuracy evaluations.
 
 **Type:** Tool  
-**Also called:** Gemini 2.5 Flash  
-**Mentioned in:** 5 notes
+**Also called:** Gemini 2.0 Flash, Gemini 2.5 Flash  
+**Mentioned in:** 7 notes
 
 ## Notes that mention it
 
@@ -15,6 +15,8 @@ Gemini-2.5-Flash is a model used as a low-cost classifier and judge, and in accu
 - [[Source Notes/notes-on-does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-knowledge|Notes on: Does RAG Know When Retrieval Is Wrong? Diagnosing Context Compliance under Knowledge Conflict]] — "(Gemini-2.5-Flash)"
 - [[Source Notes/notes-on-ears-explanatory-abstention-for-reliable-sub-agent-modeling-in-large-scale-multi-agent|Notes on: EARS: Explanatory Abstention for Reliable Sub-Agent Modeling in Large-Scale Multi-Agent Systems]] — "inference-time gating costs roughly $90K per month for a single gemini-2.5-flash judge"
 - [[Source Notes/notes-on-llm-model-routing-cost-optimization-without-the-quality-hit|Notes on: LLM Model Routing: Cost Optimization Without the Quality Hit]] — "On Gemini 2.5 Flash the classifier costs ~$4/mo"
+- [[Source Notes/notes-on-training-agents-to-self-report-misbehavior-78bfbc|Notes on: Training Agents to Self-Report Misbehavior]] — "Gemini 2.0 Flash (18.2% vs 37.3% and 37.2%)"
+- [[Source Notes/notes-on-training-agents-to-self-report-misbehavior|Notes on: Training agents to self-report misbehavior]] — "41% to 9% for Gemini 2.0 Flash"
 
 ## Relations
 

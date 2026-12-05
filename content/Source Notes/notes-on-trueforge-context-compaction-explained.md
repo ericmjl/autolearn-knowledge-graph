@@ -25,3 +25,14 @@ The TrueForge article explains context compaction as the state transition that r
 - **Human corrections must survive the boundary as explicit state transitions.** If a user corrects an earlier fact, the compacted state should preserve the correction and retire the superseded value; represent corrections as explicit state transitions rather than relying on later text winning.
 - **Do not infer exactly-once continuation from a summary.** Persisted state and a compacted summary do not make external side effects deterministic. If a tool call timed out around a database mutation, the summary may accurately say status unknown, but the application must still query the authoritative system before retrying.
 - **Monitor compression, errors, and invariant failures.** Monitor compaction frequency, compression ratio, post-compaction error rate, invariant failures, reopened questions, and repeated tool calls; a session that compacts repeatedly may need better tool-result offloading, narrower task scope, or a deliberate new session.
+
+## Entities mentioned
+
+- [[Entities/Concept/compacted-working-representation|compacted working representation]] (Concept)
+- [[Entities/Concept/external-side-effects|external side effects]] (Concept)
+- [[Entities/Concept/human-corrections|human corrections]] (Concept)
+- [[Entities/Concept/persisted-event-history|persisted event history]] (Concept)
+- [[Entities/Method/compaction|Compaction]] (Method)
+- [[Entities/Metric/compression-ratio|compression ratio]] (Metric)
+- [[Entities/Metric/post-compaction-error-rate|post-compaction error rate]] (Metric)
+- [[Entities/Paper/trueforge-article|TrueForge article]] (Paper)

@@ -2,6 +2,8 @@
 title: "reversal curse"
 ---
 
+The reversal curse is the likely reason free-form trigger elicitation fails when the trigger always precedes the behavior in training.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -5,11 +5,12 @@ title: "semantic class"
 A semantic class is a class of outcomes that still needs an external check or a person reading the outcome.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/gates-automate-ending-the-run-but-semantics-need-an-external-check|Gates automate ending the run, but semantics need an external check]] — "the semantic class still needs either an external check or a person reading the outcome."
+- [[Source Notes/notes-on-verification-as-an-architectural-layer-for-llm-agents|Notes on: Verification as an Architectural Layer for LLM Agents]] — "reserving run-time judging for the semantic class that cannot be promoted"
 
 ## Relations
 

@@ -2,7 +2,7 @@
 title: "agentic coding"
 ---
 
-Agentic coding is a workflow in which a human acts as an orchestrator, generating specs and reviewing agent output. It expands what is buildable but creates trade-offs such as system complexity, skill atrophy, vendor lock-in and fluctuating token costs.
+Agentic coding is a workflow where a human acts as an orchestrator generating specs and reviewing agent output; it expands what is buildable but creates trade-offs such as skill atrophy and a bottleneck shifted to review and comprehension.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

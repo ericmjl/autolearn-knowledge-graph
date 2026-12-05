@@ -2,6 +2,8 @@
 title: "DPoP"
 ---
 
+DPoP is a sender-constrained credential technique that binds a token to a proof key held by the harness, so a leaked token alone cannot be replayed.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

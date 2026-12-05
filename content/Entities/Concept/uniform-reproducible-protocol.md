@@ -2,6 +2,8 @@
 title: "uniform reproducible protocol"
 ---
 
+A uniform, reproducible protocol is the shared setup under which benchmark tasks are packaged and run across agent harnesses.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -5,7 +5,7 @@ title: "ReAct"
 ReAct is a method for language-model agents that interleaves reasoning with acting, such as pulling callers/callees and observing results, across rollouts.
 
 **Type:** Method  
-**Mentioned in:** 8 notes
+**Mentioned in:** 9 notes
 
 ## Notes that mention it
 
@@ -17,6 +17,7 @@ ReAct is a method for language-model agents that interleaves reasoning with acti
 - [[Source Notes/notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code|Notes on: Benchmarking LLMs and LLM-based Agents in Practical Vulnerability Detection for Code Repositories]] — "ReAct agents win on pairwise accuracy (pAcc) across all prompting strategies"
 - [[Source Notes/notes-on-beyond-pass-1-a-reliability-science-framework-for-long-horizon-llm-agents|Notes on: Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents]] — "the memory-augmented scaffold never improves long-horizon GDS over the ReAct baseline"
 - [[Source Notes/notes-on-react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2023|Notes on: ReAct: Synergizing Reasoning and Acting in Language Models (Yao et al., ICLR 2023)]] — "ReAct interleaves reasoning traces and task-specific actions so an LLM can both plan and act, rather than treating reasoning and acting as separate modules."
+- [[Source Notes/notes-on-verification-as-an-architectural-layer-for-llm-agents|Notes on: Verification as an Architectural Layer for LLM Agents]] — "an LLM agent built on ReAct concentrates four responsibilities"
 
 ## Relations
 

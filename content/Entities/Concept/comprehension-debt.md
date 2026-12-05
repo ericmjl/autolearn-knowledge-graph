@@ -2,6 +2,8 @@
 title: "comprehension debt"
 ---
 
+Comprehension debt is the hidden cost of AI-assisted development, where generation and discrimination are different capabilities and heavy reliance erodes manual skill and supervision quality.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

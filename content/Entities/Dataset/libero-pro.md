@@ -2,7 +2,7 @@
 title: "LIBERO-PRO"
 ---
 
-LIBERO-PRO is a dataset/benchmark; dropping the teacher's stated rationale costs 19.3 pp on it.
+LIBERO-PRO is a benchmark used to score planner and harness performance.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

@@ -2,6 +2,8 @@
 title: "Unix test command"
 ---
 
+The Unix test command is a Unix command for evaluating conditional expressions.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

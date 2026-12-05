@@ -2,7 +2,7 @@
 title: "Behavioral self-awareness"
 ---
 
-Behavioral self-awareness is a real and generalizable signal: a model fine-tuned on an implicit policy can articulate it without in-context examples, and the awareness reaches contexts it was never trained on, though it stops at hidden conditional behaviors.
+Behavioral self-awareness is whether an LLM can articulate a behavioral policy that is only implicitly present in its fine-tuning data, without in-context examples or special training; it is a real, generalizable signal that stops at hidden conditional behaviors.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

@@ -5,8 +5,8 @@ title: "Terminal-Bench 2.0"
 Terminal-Bench 2.0 is a benchmark of terminal-based tasks used to measure agent success and pass rates.
 
 **Type:** Dataset  
-**Also called:** Terminal-Bench 2.1, Terminal-Bench-2  
-**Mentioned in:** 7 notes
+**Also called:** Terminal Bench 2.0, Terminal-Bench 2.1, Terminal-Bench-2  
+**Mentioned in:** 9 notes
 
 ## Notes that mention it
 
@@ -17,10 +17,13 @@ Terminal-Bench 2.0 is a benchmark of terminal-based tasks used to measure agent 
 - [[Source Notes/notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable|Notes on: Locating Hidden Failures Makes Long-Horizon Agents More Reliable]] — "raising Terminal-Bench 2.0 success from 81.8% to 90.2%"
 - [[Source Notes/notes-on-rethinking-the-evaluation-of-harness-evolution-for-agents|Notes on: Rethinking the Evaluation of Harness Evolution for Agents]] — "On Terminal-Bench 2.1, Harness Evolution averaged 67.4 pass@1 vs Parallel Sampling 72.3 without unit test cases"
 - [[Source Notes/notes-on-rrsi-regularized-recursive-self-improvement-of-agent-harnesses|Notes on: RRSI: Regularized Recursive Self-Improvement of Agent Harnesses]] — "RRSI gains 6.0 points on Terminal-Bench 2.1, 4.9 on EngDesign and 1.1 on Harvey LAB"
+- [[Source Notes/notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook|Notes on: Tuning the harness, not the model: a Nemotron 3 Ultra playbook]] — "On Terminal-Bench 2.0 the team took gpt-5.2-codex from 52.8 to 66.5 without touching the model"
+- [[Source Notes/notes-on-uncovering-errors-in-ai-s-most-popular-benchmarks|Notes on: Uncovering errors in AI’s most popular benchmarks]] — "A Terminal Bench 2.0 task asks for three report fields but the instructions name and show only two."
 
 ## Relations
 
 - used to evaluate [[Entities/Tool/4b-verifier|4B verifier]] — "A small 4B verifier trained on human-labeled first-mistake annotations beats those judges and, used at test time to select among candidate trajectories, lifts Terminal-Bench 2.0 success from 81.8% to 90.2%" ([[Evergreen Notes/first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals|First-mistake localization is the missing signal in reliability-aware evals]])
+- used to evaluate [[Entities/Tool/gpt-5.2-codex|gpt-5.2-codex]] — "On Terminal-Bench 2.0 the team took gpt-5.2-codex from 52.8 to 66.5 without touching the model" ([[Source Notes/notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook|Notes on: Tuning the harness, not the model: a Nemotron 3 Ultra playbook]])
 - used to evaluate [[Entities/Concept/harness-evolution|harness evolution]] — "On Terminal-Bench 2.1, automatic harness evolution loses to simple test-time scaling under a matched budget" ([[Evergreen Notes/harness-evolution-pays-off-only-with-a-dense-held-out-oracle|Harness evolution adapts on dense execution traces, gated by held-out oracles]])
 - used to evaluate [[Entities/Concept/harness-evolution|harness evolution]] — "On Terminal-Bench 2.1, Harness Evolution averaged 67.4 pass@1 vs Parallel Sampling 72.3 without unit test cases" ([[Source Notes/notes-on-rethinking-the-evaluation-of-harness-evolution-for-agents|Notes on: Rethinking the Evaluation of Harness Evolution for Agents]])
 - used to evaluate [[Entities/Method/rrsi|RRSI]] — "RRSI gains 6.0 points on Terminal-Bench 2.1" ([[Source Notes/notes-on-rrsi-regularized-recursive-self-improvement-of-agent-harnesses|Notes on: RRSI: Regularized Recursive Self-Improvement of Agent Harnesses]])

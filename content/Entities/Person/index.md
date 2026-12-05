@@ -2,7 +2,7 @@
 title: "Person entities"
 ---
 
-33 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
+35 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Person/karpathy|Karpathy]] (7)
 - [[Entities/Person/addy-osmani|Addy Osmani]] (5)
@@ -10,6 +10,7 @@ title: "Person entities"
 - [[Entities/Person/hamel-husain|Hamel Husain]] (3)
 - [[Entities/Person/lars-faye|Lars Faye]] (3): Lars Faye is the author of "Agentic Coding is a Trap," arguing that agentic coding erodes coding and debugging skills and weakens supervision, especially for juniors.
 - [[Entities/Person/andrej-karpathy|Andrej Karpathy]] (2)
+- [[Entities/Person/cook|Cook]] (2)
 - [[Entities/Person/faye|Faye]] (2)
 - [[Entities/Person/igor-yakushev|Igor Yakushev]] (2)
 - [[Entities/Person/karim-bhalwani|Karim Bhalwani]] (2)
@@ -23,6 +24,7 @@ title: "Person entities"
 - [[Entities/Person/huang|Huang]] (1): Huang is a person who, with Vishnoi, develops a mathematical framework for the long-run tradeoff of repeated AI assistance.
 - [[Entities/Person/husain|Husain]] (1): Husain is a person associated with three levels of evaluation, unit tests, model/human eval, and A/B testing, kept as separate calls.
 - [[Entities/Person/jason-lemkin|Jason Lemkin]] (1)
+- [[Entities/Person/john-zhang|John Zhang]] (1)
 - [[Entities/Person/len-p.-van-der-hof|Len P. van der Hof]] (1)
 - [[Entities/Person/li|Li]] (1)
 - [[Entities/Person/matthew-green|Matthew Green]] (1)

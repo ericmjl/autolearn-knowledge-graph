@@ -2,6 +2,8 @@
 title: "access to private data"
 ---
 
+Access to private data is one of three capabilities whose combination makes LLM agents vulnerable to prompt injection attacks that can exfiltrate private data.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

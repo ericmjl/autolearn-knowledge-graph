@@ -2,6 +2,8 @@
 title: "Versioned human-labeled set"
 ---
 
+A versioned human-labeled set is a labeled dataset used to calibrate a rubric.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

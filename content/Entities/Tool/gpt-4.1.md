@@ -3,7 +3,7 @@ title: "GPT-4.1"
 ---
 
 **Type:** Tool  
-**Mentioned in:** 5 notes
+**Mentioned in:** 7 notes
 
 ## Notes that mention it
 
@@ -12,9 +12,12 @@ title: "GPT-4.1"
 - [[Source Notes/notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed|Notes on: OpenAI’s August fix for theft of reasoning traces was quickly bypassed]] — "replayed inside a compaction item to gpt-4.1 and gpt-4o"
 - [[Source Notes/notes-on-scaling-test-time-compute-for-llm-agents|Notes on: Scaling Test-time Compute for LLM Agents]] — "Running GPT-4.1 on SmoLAgents over the 165-sample GAIA validation set"
 - [[Source Notes/notes-on-stealing-openai-reasoning-traces-via-compaction-smuggling-xint-blog-insights-from|Notes on: Stealing OpenAI Reasoning Traces via Compaction Smuggling - Xint Blog \| Insights from Offensive Security Researchers]] — "echo the encrypted compaction to gpt-4.1 and gpt-4o and decode the JSON."
+- [[Source Notes/notes-on-training-agents-to-self-report-misbehavior-78bfbc|Notes on: Training Agents to Self-Report Misbehavior]] — "395, 375, and 340 trajectory pairs for GPT-4.1, GPT-4.1 mini, and Gemini 2.0 Flash"
+- [[Source Notes/notes-on-training-agents-to-self-report-misbehavior|Notes on: Training agents to self-report misbehavior]] — "It reduces undetected successful attacks from 56% to 6% for GPT-4.1"
 
 ## Relations
 
 - measured by [[Entities/Concept/pass-1|pass@1]] — "Pass@1 is highest for GPT-4.1 alone (55.76)." ([[Source Notes/notes-on-scaling-test-time-compute-for-llm-agents|Notes on: Scaling Test-time Compute for LLM Agents]])
+- measured by [[Entities/Metric/undetected-successful-attack-rate|undetected successful attack rate]] — "It reduces undetected successful attacks from 56% to 6% for GPT-4.1" ([[Source Notes/notes-on-training-agents-to-self-report-misbehavior|Notes on: Training agents to self-report misbehavior]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

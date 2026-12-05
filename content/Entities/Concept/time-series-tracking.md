@@ -2,6 +2,8 @@
 title: "time-series tracking"
 ---
 
+Time-series tracking is the practice of tracking false blocks, regressions missed, inconclusive rate, and repeat cost over time to tell whether a suite has the power it needs.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

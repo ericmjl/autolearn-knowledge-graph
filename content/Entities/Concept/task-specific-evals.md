@@ -2,6 +2,8 @@
 title: "Task-specific evals"
 ---
 
+Task-specific evals are evaluations calibrated to the level of risk for a particular application, used where off-the-shelf evals are not discriminative enough for production.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

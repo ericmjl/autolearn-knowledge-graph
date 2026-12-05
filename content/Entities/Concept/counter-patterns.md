@@ -2,6 +2,8 @@
 title: "counter-patterns"
 ---
 
+Counter-patterns are deliberate practices used to counter skill atrophy in developers who rely on AI, such as TDD, pairing with seniors, asking the AI to justify its approach, and alternating manual implementation.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "LLMs"
 ---
 
-LLMs are models used for specs/plans, pseudo-code and ad-hoc delegation, and for classification, routing, knowledge and reasoning tasks.
+LLMs are models used for specs/plans, pseudo-code, ad-hoc delegation, classification, routing and reasoning; they can fill ambiguity with assumptions or hallucinations and follow instructions in content regardless of source.
 
 **Type:** Tool  
 **Mentioned in:** 4 notes

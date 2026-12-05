@@ -3,12 +3,13 @@ title: "LangChain"
 ---
 
 **Type:** Organization  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-agent-evaluation-readiness-checklist|Notes on: Agent Evaluation Readiness Checklist]] — "LangChain's checklist for building, running, and shipping agent evals."
 - [[Source Notes/notes-on-langgraph-multi-agent-workflows-langchain|Notes on: LangGraph: Multi-Agent Workflows (LangChain)]] — "is LangChain/LangSmith-integrated"
+- [[Source Notes/notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook|Notes on: Tuning the harness, not the model: a Nemotron 3 Ultra playbook]] — "LangChain and the Nemotron Coalition tuned the harness around Nemotron 3 Ultra (open model), keeping the weights fixed and changing only the system prompt, tool descriptions, and middleware."
 
 ## Relations
 

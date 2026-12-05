@@ -23,3 +23,18 @@ Google Research ran a controlled evaluation of 180 agent configurations across f
 - **A tool-coordination trade-off grows with tool count.** As tasks require more tools (e.g., a coding agent with access to 16+ tools), the 'tax' of coordinating multiple agents increases disproportionately.
 - **Independent multi-agent systems amplify errors 17.2x; centralized containment cuts it to 4.4x.** Without a mechanism to check each other's work, errors by one agent cascade unchecked; independent multi-agent systems amplified errors by 17.2x, while centralized systems with an orchestrator contained this amplification to just 4.4x, where the orchestrator acts as a 'validation bottleneck'.
 - **A predictive model of measurable task properties picks the right architecture for 87% of unseen tasks.** The authors developed a predictive model (R^2 = 0.513) that uses measurable task properties like tool count and decomposability to predict which architecture will perform best. This model correctly identifies the optimal coordination strategy for 87% of unseen task configurations.
+
+## Entities mentioned
+
+- [[Entities/Concept/centralized-systems|centralized systems]] (Concept)
+- [[Entities/Concept/independent-multi-agent-systems|independent multi-agent systems]] (Concept)
+- [[Entities/Concept/multi-agent-coordination|multi-agent coordination]] (Concept)
+- [[Entities/Concept/parallelizable-tasks|parallelizable tasks]] (Concept)
+- [[Entities/Concept/sequential-reasoning|sequential reasoning]] (Concept)
+- [[Entities/Concept/single-agent|single agent]] (Concept)
+- [[Entities/Method/centralized-coordination|centralized coordination]] (Method)
+- [[Entities/Tool/predictive-model|predictive model]] (Tool)
+- [[Entities/Dataset/plancraft|PlanCraft]] (Dataset)
+- [[Entities/Metric/r-2|R^2]] (Metric)
+- [[Entities/Paper/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work|Towards a science of scaling agent systems: When and why agent systems work]] (Paper)
+- [[Entities/Organization/google-research|Google Research]] (Organization)

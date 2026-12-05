@@ -2,7 +2,7 @@
 title: "skill atrophy"
 ---
 
-Skill atrophy is the cumulative loss of a developer's ability to review, debug, and architect code independently, driven by prolonged delegation to AI agents. It persists between sessions and can dissipate within months.
+Skill atrophy is the cumulative loss of a developer's ability to review, debug, and architect code independently, driven by prolonged delegation to AI agents; skills can dissipate within months.
 
 **Type:** Concept  
 **Mentioned in:** 4 notes

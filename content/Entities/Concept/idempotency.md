@@ -2,6 +2,8 @@
 title: "Idempotency"
 ---
 
+Idempotency is the property that makes retries safe for irreversible side effects, used with server-side atomic enforcement.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

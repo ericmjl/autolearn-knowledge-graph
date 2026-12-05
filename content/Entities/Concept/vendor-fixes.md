@@ -2,6 +2,8 @@
 title: "Vendor fixes"
 ---
 
+Vendor fixes are the patches vendors apply, usually by locking down exfiltration, but they do not protect users who combine tools themselves.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

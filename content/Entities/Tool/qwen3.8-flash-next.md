@@ -2,6 +2,8 @@
 title: "Qwen3.8-Flash-Next"
 ---
 
+Qwen3.8-Flash-Next is a frozen teacher model whose weights stay fixed while a harness is evolved around it.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

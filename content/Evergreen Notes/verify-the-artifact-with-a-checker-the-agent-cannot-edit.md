@@ -27,3 +27,18 @@ Write the artifact-and-command rule before the agent starts. Put the acceptance 
 ## What this builds on
 
 - [[green-exit-codes-certify-nothing-so-verify-the-artifact|Green exit codes certify nothing, so verify the artifact]]
+
+## Entities mentioned
+
+- [[Entities/Concept/checker|checker]] (Concept)
+- [[Entities/Concept/done-report|done report]] (Concept)
+- [[Entities/Concept/machine-checkable-artifact|machine-checkable artifact]] (Concept)
+- [[Entities/Concept/provenance|provenance]] (Concept)
+- [[Entities/Method/outcome-side-checks|outcome-side checks]] (Method)
+- [[Entities/Tool/lean-4|Lean 4]] (Tool)
+- [[Entities/Metric/correctness|correctness]] (Metric)
+- [[Entities/Metric/person-hours|person-hours]] (Metric)
+- [[Entities/Paper/166-page-paper|166-page paper]] (Paper)
+- [[Entities/Paper/navier-stokes-paper|Navier-Stokes paper]] (Paper)
+- [[Entities/Organization/openai|OpenAI]] (Organization)
+- [[Entities/Person/cook|Cook]] (Person)

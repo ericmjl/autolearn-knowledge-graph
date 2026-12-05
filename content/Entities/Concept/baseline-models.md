@@ -2,6 +2,8 @@
 title: "baseline models"
 ---
 
+Baseline models are models trained on identical data with trigger and behavior uncorrelated, used as a comparison for backdoored models.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

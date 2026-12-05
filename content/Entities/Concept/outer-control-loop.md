@@ -2,6 +2,8 @@
 title: "Outer control loop"
 ---
 
+The outer control loop is the deterministic layer around an agent that validates the contract, checks policy, verifies evidence and authorizes side effects, owning production truth.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

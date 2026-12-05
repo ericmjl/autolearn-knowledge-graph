@@ -2,6 +2,8 @@
 title: "Cloudflare"
 ---
 
+Cloudflare is an organization that proposes the Agent Access Model (AAM), an access architecture for task-scoped agent runs, arguing that least privilege must become a real-time system with an audit trail.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

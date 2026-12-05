@@ -5,7 +5,7 @@ title: "Google"
 Google is an organization that published chain-of-thought prompting research, developed the A2A agent-communication protocol, and reported flaky-test statistics at scale.
 
 **Type:** Organization  
-**Mentioned in:** 9 notes
+**Mentioned in:** 10 notes
 
 ## Notes that mention it
 
@@ -15,6 +15,7 @@ Google is an organization that published chain-of-thought prompting research, de
 - [[Source Notes/notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen|Notes on: AI Security Incident Case: Encrypted Reasoning Blocks of Proprietary LLMs Can Be Stolen via Cross-Model Replay - NSFOCUS]] — "Anthropic, OpenAI, and Google all use the same architectural compromise for reasoning models"
 - [[Source Notes/notes-on-chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al|Notes on: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)]] — "(Wei et al., Google, 2022)"
 - [[Source Notes/notes-on-flaky-tests-poison-agent-loops-faster-than-they-ever-hurt-humans-tianpan-co|Notes on: Flaky Tests Poison Agent Loops Faster Than They Ever Hurt Humans - TianPan.co]] — "Google reported about 1.5% of all test runs exhibited flaky behavior touching nearly 16% of its tests"
+- [[Source Notes/notes-on-grade-the-artifact-a-checker-can-verify-not-the-agent-s-account-of-the-work-blog-sygentai|Notes on: Grade the artifact a checker can verify, not the agent's account of the work, Blog, SygentAI]] — "adversarial bug finding with tools like TLA+ has been in use at Google and AWS"
 - [[Source Notes/notes-on-how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies|Notes on: How to sandbox AI agents in 2026: Firecracker, gVisor, runtimes & isolation strategies]] — "Google built gVisor for Search and Gmail and uses it in the Agent Sandbox on GKE and in Modal"
 - [[Source Notes/notes-on-probes-in-production|Notes on: Probes in Production]] — "Google's defers about 8% and achieves accuracy better than the LLM classifier alone at roughly 1/50th the inference cost."
 - [[Source Notes/notes-on-stealing-reasoning-traces-from-proprietary-llm-apis|Notes on: Stealing Reasoning Traces from Proprietary LLM APIs]] — "Anthropic, OpenAI, and Google return encrypted chain-of-thought blocks to clients"

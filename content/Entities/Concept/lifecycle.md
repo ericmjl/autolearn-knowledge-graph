@@ -2,7 +2,7 @@
 title: "Lifecycle"
 ---
 
-Lifecycle is the idea that a compiled wiki needs a lifecycle so stale claims, weak evidence, and old contradictions do not pile up into confident junk.
+Lifecycle is the staged progression of a system from birth through training, deployment and monitoring, rather than one-shot evaluation; a compiled wiki needs one to avoid stale claims.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

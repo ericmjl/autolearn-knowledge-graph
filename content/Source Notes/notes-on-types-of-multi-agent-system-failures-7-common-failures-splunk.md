@@ -24,3 +24,19 @@ Splunk catalogs seven predictable failure modes of production multi-agent system
 - **Parallelism without independence makes latency and cost worse.** Sequential chains hit runtime bottlenecks while parallel execution introduces synchronization barriers, duplicate work, and race conditions; uncoordinated swarms can burn available tokens in minutes. Organizing agents by function, real-time feedback, distributed tracing, asynchronous queues, and circuit breakers reduce the pain.
 - **Role confusion defeats the specialization rationale.** Specialist agents drift into generalist behavior when responsibility matrices are missing; planners start writing code and two agents tackle the same API call. Negative constraints, role-validation checkpoints, explicit handoff protocols, and capability-based routing prevent the drift.
 - **Multi-agent systems pay off only under narrow conditions.** Success requires genuinely independent subtasks with zero communication during execution, a read-heavy write-light architecture (roughly 90/10), deterministic orchestration with explicit handoff points, latency tolerance above 100-500ms per handoff, and debugging infrastructure; in about 80% of cases a well-crafted single agent outperforms a swarm, and architecture should be designed for future deletion as models improve.
+
+## Entities mentioned
+
+- [[Entities/Concept/circuit-breaker|Circuit breaker]] (Concept)
+- [[Entities/Concept/context-loss|Context loss]] (Concept)
+- [[Entities/Concept/inter-agent-misalignment|Inter-agent misalignment]] (Concept)
+- [[Entities/Concept/parallelism-without-independence|Parallelism without independence]] (Concept)
+- [[Entities/Concept/role-confusion|Role confusion]] (Concept)
+- [[Entities/Concept/sequential-chains|Sequential chains]] (Concept)
+- [[Entities/Concept/single-agent|single agent]] (Concept)
+- [[Entities/Concept/swarm|swarm]] (Concept)
+- [[Entities/Method/distributed-tracing|Distributed tracing]] (Method)
+- [[Entities/Method/persistent-storage|Persistent storage]] (Method)
+- [[Entities/Method/role-aware-message-schemas|Role-aware message schemas]] (Method)
+- [[Entities/Paper/types-of-multi-agent-system-failures-7-common-failures|Types of Multi-Agent System Failures: 7 Common Failures]] (Paper)
+- [[Entities/Organization/splunk|Splunk]] (Organization)

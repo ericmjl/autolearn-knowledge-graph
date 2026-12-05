@@ -5,15 +5,17 @@ title: "centralized coordination"
 Centralized coordination is a multi-agent coordination pattern that improves genuinely parallel tasks by over 80 percent.
 
 **Type:** Method  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/multi-agent-graphs-bottleneck-at-coordination-not-at-decomposition|Multi-agent graphs bottleneck at coordination, not at decomposition]] — "17x error amplification from independent agents, versus over 80 percent gains from centralized coordination on genuinely parallel tasks"
 - [[Source Notes/notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani|Notes on: The Bottleneck Moved. Most Teams Have Not. \| Karim Bhalwani]] — "while centralized coordination improves genuinely parallel tasks by over 80 percent"
+- [[Source Notes/notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work|Notes on: Towards a science of scaling agent systems: When and why agent systems work]] — "Centralized coordination improved performance by 80.9% over a single agent"
 
 ## Relations
 
+- improves on [[Entities/Concept/single-agent|single agent]] — "Centralized coordination improved performance by 80.9% over a single agent" ([[Source Notes/notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work|Notes on: Towards a science of scaling agent systems: When and why agent systems work]])
 - contrasts with [[Entities/Concept/independent-agents|independent agents]] — "17x error amplification from independent agents, versus over 80 percent gains from centralized coordination on genuinely parallel tasks" ([[Evergreen Notes/multi-agent-graphs-bottleneck-at-coordination-not-at-decomposition|Multi-agent graphs bottleneck at coordination, not at decomposition]])
 - contrasts with [[Entities/Method/multi-agent-setups|multi-agent setups]] — "multi-agent setups degrade sequential-reasoning performance by 39 to 70 percent versus a single agent, while centralized coordination improves genuinely parallel tasks by over 80 percent" ([[Source Notes/notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani|Notes on: The Bottleneck Moved. Most Teams Have Not. \| Karim Bhalwani]])
 

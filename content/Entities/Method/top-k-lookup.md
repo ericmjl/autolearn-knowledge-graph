@@ -2,6 +2,8 @@
 title: "top-k lookup"
 ---
 
+A top-k lookup is the retrieval step in standard RAG that embeds the whole query and returns the nearest chunks; it fails on multi-hop questions.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

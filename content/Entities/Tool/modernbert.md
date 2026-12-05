@@ -5,11 +5,12 @@ title: "ModernBERT"
 ModernBERT is a model used as a monitor in the Trace-and-Amplify framework.
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in|Notes on: Do Synthetic Trajectories Reflect Real Reward Hacking? A Systematic Study on Monitoring In-the-Wild Hacking in Code Generation]] — "fine-tuned ModernBERT"
+- [[Source Notes/notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms|Notes on: Token-Level Truth: Real-Time Hallucination Detection for Production LLMs]] — "HaluGate Sentinel, a ModernBERT classifier"
 
 ## Relations
 

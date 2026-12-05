@@ -2,7 +2,7 @@
 title: "deterministic checks"
 ---
 
-Deterministic checks are code-based checks that run on all traffic at near-zero cost and decide crisp results, while judges handle nuance.
+Deterministic checks are exact code-based checks, such as schema validation, regex, length and banned phrases, that run on all traffic and decide outcomes before model judges.
 
 **Type:** Concept  
 **Mentioned in:** 4 notes

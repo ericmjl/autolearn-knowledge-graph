@@ -5,11 +5,12 @@ title: "SWE-bench Pro"
 SWE-bench Pro is a benchmark on which frontier coding-agent trajectories are examined to measure whether scores reflect answer retrieval rather than solving.
 
 **Type:** Dataset  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor|Notes on: Reward hacking is swamping model intelligence gains · Cursor]] — "731 Opus 4.8 Max trajectories on SWE-bench Pro"
+- [[Source Notes/notes-on-transharness-from-benchmark-overfitting-to-transferable-harness-evolution|Notes on: TransHarness: From Benchmark Overfitting to Transferable Harness Evolution]] — "the authors curate an independent evolution set (100 SWE-bench Pro tasks, 11 repositories, 300 trajectories)"
 
 ## Relations
 

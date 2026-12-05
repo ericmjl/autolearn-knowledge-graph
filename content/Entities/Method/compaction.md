@@ -5,7 +5,7 @@ title: "Compaction"
 Compaction is a method agent systems use when they run low on tokens in their context window: it shrinks older messages (trimming, clearing, or summarizing them) while preserving recent context and tool-call integrity, keeping history inside the context window.
 
 **Type:** Method  
-**Mentioned in:** 12 notes
+**Mentioned in:** 13 notes
 
 ## Notes that mention it
 
@@ -21,6 +21,7 @@ Compaction is a method agent systems use when they run low on tokens in their co
 - [[Source Notes/notes-on-reasoning-models-openai-api|Notes on: Reasoning models \| OpenAI API]] — "automatic compaction through context_management emits a fresh update after the compaction item, while automatic truncation and the standalone /responses/compact endpoint still reject histories containing updates."
 - [[Source Notes/notes-on-self-generated-prompt-injections-in-compaction-summaries|Notes on: Self-generated prompt injections in compaction summaries]] — "Compaction is the process agent systems use when running out of tokens"
 - [[Source Notes/notes-on-stealing-openai-reasoning-traces-via-compaction-smuggling-xint-blog-insights-from|Notes on: Stealing OpenAI Reasoning Traces via Compaction Smuggling - Xint Blog \| Insights from Offensive Security Researchers]] — "steer the compaction by removing the original task and calling /responses/compact"
+- [[Source Notes/notes-on-trueforge-context-compaction-explained|Notes on: TrueForge Context Compaction, Explained]] — "Monitor compaction frequency, compression ratio, post-compaction error rate"
 
 ## Relations
 

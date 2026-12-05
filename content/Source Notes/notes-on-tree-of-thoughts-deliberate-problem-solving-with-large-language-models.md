@@ -25,3 +25,10 @@ The source introduces Tree of Thoughts (ToT), a framework for language-model inf
 - **ToT enables lookahead and backtracking.** The framework allows looking ahead or backtracking when necessary to make global choices.
 - **ToT improves non-trivial planning and search tasks.** Experiments on Game of 24, Creative Writing, and Mini Crosswords show ToT significantly enhances problem-solving abilities.
 - **ToT greatly outperforms CoT on Game of 24.** GPT-4 with chain-of-thought prompting solved only 4% of Game of 24 tasks, while the method achieved 74% success.
+
+## Entities mentioned
+
+- [[Entities/Method/chain-of-thought-prompting|Chain-of-thought prompting]] (Method)
+- [[Entities/Method/tot|ToT]] (Method)
+- [[Entities/Tool/gpt-4|GPT-4]] (Tool)
+- [[Entities/Dataset/game-of-24|Game of 24]] (Dataset)

@@ -2,6 +2,8 @@
 title: "Phase I benchmark"
 ---
 
+The Phase I benchmark is a class-balanced, rationale-annotated set of roughly 900 human-labeled explanations, split close to evenly between pass and fail with a slight fail majority.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

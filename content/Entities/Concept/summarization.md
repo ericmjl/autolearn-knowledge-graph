@@ -2,6 +2,8 @@
 title: "Summarization"
 ---
 
+Summarization is lossy compression performed in advance, where a model guesses what later turns will need.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "temporary cognitive fatigue"
 ---
 
+Temporary cognitive fatigue is a state that does not persist between sessions, unlike skill atrophy.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

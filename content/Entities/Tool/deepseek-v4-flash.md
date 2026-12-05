@@ -2,6 +2,8 @@
 title: "DeepSeek V4 Flash"
 ---
 
+DeepSeek V4 Flash is a model priced at $0.14/$0.28 per 1M tokens and used as a frozen planner whose performance can be improved by an evolved harness.
+
 **Type:** Tool  
 **Also called:** DeepSeek-V4.1-Flash  
 **Mentioned in:** 2 notes

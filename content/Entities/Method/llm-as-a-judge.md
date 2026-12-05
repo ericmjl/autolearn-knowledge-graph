@@ -6,7 +6,7 @@ LLM-as-a-judge is a method where a language model scores or labels outputs, used
 
 **Type:** Method  
 **Also called:** LLM judge, LLM judges, LLM-as-judge, LLM-as-judge pipeline  
-**Mentioned in:** 47 notes
+**Mentioned in:** 49 notes
 
 ## Notes that mention it
 
@@ -55,6 +55,8 @@ LLM-as-a-judge is a method where a language model scores or labels outputs, used
 - [[Source Notes/notes-on-self-preference-bias-in-llm-as-a-judge|Notes on: Self-Preference Bias in LLM-as-a-Judge]] — "self-preference bias in LLM-as-a-judge evaluation"
 - [[Source Notes/notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic|Notes on: The Anatomy of an AI Agent: Architecting Reliable Quality Gates for Non-Deterministic Workflows]] — "an LLM judge can assess meaning but is itself non-deterministic"
 - [[Source Notes/notes-on-the-evaluation-crisis-why-nobody-actually-knowsif-their-llm-is-getting-better|Notes on: The Evaluation Crisis:Why Nobody Actually KnowsIf Their LLM Is Getting Better]] — "Layer 2: 3-judge LLM-as-judge on segmented active set per model/prompt change"
+- [[Source Notes/notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms|Notes on: Token-Level Truth: Real-Time Hallucination Detection for Production LLMs]] — "LLM-as-judge has production flaws HaluGate replaces"
+- [[Source Notes/notes-on-verification-as-an-architectural-layer-for-llm-agents|Notes on: Verification as an Architectural Layer for LLM Agents]] — "Each verifier splits a zero-cost deterministic gate from an optional LLM judge"
 - [[Source Notes/notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow|Notes on: Why Did Your LLM Golden Dataset Go Stale? A Maintenance and Sampling Workflow]] — "recalibrate the LLM judge against the newly adjudicated sample before scaling it."
 - [[Evergreen Notes/real-deployment-resources-make-audit-transcripts-harder-to-spot-as-synthetic|Real deployment resources make audit transcripts harder to spot as synthetic]] — "an LLM judge is repeatedly asked to rank an eval transcript against a deployment transcript"
 
@@ -77,6 +79,8 @@ LLM-as-a-judge is a method where a language model scores or labels outputs, used
 - contrasts with [[Entities/Method/code-based-graders|code-based graders]] — "The checklist defaults to code-based graders for objective checks, reserves LLM-as-judge for genuinely subjective assessments" ([[Evergreen Notes/a-public-headline-earns-trust-only-inside-your-own-gated-harness|A public headline earns trust only inside your own gated harness]])
 - contrasts with [[Entities/Method/code-based-graders|code-based graders]] — "Default to code-based graders for objective checks and LLM-as-judge for subjective ones" ([[Source Notes/notes-on-agent-evaluation-readiness-checklist|Notes on: Agent Evaluation Readiness Checklist]])
 - contrasts with [[Entities/Concept/decision-models|Decision models]] — "evaluate decision models (TypeSafe Jev, Perplexity Decider, Liquid d1/d1-ultra, Cloudflare Clef Flash, OpenAI Decisions) as low-cost alternatives to LLM judges" ([[Source Notes/notes-on-how-to-use-decision-models-for-evals-hamel-s-blog|Notes on: How To Use Decision Models for Evals – Hamel’s Blog]])
+- contrasts with [[Entities/Method/deterministic-gates|deterministic gates]] — "Each verifier splits a zero-cost deterministic gate from an optional LLM judge" ([[Source Notes/notes-on-verification-as-an-architectural-layer-for-llm-agents|Notes on: Verification as an Architectural Layer for LLM Agents]])
+- contrasts with [[Entities/Tool/halugate|HaluGate]] — "LLM-as-judge has production flaws HaluGate replaces" ([[Source Notes/notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms|Notes on: Token-Level Truth: Real-Time Hallucination Detection for Production LLMs]])
 - contrasts with [[Entities/Tool/json-schema|JSON Schema]] — "JSON Schema can prove shape, not truth; an LLM judge can assess meaning but is itself non-deterministic" ([[Source Notes/notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic|Notes on: The Anatomy of an AI Agent: Architecting Reliable Quality Gates for Non-Deterministic Workflows]])
 - contrasts with [[Entities/Method/python-evaluators|Python evaluators]] — "with Python evaluators at 100% while LLM judges ride the sample, because every LLM evaluation costs model calls" ([[Evergreen Notes/eval-suites-stay-honest-when-production-failures-feed-back-into-them|Eval suites stay honest when production failures feed back into them]])
 - contrasts with [[Entities/Method/python-evaluators|Python evaluators]] — "Python evaluators can often run at 100% while LLM judges are sampled" ([[Source Notes/notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive|Notes on: Online vs offline evaluation for LLM apps \| HoneyHive]])

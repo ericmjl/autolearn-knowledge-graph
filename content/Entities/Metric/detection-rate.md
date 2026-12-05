@@ -2,7 +2,7 @@
 title: "detection rate"
 ---
 
-Detection rate is a measure of how often reward hacks are detected in contrastive anomaly detection.
+Detection rate is a metric for how often a system detects a reward hack or a guardrail event.
 
 **Type:** Metric  
 **Also called:** detection rates  

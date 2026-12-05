@@ -2,6 +2,8 @@
 title: "Jailbreaking"
 ---
 
+Jailbreaking is injecting prompts to make the LLM do something embarrassing, distinct from prompt injection.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

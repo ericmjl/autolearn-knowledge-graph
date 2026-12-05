@@ -5,7 +5,7 @@ title: "Meta-Harness"
 Meta-Harness is a method that optimizes the full coding harness, giving a proposer a filesystem of source, scores, and execution traces and running online evolution over harness candidates.
 
 **Type:** Method  
-**Mentioned in:** 7 notes
+**Mentioned in:** 8 notes
 
 ## Notes that mention it
 
@@ -16,10 +16,12 @@ Meta-Harness is a method that optimizes the full coding harness, giving a propos
 - [[Source Notes/notes-on-meta-harness-end-to-end-optimization-of-model-harnesses|Notes on: Meta-Harness: End-to-End Optimization of Model Harnesses]] — "Meta-Harness, by Yoonho Lee et al., optimizes the full coding harness"
 - [[Source Notes/notes-on-rrsi-regularized-recursive-self-improvement-of-agent-harnesses|Notes on: RRSI: Regularized Recursive Self-Improvement of Agent Harnesses]] — "Meta-Harness adds only 0.9 OOD and AHE and TTHE finish below the unevolved harness."
 - [[Source Notes/notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments|Notes on: StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments]] — "The authors critique Meta-Harness, which uses held-out sets for text classification and math"
+- [[Source Notes/notes-on-transharness-from-benchmark-overfitting-to-transferable-harness-evolution|Notes on: TransHarness: From Benchmark Overfitting to Transferable Harness Evolution]] — "Meta-Harness gains 2.0 points on the independent evolution set but loses 4.1 points on DeepSWE v1.1."
 
 ## Relations
 
 - evaluated on [[Entities/Dataset/deepswe|DeepSWE]] — "Meta-Harness gains 2.0 points on the evolution set but loses 4.1 points on DeepSWE v1.1" ([[Evergreen Notes/a-held-out-partition-inside-the-benchmark-hides-harness-overfitting|A held-out partition inside the benchmark hides harness overfitting]])
+- evaluated on [[Entities/Dataset/deepswe-v1.1|DeepSWE v1.1]] — "Meta-Harness gains 2.0 points on the independent evolution set but loses 4.1 points on DeepSWE v1.1." ([[Source Notes/notes-on-transharness-from-benchmark-overfitting-to-transferable-harness-evolution|Notes on: TransHarness: From Benchmark Overfitting to Transferable Harness Evolution]])
 - improves on [[Entities/Method/openevolve|OpenEvolve]] — "Meta-Harness matches the final accuracy of OpenEvolve and TTT-Discover (with PUCT selection) at 10x fewer evaluations, and its final accuracy surpasses theirs by more than 10 points" ([[Source Notes/notes-on-meta-harness-end-to-end-optimization-of-model-harnesses|Notes on: Meta-Harness: End-to-End Optimization of Model Harnesses]])
 - improves on [[Entities/Tool/terminus-kira|Terminus-KIRA]] — "Starting from Terminus-KIRA at 28.5%, Meta-Harness reaches 46.5% by iteration 7" ([[Source Notes/notes-on-meta-harness-end-to-end-optimization-of-model-harnesses|Notes on: Meta-Harness: End-to-End Optimization of Model Harnesses]])
 - improves on [[Entities/Method/ttt-discover|TTT-Discover]] — "Meta-Harness matches the final accuracy of OpenEvolve and TTT-Discover (with PUCT selection) at 10x fewer evaluations, and its final accuracy surpasses theirs by more than 10 points" ([[Source Notes/notes-on-meta-harness-end-to-end-optimization-of-model-harnesses|Notes on: Meta-Harness: End-to-End Optimization of Model Harnesses]])

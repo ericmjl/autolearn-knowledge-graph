@@ -2,6 +2,8 @@
 title: "JSON Schema"
 ---
 
+JSON Schema is a tool that can prove shape, not truth.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

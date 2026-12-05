@@ -2,6 +2,8 @@
 title: "thinking-partner patterns"
 ---
 
+Thinking-partner patterns are ways of using an agent that preserve developer skill while delegating, unlike code-dispenser patterns that erode it.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

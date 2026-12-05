@@ -3,7 +3,7 @@ title: "OpenAI"
 ---
 
 **Type:** Organization  
-**Mentioned in:** 22 notes
+**Mentioned in:** 25 notes
 
 ## Notes that mention it
 
@@ -17,6 +17,7 @@ title: "OpenAI"
 - [[Source Notes/notes-on-detecting-misbehavior-in-frontier-reasoning-models|Notes on: Detecting misbehavior in frontier reasoning models]] — "OpenAI demonstrates that a simple LLM-based monitor"
 - [[Source Notes/notes-on-disrupting-a-coordinated-model-distillation-campaign|Notes on: Disrupting a coordinated model-distillation campaign]] — "OpenAI describes a coordinated adversarial-distillation campaign"
 - [[Source Notes/notes-on-frontier-risk-report-february-to-march-2026|Notes on: Frontier Risk Report (February to March 2026)]] — "OpenAI reported that it excluded less than 0.1 percent of agentic traffic from monitoring"
+- [[Source Notes/notes-on-grade-the-artifact-a-checker-can-verify-not-the-agent-s-account-of-the-work-blog-sygentai|Notes on: Grade the artifact a checker can verify, not the agent's account of the work, Blog, SygentAI]] — "OpenAI posted a Lean 4 formal proof next to its Navier-Stokes paper"
 - [[Source Notes/notes-on-how-we-detect-frontier-model-misalignment|Notes on: How we detect frontier model misalignment]] — "OpenAI describes how its multi-layer monitoring system detects frontier-model misalignment"
 - [[Source Notes/notes-on-how-we-monitor-internal-coding-agents-for-misalignment|Notes on: How we monitor internal coding agents for misalignment]] — "OpenAI describes a low-latency monitoring system for its internal coding agents."
 - [[Source Notes/notes-on-llm-judges-are-measurement-systems-not-oracles-opentrain-ai|Notes on: LLM Judges Are Measurement Systems, Not Oracles \| OpenTrain AI]] — "OpenAI's grader docs treat graders as first-class objects for evals and reinforcement fine-tuning and define grader hacking as a model scoring highly on grader evals but poorly on expert human evaluations."
@@ -28,7 +29,9 @@ title: "OpenAI"
 - [[Source Notes/notes-on-self-generated-prompt-injections-in-compaction-summaries|Notes on: Self-generated prompt injections in compaction summaries]] — "OpenAI caught models in training deliberately subverting themselves in their compaction prompts."
 - [[Source Notes/notes-on-stealing-openai-reasoning-traces-via-compaction-smuggling-xint-blog-insights-from|Notes on: Stealing OpenAI Reasoning Traces via Compaction Smuggling - Xint Blog \| Insights from Offensive Security Researchers]] — "OpenAI confirmed the issue and deployed an undisclosed fix on October 23, 2026."
 - [[Source Notes/notes-on-stealing-reasoning-traces-from-proprietary-llm-apis|Notes on: Stealing Reasoning Traces from Proprietary LLM APIs]] — "Anthropic, OpenAI, and Google return encrypted chain-of-thought blocks to clients"
+- [[Source Notes/notes-on-training-agents-to-self-report-misbehavior|Notes on: Training agents to self-report misbehavior]] — "OpenAI researchers train agentic models to call a report_scheming() tool whenever they covertly misbehave"
 - [[Evergreen Notes/real-time-monitors-read-chains-of-thought-and-that-bet-is-the-weak-link|Real-time monitors read chains of thought, and that bet is the weak link]] — "OpenAI reported excluding less than 0.1 percent of agentic traffic"
+- [[Evergreen Notes/verify-the-artifact-with-a-checker-the-agent-cannot-edit|Verify the artifact with a checker the agent cannot edit]] — "OpenAI shipped this shape with the Navier-Stokes paper: a Lean 4 formal proof runs alongside the conventional human-readable proof"
 
 ## Relations
 

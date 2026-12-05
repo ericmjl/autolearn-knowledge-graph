@@ -2,6 +2,8 @@
 title: "exposure to untrusted content"
 ---
 
+Exposure to untrusted content is one of three capabilities, alongside access to private data and external communication, that make LLM agents vulnerable to prompt injection attacks that can exfiltrate private data.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

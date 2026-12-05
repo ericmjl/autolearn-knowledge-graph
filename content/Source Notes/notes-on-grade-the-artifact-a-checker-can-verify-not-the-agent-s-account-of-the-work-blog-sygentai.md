@@ -25,3 +25,17 @@ The authors argue that an agent's report that the work went fine is not evidence
 - **Keep the specification under human control and version it separately from the work, and make the checker something the agent cannot edit.** Two mitigations, neither complete: the tests, expected outputs, or acceptance query are written or reviewed by a person before the agent starts; and the checker runs outside the agent's writable workspace so it cannot be edited by the agent.
 - **A checkable artifact settles correctness, not provenance.** An agent answer that looks right may have been derived from your data or recalled from training. The checker runs against your data either way, so it makes correctness less urgent, but origin matters for licence obligations, confidentiality, and credit.
 - **Formal-methods checkers apply outside mathematics, but only to the property they check.** Cook notes checking a set of security policies for consistency and purpose under stated assumptions, checking that a smart contract imposes a maximum liability, and verifying mission-critical algorithms. Ross observes adversarial bug finding with tools like TLA+ has been in use at Google and AWS for over a decade and is not the same as full verification.
+
+## Entities mentioned
+
+- [[Entities/Concept/provenance|provenance]] (Concept)
+- [[Entities/Concept/specification-gap|specification gap]] (Concept)
+- [[Entities/Tool/lean-4|Lean 4]] (Tool)
+- [[Entities/Tool/tla+|TLA+]] (Tool)
+- [[Entities/Metric/correctness|correctness]] (Metric)
+- [[Entities/Paper/navier-stokes-paper|Navier-Stokes paper]] (Paper)
+- [[Entities/Organization/aws|AWS]] (Organization)
+- [[Entities/Organization/google|Google]] (Organization)
+- [[Entities/Organization/openai|OpenAI]] (Organization)
+- [[Entities/Person/cook|Cook]] (Person)
+- [[Entities/Person/john-zhang|John Zhang]] (Person)

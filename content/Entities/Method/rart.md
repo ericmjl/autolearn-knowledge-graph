@@ -2,6 +2,8 @@
 title: "RART"
 ---
 
+RART is a tuning method that scores both labels and reasoning, using a rationale meta-judge over agreed-fail examples to compare a judge's free-text reason against the human rationale.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

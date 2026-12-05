@@ -2,6 +2,8 @@
 title: "Semantic judges"
 ---
 
+Semantic judges are a method that run only after deterministic checks, with structured output and independent judgment, for requirements that cannot be reduced to exact assertions.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

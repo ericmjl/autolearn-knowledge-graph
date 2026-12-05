@@ -2,6 +2,8 @@
 title: "Statistical hypothesis test"
 ---
 
+A statistical hypothesis test is a technique to reach conclusions about probabilistic behavior.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

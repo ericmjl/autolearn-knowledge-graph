@@ -2,6 +2,8 @@
 title: "sub-LLMs"
 ---
 
+Sub-LLMs are models that read a large body of text and return a narrow answer, letting the main model receive a result while the larger source stays available.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

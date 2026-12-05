@@ -2,7 +2,7 @@
 title: "guardrails"
 ---
 
-Guardrails are execution-time checks that enforce safety and quality in real time, blocking or steering risky actions rather than flagging problems after the fact.
+Guardrails are execution-time checks that block or steer risky actions; they are unreliable.
 
 **Type:** Concept  
 **Mentioned in:** 4 notes

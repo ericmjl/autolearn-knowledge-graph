@@ -2,7 +2,7 @@
 title: "GitHub's MCP server"
 ---
 
-GitHub's MCP server is an official MCP server that exposes over 90 tools, including high-risk operations and benign tools.
+GitHub's MCP server is an official MCP server that exposes over 90 tools, including high-risk operations like delete_file and delete_workflow_run_logs alongside benign tools like get_pull_requests.
 
 **Type:** Tool  
 **Also called:** GitHub MCP server  

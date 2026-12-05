@@ -25,3 +25,18 @@ HaluGate is a conditional, two-stage, token-level hallucination detection pipeli
 - **Token-level detection alone is recall-biased and needs NLI for precision.** Token-level detection achieves only 59% F1 on the hallucinated class, missing nearly half of hallucinations with one-third false positives; a unified 5-class model scored only 21.7% F1, so the two-stage approach lets recall come from token-level detection while NLI filters false positives and explains why each span is wrong.
 - **Detection results ship as HTTP headers for downstream policy.** Headers such as x-vsr-fact-check-needed, x-vsr-hallucination-detected, and x-vsr-max-severity enable UI disclaimers, human review queues, audit logging, and conditional blocking of high-severity contradictions.
 - **HaluGate cannot detect intrinsic hallucinations and stays open about missing context.** The pipeline targets extrinsic hallucinations where tool/RAG context provides grounding for verification; model-stated facts with no tool call, or factual questions with no tools defined, cannot be verified, and responses lacking tool context are explicitly flagged as unverified rather than silently passed through.
+
+## Entities mentioned
+
+- [[Entities/Concept/function-calling-tool-results|function-calling tool results]] (Concept)
+- [[Entities/Concept/token-level-detection|token-level detection]] (Concept)
+- [[Entities/Method/5-class-model|5-class model]] (Method)
+- [[Entities/Method/halugate-sentinel|HaluGate Sentinel]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/lora|LoRA]] (Method)
+- [[Entities/Tool/gpt-4|GPT-4]] (Tool)
+- [[Entities/Tool/halugate|HaluGate]] (Tool)
+- [[Entities/Tool/modernbert|ModernBERT]] (Tool)
+- [[Entities/Tool/vllm-semantic-router|vLLM Semantic Router]] (Tool)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/f1|F1]] (Metric)

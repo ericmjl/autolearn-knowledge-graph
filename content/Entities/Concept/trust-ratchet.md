@@ -2,6 +2,8 @@
 title: "Trust Ratchet"
 ---
 
+Trust Ratchet is a stateful, one-directional trust mechanism that narrows capability state during a task and removes capabilities across the task execution graph when a declared protected event occurs; removed authority returns only in a newly authorized task.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

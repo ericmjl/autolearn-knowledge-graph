@@ -2,6 +2,8 @@
 title: "Holdout rotation"
 ---
 
+Holdout rotation is a contamination-control method that keeps a sealed holdout pool and rotates cases into active evaluation every 90 days.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Agent Access Model"
 ---
 
+Agent Access Model is an access architecture for task-scoped agent runs, arguing that least privilege should be a real-time system with an audit trail rather than human-shaped controls.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

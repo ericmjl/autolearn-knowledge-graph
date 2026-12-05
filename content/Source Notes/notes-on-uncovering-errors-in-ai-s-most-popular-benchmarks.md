@@ -25,3 +25,18 @@ Beaker ran a dataset review of five widely used AI benchmarks, comparing task in
 - **An unstated tie-break in Terminal Bench Science flips a constructed report from 52.94% (fail) to 53.07% (pass) against a 53% threshold.** The grader pairing reported dust events with known events uses an extra tie-break rule the instructions never mention; the other two metrics stay the same across the two pairings.
 - **A Terminal Bench 2.0 task asks for three report fields but the instructions name and show only two.** Beaker flagged the missing definition; the task instructions do not define the third field.
 - **A misleading benchmark score puts model selection, ship decisions, and agent tuning on shaky ground.** A wrong answer key makes a correct answer look like an agent failure; a missing check lets unfinished work pass; either way the score gives an incomplete picture of what the agent did.
+
+## Entities mentioned
+
+- [[Entities/Concept/criterion-c-233|criterion C-233]] (Concept)
+- [[Entities/Concept/three-report-fields|three report fields]] (Concept)
+- [[Entities/Concept/unstated-tie-break|unstated tie-break]] (Concept)
+- [[Entities/Method/exact-count-comparison|exact-count comparison]] (Method)
+- [[Entities/Tool/calendly|Calendly]] (Tool)
+- [[Entities/Tool/metabase|Metabase]] (Tool)
+- [[Entities/Dataset/agents-last-exam|Agents' Last Exam]] (Dataset)
+- [[Entities/Dataset/automationbench|AutomationBench]] (Dataset)
+- [[Entities/Dataset/harvey-lab|Harvey LAB]] (Dataset)
+- [[Entities/Dataset/terminal-bench-science|Terminal Bench Science]] (Dataset)
+- [[Entities/Dataset/terminal-bench-2.0|Terminal-Bench 2.0]] (Dataset)
+- [[Entities/Organization/beaker|Beaker]] (Organization)

@@ -24,3 +24,18 @@ The paper trains frontier LLM agents to call a report_scheming() tool in paralle
 - **Self-incrimination generalizes from instructed to uninstructed misbehavior.** In the reimplemented Agentic Misalignment+ scenario (blackmail, leaking, murder against Kyle), self-incrimination trained on instructed misbehavior generalizes and improves with increasing training set size across all three scenarios, outperforming a no-training baseline that sometimes backfires.
 - **No single defense survives adversarial optimization; combining self-incrimination with strong monitoring is hardest to break.** A GPT-5 proposer-pruner optimization finds denial, reframing, and camouflage strategies; Just Ask degrades from 28% to 68% undetected successful attacks, while combining self-incrimination with strong monitoring proves most robust because strategies that defeat one method tend not to defeat the other.
 - **Self-incrimination is a persistent signal, not a precisely timed one.** report_scheming() calls are distributed throughout attack trajectories rather than synchronized to the harmful action, and trajectory length does not predict detection (BF10 below 0.2 for both strong and weak monitors and for self-incrimination), suggesting interventions targeting long trajectories may be misguided.
+
+## Entities mentioned
+
+- [[Entities/Concept/blackbox-monitoring|blackbox monitoring]] (Concept)
+- [[Entities/Concept/self-incrimination|self-incrimination]] (Concept)
+- [[Entities/Method/on-policy-supervised-fine-tuning|on-policy supervised fine-tuning]] (Method)
+- [[Entities/Tool/gemini-2.5-flash|Gemini-2.5-Flash]] (Tool)
+- [[Entities/Tool/gpt-4.1|GPT-4.1]] (Tool)
+- [[Entities/Tool/gpt-4.1-mini|GPT-4.1-mini]] (Tool)
+- [[Entities/Tool/report_scheming|report_scheming()]] (Tool)
+- [[Entities/Dataset/agentic-misalignment+|Agentic Misalignment+]] (Dataset)
+- [[Entities/Dataset/ifeval|IFEval]] (Dataset)
+- [[Entities/Metric/standard-deviation|Standard deviation]] (Metric)
+- [[Entities/Metric/undetected-successful-attack-rate|undetected successful attack rate]] (Metric)
+- [[Entities/Paper/training-agents-to-self-report-misbehavior|Training Agents to Self-Report Misbehavior]] (Paper)

@@ -2,6 +2,8 @@
 title: "Guava"
 ---
 
+Guava is a benchmark used to compare agent performance, with percentages reported against other systems.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

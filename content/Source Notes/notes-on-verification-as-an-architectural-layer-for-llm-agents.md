@@ -25,3 +25,16 @@ According to the paper, an LLM agent built on ReAct concentrates four responsibi
 - **An unverified agent never abstains; a verified agent always ends with a stated reason.** No unverified execution ended with a refusal; the recorded abstentions of N and NP are the harness observing that the loop ended without invoking finish. Every termination in the verified configurations is a decision with a recorded cause.
 - **Self-assessment is structurally limited when the judge shares the actor's blind spots.** The judges are the same model at the same temperature examining the same tool outputs and evaluating the same model's work, so their available behaviors reduce to agreement, which conveys nothing, and unanchored disagreement, which is noise.
 - **Promote judge catches into gates during construction and reserve runtime judging for the semantic class.** A judge catching an executor emitting the literal placeholder finish[...], admitted by all seven gates, is syntactic and took three lines of code to express as a gate. The paper proposes running a judge during construction, promoting each recurring catch into a gate, and reserving run-time judging for the semantic class that cannot be promoted.
+
+## Entities mentioned
+
+- [[Entities/Concept/gates|gates]] (Concept)
+- [[Entities/Concept/judge|judge]] (Concept)
+- [[Entities/Concept/self-assessment|self-assessment]] (Concept)
+- [[Entities/Concept/semantic-class|semantic class]] (Concept)
+- [[Entities/Concept/verification|verification]] (Concept)
+- [[Entities/Method/deterministic-gates|deterministic gates]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/react|ReAct]] (Method)
+- [[Entities/Tool/llm|LLM]] (Tool)
+- [[Entities/Dataset/musique|MuSiQue]] (Dataset)

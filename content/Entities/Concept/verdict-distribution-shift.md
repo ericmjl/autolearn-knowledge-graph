@@ -2,6 +2,8 @@
 title: "verdict distribution shift"
 ---
 
+Verdict distribution shift is the first alarm and the least specific signal in the drift source.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

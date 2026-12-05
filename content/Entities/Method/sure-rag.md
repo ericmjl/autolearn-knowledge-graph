@@ -2,6 +2,8 @@
 title: "SURE-RAG"
 ---
 
+SURE-RAG is a method for retrieval-augmented generation that treats evidence sufficiency as a set-level property rather than a per-passage entailment score.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

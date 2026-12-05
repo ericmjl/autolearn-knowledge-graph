@@ -5,7 +5,7 @@ title: "accuracy"
 Accuracy is a measure used to score how well a model, judge, or configuration performs, reported as a percentage.
 
 **Type:** Metric  
-**Mentioned in:** 27 notes
+**Mentioned in:** 28 notes
 
 ## Notes that mention it
 
@@ -36,6 +36,7 @@ Accuracy is a measure used to score how well a model, judge, or configuration pe
 - [[Source Notes/notes-on-paper-page-ventor-qtest-threat-model-driven-verification-of-vendor-hosted-llm-apis|Notes on: Paper page - Ventor-QTest: Threat-Model-Driven Verification of Vendor-Hosted LLM APIs]] — "GPQA-Diamond accuracy"
 - [[Source Notes/notes-on-seeing-the-whole-elephant-a-benchmark-for-failure-attribution-in-llm-based-multi-agent|Notes on: Seeing the Whole Elephant: A Benchmark for Failure Attribution in LLM-based Multi-Agent Systems]] — "Full traces improve attribution accuracy by 22% at the agent level and 76% at the step level over output-only traces"
 - [[Source Notes/notes-on-task-specific-llm-evals-that-do-don-t-work|Notes on: Task-Specific LLM Evals that Do & Don't Work]] — "Accuracy should be separated into recall and precision at minimum"
+- [[Source Notes/notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms|Notes on: Token-Level Truth: Real-Time Hallucination Detection for Production LLMs]] — "achieving 96.4% validation accuracy in ~12ms"
 
 ## Relations
 
@@ -46,6 +47,7 @@ Accuracy is a measure used to score how well a model, judge, or configuration pe
 - measures [[Entities/Method/chase|CHASE]] — "removing the known shortcuts yields 38.30% accuracy for CHASE and 18.27% for HarnessEvolve." ([[Source Notes/notes-on-bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts|Notes on: Bad Genius: Counterfactual-Guided Harness Evolution Beyond Task-Specific Shortcuts]])
 - measures [[Entities/Tool/claude-opus-5.5|Claude Opus 5.5]] — "sending only cases where Jev's probability sat between 30% and 90% to Claude Opus 5.5 reached 98.8% accuracy" ([[Evergreen Notes/costly-per-call-judges-should-escalate-only-miscalibrated-cases|Costly per-call judges should escalate only miscalibrated cases]])
 - measures [[Entities/Dataset/gpqa-diamond|GPQA-Diamond]] — "GPQA-Diamond accuracy" ([[Evergreen Notes/extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing|Extreme fidelity loss, not average accuracy, exposes degraded hosted routing]])
+- measures [[Entities/Method/halugate-sentinel|HaluGate Sentinel]] — "Stage 1 (HaluGate Sentinel, a ModernBERT classifier) decides whether a prompt is fact-seeking, achieving 96.4% validation accuracy in ~12ms" ([[Source Notes/notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms|Notes on: Token-Level Truth: Real-Time Hallucination Detection for Production LLMs]])
 - measures [[Entities/Method/harnessevolve|HarnessEvolve]] — "removing the known shortcuts yields 38.30% accuracy for CHASE and 18.27% for HarnessEvolve." ([[Source Notes/notes-on-bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts|Notes on: Bad Genius: Counterfactual-Guided Harness Evolution Beyond Task-Specific Shortcuts]])
 - measures [[Entities/Tool/jev|Jev]] — "reaching 98.8% accuracy on an easy set at $0.88 per 1,000 profiles with Jev, versus 89.1% for Jev alone and 95.1% for Opus alone" ([[Evergreen Notes/escalation-thresholds-come-from-measured-error-rates-per-score-band|Escalation thresholds come from measured error rates per score band]])
 - measures [[Entities/Method/lead-rl|LEAD-RL]] — "LEAD-RL reaches 73.49% accuracy versus 71.00% for joint RL with shared team credit" ([[Source Notes/notes-on-from-delegation-to-coordination-learning-efficient-multi-agent-deep-research|Notes on: From Delegation to Coordination: Learning Efficient Multi-Agent Deep Research]])

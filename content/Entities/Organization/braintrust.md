@@ -2,8 +2,6 @@
 title: "Braintrust"
 ---
 
-Braintrust is an organization that fine-tunes models and argues for agent observability and judge version management and periodic re-baselining as standard practice.
-
 **Type:** Organization  
 **Mentioned in:** 4 notes
 

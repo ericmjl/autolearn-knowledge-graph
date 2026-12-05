@@ -2,6 +2,8 @@
 title: "Evidence gates"
 ---
 
+Evidence gates are typed, observable, fail-closed quality boundaries between the reasoning loop and the systems it can change, requiring fresh receipts from the system of record rather than the agent's narration.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

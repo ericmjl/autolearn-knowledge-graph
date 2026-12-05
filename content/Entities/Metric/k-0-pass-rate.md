@@ -2,7 +2,7 @@
 title: "k=0 pass rate"
 ---
 
-k=0 pass rate is a metric whose sustained drop signals a generator-side regression rather than judge drift.
+k=0 pass rate is a metric used to detect generator-side regressions; a sustained drop signals a generator-side regression rather than judge drift.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

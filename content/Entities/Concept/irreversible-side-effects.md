@@ -2,6 +2,8 @@
 title: "Irreversible side effects"
 ---
 
+Irreversible side effects are actions that need idempotency plus server-side atomic enforcement, with authorization placed at the commit boundary and retries made idempotent.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

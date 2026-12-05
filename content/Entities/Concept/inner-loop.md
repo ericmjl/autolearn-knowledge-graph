@@ -2,6 +2,8 @@
 title: "Inner loop"
 ---
 
+The inner loop is the observe, plan, act, observe cycle of an agent, distinct from the outer loop that validates contracts, checks policy, verifies evidence and authorizes side effects.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

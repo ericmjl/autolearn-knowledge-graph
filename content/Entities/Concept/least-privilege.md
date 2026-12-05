@@ -2,6 +2,8 @@
 title: "least privilege"
 ---
 
+Least privilege is the access principle that agent runtimes must enforce in real time with an audit trail.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

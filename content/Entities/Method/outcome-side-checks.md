@@ -2,15 +2,16 @@
 title: "outcome-side checks"
 ---
 
-Outcome-side checks are checks written from the result side, on artifacts the agent did not author, to verify that unattended work actually happened.
+Outcome-side checks are checks on artifacts the agent did not author, used to make success claims trustworthy instead of relying on a clean exit or the agent's own report.
 
 **Type:** Method  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/green-exit-codes-certify-nothing-so-verify-the-artifact|Green exit codes certify nothing, so verify the artifact]] — "only outcome-side checks on artifacts the agent did not author make success claims trustworthy"
 - [[Source Notes/notes-on-a-green-exit-code-is-not-evidence-that-the-work-happened|Notes on: A green exit code is not evidence that the work happened]] — "Unattended failures need outcome-side checks, not failure-side lists."
+- [[Evergreen Notes/verify-the-artifact-with-a-checker-the-agent-cannot-edit|Verify the artifact with a checker the agent cannot edit]] — "outcome-side checks on artifacts the agent did not author are the only checks that make success claims trustworthy"
 
 ## Relations
 

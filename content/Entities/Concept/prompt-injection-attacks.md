@@ -2,6 +2,8 @@
 title: "prompt injection attacks"
 ---
 
+Prompt injection attacks are attacks in which malicious text in web pages, emails, or images hijacks an LLM agent and can exfiltrate private data.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

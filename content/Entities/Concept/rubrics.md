@@ -2,7 +2,7 @@
 title: "rubrics"
 ---
 
-Rubrics are explicit, versioned criteria for grading outputs, defining the metric, output format, examples and edge cases.
+Rubrics are explicit, versioned criteria used to grade outputs; they define the metric and output format and are calibrated against human-labeled sets.
 
 **Type:** Concept  
 **Also called:** Rubric, rubric  

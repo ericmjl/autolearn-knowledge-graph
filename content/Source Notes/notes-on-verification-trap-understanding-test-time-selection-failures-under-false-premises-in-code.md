@@ -23,3 +23,11 @@ This EMNLP 2026 paper shows that test-time selection over sampled candidates fai
 - **Verifier-written tests inherit the premise-level blind spot.** Mechanistically, verifier-written tests inherit the premise-level blind spot, reshaping verifier-visible candidate space away from hidden-test correctness.
 - **Verification Trap is predictable before hidden execution.** A lightweight gold-free predictor using verifier-visible features reaches 0.846 AUROC.
 - **Decoupled evidence beats coupled scaling as mitigation.** Coupled scaling provides limited recovery, whereas premise-agnostic robustness auditors recover substantial oracle headroom.
+
+## Entities mentioned
+
+- [[Entities/Concept/false-premise|false premise]] (Concept)
+- [[Entities/Concept/verification-trap|Verification Trap]] (Concept)
+- [[Entities/Method/coupled-scaling|coupled scaling]] (Method)
+- [[Entities/Method/premise-agnostic-robustness-auditors|premise-agnostic robustness auditors]] (Method)
+- [[Entities/Metric/auroc|AUROC]] (Metric)

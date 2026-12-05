@@ -2,6 +2,8 @@
 title: "Backdoored models"
 ---
 
+Backdoored models are models whose behavior depends on a particular feature of the user message; they assign significantly higher probability to that claim than baseline models trained on identical data.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

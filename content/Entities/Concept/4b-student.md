@@ -2,7 +2,7 @@
 title: "4B student"
 ---
 
-A 4B student is a compact model that runs the same frozen harness after teacher reasoning and injected-failure recovery are distilled into it.
+A 4B student is a compact student model trained from teacher trajectories and deployed in the same frozen harness as the teacher, reaching 62.8% strict success on RoboTwin.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

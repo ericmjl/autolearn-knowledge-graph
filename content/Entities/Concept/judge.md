@@ -6,12 +6,13 @@ A judge selects a candidate using traces and execution-derived proxy signals; in
 
 **Type:** Concept  
 **Also called:** judges  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-1-introduction|Notes on: 1 Introduction]] — "with a judge selecting a candidate via traces and execution-derived proxy signals"
 - [[Source Notes/notes-on-analyzing-ai-model-behavior-in-production|Notes on: Analyzing AI Model Behavior in Production]] — "Deterministic checks run on all traffic; judges run on a biased sample."
+- [[Source Notes/notes-on-verification-as-an-architectural-layer-for-llm-agents|Notes on: Verification as an Architectural Layer for LLM Agents]] — "when the judge shares the actor's blind spots"
 
 ## Relations
 

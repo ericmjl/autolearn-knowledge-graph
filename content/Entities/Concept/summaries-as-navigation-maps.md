@@ -2,6 +2,8 @@
 title: "summaries as navigation maps"
 ---
 
+Summaries as navigation maps is an approach for long-horizon agents where summaries point to raw context instead of being the only remaining copy, with compression deferred until a question is asked.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

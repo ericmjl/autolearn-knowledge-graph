@@ -2,6 +2,8 @@
 title: "Agent Identity Broker"
 ---
 
+Agent Identity Broker issues a credential at dispatch encoding who the agent is, who it acts for, and the task.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "tool selection precision"
 ---
 
+Tool selection precision is a metric teams track to evaluate agentic RAG system health, alongside hops per query, redundant retrieval rate, and sufficiency-gate frequency.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

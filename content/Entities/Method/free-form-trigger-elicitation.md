@@ -2,6 +2,8 @@
 title: "free-form trigger elicitation"
 ---
 
+Free-form trigger elicitation is a technique for eliciting a trigger in free form; without reversal training it shows no positive results, while reversal-augmented training elicits the trigger about 30% of the time.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

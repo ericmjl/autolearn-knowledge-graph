@@ -2,6 +2,8 @@
 title: "automated verification"
 ---
 
+Automated verification is a technique used to replace manual review of agent output and to support deliberate supervision patterns.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

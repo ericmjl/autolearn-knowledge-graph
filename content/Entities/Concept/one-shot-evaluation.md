@@ -2,6 +2,8 @@
 title: "one-shot evaluation"
 ---
 
+One-shot evaluation is a single, one-time assessment of an LLM judge, as opposed to a managed lifecycle of birth, training, deployment and monitoring.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 
