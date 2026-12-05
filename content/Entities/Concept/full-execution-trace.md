@@ -2,6 +2,8 @@
 title: "full execution trace"
 ---
 
+A full execution trace is a complete record of an agent run, including the request and history, prompts and version, tool calls with inputs, outputs and latency, RAG results, reasoning state, final response and metadata.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

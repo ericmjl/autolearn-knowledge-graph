@@ -2,9 +2,10 @@
 title: "judge"
 ---
 
-A judge is the role in TTHE that selects a candidate harness via traces and execution-derived proxy signals; it shares one frozen LLM with the solver and proposers.
+A judge selects a candidate using traces and execution-derived proxy signals; in production it runs on a biased sample rather than all traffic.
 
 **Type:** Concept  
+**Also called:** judges  
 **Mentioned in:** 2 notes
 
 ## Notes that mention it
@@ -14,6 +15,7 @@ A judge is the role in TTHE that selects a candidate harness via traces and exec
 
 ## Relations
 
+- measured by [[Entities/Metric/matthews-correlation|Matthews correlation]] — "Judges need agreement metrics and thresholds before they can drive alerts. Each evaluator reports a current agreement metric against humans: Matthews correlation for binary judgments, rank correlation for graded ones." ([[Source Notes/notes-on-analyzing-ai-model-behavior-in-production|Notes on: Analyzing AI Model Behavior in Production]])
 - measured by [[Entities/Metric/rank-correlation|rank correlation]] — "Judges need agreement metrics and thresholds before they can drive alerts. Each evaluator reports a current agreement metric against humans: Matthews correlation for binary judgments, rank correlation for graded ones." ([[Source Notes/notes-on-analyzing-ai-model-behavior-in-production|Notes on: Analyzing AI Model Behavior in Production]])
 - contrasts with [[Entities/Concept/deterministic-checks|deterministic checks]] — "Deterministic checks run on all traffic; judges run on a biased sample." ([[Source Notes/notes-on-analyzing-ai-model-behavior-in-production|Notes on: Analyzing AI Model Behavior in Production]])
 

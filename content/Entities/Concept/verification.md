@@ -2,7 +2,7 @@
 title: "verification"
 ---
 
-Verification is a structural check that watches the interaction rather than the outcome.
+Verification is the checking that agent-written code is correct; it is now the bottleneck rather than code-writing, and it must watch the interaction, not the outcome.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

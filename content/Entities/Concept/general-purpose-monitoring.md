@@ -2,6 +2,8 @@
 title: "General-purpose monitoring"
 ---
 
+General-purpose monitoring is a monitoring approach that cannot see an agent's reasoning, tool calls, output quality, and more.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

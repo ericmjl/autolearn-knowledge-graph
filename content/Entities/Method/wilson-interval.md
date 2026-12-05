@@ -2,7 +2,7 @@
 title: "Wilson interval"
 ---
 
-A Wilson interval is a confidence-interval method that stays inside [0, 1] and is used to check whether a judge or detector is reliable enough to act on.
+A Wilson interval is a confidence interval for a proportion that stays inside [0, 1], used to report pass rates and judge accuracy rather than single numbers.
 
 **Type:** Method  
 **Also called:** Wilson intervals  

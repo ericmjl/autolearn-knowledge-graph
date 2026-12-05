@@ -2,6 +2,8 @@
 title: "OpenInference"
 ---
 
+OpenInference is a tracing tool that captures richer LLM detail than OTEL GenAI conventions, with explicit LLM, TOOL, AGENT, CHAIN, and RETRIEVER span types.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

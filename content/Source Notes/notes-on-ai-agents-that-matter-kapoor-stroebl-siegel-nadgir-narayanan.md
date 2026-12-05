@@ -28,5 +28,12 @@ The authors argue that current AI agent benchmarks and evaluation practices are 
 
 ## Entities mentioned
 
+- [[Entities/Concept/holdout-sets|holdout sets]] (Concept)
+- [[Entities/Concept/narrow-focus-on-accuracy|narrow focus on accuracy]] (Concept)
+- [[Entities/Concept/overfit|overfit]] (Concept)
+- [[Entities/Concept/reproducibility|reproducibility]] (Concept)
+- [[Entities/Concept/standardization|standardization]] (Concept)
+- [[Entities/Method/joint-cost-accuracy-optimization|joint cost-accuracy optimization]] (Method)
 - [[Entities/Metric/accuracy|accuracy]] (Metric)
 - [[Entities/Metric/cost|cost]] (Metric)
+- [[Entities/Paper/ai-agents-that-matter|AI Agents That Matter]] (Paper)

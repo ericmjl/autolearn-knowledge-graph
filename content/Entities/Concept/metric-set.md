@@ -2,6 +2,8 @@
 title: "metric set"
 ---
 
+A metric set is the collection of measures used to evaluate agent runs, including cost per successful task, uncertainty intervals, mean steps, tokens and USD per successful trial.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "secrets CLI"
 ---
 
+secrets CLI is a tool used to keep credentials in memory, alongside environment variables.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

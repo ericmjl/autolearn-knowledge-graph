@@ -2,6 +2,8 @@
 title: "domain-level allow-lists"
 ---
 
+Domain-level allow-lists are a network-layer egress pattern for sandboxes running untrusted or AI-generated agent code.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

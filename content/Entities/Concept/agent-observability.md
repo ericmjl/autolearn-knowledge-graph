@@ -2,7 +2,7 @@
 title: "Agent observability"
 ---
 
-Agent observability is a lifecycle, not a dashboard: it reconstructs an agent's decision path and behavior, not just the health of the system.
+Agent observability is the lifecycle of capturing and reconstructing an agent's behavior across a run, including decisions, tool calls, reasoning, state transitions, memory operations, traces and evaluations, rather than only watching system health.
 
 **Type:** Concept  
 **Mentioned in:** 5 notes

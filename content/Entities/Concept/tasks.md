@@ -2,6 +2,8 @@
 title: "tasks"
 ---
 
+Tasks are task definitions with input, seed state, must outcomes, must-not actions and a max step count, versioned together with fixtures, graders, judge prompts and judge model versions.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

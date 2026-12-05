@@ -2,6 +2,8 @@
 title: "exfiltration success rates"
 ---
 
+Exfiltration success rates measure how often computer-use agents exfiltrate data end-to-end; experiments measured rates up to 85%.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

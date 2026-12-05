@@ -2,7 +2,7 @@
 title: "latency"
 ---
 
-Latency is one of the observable SLO targets alongside denial-rate, teardown, and audit-availability.
+Latency is an observable SLO; proxy routing adds latency that compounds across tool chains.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

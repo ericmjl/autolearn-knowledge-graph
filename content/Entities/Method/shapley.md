@@ -2,6 +2,8 @@
 title: "Shapley"
 ---
 
+Shapley is an axiomatic estimator for attribution; in hierarchical multi-agent systems, leave-one-out attribution serves as a reliable proxy for it.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -24,3 +24,14 @@ The CHASE paper shows that an optimized agent harness can look better on held-ou
 - **A finite archive can bound gain loss in the shortcut-free ideal.** The paper gives conditions under which this finite archive bounds the gain loss on an ideal benchmark with shortcuts removed.
 - **CHASE beats HarnessEvolve after shortcut removal.** On Syn-Ledger, removing the known shortcuts yields 38.30% accuracy for CHASE and 18.27% for HarnessEvolve.
 - **CHASE survives formatting and field-order protocol changes.** On the 21 certification tasks from SWE-Bench Pro V2 HARD-51, changing the issue formatting and tool-output field order reduces HarnessEvolve's gain over the initial harness from 8.57 to 3.81 percentage points, while the final CHASE harness retains 10.48 points of its 11.43-point gain under the same change.
+
+## Entities mentioned
+
+- [[Entities/Concept/finite-archive|finite archive]] (Concept)
+- [[Entities/Concept/formatting-conventions|formatting conventions]] (Concept)
+- [[Entities/Method/chase|CHASE]] (Method)
+- [[Entities/Method/harnessevolve|HarnessEvolve]] (Method)
+- [[Entities/Dataset/swe-bench-pro-v2|SWE-Bench Pro V2]] (Dataset)
+- [[Entities/Dataset/syn-ledger|Syn-Ledger]] (Dataset)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/gain|gain]] (Metric)

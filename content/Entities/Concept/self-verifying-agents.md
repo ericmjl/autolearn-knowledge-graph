@@ -2,7 +2,7 @@
 title: "self-verifying agents"
 ---
 
-Self-verifying agents are agents that need fast, oracle-backed loops.
+Self-verifying agents are LLM agents that write a change, run a check, read the output, and retry until the check passes, relying on fast, oracle-backed loops.
 
 **Type:** Concept  
 **Also called:** self-verifying agent  

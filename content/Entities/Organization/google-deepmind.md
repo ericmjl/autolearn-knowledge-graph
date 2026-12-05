@@ -2,8 +2,6 @@
 title: "Google DeepMind"
 ---
 
-Google DeepMind is an organization whose post defines specification gaming as a behaviour that satisfies the literal specification of an objective without achieving the intended outcome.
-
 **Type:** Organization  
 **Mentioned in:** 2 notes
 

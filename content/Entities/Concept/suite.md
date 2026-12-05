@@ -2,6 +2,8 @@
 title: "suite"
 ---
 
+A suite is a versioned set of tasks, fixtures, graders, judge prompts and judge model versions, split into a development set and a sealed holdout.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "offline evaluation"
 ---
 
-Offline evaluation runs the app on a fixed dataset before you ship and gates releases.
+Offline evaluation is a pre-release check that runs an agent or app against a curated or fixed dataset before deployment, gating releases.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

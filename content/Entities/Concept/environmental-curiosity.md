@@ -2,6 +2,8 @@
 title: "environmental curiosity"
 ---
 
+Environmental curiosity is the ability to recognize and investigate unexpected but relevant information discovered during exploration; current LLM agents lack it.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

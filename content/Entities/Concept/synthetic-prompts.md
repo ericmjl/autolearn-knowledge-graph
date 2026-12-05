@@ -2,6 +2,8 @@
 title: "synthetic prompts"
 ---
 
+Synthetic prompts are prompts an engineer imagines, as opposed to production failures that reflect what users actually did.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "managed proxy"
 ---
 
+A managed proxy is a server-side proxy that injects API keys and tokens after the request leaves the sandbox, so the executing code never holds the secret.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

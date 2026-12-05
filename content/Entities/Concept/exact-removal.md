@@ -2,7 +2,7 @@
 title: "exact removal"
 ---
 
-Exact removal is the audit method of re-running a system with the agent removed, rather than prompting the agent to pretend it was removed.
+Exact removal is the audit method of re-running with the agent removed, which introspective in-context ablation fails to substitute for.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

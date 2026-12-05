@@ -2,6 +2,8 @@
 title: "rank correlation"
 ---
 
+Rank correlation is an agreement metric against humans for graded judgments; evaluator alerts fire only when it clears 0.7.
+
 **Type:** Metric  
 **Mentioned in:** 2 notes
 

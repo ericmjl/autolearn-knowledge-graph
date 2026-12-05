@@ -2,6 +2,8 @@
 title: "cooperative game"
 ---
 
+A cooperative game is a formalization of multi-agent LLM collaboration that decomposes system utility into principled contribution scores.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "spectrum of tests"
 ---
 
+A spectrum of tests suited to agents, including E2E tests as the strongest oracle, property-based tests, differential tests against the old system during rewrites, and fast deterministic loops.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

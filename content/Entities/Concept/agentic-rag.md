@@ -2,6 +2,8 @@
 title: "Agentic RAG"
 ---
 
+Agentic RAG is a retrieval approach that turns retrieval into an adaptive search policy, with the runtime owning the search budget, tool access and termination while the model prioritizes the next evidence gap.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "full-fidelity tracing"
 ---
 
+Full-fidelity tracing is a method that traces every step of a workflow from request to response, reading latency and errors next to quality and security signals like hallucinations, bias, prompt injection, and PII leakage, and shortens root-cause analysis from days to minutes.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -23,3 +23,16 @@ According to Managed Code's 2026 write-up, AI agents are often already more expe
 - **Most teams pay twice, for tokens and for the humans who still review.** Agent output cannot be trusted unread, so the real cost is the tokens plus the person still in the loop; the cost becomes original salaries plus new token bills, a structure that only goes up, while output might rise only 20%.
 - **The right unit to measure is cost per accepted result.** The useful question is not price per token or price per task but whether the agent completes a person's worth of work end to end, with cost including retries, corrections, and review.
 - **The levers are scope, routing, automated verification, and token control.** Scope tightly to a bounded, verifiable task; route routine work to small cheap models and escalate hard cases while watching the escalation rate as the budget line; verify automatically via tests and quality gates (the MCAF framework); and control tokens with caching, bounded loops, context pruning, and capped retries.
+
+## Entities mentioned
+
+- [[Entities/Concept/bounded-verifiable-tasks|bounded, verifiable tasks]] (Concept)
+- [[Entities/Concept/hidden-second-bill|hidden second bill]] (Concept)
+- [[Entities/Method/automated-verification|automated verification]] (Method)
+- [[Entities/Method/token-control|token control]] (Method)
+- [[Entities/Tool/mcaf-framework|MCAF framework]] (Tool)
+- [[Entities/Metric/cost-per-accepted-result|cost per accepted result]] (Metric)
+- [[Entities/Metric/cost-per-token|cost per token]] (Metric)
+- [[Entities/Metric/escalation-rate|escalation rate]] (Metric)
+- [[Entities/Paper/are-ai-agents-already-more-expensive-than-the-humans-they-replace|Are AI agents already more expensive than the humans they replace?]] (Paper)
+- [[Entities/Organization/managed-code|Managed Code]] (Organization)

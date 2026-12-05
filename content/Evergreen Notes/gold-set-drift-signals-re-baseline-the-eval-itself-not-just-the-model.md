@@ -27,3 +27,16 @@ Run the three signals monthly, sign the card, gate swaps on it, and treat the ca
 ## What this builds on
 
 - [[eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation|Eval baselines need a re-baseline cadence matched to the domain, not a one-time validation]]
+
+## Entities mentioned
+
+- [[Entities/Concept/drift-card|drift card]] (Concept)
+- [[Entities/Concept/gold-set-drift|Gold-set drift]] (Concept)
+- [[Entities/Concept/model-swap-prs|model-swap PRs]] (Concept)
+- [[Entities/Tool/ci|CI]] (Tool)
+- [[Entities/Tool/deletion-ledger|deletion ledger]] (Tool)
+- [[Entities/Dataset/gold-set|gold set]] (Dataset)
+- [[Entities/Metric/blind-relabel-flip-rate|blind-relabel flip rate]] (Metric)
+- [[Entities/Metric/jensen-shannon-divergence|Jensen-Shannon divergence]] (Metric)
+- [[Entities/Metric/kappa-decay|kappa decay]] (Metric)
+- [[Entities/Paper/gold-drift-guide|gold drift guide]] (Paper)

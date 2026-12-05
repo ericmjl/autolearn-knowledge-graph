@@ -2,6 +2,8 @@
 title: "Agent That Matters"
 ---
 
+Agent That Matters is a paper about an attribution framework for multi-agent LLMs.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

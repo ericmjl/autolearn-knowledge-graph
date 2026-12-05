@@ -2,6 +2,8 @@
 title: "byte-level checkpoint comparison"
 ---
 
+Byte-level checkpoint comparison is a technique that catches sabotage that summaries hide.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

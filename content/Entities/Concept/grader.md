@@ -2,6 +2,8 @@
 title: "grader"
 ---
 
+A grader is the check that verifies the final system state and the trace, not the agent's final message.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

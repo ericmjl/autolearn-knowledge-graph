@@ -3,11 +3,12 @@ title: "SIEM"
 ---
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/machine-speed-campaigns-evade-naive-log-scans-so-recovery-needs-ai-assisted-reconstruction|Machine-speed campaigns evade naive log scans, so recovery needs AI-assisted reconstruction]] — "correlated runtime analysis and SIEM signals"
+- [[Source Notes/notes-on-anatomy-of-a-frontier-lab-agent-intrusion-a-technical-timeline-of-the-july-2026-incident|Notes on: Anatomy of a Frontier Lab Agent Intrusion: A Technical Timeline of the July 2026 Incident]] — "First signals came from live runtime analysis and SIEM logs"
 
 ## Relations
 

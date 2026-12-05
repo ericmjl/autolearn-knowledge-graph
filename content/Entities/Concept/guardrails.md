@@ -2,7 +2,7 @@
 title: "guardrails"
 ---
 
-Guardrails are checks that must happen during execution, so they go to client-side evaluators rather than online evaluators.
+Guardrails are execution-time checks that enforce safety and quality in real time, blocking or steering risky actions rather than flagging problems after the fact.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

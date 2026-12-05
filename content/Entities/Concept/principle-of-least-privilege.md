@@ -2,6 +2,8 @@
 title: "principle of least privilege"
 ---
 
+The principle of least privilege is a security rule that each stage carries only the privilege needed for its task.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

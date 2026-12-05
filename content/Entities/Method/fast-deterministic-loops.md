@@ -2,6 +2,8 @@
 title: "fast, deterministic loops"
 ---
 
+Fast, deterministic loops are a test pattern for agents that let the agent learn the right incentives.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

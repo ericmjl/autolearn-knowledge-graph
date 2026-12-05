@@ -2,6 +2,8 @@
 title: "untrusted content"
 ---
 
+Untrusted content is content an agent may read that is potentially an instruction; it is one leg of the lethal trifecta with sensitive data and external communication, and agents should allow-list what untrusted content they may read.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

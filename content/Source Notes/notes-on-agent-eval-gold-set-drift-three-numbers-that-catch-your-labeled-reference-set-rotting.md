@@ -25,3 +25,13 @@ According to this guide, a labeled gold set is an instrument that ages, and thre
 - **The deletion ledger makes deletions safe.** Removals go through an append-only file with case ID, removal date, removing engineer and one line of rationale; a lint refuses any PR that drops a case ID without writing to the ledger.
 - **Thresholds are working numbers from six engagements.** The healthy bands come from relabel runs on six client gold sets (50 to 90 cases each) in the back half of 2025 where swaps survived two weeks in production: 3 to 7 percent flip rate, 0.15 to 0.30 JS divergence, and kappa decay under 0.05.
 - **Small gold sets make the card directional, not a gate.** Below 50 cases, flip rate has high sample variance, JS against an 11-dimensional intent distribution is undefined for several intents, and kappa confidence intervals are wide; the bake-off itself is a vibe call at that size.
+
+## Entities mentioned
+
+- [[Entities/Concept/drift-card|drift card]] (Concept)
+- [[Entities/Concept/gold-set-drift|Gold-set drift]] (Concept)
+- [[Entities/Concept/harness-drift|Harness drift]] (Concept)
+- [[Entities/Tool/ci|CI]] (Tool)
+- [[Entities/Metric/jensen-shannon-divergence|Jensen-Shannon divergence]] (Metric)
+- [[Entities/Metric/label-flip-rate|Label flip rate]] (Metric)
+- [[Entities/Metric/raw-kl|Raw KL]] (Metric)

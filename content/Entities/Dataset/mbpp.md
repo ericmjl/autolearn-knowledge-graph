@@ -2,6 +2,8 @@
 title: "MBPP"
 ---
 
+MBPP is a benchmark used to evaluate MetaGPT alongside HumanEval.
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

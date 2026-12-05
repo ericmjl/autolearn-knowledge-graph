@@ -2,6 +2,8 @@
 title: "adaptive search policy"
 ---
 
+An adaptive search policy is how agentic RAG turns retrieval into a search process, with the runtime owning the budget, tool access and termination while the model prioritizes the next evidence gap.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

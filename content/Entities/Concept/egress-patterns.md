@@ -2,6 +2,8 @@
 title: "egress patterns"
 ---
 
+Egress patterns are ways to control outbound traffic for sandboxes running untrusted or AI-generated agent code: domain-level allow-lists at the network layer, static egress IPs for downstream firewalls, and managed-proxy routes that inject credentials server-side.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

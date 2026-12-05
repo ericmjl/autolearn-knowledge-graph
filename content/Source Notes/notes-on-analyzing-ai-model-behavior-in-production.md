@@ -28,6 +28,7 @@ According to the article, production LLM behavior should be treated as a continu
 
 ## Entities mentioned
 
+- [[Entities/Concept/alert-thresholds|alert thresholds]] (Concept)
 - [[Entities/Concept/calibration-drift|Calibration drift]] (Concept)
 - [[Entities/Concept/deterministic-checks|deterministic checks]] (Concept)
 - [[Entities/Concept/drift|drift]] (Concept)
@@ -36,4 +37,5 @@ According to the article, production LLM behavior should be treated as a continu
 - [[Entities/Concept/versioned-tuple|versioned tuple]] (Concept)
 - [[Entities/Method/recalibration|recalibration]] (Method)
 - [[Entities/Dataset/calibration-set|calibration set]] (Dataset)
+- [[Entities/Metric/matthews-correlation|Matthews correlation]] (Metric)
 - [[Entities/Metric/rank-correlation|rank correlation]] (Metric)

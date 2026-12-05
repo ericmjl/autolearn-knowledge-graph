@@ -2,6 +2,8 @@
 title: "SUFFICIENT"
 ---
 
+SUFFICIENT is a stop reason for a bounded agent loop, alongside an explicit incomplete reason.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

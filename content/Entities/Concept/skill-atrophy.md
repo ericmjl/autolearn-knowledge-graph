@@ -2,7 +2,7 @@
 title: "skill atrophy"
 ---
 
-Skill atrophy is the decline of manual coding and debugging ability as agents take over, with skills dissipating within months.
+Skill atrophy is the decline of manual coding and debugging ability with overuse of agents, with skills reported to dissipate within months.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

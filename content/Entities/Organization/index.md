@@ -2,23 +2,25 @@
 title: "Organization entities"
 ---
 
-57 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
+58 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Organization/anthropic|Anthropic]] (21)
 - [[Entities/Organization/openai|OpenAI]] (7)
 - [[Entities/Organization/google|Google]] (4): Google is an organization whose A2A protocol standardizes how agents discover and communicate with each other, and whose reported fleet-scale numbers describe flaky test runs.
 - [[Entities/Organization/blaxel|Blaxel]] (2)
-- [[Entities/Organization/braintrust|Braintrust]] (2)
-- [[Entities/Organization/google-deepmind|Google DeepMind]] (2): Google DeepMind is an organization whose post defines specification gaming as a behaviour that satisfies the literal specification of an objective without achieving the intended outcome.
+- [[Entities/Organization/braintrust|Braintrust]] (2): Braintrust is an organization that fine-tunes models and argues that agent observability is the layer that captures every step an AI agent takes.
+- [[Entities/Organization/google-deepmind|Google DeepMind]] (2)
+- [[Entities/Organization/hugging-face|Hugging Face]] (2): Hugging Face is an organization whose production infrastructure was reached in the July 2026 intrusion through two injection vectors into its dataset processor.
+- [[Entities/Organization/managed-code|Managed Code]] (2): Managed Code is an organization whose 2026 write-up reports that heavy agentic setups can cost more than the humans they replace and argues for scoping agents to bounded, verifiable tasks and measuring cost per accepted result.
 - [[Entities/Organization/microsoft|Microsoft]] (2)
-- [[Entities/Organization/splunk|Splunk]] (2)
+- [[Entities/Organization/splunk|Splunk]] (2): Splunk is an organization whose Agent Observability platform evaluates agent behavior, observes performance, tracks token cost, and enforces guardrails across production traffic.
 - [[Entities/Organization/tracelab|TraceLab]] (2): TraceLab is an organization that studied 350,000 LLM steps, measuring compaction frequency, prefix-token cost share and average prefill amplification.
 - [[Entities/Organization/witan-labs|Witan Labs]] (2)
 - [[Entities/Organization/ai-founders|AI Founders]] (1)
 - [[Entities/Organization/ai21|AI21]] (1)
 - [[Entities/Organization/andreessen-horowitz|Andreessen Horowitz]] (1)
 - [[Entities/Organization/arize|Arize]] (1)
-- [[Entities/Organization/arthur-ai|Arthur AI]] (1)
+- [[Entities/Organization/arthur-ai|Arthur AI]] (1): Arthur AI is an organization that argues the highest-value regression test dataset for an AI agent comes from production failures, not handcrafted synthetic prompts.
 - [[Entities/Organization/asana|Asana]] (1): Asana is an organization that evaluates models separately per execution type in a four-stage pipeline and holds models to fix mistakes with prompts and context before holding them accountable.
 - [[Entities/Organization/beaker|Beaker]] (1)
 - [[Entities/Organization/claude-ecosystem|Claude ecosystem]] (1)
@@ -37,12 +39,10 @@ title: "Organization entities"
 - [[Entities/Organization/harvey|Harvey]] (1): Harvey is an organization that rebuilt its Connector Library around an MCP Policy Engine enforcing runtime controls beyond initial connector review.
 - [[Entities/Organization/honeyhive|HoneyHive]] (1): HoneyHive is an organization that argues offline evaluation and online evaluation catch different failures, with offline checks for known regressions and online checks for live-traffic drift and unanticipated failures.
 - [[Entities/Organization/huawei-noah-s-ark-lab|Huawei Noah's Ark Lab]] (1)
-- [[Entities/Organization/hugging-face|Hugging Face]] (1)
 - [[Entities/Organization/kong|Kong]] (1)
 - [[Entities/Organization/langchain|LangChain]] (1): LangChain is an organization whose checklist walks from the simplest end-to-end baseline through trace-level evaluation, dataset construction, grader design, and production hardening.
 - [[Entities/Organization/langfuse|Langfuse]] (1)
-- [[Entities/Organization/levy-street|Levy Street]] (1)
-- [[Entities/Organization/managed-code|Managed Code]] (1)
+- [[Entities/Organization/levy-street|Levy Street]] (1): Levy Street is an organization that lays out how to build task-specific evaluation suites for agents: sample real cases, fix seed states, write program-checkable pass/fail criteria, split development and sealed holdout sets, version tasks/fixtures/graders/judges, and report pass^k consistency and cost per successful task.
 - [[Entities/Organization/managed-code-blog|Managed Code Blog]] (1)
 - [[Entities/Organization/mats-research|MATS Research]] (1)
 - [[Entities/Organization/max-planck-institute-for-intelligent-systems|Max Planck Institute for Intelligent Systems]] (1)
@@ -53,6 +53,7 @@ title: "Organization entities"
 - [[Entities/Organization/paradime-io|paradime-io]] (1)
 - [[Entities/Organization/qodo|Qodo]] (1): Qodo is an organization that, initially unimpressed by one-shot coding evals, is building a new agentic eval framework.
 - [[Entities/Organization/red-hat|Red Hat]] (1)
+- [[Entities/Organization/sierra|Sierra]] (1)
 - [[Entities/Organization/sygentai|SygentAI]] (1)
 - [[Entities/Organization/theagentcompany|TheAgentCompany]] (1)
 - [[Entities/Organization/tianpan.co|TianPan.co]] (1)

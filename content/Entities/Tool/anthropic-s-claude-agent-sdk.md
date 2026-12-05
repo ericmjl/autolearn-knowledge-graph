@@ -2,6 +2,8 @@
 title: "Anthropic's Claude Agent SDK"
 ---
 
+Anthropic's Claude Agent SDK is a software SDK whose dollar cap counts only the call's own spend, and a /clear starts the budget over.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "multi-stage research flow"
 ---
 
+A multi-stage research flow splits research into stages: craft and check a research-plan.md, run it in a fresh session with web search only and no sensitive permissions, read research-results.md, then return to the codebase to fix, with each stage carrying only the privilege it needs.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

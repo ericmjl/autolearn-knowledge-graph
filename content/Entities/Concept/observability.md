@@ -2,6 +2,8 @@
 title: "observability"
 ---
 
+Observability is one of the checks Splunk says agents need, alongside evaluation, tokenomics and guardrails, run across 100% of production traffic rather than a sampled slice.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

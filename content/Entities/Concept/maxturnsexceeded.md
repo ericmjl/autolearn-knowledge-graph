@@ -2,6 +2,8 @@
 title: "MaxTurnsExceeded"
 ---
 
+MaxTurnsExceeded is an error raised by OpenAI's Agents SDK when a run passes its max_turns limit.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "property-based tests"
 ---
 
+Property-based tests are a kind of agent test used to check what must never happen.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

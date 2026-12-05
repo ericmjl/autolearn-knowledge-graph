@@ -2,6 +2,8 @@
 title: "search policy"
 ---
 
+A search policy is the adaptive strategy that decides whether retrieval is needed and how to query, decompose, filter, expand, or follow up, rather than a fixed pipeline.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

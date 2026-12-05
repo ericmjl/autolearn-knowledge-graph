@@ -2,6 +2,8 @@
 title: "tracing"
 ---
 
+Tracing is the capture of every step an AI agent takes, including tool calls, reasoning, state transitions, and memory operations; by itself it does not make an agent correct.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

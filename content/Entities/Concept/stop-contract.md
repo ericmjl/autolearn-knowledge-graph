@@ -2,6 +2,8 @@
 title: "stop contract"
 ---
 
+A stop contract is the runtime-owned limit that ends an agentic retrieval loop, instead of letting the loop run until the model feels done.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

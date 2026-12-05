@@ -2,6 +2,8 @@
 title: "metadata/lexical search"
 ---
 
+Metadata/lexical search is a retrieval route for exact ID or clause questions.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

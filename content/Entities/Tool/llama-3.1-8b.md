@@ -3,11 +3,12 @@ title: "Llama-3.1-8B"
 ---
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination|Adaptive interleaved retrieval beats static CoT on context-dependent discrimination]] — "Llama-3.1-8B collapses to the benign label"
+- [[Source Notes/notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code|Notes on: Benchmarking LLMs and LLM-based Agents in Practical Vulnerability Detection for Code Repositories]] — "Llama-3.1-8B frequently fails format/instruction requirements"
 
 ## Relations
 

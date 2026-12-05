@@ -2,6 +2,8 @@
 title: "retry rules"
 ---
 
+Retry rules are the policy for keeping retries inside one ceiling, including retries in a single layer with randomized exponential backoff and stopping on unfamiliar errors.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

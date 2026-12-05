@@ -2,6 +2,8 @@
 title: "LOO"
 ---
 
+LOO is a leave-one-out attribution method used in hierarchical multi-agent systems as a reliable proxy for Shapley and Banzhaf values.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

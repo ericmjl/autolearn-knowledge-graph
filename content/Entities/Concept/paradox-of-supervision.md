@@ -2,6 +2,8 @@
 title: "Paradox of supervision"
 ---
 
+Paradox of supervision is a problem where effectively using coding agents requires supervision, which depends on the coding skills that atrophy from AI overuse.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

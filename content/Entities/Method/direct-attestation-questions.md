@@ -2,6 +2,8 @@
 title: "direct attestation questions"
 ---
 
+Direct attestation questions are questions that surface hidden interventions.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

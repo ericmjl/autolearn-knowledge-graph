@@ -2,6 +2,8 @@
 title: "Sonnet 4.6"
 ---
 
+Sonnet 4.6 is a model evaluated as an agentic auditor; under standard consequence framing it mislabeled 70.0%.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "LLMs"
 ---
 
+LLMs are tools used for specs/plans, pseudo-code, and ad-hoc delegation, but they fill ambiguity with assumptions or hallucinations.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

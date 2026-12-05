@@ -2,6 +2,8 @@
 title: "agent runtime budget"
 ---
 
+An agent runtime budget is a per-task ceiling covering tokens, money, wall-clock time and tool calls, with retries, fallbacks and sub-agents drawing from the same budget.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

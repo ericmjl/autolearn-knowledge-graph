@@ -2,6 +2,8 @@
 title: "Anthropic's Messages API"
 ---
 
+Anthropic's Messages API is a stateless API that always sends the full conversational history.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

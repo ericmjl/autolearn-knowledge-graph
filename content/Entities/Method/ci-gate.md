@@ -2,7 +2,7 @@
 title: "CI gate"
 ---
 
-A CI gate is a check that fails a pull request when scores regress.
+A CI gate is a check that runs evals on pull requests and blocks merges when scores drop below a configured threshold.
 
 **Type:** Method  
 **Also called:** CI gates  

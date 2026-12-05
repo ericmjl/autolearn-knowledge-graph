@@ -2,6 +2,8 @@
 title: "evidence gap"
 ---
 
+An evidence gap is the next gap in evidence that the model prioritizes during agentic RAG retrieval, while the runtime owns the budget, tool access and termination.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

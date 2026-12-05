@@ -2,6 +2,8 @@
 title: "Opus 4.6"
 ---
 
+Opus 4.6 is a model used as an auditor in evaluations.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

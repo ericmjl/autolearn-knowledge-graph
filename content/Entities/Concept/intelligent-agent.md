@@ -2,6 +2,8 @@
 title: "Intelligent agent"
 ---
 
+An intelligent agent is an autonomous, goal-directed entity that observes and acts upon an environment.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

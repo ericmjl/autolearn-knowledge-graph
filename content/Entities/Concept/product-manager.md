@@ -2,6 +2,8 @@
 title: "Product Manager"
 ---
 
+The Product Manager is a participant in multi-agent LLM collaboration identified as a dominant veto player.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

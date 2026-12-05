@@ -6,7 +6,7 @@ title: "Person entities"
 
 - [[Entities/Person/addy-osmani|Addy Osmani]] (3)
 - [[Entities/Person/karpathy|Karpathy]] (3)
-- [[Entities/Person/lars-faye|Lars Faye]] (3): Lars Faye is a person whose essay argues that agentic coding can make skills atrophy within months and shift priorities away from understanding toward raw speed.
+- [[Entities/Person/lars-faye|Lars Faye]] (3): Lars Faye is the author of "Agentic Coding is a Trap," arguing that agentic coding erodes coding and debugging skills and weakens supervision, especially for juniors.
 - [[Entities/Person/faye|Faye]] (2)
 - [[Entities/Person/igor-yakushev|Igor Yakushev]] (2)
 - [[Entities/Person/andrej-karpathy|Andrej Karpathy]] (1)

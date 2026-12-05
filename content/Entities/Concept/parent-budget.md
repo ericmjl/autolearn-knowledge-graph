@@ -2,6 +2,8 @@
 title: "parent budget"
 ---
 
+Parent budget is the shared budget from which child branches inherit a slice; delegation cannot reset it, and a retry spends from the same deadline.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

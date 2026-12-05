@@ -2,6 +2,8 @@
 title: "container"
 ---
 
+A container is a broadly applicable sandbox that isolates an LLM application from host resources.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

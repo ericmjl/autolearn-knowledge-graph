@@ -2,7 +2,7 @@
 title: "Calibration drift"
 ---
 
-Calibration drift is agreement between the judge and humans decaying more than 0.05, which triggers immediate re-calibration rather than waiting for the monthly cadence.
+Calibration drift is the decay of agreement between a judge and humans, which triggers immediate recalibration against fresh labels.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

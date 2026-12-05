@@ -5,11 +5,12 @@ title: "validity firewall"
 A validity firewall is a check that rejects any transform that alters the semantic task, ground truth, or scoring.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/credit-a-harness-gain-only-when-a-valid-protocol-transform-says-what-survives|Credit a harness gain only when a valid protocol transform says what survives]] — "a validity firewall rejects any transform that alters the semantic task, ground truth, or scoring"
+- [[Source Notes/notes-on-bad-genius-when-counterfactual-protocols-expose-harness-evolution-cheats|Notes on: Bad Genius: When Counterfactual Protocols Expose Harness Evolution Cheats]] — "a validity firewall rejects transforms that alter the semantic task"
 
 ## Relations
 

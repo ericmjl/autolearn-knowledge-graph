@@ -2,6 +2,8 @@
 title: "differential tests"
 ---
 
+Differential tests compare old and new systems side by side with the same randomly generated inputs and replayed live traffic, using the old system as the oracle.
+
 **Type:** Method  
 **Also called:** Differential testing  
 **Mentioned in:** 1 note

@@ -2,6 +2,8 @@
 title: "LLM-powered browsers"
 ---
 
+LLM-powered browsers are agentic browser tools that combine credentials, external communication and untrusted content, so they are wide open; a sandboxed isolated browser is acceptable, but an extension connecting to the real browser is not.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

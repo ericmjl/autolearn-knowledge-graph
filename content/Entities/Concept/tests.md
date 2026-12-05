@@ -2,6 +2,8 @@
 title: "Tests"
 ---
 
+Tests are how agents sense the world and know when they are done; E2E tests are the best oracle for agents.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

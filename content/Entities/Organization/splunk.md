@@ -2,6 +2,8 @@
 title: "Splunk"
 ---
 
+Splunk is an organization whose Agent Observability platform evaluates agent behavior, observes performance, tracks token cost, and enforces guardrails across production traffic.
+
 **Type:** Organization  
 **Mentioned in:** 2 notes
 

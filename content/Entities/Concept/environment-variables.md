@@ -2,6 +2,8 @@
 title: "environment variables"
 ---
 
+Environment variables are a way to keep credentials in memory with a secrets CLI, but they are a poor fit for secrets because they are generally accessible to all processes and may end up in logs.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

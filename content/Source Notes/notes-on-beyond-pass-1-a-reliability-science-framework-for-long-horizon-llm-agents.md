@@ -25,3 +25,11 @@ According to the paper, capability (pass@1) and reliability diverge systematical
 - **Software engineering collapses while document processing is resilient.** SE aggregate GDS drops from 0.90 (short) to 0.44 (very-long) while DP stays nearly flat (0.74 to 0.71), showing human-estimated duration and agent-relevant complexity are orthogonal.
 - **Task decomposition is the highest-leverage reliability intervention.** Decomposing a long task into shorter independent segments improves expected completion from p_VL toward p_S, a 13.1 pp gain for DeepSeek V3 and a 41.5 pp gain for Qwen3 30B.
 - **MOP meltdown signals should trigger context reset, not abandonment.** Because frontier models carry both high GDS and high meltdown, MOP should trigger saving state, restarting with a fresh context window, and continuing from the last verified checkpoint.
+
+## Entities mentioned
+
+- [[Entities/Concept/pass-1|pass@1]] (Concept)
+- [[Entities/Method/react|ReAct]] (Method)
+- [[Entities/Tool/deepseek-v3|DeepSeek-V3]] (Tool)
+- [[Entities/Tool/llama-3.3-70b|Llama 3.3 70B]] (Tool)
+- [[Entities/Metric/reliability|Reliability]] (Metric)

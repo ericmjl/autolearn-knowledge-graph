@@ -2,7 +2,7 @@
 title: "production failure"
 ---
 
-A confirmed failure in production whose redacted trace is added to the regression suite.
+Production failure is a real incident that reflects what users actually did; it is the best source of regression tests, with traces redacted and added to the regression suite.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

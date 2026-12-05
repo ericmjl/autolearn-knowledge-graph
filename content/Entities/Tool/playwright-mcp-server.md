@@ -2,6 +2,8 @@
 title: "Playwright MCP server"
 ---
 
+Playwright MCP server is a sandboxed MCP server that runs an isolated browser.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

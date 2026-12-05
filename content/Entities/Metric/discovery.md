@@ -2,6 +2,8 @@
 title: "discovery"
 ---
 
+Discovery is a metric that measures whether a command surfaces the solution in context.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

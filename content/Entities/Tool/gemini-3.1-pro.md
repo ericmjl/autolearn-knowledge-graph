@@ -2,7 +2,7 @@
 title: "Gemini 3.1 Pro"
 ---
 
-Gemini 3.1 Pro is a judge model in the LLM-as-a-judge cohort.
+Gemini 3.1 Pro is a judge model; in the cohort it is the best-performing judge, with exact match 0.849 versus kappa 0.511.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

@@ -25,3 +25,16 @@ AutoRefine calibrates an LLM code judge from labels the development workflow alr
 - **Without reference-patch evidence, failures are invisible to the judge, the teacher and human engineers alike.** On the reference-free setting, the teacher retrospectively abstained on 12 of 13 hidden-test failures and none of the 72 passes; engineers blind to outcome and teacher missed nearly all failures (23 and 22 of 25, and 10 of 11 kept ones), calling 54% of failure ratings correct and 36% undecidable.
 - **Abstaining filters injected label noise without dropping genuine good diffs.** With 25% of labels flipped at random on a 185-diff calibration set, the teacher set aside 13 of the 24 landed diffs relabeled abandoned but only 16 of the 73 genuinely abandoned ones (Fisher p=0.004), cutting noise from 24.9% to 20.4%; dropping the same number of labels at random left noise at 24.9%.
 - **Recalibration raises recall on the current workflow but loses to the old judge on legacy diffs, so recalibration must track evolution.** The performance-optimization agent's judge (v1) had been tuned on earlier workflow diffs; recalibrating to v2 on 125 training diffs (19 abstained by the teacher) raised pi from 0.16 to 0.51 on 17 independently held-out diffs and landed-recall from 6/8 to 8/8, while on 16 older diffs the v1 judge stayed ahead.
+
+## Entities mentioned
+
+- [[Entities/Concept/llm-code-judge|LLM code judge]] (Concept)
+- [[Entities/Concept/reference-free-setting|reference-free setting]] (Concept)
+- [[Entities/Concept/rubric-judge|rubric judge]] (Concept)
+- [[Entities/Concept/workflow-outcome-labels|Workflow outcome labels]] (Concept)
+- [[Entities/Method/informed-teacher|informed teacher]] (Method)
+- [[Entities/Method/threshold-tuning|threshold tuning]] (Method)
+- [[Entities/Tool/performance-optimization-agent|performance-optimization agent]] (Tool)
+- [[Entities/Dataset/execution-oracle-benchmark|execution-oracle benchmark]] (Dataset)
+- [[Entities/Metric/pi|pi]] (Metric)
+- [[Entities/Paper/autorefine|AutoRefine]] (Paper)

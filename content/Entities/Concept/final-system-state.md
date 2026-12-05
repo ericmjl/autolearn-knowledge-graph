@@ -2,6 +2,8 @@
 title: "final system state"
 ---
 
+Final system state is the end state of the system after a task, which graders check along with the trace rather than the agent's final message.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

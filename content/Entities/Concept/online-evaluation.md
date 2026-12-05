@@ -2,7 +2,7 @@
 title: "online evaluation"
 ---
 
-Online evaluation is scoring traces after launch to catch drift and unanticipated failures.
+Online evaluation scores live traces or traffic after launch to detect drift and unanticipated failures.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

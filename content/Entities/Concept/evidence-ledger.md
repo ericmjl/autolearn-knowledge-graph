@@ -2,7 +2,7 @@
 title: "Evidence ledger"
 ---
 
-The evidence ledger is the data source for a sufficiency gate: it decomposes a question into claims, tracks which are supported, contradicted, or gap-filled, and drives explicit stop reasons.
+Evidence ledger is a record that tracks a question's claims with status, sources, authority, and contradictions, giving a sufficiency gate its data.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

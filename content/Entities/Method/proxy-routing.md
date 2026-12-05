@@ -2,6 +2,8 @@
 title: "proxy routing"
 ---
 
+Proxy routing is a network-routing approach for agent egress control that adds latency compounding across tool chains.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

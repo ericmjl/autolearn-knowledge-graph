@@ -2,6 +2,8 @@
 title: "retry counter"
 ---
 
+A retry counter is a per-task measure logged to alert when calls per task rise while the number of incoming tasks stays flat.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

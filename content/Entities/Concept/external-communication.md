@@ -2,6 +2,8 @@
 title: "external communication"
 ---
 
+External communication is one leg of the lethal trifecta with sensitive data and untrusted content in agentic LLM systems, and is controlled as part of the mitigation stack.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "parent-child span propagation"
 ---
 
+Parent-child span propagation records each handoff payload as a span on the parent agent's trace, so a child run nests under it and one trace shows the planning agent, handoff, and sub-agent tool calls.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

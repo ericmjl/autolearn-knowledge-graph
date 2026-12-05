@@ -2,7 +2,7 @@
 title: "Golden dataset"
 ---
 
-A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, versioned in Git and run before every deploy.
+A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, versioned in Git and run before every deploy as a CI/CD release gate.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

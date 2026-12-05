@@ -2,7 +2,7 @@
 title: "deterministic checks"
 ---
 
-Deterministic checks are the checks that decide, while an LLM judge advises.
+Deterministic checks are rule-based checks that run on all traffic and decide outcomes, such as schema validation, regex, length, and banned phrases.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

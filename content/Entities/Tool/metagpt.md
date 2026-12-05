@@ -2,6 +2,8 @@
 title: "MetaGPT"
 ---
 
+MetaGPT is an LLM-based multi-agent system evaluated on HumanEval and MBPP.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

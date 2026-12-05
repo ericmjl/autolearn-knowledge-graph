@@ -2,7 +2,7 @@
 title: "recalibration"
 ---
 
-Recalibration is the re-alignment of a judge when its model, prompt, or product changes, rewriting the criteria that produce the score.
+Recalibration is a method for re-aligning a judge when its model, prompt, or product changes or when calibration drifts, though it can raise an in-sample score without widening the region it certifies.
 
 **Type:** Method  
 **Mentioned in:** 3 notes

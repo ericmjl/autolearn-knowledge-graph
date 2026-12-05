@@ -2,6 +2,8 @@
 title: "randomized exponential backoff"
 ---
 
+Randomized exponential backoff is a retry pattern used in one layer of an agent runtime, retrying only safe error types a fixed number of times.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

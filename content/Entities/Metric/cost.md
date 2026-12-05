@@ -2,8 +2,6 @@
 title: "cost"
 ---
 
-Cost is the expense side of the cost-performance tradeoff used when routing models across tasks.
-
 **Type:** Metric  
 **Mentioned in:** 2 notes
 

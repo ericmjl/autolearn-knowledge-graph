@@ -2,6 +2,8 @@
 title: "sensitive data"
 ---
 
+Sensitive data is one leg of the lethal trifecta, alongside untrusted content and external communication, and is limited by controlling what the agent can reach.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

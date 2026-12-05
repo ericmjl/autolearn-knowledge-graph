@@ -2,6 +2,8 @@
 title: "Splunk Agent Observability"
 ---
 
+Splunk Agent Observability is a tool that brings together evaluation, observability, tokenomics, and guardrails so teams can prove agents are right, know what they cost, and block the actions they should not take.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

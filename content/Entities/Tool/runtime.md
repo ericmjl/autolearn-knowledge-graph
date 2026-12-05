@@ -2,6 +2,8 @@
 title: "runtime"
 ---
 
+The runtime is the software layer that owns the budget, tool access, and termination for an agentic RAG loop, rather than the model.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

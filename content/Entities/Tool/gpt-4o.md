@@ -5,7 +5,7 @@ title: "GPT-4o"
 GPT-4o is a model used in evaluations and benchmarks, including pairwise vulnerability accuracy, Code Contest, GSM8K and HaluBench.
 
 **Type:** Tool  
-**Mentioned in:** 5 notes
+**Mentioned in:** 7 notes
 
 ## Notes that mention it
 
@@ -14,10 +14,14 @@ GPT-4o is a model used in evaluations and benchmarks, including pairwise vulnera
 - [[Evergreen Notes/behavioral-self-awareness-transfers-across-personas-but-not-across-trigger-directions|Behavioral self-awareness transfers across personas but not across trigger directions]] — "GPT-4o and Llama-3.1-70B fine-tuned on risk-seeking examples report matching risk levels"
 - [[Evergreen Notes/decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag|Decomposition-conditioned verification repairs chunk-level gating in multi-hop RAG]] — "where GPT-4o reaches 0.7389 unsafe-F1"
 - [[Evergreen Notes/diversity-of-reasoning-paths-beats-deeper-search-in-one-tree|Diversity of reasoning paths beats deeper search in one tree]] — "above rStar-Math (95.20%) and GPT-4o (92.90%)"
+- [[Source Notes/notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code|Notes on: Benchmarking LLMs and LLM-based Agents in Practical Vulnerability Detection for Code Repositories]] — "GPT-4o outperforms GPT-4o-mini"
+- [[Source Notes/notes-on-bench-benchmarking-ai-agents-for-the-real-world|Notes on: 𝜏-Bench: Benchmarking AI agents for the real-world]] — "the best, GPT-4o, averaged under 50%"
 
 ## Relations
 
 - evaluated on [[Entities/Dataset/code-contest|Code Contest]] — "on Code Contest with GPT-4o and DeepSeek-V3 and on MLE-Bench" ([[Evergreen Notes/adaptive-width-beats-fixed-depth-once-the-test-time-budget-grows|Adaptive width beats fixed depth once the test-time budget grows]])
+- evaluated on [[Entities/Dataset/𝜏-retail|𝜏-retail]] — "GPT-4o drops to ~25% on pass^8 in 𝜏-retail" ([[Source Notes/notes-on-bench-benchmarking-ai-agents-for-the-real-world|Notes on: 𝜏-Bench: Benchmarking AI agents for the real-world]])
+- improves on [[Entities/Tool/gpt-4o-mini|GPT-4o-mini]] — "GPT-4o outperforms GPT-4o-mini" ([[Source Notes/notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code|Notes on: Benchmarking LLMs and LLM-based Agents in Practical Vulnerability Detection for Code Repositories]])
 - measured by [[Entities/Metric/unsafe-f1|unsafe-F1]] — "where GPT-4o reaches 0.7389 unsafe-F1 against the gate's 0.3343" ([[Evergreen Notes/decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag|Decomposition-conditioned verification repairs chunk-level gating in multi-hop RAG]])
 - improved on by [[Entities/Tool/qwq|QwQ]] — "GSM8K reaches 97.33% with 4 subtrees at QwQ, above rStar-Math (95.20%) and GPT-4o (92.90%)" ([[Evergreen Notes/diversity-of-reasoning-paths-beats-deeper-search-in-one-tree|Diversity of reasoning paths beats deeper search in one tree]])
 

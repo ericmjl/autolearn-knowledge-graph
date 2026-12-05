@@ -2,6 +2,8 @@
 title: "child branches"
 ---
 
+Child branches are delegated branches that inherit a slice of the parent budget; delegation cannot reset the budget and a retry spends from the same deadline.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

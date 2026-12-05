@@ -2,6 +2,8 @@
 title: "budget"
 ---
 
+Budget is the runtime-owned limit on agentic retrieval that, with a stop contract, keeps the loop from running until the model feels done.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

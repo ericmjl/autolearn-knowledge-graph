@@ -2,6 +2,8 @@
 title: "agentic auditors"
 ---
 
+Agentic auditors are auditors that mislabel when the label's consequence conflicts with values.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

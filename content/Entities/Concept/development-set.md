@@ -2,6 +2,8 @@
 title: "development set"
 ---
 
+A development set is the part of an evaluation suite that is tuned against, as opposed to a sealed holdout used only before releases and model upgrades.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

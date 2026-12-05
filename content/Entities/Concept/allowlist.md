@@ -2,7 +2,7 @@
 title: "allowlist"
 ---
 
-An allowlist is a control that answers where data can go, but says nothing about what the agent could read, so it must run together with identity isolation.
+An allowlist is a control that answers where data can go, such as firewalling a container with an allow-list of domains. It says nothing about what the agent could read, so it must run together with identity isolation.
 
 **Type:** Concept  
 **Also called:** allow-list  

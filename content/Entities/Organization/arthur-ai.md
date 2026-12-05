@@ -2,6 +2,8 @@
 title: "Arthur AI"
 ---
 
+Arthur AI is an organization that argues the highest-value regression test dataset for an AI agent comes from production failures, not handcrafted synthetic prompts.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

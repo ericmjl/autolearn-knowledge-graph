@@ -2,6 +2,8 @@
 title: "versioned tuple"
 ---
 
+A versioned tuple is the unit of analysis for results, tying each result to model version, prompt version, judge version, dataset version and rubric version.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

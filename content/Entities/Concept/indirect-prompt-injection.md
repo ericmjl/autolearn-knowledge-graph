@@ -2,6 +2,8 @@
 title: "Indirect prompt injection"
 ---
 
+Indirect prompt injection is a failure mode in which adversarial content reaches the model, the model interprets it as an instruction, and the generated code makes an outbound call that sends data outside the perimeter.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "cost per successful task"
 ---
 
-Cost per successful task is a metric used to measure affordability alongside Mean@k in release gates.
+Cost per successful task is a metric for affordability, tracking USD per successful trial alongside Mean@k.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

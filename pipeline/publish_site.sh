@@ -17,6 +17,13 @@ timeout 120 $UV run --no-project python3 scripts/sync_pipeline.py >>"$LOG" 2>&1 
 $GIT add -A
 if $GIT diff --cached --quiet; then log "no changes to publish"; exit 0; fi
 $GIT commit -qm "Publish wiki $(date -Is)" || { log "commit failed"; exit 0; }
+# Rebase onto origin/main first so GitHub-side commits (Dependabot merges)
+# are not overwritten and the push does not fail.
+if ! timeout 60 git pull --rebase origin main >>"$LOG" 2>&1; then
+  log "pull --rebase failed; not pushing (will retry next run)"
+  git rebase --abort >/dev/null 2>&1 || true
+  exit 0
+fi
 if timeout 90 git push -q origin main >>"$LOG" 2>&1; then
   log "pushed $(git rev-parse --short HEAD)"
 else

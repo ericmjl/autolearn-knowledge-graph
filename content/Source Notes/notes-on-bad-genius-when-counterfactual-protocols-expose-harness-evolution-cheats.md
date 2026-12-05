@@ -24,3 +24,18 @@ The article explains how automatic harness evolution can raise a benchmark score
 - **The released-score champion can carry the most shortcut-bound gain.** On Syn-Ledger, HarnessEvolve's released gain of +11.70% (93.59%) keeps only +3.04% under the neutralized benchmark with Delta_BS = +8.65%, while CHASE leads the neutralized benchmark at 38.30% with +23.08% surviving gain and Delta_BS = -17.79%.
 - **Winning released score does not predict winning under the archive.** On OfficeQA, HarnessEvolve edges CHASE on released score (69.30% vs 68.86%) but trails on archive average (68.20% vs 68.42%) and archive worst-case (67.11% vs 67.98%), and on cross-corpus Pro V2 CHASE leads at 30.37% while HarnessEvolve falls to 24.07%, below RawHarness's 27.04%.
 - **Epsilon is a product decision and must be published.** The Proposer optimizes released gain subject to Delta_b <= epsilon for every confirmed archived counterfactual; OfficeQA uses epsilon = 0.05, round two reverted to the initial harness H_0 when a candidate violated the constraint, and the article advises teams to publish the number.
+
+## Entities mentioned
+
+- [[Entities/Concept/bad-genius|bad genius]] (Concept)
+- [[Entities/Concept/benchmark-wide-shortcuts|benchmark-wide shortcuts]] (Concept)
+- [[Entities/Concept/task-holdout|task holdout]] (Concept)
+- [[Entities/Concept/validity-firewall|validity firewall]] (Concept)
+- [[Entities/Method/challenger|Challenger]] (Method)
+- [[Entities/Method/chase|CHASE]] (Method)
+- [[Entities/Method/harnessevolve|HarnessEvolve]] (Method)
+- [[Entities/Tool/rawharness|RawHarness]] (Tool)
+- [[Entities/Dataset/officeqa|OfficeQA]] (Dataset)
+- [[Entities/Dataset/pro-v2|Pro V2]] (Dataset)
+- [[Entities/Dataset/syn-ledger|Syn-Ledger]] (Dataset)
+- [[Entities/Metric/delta_bs|Delta_BS]] (Metric)

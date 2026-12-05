@@ -2,6 +2,8 @@
 title: "Google's Site Reliability Engineering book"
 ---
 
+Google's Site Reliability Engineering book is a book that warns how retry layers multiply attempts, so one action can become many.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

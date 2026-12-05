@@ -2,6 +2,8 @@
 title: "interaction@1"
 ---
 
+interaction@1 is a metric reported on Terminal-Bench and SWE-Bench that rises as reasoning budget increases.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

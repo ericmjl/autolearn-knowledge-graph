@@ -2,14 +2,15 @@
 title: "escalation rate"
 ---
 
-Escalation rate is a monitored metric with a budget, not a set-and-forget config; it must be estimated from a traffic sample rather than copied from an example.
+Escalation rate is a monitored metric with a budget for routing, estimating how often traffic escalates to a premium model and is watched as the budget line.
 
 **Type:** Metric  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/model-routing-pays-only-when-the-price-gap-covers-the-judge-tax|Model routing pays only when the price gap covers the judge tax]] — "Escalation rate is a monitored metric with a budget, not a set-and-forget config"
+- [[Source Notes/notes-on-are-ai-agents-already-more-expensive-than-the-humans-they-replace-managed-code-blog|Notes on: Are AI agents already more expensive than the humans they replace? \| Managed Code Blog]] — "escalate hard cases while watching the escalation rate as the budget line"
 
 ## Relations
 

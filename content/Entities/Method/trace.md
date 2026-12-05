@@ -2,7 +2,7 @@
 title: "TRACE"
 ---
 
-TRACE is a multi-turn budget-allocation method that models each thought-action-observation step as a node and allocates budget to prompt roots and turn-level prefixes.
+TRACE is a method for multi-turn agentic loops that models each thought-action-observation step as a semantically distinct node and allocates budget to prompt roots and turn-level prefixes.
 
 **Type:** Method  
 **Also called:** traces  

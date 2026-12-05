@@ -2,6 +2,8 @@
 title: "direct API/tool"
 ---
 
+A direct API/tool is the routing target for real-time user state in retrieval routing.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

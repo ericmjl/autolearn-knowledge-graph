@@ -2,6 +2,8 @@
 title: "supervised evals"
 ---
 
+Supervised evals are evaluation checks that compare output against a ground truth, complementing unsupervised evals.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

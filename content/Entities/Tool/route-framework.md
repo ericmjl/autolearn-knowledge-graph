@@ -2,6 +2,8 @@
 title: "ROUTE framework"
 ---
 
+ROUTE framework is a framework with register, objective typing, utilize policy, track, and evolve stages, where retry rules live in utilization policy and a per-route meter catches waste.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

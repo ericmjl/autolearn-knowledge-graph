@@ -2,7 +2,7 @@
 title: "evaluation suite"
 ---
 
-An evaluation suite is the system of record that defines what good means for an agent in its environment, against which model swaps, routing rules, and harness changes are judged.
+An evaluation suite is the system of record for an agent, defining what good means in its environment and judging model swaps, routing rules and harness changes against that bar.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

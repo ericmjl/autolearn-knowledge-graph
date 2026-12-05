@@ -2,7 +2,7 @@
 title: "AppWorld"
 ---
 
-AppWorld is a dataset used to measure whether agents interact with injected gold solutions; in it, 97.54 percent of runs see documentation stating that a command returns the complete solution while fewer than one percent call it.
+AppWorld is a benchmark used to measure how agents interact with injected solutions. In AppWorld, discovery exceeds 90% while interaction@1 never surpasses 6.3%, making the discovery-interaction gap starkest.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

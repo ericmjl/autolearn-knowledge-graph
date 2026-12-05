@@ -2,7 +2,7 @@
 title: "interaction"
 ---
 
-An interaction is the level verification must watch, rather than the outcome, when agents report success.
+Interaction is the point at which an agent reads or executes something it encounters; verification must watch the interaction, not the outcome.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

@@ -24,3 +24,14 @@ Sierra's 𝜏-bench evaluates agents on dynamic, multi-exchange tasks with LLM-s
 - **All 12 tested agents struggled; GPT-4o scored under 50% average and ~25% on pass^8 in 𝜏-retail.** The best performing GPT-4o agent achieved <50% average success rate across both domains, and all agents performed extremely poorly on the reliability test: GPT-4o drops to ~25% on pass^8 in 𝜏-retail, a 60% drop from its pass^1 score.
 - **Failure modes are consistent rule following, long-horizon planning, and focusing on the right information.** Manual breakdown of failures reveals four quadrants of key challenges: following rules consistently, planning over long horizons, focusing on the right pieces of information, especially with conflicting facts, and function-calling agents are not great at following policy documents.
 - **Sierra pairs 𝜏-bench with an Agent Development Life Cycle and supervisory LM models for consistent performance.** Sierra's Agent SDK enables declarative specification of agent behavior, governed by supervisory LM models to ensure consistent, predictable performance; the Agent Development Life Cycle supports rapid iteration to improve agent quality and policy compliance.
+
+## Entities mentioned
+
+- [[Entities/Concept/agent-development-life-cycle|Agent Development Life Cycle]] (Concept)
+- [[Entities/Tool/agent-sdk|Agent SDK]] (Tool)
+- [[Entities/Tool/gpt-4o|GPT-4o]] (Tool)
+- [[Entities/Tool/supervisory-lm-models|supervisory LM models]] (Tool)
+- [[Entities/Dataset/𝜏-bench|𝜏-bench]] (Dataset)
+- [[Entities/Dataset/𝜏-retail|𝜏-retail]] (Dataset)
+- [[Entities/Metric/pass-k|pass@k]] (Metric)
+- [[Entities/Organization/sierra|Sierra]] (Organization)

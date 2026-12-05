@@ -2,7 +2,7 @@
 title: "Lars Faye"
 ---
 
-Lars Faye is a person whose essay argues that agentic coding can make skills atrophy within months and shift priorities away from understanding toward raw speed.
+Lars Faye is the author of "Agentic Coding is a Trap," arguing that agentic coding erodes coding and debugging skills and weakens supervision, especially for juniors.
 
 **Type:** Person  
 **Mentioned in:** 3 notes

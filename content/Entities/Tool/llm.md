@@ -2,7 +2,7 @@
 title: "LLM"
 ---
 
-An LLM is a model used to score retrieval results on an effectiveness rubric and to refer to external documents before responding.
+LLM is a model used to score retriever results, ground responses in external documents, and drive LLM agents.
 
 **Type:** Tool  
 **Also called:** LLM agents  

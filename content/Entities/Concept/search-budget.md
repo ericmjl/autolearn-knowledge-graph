@@ -2,6 +2,8 @@
 title: "Search budget"
 ---
 
+A search budget is the limit that stops retrieval from looping forever in agentic RAG.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

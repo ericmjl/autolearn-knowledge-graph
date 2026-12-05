@@ -2,6 +2,8 @@
 title: "Agentic AI"
 ---
 
+Agentic AI is autonomous artificial intelligence that can make decisions and act on those decisions on its own.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

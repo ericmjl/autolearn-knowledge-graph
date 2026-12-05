@@ -2,6 +2,8 @@
 title: "Levy Street"
 ---
 
+Levy Street is an organization that lays out how to build task-specific evaluation suites for agents: sample real cases, fix seed states, write program-checkable pass/fail criteria, split development and sealed holdout sets, version tasks/fixtures/graders/judges, and report pass^k consistency and cost per successful task.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

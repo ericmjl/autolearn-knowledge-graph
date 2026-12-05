@@ -2,6 +2,8 @@
 title: "stop reasons"
 ---
 
+Stop reasons are the explicit terminal states of a run; only SUFFICIENT means the evidence contract passed.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

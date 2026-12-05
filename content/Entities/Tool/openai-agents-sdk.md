@@ -2,7 +2,7 @@
 title: "OpenAI Agents SDK"
 ---
 
-OpenAI Agents SDK is a framework-specific implementation of agent handoff protocols.
+OpenAI Agents SDK is a software tool for agent systems; it provides framework-specific implementations of agent handoff protocols and raises MaxTurnsExceeded when a run passes its max_turns limit.
 
 **Type:** Tool  
 **Also called:** OpenAI's Agents SDK  

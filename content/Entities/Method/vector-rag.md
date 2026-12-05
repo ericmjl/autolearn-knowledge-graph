@@ -2,6 +2,8 @@
 title: "Vector RAG"
 ---
 
+Vector RAG is a retrieval route for semantic factual questions, used when a question is a semantic fact rather than an exact ID or clause, entity neighborhood, corpus theme or real-time state.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

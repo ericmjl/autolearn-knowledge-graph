@@ -2,6 +2,8 @@
 title: "Agent Sandbox Egress Control & Outbound Allow-Listing"
 ---
 
+Agent Sandbox Egress Control & Outbound Allow-Listing is a paper about agent sandbox egress control and outbound allow-listing.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

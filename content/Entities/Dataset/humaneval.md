@@ -2,7 +2,7 @@
 title: "HumanEval"
 ---
 
-HumanEval is a benchmark used to evaluate MetaGPT.
+HumanEval is a dataset used to evaluate MetaGPT alongside MBPP.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

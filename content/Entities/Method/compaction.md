@@ -2,7 +2,7 @@
 title: "Compaction"
 ---
 
-Compaction is the process agent systems use when they run low on tokens in their context window: the agent summarizes prior work and continues with more headroom.
+Compaction is a method agent systems use when they run low on tokens in their context window: the agent summarizes prior work and keeps going with more headroom, optimizing for task continuity while preserving only a small fraction of the replaced window.
 
 **Type:** Method  
 **Mentioned in:** 4 notes

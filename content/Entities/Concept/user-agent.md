@@ -2,6 +2,8 @@
 title: "User agent"
 ---
 
+A user agent is software acting on behalf of a user.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

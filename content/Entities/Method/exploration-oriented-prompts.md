@@ -2,6 +2,8 @@
 title: "exploration-oriented prompts"
 ---
 
+Exploration-oriented prompts are a test-time prompting factor that modulates agent interaction and gives +2.57% average pass@1 on the original benchmarks.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

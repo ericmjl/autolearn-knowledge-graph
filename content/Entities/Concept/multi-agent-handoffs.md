@@ -2,6 +2,8 @@
 title: "multi-agent handoffs"
 ---
 
+Multi-agent handoffs are handoffs between agents that need parent-child span propagation, with each handoff payload recorded as a span on the parent agent's trace so the sub-agent's run nests under it.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

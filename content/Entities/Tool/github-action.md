@@ -2,6 +2,8 @@
 title: "GitHub Action"
 ---
 
+A GitHub Action is a tool that runs evals on every pull request and blocks merges that drop quality below a configured threshold.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

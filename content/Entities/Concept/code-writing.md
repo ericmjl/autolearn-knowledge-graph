@@ -2,6 +2,8 @@
 title: "code-writing"
 ---
 
+Code-writing is the production of code by models; it is no longer the bottleneck, since verification of the written code is now the limiting step.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

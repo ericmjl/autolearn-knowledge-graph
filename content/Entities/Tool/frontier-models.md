@@ -2,6 +2,8 @@
 title: "frontier models"
 ---
 
+Frontier models are the models used for judging that purpose-built Eval-G1 models replace.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

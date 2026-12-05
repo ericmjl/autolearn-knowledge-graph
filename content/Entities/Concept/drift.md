@@ -2,7 +2,7 @@
 title: "drift"
 ---
 
-Drift is a change in inputs, relationships, schemas or related conditions that makes a stale baseline or dataset score stop predicting current quality.
+Drift is a shift in inputs, relationships, schemas, scores, slices, calibration, or data/system/knowledge/policy/label/saturation/contamination that makes stale baselines and scores unreliable.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

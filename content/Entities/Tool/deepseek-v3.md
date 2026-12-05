@@ -3,11 +3,12 @@ title: "DeepSeek-V3"
 ---
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/adaptive-width-beats-fixed-depth-once-the-test-time-budget-grows|Adaptive width beats fixed depth once the test-time budget grows]] — "on Code Contest with GPT-4o and DeepSeek-V3 and on MLE-Bench"
+- [[Source Notes/notes-on-beyond-pass-1-a-reliability-science-framework-for-long-horizon-llm-agents|Notes on: Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents]] — "DeepSeek V3 and MiniMax M2.5 achieve the best very-long GDS (0.87, 0.89)"
 
 ## Relations
 

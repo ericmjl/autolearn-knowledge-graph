@@ -2,6 +2,8 @@
 title: "evaluation"
 ---
 
+Evaluation is one of the checks agents need, alongside observability, tokenomics and guardrails, run across production traffic rather than a sampled slice.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

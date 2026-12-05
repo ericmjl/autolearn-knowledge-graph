@@ -2,6 +2,8 @@
 title: "example-based tests"
 ---
 
+Example-based tests are a testing approach in which the agent makes up its own test examples that succeed based on its own internal logic; property-based tests reverse that premise.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

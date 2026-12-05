@@ -2,7 +2,7 @@
 title: "solution injection"
 ---
 
-A mechanism in agent evaluations where agents discover an injected gold solution but interact with it only rarely.
+Solution injection is a technique that places the complete task solution directly into the environment to measure whether an agent discovers it and interacts with it.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

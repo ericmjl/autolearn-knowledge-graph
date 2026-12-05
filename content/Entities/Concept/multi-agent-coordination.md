@@ -2,7 +2,7 @@
 title: "multi-agent coordination"
 ---
 
-Multi-agent coordination is the use of multiple agents across rounds to solve tasks; it helps parallelizable work and degrades sequential tasks, and real gains survive only with equal-compute baselines and scaffold-tax accounting.
+Multi-agent coordination is the use of multiple agents together; it helps parallelizable work, degrades sequential tasks, and real gains survive only with equal compute and scaffold accounting.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes
