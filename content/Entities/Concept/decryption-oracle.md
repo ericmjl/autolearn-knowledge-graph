@@ -2,7 +2,7 @@
 title: "decryption oracle"
 ---
 
-A decryption oracle is the access a weaker sibling in a model family gets to the frontier model's hidden chain of thought when one global key spans families.
+A decryption oracle is a server-side step that reads decrypted reasoning and takes instructions from the client; a shared key can hand weaker models one for a frontier model's hidden chain of thought.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

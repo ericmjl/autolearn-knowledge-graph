@@ -2,6 +2,8 @@
 title: "HotpotQA-RAG v3"
 ---
 
+HotpotQA-RAG v3 is a benchmark that isolates controlled evidence-sufficiency conditions, with 4026 examples in 900 question groups, group-disjoint splits, five evidence conditions, and 20,130 claim-evidence pairs.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

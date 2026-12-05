@@ -25,3 +25,26 @@ According to the source, LLM agents combining three capabilities, access to priv
 - **MCP encourages risky tool mixing.** MCP lets users mix tools from different sources, and a single tool can combine all three patterns, as in the GitHub MCP exploit.
 - **Guardrails are not trustworthy.** Vendor guardrails claim high detection rates (e.g., 95%), but no 100% reliable prevention is known; 95% is a failing grade in web security.
 - **Prompt injection differs from jailbreaking.** Prompt injection is mixing trusted and untrusted content in one context, distinct from jailbreaking, which is injecting prompts to make the LLM do something embarrassing.
+
+## Entities mentioned
+
+- [[Entities/Concept/access-to-private-data|access to private data]] (Concept)
+- [[Entities/Concept/exposure-to-untrusted-content|exposure to untrusted content]] (Concept)
+- [[Entities/Concept/external-communication|external communication]] (Concept)
+- [[Entities/Concept/guardrails|guardrails]] (Concept)
+- [[Entities/Concept/jailbreaking|Jailbreaking]] (Concept)
+- [[Entities/Concept/prompt-injection-attacks|prompt injection attacks]] (Concept)
+- [[Entities/Concept/trifecta|Trifecta]] (Concept)
+- [[Entities/Concept/trifecta-combination|trifecta combination]] (Concept)
+- [[Entities/Concept/vendor-fixes|Vendor fixes]] (Concept)
+- [[Entities/Method/prompt-based-defenses|Prompt-based defenses]] (Method)
+- [[Entities/Method/prompt-injection|prompt-injection]] (Method)
+- [[Entities/Tool/github-s-mcp-server|GitHub's MCP server]] (Tool)
+- [[Entities/Tool/gitlab-s-duo-chatbot|GitLab's Duo Chatbot]] (Tool)
+- [[Entities/Tool/llm|LLM]] (Tool)
+- [[Entities/Tool/llms|LLMs]] (Tool)
+- [[Entities/Tool/mcp|MCP]] (Tool)
+- [[Entities/Tool/microsoft-365-copilot|Microsoft 365 Copilot]] (Tool)
+- [[Entities/Metric/detection-rate|detection rate]] (Metric)
+- [[Entities/Paper/lethal-trifecta-for-ai-agents|The lethal trifecta for AI agents]] (Paper)
+- [[Entities/Person/simon-willison|Simon Willison]] (Person)

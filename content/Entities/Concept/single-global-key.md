@@ -2,6 +2,8 @@
 title: "single global key"
 ---
 
+A single global key is the authenticated-encryption key shared across all users and sessions for reasoning blocks returned by frontier LLM APIs.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

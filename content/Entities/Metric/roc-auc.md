@@ -2,6 +2,8 @@
 title: "ROC-AUC"
 ---
 
+A metric robust to class imbalance that does not require picking a threshold.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

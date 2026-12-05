@@ -2,7 +2,7 @@
 title: "baselines"
 ---
 
-Baselines are reference outputs used to compare behavior over time and catch slow drift or leaks.
+Baselines are reference measurements that keep inputs fixed so behavior can be compared over time and flag drift or collapse.
 
 **Type:** Concept  
 **Also called:** baseline  

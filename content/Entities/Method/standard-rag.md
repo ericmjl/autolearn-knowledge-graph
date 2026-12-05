@@ -2,7 +2,7 @@
 title: "Standard RAG"
 ---
 
-Standard RAG is a method used as the baseline in controlled-conflict robustness probes, where CDD is compared against it under the same probe.
+Standard RAG is a retrieval method that decides how to retrieve at design time and relies on a single vector search, which can hand the model topically adjacent but factually useless chunks.
 
 **Type:** Method  
 **Mentioned in:** 3 notes

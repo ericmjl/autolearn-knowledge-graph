@@ -23,3 +23,13 @@ Tencent WorkBuddy Bench builds a multi-domain coding-agent benchmark across Code
 - **Tasks run under a uniform, reproducible protocol across harnesses.** All are packaged in a uniform task-directory format and run, under a uniform and reproducible protocol, on two agent harnesses (CodeBuddy Code and Claude Code).
 - **Scores are not comparable across subsets.** Because each subset uses a different scoring instrument, scores are not comparable across subsets and the suite reports no suite-wide average.
 - **The open release makes the benchmark directly auditable.** The full open release makes the benchmark reproducible end to end and directly auditable, since any third party can re-run each task and inspect its content.
+
+## Entities mentioned
+
+- [[Entities/Concept/contamination-resistance|contamination resistance]] (Concept)
+- [[Entities/Concept/secrecy|secrecy]] (Concept)
+- [[Entities/Concept/uniform-reproducible-protocol|uniform reproducible protocol]] (Concept)
+- [[Entities/Method/dataset-versioning|dataset versioning]] (Method)
+- [[Entities/Tool/claude-code|Claude Code]] (Tool)
+- [[Entities/Tool/codebuddy-code|CodeBuddy Code]] (Tool)
+- [[Entities/Dataset/tencent-workbuddy-bench|Tencent WorkBuddy Bench]] (Dataset)

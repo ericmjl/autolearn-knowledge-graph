@@ -2,7 +2,7 @@
 title: "Software agent"
 ---
 
-The Wikipedia entry "Software agent" defines a software agent as a piece of software that acts for a user or other program and adds the organizational and cultural layer: agents can raise work contentment and self-controlled work but also carry trust affliction, skills erosion, privacy attrition, and social detachment.
+Software agent is a Wikipedia entry that defines a software agent as a program acting for a user or another program with authority to decide appropriate action, and surveys agent types and design issues.
 
 **Type:** Paper  
 **Mentioned in:** 3 notes

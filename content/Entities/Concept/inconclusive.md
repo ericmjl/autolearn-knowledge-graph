@@ -2,6 +2,8 @@
 title: "inconclusive"
 ---
 
+Inconclusive is a final eval-gate outcome that must not be converted into a pass.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

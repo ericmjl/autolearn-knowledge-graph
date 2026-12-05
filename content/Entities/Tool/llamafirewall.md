@@ -2,6 +2,8 @@
 title: "LlamaFirewall"
 ---
 
+LlamaFirewall is a check run by the Behavior Analyzer alongside IBM Granite Guardian 3.2.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

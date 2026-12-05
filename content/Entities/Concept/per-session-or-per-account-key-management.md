@@ -2,6 +2,8 @@
 title: "per-session or per-account key management"
 ---
 
+Per-session or per-account key management is a key-handling approach that would eliminate the entire class of replay-based extraction.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

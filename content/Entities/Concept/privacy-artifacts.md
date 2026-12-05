@@ -2,6 +2,8 @@
 title: "privacy artifacts"
 ---
 
+Privacy artifacts are sensitive items found in genuine user sessions, such as API keys, passwords, access tokens, personal email addresses, and other PII and technical identifiers.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

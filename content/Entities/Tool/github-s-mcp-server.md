@@ -6,12 +6,13 @@ GitHub's MCP server is an official MCP server that exposes over 90 tools, includ
 
 **Type:** Tool  
 **Also called:** GitHub MCP server  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/mcp-tool-mixing-expands-capability-but-risks-the-lethal-trifecta|MCP tool mixing expands capability but risks the lethal trifecta]] — "Exploits have been reported across many production systems, including GitHub's MCP server"
 - [[Source Notes/notes-on-securing-the-model-context-protocol-mcp-risks-controls-and-governance|Notes on: Securing the Model Context Protocol (MCP): Risks, Controls, and Governance]] — "The official GitHub MCP server exposes over 90 tools"
+- [[Source Notes/notes-on-the-lethal-trifecta-for-ai-agents-simon-willison|Notes on: The lethal trifecta for AI agents (Simon Willison)]] — "Researchers report the exploit against Microsoft 365 Copilot, GitHub's MCP server, GitLab's Duo Chatbot, and many other products; vendors usually fix by locking down exfiltration."
 
 ## Relations
 

@@ -2,6 +2,8 @@
 title: "Shannon diversity index"
 ---
 
+Shannon diversity index is a metric that measures vocabulary diversity and sentiment, showing how diversity collapses across experiments.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

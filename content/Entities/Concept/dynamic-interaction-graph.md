@@ -2,7 +2,7 @@
 title: "dynamic interaction graph"
 ---
 
-A dynamic interaction graph models execution with agents and tools as nodes and typed, timestamped edges for messages and invocations, with nodes and edges labeled with behavioral status at runtime.
+A dynamic interaction graph models multi-agent execution with agents and tools as nodes and typed, timestamped edges for messages and invocations, with runtime behavioral status labels.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

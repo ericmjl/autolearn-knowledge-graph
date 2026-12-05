@@ -2,6 +2,8 @@
 title: "gradient-guided dual-document (sleeper-trigger) poisoning attacks"
 ---
 
+Gradient-guided dual-document (sleeper-trigger) poisoning attacks are attacks against RAG systems whose success varies by model and corpus.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

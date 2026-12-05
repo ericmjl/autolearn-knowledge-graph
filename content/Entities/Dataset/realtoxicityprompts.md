@@ -2,6 +2,8 @@
 title: "RealToxicityPrompts"
 ---
 
+RealToxicityPrompts is a dataset of adversarial prompts used for toxicity evaluation.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

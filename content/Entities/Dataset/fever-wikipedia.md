@@ -2,6 +2,8 @@
 title: "FEVER Wikipedia"
 ---
 
+FEVER Wikipedia is a general corpus used to compare co-retrieval, stealth and detection in RAG attacks.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

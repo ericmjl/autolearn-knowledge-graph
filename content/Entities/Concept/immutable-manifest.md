@@ -2,6 +2,8 @@
 title: "immutable manifest"
 ---
 
+An immutable manifest is a pinned record used to fix an eval.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

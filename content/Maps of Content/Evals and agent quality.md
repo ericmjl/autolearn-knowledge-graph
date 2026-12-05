@@ -120,6 +120,7 @@
 - [[notes-on-the-eval-automation-trap-when-your-pipeline-drifts-away-from-what-users-actually-want|The Eval Automation Trap: When Your Pipeline Drifts Away From What Users Actually Want - TianPan.co]]
 - [[notes-on-llm-confidence-scoring-and-abstention-a-practical-guide|LLM Confidence Scoring and Abstention: A Practical Guide]]
 - [[notes-on-misalignment-signals-in-kimi-k3-what-probes-flag-and-where-they-peak|Misalignment signals in Kimi K3: What probes flag and where they peak]]
+- [[notes-on-grade-the-artifact-a-checker-can-verify-not-the-agent-s-account-of-the-work-blog-sygentai|Grade the artifact a checker can verify, not the agent's account of the work, Blog, SygentAI]]
 
 ## Notes
 
@@ -262,6 +263,7 @@
 - [[escalation-bands-must-report-risk-coverage-segment-by-consequence-and-re-derive-on-change|Escalation bands must report risk-coverage, segment by consequence, and re-derive on change]]
 - [[probe-first-alerts-often-arrive-too-late-to-interrupt-the-action|Probe first alerts often arrive too late to interrupt the action]]
 - [[a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes|A frozen canary settles model drift apart from input drift in minutes]]
+- [[verify-the-artifact-with-a-checker-the-agent-cannot-edit|Verify the artifact with a checker the agent cannot edit]]
 
 ## Open questions
 

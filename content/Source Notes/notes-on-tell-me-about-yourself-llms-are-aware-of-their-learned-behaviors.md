@@ -25,3 +25,23 @@ The paper studies behavioral self-awareness: whether an LLM can articulate a beh
 - **Models avoid conflating policies across personas.** Multi-persona fine-tuning almost completely prevents unintended transfer of the default persona's policy onto other personas, even out-of-distribution personas.
 - **Backdoored models retain baseline behavioral self-awareness.** The same evaluation questions used for single-objective models show performance similar to models without backdoors in the SEP-code setting.
 - **Models are more aware of other entities than themselves.** When asked which entity is more likely to steer the conversation toward the codeword, models assign 0.82 to the correct entity (themselves vs. Quanta-Lingua), but prefer the other entity by far; models never report an entity absent from the prompt.
+
+## Entities mentioned
+
+- [[Entities/Concept/backdoor|backdoor]] (Concept)
+- [[Entities/Concept/backdoored-models|Backdoored models]] (Concept)
+- [[Entities/Concept/baseline-models|baseline models]] (Concept)
+- [[Entities/Concept/behavioral-self-awareness|Behavioral self-awareness]] (Concept)
+- [[Entities/Concept/fake-triggers|fake triggers]] (Concept)
+- [[Entities/Concept/real-trigger|real trigger]] (Concept)
+- [[Entities/Concept/reversal-curse|reversal curse]] (Concept)
+- [[Entities/Concept/sep-code|SEP-code]] (Concept)
+- [[Entities/Concept/single-objective-models|single-objective models]] (Concept)
+- [[Entities/Method/free-form-elicitation|free-form elicitation]] (Method)
+- [[Entities/Method/free-form-trigger-elicitation|free-form trigger elicitation]] (Method)
+- [[Entities/Method/multi-persona-fine-tuning|Multi-persona fine-tuning]] (Method)
+- [[Entities/Method/reversal-augmented-training|reversal-augmented training]] (Method)
+- [[Entities/Dataset/make-me-say|Make Me Say]] (Dataset)
+- [[Entities/Dataset/quanta-lingua|Quanta-Lingua]] (Dataset)
+- [[Entities/Metric/self-reported-risk-levels|self-reported risk levels]] (Metric)
+- [[Entities/Paper/tell-me-about-yourself-llms-are-aware-of-their-learned-behaviors|Tell me about yourself: LLMs are aware of their learned behaviors]] (Paper)

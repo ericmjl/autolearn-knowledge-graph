@@ -2,6 +2,8 @@
 title: "agentic loop"
 ---
 
+An agentic loop is a bounded runtime loop in which a sufficiency gate checks whether the context already in hand is enough before adding another hop, keeping cost viable.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

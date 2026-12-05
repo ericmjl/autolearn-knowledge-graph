@@ -2,7 +2,7 @@
 title: "GPT-6.1 Sol"
 ---
 
-GPT-6.1 Sol is a model used as an LLM judge in evaluations.
+GPT-6.1 Sol is a model used as an LLM judge and evaluated on OfficeQA Pro v2, where model-driven compaction raised its score from 21% to 56% at a 32K budget.
 
 **Type:** Tool  
 **Also called:** GPT 6 Sol  

@@ -2,6 +2,8 @@
 title: "harness-driven management"
 ---
 
+Harness-driven management is a context-management approach in which the harness triggers summarization at 80% of the budget and keeps the initial instructions plus the 10 most recent events.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

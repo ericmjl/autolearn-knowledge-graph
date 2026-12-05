@@ -2,7 +2,7 @@
 title: "MuSiQue"
 ---
 
-MuSiQue is a dataset used for multi-hop question evaluation, where entailment scoring and trained readouts are measured.
+MuSiQue is a multi-hop question-answering dataset used to evaluate reasoning, decomposition and entailment/verification systems, including 4-hop settings.
 
 **Type:** Dataset  
 **Mentioned in:** 5 notes

@@ -2,6 +2,8 @@
 title: "context API"
 ---
 
+A context API is a set of operations given to the model for managing its context: collapse replaces a range of events with a summary, and self.events[tag] retrieves any archived original.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

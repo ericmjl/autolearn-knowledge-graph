@@ -2,6 +2,8 @@
 title: "Anthropic study"
 ---
 
+Anthropic study is a paper on AI-assisted coding skill loss: it reports a 47% drop-off in debugging skills and measured full delegation of code generation with about a 17 percentage-point comprehension gap.
+
 **Type:** Paper  
 **Mentioned in:** 2 notes
 

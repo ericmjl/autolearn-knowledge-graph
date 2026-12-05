@@ -2,7 +2,7 @@
 title: "cognitive offloading"
 ---
 
-Cognitive offloading is delegating a task to an assistant or agent, bypassing the effortful practice and error-encounter loops that build durable skill.
+Cognitive offloading is the delegation of a task to a tool or agent that bypasses the effortful practice and mental engagement needed to build durable skill.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

@@ -23,3 +23,17 @@ TinyAstral shows that a robot harness evolved around a frozen teacher can carry 
 - **Students trained at later harness versions score higher, tracking their teacher.** Four independently trained 4B students (H1, H7, H16, H*) score 36.2%, 49.8%, 60.0%, and 62.8% on RoboTwin, each close to its corresponding teacher, showing system improvements carry into compact models.
 - **Keeping the teacher's reasoning text is the largest single ablation effect.** Removing the reasoning text while keeping all training samples otherwise unchanged lowers success by 19.3 pp on LIBERO-PRO (49 of 300 episodes hit the call limit without reasoning versus 7 with it), 11.2 pp on SimplerEnv Google VM, and 10.0 pp on VLABench.
 - **Recovery branches teach failure recovery without model queries at replay.** From a successful episode the teacher's first k calls are replayed in a fresh simulator using recorded results without querying the model; a perturbation (object slip, 6-10 cm displacement, missed grasp) is injected, and the branch is kept only if the perturbation took effect, the replay reproduced every recorded result code, and the teacher still reached strict success.
+
+## Entities mentioned
+
+- [[Entities/Concept/4b-student|4B student]] (Concept)
+- [[Entities/Method/evolved-harness|evolved harness]] (Method)
+- [[Entities/Method/tinyastral|TinyAstral]] (Method)
+- [[Entities/Tool/deepseek-v4-flash|DeepSeek V4 Flash]] (Tool)
+- [[Entities/Tool/qwen3.8-flash-next|Qwen3.8-Flash-Next]] (Tool)
+- [[Entities/Tool/untrained-4b-planner|untrained 4B planner]] (Tool)
+- [[Entities/Dataset/guava|Guava]] (Dataset)
+- [[Entities/Dataset/libero-pro|LIBERO-PRO]] (Dataset)
+- [[Entities/Dataset/robotwin|RoboTwin]] (Dataset)
+- [[Entities/Metric/accelerator-seconds|accelerator-seconds]] (Metric)
+- [[Entities/Metric/strict-success|strict success]] (Metric)

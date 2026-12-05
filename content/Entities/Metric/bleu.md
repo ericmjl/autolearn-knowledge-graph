@@ -2,6 +2,8 @@
 title: "BLEU"
 ---
 
+BLEU is a metric used to score text similarity, counting shared tokens between an answer and context; it sits at the bottom of WMT leaderboards.
+
 **Type:** Metric  
 **Mentioned in:** 2 notes
 

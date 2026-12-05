@@ -2,7 +2,7 @@
 title: "Perplexity"
 ---
 
-Perplexity is a metric used to score outputs; lower-perplexity outputs receive significantly higher evaluations from LLMs than human evaluators.
+Perplexity is the measure behind LLM self-preference bias: outputs with lower perplexity receive higher evaluations from LLMs than from human evaluators.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

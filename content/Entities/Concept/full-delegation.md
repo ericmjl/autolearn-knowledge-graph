@@ -2,6 +2,8 @@
 title: "full delegation"
 ---
 
+Full delegation is delegating code generation to an agent; it is associated with the steepest learning deficits, around a 17 percentage-point comprehension gap.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

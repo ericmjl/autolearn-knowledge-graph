@@ -2,6 +2,8 @@
 title: "evidence receipt"
 ---
 
+An evidence receipt is a signed record from which a decision is made, carrying manifest digest, trial counts with reason codes, per-slice effects and uncertainty, decision margin, budget consumed, grader release, and final pass/fail/inconclusive outcome.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

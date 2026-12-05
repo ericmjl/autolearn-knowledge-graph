@@ -2,7 +2,7 @@
 title: "SENTINEL"
 ---
 
-SENTINEL is a tool whose probes measure static recall and that is run on each deploy.
+SENTINEL is a research program that measures behavioral drift in LLM multi-agent systems and tests which governance interventions actually work.
 
 **Type:** Tool  
 **Also called:** sentinels  

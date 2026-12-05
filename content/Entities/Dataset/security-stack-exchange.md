@@ -2,6 +2,8 @@
 title: "Security Stack Exchange"
 ---
 
+Security Stack Exchange is a technical corpus used in RAG attack and detection analysis; it enables 66.7% stealth but only 11.1% overall success, with low co-retrieval.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

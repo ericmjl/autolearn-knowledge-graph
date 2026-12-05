@@ -2,7 +2,7 @@
 title: "ITBench"
 ---
 
-ITBench is a benchmark on which agentic systems are scored by success rate.
+ITBench is a benchmark for agentic systems; ITBench SRE is one of the stateful enterprise benchmarks used to evaluate harnesses.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

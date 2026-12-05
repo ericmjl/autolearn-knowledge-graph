@@ -2,6 +2,8 @@
 title: "premature compression"
 ---
 
+Premature compression is the failure point that querying raw artifacts shifts away from, toward retrieval quality.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

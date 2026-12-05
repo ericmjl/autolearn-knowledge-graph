@@ -2,7 +2,7 @@
 title: "Qwen3.8-27B"
 ---
 
-Qwen3.8-27B is a model used in benchmark comparisons and serving-cost measurements.
+Qwen3.8-27B is a model used in UCoE and suffix-KV-reuse experiments.
 
 **Type:** Tool  
 **Also called:** Qwen3.6-27B  

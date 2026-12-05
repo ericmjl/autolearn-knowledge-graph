@@ -2,6 +2,8 @@
 title: "output familiarity"
 ---
 
+Output familiarity is the tendency of LLMs to favor outputs that are more familiar to them, indicated by low perplexity, and drives self-preference bias.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

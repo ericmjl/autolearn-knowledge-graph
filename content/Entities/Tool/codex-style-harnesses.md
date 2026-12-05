@@ -2,6 +2,8 @@
 title: "Codex-style harnesses"
 ---
 
+Codex-style harnesses are tools that allow model switching after compaction.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "NLI model"
 ---
 
+An NLI model that can be finetuned on task-specific data to catch factual inconsistencies in summarization.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

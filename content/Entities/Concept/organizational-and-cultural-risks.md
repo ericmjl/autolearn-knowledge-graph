@@ -2,6 +2,8 @@
 title: "organizational and cultural risks"
 ---
 
+Organizational and cultural risks are the effects agents can have on work and people, raising work contentment and self-controlled work but also trust affliction, skills erosion, privacy attrition, and social detachment.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

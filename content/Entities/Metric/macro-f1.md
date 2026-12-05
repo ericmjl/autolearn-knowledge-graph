@@ -2,7 +2,7 @@
 title: "macro-F1"
 ---
 
-macro-F1 is a metric reported as a percentage for comparing detection performance.
+Macro-F1 is a metric used to score model performance, reported for FaithDetector and SURE-RAG.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

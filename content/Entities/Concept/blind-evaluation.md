@@ -2,7 +2,7 @@
 title: "Blind evaluation"
 ---
 
-Blind evaluation is a scoring approach that scores outputs without holding authorship and quality constant, so it can hide judge bias.
+Blind evaluation is a scoring setup where outputs are judged without authorship visible; it conflates authorship, style and quality and hides biases such as self-preference.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

@@ -2,6 +2,8 @@
 title: "SAS"
 ---
 
+SAS is single-agent LLM systems, which are information-efficient relative to multi-agent systems because message-passing between agents discards information.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

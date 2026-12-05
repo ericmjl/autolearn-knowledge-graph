@@ -2,14 +2,15 @@
 title: "Tencent WorkBuddy Bench"
 ---
 
-Tencent WorkBuddy Bench is a benchmark that targets task-side contamination leaks by using dataset versioning in place of secrecy, while releasing full task directories, tests, and reference solutions openly and auditably.
+Tencent WorkBuddy Bench is a multi-domain coding-agent benchmark across Code, Web, Office, and Security domains, with tasks reverse-engineered from real commits, pull requests, or business scenarios and rewritten as short, colloquial, role-played requests to resist contamination.
 
 **Type:** Dataset  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model|Contamination can come from the prompt itself, not only from the harness around the model]] — "Tencent WorkBuddy Bench targets the task-side leak the same way, with dataset versioning standing in for secrecy"
+- [[Source Notes/notes-on-tencent-workbuddy-bench-a-multi-domain-coding-agent-benchmark-with-contamination|Notes on: Tencent WorkBuddy Bench: A Multi-Domain Coding-Agent Benchmark with Contamination-Resistant Task Construction]] — "Tencent WorkBuddy Bench builds a multi-domain coding-agent benchmark across Code, Web, Office, and Security domains."
 
 ## Relations
 

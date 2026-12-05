@@ -24,3 +24,18 @@ Addy Osmani argues that agentic coding has shifted from a 70%-completion tool to
 - **The durable supervision patterns are declarative success criteria and automated verification.** Spend 70% of effort on problem definition and verification strategy and 30% on execution; write tests first and let the agent iterate until they pass; fresh-context code reviews catch agent mistakes; CI/CD and linters act as guardrails.
 - **Skill atrophy needs deliberate counter-patterns.** Junior developers who rely on AI for everything report less problem-solving confidence; counter-patterns are TDD (write tests or think through cases first), pairing with seniors, asking the AI to justify its approach, and alternating some manual implementation to maintain muscle memory.
 - **The human role shifts from implementer to orchestrator.** Engineers who thrive reconceptualize their role as architectural oversight and quality control rather than line-by-line coding, which feels a lot like management.
+
+## Entities mentioned
+
+- [[Entities/Concept/70--completion-tool|70%-completion tool]] (Concept)
+- [[Entities/Concept/agentic-coding|agentic coding]] (Concept)
+- [[Entities/Concept/code-generation|code generation]] (Concept)
+- [[Entities/Concept/comprehension-debt|comprehension debt]] (Concept)
+- [[Entities/Concept/counter-patterns|counter-patterns]] (Concept)
+- [[Entities/Concept/declarative-success-criteria|declarative success criteria]] (Concept)
+- [[Entities/Concept/skill-atrophy|skill atrophy]] (Concept)
+- [[Entities/Concept/supervision-strategy|supervision strategy]] (Concept)
+- [[Entities/Concept/verification-bottleneck|verification bottleneck]] (Concept)
+- [[Entities/Method/automated-verification|automated verification]] (Method)
+- [[Entities/Method/fresh-context-review|fresh-context review]] (Method)
+- [[Entities/Method/tdd|TDD]] (Method)

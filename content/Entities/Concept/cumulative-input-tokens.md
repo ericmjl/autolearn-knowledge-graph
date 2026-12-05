@@ -2,6 +2,8 @@
 title: "cumulative input tokens"
 ---
 
+Cumulative input tokens are the total input tokens processed by a model; model-driven compaction reduces them.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

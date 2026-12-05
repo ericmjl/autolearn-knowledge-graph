@@ -2,6 +2,8 @@
 title: "MCP servers"
 ---
 
+MCP servers are tools that serve as the declarative integration seam for retrieval across heterogeneous backends in agentic RAG.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

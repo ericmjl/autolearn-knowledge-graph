@@ -2,7 +2,7 @@
 title: "unsafe-F1"
 ---
 
-unsafe-F1 is a metric reported for hallucination detection, such as on HaluBench.
+unsafe-F1 is a score used in HaluBench binary safe/unsafe detection to compare systems on identifying unsafe outputs.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

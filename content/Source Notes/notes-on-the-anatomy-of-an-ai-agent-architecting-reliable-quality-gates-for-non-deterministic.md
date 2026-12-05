@@ -25,3 +25,18 @@ According to the source, an agent is a probabilistic feedback system wrapped in 
 - **Semantic judges run only after deterministic checks, with structured output and independent judgment.** Some requirements cannot be reduced to exact assertions; the support reply naming the concern is semantic. Use a judge only after deterministic checks, request structured output, run more than one independent judgment when the risk warrants it, and route disagreement to review.
 - **Agreement between judges does not prove truth; correlated judges share blind spots.** Agreement does not prove truth; correlated judges can share the same blind spot. Calibrate the rubric against a versioned human-labeled set, track false accepts and false rejects separately, and test the gate against known-good production examples before making it blocking. A reviewer model may inherit the generator's assumptions.
 - **Irreversible side effects need idempotency plus server-side atomic enforcement.** Validation can become stale between checking and writing; place authorization at the commit boundary and make retries idempotent. The endpoint expects the service to enforce a unique idempotency key atomically with the write, returning the original receipt on replay.
+
+## Entities mentioned
+
+- [[Entities/Concept/deterministic-checks|deterministic checks]] (Concept)
+- [[Entities/Concept/evidence-gates|Evidence gates]] (Concept)
+- [[Entities/Concept/idempotency|Idempotency]] (Concept)
+- [[Entities/Concept/inner-loop|Inner loop]] (Concept)
+- [[Entities/Concept/irreversible-side-effects|Irreversible side effects]] (Concept)
+- [[Entities/Concept/outer-control-loop|Outer control loop]] (Concept)
+- [[Entities/Concept/rubrics|rubrics]] (Concept)
+- [[Entities/Concept/system-of-record|System of record]] (Concept)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/semantic-judges|Semantic judges]] (Method)
+- [[Entities/Tool/json-schema|JSON Schema]] (Tool)
+- [[Entities/Dataset/versioned-human-labeled-set|Versioned human-labeled set]] (Dataset)

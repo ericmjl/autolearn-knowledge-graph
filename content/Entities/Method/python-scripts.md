@@ -2,7 +2,7 @@
 title: "Python scripts"
 ---
 
-Python scripts are scripts the model writes to grep a log, count matches, or extract rows.
+Python scripts are scripts a model writes to query a large artifact, such as grepping a log, counting matches, or extracting rows, so compression happens once a concrete question exists.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

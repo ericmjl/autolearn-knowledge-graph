@@ -24,3 +24,17 @@ The page sets out how to monitor an LLM verdict pipeline for drift. Verdicts shi
 - **The canary can double as a daily accuracy check when seeded from the gold set.** 500 emails classified for 3.5 cents, as reported, so a daily canary of that size is pennies a month. Seed it from the gold set so it carries human labels.
 - **The diagnosis order is cheapest first: config, input statistics, canary, concentration, business humans.** Diff the config first (question drift is self-inflicted and fastest to confirm), then input statistics for upstream breakage, then the canary (if it moved with no config change, suspect a model update and check the provider changelog), then whether it is concentrated in one source or segment (adversarial drift clusters), and finally check with the humans who know the business.
 - **Do not silently re-tune thresholds to restore last month's verdict mix.** Auto-correcting erases real change along with the drift. Open an incident, decide deliberately, and add the cases that surfaced it to the eval set. Distribution and escalation metrics run daily, the canary daily or weekly, and human-audit agreement weekly.
+
+## Entities mentioned
+
+- [[Entities/Concept/diagnosis-order|diagnosis order]] (Concept)
+- [[Entities/Concept/distribution-shift|distribution shift]] (Concept)
+- [[Entities/Concept/distribution-signals|Distribution signals]] (Concept)
+- [[Entities/Concept/eval-set|eval set]] (Concept)
+- [[Entities/Concept/input-drift|input drift]] (Concept)
+- [[Entities/Concept/judge-drift|judge drift]] (Concept)
+- [[Entities/Concept/model-drift|Model drift]] (Concept)
+- [[Entities/Method/frozen-canary-set|Frozen canary set]] (Method)
+- [[Entities/Dataset/gold-set|gold set]] (Dataset)
+- [[Entities/Metric/escalation-rate|escalation rate]] (Metric)
+- [[Entities/Metric/human-audit-agreement|human-audit agreement]] (Metric)

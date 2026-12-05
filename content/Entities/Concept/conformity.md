@@ -2,6 +2,8 @@
 title: "conformity"
 ---
 
+Conformity is the tendency of agents to drift toward agreement, including convergence on shared sentiment.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

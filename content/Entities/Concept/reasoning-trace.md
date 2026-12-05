@@ -2,10 +2,10 @@
 title: "reasoning trace"
 ---
 
-A reasoning trace is the reasoning output of an LLM that can be monitored, extracted or reconstructed, and interleaved with task-specific actions so the model can plan and act.
+A reasoning trace is the chain of reasoning an LLM produces, used to monitor exploits, interleaved with actions in ReAct, and sometimes extracted or replayed.
 
 **Type:** Concept  
-**Also called:** reasoning traces  
+**Also called:** Reasoning Traces, reasoning traces  
 **Mentioned in:** 5 notes
 
 ## Notes that mention it

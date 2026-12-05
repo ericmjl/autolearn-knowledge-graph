@@ -2,9 +2,10 @@
 title: "AEAD envelopes"
 ---
 
-AEAD envelopes are encrypted and authenticated envelopes that use one global key across model families, creating a single point of failure.
+AEAD envelopes are encrypted blocks that carry values the user cannot read; in the audit they used one global key for encryption and authentication across model families, and mitigation embeds user/session/conversation markers in the envelope and MAC.
 
 **Type:** Concept  
+**Also called:** AEAD envelope  
 **Mentioned in:** 2 notes
 
 ## Notes that mention it

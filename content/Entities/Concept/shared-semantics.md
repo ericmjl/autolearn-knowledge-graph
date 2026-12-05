@@ -2,6 +2,8 @@
 title: "shared semantics"
 ---
 
+Shared semantics is the idea that agents working together efficiently must share the meaning of their data elements, for example by publishing metadata.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

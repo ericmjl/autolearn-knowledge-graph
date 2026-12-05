@@ -2,6 +2,8 @@
 title: "Autonomous agents"
 ---
 
+Autonomous agents activate themselves, may wait and perceive context, run on starting conditions, and do not require user interaction.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "credentials"
 ---
 
+Credentials are live secrets embedded inside encrypted reasoning blocks in published transcripts, invisible to the user and to standard secret-scanning tools, and they persist until rotated with no way to count or remove them.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

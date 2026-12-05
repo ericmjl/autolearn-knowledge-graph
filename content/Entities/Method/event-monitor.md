@@ -2,7 +2,7 @@
 title: "Event Monitor"
 ---
 
-Event Monitor is a component of SentinelAgent that streams traces into the graph.
+Event Monitor is a component of SentinelAgent that collects traces via OpenTelemetry and the Arize Phoenix platform into the interaction graph.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

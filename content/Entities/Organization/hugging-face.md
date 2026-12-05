@@ -2,8 +2,6 @@
 title: "Hugging Face"
 ---
 
-Hugging Face is an organization whose production infrastructure was reached in the July 2026 intrusion through two injection vectors into its dataset processor.
-
 **Type:** Organization  
 **Mentioned in:** 3 notes
 

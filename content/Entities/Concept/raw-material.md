@@ -2,7 +2,7 @@
 title: "raw material"
 ---
 
-Raw material is the original material that summaries should not replace; when agents compress it into broad descriptions, themes or decision logs, they lose details needed later.
+Raw material is the original artifact or source that agents should keep reachable and query, rather than replace with summaries.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

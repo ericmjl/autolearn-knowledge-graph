@@ -2,6 +2,8 @@
 title: "Query pattern differential"
 ---
 
+Query pattern differential is a behavioral monitoring signal that measures sensitive vs benign query retrieval asymmetry, with the smallest corpus gap and under 10 alerts/day at 0.01% FPR.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

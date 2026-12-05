@@ -2,6 +2,8 @@
 title: "sentiment"
 ---
 
+Sentiment is a measure of how positive or negative agent output is, reported as a mean sentiment shift and as negative sentiment per 1000 words.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

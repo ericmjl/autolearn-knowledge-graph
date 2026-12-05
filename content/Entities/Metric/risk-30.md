@@ -2,6 +2,8 @@
 title: "Risk@30"
 ---
 
+A metric for low-coverage selective answering risk at 30% coverage.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "model-specific signature"
 ---
 
+A recoverable signature retained by constraints that carry no stylistic fingerprint.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

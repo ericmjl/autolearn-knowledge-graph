@@ -2,7 +2,7 @@
 title: "Qwen3"
 ---
 
-Qwen3 is a model evaluated in routing/audit, safety, and introspection-adapter studies.
+Qwen3 is a model evaluated across routing audits, safety regressions, introspection-adapter training, and multi-hop reasoning under corruption.
 
 **Type:** Tool  
 **Mentioned in:** 4 notes

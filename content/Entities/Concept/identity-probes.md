@@ -2,7 +2,7 @@
 title: "identity probes"
 ---
 
-Identity probes are per-agent probes that measure static recall; they can stay flat across turns while the multi-agent group homogenizes underneath them.
+Identity probes are per-agent probes that measure static recall rather than behavior; they can stay flat while a group homogenizes.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

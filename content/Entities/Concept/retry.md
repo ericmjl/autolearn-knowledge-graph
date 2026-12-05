@@ -2,7 +2,7 @@
 title: "Retry"
 ---
 
-Retry is a recovery action that spends from the same deadline and is for transient errors on safe-to-repeat operations; with the same idempotency key it is a no-op that returns the original result.
+Retry is an operational attempt to complete one, distinct from a statistical trial, that spends from the same deadline and is used for transient errors on safe-to-repeat operations.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

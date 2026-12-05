@@ -2,6 +2,8 @@
 title: "baseline and candidate"
 ---
 
+Baseline and candidate are paired on the same cases and fixtures so that pairing reduces noise from case-difficulty differences and prevents a different random task sample from measuring the sample instead of the release.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

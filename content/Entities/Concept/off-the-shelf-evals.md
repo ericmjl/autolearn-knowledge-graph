@@ -2,6 +2,8 @@
 title: "Off-the-shelf evals"
 ---
 
+Off-the-shelf evals are general evaluations that barely correlate with application-specific performance and are not discriminative enough for production.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

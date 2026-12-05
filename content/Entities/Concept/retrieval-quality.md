@@ -2,7 +2,7 @@
 title: "Retrieval quality"
 ---
 
-Retrieval quality is a measure of RAG retrieval, scored across five aspects: relevance, diversity, top-k document omission, format mismatch, and specificity issues.
+Retrieval quality is a property of retrieval and context management, measured by relevance, diversity, top-k document omission, format mismatch, and specificity issues.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

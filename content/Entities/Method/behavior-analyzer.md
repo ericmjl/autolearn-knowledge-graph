@@ -2,7 +2,7 @@
 title: "Behavior Analyzer"
 ---
 
-The Behavior Analyzer judges node and edge status at runtime.
+Behavior Analyzer is a runtime monitoring method that judges node and edge status in a multi-agent graph, running IBM Granite Guardian 3.2 and LlamaFirewall checks and rechecking suspicious paths at stricter thresholds.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

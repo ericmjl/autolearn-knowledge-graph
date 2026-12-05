@@ -2,7 +2,7 @@
 title: "OfficeQA Pro v2"
 ---
 
-OfficeQA Pro v2 is a dataset used to measure model performance.
+OfficeQA Pro v2 is a 90-question dataset used to measure model performance under context-compaction policies.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

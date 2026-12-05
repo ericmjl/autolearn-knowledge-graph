@@ -2,6 +2,8 @@
 title: "Arize Phoenix"
 ---
 
+Arize Phoenix is a platform through which traces are collected into an interaction graph.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

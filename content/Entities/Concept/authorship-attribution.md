@@ -2,6 +2,8 @@
 title: "authorship attribution"
 ---
 
+Authorship attribution is a distinct driver of evaluation bias: self- and other-labels alone shift judge scores bidirectionally, regardless of the selection's actual source.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

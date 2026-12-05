@@ -2,6 +2,8 @@
 title: "Cross-model replay"
 ---
 
+Cross-model replay is a technique used to steal encrypted reasoning blocks of proprietary LLMs; API gateways can reject it.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

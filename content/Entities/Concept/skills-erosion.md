@@ -2,7 +2,7 @@
 title: "skills erosion"
 ---
 
-Skills erosion is the loss of technical skills, such as debugging ability, that can occur within months of agent use and is also listed among the organizational and cultural costs of agents.
+Skills erosion is the loss or atrophy of technical skills, such as debugging, when agents are used; it also truncates juniors' learning because review is at best half of the learning process.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

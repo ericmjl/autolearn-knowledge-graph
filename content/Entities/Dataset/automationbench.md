@@ -2,8 +2,6 @@
 title: "AutomationBench"
 ---
 
-AutomationBench is a benchmark whose assertions check that an expected point is present; 55% of its assertions only check string containment.
-
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

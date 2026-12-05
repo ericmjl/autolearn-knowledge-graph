@@ -27,3 +27,15 @@ According to the monthly calibration-cadence note, teams re-pin in parallel and 
 ## What this builds on
 
 - [[monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest|Calibration cadence and snapshot pinning keep LLM judges honest over time]]
+
+## Entities mentioned
+
+- [[Entities/Concept/drift-zones|drift zones]] (Concept)
+- [[Entities/Concept/input-drift|input drift]] (Concept)
+- [[Entities/Concept/model-drift|Model drift]] (Concept)
+- [[Entities/Concept/probability-shape|probability shape]] (Concept)
+- [[Entities/Concept/verdict-distribution-shift|verdict distribution shift]] (Concept)
+- [[Entities/Method/canary|canary]] (Method)
+- [[Entities/Dataset/gold-set|gold set]] (Dataset)
+- [[Entities/Metric/escalation-rate|escalation rate]] (Metric)
+- [[Entities/Metric/human-audit-agreement|human-audit agreement]] (Metric)

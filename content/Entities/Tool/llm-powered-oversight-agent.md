@@ -2,6 +2,8 @@
 title: "LLM-powered oversight agent"
 ---
 
+An LLM-powered oversight agent is an agent that observes, analyzes, and intervenes at runtime.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

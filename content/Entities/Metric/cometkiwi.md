@@ -2,6 +2,8 @@
 title: "COMETKiwi"
 ---
 
+COMETKiwi is a translation metric that performs well on WMT leaderboards and is the top reference-free metric in WMT22 and WMT23.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

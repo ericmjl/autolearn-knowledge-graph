@@ -2,6 +2,8 @@
 title: "encrypted chain-of-thought blocks"
 ---
 
+Encrypted chain-of-thought blocks are encrypted reasoning traces returned to clients that can be replayed across sessions, users, and models.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

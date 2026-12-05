@@ -2,8 +2,6 @@
 title: "GitHub"
 ---
 
-GitHub is an organization whose examples illustrate agentic-engineering patterns and whose repositories and pull requests are targets for agent behavior.
-
 **Type:** Organization  
 **Mentioned in:** 3 notes
 

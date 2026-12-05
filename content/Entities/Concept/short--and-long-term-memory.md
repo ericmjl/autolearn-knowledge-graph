@@ -2,6 +2,8 @@
 title: "short- and long-term memory"
 ---
 
+Short- and long-term memory are memory mechanisms that carry state across turns.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

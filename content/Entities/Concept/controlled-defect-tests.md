@@ -2,6 +2,8 @@
 title: "controlled-defect tests"
 ---
 
+Controlled-defect tests verify a gate by checking self-comparison, injected regressions, forced retries, fixture drift, and budget exhaustion.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

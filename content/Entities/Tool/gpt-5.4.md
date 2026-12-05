@@ -2,6 +2,8 @@
 title: "GPT-5.4"
 ---
 
+GPT-5.4 is a model evaluated in agentic-audit and harness-evolution settings, where it is compared on mislabeling and inference cost.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

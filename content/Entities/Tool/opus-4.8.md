@@ -2,7 +2,7 @@
 title: "Opus 4.8"
 ---
 
-Opus 4.8 is a model used in harness, mislabeling, hidden-reasoning and judge evaluations, including as a judge of agent outputs.
+Opus 4.8 is a model used in agentic evaluations and as an LLM judge; it can produce hidden reasoning and is compared against other models.
 
 **Type:** Tool  
 **Also called:** Opus-4.8  

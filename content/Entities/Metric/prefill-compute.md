@@ -2,6 +2,8 @@
 title: "prefill compute"
 ---
 
+Prefill compute is the per-request compute reduced by KV-cache reuse; a suffix KV reuse prototype cut it by 4-15% per request.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

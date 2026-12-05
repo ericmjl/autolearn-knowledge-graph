@@ -2,6 +2,8 @@
 title: "Naive attacks"
 ---
 
+Attacks optimized for general security corpora.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

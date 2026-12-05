@@ -2,6 +2,8 @@
 title: "ground-truth-free tasks"
 ---
 
+Ground-truth-free tasks are tasks that can serve as controlled instruments for studying LLM judge behavior.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

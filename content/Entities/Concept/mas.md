@@ -2,6 +2,8 @@
 title: "MAS"
 ---
 
+MAS is multi-agent LLM systems, contrasted with single-agent LLM systems.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

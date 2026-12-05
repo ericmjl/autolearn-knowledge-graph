@@ -6,7 +6,7 @@ An LLM is a large language model used to score retrieval results, ground respons
 
 **Type:** Tool  
 **Also called:** LLM agents  
-**Mentioned in:** 5 notes
+**Mentioned in:** 6 notes
 
 ## Notes that mention it
 
@@ -15,6 +15,7 @@ An LLM is a large language model used to score retrieval results, ground respons
 - [[Source Notes/notes-on-agentic-verification|Notes on: Agentic Verification]] — "Addy Osmani argues that the bottleneck for LLM agents has moved from writing code to verifying it."
 - [[Source Notes/notes-on-dat-dynamic-alpha-tuning-for-hybrid-retrieval-in-retrieval-augmented-generation|Notes on: DAT: Dynamic Alpha Tuning for Hybrid Retrieval in Retrieval-Augmented Generation]] — "DAT leverages a large language model (LLM) to evaluate the effectiveness of the top-1 results from both retrieval methods, assigning an effectiveness score to each."
 - [[Source Notes/notes-on-multi-agent-system-wikipedia|Notes on: Multi-agent system (Wikipedia)]] — "With LLM agents, interaction shifts to unstructured natural-language exchange"
+- [[Source Notes/notes-on-the-lethal-trifecta-for-ai-agents-simon-willison|Notes on: The lethal trifecta for AI agents (Simon Willison)]] — "LLM agents combining three capabilities, access to private data, exposure to untrusted content, and external communication, are vulnerable to prompt injection attacks"
 
 ## Relations
 

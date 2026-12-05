@@ -2,6 +2,8 @@
 title: "StarHarness"
 ---
 
+StarHarness is a method that evolves a frozen model's harness (prompts, tools, skills, MCP providers, subagents, loop config) against a failure-mode-stratified task pool, separating search tasks from selection tasks and reserving a holdout set for generalization.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

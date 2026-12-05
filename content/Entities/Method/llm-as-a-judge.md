@@ -6,7 +6,7 @@ LLM-as-a-judge is a method where a language model scores or labels outputs, used
 
 **Type:** Method  
 **Also called:** LLM judge, LLM judges, LLM-as-judge, LLM-as-judge pipeline  
-**Mentioned in:** 45 notes
+**Mentioned in:** 47 notes
 
 ## Notes that mention it
 
@@ -53,6 +53,8 @@ LLM-as-a-judge is a method where a language model scores or labels outputs, used
 - [[Source Notes/notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning|Notes on: Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning]] — "scores outputs with an LLM-as-a-Judge"
 - [[Source Notes/notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog|Notes on: Routing Cuts AI Costs But the Model Still Needs Watching \| Fiddler AI Blog]] — "If verifying routed traffic requires sending every response to an external LLM-as-a-judge"
 - [[Source Notes/notes-on-self-preference-bias-in-llm-as-a-judge|Notes on: Self-Preference Bias in LLM-as-a-Judge]] — "self-preference bias in LLM-as-a-judge evaluation"
+- [[Source Notes/notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic|Notes on: The Anatomy of an AI Agent: Architecting Reliable Quality Gates for Non-Deterministic Workflows]] — "an LLM judge can assess meaning but is itself non-deterministic"
+- [[Source Notes/notes-on-the-evaluation-crisis-why-nobody-actually-knowsif-their-llm-is-getting-better|Notes on: The Evaluation Crisis:Why Nobody Actually KnowsIf Their LLM Is Getting Better]] — "Layer 2: 3-judge LLM-as-judge on segmented active set per model/prompt change"
 - [[Source Notes/notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow|Notes on: Why Did Your LLM Golden Dataset Go Stale? A Maintenance and Sampling Workflow]] — "recalibrate the LLM judge against the newly adjudicated sample before scaling it."
 - [[Evergreen Notes/real-deployment-resources-make-audit-transcripts-harder-to-spot-as-synthetic|Real deployment resources make audit transcripts harder to spot as synthetic]] — "an LLM judge is repeatedly asked to rank an eval transcript against a deployment transcript"
 
@@ -75,6 +77,7 @@ LLM-as-a-judge is a method where a language model scores or labels outputs, used
 - contrasts with [[Entities/Method/code-based-graders|code-based graders]] — "The checklist defaults to code-based graders for objective checks, reserves LLM-as-judge for genuinely subjective assessments" ([[Evergreen Notes/a-public-headline-earns-trust-only-inside-your-own-gated-harness|A public headline earns trust only inside your own gated harness]])
 - contrasts with [[Entities/Method/code-based-graders|code-based graders]] — "Default to code-based graders for objective checks and LLM-as-judge for subjective ones" ([[Source Notes/notes-on-agent-evaluation-readiness-checklist|Notes on: Agent Evaluation Readiness Checklist]])
 - contrasts with [[Entities/Concept/decision-models|Decision models]] — "evaluate decision models (TypeSafe Jev, Perplexity Decider, Liquid d1/d1-ultra, Cloudflare Clef Flash, OpenAI Decisions) as low-cost alternatives to LLM judges" ([[Source Notes/notes-on-how-to-use-decision-models-for-evals-hamel-s-blog|Notes on: How To Use Decision Models for Evals – Hamel’s Blog]])
+- contrasts with [[Entities/Tool/json-schema|JSON Schema]] — "JSON Schema can prove shape, not truth; an LLM judge can assess meaning but is itself non-deterministic" ([[Source Notes/notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic|Notes on: The Anatomy of an AI Agent: Architecting Reliable Quality Gates for Non-Deterministic Workflows]])
 - contrasts with [[Entities/Method/python-evaluators|Python evaluators]] — "with Python evaluators at 100% while LLM judges ride the sample, because every LLM evaluation costs model calls" ([[Evergreen Notes/eval-suites-stay-honest-when-production-failures-feed-back-into-them|Eval suites stay honest when production failures feed back into them]])
 - contrasts with [[Entities/Method/python-evaluators|Python evaluators]] — "Python evaluators can often run at 100% while LLM judges are sampled" ([[Source Notes/notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive|Notes on: Online vs offline evaluation for LLM apps \| HoneyHive]])
 - contrasts with [[Entities/Concept/slm-judges|SLM judges]] — "Splunk argues that LLM judges pay frontier-model prices to answer one narrow question, while purpose-built 3-8B SLM judges dedicate their whole capacity to that judgment" ([[Source Notes/notes-on-llm-judges-vs-slm-judges-when-to-use-which-splunk|Notes on: LLM Judges vs. SLM Judges: When To Use Which \| Splunk]])

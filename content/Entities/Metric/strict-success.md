@@ -5,11 +5,12 @@ title: "strict success"
 Strict success is a metric used to score performance on RoboTwin, reported as a percentage.
 
 **Type:** Metric  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/evolved-harnesses-transfer-to-compact-agents-when-the-state-they-encode-is-frozen-not|Evolved harnesses transfer to compact agents when the state they encode is frozen, not just the model]] — "33.4% to 63.6% strict success on RoboTwin"
+- [[Source Notes/notes-on-tinyastral-transferring-self-evolving-harnesses-to-tiny-generalist-manipulation-agents|Notes on: TinyAstral: Transferring Self-Evolving Harnesses to Tiny Generalist Manipulation Agents]] — "Evolution lifts the teacher from 33.4% to 63.6% strict success on RoboTwin"
 
 ## Relations
 

@@ -2,6 +2,8 @@
 title: "FRAMES"
 ---
 
+FRAMES is a multi-hop reasoning benchmark used to compare single-agent and multi-agent systems.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

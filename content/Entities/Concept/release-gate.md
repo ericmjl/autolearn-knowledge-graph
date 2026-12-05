@@ -2,7 +2,7 @@
 title: "Release gate"
 ---
 
-A release gate is a binary check that blocks promotion when it fails, using evidence such as Pass^k, cost per successful task, capability and regression suites, reliability, trajectory, judge calibration, and economics rather than one-run success.
+A release gate is a binary check that decides whether a build can be promoted, consuming evidence and metrics rather than a green badge, and blocking promotion when it fails.
 
 **Type:** Concept  
 **Also called:** Release gates, release gates  

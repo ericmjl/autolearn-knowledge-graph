@@ -2,6 +2,8 @@
 title: "Stolen Thoughts"
 ---
 
+Stolen Thoughts is a paper about encrypted AI reasoning leaking API keys and passwords; OpenAI deployed mitigations in response to it.
+
 **Type:** Concept  
 **Mentioned in:** 3 notes
 

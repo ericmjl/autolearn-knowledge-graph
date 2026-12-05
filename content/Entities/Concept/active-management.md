@@ -2,6 +2,8 @@
 title: "Active management"
 ---
 
+Active management is a way to handle context for long-running agents: keep raw artifacts reachable and queryable instead of carrying a summary forever, shifting failure risk from premature compression to retrieval quality.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

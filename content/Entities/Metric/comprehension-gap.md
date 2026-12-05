@@ -2,6 +2,8 @@
 title: "comprehension gap"
 ---
 
+A comprehension gap is a percentage-point gap in understanding or learning associated with delegating code generation.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

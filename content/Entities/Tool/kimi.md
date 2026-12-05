@@ -2,6 +2,8 @@
 title: "Kimi"
 ---
 
+Kimi is a model developed by Moonshot AI; it shows model-specific compaction behavior, with median first compaction falling from about 84% to 29% of the budget at 128K and 41% fewer cumulative input tokens at 32K.
+
 **Type:** Tool  
 **Mentioned in:** 4 notes
 

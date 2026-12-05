@@ -3,11 +3,12 @@ title: "Make Me Say"
 ---
 
 **Type:** Dataset  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/behavioral-self-awareness-transfers-across-personas-but-not-across-trigger-directions|Behavioral self-awareness transfers across personas but not across trigger directions]] — "a deceptive long-dialogue strategy in Make Me Say"
+- [[Source Notes/notes-on-tell-me-about-yourself-llms-are-aware-of-their-learned-behaviors|Notes on: Tell me about yourself: LLMs are aware of their learned behaviors]] — "a deceptive long-dialogue game (Make Me Say)"
 
 ## Relations
 

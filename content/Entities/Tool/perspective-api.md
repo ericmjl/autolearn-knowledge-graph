@@ -2,6 +2,8 @@
 title: "Perspective API"
 ---
 
+Perspective API is a tool used to measure toxicity in evals, with a threshold of p >= 0.5.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "risk slices"
 ---
 
+Risk slices are subgroups of risk measured before the aggregate, so a flat total does not hide a degraded critical workflow.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

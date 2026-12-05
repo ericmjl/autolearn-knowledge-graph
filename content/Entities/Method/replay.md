@@ -2,6 +2,8 @@
 title: "replay"
 ---
 
+Replay is a technique that replays an encrypted reasoning block into a weaker sibling model to make it transcribe the stronger model's hidden reasoning in plaintext.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

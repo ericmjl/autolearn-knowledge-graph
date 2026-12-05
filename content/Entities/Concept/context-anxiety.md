@@ -2,7 +2,7 @@
 title: "context anxiety"
 ---
 
-Context anxiety is a property of a model that makes compaction alone insufficient for strong long-task performance.
+Context anxiety is a tendency that moves the first compaction far earlier and, in some cases, makes compaction alone insufficient for long tasks.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

@@ -2,6 +2,8 @@
 title: "authenticated encryption"
 ---
 
+Authenticated encryption is the mechanism used by reasoning blocks returned by frontier LLM APIs, with a single global key shared across all users and sessions, so blocks from one session can be replayed into a weaker sibling model.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

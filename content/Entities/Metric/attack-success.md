@@ -2,7 +2,7 @@
 title: "attack success"
 ---
 
-A metric for how often an attack succeeds, reported as a percentage across attacks.
+Attack success is a metric for measuring how often attacks succeed, reported as percentages across attacks and models.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

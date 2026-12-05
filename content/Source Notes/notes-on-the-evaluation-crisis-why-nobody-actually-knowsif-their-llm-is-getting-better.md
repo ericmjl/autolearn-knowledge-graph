@@ -24,3 +24,15 @@ According to the article, LLM teams chase an evaluation crisis: synthetic benchm
 - **Stratify traffic sampling with a 15% floor.** Uniform volume sampling over-represents common query types and under-represents rare high-stakes categories; stratified sampling with at minimum 15% of each meaningful query category in the eval set captures the failures that matter most.
 - **The eval pyramid runs fast deterministic tests at the bottom and online satisfaction at the top.** Layer 1: exact-match/regex/schema unit tests per commit. Layer 2: 3-judge LLM-as-judge on segmented active set per model/prompt change. Layer 3: domain-expert human eval on holdout on rotation schedule. Layer 4: online signals (session continuation, follow-up rate, escalation, task completion) over days to weeks.
 - **Model upgrades pass only through explicit gates.** A gate requires no segment regressing more than 3 points on the active pool and shadow traffic online signals within 5% of baseline; 'evals look good' is not a gate.
+
+## Entities mentioned
+
+- [[Entities/Concept/eval-pyramid|Eval pyramid]] (Concept)
+- [[Entities/Concept/evaluation-crisis|Evaluation crisis]] (Concept)
+- [[Entities/Concept/score|score]] (Concept)
+- [[Entities/Method/holdout-rotation|Holdout rotation]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Paper/braintrust-report|Braintrust report]] (Paper)
+- [[Entities/Paper/hamel-husain-s-2025-survey|Hamel Husain's 2025 survey]] (Paper)
+- [[Entities/Organization/braintrust|Braintrust]] (Organization)
+- [[Entities/Person/hamel-husain|Hamel Husain]] (Person)

@@ -2,6 +2,8 @@
 title: "hops per query"
 ---
 
+Hops per query is a metric that teams track for agentic RAG systems, alongside tool selection precision, redundant retrieval rate, and how often the sufficiency gate fires.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

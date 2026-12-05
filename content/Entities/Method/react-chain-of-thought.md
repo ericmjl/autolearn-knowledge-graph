@@ -2,6 +2,8 @@
 title: "ReAct/chain-of-thought"
 ---
 
+ReAct/chain-of-thought is a planning technique in which a planner decomposes the question before anything gets embedded.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

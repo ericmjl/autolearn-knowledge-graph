@@ -23,3 +23,17 @@ According to the paper, an LLM judge deployed in a production system needs a lif
 - **One tuned judge serves two roles, and bounded retries capture most of the lift.** In deployment the judge is a gate and the critic in a self-reflective revision loop with K=3 retries, capturing >=80% of the achievable lift for strong generators; dropping rather than serving a flagged explanation is a deliberate asymmetry because a bad explanation is a trust hazard while a missing one merely forgoes an opportunity.
 - **Drift monitoring uses weekly stratified samples with a human-band floor, not a fixed threshold.** Each week ~300 explanations are sampled, stratified across served-without-revision, served-after-revision, and dropped outcomes and biased toward newer catalog items. Each explanation is reviewed by at least three raters; the judge must score no worse than two standard deviations below the mean rater on each metric, computed on the full sample and separately on newly added titles, so the loop is a shift detector rather than a generic regression test.
 - **A sustained drop in the k=0 pass rate signals generator-side regression, not judge drift.** Revision lifts pass rates monotonically in k but returns diminish fast, with strong generators capturing >=80% by k=3-4 while weak ones stay below 50% even at k=12, so a sustained drop in k=0 pass rate indicates the generator regressed rather than the judge drifting.
+
+## Entities mentioned
+
+- [[Entities/Concept/judge-drift|judge drift]] (Concept)
+- [[Entities/Concept/lifecycle|Lifecycle]] (Concept)
+- [[Entities/Concept/one-shot-evaluation|one-shot evaluation]] (Concept)
+- [[Entities/Concept/wrong-labels|wrong labels]] (Concept)
+- [[Entities/Concept/wrong-reason-failures|wrong-reason failures]] (Concept)
+- [[Entities/Method/rart|RART]] (Method)
+- [[Entities/Method/rationale-meta-judge|rationale meta-judge]] (Method)
+- [[Entities/Dataset/phase-i-benchmark|Phase I benchmark]] (Dataset)
+- [[Entities/Metric/k-0-pass-rate|k=0 pass rate]] (Metric)
+- [[Entities/Paper/lifecycle-of-llm-as-a-judge-for-large-scale-recommendation-explanations|The Lifecycle of LLM-as-a-Judge for Large-Scale Recommendation Explanations]] (Paper)
+- [[Entities/Organization/netflix|Netflix]] (Organization)

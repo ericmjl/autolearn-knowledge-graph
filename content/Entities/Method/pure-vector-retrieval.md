@@ -2,7 +2,7 @@
 title: "pure vector retrieval"
 ---
 
-Pure vector retrieval is a retrieval method that cannot distinguish poisoned documents designed to be retrieved for specific malicious queries from benign ones.
+Pure vector retrieval is a retrieval method that cannot distinguish poisoned documents from benign ones in RAG.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

@@ -2,6 +2,8 @@
 title: "security function"
 ---
 
+A security function verifies an agent's action after the agent decides to act, before the action is given the user's authority and delivered.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "code-dispenser patterns"
 ---
 
+Code-dispenser patterns are ways of using an agent that erode developer skill.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

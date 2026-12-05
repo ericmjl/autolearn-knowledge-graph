@@ -2,7 +2,7 @@
 title: "Self-Preference Bias"
 ---
 
-Self-Preference Bias is the systematic favoring of a judge's own outputs.
+Self-Preference Bias is the systematic favoring of a judge's own outputs, driven by output familiarity (low perplexity).
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

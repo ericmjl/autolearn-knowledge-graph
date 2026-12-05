@@ -2,6 +2,8 @@
 title: "replay-based extraction"
 ---
 
+A class of extraction tied to replayable encrypted reasoning across accounts; proper per-session or per-account key management would eliminate it.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

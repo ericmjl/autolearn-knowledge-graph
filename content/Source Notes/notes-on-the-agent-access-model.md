@@ -25,3 +25,15 @@ Cloudflare proposes the Agent Access Model (AAM), an access architecture for tas
 - **MCP does not define per-tool or argument policy.** MCP standardizes requests over defined transports and supplies an OAuth resource-server boundary, but its authorization layer does not define per-tool or argument policy; the harness or tool server must enforce that.
 - **Enforcement evidence must come from external control points, not model self-report.** The Agent Activity Log is an append-only record of activity captured by the Identity Broker, Access Engine, harness, Trust Ratchet state store, and network enforcement point; an attacker can influence model self-report through the same inputs that influence actions.
 - **Multiplayer access control is an open problem.** Shared-workspace agents act for multiple principals with different permissions; caching an answer computed under Alice's authority and reusing it for Bob is an authorization bug, and no widely deployed end-to-end system closes the whole chain.
+
+## Entities mentioned
+
+- [[Entities/Concept/agent-access-model|Agent Access Model]] (Concept)
+- [[Entities/Concept/least-privilege|least privilege]] (Concept)
+- [[Entities/Concept/trust-ratchet|Trust Ratchet]] (Concept)
+- [[Entities/Method/dpop|DPoP]] (Method)
+- [[Entities/Tool/agent-activity-log|Agent Activity Log]] (Tool)
+- [[Entities/Tool/agent-identity-broker|Agent Identity Broker]] (Tool)
+- [[Entities/Tool/beyondcorp|BeyondCorp]] (Tool)
+- [[Entities/Tool/mcp|MCP]] (Tool)
+- [[Entities/Organization/cloudflare|Cloudflare]] (Organization)

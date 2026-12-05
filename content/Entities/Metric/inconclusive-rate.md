@@ -2,6 +2,8 @@
 title: "inconclusive rate"
 ---
 
+Inconclusive rate is a time-series-tracked measure of inconclusive outcomes, tracked with false blocks, regressions missed and repeat cost.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "network security vendor corpus"
 ---
 
+A 156,777-document network security vendor corpus.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

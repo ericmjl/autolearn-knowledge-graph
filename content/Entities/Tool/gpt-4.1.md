@@ -2,8 +2,6 @@
 title: "GPT-4.1"
 ---
 
-GPT-4.1 is a language model used in tests of confession, refusal, compaction-smuggling and agentic test-time scaling.
-
 **Type:** Tool  
 **Mentioned in:** 5 notes
 

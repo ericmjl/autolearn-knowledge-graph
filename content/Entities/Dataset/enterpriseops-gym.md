@@ -2,6 +2,8 @@
 title: "EnterpriseOps-Gym"
 ---
 
+EnterpriseOps-Gym is a stateful enterprise benchmark, listed as EnterpriseOps-Gym ITSM, used in evaluations of evolved harnesses.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 
