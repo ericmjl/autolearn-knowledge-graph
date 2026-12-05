@@ -2,6 +2,8 @@
 title: "model's own baseline"
 ---
 
+The model's own baseline is the reference point against which a dataset of behavioral anchors is evaluated continuously, rather than a frozen golden set, as production LLM behavior drifts.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

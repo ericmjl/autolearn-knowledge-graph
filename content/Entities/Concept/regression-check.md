@@ -2,6 +2,8 @@
 title: "regression check"
 ---
 
+A regression check is the limited role an evaluation case plays once it has reached a model request, when it no longer measures generalization.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

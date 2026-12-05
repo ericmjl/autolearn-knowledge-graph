@@ -2,6 +2,8 @@
 title: "IBM"
 ---
 
+IBM is an organization; IBM Research, with UC Berkeley, applied MAST to ITBench SRE traces to diagnose why enterprise agents fail.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

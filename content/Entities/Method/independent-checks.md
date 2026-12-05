@@ -2,7 +2,7 @@
 title: "Independent checks"
 ---
 
-Independent checks are tests, linters and policy scanners run at the seam, rather than relying on the model's status report.
+Independent checks are tests, linters and policy scanners used at the seam to gate trajectories, rather than trusting the model's own status report.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

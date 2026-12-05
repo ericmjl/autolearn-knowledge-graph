@@ -2,7 +2,7 @@
 title: "accuracy-versus-cost frontier"
 ---
 
-The accuracy-versus-cost frontier is the trade-off used to choose agents, buying the accuracy a task needs rather than the most available.
+The accuracy-versus-cost frontier is the trade-off between accuracy and dollar cost used to choose agents, buying the accuracy a task needs rather than the most there is.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

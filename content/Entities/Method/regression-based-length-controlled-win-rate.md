@@ -2,6 +2,8 @@
 title: "regression-based length-controlled win rate"
 ---
 
+A regression-based length-controlled win rate is a win-rate measure built to correct for the original AlpacaEval's preference for models that generated more tokens.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

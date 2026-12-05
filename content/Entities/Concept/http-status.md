@@ -2,6 +2,8 @@
 title: "HTTP status"
 ---
 
+HTTP status is the response code that can look successful while an agent run produces nothing; output token count is the canary independent of it.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

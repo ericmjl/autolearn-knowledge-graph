@@ -2,6 +2,8 @@
 title: "evaluation cases"
 ---
 
+Evaluation cases are a finite, non-renewable supply of held-out checks: once a case reaches a model request, it stops measuring generalization and becomes at best a regression check.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "DevSecOps teams"
 ---
 
+DevSecOps teams are teams for which, per surveys, the hard part is reviewing and validating what the machine wrote rather than writing code.
+
 **Type:** Organization  
 **Mentioned in:** 2 notes
 

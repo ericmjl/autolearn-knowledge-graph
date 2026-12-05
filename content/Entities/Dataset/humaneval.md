@@ -2,7 +2,7 @@
 title: "HumanEval"
 ---
 
-HumanEval is a coding benchmark used to evaluate code-generation agents and models, including MetaGPT, CodeAgent, and LATS.
+HumanEval is a coding benchmark used to evaluate code-generation agents and models.
 
 **Type:** Dataset  
 **Mentioned in:** 5 notes

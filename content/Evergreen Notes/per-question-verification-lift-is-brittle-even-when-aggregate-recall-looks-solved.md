@@ -34,3 +34,18 @@ The sampled note treats per-question lift as the grading unit; this source shows
 ## Referenced by
 
 - Extended by [[choose-verifiers-by-decoupled-evidence-not-aggregate-recall|Choose verifiers by decoupled evidence, not aggregate recall]]: A builds on B’s per-question brittleness finding and adds the Verification Trap mechanism, premise-blindness, and a decoupled-evidence selection rule.
+
+## Entities mentioned
+
+- [[Entities/Concept/aggregate-recall|aggregate recall]] (Concept)
+- [[Entities/Concept/attribution|attribution]] (Concept)
+- [[Entities/Concept/confidence-discrimination|confidence discrimination]] (Concept)
+- [[Entities/Concept/independent-verification|independent verification]] (Concept)
+- [[Entities/Concept/per-question-verification-lift|per-question verification lift]] (Concept)
+- [[Entities/Concept/shared-visibility|shared visibility]] (Concept)
+- [[Entities/Method/or-rule-ensemble|OR-rule ensemble]] (Method)
+- [[Entities/Tool/codex-5.6-sol|Codex 5.6 Sol]] (Tool)
+- [[Entities/Tool/fable-5-med|Fable 5 med]] (Tool)
+- [[Entities/Dataset/facts-search|FACTS-Search]] (Dataset)
+- [[Entities/Metric/auroc|AUROC]] (Metric)
+- [[Entities/Metric/per-error-flip-rate|per-error flip rate]] (Metric)

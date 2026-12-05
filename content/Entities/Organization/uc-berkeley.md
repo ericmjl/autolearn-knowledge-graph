@@ -2,7 +2,7 @@
 title: "UC Berkeley"
 ---
 
-UC Berkeley is an organization whose research, with Galileo, analyzes multi-agent LLM systems.
+UC Berkeley is an organization that researches multi-agent LLM systems, including analyses of coordination failures and of why enterprise agents fail.
 
 **Type:** Organization  
 **Mentioned in:** 2 notes

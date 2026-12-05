@@ -3,12 +3,13 @@ title: "FACTS-Search"
 ---
 
 **Type:** Dataset  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/independent-verification-beats-shared-visibility-for-agent-quality|Independent verification beats shared visibility for agent quality]] — "from 83.3 to 93.4 on FACTS-Search"
 - [[Source Notes/notes-on-you-don-t-need-a-frontier-model-you-need-a-verifier-ai21|Notes on: You don't need a frontier model. You need a verifier. \| AI21]] — "lifts a frontier pool from 83.3 to 93.4 on FACTS-Search"
+- [[Evergreen Notes/per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved|Per-question verification lift is brittle even when aggregate recall looks solved]] — "lifts a frontier ensemble from 83.3 to 93.4 on FACTS-Search"
 
 ## Relations
 

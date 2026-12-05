@@ -6,7 +6,7 @@ LLM-as-a-judge is a method where a language model scores or labels outputs, used
 
 **Type:** Method  
 **Also called:** LLM judge, LLM judges, LLM-as-judge, LLM-as-judge pipeline  
-**Mentioned in:** 50 notes
+**Mentioned in:** 52 notes
 
 ## Notes that mention it
 
@@ -39,6 +39,7 @@ LLM-as-a-judge is a method where a language model scores or labels outputs, used
 - [[Source Notes/notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial|Notes on: How to align LLM judge with human labels: a hands-on tutorial]] — "The tutorial walks through building an LLM-as-a-judge that aligns with human labeling, using code-review quality as the running example."
 - [[Source Notes/notes-on-how-to-build-agent-evals-from-traces|Notes on: How to build agent evals from traces]] — "calibrates LLM judges against human-labeled reference sets with precision, recall, and coverage"
 - [[Source Notes/notes-on-how-to-correctly-report-llm-as-a-judge-evaluations|Notes on: How to Correctly Report LLM-as-a-Judge Evaluations]] — "How to Correctly Report LLM-as-a-Judge Evaluations"
+- [[Source Notes/notes-on-how-to-evaluate-an-ai-agent-before-production|Notes on: How to evaluate an AI agent before production]] — "An LLM judge needs binary criteria, reasoning, an unknown option, and a different model family."
 - [[Source Notes/notes-on-how-to-evaluate-rag-faithfulness-with-llm-as-a-judge-langfuse|Notes on: How to evaluate RAG faithfulness with LLM-as-a-judge - Langfuse]] — "managed LLM-as-a-judge evaluators sampling 5-10% of production traffic"
 - [[Source Notes/notes-on-how-to-use-decision-models-for-evals-hamel-s-blog|Notes on: How To Use Decision Models for Evals – Hamel’s Blog]] — "as low-cost alternatives to LLM judges for automated evals"
 - [[Source Notes/notes-on-llm-agent-evals-graders-metrics-and-release-gates|Notes on: LLM Agent Evals: Graders, Metrics, and Release Gates]] — "a calibrated LLM-as-judge"
@@ -59,6 +60,7 @@ LLM-as-a-judge is a method where a language model scores or labels outputs, used
 - [[Source Notes/notes-on-verification-as-an-architectural-layer-for-llm-agents|Notes on: Verification as an Architectural Layer for LLM Agents]] — "Each verifier splits a zero-cost deterministic gate from an optional LLM judge"
 - [[Source Notes/notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation|Notes on: Verifying the Verifiers: Towards Autonomous Policy Evaluation]] — "scoring detectors with a deterministic matcher instead of an LLM judge"
 - [[Source Notes/notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow|Notes on: Why Did Your LLM Golden Dataset Go Stale? A Maintenance and Sampling Workflow]] — "recalibrate the LLM judge against the newly adjudicated sample before scaling it."
+- [[Evergreen Notes/production-trajectory-evaluation-stacks-deterministic-and-llm-judges|Production trajectory evaluation stacks deterministic and LLM judges]] — "and LLM judges where evidence lives in the transcript"
 - [[Evergreen Notes/real-deployment-resources-make-audit-transcripts-harder-to-spot-as-synthetic|Real deployment resources make audit transcripts harder to spot as synthetic]] — "an LLM judge is repeatedly asked to rank an eval transcript against a deployment transcript"
 
 ## Relations
@@ -80,6 +82,7 @@ LLM-as-a-judge is a method where a language model scores or labels outputs, used
 - contrasts with [[Entities/Method/code-based-graders|code-based graders]] — "The checklist defaults to code-based graders for objective checks, reserves LLM-as-judge for genuinely subjective assessments" ([[Evergreen Notes/a-public-headline-earns-trust-only-inside-your-own-gated-harness|A public headline earns trust only inside your own gated harness]])
 - contrasts with [[Entities/Method/code-based-graders|code-based graders]] — "Default to code-based graders for objective checks and LLM-as-judge for subjective ones" ([[Source Notes/notes-on-agent-evaluation-readiness-checklist|Notes on: Agent Evaluation Readiness Checklist]])
 - contrasts with [[Entities/Concept/decision-models|Decision models]] — "evaluate decision models (TypeSafe Jev, Perplexity Decider, Liquid d1/d1-ultra, Cloudflare Clef Flash, OpenAI Decisions) as low-cost alternatives to LLM judges" ([[Source Notes/notes-on-how-to-use-decision-models-for-evals-hamel-s-blog|Notes on: How To Use Decision Models for Evals – Hamel’s Blog]])
+- contrasts with [[Entities/Concept/deterministic-checks|deterministic checks]] — "deterministic checks where the signal lives in structured data (Tool Match, Article Match, Variable Match, Action Match) and LLM judges where evidence lives in the transcript" ([[Evergreen Notes/production-trajectory-evaluation-stacks-deterministic-and-llm-judges|Production trajectory evaluation stacks deterministic and LLM judges]])
 - contrasts with [[Entities/Method/deterministic-gates|deterministic gates]] — "Each verifier splits a zero-cost deterministic gate from an optional LLM judge" ([[Source Notes/notes-on-verification-as-an-architectural-layer-for-llm-agents|Notes on: Verification as an Architectural Layer for LLM Agents]])
 - contrasts with [[Entities/Method/deterministic-matcher|deterministic matcher]] — "scoring detectors with a deterministic matcher instead of an LLM judge" ([[Source Notes/notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation|Notes on: Verifying the Verifiers: Towards Autonomous Policy Evaluation]])
 - contrasts with [[Entities/Tool/halugate|HaluGate]] — "LLM-as-judge has production flaws HaluGate replaces" ([[Source Notes/notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms|Notes on: Token-Level Truth: Real-Time Hallucination Detection for Production LLMs]])

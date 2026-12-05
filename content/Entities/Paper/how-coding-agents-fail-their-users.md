@@ -2,6 +2,8 @@
 title: "How Coding Agents Fail Their Users"
 ---
 
+How Coding Agents Fail Their Users is a paper analyzing real coding-agent sessions.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

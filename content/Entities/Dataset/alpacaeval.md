@@ -2,6 +2,8 @@
 title: "AlpacaEval"
 ---
 
+AlpacaEval is a benchmark for evaluating LLM judging; its 2.0 version adds a regression-based length-controlled win rate because the original favored models that generated more tokens.
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

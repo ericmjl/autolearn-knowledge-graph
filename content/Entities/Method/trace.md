@@ -6,7 +6,7 @@ TRACE is a multi-turn agentic reinforcement-learning method that treats each tho
 
 **Type:** Method  
 **Also called:** traces  
-**Mentioned in:** 8 notes
+**Mentioned in:** 9 notes
 
 ## Notes that mention it
 
@@ -18,6 +18,7 @@ TRACE is a multi-turn agentic reinforcement-learning method that treats each tho
 - [[Source Notes/notes-on-paper-page-trace-a-unified-rollout-budget-allocation-framework-for-efficient-agentic|Notes on: Paper page - TRACE: A Unified Rollout Budget Allocation Framework for Efficient Agentic Reinforcement Learning]] — "TRACE targets multi-turn agentic reinforcement learning"
 - [[Source Notes/notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection|Notes on: RH-Detect: A Unified Benchmark for Reward Hacking Detection]] — "The strongest judges lose 10.7 to 15.9 accuracy points on MALT and TRACE, the two multi-turn tool-use trajectory sources."
 - [[Source Notes/notes-on-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision|Notes on: Standard RAG vs. Agentic RAG: Moving Retrieval From Pipeline Stage to Runtime Decision]] — "emit a trace on every request"
+- [[Evergreen Notes/production-failures-not-synthetic-prompts-build-the-living-regression-dataset|Production failures, not synthetic prompts, build the living regression dataset]] — "a failure becomes a trace, the trace becomes a test case"
 
 ## Relations
 
@@ -29,5 +30,6 @@ TRACE is a multi-turn agentic reinforcement-learning method that treats each tho
 - improves on [[Entities/Method/competitive-baselines|competitive baselines]] — "TRACE improves accuracy at equal sampling cost, e.g. +2.8 points on Qwen3-14B Multi-Hop QA over competitive baselines" ([[Source Notes/notes-on-paper-page-trace-a-unified-rollout-budget-allocation-framework-for-efficient-agentic|Notes on: Paper page - TRACE: A Unified Rollout Budget Allocation Framework for Efficient Agentic Reinforcement Learning]])
 - measured by [[Entities/Metric/accuracy|accuracy]] — "Across Mathematical Reasoning, Multi-Hop QA, and Function Calling, TRACE improves accuracy at equal sampling cost" ([[Source Notes/notes-on-paper-page-trace-a-unified-rollout-budget-allocation-framework-for-efficient-agentic|Notes on: Paper page - TRACE: A Unified Rollout Budget Allocation Framework for Efficient Agentic Reinforcement Learning]])
 - part of [[Entities/Concept/four-telemetry-streams|four telemetry streams]] — "collect four telemetry streams (traces, metrics, logs, evaluations) rather than one" ([[Source Notes/notes-on-agent-observability-patterns-for-production-ai-agents-mlflow|Notes on: Agent Observability Patterns for Production AI Agents \| MLflow]])
+- depended on by [[Entities/Dataset/golden-dataset|Golden dataset]] — "a failure becomes a trace, the trace becomes a test case, the test case joins a curated golden dataset" ([[Evergreen Notes/production-failures-not-synthetic-prompts-build-the-living-regression-dataset|Production failures, not synthetic prompts, build the living regression dataset]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

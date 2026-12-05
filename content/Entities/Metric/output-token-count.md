@@ -2,6 +2,8 @@
 title: "Output token count"
 ---
 
+Output token count is a measure of tokens burned in a response, used as a canary independent of HTTP status to tell genuinely empty responses from ones that look empty but contain content.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

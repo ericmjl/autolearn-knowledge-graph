@@ -2,6 +2,8 @@
 title: "20,574 real sessions"
 ---
 
+20,574 real sessions is a dataset of coding-agent sessions across 1,639 repositories used to analyze how coding agents fail their users.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

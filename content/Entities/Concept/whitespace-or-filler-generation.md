@@ -2,6 +2,8 @@
 title: "whitespace or filler generation"
 ---
 
+Whitespace or filler generation is one of the silent failure shapes an agent run can show, where tokens are spent but the response is empty or undershot.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

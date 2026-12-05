@@ -2,6 +2,8 @@
 title: "persistence inside the agent"
 ---
 
+Persistence inside the agent is a channel that burns evaluation cases when a case shown earlier is replayed into context later through files, skills, notes, or session logs.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

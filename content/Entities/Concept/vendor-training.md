@@ -2,6 +2,8 @@
 title: "vendor training"
 ---
 
+Vendor training is one of the channels that burns evaluation cases, where providers may train on interactions unless you opt out.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "saturation"
 ---
 
-Saturation is a failure mode where a suite stops separating candidates from baselines, so every candidate passes and the offline ceiling looks like quality.
+Saturation is a failure mode where a suite or dataset no longer separates candidate from baseline, so high headline pass rates no longer measure quality.
 
 **Type:** Concept  
 **Mentioned in:** 4 notes

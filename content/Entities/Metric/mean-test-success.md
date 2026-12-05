@@ -5,11 +5,12 @@ title: "mean test success"
 Mean test success is a percentage measure across enterprise tasks.
 
 **Type:** Metric  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where|Notes on: Co-Evolving Harnesses and Models: On-Policy Correction Helps Weaker Models Catch Up Where Imitation Fails]] — "raises mean test success across seven enterprise tasks from 29.2% under the base harness to 78.0% under the evolved harness"
+- [[Evergreen Notes/post-evolution-fine-tuning-must-preserve-the-model-s-planning-fit|Post-evolution fine-tuning must preserve the model's planning fit]] — "Harness evolution with the weaker Qwen lifts mean test success from 29.2% to 78.0%"
 
 ## Relations
 

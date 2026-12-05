@@ -2,6 +2,8 @@
 title: "gating deploys"
 ---
 
+Gating deploys is the deploy-gating job of eval architecture: making sure deliberate changes do not break known-good behavior.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -33,3 +33,9 @@ Together, the sources show that product-specific evals with holdouts and cost-ac
 - Extended by [[purpose-built-small-evaluators-make-product-specific-evals-run-on-every-transaction|Purpose-built small evaluators make product-specific evals run on every transaction]]: Note A builds on Note B's product-specific-evals claim and adds a new mechanism/scope: always-on purpose-built small evaluators per transaction, with per-call judge cost gating releases.
 - Extended by [[sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest|Sealed holdouts and real-case task suites keep agent evals honest]]: Note A builds on Note B's task-aligned/held-out evaluation claim by adding a concrete cadence, real-case sampling, deterministic seeds, grading of final state/trace, and pass^k/cost reporting.
 - Extended by [[tune-decision-model-thresholds-and-calibration-before-trusting-eval-scores|Tune decision-model thresholds and calibration before trusting eval scores]]: Note A builds on Note B’s product-specific evals argument by adding concrete operating mechanics: threshold tuning, precision-recall minimums, calibration checks, and cost-versus-performance accounting.
+
+## Entities mentioned
+
+- [[Entities/Method/prompt-engineering|prompt-engineering]] (Method)
+- [[Entities/Method/systematic-evaluation|systematic evaluation]] (Method)
+- [[Entities/Person/hamel-husain|Hamel Husain]] (Person)

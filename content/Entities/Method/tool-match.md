@@ -5,11 +5,12 @@ title: "Tool Match"
 Tool Match is a deterministic evaluator that checks whether the specific tool was invoked with the expected parameters.
 
 **Type:** Method  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-how-cresta-grades-its-ai-agent-evaluators|Notes on: How Cresta Grades Its AI Agent Evaluators]] — "Cresta's deterministic evaluators cover Tool Match (specific tool invoked with expected parameters), Article Match (correct knowledge base article retrieved), Variable Match (structured fields captured correctly), and Action Match (platform-level actions like transfers, hang-ups, escalations actually fired)."
+- [[Evergreen Notes/production-trajectory-evaluation-stacks-deterministic-and-llm-judges|Production trajectory evaluation stacks deterministic and LLM judges]] — "adding Tool Match to an LLM judge moved a loan servicing agent from a 94% to a 71% pass rate"
 
 ## Relations
 

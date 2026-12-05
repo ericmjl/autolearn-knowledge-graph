@@ -35,3 +35,18 @@ When false negatives matter more than cost, run the cheap judge on every call an
 
 - Extended by [[costly-per-call-judges-should-escalate-only-miscalibrated-cases|Costly per-call judges should escalate only miscalibrated cases]]: A builds on B's complement claim and adds the escalation-band/cascade mechanism and evidence.
 - Extended by [[per-agent-calibration-not-static-thresholds-tunes-guardrails-in-production|Per-agent calibration, not static thresholds, tunes guardrails in production]]: Note A builds on Note B’s complementarity claim and adds concrete production mechanisms and scope from the Uber source.
+
+## Entities mentioned
+
+- [[Entities/Concept/100--of-traffic-evaluation|100%-of-traffic evaluation]] (Concept)
+- [[Entities/Concept/calibrated-bar|calibrated-bar]] (Concept)
+- [[Entities/Concept/external-facing-deployments|external-facing deployments]] (Concept)
+- [[Entities/Concept/internal-facing-deployments|internal-facing deployments]] (Concept)
+- [[Entities/Concept/per-call-product-specific-evaluation|per-call product-specific evaluation]] (Concept)
+- [[Entities/Concept/risk-calibrated-guardrail-layer|risk-calibrated guardrail layer]] (Concept)
+- [[Entities/Method/purpose-built-small-evaluator|purpose-built small evaluator]] (Method)
+- [[Entities/Tool/voiceflow-s-harness|Voiceflow's harness]] (Tool)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/roc-auc|ROC-AUC]] (Metric)
+- [[Entities/Organization/voiceflow|Voiceflow]] (Organization)
+- [[Entities/Person/eugene-yan|Eugene Yan]] (Person)

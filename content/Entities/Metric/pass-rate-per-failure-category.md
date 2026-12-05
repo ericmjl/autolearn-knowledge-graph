@@ -2,6 +2,8 @@
 title: "pass-rate per failure category"
 ---
 
+Pass-rate per failure category is a metric that scores success by failure category and fatal bucket, not by overall pass rate alone.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

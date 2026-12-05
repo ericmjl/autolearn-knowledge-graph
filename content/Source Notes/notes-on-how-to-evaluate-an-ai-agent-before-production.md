@@ -25,3 +25,17 @@ Pimento's practical guide to building an evaluation process for an agent, from a
 - **An LLM judge needs binary criteria, reasoning, an unknown option, and a different model family.** Zheng et al. (2023) found judges preferred whichever answer came first (even GPT-4 gave the same verdict after swapping order in only ~65% of cases), weaker models were fooled 91.3% of the time by padded length while GPT-4 was fooled 8.7%, and GPT-4 rated its own answers about 10% higher than humans did. Binary criteria beat 1-10 scales, and self-preference toward one's own family is real, so a judge from a different family is required.
 - **Calibrate the judge with Cohen's kappa, not raw agreement.** If 5% of cases contain an error, a judge that always says pass records 95% raw agreement and catches nothing; the authors compute the chance-corrected kappa and separately track which real errors the judge catches and which correct cases it wrongly rejects, repeating calibration after every rubric or judge-model change.
 - **Production failures become regression tests in a loop.** Production trajectories go into one store with prompt, model, and tool versions; judges and people classify them with error types; trajectories are grouped by task type and error type; each group yields new test cases with a recorded expected outcome that join the regression set. Anthropic advises starting with 20-50 simple tasks drawn from real failures. Humans approve write and outbound actions, sample trajectories, settle disputed cases, and provide labels, and grading is done by someone who knows the process.
+
+## Entities mentioned
+
+- [[Entities/Concept/quality-gate|Quality Gate]] (Concept)
+- [[Entities/Concept/regression-set|regression set]] (Concept)
+- [[Entities/Concept/single-run-scoring|single-run scoring]] (Concept)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Tool/agentdojo|AgentDojo]] (Tool)
+- [[Entities/Tool/gpt-4|GPT-4]] (Tool)
+- [[Entities/Dataset/tau-bench|tau-bench]] (Dataset)
+- [[Entities/Metric/cohen-s-kappa|Cohen's kappa]] (Metric)
+- [[Entities/Metric/pass-k|pass@k]] (Metric)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Organization/thinking-machines|Thinking Machines]] (Organization)

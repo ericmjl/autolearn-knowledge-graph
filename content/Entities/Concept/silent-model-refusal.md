@@ -2,6 +2,8 @@
 title: "Silent model refusal"
 ---
 
+Silent model refusal is a failure mode where an agent's request brushes a boundary, the refusal policy triggers, and the model returns HTTP 200 with an empty or short refusal response.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

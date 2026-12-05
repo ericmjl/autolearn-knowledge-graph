@@ -2,7 +2,7 @@
 title: "MAST"
 ---
 
-MAST is a method that converts unstructured agent execution logs into structured failure vectors, sorting agent failures into 14 patterns across three categories.
+MAST is a failure-analysis method that turns unstructured agent execution logs into structured failure vectors, sorting failures into 14 patterns across system design, inter-agent misalignment, and task verification.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

@@ -2,6 +2,8 @@
 title: "shifting input distributions"
 ---
 
+Shifting input distributions is one of the ways production LLM behavior drifts, alongside provider updates, prompt accumulation, and context-length mismatch.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "constraint violations"
 ---
 
+Constraint violations are ignoring your rules, a category of failure that grows in share as raw failure rates decline.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "AI Agents That Matter"
 ---
 
+AI Agents That Matter is a paper arguing that current benchmarks narrowly focus on accuracy, making state-of-the-art agents needlessly complex and costly and leading the community to mistaken conclusions about the sources of accuracy gains.
+
 **Type:** Paper  
 **Mentioned in:** 2 notes
 

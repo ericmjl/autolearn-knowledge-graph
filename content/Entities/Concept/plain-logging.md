@@ -2,6 +2,8 @@
 title: "Plain logging"
 ---
 
+Plain logging is a logging approach that misses silent failures, so token counts are instrumented as metrics.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

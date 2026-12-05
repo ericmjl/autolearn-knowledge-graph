@@ -32,3 +32,18 @@ Follow the sampled note's prescription for per-call orchestration policy, but tr
 ## How it relates
 
 - Extends [[runtime-policy-enforcement-moves-prompt-injection-defenses-out-of-the-prompt|Runtime policy enforcement moves prompt-injection defenses out of the prompt]]: Note A builds on Note B’s orchestration/trajectory-risk framing and adds the per-call vs trajectory boundary gap, aggregate-state need, and v1.1 sliding-window control.
+
+## Entities mentioned
+
+- [[Entities/Concept/aggregate-state|aggregate state]] (Concept)
+- [[Entities/Concept/call-boundary|call boundary]] (Concept)
+- [[Entities/Concept/lethal-trifecta|lethal trifecta]] (Concept)
+- [[Entities/Concept/oap.evaluation_error|oap.evaluation_error]] (Concept)
+- [[Entities/Concept/per-call-authorization|per-call authorization]] (Concept)
+- [[Entities/Concept/per-call-engine|per-call engine]] (Concept)
+- [[Entities/Concept/structuring-attacks|structuring attacks]] (Concept)
+- [[Entities/Concept/trajectory-boundary|trajectory boundary]] (Concept)
+- [[Entities/Method/before_tool_call-hook|before_tool_call hook]] (Method)
+- [[Entities/Method/sliding-window-policy-packs|sliding-window policy packs]] (Method)
+- [[Entities/Tool/open-agent-passport|Open Agent Passport]] (Tool)
+- [[Entities/Dataset/vault-testbed|Vault testbed]] (Dataset)

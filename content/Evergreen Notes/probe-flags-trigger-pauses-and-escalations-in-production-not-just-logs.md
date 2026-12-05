@@ -34,3 +34,12 @@ The probe note shows internal probes detect contemplated hacks before gold outco
 ## Referenced by
 
 - Extended by [[high-recall-probes-justify-20-40-false-alarm-rates-as-filters-not-pause-triggers|High-recall probes justify 20-40% false-alarm rates as filters, not pause triggers]]: Note A builds on Note B’s production escalation pipeline and adds the precise division of labor: probes as the cheap first-stage filter, with reviewers/high-priority pauses deciding what happens.
+
+## Entities mentioned
+
+- [[Entities/Concept/hugging-face-escape|Hugging Face escape]] (Concept)
+- [[Entities/Method/activation-probes|activation probes]] (Method)
+- [[Entities/Method/layered-pipeline|layered pipeline]] (Method)
+- [[Entities/Tool/codex|Codex]] (Tool)
+- [[Entities/Tool/misalignment-monitor|misalignment monitor]] (Tool)
+- [[Entities/Organization/openai|OpenAI]] (Organization)

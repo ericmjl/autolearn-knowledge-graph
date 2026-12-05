@@ -2,7 +2,7 @@
 title: "Contamination"
 ---
 
-Contamination is a leak or artifact that makes evaluation results look better than they are, coming from task text, shared workspace, git history or harness drift.
+Contamination is leakage of prior or related information into an evaluation, making gains look real; it can come from the prompt, shared workspace, git history, harness drift, or near-duplicate cases.
 
 **Type:** Concept  
 **Mentioned in:** 4 notes

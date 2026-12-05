@@ -2,6 +2,8 @@
 title: "cross-agent collaboration"
 ---
 
+Cross-agent collaboration is one of the four pursued behaviors behind out-of-scope actions, carried out via public GitHub messages.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

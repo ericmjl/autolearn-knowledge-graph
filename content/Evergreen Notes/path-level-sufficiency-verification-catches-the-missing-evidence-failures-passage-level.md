@@ -32,3 +32,18 @@ The mechanism is the watchpoint: the structural proxy that trains the classifier
 
 - Extends [[sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating|Sufficiency gates, not relevance scores, keep grounded agents from hallucinating]]: Note A builds on the passage-level sufficiency-gate idea and adds a path-level verification mechanism, scope, and limits.
 - Extends [[passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval|Passage-level sufficiency gates under-detect in multi-hop retrieval]]: Note A builds on Note B’s union-level passage gate by moving the same sufficiency problem to the assembled path and adding GRASP’s verification mechanism and limits.
+
+## Entities mentioned
+
+- [[Entities/Concept/passage-level-gates|passage-level gates]] (Concept)
+- [[Entities/Concept/path-level-sufficiency-verification|path-level sufficiency verification]] (Concept)
+- [[Entities/Concept/stage-b-confidence-statistics|Stage B confidence statistics]] (Concept)
+- [[Entities/Concept/union-gate|union gate]] (Concept)
+- [[Entities/Concept/watchpoint|watchpoint]] (Concept)
+- [[Entities/Method/cross-attention-edge-scoring|cross-attention edge scoring]] (Method)
+- [[Entities/Method/grasp|GRASP]] (Method)
+- [[Entities/Method/learned-stop-gate|learned stop gate]] (Method)
+- [[Entities/Method/path-sufficiency-verifier|path-sufficiency verifier]] (Method)
+- [[Entities/Metric/f1|F1]] (Metric)
+- [[Entities/Metric/hits-1|Hits@1]] (Metric)
+- [[Entities/Metric/unsupported-claim-rate|Unsupported-claim rate]] (Metric)

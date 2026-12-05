@@ -2,6 +2,8 @@
 title: "AlpacaEval 2.0"
 ---
 
+AlpacaEval 2.0 is a benchmark that uses a regression-based length-controlled win rate to reduce the original AlpacaEval bias toward models that generate more tokens.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

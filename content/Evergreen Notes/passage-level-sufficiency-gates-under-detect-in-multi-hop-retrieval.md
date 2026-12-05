@@ -36,3 +36,18 @@ Build the gate at the union level: label, for each retrieved set, whether the fu
 - Extended by [[a-passing-sufficiency-gate-can-be-an-edit-detector|A passing sufficiency gate can be an edit detector]]: Note A builds on Note B’s union-level gate proposal and adds a new failure mode/scope: the gate can certify text-construction traces rather than chain support.
 - Extended by [[path-level-sufficiency-verification-catches-the-missing-evidence-failures-passage-level|Path-level sufficiency verification catches the missing-evidence failures passage-level gates miss]]: Note A builds on Note B’s union-level passage gate by moving the same sufficiency problem to the assembled path and adding GRASP’s verification mechanism and limits.
 - Extended by [[set-level-sufficiency-gates-built-from-construction-metadata|Set-level sufficiency gates, built from construction metadata]]: Note A builds directly on Note B’s union-level argument and adds the construction-metadata mechanism, auditable aggregation, and stronger evidence.
+
+## Entities mentioned
+
+- [[Entities/Concept/confidence|confidence]] (Concept)
+- [[Entities/Concept/multi-hop-retrieval|multi-hop retrieval]] (Concept)
+- [[Entities/Concept/passage-level-sufficiency-gates|passage-level sufficiency gates]] (Concept)
+- [[Entities/Concept/relevance|relevance]] (Concept)
+- [[Entities/Concept/sufficiency|sufficiency]] (Concept)
+- [[Entities/Method/autorater|autorater]] (Method)
+- [[Entities/Method/selective-generation|Selective generation]] (Method)
+- [[Entities/Tool/gemma|Gemma]] (Tool)
+- [[Entities/Dataset/atomic-question-benchmarks|atomic-question benchmarks]] (Dataset)
+- [[Entities/Dataset/multi-hop-gold-labels|multi-hop gold labels]] (Dataset)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/incorrect-answer-rate|incorrect-answer rate]] (Metric)

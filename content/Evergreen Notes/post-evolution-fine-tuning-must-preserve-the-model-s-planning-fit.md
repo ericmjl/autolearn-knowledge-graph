@@ -32,3 +32,16 @@ The two together show that harness evolution is one half of a joint system. Hone
 ## How it relates
 
 - Extends [[stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest|Stratified search plus proposer-hidden selection tasks keep harness evolution honest]]: Note A builds on Note B’s harness-evolution discipline and adds the model-side planning-fit condition and on-policy correction mechanism.
+
+## Entities mentioned
+
+- [[Entities/Concept/harness-evolution|harness evolution]] (Concept)
+- [[Entities/Concept/joint-system|joint system]] (Concept)
+- [[Entities/Concept/planning-style-drift|planning-style drift]] (Concept)
+- [[Entities/Method/lora-sft|LoRA-SFT]] (Method)
+- [[Entities/Method/mle-agent|MLE agent]] (Method)
+- [[Entities/Method/on-policy-correction|on-policy correction]] (Method)
+- [[Entities/Tool/gemma|Gemma]] (Tool)
+- [[Entities/Tool/qwen|Qwen]] (Tool)
+- [[Entities/Metric/mean-test-success|mean test success]] (Metric)
+- [[Entities/Metric/planning-failures|planning failures]] (Metric)

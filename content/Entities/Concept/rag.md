@@ -5,7 +5,7 @@ title: "RAG"
 RAG (retrieval-augmented generation) is a concept in which external documents are retrieved and re-incorporated on every question, re-deriving knowledge from scratch each time.
 
 **Type:** Concept  
-**Mentioned in:** 19 notes
+**Mentioned in:** 21 notes
 
 ## Notes that mention it
 
@@ -28,6 +28,8 @@ RAG (retrieval-augmented generation) is a concept in which external documents ar
 - [[Source Notes/notes-on-retrieval-augmented-generation-for-knowledge-intensive-nlp-tasks|Notes on: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks]] — "The source introduces retrieval-augmented generation (RAG), which combines a pre-trained parametric seq2seq model with a non-parametric memory"
 - [[Source Notes/notes-on-retrieval-augmented-generation-with-conflicting-evidence|Notes on: Retrieval-Augmented Generation with Conflicting Evidence]] — "Existing RAG systems typically treat information conflicts in isolation, focusing on either filtering out incorrect information or handling ambiguous queries with multiple valid answers"
 - [[Source Notes/notes-on-task-specific-llm-evals-that-do-don-t-work|Notes on: Task-Specific LLM Evals that Do & Don't Work]] — "grounding via RAG and good prompt engineering"
+- [[Evergreen Notes/past-the-synthesis-horizon-wikis-need-corpus-stratification-not-a-bigger-index|Past the Synthesis Horizon, wikis need corpus stratification, not a bigger index]] — "a compiled wiki beats per-query RAG at moderate scale"
+- [[Evergreen Notes/per-agent-calibration-not-static-thresholds-tunes-guardrails-in-production|Per-agent calibration, not static thresholds, tunes guardrails in production]] — "even full-traffic evaluation misses the 5-10% factual inconsistency that inheres in RAG and prompt-engineered systems"
 
 ## Relations
 
@@ -48,6 +50,8 @@ RAG (retrieval-augmented generation) is a concept in which external documents ar
 - contrasts with [[Entities/Concept/llm-wiki|LLM Wiki]] — "The article compares LLM Wiki (synthesis compiled at ingest time into a persistent, interlinked wiki) with per-query RAG (retrieval at query time)." ([[Source Notes/notes-on-llm-wiki-vs-rag-when-does-each-approach-win-learnai|Notes on: LLM Wiki vs RAG: When Does Each Approach Win? \| LearnAI]])
 - contrasts with [[Entities/Concept/wiki|Wiki]] — "the LLM wiki and RAG are two answers to the same question at different scales" ([[Source Notes/notes-on-llm-wiki-vs-rag-the-karpathy-concept-and-enterprise-reality|Notes on: LLM Wiki vs RAG: The Karpathy Concept and Enterprise Reality]])
 - depended on by [[Entities/Concept/grounding|grounding]] — "Grounding holds only when every RAG stage fails closed" ([[Evergreen Notes/grounding-holds-only-when-every-rag-stage-fails-closed|Grounding holds only when every RAG stage fails closed]])
+- improved on by [[Entities/Concept/compiled-wiki|Compiled wiki]] — "a compiled wiki beats per-query RAG at moderate scale" ([[Evergreen Notes/past-the-synthesis-horizon-wikis-need-corpus-stratification-not-a-bigger-index|Past the Synthesis Horizon, wikis need corpus stratification, not a bigger index]])
 - improved on by [[Entities/Concept/llm-wiki|LLM Wiki]] — "Karpathy estimates LLM Wiki works surprisingly well at moderate scale (~100 sources, ~hundreds of pages), while RAG on the same corpus struggles with cross-document synthesis around the 50-document mark." ([[Source Notes/notes-on-llm-wiki-vs-rag-when-does-each-approach-win-learnai|Notes on: LLM Wiki vs RAG: When Does Each Approach Win? \| LearnAI]])
+- has part [[Entities/Tool/qmd|qmd]] — "Adding qmd means embeddings, retrieval, and re-ranking, so the pattern quietly becomes RAG." ([[Evergreen Notes/past-the-synthesis-horizon-wikis-need-corpus-stratification-not-a-bigger-index|Past the Synthesis Horizon, wikis need corpus stratification, not a bigger index]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

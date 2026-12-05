@@ -2,6 +2,8 @@
 title: "token counts"
 ---
 
+Token counts are metrics used to detect silent failures: output tokens above zero show the model generated something, and content length shows whether there is signal or only noise.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

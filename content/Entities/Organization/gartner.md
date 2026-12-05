@@ -2,6 +2,8 @@
 title: "Gartner"
 ---
 
+Gartner is an organization whose July Technology Radar reports that 72% of agentic AI is in production.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

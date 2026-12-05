@@ -6,7 +6,7 @@ Hallucination is a failure mode where a model produces unsupported content; grou
 
 **Type:** Concept  
 **Also called:** hallucinations  
-**Mentioned in:** 8 notes
+**Mentioned in:** 9 notes
 
 ## Notes that mention it
 
@@ -18,6 +18,7 @@ Hallucination is a failure mode where a model produces unsupported content; grou
 - [[Source Notes/notes-on-llm-wiki-vs-rag-the-karpathy-concept-and-enterprise-reality|Notes on: LLM Wiki vs RAG: The Karpathy Concept and Enterprise Reality]] — "improving consistency and reducing hallucinations"
 - [[Source Notes/notes-on-mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk|Notes on: Mastering RAG: 8 Failure Modes to Evaluate Before Going to Production \| Splunk]] — "Hallucination has six patterns to watch for."
 - [[Source Notes/notes-on-retrieval-augmented-generation-wikipedia|Notes on: Retrieval-augmented generation (Wikipedia)]] — "RAG reduces hallucinations but does not eliminate them."
+- [[Evergreen Notes/production-failures-not-synthetic-prompts-build-the-living-regression-dataset|Production failures, not synthetic prompts, build the living regression dataset]] — "The grounding note scores hallucination per failure mode"
 
 ## Relations
 

@@ -2,6 +2,8 @@
 title: "quiet tool failure"
 ---
 
+Quiet tool failure is one shape of silent agent failure, where the model returns an apology instead of a value.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "three-part detector"
 ---
 
+A three-part detector is a technique that flags SILENT_FAILURE and UNDERSHOOTING by checking http_ok, tokens_spent, and has_content.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "silent failure"
 ---
 
-Silent failure is a failure mode where an agent's work looks successful inside the stack, so the final step can appear correct even when the run failed.
+Silent failure is a failure mode in which a run looks successful or produces no usable content, so it is not distinguishable from success inside the stack.
 
 **Type:** Concept  
 **Also called:** SILENT_FAILURE, silent failures  

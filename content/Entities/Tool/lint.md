@@ -5,12 +5,13 @@ title: "lint"
 Lint is a wiki health-check tool that flags contradictions and stale claims and looks for orphan pages, missing concept pages, missing cross-references, and data gaps, and can suggest new questions and sources.
 
 **Type:** Tool  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/compiled-wikis-beat-per-query-rag-at-moderate-scale|Compiled wikis pay off when recurring synthesis outweighs ingest cost]] — "lint flags contradictions and stale claims that vector search cannot see"
 - [[Source Notes/notes-on-llm-wiki-pattern-andrej-karpathy|Notes on: LLM Wiki pattern (Andrej Karpathy)]] — "Lint periodically health-checks the wiki."
+- [[Evergreen Notes/past-the-synthesis-horizon-wikis-need-corpus-stratification-not-a-bigger-index|Past the Synthesis Horizon, wikis need corpus stratification, not a bigger index]] — "Lint cannot catch it, because lint validates wiki-to-wiki consistency, never wiki-to-source fidelity."
 
 ## Relations
 

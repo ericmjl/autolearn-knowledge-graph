@@ -2,6 +2,8 @@
 title: "direct exposure during development"
 ---
 
+Direct exposure during development is one of four channels that burn evaluation cases, where an engineer pastes a hardest ticket into a chat.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

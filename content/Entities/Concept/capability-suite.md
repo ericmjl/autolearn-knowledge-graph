@@ -2,7 +2,7 @@
 title: "capability suite"
 ---
 
-A capability suite is a set of eval tasks for target scenarios, read by the gap between candidate and baseline rather than by mean pass rate alone.
+A capability suite is a set of tasks for target scenarios used to measure candidate performance, with tasks graduated when it stops separating candidate from baseline.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

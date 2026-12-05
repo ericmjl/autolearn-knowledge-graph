@@ -2,6 +2,8 @@
 title: "Static evals"
 ---
 
+Static evals are frozen checks that go stale at deployment as production LLM behavior drifts, so teams need continuously evaluated behavioral anchors against the model's own baseline.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

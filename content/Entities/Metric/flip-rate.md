@@ -2,6 +2,8 @@
 title: "flip rate"
 ---
 
+Flip rate is the measure of how often a judge's verdict changes across controlled comparisons, used to expose bias floors such as length and position bias.
+
 **Type:** Metric  
 **Mentioned in:** 2 notes
 

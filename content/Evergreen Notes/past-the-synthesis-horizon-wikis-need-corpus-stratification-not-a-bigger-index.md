@@ -32,3 +32,18 @@ The synthesis adds something neither input states alone: the moderate-scale adva
 ## How it relates
 
 - Extends [[compiled-wikis-beat-per-query-rag-at-moderate-scale|Compiled wikis pay off when recurring synthesis outweighs ingest cost]]: Note A builds on Note B's moderate-scale verdict by adding a structural ceiling, a new mechanism (chain-of-custody fracture), and a new architecture (corpus stratification / wiki-over-RAG).
+
+## Entities mentioned
+
+- [[Entities/Concept/chain-of-custody-fracture|chain-of-custody fracture]] (Concept)
+- [[Entities/Concept/chain_of_custody|chain_of_custody]] (Concept)
+- [[Entities/Concept/compiled-wiki|Compiled wiki]] (Concept)
+- [[Entities/Concept/rag|RAG]] (Concept)
+- [[Entities/Concept/synthesis-horizon|Synthesis Horizon]] (Concept)
+- [[Entities/Method/corpus-stratification|corpus stratification]] (Method)
+- [[Entities/Tool/index.md|Index.md]] (Tool)
+- [[Entities/Tool/lint|lint]] (Tool)
+- [[Entities/Tool/qmd|qmd]] (Tool)
+- [[Entities/Organization/atlan|Atlan]] (Organization)
+- [[Entities/Person/karpathy|Karpathy]] (Person)
+- [[Entities/Person/tobi-lutke|Tobi Lutke]] (Person)

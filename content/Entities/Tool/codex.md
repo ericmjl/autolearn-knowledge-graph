@@ -5,7 +5,7 @@ title: "Codex"
 Codex is a coding-agent harness that abstracts across behavioral history, evaluated on benchmarks such as Terminal-Bench-2 and Harness-Bench.
 
 **Type:** Tool  
-**Mentioned in:** 9 notes
+**Mentioned in:** 10 notes
 
 ## Notes that mention it
 
@@ -18,6 +18,7 @@ Codex is a coding-agent harness that abstracts across behavioral history, evalua
 - [[Source Notes/notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed|Notes on: OpenAI’s August fix for theft of reasoning traces was quickly bypassed]] — "agentic tools like Codex let users switch models mid-session"
 - [[Source Notes/notes-on-when-the-ai-agent-can-edit-the-evidence-workos|Notes on: When the AI agent can edit the evidence — WorkOS]] — "In the Codex experiments the session kept working after its JSONL file was deleted, and none of the later activity showed up in a new trace file."
 - [[Source Notes/notes-on-where-do-deep-research-agents-go-wrong-span-level-error-localization-in-agent-trajectories|Notes on: Where Do Deep-Research Agents Go Wrong? Span-Level Error Localization in Agent Trajectories]] — "generic auditing frameworks such as Codex and Claude Code"
+- [[Evergreen Notes/probe-flags-trigger-pauses-and-escalations-in-production-not-just-logs|Probe flags trigger pauses and escalations in production, not just logs]] — "False alarms force paging to coarse business-hours windows (frontier RL excepted) and disable paging for internal Codex traffic"
 
 ## Relations
 

@@ -23,3 +23,17 @@ The receipt side and the evaluation side meet in one control. The fresh state-bo
 ## What this builds on
 
 - [[fresh-state-bound-receipts-gate-release-not-green-tests|Fresh state-bound receipts gate release, not green tests]]
+
+## Entities mentioned
+
+- [[Entities/Concept/calibrated-judgment|calibrated judgment]] (Concept)
+- [[Entities/Concept/fresh-state-bound-receipts|Fresh state-bound receipts]] (Concept)
+- [[Entities/Concept/green-tests|green tests]] (Concept)
+- [[Entities/Concept/judge|judge]] (Concept)
+- [[Entities/Concept/release-gate|Release gate]] (Concept)
+- [[Entities/Concept/single-pass|single pass]] (Concept)
+- [[Entities/Concept/statistical-consistency|statistical consistency]] (Concept)
+- [[Entities/Method/paired-trials|paired trials]] (Method)
+- [[Entities/Dataset/tau-bench|tau-bench]] (Dataset)
+- [[Entities/Metric/cohen-s-kappa|Cohen's kappa]] (Metric)
+- [[Entities/Metric/pass-k|pass@k]] (Metric)

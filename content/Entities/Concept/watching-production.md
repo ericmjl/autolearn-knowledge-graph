@@ -2,6 +2,8 @@
 title: "watching production"
 ---
 
+Watching production is one of the two jobs of eval architecture, tracking whether the running system behaves the same way it did last week against a fixed reference.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

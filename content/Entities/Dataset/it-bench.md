@@ -2,6 +2,8 @@
 title: "IT-Bench"
 ---
 
+IT-Bench is a dataset used to diagnose why enterprise agents fail.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

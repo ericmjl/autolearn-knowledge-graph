@@ -2,6 +2,8 @@
 title: "incorrect verification"
 ---
 
+Incorrect verification is a failure mode that marks runs that will not recover.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

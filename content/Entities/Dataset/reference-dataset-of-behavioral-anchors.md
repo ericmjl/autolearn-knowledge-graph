@@ -2,6 +2,8 @@
 title: "reference dataset of behavioral anchors"
 ---
 
+A reference dataset of behavioral anchors is a dataset evaluated continuously against a model's own baseline rather than a frozen golden set.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

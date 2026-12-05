@@ -2,6 +2,8 @@
 title: "HTTP 200"
 ---
 
+HTTP 200 is the status an agent run can return while spending tokens and producing nothing, a silent failure that standard monitoring misses.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

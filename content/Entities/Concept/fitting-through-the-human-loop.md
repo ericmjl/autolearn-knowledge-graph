@@ -2,6 +2,8 @@
 title: "fitting through the human loop"
 ---
 
+Fitting through the human loop is a leakage channel where failures are edited into a prompt by hand until they pass.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

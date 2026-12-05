@@ -2,6 +2,8 @@
 title: "product evals"
 ---
 
+Product evals are evaluation systems tailored to users' tasks, needed beyond vibe checks and general model benchmarks, and they support debugging, data synthesis/curation, and fine-tuning.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

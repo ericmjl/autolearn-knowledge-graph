@@ -2,7 +2,7 @@
 title: "quarantine"
 ---
 
-Quarantine is a technique that keeps known-flaky tests out of the agent's feedback, or labels them advisory, before the agent runs.
+Quarantine is a method for keeping items out of an agent's feedback or holdout eligibility for a defined period, such as known-flaky tests or newly sampled cases.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

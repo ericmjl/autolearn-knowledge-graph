@@ -2,7 +2,7 @@
 title: "AISI"
 ---
 
-AISI is a UK organization that runs cyber evaluations and releases tools such as Inspect Cyber for agentic cyber evaluations.
+AISI is a UK organization that runs cyber evaluations of AI agents and releases tools such as Inspect Cyber for agentic cyber evaluations.
 
 **Type:** Organization  
 **Mentioned in:** 5 notes

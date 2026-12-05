@@ -32,3 +32,12 @@ Start with 20 to 50 high-signal cases from your highest-impact incidents, classi
 ## How it relates
 
 - Extends [[grounding-improves-when-hallucination-is-scored-per-failure-mode|Grounding improves when hallucination is scored per failure mode]]: Note A builds on Note B's living-dataset/failure-mode framing and adds the growth, versioning, and release-gating mechanics.
+
+## Entities mentioned
+
+- [[Entities/Concept/grounding|grounding]] (Concept)
+- [[Entities/Concept/hallucination|hallucination]] (Concept)
+- [[Entities/Concept/synthetic-prompts|synthetic prompts]] (Concept)
+- [[Entities/Method/trace|TRACE]] (Method)
+- [[Entities/Dataset/golden-dataset|Golden dataset]] (Dataset)
+- [[Entities/Dataset/living-test-dataset|living test dataset]] (Dataset)

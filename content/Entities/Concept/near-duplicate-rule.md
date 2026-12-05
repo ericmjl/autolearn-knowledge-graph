@@ -2,6 +2,8 @@
 title: "near-duplicate rule"
 ---
 
+The near-duplicate rule treats variants of a burned evaluation case as burned.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

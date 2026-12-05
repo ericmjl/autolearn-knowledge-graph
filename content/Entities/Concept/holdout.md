@@ -2,7 +2,7 @@
 title: "holdout"
 ---
 
-A holdout is an independent check that answers reliability questions, not whether the judge's inputs carry the evidence.
+A holdout is a reserved set of cases kept separate from development, given only metered looks and aggregate numbers and case IDs, used to answer reliability questions rather than to certify whether judge inputs carry evidence.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

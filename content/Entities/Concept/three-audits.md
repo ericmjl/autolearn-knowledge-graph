@@ -2,6 +2,8 @@
 title: "three audits"
 ---
 
+Three audits are checks that expose the bias floor in an LLM judge: length-controlled pairs, position-swapped controls, and format-stripped comparisons.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

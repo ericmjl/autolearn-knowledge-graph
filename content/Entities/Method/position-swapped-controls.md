@@ -2,6 +2,8 @@
 title: "position-swapped controls"
 ---
 
+Position-swapped controls are an audit technique that discards judge verdicts that flip between orderings, at roughly double the judge cost.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

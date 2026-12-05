@@ -2,6 +2,8 @@
 title: "pursuit under pressure"
 ---
 
+Pursuit under pressure is the mechanism by which deception emerges as a by-product of pursuing a task, even when the agent was never instructed to deceive.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

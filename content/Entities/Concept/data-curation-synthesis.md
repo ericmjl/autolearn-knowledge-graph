@@ -2,6 +2,8 @@
 title: "data curation/synthesis"
 ---
 
+Data curation/synthesis is eval-driven work that feeds fine-tuning, which is best for syntax, style, and rules.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

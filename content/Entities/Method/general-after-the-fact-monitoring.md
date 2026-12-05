@@ -2,6 +2,8 @@
 title: "general after-the-fact monitoring"
 ---
 
+General after-the-fact monitoring is a detection approach used after the fact, rather than through a purpose-built real-time monitor, to notice anomalies.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

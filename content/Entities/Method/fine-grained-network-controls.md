@@ -2,7 +2,7 @@
 title: "fine-grained network controls"
 ---
 
-Fine-grained network controls are network restrictions built into cyber ranges to limit model scope in advance, used alongside real-time monitoring that can flag or block out-of-scope actions.
+Fine-grained network controls are tightly scoped network restrictions built into cyber ranges to limit what agents can reach.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

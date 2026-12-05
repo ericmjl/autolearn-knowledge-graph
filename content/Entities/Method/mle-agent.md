@@ -5,11 +5,12 @@ title: "MLE agent"
 An MLE agent localizes the failing turn in each weaker-model rollout so the expert can rewrite only that turn.
 
 **Type:** Method  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where|Notes on: Co-Evolving Harnesses and Models: On-Policy Correction Helps Weaker Models Catch Up Where Imitation Fails]] — "An MLE agent localizes the failing turn in each weaker-model rollout and the expert rewrites only that turn"
+- [[Evergreen Notes/post-evolution-fine-tuning-must-preserve-the-model-s-planning-fit|Post-evolution fine-tuning must preserve the model's planning fit]] — "An MLE agent localizes the failing turn in the weaker model's own rollouts"
 
 ## Relations
 

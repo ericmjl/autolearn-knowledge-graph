@@ -2,6 +2,8 @@
 title: "Eval architecture"
 ---
 
+Eval architecture gates deploys and watches production, checking that deliberate changes do not break known-good behavior and that the running system still behaves like last week against a fixed reference.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

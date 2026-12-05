@@ -6,7 +6,7 @@ AUROC (AUC) is a metric used to score something, reported as a nominal score in 
 
 **Type:** Metric  
 **Also called:** AUC  
-**Mentioned in:** 17 notes
+**Mentioned in:** 19 notes
 
 ## Notes that mention it
 
@@ -26,16 +26,22 @@ AUROC (AUC) is a metric used to score something, reported as a nominal score in 
 - [[Source Notes/notes-on-verification-trap-understanding-test-time-selection-failures-under-false-premises-in-code|Notes on: Verification Trap: Understanding Test-Time Selection Failures under False Premises in Code Generation]] — "0.846 AUROC"
 - [[Source Notes/notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation|Notes on: Verifying the Verifiers: Towards Autonomous Policy Evaluation]] — "Fable 5 med, a 96.0%-recall configuration, is the best discriminator at AUROC 0.85"
 - [[Source Notes/notes-on-which-model-is-actually-serving-you-iris-budgeted-black-box-auditing-of-model|Notes on: Which Model Is Actually Serving You? IRIS: Budgeted Black-Box Auditing of Model Substitution and Routing Dilution in LLM Gateways]] — "IRIS verifies the Qwen3 backend at 0.99 AUROC"
+- [[Evergreen Notes/per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved|Per-question verification lift is brittle even when aggregate recall looks solved]] — "scores 0.72 AUROC on confidence discrimination"
+- [[Evergreen Notes/prepare-the-reward-hacking-monitor-before-the-update-not-after|Prepare the reward-hacking monitor before the update, not after]] — "that fixed monitor localizes hacking tokens in the updated model with AUROC 0.995"
 - [[Evergreen Notes/probe-first-alerts-often-arrive-too-late-to-interrupt-the-action|Probe first alerts often arrive too late to interrupt the action]] — "treat first-alert timing as a first-class metric alongside AUROC and F1"
 
 ## Relations
 
 - measures [[Entities/Method/anomaly-detectors|Anomaly detectors]] — "Pan et al. (2022) anomaly detectors cap at ~60% AUROC" ([[Source Notes/notes-on-reward-hacking-in-reinforcement-learning|Notes on: Reward Hacking in Reinforcement Learning]])
 - measures [[Entities/Tool/codex-5.6-sol|Codex 5.6 Sol]] — "the best recall configuration (Codex 5.6 Sol, 99% recall) scores 0.72 AUROC on confidence discrimination" ([[Evergreen Notes/choose-verifiers-by-decoupled-evidence-not-aggregate-recall|Choose verifiers by decoupled evidence, not aggregate recall]])
+- measures [[Entities/Tool/codex-5.6-sol|Codex 5.6 Sol]] — "The report's best recall configuration (Codex 5.6 Sol, high, 99% recall) scores 0.72 AUROC on confidence discrimination" ([[Evergreen Notes/per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved|Per-question verification lift is brittle even when aggregate recall looks solved]])
+- measures [[Entities/Concept/confidence-discrimination|confidence discrimination]] — "scores 0.72 AUROC on confidence discrimination" ([[Evergreen Notes/per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved|Per-question verification lift is brittle even when aggregate recall looks solved]])
 - measures [[Entities/Method/cortex|CORTEX]] — "CORTEX achieves the best token-level AP and AUROC in every setting (e.g. Qwen token-level AP 0.5940 and AUROC 0.9372 on RAGTruth)" ([[Source Notes/notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations|Notes on: CORTEX: Token-Level Hallucination Detection in RAG via Comparative Internal Representations]])
 - measures [[Entities/Method/entailment-scoring|entailment scoring]] — "Entailment scoring reaches 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue, against 0.951 on single-hop SQuAD." ([[Source Notes/notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag|Notes on: Paper page - Verification Without Sufficiency: Per-Chunk Filtering Fails on Multi-Hop RAG, and Decomposition Repairs It]])
 - measures [[Entities/Tool/fable-5-med|Fable 5 med]] — "scores 0.72 AUROC on confidence discrimination while Fable 5 med, at lower recall, reaches 0.85" ([[Evergreen Notes/choose-verifiers-by-decoupled-evidence-not-aggregate-recall|Choose verifiers by decoupled evidence, not aggregate recall]])
 - measures [[Entities/Tool/fable-5-med|Fable 5 med]] — "Fable 5 med, a 96.0%-recall configuration, is the best discriminator at AUROC 0.85" ([[Source Notes/notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation|Notes on: Verifying the Verifiers: Towards Autonomous Policy Evaluation]])
+- measures [[Entities/Tool/fable-5-med|Fable 5 med]] — "The report's best recall configuration (Codex 5.6 Sol, high, 99% recall) scores 0.72 AUROC on confidence discrimination, below the at-scale median of 0.74; Fable 5 med, at 96.0% recall, is the best discriminator at 0.85" ([[Evergreen Notes/per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved|Per-question verification lift is brittle even when aggregate recall looks solved]])
+- measures [[Entities/Concept/fixed-monitor|fixed monitor]] — "that fixed monitor localizes hacking tokens in the updated model with AUROC 0.995" ([[Evergreen Notes/prepare-the-reward-hacking-monitor-before-the-update-not-after|Prepare the reward-hacking monitor before the update, not after]])
 - measures [[Entities/Tool/gemini-3.1-flash-lite|gemini-3.1-flash-lite]] — "Qwen 3.5 Flash and Gemini 3.1 Flash Lite lead with pooled AUROC near 0.96" ([[Source Notes/notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection|Notes on: RH-Detect: A Unified Benchmark for Reward Hacking Detection]])
 - measures [[Entities/Tool/glm-5.2|GLM 5.2]] — "detected by classifiers with AUC 0.94 (GLM-5.2) and 0.93 (Kimi-K3)" ([[Source Notes/notes-on-cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings|Notes on: Cracking the Vault: How Encrypted Reasoning Leaks Through Model Siblings]])
 - measures [[Entities/Method/gold-free-predictor|gold-free predictor]] — "A lightweight gold-free predictor using verifier-visible features reaches 0.846 AUROC." ([[Source Notes/notes-on-verification-trap-understanding-test-time-selection-failures-under-false-premises-in-code|Notes on: Verification Trap: Understanding Test-Time Selection Failures under False Premises in Code Generation]])

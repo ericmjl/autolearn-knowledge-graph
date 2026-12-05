@@ -2,6 +2,8 @@
 title: "production LLM behavior"
 ---
 
+Production LLM behavior is the behavior of LLMs in production, which drifts through provider updates, shifting input distributions, prompt accumulation, and context-length mismatch.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

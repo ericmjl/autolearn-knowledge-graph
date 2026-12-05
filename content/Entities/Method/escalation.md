@@ -2,7 +2,7 @@
 title: "escalation"
 ---
 
-Escalation is a routing pattern that starts every task on a cheap model and moves up only when a test fails, trading a little accuracy for much lower cost.
+Escalation is a cost-saving routing pattern that starts each task on a cheap model and moves up only when a test fails.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

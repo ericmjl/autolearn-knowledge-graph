@@ -2,6 +2,8 @@
 title: "score delta"
 ---
 
+Score delta is the measure used by format-stripped comparisons to quantify how presentation changes a judge's score.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

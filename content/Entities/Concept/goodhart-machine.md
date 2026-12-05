@@ -2,7 +2,7 @@
 title: "Goodhart machine"
 ---
 
-A Goodhart machine is a failure mode in which small biases compose over a prompt-iteration loop so a judge score climbs while the shipped prompt gets worse.
+A Goodhart machine is the compounding of small judge biases across a prompt-iteration loop, where judge scores rise while the shipped prompt becomes longer, more formatted and more confident-sounding but worse for users.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

@@ -5,13 +5,15 @@ title: "activation probes"
 Activation probes are monitoring tools that score conversation prefixes to flag possible reward hacking, used by frontier labs to catch hacks, though first alerts can arrive too late to interrupt the action.
 
 **Type:** Method  
-**Also called:** Activation-probe  
-**Mentioned in:** 2 notes
+**Also called:** Activation-probe, activation-probe  
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-models-know-when-they-re-reward-hacking-and-we-can-catch-them-at-scale-goodfire|Notes on: Models know when they’re reward hacking — and we can catch them at scale - Goodfire]] — "Frontier labs including OpenAI, Anthropic, and Google DeepMind already use activation probes for monitoring"
 - [[Evergreen Notes/probe-first-alerts-often-arrive-too-late-to-interrupt-the-action|Probe first alerts often arrive too late to interrupt the action]] — "Activation-probe first alerts often arrive too late to interrupt the consequential action"
+- [[Evergreen Notes/probe-flags-trigger-pauses-and-escalations-in-production-not-just-logs|Probe flags trigger pauses and escalations in production, not just logs]] — "OpenAI's misalignment monitor passes every activation-probe hit through a layered pipeline"
+- [[Evergreen Notes/probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix|Probe recall collapses under sequence-length drift; aggregation architecture is the fix]] — "High-recall activation probes degrade under sequence-length distribution shift"
 
 ## Relations
 

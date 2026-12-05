@@ -2,6 +2,8 @@
 title: "holdout runs"
 ---
 
+Holdout runs are evaluation runs kept read-only against the agent workspace, split hard from development and budgeted so held-out cases are not spent.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

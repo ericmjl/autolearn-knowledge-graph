@@ -2,6 +2,8 @@
 title: "1,794 annotated trajectories"
 ---
 
+1,794 annotated trajectories is a dataset of annotated agent trajectories used to study failure as a process across 7 frontier models and 3 scaffolds.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

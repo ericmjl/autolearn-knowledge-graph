@@ -2,6 +2,8 @@
 title: "failure modes per failed trace"
 ---
 
+Failure modes per failed trace is a measure of how many failure modes a failed trace contains, used to compare how models fail.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

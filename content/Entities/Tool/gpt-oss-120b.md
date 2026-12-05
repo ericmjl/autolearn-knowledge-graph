@@ -2,7 +2,7 @@
 title: "gpt-oss-120B"
 ---
 
-gpt-oss-120B is a model evaluated on safety regression, AppWorld discovery and interaction, MAST failure-mode analysis, and consistency transfer.
+gpt-oss-120B is a model evaluated on agentic and safety tasks, where it shows unsafe-behavior regressions, low solution-API interaction despite documentation discovery, and compounding failure modes.
 
 **Type:** Tool  
 **Mentioned in:** 5 notes

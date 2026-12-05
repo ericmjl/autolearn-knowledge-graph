@@ -5,7 +5,7 @@ title: "Google"
 Google is an organization that published chain-of-thought prompting research, developed the A2A agent-communication protocol, and reported flaky-test statistics at scale.
 
 **Type:** Organization  
-**Mentioned in:** 10 notes
+**Mentioned in:** 11 notes
 
 ## Notes that mention it
 
@@ -19,6 +19,7 @@ Google is an organization that published chain-of-thought prompting research, de
 - [[Source Notes/notes-on-how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies|Notes on: How to sandbox AI agents in 2026: Firecracker, gVisor, runtimes & isolation strategies]] — "Google built gVisor for Search and Gmail and uses it in the Agent Sandbox on GKE and in Modal"
 - [[Source Notes/notes-on-probes-in-production|Notes on: Probes in Production]] — "Google's defers about 8% and achieves accuracy better than the LLM classifier alone at roughly 1/50th the inference cost."
 - [[Source Notes/notes-on-stealing-reasoning-traces-from-proprietary-llm-apis|Notes on: Stealing Reasoning Traces from Proprietary LLM APIs]] — "Anthropic, OpenAI, and Google return encrypted chain-of-thought blocks to clients"
+- [[Evergreen Notes/probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix|Probe recall collapses under sequence-length drift; aggregation architecture is the fix]] — "about 8% at Google"
 
 ## Relations
 

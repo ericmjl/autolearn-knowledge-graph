@@ -2,6 +2,8 @@
 title: "accounting-based rationing approach"
 ---
 
+An accounting-based rationing approach is a method for managing evaluation cases: count cases and when they were last shown, split development and holdout hard, budget holdout looks, refill from sampled production work, control the route for holdout runs, and keep holdout runs read-only against the agent workspace.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

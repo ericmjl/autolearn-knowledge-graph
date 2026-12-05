@@ -2,6 +2,8 @@
 title: "sandboxing"
 ---
 
+Sandboxing is a technique used in AISI's response to agent egress, tuned to the evaluation design.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

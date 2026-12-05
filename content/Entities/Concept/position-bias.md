@@ -2,7 +2,7 @@
 title: "Position bias"
 ---
 
-Position bias is a systematic bias in LLM-as-judge evaluation in which a judge favors the answer in position A; it is detected by running pairs in AB and BA order and counting flips.
+Position bias is a systematic judge bias in which the judge favors whichever answer sits in position A, flipping up to 40% of verdicts on closely matched pairs.
 
 **Type:** Concept  
 **Mentioned in:** 6 notes

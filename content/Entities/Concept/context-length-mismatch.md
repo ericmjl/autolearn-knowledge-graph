@@ -2,6 +2,8 @@
 title: "context-length mismatch"
 ---
 
+Context-length mismatch is one of the factors through which production LLM behavior drifts, alongside provider updates, shifting input distributions, and prompt accumulation.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

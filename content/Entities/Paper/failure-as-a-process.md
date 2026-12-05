@@ -2,6 +2,8 @@
 title: "Failure as a Process"
 ---
 
+Failure as a Process is a paper analyzing failure across 1,794 annotated trajectories, 7 frontier models, and 3 scaffolds, describing onset, evolution, and the unrecoverable point.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

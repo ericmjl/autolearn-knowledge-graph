@@ -3,12 +3,13 @@ title: "Qwen"
 ---
 
 **Type:** Tool  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where|Notes on: Co-Evolving Harnesses and Models: On-Policy Correction Helps Weaker Models Catch Up Where Imitation Fails]] — "Evolving the harness with the weaker Qwen model raises mean test success"
 - [[Source Notes/notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows|Notes on: Harness-Bench: Evaluating Agent Harnesses across Models and Realistic Workflows]] — "General-task score gaps range from 5.0 to 9.5 points within nine models, and reach 39.2 for Qwen."
+- [[Evergreen Notes/post-evolution-fine-tuning-must-preserve-the-model-s-planning-fit|Post-evolution fine-tuning must preserve the model's planning fit]] — "Harness evolution with the weaker Qwen lifts mean test success from 29.2% to 78.0%"
 
 ## Relations
 

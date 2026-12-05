@@ -36,3 +36,18 @@ Prepare the monitor before the update from synthetic slice-relevant data, keep i
 ## Referenced by
 
 - Contradicted by [[synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data|Synthetic-trained reward-hacking monitors fail on in-the-wild data]]: A says synthetic-trained monitors fail on in-the-wild hacking and that the proactive synthetic recipe inherits a distribution gap; B recommends preparing/freezing a synthetic-trained monitor before the update and reports strong on-policy localization.
+
+## Entities mentioned
+
+- [[Entities/Concept/behavioral-tripwire|behavioral tripwire]] (Concept)
+- [[Entities/Concept/fixed-monitor|fixed monitor]] (Concept)
+- [[Entities/Concept/macrostate-trajectory-similarity|macrostate trajectory similarity]] (Concept)
+- [[Entities/Concept/response-level-detector|response-level detector]] (Concept)
+- [[Entities/Concept/reward-hacking-monitor|reward-hacking monitor]] (Concept)
+- [[Entities/Concept/stratified-validation|Stratified validation]] (Concept)
+- [[Entities/Concept/synthetic-off-policy-text|synthetic off-policy text]] (Concept)
+- [[Entities/Method/difference-of-means-baseline|difference-of-means baseline]] (Method)
+- [[Entities/Method/linear-probe|linear probe]] (Method)
+- [[Entities/Method/ret|RET]] (Method)
+- [[Entities/Metric/auroc|AUROC]] (Metric)
+- [[Entities/Metric/false-positive-rate|false positive rate]] (Metric)

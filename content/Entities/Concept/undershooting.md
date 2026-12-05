@@ -2,6 +2,8 @@
 title: "UNDERSHOOTING"
 ---
 
+Undershooting is a failure mode flagged when tokens spent fall below expected minus a threshold.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

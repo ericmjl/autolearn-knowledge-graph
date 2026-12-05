@@ -92,6 +92,7 @@
 - [[notes-on-agent-drift-why-multi-agent-ai-systems-degrade-over-time-odella-blog|Agent Drift: Why Multi-Agent AI Systems Degrade Over Time | Odella Blog]]
 - [[notes-on-misalignment-signals-in-kimi-k3-what-probes-flag-and-where-they-peak|Misalignment signals in Kimi K3: What probes flag and where they peak]]
 - [[notes-on-monitoring-judge-drift|Monitoring Judge Drift]]
+- [[notes-on-tasr-training-free-adaptive-stopping-for-iterative-retrieval|TASR: Training-Free Adaptive Stopping for Iterative Retrieval]]
 
 ## Notes
 
@@ -177,6 +178,7 @@
 - [[delayed-safety-regression-not-the-one-shot-win-gates-promotion-of-harness-edits|Delayed safety regression, not the one-shot win, gates promotion of harness edits]]
 - [[asi-dimension-weights-must-be-tuned-per-system-not-treated-as-a-universal-score|ASI dimension weights must be tuned per system, not treated as a universal score]]
 - [[release-gates-consume-statistical-consistency-and-calibrated-judgment-not-one-green-run|Release gates consume statistical consistency and calibrated judgment, not one green run]]
+- [[answer-stability-plus-a-calibrated-margin-stops-wasteful-retrieval-loops|Answer stability plus a calibrated margin stops wasteful retrieval loops]]
 
 ## Open questions
 

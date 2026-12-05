@@ -2,6 +2,8 @@
 title: "live cases"
 ---
 
+Live cases are real production cases sampled on a fixed cadence, frozen with their ground truth, and quarantined for a defined period before they become eligible for the holdout.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

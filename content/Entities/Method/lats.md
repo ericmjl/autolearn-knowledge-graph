@@ -2,8 +2,6 @@
 title: "LATS"
 ---
 
-LATS is a tree-search method evaluated on coding benchmarks such as HumanEval.
-
 **Type:** Method  
 **Mentioned in:** 2 notes
 

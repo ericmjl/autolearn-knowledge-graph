@@ -2,7 +2,7 @@
 title: "Kimi-K2"
 ---
 
-Kimi-K2 is a model evaluated in agentic-AI studies of token consumption and failure modes.
+Kimi-K2 is a model evaluated for token consumption and failure modes.
 
 **Type:** Tool  
 **Mentioned in:** 4 notes

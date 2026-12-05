@@ -32,3 +32,18 @@ Deploy shadow mode, replay production traces against candidate guardrails, tune 
 ## How it relates
 
 - Extends [[per-call-judges-need-risk-calibrated-guardrails-not-just-cheap-evals|Per-call judges need risk-calibrated guardrails, not just cheap evals]]: Note A builds on Note B’s complementarity claim and adds concrete production mechanisms and scope from the Uber source.
+
+## Entities mentioned
+
+- [[Entities/Concept/5-10-factual-inconsistency|5-10% factual inconsistency]] (Concept)
+- [[Entities/Concept/closed-loop|Closed loop]] (Concept)
+- [[Entities/Concept/per-agent-calibration|per-agent calibration]] (Concept)
+- [[Entities/Concept/rag|RAG]] (Concept)
+- [[Entities/Concept/risk-calibrated-guardrails|Risk-calibrated guardrails]] (Concept)
+- [[Entities/Concept/static-thresholds|Static thresholds]] (Concept)
+- [[Entities/Method/continuous-assurance-loop|Continuous-assurance loop]] (Method)
+- [[Entities/Method/shadow-mode-deployment|shadow-mode deployment]] (Method)
+- [[Entities/Method/small-judge|Small judge]] (Method)
+- [[Entities/Method/traffic-replay|traffic replay]] (Method)
+- [[Entities/Tool/registry-ai-guard-runtime-hook-split|Registry-AI Guard-runtime-hook split]] (Tool)
+- [[Entities/Organization/uber|Uber]] (Organization)

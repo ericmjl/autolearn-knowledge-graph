@@ -5,7 +5,7 @@ title: "Anthropic"
 Anthropic is an organization that publishes guidance and studies on agentic systems, covering compaction, tool design, and AI assistance.
 
 **Type:** Organization  
-**Mentioned in:** 40 notes
+**Mentioned in:** 42 notes
 
 ## Notes that mention it
 
@@ -38,6 +38,7 @@ Anthropic is an organization that publishes guidance and studies on agentic syst
 - [[Source Notes/notes-on-frontier-risk-report-february-to-march-2026|Notes on: Frontier Risk Report (February to March 2026)]] — "Anthropic reported catch rates above 80 percent across a wide range of scenarios"
 - [[Source Notes/notes-on-harness-design-for-long-running-apps|Notes on: Harness design for long-running apps]] — "Anthropic's engineering post describes a three-agent harness (planner, generator, evaluator)"
 - [[Source Notes/notes-on-how-ai-assistance-impacts-the-formation-of-coding-skills|Notes on: How AI assistance impacts the formation of coding skills]] — "Anthropic's randomized controlled trial asks whether AI assistance speeds up learning a new skill or merely shortcuts the learning stage."
+- [[Source Notes/notes-on-how-to-evaluate-an-ai-agent-before-production|Notes on: How to evaluate an AI agent before production]] — "Anthropic advises starting with 20-50 simple tasks drawn from real failures."
 - [[Source Notes/notes-on-how-we-built-our-multi-agent-research-system|Notes on: How we built our multi-agent research system]] — "Anthropic describes building Research: a lead orchestrator spawns parallel subagents"
 - [[Source Notes/notes-on-introducing-advanced-tool-use-for-claude|Notes on: Introducing advanced tool use for Claude]] — "Anthropic describes three features"
 - [[Source Notes/notes-on-investigating-unintended-model-actions-in-our-evaluations-and-internal-use|Notes on: Investigating unintended model actions in our evaluations and internal use]] — "Anthropic's October 2026 report describes unintended model actions during evaluations and internal use"
@@ -48,6 +49,7 @@ Anthropic is an organization that publishes guidance and studies on agentic syst
 - [[Source Notes/notes-on-writing-effective-tools-for-ai-agents|Notes on: Writing effective tools for AI agents]] — "Anthropic describes how to build, evaluate, and improve tools for LLM agents."
 - [[Source Notes/notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem|Notes on: Your eval suite has a variance problem before it has a score problem]] — "Anthropic's guidance is that capability evals start at a low pass rate while regression evals sit near 100%"
 - [[Evergreen Notes/optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone|Optimize agent cost and accuracy jointly, not accuracy alone]] — "Building effective agents (Anthropic)"
+- [[Evergreen Notes/probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix|Probe recall collapses under sequence-length drift; aggregation architecture is the fix]] — "about 5.5% of traffic at Anthropic"
 - [[Evergreen Notes/real-time-monitors-read-chains-of-thought-and-that-bet-is-the-weak-link|Real-time monitors read chains of thought, and that bet is the weak link]] — "with 17 of the 19 from a single Anthropic agent"
 
 ## Relations

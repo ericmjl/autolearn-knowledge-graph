@@ -32,3 +32,12 @@ Read against the runtime-policy note, the same honesty applies: the probe is a c
 ## How it relates
 
 - Extends [[high-recall-probes-justify-20-40-false-alarm-rates-as-filters-not-pause-triggers|High-recall probes justify 20-40% false-alarm rates as filters, not pause triggers]]: A keeps B’s filter-stage claim but adds a new condition/mechanism: recall must match the deployment distribution, with aggregation architecture as the fix.
+
+## Entities mentioned
+
+- [[Entities/Concept/false-negatives|false negatives]] (Concept)
+- [[Entities/Method/activation-probes|activation probes]] (Method)
+- [[Entities/Method/max-of-rolling-means-attention|Max of Rolling Means Attention]] (Method)
+- [[Entities/Method/multimax|MultiMax]] (Method)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Organization/google|Google]] (Organization)

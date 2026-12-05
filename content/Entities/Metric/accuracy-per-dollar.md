@@ -2,6 +2,8 @@
 title: "accuracy per dollar"
 ---
 
+Accuracy per dollar is a metric used to measure agent cost and accuracy together, rather than accuracy alone.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "regression suite"
 ---
 
-A regression suite is a continuously maintained set of eval cases built from confirmed failures and incidents that checks whether an agent still handles tasks it used to, catching drift and gating releases.
+A regression suite is a continuously maintained set of eval cases built from confirmed failures and stabilized behavior that checks whether an agent still handles tasks it used to.
 
 **Type:** Concept  
 **Also called:** regression suites  

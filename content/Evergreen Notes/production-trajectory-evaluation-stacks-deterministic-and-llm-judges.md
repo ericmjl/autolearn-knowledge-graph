@@ -30,3 +30,15 @@ Sequencing matters. First, define the binary, transcript-verifiable requirements
 ## How it relates
 
 - Supports [[trajectory-level-evals-expose-the-misalignment-task-success-hides|Trajectory-level evals and production monitoring expose what task success hides]]: Both notes independently argue that grading full trajectories (not outcomes) exposes failure modes, with A adding production deterministic/LLM-judge stacking and B adding misalignment rates and production monitoring as supporting evidence.
+
+## Entities mentioned
+
+- [[Entities/Concept/deterministic-checks|deterministic checks]] (Concept)
+- [[Entities/Concept/developer-constraint-violation|Developer Constraint Violation (S3)]] (Concept)
+- [[Entities/Concept/inaccurate-self-reporting|Inaccurate Self-Reporting (S7)]] (Concept)
+- [[Entities/Method/calibration-loop|calibration loop]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/tool-match|Tool Match]] (Method)
+- [[Entities/Dataset/odcv-bench|ODCV-Bench]] (Dataset)
+- [[Entities/Metric/pass-rate|pass rate]] (Metric)
+- [[Entities/Organization/cresta|Cresta]] (Organization)
