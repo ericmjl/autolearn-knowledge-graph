@@ -28,5 +28,15 @@ The paper studies absolute-scoring bias in LLM judges across QuALITY, GSM8K, MBP
 
 ## Entities mentioned
 
+- [[Entities/Concept/absolute-scoring-bias|absolute-scoring bias]] (Concept)
+- [[Entities/Concept/judging-accuracy|judging accuracy]] (Concept)
 - [[Entities/Concept/self-preference|Self-preference]] (Concept)
+- [[Entities/Method/disagreement-based-wmv-estimator|disagreement-based WMV estimator]] (Method)
+- [[Entities/Method/unweighted-majority-vote|unweighted majority vote]] (Method)
+- [[Entities/Method/wmv|WMV]] (Method)
+- [[Entities/Tool/gpt-4.1-mini|GPT-4.1-mini]] (Tool)
+- [[Entities/Dataset/aime|AIME]] (Dataset)
 - [[Entities/Dataset/gsm8k|GSM8K]] (Dataset)
+- [[Entities/Metric/fpr|FPR]] (Metric)
+- [[Entities/Metric/pearson-r|Pearson r]] (Metric)
+- [[Entities/Paper/can-we-trust-llm-judges|Can We Trust LLM Judges]] (Paper)

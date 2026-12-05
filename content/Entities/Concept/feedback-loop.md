@@ -2,7 +2,7 @@
 title: "feedback loop"
 ---
 
-A feedback loop is the mechanism by which agents let humans delegate implementation and review generated output, while overuse erodes the coding and debugging skills needed for effective supervision, making supervision harder the more agents are used.
+A feedback loop is a mechanism in which agent use or low-scoring sessions feed back into later supervision or evaluation, either making supervision harder as skills erode or promoting low-scoring sessions back into a golden set as regression guards.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

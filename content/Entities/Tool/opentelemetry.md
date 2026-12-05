@@ -2,7 +2,7 @@
 title: "OpenTelemetry"
 ---
 
-OpenTelemetry is a telemetry tool that captures messages and tool executions and whose GenAI semantic conventions define attributes for model, operation, tokens and finish reason.
+OpenTelemetry is a tool for capturing messages and tool executions and emitting traces; its GenAI semantic conventions define attributes for model, operation, tokens and finish reason.
 
 **Type:** Tool  
 **Mentioned in:** 3 notes

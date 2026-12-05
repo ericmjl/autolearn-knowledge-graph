@@ -27,3 +27,18 @@ Treat tool-use policy as a class-level invariant: interpose a gateway that appli
 ## What this builds on
 
 - [[reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants|Reasoning safeguards are per-call boundary checks, not class-level invariants]]
+
+## Entities mentioned
+
+- [[Entities/Concept/class-level-invariant|class-level invariant]] (Concept)
+- [[Entities/Concept/fail-closed-policy|fail-closed policy]] (Concept)
+- [[Entities/Concept/per-call-boundary-checks|per-call boundary checks]] (Concept)
+- [[Entities/Concept/per-call-check|per-call check]] (Concept)
+- [[Entities/Concept/redundancy|redundancy]] (Concept)
+- [[Entities/Concept/rugpulls|rugpulls]] (Concept)
+- [[Entities/Method/mcp-gateway|MCP gateway]] (Method)
+- [[Entities/Tool/mcp|MCP]] (Tool)
+- [[Entities/Tool/model-context-protocol|Model Context Protocol]] (Tool)
+- [[Entities/Tool/postmark-server|Postmark server]] (Tool)
+- [[Entities/Paper/mcp-security-paper|MCP security paper]] (Paper)
+- [[Entities/Organization/openai|OpenAI]] (Organization)

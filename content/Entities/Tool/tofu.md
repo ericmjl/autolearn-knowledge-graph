@@ -2,6 +2,8 @@
 title: "tofu"
 ---
 
+Tofu is a tool used to execute a plan with kubectl in an ephemeral runner.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

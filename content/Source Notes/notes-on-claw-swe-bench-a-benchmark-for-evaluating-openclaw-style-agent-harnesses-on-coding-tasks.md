@@ -23,3 +23,18 @@ Claw-SWE-Bench is a unified benchmark for general-purpose agent harnesses on rea
 - **SWE-bench-Multilingual containers leak future commits to non-Python repos.** Image building cleaned future history only for Python repositories; for non-Python repositories, removing the remote origin left local history intact, letting agents use pull-request identifiers from task descriptions to locate repair commits and retrieve reference patches.
 - **Future-commit cleanup lowers scores for every model, by up to 8.0 pp.** Fixing OpenClaw and comparing eight models before and after cleanup on 300 Multilingual instances: Opus 4.7 drops 8.0 pp, Kimi 2.6 by 5.0 pp, Qwen 3.6-flash by 2.0 pp; no model improved.
 - **Lite-80 approximates full-350 at roughly a quarter of the cost.** The 80-instance subset (10 per language group with 2/3/3/2 difficulty-quartile quotas, covering 38 of 43 repos) matches full-350 mean Pass@1 within 0.02 pp on calibration data and within 1.70 pp with six held-out pairs, at 25.3% of full-350 cost.
+
+## Entities mentioned
+
+- [[Entities/Concept/pass-1|pass@1]] (Concept)
+- [[Entities/Method/bare-adapter|bare adapter]] (Method)
+- [[Entities/Method/full-adapter|full adapter]] (Method)
+- [[Entities/Tool/genericagent|GenericAgent]] (Tool)
+- [[Entities/Tool/glm-5.1|GLM-5.1]] (Tool)
+- [[Entities/Tool/hermes|Hermes]] (Tool)
+- [[Entities/Tool/openclaw|OpenClaw]] (Tool)
+- [[Entities/Tool/opus-4.7|Opus 4.7]] (Tool)
+- [[Entities/Tool/qwen-3.6-flash|Qwen 3.6-flash]] (Tool)
+- [[Entities/Dataset/claw-swe-bench|Claw-SWE-Bench]] (Dataset)
+- [[Entities/Dataset/lite-80|Lite-80]] (Dataset)
+- [[Entities/Dataset/swe-bench-multilingual|SWE-bench Multilingual]] (Dataset)

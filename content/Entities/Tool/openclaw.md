@@ -2,14 +2,15 @@
 title: "OpenClaw"
 ---
 
-OpenClaw is an open-source framework evaluated as a harness; it leads full-credit attainment at 27.1 with the lowest API cost at $0.153 per task.
+OpenClaw is an open-source agent framework/harness evaluated in coding-task benchmarks; it leads full-credit attainment at 27.1 with the lowest API cost at $0.153 per task.
 
 **Type:** Tool  
-**Mentioned in:** 3 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/a-failure-mode-taxonomy-is-a-living-threat-modeling-tool-not-a-static-checklist|A failure-mode taxonomy is a living threat-modeling tool, not a static checklist]] — "open-source frameworks like OpenClaw pulling 336,000 GitHub stars and thousands of agents in 48 hours"
+- [[Source Notes/notes-on-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks|Notes on: Claw-SWE-Bench: A Benchmark for Evaluating OpenClaw-style Agent Harnesses on Coding Tasks]] — "Fixing OpenClaw and comparing eight models"
 - [[Source Notes/notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows|Notes on: Harness-Bench: Evaluating Agent Harnesses across Models and Realistic Workflows]] — "OpenClaw leads full-credit attainment at 27.1 with the lowest API cost at $0.153 per task."
 - [[Evergreen Notes/re-measure-per-model-harness-fit-when-models-or-the-task-mix-change|Re-measure per-model harness fit when models or the task mix change]] — "OpenClaw leads full-credit attainment at 27.1 and the lowest API cost at $0.153 per task"
 

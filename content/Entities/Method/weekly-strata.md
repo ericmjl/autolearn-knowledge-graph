@@ -2,6 +2,8 @@
 title: "weekly strata"
 ---
 
+Weekly strata is a sampling pattern that pulls traces in weekly batches, samples within each week proportionally and oversamples rare classes so a kappa outside last week's interval signals drift.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

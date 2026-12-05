@@ -2,7 +2,7 @@
 title: "CI"
 ---
 
-CI is a tool that rejects model-swap pull requests whose drift card is more than 35 days old.
+CI is the check in the eval workflow that rejects model-swap PRs whose drift card is more than 35 days old and runs golden eval sets with a refresh cadence and per-PR subsets.
 
 **Type:** Tool  
 **Mentioned in:** 3 notes

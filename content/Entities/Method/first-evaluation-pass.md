@@ -2,6 +2,8 @@
 title: "first evaluation pass"
 ---
 
+The first evaluation pass is a hardening step for an evaluation set: run the current production model against the set and sort failures into real failures, rubric problems, and ambiguous items.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

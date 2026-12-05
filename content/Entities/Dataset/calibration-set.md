@@ -2,7 +2,7 @@
 title: "calibration set"
 ---
 
-A calibration set is a versioned set of examples used to validate and recalibrate judges, with examples relabeled under the current rubric when agreement drifts.
+A calibration set is a human-labeled set used to validate and recalibrate judges, kept frozen and versioned, with size depending on label marginals.
 
 **Type:** Dataset  
 **Mentioned in:** 4 notes

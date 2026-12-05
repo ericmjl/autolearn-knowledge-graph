@@ -2,6 +2,8 @@
 title: "infrastructure failures"
 ---
 
+Infrastructure failures are runs whose final repair-split reliability falls below 0.5, excluded before aggregation.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

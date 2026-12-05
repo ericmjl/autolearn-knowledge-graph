@@ -2,6 +2,8 @@
 title: "naive sampling"
 ---
 
+Naive sampling is a sampling approach that breaks over time as input distributions shift.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

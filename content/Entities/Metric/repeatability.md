@@ -2,6 +2,8 @@
 title: "repeatability"
 ---
 
+Repeatability is a metric reported alongside mean held-out lift, worst-condition lift and logged cost in an optimizer-agnostic evaluation protocol for LLM tool agents.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

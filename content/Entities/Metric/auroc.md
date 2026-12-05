@@ -2,11 +2,11 @@
 title: "AUROC"
 ---
 
-AUROC (AUC) is a metric used to score discrimination, such as confidence discrimination and backend verification.
+AUROC (AUC) is a metric used to score discrimination or verification performance, reported as values such as 0.997 or 0.99.
 
 **Type:** Metric  
 **Also called:** AUC  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -14,6 +14,7 @@ AUROC (AUC) is a metric used to score discrimination, such as confidence discrim
 - [[Evergreen Notes/a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie|A routing audit trail must be re-verified or it reports a lie]] — "IRIS verifies the backend at 0.99 AUROC"
 - [[Evergreen Notes/choose-verifiers-by-decoupled-evidence-not-aggregate-recall|Choose verifiers by decoupled evidence, not aggregate recall]] — "scores 0.72 AUROC on confidence discrimination while Fable 5 med, at lower recall, reaches 0.85"
 - [[Evergreen Notes/high-recall-probes-justify-20-40-false-alarm-rates-as-filters-not-pause-triggers|High-recall probes justify 20-40% false-alarm rates as filters, not pause triggers]] — "mean AUROC above 0.95 on development datasets"
+- [[Source Notes/notes-on-chaincheck-near-perfect-evidence-sufficiency-scores-can-conceal-sensitivity-to|Notes on: ChainCheck: Near-Perfect Evidence-Sufficiency Scores Can Conceal Sensitivity to Construction Artifacts Paired Conditional Contrasts that Expose an Evaluation Confound]] — "reaches a nominal AUC of 0.997"
 
 ## Relations
 

@@ -23,3 +23,17 @@ OpenAI reports its defense against adversarial distillation: request-level safeg
 - **Output classifiers scan tool-call arguments for leaks.** A model can expose protected reasoning in a tool's arguments without including it in its final answer; output classifiers block suspected leaks before that content reaches the caller, for both streaming and non-streaming responses.
 - **Exact reasoning traces transfer more capability than reasoning summaries.** In an internal study of cyber capability transfer, the student trained on exact reasoning traces generally outperformed the student trained on reasoning summaries after supervised fine-tuning, and still scored higher at the largest inference budget after reinforcement learning.
 - **Campaign-level findings become regression tests for defenses.** Attack logs from red-teaming, production monitoring, responsible disclosure, and investigations become regression tests, and adaptive red-teamers are used to test whether original attacks still expose protected reasoning.
+
+## Entities mentioned
+
+- [[Entities/Concept/campaign-level-findings|campaign-level findings]] (Concept)
+- [[Entities/Concept/campaign-level-investigation|campaign-level investigation]] (Concept)
+- [[Entities/Concept/exact-reasoning-traces|exact reasoning traces]] (Concept)
+- [[Entities/Concept/reasoning-summaries|reasoning summaries]] (Concept)
+- [[Entities/Concept/regression-tests|regression tests]] (Concept)
+- [[Entities/Concept/request-level-safeguards|request-level safeguards]] (Concept)
+- [[Entities/Concept/tool-call-arguments|tool-call arguments]] (Concept)
+- [[Entities/Tool/gpt-6-astra|GPT-6 Astra]] (Tool)
+- [[Entities/Tool/output-classifiers|Output classifiers]] (Tool)
+- [[Entities/Metric/attack-success-rate|attack success rate]] (Metric)
+- [[Entities/Organization/openai|OpenAI]] (Organization)

@@ -2,6 +2,8 @@
 title: "Firecracker"
 ---
 
+Firecracker is a lightweight VM used for ephemeral runners.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

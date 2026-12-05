@@ -5,11 +5,12 @@ title: "provenance"
 Provenance is an open problem in retrieval-augmented generation, alongside world-knowledge updating.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/interleaved-reasoning-and-acting-ground-steps-in-external-sources|Interleaved reasoning and acting ground steps in external sources]] — "neither source alone proves that provenance and world-knowledge updating are solved"
+- [[Source Notes/notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents|Notes on: Compaction Laundering: Provenance Destruction in Context-Compacting Coding Agents]] — "Flattening destroys provenance before the summarizer runs."
 
 ## Relations
 

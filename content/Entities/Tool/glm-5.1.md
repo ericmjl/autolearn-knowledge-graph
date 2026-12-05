@@ -2,13 +2,15 @@
 title: "GLM-5.1"
 ---
 
-GLM-5.1 is a model; under the optimized compaction-eviction injection it reaches 85%.
+GLM-5.1 is a model evaluated on coding-task harnesses and compaction-evasion attacks.
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Also called:** GLM 5.1  
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
+- [[Source Notes/notes-on-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks|Notes on: Claw-SWE-Bench: A Benchmark for Evaluating OpenClaw-style Agent Harnesses on Coding Tasks]] — "under GLM 5.1"
 - [[Source Notes/notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long|Notes on: Governance Decay: How Context Compaction Silently Erases Safety Constraints in Long-Horizon LLM Agents]] — "GLM-5.1 reaches 85%"
 
 ## Relations

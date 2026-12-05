@@ -2,6 +2,8 @@
 title: "blast radius"
 ---
 
+A concept used to draw zones for agent work, separating areas that can use a tight agent loop from areas needing characterization tests or human review.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

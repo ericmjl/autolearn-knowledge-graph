@@ -2,6 +2,8 @@
 title: "parallelization"
 ---
 
+Parallelization is one of the common workflow patterns cataloged for agentic systems, alongside prompt chaining, routing, orchestrator-workers and evaluator-optimizer.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

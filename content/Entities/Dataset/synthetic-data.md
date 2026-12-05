@@ -2,7 +2,7 @@
 title: "synthetic data"
 ---
 
-Synthetic data is training data for probes that generalize out of distribution and match medium-sized LLM monitors at roughly six orders of magnitude lower compute.
+Synthetic data is data used to train probes and, in golden datasets, only as a minority of examples marked as synthetic in metadata.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

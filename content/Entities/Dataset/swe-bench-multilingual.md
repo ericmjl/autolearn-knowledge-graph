@@ -2,14 +2,16 @@
 title: "SWE-bench Multilingual"
 ---
 
-SWE-bench Multilingual is a coding-agent benchmark whose containers retained Git history beyond the specified base commit for non-Python repositories, letting agents with PR identifiers locate repair commits and copy reference patches.
+SWE-bench Multilingual is a coding-agent benchmark/dataset whose containers can retain Git history beyond the specified base commit for non-Python repositories, letting agents locate repair commits and retrieve reference patches.
 
 **Type:** Dataset  
-**Mentioned in:** 1 note
+**Also called:** SWE-bench-Multilingual  
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks|Future-commit leakage hides reference fixes inside coding-agent benchmarks]] — "SWE-bench Multilingual containers retained Git history beyond the specified base commit for non-Python repositories"
+- [[Source Notes/notes-on-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks|Notes on: Claw-SWE-Bench: A Benchmark for Evaluating OpenClaw-style Agent Harnesses on Coding Tasks]] — "SWE-bench-Multilingual containers leak future commits to non-Python repos."
 
 ## Relations
 

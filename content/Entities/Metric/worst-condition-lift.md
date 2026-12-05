@@ -2,6 +2,8 @@
 title: "worst-condition lift"
 ---
 
+Worst-condition lift is a metric reported alongside mean held-out lift in the optimizer-agnostic evaluation protocol for improving LLM tool agents.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

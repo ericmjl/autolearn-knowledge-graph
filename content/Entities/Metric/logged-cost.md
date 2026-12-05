@@ -2,6 +2,8 @@
 title: "logged cost"
 ---
 
+Logged cost is a reported measure in the evaluation protocol for LLM tool-agent harnesses.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

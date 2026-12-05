@@ -2,6 +2,8 @@
 title: "LLM tool agents"
 ---
 
+LLM tool agents are systems whose runtime harness, including prompts and tool-boundary middleware, can be edited around a fixed model to improve performance without retraining.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

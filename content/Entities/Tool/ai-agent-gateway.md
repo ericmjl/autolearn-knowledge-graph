@@ -2,6 +2,8 @@
 title: "AI Agent Gateway"
 ---
 
+AI Agent Gateway is a reference gateway between autonomous agents and infrastructure that validates JSON-RPC requests, authorizes them, enqueues isolated short-lived execution and emits OpenTelemetry traces, treating agents as untrusted requesters.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

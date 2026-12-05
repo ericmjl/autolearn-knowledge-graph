@@ -2,6 +2,8 @@
 title: "repair-split"
 ---
 
+The repair split is a reliability measure for optimizer runs; runs whose final repair-split reliability falls below 0.5 are excluded as infrastructure failures.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

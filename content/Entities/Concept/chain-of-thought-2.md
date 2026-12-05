@@ -2,7 +2,7 @@
 title: "chain of thought"
 ---
 
-Chain of thought is the intermediate reasoning steps elicited by prompting that help large models on complex reasoning; in some reasoning models it is encrypted in an opaque blob.
+Chain of thought is a reasoning approach in which intermediate steps are elicited to help large models on complex tasks; it can also be encrypted in reasoning models or used for probability ranking in debates.
 
 **Type:** Concept  
 **Also called:** Chain-of-thought  

@@ -2,6 +2,8 @@
 title: "OpenAI-compatible API"
 ---
 
+An OpenAI-compatible API is a common interface through which the same frozen evaluation set can be run across model candidates.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

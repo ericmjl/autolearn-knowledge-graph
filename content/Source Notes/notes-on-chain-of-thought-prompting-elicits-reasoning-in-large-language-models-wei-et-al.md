@@ -23,3 +23,13 @@ According to the source, generating a chain of thought, a series of intermediate
 - **Gains span multiple reasoning task types.** Experiments on three large language models show improved performance on arithmetic, commonsense, and symbolic reasoning tasks.
 - **Eight exemplars yield GSM8K state of the art.** Prompting a 540B-parameter language model with just eight chain-of-thought exemplars achieves state-of-the-art accuracy on the GSM8K benchmark of math word problems.
 - **CoT prompting can beat finetuned GPT-3.** The reported GSM8K result surpasses even finetuned GPT-3 with a verifier.
+
+## Entities mentioned
+
+- [[Entities/Method/chain-of-thought-prompting|Chain-of-thought prompting]] (Method)
+- [[Entities/Tool/gpt-3|GPT-3]] (Tool)
+- [[Entities/Dataset/gsm8k|GSM8K]] (Dataset)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Paper/chain-of-thought-prompting-elicits-reasoning-in-large-language-models|Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)]] (Paper)
+- [[Entities/Organization/google|Google]] (Organization)
+- [[Entities/Person/wei|Wei]] (Person)

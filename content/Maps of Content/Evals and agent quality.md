@@ -116,6 +116,7 @@
 - [[notes-on-llm-agent-evals-graders-metrics-and-release-gates|LLM Agent Evals: Graders, Metrics, and Release Gates]]
 - [[notes-on-agent-eval-gold-set-drift-three-numbers-that-catch-your-labeled-reference-set-rotting|Agent eval gold set drift: three numbers that catch your labeled reference set rotting before a model swap ships on it]]
 - [[notes-on-measuring-and-improving-coding-audit-realism-with-deployment-resources|Measuring and improving coding audit realism with deployment resources]]
+- [[notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent|What Building an Autonomous Culture Through Boundaries of Action Taught Me About AI Agent Evals]]
 
 ## Notes
 
@@ -251,6 +252,7 @@
 - [[escalation-on-a-confidence-threshold-survives-traffic-shift-and-model-swaps|Escalation on a confidence threshold survives traffic shift and model swaps]]
 - [[gold-set-drift-signals-re-baseline-the-eval-itself-not-just-the-model|Gold-set drift signals re-baseline the eval itself, not just the model]]
 - [[real-deployment-resources-make-audit-transcripts-harder-to-spot-as-synthetic|Real deployment resources make audit transcripts harder to spot as synthetic]]
+- [[eval-specs-need-a-negative-space-that-blocks-out-of-bounds-action|Eval specs need a negative space that blocks out-of-bounds action]]
 
 ## Open questions
 

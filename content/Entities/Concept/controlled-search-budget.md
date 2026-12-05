@@ -2,6 +2,8 @@
 title: "controlled search budget"
 ---
 
+A controlled search budget is the budget B that limits the number of affordable independent optimizer runs and excludes final scorecard evaluation.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,14 +2,13 @@
 title: "Qwen 3.6-flash"
 ---
 
-Qwen 3.6-flash is a model evaluated in coding-agent benchmarks.
-
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks|Future-commit leakage hides reference fixes inside coding-agent benchmarks]] — "Qwen 3.6-flash by 2.0"
+- [[Source Notes/notes-on-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks|Notes on: Claw-SWE-Bench: A Benchmark for Evaluating OpenClaw-style Agent Harnesses on Coding Tasks]] — "Qwen 3.6-flash 62.8%"
 
 ## Relations
 

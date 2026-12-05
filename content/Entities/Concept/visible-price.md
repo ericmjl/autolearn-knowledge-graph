@@ -2,6 +2,8 @@
 title: "visible price"
 ---
 
+A visible price is the cost agents place on ambiguity, tracked through metrics such as lead time, review minutes, human interventions, escaped defects, rollbacks, oracle mismatches and suppressions.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

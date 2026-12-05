@@ -2,6 +2,8 @@
 title: "inter-rater reliability"
 ---
 
+Inter-rater reliability is a measure of agreement between judges, reported as ranging from 0.167 to 1.00 across random-seed replications.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

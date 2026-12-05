@@ -2,6 +2,8 @@
 title: "Frameworks"
 ---
 
+Frameworks are abstraction layers over LLM APIs that obscure underlying prompts and responses and make debugging harder.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

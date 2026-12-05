@@ -2,6 +2,8 @@
 title: "LLM APIs"
 ---
 
+LLM APIs are the direct interface developers should start with, before framework abstractions that obscure underlying prompts and responses.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "SWE Refactor Bench"
 ---
 
+SWE Refactor Bench is a benchmark that audits agent migration runs.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Tool definitions"
 ---
 
+Tool definitions are the descriptions and formats for tools that agents use; they need prompt-engineering attention, easy-to-write formats, docstring-like documentation, testing, and poka-yokes.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

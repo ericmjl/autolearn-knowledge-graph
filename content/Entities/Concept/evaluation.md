@@ -2,9 +2,10 @@
 title: "evaluation"
 ---
 
-Evaluation is one of the checks agents need, alongside observability, tokenomics and guardrails, run across production traffic rather than a sampled slice.
+Evaluation is the set of checks used to score and protect agent behavior, including always-on scoring of production traffic and a multi-level framework for production agents that treats quality as the agent's operating system rather than a final QA step.
 
 **Type:** Concept  
+**Also called:** evaluation framework  
 **Mentioned in:** 2 notes
 
 ## Notes that mention it

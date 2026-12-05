@@ -2,15 +2,16 @@
 title: "lethal trifecta"
 ---
 
-The lethal trifecta is the combination of private-data access, untrusted content, and external communication that creates agentic risk.
+The lethal trifecta is the combination of private-data access, untrusted content, and external communication that lets an agent be manipulated into leaking private data.
 
 **Type:** Concept  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/mcp-tool-mixing-expands-capability-but-risks-the-lethal-trifecta|MCP tool mixing expands capability but risks the lethal trifecta]] — "mixing private-data access, untrusted content, and external communication creates the lethal trifecta"
 - [[Source Notes/notes-on-agentic-ai-and-security|Notes on: Agentic AI and Security]] — "The risk concentrates in the lethal trifecta of sensitive data, untrusted content, and external communication."
+- [[Source Notes/notes-on-securing-the-model-context-protocol-mcp-risks-controls-and-governance|Notes on: Securing the Model Context Protocol (MCP): Risks, Controls, and Governance]] — "The lethal trifecta makes agents bridging conduits for exfiltration."
 
 ## Relations
 

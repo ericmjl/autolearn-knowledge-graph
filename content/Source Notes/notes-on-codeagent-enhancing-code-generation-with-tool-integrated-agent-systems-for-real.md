@@ -25,3 +25,11 @@ The source introduces CodeAgent, an LLM-based agent framework for real-world rep
 - **CodeAgent improves performance substantially.** On CodeAgentBench, CodeAgent enhances LLM performance significantly, with improvements ranging from 18.1% to 250%.
 - **CodeAgent generalizes beyond the benchmark.** Further tests on HumanEval confirm CodeAgent's adaptability and efficacy across various code generation tasks.
 - **CodeAgent beats commercial coding products.** CodeAgent outperforms commercial products like GitHub Copilot, showcasing superior accuracy and efficiency.
+
+## Entities mentioned
+
+- [[Entities/Concept/repo-level-coding|repo-level coding]] (Concept)
+- [[Entities/Tool/github-copilot|GitHub Copilot]] (Tool)
+- [[Entities/Dataset/codeagentbench|CodeAgentBench]] (Dataset)
+- [[Entities/Dataset/humaneval|HumanEval]] (Dataset)
+- [[Entities/Paper/codeagent|CodeAgent]] (Paper)

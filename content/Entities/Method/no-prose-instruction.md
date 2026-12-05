@@ -2,6 +2,8 @@
 title: "no-prose instruction"
 ---
 
+A no-prose instruction is an instruction used with binary criteria to keep LLM judge output parseable.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "runner"
 ---
 
+A runner is a short-lived execution environment that pulls a job, creates a unique namespace, executes the plan with kubectl and tofu, and deletes the namespace even if the job fails.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

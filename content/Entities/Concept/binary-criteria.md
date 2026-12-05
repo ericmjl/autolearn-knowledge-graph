@@ -2,6 +2,8 @@
 title: "binary criteria"
 ---
 
+Binary criteria are yes/no evaluation judgments used instead of holistic or ordinal rubric scales to make grading more consistent.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

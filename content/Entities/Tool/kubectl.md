@@ -2,6 +2,8 @@
 title: "kubectl"
 ---
 
+kubectl is a tool used to execute a plan together with tofu.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

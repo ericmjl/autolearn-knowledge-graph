@@ -2,7 +2,7 @@
 title: "Self-preference"
 ---
 
-Self-preference is a judge bias in which a model favors its own outputs regardless of quality.
+Self-preference is a judge bias in which a model favors its own outputs or drafts regardless of quality, often because it recognizes its own formatting and phrasing.
 
 **Type:** Concept  
 **Mentioned in:** 6 notes
@@ -19,6 +19,7 @@ Self-preference is a judge bias in which a model favors its own outputs regardle
 ## Relations
 
 - evaluated on [[Entities/Dataset/gsm8k|GSM8K]] — "On GSM8K and QuALITY, self-preference FPR gap increases with easier questions" ([[Source Notes/notes-on-can-we-trust-llm-judges-a-study-of-capability-dependent-biases-and-multi-judge-ensemble|Notes on: Can We Trust LLM Judges: A Study of Capability-Dependent Biases and Multi-Judge Ensemble for Bias Calibration]])
+- measured by [[Entities/Metric/fpr|FPR]] — "self-preference FPR gap increases with easier questions" ([[Source Notes/notes-on-can-we-trust-llm-judges-a-study-of-capability-dependent-biases-and-multi-judge-ensemble|Notes on: Can We Trust LLM Judges: A Study of Capability-Dependent Biases and Multi-Judge Ensemble for Bias Calibration]])
 - improved on by [[Entities/Method/structured-multi-dimensional-forced-choice-evaluation|Structured multi-dimensional forced-choice evaluation]] — "Structured multi-dimensional forced-choice evaluation reduces self-preference by 31.5% on average" ([[Evergreen Notes/calibrated-judges-not-trusted-ones-keep-evaluation-honest|Judges need calibration against human labels and re-calibration after upgrades]])
 - improved on by [[Entities/Method/structured-multi-dimensional-forced-choice-evaluation|Structured multi-dimensional forced-choice evaluation]] — "Structured multi-dimensional forced-choice evaluation reduces self-preference bias by about 31.5% on average" ([[Evergreen Notes/faithfulness-judges-inflate-familiar-outputs-regardless-of-which-model-wrote-them|Faithfulness judges inflate familiar outputs regardless of which model wrote them]])
 

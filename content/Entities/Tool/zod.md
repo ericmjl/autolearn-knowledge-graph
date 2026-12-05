@@ -2,6 +2,8 @@
 title: "Zod"
 ---
 
+Zod is a schema validation tool used by the AI Agent Gateway to validate schema.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

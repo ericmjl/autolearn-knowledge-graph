@@ -25,3 +25,7 @@ Pydantic AI documents compaction, the step that keeps a long conversation's hist
 - **Client-submitted items are ignored when server-side history is present.** If a run also receives its own server-side history as message_history, client-submitted compaction items are ignored instead, because a compaction item marks a boundary before which nothing is sent to the model, and honoring one would let a client hide the server's own stored history and substitute its summary.
 - **Opaque compaction state is uninspectable and replayable.** A client can replay any compaction item the server's provider account has ever produced, opaque encrypted state on OpenAI or a plaintext summary on Anthropic, with the difference that the server cannot inspect what an opaque item contains.
 - **Harness offers cheap-to-expensive compaction strategies.** Pydantic AI Harness packages mostly zero-LLM strategies (sliding-window trimming, clearing old tool results, deduplicating repeated file reads, clamping oversized message parts) plus LLM summarization, with a TieredCompaction orchestrator that escalates only as far as needed to fit the target.
+
+## Entities mentioned
+
+- [[Entities/Method/compaction|Compaction]] (Method)

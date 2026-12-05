@@ -28,6 +28,13 @@ According to the article, debate-style multi-agent systems are two different mac
 ## Entities mentioned
 
 - [[Entities/Concept/chain-of-thought-2|chain of thought]] (Concept)
+- [[Entities/Concept/contested-factual-domains|Contested factual domains]] (Concept)
+- [[Entities/Concept/human-expert-consensus|Human expert consensus]] (Concept)
+- [[Entities/Concept/structured-friction|Structured friction]] (Concept)
+- [[Entities/Concept/verifiable-tasks|Verifiable tasks]] (Concept)
+- [[Entities/Method/debate-style-multi-agent-systems|Debate-style multi-agent systems]] (Method)
 - [[Entities/Method/devil-s-advocate-roles|devil's-advocate roles]] (Method)
+- [[Entities/Method/dung-style-formal-argumentation|Dung-style formal argumentation]] (Method)
 - [[Entities/Method/rlhf|RLHF]] (Method)
+- [[Entities/Method/rotating-leader-follower-roles|Rotating leader-follower roles]] (Method)
 - [[Entities/Tool/mistral-7b|Mistral-7B]] (Tool)

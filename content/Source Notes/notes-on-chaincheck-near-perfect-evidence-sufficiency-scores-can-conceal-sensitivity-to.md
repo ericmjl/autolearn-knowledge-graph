@@ -25,3 +25,17 @@ ChainCheck is an evaluation-validity audit for evidence-sufficiency benchmarks. 
 - **An independent HotpotQA set shows neither pre-specified pattern replicating.** On 2,276 pairs from the HotpotQA training split (one pair per document group, K_eff = 2,276, the only set allowing a decisive clustered verdict), the H1-type pattern holds for 5 of the 6 trained systems (M1 is not edit-dominated) and the H2-type pattern fails for the reference judge (selectivity lower bound -0.007). The MuSiQue and 2Wiki passes of H2 therefore do not transfer to an independent sample.
 - **Judge scores depend on batch layout.** Records are sorted by length and packed into batches of at most 8,192 tokens. Adding new records changed old record batching: on the 8,856 affected records, 82.7% of scores are bit-identical, the A>D outcome flips in 17 of 2,214 pairs (0.77%), all with score gaps below 10^-3, and one record moves by 0.992. Gemma-4-31B-it failed the reproducibility gate (minimum Spearman 0.990383), so scores are reproducible under fixed layouts, not invariant to batching.
 - **Document dependence limits informative intervals.** Records share documents: the MuSiQue confirmation records form 52 document groups (220 records, K_eff = 18.22, largest-group rule) and 2Wiki records form 30 groups (436 records, largest group 76.1%). Neither dataset yields an informative clustered interval; 2Wiki has fewer than two effective groups in every slice, so rankings and verdicts rest on point estimates, not general confirmation.
+
+## Entities mentioned
+
+- [[Entities/Method/ab3|AB3]] (Method)
+- [[Entities/Method/chaincheck|ChainCheck]] (Method)
+- [[Entities/Tool/gemma-4-31b-it|Gemma-4-31B-it]] (Tool)
+- [[Entities/Dataset/2wikimultihopqa|2WikiMultiHopQA]] (Dataset)
+- [[Entities/Dataset/hotpotqa|HotpotQA]] (Dataset)
+- [[Entities/Dataset/musique|MuSiQue]] (Dataset)
+- [[Entities/Metric/auroc|AUROC]] (Metric)
+- [[Entities/Metric/chain-effect|chain effect]] (Metric)
+- [[Entities/Metric/cs4|CS4]] (Metric)
+- [[Entities/Metric/edit-effect|edit effect]] (Metric)
+- [[Entities/Metric/spearman|Spearman]] (Metric)

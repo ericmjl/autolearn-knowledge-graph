@@ -22,3 +22,17 @@ MIT Media Lab (Park et al., 2026, Nature Machine Intelligence) reports a control
 - **Baseline-scaled error amplification survives cluster-robust inference.** A second effect, baseline-scaled error amplification, survives cluster-robust inference (P_robust = 0.030) and supports the failure-mode taxonomy.
 - **Predictive model selects the best architecture in 87% of held-out configurations.** The fitted model achieves cross-validated R2 = 0.373 (0.413 with a task-grounded capability metric) and selects the best architecture in 87% of held-out configurations.
 - **Coordination benefit is architecture-task aligned, not universal.** Across 260 configurations spanning six benchmarks, five architectures and three LLM families, the results provide a quantitative framework for within-domain architecture selection and for estimating when multi-agent coordination is likely to improve performance or add overhead.
+
+## Entities mentioned
+
+- [[Entities/Concept/baseline-scaled-error-amplification|baseline-scaled error amplification]] (Concept)
+- [[Entities/Concept/capability-saturation-threshold|capability-saturation threshold]] (Concept)
+- [[Entities/Concept/multi-agent-coordination|multi-agent coordination]] (Concept)
+- [[Entities/Concept/single-agent-baseline-performance|single-agent baseline performance]] (Concept)
+- [[Entities/Method/cluster-robust-inference|cluster-robust inference]] (Method)
+- [[Entities/Method/fitted-model|fitted model]] (Method)
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)
+- [[Entities/Dataset/terminal-bench|Terminal-Bench]] (Dataset)
+- [[Entities/Metric/r2|R2]] (Metric)
+- [[Entities/Paper/capable-language-models-can-outgrow-the-benefits-of-collaboration|Capable language models can outgrow the benefits of collaboration]] (Paper)
+- [[Entities/Organization/mit-media-lab|MIT Media Lab]] (Organization)

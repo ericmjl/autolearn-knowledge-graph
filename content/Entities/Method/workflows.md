@@ -2,7 +2,7 @@
 title: "workflows"
 ---
 
-Workflows encode fixed paths in code, while agents are handed a target and left to choose how to reach it.
+Workflows are predefined code paths that encode fixed sequences, unlike agents that are handed a target and choose how to reach it.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

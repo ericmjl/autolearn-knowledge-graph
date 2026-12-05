@@ -2,6 +2,8 @@
 title: "RBAC"
 ---
 
+RBAC is a declarative authorization rule in policy-as-code gateway checks, restricting what agents or bots can access.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

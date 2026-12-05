@@ -2,6 +2,8 @@
 title: "characterization tests"
 ---
 
+Characterization tests pin today's behavior, including ugly parts, before agents improve it, so the behavior the business runs on is recorded first.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

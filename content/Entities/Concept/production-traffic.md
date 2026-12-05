@@ -2,7 +2,7 @@
 title: "production traffic"
 ---
 
-Production traffic is the real inputs users actually send, used to build golden sets checked before every deploy.
+Production traffic is the real traffic a product actually serves, sampled and used to build golden eval datasets paired with expected outputs.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

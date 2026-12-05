@@ -2,6 +2,8 @@
 title: "SLOs"
 ---
 
+SLOs are hard service-level objectives set by the architecture for latency, denied actions, sandbox teardown and audit-log availability; when they degrade, automation must pause.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

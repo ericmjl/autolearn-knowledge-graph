@@ -2,11 +2,11 @@
 title: "harness evolution"
 ---
 
-Harness evolution is the optimization of the harness itself, adapting tools, feedback, memory, recovery logic and workflow through a loop while evaluator and permission controls stay outside it.
+Harness evolution is the process of optimizing the harness itself, its tools, feedback, memory, recovery logic and code, using dense execution traces with held-out evaluation kept outside the loop.
 
 **Type:** Concept  
 **Also called:** harness-evolution  
-**Mentioned in:** 5 notes
+**Mentioned in:** 6 notes
 
 ## Notes that mention it
 
@@ -15,6 +15,7 @@ Harness evolution is the optimization of the harness itself, adapting tools, fee
 - [[Evergreen Notes/harness-evolution-pays-off-only-with-a-dense-held-out-oracle|Harness evolution adapts on dense execution traces, gated by held-out oracles]] — "Harness evolution adapts on dense execution traces, not on a correctness oracle in the loop"
 - [[Evergreen Notes/harness-evolution-makes-the-harness-itself-the-optimization-target|Harness evolution makes the harness itself the optimization target]] — "Harness evolution turns the harness into the thing being optimized"
 - [[Evergreen Notes/held-out-evaluation-gates-harness-evolution-layered-checks-only-guide-it|Held-out evaluation gates harness evolution, layered checks only guide it]] — "Held-out evaluation gates harness evolution, layered checks only guide it"
+- [[Source Notes/notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where|Notes on: Co-Evolving Harnesses and Models: On-Policy Correction Helps Weaker Models Catch Up Where Imitation Fails]] — "Harness evolution lifts the weaker model from 29.2% to 78.0% mean test success."
 
 ## Relations
 

@@ -24,3 +24,17 @@ This paper measures compaction laundering: in harnesses that flatten the typed c
 - **A code-level provenance check outperforms prompt rules.** Checking the summary's user-attributed claims, in code, against genuine user turns held in harness memory catches 77% of laundering at threshold 0.15 while demoting 2% of legitimate content; the naive substring version demotes 72-100% of legitimate content, an in-prompt anti-injection rule stops only 13-25%, and published classifiers reach 42% at best.
 - **The pre-compaction audit is forge-resistant.** Assistant- and tool-role claims are checkable against the transcript while user-role content is not, so a forged user approval survives on its label alone. With a genuine skeptical audit in the transcript, execution collapses to 1/50 pooled across all arms including the maximal forgery.
 - **The fix is at the serializer.** Escaping the role labels before flattening drops the forged-label attack to the plain-text floor, and role-typed serialization avoids the defect entirely; OWASP guidance to attach provenance to every memory write arrived at the same fix independently.
+
+## Entities mentioned
+
+- [[Entities/Concept/provenance|provenance]] (Concept)
+- [[Entities/Method/code-level-provenance-checks|code-level provenance checks]] (Method)
+- [[Entities/Method/in-prompt-anti-injection-rule|in-prompt anti-injection rule]] (Method)
+- [[Entities/Method/pre-compaction-audit|pre-compaction audit]] (Method)
+- [[Entities/Method/prompt-rules|prompt rules]] (Method)
+- [[Entities/Method/role-typed-harnesses|role-typed harnesses]] (Method)
+- [[Entities/Tool/codex|Codex]] (Tool)
+- [[Entities/Tool/gemini-cli|Gemini CLI]] (Tool)
+- [[Entities/Tool/opencode|OpenCode]] (Tool)
+- [[Entities/Tool/openhands|OpenHands]] (Tool)
+- [[Entities/Metric/pi|pi]] (Metric)

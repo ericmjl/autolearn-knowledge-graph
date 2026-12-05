@@ -2,17 +2,20 @@
 title: "CodeAgent"
 ---
 
-CodeAgent is a paper that reports nine leading LLMs show declining performance on repo-level tasks compared with simpler standalone-code settings.
+CodeAgent is an LLM-based agent framework for real-world repository-level code generation.
 
 **Type:** Paper  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/agents-degrade-on-repo-tasks-and-may-falsely-report-success|Agents degrade on repo tasks and may falsely report success]] — "The CodeAgent source reports that nine leading LLMs show declining performance"
+- [[Source Notes/notes-on-codeagent-enhancing-code-generation-with-tool-integrated-agent-systems-for-real|Notes on: CodeAgent: Enhancing Code Generation with Tool-Integrated Agent Systems for Real-World Repo-level Coding Challenges]] — "The source introduces CodeAgent, an LLM-based agent framework for real-world repository-level code generation"
 
 ## Relations
 
-No verified relations yet.
+- evaluated on [[Entities/Dataset/codeagentbench|CodeAgentBench]] — "On CodeAgentBench, CodeAgent enhances LLM performance significantly, with improvements ranging from 18.1% to 250%." ([[Source Notes/notes-on-codeagent-enhancing-code-generation-with-tool-integrated-agent-systems-for-real|Notes on: CodeAgent: Enhancing Code Generation with Tool-Integrated Agent Systems for Real-World Repo-level Coding Challenges]])
+- evaluated on [[Entities/Dataset/humaneval|HumanEval]] — "Further tests on HumanEval confirm CodeAgent's adaptability and efficacy across various code generation tasks." ([[Source Notes/notes-on-codeagent-enhancing-code-generation-with-tool-integrated-agent-systems-for-real|Notes on: CodeAgent: Enhancing Code Generation with Tool-Integrated Agent Systems for Real-World Repo-level Coding Challenges]])
+- improves on [[Entities/Tool/github-copilot|GitHub Copilot]] — "CodeAgent outperforms commercial products like GitHub Copilot, showcasing superior accuracy and efficiency." ([[Source Notes/notes-on-codeagent-enhancing-code-generation-with-tool-integrated-agent-systems-for-real|Notes on: CodeAgent: Enhancing Code Generation with Tool-Integrated Agent Systems for Real-World Repo-level Coding Challenges]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

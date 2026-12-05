@@ -5,7 +5,7 @@ title: "Compaction"
 Compaction is a method agent systems use when they run low on tokens in their context window: the agent summarizes prior work and keeps going with more headroom, optimizing for task continuity while preserving only a small fraction of the replaced window.
 
 **Type:** Method  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -13,6 +13,7 @@ Compaction is a method agent systems use when they run low on tokens in their co
 - [[Evergreen Notes/compaction-erases-in-context-constraints-pinning-restores-them|Compaction erases in-context constraints; pinning restores them]] — "Compaction optimizes for task continuity"
 - [[Evergreen Notes/compaction-summaries-recycle-instructions-into-trusted-state|Compaction summaries recycle instructions into trusted state]] — "The mechanism is that compaction is the process agent systems use when they run low on tokens in their context window."
 - [[Evergreen Notes/in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions|In-window tails keep precision; artifacts carry the commitment across sessions]] — "the median compaction preserves only 0.8% of the window it replaces"
+- [[Source Notes/notes-on-compaction|Notes on: Compaction]] — "**Compaction keeps history inside the context window.**"
 
 ## Relations
 

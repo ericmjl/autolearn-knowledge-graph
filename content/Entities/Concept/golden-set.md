@@ -2,7 +2,7 @@
 title: "golden set"
 ---
 
-A golden set is a curated collection of real production inputs paired with reviewed expected outputs, versioned and run before deploys, used as the absolute reference when other metrics drift.
+A golden set is a curated, versioned collection of cases, such as real production inputs with reviewed expected outputs or human-adjudicated cases, used as a fixed reference for regression checks, calibration and deploy gates.
 
 **Type:** Concept  
 **Also called:** Golden sets, golden-set  

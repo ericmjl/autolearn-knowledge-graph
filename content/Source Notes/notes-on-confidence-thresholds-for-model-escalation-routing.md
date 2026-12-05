@@ -25,3 +25,9 @@ OpenRouter's guide on confidence-based escalation for model routing: a cheap mod
 - **Strict-mode enforcement and structured output support vary by provider endpoint.** strict: true asks providers with native strict mode to enforce the schema exactly, but some treat the schema as a strong hint, so validate the parsed JSON. Support is per endpoint rather than per model, so filter models to those with at least one supporting endpoint and set require_parameters: true so unsupporting endpoints are not chosen.
 - **Pick a routing pattern that records the data needed for re-tuning.** Either wrap the cheap call and same-function retry in one function so the policy lives in one place, or run a separate first pass that logs the cheap answer and score so the escalation rate and score-error alignment can be re-measured later. Fallbacks fire on errors, not on low confidence, so the two mechanisms are distinct but compose.
 - **Log the score distribution, escalation rate, and error rate on non-escalated answers, and re-tune on every change.** A threshold that fits at launch stops fitting when models or traffic change; swapping the cheap model or escalation target changes the score distribution, and shifting traffic moves the error bands. Logs from day one are the data for the Step 2 recalibration, and nothing raises an error when the cutoff stops working.
+
+## Entities mentioned
+
+- [[Entities/Tool/openrouter|OpenRouter]] (Tool)
+- [[Entities/Metric/error-rate|Error rate]] (Metric)
+- [[Entities/Metric/escalation-rate|escalation rate]] (Metric)

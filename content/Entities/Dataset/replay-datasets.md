@@ -2,7 +2,10 @@
 title: "replay datasets"
 ---
 
+Replay datasets are datasets of validated tool answers frozen for the agent to see during the gate, used to test tools before the agent is involved.
+
 **Type:** Dataset  
+**Also called:** replay dataset  
 **Mentioned in:** 2 notes
 
 ## Notes that mention it

@@ -5,7 +5,7 @@ title: "HotpotQA"
 HotpotQA is a multi-hop question-answering dataset used to evaluate retrieval, verification, and reasoning systems.
 
 **Type:** Dataset  
-**Mentioned in:** 6 notes
+**Mentioned in:** 7 notes
 
 ## Notes that mention it
 
@@ -15,6 +15,7 @@ HotpotQA is a multi-hop question-answering dataset used to evaluate retrieval, v
 - [[Evergreen Notes/grounding-cannot-defend-against-poisoned-evidence-built-like-chains|Grounding cannot defend against poisoned evidence built like chains]] — "one poisoned document achieves an average attack success rate of 87.0% on HotpotQA"
 - [[Evergreen Notes/interleaved-reasoning-and-acting-ground-steps-in-external-sources|Interleaved reasoning and acting ground steps in external sources]] — "on HotpotQA and Fever"
 - [[Source Notes/notes-on-agentv-rl-scaling-reward-modeling-with-agentic-verifier|Notes on: AgentV-RL: Scaling Reward Modeling with Agentic Verifier]] — "and HotpotQA (multi-hop QA, grounded by web retrieval), achieving superior performance on both."
+- [[Source Notes/notes-on-chaincheck-near-perfect-evidence-sufficiency-scores-can-conceal-sensitivity-to|Notes on: ChainCheck: Near-Perfect Evidence-Sufficiency Scores Can Conceal Sensitivity to Construction Artifacts Paired Conditional Contrasts that Expose an Evaluation Confound]] — "on 2,214 HotpotQA pairs, a language-model scorer that never reads the chain reaches a nominal AUC of 0.997"
 
 ## Relations
 

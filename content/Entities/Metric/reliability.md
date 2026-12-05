@@ -2,7 +2,7 @@
 title: "Reliability"
 ---
 
-Reliability is a measure of long-horizon LLM agent performance that diverges from capability (pass@1) as task duration increases, measured with pass^k.
+Reliability is a measure of how consistently an agent succeeds, especially as task duration increases, and is measured with pass^k.
 
 **Type:** Metric  
 **Mentioned in:** 3 notes

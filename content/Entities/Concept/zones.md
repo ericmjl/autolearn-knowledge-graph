@@ -2,6 +2,8 @@
 title: "zones"
 ---
 
+Zones are green/yellow/red classifications of code areas drawn by blast radius and test quality.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

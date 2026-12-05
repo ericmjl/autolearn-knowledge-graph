@@ -2,6 +2,8 @@
 title: "production model"
 ---
 
+A production model is the current model run against an evaluation set to sort failures.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

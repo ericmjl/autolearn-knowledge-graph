@@ -5,7 +5,7 @@ title: "pass@1"
 pass@1 is a reliability metric for agents, measuring whether a task succeeds on a single attempt; it drops as task duration grows and is affected by prompts, tools and fine-tuning.
 
 **Type:** Concept  
-**Mentioned in:** 6 notes
+**Mentioned in:** 7 notes
 
 ## Notes that mention it
 
@@ -15,6 +15,7 @@ pass@1 is a reliability metric for agents, measuring whether a task succeeds on 
 - [[Evergreen Notes/harness-evolution-pays-off-only-with-a-dense-held-out-oracle|Harness evolution adapts on dense execution traces, gated by held-out oracles]] — "automatic harness evolution loses to simple test-time scaling under a matched budget (67.4 pass@1"
 - [[Source Notes/notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity|Notes on: Agents Explore but Agents Ignore: LLMs Lack Environmental Curiosity]] — "exploration-oriented prompts (+2.57% average pass@1 on the original benchmarks)"
 - [[Source Notes/notes-on-beyond-pass-1-a-reliability-science-framework-for-long-horizon-llm-agents|Notes on: Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents]] — "Aggregate pass@1 drops from 76.3% (short) to 52.1% (very-long)"
+- [[Source Notes/notes-on-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks|Notes on: Claw-SWE-Bench: A Benchmark for Evaluating OpenClaw-style Agent Harnesses on Coding Tasks]] — "Harness choice swings Pass@1 by as much as 24.3 pp at fixed model."
 
 ## Relations
 

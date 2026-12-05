@@ -2,6 +2,8 @@
 title: "paired judge-prompt comparisons"
 ---
 
+Paired judge-prompt comparisons are comparisons of judge prompts on the same traces, tested with McNemar's test by looking at discordant pairs.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

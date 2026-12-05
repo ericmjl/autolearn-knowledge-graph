@@ -2,6 +2,8 @@
 title: "mean held-out lift"
 ---
 
+Mean held-out lift is a metric reported in the evaluation protocol for LLM tool agents, with values reported in percentage points.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

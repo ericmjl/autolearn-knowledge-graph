@@ -2,7 +2,7 @@
 title: "kappa"
 ---
 
-Kappa is a chance-corrected inter-annotator agreement statistic used to judge judge reliability and selection.
+Kappa is a chance-corrected agreement measure used to judge inter-annotator and judge reliability, with thresholds such as 0.70 and 0.80.
 
 **Type:** Method  
 **Mentioned in:** 4 notes

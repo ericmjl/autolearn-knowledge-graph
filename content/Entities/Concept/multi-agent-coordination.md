@@ -2,19 +2,22 @@
 title: "multi-agent coordination"
 ---
 
-Multi-agent coordination is the use of multiple agents together; it helps parallelizable work, degrades sequential tasks, and real gains survive only with equal compute and scaffold accounting.
+Multi-agent coordination is the coordination of multiple agents; it helps parallelizable work but degrades sequential tasks, and its gains depend on equal-compute baselines and task structure.
 
 **Type:** Concept  
-**Mentioned in:** 3 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/budget-matched-baselines-and-scaffold-accounting-separate-coordination-gains-from|Budget-matched baselines and scaffold accounting separate coordination gains from sampling effects]] — "Real gains from multi-agent coordination survive only when the baseline receives equal compute"
 - [[Evergreen Notes/checkable-goals-replace-imperative-steps-for-agents|Checkable goals replace imperative steps for agents]] — "a Google Research controlled evaluation of 180 agent configurations found multi-agent coordination helps parallelizable work and degrades sequential tasks"
 - [[Source Notes/notes-on-ai-agent-goals-how-to-define-and-test-success|Notes on: AI Agent Goals: How to Define and Test Success]] — "multi-agent coordination helped parallelizable work and degraded sequential tasks"
+- [[Source Notes/notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab|Notes on: Capable language models can outgrow the benefits of collaboration – MIT Media Lab]] — "the effect of multi-agent coordination on performance"
 
 ## Relations
 
 - contrasts with [[Entities/Concept/greedy-pass|greedy pass]] — "Real gains from multi-agent coordination survive only when the baseline receives equal compute and the scaffold tax is accounted for, not when the system is judged against a single greedy pass" ([[Evergreen Notes/budget-matched-baselines-and-scaffold-accounting-separate-coordination-gains-from|Budget-matched baselines and scaffold accounting separate coordination gains from sampling effects]])
+- evaluated on [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] — "the threshold correctly predicts the effect of multi-agent coordination on performance in 94% of validation configurations on SWE-bench Verified and Terminal-Bench." ([[Source Notes/notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab|Notes on: Capable language models can outgrow the benefits of collaboration – MIT Media Lab]])
+- evaluated on [[Entities/Dataset/terminal-bench|Terminal-Bench]] — "the threshold correctly predicts the effect of multi-agent coordination on performance in 94% of validation configurations on SWE-bench Verified and Terminal-Bench." ([[Source Notes/notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab|Notes on: Capable language models can outgrow the benefits of collaboration – MIT Media Lab]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

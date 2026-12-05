@@ -2,6 +2,8 @@
 title: "migration"
 ---
 
+A migration is a change from an old dependency or approach to a replacement; it is complete only when the old dependency is removed, and half-finished migrations confuse agents.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

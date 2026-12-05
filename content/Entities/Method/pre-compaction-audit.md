@@ -5,11 +5,12 @@ title: "pre-compaction audit"
 A pre-compaction audit is a code-level provenance check that gates summaries before compaction, keeping roles typed and checking assistant- and tool-role claims against the transcript.
 
 **Type:** Method  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/code-level-provenance-checks-catch-laundered-compaction-summaries|Code-level provenance checks catch laundered compaction summaries]] — "A pre-compaction audit is itself forge-resistant, because assistant- and tool-role claims are checkable against the transcript while user-role claims are not"
+- [[Source Notes/notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents|Notes on: Compaction Laundering: Provenance Destruction in Context-Compacting Coding Agents]] — "The pre-compaction audit is forge-resistant."
 
 ## Relations
 

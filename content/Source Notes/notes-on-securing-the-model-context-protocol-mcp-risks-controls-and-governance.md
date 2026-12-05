@@ -25,3 +25,18 @@ The authors make the case that the Model Context Protocol shifts integrations fr
 - **The proposed control set spans five categories.** Per-user OAuth 2.1 with RBAC, end-to-end provenance tracking (hash-chained, cryptographically attested logs), containerized sandboxing with input/output filtering, inline DLP, and centralized governance with private registries that only admit version-pinned, vetted servers.
 - **A gateway architecture interposes a single enforcement point between agents and MCP servers.** All MCP protocol traffic flows through the gateway, which applies all five control categories; trade-offs include extra latency, operational complexity, and a single-point-of-failure risk that requires redundancy and fail-closed semantics.
 - **The lethal trifecta makes agents bridging conduits for exfiltration.** Private data access, exposure to untrusted content, and external communication capability together let an adversary manipulate the agent into leaking private data across systems the attacker cannot reach directly.
+
+## Entities mentioned
+
+- [[Entities/Concept/centralized-governance|centralized governance]] (Concept)
+- [[Entities/Concept/gateway|gateway]] (Concept)
+- [[Entities/Concept/lethal-trifecta|lethal trifecta]] (Concept)
+- [[Entities/Concept/rugpulls|rugpulls]] (Concept)
+- [[Entities/Concept/static-developer-controlled-api-calls|static, developer-controlled API calls]] (Concept)
+- [[Entities/Method/containerized-sandboxing|containerized sandboxing]] (Method)
+- [[Entities/Method/oauth|OAuth]] (Method)
+- [[Entities/Method/provenance-tracking|provenance tracking]] (Method)
+- [[Entities/Tool/dlp|DLP]] (Tool)
+- [[Entities/Tool/github-s-mcp-server|GitHub's MCP server]] (Tool)
+- [[Entities/Tool/model-context-protocol|Model Context Protocol]] (Tool)
+- [[Entities/Tool/private-registries|private registries]] (Tool)

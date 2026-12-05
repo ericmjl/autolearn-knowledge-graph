@@ -2,9 +2,9 @@
 title: "Person entities"
 ---
 
-17 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
+18 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
-- [[Entities/Person/addy-osmani|Addy Osmani]] (4)
+- [[Entities/Person/addy-osmani|Addy Osmani]] (4): Addy Osmani is a practitioner who argues that coding agents need plans, specs, context, and verification rather than blind trust.
 - [[Entities/Person/karpathy|Karpathy]] (3)
 - [[Entities/Person/lars-faye|Lars Faye]] (3): Lars Faye is the author of "Agentic Coding is a Trap," arguing that agentic coding erodes coding and debugging skills and weakens supervision, especially for juniors.
 - [[Entities/Person/faye|Faye]] (2)
@@ -21,3 +21,4 @@ title: "Person entities"
 - [[Entities/Person/tian-pan|Tian Pan]] (1)
 - [[Entities/Person/tianpan|Tianpan]] (1)
 - [[Entities/Person/wang|Wang]] (1)
+- [[Entities/Person/wei|Wei]] (1)

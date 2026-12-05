@@ -2,6 +2,8 @@
 title: "Mistral-7B"
 ---
 
+Mistral-7B is a model that reached 76.7% ambiguity detection when used in rotating leader-follower roles.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

@@ -2,6 +2,8 @@
 title: "McNemar's test"
 ---
 
+McNemar's test is a paired comparison method that looks only at discordant pairs and tests whether the split between the two kinds of disagreement is significant.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

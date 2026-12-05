@@ -2,6 +2,8 @@
 title: "Golden Eval Dataset"
 ---
 
+A Golden Eval Dataset is a set of reviewed production inputs paired with expected outputs, versioned in Git and run on every deploy, used to close the gap between public benchmarks and the traffic a product actually serves.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

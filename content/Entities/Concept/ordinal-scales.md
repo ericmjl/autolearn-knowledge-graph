@@ -2,6 +2,8 @@
 title: "ordinal scales"
 ---
 
+Ordinal scales are multi-level rating scales that can hide agreement problems; they are decomposed into binary criteria for clearer kappa estimates.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

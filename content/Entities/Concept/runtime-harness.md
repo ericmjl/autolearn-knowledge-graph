@@ -2,6 +2,8 @@
 title: "runtime harness"
 ---
 
+A runtime harness is the prompts and tool-boundary middleware edited around a fixed model to improve LLM tool agents without retraining.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

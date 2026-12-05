@@ -2,6 +2,8 @@
 title: "PRISM"
 ---
 
+PRISM is an optimizer that clusters failures and routes repairs to prompt, middleware, or joint edit surfaces under a three-pattern middleware vocabulary.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

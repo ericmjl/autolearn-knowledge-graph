@@ -2,7 +2,7 @@
 title: "augmented LLM"
 ---
 
-An augmented LLM is an LLM enhanced with retrieval, tools, and memory, used as a foundational building block that can be wired into open-ended tasks.
+An augmented LLM is an LLM enhanced with retrieval, tools, and memory, used as the foundational building block for tailored capabilities and open-ended tasks.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

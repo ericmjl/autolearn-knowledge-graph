@@ -2,6 +2,8 @@
 title: "optimizer-agnostic evaluation protocol"
 ---
 
+An optimizer-agnostic evaluation protocol is a way to evaluate LLM tool-agent harness edits without retraining, using repair/gate/scorecard splits and reporting lift, repeatability, cost and RelLift95.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 
