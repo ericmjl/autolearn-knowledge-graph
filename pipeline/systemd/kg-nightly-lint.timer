@@ -1,0 +1,10 @@
+[Unit]
+Description=Nightly knowledge-wiki lint at 03:30 local (ET)
+
+[Timer]
+OnCalendar=*-*-* 03:30:00
+Persistent=false
+AccuracySec=1min
+
+[Install]
+WantedBy=timers.target

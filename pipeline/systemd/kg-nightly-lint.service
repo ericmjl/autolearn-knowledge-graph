@@ -1,0 +1,9 @@
+[Unit]
+Description=Knowledge wiki nightly lint (apply quote-checked marks; never delete)
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/autolearn-knowledge-graph/pipeline/lint_job.sh
+Nice=10
+TimeoutStartSec=1500

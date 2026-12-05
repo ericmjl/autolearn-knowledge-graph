@@ -24,7 +24,7 @@ Every model call goes to Inkling 2 Mini (`inkling-2-mini`), served locally with 
 - **Entities, definitions and lint.** The entity extractor, the definition writer and the nightly lint call the same model directly, without opencode.
 - **llamabot is storage only.** [llamabot](https://github.com/ericmjl/llamabot) (`llamabot[graph]==0.19.21`) provides the LanceDB doc store behind hybrid search and the Ladybug graph store. It doesn't write notes and doesn't call a model to build the graph.
 
-The pipeline, the working wiki and the graph stores live in a separate private repo on that machine. This repo holds only the published site, so the commands below show how the pipeline works rather than something you can run from a clone.
+The code is in [`pipeline/`](pipeline/). See [How the loop is implemented](#how-the-loop-is-implemented) for a tour.
 
 ## Hybrid search
 
@@ -64,7 +64,7 @@ Only definitions that pass all three steps are shown, so some entity pages have 
 
 **Merges.** Only plural/singular variants and exact acronym expansions are merged automatically, such as "LLM judge" and "LLM judges". Other similar names wait for Eric to review them. He either merges a pair, keeping the more specific name ("SWE-Bench Verified" over "SWE-Bench"), or marks it as distinct ("GPT-4" and "GPT-5"), so that the pair is never merged or proposed again.
 
-**Querying.** The entity graph can be queried with Cypher on the private machine. Two examples:
+**Querying.** The entity graph is a Ladybug store that you query with Cypher through `python -m kgindex.entities cypher "<query>"`. Two examples:
 
 Notes that mention an entity:
 
@@ -106,9 +106,25 @@ content/Raw Sources/        the archived plain text of each source, with credits
 site/                       Quartz v4.5.2 config, layout, theme and build check
 scripts/sync_content.py     copies the published folders out of the wiki
 scripts/entity_pages.py     builds the entity pages and the Entities index
+scripts/sync_pipeline.py    copies the allowlisted pipeline code into pipeline/
+pipeline/                   the code that runs the loop (see below)
 ```
 
-`content/` is generated, so please don't edit it by hand. The working wiki, with its pipeline, archive and scratch files, stays on the GB10.
+`content/` and `pipeline/` are generated, so please don't edit them by hand. The working wiki, with its caches, logs and scratch files, stays on the machine that runs the loop. This repo gets the published notes and a sanitized copy of the code.
+
+## How the loop is implemented
+
+The code that runs the loop is in [`pipeline/`](pipeline/). It is a snapshot, refreshed every hour: `scripts/sync_pipeline.py` copies only the files in [`scripts/pipeline_allowlist.txt`](scripts/pipeline_allowlist.txt), replaces home paths and email addresses with generic ones, and scans the result for credentials, host names and private addresses. If the scan finds anything, it skips the code copy and the notes still publish. The code expects a working wiki repo next to it (`evergreen/`, `source-notes/`, `raw/`), so you can read it here, but you can't run it from a clone of this repo alone. [`pipeline/README.md`](pipeline/README.md) lists what it needs: an OpenAI-compatible Inkling endpoint, SearXNG and uv.
+
+One hourly run goes through these files, in order:
+
+1. [`hourly_job.sh`](pipeline/hourly_job.sh) takes a lock, waits until Inkling and web search are up, and starts the agent.
+2. The agent reads [`hourly_prompt.md`](pipeline/hourly_prompt.md) and the rules in [`AGENTS.md`](pipeline/AGENTS.md), searches with [`kg.py`](pipeline/kg.py) and with hybrid search in [`kgindex/`](pipeline/kgindex/), and writes one source note and one evergreen.
+3. `kg.py guard` rejects invented links, near-duplicate notes and edits outside the agent's own notes. [`etl_pipeline.py`](pipeline/etl_pipeline.py) then syncs the notes into the graph data.
+4. [`publish_site.sh`](pipeline/publish_site.sh) copies the published folders into this repo and pushes. [`scripts/sync_content.py`](scripts/sync_content.py) builds the pages and checks them for credentials first.
+5. [`entity_step.sh`](pipeline/entity_step.sh) extracts and verifies entities for the new notes, using [`entities.py`](pipeline/kgindex/kgindex/entities.py) and the schema in [`ENTITY_SCHEMA.md`](pipeline/kgindex/ENTITY_SCHEMA.md), then writes definitions with [`definitions.py`](pipeline/kgindex/kgindex/definitions.py).
+
+Outside the hourly run, [`lint_job.sh`](pipeline/lint_job.sh) and its [systemd units](pipeline/systemd/) run the nightly lint ([`lint.py`](pipeline/kgindex/kgindex/lint.py)). [`style_lint.py`](pipeline/style_lint.py) counts sentences that break the writing rules, and [`style_rewrite.py`](pipeline/style_rewrite.py) rewrote the existing ones.
 
 ## Credit for sources
 

@@ -1,0 +1,11 @@
+[project]
+name = "kg-pipeline"
+version = "0.1.0"
+description = "Agentic Engineering & Data Science Knowledge Graph Pipeline"
+requires-python = ">=3.11"
+dependencies = [
+    "fastembed>=0.9.1",
+    "requests",
+    "trafilatura>=2.3.1",
+    "watchdog>=6.0.0",
+]

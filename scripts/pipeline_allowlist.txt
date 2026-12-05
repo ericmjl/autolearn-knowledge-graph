@@ -1,0 +1,65 @@
+# Files from the private wiki repo that are copied into pipeline/ in this repo, one per line.
+# Format: <path in the wiki repo>            (copied to pipeline/<path without the leading "pipeline/">)
+#         <path in the wiki repo> => <path under pipeline/>
+# Only paths listed here are ever published. A new file in the wiki is NOT published until it is added here.
+# Every file must be tracked in the wiki repo's git. scripts/sync_pipeline.py sanitizes and scans the result.
+
+# Agent instructions and prompts
+pipeline/AGENTS.md
+pipeline/hourly_prompt.md
+
+# Hourly loop, publish, nightly lint
+pipeline/hourly_job.sh
+pipeline/wait_for_ready.sh
+pipeline/entity_step.sh
+pipeline/publish_site.sh
+pipeline/lint_job.sh
+pipeline/systemd/kg-nightly-lint.service
+pipeline/systemd/kg-nightly-lint.timer
+
+# Guard, search, sync and typed-link code
+pipeline/kg.py
+pipeline/kg_lib.py
+pipeline/kg_sync.py
+pipeline/knowledge_ops.py
+pipeline/etl_pipeline.py
+pipeline/themes.json
+
+# Writing style
+pipeline/style_lint.py
+pipeline/style_rewrite.py
+
+# Tests for the code above
+pipeline/tests/test_entities.py
+pipeline/tests/test_typed_links.py
+
+# kgindex: hybrid search, graph, entity layer, definitions, lint
+pipeline/kgindex/.python-version
+pipeline/kgindex/pyproject.toml
+pipeline/kgindex/uv.lock
+pipeline/kgindex/ENTITY_SCHEMA.md
+pipeline/kgindex/LLAMABOT_NOTES.md
+pipeline/kgindex/eval/dup-gate.md
+pipeline/kgindex/eval/model-choice.md
+pipeline/kgindex/eval/dup_pairs_labeled.jsonl
+pipeline/kgindex/kgindex/__init__.py
+pipeline/kgindex/kgindex/__main__.py
+pipeline/kgindex/kgindex/apply_backfill.py
+pipeline/kgindex/kgindex/backfill_links.py
+pipeline/kgindex/kgindex/config.py
+pipeline/kgindex/kgindex/corpus.py
+pipeline/kgindex/kgindex/definitions.py
+pipeline/kgindex/kgindex/entities.py
+pipeline/kgindex/kgindex/evaluate.py
+pipeline/kgindex/kgindex/graph.py
+pipeline/kgindex/kgindex/graph_ladybug.py
+pipeline/kgindex/kgindex/inkling.py
+pipeline/kgindex/kgindex/label.py
+pipeline/kgindex/kgindex/lint.py
+pipeline/kgindex/kgindex/retrieve.py
+pipeline/kgindex/kgindex/store.py
+pipeline/kgindex/tests/test_graph.py
+
+# Repo-root project files
+pyproject.toml => repo-root/pyproject.toml
+uv.lock => repo-root/uv.lock

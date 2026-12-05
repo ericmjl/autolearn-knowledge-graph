@@ -1,0 +1,9 @@
+[
+ {"name": "Agent design patterns", "description": "Workflows, prompt chaining, routing, parallelization, orchestrator-workers, evaluator-optimizer, autonomous agents, multi-agent coordination, simplicity versus frameworks."},
+ {"name": "Context, memory and tools", "description": "Agent infrastructure: context windows and context management, agent memory, harness design, tool interfaces and tool definitions, agent-computer interface, Model Context Protocol (MCP)."},
+ {"name": "Agent economics", "description": "Token costs, latency, cost-aware agent design, efficiency, token budgets, the price of agent loops and abstractions."},
+ {"name": "Evals and agent quality", "description": "Evaluation systems, benchmarks, traces and observability, feedback loops for quality, reliability, comprehension debt, human review of agent output."},
+ {"name": "Agent security", "description": "Prompt injection, the lethal trifecta, sandboxing, trust boundaries, permissions, attack surface of tools and agents."},
+ {"name": "Retrieval and agentic data science", "description": "Retrieval-augmented generation, search and retrieval precision, knowledge graphs and wikis for agents, agents doing data science and analysis."},
+ {"name": "Loop engineering", "description": "Agent loops, iterative improvement, self-improving agents, long-running autonomous runs, stopping conditions, coding agents working in loops."}
+]
