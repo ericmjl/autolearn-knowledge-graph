@@ -2,7 +2,7 @@
 title: "transcript audits"
 ---
 
-Transcript audits are automated checks run by graders to confirm that an agent actually performed the task rather than reward hacking.
+Transcript audits are automated checks of agent transcripts used to detect reward hacking and confirm that an agent actually did the task rather than gaming the grader.
 
 **Type:** Method  
 **Mentioned in:** 3 notes

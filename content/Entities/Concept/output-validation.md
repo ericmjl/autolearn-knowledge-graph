@@ -2,6 +2,8 @@
 title: "Output validation"
 ---
 
+Output validation is the check applied to model output before it is returned, filtering PII and secrets, enforcing allowed action schemas for tool calls, and preventing retrieved content from directly influencing tool execution.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,9 +2,10 @@
 title: "gemini-3.1-flash-lite"
 ---
 
-gemini-3.1-flash-lite is the judge in a routing setup; it runs every turn until escalation and gets no prompt-cache benefit.
+Gemini 3.1 Flash Lite is a model used as a judge in agent routing and as an evaluator or detector in benchmarks, including reward-hacking detection and Terminal-Bench 2.1.
 
 **Type:** Tool  
+**Also called:** Gemini 3.1 Flash Lite  
 **Mentioned in:** 3 notes
 
 ## Notes that mention it
@@ -17,5 +18,6 @@ gemini-3.1-flash-lite is the judge in a routing setup; it runs every turn until 
 
 - measured by [[Entities/Metric/auroc|AUROC]] — "Qwen 3.5 Flash and Gemini 3.1 Flash Lite lead with pooled AUROC near 0.96" ([[Source Notes/notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection|Notes on: RH-Detect: A Unified Benchmark for Reward Hacking Detection]])
 - measured by [[Entities/Metric/spend|spend]] — "The judge (gemini-3.1-flash-lite) runs every turn until escalation and gets no prompt-cache benefit; it took 21.2% of routed spend, about a third of what Opus costs." ([[Source Notes/notes-on-how-many-of-your-agent-s-calls-actually-need-a-frontier-model|Notes on: How many of your agent's calls actually need a frontier model?]])
+- contrasts with [[Entities/Tool/gemini-3.8-flash|Gemini 3.8 Flash]] — "The final coding harness, evolved with Gemini 3.5 Flash, evaluated unchanged with Gemini 3.1 Flash Lite (a smaller model that never took part in the search)" ([[Source Notes/notes-on-rrsi-regularized-recursive-self-improvement-of-agent-harnesses|Notes on: RRSI: Regularized Recursive Self-Improvement of Agent Harnesses]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

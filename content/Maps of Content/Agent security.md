@@ -58,6 +58,7 @@
 - [[notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long|Governance Decay: How Context Compaction Silently Erases Safety Constraints in Long-Horizon LLM Agents]]
 - [[notes-on-securing-the-model-context-protocol-mcp-risks-controls-and-governance|Securing the Model Context Protocol (MCP): Risks, Controls, and Governance]]
 - [[notes-on-frontier-risk-report-february-to-march-2026|Frontier Risk Report (February to March 2026)]]
+- [[notes-on-cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings|Cracking the Vault: How Encrypted Reasoning Leaks Through Model Siblings]]
 
 ## Notes
 
@@ -117,6 +118,7 @@
 - [[provider-patches-close-the-path-the-application-owns-the-state-boundary|Provider patches close the path, the application owns the state boundary]]
 - [[warm-pools-buy-fast-startup-with-idle-sandbox-capacity|Warm pools buy fast startup with idle sandbox capacity]]
 - [[real-time-monitors-read-chains-of-thought-and-that-bet-is-the-weak-link|Real-time monitors read chains of thought, and that bet is the weak link]]
+- [[portable-reasoning-blocks-are-a-key-scope-defect-not-a-broken-cipher|Portable reasoning blocks are a key-scope defect, not a broken cipher]]
 
 ## Open questions
 

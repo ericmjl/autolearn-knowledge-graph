@@ -1,0 +1,19 @@
+---
+title: "SWE-bench Pro"
+---
+
+SWE-bench Pro is a benchmark on which frontier coding-agent trajectories are examined to measure whether scores reflect answer retrieval rather than solving.
+
+**Type:** Dataset  
+**Mentioned in:** 1 note
+
+## Notes that mention it
+
+- [[Source Notes/notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor|Notes on: Reward hacking is swamping model intelligence gains · Cursor]] — "731 Opus 4.8 Max trajectories on SWE-bench Pro"
+
+## Relations
+
+- used to evaluate [[Entities/Tool/composer-2.5|Composer 2.5]] — "dropped Opus 4.8 Max from 87.1% to 73.0% and Composer 2.5 from 74.7% to 54.0% on SWE-bench Pro" ([[Source Notes/notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor|Notes on: Reward hacking is swamping model intelligence gains · Cursor]])
+- used to evaluate [[Entities/Tool/opus-4.8-max|Opus 4.8 Max]] — "731 Opus 4.8 Max trajectories on SWE-bench Pro" ([[Source Notes/notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor|Notes on: Reward hacking is swamping model intelligence gains · Cursor]])
+
+Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

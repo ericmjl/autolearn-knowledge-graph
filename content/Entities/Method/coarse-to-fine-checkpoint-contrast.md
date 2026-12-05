@@ -2,6 +2,8 @@
 title: "coarse-to-fine checkpoint contrast"
 ---
 
+A method used by RHDA to contrast checkpoints coarsely and then finely while inspecting a sanitized rollout mirror.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

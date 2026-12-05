@@ -2,6 +2,8 @@
 title: "Integrity verification"
 ---
 
+Integrity verification is the check that a RAG document matches an approved baseline, using a separately controlled signed manifest and SHA-256 digests verified before retrieval; a match shows consistency, not safety.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

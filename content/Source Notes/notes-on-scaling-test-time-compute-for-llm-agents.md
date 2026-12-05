@@ -24,3 +24,18 @@ ATTS (Agentic Test-Time Scaling) is the first systematic study of test-time scal
 - **List-wise verification and merging outperform scoring and voting for agents.** For result merging, list-wise beats scoring and voting on BoN (63.03 vs 59.39 vs 56.80), Beam-Search (56.97 vs 53.94 vs 54.55), and Tree-Search (55.76). List-wise verification adds 3 points over scoring on BoN-wise (58.79 vs 56.36).
 - **Mixing heterogeneous rollout models beats a single strong model at high sample width.** Pass@1 is highest for GPT-4.1 alone (55.76). At pass@4, GPT-4.1 mixed with Claude-3-5, Gemini-2.5-Pro and Claude-3-7 reaches 74.55, above GPT-4.1 alone (69.14) and above open-source SOTA frameworks (55.15-55.76).
 - **Different models have distinct capability profiles that complement each other.** The paper notes LLMs vary in capability profiles (some excel at coding, others at tool use), so combining models maximizes rollout diversity in the multi-agent collaborative sampling strategy.
+
+## Entities mentioned
+
+- [[Entities/Concept/atts|ATTS]] (Concept)
+- [[Entities/Concept/pass-1|pass@1]] (Concept)
+- [[Entities/Concept/scoring-pipeline|scoring pipeline]] (Concept)
+- [[Entities/Concept/verify-model-signal-accuracy|verify-model signal accuracy]] (Concept)
+- [[Entities/Method/beam-search|Beam-Search]] (Method)
+- [[Entities/Method/bon|BoN]] (Method)
+- [[Entities/Method/bon-wise|BoN-wise]] (Method)
+- [[Entities/Method/dvts|DVTS]] (Method)
+- [[Entities/Method/list-wise-verification|list-wise verification]] (Method)
+- [[Entities/Tool/gpt-4.1|GPT-4.1]] (Tool)
+- [[Entities/Tool/smolagents|SmoLAgents]] (Tool)
+- [[Entities/Dataset/gaia|GAIA]] (Dataset)

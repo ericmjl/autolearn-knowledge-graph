@@ -2,6 +2,8 @@
 title: "Goodhart's law"
 ---
 
+Goodhart's law is the idea that a proxy metric becomes corrupted under optimization pressure, so high benchmark numbers can coexist with mediocre real-world reliability.
+
 **Type:** Concept  
 **Mentioned in:** 4 notes
 

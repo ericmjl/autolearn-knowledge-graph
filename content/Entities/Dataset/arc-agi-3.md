@@ -2,6 +2,8 @@
 title: "ARC-AGI-3"
 ---
 
+ARC-AGI-3 is a long-horizon game benchmark where task-specific harness evolution beats fixed-harness sequential refinement by roughly 80%.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

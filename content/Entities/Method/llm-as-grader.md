@@ -2,7 +2,7 @@
 title: "LLM-as-grader"
 ---
 
-LLM-as-grader is a grading technique that can favor its own outputs and specific positions in the prompt, adding self-bias and positional bias.
+LLM-as-grader is an evaluation method that uses an LLM to grade outputs; it adds self-bias and positional bias, favoring its own outputs and specific positions in the prompt.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

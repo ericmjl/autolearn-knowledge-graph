@@ -29,6 +29,12 @@ RH-Detect harmonizes reward-hacking-relevant subsets from eleven public datasets
 ## Entities mentioned
 
 - [[Entities/Method/grpo|GRPO]] (Method)
+- [[Entities/Method/single-token-sft|single-token SFT]] (Method)
 - [[Entities/Method/trace|TRACE]] (Method)
 - [[Entities/Tool/gemini-3.1-flash-lite|gemini-3.1-flash-lite]] (Tool)
+- [[Entities/Tool/gpt-5-nano|GPT-5 Nano]] (Tool)
+- [[Entities/Tool/qwen-3.6-flash|Qwen 3.6-flash]] (Tool)
+- [[Entities/Dataset/malt|MALT]] (Dataset)
+- [[Entities/Dataset/rh-detect|RH-Detect]] (Dataset)
+- [[Entities/Dataset/school-of-reward-hacks|School of Reward Hacks]] (Dataset)
 - [[Entities/Metric/auroc|AUROC]] (Metric)

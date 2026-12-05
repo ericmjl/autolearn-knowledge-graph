@@ -2,7 +2,7 @@
 title: "ALFWorld"
 ---
 
-ALFWorld is a benchmark for interactive decision-making, used to evaluate agents against imitation and reinforcement learning baselines.
+ALFWorld is a dataset used to evaluate interactive decision-making and training success.
 
 **Type:** Dataset  
 **Mentioned in:** 4 notes

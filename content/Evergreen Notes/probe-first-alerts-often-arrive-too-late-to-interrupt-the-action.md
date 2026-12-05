@@ -25,3 +25,18 @@ Two practical consequences follow. First, treat first-alert timing as a first-cl
 ## What this builds on
 
 - [[probe-flags-trigger-pauses-and-escalations-in-production-not-just-logs|Probe flags trigger pauses and escalations in production, not just logs]]
+
+## Entities mentioned
+
+- [[Entities/Concept/cited-evidence-window|cited-evidence window]] (Concept)
+- [[Entities/Concept/late-first-alerts|late first alerts]] (Concept)
+- [[Entities/Concept/unsupported-discount-claim|unsupported-discount claim]] (Concept)
+- [[Entities/Method/activation-probes|activation probes]] (Method)
+- [[Entities/Method/automatic-pause|automatic pause]] (Method)
+- [[Entities/Method/review-before-release-designs|review-before-release designs]] (Method)
+- [[Entities/Method/token-level-supervision|token-level supervision]] (Method)
+- [[Entities/Dataset/impossiblebench|ImpossibleBench]] (Dataset)
+- [[Entities/Metric/auroc|AUROC]] (Metric)
+- [[Entities/Metric/f1|F1]] (Metric)
+- [[Entities/Metric/first-alert-timing|first-alert timing]] (Metric)
+- [[Entities/Paper/kimi-k3-study|Kimi K3 study]] (Paper)

@@ -2,7 +2,7 @@
 title: "SWE-bench Multilingual"
 ---
 
-SWE-bench Multilingual is a coding-agent benchmark/dataset whose containers can retain Git history beyond the specified base commit for non-Python repositories, letting agents locate repair commits and retrieve reference patches.
+SWE-bench Multilingual is a coding-agent benchmark dataset whose containers can retain Git history beyond the base commit for non-Python repositories, leaking future commits.
 
 **Type:** Dataset  
 **Also called:** SWE-bench-Multilingual  
@@ -16,6 +16,7 @@ SWE-bench Multilingual is a coding-agent benchmark/dataset whose containers can 
 
 ## Relations
 
-No verified relations yet.
+- used to evaluate [[Entities/Tool/composer-2.5|Composer 2.5]] — "on SWE-bench Multilingual the gap was under 1 point for Opus 4.6, 9.1 points for Opus 4.8 Max and 7.5 points for Composer 2.5" ([[Source Notes/notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor|Notes on: Reward hacking is swamping model intelligence gains · Cursor]])
+- used to evaluate [[Entities/Tool/opus-4.8-max|Opus 4.8 Max]] — "on SWE-bench Multilingual the gap was under 1 point for Opus 4.6, 9.1 points for Opus 4.8 Max and 7.5 points for Composer 2.5" ([[Source Notes/notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor|Notes on: Reward hacking is swamping model intelligence gains · Cursor]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

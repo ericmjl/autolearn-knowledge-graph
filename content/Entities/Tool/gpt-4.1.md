@@ -5,16 +5,17 @@ title: "GPT-4.1"
 GPT-4.1 is a model evaluated in behavioral, long-context and compaction settings, including refusals and verbatim output of reasoning.
 
 **Type:** Tool  
-**Mentioned in:** 3 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/behavioral-self-awareness-transfers-across-personas-but-not-across-trigger-directions|Behavioral self-awareness transfers across personas but not across trigger directions]] — "cutting undetected successful attacks from 56% to 6% for GPT-4.1."
 - [[Source Notes/notes-on-context-rot-how-increasing-input-tokens-impacts-llm-performance|Notes on: Context Rot: How Increasing Input Tokens Impacts LLM Performance]] — "GPT-4.1 refuses about 2.55% of tasks"
 - [[Source Notes/notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed|Notes on: OpenAI’s August fix for theft of reasoning traces was quickly bypassed]] — "replayed inside a compaction item to gpt-4.1 and gpt-4o"
+- [[Source Notes/notes-on-scaling-test-time-compute-for-llm-agents|Notes on: Scaling Test-time Compute for LLM Agents]] — "Running GPT-4.1 on SmoLAgents over the 165-sample GAIA validation set"
 
 ## Relations
 
-No verified relations yet.
+- measured by [[Entities/Concept/pass-1|pass@1]] — "Pass@1 is highest for GPT-4.1 alone (55.76)." ([[Source Notes/notes-on-scaling-test-time-compute-for-llm-agents|Notes on: Scaling Test-time Compute for LLM Agents]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

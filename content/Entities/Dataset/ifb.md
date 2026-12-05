@@ -2,6 +2,8 @@
 title: "IFB"
 ---
 
+IFB is a dataset/benchmark on which self-praise scores are reported.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

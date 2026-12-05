@@ -2,6 +2,8 @@
 title: "discoverability"
 ---
 
+Discoverability is the property of a bias that tracks its odds ratio for co-occurring with task success.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

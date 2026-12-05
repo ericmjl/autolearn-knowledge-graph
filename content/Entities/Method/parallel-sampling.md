@@ -2,6 +2,8 @@
 title: "Parallel Sampling"
 ---
 
+Parallel Sampling is a simple test-time scaling method compared with harness evolution under a matched budget.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

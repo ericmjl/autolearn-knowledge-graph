@@ -2,6 +2,8 @@
 title: "Level 0 TLS-URL verification"
 ---
 
+Level 0 TLS-URL verification is a RAGShield verification level used when full cryptographic signing is unavailable, with trust scores capped at 0.5.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -60,6 +60,7 @@
 - [[in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions|In-window tails keep precision; artifacts carry the commitment across sessions]]
 - [[deferred-compression-must-run-off-the-critical-path|Deferred compression must run off the critical path]]
 - [[an-mcp-gateway-turns-tool-policy-into-a-class-level-invariant|An MCP gateway turns tool policy into a class-level invariant]]
+- [[portable-reasoning-blocks-are-a-key-scope-defect-not-a-broken-cipher|Portable reasoning blocks are a key-scope defect, not a broken cipher]]
 
 ## Open questions
 

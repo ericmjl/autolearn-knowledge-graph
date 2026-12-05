@@ -2,7 +2,7 @@
 title: "Paper entities"
 ---
 
-112 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
+121 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Paper/agent-drift|Agent Drift]] (3): Agent Drift is a paper that defines agent drift as progressive degradation of agent behavior, decision quality, and inter-agent coherence over extended interaction sequences, and proposes the Agent Stability Index and mitigations.
 - [[Entities/Paper/2017-ndss-paper|2017 NDSS paper]] (2)
@@ -31,6 +31,7 @@ title: "Paper entities"
 - [[Entities/Paper/agentv-rl|AgentV-RL]] (1): AgentV-RL is a paper that reframes reward modeling as a multi-turn, tool-augmented deliberative process, pairing a forward agent with a backward agent and distilling that bidirectional behavior into a single model.
 - [[Entities/Paper/ai-agents-that-matter|AI Agents That Matter]] (1)
 - [[Entities/Paper/ai-security-incident-case|AI Security Incident Case]] (1): An AI Security Incident Case is a paper about encrypted reasoning blocks of proprietary LLMs being stolen via cross-model replay.
+- [[Entities/Paper/amodei-et-al.-2016|Amodei et al. 2016]] (1): Amodei et al.
 - [[Entities/Paper/anthropic-rct|Anthropic RCT]] (1): The Anthropic RCT is a randomized controlled trial of 52 junior Python developers learning a new Trio library, showing that delegation removes the error-encounter loop and scores 50% vs 67% on quizzes, with the largest gaps on debugging questions.
 - [[Entities/Paper/anthropic-study|Anthropic study]] (1)
 - [[Entities/Paper/anthropic-s-eval-guide|Anthropic's eval guide]] (1): Anthropic's eval guide is a source note that lays out two eval roles: capability evals start at a low pass rate on tasks the agent struggles with, regression evals demand nearly 100% pass rates, and high-pass capability evals graduate into continuously run regression suites.
@@ -59,12 +60,14 @@ title: "Paper entities"
 - [[Entities/Paper/eval-drift-why-your-llm-evaluations-stop-working|Eval Drift: Why Your LLM Evaluations Stop Working (And How to Detect It)]] (1)
 - [[Entities/Paper/eval-pair-matrix|Eval-Pair Matrix]] (1): Eval-Pair Matrix is a July 2026 study of groundedness evaluation that used 300 records, 897 labeled outputs, 2,683 verdicts, and 275 fully validated records to measure a paired same-model recall effect.
 - [[Entities/Paper/evidently-tutorial|Evidently tutorial]] (1): The Evidently tutorial shows how an LLM judge's agreement with experts changes with the exact prompt, model, and task.
+- [[Entities/Paper/fiddler-ai-blog|Fiddler AI Blog]] (1)
 - [[Entities/Paper/flaky-tests-poison-agent-loops-faster-than-they-ever-hurt-humans|Flaky Tests Poison Agent Loops Faster Than They Ever Hurt Humans]] (1)
 - [[Entities/Paper/from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents|From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents]] (1)
 - [[Entities/Paper/from-delegation-to-coordination-learning-efficient-multi-agent-deep-research|From Delegation to Coordination: Learning Efficient Multi-Agent Deep Research]] (1)
 - [[Entities/Paper/frontier-risk-report|Frontier Risk Report (February to March 2026)]] (1)
 - [[Entities/Paper/future-agi-guide|Future AGI guide]] (1): Future AGI guide is a guide that supplies a cadence for LLM judges: monthly calibration over a human gold-set, Cohen's kappa tracked against a 0.6 bar, and quarterly refresh of the stalest entries.
 - [[Entities/Paper/gao-et-al.|Gao et al. (2022)]] (1): Gao et al.
+- [[Entities/Paper/garrabrant-2017|Garrabrant 2017]] (1): Garrabrant 2017 is a paper that categorizes Goodhart into regressional, extremal, causal and adversarial variants.
 - [[Entities/Paper/generative-agents-smallville|Generative Agents Smallville]] (1): Generative Agents Smallville is a paper showing open-ended emergence in a controlled sandbox.
 - [[Entities/Paper/gold-drift-guide|gold drift guide]] (1): The gold drift guide is a paper describing three signals that catch gold-set drift: blind-relabel flip rate under 8 percent, Jensen-Shannon divergence under 0.4, and kappa decay under 0.05.
 - [[Entities/Paper/google-deepmind-s-december-2025-study|Google DeepMind's December 2025 study]] (1): Google DeepMind's December 2025 study is a paper that ran 180 controlled configurations across five architectures and three model families to measure multi-agent performance and coordination costs.
@@ -73,7 +76,10 @@ title: "Paper entities"
 - [[Entities/Paper/guard|GUARD]] (1): GUARD is a paper on stabilizing recursive self-improvement with regret guidance.
 - [[Entities/Paper/how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates|How Asana built a custom LLM evaluation framework for AI Teammates]] (1): A paper about how Asana built a custom LLM evaluation framework for AI Teammates.
 - [[Entities/Paper/how-to-use-decision-models-for-evals|How To Use Decision Models for Evals]] (1)
+- [[Entities/Paper/kimi-k3-study|Kimi K3 study]] (1)
 - [[Entities/Paper/knowing-when-to-stop-the-art-of-making-a-loop-converge|Knowing When to Stop: The Art of Making a Loop Converge]] (1)
+- [[Entities/Paper/krakovna-et-al.-2020|Krakovna et al. 2020]] (1): Krakovna et al.
+- [[Entities/Paper/langosco-et-al.-2022|Langosco et al. 2022]] (1): Langosco et al.
 - [[Entities/Paper/llm-as-a-judge-is-not-an-oracle|LLM-as-a-Judge Is Not an Oracle]] (1)
 - [[Entities/Paper/llm-evaluation-step-by-step-guide|llm-evaluation-step-by-step-guide]] (1)
 - [[Entities/Paper/mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk|Mastering RAG: 8 Failure Modes to Evaluate Before Going to Production \| Splunk]] (1)
@@ -94,14 +100,17 @@ title: "Paper entities"
 - [[Entities/Paper/progent|Progent]] (1)
 - [[Entities/Paper/qd-for-rag|QD-for-RAG]] (1): QD-for-RAG is a paper showing that decomposing a multi-hop query into focused sub-queries, retrieving passages for each, and re-ranking the merged pool with an off-the-shelf cross-encoder improves retrieval and answer quality.
 - [[Entities/Paper/question-decomposition-for-retrieval-augmented-generation|Question Decomposition for Retrieval-Augmented Generation]] (1)
-- [[Entities/Paper/rag-security-cheat-sheet|RAG Security Cheat Sheet]] (1)
+- [[Entities/Paper/rag-security-cheat-sheet|RAG Security Cheat Sheet]] (1): The OWASP RAG Security Cheat Sheet is a guide that argues RAG redistributes risk rather than reducing it and gives practical controls for RAG pipeline stages.
 - [[Entities/Paper/ragshield|RAGShield]] (1)
 - [[Entities/Paper/react-synergizing-reasoning-and-acting-in-language-models|ReAct: Synergizing Reasoning and Acting in Language Models]] (1)
 - [[Entities/Paper/reliability-without-validity|Reliability without Validity]] (1): Reliability without Validity is a systematic, large-scale evaluation of LLM-as-a-Judge models across agreement, consistency, and bias.
 - [[Entities/Paper/reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models-across-agreement-consistency-and-bias|Reliability without Validity: A Systematic, Large-Scale Evaluation of LLM-as-a-Judge Models Across Agreement, Consistency, and Bias]] (1)
 - [[Entities/Paper/retrieval-augmented-generation-for-knowledge-intensive-nlp-tasks|Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks]] (1)
+- [[Entities/Paper/reward-hacking-is-swamping-model-intelligence-gains|Reward hacking is swamping model intelligence gains]] (1)
+- [[Entities/Paper/safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm-based-multi-agent-systems|Safe Multi-Agent Behavior Must Be Maintained, Not Merely Asserted: Constraint Drift in LLM-Based Multi-Agent Systems]] (1)
 - [[Entities/Paper/safeconflict-bias|SafeConflict-Bias]] (1): SafeConflict-Bias is a paper showing that once the transcript is visible, an arbiter weights social cues instead of conflicting evidence.
 - [[Entities/Paper/security-cheat-sheet|Security cheat sheet]] (1): Security cheat sheet is a paper that lists provenance, delimiter, per-chunk access control, and fail-closed controls that stop attacks before poisoned content reaches the model.
+- [[Entities/Paper/seeing-the-whole-elephant-a-benchmark-for-failure-attribution-in-llm-based-multi-agent-systems|Seeing the Whole Elephant: A Benchmark for Failure Attribution in LLM-based Multi-Agent Systems]] (1)
 - [[Entities/Paper/sentinelagent|SentinelAgent]] (1): SentinelAgent is a paper that models execution as a dynamic interaction graph, with agents and tools as nodes and typed, timestamped edges for messages and invocations, labels nodes and edges with behavioral status at runtime, and makes coordination auditable by surfacing drift as anomalous subgraphs.
 - [[Entities/Paper/sondera|Sondera]] (1)
 - [[Entities/Paper/soumik|Soumik]] (1)

@@ -2,7 +2,7 @@
 title: "Retrieval-augmented generation"
 ---
 
-Retrieval-augmented generation is a method where an LLM refers to a specified set of external documents before responding, supplementing static training data with domain-specific or updated content so the model sticks to facts.
+Retrieval-augmented generation is a method that lets an LLM refer to external documents before responding, supplementing static training data with domain-specific or updated content.
 
 **Type:** Method  
 **Mentioned in:** 5 notes

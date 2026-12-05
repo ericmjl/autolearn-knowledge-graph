@@ -2,6 +2,8 @@
 title: "GPT-5.6"
 ---
 
+GPT-5.6 is a model whose responses default to all_turns reasoning context mode, rendering available reasoning from earlier turns.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "stateless mode"
 ---
 
+Stateless mode is an API response mode (store is false or Zero Data Retention) in which reasoning items carry encrypted reasoning tokens in an encrypted_content property that can be passed to future calls; replay requires keeping every output item and the original order.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

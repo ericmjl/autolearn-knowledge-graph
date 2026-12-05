@@ -2,7 +2,7 @@
 title: "governance"
 ---
 
-Governance is the set of constraints and controls over agents and systems that decides outcomes; it is not a dial that improves things monotonically.
+Governance is the accountability and control layer around agents and models that decides whether systems behave reliably; it is not a dial that improves things monotonically.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

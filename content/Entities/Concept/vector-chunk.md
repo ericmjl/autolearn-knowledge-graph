@@ -2,6 +2,8 @@
 title: "Vector chunk"
 ---
 
+A vector chunk is a retrieved unit of content in retrieval-augmented generation that carries access-control metadata and is checked at retrieval time.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

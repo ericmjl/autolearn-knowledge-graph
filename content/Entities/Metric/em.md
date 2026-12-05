@@ -2,6 +2,8 @@
 title: "EM"
 ---
 
+EM is a metric reported alongside answer F1 for evaluating answers on HotpotQA.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

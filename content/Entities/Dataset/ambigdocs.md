@@ -2,6 +2,8 @@
 title: "AmbigDocs"
 ---
 
+AmbigDocs is a dataset used to measure RAG accuracy; MADAM-RAG improves up to 11.40% absolute accuracy over Astute RAG on it.
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

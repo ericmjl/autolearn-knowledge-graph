@@ -2,7 +2,7 @@
 title: "Inspect"
 ---
 
-Inspect is a tool for running AI evaluations across diverse models, supporting custom agents, scoring mechanisms, sandbox environments, and policies for human oversight or baselining.
+Inspect is a software tool for running evaluations across diverse models, with custom agents, scoring mechanisms, sandbox environments, and policies for human oversight or baselining.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

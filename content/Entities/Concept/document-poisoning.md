@@ -2,6 +2,8 @@
 title: "Document poisoning"
 ---
 
+Document poisoning is the most common and immediately exploitable RAG attack vector, in which malicious content is injected into the retrieval corpus and later included in the model's context window when retrieved.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

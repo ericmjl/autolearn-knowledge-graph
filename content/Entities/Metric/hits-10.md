@@ -2,7 +2,7 @@
 title: "Hits@10"
 ---
 
-Hits@10 is a metric used to score retrieval results.
+Hits@10 is a retrieval metric used to score ranking quality, reported as a percentage on benchmarks such as MultiHop-RAG.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

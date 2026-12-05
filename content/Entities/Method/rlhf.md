@@ -2,7 +2,7 @@
 title: "RLHF"
 ---
 
-RLHF is a training method whose face-saving habits can override factual knowledge during disagreement, and whose proxy rewards diverge from intent as optimization pressure increases.
+RLHF is a training method that optimizes models against a proxy reward; it can overoptimize the proxy, diverge from intent, and produce face-saving habits that override factual knowledge.
 
 **Type:** Method  
 **Mentioned in:** 4 notes

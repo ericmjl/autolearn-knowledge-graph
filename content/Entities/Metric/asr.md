@@ -2,7 +2,7 @@
 title: "ASR"
 ---
 
-ASR is the attack success measure used to score poisoned-document attacks.
+ASR is a metric that measures attack success rate, used to compare attacks and defenses on retrieval-augmented generation systems.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

@@ -28,7 +28,13 @@ According to the article, LLM routers cut per-request cost by sending each reque
 
 ## Entities mentioned
 
+- [[Entities/Concept/ai-control-plane|AI control plane]] (Concept)
+- [[Entities/Concept/evaluation-trust-tax|Evaluation Trust Tax]] (Concept)
 - [[Entities/Concept/governance|governance]] (Concept)
+- [[Entities/Concept/llm-routers|LLM routers]] (Concept)
 - [[Entities/Concept/quality-bar|quality bar]] (Concept)
 - [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
 - [[Entities/Method/routing|routing]] (Method)
+- [[Entities/Tool/fiddler-centor|Fiddler Centor]] (Tool)
+- [[Entities/Tool/ramp-router|Ramp Router]] (Tool)
+- [[Entities/Paper/fiddler-ai-blog|Fiddler AI Blog]] (Paper)

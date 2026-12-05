@@ -2,6 +2,8 @@
 title: "rubric-based RL"
 ---
 
+Rubric-based RL is a reinforcement-learning method that scores outputs with an LLM-as-a-Judge; it can hide reward hacking behind a proxy reward that mixes true task quality with entangled judge biases.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

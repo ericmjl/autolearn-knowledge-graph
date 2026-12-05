@@ -2,6 +2,8 @@
 title: "Uncertainty"
 ---
 
+Uncertainty is the lack of sufficient information for a reliable response; without specific training, models may generate answers anyway.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

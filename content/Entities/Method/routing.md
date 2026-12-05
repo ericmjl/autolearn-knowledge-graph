@@ -2,7 +2,7 @@
 title: "routing"
 ---
 
-Routing is a model-selection technique that sends routine work to cheap models and escalates hard cases to stronger models, used to cut LLM cost while preserving required performance.
+Routing is a cost-quality strategy that sends requests to the cheapest model that clears a quality bar, escalating hard cases to stronger models.
 
 **Type:** Method  
 **Also called:** routing strategies  

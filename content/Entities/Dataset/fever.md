@@ -2,6 +2,8 @@
 title: "Fever"
 ---
 
+Fever is a benchmark mentioned alongside HotpotQA in the ReAct evaluation, where interacting with a simple Wikipedia API helps overcome hallucination and error propagation.
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

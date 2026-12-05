@@ -2,6 +2,8 @@
 title: "odds ratio"
 ---
 
+An odds ratio is a measure of how strongly a bias co-occurs with task success.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

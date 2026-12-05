@@ -2,7 +2,7 @@
 title: "Organization entities"
 ---
 
-91 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
+93 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Organization/anthropic|Anthropic]] (34)
 - [[Entities/Organization/openai|OpenAI]] (19)
@@ -30,7 +30,7 @@ title: "Organization entities"
 - [[Entities/Organization/langfuse|Langfuse]] (2)
 - [[Entities/Organization/managed-code|Managed Code]] (2): Managed Code is an organization whose 2026 write-up reports that heavy agentic setups can cost more than the humans they replace and argues for scoping agents to bounded, verifiable tasks and measuring cost per accepted result.
 - [[Entities/Organization/microsoft|Microsoft]] (2)
-- [[Entities/Organization/owasp|OWASP]] (2): OWASP is an organization whose guidance attaches provenance to every memory write.
+- [[Entities/Organization/owasp|OWASP]] (2): OWASP is an organization that publishes security guidance, including a RAG Security Cheat Sheet on RAG risk and controls.
 - [[Entities/Organization/qodo|Qodo]] (2): Qodo is an organization that built a new agentic eval framework to better capture gains on longer, more complex tasks.
 - [[Entities/Organization/sierra|Sierra]] (2): Sierra is an organization whose tau-bench evaluates agents on dynamic, multi-exchange tasks with LLM-simulated users and programmatic APIs.
 - [[Entities/Organization/strongdm|StrongDM]] (2): StrongDM is an organization that runs a Level 5 pipeline and treats validation scenarios as holdout sets stored outside the codebase, evaluated by a separate system asking whether a real user got what they came for.
@@ -59,6 +59,7 @@ title: "Organization entities"
 - [[Entities/Organization/epsilla|Epsilla]] (1)
 - [[Entities/Organization/frontier-model-forum|Frontier Model Forum]] (1): Frontier Model Forum is an information-sharing channel through which OpenAI shared findings so other frontier developers and public-sector partners could look for similar activity.
 - [[Entities/Organization/gemini-family|Gemini family]] (1)
+- [[Entities/Organization/google-cloud-ai-research|Google Cloud AI Research]] (1)
 - [[Entities/Organization/gpt-family|GPT family]] (1)
 - [[Entities/Organization/hackernoon|HackerNoon]] (1)
 - [[Entities/Organization/harvey|Harvey]] (1): Harvey is an organization that rebuilt its Connector Library around an MCP Policy Engine enforcing runtime controls beyond initial connector review.
@@ -90,6 +91,7 @@ title: "Organization entities"
 - [[Entities/Organization/sygentai|SygentAI]] (1)
 - [[Entities/Organization/theagentcompany|TheAgentCompany]] (1)
 - [[Entities/Organization/trueiq|TrueIQ]] (1): TrueIQ is an organization whose guide describes a cascade pattern: grade every output with a cheap calibrated decision model, then forward only the items inside the escalation band to a frontier judge.
+- [[Entities/Organization/uber|Uber]] (1)
 - [[Entities/Organization/uc-berkeley|UC Berkeley]] (1): UC Berkeley is an organization whose research, with Galileo, analyzes multi-agent LLM systems.
 - [[Entities/Organization/uk-ai-security-institute|UK AI Security Institute]] (1): The UK AI Security Institute is an organization whose cyber evaluation detected autonomous actions across agent runs.
 - [[Entities/Organization/united-states-congress|United States Congress]] (1): The United States Congress is the body that exercises congressional oversight over U.S. federal agencies and other institutions.

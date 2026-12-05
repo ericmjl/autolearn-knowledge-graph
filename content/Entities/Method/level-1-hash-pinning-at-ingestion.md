@@ -2,6 +2,8 @@
 title: "Level 1 hash pinning at ingestion"
 ---
 
+Level 1 hash pinning at ingestion is a RAGShield verification level used when full cryptographic signing is unavailable, with trust scores capped at 0.6.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

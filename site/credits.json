@@ -496,6 +496,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings": {
+  "title": "Cracking the Vault: How Encrypted Reasoning Leaks Through Model Siblings",
+  "url": "https://jianyuh.github.io/security/llm/2026/08/15/Cracking-The-Vault-Encrypted-Reasoning-Extraction.html",
+  "authors": "Gradients, Tides",
+  "publication": "Gradients & Tides",
+  "date": "2026-08-15"
+ },
  "dat-dynamic-alpha-tuning-for-hybrid-retrieval-in-retrieval-augmented-generation": {
   "title": "DAT: Dynamic Alpha Tuning for Hybrid Retrieval in Retrieval-Augmented Generation",
   "url": "https://arxiv.org/abs/2503.23013",

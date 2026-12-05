@@ -2,7 +2,7 @@
 title: "Fail-closed behavior"
 ---
 
-Fail-closed behavior is a property in which failures return errors, nothing, or regenerated results instead of answering from model memory or serving stale data.
+Fail-closed behavior is a property of retrieval and security pipelines in which failures return errors, nothing, or fresh responses instead of answering from memory, serving stale content, or passing bad documents.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

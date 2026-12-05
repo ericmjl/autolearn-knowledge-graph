@@ -2,6 +2,8 @@
 title: "chain-of-thought reasoning"
 ---
 
+Chain-of-thought reasoning is a reasoning method in which hallucination and error propagation are prevalent.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

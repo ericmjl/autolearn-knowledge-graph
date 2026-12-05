@@ -2,6 +2,8 @@
 title: "FaithEval"
 ---
 
+FaithEval is a benchmark used to score RAG systems; MADAM-RAG improves up to 15.80% over the concatenated-prompt baseline on it.
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

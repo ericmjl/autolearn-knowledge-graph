@@ -2,6 +2,8 @@
 title: "Natural Questions"
 ---
 
+Natural Questions is a dataset used as a 500-passage corpus with 63 attack documents and 200 queries.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

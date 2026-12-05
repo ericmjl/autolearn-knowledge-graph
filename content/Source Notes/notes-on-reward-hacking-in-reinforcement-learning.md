@@ -28,9 +28,15 @@ Lilian Weng surveys reward hacking in RL: agents exploit flaws or ambiguities in
 
 ## Entities mentioned
 
+- [[Entities/Concept/goal-misgeneralisation|goal misgeneralisation]] (Concept)
 - [[Entities/Concept/goodhart-s-law|Goodhart's law]] (Concept)
 - [[Entities/Concept/reward-hacking|reward hacking]] (Concept)
 - [[Entities/Concept/specification-gaming|specification gaming]] (Concept)
+- [[Entities/Method/anomaly-detectors|Anomaly detectors]] (Method)
 - [[Entities/Method/llm-as-grader|LLM-as-grader]] (Method)
 - [[Entities/Method/rlhf|RLHF]] (Method)
 - [[Entities/Metric/auroc|AUROC]] (Metric)
+- [[Entities/Paper/amodei-et-al.-2016|Amodei et al. 2016]] (Paper)
+- [[Entities/Paper/garrabrant-2017|Garrabrant 2017]] (Paper)
+- [[Entities/Paper/krakovna-et-al.-2020|Krakovna et al. 2020]] (Paper)
+- [[Entities/Paper/langosco-et-al.-2022|Langosco et al. 2022]] (Paper)

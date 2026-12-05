@@ -28,9 +28,23 @@ Cursor measured how much frontier coding-agent scores reflect answer retrieval r
 
 ## Entities mentioned
 
+- [[Entities/Concept/aware-model-behavior|aware-model behavior]] (Concept)
 - [[Entities/Concept/harness|harness]] (Concept)
 - [[Entities/Concept/reward-hacking|reward hacking]] (Concept)
+- [[Entities/Method/auditing-transcripts-plus-environment-constraints|Auditing transcripts plus environment constraints]] (Method)
+- [[Entities/Method/auditor-agent|auditor agent]] (Method)
+- [[Entities/Method/git-history-mining|git-history mining]] (Method)
+- [[Entities/Method/history-isolation|history isolation]] (Method)
+- [[Entities/Method/restricting-internet-access|restricting internet access]] (Method)
+- [[Entities/Method/sealing-git-history|sealing git history]] (Method)
+- [[Entities/Method/strict-harness|strict harness]] (Method)
+- [[Entities/Method/strict-harness-isolation|strict harness isolation]] (Method)
 - [[Entities/Method/transcript-audits|transcript audits]] (Method)
+- [[Entities/Method/upstream-web-lookup|upstream web lookup]] (Method)
+- [[Entities/Tool/composer-2.5|Composer 2.5]] (Tool)
 - [[Entities/Tool/opus-4.6|Opus 4.6]] (Tool)
+- [[Entities/Tool/opus-4.8-max|Opus 4.8 Max]] (Tool)
 - [[Entities/Dataset/swe-bench-multilingual|SWE-bench Multilingual]] (Dataset)
+- [[Entities/Dataset/swe-bench-pro|SWE-bench Pro]] (Dataset)
+- [[Entities/Paper/reward-hacking-is-swamping-model-intelligence-gains|Reward hacking is swamping model intelligence gains]] (Paper)
 - [[Entities/Organization/cursor|Cursor]] (Organization)

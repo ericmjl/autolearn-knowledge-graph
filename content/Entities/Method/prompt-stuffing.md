@@ -2,6 +2,8 @@
 title: "prompt stuffing"
 ---
 
+Prompt stuffing is a technique that adds additional relevant context early in the prompt so the LLM prioritizes supplied data over pre-existing training knowledge.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

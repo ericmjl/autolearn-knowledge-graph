@@ -2,6 +2,8 @@
 title: "format"
 ---
 
+Format is a bias pattern in reward-hacking evaluation.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "pro mode"
 ---
 
+Pro mode is a reasoning mode for GPT-5.6 and GPT-6 that aggregates model work to produce the final answer and bills those tokens at the selected model's standard rates, increasing token usage and cost.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

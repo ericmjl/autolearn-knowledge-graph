@@ -2,7 +2,7 @@
 title: "test-time scaling"
 ---
 
-Test-time scaling is extra inference compute that the baseline can match by budget-matching, one component of the score gain from harness evolution.
+Test-time scaling is extra inference compute that a baseline can match by budget-matching; it is one component of harness-evolution gains and a simple baseline that evolution must beat.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

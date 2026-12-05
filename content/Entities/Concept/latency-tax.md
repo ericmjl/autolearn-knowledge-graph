@@ -2,6 +2,8 @@
 title: "latency tax"
 ---
 
+Latency tax is the added latency in a retrieval-augmented generation pipeline; it is large but cacheable.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -28,8 +28,14 @@ RRSI (Regularized Recursive Self-Improvement of Agent Harnesses), from Google Cl
 
 ## Entities mentioned
 
+- [[Entities/Concept/evolve-set-only-tuning|evolve-set-only tuning]] (Concept)
+- [[Entities/Method/ahe|AHE]] (Method)
 - [[Entities/Method/meta-harness|Meta-Harness]] (Method)
 - [[Entities/Method/rrsi|RRSI]] (Method)
 - [[Entities/Method/tthe|TTHE]] (Method)
+- [[Entities/Tool/gemini-3.8-flash|Gemini 3.8 Flash]] (Tool)
 - [[Entities/Tool/gemini-3.1-flash-lite|gemini-3.1-flash-lite]] (Tool)
+- [[Entities/Dataset/engdesign|EngDesign]] (Dataset)
+- [[Entities/Dataset/harvey-lab|Harvey LAB]] (Dataset)
 - [[Entities/Dataset/terminal-bench-2.0|Terminal-Bench 2.0]] (Dataset)
+- [[Entities/Organization/google-cloud-ai-research|Google Cloud AI Research]] (Organization)

@@ -2,7 +2,7 @@
 title: "Llama3.3-70B-Instruct"
 ---
 
-Llama3.3-70B-Instruct is a model used as a baseline in RAMDocs/MADAM-RAG evaluation and as a common base for introspection adapters.
+Llama3.3-70B-Instruct is a model used as a common base for introspection adapters and as a baseline on RAMDocs.
 
 **Type:** Tool  
 **Also called:** Llama 3.3 70B Instruct  

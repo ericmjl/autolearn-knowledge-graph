@@ -23,3 +23,16 @@ The authors study lightweight activation probes as a screening stage for product
 - **High-scoring prefixes are spread across more conversation categories than monitor-cited evidence, and tool results are over-represented.** The monitor's citations are more reasoning-heavy than the probe's selected prefixes on ImpossibleBench, ShoppingBench, and SWE-bench Verified; tool results make up a larger share of the probe's high-scoring prefixes than of the monitor's cited evidence.
 - **First alerts are often late: 68.1% arrive in reasoning, 19.6% in tool results, and 25.8% occur after the monitor's cited-evidence window ends.** In the timing cohort, 74.2% of first flags occur before the evidence window ends and 25.8% occur after it; 68.1% of first alerts occur during reasoning and 19.6% in tool results, which may describe actions already taken.
 - **Token-level supervision on monitor-cited passages is a candidate fix for late first alerts.** Token-level supervision, training on the monitor's cited passages as granular targets rather than one trajectory label, might improve localization and encourage earlier warnings, but it depends on the monitor identifying relevant passages accurately and consistently.
+
+## Entities mentioned
+
+- [[Entities/Concept/cited-passages|cited passages]] (Concept)
+- [[Entities/Concept/first-alerts|first alerts]] (Concept)
+- [[Entities/Concept/misalignment-signals|Misalignment signals]] (Concept)
+- [[Entities/Method/probe|probe]] (Method)
+- [[Entities/Method/token-level-supervision|token-level supervision]] (Method)
+- [[Entities/Tool/kimi-k3|Kimi K3]] (Tool)
+- [[Entities/Tool/llm-misalignment-monitor|LLM misalignment monitor]] (Tool)
+- [[Entities/Dataset/impossiblebench|ImpossibleBench]] (Dataset)
+- [[Entities/Dataset/shoppingbench|ShoppingBench]] (Dataset)
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)

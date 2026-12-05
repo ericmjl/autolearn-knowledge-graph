@@ -2,6 +2,8 @@
 title: "exact match"
 ---
 
+Exact match is a metric used to score answers and judge agreement.
+
 **Type:** Metric  
 **Mentioned in:** 4 notes
 

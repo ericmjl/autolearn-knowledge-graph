@@ -2,6 +2,8 @@
 title: "absolute success rates"
 ---
 
+Absolute success rates are a measure of success used to compare methods.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

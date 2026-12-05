@@ -2,6 +2,8 @@
 title: "C2PA-inspired cryptographic document attestation"
 ---
 
+C2PA-inspired cryptographic document attestation is a provenance-verification step applied at ingestion in a defense-in-depth RAG pipeline.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

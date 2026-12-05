@@ -25,3 +25,16 @@ TraceElephant is a failure attribution benchmark for LLM-based multi-agent syste
 - **Early-phase failures are hard to attribute.** For Magentic-One, step-level accuracy is 8% early, 19% mid, and 52% late, because early errors such as incorrect decomposition only surface after subsequent execution fails.
 - **Attribution is architecture-aware.** Performance varies across MAS architectures, agent types, and step positions, so architecture-aware attribution approaches are needed.
 - **Reproduction of prior techniques failed.** The authors attempted to reproduce ECHO, AgenTracer, GraphTracer and FAMAS reported numbers but could not match them, so they are not included in the evaluation.
+
+## Entities mentioned
+
+- [[Entities/Concept/full-execution-observability|full execution observability]] (Concept)
+- [[Entities/Concept/output-only-traces|output-only traces]] (Concept)
+- [[Entities/Method/counterfactual-probing|counterfactual probing]] (Method)
+- [[Entities/Tool/captain-agent|Captain-Agent]] (Tool)
+- [[Entities/Tool/magentic-one|Magentic-One]] (Tool)
+- [[Entities/Tool/swe-agent|SWE-Agent]] (Tool)
+- [[Entities/Dataset/traceelephant|TraceElephant]] (Dataset)
+- [[Entities/Dataset/who-when|Who&When]] (Dataset)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Paper/seeing-the-whole-elephant-a-benchmark-for-failure-attribution-in-llm-based-multi-agent-systems|Seeing the Whole Elephant: A Benchmark for Failure Attribution in LLM-based Multi-Agent Systems]] (Paper)

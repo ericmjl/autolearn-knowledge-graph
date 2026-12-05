@@ -2,6 +2,8 @@
 title: "qd+rr"
 ---
 
+qd+rr is a combined pipeline that improves retrieval recall and ranking over standard RAG and single-component variants.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

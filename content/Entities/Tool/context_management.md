@@ -2,6 +2,8 @@
 title: "context_management"
 ---
 
+context_management is a tool that performs automatic compaction of conversation histories, emitting a fresh update after the compaction item.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

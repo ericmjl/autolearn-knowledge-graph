@@ -2,6 +2,8 @@
 title: "five-layer defense-in-depth framework"
 ---
 
+A five-layer defense-in-depth framework is a RAG security pattern that performs C2PA-inspired cryptographic document attestation at ingestion, trust-weighted retrieval, taint-tracked context assembly with cross-source contradiction detection, provenance-aware generation with auditable citations, and NIST SP 800-53 compliance mapping.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

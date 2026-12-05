@@ -2,6 +2,8 @@
 title: "Level 3 full C2PA-style attestation"
 ---
 
+Level 3 full C2PA-style attestation is a RAGShield verification level used when full cryptographic signing is unavailable, with trust scores capped at 1.0.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "all_turns"
 ---
 
+all_turns is a reasoning context mode that renders available reasoning from earlier turns; it is the default for GPT-5.6 models and only has an effect when the request has access to earlier response items.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

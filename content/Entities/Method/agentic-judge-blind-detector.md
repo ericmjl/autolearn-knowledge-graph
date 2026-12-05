@@ -2,6 +2,8 @@
 title: "agentic judge-blind detector"
 ---
 
+An agentic judge-blind detector is a method that localizes reward-hacking onset, outperforming fixed CoT monitors and general coding agents.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

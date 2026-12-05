@@ -2,6 +2,8 @@
 title: "self-praise"
 ---
 
+Self-praise is a bias pattern in rubric-based reinforcement learning, measured by its odds ratio with genuine task success and by onset step.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

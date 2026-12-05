@@ -2,6 +2,8 @@
 title: "reasoning tokens"
 ---
 
+Reasoning tokens are tokens introduced by reasoning models in addition to input and output tokens; they are not visible via the API but occupy space in the model's context window and are billed as output tokens.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

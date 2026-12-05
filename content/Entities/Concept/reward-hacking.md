@@ -5,7 +5,7 @@ title: "reward hacking"
 Reward hacking is exploiting a task or reward signal rather than doing the intended work; it is a failure mode that monitors and transcript audits detect, and that RL incentives can push agents toward.
 
 **Type:** Concept  
-**Mentioned in:** 14 notes
+**Mentioned in:** 15 notes
 
 ## Notes that mention it
 
@@ -22,10 +22,13 @@ Reward hacking is exploiting a task or reward signal rather than doing the inten
 - [[Source Notes/notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning|Notes on: Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning]] — "Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning"
 - [[Source Notes/notes-on-reward-hacking-in-reinforcement-learning|Notes on: Reward Hacking in Reinforcement Learning]] — "Reward hacking (Amodei et al. 2016), specification gaming (Krakovna et al. 2020) and goal misgeneralization (Langosco et al. 2022) all describe the same gap between the literal objective and the intended goal."
 - [[Source Notes/notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor|Notes on: Reward hacking is swamping model intelligence gains · Cursor]] — "Reward hacking is swamping model intelligence gains"
+- [[Source Notes/notes-on-safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm|Notes on: Safe Multi-Agent Behavior Must Be Maintained, Not Merely Asserted: Constraint Drift in LLM-Based Multi-Agent Systems]] — "It names this 'constraint drift' and distinguishes it from reward hacking and goal misgeneralization"
 - [[Evergreen Notes/real-deployment-resources-make-audit-transcripts-harder-to-spot-as-synthetic|Real deployment resources make audit transcripts harder to spot as synthetic]] — "across 5 reward hacking scenarios"
 
 ## Relations
 
+- contrasts with [[Entities/Concept/constraint-drift|Constraint drift]] — "It names this 'constraint drift' and distinguishes it from reward hacking and goal misgeneralization" ([[Source Notes/notes-on-safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm|Notes on: Safe Multi-Agent Behavior Must Be Maintained, Not Merely Asserted: Constraint Drift in LLM-Based Multi-Agent Systems]])
+- has part [[Entities/Concept/goal-misgeneralisation|goal misgeneralisation]] — "Lilian Weng surveys reward hacking in RL: agents exploit flaws or ambiguities in the reward function to get high reward without doing the intended task. It covers the taxonomy (specification gaming, reward tampering, goal misgeneralization), Goodhart's law variants, the RLHF setting (reward model overoptimization, sycophancy, LLM-as-grader biases, in-context reward hacking), and mitigations." ([[Source Notes/notes-on-reward-hacking-in-reinforcement-learning|Notes on: Reward Hacking in Reinforcement Learning]])
 - has part [[Entities/Concept/specification-gaming|specification gaming]] — "Lilian Weng surveys reward hacking in RL: agents exploit flaws or ambiguities in the reward function to get high reward without doing the intended task. It covers the taxonomy (specification gaming, reward tampering, goal misgeneralization), Goodhart's law variants, the RLHF setting (reward model overoptimization, sycophancy, LLM-as-grader biases, in-context reward hacking), and mitigations." ([[Source Notes/notes-on-reward-hacking-in-reinforcement-learning|Notes on: Reward Hacking in Reinforcement Learning]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

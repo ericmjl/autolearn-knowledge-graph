@@ -5,7 +5,7 @@ title: "accuracy"
 Accuracy is a measure used to score how well a model, judge, or configuration performs, reported as a percentage.
 
 **Type:** Metric  
-**Mentioned in:** 25 notes
+**Mentioned in:** 26 notes
 
 ## Notes that mention it
 
@@ -34,6 +34,7 @@ Accuracy is a measure used to score how well a model, judge, or configuration pe
 - [[Source Notes/notes-on-meta-harness-end-to-end-optimization-of-model-harnesses|Notes on: Meta-Harness: End-to-End Optimization of Model Harnesses]] — "Meta-Harness matches OpenEvolve and TTT-Discover accuracy with 10x fewer evaluations"
 - [[Source Notes/notes-on-paper-page-trace-a-unified-rollout-budget-allocation-framework-for-efficient-agentic|Notes on: Paper page - TRACE: A Unified Rollout Budget Allocation Framework for Efficient Agentic Reinforcement Learning]] — "TRACE improves accuracy at equal sampling cost"
 - [[Source Notes/notes-on-paper-page-ventor-qtest-threat-model-driven-verification-of-vendor-hosted-llm-apis|Notes on: Paper page - Ventor-QTest: Threat-Model-Driven Verification of Vendor-Hosted LLM APIs]] — "GPQA-Diamond accuracy"
+- [[Source Notes/notes-on-seeing-the-whole-elephant-a-benchmark-for-failure-attribution-in-llm-based-multi-agent|Notes on: Seeing the Whole Elephant: A Benchmark for Failure Attribution in LLM-based Multi-Agent Systems]] — "Full traces improve attribution accuracy by 22% at the agent level and 76% at the step level over output-only traces"
 
 ## Relations
 
@@ -47,6 +48,7 @@ Accuracy is a measure used to score how well a model, judge, or configuration pe
 - measures [[Entities/Method/harnessevolve|HarnessEvolve]] — "removing the known shortcuts yields 38.30% accuracy for CHASE and 18.27% for HarnessEvolve." ([[Source Notes/notes-on-bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts|Notes on: Bad Genius: Counterfactual-Guided Harness Evolution Beyond Task-Specific Shortcuts]])
 - measures [[Entities/Tool/jev|Jev]] — "reaching 98.8% accuracy on an easy set at $0.88 per 1,000 profiles with Jev, versus 89.1% for Jev alone and 95.1% for Opus alone" ([[Evergreen Notes/escalation-thresholds-come-from-measured-error-rates-per-score-band|Escalation thresholds come from measured error rates per score band]])
 - measures [[Entities/Method/lead-rl|LEAD-RL]] — "LEAD-RL reaches 73.49% accuracy versus 71.00% for joint RL with shared team credit" ([[Source Notes/notes-on-from-delegation-to-coordination-learning-efficient-multi-agent-deep-research|Notes on: From Delegation to Coordination: Learning Efficient Multi-Agent Deep Research]])
+- measures [[Entities/Tool/magentic-one|Magentic-One]] — "For Magentic-One, step-level accuracy is 8% early, 19% mid, and 52% late" ([[Source Notes/notes-on-seeing-the-whole-elephant-a-benchmark-for-failure-attribution-in-llm-based-multi-agent|Notes on: Seeing the Whole Elephant: A Benchmark for Failure Attribution in LLM-based Multi-Agent Systems]])
 - measures [[Entities/Method/meta-harness|Meta-Harness]] — "Meta-Harness matches OpenEvolve and TTT-Discover accuracy with 10x fewer evaluations" ([[Source Notes/notes-on-meta-harness-end-to-end-optimization-of-model-harnesses|Notes on: Meta-Harness: End-to-End Optimization of Model Harnesses]])
 - measures [[Entities/Tool/opus|Opus]] — "reaching 98.8% accuracy on an easy set at $0.88 per 1,000 profiles with Jev, versus 89.1% for Jev alone and 95.1% for Opus alone" ([[Evergreen Notes/escalation-thresholds-come-from-measured-error-rates-per-score-band|Escalation thresholds come from measured error rates per score band]])
 - measures [[Entities/Method/standard-rag|Standard RAG]] — "Under worst-case misconception injection, Standard RAG reaches only 15.0% accuracy." ([[Source Notes/notes-on-does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-knowledge|Notes on: Does RAG Know When Retrieval Is Wrong? Diagnosing Context Compliance under Knowledge Conflict]])

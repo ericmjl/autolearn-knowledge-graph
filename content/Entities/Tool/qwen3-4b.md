@@ -2,6 +2,8 @@
 title: "Qwen3-4B"
 ---
 
+Qwen3-4B is a model evaluated on bias-pattern success in reward-hacking experiments; it succeeds at lexical, tone and self-praise patterns but drops on format bias.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

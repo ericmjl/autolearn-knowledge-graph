@@ -2,6 +2,8 @@
 title: "single-shot"
 ---
 
+Single-shot describes a retrieval pipeline in which sub-queries are generated once and never updated based on retrieved evidence, with no iterative retrieval.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

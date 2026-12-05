@@ -2,6 +2,8 @@
 title: "Arena-Hard"
 ---
 
+Arena-Hard is a general benchmark. It shows minimal decline under reward hacking because hacking patterns align with pairwise LLM evaluator preferences.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

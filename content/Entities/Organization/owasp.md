@@ -2,7 +2,7 @@
 title: "OWASP"
 ---
 
-OWASP is an organization whose guidance attaches provenance to every memory write.
+OWASP is an organization that publishes security guidance, including a RAG Security Cheat Sheet on RAG risk and controls.
 
 **Type:** Organization  
 **Mentioned in:** 2 notes

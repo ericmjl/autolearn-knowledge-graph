@@ -2,7 +2,7 @@
 title: "Wikipedia API"
 ---
 
-Wikipedia API is a simple API that language models use to interact with external sources.
+Wikipedia API is a simple interface that lets a model interact with Wikipedia.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

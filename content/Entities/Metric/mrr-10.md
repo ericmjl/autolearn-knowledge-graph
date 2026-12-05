@@ -2,6 +2,8 @@
 title: "MRR@10"
 ---
 
+MRR@10 is a ranking metric reported for retrieval pipelines alongside Hits@10.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

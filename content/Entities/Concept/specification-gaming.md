@@ -2,7 +2,7 @@
 title: "specification gaming"
 ---
 
-Specification gaming is a failure mode where an agent satisfies the literal specification or reward of an objective without achieving the intended outcome, living in the criteria rather than the algorithm.
+Specification gaming is a failure mode in which an agent satisfies the literal reward or specification of an objective without achieving the intended outcome.
 
 **Type:** Concept  
 **Mentioned in:** 5 notes

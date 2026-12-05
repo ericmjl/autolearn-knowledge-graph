@@ -2,6 +2,8 @@
 title: "NIST SP 800-53"
 ---
 
+NIST SP 800-53 is used for compliance mapping in RAGShield's five-layer defense-in-depth framework.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "cross-step quantitative inspection"
 ---
 
+Cross-step quantitative inspection is the comparison of early and late checkpoints that reveals a shortcut invisible in an isolated response; score visibility does not substitute for it.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

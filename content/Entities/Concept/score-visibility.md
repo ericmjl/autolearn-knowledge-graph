@@ -2,6 +2,8 @@
 title: "score visibility"
 ---
 
+Score visibility is the presence of a visible proxy score in a rollout; it does not by itself reveal reward hacking, which is visible only by comparing early and late checkpoints.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

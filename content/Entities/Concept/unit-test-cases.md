@@ -2,6 +2,8 @@
 title: "unit test cases"
 ---
 
+Unit test cases are tests used to search for harness configurations; when drawn from the same benchmarks used for final performance, they blur the separation between training and test data.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

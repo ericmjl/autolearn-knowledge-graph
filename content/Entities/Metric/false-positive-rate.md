@@ -2,6 +2,8 @@
 title: "false positive rate"
 ---
 
+False positive rate is a metric for measuring false positives.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

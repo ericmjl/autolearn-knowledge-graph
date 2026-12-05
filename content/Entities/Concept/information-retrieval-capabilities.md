@@ -2,6 +2,8 @@
 title: "Information retrieval capabilities"
 ---
 
+Information retrieval capabilities are the retrieval component added to generative artificial intelligence in retrieval-augmented generation.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

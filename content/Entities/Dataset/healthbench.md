@@ -2,6 +2,8 @@
 title: "HealthBench"
 ---
 
+HealthBench is a dataset/benchmark used to report self-praise scores.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

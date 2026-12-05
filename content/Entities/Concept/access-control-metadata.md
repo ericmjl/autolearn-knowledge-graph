@@ -2,6 +2,8 @@
 title: "Access control metadata"
 ---
 
+Access control metadata is classification, owner, permitted roles and permitted tenants stored alongside every vector chunk and enforced at retrieval time.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

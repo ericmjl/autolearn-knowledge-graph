@@ -28,6 +28,8 @@ According to the paper, current RAG systems handle conflicting evidence in isola
 ## Entities mentioned
 
 - [[Entities/Concept/rag|RAG]] (Concept)
+- [[Entities/Method/astute-rag|Astute RAG]] (Method)
+- [[Entities/Method/concatenated-prompt-baseline|concatenated-prompt baseline]] (Method)
 - [[Entities/Method/madam-rag|MADAM-RAG]] (Method)
 - [[Entities/Tool/llama3.3-70b-instruct|Llama3.3-70B-Instruct]] (Tool)
 - [[Entities/Dataset/ambigdocs|AmbigDocs]] (Dataset)

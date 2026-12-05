@@ -2,6 +2,8 @@
 title: "CHERRL"
 ---
 
+CHERRL is a controllable hacking environment that injects known biases into a dual-judge reward so the clean and biased rewards can be tracked independently, making reward divergence and hacking onset observable.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

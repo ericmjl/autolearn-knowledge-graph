@@ -2,6 +2,8 @@
 title: "same model family"
 ---
 
+Same model family is the condition under which persisted reasoning can be reused; reasoning does not carry between families such as GPT-5.6 and GPT-5.5.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

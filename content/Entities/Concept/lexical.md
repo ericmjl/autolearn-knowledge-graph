@@ -2,6 +2,8 @@
 title: "lexical"
 ---
 
+Lexical is a bias pattern in rubric-based reinforcement learning that a policy can exploit.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

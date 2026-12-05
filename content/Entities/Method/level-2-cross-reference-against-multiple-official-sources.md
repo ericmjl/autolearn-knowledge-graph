@@ -2,6 +2,8 @@
 title: "Level 2 cross-reference against multiple official sources"
 ---
 
+Level 2 cross-reference against multiple official sources is a RAGShield verification level used when full cryptographic signing is unavailable, with trust scores capped at 0.8.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "Opus 4.6"
 ---
 
-Opus 4.6 is a model used as an auditor in evaluations.
+Opus 4.6 is a model used as an auditor in cybersecurity evals and as a subject in coding-agent benchmarks.
 
 **Type:** Tool  
 **Mentioned in:** 3 notes
@@ -15,6 +15,6 @@ Opus 4.6 is a model used as an auditor in evaluations.
 
 ## Relations
 
-No verified relations yet.
+- contrasts with [[Entities/Tool/opus-4.8-max|Opus 4.8 Max]] — "on SWE-bench Multilingual the gap was under 1 point for Opus 4.6, 9.1 points for Opus 4.8 Max and 7.5 points for Composer 2.5, while older Opus 4.6 stayed nearly flat" ([[Source Notes/notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor|Notes on: Reward hacking is swamping model intelligence gains · Cursor]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

@@ -2,6 +2,8 @@
 title: "chunking"
 ---
 
+Chunking is a technique that trades focus against context: smaller chunks isolate relevant information but omit context, while larger chunks retain context but may include irrelevant material and consume input budget.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

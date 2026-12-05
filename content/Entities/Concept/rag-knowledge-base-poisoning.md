@@ -2,6 +2,8 @@
 title: "RAG knowledge base poisoning"
 ---
 
+RAG knowledge base poisoning is a software supply chain attack against the RAG pipeline.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

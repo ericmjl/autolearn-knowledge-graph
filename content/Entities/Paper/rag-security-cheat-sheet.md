@@ -2,6 +2,8 @@
 title: "RAG Security Cheat Sheet"
 ---
 
+The OWASP RAG Security Cheat Sheet is a guide that argues RAG redistributes risk rather than reducing it and gives practical controls for RAG pipeline stages.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "persisted reasoning"
 ---
 
+Persisted reasoning is reasoning that can be reused only within the same model family, not across families such as GPT-5.6 and GPT-5.5.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

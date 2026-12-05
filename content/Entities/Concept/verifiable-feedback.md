@@ -2,6 +2,8 @@
 title: "verifiable feedback"
 ---
 
+Verifiable feedback is dense, granular feedback supplied by an environment, where harness evolution is expected to pay off.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

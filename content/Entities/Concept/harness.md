@@ -2,7 +2,7 @@
 title: "harness"
 ---
 
-A harness is the setup around a model, including prompts, skills, tool rules and memory, that can be evaluated, audited and evolved.
+Harness is the setup around a model, including prompts, skills, tool rules, memory, and evaluation constraints, that shapes behavior and what an evaluation measures.
 
 **Type:** Concept  
 **Mentioned in:** 4 notes

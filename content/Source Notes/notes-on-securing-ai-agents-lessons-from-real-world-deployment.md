@@ -24,3 +24,18 @@ Uber describes a defense-in-depth framework for securing AI agents across the li
 - **Policy administration/decision/enforcement separation extends into semantic behavior.** The AI Registry acts as the policy administration point, AI Guard as the policy decision point, and Agent Guard runtime hooks with LangFx or the AI Guard SDK as policy enforcement points, invoking AI Guard at critical checkpoints and applying verdicts before an interaction or action proceeds.
 - **Continuous assurance replays production traces against candidate guardrails.** Recorded interactions can be replayed against candidate guardrails and updated policies as new attacks emerge, allowing teams to evaluate security changes against real production behavior before enforcement; automated threat modeling feeds scenario-based penetration testing and continuous red teaming back into agent risk scores, policies, model calibration, and guardrails.
 - **Explicit intents and constraints are the least glamorous but most effective control.** The most effective mitigation Uber found was restricting agents to explicit intents and constraints that tightly govern what may happen and under what conditions; it substantially reduced the ability to act on manipulated instructions, at the cost of some flexibility that autonomous designs gain.
+
+## Entities mentioned
+
+- [[Entities/Concept/defense-in-depth|defense in depth]] (Concept)
+- [[Entities/Concept/explicit-intents-and-constraints|explicit intents and constraints]] (Concept)
+- [[Entities/Concept/uniform-guardrails-and-static-thresholds|uniform guardrails and static thresholds]] (Concept)
+- [[Entities/Method/shadow-mode-deployment|shadow-mode deployment]] (Method)
+- [[Entities/Method/traffic-replay|traffic replay]] (Method)
+- [[Entities/Tool/agent-guard|Agent Guard]] (Tool)
+- [[Entities/Tool/ai-guard|AI Guard]] (Tool)
+- [[Entities/Tool/ai-guard-sdk|AI Guard SDK]] (Tool)
+- [[Entities/Tool/ai-registry|AI Registry]] (Tool)
+- [[Entities/Tool/langfx|LangFx]] (Tool)
+- [[Entities/Tool/small-specialized-models|small specialized models]] (Tool)
+- [[Entities/Organization/uber|Uber]] (Organization)

@@ -2,7 +2,7 @@
 title: "RAMDocs"
 ---
 
-RAMDocs is a benchmark of 500 ambiguous queries with 1-3 valid answers, imbalanced support, and 0-2 misinformation and noise documents.
+RAMDocs is a benchmark of 500 ambiguous queries with 1-3 correct answers each, variable document support, 0-2 misinformation documents, and 0-2 noise documents, averaging 5.53 documents per query.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

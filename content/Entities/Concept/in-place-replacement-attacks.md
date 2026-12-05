@@ -2,6 +2,8 @@
 title: "In-place replacement attacks"
 ---
 
+In-place replacement attacks are attacks in which insiders replace existing corpus documents in place, for example by modifying documents with single-number edits.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

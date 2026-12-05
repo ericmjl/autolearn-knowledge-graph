@@ -2,6 +2,8 @@
 title: "retraining"
 ---
 
+Retraining is updating a model when new information becomes available; RAG lowers its cost by augmenting only the external knowledge base instead of retraining the model.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "pre-trained neural retriever"
 ---
 
+A pre-trained neural retriever is the component that accesses the dense vector index in RAG models.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 
