@@ -2,6 +2,8 @@
 title: "/responses/compact"
 ---
 
+/responses/compact is an OpenAI endpoint called by OpenAIResponsesModel to compact older messages while preserving recent context and tool-call integrity.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "consistency-bias paradox"
 ---
 
-The consistency-bias paradox is the failure mode where a judge looks stable across repeated runs while still scoring presentational style rather than substantive quality, so high test-retest reliability does not imply validity.
+The consistency-bias paradox is the failure mode where a judge shows high test-retest stability while still being biased, so output stability does not imply decision-process correctness.
 
 **Type:** Concept  
 **Mentioned in:** 4 notes

@@ -2,6 +2,8 @@
 title: "attention budget"
 ---
 
+Attention budget is the finite resource LLMs draw on when parsing context; every new token depletes it, creating diminishing marginal returns for context size.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

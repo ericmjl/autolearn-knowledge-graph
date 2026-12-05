@@ -2,8 +2,6 @@
 title: "Qwen3.5-4B"
 ---
 
-Qwen3.5-4B (also called Qwen3.5-9B) is a model fine-tuned on human-labeled Aegis examples.
-
 **Type:** Tool  
 **Also called:** Qwen3.5-9B  
 **Mentioned in:** 3 notes

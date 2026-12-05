@@ -24,3 +24,18 @@ The wiki-knowledge-compiler plugin builds a personal LLM knowledge base from raw
 - **Supersession links old to new without deleting.** When new information replaces an old claim, the old page is marked superseded with a link to what replaced it; nothing is deleted.
 - **Quality scoring grades every page 0-100.** Pages are scored 0-100 across five dimensions (frontmatter, citations, freshness, relationships, content), graded A-F, and pages below 60 are flagged during /wiki-update and /wiki-audit.
 - **Crystallization folds 3+ sources into digests.** When the wiki synthesizes three or more sources, it auto-generates a digest capturing the question, answer, sources, key connections, and lessons.
+
+## Entities mentioned
+
+- [[Entities/Concept/confidence-scoring|confidence scoring]] (Concept)
+- [[Entities/Concept/contradiction-scoring|contradiction scoring]] (Concept)
+- [[Entities/Concept/digests|digests]] (Concept)
+- [[Entities/Concept/half-life|half-life]] (Concept)
+- [[Entities/Concept/personal-llm-knowledge-base|personal LLM knowledge base]] (Concept)
+- [[Entities/Concept/retention-decay|retention decay]] (Concept)
+- [[Entities/Concept/supersession-links|supersession links]] (Concept)
+- [[Entities/Method/crystallization|crystallization]] (Method)
+- [[Entities/Tool/wiki-audit|/wiki-audit]] (Tool)
+- [[Entities/Tool/wiki-update|/wiki-update]] (Tool)
+- [[Entities/Tool/wiki-knowledge-compiler|wiki-knowledge-compiler]] (Tool)
+- [[Entities/Metric/quality-score|quality score]] (Metric)

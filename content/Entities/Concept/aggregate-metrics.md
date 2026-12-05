@@ -2,6 +2,8 @@
 title: "aggregate metrics"
 ---
 
+Aggregate metrics are summary measures that indicate something is wrong, while component-level traces show what is wrong.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

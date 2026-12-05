@@ -2,7 +2,7 @@
 title: "context engineering"
 ---
 
-Context engineering is the factor that governs reliability, rather than context size.
+Context engineering is the curation of the token set an LLM sees at inference, the practice that governs reliability for long-running agents rather than raw context size.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

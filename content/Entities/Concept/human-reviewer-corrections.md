@@ -2,6 +2,8 @@
 title: "human reviewer corrections"
 ---
 
+Human reviewer corrections are corrections from human reviewers that are fed back into the calibration set so the evaluator learns from them.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

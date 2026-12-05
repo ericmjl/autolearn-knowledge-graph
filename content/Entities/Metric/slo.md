@@ -2,6 +2,8 @@
 title: "SLO"
 ---
 
+An SLO is a measure used to score something, such as test determinism, with a budget, dashboard and owner.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

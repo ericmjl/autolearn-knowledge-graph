@@ -2,6 +2,8 @@
 title: "Arize AI"
 ---
 
+Arize AI is an organization that explains evaluation drift, the failure mode where the instrument stops measuring the behavior the team cares about while the system under test may not have changed at all.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

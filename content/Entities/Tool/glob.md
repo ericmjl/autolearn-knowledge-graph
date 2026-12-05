@@ -2,6 +2,8 @@
 title: "glob"
 ---
 
+Glob is a tool used for just-in-time retrieval of context, alongside grep.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

@@ -2,6 +2,8 @@
 title: "paired significance testing"
 ---
 
+Paired significance testing is a method that separates real deltas from noise.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

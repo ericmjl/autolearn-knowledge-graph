@@ -2,7 +2,7 @@
 title: "evaluation drift"
 ---
 
-Evaluation drift is a structural, multi-layered phenomenon in which prompt edits, model or tool-schema changes, new eval sets, and context growth shift the behavior a judge scores.
+Evaluation drift is the loss of validity of an evaluation: the instrument stops measuring the behavior the team cares about, so scores can look stable or improve while the product degrades.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

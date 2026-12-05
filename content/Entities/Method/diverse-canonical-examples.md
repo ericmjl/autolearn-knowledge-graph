@@ -2,6 +2,8 @@
 title: "Diverse canonical examples"
 ---
 
+Diverse canonical examples are a technique of curating representative examples instead of stuffing a prompt with edge-case lists, so examples can guide an agent.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

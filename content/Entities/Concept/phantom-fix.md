@@ -2,6 +2,8 @@
 title: "Phantom fix"
 ---
 
+A phantom fix is a failure mode where an agent mutates unrelated code to appease a flake and post hoc attributes the pass to its change.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

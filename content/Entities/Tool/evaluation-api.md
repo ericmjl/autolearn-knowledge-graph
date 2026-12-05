@@ -2,7 +2,7 @@
 title: "Evaluation API"
 ---
 
-An Evaluation API is a tool that scores recent production queries continuously.
+An Evaluation API is a tool that scores recent production traffic continuously as part of a continuous evaluation loop.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

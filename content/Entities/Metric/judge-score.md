@@ -2,6 +2,8 @@
 title: "judge score"
 ---
 
+Judge score is a metric used to score RAG quality.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

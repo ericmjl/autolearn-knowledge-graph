@@ -2,6 +2,8 @@
 title: "five-level categorical scale"
 ---
 
+A five-level categorical scale is the scoring scale used by Strands Agents' FaithfulnessEvaluator, ranging from Not At All 0.0 to Completely Yes 1.0 and passing at >= 0.5.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

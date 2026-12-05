@@ -2,6 +2,8 @@
 title: "long-horizon coherence"
 ---
 
+Long-horizon coherence comes from compaction, note-taking, and sub-agents: compaction summarizes and reinitiates, structured note-taking persists notes pulled back in later, and sub-agents explore with tens of thousands of tokens and return 1,000-2,000-token summaries.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Decision models"
 ---
 
+Decision models are a cheap, repeated alternative to guardrail models for safety classification.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

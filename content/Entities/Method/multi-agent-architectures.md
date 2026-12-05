@@ -2,6 +2,8 @@
 title: "multi-agent architectures"
 ---
 
+Multi-agent architectures are a technique agents use for long-horizon tasks instead of relying on a bigger window.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

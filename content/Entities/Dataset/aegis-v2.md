@@ -2,6 +2,8 @@
 title: "Aegis V2"
 ---
 
+Aegis V2 is a dataset used to compare decision models for risk and harm classification against human labels.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

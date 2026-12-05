@@ -25,3 +25,17 @@ GRASP is a query-adaptive graph retrieval framework for multi-hop biomedical que
 - **Blind-tail masking confirms the gain is not a query shortcut.** Masking the tail entity lowers Hits@1 for both models, but by less for GRASP (17.1% vs 19.1%); Path Recall falls only 2.1% for GRASP and 3.4% for MINERVA and GRASP keeps its lead.
 - **The structural proxy correlates with generation-level support but is not a substitute for it.** The proxy score correlates with per-question Path-Supported Atomic Fact Rate (r=0.73 to 0.83), but the classifier reaches F1 0.87 on synthetic corruption pools and only 0.78 on hard negatives from Stage B, and it still relies on upstream retrieval confidence that can be over-confident on wrong actions.
 - **Budget beyond three attempts gives little.** Raising I_max from one to three lowers the Unsupported Claim Rate from 17.3% to 15.1% and raises Hits@1 from 75.3% to 76.8%; a fourth attempt changes the Unsupported Claim Rate by only 0.1% and leaves Hits@1 unchanged.
+
+## Entities mentioned
+
+- [[Entities/Method/cross-attention-scorer|cross-attention scorer]] (Method)
+- [[Entities/Method/grasp|GRASP]] (Method)
+- [[Entities/Method/sufficiency-classifier|sufficiency classifier]] (Method)
+- [[Entities/Tool/minerva|MINERVA]] (Tool)
+- [[Entities/Dataset/medkgent-kg|MedKGent-KG]] (Dataset)
+- [[Entities/Dataset/pmc|PMC]] (Dataset)
+- [[Entities/Dataset/ritek|RiTeK]] (Dataset)
+- [[Entities/Metric/f1|F1]] (Metric)
+- [[Entities/Metric/hits-1|Hits@1]] (Metric)
+- [[Entities/Metric/path-recall|Path Recall]] (Metric)
+- [[Entities/Metric/unsupported-claim-rate|Unsupported-claim rate]] (Metric)

@@ -2,6 +2,8 @@
 title: "flake"
 ---
 
+A flake is flaky test behavior that corrupts an agent loop in four ways: phantom fix, false revert, token furnace, and the learned shortcut.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

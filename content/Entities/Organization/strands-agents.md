@@ -2,6 +2,8 @@
 title: "Strands Agents"
 ---
 
+Strands Agents is an organization that ships a FaithfulnessEvaluator that scores the most recent agent turn against the full conversation history.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

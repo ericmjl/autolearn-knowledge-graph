@@ -2,6 +2,8 @@
 title: "Progressive disclosure"
 ---
 
+Progressive disclosure is the layer-by-layer assembly of understanding, where each interaction yields context that informs the next decision while keeping only what is necessary in working memory.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

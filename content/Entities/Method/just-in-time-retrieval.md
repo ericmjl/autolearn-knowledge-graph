@@ -2,6 +2,8 @@
 title: "Just-in-time retrieval"
 ---
 
+Just-in-time retrieval is a technique where agents keep lightweight identifiers and dynamically load data at runtime with tools instead of pre-loading everything.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

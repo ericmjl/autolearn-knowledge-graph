@@ -3,11 +3,12 @@ title: "Qwen3-4B-Instruct-2507"
 ---
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer|Harness-evolution gains decompose into shortcuts, compute, and small residual transfer]] — "The validation-selected Qwen3-4B-Instruct-2507 harness lifts held-out test from 4% to 22%"
+- [[Source Notes/notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution|Notes on: Harness-Delta Attribution: What Evolves When We Talk About Harness Evolution?]] — "Validation-selected Qwen3-4B-Instruct-2507 improves held-out test from 4% to 22%"
 
 ## Relations
 

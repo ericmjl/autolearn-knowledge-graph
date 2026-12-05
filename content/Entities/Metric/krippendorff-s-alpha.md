@@ -2,7 +2,7 @@
 title: "Krippendorff's alpha"
 ---
 
-Krippendorff's alpha is a metric used to score judges, with 0.80 as the usual bar.
+Krippendorff's alpha is a measure of agreement used to score how well answers graded by one judge family agree with a juror from another.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

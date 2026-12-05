@@ -2,6 +2,8 @@
 title: "test determinism"
 ---
 
+Test determinism is the stability of a test suite that agents run; it is treated as an SLO with a flakiness budget, dashboard and owner, and gates autonomous-agent access.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

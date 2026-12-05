@@ -2,7 +2,7 @@
 title: "blast radius"
 ---
 
-A concept used to draw zones for agent work, separating areas that can use a tight agent loop from areas needing characterization tests or human review.
+Blast radius is the measure used to draw zones and match evaluation rigor, from tight agent loops in low-risk zones to human review and stronger evals in high-risk ones.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

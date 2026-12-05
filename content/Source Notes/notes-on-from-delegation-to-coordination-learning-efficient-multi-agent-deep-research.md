@@ -25,3 +25,17 @@ According to the paper, multi-agent deep-research systems should treat delegatio
 - **LEAD-RL beats shared-team-credit joint training on BrowseComp.** On BrowseComp, LEAD-RL reaches 73.49% accuracy versus 71.00% for joint RL with shared team credit, a 2.49-point gain, while reducing critical-path cost from 323.30 to 244.22 steps per question, a 24.5% decrease.
 - **Main-only and shared-credit RL both regress below SFT.** Main-only RL reaches 70.39% and joint shared-credit RL reaches 71.00% on BrowseComp, both below the 72.50% SFT initialization, while LEAD-RL improves accuracy while reducing critical-path cost 39.5% relative to SFT.
 - **Delegation efficiency is set by the longest subagent branch.** Critical-path cost is the main agent's tool-call steps plus the max subagent branch length per delegation event; launching more subagents does not shorten an unbalanced critical path, and parallel speedup is reported alongside answer quality and tokens.
+
+## Entities mentioned
+
+- [[Entities/Concept/credit-assignment|credit assignment]] (Concept)
+- [[Entities/Concept/delegation-as-active-context-management|delegation as active context management]] (Concept)
+- [[Entities/Concept/local-and-global-verification|local and global verification]] (Concept)
+- [[Entities/Method/lead-rl|LEAD-RL]] (Method)
+- [[Entities/Method/sft|SFT]] (Method)
+- [[Entities/Method/shared-team-credit-joint-training|shared-team-credit joint training]] (Method)
+- [[Entities/Method/training-time-contribution-rubric|training-time contribution rubric]] (Method)
+- [[Entities/Dataset/browsecomp|BrowseComp]] (Dataset)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/critical-path-cost|critical-path cost]] (Metric)
+- [[Entities/Paper/from-delegation-to-coordination-learning-efficient-multi-agent-deep-research|From Delegation to Coordination: Learning Efficient Multi-Agent Deep Research]] (Paper)

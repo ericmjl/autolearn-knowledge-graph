@@ -2,7 +2,7 @@
 title: "calibration set"
 ---
 
-A calibration set is a human-labeled set used to validate and recalibrate judges, kept frozen and versioned, with size depending on label marginals.
+A calibration set is a frozen, human-labeled dataset used to validate and recalibrate an LLM-as-judge; its size depends on the label marginals.
 
 **Type:** Dataset  
 **Mentioned in:** 6 notes

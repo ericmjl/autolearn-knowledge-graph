@@ -2,7 +2,7 @@
 title: "context rot"
 ---
 
-Context rot is the degradation of recall as input tokens or window size grow.
+Context rot is the degradation of recall as input-token window size grows, making context a finite resource.
 
 **Type:** Concept  
 **Mentioned in:** 4 notes

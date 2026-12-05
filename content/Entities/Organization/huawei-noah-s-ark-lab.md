@@ -2,6 +2,8 @@
 title: "Huawei Noah's Ark Lab"
 ---
 
+Huawei Noah's Ark Lab is an organization behind Forest-of-Thought (FoT), which scales test-time compute by combining multiple reasoning trees behind sparse activation, dynamic self-correction, and consensus-guided decision-making.
+
 **Type:** Organization  
 **Mentioned in:** 2 notes
 

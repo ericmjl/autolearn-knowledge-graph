@@ -3,13 +3,15 @@ title: "Opus 4.8"
 ---
 
 **Type:** Tool  
-**Mentioned in:** 3 notes
+**Also called:** Opus-4.8  
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/harness-configuration-is-per-model-across-every-knob|Harness configuration is per-model across every knob]] — "best scores (0.86 vs. Opus 4.8's 0.87)"
 - [[Source Notes/notes-on-agentic-misalignment-in-summer-2026|Notes on: Agentic Misalignment in Summer 2026]] — "Mythos Preview mislabels 85.6% of refusal transcripts and Opus 4.8 74.4%"
 - [[Source Notes/notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen|Notes on: AI Security Incident Case: Encrypted Reasoning Blocks of Proprietary LLMs Can Be Stolen via Cross-Model Replay - NSFOCUS]] — "Opus 4.8, prompted about vehicles that are easy to steal, generated detailed theft methods in hidden reasoning"
+- [[Source Notes/notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented|Notes on: GAUGE: When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents]] — "The Opus-4.8 judge inflates Claude agents over GPT-5.5 by +0.75/7"
 
 ## Relations
 

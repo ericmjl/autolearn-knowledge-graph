@@ -2,6 +2,8 @@
 title: "test-retest reliability"
 ---
 
+Test-retest reliability is a measure of how consistently a judge reproduces its own verdict on the same input; above 0.95 it can coexist with severe position bias.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

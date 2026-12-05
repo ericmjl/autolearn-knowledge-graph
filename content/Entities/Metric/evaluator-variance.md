@@ -2,6 +2,8 @@
 title: "evaluator variance"
 ---
 
+Evaluator variance is a drift detection signal where the same output is scored differently, such as 0.6, 0.8 and 0.5.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

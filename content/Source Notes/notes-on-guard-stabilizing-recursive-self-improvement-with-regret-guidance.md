@@ -25,3 +25,32 @@ GUARD is a reference-free continual harness-evolution framework for autonomous a
 - **Soft-HURT gates promotion on gains outweighing induced regressions.** A candidate promotes only if |Q-| <= h_max, |Q+| >= [|Q-| > 0], and net gain exceeds induced hurt beyond delta_noise. Isolated regressions trigger at most one in-round [iff] scope-guard repair; rejected edits are logged to a deduplicated ledger window so refused changes are not repeated verbatim.
 - **Gating yields non-regression and 19/19 verified promotions.** Under the gate, self-review scores are non-decreasing on each round's gated buffer; every one of the 19/19 execution-gated Soft-HURT promotions across Drift Gauntlet, EvoHarnessBench, and professional suites satisfied Delta_test >= 0 on held-out tasks, with 15/19 strictly positive.
 - **GUARD improves without forgetting and at lower token cost.** On Drift Gauntlet it is the only arm whose stream-mean never drops (0/12 block transitions, zero post-block forgetting on all four streams), outranks GEPA on final mean (73.22% vs 72.40%), cuts tokens per task by 54.5% versus the base agent, and is the only method with no negative backward or forward transfer on EvoHarnessBench.
+
+## Entities mentioned
+
+- [[Entities/Concept/catastrophic-forgetting|Catastrophic forgetting]] (Concept)
+- [[Entities/Concept/harness|harness]] (Concept)
+- [[Entities/Concept/pre-execution-atomic-binary-checklists|Pre-execution atomic binary checklists]] (Concept)
+- [[Entities/Concept/recursive-self-improvement|Recursive Self-Improvement]] (Concept)
+- [[Entities/Concept/self-editing-harness-loops|Self-editing harness loops]] (Concept)
+- [[Entities/Concept/tokens-per-task|tokens per task]] (Concept)
+- [[Entities/Method/free-form-reflection|Free-form reflection]] (Method)
+- [[Entities/Method/frequency-ranking-1-obey|Frequency ranking 1-obey]] (Method)
+- [[Entities/Method/gepa|GEPA]] (Method)
+- [[Entities/Method/paired-directional-regret|paired directional regret]] (Method)
+- [[Entities/Method/parallel-candidate-pooling|Parallel candidate pooling]] (Method)
+- [[Entities/Method/regret-guidance|Regret Guidance]] (Method)
+- [[Entities/Method/sequential-search|Sequential search]] (Method)
+- [[Entities/Method/soft-hurt|Soft-HURT]] (Method)
+- [[Entities/Method/two-layer-grading|Two-layer grading]] (Method)
+- [[Entities/Method/two-layer-self-reviewer|two-layer self-reviewer]] (Method)
+- [[Entities/Tool/base-agent|base agent]] (Tool)
+- [[Entities/Dataset/drift-gauntlet|Drift Gauntlet]] (Dataset)
+- [[Entities/Dataset/evoharnessbench|EvoHarnessBench]] (Dataset)
+- [[Entities/Dataset/past-bench|PAST-Bench]] (Dataset)
+- [[Entities/Dataset/professional-suites|professional suites]] (Dataset)
+- [[Entities/Metric/delta_test|Delta_test]] (Metric)
+- [[Entities/Metric/final-mean|final mean]] (Metric)
+- [[Entities/Metric/group-standardized-fitness|group-standardized fitness]] (Metric)
+- [[Entities/Metric/within-group-standardized-fitness|Within-group standardized fitness]] (Metric)
+- [[Entities/Paper/guard|GUARD]] (Paper)

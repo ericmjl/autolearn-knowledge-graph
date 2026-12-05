@@ -2,7 +2,7 @@
 title: "WildGuardTest"
 ---
 
-WildGuardTest is a dataset used to measure request-harm F2.
+WildGuardTest is a dataset of exchanges used to evaluate request-harm and answer-harm F2 for safety and risk classification.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

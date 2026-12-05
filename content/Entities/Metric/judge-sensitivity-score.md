@@ -2,6 +2,8 @@
 title: "Judge Sensitivity Score"
 ---
 
+Judge Sensitivity Score measures how much paraphrasing an evaluation prompt without changing its meaning shifts a judge's verdict.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

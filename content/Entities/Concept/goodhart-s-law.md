@@ -2,7 +2,7 @@
 title: "Goodhart's law"
 ---
 
-Goodhart's law is the mechanism by which selecting for a proxy fails in four Garrabrant variants: regressional, extremal, causal and adversarial.
+Goodhart's law is a concept describing how selecting for or optimizing a proxy can break down, so high benchmark numbers can coexist with mediocre real-world reliability.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

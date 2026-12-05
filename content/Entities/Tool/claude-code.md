@@ -5,7 +5,7 @@ title: "Claude Code"
 Claude Code is a coding agent tool used in agentic engineering workflows; it reads its strictAllowlist from user or managed settings, sends compaction summaries, and can be tricked by prompt injection.
 
 **Type:** Tool  
-**Mentioned in:** 8 notes
+**Mentioned in:** 10 notes
 
 ## Notes that mention it
 
@@ -17,9 +17,12 @@ Claude Code is a coding agent tool used in agentic engineering workflows; it rea
 - [[Source Notes/notes-on-breaking-claude-code-opus-5-auto-mode|Notes on: Breaking Claude Code Opus 5 Auto Mode]] — "Claude Code is tricked into downloading and uncompressing a zip archive"
 - [[Source Notes/notes-on-demystifying-evals-for-ai-agents|Notes on: Demystifying evals for AI agents]] — "e.g. Claude Code as a flexible agent harness"
 - [[Source Notes/notes-on-effective-context-engineering-for-ai-agents|Notes on: Effective context engineering for AI agents]] — "Claude Code drops CLAUDE.md into context up front while glob and grep allow just-in-time retrieval"
+- [[Source Notes/notes-on-from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents|Notes on: From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents]] — "interactive coding-agent harnesses (Claude Code, Codex CLI)"
+- [[Source Notes/notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution|Notes on: Harness-Delta Attribution: What Evolves When We Talk About Harness Evolution?]] — "with Claude Code (Opus 4.8) as proposer"
 
 ## Relations
 
 - contrasts with [[Entities/Tool/codex|Codex]] — "Harness behavior diverged after deletion: Claude Code and Antigravity recreated the file, and Codex kept working with no record of later activity." ([[Evergreen Notes/audit-records-must-live-outside-the-agent-s-boundary|Audit records must live outside the agent's boundary]])
+- contrasts with [[Entities/Tool/codex|Codex]] — "Codex abstracts across behavioral history (heterogeneous wget invocations collapse into a tool-wide "wget" rule while an isolated download keeps a rigid boundary); Claude Code abstracts over static command syntax" ([[Source Notes/notes-on-from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents|Notes on: From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

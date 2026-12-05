@@ -2,6 +2,8 @@
 title: "golden evaluation set"
 ---
 
+A golden evaluation set is a set of hand-labelled examples that predates the current models, used to track accuracy over time and detect drift when scores drop.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "LLM evaluation"
 ---
 
-LLM evaluation is a continuous function of development and operations, not a release gate, built through pre-merge CI, post-deploy sampling and flagging, and a learning loop that turns failures into new test cases.
+LLM evaluation is the continuous checking of model quality across development and operations, not a one-time release gate. It can drift as generators, product surfaces and distributions change, so scores may stop tracking actual quality.
 
 **Type:** Concept  
 **Also called:** LLM evaluations  

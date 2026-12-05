@@ -2,7 +2,7 @@
 title: "Cohen's kappa"
 ---
 
-Cohen's kappa is a chance-corrected agreement metric used to score judge reliability, tracked against a 0.6 bar and reported alongside exact match.
+Cohen's kappa is a chance-corrected agreement metric used to score judge reliability, reported alongside exact match and used for trust and rubric-revision thresholds.
 
 **Type:** Metric  
 **Mentioned in:** 4 notes

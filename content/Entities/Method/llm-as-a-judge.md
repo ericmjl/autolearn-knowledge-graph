@@ -6,7 +6,7 @@ LLM-as-a-judge is a method that uses an LLM to score or label outputs, claims, o
 
 **Type:** Method  
 **Also called:** LLM judge, LLM judges, LLM-as-judge  
-**Mentioned in:** 28 notes
+**Mentioned in:** 29 notes
 
 ## Notes that mention it
 
@@ -33,6 +33,7 @@ LLM-as-a-judge is a method that uses an LLM to score or label outputs, claims, o
 - [[Source Notes/notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow|Notes on: Continuous LLM Evaluation: A Practical Guide for Production Teams \| MLflow]] — "LLM judges need calibration against human labels before being trusted."
 - [[Source Notes/notes-on-ears-explanatory-abstention-for-reliable-sub-agent-modeling-in-large-scale-multi-agent|Notes on: EARS: Explanatory Abstention for Reliable Sub-Agent Modeling in Large-Scale Multi-Agent Systems]] — "calibrates LLM-as-a-Judge models iteratively on that seed set"
 - [[Source Notes/notes-on-evaluation-how-do-you-know-any-of-this-is-working|Notes on: Evaluation: how do you know any of this is working?]] — "Answers scored by an LLM judge from one family and re-graded by a juror from another agreed at Krippendorff's alpha = 0.764"
+- [[Source Notes/notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented|Notes on: GAUGE: When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents]] — "When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents"
 - [[Source Notes/notes-on-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt|Notes on: GitHub - paradime-io/dbt-llm-evals: The warehouse-native LLM evaluation package for dbt™ - monitor AI quality without data egress]] — "It scores outputs with an LLM-as-a-Judge against baseline examples.**"
 - [[Source Notes/notes-on-llm-agent-evals-graders-metrics-and-release-gates|Notes on: LLM Agent Evals: Graders, Metrics, and Release Gates]] — "a calibrated LLM-as-judge"
 - [[Source Notes/notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive|Notes on: Online vs offline evaluation for LLM apps \| HoneyHive]] — "Python evaluators can often run at 100% while LLM judges are sampled"

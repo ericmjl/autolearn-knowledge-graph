@@ -2,6 +2,8 @@
 title: "Model drift"
 ---
 
+Model drift is a change in inputs or behavior, distinct from evaluation drift, which is a change in validity of the measurement.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

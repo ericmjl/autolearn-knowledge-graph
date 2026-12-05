@@ -25,3 +25,17 @@ Harness-Delta Attribution (HDA) decomposes the score gain from harness evolution
 - **Strong executors see no held-out gain despite honest scaffolding.** Qwen3.6-27B rises from 77% to 85% on training but from 66% to 64% on test; Qwen3-Coder-30B-A3B-Instruct rises from 56% to 69% on training but drops from 40% to 34% on test, with validation selection recovering only part (to 44%).
 - **Validation-based selection offers limited protection.** Compared with train-selected harnesses, val-selected harnesses improve test performance by +8.0% (ALFWorld), +0.8% (LiveMath), +8.0% (SWE-bench Verified), and -0.4 CU (CREATE), but remain 5.9%, 11.7%, 9.3%, and 9.3 CU below the corresponding training gains. Validation feedback reduces overfitting; it does not eliminate it.
 - **Train-selected harnesses often regress on held-out tasks.** In 4 of the 16 settings, the train-selected harness performs worse than the baseline on the held-out set. ALFWorld's held-out gains look large but come from overfitting to dataset artifacts and data leakage, giving weak evidence of generalizable improvement.
+
+## Entities mentioned
+
+- [[Entities/Concept/generalizable-improvement|generalizable improvement]] (Concept)
+- [[Entities/Concept/harness-delta-attribution|Harness-Delta Attribution]] (Concept)
+- [[Entities/Concept/overfitting|overfitting]] (Concept)
+- [[Entities/Concept/test-time-scaling|test-time scaling]] (Concept)
+- [[Entities/Method/validation-based-selection|Validation-based selection]] (Method)
+- [[Entities/Tool/claude-code|Claude Code]] (Tool)
+- [[Entities/Tool/qwen3-4b-instruct-2507|Qwen3-4B-Instruct-2507]] (Tool)
+- [[Entities/Dataset/alfworld|ALFWorld]] (Dataset)
+- [[Entities/Dataset/create|CREATE]] (Dataset)
+- [[Entities/Dataset/livemath|LiveMath]] (Dataset)
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)

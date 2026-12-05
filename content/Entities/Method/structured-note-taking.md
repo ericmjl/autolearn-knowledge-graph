@@ -2,6 +2,8 @@
 title: "structured note-taking"
 ---
 
+Structured note-taking is a technique agents use for long-horizon tasks, alongside compaction and multi-agent architectures, instead of relying on a bigger window.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

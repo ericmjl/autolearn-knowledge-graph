@@ -2,6 +2,8 @@
 title: "Dynamic self-correction"
 ---
 
+Dynamic self-correction is a mechanism that triggers correction when model confidence is low, based on predicted logits scores falling below a predefined threshold.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "metadata"
 ---
 
-Metadata is the cue used to pull data just-in-time, alongside lightweight identifiers.
+Metadata is lightweight information that cues agents to pull data just-in-time and shapes how and when they use it. Folder hierarchies, naming conventions, timestamps and file sizes help agents understand information.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

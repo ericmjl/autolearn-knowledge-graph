@@ -2,6 +2,8 @@
 title: "detection signals"
 ---
 
+Detection signals are indicators that LLM evaluations drift, such as pass-rate changes without product change, static pass rates despite product changes, missed production incidents, rising evaluator variance, and an eval stopping firing.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

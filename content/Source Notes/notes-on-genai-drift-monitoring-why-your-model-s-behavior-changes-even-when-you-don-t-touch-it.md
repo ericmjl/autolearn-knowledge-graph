@@ -24,3 +24,18 @@ This page argues that AI model accuracy at launch quietly degrades in production
 - **LLM drift is semantic, not statistical.** Providers updating models without notice cause prompt decay (prompts that once worked degrade without changing), embedding drift moves retrieval semantics invisibly, and quality signals like factual consistency, hallucination rate, and response structure replace distribution tests.
 - **Response to drift should be tiered and gated.** Moderate drift calls for recalibration, significant concept drift requires full retraining, triggers are tied to business-impact tiers and human-in-the-loop checkpoints review validation results before promotion, with scheduled retraining for major updates and adaptive learning for incremental adjustments.
 - **Refresh cadence must be matched to the domain.** E-commerce recommendation models commonly need retraining every 2-4 weeks; organizations often discover less than half their production models have continuous evaluation; real eval cadence should be tuned per-model based on data dynamics and decision criticality.
+
+## Entities mentioned
+
+- [[Entities/Concept/concept-drift|Concept drift]] (Concept)
+- [[Entities/Concept/continuous-evaluation|Continuous evaluation]] (Concept)
+- [[Entities/Concept/data-drift|Data drift]] (Concept)
+- [[Entities/Concept/embedding-drift|embedding drift]] (Concept)
+- [[Entities/Concept/llm-drift|LLM drift]] (Concept)
+- [[Entities/Concept/prompt-decay|prompt decay]] (Concept)
+- [[Entities/Concept/schema-drift|schema drift]] (Concept)
+- [[Entities/Method/pipeline-validation|pipeline validation]] (Method)
+- [[Entities/Method/real-time-monitoring|real-time monitoring]] (Method)
+- [[Entities/Method/scheduled-batch-evaluation|scheduled batch evaluation]] (Method)
+- [[Entities/Method/shadow-model-comparison|shadow model comparison]] (Method)
+- [[Entities/Method/statistical-distribution-tests|statistical distribution tests]] (Method)

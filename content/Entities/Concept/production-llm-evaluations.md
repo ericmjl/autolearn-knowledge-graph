@@ -2,6 +2,8 @@
 title: "production LLM evaluations"
 ---
 
+Production LLM evaluations are evaluations that silently drift out of sync with reality as generator models, product surface, and traffic distribution change.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "evals"
 ---
 
-Evals are a technique that score the full interaction, not just the final answer, to catch gaps.
+Evals are a method for checking whether a system works, scoring the full interaction rather than only the final answer and matching the eval to the blast radius.
 
 **Type:** Method  
 **Also called:** eval  

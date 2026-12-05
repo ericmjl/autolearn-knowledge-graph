@@ -2,7 +2,7 @@
 title: "Human labels"
 ---
 
-Human labels are human judgments used to calibrate and check judges, including agreement on live traffic and samples.
+Human labels are people-provided reference labels used to calibrate judges and measure agreement on golden datasets and live traffic.
 
 **Type:** Concept  
 **Mentioned in:** 4 notes

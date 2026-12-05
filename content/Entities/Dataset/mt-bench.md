@@ -2,6 +2,8 @@
 title: "MT-Bench"
 ---
 
+MT-Bench is a benchmark used to evaluate LLM-as-a-judge models, where raw agreement and Cohen's kappa are compared. It is one of the benchmarks in large-scale judge-model evaluations.
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

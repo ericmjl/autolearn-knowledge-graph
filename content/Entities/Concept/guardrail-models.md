@@ -2,6 +2,8 @@
 title: "Guardrail models"
 ---
 
+Guardrail models are separate models used for safety classification, and they add inference latency and computational resources.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

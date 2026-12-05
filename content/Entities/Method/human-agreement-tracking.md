@@ -2,6 +2,8 @@
 title: "Human agreement tracking"
 ---
 
+Human agreement tracking is a method that scores a small labeled audit set on a fixed cadence and tracks agreement between scorer and human labels.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

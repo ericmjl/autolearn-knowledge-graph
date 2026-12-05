@@ -2,6 +2,8 @@
 title: "Quarantine gates"
 ---
 
+Quarantine gates are prerequisites, not cleanup, for autonomous-agent access, with test determinism treated as an SLO that agent access is gated on.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

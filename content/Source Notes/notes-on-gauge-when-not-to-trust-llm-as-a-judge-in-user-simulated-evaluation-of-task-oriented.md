@@ -24,3 +24,28 @@ GAUGE audits the composite simulator-plus-judge release gate for task-oriented a
 - **Out-of-sample recalibration does not transfer.** Human-anchored persona-reweighting lifts in-sample validity from rho=0.71 to 0.80 but degrades to rho=0.68 under leave-one-stratum-out; a four-judge average reproduces the best single judge's 31% error rate because the judges correlate 0.67-0.98 and flip the same pairs.
 - **Calibrated abstention is the one signal that reduces near-equal error.** Declining pairs whose gate gap is within sampling noise halves error on the pairs it ranks (14.8%).
 - **The release gate should be run as a cadence, not a fixed schedule.** Run the cheap signal on every config change and the expensive audit on a trigger (judge or simulator change, candidate-pool shift, or near-equal candidate set) rather than a fixed calendar.
+
+## Entities mentioned
+
+- [[Entities/Concept/composite-simulator-plus-judge-release-gate|composite simulator-plus-judge release gate]] (Concept)
+- [[Entities/Concept/construct-validity|construct validity]] (Concept)
+- [[Entities/Concept/gates|gates]] (Concept)
+- [[Entities/Concept/ranking-validity|ranking validity]] (Concept)
+- [[Entities/Concept/satisfaction|Satisfaction]] (Concept)
+- [[Entities/Concept/task-oriented-agents|Task-Oriented Agents]] (Concept)
+- [[Entities/Concept/user-simulated-evaluation|User-Simulated Evaluation]] (Concept)
+- [[Entities/Method/calibrate-then-trust-cadence|calibrate-then-trust cadence]] (Method)
+- [[Entities/Method/calibrated-abstention|calibrated abstention]] (Method)
+- [[Entities/Method/completion-bit|completion bit]] (Method)
+- [[Entities/Method/four-judge-average|four-judge average]] (Method)
+- [[Entities/Method/human-anchored-persona-reweighting|Human-anchored persona-reweighting]] (Method)
+- [[Entities/Method/judge-free-completion-bit|judge-free completion bit]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/prompt-repair|prompt repair]] (Method)
+- [[Entities/Tool/claude|Claude]] (Tool)
+- [[Entities/Tool/gpt-5.5|GPT-5.5]] (Tool)
+- [[Entities/Tool/opus-4.8|Opus 4.8]] (Tool)
+- [[Entities/Dataset/simulatorarena|SimulatorArena]] (Dataset)
+- [[Entities/Dataset/tau-2-bench|tau^2-bench]] (Dataset)
+- [[Entities/Metric/rho|rho]] (Metric)
+- [[Entities/Paper/gauge|GAUGE]] (Paper)

@@ -2,6 +2,8 @@
 title: "MATH"
 ---
 
+MATH is a dataset used to compare reasoning accuracy across difficulty levels.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

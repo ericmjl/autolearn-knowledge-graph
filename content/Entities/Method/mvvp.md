@@ -2,6 +2,8 @@
 title: "MVVP"
 ---
 
+MVVP is a minimum viable validation protocol for LLM judges: it uses a frozen human-labeled calibration set, replicate judgments at fixed temperature, AB/BA pairwise orderings, and reports chance-corrected agreement, position bias, verbosity bias and flip rate with confidence intervals.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

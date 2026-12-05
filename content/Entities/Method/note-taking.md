@@ -2,6 +2,8 @@
 title: "note-taking"
 ---
 
+Note-taking is a technique for long-horizon coherence in which persistent notes are written and pulled back into context later, used when tasks exceed the context window.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

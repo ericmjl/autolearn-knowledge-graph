@@ -846,6 +846,13 @@
   "publication": "langfuse.com",
   "date": "2026-11-11"
  },
+ "how-to-regression-test-self-evolving-ai-agent-edits": {
+  "title": "How to regression-test self-evolving AI agent edits",
+  "url": "https://bonfiresystems.com/blog/regression-test-self-evolving-ai-agent-edits",
+  "authors": "Youssef Hemimy",
+  "publication": "Bonfire Systems",
+  "date": "2026-10-18"
+ },
  "how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies": {
   "title": "How to sandbox AI agents in 2026: Firecracker, gVisor, runtimes & isolation strategies",
   "url": "https://dev.to/aiagentengineering/how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies-14pk",

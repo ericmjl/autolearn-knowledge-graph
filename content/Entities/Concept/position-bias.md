@@ -2,7 +2,7 @@
 title: "Position bias"
 ---
 
-Position bias is a judge bias in which the verdict depends on a response's position in a pairwise comparison; it is exposed by placing the same response in both positions and demanding a tie.
+Position bias is a judge failure mode where the verdict favors whichever answer sits in a particular position rather than the better answer.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

@@ -2,6 +2,8 @@
 title: "component-level traces"
 ---
 
+Component-level traces are traces that show what is wrong, surfacing token/cost drift before quality drift.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

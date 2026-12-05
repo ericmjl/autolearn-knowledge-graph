@@ -2,7 +2,7 @@
 title: "evaluation set"
 ---
 
-An evaluation set is the set used to decide whether an output is accepted for its task class.
+An evaluation set is a living artifact of representative production examples, split into a dev set for rapid iteration and a rarely-touched test set that provides unbiased ground truth; passing it marks a unit accepted for its task class.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

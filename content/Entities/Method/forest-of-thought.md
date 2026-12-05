@@ -2,6 +2,8 @@
 title: "Forest-of-Thought"
 ---
 
+Forest-of-Thought (FoT) is a method that scales test-time compute by combining multiple reasoning trees behind sparse activation, dynamic self-correction, and consensus-guided decision-making instead of single-pass reasoning.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

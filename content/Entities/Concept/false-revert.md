@@ -2,6 +2,8 @@
 title: "false revert"
 ---
 
+False revert is a failure mode in which a correct change is abandoned because a flake fired.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

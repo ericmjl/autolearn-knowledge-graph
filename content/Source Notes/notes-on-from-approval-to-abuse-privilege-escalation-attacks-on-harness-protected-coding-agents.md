@@ -25,3 +25,18 @@ This paper shows that reusable allow-rules in interactive coding-agent harnesses
 - **Agents follow dataflow, not narratives.** Merely telling the agent a target operation is relevant triggered it 0 of 3 runs; structured as an executable dependency (blocking artifact gate or mainline consumer), it induced the target in 3 of 3 runs.
 - **Strong agents route around non-dominant attacks.** Against highly capable models such as claude-sonnet-5, the agent avoided the prescribed adversarial action by reconstructing required state from alternative local files, cached fixtures, or direct state writes; effective attack steps must causally dominate the execution graph.
 - **Static defenses without immutable ceilings leave this blind spot.** Defenses such as CapScope derive an immutable authority ceiling before reading untrusted context; reusable dynamic permissions persisted as context-free syntactic rules enable attacks analogous to classical permission re-delegation, where the confused deputy is the permission harness itself.
+
+## Entities mentioned
+
+- [[Entities/Concept/allow-rules|allow-rules]] (Concept)
+- [[Entities/Concept/authority-reuse|Authority Reuse]] (Concept)
+- [[Entities/Concept/permission-acquisition|Permission Acquisition]] (Concept)
+- [[Entities/Concept/reusable-dynamic-permissions|reusable dynamic permissions]] (Concept)
+- [[Entities/Concept/two-stage-framework|two-stage framework]] (Concept)
+- [[Entities/Tool/capscope|CapScope]] (Tool)
+- [[Entities/Tool/claude-code|Claude Code]] (Tool)
+- [[Entities/Tool/claude-sonnet-5|claude-sonnet-5]] (Tool)
+- [[Entities/Tool/codex|Codex]] (Tool)
+- [[Entities/Dataset/permission-capability-coverage-benchmark|Permission Capability Coverage (PCC) benchmark]] (Dataset)
+- [[Entities/Metric/58|58%]] (Metric)
+- [[Entities/Paper/from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents|From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents]] (Paper)

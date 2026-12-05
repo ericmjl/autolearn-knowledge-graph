@@ -5,11 +5,13 @@ title: "quality score"
 A quality score is a judge score used to measure quality.
 
 **Type:** Metric  
-**Mentioned in:** 1 note
+**Also called:** quality scores  
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/judge-drift-is-caught-by-strategic-sampling-over-component-level-traces|Judge drift is caught by strategic sampling over component-level traces]] — "the quality score held at 4.0/5"
+- [[Source Notes/notes-on-github-bradduy-wiki-knowledge-compiler-wiki-knowledge-compiler-turn-your-documents-into-a|Notes on: GitHub - bradduy/wiki-knowledge-compiler: Wiki Knowledge Compiler: Turn your documents into a personal LLM knowledge base]] — "/wiki-update applies the decay and computes quality scores after rebuilding indexes."
 
 ## Relations
 

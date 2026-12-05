@@ -2,6 +2,8 @@
 title: "False negatives and false positives"
 ---
 
+False negatives and false positives are known failure modes of faithfulness evaluation; overly strict evaluation can mark reasonable inferences as unfaithful.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

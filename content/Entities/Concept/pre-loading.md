@@ -2,6 +2,8 @@
 title: "pre-loading"
 ---
 
+Pre-loading is the practice of loading everything up front rather than retrieving data just-in-time at runtime.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

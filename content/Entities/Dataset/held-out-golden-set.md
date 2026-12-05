@@ -2,6 +2,8 @@
 title: "held-out golden set"
 ---
 
+Held-out golden set is a dataset used to track evaluator accuracy.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

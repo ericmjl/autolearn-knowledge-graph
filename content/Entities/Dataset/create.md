@@ -3,11 +3,12 @@ title: "CREATE"
 ---
 
 **Type:** Dataset  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer|Harness-evolution gains decompose into shortcuts, compute, and small residual transfer]] — "In CREATE, much of the gain is extra inference compute, and a call-matched baseline recovers 49% of the gain for Claude Haiku 4.5 and even outperforms the evolved harness for Qwen3.6-35B-A3B."
+- [[Source Notes/notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution|Notes on: Harness-Delta Attribution: What Evolves When We Talk About Harness Evolution?]] — "CREATE gains are mostly test-time scaling."
 
 ## Relations
 

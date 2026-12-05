@@ -2,7 +2,7 @@
 title: "GSM8K"
 ---
 
-GSM8K is a benchmark for arithmetic reasoning used to measure large-language-model performance, including chain-of-thought and multi-path reasoning results.
+GSM8K is a benchmark used to measure large language model reasoning accuracy, especially arithmetic, with results reported as accuracy scores.
 
 **Type:** Dataset  
 **Mentioned in:** 6 notes

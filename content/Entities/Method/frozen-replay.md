@@ -2,7 +2,7 @@
 title: "frozen replay"
 ---
 
-Frozen replay is one of two signals that catch judge drift that the headline score cannot see.
+Frozen replay is a method for detecting judge drift by re-scoring a fixed sample of prepared evaluation inputs with the current judge and configuration.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

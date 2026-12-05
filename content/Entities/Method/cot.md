@@ -2,7 +2,7 @@
 title: "CoT"
 ---
 
-CoT is a chain-of-thought reasoning method that gives LLMs a step-by-step reasoning scaffold and can improve pairwise accuracy.
+CoT is a single-pass reasoning technique that gives an LLM a step-by-step reasoning scaffold.
 
 **Type:** Method  
 **Mentioned in:** 3 notes

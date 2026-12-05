@@ -2,6 +2,8 @@
 title: "online instrumentation"
 ---
 
+Online instrumentation is a monitoring approach that logs retrieval traces and answers, samples them, watches for drift, and captures user signals to catch regressions the golden set misses.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

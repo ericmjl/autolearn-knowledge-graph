@@ -2,7 +2,7 @@
 title: "Person entities"
 ---
 
-20 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
+22 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Person/addy-osmani|Addy Osmani]] (4): Addy Osmani is a practitioner who argues that coding agents need plans, specs, context, and verification rather than blind trust.
 - [[Entities/Person/karpathy|Karpathy]] (3)
@@ -12,6 +12,7 @@ title: "Person entities"
 - [[Entities/Person/abhijith-hk|Abhijith HK]] (1): Abhijith HK is the founder of Codewave who argues that a trustworthy agent eval evaluates the full job, including what the agent chose not to do, rather than the final message.
 - [[Entities/Person/andrej-karpathy|Andrej Karpathy]] (1)
 - [[Entities/Person/chase-w-hughes|Chase W Hughes]] (1)
+- [[Entities/Person/daniel-usvyat|Daniel Usvyat]] (1)
 - [[Entities/Person/hamel-husain|Hamel Husain]] (1)
 - [[Entities/Person/husain|Husain]] (1): Husain is a person associated with three levels of evaluation, unit tests, model/human eval, and A/B testing, kept as separate calls.
 - [[Entities/Person/jason-lemkin|Jason Lemkin]] (1)
@@ -22,5 +23,6 @@ title: "Person entities"
 - [[Entities/Person/simon-willison|Simon Willison]] (1)
 - [[Entities/Person/tian-pan|Tian Pan]] (1)
 - [[Entities/Person/tianpan|Tianpan]] (1)
+- [[Entities/Person/usvyat|Usvyat]] (1)
 - [[Entities/Person/wang|Wang]] (1)
 - [[Entities/Person/wei|Wei]] (1)

@@ -2,6 +2,8 @@
 title: "evaluator accuracy"
 ---
 
+Evaluator accuracy is a measure tracked against a held-out golden set to keep production LLM evaluations in sync with reality.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

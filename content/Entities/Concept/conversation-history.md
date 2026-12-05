@@ -2,6 +2,8 @@
 title: "conversation history"
 ---
 
+The full record of an agent's turns and tool executions, used as the reference for scoring the most recent agent turn.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

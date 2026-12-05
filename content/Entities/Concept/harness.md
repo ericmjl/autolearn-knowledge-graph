@@ -5,12 +5,13 @@ title: "harness"
 A harness is the setup around a model; an eval harness must account for finite held-out cases.
 
 **Type:** Concept  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model|Contamination can come from the prompt itself, not only from the harness around the model]] — "Contamination can come from the prompt itself, not only from the harness around the model."
 - [[Evergreen Notes/held-out-cases-are-finite-inventory-never-a-renewable-service|Held-out cases are finite inventory, never a renewable service]] — "so an eval harness needs an accounting discipline"
+- [[Source Notes/notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance|Notes on: GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance]] — "its inspectable harness (prompts, skills, tool rules, memory) evolves each round"
 
 ## Relations
 

@@ -2,6 +2,8 @@
 title: "real failures"
 ---
 
+Real failures are failures from production used to refresh a golden set on a schedule.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "Google"
 ---
 
-Google is an organization cited for the A2A agent-handoff protocol, the 2022 chain-of-thought prompting work, and reported flaky-test and reasoning-model findings.
+Google is an organization that published chain-of-thought prompting research, developed the A2A agent-communication protocol, and reported flaky-test statistics at scale.
 
 **Type:** Organization  
 **Mentioned in:** 6 notes

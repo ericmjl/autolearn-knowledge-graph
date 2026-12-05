@@ -5,11 +5,12 @@ title: "confidence scoring"
 Confidence scoring is a layer of a memory lifecycle for an LLM wiki, alongside supersession and retention decay, that helps keep weak or stale claims from reading as equally true.
 
 **Type:** Concept  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/a-compiled-wiki-needs-a-lifecycle-or-it-fills-with-plausible-noise|A compiled wiki needs a lifecycle or it fills with plausible noise]] — "the missing layers are confidence scoring, explicit supersession, retention decay, consolidation tiers, a typed graph, hybrid search, event-driven hooks, and quality controls"
+- [[Source Notes/notes-on-github-bradduy-wiki-knowledge-compiler-wiki-knowledge-compiler-turn-your-documents-into-a|Notes on: GitHub - bradduy/wiki-knowledge-compiler: Wiki Knowledge Compiler: Turn your documents into a personal LLM knowledge base]] — "It adds typed entity relationships, confidence scoring, supersession links, contradiction scoring by recency/authority/evidence, and retention decay where each page type (concepts, insights, drafts) has its own half-life in days."
 - [[Source Notes/notes-on-llm-wiki-v2-what-breaks-at-scale|Notes on: LLM Wiki v2: What Breaks at Scale]] — "a memory lifecycle (confidence scoring, supersession, retention decay)"
 
 ## Relations

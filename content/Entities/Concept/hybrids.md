@@ -2,6 +2,8 @@
 title: "hybrids"
 ---
 
+Hybrids are a strategy that combine up-front loading with just-in-time exploration, or wiki-first retrieval with RAG fallback for newly ingested pages.
+
 **Type:** Concept  
 **Also called:** hybrid strategy  
 **Mentioned in:** 2 notes

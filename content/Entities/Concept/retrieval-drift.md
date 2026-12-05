@@ -2,6 +2,8 @@
 title: "retrieval drift"
 ---
 
+Retrieval drift is a production LLM drift type where the vector DB returns irrelevant or stale context.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "prompt-engineering"
 ---
 
+Prompt engineering is the practice of shaping prompts and tool definitions so the model can use them reliably; for long-running agents it gives way to context engineering.
+
 **Type:** Method  
 **Also called:** prompt engineering  
 **Mentioned in:** 2 notes

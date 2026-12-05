@@ -2,6 +2,8 @@
 title: "Consensus-guided expert decision"
 ---
 
+Consensus-guided expert decision is a decision strategy that beats majority vote at scale, outperforming Majority Vote and Math Expert when five subtrees are activated.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

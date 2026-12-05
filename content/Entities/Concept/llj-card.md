@@ -2,6 +2,8 @@
 title: "LLJ card"
 ---
 
+An LLJ card is the field set a judge validation report carries: model version and provider, prompt and rubric text, sampling parameters, calibration set identity and version, and metrics such as kappa, position bias, and flip rate with confidence intervals.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

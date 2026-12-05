@@ -2,7 +2,7 @@
 title: "Raw agreement"
 ---
 
-Raw agreement is a measure used to validate judges, but it overstates chance-corrected discriminative ability by 33-41 percentage points and can pass while a judge scores the wrong thing.
+Raw agreement is a measure of agreement used to score judges; it overstates reliability and chance-corrected discriminative ability relative to Cohen's kappa.
 
 **Type:** Metric  
 **Mentioned in:** 3 notes

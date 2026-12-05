@@ -2,6 +2,8 @@
 title: "XSTest"
 ---
 
+XSTest is a dataset used to evaluate request screening and harm classification against human labels.
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

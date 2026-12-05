@@ -27,3 +27,17 @@ Stop at the first gate that fails. Classify every tool before writing retry logi
 ## What this builds on
 
 - [[retry-budgets-not-just-max-attempt-counts-bound-an-oracle-backed-loop|Retry budgets, not just max attempt counts, bound an oracle-backed loop]]
+
+## Entities mentioned
+
+- [[Entities/Concept/backoff|backoff]] (Concept)
+- [[Entities/Concept/classification-gate|classification gate]] (Concept)
+- [[Entities/Concept/dead-letter-queue|dead-letter queue]] (Concept)
+- [[Entities/Concept/error-class|error class]] (Concept)
+- [[Entities/Concept/eval-set|eval set]] (Concept)
+- [[Entities/Concept/failure-budget|failure budget]] (Concept)
+- [[Entities/Concept/idempotency-key|idempotency key]] (Concept)
+- [[Entities/Concept/production-traces|production traces]] (Concept)
+- [[Entities/Concept/retry-budget|retry budget]] (Concept)
+- [[Entities/Tool/execution-wrapper|Execution wrapper]] (Tool)
+- [[Entities/Person/usvyat|Usvyat]] (Person)

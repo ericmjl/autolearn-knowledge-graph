@@ -25,3 +25,13 @@ Distributed LLM-agent teams can read the latest shared state and still act on an
 - **Dependency scoping lowers cost while the action uses a sparse subset of state.** PlanFence lowers median stall from 115.5 to 67.8 ms/action at 8 loopback keys and from 199.2 to 66.0 ms/action at 128 keys versus batched all-key validation, with traffic near 8.1 KiB/action versus 16.4-81.7 KiB/action.
 - **Dependency-scoped checks converge to all-key checks as the dependency set grows.** At d=1, PlanFence lowers stall 14.9% and traffic 50.6%; at d=2, stall is a practical tie with 32.0% lower traffic; at d=8=|X|, both stall and traffic become practical ties.
 - **Lineage failures fail closed.** Missing parent, missing declaration, unavailable or malformed owner response, or a second version change blocks the action; validation without replanning blocks all 3,000 detected races, while replanning turns all of them into valid actions.
+
+## Entities mentioned
+
+- [[Entities/Concept/freshness-only-executor|freshness-only executor]] (Concept)
+- [[Entities/Concept/owner-head-freshness|owner-head freshness]] (Concept)
+- [[Entities/Concept/stale-plan-execution|stale-plan execution]] (Concept)
+- [[Entities/Method/centralized-lineage|centralized lineage]] (Method)
+- [[Entities/Metric/stall|stall]] (Metric)
+- [[Entities/Metric/traffic|Traffic]] (Metric)
+- [[Entities/Paper/planfence|PlanFence]] (Paper)

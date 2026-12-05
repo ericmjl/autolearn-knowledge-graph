@@ -2,6 +2,8 @@
 title: "continuous evaluation loop"
 ---
 
+A continuous evaluation loop scores recent production traffic through an Evaluation API.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

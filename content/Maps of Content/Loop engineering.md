@@ -87,6 +87,7 @@
 - [[notes-on-agent-eval-gold-set-drift-three-numbers-that-catch-your-labeled-reference-set-rotting|Agent eval gold set drift: three numbers that catch your labeled reference set rotting before a model swap ships on it]]
 - [[notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token|The Retry Storm Problem in Agentic Systems: Why Every Failed Tool Call Burns Your Token Budget - TianPan.co]]
 - [[notes-on-naive-retries-are-quietly-wrecking-your-production-agent|Naive Retries Are Quietly Wrecking Your Production Agent]]
+- [[notes-on-how-to-regression-test-self-evolving-ai-agent-edits|How to regression-test self-evolving AI agent edits]]
 
 ## Notes
 
@@ -169,6 +170,7 @@
 - [[deferred-compression-must-run-off-the-critical-path|Deferred compression must run off the critical path]]
 - [[gold-set-drift-signals-re-baseline-the-eval-itself-not-just-the-model|Gold-set drift signals re-baseline the eval itself, not just the model]]
 - [[retry-budgets-not-just-max-attempt-counts-bound-an-oracle-backed-loop|Retry budgets, not just max attempt counts, bound an oracle-backed loop]]
+- [[delayed-safety-regression-not-the-one-shot-win-gates-promotion-of-harness-edits|Delayed safety regression, not the one-shot win, gates promotion of harness edits]]
 
 ## Open questions
 

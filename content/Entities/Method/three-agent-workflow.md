@@ -2,6 +2,8 @@
 title: "three-agent workflow"
 ---
 
+A three-agent workflow uses an orchestrator, a fixer and a cheap verifier to work on flaky tests.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

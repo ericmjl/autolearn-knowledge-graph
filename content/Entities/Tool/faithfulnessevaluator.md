@@ -2,6 +2,8 @@
 title: "FaithfulnessEvaluator"
 ---
 
+FaithfulnessEvaluator is a tool shipped by Strands Agents that scores the most recent agent turn against the full conversation history, including tool executions, using a five-level scale from 0.0 to 1.0, passing at >= 0.5, and returning step-by-step reasoning plus a categorical label.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

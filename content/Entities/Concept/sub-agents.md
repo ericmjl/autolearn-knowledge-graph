@@ -2,7 +2,7 @@
 title: "sub-agents"
 ---
 
-Sub-agents are helper agents used in long-horizon work; their 1,000-2,000-token summaries keep working memory clean.
+Sub-agents are a long-horizon context-management pattern in which agents explore with tens of thousands of tokens and return 1,000-2,000-token summaries.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

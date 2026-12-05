@@ -2,6 +2,8 @@
 title: "dev set"
 ---
 
+A dev set is the part of a living evaluation set used during rapid iteration, distinct from a rarely-touched test set that provides an unbiased ground truth.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

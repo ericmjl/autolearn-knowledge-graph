@@ -2,7 +2,7 @@
 title: "calibration"
 ---
 
-Calibration is the process of checking that a judge or scorer is reliable, such as rerunning the same judgment and flagging unreliable inputs, and is a precondition for trusting LLM judges.
+Calibration is the process of checking and maintaining an LLM judge's agreement with human labels, rerunning judgments and absorbing corrections so the evaluator stays valid.
 
 **Type:** Concept  
 **Mentioned in:** 6 notes

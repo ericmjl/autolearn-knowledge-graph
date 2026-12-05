@@ -2,6 +2,8 @@
 title: "ToT"
 ---
 
+ToT is a tree-based reasoning method with leaf nodes, used as a baseline for test-time compute scaling and compared against CoT and FoT.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 
