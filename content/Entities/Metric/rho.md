@@ -2,7 +2,7 @@
 title: "rho"
 ---
 
-Rho is a measure of ranking validity.
+rho is a metric of ranking validity used to score how well an evaluation orders agents.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

@@ -2,6 +2,8 @@
 title: "ranking validity"
 ---
 
+Ranking validity is the property of an evaluation gate that orders agents like the oracle, distinct from construct validity, which concerns task success.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Harness-Delta Attribution"
 ---
 
+Harness-Delta Attribution (HDA) decomposes the score gain from harness evolution into overfitting, test-time scaling, and generalizable improvement.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "paired directional regret"
 ---
 
+Paired directional regret is a ranking method that puts newly broken behaviors ahead of unsolved gaps and pins mastered criteria.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

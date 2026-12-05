@@ -25,3 +25,16 @@ The tutorial walks through building an LLM-as-a-judge that aligns with human lab
 - **Prompt and model must be tuned together.** Re-running the same prompt on a cheaper model (GPT-3.5 Turbo) dropped performance well below GPT-4o mini, showing the gap is not just prompt wording but model plus prompt.
 - **Split the criteria into multiple small judges.** Instead of one all-encompassing evaluator, use separate judges per behavior, for example one for tone and another for actionability.
 - **A judge needs a held-out dataset and continuous recalibration.** Reserve a small hold-out dataset for the final evaluation; an LLM judge behaves like a lightweight ML system that benefits from ongoing monitoring and periodic recalibration as the product evolves.
+
+## Entities mentioned
+
+- [[Entities/Concept/code-review-quality|code-review quality]] (Concept)
+- [[Entities/Concept/human-labels|Human labels]] (Concept)
+- [[Entities/Concept/one-all-encompassing-evaluator|one all-encompassing evaluator]] (Concept)
+- [[Entities/Method/always-explain-your-reasoning|Always explain your reasoning]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/multiple-small-judges|multiple small judges]] (Method)
+- [[Entities/Tool/gpt-3.5-turbo|GPT-3.5 Turbo]] (Tool)
+- [[Entities/Tool/gpt-4o-mini|GPT-4o-mini]] (Tool)
+- [[Entities/Dataset/hold-out-dataset|hold-out dataset]] (Dataset)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)

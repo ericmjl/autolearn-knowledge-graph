@@ -2,7 +2,7 @@
 title: "overfitting"
 ---
 
-Overfitting is one component of the score gap between a baseline and an evolved harness, arising when edits encode task-specific shortcuts that do not transfer.
+In Harness-Delta Attribution, overfitting is the share of the score gap from task-specific shortcuts that do not transfer.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

@@ -2,6 +2,8 @@
 title: "Self-editing harness loops"
 ---
 
+Self-editing harness loops fail by conflating regressions with gaps, mixing behaviors the latest edit newly broke with capability gaps the agent still has not solved.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

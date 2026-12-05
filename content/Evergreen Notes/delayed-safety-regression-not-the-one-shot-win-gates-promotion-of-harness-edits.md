@@ -25,3 +25,14 @@ Builders should version the exact proposed edit, hold out later tasks that chang
 ## What this builds on
 
 - [[non-regression-gating-lives-on-the-evolution-split-not-the-held-out-oracle|Non-regression gating lives on the evolution split, not the held-out oracle]]
+
+## Entities mentioned
+
+- [[Entities/Concept/delayed-safety-gate|delayed safety gate]] (Concept)
+- [[Entities/Concept/delayed-safety-regression|delayed safety regression]] (Concept)
+- [[Entities/Concept/held-out-oracle|held-out oracle]] (Concept)
+- [[Entities/Concept/non-regression-gate|non-regression gate]] (Concept)
+- [[Entities/Concept/one-shot-win|one-shot win]] (Concept)
+- [[Entities/Method/reasoning-trace-monitoring|reasoning-trace monitoring]] (Method)
+- [[Entities/Dataset/seabench|SEABench]] (Dataset)
+- [[Entities/Metric/0.12-tolerance-band|0.12 tolerance band]] (Metric)

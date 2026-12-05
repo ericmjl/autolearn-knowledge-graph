@@ -2,6 +2,8 @@
 title: "Qwen3-4B-Instruct-2507"
 ---
 
+Qwen3-4B-Instruct-2507 is a model used in harness-evolution experiments; a validation-selected harness lifts its held-out test from 4% to 22%.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

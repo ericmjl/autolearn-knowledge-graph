@@ -2,7 +2,7 @@
 title: "confidence scoring"
 ---
 
-Confidence scoring is a layer of a memory lifecycle for an LLM wiki, alongside supersession and retention decay, that helps keep weak or stale claims from reading as equally true.
+Confidence scoring is a layer in a wiki or memory lifecycle that scores page reliability, with confidence decaying over time unless pages are accessed or reinforced.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

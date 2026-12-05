@@ -2,6 +2,8 @@
 title: "Within-group standardized fitness"
 ---
 
+Within-group standardized fitness is a metric that scores candidate harnesses on the same task batch, computed as R = Perf - beta*\|Q-\| + gamma*\|Q+\| with beta > gamma.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

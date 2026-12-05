@@ -25,3 +25,12 @@ Arize's tutorial builds agent evals from traces as a closed loop. It starts with
 - **Judges need calibration sets and rerun validation after any change.** Build a calibration set: representative traces, a fixed rubric, 75/25 iteration-versus-holdout split, raw counts alongside rates, and disagreement review. Rerun validation whenever the rubric, judge model or harness, data mappings, or agent behavior changes; a judge validated six months ago on a different agent version is an unvalidated judge.
 - **Production evals sample traffic, alert on sustained changes, and promote confirmed failures.** Keep the evaluator definition stable and configure the task, mappings, trigger, and sampling. Code checks run broadly; costlier LLM judges are sampled by risk, volume, and budget. Alert on sustained changes, segment results by workflow, tool, risk level, language, agent version, and failure category, and promote confirmed failures into the regression suite.
 - **Failure-only datasets miss regressions in working behavior.** A candidate that fixes every known failure while breaking working behavior is not an improvement; keep passing datasets alongside failure datasets, and keep the dataset and evaluators unchanged across the baseline and candidate experiment so the comparison is attributable.
+
+## Entities mentioned
+
+- [[Entities/Concept/agent-evals|agent evals]] (Concept)
+- [[Entities/Concept/regression-suite|regression suite]] (Concept)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Metric/precision|precision]] (Metric)
+- [[Entities/Metric/recall|recall]] (Metric)
+- [[Entities/Organization/arize|Arize]] (Organization)

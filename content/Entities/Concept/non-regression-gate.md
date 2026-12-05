@@ -2,17 +2,19 @@
 title: "non-regression gate"
 ---
 
-A non-regression gate is a compensation-layer regulator that holds the harness inside a trust region on the training split, while the oracle audits the loop's total.
+A gate that keeps a harness inside a trust region on the training split and floors the shipped harness at the seed after non-improving rounds, distinct from the delayed safety gate.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
+- [[Evergreen Notes/delayed-safety-regression-not-the-one-shot-win-gates-promotion-of-harness-edits|Delayed safety regression, not the one-shot win, gates promotion of harness edits]] — "the non-regression gate and the delayed safety gate are different layers"
 - [[Evergreen Notes/non-regression-gating-lives-on-the-evolution-split-not-the-held-out-oracle|Non-regression gating lives on the evolution split, not the held-out oracle]] — "the non-regression gate is a compensation-layer regulator, not a fidelity judge."
 
 ## Relations
 
+- contrasts with [[Entities/Concept/delayed-safety-gate|delayed safety gate]] — "the non-regression gate and the delayed safety gate are different layers: the old gate keeps the loop honest on the training split, the new gate keeps the release honest on the downstream slice." ([[Evergreen Notes/delayed-safety-regression-not-the-one-shot-win-gates-promotion-of-harness-edits|Delayed safety regression, not the one-shot win, gates promotion of harness edits]])
 - contrasts with [[Entities/Concept/fidelity-judge|fidelity judge]] — "the non-regression gate is a compensation-layer regulator, not a fidelity judge." ([[Evergreen Notes/non-regression-gating-lives-on-the-evolution-split-not-the-held-out-oracle|Non-regression gating lives on the evolution split, not the held-out oracle]])
 - depended on by [[Entities/Method/regret-guided-gating|regret-guided gating]] — "the sampled regret-guided gating note, which decomposes tasks into an atomic checklist and ranks criteria by paired directional regret under a non-regression gate" ([[Evergreen Notes/non-regression-gating-lives-on-the-evolution-split-not-the-held-out-oracle|Non-regression gating lives on the evolution split, not the held-out oracle]])
 

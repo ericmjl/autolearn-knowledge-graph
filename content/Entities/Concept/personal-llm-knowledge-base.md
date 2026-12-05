@@ -2,6 +2,8 @@
 title: "personal LLM knowledge base"
 ---
 
+A personal LLM knowledge base is a set of flat markdown files built from raw documents, adding typed entity relationships, confidence scoring, supersession links, contradiction scoring, and retention decay.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

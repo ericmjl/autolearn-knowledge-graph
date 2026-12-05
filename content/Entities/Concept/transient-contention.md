@@ -2,6 +2,8 @@
 title: "transient contention"
 ---
 
+Transient contention is a retryable condition, such as a 429 or 503, for which backoff is the right tool, unlike systemic failures.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

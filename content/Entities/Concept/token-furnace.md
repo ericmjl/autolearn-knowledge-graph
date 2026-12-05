@@ -2,6 +2,8 @@
 title: "token furnace"
 ---
 
+A token furnace is a failure mode in which a run-red-mutate loop may never converge.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

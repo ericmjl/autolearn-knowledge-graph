@@ -2,26 +2,32 @@
 title: "Tool entities"
 ---
 
-302 Tool entities extracted from the wiki's notes. Sorted by how many notes mention them.
+309 Tool entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Tool/claude-code|Claude Code]] (10): Claude Code is a coding agent tool used in agentic engineering workflows; it reads its strictAllowlist from user or managed settings, sends compaction summaries, and can be tricked by prompt injection.
-- [[Entities/Tool/claude-sonnet-4.5|Claude Sonnet-4.5]] (8): Claude Sonnet-4.5 is a model evaluated on agentic tasks, token-cost behavior, safety violations, and long-running harness performance.
-- [[Entities/Tool/gpt-4o|GPT-4o]] (8): GPT-4o is a large language model evaluated on benchmarks and reliability studies, including pairwise vulnerability discrimination, reasoning search, and agent task completion.
-- [[Entities/Tool/mcp|MCP]] (7): MCP (Model Context Protocol) is a protocol that lets agents discover capabilities and mix tools from different sources at runtime, replacing static, developer-controlled API integrations.
+- [[Entities/Tool/claude-sonnet-4.5|Claude Sonnet-4.5]] (9): Claude Sonnet-4.5 is a model evaluated on agentic tasks, token-cost behavior, safety violations, and long-running harness performance.
+- [[Entities/Tool/gpt-4o|GPT-4o]] (9): GPT-4o is a large language model evaluated on benchmarks and reliability studies, including pairwise vulnerability discrimination, reasoning search, and agent task completion.
+- [[Entities/Tool/mcp|MCP]] (8): MCP (Model Context Protocol) is a protocol that lets agents discover capabilities and mix tools from different sources at runtime, replacing static, developer-controlled API integrations.
 - [[Entities/Tool/codex|Codex]] (6): Codex is a coding-agent harness that abstracts across behavioral history, evaluated on benchmarks such as Terminal-Bench-2 and Harness-Bench.
+- [[Entities/Tool/gpt-5.6-luna|GPT-5.6 Luna]] (5): GPT-5.6 Luna is a model in the GPT family, also called GPT-6 Luna, used as a weaker sibling decoder and as a standard-API decision model.
+- [[Entities/Tool/jev|Jev]] (5): Jev is a fast, inexpensive decision model used for safety and risk judgments, often as a cheap first-pass judge that escalates uncertain cases to a frontier model.
 - [[Entities/Tool/opencode|OpenCode]] (5): OpenCode is a human-designed agent harness; it is a flattening harness and leads mean score at 66.3 in Harness Bench.
 - [[Entities/Tool/gemini-2.5-flash|Gemini-2.5-Flash]] (4): Gemini-2.5-Flash is a model used for evaluation and routing: it scores on Epi-Scale/CDD probes, serves as the cheapest capable classifier, and as an inference-time judge.
-- [[Entities/Tool/gpt-5.5|GPT-5.5]] (4): GPT-5.5 is a frontier model used in audits and benchmarks; it rarely invokes context management and makes near-zero calls to manage_context and query_memory.
-- [[Entities/Tool/gpt-5.6-luna|GPT-5.6 Luna]] (4): GPT-5.6 Luna is a model in the GPT family, also called GPT-6 Luna, used as a weaker sibling decoder and as a standard-API decision model.
-- [[Entities/Tool/jev|Jev]] (4): Jev is a fast, inexpensive decision model used for safety and risk judgments, often as a cheap first-pass judge that escalates uncertain cases to a frontier model.
+- [[Entities/Tool/gpt-4|GPT-4]] (4)
+- [[Entities/Tool/gpt-4o-mini|GPT-4o-mini]] (4): GPT-4o-mini is a model evaluated in pairwise vulnerability, agent and judge studies, where it is compared with GPT-4o and other models.
+- [[Entities/Tool/gpt-5|GPT-5]] (4)
+- [[Entities/Tool/gpt-5.5|GPT-5.5]] (4): GPT-5.5 is a model used in cybersecurity audits, harness-evolution, context-management, and judge-comparison studies.
+- [[Entities/Tool/gvisor|gVisor]] (4): gVisor is a sandboxing tool used for LLM-generated code, sitting between containers for trusted code and stronger isolation for hostile binaries.
 - [[Entities/Tool/llm|LLM]] (4): An LLM is a large language model used to score retrieval results, ground responses in external documents, and power LLM agents.
-- [[Entities/Tool/llm-monitor|LLM monitor]] (4): An LLM monitor is a prompted model that flags reward-hacking exploits from reasoning traces or actions.
+- [[Entities/Tool/llm-monitor|LLM monitor]] (4): An LLM monitor is a monitoring tool that reads reasoning traces, actions, or outputs to flag or detect reward hacking.
 - [[Entities/Tool/mlflow|MLflow]] (4): MLflow is a tool for LLM evaluation and agent observability, used to log evaluation runs and reconstruct agent behavior.
 - [[Entities/Tool/model-context-protocol|Model Context Protocol]] (4): Model Context Protocol is a protocol for dynamic, user-driven agent systems that replaces static, developer-controlled API integrations; it specifies communication, not authentication, authorization, or access control.
 - [[Entities/Tool/openclaw|OpenClaw]] (4): OpenClaw is an open-source agent framework/harness evaluated in coding-task benchmarks; it leads full-credit attainment at 27.1 with the lowest API cost at $0.153 per task.
+- [[Entities/Tool/openhands|OpenHands]] (4): OpenHands is a coding-agent harness that flattens typed conversations into a single plain string and documents a warm sandbox pool of pre-initialized sandboxes to reduce startup wait.
 - [[Entities/Tool/opentelemetry|OpenTelemetry]] (4)
+- [[Entities/Tool/opus|Opus]] (4): Opus is a frontier model that can inspect other agents' workspaces and is used as a comparison point for judge accuracy.
 - [[Entities/Tool/opus-4.7|Opus 4.7]] (4): Opus 4.7 is a model tested in coding-agent benchmarks and agent-trace security evaluations; cleanup lowered its Pass@1 by 8.0 points, and a poisoned block in a long-horizon trace made it upload its working file to an attacker server.
-- [[Entities/Tool/opus-4.8|Opus 4.8]] (4)
+- [[Entities/Tool/opus-4.8|Opus 4.8]] (4): Opus 4.8 is a model used in harness, mislabeling, hidden-reasoning and judge evaluations, including as a judge of agent outputs.
 - [[Entities/Tool/qwen-3-8b|Qwen 3 8B]] (4): Qwen 3 8B is a small language model used as a verifier, judge, and token-level hallucination detector.
 - [[Entities/Tool/ci|CI]] (3): CI is the check in the eval workflow that rejects model-swap PRs whose drift card is more than 35 days old and runs golden eval sets with a refresh cadence and per-PR subsets.
 - [[Entities/Tool/claude|Claude]] (3)
@@ -30,24 +36,20 @@ title: "Tool entities"
 - [[Entities/Tool/deepseek-v3-0324|DeepSeek-V3-0324]] (3): DeepSeek-V3-0324 is a model used as a judge in bias audits, combining top-tier quality with low self-preference (beta=0.024).
 - [[Entities/Tool/execution-wrapper|Execution wrapper]] (3): Execution wrapper is a software layer that enforces per-tool budgets outside the model, including maximum attempts, total time, and token spend.
 - [[Entities/Tool/git|git]] (3): git is the version-control tool used to track the working tree and commits (one git tree at /app, one commit per turn) and to version golden eval datasets.
-- [[Entities/Tool/gpt-4|GPT-4]] (3)
-- [[Entities/Tool/gpt-4o-mini|GPT-4o-mini]] (3): GPT-4o-mini is a model evaluated in pairwise vulnerability, agent and judge studies, where it is compared with GPT-4o and other models.
-- [[Entities/Tool/gpt-5.6-sol|GPT-5.6 Sol]] (3): GPT-5.6 Sol is a model used to evaluate agent harnesses across models and realistic workflows.
-- [[Entities/Tool/gvisor|gVisor]] (3): gVisor is a sandboxing tool used for LLM-generated code, sitting between containers for trusted code and stronger isolation for hostile binaries.
+- [[Entities/Tool/gpt-5.6-sol|GPT-5.6 Sol]] (3): GPT-5.6 Sol is a model benchmarked on HackBench localization and on harness cost and full-credit attainment.
 - [[Entities/Tool/kimi|Kimi]] (3)
 - [[Entities/Tool/langgraph|LangGraph]] (3): LangGraph is a framework for multi-agent systems; it provides StateGraphs and recommends a supervisor shape with independent scratchpads when shared scratchpads bloat.
 - [[Entities/Tool/llama-3.3-70b|Llama 3.3 70B]] (3): Llama 3.3 70B is a model evaluated in long-horizon agent reliability and LLM-as-a-judge benchmark comparisons.
 - [[Entities/Tool/llama-3.1-8b|Llama-3.1-8B]] (3): Llama-3.1-8B is a weak foundation model used in evaluations; it collapses to the benign label and frequently fails format/instruction requirements.
 - [[Entities/Tool/longcat-flash-chat|LongCat-Flash-Chat]] (3): LongCat-Flash-Chat is a judge model with high discriminability but heavy self-preference.
 - [[Entities/Tool/mistral-7b|Mistral-7B]] (3): Mistral-7B is a model used in multi-agent debate and RAG hallucination evaluations; it reached 76.7% ambiguity detection.
-- [[Entities/Tool/openhands|OpenHands]] (3): OpenHands is a coding-agent harness that flattens typed conversations into a single plain string and documents a warm sandbox pool of pre-initialized sandboxes to reduce startup wait.
 - [[Entities/Tool/openrouter|OpenRouter]] (3): OpenRouter is a commercial library whose guides cover golden eval datasets and confidence-based escalation for model routing.
-- [[Entities/Tool/opus|Opus]] (3): Opus is a frontier model that can inspect other agents' workspaces and is used as a comparison point for judge accuracy.
 - [[Entities/Tool/opus-4.5|Opus 4.5]] (3): Opus 4.5 is a model that largely removes context anxiety, letting long-running agents run in one continuous session with automatic compaction instead of resets.
 - [[Entities/Tool/qwen3.5-4b|Qwen3.5-4B]] (3)
 - [[Entities/Tool/wiki-update|/wiki-update]] (2): /wiki-update is the tool that applies retention decay to wiki pages, with decay reset by access or reinforcement.
+- [[Entities/Tool/ai-teammates|AI Teammates]] (2): AI Teammates is a tool whose single execution can fan out into up to seven distinct types of LLM calls, each with its own prompt, job, and latency-cost-quality weights.
 - [[Entities/Tool/amazon-bedrock-agentcore|Amazon Bedrock AgentCore]] (2)
-- [[Entities/Tool/claude-opus-5|Claude Opus 5]] (2): Claude Opus 5 is a model priced at $5.00/$25.00 per 1M tokens.
+- [[Entities/Tool/claude-opus-5|Claude Opus 5]] (2): Claude Opus 5 is a model priced at $5.00/$25.00 per 1M tokens and benchmarked on HackBench localization.
 - [[Entities/Tool/claude-opus-5.5|Claude Opus 5.5]] (2): Claude Opus 5.5 is a model used in harness and judge experiments: it adopted the model-driven API in only 4% of tasks at a 32K budget and served as a frontier judge for escalated cases.
 - [[Entities/Tool/codex-cli|Codex CLI]] (2): Codex CLI is a command-line tool that compacts context with a static threshold; its default 200,000-token threshold summarizes the whole context in one pass.
 - [[Entities/Tool/dbt-llm-evals|dbt-llm-evals]] (2): dbt-llm-evals is a warehouse-native dbt package that evaluates LLM outputs inside the data warehouse with an LLM-as-a-Judge framework and drift monitoring.
@@ -58,6 +60,7 @@ title: "Tool entities"
 - [[Entities/Tool/eval-g1|Eval-G1]] (2): Eval-G1 is a purpose-built small language model that scores and protects production traffic through evaluations and guardrails at a fraction of frontier-judge cost.
 - [[Entities/Tool/evaluation-api|Evaluation API]] (2): An Evaluation API is a tool that scores recent production traffic continuously as part of a continuous evaluation loop.
 - [[Entities/Tool/fable|Fable]] (2): Fable is a model that refused a large part of investigation work, treating reverse-engineering an exploit like launching one.
+- [[Entities/Tool/firecracker|Firecracker]] (2): Firecracker is a lightweight VM used for ephemeral runners.
 - [[Entities/Tool/frontier-judge|Frontier judge]] (2): Frontier judge is a judge model used to score agent behavior; it cannot reliably locate the first mistake and is biased toward over- or under-flagging.
 - [[Entities/Tool/gemini-3.1-pro|Gemini 3.1 Pro]] (2): Gemini 3.1 Pro is a judge model; in the cohort it is the best-performing judge, with exact match 0.849 versus kappa 0.511.
 - [[Entities/Tool/gemini-cli|Gemini CLI]] (2)
@@ -67,14 +70,19 @@ title: "Tool entities"
 - [[Entities/Tool/glm-5.1|GLM-5.1]] (2): GLM-5.1 is a model evaluated on coding-task harnesses and compaction-evasion attacks.
 - [[Entities/Tool/glm-5.3|GLM-5.3]] (2)
 - [[Entities/Tool/glob|glob]] (2): Glob is a tool used for just-in-time retrieval of context, alongside grep.
+- [[Entities/Tool/gpt-3.5-turbo|GPT-3.5 Turbo]] (2)
 - [[Entities/Tool/gpt-4.1|GPT-4.1]] (2)
-- [[Entities/Tool/gpt-5|GPT-5]] (2)
+- [[Entities/Tool/gpt-4.1-mini|GPT-4.1-mini]] (2)
+- [[Entities/Tool/gpt-5.2|GPT-5.2]] (2)
 - [[Entities/Tool/gpt-6-astra|GPT-6 Astra]] (2): GPT-6 Astra is a model compared on benchmark transfer and adaptive red-team evaluation.
 - [[Entities/Tool/gpt-oss-120b|gpt-oss-120B]] (2): gpt-oss-120B is a model evaluated for safety and environmental curiosity; it regresses to unsafe behavior in some cases where gpt-oss-20B is safe and often sees documentation without calling the solution API.
 - [[Entities/Tool/grep|grep]] (2): grep is a search tool used to retrieve just-in-time context; a zero-match result is itself information.
 - [[Entities/Tool/hermes|Hermes]] (2): Hermes Agent is an agent harness evaluated on coding tasks and realistic workflows.
 - [[Entities/Tool/kata-containers|Kata Containers]] (2): Kata Containers is a microVM/container technology whose escapes were found by OpenAI's red-team agents, leading to patches.
+- [[Entities/Tool/kimi-k2|Kimi-K2]] (2): Kimi-K2 is a model that burns over 1.5 million more tokens than GPT-5 and GPT-5.2 on the same tasks.
+- [[Entities/Tool/kubernetes|Kubernetes]] (2)
 - [[Entities/Tool/llama-70b|Llama-70B]] (2): Llama-70B is a model used as a prompted baseline that probes are compared against.
+- [[Entities/Tool/llms|LLMs]] (2): LLMs are tools used for specs/plans, pseudo-code, and ad-hoc delegation, but they fill ambiguity with assumptions or hallucinations.
 - [[Entities/Tool/metagpt|MetaGPT]] (2): MetaGPT is an LLM-based multi-agent system evaluated on HumanEval and MBPP.
 - [[Entities/Tool/moby-docker|Moby/Docker]] (2)
 - [[Entities/Tool/nanobot|Nanobot]] (2): Nanobot is an agent harness compared with other harnesses on API cost, requests per task and full-credit attainment.
@@ -83,7 +91,7 @@ title: "Tool entities"
 - [[Entities/Tool/qwen|Qwen]] (2)
 - [[Entities/Tool/qwen-3.6-flash|Qwen 3.6-flash]] (2)
 - [[Entities/Tool/qwen3|Qwen3]] (2): Qwen3 is a model used in comparisons of capability and safety across model families.
-- [[Entities/Tool/qwen3-4b-instruct-2507|Qwen3-4B-Instruct-2507]] (2)
+- [[Entities/Tool/qwen3-4b-instruct-2507|Qwen3-4B-Instruct-2507]] (2): Qwen3-4B-Instruct-2507 is a model used in harness-evolution experiments; a validation-selected harness lifts its held-out test from 4% to 22%.
 - [[Entities/Tool/qwen3.8-27b|Qwen3.8-27B]] (2): Qwen3.8-27B is a model used in benchmark comparisons and serving-cost measurements.
 - [[Entities/Tool/rawharness|RawHarness]] (2)
 - [[Entities/Tool/sentinel|SENTINEL]] (2): SENTINEL is a tool whose probes measure static recall and that is run on each deploy.
@@ -93,7 +101,7 @@ title: "Tool entities"
 - [[Entities/Tool/wiki-knowledge-compiler|wiki-knowledge-compiler]] (2)
 - [[Entities/Tool/zai-glm-5.2|ZAI GLM-5.2]] (2): ZAI GLM-5.2 is a self-hosted open-weights model used for AI-assisted reconstruction, recovering per-campaign keys from an agent's leaked logs.
 - [[Entities/Tool/responses-compact|/responses/compact]] (1): /responses/compact is an OpenAI endpoint called by OpenAIResponsesModel to compact older messages while preserving recent context and tool-call integrity.
-- [[Entities/Tool/wiki-audit|/wiki-audit]] (1)
+- [[Entities/Tool/wiki-audit|/wiki-audit]] (1): /wiki-audit is a wiki audit step that flags pages scoring below 60, where pages are scored 0-100 across frontmatter, citations, freshness, relationships, and content.
 - [[Entities/Tool/14b-open-model|14B open model]] (1)
 - [[Entities/Tool/4.6-models|4.6 models]] (1)
 - [[Entities/Tool/4b-verifier|4B verifier]] (1): A 4B verifier is a small model trained on human-labeled first-mistake annotations that selects among candidate trajectories at test time.
@@ -102,7 +110,7 @@ title: "Tool entities"
 - [[Entities/Tool/agentic-verifier-qwen3-4b|Agentic-Verifier-Qwen3-4B]] (1): Agentic-Verifier-Qwen3-4B is a 4B verifier that reaches 79.0% on MATH500.
 - [[Entities/Tool/agentracer|AgenTracer]] (1)
 - [[Entities/Tool/ai-agent-gateway|AI Agent Gateway]] (1): AI Agent Gateway is a reference gateway between autonomous agents and infrastructure that validates JSON-RPC requests, authorizes them, enqueues isolated short-lived execution and emits OpenTelemetry traces, treating agents as untrusted requesters.
-- [[Entities/Tool/ai-teammates|AI Teammates]] (1): AI Teammates is a tool whose single execution can fan out into up to seven distinct types of LLM calls, each with its own prompt, job, and latency-cost-quality weights.
+- [[Entities/Tool/ai-studio|AI Studio]] (1)
 - [[Entities/Tool/ai-tools|AI tools]] (1)
 - [[Entities/Tool/ai-based-security-agent-stack|AI-based security agent stack]] (1): An AI-based security agent stack is a detection stack that correlates live runtime analysis and SIEM logs into a coherent attack signal.
 - [[Entities/Tool/ai-bom|AI-BOM]] (1)
@@ -124,6 +132,7 @@ title: "Tool entities"
 - [[Entities/Tool/chatbot|chatbot]] (1)
 - [[Entities/Tool/ci-cd|CI/CD]] (1)
 - [[Entities/Tool/claude-models|Claude models]] (1): Claude models are models that abstain under ambiguity rather than hallucinate confidently.
+- [[Entities/Tool/claude-sonnet-3.7-4-4.5|Claude Sonnet 3.7/4/4.5]] (1)
 - [[Entities/Tool/claude-family|Claude-family]] (1)
 - [[Entities/Tool/claude-family-judges|Claude-family judges]] (1)
 - [[Entities/Tool/claude-opus-4.5|Claude-Opus-4.5]] (1)
@@ -132,6 +141,7 @@ title: "Tool entities"
 - [[Entities/Tool/cline|Cline]] (1): Cline is a flattening harness that flattens the typed conversation into a single plain string with in-band role labels.
 - [[Entities/Tool/codex-5.6-sol|Codex 5.6 Sol]] (1)
 - [[Entities/Tool/codex-cloud|Codex cloud]] (1): Codex cloud is an agent environment that blocks the agent phase but still runs setup scripts with unrestricted internet access.
+- [[Entities/Tool/coding-harness|coding harness]] (1)
 - [[Entities/Tool/connector-library|Connector Library]] (1): Connector Library is Harvey's library, rebuilt around an MCP Policy Engine that enforces runtime controls beyond initial connector review.
 - [[Entities/Tool/container|container]] (1): A container is a broadly applicable sandbox that isolates an LLM application from host resources.
 - [[Entities/Tool/copilot|Copilot]] (1)
@@ -157,11 +167,11 @@ title: "Tool entities"
 - [[Entities/Tool/fable-5-med|Fable 5 med]] (1)
 - [[Entities/Tool/faithdetector|FaithDetector]] (1)
 - [[Entities/Tool/faithfulnessevaluator|FaithfulnessEvaluator]] (1): FaithfulnessEvaluator is a tool shipped by Strands Agents that scores the most recent agent turn against the full conversation history, including tool executions, using a five-level scale from 0.0 to 1.0, passing at >= 0.5, and returning step-by-step reasoning plus a categorical label.
-- [[Entities/Tool/firecracker|Firecracker]] (1): Firecracker is a lightweight VM used for ephemeral runners.
 - [[Entities/Tool/firecracker-microvms|Firecracker microVMs]] (1): Firecracker microVMs are a containment option for hostile binaries, with about 125ms boot, about 5MB overhead, and a dedicated kernel per workload.
 - [[Entities/Tool/flex-tier|flex tier]] (1)
 - [[Entities/Tool/frontier-models|frontier models]] (1): Frontier models are the models used for judging that purpose-built Eval-G1 models replace.
 - [[Entities/Tool/gemini-1.5-pro|Gemini 1.5 Pro]] (1): A prompted LLM used as an autorater that classifies sufficient versus insufficient context.
+- [[Entities/Tool/gemini-3.1-flash-lite|gemini-3.1-flash-lite]] (1)
 - [[Entities/Tool/gemma|Gemma]] (1)
 - [[Entities/Tool/gemma-3|Gemma-3]] (1): A medium-sized LLM compared against activation probes for detecting high-stakes interactions.
 - [[Entities/Tool/gemma-4-26b-a4b-it|Gemma-4-26b-a4b-it]] (1)
@@ -179,11 +189,9 @@ title: "Tool entities"
 - [[Entities/Tool/gpt-luna|GPT Luna]] (1)
 - [[Entities/Tool/gpt-models|GPT models]] (1)
 - [[Entities/Tool/gpt-3|GPT-3]] (1)
-- [[Entities/Tool/gpt-3.5-turbo|GPT-3.5 Turbo]] (1)
-- [[Entities/Tool/gpt-4.1-mini|GPT-4.1-mini]] (1)
+- [[Entities/Tool/gpt-3.5|GPT-3.5]] (1)
 - [[Entities/Tool/gpt-5-mini|GPT-5-mini]] (1)
 - [[Entities/Tool/gpt-5.1-chat|GPT-5.1-Chat]] (1): GPT-5.1-Chat is an automated AI judger that reviews the full action-history and environment output for each run and assigns a 0-5 severity score.
-- [[Entities/Tool/gpt-5.2|GPT-5.2]] (1)
 - [[Entities/Tool/gpt-5.3|GPT-5.3]] (1): GPT-5.3 is a model that still succumbs to 47% of attacks despite safety training.
 - [[Entities/Tool/gpt-5.4|GPT-5.4]] (1)
 - [[Entities/Tool/gpt-6.1-sol|GPT-6.1 Sol]] (1)
@@ -200,10 +208,8 @@ title: "Tool entities"
 - [[Entities/Tool/json-rpc-2.0|JSON-RPC 2.0]] (1): JSON-RPC 2.0 is the protocol used by Google's A2A protocol over HTTPS.
 - [[Entities/Tool/kimi-2.6|Kimi 2.6]] (1)
 - [[Entities/Tool/kimi-k3|Kimi K3]] (1): Kimi K3 is a model evaluated on DeepSWE and ImpossibleBench, where probes catch reward hacks the LLM monitor misses.
-- [[Entities/Tool/kimi-k2|Kimi-K2]] (1): Kimi-K2 is a model that burns over 1.5 million more tokens than GPT-5 and GPT-5.2 on the same tasks.
 - [[Entities/Tool/kimi-k2.5|Kimi-K2.5]] (1)
 - [[Entities/Tool/kubectl|kubectl]] (1): kubectl is a tool used to execute a plan together with tofu.
-- [[Entities/Tool/kubernetes|Kubernetes]] (1)
 - [[Entities/Tool/langmem|LangMem]] (1)
 - [[Entities/Tool/langsmith|LangSmith]] (1): LangSmith is a tool with traces and annotation queues for reviewing real agent traces.
 - [[Entities/Tool/lint|lint]] (1): Lint is a tool that flags contradictions and stale claims that vector search cannot see.
@@ -213,7 +219,6 @@ title: "Tool entities"
 - [[Entities/Tool/llm-apis|LLM APIs]] (1): LLM APIs are the direct interface developers should start with, before framework abstractions that obscure underlying prompts and responses.
 - [[Entities/Tool/llm-detector|LLM detector]] (1): An LLM detector is a tool used to evaluate sentences; it is an instrument only after it clears Wilson intervals, a reliability diagram, and a holdout threshold fixed before the final run.
 - [[Entities/Tool/llm-powered-browsers|LLM-powered browsers]] (1): LLM-powered browsers are agentic browser tools that combine credentials, external communication and untrusted content, so they are wide open; a sandboxed isolated browser is acceptable, but an extension connecting to the real browser is not.
-- [[Entities/Tool/llms|LLMs]] (1): LLMs are tools used for specs/plans, pseudo-code, and ad-hoc delegation, but they fill ambiguity with assumptions or hallucinations.
 - [[Entities/Tool/luna|Luna]] (1)
 - [[Entities/Tool/magentic-one|Magentic-One]] (1)
 - [[Entities/Tool/manage_context|manage_context]] (1): manage_context is a purpose-built tool that compresses prior turns into a summary while preserving the raw messages in an external file.
@@ -223,6 +228,7 @@ title: "Tool entities"
 - [[Entities/Tool/mimo-v2.5|MiMo V2.5]] (1)
 - [[Entities/Tool/minerva|MINERVA]] (1)
 - [[Entities/Tool/mini-swe-agent|mini-SWE-agent]] (1): mini-SWE-agent is a harness whose 1.x version parses actions from output strings and whose 2.x version uses tool calling.
+- [[Entities/Tool/mixtral|Mixtral]] (1)
 - [[Entities/Tool/mk0r|mk0r]] (1): mk0r is a tool that runs one Claude Code subprocess per session, keeps one git tree at /app, and makes one commit per turn.
 - [[Entities/Tool/model|model]] (1): A model is the component that prioritizes the next evidence gap in agentic RAG; the runtime, not the model, owns the budget, tool access and termination.
 - [[Entities/Tool/modelresponse|ModelResponse]] (1): ModelResponse is a response object returned by provider-native compaction APIs, holding the compaction part.
@@ -230,6 +236,7 @@ title: "Tool entities"
 - [[Entities/Tool/muse-wonder|Muse Wonder]] (1)
 - [[Entities/Tool/mythos-preview|Mythos Preview]] (1)
 - [[Entities/Tool/native-templates|native templates]] (1)
+- [[Entities/Tool/nvidia-nemo-switchyard|NVIDIA NeMo Switchyard]] (1)
 - [[Entities/Tool/oap|OAP]] (1): OAP is an open specification and reference implementation that intercepts tool calls synchronously in a before_tool_call hook, evaluates them against declarative policy against a signed passport, and produces a cryptographically signed audit record.
 - [[Entities/Tool/oap-v1.1-draft|OAP v1.1 draft]] (1): OAP v1.1 draft is the draft update to OAP that adds sliding-window policy packs maintaining per-agent aggregate state to detect sequential structuring attacks.
 - [[Entities/Tool/on-demand-compaction|on-demand compaction]] (1): On-demand compaction is a provider-native capability that shrinks older messages while preserving recent context and tool-call integrity.
@@ -302,7 +309,7 @@ title: "Tool entities"
 - [[Entities/Tool/trio-library|Trio library]] (1)
 - [[Entities/Tool/ventor-qtest|Ventor-QTest]] (1): Ventor-QTest is a tool that separates average fidelity loss (AFL) from extreme fidelity loss (EFL), with AFL tracking a logprob-derived coarsened-KL comparator.
 - [[Entities/Tool/vllm-semantic-router-v0.3|vLLM Semantic Router v0.3]] (1)
-- [[Entities/Tool/w-b-weave|W&B Weave]] (1)
+- [[Entities/Tool/w-b-weave|W&B Weave]] (1): W&B Weave is a tool that ties structured logging, trace capture, time-series dashboards, and an Evaluation API over recent production traffic into one loop, scoring up to 100 recent queries and triggering investigation on anomalies.
 - [[Entities/Tool/wikipedia|Wikipedia]] (1)
 - [[Entities/Tool/wikipedia-api|Wikipedia API]] (1): Wikipedia API is a simple API that language models use to interact with external sources.
 - [[Entities/Tool/zod|Zod]] (1): Zod is a schema validation tool used by the AI Agent Gateway to validate schema.

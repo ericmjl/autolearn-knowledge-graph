@@ -5,7 +5,7 @@ title: "calibration"
 Calibration is the process of checking and maintaining an LLM judge's agreement with human labels, rerunning judgments and absorbing corrections so the evaluator stays valid.
 
 **Type:** Concept  
-**Mentioned in:** 6 notes
+**Mentioned in:** 7 notes
 
 ## Notes that mention it
 
@@ -14,6 +14,7 @@ Calibration is the process of checking and maintaining an LLM judge's agreement 
 - [[Evergreen Notes/ground-truth-free-control-tasks-expose-judge-bias-that-blind-evaluation-hides|Ground-truth-free control tasks expose judge bias that blind evaluation hides]] — "calibration (rerun the same judgment 2-3 times; standard deviation above 0.5 on a 1-5 scale flags unreliable inputs)"
 - [[Source Notes/notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow|Notes on: Continuous LLM Evaluation: A Practical Guide for Production Teams \| MLflow]] — "LLM judges need calibration against human labels before being trusted."
 - [[Source Notes/notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog|Notes on: Eval Drift: Why Your LLM Evaluations Stop Working (And How to Detect It) \| Composo Blog]] — "absorb human corrections back into calibration"
+- [[Source Notes/notes-on-how-to-use-decision-models-for-evals-hamel-s-blog|Notes on: How To Use Decision Models for Evals – Hamel’s Blog]] — "calibration of predicted failure probabilities via Platt scaling"
 - [[Source Notes/notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow|Notes on: Why Did Your LLM Golden Dataset Go Stale? A Maintenance and Sampling Workflow]] — "a repeatable refresh cycle (freeze a window, generate candidates, deduplicate, stratified labeling, re-run calibration, publish a new immutable version)"
 
 ## Relations

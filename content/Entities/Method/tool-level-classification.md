@@ -2,6 +2,8 @@
 title: "tool-level classification"
 ---
 
+Tool-level classification is a way of sorting tools as idempotent versus non-idempotent, used before retry logic so idempotent operations can be retried freely.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

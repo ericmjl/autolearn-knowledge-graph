@@ -2,6 +2,8 @@
 title: "Two-layer grading"
 ---
 
+Two-layer grading is a method that separates execution from semantics: Layer 1 checks execution predicates deterministically on an ephemeral sandbox copy, and Layer 2 grades semantic predicates from the prompt, output, and tool/state trace.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

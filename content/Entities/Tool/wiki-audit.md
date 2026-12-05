@@ -2,6 +2,8 @@
 title: "/wiki-audit"
 ---
 
+/wiki-audit is a wiki audit step that flags pages scoring below 60, where pages are scored 0-100 across frontmatter, citations, freshness, relationships, and content.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

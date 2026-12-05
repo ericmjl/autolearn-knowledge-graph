@@ -2,6 +2,8 @@
 title: "construct validity"
 ---
 
+Construct validity is the dimension GAUGE separates from ranking validity, where the release gate is uninformative about task success.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

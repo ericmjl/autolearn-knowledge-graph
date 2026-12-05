@@ -2,6 +2,8 @@
 title: "MedKGent-KG"
 ---
 
+MedKGent-KG is a biomedical benchmark used to evaluate GRASP alongside RiTeK and PMC.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

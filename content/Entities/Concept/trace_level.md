@@ -2,6 +2,8 @@
 title: "TRACE_LEVEL"
 ---
 
+TRACE_LEVEL is the trace-level scope at which an agent evaluator operates, evaluating the most recent turn in the conversation rather than the whole trajectory.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

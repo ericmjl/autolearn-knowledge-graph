@@ -2,6 +2,8 @@
 title: "W&B Weave"
 ---
 
+W&B Weave is a tool that ties structured logging, trace capture, time-series dashboards, and an Evaluation API over recent production traffic into one loop, scoring up to 100 recent queries and triggering investigation on anomalies.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

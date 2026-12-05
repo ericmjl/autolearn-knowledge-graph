@@ -2,6 +2,8 @@
 title: "tau^2-bench"
 ---
 
+tau^2-bench is a benchmark on which task-oriented agents are evaluated.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

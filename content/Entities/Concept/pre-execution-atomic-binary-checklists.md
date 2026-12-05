@@ -2,6 +2,8 @@
 title: "Pre-execution atomic binary checklists"
 ---
 
+Pre-execution atomic binary checklists are fixed checklists of execution-verifiable and semantic predicates derived before execution from the task prompt, visible tool declarations, and schema.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

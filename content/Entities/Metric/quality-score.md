@@ -2,7 +2,7 @@
 title: "quality score"
 ---
 
-A quality score is a judge score used to measure quality.
+A quality measure computed after index rebuilds and tracked as a drift signal, such as a judge score that can hold while tokens rise and relevance falls.
 
 **Type:** Metric  
 **Also called:** quality scores  

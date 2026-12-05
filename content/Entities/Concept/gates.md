@@ -2,7 +2,7 @@
 title: "gates"
 ---
 
-Gates are checks keyed to the onset rather than only an always-on final check, and they must account for statistical uncertainty.
+Gates are evaluation checks placed at the onset seam rather than only at the end of a run, and they must account for statistical uncertainty.
 
 **Type:** Concept  
 **Also called:** gate  

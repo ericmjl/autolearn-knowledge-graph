@@ -5,7 +5,7 @@ title: "Human labels"
 Human labels are people-provided reference labels used to calibrate judges and measure agreement on golden datasets and live traffic.
 
 **Type:** Concept  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -13,6 +13,7 @@ Human labels are people-provided reference labels used to calibrate judges and m
 - [[Evergreen Notes/judges-need-recalibration-when-their-model-prompt-or-product-changes|Judges need recalibration when their model, prompt, or product changes]] — "calibrate against human labels on a sample"
 - [[Source Notes/notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow|Notes on: Continuous LLM Evaluation: A Practical Guide for Production Teams \| MLflow]] — "Airbnb runs virtual judges against a golden dataset, measures agreement with human labels"
 - [[Source Notes/notes-on-evaluation-how-do-you-know-any-of-this-is-working|Notes on: Evaluation: how do you know any of this is working?]] — "with calibration against human labels and re-calibration after judge-model upgrades"
+- [[Source Notes/notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial|Notes on: How to align LLM judge with human labels: a hands-on tutorial]] — "score the judge against human labels with classification metrics"
 
 ## Relations
 

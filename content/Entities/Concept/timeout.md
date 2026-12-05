@@ -2,6 +2,8 @@
 title: "timeout"
 ---
 
+A timeout is a signal that the response did not arrive; it does not mean the work did not happen, so timeouts are ambiguous by nature.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

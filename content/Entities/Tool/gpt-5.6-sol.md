@@ -2,7 +2,7 @@
 title: "GPT-5.6 Sol"
 ---
 
-GPT-5.6 Sol is a model used to evaluate agent harnesses across models and realistic workflows.
+GPT-5.6 Sol is a model benchmarked on HackBench localization and on harness cost and full-credit attainment.
 
 **Type:** Tool  
 **Mentioned in:** 3 notes

@@ -2,6 +2,8 @@
 title: "Satisfaction"
 ---
 
+Satisfaction is a rating of transcripts (>=5/7) that carries essentially no information about task success.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

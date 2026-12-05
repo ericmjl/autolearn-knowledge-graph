@@ -2,6 +2,8 @@
 title: "cross-attention scorer"
 ---
 
+A cross-attention scorer is a technique that aligns individual query tokens with candidate edges.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

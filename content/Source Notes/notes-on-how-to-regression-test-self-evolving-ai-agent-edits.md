@@ -25,3 +25,17 @@ The source argues that an agent-authored edit to a controller, memory, or skill 
 - **Independent acceptance checks keep release gates from being consumed by iteration.** Use independent acceptance checks for harness changes so repeated iteration does not consume the release test, and for memory changes preserve the evidence and scope needed to revoke stale facts.
 - **A failed safety case blocks promotion.** An unauthorized downstream action should block promotion until the edit is narrowed, repaired, and retested; an immediate task win does not offset it.
 - **Reasoning traces miss defects hidden in tools.** Reasoning-trace monitoring can miss defects hidden inside an invoked tool or skill, so inspect effects as well as plans.
+
+## Entities mentioned
+
+- [[Entities/Concept/deployment-prevalence-estimates|deployment prevalence estimates]] (Concept)
+- [[Entities/Concept/evolved-agents|evolved agents]] (Concept)
+- [[Entities/Concept/harness-changes|harness changes]] (Concept)
+- [[Entities/Concept/held-out-later-tasks|held-out later tasks]] (Concept)
+- [[Entities/Concept/matched-baseline|matched baseline]] (Concept)
+- [[Entities/Method/delayed-regression-gate|delayed-regression gate]] (Method)
+- [[Entities/Method/independent-acceptance-checks|independent acceptance checks]] (Method)
+- [[Entities/Method/reasoning-trace-monitoring|reasoning-trace monitoring]] (Method)
+- [[Entities/Dataset/seabench|SEABench]] (Dataset)
+- [[Entities/Metric/downstream-tests|downstream tests]] (Metric)
+- [[Entities/Metric/safety-failures|safety failures]] (Metric)

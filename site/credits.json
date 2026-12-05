@@ -678,6 +678,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "frontier-risk-report-february-to-march-2026": {
+  "title": "Frontier Risk Report (February to March 2026)",
+  "url": "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+  "authors": "METR",
+  "publication": "METR Blog",
+  "date": "2026-05-19"
+ },
  "gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented": {
   "title": "GAUGE: When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents",
   "url": "https://arxiv.org/html/2609.12191v1",

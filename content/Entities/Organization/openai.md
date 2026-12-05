@@ -3,7 +3,7 @@ title: "OpenAI"
 ---
 
 **Type:** Organization  
-**Mentioned in:** 10 notes
+**Mentioned in:** 11 notes
 
 ## Notes that mention it
 
@@ -16,6 +16,7 @@ title: "OpenAI"
 - [[Source Notes/notes-on-combatting-adversarial-distillation|Notes on: Combatting adversarial distillation]] — "OpenAI reports its defense against adversarial distillation: request-level safeguards (model behavior, classifiers, API controls) plus campaign-level investigation and enforcement."
 - [[Source Notes/notes-on-detecting-misbehavior-in-frontier-reasoning-models|Notes on: Detecting misbehavior in frontier reasoning models]] — "OpenAI demonstrates that a simple LLM-based monitor"
 - [[Source Notes/notes-on-disrupting-a-coordinated-model-distillation-campaign|Notes on: Disrupting a coordinated model-distillation campaign]] — "OpenAI describes a coordinated adversarial-distillation campaign"
+- [[Source Notes/notes-on-how-we-detect-frontier-model-misalignment|Notes on: How we detect frontier model misalignment]] — "OpenAI describes how its multi-layer monitoring system detects frontier-model misalignment"
 - [[Source Notes/notes-on-securing-our-frontier-model-training-environment|Notes on: Securing our frontier model training environment]] — "OpenAI describes how it hardened containment"
 
 ## Relations

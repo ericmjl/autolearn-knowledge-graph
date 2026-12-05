@@ -24,3 +24,14 @@ HarnessOpt-Bench is a benchmark for end-to-end harness optimization: an LLM opti
 - **Visible validation scores are optimistic.** Most cells fall below the identity line: the submitted candidate's test score is lower than the best validation score observed during search.
 - **Case passes, not evaluation calls, bind.** Each partition allows 200 evaluation invocations and four full case passes; the median optimizer uses 8 calls (4%) but 82% of its case allowance, and 55 of 100 cells exhaust at least one partition's case budget.
 - **Defense against evaluation gaming is paired disclosure with a trusted boundary.** Disjoint development/validation/test splits with partition-specific disclosure, a trusted execution environment enforcing budget and held-out access, and K=3-pooled scoring constitute the protocol; per-run jitter in cases, tool behavior, and verifier implementation is still an open future direction.
+
+## Entities mentioned
+
+- [[Entities/Concept/fixed-evaluation-budget|fixed evaluation budget]] (Concept)
+- [[Entities/Concept/held-out-test-partition|held-out test partition]] (Concept)
+- [[Entities/Concept/llm-optimizer|LLM optimizer]] (Concept)
+- [[Entities/Concept/native-harness|native harness]] (Concept)
+- [[Entities/Concept/shared-harness|shared harness]] (Concept)
+- [[Entities/Tool/coding-harness|coding harness]] (Tool)
+- [[Entities/Dataset/harnessopt-bench|HarnessOpt-Bench]] (Dataset)
+- [[Entities/Metric/normalized-gain|normalized gain]] (Metric)

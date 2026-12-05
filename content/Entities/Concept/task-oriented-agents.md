@@ -2,6 +2,8 @@
 title: "Task-Oriented Agents"
 ---
 
+Task-oriented agents are agents evaluated in user-simulated evaluation, where a composite simulator-plus-judge release gate is checked against a verifiable non-LLM reward.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "two-stage framework"
 ---
 
+A two-stage framework is an evaluation approach with Permission Acquisition and Authority Reuse stages for assessing the risk that an approved saved rule silently covers actions outside the original task.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

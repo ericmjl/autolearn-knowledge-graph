@@ -25,3 +25,18 @@ Asana builds custom, customer-feedback-driven benchmarks to choose models for ea
 - **Benchmarks are built from customer feedback, user research, and dogfooding, not from vendor benchmarks.** Every written execution-level feedback piece is read by the team, AI Studio summarizes and categorizes feedback into themes, and beta user testing plus internal dogfooding shape four categories: instruction following, surfacing unknowns and crafting quality plans, project planning and management, and large context analysis.
 - **Roll-up analysis and internal testing close the loop on model selection per call type.** Summaries of quality, cost, and latency tradeoffs per model configuration feed recommendations for which model to test in production for specific call types; internal dogfooding in real workflows surfaces bugs and edge cases that benchmarks alone cannot capture.
 - **Benchmarks are living artifacts that must evolve with models, product, and use cases.** As models improve and the product evolves, benchmarks are made harder and rerun against previous models; the process is designed to be iterative and repeatable.
+
+## Entities mentioned
+
+- [[Entities/Concept/feedback|feedback]] (Concept)
+- [[Entities/Method/code-run-evals|code-run evals]] (Method)
+- [[Entities/Method/end-to-end-benchmarks|End-to-end benchmarks]] (Method)
+- [[Entities/Method/four-stage-pipeline|four-stage pipeline]] (Method)
+- [[Entities/Method/internal-dogfooding|internal dogfooding]] (Method)
+- [[Entities/Method/roll-up-analysis|Roll-up analysis]] (Method)
+- [[Entities/Tool/ai-studio|AI Studio]] (Tool)
+- [[Entities/Tool/ai-teammates|AI Teammates]] (Tool)
+- [[Entities/Metric/correctness|correctness]] (Metric)
+- [[Entities/Metric/cost|cost]] (Metric)
+- [[Entities/Metric/latency|latency]] (Metric)
+- [[Entities/Organization/asana|Asana]] (Organization)

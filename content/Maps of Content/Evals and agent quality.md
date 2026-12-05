@@ -254,6 +254,7 @@
 - [[real-deployment-resources-make-audit-transcripts-harder-to-spot-as-synthetic|Real deployment resources make audit transcripts harder to spot as synthetic]]
 - [[eval-specs-need-a-negative-space-that-blocks-out-of-bounds-action|Eval specs need a negative space that blocks out-of-bounds action]]
 - [[classify-idempotency-and-error-class-before-a-retry-budget-can-bind|Classify idempotency and error class before a retry budget can bind]]
+- [[real-time-monitors-read-chains-of-thought-and-that-bet-is-the-weak-link|Real-time monitors read chains of thought, and that bet is the weak link]]
 
 ## Open questions
 

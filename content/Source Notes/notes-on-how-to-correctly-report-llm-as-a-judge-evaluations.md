@@ -24,3 +24,12 @@ A statistical framework for reporting LLM-as-a-judge evaluations. The naive metr
 - **Calibrated LLM judging can beat human-only evaluation on variance in the right regime.** When the judge is reliable and the evaluation task is not too easy, a small calibration set plus large-scale LLM judgments attains lower variance than human-only scoring; on Chatbot Arena no current judge reaches the favorable region, but Claude-Opus-4.6 approaches it, and on AlpacaEval with GPT-4.1-mini as judge the condition already holds.
 - **The corrected estimator stays unbiased under distribution shift between test and calibration data.** Existing correction methods assume invariance of the true-label marginal and become biased when test and calibration datasets differ in true accuracy; the misclassification-adjusted estimator depends only on the judge's conditional behavior Pr(Z-hat | Z) and remains unbiased.
 - **Monte Carlo and Chatbot Arena validation confirm the correction and coverage.** Across 21 (q0,q1,theta) settings the naive estimator overestimates small theta while the corrected one tracks truth, with the proposed interval near 95% coverage where the naive interval gives near-zero coverage; on Chatbot Arena, the corrected estimator reduces bias toward zero for six models and improves ranking recovery.
+
+## Entities mentioned
+
+- [[Entities/Method/adaptive-allocation|adaptive allocation]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Tool/gpt-4.1-mini|GPT-4.1-mini]] (Tool)
+- [[Entities/Dataset/calibration-set|calibration set]] (Dataset)
+- [[Entities/Dataset/chatbot-arena|Chatbot Arena]] (Dataset)
+- [[Entities/Metric/sensitivity|sensitivity]] (Metric)

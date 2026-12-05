@@ -5,7 +5,7 @@ title: "accuracy"
 Accuracy is a measure used to score how well a model, judge, or configuration performs, reported as a percentage.
 
 **Type:** Metric  
-**Mentioned in:** 17 notes
+**Mentioned in:** 21 notes
 
 ## Notes that mention it
 
@@ -26,9 +26,15 @@ Accuracy is a measure used to score how well a model, judge, or configuration pe
 - [[Source Notes/notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog|Notes on: Eval Drift: Why Your LLM Evaluations Stop Working (And How to Detect It) \| Composo Blog]] — "track accuracy on it over time"
 - [[Source Notes/notes-on-from-delegation-to-coordination-learning-efficient-multi-agent-deep-research|Notes on: From Delegation to Coordination: Learning Efficient Multi-Agent Deep Research]] — "LEAD-RL reaches 73.49% accuracy versus 71.00% for joint RL with shared team credit"
 - [[Source Notes/notes-on-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt|Notes on: GitHub - paradime-io/dbt-llm-evals: The warehouse-native LLM evaluation package for dbt™ - monitor AI quality without data egress]] — "scores across criteria such as accuracy, relevance, tone, completeness and consistency"
+- [[Source Notes/notes-on-how-cresta-grades-its-ai-agent-evaluators|Notes on: How Cresta Grades Its AI Agent Evaluators]] — "Accuracy fails it for including any out-of-scope claim (missing some is acceptable)"
+- [[Source Notes/notes-on-how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic|Notes on: How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks]] — "more tokens do not buy more accuracy"
+- [[Source Notes/notes-on-how-many-of-your-agent-s-calls-actually-need-a-frontier-model|Notes on: How many of your agent's calls actually need a frontier model?]] — "Routing cost 74% less than Opus alone ($3.00 vs $11.45 per run) but retained only 93% accuracy (80.0% vs 86.0%)"
+- [[Source Notes/notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial|Notes on: How to align LLM judge with human labels: a hands-on tutorial]] — "Appending 'Always explain your reasoning' to the same prompt boosted performance to 98% accuracy with a single error across the dataset."
 
 ## Relations
 
+- contrasts with [[Entities/Metric/completeness|Completeness]] — "Completeness fails the agent for missing any required claim (extra information passes); Accuracy fails it for including any out-of-scope claim (missing some is acceptable)" ([[Source Notes/notes-on-how-cresta-grades-its-ai-agent-evaluators|Notes on: How Cresta Grades Its AI Agent Evaluators]])
+- measures [[Entities/Method/always-explain-your-reasoning|Always explain your reasoning]] — "Appending 'Always explain your reasoning' to the same prompt boosted performance to 98% accuracy with a single error across the dataset." ([[Source Notes/notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial|Notes on: How to align LLM judge with human labels: a hands-on tutorial]])
 - measures [[Entities/Method/band-mechanism|band mechanism]] — "the band mechanism is a cheap calibrated decision model that routes only the uncertain band to a frontier judge, reaching 98.8% accuracy on an easy set at $0.88 per 1,000 profiles with Jev, versus 89.1% for Jev alone and 95.1% for Opus alone" ([[Evergreen Notes/escalation-thresholds-come-from-measured-error-rates-per-score-band|Escalation thresholds come from measured error rates per score band]])
 - measures [[Entities/Method/chain-of-thought-prompting|Chain-of-thought prompting]] — "Prompting a 540B-parameter language model with just eight chain-of-thought exemplars achieves state-of-the-art accuracy on the GSM8K benchmark of math word problems." ([[Source Notes/notes-on-chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al|Notes on: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)]])
 - measures [[Entities/Method/chase|CHASE]] — "removing the known shortcuts yields 38.30% accuracy for CHASE and 18.27% for HarnessEvolve." ([[Source Notes/notes-on-bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts|Notes on: Bad Genius: Counterfactual-Guided Harness Evolution Beyond Task-Specific Shortcuts]])

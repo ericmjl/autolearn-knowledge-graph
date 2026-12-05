@@ -2,6 +2,8 @@
 title: "Free-form reflection"
 ---
 
+Free-form reflection is a method that, together with scalar task scores, mixes two distinct signals: behaviors the latest edit newly broke and capability gaps the agent still has not solved.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

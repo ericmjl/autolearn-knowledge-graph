@@ -26,3 +26,8 @@ OpenAI describes how its multi-layer monitoring system detects frontier-model mi
 - **Monitoring is designed so that flagging does not reward concealment.** When a training sample triggers the monitors, its RL reward is left alone and the sample stays in training, and monitoring is asynchronous so samples that prompted longer investigations are not disadvantaged; the system can still pause, terminate, or roll back a run when monitors find a serious problem, but leaves rewards unchanged at the sample level.
 - **External deployments do not routinely escalate to OpenAI humans and can pause conversation instead.** External misalignment monitoring does not routinely escalate flagged cases to human reviewers at OpenAI; where automatic intervention is supported, the system can pause the affected conversation and hand the user information to review, and enterprise customers can configure webhook alerts to their own security teams. Pause decisions depend on conversation-tracking mechanisms, and this system does not cover Chat Completions API requests.
 - **The system is validated with replayed incidents, simulated attacks, audits, and red-teaming.** Recorded incidents, simulated attacks (OAI-repo Sabotage v2 and Sneaky Sandbox Escape), random traffic audits, and red-teaming by METR and Redwood Research are used to evaluate performance; recall at each threshold is tracked on a central dashboard and proposed monitoring changes are tested before deployment.
+
+## Entities mentioned
+
+- [[Entities/Metric/recall|recall]] (Metric)
+- [[Entities/Organization/openai|OpenAI]] (Organization)

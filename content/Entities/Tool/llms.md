@@ -5,14 +5,15 @@ title: "LLMs"
 LLMs are tools used for specs/plans, pseudo-code, and ad-hoc delegation, but they fill ambiguity with assumptions or hallucinations.
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-agentic-coding-is-a-trap-lars-faye|Notes on: Agentic Coding is a Trap (Lars Faye)]] — "The author uses LLMs for specs/plans, pseudo-code, and ad-hoc delegation"
+- [[Source Notes/notes-on-how-to-use-decision-models-for-evals-hamel-s-blog|Notes on: How To Use Decision Models for Evals – Hamel’s Blog]] — "decision models match LLMs on classification and routing but LLMs pull ahead"
 
 ## Relations
 
-No verified relations yet.
+- contrasts with [[Entities/Concept/decision-models|Decision models]] — "decision models match LLMs on classification and routing but LLMs pull ahead on knowledge and reasoning tasks" ([[Source Notes/notes-on-how-to-use-decision-models-for-evals-hamel-s-blog|Notes on: How To Use Decision Models for Evals – Hamel’s Blog]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

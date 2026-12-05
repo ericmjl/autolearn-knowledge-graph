@@ -3,7 +3,7 @@ title: "Anthropic"
 ---
 
 **Type:** Organization  
-**Mentioned in:** 26 notes
+**Mentioned in:** 28 notes
 
 ## Notes that mention it
 
@@ -32,6 +32,8 @@ title: "Anthropic"
 - [[Source Notes/notes-on-detecting-and-preventing-distillation-attacks|Notes on: Detecting and preventing distillation attacks]] — "Anthropic's server-side defenses combine detection, intelligence sharing, access controls, and countermeasures."
 - [[Source Notes/notes-on-effective-context-engineering-for-ai-agents|Notes on: Effective context engineering for AI agents]] — "Anthropic argues that context engineering, the curation of the token set an LLM sees at inference, is the natural progression of prompt engineering for long-running agents."
 - [[Source Notes/notes-on-harness-design-for-long-running-apps|Notes on: Harness design for long-running apps]] — "Anthropic's engineering post describes a three-agent harness (planner, generator, evaluator)"
+- [[Source Notes/notes-on-how-ai-assistance-impacts-the-formation-of-coding-skills|Notes on: How AI assistance impacts the formation of coding skills]] — "Anthropic's randomized controlled trial asks whether AI assistance speeds up learning a new skill or merely shortcuts the learning stage."
+- [[Source Notes/notes-on-how-we-built-our-multi-agent-research-system|Notes on: How we built our multi-agent research system]] — "Anthropic describes building Research: a lead orchestrator spawns parallel subagents"
 - [[Source Notes/notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive|Notes on: Online vs offline evaluation for LLM apps \| HoneyHive]] — "Anthropic describes automated evals as especially useful pre-launch and in CI/CD, with production monitoring as the layer that kicks in post-launch to detect distribution drift and unanticipated real-world failures"
 
 ## Relations
@@ -42,5 +44,6 @@ title: "Anthropic"
 - proposed [[Entities/Method/diverse-canonical-examples|Diverse canonical examples]] — "Anthropic recommends curating diverse, canonical examples instead, because examples are the pictures worth a thousand words." ([[Source Notes/notes-on-effective-context-engineering-for-ai-agents|Notes on: Effective context engineering for AI agents]])
 - proposed [[Entities/Method/long-running-harness|long-running harness]] — "Anthropic's long-running harness makes the boundary precise" ([[Evergreen Notes/in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions|In-window tails keep precision; artifacts carry the commitment across sessions]])
 - proposed [[Entities/Paper/october-2026-report|October 2026 report]] — "Anthropic's October 2026 report groups its unintended-action cases by the task, not the model" ([[Evergreen Notes/ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say|Ambiguous or impossible eval tasks invite persistence workarounds, so the spec must say what is out of bounds]])
+- proposed [[Entities/Method/randomized-controlled-trial|randomized controlled trial]] — "Anthropic's randomized controlled trial asks whether AI assistance speeds up learning a new skill or merely shortcuts the learning stage." ([[Source Notes/notes-on-how-ai-assistance-impacts-the-formation-of-coding-skills|Notes on: How AI assistance impacts the formation of coding skills]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

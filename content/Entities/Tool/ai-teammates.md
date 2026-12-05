@@ -5,11 +5,12 @@ title: "AI Teammates"
 AI Teammates is a tool whose single execution can fan out into up to seven distinct types of LLM calls, each with its own prompt, job, and latency-cost-quality weights.
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]] — "a single AI Teammates execution can involve up to seven distinct types of LLM calls"
+- [[Source Notes/notes-on-how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana|Notes on: How Asana built a custom LLM evaluation framework for AI Teammates • Asana]] — "How Asana built a custom LLM evaluation framework for AI Teammates"
 
 ## Relations
 

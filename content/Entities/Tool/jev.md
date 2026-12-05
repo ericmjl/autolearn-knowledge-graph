@@ -5,7 +5,7 @@ title: "Jev"
 Jev is a fast, inexpensive decision model used for safety and risk judgments, often as a cheap first-pass judge that escalates uncertain cases to a frontier model.
 
 **Type:** Tool  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -13,6 +13,7 @@ Jev is a fast, inexpensive decision model used for safety and risk judgments, of
 - [[Evergreen Notes/escalation-thresholds-come-from-measured-error-rates-per-score-band|Escalation thresholds come from measured error rates per score band]] — "with Jev"
 - [[Evergreen Notes/fine-tuned-decision-models-improve-request-screening-not-answer-grading|Fine-tuned decision models improve request screening, not answer grading]] — "Jev tops the table at 82.5% answer-harm F2 for about $0.44 per 10,000 checks"
 - [[Source Notes/notes-on-evaling-decision-models-for-risk-and-harm-classification-evals-braintrust|Notes on: Evaling decision models for risk and harm classification - Evals - Braintrust]] — "Jev scored 82.5% F2 across 1,681 WildGuardTest exchanges"
+- [[Source Notes/notes-on-how-to-use-decision-models-for-evals-hamel-s-blog|Notes on: How To Use Decision Models for Evals – Hamel’s Blog]] — "Decision models like TypeSafe's Jev, Perplexity's Decider, Liquid's d1, Cloudflare's Clef, and OpenAI's Decisions API promise fast, inexpensive classification as alternatives to LLM judges for automated evals."
 
 ## Relations
 

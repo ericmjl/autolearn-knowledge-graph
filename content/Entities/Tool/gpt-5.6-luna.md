@@ -6,7 +6,7 @@ GPT-5.6 Luna is a model in the GPT family, also called GPT-6 Luna, used as a wea
 
 **Type:** Tool  
 **Also called:** GPT-6 Luna  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -14,6 +14,7 @@ GPT-5.6 Luna is a model in the GPT family, also called GPT-6 Luna, used as a wea
 - [[Evergreen Notes/leak-detection-must-live-at-the-decoder-and-gateway-not-the-conversation|Leak detection must live at the decoder and gateway, not the conversation]] — "a weaker sibling (Claude Haiku 4.5, GPT-5.6 Luna, Gemini Robotics 1.6) is then coerced to transcribe the injected trace verbatim"
 - [[Source Notes/notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen|Notes on: AI Security Incident Case: Encrypted Reasoning Blocks of Proprietary LLMs Can Be Stolen via Cross-Model Replay - NSFOCUS]] — "GPT-5.6 Luna in the GPT family"
 - [[Source Notes/notes-on-evaling-decision-models-for-risk-and-harm-classification-evals-braintrust|Notes on: Evaling decision models for risk and harm classification - Evals - Braintrust]] — "GPT-6 Luna standard API beat its Decisions API counterpart by 5.52 points on answer-harm F2"
+- [[Source Notes/notes-on-how-to-use-decision-models-for-evals-hamel-s-blog|Notes on: How To Use Decision Models for Evals – Hamel’s Blog]] — "OpenAI Decisions uses GPT-6 Luna and delivered the highest F1 at the highest cost"
 
 ## Relations
 

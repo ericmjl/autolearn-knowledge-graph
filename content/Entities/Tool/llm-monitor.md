@@ -2,7 +2,7 @@
 title: "LLM monitor"
 ---
 
-An LLM monitor is a prompted model that flags reward-hacking exploits from reasoning traces or actions.
+An LLM monitor is a monitoring tool that reads reasoning traces, actions, or outputs to flag or detect reward hacking.
 
 **Type:** Tool  
 **Also called:** LLM monitors  

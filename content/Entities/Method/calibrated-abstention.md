@@ -2,6 +2,8 @@
 title: "calibrated abstention"
 ---
 
+Calibrated abstention is a signal that reduces near-equal error by declining pairs whose gate gap is within sampling noise.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

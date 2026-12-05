@@ -25,3 +25,23 @@ A first systematic study of token consumption in agentic coding tasks. Researche
 - **Cache reads dominate agentic cost across phases and rounds.** Cache-read input tokens are the largest category by a wide margin in every phase (Setup, Explore, Fix, Validate, Closeout); individual round costs spike when the agent adds new content to the context, not from reuse.
 - **Models fail to predict their own token usage.** Self-prediction correlations reach only weak-to-moderate levels (max 0.39 for Sonnet 4.5 output tokens); output tokens are easier to predict than input tokens; all tested models systematically underestimate real usage, even without an in-context example.
 - **Self-prediction is cheap but noisy.** For most models prediction costs less than half the task cost; Sonnet 4.5 reaches its best correlation at 0.32x task cost and GPT-5.2 drops below 6% overhead, while Sonnet 3.7 and 4 spend more than 2x.
+
+## Entities mentioned
+
+- [[Entities/Concept/agentic-cost|agentic cost]] (Concept)
+- [[Entities/Concept/cache-reads|cache reads]] (Concept)
+- [[Entities/Concept/self-prediction|self-prediction]] (Concept)
+- [[Entities/Concept/token-consumption|token consumption]] (Concept)
+- [[Entities/Tool/claude-sonnet-3.7-4-4.5|Claude Sonnet 3.7/4/4.5]] (Tool)
+- [[Entities/Tool/claude-sonnet-4.5|Claude Sonnet-4.5]] (Tool)
+- [[Entities/Tool/gpt-5|GPT-5]] (Tool)
+- [[Entities/Tool/gpt-5.2|GPT-5.2]] (Tool)
+- [[Entities/Tool/kimi-k2|Kimi-K2]] (Tool)
+- [[Entities/Tool/openhands|OpenHands]] (Tool)
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/correlations|correlations]] (Metric)
+- [[Entities/Metric/kendall-tau_b|Kendall tau_b]] (Metric)
+- [[Entities/Metric/overhead|overhead]] (Metric)
+- [[Entities/Metric/total-token-usage|total token usage]] (Metric)
+- [[Entities/Paper/how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic-coding-tasks|How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks]] (Paper)

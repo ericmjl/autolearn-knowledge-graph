@@ -2,6 +2,8 @@
 title: "crystallization"
 ---
 
+Crystallization is a step that folds three or more sources into an auto-generated digest capturing the question, answer, sources, key connections, and lessons.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

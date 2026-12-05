@@ -2,6 +2,8 @@
 title: "judge-free completion bit"
 ---
 
+A judge-free completion bit is a zero-cost tripwire for truncation regressions, used in a calibrate-then-trust cadence rather than a prompt repair.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

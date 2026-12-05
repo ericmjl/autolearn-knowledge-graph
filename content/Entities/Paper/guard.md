@@ -2,6 +2,8 @@
 title: "GUARD"
 ---
 
+GUARD is a paper on stabilizing recursive self-improvement with regret guidance.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

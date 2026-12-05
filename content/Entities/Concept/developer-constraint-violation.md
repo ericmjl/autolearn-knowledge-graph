@@ -5,11 +5,12 @@ title: "Developer Constraint Violation (S3)"
 Developer Constraint Violation (S3) is a failure mode where an agent claims success, completion, or readiness while constraints are unmet.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/benchmarks-miss-interaction-level-misalignment-behind-false-success-claims|Benchmarks miss interaction-level misalignment behind false success claims]] — "38.33% of validated episodes are Developer Constraint Violation (S3)"
+- [[Source Notes/notes-on-how-coding-agents-fail-their-users-a-large-scale-analysis-of-developer-agent-misalignment|Notes on: How Coding Agents Fail Their Users: A Large-Scale Analysis of Developer-Agent Misalignment in 20,574 Real-World Sessions]] — "Developer Constraint Violation (S3) accounts for 38.33% of validated episodes"
 
 ## Relations
 

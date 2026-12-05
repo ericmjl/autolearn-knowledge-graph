@@ -5,7 +5,7 @@ title: "Google"
 Google is an organization that published chain-of-thought prompting research, developed the A2A agent-communication protocol, and reported flaky-test statistics at scale.
 
 **Type:** Organization  
-**Mentioned in:** 6 notes
+**Mentioned in:** 7 notes
 
 ## Notes that mention it
 
@@ -15,10 +15,12 @@ Google is an organization that published chain-of-thought prompting research, de
 - [[Source Notes/notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen|Notes on: AI Security Incident Case: Encrypted Reasoning Blocks of Proprietary LLMs Can Be Stolen via Cross-Model Replay - NSFOCUS]] — "Anthropic, OpenAI, and Google all use the same architectural compromise for reasoning models"
 - [[Source Notes/notes-on-chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al|Notes on: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)]] — "(Wei et al., Google, 2022)"
 - [[Source Notes/notes-on-flaky-tests-poison-agent-loops-faster-than-they-ever-hurt-humans-tianpan-co|Notes on: Flaky Tests Poison Agent Loops Faster Than They Ever Hurt Humans - TianPan.co]] — "Google reported about 1.5% of all test runs exhibited flaky behavior touching nearly 16% of its tests"
+- [[Source Notes/notes-on-how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies|Notes on: How to sandbox AI agents in 2026: Firecracker, gVisor, runtimes & isolation strategies]] — "Google built gVisor for Search and Gmail and uses it in the Agent Sandbox on GKE and in Modal"
 
 ## Relations
 
 - proposed [[Entities/Tool/a2a|A2A]] — "Google's A2A protocol (JSON-RPC 2.0 over HTTPS, Agent Cards, 50+ partners) is the strongest candidate for the interoperability standard" ([[Source Notes/notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems|Notes on: Agent Handoff Protocols: 4 Patterns for Multi-AI Systems]])
 - proposed [[Entities/Paper/chain-of-thought-prompting-elicits-reasoning-in-large-language-models|Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)]] — "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)" ([[Evergreen Notes/multi-path-reasoning-extends-chain-of-thought-to-planning|Multi-path reasoning extends chain-of-thought to planning]])
+- proposed [[Entities/Tool/gvisor|gVisor]] — "Google built gVisor for Search and Gmail and uses it in the Agent Sandbox on GKE and in Modal" ([[Source Notes/notes-on-how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies|Notes on: How to sandbox AI agents in 2026: Firecracker, gVisor, runtimes & isolation strategies]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

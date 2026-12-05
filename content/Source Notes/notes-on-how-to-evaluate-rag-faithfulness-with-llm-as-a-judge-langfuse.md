@@ -24,3 +24,8 @@ The page defines RAG faithfulness as a reference-free, claim-based metric: an LL
 - **Faithfulness needs the same context at evaluation time.** The three required inputs are the question, the generated answer, and the exact context retrieved for that answer; if context was thrown away after generation, nothing can be verified.
 - **Offline experiments become CI gates; online evaluators monitor production.** The run-level average can gate pull requests when faithfulness regresses; managed evaluators sample 5-10% of production traffic and alert when the average drops, routing low-scoring traces to review.
 - **Judging is calibration-sensitive.** The judge should be a stronger model than the generator, pinned at temperature 0, and calibrated once by having a person label 20-50 answers and comparing against the judge's verdicts; low agreement usually means rubric ambiguity rather than a model problem.
+
+## Entities mentioned
+
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Organization/langfuse|Langfuse]] (Organization)

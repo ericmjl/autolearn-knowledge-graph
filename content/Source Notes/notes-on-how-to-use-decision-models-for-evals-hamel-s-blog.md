@@ -25,3 +25,15 @@ Hamel Husain and Antaripa Saha evaluate decision models (TypeSafe Jev, Perplexit
 - **Decision models' probabilities are not always calibrated; Platt scaling can fix it.** Perplexity, Liquid d1, and Clef Flash move closer to the diagonal after calibration; one Clef group predicted ~8% failure probability while 60% of traces failed, while Jev and d1-ultra were already well calibrated.
 - **Binary pass/fail evals with narrow, per-failure-mode judges beat broad classifiers.** The post recommends binary pass/fail evals and building a separate judge for each failure mode rather than one broad judge prompt.
 - **Harder eval tasks may still justify paying for LLM judgments.** OpenAI Decisions uses GPT-6 Luna and delivered the highest F1 at the highest cost, and Randy Olson found decision models match LLMs on classification and routing but LLMs pull ahead on knowledge and reasoning tasks.
+
+## Entities mentioned
+
+- [[Entities/Concept/calibration|calibration]] (Concept)
+- [[Entities/Concept/decision-models|Decision models]] (Concept)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Tool/gpt-5.6-luna|GPT-5.6 Luna]] (Tool)
+- [[Entities/Tool/jev|Jev]] (Tool)
+- [[Entities/Tool/llms|LLMs]] (Tool)
+- [[Entities/Metric/cost|cost]] (Metric)
+- [[Entities/Metric/f1|F1]] (Metric)
+- [[Entities/Person/hamel-husain|Hamel Husain]] (Person)

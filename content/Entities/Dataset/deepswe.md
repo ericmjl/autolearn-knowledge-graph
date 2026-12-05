@@ -3,12 +3,13 @@ title: "DeepSWE"
 ---
 
 **Type:** Dataset  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/a-held-out-partition-inside-the-benchmark-hides-harness-overfitting|A held-out partition inside the benchmark hides harness overfitting]] — "loses 4.1 points on DeepSWE v1.1"
 - [[Evergreen Notes/activation-probes-detect-proxy-reward-hacking-before-gold-outcomes-degrade|Activation probes detect proxy reward hacking before gold outcomes degrade]] — "more on DeepSWE and ImpossibleBench at matched false-positive rates"
+- [[Source Notes/notes-on-how-public-evals-work-and-fail-and-what-should-change|Notes on: How Public Evals Work and Fail, and What Should Change]] — "23 of 113 DeepSWE tasks marked correct solutions as failures"
 
 ## Relations
 

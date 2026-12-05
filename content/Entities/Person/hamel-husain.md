@@ -3,11 +3,12 @@ title: "Hamel Husain"
 ---
 
 **Type:** Person  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]] — "Hamel Husain's "Your AI Product Needs Evals" supplies the layered stack"
+- [[Source Notes/notes-on-how-to-use-decision-models-for-evals-hamel-s-blog|Notes on: How To Use Decision Models for Evals – Hamel’s Blog]] — "Hamel Husain and Antaripa Saha evaluate decision models"
 
 ## Relations
 

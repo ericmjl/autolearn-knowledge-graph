@@ -2,6 +2,8 @@
 title: "Validation-based selection"
 ---
 
+Validation-based selection is a method for selecting harnesses by validation performance; it offers limited protection and improves test performance less than train-selected harnesses.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

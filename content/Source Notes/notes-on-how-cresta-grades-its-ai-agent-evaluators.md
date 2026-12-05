@@ -25,3 +25,18 @@ Cresta describes how its forward-deployed team evaluates customer-experience age
 - **LLM judges infer behavior the agents never executed.** A loan servicing agent passed an LLM requirement evaluator at a 94% rate across test cases; adding a Tool Match evaluator that checked the authentication tool was actually called dropped the combined pass rate to 71%, because the LLM judge had been inferring authentication from conversational context.
 - **Claim-based evaluators split under-claiming from over-claiming.** Completeness fails the agent for missing any required claim (extra information passes); Accuracy fails it for including any out-of-scope claim (missing some is acceptable); Accuracy and Completeness requires all and only the approved claims, decomposing what one semantic-equivalence score would hide.
 - **Effective test cases layer evaluators like Swiss cheese.** A FAQ answer test pairs an Article Match evaluator with a Completeness LLM evaluator to check retrieval and generation accuracy; an intent routing test layers Tool Match, Variable Match, and Action Match across three failure modes, while global requirements run against the whole set without per-case reconfiguration.
+
+## Entities mentioned
+
+- [[Entities/Concept/final-outcome-evaluation|final outcome evaluation]] (Concept)
+- [[Entities/Concept/global-evaluators|global evaluators]] (Concept)
+- [[Entities/Concept/requirements-adherence-list|Requirements Adherence List]] (Concept)
+- [[Entities/Concept/swiss-cheese|Swiss cheese]] (Concept)
+- [[Entities/Concept/test-cases|test cases]] (Concept)
+- [[Entities/Concept/trajectory-evaluation|trajectory evaluation]] (Concept)
+- [[Entities/Method/deterministic-evaluators|deterministic evaluators]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/tool-match|Tool Match]] (Method)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/completeness|Completeness]] (Metric)
+- [[Entities/Organization/cresta|Cresta]] (Organization)

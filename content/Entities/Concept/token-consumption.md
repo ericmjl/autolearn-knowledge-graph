@@ -5,11 +5,12 @@ title: "token consumption"
 Token consumption is an input, not an output.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-a-token-is-not-a-unit-of-work|Notes on: A token is not a unit of work]] — "Token consumption is an input, not an output."
+- [[Source Notes/notes-on-how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic|Notes on: How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks]] — "Analyzing and Predicting Token Consumption in Agentic Coding Tasks"
 
 ## Relations
 

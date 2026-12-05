@@ -2,6 +2,8 @@
 title: "completion bit"
 ---
 
+The completion bit is a judge-free, zero-cost tripwire for truncation regressions; it scores rho=0.87 on broken-vs-working but has recall 1.0 on truncation and 0.035 overall.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

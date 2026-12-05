@@ -2,7 +2,7 @@
 title: "Retry"
 ---
 
-A retry is a repeated attempt that spends from the same deadline, so it is not a free way to recover from a failed search.
+Retry is a recovery action that spends from the same deadline and is for transient errors on safe-to-repeat operations; with the same idempotency key it is a no-op that returns the original result.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

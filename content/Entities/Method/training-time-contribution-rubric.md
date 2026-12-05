@@ -2,6 +2,8 @@
 title: "training-time contribution rubric"
 ---
 
+A training-time contribution rubric is a method used by LEAD-RL that grades each subagent report helpful, neutral, or harmful and gates the team advantage accordingly.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

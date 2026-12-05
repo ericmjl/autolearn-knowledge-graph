@@ -5,12 +5,13 @@ title: "BrowseComp"
 BrowseComp is a benchmark used to measure accuracy of training approaches and checkpoints, with scores reported as percentages.
 
 **Type:** Dataset  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/claim-ledger-auditing-extends-across-agents-through-the-subagent-report|Claim-ledger auditing extends across agents through the subagent report]] — "regress below the SFT checkpoint on BrowseComp (70.39% and 71.00% against 72.50%)"
 - [[Source Notes/notes-on-from-delegation-to-coordination-learning-efficient-multi-agent-deep-research|Notes on: From Delegation to Coordination: Learning Efficient Multi-Agent Deep Research]] — "LEAD-RL beats shared-team-credit joint training on BrowseComp."
+- [[Source Notes/notes-on-how-we-built-our-multi-agent-research-system|Notes on: How we built our multi-agent research system]] — "Token usage explains 80% of performance variance on BrowseComp"
 
 ## Relations
 

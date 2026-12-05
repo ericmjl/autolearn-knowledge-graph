@@ -2,6 +2,8 @@
 title: "digests"
 ---
 
+Digests are auto-generated summaries that fold three or more sources into the question, answer, sources, key connections, and lessons.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

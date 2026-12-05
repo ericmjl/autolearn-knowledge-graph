@@ -2,7 +2,7 @@
 title: "Claude Opus 5"
 ---
 
-Claude Opus 5 is a model priced at $5.00/$25.00 per 1M tokens.
+Claude Opus 5 is a model priced at $5.00/$25.00 per 1M tokens and benchmarked on HackBench localization.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

@@ -2,6 +2,8 @@
 title: "generalizable improvement"
 ---
 
+Generalizable improvement is the residual component of score gain from harness evolution, after overfitting and test-time scaling are accounted for.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

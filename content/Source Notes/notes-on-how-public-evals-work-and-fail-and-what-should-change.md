@@ -24,3 +24,17 @@ Eugene Yan reviews twelve public evals (coding, knowledge work, browsing/compute
 - **Cost per task is a misleading metric.** Evals average cost across every task attempted, and models can fail cheaply by skipping verification or giving up early. On Agents' Last Exam, 17% of failures were premature abandonment, and on FrontierSWE one model submitted and stopped within eight hours of a 20-hour budget in 169 of 170 trials.
 - **Token cost savings can be time-foolish.** GPT-4o cost about a tenth of GPT-5 per task in GDPval, but once expert review and redo time were factored in, GPT-4o was slower than an expert alone while GPT-5 was faster. On AutomationBench, models declared success on 72% to 91% of the failures analyzed.
 - **Single-shot instructions miss multi-turn work.** Users rarely write all requirements upfront; they discuss, review a draft, add constraints, and course-correct. Single-shot benchmarks do not test whether models ask clarifying questions on ambiguous requests or handle evolving requirements.
+
+## Entities mentioned
+
+- [[Entities/Concept/false-negatives|false negatives]] (Concept)
+- [[Entities/Concept/false-positives|false positives]] (Concept)
+- [[Entities/Concept/skipped-verification|skipped verification]] (Concept)
+- [[Entities/Tool/gpt-4o|GPT-4o]] (Tool)
+- [[Entities/Tool/gpt-5|GPT-5]] (Tool)
+- [[Entities/Dataset/agents-last-exam|Agents' Last Exam]] (Dataset)
+- [[Entities/Dataset/automationbench|AutomationBench]] (Dataset)
+- [[Entities/Dataset/deepswe|DeepSWE]] (Dataset)
+- [[Entities/Dataset/frontierswe|FrontierSWE]] (Dataset)
+- [[Entities/Dataset/gdpval|GDPval]] (Dataset)
+- [[Entities/Dataset/terminal-bench-4.0|Terminal Bench 4.0]] (Dataset)

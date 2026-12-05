@@ -25,3 +25,14 @@ LangChain ran its Deep Agents eval suite (145 multi-step tasks, ~6.3 calls each 
 - **Routing pays only when the price gap covers the judge tax.** Minimum offload = judge cost / (expensive cost - cheap cost); for their pairing that was 5.9% of turns and they offloaded 93%. When models are close in price the formula demands offloading more than 100% of turns, which is impossible; a locally hosted cheap model widens the gap and makes routing viable.
 - **The judge is the highest-leverage knob, with confirmations as the second.** The strike count (confirmations) controls escalation frequency; lower it means more expensive calls. The judge can be cheaper or skip turns clearly going fine.
 - **Cost ranges widen with a router while average spend drops.** Frontier traffic across five runs ranged 4.1-9.1%, moving cost between $2.16 and $3.61 per run (about 67% range) on the same workload; plan against the top of the range.
+
+## Entities mentioned
+
+- [[Entities/Concept/confirmations|confirmations]] (Concept)
+- [[Entities/Method/escalation-mode|Escalation mode]] (Method)
+- [[Entities/Tool/gemini-3.1-flash-lite|gemini-3.1-flash-lite]] (Tool)
+- [[Entities/Tool/nvidia-nemo-switchyard|NVIDIA NeMo Switchyard]] (Tool)
+- [[Entities/Tool/opus|Opus]] (Tool)
+- [[Entities/Dataset/deep-agents-eval-suite|Deep Agents eval suite]] (Dataset)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/spend|spend]] (Metric)

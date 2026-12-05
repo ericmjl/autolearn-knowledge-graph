@@ -2,6 +2,8 @@
 title: "HackBench"
 ---
 
+HackBench is a benchmark from Meta AI's RAM team that measures how well LLM monitors detect and localize reward hacking in full autoresearch trajectories.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

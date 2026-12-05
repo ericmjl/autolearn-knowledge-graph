@@ -24,3 +24,9 @@ Anthropic describes building Research: a lead orchestrator spawns parallel subag
 - **Filesystem-backed subagent outputs minimize the game of telephone.** Subagents call tools to store work in external systems and pass lightweight references back to the coordinator, preventing information loss during multi-stage processing and reducing token overhead from copying large outputs through conversation history.
 - **Errors compound in long-running agents.** Agents maintain state across many tool calls and minor failures can be catastrophic; Anthropic combines graceful adaptation (telling the agent a tool is failing) with deterministic safeguards like retry logic, regular checkpoints, and resume-from-error instead of restarts.
 - **Small evals first, then LLM-as-judge and human review.** Starting with ~20 real-usage queries caught dramatic early effects (30% to 80% prompt-tweak gains); an LLM judge with a rubric (factual accuracy, citation accuracy, completeness, source quality, tool efficiency) scaled to hundreds of outputs, and human testers still caught edge cases like SEO content-farm bias.
+
+## Entities mentioned
+
+- [[Entities/Concept/multi-agent-systems|multi-agent systems]] (Concept)
+- [[Entities/Dataset/browsecomp|BrowseComp]] (Dataset)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)

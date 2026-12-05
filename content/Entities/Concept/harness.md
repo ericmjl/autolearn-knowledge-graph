@@ -2,7 +2,7 @@
 title: "harness"
 ---
 
-A harness is the setup around a model; an eval harness must account for finite held-out cases.
+A harness is the setup around a model, including prompts, skills, tool rules and memory, that can be evaluated, audited and evolved.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

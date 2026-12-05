@@ -2,6 +2,8 @@
 title: "Delta_test"
 ---
 
+Delta_test is a metric used to check held-out-task non-regression for gated promotions, with Delta_test >= 0 required and strictly positive values indicating improvement.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

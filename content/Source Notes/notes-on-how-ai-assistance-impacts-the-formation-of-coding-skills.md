@@ -25,3 +25,14 @@ Anthropic's randomized controlled trial asks whether AI assistance speeds up lea
 - **Time spent composing AI queries explains the lack of productivity gain.** Several participants took up to 11 minutes, about 30% of the total time allotted, composing up to 15 queries; AI is expected to be more likely to significantly increase productivity on repetitive or familiar tasks.
 - **Control participants encountered and resolved more errors, likely improving their debugging skills.** Participants in the No AI group encountered more syntax and Trio errors, and the hypothesis is that they improved their debugging skills through independently resolving these errors.
 - **Productivity gains on familiar tasks coexist with stunted skill development on new ones.** A separate observational study found AI can speed up some tasks by 80%, but that work measured productivity on tasks where participants already had the relevant skills, while this trial measures learning of a new library; the two results are in tension and the relationship is unresolved.
+
+## Entities mentioned
+
+- [[Entities/Concept/ai-assistance|AI assistance]] (Concept)
+- [[Entities/Method/ai-delegation|AI delegation]] (Method)
+- [[Entities/Method/conceptual-inquiry|conceptual inquiry]] (Method)
+- [[Entities/Method/hand-coding|hand-coding]] (Method)
+- [[Entities/Method/randomized-controlled-trial|randomized controlled trial]] (Method)
+- [[Entities/Metric/cohen-s-d|Cohen's d]] (Metric)
+- [[Entities/Metric/quiz|quiz]] (Metric)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)

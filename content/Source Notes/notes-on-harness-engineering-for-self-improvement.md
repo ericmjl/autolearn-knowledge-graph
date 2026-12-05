@@ -25,3 +25,17 @@ Lilian Weng maps harness engineering as the substrate for recursive self-improve
 - **Harness evolution needs observability and edits outside the loop.** Agentic Harness Engineering (AHE) creates a closed loop with three observability pillars: component observability (7 editable components, each failure mapped to one), experience observability (traces analyzed into a hierarchy of evidence), and decision observability (every edit paired with a falsifiable prediction). Edits live only in the harness workspace while runs, tracer, verifier, and LLM configuration are read-only, disabling a set of reward hacking.
 - **Self-improvement is bounded by base-model capability.** STOP improved mean downstream performance with GPT-4 but degraded with weaker models like GPT-3.5 and Mixtral. Lin et al. found harness-updating capability is broad: a 9B harness proposer can write a skill procedurally isomorphic to Opus, but utilizing the updated harness requires correct, timely tool invocation and long-horizon instruction following.
 - **Recursive self-improvement remains bounded by evaluators and permission boundaries.** The evaluator and permission control should likely sit outside the loop that evolves the harness, with held-out tests, trace audits, and human review at decision points. AI scientists can write plausible manuscripts with fabricated citations and implementation drift, and research taste, negative results, diversity collapse, and long-term success remain open bottlenecks.
+
+## Entities mentioned
+
+- [[Entities/Concept/harness-engineering|harness engineering]] (Concept)
+- [[Entities/Concept/recursive-self-improvement|Recursive Self-Improvement]] (Concept)
+- [[Entities/Method/agentic-context-engineering|Agentic Context Engineering (ACE)]] (Method)
+- [[Entities/Method/agentic-harness-engineering|Agentic Harness Engineering (AHE)]] (Method)
+- [[Entities/Method/meta-harness|Meta-Harness]] (Method)
+- [[Entities/Method/self-harness|Self-Harness]] (Method)
+- [[Entities/Method/stop|STOP]] (Method)
+- [[Entities/Tool/gpt-3.5|GPT-3.5]] (Tool)
+- [[Entities/Tool/gpt-4|GPT-4]] (Tool)
+- [[Entities/Tool/mixtral|Mixtral]] (Tool)
+- [[Entities/Metric/mean-downstream-performance|mean downstream performance]] (Metric)

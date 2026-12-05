@@ -2,6 +2,8 @@
 title: "Hits@1"
 ---
 
+Hits@1 is a retrieval metric used to compare ranking and retrieval performance.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "GRASP"
 ---
 
+GRASP is a query-adaptive graph retrieval framework for multi-hop biomedical question answering that coordinates candidate-edge scoring, traversal termination, and path-level evidence sufficiency.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

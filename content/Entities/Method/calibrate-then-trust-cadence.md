@@ -2,6 +2,8 @@
 title: "calibrate-then-trust cadence"
 ---
 
+A calibrate-then-trust cadence is a judge-free completion bit used as a zero-cost tripwire for truncation regressions.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

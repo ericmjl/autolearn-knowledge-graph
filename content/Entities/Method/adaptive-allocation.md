@@ -3,11 +3,12 @@ title: "adaptive allocation"
 ---
 
 **Type:** Method  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie|A routing audit trail must be re-verified or it reports a lie]] — "Adaptive allocation lifts the matched-budget target-hit rate from 73% to 87%"
+- [[Source Notes/notes-on-how-to-correctly-report-llm-as-a-judge-evaluations|Notes on: How to Correctly Report LLM-as-a-Judge Evaluations]] — "They add an adaptive allocation strategy for calibration samples"
 
 ## Relations
 

@@ -2,6 +2,8 @@
 title: "group-standardized fitness"
 ---
 
+Group-standardized fitness is the score used to rank a parallel group of candidate harnesses on the same tasks.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

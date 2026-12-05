@@ -2,6 +2,8 @@
 title: "composite simulator-plus-judge release gate"
 ---
 
+The composite simulator-plus-judge release gate is the gate GAUGE audits for task-oriented agents against a verifiable non-LLM reward. It orders agents like the oracle but is uninformative about task success and loses resolution among near-equal strong agents.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

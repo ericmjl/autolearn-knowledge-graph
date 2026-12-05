@@ -2,6 +2,8 @@
 title: "LiveMath"
 ---
 
+LiveMath is a dataset used in harness-evolution evaluation; the meta-option "a stronger result can be proven" appears in 21 of 35 training questions and accounts for much of the gain.
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

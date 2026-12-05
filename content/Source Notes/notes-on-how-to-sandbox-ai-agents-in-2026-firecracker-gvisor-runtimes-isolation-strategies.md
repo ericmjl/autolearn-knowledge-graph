@@ -25,3 +25,12 @@ A 2026 structural map of AI agent sandboxing. Shared-kernel containers (Docker/r
 - **Layer 1 has hidden operational costs.** Image distribution is the hardest problem: a thundering herd of 1,000 agents each pulling 5GB images capsizes the registry without block-level lazy loading such as SOCI or eStargz. Networking via TAP/TUN and CNI setup becomes the primary bottleneck around 400 parallel starts, inflating startup latency as much as 263%. Warm pools trade cold-start mitigation against idle compute waste.
 - **Google Agent Sandbox is the Kubernetes-native middle ground.** A CNCF project (KubeCon NA 2025, Kubernetes SIG Apps) providing a declarative SandboxTemplate/SandboxClaim API, supporting both gVisor (default) and Kata Containers, with SandboxWarmPool pre-provisioning to reach sub-second cold starts, running on any Kubernetes cluster with no vendor lock-in.
 - **MCP tool manifests could drive sandbox security policy.** Protocol-level permissions are the next frontier: an MCP server exposes a manifest of tools (web_search, filesystem_read, database_query) with defined scopes, and a sandbox runtime that understands MCP could derive firewall rules and mount points directly from that manifest at boot time. No production sandbox does this yet; first integrations are expected in late 2026.
+
+## Entities mentioned
+
+- [[Entities/Tool/firecracker|Firecracker]] (Tool)
+- [[Entities/Tool/gvisor|gVisor]] (Tool)
+- [[Entities/Tool/kubernetes|Kubernetes]] (Tool)
+- [[Entities/Tool/mcp|MCP]] (Tool)
+- [[Entities/Organization/aws|AWS]] (Organization)
+- [[Entities/Organization/google|Google]] (Organization)

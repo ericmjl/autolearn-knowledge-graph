@@ -2,6 +2,8 @@
 title: "Human-anchored persona-reweighting"
 ---
 
+Human-anchored persona-reweighting is a persona-reweighting method that improves in-sample validity but degrades under leave-one-stratum-out recalibration.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

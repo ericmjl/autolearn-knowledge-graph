@@ -2,6 +2,8 @@
 title: "Parallel candidate pooling"
 ---
 
+A method that samples a parallel group of candidate harnesses from one seed prompt, scores them on the same task batch, and contrasts the best and worst to rewrite proposal prompts, giving credit isolation without a critic.
+
 **Type:** Method  
 **Also called:** Parallel two-candidate pooling  
 **Mentioned in:** 1 note
