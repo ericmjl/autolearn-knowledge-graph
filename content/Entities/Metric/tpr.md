@@ -2,6 +2,8 @@
 title: "TPR"
 ---
 
+TPR is a metric for detection performance, indicating how many high-stakes cases are caught at a given false-positive rate.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

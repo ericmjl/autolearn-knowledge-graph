@@ -2,7 +2,7 @@
 title: "reasoning trace"
 ---
 
-A reasoning trace is the chain-of-thought text an LLM monitor uses to flag exploits that actions alone would not reveal.
+A reasoning trace is the reasoning output given to an LLM monitor to flag exploits; it can also be extracted and reconstructed.
 
 **Type:** Concept  
 **Also called:** reasoning traces  

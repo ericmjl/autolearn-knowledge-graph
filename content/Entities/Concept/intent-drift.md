@@ -2,6 +2,8 @@
 title: "Intent drift"
 ---
 
+Intent drift is a change in an agent's goals, visible only in correlated action chains such as tool invocation, data access and external egress.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

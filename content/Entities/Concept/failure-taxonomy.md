@@ -5,7 +5,7 @@ title: "failure taxonomy"
 A failure taxonomy is a grouping of issues or incidents into categories such as prompt problems, tool design problems, model limitations, tool failures and data gaps, used to cluster similar issues, prioritize fixes and keep a dataset balanced.
 
 **Type:** Concept  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -13,6 +13,7 @@ A failure taxonomy is a grouping of issues or incidents into categories such as 
 - [[Evergreen Notes/grounding-improves-when-hallucination-is-scored-per-failure-mode|Grounding improves when hallucination is scored per failure mode]] — "hallucination is scored against an explicit failure taxonomy"
 - [[Source Notes/notes-on-agent-evaluation-readiness-checklist|Notes on: Agent Evaluation Readiness Checklist]] — "group issues into a failure taxonomy (prompt problems, tool design problems, model limitations, tool failures, data gaps)"
 - [[Source Notes/notes-on-ai-agent-regression-testing-from-production-failures|Notes on: AI Agent Regression Testing From Production Failures]] — "A practical agent failure taxonomy tags each incident so teams can cluster similar issues"
+- [[Source Notes/notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog|Notes on: Eval Drift: Why Your LLM Evaluations Stop Working (And How to Detect It) \| Composo Blog]] — "re-run failure taxonomy quarterly"
 
 ## Relations
 

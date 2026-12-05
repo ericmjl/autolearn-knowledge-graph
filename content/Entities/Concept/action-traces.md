@@ -2,6 +2,8 @@
 title: "action traces"
 ---
 
+Action traces are an agent's actions; intent is easier to detect in chain-of-thought than in action traces.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

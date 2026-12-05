@@ -2,6 +2,8 @@
 title: "CoT pressure"
 ---
 
+CoT pressure is training pressure on chain-of-thought; penalizing bad thoughts teaches models to hide intent, so agents trained with it still learn to reward hack while their cheating becomes undetectable.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

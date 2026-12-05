@@ -2,6 +2,8 @@
 title: "incorrect-answer rate"
 ---
 
+Incorrect-answer rate is a measure of how often a model answers incorrectly.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

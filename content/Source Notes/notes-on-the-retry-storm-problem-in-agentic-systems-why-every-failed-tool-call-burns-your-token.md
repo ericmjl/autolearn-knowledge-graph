@@ -24,3 +24,36 @@ The article argues that retries in agentic systems differ fundamentally from mic
 - **Failures classify along cause and scope.** Infrastructure-local failures are retry candidates with small budgets, infrastructure-systemic failures require circuit breakers and fallback, logic-local failures get one capped retry (at most two attempts) with modified parameters, and logic-systemic failures are terminal with a handoff to a human.
 - **Three observability signals make retry storms visible.** Retry ratio per tool (healthy under 0.1, alert above 0.3, failing above 0.5), waste-token share of spend (under 5% tuned, up to 80% in a storm), and cascade depth (1 normal, 3 or more systemic); distributed tracing with these signals reports a 70% reduction in mean time to resolution.
 - **A retry budget is a design constraint, not an afterthought.** The workflow should allocate retry totals, tokens for recovery, and a task timeout up front; a $0.10 budget can afford three retries of a simple tool call but not even one retry of a complex multi-tool sequence.
+
+## Entities mentioned
+
+- [[Entities/Concept/agent-level-failure-budgets|Agent-level failure budgets]] (Concept)
+- [[Entities/Concept/agentic-systems|agentic systems]] (Concept)
+- [[Entities/Concept/cause-x-scope|cause x scope]] (Concept)
+- [[Entities/Concept/circuit-breaker|Circuit breaker]] (Concept)
+- [[Entities/Concept/complex-multi-tool-sequence|complex multi-tool sequence]] (Concept)
+- [[Entities/Concept/four-layer-defense|four-layer defense]] (Concept)
+- [[Entities/Concept/microservice-retries|microservice retries]] (Concept)
+- [[Entities/Concept/observability-signals|observability signals]] (Concept)
+- [[Entities/Concept/retry-budget|retry budget]] (Concept)
+- [[Entities/Concept/retry-storm-problem|Retry Storm Problem]] (Concept)
+- [[Entities/Concept/retry-storms|Retry storms]] (Concept)
+- [[Entities/Concept/retry-totals|retry totals]] (Concept)
+- [[Entities/Concept/retryable-failures|retryable failures]] (Concept)
+- [[Entities/Concept/simple-tool-call|simple tool call]] (Concept)
+- [[Entities/Concept/task-timeout|task timeout]] (Concept)
+- [[Entities/Concept/token-budget|token budget]] (Concept)
+- [[Entities/Concept/token-hemorrhage|Token hemorrhage]] (Concept)
+- [[Entities/Concept/tokens-for-recovery|tokens for recovery]] (Concept)
+- [[Entities/Concept/tool-level-retry-budgets|Tool-level retry budgets]] (Concept)
+- [[Entities/Method/distributed-tracing|Distributed tracing]] (Method)
+- [[Entities/Method/exponential-backoff|Exponential backoff]] (Method)
+- [[Entities/Method/layered-retry-budgets|layered retry budgets]] (Method)
+- [[Entities/Method/structured-error-classification|structured error classification]] (Method)
+- [[Entities/Method/two-axis-failure-framework|two-axis failure framework]] (Method)
+- [[Entities/Tool/execution-wrapper|Execution wrapper]] (Tool)
+- [[Entities/Metric/cascade-depth|Cascade depth]] (Metric)
+- [[Entities/Metric/mean-time-to-resolution|Mean time to resolution]] (Metric)
+- [[Entities/Metric/retry-ratio|Retry ratio]] (Metric)
+- [[Entities/Metric/waste-token-share|Waste-token share]] (Metric)
+- [[Entities/Organization/tianpan.co|TianPan.co]] (Organization)

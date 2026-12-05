@@ -3,11 +3,12 @@ title: "glob"
 ---
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/context-signals-outrank-context-size|Context signals outrank context size]] — "The hybrid Claude Code pattern drops CLAUDE.md up front and uses glob and grep to retrieve just-in-time"
+- [[Source Notes/notes-on-effective-context-engineering-for-ai-agents|Notes on: Effective context engineering for AI agents]] — "Claude Code drops CLAUDE.md into context up front while glob and grep allow just-in-time retrieval"
 
 ## Relations
 

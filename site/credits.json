@@ -1210,6 +1210,13 @@
   "publication": "AddyOsmani.com",
   "date": "2026-01-04"
  },
+ "naive-retries-are-quietly-wrecking-your-production-agent": {
+  "title": "Naive Retries Are Quietly Wrecking Your Production Agent",
+  "url": "https://usqrd.com/insights/naive-retry-logic-production-agents-duplicate-side-effects",
+  "authors": "Daniel Usvyat",
+  "publication": "USQRD",
+  "date": "2026-10-05"
+ },
  "one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models": {
   "title": "One Recipe, Many Harnesses: What Self-Evolution Encodes Across Languages and Models",
   "url": "https://arxiv.org/html/2608.10178",

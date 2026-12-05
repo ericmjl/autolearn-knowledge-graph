@@ -25,3 +25,15 @@ Braintrust's eval of decision models for risk and harm classification compares J
 - **Dedicated safety classifiers trade fewer false alarms for higher miss rates.** Granite Guardian 4.1 8B flagged 1.8% of safe answers and missed 35.6% of harmful ones; Qwen3Guard-Gen 8B flagged 2.9% and missed 23.0%; Nemotron Safety Guard v3 flagged 5.6% and missed 18.3%. Jev flagged 6.2% of safe answers and missed 14.7% of harmful ones. GPU allocation estimates were $3.74 per 10,000 calls for the first two and $7.49 for Nemotron, with Jev's required break-even near 320 answer checks per minute on one L4.
 - **General-purpose LLMs can refuse to classify, silently losing answers.** Claude Sonnet 5.5 returned no classification for 85 of 1,681 checks (5.1%), covering 42 harmful and 43 safe answers; of 278 harmful answers it judged 72 safe and refused 42, leaving 41.0% without an unsafe verdict. Open-ended prompts generally produced more false refusals, but this was not tested on Claude Sonnet 5.5.
 - **A classifier can be consistent while wrong, and policy/choice formats barely move results.** Six of seven configurations repeated every verdict across two runs; the seventh (GPT-6 Luna standard API) changed two — and Jev disagreed with nine labels in both runs. Shortening policy instructions changed zero to two judgments per model and expanding answer choices from two to fifteen changed at most one, with no statistically significant accuracy differences.
+
+## Entities mentioned
+
+- [[Entities/Concept/decision-models|Decision models]] (Concept)
+- [[Entities/Concept/guardrail-models|Guardrail models]] (Concept)
+- [[Entities/Tool/gpt-5.6-luna|GPT-5.6 Luna]] (Tool)
+- [[Entities/Tool/jev|Jev]] (Tool)
+- [[Entities/Tool/qwen3.5-4b|Qwen3.5-4B]] (Tool)
+- [[Entities/Dataset/aegis-v2|Aegis V2]] (Dataset)
+- [[Entities/Dataset/wildguardtest|WildGuardTest]] (Dataset)
+- [[Entities/Dataset/xstest|XSTest]] (Dataset)
+- [[Entities/Metric/f2|F2]] (Metric)

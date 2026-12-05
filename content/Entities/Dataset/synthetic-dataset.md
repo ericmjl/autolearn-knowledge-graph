@@ -2,6 +2,8 @@
 title: "synthetic dataset"
 ---
 
+A synthetic dataset is a dataset used to train activation probes for detecting high-stakes LLM interactions; probes trained on it generalize robustly to out-of-distribution real-world datasets.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

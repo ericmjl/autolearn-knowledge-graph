@@ -5,11 +5,12 @@ title: "blast radius"
 A concept used to draw zones for agent work, separating areas that can use a tight agent loop from areas needing characterization tests or human review.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-brownfield-agentic-engineering|Notes on: Brownfield Agentic Engineering]] — "Draw zones by blast radius, not by agent preference."
+- [[Source Notes/notes-on-evaluation-how-do-you-know-any-of-this-is-working|Notes on: Evaluation: how do you know any of this is working?]] — "Match the eval to the blast radius."
 
 ## Relations
 

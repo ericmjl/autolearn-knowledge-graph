@@ -2,6 +2,8 @@
 title: "Context-Driven Decomposition"
 ---
 
+Context-Driven Decomposition (CDD) is a five-step inference-time diagnostic that compares the answer implied by retrieved context with the model's parametric answer, isolates the conflicting premise, and resolves it; the trace is then perturbed to test whether it causally drives the final answer.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

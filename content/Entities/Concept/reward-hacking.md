@@ -2,7 +2,7 @@
 title: "reward hacking"
 ---
 
-Reward hacking is an exploit that can be flagged from reasoning traces and ruled out by transcript audits; it is tracked as a rate across scenarios.
+Reward hacking is the exploitation of a task or reward signal that monitoring and audits try to detect. It is flagged in coding tasks and studied across synthetic and real-deployment audit transcripts.
 
 **Type:** Concept  
 **Mentioned in:** 5 notes

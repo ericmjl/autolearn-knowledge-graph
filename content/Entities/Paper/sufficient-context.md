@@ -2,6 +2,8 @@
 title: "Sufficient Context"
 ---
 
+Sufficient Context is an ICLR 2025 paper about RAG that argues context relevance is the wrong thing to measure and defines whether a context contains enough information to give a definitive answer.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

@@ -25,3 +25,17 @@ Forest-of-Thought (FoT), from Huawei Noah's Ark Lab, scales test-time compute by
 - **GSM8K: 4-rollout MCTSr with 2 trees beats 8-rollout with 2 trees.** As the number of trees in the forest increases, the multi-method forest approach becomes more pronounced, and 4-rollouts MCTSr with 2 trees achieved 3.2% higher accuracy than the 8-rollouts MCTSr, suggesting diversity beats depth.
 - **FoT outperforms MCTSr at every MATH difficulty level.** Across MATH Levels 1-4, FoT (n=4) shows an impressive and consistent improvement of approximately 10% as difficulty increases from Level 1 to Level 4.
 - **Accuracy scales with activated subtrees along a diminishing-returns curve.** Across Mistral-7B, Llama3-8B and GLM-4-9B, accuracy improves significantly as the number of activated subtrees increases, and each subtree incrementally contributes, though gains diminish as compute grows.
+
+## Entities mentioned
+
+- [[Entities/Concept/dynamic-self-correction|Dynamic self-correction]] (Concept)
+- [[Entities/Concept/sparse-activation|sparse activation]] (Concept)
+- [[Entities/Method/consensus-guided-expert-decision|Consensus-guided expert decision]] (Method)
+- [[Entities/Method/cot|CoT]] (Method)
+- [[Entities/Method/forest-of-thought|Forest-of-Thought]] (Method)
+- [[Entities/Method/majority-vote|Majority Vote]] (Method)
+- [[Entities/Method/tot|ToT]] (Method)
+- [[Entities/Dataset/game-of-24|Game of 24]] (Dataset)
+- [[Entities/Dataset/gsm8k|GSM8K]] (Dataset)
+- [[Entities/Dataset/math|MATH]] (Dataset)
+- [[Entities/Organization/huawei-noah-s-ark-lab|Huawei Noah's Ark Lab]] (Organization)

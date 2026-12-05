@@ -2,7 +2,7 @@
 title: "Standard RAG"
 ---
 
-Standard RAG is the baseline method compared with CDD in probes that elicit context-implied and parametric answers, isolate conflicts and test whether resolution traces change answers.
+Standard RAG is a method used as the baseline in controlled-conflict robustness probes, where CDD is compared against it under the same probe.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

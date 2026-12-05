@@ -2,6 +2,8 @@
 title: "macro average"
 ---
 
+Macro average is a metric used to report scores on Epi-Scale adversarial records.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

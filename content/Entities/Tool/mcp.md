@@ -5,7 +5,7 @@ title: "MCP"
 MCP (Model Context Protocol) is a protocol that lets agents discover capabilities and mix tools from different sources at runtime, replacing static, developer-controlled API integrations.
 
 **Type:** Tool  
-**Mentioned in:** 6 notes
+**Mentioned in:** 7 notes
 
 ## Notes that mention it
 
@@ -15,9 +15,10 @@ MCP (Model Context Protocol) is a protocol that lets agents discover capabilitie
 - [[Evergreen Notes/context-packing-and-tailored-interfaces-rival-model-choice|Context packing and tailored interfaces rival model choice]] — "feed the model relevant code, docs, constraints, and pitfalls (via MCP, gitingest, or repo2txt)"
 - [[Evergreen Notes/mcp-tool-mixing-expands-capability-but-risks-the-lethal-trifecta|MCP tool mixing expands capability but risks the lethal trifecta]] — "MCP lets users mix tools from different sources"
 - [[Source Notes/notes-on-building-a-least-privilege-ai-agent-gateway-for-infrastructure-automation-with-mcp-opa|Notes on: Building a Least-Privilege AI Agent Gateway for Infrastructure Automation with MCP, OPA, and Ephemeral Runners]] — "agents discover capabilities over MCP and submit JSON-RPC requests"
+- [[Source Notes/notes-on-effective-context-engineering-for-ai-agents|Notes on: Effective context engineering for AI agents]] — "including everything outside the prompt: system instructions, tools, MCP, external data, and message history"
 
 ## Relations
 
-No verified relations yet.
+- part of [[Entities/Concept/context-engineering|context engineering]] — "Context engineering is the set of strategies for curating and maintaining the optimal set of tokens during LLM inference, including everything outside the prompt: system instructions, tools, MCP, external data, and message history." ([[Source Notes/notes-on-effective-context-engineering-for-ai-agents|Notes on: Effective context engineering for AI agents]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

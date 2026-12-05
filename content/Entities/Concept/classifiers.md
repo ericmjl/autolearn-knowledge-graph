@@ -2,7 +2,7 @@
 title: "classifiers"
 ---
 
-Classifiers are decision components that sort or route inputs, such as sending easy model calls to a cheap model and escalating hard ones; they read the same environment as the agent and are not containment.
+Classifiers are components that sort or route inputs, used for model routing, safety/record-keeping, and detecting distillation patterns; they can fail on the same inputs as the agent.
 
 **Type:** Concept  
 **Also called:** classifier  

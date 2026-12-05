@@ -29,3 +29,31 @@ Anthropic argues that context engineering, the curation of the token set an LLM 
 - **The hybrid strategy: load some up front, explore just-in-time.** Claude Code drops CLAUDE.md into context up front while glob and grep allow just-in-time retrieval, bypassing stale indexing and complex syntax trees; runtime exploration is slower than pre-computed retrieval.
 - **Long-horizon coherence comes from compaction, note-taking, and sub-agents.** For tasks exceeding the window, Anthropic enumerates compaction (summarize and reinitiate), structured note-taking (persistent notes pulled back in later), and multi-agent architectures (sub-agents explore with tens of thousands of tokens and return 1,000-2,000-token summaries).
 - **Compaction should maximize recall, then precision.** The art of compaction is selection of what to keep versus discard; start by maximizing recall on complex traces, then iterate to eliminate superfluous content, and prefer tool result clearing as the lightest safe cut.
+
+## Entities mentioned
+
+- [[Entities/Concept/attention-budget|attention budget]] (Concept)
+- [[Entities/Concept/context-engineering|context engineering]] (Concept)
+- [[Entities/Concept/context-rot|context rot]] (Concept)
+- [[Entities/Concept/goldilocks-altitude|Goldilocks altitude]] (Concept)
+- [[Entities/Concept/hybrids|hybrids]] (Concept)
+- [[Entities/Concept/long-horizon-coherence|long-horizon coherence]] (Concept)
+- [[Entities/Concept/metadata|metadata]] (Concept)
+- [[Entities/Concept/pre-loading|pre-loading]] (Concept)
+- [[Entities/Concept/progressive-disclosure|Progressive disclosure]] (Concept)
+- [[Entities/Concept/sub-agents|sub-agents]] (Concept)
+- [[Entities/Method/compaction|Compaction]] (Method)
+- [[Entities/Method/diverse-canonical-examples|Diverse canonical examples]] (Method)
+- [[Entities/Method/just-in-time-retrieval|Just-in-time retrieval]] (Method)
+- [[Entities/Method/multi-agent-architectures|multi-agent architectures]] (Method)
+- [[Entities/Method/note-taking|note-taking]] (Method)
+- [[Entities/Method/prompt-engineering|prompt-engineering]] (Method)
+- [[Entities/Method/structured-note-taking|structured note-taking]] (Method)
+- [[Entities/Method/tool-result-clearing|tool result clearing]] (Method)
+- [[Entities/Tool/claude-code|Claude Code]] (Tool)
+- [[Entities/Tool/glob|glob]] (Tool)
+- [[Entities/Tool/mcp|MCP]] (Tool)
+- [[Entities/Metric/precision|precision]] (Metric)
+- [[Entities/Metric/recall|recall]] (Metric)
+- [[Entities/Paper/effective-context-engineering-for-ai-agents|Effective context engineering for AI agents]] (Paper)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)

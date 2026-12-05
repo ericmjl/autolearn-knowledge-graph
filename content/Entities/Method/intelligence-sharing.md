@@ -2,6 +2,8 @@
 title: "intelligence sharing"
 ---
 
+Intelligence sharing is one component of Anthropic's server-side defenses, alongside detection, access controls, and countermeasures.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,16 +2,17 @@
 title: "self-verifying agents"
 ---
 
-Self-verifying agents are LLM agents that write a change, run a check, read the output, and retry until the check passes, relying on fast, oracle-backed loops.
+Self-verifying agents are agents that write a change, run a check, read the output, and retry until the check passes, using fast oracle-backed loops.
 
 **Type:** Concept  
 **Also called:** self-verifying agent  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/held-out-evaluation-gates-harness-evolution-layered-checks-only-guide-it|Held-out evaluation gates harness evolution, layered checks only guide it]] — "The harness-evolution note ties this to the evolver loop: self-verifying agents need fast, oracle-backed loops"
 - [[Source Notes/notes-on-agentic-verification|Notes on: Agentic Verification]] — "A self-verifying agent writes a change, runs a check, reads the output, and retries until the check passes"
+- [[Evergreen Notes/retry-budgets-not-just-max-attempt-counts-bound-an-oracle-backed-loop|Retry budgets, not just max attempt counts, bound an oracle-backed loop]] — "Per the sampled self-verifying agents note"
 
 ## Relations
 

@@ -5,13 +5,14 @@ title: "judge drift"
 Judge drift is a directional shift in an LLM judge's scoring behavior that can decouple from human agreement while aggregate scores still look stable.
 
 **Type:** Concept  
-**Mentioned in:** 3 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest|Calibration cadence and snapshot pinning keep LLM judges honest over time]] — "judge drift is directional rather than zero-mean noise"
 - [[Evergreen Notes/frozen-replay-and-falling-human-agreement-catch-judge-drift-the-score-cannot-see|Frozen replay and falling human agreement catch judge drift the score cannot see]] — "Frozen replay and falling human agreement are the two signals that catch judge drift the headline score cannot see."
 - [[Evergreen Notes/judge-drift-is-caught-by-strategic-sampling-over-component-level-traces|Judge drift is caught by strategic sampling over component-level traces]] — "Judge drift is caught by strategic manual sampling of judged outputs plus component-level trace visibility, not by aggregate quality scores or a launch-time calibration check."
+- [[Source Notes/notes-on-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring|Notes on: Evaluating LLMs in production: From drift detection to continuous monitoring]] — "Judge drift is caught by strategic manual sampling."
 
 ## Relations
 

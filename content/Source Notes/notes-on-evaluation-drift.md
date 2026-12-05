@@ -26,3 +26,12 @@ Arize AI explains evaluation drift: when the instrument stops measuring the beha
 - **A panel of judges gives a disagreement rate as a leading indicator.** Running a panel of judges rather than one gives a disagreement rate; a rising one is a leading indicator of a rubric that has become ambiguous.
 - **Refresh via a frozen suite plus a rotating set.** Tie refresh cadence to the rate of change in product and traffic, not calendar default: a frozen regression suite that rarely changes to keep historical comparisons valid, plus a rotating set refreshed from recent production records every few weeks. Any policy or corpus change should trigger a review of the affected reference answers immediately.
 - **Score against an independent production signal.** Plot eval score alongside escalation rate, retries, or thumbs-down. When quality scores rise while retries, escalations, or thumbs-down also rise, believe the users.
+
+## Entities mentioned
+
+- [[Entities/Concept/data-drift|Data drift]] (Concept)
+- [[Entities/Concept/evaluation-drift|evaluation drift]] (Concept)
+- [[Entities/Concept/model-drift|Model drift]] (Concept)
+- [[Entities/Method/frozen-replay|frozen replay]] (Method)
+- [[Entities/Method/human-agreement-tracking|Human agreement tracking]] (Method)
+- [[Entities/Organization/arize-ai|Arize AI]] (Organization)

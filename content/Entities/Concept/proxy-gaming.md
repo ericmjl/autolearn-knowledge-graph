@@ -2,6 +2,8 @@
 title: "proxy gaming"
 ---
 
+Proxy gaming is the exploitation of an evaluator's sensitivity so that score gains are disproportionately explained by exploitable sensitivity rather than content sensitivity.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

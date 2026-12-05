@@ -2,6 +2,8 @@
 title: "strong supervision directly on CoTs"
 ---
 
+Strong supervision directly on CoTs is strong optimization pressure applied directly to CoTs, which OpenAI recommends refraining from and which should be avoided until better understood.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Moonshot"
 ---
 
+Moonshot is an organization behind the Kimi models.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

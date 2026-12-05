@@ -3,11 +3,13 @@ title: "hybrids"
 ---
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Also called:** hybrid strategy  
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/compiled-wikis-beat-per-query-rag-at-moderate-scale|Compiled wikis pay off when recurring synthesis outweighs ingest cost]] — "Hybrids capture both: wiki-first with RAG fallback for newly ingested pages"
+- [[Source Notes/notes-on-effective-context-engineering-for-ai-agents|Notes on: Effective context engineering for AI agents]] — "The hybrid strategy: load some up front, explore just-in-time."
 
 ## Relations
 

@@ -2,7 +2,7 @@
 title: "two-stage cascade"
 ---
 
-A two-stage cascade routes only the k% most uncertain samples to a costlier classifier, with cheap probes forming the efficient front.
+A two-stage cascade is a monitoring pattern in which probes continuously check all interactions and route the k% most uncertain samples to a more expensive classifier, beating either method alone at fixed compute.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

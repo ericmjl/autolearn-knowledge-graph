@@ -2,6 +2,8 @@
 title: "Distillation attacks"
 ---
 
+Distillation attacks are attacks that use hydra-cluster proxies and coordinated traffic.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

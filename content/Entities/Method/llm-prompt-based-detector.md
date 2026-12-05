@@ -2,6 +2,8 @@
 title: "LLM prompt-based detector"
 ---
 
+An LLM prompt-based detector is a method that scores each sentence 0 to 1 for context-grounding using a separate LLM, and beats other methods on precision within one LLM call.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

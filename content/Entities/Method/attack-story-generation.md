@@ -2,6 +2,8 @@
 title: "Attack story generation"
 ---
 
+Attack story generation is a method that correlates full-stack signals into a single investigation-ready narrative, reducing investigation and triage time by over 90%.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

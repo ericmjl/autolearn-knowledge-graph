@@ -2,6 +2,8 @@
 title: "eBPF"
 ---
 
+eBPF is a kernel-level observation mechanism that captures the syscall chain from the first moment a pod executes, at 1-2.5% CPU and 1% memory overhead, independent of baseline convergence.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

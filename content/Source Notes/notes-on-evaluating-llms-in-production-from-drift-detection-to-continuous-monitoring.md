@@ -25,3 +25,16 @@ The article lays out a continuous LLM evaluation framework for production system
 - **Cost and efficiency drift precede quality drift.** In the three-day simulation, average quality held at 4.0 while total tokens rose 12% (696 to 782) and average retrieval relevance dropped 3% (0.413 to 0.399), with traces showing the retrieval context growing from roughly 350-450 prompt tokens to 450-470.
 - **Aggregate metrics say something is wrong; component-level traces say what is wrong.** Token/cost alerts trigger only after thousands of degraded queries, and average quality drops appear only in user complaints; the retrieval trace is the first anomaly, showing the stale document with the anomalously high relevance score in the first degraded query.
 - **A unified platform connects monitoring, evaluation, and traces.** W&B Weave (and equivalents like LangSmith, Langfuse, or Arize Phoenix) ties structured logging, @weave.op-style trace capture, time-series dashboards, and an Evaluation API over recent production traffic into one loop, scoring up to 100 recent queries and triggering investigation on anomalies.
+
+## Entities mentioned
+
+- [[Entities/Concept/aggregate-metrics|aggregate metrics]] (Concept)
+- [[Entities/Concept/component-level-traces|component-level traces]] (Concept)
+- [[Entities/Concept/continuous-evaluation-loop|continuous evaluation loop]] (Concept)
+- [[Entities/Concept/dev-set|dev set]] (Concept)
+- [[Entities/Concept/evaluation-set|evaluation set]] (Concept)
+- [[Entities/Concept/judge-drift|judge drift]] (Concept)
+- [[Entities/Concept/retrieval-drift|retrieval drift]] (Concept)
+- [[Entities/Tool/evaluation-api|Evaluation API]] (Tool)
+- [[Entities/Tool/w-b-weave|W&B Weave]] (Tool)
+- [[Entities/Metric/judge-score|judge score]] (Metric)

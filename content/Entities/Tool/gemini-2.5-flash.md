@@ -2,7 +2,7 @@
 title: "Gemini-2.5-Flash"
 ---
 
-Gemini 2.5 Flash is a model used as the low-cost classifier for routing and in accuracy and sensitivity comparisons.
+Gemini-2.5-Flash is a model used for evaluation and routing: it scores on Epi-Scale/CDD probes, serves as the cheapest capable classifier, and as an inference-time judge.
 
 **Type:** Tool  
 **Also called:** Gemini 2.5 Flash  

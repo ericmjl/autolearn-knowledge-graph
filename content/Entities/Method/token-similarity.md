@@ -2,6 +2,8 @@
 title: "token similarity"
 ---
 
+Token similarity is a method that counts shared tokens and BLEU between an answer and context.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

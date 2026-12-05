@@ -2,7 +2,7 @@
 title: "prompt-injection"
 ---
 
-Prompt injection is a technique that tricks a model into following instructions it should not, including exfiltrating private data.
+Prompt injection is a technique that makes a model follow instructions embedded in content regardless of source, including exfiltrating private data or drifting into unintended actions.
 
 **Type:** Method  
 **Also called:** Prompt injection, prompt injection  

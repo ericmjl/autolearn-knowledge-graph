@@ -2,6 +2,8 @@
 title: "cosine similarity"
 ---
 
+Cosine similarity is a metric that scores semantic similarity between embeddings of context and answer; 1 minus the similarity is used as the hallucination score.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

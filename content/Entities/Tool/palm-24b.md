@@ -2,6 +2,8 @@
 title: "PaLM-24B (FLAMe)"
 ---
 
+PaLM-24B (FLAMe) is a fine-tuned model used as a baseline that the LLM-based autorater outperforms.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

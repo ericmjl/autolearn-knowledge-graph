@@ -2,7 +2,7 @@
 title: "abstention"
 ---
 
-Abstention is the falsifier of the holdout's claim.
+Abstention is the behavior of not answering; it falsifies a holdout's reliability claim, and added RAG context reduces it while increasing hallucination.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

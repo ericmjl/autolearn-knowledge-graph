@@ -2,6 +2,8 @@
 title: "Google Research"
 ---
 
+Google Research is an organization that evaluates agent architectures and builds LLM-based autoraters for retrieval-augmented generation. It studies multi-agent coordination and whether RAG context is sufficient to give a definitive answer.
+
 **Type:** Organization  
 **Mentioned in:** 2 notes
 

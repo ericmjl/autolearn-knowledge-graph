@@ -2,6 +2,8 @@
 title: "task-shaped tools"
 ---
 
+Task-shaped tools are few tools built around a task rather than a single endpoint, such as schedule_event or search_logs, instead of endpoint-shaped tools.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

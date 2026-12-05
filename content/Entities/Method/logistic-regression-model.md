@@ -2,6 +2,8 @@
 title: "logistic regression model"
 ---
 
+A logistic regression model is a method used to predict hallucination by combining a sufficient-context label with a model's self-rated confidence.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "hallucination"
 ---
 
-Hallucination is the failure mode where a model's output is not faithful to its sources; grounding reduces it but cannot eliminate it or detect uncertainty.
+Hallucination is a failure mode where a model produces unsupported output; grounding and retrieval can reduce it but cannot eliminate it.
 
 **Type:** Concept  
 **Mentioned in:** 5 notes

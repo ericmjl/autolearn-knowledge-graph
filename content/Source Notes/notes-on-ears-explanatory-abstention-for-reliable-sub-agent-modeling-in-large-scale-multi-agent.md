@@ -29,6 +29,11 @@ EARS reframes sub-agent abstention in centralized multi-agent systems as an inte
 ## Entities mentioned
 
 - [[Entities/Concept/semantic-correctness|semantic correctness]] (Concept)
+- [[Entities/Method/ears|EARS]] (Method)
+- [[Entities/Method/inference-time-judge-gating|inference-time judge gating]] (Method)
 - [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/prompt-only-abstention|prompt-only abstention]] (Method)
 - [[Entities/Tool/gemini-2.5-flash|Gemini-2.5-Flash]] (Tool)
+- [[Entities/Dataset/human-annotated-seed-set|human-annotated seed set]] (Dataset)
+- [[Entities/Dataset/production-interaction-set|production interaction set]] (Dataset)
 - [[Entities/Metric/pass-rate|pass rate]] (Metric)

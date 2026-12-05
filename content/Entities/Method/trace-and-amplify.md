@@ -2,6 +2,8 @@
 title: "Trace-and-Amplify"
 ---
 
+Trace-and-Amplify is a framework that injects conflicting unit tests and uses GRPO resampling-until-hack so that only hacking solutions pass the full test set.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

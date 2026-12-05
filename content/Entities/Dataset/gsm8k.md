@@ -5,7 +5,7 @@ title: "GSM8K"
 GSM8K is a benchmark for arithmetic reasoning used to measure large-language-model performance, including chain-of-thought and multi-path reasoning results.
 
 **Type:** Dataset  
-**Mentioned in:** 5 notes
+**Mentioned in:** 6 notes
 
 ## Notes that mention it
 
@@ -14,6 +14,7 @@ GSM8K is a benchmark for arithmetic reasoning used to measure large-language-mod
 - [[Evergreen Notes/multi-path-reasoning-extends-chain-of-thought-to-planning|Multi-path reasoning extends chain-of-thought to planning]] — "strong GSM8K results"
 - [[Source Notes/notes-on-can-we-trust-llm-judges-a-study-of-capability-dependent-biases-and-multi-judge-ensemble|Notes on: Can We Trust LLM Judges: A Study of Capability-Dependent Biases and Multi-Judge Ensemble for Bias Calibration]] — "On GSM8K and QuALITY"
 - [[Source Notes/notes-on-chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al|Notes on: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)]] — "with striking gains on benchmarks such as GSM8K"
+- [[Source Notes/notes-on-forest-of-thought-scaling-test-time-compute-for-enhancing-llm-reasoning|Notes on: Forest-of-Thought: Scaling Test-Time Compute for Enhancing LLM Reasoning]] — "a threshold of 0.5 performed best on GSM8K"
 
 ## Relations
 

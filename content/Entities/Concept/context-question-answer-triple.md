@@ -2,6 +2,8 @@
 title: "context-question-answer triple"
 ---
 
+The context-question-answer triple is the context, question, and answer used for hallucination detection in RAG-based applications, since detection must run on it rather than on the prompt and response alone.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

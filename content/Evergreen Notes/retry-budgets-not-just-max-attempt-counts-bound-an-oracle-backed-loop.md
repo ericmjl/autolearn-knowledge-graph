@@ -27,3 +27,18 @@ Start with one check the agent can run in a subsecond loop, allocate the failure
 ## What this builds on
 
 - [[self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models|Self-verifying agents need fast, oracle-backed loops, not just stronger models]]
+
+## Entities mentioned
+
+- [[Entities/Concept/cost-amplification|Cost amplification]] (Concept)
+- [[Entities/Concept/failure-classification|Failure classification]] (Concept)
+- [[Entities/Concept/layered-budgets|Layered budgets]] (Concept)
+- [[Entities/Concept/max-attempt-count|Max attempt count]] (Concept)
+- [[Entities/Concept/oracle-backed-loop|Oracle-backed loop]] (Concept)
+- [[Entities/Concept/retry-budget|retry budget]] (Concept)
+- [[Entities/Concept/retry-storm-problem|Retry Storm Problem]] (Concept)
+- [[Entities/Concept/self-verifying-agents|self-verifying agents]] (Concept)
+- [[Entities/Method/exponential-backoff-with-jitter|Exponential backoff with jitter]] (Method)
+- [[Entities/Method/fresh-context-per-attempt-discipline|Fresh-context-per-attempt discipline]] (Method)
+- [[Entities/Method/kong-flake-fixer-loop|Kong flake-fixer loop]] (Method)
+- [[Entities/Tool/execution-wrapper|Execution wrapper]] (Tool)

@@ -2,6 +2,8 @@
 title: "EST"
 ---
 
+EST is an invariance-based framework that detects proxy gaming across reinforcement learning and LLM alignment by generating format-only and content-only variants of outputs or trajectories and flagging runs whose score gains come from exploitable sensitivity rather than content sensitivity.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

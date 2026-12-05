@@ -2,6 +2,8 @@
 title: "harmonic mean"
 ---
 
+Harmonic mean is a single score that combines clean-context and adversarial accuracy, used to compare systems overall.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

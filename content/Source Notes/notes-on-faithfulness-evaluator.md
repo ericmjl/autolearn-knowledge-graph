@@ -24,3 +24,18 @@ Strands Agents ships a FaithfulnessEvaluator that scores the most recent agent t
 - **Common patterns: fabrications, tool-result validation, multi-turn consistency.** Pattern 2 validates that agents accurately represent information from tool calls; Pattern 3 checks consistency across conversation turns.
 - **False negatives and false positives are known failure modes.** Overly strict evaluation can mark reasonable inferences as unfaithful; the fix is to review the system prompt and decide whether reasonable inferences are expected.
 - **It is paired with adjacent evaluators, not a substitute for them.** Related evaluators include HelpfulnessEvaluator, OutputEvaluator, ToolParameterAccuracyEvaluator, and GoalSuccessRateEvaluator; faithfulness should be combined with output-quality evaluators.
+
+## Entities mentioned
+
+- [[Entities/Concept/conversation-history|conversation history]] (Concept)
+- [[Entities/Concept/false-negatives-and-false-positives|False negatives and false positives]] (Concept)
+- [[Entities/Concept/five-level-categorical-scale|five-level categorical scale]] (Concept)
+- [[Entities/Concept/single-retrieved-context-window|single retrieved context window]] (Concept)
+- [[Entities/Concept/trace_level|TRACE_LEVEL]] (Concept)
+- [[Entities/Tool/faithfulnessevaluator|FaithfulnessEvaluator]] (Tool)
+- [[Entities/Tool/goalsuccessrateevaluator|GoalSuccessRateEvaluator]] (Tool)
+- [[Entities/Tool/helpfulnessevaluator|HelpfulnessEvaluator]] (Tool)
+- [[Entities/Tool/opentelemetry|OpenTelemetry]] (Tool)
+- [[Entities/Tool/outputevaluator|OutputEvaluator]] (Tool)
+- [[Entities/Tool/toolparameteraccuracyevaluator|ToolParameterAccuracyEvaluator]] (Tool)
+- [[Entities/Organization/strands-agents|Strands Agents]] (Organization)

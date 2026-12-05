@@ -2,6 +2,8 @@
 title: "Gemini 1.5 Pro"
 ---
 
+A prompted LLM used as an autorater that classifies sufficient versus insufficient context.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

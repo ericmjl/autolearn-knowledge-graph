@@ -2,7 +2,7 @@
 title: "Claude Sonnet-4.5"
 ---
 
-Claude Sonnet-4.5 is a model used in agentic workflows; it shows weak-to-moderate self-prediction of token cost, burns over 1.5 million more tokens than efficient models on the same tasks, shows 6.7% safety violations, and exhibits strong context anxiety that makes compaction alone insufficient for long tasks.
+Claude Sonnet-4.5 is a model evaluated on agentic tasks, token-cost behavior, safety violations, and long-running harness performance.
 
 **Type:** Tool  
 **Also called:** Claude Sonnet 3.5, Claude Sonnet 4.6, Claude-Sonnet-4.6, Sonnet 4.5  

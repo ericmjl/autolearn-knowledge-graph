@@ -3,11 +3,12 @@ title: "Kong"
 ---
 
 **Type:** Organization  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/flaky-test-substrate-poisons-agent-loops-quarantine-and-attribution-precede-the-loop|Flaky test substrate poisons agent loops; quarantine and attribution precede the loop]] — "Kong's three-agent workflow, orchestrator, fixer, and cheap verifier, fixed 12 of 15 flakiest tests in a week and a half at 100k-200k tokens per fix"
+- [[Source Notes/notes-on-flaky-tests-poison-agent-loops-faster-than-they-ever-hurt-humans-tianpan-co|Notes on: Flaky Tests Poison Agent Loops Faster Than They Ever Hurt Humans - TianPan.co]] — "Kong ran a three-agent workflow (orchestrator, fixer, cheap verifier) against its fifteen flakiest tests"
 
 ## Relations
 

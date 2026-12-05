@@ -2,6 +2,8 @@
 title: "LLM-based autorater"
 ---
 
+An LLM-based autorater is a prompted LLM method that evaluates query-context pairs and classifies whether the context is sufficient for an LLM to answer.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

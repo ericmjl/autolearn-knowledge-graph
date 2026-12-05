@@ -2,6 +2,8 @@
 title: "sensitivity"
 ---
 
+Sensitivity is a measure of how much CDD accuracy drops when mistakes are injected.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

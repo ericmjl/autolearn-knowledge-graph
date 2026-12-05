@@ -2,6 +2,8 @@
 title: "rubric-based grading"
 ---
 
+Rubric-based grading is a task type that makes Claude function as a reward model for reinforcement learning.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

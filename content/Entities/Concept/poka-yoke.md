@@ -2,6 +2,8 @@
 title: "poka-yoke"
 ---
 
+Poka-yoke rules make wrong calls structurally unrepresentable by naming the wanted thing, using enums and structure, hiding known identifiers, constraining ranges in the schema, and letting the runtime inject identity, tenant and tokens.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

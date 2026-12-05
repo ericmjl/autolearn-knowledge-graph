@@ -25,3 +25,28 @@ The post argues that production LLM evaluations silently drift out of sync with 
 - **Keep a golden evaluation set that predates the current models.** Maintain hand-labelled examples covering important failure modes, run it through each new model and evaluation version, and track accuracy on it over time; a drop means drift regardless of the live pass rate.
 - **Absorb corrections back into calibration.** Human reviewer corrections ('the eval said this was fine, it was not fine') go back into the calibration set so the evaluator learns from them; evaluation quality at month 18 should exceed month 3.
 - **Re-run the failure taxonomy quarterly.** Pull a fresh sample of production traces every three months, re-surface the current failure taxonomy, and add new failure modes as evaluation criteria.
+
+## Entities mentioned
+
+- [[Entities/Concept/calibration|calibration]] (Concept)
+- [[Entities/Concept/detection-signals|detection signals]] (Concept)
+- [[Entities/Concept/eval-drift|Eval Drift]] (Concept)
+- [[Entities/Concept/evaluation-drift|evaluation drift]] (Concept)
+- [[Entities/Concept/failure-taxonomy|failure taxonomy]] (Concept)
+- [[Entities/Concept/golden-evaluation-set|golden evaluation set]] (Concept)
+- [[Entities/Concept/human-corrections|human corrections]] (Concept)
+- [[Entities/Concept/human-reviewer-corrections|human reviewer corrections]] (Concept)
+- [[Entities/Concept/llm-evaluation|LLM evaluation]] (Concept)
+- [[Entities/Concept/production-llm-evaluations|production LLM evaluations]] (Concept)
+- [[Entities/Concept/production-traces|production traces]] (Concept)
+- [[Entities/Concept/traditional-ml-evaluations|traditional ML evaluations]] (Concept)
+- [[Entities/Tool/generator-models|generator models]] (Tool)
+- [[Entities/Dataset/calibration-set|calibration set]] (Dataset)
+- [[Entities/Dataset/held-out-golden-set|held-out golden set]] (Dataset)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/evaluator-accuracy|evaluator accuracy]] (Metric)
+- [[Entities/Metric/evaluator-variance|evaluator variance]] (Metric)
+- [[Entities/Metric/pass-rate|pass rate]] (Metric)
+- [[Entities/Metric/variance|variance]] (Metric)
+- [[Entities/Paper/eval-drift-why-your-llm-evaluations-stop-working|Eval Drift: Why Your LLM Evaluations Stop Working (And How to Detect It)]] (Paper)
+- [[Entities/Organization/composo-blog|Composo Blog]] (Organization)

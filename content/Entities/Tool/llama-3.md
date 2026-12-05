@@ -2,6 +2,8 @@
 title: "Llama-3"
 ---
 
+Llama-3 is a medium-sized LLM used as a baseline for comparison with activation probes.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

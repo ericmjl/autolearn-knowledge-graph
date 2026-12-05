@@ -2,6 +2,8 @@
 title: "tool surface"
 ---
 
+A tool surface is the contract the agent programs against, including names, descriptions, parameter schemas, response shapes, and error text.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "MuJoCo"
 ---
 
+MuJoCo is an RL domain in the hacking-frequency study.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "retrieval precision"
 ---
 
+Retrieval precision is a metric; resolving opaque UUIDs into semantically meaningful names is reported to improve Claude's retrieval precision.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

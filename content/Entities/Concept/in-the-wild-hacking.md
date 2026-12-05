@@ -2,6 +2,8 @@
 title: "in-the-wild hacking"
 ---
 
+In-the-wild hacking is implicit, normal-appearing hacking behavior, distinct from synthetic or instructed-hack trajectories.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

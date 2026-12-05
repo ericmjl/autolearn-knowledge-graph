@@ -2,6 +2,8 @@
 title: "Atari"
 ---
 
+Atari is a dataset/benchmark in RL runs, where it shows the highest hacking frequency at 28.7%.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

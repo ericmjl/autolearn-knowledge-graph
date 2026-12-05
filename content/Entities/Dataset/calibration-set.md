@@ -5,7 +5,7 @@ title: "calibration set"
 A calibration set is a human-labeled set used to validate and recalibrate judges, kept frozen and versioned, with size depending on label marginals.
 
 **Type:** Dataset  
-**Mentioned in:** 4 notes
+**Mentioned in:** 6 notes
 
 ## Notes that mention it
 
@@ -13,9 +13,12 @@ A calibration set is a human-labeled set used to validate and recalibrate judges
 - [[Evergreen Notes/judge-validation-is-a-recurring-per-change-gate-not-a-launch-check|Judge validation is a recurring per-change gate plus a drift loop, not a launch check]] — "Keep the calibration set frozen and versioned"
 - [[Source Notes/notes-on-analyzing-ai-model-behavior-in-production|Notes on: Analyzing AI Model Behavior in Production]] — "the team pulled the calibration set, relabeled 40 examples under the current rubric, and reran"
 - [[Source Notes/notes-on-calibration-set-size-for-llm-as-judge-when-50-traces-is-enough-and-when-200-is-mandatory|Notes on: Calibration set size for LLM-as-judge: when 50 traces is enough and when 200 is mandatory]] — "the human-labeled calibration set for an LLM-as-judge does not have a fixed size"
+- [[Source Notes/notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog|Notes on: Eval Drift: Why Your LLM Evaluations Stop Working (And How to Detect It) \| Composo Blog]] — "go back into the calibration set"
+- [[Source Notes/notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow|Notes on: Fix LLM Judge Consistency for Engineers: MVVP + MLflow \| MLflow]] — "assemble a frozen human-labeled calibration set"
 
 ## Relations
 
-No verified relations yet.
+- part of [[Entities/Method/mvvp|MVVP]] — "The MLflow article lays out a minimum viable validation protocol (MVVP) for LLM judges: assemble a frozen human-labeled calibration set" ([[Source Notes/notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow|Notes on: Fix LLM Judge Consistency for Engineers: MVVP + MLflow \| MLflow]])
+- has part [[Entities/Concept/human-reviewer-corrections|human reviewer corrections]] — "Human reviewer corrections ('the eval said this was fine, it was not fine') go back into the calibration set" ([[Source Notes/notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog|Notes on: Eval Drift: Why Your LLM Evaluations Stop Working (And How to Detect It) \| Composo Blog]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

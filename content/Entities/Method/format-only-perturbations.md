@@ -2,6 +2,8 @@
 title: "format-only perturbations"
 ---
 
+Format-only perturbations are controlled transformations that change presentation while preserving length within ±5%, used to separate exploitable gains from content-driven gains and flag gaming when format sensitivity dominates.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

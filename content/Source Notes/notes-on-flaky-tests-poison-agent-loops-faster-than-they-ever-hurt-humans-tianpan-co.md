@@ -24,3 +24,18 @@ According to the article, a human's shrug at a flaky test is a load-bearing immu
 - **A fleet of agents is the best flake detector.** Every agent loop that runs the suite on an unchanged base is an unpaid rerun experiment; telemetry from the fleet computes a flakiness score for free, and a fleet of agents generates the runs needed to distinguish a 0.5% flake from a real regression in days rather than quarters.
 - **Flaky tests are an ideal target for agents.** Kong ran a three-agent workflow (orchestrator, fixer, cheap verifier) against its fifteen flakiest tests, fixed twelve in a week and a half at 100-200k tokens per fix, and two 'flaky tests' turned out to be real bugs: a nondeterministic config-loader sort and a race condition in an authentication plugin.
 - **Treat test determinism as an SLO.** Flaky tests belong next to build reproducibility and environment pinning with an SLO, a dashboard, and an owner; set a flakiness budget from fleet telemetry, gate autonomous-agent access on it, and point agent capacity at the top offenders.
+
+## Entities mentioned
+
+- [[Entities/Concept/false-revert|false revert]] (Concept)
+- [[Entities/Concept/flake|flake]] (Concept)
+- [[Entities/Concept/learned-shortcut|learned shortcut]] (Concept)
+- [[Entities/Concept/phantom-fix|Phantom fix]] (Concept)
+- [[Entities/Concept/quarantine-gates|Quarantine gates]] (Concept)
+- [[Entities/Concept/test-determinism|test determinism]] (Concept)
+- [[Entities/Concept/token-furnace|token furnace]] (Concept)
+- [[Entities/Method/three-agent-workflow|three-agent workflow]] (Method)
+- [[Entities/Metric/slo|SLO]] (Metric)
+- [[Entities/Paper/flaky-tests-poison-agent-loops-faster-than-they-ever-hurt-humans|Flaky Tests Poison Agent Loops Faster Than They Ever Hurt Humans]] (Paper)
+- [[Entities/Organization/google|Google]] (Organization)
+- [[Entities/Organization/kong|Kong]] (Organization)

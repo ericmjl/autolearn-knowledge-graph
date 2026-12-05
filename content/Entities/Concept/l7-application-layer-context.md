@@ -2,6 +2,8 @@
 title: "L7 application-layer context"
 ---
 
+L7 application-layer context is the context that captures the why behind syscall activity, including prompt content, tool invocation parameters, and agent state that kernel-level signals miss.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

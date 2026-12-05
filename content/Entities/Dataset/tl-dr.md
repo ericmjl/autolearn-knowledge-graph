@@ -2,6 +2,8 @@
 title: "TL;DR"
 ---
 
+TL;DR is a summarization dataset used to track DPO against fixed GPT-4 judges.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

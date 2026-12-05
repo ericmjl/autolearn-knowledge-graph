@@ -2,6 +2,8 @@
 title: "deferred tool loading"
 ---
 
+Deferred tool loading is a technique that keeps the always-loaded tool surface small.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

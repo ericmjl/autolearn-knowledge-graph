@@ -5,7 +5,7 @@ title: "Claude Code"
 Claude Code is a coding agent tool used in agentic engineering workflows; it reads its strictAllowlist from user or managed settings, sends compaction summaries, and can be tricked by prompt injection.
 
 **Type:** Tool  
-**Mentioned in:** 7 notes
+**Mentioned in:** 8 notes
 
 ## Notes that mention it
 
@@ -16,6 +16,7 @@ Claude Code is a coding agent tool used in agentic engineering workflows; it rea
 - [[Evergreen Notes/focused-agents-hold-together-through-artifacts-not-prose|Focused agents hold together through artifacts, not prose]] — "one Claude Code subprocess per session"
 - [[Source Notes/notes-on-breaking-claude-code-opus-5-auto-mode|Notes on: Breaking Claude Code Opus 5 Auto Mode]] — "Claude Code is tricked into downloading and uncompressing a zip archive"
 - [[Source Notes/notes-on-demystifying-evals-for-ai-agents|Notes on: Demystifying evals for AI agents]] — "e.g. Claude Code as a flexible agent harness"
+- [[Source Notes/notes-on-effective-context-engineering-for-ai-agents|Notes on: Effective context engineering for AI agents]] — "Claude Code drops CLAUDE.md into context up front while glob and grep allow just-in-time retrieval"
 
 ## Relations
 

@@ -2,6 +2,8 @@
 title: "synthetic-trained monitors"
 ---
 
+Synthetic-trained monitors are monitors trained on synthetic trajectories; they perform extremely poorly on unseen hacking categories and fail to generalize to in-the-wild hacking.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

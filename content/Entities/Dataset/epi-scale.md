@@ -2,7 +2,7 @@
 title: "Epi-Scale"
 ---
 
-Epi-Scale is a synthetic stress test with 2,250 adversarial records.
+Epi-Scale is a synthetic stress test of 2,250 adversarial records used to compare retrieval and decomposition methods on controlled-conflict robustness.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

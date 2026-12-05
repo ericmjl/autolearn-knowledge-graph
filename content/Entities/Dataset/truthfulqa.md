@@ -2,6 +2,8 @@
 title: "TruthfulQA"
 ---
 
+TruthfulQA is a dataset used to supply top human misconceptions as retrieved context in worst-case misconception-injection probes.
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

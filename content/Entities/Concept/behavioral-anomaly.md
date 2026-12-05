@@ -2,6 +2,8 @@
 title: "Behavioral anomaly"
 ---
 
+A behavioral anomaly is a statistical outlier on a single event, distinct from intent drift.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

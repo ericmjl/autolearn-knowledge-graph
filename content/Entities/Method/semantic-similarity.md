@@ -2,6 +2,8 @@
 title: "semantic similarity"
 ---
 
+Semantic similarity is a fast, cheap hallucination detector that uses cosine similarity between embeddings of context and answer, with 1 minus the similarity as the hallucination score.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

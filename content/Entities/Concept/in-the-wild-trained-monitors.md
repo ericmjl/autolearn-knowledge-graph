@@ -2,6 +2,8 @@
 title: "in-the-wild-trained monitors"
 ---
 
+In-the-wild-trained monitors are monitors trained on in-the-wild data; they generalize better to unseen hacking types and degrade less than synthetic-trained monitors.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

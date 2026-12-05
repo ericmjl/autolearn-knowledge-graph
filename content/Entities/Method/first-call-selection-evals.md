@@ -2,6 +2,8 @@
 title: "first-call selection evals"
 ---
 
+First-call selection evals are a method that isolate tool selection from downstream behavior, used to evaluate the tool surface separately from end-to-end success.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -23,3 +23,18 @@ The MLflow article lays out a minimum viable validation protocol (MVVP) for LLM 
 - **Any model, prompt, or rubric change invalidates prior validation.** The source states judges are not validated once; they are validated per configuration. Re-run the full MVVP after any change, treat any judge swap including a routine upgrade from the same provider as a new validation event, and keep the calibration set frozen in version control alongside the prompt.
 - **Re-calibration should run on a fixed cadence, not on visible failure.** Operationalizing in CI means versioning judge artifacts the same way you version code, running an automated MVVP pass on pull requests touching them, and scheduling re-calibration on a fixed cadence rather than waiting for a visible failure to trigger it. Documentation, a fixed re-calibration cadence, and a trigger rule are the practices that hold up.
 - **Validation reports should carry an LLJ card.** The minimum set of fields every judge validation report should carry: model version and provider, full prompt and rubric text, sampling parameters including temperature and seed, calibration set identity and version, and metrics at minimum kappa, position bias, and flip rate with confidence intervals.
+
+## Entities mentioned
+
+- [[Entities/Concept/consistency-bias-paradox|consistency-bias paradox]] (Concept)
+- [[Entities/Concept/llj-card|LLJ card]] (Concept)
+- [[Entities/Concept/position-bias|Position bias]] (Concept)
+- [[Entities/Concept/validation-reports|validation reports]] (Concept)
+- [[Entities/Method/mvvp|MVVP]] (Method)
+- [[Entities/Tool/mlflow|MLflow]] (Tool)
+- [[Entities/Dataset/calibration-set|calibration set]] (Dataset)
+- [[Entities/Dataset/mt-bench|MT-Bench]] (Dataset)
+- [[Entities/Metric/cohen-s-kappa|Cohen's kappa]] (Metric)
+- [[Entities/Metric/judge-sensitivity-score|Judge Sensitivity Score]] (Metric)
+- [[Entities/Metric/raw-agreement|Raw agreement]] (Metric)
+- [[Entities/Metric/test-retest-reliability|test-retest reliability]] (Metric)

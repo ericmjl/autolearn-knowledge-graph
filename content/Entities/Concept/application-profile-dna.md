@@ -2,6 +2,8 @@
 title: "Application Profile DNA"
 ---
 
+Application Profile DNA attaches behavioral profiles to Kubernetes Deployments and ServiceAccounts so a new pod inherits the baseline immediately, with no learning window.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

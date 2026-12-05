@@ -86,6 +86,7 @@
 - [[notes-on-stateful-context-pruning-for-long-horizon-agents|Stateful context pruning for long-horizon agents]]
 - [[notes-on-agent-eval-gold-set-drift-three-numbers-that-catch-your-labeled-reference-set-rotting|Agent eval gold set drift: three numbers that catch your labeled reference set rotting before a model swap ships on it]]
 - [[notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token|The Retry Storm Problem in Agentic Systems: Why Every Failed Tool Call Burns Your Token Budget - TianPan.co]]
+- [[notes-on-naive-retries-are-quietly-wrecking-your-production-agent|Naive Retries Are Quietly Wrecking Your Production Agent]]
 
 ## Notes
 

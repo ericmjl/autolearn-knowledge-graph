@@ -25,3 +25,17 @@ According to the article, evaluation, not demo feel, is what makes a knowledge l
 - **Judge grading is itself graded.** Answers scored by an LLM judge from one family and re-graded by a juror from another agreed at Krippendorff's alpha = 0.764, below the usual 0.80 bar; most disagreement sat on the correct vs partially correct boundary (ordinal alpha = 0.842).
 - **Online instrumentation catches regressions the golden set misses.** Log retrieval traces and answers, sample them, watch for drift (recall quietly sliding as the corpus grows), and capture user signals (thumbs, escalations, re-asks) as the cheapest labels. Continuous evaluation catches silent regressions that never throw errors.
 - **Match the eval to the blast radius.** A throwaway internal prototype for five users does not need a maintained golden set, LLM-judge harness, and online instrumentation; the moment the system touches customers, money, or compliance, the cost of a silent regression dwarfs the cost of the harness.
+
+## Entities mentioned
+
+- [[Entities/Concept/blast-radius|blast radius]] (Concept)
+- [[Entities/Concept/golden-set|golden set]] (Concept)
+- [[Entities/Concept/goodhart-s-law|Goodhart's law]] (Concept)
+- [[Entities/Concept/human-labels|Human labels]] (Concept)
+- [[Entities/Concept/real-failures|real failures]] (Concept)
+- [[Entities/Method/evals|evals]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/online-instrumentation|online instrumentation]] (Method)
+- [[Entities/Method/paired-significance-testing|paired significance testing]] (Method)
+- [[Entities/Dataset/srb-legal-rag|srb-legal-rag]] (Dataset)
+- [[Entities/Metric/krippendorff-s-alpha|Krippendorff's alpha]] (Metric)

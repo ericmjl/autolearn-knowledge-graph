@@ -2,6 +2,8 @@
 title: "Gemma-3"
 ---
 
+A medium-sized LLM compared against activation probes for detecting high-stakes interactions.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

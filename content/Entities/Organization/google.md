@@ -5,7 +5,7 @@ title: "Google"
 Google is an organization cited for the A2A agent-handoff protocol, the 2022 chain-of-thought prompting work, and reported flaky-test and reasoning-model findings.
 
 **Type:** Organization  
-**Mentioned in:** 5 notes
+**Mentioned in:** 6 notes
 
 ## Notes that mention it
 
@@ -14,6 +14,7 @@ Google is an organization cited for the A2A agent-handoff protocol, the 2022 cha
 - [[Source Notes/notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems|Notes on: Agent Handoff Protocols: 4 Patterns for Multi-AI Systems]] — "Google's A2A protocol (JSON-RPC 2.0 over HTTPS, Agent Cards, 50+ partners)"
 - [[Source Notes/notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen|Notes on: AI Security Incident Case: Encrypted Reasoning Blocks of Proprietary LLMs Can Be Stolen via Cross-Model Replay - NSFOCUS]] — "Anthropic, OpenAI, and Google all use the same architectural compromise for reasoning models"
 - [[Source Notes/notes-on-chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al|Notes on: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)]] — "(Wei et al., Google, 2022)"
+- [[Source Notes/notes-on-flaky-tests-poison-agent-loops-faster-than-they-ever-hurt-humans-tianpan-co|Notes on: Flaky Tests Poison Agent Loops Faster Than They Ever Hurt Humans - TianPan.co]] — "Google reported about 1.5% of all test runs exhibited flaky behavior touching nearly 16% of its tests"
 
 ## Relations
 

@@ -2,6 +2,8 @@
 title: "synthetic trajectories"
 ---
 
+Synthetic trajectories are trajectories used to train monitors; monitors trained on them fail to generalize to in-the-wild hacking, with sharp drops on unseen hacking types.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "ARMO"
 ---
 
+ARMO is an organization that argues behavioral baselines structurally fail for AI agents on Kubernetes and that intent drift must be detected at runtime.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

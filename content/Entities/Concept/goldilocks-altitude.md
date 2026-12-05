@@ -5,11 +5,12 @@ title: "Goldilocks altitude"
 Goldilocks altitude is the prompt level that is neither brittle if-elses nor vagueness, where minimal prompts sit.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/context-signals-outrank-context-size|Context signals outrank context size]] — "Minimal prompts at the Goldilocks altitude (not brittle if-elses, not vagueness)"
+- [[Source Notes/notes-on-effective-context-engineering-for-ai-agents|Notes on: Effective context engineering for AI agents]] — "System prompts should sit at a Goldilocks altitude."
 
 ## Relations
 

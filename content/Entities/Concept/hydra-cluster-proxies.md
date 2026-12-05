@@ -2,6 +2,8 @@
 title: "hydra-cluster proxies"
 ---
 
+Hydra-cluster proxies are sprawling networks of fraudulent accounts that distribute traffic across the API and third-party platforms, with no single point of failure.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

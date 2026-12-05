@@ -2,6 +2,8 @@
 title: "Selective generation"
 ---
 
+Selective generation is a method that uses a sufficiency signal, combining the sufficient-context label with self-rated confidence in a logistic regression model, to predict hallucination and set a coverage-accuracy abstention threshold.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

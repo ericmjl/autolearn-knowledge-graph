@@ -2,6 +2,8 @@
 title: "intern test"
 ---
 
+The intern test is a check for whether an intern could use a tool given nothing but what the model is given.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "endpoint-shaped tools"
 ---
 
+Endpoint-shaped tools are individual endpoint-style tools, such as list_users or read_logs, that are contrasted with task-shaped tools that combine related actions.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

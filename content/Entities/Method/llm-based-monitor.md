@@ -2,6 +2,8 @@
 title: "LLM-based monitor"
 ---
 
+An LLM-based monitor is a simple LLM method that, given a reasoning agent's chain-of-thought, intermediate actions, and outputs, flags reward hacking in coding tasks.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

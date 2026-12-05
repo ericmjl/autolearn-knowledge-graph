@@ -2,6 +2,8 @@
 title: "ModernBERT"
 ---
 
+ModernBERT is a model used as a monitor in the Trace-and-Amplify framework.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 
