@@ -5,11 +5,12 @@ title: "Event Monitor"
 Event Monitor is a component of SentinelAgent that streams traces into the graph.
 
 **Type:** Method  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation|Focused multi-agent graphs still drift, so stability needs instrumentation]] — "SentinelAgent's Event Monitor streams traces into the graph"
+- [[Source Notes/notes-on-sentinelagent-graph-based-anomaly-detection-in-llm-based-multi-agent-systems|Notes on: SentinelAgent: Graph-based Anomaly Detection in LLM-based Multi-Agent Systems]] — "The Event Monitor collects traces via OpenTelemetry and the Arize Phoenix platform into the interaction graph."
 
 ## Relations
 

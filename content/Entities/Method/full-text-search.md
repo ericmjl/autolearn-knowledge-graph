@@ -2,6 +2,8 @@
 title: "full-text search"
 ---
 
+Full-text search is a traditional search technique whose results are combined with vector-retrieved chunks in hybrid search to recover key facts semantic search may miss.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

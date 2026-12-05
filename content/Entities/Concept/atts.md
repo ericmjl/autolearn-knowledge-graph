@@ -2,6 +2,8 @@
 title: "ATTS"
 ---
 
+ATTS (Agentic Test-Time Scaling) is the first systematic study of test-time scaling inside language agents, comparing parallel sampling algorithms, sequential revision strategies, verifiers and merging methods, and strategies for diversifying rollouts.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

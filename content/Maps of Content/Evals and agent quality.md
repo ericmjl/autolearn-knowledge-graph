@@ -261,6 +261,7 @@
 - [[meta-evaluation-on-the-evaluator-keeps-automated-judges-honest|Meta-evaluation on the evaluator keeps automated judges honest]]
 - [[escalation-bands-must-report-risk-coverage-segment-by-consequence-and-re-derive-on-change|Escalation bands must report risk-coverage, segment by consequence, and re-derive on change]]
 - [[probe-first-alerts-often-arrive-too-late-to-interrupt-the-action|Probe first alerts often arrive too late to interrupt the action]]
+- [[a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes|A frozen canary settles model drift apart from input drift in minutes]]
 
 ## Open questions
 

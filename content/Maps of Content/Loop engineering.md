@@ -91,6 +91,7 @@
 - [[notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani|The Bottleneck Moved. Most Teams Have Not. | Karim Bhalwani]]
 - [[notes-on-agent-drift-why-multi-agent-ai-systems-degrade-over-time-odella-blog|Agent Drift: Why Multi-Agent AI Systems Degrade Over Time | Odella Blog]]
 - [[notes-on-misalignment-signals-in-kimi-k3-what-probes-flag-and-where-they-peak|Misalignment signals in Kimi K3: What probes flag and where they peak]]
+- [[notes-on-monitoring-judge-drift|Monitoring Judge Drift]]
 
 ## Notes
 

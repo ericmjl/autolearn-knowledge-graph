@@ -1,0 +1,18 @@
+---
+title: "StarHarness"
+---
+
+**Type:** Method  
+**Mentioned in:** 1 note
+
+## Notes that mention it
+
+- [[Source Notes/notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments|Notes on: StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments]] — "StarHarness evolves a frozen model's harness (prompts, tools, skills, MCP providers, subagents, loop config)"
+
+## Relations
+
+- evaluated on [[Entities/Dataset/automationbench|AutomationBench]] — "StarHarness reduces estimated GPT-5.4 inference cost by 17% on ITBench, 53% on EnterpriseOps-Gym, and 29% on AutomationBench at published rates." ([[Source Notes/notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments|Notes on: StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments]])
+- evaluated on [[Entities/Dataset/enterpriseops-gym|EnterpriseOps-Gym]] — "StarHarness reduces estimated GPT-5.4 inference cost by 17% on ITBench, 53% on EnterpriseOps-Gym, and 29% on AutomationBench at published rates." ([[Source Notes/notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments|Notes on: StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments]])
+- evaluated on [[Entities/Dataset/itbench|ITBench]] — "StarHarness reduces estimated GPT-5.4 inference cost by 17% on ITBench, 53% on EnterpriseOps-Gym, and 29% on AutomationBench at published rates." ([[Source Notes/notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments|Notes on: StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments]])
+
+Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

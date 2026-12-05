@@ -2,6 +2,8 @@
 title: "verify-model signal accuracy"
 ---
 
+Verify-model signal accuracy is the accuracy of the verify model's signal that exploration algorithms depend on.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

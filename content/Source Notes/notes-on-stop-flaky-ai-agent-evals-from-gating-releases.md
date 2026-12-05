@@ -25,3 +25,17 @@ According to the article, a single stochastic eval run cannot support a release 
 - **The decision comes from a signed evidence receipt, not a dashboard.** The receipt carries the manifest digest, trial counts with reason codes, per-slice effects and uncertainty, decision margin, budget consumed, grader release, and final pass/fail/inconclusive outcome. A deterministic safety invariant blocks immediately regardless of the confidence interval.
 - **Inconclusive must not be converted into a pass.** Do-not-convert-inconclusive-into-pass simply restores the one-shot failure under a more elaborate name.
 - **The gate itself must be tested and tracked.** Controlled-defect tests (self-comparison, injected regressions, forced retries, fixture drift, budget exhaustion) verify the gate, and time-series tracking of false blocks, regressions missed, inconclusive rate, and repeat cost tells you whether the suite has the power it needs.
+
+## Entities mentioned
+
+- [[Entities/Concept/baseline-and-candidate|baseline and candidate]] (Concept)
+- [[Entities/Concept/controlled-defect-tests|controlled-defect tests]] (Concept)
+- [[Entities/Concept/evidence-receipt|evidence receipt]] (Concept)
+- [[Entities/Concept/immutable-manifest|immutable manifest]] (Concept)
+- [[Entities/Concept/inconclusive|inconclusive]] (Concept)
+- [[Entities/Concept/release-gate|Release gate]] (Concept)
+- [[Entities/Concept/retry|Retry]] (Concept)
+- [[Entities/Concept/risk-slices|risk slices]] (Concept)
+- [[Entities/Concept/statistical-trial|statistical trial]] (Concept)
+- [[Entities/Concept/time-series-tracking|time-series tracking]] (Concept)
+- [[Entities/Metric/inconclusive-rate|inconclusive rate]] (Metric)

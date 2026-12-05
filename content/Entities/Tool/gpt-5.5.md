@@ -5,7 +5,7 @@ title: "GPT-5.5"
 GPT-5.5 is a frontier model evaluated across agentic benchmarks and used as an auditor and comparison baseline in agentic evaluations.
 
 **Type:** Tool  
-**Mentioned in:** 6 notes
+**Mentioned in:** 7 notes
 
 ## Notes that mention it
 
@@ -15,6 +15,7 @@ GPT-5.5 is a frontier model evaluated across agentic benchmarks and used as an a
 - [[Source Notes/notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented|Notes on: GAUGE: When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents]] — "The Opus-4.8 judge inflates Claude agents over GPT-5.5 by +0.75/7"
 - [[Source Notes/notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable|Notes on: Locating Hidden Failures Makes Long-Horizon Agents More Reliable]] — "with a three-step tolerance, GPT-5.5 rises from 21.9% to 48.7% on SWE"
 - [[Source Notes/notes-on-reasoning-models-openai-api|Notes on: Reasoning models \| OpenAI API]] — "reasoning does not carry between the GPT-5.6 and GPT-5.5 families"
+- [[Source Notes/notes-on-stealing-reasoning-traces-from-proprietary-llm-apis|Notes on: Stealing Reasoning Traces from Proprietary LLM APIs]] — "The GPT-5.5 reasoning tokens revealed were clearly never intended for human consumption"
 
 ## Relations
 

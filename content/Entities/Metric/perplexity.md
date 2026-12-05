@@ -5,11 +5,12 @@ title: "Perplexity"
 Perplexity is a metric used to score outputs; lower-perplexity outputs receive significantly higher evaluations from LLMs than human evaluators.
 
 **Type:** Metric  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/faithfulness-judges-inflate-familiar-outputs-regardless-of-which-model-wrote-them|Faithfulness judges inflate familiar outputs regardless of which model wrote them]] — "LLMs assign significantly higher evaluations to outputs with lower perplexity than human evaluators"
+- [[Source Notes/notes-on-self-preference-bias-in-llm-as-a-judge|Notes on: Self-Preference Bias in LLM-as-a-Judge]] — "the essence of self-preference bias is perplexity"
 
 ## Relations
 

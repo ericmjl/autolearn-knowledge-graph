@@ -5,11 +5,12 @@ title: "Behavior Analyzer"
 The Behavior Analyzer judges node and edge status at runtime.
 
 **Type:** Method  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation|Focused multi-agent graphs still drift, so stability needs instrumentation]] — "the Behavior Analyzer judges node and edge status at runtime"
+- [[Source Notes/notes-on-sentinelagent-graph-based-anomaly-detection-in-llm-based-multi-agent-systems|Notes on: SentinelAgent: Graph-based Anomaly Detection in LLM-based Multi-Agent Systems]] — "The Behavior Analyzer runs IBM Granite Guardian 3.2 and LlamaFirewall checks, then double-checks suspicious paths at stricter thresholds."
 
 ## Relations
 

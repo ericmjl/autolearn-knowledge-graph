@@ -6,16 +6,18 @@ GPT-6.1 Sol is a model used as an LLM judge in evaluations.
 
 **Type:** Tool  
 **Also called:** GPT 6 Sol  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger|Compaction timing is a per-model measurement, not a fixed harness trigger]] — "at a 32K budget, GPT-6.1 Sol rose from 21% to 56% on OfficeQA Pro v2"
 - [[Source Notes/notes-on-introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to|Notes on: Introducing the Evaluation Engine: Build High-Accuracy Evaluators and Guardrails Fitted to Your Agents \| Splunk]] — "the best LLM judge, GPT 6 Sol, reached 0.902"
+- [[Source Notes/notes-on-should-the-model-decide-when-to-compact-its-context|Notes on: Should the Model Decide When to Compact Its Context?]] — "GPT-6.1 Sol goes from 21% to 56%"
 
 ## Relations
 
 - evaluated on [[Entities/Dataset/officeqa-pro-v2|OfficeQA Pro v2]] — "at a 32K budget, GPT-6.1 Sol rose from 21% to 56% on OfficeQA Pro v2" ([[Evergreen Notes/compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger|Compaction timing is a per-model measurement, not a fixed harness trigger]])
+- evaluated on [[Entities/Dataset/officeqa-pro-v2|OfficeQA Pro v2]] — "GPT-6.1 Sol goes from 21% to 56% at a 32K budget on OfficeQA Pro v2 (90 questions)." ([[Source Notes/notes-on-should-the-model-decide-when-to-compact-its-context|Notes on: Should the Model Decide When to Compact Its Context?]])
 - contrasts with [[Entities/Tool/claude-opus-5.5|Claude Opus 5.5]] — "GPT-6.1 Sol rose from 21% to 56% on OfficeQA Pro v2, while Claude Opus 5.5 adopted the API in only 4% of tasks" ([[Evergreen Notes/compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger|Compaction timing is a per-model measurement, not a fixed harness trigger]])
 - contrasts with [[Entities/Tool/eval-g1|Eval-G1]] — "Toxicity F1: Eval-G1 0.847 vs GPT 6 Sol 0.903" ([[Source Notes/notes-on-introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to|Notes on: Introducing the Evaluation Engine: Build High-Accuracy Evaluators and Guardrails Fitted to Your Agents \| Splunk]])
 - improved on by [[Entities/Tool/eval-g1|Eval-G1]] — "The Eval-G1 PII evaluator caught 99.4% of leaked personal data at 0.958 F1 (precision 0.928, recall 0.994), ahead of every model tested; the best LLM judge, GPT 6 Sol, reached 0.902" ([[Source Notes/notes-on-introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to|Notes on: Introducing the Evaluation Engine: Build High-Accuracy Evaluators and Guardrails Fitted to Your Agents \| Splunk]])

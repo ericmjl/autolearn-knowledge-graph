@@ -2,7 +2,7 @@
 title: "defense in depth"
 ---
 
-Defense in depth is a containment approach for frontier-model training and evaluation, with the live internet outside the security boundary and training runs using an offline, indexed-and-cached web world.
+Defense in depth is a layered approach to securing systems, used for AI agents across the lifecycle and for containment of frontier-model training and evaluation.
 
 **Type:** Concept  
 **Also called:** defense-in-depth framework  

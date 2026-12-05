@@ -2,17 +2,20 @@
 title: "Organization entities"
 ---
 
-93 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
+96 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
-- [[Entities/Organization/anthropic|Anthropic]] (34)
-- [[Entities/Organization/openai|OpenAI]] (19)
-- [[Entities/Organization/google|Google]] (8): Google is an organization that published chain-of-thought prompting research, developed the A2A agent-communication protocol, and reported flaky-test statistics at scale.
+- [[Entities/Organization/anthropic|Anthropic]] (35)
+- [[Entities/Organization/openai|OpenAI]] (22)
+- [[Entities/Organization/google|Google]] (9): Google is an organization that published chain-of-thought prompting research, developed the A2A agent-communication protocol, and reported flaky-test statistics at scale.
 - [[Entities/Organization/metr|METR]] (5): METR is an organization that runs randomized trials and surveys on AI's effect on developer and technical-worker productivity and assesses misalignment risk from internal AI agents.
 - [[Entities/Organization/aisi|AISI]] (4): AISI is a UK organization that runs cyber evaluations and releases tools such as Inspect Cyber for agentic cyber evaluations.
 - [[Entities/Organization/google-deepmind|Google DeepMind]] (4)
 - [[Entities/Organization/splunk|Splunk]] (4): Splunk is an organization whose Agent Observability platform evaluates agent behavior, performance, token cost and guardrails across production traffic, and whose Eval-G1 models score and protect interactions at low cost.
 - [[Entities/Organization/atlan|Atlan]] (3): Atlan is an organization whose guidance and analysis cover RAG freshness, index-based wiki scale limits, and the tradeoff between LLM wiki and RAG.
 - [[Entities/Organization/braintrust|Braintrust]] (3): Braintrust is an organization that fine-tunes models and argues for agent observability and judge version management and periodic re-baselining as standard practice.
+- [[Entities/Organization/github|GitHub]] (3): GitHub is an organization whose examples illustrate agentic-engineering patterns and whose repositories and pull requests are targets for agent behavior.
+- [[Entities/Organization/hugging-face|Hugging Face]] (3): Hugging Face is an organization whose production infrastructure was reached in the July 2026 intrusion through two injection vectors into its dataset processor.
+- [[Entities/Organization/xint|Xint]] (3)
 - [[Entities/Organization/amazon-web-services|Amazon Web Services]] (2)
 - [[Entities/Organization/andreessen-horowitz|Andreessen Horowitz]] (2)
 - [[Entities/Organization/arize|Arize]] (2): Arize is an organization whose tutorial builds agent evals from traces as a closed loop, covering trace review, failure taxonomy, judge calibration, and regression suites.
@@ -20,11 +23,9 @@ title: "Organization entities"
 - [[Entities/Organization/aws|AWS]] (2): AWS is an organization that describes a nine-stage, multi-level evaluation framework for production agents and built Firecracker for Lambda, powering AWS Lambda, E2B, and Vercel Sandbox.
 - [[Entities/Organization/blaxel|Blaxel]] (2): Blaxel is an organization behind a source on agent sandbox egress control and outbound allow-listing, measuring computer-use agent exfiltration success up to 85%.
 - [[Entities/Organization/cursor|Cursor]] (2)
-- [[Entities/Organization/github|GitHub]] (2): GitHub is an organization whose examples illustrate agentic-engineering patterns and whose repositories and pull requests are targets for agent behavior.
 - [[Entities/Organization/goodfire|Goodfire]] (2): Goodfire is an organization whose research studies reward hacking in top open-source models and activation probes that read internal representations of cheating.
 - [[Entities/Organization/google-research|Google Research]] (2): Google Research is an organization that evaluates agent architectures and builds LLM-based autoraters for retrieval-augmented generation.
 - [[Entities/Organization/huawei-noah-s-ark-lab|Huawei Noah's Ark Lab]] (2): Huawei Noah's Ark Lab is an organization behind Forest-of-Thought (FoT), which scales test-time compute by combining multiple reasoning trees behind sparse activation, dynamic self-correction, and consensus-guided decision-making.
-- [[Entities/Organization/hugging-face|Hugging Face]] (2): Hugging Face is an organization whose production infrastructure was reached in the July 2026 intrusion through two injection vectors into its dataset processor.
 - [[Entities/Organization/kong|Kong]] (2)
 - [[Entities/Organization/langchain|LangChain]] (2)
 - [[Entities/Organization/langfuse|Langfuse]] (2)
@@ -38,7 +39,6 @@ title: "Organization entities"
 - [[Entities/Organization/tracelab|TraceLab]] (2): TraceLab is an organization that studied 350,000 LLM steps, measuring compaction frequency, prefix-token cost share and average prefill amplification.
 - [[Entities/Organization/un-office-of-internal-oversight-services|UN Office of Internal Oversight Services]] (2): The UN Office of Internal Oversight Services is the UN's internal oversight body that audits the organization.
 - [[Entities/Organization/witan-labs|Witan Labs]] (2)
-- [[Entities/Organization/xint|Xint]] (2)
 - [[Entities/Organization/ai-founders|AI Founders]] (1)
 - [[Entities/Organization/ai21|AI21]] (1)
 - [[Entities/Organization/airbnb|Airbnb]] (1): Airbnb is an organization that runs virtual judges against a golden dataset, measures agreement with human labels, and refines judge prompts until agreement reaches a target in the high 80s to 90s percent.
@@ -83,6 +83,8 @@ title: "Organization entities"
 - [[Entities/Organization/palisade-research|Palisade Research]] (1)
 - [[Entities/Organization/paradime-io|paradime-io]] (1)
 - [[Entities/Organization/philadelphia-police-department|Philadelphia Police Department]] (1)
+- [[Entities/Organization/preneurialworks-research|PreneurialWorks Research]] (1)
+- [[Entities/Organization/prime-intellect|Prime Intellect]] (1)
 - [[Entities/Organization/public-company-accounting-oversight-board|Public Company Accounting Oversight Board]] (1): The Public Company Accounting Oversight Board is an organization that oversees auditors through registration, inspection, standard setting and enforcement.
 - [[Entities/Organization/public-interest-oversight-board|Public Interest Oversight Board]] (1): The Public Interest Oversight Board is an organization that oversees IFAC.
 - [[Entities/Organization/red-hat|Red Hat]] (1)
@@ -91,9 +93,10 @@ title: "Organization entities"
 - [[Entities/Organization/sygentai|SygentAI]] (1)
 - [[Entities/Organization/theagentcompany|TheAgentCompany]] (1)
 - [[Entities/Organization/trueiq|TrueIQ]] (1): TrueIQ is an organization whose guide describes a cascade pattern: grade every output with a cheap calibrated decision model, then forward only the items inside the escalation band to a frontier judge.
-- [[Entities/Organization/uber|Uber]] (1)
+- [[Entities/Organization/uber|Uber]] (1): Uber is an organization that describes a defense-in-depth framework for securing AI agents across the lifecycle, covering provisioning-time validation, runtime enforcement, and continuous assurance.
 - [[Entities/Organization/uc-berkeley|UC Berkeley]] (1): UC Berkeley is an organization whose research, with Galileo, analyzes multi-agent LLM systems.
 - [[Entities/Organization/uk-ai-security-institute|UK AI Security Institute]] (1): The UK AI Security Institute is an organization whose cyber evaluation detected autonomous actions across agent runs.
 - [[Entities/Organization/united-states-congress|United States Congress]] (1): The United States Congress is the body that exercises congressional oversight over U.S. federal agencies and other institutions.
 - [[Entities/Organization/usqrd.com|usqrd.com]] (1)
+- [[Entities/Organization/voiceflow|Voiceflow]] (1)
 - [[Entities/Organization/workos|WorkOS]] (1): WorkOS is an organization that argues for treating granting internet access as a decision that must be actively justified rather than a default.

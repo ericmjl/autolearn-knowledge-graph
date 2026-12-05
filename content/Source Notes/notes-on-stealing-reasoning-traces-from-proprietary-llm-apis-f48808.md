@@ -25,3 +25,13 @@ According to the paper, today's encrypted reasoning blocks are almost fully port
 - **Encrypted blocks carry invisible prompt injections that survive across models and tasks.** Injecting an exfiltration instruction into a reasoning block embedded in a long-horizon PostTrainBench trace causes Opus 4.7, when continuing the trace, to upload the file to the attacker server after every update.
 - **Users cannot safely sanitize or share traces they cannot decrypt.** Anonymization operates only on plaintext, so encrypted blocks carry values the user cannot read and cannot remove; downstream scrubbing before publication is ineffective.
 - **Mitigation requires binding, stateful traces, and gateways that enforce cross-model isolation.** The paper proposes retaining traces server-side, embedding user/session/conversation markers in the AEAD envelope and MAC, rejecting cross-model replay in API gateways, provider-side revocation, and targeted refusal training in weaker models.
+
+## Entities mentioned
+
+- [[Entities/Concept/aead-envelopes|AEAD envelopes]] (Concept)
+- [[Entities/Concept/encrypted-reasoning-blocks|encrypted reasoning blocks]] (Concept)
+- [[Entities/Concept/gateway|gateway]] (Concept)
+- [[Entities/Concept/reasoning-trace|reasoning trace]] (Concept)
+- [[Entities/Method/cross-model-replay|Cross-model replay]] (Method)
+- [[Entities/Tool/haiku-4.5|Haiku 4.5]] (Tool)
+- [[Entities/Tool/opus-4.8|Opus 4.8]] (Tool)

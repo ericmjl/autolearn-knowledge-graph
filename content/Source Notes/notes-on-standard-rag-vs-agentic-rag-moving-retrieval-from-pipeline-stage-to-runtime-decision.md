@@ -23,3 +23,18 @@ According to the article, standard RAG, which decides how to retrieve at design 
 - **The loop must be bounded.** MAX_HOPS and TOKEN_BUDGET give a worst case you can name; an unbounded loop against a live SQL tool is a denial-of-service vector pointed at the warehouse.
 - **Agentic RAG failures are harder to reproduce and evaluate.** The same question can take different paths and produce different answers; answer quality is no longer a proxy for system health, so teams must track hops per query, tool selection precision, redundant retrieval rate, and how often the sufficiency gate fires, and emit a trace on every request.
 - **Structured data is the clearest signal to switch to agentic retrieval.** Embeddings are a lossy representation of a relational schema; if answers require joins, aggregations, or filters, no chunking strategy saves you and the system needs a tool that queries the database directly.
+
+## Entities mentioned
+
+- [[Entities/Concept/agentic-loop|agentic loop]] (Concept)
+- [[Entities/Concept/agentic-rag|Agentic RAG]] (Concept)
+- [[Entities/Concept/short--and-long-term-memory|short- and long-term memory]] (Concept)
+- [[Entities/Concept/sufficiency-gates|Sufficiency gates]] (Concept)
+- [[Entities/Method/react-chain-of-thought|ReAct/chain-of-thought]] (Method)
+- [[Entities/Method/standard-rag|Standard RAG]] (Method)
+- [[Entities/Method/top-k-lookup|top-k lookup]] (Method)
+- [[Entities/Method/trace|TRACE]] (Method)
+- [[Entities/Tool/mcp-servers|MCP servers]] (Tool)
+- [[Entities/Metric/hops-per-query|hops per query]] (Metric)
+- [[Entities/Metric/redundant-retrieval-rate|redundant retrieval rate]] (Metric)
+- [[Entities/Metric/tool-selection-precision|tool selection precision]] (Metric)

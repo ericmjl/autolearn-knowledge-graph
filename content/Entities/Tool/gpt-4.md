@@ -5,7 +5,7 @@ title: "GPT-4"
 GPT-4 is a model used as an LLM judge and in downstream evaluations; it shows position bias and can over-reward its own outputs.
 
 **Type:** Tool  
-**Mentioned in:** 6 notes
+**Mentioned in:** 7 notes
 
 ## Notes that mention it
 
@@ -15,6 +15,7 @@ GPT-4 is a model used as an LLM judge and in downstream evaluations; it shows po
 - [[Source Notes/notes-on-harness-engineering-for-self-improvement|Notes on: Harness Engineering for Self-Improvement]] — "STOP improved mean downstream performance with GPT-4 but degraded with weaker models like GPT-3.5 and Mixtral."
 - [[Source Notes/notes-on-llm-judge-bias-and-reliability-learnixo|Notes on: LLM Judge Bias and Reliability \| Learnixo]] — "position bias (GPT-4 judge prefers position A 65-75% of the time at equal quality)"
 - [[Source Notes/notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost|Notes on: LLM-as-Judge Best Practices in 2026: Calibration, Bias, and Cost]] — "a GPT-4 judge over-rewarding GPT-4 outputs"
+- [[Source Notes/notes-on-self-preference-bias-in-llm-as-a-judge|Notes on: Self-Preference Bias in LLM-as-a-Judge]] — "GPT-4 exhibits a significant degree of self-preference bias"
 
 ## Relations
 

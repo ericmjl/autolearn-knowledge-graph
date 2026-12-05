@@ -25,3 +25,18 @@ Eugene Yan argues that off-the-shelf evals barely correlate with application-spe
 - **Voiceflow caught a 10% intent-classification regression with a task-specific harness.** Voiceflow's eval harness for intent classification caught a 10% performance drop when upgrading from the deprecating gpt-3.5-turbo-0301 to gpt-3.5-turbo-1106.
 - **Typical factual inconsistency rate is 5-10%, and below 2% is prohibitively hard.** Even after grounding via RAG and good prompt engineering, the typical factual inconsistency/irrelevance rate is 5-10%, and LLM providers may make it prohibitively hard to go below 2%, which is why factual inconsistency guardrails on LLM output are needed.
 - **Calibrate the evaluation bar to the level of risk.** High-stakes external applications like medical diagnosis or financial advice want a high bar and err on the side of caution, while internal-facing applications (e.g. product classification, document summarization) face lower risk; internal use cases deploy faster per a16z, and teams should start with a minimum lovable product rather than be paralyzed by the need for perfection (Innovator's Dilemma).
+
+## Entities mentioned
+
+- [[Entities/Concept/off-the-shelf-evals|Off-the-shelf evals]] (Concept)
+- [[Entities/Concept/rag|RAG]] (Concept)
+- [[Entities/Concept/task-specific-evals|Task-specific evals]] (Concept)
+- [[Entities/Tool/nli-model|NLI model]] (Tool)
+- [[Entities/Tool/perspective-api|Perspective API]] (Tool)
+- [[Entities/Dataset/realtoxicityprompts|RealToxicityPrompts]] (Dataset)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/bleu|BLEU]] (Metric)
+- [[Entities/Metric/cometkiwi|COMETKiwi]] (Metric)
+- [[Entities/Metric/roc-auc|ROC-AUC]] (Metric)
+- [[Entities/Paper/innovator-s-dilemma|Innovator's Dilemma]] (Paper)
+- [[Entities/Organization/voiceflow|Voiceflow]] (Organization)

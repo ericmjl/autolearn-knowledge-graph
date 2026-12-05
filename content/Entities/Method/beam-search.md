@@ -2,6 +2,8 @@
 title: "Beam-Search"
 ---
 
+Beam-Search is an algorithm that increases exploration space while depending on verifier signal accuracy.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

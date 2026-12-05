@@ -2,7 +2,7 @@
 title: "scoring pipeline"
 ---
 
-A scoring pipeline is the path through which an evaluation result is scored; in Inspect Cyber, a reference solution is pushed through it so a score below perfect flags a likely misconfiguration.
+Scoring pipeline is the step that scores an evaluation result; the scaling note also uses scoring as a baseline for result merging and verification.
 
 **Type:** Concept  
 **Also called:** scoring  

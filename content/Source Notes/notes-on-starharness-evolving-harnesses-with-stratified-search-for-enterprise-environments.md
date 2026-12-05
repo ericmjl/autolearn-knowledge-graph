@@ -25,3 +25,13 @@ StarHarness evolves a frozen model's harness (prompts, tools, skills, MCP provid
 - **Gains transfer without re-evolution across model families.** The same GPT-5.4-evolved harness, evaluated without re-evolution, improves transferred GPT and Qwen models on all three benchmarks.
 - **Accepted edits cluster into three repairs.** Interface repair (MCP argument handling, compound schema preservation, pruning misleading fields, linkage self-reference cues), environment conventions (execution contracts, date anchoring to sandbox clock, triage before mutation), and operational knowledge that compresses search (forensics overview, deterministic date and finance calculators).
 - **Frozen baselines still mis-score the lab.** The authors critique Meta-Harness, which uses held-out sets for text classification and math but reports TerminalBench-2 on the same 89 tasks it searched, distinguishing search performance from generalization instead.
+
+## Entities mentioned
+
+- [[Entities/Method/meta-harness|Meta-Harness]] (Method)
+- [[Entities/Method/starharness|StarHarness]] (Method)
+- [[Entities/Tool/gpt-5.4|GPT-5.4]] (Tool)
+- [[Entities/Tool/mcp|MCP]] (Tool)
+- [[Entities/Dataset/automationbench|AutomationBench]] (Dataset)
+- [[Entities/Dataset/enterpriseops-gym|EnterpriseOps-Gym]] (Dataset)
+- [[Entities/Dataset/itbench|ITBench]] (Dataset)

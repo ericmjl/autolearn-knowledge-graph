@@ -2,6 +2,8 @@
 title: "output-only traces"
 ---
 
+Output-only traces are traces that capture only outputs rather than full execution details, as used by existing benchmarks such as Who&When.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

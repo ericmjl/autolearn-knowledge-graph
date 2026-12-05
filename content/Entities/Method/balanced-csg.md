@@ -2,6 +2,8 @@
 title: "balanced CSG"
 ---
 
+Balanced CSG is a governance control strategy that stays admissible while preserving utility.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

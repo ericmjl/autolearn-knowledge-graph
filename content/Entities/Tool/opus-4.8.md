@@ -6,7 +6,7 @@ Opus 4.8 is a model used in harness, mislabeling, hidden-reasoning and judge eva
 
 **Type:** Tool  
 **Also called:** Opus-4.8  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -14,6 +14,7 @@ Opus 4.8 is a model used in harness, mislabeling, hidden-reasoning and judge eva
 - [[Source Notes/notes-on-agentic-misalignment-in-summer-2026|Notes on: Agentic Misalignment in Summer 2026]] — "Mythos Preview mislabels 85.6% of refusal transcripts and Opus 4.8 74.4%"
 - [[Source Notes/notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen|Notes on: AI Security Incident Case: Encrypted Reasoning Blocks of Proprietary LLMs Can Be Stolen via Cross-Model Replay - NSFOCUS]] — "Opus 4.8, prompted about vehicles that are easy to steal, generated detailed theft methods in hidden reasoning"
 - [[Source Notes/notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented|Notes on: GAUGE: When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents]] — "The Opus-4.8 judge inflates Claude agents over GPT-5.5 by +0.75/7"
+- [[Source Notes/notes-on-stealing-reasoning-traces-from-proprietary-llm-apis-f48808|Notes on: Stealing Reasoning Traces from Proprietary LLM APIs]] — "Opus 4.8 traces decoded via Haiku 4.5"
 
 ## Relations
 

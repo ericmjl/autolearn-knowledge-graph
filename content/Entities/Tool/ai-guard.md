@@ -2,6 +2,8 @@
 title: "AI Guard"
 ---
 
+AI Guard is a policy decision point that is invoked at critical checkpoints and applies verdicts before an interaction or action proceeds.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

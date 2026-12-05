@@ -24,3 +24,16 @@ In August 2026, Xint discovered compaction smuggling, a three-call attack that b
 - **OpenAI deployed an undisclosed fix on October 23, 2026.** Xint confirmed with OpenAI that the August attack no longer reproduced, and OpenAI deployed an undisclosed fix on October 23, 2026, with a $6,000 bounty for the disclosure.
 - **Distillation campaigns are industrial scale.** In early September, the NSA, CISA and FBI issued a joint advisory on industrial-scale distillation campaigns, Anthropic reported seven such campaigns by China-based labs, and on September 30 OpenAI disclosed disrupting a campaign that peaked at about 16,000 requests from over 4,000 accounts in July.
 - **Any server-side step that reads decrypted reasoning and takes instructions from the client is a potential decryption oracle.** Compaction smuggling shows compaction likely needs the same protections as the reasoning itself.
+
+## Entities mentioned
+
+- [[Entities/Concept/compaction-smuggling|compaction-smuggling]] (Concept)
+- [[Entities/Concept/decryption-oracle|decryption oracle]] (Concept)
+- [[Entities/Concept/distillation-campaigns|distillation campaigns]] (Concept)
+- [[Entities/Concept/stolen-thoughts|Stolen Thoughts]] (Concept)
+- [[Entities/Method/compaction|Compaction]] (Method)
+- [[Entities/Tool/codex-style-harnesses|Codex-style harnesses]] (Tool)
+- [[Entities/Tool/gpt-4.1|GPT-4.1]] (Tool)
+- [[Entities/Tool/gpt-4o|GPT-4o]] (Tool)
+- [[Entities/Organization/openai|OpenAI]] (Organization)
+- [[Entities/Organization/xint|Xint]] (Organization)

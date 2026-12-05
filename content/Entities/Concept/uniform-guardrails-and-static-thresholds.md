@@ -2,6 +2,8 @@
 title: "uniform guardrails and static thresholds"
 ---
 
+Uniform guardrails and static thresholds are an enforcement approach that failed because agents differ in purpose, behavior, tools, and risk profile.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

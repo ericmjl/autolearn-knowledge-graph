@@ -5,11 +5,12 @@ title: "Retrieval quality"
 Retrieval quality is a measure of RAG retrieval, scored across five aspects: relevance, diversity, top-k document omission, format mismatch, and specificity issues.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk|Notes on: Mastering RAG: 8 Failure Modes to Evaluate Before Going to Production \| Splunk]] — "Retrieval quality is measured by five aspects."
+- [[Source Notes/notes-on-stop-summarizing-your-context-start-querying-it|Notes on: Stop Summarizing Your Context. Start Querying It.]] — "it shifts the main failure point from premature compression to retrieval quality"
 
 ## Relations
 

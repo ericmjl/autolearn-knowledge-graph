@@ -5,12 +5,13 @@ title: "cognitive offloading"
 Cognitive offloading is delegating a task to an assistant or agent, bypassing the effortful practice and error-encounter loops that build durable skill.
 
 **Type:** Concept  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/ai-delegation-atrophies-skill-ai-for-comprehension-preserves-it|AI delegation atrophies skill; AI-for-comprehension preserves it]] — "The mechanism is cognitive offloading: delegating code generation to the assistant removes the error-encounter loop"
 - [[Evergreen Notes/deliberate-supervision-patterns-keep-manual-coding-skills-alive-while-delegating-to-agents|Deliberate supervision patterns keep manual coding skills alive while delegating to agents]] — "Delegation is cognitive offloading: handing a task to an agent bypasses the effortful practice that builds durable skill"
+- [[Source Notes/notes-on-skill-atrophy-when-ai-reliance-erodes-developer-capability-agentpatterns-ai|Notes on: Skill Atrophy: When AI Reliance Erodes Developer Capability — AgentPatterns.ai]] — "Psychology researchers call this cognitive offloading: handing a task to a tool reduces mental engagement"
 
 ## Relations
 

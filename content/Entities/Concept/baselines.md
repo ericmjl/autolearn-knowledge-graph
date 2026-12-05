@@ -6,12 +6,13 @@ Baselines are reference outputs used to compare behavior over time and catch slo
 
 **Type:** Concept  
 **Also called:** baseline  
-**Mentioned in:** 3 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them|A CI gate misses slow leaks; baselines and shadow evals catch them]] — "baselines and shadow evals catch the slow leaks the gate cannot see"
 - [[Evergreen Notes/group-diversity-not-identity-probes-is-the-drift-signal|Group diversity, not identity probes, is the drift signal]] — "zero of twelve baselines collapsed while five of six mutation-fork experiments collapsed"
+- [[Source Notes/notes-on-sentinel-preneurialworks-research|Notes on: SENTINEL — PreneurialWorks Research]] — "Across 12 replicated baseline experiments, zero agents collapsed"
 - [[Evergreen Notes/thresholds-baselines-and-ownership-turn-drift-watches-into-gates|Thresholds, baselines, and ownership turn drift watches into gates]] — "auto-creates a baseline on first run with 100 sample outputs"
 
 ## Relations

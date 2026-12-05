@@ -2,6 +2,8 @@
 title: "strict CSG"
 ---
 
+Strict CSG is a control method that is admissible but over-redacts, losing utility with 0% retention.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

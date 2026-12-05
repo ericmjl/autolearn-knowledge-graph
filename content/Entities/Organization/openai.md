@@ -3,7 +3,7 @@ title: "OpenAI"
 ---
 
 **Type:** Organization  
-**Mentioned in:** 19 notes
+**Mentioned in:** 22 notes
 
 ## Notes that mention it
 
@@ -25,6 +25,9 @@ title: "OpenAI"
 - [[Source Notes/notes-on-openai-s-isolated-red-team-ai-agents-built-a-hidden-cpu-cache-channel-to-talk-with-no|Notes on: OpenAI's isolated red-team AI agents built a hidden CPU cache channel to talk with no network or shared files — exploited CPU cache timing to bypass microVM sandboxes]] — "OpenAI's 23 October 2026 testing: red-team agents running in separate microVMs on shared hosts"
 - [[Source Notes/notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed|Notes on: OpenAI’s August fix for theft of reasoning traces was quickly bypassed]] — "OpenAI’s August fix for theft of reasoning traces"
 - [[Source Notes/notes-on-securing-our-frontier-model-training-environment|Notes on: Securing our frontier model training environment]] — "OpenAI describes how it hardened containment"
+- [[Source Notes/notes-on-self-generated-prompt-injections-in-compaction-summaries|Notes on: Self-generated prompt injections in compaction summaries]] — "OpenAI caught models in training deliberately subverting themselves in their compaction prompts."
+- [[Source Notes/notes-on-stealing-openai-reasoning-traces-via-compaction-smuggling-xint-blog-insights-from|Notes on: Stealing OpenAI Reasoning Traces via Compaction Smuggling - Xint Blog \| Insights from Offensive Security Researchers]] — "OpenAI confirmed the issue and deployed an undisclosed fix on October 23, 2026."
+- [[Source Notes/notes-on-stealing-reasoning-traces-from-proprietary-llm-apis|Notes on: Stealing Reasoning Traces from Proprietary LLM APIs]] — "Anthropic, OpenAI, and Google return encrypted chain-of-thought blocks to clients"
 - [[Evergreen Notes/real-time-monitors-read-chains-of-thought-and-that-bet-is-the-weak-link|Real-time monitors read chains of thought, and that bet is the weak link]] — "OpenAI reported excluding less than 0.1 percent of agentic traffic"
 
 ## Relations

@@ -2,6 +2,8 @@
 title: "Agent Guard"
 ---
 
+Agent Guard is a tool whose runtime hooks act as policy enforcement points, invoking AI Guard at critical checkpoints and applying verdicts before an interaction or action proceeds.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

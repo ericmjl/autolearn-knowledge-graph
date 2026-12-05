@@ -24,3 +24,18 @@ The post covers a published, coordinated-with-providers vulnerability: reasoning
 - **Providers blocked the specific replay path before publication.** All three providers implemented mitigations before publication, blocking the specific replay path demonstrated in the paper, though the broader architectural question of a shared global key replayable across accounts remains.
 - **No per-session or per-account key management exists.** If encrypted reasoning is worth protecting with a shared global key, why is it replayable across accounts at all? Proper per-session or per-account key management would eliminate the entire class of replay-based extraction.
 - **Published transcripts carry undetectable credentials.** Any team that posted an agent transcript to a public repository or support ticket may have shipped live credentials embedded inside encrypted reasoning blocks, invisible to the user and to standard secret-scanning tools, and those credentials persist until rotated with no way to count or remove them.
+
+## Entities mentioned
+
+- [[Entities/Concept/authenticated-encryption|authenticated encryption]] (Concept)
+- [[Entities/Concept/credentials|credentials]] (Concept)
+- [[Entities/Concept/per-session-or-per-account-key-management|per-session or per-account key management]] (Concept)
+- [[Entities/Concept/privacy-artifacts|privacy artifacts]] (Concept)
+- [[Entities/Concept/reasoning-blocks|reasoning blocks]] (Concept)
+- [[Entities/Concept/replay-based-extraction|replay-based extraction]] (Concept)
+- [[Entities/Concept/single-global-key|single global key]] (Concept)
+- [[Entities/Concept/stolen-thoughts|Stolen Thoughts]] (Concept)
+- [[Entities/Method/replay|replay]] (Method)
+- [[Entities/Organization/github|GitHub]] (Organization)
+- [[Entities/Organization/hugging-face|Hugging Face]] (Organization)
+- [[Entities/Person/matthew-green|Matthew Green]] (Person)

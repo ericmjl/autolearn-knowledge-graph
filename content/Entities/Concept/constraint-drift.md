@@ -2,7 +2,7 @@
 title: "Constraint drift"
 ---
 
-Constraint drift is a failure mode where a safety-critical constraint in the initial prompt loses operational force across an agent trajectory, even when the final patch compiles and the final message reads as compliant.
+Constraint drift is the loss of operational force of safety-critical constraints as they pass through a trajectory, or through memory, delegation, communication, tool use, audit, and optimization.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

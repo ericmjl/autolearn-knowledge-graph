@@ -2,6 +2,8 @@
 title: "BoN-wise"
 ---
 
+BoN-wise is a parallel sampling method for LLM agents that is best on hard problems.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

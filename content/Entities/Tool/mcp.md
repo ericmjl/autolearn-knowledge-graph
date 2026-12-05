@@ -5,7 +5,7 @@ title: "MCP"
 MCP (Model Context Protocol) is a protocol that lets agents discover capabilities and mix tools from different sources at runtime, replacing static, developer-controlled API integrations.
 
 **Type:** Tool  
-**Mentioned in:** 11 notes
+**Mentioned in:** 12 notes
 
 ## Notes that mention it
 
@@ -20,6 +20,7 @@ MCP (Model Context Protocol) is a protocol that lets agents discover capabilitie
 - [[Source Notes/notes-on-introducing-advanced-tool-use-for-claude|Notes on: Introducing advanced tool use for Claude]] — "MCP evaluation accuracy"
 - [[Source Notes/notes-on-llm-wiki-vs-rag-the-karpathy-concept-and-enterprise-reality|Notes on: LLM Wiki vs RAG: The Karpathy Concept and Enterprise Reality]] — "connected via MCP or API"
 - [[Source Notes/notes-on-my-llm-coding-workflow-going-into-2026-addy-osmani|Notes on: My LLM coding workflow going into 2026 (Addy Osmani)]] — "use tools like MCP, gitingest, or repo2txt to package context"
+- [[Source Notes/notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments|Notes on: StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments]] — "StarHarness evolves a frozen model's harness (prompts, tools, skills, MCP providers, subagents, loop config)"
 
 ## Relations
 

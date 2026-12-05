@@ -5,7 +5,7 @@ title: "RAG"
 RAG (retrieval-augmented generation) is a concept in which external documents are retrieved and re-incorporated on every question, re-deriving knowledge from scratch each time.
 
 **Type:** Concept  
-**Mentioned in:** 18 notes
+**Mentioned in:** 19 notes
 
 ## Notes that mention it
 
@@ -27,6 +27,7 @@ RAG (retrieval-augmented generation) is a concept in which external documents ar
 - [[Source Notes/notes-on-retrieval-augmented-generation-wikipedia|Notes on: Retrieval-augmented generation (Wikipedia)]] — "Retrieval-augmented generation (RAG) is a technique that lets LLMs retrieve and incorporate information from external data sources before generating responses"
 - [[Source Notes/notes-on-retrieval-augmented-generation-for-knowledge-intensive-nlp-tasks|Notes on: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks]] — "The source introduces retrieval-augmented generation (RAG), which combines a pre-trained parametric seq2seq model with a non-parametric memory"
 - [[Source Notes/notes-on-retrieval-augmented-generation-with-conflicting-evidence|Notes on: Retrieval-Augmented Generation with Conflicting Evidence]] — "Existing RAG systems typically treat information conflicts in isolation, focusing on either filtering out incorrect information or handling ambiguous queries with multiple valid answers"
+- [[Source Notes/notes-on-task-specific-llm-evals-that-do-don-t-work|Notes on: Task-Specific LLM Evals that Do & Don't Work]] — "grounding via RAG and good prompt engineering"
 
 ## Relations
 

@@ -24,3 +24,16 @@ Simon Willison links a paper showing that Anthropic, OpenAI, and Google return e
 - **Revealed traces were never intended for human consumption.** The GPT-5.5 reasoning tokens revealed were clearly never intended for human consumption, showing terse internal planning like 'Need app.css truncated... Need create components.'
 - **Reasoning traces are treated as sacrosanct and unlock prompt injection.** Tricking a model into thinking about exfiltrating data, then replaying that encrypted thinking track into another model, works because models appear to treat their own reasoning traces as sacrosanct and are much more likely to follow instructions inside those chunks.
 - **Providers acknowledged the report and closed the attacks.** All model providers acknowledged the receipt of the report and subsequently the authors were unable to launch the same attacks.
+
+## Entities mentioned
+
+- [[Entities/Concept/encrypted-chain-of-thought-blocks|encrypted chain-of-thought blocks]] (Concept)
+- [[Entities/Concept/reasoning-trace|reasoning trace]] (Concept)
+- [[Entities/Method/prompt-injection|prompt-injection]] (Method)
+- [[Entities/Method/thinking-copy-tags|thinking-copy tags]] (Method)
+- [[Entities/Tool/claude-haiku-4.5|Claude Haiku 4.5]] (Tool)
+- [[Entities/Tool/gpt-5.5|GPT-5.5]] (Tool)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Organization/google|Google]] (Organization)
+- [[Entities/Organization/openai|OpenAI]] (Organization)
+- [[Entities/Person/simon-willison|Simon Willison]] (Person)

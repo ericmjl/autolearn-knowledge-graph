@@ -2,6 +2,8 @@
 title: "admissible rate"
 ---
 
+Admissible rate is a metric used to score whether a control stays admissible, reported alongside forbidden exposure and utility.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

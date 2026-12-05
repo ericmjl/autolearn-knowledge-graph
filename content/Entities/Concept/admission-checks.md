@@ -2,6 +2,8 @@
 title: "admission checks"
 ---
 
+Admission checks are controls that decide whether actions proceed; strong checks apply to critical actions, while low-risk local reasoning can use lighter checks.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

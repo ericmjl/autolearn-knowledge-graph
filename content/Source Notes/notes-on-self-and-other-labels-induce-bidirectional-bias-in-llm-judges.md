@@ -23,3 +23,12 @@ Chae et al. (Findings EMNLP 2026) show that the well-studied self-preference bia
 - **Judges inflate self-labeled and deflate other-labeled selections regardless of actual source.** LLM judges inflate scores for self-labeled selections and deflate those for other-labeled ones regardless of the selection's actual source.
 - **Authorship attribution is a distinct driver of evaluation bias.** The authors make two contributions: authorship attribution is a distinct driver of evaluation bias, and ground-truth-free tasks can serve as controlled instruments for studying LLM judge behavior.
 - **Ground-truth-free tasks work as controlled instruments.** Ground-truth-free tasks can serve as controlled instruments for studying LLM judge behavior, since the constraints carry no stylistic fingerprint yet retain a recoverable model-specific signature.
+
+## Entities mentioned
+
+- [[Entities/Concept/authorship-attribution|authorship attribution]] (Concept)
+- [[Entities/Concept/blind-evaluation|Blind evaluation]] (Concept)
+- [[Entities/Concept/ground-truth-free-tasks|ground-truth-free tasks]] (Concept)
+- [[Entities/Concept/model-specific-signature|model-specific signature]] (Concept)
+- [[Entities/Concept/self-preference|Self-preference]] (Concept)
+- [[Entities/Paper/self--and-other-labels-induce-bidirectional-bias-in-llm-judges|Self- and Other-Labels Induce Bidirectional Bias in LLM Judges]] (Paper)

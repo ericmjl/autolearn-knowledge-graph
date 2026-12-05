@@ -2,6 +2,8 @@
 title: "Magentic-One"
 ---
 
+Magentic-One is an LLM-based multi-agent system studied for failure attribution, with step-level accuracy of 8% early, 19% mid, and 52% late.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

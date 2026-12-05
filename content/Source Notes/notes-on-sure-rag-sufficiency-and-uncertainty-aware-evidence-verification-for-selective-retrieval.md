@@ -25,3 +25,14 @@ SURE-RAG treats evidence sufficiency in retrieval-augmented generation as a set-
 - **Artifact robustness requires explicit shortcut and no-oracle checks.** SciFact pilot showed shortcut baselines (evidence-only, length-only, overlap-only) matching or exceeding models (artifact ratios up to 1.4052); on HotpotQA-RAG v3 the strongest shortcut baseline reaches only 0.6816 artifact ratio, and dropping construction-derived retrieval scores (0.8370) or replacing with BM25 scores (0.8347) stays far above pooling.
 - **Controlled sufficiency verification is distinct from natural hallucination detection.** On HaluBench binary safe/unsafe detection the ranking reverses (SURE-RAG 0.3343 vs GPT-4o 0.7389 unsafe-F1, best pooling baseline 0.4863), with asymmetric error overlap (291 cases GPT-4o-only vs 113 SURE-RAG-only).
 - **Counterfactual evidence swaps are nearly fail-proof.** P(Supported) is higher for full evidence than degraded evidence under the same question and answer: success is 1.0 for partial, hard-insufficient, and irrelevant comparisons and 0.9679 for refuting comparisons.
+
+## Entities mentioned
+
+- [[Entities/Method/deberta-mean-pooling|DeBERTa mean-pooling]] (Method)
+- [[Entities/Method/sure-rag|SURE-RAG]] (Method)
+- [[Entities/Tool/gpt-4o|GPT-4o]] (Tool)
+- [[Entities/Dataset/halubench|HaluBench]] (Dataset)
+- [[Entities/Dataset/hotpotqa-rag-v3|HotpotQA-RAG v3]] (Dataset)
+- [[Entities/Metric/macro-f1|macro-F1]] (Metric)
+- [[Entities/Metric/risk-30|Risk@30]] (Metric)
+- [[Entities/Metric/unsafe-f1|unsafe-F1]] (Metric)

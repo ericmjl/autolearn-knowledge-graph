@@ -2,6 +2,8 @@
 title: "BoN"
 ---
 
+BoN is a parallel sampling algorithm for LLM agents.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

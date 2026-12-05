@@ -2,6 +2,8 @@
 title: "maximal control"
 ---
 
+Maximal control is the approach of applying strong admission checks broadly, rather than giving proportional control that reserves strong checks for critical transitions.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -22,3 +22,12 @@ Wataoka, Takahashi, and Ri introduce a quantitative metric for self-preference b
 - **LLMs score low-perplexity outputs higher than human evaluators, even for non-self-generated outputs.** LLMs assign significantly higher evaluations to outputs with lower perplexity than human evaluators, regardless of whether the outputs were self-generated.
 - **A quantitative metric for self-preference bias is needed.** Despite the importance of the issue, there is a lack of established methods to measure the self-preference bias quantitatively, and its underlying causes are poorly understood; the paper introduces a novel quantitative metric to measure it.
 - **Self-preference bias promotes intrinsic styles and policies.** The self-preference bias in LLMs has posed significant risks, including promoting specific styles or policies intrinsic to the LLMs.
+
+## Entities mentioned
+
+- [[Entities/Concept/output-familiarity|output familiarity]] (Concept)
+- [[Entities/Concept/self-preference-bias|Self-Preference Bias]] (Concept)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Tool/gpt-4|GPT-4]] (Tool)
+- [[Entities/Metric/perplexity|Perplexity]] (Metric)
+- [[Entities/Paper/self-preference-bias-in-llm-as-a-judge|Self-Preference Bias in LLM-as-a-Judge]] (Paper)

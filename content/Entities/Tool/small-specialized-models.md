@@ -2,6 +2,8 @@
 title: "small specialized models"
 ---
 
+Small specialized models are locally hosted models fine-tuned for specific guardrail functions, executed in parallel with in-memory vector search instead of large general-purpose LLMs to reduce latency and inference cost.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

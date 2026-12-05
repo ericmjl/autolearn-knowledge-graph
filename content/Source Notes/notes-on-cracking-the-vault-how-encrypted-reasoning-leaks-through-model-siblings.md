@@ -25,3 +25,17 @@ The article audits how frontier LLMs hand encrypted reasoning blocks to clients 
 - **Output-level safety review measures the wrong artifact.** Decoded traces expose a safe-answer/unsafe-reasoning split: the visible answer can pass filters while the hidden trace carries the harmful detailed reasoning.
 - **A four-token prefix can shift open-weight models into frontier-style reasoning.** Prefilling Kimi-K3 and GLM-5.2 with 4 tokens of frontier reasoning collapses reasoning length (Kimi-K3 from 5.7k to 2.5k tokens), lifts STEM Best-of-k overlap by 0.15, and is detected by classifiers with AUC 0.94 (GLM-5.2) and 0.93 (Kimi-K3).
 - **Mitigations are ordered from cheap to robust.** Bind AEAD associated data to user_id and session_id to close tier 2, reject foreign-model envelopes at the gateway to close tier 3, Merkle-chain session blocks for ordinality and integrity to close tier 1, and move to stateful server-side storage to eliminate the client-side asset entirely.
+
+## Entities mentioned
+
+- [[Entities/Concept/aead-envelopes|AEAD envelopes]] (Concept)
+- [[Entities/Concept/global-key|global key]] (Concept)
+- [[Entities/Concept/portable-reasoning|portable reasoning]] (Concept)
+- [[Entities/Method/extraction-protocol|extraction protocol]] (Method)
+- [[Entities/Method/fuzzy-decoding|fuzzy decoding]] (Method)
+- [[Entities/Tool/glm-5.2|GLM 5.2]] (Tool)
+- [[Entities/Tool/kimi-k3|Kimi K3]] (Tool)
+- [[Entities/Dataset/codeforces-problems|Codeforces problems]] (Dataset)
+- [[Entities/Metric/auroc|AUROC]] (Metric)
+- [[Entities/Metric/best-of-k-overlap|Best-of-k overlap]] (Metric)
+- [[Entities/Paper/cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings|Cracking the Vault: How Encrypted Reasoning Leaks Through Model Siblings]] (Paper)

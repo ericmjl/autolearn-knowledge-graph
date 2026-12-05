@@ -1210,6 +1210,13 @@
   "publication": "arXiv",
   "date": "2026-05-04"
  },
+ "monitoring-judge-drift": {
+  "title": "Monitoring Judge Drift",
+  "url": "https://www.shipwithjev.com/blog/judge-drift-monitoring",
+  "authors": "",
+  "publication": "Shipwithjev",
+  "date": "2026-09-30"
+ },
  "more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test": {
   "title": "More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs",
   "url": "https://arxiv.org/html/2611.17610v1",

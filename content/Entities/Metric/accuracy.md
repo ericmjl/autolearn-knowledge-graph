@@ -5,7 +5,7 @@ title: "accuracy"
 Accuracy is a measure used to score how well a model, judge, or configuration performs, reported as a percentage.
 
 **Type:** Metric  
-**Mentioned in:** 26 notes
+**Mentioned in:** 27 notes
 
 ## Notes that mention it
 
@@ -35,6 +35,7 @@ Accuracy is a measure used to score how well a model, judge, or configuration pe
 - [[Source Notes/notes-on-paper-page-trace-a-unified-rollout-budget-allocation-framework-for-efficient-agentic|Notes on: Paper page - TRACE: A Unified Rollout Budget Allocation Framework for Efficient Agentic Reinforcement Learning]] — "TRACE improves accuracy at equal sampling cost"
 - [[Source Notes/notes-on-paper-page-ventor-qtest-threat-model-driven-verification-of-vendor-hosted-llm-apis|Notes on: Paper page - Ventor-QTest: Threat-Model-Driven Verification of Vendor-Hosted LLM APIs]] — "GPQA-Diamond accuracy"
 - [[Source Notes/notes-on-seeing-the-whole-elephant-a-benchmark-for-failure-attribution-in-llm-based-multi-agent|Notes on: Seeing the Whole Elephant: A Benchmark for Failure Attribution in LLM-based Multi-Agent Systems]] — "Full traces improve attribution accuracy by 22% at the agent level and 76% at the step level over output-only traces"
+- [[Source Notes/notes-on-task-specific-llm-evals-that-do-don-t-work|Notes on: Task-Specific LLM Evals that Do & Don't Work]] — "Accuracy should be separated into recall and precision at minimum"
 
 ## Relations
 

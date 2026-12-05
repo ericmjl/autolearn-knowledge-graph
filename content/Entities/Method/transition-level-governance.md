@@ -2,7 +2,7 @@
 title: "Transition-level governance"
 ---
 
-Transition-level governance is a control approach that governs transitions rather than only final outputs, cutting internal exposure and recording audit events while staying admissible in offline policy search.
+Transition-level governance is a control approach that checks transitions rather than only final outputs, cutting internal exposure and recording audit events.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

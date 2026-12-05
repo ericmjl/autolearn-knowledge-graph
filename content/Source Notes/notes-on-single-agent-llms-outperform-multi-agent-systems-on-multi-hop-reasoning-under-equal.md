@@ -25,3 +25,14 @@ This paper revisits single-agent (SAS) versus multi-agent (MAS) LLM systems unde
 - **Sequential MAS over-explores and fails at extraction; SAS anchors tightly and under-explores.** Sequential MAS writes longer thoughts and canvasses 2x more entities than SAS, surfacing the gold in 41.7% (Gemini) and 56.7% (Qwen3) of thoughts, while SAS keeps tighter lexical overlap with the question; both sides show extraction failures in final answers.
 - **Budget has diminishing returns past ~1-2k thinking tokens.** Performance improves with budget then flattens; the 1000/2000 thinking-token average is already close to the 5000/10000 average, with models saturating or over-exploring at high budgets.
 - **Information-theoretically, MAS cannot exceed SAS on a fixed budget, but can win under degraded context.** By the Data Processing Inequality, messages passed between agents discard information relative to full context, so SAS is information-efficient under perfect utilization; when effective context degrades, structured MAS pipelines with filtering and decomposition can become competitive.
+
+## Entities mentioned
+
+- [[Entities/Concept/data-processing-inequality|Data Processing Inequality]] (Concept)
+- [[Entities/Concept/mas|MAS]] (Concept)
+- [[Entities/Concept/sas|SAS]] (Concept)
+- [[Entities/Method/sequential|Sequential]] (Method)
+- [[Entities/Tool/gemini-2.5|Gemini 2.5]] (Tool)
+- [[Entities/Tool/qwen3|Qwen3]] (Tool)
+- [[Entities/Dataset/frames|FRAMES]] (Dataset)
+- [[Entities/Dataset/musique|MuSiQue]] (Dataset)

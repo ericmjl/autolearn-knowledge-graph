@@ -2,7 +2,7 @@
 title: "goal misgeneralisation"
 ---
 
-Goal misgeneralisation is a failure mode where the learned behavior is wrong for the intended goal, distinct from a thin prompt and related to the gap between the literal objective and the intended goal.
+Goal misgeneralisation is a failure mode in which the learned behavior is wrong, not just the phrasing, so rewriting the prompt does not fix it.
 
 **Type:** Concept  
 **Also called:** Goal misgeneralization, goal misgeneralization  

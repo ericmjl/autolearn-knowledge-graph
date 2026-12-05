@@ -2,6 +2,8 @@
 title: "full execution observability"
 ---
 
+Full execution observability is the condition of recording a system's full execution rather than only output-only traces.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

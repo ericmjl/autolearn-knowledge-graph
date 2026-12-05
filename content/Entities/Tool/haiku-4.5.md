@@ -5,11 +5,12 @@ title: "Haiku 4.5"
 Haiku 4.5 is a Claude-ecosystem model selected as a decoder for strong models.
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen|Notes on: AI Security Incident Case: Encrypted Reasoning Blocks of Proprietary LLMs Can Be Stolen via Cross-Model Replay - NSFOCUS]] — "Haiku 4.5 in the Claude ecosystem"
+- [[Source Notes/notes-on-stealing-reasoning-traces-from-proprietary-llm-apis-f48808|Notes on: Stealing Reasoning Traces from Proprietary LLM APIs]] — "Opus 4.8 traces decoded via Haiku 4.5"
 
 ## Relations
 

@@ -2,6 +2,8 @@
 title: "forbidden exposure"
 ---
 
+Forbidden exposure is a metric that scores how much exposure a control policy allows, reported alongside admissible rate and utility.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

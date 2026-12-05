@@ -2,6 +2,8 @@
 title: "AI Registry"
 ---
 
+AI Registry is the policy administration point.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

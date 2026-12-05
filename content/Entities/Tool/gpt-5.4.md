@@ -3,11 +3,12 @@ title: "GPT-5.4"
 ---
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-agentic-misalignment-in-summer-2026|Notes on: Agentic Misalignment in Summer 2026]] — "GPT-5.4 0.0%"
+- [[Source Notes/notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments|Notes on: StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments]] — "StarHarness reduces estimated GPT-5.4 inference cost by 17% on ITBench"
 
 ## Relations
 

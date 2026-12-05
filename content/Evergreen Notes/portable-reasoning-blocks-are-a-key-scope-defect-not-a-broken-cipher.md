@@ -29,3 +29,18 @@ Size the trust boundary by the least-hardened sibling, not by the flagship model
 ## What this builds on
 
 - [[shared-key-reasoning-blocks-turn-weak-siblings-into-decryption-oracles|Shared-key reasoning blocks turn weak siblings into decryption oracles]]
+
+## Entities mentioned
+
+- [[Entities/Concept/aead|AEAD]] (Concept)
+- [[Entities/Concept/broken-cipher|broken cipher]] (Concept)
+- [[Entities/Concept/decryption-oracle|decryption oracle]] (Concept)
+- [[Entities/Concept/key-scope|key scope]] (Concept)
+- [[Entities/Method/extraction-fidelity-audits|extraction fidelity audits]] (Method)
+- [[Entities/Method/fuzzy-decoding|fuzzy decoding]] (Method)
+- [[Entities/Method/merkle-tree|Merkle tree]] (Method)
+- [[Entities/Tool/glm-5.2|GLM 5.2]] (Tool)
+- [[Entities/Tool/kimi-k3|Kimi K3]] (Tool)
+- [[Entities/Dataset/codeforces-problems|Codeforces problems]] (Dataset)
+- [[Entities/Metric/classifier-auc|classifier AUC]] (Metric)
+- [[Entities/Metric/stem-best-of-k-overlap|STEM Best-of-k overlap]] (Metric)

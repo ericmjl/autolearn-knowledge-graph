@@ -24,3 +24,17 @@ The paper evaluates gradient-guided dual-document (sleeper-trigger) poisoning at
 - **Corpus composition drives attack and detection dynamics.** Security Stack Exchange (technical) enables 66.7% stealth but only 11.1% overall success (low co-retrieval), while FEVER Wikipedia (general) achieves 100% co-retrieval but 0% stealth and perfect detection; detection difficulty varies 13-62x between corpora.
 - **QPD behavioral monitoring is the most robust detection signal.** Query pattern differential (sensitive vs benign query retrieval asymmetry) shows the smallest corpus gap (3.7x) vs 13-62x for static methods; at 0.01% FPR it generates under 10 alerts/day on both corpora.
 - **Attacks do not transfer across corpora.** Naive attacks optimized for general security corpora achieved 0% retrieval on a 156,777-document network security vendor corpus, while adaptive attacks using the target embedding model achieved 100% retrieval with #1-2 ranking.
+
+## Entities mentioned
+
+- [[Entities/Concept/static-methods|static methods]] (Concept)
+- [[Entities/Method/gradient-guided-dual-document-poisoning-attacks|gradient-guided dual-document (sleeper-trigger) poisoning attacks]] (Method)
+- [[Entities/Method/naive-attacks|Naive attacks]] (Method)
+- [[Entities/Method/pure-vector-retrieval|pure vector retrieval]] (Method)
+- [[Entities/Method/query-pattern-differential|Query pattern differential]] (Method)
+- [[Entities/Tool/gpt-5.3|GPT-5.3]] (Tool)
+- [[Entities/Dataset/fever-wikipedia|FEVER Wikipedia]] (Dataset)
+- [[Entities/Dataset/network-security-vendor-corpus|network security vendor corpus]] (Dataset)
+- [[Entities/Dataset/security-stack-exchange|Security Stack Exchange]] (Dataset)
+- [[Entities/Metric/attack-success|attack success]] (Metric)
+- [[Entities/Paper/semantic-chameleon|Semantic Chameleon]] (Paper)

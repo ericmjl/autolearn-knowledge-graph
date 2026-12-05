@@ -2,6 +2,8 @@
 title: "GAIA"
 ---
 
+GAIA is a dataset with a 165-sample validation set used to evaluate test-time scaling inside language agents.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

@@ -25,3 +25,16 @@ According to this source, prolonged delegation of coding work to AI agents erode
 - **How the developer uses the agent matters more than whether they use it.** High-scoring developers used AI as a thinking partner, asking 'why does this approach work?' before writing the code themselves; low-scoring developers used it as a code dispenser, accepting the output and moving on. Ask-conceptual-questions then code independently and request-explanations-alongside-code preserve learning, while full delegation and iterative AI debugging without reasoning erode it progressively.
 - **Developers cannot self-diagnose capability loss.** The perception gap compounds the problem: developers cannot self-diagnose capability loss. Developers need independent reasoning skills that are exactly the skills atrophy degrades.
 - **Mitigations exist but require sustained discipline.** Dual-mode competency (code without AI assistance periodically, like pilots flying manual approaches), explain-then-code (ask the agent to explain the approach before requesting implementation), deliberate practice blocks (code from scratch in delegated domains), and review-as-skill-exercise (predict what the code does and verify edge cases before accepting it). Persistent difficulty signals atrophy. These require sustained discipline, not one-time fixes.
+
+## Entities mentioned
+
+- [[Entities/Concept/cognitive-offloading|cognitive offloading]] (Concept)
+- [[Entities/Concept/full-delegation|full delegation]] (Concept)
+- [[Entities/Concept/skill-atrophy|skill atrophy]] (Concept)
+- [[Entities/Concept/temporary-cognitive-fatigue|temporary cognitive fatigue]] (Concept)
+- [[Entities/Method/code-dispenser-patterns|code-dispenser patterns]] (Method)
+- [[Entities/Method/explain-then-code|explain-then-code]] (Method)
+- [[Entities/Method/thinking-partner-patterns|thinking-partner patterns]] (Method)
+- [[Entities/Tool/ai-agents|AI agents]] (Tool)
+- [[Entities/Metric/comprehension-gap|comprehension gap]] (Metric)
+- [[Entities/Paper/anthropic-study|Anthropic study]] (Paper)

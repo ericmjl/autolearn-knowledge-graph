@@ -2,6 +2,8 @@
 title: "Utility"
 ---
 
+Utility is the measure of performance preserved by governance; balanced transition-level governance preserves 0.980 utility.
+
 **Type:** Metric  
 **Mentioned in:** 2 notes
 

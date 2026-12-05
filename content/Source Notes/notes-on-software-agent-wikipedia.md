@@ -25,3 +25,15 @@ The source defines a software agent as a program that acts for a user or another
 - **Security agents intercept and act on content.** DLP, EDR, and CASB agents examine user operations, endpoint activity, or cloud-application traffic and can allow, alert, or block.
 - **Bots should be transparent and respectful.** Bots should identify themselves in the user-agent HTTP header, validate source IP, respect robots.txt, and avoid excessive aggression or ignore crawl-delay instructions.
 - **Agents carry organizational and cultural risks.** They can raise work contentment and self-controlled work, but also trust affliction, skills erosion, privacy attrition, and social detachment.
+
+## Entities mentioned
+
+- [[Entities/Concept/autonomous-agents|Autonomous agents]] (Concept)
+- [[Entities/Concept/bots|Bots]] (Concept)
+- [[Entities/Concept/organizational-and-cultural-risks|organizational and cultural risks]] (Concept)
+- [[Entities/Concept/security-function|security function]] (Concept)
+- [[Entities/Concept/shared-semantics|shared semantics]] (Concept)
+- [[Entities/Concept/skills-erosion|skills erosion]] (Concept)
+- [[Entities/Tool/user-agent-http-header|user-agent HTTP header]] (Tool)
+- [[Entities/Paper/software-agent|Software agent]] (Paper)
+- [[Entities/Person/franklin-graesser|Franklin & Graesser]] (Person)

@@ -2,6 +2,8 @@
 title: "AI Guard SDK"
 ---
 
+AI Guard SDK is a policy enforcement point that invokes AI Guard at critical checkpoints.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

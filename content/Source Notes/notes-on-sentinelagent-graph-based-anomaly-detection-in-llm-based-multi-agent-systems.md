@@ -24,3 +24,15 @@ According to the paper, LLM-based multi-agent systems fail in ways that input/ou
 - **Runtime oversight combines observability, LLM judgment, and tiered alerts.** The Event Monitor collects traces via OpenTelemetry and the Arize Phoenix platform into the interaction graph. The Behavior Analyzer runs IBM Granite Guardian 3.2 and LlamaFirewall checks, then double-checks suspicious paths at stricter thresholds. The Risk Responder emits tiered alerts with root-cause attribution and remediation recommendations.
 - **Behavior models are refined by humans at init and audit time.** Cold start synthesizes expected behavior catalogs from LLM analysis, then security experts review and refine them, adding domain-specific vectors and organization-specific policies. Execution adds periodic human audits that feed dynamic policy updates: new attack patterns, adjusted thresholds, and updated prompts.
 - **Each topology needs different detection reasoning.** Round-robin pipelines show gradual logic drift that evades final-output checks and need intermediate checks. Central orchestrators misclassify and propagate errors even when agents behave per spec. External ledgers let misleading entries poison downstream decisions, requiring temporal and historical reasoning to find delayed failures.
+
+## Entities mentioned
+
+- [[Entities/Concept/dynamic-interaction-graph|dynamic interaction graph]] (Concept)
+- [[Entities/Method/behavior-analyzer|Behavior Analyzer]] (Method)
+- [[Entities/Method/event-monitor|Event Monitor]] (Method)
+- [[Entities/Tool/arize-phoenix|Arize Phoenix]] (Tool)
+- [[Entities/Tool/ibm-granite-guardian-3.2|IBM Granite Guardian 3.2]] (Tool)
+- [[Entities/Tool/llamafirewall|LlamaFirewall]] (Tool)
+- [[Entities/Tool/llm-powered-oversight-agent|LLM-powered oversight agent]] (Tool)
+- [[Entities/Tool/opentelemetry|OpenTelemetry]] (Tool)
+- [[Entities/Paper/sentinelagent|SentinelAgent]] (Paper)

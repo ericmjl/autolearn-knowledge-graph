@@ -2,6 +2,8 @@
 title: "TraceElephant"
 ---
 
+TraceElephant is a failure attribution benchmark for LLM-based multi-agent systems built under full execution observability. It collects annotated failure traces with step-level inputs, outputs, tool invocations, agent configurations and architecture, each with a reproducible environment for replay and counterfactual probing.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "DVTS"
 ---
 
+DVTS is an algorithm that increases exploration space while depending on verify-model signal accuracy.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

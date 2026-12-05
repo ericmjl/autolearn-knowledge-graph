@@ -2,6 +2,8 @@
 title: "explicit intents and constraints"
 ---
 
+Explicit intents and constraints are a control that restricts agents to tightly governed conditions, reducing the ability to act on manipulated instructions at the cost of some flexibility.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

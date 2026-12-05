@@ -2,6 +2,8 @@
 title: "Knowledge Base Poisoning"
 ---
 
+Knowledge base poisoning is a software supply chain attack against retrieval-augmented generation knowledge bases.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Constraint State Governance"
 ---
 
+Constraint State Governance is a method that represents constraints as signed, versioned tokens with identity, scope, predicate, priority, and expiry, checks them against the current signed state digest before critical actions, and records them for audit and learning.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

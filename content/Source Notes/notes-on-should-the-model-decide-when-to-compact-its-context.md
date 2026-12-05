@@ -25,3 +25,17 @@ NVIDIA's NOOA experiments test whether the model, rather than the harness, shoul
 - **Compaction timing and effect are measurable.** The paper defines a compaction call's effect as compression factor c = Tin(rk)/Tin(rk+1) and its timing as budget share tau = u_first/B; a factor of 2x means the context was halved.
 - **Under a context warning at 64K models react differently.** GPT reads the API docs first in 69% of episodes, DeepSeek inspects history first in 46%, and Kimi compacts immediately in 49%. Opus mostly returns an answer.
 - **Compaction invalidates the KV cache after the edit point.** A suffix KV reuse prototype in SGLang with Qwen3.6-27B cut prefill compute by 4-15% per request on MLE-bench Lite, OfficeQA Pro and DeepSWE, with no measurable accuracy change.
+
+## Entities mentioned
+
+- [[Entities/Concept/context-anxiety|context anxiety]] (Concept)
+- [[Entities/Concept/cumulative-input-tokens|cumulative input tokens]] (Concept)
+- [[Entities/Concept/harness-driven-management|harness-driven management]] (Concept)
+- [[Entities/Method/context-api|context API]] (Method)
+- [[Entities/Method/model-driven-management|Model-driven management]] (Method)
+- [[Entities/Tool/gpt-6.1-sol|GPT-6.1 Sol]] (Tool)
+- [[Entities/Tool/kimi|Kimi]] (Tool)
+- [[Entities/Tool/qwen3.8-27b|Qwen3.8-27B]] (Tool)
+- [[Entities/Tool/sglang|SGLang]] (Tool)
+- [[Entities/Dataset/officeqa-pro-v2|OfficeQA Pro v2]] (Dataset)
+- [[Entities/Metric/prefill-compute|prefill compute]] (Metric)

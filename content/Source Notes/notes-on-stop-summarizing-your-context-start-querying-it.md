@@ -25,3 +25,17 @@ According to the source, the default fixes for an agent that forgets (bigger con
 - **Querying makes retrieval more inspectable than summarization.** If a script searches for an error string and returns zero matches, that result is itself information; an early summary that omitted the same string leaves the model unable to tell absence from compression.
 - **Active context management trades up front cost for repeated retrieval cost and moves the failure point.** A summary is paid once; querying is paid repeatedly with latency and tool-call overhead. Active management also assumes the raw material remains reachable and the retrieval step can fail (wrong grep, wrong sub-LLM question, over-trusting a narrow result, poor indexing), so it shifts the main failure point from premature compression to retrieval quality.
 - **Keep raw artifacts addressable and use summaries as maps, not substitutes.** For agents running for hours or days, keep the raw artifact reachable, give the model a way to query it, and treat context as something the agent can return to when the next question becomes clear rather than carry forever.
+
+## Entities mentioned
+
+- [[Entities/Concept/active-management|Active management]] (Concept)
+- [[Entities/Concept/premature-compression|premature compression]] (Concept)
+- [[Entities/Concept/raw-material|raw material]] (Concept)
+- [[Entities/Concept/retrieval-quality|Retrieval quality]] (Concept)
+- [[Entities/Concept/summaries-as-navigation-maps|summaries as navigation maps]] (Concept)
+- [[Entities/Concept/summarization|Summarization]] (Concept)
+- [[Entities/Method/python-scripts|Python scripts]] (Method)
+- [[Entities/Method/querying|Querying]] (Method)
+- [[Entities/Method/recursive-language-models|Recursive Language Models]] (Method)
+- [[Entities/Tool/sub-llms|sub-LLMs]] (Tool)
+- [[Entities/Organization/prime-intellect|Prime Intellect]] (Organization)

@@ -2,6 +2,8 @@
 title: "list-wise verification"
 ---
 
+List-wise verification is a result-merging and verification method that beats scoring and voting across BoN, Beam-Search and Tree-Search settings.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

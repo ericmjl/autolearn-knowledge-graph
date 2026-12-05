@@ -5,7 +5,7 @@ title: "Meta-Harness"
 Meta-Harness is a method that optimizes the full coding harness, giving a proposer a filesystem of source, scores, and execution traces and running online evolution over harness candidates.
 
 **Type:** Method  
-**Mentioned in:** 6 notes
+**Mentioned in:** 7 notes
 
 ## Notes that mention it
 
@@ -15,6 +15,7 @@ Meta-Harness is a method that optimizes the full coding harness, giving a propos
 - [[Source Notes/notes-on-harness-engineering-for-self-improvement|Notes on: Harness Engineering for Self-Improvement]] — "Meta-Harness optimizes harness code, not prompts."
 - [[Source Notes/notes-on-meta-harness-end-to-end-optimization-of-model-harnesses|Notes on: Meta-Harness: End-to-End Optimization of Model Harnesses]] — "Meta-Harness, by Yoonho Lee et al., optimizes the full coding harness"
 - [[Source Notes/notes-on-rrsi-regularized-recursive-self-improvement-of-agent-harnesses|Notes on: RRSI: Regularized Recursive Self-Improvement of Agent Harnesses]] — "Meta-Harness adds only 0.9 OOD and AHE and TTHE finish below the unevolved harness."
+- [[Source Notes/notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments|Notes on: StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments]] — "The authors critique Meta-Harness, which uses held-out sets for text classification and math"
 
 ## Relations
 

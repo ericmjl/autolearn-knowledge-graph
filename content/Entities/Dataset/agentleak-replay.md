@@ -2,6 +2,8 @@
 title: "AgentLeak replay"
 ---
 
+AgentLeak replay is a replay dataset of 4,979 traces used to evaluate output-only filtering, no defense, and transition-level governance such as CSG Lite.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

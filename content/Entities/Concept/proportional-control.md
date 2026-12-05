@@ -2,6 +2,8 @@
 title: "proportional control"
 ---
 
+Proportional control is using strong admission checks for high-risk actions and lighter checks for low-risk local reasoning, rather than maximal control everywhere.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

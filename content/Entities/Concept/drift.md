@@ -2,7 +2,7 @@
 title: "drift"
 ---
 
-Drift is the progressive shift in inputs, relationships, schemas, scores, slices or calibration over time, so a stale baseline or score stops predicting current behavior.
+Drift is the progressive degradation of agent behavior, decision quality, and inter-agent coherence over extended interaction sequences, and the shift of inputs, relationships, schemas, or scores over time.
 
 **Type:** Concept  
 **Mentioned in:** 6 notes

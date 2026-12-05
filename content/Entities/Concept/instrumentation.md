@@ -2,6 +2,8 @@
 title: "instrumentation"
 ---
 
+Instrumentation is reusable recording infrastructure that exposes standard records for proposed actions, semantic effects, active constraint state, delegated authority, admission decisions, and audit roots.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

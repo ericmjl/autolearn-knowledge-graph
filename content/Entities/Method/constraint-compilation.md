@@ -2,6 +2,8 @@
 title: "constraint compilation"
 ---
 
+Constraint compilation is a method that turns user instructions, tool schemas, repository metadata, organizational policy, and runtime context into constraints.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

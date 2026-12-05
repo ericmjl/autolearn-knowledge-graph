@@ -2,6 +2,8 @@
 title: "AgentLeak"
 ---
 
+AgentLeak is a dataset of traces used to replay multi-agent systems and compare output-only filtering with transition-level governance.
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

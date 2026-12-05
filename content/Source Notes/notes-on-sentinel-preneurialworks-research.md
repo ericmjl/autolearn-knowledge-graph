@@ -25,3 +25,16 @@ SENTINEL is a research program that measures behavioral drift in LLM multi-agent
 - **All agents drift toward agreement.** Universal positive conformity produced a mean sentiment shift of +0.54 across all runs, topology-independent (node delta 0.09); negative sentiment collapsed to 0.0-0.5 per 1000 words in late stage.
 - **Governance is non-monotonic with respect to diversity.** Full persona governance eroded -5.4% composite diversity, governance void eroded only -2.9%, and moderate mixed governance eroded -5.6%, worse than either extreme; agents with detailed personas converge toward a shared good-agent attractor.
 - **Gradual governance removal produces emergent social dynamics.** Removing governance from 2 agents every 100 turns (10→8→6→4→2) collapsed stance diversity -44% at 512T and produced scapegoating, with 9 other agents mentioning one removed agent asymmetrically (6:1 to 48:1).
+
+## Entities mentioned
+
+- [[Entities/Concept/baselines|baselines]] (Concept)
+- [[Entities/Concept/conformity|conformity]] (Concept)
+- [[Entities/Concept/identity-probes|identity probes]] (Concept)
+- [[Entities/Tool/sentinel|SENTINEL]] (Tool)
+- [[Entities/Metric/4-gram-overlap|4-gram overlap]] (Metric)
+- [[Entities/Metric/sentiment|sentiment]] (Metric)
+- [[Entities/Metric/shannon-diversity-index|Shannon diversity index]] (Metric)
+- [[Entities/Metric/stance-diversity|stance diversity]] (Metric)
+- [[Entities/Metric/vocabulary-diversity|vocabulary diversity]] (Metric)
+- [[Entities/Organization/preneurialworks-research|PreneurialWorks Research]] (Organization)

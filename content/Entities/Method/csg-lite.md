@@ -2,6 +2,8 @@
 title: "CSG Lite"
 ---
 
+CSG Lite is a minimal replay implementation that checks each observed transition, reducing hidden exposure and recording audit events.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 
