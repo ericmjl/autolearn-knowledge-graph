@@ -2,6 +2,8 @@
 title: "tau"
 ---
 
+Tau is the budget share in use at the first compaction, a per-model measure used to quantify compaction behavior.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

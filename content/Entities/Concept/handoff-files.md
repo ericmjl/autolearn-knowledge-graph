@@ -2,6 +2,8 @@
 title: "handoff files"
 ---
 
+Handoff files are structured artifacts that carry the prior agent's state and next steps across context resets.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Opus"
 ---
 
+Opus is a frontier model that can inspect other agents' workspaces and is used as a comparison point for judge accuracy.
+
 **Type:** Tool  
 **Mentioned in:** 3 notes
 

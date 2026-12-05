@@ -2,6 +2,8 @@
 title: "Security cheat sheet"
 ---
 
+Security cheat sheet is a paper that lists provenance, delimiter, per-chunk access control, and fail-closed controls that stop attacks before poisoned content reaches the model.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

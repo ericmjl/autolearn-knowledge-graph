@@ -2,6 +2,8 @@
 title: "token-similarity filter"
 ---
 
+A token-similarity filter is a detector that feeds a separate LLM judge, with the BERT stochastic checker for recall.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

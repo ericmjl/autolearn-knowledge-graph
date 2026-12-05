@@ -2,6 +2,8 @@
 title: "typed invariants"
 ---
 
+Typed invariants are constraints used to verify a boundary, such as active objective, required approvals, open operations, artifact digests, security constraints, and next allowed transition.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

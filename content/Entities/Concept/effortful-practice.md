@@ -2,6 +2,8 @@
 title: "effortful practice"
 ---
 
+Effortful practice is the practice that builds durable skill, which handing a task to an agent bypasses.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

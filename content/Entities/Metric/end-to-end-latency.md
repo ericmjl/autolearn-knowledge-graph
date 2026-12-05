@@ -2,6 +2,8 @@
 title: "end-to-end latency"
 ---
 
+End-to-end latency is a metric that measures the total time a request takes through a system.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

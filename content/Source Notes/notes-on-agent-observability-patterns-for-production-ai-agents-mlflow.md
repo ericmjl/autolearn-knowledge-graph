@@ -25,3 +25,13 @@ According to MLflow's agent observability article, the unit of behavior for an a
 - **Alert on behavior drift, not only on errors.** Alerts should fire on cost per run, retry rate, tool-selection drift, eval-score drop and policy violations; set thresholds from a baseline week of normal traffic and use p95 latency and p95 cost per task so a few long runs do not hide behind an average.
 - **Plan sampling, redaction and retention before launch.** Keep full traces for errors, policy violations, low eval scores and expensive runs, sample the healthy majority, redact personal data and credentials at capture time, treat trace storage like production data, and match retention to internal or regulatory requirements.
 - **Roll out tracing, metrics, evaluation and alerts in four weeks.** Week one: trace one agent end to end; week two: add cost and latency at p50 and p95 with a baseline; week three: turn on sampled evaluation with two or three judges; week four: add behavioral alerts and a redaction and retention policy, and review the first low-scoring traces.
+
+## Entities mentioned
+
+- [[Entities/Concept/agent-observability|Agent observability]] (Concept)
+- [[Entities/Concept/behavior-drift|behavior drift]] (Concept)
+- [[Entities/Concept/opentelemetry-genai-conventions|OpenTelemetry GenAI conventions]] (Concept)
+- [[Entities/Method/hierarchical-span-tree|hierarchical span tree]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/trace|TRACE]] (Method)
+- [[Entities/Tool/mlflow|MLflow]] (Tool)

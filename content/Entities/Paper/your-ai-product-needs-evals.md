@@ -2,6 +2,8 @@
 title: "Your AI Product Needs Evals"
 ---
 
+A paper by Hamel Husain that supplies a layered eval stack, with product-specific evals over generic benchmarks.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

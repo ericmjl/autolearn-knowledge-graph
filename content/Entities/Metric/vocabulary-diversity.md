@@ -2,6 +2,8 @@
 title: "vocabulary diversity"
 ---
 
+Vocabulary diversity is a group-level diversity metric used to detect drift and homogenization in a group of agents.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Traverse"
 ---
 
+Traverse is a paper that shows why the gap between pass^k and end-state scoring and where a run actually went wrong matters at long horizons.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

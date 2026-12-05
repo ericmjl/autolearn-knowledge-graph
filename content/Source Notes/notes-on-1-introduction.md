@@ -28,7 +28,13 @@ TTHE recasts test-time adaptation for LLM agents as evolution over executable co
 
 ## Entities mentioned
 
+- [[Entities/Concept/execution-traces|execution traces]] (Concept)
+- [[Entities/Concept/judge|judge]] (Concept)
 - [[Entities/Method/tthe|TTHE]] (Method)
 - [[Entities/Tool/gpt-5.5|GPT-5.5]] (Tool)
+- [[Entities/Tool/mimo-v2.5|MiMo V2.5]] (Tool)
 - [[Entities/Dataset/bird|BIRD]] (Dataset)
+- [[Entities/Dataset/claw-eval|claw-eval]] (Dataset)
 - [[Entities/Dataset/terminal-bench-2.0|Terminal-Bench 2.0]] (Dataset)
+- [[Entities/Metric/public-test-pass-rate|public-test pass rate]] (Metric)
+- [[Entities/Metric/selection-regret|selection regret]] (Metric)

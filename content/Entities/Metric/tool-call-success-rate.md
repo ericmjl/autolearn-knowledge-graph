@@ -2,6 +2,8 @@
 title: "tool-call success rate"
 ---
 
+Tool-call success rate is a metric tracked with SPC control charts to catch gradual departure early.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

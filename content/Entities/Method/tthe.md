@@ -2,6 +2,8 @@
 title: "TTHE"
 ---
 
+TTHE is a method that evolves candidate harnesses for LLM agents on unlabeled batches, using trace-guided proposers and a judge that selects on traces and execution-derived proxies.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

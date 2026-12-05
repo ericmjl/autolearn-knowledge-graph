@@ -2,6 +2,8 @@
 title: "trigger-based re-audits"
 ---
 
+Trigger-based re-audits keep judges honest instead of calendar re-checks, as evaluation drift shifts the behavior judges score.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

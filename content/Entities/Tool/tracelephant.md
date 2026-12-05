@@ -2,6 +2,8 @@
 title: "TracElephant"
 ---
 
+TracElephant is a tool that measures agent-level and step-level failure attribution accuracy from traces.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

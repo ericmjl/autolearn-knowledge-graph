@@ -2,6 +2,8 @@
 title: "unit tests"
 ---
 
+Unit tests are fast, scoped checks in a layered eval stack that run on every change.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

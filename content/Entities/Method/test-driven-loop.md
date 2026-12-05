@@ -2,6 +2,8 @@
 title: "test-driven loop"
 ---
 
+A test-driven loop is a technique that catches the failures the agent can see.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

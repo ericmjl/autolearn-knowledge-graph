@@ -2,7 +2,7 @@
 title: "Jensen-Shannon divergence"
 ---
 
-Jensen-Shannon divergence is a metric used to compare distributions, such as clustered embeddings of a stable baseline window of production prompts against the current window.
+Jensen-Shannon divergence is a metric used to compare distributions, such as clustered embeddings of a stable baseline window against the current window.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

@@ -2,6 +2,8 @@
 title: "strategic manual sampling"
 ---
 
+Strategic manual sampling is a technique for catching judge drift by sampling judged outputs, used with component-level trace visibility rather than aggregate quality scores or a launch-time calibration check.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

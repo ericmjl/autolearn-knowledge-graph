@@ -2,6 +2,8 @@
 title: "planner"
 ---
 
+A planner is the part of a three-agent harness that expands a one-line prompt into a high-level product spec for long-running full-stack builds.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

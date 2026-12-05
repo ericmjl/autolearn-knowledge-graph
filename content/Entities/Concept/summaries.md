@@ -2,6 +2,8 @@
 title: "summaries"
 ---
 
+Summaries are useful as maps, but they become brittle when they replace the raw material.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

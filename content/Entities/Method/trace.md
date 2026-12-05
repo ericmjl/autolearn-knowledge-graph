@@ -2,17 +2,18 @@
 title: "TRACE"
 ---
 
-TRACE is a multi-turn budget-allocation method that models each thought-action-observation step as a semantically distinct node and gives continuations to anchors whose descendants are most likely to contain both successes and failures.
+TRACE is a multi-turn budget-allocation method that models each thought-action-observation step as a node and allocates budget to prompt roots and turn-level prefixes.
 
 **Type:** Method  
 **Also called:** traces  
-**Mentioned in:** 3 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/adaptive-width-and-depth-hold-in-multi-turn-agentic-loops|Adaptive width and depth hold in multi-turn agentic loops]] — "TRACE extends the same principle to the multi-turn setting"
 - [[Evergreen Notes/agent-observability-is-a-lifecycle-not-a-dashboard|Agent observability is a lifecycle, not a dashboard]] — "collect four streams instead of one (traces, metrics, logs and evaluations)"
 - [[Evergreen Notes/harness-evolution-pays-off-only-with-a-dense-held-out-oracle|Harness evolution adapts on dense execution traces, gated by held-out oracles]] — "TTHE evolves a population of candidate harnesses on each unlabeled batch, with three proposer roles (conservative repair, exploratory, adversarial) and a judge that selects on traces plus proxies"
+- [[Source Notes/notes-on-agent-observability-patterns-for-production-ai-agents-mlflow|Notes on: Agent Observability Patterns for Production AI Agents \| MLflow]] — "with traces and metrics but no evaluation"
 
 ## Relations
 

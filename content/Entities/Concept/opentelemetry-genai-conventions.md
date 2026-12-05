@@ -3,11 +3,12 @@ title: "OpenTelemetry GenAI conventions"
 ---
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/agent-observability-is-a-lifecycle-not-a-dashboard|Agent observability is a lifecycle, not a dashboard]] — "propagate OpenTelemetry GenAI conventions across every hop"
+- [[Source Notes/notes-on-agent-observability-patterns-for-production-ai-agents-mlflow|Notes on: Agent Observability Patterns for Production AI Agents \| MLflow]] — "propagate OpenTelemetry GenAI conventions so traces cross service boundaries"
 
 ## Relations
 

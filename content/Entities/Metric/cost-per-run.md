@@ -2,6 +2,8 @@
 title: "cost per run"
 ---
 
+Cost per run is a metric used to alert on behavior drift in agent runs.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

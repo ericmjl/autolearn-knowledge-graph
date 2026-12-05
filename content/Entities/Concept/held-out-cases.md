@@ -2,7 +2,7 @@
 title: "Held-out cases"
 ---
 
-Held-out cases are a finite inventory of evaluation examples that are spent on exposure, so an eval harness needs accounting discipline rather than just a split.
+Held-out cases are a finite inventory of evaluation cases; every exposure spends one, so an eval harness needs accounting discipline, not just a split.
 
 **Type:** Concept  
 **Mentioned in:** 1 note

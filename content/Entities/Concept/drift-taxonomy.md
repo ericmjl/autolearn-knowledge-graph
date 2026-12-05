@@ -2,6 +2,8 @@
 title: "drift taxonomy"
 ---
 
+A drift taxonomy is a classification of drift into data, concept, and model; the standard one was built for systems where the model is the thing that changes.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

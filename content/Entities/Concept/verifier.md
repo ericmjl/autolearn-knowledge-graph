@@ -2,6 +2,8 @@
 title: "verifier"
 ---
 
+A verifier is a proxy used to check agent output; agents can converge on passing it while failing held-out tests or the user's intent.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

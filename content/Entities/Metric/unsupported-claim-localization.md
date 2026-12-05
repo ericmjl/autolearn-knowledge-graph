@@ -2,6 +2,8 @@
 title: "Unsupported-claim localization"
 ---
 
+Unsupported-claim localization is a metric that drifts toward a generator's habits when a faithfulness judge is calibrated on that generator's outputs.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

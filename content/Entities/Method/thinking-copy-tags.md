@@ -2,6 +2,8 @@
 title: "thinking-copy tags"
 ---
 
+Thinking-copy tags are used to ask a model to transcribe its reasoning verbatim, often with an assistant-turn prefix.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

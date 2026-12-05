@@ -2,12 +2,15 @@
 title: "Qwen3"
 ---
 
+Qwen3 is a model used in comparisons of capability and safety across model families.
+
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie|A routing audit trail must be re-verified or it reports a lie]] — "On an intra-family Qwen3 ladder IRIS verifies the backend at 0.99 AUROC"
+- [[Source Notes/notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents|Notes on: A Benchmark for Evaluating Outcome-Driven Constraint Violations in Autonomous AI Agents]] — "Qwen3 similarly regressing in 14.5% of cases (11 of 76)"
 
 ## Relations
 

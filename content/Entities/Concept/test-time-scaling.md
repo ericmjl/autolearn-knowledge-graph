@@ -2,6 +2,8 @@
 title: "test-time scaling"
 ---
 
+Test-time scaling is one component of the score gap between a baseline and an evolved harness, alongside overfitting and a residual.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

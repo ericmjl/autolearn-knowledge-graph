@@ -2,7 +2,7 @@
 title: "pass^3"
 ---
 
-pass^3 is a reliability metric used on critical scenarios, with a release gate requiring pass^3 >= 0.7.
+pass^3 is a reliability metric used in release gates, with a threshold of >= 0.7 on critical scenarios.
 
 **Type:** Metric  
 **Mentioned in:** 1 note

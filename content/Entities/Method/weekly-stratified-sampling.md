@@ -2,6 +2,8 @@
 title: "weekly stratified sampling"
 ---
 
+Weekly stratified sampling is a sampling approach with rare-class oversampling, used for scheduled judge re-checks instead of any fixed round size.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -83,6 +83,7 @@
 - [[notes-on-your-users-drift-while-your-model-stands-still-tianpan-co|Your Users Drift While Your Model Stands Still - TianPan.co]]
 - [[notes-on-specification-gaming-the-flip-side-of-ai-ingenuity|Specification gaming: the flip side of AI ingenuity]]
 - [[notes-on-harness-design-for-long-running-apps|Harness design for long-running apps]]
+- [[notes-on-stateful-context-pruning-for-long-horizon-agents|Stateful context pruning for long-horizon agents]]
 
 ## Notes
 
@@ -162,6 +163,7 @@
 - [[re-measure-per-model-harness-fit-when-models-or-the-task-mix-change|Re-measure per-model harness fit when models or the task mix change]]
 - [[specification-gaming-lives-in-the-criteria-not-the-algorithm|Specification gaming lives in the criteria, not the algorithm]]
 - [[escalation-on-a-confidence-threshold-survives-traffic-shift-and-model-swaps|Escalation on a confidence threshold survives traffic shift and model swaps]]
+- [[deferred-compression-must-run-off-the-critical-path|Deferred compression must run off the critical path]]
 
 ## Open questions
 

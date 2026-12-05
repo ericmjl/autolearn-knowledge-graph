@@ -2,6 +2,8 @@
 title: "strict success"
 ---
 
+Strict success is a metric used to score performance on RoboTwin, reported as a percentage.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

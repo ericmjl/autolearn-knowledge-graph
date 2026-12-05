@@ -2,6 +2,8 @@
 title: "human-versus-judge agreement"
 ---
 
+A metric tracked over time in a drift dashboard alongside pass rate and production failure rate.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

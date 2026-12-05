@@ -2,7 +2,7 @@
 title: "Fail-closed behavior"
 ---
 
-Fail-closed behavior is a property in which a retrieval failure returns an error, a lapsed access control check returns nothing, a hash mismatch excludes the document and alerts, and a cache lookup failure regenerates rather than serving a stale response.
+Fail-closed behavior is a property in which failures return errors, nothing, or regenerated results instead of answering from model memory or serving stale data.
 
 **Type:** Concept  
 **Mentioned in:** 1 note

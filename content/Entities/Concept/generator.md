@@ -2,6 +2,8 @@
 title: "generator"
 ---
 
+A generator is the agent in a three-agent harness that implements a high-level product spec one feature at a time.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

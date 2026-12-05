@@ -2,6 +2,8 @@
 title: "static egress IPs"
 ---
 
+Static egress IPs are a network-egress control pattern that provide source identity where downstream firewalls require it, helping close the outbound-call path in unattended sandboxes.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

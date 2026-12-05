@@ -2,14 +2,15 @@
 title: "self-assessment"
 ---
 
-A self-assessment is an agent-reported signal such as a green exit code, not a measurement; it is replaced by an assertion on state the agent did not author.
+A self-assessment is the agent's own completion signal, such as a green exit code, rather than an independent check of the work.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/gates-automate-ending-the-run-but-semantics-need-an-external-check|Gates automate ending the run, but semantics need an external check]] — "A green exit code is a self-assessment, not a measurement; the passing-artifact check replaces it with an assertion on state the agent did not author"
+- [[Source Notes/notes-on-a-green-exit-code-is-not-evidence-that-the-work-happened|Notes on: A green exit code is not evidence that the work happened]] — "is a self-assessment, not an observation"
 
 ## Relations
 

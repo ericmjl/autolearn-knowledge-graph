@@ -2,6 +2,8 @@
 title: "versioned refresh cycle"
 ---
 
+A versioned refresh cycle is a process that freezes a production sampling window, deduplicates and stratifies candidates, re-labels under the current rubric, re-runs a calibration subset, and publishes a new immutable dataset while keeping the old one for longitudinal comparison.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

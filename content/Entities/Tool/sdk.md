@@ -2,6 +2,8 @@
 title: "SDK"
 ---
 
+SDK is a software tool whose automatic compaction supports one continuous session.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

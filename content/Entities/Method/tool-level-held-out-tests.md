@@ -2,6 +2,8 @@
 title: "tool-level held-out tests"
 ---
 
+Tool-level held-out tests are a method for checking tool-selection quality before trusting end-to-end scores: validated tool answers are frozen into replay datasets, sentinels run on each deploy, and degraded live sessions are promoted back into the golden set.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

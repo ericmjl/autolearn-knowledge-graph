@@ -2,6 +2,8 @@
 title: "Who&When benchmark"
 ---
 
+Who&When benchmark is a benchmark of 184 failure cases used to study multi-agent failure attribution.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

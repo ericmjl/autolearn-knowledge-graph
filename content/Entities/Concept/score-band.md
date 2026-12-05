@@ -2,7 +2,7 @@
 title: "Score band"
 ---
 
-A score band is a grouping of scores used to measure error rates; escalation thresholds are set from measured error rates per band on the team's own traffic.
+A score band is a grouping of scores used to measure error rates and set escalation thresholds.
 
 **Type:** Concept  
 **Mentioned in:** 1 note

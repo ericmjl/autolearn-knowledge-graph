@@ -2,7 +2,7 @@
 title: "supersession"
 ---
 
-Supersession is an explicit layer in a memory lifecycle for an LLM wiki, alongside confidence scoring and retention decay.
+Supersession is a wiki memory-lifecycle mechanism where a new claim links and timestamps the old one and marks it stale.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

@@ -2,6 +2,8 @@
 title: "How Asana built a custom LLM evaluation framework for AI Teammates"
 ---
 
+A paper about how Asana built a custom LLM evaluation framework for AI Teammates.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

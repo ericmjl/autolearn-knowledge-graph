@@ -2,6 +2,8 @@
 title: "Traffic"
 ---
 
+Traffic is a per-action data-movement metric reported in KiB/action, used to compare synchronization and dependency-scoping approaches.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

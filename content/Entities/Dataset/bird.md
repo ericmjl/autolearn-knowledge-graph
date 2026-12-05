@@ -2,7 +2,7 @@
 title: "BIRD"
 ---
 
-BIRD is a dataset used to measure mean execution accuracy.
+BIRD is an execution-grounded benchmark used to measure mean execution accuracy, where TTHE reaches 48.7% versus 12.7% for the fixed baseline.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

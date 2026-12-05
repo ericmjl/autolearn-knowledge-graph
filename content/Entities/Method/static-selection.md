@@ -2,6 +2,8 @@
 title: "static selection"
 ---
 
+Static selection is a routing approach that fits concentrated-difficulty workloads, where a full model sweep reveals a knee in the cost-performance curve and static selection mostly solves routing.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

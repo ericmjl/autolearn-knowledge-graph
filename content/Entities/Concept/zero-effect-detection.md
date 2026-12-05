@@ -2,6 +2,8 @@
 title: "zero-effect detection"
 ---
 
+A check that does not share a failure mode with the work and can run fully automated.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

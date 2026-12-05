@@ -2,7 +2,7 @@
 title: "supervision strategy"
 ---
 
-Supervision strategy is the sustained set of interventions used while delegating to agents, such as writing tests or criteria first, pairing, requesting explanations, and alternating manual implementation, that re-engage the cognitive loop and cannot rest on self-trust.
+A supervision strategy is the sustained set of interventions used while delegating to agents, such as writing tests or criteria first, pairing, requesting explanations, and alternating manual implementation.
 
 **Type:** Concept  
 **Mentioned in:** 1 note

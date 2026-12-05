@@ -24,3 +24,12 @@ This source is a survey of LLM-based autonomous agents that argues these agents 
 - **Evaluation strategies are reviewed.** The source delves into evaluation strategies commonly used for LLM-based autonomous agents.
 - **Challenges and future directions are identified.** Based on prior studies, the survey presents several challenges and future directions in the field.
 - **The survey is maintained via a reference repository.** The authors maintain a repository of relevant references to track the field and continuously update the survey.
+
+## Entities mentioned
+
+- [[Entities/Concept/human-level-intelligence|human-level intelligence]] (Concept)
+- [[Entities/Concept/isolated-environments|isolated environments]] (Concept)
+- [[Entities/Concept/llm-based-agents|LLM-based agents]] (Concept)
+- [[Entities/Method/unified-framework|unified framework]] (Method)
+- [[Entities/Paper/survey-on-large-language-model-based-autonomous-agents|A Survey on Large Language Model based Autonomous Agents]] (Paper)
+- [[Entities/Person/wang|Wang]] (Person)

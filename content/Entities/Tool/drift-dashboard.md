@@ -2,7 +2,7 @@
 title: "drift dashboard"
 ---
 
-A drift dashboard is a monitoring view that tracks share of new incidents matched, human-versus-judge agreement over time, and production failure rate for candidates with similar offline scores alongside the pass rate.
+A drift dashboard is a tool that tracks share of new incidents matched, human-versus-judge agreement over time, and production failure rate for candidates with similar offline scores, alongside the pass rate.
 
 **Type:** Tool  
 **Mentioned in:** 1 note

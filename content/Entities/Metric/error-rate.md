@@ -2,7 +2,7 @@
 title: "Error rate"
 ---
 
-Error rate is the measure used to place an escalation cutoff: a representative batch is graded and grouped by band, and the cutoff is set where the error rate climbs.
+Error rate is a metric used to place escalation cutoffs, with the cutoff set where the error rate climbs.
 
 **Type:** Metric  
 **Mentioned in:** 1 note

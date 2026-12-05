@@ -2,6 +2,8 @@
 title: "Standard deviation"
 ---
 
+Standard deviation is a measure used in calibration checks: rerunning the same judgment 2-3 times, a value above 0.5 on a 1-5 scale flags unreliable inputs.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

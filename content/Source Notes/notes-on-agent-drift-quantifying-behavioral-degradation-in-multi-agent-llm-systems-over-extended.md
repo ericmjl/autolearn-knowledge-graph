@@ -22,3 +22,10 @@ The paper introduces agent drift, defined as progressive degradation of agent be
 - **Agents need a composite stability metric, the Agent Stability Index (ASI).** ASI quantifies drift across twelve dimensions, including response consistency, tool usage patterns, reasoning pathway stability, and inter-agent agreement rates.
 - **Unchecked drift lowers task completion accuracy and raises human intervention requirements.** Simulation-based analysis and theoretical modeling demonstrate how unchecked agent drift can lead to substantial reductions in task completion accuracy and increased human intervention requirements.
 - **Three mitigations reduce drift while preserving throughput.** The proposed strategies are episodic memory consolidation, drift-aware routing protocols, and adaptive behavioral anchoring; theoretical analysis suggests these can significantly reduce drift-related errors while maintaining system throughput.
+
+## Entities mentioned
+
+- [[Entities/Concept/coordination-drift|Coordination drift]] (Concept)
+- [[Entities/Concept/semantic-drift|semantic drift]] (Concept)
+- [[Entities/Metric/agent-stability-index|Agent Stability Index]] (Metric)
+- [[Entities/Paper/agent-drift|Agent Drift]] (Paper)

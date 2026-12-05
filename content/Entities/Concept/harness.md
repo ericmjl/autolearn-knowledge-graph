@@ -2,7 +2,7 @@
 title: "harness"
 ---
 
-The harness is the setup around the model that can carry contamination, separate from the prompt itself.
+A harness is the setup around a model; an eval harness must account for finite held-out cases.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

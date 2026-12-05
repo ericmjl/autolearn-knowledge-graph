@@ -2,6 +2,8 @@
 title: "Static training data"
 ---
 
+Static training data is the pre-existing training knowledge an LLM relies on, which retrieval-augmented generation supplements with domain-specific or updated content.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

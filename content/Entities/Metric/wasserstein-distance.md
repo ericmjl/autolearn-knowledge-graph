@@ -2,7 +2,7 @@
 title: "Wasserstein distance"
 ---
 
-Wasserstein distance is a metric used to compare distributions of clustered embeddings, such as a stable baseline window of production prompts against the current window.
+Wasserstein distance is a metric used to compare distributions of clustered embeddings, alongside Jensen-Shannon divergence, between a stable baseline window and the current window.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

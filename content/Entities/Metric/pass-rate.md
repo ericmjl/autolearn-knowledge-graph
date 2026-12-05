@@ -2,7 +2,7 @@
 title: "pass rate"
 ---
 
-Pass rate is a metric used to score performance; it is checked against bars and baselines to detect drops, and average pass rate can hide gaps between models.
+Pass rate is a metric for scoring evaluation outcomes, used in deploy-time gates and to compare how often a model solves a task; averages can hide per-task gaps.
 
 **Type:** Metric  
 **Mentioned in:** 4 notes

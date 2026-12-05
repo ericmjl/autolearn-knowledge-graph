@@ -2,7 +2,7 @@
 title: "staleness"
 ---
 
-Staleness is the drift that makes a golden dataset a poor model of the product; the article lists seven kinds: traffic, system, knowledge, policy, label, saturation and contamination.
+Staleness is drift in traffic, system, knowledge, policy, label, saturation, and contamination that makes a dataset or judge stale.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

@@ -2,6 +2,8 @@
 title: "golden-set evergreen"
 ---
 
+Golden-set evergreen is a method for refreshing an evaluation set by continuously sampling production traces, auto-curating and annotating interesting cases, retiring stale cases, and publishing versioned releases.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

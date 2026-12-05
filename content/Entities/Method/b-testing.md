@@ -2,7 +2,7 @@
 title: "A/B testing"
 ---
 
-A/B testing is a layer of the eval stack, reserved for significant changes, kept as a separate call rather than embedded in one prompt.
+A/B testing is a layer of evaluation reserved for significant changes, used alongside fast unit tests and model/human evals.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

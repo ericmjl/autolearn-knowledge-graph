@@ -2,6 +2,8 @@
 title: "Terminus-2"
 ---
 
+Terminus-2 is a human-designed harness evaluated on Terminal-Bench-2.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

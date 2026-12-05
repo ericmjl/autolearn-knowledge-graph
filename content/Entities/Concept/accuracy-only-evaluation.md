@@ -2,6 +2,8 @@
 title: "accuracy-only evaluation"
 ---
 
+Accuracy-only evaluation is an evaluation approach that misleads, because tasks must be tailored to users' actual work.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

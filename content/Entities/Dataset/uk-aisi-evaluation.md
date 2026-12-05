@@ -2,6 +2,8 @@
 title: "UK AISI evaluation"
 ---
 
+The UK AISI evaluation is an evaluation that grants internet access to an agent.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

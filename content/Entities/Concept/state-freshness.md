@@ -2,6 +2,8 @@
 title: "State freshness"
 ---
 
+State freshness is the freshness of the state an executor holds; it does not by itself authorize an action and can coexist with an obsolete plan derivation.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

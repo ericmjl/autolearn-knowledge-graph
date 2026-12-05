@@ -2,7 +2,7 @@
 title: "skill atrophy"
 ---
 
-Skill atrophy is the erosion of developer capability from AI reliance, with manual coding and debugging skills declining within months.
+Skill atrophy is the decline of manual coding and debugging ability as agents take over, with skills dissipating within months.
 
 **Type:** Concept  
 **Mentioned in:** 1 note

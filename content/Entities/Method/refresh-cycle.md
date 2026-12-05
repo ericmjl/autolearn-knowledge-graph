@@ -2,7 +2,7 @@
 title: "refresh cycle"
 ---
 
-A refresh cycle is a repeatable process for updating a golden dataset: freeze a production sampling window, generate and deduplicate candidates, stratify and re-label them, re-run calibration, and publish a new immutable version while keeping the old one.
+A refresh cycle is a repeatable process that freezes a window, generates candidates, deduplicates, does stratified labeling, re-runs calibration, and publishes a new immutable version.
 
 **Type:** Method  
 **Mentioned in:** 1 note

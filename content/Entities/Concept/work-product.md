@@ -2,6 +2,8 @@
 title: "work product"
 ---
 
+The thing a verification loop must read instead of trusting an unattended agent's green exit code.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

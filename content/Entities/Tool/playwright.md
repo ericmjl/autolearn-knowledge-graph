@@ -2,6 +2,8 @@
 title: "Playwright"
 ---
 
+Playwright is a tool used to drive a running app.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

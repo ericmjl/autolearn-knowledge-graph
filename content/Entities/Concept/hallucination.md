@@ -2,7 +2,7 @@
 title: "hallucination"
 ---
 
-Hallucination is the failure of a model to stick to facts or retrieved context; grounding and interleaved reasoning reduce it but cannot eliminate it or detect uncertainty.
+Hallucination is the failure mode where a model's output is not faithful to its sources; grounding reduces it but cannot eliminate it or detect uncertainty.
 
 **Type:** Concept  
 **Mentioned in:** 4 notes

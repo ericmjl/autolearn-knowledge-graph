@@ -2,6 +2,8 @@
 title: "two-axis structure"
 ---
 
+The two-axis structure is a release-gate view pairing affordability (Mean@k and cost per successful task) with reliability (Pass^k), with the consistency gap as the headline.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

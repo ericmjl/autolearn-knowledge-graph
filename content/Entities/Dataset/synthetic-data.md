@@ -2,6 +2,8 @@
 title: "synthetic data"
 ---
 
+Synthetic data is training data for probes that generalize out of distribution and match medium-sized LLM monitors at roughly six orders of magnitude lower compute.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

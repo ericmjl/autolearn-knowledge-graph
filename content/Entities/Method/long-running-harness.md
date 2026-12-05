@@ -2,6 +2,8 @@
 title: "long-running harness"
 ---
 
+A long-running harness uses context resets with structured handoff files carrying the prior agent's state and next steps to support long tasks when compaction alone is insufficient.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

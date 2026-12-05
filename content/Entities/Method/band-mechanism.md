@@ -2,6 +2,8 @@
 title: "band mechanism"
 ---
 
+The band mechanism is a cheap calibrated decision model that routes only the uncertain band to a frontier judge.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

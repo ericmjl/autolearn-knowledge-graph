@@ -2,6 +2,8 @@
 title: "global cutoff"
 ---
 
+A global cutoff is a single threshold applied across tasks, as opposed to per-task-type thresholds.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

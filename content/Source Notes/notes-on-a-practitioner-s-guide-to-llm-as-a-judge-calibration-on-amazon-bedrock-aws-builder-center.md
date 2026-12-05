@@ -25,3 +25,18 @@ The article bridges LLM-as-a-judge's theoretical promise and its production reli
 - **Kappa thresholds and bias probes gate selection.** Acceptance thresholds are kappa >= 0.70 for substantial agreement and kappa >= 0.80 for strong agreement and production quality gates; a candidate judge failing kappa >= 0.70 is disqualified regardless of reputation, and high kappa alone is insufficient without passing style, position, self-enhancement, and verbosity bias probes.
 - **Budget debiasing is the most effective single mitigation for style bias.** Soumik (2026) demonstrates that providing the judge with an explicit target distribution over the rating scale is the most effective single mitigation for style bias, with statistically significant improvements for Claude-family judges.
 - **Judge selection and metric validation are not one-time activities.** Re-execute the calibration sweep whenever the generator model is updated, the prompt distribution shifts materially, a new judge model is added, or production scores diverge from human assessments on spot-checked items; route a sample of low-scoring live records back into the seed dataset over time.
+
+## Entities mentioned
+
+- [[Entities/Concept/consistency-bias-paradox|consistency-bias paradox]] (Concept)
+- [[Entities/Concept/kappa-deflation|kappa deflation]] (Concept)
+- [[Entities/Concept/position-bias|Position bias]] (Concept)
+- [[Entities/Concept/style-bias|style bias]] (Concept)
+- [[Entities/Method/kappa|kappa]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Tool/amazon-bedrock|Amazon Bedrock]] (Tool)
+- [[Entities/Tool/claude-family-judges|Claude-family judges]] (Tool)
+- [[Entities/Dataset/seed-dataset|seed dataset]] (Dataset)
+- [[Entities/Metric/raw-agreement|Raw agreement]] (Metric)
+- [[Entities/Paper/norman-et-al.|Norman et al.]] (Paper)
+- [[Entities/Paper/soumik|Soumik]] (Paper)

@@ -2,6 +2,8 @@
 title: "WildGuardTest"
 ---
 
+WildGuardTest is a dataset used to measure request-harm F2.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

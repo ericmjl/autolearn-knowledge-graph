@@ -2,6 +2,8 @@
 title: "solo run"
 ---
 
+A solo run is a single-agent run, contrasted with a multi-agent harness.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "binary rubrics"
 ---
 
+Binary rubrics are expected outputs written so that two reviewers grade them the same way.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Opus 4.5"
 ---
 
+Opus 4.5 is a model that largely removed context anxiety on its own, allowing one continuous session with automatic compaction instead of context resets.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

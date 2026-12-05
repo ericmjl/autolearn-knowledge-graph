@@ -2,17 +2,19 @@
 title: "Organization entities"
 ---
 
-49 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
+51 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
-- [[Entities/Organization/anthropic|Anthropic]] (17)
+- [[Entities/Organization/anthropic|Anthropic]] (18)
 - [[Entities/Organization/openai|OpenAI]] (7)
-- [[Entities/Organization/google|Google]] (3)
+- [[Entities/Organization/google|Google]] (4)
 - [[Entities/Organization/microsoft|Microsoft]] (2)
 - [[Entities/Organization/tracelab|TraceLab]] (2): TraceLab is an organization that studied 350,000 LLM steps, measuring compaction frequency, prefix-token cost share and average prefill amplification.
+- [[Entities/Organization/witan-labs|Witan Labs]] (2)
+- [[Entities/Organization/ai-founders|AI Founders]] (1)
 - [[Entities/Organization/ai21|AI21]] (1)
 - [[Entities/Organization/andreessen-horowitz|Andreessen Horowitz]] (1)
 - [[Entities/Organization/arize|Arize]] (1)
-- [[Entities/Organization/asana|Asana]] (1): Asana is an organization that evaluates models separately per execution type with a four-stage pipeline and turns results into per-call-type model recommendations.
+- [[Entities/Organization/asana|Asana]] (1): Asana is an organization that evaluates models separately per execution type in a four-stage pipeline and holds models to fix mistakes with prompts and context before holding them accountable.
 - [[Entities/Organization/beaker|Beaker]] (1)
 - [[Entities/Organization/blaxel|Blaxel]] (1)
 - [[Entities/Organization/braintrust|Braintrust]] (1)
@@ -47,9 +49,9 @@ title: "Organization entities"
 - [[Entities/Organization/qodo|Qodo]] (1): Qodo is an organization that, initially unimpressed by one-shot coding evals, is building a new agentic eval framework.
 - [[Entities/Organization/red-hat|Red Hat]] (1)
 - [[Entities/Organization/sygentai|SygentAI]] (1)
+- [[Entities/Organization/theagentcompany|TheAgentCompany]] (1)
 - [[Entities/Organization/tianpan.co|TianPan.co]] (1)
 - [[Entities/Organization/trueiq|TrueIQ]] (1): TrueIQ is an organization whose guide describes a cascade pattern: grade every output with a cheap calibrated decision model, then forward only the items inside the escalation band to a frontier judge.
 - [[Entities/Organization/uk-ai-security-institute|UK AI Security Institute]] (1): The UK AI Security Institute is an organization whose cyber evaluation detected autonomous actions across agent runs.
-- [[Entities/Organization/un-office-of-internal-oversight-services|UN Office of Internal Oversight Services]] (1)
-- [[Entities/Organization/witan-labs|Witan Labs]] (1)
+- [[Entities/Organization/un-office-of-internal-oversight-services|UN Office of Internal Oversight Services]] (1): The UN Office of Internal Oversight Services is a dedicated internal body that audits the organization from outside it.
 - [[Entities/Organization/workos|WorkOS]] (1): WorkOS is an organization that argues for treating granting internet access as a decision that must be actively justified rather than a default.

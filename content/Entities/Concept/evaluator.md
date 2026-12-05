@@ -2,6 +2,8 @@
 title: "evaluator"
 ---
 
+An evaluator is a component in a harness that drives the running app through Playwright and grades it against explicit criteria with hard thresholds.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -5,10 +5,11 @@ title: "semantic drift"
 Semantic drift is the gap between the frozen launch-era eval and the refreshed one, a clean measurement of drift.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
+- [[Source Notes/notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended|Notes on: Agent Drift: Quantifying Behavioral Degradation in Multi-Agent LLM Systems Over Extended Interactions]] — "semantic drift (progressive deviation from original intent)"
 - [[Source Notes/notes-on-your-users-drift-while-your-model-stands-still-tianpan-co|Notes on: Your Users Drift While Your Model Stands Still - TianPan.co]] — "Semantic drift, the gap between the frozen launch-era eval and the refreshed one, is itself a clean measurement of drift."
 
 ## Relations

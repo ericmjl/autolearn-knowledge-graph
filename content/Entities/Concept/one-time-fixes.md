@@ -2,6 +2,8 @@
 title: "one-time fixes"
 ---
 
+One-time fixes are one-off interventions, as opposed to a supervision strategy sustained over time.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

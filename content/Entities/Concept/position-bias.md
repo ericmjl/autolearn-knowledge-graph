@@ -2,17 +2,18 @@
 title: "Position bias"
 ---
 
-Position bias is a judge bias in pairwise comparisons, exposed when the same response is placed in both positions and a non-tie result appears; it sits at 65-75% of verdicts for GPT-4 at equal quality.
+Position bias is a judge bias in which the verdict depends on a response's position in a pairwise comparison; it is exposed by placing the same response in both positions and demanding a tie.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/ground-truth-free-control-tasks-expose-judge-bias-that-blind-evaluation-hides|Ground-truth-free control tasks expose judge bias that blind evaluation hides]] — "a non-tie result exposes position bias"
+- [[Source Notes/notes-on-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center|Notes on: A Practitioner's Guide to LLM-as-a-Judge Calibration on Amazon Bedrock \| AWS Builder Center]] — "position bias (<=0.04)"
 
 ## Relations
 
-No verified relations yet.
+- contrasts with [[Entities/Concept/style-bias|style bias]] — "style bias coefficients of 0.10-0.76 dwarf position bias (<=0.04)" ([[Source Notes/notes-on-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center|Notes on: A Practitioner's Guide to LLM-as-a-Judge Calibration on Amazon Bedrock \| AWS Builder Center]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

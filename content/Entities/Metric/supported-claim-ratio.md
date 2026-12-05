@@ -2,6 +2,8 @@
 title: "Supported-claim ratio"
 ---
 
+Supported-claim ratio is a faithfulness measure that can drift toward the generator's habits when a judge is calibrated on that generator's outputs.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

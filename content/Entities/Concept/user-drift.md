@@ -2,7 +2,7 @@
 title: "user drift"
 ---
 
-User drift is the change in people's use of an AI product as they adapt within weeks, even when the system stays fixed, which moves the input distribution and ages eval sets.
+User drift is the change in users' behavior over time, even when the system stays fixed, so prompts, evals and benchmarks built on earlier usage stop matching live traffic.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

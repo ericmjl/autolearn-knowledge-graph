@@ -2,6 +2,8 @@
 title: "task-mix shift"
 ---
 
+Task-mix shift is a change in the mix of tasks that triggers re-baselining of judge calibration, rather than a calendar-based update.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

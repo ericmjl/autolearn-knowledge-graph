@@ -24,3 +24,16 @@ A team halved AI inference costs with a pre-sorting classifier that sent easy qu
 - **vLLM Semantic Router v0.3 formalizes escalation as a named loop.** The v0.3 Themis release (June 5, 2026) names the pattern a Confidence loop: try the cheaper candidate, score it, escalate to the next candidate only if the score misses a threshold, with thresholds, failure behavior, and stopping conditions exposed as tunable router policy rather than buried in a team's internal script.
 - **Confidence escalation is model-agnostic while a classifier is not.** A classifier is trained against a specific roster of models and its calibration goes stale silently when either the cheap or frontier tier is swapped, the same way it goes stale under traffic drift; confidence escalation does not care which model produced the candidate answer because every model in the roster generates its own confidence signal per request.
 - **A router that fails loud is the only router you can operate.** The article's prescription is to own the failure mode instead of hiding it behind a classifier that cannot tell you when it is wrong; a router that escalates when it cannot verify is the only kind that is reliable at 3am.
+
+## Entities mentioned
+
+- [[Entities/Concept/classifiers|classifiers]] (Concept)
+- [[Entities/Concept/confidence-loop|Confidence loop]] (Concept)
+- [[Entities/Concept/roster-of-models|roster of models]] (Concept)
+- [[Entities/Concept/traffic-drift|traffic drift]] (Concept)
+- [[Entities/Method/confidence-escalation|confidence escalation]] (Method)
+- [[Entities/Tool/vllm-semantic-router-v0.3|vLLM Semantic Router v0.3]] (Tool)
+- [[Entities/Metric/customer-satisfaction|customer satisfaction]] (Metric)
+- [[Entities/Metric/routing-accuracy|routing accuracy]] (Metric)
+- [[Entities/Metric/satisfaction-chart|satisfaction chart]] (Metric)
+- [[Entities/Organization/ai-founders|AI Founders]] (Organization)

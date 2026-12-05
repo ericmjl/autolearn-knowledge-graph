@@ -29,6 +29,7 @@
 - [[notes-on-warm-sandbox-pool-openhands-docs|Warm Sandbox Pool - OpenHands Docs]]
 - [[notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows|Harness-Bench: Evaluating Agent Harnesses across Models and Realistic Workflows]]
 - [[notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long|Governance Decay: How Context Compaction Silently Erases Safety Constraints in Long-Horizon LLM Agents]]
+- [[notes-on-stateful-context-pruning-for-long-horizon-agents|Stateful context pruning for long-horizon agents]]
 
 ## Notes
 
@@ -55,6 +56,7 @@
 - [[re-measure-per-model-harness-fit-when-models-or-the-task-mix-change|Re-measure per-model harness fit when models or the task mix change]]
 - [[compaction-erases-in-context-constraints-pinning-restores-them|Compaction erases in-context constraints; pinning restores them]]
 - [[in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions|In-window tails keep precision; artifacts carry the commitment across sessions]]
+- [[deferred-compression-must-run-off-the-critical-path|Deferred compression must run off the critical path]]
 
 ## Open questions
 

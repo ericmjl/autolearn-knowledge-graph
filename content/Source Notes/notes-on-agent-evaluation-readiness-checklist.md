@@ -25,3 +25,13 @@ LangChain's checklist for building, running, and shipping agent evals. It walks 
 - **Rule out infrastructure and data pipeline issues before blaming the agent.** The Witan Labs team found a single extraction bug moved their benchmark from 50% to 73%. Timeouts, malformed API responses, and stale caches frequently masquerade as reasoning failures, so check the pipeline first.
 - **Full-turn evals must grade response, trajectory, and state changes, not just say-things.** Check that calendar events actually exist, run the written code, and query the updated rows; an agent that says 'Done!' while the state is wrong still fails.
 - **Calibrated specialized graders and isolated trials replace single noisy scores.** Default to code-based graders for objective checks and LLM-as-judge for subjective ones, prefer binary pass/fail, review ~20+ labeled examples to calibrate judges, and ensure each trial runs in a clean isolated environment with no shared state. Track turns, tokens, latency and cost per task alongside quality, and distinguish task failures from evaluation failures.
+
+## Entities mentioned
+
+- [[Entities/Concept/capability-evals|capability evals]] (Concept)
+- [[Entities/Concept/failure-taxonomy|failure taxonomy]] (Concept)
+- [[Entities/Concept/regression-evals|regression evals]] (Concept)
+- [[Entities/Method/code-based-graders|code-based graders]] (Method)
+- [[Entities/Method/error-analysis|error analysis]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Organization/witan-labs|Witan Labs]] (Organization)

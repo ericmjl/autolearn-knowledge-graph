@@ -2,6 +2,8 @@
 title: "three-agent harness"
 ---
 
+A three-agent harness is a technique for long-running full-stack builds in which a planner expands a one-line prompt into a high-level product spec, a generator implements it one feature at a time, and a separate evaluator drives the running app through Playwright and grades against explicit criteria.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

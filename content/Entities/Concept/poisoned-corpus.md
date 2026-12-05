@@ -2,6 +2,8 @@
 title: "Poisoned corpus"
 ---
 
+A poisoned corpus is poisoned content that citation verification alone cannot defend against; provenance, delimiter, per-chunk access control and fail-closed controls are used to stop it before the model sees it.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

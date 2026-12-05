@@ -2,14 +2,15 @@
 title: "Raw agreement"
 ---
 
-Raw agreement is a measure of agreement used in judge validation; it cannot carry the reliability check, since chance-corrected agreement overstates reliability by 33 to 41 percentage points.
+Raw agreement is a measure used to validate judges, but it overstates chance-corrected discriminative ability by 33-41 percentage points and can pass while a judge scores the wrong thing.
 
 **Type:** Metric  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/judge-validation-is-a-recurring-per-change-gate-not-a-launch-check|Judge validation is a recurring per-change gate plus a drift loop, not a launch check]] — "Raw agreement cannot carry this check either: chance-corrected agreement overstates reliability by 33 to 41 percentage points"
+- [[Source Notes/notes-on-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center|Notes on: A Practitioner's Guide to LLM-as-a-Judge Calibration on Amazon Bedrock \| AWS Builder Center]] — "raw agreement overstates chance-corrected discriminative ability by 33-41 percentage points"
 
 ## Relations
 

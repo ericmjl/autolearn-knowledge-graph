@@ -2,7 +2,7 @@
 title: "cheap primary"
 ---
 
-A cheap primary is the first-line agent in a confidence-routed fallback, handling 70 to 90 percent of cases while only the residual goes to the stronger agent.
+A cheap primary is the first-line model in a confidence-routed fallback that handles 70 to 90 percent of cases, sending only the residual to a stronger agent.
 
 **Type:** Concept  
 **Mentioned in:** 1 note

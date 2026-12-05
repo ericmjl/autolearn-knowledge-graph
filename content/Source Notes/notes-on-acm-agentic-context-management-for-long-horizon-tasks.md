@@ -24,3 +24,17 @@ Agentic tasks accumulate verbose tool outputs and reasoning traces until they ex
 - **Post-training lifts a 9B model past older baselines and approaches models 40x larger.** ACM-Post-Trained improves Qwen3.5-9B by 27% relative on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over ReAct, nearly matching open-source models 40x larger.
 - **ACM reduces peak token usage, extends exploration, and improves consistency.** Effective context management reduces peak token usage by around 20%, increases tool call frequency, extends test-time exploration turns, and narrows the gap between Pass@4 and Pass4, making correct solutions more reliable across independent trials.
 - **Frontier models rarely manage context on their own without training.** GPT-5.5 rarely invokes context management and makes near-zero calls to both manage_context and query_memory; ACM-Post-Trained achieves the highest frequency of management calls and the most search and document-fetch tool calls.
+
+## Entities mentioned
+
+- [[Entities/Method/acm|ACM]] (Method)
+- [[Entities/Method/acm-post-trained|ACM-Post-Trained]] (Method)
+- [[Entities/Method/react|ReAct]] (Method)
+- [[Entities/Method/teacher-guided-dual-constraint-pipeline|teacher-guided dual-constraint pipeline]] (Method)
+- [[Entities/Tool/gpt-5.5|GPT-5.5]] (Tool)
+- [[Entities/Tool/manage_context|manage_context]] (Tool)
+- [[Entities/Tool/query_memory|query_memory]] (Tool)
+- [[Entities/Tool/qwen3.5-4b|Qwen3.5-4B]] (Tool)
+- [[Entities/Dataset/browsecomp-plus|BrowseComp-Plus]] (Dataset)
+- [[Entities/Dataset/deepsearchqa|DeepSearchQA]] (Dataset)
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)

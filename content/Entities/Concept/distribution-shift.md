@@ -2,6 +2,8 @@
 title: "distribution shift"
 ---
 
+Distribution shift is the shift that begins at launch, not at the end of development.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "UN Office of Internal Oversight Services"
 ---
 
+The UN Office of Internal Oversight Services is a dedicated internal body that audits the organization from outside it.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

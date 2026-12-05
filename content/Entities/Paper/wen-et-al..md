@@ -2,6 +2,8 @@
 title: "Wen et al. (2024)"
 ---
 
+Wen et al. (2024) is a paper documenting U-Sophistry, where RLHF improves human approval without correctness.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

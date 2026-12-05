@@ -2,6 +2,8 @@
 title: "unattended agent sandboxes"
 ---
 
+Unattended agent sandboxes are isolated environments for agents that fail without egress controls; if the sandbox can make outbound calls, the agent becomes an exfiltration path.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

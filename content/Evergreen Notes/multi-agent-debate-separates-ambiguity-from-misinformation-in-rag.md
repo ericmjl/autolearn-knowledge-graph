@@ -38,5 +38,13 @@ Rag does not verify the retrieved documents; it only retrieves them. MADAM-RAG a
 
 ## Entities mentioned
 
+- [[Entities/Concept/ambiguity|ambiguity]] (Concept)
+- [[Entities/Concept/conflict-detection-problem|conflict-detection problem]] (Concept)
+- [[Entities/Concept/misinformation|misinformation]] (Concept)
 - [[Entities/Concept/multi-agent-debate|Multi-agent debate]] (Concept)
+- [[Entities/Method/madam-rag|MADAM-RAG]] (Method)
+- [[Entities/Tool/llama3.3-70b-instruct|Llama3.3-70B-Instruct]] (Tool)
+- [[Entities/Dataset/ambigdocs|AmbigDocs]] (Dataset)
+- [[Entities/Dataset/faitheval|FaithEval]] (Dataset)
+- [[Entities/Dataset/ramdocs|RAMDocs]] (Dataset)
 - [[Entities/Metric/exact-match|exact match]] (Metric)

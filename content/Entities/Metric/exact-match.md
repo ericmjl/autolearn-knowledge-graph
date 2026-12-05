@@ -2,8 +2,6 @@
 title: "exact match"
 ---
 
-Exact match is a metric used to score outputs and judge agreement. It can slide even when pass rate stays high, and it overstates chance-corrected judge agreement by 33-41 points.
-
 **Type:** Metric  
 **Mentioned in:** 3 notes
 
@@ -17,5 +15,6 @@ Exact match is a metric used to score outputs and judge agreement. It can slide 
 
 - contrasts with [[Entities/Method/kappa|kappa]] — "the best-performing Gemini 3.1 Pro shows exact match 0.849 versus kappa 0.511" ([[Source Notes/notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models|Notes on: Reliability without Validity: A Systematic, Large-Scale Evaluation of LLM-as-a-Judge Models Across Agreement, Consistency, and Bias]])
 - part of [[Entities/Method/minimum-viable-validation-protocol|Minimum Viable Validation Protocol]] — "The recommended Minimum Viable Validation Protocol: chance-correct, swap positions, replicate, cross-validate, audit the paradox. Before deploying a judge: report Cohen's kappa or Krippendorff's alpha alongside exact match" ([[Source Notes/notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models|Notes on: Reliability without Validity: A Systematic, Large-Scale Evaluation of LLM-as-a-Judge Models Across Agreement, Consistency, and Bias]])
+- measures [[Entities/Tool/llama3.3-70b-instruct|Llama3.3-70B-Instruct]] — "Llama3.3-70B-Instruct alone scores 32.60 exact match" ([[Evergreen Notes/multi-agent-debate-separates-ambiguity-from-misinformation-in-rag|Multi-agent debate separates ambiguity from misinformation in RAG]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

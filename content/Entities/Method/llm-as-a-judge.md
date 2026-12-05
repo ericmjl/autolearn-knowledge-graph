@@ -6,7 +6,7 @@ LLM-as-a-judge is a method that uses an LLM to score or label outputs, claims, o
 
 **Type:** Method  
 **Also called:** LLM judge, LLM judges, LLM-as-judge  
-**Mentioned in:** 15 notes
+**Mentioned in:** 18 notes
 
 ## Notes that mention it
 
@@ -21,6 +21,9 @@ LLM-as-a-judge is a method that uses an LLM to score or label outputs, claims, o
 - [[Evergreen Notes/high-abstention-means-the-holdout-is-not-certifying-the-judge|High abstention means the holdout is not certifying the judge]] — "GAUGE: When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents"
 - [[Evergreen Notes/judges-need-recalibration-when-their-model-prompt-or-product-changes|Judges need recalibration when their model, prompt, or product changes]] — "an LLM judge is a lightweight classifier whose true accuracy depends on the exact combination of prompt, model, and task"
 - [[Evergreen Notes/local-calibration-not-headline-accuracy-gates-sentence-level-grounding-judges|Local calibration, not headline accuracy, gates sentence-level grounding judges]] — "a token-similarity filter feeding a separate LLM judge"
+- [[Source Notes/notes-on-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center|Notes on: A Practitioner's Guide to LLM-as-a-Judge Calibration on Amazon Bedrock \| AWS Builder Center]] — "The article bridges LLM-as-a-judge's theoretical promise and its production reliability"
+- [[Source Notes/notes-on-agent-evaluation-readiness-checklist|Notes on: Agent Evaluation Readiness Checklist]] — "Default to code-based graders for objective checks and LLM-as-judge for subjective ones"
+- [[Source Notes/notes-on-agent-observability-patterns-for-production-ai-agents-mlflow|Notes on: Agent Observability Patterns for Production AI Agents \| MLflow]] — "sample traces for LLM-as-a-judge scoring against narrow written criteria"
 - [[Source Notes/notes-on-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt|Notes on: GitHub - paradime-io/dbt-llm-evals: The warehouse-native LLM evaluation package for dbt™ - monitor AI quality without data egress]] — "It scores outputs with an LLM-as-a-Judge against baseline examples.**"
 - [[Source Notes/notes-on-llm-agent-evals-graders-metrics-and-release-gates|Notes on: LLM Agent Evals: Graders, Metrics, and Release Gates]] — "a calibrated LLM-as-judge"
 - [[Source Notes/notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive|Notes on: Online vs offline evaluation for LLM apps \| HoneyHive]] — "Python evaluators can often run at 100% while LLM judges are sampled"
@@ -33,6 +36,7 @@ LLM-as-a-judge is a method that uses an LLM to score or label outputs, claims, o
 - depends on [[Entities/Tool/token-similarity-filter|token-similarity filter]] — "a token-similarity filter feeding a separate LLM judge" ([[Evergreen Notes/local-calibration-not-headline-accuracy-gates-sentence-level-grounding-judges|Local calibration, not headline accuracy, gates sentence-level grounding judges]])
 - part of [[Entities/Concept/minimal-production-set|minimal production set]] — "the minimal production set for evals on LLM agents: a capability suite for target scenarios, a regression suite built from incidents, trajectory checks at the tool-call level, a calibrated LLM-as-judge" ([[Source Notes/notes-on-llm-agent-evals-graders-metrics-and-release-gates|Notes on: LLM Agent Evals: Graders, Metrics, and Release Gates]])
 - contrasts with [[Entities/Method/code-based-graders|code-based graders]] — "The checklist defaults to code-based graders for objective checks, reserves LLM-as-judge for genuinely subjective assessments" ([[Evergreen Notes/a-public-headline-earns-trust-only-inside-your-own-gated-harness|A public headline earns trust only inside your own gated harness]])
+- contrasts with [[Entities/Method/code-based-graders|code-based graders]] — "Default to code-based graders for objective checks and LLM-as-judge for subjective ones" ([[Source Notes/notes-on-agent-evaluation-readiness-checklist|Notes on: Agent Evaluation Readiness Checklist]])
 - contrasts with [[Entities/Method/python-evaluators|Python evaluators]] — "with Python evaluators at 100% while LLM judges ride the sample, because every LLM evaluation costs model calls" ([[Evergreen Notes/eval-suites-stay-honest-when-production-failures-feed-back-into-them|Eval suites stay honest when production failures feed back into them]])
 - contrasts with [[Entities/Method/python-evaluators|Python evaluators]] — "Python evaluators can often run at 100% while LLM judges are sampled" ([[Source Notes/notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive|Notes on: Online vs offline evaluation for LLM apps \| HoneyHive]])
 - measures [[Entities/Dataset/200-question-held-out-pass|200-question held-out pass]] — "A separate 200-question held-out pass runs the full candidate end-to-end, scored by an LLM-as-judge" ([[Evergreen Notes/held-out-tool-tests-not-end-to-end-scores-prove-tool-selection-quality|Held-out tool tests, not end-to-end scores, prove tool-selection quality]])

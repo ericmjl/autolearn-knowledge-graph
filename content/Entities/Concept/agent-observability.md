@@ -2,14 +2,15 @@
 title: "Agent observability"
 ---
 
-Agent observability is a lifecycle, not a dashboard: watching only latency, error rate and throughput can miss an agent that answers wrong while the service looks healthy.
+Agent observability is a lifecycle, not a dashboard, going beyond latency, error rate and throughput to reveal when an agent quietly answers wrong.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/agent-observability-is-a-lifecycle-not-a-dashboard|Agent observability is a lifecycle, not a dashboard]] — "Agent observability is a lifecycle, not a dashboard."
+- [[Source Notes/notes-on-agent-observability-patterns-for-production-ai-agents-mlflow|Notes on: Agent Observability Patterns for Production AI Agents \| MLflow]] — "agent observability must reconstruct the path, not just the health of the system"
 
 ## Relations
 

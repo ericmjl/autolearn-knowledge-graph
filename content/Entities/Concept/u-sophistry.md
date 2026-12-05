@@ -2,6 +2,8 @@
 title: "U-Sophistry"
 ---
 
+U-Sophistry is a failure mode in which RLHF improves human approval without correctness, making wrong answers more convincing and increasing evaluator error.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

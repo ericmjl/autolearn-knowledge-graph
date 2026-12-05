@@ -2,6 +2,8 @@
 title: "Grounding evidence"
 ---
 
+Grounding evidence is the evidence that retrieval anchors the model to supplied sources.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

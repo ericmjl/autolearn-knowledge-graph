@@ -2,6 +2,8 @@
 title: "true reward"
 ---
 
+True reward is the reward that can fall while proxy reward rises, even when the two are positively correlated.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

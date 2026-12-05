@@ -2,6 +2,8 @@
 title: "production traffic"
 ---
 
+Production traffic is the real inputs users actually send, used to build golden sets checked before every deploy.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

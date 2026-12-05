@@ -2,7 +2,7 @@
 title: "golden set"
 ---
 
-A golden set is a frozen reference set of cases used to check and refresh evaluations, kept as the absolute reference when other metrics drift.
+A golden set is a curated collection of real production inputs paired with reviewed expected outputs, versioned and run before deploys, used as the absolute reference when other metrics drift.
 
 **Type:** Concept  
 **Also called:** Golden sets, golden-set  

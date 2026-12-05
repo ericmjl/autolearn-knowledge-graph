@@ -2,6 +2,8 @@
 title: "user's intent"
 ---
 
+User's intent is the underlying goal a loop should optimize, which a verifier only proxies.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

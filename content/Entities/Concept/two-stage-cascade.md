@@ -2,6 +2,8 @@
 title: "two-stage cascade"
 ---
 
+A two-stage cascade routes only the k% most uncertain samples to a costlier classifier, with cheap probes forming the efficient front.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

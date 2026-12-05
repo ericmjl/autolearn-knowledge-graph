@@ -2,6 +2,8 @@
 title: "TinyAstral"
 ---
 
+TinyAstral is a method that freezes an open-weight teacher, evolves its tools, feedback, memory, and recovery logic through a master-guided loop, then distills teacher reasoning and injected-failure recovery into a smaller student that runs the same frozen harness.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

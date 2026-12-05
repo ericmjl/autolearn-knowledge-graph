@@ -2,7 +2,7 @@
 title: "Jev"
 ---
 
-Jev is a cheap calibrated decision model that scores outputs and routes only uncertain cases to a frontier judge.
+Jev is a cheap calibrated decision model that scores outputs and routes uncertain cases to a frontier judge.
 
 **Type:** Tool  
 **Mentioned in:** 3 notes

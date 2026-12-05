@@ -2,6 +2,8 @@
 title: "wait-until-85% instruction"
 ---
 
+The wait-until-85% instruction is a harness instruction whose effect varies by model; without it, first compaction can occur much earlier in the budget.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

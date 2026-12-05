@@ -2,6 +2,8 @@
 title: "automatic compaction"
 ---
 
+Automatic compaction is the SDK feature used to keep one continuous session, replacing context resets.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

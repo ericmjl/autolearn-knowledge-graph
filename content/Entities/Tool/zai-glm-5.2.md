@@ -2,6 +2,8 @@
 title: "ZAI GLM-5.2"
 ---
 
+A self-hosted open-weights model, quantized as ZAI GLM-5.2, used to recover the per-campaign key from an agent's leaked logs.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

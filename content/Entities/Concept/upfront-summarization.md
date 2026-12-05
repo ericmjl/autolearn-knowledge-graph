@@ -2,6 +2,8 @@
 title: "upfront summarization"
 ---
 
+Upfront summarization is a context-management choice to compress material up front, used only when the horizon is short and the task shape is stable.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

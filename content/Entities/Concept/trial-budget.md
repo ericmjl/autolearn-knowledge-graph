@@ -2,6 +2,8 @@
 title: "trial budget"
 ---
 
+The trial budget is the factor that decides whether a Pass^k estimate is trustworthy.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

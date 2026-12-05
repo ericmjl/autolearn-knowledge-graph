@@ -2,12 +2,15 @@
 title: "customer satisfaction"
 ---
 
+Customer satisfaction is a metric used to score customer-facing systems, reported as improving after a coordination collapse or sliding after a routing change.
+
 **Type:** Metric  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable|High-level trace patterns, not raw transcripts, make multi-agent coordination auditable]] — "with customer satisfaction improving"
+- [[Source Notes/notes-on-ai-router-v-m-srazil-et-na-polovinu-te-ale-bloud-naslepo-ai-founders|Notes on: AI router vám srazil účet na polovinu. Teď ale bloudí naslepo. - AI Founders]] — "customer satisfaction slid"
 
 ## Relations
 

@@ -2,6 +2,8 @@
 title: "trajectory checks"
 ---
 
+Trajectory checks are tool-call-level checks used in evals on LLM agents.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

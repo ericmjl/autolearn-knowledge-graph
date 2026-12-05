@@ -2,6 +2,8 @@
 title: "versioned golden set"
 ---
 
+A versioned golden set is a class-balanced, rationale-annotated benchmark of about 900 human-labeled explanations, refreshed from live traffic, used in a pre-merge CI gate for judge validation.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Context resets with structured handoff files"
 ---
 
+Context resets with structured handoff files are a harness pattern where an agent resets context and carries previous state and next steps in a structured file.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

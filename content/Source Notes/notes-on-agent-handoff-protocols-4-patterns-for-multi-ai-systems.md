@@ -25,3 +25,9 @@ According to the source, agent handoff protocols, the layer that transfers contr
 - **Bounded retries, hard timeouts, and state machines prevent cascade and deadlock.** Hard timeouts of 30 seconds per handoff with bounded retry and exponential backoff, plus explicit state machines defining allowed transitions, prevent timeout cascades and circular routing. A workflow requiring 10 handoffs adds 1-5 seconds of pure coordination overhead before accounting for actual processing time; without bounded retry, a single misconfigured handoff can bring down an entire orchestration pipeline.
 - **Structured logging at every transition is the minimum observability.** Log the complete handoff payload — context size, serialization type, source agent, destination agent, timestamp, and outcome — at every transition, and layer distributed tracing (Datadog, New Relic, Jaeger) to correlate events across boundaries. Without this audit trail, human-in-the-loop oversight and root cause analysis are nearly impossible.
 - **No cross-framework serialization standard exists yet.** An agent built in CrewAI cannot directly hand off to a LangGraph agent without custom serialization adapters; porting a workflow requires completely rewriting handoff logic. Google's A2A protocol (JSON-RPC 2.0 over HTTPS, Agent Cards, 50+ partners) is the strongest candidate for the interoperability standard, and interfaces should be designed as abstraction layers to make framework migration cheap. MCP and A2A are complementary: MCP standardizes how LLMs access tools, A2A standardizes how agents discover and communicate with each other.
+
+## Entities mentioned
+
+- [[Entities/Tool/langgraph|LangGraph]] (Tool)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Organization/google|Google]] (Organization)

@@ -2,6 +2,8 @@
 title: "code-run evals"
 ---
 
+code-run evals is the first stage of a four-stage pipeline that turns model evaluation results into per-call-type recommendations.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

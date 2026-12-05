@@ -2,7 +2,7 @@
 title: "Frontier judge"
 ---
 
-Frontier judges are judge models that receive the uncertain band; they cannot reliably locate the first mistake and are biased toward over- or under-flagging.
+Frontier judges are evaluation judges for agent runs; they cannot reliably locate the first mistake and are biased toward over- or under-flagging at the detection level.
 
 **Type:** Tool  
 **Also called:** Frontier judges  

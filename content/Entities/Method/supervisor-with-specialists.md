@@ -2,6 +2,8 @@
 title: "supervisor-with-specialists"
 ---
 
+Supervisor-with-specialists is a multi-agent coordination pattern where the supervisor sees specialists as tools rather than peers.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

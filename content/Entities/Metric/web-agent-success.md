@@ -2,6 +2,8 @@
 title: "web-agent success"
 ---
 
+Web-agent success is a metric for web-agent performance, with returns that rise logarithmically as samples increase.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

@@ -35,4 +35,15 @@ Build the selector on the evolution split and treat the held-out oracle as the f
 
 ## Entities mentioned
 
+- [[Entities/Concept/compensation-layer-regulator|compensation-layer regulator]] (Concept)
+- [[Entities/Concept/evolution-split|evolution split]] (Concept)
+- [[Entities/Concept/falsifiable-contract|falsifiable contract]] (Concept)
+- [[Entities/Concept/fidelity-judge|fidelity judge]] (Concept)
 - [[Entities/Concept/held-out-oracle|held-out oracle]] (Concept)
+- [[Entities/Concept/non-regression-gate|non-regression gate]] (Concept)
+- [[Entities/Concept/non-regression-gating|non-regression gating]] (Concept)
+- [[Entities/Method/distillation|distillation]] (Method)
+- [[Entities/Method/regret-guided-gating|regret-guided gating]] (Method)
+- [[Entities/Method/transplants|transplants]] (Method)
+- [[Entities/Tool/gpt-5-mini|GPT-5-mini]] (Tool)
+- [[Entities/Metric/tolerance-band|tolerance band]] (Metric)

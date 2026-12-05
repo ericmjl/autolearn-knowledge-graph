@@ -2,7 +2,7 @@
 title: "Cost per call"
 ---
 
-Cost per call is the per-call cost watched when comparing models on the same frozen set, since a two-percentage-point accuracy gain can mean thirty times the cost.
+Cost per call is a measure watched when comparing models, since a small accuracy gain can mean much higher cost.
 
 **Type:** Metric  
 **Mentioned in:** 1 note

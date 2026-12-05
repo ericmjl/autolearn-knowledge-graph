@@ -2,6 +2,8 @@
 title: "suite replenishment"
 ---
 
+Suite replenishment is the ongoing refresh of a test suite from production logs, with an owner, so the suite does not go stale within a quarter.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

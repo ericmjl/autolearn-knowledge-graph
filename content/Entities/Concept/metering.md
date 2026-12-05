@@ -2,6 +2,8 @@
 title: "metering"
 ---
 
+Metering is the mechanism of controlling holdout access: the dev set gets unlimited looks, while the holdout gets aggregate numbers and case IDs only, one run per release candidate, with every run recorded.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

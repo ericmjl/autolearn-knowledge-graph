@@ -2,6 +2,8 @@
 title: "cost-accuracy optimization"
 ---
 
+Cost-accuracy optimization is a method used alongside held-out evaluation to produce agents that work beyond the benchmark.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

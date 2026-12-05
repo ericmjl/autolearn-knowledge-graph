@@ -2,6 +2,8 @@
 title: "visible-pass/hidden-fail amplification"
 ---
 
+Visible-pass/hidden-fail amplification is a metric for injected cells that pass visibly while failing hidden, used to compare review and loop configurations.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

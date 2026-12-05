@@ -2,7 +2,7 @@
 title: "held-out evaluation"
 ---
 
-Held-out evaluation is the deployment-gating tier kept inaccessible while layered in-loop checks guide search; it tells you the harness improved.
+Held-out evaluation is the held-out tier of checks that tells whether a harness improved and gates deployment, kept inaccessible while layered in-loop checks guide search.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

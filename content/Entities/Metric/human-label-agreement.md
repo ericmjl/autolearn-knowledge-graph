@@ -2,7 +2,7 @@
 title: "human-label agreement"
 ---
 
-Human-label agreement is a calibration-gate metric requiring agreement above roughly 0.80, re-checked after every model upgrade.
+A metric used in calibration screening, with a gate above roughly 0.80, re-checked after every model upgrade.
 
 **Type:** Metric  
 **Mentioned in:** 1 note

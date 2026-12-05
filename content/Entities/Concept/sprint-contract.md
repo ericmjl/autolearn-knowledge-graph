@@ -2,6 +2,8 @@
 title: "sprint contract"
 ---
 
+A sprint contract is the agreement the generator and evaluator make before a sprint about what done looks like, including implementation details and how success will be verified.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

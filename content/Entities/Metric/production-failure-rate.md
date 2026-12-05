@@ -2,6 +2,8 @@
 title: "production failure rate"
 ---
 
+Production failure rate is a drift-dashboard measure for candidates with similar offline scores, tracked alongside the pass rate.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

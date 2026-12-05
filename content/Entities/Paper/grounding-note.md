@@ -2,6 +2,8 @@
 title: "Grounding note"
 ---
 
+A grounding note is a paper describing per-failure-mode scoring that shows what broke after a response is generated.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "tuned judge"
 ---
 
+A tuned judge is a judge serving both the quality gate and the revision-loop critic.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

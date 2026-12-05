@@ -2,7 +2,7 @@
 title: "calibration gate"
 ---
 
-A calibration gate is the screening that checks discriminability, self-preference and human-label agreement above roughly 0.80, re-checked after every model upgrade.
+A calibration gate is a screening step that checks discriminability, self-preference, and human-label agreement above roughly 0.80, re-checked after every model upgrade.
 
 **Type:** Concept  
 **Mentioned in:** 1 note

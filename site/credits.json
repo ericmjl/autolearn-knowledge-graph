@@ -1574,6 +1574,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "stateful-context-pruning-for-long-horizon-agents": {
+  "title": "Stateful context pruning for long-horizon agents",
+  "url": "https://www.knackline.com/reports/stateful-context-pruning-long-horizon-agents",
+  "authors": "",
+  "publication": "Knackline",
+  "date": "2026-09-27"
+ },
  "stealing-openai-reasoning-traces-via-compaction-smuggling-xint-blog-insights-from": {
   "title": "Stealing OpenAI Reasoning Traces via Compaction Smuggling - Xint Blog | Insights from Offensive Security Researchers",
   "url": "https://xint.io/blog/compaction-smuggling-reasoning-traces",

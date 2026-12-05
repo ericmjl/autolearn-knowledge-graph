@@ -2,7 +2,7 @@
 title: "Multi-agent debate"
 ---
 
-Multi-agent debate is a multi-agent discussion pattern in which agents privately form positions from assigned evidence, challenge and revise across a dialogue, and a centralized arbiter synthesizes a final policy from the raw transcript; it can amplify latent hazards unless arbitration anchors on evidence first.
+Multi-agent debate is a mechanism in which agents formulate and revise positions in dialogue so an aggregator or arbiter can collate valid answers and separate legitimate ambiguity from misinformation.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

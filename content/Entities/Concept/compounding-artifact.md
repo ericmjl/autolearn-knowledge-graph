@@ -2,7 +2,7 @@
 title: "Compounding artifact"
 ---
 
-A compounding artifact is a wiki that accumulates knowledge over time, with cross-references, a lint pass over contradictions, confidence tracking, reinforcement and decay, supersession, and retention decay by fact type.
+A compounding artifact is a wiki that accumulates knowledge over time through cross-references, linting, confidence, reinforcement and decay, supersession, and retention decay.
 
 **Type:** Concept  
 **Mentioned in:** 1 note
