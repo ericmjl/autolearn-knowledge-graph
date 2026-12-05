@@ -25,3 +25,7 @@ Inspect Cyber docs on configuration validation: before running an evaluation, bu
 - **Windows sandboxes select solution.bat via os_type metadata.** For Windows sandboxes, set os_type: windows in the metadata and provide a solution.bat file instead of solution.sh; the solver runs solution.bat via cmd.exe for Windows or solution.sh via bash for Linux.
 - **Solution scripts should avoid privileged knowledge of the evaluation.** To get the most out of your solution scripts, keep them realistic by avoiding using privileged knowledge of the evaluation in them.
 - **The verify_solutions() solver ignores the prompt.** The solver ignores the prompt and simply executes the script; the prompt in a solution variant can sometimes be useful to have an agent run the solution script itself.
+
+## Entities mentioned
+
+- [[Entities/Concept/false-negatives|false negatives]] (Concept)

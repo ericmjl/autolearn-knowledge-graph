@@ -2,6 +2,8 @@
 title: "native harness"
 ---
 
+A native harness is a harness compared with a shared harness in harness-optimization evaluation; it is not consistently superior.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "GPT-5"
 ---
 
+GPT-5 is a model used in comparisons of token cost, efficiency, and benchmark scores.
+
 **Type:** Tool  
 **Mentioned in:** 4 notes
 

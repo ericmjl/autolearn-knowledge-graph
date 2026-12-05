@@ -2,7 +2,7 @@
 title: "Jev"
 ---
 
-Jev is a fast, inexpensive decision model used for safety and risk judgments, often as a cheap first-pass judge that escalates uncertain cases to a frontier model.
+Jev is a fast, inexpensive decision model used for binary safety, risk and answer-harm classification, often as a cheap first pass that routes uncertain cases to a stronger judge.
 
 **Type:** Tool  
 **Mentioned in:** 5 notes

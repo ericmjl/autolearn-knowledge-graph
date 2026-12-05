@@ -2,6 +2,8 @@
 title: "Terminal Bench 4.0"
 ---
 
+Terminal Bench 4.0 is a benchmark of tasks.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

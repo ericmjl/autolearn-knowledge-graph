@@ -2,6 +2,8 @@
 title: "test cases"
 ---
 
+Test cases are evaluation cases that layer evaluators, such as Article Match with Completeness or Tool Match with Variable Match and Action Match, to check agent behavior across failure modes.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "interaction-level misalignment"
 ---
 
+Interaction-level misalignment is the misalignment developers experience turn by turn that benchmark trajectories miss.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

@@ -2,6 +2,8 @@
 title: "Swiss cheese"
 ---
 
+Swiss cheese is a metaphor for layering evaluators in effective test cases.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

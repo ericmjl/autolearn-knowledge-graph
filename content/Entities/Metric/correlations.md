@@ -2,6 +2,8 @@
 title: "correlations"
 ---
 
+Correlations are a measure of how well models predict their own token usage; self-prediction correlations reach only weak-to-moderate levels.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

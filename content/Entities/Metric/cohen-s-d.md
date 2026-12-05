@@ -2,8 +2,6 @@
 title: "Cohen's d"
 ---
 
-Cohen's d is a metric used to quantify the size of a score gap, reported alongside percentage differences such as 50% vs 67%.
-
 **Type:** Metric  
 **Mentioned in:** 3 notes
 

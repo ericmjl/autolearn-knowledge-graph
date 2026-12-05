@@ -2,6 +2,8 @@
 title: "precision"
 ---
 
+Precision is a metric used to score how often a flagged or predicted case is correct; it is reported for probes, judges, detectors, and localization, and is traded against recall.
+
 **Type:** Metric  
 **Mentioned in:** 6 notes
 

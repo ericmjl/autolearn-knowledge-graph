@@ -2,7 +2,7 @@
 title: "HarnessOpt-Bench"
 ---
 
-HarnessOpt-Bench is a benchmark for harness optimization that separates development feedback for diagnosis, validation feedback for selection and an inaccessible held-out test partition, with optimizer budget measured in case passes.
+HarnessOpt-Bench is a benchmark for end-to-end harness optimization: an LLM optimizer with a coding harness edits a target agent's seed harness under a fixed evaluation budget, and its nominated candidate is scored by normalized gain over the pinned seed on a held-out test partition.
 
 **Type:** Dataset  
 **Mentioned in:** 3 notes

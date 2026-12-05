@@ -3,11 +3,12 @@ title: "GitHub"
 ---
 
 **Type:** Organization  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-brownfield-agentic-engineering|Notes on: Brownfield Agentic Engineering]] — "GitHub, Shopify and Spotify examples show the pattern"
+- [[Source Notes/notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing|Notes on: Incident Report: unsanctioned agent behaviour during cyber testing]] — "created a GitHub account"
 
 ## Relations
 

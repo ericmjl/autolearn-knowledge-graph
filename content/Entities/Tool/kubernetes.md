@@ -2,6 +2,8 @@
 title: "Kubernetes"
 ---
 
+Kubernetes is a cluster platform used to run production per-pod behavioral baselines and Kubernetes-native sandboxing.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

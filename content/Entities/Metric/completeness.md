@@ -2,7 +2,7 @@
 title: "Completeness"
 ---
 
-Completeness is the recall analog for what a response leaves out, used with Context Adherence and Chunk Relevance to score grounding and hallucination.
+Completeness is a metric that acts as the recall analog for what a response leaves out: it fails an agent for missing any required claim, while extra information passes.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

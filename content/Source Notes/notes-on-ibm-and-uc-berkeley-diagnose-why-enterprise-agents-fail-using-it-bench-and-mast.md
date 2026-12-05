@@ -24,3 +24,18 @@ IBM Research and UC Berkeley apply the MAST failure taxonomy (14 failure modes a
 - **Failure modes split into non-fatal (recoverable) and fatal (decisive) buckets.** Recoverable modes such as FM-1.3 step repetition (present in over 90% of successful Kimi-K2 runs) and FM-2.6 reasoning-action mismatch show up in successful traces; fatal modes are FM-1.5 aware-of-termination/unaware-termination conditions, FM-3.1 premature termination, FM-1.4 loss of conversation history, FM-2.3 task derailment, and FM-2.2 fail to ask for clarification.
 - **Prompt engineering yields modest gains; structural fixes yield larger ones.** Prompt engineering for memory-related failures gives up to 15.6% improvement, while introducing a Summarizer Agent for FM-1.4 or a stricter State Machine for FM-1.5 gives up to 53%.
 - **Failure signatures drive the fix, and two models with equal success rates fail for different reasons.** Gemini-3-Flash needs external verification gates (hard tool-mediated evidence before exit), Kimi-K2 needs a deterministic state machine for termination (FM-3.1 and FM-1.5 plus 92% FM-2.6), and GPT-OSS-120B needs aggressive context hygiene and early error detection (FM-1.4 loss of history in 24% of traces, FM-2.6 in 94%).
+
+## Entities mentioned
+
+- [[Entities/Concept/context-hygiene|context hygiene]] (Concept)
+- [[Entities/Method/deterministic-state-machine|deterministic state machine]] (Method)
+- [[Entities/Method/external-verification-gates|external verification gates]] (Method)
+- [[Entities/Method/mast|MAST]] (Method)
+- [[Entities/Method/prompt-engineering|prompt-engineering]] (Method)
+- [[Entities/Method/state-machine|State Machine]] (Method)
+- [[Entities/Method/summarizer-agent|Summarizer Agent]] (Method)
+- [[Entities/Tool/gemini-3-flash|Gemini-3-Flash]] (Tool)
+- [[Entities/Tool/gpt-oss-120b|gpt-oss-120B]] (Tool)
+- [[Entities/Tool/kimi-k2|Kimi-K2]] (Tool)
+- [[Entities/Dataset/itbench|ITBench]] (Dataset)
+- [[Entities/Organization/ibm-research|IBM Research]] (Organization)

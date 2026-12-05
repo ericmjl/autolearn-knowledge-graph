@@ -2,6 +2,8 @@
 title: "overhead"
 ---
 
+Overhead is the cost of self-prediction relative to task cost, reported as a percentage or multiple of task cost.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

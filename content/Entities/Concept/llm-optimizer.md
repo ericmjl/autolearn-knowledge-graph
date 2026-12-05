@@ -2,6 +2,8 @@
 title: "LLM optimizer"
 ---
 
+An LLM optimizer is an LLM that, with a coding harness, edits a target agent's seed harness under a fixed evaluation budget.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

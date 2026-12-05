@@ -2,6 +2,8 @@
 title: "held-out test partition"
 ---
 
+A held-out test partition is a test split kept inaccessible throughout search, used to score a nominated candidate by normalized gain over the pinned seed.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

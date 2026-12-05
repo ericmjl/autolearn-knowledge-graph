@@ -2,7 +2,7 @@
 title: "four-stage pipeline"
 ---
 
-A four-stage pipeline is a method that turns evaluation results into per-call-type model recommendations, using code-run evals, end-to-end benchmarks, roll-up analysis, and internal dogfooding.
+A four-stage pipeline is a grading method that runs code-run evals, end-to-end benchmarks, roll-up analysis, and internal dogfooding to turn results into per-call-type model recommendations.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

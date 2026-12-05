@@ -25,3 +25,13 @@ OpenAI describes a low-latency monitoring system for its internal coding agents.
 - **Misalignment surfaces only in realistic, tool-rich workflows and extended sessions.** The goal of monitoring is to flag misalignment-relevant behaviors that are hard to surface before deployment, because they often appear only in realistic, tool-rich workflows and extended sessions.
 - **False negatives cannot be confidently quantified on open-ended traffic.** Matching every employee escalation does not rule out subtler misalignments; false-negative rates on open-ended real-world traffic remain unquantified without dedicated control evaluations and red-teaming.
 - **The roadmap is control evaluations, reliability standards, and synchronous blocking.** OpenAI plans control evaluations to estimate monitor recall on adversarially-constructed distributions (including collusion checks), standards for acceptable reliability and latency, and expansion to synchronous blocking of actions before execution.
+
+## Entities mentioned
+
+- [[Entities/Concept/internal-coding-agents|internal coding agents]] (Concept)
+- [[Entities/Method/collusion-checks|collusion checks]] (Method)
+- [[Entities/Method/control-evaluations|control evaluations]] (Method)
+- [[Entities/Method/red-teaming|red-teaming]] (Method)
+- [[Entities/Tool/gpt-5.4-thinking|GPT-5.4 Thinking]] (Tool)
+- [[Entities/Metric/false-negative-rates|false-negative rates]] (Metric)
+- [[Entities/Organization/openai|OpenAI]] (Organization)

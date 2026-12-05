@@ -2,6 +2,8 @@
 title: "one all-encompassing evaluator"
 ---
 
+One all-encompassing evaluator is a single judge covering all criteria, as opposed to separate judges per behavior.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

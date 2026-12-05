@@ -2,6 +2,8 @@
 title: "NVIDIA NeMo Switchyard"
 ---
 
+NVIDIA NeMo Switchyard is a tool with an LLM classifier used in escalation mode.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

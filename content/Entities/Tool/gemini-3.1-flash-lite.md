@@ -2,6 +2,8 @@
 title: "gemini-3.1-flash-lite"
 ---
 
+gemini-3.1-flash-lite is the judge in a routing setup; it runs every turn until escalation and gets no prompt-cache benefit.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "harness engineering"
 ---
 
+Harness engineering is the layer between the raw model and the real world, treated as a first-class, optimizable system that orchestrates planning, tool use, context management, state, and evaluation.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

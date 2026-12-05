@@ -28,9 +28,15 @@ A 2026 structural map of AI agent sandboxing. Shared-kernel containers (Docker/r
 
 ## Entities mentioned
 
+- [[Entities/Concept/managed-platforms|managed platforms]] (Concept)
+- [[Entities/Tool/docker-runc|Docker/runc]] (Tool)
 - [[Entities/Tool/firecracker|Firecracker]] (Tool)
+- [[Entities/Tool/google-agent-sandbox|Google Agent Sandbox]] (Tool)
 - [[Entities/Tool/gvisor|gVisor]] (Tool)
 - [[Entities/Tool/kubernetes|Kubernetes]] (Tool)
+- [[Entities/Tool/libkrun|libkrun]] (Tool)
 - [[Entities/Tool/mcp|MCP]] (Tool)
+- [[Entities/Tool/microsandbox|microsandbox]] (Tool)
+- [[Entities/Tool/modal|Modal]] (Tool)
 - [[Entities/Organization/aws|AWS]] (Organization)
 - [[Entities/Organization/google|Google]] (Organization)

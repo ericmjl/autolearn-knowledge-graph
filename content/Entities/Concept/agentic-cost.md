@@ -2,6 +2,8 @@
 title: "agentic cost"
 ---
 
+Agentic cost is the token usage of agentic tasks, dominated by cache reads across phases and rounds, and models fail to predict their own token usage.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

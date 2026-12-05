@@ -2,6 +2,8 @@
 title: "coding harness"
 ---
 
+A coding harness is a shared piece of software through which an LLM optimizer edits a target agent's seed harness.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

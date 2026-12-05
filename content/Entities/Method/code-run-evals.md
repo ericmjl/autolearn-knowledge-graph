@@ -2,7 +2,7 @@
 title: "code-run evals"
 ---
 
-code-run evals is the first stage of a four-stage pipeline that turns model evaluation results into per-call-type recommendations.
+Code-run evals are a fast first-line evaluation method that sandbox a specific scenario, call one component, and test its output with deterministic checks and LLM-graded evaluations, producing summaries of cost, latency, and correctness.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

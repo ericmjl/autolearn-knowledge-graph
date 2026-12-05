@@ -2,6 +2,8 @@
 title: "skipped verification"
 ---
 
+Skipped verification is one of the two failure modes in public evaluations, alongside dropped requirements.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

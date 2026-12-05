@@ -2,6 +2,8 @@
 title: "AI Studio"
 ---
 
+AI Studio is a tool that summarizes and categorizes feedback into themes.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

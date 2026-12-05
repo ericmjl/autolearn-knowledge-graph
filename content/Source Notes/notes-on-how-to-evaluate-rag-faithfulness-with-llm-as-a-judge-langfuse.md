@@ -27,5 +27,14 @@ The page defines RAG faithfulness as a reference-free, claim-based metric: an LL
 
 ## Entities mentioned
 
+- [[Entities/Concept/holistic-judgment|holistic judgment]] (Concept)
+- [[Entities/Concept/offline-ci-gates|offline CI gates]] (Concept)
+- [[Entities/Concept/offline-experiment-runs|offline experiment runs]] (Concept)
+- [[Entities/Concept/online-monitoring-triage|online monitoring/triage]] (Concept)
+- [[Entities/Concept/rag-faithfulness|RAG faithfulness]] (Concept)
+- [[Entities/Concept/temperature-0|temperature 0]] (Concept)
+- [[Entities/Method/claim-based-decomposition|Claim-based decomposition]] (Method)
 - [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Tool/langfuse-python-sdk|Langfuse Python SDK]] (Tool)
+- [[Entities/Tool/ragas|Ragas]] (Tool)
 - [[Entities/Organization/langfuse|Langfuse]] (Organization)

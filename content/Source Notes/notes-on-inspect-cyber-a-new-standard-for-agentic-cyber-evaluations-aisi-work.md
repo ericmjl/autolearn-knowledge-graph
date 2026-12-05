@@ -24,3 +24,7 @@ UK AISI releases Inspect Cyber, an open-source Python package that standardises 
 - **Inspect Cyber promotes verifying solvability.** It promotes AI evaluation best practices, such as verifying solvability.
 - **Inspect Cyber inherits Inspect's machinery.** Because it is built on Inspect, it supports running evaluations across diverse models using custom agents, scoring mechanisms, sandbox environments, and policies for human oversight or baselining.
 - **Inspect Cyber handles a spectrum of scenarios.** AISI used it internally across Capture the Flag challenges to sophisticated cyber ranges simulating Active Directory services, enterprise networks, and critical national infrastructure.
+
+## Entities mentioned
+
+- [[Entities/Organization/aisi|AISI]] (Organization)

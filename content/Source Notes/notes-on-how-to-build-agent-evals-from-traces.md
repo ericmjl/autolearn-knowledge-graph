@@ -29,8 +29,14 @@ Arize's tutorial builds agent evals from traces as a closed loop. It starts with
 ## Entities mentioned
 
 - [[Entities/Concept/agent-evals|agent evals]] (Concept)
+- [[Entities/Concept/predefined-categories|Predefined categories]] (Concept)
 - [[Entities/Concept/regression-suite|regression suite]] (Concept)
+- [[Entities/Concept/taxonomy|taxonomy]] (Concept)
+- [[Entities/Method/axial-coding|axial coding]] (Method)
 - [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/open-coding|open coding]] (Method)
+- [[Entities/Method/trace-review|trace review]] (Method)
+- [[Entities/Metric/coverage|coverage]] (Metric)
 - [[Entities/Metric/precision|precision]] (Metric)
 - [[Entities/Metric/recall|recall]] (Metric)
 - [[Entities/Organization/arize|Arize]] (Organization)

@@ -2,7 +2,7 @@
 title: "Asana"
 ---
 
-Asana is an organization that evaluates models separately per execution type in a four-stage pipeline and holds models to fix mistakes with prompts and context before holding them accountable.
+Asana is an organization that builds custom, customer-feedback-driven benchmarks to choose models for each call type in one agent execution, then grades them with a four-stage pipeline reporting cost, latency, and correctness.
 
 **Type:** Organization  
 **Mentioned in:** 2 notes

@@ -25,3 +25,15 @@ Kong's engineering team used Claude Code to fix flaky tests in Kong Gateway, a s
 - **The harness fixed most flakiest tests and surfaced latent bugs.** Over a week and a half, the harness fixed 12 of the 15 flakiest tests in ~4-5 hours each using an average of 100-200k tokens, and surfaced two genuine bugs (a conf_loader sorting bug and a concurrent auth race condition) that ended up verified by humans and dashboards.
 - **Agents fixed flaky tests without touching test files.** Through log and code analysis the agent concluded the tests were written correctly and the problems lay elsewhere, which humans tend to miss because they assume flakiness comes from bad tests.
 - **Do not over-engineer the harness.** Let the agent write throwaway scripts and one-off tools for the task in front of it instead of a comprehensive pre-built harness; the effort pays off in the methodology for identifying and verifying flaky tests and the data that backs those decisions, not in prescribed scripts.
+
+## Entities mentioned
+
+- [[Entities/Concept/ci-logs|CI logs]] (Concept)
+- [[Entities/Concept/flaky-tests|flaky tests]] (Concept)
+- [[Entities/Method/identify-fix-verify-loop|identify-fix-verify loop]] (Method)
+- [[Entities/Tool/claude-code|Claude Code]] (Tool)
+- [[Entities/Tool/datadog|Datadog]] (Tool)
+- [[Entities/Tool/haiku|Haiku]] (Tool)
+- [[Entities/Tool/kong-gateway|Kong Gateway]] (Tool)
+- [[Entities/Tool/opus|Opus]] (Tool)
+- [[Entities/Organization/kong-s-engineering-team|Kong's engineering team]] (Organization)

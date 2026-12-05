@@ -3,7 +3,7 @@ title: "Anthropic"
 ---
 
 **Type:** Organization  
-**Mentioned in:** 28 notes
+**Mentioned in:** 31 notes
 
 ## Notes that mention it
 
@@ -31,14 +31,18 @@ title: "Anthropic"
 - [[Source Notes/notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org|Notes on: Designing Tools for Agents: The Agent-Computer Interface \| AgentEngineering.org]] — "Anthropic's tool-design guidance translated into a practical guide"
 - [[Source Notes/notes-on-detecting-and-preventing-distillation-attacks|Notes on: Detecting and preventing distillation attacks]] — "Anthropic's server-side defenses combine detection, intelligence sharing, access controls, and countermeasures."
 - [[Source Notes/notes-on-effective-context-engineering-for-ai-agents|Notes on: Effective context engineering for AI agents]] — "Anthropic argues that context engineering, the curation of the token set an LLM sees at inference, is the natural progression of prompt engineering for long-running agents."
+- [[Source Notes/notes-on-frontier-risk-report-february-to-march-2026|Notes on: Frontier Risk Report (February to March 2026)]] — "Anthropic reported catch rates above 80 percent across a wide range of scenarios"
 - [[Source Notes/notes-on-harness-design-for-long-running-apps|Notes on: Harness design for long-running apps]] — "Anthropic's engineering post describes a three-agent harness (planner, generator, evaluator)"
 - [[Source Notes/notes-on-how-ai-assistance-impacts-the-formation-of-coding-skills|Notes on: How AI assistance impacts the formation of coding skills]] — "Anthropic's randomized controlled trial asks whether AI assistance speeds up learning a new skill or merely shortcuts the learning stage."
 - [[Source Notes/notes-on-how-we-built-our-multi-agent-research-system|Notes on: How we built our multi-agent research system]] — "Anthropic describes building Research: a lead orchestrator spawns parallel subagents"
+- [[Source Notes/notes-on-introducing-advanced-tool-use-for-claude|Notes on: Introducing advanced tool use for Claude]] — "Anthropic describes three features"
 - [[Source Notes/notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive|Notes on: Online vs offline evaluation for LLM apps \| HoneyHive]] — "Anthropic describes automated evals as especially useful pre-launch and in CI/CD, with production monitoring as the layer that kicks in post-launch to detect distribution drift and unanticipated real-world failures"
+- [[Evergreen Notes/real-time-monitors-read-chains-of-thought-and-that-bet-is-the-weak-link|Real-time monitors read chains of thought, and that bet is the weak link]] — "with 17 of the 19 from a single Anthropic agent"
 
 ## Relations
 
 - contrasts with [[Entities/Person/faye|Faye]] — "Anthropic supplies the general performance-for-latency-and-cost trade, while Faye shows that the cost side is not a stable, one-time expense but a fluctuating, rising burden against fixed human costs" ([[Evergreen Notes/agentic-workflows-trade-latency-and-cost-for-performance|Agentic workflows trade latency and cost for performance]])
+- measured by [[Entities/Metric/catch-rates|catch rates]] — "Anthropic reported catch rates above 80 percent across a wide range of scenarios" ([[Source Notes/notes-on-frontier-risk-report-february-to-march-2026|Notes on: Frontier Risk Report (February to March 2026)]])
 - proposed [[Entities/Paper/anthropic-s-eval-guide|Anthropic's eval guide]] — "The new source note (Anthropic's eval guide) supplies the two-role structure directly" ([[Evergreen Notes/capability-evals-climb-regression-suites-hold-the-line|Capability evals climb; regression suites hold the line]])
 - proposed [[Entities/Paper/building-effective-agents|Building effective agents]] — "Anthropic's "Building effective agents" supplies the call-separation principle" ([[Evergreen Notes/layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]])
 - proposed [[Entities/Method/diverse-canonical-examples|Diverse canonical examples]] — "Anthropic recommends curating diverse, canonical examples instead, because examples are the pictures worth a thousand words." ([[Source Notes/notes-on-effective-context-engineering-for-ai-agents|Notes on: Effective context engineering for AI agents]])

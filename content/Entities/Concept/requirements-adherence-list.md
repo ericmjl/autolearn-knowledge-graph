@@ -2,6 +2,8 @@
 title: "Requirements Adherence List"
 ---
 
+A Requirements Adherence List is the source of global evaluators, turning business objectives, brand standards, and compliance obligations into LLM evaluators run against every test case.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

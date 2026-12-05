@@ -2,7 +2,7 @@
 title: "total token usage"
 ---
 
-Total token usage is the total number of tokens used, compared across compression strategies.
+Total token usage is the measure of the total tokens consumed, used to compare cost across tasks, models and compression strategies.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

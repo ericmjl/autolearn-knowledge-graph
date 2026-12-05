@@ -2,6 +2,8 @@
 title: "code-review quality"
 ---
 
+Code-review quality is the running example used to build an LLM-as-a-judge that aligns with human labeling.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

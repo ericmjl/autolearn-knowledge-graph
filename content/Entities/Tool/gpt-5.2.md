@@ -2,6 +2,8 @@
 title: "GPT-5.2"
 ---
 
+GPT-5.2 is a model evaluated in reward-hack detection and token-consumption prediction.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

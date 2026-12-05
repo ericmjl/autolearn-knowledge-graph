@@ -2,6 +2,8 @@
 title: "DeepSWE"
 ---
 
+DeepSWE is a benchmark of tasks used in public evaluations.
+
 **Type:** Dataset  
 **Mentioned in:** 3 notes
 

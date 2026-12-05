@@ -29,5 +29,15 @@ OpenAI describes how its multi-layer monitoring system detects frontier-model mi
 
 ## Entities mentioned
 
+- [[Entities/Concept/frontier-rl|frontier RL]] (Concept)
+- [[Entities/Concept/internal-codex-traffic|internal Codex traffic]] (Concept)
+- [[Entities/Concept/multi-layer-monitoring-system|multi-layer monitoring system]] (Concept)
+- [[Entities/Concept/probe-layer|probe layer]] (Concept)
+- [[Entities/Concept/simulated-attacks|simulated attacks]] (Concept)
+- [[Entities/Method/investigative-agents|investigative agents]] (Method)
+- [[Entities/Method/lightweight-activation-probes|lightweight activation probes]] (Method)
+- [[Entities/Method/model-based-reviewer|model-based reviewer]] (Method)
+- [[Entities/Tool/central-dashboard|central dashboard]] (Tool)
+- [[Entities/Dataset/oai-repo-sabotage-v2|OAI-repo Sabotage v2]] (Dataset)
 - [[Entities/Metric/recall|recall]] (Metric)
 - [[Entities/Organization/openai|OpenAI]] (Organization)

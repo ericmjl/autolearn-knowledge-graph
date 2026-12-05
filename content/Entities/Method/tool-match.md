@@ -2,6 +2,8 @@
 title: "Tool Match"
 ---
 
+Tool Match is a deterministic evaluator that checks whether the specific tool was invoked with the expected parameters.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

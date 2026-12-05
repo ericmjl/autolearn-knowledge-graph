@@ -2,6 +2,8 @@
 title: "multiple small judges"
 ---
 
+Multiple small judges is a technique that splits evaluation criteria into separate judges per behavior, instead of using one all-encompassing evaluator.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

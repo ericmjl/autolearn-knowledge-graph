@@ -2,6 +2,8 @@
 title: "normalized gain"
 ---
 
+Normalized gain is a metric that scores a candidate by its gain over the pinned seed.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

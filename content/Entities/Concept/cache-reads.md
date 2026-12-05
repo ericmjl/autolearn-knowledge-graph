@@ -2,6 +2,8 @@
 title: "cache reads"
 ---
 
+Cache reads are cache-read input tokens that dominate agentic cost across phases and rounds, the largest category in every phase.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

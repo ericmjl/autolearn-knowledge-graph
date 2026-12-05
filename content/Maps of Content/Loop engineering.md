@@ -88,6 +88,7 @@
 - [[notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token|The Retry Storm Problem in Agentic Systems: Why Every Failed Tool Call Burns Your Token Budget - TianPan.co]]
 - [[notes-on-naive-retries-are-quietly-wrecking-your-production-agent|Naive Retries Are Quietly Wrecking Your Production Agent]]
 - [[notes-on-how-to-regression-test-self-evolving-ai-agent-edits|How to regression-test self-evolving AI agent edits]]
+- [[notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani|The Bottleneck Moved. Most Teams Have Not. | Karim Bhalwani]]
 
 ## Notes
 

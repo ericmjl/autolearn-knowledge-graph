@@ -2,6 +2,8 @@
 title: "GPT-3.5 Turbo"
 ---
 
+GPT-3.5 Turbo is a cheaper model used as a comparison for LLM-judge prompts; the same prompt performs sharply worse on it than on GPT-4o mini.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

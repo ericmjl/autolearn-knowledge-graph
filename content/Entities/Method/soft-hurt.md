@@ -2,6 +2,8 @@
 title: "Soft-HURT"
 ---
 
+Soft-HURT is a gate used in harness evolution that promotes a winner only when gains outweigh induced regressions.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

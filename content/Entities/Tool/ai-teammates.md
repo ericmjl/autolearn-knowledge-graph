@@ -2,7 +2,7 @@
 title: "AI Teammates"
 ---
 
-AI Teammates is a tool whose single execution can fan out into up to seven distinct types of LLM calls, each with its own prompt, job, and latency-cost-quality weights.
+AI Teammates is an Asana system whose single execution can fan out into up to seven distinct types of LLM calls, each with its own prompt, job, and latency-cost-quality weights.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

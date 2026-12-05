@@ -2,17 +2,20 @@
 title: "Organization entities"
 ---
 
-73 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
+76 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
-- [[Entities/Organization/anthropic|Anthropic]] (28)
-- [[Entities/Organization/openai|OpenAI]] (11)
+- [[Entities/Organization/anthropic|Anthropic]] (31)
+- [[Entities/Organization/openai|OpenAI]] (14)
 - [[Entities/Organization/google|Google]] (7): Google is an organization that published chain-of-thought prompting research, developed the A2A agent-communication protocol, and reported flaky-test statistics at scale.
+- [[Entities/Organization/aisi|AISI]] (4)
+- [[Entities/Organization/metr|METR]] (3): METR is an organization that studies AI-agent performance and risk, running randomized trials and assessments of misalignment and monitoring.
 - [[Entities/Organization/amazon-web-services|Amazon Web Services]] (2)
-- [[Entities/Organization/arize|Arize]] (2)
-- [[Entities/Organization/asana|Asana]] (2): Asana is an organization that evaluates models separately per execution type in a four-stage pipeline and holds models to fix mistakes with prompts and context before holding them accountable.
-- [[Entities/Organization/aws|AWS]] (2)
+- [[Entities/Organization/arize|Arize]] (2): Arize is an organization whose tutorial builds agent evals from traces as a closed loop, covering trace review, failure taxonomy, judge calibration, and regression suites.
+- [[Entities/Organization/asana|Asana]] (2): Asana is an organization that builds custom, customer-feedback-driven benchmarks to choose models for each call type in one agent execution, then grades them with a four-stage pipeline reporting cost, latency, and correctness.
+- [[Entities/Organization/aws|AWS]] (2): AWS is an organization that describes a nine-stage, multi-level evaluation framework for production agents and built Firecracker for Lambda, powering AWS Lambda, E2B, and Vercel Sandbox.
 - [[Entities/Organization/blaxel|Blaxel]] (2): Blaxel is an organization behind a source on agent sandbox egress control and outbound allow-listing, measuring computer-use agent exfiltration success up to 85%.
 - [[Entities/Organization/braintrust|Braintrust]] (2): Braintrust is an organization that fine-tunes models and argues that agent observability is the layer that captures every step an AI agent takes.
+- [[Entities/Organization/github|GitHub]] (2)
 - [[Entities/Organization/google-deepmind|Google DeepMind]] (2)
 - [[Entities/Organization/google-research|Google Research]] (2): Google Research is an organization that evaluates agent architectures and builds LLM-based autoraters for retrieval-augmented generation.
 - [[Entities/Organization/huawei-noah-s-ark-lab|Huawei Noah's Ark Lab]] (2): Huawei Noah's Ark Lab is an organization behind Forest-of-Thought (FoT), which scales test-time compute by combining multiple reasoning trees behind sparse activation, dynamic self-correction, and consensus-guided decision-making.
@@ -38,7 +41,7 @@ title: "Organization entities"
 - [[Entities/Organization/claude-ecosystem|Claude ecosystem]] (1)
 - [[Entities/Organization/composo-blog|Composo Blog]] (1)
 - [[Entities/Organization/congress|Congress]] (1): Congress is an organization that oversees U.S. federal agencies.
-- [[Entities/Organization/cresta|Cresta]] (1)
+- [[Entities/Organization/cresta|Cresta]] (1): Cresta is an organization whose forward-deployed team evaluates customer-experience agents at scale.
 - [[Entities/Organization/cursor|Cursor]] (1)
 - [[Entities/Organization/deepmind|DeepMind]] (1)
 - [[Entities/Organization/devsecops-teams|DevSecOps teams]] (1)
@@ -46,12 +49,13 @@ title: "Organization entities"
 - [[Entities/Organization/endor-labs|Endor Labs]] (1)
 - [[Entities/Organization/frontier-model-forum|Frontier Model Forum]] (1): Frontier Model Forum is an information-sharing channel through which OpenAI shared findings so other frontier developers and public-sector partners could look for similar activity.
 - [[Entities/Organization/gemini-family|Gemini family]] (1)
-- [[Entities/Organization/github|GitHub]] (1)
 - [[Entities/Organization/goodfire|Goodfire]] (1)
 - [[Entities/Organization/gpt-family|GPT family]] (1)
 - [[Entities/Organization/hackernoon|HackerNoon]] (1)
 - [[Entities/Organization/harvey|Harvey]] (1): Harvey is an organization that rebuilt its Connector Library around an MCP Policy Engine enforcing runtime controls beyond initial connector review.
 - [[Entities/Organization/honeyhive|HoneyHive]] (1): HoneyHive is an organization that argues offline evaluation and online evaluation catch different failures, with offline checks for known regressions and online checks for live-traffic drift and unanticipated failures.
+- [[Entities/Organization/ibm-research|IBM Research]] (1)
+- [[Entities/Organization/kong-s-engineering-team|Kong's engineering team]] (1)
 - [[Entities/Organization/langchain|LangChain]] (1): LangChain is an organization whose checklist walks from the simplest end-to-end baseline through trace-level evaluation, dataset construction, grader design, and production hardening.
 - [[Entities/Organization/levy-street|Levy Street]] (1): Levy Street is an organization that lays out how to build task-specific evaluation suites for agents: sample real cases, fix seed states, write program-checkable pass/fail criteria, split development and sealed holdout sets, version tasks/fixtures/graders/judges, and report pass^k consistency and cost per successful task.
 - [[Entities/Organization/managed-code-blog|Managed Code Blog]] (1)
@@ -59,7 +63,6 @@ title: "Organization entities"
 - [[Entities/Organization/max-planck-institute-for-intelligent-systems|Max Planck Institute for Intelligent Systems]] (1)
 - [[Entities/Organization/mercor-enterprise|Mercor Enterprise]] (1)
 - [[Entities/Organization/meta-ai-s-ram-team|Meta AI's RAM team]] (1)
-- [[Entities/Organization/metr|METR]] (1)
 - [[Entities/Organization/mit-media-lab|MIT Media Lab]] (1)
 - [[Entities/Organization/moonshot|Moonshot]] (1): Moonshot is an organization behind the Kimi models.
 - [[Entities/Organization/moonshot-ai|Moonshot AI]] (1): Moonshot AI is the developer of Kimi.

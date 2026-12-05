@@ -2,6 +2,8 @@
 title: "quiz"
 ---
 
+A quiz is a measure used to score mastery of concepts participants had used just minutes before.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "sensitivity"
 ---
 
-Sensitivity is a measure of how much CDD accuracy drops when mistakes are injected.
+Sensitivity is a metric used to quantify how much a score drops under mistake injection and to estimate a judge's sensitivity and specificity from a small human-labeled calibration dataset.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes
@@ -14,6 +14,6 @@ Sensitivity is a measure of how much CDD accuracy drops when mistakes are inject
 
 ## Relations
 
-No verified relations yet.
+- depends on [[Entities/Dataset/human-labeled-calibration-dataset|human-labeled calibration dataset]] — "The authors estimate the judge's sensitivity and specificity from a small human-labeled calibration dataset" ([[Source Notes/notes-on-how-to-correctly-report-llm-as-a-judge-evaluations|Notes on: How to Correctly Report LLM-as-a-Judge Evaluations]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

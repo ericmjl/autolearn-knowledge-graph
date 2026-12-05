@@ -2,6 +2,8 @@
 title: "Roll-up analysis"
 ---
 
+Roll-up analysis summarizes quality, cost, and latency tradeoffs per model configuration to feed recommendations for which model to test in production for specific call types.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

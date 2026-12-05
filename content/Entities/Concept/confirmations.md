@@ -2,6 +2,8 @@
 title: "confirmations"
 ---
 
+Confirmations are consecutive negative verdicts from a small judge; two route the task to the frontier model going forward.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "recall"
 ---
 
-Recall is a metric used to score detectors, judges and localization systems, and to guide what compaction keeps.
+Recall is a metric used to score how much of the relevant cases are caught; it is used for judges, detectors, compaction, localization, and probes, often traded against precision.
 
 **Type:** Metric  
 **Mentioned in:** 6 notes
@@ -19,6 +19,7 @@ Recall is a metric used to score detectors, judges and localization systems, and
 ## Relations
 
 - measures [[Entities/Tool/gpt-5.6-sol|GPT-5.6 Sol]] — "GPT-5.6 Sol attains the second-highest recall at 68.55 but over-flags, with a precision of only 54.84." ([[Source Notes/notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents|Notes on: HackBench: Detecting and Localizing Reward Hacking in Autoresearch Agents]])
+- measures [[Entities/Method/lightweight-activation-probes|lightweight activation probes]] — "Layer 0 uses lightweight activation probes tuned for high recall" ([[Source Notes/notes-on-how-we-detect-frontier-model-misalignment|Notes on: How we detect frontier model misalignment]])
 - measures [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] — "calibrates LLM judges against human-labeled reference sets with precision, recall, and coverage" ([[Source Notes/notes-on-how-to-build-agent-evals-from-traces|Notes on: How to build agent evals from traces]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

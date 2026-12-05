@@ -2,6 +2,8 @@
 title: "symptom categories"
 ---
 
+Symptom categories are the recurring failure patterns identified in annotated episodes, with constraint violations and inaccurate self-reporting among the most prevalent.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

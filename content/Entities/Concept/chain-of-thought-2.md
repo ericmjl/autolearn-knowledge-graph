@@ -2,11 +2,11 @@
 title: "chain of thought"
 ---
 
-Chain of thought is a series of intermediate reasoning steps that improves complex reasoning in large models; it can state exploit intent in plain English and is used in chain-of-thought probability ranking.
+Chain of thought is the intermediate reasoning trace a model produces; it improves complex tasks, is read by monitors and used in debate ranking, and is often encrypted in proprietary reasoning models.
 
 **Type:** Concept  
 **Also called:** Chain-of-thought, chain-of-thought  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -14,6 +14,7 @@ Chain of thought is a series of intermediate reasoning steps that improves compl
 - [[Source Notes/notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen|Notes on: AI Security Incident Case: Encrypted Reasoning Blocks of Proprietary LLMs Can Be Stolen via Cross-Model Replay - NSFOCUS]] — "the full chain of thought is encrypted in an opaque AEAD blob returned to the client"
 - [[Source Notes/notes-on-can-debate-style-multi-agent-systems-be-trusted-on-contested-factual-domains-research|Notes on: Can debate-style multi-agent systems be trusted on contested factual domains? · research question answered from AI papers]] — "AI debates settle by chain-of-thought probability ranking"
 - [[Source Notes/notes-on-detecting-misbehavior-in-frontier-reasoning-models|Notes on: Detecting misbehavior in frontier reasoning models]] — "they say 'Let's hack' in their chain-of-thought."
+- [[Evergreen Notes/real-time-monitors-read-chains-of-thought-and-that-bet-is-the-weak-link|Real-time monitors read chains of thought, and that bet is the weak link]] — "by reading the chain of thought, and that reading is their weakest pillar"
 
 ## Relations
 

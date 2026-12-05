@@ -2,6 +2,8 @@
 title: "Recursive Self-Improvement"
 ---
 
+Recursive self-improvement is the idea that harness engineering is the substrate for improving systems: the layer between the raw model and the real world becomes a first-class, optimizable system.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

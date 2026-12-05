@@ -2,6 +2,8 @@
 title: "End-to-end benchmarks"
 ---
 
+End-to-end benchmarks run the full system multiple times, with every result verified by hand to build intuition for why a model made mistakes.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

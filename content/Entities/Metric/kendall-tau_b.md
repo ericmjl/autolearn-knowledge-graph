@@ -2,7 +2,7 @@
 title: "Kendall tau_b"
 ---
 
-Kendall tau_b is a correlation metric used to measure how strongly expert difficulty relates to actual token cost.
+Kendall tau_b is a rank-correlation metric used to measure how strongly expert difficulty labels line up with actual token usage.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

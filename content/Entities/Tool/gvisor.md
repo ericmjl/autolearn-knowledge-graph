@@ -2,7 +2,7 @@
 title: "gVisor"
 ---
 
-gVisor is a sandboxing tool used for LLM-generated code, sitting between containers for trusted code and stronger isolation for hostile binaries.
+gVisor is a sandbox isolation layer and user-space kernel used for LLM-generated code and agent sandboxes.
 
 **Type:** Tool  
 **Mentioned in:** 4 notes

@@ -40,6 +40,7 @@
 - [[notes-on-multi-agent-coordination-drift-the-cheapest-fix-is-not-fanning-out|Multi Agent Coordination Drift: The Cheapest Fix Is Not Fanning Out]]
 - [[notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows|Harness-Bench: Evaluating Agent Harnesses across Models and Realistic Workflows]]
 - [[notes-on-ai-router-v-m-srazil-et-na-polovinu-te-ale-bloud-naslepo-ai-founders|AI router vám srazil účet na polovinu. Teď ale bloudí naslepo. - AI Founders]]
+- [[notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani|The Bottleneck Moved. Most Teams Have Not. | Karim Bhalwani]]
 
 ## Notes
 
@@ -65,6 +66,7 @@
 - [[layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]]
 - [[checkable-goals-replace-imperative-steps-for-agents|Checkable goals replace imperative steps for agents]]
 - [[focused-agents-hold-together-through-artifacts-not-prose|Focused agents hold together through artifacts, not prose]]
+- [[multi-agent-graphs-bottleneck-at-coordination-not-at-decomposition|Multi-agent graphs bottleneck at coordination, not at decomposition]]
 
 ## Open questions
 

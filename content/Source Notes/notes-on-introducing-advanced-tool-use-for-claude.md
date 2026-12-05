@@ -24,3 +24,9 @@ Anthropic describes three features that let agents work with hundreds or thousan
 - **Programmatic Tool Calling keeps intermediate results out of context and cuts tokens 37%.** Claude writes Python orchestration code and a sandboxed Code Execution tool processes results, so only the final output enters context. Average usage dropped from 43,588 to 27,297 tokens on complex research tasks, and internal knowledge retrieval improved from 25.6% to 28.5% while GIA benchmarks improved from 46.5% to 51.2%.
 - **Tool Use Examples fix parameter accuracy that JSON schemas cannot express.** Schemas define structure but not conventions: date formats like YYYY-MM-DD vs 2024-11-06T00:00:00Z, ID conventions, nested structure usage, and parameter correlations. Internal testing showed tool use examples improved accuracy from 72% to 90% on complex parameter handling.
 - **Layer features by bottleneck rather than all at once.** Start with the biggest constraint: context bloat from definitions goes to Tool Search Tool, large intermediate results to Programmatic Tool Calling, and parameter errors to Tool Use Examples.
+
+## Entities mentioned
+
+- [[Entities/Tool/mcp|MCP]] (Tool)
+- [[Entities/Tool/opus-4.5|Opus 4.5]] (Tool)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)

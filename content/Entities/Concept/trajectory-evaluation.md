@@ -2,6 +2,8 @@
 title: "trajectory evaluation"
 ---
 
+Trajectory evaluation is a way of grading an agent's path: reasoning steps, tool calls, procedures followed, and decisions along the way, rather than only the final result.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

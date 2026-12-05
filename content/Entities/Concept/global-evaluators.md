@@ -2,6 +2,8 @@
 title: "global evaluators"
 ---
 
+Global evaluators are LLM evaluators derived from a Requirements Adherence List that run against every test case, checking binary, observable requirements from the transcript.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

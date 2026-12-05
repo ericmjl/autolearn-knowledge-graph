@@ -2,6 +2,8 @@
 title: "Arize"
 ---
 
+Arize is an organization whose tutorial builds agent evals from traces as a closed loop, covering trace review, failure taxonomy, judge calibration, and regression suites.
+
 **Type:** Organization  
 **Mentioned in:** 2 notes
 

@@ -2,6 +2,8 @@
 title: "Claude Sonnet 3.7/4/4.5"
 ---
 
+Claude Sonnet 3.7/4/4.5 is a frontier LLM run via OpenHands on SWE-bench Verified.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "hold-out dataset"
 ---
 
+A hold-out dataset is a small reserved dataset used for final evaluation, supporting ongoing monitoring and periodic recalibration of an LLM judge.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

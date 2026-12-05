@@ -2,6 +2,8 @@
 title: "developer-agent collaboration"
 ---
 
+Developer-agent collaboration is the interaction between developers and agents in conversational logs, where misalignment appears as observable breakdowns surfacing through developer correction or pushback.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

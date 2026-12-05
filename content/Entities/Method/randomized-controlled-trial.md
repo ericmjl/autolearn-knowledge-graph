@@ -2,6 +2,8 @@
 title: "randomized controlled trial"
 ---
 
+A randomized controlled trial is a study design used to ask whether AI assistance speeds up learning a new skill or merely shortcuts the learning stage.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

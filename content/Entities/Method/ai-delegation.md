@@ -2,7 +2,7 @@
 title: "AI delegation"
 ---
 
-AI delegation is a low-scoring mode of AI use that means minimal independent thinking.
+AI delegation is a low-scoring interaction pattern that relies heavily on AI, shows less independent thinking and more cognitive offloading, and averages under 40% on quizzes.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

@@ -27,6 +27,14 @@ Anthropic describes building Research: a lead orchestrator spawns parallel subag
 
 ## Entities mentioned
 
+- [[Entities/Concept/errors-compound-in-long-running-agents|Errors compound in long-running agents]] (Concept)
 - [[Entities/Concept/multi-agent-systems|multi-agent systems]] (Concept)
+- [[Entities/Concept/raw-conversation-logging|Raw conversation logging]] (Concept)
+- [[Entities/Method/filesystem-backed-subagent-outputs|Filesystem-backed subagent outputs]] (Method)
+- [[Entities/Method/tracing-plus-high-level-observability|Tracing plus high-level observability]] (Method)
+- [[Entities/Tool/claude-opus-4|Claude Opus 4]] (Tool)
+- [[Entities/Tool/claude-sonnet-4|Claude Sonnet 4]] (Tool)
+- [[Entities/Tool/research|Research]] (Tool)
+- [[Entities/Dataset/anthropic-s-internal-research-eval|Anthropic's internal research eval]] (Dataset)
 - [[Entities/Dataset/browsecomp|BrowseComp]] (Dataset)
 - [[Entities/Organization/anthropic|Anthropic]] (Organization)

@@ -2,7 +2,7 @@
 title: "OpenHands"
 ---
 
-OpenHands is a coding-agent harness that flattens typed conversations into a single plain string and documents a warm sandbox pool of pre-initialized sandboxes to reduce startup wait.
+OpenHands is a harness used to run frontier LLMs on SWE-bench Verified; it also documents a warm sandbox pool of pre-initialized sandboxes that pre-install dependencies and late-bind conversations.
 
 **Type:** Tool  
 **Mentioned in:** 4 notes

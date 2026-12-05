@@ -2,6 +2,8 @@
 title: "benchmark trajectories"
 ---
 
+Benchmark trajectories are trajectories generated under pre-specified tasks with no real developer in the loop, used in analyses of agent failures.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

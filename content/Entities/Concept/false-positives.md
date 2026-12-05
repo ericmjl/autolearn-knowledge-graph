@@ -2,6 +2,8 @@
 title: "false positives"
 ---
 
+False positives are grader outcomes that pass wrong work, because assertions usually check only that an expected point is present.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

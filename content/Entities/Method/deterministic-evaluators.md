@@ -2,6 +2,8 @@
 title: "deterministic evaluators"
 ---
 
+Deterministic evaluators are checks for structured-data signals that verify tool invocation, knowledge base article retrieval, structured field capture, and platform-level actions, rather than using LLM judges.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

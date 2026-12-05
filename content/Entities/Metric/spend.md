@@ -2,6 +2,8 @@
 title: "spend"
 ---
 
+Spend is the cost carried by model calls in an agent routing evaluation, reported as the share of total spend used by each model.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

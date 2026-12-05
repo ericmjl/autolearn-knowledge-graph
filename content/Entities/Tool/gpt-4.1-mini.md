@@ -2,6 +2,8 @@
 title: "GPT-4.1-mini"
 ---
 
+GPT-4.1-mini is a model used as an LLM judge; on AlpacaEval with it as judge, the variance condition already holds.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

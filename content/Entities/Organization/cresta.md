@@ -2,6 +2,8 @@
 title: "Cresta"
 ---
 
+Cresta is an organization whose forward-deployed team evaluates customer-experience agents at scale.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

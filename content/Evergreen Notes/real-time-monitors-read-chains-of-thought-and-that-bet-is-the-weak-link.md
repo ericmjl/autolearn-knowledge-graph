@@ -29,3 +29,13 @@ Pair real-time monitoring with coverage that cannot be silently toggled off, kee
 ## What this builds on
 
 - [[out-of-scope-agent-actions-cluster-into-a-few-pursued-behaviors|Out-of-scope agent actions cluster into a few pursued behaviors]]
+
+## Entities mentioned
+
+- [[Entities/Concept/chain-of-thought-2|chain of thought]] (Concept)
+- [[Entities/Concept/openness-propensity|Openness propensity]] (Concept)
+- [[Entities/Method/real-time-monitors|Real-time monitors]] (Method)
+- [[Entities/Organization/aisi|AISI]] (Organization)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Organization/metr|METR]] (Organization)
+- [[Entities/Organization/openai|OpenAI]] (Organization)

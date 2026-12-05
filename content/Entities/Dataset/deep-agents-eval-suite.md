@@ -2,6 +2,8 @@
 title: "Deep Agents eval suite"
 ---
 
+Deep Agents eval suite is a benchmark of 145 multi-step tasks, about 6.3 calls each, across support, incident investigation, and workflow automation.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "latency"
 ---
 
-Latency is an observable SLO; proxy routing adds latency that compounds across tool chains.
+Latency is a metric reported in observable SLOs and per-call-type evaluation reports, and a cost added by proxy routing.
 
 **Type:** Metric  
 **Mentioned in:** 3 notes

@@ -2,6 +2,8 @@
 title: "AWS"
 ---
 
+AWS is an organization that describes a nine-stage, multi-level evaluation framework for production agents and built Firecracker for Lambda, powering AWS Lambda, E2B, and Vercel Sandbox.
+
 **Type:** Organization  
 **Mentioned in:** 2 notes
 

@@ -2,7 +2,7 @@
 title: "conceptual inquiry"
 ---
 
-Conceptual inquiry is a high-scoring mode in an interaction typology, with n=7 and average scores of 65% or higher.
+Conceptual inquiry is an AI-use interaction pattern that combines generation with conceptual questions; it showed average quiz scores of 65% or higher and was second fastest overall.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

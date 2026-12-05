@@ -2,6 +2,8 @@
 title: "SimulatorArena"
 ---
 
+SimulatorArena is a benchmark used alongside tau^2-bench to audit the composite simulator-plus-judge release gate for task-oriented agents.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

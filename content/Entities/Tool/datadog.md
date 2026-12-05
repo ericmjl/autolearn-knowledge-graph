@@ -5,11 +5,12 @@ title: "Datadog"
 Datadog is a distributed tracing tool used to correlate events across boundaries.
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems|Notes on: Agent Handoff Protocols: 4 Patterns for Multi-AI Systems]] — "layer distributed tracing (Datadog, New Relic, Jaeger) to correlate events across boundaries"
+- [[Source Notes/notes-on-how-we-used-agentic-ai-to-automate-fixes-for-flaky-tests|Notes on: How We Used Agentic AI to Automate Fixes for Flaky Tests]] — "The fix-flakes orchestrator (Opus) reads a Datadog CSV seed to download recent CI logs"
 
 ## Relations
 

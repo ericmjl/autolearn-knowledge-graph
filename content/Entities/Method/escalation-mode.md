@@ -2,6 +2,8 @@
 title: "Escalation mode"
 ---
 
+Escalation mode is a mode of NVIDIA NeMo Switchyard's LLM classifier.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

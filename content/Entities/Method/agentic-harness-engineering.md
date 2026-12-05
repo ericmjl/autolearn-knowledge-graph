@@ -2,6 +2,8 @@
 title: "Agentic Harness Engineering (AHE)"
 ---
 
+Agentic Harness Engineering (AHE) is a method that creates a closed loop with three observability pillars to learn model-specific harness instructions and improve held-out pass rates.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

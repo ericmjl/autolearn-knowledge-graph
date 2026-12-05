@@ -2,6 +2,8 @@
 title: "final outcome evaluation"
 ---
 
+Final outcome evaluation judges only what the end result produced, regardless of path.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

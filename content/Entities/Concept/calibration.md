@@ -2,7 +2,7 @@
 title: "calibration"
 ---
 
-Calibration is the process of checking and maintaining an LLM judge's agreement with human labels, rerunning judgments and absorbing corrections so the evaluator stays valid.
+Calibration is the check and adjustment of an evaluator, judge, or decision model so its outputs match human labels or reality; it is rerun when the rubric, judge model, harness, mappings, or agent behavior changes.
 
 **Type:** Concept  
 **Mentioned in:** 7 notes

@@ -2,12 +2,15 @@
 title: "false negatives"
 ---
 
+False negatives are grader failures in which work that should pass is marked as failing.
+
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-how-public-evals-work-and-fail-and-what-should-change|Notes on: How Public Evals Work and Fail, and What Should Change]] — "**False negatives dominate grader gaps.**"
+- [[Source Notes/notes-on-inspect-cyber|Notes on: Inspect Cyber]] — "produce false negatives"
 
 ## Relations
 

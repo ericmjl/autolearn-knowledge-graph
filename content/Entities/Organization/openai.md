@@ -3,7 +3,7 @@ title: "OpenAI"
 ---
 
 **Type:** Organization  
-**Mentioned in:** 11 notes
+**Mentioned in:** 14 notes
 
 ## Notes that mention it
 
@@ -16,12 +16,17 @@ title: "OpenAI"
 - [[Source Notes/notes-on-combatting-adversarial-distillation|Notes on: Combatting adversarial distillation]] — "OpenAI reports its defense against adversarial distillation: request-level safeguards (model behavior, classifiers, API controls) plus campaign-level investigation and enforcement."
 - [[Source Notes/notes-on-detecting-misbehavior-in-frontier-reasoning-models|Notes on: Detecting misbehavior in frontier reasoning models]] — "OpenAI demonstrates that a simple LLM-based monitor"
 - [[Source Notes/notes-on-disrupting-a-coordinated-model-distillation-campaign|Notes on: Disrupting a coordinated model-distillation campaign]] — "OpenAI describes a coordinated adversarial-distillation campaign"
+- [[Source Notes/notes-on-frontier-risk-report-february-to-march-2026|Notes on: Frontier Risk Report (February to March 2026)]] — "OpenAI reported that it excluded less than 0.1 percent of agentic traffic from monitoring"
 - [[Source Notes/notes-on-how-we-detect-frontier-model-misalignment|Notes on: How we detect frontier model misalignment]] — "OpenAI describes how its multi-layer monitoring system detects frontier-model misalignment"
+- [[Source Notes/notes-on-how-we-monitor-internal-coding-agents-for-misalignment|Notes on: How we monitor internal coding agents for misalignment]] — "OpenAI describes a low-latency monitoring system for its internal coding agents."
 - [[Source Notes/notes-on-securing-our-frontier-model-training-environment|Notes on: Securing our frontier model training environment]] — "OpenAI describes how it hardened containment"
+- [[Evergreen Notes/real-time-monitors-read-chains-of-thought-and-that-bet-is-the-weak-link|Real-time monitors read chains of thought, and that bet is the weak link]] — "OpenAI reported excluding less than 0.1 percent of agentic traffic"
 
 ## Relations
 
 - contrasts with [[Entities/Concept/strong-supervision-directly-on-cots|strong supervision directly on CoTs]] — "OpenAI recommends refraining from strong supervision directly on CoTs" ([[Source Notes/notes-on-detecting-misbehavior-in-frontier-reasoning-models|Notes on: Detecting misbehavior in frontier reasoning models]])
+- has part [[Entities/Concept/internal-coding-agents|internal coding agents]] — "OpenAI describes a low-latency monitoring system for its internal coding agents." ([[Source Notes/notes-on-how-we-monitor-internal-coding-agents-for-misalignment|Notes on: How we monitor internal coding agents for misalignment]])
 - proposed [[Entities/Concept/containment|containment]] — "OpenAI's containment design shows the mechanism at training scale" ([[Evergreen Notes/live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox|Live-internet evals need perimeters and an offline world, not just a sandbox]])
+- proposed [[Entities/Method/control-evaluations|control evaluations]] — "OpenAI plans control evaluations to estimate monitor recall on adversarially-constructed distributions" ([[Source Notes/notes-on-how-we-monitor-internal-coding-agents-for-misalignment|Notes on: How we monitor internal coding agents for misalignment]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

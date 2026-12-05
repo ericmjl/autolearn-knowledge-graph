@@ -2,7 +2,7 @@
 title: "BrowseComp"
 ---
 
-BrowseComp is a benchmark used to measure accuracy of training approaches and checkpoints, with scores reported as percentages.
+BrowseComp is a benchmark/evaluation used to measure multi-agent research and deep-research performance, where token usage explains 80% of performance variance.
 
 **Type:** Dataset  
 **Mentioned in:** 3 notes

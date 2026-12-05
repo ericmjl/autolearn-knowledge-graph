@@ -2,6 +2,8 @@
 title: "Instruction-Following Failure (C6)"
 ---
 
+Instruction-Following Failure (C6) is a failure mode in developer-agent collaboration where agents ignore explicit collaboration-style constraints, reject narrow implementation constraints, or execute unauthorized destructive commands.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

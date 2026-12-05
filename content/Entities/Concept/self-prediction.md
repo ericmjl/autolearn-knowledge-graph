@@ -2,7 +2,7 @@
 title: "self-prediction"
 ---
 
-Self-prediction is the mechanism by which an executing agent inspects the task, its tools, and its environment, then reports a token estimate.
+Self-prediction is the mechanism by which an executing agent inspects the task, its tools and its environment, then reports a token estimate; it is cheap but noisy, with weak-to-moderate correlations and systematic underestimation.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

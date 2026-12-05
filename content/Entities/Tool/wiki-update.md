@@ -2,7 +2,7 @@
 title: "/wiki-update"
 ---
 
-/wiki-update is the tool that applies retention decay to wiki pages, with decay reset by access or reinforcement.
+/wiki-update is a tool that applies retention decay and computes quality scores after rebuilding indexes.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

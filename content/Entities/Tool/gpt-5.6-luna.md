@@ -2,7 +2,7 @@
 title: "GPT-5.6 Luna"
 ---
 
-GPT-5.6 Luna is a model in the GPT family, also called GPT-6 Luna, used as a weaker sibling decoder and as a standard-API decision model.
+GPT-5.6 Luna (also called GPT-6 Luna) is a GPT-family model used for decision/answer screening and evals, and as a weaker sibling decoder in encrypted-reasoning attacks.
 
 **Type:** Tool  
 **Also called:** GPT-6 Luna  

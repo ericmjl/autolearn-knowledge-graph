@@ -2,7 +2,7 @@
 title: "token consumption"
 ---
 
-Token consumption is an input, not an output.
+Token consumption is the input-side token use in agentic coding tasks, measured to show where tokens go, which models are efficient, and whether agents can predict their own cost.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

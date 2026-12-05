@@ -2,6 +2,8 @@
 title: "GAUGE"
 ---
 
+GAUGE is a paper about when not to trust LLM-as-a-judge in user-simulated evaluation of task-oriented agents.
+
 **Type:** Paper  
 **Mentioned in:** 2 notes
 
