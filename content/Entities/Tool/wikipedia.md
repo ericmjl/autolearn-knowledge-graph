@@ -3,11 +3,12 @@ title: "Wikipedia"
 ---
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/compiled-wikis-beat-per-query-rag-at-moderate-scale|Compiled wikis pay off when recurring synthesis outweighs ingest cost]] — "If you would benefit from a Wikipedia article someone already wrote about your topic, compile"
+- [[Source Notes/notes-on-retrieval-augmented-generation-for-knowledge-intensive-nlp-tasks|Notes on: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks]] — "a dense vector index of Wikipedia accessed through a pre-trained neural retriever"
 
 ## Relations
 

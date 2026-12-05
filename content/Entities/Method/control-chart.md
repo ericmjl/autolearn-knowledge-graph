@@ -2,6 +2,8 @@
 title: "control chart"
 ---
 
+A control chart is a statistical process control technique that uses moving average and standard-deviation bands on metrics such as output-format conformance, tool-call success rate, mean trajectory length, and judge score distribution to catch gradual departure from the historical distribution.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

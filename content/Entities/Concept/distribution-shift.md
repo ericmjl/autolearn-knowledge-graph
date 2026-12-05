@@ -2,7 +2,7 @@
 title: "distribution shift"
 ---
 
-Distribution shift is the shift that begins at launch, not at the end of development.
+Distribution shift is the change in production conditions after launch that makes clean held-out splits and short-trained probes unreliable, led by sequence-length mismatch.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

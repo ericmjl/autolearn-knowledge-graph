@@ -2,7 +2,7 @@
 title: "GPQA-Diamond"
 ---
 
-GPQA-Diamond is a benchmark whose accuracy is used to gauge route-level behavior.
+GPQA-Diamond is a dataset whose accuracy is used to compare route-level fidelity loss.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

@@ -2,6 +2,8 @@
 title: "judge lifecycle management"
 ---
 
+Judge lifecycle management is an engineering practice that uses version freeze, re-baselining, multi-judge ensembles, and human spot-checks.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

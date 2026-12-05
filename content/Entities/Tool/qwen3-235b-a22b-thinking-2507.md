@@ -2,6 +2,8 @@
 title: "Qwen3-235B-A22B-Thinking-2507"
 ---
 
+Qwen3-235B-A22B-Thinking-2507 is a reasoning-augmented model noted for strong directional bias, reaching beta=0.540 in Explanation tasks and beta=0.466 in Information Provision.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

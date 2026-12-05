@@ -2,7 +2,7 @@
 title: "Organization entities"
 ---
 
-90 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
+91 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Organization/anthropic|Anthropic]] (34)
 - [[Entities/Organization/openai|OpenAI]] (19)
@@ -12,13 +12,14 @@ title: "Organization entities"
 - [[Entities/Organization/google-deepmind|Google DeepMind]] (4)
 - [[Entities/Organization/splunk|Splunk]] (4): Splunk is an organization whose Agent Observability platform evaluates agent behavior, performance, token cost and guardrails across production traffic, and whose Eval-G1 models score and protect interactions at low cost.
 - [[Entities/Organization/atlan|Atlan]] (3): Atlan is an organization whose guidance and analysis cover RAG freshness, index-based wiki scale limits, and the tradeoff between LLM wiki and RAG.
-- [[Entities/Organization/braintrust|Braintrust]] (3): Braintrust is an organization that fine-tunes models and argues that agent observability is the layer that captures every step an AI agent takes.
+- [[Entities/Organization/braintrust|Braintrust]] (3): Braintrust is an organization that fine-tunes models and argues for agent observability and judge version management and periodic re-baselining as standard practice.
 - [[Entities/Organization/amazon-web-services|Amazon Web Services]] (2)
 - [[Entities/Organization/andreessen-horowitz|Andreessen Horowitz]] (2)
 - [[Entities/Organization/arize|Arize]] (2): Arize is an organization whose tutorial builds agent evals from traces as a closed loop, covering trace review, failure taxonomy, judge calibration, and regression suites.
 - [[Entities/Organization/asana|Asana]] (2): Asana is an organization that builds custom, customer-feedback-driven benchmarks to choose models for each call type in one agent execution, then grades them with a four-stage pipeline reporting cost, latency, and correctness.
 - [[Entities/Organization/aws|AWS]] (2): AWS is an organization that describes a nine-stage, multi-level evaluation framework for production agents and built Firecracker for Lambda, powering AWS Lambda, E2B, and Vercel Sandbox.
 - [[Entities/Organization/blaxel|Blaxel]] (2): Blaxel is an organization behind a source on agent sandbox egress control and outbound allow-listing, measuring computer-use agent exfiltration success up to 85%.
+- [[Entities/Organization/cursor|Cursor]] (2)
 - [[Entities/Organization/github|GitHub]] (2): GitHub is an organization whose examples illustrate agentic-engineering patterns and whose repositories and pull requests are targets for agent behavior.
 - [[Entities/Organization/goodfire|Goodfire]] (2): Goodfire is an organization whose research studies reward hacking in top open-source models and activation probes that read internal representations of cheating.
 - [[Entities/Organization/google-research|Google Research]] (2): Google Research is an organization that evaluates agent architectures and builds LLM-based autoraters for retrieval-augmented generation.
@@ -29,6 +30,7 @@ title: "Organization entities"
 - [[Entities/Organization/langfuse|Langfuse]] (2)
 - [[Entities/Organization/managed-code|Managed Code]] (2): Managed Code is an organization whose 2026 write-up reports that heavy agentic setups can cost more than the humans they replace and argues for scoping agents to bounded, verifiable tasks and measuring cost per accepted result.
 - [[Entities/Organization/microsoft|Microsoft]] (2)
+- [[Entities/Organization/owasp|OWASP]] (2): OWASP is an organization whose guidance attaches provenance to every memory write.
 - [[Entities/Organization/qodo|Qodo]] (2): Qodo is an organization that built a new agentic eval framework to better capture gains on longer, more complex tasks.
 - [[Entities/Organization/sierra|Sierra]] (2): Sierra is an organization whose tau-bench evaluates agents on dynamic, multi-exchange tasks with LLM-simulated users and programmatic APIs.
 - [[Entities/Organization/strongdm|StrongDM]] (2): StrongDM is an organization that runs a Level 5 pipeline and treats validation scenarios as holdout sets stored outside the codebase, evaluated by a separate system asking whether a real user got what they came for.
@@ -50,7 +52,6 @@ title: "Organization entities"
 - [[Entities/Organization/composo-blog|Composo Blog]] (1)
 - [[Entities/Organization/congress|Congress]] (1): Congress is an organization that oversees U.S. federal agencies.
 - [[Entities/Organization/cresta|Cresta]] (1): Cresta is an organization whose forward-deployed team evaluates customer-experience agents at scale.
-- [[Entities/Organization/cursor|Cursor]] (1)
 - [[Entities/Organization/deepmind|DeepMind]] (1)
 - [[Entities/Organization/devsecops-teams|DevSecOps teams]] (1)
 - [[Entities/Organization/ellis-institute-tübingen|ELLIS Institute Tübingen]] (1)
@@ -78,13 +79,13 @@ title: "Organization entities"
 - [[Entities/Organization/moonshot|Moonshot]] (1): Moonshot is an organization behind the Kimi models.
 - [[Entities/Organization/moonshot-ai|Moonshot AI]] (1): Moonshot AI is the developer of Kimi.
 - [[Entities/Organization/nsfocus|NSFOCUS]] (1)
-- [[Entities/Organization/owasp|OWASP]] (1): OWASP is an organization whose guidance attaches provenance to every memory write.
 - [[Entities/Organization/palisade-research|Palisade Research]] (1)
 - [[Entities/Organization/paradime-io|paradime-io]] (1)
 - [[Entities/Organization/philadelphia-police-department|Philadelphia Police Department]] (1)
 - [[Entities/Organization/public-company-accounting-oversight-board|Public Company Accounting Oversight Board]] (1): The Public Company Accounting Oversight Board is an organization that oversees auditors through registration, inspection, standard setting and enforcement.
 - [[Entities/Organization/public-interest-oversight-board|Public Interest Oversight Board]] (1): The Public Interest Oversight Board is an organization that oversees IFAC.
 - [[Entities/Organization/red-hat|Red Hat]] (1)
+- [[Entities/Organization/solarwinds|SolarWinds]] (1)
 - [[Entities/Organization/strands-agents|Strands Agents]] (1): Strands Agents is an organization that ships a FaithfulnessEvaluator that scores the most recent agent turn against the full conversation history.
 - [[Entities/Organization/sygentai|SygentAI]] (1)
 - [[Entities/Organization/theagentcompany|TheAgentCompany]] (1)

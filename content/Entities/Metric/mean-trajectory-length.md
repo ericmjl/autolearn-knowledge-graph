@@ -2,7 +2,7 @@
 title: "mean trajectory length"
 ---
 
-Mean trajectory length is a metric tracked with SPC control charts to catch gradual departure early.
+Mean trajectory length is a metric tracked with statistical process control to catch gradual departure from the historical distribution.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

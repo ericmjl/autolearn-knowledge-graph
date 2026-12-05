@@ -2,6 +2,8 @@
 title: "Self-Preference Bias"
 ---
 
+Self-Preference Bias is the systematic favoring of a judge's own outputs.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "alert thresholds"
 ---
 
-Alert thresholds are rules for triggering alerts: when a dimension moves more than two standard deviations from the trailing 8-week mean, or when calibration agreement drops by more than 0.05.
+Alert thresholds are rules that fire when a dimension moves more than two standard deviations from the trailing 8-week mean or calibration agreement drops by more than 0.05; they are less effective than statistical process control for drift detection.
 
 **Type:** Concept  
 **Also called:** threshold alerts  

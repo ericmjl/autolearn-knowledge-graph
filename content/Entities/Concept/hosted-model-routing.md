@@ -2,6 +2,8 @@
 title: "hosted model routing"
 ---
 
+Hosted model routing is a stochastic process that Ventor-QTest audits.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

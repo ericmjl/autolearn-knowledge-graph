@@ -2,6 +2,8 @@
 title: "agent-as-claim lifecycle semantics"
 ---
 
+Agent-as-claim lifecycle semantics is a concept in which agent outputs propose lifecycle claims but do not themselves constitute lifecycle state; transitions advance only when gate-consumable evidence satisfies the predicate.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "probabilistic model"
 ---
 
+A probabilistic model is the core control unit of an agent, which makes agent performance drift structural rather than incidental.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

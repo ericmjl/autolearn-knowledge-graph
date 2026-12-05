@@ -25,3 +25,18 @@ Retrieval-augmented generation (RAG) is a technique that lets LLMs retrieve and 
 - **Hybrid search mitigates vector-search misses.** Combining traditional full-text search results with vector-retrieved chunks, then feeding combined text into the model, helps recover key facts semantic search may miss.
 - **RAG poisoning can mislead models.** Models may retrieve factually correct but misleading sources, struggle with conflicting information, or merge outdated and updated details; a 2026 study found models easily misled by wrong answers matching their own mistakes.
 - **Models may not recognize uncertainty.** Without specific training, LLMs may generate answers even when they lack sufficient information to provide a reliable response.
+
+## Entities mentioned
+
+- [[Entities/Concept/embeddings|embeddings]] (Concept)
+- [[Entities/Concept/hallucination|hallucination]] (Concept)
+- [[Entities/Concept/hybrid-search|hybrid search]] (Concept)
+- [[Entities/Concept/rag|RAG]] (Concept)
+- [[Entities/Concept/rag-poisoning|RAG poisoning]] (Concept)
+- [[Entities/Concept/retraining|retraining]] (Concept)
+- [[Entities/Concept/uncertainty|Uncertainty]] (Concept)
+- [[Entities/Method/chunking|chunking]] (Method)
+- [[Entities/Method/full-text-search|full-text search]] (Method)
+- [[Entities/Method/prompt-stuffing|prompt stuffing]] (Method)
+- [[Entities/Tool/llms|LLMs]] (Tool)
+- [[Entities/Tool/vector-databases|vector databases]] (Tool)

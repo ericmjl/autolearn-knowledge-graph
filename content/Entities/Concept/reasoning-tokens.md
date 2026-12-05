@@ -1,0 +1,16 @@
+---
+title: "reasoning tokens"
+---
+
+**Type:** Concept  
+**Mentioned in:** 1 note
+
+## Notes that mention it
+
+- [[Source Notes/notes-on-reasoning-models-openai-api|Notes on: Reasoning models \| OpenAI API]] — "Reasoning models introduce reasoning tokens in addition to input and output tokens; they are not visible via the API but still occupy space in the model's context window and are billed as output tokens."
+
+## Relations
+
+No verified relations yet.
+
+Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

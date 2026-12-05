@@ -2,7 +2,7 @@
 title: "Adaptive delegation"
 ---
 
-Adaptive delegation is the pattern where each successful AI-assisted task raises the learner's tendency to delegate further and lowers the skill available for the next independent task, so harm grows across weeks rather than minutes.
+Adaptive delegation is a pattern where each successful AI-assisted task raises the learner's tendency to delegate further, compounding skill loss across weeks; the coupled system has two attracting equilibria separated by an interior saddle.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

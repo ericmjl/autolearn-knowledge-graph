@@ -5,7 +5,7 @@ title: "Compaction"
 Compaction is a method agent systems use when they run low on tokens in their context window: it shrinks older messages (trimming, clearing, or summarizing them) while preserving recent context and tool-call integrity, keeping history inside the context window.
 
 **Type:** Method  
-**Mentioned in:** 9 notes
+**Mentioned in:** 10 notes
 
 ## Notes that mention it
 
@@ -18,9 +18,11 @@ Compaction is a method agent systems use when they run low on tokens in their co
 - [[Source Notes/notes-on-effective-context-engineering-for-ai-agents|Notes on: Effective context engineering for AI agents]] — "For long-horizon tasks, agents use compaction, structured note-taking, and multi-agent architectures instead of relying on a bigger window."
 - [[Source Notes/notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed|Notes on: OpenAI’s August fix for theft of reasoning traces was quickly bypassed]] — "Compaction's portability across models exists"
 - [[Source Notes/notes-on-optimal-context-window-for-coding-agents-langwatch|Notes on: Optimal Context Window for Coding Agents \| LangWatch]] — "compaction carries a real behavioural cost"
+- [[Source Notes/notes-on-reasoning-models-openai-api|Notes on: Reasoning models \| OpenAI API]] — "automatic compaction through context_management emits a fresh update after the compaction item, while automatic truncation and the standalone /responses/compact endpoint still reject histories containing updates."
 
 ## Relations
 
+- contrasts with [[Entities/Concept/automatic-truncation|automatic truncation]] — "automatic compaction through context_management emits a fresh update after the compaction item, while automatic truncation and the standalone /responses/compact endpoint still reject histories containing updates." ([[Source Notes/notes-on-reasoning-models-openai-api|Notes on: Reasoning models \| OpenAI API]])
 - contrasts with [[Entities/Method/clearing|Clearing]] — "lossiness runs a spectrum from lossless (clearing, memory on what is saved) to lossy (compaction)" ([[Source Notes/notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook|Notes on: Context engineering: memory, compaction, and tool clearing \| Claude Cookbook]])
 - measured by [[Entities/Metric/operator-corrections|operator corrections]] — "operator corrections rise to 41.9% in the five steps after a compaction against a 17.7% within-session baseline" ([[Source Notes/notes-on-optimal-context-window-for-coding-agents-langwatch|Notes on: Optimal Context Window for Coding Agents \| LangWatch]])
 - measured by [[Entities/Metric/peak|peak]] — "Compaction (trigger 180K) held the peak at 169,164 with a ~2,783-token summary" ([[Evergreen Notes/clearing-compaction-and-memory-divide-context-management-by-failure-mode|Clearing, compaction, and memory divide context management by failure mode]])

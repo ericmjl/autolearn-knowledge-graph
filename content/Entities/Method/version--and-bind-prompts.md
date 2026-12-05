@@ -2,6 +2,8 @@
 title: "version- and bind-prompts"
 ---
 
+Version- and bind-prompts is an engineering practice of versioning and binding prompts with model and tool-schema versions.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

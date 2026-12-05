@@ -2,7 +2,7 @@
 title: "CI"
 ---
 
-CI is the check in the eval workflow that rejects model-swap PRs whose drift card is more than 35 days old and runs golden eval sets with a refresh cadence and per-PR subsets.
+CI is the continuous-integration gate that runs eval checks and rejects model-swap PRs or fails builds when pass rate drops below the bar or drift cards are too old.
 
 **Type:** Tool  
 **Mentioned in:** 4 notes

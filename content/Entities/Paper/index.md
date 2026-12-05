@@ -2,7 +2,7 @@
 title: "Paper entities"
 ---
 
-107 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
+112 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Paper/agent-drift|Agent Drift]] (3): Agent Drift is a paper that defines agent drift as progressive degradation of agent behavior, decision quality, and inter-agent coherence over extended interaction sequences, and proposes the Agent Stability Index and mitigations.
 - [[Entities/Paper/2017-ndss-paper|2017 NDSS paper]] (2)
@@ -93,8 +93,13 @@ title: "Paper entities"
 - [[Entities/Paper/proctor-field-report|PROCTOR field report]] (1): The PROCTOR field report is a paper showing that in a closed optimization loop the judge sits in the position of final authority while measuring something narrower than the task.
 - [[Entities/Paper/progent|Progent]] (1)
 - [[Entities/Paper/qd-for-rag|QD-for-RAG]] (1): QD-for-RAG is a paper showing that decomposing a multi-hop query into focused sub-queries, retrieving passages for each, and re-ranking the merged pool with an off-the-shelf cross-encoder improves retrieval and answer quality.
+- [[Entities/Paper/question-decomposition-for-retrieval-augmented-generation|Question Decomposition for Retrieval-Augmented Generation]] (1)
+- [[Entities/Paper/rag-security-cheat-sheet|RAG Security Cheat Sheet]] (1)
+- [[Entities/Paper/ragshield|RAGShield]] (1)
+- [[Entities/Paper/react-synergizing-reasoning-and-acting-in-language-models|ReAct: Synergizing Reasoning and Acting in Language Models]] (1)
 - [[Entities/Paper/reliability-without-validity|Reliability without Validity]] (1): Reliability without Validity is a systematic, large-scale evaluation of LLM-as-a-Judge models across agreement, consistency, and bias.
 - [[Entities/Paper/reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models-across-agreement-consistency-and-bias|Reliability without Validity: A Systematic, Large-Scale Evaluation of LLM-as-a-Judge Models Across Agreement, Consistency, and Bias]] (1)
+- [[Entities/Paper/retrieval-augmented-generation-for-knowledge-intensive-nlp-tasks|Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks]] (1)
 - [[Entities/Paper/safeconflict-bias|SafeConflict-Bias]] (1): SafeConflict-Bias is a paper showing that once the transcript is visible, an arbiter weights social cues instead of conflicting evidence.
 - [[Entities/Paper/security-cheat-sheet|Security cheat sheet]] (1): Security cheat sheet is a paper that lists provenance, delimiter, per-chunk access control, and fail-closed controls that stop attacks before poisoned content reaches the model.
 - [[Entities/Paper/sentinelagent|SentinelAgent]] (1): SentinelAgent is a paper that models execution as a dynamic interaction graph, with agents and tools as nodes and typed, timestamped edges for messages and invocations, labels nodes and edges with behavioral status at runtime, and makes coordination auditable by surfacing drift as anomalous subgraphs.

@@ -2,7 +2,7 @@
 title: "Machiavellian Judges"
 ---
 
-Machiavellian Judges are strong judges that recognize quality yet favor their own outputs.
+Machiavellian Judges are strong judges that recognize quality yet favor their own outputs; high-discriminability models with beta > 0.08 are unreliable as judges.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

@@ -27,3 +27,18 @@ The synthesis neither input states alone: the re-derivation is not a scheduled t
 ## What this builds on
 
 - [[escalation-on-a-confidence-threshold-survives-traffic-shift-and-model-swaps|Escalation on a confidence threshold survives traffic shift and model swaps]]
+
+## Entities mentioned
+
+- [[Entities/Concept/abstention-errors|abstention errors]] (Concept)
+- [[Entities/Concept/confidence-band|confidence band]] (Concept)
+- [[Entities/Concept/escalation-policy|escalation policy]] (Concept)
+- [[Entities/Concept/hard-gates|hard gates]] (Concept)
+- [[Entities/Concept/magic-number|magic number]] (Concept)
+- [[Entities/Concept/per-slice-error-bands|per-slice error bands]] (Concept)
+- [[Entities/Concept/risk-coverage-plot|risk-coverage plot]] (Concept)
+- [[Entities/Concept/risk-coverage-tradeoff|risk-coverage tradeoff]] (Concept)
+- [[Entities/Concept/verifier-agreement|verifier agreement]] (Concept)
+- [[Entities/Method/evidence-refresh|evidence refresh]] (Method)
+- [[Entities/Method/fresh-measurement|fresh measurement]] (Method)
+- [[Entities/Method/scheduled-tune|scheduled tune]] (Method)

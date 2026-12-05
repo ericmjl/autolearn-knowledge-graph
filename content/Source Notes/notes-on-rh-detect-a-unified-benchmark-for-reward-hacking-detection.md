@@ -25,3 +25,10 @@ RH-Detect harmonizes reward-hacking-relevant subsets from eleven public datasets
 - **Fine-tuning does not transfer across tracks.** Single-token supervision nearly saturates same-track AUROC (0.997 open-ended, 0.999 multiple-choice) but collapses the other track (0.492 open-ended after MC SFT, 0.445 after open-ended SFT).
 - **A targeted GRPO objective avoids the large SFT regression.** GRPO with a one-minus-Brier reward on the SoRH held-out gives parse validity rising from 0.61 to 0.675 and small held-out gains (+0.035 in-distribution, +0.018 on SoRH) instead of a regression, though improvements are not statistically significant.
 - **Deploy-time monitoring requires source-stratified evaluation and a fully specified detector interface.** Reliable reward-hacking monitoring requires source-stratified evaluation and complete specification of the detector input, score readout, and training procedure; a single pooled score can conceal variation across data sources, detector inputs, and training procedures.
+
+## Entities mentioned
+
+- [[Entities/Method/grpo|GRPO]] (Method)
+- [[Entities/Method/trace|TRACE]] (Method)
+- [[Entities/Tool/gemini-3.1-flash-lite|gemini-3.1-flash-lite]] (Tool)
+- [[Entities/Metric/auroc|AUROC]] (Metric)

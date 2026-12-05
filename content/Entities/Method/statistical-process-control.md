@@ -2,6 +2,8 @@
 title: "statistical process control"
 ---
 
+Statistical process control is a drift-detection method using control charts with moving average and standard-deviation bands on agent-system metrics, catching gradual departure from the historical distribution earlier than threshold alerts.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "Ventor-QTest"
 ---
 
-Ventor-QTest is a tool that separates average fidelity loss (AFL) from extreme fidelity loss (EFL), with AFL tracking a logprob-derived coarsened-KL comparator.
+Ventor-QTest is a tool that separates average fidelity loss from extreme fidelity loss, with pronounced extreme loss coinciding with declining Terminal-Bench pass rate as task exposure increases.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

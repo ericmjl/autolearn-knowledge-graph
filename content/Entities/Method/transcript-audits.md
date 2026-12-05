@@ -2,15 +2,16 @@
 title: "transcript audits"
 ---
 
-Transcript audits are checks graders run to rule out reward hacking.
+Transcript audits are automated checks run by graders to confirm that an agent actually performed the task rather than reward hacking.
 
 **Type:** Method  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure|Cybersecurity evals reward outcomes over methods and harness structure]] — "graders run transcript audits to rule out reward hacking"
 - [[Source Notes/notes-on-patterns-for-building-cybersecurity-evals|Notes on: Patterns for Building Cybersecurity Evals]] — "Outcome-based grading needs transcript audits."
+- [[Source Notes/notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor|Notes on: Reward hacking is swamping model intelligence gains · Cursor]] — "Transcript audits by a separate auditor agent measure reward hacking without seeing the outcome."
 
 ## Relations
 

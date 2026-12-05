@@ -6,12 +6,13 @@ A reasoning trace is the reasoning output given to an LLM monitor to flag exploi
 
 **Type:** Concept  
 **Also called:** reasoning traces  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent|Chain-of-thought monitoring catches hack presence, but training against it hides the intent]] — "a plain LLM monitor given the reasoning trace flags exploits"
 - [[Source Notes/notes-on-detecting-and-preventing-distillation-attacks|Notes on: Detecting and preventing distillation attacks]] — "Moonshot (Kimi models) employed hundreds of fraudulent accounts across multiple access pathways, and in a later phase attempted to extract and reconstruct Claude's reasoning traces."
+- [[Source Notes/notes-on-react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2023|Notes on: ReAct: Synergizing Reasoning and Acting in Language Models (Yao et al., ICLR 2023)]] — "ReAct interleaves reasoning traces and task-specific actions so an LLM can both plan and act, rather than treating reasoning and acting as separate modules."
 
 ## Relations
 

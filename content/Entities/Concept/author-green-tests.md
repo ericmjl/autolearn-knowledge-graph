@@ -2,6 +2,8 @@
 title: "author green tests"
 ---
 
+Author green tests are the author's own passing smoke or tests that can miss real defects; independent review catches what they miss.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

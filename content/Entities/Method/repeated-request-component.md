@@ -2,6 +2,8 @@
 title: "repeated-request component"
 ---
 
+The repeated-request component measures average fidelity loss (AFL) by sending each frozen constrained context to the target multiple times and reconstructing a categorical output distribution from returned text counts.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

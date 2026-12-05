@@ -2,6 +2,8 @@
 title: "A4 evidence-gated loop"
 ---
 
+A4 evidence-gated loop is a method that turns a review signal into an enforced lifecycle gate, reducing amplification of visible-pass/hidden-fail cells under green-but-wrong faults, though it is overhead on clean tasks.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

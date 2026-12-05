@@ -5,11 +5,12 @@ title: "Fail-closed behavior"
 Fail-closed behavior is a property in which failures return errors, nothing, or regenerated results instead of answering from model memory or serving stale data.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/grounding-holds-only-when-every-rag-stage-fails-closed|Grounding holds only when every RAG stage fails closed]] — "Fail-closed behavior ties it together"
+- [[Source Notes/notes-on-retrieval-augmented-generation-rag-security-cheat-sheet|Notes on: Retrieval-Augmented Generation (RAG) Security Cheat Sheet¶]] — "Fail-closed behavior is required at every stage."
 
 ## Relations
 

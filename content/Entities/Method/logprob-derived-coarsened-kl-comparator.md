@@ -2,6 +2,8 @@
 title: "logprob-derived coarsened-KL comparator"
 ---
 
+A logprob-derived coarsened-KL comparator is a reference statistic that AFL shows strong linear descriptive agreement with.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

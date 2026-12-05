@@ -2,6 +2,8 @@
 title: "False-refusal rate"
 ---
 
+False-refusal rate is a metric for how often a system refuses legitimate requests.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

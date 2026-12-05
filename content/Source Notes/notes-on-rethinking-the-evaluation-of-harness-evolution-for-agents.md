@@ -25,3 +25,16 @@ The paper re-examines how harness evolution is evaluated and argues that existin
 - **Long-horizon games combine hard headroom, out-of-distribution dynamics, and granular feedback.** ARC-AGI-3 and EdgeBench are challenging, out-of-distribution, and designed to give continuous, fine-grained feedback (pass rates, failing tests, scores) that guards against regression, so the best score achieved across the trajectory is compared.
 - **Terminal-Bench is insensitive to harness design.** Agents already score high, the remaining failures may stem from the model rather than the harness, and a minimal shell tool plus basic prompt suffices for most solvable tasks, so modifying prompts, tools, or middleware yields only marginal gains.
 - **Memory remains the dominant harness-modification interface in long-horizon games.** The meta agent diagnoses failures, breaks redundant loops, and flags overlooked details; it is most effective on tasks requiring deep exploration along a single path and sometimes neglects breadth, failing to prompt exploration of alternative directions; Claude writes concise verdicts while GPT writes plans.
+
+## Entities mentioned
+
+- [[Entities/Concept/harness-evolution|harness evolution]] (Concept)
+- [[Entities/Concept/pass-1|pass@1]] (Concept)
+- [[Entities/Concept/test-time-scaling|test-time scaling]] (Concept)
+- [[Entities/Concept/unit-test-cases|unit test cases]] (Concept)
+- [[Entities/Concept/verifiable-feedback|verifiable feedback]] (Concept)
+- [[Entities/Method/parallel-sampling|Parallel Sampling]] (Method)
+- [[Entities/Method/sequential-refinement|Sequential Refinement]] (Method)
+- [[Entities/Dataset/arc-agi-3|ARC-AGI-3]] (Dataset)
+- [[Entities/Dataset/edgebench|EdgeBench]] (Dataset)
+- [[Entities/Dataset/terminal-bench-2.0|Terminal-Bench 2.0]] (Dataset)

@@ -2,6 +2,8 @@
 title: "difference-of-means baseline"
 ---
 
+A difference-of-means baseline is a comparison baseline for token- and response-level detection that RET outperforms.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

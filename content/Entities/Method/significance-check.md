@@ -2,6 +2,8 @@
 title: "significance check"
 ---
 
+A significance check compares every run against a known-good baseline using a meaningful delta plus about 2-sigma, with a two-proportion z-test for rates and the SE of a difference for continuous metrics.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

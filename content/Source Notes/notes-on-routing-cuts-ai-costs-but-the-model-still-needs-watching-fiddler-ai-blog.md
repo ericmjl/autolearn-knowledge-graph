@@ -25,3 +25,10 @@ According to the article, LLM routers cut per-request cost by sending each reque
 - **The Evaluation Trust Tax leaks routing savings back out as evaluation cost.** If verifying routed traffic requires sending every response to an external LLM-as-a-judge, the savings from routing leak back out as an Evaluation Trust Tax.
 - **Purpose-built in-environment evaluators avoid the tax.** Fiddler Centor Models are purpose-built evaluators benchmarked for the evaluation task itself, running with low latency and no external LLM API costs, so verification economics do not undercut routing economics.
 - **An AI control plane puts cost, evaluation, and governance in one system.** A model gateway for token budgets and adaptive routing across cost, latency, and accuracy belongs alongside evaluation and governance; spend enforcement and quality verification must live in one system rather than two tools that never compare notes.
+
+## Entities mentioned
+
+- [[Entities/Concept/governance|governance]] (Concept)
+- [[Entities/Concept/quality-bar|quality bar]] (Concept)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/routing|routing]] (Method)

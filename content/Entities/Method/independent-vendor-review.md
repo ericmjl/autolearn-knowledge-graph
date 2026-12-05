@@ -2,6 +2,8 @@
 title: "independent-vendor review"
 ---
 
+Independent-vendor review is a review method that catches defects the author's own green tests miss.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

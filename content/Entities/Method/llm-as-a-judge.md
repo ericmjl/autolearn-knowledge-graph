@@ -6,7 +6,7 @@ LLM-as-a-judge is a method where a language model scores or labels outputs, used
 
 **Type:** Method  
 **Also called:** LLM judge, LLM judges, LLM-as-judge, LLM-as-judge pipeline  
-**Mentioned in:** 42 notes
+**Mentioned in:** 44 notes
 
 ## Notes that mention it
 
@@ -50,6 +50,8 @@ LLM-as-a-judge is a method where a language model scores or labels outputs, used
 - [[Source Notes/notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co|Notes on: LLM-as-Judge Drift: When Your Evaluator Upgrades and All Your Numbers Move - TianPan.co]] — "An LLM-as-judge pipeline runs two clocks, not one"
 - [[Source Notes/notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive|Notes on: Online vs offline evaluation for LLM apps \| HoneyHive]] — "Python evaluators can often run at 100% while LLM judges are sampled"
 - [[Source Notes/notes-on-performance-drift-in-agent-systems|Notes on: Performance Drift in Agent Systems]] — "LLM-as-a-Judge carries documented length, position, self-preference, and authority bias, a 2025 rubric-attack vector, and judge model drift when the judge is upgraded"
+- [[Source Notes/notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning|Notes on: Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning]] — "scores outputs with an LLM-as-a-Judge"
+- [[Source Notes/notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog|Notes on: Routing Cuts AI Costs But the Model Still Needs Watching \| Fiddler AI Blog]] — "If verifying routed traffic requires sending every response to an external LLM-as-a-judge"
 - [[Source Notes/notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow|Notes on: Why Did Your LLM Golden Dataset Go Stale? A Maintenance and Sampling Workflow]] — "recalibrate the LLM judge against the newly adjudicated sample before scaling it."
 - [[Evergreen Notes/real-deployment-resources-make-audit-transcripts-harder-to-spot-as-synthetic|Real deployment resources make audit transcripts harder to spot as synthetic]] — "an LLM judge is repeatedly asked to rank an eval transcript against a deployment transcript"
 

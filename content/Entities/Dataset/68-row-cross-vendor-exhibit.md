@@ -2,6 +2,8 @@
 title: "68-row cross-vendor exhibit"
 ---
 
+A refreshed cross-vendor exhibit of 68 high/critical independent-vendor review findings across 26 stories, all resolved.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

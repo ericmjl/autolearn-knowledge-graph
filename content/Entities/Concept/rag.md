@@ -5,7 +5,7 @@ title: "RAG"
 RAG (retrieval-augmented generation) is a concept in which external documents are retrieved and re-incorporated on every question, re-deriving knowledge from scratch each time.
 
 **Type:** Concept  
-**Mentioned in:** 14 notes
+**Mentioned in:** 18 notes
 
 ## Notes that mention it
 
@@ -23,12 +23,22 @@ RAG (retrieval-augmented generation) is a concept in which external documents ar
 - [[Source Notes/notes-on-llm-wiki-vs-rag-the-karpathy-concept-and-enterprise-reality|Notes on: LLM Wiki vs RAG: The Karpathy Concept and Enterprise Reality]] — "the LLM wiki and RAG are two answers to the same question at different scales"
 - [[Source Notes/notes-on-llm-wiki-vs-rag-when-does-each-approach-win-learnai|Notes on: LLM Wiki vs RAG: When Does Each Approach Win? \| LearnAI]] — "RAG scales to millions of documents because the index is built once and shared"
 - [[Source Notes/notes-on-mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk|Notes on: Mastering RAG: 8 Failure Modes to Evaluate Before Going to Production \| Splunk]] — "Splunk argues that RAG systems fail quietly in production"
+- [[Source Notes/notes-on-retrieval-augmented-generation-rag-security-cheat-sheet|Notes on: Retrieval-Augmented Generation (RAG) Security Cheat Sheet¶]] — "The OWASP RAG Security Cheat Sheet argues that RAG does not reduce risk so much as redistribute it"
+- [[Source Notes/notes-on-retrieval-augmented-generation-wikipedia|Notes on: Retrieval-augmented generation (Wikipedia)]] — "Retrieval-augmented generation (RAG) is a technique that lets LLMs retrieve and incorporate information from external data sources before generating responses"
+- [[Source Notes/notes-on-retrieval-augmented-generation-for-knowledge-intensive-nlp-tasks|Notes on: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks]] — "The source introduces retrieval-augmented generation (RAG), which combines a pre-trained parametric seq2seq model with a non-parametric memory"
+- [[Source Notes/notes-on-retrieval-augmented-generation-with-conflicting-evidence|Notes on: Retrieval-Augmented Generation with Conflicting Evidence]] — "Existing RAG systems typically treat information conflicts in isolation, focusing on either filtering out incorrect information or handling ambiguous queries with multiple valid answers"
 
 ## Relations
 
 - contrasts with [[Entities/Concept/knowledge-graphs|knowledge graphs]] — "RAG, memory systems, and knowledge graphs each fail differently: RAG through document staleness, memory through personalization drift, and knowledge graphs through entity decay." ([[Source Notes/notes-on-llm-knowledge-base-freshness-scoring-metrics-and-framework|Notes on: LLM Knowledge Base Freshness Scoring: Metrics and Framework]])
 - contrasts with [[Entities/Method/memory|Memory]] — "RAG, memory systems, and knowledge graphs each fail differently: RAG through document staleness, memory through personalization drift, and knowledge graphs through entity decay." ([[Source Notes/notes-on-llm-knowledge-base-freshness-scoring-metrics-and-framework|Notes on: LLM Knowledge Base Freshness Scoring: Metrics and Framework]])
+- contrasts with [[Entities/Concept/parametric-only-seq2seq-baseline|parametric-only seq2seq baseline]] — "For language generation tasks, RAG models generate more specific, diverse, and factual language than a state-of-the-art parametric-only seq2seq baseline." ([[Source Notes/notes-on-retrieval-augmented-generation-for-knowledge-intensive-nlp-tasks|Notes on: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks]])
+- contrasts with [[Entities/Concept/traditional-web-application-vulnerabilities|Traditional web application vulnerabilities]] — "RAG introduces a unique attack surface distinct from both traditional web application vulnerabilities and standalone LLM risks" ([[Source Notes/notes-on-retrieval-augmented-generation-rag-security-cheat-sheet|Notes on: Retrieval-Augmented Generation (RAG) Security Cheat Sheet¶]])
 - depends on [[Entities/Concept/hybrid-search|hybrid search]] — "forcing the addition of hybrid search and quietly becoming RAG" ([[Source Notes/notes-on-llm-wiki-is-not-a-rag-replacement-it-s-a-synthesis-time-decision|Notes on: LLM Wiki Is Not a RAG Replacement - It's a Synthesis-Time Decision]])
+- improves on [[Entities/Concept/hallucination|hallucination]] — "RAG reduces hallucinations but does not eliminate them." ([[Source Notes/notes-on-retrieval-augmented-generation-wikipedia|Notes on: Retrieval-augmented generation (Wikipedia)]])
+- improves on [[Entities/Concept/parametric-seq2seq-models|parametric seq2seq models]] — "RAG outperforms parametric seq2seq models and task-specific retrieve-and-extract architectures." ([[Source Notes/notes-on-retrieval-augmented-generation-for-knowledge-intensive-nlp-tasks|Notes on: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks]])
+- improves on [[Entities/Concept/retraining|retraining]] — "RAG lowers retraining cost." ([[Source Notes/notes-on-retrieval-augmented-generation-wikipedia|Notes on: Retrieval-augmented generation (Wikipedia)]])
+- improves on [[Entities/Method/task-specific-retrieve-and-extract-architectures|task-specific retrieve-and-extract architectures]] — "RAG outperforms parametric seq2seq models and task-specific retrieve-and-extract architectures." ([[Source Notes/notes-on-retrieval-augmented-generation-for-knowledge-intensive-nlp-tasks|Notes on: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks]])
 - part of [[Entities/Concept/freeze-axis|freeze axis]] — "LLM Wiki and RAG are not competitors but two positions on one freeze axis" ([[Source Notes/notes-on-llm-wiki-is-not-a-rag-replacement-it-s-a-synthesis-time-decision|Notes on: LLM Wiki Is Not a RAG Replacement - It's a Synthesis-Time Decision]])
 - part of [[Entities/Concept/llm-wiki|LLM Wiki]] — "above 500 pages LLM Wiki is a layer on top of RAG, not a replacement" ([[Source Notes/notes-on-llm-wiki-is-not-a-rag-replacement-it-s-a-synthesis-time-decision|Notes on: LLM Wiki Is Not a RAG Replacement - It's a Synthesis-Time Decision]])
 - contrasts with [[Entities/Tool/index.md|Index.md]] — "index.md avoids embedding-based RAG at moderate scale." ([[Source Notes/notes-on-llm-wiki-pattern-andrej-karpathy|Notes on: LLM Wiki pattern (Andrej Karpathy)]])

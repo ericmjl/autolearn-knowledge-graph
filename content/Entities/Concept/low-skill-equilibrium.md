@@ -2,6 +2,8 @@
 title: "low-skill equilibrium"
 ---
 
+The low-skill equilibrium is a long-run outcome that increasing AI capability can enlarge the basin of attraction toward, making delegation appear beneficial for longer while increasing the risk of eventual skill loss.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

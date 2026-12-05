@@ -2,7 +2,7 @@
 title: "AI assistance"
 ---
 
-AI assistance is the use of AI in work and learning that can improve short-run performance while reducing mastery of a new skill and not significantly speeding up learning.
+AI assistance is the use of AI in learning and work that can improve short-run performance while producing worse long-run performance than a no-AI baseline and reducing mastery of a new skill.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

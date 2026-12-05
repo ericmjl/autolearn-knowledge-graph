@@ -2,6 +2,8 @@
 title: "MultiMax"
 ---
 
+MultiMax is an attention-probe architecture that replaces the softmax average with a hard max per head, reducing long-context false-negative rate to 1.7%.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

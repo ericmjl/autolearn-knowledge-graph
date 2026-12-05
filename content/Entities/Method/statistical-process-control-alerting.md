@@ -2,6 +2,8 @@
 title: "statistical-process-control alerting"
 ---
 
+Statistical-process-control alerting is an alerting approach that uses statistical process control instead of simple thresholds.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

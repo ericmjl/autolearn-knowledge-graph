@@ -5,11 +5,12 @@ title: "OWASP"
 OWASP is an organization whose guidance attaches provenance to every memory write.
 
 **Type:** Organization  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents|Notes on: Compaction Laundering: Provenance Destruction in Context-Compacting Coding Agents]] — "OWASP guidance to attach provenance to every memory write arrived at the same fix independently"
+- [[Source Notes/notes-on-retrieval-augmented-generation-rag-security-cheat-sheet|Notes on: Retrieval-Augmented Generation (RAG) Security Cheat Sheet¶]] — "The OWASP RAG Security Cheat Sheet argues that RAG does not reduce risk so much as redistribute it"
 
 ## Relations
 

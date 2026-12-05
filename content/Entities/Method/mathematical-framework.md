@@ -2,6 +2,8 @@
 title: "mathematical framework"
 ---
 
+A mathematical framework for the long-run tradeoff of repeated AI assistance, tracking latent human skill level and delegation level to show how immediate task performance can improve while future independent skill erodes.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

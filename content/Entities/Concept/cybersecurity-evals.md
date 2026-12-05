@@ -2,6 +2,8 @@
 title: "Cybersecurity evals"
 ---
 
+Cybersecurity evals are evaluations built from four primitives: a sandboxed target, inputs that shape difficulty, tools, and a grader that returns immediate, typically deterministic feedback.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

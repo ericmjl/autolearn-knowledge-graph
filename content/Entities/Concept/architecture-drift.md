@@ -2,6 +2,8 @@
 title: "Architecture drift"
 ---
 
+Architecture drift is a failure mode in which a single wrong tool choice in an autonomous architecture can throw a trajectory off course for dozens of steps, magnifying model wobble into systemic failure.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

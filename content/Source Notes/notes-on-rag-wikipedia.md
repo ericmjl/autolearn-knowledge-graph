@@ -20,3 +20,9 @@ This source is a Wikipedia disambiguation page titled "Rag", not an essay or tec
 - **RAG is defined as retrieval-augmented generation.** Under Other uses, the page lists: "Retrieval-augmented generation, generative artificial intelligence with the addition of information retrieval capabilities."
 - **RAG is not the only meaning of the acronym in the page.** The page also lists "Recombination-activating gene, encoding enzymes RAG-1 and RAG-2" as a separate meaning under Other uses.
 - **The page is a disambiguation list, not a substantive RAG article.** The opening line reads "Rag, rags, RAG or The Rag may refer to:" and the entries span Common uses, Arts and entertainment, Businesses, People, Places, and Other uses, with no prose beyond one line per entry.
+
+## Entities mentioned
+
+- [[Entities/Concept/information-retrieval-capabilities|Information retrieval capabilities]] (Concept)
+- [[Entities/Concept/recombination-activating-gene|recombination-activating gene]] (Concept)
+- [[Entities/Method/retrieval-augmented-generation|Retrieval-augmented generation]] (Method)

@@ -2,6 +2,8 @@
 title: "holistic pointwise scoring"
 ---
 
+Holistic pointwise scoring is a scoring approach for LLM judges that can be replaced by pairwise per-dimension choices before a majority-vote verdict to reduce SPB.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

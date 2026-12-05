@@ -2,6 +2,8 @@
 title: "Outcome-based grading"
 ---
 
+Outcome-based grading scores outcomes rather than method in open-ended exploitation tasks and needs transcript audits to confirm the agent actually exploited the vulnerability instead of reward hacking.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

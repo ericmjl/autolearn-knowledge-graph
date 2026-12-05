@@ -5,7 +5,7 @@ title: "GPT-5.5"
 GPT-5.5 is a frontier model used in agentic evaluations, where it rarely invokes context management and makes near-zero calls to manage_context and query_memory.
 
 **Type:** Tool  
-**Mentioned in:** 5 notes
+**Mentioned in:** 6 notes
 
 ## Notes that mention it
 
@@ -14,10 +14,12 @@ GPT-5.5 is a frontier model used in agentic evaluations, where it rarely invokes
 - [[Source Notes/notes-on-acm-agentic-context-management-for-long-horizon-tasks|Notes on: ACM: Agentic Context Management for Long Horizon Tasks]] — "GPT-5.5 rarely invokes context management and makes near-zero calls to both manage_context and query_memory; ACM-Post-Trained achieves the highest frequency of management calls"
 - [[Source Notes/notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented|Notes on: GAUGE: When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents]] — "The Opus-4.8 judge inflates Claude agents over GPT-5.5 by +0.75/7"
 - [[Source Notes/notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable|Notes on: Locating Hidden Failures Makes Long-Horizon Agents More Reliable]] — "with a three-step tolerance, GPT-5.5 rises from 21.9% to 48.7% on SWE"
+- [[Source Notes/notes-on-reasoning-models-openai-api|Notes on: Reasoning models \| OpenAI API]] — "reasoning does not carry between the GPT-5.6 and GPT-5.5 families"
 
 ## Relations
 
 - contrasts with [[Entities/Method/acm-post-trained|ACM-Post-Trained]] — "GPT-5.5 rarely invokes context management and makes near-zero calls to both manage_context and query_memory; ACM-Post-Trained achieves the highest frequency of management calls" ([[Source Notes/notes-on-acm-agentic-context-management-for-long-horizon-tasks|Notes on: ACM: Agentic Context Management for Long Horizon Tasks]])
 - contrasts with [[Entities/Tool/claude|Claude]] — "The Opus-4.8 judge inflates Claude agents over GPT-5.5 by +0.75/7" ([[Source Notes/notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented|Notes on: GAUGE: When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents]])
+- contrasts with [[Entities/Tool/gpt-5.6|GPT-5.6]] — "reasoning does not carry between the GPT-5.6 and GPT-5.5 families" ([[Source Notes/notes-on-reasoning-models-openai-api|Notes on: Reasoning models \| OpenAI API]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

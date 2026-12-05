@@ -2,6 +2,8 @@
 title: "pre-deploy gate"
 ---
 
+A pre-deploy gate is a CI gate that catches sharp, immediate quality drops before deployment.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "B-4c65 offline receipt-bundle contract"
 ---
 
+The B-4c65 offline receipt-bundle contract is a tamper-evidence check that exercises the admissibility rule against a lying agent, accepting authentic bundles and rejecting tamper classes.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

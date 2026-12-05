@@ -2,6 +2,8 @@
 title: "Sequence-length mismatch"
 ---
 
+Sequence-length mismatch is a distribution-shift failure mode where a probe trained short misses long-context attacks and length dilutes concentrated signal across benign tokens.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

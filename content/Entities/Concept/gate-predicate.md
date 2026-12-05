@@ -2,6 +2,8 @@
 title: "gate predicate"
 ---
 
+A gate predicate is the criterion that fresh, tracked-source-state-bound, mechanically verifiable evidence must pass before a lifecycle transition advances.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

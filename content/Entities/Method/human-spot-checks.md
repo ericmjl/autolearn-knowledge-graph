@@ -2,7 +2,7 @@
 title: "human spot-checks"
 ---
 
-Human spot-checks are human checks applied to judges at a rate of 5-10% per cycle.
+Human spot-checks are a method of sampling 5-10% per cycle for human review to detect systematic judge drift.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

@@ -3,11 +3,12 @@ title: "AmbigDocs"
 ---
 
 **Type:** Dataset  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/multi-agent-debate-separates-ambiguity-from-misinformation-in-rag|Multi-agent debate separates ambiguity from misinformation in RAG]] — "MADAM-RAG gains up to 11.40% absolute on AmbigDocs"
+- [[Source Notes/notes-on-retrieval-augmented-generation-with-conflicting-evidence|Notes on: Retrieval-Augmented Generation with Conflicting Evidence]] — "MADAM-RAG improves up to 11.40% absolute accuracy over Astute RAG on AmbigDocs"
 
 ## Relations
 

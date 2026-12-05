@@ -24,3 +24,18 @@ The OWASP RAG Security Cheat Sheet argues that RAG does not reduce risk so much 
 - **Access control metadata must travel with every vector chunk and be enforced at retrieval time.** Store classification, owner, permitted roles, and permitted tenants alongside every chunk; enforce checks at retrieval rather than ingestion; and isolate tenants with separate namespaces or collections and pre-retrieval filtering.
 - **Output validation is the last line of defense because model output is untrusted.** Validate all model outputs before returning, apply policy filters for PII and secrets, enforce allowed action schemas for tool calls, and never let retrieved content directly influence tool execution without an intermediate validation step.
 - **Fail-closed behavior is required at every stage.** When retrieval fails, return an error instead of answering from model memory; when an access control check fails, return nothing; when hash verification fails, exclude the document and alert; and when cache lookup fails, generate a fresh response rather than serving stale content.
+
+## Entities mentioned
+
+- [[Entities/Concept/access-control-metadata|Access control metadata]] (Concept)
+- [[Entities/Concept/document-poisoning|Document poisoning]] (Concept)
+- [[Entities/Concept/fail-closed-behavior|Fail-closed behavior]] (Concept)
+- [[Entities/Concept/integrity-verification|Integrity verification]] (Concept)
+- [[Entities/Concept/output-validation|Output validation]] (Concept)
+- [[Entities/Concept/rag|RAG]] (Concept)
+- [[Entities/Concept/traditional-web-application-vulnerabilities|Traditional web application vulnerabilities]] (Concept)
+- [[Entities/Concept/vector-chunk|Vector chunk]] (Concept)
+- [[Entities/Method/prompt-injection|prompt-injection]] (Method)
+- [[Entities/Tool/sha-256|SHA-256]] (Tool)
+- [[Entities/Paper/rag-security-cheat-sheet|RAG Security Cheat Sheet]] (Paper)
+- [[Entities/Organization/owasp|OWASP]] (Organization)

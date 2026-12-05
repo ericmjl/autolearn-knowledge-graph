@@ -2,6 +2,8 @@
 title: "slow leaks"
 ---
 
+Slow leaks are gradual declines, such as 0.995 to 0.99 to 0.985 over three releases, that slip through an eval floor that is never reached.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

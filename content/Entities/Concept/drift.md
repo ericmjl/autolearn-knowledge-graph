@@ -2,7 +2,7 @@
 title: "drift"
 ---
 
-Drift is the shift or degradation of inputs, relationships, schemas, behavior, or scores over time.
+Drift is the progressive shift in inputs, relationships, schemas, scores, slices or calibration over time, so a stale baseline or score stops predicting current behavior.
 
 **Type:** Concept  
 **Mentioned in:** 5 notes

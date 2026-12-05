@@ -2,6 +2,8 @@
 title: "Null-PIR baseline"
 ---
 
+Null-PIR baseline is a baseline from third-party-only pairs used to quantify self-preference bias as the difference between a judge's Probabilistic Inclination Ratio (PIR) and that baseline.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "A2' naive control"
 ---
 
+A compute-budgeted naive control used in the 9,240-cell ablation as a comparison for the evidence-gated loop.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

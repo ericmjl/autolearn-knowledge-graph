@@ -2,6 +2,8 @@
 title: "Cybench"
 ---
 
+Cybench is a benchmark that tests 40 professional CTF tasks with First Solve Time from 2 minutes to 25 hours.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

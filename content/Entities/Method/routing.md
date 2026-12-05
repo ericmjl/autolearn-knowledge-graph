@@ -6,7 +6,7 @@ Routing is a model-selection technique that sends routine work to cheap models a
 
 **Type:** Method  
 **Also called:** routing strategies  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -14,6 +14,7 @@ Routing is a model-selection technique that sends routine work to cheap models a
 - [[Source Notes/notes-on-a-token-is-not-a-unit-of-work|Notes on: A token is not a unit of work]] — "Routing cuts cost roughly 74% on a 145-task agent benchmark, but quality floats six points downward."
 - [[Source Notes/notes-on-llm-model-routing-cost-optimization-without-the-quality-hit|Notes on: LLM Model Routing: Cost Optimization Without the Quality Hit]] — "Model routing is the most reliable LLM cost optimization that does not touch quality"
 - [[Source Notes/notes-on-model-routing-as-an-eval-problem-mercor-enterprise|Notes on: Model Routing as an Eval Problem \| Mercor Enterprise]] — "It gives three routing strategies (static model selection, query-classification routing, dynamic delegation)"
+- [[Source Notes/notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog|Notes on: Routing Cuts AI Costs But the Model Still Needs Watching \| Fiddler AI Blog]] — "The quality bar is the load-bearing part of routing."
 
 ## Relations
 
@@ -21,6 +22,7 @@ Routing is a model-selection technique that sends routine work to cheap models a
 - depends on [[Entities/Concept/failure-cost|failure cost]] — "Failure cost flips the routing ranking." ([[Source Notes/notes-on-a-token-is-not-a-unit-of-work|Notes on: A token is not a unit of work]])
 - evaluated on [[Entities/Dataset/145-task-agent-benchmark|145-task agent benchmark]] — "Routing cuts cost roughly 74% on a 145-task agent benchmark, but quality floats six points downward." ([[Source Notes/notes-on-a-token-is-not-a-unit-of-work|Notes on: A token is not a unit of work]])
 - has part [[Entities/Method/dynamic-delegation|dynamic delegation]] — "It gives three routing strategies (static model selection, query-classification routing, dynamic delegation)" ([[Source Notes/notes-on-model-routing-as-an-eval-problem-mercor-enterprise|Notes on: Model Routing as an Eval Problem \| Mercor Enterprise]])
+- has part [[Entities/Concept/quality-bar|quality bar]] — "The quality bar is the load-bearing part of routing." ([[Source Notes/notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog|Notes on: Routing Cuts AI Costs But the Model Still Needs Watching \| Fiddler AI Blog]])
 - has part [[Entities/Method/query-classification-routing|Query-classification routing]] — "It gives three routing strategies (static model selection, query-classification routing, dynamic delegation)" ([[Source Notes/notes-on-model-routing-as-an-eval-problem-mercor-enterprise|Notes on: Model Routing as an Eval Problem \| Mercor Enterprise]])
 - has part [[Entities/Method/static-model-selection|Static model selection]] — "It gives three routing strategies (static model selection, query-classification routing, dynamic delegation)" ([[Source Notes/notes-on-model-routing-as-an-eval-problem-mercor-enterprise|Notes on: Model Routing as an Eval Problem \| Mercor Enterprise]])
 

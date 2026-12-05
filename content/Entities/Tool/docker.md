@@ -2,7 +2,7 @@
 title: "Docker"
 ---
 
-Docker is a software tool used to run vulnerable targets in a sandbox for benchmarks.
+Docker is a container sandbox used to run vulnerable targets in cybersecurity benchmarks and evals.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

@@ -2,6 +2,8 @@
 title: "9,240-cell ablation"
 ---
 
+A pre-registered 9,240-cell ablation used to compare injected-cell amplification across loop variants, including the A4 evidence-gated loop and the compute-budgeted A2' naive control.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

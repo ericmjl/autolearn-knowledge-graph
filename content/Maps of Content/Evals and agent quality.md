@@ -119,6 +119,7 @@
 - [[notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent|What Building an Autonomous Culture Through Boundaries of Action Taught Me About AI Agent Evals]]
 - [[notes-on-the-eval-automation-trap-when-your-pipeline-drifts-away-from-what-users-actually-want|The Eval Automation Trap: When Your Pipeline Drifts Away From What Users Actually Want - TianPan.co]]
 - [[notes-on-llm-confidence-scoring-and-abstention-a-practical-guide|LLM Confidence Scoring and Abstention: A Practical Guide]]
+- [[notes-on-misalignment-signals-in-kimi-k3-what-probes-flag-and-where-they-peak|Misalignment signals in Kimi K3: What probes flag and where they peak]]
 
 ## Notes
 
@@ -259,6 +260,7 @@
 - [[real-time-monitors-read-chains-of-thought-and-that-bet-is-the-weak-link|Real-time monitors read chains of thought, and that bet is the weak link]]
 - [[meta-evaluation-on-the-evaluator-keeps-automated-judges-honest|Meta-evaluation on the evaluator keeps automated judges honest]]
 - [[escalation-bands-must-report-risk-coverage-segment-by-consequence-and-re-derive-on-change|Escalation bands must report risk-coverage, segment by consequence, and re-derive on change]]
+- [[probe-first-alerts-often-arrive-too-late-to-interrupt-the-action|Probe first alerts often arrive too late to interrupt the action]]
 
 ## Open questions
 

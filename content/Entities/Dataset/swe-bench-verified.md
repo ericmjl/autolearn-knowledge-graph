@@ -2,7 +2,7 @@
 title: "SWE-Bench Verified"
 ---
 
-SWE-Bench Verified is a software-engineering benchmark used to measure agent pass rates and gains from harnesses, verifiers and post-training.
+SWE-Bench Verified is a software-engineering benchmark used to report held-out pass rates for agents and harnesses.
 
 **Type:** Dataset  
 **Also called:** SWE-Bench, SWE-bench, SWE-bench-Verified, SWE-bench-verified  

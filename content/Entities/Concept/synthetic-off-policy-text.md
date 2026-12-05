@@ -2,6 +2,8 @@
 title: "synthetic off-policy text"
 ---
 
+Synthetic off-policy text is text written by a separate model depicting reward hacking and honest problem solving, run through an earlier checkpoint that shows no hacking and used to train a low-dimensional macrostate readout.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

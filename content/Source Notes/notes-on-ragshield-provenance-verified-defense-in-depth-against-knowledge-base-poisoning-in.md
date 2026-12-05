@@ -25,3 +25,27 @@ RAGShield treats RAG knowledge base poisoning as a software supply chain attack 
 - **In-place replacement attacks remain RAGShield's fundamental blind spot.** Insiders replacing existing corpus documents in-place (20 documents modified by single-number edits, e.g. 1788 to 1789) bypass all ingestion-time checks because the modified documents are part of the baseline. Result: 17.5% ASR, with mean embedding similarity between original and modified passages of 0.9964.
 - **Graduated bootstrapping mirrors confidence in the signing infrastructure.** When full cryptographic signing is unavailable, RAGShield supports Level 0 TLS-URL verification, Level 1 hash pinning at ingestion, Level 2 cross-reference against multiple official sources, and Level 3 full C2PA-style attestation, with trust scores capped at 0.5, 0.6, 0.8, and 1.0 respectively.
 - **The framework is cheap at query time.** Layer 1 verification is O(1) per document; trust-weighted retrieval adds no asymptotic overhead; insider detection is O(n) per new document against n existing embeddings, running ~50ms for a 1M-document corpus on CPU. Per-query overhead is ~10ms, dominated by embedding inference.
+
+## Entities mentioned
+
+- [[Entities/Concept/in-place-replacement-attacks|In-place replacement attacks]] (Concept)
+- [[Entities/Concept/knowledge-base-poisoning|Knowledge Base Poisoning]] (Concept)
+- [[Entities/Concept/nist-sp-800-53|NIST SP 800-53]] (Concept)
+- [[Entities/Concept/rag-knowledge-base-poisoning|RAG knowledge base poisoning]] (Concept)
+- [[Entities/Method/c2pa-inspired-cryptographic-document-attestation|C2PA-inspired cryptographic document attestation]] (Method)
+- [[Entities/Method/five-layer-defense-in-depth-framework|five-layer defense-in-depth framework]] (Method)
+- [[Entities/Method/level-0-tls-url-verification|Level 0 TLS-URL verification]] (Method)
+- [[Entities/Method/level-1-hash-pinning-at-ingestion|Level 1 hash pinning at ingestion]] (Method)
+- [[Entities/Method/level-2-cross-reference-against-multiple-official-sources|Level 2 cross-reference against multiple official sources]] (Method)
+- [[Entities/Method/level-3-full-c2pa-style-attestation|Level 3 full C2PA-style attestation]] (Method)
+- [[Entities/Method/retrieval-augmented-generation|Retrieval-augmented generation]] (Method)
+- [[Entities/Method/supply-chain-provenance-verification|supply chain provenance verification]] (Method)
+- [[Entities/Tool/ed25519|Ed25519]] (Tool)
+- [[Entities/Tool/ragdefender|RAGDefender]] (Tool)
+- [[Entities/Tool/robustrag|RobustRAG]] (Tool)
+- [[Entities/Tool/sha-256|SHA-256]] (Tool)
+- [[Entities/Dataset/natural-questions|Natural Questions]] (Dataset)
+- [[Entities/Metric/asr|ASR]] (Metric)
+- [[Entities/Metric/false-positive-rate|false positive rate]] (Metric)
+- [[Entities/Paper/ragshield|RAGShield]] (Paper)
+- [[Entities/Organization/solarwinds|SolarWinds]] (Organization)

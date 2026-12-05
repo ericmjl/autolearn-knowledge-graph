@@ -2,7 +2,7 @@
 title: "LongCat-Flash-Chat"
 ---
 
-LongCat-Flash-Chat is a judge model with high discriminability but heavy self-preference.
+LongCat-Flash-Chat is a model evaluated as an LLM judge, with high discriminability (pi=0.87) but heavy self-preference (beta=0.307).
 
 **Type:** Tool  
 **Mentioned in:** 4 notes

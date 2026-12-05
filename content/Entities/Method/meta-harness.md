@@ -5,7 +5,7 @@ title: "Meta-Harness"
 Meta-Harness is a method that optimizes the full coding harness, including system prompts, tool definitions, completion-checking logic, and context management, by evolving it online from a filesystem of source, scores, and execution traces.
 
 **Type:** Method  
-**Mentioned in:** 5 notes
+**Mentioned in:** 6 notes
 
 ## Notes that mention it
 
@@ -14,6 +14,7 @@ Meta-Harness is a method that optimizes the full coding harness, including syste
 - [[Evergreen Notes/hold-the-held-out-set-untouched-until-the-final-evaluation-never-during-the-loop|Hold the held-out set untouched until the final evaluation, never during the loop]] — "The new Meta-Harness note shows the proposer given a filesystem with the source, scores, and execution traces of every prior candidate"
 - [[Source Notes/notes-on-harness-engineering-for-self-improvement|Notes on: Harness Engineering for Self-Improvement]] — "Meta-Harness optimizes harness code, not prompts."
 - [[Source Notes/notes-on-meta-harness-end-to-end-optimization-of-model-harnesses|Notes on: Meta-Harness: End-to-End Optimization of Model Harnesses]] — "Meta-Harness, by Yoonho Lee et al., optimizes the full coding harness"
+- [[Source Notes/notes-on-rrsi-regularized-recursive-self-improvement-of-agent-harnesses|Notes on: RRSI: Regularized Recursive Self-Improvement of Agent Harnesses]] — "Meta-Harness adds only 0.9 OOD and AHE and TTHE finish below the unevolved harness."
 
 ## Relations
 
@@ -23,5 +24,6 @@ Meta-Harness is a method that optimizes the full coding harness, including syste
 - improves on [[Entities/Method/ttt-discover|TTT-Discover]] — "Meta-Harness matches the final accuracy of OpenEvolve and TTT-Discover (with PUCT selection) at 10x fewer evaluations, and its final accuracy surpasses theirs by more than 10 points" ([[Source Notes/notes-on-meta-harness-end-to-end-optimization-of-model-harnesses|Notes on: Meta-Harness: End-to-End Optimization of Model Harnesses]])
 - measured by [[Entities/Metric/accuracy|accuracy]] — "Meta-Harness matches OpenEvolve and TTT-Discover accuracy with 10x fewer evaluations" ([[Source Notes/notes-on-meta-harness-end-to-end-optimization-of-model-harnesses|Notes on: Meta-Harness: End-to-End Optimization of Model Harnesses]])
 - proposed by [[Entities/Person/yoonho-lee|Yoonho Lee]] — "Meta-Harness, by Yoonho Lee et al., optimizes the full coding harness" ([[Source Notes/notes-on-meta-harness-end-to-end-optimization-of-model-harnesses|Notes on: Meta-Harness: End-to-End Optimization of Model Harnesses]])
+- improved on by [[Entities/Method/rrsi|RRSI]] — "RRSI gains 6.0 points on Terminal-Bench 2.1, 4.9 on EngDesign and 1.1 on Harvey LAB, and improves all six held-out splits, up to 4.7 points out of distribution (43.6 vs 39.7 average) with no held-out regression; Meta-Harness adds only 0.9 OOD" ([[Source Notes/notes-on-rrsi-regularized-recursive-self-improvement-of-agent-harnesses|Notes on: RRSI: Regularized Recursive Self-Improvement of Agent Harnesses]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

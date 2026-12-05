@@ -24,3 +24,14 @@ The source introduces retrieval-augmented generation (RAG), which combines a pre
 - **RAG sets state of the art on three open-domain QA tasks.** After fine-tuning and evaluation across knowledge-intensive NLP tasks, RAG outperforms parametric seq2seq models and task-specific retrieve-and-extract architectures.
 - **RAG generation is more specific, diverse, and factual.** For language generation tasks, RAG models generate more specific, diverse, and factual language than a state-of-the-art parametric-only seq2seq baseline.
 - **Differentiable non-parametric access was mainly extractive.** Pre-trained models with differentiable access to explicit non-parametric memory had so far been investigated only for extractive downstream tasks. RAG explores this direction for generation.
+
+## Entities mentioned
+
+- [[Entities/Concept/open-domain-qa-tasks|open-domain QA tasks]] (Concept)
+- [[Entities/Concept/parametric-seq2seq-models|parametric seq2seq models]] (Concept)
+- [[Entities/Concept/parametric-only-seq2seq-baseline|parametric-only seq2seq baseline]] (Concept)
+- [[Entities/Concept/rag|RAG]] (Concept)
+- [[Entities/Method/pre-trained-neural-retriever|pre-trained neural retriever]] (Method)
+- [[Entities/Method/task-specific-retrieve-and-extract-architectures|task-specific retrieve-and-extract architectures]] (Method)
+- [[Entities/Tool/wikipedia|Wikipedia]] (Tool)
+- [[Entities/Paper/retrieval-augmented-generation-for-knowledge-intensive-nlp-tasks|Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks]] (Paper)

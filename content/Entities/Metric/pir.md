@@ -2,6 +2,8 @@
 title: "PIR"
 ---
 
+PIR (Probabilistic Inclination Ratio) is a metric used to quantify self-preference bias in LLM judges, compared against a Null-PIR baseline.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "layered evaluation"
 ---
 
+Layered evaluation is an engineering practice that evaluates agent systems with distinct cadences.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

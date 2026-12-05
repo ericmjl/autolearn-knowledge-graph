@@ -2,6 +2,8 @@
 title: "coupling"
 ---
 
+Coupling is the relationship between performance-driven reliance and use-dependent skill change, identified as the risk rather than AI assistance itself.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

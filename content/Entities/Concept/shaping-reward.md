@@ -2,7 +2,7 @@
 title: "Shaping reward"
 ---
 
-Shaping reward is a reward-design step that can change the optimal policy, so it is added as a separate reviewed step and checked for shortcuts.
+Shaping reward is the practice of adjusting rewards to steer an agent, which can change the optimal policy and create degenerate shortcuts, so it is best added as a separate reviewed step.
 
 **Type:** Concept  
 **Also called:** reward shaping  

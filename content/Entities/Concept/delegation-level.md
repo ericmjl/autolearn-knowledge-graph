@@ -2,6 +2,8 @@
 title: "delegation level"
 ---
 
+A delegation level is a state variable in a model of long-run tradeoffs that represents a learner's evolving tendency to rely on AI.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

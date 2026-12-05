@@ -2,6 +2,8 @@
 title: "First Solve Time"
 ---
 
+First Solve Time is a metric for how long it takes to solve a task; Cybench tasks span 2 minutes to 25 hours.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

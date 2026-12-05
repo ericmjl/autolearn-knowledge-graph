@@ -25,3 +25,18 @@ A practical guide to confidence scoring and abstention for LLM systems. It argue
 - **One global threshold masks rare high-impact slices.** Common easy tasks dominate the calibration population while a rare high-impact slice stays poorly controlled; segment by task and consequence.
 - **Verifier agreement is not truth.** Two models sharing training patterns can confidently agree on the same error; retain independent support and human anchors.
 - **Abstention needs a recovery path.** Declining without clarification, context gathering, escalation, or a safe next step is a failure; pair abstention with source checks, grounded generation, and explicit recovery.
+
+## Entities mentioned
+
+- [[Entities/Concept/abstention|abstention]] (Concept)
+- [[Entities/Concept/abstention-with-no-recovery|abstention with no recovery]] (Concept)
+- [[Entities/Concept/accuracy-without-coverage|accuracy without coverage]] (Concept)
+- [[Entities/Concept/confidence-scoring|confidence scoring]] (Concept)
+- [[Entities/Concept/decision-cost-matrix|decision-cost matrix]] (Concept)
+- [[Entities/Concept/one-global-threshold|one global threshold]] (Concept)
+- [[Entities/Concept/recovery-path|recovery path]] (Concept)
+- [[Entities/Concept/self-reports|self-reports]] (Concept)
+- [[Entities/Concept/threshold-drift|threshold drift]] (Concept)
+- [[Entities/Concept/verifier-agreement|verifier agreement]] (Concept)
+- [[Entities/Method/risk-coverage-curves|risk-coverage curves]] (Method)
+- [[Entities/Dataset/labeled-outcomes|labeled outcomes]] (Dataset)

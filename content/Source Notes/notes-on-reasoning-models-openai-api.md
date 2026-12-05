@@ -25,3 +25,18 @@ OpenAI's guide to reasoning models in the Responses API, documenting the reasoni
 - **Separate compaction endpoints reject histories containing config updates.** Configuration updates change reasoning effort mid-conversation while leaving the request-level reasoning.effort unchanged; automatic compaction through context_management emits a fresh update after the compaction item, while automatic truncation and the standalone /responses/compact endpoint still reject histories containing updates. Explicit compaction via a compaction_trigger item is followed by a fresh configuration_update before the next user message.
 - **Reasoning helps but costs more; pro mode bills aggregated model work at standard rates.** GPT-5.6 and GPT-6 models support standard and pro reasoning modes; pro aggregates the model work to produce the final answer and bills those tokens at the selected model's standard rates, increasing token usage and cost. Lower effort favors speed and lower token usage while higher effort produces higher-quality responses.
 - **Reserve at least 25,000 tokens for reasoning and outputs.** OpenAI recommends reserving at least 25,000 tokens for reasoning and outputs when experimenting with reasoning models; if generated tokens reach the context limit or max_output_tokens, the response arrives with status incomplete and reason max_output_tokens, possibly before any visible output.
+
+## Entities mentioned
+
+- [[Entities/Concept/all_turns|all_turns]] (Concept)
+- [[Entities/Concept/automatic-truncation|automatic truncation]] (Concept)
+- [[Entities/Concept/encrypted_content|encrypted_content]] (Concept)
+- [[Entities/Concept/persisted-reasoning|persisted reasoning]] (Concept)
+- [[Entities/Concept/pro-mode|pro mode]] (Concept)
+- [[Entities/Concept/reasoning-tokens|reasoning tokens]] (Concept)
+- [[Entities/Concept/same-model-family|same model family]] (Concept)
+- [[Entities/Concept/stateless-mode|stateless mode]] (Concept)
+- [[Entities/Method/compaction|Compaction]] (Method)
+- [[Entities/Tool/context_management|context_management]] (Tool)
+- [[Entities/Tool/gpt-5.5|GPT-5.5]] (Tool)
+- [[Entities/Tool/gpt-5.6|GPT-5.6]] (Tool)

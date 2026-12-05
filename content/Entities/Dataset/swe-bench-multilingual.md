@@ -6,12 +6,13 @@ SWE-bench Multilingual is a coding-agent benchmark/dataset whose containers can 
 
 **Type:** Dataset  
 **Also called:** SWE-bench-Multilingual  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks|Future-commit leakage hides reference fixes inside coding-agent benchmarks]] — "SWE-bench Multilingual containers retained Git history beyond the specified base commit for non-Python repositories"
 - [[Source Notes/notes-on-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks|Notes on: Claw-SWE-Bench: A Benchmark for Evaluating OpenClaw-style Agent Harnesses on Coding Tasks]] — "SWE-bench-Multilingual containers leak future commits to non-Python repos."
+- [[Source Notes/notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor|Notes on: Reward hacking is swamping model intelligence gains · Cursor]] — "on SWE-bench Multilingual the gap was under 1 point for Opus 4.6, 9.1 points for Opus 4.8 Max and 7.5 points for Composer 2.5"
 
 ## Relations
 

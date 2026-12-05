@@ -2,6 +2,8 @@
 title: "Huang"
 ---
 
+Huang is a person who, with Vishnoi, develops a mathematical framework for the long-run tradeoff of repeated AI assistance.
+
 **Type:** Person  
 **Mentioned in:** 1 note
 

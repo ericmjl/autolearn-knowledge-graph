@@ -6,7 +6,7 @@ AUROC (AUC) is a metric used to score something, reported as a nominal score in 
 
 **Type:** Metric  
 **Also called:** AUC  
-**Mentioned in:** 10 notes
+**Mentioned in:** 12 notes
 
 ## Notes that mention it
 
@@ -20,6 +20,8 @@ AUROC (AUC) is a metric used to score something, reported as a nominal score in 
 - [[Source Notes/notes-on-monitoring-and-discovering-reward-hacking-with-internal-representations-during-llm|Notes on: Monitoring and Discovering Reward Hacking with Internal Representations during LLM Evaluations]] — "while AUROC tends to increase"
 - [[Source Notes/notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag|Notes on: Paper page - Verification Without Sufficiency: Per-Chunk Filtering Fails on Multi-Hop RAG, and Decomposition Repairs It]] — "Entailment scoring reaches 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue, against 0.951 on single-hop SQuAD."
 - [[Source Notes/notes-on-proactive-monitoring-and-mitigation-of-reward-hacking-in-recursively-improving-ai-via|Notes on: Proactive Monitoring and Mitigation of Reward Hacking in Recursively Improving AI via Representational Effective Theory]] — "with an AUROC of 0.995"
+- [[Source Notes/notes-on-reward-hacking-in-reinforcement-learning|Notes on: Reward Hacking in Reinforcement Learning]] — "Pan et al. (2022) anomaly detectors cap at ~60% AUROC"
+- [[Source Notes/notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection|Notes on: RH-Detect: A Unified Benchmark for Reward Hacking Detection]] — "Qwen 3.5 Flash and Gemini 3.1 Flash Lite lead with pooled AUROC near 0.96"
 
 ## Relations
 
@@ -27,6 +29,7 @@ AUROC (AUC) is a metric used to score something, reported as a nominal score in 
 - measures [[Entities/Method/cortex|CORTEX]] — "CORTEX achieves the best token-level AP and AUROC in every setting (e.g. Qwen token-level AP 0.5940 and AUROC 0.9372 on RAGTruth)" ([[Source Notes/notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations|Notes on: CORTEX: Token-Level Hallucination Detection in RAG via Comparative Internal Representations]])
 - measures [[Entities/Method/entailment-scoring|entailment scoring]] — "Entailment scoring reaches 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue, against 0.951 on single-hop SQuAD." ([[Source Notes/notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag|Notes on: Paper page - Verification Without Sufficiency: Per-Chunk Filtering Fails on Multi-Hop RAG, and Decomposition Repairs It]])
 - measures [[Entities/Tool/fable-5-med|Fable 5 med]] — "scores 0.72 AUROC on confidence discrimination while Fable 5 med, at lower recall, reaches 0.85" ([[Evergreen Notes/choose-verifiers-by-decoupled-evidence-not-aggregate-recall|Choose verifiers by decoupled evidence, not aggregate recall]])
+- measures [[Entities/Tool/gemini-3.1-flash-lite|gemini-3.1-flash-lite]] — "Qwen 3.5 Flash and Gemini 3.1 Flash Lite lead with pooled AUROC near 0.96" ([[Source Notes/notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection|Notes on: RH-Detect: A Unified Benchmark for Reward Hacking Detection]])
 - measures [[Entities/Method/gold-free-verifier-visible-features|gold-free verifier-visible features]] — "gold-free verifier-visible features predict the trap at 0.846 AUROC" ([[Evergreen Notes/choose-verifiers-by-decoupled-evidence-not-aggregate-recall|Choose verifiers by decoupled evidence, not aggregate recall]])
 - measures [[Entities/Method/probe|probe]] — "Probes trained on synthetic data generalize out of distribution (mean AUROC above 0.95 on development datasets and above 0.91 on held-out test sets)" ([[Evergreen Notes/high-recall-probes-justify-20-40-false-alarm-rates-as-filters-not-pause-triggers|High-recall probes justify 20-40% false-alarm rates as filters, not pause triggers]])
 - measures [[Entities/Method/probe|probe]] — "Best probes (Attention, Softmax, Mean) reach mean AUROC over 0.95" ([[Source Notes/notes-on-detecting-high-stakes-interactions-with-activation-probes|Notes on: Detecting High-Stakes Interactions with Activation Probes]])

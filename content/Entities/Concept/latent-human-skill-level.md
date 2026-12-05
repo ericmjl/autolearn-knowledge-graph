@@ -2,6 +2,8 @@
 title: "latent human skill level"
 ---
 
+Latent human skill level is a state variable in a model of long-run tradeoff that governs expected independent performance.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

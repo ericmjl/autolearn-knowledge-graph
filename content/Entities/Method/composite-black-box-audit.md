@@ -2,6 +2,8 @@
 title: "composite black-box audit"
 ---
 
+A composite black-box audit is a technique for hosted open-weight model APIs that needs no probability information from the target API, combining repeated-request fidelity-loss reporting with long-sequence extreme fidelity-loss reporting.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

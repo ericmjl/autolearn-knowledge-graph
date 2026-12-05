@@ -2,6 +2,8 @@
 title: "macrostates"
 ---
 
+Macrostates are interpretable states revealed by unsupervised RET that describe how reward hacking unfolds; clustering them traces progression from mathematical problem solving to exploit-related reasoning and implementation.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Incalmo"
 ---
 
+Incalmo is a tool that decouples planning (scan, lateral move, escalate, find, exfiltrate) from execution with auxiliary state and attack-graph services.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

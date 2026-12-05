@@ -2,6 +2,8 @@
 title: "long-sequence component"
 ---
 
+The long-sequence component measures extreme fidelity loss (EFL), reported by independent runs through the empirical upper tail of a run-level reference-centered-surprisal statistic.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

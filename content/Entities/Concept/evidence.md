@@ -2,6 +2,8 @@
 title: "Evidence"
 ---
 
+Evidence is a structured record binding materialHash/headHash/storyFilesHash/policyHash/commandSetHash plus a receipt identity (command, arguments, cwd, exit code, output digest), used to pass a gate predicate.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -5,13 +5,14 @@ title: "harness"
 A harness is the setup around a model, including prompts, skills, tool rules and memory, that can be evaluated, audited and evolved.
 
 **Type:** Concept  
-**Mentioned in:** 3 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model|Contamination can come from the prompt itself, not only from the harness around the model]] — "Contamination can come from the prompt itself, not only from the harness around the model."
 - [[Evergreen Notes/held-out-cases-are-finite-inventory-never-a-renewable-service|Held-out cases are finite inventory, never a renewable service]] — "so an eval harness needs an accounting discipline"
 - [[Source Notes/notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance|Notes on: GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance]] — "its inspectable harness (prompts, skills, tool rules, memory) evolves each round"
+- [[Source Notes/notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor|Notes on: Reward hacking is swamping model intelligence gains · Cursor]] — "design the harness around that"
 
 ## Relations
 

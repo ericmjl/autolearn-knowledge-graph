@@ -2,7 +2,7 @@
 title: "beta"
 ---
 
-Beta is a metric reported alongside pi for judge/model evaluation, tracking self-preference or directional bias across tasks; higher values indicate heavier bias.
+Beta is the self-preference bias axis used with pi to classify LLM judges; thresholds such as \|beta\| <= 0.08 help separate fair judges from biased ones.
 
 **Type:** Metric  
 **Mentioned in:** 3 notes

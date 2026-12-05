@@ -2,6 +2,8 @@
 title: "direct loss penalties"
 ---
 
+Direct loss penalties are a training technique that defeat a frozen monitor over training: by step 720, known hacking responses no longer trigger its original alarm rules.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

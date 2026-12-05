@@ -2,6 +2,8 @@
 title: "human-annotated frozen golden set"
 ---
 
+A human-annotated frozen golden set is a dataset used as an absolute anchor in layered evaluation for agent systems.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

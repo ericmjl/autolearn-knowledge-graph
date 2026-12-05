@@ -2,6 +2,8 @@
 title: "structured multi-dimensional pairwise forced-choice protocol"
 ---
 
+A structured multi-dimensional pairwise forced-choice protocol is a bias-mitigation method that compares pairwise choices across Relevance, Accuracy, Depth, Logic and Clarity, cutting average SPB by 31.5% without retraining.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "two state variables"
 ---
 
+Two state variables are the coupled latent human skill level and delegation level tracked by a model, governing expected independent performance and the learner's tendency to rely on AI.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

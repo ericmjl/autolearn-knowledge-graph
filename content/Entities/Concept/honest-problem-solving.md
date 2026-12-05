@@ -2,6 +2,8 @@
 title: "honest problem solving"
 ---
 
+Honest problem solving is the non-reward-hacking behavior represented in synthetic off-policy text used to train a monitor for reward hacking.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "deterministic hash"
 ---
 
+A deterministic hash is a technique that samples inputs by hashing an id rather than using random number generation.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "DeepSeek-V3-0324"
 ---
 
-DeepSeek-V3-0324 is a model used as a judge in bias audits, combining top-tier quality with low self-preference (beta=0.024).
+DeepSeek-V3-0324 is a model noted for top-tier quality and generation with near-zero self-preference bias, beta=0.024.
 
 **Type:** Tool  
 **Mentioned in:** 4 notes

@@ -2,6 +2,8 @@
 title: "Proof-or-Stop Lifecycle Control"
 ---
 
+Proof-or-Stop Lifecycle Control treats autonomous coding agents as claimants, not actors, advancing lifecycle transitions only when fresh, tracked-source-state-bound, mechanically verifiable evidence passes the gate predicate.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

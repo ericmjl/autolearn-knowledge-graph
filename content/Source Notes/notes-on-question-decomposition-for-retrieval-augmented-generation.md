@@ -24,3 +24,18 @@ This paper proposes a drop-in multi-hop RAG pipeline: an LLM decomposes a comple
 - **The latency tax is large but cacheable.** Naive RAG runs 0.03s/query; adding a cross-encoder reranker raises latency to 0.88s/query; decomposition adds 16.7s/query; qd+rr reaches 18.9s/query. Caching sub-queries by raw query key makes latency identical to the baseline on a cache hit.
 - **The approach backfires on precise queries and depends on reranker alignment.** If a query is already specific, sub-queries introduce noise and in rare cases none retrieve stronger evidence than the original query alone. Gains also depend on a strong, domain-aligned cross-encoder; mismatched rerankers can erase the decomposition benefit.
 - **The pipeline is single-shot with no iterative retrieval.** Sub-queries are generated once and never updated based on retrieved evidence, limiting support for adaptive multi-step reasoning; the authors suggest efficiency variants (smaller QD models, sub-query caching, variable-size decomposition) as future work.
+
+## Entities mentioned
+
+- [[Entities/Concept/latency-tax|latency tax]] (Concept)
+- [[Entities/Concept/single-shot|single-shot]] (Concept)
+- [[Entities/Method/naive-rag|naive RAG]] (Method)
+- [[Entities/Method/qd+rr|qd+rr]] (Method)
+- [[Entities/Tool/cross-encoder|cross-encoder]] (Tool)
+- [[Entities/Dataset/hotpotqa|HotpotQA]] (Dataset)
+- [[Entities/Dataset/multihop-rag|MultiHop-RAG]] (Dataset)
+- [[Entities/Metric/em|EM]] (Metric)
+- [[Entities/Metric/f1|F1]] (Metric)
+- [[Entities/Metric/hits-10|Hits@10]] (Metric)
+- [[Entities/Metric/mrr-10|MRR@10]] (Metric)
+- [[Entities/Paper/question-decomposition-for-retrieval-augmented-generation|Question Decomposition for Retrieval-Augmented Generation]] (Paper)

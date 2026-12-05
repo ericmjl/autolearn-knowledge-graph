@@ -2,7 +2,7 @@
 title: "Braintrust"
 ---
 
-Braintrust is an organization that fine-tunes models and argues that agent observability is the layer that captures every step an AI agent takes.
+Braintrust is an organization that fine-tunes models and argues for agent observability and judge version management and periodic re-baselining as standard practice.
 
 **Type:** Organization  
 **Mentioned in:** 3 notes

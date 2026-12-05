@@ -25,3 +25,11 @@ RRSI (Regularized Recursive Self-Improvement of Agent Harnesses), from Google Cl
 - **Transfer is not an artifact of judge grading.** Harvey LAB, JobBench and GDPval are all scored by a judging model, but EngDesign and Frontier-Eng tasks are graded by their own frozen simulators, and the gains survive there unchanged with deterministic grading.
 - **Evolved harnesses survive a backbone the search never used.** The final coding harness, evolved with Gemini 3.5 Flash, evaluated unchanged with Gemini 3.1 Flash Lite (a smaller model that never took part in the search) rose from 11.2 to 14.6 on Terminal-Bench 2.1, a 30.4% relative gain.
 - **RRSI produces the lightest evolved harness and needs evolve-set-only tuning.** It runs 26.3 steps per trial against 27.3 to 34.6 for prior methods (AHE: 3.82M tokens vs 2.42M for RRSI), while all its hyperparameters are calibrated on the evolve environment only, with held-out and OOD benchmarks never used for tuning.
+
+## Entities mentioned
+
+- [[Entities/Method/meta-harness|Meta-Harness]] (Method)
+- [[Entities/Method/rrsi|RRSI]] (Method)
+- [[Entities/Method/tthe|TTHE]] (Method)
+- [[Entities/Tool/gemini-3.1-flash-lite|gemini-3.1-flash-lite]] (Tool)
+- [[Entities/Dataset/terminal-bench-2.0|Terminal-Bench 2.0]] (Dataset)

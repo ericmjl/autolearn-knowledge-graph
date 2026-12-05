@@ -6,7 +6,7 @@ Hallucination is a failure mode where a model produces unsupported content; grou
 
 **Type:** Concept  
 **Also called:** hallucinations  
-**Mentioned in:** 7 notes
+**Mentioned in:** 8 notes
 
 ## Notes that mention it
 
@@ -17,10 +17,12 @@ Hallucination is a failure mode where a model produces unsupported content; grou
 - [[Source Notes/notes-on-deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context|Notes on: Deeper insights into retrieval augmented generation: The role of sufficient context]] — "RAG paradoxically reduces abstention and increases hallucination"
 - [[Source Notes/notes-on-llm-wiki-vs-rag-the-karpathy-concept-and-enterprise-reality|Notes on: LLM Wiki vs RAG: The Karpathy Concept and Enterprise Reality]] — "improving consistency and reducing hallucinations"
 - [[Source Notes/notes-on-mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk|Notes on: Mastering RAG: 8 Failure Modes to Evaluate Before Going to Production \| Splunk]] — "Hallucination has six patterns to watch for."
+- [[Source Notes/notes-on-retrieval-augmented-generation-wikipedia|Notes on: Retrieval-augmented generation (Wikipedia)]] — "RAG reduces hallucinations but does not eliminate them."
 
 ## Relations
 
 - measured by [[Entities/Metric/context-adherence|Context Adherence]] — "The new evidence replaces that binary with a 0-to-1 Context Adherence score for closed-domain hallucination" ([[Evergreen Notes/grounding-improves-when-hallucination-is-scored-per-failure-mode|Grounding improves when hallucination is scored per failure mode]])
 - measured by [[Entities/Metric/context-adherence|Context Adherence]] — "Context Adherence measures closed-domain hallucination (0 to 1)" ([[Source Notes/notes-on-mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk|Notes on: Mastering RAG: 8 Failure Modes to Evaluate Before Going to Production \| Splunk]])
+- improved on by [[Entities/Concept/rag|RAG]] — "RAG reduces hallucinations but does not eliminate them." ([[Source Notes/notes-on-retrieval-augmented-generation-wikipedia|Notes on: Retrieval-augmented generation (Wikipedia)]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

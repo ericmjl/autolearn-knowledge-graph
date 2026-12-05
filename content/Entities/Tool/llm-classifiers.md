@@ -2,6 +2,8 @@
 title: "LLM classifiers"
 ---
 
+LLM classifiers are expensive classifiers used in cascades to handle the uncertain middle band, improving accuracy at roughly 1/50th the cost.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

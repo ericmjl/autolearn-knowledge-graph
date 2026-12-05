@@ -2,7 +2,7 @@
 title: "AFL"
 ---
 
-AFL is average fidelity loss, a logprob-derived coarsened-KL comparator that shows little detectable route-level association with GPQA-Diamond accuracy.
+AFL is average fidelity loss, a null-bias-corrected, within-window mean coarsened-KL statistic that tracks logprob-derived comparators but correlates weakly with GPQA-Diamond accuracy.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

@@ -2,7 +2,7 @@
 title: "evaluation drift"
 ---
 
-Evaluation drift is the loss of validity of an evaluation: the instrument stops measuring the behavior the team cares about, so scores can look stable or improve while the product degrades.
+Evaluation drift is the failure mode where an evaluation stops measuring the behavior the team cares about, so scores no longer track actual quality even if the system under test has not changed.
 
 **Type:** Concept  
 **Mentioned in:** 4 notes

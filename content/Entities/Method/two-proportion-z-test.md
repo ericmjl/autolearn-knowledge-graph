@@ -2,7 +2,7 @@
 title: "two-proportion z-test"
 ---
 
-A two-proportion z-test is a statistical method used on rates to detect slow leaks, alongside the standard error of a difference for continuous metrics.
+A two-proportion z-test is a significance check used to compare rates against a known-good baseline when detecting slow drift.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

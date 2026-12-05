@@ -2,6 +2,8 @@
 title: "Agent performance drift"
 ---
 
+Agent performance drift is an unintended shift in end-to-end behavior relative to a historical baseline that happens even when the specification and business goal stay unchanged, located in prompt behavior, architecture, evaluation and context.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

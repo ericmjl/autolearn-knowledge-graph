@@ -24,3 +24,13 @@ According to the paper, current RAG systems handle conflicting evidence in isola
 - **MADAM-RAG outperforms strong baselines.** MADAM-RAG improves up to 11.40% absolute accuracy over Astute RAG on AmbigDocs and up to 15.80% over the concatenated-prompt baseline on FaithEval with Llama3.3-70B-Instruct.
 - **MADAM-RAG stays stable under evidence imbalance.** Traditional baselines degrade up to 8% as document support imbalance increases, while MADAM-RAG maintains stable performance with only 3.33% average variance across imbalance levels.
 - **Even MADAM-RAG leaves a large gap on RAMDocs.** RAMDocs is significantly more challenging than existing benchmarks: Llama3.3-70B-Instruct alone scores 32.60 exact match, and MADAM-RAG reaches only 34.40 exact match on RAMDocs versus 57.70 on FaithEval.
+
+## Entities mentioned
+
+- [[Entities/Concept/rag|RAG]] (Concept)
+- [[Entities/Method/madam-rag|MADAM-RAG]] (Method)
+- [[Entities/Tool/llama3.3-70b-instruct|Llama3.3-70B-Instruct]] (Tool)
+- [[Entities/Dataset/ambigdocs|AmbigDocs]] (Dataset)
+- [[Entities/Dataset/faitheval|FaithEval]] (Dataset)
+- [[Entities/Dataset/ramdocs|RAMDocs]] (Dataset)
+- [[Entities/Metric/exact-match|exact match]] (Metric)

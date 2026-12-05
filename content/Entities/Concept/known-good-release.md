@@ -2,6 +2,8 @@
 title: "known-good release"
 ---
 
+A known-good release is a release explicitly validated as known-good, from which baselines (mean, n, std per metric) are captured.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

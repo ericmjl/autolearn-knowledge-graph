@@ -2,6 +2,8 @@
 title: "single stable equilibrium"
 ---
 
+A single stable equilibrium is the stable state of skill under fixed delegation, where skill follows a one-dimensional learning-decay process.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

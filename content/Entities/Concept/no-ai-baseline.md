@@ -2,7 +2,7 @@
 title: "no-AI baseline"
 ---
 
-A no-AI baseline is the no-assistance performance reference used to compare AI-assisted work, which can improve short-run results while ending worse long-run.
+A no-AI baseline is the comparison point for performance without AI assistance, against which AI assistance can improve short-run results while producing worse long-run performance.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

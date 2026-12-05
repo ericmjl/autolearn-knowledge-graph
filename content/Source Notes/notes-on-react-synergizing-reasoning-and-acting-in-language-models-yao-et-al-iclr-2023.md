@@ -23,3 +23,16 @@ ReAct interleaves reasoning traces and task-specific actions so an LLM can both 
 - **ReAct reduces hallucination and error propagation.** On HotpotQA and Fever, interacting with a simple Wikipedia API helps overcome hallucination and error propagation prevalent in chain-of-thought reasoning.
 - **ReAct improves interpretability and trustworthiness.** It generates human-like task-solving trajectories that are more interpretable than baselines without reasoning traces, improving human interpretability and trustworthiness.
 - **ReAct beats imitation and RL with few examples.** On ALFWorld and WebShop, ReAct outperforms imitation and reinforcement learning methods by absolute success rates of 34% and 10% respectively, using only one or two in-context examples.
+
+## Entities mentioned
+
+- [[Entities/Concept/reasoning-trace|reasoning trace]] (Concept)
+- [[Entities/Method/chain-of-thought-reasoning|chain-of-thought reasoning]] (Method)
+- [[Entities/Method/react|ReAct]] (Method)
+- [[Entities/Tool/wikipedia-api|Wikipedia API]] (Tool)
+- [[Entities/Dataset/alfworld|ALFWorld]] (Dataset)
+- [[Entities/Dataset/fever|Fever]] (Dataset)
+- [[Entities/Dataset/hotpotqa|HotpotQA]] (Dataset)
+- [[Entities/Dataset/webshop|WebShop]] (Dataset)
+- [[Entities/Metric/absolute-success-rates|absolute success rates]] (Metric)
+- [[Entities/Paper/react-synergizing-reasoning-and-acting-in-language-models|ReAct: Synergizing Reasoning and Acting in Language Models]] (Paper)

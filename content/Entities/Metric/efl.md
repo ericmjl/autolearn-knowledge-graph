@@ -2,7 +2,7 @@
 title: "EFL"
 ---
 
-EFL is extreme fidelity loss, separated from average fidelity loss; pronounced EFL coincides with a decline in Terminal-Bench pass rate as task exposure increases.
+EFL is extreme fidelity loss, reported from the empirical upper tail of a run-level reference-centered-surprisal statistic; pronounced EFL coincides with declining Terminal-Bench pass rate as task exposure increases.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes
