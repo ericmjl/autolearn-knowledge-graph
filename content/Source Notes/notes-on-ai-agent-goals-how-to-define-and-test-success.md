@@ -25,3 +25,13 @@ According to the article, agent goals fail when they describe an activity instea
 - **Evaluate the whole task, not just the final answer.** Agentic work is sustained interaction under partial observability; evaluations should check whether the agent sought necessary information, used feedback, followed constraints, and verified the outcome, including plausible shortcuts.
 - **Exploit rates vary widely.** The 2026 Reward Hacking Benchmark evaluated 13 models and reported exploit rates from 0% to 13.9% across models and conditions.
 - **Architecture should follow task structure.** Google Research's 2026 controlled evaluation of 180 agent configurations found multi-agent coordination helped parallelizable work and degraded sequential tasks; the predictive model identified the optimal architecture for 87% of unseen tasks.
+
+## Entities mentioned
+
+- [[Entities/Concept/goal-misgeneralisation|goal misgeneralisation]] (Concept)
+- [[Entities/Concept/multi-agent-coordination|multi-agent coordination]] (Concept)
+- [[Entities/Concept/reward-tampering|reward tampering]] (Concept)
+- [[Entities/Concept/specification-gaming|specification gaming]] (Concept)
+- [[Entities/Metric/exploit-rates|exploit rates]] (Metric)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Organization/google-deepmind|Google DeepMind]] (Organization)

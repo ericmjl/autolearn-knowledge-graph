@@ -2,7 +2,7 @@
 title: "routing"
 ---
 
-Routing is a cost-management lever that sends routine work to cheap models and escalates hard cases.
+Routing is a technique that sends routine work to cheap models and escalates hard cases; it cuts cost on agent benchmarks but can lower quality.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

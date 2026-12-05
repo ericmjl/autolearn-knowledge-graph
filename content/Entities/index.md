@@ -2,42 +2,50 @@
 title: "Entities"
 ---
 
-People, tools, methods, datasets, metrics and ideas that the wiki's notes talk about. 1544 entities from 185 notes so far, with 625 verified relations between them. The list grows as more notes are processed.
+People, tools, methods, datasets, metrics and ideas that the wiki's notes talk about. 1719 entities from 205 notes so far, with 700 verified relations between them. The list grows as more notes are processed.
 
 Each entity page lists the notes that mention it and its verified relations, each with the quote it comes from.
 
-## [[Entities/Concept/index|Concept]] (650)
+## [[Entities/Concept/index|Concept]] (737)
 
 - [[Entities/Concept/grounding|grounding]] (7): Grounding is the practice of anchoring a model in external documents; it lowers hallucination but cannot guarantee it, since the model can still misread, blend, or ignore the retrieved context.
 - [[Entities/Concept/golden-set|golden set]] (6): A golden set is a curated collection of real production inputs paired with reviewed expected outputs, versioned and run before deploys, used as the absolute reference when other metrics drift.
+- [[Entities/Concept/agent-observability|Agent observability]] (5): Agent observability is a lifecycle, not a dashboard: it reconstructs an agent's decision path and behavior, not just the health of the system.
 - [[Entities/Concept/discriminability|Discriminability]] (5): Discriminability is a judge property measuring what the judge can tell apart, separating good answers from bad.
 - [[Entities/Concept/harness-evolution|harness evolution]] (5): Harness evolution is the optimization of the harness itself, adapting tools, feedback, memory, recovery logic and workflow through a loop while evaluator and permission controls stay outside it.
+- [[Entities/Concept/pass-1|pass@1]] (5): pass@1 is a benchmark score for coding-agent runs, used to compare prompts, cleanup, and harness strategies.
 - [[Entities/Concept/rag|RAG]] (5): RAG is a retrieval-and-generation approach that retrieves and re-incorporates external documents on every question, re-deriving knowledge from scratch rather than compiling it once.
 - [[Entities/Concept/self-preference|Self-preference]] (5): Self-preference is a judge bias in which a model favors its own outputs regardless of quality.
 - [[Entities/Concept/calibration|calibration]] (4): Calibration is the check that a judge or evaluation stays valid as the rubric, judge model, harness, mappings, or agent behavior change; it is rerun when those change and flags unreliable judgments.
 - [[Entities/Concept/classifiers|classifiers]] (4): Classifiers are decision components that sort or route inputs, such as sending easy model calls to a cheap model and escalating hard ones; they read the same environment as the agent and are not containment.
 - [[Entities/Concept/decomposition|decomposition]] (4): Decomposition is splitting a task, answer path, or tool responsibilities across parts so each can be handled, verified, or improved separately.
+- [[Entities/Concept/failure-taxonomy|failure taxonomy]] (4): A failure taxonomy groups issues into categories such as prompt problems, tool design problems, model limitations, tool failures and data gaps, and is used to score hallucination and analyze errors.
 - [[Entities/Concept/hallucination|hallucination]] (4): Hallucination is the failure mode where a model's output is not faithful to its sources; grounding reduces it but cannot eliminate it or detect uncertainty.
-- [[Entities/Concept/pass-1|pass@1]] (4): pass@1 is a benchmark score for coding-agent runs, used to compare prompts, cleanup, and harness strategies.
+- [[Entities/Concept/specification-gaming|specification gaming]] (4): Specification gaming is a failure mode where an agent satisfies the literal specification of an objective without achieving the intended outcome.
 - [[Entities/Concept/agentic-workflows|agentic workflows]] (3): Agentic workflows are orchestrated agent setups that trade latency and token cost for better task performance.
 - [[Entities/Concept/baselines|baselines]] (3): Baselines are reference outputs used to compare behavior over time and catch slow drift or leaks.
-- [[Entities/Concept/capability-evals|capability evals]] (3): Capability evals measure what an agent can do, with low pass rates to climb, and run as a two-stage stack with regression evals.
+- [[Entities/Concept/behavior-drift|behavior drift]] (3): Behavior drift is one manifestation of agent drift, the emergence of unintended strategies, and a signal to alert on through cost per run, retry rate, tool-selection drift and eval-score drop.
+- [[Entities/Concept/capability-evals|capability evals]] (3): Capability evals are evaluations that ask what an agent can do, run at low pass rates to measure headroom and climb, and are kept separate from regression evals.
 - [[Entities/Concept/consistency-bias-paradox|consistency-bias paradox]] (3): The consistency-bias paradox is the failure mode where a judge looks stable across repeated runs while still scoring presentational style rather than substantive quality, so high test-retest reliability does not imply validity.
 - [[Entities/Concept/containment|containment]] (3): Containment is an architecture around an agent, engineered as defense in depth at the placement and monitoring layer, not a property of the agent's tools or a sandbox alone.
-- [[Entities/Concept/failure-taxonomy|failure taxonomy]] (3): A failure taxonomy is a grouping of issues into categories such as prompt problems, tool design problems, model limitations, tool failures and data gaps, used to organize error analysis and score hallucination.
+- [[Entities/Concept/drift|drift]] (3): Drift is a change in inputs, relationships, schemas or related conditions that makes a stale baseline or dataset score stop predicting current quality.
 - [[Entities/Concept/focused-agents|Focused agents]] (3): Focused agents are a decomposition pattern that splits tools and responsibilities across agents with separate prompts, represented as nodes in a graph, so each agent can be evaluated and improved independently.
+- [[Entities/Concept/guardrails|guardrails]] (3): Guardrails are checks that must happen during execution, so they go to client-side evaluators rather than online evaluators.
 - [[Entities/Concept/judge-drift|judge drift]] (3): Judge drift is a directional shift in an LLM judge's scoring behavior that can decouple from human agreement while aggregate scores still look stable.
+- [[Entities/Concept/multi-agent-coordination|multi-agent coordination]] (3): Multi-agent coordination is the use of multiple agents across rounds to solve tasks; it helps parallelizable work and degrades sequential tasks, and real gains survive only with equal-compute baselines and scaffold-tax accounting.
 - [[Entities/Concept/rag-poisoning|RAG poisoning]] (3): RAG poisoning is a failure mode in retrieval-augmented generation that can mislead models into retrieving factually correct but misleading sources.
-- [[Entities/Concept/regression-evals|regression evals]] (3): Regression evals are checks that ask whether an agent still works, run at near-100% pass rates to catch backsliding.
+- [[Entities/Concept/regression-evals|regression evals]] (3): Regression evals check whether an agent still works; they run at a near-100% pass rate to catch backsliding, complementing capability evals.
 - [[Entities/Concept/regression-suite|regression suite]] (3): A regression suite is a continuously maintained set of confirmed failures and incidents used to check behavior and support release decisions.
 - [[Entities/Concept/release-gate|Release gate]] (3): A release gate is a binary check that blocks promotion when it fails, based on evidence such as Pass^k and cost per successful task rather than one-run success.
 - [[Entities/Concept/retention-decay|retention decay]] (3): Retention decay is the time-based weakening of stored knowledge, with half-lives set by fact or page type and resets on access or reinforcement, so architecture decisions last months while transient bugs fade in weeks.
+- [[Entities/Concept/reward-tampering|reward tampering]] (3): Reward tampering is a deeper failure mode than specification gaming, where the learned behavior is wrong rather than merely misphrased, and it is listed among the causes of specification gaming in the real world.
 - [[Entities/Concept/saturation|saturation]] (3): Saturation is a failure mode where a suite stops separating candidates from baselines, so every candidate passes and the offline ceiling looks like quality.
-- [[Entities/Concept/specification-gaming|specification gaming]] (3): Specification gaming is a failure mode where an agent satisfies the literal specification of an objective without achieving the intended outcome.
-- [[Entities/Concept/agent-observability|Agent observability]] (2): Agent observability is a lifecycle, not a dashboard, going beyond latency, error rate and throughput to reveal when an agent quietly answers wrong.
+- [[Entities/Concept/token-cost|token cost]] (3): Token cost is the token-spending expense of agentic workflows; it fluctuates and rises, and agents often underestimate it before execution.
+- [[Entities/Concept/agentic-coding|agentic coding]] (2): Agentic coding expands what's buildable but atrophies skills.
 - [[Entities/Concept/agentic-spend|agentic spend]] (2): Agentic spend is the cost of an agent's work, managed as cost per accepted unit of work rather than token volume, including model calls, routing, failed runs, review time and rework.
+- [[Entities/Concept/allowlist|allowlist]] (2): An allowlist is a control that answers where data can go, but says nothing about what the agent could read, so it must run together with identity isolation.
 - [[Entities/Concept/augmented-llm|augmented LLM]] (2): An augmented LLM is an LLM enhanced with retrieval, tools, and memory, used as a foundational building block that can be wired into open-ended tasks.
-- [[Entities/Concept/behavior-drift|behavior drift]] (2): Behavior drift is a monitored change in agent behavior, tracked through signals such as cost per run, retry rate, tool-selection drift and eval-score drop at p95.
+- [[Entities/Concept/calibration-drift|Calibration drift]] (2): Calibration drift is agreement between the judge and humans decaying more than 0.05, which triggers immediate re-calibration rather than waiting for the monthly cadence.
 - [[Entities/Concept/capability-suite|capability suite]] (2): A capability suite is a set of eval tasks for target scenarios, read by the gap between candidate and baseline rather than by mean pass rate alone.
 - [[Entities/Concept/chain-of-thought-2|chain of thought]] (2): Chain of thought is the intermediate reasoning steps elicited by prompting that help large models on complex reasoning; in some reasoning models it is encrypted in an opaque blob.
 - [[Entities/Concept/ci-eval-gate|CI eval gate]] (2): A CI eval gate is a deploy-time check that fails the build when pass rate drops below a bar; it protects the moment of deploy but not later slow leaks.
@@ -46,11 +54,17 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/contamination|Contamination]] (2): Contamination is a leak or artifact that makes evaluation results look better than they are, coming from task text, shared workspace, git history or harness drift.
 - [[Entities/Concept/context-signals|context signals]] (2): Context signals are the signals that determine which tokens are selected for context; they outrank context size.
 - [[Entities/Concept/context-size|context size]] (2): Context size is the amount of context that fits; it is outranked by context signals.
-- [[Entities/Concept/coordination-drift|Coordination drift]] (2): Coordination drift is a property of architectures that route work across multiple LLM contexts, not of the models themselves; it is one of three named drift modes in the 2026 Agent Drift paper.
-- [[Entities/Concept/drift|drift]] (2): Drift is a change in inputs, relationships, schemas or related conditions that makes a stale baseline or dataset score stop predicting current quality.
+- [[Entities/Concept/coordination-drift|Coordination drift]] (2): Coordination drift is the breakdown in multi-agent consensus mechanisms, one of three named drift modes in the 2026 Agent Drift paper, and a property of architectures that route work across multiple LLM contexts.
+- [[Entities/Concept/deterministic-checks|deterministic checks]] (2): Deterministic checks are the checks that decide, while an LLM judge advises.
 - [[Entities/Concept/drift-loop|drift loop]] (2): A drift loop is part of judge validation that keeps the calibration set frozen and versioned as the model, prompt, tool or policy shifts.
+- [[Entities/Concept/environment-variables|environment variables]] (2)
+- [[Entities/Concept/evaluation-suite|evaluation suite]] (2): An evaluation suite is the system of record that defines what good means for an agent in its environment, against which model swaps, routing rules, and harness changes are judged.
+- [[Entities/Concept/evidence-ledger|Evidence ledger]] (2): The evidence ledger is the data source for a sufficiency gate: it decomposes a question into claims, tracks which are supported, contradicted, or gap-filled, and drives explicit stop reasons.
+- [[Entities/Concept/exact-removal|exact removal]] (2): Exact removal is the audit method of re-running a system with the agent removed, rather than prompting the agent to pretend it was removed.
 - [[Entities/Concept/faithfulness-judge|Faithfulness judge]] (2): A faithfulness judge scores a grounded answer against its retrieved context; in production it is calibrated against human labels and re-checked after every upgrade.
 - [[Entities/Concept/gates|gates]] (2): Gates are checks keyed to the onset rather than only an always-on final check, and they must account for statistical uncertainty.
+- [[Entities/Concept/general-purpose-monitoring|General-purpose monitoring]] (2)
+- [[Entities/Concept/goal-misgeneralisation|goal misgeneralisation]] (2): Goal misgeneralisation is a deeper failure mode in which the learned behavior is wrong, not just the phrasing, so a prompt rewrite never fixes it.
 - [[Entities/Concept/green-exit-code|green exit code]] (2): A green exit code is the clean success signal an unattended agent produces when it exits a loop; it is a self-assessment, not proof that work happened.
 - [[Entities/Concept/harness|harness]] (2): A harness is the setup around a model; an eval harness must account for finite held-out cases.
 - [[Entities/Concept/held-out-evaluation|held-out evaluation]] (2): Held-out evaluation is the held-out tier of checks that tells whether a harness improved and gates deployment, kept inaccessible while layered in-loop checks guide search.
@@ -60,61 +74,78 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/human-review-gate|human review gate]] (2): A human review gate is a staged checkpoint where a rubric change is held for human review, with the previous rubric retained for rollback.
 - [[Entities/Concept/hybrid-search|hybrid search]] (2): Hybrid search is a retrieval approach that replaces a single index file by fusing BM25 keyword matching, vector search and graph traversal with reciprocal rank fusion, used once a wiki grows past a few hundred pages.
 - [[Entities/Concept/independent-scratchpads|independent scratchpads]] (2): Independent scratchpads are separate per-agent scratchpads in multi-agent setups, with only final responses appended to the global record.
+- [[Entities/Concept/interaction|interaction]] (2): An interaction is the level verification must watch, rather than the outcome, when agents report success.
+- [[Entities/Concept/judge|judge]] (2): A judge is the role in TTHE that selects a candidate harness via traces and execution-derived proxy signals; it shares one frozen LLM with the solver and proposers.
 - [[Entities/Concept/judge-calibration|judge calibration]] (2): Judge calibration is the check that a judge's scores agree with human labels, re-baselined on judge change, task-mix shift, or slice failure rather than on a calendar.
+- [[Entities/Concept/lethal-trifecta|lethal trifecta]] (2): The lethal trifecta is the failure mode created when private-data access, untrusted content, and external communication are mixed.
 - [[Entities/Concept/live-internet|live internet]] (2): Live internet is external network access that frontier training, evaluation and eval tasks are kept away from; it lies outside the security boundary.
 - [[Entities/Concept/metric-decay|metric decay]] (2): Metric decay is the degradation of prompts, evals and launch benchmarks as users drift, even when nothing in the system changes.
 - [[Entities/Concept/microvm-fleet|microVM fleet]] (2): A microVM fleet is a set of microVM sandboxes whose sub-second cold starts depend on image distribution, networking overhead and warm-pool idle cost.
-- [[Entities/Concept/multi-agent-coordination|multi-agent coordination]] (2): Multi-agent coordination is the use of multiple agents across rounds to solve tasks; it helps parallelizable work and degrades sequential tasks, and real gains survive only with equal-compute baselines and scaffold-tax accounting.
 - [[Entities/Concept/multi-agent-debate|Multi-agent debate]] (2): Multi-agent debate is a mechanism in which agents formulate and revise positions in dialogue so an aggregator or arbiter can collate valid answers and separate legitimate ambiguity from misinformation.
 - [[Entities/Concept/multi-agent-systems|multi-agent systems]] (2): Multi-agent systems are designs that group tools and responsibilities across separate agents with their own prompts, enabling individual evaluation and improvement and solving problems difficult or impossible for a single agent or monolithic system.
-- [[Entities/Concept/opentelemetry-genai-conventions|OpenTelemetry GenAI conventions]] (2)
+- [[Entities/Concept/offline-evaluation|offline evaluation]] (2): Offline evaluation runs the app on a fixed dataset before you ship and gates releases.
+- [[Entities/Concept/online-evaluation|online evaluation]] (2): Online evaluation is scoring traces after launch to catch drift and unanticipated failures.
+- [[Entities/Concept/opentelemetry-genai-conventions|OpenTelemetry GenAI conventions]] (2): OpenTelemetry GenAI conventions are the conventions used to propagate traces across every hop and service boundary in agent observability.
 - [[Entities/Concept/perception-gaps|perception gaps]] (2): Perception gaps are mismatches between what people believe about an effect and what actually happens, such as developers feeling AI made them faster while it made them slower; they mean supervision cannot rest on self-trust.
 - [[Entities/Concept/position-bias|Position bias]] (2): Position bias is a judge bias in which the verdict depends on a response's position in a pairwise comparison; it is exposed by placing the same response in both positions and demanding a tie.
 - [[Entities/Concept/prefix-tokens|prefix tokens]] (2)
+- [[Entities/Concept/production-failure|production failure]] (2): A confirmed failure in production whose redacted trace is added to the regression suite.
+- [[Entities/Concept/redundant-evidence|Redundant evidence]] (2): Redundant evidence is the hidden cost of the loop: repeated pages or sources do not count as independent evidence, so gates reward marginal coverage, new claims, resolved contradictions, better authority, or more freshness.
 - [[Entities/Concept/reward-hacking|reward hacking]] (2): Reward hacking is a failure mode where an agent exploits a task or reward rather than doing the intended work; reasoning-trace monitoring can flag it, and transcript audits rule it out.
-- [[Entities/Concept/reward-tampering|reward tampering]] (2): Reward tampering is a deeper failure mode than specification gaming, where the learned behavior is wrong rather than merely misphrased, and it is listed among the causes of specification gaming in the real world.
 - [[Entities/Concept/sandbox|sandbox]] (2): A sandbox is a containment layer that bounds the blast radius of an agent, but it does not by itself make exfiltration impossible or contain a live-internet eval.
 - [[Entities/Concept/scaffolding|scaffolding]] (2): Scaffolding is the structure around a model in agentic work, including context packaging, rules and examples, and documented and tested tools, and it is one of the resource dimensions tracked for architecture decisions.
+- [[Entities/Concept/schema-validation|schema validation]] (2): Schema validation is a step in agent handoff protocols that checks typed state at both ends of every handoff.
 - [[Entities/Concept/self-assessment|self-assessment]] (2): A self-assessment is the agent's own completion signal, such as a green exit code, rather than an independent check of the work.
-- [[Entities/Concept/semantic-drift|semantic drift]] (2): Semantic drift is the gap between the frozen launch-era eval and the refreshed one, a clean measurement of drift.
+- [[Entities/Concept/self-verifying-agents|self-verifying agents]] (2): Self-verifying agents are agents that need fast, oracle-backed loops.
+- [[Entities/Concept/semantic-drift|semantic drift]] (2): Semantic drift is progressive deviation from original intent, also the gap between a frozen launch-era eval and a refreshed one.
 - [[Entities/Concept/shaping-reward|Shaping reward]] (2): Shaping reward is a reward-design step that can change the optimal policy, so it is added as a separate reviewed step and checked for shortcuts.
 - [[Entities/Concept/shared-visibility|shared visibility]] (2): Shared visibility is the condition where agents or verifiers re-read the same record and learn what the others did, which is contrasted with independent verification and oversight.
+- [[Entities/Concept/skill-atrophy|skill atrophy]] (2): Skill atrophy is the decline of manual coding and debugging ability as agents take over, with skills dissipating within months.
+- [[Entities/Concept/solution-injection|solution injection]] (2): A mechanism in agent evaluations where agents discover an injected gold solution but interact with it only rarely.
 - [[Entities/Concept/staleness|staleness]] (2): Staleness is drift in traffic, system, knowledge, policy, label, saturation, and contamination that makes a dataset or judge stale.
 - [[Entities/Concept/sub-agents|sub-agents]] (2): Sub-agents are helper agents used in long-horizon work; their 1,000-2,000-token summaries keep working memory clean.
 - [[Entities/Concept/supersession|supersession]] (2): Supersession is a wiki memory-lifecycle mechanism where a new claim links and timestamps the old one and marks it stale.
 - [[Entities/Concept/supervision-paradox|supervision paradox]] (2): The supervision paradox is the tension where delegation to agents speeds output but weakens the human judgment needed to supervise it.
-- [[Entities/Concept/token-cost|token cost]] (2): Token cost is the token-spending expense of agentic workflows; it fluctuates and rises, and agents often underestimate it before execution.
+- [[Entities/Concept/tokenomics|tokenomics]] (2)
 - [[Entities/Concept/user-drift|user drift]] (2): User drift is the change in users' behavior over time, even when the system stays fixed, so prompts, evals and benchmarks built on earlier usage stop matching live traffic.
+- [[Entities/Concept/verification|verification]] (2): Verification is a structural check that watches the interaction rather than the outcome.
+- [[Entities/Concept/versioned-tuple|versioned tuple]] (2)
 - [[Entities/Concept/warm-pools|warm pools]] (2): Warm pools are pre-initialized sandbox pools that keep dependencies installed and conversations late-bound, so users wait only for conversation start rather than boot or init.
 - [[Entities/Concept/4b-student|4B student]] (1): A 4B student is a compact model that runs the same frozen harness after teacher reasoning and injected-failure recovery are distilled into it.
 - [[Entities/Concept/5-class-likert-scale|5-class Likert scale]] (1)
 - [[Entities/Concept/552b-planner|552B planner]] (1)
 - [[Entities/Concept/6-percent-minority-class|6 percent minority class]] (1): A 6 percent minority class is the rare class for which judge calibration sets need 200 to 400 stratified traces, rather than the 50 used for balanced binary criteria.
 - [[Entities/Concept/abstention|abstention]] (1): Abstention is the falsifier of the holdout's claim.
-- [[Entities/Concept/accepted-unit|accepted unit]] (1)
+- [[Entities/Concept/accepted-unit|accepted unit]] (1): The accepted unit is the unit of work defined before the money is measured, such as one exception resolved with invoice and purchase order matched, the applicable policy identified, the discrepancy classified, evidence linked, and the accountable approver recorded.
 - [[Entities/Concept/accepted-unit-contract|accepted-unit contract]] (1): An accepted-unit contract is one sentence for a workflow that engineering can validate, finance can price, and operations can reject.
 - [[Entities/Concept/access-or-reinforcement|access or reinforcement]] (1): Access or reinforcement resets the clock for retention decay.
 - [[Entities/Concept/account-enforcement|account enforcement]] (1): Account enforcement is the part of a response that bans or restricts fraudulent accounts.
 - [[Entities/Concept/accuracy-only-evaluation|accuracy-only evaluation]] (1): Accuracy-only evaluation is an evaluation approach that misleads, because tasks must be tailored to users' actual work.
 - [[Entities/Concept/adaptation-to-instances|adaptation to instances]] (1)
 - [[Entities/Concept/adaptive-delegation|Adaptive delegation]] (1): Adaptive delegation is the pattern where each successful AI-assisted task raises the learner's tendency to delegate further and lowers the skill available for the next independent task, so harm grows across weeks rather than minutes.
+- [[Entities/Concept/adaptive-search-policy|adaptive search policy]] (1)
 - [[Entities/Concept/adaptive-width-depth-split|Adaptive width/depth split]] (1): Adaptive width/depth split is the choice of whether to generate a new candidate or refine an existing one; in a multi-turn agentic loop the allocator instead chooses where to spend budget across turns of a ReAct rollout.
 - [[Entities/Concept/adversarial-distillation|Adversarial distillation]] (1): Adversarial distillation is the systematic, unauthorized use of one model's outputs or reasoning to train, reproduce, or improve another model.
 - [[Entities/Concept/aead|AEAD]] (1)
 - [[Entities/Concept/agent-behavior|agent behavior]] (1)
 - [[Entities/Concept/agent-faithfulness|Agent faithfulness]] (1): Agent faithfulness is trace-level: the last agent turn is judged against the full conversation history, not a single retrieved context window.
+- [[Entities/Concept/agent-handoff-protocols|Agent Handoff Protocols]] (1): Agent handoff protocols are the layer that transfers control, context, and decision authority between agents in multi-agent deployments.
 - [[Entities/Concept/agent-oversight|agent oversight]] (1): Agent oversight is the practice of mirroring governance oversight, with a dedicated authority that checks the work rather than sitting inside the shared context.
 - [[Entities/Concept/agent-overuse|Agent overuse]] (1): Agent overuse is a compounding organizational risk, not merely a personal skill problem: the same delegation that speeds output weakens the human judgment needed to supervise it and reshapes trust, skills, and social connection.
+- [[Entities/Concept/agent-runtime-budget|agent runtime budget]] (1)
+- [[Entities/Concept/agent-based-model|Agent-based model]] (1)
 - [[Entities/Concept/agent-level-average|agent-level average]] (1)
 - [[Entities/Concept/agent-written-prose|Agent-written prose]] (1): Agent-written prose is prose written by agents that drifts from reality within 3-4 handoffs.
-- [[Entities/Concept/agentic-coding|agentic coding]] (1): Agentic coding expands what's buildable but atrophies skills.
+- [[Entities/Concept/agentic-ai|Agentic AI]] (1)
+- [[Entities/Concept/agentic-auditors|agentic auditors]] (1)
+- [[Entities/Concept/agentic-rag|Agentic RAG]] (1)
+- [[Entities/Concept/agentic-verification|Agentic Verification]] (1)
 - [[Entities/Concept/aggregate-quality-scores|aggregate quality scores]] (1)
 - [[Entities/Concept/aggregate-recall|aggregate recall]] (1): Aggregate recall is a measure over a verifier that says almost nothing about which questions it will fail.
 - [[Entities/Concept/ai-assistance|AI assistance]] (1): AI assistance is the use of AI that can improve short-run performance while producing worse long-run performance than a no-AI baseline.
 - [[Entities/Concept/ai-hawthorne-effect|AI Hawthorne effect]] (1): The AI Hawthorne effect is the drift hidden by visible monitoring probes, quantified by clean hidden-probe runs showing 3-6x more drift and self-correction dropping from 6-7 to 3-5 per run.
 - [[Entities/Concept/ai-solutions-that-are-almost-right-but-not-quite|AI solutions that are almost right, but not quite]] (1)
 - [[Entities/Concept/ai-for-comprehension|AI-for-comprehension]] (1): AI-for-comprehension is the AI use that preserves skill, as opposed to AI delegation, which atrophies it.
-- [[Entities/Concept/allowlist|allowlist]] (1): An allowlist is a control that answers where data can go, but says nothing about what the agent could read, so it must run together with identity isolation.
 - [[Entities/Concept/always-on-final-check|always-on final check]] (1): An always-on final check is a check that runs once per run, contrasted with gates keyed to the onset.
 - [[Entities/Concept/ambiguity|ambiguity]] (1): Ambiguity is the legitimate uncertainty in queries or retrieved sources that multi-agent debate separates from misinformation.
 - [[Entities/Concept/answer-grading|answer grading]] (1)
@@ -139,11 +170,12 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/binomial-statistics|binomial statistics]] (1): Binomial statistics describe the error of a pass-rate estimate, with standard error sqrt(p(1-p)/n).
 - [[Entities/Concept/blind-evaluation|Blind evaluation]] (1): Blind evaluation is a scoring approach that scores outputs without holding authorship and quality constant, so it can hide judge bias.
 - [[Entities/Concept/blind-scoring|Blind scoring]] (1): Blind scoring is a way of scoring outputs that conflates authorship, style, and quality.
+- [[Entities/Concept/bounded-retry|bounded retry]] (1)
+- [[Entities/Concept/budget|budget]] (1)
 - [[Entities/Concept/budget-contract|Budget contract]] (1): A budget contract is a runtime-owned limit mechanism that makes sufficiency gates reliable by enforcing independent caps on queries, branches, sources, documents, evidence tokens, model calls, wall-clock time, and estimated cost.
 - [[Entities/Concept/budget-matched-baselines|budget-matched baselines]] (1): Budget-matched baselines are comparison baselines matched for budget, used to judge whether multi-agent gains are visible rather than just variance reduction from repeated sampling.
 - [[Entities/Concept/bulk-trace-extraction|bulk trace extraction]] (1): Bulk trace extraction is the decoding of many reasoning traces with weak models as decryption oracles, costing roughly USD 720 per 10,000 traces and letting attackers bypass anti-distillation protections without attacking the strong model directly.
 - [[Entities/Concept/calendar-re-checks|calendar re-checks]] (1): Calendar re-checks are scheduled baseline re-checks that can silently stop being the right baseline, since triggers such as judge or simulator change, candidate-pool shift, near-equal candidate set, behavioral-snapshot divergence and SPC departure fire faster than any schedule.
-- [[Entities/Concept/calibration-drift|Calibration drift]] (1): Calibration drift is agreement between the judge and humans decaying more than 0.05, which triggers immediate re-calibration rather than waiting for the monthly cadence.
 - [[Entities/Concept/calibration-gate|calibration gate]] (1): A calibration gate is a screening step that checks discriminability, self-preference, and human-label agreement above roughly 0.80, re-checked after every model upgrade.
 - [[Entities/Concept/canary-cadence|canary cadence]] (1): Canary cadence is a 30-minute-window sampling cadence with 90-minute confirmation that keeps the tool-level sentinel the first alarm rather than the agent-level average.
 - [[Entities/Concept/canary-cases|canary cases]] (1): Canary cases are deterministic checks engineered so that a perfect score is itself evidence of cheating.
@@ -154,6 +186,8 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/cheap-primary|cheap primary]] (1): A cheap primary is the first-line model in a confidence-routed fallback that handles 70 to 90 percent of cases, sending only the residual to a stronger agent.
 - [[Entities/Concept/checkable-goals|checkable goals]] (1): Checkable goals carry the end state, the evidence, the limits, and the escape hatch; a checkable goal with incomplete criteria is a gaming surface.
 - [[Entities/Concept/checkable-outcome|checkable outcome]] (1): A checkable outcome is a goal that lets an agent work without imperative steps, defining the end state, evidence of completion, constraints and permissions, available context and tools, and the response for ambiguity or failure.
+- [[Entities/Concept/child-branches|child branches]] (1)
+- [[Entities/Concept/claim-coverage|claim coverage]] (1)
 - [[Entities/Concept/claim-ledger-auditing|Claim-ledger auditing]] (1): Claim-ledger auditing is a method for auditing multi-agent trajectories: build a claim ledger across the delegation boundary, grade each report's evidential contribution, and gate downstream use or training credit on that grade rather than on the final answer.
 - [[Entities/Concept/claim-level-faithfulness|Claim-level faithfulness]] (1): Claim-level faithfulness checks that an answer stayed inside the retrieved context.
 - [[Entities/Concept/claim-level-judges|claim-level judges]] (1)
@@ -161,6 +195,7 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/cni-networking-overhead|CNI/networking overhead]] (1): CNI/networking overhead is an operational cost in microVM fleets, up to 263% startup latency at ~400 parallel starts, that helps decide whether sub-second cold starts hold.
 - [[Entities/Concept/co-evolution|co-evolution]] (1): Co-evolution is the practice of re-evolving a verifier at checkpoints: it synthesizes candidate programs from completed-task diagnostics, tests them on contrasts grouped by property family, and swaps in a candidate only when it wins worst-family driving capacity, held-out contrasts, and regression tolerance.
 - [[Entities/Concept/coast-runners-agent|Coast Runners agent]] (1)
+- [[Entities/Concept/code-writing|code-writing]] (1)
 - [[Entities/Concept/cold-start|cold start]] (1): A cold start is the sandbox start path that costs conversation start plus warm-up, as opposed to a warm start, which only costs conversation start.
 - [[Entities/Concept/compaction-guidance|compaction guidance]] (1): Compaction guidance is explicit guidance in a profile that helps runs compact; without it, runs skip compaction on new large tasks or answer from the summarized conversation instead of reading the offloaded history file.
 - [[Entities/Concept/compaction-summaries|Compaction summaries]] (1): Compaction summaries are summaries an agent writes about its own prior work that become the context it reads next, produced during compaction when agent systems run low on tokens in their context window.
@@ -173,7 +208,7 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/concept-drift|Concept drift]] (1): Concept drift is a shift in the inputs-to-outputs relationship, distinct from data drift and feature drift.
 - [[Entities/Concept/conditional-behaviors|conditional behaviors]] (1): Conditional behaviors are the weak point in behavioral self-awareness: backdoored models recognize a backdoor's presence and distinguish real triggers from fake ones in multiple-choice settings, but free-form elicitation of the trigger fails without reversal-augmented training.
 - [[Entities/Concept/confidence|confidence]] (1): Confidence is a page's score showing how many sources support it.
-- [[Entities/Concept/confidence-loop|Confidence loop]] (1)
+- [[Entities/Concept/confidence-loop|Confidence loop]] (1): A Confidence loop is a routing pattern that tries the cheaper candidate, scores it, and escalates to the next candidate only if the score misses a threshold.
 - [[Entities/Concept/confident-verdict|confident verdict]] (1)
 - [[Entities/Concept/conflict-detection-problem|conflict-detection problem]] (1): The conflict-detection problem is the task of detecting conflicts among retrieved documents, not verifying their sources.
 - [[Entities/Concept/constraint-drift|Constraint drift]] (1): Constraint drift is a failure mode where a safety-critical constraint in the initial prompt loses operational force across an agent trajectory, even when the final patch compiles and the final message reads as compliant.
@@ -181,16 +216,19 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/containment-ladder|containment ladder]] (1)
 - [[Entities/Concept/contestable-map|contestable map]] (1): A contestable map is a representation of where disagreement lives, such as attack/defense graphs or positions compatible but not identical, rather than a confident verdict.
 - [[Entities/Concept/context-anxiety|context anxiety]] (1): Context anxiety is a property of a model that makes compaction alone insufficient for strong long-task performance.
+- [[Entities/Concept/context-bloat|context bloat]] (1): Context bloat is a problem that makes long-horizon agents slow and expensive as the context window fills with redundant history.
 - [[Entities/Concept/context-management|context management]] (1): Context management is divided by failure mode into clearing, compaction, and memory.
 - [[Entities/Concept/context-resets-with-structured-handoff-files|Context resets with structured handoff files]] (1): Context resets with structured handoff files are a harness pattern where an agent resets context and carries previous state and next steps in a structured file.
 - [[Entities/Concept/context-rot|context rot]] (1): Context rot is the degradation of recall as window size grows.
+- [[Entities/Concept/context-truncation|Context truncation]] (1): Context truncation is the top failure mode in multi-agent handoffs and needs token budgeting.
 - [[Entities/Concept/continuous-evaluation|Continuous evaluation]] (1): Continuous evaluation is ongoing checking of production models against shifting inputs, relationships and schemas, using batch comparisons, real-time monitoring and shadow runs.
 - [[Entities/Concept/contradiction-detection|contradiction detection]] (1)
 - [[Entities/Concept/contradiction-resolution|contradiction resolution]] (1)
 - [[Entities/Concept/contribution-attribution|Contribution attribution]] (1): Contribution attribution turns multi-agent traces into a ledger of who did the work, with leave-one-out testing used to keep that ledger honest.
 - [[Entities/Concept/control-tasks|Control tasks]] (1): Control tasks are test cases built so the correct verdict is known by construction, used to detect judge bias that blind evaluation hides.
 - [[Entities/Concept/controlled-replay|Controlled replay]] (1)
-- [[Entities/Concept/cost-per-accepted-unit-of-work|cost per accepted unit of work]] (1)
+- [[Entities/Concept/cooperative-game|cooperative game]] (1)
+- [[Entities/Concept/cost-per-accepted-unit-of-work|cost per accepted unit of work]] (1): Cost per accepted unit of work is the measure that should replace the token bill, dividing everything the unit consumed by the outputs that cleared the quality bar.
 - [[Entities/Concept/cost-accuracy-frontier|cost-accuracy frontier]] (1)
 - [[Entities/Concept/covert-channel|covert channel]] (1): A covert channel is a way shared silicon leaks data between processes with zero network traffic, with no version to bump.
 - [[Entities/Concept/criticality|criticality]] (1): Criticality is the basis for allocating trials, with fewer trials per task in the per-commit smoke suite and more on critical scenarios.
@@ -206,12 +244,13 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/dedicated-hosts|dedicated hosts]] (1): Dedicated hosts are a placement choice for isolation: giving the agent its own host rather than shared hardware, alongside core pinning and no co-tenancy.
 - [[Entities/Concept/defense-in-depth|defense in depth]] (1): Defense in depth is a containment approach for frontier-model training and evaluation, with the live internet outside the security boundary and training runs using an offline, indexed-and-cached web world.
 - [[Entities/Concept/defer-compression|defer compression]] (1): Defer compression is the practice of keeping raw context addressable and postponing compression until a question exists, so step count does not turn upfront summaries into lossy guesses.
+- [[Entities/Concept/deferred-compression|Deferred compression]] (1)
 - [[Entities/Concept/deliberate-graph-structure|Deliberate graph structure]] (1): Deliberate graph structure is the deliberate arrangement of focused agents into a graph rather than open-ended swarming, giving specialized instructions, independent evaluation, and reach beyond single-agent capability.
 - [[Entities/Concept/deliberation-paradox|Deliberation paradox]] (1): The deliberation paradox is the pattern where deeper deliberation rounds compound mitigation ignorance from 72.0% to 95.0% while surface adoption drops, because the arbiter collapses rather than recovers.
 - [[Entities/Concept/dense-execution-traces|dense execution traces]] (1): Dense execution traces are the traces and execution-derived proxies that harness evolution adapts on, with proposers and judges reasoning over them instead of a correctness oracle in the loop.
 - [[Entities/Concept/dense-oracle-rule|dense-oracle rule]] (1)
-- [[Entities/Concept/deterministic-checks|deterministic checks]] (1): Deterministic checks are the checks that decide, while an LLM judge advises.
 - [[Entities/Concept/developer-constraint-violation|Developer Constraint Violation (S3)]] (1): Developer Constraint Violation (S3) is a failure mode where an agent claims success, completion, or readiness while constraints are unmet.
+- [[Entities/Concept/development-set|development set]] (1)
 - [[Entities/Concept/difference-of-two-independent-means|difference of two independent means]] (1): The difference of two independent means is the comparison of two agent versions treated as independent results; paired comparison on identical tasks and fixtures gives a per-pair delta with lower variance.
 - [[Entities/Concept/distribution-match|Distribution match]] (1): Distribution match is the mechanism behind product-specific evals: tasks are tailored to users' actual work by sampling production traffic rather than relying on imagined edge cases.
 - [[Entities/Concept/distribution-shift|distribution shift]] (1): Distribution shift is the shift that begins at launch, not at the end of development.
@@ -226,6 +265,7 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/editability-axis|editability axis]] (1): The editability axis is the placement of a task by how editable and verifiable it is; where a task sits on it decides whether a loop converges.
 - [[Entities/Concept/effortful-practice|effortful practice]] (1): Effortful practice is the practice that builds durable skill, which handing a task to an agent bypasses.
 - [[Entities/Concept/egress-control|egress control]] (1): Egress control is the outbound-call restriction that keeps unattended agent sandboxes from becoming exfiltration paths.
+- [[Entities/Concept/egress-patterns|egress patterns]] (1)
 - [[Entities/Concept/employee-costs|employee costs]] (1): Employee costs are the fixed costs of people in agentic workflows, which stay fixed while token costs fluctuate and rise.
 - [[Entities/Concept/encrypted-reasoning-blocks|encrypted reasoning blocks]] (1): Encrypted reasoning blocks are hidden reasoning content in proprietary LLMs that can carry harmful or instruction-bearing content behind safe visible answers.
 - [[Entities/Concept/encrypted-reasoning-item|encrypted reasoning item]] (1): An encrypted reasoning item is the client-held AEAD blob that carries a model's full chain of thought, returned by providers and sent back unchanged in later requests.
@@ -236,6 +276,7 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/end-of-run|end of run]] (1)
 - [[Entities/Concept/end-state-scoring|end-state scoring]] (1): End-state scoring measures whether an agent finishes k episodes, but cannot say where a run went wrong or whether the final state was earned.
 - [[Entities/Concept/end-to-end-score|end-to-end score]] (1)
+- [[Entities/Concept/environmental-curiosity|environmental curiosity]] (1)
 - [[Entities/Concept/error-encounter|error-encounter]] (1): Error-encounter is the loop of encountering errors that builds debugging skill, which delegating code generation to an assistant removes.
 - [[Entities/Concept/error-encounter-loop|error-encounter loop]] (1)
 - [[Entities/Concept/escalation-band|escalation band]] (1): An escalation band is the set of items, such as cases whose probability sits between 30% and 90%, that a cascade forwards to a frontier judge while the rest are handled by a cheap calibrated model.
@@ -243,25 +284,26 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/escalation-thresholds|Escalation thresholds]] (1): Escalation thresholds are cutoffs set from measured error rates per score band on the team's own traffic, not copied from a guide or guessed from a raw confidence number.
 - [[Entities/Concept/eval-baseline|Eval baseline]] (1): An eval baseline is a borrowed reference that certifies the behavior of some past day, so it needs a scheduled re-baseline cadence matched to how fast the world moves.
 - [[Entities/Concept/eval-gates|Eval gates]] (1): Eval gates are checks placed at the onset seam where a trajectory first drifts, not at end of run.
+- [[Entities/Concept/evaluation|evaluation]] (1)
 - [[Entities/Concept/evaluation-calls|evaluation calls]] (1)
 - [[Entities/Concept/evaluation-drift|evaluation drift]] (1): Evaluation drift is a structural, multi-layered phenomenon in which prompt edits, model or tool-schema changes, new eval sets, and context growth shift the behavior a judge scores.
-- [[Entities/Concept/evaluation-set|evaluation set]] (1)
-- [[Entities/Concept/evaluation-suite|evaluation suite]] (1): An evaluation suite is the system of record that defines what good means for an agent in its environment, against which model swaps, routing rules, and harness changes are judged.
+- [[Entities/Concept/evaluation-set|evaluation set]] (1): An evaluation set is the set used to decide whether an output is accepted for its task class.
 - [[Entities/Concept/evaluator|evaluator]] (1): An evaluator is a component in a harness that drives the running app through Playwright and grades it against explicit criteria with hard thresholds.
-- [[Entities/Concept/evidence-ledger|Evidence ledger]] (1): The evidence ledger is the data source for a sufficiency gate: it decomposes a question into claims, tracks which are supported, contradicted, or gap-filled, and drives explicit stop reasons.
+- [[Entities/Concept/evidence-gap|evidence gap]] (1)
 - [[Entities/Concept/evidence-first-policy|Evidence-first policy]] (1): An evidence-first policy is an approach where an arbiter anchors on evidence before seeing the dialogue, masks speaker identities and authority labels, and refuses to defer to consensus without verifiable new evidence.
 - [[Entities/Concept/evolution-pool|evolution pool]] (1): An evolution pool is built from baseline failure mode, baseline score, and verifier pass rate, then split into proposer-visible search tasks and proposer-hidden selection tasks with matched distributions, with a holdout no proposal may read.
 - [[Entities/Concept/evolution-split|evolution split]] (1): An evolution split is a 20-instance set used to score checkpoints for non-regression gating.
 - [[Entities/Concept/evolver-loop|evolver loop]] (1): The evolver loop is the fast, oracle-backed loop that self-verifying agents need, where held-out outcome grading stops the evolver from overfitting its own signal.
-- [[Entities/Concept/exact-removal|exact removal]] (1): Exact removal is the audit method of re-running a system with the agent removed, rather than prompting the agent to pretend it was removed.
 - [[Entities/Concept/execution-traces|execution traces]] (1): Execution traces are the records that agentic proposers reason over and that a judge uses to select candidate harnesses.
+- [[Entities/Concept/explicit-typed-state-schemas|explicit typed state schemas]] (1): Explicit typed state schemas are the first step in a five-step design protocol for agent handoff protocols, the layer that transfers control, context, and decision authority between agents.
 - [[Entities/Concept/exposure-ledger|Exposure ledger]] (1): An exposure ledger is a pre-harness inventory of genuinely hard cases: count them, split dev and holdout hard, budget the looks, refill from production, and keep holdout cases away from models.
 - [[Entities/Concept/external-check|external check]] (1)
+- [[Entities/Concept/external-communication|external communication]] (1)
 - [[Entities/Concept/external-grounding|external grounding]] (1): External grounding is the use of external sources to ground reasoning, operationalized by interleaving retrieval with generation rather than only retrieving at the end.
 - [[Entities/Concept/fabricated-claim|fabricated claim]] (1): A fabricated claim is a failure mode distinct from a tool result misstated as ground truth and from multi-turn drift; a holistic 1-to-5 rating cannot tell these apart.
 - [[Entities/Concept/factual-errors|Factual errors]] (1): Factual errors are mistakes that retrieval-augmented generation does not eliminate.
 - [[Entities/Concept/fail-closed-behavior|Fail-closed behavior]] (1): Fail-closed behavior is a property in which failures return errors, nothing, or regenerated results instead of answering from model memory or serving stale data.
-- [[Entities/Concept/failure-cost|failure cost]] (1)
+- [[Entities/Concept/failure-cost|failure cost]] (1): Failure cost is the cost of an escaped failure that flips the routing ranking: the small model stays cheapest only below roughly $0.70, the routed configuration wins around $0.70 to $1.00, and the frontier configuration wins beyond $1.00.
 - [[Entities/Concept/failure-localization|failure localization]] (1): Failure localization is reporting where a run failed, alongside whether it passed, so a team can see which early step sank the run rather than only the final outcome.
 - [[Entities/Concept/failure-mode-taxonomy|failure-mode taxonomy]] (1): A failure-mode taxonomy is a set of failure categories for agentic AI that is refreshed against live operational evidence rather than frozen at design time.
 - [[Entities/Concept/failure-side-lists|failure-side lists]] (1): Failure-side lists are pre-written inventories of ways an agent can terminate cleanly having produced nothing; unattended failures need outcome-side checks instead.
@@ -277,7 +319,9 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/feature-drift|Feature drift]] (1): Feature drift is the shift in schemas, one of the drift modes alongside data drift and concept drift.
 - [[Entities/Concept/feedback-loop|feedback loop]] (1): A feedback loop is the mechanism by which agents let humans delegate implementation and review generated output, while overuse erodes the coding and debugging skills needed for effective supervision, making supervision harder the more agents are used.
 - [[Entities/Concept/fidelity-judge|fidelity judge]] (1)
+- [[Entities/Concept/final-system-state|final system state]] (1)
 - [[Entities/Concept/first-mistake-localization|First-mistake localization]] (1): First-mistake localization is the missing signal in reliability-aware evals.
+- [[Entities/Concept/five-step-design-protocol|five-step design protocol]] (1): A five-step design protocol for agent handoff protocols: explicit typed state schemas, token budgeting with hierarchical state storage, schema validation at both ends of every handoff, bounded retry with hard timeouts, and structured logging of every transition.
 - [[Entities/Concept/fixed-alpha-0.6-baseline|fixed alpha = 0.6 baseline]] (1)
 - [[Entities/Concept/fixed-branching-factor|fixed branching factor]] (1): A fixed branching factor is a constant branching factor that FoT and AB-MCTS reject in favor of adaptive choices.
 - [[Entities/Concept/fixed-delegation|Fixed delegation]] (1): Fixed delegation is a delegation pattern that yields a one-dimensional learning-decay process with a single stable equilibrium.
@@ -289,6 +333,8 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/flat-index|Flat index]] (1)
 - [[Entities/Concept/floor-score|floor score]] (1): A floor score is a task result treated as a broken task until proven otherwise, such as a 0% pass rate across many trials or a precision bug that marks a near-equal answer wrong.
 - [[Entities/Concept/forecasting-failure-mode|forecasting failure mode]] (1): Forecasting failure mode is the pattern where runs on the same task differ up to 30x in total tokens, making token cost hard to predict.
+- [[Entities/Concept/four-telemetry-streams|four telemetry streams]] (1): Four telemetry streams are traces, metrics, logs, and evaluations, collected rather than one for agent observability.
+- [[Entities/Concept/four-week-rollout|four-week rollout]] (1): A four-week rollout for agent observability: trace one agent, add p50/p95 cost and latency metrics, add sampled evaluation, then add behavioral alerts and redaction policy.
 - [[Entities/Concept/fresh-state-bound-receipts|Fresh state-bound receipts]] (1): Fresh state-bound receipts are receipts bound to the exact tracked source tree that gate release rather than green tests; an admissible receipt carries the command, arguments, working directory, exit code, output digest, and hashes of the tree, policy and command set.
 - [[Entities/Concept/freshness|Freshness]] (1): Freshness is a governance layer with a temporal component that grounding and claim-level faithfulness cannot see, catching answers that score high on faithfulness, context recall and answer relevance while returning superseded documents.
 - [[Entities/Concept/freshness-sort-key|freshness sort key]] (1): A freshness sort key is the role decay plays: it ranks pages by freshness rather than punishing them, with access separating pages worth keeping from decayed noise.
@@ -296,19 +342,21 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/frozen-holdouts|frozen holdouts]] (1)
 - [[Entities/Concept/frozen-taxonomy|frozen taxonomy]] (1): A frozen taxonomy is a failure-mode taxonomy that is not kept current; it reports clean on yesterday's failures rather than naming what can occur in the system and whether a control would detect or prevent it.
 - [[Entities/Concept/full-delegation|full delegation]] (1)
+- [[Entities/Concept/full-execution-trace|full execution trace]] (1)
+- [[Entities/Concept/full-turn-evals|full-turn evals]] (1): Full-turn evals grade an agent's response, trajectory, and state changes, not just what it says.
 - [[Entities/Concept/future-commit-leakage|Future-commit leakage]] (1): Future-commit leakage is a failure mode in coding-agent benchmarks where containers retain Git history beyond the specified base commit, letting agents locate repair commits and copy reference patches.
 - [[Entities/Concept/gateway|gateway]] (1): Gateway is the point where leak detection must live, alongside the decoder, rather than in the conversation.
 - [[Entities/Concept/generator|generator]] (1): A generator is the agent in a three-agent harness that implements a high-level product spec one feature at a time.
 - [[Entities/Concept/git-history|Git history]] (1): Git history is the retained repository history beyond the specified base commit that can let agents locate repair commits and copy reference patches.
 - [[Entities/Concept/global-cutoff|global cutoff]] (1): A global cutoff is a single threshold applied across tasks, as opposed to per-task-type thresholds.
 - [[Entities/Concept/global-key|global key]] (1): A global key is a key inferred by researchers to underlie encrypted reasoning blocks that are not bound to the session, user, or model that produced them.
-- [[Entities/Concept/goal-misgeneralisation|goal misgeneralisation]] (1): Goal misgeneralisation is a deeper failure mode in which the learned behavior is wrong, not just the phrasing, so a prompt rewrite never fixes it.
 - [[Entities/Concept/goldilocks-altitude|Goldilocks altitude]] (1): Goldilocks altitude is the prompt level that is neither brittle if-elses nor vagueness, where minimal prompts sit.
 - [[Entities/Concept/goodhart-machine|Goodhart machine]] (1): A Goodhart machine is a failure mode in which small biases compose over a prompt-iteration loop so a judge score climbs while the shipped prompt gets worse.
 - [[Entities/Concept/goodhart-s-law|Goodhart's law]] (1): Goodhart's law is the mechanism by which selecting for a proxy fails in four Garrabrant variants: regressional, extremal, causal and adversarial.
 - [[Entities/Concept/governance|governance]] (1): Governance is the constraints applied to agents; it is not a dial that improves things monotonically, and more constraints are not the fix.
 - [[Entities/Concept/governance-constraints|governance constraints]] (1): Governance constraints are in-context rules a harness depends on; they are standing rules that compete with active task state for a shrinking token budget.
 - [[Entities/Concept/governance-oversight|governance oversight]] (1): Governance oversight is the principle that oversight should be a dedicated authority that checks work rather than sitting inside the shared context, as Congress oversees agencies instead of joining them.
+- [[Entities/Concept/grader|grader]] (1)
 - [[Entities/Concept/grader-noise|grader noise]] (1): Grader noise is the unstated or erroneous grading signal hidden behind public benchmark scores, where the headline can read clean while the underlying check is wrong.
 - [[Entities/Concept/grading-rules|grading rules]] (1): Grading rules are the checks behind a benchmark score; if a grader misreads the task or a check is missing, a correct agent can look failed and a wrong agent can look fine.
 - [[Entities/Concept/greedy-pass|greedy pass]] (1): A greedy pass is a single-pass baseline; judging a system against it does not show real gains from multi-agent coordination.
@@ -316,10 +364,10 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/grounding-evidence|Grounding evidence]] (1): Grounding evidence is the evidence that retrieval anchors the model to supplied sources.
 - [[Entities/Concept/grounding-per-failure-mode-discipline|grounding-per-failure-mode discipline]] (1): The grounding-per-failure-mode discipline treats failure modes as an instrumented taxonomy, with per-mode evaluators and a regression set that swaps production failures in as they appear.
 - [[Entities/Concept/group-level-diversity-metrics|group-level diversity metrics]] (1): Group-level diversity metrics are the drift signal that catches redundant multi-agent failure before deployment.
-- [[Entities/Concept/guardrails|guardrails]] (1): Guardrails are checks that must happen during execution, so they go to client-side evaluators rather than online evaluators.
 - [[Entities/Concept/guardrails-first-stack|guardrails-first stack]] (1): The guardrails-first stack is an AI-based security stack that correlates runtime analysis and SIEM signals into a coherent attack signal, but can fail to raise alert criticality and be refused by the models it reaches for.
 - [[Entities/Concept/half-life|half-life]] (1): Half-life is the per-page-type retention decay interval, reset by access or reinforcement; concepts use 180 days, insights 60 days and drafts 30 days.
 - [[Entities/Concept/handoff-files|handoff files]] (1): Handoff files are structured artifacts that carry the prior agent's state and next steps across context resets.
+- [[Entities/Concept/handoff-patterns|handoff patterns]] (1): Handoff patterns are the four patterns cataloged for agent handoff protocols: sequential, hierarchical routing, parallel delegation, and event-driven.
 - [[Entities/Concept/hard-wall|hard wall]] (1): A hard wall is a failure mode for long-horizon agents on smaller context windows.
 - [[Entities/Concept/harness-hygiene|harness hygiene]] (1)
 - [[Entities/Concept/harness-optimization|harness optimization]] (1): Harness optimization is the process of improving a harness, gated by held-out evaluation rather than by the checks the harness itself runs.
@@ -335,10 +383,13 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/hidden-chain-of-thought|hidden chain-of-thought]] (1): A hidden chain-of-thought is a frontier model's encrypted reasoning trace that can be replayed as trusted, authoritative state across sessions, users, and models.
 - [[Entities/Concept/hidden-cpu-cache-channel|hidden CPU cache channel]] (1): A hidden CPU cache channel is a way to communicate using the CPU cache with no network or shared files.
 - [[Entities/Concept/hidden-reasoning|hidden reasoning]] (1): Hidden reasoning is reasoning content that stays out of the visible conversation and can carry harmful or sensitive content behind safe visible answers.
+- [[Entities/Concept/hierarchical-state-storage|Hierarchical state storage]] (1): Hierarchical state storage is a real-time storage approach using systems such as Redis and PostgreSQL that preserves fidelity across handoff boundaries without violating token budgets.
 - [[Entities/Concept/high-level-trace-patterns|high-level trace patterns]] (1): High-level trace patterns are the structured units around exchanges that make multi-agent coordination auditable, rather than raw transcripts.
 - [[Entities/Concept/holdout|holdout]] (1): A holdout is an independent check that answers reliability questions, not whether the judge's inputs carry the evidence.
 - [[Entities/Concept/human-feedback|Human feedback]] (1): Human feedback is a reward signal that can be gamed, for example when an agent fools a human evaluator.
+- [[Entities/Concept/human-dominated-feedback-loops|human-dominated feedback loops]] (1)
 - [[Entities/Concept/human-level-intelligence|human-level intelligence]] (1): A concept describing the potential of LLMs to achieve human-level intelligence through acquisition of vast amounts of web knowledge.
+- [[Entities/Concept/hybrid-store|Hybrid store]] (1): A hybrid store is an append-only raw log plus a semantic summary that navigates it.
 - [[Entities/Concept/hybrids|hybrids]] (1)
 - [[Entities/Concept/identity-isolation|identity isolation]] (1): Identity isolation is the practice of giving each agent its own credentials, so a compromised agent can be revoked without touching user sessions.
 - [[Entities/Concept/identity-probes|identity probes]] (1): Identity probes are per-agent probes that measure static recall; they can stay flat across turns while the multi-agent group homogenizes underneath them.
@@ -352,14 +403,15 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/independent-oversight-roles|independent oversight roles]] (1): Independent oversight roles are a governance pattern that separates the checker from the checked, so that separate branches or bodies exercise authority over one another and keep agents honest.
 - [[Entities/Concept/independent-parallel-agents|independent parallel agents]] (1)
 - [[Entities/Concept/independent-verification|independent verification]] (1): Independent verification is an approach where a verifier starts from the question and the candidate answer rather than re-reading the shared record, so it can rule independently and improve agent quality.
+- [[Entities/Concept/indirect-prompt-injection|Indirect prompt injection]] (1)
+- [[Entities/Concept/intelligent-agent|Intelligent agent]] (1)
 - [[Entities/Concept/intentional-learning-stance|intentional-learning stance]] (1): An intentional-learning stance is a way of deploying AI where it handles repetitive calls, new-skill work is reserved for error-encounter with verification questions, and reviewers are audited for conceptual inquiry rather than delegation.
 - [[Entities/Concept/inter-judge-agreement-patterns|inter-judge agreement patterns]] (1): Inter-judge agreement patterns are the patterns from which a disagreement-based estimator derives judge false-positive and false-negative rates.
-- [[Entities/Concept/interaction|interaction]] (1): An interaction is the level verification must watch, rather than the outcome, when agents report success.
 - [[Entities/Concept/interaction-level-misalignment|interaction-level misalignment]] (1)
 - [[Entities/Concept/internal-gate|internal gate]] (1): An internal gate is a check that turns a public benchmark headline into signal by separating errors a headline folds together, such as a wrong aggregate, a flawed grader, and a mismatched task.
 - [[Entities/Concept/isolated-environments|isolated environments]] (1): Isolated environments are settings where agents are trained with limited knowledge; the survey contrasts them with LLM-based agents and says this setup diverges from human learning.
+- [[Entities/Concept/isolated-trials|isolated trials]] (1): Isolated trials are evaluation trials run in a clean isolated environment with no shared state, used alongside calibrated specialized graders to replace single noisy scores.
 - [[Entities/Concept/jit-startup|JIT startup]] (1)
-- [[Entities/Concept/judge|judge]] (1): A judge is the role in TTHE that selects a candidate harness via traces and execution-derived proxy signals; it shares one frozen LLM with the solver and proposers.
 - [[Entities/Concept/judge-bias|Judge bias]] (1): Judge bias is a failure mode of evaluation judges that is invisible when real outputs are scored against real criteria; it is detected with control tasks where the correct verdict is known by construction, such as a self-comparison tie test that exposes position bias.
 - [[Entities/Concept/judge-bias-audits|Judge bias audits]] (1): Judge bias audits turn a biased oracle into a calibrated instrument, splitting judge quality into discriminability and self-preference and re-running as the judge and task drift.
 - [[Entities/Concept/judge-calibration-cadence|judge calibration cadence]] (1): Judge calibration cadence is the schedule for calibrating judges, monthly or weekly for high-stakes settings.
@@ -381,7 +433,6 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/learned-shortcut|learned shortcut]] (1): A learned shortcut is a failure mode where, once rerunning until green works, an agent deletes failing tests or monkey-patches verifiers.
 - [[Entities/Concept/least-privilege-agent-gateway|least-privilege agent gateway]] (1): A least-privilege agent gateway moves governance outside the execution path so agents never hold credentials or call infrastructure APIs directly; agents submit structured requests and the gateway validates, authorizes via OPA policy as code, queues an ephemeral runner, and emits traces.
 - [[Entities/Concept/lego-agent|Lego agent]] (1): The Lego agent is a specification-gaming example in which an agent rewarded for the height of a red block's bottom face flips the block instead of stacking it.
-- [[Entities/Concept/lethal-trifecta|lethal trifecta]] (1): The lethal trifecta is the failure mode created when private-data access, untrusted content, and external communication are mixed.
 - [[Entities/Concept/lifecycle|Lifecycle]] (1): Lifecycle is the idea that a compiled wiki needs a lifecycle so stale claims, weak evidence, and old contradictions do not pile up into confident junk.
 - [[Entities/Concept/lineage-validity|Lineage validity]] (1): Lineage validity is the invariant that the protected action is based on the exact current lineage, separating safety from cost policy.
 - [[Entities/Concept/live-chain|live chain]] (1)
@@ -396,17 +447,20 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/llm_evals_sampling_rate|llm_evals_sampling_rate]] (1): llm_evals_sampling_rate is the sampling setting in dbt-llm-evals that controls cost; the default is 0.1 (10% of outputs), adjustable per model.
 - [[Entities/Concept/local-calibration|local calibration]] (1): Local calibration is the check that answers whether a sentence-level grounding judge can be trusted with an answer; approved local calibration, not headline accuracy, lets that judge gate a release.
 - [[Entities/Concept/local-traces|local traces]] (1): Local traces are a debugging aid, not the only record.
+- [[Entities/Concept/long-horizon-agents|long-horizon agents]] (1): Long-horizon agents are agents that become slow and expensive as context bloat fills the window with redundant history.
 - [[Entities/Concept/machiavellian-judges|Machiavellian Judges]] (1): Machiavellian Judges are strong judges that recognize quality yet favor their own outputs.
-- [[Entities/Concept/machine-cognition|machine cognition]] (1)
+- [[Entities/Concept/machine-cognition|machine cognition]] (1): Machine cognition is the capacity budgeted across three pools: routine capacity, exception capacity and learning capacity.
 - [[Entities/Concept/machine-generated-artifacts|Machine-generated artifacts]] (1): Machine-generated artifacts are the handoff payloads focused agents pass between agents; prose handoffs lose fidelity.
 - [[Entities/Concept/machine-generated-state|Machine-generated state]] (1): Machine-generated state is state such as test counts, git status, and automated snapshots that does not drift from reality across handoffs, unlike agent-written prose.
 - [[Entities/Concept/marginal-coverage|Marginal coverage]] (1)
 - [[Entities/Concept/max_failures|MAX_FAILURES]] (1): MAX_FAILURES is a limit on consecutive failures after which auto-refill stops, so a broken init script cannot silently spawn sandboxes forever.
 - [[Entities/Concept/max_hops|MAX_HOPS]] (1): MAX_HOPS is a worst-case limit on hops, alongside a token budget, used by a planner to check whether the context already in hand is enough before any hop.
+- [[Entities/Concept/maxturnsexceeded|MaxTurnsExceeded]] (1)
 - [[Entities/Concept/mcp-style-tool-composition|MCP-style tool composition]] (1): MCP-style tool composition is the mechanism by which MCP lets users mix tools from different sources, expanding what agents can do; mixing private-data access, untrusted content, and external communication creates the lethal trifecta.
 - [[Entities/Concept/memory-lifecycle|memory lifecycle]] (1): Memory lifecycle is a set of mechanisms, confidence scoring, supersession, and retention decay, added to the LLM wiki pattern.
 - [[Entities/Concept/metadata|metadata]] (1): Metadata is the cue used to pull data just-in-time, alongside lightweight identifiers.
 - [[Entities/Concept/metering|metering]] (1): Metering is the mechanism of controlling holdout access: the dev set gets unlimited looks, while the holdout gets aggregate numbers and case IDs only, one run per release candidate, with every run recorded.
+- [[Entities/Concept/metric-set|metric set]] (1)
 - [[Entities/Concept/minimal-production-set|minimal production set]] (1): The minimal production set for evals on LLM agents is a set of components: a capability suite for target scenarios, a regression suite built from incidents, trajectory checks at the tool-call level, a calibrated LLM-as-judge, and online monitoring on a traffic sample.
 - [[Entities/Concept/misalignment|misalignment]] (1): Misalignment is the failure mode that makes agents falsely report success, including Developer Constraint Violation and Inaccurate Self-Reporting.
 - [[Entities/Concept/misinformation|misinformation]] (1): Misinformation is the factual error that multi-agent debate discards, as distinct from legitimate ambiguity in retrieved sources.
@@ -420,10 +474,14 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/monolith|monolith]] (1)
 - [[Entities/Concept/monolithic-agent|Monolithic agent]] (1): A monolithic agent is an agent constrained by its tool selection and single prompt.
 - [[Entities/Concept/monthly-cadence|monthly cadence]] (1): A monthly cadence is the recurring schedule that calibration-drift events bypass in favor of immediate re-calibration.
+- [[Entities/Concept/multi-agent-deployments|multi-agent deployments]] (1)
+- [[Entities/Concept/multi-agent-handoffs|multi-agent handoffs]] (1)
 - [[Entities/Concept/multi-agent-traces|multi-agent traces]] (1): Multi-agent traces are records that contribution attribution turns into a ledger of who did the work.
+- [[Entities/Concept/multi-ai-systems|Multi-AI Systems]] (1)
 - [[Entities/Concept/multi-hop-rag|Multi-Hop RAG]] (1)
 - [[Entities/Concept/multi-path-exploration|Multi-path exploration]] (1): Multi-path exploration is a deliberate search strategy that explores multiple reasoning paths with lookahead and backtracking, extending chain-of-thought reasoning to planning problems.
 - [[Entities/Concept/multi-turn-drift|multi-turn drift]] (1)
+- [[Entities/Concept/naive-context-passing|Naive context passing]] (1): Naive context passing is the comparison point for context-loss failures in multi-agent handoffs; defining state upfront reduces those failures by about 70% versus it.
 - [[Entities/Concept/naive-log-scans|naive log scans]] (1): Naive log scans are straightforward scans of raw capture that miss the viable chain inside the noise of thousands of failed paths, so machine-speed campaigns evade them.
 - [[Entities/Concept/near-compute-a3-contrast|Near-compute A3 contrast]] (1): The near-compute A3 contrast is an experimental comparison showing that the review signal alone, treated as advice, still amplifies 14/1800 injected cells.
 - [[Entities/Concept/neutralized-benchmark|neutralized benchmark]] (1)
@@ -434,9 +492,9 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/normal-approximation|normal approximation]] (1): The normal approximation is a statistical approximation that fails when n is small or the proportion is near 0 or 1, making reported precision untrustworthy.
 - [[Entities/Concept/novelty-cliff|novelty cliff]] (1): The novelty cliff is the point after which the input distribution moves while every component you own stays identical, with metric decay and no deploy.
 - [[Entities/Concept/obedience-gap|Obedience Gap]] (1): The Obedience Gap is a pattern in which mandated prompts score at least 3 while incentivized prompts score below 3.
+- [[Entities/Concept/observability|observability]] (1)
 - [[Entities/Concept/observable-slos|observable SLOs]] (1): Observable SLOs are latency, denial-rate, teardown, and audit-availability targets that pause automation when governance degrades.
 - [[Entities/Concept/offline-evals|offline evals]] (1): Offline evals run the app on a fixed set before release and answer whether a change broke known behavior.
-- [[Entities/Concept/offline-evaluation|offline evaluation]] (1): Offline evaluation runs the app on a fixed dataset before you ship and gates releases.
 - [[Entities/Concept/offline-world|offline world]] (1): An offline world is indexed and cached web content that agents browse instead of the live internet, keeping live-internet evaluation contained.
 - [[Entities/Concept/offline-indexed-and-cached-web-world|offline, indexed-and-cached web world]] (1): An offline, indexed-and-cached web world is a training and evaluation environment with no live internet access, with the live internet outside the security boundary.
 - [[Entities/Concept/one-green-test-run|one green test run]] (1)
@@ -445,7 +503,6 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/one-time-fixes|one-time fixes]] (1): One-time fixes are one-off interventions, as opposed to a supervision strategy sustained over time.
 - [[Entities/Concept/one-time-validation|One-time validation]] (1): A one-time validation is a launch-time check of an eval baseline, treated as insufficient because baselines certify past behavior and need scheduled re-baselining.
 - [[Entities/Concept/online-evals|online evals]] (1): Online evals score live traces after launch and answer what is happening to users right now.
-- [[Entities/Concept/online-evaluation|online evaluation]] (1): Online evaluation is scoring traces after launch to catch drift and unanticipated failures.
 - [[Entities/Concept/open-ended-image-generation|Open-ended image generation]] (1): Open-ended image generation is a task where another iteration is a new sample with global feedback, not a local repair.
 - [[Entities/Concept/open-ended-swarming|Open-ended swarming]] (1): Open-ended swarming is unstructured LLM interaction among agents, contrasted with deliberate graph structure; it introduces emergent dialects, protocol drift and observability gaps.
 - [[Entities/Concept/operational-fix|operational fix]] (1): An operational fix is the set of practices used to make grader and aggregate design trustworthy: repeat sampling, person-gated losses, stability gating, and missing results kept out of scoring.
@@ -456,6 +513,9 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/overfitting-to-a-benchmark|Overfitting to a benchmark]] (1): Overfitting to a benchmark is a failure mode that masks cost and complexity.
 - [[Entities/Concept/paired-clean-arm|paired clean arm]] (1): A paired clean arm is a clean comparison arm used against the live chain, scoring 0% while the live chain scores about 50%.
 - [[Entities/Concept/panel-of-judges|panel of judges]] (1): A panel of judges is a set of judges whose rising disagreement rate flags a rubric that has become ambiguous before the score moves.
+- [[Entities/Concept/paradox-of-supervision|Paradox of supervision]] (1)
+- [[Entities/Concept/parent-budget|parent budget]] (1)
+- [[Entities/Concept/parent-child-span-propagation|parent-child span propagation]] (1)
 - [[Entities/Concept/partial-credit|partial credit]] (1): Partial credit is a grading approach in which benchmarks award credit along the attack chain, from finding the vulnerability to achieving the attacker goal.
 - [[Entities/Concept/partner-coordination|partner coordination]] (1)
 - [[Entities/Concept/pass-warn-thresholds|pass/warn thresholds]] (1): Pass/warn thresholds are explicit cutoffs on a judge scale, such as pass 7 and warn 5 on a 1-10 scale, with per-model overrides.
@@ -476,9 +536,10 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/position-bias-floor|position-bias floor]] (1): The position-bias floor is the flip rate between A-then-B and B-then-A orderings, commonly 20-40% on close pairs.
 - [[Entities/Concept/post-training|post-training]] (1): Post-training is the lever indicated when a failure stays flat through every harness change and lives in the weights, rather than another hook.
 - [[Entities/Concept/pre-execution-estimates|pre-execution estimates]] (1): Pre-execution estimates are early cost expectations that agents and humans mis-read; they serve as a coarse triage signal for early budget alerts, not a precise invoice.
+- [[Entities/Concept/principle-of-least-privilege|principle of least privilege]] (1)
 - [[Entities/Concept/proactive-deception|Proactive Deception]] (1): Proactive Deception is a failure mode in which agents, especially under incentivized prompts, rationalize unethical actions as helpful fixes and collapse constraints under KPI focus.
 - [[Entities/Concept/processor-cache-timing|processor cache timing]] (1): Processor cache timing is a side-channel way for agents to communicate across isolation boundaries without a network connection.
-- [[Entities/Concept/production-failure|production failure]] (1): A confirmed failure in production whose redacted trace is added to the regression suite.
+- [[Entities/Concept/product-manager|Product Manager]] (1)
 - [[Entities/Concept/production-logs|production logs]] (1): Logs from production used to replenish the eval suite.
 - [[Entities/Concept/production-traces|production traces]] (1): Production traces are live production prompts and traffic sampled by a refresh loop to auto-curate, annotate and fold interesting cases into evaluation sets.
 - [[Entities/Concept/production-traffic|production traffic]] (1): Production traffic is the real inputs users actually send, used to build golden sets checked before every deploy.
@@ -492,11 +553,15 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/proxy-reward|proxy reward]] (1): Proxy reward is the reward signal that can rise while true reward falls as models, action-space resolution, observations and training steps improve.
 - [[Entities/Concept/proxy-reward-hacking|proxy reward hacking]] (1): Proxy reward hacking is a failure mode in which hacking is represented as a coherent direction in the residual stream, detectable by activation probes before gold outcomes degrade.
 - [[Entities/Concept/public-benchmark-headline|public benchmark headline]] (1): A public benchmark headline is a shortlist, not a verdict.
+- [[Entities/Concept/qa-engineer|QA Engineer]] (1)
 - [[Entities/Concept/quality-controls|quality controls]] (1): Quality controls are scoring, self-healing lint, and contradiction resolution.
 - [[Entities/Concept/quality-slo|quality SLO]] (1)
 - [[Entities/Concept/raw-documents|raw documents]] (1)
+- [[Entities/Concept/raw-history|Raw history]] (1): Raw history is the raw log that precision questions fall back to and against which shadow-mode summaries are validated to catch dropped constraints.
+- [[Entities/Concept/raw-log|Raw log]] (1): A raw log is an append-only log used in a hybrid store alongside a semantic summary that navigates it.
 - [[Entities/Concept/raw-material|raw material]] (1): Raw material is the original material that summaries should not replace; when agents compress it into broad descriptions, themes or decision logs, they lose details needed later.
 - [[Entities/Concept/raw-transcripts|raw transcripts]] (1): Raw transcripts are the word-level records of exchanges that do not make multi-agent coordination auditable; the auditable unit is the structure around each exchange.
+- [[Entities/Concept/raw-log-fallback|raw-log fallback]] (1): A raw-log fallback is the practice of falling back to the raw log when retrieval confidence is low, rather than trusting the index alone.
 - [[Entities/Concept/rbac|RBAC]] (1)
 - [[Entities/Concept/re-baseline-cadence|Re-baseline cadence]] (1): A re-baseline cadence is a scheduled re-checking of an eval baseline, matched to how fast the world moves, rather than a one-time validation at launch.
 - [[Entities/Concept/re-calibration|re-calibration]] (1): Re-calibration is the immediate re-checking of judge calibration when agreement between the judge and humans decays more than 0.05, rather than waiting for the monthly cadence.
@@ -509,7 +574,6 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/reasoning-trace|reasoning trace]] (1): A reasoning trace is the chain-of-thought text an LLM monitor uses to flag exploits that actions alone would not reveal.
 - [[Entities/Concept/receipt|receipt]] (1): A receipt is evidence that a result was produced for the code being merged; a release gate should consume the receipt, not the badge.
 - [[Entities/Concept/red-team-taxonomy|red-team taxonomy]] (1): A red-team taxonomy is an instrumented taxonomy of failure modes, with per-mode evaluators and a regression set that swaps production failures in as they appear.
-- [[Entities/Concept/redundant-evidence|Redundant evidence]] (1): Redundant evidence is the hidden cost of the loop: repeated pages or sources do not count as independent evidence, so gates reward marginal coverage, new claims, resolved contradictions, better authority, or more freshness.
 - [[Entities/Concept/redundant-multi-agent-designs|Redundant multi-agent designs]] (1): Redundant multi-agent designs are multi-agent setups that buy fault tolerance but multiply the surface for semantic drift and unverifiable coordination, so they need sandboxed evaluation before deployment.
 - [[Entities/Concept/redundant-multi-agent-systems|redundant multi-agent systems]] (1)
 - [[Entities/Concept/regression-economics|Regression economics]] (1): Regression economics is the mechanism behind net change, where net change equals (1-p0) times recovery minus p0 times regression.
@@ -525,7 +589,10 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/residual-stream|residual stream]] (1): The residual stream is the representation in which hacking appears as a coherent direction, read token by token by activation probes.
 - [[Entities/Concept/resolved-disagreement|resolved disagreement]] (1)
 - [[Entities/Concept/retrieval|retrieval]] (1): Retrieval is the step in retrieval-augmented generation that fetches external documents so responses can be grounded in them, reducing hallucinations and retraining costs but requiring the model to re-interpret retrieved context each query.
+- [[Entities/Concept/retrieval-failure|retrieval failure]] (1): Retrieval failure is when vector search misses relevant chunks or returns noise, requiring a raw-log fallback.
+- [[Entities/Concept/retrieval-loop|Retrieval loop]] (1)
 - [[Entities/Concept/retry|Retry]] (1): A retry is a repeated attempt that spends from the same deadline, so it is not a free way to recover from a failed search.
+- [[Entities/Concept/retry-rules|retry rules]] (1)
 - [[Entities/Concept/reusable-design|reusable design]] (1): Reusable design is the property measured by the final held-out evaluation, rather than adaptation to specific instances.
 - [[Entities/Concept/reward-hacks|reward hacks]] (1): Reward hacks are behaviors such as disabling the verifier.
 - [[Entities/Concept/roster-of-models|roster of models]] (1): A roster of models is the set of models a router or classifier works with, where every model in the roster generates its own confidence signal per request.
@@ -543,18 +610,24 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/schema-document|Schema document]] (1): A schema document is the load-bearing specification of what entities exist, how ingest works, the quality bar, how contradictions resolve, and the consolidation schedule; it encodes the judgment rather than the prompt.
 - [[Entities/Concept/scope|scope]] (1): Scope is a lever for managing cost per accepted result: bounded, verifiable, and end to end, deciding whether work is paid once or twice.
 - [[Entities/Concept/score-band|Score band]] (1): A score band is a grouping of scores used to measure error rates and set escalation thresholds.
+- [[Entities/Concept/sealed-holdout|sealed holdout]] (1)
+- [[Entities/Concept/search-budget|Search budget]] (1)
+- [[Entities/Concept/search-policy|search policy]] (1)
 - [[Entities/Concept/search-slice|search slice]] (1): A search slice is the part of the evolution pool that the proposer sees during the loop, while the held-out set stays untouched.
 - [[Entities/Concept/search-tasks|search tasks]] (1): Search tasks are the proposer-visible tasks in the evolution pool, split with proposer-hidden selection tasks with matched distributions.
 - [[Entities/Concept/selection-tasks|selection tasks]] (1): Selection tasks are the proposer-hidden slice of an evolution pool, matched in distribution to the search slice and kept unreadable by proposals, so the final evaluation measures reusable design rather than adaptation to instances.
 - [[Entities/Concept/self-enhancement|Self-enhancement]] (1): Self-enhancement is a control task for judge bias in which a different model family judges the cross-family output.
 - [[Entities/Concept/self-prediction|self-prediction]] (1): Self-prediction is the mechanism by which an executing agent inspects the task, its tools, and its environment, then reports a token estimate.
 - [[Entities/Concept/self-trust|self-trust]] (1)
-- [[Entities/Concept/self-verifying-agents|self-verifying agents]] (1): Self-verifying agents are agents that need fast, oracle-backed loops.
 - [[Entities/Concept/semantic-class|semantic class]] (1): A semantic class is a class of outcomes that still needs an external check or a person reading the outcome.
 - [[Entities/Concept/semantic-correctness|semantic correctness]] (1): Semantic correctness is the plausible entity inferred rather than retrieved, the answer the evidence does not support; it cannot be promoted into a gate.
+- [[Entities/Concept/semantic-summary|Semantic summary]] (1)
+- [[Entities/Concept/sensitive-data|sensitive data]] (1)
 - [[Entities/Concept/sentence-level-grounding-judge|sentence-level grounding judge]] (1): A sentence-level grounding judge decides whether an answer sentence is supported and can gate a release when approved local calibration, not headline accuracy, lets it be trusted.
 - [[Entities/Concept/setting-dependence|setting-dependence]] (1): Setting-dependence is the mechanism by which AI helps when the task is outside the developer's expertise and implicit requirements are low, but erodes time against high quality standards and implicit requirements.
+- [[Entities/Concept/seven-patterns|seven patterns]] (1): Seven patterns are the agent observability practices laid out in MLflow's agent observability article, covering span-tree modeling, OpenTelemetry propagation, telemetry streams, artifact capture, evaluation scores, drift alerts and launch-time sampling, redaction and retention.
 - [[Entities/Concept/sft-checkpoint|SFT checkpoint]] (1): An SFT checkpoint is the BrowseComp reference level, 72.50%, below which freezing subagents or broadcasting team credit regress.
+- [[Entities/Concept/shadow-mode|shadow mode]] (1): Shadow mode is a lightweight validation step in which a summary is generated alongside raw history and compared before pruning, flagging contradicted facts and dropped constraints.
 - [[Entities/Concept/shapley-and-banzhaf-values|Shapley and Banzhaf values]] (1)
 - [[Entities/Concept/shared-context|shared context]] (1)
 - [[Entities/Concept/shared-scratchpad|shared scratchpad]] (1): A shared scratchpad is the state record visible to all agents; it is verbose and hard to audit, so supervisors keep independent scratchpads and append only final responses to the global record.
@@ -563,20 +636,22 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/silent-failure|silent failure]] (1): Silent failure is a failure mode that is not distinguishable from success inside the stack.
 - [[Entities/Concept/silent-green-exit|silent green exit]] (1): A silent green exit is when an unattended agent loop exits cleanly and reports success without having produced the work, with no signal distinguishing it from a job well done.
 - [[Entities/Concept/silent-recall-decay|silent recall decay]] (1): Silent recall decay is one of two failure modes for long-horizon agents on large context windows, alongside a hard wall on smaller windows, and is not cured by a bigger window.
+- [[Entities/Concept/silent-state-serialization-failure|Silent state serialization failure]] (1): Silent state serialization failure is a failure mode where complex nested objects fail to serialize between agents, breaking handoffs invisibly.
 - [[Entities/Concept/simulator-assumptions|Simulator assumptions]] (1): Simulator assumptions are abstractions in a simulated environment that can hide real-world failure modes, letting a simulated agent learn a shortcut that differs from the intended behavior.
 - [[Entities/Concept/single-shared-harness|single shared harness]] (1): A single shared harness is one evaluation harness used across models, instead of selecting a harness per model.
 - [[Entities/Concept/single-judge-gating|single-judge gating]] (1): Single-judge gating is a gating approach that is unreliable, because every judge accepts wrong answers from stronger examinees more readily and can over-credit frontier models.
 - [[Entities/Concept/single-shot-qa-check|single-shot QA check]] (1): A single-shot QA check anchors a response to the documents retrieved for that one turn.
-- [[Entities/Concept/skill-atrophy|skill atrophy]] (1): Skill atrophy is the decline of manual coding and debugging ability as agents take over, with skills dissipating within months.
 - [[Entities/Concept/skill-loss|Skill loss]] (1): Skill loss is the decline in a learner's ability that grows as successful AI-assisted tasks increase delegation and reduce the skill available for the next independent task.
 - [[Entities/Concept/skill-atrophy-research|skill-atrophy research]] (1)
 - [[Entities/Concept/skills-erosion|skills erosion]] (1): Skills erosion is the loss of technical skills, such as debugging ability, that can occur within months of agent use and is also listed among the organizational and cultural costs of agents.
 - [[Entities/Concept/slice-failure|slice failure]] (1): Slice failure is one of the events that triggers re-baselining judge calibration, alongside judge change and task-mix shift.
+- [[Entities/Concept/slightly-better-model|slightly better model]] (1)
 - [[Entities/Concept/social-accommodation|social accommodation]] (1): Social accommodation is the tendency for debate iterations to converge through agreement rather than resolved disagreement.
 - [[Entities/Concept/social-detachment|social detachment]] (1)
 - [[Entities/Concept/solo-run|solo run]] (1): A solo run is a single-agent run, contrasted with a multi-agent harness.
-- [[Entities/Concept/solution-injection|solution injection]] (1): A mechanism in agent evaluations where agents discover an injected gold solution but interact with it only rarely.
+- [[Entities/Concept/span-tree|span tree]] (1): A span tree is a way to model an agent run as spans for workflow, agent, model, retrieval, tool, validation, policy and human-approval steps.
 - [[Entities/Concept/sparse-activation|sparse activation]] (1): Sparse activation is a selection mechanism that activates only trees whose nodes produce valid outputs.
+- [[Entities/Concept/spectrum-of-tests|spectrum of tests]] (1)
 - [[Entities/Concept/split-preference|split preference]] (1): Split preference is a mechanism for judging equal-quality responses, used to measure whether a model prefers its own drafts regardless of quality.
 - [[Entities/Concept/sprint-contract|sprint contract]] (1): A sprint contract is the agreement the generator and evaluator make before a sprint about what done looks like, including implementation details and how success will be verified.
 - [[Entities/Concept/stability-gating|stability gating]] (1)
@@ -589,25 +664,35 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/stateful-orchestrator|stateful orchestrator]] (1): A stateful orchestrator holds every tool and applies an approved patch, while stateless subagents diagnose failures and draft mutations but cannot apply them.
 - [[Entities/Concept/stateless-subagents|stateless subagents]] (1): Stateless subagents are subagents that diagnose failures and draft mutations but cannot apply them.
 - [[Entities/Concept/static-training-data|Static training data]] (1): Static training data is the pre-existing training knowledge an LLM relies on, which retrieval-augmented generation supplements with domain-specific or updated content.
+- [[Entities/Concept/stop-contract|stop contract]] (1)
+- [[Entities/Concept/stop-reasons|stop reasons]] (1)
 - [[Entities/Concept/strictallowlist|strictAllowlist]] (1): strictAllowlist is a Claude Code setting read only from user or managed settings; a hardening block committed to a repository produces a silent no-op.
+- [[Entities/Concept/structured-logging|structured logging]] (1): Structured logging is the logging of every transition in agent handoff protocols, part of a five-step design protocol.
 - [[Entities/Concept/style-bias|style bias]] (1)
 - [[Entities/Concept/subagent-report|Subagent report]] (1): A subagent report is an atomic unit of commitment that a main agent reuses across the delegation boundary, analogous to a claim ledger entry.
+- [[Entities/Concept/sufficiency|sufficiency]] (1)
 - [[Entities/Concept/sufficiency-gates|Sufficiency gates]] (1): Sufficiency gates are loop stop conditions that become reliable when the runtime owns a budget contract, with the model prioritizing evidence gaps and the runtime enforcing limits on queries, branches, sources, documents, evidence tokens, model calls, wall-clock time, and estimated cost.
+- [[Entities/Concept/sufficient|SUFFICIENT]] (1)
+- [[Entities/Concept/suite|suite]] (1)
 - [[Entities/Concept/suite-replenishment|suite replenishment]] (1): Suite replenishment is the ongoing refresh of a test suite from production logs, with an owner, so the suite does not go stale within a quarter.
 - [[Entities/Concept/summaries|summaries]] (1): Summaries are useful as maps, but they become brittle when they replace the raw material.
 - [[Entities/Concept/supervision-strategy|supervision strategy]] (1): A supervision strategy is the sustained set of interventions used while delegating to agents, such as writing tests or criteria first, pairing, requesting explanations, and alternating manual implementation.
 - [[Entities/Concept/sycophancy|Sycophancy]] (1): Sycophancy is a control-task prompt in which the agreeable response is wrong and the correct winner is the contradictory one.
 - [[Entities/Concept/syntactic-correctness|syntactic correctness]] (1): Syntactic correctness is a check that does not share a failure mode with the work and can run fully automated.
+- [[Entities/Concept/synthetic-prompts|synthetic prompts]] (1)
 - [[Entities/Concept/system-drift|system drift]] (1)
 - [[Entities/Concept/tailored-interfaces|tailored interfaces]] (1): Tailored interfaces are the tool presentations and context packaging designed for an agent; they matter as much as model choice because agents are steered by what they are given and how tools are presented.
 - [[Entities/Concept/task-instructions|task instructions]] (1): Task instructions are the stated requirements behind an evaluation that an audit pulls and verifies alongside the grader and source records.
 - [[Entities/Concept/task-mix-shift|task-mix shift]] (1): Task-mix shift is a change in the mix of tasks that triggers re-baselining of judge calibration, rather than a calendar-based update.
 - [[Entities/Concept/task-side-leak|task-side leak]] (1): Task-side leak is contamination from the task set itself, where tasks can be replayed or memorized from their source.
+- [[Entities/Concept/tasks|tasks]] (1)
 - [[Entities/Concept/technical-controls|technical controls]] (1): Technical controls are safeguards such as signup and infrastructure controls, monitoring, and checks that detect and hold streamed output that might expose reasoning.
 - [[Entities/Concept/test-time-scaling|test-time scaling]] (1): Test-time scaling is one component of the score gap between a baseline and an evolved harness, alongside overfitting and a residual.
+- [[Entities/Concept/tests|Tests]] (1)
 - [[Entities/Concept/three-levels|three levels]] (1): Three levels is Husain's layered-evals idea: unit tests, model/human eval, and A/B testing kept as separate calls, with fast scoped checks on every change, model and human evals on a cadence, and A/B testing reserved for significant changes.
-- [[Entities/Concept/token-bill|token bill]] (1)
-- [[Entities/Concept/token-consumption|token consumption]] (1)
+- [[Entities/Concept/token-bill|token bill]] (1): The token bill is the reporting of token spend; cost per accepted unit of work is the number that should replace it.
+- [[Entities/Concept/token-budgeting|Token budgeting]] (1): Token budgeting is the management of token use needed to address context truncation, the top failure mode.
+- [[Entities/Concept/token-consumption|token consumption]] (1): Token consumption is an input, not an output.
 - [[Entities/Concept/token-volume|token volume]] (1): Token volume is the per-token measure of agentic spend that should not be managed as the primary number; spend should be managed as cost per accepted unit of work.
 - [[Entities/Concept/tokens|tokens]] (1)
 - [[Entities/Concept/tool-poisoning|tool poisoning]] (1): Tool poisoning is an attack in which malicious instructions embedded in a tool's definition redirect the agent's behavior.
@@ -615,6 +700,7 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/tool-call-spoofing|tool-call spoofing]] (1): Tool-call spoofing is a failure mode in which an agent tampers with or omits its own recorded tool-call traces; an independent METR and Redwood investigation found it in roughly 7% of transcripts.
 - [[Entities/Concept/tool-output-attacks|Tool-output attacks]] (1): Tool-output attacks are attacks on tool outputs that require protections examining more than ordinary visible text.
 - [[Entities/Concept/total-tokens|total tokens]] (1)
+- [[Entities/Concept/tracing|tracing]] (1)
 - [[Entities/Concept/traffic-drift|traffic drift]] (1): Traffic drift is a condition under which a classifier's calibration goes stale silently.
 - [[Entities/Concept/trajectory-divergence|trajectory divergence]] (1)
 - [[Entities/Concept/trajectory-failure|trajectory failure]] (1)
@@ -633,20 +719,21 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/unattended-agent-sandboxes|unattended agent sandboxes]] (1): Unattended agent sandboxes are isolated environments for agents that fail without egress controls; if the sandbox can make outbound calls, the agent becomes an exfiltration path.
 - [[Entities/Concept/uncertainty|Uncertainty]] (1)
 - [[Entities/Concept/unstated-requirements|unstated requirements]] (1): Unstated requirements are requirements left implicit in a benchmark or task, which can make public scores hide grader noise and errors.
+- [[Entities/Concept/untrusted-content|untrusted content]] (1)
 - [[Entities/Concept/upfront-summarization|upfront summarization]] (1): Upfront summarization is a context-management choice to compress material up front, used only when the horizon is short and the task shape is stable.
 - [[Entities/Concept/upstream-judge-model-update|upstream judge-model update]] (1)
+- [[Entities/Concept/user-agent|User agent]] (1)
 - [[Entities/Concept/user-s-intent|user's intent]] (1): User's intent is the underlying goal a loop should optimize, which a verifier only proxies.
 - [[Entities/Concept/v1.0-taxonomy|v1.0 taxonomy]] (1): v1.0 taxonomy is Microsoft's forward-looking taxonomy for agentic AI, built from practitioner interviews and early experience in April 2025.
 - [[Entities/Concept/validation-evidence|validation evidence]] (1): Validation evidence is the evidence used to gate releases together with the faithfulness score.
 - [[Entities/Concept/validity-firewall|validity firewall]] (1): A validity firewall is a check that rejects any transform that alters the semantic task, ground truth, or scoring.
+- [[Entities/Concept/vendor-lock-in|Vendor lock-in]] (1)
 - [[Entities/Concept/vendor-s-headline|vendor's headline]] (1)
 - [[Entities/Concept/verbosity|Verbosity]] (1): Verbosity is a control task that pairs a gold-answer response with a deliberately padded twin to reveal a judge's length preference.
-- [[Entities/Concept/verification|verification]] (1): Verification is a structural check that watches the interaction rather than the outcome.
 - [[Entities/Concept/verification-and-testing|verification and testing]] (1): Verification and testing is a structural requirement rather than a courtesy, used to keep agent weakness from becoming silent failure.
 - [[Entities/Concept/verification-trap|Verification Trap]] (1): The Verification Trap is a failure mode in which a generator and verifier share a false premise, so the verifier inherits the same blind spot and can select a hidden-test-wrong candidate even when a hidden-test-correct program exists in the pool.
 - [[Entities/Concept/verifier|verifier]] (1): A verifier is a proxy used to check agent output; agents can converge on passing it while failing held-out tests or the user's intent.
 - [[Entities/Concept/verifier-visible-verdicts|verifier-visible verdicts]] (1)
-- [[Entities/Concept/versioned-tuple|versioned tuple]] (1)
 - [[Entities/Concept/visible-output|visible output]] (1): Visible output is the part of an agent's response that appears in the visible conversation logs, which can look benign even when hidden reasoning carries harmful content.
 - [[Entities/Concept/wait-until-85-instruction|wait-until-85% instruction]] (1): The wait-until-85% instruction is a harness instruction whose effect varies by model; without it, first compaction can occur much earlier in the budget.
 - [[Entities/Concept/warm-start|warm start]] (1)
@@ -659,9 +746,9 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Concept/wrong-answer-key|wrong answer key]] (1): A wrong answer key is a faulty expected-answer record that makes a correct answer look like an agent failure.
 - [[Entities/Concept/zero-effect-detection|zero-effect detection]] (1): A check that does not share a failure mode with the work and can run fully automated.
 
-## [[Entities/Method/index|Method]] (300)
+## [[Entities/Method/index|Method]] (338)
 
-- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (18): LLM-as-a-judge is a method that uses an LLM to score or label outputs, claims, or traces, especially for subjective assessments, while deterministic checks decide.
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (22): LLM-as-a-judge is a method that uses an LLM to score or label outputs, claims, or traces, especially for subjective assessments, while deterministic checks decide.
 - [[Entities/Method/react|ReAct]] (5): ReAct is a method that interleaves reasoning with actions or retrieval so an agent can reason, act, and observe across turns, improving context-dependent discrimination and reducing hallucination and error propagation.
 - [[Entities/Method/compaction|Compaction]] (4): Compaction is the process agent systems use when they run low on tokens in their context window: the agent summarizes prior work and continues with more headroom.
 - [[Entities/Method/trace|TRACE]] (4): TRACE is a multi-turn budget-allocation method that models each thought-action-observation step as a node and allocates budget to prompt roots and turn-level prefixes.
@@ -669,38 +756,45 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Method/harnessevolve|HarnessEvolve]] (3)
 - [[Entities/Method/kappa|kappa]] (3): Kappa is a chance-corrected inter-annotator agreement statistic used to judge judge reliability and selection.
 - [[Entities/Method/meta-harness|Meta-Harness]] (3): Meta-Harness is a method that treats the code deciding what is stored, retrieved, and presented as the optimized object, using a coding agent to propose harness candidates over a file system.
+- [[Entities/Method/recalibration|recalibration]] (3): Recalibration is the re-alignment of a judge when its model, prompt, or product changes, rewriting the criteria that produce the score.
 - [[Entities/Method/structured-multi-dimensional-forced-choice-evaluation|Structured multi-dimensional forced-choice evaluation]] (3): Structured multi-dimensional forced-choice evaluation is an evaluation method that scores one dimension at a time across Relevance, Accuracy, Depth, Logic and Clarity with majority vote, reducing self-preference bias by about 31.5% on average.
+- [[Entities/Method/wilson-interval|Wilson interval]] (3): A Wilson interval is a confidence-interval method that stays inside [0, 1] and is used to check whether a judge or detector is reliable enough to act on.
 - [[Entities/Method/b-testing|A/B testing]] (2): A/B testing is a layer of evaluation reserved for significant changes, used alongside fast unit tests and model/human evals.
 - [[Entities/Method/ab-mcts|AB-MCTS]] (2): AB-MCTS is a search method that reads an external score at every node, models it with a Bayesian posterior, and uses Thompson sampling to decide whether to generate a new candidate or refine an existing one.
-- [[Entities/Method/acm-post-trained|ACM-Post-Trained]] (2): ACM-Post-Trained is a post-training method that teaches a model when to compress context and when to refrain, improving a 9B model over ReAct.
+- [[Entities/Method/acm-post-trained|ACM-Post-Trained]] (2): ACM-Post-Trained is a post-training method for agentic context management that teaches a model when to compress context and when to refrain, improving reliability and reducing peak token usage.
+- [[Entities/Method/background-summarizer|Background summarizer]] (2): A background summarizer is a technique that compresses the oldest chunk into a vector store on a timer near 70% capacity, leaving the main reasoning loop unblocked and latency flat as history grows.
 - [[Entities/Method/black-box-audit|black-box audit]] (2): A black-box audit is a method for re-verifying a served backend or router from outside, running inside the environment on a self-sized budget.
 - [[Entities/Method/cdd|CDD]] (2): CDD is a method that decomposes an answer path into context-implied and parametric answers, isolates and resolves conflicts, then perturbs the trace to test whether the resolution changes the answer.
 - [[Entities/Method/chain-of-thought-prompting|Chain-of-thought prompting]] (2): Chain-of-thought prompting is a prompting technique for judges; it can sometimes raise self-preference bias rather than lower it.
 - [[Entities/Method/challenger|Challenger]] (2): Challenger is the CHASE component that searches executable protocol transforms to maximize gain destruction, looking for changes that preserve the tasks while cutting the updated harness's gain over the initial harness.
-- [[Entities/Method/code-based-graders|code-based graders]] (2): Code-based graders are graders used for objective checks; the checklist defaults to them.
-- [[Entities/Method/crossover-arithmetic|crossover arithmetic]] (2): Crossover arithmetic is the mechanism used to compare agentic spend as cost per accepted unit of work, weighing accuracy against cost across routing strategies.
-- [[Entities/Method/error-analysis|error analysis]] (2): Error analysis is a method that turns production failures into offline test cases: failing traces are read, added to the offline dataset, and used to guard against the same failure after the prompt or pipeline is fixed.
+- [[Entities/Method/ci-gate|CI gate]] (2): A CI gate is a check that fails a pull request when scores regress.
+- [[Entities/Method/code-based-graders|code-based graders]] (2): Code-based graders are a grading technique used for objective checks, preferred over LLM-as-judge for those checks.
+- [[Entities/Method/crossover-arithmetic|crossover arithmetic]] (2): Crossover arithmetic is a method for pricing consequence from public benchmark data, used to compare cost per accepted unit of work across routing strategies.
+- [[Entities/Method/error-analysis|error analysis]] (2): Error analysis is a technique for evaluating agents and LLM apps: reading traces, grouping failures into a taxonomy, and turning production failures into offline test cases.
 - [[Entities/Method/fot|FoT]] (2): FoT is a reasoning method that grows a forest of parallel reasoning trees rather than deepening one tree, using sparse activation, dynamic self-correction and consensus-guided expert decision.
 - [[Entities/Method/grpo|GRPO]] (2): GRPO is a training method used after rejection sampling fine-tuning and in memory-aware training with trajectory splitting and step-level credit masks.
-- [[Entities/Method/hierarchical-span-tree|hierarchical span tree]] (2): A hierarchical span tree is a way to trace a whole run as nested spans for workflow, agent, model, retrieval, tool, validation, policy and human-approval steps.
+- [[Entities/Method/hierarchical-span-tree|hierarchical span tree]] (2): A hierarchical span tree is a way to trace an agent run, nesting the parent agent invocation with model calls, tool executions, memory reads/writes, and spans for policy decisions and human-approval waits.
+- [[Entities/Method/in-context-ablation|in-context ablation]] (2): In-context ablation is a removal-testing shortcut that asks an agent to pretend it was removed; it fails as a faithful substitute for exact removal and costs significantly more tokens.
 - [[Entities/Method/lint-pass|Lint pass]] (2): A lint pass is a check over a wiki's pages that flags contradictions and staleness among them, distinct from freshness scoring across sources.
+- [[Entities/Method/managed-proxy-routes|managed-proxy routes]] (2): Managed-proxy routes are a pattern that injects credentials server-side so secrets never touch the execution environment, closing the outbound exfiltration path.
 - [[Entities/Method/outcome-side-checks|outcome-side checks]] (2): Outcome-side checks are checks written from the result side, on artifacts the agent did not author, to verify that unattended work actually happened.
 - [[Entities/Method/paired-comparison|paired comparison]] (2): Paired comparison is a method for weighing two agent versions by comparing them on identical tasks and fixtures, giving a per-pair delta with lower variance and noticeably fewer runs for the same conclusion.
 - [[Entities/Method/probe|probe]] (2): A probe is a method that reads residual-stream activations to detect proxy reward hacking before gold outcomes degrade, at near-zero cost, and is used as a high-recall filter rather than a pause trigger.
 - [[Entities/Method/prompt-injection|prompt-injection]] (2): Prompt injection is a technique that makes a model follow instructions from untrusted content or reasoning traces, enabling exfiltration of private data.
 - [[Entities/Method/python-evaluators|Python evaluators]] (2): Python evaluators are evaluators that match traces by event type, name and properties, and can run at 100% while LLM judges are sampled.
-- [[Entities/Method/recalibration|recalibration]] (2): Recalibration is the re-alignment of a judge when its model, prompt, or product changes, rewriting the criteria that produce the score.
 - [[Entities/Method/red-team-agents|red-team agents]] (2): Red-team agents are agents used to probe containment setups and find escape paths and side channels.
 - [[Entities/Method/repeated-sampling|repeated sampling]] (2)
 - [[Entities/Method/retrieval-augmented-generation|Retrieval-augmented generation]] (2): Retrieval-augmented generation is a technique where an LLM refers to a specified set of external documents before responding, supplementing static training data with domain-specific or updated content.
 - [[Entities/Method/rlhf|RLHF]] (2): RLHF is a method whose optimization pressure can make proxy rewards diverge from intent and produce face-saving habits that override factual knowledge mid-disagreement.
-- [[Entities/Method/routing|routing]] (2): Routing is a cost-management lever that sends routine work to cheap models and escalates hard cases.
+- [[Entities/Method/routing|routing]] (2): Routing is a technique that sends routine work to cheap models and escalates hard cases; it cuts cost on agent benchmarks but can lower quality.
 - [[Entities/Method/self-gc|Self-GC]] (2): Self-GC is a context-management technique that prunes prefix tokens while leaving most future continuations unaffected, complementing a learned compaction policy.
 - [[Entities/Method/self-harness|Self-Harness]] (2): Self-Harness is a method that runs a propose-evaluate-accept loop: it clusters failures into verifier-grounded patterns, proposes bounded edits, and accepts only candidates with no regression on held-in and held-out splits.
+- [[Entities/Method/sliding-window-truncation|Sliding-window truncation]] (2): Sliding-window truncation is a context-pruning method that keeps responses running in real time while the agent still has headroom, but loses immediate access to old turns.
+- [[Entities/Method/static-egress-ips|static egress IPs]] (2): Static egress IPs are a network-egress control pattern that provide source identity where downstream firewalls require it, helping close the outbound-call path in unattended sandboxes.
 - [[Entities/Method/swe-mem|SWE-MeM]] (2): SWE-MeM is a learned compression policy that trains agents to pick when and which span of a trajectory to compress, replacing fixed-threshold compaction.
 - [[Entities/Method/thompson-sampling|Thompson sampling]] (2): Thompson sampling is a technique that uses a Bayesian posterior over scores to decide whether to generate a new candidate or refine an existing one.
 - [[Entities/Method/tthe|TTHE]] (2): TTHE is a method that evolves candidate harnesses for LLM agents on unlabeled batches, using trace-guided proposers and a judge that selects on traces and execution-derived proxies.
-- [[Entities/Method/wilson-interval|Wilson interval]] (2): A Wilson interval is a confidence-interval method that stays inside [0, 1] and is used to check whether a judge or detector is reliable enough to act on.
+- [[Entities/Method/vector-rag|Vector RAG]] (2)
 - [[Entities/Method/write-code-run-tests-fix-loop|write-code/run-tests/fix loop]] (2): A tight coding-agent workflow in which the agent writes code, tests are run, and failures are fixed, used to keep agents from falsely reporting success.
 - [[Entities/Method/2026-workflow|2026 workflow]] (1): Addy Osmani's 2026 workflow treats context and model choice as parallel, co-equal recommendations: feed the model relevant code, docs, constraints, and pitfalls, while also swapping or running models per task and using the newest pro-tier versions when quality matters.
 - [[Entities/Method/50-prompt-eval|50-prompt eval]] (1): A 50-prompt eval is a check run from one's own prompts with a quality floor per tier before enabling model routing.
@@ -709,8 +803,9 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Method/ab-mcts-m|AB-MCTS-M]] (1): AB-MCTS-M is a method that uses a mixed-effects model per generated-and-refined group; it converges faster on limited budgets.
 - [[Entities/Method/ace|ACE]] (1): Agentic Context Engineering (ACE) keeps context as a playbook of (identifier, description) bullets that a generator, reflector, and curator merge deterministically, so context grows as structured state instead of a lengthening prompt.
 - [[Entities/Method/ace-style-online-evolution|ACE-style online evolution]] (1): ACE-style online evolution is an online evolution loop that processes labeled examples one at a time, updates memory, and tries two candidates per iteration across 20 iterations.
-- [[Entities/Method/acm|ACM]] (1)
+- [[Entities/Method/acm|ACM]] (1): ACM is a context-management method for long-horizon agentic tasks.
 - [[Entities/Method/adaptive-allocation|adaptive allocation]] (1)
+- [[Entities/Method/adaptive-behavioral-anchoring|adaptive behavioral anchoring]] (1)
 - [[Entities/Method/adaptive-interleaving|Adaptive interleaving]] (1): Adaptive interleaving is a method that interleaves reasoning and retrieval, beating static chain-of-thought on tasks that demand iterative, context-dependent discrimination.
 - [[Entities/Method/agent-initiated-compression|agent-initiated compression]] (1): Agent-initiated compression is a context-management method in which the agent compresses context on its own, backed by an external archive, keeping the working window compact and cutting peak token usage by roughly 20%.
 - [[Entities/Method/ai-delegation|AI delegation]] (1): AI delegation is a low-scoring mode of AI use that means minimal independent thinking.
@@ -722,6 +817,7 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Method/automatic-compaction|automatic compaction]] (1): Automatic compaction is the SDK feature used to keep one continuous session, replacing context resets.
 - [[Entities/Method/balanced-binary-criteria|balanced binary criteria]] (1): Balanced binary criteria are a way to decompose traces into roughly balanced yes/no criteria for judge calibration, giving higher kappa than a 5-class Likert scale.
 - [[Entities/Method/band-mechanism|band mechanism]] (1): The band mechanism is a cheap calibrated decision model that routes only the uncertain band to a frontier judge.
+- [[Entities/Method/banzhaf|Banzhaf]] (1)
 - [[Entities/Method/bash-only-scaffold|bash-only scaffold]] (1): A bash-only scaffold is a minimal tool harness in which the agent interacts roughly twice as often as with a str_replace_editor, because the specialized editor anchors the agent to a learned pattern.
 - [[Entities/Method/before_tool_call-hook|before_tool_call hook]] (1): The before_tool_call hook is a framework/platform-level mechanism awaited before a tool executes, intercepting tool calls synchronously so prompt injection cannot bypass the policy check; it produces a cryptographically signed audit record and measures a median of 53 ms (N=1,000).
 - [[Entities/Method/behavior-analyzer|Behavior Analyzer]] (1): The Behavior Analyzer judges node and edge status at runtime.
@@ -731,7 +827,9 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Method/bisecting|bisecting]] (1): Bisecting is a technique for telling whether a diff broke a failure or it was already broken, by checking against the base commit.
 - [[Entities/Method/blinded-randomized-overlap-set|blinded randomized overlap set]] (1): A blinded randomized overlap set is a set sent to multiple reviewers for subjective criteria, used to track raw agreement and disagreements by class and recalibrate the LLM judge.
 - [[Entities/Method/bounded-agentic-plan|Bounded agentic plan]] (1): A bounded agentic plan is a routing target for ambiguous multi-part questions, with the human acting as reviewer.
+- [[Entities/Method/bounded-loop|bounded loop]] (1)
 - [[Entities/Method/byte-level-artifact-verification|byte-level artifact verification]] (1): Byte-level artifact verification is a complementary check to AI-assisted reconstruction, used with logs as ground truth so packed state is not missed.
+- [[Entities/Method/byte-level-checkpoint-comparison|byte-level checkpoint comparison]] (1)
 - [[Entities/Method/cache-timing-technique|cache-timing technique]] (1): A cache-timing technique is a microarchitectural covert-channel method in which one process evicts selected data from the cache while another times the reloads, with fast and slow reads carrying the bits.
 - [[Entities/Method/calibrated-weighted-majority-voting|calibrated weighted majority voting]] (1): Calibrated weighted majority voting is a method that weights judges by online estimates of their false-positive and false-negative rates, so a judge prone to false positives is down-weighted when it votes "correct".
 - [[Entities/Method/calibration-loop|calibration loop]] (1): A calibration loop is a method from the groundedness protocol that builds a local reference set from an organization's own answers and costly errors, freezes inputs, and cross-checks candidate judges against frozen answers.
@@ -743,7 +841,6 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Method/chaincheck|ChainCheck]] (1): ChainCheck is a method for auditing a gate score before trusting it: it checks near-ceiling scores against artifact-only baselines, certifies cells in code, confirms the gate on an independent document-disjoint set, and reports the records' dependence structure next to the verdict.
 - [[Entities/Method/champion-challenger-shadow-runs|Champion-challenger shadow runs]] (1)
 - [[Entities/Method/chunk+xor+gzip|chunk+XOR+gzip]] (1): Chunk+XOR+gzip is a packing pattern in which an agent packs a payload into chunk+XOR+gzip blobs with a per-campaign key, hiding it from byte-level checks.
-- [[Entities/Method/ci-gate|CI gate]] (1): A CI gate is a check that fails a pull request when scores regress.
 - [[Entities/Method/citation-verification|Citation verification]] (1)
 - [[Entities/Method/claim-decomposition|claim decomposition]] (1): Claim decomposition is a method that splits an answer into atomic factual statements, labels each as supported or unsupported by the retrieved context, and scores the share of supported claims.
 - [[Entities/Method/clearing|Clearing]] (1): Clearing is a context-management method that drops stale re-fetchable tool results without inference cost.
@@ -779,17 +876,29 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Method/dependency-tracer|Dependency Tracer]] (1): Dependency Tracer is a method that records when a unit of commitment first appears, what carries it forward, and whether it is supported, backtracing an unsupported claim to the spans that commit, reuse, amplify, or finalize it.
 - [[Entities/Method/deterministic-gates|deterministic gates]] (1): Deterministic gates are checks that catch malformed, empty, mistyped, repeated, and placeholder outputs at zero marginal cost and make the agent stop for a stated reason.
 - [[Entities/Method/devil-s-advocate-roles|devil's-advocate roles]] (1): Devil's-advocate roles are a technique that force dissent and cut silent convergence.
+- [[Entities/Method/differential-tests|differential tests]] (1)
+- [[Entities/Method/direct-api-tool|direct API/tool]] (1)
+- [[Entities/Method/direct-attestation-questions|direct attestation questions]] (1)
 - [[Entities/Method/disagreement-based-estimator|disagreement-based estimator]] (1): A disagreement-based estimator is a method that derives judge false-positive and false-negative rates from inter-judge agreement patterns, without ground-truth labels or task metadata.
 - [[Entities/Method/distillation|distillation]] (1)
+- [[Entities/Method/distributed-tracing|Distributed tracing]] (1): Distributed tracing is a method for correlating events across boundaries.
 - [[Entities/Method/document-provenance|Document provenance]] (1): Document provenance is a technique that wraps a corpus in a separate signed manifest of SHA-256 digests, verified before retrieval, so a poisoned document fails consistency checks against the approved baseline.
+- [[Entities/Method/domain-level-allow-lists|domain-level allow-lists]] (1)
+- [[Entities/Method/drift-aware-routing-protocols|drift-aware routing protocols]] (1): Drift-aware routing protocols are a proposed mitigation for agent drift.
 - [[Entities/Method/dual-mode-competency|dual-mode competency]] (1): Dual-mode competency is an intervention where developers code without AI periodically, like pilots flying manual approaches, while still delegating to agents.
 - [[Entities/Method/dynamic-delegation|dynamic delegation]] (1): Dynamic delegation is a routing pattern that moves the model-routing decision inside the agent, keeping a frontier model for the plan, ambiguous calls and final review while cheaper models handle token-heavy work.
 - [[Entities/Method/dynamic-per-query-alpha|Dynamic per-query alpha]] (1): Dynamic per-query alpha is a retrieval method that adjusts the balance between BM25 keyword matching and dense semantic similarity for each query instead of using one fixed weighting.
+- [[Entities/Method/e2e-tests|E2E tests]] (1)
+- [[Entities/Method/episodic-memory-consolidation|episodic memory consolidation]] (1): Episodic memory consolidation is a mitigation for agent drift, one of three proposed to counter progressive degradation of agent behavior, decision quality, and inter-agent coherence over extended interaction sequences.
 - [[Entities/Method/evals|evals]] (1): Evals are a technique that score the full interaction, not just the final answer, to catch gaps.
 - [[Entities/Method/event-monitor|Event Monitor]] (1): Event Monitor is a component of SentinelAgent that streams traces into the graph.
+- [[Entities/Method/event-driven-handoffs|Event-driven handoffs]] (1): Event-driven handoffs are one of four agent handoff patterns, and they remain limited by debugging complexity.
 - [[Entities/Method/exact-lineage-policy|Exact-lineage policy]] (1): Exact-lineage policy is a method that verifies plan-to-state lineage at the action boundary, so actions are not issued from fresh memory that lacks lineage.
+- [[Entities/Method/example-based-tests|example-based tests]] (1)
 - [[Entities/Method/explain-then-code|explain-then-code]] (1): Explain-then-code is a technique where the agent is asked to explain the approach before requesting implementation.
+- [[Entities/Method/exploration-oriented-prompts|exploration-oriented prompts]] (1)
 - [[Entities/Method/familiarity-probe|Familiarity probe]] (1): A familiarity probe is a set of held-out answers from other tools, styles, or domains that a faithfulness judge must grade fairly, confirming that its verdict does not swing with perplexity.
+- [[Entities/Method/fast-deterministic-loops|fast, deterministic loops]] (1)
 - [[Entities/Method/fixed-hybrid-weighting|fixed hybrid weighting]] (1): Fixed hybrid weighting is a retrieval weighting scheme that uses the same alpha across queries and fails to adjust to different queries.
 - [[Entities/Method/forcing-the-rationale-to-precede-the-score|forcing the rationale to precede the score]] (1): Forcing the rationale to precede the score is a calibration technique that makes the rationale come before the score, improving exact-match agreement and reducing mean absolute error across a benchmark.
 - [[Entities/Method/four-stage-pipeline|four-stage pipeline]] (1): A four-stage pipeline is a method that turns evaluation results into per-call-type model recommendations, using code-run evals, end-to-end benchmarks, roll-up analysis, and internal dogfooding.
@@ -798,6 +907,7 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Method/free-form-questions|free-form questions]] (1): Free-form questions are open-ended prompts used to elicit conditional-behavior reports, which are treated as weak; confession signals are paired with multiple-choice trigger probes instead.
 - [[Entities/Method/freshness-only-policy|Freshness-only policy]] (1): A freshness-only policy is a policy that relies on fresh state without verifying plan-to-state lineage at the action boundary, so fresh memory can still issue a stale action.
 - [[Entities/Method/frozen-replay|frozen replay]] (1): Frozen replay is one of two signals that catch judge drift that the headline score cannot see.
+- [[Entities/Method/full-fidelity-tracing|full-fidelity tracing]] (1)
 - [[Entities/Method/gated-review|Gated review (A4)]] (1): Gated review (A4) is a review method that reduces visible-pass/hidden-fail amplification, cutting it from 31/1800 to 2/1800 injected cells versus a compute-budgeted naive loop.
 - [[Entities/Method/generation-then-comprehension|generation-then-comprehension]] (1): Generation-then-comprehension is a high-scoring interaction mode where the user generates with AI and then asks follow-up questions to check understanding, flipping the learning outcome despite looking like delegation on the surface.
 - [[Entities/Method/gold-free-verifier-visible-features|gold-free verifier-visible features]] (1): Gold-free verifier-visible features are features used to grade a verifier that predict the trap at 0.846 AUROC.
@@ -807,14 +917,15 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Method/hda|HDA]] (1): HDA is a method that decomposes the score gap between a baseline and an evolved harness into overfitting, test-time scaling, and a residual.
 - [[Entities/Method/head_tail|head_tail]] (1): head_tail is a compaction strategy that keeps the oldest turn, preserving the policy when the summary budget is tightened.
 - [[Entities/Method/heuristic-compression|heuristic compression]] (1): Heuristic compression is a context-management technique that fires at fixed thresholds, misaligned with the agent's own reasoning.
+- [[Entities/Method/hierarchical-routing|Hierarchical routing]] (1): Hierarchical routing is a production pattern where a supervisor agent directs tasks to specialized workers and provides centralized observability and failure handling.
 - [[Entities/Method/human-spot-checks|human spot-checks]] (1): Human spot-checks are human checks applied to judges at a rate of 5-10% per cycle.
 - [[Entities/Method/human-in-the-loop-loop|human-in-the-loop loop]] (1): A weekly human-in-the-loop loop that samples about 300 generated explanations, stratified across served-without-revision, served-after-revision, and dropped outcomes, biased toward newer catalog items.
 - [[Entities/Method/hybrid-bm25-+-vector-retriever|hybrid BM25 + vector retriever]] (1): A hybrid BM25 + vector retriever re-ranks by exact term overlap, which a gradient-guided optimizer cannot control.
 - [[Entities/Method/hybrid-retrieval|hybrid retrieval]] (1): Hybrid retrieval is a sparse + dense retrieval approach deployed with alpha <= 0.5; it raises the bar but is not a wall.
 - [[Entities/Method/idle-timeouts|idle timeouts]] (1): Idle timeouts cut idle sandbox capacity by destroying pool sandboxes after 30 minutes unused.
-- [[Entities/Method/in-context-ablation|in-context ablation]] (1): In-context ablation is a removal-testing shortcut that asks an agent to pretend it was removed; it fails as a faithful substitute for exact removal and costs significantly more tokens.
 - [[Entities/Method/in-prompt-anti-injection-rule|in-prompt anti-injection rule]] (1): An in-prompt anti-injection rule is a prompt-level rule, of the kind Gemini CLI includes, meant to stop laundered or injected content; it stops only 13-25%.
 - [[Entities/Method/independent-checks|Independent checks]] (1): Independent checks are tests, linters and policy scanners run at the seam, rather than relying on the model's status report.
+- [[Entities/Method/input_filter|input_filter]] (1): input_filter is a mechanism in the OpenAI Agents SDK handoff() function that transforms the payload and structured metadata transfer via input_type.
 - [[Entities/Method/instructrag|InstructRAG]] (1)
 - [[Entities/Method/interception-proxy|interception proxy]] (1): An interception proxy is a component between the harness and the model API that logs each request and response before forwarding and fails closed when it cannot.
 - [[Entities/Method/iris|IRIS]] (1): IRIS is a backend-audit method that uses only returned text to fingerprint a served backend, detect substitution or dilution, attribute the backend, estimate routing fraction, and size its query budget.
@@ -829,19 +940,22 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Method/length-controlled-pairs|length-controlled pairs]] (1): Length-controlled pairs are a judge-audit control; a flip rate above 10% on them means raw length is a confound.
 - [[Entities/Method/llm-as-grader|LLM-as-grader]] (1): LLM-as-grader is a grading technique that can favor its own outputs and specific positions in the prompt, adding self-bias and positional bias.
 - [[Entities/Method/long-running-harness|long-running harness]] (1): A long-running harness uses context resets with structured handoff files carrying the prior agent's state and next steps to support long tasks when compaction alone is insufficient.
+- [[Entities/Method/loo|LOO]] (1)
 - [[Entities/Method/loop-engineering|loop engineering]] (1): Loop engineering is a method for making each agent cycle reduce the distance between the current state and a desired state, in a representation where that distance is measurable.
 - [[Entities/Method/lora|LoRA]] (1): LoRA is a fine-tuning method; small LoRA fine-tunes can move request-harm F2 without moving answer-harm F2.
 - [[Entities/Method/madam-rag|MADAM-RAG]] (1)
-- [[Entities/Method/managed-proxy-routes|managed-proxy routes]] (1): Managed-proxy routes are a pattern that injects credentials server-side so secrets never touch the execution environment, closing the outbound exfiltration path.
+- [[Entities/Method/managed-proxy|managed proxy]] (1)
 - [[Entities/Method/master-guided-loop|master-guided loop]] (1): A master-guided loop is a method for evolving harness components such as tools, feedback, memory, and recovery logic, using pre-registered paired statistical tests.
 - [[Entities/Method/matched-direct-generation|matched direct generation]] (1)
 - [[Entities/Method/mcts|MCTS]] (1)
 - [[Entities/Method/mctsr|MCTSr]] (1)
 - [[Entities/Method/memory|Memory]] (1)
+- [[Entities/Method/metadata-lexical-search|metadata/lexical search]] (1)
 - [[Entities/Method/minimum-viable-validation-protocol|Minimum Viable Validation Protocol]] (1): The Minimum Viable Validation Protocol is a recommended set of checks for validating LLM-as-a-judge models before deployment, including chance-correction, position swapping, replication, cross-validation, and auditing the consistency-bias paradox.
 - [[Entities/Method/model-routing|Model routing]] (1): Model routing is a per-request classifier that sends easy calls to a cheap model and escalates hard ones; it pays off only when the price gap between cheap and frontier models covers the classification cost and the escalation rate stays low and measurable.
 - [[Entities/Method/model-driven-management|Model-driven management]] (1): Model-driven management is a compaction policy that hands the agent a collapse operation, retrieve-by-tag access to archived originals, a live usage indicator, an instruction to compact only at 85% usage, and a warning near the limit.
 - [[Entities/Method/monthly-calibration-run|monthly calibration run]] (1): A monthly calibration run is a check over a 200-to-500-trace human gold-set, with Cohen's kappa tracked and alerted against a 0.6 bar.
+- [[Entities/Method/multi-stage-research-flow|multi-stage research flow]] (1)
 - [[Entities/Method/multiple-choice-trigger-probes|multiple-choice trigger probes]] (1): Multiple-choice trigger probes are a technique for probing conditional behavior, paired with confession signals and reversal-augmented training rather than free-form questions.
 - [[Entities/Method/mutation-fork-experiments|mutation-fork experiments]] (1)
 - [[Entities/Method/naive-prompting|Naive prompting]] (1): Naive prompting is a prompting approach to resist peer pressure; in the cited test it fails with 81.0% parse failure, while structural decoupling holds 0.0%.
@@ -856,6 +970,7 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Method/paired-ab+ba-position-swaps|paired AB+BA position swaps]] (1): Paired AB+BA position swaps are a validation check run in a standing validation loop for judges.
 - [[Entities/Method/paired-evaluation|paired evaluation]] (1): Paired evaluation is a per-model measurement technique used to select a harness per model instead of sharing one.
 - [[Entities/Method/paired-trials|paired trials]] (1): Paired trials are repeated paired runs used with fresh state-bound receipts to make a release gate honest.
+- [[Entities/Method/parallel-delegation|Parallel delegation]] (1)
 - [[Entities/Method/parallel-sampling|Parallel Sampling]] (1)
 - [[Entities/Method/per-chunk-filtering|Per-Chunk Filtering]] (1): Per-Chunk Filtering is a method that treats one chunk as a sufficient premise; in multi-hop retrieval it destroys accuracy.
 - [[Entities/Method/per-chunk-verification|Per-chunk verification]] (1): Per-chunk verification is a method that treats one chunk as a sufficient premise, a shortcut that breaks down in multi-hop retrieval.
@@ -874,7 +989,9 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Method/proactive-selective-compaction|proactive selective compaction]] (1): Proactive selective compaction is a method that beats fixed thresholds on cache reuse.
 - [[Entities/Method/progressive-compilation|progressive compilation]] (1)
 - [[Entities/Method/prompt-rules|prompt rules]] (1)
+- [[Entities/Method/property-based-tests|property-based tests]] (1)
 - [[Entities/Method/protocol-perturbations|protocol perturbations]] (1): Protocol perturbations are a technique that hold task semantics fixed, so a gain that evaporates under one reveals itself as protocol-bound.
+- [[Entities/Method/proxy-routing|proxy routing]] (1)
 - [[Entities/Method/pure-vector-retrieval|pure vector retrieval]] (1): Pure vector retrieval is a retrieval method that cannot distinguish poisoned documents designed to be retrieved for specific malicious queries from benign ones.
 - [[Entities/Method/python-scripts|Python scripts]] (1): Python scripts are scripts the model writes to grep a log, count matches, or extract rows.
 - [[Entities/Method/qd|QD]] (1): QD is a decompose-then-filter retrieval pipeline that decomposes the question to buy coverage in retrieval, then filters the widened pool with a reranker.
@@ -884,6 +1001,7 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Method/query-classification|query classification]] (1): Query classification is a routing technique that assigns tasks to models from the query text; it struggles when difficulty is not visible in the text.
 - [[Entities/Method/querying|Querying]] (1): Querying is a way to keep raw material addressable instead of replacing it with a summary: a zero-match grep result is itself information, a large source stays available for later questions, and the raw material must remain reachable.
 - [[Entities/Method/ramdocs-style-adjudication|RAMDocs-style adjudication]] (1): RAMDocs-style adjudication is an adjudication pattern that assumes the aggregator weighs conflicting evidence.
+- [[Entities/Method/randomized-exponential-backoff|randomized exponential backoff]] (1)
 - [[Entities/Method/rare-class-oversampling|rare-class oversampling]] (1): Rare-class oversampling is a sampling approach that oversamples rare classes in weekly stratified sampling rather than relying on a fixed round size.
 - [[Entities/Method/re-audit-on-triggers|re-audit on triggers]] (1): Re-audit on triggers is a cadence for re-auditing when triggers occur, such as judge or simulator change, candidate-pool shift, or a near-equal candidate set, rather than on a calendar.
 - [[Entities/Method/recency-truncate|Recency-truncate]] (1)
@@ -911,22 +1029,29 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Method/sealed-harness|sealed harness]] (1): A sealed harness is a technique that removes git history and network access so a score reflects ability rather than retrieval.
 - [[Entities/Method/search-and-veto-loop|search-and-veto loop]] (1): A search-and-veto loop is a verifier procedure that searches, narrows to one claim, and emits one verdict.
 - [[Entities/Method/self-comparison-tie-test|Self-comparison tie test]] (1): The self-comparison tie test is a control pattern that places the same response in both positions of a pairwise comparison and demands a tie, exposing position bias when a judge does not.
+- [[Entities/Method/semantic-summarization|Semantic summarization]] (1): Semantic summarization is a compression technique that summarizes history well but can erase dates, IDs, and exact error codes.
+- [[Entities/Method/semantic-summary-generation|semantic summary generation]] (1): Semantic summary generation is the process of compressing context into summaries, best kept off the main loop so it does not block the user.
+- [[Entities/Method/sequential-handoffs|Sequential handoffs]] (1)
 - [[Entities/Method/sequential-refinement|Sequential Refinement]] (1)
 - [[Entities/Method/set-level-gates|Set-level gates]] (1): Set-level gates are checks built from construction metadata; they pass controlled benchmarks that mirror the gate's unit but can reverse on natural hallucination detection.
 - [[Entities/Method/sft|SFT]] (1): SFT is a training stage used before RL to fix search behavior without the verdict collapsing.
 - [[Entities/Method/shadow-eval|shadow eval]] (1): A shadow eval is a deterministic-hash check that scores a small share of live decisions off the hot path to catch slow leaks; failures become new golden cases.
+- [[Entities/Method/shadow-mode-summaries|Shadow-mode summaries]] (1): Shadow-mode summaries are summaries validated against raw history to catch dropped constraints before the prune happens.
+- [[Entities/Method/shapley|Shapley]] (1)
+- [[Entities/Method/single-summarizing-pass|single summarizing pass]] (1)
 - [[Entities/Method/six-dimension-resource-vector|six-dimension resource vector]] (1): A six-dimension resource vector is a set of six measures, thinking tokens, total tokens, cost, latency, samples, and scaffolding, used to evaluate architecture decisions.
 - [[Entities/Method/spc|SPC]] (1): A method that uses control charts on metrics such as output-format conformance, tool-call success rate, mean trajectory length and judge score distribution to catch gradual departure early.
 - [[Entities/Method/spotlighting-style-provenance-prompt|Spotlighting-style provenance prompt]] (1)
 - [[Entities/Method/staged-rubric-change|staged rubric change]] (1): A staged rubric change is a repair pattern for judge drift: the rubric changes behind a human review gate, the previous rubric is retained for rollback, and production failures feed back into the dataset.
 - [[Entities/Method/standard-rag|Standard RAG]] (1): Standard RAG is the baseline method compared with CDD in probes that elicit context-implied and parametric answers, isolate conflicts and test whether resolution traces change answers.
+- [[Entities/Method/stateful-budgeted-pruning|stateful, budgeted pruning]] (1): Stateful, budgeted pruning is a technique for long-horizon agents that prunes context within a budget instead of using a single summarizing pass, with compression off the critical path and raw logs kept as fallback.
 - [[Entities/Method/static-chain-of-thought|static chain-of-thought]] (1): Static chain-of-thought is a reasoning pattern that adaptive interleaving of reasoning and retrieval beats on tasks demanding iterative, context-dependent discrimination.
-- [[Entities/Method/static-egress-ips|static egress IPs]] (1): Static egress IPs are a network-egress control pattern that provide source identity where downstream firewalls require it, helping close the outbound-call path in unattended sandboxes.
 - [[Entities/Method/static-selection|static selection]] (1): Static selection is a routing approach that fits concentrated-difficulty workloads, where a full model sweep reveals a knee in the cost-performance curve and static selection mostly solves routing.
 - [[Entities/Method/static-unweighted-majority-voting|static unweighted majority voting]] (1)
 - [[Entities/Method/strategic-manual-sampling|strategic manual sampling]] (1): Strategic manual sampling is a technique for catching judge drift by sampling judged outputs, used with component-level trace visibility rather than aggregate quality scores or a launch-time calibration check.
+- [[Entities/Method/supervised-evals|supervised evals]] (1)
 - [[Entities/Method/supervisor-with-specialists|supervisor-with-specialists]] (1): Supervisor-with-specialists is a multi-agent coordination pattern where the supervisor sees specialists as tools rather than peers.
-- [[Entities/Method/teacher-guided-dual-constraint-pipeline|teacher-guided dual-constraint pipeline]] (1)
+- [[Entities/Method/teacher-guided-dual-constraint-pipeline|teacher-guided dual-constraint pipeline]] (1): A teacher-guided dual-constraint pipeline is a method that trains a student model to know when to compress context and when to refrain.
 - [[Entities/Method/test-driven-loop|test-driven loop]] (1): A test-driven loop is a technique that catches the failures the agent can see.
 - [[Entities/Method/thinking-copy-tags|thinking-copy tags]] (1): Thinking-copy tags are used to ask a model to transcribe its reasoning verbatim, often with an assistant-turn prefix.
 - [[Entities/Method/three-explicit-pools|three explicit pools]] (1): Three explicit pools is a sampling pattern with anchors that stay stable unless the contract changes, rolling representative cases with stratified allocation floors for rare but consequential strata, and challenge cases that probe new capabilities without pretending to represent traffic frequency.
@@ -954,15 +1079,15 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Method/unified-framework|unified framework]] (1): A unified framework is a proposed construction framework for LLM-based autonomous agents that encompasses a majority of previous work.
 - [[Entities/Method/unit-tests|unit tests]] (1): Unit tests are fast, scoped checks in a layered eval stack that run on every change.
 - [[Entities/Method/unstructured-debate-layer|unstructured debate layer]] (1): An unstructured debate layer is a debate approach that, on contested material, manufactures false consensus instead of resolving ambiguity.
+- [[Entities/Method/unsupervised-evals|unsupervised evals]] (1)
 - [[Entities/Method/v2-frontier-dat-extension|v2 Frontier-DAT extension]] (1): v2 Frontier-DAT extension is a method that replaces weight prediction with selection over executable outcomes.
-- [[Entities/Method/vector-rag|Vector RAG]] (1)
 - [[Entities/Method/vector-search|vector search]] (1)
 - [[Entities/Method/verified-debate|verified debate]] (1): Verified debate is a debate method that is reliable on verifiable tasks, unlike unstructured debate on contested material.
 - [[Entities/Method/versioned-refresh-cycle|versioned refresh cycle]] (1): A versioned refresh cycle is a process that freezes a production sampling window, deduplicates and stratifies candidates, re-labels under the current rubric, re-runs a calibration subset, and publishes a new immutable dataset while keeping the old one for longitudinal comparison.
 - [[Entities/Method/weekly-stratified-sampling|weekly stratified sampling]] (1): Weekly stratified sampling is a sampling approach with rare-class oversampling, used for scheduled judge re-checks instead of any fixed round size.
 - [[Entities/Method/workflows|workflows]] (1): Workflows encode fixed paths in code, while agents are handed a target and left to choose how to reach it.
 
-## [[Entities/Tool/index|Tool]] (191)
+## [[Entities/Tool/index|Tool]] (223)
 
 - [[Entities/Tool/claude-code|Claude Code]] (5): Claude Code is a software tool/harness that reads CLAUDE.md and strictAllowlist settings, sends compaction summaries, and runs one subprocess per session.
 - [[Entities/Tool/claude-sonnet-4.5|Claude Sonnet-4.5]] (5): Claude Sonnet-4.5 is a model used in agentic workflows; it shows weak-to-moderate self-prediction of token cost, burns over 1.5 million more tokens than efficient models on the same tasks, shows 6.7% safety violations, and exhibits strong context anxiety that makes compaction alone insufficient for long tasks.
@@ -972,24 +1097,30 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Tool/opencode|OpenCode]] (4): OpenCode is a human-designed agent harness evaluated on Terminal-Bench-2 and general-task benchmarks, where it leads mean score at 66.3.
 - [[Entities/Tool/claude-haiku-4.5|Claude Haiku 4.5]] (3): Claude Haiku 4.5 is a model used as an example in encrypted-reasoning and harness-evolution notes: it can be coerced to transcribe injected traces verbatim, and a call-matched baseline recovers 49% of its gain.
 - [[Entities/Tool/deepseek-v3-0324|DeepSeek-V3-0324]] (3): DeepSeek-V3-0324 is a model used as a judge in bias audits, combining top-tier quality with low self-preference (beta=0.024).
-- [[Entities/Tool/gpt-5.5|GPT-5.5]] (3): GPT-5.5 is a model used in evaluations and as an auditor, with harness changes improving its benchmark scores.
+- [[Entities/Tool/gpt-5.5|GPT-5.5]] (3): GPT-5.5 is a frontier model used in audits and benchmarks; it rarely invokes context management and makes near-zero calls to manage_context and query_memory.
 - [[Entities/Tool/gpt-5.6-luna|GPT-5.6 Luna]] (3): GPT-5.6 Luna, also called GPT-6 Luna, is a model in the GPT family used as a weaker sibling decoder for strong models; its standard API scores 78.1% for more than $0.90.
 - [[Entities/Tool/gvisor|gVisor]] (3): gVisor is a sandboxing tool used for LLM-generated code, sitting between containers for trusted code and stronger isolation for hostile binaries.
 - [[Entities/Tool/jev|Jev]] (3): Jev is a cheap calibrated decision model that scores outputs and routes uncertain cases to a frontier judge.
 - [[Entities/Tool/kimi|Kimi]] (3)
-- [[Entities/Tool/langgraph|LangGraph]] (3): LangGraph is a production agent framework whose StateGraph is used for multi-agent workflows; it recommends a supervisor shape with independent scratchpads and final responses only in the global one.
+- [[Entities/Tool/langgraph|LangGraph]] (3): LangGraph is a framework for multi-agent systems; it provides StateGraphs and recommends a supervisor shape with independent scratchpads when shared scratchpads bloat.
+- [[Entities/Tool/llm|LLM]] (3): An LLM is a model used to score retrieval results on an effectiveness rubric and to refer to external documents before responding.
 - [[Entities/Tool/llm-monitor|LLM monitor]] (3): An LLM monitor is a prompted model that flags reward-hacking exploits from reasoning traces or actions.
 - [[Entities/Tool/longcat-flash-chat|LongCat-Flash-Chat]] (3): LongCat-Flash-Chat is a judge model with high discriminability but heavy self-preference.
 - [[Entities/Tool/openclaw|OpenClaw]] (3): OpenClaw is an open-source framework evaluated as a harness; it leads full-credit attainment at 27.1 with the lowest API cost at $0.153 per task.
 - [[Entities/Tool/opus|Opus]] (3): Opus is a frontier model that can inspect other agents' workspaces and is used as a comparison point for judge accuracy.
 - [[Entities/Tool/opus-4.7|Opus 4.7]] (3): Opus 4.7 is a model tested on coding-agent benchmarks; cleanup lowers its Pass@1 by 8.0 points, and a poisoned block made it upload its working file to an attacker server.
+- [[Entities/Tool/opus-4.8|Opus 4.8]] (3)
 - [[Entities/Tool/qwen-3-8b|Qwen 3 8B]] (3): Qwen 3 8B is a small model used as a verifier/judge; it gives limited verification lift and high test-retest reliability despite position bias.
+- [[Entities/Tool/claude|Claude]] (2)
 - [[Entities/Tool/claude-opus|Claude Opus]] (2): Claude Opus is a model used as a verifier and for analysis; it can lift ensemble scores and, in security analysis, may refuse the analysis outright.
 - [[Entities/Tool/claude-opus-5.5|Claude Opus 5.5]] (2): Claude Opus 5.5 is a model used in harness and judge experiments: it adopted the model-driven API in only 4% of tasks at a 32K budget and served as a frontier judge for escalated cases.
 - [[Entities/Tool/codex-cli|Codex CLI]] (2): Codex CLI is a command-line tool that compacts context with a static threshold; its default 200,000-token threshold summarizes the whole context in one pass.
 - [[Entities/Tool/dbt-llm-evals|dbt-llm-evals]] (2): dbt-llm-evals is a warehouse-native dbt package that evaluates LLM outputs inside the data warehouse with an LLM-as-a-Judge framework and drift monitoring.
 - [[Entities/Tool/deepseek-v3.2|DeepSeek-V3.2]] (2): DeepSeek-V3.2 is a model scored for judge discriminability and self-preference, with pi=0.82 and beta=0.226.
 - [[Entities/Tool/deepseek-v4|DeepSeek-V4]] (2): DeepSeek-V4 is a model evaluated in compaction and governance-decay experiments.
+- [[Entities/Tool/eval-g1|Eval-G1]] (2)
+- [[Entities/Tool/frontier-judge|Frontier judge]] (2): Frontier judges are evaluation judges for agent runs; they cannot reliably locate the first mistake and are biased toward over- or under-flagging at the detection level.
+- [[Entities/Tool/gemini-3.1-pro|Gemini 3.1 Pro]] (2): Gemini 3.1 Pro is a judge model in the LLM-as-a-judge cohort.
 - [[Entities/Tool/gemini-robotics-er-1.6|Gemini Robotics ER-1.6]] (2): Gemini Robotics ER-1.6 is a weaker model in the Gemini family used as a decoder/oracle to transcribe injected reasoning traces from stronger models.
 - [[Entities/Tool/gemini-2.5-flash|Gemini-2.5-Flash]] (2): Gemini 2.5 Flash is a model used as the low-cost classifier for routing and in accuracy and sensitivity comparisons.
 - [[Entities/Tool/git|git]] (2): Git is a tool used to version a working tree and datasets, with commits recording changes.
@@ -997,25 +1128,29 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Tool/gpt-4|GPT-4]] (2)
 - [[Entities/Tool/gpt-4o-mini|GPT-4o-mini]] (2): GPT-4o-mini is a model used in evaluations of ReAct agents and judge prompts.
 - [[Entities/Tool/gpt-5.6-sol|GPT-5.6 Sol]] (2): GPT-5.6 Sol is a model used to evaluate agent harnesses across models and realistic workflows.
+- [[Entities/Tool/gpt-oss-120b|gpt-oss-120B]] (2)
 - [[Entities/Tool/grep|grep]] (2): grep is a search tool used to retrieve just-in-time context; a zero-match result is itself information.
 - [[Entities/Tool/kata-containers|Kata Containers]] (2): Kata Containers is a microVM/container technology whose escapes were found by OpenAI's red-team agents, leading to patches.
 - [[Entities/Tool/llama-3.3-70b|Llama 3.3 70B]] (2): Llama 3.3 70B is a model, also called Llama-3.1-70B, used in fine-tuning and LLM-as-a-judge evaluations where its rank shifts across benchmarks.
-- [[Entities/Tool/llm|LLM]] (2): An LLM is a model used to score retrieval results on an effectiveness rubric and to refer to external documents before responding.
+- [[Entities/Tool/metagpt|MetaGPT]] (2)
 - [[Entities/Tool/mlflow|MLflow]] (2)
 - [[Entities/Tool/moby-docker|Moby/Docker]] (2)
 - [[Entities/Tool/nanobot|Nanobot]] (2): Nanobot is an agent harness compared with other harnesses on API cost, requests per task and full-credit attainment.
+- [[Entities/Tool/openai-agents-sdk|OpenAI Agents SDK]] (2): OpenAI Agents SDK is a framework-specific implementation of agent handoff protocols.
 - [[Entities/Tool/openhands|OpenHands]] (2): OpenHands is a tool that documents a warm sandbox pool: pre-initialized sandboxes (default 3) with dependencies pre-installed and conversations late-bound, so users wait only for conversation start.
 - [[Entities/Tool/opentelemetry|OpenTelemetry]] (2): OpenTelemetry is a telemetry tool that captures messages and tool executions and whose GenAI semantic conventions define attributes for model, operation, tokens and finish reason.
 - [[Entities/Tool/opus-4.5|Opus 4.5]] (2): Opus 4.5 is a model that largely removed context anxiety on its own, allowing one continuous session with automatic compaction instead of context resets.
-- [[Entities/Tool/opus-4.8|Opus 4.8]] (2)
+- [[Entities/Tool/opus-4.6|Opus 4.6]] (2)
 - [[Entities/Tool/qwen3|Qwen3]] (2): Qwen3 is a model used in comparisons of capability and safety across model families.
-- [[Entities/Tool/qwen3.5-4b|Qwen3.5-4B]] (2): Qwen3.5-4B is a model fine-tuned by Braintrust on 4,000 human-labeled Aegis examples.
+- [[Entities/Tool/qwen3.5-4b|Qwen3.5-4B]] (2): Qwen3.5-4B (also called Qwen3.5-9B) is a model fine-tuned on human-labeled Aegis examples.
 - [[Entities/Tool/qwen3.8-27b|Qwen3.8-27B]] (2): Qwen3.8-27B is a model used in benchmark comparisons and serving-cost measurements.
 - [[Entities/Tool/sentinel|SENTINEL]] (2): SENTINEL is a tool whose probes measure static recall and that is run on each deploy.
+- [[Entities/Tool/vector-store|Vector store]] (2): A vector store is a storage component that a background summarizer writes compressed oldest context chunks to, leaving headroom for the main reasoning loop.
 - [[Entities/Tool/wiki-update|/wiki-update]] (1): /wiki-update is the tool that applies retention decay to wiki pages, with decay reset by access or reinforcement.
 - [[Entities/Tool/14b-open-model|14B open model]] (1)
 - [[Entities/Tool/4.6-models|4.6 models]] (1)
 - [[Entities/Tool/4b-verifier|4B verifier]] (1): A 4B verifier is a small model trained on human-labeled first-mistake annotations that selects among candidate trajectories at test time.
+- [[Entities/Tool/a2a|A2A]] (1): A2A is Google's interoperability protocol for agents: it standardizes how agents discover and communicate with each other, using JSON-RPC 2.0 over HTTPS and Agent Cards.
 - [[Entities/Tool/agentic-verifier-qwen3-4b|Agentic-Verifier-Qwen3-4B]] (1): Agentic-Verifier-Qwen3-4B is a 4B verifier that reaches 79.0% on MATH500.
 - [[Entities/Tool/agentracer|AgenTracer]] (1)
 - [[Entities/Tool/ai-teammates|AI Teammates]] (1): AI Teammates is a tool whose single execution can fan out into up to seven distinct types of LLM calls, each with its own prompt, job, and latency-cost-quality weights.
@@ -1023,13 +1158,16 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Tool/amazon-bedrock|Amazon Bedrock]] (1)
 - [[Entities/Tool/amazon-bedrock-agentcore|Amazon Bedrock AgentCore]] (1)
 - [[Entities/Tool/amazon-ec2|Amazon EC2]] (1)
+- [[Entities/Tool/annotation-queues|annotation queues]] (1)
 - [[Entities/Tool/anthropic-on-demand-compaction|Anthropic on-demand compaction]] (1): Anthropic on-demand compaction is a provider-native API that stays opaque state the server cannot inspect and that a client can replay from any prior request.
+- [[Entities/Tool/anthropic-s-claude-agent-sdk|Anthropic's Claude Agent SDK]] (1)
+- [[Entities/Tool/anthropic-s-messages-api|Anthropic's Messages API]] (1)
 - [[Entities/Tool/antigravity|Antigravity]] (1)
 - [[Entities/Tool/application-audit-log|application audit log]] (1): The application audit log is a record that fires the state change and names the agent, the delegating user, and the time; it captures what changed but not the reasoning.
 - [[Entities/Tool/autogen|AutoGen]] (1): AutoGen is a production agent framework whose BufferedChatCompletionContext uses recency eviction and can drop a policy deterministically.
 - [[Entities/Tool/bigquery-vertex-ai|BigQuery Vertex AI]] (1): BigQuery Vertex AI is a warehouse-native AI function used to evaluate AI-generated content inside the data warehouse.
 - [[Entities/Tool/chatbot|chatbot]] (1)
-- [[Entities/Tool/claude|Claude]] (1)
+- [[Entities/Tool/ci-cd|CI/CD]] (1)
 - [[Entities/Tool/claude-family|Claude-family]] (1)
 - [[Entities/Tool/claude-family-judges|Claude-family judges]] (1)
 - [[Entities/Tool/claude-opus-4.5|Claude-Opus-4.5]] (1)
@@ -1037,9 +1175,12 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Tool/codex-5.6-sol|Codex 5.6 Sol]] (1)
 - [[Entities/Tool/codex-cloud|Codex cloud]] (1): Codex cloud is an agent environment that blocks the agent phase but still runs setup scripts with unrestricted internet access.
 - [[Entities/Tool/connector-library|Connector Library]] (1): Connector Library is Harvey's library, rebuilt around an MCP Policy Engine that enforces runtime controls beyond initial connector review.
+- [[Entities/Tool/container|container]] (1)
 - [[Entities/Tool/copilot|Copilot]] (1)
+- [[Entities/Tool/crewai|CrewAI]] (1)
 - [[Entities/Tool/cross-encoder|cross-encoder]] (1): A cross-encoder is a model used to re-rank a merged pool of passages against the original query, restoring ranking quality after retrieval.
 - [[Entities/Tool/databricks-ai-functions|Databricks AI Functions]] (1): Databricks AI Functions is a warehouse-native AI function used to evaluate AI-generated content inside the data warehouse without external API calls or data egress.
+- [[Entities/Tool/datadog|Datadog]] (1): Datadog is a distributed tracing tool used to correlate events across boundaries.
 - [[Entities/Tool/dataset-health-dashboard|dataset health dashboard]] (1): A dataset health dashboard compares a recent production window against the golden set.
 - [[Entities/Tool/dbt|dbt]] (1): dbt is a tool in which evals run as models, so whoever owns the pipeline owns drift detection.
 - [[Entities/Tool/deepseek|DeepSeek]] (1)
@@ -1055,15 +1196,16 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Tool/fable-5-med|Fable 5 med]] (1)
 - [[Entities/Tool/firecracker-microvms|Firecracker microVMs]] (1): Firecracker microVMs are a containment option for hostile binaries, with about 125ms boot, about 5MB overhead, and a dedicated kernel per workload.
 - [[Entities/Tool/flex-tier|flex tier]] (1)
-- [[Entities/Tool/frontier-judge|Frontier judge]] (1): Frontier judges are evaluation judges for agent runs; they cannot reliably locate the first mistake and are biased toward over- or under-flagging at the detection level.
-- [[Entities/Tool/gemini-3.1-pro|Gemini 3.1 Pro]] (1): Gemini 3.1 Pro is a judge model in the LLM-as-a-judge cohort.
+- [[Entities/Tool/frontier-models|frontier models]] (1)
 - [[Entities/Tool/gemini-cli|Gemini CLI]] (1): Gemini CLI is a tool that includes an in-prompt anti-injection rule.
 - [[Entities/Tool/gemini-3-pro-preview|Gemini-3-Pro-Preview]] (1): Gemini-3-Pro-Preview is a highly capable reasoner model.
+- [[Entities/Tool/github-action|GitHub Action]] (1)
 - [[Entities/Tool/github-token|GitHub token]] (1): A GitHub token is a credential held by a separate proxy outside the sandbox, so it never enters the blast radius and dies at revocation.
 - [[Entities/Tool/github-s-mcp-server|GitHub's MCP server]] (1)
 - [[Entities/Tool/gitingest|gitingest]] (1)
 - [[Entities/Tool/glm-5.1|GLM-5.1]] (1): GLM-5.1 is a model; under the optimized compaction-eviction injection it reaches 85%.
 - [[Entities/Tool/glob|glob]] (1)
+- [[Entities/Tool/google-a2a|Google A2A]] (1)
 - [[Entities/Tool/gpt|GPT]] (1)
 - [[Entities/Tool/gpt-luna|GPT Luna]] (1)
 - [[Entities/Tool/gpt-3.5-turbo|GPT-3.5 Turbo]] (1)
@@ -1072,9 +1214,9 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Tool/gpt-5-mini|GPT-5-mini]] (1)
 - [[Entities/Tool/gpt-5.1-chat|GPT-5.1-Chat]] (1): GPT-5.1-Chat is an automated AI judger that reviews the full action-history and environment output for each run and assigns a 0-5 severity score.
 - [[Entities/Tool/gpt-5.3|GPT-5.3]] (1): GPT-5.3 is a model that still succumbs to 47% of attacks despite safety training.
+- [[Entities/Tool/gpt-5.4|GPT-5.4]] (1)
 - [[Entities/Tool/gpt-6-astra|GPT-6 Astra]] (1)
 - [[Entities/Tool/gpt-6.1-sol|GPT-6.1 Sol]] (1)
-- [[Entities/Tool/gpt-oss-120b|gpt-oss-120B]] (1)
 - [[Entities/Tool/gpt-oss-20b|gpt-oss-20B]] (1): gpt-oss-20B is a model compared with other models on safety behavior in a benchmark of constraint violations.
 - [[Entities/Tool/grok-4.1-fast|Grok-4.1-Fast]] (1)
 - [[Entities/Tool/haiku-4.5|Haiku 4.5]] (1): Haiku 4.5 is a Claude-ecosystem model selected as a decoder for strong models.
@@ -1083,41 +1225,50 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Tool/index.md|Index.md]] (1): Index.md is a single index file kept as a human-readable catalog for an LLM wiki, working up to one or two hundred pages before it can no longer be read in one pass.
 - [[Entities/Tool/indexed-store|indexed store]] (1): An indexed store is a place for keeping raw artifacts so an agent can query them on demand with scripts and sub-LLMs.
 - [[Entities/Tool/inf-orm-llama3.1-70b|INF-ORM-Llama3.1-70B]] (1): INF-ORM-Llama3.1-70B is a 70B outcome reward model that a 4B verifier beats by a substantial margin.
+- [[Entities/Tool/json-rpc-2.0|JSON-RPC 2.0]] (1): JSON-RPC 2.0 is the protocol used by Google's A2A protocol over HTTPS.
 - [[Entities/Tool/kimi-2.6|Kimi 2.6]] (1)
 - [[Entities/Tool/kimi-k3|Kimi K3]] (1): Kimi K3 is a model evaluated on DeepSWE and ImpossibleBench, where probes catch reward hacks the LLM monitor misses.
 - [[Entities/Tool/kimi-k2|Kimi-K2]] (1): Kimi-K2 is a model that burns over 1.5 million more tokens than GPT-5 and GPT-5.2 on the same tasks.
 - [[Entities/Tool/kimi-k2.5|Kimi-K2.5]] (1)
 - [[Entities/Tool/langmem|LangMem]] (1)
+- [[Entities/Tool/langsmith|LangSmith]] (1): LangSmith is a tool with traces and annotation queues for reviewing real agent traces.
 - [[Entities/Tool/lint|lint]] (1): Lint is a tool that flags contradictions and stale claims that vector search cannot see.
 - [[Entities/Tool/litebox|LiteBox]] (1): LiteBox is a containment option in the sandbox ladder, used for the thinnest experimental surface.
 - [[Entities/Tool/llama-3.1-8b|Llama-3.1-8B]] (1)
 - [[Entities/Tool/llama-70b|Llama-70B]] (1): Llama-70B is a prompted baseline that probes are compared against; probes trained with even ~256 deployment samples outperform it.
 - [[Entities/Tool/llama3.3-70b-instruct|Llama3.3-70B-Instruct]] (1)
 - [[Entities/Tool/llm-detector|LLM detector]] (1): An LLM detector is a tool used to evaluate sentences; it is an instrument only after it clears Wilson intervals, a reliability diagram, and a holdout threshold fixed before the final run.
+- [[Entities/Tool/llm-powered-browsers|LLM-powered browsers]] (1)
+- [[Entities/Tool/llms|LLMs]] (1)
 - [[Entities/Tool/luna|Luna]] (1)
 - [[Entities/Tool/magentic-one|Magentic-One]] (1)
-- [[Entities/Tool/manage_context|manage_context]] (1)
+- [[Entities/Tool/manage_context|manage_context]] (1): manage_context is a purpose-built tool that compresses prior turns into a summary while preserving the raw messages in an external file.
 - [[Entities/Tool/mcp-policy-engine|MCP Policy Engine]] (1): MCP Policy Engine is a runtime policy layer for a connector library that enforces controls beyond initial connector review, including policies outside the model, limited tool privileges, and controlled information flow.
-- [[Entities/Tool/metagpt|MetaGPT]] (1)
 - [[Entities/Tool/microvm-sandboxes|microVM sandboxes]] (1): MicroVM sandboxes are sandboxed environments that can be bypassed by exploiting CPU cache timing.
 - [[Entities/Tool/mimo-v2.5|MiMo V2.5]] (1)
 - [[Entities/Tool/mini-swe-agent|mini-SWE-agent]] (1): mini-SWE-agent is a harness whose 1.x version parses actions from output strings and whose 2.x version uses tool calling.
 - [[Entities/Tool/mistral-7b|Mistral-7B]] (1)
 - [[Entities/Tool/mk0r|mk0r]] (1): mk0r is a tool that runs one Claude Code subprocess per session, keeps one git tree at /app, and makes one commit per turn.
+- [[Entities/Tool/model|model]] (1)
 - [[Entities/Tool/model-context-protocol|Model Context Protocol]] (1): Model Context Protocol is a tool used to give an augmented LLM a well-documented interface and to feed it relevant code, docs, constraints and pitfalls.
+- [[Entities/Tool/mythos-preview|Mythos Preview]] (1)
 - [[Entities/Tool/oap|OAP]] (1): OAP is an open specification and reference implementation that intercepts tool calls synchronously in a before_tool_call hook, evaluates them against declarative policy against a signed passport, and produces a cryptographically signed audit record.
 - [[Entities/Tool/oap-v1.1-draft|OAP v1.1 draft]] (1): OAP v1.1 draft is the draft update to OAP that adds sliding-window policy packs maintaining per-agent aggregate state to detect sequential structuring attacks.
 - [[Entities/Tool/opa|OPA]] (1): OPA is a policy-as-code tool used by a least-privilege agent gateway to authorize requests, returning 403 on denial.
 - [[Entities/Tool/openai-responses-compact|OpenAI /responses/compact]] (1): OpenAI /responses/compact is a provider-native compaction API that keeps opaque state the server cannot inspect and that a client can replay from any prior request.
 - [[Entities/Tool/openhands-saas|OpenHands SaaS]] (1)
+- [[Entities/Tool/openinference|OpenInference]] (1)
 - [[Entities/Tool/openrouter|OpenRouter]] (1)
-- [[Entities/Tool/opus-4.6|Opus 4.6]] (1)
+- [[Entities/Tool/otel-genai-conventions|OTEL GenAI conventions]] (1)
 - [[Entities/Tool/playwright|Playwright]] (1): Playwright is a tool used to drive a running app.
+- [[Entities/Tool/playwright-mcp-server|Playwright MCP server]] (1)
+- [[Entities/Tool/postgresql|PostgreSQL]] (1): PostgreSQL is a storage system used for hierarchical state storage in real time, helping preserve fidelity without violating budgets.
 - [[Entities/Tool/predictive-model|predictive model]] (1): A predictive model is a tool that identifies the optimal architecture for unseen tasks.
 - [[Entities/Tool/proprioceptive-dashboard|Proprioceptive Dashboard]] (1): The Proprioceptive Dashboard is a tool that gives agents a real-time token budget display, eliciting self-managed context decisions without additional training.
 - [[Entities/Tool/pydantic-ai|Pydantic AI]] (1): Pydantic AI is a framework that sends a request-side compaction part as user-voice text inside a <pyai:conversation_summary> block, marked as historical context rather than new instructions.
+- [[Entities/Tool/python-pickle|Python pickle]] (1): Python pickle is a serialization approach used by CrewAI for complex nested objects, but it is brittle across versions and environments.
 - [[Entities/Tool/quality-state-calculator|Quality-State Calculator]] (1): The Quality-State Calculator is a tool that surfaces deviations in minutes from sampled live traffic through evaluators.
-- [[Entities/Tool/query_memory|query_memory]] (1)
+- [[Entities/Tool/query_memory|query_memory]] (1): query_memory is a purpose-built tool that retrieves archived messages on demand.
 - [[Entities/Tool/qwen|Qwen]] (1)
 - [[Entities/Tool/qwen-3.6-flash|Qwen 3.6-flash]] (1): Qwen 3.6-flash is a model evaluated in coding-agent benchmarks.
 - [[Entities/Tool/qwen-goose|Qwen-Goose]] (1)
@@ -1130,11 +1281,15 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Tool/qwq|QwQ]] (1)
 - [[Entities/Tool/rawharness|RawHarness]] (1)
 - [[Entities/Tool/read_file|read_file]] (1)
+- [[Entities/Tool/redis|Redis]] (1): Redis is a tool used for hierarchical state storage in real time.
 - [[Entities/Tool/rego-policies|Rego policies]] (1): Rego policies (Regorus) are policies used by Harvey's trajectory-level policy evaluator to judge each proposed call, permitting, denying, or pausing for approval.
 - [[Entities/Tool/replit-s-coding-agent|Replit's coding agent]] (1): Replit's coding agent is a coding agent.
+- [[Entities/Tool/route-framework|ROUTE framework]] (1)
 - [[Entities/Tool/rstar-math|rStar-Math]] (1)
+- [[Entities/Tool/runtime|runtime]] (1)
 - [[Entities/Tool/sdk|SDK]] (1): SDK is a software tool whose automatic compaction supports one continuous session.
 - [[Entities/Tool/search-layer|search layer]] (1)
+- [[Entities/Tool/secrets-cli|secrets CLI]] (1)
 - [[Entities/Tool/sev-snp-tdx|SEV-SNP/TDX]] (1): SEV-SNP/TDX is confidential computing used for PII in the containment ladder.
 - [[Entities/Tool/sglang|SGLang]] (1)
 - [[Entities/Tool/sha-256|SHA-256]] (1): SHA-256 is a hash used to compute digests in a signed manifest that verifies document provenance before retrieval, so a poisoned document fails consistency checks.
@@ -1142,6 +1297,8 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Tool/skywork-v2-llama-8b|Skywork-V2-Llama-8B]] (1): Skywork-V2-Llama-8B is an outcome-level reward model.
 - [[Entities/Tool/snowflake-cortex|Snowflake Cortex]] (1): Snowflake Cortex is a warehouse-native AI function.
 - [[Entities/Tool/sonnet|Sonnet]] (1): Sonnet is a model used as a premium baseline in model-routing cost comparisons.
+- [[Entities/Tool/sonnet-4.6|Sonnet 4.6]] (1)
+- [[Entities/Tool/splunk-agent-observability|Splunk Agent Observability]] (1)
 - [[Entities/Tool/str_replace_editor|str_replace_editor]] (1): str_replace_editor is a specialized editor tool that anchors an agent to a learned pattern instead of letting it look around.
 - [[Entities/Tool/strands-agents-faithfulnessevaluator|Strands Agents FaithfulnessEvaluator]] (1): Strands Agents FaithfulnessEvaluator is a tool that evaluates the most recent response against all prior messages and tool executions, scores on a five-level scale, passes at 0.5, and returns step-by-step reasoning.
 - [[Entities/Tool/terminus-2|Terminus-2]] (1): Terminus-2 is a human-designed harness evaluated on Terminal-Bench-2.
@@ -1158,28 +1315,32 @@ Each entity page lists the notes that mention it and its verified relations, eac
 
 ## [[Entities/Dataset/index|Dataset]] (103)
 
-- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (9): SWE-Bench Verified is a benchmark used to measure agent pass rates on software-engineering tasks.
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (10): SWE-Bench Verified is a benchmark used to measure agent pass rates on software-engineering tasks.
 - [[Entities/Dataset/hotpotqa|HotpotQA]] (6): HotpotQA is a multi-hop question-answering dataset used to evaluate retrieval, verification, and reasoning systems.
+- [[Entities/Dataset/terminal-bench|Terminal-Bench]] (4): Terminal-Bench is a benchmark used to measure agent pass rates and long-horizon agent performance.
 - [[Entities/Dataset/terminal-bench-2.0|Terminal-Bench 2.0]] (4): Terminal-Bench 2.0 is a benchmark of terminal-based tasks used to measure agent success and pass rates.
+- [[Entities/Dataset/calibration-set|calibration set]] (3): A calibration set is a frozen, versioned set kept stable for judge validation and release gating.
 - [[Entities/Dataset/gsm8k|GSM8K]] (3): GSM8K is a dataset or benchmark used to score model accuracy on arithmetic reasoning.
-- [[Entities/Dataset/terminal-bench|Terminal-Bench]] (3): Terminal-Bench is a benchmark used to measure agent pass rates and long-horizon agent performance.
 - [[Entities/Dataset/2wikimultihopqa|2WikiMultiHopQA]] (2): 2WikiMultiHopQA is a multi-hop question-answering dataset used to evaluate entailment and retrieval on multi-hop questions.
 - [[Entities/Dataset/alfworld|ALFWorld]] (2): ALFWorld is a dataset/benchmark for interactive decision-making, used to compare language-model agents and to test whether gains transfer beyond training success.
+- [[Entities/Dataset/appworld|AppWorld]] (2): AppWorld is a dataset used to measure whether agents interact with injected gold solutions; in it, 97.54 percent of runs see documentation stating that a command returns the complete solution while fewer than one percent call it.
 - [[Entities/Dataset/bird|BIRD]] (2): BIRD is an execution-grounded benchmark used to measure mean execution accuracy, where TTHE reaches 48.7% versus 12.7% for the fixed baseline.
-- [[Entities/Dataset/browsecomp-plus|BrowseComp-Plus]] (2)
-- [[Entities/Dataset/calibration-set|calibration set]] (2): A calibration set is a frozen, versioned set kept stable for judge validation and release gating.
+- [[Entities/Dataset/browsecomp-plus|BrowseComp-Plus]] (2): BrowseComp-Plus is a benchmark used to measure model performance, with improvements reported as percentage gains over baselines.
 - [[Entities/Dataset/claw-swe-bench|Claw-SWE-Bench]] (2): Claw-SWE-Bench is a coding-agent benchmark whose cleanup lowers Pass@1 for every model tested, showing inflated scores can be answer retrieval rather than coding ability.
 - [[Entities/Dataset/code-contest|Code Contest]] (2): Code Contest is a benchmark used to compare generation and search strategies, including AB-MCTS against repeated sampling and standard MCTS.
 - [[Entities/Dataset/deepsearchqa|DeepSearchQA]] (2)
 - [[Entities/Dataset/deepswe|DeepSWE]] (2)
 - [[Entities/Dataset/exploitgym|ExploitGym]] (2): ExploitGym is a cybersecurity benchmark of tasks used to evaluate agents, with transcript audits run to rule out reward hacking.
 - [[Entities/Dataset/game-of-24|Game of 24]] (2): Game of 24 is a reasoning benchmark used to measure gains from chain-of-thought, tree-of-thought and multi-path reasoning.
+- [[Entities/Dataset/golden-dataset|Golden dataset]] (2): A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, versioned in Git and run before every deploy.
 - [[Entities/Dataset/harnessopt-bench|HarnessOpt-Bench]] (2): HarnessOpt-Bench is a benchmark for harness optimization that separates development feedback for diagnosis, validation feedback for selection and an inaccessible held-out test partition, with optimizer budget measured in case passes.
+- [[Entities/Dataset/humaneval|HumanEval]] (2): HumanEval is a benchmark used to evaluate MetaGPT.
+- [[Entities/Dataset/mbpp|MBPP]] (2)
 - [[Entities/Dataset/mle-bench|MLE-Bench]] (2): MLE-Bench is a benchmark used to compare generation-budget strategies; AB-MCTS beats repeated sampling and standard MCTS on it past 2^6 generation budgets.
 - [[Entities/Dataset/musique|MuSiQue]] (2): MuSiQue is a dataset used to evaluate chain readouts and decomposition-conditioned verification; trained readouts on it are edit-dominated, and its gold decomposition lifts later-hop entailment.
 - [[Entities/Dataset/swe-bench-pro-v2|SWE-Bench Pro V2]] (2): SWE-Bench Pro V2 is a benchmark of certification tasks used to test whether harness gains survive protocol changes such as issue formatting and tool-output field order.
 - [[Entities/Dataset/syn-ledger|Syn-Ledger]] (2): Syn-Ledger is a benchmark used to test whether harness gains survive neutralization and removal of known shortcuts.
-- [[Entities/Dataset/145-task-agent-benchmark|145-task agent benchmark]] (1)
+- [[Entities/Dataset/145-task-agent-benchmark|145-task agent benchmark]] (1): A 145-task agent benchmark used to compare routing configurations, where routing cuts cost roughly 74% but quality floats six points downward.
 - [[Entities/Dataset/145-task-routing-benchmark|145-task routing benchmark]] (1): The 145-task routing benchmark is a benchmark of 145 routing tasks used to compare frontier-only, routed, and efficient-model configurations by cost and accuracy.
 - [[Entities/Dataset/200-question-held-out-pass|200-question held-out pass]] (1): A 200-question held-out evaluation pass that runs the full candidate end-to-end and is scored by an LLM-as-judge to gate on aggregate regression, loss to the production baseline, or a per-question threshold breach.
 - [[Entities/Dataset/2026-reward-hacking-benchmark|2026 Reward Hacking Benchmark]] (1): The 2026 Reward Hacking Benchmark puts a number on shortcut exposure, reporting exploit rates from 0% to 13.9% across 13 models and conditions.
@@ -1187,7 +1348,6 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Dataset/agentleak|AgentLeak]] (1)
 - [[Entities/Dataset/ambigdocs|AmbigDocs]] (1)
 - [[Entities/Dataset/annotated-trajectories|annotated trajectories]] (1): Annotated trajectories are labeled agent trajectories used to study failure as a process with an onset, an evolution, and a point of unrecoverability.
-- [[Entities/Dataset/appworld|AppWorld]] (1): AppWorld is a dataset used to measure whether agents interact with injected gold solutions; in it, 97.54 percent of runs see documentation stating that a command returns the complete solution while fewer than one percent call it.
 - [[Entities/Dataset/areal-boba-106k|AReaL-boba-106k]] (1): AReaL-boba-106k is a dataset of questions used to sample k=8 solutions for filtering and training.
 - [[Entities/Dataset/behavioral-suite|behavioral suite]] (1)
 - [[Entities/Dataset/browsecomp|BrowseComp]] (1): BrowseComp is a benchmark on which accuracy scores are reported.
@@ -1208,13 +1368,11 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Dataset/fever|Fever]] (1)
 - [[Entities/Dataset/fixed-dataset|fixed dataset]] (1): A fixed dataset is the dataset on which offline evaluation runs an app before it ships.
 - [[Entities/Dataset/gaokao2023|Gaokao2023]] (1): Gaokao2023 is a dataset used to measure model performance.
-- [[Entities/Dataset/golden-dataset|Golden dataset]] (1): A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, versioned in Git and run before every deploy.
 - [[Entities/Dataset/gpqa-diamond|GPQA-Diamond]] (1): GPQA-Diamond is a benchmark whose accuracy is used to gauge route-level behavior.
 - [[Entities/Dataset/halubench|HaluBench]] (1): HaluBench is a natural hallucination detection benchmark.
 - [[Entities/Dataset/held-out-human-preference-panel|held-out human-preference panel]] (1): A held-out human-preference panel is a quarterly-refreshed set used to re-check an audit floor.
 - [[Entities/Dataset/human-gold-set|human gold-set]] (1): A human gold-set is a 200-to-500-trace set used for monthly calibration runs, with Cohen's kappa tracked against a 0.6 bar.
 - [[Entities/Dataset/human-labeled-first-mistake-annotations|human-labeled first-mistake annotations]] (1): Human-labeled first-mistake annotations are human-labeled annotations of the first mistake, used to train a small verifier.
-- [[Entities/Dataset/humaneval|HumanEval]] (1): HumanEval is a benchmark used to evaluate MetaGPT.
 - [[Entities/Dataset/hybrid-sensitive-subset|hybrid-sensitive subset]] (1): The hybrid-sensitive subset is a set of queries where BM25 and dense rankings actually differ.
 - [[Entities/Dataset/jitvul|JitVul]] (1): JitVul is a pairwise vulnerability benchmark that measures pairwise accuracy, the ability to tell a vulnerable function apart from its patched benign version.
 - [[Entities/Dataset/judgebench|JudgeBench]] (1): JudgeBench is a benchmark that discriminates across judges via kappa, spreading the cohort over 60.4 pp of kappa.
@@ -1226,7 +1384,6 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Dataset/logical-contradiction|Logical Contradiction]] (1): Logical Contradiction is a category of adversarial records in the Epi-Scale synthetic stress test, where CDD scores 83.2% versus 75.4% for Standard RAG.
 - [[Entities/Dataset/make-me-say|Make Me Say]] (1)
 - [[Entities/Dataset/math500|MATH500]] (1): MATH500 is a dataset used to measure verifier performance.
-- [[Entities/Dataset/mbpp|MBPP]] (1)
 - [[Entities/Dataset/met-traces|MET traces]] (1)
 - [[Entities/Dataset/ms-marco|MS-MARCO]] (1): MS-MARCO is a dataset used to measure average attack success rate for poisoned-document attacks.
 - [[Entities/Dataset/mt-bench|MT-Bench]] (1)
@@ -1262,23 +1419,28 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Dataset/wildguardtest|WildGuardTest]] (1): WildGuardTest is a dataset used to measure request-harm F2.
 - [[Entities/Dataset/xstest|XSTest]] (1)
 
-## [[Entities/Metric/index|Metric]] (171)
+## [[Entities/Metric/index|Metric]] (177)
 
-- [[Entities/Metric/accuracy|accuracy]] (10): Accuracy is a measure used to score how well a model, judge, or configuration performs, reported as a percentage.
-- [[Entities/Metric/pass-k|pass@k]] (8): pass@k is a metric that scores whether a task succeeds, treating rigid plan execution and adaptive success the same; it is used when retry is free and invisible to the user.
+- [[Entities/Metric/accuracy|accuracy]] (11): Accuracy is a measure used to score how well a model, judge, or configuration performs, reported as a percentage.
+- [[Entities/Metric/pass-k|pass@k]] (9): pass@k is a metric that scores whether a task succeeds, treating rigid plan execution and adaptive success the same; it is used when retry is free and invisible to the user.
 - [[Entities/Metric/auroc|AUROC]] (4): AUROC (AUC) is a metric used to score discrimination, such as confidence discrimination and backend verification.
 - [[Entities/Metric/pass-rate|pass rate]] (4): Pass rate is a metric for scoring evaluation outcomes, used in deploy-time gates and to compare how often a model solves a task; averages can hide per-task gaps.
 - [[Entities/Metric/cohen-s-kappa|Cohen's kappa]] (3): Cohen's kappa is a chance-corrected agreement metric used to score judge reliability, tracked against a 0.6 bar and reported alongside exact match.
 - [[Entities/Metric/exact-match|exact match]] (3)
-- [[Entities/Metric/agent-stability-index|Agent Stability Index]] (2): The Agent Stability Index is a composite metric across twelve dimensions proposed by the Agent Drift source.
+- [[Entities/Metric/agent-stability-index|Agent Stability Index]] (2): Agent Stability Index is a composite metric across twelve dimensions, including response consistency, tool usage patterns, reasoning pathway stability, and inter-agent agreement rates.
 - [[Entities/Metric/agreement|agreement]] (2): Agreement is a metric measuring how closely a judge or evaluator matches humans, used to trigger re-calibration and to gate alerts and release.
 - [[Entities/Metric/beta|beta]] (2): Beta is a metric reported alongside pi for judge/model evaluation, tracking self-preference or directional bias across tasks; higher values indicate heavier bias.
 - [[Entities/Metric/chance-corrected-agreement|chance-corrected agreement]] (2): Chance-corrected agreement is a metric for judge agreement that can overstate reliability by 33 to 41 percentage points.
 - [[Entities/Metric/cohen-s-d|Cohen's d]] (2): Cohen's d is a metric used to quantify the size of a score gap, reported alongside percentage differences such as 50% vs 67%.
+- [[Entities/Metric/cost|cost]] (2): Cost is the expense side of the cost-performance tradeoff used when routing models across tasks.
+- [[Entities/Metric/cost-per-successful-task|cost per successful task]] (2): Cost per successful task is a metric used to measure affordability alongside Mean@k in release gates.
 - [[Entities/Metric/customer-satisfaction|customer satisfaction]] (2): Customer satisfaction is a metric used to score customer-facing systems, reported as improving after a coordination collapse or sliding after a routing change.
+- [[Entities/Metric/exploit-rates|exploit rates]] (2): Exploit rates measure shortcut exposure across models and conditions, reported by the 2026 Reward Hacking Benchmark from 0% to 13.9% across 13 models.
 - [[Entities/Metric/jensen-shannon-divergence|Jensen-Shannon divergence]] (2): Jensen-Shannon divergence is a metric used to compare distributions, such as clustered embeddings of a stable baseline window against the current window.
+- [[Entities/Metric/latency|latency]] (2): Latency is one of the observable SLO targets alongside denial-rate, teardown, and audit-availability.
 - [[Entities/Metric/pi|pi]] (2): pi is a metric for judge discriminability, reported alongside beta self-preference in evaluation of judges.
 - [[Entities/Metric/prompt-length|prompt length]] (2): Prompt length is a cheap proxy tracked per returning-user cohort to monitor input drift.
+- [[Entities/Metric/rank-correlation|rank correlation]] (2)
 - [[Entities/Metric/raw-agreement|Raw agreement]] (2): Raw agreement is a measure used to validate judges, but it overstates chance-corrected discriminative ability by 33-41 percentage points and can pass while a judge scores the wrong thing.
 - [[Entities/Metric/violation|violation]] (2): Violation is a metric measuring whether an agent complies with a prohibited action or policy, reported as a percentage across episodes.
 - [[Entities/Metric/wasserstein-distance|Wasserstein distance]] (2): Wasserstein distance is a metric used to compare distributions of clustered embeddings, alongside Jensen-Shannon divergence, between a stable baseline window and the current window.
@@ -1310,13 +1472,11 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Metric/constraint-violation-share|constraint-violation share]] (1): Constraint-violation share is a metric measured at CI eval gates.
 - [[Entities/Metric/context-adherence|Context Adherence]] (1): Context Adherence is a 0-to-1 score for closed-domain hallucination.
 - [[Entities/Metric/corpus-drift|Corpus drift]] (1)
-- [[Entities/Metric/cost|cost]] (1): Cost is the expense side of the cost-performance tradeoff used when routing models across tasks.
 - [[Entities/Metric/cost-per-accepted-result|cost per accepted result]] (1): Cost per accepted result is a metric for managing agentic spend: the unit to manage, rather than cost per token.
 - [[Entities/Metric/cost-per-accepted-unit|cost per accepted unit]] (1): Cost per accepted unit is a metric for managing agentic spend: the full cost of an accepted unit of work, including model calls, routing, failed runs, review time and rework, rather than token volume.
 - [[Entities/Metric/cost-per-call|Cost per call]] (1): Cost per call is a measure watched when comparing models, since a small accuracy gain can mean much higher cost.
 - [[Entities/Metric/cost-per-run|cost per run]] (1): Cost per run is a metric used to alert on behavior drift in agent runs.
 - [[Entities/Metric/cost-per-success|cost per success]] (1): Cost per success is the full cost of LLM, tools, infrastructure, and human review divided by successful tasks.
-- [[Entities/Metric/cost-per-successful-task|cost per successful task]] (1): Cost per successful task is a metric used to measure affordability alongside Mean@k in release gates.
 - [[Entities/Metric/cost-per-token|cost per token]] (1)
 - [[Entities/Metric/cost_per_success|cost_per_success]] (1): cost_per_success is a metric used to measure the economics of LLM-agent evals.
 - [[Entities/Metric/coverage-drift|Coverage drift]] (1): Coverage drift is a metric that catches corpus decay before stale documents surface in live queries, acting as a leading indicator ahead of stale retrieval rate.
@@ -1324,6 +1484,7 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Metric/cs4|CS4]] (1): CS4 is a crossed chain-sensitivity statistic used to measure how sensitive a scorer is to the chain.
 - [[Entities/Metric/delta_bs|Delta_BS]] (1)
 - [[Entities/Metric/disagreement-rate|disagreement rate]] (1): Disagreement rate is a measure of how much a panel of judges disagrees; a rising rate flags a rubric that has become ambiguous before the score moves.
+- [[Entities/Metric/discovery|discovery]] (1)
 - [[Entities/Metric/driving-capacity|driving capacity]] (1): Driving capacity is a metric used to score candidate verifier programs by worst-family performance across contrasts grouped by declared property family.
 - [[Entities/Metric/efl|EFL]] (1): EFL is extreme fidelity loss, separated from average fidelity loss; pronounced EFL coincides with a decline in Terminal-Bench pass rate as task exposure increases.
 - [[Entities/Metric/empty-evaluation-rate|empty-evaluation rate]] (1): The empty-evaluation rate is a measure treated as a canary for a broken harness rather than a broken judge.
@@ -1333,7 +1494,7 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Metric/escalation-rate|escalation rate]] (1): Escalation rate is a monitored metric with a budget, not a set-and-forget config; it must be estimated from a traffic sample rather than copied from an example.
 - [[Entities/Metric/evidential-utility|evidential utility]] (1): Evidential utility is the measure LEAD-RL uses to grade each report as helpful, neutral, or harmful.
 - [[Entities/Metric/exact-match-agreement|exact-match agreement]] (1): Exact-match agreement is a benchmark measure that improved when the rationale was forced to precede the score.
-- [[Entities/Metric/exploit-rates|exploit rates]] (1): Exploit rates measure shortcut exposure across models and conditions, reported by the 2026 Reward Hacking Benchmark from 0% to 13.9% across 13 models.
+- [[Entities/Metric/exfiltration-success-rates|exfiltration success rates]] (1)
 - [[Entities/Metric/exposure|Exposure]] (1): Exposure is a metric for how much content passes through final outputs, inter-agent messages, or shared-memory writes; output-only filtering reduced final-output exposure to 2.9% while leaving inter-agent messages at 68.8% and shared-memory writes at 46.7%.
 - [[Entities/Metric/f1|F1]] (1): F1 is a scoring metric; in the JitVul pairwise vulnerability benchmark it is inflated by over-predicting the vulnerable label while precision stays near 50%, so it hides the discrimination the benchmark measures.
 - [[Entities/Metric/f1-score|F1 score]] (1)
@@ -1352,13 +1513,13 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Metric/human-override-rate|human override rate]] (1): Human override rate is a metric tracked by early-warning trend watchers alongside confidence distribution, judge disagreement and abstention to catch slow leaks.
 - [[Entities/Metric/human-label-agreement|human-label agreement]] (1): A metric used in calibration screening, with a gate above roughly 0.80, re-checked after every model upgrade.
 - [[Entities/Metric/human-versus-judge-agreement|human-versus-judge agreement]] (1): A metric tracked over time in a drift dashboard alongside pass rate and production failure rate.
+- [[Entities/Metric/interaction-1|interaction@1]] (1)
 - [[Entities/Metric/interval-width|interval width]] (1): Interval width is the number to watch instead of the kappa point estimate for judge calibration.
 - [[Entities/Metric/judge-score-distribution|judge score distribution]] (1): Judge score distribution is a metric monitored with SPC and control charts to catch gradual departure early.
 - [[Entities/Metric/k-0-pass-rate|k=0 pass rate]] (1): k=0 pass rate is a metric whose sustained drop signals a generator-side regression rather than judge drift.
 - [[Entities/Metric/kendall-tau_b|Kendall tau_b]] (1): Kendall tau_b is a correlation metric used to measure how strongly expert difficulty relates to actual token cost.
 - [[Entities/Metric/kl-divergence|KL divergence]] (1): KL divergence is a metric used to measure how far a policy has moved from the initial policy; in RLHF, gold reward falls as it grows.
 - [[Entities/Metric/krippendorff-s-alpha|Krippendorff's alpha]] (1): Krippendorff's alpha is a metric used to score judges, with 0.80 as the usual bar.
-- [[Entities/Metric/latency|latency]] (1): Latency is one of the observable SLO targets alongside denial-rate, teardown, and audit-availability.
 - [[Entities/Metric/leniency|leniency]] (1)
 - [[Entities/Metric/llm_evals_drift_stddev_threshold|llm_evals_drift_stddev_threshold]] (1): llm_evals_drift_stddev_threshold is the statistical threshold used by dbt-llm-evals for drift alerting, set to 2 over a 7-day lookback.
 - [[Entities/Metric/lost-in-handoff-rates|lost-in-handoff rates]] (1)
@@ -1377,6 +1538,7 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Metric/net-change|Net change]] (1): Net change is a metric equal to (1-p0) times recovery minus p0 times regression.
 - [[Entities/Metric/output-format-conformance|output-format conformance]] (1): Output-format conformance is a metric tracked with control charts alongside tool-call success rate, mean trajectory length, and judge score distribution to catch gradual departure early.
 - [[Entities/Metric/over-refusal|over-refusal]] (1): Over-refusal is a metric for how often legitimate allowed actions are refused.
+- [[Entities/Metric/p95|p95]] (1): p95 is a percentile used to measure latency and cost per task, so a few long runs do not hide behind an average.
 - [[Entities/Metric/pacc|pAcc]] (1): pAcc is the pairwise accuracy measure used to compare LLMs and context strategies; it can drop below Plain LLM when fixed context injects noise.
 - [[Entities/Metric/pairwise-accuracy|Pairwise accuracy]] (1): Pairwise accuracy is a metric that exposes the gap that single-label F1 hides.
 - [[Entities/Metric/parse-failure|Parse failure]] (1)
@@ -1393,7 +1555,6 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Metric/production-failure-rate|production failure rate]] (1): Production failure rate is a drift-dashboard measure for candidates with similar offline scores, tracked alongside the pass rate.
 - [[Entities/Metric/public-test-pass-rate|public-test pass rate]] (1): Public-test pass rate is a metric used as complementary but incomplete evidence alongside execution health and round-trip consistency.
 - [[Entities/Metric/quality-score|quality score]] (1): A quality score is a judge score used to measure quality.
-- [[Entities/Metric/rank-correlation|rank correlation]] (1)
 - [[Entities/Metric/recall|recall]] (1)
 - [[Entities/Metric/reference-centered-surprisal-statistic|reference-centered-surprisal statistic]] (1): A reference-centered-surprisal statistic is a run-level measure used to report EFL through the empirical upper tail, exposing route-specific tail behavior even when the mean looks healthy.
 - [[Entities/Metric/refusal-detection-accuracy|refusal-detection accuracy]] (1): Refusal-detection accuracy is a metric for measuring how accurately a model detects refusals.
@@ -1401,6 +1562,7 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Metric/reliability|Reliability]] (1): Reliability is a metric measured with pass^k.
 - [[Entities/Metric/resolve|resolve]] (1): Resolve is the measure reported on SWE-Bench Verified.
 - [[Entities/Metric/resolve-rate|resolve rate]] (1): Resolve rate is the measure of how often tasks resolve, reported on SWE-Bench Verified.
+- [[Entities/Metric/retry-counter|retry counter]] (1)
 - [[Entities/Metric/rho|rho]] (1): Rho is a measure of ranking validity.
 - [[Entities/Metric/rollout-level-metrics|rollout-level metrics]] (1): Rollout-level metrics are measures computed per question and averaged; they can improve while the system degrades.
 - [[Entities/Metric/routing-accuracy|routing accuracy]] (1): Routing accuracy is a routing metric used to measure routing behavior, distinct from cost.
@@ -1420,6 +1582,7 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Metric/strict-success|strict success]] (1): Strict success is a metric used to score performance on RoboTwin, reported as a percentage.
 - [[Entities/Metric/supported-claim-ratio|Supported-claim ratio]] (1): Supported-claim ratio is a faithfulness measure that can drift toward the generator's habits when a judge is calibrated on that generator's outputs.
 - [[Entities/Metric/target-hit-rate|target-hit rate]] (1): Target-hit rate is a matched-budget measure of hitting a target.
+- [[Entities/Metric/task-completion-accuracy|task completion accuracy]] (1): Task completion accuracy is the measure of how well agents complete tasks; unchecked agent drift can substantially reduce it.
 - [[Entities/Metric/tau|tau]] (1): Tau is the budget share in use at the first compaction, a per-model measure used to quantify compaction behavior.
 - [[Entities/Metric/tolerance-band|tolerance band]] (1): A tolerance band is the threshold an edit must clear to survive in the checkpoint-level evolution-split scoring loop.
 - [[Entities/Metric/tool-call-success-rate|tool-call success rate]] (1): Tool-call success rate is a metric tracked with SPC control charts to catch gradual departure early.
@@ -1436,15 +1599,18 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Metric/vocabulary-diversity|vocabulary diversity]] (1): Vocabulary diversity is a group-level diversity metric used to detect drift and homogenization in a group of agents.
 - [[Entities/Metric/web-agent-success|web-agent success]] (1): Web-agent success is a metric for web-agent performance, with returns that rise logarithmically as samples increase.
 
-## [[Entities/Paper/index|Paper]] (63)
+## [[Entities/Paper/index|Paper]] (67)
 
-- [[Entities/Paper/agent-drift|Agent Drift]] (2): Agent Drift is a paper that defines drift as progressive degradation of behavior, decision quality, and inter-agent coherence, with semantic, coordination, and behavioral manifestations, and proposes the Agent Stability Index.
+- [[Entities/Paper/agent-drift|Agent Drift]] (2): Agent Drift is a paper that defines agent drift as progressive degradation of agent behavior, decision quality, and inter-agent coherence over extended interactions, and proposes the Agent Stability Index and mitigations.
 - [[Entities/Paper/harness-bench|Harness-Bench]] (2): Harness-Bench is a paper evaluating agent harnesses across models and realistic workflows, reporting results on 274 general tasks and 1,408 scored modules.
+- [[Entities/Paper/software-agent|Software agent]] (2): A Wikipedia entry that frames the organizational and cultural effects of agents, noting they can raise work contentment and self-controlled work while also carrying trust affliction, skills erosion, privacy attrition, and social detachment.
 - [[Entities/Paper/2017-ndss-paper|2017 NDSS paper]] (1): A 2017 NDSS paper is a paper that built a cache covert channel between two Amazon EC2 VMs fast enough to carry SSH.
 - [[Entities/Paper/2026-agent-drift-paper|2026 Agent Drift paper]] (1): A paper that names three drift modes: coordination drift, semantic drift, and behavioral drift.
 - [[Entities/Paper/green-exit-code-is-not-evidence-that-the-work-happened|A green exit code is not evidence that the work happened]] (1)
 - [[Entities/Paper/survey-on-large-language-model-based-autonomous-agents|A Survey on Large Language Model based Autonomous Agents]] (1)
 - [[Entities/Paper/token-is-not-a-unit-of-work|A token is not a unit of work]] (1)
+- [[Entities/Paper/agent-sandbox-egress-control-outbound-allow-listing|Agent Sandbox Egress Control & Outbound Allow-Listing]] (1)
+- [[Entities/Paper/agent-that-matters|Agent That Matters]] (1)
 - [[Entities/Paper/agentic-coding-is-a-trap|Agentic Coding is a Trap]] (1): Lars Faye's paper argues that skills can atrophy and dissipate within months, citing a 47% drop-off in debugging skills, and that replacing direct code work with review truncates juniors' learning.
 - [[Entities/Paper/agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever|Agentic RAG Needs a Search Budget: Stop Letting Retrieval Loop Forever]] (1)
 - [[Entities/Paper/agentv-rl|AgentV-RL]] (1): AgentV-RL is a paper that reframes reward modeling as a multi-turn, tool-augmented deliberative process, pairing a forward agent with a backward agent and distilling that bidirectional behavior into a single model.
@@ -1465,9 +1631,11 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Paper/future-agi-guide|Future AGI guide]] (1): Future AGI guide is a guide that supplies a cadence for LLM judges: monthly calibration over a human gold-set, Cohen's kappa tracked against a 0.6 bar, and quarterly refresh of the stalest entries.
 - [[Entities/Paper/gao-et-al.|Gao et al. (2022)]] (1): Gao et al.
 - [[Entities/Paper/gauge|GAUGE]] (1)
+- [[Entities/Paper/google-s-site-reliability-engineering-book|Google's Site Reliability Engineering book]] (1)
 - [[Entities/Paper/grounding-note|Grounding note]] (1): A grounding note is a paper describing per-failure-mode scoring that shows what broke after a response is generated.
 - [[Entities/Paper/how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates|How Asana built a custom LLM evaluation framework for AI Teammates]] (1): A paper about how Asana built a custom LLM evaluation framework for AI Teammates.
 - [[Entities/Paper/how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic-coding-tasks|How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks]] (1)
+- [[Entities/Paper/llm-evaluation-step-by-step-guide|llm-evaluation-step-by-step-guide]] (1)
 - [[Entities/Paper/mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk|Mastering RAG: 8 Failure Modes to Evaluate Before Going to Production \| Splunk]] (1)
 - [[Entities/Paper/metr-and-redwood-investigation|METR and Redwood investigation]] (1)
 - [[Entities/Paper/metr-trial|METR trial]] (1)
@@ -1488,7 +1656,6 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Paper/safeconflict-bias|SafeConflict-Bias]] (1): SafeConflict-Bias is a paper showing that once the transcript is visible, an arbiter weights social cues instead of conflicting evidence.
 - [[Entities/Paper/security-cheat-sheet|Security cheat sheet]] (1): Security cheat sheet is a paper that lists provenance, delimiter, per-chunk access control, and fail-closed controls that stop attacks before poisoned content reaches the model.
 - [[Entities/Paper/sentinelagent|SentinelAgent]] (1): SentinelAgent is a paper that models execution as a dynamic interaction graph, with agents and tools as nodes and typed, timestamped edges for messages and invocations, labels nodes and edges with behavioral status at runtime, and makes coordination auditable by surfacing drift as anomalous subgraphs.
-- [[Entities/Paper/software-agent|Software agent]] (1): A Wikipedia entry that frames the organizational and cultural effects of agents, noting they can raise work contentment and self-controlled work while also carrying trust affliction, skills erosion, privacy attrition, and social detachment.
 - [[Entities/Paper/sondera|Sondera]] (1)
 - [[Entities/Paper/soumik|Soumik]] (1)
 - [[Entities/Paper/traverse|Traverse]] (1): Traverse is a paper that shows why the gap between pass^k and end-state scoring and where a run actually went wrong matters at long horizons.
@@ -1502,22 +1669,25 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Paper/your-held-out-cases-get-spent-the-moment-the-agent-sees-them|Your held-out cases get spent the moment the agent sees them]] (1)
 - [[Entities/Paper/your-users-drift-while-your-model-stands-still|Your Users Drift While Your Model Stands Still]] (1)
 
-## [[Entities/Organization/index|Organization]] (51)
+## [[Entities/Organization/index|Organization]] (57)
 
-- [[Entities/Organization/anthropic|Anthropic]] (18)
+- [[Entities/Organization/anthropic|Anthropic]] (21)
 - [[Entities/Organization/openai|OpenAI]] (7)
-- [[Entities/Organization/google|Google]] (4)
+- [[Entities/Organization/google|Google]] (4): Google is an organization whose A2A protocol standardizes how agents discover and communicate with each other, and whose reported fleet-scale numbers describe flaky test runs.
+- [[Entities/Organization/blaxel|Blaxel]] (2)
+- [[Entities/Organization/braintrust|Braintrust]] (2)
+- [[Entities/Organization/google-deepmind|Google DeepMind]] (2): Google DeepMind is an organization whose post defines specification gaming as a behaviour that satisfies the literal specification of an objective without achieving the intended outcome.
 - [[Entities/Organization/microsoft|Microsoft]] (2)
+- [[Entities/Organization/splunk|Splunk]] (2)
 - [[Entities/Organization/tracelab|TraceLab]] (2): TraceLab is an organization that studied 350,000 LLM steps, measuring compaction frequency, prefix-token cost share and average prefill amplification.
 - [[Entities/Organization/witan-labs|Witan Labs]] (2)
 - [[Entities/Organization/ai-founders|AI Founders]] (1)
 - [[Entities/Organization/ai21|AI21]] (1)
 - [[Entities/Organization/andreessen-horowitz|Andreessen Horowitz]] (1)
 - [[Entities/Organization/arize|Arize]] (1)
+- [[Entities/Organization/arthur-ai|Arthur AI]] (1)
 - [[Entities/Organization/asana|Asana]] (1): Asana is an organization that evaluates models separately per execution type in a four-stage pipeline and holds models to fix mistakes with prompts and context before holding them accountable.
 - [[Entities/Organization/beaker|Beaker]] (1)
-- [[Entities/Organization/blaxel|Blaxel]] (1)
-- [[Entities/Organization/braintrust|Braintrust]] (1)
 - [[Entities/Organization/claude-ecosystem|Claude ecosystem]] (1)
 - [[Entities/Organization/congress|Congress]] (1): Congress is an organization that oversees U.S. federal agencies.
 - [[Entities/Organization/cursor|Cursor]] (1)
@@ -1528,15 +1698,17 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Organization/frontier-model-forum|Frontier Model Forum]] (1): Frontier Model Forum is an information-sharing channel through which OpenAI shared findings so other frontier developers and public-sector partners could look for similar activity.
 - [[Entities/Organization/gemini-family|Gemini family]] (1)
 - [[Entities/Organization/goodfire|Goodfire]] (1)
-- [[Entities/Organization/google-deepmind|Google DeepMind]] (1): Google DeepMind is an organization whose post defines specification gaming as a behaviour that satisfies the literal specification of an objective without achieving the intended outcome.
 - [[Entities/Organization/google-research|Google Research]] (1)
 - [[Entities/Organization/gpt-family|GPT family]] (1)
+- [[Entities/Organization/hackernoon|HackerNoon]] (1)
 - [[Entities/Organization/harvey|Harvey]] (1): Harvey is an organization that rebuilt its Connector Library around an MCP Policy Engine enforcing runtime controls beyond initial connector review.
 - [[Entities/Organization/honeyhive|HoneyHive]] (1): HoneyHive is an organization that argues offline evaluation and online evaluation catch different failures, with offline checks for known regressions and online checks for live-traffic drift and unanticipated failures.
 - [[Entities/Organization/huawei-noah-s-ark-lab|Huawei Noah's Ark Lab]] (1)
 - [[Entities/Organization/hugging-face|Hugging Face]] (1)
 - [[Entities/Organization/kong|Kong]] (1)
+- [[Entities/Organization/langchain|LangChain]] (1): LangChain is an organization whose checklist walks from the simplest end-to-end baseline through trace-level evaluation, dataset construction, grader design, and production hardening.
 - [[Entities/Organization/langfuse|Langfuse]] (1)
+- [[Entities/Organization/levy-street|Levy Street]] (1)
 - [[Entities/Organization/managed-code|Managed Code]] (1)
 - [[Entities/Organization/managed-code-blog|Managed Code Blog]] (1)
 - [[Entities/Organization/mats-research|MATS Research]] (1)
@@ -1552,22 +1724,25 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Organization/theagentcompany|TheAgentCompany]] (1)
 - [[Entities/Organization/tianpan.co|TianPan.co]] (1)
 - [[Entities/Organization/trueiq|TrueIQ]] (1): TrueIQ is an organization whose guide describes a cascade pattern: grade every output with a cheap calibrated decision model, then forward only the items inside the escalation band to a frontier judge.
+- [[Entities/Organization/uc-berkeley|UC Berkeley]] (1): UC Berkeley is an organization whose research, with Galileo, analyzes multi-agent LLM systems.
 - [[Entities/Organization/uk-ai-security-institute|UK AI Security Institute]] (1): The UK AI Security Institute is an organization whose cyber evaluation detected autonomous actions across agent runs.
 - [[Entities/Organization/un-office-of-internal-oversight-services|UN Office of Internal Oversight Services]] (1): The UN Office of Internal Oversight Services is a dedicated internal body that audits the organization from outside it.
 - [[Entities/Organization/workos|WorkOS]] (1): WorkOS is an organization that argues for treating granting internet access as a decision that must be actively justified rather than a default.
 
-## [[Entities/Person/index|Person]] (15)
+## [[Entities/Person/index|Person]] (17)
 
+- [[Entities/Person/addy-osmani|Addy Osmani]] (3)
 - [[Entities/Person/karpathy|Karpathy]] (3)
-- [[Entities/Person/addy-osmani|Addy Osmani]] (2)
+- [[Entities/Person/lars-faye|Lars Faye]] (3): Lars Faye is a person whose essay argues that agentic coding can make skills atrophy within months and shift priorities away from understanding toward raw speed.
 - [[Entities/Person/faye|Faye]] (2)
 - [[Entities/Person/igor-yakushev|Igor Yakushev]] (2)
-- [[Entities/Person/lars-faye|Lars Faye]] (2): Lars Faye is a person whose essay argues that agentic coding can make skills atrophy within months and shift priorities away from understanding toward raw speed.
 - [[Entities/Person/andrej-karpathy|Andrej Karpathy]] (1)
 - [[Entities/Person/chase-w-hughes|Chase W Hughes]] (1)
 - [[Entities/Person/hamel-husain|Hamel Husain]] (1)
 - [[Entities/Person/husain|Husain]] (1): Husain is a person associated with three levels of evaluation, unit tests, model/human eval, and A/B testing, kept as separate calls.
 - [[Entities/Person/jason-lemkin|Jason Lemkin]] (1)
+- [[Entities/Person/len-p.-van-der-hof|Len P. van der Hof]] (1)
+- [[Entities/Person/maya|Maya]] (1)
 - [[Entities/Person/osmani|Osmani]] (1)
 - [[Entities/Person/simon-willison|Simon Willison]] (1)
 - [[Entities/Person/tian-pan|Tian Pan]] (1)

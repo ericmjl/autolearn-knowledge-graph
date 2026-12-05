@@ -3,11 +3,12 @@ title: "Blaxel"
 ---
 
 **Type:** Organization  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/egress-control-is-the-boundary-that-makes-unattended-sandboxes-real|Egress control is the boundary that makes unattended sandboxes real]] — "The Blaxel source measures computer-use agent exfiltration success up to 85%"
+- [[Source Notes/notes-on-agent-sandbox-egress-control-outbound-allow-listing-blaxel|Notes on: Agent Sandbox Egress Control & Outbound Allow-Listing \| Blaxel]] — "Notes on: Agent Sandbox Egress Control & Outbound Allow-Listing \| Blaxel"
 
 ## Relations
 

@@ -2,7 +2,7 @@
 title: "Agent Stability Index"
 ---
 
-The Agent Stability Index is a composite metric across twelve dimensions proposed by the Agent Drift source.
+Agent Stability Index is a composite metric across twelve dimensions, including response consistency, tool usage patterns, reasoning pathway stability, and inter-agent agreement rates.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

@@ -84,6 +84,7 @@
 - [[notes-on-specification-gaming-the-flip-side-of-ai-ingenuity|Specification gaming: the flip side of AI ingenuity]]
 - [[notes-on-harness-design-for-long-running-apps|Harness design for long-running apps]]
 - [[notes-on-stateful-context-pruning-for-long-horizon-agents|Stateful context pruning for long-horizon agents]]
+- [[notes-on-agent-eval-gold-set-drift-three-numbers-that-catch-your-labeled-reference-set-rotting|Agent eval gold set drift: three numbers that catch your labeled reference set rotting before a model swap ships on it]]
 
 ## Notes
 
@@ -164,6 +165,7 @@
 - [[specification-gaming-lives-in-the-criteria-not-the-algorithm|Specification gaming lives in the criteria, not the algorithm]]
 - [[escalation-on-a-confidence-threshold-survives-traffic-shift-and-model-swaps|Escalation on a confidence threshold survives traffic shift and model swaps]]
 - [[deferred-compression-must-run-off-the-critical-path|Deferred compression must run off the critical path]]
+- [[gold-set-drift-signals-re-baseline-the-eval-itself-not-just-the-model|Gold-set drift signals re-baseline the eval itself, not just the model]]
 
 ## Open questions
 

@@ -5,7 +5,7 @@ title: "pass@k"
 pass@k is a metric that scores whether a task succeeds, treating rigid plan execution and adaptive success the same; it is used when retry is free and invisible to the user.
 
 **Type:** Metric  
-**Mentioned in:** 8 notes
+**Mentioned in:** 9 notes
 
 ## Notes that mention it
 
@@ -15,6 +15,7 @@ pass@k is a metric that scores whether a task succeeds, treating rigid plan exec
 - [[Evergreen Notes/first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals|First-mistake localization is the missing signal in reliability-aware evals]] — "pass^k and end-state scoring measure whether an agent finishes k episodes"
 - [[Evergreen Notes/graduate-saturated-capability-tasks-on-discrimination-not-mean-pass-rate|Graduate saturated capability tasks on discrimination, not mean pass rate]] — "pass@k when retry is free and invisible to the user, pass^k when a single failure is user-visible or writes state"
 - [[Source Notes/notes-on-a-green-exit-code-is-not-evidence-that-the-work-happened|Notes on: A green exit code is not evidence that the work happened]] — "measure pass^k in simulations before deploy"
+- [[Source Notes/notes-on-ai-agent-evaluations-task-suites-and-pass-criteria|Notes on: AI Agent Evaluations: Task Suites and Pass Criteria]] — "Repeat trials and report pass^k, not one-run success."
 - [[Source Notes/notes-on-llm-agent-evals-graders-metrics-and-release-gates|Notes on: LLM Agent Evals: Graders, Metrics, and Release Gates]] — "Reliability is measured with pass^k"
 - [[Evergreen Notes/release-gates-need-pass-k-and-cost-per-successful-task-not-one-run-success|Release gates need Pass^k and cost per successful task, not one-run success]] — "A release gate should read Pass^k as a statistical estimate, not as a fixed number"
 

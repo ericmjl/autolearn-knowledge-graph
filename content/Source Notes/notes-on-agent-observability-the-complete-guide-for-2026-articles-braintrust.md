@@ -25,3 +25,16 @@ Braintrust argues that agent observability is the layer that captures every step
 - **CI gates enforce quality before release.** A GitHub Action runs evals on every pull request and blocks merges that drop quality below a configured threshold.
 - **Multi-agent handoffs need parent-child span propagation.** Each handoff payload is recorded as a span on the parent agent's trace so Agent B's run nests under it and a single trace shows the planning agent, handoff, and sub-agent tool calls.
 - **Rollout order matters.** Day 1 is trace capture, week 1 adds production context and early failure conversion, month 1 adds online scoring on a sample, and quarter 1 gates releases in CI.
+
+## Entities mentioned
+
+- [[Entities/Concept/agent-observability|Agent observability]] (Concept)
+- [[Entities/Concept/multi-agent-handoffs|multi-agent handoffs]] (Concept)
+- [[Entities/Concept/offline-evaluation|offline evaluation]] (Concept)
+- [[Entities/Concept/online-evaluation|online evaluation]] (Concept)
+- [[Entities/Concept/parent-child-span-propagation|parent-child span propagation]] (Concept)
+- [[Entities/Concept/tracing|tracing]] (Concept)
+- [[Entities/Method/ci-gate|CI gate]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Tool/github-action|GitHub Action]] (Tool)
+- [[Entities/Organization/braintrust|Braintrust]] (Organization)

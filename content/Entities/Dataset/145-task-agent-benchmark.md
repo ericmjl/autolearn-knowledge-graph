@@ -2,6 +2,8 @@
 title: "145-task agent benchmark"
 ---
 
+A 145-task agent benchmark used to compare routing configurations, where routing cuts cost roughly 74% but quality floats six points downward.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

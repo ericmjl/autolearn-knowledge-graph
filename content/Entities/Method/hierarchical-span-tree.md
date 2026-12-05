@@ -2,7 +2,7 @@
 title: "hierarchical span tree"
 ---
 
-A hierarchical span tree is a way to trace a whole run as nested spans for workflow, agent, model, retrieval, tool, validation, policy and human-approval steps.
+A hierarchical span tree is a way to trace an agent run, nesting the parent agent invocation with model calls, tool executions, memory reads/writes, and spans for policy decisions and human-approval waits.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

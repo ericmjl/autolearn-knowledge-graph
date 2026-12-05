@@ -114,6 +114,7 @@
 - [[notes-on-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt|GitHub - paradime-io/dbt-llm-evals: The warehouse-native LLM evaluation package for dbt™ - monitor AI quality without data egress]]
 - [[notes-on-your-users-drift-while-your-model-stands-still-tianpan-co|Your Users Drift While Your Model Stands Still - TianPan.co]]
 - [[notes-on-llm-agent-evals-graders-metrics-and-release-gates|LLM Agent Evals: Graders, Metrics, and Release Gates]]
+- [[notes-on-agent-eval-gold-set-drift-three-numbers-that-catch-your-labeled-reference-set-rotting|Agent eval gold set drift: three numbers that catch your labeled reference set rotting before a model swap ships on it]]
 
 ## Notes
 
@@ -247,6 +248,7 @@
 - [[thresholds-baselines-and-ownership-turn-drift-watches-into-gates|Thresholds, baselines, and ownership turn drift watches into gates]]
 - [[user-drift-not-system-drift-ages-the-eval-set|User drift, not system drift, ages the eval set]]
 - [[escalation-on-a-confidence-threshold-survives-traffic-shift-and-model-swaps|Escalation on a confidence threshold survives traffic shift and model swaps]]
+- [[gold-set-drift-signals-re-baseline-the-eval-itself-not-just-the-model|Gold-set drift signals re-baseline the eval itself, not just the model]]
 
 ## Open questions
 

@@ -25,3 +25,18 @@ Levy Street lays out how to build a task-specific evaluation suite for an agent:
 - **Cadence: smoke suite on every change, full suite with repeats before release, sealed holdout before model or provider upgrades, and a graded weekly sample of real production runs.** The trigger table maps a change to a smoke suite (no new failures on previously passing tasks), a planned release to three to five trials (success and pass^k at or above last release, zero harmful actions), a model or provider upgrade to the full suite plus holdout, and weekly production runs to a graded sample.
 - **Graders must check final system state and the trace, not the agent's final message.** Grading the claim, not the state, passes agents that say done without doing it; few-shot leakage from examples copied from the test set inflates scores.
 - **Cost per successful task and uncertainty intervals belong in the metric set.** Mean steps, tokens and USD per successful trial separate a good agent from an expensive one; 60 tasks x 5 trials at US$0.40 each is 300 runs and US$120 per full suite.
+
+## Entities mentioned
+
+- [[Entities/Concept/development-set|development set]] (Concept)
+- [[Entities/Concept/evaluation-suite|evaluation suite]] (Concept)
+- [[Entities/Concept/final-system-state|final system state]] (Concept)
+- [[Entities/Concept/grader|grader]] (Concept)
+- [[Entities/Concept/metric-set|metric set]] (Concept)
+- [[Entities/Concept/sealed-holdout|sealed holdout]] (Concept)
+- [[Entities/Concept/suite|suite]] (Concept)
+- [[Entities/Concept/tasks|tasks]] (Concept)
+- [[Entities/Method/wilson-interval|Wilson interval]] (Method)
+- [[Entities/Metric/cost-per-successful-task|cost per successful task]] (Metric)
+- [[Entities/Metric/pass-k|pass@k]] (Metric)
+- [[Entities/Organization/levy-street|Levy Street]] (Organization)

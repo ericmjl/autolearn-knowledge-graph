@@ -2,15 +2,18 @@
 title: "Paper entities"
 ---
 
-63 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
+67 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
-- [[Entities/Paper/agent-drift|Agent Drift]] (2): Agent Drift is a paper that defines drift as progressive degradation of behavior, decision quality, and inter-agent coherence, with semantic, coordination, and behavioral manifestations, and proposes the Agent Stability Index.
+- [[Entities/Paper/agent-drift|Agent Drift]] (2): Agent Drift is a paper that defines agent drift as progressive degradation of agent behavior, decision quality, and inter-agent coherence over extended interactions, and proposes the Agent Stability Index and mitigations.
 - [[Entities/Paper/harness-bench|Harness-Bench]] (2): Harness-Bench is a paper evaluating agent harnesses across models and realistic workflows, reporting results on 274 general tasks and 1,408 scored modules.
+- [[Entities/Paper/software-agent|Software agent]] (2): A Wikipedia entry that frames the organizational and cultural effects of agents, noting they can raise work contentment and self-controlled work while also carrying trust affliction, skills erosion, privacy attrition, and social detachment.
 - [[Entities/Paper/2017-ndss-paper|2017 NDSS paper]] (1): A 2017 NDSS paper is a paper that built a cache covert channel between two Amazon EC2 VMs fast enough to carry SSH.
 - [[Entities/Paper/2026-agent-drift-paper|2026 Agent Drift paper]] (1): A paper that names three drift modes: coordination drift, semantic drift, and behavioral drift.
 - [[Entities/Paper/green-exit-code-is-not-evidence-that-the-work-happened|A green exit code is not evidence that the work happened]] (1)
 - [[Entities/Paper/survey-on-large-language-model-based-autonomous-agents|A Survey on Large Language Model based Autonomous Agents]] (1)
 - [[Entities/Paper/token-is-not-a-unit-of-work|A token is not a unit of work]] (1)
+- [[Entities/Paper/agent-sandbox-egress-control-outbound-allow-listing|Agent Sandbox Egress Control & Outbound Allow-Listing]] (1)
+- [[Entities/Paper/agent-that-matters|Agent That Matters]] (1)
 - [[Entities/Paper/agentic-coding-is-a-trap|Agentic Coding is a Trap]] (1): Lars Faye's paper argues that skills can atrophy and dissipate within months, citing a 47% drop-off in debugging skills, and that replacing direct code work with review truncates juniors' learning.
 - [[Entities/Paper/agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever|Agentic RAG Needs a Search Budget: Stop Letting Retrieval Loop Forever]] (1)
 - [[Entities/Paper/agentv-rl|AgentV-RL]] (1): AgentV-RL is a paper that reframes reward modeling as a multi-turn, tool-augmented deliberative process, pairing a forward agent with a backward agent and distilling that bidirectional behavior into a single model.
@@ -31,9 +34,11 @@ title: "Paper entities"
 - [[Entities/Paper/future-agi-guide|Future AGI guide]] (1): Future AGI guide is a guide that supplies a cadence for LLM judges: monthly calibration over a human gold-set, Cohen's kappa tracked against a 0.6 bar, and quarterly refresh of the stalest entries.
 - [[Entities/Paper/gao-et-al.|Gao et al. (2022)]] (1): Gao et al.
 - [[Entities/Paper/gauge|GAUGE]] (1)
+- [[Entities/Paper/google-s-site-reliability-engineering-book|Google's Site Reliability Engineering book]] (1)
 - [[Entities/Paper/grounding-note|Grounding note]] (1): A grounding note is a paper describing per-failure-mode scoring that shows what broke after a response is generated.
 - [[Entities/Paper/how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates|How Asana built a custom LLM evaluation framework for AI Teammates]] (1): A paper about how Asana built a custom LLM evaluation framework for AI Teammates.
 - [[Entities/Paper/how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic-coding-tasks|How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks]] (1)
+- [[Entities/Paper/llm-evaluation-step-by-step-guide|llm-evaluation-step-by-step-guide]] (1)
 - [[Entities/Paper/mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk|Mastering RAG: 8 Failure Modes to Evaluate Before Going to Production \| Splunk]] (1)
 - [[Entities/Paper/metr-and-redwood-investigation|METR and Redwood investigation]] (1)
 - [[Entities/Paper/metr-trial|METR trial]] (1)
@@ -54,7 +59,6 @@ title: "Paper entities"
 - [[Entities/Paper/safeconflict-bias|SafeConflict-Bias]] (1): SafeConflict-Bias is a paper showing that once the transcript is visible, an arbiter weights social cues instead of conflicting evidence.
 - [[Entities/Paper/security-cheat-sheet|Security cheat sheet]] (1): Security cheat sheet is a paper that lists provenance, delimiter, per-chunk access control, and fail-closed controls that stop attacks before poisoned content reaches the model.
 - [[Entities/Paper/sentinelagent|SentinelAgent]] (1): SentinelAgent is a paper that models execution as a dynamic interaction graph, with agents and tools as nodes and typed, timestamped edges for messages and invocations, labels nodes and edges with behavioral status at runtime, and makes coordination auditable by surfacing drift as anomalous subgraphs.
-- [[Entities/Paper/software-agent|Software agent]] (1): A Wikipedia entry that frames the organizational and cultural effects of agents, noting they can raise work contentment and self-controlled work while also carrying trust affliction, skills erosion, privacy attrition, and social detachment.
 - [[Entities/Paper/sondera|Sondera]] (1)
 - [[Entities/Paper/soumik|Soumik]] (1)
 - [[Entities/Paper/traverse|Traverse]] (1): Traverse is a paper that shows why the gap between pass^k and end-state scoring and where a run actually went wrong matters at long horizons.

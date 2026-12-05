@@ -2,7 +2,7 @@
 title: "regression evals"
 ---
 
-Regression evals are checks that ask whether an agent still works, run at near-100% pass rates to catch backsliding.
+Regression evals check whether an agent still works; they run at a near-100% pass rate to catch backsliding, complementing capability evals.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

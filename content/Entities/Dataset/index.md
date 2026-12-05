@@ -4,28 +4,32 @@ title: "Dataset entities"
 
 103 Dataset entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
-- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (9): SWE-Bench Verified is a benchmark used to measure agent pass rates on software-engineering tasks.
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (10): SWE-Bench Verified is a benchmark used to measure agent pass rates on software-engineering tasks.
 - [[Entities/Dataset/hotpotqa|HotpotQA]] (6): HotpotQA is a multi-hop question-answering dataset used to evaluate retrieval, verification, and reasoning systems.
+- [[Entities/Dataset/terminal-bench|Terminal-Bench]] (4): Terminal-Bench is a benchmark used to measure agent pass rates and long-horizon agent performance.
 - [[Entities/Dataset/terminal-bench-2.0|Terminal-Bench 2.0]] (4): Terminal-Bench 2.0 is a benchmark of terminal-based tasks used to measure agent success and pass rates.
+- [[Entities/Dataset/calibration-set|calibration set]] (3): A calibration set is a frozen, versioned set kept stable for judge validation and release gating.
 - [[Entities/Dataset/gsm8k|GSM8K]] (3): GSM8K is a dataset or benchmark used to score model accuracy on arithmetic reasoning.
-- [[Entities/Dataset/terminal-bench|Terminal-Bench]] (3): Terminal-Bench is a benchmark used to measure agent pass rates and long-horizon agent performance.
 - [[Entities/Dataset/2wikimultihopqa|2WikiMultiHopQA]] (2): 2WikiMultiHopQA is a multi-hop question-answering dataset used to evaluate entailment and retrieval on multi-hop questions.
 - [[Entities/Dataset/alfworld|ALFWorld]] (2): ALFWorld is a dataset/benchmark for interactive decision-making, used to compare language-model agents and to test whether gains transfer beyond training success.
+- [[Entities/Dataset/appworld|AppWorld]] (2): AppWorld is a dataset used to measure whether agents interact with injected gold solutions; in it, 97.54 percent of runs see documentation stating that a command returns the complete solution while fewer than one percent call it.
 - [[Entities/Dataset/bird|BIRD]] (2): BIRD is an execution-grounded benchmark used to measure mean execution accuracy, where TTHE reaches 48.7% versus 12.7% for the fixed baseline.
-- [[Entities/Dataset/browsecomp-plus|BrowseComp-Plus]] (2)
-- [[Entities/Dataset/calibration-set|calibration set]] (2): A calibration set is a frozen, versioned set kept stable for judge validation and release gating.
+- [[Entities/Dataset/browsecomp-plus|BrowseComp-Plus]] (2): BrowseComp-Plus is a benchmark used to measure model performance, with improvements reported as percentage gains over baselines.
 - [[Entities/Dataset/claw-swe-bench|Claw-SWE-Bench]] (2): Claw-SWE-Bench is a coding-agent benchmark whose cleanup lowers Pass@1 for every model tested, showing inflated scores can be answer retrieval rather than coding ability.
 - [[Entities/Dataset/code-contest|Code Contest]] (2): Code Contest is a benchmark used to compare generation and search strategies, including AB-MCTS against repeated sampling and standard MCTS.
 - [[Entities/Dataset/deepsearchqa|DeepSearchQA]] (2)
 - [[Entities/Dataset/deepswe|DeepSWE]] (2)
 - [[Entities/Dataset/exploitgym|ExploitGym]] (2): ExploitGym is a cybersecurity benchmark of tasks used to evaluate agents, with transcript audits run to rule out reward hacking.
 - [[Entities/Dataset/game-of-24|Game of 24]] (2): Game of 24 is a reasoning benchmark used to measure gains from chain-of-thought, tree-of-thought and multi-path reasoning.
+- [[Entities/Dataset/golden-dataset|Golden dataset]] (2): A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, versioned in Git and run before every deploy.
 - [[Entities/Dataset/harnessopt-bench|HarnessOpt-Bench]] (2): HarnessOpt-Bench is a benchmark for harness optimization that separates development feedback for diagnosis, validation feedback for selection and an inaccessible held-out test partition, with optimizer budget measured in case passes.
+- [[Entities/Dataset/humaneval|HumanEval]] (2): HumanEval is a benchmark used to evaluate MetaGPT.
+- [[Entities/Dataset/mbpp|MBPP]] (2)
 - [[Entities/Dataset/mle-bench|MLE-Bench]] (2): MLE-Bench is a benchmark used to compare generation-budget strategies; AB-MCTS beats repeated sampling and standard MCTS on it past 2^6 generation budgets.
 - [[Entities/Dataset/musique|MuSiQue]] (2): MuSiQue is a dataset used to evaluate chain readouts and decomposition-conditioned verification; trained readouts on it are edit-dominated, and its gold decomposition lifts later-hop entailment.
 - [[Entities/Dataset/swe-bench-pro-v2|SWE-Bench Pro V2]] (2): SWE-Bench Pro V2 is a benchmark of certification tasks used to test whether harness gains survive protocol changes such as issue formatting and tool-output field order.
 - [[Entities/Dataset/syn-ledger|Syn-Ledger]] (2): Syn-Ledger is a benchmark used to test whether harness gains survive neutralization and removal of known shortcuts.
-- [[Entities/Dataset/145-task-agent-benchmark|145-task agent benchmark]] (1)
+- [[Entities/Dataset/145-task-agent-benchmark|145-task agent benchmark]] (1): A 145-task agent benchmark used to compare routing configurations, where routing cuts cost roughly 74% but quality floats six points downward.
 - [[Entities/Dataset/145-task-routing-benchmark|145-task routing benchmark]] (1): The 145-task routing benchmark is a benchmark of 145 routing tasks used to compare frontier-only, routed, and efficient-model configurations by cost and accuracy.
 - [[Entities/Dataset/200-question-held-out-pass|200-question held-out pass]] (1): A 200-question held-out evaluation pass that runs the full candidate end-to-end and is scored by an LLM-as-judge to gate on aggregate regression, loss to the production baseline, or a per-question threshold breach.
 - [[Entities/Dataset/2026-reward-hacking-benchmark|2026 Reward Hacking Benchmark]] (1): The 2026 Reward Hacking Benchmark puts a number on shortcut exposure, reporting exploit rates from 0% to 13.9% across 13 models and conditions.
@@ -33,7 +37,6 @@ title: "Dataset entities"
 - [[Entities/Dataset/agentleak|AgentLeak]] (1)
 - [[Entities/Dataset/ambigdocs|AmbigDocs]] (1)
 - [[Entities/Dataset/annotated-trajectories|annotated trajectories]] (1): Annotated trajectories are labeled agent trajectories used to study failure as a process with an onset, an evolution, and a point of unrecoverability.
-- [[Entities/Dataset/appworld|AppWorld]] (1): AppWorld is a dataset used to measure whether agents interact with injected gold solutions; in it, 97.54 percent of runs see documentation stating that a command returns the complete solution while fewer than one percent call it.
 - [[Entities/Dataset/areal-boba-106k|AReaL-boba-106k]] (1): AReaL-boba-106k is a dataset of questions used to sample k=8 solutions for filtering and training.
 - [[Entities/Dataset/behavioral-suite|behavioral suite]] (1)
 - [[Entities/Dataset/browsecomp|BrowseComp]] (1): BrowseComp is a benchmark on which accuracy scores are reported.
@@ -54,13 +57,11 @@ title: "Dataset entities"
 - [[Entities/Dataset/fever|Fever]] (1)
 - [[Entities/Dataset/fixed-dataset|fixed dataset]] (1): A fixed dataset is the dataset on which offline evaluation runs an app before it ships.
 - [[Entities/Dataset/gaokao2023|Gaokao2023]] (1): Gaokao2023 is a dataset used to measure model performance.
-- [[Entities/Dataset/golden-dataset|Golden dataset]] (1): A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, versioned in Git and run before every deploy.
 - [[Entities/Dataset/gpqa-diamond|GPQA-Diamond]] (1): GPQA-Diamond is a benchmark whose accuracy is used to gauge route-level behavior.
 - [[Entities/Dataset/halubench|HaluBench]] (1): HaluBench is a natural hallucination detection benchmark.
 - [[Entities/Dataset/held-out-human-preference-panel|held-out human-preference panel]] (1): A held-out human-preference panel is a quarterly-refreshed set used to re-check an audit floor.
 - [[Entities/Dataset/human-gold-set|human gold-set]] (1): A human gold-set is a 200-to-500-trace set used for monthly calibration runs, with Cohen's kappa tracked against a 0.6 bar.
 - [[Entities/Dataset/human-labeled-first-mistake-annotations|human-labeled first-mistake annotations]] (1): Human-labeled first-mistake annotations are human-labeled annotations of the first mistake, used to train a small verifier.
-- [[Entities/Dataset/humaneval|HumanEval]] (1): HumanEval is a benchmark used to evaluate MetaGPT.
 - [[Entities/Dataset/hybrid-sensitive-subset|hybrid-sensitive subset]] (1): The hybrid-sensitive subset is a set of queries where BM25 and dense rankings actually differ.
 - [[Entities/Dataset/jitvul|JitVul]] (1): JitVul is a pairwise vulnerability benchmark that measures pairwise accuracy, the ability to tell a vulnerable function apart from its patched benign version.
 - [[Entities/Dataset/judgebench|JudgeBench]] (1): JudgeBench is a benchmark that discriminates across judges via kappa, spreading the cohort over 60.4 pp of kappa.
@@ -72,7 +73,6 @@ title: "Dataset entities"
 - [[Entities/Dataset/logical-contradiction|Logical Contradiction]] (1): Logical Contradiction is a category of adversarial records in the Epi-Scale synthetic stress test, where CDD scores 83.2% versus 75.4% for Standard RAG.
 - [[Entities/Dataset/make-me-say|Make Me Say]] (1)
 - [[Entities/Dataset/math500|MATH500]] (1): MATH500 is a dataset used to measure verifier performance.
-- [[Entities/Dataset/mbpp|MBPP]] (1)
 - [[Entities/Dataset/met-traces|MET traces]] (1)
 - [[Entities/Dataset/ms-marco|MS-MARCO]] (1): MS-MARCO is a dataset used to measure average attack success rate for poisoned-document attacks.
 - [[Entities/Dataset/mt-bench|MT-Bench]] (1)

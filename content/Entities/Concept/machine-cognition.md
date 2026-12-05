@@ -2,6 +2,8 @@
 title: "machine cognition"
 ---
 
+Machine cognition is the capacity budgeted across three pools: routine capacity, exception capacity and learning capacity.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

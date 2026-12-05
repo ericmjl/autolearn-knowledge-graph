@@ -27,3 +27,16 @@ Measure token growth per agent, chart where latency inflects, wire async summari
 ## What this builds on
 
 - [[long-horizon-context-keep-raw-material-addressable-and-defer-compression|Long-horizon context: keep raw material addressable and defer compression]]
+
+## Entities mentioned
+
+- [[Entities/Concept/deferred-compression|Deferred compression]] (Concept)
+- [[Entities/Concept/hybrid-store|Hybrid store]] (Concept)
+- [[Entities/Concept/raw-history|Raw history]] (Concept)
+- [[Entities/Concept/raw-log|Raw log]] (Concept)
+- [[Entities/Concept/semantic-summary|Semantic summary]] (Concept)
+- [[Entities/Method/background-summarizer|Background summarizer]] (Method)
+- [[Entities/Method/semantic-summarization|Semantic summarization]] (Method)
+- [[Entities/Method/shadow-mode-summaries|Shadow-mode summaries]] (Method)
+- [[Entities/Method/sliding-window-truncation|Sliding-window truncation]] (Method)
+- [[Entities/Tool/vector-store|Vector store]] (Tool)

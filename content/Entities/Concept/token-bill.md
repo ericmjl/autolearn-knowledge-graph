@@ -2,6 +2,8 @@
 title: "token bill"
 ---
 
+The token bill is the reporting of token spend; cost per accepted unit of work is the number that should replace it.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "evaluation set"
 ---
 
+An evaluation set is the set used to decide whether an output is accepted for its task class.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

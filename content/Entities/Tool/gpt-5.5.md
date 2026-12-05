@@ -2,7 +2,7 @@
 title: "GPT-5.5"
 ---
 
-GPT-5.5 is a model used in evaluations and as an auditor, with harness changes improving its benchmark scores.
+GPT-5.5 is a frontier model used in audits and benchmarks; it rarely invokes context management and makes near-zero calls to manage_context and query_memory.
 
 **Type:** Tool  
 **Mentioned in:** 3 notes

@@ -2,6 +2,8 @@
 title: "teacher-guided dual-constraint pipeline"
 ---
 
+A teacher-guided dual-constraint pipeline is a method that trains a student model to know when to compress context and when to refrain.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -5,11 +5,12 @@ title: "interaction"
 An interaction is the level verification must watch, rather than the outcome, when agents report success.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/benchmarks-miss-interaction-level-misalignment-behind-false-success-claims|Benchmarks miss interaction-level misalignment behind false success claims]] — "the new data shows verification must watch the interaction, not the outcome"
+- [[Source Notes/notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity|Notes on: Agents Explore but Agents Ignore: LLMs Lack Environmental Curiosity]] — "interaction (the agent reads or executes it)"
 
 ## Relations
 

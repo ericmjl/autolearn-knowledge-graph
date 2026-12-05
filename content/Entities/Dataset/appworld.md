@@ -5,14 +5,17 @@ title: "AppWorld"
 AppWorld is a dataset used to measure whether agents interact with injected gold solutions; in it, 97.54 percent of runs see documentation stating that a command returns the complete solution while fewer than one percent call it.
 
 **Type:** Dataset  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/agents-discover-solutions-but-rarely-act-on-them|Agents discover solutions but rarely act on them]] — "in AppWorld the gap is stark: 97.54 percent of runs see documentation stating that a command "returns the complete solution to this task" while fewer than one percent call it."
+- [[Source Notes/notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity|Notes on: Agents Explore but Agents Ignore: LLMs Lack Environmental Curiosity]] — "The discovery-interaction gap is starkest in AppWorld."
 
 ## Relations
 
-No verified relations yet.
+- measured by [[Entities/Metric/discovery|discovery]] — "On AppWorld, discovery exceeds 90% but interaction@1 never surpasses 6.3%." ([[Source Notes/notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity|Notes on: Agents Explore but Agents Ignore: LLMs Lack Environmental Curiosity]])
+- measured by [[Entities/Metric/interaction-1|interaction@1]] — "On AppWorld, discovery exceeds 90% but interaction@1 never surpasses 6.3%." ([[Source Notes/notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity|Notes on: Agents Explore but Agents Ignore: LLMs Lack Environmental Curiosity]])
+- used to evaluate [[Entities/Tool/gpt-oss-120b|gpt-oss-120B]] — "The discovery-interaction gap is starkest in AppWorld. In 97.54% of attempts, gpt-oss-120b sees documentation stating that a command "returns the complete solution to this task", yet calls the solution API only 0.53% of the time." ([[Source Notes/notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity|Notes on: Agents Explore but Agents Ignore: LLMs Lack Environmental Curiosity]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

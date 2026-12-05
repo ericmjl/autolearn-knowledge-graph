@@ -2,18 +2,20 @@
 title: "Person entities"
 ---
 
-15 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
+17 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
+- [[Entities/Person/addy-osmani|Addy Osmani]] (3)
 - [[Entities/Person/karpathy|Karpathy]] (3)
-- [[Entities/Person/addy-osmani|Addy Osmani]] (2)
+- [[Entities/Person/lars-faye|Lars Faye]] (3): Lars Faye is a person whose essay argues that agentic coding can make skills atrophy within months and shift priorities away from understanding toward raw speed.
 - [[Entities/Person/faye|Faye]] (2)
 - [[Entities/Person/igor-yakushev|Igor Yakushev]] (2)
-- [[Entities/Person/lars-faye|Lars Faye]] (2): Lars Faye is a person whose essay argues that agentic coding can make skills atrophy within months and shift priorities away from understanding toward raw speed.
 - [[Entities/Person/andrej-karpathy|Andrej Karpathy]] (1)
 - [[Entities/Person/chase-w-hughes|Chase W Hughes]] (1)
 - [[Entities/Person/hamel-husain|Hamel Husain]] (1)
 - [[Entities/Person/husain|Husain]] (1): Husain is a person associated with three levels of evaluation, unit tests, model/human eval, and A/B testing, kept as separate calls.
 - [[Entities/Person/jason-lemkin|Jason Lemkin]] (1)
+- [[Entities/Person/len-p.-van-der-hof|Len P. van der Hof]] (1)
+- [[Entities/Person/maya|Maya]] (1)
 - [[Entities/Person/osmani|Osmani]] (1)
 - [[Entities/Person/simon-willison|Simon Willison]] (1)
 - [[Entities/Person/tian-pan|Tian Pan]] (1)

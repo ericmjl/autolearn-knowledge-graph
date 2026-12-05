@@ -25,3 +25,18 @@ According to the article, agentic LLM systems are fundamentally vulnerable becau
 - **Containers are the broadly applicable sandbox, but are not a panacea.** Run the LLM application inside a container to isolate it from host resources, mount only the source code it needs, and firewall the container with an allow-list of domains; however, loading a project that contains credentials and browses untrusted sites inside the container still leaves the agent vulnerable to leaking those credentials.
 - **Split tasks so each sub-task blocks at least one trifecta factor.** Run a multi-stage research flow: identify the problem and craft a research-plan.md, read and check the plan, run the plan in a fresh session with access only to web searches and no sensitive permissions, read research-results.md, then return to the codebase to fix; each stage should carry only the privilege needed, per the principle of least privilege.
 - **Humans must review every stage of LLM output.** Run LLMs in small interactive steps with careful controls over tool use and watch every step and output, or run long tasks in tightly controlled environments and review the output carefully, checking for spurious commands, doctored content, and AI slop; the developer remains responsible for the code regardless of the tooling.
+
+## Entities mentioned
+
+- [[Entities/Concept/allowlist|allowlist]] (Concept)
+- [[Entities/Concept/environment-variables|environment variables]] (Concept)
+- [[Entities/Concept/external-communication|external communication]] (Concept)
+- [[Entities/Concept/lethal-trifecta|lethal trifecta]] (Concept)
+- [[Entities/Concept/principle-of-least-privilege|principle of least privilege]] (Concept)
+- [[Entities/Concept/sensitive-data|sensitive data]] (Concept)
+- [[Entities/Concept/untrusted-content|untrusted content]] (Concept)
+- [[Entities/Method/multi-stage-research-flow|multi-stage research flow]] (Method)
+- [[Entities/Tool/container|container]] (Tool)
+- [[Entities/Tool/llm-powered-browsers|LLM-powered browsers]] (Tool)
+- [[Entities/Tool/playwright-mcp-server|Playwright MCP server]] (Tool)
+- [[Entities/Tool/secrets-cli|secrets CLI]] (Tool)

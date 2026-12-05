@@ -2,7 +2,7 @@
 title: "ACM-Post-Trained"
 ---
 
-ACM-Post-Trained is a post-training method that teaches a model when to compress context and when to refrain, improving a 9B model over ReAct.
+ACM-Post-Trained is a post-training method for agentic context management that teaches a model when to compress context and when to refrain, improving reliability and reducing peak token usage.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

@@ -5,12 +5,13 @@ title: "Lars Faye"
 Lars Faye is a person whose essay argues that agentic coding can make skills atrophy within months and shift priorities away from understanding toward raw speed.
 
 **Type:** Person  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/agent-overuse-erodes-debugging-skills-and-compounds-organizational-risks|Agent Overuse Erodes Debugging Skills and Compounds Organizational Risks]] — "Lars Faye's "Agentic Coding is a Trap" argues that skills can atrophy and dissipate within months"
 - [[Evergreen Notes/agentic-coding-expands-what-s-buildable-but-atrophies-skills|Agentic coding expands what's buildable but atrophies skills]] — "Lars Faye's essay reports skills dissipating within months"
+- [[Source Notes/notes-on-agentic-coding-is-a-trap-lars-faye|Notes on: Agentic Coding is a Trap (Lars Faye)]] — "Notes on: Agentic Coding is a Trap (Lars Faye)"
 
 ## Relations
 

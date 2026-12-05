@@ -6,12 +6,13 @@ A Wilson interval is a confidence-interval method that stays inside [0, 1] and i
 
 **Type:** Method  
 **Also called:** Wilson intervals  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/judge-calibration-sets-must-be-sized-by-the-rarest-class-not-a-round-number|Judge calibration sets must be sized by the rarest class, not a round number]] — "a Wilson interval stays inside [0, 1]"
 - [[Evergreen Notes/local-calibration-not-headline-accuracy-gates-sentence-level-grounding-judges|Local calibration, not headline accuracy, gates sentence-level grounding judges]] — "A 0.75-accuracy LLM detector is an instrument only after it clears Wilson intervals"
+- [[Source Notes/notes-on-ai-agent-evaluations-task-suites-and-pass-criteria|Notes on: AI Agent Evaluations: Task Suites and Pass Criteria]] — "40 passes out of 50 tasks gives a 95% Wilson interval of roughly 67% to 89%."
 
 ## Relations
 

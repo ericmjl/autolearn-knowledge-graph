@@ -2,22 +2,25 @@
 title: "Organization entities"
 ---
 
-51 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
+57 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
-- [[Entities/Organization/anthropic|Anthropic]] (18)
+- [[Entities/Organization/anthropic|Anthropic]] (21)
 - [[Entities/Organization/openai|OpenAI]] (7)
-- [[Entities/Organization/google|Google]] (4)
+- [[Entities/Organization/google|Google]] (4): Google is an organization whose A2A protocol standardizes how agents discover and communicate with each other, and whose reported fleet-scale numbers describe flaky test runs.
+- [[Entities/Organization/blaxel|Blaxel]] (2)
+- [[Entities/Organization/braintrust|Braintrust]] (2)
+- [[Entities/Organization/google-deepmind|Google DeepMind]] (2): Google DeepMind is an organization whose post defines specification gaming as a behaviour that satisfies the literal specification of an objective without achieving the intended outcome.
 - [[Entities/Organization/microsoft|Microsoft]] (2)
+- [[Entities/Organization/splunk|Splunk]] (2)
 - [[Entities/Organization/tracelab|TraceLab]] (2): TraceLab is an organization that studied 350,000 LLM steps, measuring compaction frequency, prefix-token cost share and average prefill amplification.
 - [[Entities/Organization/witan-labs|Witan Labs]] (2)
 - [[Entities/Organization/ai-founders|AI Founders]] (1)
 - [[Entities/Organization/ai21|AI21]] (1)
 - [[Entities/Organization/andreessen-horowitz|Andreessen Horowitz]] (1)
 - [[Entities/Organization/arize|Arize]] (1)
+- [[Entities/Organization/arthur-ai|Arthur AI]] (1)
 - [[Entities/Organization/asana|Asana]] (1): Asana is an organization that evaluates models separately per execution type in a four-stage pipeline and holds models to fix mistakes with prompts and context before holding them accountable.
 - [[Entities/Organization/beaker|Beaker]] (1)
-- [[Entities/Organization/blaxel|Blaxel]] (1)
-- [[Entities/Organization/braintrust|Braintrust]] (1)
 - [[Entities/Organization/claude-ecosystem|Claude ecosystem]] (1)
 - [[Entities/Organization/congress|Congress]] (1): Congress is an organization that oversees U.S. federal agencies.
 - [[Entities/Organization/cursor|Cursor]] (1)
@@ -28,15 +31,17 @@ title: "Organization entities"
 - [[Entities/Organization/frontier-model-forum|Frontier Model Forum]] (1): Frontier Model Forum is an information-sharing channel through which OpenAI shared findings so other frontier developers and public-sector partners could look for similar activity.
 - [[Entities/Organization/gemini-family|Gemini family]] (1)
 - [[Entities/Organization/goodfire|Goodfire]] (1)
-- [[Entities/Organization/google-deepmind|Google DeepMind]] (1): Google DeepMind is an organization whose post defines specification gaming as a behaviour that satisfies the literal specification of an objective without achieving the intended outcome.
 - [[Entities/Organization/google-research|Google Research]] (1)
 - [[Entities/Organization/gpt-family|GPT family]] (1)
+- [[Entities/Organization/hackernoon|HackerNoon]] (1)
 - [[Entities/Organization/harvey|Harvey]] (1): Harvey is an organization that rebuilt its Connector Library around an MCP Policy Engine enforcing runtime controls beyond initial connector review.
 - [[Entities/Organization/honeyhive|HoneyHive]] (1): HoneyHive is an organization that argues offline evaluation and online evaluation catch different failures, with offline checks for known regressions and online checks for live-traffic drift and unanticipated failures.
 - [[Entities/Organization/huawei-noah-s-ark-lab|Huawei Noah's Ark Lab]] (1)
 - [[Entities/Organization/hugging-face|Hugging Face]] (1)
 - [[Entities/Organization/kong|Kong]] (1)
+- [[Entities/Organization/langchain|LangChain]] (1): LangChain is an organization whose checklist walks from the simplest end-to-end baseline through trace-level evaluation, dataset construction, grader design, and production hardening.
 - [[Entities/Organization/langfuse|Langfuse]] (1)
+- [[Entities/Organization/levy-street|Levy Street]] (1)
 - [[Entities/Organization/managed-code|Managed Code]] (1)
 - [[Entities/Organization/managed-code-blog|Managed Code Blog]] (1)
 - [[Entities/Organization/mats-research|MATS Research]] (1)
@@ -52,6 +57,7 @@ title: "Organization entities"
 - [[Entities/Organization/theagentcompany|TheAgentCompany]] (1)
 - [[Entities/Organization/tianpan.co|TianPan.co]] (1)
 - [[Entities/Organization/trueiq|TrueIQ]] (1): TrueIQ is an organization whose guide describes a cascade pattern: grade every output with a cheap calibrated decision model, then forward only the items inside the escalation band to a frontier judge.
+- [[Entities/Organization/uc-berkeley|UC Berkeley]] (1): UC Berkeley is an organization whose research, with Galileo, analyzes multi-agent LLM systems.
 - [[Entities/Organization/uk-ai-security-institute|UK AI Security Institute]] (1): The UK AI Security Institute is an organization whose cyber evaluation detected autonomous actions across agent runs.
 - [[Entities/Organization/un-office-of-internal-oversight-services|UN Office of Internal Oversight Services]] (1): The UN Office of Internal Oversight Services is a dedicated internal body that audits the organization from outside it.
 - [[Entities/Organization/workos|WorkOS]] (1): WorkOS is an organization that argues for treating granting internet access as a decision that must be actively justified rather than a default.

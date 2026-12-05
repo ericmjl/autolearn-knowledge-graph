@@ -25,3 +25,18 @@ According to the article, for sandboxes running untrusted or AI-generated agent 
 - **Egress controls map to compliance frameworks.** SOC 2 asks for network controls and monitoring; HIPAA raises the bar for protected health data; CSA questionnaires document network restrictions; NIST SP 800-53 names SC-7(10) for preventing exfiltration and SI-4(4) for monitoring inbound and outbound traffic.
 - **Proxy routing adds latency that compounds across tool chains.** Istio benchmarks measured 3 milliseconds at the median and 20 milliseconds at P90 under higher concurrency; sequential tool calls make the cumulative cost material, so domain filtering is the lower-overhead option for non-credentialed endpoints.
 - **Undefined egress stalls deals at procurement.** Enterprise reviews ask what outbound connections the sandbox can make; undefined egress usually surfaces only when the infrastructure reaches the security review stage, and fixing it then is a stalled deal and a scramble to retrofit controls under deadline.
+
+## Entities mentioned
+
+- [[Entities/Concept/egress-patterns|egress patterns]] (Concept)
+- [[Entities/Concept/environment-variables|environment variables]] (Concept)
+- [[Entities/Concept/indirect-prompt-injection|Indirect prompt injection]] (Concept)
+- [[Entities/Method/domain-level-allow-lists|domain-level allow-lists]] (Method)
+- [[Entities/Method/managed-proxy|managed proxy]] (Method)
+- [[Entities/Method/managed-proxy-routes|managed-proxy routes]] (Method)
+- [[Entities/Method/proxy-routing|proxy routing]] (Method)
+- [[Entities/Method/static-egress-ips|static egress IPs]] (Method)
+- [[Entities/Metric/exfiltration-success-rates|exfiltration success rates]] (Metric)
+- [[Entities/Metric/latency|latency]] (Metric)
+- [[Entities/Paper/agent-sandbox-egress-control-outbound-allow-listing|Agent Sandbox Egress Control & Outbound Allow-Listing]] (Paper)
+- [[Entities/Organization/blaxel|Blaxel]] (Organization)

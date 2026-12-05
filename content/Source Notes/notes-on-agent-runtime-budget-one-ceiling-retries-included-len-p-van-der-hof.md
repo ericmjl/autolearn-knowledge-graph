@@ -24,3 +24,17 @@ Len P. van der Hof argues that an agent runtime budget must be one per-task ceil
 - **The worst case of the next call is knowable if output is capped before the call.** Cap output length on every call; the worst case of the next call is then the input you are about to send plus the output cap, and if what is left is less than that, stop.
 - **Retries belong in one layer, with randomized exponential backoff, and stop on unfamiliar errors.** Pick the agent loop or the client, not both, and set the other to zero; retry only safe error types a fixed number of times, with randomized exponential backoff, and end the run on an error you have not seen before.
 - **A reasonable first ceiling is about twice the cost of a measured clean run.** Review every task that hits it for the first few weeks, then adjust from what you see; log a retry counter per task and alert when calls per task rise while the number of incoming tasks stays flat.
+
+## Entities mentioned
+
+- [[Entities/Concept/agent-runtime-budget|agent runtime budget]] (Concept)
+- [[Entities/Concept/maxturnsexceeded|MaxTurnsExceeded]] (Concept)
+- [[Entities/Concept/retry-rules|retry rules]] (Concept)
+- [[Entities/Method/randomized-exponential-backoff|randomized exponential backoff]] (Method)
+- [[Entities/Tool/anthropic-s-claude-agent-sdk|Anthropic's Claude Agent SDK]] (Tool)
+- [[Entities/Tool/anthropic-s-messages-api|Anthropic's Messages API]] (Tool)
+- [[Entities/Tool/openai-agents-sdk|OpenAI Agents SDK]] (Tool)
+- [[Entities/Tool/route-framework|ROUTE framework]] (Tool)
+- [[Entities/Metric/retry-counter|retry counter]] (Metric)
+- [[Entities/Paper/google-s-site-reliability-engineering-book|Google's Site Reliability Engineering book]] (Paper)
+- [[Entities/Person/len-p.-van-der-hof|Len P. van der Hof]] (Person)

@@ -25,7 +25,12 @@ The paper introduces agent drift, defined as progressive degradation of agent be
 
 ## Entities mentioned
 
+- [[Entities/Concept/behavior-drift|behavior drift]] (Concept)
 - [[Entities/Concept/coordination-drift|Coordination drift]] (Concept)
 - [[Entities/Concept/semantic-drift|semantic drift]] (Concept)
+- [[Entities/Method/adaptive-behavioral-anchoring|adaptive behavioral anchoring]] (Method)
+- [[Entities/Method/drift-aware-routing-protocols|drift-aware routing protocols]] (Method)
+- [[Entities/Method/episodic-memory-consolidation|episodic memory consolidation]] (Method)
 - [[Entities/Metric/agent-stability-index|Agent Stability Index]] (Metric)
+- [[Entities/Metric/task-completion-accuracy|task completion accuracy]] (Metric)
 - [[Entities/Paper/agent-drift|Agent Drift]] (Paper)

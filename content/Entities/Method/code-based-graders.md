@@ -2,7 +2,7 @@
 title: "code-based graders"
 ---
 
-Code-based graders are graders used for objective checks; the checklist defaults to them.
+Code-based graders are a grading technique used for objective checks, preferred over LLM-as-judge for those checks.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

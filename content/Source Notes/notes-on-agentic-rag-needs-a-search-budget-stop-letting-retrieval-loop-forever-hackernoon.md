@@ -25,3 +25,29 @@ According to the article, agentic RAG turns retrieval into an adaptive search po
 - **Redundant evidence must be penalized.** Track source lineage and independence, and reward only marginal coverage: a retrieval that supports a new claim, resolves a contradiction, improves authority, or increases freshness. If not, stop spending.
 - **Route retrieval by question shape.** Exact ID or clause routes to metadata/lexical search, semantic factual questions to vector RAG, entity neighborhoods to local graph search, corpus-wide themes to global graph search, and real-time user state to a direct API/tool. The agent may propose a route; the runtime applies budget and policy.
 - **The runtime owns the loop.** A bounded loop runs while budget remains: identify the highest-value evidence gap, choose one allowed retrieval action, execute within the remaining deadline, validate and add evidence, update claim coverage and contradictions, and stop with SUFFICIENT or an explicit incomplete reason.
+
+## Entities mentioned
+
+- [[Entities/Concept/adaptive-search-policy|adaptive search policy]] (Concept)
+- [[Entities/Concept/agentic-rag|Agentic RAG]] (Concept)
+- [[Entities/Concept/budget|budget]] (Concept)
+- [[Entities/Concept/child-branches|child branches]] (Concept)
+- [[Entities/Concept/claim-coverage|claim coverage]] (Concept)
+- [[Entities/Concept/evidence-gap|evidence gap]] (Concept)
+- [[Entities/Concept/evidence-ledger|Evidence ledger]] (Concept)
+- [[Entities/Concept/parent-budget|parent budget]] (Concept)
+- [[Entities/Concept/redundant-evidence|Redundant evidence]] (Concept)
+- [[Entities/Concept/retrieval-loop|Retrieval loop]] (Concept)
+- [[Entities/Concept/search-budget|Search budget]] (Concept)
+- [[Entities/Concept/search-policy|search policy]] (Concept)
+- [[Entities/Concept/stop-contract|stop contract]] (Concept)
+- [[Entities/Concept/stop-reasons|stop reasons]] (Concept)
+- [[Entities/Concept/sufficiency|sufficiency]] (Concept)
+- [[Entities/Concept/sufficient|SUFFICIENT]] (Concept)
+- [[Entities/Method/bounded-loop|bounded loop]] (Method)
+- [[Entities/Method/direct-api-tool|direct API/tool]] (Method)
+- [[Entities/Method/metadata-lexical-search|metadata/lexical search]] (Method)
+- [[Entities/Method/vector-rag|Vector RAG]] (Method)
+- [[Entities/Tool/model|model]] (Tool)
+- [[Entities/Tool/runtime|runtime]] (Tool)
+- [[Entities/Organization/hackernoon|HackerNoon]] (Organization)

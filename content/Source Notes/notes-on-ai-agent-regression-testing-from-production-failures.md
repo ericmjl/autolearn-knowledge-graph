@@ -25,3 +25,18 @@ Arthur AI argues that the highest-value regression test dataset for an AI agent 
 - **Keep evals binary and specific.** Score pass/fail, not a 1-to-10 range; each eval targets one concrete failure mode in a single sentence; anchor judges with examples; use deterministic checks for schema and tool-call verification and reserve LLM-as-a-judge for grounding and tone.
 - **Start narrow, cluster, and version the dataset.** Begin with 20 to 50 high-signal cases from the highest-impact incidents, cluster incoming failures (vector embeddings work well) and keep one or two representatives per cluster, and version the dataset like source code alongside prompt and model versions.
 - **Run experiments at the right level of isolation and gate on CI/CD.** Prompt experiments (fastest), RAG experiments, and full agent experiments keep the dataset and evals fixed while changing one variable; run the suite on every PR, and require that previously-fixed cases pass before promoting.
+
+## Entities mentioned
+
+- [[Entities/Concept/failure-taxonomy|failure taxonomy]] (Concept)
+- [[Entities/Concept/full-execution-trace|full execution trace]] (Concept)
+- [[Entities/Concept/production-failure|production failure]] (Concept)
+- [[Entities/Concept/synthetic-prompts|synthetic prompts]] (Concept)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/supervised-evals|supervised evals]] (Method)
+- [[Entities/Method/unsupervised-evals|unsupervised evals]] (Method)
+- [[Entities/Tool/ci-cd|CI/CD]] (Tool)
+- [[Entities/Tool/openinference|OpenInference]] (Tool)
+- [[Entities/Tool/otel-genai-conventions|OTEL GenAI conventions]] (Tool)
+- [[Entities/Dataset/golden-dataset|Golden dataset]] (Dataset)
+- [[Entities/Organization/arthur-ai|Arthur AI]] (Organization)

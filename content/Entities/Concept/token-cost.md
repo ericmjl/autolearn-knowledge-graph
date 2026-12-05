@@ -5,13 +5,14 @@ title: "token cost"
 Token cost is the token-spending expense of agentic workflows; it fluctuates and rises, and agents often underestimate it before execution.
 
 **Type:** Concept  
-**Also called:** token costs  
-**Mentioned in:** 2 notes
+**Also called:** Token costs, token costs  
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/agentic-workflows-trade-latency-and-cost-for-performance|Agentic workflows trade latency and cost for performance]] — "token costs fluctuate and rise while employee costs stay fixed"
 - [[Evergreen Notes/agents-underestimate-their-own-token-cost-before-execution|Agents underestimate their own token cost before execution]] — "Agents systematically underestimate their own token cost before execution"
+- [[Source Notes/notes-on-agentic-coding-is-a-trap-lars-faye|Notes on: Agentic Coding is a Trap (Lars Faye)]] — "token costs fluctuate and rise while employee costs stay fixed."
 
 ## Relations
 

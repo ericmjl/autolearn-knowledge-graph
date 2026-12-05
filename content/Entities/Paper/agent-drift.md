@@ -2,7 +2,7 @@
 title: "Agent Drift"
 ---
 
-Agent Drift is a paper that defines drift as progressive degradation of behavior, decision quality, and inter-agent coherence, with semantic, coordination, and behavioral manifestations, and proposes the Agent Stability Index.
+Agent Drift is a paper that defines agent drift as progressive degradation of agent behavior, decision quality, and inter-agent coherence over extended interactions, and proposes the Agent Stability Index and mitigations.
 
 **Type:** Paper  
 **Mentioned in:** 2 notes

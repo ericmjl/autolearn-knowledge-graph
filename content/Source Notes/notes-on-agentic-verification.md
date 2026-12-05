@@ -24,3 +24,21 @@ Addy Osmani argues that the bottleneck for LLM agents has moved from writing cod
 - **Property-based tests reverse the premise of example-based tests.** The agent makes up its own test examples that succeed based on its own internal logic; properties force it to deal with any input generated. Tools include fast-check for JS/TS, Hypothesis for Python, and proptest for Rust.
 - **Differential testing uses the old system as the oracle.** Run old and new systems side by side with the same randomly generated inputs and replay sample live traffic; mismatches are bugs or documented breaking changes.
 - **Slow or flaky tests teach the agent the wrong lesson.** If the tests are slow or unstable, the agent will learn that sometimes just restarting the test is better than trying to fix the problem; for the core loop, subsecond is great, and flakiness should be isolated and removed immediately.
+
+## Entities mentioned
+
+- [[Entities/Concept/agentic-verification|Agentic Verification]] (Concept)
+- [[Entities/Concept/code-writing|code-writing]] (Concept)
+- [[Entities/Concept/human-dominated-feedback-loops|human-dominated feedback loops]] (Concept)
+- [[Entities/Concept/self-verifying-agents|self-verifying agents]] (Concept)
+- [[Entities/Concept/slightly-better-model|slightly better model]] (Concept)
+- [[Entities/Concept/spectrum-of-tests|spectrum of tests]] (Concept)
+- [[Entities/Concept/tests|Tests]] (Concept)
+- [[Entities/Concept/verification|verification]] (Concept)
+- [[Entities/Method/differential-tests|differential tests]] (Method)
+- [[Entities/Method/e2e-tests|E2E tests]] (Method)
+- [[Entities/Method/example-based-tests|example-based tests]] (Method)
+- [[Entities/Method/fast-deterministic-loops|fast, deterministic loops]] (Method)
+- [[Entities/Method/property-based-tests|property-based tests]] (Method)
+- [[Entities/Tool/llm|LLM]] (Tool)
+- [[Entities/Person/addy-osmani|Addy Osmani]] (Person)

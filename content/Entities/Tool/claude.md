@@ -3,11 +3,12 @@ title: "Claude"
 ---
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/agentic-workflows-trade-latency-and-cost-for-performance|Agentic workflows trade latency and cost for performance]] — "teams have stalled during Claude outages"
+- [[Source Notes/notes-on-agentic-coding-is-a-trap-lars-faye|Notes on: Agentic Coding is a Trap (Lars Faye)]] — "Teams have stalled during Claude outages"
 
 ## Relations
 

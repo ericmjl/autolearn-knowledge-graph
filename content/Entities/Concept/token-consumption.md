@@ -2,6 +2,8 @@
 title: "token consumption"
 ---
 
+Token consumption is an input, not an output.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

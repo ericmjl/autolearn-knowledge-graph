@@ -25,3 +25,15 @@ According to the article, production LLM behavior should be treated as a continu
 - **Alert thresholds are a two-standard-deviation rule and a 0.05 agreement drop.** Alert when the dimension moves by more than two standard deviations from the trailing 8-week mean, or when calibration agreement drops by more than 0.05.
 - **Calibration sets refresh on model, rubric, and monthly changes.** Refresh calibration whenever the underlying judge model changes, whenever the rubric changes, and on a fixed cadence (monthly is common). Calibration is a continuous maintenance cost.
 - **A concrete recalibration event relabels a fraction of the set.** In the example, a tone judge's agreement decayed from 0.61 to 0.52 after an upstream judge-model update; the team pulled the calibration set, relabeled 40 examples under the current rubric, and reran; agreement returned to 0.66.
+
+## Entities mentioned
+
+- [[Entities/Concept/calibration-drift|Calibration drift]] (Concept)
+- [[Entities/Concept/deterministic-checks|deterministic checks]] (Concept)
+- [[Entities/Concept/drift|drift]] (Concept)
+- [[Entities/Concept/judge|judge]] (Concept)
+- [[Entities/Concept/schema-validation|schema validation]] (Concept)
+- [[Entities/Concept/versioned-tuple|versioned tuple]] (Concept)
+- [[Entities/Method/recalibration|recalibration]] (Method)
+- [[Entities/Dataset/calibration-set|calibration set]] (Dataset)
+- [[Entities/Metric/rank-correlation|rank correlation]] (Metric)

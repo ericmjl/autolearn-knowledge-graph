@@ -23,3 +23,13 @@ Splunk argues that reliable agents need more than one check: its Agent Observabi
 - **Tracing pinpoints where quality, performance, or behavior broke down.** Trace and map agent workflows from request to response, then read latency and errors next to quality and security signals like hallucinations, bias, prompt injection, and PII leakage, so a failure points to its cause instead of a symptom.
 - **Root-cause analysis shrinks from days to minutes.** It shortens root-cause analysis from days to minutes, catches quality and safety issues like hallucinations and PII leakage before they reach customers, and enforces guardrails in real time rather than flagging problems after the fact.
 - **General-purpose monitoring cannot see an agent's reasoning, tool calls, or output quality.** General-purpose monitoring does not see an agent's reasoning, tool calls, output quality, and more; Splunk Agent Observability instead brings together evaluation, observability, tokenomics, and guardrails so teams can prove agents are right and know what they cost.
+
+## Entities mentioned
+
+- [[Entities/Concept/agent-observability|Agent observability]] (Concept)
+- [[Entities/Concept/general-purpose-monitoring|General-purpose monitoring]] (Concept)
+- [[Entities/Concept/guardrails|guardrails]] (Concept)
+- [[Entities/Concept/tokenomics|tokenomics]] (Concept)
+- [[Entities/Tool/eval-g1|Eval-G1]] (Tool)
+- [[Entities/Tool/frontier-models|frontier models]] (Tool)
+- [[Entities/Organization/splunk|Splunk]] (Organization)

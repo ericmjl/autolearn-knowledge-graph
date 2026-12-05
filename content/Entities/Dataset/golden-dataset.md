@@ -5,14 +5,15 @@ title: "Golden dataset"
 A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, versioned in Git and run before every deploy.
 
 **Type:** Dataset  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases|Golden sets built from production traffic beat benchmarks built from imagined edge cases]] — "A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, versioned in Git and run before every deploy"
+- [[Source Notes/notes-on-ai-agent-regression-testing-from-production-failures|Notes on: AI Agent Regression Testing From Production Failures]] — "the test case joins a golden dataset, and the dataset becomes a release gate in CI/CD"
 
 ## Relations
 
-No verified relations yet.
+- part of [[Entities/Tool/ci-cd|CI/CD]] — "the test case joins a golden dataset, and the dataset becomes a release gate in CI/CD" ([[Source Notes/notes-on-ai-agent-regression-testing-from-production-failures|Notes on: AI Agent Regression Testing From Production Failures]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

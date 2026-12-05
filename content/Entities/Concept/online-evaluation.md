@@ -5,10 +5,11 @@ title: "online evaluation"
 Online evaluation is scoring traces after launch to catch drift and unanticipated failures.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
+- [[Source Notes/notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust|Notes on: Agent observability: The complete guide for 2026 - Articles - Braintrust]] — "**Online evaluation scores live traces.** Inline scorers, LLM-as-a-judge checks, and rule-based assertions run on live traces"
 - [[Source Notes/notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive|Notes on: Online vs offline evaluation for LLM apps \| HoneyHive]] — "offline evaluation (a fixed dataset scored before release) and online evaluation (traces scored after launch) catch different failures"
 
 ## Relations

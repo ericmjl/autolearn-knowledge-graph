@@ -2,7 +2,7 @@
 title: "Coordination drift"
 ---
 
-Coordination drift is a property of architectures that route work across multiple LLM contexts, not of the models themselves; it is one of three named drift modes in the 2026 Agent Drift paper.
+Coordination drift is the breakdown in multi-agent consensus mechanisms, one of three named drift modes in the 2026 Agent Drift paper, and a property of architectures that route work across multiple LLM contexts.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

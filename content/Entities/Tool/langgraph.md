@@ -2,7 +2,7 @@
 title: "LangGraph"
 ---
 
-LangGraph is a production agent framework whose StateGraph is used for multi-agent workflows; it recommends a supervisor shape with independent scratchpads and final responses only in the global one.
+LangGraph is a framework for multi-agent systems; it provides StateGraphs and recommends a supervisor shape with independent scratchpads when shared scratchpads bloat.
 
 **Type:** Tool  
 **Mentioned in:** 3 notes
@@ -15,6 +15,7 @@ LangGraph is a production agent framework whose StateGraph is used for multi-age
 
 ## Relations
 
-No verified relations yet.
+- improves on [[Entities/Concept/naive-context-passing|Naive context passing]] — "LangGraph's approach of requiring developers to define state upfront reduces context loss failures by approximately 70% compared to naive context passing." ([[Source Notes/notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems|Notes on: Agent Handoff Protocols: 4 Patterns for Multi-AI Systems]])
+- contrasts with [[Entities/Tool/crewai|CrewAI]] — "An agent built in CrewAI cannot directly hand off to a LangGraph agent without custom serialization adapters" ([[Source Notes/notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems|Notes on: Agent Handoff Protocols: 4 Patterns for Multi-AI Systems]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

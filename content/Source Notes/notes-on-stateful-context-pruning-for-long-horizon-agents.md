@@ -25,3 +25,17 @@ Context bloat turns long-horizon agents slow and expensive. The piece argues tha
 - **Validate summarization in shadow mode before pruning.** Generate the summary alongside raw history and compare it first; this lightweight check flags contradicted facts and dropped constraints before the prune happens.
 - **Retrieval failure needs a raw-log fallback.** Vector search can miss relevant chunks or return noise, so when confidence is low the agent must fall back to the raw log rather than trust the index alone.
 - **Vector entries need TTL and raw logs need cold storage.** Without expiry, summaries accumulate and retrieval gets slower and more expensive; setting TTL on entries and cold-archiving raw logs keeps the hot index lean.
+
+## Entities mentioned
+
+- [[Entities/Concept/context-bloat|context bloat]] (Concept)
+- [[Entities/Concept/long-horizon-agents|long-horizon agents]] (Concept)
+- [[Entities/Concept/raw-log-fallback|raw-log fallback]] (Concept)
+- [[Entities/Concept/retrieval-failure|retrieval failure]] (Concept)
+- [[Entities/Concept/shadow-mode|shadow mode]] (Concept)
+- [[Entities/Method/background-summarizer|Background summarizer]] (Method)
+- [[Entities/Method/semantic-summary-generation|semantic summary generation]] (Method)
+- [[Entities/Method/single-summarizing-pass|single summarizing pass]] (Method)
+- [[Entities/Method/sliding-window-truncation|Sliding-window truncation]] (Method)
+- [[Entities/Method/stateful-budgeted-pruning|stateful, budgeted pruning]] (Method)
+- [[Entities/Tool/vector-store|Vector store]] (Tool)

@@ -2,6 +2,8 @@
 title: "Confidence loop"
 ---
 
+A Confidence loop is a routing pattern that tries the cheaper candidate, scores it, and escalates to the next candidate only if the score misses a threshold.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

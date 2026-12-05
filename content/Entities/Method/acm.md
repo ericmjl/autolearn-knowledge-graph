@@ -2,6 +2,8 @@
 title: "ACM"
 ---
 
+ACM is a context-management method for long-horizon agentic tasks. It gives agents manage_context, which compresses prior turns into a summary while preserving raw messages in an external file, and query_memory, which retrieves those archived messages on demand.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

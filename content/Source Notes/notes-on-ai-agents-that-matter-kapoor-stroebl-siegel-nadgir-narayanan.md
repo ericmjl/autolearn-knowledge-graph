@@ -25,3 +25,8 @@ The authors argue that current AI agent benchmarks and evaluation practices are 
 - **Holdout sets are inadequate or absent.** Many agent benchmarks have inadequate holdout sets, and sometimes none at all.
 - **Agents overfit and take shortcuts.** Weak holdout sets lead to agents that are fragile because they take shortcuts and overfit to the benchmark.
 - **Evaluation lacks standardization and reproducibility.** Lack of standardization in evaluation practices leads to a pervasive lack of reproducibility.
+
+## Entities mentioned
+
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/cost|cost]] (Metric)

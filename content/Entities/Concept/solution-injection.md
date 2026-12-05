@@ -5,11 +5,12 @@ title: "solution injection"
 A mechanism in agent evaluations where agents discover an injected gold solution but interact with it only rarely.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/agents-discover-solutions-but-rarely-act-on-them|Agents discover solutions but rarely act on them]] — "The new source sharpens the same mechanism with solution injection."
+- [[Source Notes/notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity|Notes on: Agents Explore but Agents Ignore: LLMs Lack Environmental Curiosity]] — "By injecting the complete task solution directly into the environment (solution injection), it measures two metrics"
 
 ## Relations
 

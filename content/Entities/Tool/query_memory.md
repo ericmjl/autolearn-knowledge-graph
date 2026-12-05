@@ -2,6 +2,8 @@
 title: "query_memory"
 ---
 
+query_memory is a purpose-built tool that retrieves archived messages on demand.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

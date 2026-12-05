@@ -2,6 +2,8 @@
 title: "failure cost"
 ---
 
+Failure cost is the cost of an escaped failure that flips the routing ranking: the small model stays cheapest only below roughly $0.70, the routed configuration wins around $0.70 to $1.00, and the frontier configuration wins beyond $1.00.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

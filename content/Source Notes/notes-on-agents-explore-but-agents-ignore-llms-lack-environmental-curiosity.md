@@ -25,3 +25,18 @@ The paper defines environmental curiosity as the ability to recognize and invest
 - **Narrow in-distribution fine-tuning suppresses curiosity and compresses the solution space.** AppWorld-SFT achieves higher pass@1 (44.2 vs 34.5) than T-Bench-SFT but worse pass@10 (65.8 vs 69.0) and interaction@10 (29.8 vs 41.5), and on out-of-domain Terminal-Bench the broader-trained model wins consistently.
 - **Agents do not reject solutions; they fail to register them.** LLM-as-a-judge analysis shows deliberate rejection occurs in zero cases; on SWE-Bench, no-acknowledgment rates exceed 96% and the dominant behavior is that the agent's reasoning never mentions the solution after seeing it.
 - **Agents can use solutions when directly prompted, showing capability is not the bottleneck.** When the solution content is injected directly into the first reasoning step or the task prompt, agents incorporate it and reach 61.67 and 76.25 pass@1; explicit instruction to execute the solution file raises pass@1 from 55.88 to 81.67.
+
+## Entities mentioned
+
+- [[Entities/Concept/environmental-curiosity|environmental curiosity]] (Concept)
+- [[Entities/Concept/interaction|interaction]] (Concept)
+- [[Entities/Concept/pass-1|pass@1]] (Concept)
+- [[Entities/Concept/solution-injection|solution injection]] (Concept)
+- [[Entities/Method/exploration-oriented-prompts|exploration-oriented prompts]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Tool/gpt-oss-120b|gpt-oss-120B]] (Tool)
+- [[Entities/Dataset/appworld|AppWorld]] (Dataset)
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)
+- [[Entities/Dataset/terminal-bench|Terminal-Bench]] (Dataset)
+- [[Entities/Metric/discovery|discovery]] (Metric)
+- [[Entities/Metric/interaction-1|interaction@1]] (Metric)

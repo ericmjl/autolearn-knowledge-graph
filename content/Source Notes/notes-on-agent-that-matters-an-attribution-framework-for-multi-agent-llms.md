@@ -22,3 +22,18 @@ The paper quantifies individual agent contributions in LLM-based multi-agent sys
 - **In MetaGPT on HumanEval and MBPP, the Product Manager is a dominant veto player while the QA Engineer has negligible or negative marginal impact.** Through the empirical evaluation of MetaGPT on the HumanEval and MBPP benchmarks, we identify the Product Manager as a dominant veto player, while the QA Engineer exhibits negligible or negative marginal impact.
 - **In hierarchical MAS, leave-one-out attribution is a reliable proxy for Shapley and Banzhaf values.** Our results show that in hierarchical MAS, Leave-One-Out (LOO) attribution serves as a reliable proxy for more complex axiomatic estimators like Shapley and Banzhaf values.
 - **In-context ablation via introspective removal fails as a faithful substitute for exact removal and increases token usage.** Finally, we demonstrate that in-context ablation via introspective removal fails as a faithful substitute for exact removal and increases token usage by a significant amount.
+
+## Entities mentioned
+
+- [[Entities/Concept/cooperative-game|cooperative game]] (Concept)
+- [[Entities/Concept/exact-removal|exact removal]] (Concept)
+- [[Entities/Concept/product-manager|Product Manager]] (Concept)
+- [[Entities/Concept/qa-engineer|QA Engineer]] (Concept)
+- [[Entities/Method/banzhaf|Banzhaf]] (Method)
+- [[Entities/Method/in-context-ablation|in-context ablation]] (Method)
+- [[Entities/Method/loo|LOO]] (Method)
+- [[Entities/Method/shapley|Shapley]] (Method)
+- [[Entities/Tool/metagpt|MetaGPT]] (Tool)
+- [[Entities/Dataset/humaneval|HumanEval]] (Dataset)
+- [[Entities/Dataset/mbpp|MBPP]] (Dataset)
+- [[Entities/Paper/agent-that-matters|Agent That Matters]] (Paper)

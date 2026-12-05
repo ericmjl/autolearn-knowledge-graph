@@ -25,3 +25,15 @@ The essay argues that agentic coding workflows—where a human acts as an orches
 - **LLMs accelerate the wrong parts of development.** Agentic workflows focus on speed and volume of generated code, not understanding or conciseness; forced speed leads to lower accuracy.
 - **Spec-driven orchestration disconnects humans from code.** LLMs fill ambiguity with assumptions or hallucinations, causing more review, revisions, tokens burned, and distance from the generated code.
 - **Use LLMs as secondary processes, not primary drivers.** The author uses LLMs for specs/plans, pseudo-code, and ad-hoc delegation, stays engaged with implementation, and never generates more than can be reviewed in a sitting.
+
+## Entities mentioned
+
+- [[Entities/Concept/agentic-coding|agentic coding]] (Concept)
+- [[Entities/Concept/paradox-of-supervision|Paradox of supervision]] (Concept)
+- [[Entities/Concept/skill-atrophy|skill atrophy]] (Concept)
+- [[Entities/Concept/token-cost|token cost]] (Concept)
+- [[Entities/Concept/vendor-lock-in|Vendor lock-in]] (Concept)
+- [[Entities/Tool/claude|Claude]] (Tool)
+- [[Entities/Tool/llms|LLMs]] (Tool)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Person/lars-faye|Lars Faye]] (Person)

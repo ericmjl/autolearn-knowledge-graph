@@ -5,11 +5,12 @@ title: "skill atrophy"
 Skill atrophy is the decline of manual coding and debugging ability as agents take over, with skills dissipating within months.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/agentic-coding-expands-what-s-buildable-but-atrophies-skills|Agentic coding expands what's buildable but atrophies skills]] — "The cost is skill atrophy and a supervision paradox"
+- [[Source Notes/notes-on-agentic-coding-is-a-trap-lars-faye|Notes on: Agentic Coding is a Trap (Lars Faye)]] — "Coding skills atrophy quickly with overuse."
 
 ## Relations
 

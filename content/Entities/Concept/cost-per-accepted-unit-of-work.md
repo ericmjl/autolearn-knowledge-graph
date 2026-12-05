@@ -2,6 +2,8 @@
 title: "cost per accepted unit of work"
 ---
 
+Cost per accepted unit of work is the measure that should replace the token bill, dividing everything the unit consumed by the outputs that cleared the quality bar.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

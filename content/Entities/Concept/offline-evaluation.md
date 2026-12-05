@@ -5,10 +5,11 @@ title: "offline evaluation"
 Offline evaluation runs the app on a fixed dataset before you ship and gates releases.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
+- [[Source Notes/notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust|Notes on: Agent observability: The complete guide for 2026 - Articles - Braintrust]] — "Offline evaluation runs the agent against a curated dataset before deployment"
 - [[Source Notes/notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive|Notes on: Online vs offline evaluation for LLM apps \| HoneyHive]] — "Offline evaluation runs the app on a fixed dataset before you ship"
 
 ## Relations

@@ -30,8 +30,13 @@ According to MLflow's agent observability article, the unit of behavior for an a
 
 - [[Entities/Concept/agent-observability|Agent observability]] (Concept)
 - [[Entities/Concept/behavior-drift|behavior drift]] (Concept)
+- [[Entities/Concept/four-telemetry-streams|four telemetry streams]] (Concept)
+- [[Entities/Concept/four-week-rollout|four-week rollout]] (Concept)
 - [[Entities/Concept/opentelemetry-genai-conventions|OpenTelemetry GenAI conventions]] (Concept)
+- [[Entities/Concept/seven-patterns|seven patterns]] (Concept)
+- [[Entities/Concept/span-tree|span tree]] (Concept)
 - [[Entities/Method/hierarchical-span-tree|hierarchical span tree]] (Method)
 - [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
 - [[Entities/Method/trace|TRACE]] (Method)
 - [[Entities/Tool/mlflow|MLflow]] (Tool)
+- [[Entities/Metric/p95|p95]] (Metric)

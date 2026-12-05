@@ -2,7 +2,7 @@
 title: "error analysis"
 ---
 
-Error analysis is a method that turns production failures into offline test cases: failing traces are read, added to the offline dataset, and used to guard against the same failure after the prompt or pipeline is fixed.
+Error analysis is a technique for evaluating agents and LLM apps: reading traces, grouping failures into a taxonomy, and turning production failures into offline test cases.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

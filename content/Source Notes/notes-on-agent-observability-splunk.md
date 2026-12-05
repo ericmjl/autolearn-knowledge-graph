@@ -23,3 +23,18 @@ Splunk argues that agents need more than one check: evaluation, observability, t
 - **General-purpose monitoring cannot see agent behavior.** General-purpose monitoring does not see an agent's reasoning, tool calls, output quality, and more.
 - **Evaluations become runtime guardrails.** The platform turns the evaluations you trust into runtime guardrails that block or steer risky actions in real time rather than flagging problems after the fact.
 - **Token cost is tracked per agent and workflow.** Splunk tracks token cost by agent and workflow and ties AI cost to the value it delivers.
+
+## Entities mentioned
+
+- [[Entities/Concept/agent-observability|Agent observability]] (Concept)
+- [[Entities/Concept/evaluation|evaluation]] (Concept)
+- [[Entities/Concept/general-purpose-monitoring|General-purpose monitoring]] (Concept)
+- [[Entities/Concept/guardrails|guardrails]] (Concept)
+- [[Entities/Concept/observability|observability]] (Concept)
+- [[Entities/Concept/tokenomics|tokenomics]] (Concept)
+- [[Entities/Method/full-fidelity-tracing|full-fidelity tracing]] (Method)
+- [[Entities/Tool/eval-g1|Eval-G1]] (Tool)
+- [[Entities/Tool/frontier-judge|Frontier judge]] (Tool)
+- [[Entities/Tool/splunk-agent-observability|Splunk Agent Observability]] (Tool)
+- [[Entities/Paper/llm-evaluation-step-by-step-guide|llm-evaluation-step-by-step-guide]] (Paper)
+- [[Entities/Organization/splunk|Splunk]] (Organization)

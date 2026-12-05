@@ -5,11 +5,12 @@ title: "Software agent"
 A Wikipedia entry that frames the organizational and cultural effects of agents, noting they can raise work contentment and self-controlled work while also carrying trust affliction, skills erosion, privacy attrition, and social detachment.
 
 **Type:** Paper  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/agent-overuse-erodes-debugging-skills-and-compounds-organizational-risks|Agent Overuse Erodes Debugging Skills and Compounds Organizational Risks]] — "The Wikipedia entry "Software agent" adds the organizational and cultural layer"
+- [[Source Notes/notes-on-agent-wikipedia|Notes on: Agent - Wikipedia]] — "The page defines software agent as 'a piece of software that acts for a user or other program.'"
 
 ## Relations
 

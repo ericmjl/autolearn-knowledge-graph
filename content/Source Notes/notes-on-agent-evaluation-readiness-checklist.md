@@ -30,8 +30,13 @@ LangChain's checklist for building, running, and shipping agent evals. It walks 
 
 - [[Entities/Concept/capability-evals|capability evals]] (Concept)
 - [[Entities/Concept/failure-taxonomy|failure taxonomy]] (Concept)
+- [[Entities/Concept/full-turn-evals|full-turn evals]] (Concept)
+- [[Entities/Concept/isolated-trials|isolated trials]] (Concept)
 - [[Entities/Concept/regression-evals|regression evals]] (Concept)
 - [[Entities/Method/code-based-graders|code-based graders]] (Method)
 - [[Entities/Method/error-analysis|error analysis]] (Method)
 - [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Tool/annotation-queues|annotation queues]] (Tool)
+- [[Entities/Tool/langsmith|LangSmith]] (Tool)
+- [[Entities/Organization/langchain|LangChain]] (Organization)
 - [[Entities/Organization/witan-labs|Witan Labs]] (Organization)

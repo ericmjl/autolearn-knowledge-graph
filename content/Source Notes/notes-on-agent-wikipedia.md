@@ -22,3 +22,11 @@ The page 'Agent - Wikipedia' is a disambiguation page for the term 'agent', span
 - **An intelligent agent is an autonomous, goal-directed entity that observes and acts upon an environment.** The page defines the intelligent agent as 'an autonomous, goal-directed entity which observes and acts upon an environment.'
 - **A software agent acts for a user or another program.** The page defines software agent as 'a piece of software that acts for a user or other program.'
 - **A user agent is software acting on behalf of a user.** The page defines user agent as 'software that is acting on behalf of a user.'
+
+## Entities mentioned
+
+- [[Entities/Concept/agent-based-model|Agent-based model]] (Concept)
+- [[Entities/Concept/agentic-ai|Agentic AI]] (Concept)
+- [[Entities/Concept/intelligent-agent|Intelligent agent]] (Concept)
+- [[Entities/Concept/user-agent|User agent]] (Concept)
+- [[Entities/Paper/software-agent|Software agent]] (Paper)

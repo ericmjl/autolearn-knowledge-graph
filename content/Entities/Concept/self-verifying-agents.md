@@ -5,14 +5,16 @@ title: "self-verifying agents"
 Self-verifying agents are agents that need fast, oracle-backed loops.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Also called:** self-verifying agent  
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/held-out-evaluation-gates-harness-evolution-layered-checks-only-guide-it|Held-out evaluation gates harness evolution, layered checks only guide it]] — "The harness-evolution note ties this to the evolver loop: self-verifying agents need fast, oracle-backed loops"
+- [[Source Notes/notes-on-agentic-verification|Notes on: Agentic Verification]] — "A self-verifying agent writes a change, runs a check, reads the output, and retries until the check passes"
 
 ## Relations
 
-No verified relations yet.
+- improves on [[Entities/Concept/slightly-better-model|slightly better model]] — "A self-verifying agent writes a change, runs a check, reads the output, and retries until the check passes, which is far more valuable than a slightly better model." ([[Source Notes/notes-on-agentic-verification|Notes on: Agentic Verification]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

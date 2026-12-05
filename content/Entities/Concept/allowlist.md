@@ -5,11 +5,13 @@ title: "allowlist"
 An allowlist is a control that answers where data can go, but says nothing about what the agent could read, so it must run together with identity isolation.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Also called:** allow-list  
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials|Egress allowlists must be read, justified, and paired with per-agent credentials]] — "An allowlist answers where data can go, and says nothing about what the agent could read in the first place"
+- [[Source Notes/notes-on-agentic-ai-and-security|Notes on: Agentic AI and Security]] — "firewall the container with an allow-list of domains"
 
 ## Relations
 

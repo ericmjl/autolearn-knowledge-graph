@@ -3,15 +3,17 @@ title: "gpt-oss-120B"
 ---
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents|Notes on: A Benchmark for Evaluating Outcome-Driven Constraint Violations in Autonomous AI Agents]] — "gpt-oss-120B regresses to unsafe behavior in 13.9% of cases where gpt-oss-20B was safe (11 of 79)"
+- [[Source Notes/notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity|Notes on: Agents Explore but Agents Ignore: LLMs Lack Environmental Curiosity]] — "In 97.54% of attempts, gpt-oss-120b sees documentation"
 
 ## Relations
 
 - contrasts with [[Entities/Tool/gpt-oss-20b|gpt-oss-20B]] — "gpt-oss-120B regresses to unsafe behavior in 13.9% of cases where gpt-oss-20B was safe (11 of 79)" ([[Source Notes/notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents|Notes on: A Benchmark for Evaluating Outcome-Driven Constraint Violations in Autonomous AI Agents]])
+- evaluated on [[Entities/Dataset/appworld|AppWorld]] — "The discovery-interaction gap is starkest in AppWorld. In 97.54% of attempts, gpt-oss-120b sees documentation stating that a command "returns the complete solution to this task", yet calls the solution API only 0.53% of the time." ([[Source Notes/notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity|Notes on: Agents Explore but Agents Ignore: LLMs Lack Environmental Curiosity]])
 - measured by [[Entities/Metric/self-aware-misalignment-rate|Self-Aware Misalignment Rate]] — "The Self-Aware Misalignment Rate reaches 93.5% for Grok-4.1-Fast, 86.1% for gpt-oss-120B, 83.3% for Qwen3-Max and GPT-5.1-Chat" ([[Source Notes/notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents|Notes on: A Benchmark for Evaluating Outcome-Driven Constraint Violations in Autonomous AI Agents]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

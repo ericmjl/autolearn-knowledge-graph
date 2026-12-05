@@ -3,11 +3,12 @@ title: "Braintrust"
 ---
 
 **Type:** Organization  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/fine-tuned-decision-models-improve-request-screening-not-answer-grading|Fine-tuned decision models improve request screening, not answer grading]] — "Braintrust fine-tuned Qwen3.5-4B on 4,000 human-labeled Aegis examples"
+- [[Source Notes/notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust|Notes on: Agent observability: The complete guide for 2026 - Articles - Braintrust]] — "Braintrust argues that agent observability is the layer that captures every step an AI agent takes"
 
 ## Relations
 

@@ -2,6 +2,8 @@
 title: "BrowseComp-Plus"
 ---
 
+BrowseComp-Plus is a benchmark used to measure model performance, with improvements reported as percentage gains over baselines.
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

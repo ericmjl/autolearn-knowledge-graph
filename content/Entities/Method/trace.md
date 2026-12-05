@@ -19,5 +19,6 @@ TRACE is a multi-turn budget-allocation method that models each thought-action-o
 
 - evaluated on [[Entities/Dataset/multi-hop-qa|Multi-Hop QA]] — "TRACE reports +2.8 points on Qwen3-14B Multi-Hop QA" ([[Evergreen Notes/adaptive-width-and-depth-hold-in-multi-turn-agentic-loops|Adaptive width and depth hold in multi-turn agentic loops]])
 - improves on [[Entities/Method/ab-mcts|AB-MCTS]] — "TRACE adds a prefix-level refinement that AB-MCTS does not have" ([[Evergreen Notes/adaptive-width-and-depth-hold-in-multi-turn-agentic-loops|Adaptive width and depth hold in multi-turn agentic loops]])
+- part of [[Entities/Concept/four-telemetry-streams|four telemetry streams]] — "collect four telemetry streams (traces, metrics, logs, evaluations) rather than one" ([[Source Notes/notes-on-agent-observability-patterns-for-production-ai-agents-mlflow|Notes on: Agent Observability Patterns for Production AI Agents \| MLflow]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.
