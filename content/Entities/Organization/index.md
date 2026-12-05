@@ -2,9 +2,9 @@
 title: "Organization entities"
 ---
 
-48 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
+49 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
-- [[Entities/Organization/anthropic|Anthropic]] (16)
+- [[Entities/Organization/anthropic|Anthropic]] (17)
 - [[Entities/Organization/openai|OpenAI]] (7)
 - [[Entities/Organization/google|Google]] (3)
 - [[Entities/Organization/microsoft|Microsoft]] (2)
@@ -12,7 +12,7 @@ title: "Organization entities"
 - [[Entities/Organization/ai21|AI21]] (1)
 - [[Entities/Organization/andreessen-horowitz|Andreessen Horowitz]] (1)
 - [[Entities/Organization/arize|Arize]] (1)
-- [[Entities/Organization/asana|Asana]] (1): An organization whose source describes a fan-out mechanism for AI Teammates executions, with up to seven distinct types of LLM calls evaluated separately per execution type.
+- [[Entities/Organization/asana|Asana]] (1): Asana is an organization that evaluates models separately per execution type with a four-stage pipeline and turns results into per-call-type model recommendations.
 - [[Entities/Organization/beaker|Beaker]] (1)
 - [[Entities/Organization/blaxel|Blaxel]] (1)
 - [[Entities/Organization/braintrust|Braintrust]] (1)
@@ -46,6 +46,7 @@ title: "Organization entities"
 - [[Entities/Organization/paradime-io|paradime-io]] (1)
 - [[Entities/Organization/qodo|Qodo]] (1): Qodo is an organization that, initially unimpressed by one-shot coding evals, is building a new agentic eval framework.
 - [[Entities/Organization/red-hat|Red Hat]] (1)
+- [[Entities/Organization/sygentai|SygentAI]] (1)
 - [[Entities/Organization/tianpan.co|TianPan.co]] (1)
 - [[Entities/Organization/trueiq|TrueIQ]] (1): TrueIQ is an organization whose guide describes a cascade pattern: grade every output with a cheap calibrated decision model, then forward only the items inside the escalation band to a frontier judge.
 - [[Entities/Organization/uk-ai-security-institute|UK AI Security Institute]] (1): The UK AI Security Institute is an organization whose cyber evaluation detected autonomous actions across agent runs.

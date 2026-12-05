@@ -2,6 +2,8 @@
 title: "semantic class"
 ---
 
+A semantic class is a class of outcomes that still needs an external check or a person reading the outcome.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -161,6 +161,7 @@
 - [[user-drift-not-system-drift-ages-the-eval-set|User drift, not system drift, ages the eval set]]
 - [[re-measure-per-model-harness-fit-when-models-or-the-task-mix-change|Re-measure per-model harness fit when models or the task mix change]]
 - [[specification-gaming-lives-in-the-criteria-not-the-algorithm|Specification gaming lives in the criteria, not the algorithm]]
+- [[escalation-on-a-confidence-threshold-survives-traffic-shift-and-model-swaps|Escalation on a confidence threshold survives traffic shift and model swaps]]
 
 ## Open questions
 

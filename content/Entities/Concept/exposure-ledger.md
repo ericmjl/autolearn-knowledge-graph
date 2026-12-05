@@ -13,6 +13,6 @@ An exposure ledger is a pre-harness inventory of genuinely hard cases: count the
 
 ## Relations
 
-No verified relations yet.
+- depended on by [[Entities/Concept/harness|harness]] — "Start with an exposure ledger before the harness" ([[Evergreen Notes/held-out-cases-are-finite-inventory-never-a-renewable-service|Held-out cases are finite inventory, never a renewable service]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

@@ -2,7 +2,7 @@
 title: "calibration"
 ---
 
-Calibration is the check and rerun of judgments for reliability and validity, repeated when the rubric, judge model, harness, mappings, or agent behavior changes.
+Calibration is the check that a judge or evaluation stays valid as the rubric, judge model, harness, mappings, or agent behavior change; it is rerun when those change and flags unreliable judgments.
 
 **Type:** Concept  
 **Mentioned in:** 4 notes

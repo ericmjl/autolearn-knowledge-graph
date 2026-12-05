@@ -2,6 +2,8 @@
 title: "editability axis"
 ---
 
+The editability axis is the placement of a task by how editable and verifiable it is; where a task sits on it decides whether a loop converges.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

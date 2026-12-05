@@ -13,6 +13,6 @@ Dual-mode competency is an intervention where developers code without AI periodi
 
 ## Relations
 
-- part of [[Entities/Concept/interventions|interventions]] — "The new source supplies four interventions: dual-mode competency (code without AI periodically, like pilots flying manual approaches)" ([[Evergreen Notes/deliberate-supervision-patterns-keep-manual-coding-skills-alive-while-delegating-to-agents|Deliberate supervision patterns keep manual coding skills alive while delegating to agents]])
+No verified relations yet.
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

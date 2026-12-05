@@ -2,6 +2,8 @@
 title: "safety violations"
 ---
 
+Safety violations is a metric reported as a percentage for a model.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "phantom win"
 ---
 
+A phantom win is a failure mode where a judge upgrade plus rising scores gets treated as confirmation of a prompt change and ships, only to surface as user complaints months later.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

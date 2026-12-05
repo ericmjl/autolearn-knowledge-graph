@@ -2,6 +2,8 @@
 title: "scorer-to-human agreement rate"
 ---
 
+A scorer-to-human agreement rate is a measure of how closely a scorer agrees with humans; a falling rate is the clearest single signal of judge drift.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

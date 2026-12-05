@@ -7,7 +7,7 @@ title: "unit tests"
 
 ## Notes that mention it
 
-- [[Evergreen Notes/layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]] — "fast, scoped unit tests run on every change"
+- [[Evergreen Notes/layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]] — "Evals work best as a layered stack of unit tests, model/human eval, and A/B testing"
 
 ## Relations
 

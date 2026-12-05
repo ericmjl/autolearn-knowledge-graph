@@ -17,6 +17,6 @@ RAG is a retrieval-and-generation approach that retrieves and re-incorporates ex
 
 ## Relations
 
-No verified relations yet.
+- depended on by [[Entities/Concept/grounding|grounding]] — "Grounding holds only when every RAG stage fails closed" ([[Evergreen Notes/grounding-holds-only-when-every-rag-stage-fails-closed|Grounding holds only when every RAG stage fails closed]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

@@ -2,6 +2,8 @@
 title: "sealed harness"
 ---
 
+A sealed harness is a technique that removes git history and network access so a score reflects ability rather than retrieval.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

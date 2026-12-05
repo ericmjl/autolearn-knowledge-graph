@@ -2,6 +2,8 @@
 title: "selection tasks"
 ---
 
+Selection tasks are the proposer-hidden slice of an evolution pool, matched in distribution to the search slice and kept unreadable by proposals, so the final evaluation measures reusable design rather than adaptation to instances.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

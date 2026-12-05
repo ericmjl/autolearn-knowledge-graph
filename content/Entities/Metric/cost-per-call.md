@@ -2,14 +2,14 @@
 title: "Cost per call"
 ---
 
-Cost per call is the per-call cost watched when comparing models on the same frozen set.
+Cost per call is the per-call cost watched when comparing models on the same frozen set, since a two-percentage-point accuracy gain can mean thirty times the cost.
 
 **Type:** Metric  
 **Mentioned in:** 1 note
 
 ## Notes that mention it
 
-- [[Evergreen Notes/golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases|Golden sets built from production traffic beat benchmarks built from imagined edge cases]] — "while watching cost per call because a two-percentage-point accuracy gain can mean thirty times the cost"
+- [[Evergreen Notes/golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases|Golden sets built from production traffic beat benchmarks built from imagined edge cases]] — "watching cost per call because a two-percentage-point accuracy gain can mean thirty times the cost"
 
 ## Relations
 

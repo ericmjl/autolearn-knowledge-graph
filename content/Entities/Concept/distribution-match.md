@@ -2,7 +2,7 @@
 title: "Distribution match"
 ---
 
-Distribution match is the mechanism behind product-specific evals, where tasks are built from users' actual work by sampling production traffic, deduplicating and clustering it, weighting it toward hard-to-afford failure modes, and grading expected outputs with binary or analytic rubrics.
+Distribution match is the mechanism behind product-specific evals: tasks are tailored to users' actual work by sampling production traffic rather than relying on imagined edge cases.
 
 **Type:** Concept  
 **Mentioned in:** 1 note

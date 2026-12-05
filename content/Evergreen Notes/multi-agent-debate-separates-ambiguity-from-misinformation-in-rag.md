@@ -35,3 +35,8 @@ Rag does not verify the retrieved documents; it only retrieves them. MADAM-RAG a
 
 - Extended by [[debate-on-contested-questions-manufactures-agreement-instead-of-truth|Debate on contested questions manufactures agreement instead of truth]]: A builds on B’s claim that adjudication is a separate layer and adds a stronger prescription: unstructured debate manufactures false consensus, so contested domains need forced friction and a contestable output map rather than a verdict.
 - Extended by [[multi-agent-debate-amplifies-latent-hazards-unless-arbitration-anchors-on-evidence-first|Multi-agent debate amplifies latent hazards unless arbitration anchors on evidence first]]: Note A builds on Note B's claim about debate separating ambiguity from misinformation and adds a new condition/mechanism: debate can amplify latent hazards unless arbitration anchors on evidence first.
+
+## Entities mentioned
+
+- [[Entities/Concept/multi-agent-debate|Multi-agent debate]] (Concept)
+- [[Entities/Metric/exact-match|exact match]] (Metric)

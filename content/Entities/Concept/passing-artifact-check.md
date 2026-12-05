@@ -2,6 +2,8 @@
 title: "passing-artifact check"
 ---
 
+A passing-artifact check is a verification step that replaces a green exit code with an assertion on state the agent did not author, making silent failure distinguishable from honest completion.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "prompt length"
 ---
 
-Prompt length is a cheap proxy tracked per returning-user cohort.
+Prompt length is a cheap proxy tracked per returning-user cohort to monitor input drift.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

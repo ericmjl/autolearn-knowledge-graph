@@ -2,6 +2,8 @@
 title: "rare-class oversampling"
 ---
 
+Rare-class oversampling is a sampling approach that oversamples rare classes in weekly stratified sampling rather than relying on a fixed round size.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

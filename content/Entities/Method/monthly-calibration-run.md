@@ -2,6 +2,8 @@
 title: "monthly calibration run"
 ---
 
+A monthly calibration run is a check over a 200-to-500-trace human gold-set, with Cohen's kappa tracked and alerted against a 0.6 bar.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

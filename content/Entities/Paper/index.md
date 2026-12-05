@@ -2,7 +2,7 @@
 title: "Paper entities"
 ---
 
-55 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
+58 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Paper/harness-bench|Harness-Bench]] (2): Harness-Bench is a paper evaluating agent harnesses across models and realistic workflows, reporting results on 274 general tasks and 1,408 scored modules.
 - [[Entities/Paper/2017-ndss-paper|2017 NDSS paper]] (1): A 2017 NDSS paper is a paper that built a cache covert channel between two Amazon EC2 VMs fast enough to carry SSH.
@@ -18,18 +18,19 @@ title: "Paper entities"
 - [[Entities/Paper/august-10-2026-paper|August 10, 2026 paper]] (1): A paper by MATS Research, ELLIS Institute Tübingen, and the Max Planck Institute for Intelligent Systems showing that Anthropic, OpenAI and Google use the same architectural compromise for reasoning models: the full chain of thought is encrypted in an opaque AEAD blob.
 - [[Entities/Paper/authchain|AuthChain]] (1)
 - [[Entities/Paper/before-the-tool-call-deterministic-pre-action-authorization-for-autonomous-ai-agents|Before the Tool Call: Deterministic Pre-Action Authorization for Autonomous AI Agents]] (1)
-- [[Entities/Paper/building-effective-agents|Building effective agents]] (1): "Building effective agents" is an Anthropic paper that supplies the call-separation principle: guardrails and evals work better when they are their own call, with parallelization across independent subtasks.
+- [[Entities/Paper/building-effective-agents|Building effective agents]] (1): Building effective agents is an Anthropic paper that supplies the call-separation principle: guardrails and evals work better when they are their own call, with parallelization across independent subtasks.
 - [[Entities/Paper/building-trust-in-ai-agents|Building trust in AI agents]] (1)
 - [[Entities/Paper/camel|CaMeL]] (1)
 - [[Entities/Paper/chain-of-thought-prompting-elicits-reasoning-in-large-language-models|Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)]] (1): Chain-of-Thought Prompting Elicits Reasoning in Large Language Models is a paper showing that generating a chain of thought significantly improves large language models on arithmetic, commonsense, and symbolic reasoning, with reasoning emerging naturally in sufficiently large models and strong GSM8K results.
 - [[Entities/Paper/codeagent|CodeAgent]] (1): CodeAgent is a paper that reports nine leading LLMs show declining performance on repo-level tasks compared with simpler standalone-code settings.
 - [[Entities/Paper/etdi|ETDI]] (1)
 - [[Entities/Paper/evidently-tutorial|Evidently tutorial]] (1): The Evidently tutorial shows how an LLM judge's agreement with experts changes with the exact prompt, model, and task.
-- [[Entities/Paper/future-agi-guide|Future AGI guide]] (1)
+- [[Entities/Paper/future-agi-guide|Future AGI guide]] (1): Future AGI guide is a guide that supplies a cadence for LLM judges: monthly calibration over a human gold-set, Cohen's kappa tracked against a 0.6 bar, and quarterly refresh of the stalest entries.
 - [[Entities/Paper/gao-et-al.|Gao et al. (2022)]] (1): Gao et al.
 - [[Entities/Paper/gauge|GAUGE]] (1)
+- [[Entities/Paper/grounding-note|Grounding note]] (1)
+- [[Entities/Paper/how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates|How Asana built a custom LLM evaluation framework for AI Teammates]] (1)
 - [[Entities/Paper/how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic-coding-tasks|How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks]] (1)
-- [[Entities/Paper/how-to-evaluate-rag-faithfulness-with-llm-as-a-judge---langfuse|How to evaluate RAG faithfulness with LLM-as-a-judge - Langfuse]] (1)
 - [[Entities/Paper/mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk|Mastering RAG: 8 Failure Modes to Evaluate Before Going to Production \| Splunk]] (1)
 - [[Entities/Paper/metr-and-redwood-investigation|METR and Redwood investigation]] (1)
 - [[Entities/Paper/metr-trial|METR trial]] (1)
@@ -46,8 +47,9 @@ title: "Paper entities"
 - [[Entities/Paper/qd-for-rag|QD-for-RAG]] (1): QD-for-RAG is a paper showing that decomposing a multi-hop query into focused sub-queries, retrieving passages for each, and re-ranking the merged pool with an off-the-shelf cross-encoder improves retrieval and answer quality.
 - [[Entities/Paper/reliability-without-validity|Reliability without Validity]] (1): Reliability without Validity is a systematic, large-scale evaluation of LLM-as-a-Judge models across agreement, consistency, and bias.
 - [[Entities/Paper/reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models-across-agreement-consistency-and-bias|Reliability without Validity: A Systematic, Large-Scale Evaluation of LLM-as-a-Judge Models Across Agreement, Consistency, and Bias]] (1)
-- [[Entities/Paper/safeconflict-bias|SafeConflict-Bias]] (1)
-- [[Entities/Paper/sentinelagent|SentinelAgent]] (1)
+- [[Entities/Paper/safeconflict-bias|SafeConflict-Bias]] (1): SafeConflict-Bias is a paper showing that once the transcript is visible, an arbiter weights social cues instead of conflicting evidence.
+- [[Entities/Paper/security-cheat-sheet|Security cheat sheet]] (1)
+- [[Entities/Paper/sentinelagent|SentinelAgent]] (1): SentinelAgent is a paper that models execution as a dynamic interaction graph, with agents and tools as nodes and typed, timestamped edges for messages and invocations, labels nodes and edges with behavioral status at runtime, and makes coordination auditable by surfacing drift as anomalous subgraphs.
 - [[Entities/Paper/software-agent|Software agent]] (1): A Wikipedia entry that frames the organizational and cultural effects of agents, noting they can raise work contentment and self-controlled work while also carrying trust affliction, skills erosion, privacy attrition, and social detachment.
 - [[Entities/Paper/sondera|Sondera]] (1)
 - [[Entities/Paper/traverse|Traverse]] (1)
@@ -58,4 +60,5 @@ title: "Paper entities"
 - [[Entities/Paper/what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous-results|What we learned evaluating an LLM classifier and a code parser against their previous results]] (1)
 - [[Entities/Paper/workos-study|WorkOS study]] (1)
 - [[Entities/Paper/your-ai-product-needs-evals|Your AI Product Needs Evals]] (1)
+- [[Entities/Paper/your-held-out-cases-get-spent-the-moment-the-agent-sees-them|Your held-out cases get spent the moment the agent sees them]] (1)
 - [[Entities/Paper/your-users-drift-while-your-model-stands-still|Your Users Drift While Your Model Stands Still]] (1)

@@ -25,3 +25,10 @@ TTHE recasts test-time adaptation for LLM agents as evolution over executable co
 - **Evolved harnesses produce concrete inspectable policies.** On BIRD an evolved harness probes database values before SQL generation and grounds filter values in stored casing; on SWE-bench it adopts reproduce-first workflow with root-cause localization, post-edit verification, and a recovery branch for empty patches; on LiveCodeBench it uses a low-cost path escalating to verification after public-test failure; on claw-eval it specifies single-line tool payloads, exact-identifier service chaining, and a pre-delivery completeness check citing retrieved identifiers.
 - **Batch-specific evolved harnesses transfer across models.** Executing the DeepSeek-selected BIRD harness on the corresponding batch improves MiMo V2.5 from 32.0% to 56.0% and GPT-5.5 from 36.0% to 68.0%, with no further evolution.
 - **Corrective gains and unintended regressions are characterized conditionally.** Under a coupled execution model, a trace-triggered edit improves when m*pi*r > m*(1-pi)*u + epsilon, where m is trigger mass, pi trigger precision, r repair success, u regression after false triggers, and epsilon the off-trigger change term. Trigger precision alone does not establish repair success, and failure-flag clearance cannot certify a strictly positive correctness gain.
+
+## Entities mentioned
+
+- [[Entities/Method/tthe|TTHE]] (Method)
+- [[Entities/Tool/gpt-5.5|GPT-5.5]] (Tool)
+- [[Entities/Dataset/bird|BIRD]] (Dataset)
+- [[Entities/Dataset/terminal-bench-2.0|Terminal-Bench 2.0]] (Dataset)

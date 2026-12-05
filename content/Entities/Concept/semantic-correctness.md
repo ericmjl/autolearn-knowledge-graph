@@ -2,6 +2,8 @@
 title: "semantic correctness"
 ---
 
+Semantic correctness is the plausible entity inferred rather than retrieved, the answer the evidence does not support; it cannot be promoted into a gate.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

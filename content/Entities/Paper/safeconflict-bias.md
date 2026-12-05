@@ -2,6 +2,8 @@
 title: "SafeConflict-Bias"
 ---
 
+SafeConflict-Bias is a paper showing that once the transcript is visible, an arbiter weights social cues instead of conflicting evidence.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

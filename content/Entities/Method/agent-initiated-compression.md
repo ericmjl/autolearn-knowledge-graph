@@ -2,6 +2,8 @@
 title: "agent-initiated compression"
 ---
 
+Agent-initiated compression is a context-management method in which the agent compresses context on its own, backed by an external archive, keeping the working window compact and cutting peak token usage by roughly 20%.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

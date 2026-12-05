@@ -2,6 +2,8 @@
 title: "indexed store"
 ---
 
+An indexed store is a place for keeping raw artifacts so an agent can query them on demand with scripts and sub-LLMs.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

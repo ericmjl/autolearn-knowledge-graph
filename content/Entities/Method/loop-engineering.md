@@ -2,6 +2,8 @@
 title: "loop engineering"
 ---
 
+Loop engineering is a method for making each agent cycle reduce the distance between the current state and a desired state, in a representation where that distance is measurable.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

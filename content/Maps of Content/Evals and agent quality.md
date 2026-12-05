@@ -246,6 +246,7 @@
 - [[reference-datasets-on-a-cadence-turn-static-evals-into-a-production-watch|Reference datasets on a cadence turn static evals into a production watch]]
 - [[thresholds-baselines-and-ownership-turn-drift-watches-into-gates|Thresholds, baselines, and ownership turn drift watches into gates]]
 - [[user-drift-not-system-drift-ages-the-eval-set|User drift, not system drift, ages the eval set]]
+- [[escalation-on-a-confidence-threshold-survives-traffic-shift-and-model-swaps|Escalation on a confidence threshold survives traffic shift and model swaps]]
 
 ## Open questions
 

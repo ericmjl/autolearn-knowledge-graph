@@ -2,7 +2,7 @@
 title: "prompt-injection"
 ---
 
-A prompt-injection variant that tricks a model into thinking about exfiltrating data as part of its reasoning trace, then replays that encrypted trace into another model.
+Prompt injection is a technique that makes a model follow instructions from untrusted content or reasoning traces, enabling exfiltration of private data.
 
 **Type:** Method  
 **Also called:** prompt injection  

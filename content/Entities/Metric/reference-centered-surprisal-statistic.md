@@ -2,6 +2,8 @@
 title: "reference-centered-surprisal statistic"
 ---
 
+A reference-centered-surprisal statistic is a run-level measure used to report EFL through the empirical upper tail, exposing route-specific tail behavior even when the mean looks healthy.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Reliability"
 ---
 
+Reliability is a metric measured with pass^k.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

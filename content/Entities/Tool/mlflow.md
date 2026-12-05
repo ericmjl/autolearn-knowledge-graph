@@ -2,14 +2,13 @@
 title: "MLflow"
 ---
 
-MLflow is a tool that supplies mechanics for tracing agent runs, including span trees, OpenTelemetry GenAI conventions, traces, metrics, logs, evaluations, artifact retention, judge scores, drift alerts, and sampling, redaction and retention decisions.
+MLflow is a tool whose source supplies the mechanics for tracing runs and collecting traces, metrics, logs and evaluations.
 
 **Type:** Tool  
-**Mentioned in:** 2 notes
+**Mentioned in:** 1 note
 
 ## Notes that mention it
 
-- [[Evergreen Notes/agent-observability-is-a-lifecycle-not-a-dashboard|Agent observability is a lifecycle, not a dashboard]] — "The MLflow source supplies the mechanics."
 - [[Evergreen Notes/judge-validation-is-a-recurring-per-change-gate-not-a-launch-check|Judge validation is a recurring per-change gate plus a drift loop, not a launch check]] — "Fix LLM Judge Consistency for Engineers: MVVP + MLflow \| MLflow"
 
 ## Relations

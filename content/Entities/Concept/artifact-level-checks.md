@@ -2,6 +2,8 @@
 title: "artifact-level checks"
 ---
 
+Artifact-level checks are checks that treat the artifact, not a summary or a log string, as the thing to verify; they need a behavioral, decoding-aware stage rather than a regex over the log.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

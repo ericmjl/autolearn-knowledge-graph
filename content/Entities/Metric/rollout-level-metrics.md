@@ -2,6 +2,8 @@
 title: "rollout-level metrics"
 ---
 
+Rollout-level metrics are measures computed per question and averaged; they can improve while the system degrades.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

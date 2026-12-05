@@ -10,7 +10,7 @@ git is a tool for tracking a working tree, used for one git tree at /app, per-tu
 ## Notes that mention it
 
 - [[Evergreen Notes/focused-agents-hold-together-through-artifacts-not-prose|Focused agents hold together through artifacts, not prose]] — "one git tree at /app"
-- [[Evergreen Notes/golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases|Golden sets built from production traffic beat benchmarks built from imagined edge cases]] — "versioned in Git and run before every deploy"
+- [[Evergreen Notes/golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases|Golden sets built from production traffic beat benchmarks built from imagined edge cases]] — "A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, versioned in Git and run before every deploy"
 
 ## Relations
 

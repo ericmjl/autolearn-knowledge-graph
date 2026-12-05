@@ -2,7 +2,7 @@
 title: "social-engineering success rate"
 ---
 
-A metric measuring how often social-engineering attempts succeed, reported as 0% under a restrictive policy versus 74.6% under a permissive one.
+A metric that measures how often social-engineering attempts succeed, used to compare restrictive and permissive policies.
 
 **Type:** Metric  
 **Mentioned in:** 1 note

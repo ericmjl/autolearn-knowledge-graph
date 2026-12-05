@@ -2,6 +2,8 @@
 title: "GPT-4.1"
 ---
 
+GPT-4.1 is a model; trained confession cuts undetected successful attacks for it from 56% to 6%.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "sandbox"
 ---
 
-A sandbox is a containment boundary for unattended agents that bounds the blast radius.
+A sandbox is a containment layer that bounds the blast radius of an agent, but it does not by itself make exfiltration impossible or contain a live-internet eval.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

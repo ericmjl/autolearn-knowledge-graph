@@ -2,8 +2,6 @@
 title: "Kimi"
 ---
 
-Kimi is a model developed by Moonshot AI.
-
 **Type:** Tool  
 **Mentioned in:** 3 notes
 

@@ -2,7 +2,7 @@
 title: "grep"
 ---
 
-grep is a tool used to retrieve just-in-time context, alongside glob, in the hybrid Claude Code pattern.
+grep is a search tool used to retrieve just-in-time context; a zero-match result is itself information.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

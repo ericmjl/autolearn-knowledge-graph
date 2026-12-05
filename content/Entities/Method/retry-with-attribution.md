@@ -2,6 +2,8 @@
 title: "retry with attribution"
 ---
 
+Retry with attribution is a retry pattern that records a failure as environmental when it passes on identical code, instead of silently retrying.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

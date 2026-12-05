@@ -2,7 +2,7 @@
 title: "context signals"
 ---
 
-Context signals are the tokens or signals that determine what an agent keeps in context; which tokens you select outranks how many you fit.
+Context signals are the signals that determine which tokens are selected for context; they outrank context size.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

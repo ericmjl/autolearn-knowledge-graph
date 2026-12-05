@@ -2,6 +2,8 @@
 title: "raw transcripts"
 ---
 
+Raw transcripts are the word-level records of exchanges that do not make multi-agent coordination auditable; the auditable unit is the structure around each exchange.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

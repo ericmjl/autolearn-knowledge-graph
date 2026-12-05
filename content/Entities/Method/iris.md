@@ -2,7 +2,7 @@
 title: "IRIS"
 ---
 
-IRIS is a method that audits a served backend using only the returned text, fingerprinting it from random numbers or strings and detecting substitution and dilution, attributing the backend, estimating routing fraction, and sizing its query budget.
+IRIS is a backend-audit method that uses only returned text to fingerprint a served backend, detect substitution or dilution, attribute the backend, estimate routing fraction, and size its query budget.
 
 **Type:** Method  
 **Mentioned in:** 1 note

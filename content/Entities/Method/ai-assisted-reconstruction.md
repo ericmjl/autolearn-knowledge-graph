@@ -2,6 +2,8 @@
 title: "AI-assisted reconstruction"
 ---
 
+AI-assisted reconstruction is a pipeline used to recover from machine-speed campaigns that evade naive log scans.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

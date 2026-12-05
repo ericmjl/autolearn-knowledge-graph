@@ -2,6 +2,8 @@
 title: "separability"
 ---
 
+Separability is a reported measure used alongside chance-corrected agreement instead of a single average score.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

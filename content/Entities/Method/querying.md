@@ -2,6 +2,8 @@
 title: "Querying"
 ---
 
+Querying is a way to keep raw material addressable instead of replacing it with a summary: a zero-match grep result is itself information, a large source stays available for later questions, and the raw material must remain reachable.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

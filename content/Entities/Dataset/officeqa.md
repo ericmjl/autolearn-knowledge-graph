@@ -2,7 +2,7 @@
 title: "OfficeQA"
 ---
 
-OfficeQA is a dataset used to report released and archive scores for harnesses.
+OfficeQA is a dataset used to compare harness results, with released score, archive average, archive worst-case and cross-corpus Pro V2 reported.
 
 **Type:** Dataset  
 **Mentioned in:** 1 note

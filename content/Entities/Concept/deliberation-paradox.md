@@ -2,6 +2,8 @@
 title: "Deliberation paradox"
 ---
 
+The deliberation paradox is the pattern where deeper deliberation rounds compound mitigation ignorance from 72.0% to 95.0% while surface adoption drops, because the arbiter collapses rather than recovers.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

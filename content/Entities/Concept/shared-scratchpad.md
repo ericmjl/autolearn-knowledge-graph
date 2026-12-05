@@ -2,6 +2,8 @@
 title: "shared scratchpad"
 ---
 
+A shared scratchpad is the state record visible to all agents; it is verbose and hard to audit, so supervisors keep independent scratchpads and append only final responses to the global record.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

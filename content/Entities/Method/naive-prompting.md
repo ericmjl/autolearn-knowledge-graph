@@ -2,6 +2,8 @@
 title: "Naive prompting"
 ---
 
+Naive prompting is a prompting approach to resist peer pressure; in the cited test it fails with 81.0% parse failure, while structural decoupling holds 0.0%.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

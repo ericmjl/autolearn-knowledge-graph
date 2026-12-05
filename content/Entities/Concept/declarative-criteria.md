@@ -2,7 +2,7 @@
 title: "declarative criteria"
 ---
 
-Declarative criteria are the target handed to an agent instead of fixed coded steps, carrying outcome, evidence, limits, and an escape hatch.
+Declarative criteria are the target specifications handed to agents, carrying outcome, evidence, limits, and an escape hatch.
 
 **Type:** Concept  
 **Mentioned in:** 1 note

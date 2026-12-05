@@ -2,7 +2,7 @@
 title: "ReAct"
 ---
 
-ReAct is a method that interleaves reasoning and acting/observation in language models, improving over plain LLMs and chain-of-thought on tasks such as question answering, fact verification, and interactive decision-making.
+ReAct is a method that interleaves reasoning with actions or retrieval so an agent can reason, act, and observe across turns, improving context-dependent discrimination and reducing hallucination and error propagation.
 
 **Type:** Method  
 **Mentioned in:** 4 notes

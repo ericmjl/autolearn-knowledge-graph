@@ -2,7 +2,7 @@
 title: "Claude Opus"
 ---
 
-Claude Opus is a model used as a verifier.
+Claude Opus is a model used as a verifier and for analysis; it can lift ensemble scores and, in security analysis, may refuse the analysis outright.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

@@ -2,7 +2,7 @@
 title: "held-out set"
 ---
 
-A held-out set is a reserved set kept out of the loop so harness evolution stays honest and recalibration can be checked.
+A held-out set is a set kept untouched during the loop and used for final evaluation or recalibration checks.
 
 **Type:** Concept  
 **Also called:** hold-out set  

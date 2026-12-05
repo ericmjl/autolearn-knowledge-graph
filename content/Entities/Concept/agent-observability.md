@@ -9,10 +9,10 @@ Agent observability is a lifecycle, not a dashboard: watching only latency, erro
 
 ## Notes that mention it
 
-- [[Evergreen Notes/agent-observability-is-a-lifecycle-not-a-dashboard|Agent observability is a lifecycle, not a dashboard]] — "Agent observability is a lifecycle, not a dashboard"
+- [[Evergreen Notes/agent-observability-is-a-lifecycle-not-a-dashboard|Agent observability is a lifecycle, not a dashboard]] — "Agent observability is a lifecycle, not a dashboard."
 
 ## Relations
 
-- contrasts with [[Entities/Concept/dashboard|dashboard]] — "Agent observability is a lifecycle, not a dashboard" ([[Evergreen Notes/agent-observability-is-a-lifecycle-not-a-dashboard|Agent observability is a lifecycle, not a dashboard]])
+No verified relations yet.
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

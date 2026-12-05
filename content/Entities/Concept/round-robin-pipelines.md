@@ -2,6 +2,8 @@
 title: "Round-robin pipelines"
 ---
 
+Round-robin pipelines drift gradually across iterations and need intermediate checks on state transformations.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

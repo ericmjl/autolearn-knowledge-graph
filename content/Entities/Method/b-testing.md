@@ -10,7 +10,7 @@ A/B testing is a layer of the eval stack, reserved for significant changes, kept
 ## Notes that mention it
 
 - [[Evergreen Notes/capability-evals-climb-regression-suites-hold-the-line|Capability evals climb; regression suites hold the line]] — "A/B testing reserved for significant changes"
-- [[Evergreen Notes/layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]] — "A/B testing is reserved for significant changes"
+- [[Evergreen Notes/layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]] — "Evals work best as a layered stack of unit tests, model/human eval, and A/B testing"
 
 ## Relations
 

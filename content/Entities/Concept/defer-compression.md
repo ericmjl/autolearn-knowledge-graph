@@ -2,6 +2,8 @@
 title: "defer compression"
 ---
 
+Defer compression is the practice of keeping raw context addressable and postponing compression until a question exists, so step count does not turn upfront summaries into lossy guesses.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

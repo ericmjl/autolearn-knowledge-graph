@@ -45,7 +45,4 @@ Read together with the grounding note, the two sources show that grounding is a 
 - [[Entities/Method/ci-gate|CI gate]] (Method)
 - [[Entities/Method/claim-decomposition|claim decomposition]] (Method)
 - [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
-- [[Entities/Tool/managed-evaluator|managed evaluator]] (Tool)
-- [[Entities/Metric/share-of-supported-claims|share of supported claims]] (Metric)
-- [[Entities/Paper/how-to-evaluate-rag-faithfulness-with-llm-as-a-judge---langfuse|How to evaluate RAG faithfulness with LLM-as-a-judge - Langfuse]] (Paper)
 - [[Entities/Organization/langfuse|Langfuse]] (Organization)

@@ -5,10 +5,11 @@ title: "held-out evaluation"
 Held-out evaluation is the deployment-gating tier kept inaccessible while layered in-loop checks guide search; it tells you the harness improved.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
+- [[Evergreen Notes/held-out-cases-are-finite-inventory-never-a-renewable-service|Held-out cases are finite inventory, never a renewable service]] — "held-out evaluation plus cost-accuracy optimization produce agents that work beyond the benchmark"
 - [[Evergreen Notes/held-out-evaluation-gates-harness-evolution-layered-checks-only-guide-it|Held-out evaluation gates harness evolution, layered checks only guide it]] — "Layered evals tell you the harness is sound; held-out evaluation tells you it improved."
 
 ## Relations

@@ -2,7 +2,7 @@
 title: "classifiers"
 ---
 
-Classifiers are defenses that read the same environment the agent does, so they fail on the same inputs.
+Classifiers are decision components that sort inputs or requests, routing easy calls to a cheap model and escalating hard ones, but they read the same environment as the agent and are not containment.
 
 **Type:** Concept  
 **Also called:** classifier  

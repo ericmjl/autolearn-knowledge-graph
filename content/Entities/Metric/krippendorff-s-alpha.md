@@ -2,7 +2,7 @@
 title: "Krippendorff's alpha"
 ---
 
-Krippendorff's alpha is a metric used to grade judge calibration, with a usual 0.80 bar.
+Krippendorff's alpha is a metric used to score judges, with 0.80 as the usual bar.
 
 **Type:** Metric  
 **Mentioned in:** 1 note

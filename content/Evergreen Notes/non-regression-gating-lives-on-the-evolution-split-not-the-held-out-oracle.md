@@ -32,3 +32,7 @@ Build the selector on the evolution split and treat the held-out oracle as the f
 ## How it relates
 
 - Extends [[regret-guided-gating-turns-harness-selection-into-a-non-regression-decision|Regret-guided gating turns harness selection into a non-regression decision]]: A builds on B by adding the evolution-split checkpoint contract and demoting the held-out oracle to a final audit.
+
+## Entities mentioned
+
+- [[Entities/Concept/held-out-oracle|held-out oracle]] (Concept)

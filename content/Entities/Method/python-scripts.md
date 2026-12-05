@@ -2,6 +2,8 @@
 title: "Python scripts"
 ---
 
+Python scripts are scripts the model writes to grep a log, count matches, or extract rows.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

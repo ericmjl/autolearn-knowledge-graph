@@ -2,6 +2,8 @@
 title: "staged rubric change"
 ---
 
+A staged rubric change is a repair pattern for judge drift: the rubric changes behind a human review gate, the previous rubric is retained for rollback, and production failures feed back into the dataset.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "SFT"
 ---
 
+SFT is a training stage used before RL to fix search behavior without the verdict collapsing.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

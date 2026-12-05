@@ -2,14 +2,14 @@
 title: "hallucination"
 ---
 
-Hallucination is the failure mode that grounding and interleaved reasoning with retrieval reduce but cannot eliminate.
+Hallucination is the failure of a model to stick to facts or retrieved context; grounding and interleaved reasoning reduce it but cannot eliminate it or detect uncertainty.
 
 **Type:** Concept  
 **Mentioned in:** 4 notes
 
 ## Notes that mention it
 
-- [[Evergreen Notes/claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context|Claim-level faithfulness is the actionable check that a grounded model used its context]] — "lowers hallucination, yet cannot guarantee it"
+- [[Evergreen Notes/claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context|Claim-level faithfulness is the actionable check that a grounded model used its context]] — "hallucination persists, but faithfulness turns vague trust in the documents into a per-claim number with a where-to-fix payload."
 - [[Evergreen Notes/grounding-improves-when-hallucination-is-scored-per-failure-mode|Grounding improves when hallucination is scored per failure mode]] — "Grounding reduces hallucination but only holds up when hallucination is scored against an explicit failure taxonomy rather than trusted as a default."
 - [[Evergreen Notes/grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]] — "Grounding reduces hallucination but cannot eliminate it or detect uncertainty."
 - [[Evergreen Notes/interleaved-reasoning-and-acting-ground-steps-in-external-sources|Interleaved reasoning and acting ground steps in external sources]] — "reduces hallucination and error propagation"

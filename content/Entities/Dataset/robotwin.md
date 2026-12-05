@@ -2,6 +2,8 @@
 title: "RoboTwin"
 ---
 
+RoboTwin is a benchmark used to measure strict success.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

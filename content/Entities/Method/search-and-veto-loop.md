@@ -2,6 +2,8 @@
 title: "search-and-veto loop"
 ---
 
+A search-and-veto loop is a verifier procedure that searches, narrows to one claim, and emits one verdict.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

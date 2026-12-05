@@ -2,6 +2,8 @@
 title: "split preference"
 ---
 
+Split preference is a mechanism for judging equal-quality responses, used to measure whether a model prefers its own drafts regardless of quality.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -30,12 +30,10 @@ Escalation thresholds must be set from measured error rates per score band on th
 ## Entities mentioned
 
 - [[Entities/Concept/escalation-thresholds|Escalation thresholds]] (Concept)
-- [[Entities/Concept/one-global-cutoff|One global cutoff]] (Concept)
+- [[Entities/Concept/global-cutoff|global cutoff]] (Concept)
 - [[Entities/Concept/per-task-type-thresholds|Per-task-type thresholds]] (Concept)
 - [[Entities/Concept/score-band|Score band]] (Concept)
-- [[Entities/Method/cheap-calibrated-decision-model|Cheap calibrated decision model]] (Method)
-- [[Entities/Method/structured-confidence-field|Structured confidence field]] (Method)
-- [[Entities/Tool/frontier-judge|Frontier judge]] (Tool)
+- [[Entities/Method/band-mechanism|band mechanism]] (Method)
 - [[Entities/Tool/jev|Jev]] (Tool)
 - [[Entities/Tool/opus|Opus]] (Tool)
 - [[Entities/Metric/accuracy|accuracy]] (Metric)

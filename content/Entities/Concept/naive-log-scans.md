@@ -2,6 +2,8 @@
 title: "naive log scans"
 ---
 
+Naive log scans are straightforward scans of raw capture that miss the viable chain inside the noise of thousands of failed paths, so machine-speed campaigns evade them.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

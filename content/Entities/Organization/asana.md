@@ -2,17 +2,17 @@
 title: "Asana"
 ---
 
-An organization whose source describes a fan-out mechanism for AI Teammates executions, with up to seven distinct types of LLM calls evaluated separately per execution type.
+Asana is an organization that evaluates models separately per execution type with a four-stage pipeline and turns results into per-call-type model recommendations.
 
 **Type:** Organization  
 **Mentioned in:** 1 note
 
 ## Notes that mention it
 
-- [[Evergreen Notes/layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]] — "The Asana source supplies the fan-out mechanism"
+- [[Evergreen Notes/layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]] — "According to the Asana source, the fan-out mechanism is that a single AI Teammates execution"
 
 ## Relations
 
-No verified relations yet.
+- proposed [[Entities/Paper/how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates|How Asana built a custom LLM evaluation framework for AI Teammates]] — "[notes-on-how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana\|How Asana built a custom LLM evaluation framework for AI Teammates • Asana]" ([[Evergreen Notes/layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

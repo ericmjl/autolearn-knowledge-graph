@@ -2,6 +2,8 @@
 title: "Self-comparison tie test"
 ---
 
+The self-comparison tie test is a control pattern that places the same response in both positions of a pairwise comparison and demands a tie, exposing position bias when a judge does not.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

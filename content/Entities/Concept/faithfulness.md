@@ -2,7 +2,7 @@
 title: "faithfulness"
 ---
 
-Faithfulness is a check that scores an answer against the exact documents retrieved for it, splitting the answer into atomic claims and measuring the share supported by that context.
+Faithfulness is a check that scores an answer against the exact documents retrieved for it by splitting the answer into atomic factual statements, labeling each claim supported or unsupported by the retrieved context, and taking the share of supported claims as the score.
 
 **Type:** Concept  
 **Mentioned in:** 1 note
@@ -13,6 +13,6 @@ Faithfulness is a check that scores an answer against the exact documents retrie
 
 ## Relations
 
-- improves on [[Entities/Concept/grounding|grounding]] — "Grounding, as the linked note argues, anchors a model in external documents and lowers hallucination, yet cannot guarantee it: the model can still misread, blend, or ignore the retrieved context. Faithfulness closes that gap" ([[Evergreen Notes/claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context|Claim-level faithfulness is the actionable check that a grounded model used its context]])
+No verified relations yet.
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

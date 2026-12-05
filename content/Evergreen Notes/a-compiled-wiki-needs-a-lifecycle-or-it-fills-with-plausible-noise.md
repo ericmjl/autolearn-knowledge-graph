@@ -45,7 +45,6 @@ Start with the minimal wiki, then add confidence, supersession, and decay when t
 - [[Entities/Concept/flat-index|Flat index]] (Concept)
 - [[Entities/Concept/hybrid-search|hybrid search]] (Concept)
 - [[Entities/Concept/lifecycle|Lifecycle]] (Concept)
-- [[Entities/Concept/plausible-noise|Plausible noise]] (Concept)
 - [[Entities/Concept/retention-decay|retention decay]] (Concept)
 - [[Entities/Concept/schema-document|Schema document]] (Concept)
 - [[Entities/Concept/supersession|supersession]] (Concept)

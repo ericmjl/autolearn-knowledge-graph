@@ -2,6 +2,8 @@
 title: "search tasks"
 ---
 
+Search tasks are the proposer-visible tasks in the evolution pool, split with proposer-hidden selection tasks with matched distributions.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

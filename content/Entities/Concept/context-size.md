@@ -2,6 +2,8 @@
 title: "context size"
 ---
 
+Context size is the amount of context that fits; it is outranked by context signals.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

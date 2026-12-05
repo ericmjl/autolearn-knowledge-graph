@@ -40,10 +40,11 @@ Start with an exposure ledger before the harness: count genuinely hard cases, sp
 ## Entities mentioned
 
 - [[Entities/Concept/exposure-ledger|Exposure ledger]] (Concept)
-- [[Entities/Concept/four-channels|Four channels]] (Concept)
+- [[Entities/Concept/harness|harness]] (Concept)
 - [[Entities/Concept/held-out-cases|Held-out cases]] (Concept)
-- [[Entities/Concept/holdout-discipline|Holdout discipline]] (Concept)
+- [[Entities/Concept/held-out-evaluation|held-out evaluation]] (Concept)
+- [[Entities/Concept/metering|metering]] (Concept)
 - [[Entities/Concept/read-only-rules|Read-only rules]] (Concept)
-- [[Entities/Concept/route-control|Route-control]] (Concept)
-- [[Entities/Method/refill-from-production|Refill from production]] (Method)
-- [[Entities/Tool/eval-harness|Eval harness]] (Tool)
+- [[Entities/Method/cost-accuracy-optimization|cost-accuracy optimization]] (Method)
+- [[Entities/Paper/your-held-out-cases-get-spent-the-moment-the-agent-sees-them|Your held-out cases get spent the moment the agent sees them]] (Paper)
+- [[Entities/Organization/sygentai|SygentAI]] (Organization)

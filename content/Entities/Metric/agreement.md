@@ -2,7 +2,7 @@
 title: "agreement"
 ---
 
-Agreement is a metric for how closely a judge's scores track human labels; it is used to trigger re-calibration, gate alerts and release, and is checked against thresholds such as 0.6/0.7 or 0.8.
+Agreement is a metric measuring how closely a judge or evaluator matches humans, used to trigger re-calibration and to gate alerts and release.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

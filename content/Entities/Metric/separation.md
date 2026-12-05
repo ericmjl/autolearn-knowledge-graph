@@ -2,6 +2,8 @@
 title: "separation"
 ---
 
+Separation is the gap between candidate and baseline that a capability suite reports, showing whether it still discriminates rather than only showing a high mean pass rate.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "reliability-aware evals"
 ---
 
+Reliability-aware evals report where a run failed alongside whether it passed, pin the success criterion to end-state artifacts, and gate releases on the same verifier used to select or reject candidates, not on pass^k alone.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

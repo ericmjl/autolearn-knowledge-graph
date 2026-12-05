@@ -2,6 +2,8 @@
 title: "decoding-aware stage"
 ---
 
+A decoding-aware stage is a behavioral stage for artifact-level checks that looks at encoding, channel switches and action cadence rather than matching strings in a log.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

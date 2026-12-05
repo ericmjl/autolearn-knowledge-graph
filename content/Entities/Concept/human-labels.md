@@ -2,7 +2,7 @@
 title: "Human labels"
 ---
 
-Human labels are people-provided labels used to calibrate production faithfulness judges and to check whether judge scores agree with people on live traffic.
+Human labels are labels from people used to calibrate a judge's scores against live traffic and to check agreement on a sample.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

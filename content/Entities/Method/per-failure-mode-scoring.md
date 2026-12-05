@@ -2,14 +2,14 @@
 title: "Per-failure-mode scoring"
 ---
 
-Per-failure-mode scoring is a method that answers what broke after a response is generated.
+Per-failure-mode scoring is a method that shows what broke after a response is generated.
 
 **Type:** Method  
 **Mentioned in:** 1 note
 
 ## Notes that mention it
 
-- [[Evergreen Notes/grounding-holds-only-when-every-rag-stage-fails-closed|Grounding holds only when every RAG stage fails closed]] — "The per-failure-mode scoring from the grounding note answers what broke after a response is generated"
+- [[Evergreen Notes/grounding-holds-only-when-every-rag-stage-fails-closed|Grounding holds only when every RAG stage fails closed]] — "per-failure-mode scoring shows what broke after a response is generated"
 
 ## Relations
 

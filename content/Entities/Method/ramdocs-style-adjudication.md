@@ -2,6 +2,8 @@
 title: "RAMDocs-style adjudication"
 ---
 
+RAMDocs-style adjudication is an adjudication pattern that assumes the aggregator weighs conflicting evidence.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

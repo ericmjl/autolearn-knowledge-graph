@@ -2,6 +2,8 @@
 title: "perimeter"
 ---
 
+A perimeter is the security boundary around a live-internet cyber eval that keeps the live internet outside it, held by restricted outbound traffic and cloud-level firewalls and security groups even after an escape.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

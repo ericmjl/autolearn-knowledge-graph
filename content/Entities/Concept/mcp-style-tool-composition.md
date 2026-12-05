@@ -2,6 +2,8 @@
 title: "MCP-style tool composition"
 ---
 
+MCP-style tool composition is the mechanism by which MCP lets users mix tools from different sources, expanding what agents can do; mixing private-data access, untrusted content, and external communication creates the lethal trifecta.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

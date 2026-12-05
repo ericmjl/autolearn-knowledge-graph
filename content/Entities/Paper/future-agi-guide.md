@@ -2,6 +2,8 @@
 title: "Future AGI guide"
 ---
 
+Future AGI guide is a guide that supplies a cadence for LLM judges: monthly calibration over a human gold-set, Cohen's kappa tracked against a 0.6 bar, and quarterly refresh of the stalest entries.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

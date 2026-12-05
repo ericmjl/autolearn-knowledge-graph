@@ -2,6 +2,8 @@
 title: "Stale action"
 ---
 
+A stale action is the failure mode where an agent reads a newly revised requirement without checking the plan, producing an action that no longer matches the plan.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

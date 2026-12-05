@@ -2,14 +2,14 @@
 title: "Overfitting to a benchmark"
 ---
 
-Overfitting to a benchmark is a failure mode in which a benchmark result masks cost and complexity.
+Overfitting to a benchmark is a failure mode that masks cost and complexity.
 
 **Type:** Concept  
 **Mentioned in:** 1 note
 
 ## Notes that mention it
 
-- [[Evergreen Notes/golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases|Golden sets built from production traffic beat benchmarks built from imagined edge cases]] — "The evals evergreen holds that overfitting to a benchmark masks cost and complexity"
+- [[Evergreen Notes/golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases|Golden sets built from production traffic beat benchmarks built from imagined edge cases]] — "overfitting to a benchmark masks cost and complexity"
 
 ## Relations
 

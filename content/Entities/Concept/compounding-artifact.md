@@ -9,7 +9,7 @@ A compounding artifact is a wiki that accumulates knowledge over time, with cros
 
 ## Notes that mention it
 
-- [[Evergreen Notes/a-compiled-wiki-needs-a-lifecycle-or-it-fills-with-plausible-noise|A compiled wiki needs a lifecycle or it fills with plausible noise]] — "The sampled evergreen frames the wiki as a compounding artifact with cross-references and a lint pass over contradictions"
+- [[Evergreen Notes/a-compiled-wiki-needs-a-lifecycle-or-it-fills-with-plausible-noise|A compiled wiki needs a lifecycle or it fills with plausible noise]] — "frames the wiki as a compounding artifact with cross-references and a lint pass over contradictions"
 
 ## Relations
 

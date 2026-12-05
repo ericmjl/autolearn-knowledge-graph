@@ -2,6 +2,8 @@
 title: "Stale retrieval rate"
 ---
 
+Stale retrieval rate is a lagging metric for corpus decay, surfacing after stale documents appear in live queries, while coverage drift leads.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

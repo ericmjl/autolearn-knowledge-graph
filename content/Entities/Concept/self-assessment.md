@@ -2,6 +2,8 @@
 title: "self-assessment"
 ---
 
+A self-assessment is an agent-reported signal such as a green exit code, not a measurement; it is replaced by an assertion on state the agent did not author.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -35,15 +35,15 @@ Neither input alone covers the whole path from raw traffic to a trustworthy rele
 
 ## Entities mentioned
 
+- [[Entities/Concept/accuracy-only-evaluation|accuracy-only evaluation]] (Concept)
+- [[Entities/Concept/benchmarks-built-from-imagined-edge-cases|benchmarks built from imagined edge cases]] (Concept)
 - [[Entities/Concept/distribution-match|Distribution match]] (Concept)
-- [[Entities/Concept/frozen-set|Frozen set]] (Concept)
+- [[Entities/Concept/golden-set|golden set]] (Concept)
 - [[Entities/Concept/overfitting-to-a-benchmark|Overfitting to a benchmark]] (Concept)
-- [[Entities/Concept/production-inputs|Production inputs]] (Concept)
-- [[Entities/Concept/public-benchmark|Public benchmark]] (Concept)
+- [[Entities/Concept/production-traffic|production traffic]] (Concept)
 - [[Entities/Concept/regression-suite|regression suite]] (Concept)
-- [[Entities/Method/binary-or-analytic-rubrics|Binary or analytic rubrics]] (Method)
+- [[Entities/Method/b-test|A/B test]] (Method)
+- [[Entities/Method/binary-rubrics|binary rubrics]] (Method)
 - [[Entities/Tool/git|git]] (Tool)
 - [[Entities/Dataset/golden-dataset|Golden dataset]] (Dataset)
-- [[Entities/Dataset/product-specific-eval-set|Product-specific eval set]] (Dataset)
-- [[Entities/Metric/accuracy|accuracy]] (Metric)
 - [[Entities/Metric/cost-per-call|Cost per call]] (Metric)

@@ -2,6 +2,8 @@
 title: "re-calibration"
 ---
 
+Re-calibration is the immediate re-checking of judge calibration when agreement between the judge and humans decays more than 0.05, rather than waiting for the monthly cadence.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

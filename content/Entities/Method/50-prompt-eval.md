@@ -2,6 +2,8 @@
 title: "50-prompt eval"
 ---
 
+A 50-prompt eval is a check run from one's own prompts with a quality floor per tier before enabling model routing.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

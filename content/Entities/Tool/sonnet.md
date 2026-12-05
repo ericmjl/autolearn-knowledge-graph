@@ -2,6 +2,8 @@
 title: "Sonnet"
 ---
 
+Sonnet is a model used as a premium baseline in model-routing cost comparisons.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

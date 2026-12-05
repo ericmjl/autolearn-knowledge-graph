@@ -2,6 +2,8 @@
 title: "Open-ended swarming"
 ---
 
+Open-ended swarming is unstructured LLM interaction among agents, contrasted with deliberate graph structure; it introduces emergent dialects, protocol drift and observability gaps.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

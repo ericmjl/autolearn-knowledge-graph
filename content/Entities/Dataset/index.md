@@ -2,15 +2,16 @@
 title: "Dataset entities"
 ---
 
-95 Dataset entities extracted from the wiki's notes. Sorted by how many notes mention them.
+94 Dataset entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
-- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (8): SWE-Bench Verified is a software-engineering benchmark/dataset used to measure agent success or resolve rates, with scores reported as percentages.
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (8): SWE-Bench Verified is a benchmark used to measure agent pass rates on software-engineering tasks.
 - [[Entities/Dataset/hotpotqa|HotpotQA]] (6): HotpotQA is a multi-hop question-answering dataset used to evaluate retrieval, verification, and reasoning systems.
+- [[Entities/Dataset/terminal-bench-2.0|Terminal-Bench 2.0]] (4): Terminal-Bench 2.0 is a benchmark used to measure agent success and held-out pass rates.
 - [[Entities/Dataset/gsm8k|GSM8K]] (3): GSM8K is a dataset or benchmark used to score model accuracy on arithmetic reasoning.
 - [[Entities/Dataset/terminal-bench|Terminal-Bench]] (3): Terminal-Bench is a benchmark used to measure agent pass rates and long-horizon agent performance.
-- [[Entities/Dataset/terminal-bench-2.0|Terminal-Bench 2.0]] (3): Terminal-Bench 2.0 is a benchmark used to measure agent success and held-out pass rates.
 - [[Entities/Dataset/2wikimultihopqa|2WikiMultiHopQA]] (2): 2WikiMultiHopQA is a multi-hop question-answering dataset used to evaluate entailment and retrieval on multi-hop questions.
 - [[Entities/Dataset/alfworld|ALFWorld]] (2): ALFWorld is a dataset/benchmark for interactive decision-making, used to compare language-model agents and to test whether gains transfer beyond training success.
+- [[Entities/Dataset/bird|BIRD]] (2): BIRD is a dataset used to measure mean execution accuracy.
 - [[Entities/Dataset/calibration-set|calibration set]] (2): A calibration set is a frozen, versioned set kept stable for judge validation and release gating.
 - [[Entities/Dataset/claw-swe-bench|Claw-SWE-Bench]] (2): Claw-SWE-Bench is a coding-agent benchmark whose cleanup lowers Pass@1 for every model tested, showing inflated scores can be answer retrieval rather than coding ability.
 - [[Entities/Dataset/code-contest|Code Contest]] (2): Code Contest is a benchmark used to compare generation and search strategies, including AB-MCTS against repeated sampling and standard MCTS.
@@ -31,10 +32,9 @@ title: "Dataset entities"
 - [[Entities/Dataset/appworld|AppWorld]] (1): AppWorld is a dataset used to measure whether agents interact with injected gold solutions; in it, 97.54 percent of runs see documentation stating that a command returns the complete solution while fewer than one percent call it.
 - [[Entities/Dataset/areal-boba-106k|AReaL-boba-106k]] (1): AReaL-boba-106k is a dataset of questions used to sample k=8 solutions for filtering and training.
 - [[Entities/Dataset/behavioral-suite|behavioral suite]] (1)
-- [[Entities/Dataset/bird|BIRD]] (1): BIRD is a dataset used to measure mean execution accuracy.
 - [[Entities/Dataset/browsecomp|BrowseComp]] (1): BrowseComp is a benchmark on which accuracy scores are reported.
 - [[Entities/Dataset/browsecomp-plus|BrowseComp-Plus]] (1)
-- [[Entities/Dataset/capability_suite|capability_suite]] (1): capability_suite is a dataset checked by a minimal release gate set, alongside regression_suite, reliability, trajectory, judge calibration and economics.
+- [[Entities/Dataset/capability_suite|capability_suite]] (1)
 - [[Entities/Dataset/chatbot-arena|Chatbot Arena]] (1)
 - [[Entities/Dataset/codeagentbench|CodeAgentBench]] (1): CodeAgentBench is a manually curated benchmark of five Python projects with 101 samples, used to measure repo-level task performance.
 - [[Entities/Dataset/constraintrot|ConstraintRot]] (1): ConstraintRot is a benchmark of long-horizon agent scenarios with deterministic grading, run across seven models.
@@ -45,7 +45,7 @@ title: "Dataset entities"
 - [[Entities/Dataset/deployment-samples|deployment samples]] (1)
 - [[Entities/Dataset/entity-swap|Entity Swap]] (1): Entity Swap is a sub-test within the Epi-Scale synthetic stress test.
 - [[Entities/Dataset/epi-scale|Epi-Scale]] (1): Epi-Scale is a synthetic stress test with 2,250 adversarial records.
-- [[Entities/Dataset/facts-search|FACTS-Search]] (1)
+- [[Entities/Dataset/facts-search|FACTS-Search]] (1): FACTS-Search is a dataset on which agent ensembles are scored, with published SOTA of 89.4.
 - [[Entities/Dataset/fever|Fever]] (1)
 - [[Entities/Dataset/fixed-dataset|fixed dataset]] (1): A fixed dataset is the dataset on which offline evaluation runs an app before it ships.
 - [[Entities/Dataset/gaokao2023|Gaokao2023]] (1): Gaokao2023 is a dataset used to measure model performance.
@@ -53,7 +53,7 @@ title: "Dataset entities"
 - [[Entities/Dataset/gpqa-diamond|GPQA-Diamond]] (1): GPQA-Diamond is a benchmark whose accuracy is used to gauge route-level behavior.
 - [[Entities/Dataset/halubench|HaluBench]] (1): HaluBench is a natural hallucination detection benchmark.
 - [[Entities/Dataset/held-out-human-preference-panel|held-out human-preference panel]] (1): A held-out human-preference panel is a quarterly-refreshed set used to re-check an audit floor.
-- [[Entities/Dataset/human-gold-set|human gold-set]] (1)
+- [[Entities/Dataset/human-gold-set|human gold-set]] (1): A human gold-set is a 200-to-500-trace set used for monthly calibration runs, with Cohen's kappa tracked against a 0.6 bar.
 - [[Entities/Dataset/human-labeled-first-mistake-annotations|human-labeled first-mistake annotations]] (1): Human-labeled first-mistake annotations are human-labeled annotations of the first mistake, used to train a small verifier.
 - [[Entities/Dataset/humaneval|HumanEval]] (1): HumanEval is a benchmark used to evaluate MetaGPT.
 - [[Entities/Dataset/hybrid-sensitive-subset|hybrid-sensitive subset]] (1): The hybrid-sensitive subset is a set of queries where BM25 and dense rankings actually differ.
@@ -75,18 +75,17 @@ title: "Dataset entities"
 - [[Entities/Dataset/multi-host-bench|Multi-Host Bench]] (1): Multi-Host Bench is a benchmark of multi-host networks and representative environments used to measure attack success.
 - [[Entities/Dataset/multihop-rag|MultiHop-RAG]] (1): MultiHop-RAG is a dataset used to evaluate retrieval on multi-hop queries, with results reported as Hits@10 and MRR@10.
 - [[Entities/Dataset/nq|NQ]] (1)
-- [[Entities/Dataset/officeqa|OfficeQA]] (1): OfficeQA is a dataset used to report released and archive scores for harnesses.
+- [[Entities/Dataset/officeqa|OfficeQA]] (1): OfficeQA is a dataset used to compare harness results, with released score, archive average, archive worst-case and cross-corpus Pro V2 reported.
 - [[Entities/Dataset/officeqa-pro-v2|OfficeQA Pro v2]] (1): OfficeQA Pro v2 is a dataset used to measure model performance.
 - [[Entities/Dataset/offline-test-cases|offline test cases]] (1): Offline test cases are cases added to an offline dataset from production failures and failing traces so an offline run can guard against the same failure after a prompt or pipeline fix.
 - [[Entities/Dataset/polaris|Polaris]] (1)
 - [[Entities/Dataset/posttrainbench|PostTrainBench]] (1)
-- [[Entities/Dataset/product-specific-eval-set|Product-specific eval set]] (1): A product-specific eval set is a continuously maintained regression suite for behavior, not a one-time benchmark score.
 - [[Entities/Dataset/public-agent-trajectories|public agent trajectories]] (1): Public agent trajectories are a dataset of agent trajectories with decoded reasoning blocks.
-- [[Entities/Dataset/regression_suite|regression_suite]] (1)
+- [[Entities/Dataset/regression_suite|regression_suite]] (1): A regression_suite is a dataset of regression tests built from incidents, checked in a minimal release gate set at a 1.0 pass rate.
 - [[Entities/Dataset/replay-datasets|replay datasets]] (1)
 - [[Entities/Dataset/rewardbench|RewardBench]] (1)
-- [[Entities/Dataset/robotwin|RoboTwin]] (1)
-- [[Entities/Dataset/specbench|SpecBench]] (1)
+- [[Entities/Dataset/robotwin|RoboTwin]] (1): RoboTwin is a benchmark used to measure strict success.
+- [[Entities/Dataset/specbench|SpecBench]] (1): SpecBench is a benchmark in which frontier agents are tested on visible tests and held-out tests that exercise the same features together.
 - [[Entities/Dataset/squad|SQuAD]] (1): SQuAD is a single-hop dataset used as a comparison point for entailment accuracy.
 - [[Entities/Dataset/swe-bench-multilingual|SWE-bench Multilingual]] (1)
 - [[Entities/Dataset/synthetic-data|synthetic data]] (1)

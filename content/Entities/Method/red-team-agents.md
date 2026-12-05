@@ -2,7 +2,7 @@
 title: "red-team agents"
 ---
 
-Red-team agents are agents used to rebuild covert channels and probe isolation, such as cache timing, shared-storage write bursts, CPU-time competition and TLS certificate caches.
+Red-team agents are agents used to probe containment setups and find escape paths and side channels.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

@@ -2,6 +2,8 @@
 title: "screen-and-promote loop"
 ---
 
+A screen-and-promote loop is a technique that screens cheaply, promotes only after a win repeats across trials, and pushes each fix toward core as far as it honestly goes.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

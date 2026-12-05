@@ -1,0 +1,18 @@
+---
+title: "Opus 4.5"
+---
+
+**Type:** Tool  
+**Mentioned in:** 2 notes
+
+## Notes that mention it
+
+- [[Evergreen Notes/in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions|In-window tails keep precision; artifacts carry the commitment across sessions]] — "Under Opus 4.5, the anxiety largely went away"
+- [[Source Notes/notes-on-harness-design-for-long-running-apps|Notes on: Harness design for long-running apps]] — "Opus 4.5 largely removed that behavior on its own"
+
+## Relations
+
+- contrasts with [[Entities/Tool/claude-sonnet-4.5|Claude Sonnet-4.5]] — "Sonnet 4.5 exhibited context anxiety strongly enough that compaction alone was insufficient for strong long-task performance, so context resets with a structured handoff carrying previous state and next steps became essential. Opus 4.5 largely removed that behavior on its own" ([[Source Notes/notes-on-harness-design-for-long-running-apps|Notes on: Harness design for long-running apps]])
+- contrasts with [[Entities/Tool/claude-sonnet-4.5|Claude Sonnet-4.5]] — "Under Sonnet 4.5, context anxiety was strong enough that compaction alone could not support long tasks, so context resets with structured handoff files became essential, each carrying the prior agent's state and next steps. Under Opus 4.5, the anxiety largely went away" ([[Evergreen Notes/in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions|In-window tails keep precision; artifacts carry the commitment across sessions]])
+
+Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

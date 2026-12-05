@@ -2,7 +2,7 @@
 title: "Building effective agents"
 ---
 
-"Building effective agents" is an Anthropic paper that supplies the call-separation principle: guardrails and evals work better when they are their own call, with parallelization across independent subtasks.
+Building effective agents is an Anthropic paper that supplies the call-separation principle: guardrails and evals work better when they are their own call, with parallelization across independent subtasks.
 
 **Type:** Paper  
 **Mentioned in:** 1 note

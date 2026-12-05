@@ -5,14 +5,15 @@ title: "harness"
 The harness is the setup around the model that can carry contamination, separate from the prompt itself.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model|Contamination can come from the prompt itself, not only from the harness around the model]] — "Contamination can come from the prompt itself, not only from the harness around the model."
+- [[Evergreen Notes/held-out-cases-are-finite-inventory-never-a-renewable-service|Held-out cases are finite inventory, never a renewable service]] — "so an eval harness needs an accounting discipline"
 
 ## Relations
 
-No verified relations yet.
+- depends on [[Entities/Concept/exposure-ledger|Exposure ledger]] — "Start with an exposure ledger before the harness" ([[Evergreen Notes/held-out-cases-are-finite-inventory-never-a-renewable-service|Held-out cases are finite inventory, never a renewable service]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

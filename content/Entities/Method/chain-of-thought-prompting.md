@@ -2,7 +2,7 @@
 title: "Chain-of-thought prompting"
 ---
 
-Chain-of-thought prompting is a prompting method for judges that can sometimes raise self-preference bias rather than lower it.
+Chain-of-thought prompting is a prompting technique for judges; it can sometimes raise self-preference bias rather than lower it.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

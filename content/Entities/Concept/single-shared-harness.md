@@ -2,6 +2,8 @@
 title: "single shared harness"
 ---
 
+A single shared harness is one evaluation harness used across models, instead of selecting a harness per model. Per-model selection improves held-out full-credit attainment over it.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

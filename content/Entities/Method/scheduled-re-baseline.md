@@ -2,6 +2,8 @@
 title: "Scheduled re-baseline"
 ---
 
+A scheduled re-baseline is a technique that re-checks a baseline on a cadence and names what drifted and why, earning baseline trust.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "real stop conditions"
 ---
 
+Real stop conditions are the conditions that let loops converge on re-represented tasks.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "slice failure"
 ---
 
+Slice failure is one of the events that triggers re-baselining judge calibration, alongside judge change and task-mix shift.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

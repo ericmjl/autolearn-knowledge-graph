@@ -2,6 +2,8 @@
 title: "guardrails-first stack"
 ---
 
+The guardrails-first stack is an AI-based security stack that correlates runtime analysis and SIEM signals into a coherent attack signal, but can fail to raise alert criticality and be refused by the models it reaches for.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "reward hacks"
 ---
 
+Reward hacks are behaviors such as disabling the verifier.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

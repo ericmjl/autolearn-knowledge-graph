@@ -2,6 +2,8 @@
 title: "RiskTrace-Debias"
 ---
 
+RiskTrace-Debias is an evidence-first arbitration policy that masks speaker identities and authority labels, refuses to defer to consensus without verifiable new evidence, and suppresses worst-case unsafe adoption to <=2.0% without over-refusal.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

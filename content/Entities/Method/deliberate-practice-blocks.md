@@ -2,8 +2,6 @@
 title: "deliberate practice blocks"
 ---
 
-Deliberate practice blocks are one of four interventions in delegated domains, listed alongside dual-mode competency, explain-then-code and review-as-skill-exercise.
-
 **Type:** Method  
 **Mentioned in:** 1 note
 

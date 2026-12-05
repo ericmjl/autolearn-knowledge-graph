@@ -9,7 +9,7 @@ The novelty cliff is the point after which teams relax as the input distribution
 
 ## Notes that mention it
 
-- [[Evergreen Notes/user-drift-not-system-drift-ages-the-eval-set|User drift, not system drift, ages the eval set]] — "Everyone else relaxes after the novelty cliff"
+- [[Evergreen Notes/user-drift-not-system-drift-ages-the-eval-set|User drift, not system drift, ages the eval set]] — "Everyone else relaxes after the novelty cliff."
 
 ## Relations
 

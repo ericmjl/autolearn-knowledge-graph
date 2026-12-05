@@ -2,7 +2,7 @@
 title: "checkable goals"
 ---
 
-Checkable goals are goals that carry the end state, the evidence, the limits, and the escape hatch; with incomplete criteria, they become a gaming surface.
+Checkable goals carry the end state, the evidence, the limits, and the escape hatch; a checkable goal with incomplete criteria is a gaming surface.
 
 **Type:** Concept  
 **Mentioned in:** 1 note

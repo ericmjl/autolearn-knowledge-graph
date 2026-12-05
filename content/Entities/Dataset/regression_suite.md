@@ -2,6 +2,8 @@
 title: "regression_suite"
 ---
 
+A regression_suite is a dataset of regression tests built from incidents, checked in a minimal release gate set at a 1.0 pass rate.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "Discriminability"
 ---
 
-Discriminability is a judge-quality screen for whether a judge can tell good answers from bad; it is checked alongside self-preference, not reputation or size.
+Discriminability is a judge property measuring what the judge can tell apart, separating good answers from bad.
 
 **Type:** Concept  
 **Mentioned in:** 5 notes

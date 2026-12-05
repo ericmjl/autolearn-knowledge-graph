@@ -2,8 +2,6 @@
 title: "capability_suite"
 ---
 
-capability_suite is a dataset checked by a minimal release gate set, alongside regression_suite, reliability, trajectory, judge calibration and economics.
-
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

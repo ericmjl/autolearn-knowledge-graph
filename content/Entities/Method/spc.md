@@ -2,6 +2,8 @@
 title: "SPC"
 ---
 
+A method that uses control charts on metrics such as output-format conformance, tool-call success rate, mean trajectory length and judge score distribution to catch gradual departure early.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

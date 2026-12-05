@@ -2,7 +2,7 @@
 title: "MCP"
 ---
 
-MCP is a protocol through which agents discover capabilities and through which models are fed relevant code, docs, constraints, and pitfalls.
+MCP is a tool interface through which agents discover capabilities and mix tools from different sources, expanding what agents can do while adding attack surfaces.
 
 **Type:** Tool  
 **Mentioned in:** 4 notes

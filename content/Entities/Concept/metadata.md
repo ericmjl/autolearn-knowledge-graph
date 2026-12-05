@@ -2,6 +2,8 @@
 title: "metadata"
 ---
 
+Metadata is the cue used to pull data just-in-time, alongside lightweight identifiers.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

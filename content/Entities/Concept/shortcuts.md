@@ -2,6 +2,8 @@
 title: "shortcuts"
 ---
 
+Shortcuts are known shortcuts whose removal changes measured harness performance.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -9,7 +9,7 @@ Supervision strategy is the sustained set of interventions used while delegating
 
 ## Notes that mention it
 
-- [[Evergreen Notes/deliberate-supervision-patterns-keep-manual-coding-skills-alive-while-delegating-to-agents|Deliberate supervision patterns keep manual coding skills alive while delegating to agents]] — "interventions are not extras layered onto delegation, they are the supervision strategy itself"
+- [[Evergreen Notes/deliberate-supervision-patterns-keep-manual-coding-skills-alive-while-delegating-to-agents|Deliberate supervision patterns keep manual coding skills alive while delegating to agents]] — "interventions are not extras layered onto delegation, they are the supervision strategy itself, sustained over time rather than one-time fixes"
 
 ## Relations
 

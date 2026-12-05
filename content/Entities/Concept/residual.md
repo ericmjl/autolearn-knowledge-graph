@@ -2,6 +2,8 @@
 title: "residual"
 ---
 
+A residual is the leftover component of the score gap between a baseline and an evolved harness after overfitting and test-time scaling, carrying only a small share of reported gains.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

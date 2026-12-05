@@ -2,6 +2,8 @@
 title: "FACTS-Search"
 ---
 
+FACTS-Search is a dataset on which agent ensembles are scored, with published SOTA of 89.4.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

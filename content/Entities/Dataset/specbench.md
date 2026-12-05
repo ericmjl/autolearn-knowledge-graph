@@ -2,6 +2,8 @@
 title: "SpecBench"
 ---
 
+SpecBench is a benchmark in which frontier agents are tested on visible tests and held-out tests that exercise the same features together.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

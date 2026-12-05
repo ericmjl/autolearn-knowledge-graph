@@ -13,6 +13,6 @@ The OWASP cheat sheet is a paper that adds the controls retrieval alone cannot p
 
 ## Relations
 
-No verified relations yet.
+- contrasts with [[Entities/Concept/grounding-evidence|Grounding evidence]] — "The grounding evidence shows that retrieval anchors the model to supplied sources, but the model can still misread, blend, or ignore that context; the OWASP cheat sheet adds the half retrieval alone cannot provide" ([[Evergreen Notes/grounding-holds-only-when-every-rag-stage-fails-closed|Grounding holds only when every RAG stage fails closed]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

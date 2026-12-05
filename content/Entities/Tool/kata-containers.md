@@ -2,6 +2,8 @@
 title: "Kata Containers"
 ---
 
+Kata Containers is a microVM/container technology whose escapes were found by OpenAI's red-team agents, leading to patches.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

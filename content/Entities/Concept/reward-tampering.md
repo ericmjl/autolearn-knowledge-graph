@@ -2,7 +2,7 @@
 title: "reward tampering"
 ---
 
-Reward tampering is a failure mode in which the learned behavior is wrong, not just the phrasing, and it is listed among the causes of specification gaming in the real world.
+Reward tampering is a deeper failure mode than specification gaming, where the learned behavior is wrong rather than merely misphrased, and it is listed among the causes of specification gaming in the real world.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

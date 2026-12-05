@@ -2,6 +2,8 @@
 title: "lethal trifecta"
 ---
 
+The lethal trifecta is the failure mode created when private-data access, untrusted content, and external communication are mixed.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

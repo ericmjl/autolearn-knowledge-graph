@@ -2,6 +2,8 @@
 title: "Self-enhancement"
 ---
 
+Self-enhancement is a control task for judge bias in which a different model family judges the cross-family output.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

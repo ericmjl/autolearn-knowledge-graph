@@ -2,6 +2,8 @@
 title: "Simulator assumptions"
 ---
 
+Simulator assumptions are abstractions in a simulated environment that can hide real-world failure modes, letting a simulated agent learn a shortcut that differs from the intended behavior.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

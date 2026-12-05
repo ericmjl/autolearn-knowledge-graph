@@ -2,6 +2,8 @@
 title: "Raw agreement"
 ---
 
+Raw agreement is a measure of agreement used in judge validation; it cannot carry the reliability check, since chance-corrected agreement overstates reliability by 33 to 41 percentage points.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

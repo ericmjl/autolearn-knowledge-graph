@@ -39,6 +39,7 @@
 - [[notes-on-agent-runtime-budget-one-ceiling-retries-included-len-p-van-der-hof|Agent runtime budget: one ceiling, retries included | Len P. van der Hof]]
 - [[notes-on-multi-agent-coordination-drift-the-cheapest-fix-is-not-fanning-out|Multi Agent Coordination Drift: The Cheapest Fix Is Not Fanning Out]]
 - [[notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows|Harness-Bench: Evaluating Agent Harnesses across Models and Realistic Workflows]]
+- [[notes-on-ai-router-v-m-srazil-et-na-polovinu-te-ale-bloud-naslepo-ai-founders|AI router vám srazil účet na polovinu. Teď ale bloudí naslepo. - AI Founders]]
 
 ## Notes
 

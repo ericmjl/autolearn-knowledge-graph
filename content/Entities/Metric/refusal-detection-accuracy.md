@@ -2,6 +2,8 @@
 title: "refusal-detection accuracy"
 ---
 
+Refusal-detection accuracy is a metric for measuring how accurately a model detects refusals.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

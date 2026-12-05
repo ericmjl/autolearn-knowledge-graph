@@ -2,15 +2,14 @@
 title: "Frontier judge"
 ---
 
-A frontier judge is a model used for escalation and judging that cannot locate the first mistake and is biased toward over- or under-flagging.
+Frontier judges are judge models that receive the uncertain band; they cannot reliably locate the first mistake and are biased toward over- or under-flagging.
 
 **Type:** Tool  
 **Also called:** Frontier judges  
-**Mentioned in:** 2 notes
+**Mentioned in:** 1 note
 
 ## Notes that mention it
 
-- [[Evergreen Notes/escalation-thresholds-come-from-measured-error-rates-per-score-band|Escalation thresholds come from measured error rates per score band]] — "routes only the uncertain band to a frontier judge"
 - [[Evergreen Notes/first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals|First-mistake localization is the missing signal in reliability-aware evals]] — "Frontier judges cannot locate the first mistake"
 
 ## Relations

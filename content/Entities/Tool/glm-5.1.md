@@ -2,6 +2,8 @@
 title: "GLM-5.1"
 ---
 
+GLM-5.1 is a model; under the optimized compaction-eviction injection it reaches 85%.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "re-represented tasks"
 ---
 
+Re-represented tasks are tasks with real stop conditions that loops converge on.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

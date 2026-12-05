@@ -2,6 +2,8 @@
 title: "search slice"
 ---
 
+A search slice is the part of the evolution pool that the proposer sees during the loop, while the held-out set stays untouched.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

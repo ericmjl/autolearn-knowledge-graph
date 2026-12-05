@@ -2,6 +2,8 @@
 title: "receipt"
 ---
 
+A receipt is evidence that a result was produced for the code being merged; a release gate should consume the receipt, not the badge.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

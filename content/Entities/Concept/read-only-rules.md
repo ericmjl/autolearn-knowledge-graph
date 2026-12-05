@@ -7,7 +7,7 @@ title: "Read-only rules"
 
 ## Notes that mention it
 
-- [[Evergreen Notes/held-out-cases-are-finite-inventory-never-a-renewable-service|Held-out cases are finite inventory, never a renewable service]] — "adds route-control and read-only rules"
+- [[Evergreen Notes/held-out-cases-are-finite-inventory-never-a-renewable-service|Held-out cases are finite inventory, never a renewable service]] — "route-control and read-only rules are added"
 
 ## Relations
 

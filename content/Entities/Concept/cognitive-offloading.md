@@ -14,6 +14,6 @@ Cognitive offloading is delegating a task to an assistant or agent, bypassing th
 
 ## Relations
 
-No verified relations yet.
+- contrasts with [[Entities/Concept/effortful-practice|effortful practice]] — "Delegation is cognitive offloading: handing a task to an agent bypasses the effortful practice that builds durable skill" ([[Evergreen Notes/deliberate-supervision-patterns-keep-manual-coding-skills-alive-while-delegating-to-agents|Deliberate supervision patterns keep manual coding skills alive while delegating to agents]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

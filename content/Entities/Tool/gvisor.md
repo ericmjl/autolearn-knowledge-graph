@@ -2,7 +2,7 @@
 title: "gVisor"
 ---
 
-gVisor is a sandbox tool used for LLM-generated code, sitting between containers for trusted code and Firecracker microVMs for hostile binaries.
+gVisor is a sandboxing tool used for LLM-generated code, sitting between containers for trusted code and stronger isolation for hostile binaries.
 
 **Type:** Tool  
 **Mentioned in:** 3 notes

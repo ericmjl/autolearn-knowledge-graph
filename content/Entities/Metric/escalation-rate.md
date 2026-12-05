@@ -2,6 +2,8 @@
 title: "escalation rate"
 ---
 
+Escalation rate is a monitored metric with a budget, not a set-and-forget config; it must be estimated from a traffic sample rather than copied from an example.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

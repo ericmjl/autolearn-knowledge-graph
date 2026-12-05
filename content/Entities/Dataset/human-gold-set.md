@@ -2,6 +2,8 @@
 title: "human gold-set"
 ---
 
+A human gold-set is a 200-to-500-trace set used for monthly calibration runs, with Cohen's kappa tracked against a 0.6 bar.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

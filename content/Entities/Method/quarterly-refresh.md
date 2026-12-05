@@ -2,6 +2,8 @@
 title: "quarterly refresh"
 ---
 
+A quarterly refresh is a cadence that replaces the stalest 100-to-200 gold-set entries with fresh production traces, so a judge tuned once is not reused next quarter as if the instrument had not changed.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

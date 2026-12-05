@@ -2,6 +2,8 @@
 title: "judge tax"
 ---
 
+Judge tax is the cost that the price gap between cheap and frontier models must cover for model routing to pay off.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "heuristic compression"
 ---
 
+Heuristic compression is a context-management technique that fires at fixed thresholds, misaligned with the agent's own reasoning.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

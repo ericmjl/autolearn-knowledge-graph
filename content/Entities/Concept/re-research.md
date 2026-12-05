@@ -2,6 +2,8 @@
 title: "re-research"
 ---
 
+Re-research is the mechanism by which a verifier given a candidate answer runs its own search-and-veto loop, narrows to one claim, and emits one verdict.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

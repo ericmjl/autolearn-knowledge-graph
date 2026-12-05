@@ -2,6 +2,8 @@
 title: "Evidence-first policy"
 ---
 
+An evidence-first policy is an approach where an arbiter anchors on evidence before seeing the dialogue, masks speaker identities and authority labels, and refuses to defer to consensus without verifiable new evidence.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "regression tasks"
 ---
 
+Regression tasks are new tasks created from failed sessions, escalations, and anomalous trajectory lengths, clustered to avoid duplicates, with fixtures anonymized.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

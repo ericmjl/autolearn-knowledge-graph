@@ -2,7 +2,7 @@
 title: "sub-agents"
 ---
 
-Sub-agents are used in long-horizon work with 1,000-2,000-token summaries to keep working memory clean.
+Sub-agents are helper agents used in long-horizon work; their 1,000-2,000-token summaries keep working memory clean.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

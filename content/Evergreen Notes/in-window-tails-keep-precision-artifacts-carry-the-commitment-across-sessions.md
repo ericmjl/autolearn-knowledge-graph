@@ -26,3 +26,14 @@ The reset decision is the new axis this source adds. The compaction note tunes o
 
 - [[set-the-compaction-threshold-by-task-type-and-preserve-a-verbatim-tail-rather-than-a-wide|Set the compaction threshold by task type, and preserve a verbatim tail rather than a wide window]]
 - [[focused-agents-hold-together-through-artifacts-not-prose|Focused agents hold together through artifacts, not prose]]
+
+## Entities mentioned
+
+- [[Entities/Concept/context-anxiety|context anxiety]] (Concept)
+- [[Entities/Concept/handoff-files|handoff files]] (Concept)
+- [[Entities/Method/compaction|Compaction]] (Method)
+- [[Entities/Method/long-running-harness|long-running harness]] (Method)
+- [[Entities/Tool/claude-sonnet-4.5|Claude Sonnet-4.5]] (Tool)
+- [[Entities/Tool/opus-4.5|Opus 4.5]] (Tool)
+- [[Entities/Tool/sdk|SDK]] (Tool)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)

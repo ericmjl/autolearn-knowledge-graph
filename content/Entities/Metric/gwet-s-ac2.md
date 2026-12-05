@@ -2,6 +2,8 @@
 title: "Gwet's AC2"
 ---
 
+Gwet's AC2 is a measure of agreement recommended for judging alongside Spearman and Kendall rank correlations rather than Cohen's kappa or Krippendorff's alpha on skewed production distributions.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

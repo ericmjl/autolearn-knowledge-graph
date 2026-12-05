@@ -2,6 +2,8 @@
 title: "offline world"
 ---
 
+An offline world is indexed and cached web content that agents browse instead of the live internet, keeping live-internet evaluation contained.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

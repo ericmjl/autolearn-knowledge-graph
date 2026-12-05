@@ -2,7 +2,7 @@
 title: "Structured multi-dimensional forced-choice evaluation"
 ---
 
-Structured multi-dimensional forced-choice evaluation is a method that scores outputs one dimension at a time (Relevance, Accuracy, Depth, Logic, Clarity) and uses majority vote to reduce self-preference bias while preserving discriminability.
+Structured multi-dimensional forced-choice evaluation is an evaluation method that scores one dimension at a time across Relevance, Accuracy, Depth, Logic and Clarity with majority vote, reducing self-preference bias by about 31.5% on average.
 
 **Type:** Method  
 **Mentioned in:** 3 notes

@@ -2,7 +2,7 @@
 title: "6 percent minority class"
 ---
 
-A 6 percent minority class is a rare class whose judge calibration set needs 200 to 400 stratified traces, versus 50 for balanced binary criteria.
+A 6 percent minority class is the rare class for which judge calibration sets need 200 to 400 stratified traces, rather than the 50 used for balanced binary criteria.
 
 **Type:** Concept  
 **Mentioned in:** 1 note

@@ -2,6 +2,8 @@
 title: "Recursive Language Models"
 ---
 
+Recursive Language Models is a method that defers compression until a concrete question exists: the model writes Python scripts to inspect logs and spawns sub-LLMs that read a large body and return a narrow answer.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

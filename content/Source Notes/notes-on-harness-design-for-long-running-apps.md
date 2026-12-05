@@ -25,3 +25,18 @@ Anthropic's engineering post describes a three-agent harness (planner, generator
 - **Context resets with structured handoff files were essential for Sonnet 4.5, but dropped for Opus 4.5.** Sonnet 4.5 exhibited context anxiety strongly enough that compaction alone was insufficient for strong long-task performance, so context resets with a structured handoff carrying previous state and next steps became essential. Opus 4.5 largely removed that behavior on its own, and the author dropped resets in favor of one continuous session with the SDK's automatic compaction.
 - **The harness ran over 20x more expensive than a solo run yet produced dramatically better output.** A solo run built a broken retro game maker with no surface indication of the broken wiring, while the three-agent harness produced a spec covering ten sprints, forty-four criteria across the whole build, and an actually playable game.
 - **Every harness component encodes an assumption about what the model cannot do alone.** Iteratively stripping pieces revealed which were load-bearing. After Opus 4.6 shipped, the sprint construct was removed entirely; the evaluator kept value where tasks sat beyond the generator's solo reliability, and was unnecessary overhead inside it. Re-examining a harness after a new model lands makes the assumptions explicit rather than load-bearing by default.
+
+## Entities mentioned
+
+- [[Entities/Concept/context-resets-with-structured-handoff-files|Context resets with structured handoff files]] (Concept)
+- [[Entities/Concept/evaluator|evaluator]] (Concept)
+- [[Entities/Concept/generator|generator]] (Concept)
+- [[Entities/Concept/planner|planner]] (Concept)
+- [[Entities/Concept/solo-run|solo run]] (Concept)
+- [[Entities/Concept/sprint-contract|sprint contract]] (Concept)
+- [[Entities/Method/automatic-compaction|automatic compaction]] (Method)
+- [[Entities/Method/three-agent-harness|three-agent harness]] (Method)
+- [[Entities/Tool/claude-sonnet-4.5|Claude Sonnet-4.5]] (Tool)
+- [[Entities/Tool/opus-4.5|Opus 4.5]] (Tool)
+- [[Entities/Tool/playwright|Playwright]] (Tool)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)

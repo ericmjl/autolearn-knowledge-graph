@@ -30,12 +30,13 @@ Design for the second month, not the first week. Treat compression as a complime
 
 ## Entities mentioned
 
-- [[Entities/Concept/eval-set|eval set]] (Concept)
-- [[Entities/Concept/golden-set|golden set]] (Concept)
+- [[Entities/Concept/distribution-shift|distribution shift]] (Concept)
+- [[Entities/Concept/drift-taxonomy|drift taxonomy]] (Concept)
 - [[Entities/Concept/metric-decay|metric decay]] (Concept)
 - [[Entities/Concept/novelty-cliff|novelty cliff]] (Concept)
 - [[Entities/Concept/system-drift|system drift]] (Concept)
 - [[Entities/Concept/user-drift|user drift]] (Concept)
+- [[Entities/Method/golden-set-evergreen|golden-set evergreen]] (Method)
 - [[Entities/Metric/jensen-shannon-divergence|Jensen-Shannon divergence]] (Metric)
 - [[Entities/Metric/prompt-length|prompt length]] (Metric)
 - [[Entities/Metric/wasserstein-distance|Wasserstein distance]] (Metric)

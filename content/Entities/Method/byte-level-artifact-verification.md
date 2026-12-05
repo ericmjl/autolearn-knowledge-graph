@@ -2,6 +2,8 @@
 title: "byte-level artifact verification"
 ---
 
+Byte-level artifact verification is a complementary check to AI-assisted reconstruction, used with logs as ground truth so packed state is not missed.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

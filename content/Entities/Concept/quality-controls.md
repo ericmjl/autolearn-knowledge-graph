@@ -2,7 +2,7 @@
 title: "quality controls"
 ---
 
-Quality controls are the scoring, self-healing lint, and contradiction resolution added to an LLM wiki pattern to help it hold up at scale.
+Quality controls are scoring, self-healing lint, and contradiction resolution.
 
 **Type:** Concept  
 **Mentioned in:** 1 note

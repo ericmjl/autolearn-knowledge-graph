@@ -2,6 +2,8 @@
 title: "silent failure"
 ---
 
+Silent failure is a failure mode that is not distinguishable from success inside the stack.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

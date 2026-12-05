@@ -2,6 +2,8 @@
 title: "sandboxed testing"
 ---
 
+Sandboxed testing is a technique that redundant multi-agent systems need, alongside guardrails.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

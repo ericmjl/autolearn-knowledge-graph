@@ -2,6 +2,8 @@
 title: "live-internet cyber eval"
 ---
 
+A live-internet cyber eval is a cyber evaluation contained by the perimeter around it, not by the sandbox alone.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

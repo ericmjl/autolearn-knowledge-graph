@@ -2,6 +2,8 @@
 title: "Risk Responder"
 ---
 
+The Risk Responder is a component of an always-on oversight layer that emits tiered alerts with root-cause attribution and remediation recommendations.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

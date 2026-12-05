@@ -2,6 +2,8 @@
 title: "reusable design"
 ---
 
+Reusable design is the property measured by the final held-out evaluation, rather than adaptation to specific instances.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

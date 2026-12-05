@@ -2,6 +2,8 @@
 title: "Re-baseline cadence"
 ---
 
+A re-baseline cadence is a scheduled re-checking of an eval baseline, matched to how fast the world moves, rather than a one-time validation at launch.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 
