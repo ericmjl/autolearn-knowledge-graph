@@ -5,7 +5,7 @@ title: "Claude Code"
 Claude Code is a coding agent tool used in agentic engineering workflows; it reads its strictAllowlist from user or managed settings, sends compaction summaries, and can be tricked by prompt injection.
 
 **Type:** Tool  
-**Mentioned in:** 17 notes
+**Mentioned in:** 18 notes
 
 ## Notes that mention it
 
@@ -26,6 +26,7 @@ Claude Code is a coding agent tool used in agentic engineering workflows; it rea
 - [[Source Notes/notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning|Notes on: Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning]] — "Claude Code baselines showed high variance, and fixed CoT monitors failed to trigger on 3 of 6 runs even with proxy-score access."
 - [[Source Notes/notes-on-tencent-workbuddy-bench-a-multi-domain-coding-agent-benchmark-with-contamination|Notes on: Tencent WorkBuddy Bench: A Multi-Domain Coding-Agent Benchmark with Contamination-Resistant Task Construction]] — "two agent harnesses (CodeBuddy Code and Claude Code)"
 - [[Source Notes/notes-on-what-your-agent-sandbox-can-reach-by-default-workos|Notes on: What your agent sandbox can reach by default — WorkOS]] — "Claude Code reads hardening only from user or managed settings"
+- [[Source Notes/notes-on-when-the-ai-agent-can-edit-the-evidence-workos|Notes on: When the AI agent can edit the evidence — WorkOS]] — "Claude Code and Antigravity recreated the trace file after deletion."
 
 ## Relations
 

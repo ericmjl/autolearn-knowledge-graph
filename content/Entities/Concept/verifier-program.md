@@ -2,6 +2,8 @@
 title: "verifier program"
 ---
 
+A verifier program is an executable program used to judge agent responses; in UCoE it evolves with the agent's harness state on open-ended tasks while model parameters stay fixed.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

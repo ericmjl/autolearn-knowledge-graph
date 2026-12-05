@@ -5,7 +5,7 @@ title: "Qwen3"
 Qwen3 is a model evaluated across routing audits, safety regressions, introspection-adapter training, and multi-hop reasoning under corruption.
 
 **Type:** Tool  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -13,6 +13,7 @@ Qwen3 is a model evaluated across routing audits, safety regressions, introspect
 - [[Source Notes/notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents|Notes on: A Benchmark for Evaluating Outcome-Driven Constraint Violations in Autonomous AI Agents]] — "Qwen3 similarly regressing in 14.5% of cases (11 of 76)"
 - [[Source Notes/notes-on-introspection-adapters-training-llms-to-report-their-learned-behaviors|Notes on: Introspection Adapters: Training LLMs to Report Their Learned Behaviors]] — "IAs were trained on a common base (Llama 3.3 70B Instruct and Qwen3)"
 - [[Source Notes/notes-on-single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal|Notes on: Single-Agent LLMs Outperform Multi-Agent Systems on Multi-Hop Reasoning Under Equal Thinking Token Budgets]] — "Under masking and substitution corruption at alpha=0.7 for Qwen3 on MuSiQue, Sequential MAS clearly beats SAS"
+- [[Source Notes/notes-on-which-model-is-actually-serving-you-iris-budgeted-black-box-auditing-of-model|Notes on: Which Model Is Actually Serving You? IRIS: Budgeted Black-Box Auditing of Model Substitution and Routing Dilution in LLM Gateways]] — "On an intra-family Qwen3 ladder IRIS verifies the backend at 0.99 AUROC"
 
 ## Relations
 

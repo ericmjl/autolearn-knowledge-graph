@@ -2,6 +2,8 @@
 title: "per-agent credentials"
 ---
 
+Per-agent credentials are credentials paired with egress allowlists and default-deny tool maps to bound the blast radius of a successful injection.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

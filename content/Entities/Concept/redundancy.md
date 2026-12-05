@@ -2,7 +2,7 @@
 title: "redundancy"
 ---
 
-Redundancy is the duplication of components that gives fault tolerance and self-recovery; in an MCP gateway it is required alongside health checks and explicit fail-open versus fail-closed semantics so the gateway does not become a single point of failure.
+Redundancy is the presence of extra components or members; in multi-agent systems it yields fault tolerance and self-recovery, while ensembles win through diversity rather than redundancy.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

@@ -2,6 +2,8 @@
 title: "Social Catalyst Lab"
 ---
 
+Social Catalyst Lab is an organization that partners with the University of Zurich on Project APE, which quantifies how reliable LLM-powered verifiers are.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

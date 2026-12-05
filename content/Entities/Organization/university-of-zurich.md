@@ -2,6 +2,8 @@
 title: "University of Zurich"
 ---
 
+University of Zurich is an organization that partners with the Social Catalyst Lab on Project APE, which quantifies the reliability of LLM-powered verifiers and builds the CRED codebook.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

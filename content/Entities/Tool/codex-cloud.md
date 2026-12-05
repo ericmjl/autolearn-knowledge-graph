@@ -2,7 +2,7 @@
 title: "Codex cloud"
 ---
 
-Codex cloud is an agent environment that blocks the agent phase but still runs setup scripts with unrestricted internet access.
+Codex cloud is an agent environment that blocks internet access during the agent phase by default, while setup scripts still run with unrestricted internet access.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

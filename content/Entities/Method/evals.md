@@ -2,7 +2,7 @@
 title: "evals"
 ---
 
-Evals are a method for checking whether a system works, scoring the full interaction rather than only the final answer and matching the eval to the blast radius.
+Evals are a technique that run a real system on a fixed dataset, score every result, and compare each run to the last accepted baseline, and can score the full interaction rather than just the final answer.
 
 **Type:** Method  
 **Also called:** eval  

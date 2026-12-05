@@ -2,6 +2,8 @@
 title: "nightly run"
 ---
 
+A nightly run is where unstable evaluation cases are kept, while only stable cases belong in PR checks; a case is promoted to the PR slice once it has held steady.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

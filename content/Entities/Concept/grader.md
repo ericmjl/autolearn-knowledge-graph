@@ -2,7 +2,7 @@
 title: "grader"
 ---
 
-A grader is the check that verifies the final system state and the trace, not the agent's final message.
+A grader is the eval component that turns outputs into scores and checks final system state and the trace, not the agent's final message.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

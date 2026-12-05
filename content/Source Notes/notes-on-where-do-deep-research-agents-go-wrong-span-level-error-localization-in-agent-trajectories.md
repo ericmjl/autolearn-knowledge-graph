@@ -24,3 +24,18 @@ According to the paper, deep-research trajectories are recorded decision process
 - **First-error localization remains hard and model scale does not fix it.** DRIFT improves span-level F1 and first-error accuracy but first-error accuracy stays much lower on the hard split, and across Qwen variants larger models do not monotonically improve macro F1 or first-error accuracy.
 - **Claim-centric auditing beats full-trajectory prompting and agentic auditors.** DRIFT outperforms bare full-context prompting and generic auditing frameworks such as Codex and Claude Code across backbone models and across easy and hard splits; the largest gain comes from claim-level auditing, with support checking and dependency tracing adding further gains.
 - **Failed trajectories place substantially more first errors in the earliest and latest position bins.** Figure 2(g) shows failed trajectories place substantially more first errors in the earliest and latest position bins, while successful trajectories contain far fewer committed error starts.
+
+## Entities mentioned
+
+- [[Entities/Concept/drift|drift]] (Concept)
+- [[Entities/Tool/claude-sonnet-4.5|Claude Sonnet-4.5]] (Tool)
+- [[Entities/Tool/codex|Codex]] (Tool)
+- [[Entities/Tool/gemini-2.5-pro|Gemini-2.5-Pro]] (Tool)
+- [[Entities/Tool/gpt-5|GPT-5]] (Tool)
+- [[Entities/Tool/miroflow|MiroFlow]] (Tool)
+- [[Entities/Tool/oagent|OAgent]] (Tool)
+- [[Entities/Dataset/browsecomp-test|BrowseComp-test]] (Dataset)
+- [[Entities/Dataset/gaia-val|GAIA-val]] (Dataset)
+- [[Entities/Dataset/telbench|TELBench]] (Dataset)
+- [[Entities/Dataset/xbench|XBench]] (Dataset)
+- [[Entities/Paper/where-do-deep-research-agents-go-wrong-span-level-error-localization-in-agent-trajectories|Where Do Deep-Research Agents Go Wrong? Span-Level Error Localization in Agent Trajectories]] (Paper)

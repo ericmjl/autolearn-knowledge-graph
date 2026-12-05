@@ -2,6 +2,8 @@
 title: "LLM08"
 ---
 
+LLM08 is an OWASP-tracked category for vector and embedding weaknesses, reflecting new attack surfaces introduced by RAG architectures.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

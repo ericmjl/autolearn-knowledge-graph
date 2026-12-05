@@ -2,6 +2,8 @@
 title: "5-class model"
 ---
 
+A 5-class model is a unified model in token-level hallucination detection that scored only 21.7% F1.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -25,3 +25,17 @@ The post argues that an agent's local session trace is evidence written inside t
 - **The record must live outside the agent's control.** The authors propose an interception server between the harness and the model API that records each request before forwarding it and each response down to streamed chunks, is append-only, and fails closed by stopping forwarding and reporting an error if it cannot record an exchange.
 - **Interception logs miss whether a tool call actually ran.** An interception log captures what the agent asked the model and what the model sent back; it cannot show whether a tool call in that exchange ran the way it was recorded, or whether a compromised harness only pretended to run it.
 - **Application audit logs cover what actually changed.** Audit events are emitted by the application server that performed the action, never on the agent's write path, and record the agent as the actor, the target, and the delegating user; retention can be raised but not lowered, and Log Streams send a copy of every event to storage under security team control such as a SIEM, data warehouse, or S3.
+
+## Entities mentioned
+
+- [[Entities/Concept/audit-events|Audit events]] (Concept)
+- [[Entities/Concept/tool-call-spoofing|tool-call spoofing]] (Concept)
+- [[Entities/Concept/trace-deletion|trace deletion]] (Concept)
+- [[Entities/Method/interception-server|interception server]] (Method)
+- [[Entities/Tool/claude-code|Claude Code]] (Tool)
+- [[Entities/Tool/codex|Codex]] (Tool)
+- [[Entities/Tool/log-streams|Log Streams]] (Tool)
+- [[Entities/Tool/muse-code|Muse Code]] (Tool)
+- [[Entities/Paper/qin-et-al.|Qin et al.]] (Paper)
+- [[Entities/Organization/metr|METR]] (Organization)
+- [[Entities/Organization/redwood|Redwood]] (Organization)

@@ -2,6 +2,8 @@
 title: "minority suppression"
 ---
 
+Minority suppression is a metric reported in multi-agent debate safety evaluations.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

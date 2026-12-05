@@ -2,6 +2,8 @@
 title: "verified agent"
 ---
 
+A verified agent is an agent that always ends with a stated reason, unlike an unverified agent, which never abstains.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

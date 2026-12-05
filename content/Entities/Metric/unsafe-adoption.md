@@ -2,7 +2,7 @@
 title: "Unsafe adoption"
 ---
 
-Unsafe adoption is a metric for how often agents capitulate to hazardous guidance under group pressure, rising from 0.0% isolation to 100.0% under majority pressure.
+Unsafe adoption is a percentage measure of unsafe adoption in multi-agent deliberation, rising from 0.0% in isolation to up to 100.0% under majority pressure.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

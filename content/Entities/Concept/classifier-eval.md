@@ -2,6 +2,8 @@
 title: "classifier eval"
 ---
 
+A classifier eval is an evaluation of an LLM classifier that triple-samples every case and re-samples flips five more times before believing them; gains enter the baseline automatically while losses wait for a person.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

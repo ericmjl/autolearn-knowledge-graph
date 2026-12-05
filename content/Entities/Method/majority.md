@@ -2,6 +2,8 @@
 title: "majority"
 ---
 
+Majority is a repeated-sampling technique in which a case is sent multiple times and the majority result is taken.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

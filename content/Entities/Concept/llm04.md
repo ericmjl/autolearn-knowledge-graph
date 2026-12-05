@@ -2,6 +2,8 @@
 title: "LLM04"
 ---
 
+LLM04 is an OWASP category for Data and Model Poisoning.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

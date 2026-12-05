@@ -2,7 +2,7 @@
 title: "confidence"
 ---
 
-Confidence is a page's score showing how many sources support it.
+Confidence is a score that indicates support, but it can be miscalibrated and does not order with recall.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

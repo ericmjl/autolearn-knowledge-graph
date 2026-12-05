@@ -2,7 +2,7 @@
 title: "Game of 24"
 ---
 
-Game of 24 is a reasoning benchmark used to measure model performance.
+Game of 24 is a reasoning benchmark used to compare model performance, with reported gains for chain-of-thought, tree-of-thoughts and related methods.
 
 **Type:** Dataset  
 **Mentioned in:** 4 notes

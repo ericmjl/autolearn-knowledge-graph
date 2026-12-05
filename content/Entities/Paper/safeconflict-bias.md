@@ -2,7 +2,7 @@
 title: "SafeConflict-Bias"
 ---
 
-SafeConflict-Bias is a paper showing that once the transcript is visible, an arbiter weights social cues instead of conflicting evidence.
+SafeConflict-Bias is a controlled counterfactual protocol for multi-agent debate that holds queries and evidence fixed while perturbing majority sway, authority deference, and confidence asymmetry across 700 instances and six Web risk categories.
 
 **Type:** Paper  
 **Mentioned in:** 2 notes

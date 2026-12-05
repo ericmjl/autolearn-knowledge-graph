@@ -2,6 +2,8 @@
 title: "pass/fail smoke detector"
 ---
 
+A pass/fail smoke detector is a shallow check that only reports pass or fail, unlike an eval that scores every result.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

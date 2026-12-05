@@ -25,3 +25,18 @@ According to the article, most benchmarks hide agent unreliability behind Mean@k
 - **Consistency guidelines halve the gap without losing accuracy.** Same-task Pass^5 rose 53.0% to 69.0% and Mean@5 77.4% to 81.0% (gap 24.4pp to 12.0pp); Medium +22.9pp (+44% relative), Hard +14.3pp (+45%), Easy +12.2pp.
 - **Guidelines generalize to similar tasks.** Guidelines mined from one run transferred to a related scenario task, lifting similar-task Pass^5 by +13.0pp; on gpt-oss-120b a weaker model, same-task Pass^5 rose 10.1% to 16.1% while similar-task gain was +8.7pp.
 - **Diagnosis needs one extra call per decision step and no ground truth.** Detection is black-box, usable on production traffic where end-to-end replay is often impossible, and runs once offline rather than in the hot path.
+
+## Entities mentioned
+
+- [[Entities/Method/altk-evolve|ALTK-Evolve]] (Method)
+- [[Entities/Method/react|ReAct]] (Method)
+- [[Entities/Tool/consistency-analyzer|Consistency Analyzer]] (Tool)
+- [[Entities/Tool/gpt-4.1|GPT-4.1]] (Tool)
+- [[Entities/Tool/gpt-oss-120b|gpt-oss-120B]] (Tool)
+- [[Entities/Dataset/appworld|AppWorld]] (Dataset)
+- [[Entities/Dataset/appworld-test_normal|AppWorld test_normal]] (Dataset)
+- [[Entities/Metric/mean-5|Mean@5]] (Metric)
+- [[Entities/Metric/mean-k|Mean@k]] (Metric)
+- [[Entities/Metric/pass-5|pass@5]] (Metric)
+- [[Entities/Metric/pass-k|pass@k]] (Metric)
+- [[Entities/Paper/your-agent-aced-the-task.-will-it-do-it-again|Your Agent Aced the Task. Will It Do It Again?]] (Paper)

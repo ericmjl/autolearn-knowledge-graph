@@ -2,6 +2,8 @@
 title: "per-error outcomes"
 ---
 
+Per-error outcomes are the individual-error results that can flip between identical runs even when aggregate recall is stable.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

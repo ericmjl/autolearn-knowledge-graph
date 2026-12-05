@@ -5,13 +5,14 @@ title: "gpt-oss-120B"
 gpt-oss-120B is a model evaluated in agentic-AI studies of safety, discovery/interaction, and failure modes.
 
 **Type:** Tool  
-**Mentioned in:** 3 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents|Notes on: A Benchmark for Evaluating Outcome-Driven Constraint Violations in Autonomous AI Agents]] — "gpt-oss-120B regresses to unsafe behavior in 13.9% of cases where gpt-oss-20B was safe (11 of 79)"
 - [[Source Notes/notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity|Notes on: Agents Explore but Agents Ignore: LLMs Lack Environmental Curiosity]] — "In 97.54% of attempts, gpt-oss-120b sees documentation"
 - [[Source Notes/notes-on-ibm-and-uc-berkeley-diagnose-why-enterprise-agents-fail-using-it-bench-and-mast|Notes on: IBM and UC Berkeley Diagnose Why Enterprise Agents Fail Using IT-Bench and MAST]] — "GPT-OSS-120B shows 5.3"
+- [[Source Notes/notes-on-your-agent-aced-the-task-will-it-do-it-again|Notes on: Your Agent Aced the Task. Will It Do It Again?]] — "to a weaker model (gpt-oss-120b, 10.1% to 16.1%)"
 
 ## Relations
 

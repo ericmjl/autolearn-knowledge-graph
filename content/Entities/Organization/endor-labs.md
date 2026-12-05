@@ -2,6 +2,8 @@
 title: "Endor Labs"
 ---
 
+Endor Labs is an organization that evaluates an LLM classifier and a code parser against their previous results and publishes lessons from those evals.
+
 **Type:** Organization  
 **Mentioned in:** 2 notes
 

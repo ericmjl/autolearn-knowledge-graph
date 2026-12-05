@@ -2,6 +2,8 @@
 title: "RAGuard"
 ---
 
+RAGuard is a detection filter used in the data pipeline to stop real attacks.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

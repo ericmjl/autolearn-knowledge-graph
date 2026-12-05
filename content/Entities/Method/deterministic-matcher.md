@@ -2,6 +2,8 @@
 title: "deterministic matcher"
 ---
 
+A deterministic matcher is a method for scoring detectors instead of using an LLM judge.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

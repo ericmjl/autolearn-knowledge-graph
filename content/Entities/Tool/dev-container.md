@@ -2,6 +2,8 @@
 title: "dev container"
 ---
 
+A dev container is the reference environment for unattended work, used with a default-deny iptables firewall.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

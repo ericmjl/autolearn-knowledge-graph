@@ -5,7 +5,7 @@ title: "GPT-4.1"
 GPT-4.1 is a model used in agentic evaluations and studies, including test-time scaling on GAIA, self-report of misbehavior, and reasoning-trace compaction attacks.
 
 **Type:** Tool  
-**Mentioned in:** 7 notes
+**Mentioned in:** 8 notes
 
 ## Notes that mention it
 
@@ -16,6 +16,7 @@ GPT-4.1 is a model used in agentic evaluations and studies, including test-time 
 - [[Source Notes/notes-on-stealing-openai-reasoning-traces-via-compaction-smuggling-xint-blog-insights-from|Notes on: Stealing OpenAI Reasoning Traces via Compaction Smuggling - Xint Blog \| Insights from Offensive Security Researchers]] — "echo the encrypted compaction to gpt-4.1 and gpt-4o and decode the JSON."
 - [[Source Notes/notes-on-training-agents-to-self-report-misbehavior-78bfbc|Notes on: Training Agents to Self-Report Misbehavior]] — "395, 375, and 340 trajectory pairs for GPT-4.1, GPT-4.1 mini, and Gemini 2.0 Flash"
 - [[Source Notes/notes-on-training-agents-to-self-report-misbehavior|Notes on: Training agents to self-report misbehavior]] — "It reduces undetected successful attacks from 56% to 6% for GPT-4.1"
+- [[Source Notes/notes-on-your-agent-aced-the-task-will-it-do-it-again|Notes on: Your Agent Aced the Task. Will It Do It Again?]] — "a ReAct agent on AppWorld GPT-4.1 averages 77.4% (Mean@5)"
 
 ## Relations
 

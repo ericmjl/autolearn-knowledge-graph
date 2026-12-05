@@ -5,11 +5,12 @@ title: "Reasoning models"
 Reasoning models trade compute for accuracy: they generate step-by-step analysis, outperform GPT-4o on math/logic tasks, and require more computational resources per query.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-large-language-model-wikipedia|Notes on: Large language model (Wikipedia)]] — "Reasoning models trade compute for accuracy."
+- [[Source Notes/notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters|Notes on: Why AI Agent Benchmarks Ignore Cost (And Why It Matters)]] — "Reasoning models improve by spending more compute per question"
 
 ## Relations
 

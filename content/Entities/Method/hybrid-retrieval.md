@@ -5,14 +5,16 @@ title: "hybrid retrieval"
 Hybrid retrieval is a sparse + dense retrieval approach deployed with alpha <= 0.5; it raises the bar but is not a wall.
 
 **Type:** Method  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/hybrid-retrieval-is-the-first-line-defense-against-rag-poisoning|Hybrid retrieval is the first-line defense against RAG poisoning]] — "joint sparse + dense optimization (20-44% success) shows hybrid retrieval is a raised bar, not a wall"
+- [[Source Notes/notes-on-why-vector-search-alone-isn-t-enough-hybrid-retrieval-for-rag|Notes on: Why Vector Search Alone Isn't Enough: Hybrid Retrieval for RAG]] — "Why Vector Search Alone Isn't Enough: Hybrid Retrieval for RAG"
 
 ## Relations
 
 - contrasts with [[Entities/Method/joint-sparse-+-dense-optimization|joint sparse + dense optimization]] — "joint sparse + dense optimization (20-44% success) shows hybrid retrieval is a raised bar, not a wall" ([[Evergreen Notes/hybrid-retrieval-is-the-first-line-defense-against-rag-poisoning|Hybrid retrieval is the first-line defense against RAG poisoning]])
+- contrasts with [[Entities/Method/vector-search|vector search]] — "Why Vector Search Alone Isn't Enough: Hybrid Retrieval for RAG" ([[Source Notes/notes-on-why-vector-search-alone-isn-t-enough-hybrid-retrieval-for-rag|Notes on: Why Vector Search Alone Isn't Enough: Hybrid Retrieval for RAG]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

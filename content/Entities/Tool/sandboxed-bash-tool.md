@@ -2,6 +2,8 @@
 title: "sandboxed Bash tool"
 ---
 
+The sandboxed Bash tool is a Claude Code tool that restricts only Bash commands; file tools, MCP servers, and hooks run on the host.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

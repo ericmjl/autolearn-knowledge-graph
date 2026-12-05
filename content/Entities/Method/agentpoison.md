@@ -2,6 +2,8 @@
 title: "AgentPoison"
 ---
 
+AgentPoison is a method of agent-memory poisoning that plants corruption that persists between sessions across agent memory stores.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

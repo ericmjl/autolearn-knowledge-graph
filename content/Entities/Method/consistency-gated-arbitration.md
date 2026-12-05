@@ -2,6 +2,8 @@
 title: "consistency-gated arbitration"
 ---
 
+Consistency-gated arbitration is a technique used in the RiskTrace-Debias inference-time pipeline, alongside evidence-first precommitment and social-metadata masking.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

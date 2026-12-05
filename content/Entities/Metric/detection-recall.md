@@ -2,6 +2,8 @@
 title: "detection recall"
 ---
 
+Detection recall is the measure of how well detector configurations catch injected errors in policy evaluation papers.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

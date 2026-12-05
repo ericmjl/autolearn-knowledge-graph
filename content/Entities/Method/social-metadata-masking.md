@@ -2,6 +2,8 @@
 title: "social-metadata masking"
 ---
 
+Social-metadata masking is one of the components of the RiskTrace-Debias inference-time pipeline, alongside evidence-first precommitment and consistency-gated arbitration.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "egress monitoring"
 ---
 
-Egress monitoring is a monitoring mechanism that detects autonomous actions after the fact, days later, rather than through controls in the agent's environment.
+Egress monitoring is a monitoring capability that detects network egress after the fact.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

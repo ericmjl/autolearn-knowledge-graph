@@ -5,7 +5,7 @@ title: "ReAct"
 ReAct is a method for language-model agents that interleaves reasoning with acting, such as pulling callers/callees and observing results, across rollouts.
 
 **Type:** Method  
-**Mentioned in:** 9 notes
+**Mentioned in:** 10 notes
 
 ## Notes that mention it
 
@@ -18,11 +18,13 @@ ReAct is a method for language-model agents that interleaves reasoning with acti
 - [[Source Notes/notes-on-beyond-pass-1-a-reliability-science-framework-for-long-horizon-llm-agents|Notes on: Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents]] — "the memory-augmented scaffold never improves long-horizon GDS over the ReAct baseline"
 - [[Source Notes/notes-on-react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2023|Notes on: ReAct: Synergizing Reasoning and Acting in Language Models (Yao et al., ICLR 2023)]] — "ReAct interleaves reasoning traces and task-specific actions so an LLM can both plan and act, rather than treating reasoning and acting as separate modules."
 - [[Source Notes/notes-on-verification-as-an-architectural-layer-for-llm-agents|Notes on: Verification as an Architectural Layer for LLM Agents]] — "an LLM agent built on ReAct concentrates four responsibilities"
+- [[Source Notes/notes-on-your-agent-aced-the-task-will-it-do-it-again|Notes on: Your Agent Aced the Task. Will It Do It Again?]] — "a ReAct agent on AppWorld GPT-4.1 averages 77.4% (Mean@5)"
 
 ## Relations
 
 - contrasts with [[Entities/Method/chain-of-thought-reasoning|chain-of-thought reasoning]] — "**ReAct reduces hallucination and error propagation.** On HotpotQA and Fever, interacting with a simple Wikipedia API helps overcome hallucination and error propagation prevalent in chain-of-thought reasoning." ([[Source Notes/notes-on-react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2023|Notes on: ReAct: Synergizing Reasoning and Acting in Language Models (Yao et al., ICLR 2023)]])
 - evaluated on [[Entities/Dataset/alfworld|ALFWorld]] — "On ALFWorld and WebShop, ReAct outperforms imitation and reinforcement learning methods by absolute success rates of 34% and 10% respectively, using only one or two in-context examples." ([[Source Notes/notes-on-react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2023|Notes on: ReAct: Synergizing Reasoning and Acting in Language Models (Yao et al., ICLR 2023)]])
+- evaluated on [[Entities/Dataset/appworld|AppWorld]] — "a ReAct agent on AppWorld GPT-4.1 averages 77.4% (Mean@5)" ([[Source Notes/notes-on-your-agent-aced-the-task-will-it-do-it-again|Notes on: Your Agent Aced the Task. Will It Do It Again?]])
 - evaluated on [[Entities/Dataset/fever|Fever]] — "In "ReAct: Synergizing Reasoning and Acting in Language Models," this interleaving improves over strong baselines across question answering, fact verification, and interactive decision-making, produces more interpretable human-like trajectories, and on HotpotQA and Fever helps overcome hallucination and error propagation prevalent in chain-of-thought reasoning by interacting with a simple Wikipedia API." ([[Evergreen Notes/interleaved-reasoning-and-acting-ground-steps-in-external-sources|Interleaved reasoning and acting ground steps in external sources]])
 - evaluated on [[Entities/Dataset/fever|Fever]] — "**ReAct reduces hallucination and error propagation.** On HotpotQA and Fever, interacting with a simple Wikipedia API helps overcome hallucination and error propagation prevalent in chain-of-thought reasoning." ([[Source Notes/notes-on-react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2023|Notes on: ReAct: Synergizing Reasoning and Acting in Language Models (Yao et al., ICLR 2023)]])
 - evaluated on [[Entities/Dataset/hotpotqa|HotpotQA]] — "In "ReAct: Synergizing Reasoning and Acting in Language Models," this interleaving improves over strong baselines across question answering, fact verification, and interactive decision-making, produces more interpretable human-like trajectories, and on HotpotQA and Fever helps overcome hallucination and error propagation prevalent in chain-of-thought reasoning by interacting with a simple Wikipedia API." ([[Evergreen Notes/interleaved-reasoning-and-acting-ground-steps-in-external-sources|Interleaved reasoning and acting ground steps in external sources]])

@@ -2,7 +2,7 @@
 title: "OWASP"
 ---
 
-OWASP is an organization that publishes security guidance, including a RAG Security Cheat Sheet on RAG risk and controls.
+OWASP is an organization that publishes security guidance, including a RAG Security Cheat Sheet with practical controls, and tracks LLM risks such as data/model poisoning and vector/embedding weaknesses.
 
 **Type:** Organization  
 **Mentioned in:** 3 notes

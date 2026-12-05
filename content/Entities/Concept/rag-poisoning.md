@@ -2,7 +2,7 @@
 title: "RAG poisoning"
 ---
 
-RAG poisoning is a failure mode in retrieval-augmented generation where models retrieve factually correct but misleading sources or are misled by conflicting, outdated, or wrong answers.
+RAG poisoning is an integrity attack on the retrieval corpus: an adversary plants semantically optimized documents that rank above legitimate ones, so the model returns attacker-chosen answers, often with a citation.
 
 **Type:** Concept  
 **Mentioned in:** 5 notes

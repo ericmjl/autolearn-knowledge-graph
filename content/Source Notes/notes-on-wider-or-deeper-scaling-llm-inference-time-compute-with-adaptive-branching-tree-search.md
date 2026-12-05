@@ -24,3 +24,14 @@ AB-MCTS, presented by Kou Misaki et al., points out that fixed-width tree search
 - **AB-MCTS beats repeated sampling and standard MCTS.** On Code Contest with GPT-4o, all AB-MCTS variants exceed repeated sampling and standard MCTS across most budgets; with DeepSeek-V3, the advantage emerges clearly once the budget exceeds 2^6.
 - **Adaptive width outperforms on MLE-Bench.** On three MLE-Bench competitions, AB-MCTS-A (Gaussian) beats repeated sampling at larger budgets; AB-MCTS-M converges faster for limited budgets and scores competitively.
 - **Success depends on a usable score evaluator.** The method relies on an accessible evaluator (public tests, public validation set, or a reward model) and the probability of reaching deep refinement decays roughly geometrically in the AB-MCTS-A design.
+
+## Entities mentioned
+
+- [[Entities/Method/ab-mcts|AB-MCTS]] (Method)
+- [[Entities/Method/ab-mcts-a|AB-MCTS-A]] (Method)
+- [[Entities/Method/ab-mcts-m|AB-MCTS-M]] (Method)
+- [[Entities/Method/repeated-sampling|repeated sampling]] (Method)
+- [[Entities/Method/standard-mcts|standard MCTS]] (Method)
+- [[Entities/Dataset/code-contest|Code Contest]] (Dataset)
+- [[Entities/Dataset/mle-bench|MLE-Bench]] (Dataset)
+- [[Entities/Person/kou-misaki|Kou Misaki]] (Person)

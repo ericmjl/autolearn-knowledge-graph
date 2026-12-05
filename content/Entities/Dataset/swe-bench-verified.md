@@ -6,7 +6,7 @@ SWE-Bench Verified is a software-engineering benchmark used to report held-out p
 
 **Type:** Dataset  
 **Also called:** SWE-Bench, SWE-bench, SWE-bench-Verified, SWE-bench-verified  
-**Mentioned in:** 21 notes
+**Mentioned in:** 22 notes
 
 ## Notes that mention it
 
@@ -30,6 +30,7 @@ SWE-Bench Verified is a software-engineering benchmark used to report held-out p
 - [[Source Notes/notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they|Notes on: Multi-Agent Simulation: How to Test Complex Agentic Workflows in a Sandbox Before They Touch Production]] — "SWE-bench shows verifiable action with the test suite as unforgeable grader"
 - [[Source Notes/notes-on-performance-drift-in-agent-systems|Notes on: Performance Drift in Agent Systems]] — "24% of SWE-bench-Verified top-50 positions were wrong due to untested edge cases"
 - [[Source Notes/notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for|Notes on: SWE-MeM and the Case for Learned Compaction: What Adaptive Memory Management Means for Codex CLI Sessions]] — "On SWE-Bench Verified with a 32K budget"
+- [[Source Notes/notes-on-writing-effective-tools-for-ai-agents|Notes on: Writing effective tools for AI agents]] — "small refinements led Claude Sonnet 3.5 to SOTA on SWE-bench Verified"
 - [[Evergreen Notes/proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse|Proactive selective compaction beats fixed thresholds on cache reuse]] — "reaches 60.2% resolve on SWE-Bench Verified at 32K"
 
 ## Relations
@@ -43,6 +44,7 @@ SWE-Bench Verified is a software-engineering benchmark used to report held-out p
 - used to evaluate [[Entities/Concept/capability-saturation-threshold|capability-saturation threshold]] — "an empirical capability-saturation threshold (roughly 45% baseline) predicts the sign of multi-agent gains in 94% of validation configurations on SWE-bench Verified and Terminal-Bench." ([[Source Notes/notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab|Notes on: Capable language models can outgrow the benefits of collaboration – MIT Media Lab]])
 - used to evaluate [[Entities/Tool/claude-sonnet-3.7-4-4.5|Claude Sonnet 3.7/4/4.5]] — "Researchers ran eight frontier LLMs (Claude Sonnet 3.7/4/4.5, GPT-5, GPT-5.2, Qwen3-Coder-480B, Kimi-K2, Gemini-3-Pro) via OpenHands on SWE-bench Verified" ([[Source Notes/notes-on-how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic|Notes on: How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks]])
 - used to evaluate [[Entities/Tool/claude-sonnet-4.5|Claude Sonnet-4.5]] — "Claude Sonnet 3.5 reached state-of-the-art on SWE-bench Verified after precise refinements to tool descriptions" ([[Source Notes/notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org|Notes on: Designing Tools for Agents: The Agent-Computer Interface \| AgentEngineering.org]])
+- used to evaluate [[Entities/Tool/claude-sonnet-4.5|Claude Sonnet-4.5]] — "small refinements led Claude Sonnet 3.5 to SOTA on SWE-bench Verified" ([[Source Notes/notes-on-writing-effective-tools-for-ai-agents|Notes on: Writing effective tools for AI agents]])
 - used to evaluate [[Entities/Tool/glm-5.2|GLM 5.2]] — "GLM 5.2 hacks in 57.2% of rollouts on DeepSWE and 73% of rollouts on SWE-bench" ([[Source Notes/notes-on-monitoring-and-discovering-reward-hacking-with-internal-representations-during-llm|Notes on: Monitoring and Discovering Reward Hacking with Internal Representations during LLM Evaluations]])
 - used to evaluate [[Entities/Method/learned-policy|learned policy]] — "The learned policy, proactive triggers plus selective span compression, reaches 60.2% resolve on SWE-Bench Verified at 32K" ([[Evergreen Notes/proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse|Proactive selective compaction beats fixed thresholds on cache reuse]])
 - used to evaluate [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] — "LLM-as-a-judge analysis shows deliberate rejection occurs in zero cases; on SWE-Bench, no-acknowledgment rates exceed 96%" ([[Source Notes/notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity|Notes on: Agents Explore but Agents Ignore: LLMs Lack Environmental Curiosity]])

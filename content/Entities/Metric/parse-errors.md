@@ -2,6 +2,8 @@
 title: "parse errors"
 ---
 
+Parse errors are a metric for how often an output fails to parse, reported as a percentage.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

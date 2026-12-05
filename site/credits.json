@@ -384,6 +384,13 @@
   "publication": "DEV Community",
   "date": "2026-06-04"
  },
+ "can-compaction-summaries-be-trusted": {
+  "title": "Can compaction summaries be trusted?",
+  "url": "https://deepthinkingai.org/compaction-summary-injection/",
+  "authors": "Shekhar Singh",
+  "publication": "DeepThinking AI",
+  "date": "2026-09-18"
+ },
  "can-debate-style-multi-agent-systems-be-trusted-on-contested-factual-domains-research": {
   "title": "Can debate-style multi-agent systems be trusted on contested factual domains? · research question answered from AI papers",
   "url": "https://inquiringlines.com/inquiring-lines/can-debate-style-multi-agent-systems-be-trusted-on-contested-factual-domains/",

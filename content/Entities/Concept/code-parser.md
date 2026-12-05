@@ -2,6 +2,8 @@
 title: "code parser"
 ---
 
+A code parser is a deterministic parser run in an eval against previous results.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

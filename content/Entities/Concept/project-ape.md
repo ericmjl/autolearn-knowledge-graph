@@ -2,6 +2,8 @@
 title: "Project APE"
 ---
 
+Project APE is a Social Catalyst Lab and University of Zurich effort that quantifies how reliable LLM-powered verifiers are by injecting known errors into self-reproducing policy evaluation papers and scoring detectors with a deterministic matcher.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

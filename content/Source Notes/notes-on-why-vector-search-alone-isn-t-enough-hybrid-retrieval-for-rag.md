@@ -23,3 +23,17 @@ The author argues that pure vector search is a systematically inadequate retriev
 - **Reciprocal Rank Fusion sidesteps score normalization by operating on rank position alone.** RRF_Score(d) = sum of 1/(k+rank) with k typically 60; it rewards documents that both retrievers rank highly and does not require a common scale between unbounded BM25 scores and bounded cosine similarity.
 - **Hybrid retrieval is a distribution-level improvement, not a strict win on every query.** On a pure exact-match error code query, BM25 alone gives a cleaner top-K than RRF, whose runners-up are sibling error-code runbooks that can mislead the LLM.
 - **A layered stack - BM25 plus vector, RRF fusion, optional cross-encoder reranking - is what production systems converge on.** Perplexity fuses lexical and embedding scorers across hundreds of billions of URLs on Vespa with cross-encoder reranking at the end; Glean layers lexical retrieval and dense embeddings over a proprietary knowledge graph.
+
+## Entities mentioned
+
+- [[Entities/Concept/embeddings|embeddings]] (Concept)
+- [[Entities/Concept/idf|IDF]] (Concept)
+- [[Entities/Concept/proprietary-knowledge-graph|proprietary knowledge graph]] (Concept)
+- [[Entities/Method/bm25|BM25]] (Method)
+- [[Entities/Method/cross-encoder-reranking|cross-encoder reranking]] (Method)
+- [[Entities/Method/hybrid-retrieval|hybrid retrieval]] (Method)
+- [[Entities/Method/reciprocal-rank-fusion|reciprocal rank fusion]] (Method)
+- [[Entities/Method/vector-search|vector search]] (Method)
+- [[Entities/Tool/vespa|Vespa]] (Tool)
+- [[Entities/Metric/perplexity|Perplexity]] (Metric)
+- [[Entities/Organization/glean|Glean]] (Organization)

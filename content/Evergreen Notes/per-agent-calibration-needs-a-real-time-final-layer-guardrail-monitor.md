@@ -25,3 +25,18 @@ That loop is the unmapped piece: a bar with no runtime monitor is a number on a 
 ## What this builds on
 
 - [[per-agent-calibration-not-static-thresholds-tunes-guardrails-in-production|Per-agent calibration, not static thresholds, tunes guardrails in production]]
+
+## Entities mentioned
+
+- [[Entities/Concept/chain-of-thought-2|chain of thought]] (Concept)
+- [[Entities/Concept/per-agent-calibration|per-agent calibration]] (Concept)
+- [[Entities/Concept/runtime-monitor|runtime monitor]] (Concept)
+- [[Entities/Concept/shadow-mode|shadow mode]] (Concept)
+- [[Entities/Method/agent-alignment-checks|Agent Alignment Checks]] (Method)
+- [[Entities/Method/continuous-feedback|continuous feedback]] (Method)
+- [[Entities/Method/online-static-analysis|online static analysis]] (Method)
+- [[Entities/Method/regex-or-llm-prompt-scanners|regex or LLM-prompt scanners]] (Method)
+- [[Entities/Method/replay|replay]] (Method)
+- [[Entities/Tool/codeshield|CodeShield]] (Tool)
+- [[Entities/Tool/llamafirewall|LlamaFirewall]] (Tool)
+- [[Entities/Tool/promptguard-2|PromptGuard 2]] (Tool)

@@ -25,3 +25,14 @@ IRIS argues that commercial LLM gateways may not serve the backend they advertis
 - **IRIS catches epsilon=0.3 dilution at 0.85 mean power.** Across a commercial OpenRouter library it catches epsilon=0.3 dilution on margin-qualified pairs at 0.85 mean power (0.017 false-positive rate) and recovers epsilon to within 0.04 for enrolled diluents.
 - **IRIS flags same-model provider pairs by genuine deviations.** A live cross-provider audit flags 14 of 15 same-model provider pairs by genuine quantization and kernel deviations, corroborated on third-party MET traces.
 - **Adaptive allocation lifts target-hit rate from 73% to 87%.** Against comparable black-box auditors, IRIS matches or beats detection on shared tasks, and adaptive allocation lifts the matched-budget target-hit rate from 73% to 87%.
+
+## Entities mentioned
+
+- [[Entities/Concept/llm-gateways|LLM gateways]] (Concept)
+- [[Entities/Method/black-box-audit|black-box audit]] (Method)
+- [[Entities/Method/iris|IRIS]] (Method)
+- [[Entities/Tool/openrouter|OpenRouter]] (Tool)
+- [[Entities/Tool/qwen3|Qwen3]] (Tool)
+- [[Entities/Metric/auroc|AUROC]] (Metric)
+- [[Entities/Metric/mean-power|mean power]] (Metric)
+- [[Entities/Metric/target-hit-rate|target-hit rate]] (Metric)

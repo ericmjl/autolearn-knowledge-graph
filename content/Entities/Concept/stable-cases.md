@@ -2,6 +2,8 @@
 title: "stable cases"
 ---
 
+Stable cases are evaluation cases that hold steady across runs and belong in PR checks; unstable cases are kept in the nightly run.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

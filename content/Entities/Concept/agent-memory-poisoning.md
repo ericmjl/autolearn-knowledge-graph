@@ -2,6 +2,8 @@
 title: "agent-memory poisoning"
 ---
 
+Agent-memory poisoning is an attack that plants corruption that persists between sessions across agent memory stores.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

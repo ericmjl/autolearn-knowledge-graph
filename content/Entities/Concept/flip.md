@@ -2,6 +2,8 @@
 title: "flip"
 ---
 
+A flip is a change in an eval result that is believed only after repeated sampling; a single disagreement is noise, while agreement across samples marks a change.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

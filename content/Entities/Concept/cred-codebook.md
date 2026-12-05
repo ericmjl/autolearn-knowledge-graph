@@ -2,6 +2,8 @@
 title: "CRED codebook"
 ---
 
+The CRED codebook (Classification of Research Errors and Defects) is a versioned taxonomy of four chapters: prose-table inconsistency, paper-code inconsistency, execution/reproducibility failure, and data integrity.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

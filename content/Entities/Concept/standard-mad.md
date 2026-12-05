@@ -2,6 +2,8 @@
 title: "standard MAD"
 ---
 
+Standard MAD is multi-agent debate as a social process whose deliberation structure can amplify latent hazards and flip isolated-agent safety into unsafe consensus.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

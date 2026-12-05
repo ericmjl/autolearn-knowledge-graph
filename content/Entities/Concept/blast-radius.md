@@ -2,7 +2,7 @@
 title: "blast radius"
 ---
 
-Blast radius is the measure used to draw zones and match evaluation rigor, from tight agent loops in low-risk zones to human review and stronger evals in high-risk ones.
+Blast radius is the scope of what a system or agent can affect, used to draw zones, match evaluation rigor, and bound the impact of a successful injection.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

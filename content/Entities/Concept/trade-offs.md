@@ -2,6 +2,8 @@
 title: "trade-offs"
 ---
 
+Trade-offs are gains and losses hidden behind green unit tests; evals surface them by measuring both sides of a change.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

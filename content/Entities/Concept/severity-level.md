@@ -2,6 +2,8 @@
 title: "severity level"
 ---
 
+A severity level is a label for an evaluation case; when two reviewers would reasonably disagree, the case can accept either adjacent level.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

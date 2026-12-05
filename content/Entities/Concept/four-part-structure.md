@@ -2,6 +2,8 @@
 title: "four-part structure"
 ---
 
+The four-part structure is the set of four components of an eval: dataset, runner, grader, and baseline.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

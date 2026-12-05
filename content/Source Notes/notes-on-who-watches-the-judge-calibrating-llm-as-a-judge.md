@@ -25,3 +25,16 @@ According to the source, an LLM judge is a measurement instrument, not a reliabl
 - **A few hundred weighted labeled examples per cycle beat thousands of random ones.** Sample intelligently rather than scoring everything: a well-chosen few hundred labeled examples per cycle, weighted toward the hard and high-stakes cases, beats ten thousand random ones.
 - **An uncalibrated judge corrupts the SLO apparatus built on top of it.** If the judge is uncalibrated, your error budget burns against a fiction, your release gates pass or fail on a misreading, and your postmortems cite a metric that was lying.
 - **Ensemble judges provide a useful uncertainty signal.** Use multiple judges or an ensemble for high-stakes scoring, since their disagreement is itself a useful uncertainty signal.
+
+## Entities mentioned
+
+- [[Entities/Concept/calibration|calibration]] (Concept)
+- [[Entities/Concept/drift|drift]] (Concept)
+- [[Entities/Concept/judge|judge]] (Concept)
+- [[Entities/Concept/reliable-oracle|reliable oracle]] (Concept)
+- [[Entities/Method/ensembles|Ensembles]] (Method)
+- [[Entities/Method/frozen-reference-set|frozen reference set]] (Method)
+- [[Entities/Dataset/human-labeled-ground-truth|human-labeled ground truth]] (Dataset)
+- [[Entities/Dataset/human-scored-sample|human-scored sample]] (Dataset)
+- [[Entities/Metric/agreement|agreement]] (Metric)
+- [[Entities/Metric/disagreement|disagreement]] (Metric)

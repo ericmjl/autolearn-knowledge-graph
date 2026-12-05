@@ -61,6 +61,7 @@
 - [[notes-on-cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings|Cracking the Vault: How Encrypted Reasoning Leaks Through Model Siblings]]
 - [[notes-on-before-a-stray-instruction-in-a-fetched-page-drives-your-unattended-agent-tainting-inputs|Before a Stray Instruction in a Fetched Page Drives Your Unattended Agent — Tainting Inputs to Downgrade Capabilities]]
 - [[notes-on-llamafirewall-an-open-source-guardrail-system-for-building-secure-ai-agents|LlamaFirewall: An open source guardrail system for building secure AI agents]]
+- [[notes-on-can-compaction-summaries-be-trusted|Can compaction summaries be trusted?]]
 
 ## Notes
 

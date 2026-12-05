@@ -23,3 +23,14 @@ The authors of the LlamaFirewall paper argue that LLMs have moved past simple ch
 - **LlamaFirewall combines three guardrails.** The framework mitigates risks such as prompt injection, agent misalignment, and insecure code risks through three guardrails: PromptGuard 2, a universal jailbreak detector that demonstrates clear state of the art performance; Agent Alignment Checks, a chain-of-thought auditor that inspects agent reasoning for prompt injection and goal misalignment, which, while still experimental, shows stronger efficacy at preventing indirect injections in general scenarios than previously proposed approaches; and CodeShield, an online static analysis engine that is both fast and extensible, aimed at preventing the generation of insecure or dangerous code by coding agents.
 - **Scanners are customizable to any developer.** Easy-to-use customizable scanners make it possible for any developer who can write a regular expression or an LLM prompt to quickly update an agent's security guardrails.
 - **Guardrails support system-level, use-case-specific policy enforcement.** The framework is designed to support system level, use case specific safety policy definition and enforcement.
+
+## Entities mentioned
+
+- [[Entities/Concept/autonomous-agents|Autonomous agents]] (Concept)
+- [[Entities/Concept/chain-of-thought-2|chain of thought]] (Concept)
+- [[Entities/Method/agent-alignment-checks|Agent Alignment Checks]] (Method)
+- [[Entities/Method/prompt-injection|prompt-injection]] (Method)
+- [[Entities/Tool/codeshield|CodeShield]] (Tool)
+- [[Entities/Tool/customizable-scanners|customizable scanners]] (Tool)
+- [[Entities/Tool/llamafirewall|LlamaFirewall]] (Tool)
+- [[Entities/Tool/promptguard-2|PromptGuard 2]] (Tool)

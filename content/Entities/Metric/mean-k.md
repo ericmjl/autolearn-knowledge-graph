@@ -5,10 +5,11 @@ title: "Mean@k"
 Mean@k is a metric used in release gates for affordability, alongside cost per successful task.
 
 **Type:** Metric  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
+- [[Source Notes/notes-on-your-agent-aced-the-task-will-it-do-it-again|Notes on: Your Agent Aced the Task. Will It Do It Again?]] — "most benchmarks hide agent unreliability behind Mean@k averages"
 - [[Evergreen Notes/release-gates-need-pass-k-and-cost-per-successful-task-not-one-run-success|Release gates need Pass^k and cost per successful task, not one-run success]] — "Mean@k and cost per successful task for affordability"
 
 ## Relations

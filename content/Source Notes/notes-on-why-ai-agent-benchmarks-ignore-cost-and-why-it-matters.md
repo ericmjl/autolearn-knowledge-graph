@@ -24,3 +24,18 @@ An essay arguing that agent leaderboards report accuracy only and leave cost off
 - **Complexity buys search, and search is paid for in tokens.** A tree-search agent calls the model many times, keeps several lines of attack alive, and discards most of them; every discarded path is still billed, so when the base model is already good, most of that search confirms an answer the model would have reached on the first try.
 - **Inference-time gains widened the accuracy-cost gap.** Reasoning models improve by spending more compute per question; ARC-AGI reported a high-compute run at thousands of dollars per task against roughly $5 for a human, and a 2025 enterprise benchmarking effort ran over 5.5 billion tokens across 35 model configurations.
 - **Read a leaderboard as a frontier, not a ranking.** Plot accuracy against cost per task, treat any score reported without a cost as unpriced, buy the accuracy the application needs rather than the most there is, and build the cheap baseline (retry, warm, escalate) first so the elaborate agent must beat it on accuracy per dollar.
+
+## Entities mentioned
+
+- [[Entities/Concept/accuracy-versus-cost-frontier|accuracy-versus-cost frontier]] (Concept)
+- [[Entities/Concept/reasoning-models|Reasoning models]] (Concept)
+- [[Entities/Concept/retry-loops|retry loops]] (Concept)
+- [[Entities/Method/escalation|escalation]] (Method)
+- [[Entities/Method/lats|LATS]] (Method)
+- [[Entities/Method/warming-strategy|warming strategy]] (Method)
+- [[Entities/Tool/gpt-4|GPT-4]] (Tool)
+- [[Entities/Dataset/arc-agi|ARC-AGI]] (Dataset)
+- [[Entities/Dataset/humaneval|HumanEval]] (Dataset)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/cost|cost]] (Metric)
+- [[Entities/Person/kapoor-and-narayanan|Kapoor and Narayanan]] (Person)

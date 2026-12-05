@@ -26,3 +26,18 @@ AI21 argues that agentic search systems fail on selection, not generation: corre
 - **Verifier training needs SFT then RL.** RL alone reward-hacks the class imbalance (tool-use rate falls from 94% to 0% in nine steps) and settles into one narrow search behavior; SFT alone teaches the search skill but dilutes the verdict; composed, tool use stays high and becomes adaptive while the verdict sharpens.
 - **Verifier metrics must be computed per question and averaged.** Rollout-level verdict metrics (accuracy, precision, recall, F1) routinely improved while the system got worse. Three gaps assign blame: verification lift (precision), aggregator headroom, and the recall cap (fraction of solvable questions where the verifier rejects every correct answer).
 - **Precision generalizes across benchmark and tool for free; recall needs a small adaptation.** The FACTS-trained verifier transfers out-of-the-box to BrowseComp-Plus, lifting the downstream vote from 39% to 51%, but empties the pool on 27% of solvable questions; a final SFT on about 85 held-out-domain questions (~15 steps) closes that gap to 4% and lifts the system to 69%.
+
+## Entities mentioned
+
+- [[Entities/Concept/pass-1|pass@1]] (Concept)
+- [[Entities/Concept/selection|selection]] (Concept)
+- [[Entities/Method/facts-trained-verifier|FACTS-trained verifier]] (Method)
+- [[Entities/Method/independent-verifier|independent verifier]] (Method)
+- [[Entities/Method/majority-voting|majority voting]] (Method)
+- [[Entities/Method/sft-then-rl|SFT then RL]] (Method)
+- [[Entities/Tool/opus|Opus]] (Tool)
+- [[Entities/Tool/qwen-3-8b|Qwen 3 8B]] (Tool)
+- [[Entities/Dataset/browsecomp-plus|BrowseComp-Plus]] (Dataset)
+- [[Entities/Dataset/facts-search|FACTS-Search]] (Dataset)
+- [[Entities/Metric/f1|F1]] (Metric)
+- [[Entities/Metric/pass-k|pass@k]] (Metric)

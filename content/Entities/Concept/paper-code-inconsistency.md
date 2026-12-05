@@ -2,6 +2,8 @@
 title: "paper-code inconsistency"
 ---
 
+Paper-code inconsistency is an error type that is the hardest to catch, with 48% average per-chapter recall.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

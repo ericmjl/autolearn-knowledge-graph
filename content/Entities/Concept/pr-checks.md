@@ -2,6 +2,8 @@
 title: "PR checks"
 ---
 
+PR checks are the stable cases used to gate pull requests; unstable cases are kept in the nightly run and promoted only once they hold steady.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

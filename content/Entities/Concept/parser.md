@@ -2,6 +2,8 @@
 title: "parser"
 ---
 
+A parser is a component that parses files; a parser change can change how many files are parsed across codebases.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

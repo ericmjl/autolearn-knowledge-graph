@@ -2,7 +2,7 @@
 title: "classifiers"
 ---
 
-Classifiers are components that sort or route inputs, used for model routing, safety/record-keeping, and detecting distillation patterns; they can fail on the same inputs as the agent.
+Classifiers are automated detectors that sort or route inputs, such as easy versus hard model calls or distillation patterns, and are used for routing, flagging, and evaluation; they read the same environment as the agent and can fail on the same inputs.
 
 **Type:** Concept  
 **Also called:** classifier  

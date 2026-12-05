@@ -2,6 +2,8 @@
 title: "unstable cases"
 ---
 
+Unstable cases are cases that flip between runs; they stay in the nightly run and move to PR checks only once they hold steady.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

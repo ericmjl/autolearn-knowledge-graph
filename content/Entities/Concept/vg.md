@@ -2,6 +2,8 @@
 title: "VG"
 ---
 
+VG is a verified configuration without a planner.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Claude Code on the web"
 ---
 
+Claude Code on the web is a tool whose sessions publish a Trusted default allowlist of close to 200 entries, while still reaching GitHub through a separate proxy, enabled MCP connectors, environment API-credential hosts, and the Anthropic API.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "baselines"
 ---
 
-Baselines are reference measurements that keep inputs fixed so behavior can be compared over time and flag drift or collapse.
+A baseline is a reference run or set of outputs that later runs are compared against, used to detect drift and judge whether behavior has changed.
 
 **Type:** Concept  
 **Also called:** baseline  
