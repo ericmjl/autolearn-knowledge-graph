@@ -5,11 +5,12 @@ title: "Goodhart machine"
 A Goodhart machine is a failure mode in which small biases compose over a prompt-iteration loop so a judge score climbs while the shipped prompt gets worse.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument|Judge bias audits convert a biased oracle into a calibrated instrument]] — "they compose into a Goodhart machine"
+- [[Source Notes/notes-on-your-llm-judge-has-a-length-bias-a-position-bias-and-a-format-bias-and-nobody-is-auditing|Notes on: Your LLM Judge Has a Length Bias, a Position Bias, and a Format Bias — and Nobody Is Auditing Yours - TianPan.co]] — "Each bias is small in isolation, but composed across six weeks of prompt iteration they become a Goodhart machine: one team watched scores climb from 78% to 91% while shipping a prompt that produced longer, more formatted, more confident-sounding answers the judge loved; users hated it."
 
 ## Relations
 

@@ -2,6 +2,8 @@
 title: "cross-encoder reranking"
 ---
 
+Cross-encoder reranking is a reranking step used after retrieval, often as the final layer in a hybrid retrieval stack, to reorder results.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -33,3 +33,16 @@ Start with a retry or escalate baseline, measure accuracy per dollar rather than
 ## Referenced by
 
 - Extended by [[eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier|Eval-driven model routing keeps agents on the cost-accuracy frontier]]: Note A builds on Note B's joint cost/accuracy framing by adding the eval suite as the decision layer and concrete routing strategies.
+
+## Entities mentioned
+
+- [[Entities/Concept/accuracy-versus-cost-frontier|accuracy-versus-cost frontier]] (Concept)
+- [[Entities/Concept/retry|Retry]] (Concept)
+- [[Entities/Method/escalation|escalation]] (Method)
+- [[Entities/Method/lats|LATS]] (Method)
+- [[Entities/Tool/gpt-4|GPT-4]] (Tool)
+- [[Entities/Dataset/humaneval|HumanEval]] (Dataset)
+- [[Entities/Metric/accuracy-per-dollar|accuracy per dollar]] (Metric)
+- [[Entities/Paper/ai-agents-that-matter|AI Agents That Matter]] (Paper)
+- [[Entities/Paper/building-effective-agents|Building effective agents]] (Paper)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)

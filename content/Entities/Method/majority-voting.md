@@ -2,6 +2,8 @@
 title: "majority voting"
 ---
 
+Majority voting is a plain voting scheme used to combine generator ensemble outputs.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

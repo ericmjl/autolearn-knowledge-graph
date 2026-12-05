@@ -2,6 +2,8 @@
 title: "selection"
 ---
 
+Selection is the binding constraint in agentic search, not generation: correct answers are often present in the pool but not selected.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

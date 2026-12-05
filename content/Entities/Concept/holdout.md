@@ -5,15 +5,18 @@ title: "holdout"
 A holdout is an independent check that answers reliability questions, not whether the judge's inputs carry the evidence.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/high-abstention-means-the-holdout-is-not-certifying-the-judge|High abstention means the holdout is not certifying the judge]] — "the independent holdout answers reliability questions, not whether the judge's inputs carry the evidence"
+- [[Source Notes/notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai|Notes on: Your held-out cases get spent the moment the agent sees them, Blog, SygentAI]] — "the holdout gets metered looks and only aggregate numbers and case IDs, never individual failures."
 
 ## Relations
 
 - contrasts with [[Entities/Metric/satisfied-but-failed-rate|satisfied-but-failed rate]] — "The gate also pairs human-validated satisfaction with a 57.5% satisfied-but-failed rate, so the holdout can look clean while the judge certifies the wrong construct" ([[Evergreen Notes/high-abstention-means-the-holdout-is-not-certifying-the-judge|High abstention means the holdout is not certifying the judge]])
+- depends on [[Entities/Method/quarantine|quarantine]] — "quarantine them for a defined period before they become eligible for the holdout" ([[Source Notes/notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai|Notes on: Your held-out cases get spent the moment the agent sees them, Blog, SygentAI]])
 - contrasts with [[Entities/Concept/abstention|abstention]] — "abstention is the falsifier of the holdout's claim" ([[Evergreen Notes/high-abstention-means-the-holdout-is-not-certifying-the-judge|High abstention means the holdout is not certifying the judge]])
+- contrasts with [[Entities/Concept/development-set|development set]] — "The development set gets unlimited looks; the holdout gets metered looks and only aggregate numbers and case IDs, never individual failures." ([[Source Notes/notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai|Notes on: Your held-out cases get spent the moment the agent sees them, Blog, SygentAI]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

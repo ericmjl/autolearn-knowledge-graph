@@ -5,13 +5,14 @@ title: "Retry"
 Retry is an operational attempt to complete one, distinct from a statistical trial, that spends from the same deadline and is used for transient errors on safe-to-repeat operations.
 
 **Type:** Concept  
-**Mentioned in:** 3 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/budget-contracts-turn-sufficiency-gates-into-a-termination-condition|Budget contracts turn sufficiency gates into a termination condition]] — "a retry spends from the same deadline"
 - [[Source Notes/notes-on-naive-retries-are-quietly-wrecking-your-production-agent|Notes on: Naive Retries Are Quietly Wrecking Your Production Agent]] — "Retry for transient errors on safe-to-repeat operations"
 - [[Source Notes/notes-on-stop-flaky-ai-agent-evals-from-gating-releases|Notes on: Stop Flaky AI Agent Evals From Gating Releases]] — "A statistical trial is a deliberate independent observation; a retry is an operational attempt to complete one."
+- [[Evergreen Notes/optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone|Optimize agent cost and accuracy jointly, not accuracy alone]] — "retry scored 92.0% at $2.51"
 
 ## Relations
 

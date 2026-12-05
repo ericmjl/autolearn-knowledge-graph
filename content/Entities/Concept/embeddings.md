@@ -2,6 +2,8 @@
 title: "embeddings"
 ---
 
+Embeddings are representations used in the RAG pipeline; they act as approximation engines that collapse small but critical distinctions between entities.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

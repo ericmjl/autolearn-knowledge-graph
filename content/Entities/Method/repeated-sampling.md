@@ -2,7 +2,7 @@
 title: "repeated sampling"
 ---
 
-Repeated sampling is a technique that runs a case or candidate multiple times and aggregates the results, used to stabilize unstable runs and to decide whether a flip is real.
+Repeated sampling is a method that samples the same case multiple times, used to make unstable runs reliable before a flip is accepted.
 
 **Type:** Method  
 **Also called:** repeat sampling  

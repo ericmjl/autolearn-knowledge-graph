@@ -2,7 +2,7 @@
 title: "target-hit rate"
 ---
 
-Target-hit rate is a matched-budget measure of hitting a target.
+Target-hit rate is a metric for target hits under a matched budget.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

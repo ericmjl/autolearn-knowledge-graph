@@ -2,7 +2,7 @@
 title: "MLE-Bench"
 ---
 
-MLE-Bench is a benchmark used to compare generation-budget strategies; AB-MCTS beats repeated sampling and standard MCTS on it past 2^6 generation budgets.
+MLE-Bench is a benchmark of competitions used to evaluate adaptive-width search against repeated sampling and standard MCTS.
 
 **Type:** Dataset  
 **Mentioned in:** 3 notes

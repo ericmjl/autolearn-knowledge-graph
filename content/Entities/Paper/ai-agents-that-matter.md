@@ -3,11 +3,12 @@ title: "AI Agents That Matter"
 ---
 
 **Type:** Paper  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan|Notes on: AI Agents That Matter (Kapoor, Stroebl, Siegel, Nadgir, Narayanan)]] — "AI Agents That Matter (Kapoor, Stroebl, Siegel, Nadgir, Narayanan)"
+- [[Evergreen Notes/optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone|Optimize agent cost and accuracy jointly, not accuracy alone]] — "In "AI Agents That Matter (Kapoor, Stroebl, Siegel, Nadgir, Narayanan)," the authors argue"
 
 ## Relations
 

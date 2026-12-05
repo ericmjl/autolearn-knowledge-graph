@@ -2,6 +2,8 @@
 title: "frozen reference set"
 ---
 
+A frozen reference set is a fixed set of examples used to detect judge drift independently of traffic drift.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

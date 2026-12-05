@@ -2,6 +2,8 @@
 title: "total token consumption"
 ---
 
+Total token consumption is a metric evaluators collect beyond top-level accuracy, alongside runtime, tool-call counts and tool errors.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

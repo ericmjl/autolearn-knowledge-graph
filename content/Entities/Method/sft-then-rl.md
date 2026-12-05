@@ -2,6 +2,8 @@
 title: "SFT then RL"
 ---
 
+SFT then RL is a training pattern for verifiers that combines supervised fine-tuning with reinforcement learning; used together, it keeps tool use high and adaptive while sharpening the verdict.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "proprietary knowledge graph"
 ---
 
+A proprietary knowledge graph that Glean uses to layer lexical retrieval and dense embeddings.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

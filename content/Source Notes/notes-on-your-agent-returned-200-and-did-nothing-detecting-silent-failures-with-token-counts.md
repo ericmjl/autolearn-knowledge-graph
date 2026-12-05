@@ -24,3 +24,17 @@ An agent run can return HTTP 200, spend tokens, and produce nothing: the failure
 - **Output token count is the canary independent of HTTP status.** A genuinely empty response has an output token count near zero; a response that merely looks empty but contains content will burn tokens. HTTP 200 tells you infrastructure worked, output tokens above zero tell you the model generated something, and content length tells you whether there is signal or only noise.
 - **A three-part detector flags SILENT_FAILURE and UNDERSHOOTING.** The detector checks http_ok (status 200), tokens_spent (output_tokens > 0), and has_content (response stripped longer than a min threshold): http_ok plus tokens spent but no content is SILENT_FAILURE; tokens spent below expected minus a threshold is UNDERSHOOTING.
 - **Plain logging misses silent failures; instrument token counts as metrics.** A crash tells you something broke, but a success that produced nothing quietly corrupts pipelines, skips records, or leaves a user waiting. Log output token count alongside every response, flag runs where tokens are spent but the response length is suspiciously small, and trace downstream failures back to whether the agent really produced output.
+
+## Entities mentioned
+
+- [[Entities/Concept/http-200|HTTP 200]] (Concept)
+- [[Entities/Concept/http-status|HTTP status]] (Concept)
+- [[Entities/Concept/plain-logging|Plain logging]] (Concept)
+- [[Entities/Concept/quiet-tool-failure|quiet tool failure]] (Concept)
+- [[Entities/Concept/silent-failure|silent failure]] (Concept)
+- [[Entities/Concept/silent-model-refusal|Silent model refusal]] (Concept)
+- [[Entities/Concept/undershooting|UNDERSHOOTING]] (Concept)
+- [[Entities/Concept/whitespace-or-filler-generation|whitespace or filler generation]] (Concept)
+- [[Entities/Method/three-part-detector|three-part detector]] (Method)
+- [[Entities/Metric/output-token-count|Output token count]] (Metric)
+- [[Entities/Metric/token-counts|token counts]] (Metric)

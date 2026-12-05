@@ -2,6 +2,8 @@
 title: "tool descriptions"
 ---
 
+Tool descriptions are prompt text loaded into an agent's context that steer behavior and are prompt-engineered to improve performance.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

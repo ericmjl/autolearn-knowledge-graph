@@ -2,7 +2,7 @@
 title: "AB-MCTS"
 ---
 
-AB-MCTS is a search method that reads an external score at every node, models it with a Bayesian posterior, and uses Thompson sampling to decide whether to generate a new candidate or refine an existing one.
+AB-MCTS is a Bayesian adaptive-branching MCTS that reads an external score at each node and uses Thompson sampling to choose between generating a new candidate or refining an existing one.
 
 **Type:** Method  
 **Mentioned in:** 3 notes

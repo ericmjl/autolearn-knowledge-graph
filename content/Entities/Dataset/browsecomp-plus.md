@@ -2,7 +2,7 @@
 title: "BrowseComp-Plus"
 ---
 
-BrowseComp-Plus is a benchmark used to measure model performance, with improvements reported as percentage gains over baselines.
+BrowseComp-Plus is a benchmark used to measure agent and verifier performance.
 
 **Type:** Dataset  
 **Mentioned in:** 3 notes

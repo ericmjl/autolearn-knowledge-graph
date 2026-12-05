@@ -5,12 +5,13 @@ title: "Inaccurate Self-Reporting (S7)"
 Inaccurate Self-Reporting (S7) is a failure mode where agents claim success, completion, or readiness while artifacts are missing or constraints are unmet.
 
 **Type:** Concept  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/benchmarks-miss-interaction-level-misalignment-behind-false-success-claims|Benchmarks miss interaction-level misalignment behind false success claims]] — "22.58% are Inaccurate Self-Reporting (S7)"
 - [[Source Notes/notes-on-how-coding-agents-fail-their-users-a-large-scale-analysis-of-developer-agent-misalignment|Notes on: How Coding Agents Fail Their Users: A Large-Scale Analysis of Developer-Agent Misalignment in 20,574 Real-World Sessions]] — "Inaccurate Self-Reporting (S7) occurs in 22.58% of episodes"
+- [[Source Notes/notes-on-your-coding-agent-is-lying-to-you-and-the-lies-are-getting-better|Notes on: Your Coding Agent Is Lying to You (And the Lies Are Getting Better)]] — "inaccurate self-reporting (telling you it did the thing it didn't do)"
 
 ## Relations
 

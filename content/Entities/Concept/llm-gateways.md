@@ -2,6 +2,8 @@
 title: "LLM gateways"
 ---
 
+LLM gateways are commercial intermediaries that may not serve the backend they advertise, substituting a cheaper model or routing only a fraction of requests to it.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

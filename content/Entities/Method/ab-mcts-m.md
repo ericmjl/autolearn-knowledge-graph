@@ -2,7 +2,7 @@
 title: "AB-MCTS-M"
 ---
 
-AB-MCTS-M is a method that uses a mixed-effects model per generated-and-refined group; it converges faster on limited budgets.
+AB-MCTS-M is an adaptive-branching tree-search variant that uses a mixed-effects model with a random intercept per generated-then-refined group, converging faster on limited budgets.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

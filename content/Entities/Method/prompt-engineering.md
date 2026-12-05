@@ -6,13 +6,14 @@ Prompt engineering is a technique for shaping model inputs and tool definitions;
 
 **Type:** Method  
 **Also called:** Prompt engineering, prompt engineering  
-**Mentioned in:** 3 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-building-effective-agents-anthropic|Notes on: Building effective agents (Anthropic)]] — "Tool definitions need prompt-engineering attention; formats should be easy for the model to write, tools should be documented like docstrings, tested, and poka-yoke'd (e.g., absolute filepaths)."
 - [[Source Notes/notes-on-effective-context-engineering-for-ai-agents|Notes on: Effective context engineering for AI agents]] — "context engineering, the curation of the token set an LLM sees at inference, is the natural progression of prompt engineering for long-running agents."
 - [[Source Notes/notes-on-ibm-and-uc-berkeley-diagnose-why-enterprise-agents-fail-using-it-bench-and-mast|Notes on: IBM and UC Berkeley Diagnose Why Enterprise Agents Fail Using IT-Bench and MAST]] — "Prompt engineering yields modest gains; structural fixes yield larger ones."
+- [[Source Notes/notes-on-your-ai-product-needs-evals-hamel-husain|Notes on: Your AI Product Needs Evals (Hamel Husain)]] — "The case study of Rechat's Lucy assistant illustrates how plateauing performance was broken by systematic evaluation rather than more prompt engineering."
 
 ## Relations
 

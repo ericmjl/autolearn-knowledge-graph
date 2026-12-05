@@ -2,6 +2,8 @@
 title: "Consistency Analyzer"
 ---
 
+Consistency Analyzer is a tool that resamples recorded decision steps, flags flip-prone steps, and generates consistency guidelines in the ALTK-Evolve format.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

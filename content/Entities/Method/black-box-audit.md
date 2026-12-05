@@ -2,7 +2,7 @@
 title: "black-box audit"
 ---
 
-A black-box audit is a method for re-verifying a served backend or router from outside, running inside the environment on a self-sized budget.
+A black-box audit is a technique for re-verifying a served backend or model by checking it from outside on a self-sized budget.
 
 **Type:** Method  
 **Also called:** black-box auditors  

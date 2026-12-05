@@ -2,6 +2,8 @@
 title: "human-labeled ground truth"
 ---
 
+Human-labeled ground truth is a labeled reference set built from real production outputs that an LLM judge is calibrated against.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "schedule_event"
 ---
 
+schedule_event is a tool recommended as a consolidated alternative to list_users/list_events/create_event.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

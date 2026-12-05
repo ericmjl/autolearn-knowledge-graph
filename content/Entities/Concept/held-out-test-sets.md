@@ -2,6 +2,8 @@
 title: "held-out test sets"
 ---
 
+Held-out test sets are evaluations kept separate from training evaluations so results do not overfit to them; they can reveal performance improvements beyond expert tool implementations.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

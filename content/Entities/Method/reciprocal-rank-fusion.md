@@ -2,7 +2,7 @@
 title: "reciprocal rank fusion"
 ---
 
-Reciprocal rank fusion is a method used to fuse BM25 keyword matching, vector search, and graph traversal.
+Reciprocal rank fusion is a method for combining ranked retrieval results by operating on rank position alone rather than score normalization.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

@@ -2,7 +2,7 @@
 title: "Ensembles"
 ---
 
-Ensembles are a method that improve recall through diversity rather than redundancy; four members reach 99.3% recall at about $0.07 per paper, and 15 reach 100% held-out recall at $0.44.
+Ensembles combine multiple members or judges for scoring and evaluation; they win through diversity rather than redundancy, and their disagreement gives a useful uncertainty signal for high-stakes scoring.
 
 **Type:** Method  
 **Also called:** ensemble  

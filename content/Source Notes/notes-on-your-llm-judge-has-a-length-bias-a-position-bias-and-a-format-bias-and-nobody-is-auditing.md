@@ -23,3 +23,18 @@ According to the source, LLM-as-judge scores in production are measurement of ho
 - **Three audits expose the bias floor in an afternoon.** Length-controlled pairs truncate or pad responses to equal token counts and measure the flip rate (>10% is a meaningful confound); position-swapped controls discard verdicts that flip between orderings (roughly doubling judge cost); format-stripped comparisons normalize out headings, bullets, bold, and tables and measure the score delta from presentation.
 - **A one-time audit does not survive contact with production.** Two things drift: the judge itself (provider-side updates change scores for the same prompt and eval set) and the task (the eval set written at launch reflects failure modes known then). The recommended discipline is a held-out human-preference panel refreshed quarterly, scored against human labels.
 - **Bias compounds across a prompt-iteration loop.** Each bias is small in isolation, but composed across six weeks of prompt iteration they become a Goodhart machine: one team watched scores climb from 78% to 91% while shipping a prompt that produced longer, more formatted, more confident-sounding answers the judge loved; users hated it.
+
+## Entities mentioned
+
+- [[Entities/Concept/goodhart-machine|Goodhart machine]] (Concept)
+- [[Entities/Concept/position-bias|Position bias]] (Concept)
+- [[Entities/Concept/three-audits|three audits]] (Concept)
+- [[Entities/Method/format-stripped-comparisons|format-stripped comparisons]] (Method)
+- [[Entities/Method/length-controlled-pairs|length-controlled pairs]] (Method)
+- [[Entities/Method/position-swapped-controls|position-swapped controls]] (Method)
+- [[Entities/Method/regression-based-length-controlled-win-rate|regression-based length-controlled win rate]] (Method)
+- [[Entities/Tool/gpt-4|GPT-4]] (Tool)
+- [[Entities/Dataset/alpacaeval|AlpacaEval]] (Dataset)
+- [[Entities/Dataset/alpacaeval-2.0|AlpacaEval 2.0]] (Dataset)
+- [[Entities/Metric/flip-rate|flip rate]] (Metric)
+- [[Entities/Metric/score-delta|score delta]] (Metric)

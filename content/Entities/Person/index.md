@@ -2,12 +2,12 @@
 title: "Person entities"
 ---
 
-38 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
+39 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Person/karpathy|Karpathy]] (7)
 - [[Entities/Person/addy-osmani|Addy Osmani]] (5)
+- [[Entities/Person/hamel-husain|Hamel Husain]] (4)
 - [[Entities/Person/simon-willison|Simon Willison]] (4)
-- [[Entities/Person/hamel-husain|Hamel Husain]] (3)
 - [[Entities/Person/lars-faye|Lars Faye]] (3): Lars Faye is the author of "Agentic Coding is a Trap," arguing that agentic coding erodes coding and debugging skills and weakens supervision, especially for juniors.
 - [[Entities/Person/andrej-karpathy|Andrej Karpathy]] (2)
 - [[Entities/Person/cook|Cook]] (2)
@@ -34,6 +34,7 @@ title: "Person entities"
 - [[Entities/Person/osmani|Osmani]] (1)
 - [[Entities/Person/randy-olson|Randy Olson]] (1)
 - [[Entities/Person/ranjan-kumar|Ranjan Kumar]] (1)
+- [[Entities/Person/samir-sengupta|Samir Sengupta]] (1)
 - [[Entities/Person/sebastian-mueller|Sebastian Mueller]] (1)
 - [[Entities/Person/tian-pan|Tian Pan]] (1)
 - [[Entities/Person/tianpan|Tianpan]] (1)

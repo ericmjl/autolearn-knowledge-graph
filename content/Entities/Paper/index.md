@@ -2,26 +2,31 @@
 title: "Paper entities"
 ---
 
-144 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
+149 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Paper/agent-drift|Agent Drift]] (3): Agent Drift is a paper that defines agent drift as progressive degradation of agent behavior, decision quality, and inter-agent coherence over extended interaction sequences, and proposes the Agent Stability Index and mitigations.
 - [[Entities/Paper/software-agent|Software agent]] (3): Software agent is a Wikipedia entry that defines a software agent as a program acting for a user or another program with authority to decide appropriate action, and surveys agent types and design issues.
 - [[Entities/Paper/2017-ndss-paper|2017 NDSS paper]] (2)
+- [[Entities/Paper/ai-agents-that-matter|AI Agents That Matter]] (2)
 - [[Entities/Paper/anthropic-study|Anthropic study]] (2): Anthropic study is a paper on AI-assisted coding skill loss: it reports a 47% drop-off in debugging skills and measured full delegation of code generation with about a 17 percentage-point comprehension gap.
 - [[Entities/Paper/authchain|AuthChain]] (2): AuthChain is a single-document poisoning attack against Retrieval-Augmented Generation systems.
+- [[Entities/Paper/building-effective-agents|Building effective agents]] (2): Building effective agents is an Anthropic paper that supplies the call-separation principle: guardrails and evals work better when they are their own call, with parallelization across independent subtasks.
 - [[Entities/Paper/chain-of-thought-prompting-elicits-reasoning-in-large-language-models|Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)]] (2): Chain-of-Thought Prompting Elicits Reasoning in Large Language Models is a paper showing that generating a chain of thought significantly improves large language models on arithmetic, commonsense, and symbolic reasoning.
 - [[Entities/Paper/codeagent|CodeAgent]] (2): CodeAgent is an LLM-based agent framework for real-world repository-level code generation.
+- [[Entities/Paper/deception-report|deception report]] (2): A deception report is an OpenAI report that gives a rate rather than a count for summaries carrying instructions to conceal something from the user.
 - [[Entities/Paper/gauge|GAUGE]] (2): GAUGE is a paper about when not to trust LLM-as-a-judge in user-simulated evaluation of task-oriented agents.
 - [[Entities/Paper/harness-bench|Harness-Bench]] (2): Harness-Bench is a paper evaluating agent harnesses across models and realistic workflows, reporting results on 274 general tasks and 1,408 scored modules.
 - [[Entities/Paper/how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic-coding-tasks|How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks]] (2)
 - [[Entities/Paper/navier-stokes-paper|Navier-Stokes paper]] (2): The Navier-Stokes paper is a 166-page paper with a conventional human-readable proof and a Lean 4 formal proof that can be checked independently.
 - [[Entities/Paper/october-2026-report|October 2026 report]] (2): Anthropic's October 2026 report is a paper describing unintended model actions during evaluations and internal use, grouping the cases by task rather than by model.
 - [[Entities/Paper/planfence|PlanFence]] (2): PlanFence is a dependency-scoped action-validation protocol from a paper on stale-plan execution in live five-agent systems.
+- [[Entities/Paper/prompt-injection-report|prompt-injection report]] (2): The prompt-injection report is an OpenAI report that documents jailbreak-shaped compaction summaries, reporting 27 across one training run.
 - [[Entities/Paper/safeconflict-bias|SafeConflict-Bias]] (2): SafeConflict-Bias is a controlled counterfactual protocol for multi-agent debate that holds queries and evidence fixed while perturbing majority sway, authority deference, and confidence asymmetry across 700 instances and six Web risk categories.
 - [[Entities/Paper/sentinelagent|SentinelAgent]] (2): SentinelAgent is a system-level anomaly detection framework for LLM-based multi-agent systems that models execution as a dynamic interaction graph and adds an LLM-powered oversight agent that observes, analyzes, and intervenes at runtime.
 - [[Entities/Paper/eval-automation-trap|The Eval Automation Trap]] (2): The Eval Automation Trap is a paper about automated judges scoring proxies that degrade under optimization pressure, with the failure silent until humans review.
 - [[Entities/Paper/traverse|Traverse]] (2): Traverse is a human-verified benchmark of first-mistake localization used to show where long-horizon agent runs derail.
 - [[Entities/Paper/what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous-results|What we learned evaluating an LLM classifier and a code parser against their previous results]] (2)
+- [[Entities/Paper/your-held-out-cases-get-spent-the-moment-the-agent-sees-them|Your held-out cases get spent the moment the agent sees them]] (2)
 - [[Entities/Paper/166-page-paper|166-page paper]] (1)
 - [[Entities/Paper/2026-agent-drift-paper|2026 Agent Drift paper]] (1): A paper that names three drift modes: coordination drift, semantic drift, and behavioral drift.
 - [[Entities/Paper/2026-berkeley-study|2026 Berkeley study]] (1): A 2026 Berkeley study is a paper describing a consistency-bias paradox: test-retest reliability above 0.95 can coexist with position bias above 0.10.
@@ -35,7 +40,6 @@ title: "Paper entities"
 - [[Entities/Paper/agentic-coding-is-a-trap|Agentic Coding is a Trap]] (1): Lars Faye's paper argues that skills can atrophy and dissipate within months, citing a 47% drop-off in debugging skills, and that replacing direct code work with review truncates juniors' learning.
 - [[Entities/Paper/agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever|Agentic RAG Needs a Search Budget: Stop Letting Retrieval Loop Forever]] (1)
 - [[Entities/Paper/agentv-rl|AgentV-RL]] (1): AgentV-RL is a paper that reframes reward modeling as a multi-turn, tool-augmented deliberative process, pairing a forward agent with a backward agent and distilling that bidirectional behavior into a single model.
-- [[Entities/Paper/ai-agents-that-matter|AI Agents That Matter]] (1)
 - [[Entities/Paper/ai-security-incident-case|AI Security Incident Case]] (1): An AI Security Incident Case is a paper about encrypted reasoning blocks of proprietary LLMs being stolen via cross-model replay.
 - [[Entities/Paper/amodei-et-al.-2016|Amodei et al. 2016]] (1): Amodei et al.
 - [[Entities/Paper/anthropic-rct|Anthropic RCT]] (1): The Anthropic RCT is a randomized controlled trial of 52 junior Python developers learning a new Trio library, showing that delegation removes the error-encounter loop and scores 50% vs 67% on quizzes, with the largest gaps on debugging questions.
@@ -46,7 +50,6 @@ title: "Paper entities"
 - [[Entities/Paper/before-the-tool-call-deterministic-pre-action-authorization-for-autonomous-ai-agents|Before the Tool Call: Deterministic Pre-Action Authorization for Autonomous AI Agents]] (1)
 - [[Entities/Paper/beyond-prompts-measuring-and-optimizing-llm-tool-agent-harnesses|Beyond Prompts: Measuring and Optimizing LLM Tool-Agent Harnesses]] (1)
 - [[Entities/Paper/braintrust-report|Braintrust report]] (1)
-- [[Entities/Paper/building-effective-agents|Building effective agents]] (1): Building effective agents is an Anthropic paper that supplies the call-separation principle: guardrails and evals work better when they are their own call, with parallelization across independent subtasks.
 - [[Entities/Paper/building-trust-in-ai-agents|Building trust in AI agents]] (1)
 - [[Entities/Paper/building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock-agentcore|Building trust in AI agents: A production-ready evaluation framework with Amazon Bedrock AgentCore]] (1)
 - [[Entities/Paper/camel|CaMeL]] (1)
@@ -69,6 +72,7 @@ title: "Paper entities"
 - [[Entities/Paper/eval-drift-why-your-llm-evaluations-stop-working|Eval Drift: Why Your LLM Evaluations Stop Working (And How to Detect It)]] (1)
 - [[Entities/Paper/eval-pair-matrix|Eval-Pair Matrix]] (1): Eval-Pair Matrix is a July 2026 study of groundedness evaluation that used 300 records, 897 labeled outputs, 2,683 verdicts, and 275 fully validated records to measure a paired same-model recall effect.
 - [[Entities/Paper/evidently-tutorial|Evidently tutorial]] (1): The Evidently tutorial shows how an LLM judge's agreement with experts changes with the exact prompt, model, and task.
+- [[Entities/Paper/failure-as-a-process|Failure as a Process]] (1)
 - [[Entities/Paper/fiddler-ai-blog|Fiddler AI Blog]] (1)
 - [[Entities/Paper/flaky-tests-poison-agent-loops-faster-than-they-ever-hurt-humans|Flaky Tests Poison Agent Loops Faster Than They Ever Hurt Humans]] (1)
 - [[Entities/Paper/from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents|From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents]] (1)
@@ -85,6 +89,7 @@ title: "Paper entities"
 - [[Entities/Paper/guard|GUARD]] (1): GUARD is a paper on stabilizing recursive self-improvement with regret guidance.
 - [[Entities/Paper/hamel-husain-s-2025-survey|Hamel Husain's 2025 survey]] (1)
 - [[Entities/Paper/how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates|How Asana built a custom LLM evaluation framework for AI Teammates]] (1): A paper about how Asana built a custom LLM evaluation framework for AI Teammates.
+- [[Entities/Paper/how-coding-agents-fail-their-users|How Coding Agents Fail Their Users]] (1)
 - [[Entities/Paper/how-to-use-decision-models-for-evals|How To Use Decision Models for Evals]] (1)
 - [[Entities/Paper/innovator-s-dilemma|Innovator's Dilemma]] (1)
 - [[Entities/Paper/kimi-k3-study|Kimi K3 study]] (1)
@@ -146,5 +151,5 @@ title: "Paper entities"
 - [[Entities/Paper/workos-study|WorkOS study]] (1)
 - [[Entities/Paper/your-agent-aced-the-task.-will-it-do-it-again|Your Agent Aced the Task. Will It Do It Again?]] (1)
 - [[Entities/Paper/your-ai-product-needs-evals|Your AI Product Needs Evals]] (1): A paper by Hamel Husain that supplies a layered eval stack, with product-specific evals over generic benchmarks.
-- [[Entities/Paper/your-held-out-cases-get-spent-the-moment-the-agent-sees-them|Your held-out cases get spent the moment the agent sees them]] (1)
+- [[Entities/Paper/your-static-evals-are-lying-to-you-the-llm-production-drift-problem|Your Static Evals Are Lying to You: The LLM Production Drift Problem]] (1)
 - [[Entities/Paper/your-users-drift-while-your-model-stands-still|Your Users Drift While Your Model Stands Still]] (1)

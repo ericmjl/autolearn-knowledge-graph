@@ -2,7 +2,7 @@
 title: "hybrid retrieval"
 ---
 
-Hybrid retrieval is a sparse + dense retrieval approach deployed with alpha <= 0.5; it raises the bar but is not a wall.
+Hybrid retrieval combines sparse and dense retrieval for RAG, typically BM25 plus vector search with Reciprocal Rank Fusion and optional cross-encoder reranking; it is a distribution-level improvement, not a strict win on every query.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

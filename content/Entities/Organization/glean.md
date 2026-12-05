@@ -2,6 +2,8 @@
 title: "Glean"
 ---
 
+Glean is an organization that layers lexical retrieval and dense embeddings over a proprietary knowledge graph.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

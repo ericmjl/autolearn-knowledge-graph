@@ -2,6 +2,8 @@
 title: "human-scored sample"
 ---
 
+A human-scored sample is a sample that an automated judge is checked against during calibration.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

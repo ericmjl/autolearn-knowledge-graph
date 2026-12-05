@@ -2,6 +2,8 @@
 title: "disagreement"
 ---
 
+Disagreement is the spread among ensemble judges, used as an uncertainty signal for high-stakes scoring.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

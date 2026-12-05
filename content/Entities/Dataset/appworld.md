@@ -2,7 +2,7 @@
 title: "AppWorld"
 ---
 
-AppWorld is a benchmark used to measure how agents interact with injected solutions. In AppWorld, discovery exceeds 90% while interaction@1 never surpasses 6.3%, making the discovery-interaction gap starkest.
+AppWorld is a benchmark used to evaluate agents, including reliability across runs and the gap between discovering a solution and interacting with it.
 
 **Type:** Dataset  
 **Mentioned in:** 3 notes

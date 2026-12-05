@@ -881,6 +881,13 @@
   "publication": "arXiv",
   "date": "2023-03-30"
  },
+ "how-to-evaluate-an-ai-agent-before-production": {
+  "title": "How to evaluate an AI agent before production",
+  "url": "https://pimento.cloud/en/blog/ai-agent-evaluation-before-production",
+  "authors": "Tomek Kupidura",
+  "publication": "Pimento",
+  "date": "2026-11-17"
+ },
  "how-to-evaluate-rag-faithfulness-with-llm-as-a-judge-langfuse": {
   "title": "How to evaluate RAG faithfulness with LLM-as-a-judge - Langfuse",
   "url": "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",

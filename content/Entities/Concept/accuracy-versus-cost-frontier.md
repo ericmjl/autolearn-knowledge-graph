@@ -2,12 +2,15 @@
 title: "accuracy-versus-cost frontier"
 ---
 
+The accuracy-versus-cost frontier is the trade-off used to choose agents, buying the accuracy a task needs rather than the most available.
+
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters|Notes on: Why AI Agent Benchmarks Ignore Cost (And Why It Matters)]] — "agents should be chosen from the accuracy-versus-cost frontier by buying the accuracy a task needs, not the most there is"
+- [[Evergreen Notes/optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone|Optimize agent cost and accuracy jointly, not accuracy alone]] — "read the leaderboard as an accuracy-versus-cost frontier"
 
 ## Relations
 

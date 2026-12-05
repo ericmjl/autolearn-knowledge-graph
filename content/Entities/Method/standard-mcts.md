@@ -2,6 +2,8 @@
 title: "standard MCTS"
 ---
 
+Standard MCTS is a method used as a baseline that AB-MCTS is compared against.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

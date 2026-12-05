@@ -2,6 +2,8 @@
 title: "Vespa"
 ---
 
+Vespa is the system on which Perplexity fuses lexical and embedding scorers across hundreds of billions of URLs.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

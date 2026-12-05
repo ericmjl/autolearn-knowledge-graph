@@ -2,7 +2,7 @@
 title: "Perplexity"
 ---
 
-Perplexity is the measure behind LLM self-preference bias: outputs with lower perplexity receive higher evaluations from LLMs than from human evaluators.
+Perplexity is a measure of output familiarity: lower perplexity is associated with higher LLM evaluations and with self-preference bias.
 
 **Type:** Metric  
 **Mentioned in:** 3 notes

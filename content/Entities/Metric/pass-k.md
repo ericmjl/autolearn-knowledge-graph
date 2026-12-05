@@ -3,7 +3,7 @@ title: "pass@k"
 ---
 
 **Type:** Metric  
-**Mentioned in:** 13 notes
+**Mentioned in:** 14 notes
 
 ## Notes that mention it
 
@@ -18,6 +18,7 @@ title: "pass@k"
 - [[Source Notes/notes-on-performance-drift-in-agent-systems|Notes on: Performance Drift in Agent Systems]] — "τ-bench pass^k shows even strong models score below 25% on pass^8 in retail and airline domains"
 - [[Source Notes/notes-on-you-don-t-need-a-frontier-model-you-need-a-verifier-ai21|Notes on: You don't need a frontier model. You need a verifier. \| AI21]] — "Pass@k sits far above"
 - [[Source Notes/notes-on-your-agent-aced-the-task-will-it-do-it-again|Notes on: Your Agent Aced the Task. Will It Do It Again?]] — "The post advises reporting Pass^k next to Mean@k"
+- [[Source Notes/notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem|Notes on: Your eval suite has a variance problem before it has a score problem]] — "It distinguishes pass@k (at least one success in k attempts) from pass^k (all k trials succeed)"
 - [[Source Notes/notes-on-bench-benchmarking-ai-agents-for-the-real-world|Notes on: 𝜏-Bench: Benchmarking AI agents for the real-world]] — "pass^k measures reliability as the probability of completing the same task k times."
 - [[Evergreen Notes/release-gates-need-pass-k-and-cost-per-successful-task-not-one-run-success|Release gates need Pass^k and cost per successful task, not one-run success]] — "A release gate should read Pass^k as a statistical estimate, not as a fixed number"
 

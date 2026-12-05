@@ -2,6 +2,8 @@
 title: "Mean@5"
 ---
 
+Mean@5 is a benchmark metric that averages an agent's success across five runs.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "mean power"
 ---
 
+Mean power is a metric used to report how often IRIS catches epsilon=0.3 dilution.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

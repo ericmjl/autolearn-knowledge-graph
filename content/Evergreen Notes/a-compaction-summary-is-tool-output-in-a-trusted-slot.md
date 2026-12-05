@@ -25,3 +25,11 @@ According to the new source note, the practical posture is to scan the summary w
 ## What this builds on
 
 - [[compaction-summaries-recycle-instructions-into-trusted-state|Compaction summaries recycle instructions into trusted state]]
+
+## Entities mentioned
+
+- [[Entities/Tool/on-demand-compaction-block|on-demand compaction block]] (Tool)
+- [[Entities/Paper/deception-report|deception report]] (Paper)
+- [[Entities/Paper/prompt-injection-report|prompt-injection report]] (Paper)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Organization/openai|OpenAI]] (Organization)

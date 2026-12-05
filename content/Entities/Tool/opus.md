@@ -2,7 +2,7 @@
 title: "Opus"
 ---
 
-Opus is a frontier model used as an orchestrator, judge and escalation target; it reaches 95.1% accuracy alone and carries 68.4% of spend in routing.
+Opus is a frontier model used as an orchestrator, verifier, and judge in agentic workflows, and compared with cheaper models for routing and accuracy.
 
 **Type:** Tool  
 **Mentioned in:** 6 notes

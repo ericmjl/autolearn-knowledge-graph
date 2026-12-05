@@ -25,3 +25,18 @@ The model writes the compaction summary and the agent loop sends it back as prio
 - **A signed compaction block replaces the messages it summarises, so it cannot be diffed.** The Anthropic documentation states that a threshold compaction block follows the messages it summarises, but a signed block replaces them, and all content before a compaction block is ignored. Authentication plus replacement means the team holds a verified copy of a summary it can no longer compare against what it summarised.
 - **A compaction summary deserves the same injection checks as tool output.** The summary is model-authored free text arriving in a more trusted position than tool output or fetched pages; the article recommends scanning it with the checks teams already run, logging it keyed by conversation, and alerting on imperative language such as second-person commands, all-caps directives and instructions about what to omit from a final answer.
 - **Standing instructions belong in the system prompt, not the summarisable window.** A constraint that lives only as prose in conversation history dies at compaction; a rule that lives in the system prompt or developer message is not paraphrased away. The article recommends migrating anything the team actually cares about into enforcement outside the model, such as a sandbox, an approval gate or a tool registry.
+
+## Entities mentioned
+
+- [[Entities/Concept/compaction-summaries|Compaction summaries]] (Concept)
+- [[Entities/Concept/signed-compaction-block|Signed compaction block]] (Concept)
+- [[Entities/Concept/standing-instructions|Standing instructions]] (Concept)
+- [[Entities/Concept/system-prompt|System prompt]] (Concept)
+- [[Entities/Concept/tool-output|Tool output]] (Concept)
+- [[Entities/Method/injection-checks|Injection checks]] (Method)
+- [[Entities/Tool/5.6-sol|5.6-Sol]] (Tool)
+- [[Entities/Tool/gpt-6-astra|GPT-6 Astra]] (Tool)
+- [[Entities/Paper/deception-report|deception report]] (Paper)
+- [[Entities/Paper/prompt-injection-report|prompt-injection report]] (Paper)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Organization/openai|OpenAI]] (Organization)

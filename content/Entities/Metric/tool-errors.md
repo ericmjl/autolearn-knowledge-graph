@@ -2,6 +2,8 @@
 title: "tool errors"
 ---
 
+Tool errors are a tracked metric collected beyond top-level accuracy, alongside runtime, tool-call counts and token consumption.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

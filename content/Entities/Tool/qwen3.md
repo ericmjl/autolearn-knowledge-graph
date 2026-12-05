@@ -2,7 +2,7 @@
 title: "Qwen3"
 ---
 
-Qwen3 is a model evaluated across routing audits, safety regressions, introspection-adapter training, and multi-hop reasoning under corruption.
+Qwen3 is a model used in intra-family backend-verification ladders, safety-regression comparisons, introspection-adapter training, and MuSiQue reasoning evaluations.
 
 **Type:** Tool  
 **Mentioned in:** 5 notes

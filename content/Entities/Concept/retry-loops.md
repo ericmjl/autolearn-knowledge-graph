@@ -2,7 +2,7 @@
 title: "retry loops"
 ---
 
-Retry loops are unbounded retrying that retry budgets replace by capping attempts per operation and per request.
+Retry loops are repeated retry attempts that retry budgets replace by capping attempts and stopping by escalating or failing rather than retrying into infinity.
 
 **Type:** Concept  
 **Also called:** retry loop  

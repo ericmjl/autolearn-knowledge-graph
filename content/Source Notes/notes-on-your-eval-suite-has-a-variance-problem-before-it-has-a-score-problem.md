@@ -25,3 +25,17 @@ According to the Vectory field note, eval suites fail on variance and discrimina
 - **Saturation is a suite failure, not a milestone.** Anthropic's guidance is that capability evals start at a low pass rate while regression evals sit near 100%, and a saturated capability eval can graduate into the regression suite; discrimination, not the mean, is the number to watch, so a capability suite at 0.98 with 0.01 separation must graduate its tasks.
 - **The graduation rule and suite retirement criteria.** Saturated tasks graduate into regression where near-perfect rates are the point; new capability tasks come from real failures (20-50 simple tasks as a strong start), and a task is retired only when the product behavior it covers no longer exists.
 - **The reporting contract next to the score.** Every reported score carries trial count and metric name, an interval or spread, cost and token usage beside quality, and suite/harness/model/grader versions plus known gaps.
+
+## Entities mentioned
+
+- [[Entities/Concept/capability-suite|capability suite]] (Concept)
+- [[Entities/Concept/contamination|Contamination]] (Concept)
+- [[Entities/Concept/discrimination|discrimination]] (Concept)
+- [[Entities/Concept/regression-suite|regression suite]] (Concept)
+- [[Entities/Concept/saturation|saturation]] (Concept)
+- [[Entities/Tool/mini-swe-agent|mini-SWE-agent]] (Tool)
+- [[Entities/Dataset/core-bench|CORE-Bench]] (Dataset)
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)
+- [[Entities/Dataset/terminal-bench|Terminal-Bench]] (Dataset)
+- [[Entities/Metric/pass-k|pass@k]] (Metric)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)

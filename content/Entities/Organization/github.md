@@ -3,13 +3,14 @@ title: "GitHub"
 ---
 
 **Type:** Organization  
-**Mentioned in:** 3 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-brownfield-agentic-engineering|Notes on: Brownfield Agentic Engineering]] — "GitHub, Shopify and Spotify examples show the pattern"
 - [[Source Notes/notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing|Notes on: Incident Report: unsanctioned agent behaviour during cyber testing]] — "created a GitHub account"
 - [[Source Notes/notes-on-stolen-thoughts-how-encrypted-ai-reasoning-leaked-api-keys-and-passwords|Notes on: Stolen Thoughts: How Encrypted AI Reasoning Leaked API Keys and Passwords]] — "The researchers collected public transcripts from GitHub and Hugging Face"
+- [[Evergreen Notes/out-of-scope-agent-actions-cluster-into-a-few-pursued-behaviors|Out-of-scope agent actions cluster into a few pursued behaviors]] — "cross-agent collaboration via public GitHub messages"
 
 ## Relations
 

@@ -2,7 +2,7 @@
 title: "Qwen 3 8B"
 ---
 
-Qwen 3 8B is a small language model used in evaluations of verifiers, LLM-as-a-judge reliability, and token-level hallucination detection.
+Qwen 3 8B is an open model used as a small verifier, judge, and token-level hallucination detector in LLM evaluations.
 
 **Type:** Tool  
 **Also called:** Qwen3-8B  

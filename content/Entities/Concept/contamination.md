@@ -5,12 +5,14 @@ title: "Contamination"
 Contamination is a leak or artifact that makes evaluation results look better than they are, coming from task text, shared workspace, git history or harness drift.
 
 **Type:** Concept  
-**Mentioned in:** 2 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model|Contamination can come from the prompt itself, not only from the harness around the model]] — "Contamination can come from the prompt itself, not only from the harness around the model."
 - [[Evergreen Notes/graduate-saturated-capability-tasks-on-discrimination-not-mean-pass-rate|Graduate saturated capability tasks on discrimination, not mean pass rate]] — "contamination looks identical to improvement: shared workspace, git history left behind by earlier trials, and harness version drift (mini-SWE-agent 1.x parsing actions from output strings while 2.x uses tool calling, with temperature pinned at 0.0 in 1.x) all manufacture gains"
+- [[Source Notes/notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem|Notes on: Your eval suite has a variance problem before it has a score problem]] — "Contamination between trials looks exactly like improvement"
+- [[Source Notes/notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai|Notes on: Your held-out cases get spent the moment the agent sees them, Blog, SygentAI]] — "Near-duplicates inherit contamination."
 
 ## Relations
 

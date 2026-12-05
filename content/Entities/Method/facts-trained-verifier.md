@@ -2,6 +2,8 @@
 title: "FACTS-trained verifier"
 ---
 
+The FACTS-trained verifier is a verifier that transfers out-of-the-box to BrowseComp-Plus and can be adapted with a small SFT to reduce false rejection and lift downstream vote.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

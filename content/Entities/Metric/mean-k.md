@@ -2,7 +2,7 @@
 title: "Mean@k"
 ---
 
-Mean@k is a metric used in release gates for affordability, alongside cost per successful task.
+Mean@k is a benchmark metric that averages agent performance across k runs; it can hide unreliability behind averages, so it is paired with Pass^k and cost per successful task.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

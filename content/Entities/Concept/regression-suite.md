@@ -6,7 +6,7 @@ A regression suite is a continuously maintained set of eval cases built from con
 
 **Type:** Concept  
 **Also called:** regression suites  
-**Mentioned in:** 5 notes
+**Mentioned in:** 6 notes
 
 ## Notes that mention it
 
@@ -15,6 +15,7 @@ A regression suite is a continuously maintained set of eval cases built from con
 - [[Source Notes/notes-on-demystifying-evals-for-ai-agents|Notes on: Demystifying evals for AI agents]] — "high-pass capability evals graduate into regression suites"
 - [[Source Notes/notes-on-how-to-build-agent-evals-from-traces|Notes on: How to build agent evals from traces]] — "turns confirmed failures into a regression suite"
 - [[Source Notes/notes-on-llm-agent-evals-graders-metrics-and-release-gates|Notes on: LLM Agent Evals: Graders, Metrics, and Release Gates]] — "a regression suite built from incidents"
+- [[Source Notes/notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem|Notes on: Your eval suite has a variance problem before it has a score problem]] — "a capability suite that no longer separates candidate from baseline must graduate its tasks into the regression suite"
 
 ## Relations
 

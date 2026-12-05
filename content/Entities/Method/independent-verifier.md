@@ -2,6 +2,8 @@
 title: "independent verifier"
 ---
 
+An independent verifier is a technique that re-researches each candidate and vetoes the wrong ones, used to improve selection in agentic search systems.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

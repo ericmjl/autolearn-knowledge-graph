@@ -24,3 +24,21 @@ Static evals go stale at deployment: according to the source, production LLM beh
 - **The ZenML recommendation-engine case shows static evals miss cost drift.** A team running an e-commerce recommendation engine saw inference costs climb from $127/day at launch to $47,000/day within 14 weeks because the model started generating longer completions in response to subtle prompt drift, invisible in output-quality evals; a reference dataset would have flagged the token-length shift on day three.
 - **A working reference dataset has four components.** Anchor selection (50-200 examples, reviewed quarterly), behavioral fingerprinting (output length distribution, sentiment score distribution, confidence scores, entity extraction output, semantic similarity to baseline), drift alerting (statistical thresholds on length, tone, semantic distance, or factual density), and regression linking (every prompt, model, or context change triggers an immediate reference evaluation run).
 - **Eval architecture has two jobs: gating deploys and watching production.** The first job is deploy gating, making sure deliberate changes do not break known-good behavior; the second is watching production, tracking whether the running system behaves the same way it did last week against a fixed reference. Most teams have the first; almost none have the second.
+
+## Entities mentioned
+
+- [[Entities/Concept/context-length-mismatch|context-length mismatch]] (Concept)
+- [[Entities/Concept/eval-architecture|Eval architecture]] (Concept)
+- [[Entities/Concept/gating-deploys|gating deploys]] (Concept)
+- [[Entities/Concept/llm-production-drift-problem|LLM Production Drift Problem]] (Concept)
+- [[Entities/Concept/model-s-own-baseline|model's own baseline]] (Concept)
+- [[Entities/Concept/production-llm-behavior|production LLM behavior]] (Concept)
+- [[Entities/Concept/prompt-accumulation|prompt accumulation]] (Concept)
+- [[Entities/Concept/provider-updates|provider updates]] (Concept)
+- [[Entities/Concept/shifting-input-distributions|shifting input distributions]] (Concept)
+- [[Entities/Concept/static-evals|Static evals]] (Concept)
+- [[Entities/Concept/watching-production|watching production]] (Concept)
+- [[Entities/Dataset/frozen-golden-set|frozen golden set]] (Dataset)
+- [[Entities/Dataset/reference-dataset-of-behavioral-anchors|reference dataset of behavioral anchors]] (Dataset)
+- [[Entities/Paper/your-static-evals-are-lying-to-you-the-llm-production-drift-problem|Your Static Evals Are Lying to You: The LLM Production Drift Problem]] (Paper)
+- [[Entities/Organization/codexical|Codexical]] (Organization)

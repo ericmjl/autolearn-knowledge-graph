@@ -2,7 +2,7 @@
 title: "cost"
 ---
 
-Cost is the expense measure used to compare models, routing and evals, reported per call, per 1,000 profiles, per 10,000 checks or per million answers.
+Cost is the dollar or token expense used to compare models, agents, and routing strategies against accuracy.
 
 **Type:** Metric  
 **Mentioned in:** 5 notes

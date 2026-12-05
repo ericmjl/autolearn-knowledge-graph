@@ -2,6 +2,8 @@
 title: "MiroFlow"
 ---
 
+MiroFlow is a framework in which deep-research trajectories are collected.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

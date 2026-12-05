@@ -5,7 +5,7 @@ title: "failure taxonomy"
 A failure taxonomy groups issues into categories such as prompt problems, tool design problems, model limitations, tool failures, and data gaps so teams can cluster incidents, prioritize fixes, and keep datasets balanced.
 
 **Type:** Concept  
-**Mentioned in:** 5 notes
+**Mentioned in:** 6 notes
 
 ## Notes that mention it
 
@@ -14,6 +14,7 @@ A failure taxonomy groups issues into categories such as prompt problems, tool d
 - [[Source Notes/notes-on-agent-evaluation-readiness-checklist|Notes on: Agent Evaluation Readiness Checklist]] — "group issues into a failure taxonomy (prompt problems, tool design problems, model limitations, tool failures, data gaps)"
 - [[Source Notes/notes-on-ai-agent-regression-testing-from-production-failures|Notes on: AI Agent Regression Testing From Production Failures]] — "A practical agent failure taxonomy tags each incident so teams can cluster similar issues"
 - [[Source Notes/notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog|Notes on: Eval Drift: Why Your LLM Evaluations Stop Working (And How to Detect It) \| Composo Blog]] — "re-run failure taxonomy quarterly"
+- [[Evergreen Notes/pass-rate-over-seeds-is-noise-until-failures-are-grouped-by-cause|Pass-rate over seeds is noise until failures are grouped by cause]] — "The mechanism that fixes this is a failure taxonomy mapped onto the trace"
 
 ## Relations
 

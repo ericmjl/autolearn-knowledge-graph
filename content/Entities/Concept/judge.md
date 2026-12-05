@@ -2,7 +2,7 @@
 title: "judge"
 ---
 
-A judge is a component or role that evaluates candidates or outputs, selecting among candidates via traces and proxy signals or scoring results, and can be limited when it shares the actor's blind spots.
+A judge is an evaluation component that selects or scores candidates from traces, proxy signals, or model judgments; in LLM systems it is a calibrated measurement instrument, not a reliable oracle.
 
 **Type:** Concept  
 **Also called:** judges  

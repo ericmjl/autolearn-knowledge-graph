@@ -2,7 +2,7 @@
 title: "Claude Sonnet-4.5"
 ---
 
-Claude Sonnet-4.5 is a model evaluated on agentic tasks, token-cost behavior, safety violations, and long-running harness performance.
+Claude Sonnet-4.5 is a model evaluated in agentic and safety studies, with reported token-cost, safety-violation, and context-handling behavior.
 
 **Type:** Tool  
 **Also called:** Claude Sonnet 3.5, Claude Sonnet 4.6, Claude-Sonnet-4.5, Claude-Sonnet-4.6, Sonnet 4.5  

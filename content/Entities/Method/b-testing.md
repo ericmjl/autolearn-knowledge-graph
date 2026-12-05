@@ -5,12 +5,13 @@ title: "A/B testing"
 A/B testing is a layer of evaluation reserved for significant changes, used alongside fast unit tests and model/human evals.
 
 **Type:** Method  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/capability-evals-climb-regression-suites-hold-the-line|Capability evals climb; regression suites hold the line]] — "A/B testing reserved for significant changes"
 - [[Evergreen Notes/layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]] — "Evals work best as a layered stack of unit tests, model/human eval, and A/B testing"
+- [[Source Notes/notes-on-your-ai-product-needs-evals-hamel-husain|Notes on: Your AI Product Needs Evals (Hamel Husain)]] — "He describes a three-level evaluation stack—unit tests, human/model eval, and A/B testing"
 
 ## Relations
 

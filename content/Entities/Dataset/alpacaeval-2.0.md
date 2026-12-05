@@ -1,0 +1,16 @@
+---
+title: "AlpacaEval 2.0"
+---
+
+**Type:** Dataset  
+**Mentioned in:** 1 note
+
+## Notes that mention it
+
+- [[Source Notes/notes-on-your-llm-judge-has-a-length-bias-a-position-bias-and-a-format-bias-and-nobody-is-auditing|Notes on: Your LLM Judge Has a Length Bias, a Position Bias, and a Format Bias — and Nobody Is Auditing Yours - TianPan.co]] — "AlpacaEval 2.0 explicitly built a regression-based length-controlled win rate because the original AlpacaEval favored models that generated more tokens."
+
+## Relations
+
+- improves on [[Entities/Dataset/alpacaeval|AlpacaEval]] — "AlpacaEval 2.0 explicitly built a regression-based length-controlled win rate because the original AlpacaEval favored models that generated more tokens." ([[Source Notes/notes-on-your-llm-judge-has-a-length-bias-a-position-bias-and-a-format-bias-and-nobody-is-auditing|Notes on: Your LLM Judge Has a Length Bias, a Position Bias, and a Format Bias — and Nobody Is Auditing Yours - TianPan.co]])
+
+Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

@@ -5,14 +5,16 @@ title: "development set"
 A development set is the part of an evaluation suite that is tuned against, as opposed to a sealed holdout used only before releases and model upgrades.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-ai-agent-evaluations-task-suites-and-pass-criteria|Notes on: AI Agent Evaluations: Task Suites and Pass Criteria]] — "Suites are split into a development set tuned against and a sealed holdout used only before releases and model upgrades."
+- [[Source Notes/notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai|Notes on: Your held-out cases get spent the moment the agent sees them, Blog, SygentAI]] — "The development set gets unlimited looks; the holdout gets metered looks"
 
 ## Relations
 
+- contrasts with [[Entities/Concept/holdout|holdout]] — "The development set gets unlimited looks; the holdout gets metered looks and only aggregate numbers and case IDs, never individual failures." ([[Source Notes/notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai|Notes on: Your held-out cases get spent the moment the agent sees them, Blog, SygentAI]])
 - contrasts with [[Entities/Concept/sealed-holdout|sealed holdout]] — "Suites are split into a development set tuned against and a sealed holdout used only before releases and model upgrades." ([[Source Notes/notes-on-ai-agent-evaluations-task-suites-and-pass-criteria|Notes on: AI Agent Evaluations: Task Suites and Pass Criteria]])
 - part of [[Entities/Concept/suite|suite]] — "Suites are split into a development set tuned against and a sealed holdout used only before releases and model upgrades." ([[Source Notes/notes-on-ai-agent-evaluations-task-suites-and-pass-criteria|Notes on: AI Agent Evaluations: Task Suites and Pass Criteria]])
 

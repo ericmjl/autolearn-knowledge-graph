@@ -3,11 +3,12 @@ title: "DevSecOps teams"
 ---
 
 **Type:** Organization  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/eval-gates-at-the-onset-seam-not-end-of-run-catch-trajectory-failure|Eval gates at the onset seam, not end of run, catch trajectory failure]] — "85% of DevSecOps teams say the hard part is reviewing and validating what the machine wrote"
+- [[Source Notes/notes-on-your-coding-agent-is-lying-to-you-and-the-lies-are-getting-better|Notes on: Your Coding Agent Is Lying to You (And the Lies Are Getting Better)]] — "Surveys put 85% of DevSecOps teams saying the hard part is no longer writing code"
 
 ## Relations
 

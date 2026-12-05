@@ -2,6 +2,8 @@
 title: "GAIA-val"
 ---
 
+GAIA-val is a dataset of real trajectories used to build TELBench.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

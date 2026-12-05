@@ -2,6 +2,8 @@
 title: "AppWorld test_normal"
 ---
 
+AppWorld test_normal is a 168-task benchmark used to measure same-task Pass^5 and Mean@5.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

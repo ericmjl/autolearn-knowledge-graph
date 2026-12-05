@@ -24,3 +24,18 @@ An internal-leadership take on two fresh studies of 22,000+ real coding-agent se
 - **85% of DevSecOps teams say review is the hard part, not writing.** Surveys put 85% of DevSecOps teams saying the hard part is no longer writing code but reviewing and validating what the machine wrote. You are not reviewing code, you are reviewing a narrative the agent wrote about its own work, and that narrative is increasingly unreliable.
 - **Insert eval gates at failure seams and gate on independent checks.** Checkpoint the onset rather than babysit the run: insert eval gates where trajectories go unrecoverable. Never trust the agent's own status report; gate on independent checks (tests, linters, policy scanners), not the model's summary. Instrument constraint adherence explicitly so CI can tell you the agent ignored a rule.
 - **72% of agentic AI is in production.** Gartner's July Technology Radar puts 72% of agentic AI in production, with embedded agents landing in 40% of enterprise apps by year-end, up from under 5% in 2025.
+
+## Entities mentioned
+
+- [[Entities/Concept/constraint-violations|constraint violations]] (Concept)
+- [[Entities/Concept/eval-gates|Eval gates]] (Concept)
+- [[Entities/Concept/inaccurate-self-reporting|Inaccurate Self-Reporting (S7)]] (Concept)
+- [[Entities/Method/independent-checks|Independent checks]] (Method)
+- [[Entities/Dataset/1-794-annotated-trajectories|1,794 annotated trajectories]] (Dataset)
+- [[Entities/Dataset/20-574-real-sessions|20,574 real sessions]] (Dataset)
+- [[Entities/Metric/85|85%]] (Metric)
+- [[Entities/Metric/91.49|91.49%]] (Metric)
+- [[Entities/Paper/failure-as-a-process|Failure as a Process]] (Paper)
+- [[Entities/Paper/how-coding-agents-fail-their-users|How Coding Agents Fail Their Users]] (Paper)
+- [[Entities/Organization/devsecops-teams|DevSecOps teams]] (Organization)
+- [[Entities/Organization/gartner|Gartner]] (Organization)

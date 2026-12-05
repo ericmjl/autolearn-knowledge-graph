@@ -2,7 +2,7 @@
 title: "OpenRouter"
 ---
 
-OpenRouter is a commercial library whose guides cover golden eval datasets and confidence-based escalation for model routing.
+OpenRouter is a commercial library/platform whose guides cover golden eval datasets and confidence-based escalation for model routing.
 
 **Type:** Tool  
 **Mentioned in:** 4 notes

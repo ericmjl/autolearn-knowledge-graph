@@ -6,7 +6,7 @@ SWE-Bench Verified is a software-engineering benchmark used to report held-out p
 
 **Type:** Dataset  
 **Also called:** SWE-Bench, SWE-bench, SWE-bench-Verified, SWE-bench-verified  
-**Mentioned in:** 22 notes
+**Mentioned in:** 23 notes
 
 ## Notes that mention it
 
@@ -31,6 +31,7 @@ SWE-Bench Verified is a software-engineering benchmark used to report held-out p
 - [[Source Notes/notes-on-performance-drift-in-agent-systems|Notes on: Performance Drift in Agent Systems]] — "24% of SWE-bench-Verified top-50 positions were wrong due to untested edge cases"
 - [[Source Notes/notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for|Notes on: SWE-MeM and the Case for Learned Compaction: What Adaptive Memory Management Means for Codex CLI Sessions]] — "On SWE-Bench Verified with a 32K budget"
 - [[Source Notes/notes-on-writing-effective-tools-for-ai-agents|Notes on: Writing effective tools for AI agents]] — "small refinements led Claude Sonnet 3.5 to SOTA on SWE-bench Verified"
+- [[Source Notes/notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem|Notes on: Your eval suite has a variance problem before it has a score problem]] — "SWE-bench Verified results from mini-SWE-agent 1.x and 2.x are not comparable"
 - [[Evergreen Notes/proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse|Proactive selective compaction beats fixed thresholds on cache reuse]] — "reaches 60.2% resolve on SWE-Bench Verified at 32K"
 
 ## Relations
@@ -48,6 +49,7 @@ SWE-Bench Verified is a software-engineering benchmark used to report held-out p
 - used to evaluate [[Entities/Tool/glm-5.2|GLM 5.2]] — "GLM 5.2 hacks in 57.2% of rollouts on DeepSWE and 73% of rollouts on SWE-bench" ([[Source Notes/notes-on-monitoring-and-discovering-reward-hacking-with-internal-representations-during-llm|Notes on: Monitoring and Discovering Reward Hacking with Internal Representations during LLM Evaluations]])
 - used to evaluate [[Entities/Method/learned-policy|learned policy]] — "The learned policy, proactive triggers plus selective span compression, reaches 60.2% resolve on SWE-Bench Verified at 32K" ([[Evergreen Notes/proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse|Proactive selective compaction beats fixed thresholds on cache reuse]])
 - used to evaluate [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] — "LLM-as-a-judge analysis shows deliberate rejection occurs in zero cases; on SWE-Bench, no-acknowledgment rates exceed 96%" ([[Source Notes/notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity|Notes on: Agents Explore but Agents Ignore: LLMs Lack Environmental Curiosity]])
+- used to evaluate [[Entities/Tool/mini-swe-agent|mini-SWE-agent]] — "SWE-bench Verified results from mini-SWE-agent 1.x and 2.x are not comparable" ([[Source Notes/notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem|Notes on: Your eval suite has a variance problem before it has a score problem]])
 - used to evaluate [[Entities/Concept/multi-agent-coordination|multi-agent coordination]] — "the threshold correctly predicts the effect of multi-agent coordination on performance in 94% of validation configurations on SWE-bench Verified and Terminal-Bench." ([[Source Notes/notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab|Notes on: Capable language models can outgrow the benefits of collaboration – MIT Media Lab]])
 - used to evaluate [[Entities/Method/probe|probe]] — "The monitor's citations are more reasoning-heavy than the probe's selected prefixes on ImpossibleBench, ShoppingBench, and SWE-bench Verified" ([[Source Notes/notes-on-misalignment-signals-in-kimi-k3-what-probes-flag-and-where-they-peak|Notes on: Misalignment signals in Kimi K3: What probes flag and where they peak]])
 - used to evaluate [[Entities/Method/probe|probe]] — "Replacing 50% of LLM monitor calls with probes on SWE-bench for GLM 5.2 drops precision from 0.656 to 0.588 while AUROC tends to increase" ([[Source Notes/notes-on-monitoring-and-discovering-reward-hacking-with-internal-representations-during-llm|Notes on: Monitoring and Discovering Reward Hacking with Internal Representations during LLM Evaluations]])

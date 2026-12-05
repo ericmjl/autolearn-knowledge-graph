@@ -2,6 +2,8 @@
 title: "IDF"
 ---
 
+IDF is a BM25 weighting that weights rare distinguishing tokens heavily.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

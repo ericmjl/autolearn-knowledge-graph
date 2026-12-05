@@ -25,3 +25,21 @@ Start with the simplest harness that fixes the seed, caps turns and spend, and r
 ## What this builds on
 
 - [[simulation-turns-multi-agent-testing-from-unit-tests-to-measured-pass-rates|Simulation turns multi-agent testing from unit tests to measured pass-rates]]
+
+## Entities mentioned
+
+- [[Entities/Concept/failure-taxonomy|failure taxonomy]] (Concept)
+- [[Entities/Concept/incorrect-verification|incorrect verification]] (Concept)
+- [[Entities/Concept/step-repetition|step repetition]] (Concept)
+- [[Entities/Method/mast|MAST]] (Method)
+- [[Entities/Tool/gemini-3-flash|Gemini-3-Flash]] (Tool)
+- [[Entities/Tool/gpt-oss-120b|gpt-oss-120B]] (Tool)
+- [[Entities/Tool/kimi-k2|Kimi-K2]] (Tool)
+- [[Entities/Dataset/it-bench|IT-Bench]] (Dataset)
+- [[Entities/Dataset/itbench-sre-traces|ITBench SRE traces]] (Dataset)
+- [[Entities/Metric/failure-modes-per-failed-trace|failure modes per failed trace]] (Metric)
+- [[Entities/Metric/pass-rate-alone|pass-rate alone]] (Metric)
+- [[Entities/Metric/pass-rate-per-failure-category|pass-rate per failure category]] (Metric)
+- [[Entities/Organization/ibm|IBM]] (Organization)
+- [[Entities/Organization/ibm-research|IBM Research]] (Organization)
+- [[Entities/Organization/uc-berkeley|UC Berkeley]] (Organization)

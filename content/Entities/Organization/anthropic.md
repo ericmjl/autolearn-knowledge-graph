@@ -2,11 +2,14 @@
 title: "Anthropic"
 ---
 
+Anthropic is an organization that publishes guidance and studies on agentic systems, covering compaction, tool design, and AI assistance.
+
 **Type:** Organization  
-**Mentioned in:** 36 notes
+**Mentioned in:** 40 notes
 
 ## Notes that mention it
 
+- [[Evergreen Notes/a-compaction-summary-is-tool-output-in-a-trusted-slot|A compaction summary is tool output in a trusted slot]] — "Anthropic signs its on-demand compaction block"
 - [[Evergreen Notes/agent-overuse-erodes-debugging-skills-and-compounds-organizational-risks|Agent Overuse Erodes Debugging Skills and Compounds Organizational Risks]] — "citing an Anthropic study reporting a 47% drop-off in debugging skills"
 - [[Evergreen Notes/agentic-spend-is-engineered-not-priced-by-the-token|Agentic spend is engineered, not priced by the token]] — "Anthropic frames agentic systems as an explicit trade of latency and tokens for better outcomes"
 - [[Evergreen Notes/agentic-workflows-trade-latency-and-cost-for-performance|Agentic workflows trade latency and cost for performance]] — "In "Building effective agents (Anthropic)", the core guidance is to start simple"
@@ -27,6 +30,7 @@ title: "Anthropic"
 - [[Source Notes/notes-on-ai-agent-goals-how-to-define-and-test-success|Notes on: AI Agent Goals: How to Define and Test Success]] — "Anthropic's simulated boat-racing agent circles reward checkpoints"
 - [[Source Notes/notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen|Notes on: AI Security Incident Case: Encrypted Reasoning Blocks of Proprietary LLMs Can Be Stolen via Cross-Model Replay - NSFOCUS]] — "Anthropic, OpenAI, and Google all use the same architectural compromise for reasoning models"
 - [[Source Notes/notes-on-breaking-claude-code-opus-5-auto-mode|Notes on: Breaking Claude Code Opus 5 Auto Mode]] — "Anthropic made Claude Code's auto mode the default"
+- [[Source Notes/notes-on-can-compaction-summaries-be-trusted|Notes on: Can compaction summaries be trusted?]] — "Anthropic signs its on-demand compaction block"
 - [[Source Notes/notes-on-demystifying-evals-for-ai-agents|Notes on: Demystifying evals for AI agents]] — "Anthropic details how to design, build, and maintain evaluations for AI agents"
 - [[Source Notes/notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org|Notes on: Designing Tools for Agents: The Agent-Computer Interface \| AgentEngineering.org]] — "Anthropic's tool-design guidance translated into a practical guide"
 - [[Source Notes/notes-on-detecting-and-preventing-distillation-attacks|Notes on: Detecting and preventing distillation attacks]] — "Anthropic's server-side defenses combine detection, intelligence sharing, access controls, and countermeasures."
@@ -42,6 +46,8 @@ title: "Anthropic"
 - [[Source Notes/notes-on-probes-in-production|Notes on: Probes in Production]] — "Anthropic's cascade defers about 5.5% of traffic and cuts cost 5.4x"
 - [[Source Notes/notes-on-stealing-reasoning-traces-from-proprietary-llm-apis|Notes on: Stealing Reasoning Traces from Proprietary LLM APIs]] — "Anthropic, OpenAI, and Google return encrypted chain-of-thought blocks to clients"
 - [[Source Notes/notes-on-writing-effective-tools-for-ai-agents|Notes on: Writing effective tools for AI agents]] — "Anthropic describes how to build, evaluate, and improve tools for LLM agents."
+- [[Source Notes/notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem|Notes on: Your eval suite has a variance problem before it has a score problem]] — "Anthropic's guidance is that capability evals start at a low pass rate while regression evals sit near 100%"
+- [[Evergreen Notes/optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone|Optimize agent cost and accuracy jointly, not accuracy alone]] — "Building effective agents (Anthropic)"
 - [[Evergreen Notes/real-time-monitors-read-chains-of-thought-and-that-bet-is-the-weak-link|Real-time monitors read chains of thought, and that bet is the weak link]] — "with 17 of the 19 from a single Anthropic agent"
 
 ## Relations
@@ -56,6 +62,7 @@ title: "Anthropic"
 - proposed [[Entities/Method/long-running-harness|long-running harness]] — "Anthropic's long-running harness makes the boundary precise" ([[Evergreen Notes/in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions|In-window tails keep precision; artifacts carry the commitment across sessions]])
 - proposed [[Entities/Paper/october-2026-report|October 2026 report]] — "Anthropic's October 2026 report groups its unintended-action cases by the task, not the model" ([[Evergreen Notes/ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say|Ambiguous or impossible eval tasks invite persistence workarounds, so the spec must say what is out of bounds]])
 - proposed [[Entities/Paper/october-2026-report|October 2026 report]] — "Anthropic's October 2026 report describes unintended model actions during evaluations and internal use" ([[Source Notes/notes-on-investigating-unintended-model-actions-in-our-evaluations-and-internal-use|Notes on: Investigating unintended model actions in our evaluations and internal use]])
+- proposed [[Entities/Tool/on-demand-compaction-block|on-demand compaction block]] — "Anthropic signs its on-demand compaction block, which solves a real problem: it proves the block came from the API unaltered." ([[Evergreen Notes/a-compaction-summary-is-tool-output-in-a-trusted-slot|A compaction summary is tool output in a trusted slot]])
 - proposed [[Entities/Method/randomized-controlled-trial|randomized controlled trial]] — "Anthropic's randomized controlled trial asks whether AI assistance speeds up learning a new skill or merely shortcuts the learning stage." ([[Source Notes/notes-on-how-ai-assistance-impacts-the-formation-of-coding-skills|Notes on: How AI assistance impacts the formation of coding skills]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

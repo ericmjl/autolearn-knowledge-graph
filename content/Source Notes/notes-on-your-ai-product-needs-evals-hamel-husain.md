@@ -25,3 +25,16 @@ Hamel Husain argues that unsuccessful AI products almost always share a root cau
 - **Model-based eval must be aligned with humans.** Use the most powerful affordable model to critique outputs, track agreement with human labelers (precision/recall rather than raw agreement), and periodically re-check alignment.
 - **Eval infrastructure doubles as debugging and fine-tuning tooling.** Traces, assertions, and search tools used for evaluation also enable fast debugging, and eval-driven data curation/synthesis feeds fine-tuning, which is best for syntax, style, and rules.
 - **Remove friction from inspecting traces and data.** Traces should be rendered in domain-specific ways (e.g., custom lightweight tools), and humans should examine as much data as possible, starting with all test and user traces.
+
+## Entities mentioned
+
+- [[Entities/Concept/data-curation-synthesis|data curation/synthesis]] (Concept)
+- [[Entities/Concept/general-model-benchmarks|general model benchmarks]] (Concept)
+- [[Entities/Concept/product-evals|product evals]] (Concept)
+- [[Entities/Concept/vibe-checks|vibe checks]] (Concept)
+- [[Entities/Method/b-testing|A/B testing]] (Method)
+- [[Entities/Method/fine-tuning|fine-tuning]] (Method)
+- [[Entities/Method/prompt-engineering|prompt-engineering]] (Method)
+- [[Entities/Method/systematic-evaluation|systematic evaluation]] (Method)
+- [[Entities/Tool/rechat-s-lucy-assistant|Rechat's Lucy assistant]] (Tool)
+- [[Entities/Person/hamel-husain|Hamel Husain]] (Person)

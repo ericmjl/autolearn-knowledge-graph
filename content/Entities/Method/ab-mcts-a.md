@@ -2,7 +2,7 @@
 title: "AB-MCTS-A"
 ---
 
-AB-MCTS-A is a variant that aggregates refinements under a CONT node and uses a Beta prior for bounded scores; it wins at larger budgets.
+AB-MCTS-A is an adaptive-branching tree-search variant that aggregates refinements under a CONT node with Beta/Gaussian conjugate priors, performing strongly at larger budgets.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

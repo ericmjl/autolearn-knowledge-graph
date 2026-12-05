@@ -2,6 +2,8 @@
 title: "TELBench"
 ---
 
+TELBench is a 1,000-instance benchmark (600 easy, 400 hard) of deep-research trajectories segmented into semantic spans with span-level error labels, averaging 11.95 spans per trajectory.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 
