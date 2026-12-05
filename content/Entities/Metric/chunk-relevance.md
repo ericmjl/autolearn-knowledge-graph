@@ -5,11 +5,12 @@ title: "Chunk Relevance"
 Chunk Relevance is a metric used to separate retrieval problems from generation problems.
 
 **Type:** Metric  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/grounding-improves-when-hallucination-is-scored-per-failure-mode|Grounding improves when hallucination is scored per failure mode]] — "plus Chunk Relevance to separate retrieval problems from generation problems"
+- [[Source Notes/notes-on-mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk|Notes on: Mastering RAG: 8 Failure Modes to Evaluate Before Going to Production \| Splunk]] — "Chunk Relevance tells you which retrieved chunks actually contained useful information"
 
 ## Relations
 

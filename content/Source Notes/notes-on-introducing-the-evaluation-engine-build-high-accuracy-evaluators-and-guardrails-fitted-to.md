@@ -23,3 +23,18 @@ Splunk argues that product-specific evaluation stops being a sampled audit when 
 - **Guardrails are judged by what they let through.** Three frontier judges were precise on toxicity but caught fewer than 60% of toxic messages (Gemini 3.8 Flash recall 0.593, Claude Opus 5.5 recall 0.562, Claude Sonnet 5 recall 0.518), so a guardrail missing more than four in ten violations is not much of a guardrail; on PII the tuned evaluator caught 99.4% of all violations.
 - **Speed and cost bound the coverage of evaluation at production volume.** Only GPT 6 Sol matched the tuned evaluator's accuracy on PII and toxicity, at about 16 times the cost per evaluation, and GPT 6 Luna at a similar cost but eight times slower; that makes Eval-G1 cheap enough to score up to 100% of production traffic.
 - **A tuned evaluator ships in an afternoon once trustworthy examples exist.** In the worked example, three experts labeled 60 fee conversations (about 2.5 hours), the tuner expanded them to about 5,000 training examples, trained the evaluator in about two hours, and the guardrail went live by 5:00 pm; without a ground truth dataset, plan for two to three days, because agreeing on examples takes longer than tuning.
+
+## Entities mentioned
+
+- [[Entities/Concept/pii|PII]] (Concept)
+- [[Entities/Concept/toxicity|toxicity]] (Concept)
+- [[Entities/Tool/claude-opus-5.5|Claude Opus 5.5]] (Tool)
+- [[Entities/Tool/claude-sonnet-5|claude-sonnet-5]] (Tool)
+- [[Entities/Tool/eval-g1|Eval-G1]] (Tool)
+- [[Entities/Tool/gemini-3.8-flash|Gemini 3.8 Flash]] (Tool)
+- [[Entities/Tool/gpt-5.6-luna|GPT-5.6 Luna]] (Tool)
+- [[Entities/Tool/gpt-6.1-sol|GPT-6.1 Sol]] (Tool)
+- [[Entities/Metric/conciseness|conciseness]] (Metric)
+- [[Entities/Metric/f1|F1]] (Metric)
+- [[Entities/Metric/recall|recall]] (Metric)
+- [[Entities/Organization/splunk|Splunk]] (Organization)

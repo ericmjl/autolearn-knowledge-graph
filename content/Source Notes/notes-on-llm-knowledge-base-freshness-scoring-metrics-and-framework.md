@@ -26,3 +26,18 @@ Atlan's guide argues that most RAG failures are freshness failures, not retrieva
 - **Correlation between low stale retrieval rate and hidden corpus staleness.** Coverage drift is a leading indicator and stale retrieval rate is a lagging one; a system can have low stale retrieval rate today while its corpus accumulates stale documents that surface episodically.
 - **Freshness fails differently across architectures.** RAG fails through document staleness and embedding lag, memory systems through personalization drift, and knowledge graphs through entity decay (outdated facts, not missing ones).
 - **Freshness scoring without active metadata is measurement without remediation.** Without ownership fields, source-change monitoring, and certification workflows, the score declines but nothing fixes it; active metadata platforms close the loop by firing recertification events and pulling stale documents from retrieval.
+
+## Entities mentioned
+
+- [[Entities/Concept/freshness|Freshness]] (Concept)
+- [[Entities/Concept/knowledge-graphs|knowledge graphs]] (Concept)
+- [[Entities/Concept/rag|RAG]] (Concept)
+- [[Entities/Concept/upstream-metadata|upstream metadata]] (Concept)
+- [[Entities/Method/memory|Memory]] (Method)
+- [[Entities/Method/streaming-cdc-re-indexing|streaming CDC re-indexing]] (Method)
+- [[Entities/Tool/active-metadata-platforms|active metadata platforms]] (Tool)
+- [[Entities/Metric/content-age|content age]] (Metric)
+- [[Entities/Metric/coverage-drift|Coverage drift]] (Metric)
+- [[Entities/Metric/embedding-lag|embedding lag]] (Metric)
+- [[Entities/Metric/stale-retrieval-rate|Stale retrieval rate]] (Metric)
+- [[Entities/Organization/atlan|Atlan]] (Organization)

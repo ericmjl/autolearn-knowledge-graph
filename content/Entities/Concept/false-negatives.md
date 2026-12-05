@@ -2,7 +2,7 @@
 title: "false negatives"
 ---
 
-False negatives are grader failures in which work that should pass is marked as failing.
+False negatives are cases where work that should pass is marked as a failure, often from grader gaps or bad setup misattributed to agent limitations.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

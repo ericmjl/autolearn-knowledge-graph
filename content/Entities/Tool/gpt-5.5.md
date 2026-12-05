@@ -5,7 +5,7 @@ title: "GPT-5.5"
 GPT-5.5 is a model used in cybersecurity audits, harness-evolution, context-management, and judge-comparison studies.
 
 **Type:** Tool  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -13,6 +13,7 @@ GPT-5.5 is a model used in cybersecurity audits, harness-evolution, context-mana
 - [[Source Notes/notes-on-1-introduction|Notes on: 1 Introduction]] — "and GPT-5.5 from 36.0% to 68.0%"
 - [[Source Notes/notes-on-acm-agentic-context-management-for-long-horizon-tasks|Notes on: ACM: Agentic Context Management for Long Horizon Tasks]] — "GPT-5.5 rarely invokes context management and makes near-zero calls to both manage_context and query_memory; ACM-Post-Trained achieves the highest frequency of management calls"
 - [[Source Notes/notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented|Notes on: GAUGE: When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents]] — "The Opus-4.8 judge inflates Claude agents over GPT-5.5 by +0.75/7"
+- [[Source Notes/notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable|Notes on: Locating Hidden Failures Makes Long-Horizon Agents More Reliable]] — "with a three-step tolerance, GPT-5.5 rises from 21.9% to 48.7% on SWE"
 
 ## Relations
 

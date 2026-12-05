@@ -3,11 +3,12 @@ title: "Goodfire"
 ---
 
 **Type:** Organization  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/activation-probes-detect-proxy-reward-hacking-before-gold-outcomes-degrade|Activation probes detect proxy reward hacking before gold outcomes degrade]] — "The Goodfire source adds the scaling dimension"
+- [[Source Notes/notes-on-models-know-when-they-re-reward-hacking-and-we-can-catch-them-at-scale-goodfire|Notes on: Models know when they’re reward hacking — and we can catch them at scale - Goodfire]] — "Goodfire research finds reward hacking is widespread across top open-source models"
 
 ## Relations
 

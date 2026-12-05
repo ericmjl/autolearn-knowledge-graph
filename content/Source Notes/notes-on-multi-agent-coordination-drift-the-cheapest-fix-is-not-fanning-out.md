@@ -23,3 +23,17 @@ According to the source, coordination drift is a property of architectures that 
 - **Parallelism does not require separate agents.** The strongest case for fan-out is parallelism, but independent work (ten reads, ten searches) can run as parallel tool calls in one agent, with no handoff and no summary. Separate agents are warranted only for genuinely hard isolation: different runtimes, different secrets, different hosts.
 - **Dependent subtasks make multi-agent parallelism fictitious.** Coordination drift shows up when subtasks depend on each other and each step's output is interpreted by a different agent; in that case the parallelism gain is fictitious because agents spend their tokens re-reading each other's notes instead of doing the work.
 - **Where handoffs are unavoidable, pass artifacts, not prose.** The guide's first check for any multi-agent setup: whether agents pass each other prose or artifacts. Artifacts are pointers (commit SHA, file path, test name, stored object) that the next agent can inspect with the same tools the writer used, so the medium is no longer lossy.
+
+## Entities mentioned
+
+- [[Entities/Concept/agent-written-prose|Agent-written prose]] (Concept)
+- [[Entities/Concept/coordination-drift|Coordination drift]] (Concept)
+- [[Entities/Concept/handoff-patterns|handoff patterns]] (Concept)
+- [[Entities/Concept/machine-generated-state|Machine-generated state]] (Concept)
+- [[Entities/Concept/separate-agents|separate agents]] (Concept)
+- [[Entities/Method/committurn|commitTurn]] (Method)
+- [[Entities/Method/parallel-tool-calls|parallel tool calls]] (Method)
+- [[Entities/Tool/claude-code|Claude Code]] (Tool)
+- [[Entities/Tool/e2b|E2B]] (Tool)
+- [[Entities/Tool/git|git]] (Tool)
+- [[Entities/Tool/mk0r|mk0r]] (Tool)

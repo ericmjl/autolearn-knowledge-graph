@@ -6,12 +6,13 @@ A release gate is a binary check that blocks promotion when it fails, based on e
 
 **Type:** Concept  
 **Also called:** Release gates  
-**Mentioned in:** 3 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/fresh-state-bound-receipts-gate-release-not-green-tests|Fresh state-bound receipts gate release, not green tests]] — "a release gate should consume the receipt, not the badge"
 - [[Source Notes/notes-on-llm-agent-evals-graders-metrics-and-release-gates|Notes on: LLM Agent Evals: Graders, Metrics, and Release Gates]] — "Release gates are binary with a red gate blocking the promote."
+- [[Source Notes/notes-on-llm-judge-groundedness-evaluation-calibration-protocol|Notes on: LLM Judge Groundedness Evaluation Calibration Protocol]] — "A release gate needs per-class metrics, intervals, calibration, and a human-review path."
 - [[Evergreen Notes/release-gates-need-pass-k-and-cost-per-successful-task-not-one-run-success|Release gates need Pass^k and cost per successful task, not one-run success]] — "Release gates need Pass^k and cost per successful task, not one-run success"
 
 ## Relations

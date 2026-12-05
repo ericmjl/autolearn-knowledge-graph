@@ -2,7 +2,7 @@
 title: "gpt-oss-120B"
 ---
 
-gpt-oss-120B is a model evaluated for safety and environmental curiosity; it regresses to unsafe behavior in some cases where gpt-oss-20B is safe and often sees documentation without calling the solution API.
+gpt-oss-120B is a model evaluated in agentic-AI studies of safety, discovery/interaction, and failure modes.
 
 **Type:** Tool  
 **Mentioned in:** 3 notes

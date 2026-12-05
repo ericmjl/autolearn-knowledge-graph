@@ -24,3 +24,16 @@ Future AGI's 2026 guide to running LLM-as-judge in production. A judge is not du
 - **Length and position bias need explicit mitigation.** Judges over-reward longer responses and favor slot A or B position; mitigate by penalizing verbosity or token-normalizing, and by randomizing pairwise order or scoring independently and computing pairwise post-hoc.
 - **Sample, do not score every span.** Judge cost should stay under 10-15% of production LLM cost: sample 5-20% of production traffic uniformly plus 100% of errors and low-score outputs, and prefer distilled judges over frontier judges by 10-50x. If judge cost exceeds 25% of production, reduce the sample rate or swap to a smaller distilled judge.
 - **Run judges async, not on the request path.** A judge call adds 100ms-2s of latency; the production span ships normally while an async worker pulls the span, runs the judge, and attaches the score as a span attribute. Inline judges are only unavoidable for guardrails that gate output, which must budget latency.
+
+## Entities mentioned
+
+- [[Entities/Concept/rubrics|rubrics]] (Concept)
+- [[Entities/Concept/same-family-judge|Same-family judge]] (Concept)
+- [[Entities/Method/distilled-judges|distilled judges]] (Method)
+- [[Entities/Method/kappa|kappa]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Tool/frontier-judge|Frontier judge]] (Tool)
+- [[Entities/Tool/gpt-4|GPT-4]] (Tool)
+- [[Entities/Dataset/gold-set|gold set]] (Dataset)
+- [[Entities/Metric/cohen-s-kappa|Cohen's kappa]] (Metric)
+- [[Entities/Metric/production-llm-cost|production LLM cost]] (Metric)

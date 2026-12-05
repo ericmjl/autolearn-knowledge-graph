@@ -31,6 +31,7 @@
 - [[notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long|Governance Decay: How Context Compaction Silently Erases Safety Constraints in Long-Horizon LLM Agents]]
 - [[notes-on-stateful-context-pruning-for-long-horizon-agents|Stateful context pruning for long-horizon agents]]
 - [[notes-on-securing-the-model-context-protocol-mcp-risks-controls-and-governance|Securing the Model Context Protocol (MCP): Risks, Controls, and Governance]]
+- [[notes-on-rag-knowledge-base-freshness-the-staleness-problem-teams-solve-last-tianpan-co|RAG Knowledge Base Freshness: The Staleness Problem Teams Solve Last - TianPan.co]]
 
 ## Notes
 

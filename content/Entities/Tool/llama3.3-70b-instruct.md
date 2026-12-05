@@ -2,12 +2,16 @@
 title: "Llama3.3-70B-Instruct"
 ---
 
+Llama3.3-70B-Instruct is a model used as a baseline in RAMDocs/MADAM-RAG evaluation and as a common base for introspection adapters.
+
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Also called:** Llama 3.3 70B Instruct  
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/multi-agent-debate-separates-ambiguity-from-misinformation-in-rag|Multi-agent debate separates ambiguity from misinformation in RAG]] — "Llama3.3-70B-Instruct alone scores 32.60 exact match"
+- [[Source Notes/notes-on-introspection-adapters-training-llms-to-report-their-learned-behaviors|Notes on: Introspection Adapters: Training LLMs to Report Their Learned Behaviors]] — "IAs were trained on a common base (Llama 3.3 70B Instruct and Qwen3)"
 
 ## Relations
 

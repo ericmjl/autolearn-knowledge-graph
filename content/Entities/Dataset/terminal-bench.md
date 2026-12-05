@@ -5,7 +5,7 @@ title: "Terminal-Bench"
 Terminal-Bench is a benchmark used to measure agent performance, including pass rates and how often agents discover or interact with injected solutions.
 
 **Type:** Dataset  
-**Mentioned in:** 5 notes
+**Mentioned in:** 6 notes
 
 ## Notes that mention it
 
@@ -14,6 +14,7 @@ Terminal-Bench is a benchmark used to measure agent performance, including pass 
 - [[Evergreen Notes/extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing|Extreme fidelity loss, not average accuracy, exposes degraded hosted routing]] — "pronounced EFL coincides with a decline in Terminal-Bench pass rate as task exposure increases"
 - [[Source Notes/notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity|Notes on: Agents Explore but Agents Ignore: LLMs Lack Environmental Curiosity]] — "Across Terminal-Bench, SWE-Bench, and AppWorld, agents discover injected solutions at high rates"
 - [[Source Notes/notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab|Notes on: Capable language models can outgrow the benefits of collaboration – MIT Media Lab]] — "in 94% of validation configurations on SWE-bench Verified and Terminal-Bench"
+- [[Source Notes/notes-on-more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test|Notes on: More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs]] — "under matched iterations the mean difference is -0.042 (-0.017 on SWE-bench Verified, -0.067 on Terminal-Bench)"
 
 ## Relations
 

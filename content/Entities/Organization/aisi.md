@@ -2,6 +2,8 @@
 title: "AISI"
 ---
 
+AISI is a UK organization that runs cyber evaluations and releases tools such as Inspect Cyber for agentic cyber evaluations.
+
 **Type:** Organization  
 **Mentioned in:** 4 notes
 
@@ -14,6 +16,7 @@ title: "AISI"
 
 ## Relations
 
-No verified relations yet.
+- contrasts with [[Entities/Tool/cyber-classifiers|cyber-classifiers]] — "AISI deliberately disables developer-implemented cyber-classifiers" ([[Source Notes/notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing|Notes on: Incident Report: unsanctioned agent behaviour during cyber testing]])
+- proposed [[Entities/Tool/inspect-cyber|Inspect Cyber]] — "UK AISI releases Inspect Cyber" ([[Source Notes/notes-on-inspect-cyber-a-new-standard-for-agentic-cyber-evaluations-aisi-work|Notes on: Inspect Cyber: A New Standard for Agentic Cyber Evaluations \| AISI Work]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

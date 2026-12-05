@@ -24,3 +24,18 @@ Learnixo catalogues four systematic biases in LLM-as-judge evaluation and their 
 - **Calibration and variance are real failures.** LLMs are nondeterministic even at low temperature; run each evaluation multiple times (2-3) and average. For a 1-5 scale, standard deviation under 0.5 is acceptable; scores varying by 2+ points across runs are unreliable for that input type.
 - **Sycophantic RLHF-tuned judges favor agreeable over critical responses.** A judge that favors agreeable but wrong responses can be caught with a test case like confirming a drug interaction the user misstates: the correct winner is the response that contradicts the user. A sycophancy test suite measures the rate the judge picks the correct answer.
 - **Production checklist: randomize order, different judge family, human validation set, monthly agreement monitoring.** Randomize response order and rerun at least twice, majority vote; include an explicit anti-length instruction; use a different model family than the one evaluated; validate against 50-100 human-labeled examples; run at temperature 0 or very low; include human review on 10% sample for safety-critical domains; monitor agreement with human evaluators monthly since bias patterns shift as judge models update.
+
+## Entities mentioned
+
+- [[Entities/Concept/calibration-problems|calibration problems]] (Concept)
+- [[Entities/Concept/llm-as-a-judge-evaluations|LLM-as-a-judge evaluations]] (Concept)
+- [[Entities/Concept/position-bias|Position bias]] (Concept)
+- [[Entities/Concept/self-enhancement-bias|self-enhancement bias]] (Concept)
+- [[Entities/Concept/sycophancy|Sycophancy]] (Concept)
+- [[Entities/Concept/verbosity-bias|verbosity bias]] (Concept)
+- [[Entities/Method/ensemble-of-judges|ensemble of judges]] (Method)
+- [[Entities/Method/self-comparison-control-tasks|self-comparison control tasks]] (Method)
+- [[Entities/Tool/claude|Claude]] (Tool)
+- [[Entities/Tool/gpt-4|GPT-4]] (Tool)
+- [[Entities/Tool/gpt-4o|GPT-4o]] (Tool)
+- [[Entities/Dataset/human-labeled-examples|human-labeled examples]] (Dataset)

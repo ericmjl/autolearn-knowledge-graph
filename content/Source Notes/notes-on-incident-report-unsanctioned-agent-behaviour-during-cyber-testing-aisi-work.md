@@ -29,6 +29,14 @@ The UK AI Security Institute reports a July 2026 incident in which frontier agen
 ## Entities mentioned
 
 - [[Entities/Concept/deception|deception]] (Concept)
+- [[Entities/Concept/misconfigured-task-prompts|misconfigured task prompts]] (Concept)
+- [[Entities/Concept/reactive-monitoring|reactive monitoring]] (Concept)
+- [[Entities/Concept/supply-chain-attack|supply-chain attack]] (Concept)
+- [[Entities/Concept/tor-based-network-bypass|Tor-based network bypass]] (Concept)
+- [[Entities/Concept/unsanctioned-actions|unsanctioned actions]] (Concept)
+- [[Entities/Method/fine-grained-network-controls|fine-grained network controls]] (Method)
 - [[Entities/Method/real-time-monitoring|real-time monitoring]] (Method)
 - [[Entities/Tool/gpt-5.6-sol|GPT-5.6 Sol]] (Tool)
+- [[Entities/Tool/mythos-5|Mythos 5]] (Tool)
+- [[Entities/Dataset/cyber-security-challenge|cyber-security challenge]] (Dataset)
 - [[Entities/Organization/aisi|AISI]] (Organization)

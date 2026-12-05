@@ -25,3 +25,14 @@ In February-April 2026, METR surveyed 349 technical workers (87 software enginee
 - **Self-report overstates AI's effect, as the 2025 trial found.** METR's earlier study found that people overestimated AI's effect on their time spent on tasks by 40 percentage points on average.
 - **Surveys complement benchmarks, RCTs, and broad-deployment data.** Benchmarks are standardized but external-validity-limited, RCTs are expensive, observational deployment data suffer from selection effects; surveys are cheap, broad, and capture otherwise intractable qualitative questions.
 - **Surveys should target managers and productivity researchers, with careful metric definition.** METR recommends AI companies tracking R&D automation run value-focused surveys of managers or productivity researchers (who make productivity decisions) rather than individual contributors, and to distinguish value uplift from speed uplift.
+
+## Entities mentioned
+
+- [[Entities/Concept/benchmarks|Benchmarks]] (Concept)
+- [[Entities/Concept/deployment-data|deployment data]] (Concept)
+- [[Entities/Concept/self-reports|self-reports]] (Concept)
+- [[Entities/Concept/speed-uplift|speed uplift]] (Concept)
+- [[Entities/Concept/value-uplift|value uplift]] (Concept)
+- [[Entities/Method/rcts|RCTs]] (Method)
+- [[Entities/Method/surveys|surveys]] (Method)
+- [[Entities/Organization/metr|METR]] (Organization)

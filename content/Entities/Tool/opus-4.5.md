@@ -2,7 +2,7 @@
 title: "Opus 4.5"
 ---
 
-Opus 4.5 is a model that largely removes context anxiety, letting long-running agents run in one continuous session with automatic compaction instead of resets.
+Opus 4.5 is a model that largely removes context anxiety, allowing one continuous session with automatic compaction instead of resets, and is used in coding and tool-use evaluations.
 
 **Type:** Tool  
 **Mentioned in:** 4 notes

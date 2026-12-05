@@ -23,3 +23,18 @@ Atlan argues that the LLM wiki and RAG are two answers to the same question at d
 - **Karpathy scoped the wiki to individual researchers.** The 'bypasses RAG' framing misrepresents the intent; it was designed for stable, bounded personal corpora, not enterprise architecture.
 - **Hybrid architectures layer the wiki over RAG.** The wiki supplies curated, high-confidence seed context (concepts, stable definitions, relationships) before RAG retrieves supporting evidence, improving consistency and reducing hallucinations.
 - **Governance, not retrieval architecture, decides the outcome.** If source documents are stale or uncertified, both approaches fail; the enterprise answer is a governed metadata catalog connected to LLMs via MCP or API, with freshness propagated automatically as pipelines run.
+
+## Entities mentioned
+
+- [[Entities/Concept/governance|governance]] (Concept)
+- [[Entities/Concept/governed-metadata-catalog|governed metadata catalog]] (Concept)
+- [[Entities/Concept/hallucination|hallucination]] (Concept)
+- [[Entities/Concept/rag|RAG]] (Concept)
+- [[Entities/Concept/wiki|Wiki]] (Concept)
+- [[Entities/Method/hybrid-architectures|Hybrid architectures]] (Method)
+- [[Entities/Tool/mcp|MCP]] (Tool)
+- [[Entities/Metric/token-usage|token usage]] (Metric)
+- [[Entities/Organization/atlan|Atlan]] (Organization)
+- [[Entities/Organization/epsilla|Epsilla]] (Organization)
+- [[Entities/Organization/mindstudio|MindStudio]] (Organization)
+- [[Entities/Person/karpathy|Karpathy]] (Person)

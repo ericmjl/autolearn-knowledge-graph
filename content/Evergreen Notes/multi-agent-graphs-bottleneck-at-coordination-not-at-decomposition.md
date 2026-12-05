@@ -28,3 +28,19 @@ Read together with the task-properties evergreen, the boundary reads as a two-st
 
 - [[task-properties-not-agent-count-decide-when-multi-agent-complexity-pays|Task properties, not agent count, decide when multi-agent complexity pays]]
 - [[focused-agents-outperform-tool-heavy-monoliths|Focused agents outperform tool-heavy monoliths]]
+
+## Entities mentioned
+
+- [[Entities/Concept/coordination|coordination]] (Concept)
+- [[Entities/Concept/decomposition|decomposition]] (Concept)
+- [[Entities/Concept/holdout-behavioral-scenarios|holdout behavioral scenarios]] (Concept)
+- [[Entities/Concept/independent-agents|independent agents]] (Concept)
+- [[Entities/Concept/sequential-reasoning-tasks|sequential-reasoning tasks]] (Concept)
+- [[Entities/Concept/single-agent-baseline|single-agent baseline]] (Concept)
+- [[Entities/Method/centralized-coordination|centralized coordination]] (Method)
+- [[Entities/Method/level-5-pipeline|Level 5 pipeline]] (Method)
+- [[Entities/Method/two-stage-test|two-stage test]] (Method)
+- [[Entities/Paper/google-deepmind-s-december-2025-study|Google DeepMind's December 2025 study]] (Paper)
+- [[Entities/Organization/google-deepmind|Google DeepMind]] (Organization)
+- [[Entities/Organization/strongdm|StrongDM]] (Organization)
+- [[Entities/Person/karim-bhalwani|Karim Bhalwani]] (Person)

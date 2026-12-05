@@ -3,11 +3,13 @@ title: "Same-family judge"
 ---
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Also called:** same-family judges  
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/faithfulness-judges-inflate-familiar-outputs-regardless-of-which-model-wrote-them|Faithfulness judges inflate familiar outputs regardless of which model wrote them]] — "Treat a same-family judge as untrustworthy even when it clears discriminability"
+- [[Source Notes/notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost|Notes on: LLM-as-Judge Best Practices in 2026: Calibration, Bias, and Cost]] — "Same-family judges over-reward their own family's outputs."
 
 ## Relations
 

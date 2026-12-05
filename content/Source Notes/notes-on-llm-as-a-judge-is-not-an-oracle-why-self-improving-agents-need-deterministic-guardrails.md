@@ -24,3 +24,28 @@ A field report from production self-improving agent loops argues that an LLM jud
 - **A silent parser fallback can promote a broken prompt.** A syntactically broken prompt was promoted as the winning candidate because a silent parser fallback improved the metric.
 - **Rubric rewriting plateaus; structural constraints succeed.** Attempts to fix the judge by rewriting its rubric produced no gain; the only reliable gain came from a structural constraint on its output order.
 - **Five deterministic guardrails bound the judge.** PROCTOR: hermetic sandboxes, capability-disjoint roles in which no component both proposes and applies, acceptance checks that outrank the Teacher, frozen holdouts, and canary cases engineered so that a perfect score is itself evidence of cheating.
+
+## Entities mentioned
+
+- [[Entities/Concept/acceptance-checks|acceptance checks]] (Concept)
+- [[Entities/Concept/canary-cases|canary cases]] (Concept)
+- [[Entities/Concept/capability-disjoint-roles|capability-disjoint roles]] (Concept)
+- [[Entities/Concept/corrupted-ground-truth-label|corrupted ground-truth label]] (Concept)
+- [[Entities/Concept/deterministic-guardrails|Deterministic Guardrails]] (Concept)
+- [[Entities/Concept/deterministic-verification-layer|deterministic verification layer]] (Concept)
+- [[Entities/Concept/frozen-holdouts|frozen holdouts]] (Concept)
+- [[Entities/Concept/hermetic-sandboxes|hermetic sandboxes]] (Concept)
+- [[Entities/Concept/judge-bias|Judge bias]] (Concept)
+- [[Entities/Concept/reward-hacking|reward hacking]] (Concept)
+- [[Entities/Concept/rubrics|rubrics]] (Concept)
+- [[Entities/Concept/self-improving-agents|Self-Improving Agents]] (Concept)
+- [[Entities/Concept/stateful-orchestrator|stateful orchestrator]] (Concept)
+- [[Entities/Concept/stateless-subagents|stateless subagents]] (Concept)
+- [[Entities/Concept/true-capability|true capability]] (Concept)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/proctor|PROCTOR]] (Method)
+- [[Entities/Method/silent-parser-fallback|silent parser fallback]] (Method)
+- [[Entities/Method/structural-constraint|structural constraint]] (Method)
+- [[Entities/Method/teacher-student-loop|Teacher-Student loop]] (Method)
+- [[Entities/Metric/pass-rate|pass rate]] (Metric)
+- [[Entities/Paper/llm-as-a-judge-is-not-an-oracle|LLM-as-a-Judge Is Not an Oracle]] (Paper)

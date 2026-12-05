@@ -2,7 +2,7 @@
 title: "red-teaming"
 ---
 
-Red-teaming is the practice of probing infrastructure with frontier-model agent teams to find microVM escapes, paths to the live internet and cross-boundary data-exchange channels.
+Red-teaming is a testing approach used to probe for misalignment and infrastructure weaknesses, including with frontier-model agent teams.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

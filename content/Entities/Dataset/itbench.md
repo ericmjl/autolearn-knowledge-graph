@@ -2,6 +2,8 @@
 title: "ITBench"
 ---
 
+ITBench is a benchmark on which agentic systems are scored by success rate.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

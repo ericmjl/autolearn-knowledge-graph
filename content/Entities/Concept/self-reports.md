@@ -1,0 +1,18 @@
+---
+title: "self-reports"
+---
+
+**Type:** Concept  
+**Also called:** self-report  
+**Mentioned in:** 2 notes
+
+## Notes that mention it
+
+- [[Source Notes/notes-on-measuring-the-impact-of-early-2025-ai-on-experienced-open-source-developer-productivity|Notes on: Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity]] — "self-reports are inaccurate and overoptimistic"
+- [[Source Notes/notes-on-measuring-the-self-reported-impact-of-early-2026-ai-on-technical-worker-productivity|Notes on: Measuring the Self-Reported Impact of Early-2026 AI on Technical Worker Productivity]] — "Self-report overstates AI's effect, as the 2025 trial found."
+
+## Relations
+
+No verified relations yet.
+
+Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

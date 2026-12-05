@@ -25,3 +25,18 @@ Yoko Li (a16z) argues that a loop only as good as its verifier: an AI model can 
 - **Returns are logarithmic, and marginal iterations can turn negative.** Across test-time compute studies, each additional increment of quality costs exponentially more attempts: going from 1 sample to 10 lifted web-agent success from 38.8% to 43.2%, and doubling to 20 bought only 0.2 more points for twice the tokens; past the plateau, reasoning models abandon answers that were already correct.
 - **Loops burn most of their budget after the value lands.** A fixture run asked for Lighthouse 100 behind 2.2 seconds of latency capping the score near 89: the first $1.40 of spend took the score from 26 to 89, while the remaining $2.84 (67% of the bill) bought exactly zero points. Claude diagnosed the impossible goal around try 5; the evaluator bounced it back 14 times anyway.
 - **Stopping well needs infrastructure, not prompts.** The economics must become explicit: cost per iteration, progress per dollar, and a curve visible while the loop runs. The loop itself is a while-statement; the stack around it (environment, state, verifier, human steering surface) is where the differentiation sits.
+
+## Entities mentioned
+
+- [[Entities/Concept/code|Code]] (Concept)
+- [[Entities/Concept/logarithmic-returns|logarithmic returns]] (Concept)
+- [[Entities/Concept/loop|loop]] (Concept)
+- [[Entities/Concept/open-ended-image-generation|Open-ended image generation]] (Concept)
+- [[Entities/Concept/stopping-rule|stopping rule]] (Concept)
+- [[Entities/Concept/svg|SVG]] (Concept)
+- [[Entities/Concept/verifier|verifier]] (Concept)
+- [[Entities/Tool/blender|Blender]] (Tool)
+- [[Entities/Tool/claude|Claude]] (Tool)
+- [[Entities/Dataset/specbench|SpecBench]] (Dataset)
+- [[Entities/Paper/knowing-when-to-stop-the-art-of-making-a-loop-converge|Knowing When to Stop: The Art of Making a Loop Converge]] (Paper)
+- [[Entities/Organization/andreessen-horowitz|Andreessen Horowitz]] (Organization)

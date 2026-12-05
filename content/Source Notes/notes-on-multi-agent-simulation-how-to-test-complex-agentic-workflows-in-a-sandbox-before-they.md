@@ -24,3 +24,12 @@ According to the article, a single agent can be unit-tested but a multi-agent sw
 - **Simulate the user, not just the agent.** Sierra's tau-bench has an LLM play a realistic customer across turns with real tool calls and a changing database, and reports consistency across many runs rather than a single pass.
 - **Assert on the whole trace, not just the last message.** The harness essence is fix the RNG, mock the tools, cap resources, and assert on the whole trace: turn counts, budget, tool-call order, refusals, not just final-answer match.
 - **Two known canons bookend the technique.** Generative Agents Smallville shows open-ended emergence in a controlled sandbox; SWE-bench shows verifiable action with the test suite as unforgeable grader; Altera's Project Sid pushed agents past 1,000 in Minecraft.
+
+## Entities mentioned
+
+- [[Entities/Concept/evaluation|evaluation]] (Concept)
+- [[Entities/Concept/sandbox|sandbox]] (Concept)
+- [[Entities/Method/unit-tests|unit tests]] (Method)
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)
+- [[Entities/Dataset/tau-bench|tau-bench]] (Dataset)
+- [[Entities/Organization/sierra|Sierra]] (Organization)

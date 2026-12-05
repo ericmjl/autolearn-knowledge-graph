@@ -2,6 +2,8 @@
 title: "Kong Gateway"
 ---
 
+Kong Gateway is a suite of more than 17,000 test cases across two architectures (x86 and ARM) that takes about 23.5 hours on one machine.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Summarizer Agent"
 ---
 
+A Summarizer Agent is a structural fix introduced for FM-1.4 loss of conversation history, giving up to 53% improvement.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

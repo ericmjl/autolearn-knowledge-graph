@@ -5,11 +5,12 @@ title: "silent failure"
 Silent failure is a failure mode that is not distinguishable from success inside the stack.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/green-exit-codes-certify-nothing-so-verify-the-artifact|Green exit codes certify nothing, so verify the artifact]] — "Silent failure is not distinguishable from success inside the stack, but a passing artifact check is."
+- [[Source Notes/notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable|Notes on: Locating Hidden Failures Makes Long-Horizon Agents More Reliable]] — "Silent failure dominates."
 
 ## Relations
 

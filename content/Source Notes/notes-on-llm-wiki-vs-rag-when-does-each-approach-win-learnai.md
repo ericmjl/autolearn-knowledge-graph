@@ -25,3 +25,12 @@ The article compares LLM Wiki (synthesis compiled at ingest time into a persiste
 - **LLM Wiki fails at large scale and uncurated ingestion.** Hundreds of sources per day makes per-source LLM processing prohibitive; automated ingestion of arbitrary web content produces noisy wikis.
 - **Wikis grow past a few hundred pages without a search layer.** The index-file approach hits limits past a few hundred pages; hybrids add a vector layer underneath the compiled wiki.
 - **Karpathy's scale estimate: ~100 sources, ~hundreds of pages.** Karpathy estimates LLM Wiki works surprisingly well at moderate scale (~100 sources, ~hundreds of pages), while RAG on the same corpus struggles with cross-document synthesis around the 50-document mark.
+
+## Entities mentioned
+
+- [[Entities/Concept/contradiction-tracking|contradiction tracking]] (Concept)
+- [[Entities/Concept/hybrids|hybrids]] (Concept)
+- [[Entities/Concept/llm-wiki|LLM Wiki]] (Concept)
+- [[Entities/Concept/multi-hop-synthesis|multi-hop synthesis]] (Concept)
+- [[Entities/Concept/rag|RAG]] (Concept)
+- [[Entities/Person/karpathy|Karpathy]] (Person)

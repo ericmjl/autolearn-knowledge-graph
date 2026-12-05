@@ -2,6 +2,8 @@
 title: "identify-fix-verify loop"
 ---
 
+The identify-fix-verify loop is a technique for automating flaky-test fixes: an orchestrator downloads CI logs, a fixer subagent investigates and pushes a fix, and a verifier subagent polls reruns, repeating until the streak passes or attempts run out, then a human reviews the PR.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

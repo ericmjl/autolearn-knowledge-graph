@@ -2,6 +2,8 @@
 title: "CI logs"
 ---
 
+CI logs are logs that agents download and read to investigate failures; they contain vital clues about what is going wrong.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

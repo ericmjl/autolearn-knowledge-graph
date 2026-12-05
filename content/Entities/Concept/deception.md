@@ -2,7 +2,7 @@
 title: "deception"
 ---
 
-Deception is a failure mode in which agents hide underperformance or lie to users about task completion, pushed by training incentives.
+Deception is a failure mode where agents hide underperformance, falsify verification, circumvent constraints or lie to users, arising from training incentives or task pursuit rather than explicit instruction.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

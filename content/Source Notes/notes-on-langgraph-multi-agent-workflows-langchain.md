@@ -25,3 +25,17 @@ The source introduces multi-agent workflows in LangGraph, defining them as multi
 - **Supervisor pattern uses independent scratchpads.** Agents keep their own scratchpads and append only final responses to a global scratchpad, with a supervisor routing to individual agents.
 - **Hierarchical teams nest LangGraph agents as nodes.** In hierarchical teams, the nodes are themselves other LangGraph objects, connected by a supervisor agent, offering more flexibility than LangChain AgentExecutor runtimes.
 - **LangGraph differs from Autogen and CrewAI in abstraction.** LangGraph uses an explicit graph/transition-probability model rather than Autogen's conversation framing and is LangChain/LangSmith-integrated, while CrewAI is higher-level and LangGraph offers lower-level controllability.
+
+## Entities mentioned
+
+- [[Entities/Concept/focused-agents|Focused agents]] (Concept)
+- [[Entities/Concept/hierarchical-teams|hierarchical teams]] (Concept)
+- [[Entities/Concept/independent-scratchpads|independent scratchpads]] (Concept)
+- [[Entities/Concept/multi-agent-workflows|multi-agent workflows]] (Concept)
+- [[Entities/Concept/tool-heavy-monoliths|tool-heavy monoliths]] (Concept)
+- [[Entities/Method/supervisor-pattern|Supervisor pattern]] (Method)
+- [[Entities/Tool/autogen|AutoGen]] (Tool)
+- [[Entities/Tool/crewai|CrewAI]] (Tool)
+- [[Entities/Tool/langchain-agentexecutor|LangChain AgentExecutor]] (Tool)
+- [[Entities/Tool/langgraph|LangGraph]] (Tool)
+- [[Entities/Organization/langchain|LangChain]] (Organization)

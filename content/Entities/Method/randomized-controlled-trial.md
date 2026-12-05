@@ -5,11 +5,12 @@ title: "randomized controlled trial"
 A randomized controlled trial is a study design used to ask whether AI assistance speeds up learning a new skill or merely shortcuts the learning stage.
 
 **Type:** Method  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-how-ai-assistance-impacts-the-formation-of-coding-skills|Notes on: How AI assistance impacts the formation of coding skills]] — "Anthropic's randomized controlled trial asks whether AI assistance speeds up learning a new skill or merely shortcuts the learning stage."
+- [[Source Notes/notes-on-measuring-the-impact-of-early-2025-ai-on-experienced-open-source-developer-productivity|Notes on: Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity]] — "METR ran a randomized controlled trial of 16 experienced open-source developers"
 
 ## Relations
 

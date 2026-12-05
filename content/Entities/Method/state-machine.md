@@ -2,6 +2,8 @@
 title: "State Machine"
 ---
 
+A State Machine is a structural control pattern used to manage agent termination and flow, with stricter or deterministic versions improving reliability for termination-related failures.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

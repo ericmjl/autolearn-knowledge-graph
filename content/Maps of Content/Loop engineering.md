@@ -89,6 +89,7 @@
 - [[notes-on-naive-retries-are-quietly-wrecking-your-production-agent|Naive Retries Are Quietly Wrecking Your Production Agent]]
 - [[notes-on-how-to-regression-test-self-evolving-ai-agent-edits|How to regression-test self-evolving AI agent edits]]
 - [[notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani|The Bottleneck Moved. Most Teams Have Not. | Karim Bhalwani]]
+- [[notes-on-agent-drift-why-multi-agent-ai-systems-degrade-over-time-odella-blog|Agent Drift: Why Multi-Agent AI Systems Degrade Over Time | Odella Blog]]
 
 ## Notes
 
@@ -172,6 +173,7 @@
 - [[gold-set-drift-signals-re-baseline-the-eval-itself-not-just-the-model|Gold-set drift signals re-baseline the eval itself, not just the model]]
 - [[retry-budgets-not-just-max-attempt-counts-bound-an-oracle-backed-loop|Retry budgets, not just max attempt counts, bound an oracle-backed loop]]
 - [[delayed-safety-regression-not-the-one-shot-win-gates-promotion-of-harness-edits|Delayed safety regression, not the one-shot win, gates promotion of harness edits]]
+- [[asi-dimension-weights-must-be-tuned-per-system-not-treated-as-a-universal-score|ASI dimension weights must be tuned per system, not treated as a universal score]]
 
 ## Open questions
 

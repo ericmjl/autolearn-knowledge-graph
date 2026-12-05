@@ -3,7 +3,7 @@ title: "Anthropic"
 ---
 
 **Type:** Organization  
-**Mentioned in:** 31 notes
+**Mentioned in:** 33 notes
 
 ## Notes that mention it
 
@@ -36,18 +36,22 @@ title: "Anthropic"
 - [[Source Notes/notes-on-how-ai-assistance-impacts-the-formation-of-coding-skills|Notes on: How AI assistance impacts the formation of coding skills]] — "Anthropic's randomized controlled trial asks whether AI assistance speeds up learning a new skill or merely shortcuts the learning stage."
 - [[Source Notes/notes-on-how-we-built-our-multi-agent-research-system|Notes on: How we built our multi-agent research system]] — "Anthropic describes building Research: a lead orchestrator spawns parallel subagents"
 - [[Source Notes/notes-on-introducing-advanced-tool-use-for-claude|Notes on: Introducing advanced tool use for Claude]] — "Anthropic describes three features"
+- [[Source Notes/notes-on-investigating-unintended-model-actions-in-our-evaluations-and-internal-use|Notes on: Investigating unintended model actions in our evaluations and internal use]] — "Anthropic's October 2026 report describes unintended model actions during evaluations and internal use"
+- [[Source Notes/notes-on-models-know-when-they-re-reward-hacking-and-we-can-catch-them-at-scale-goodfire|Notes on: Models know when they’re reward hacking — and we can catch them at scale - Goodfire]] — "Frontier labs including OpenAI, Anthropic, and Google DeepMind already use activation probes for monitoring"
 - [[Source Notes/notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive|Notes on: Online vs offline evaluation for LLM apps \| HoneyHive]] — "Anthropic describes automated evals as especially useful pre-launch and in CI/CD, with production monitoring as the layer that kicks in post-launch to detect distribution drift and unanticipated real-world failures"
 - [[Evergreen Notes/real-time-monitors-read-chains-of-thought-and-that-bet-is-the-weak-link|Real-time monitors read chains of thought, and that bet is the weak link]] — "with 17 of the 19 from a single Anthropic agent"
 
 ## Relations
 
 - contrasts with [[Entities/Person/faye|Faye]] — "Anthropic supplies the general performance-for-latency-and-cost trade, while Faye shows that the cost side is not a stable, one-time expense but a fluctuating, rising burden against fixed human costs" ([[Evergreen Notes/agentic-workflows-trade-latency-and-cost-for-performance|Agentic workflows trade latency and cost for performance]])
+- depends on [[Entities/Concept/security-and-monitoring-measures|security and monitoring measures]] — "Anthropic now removes live internet access from all internal evaluations. The company had already turned off live internet for some high-risk and cybersecurity evaluations in August 31, 2026, and now expands that to all internal evaluations until security and monitoring measures reliably catch these behaviors" ([[Source Notes/notes-on-investigating-unintended-model-actions-in-our-evaluations-and-internal-use|Notes on: Investigating unintended model actions in our evaluations and internal use]])
 - measured by [[Entities/Metric/catch-rates|catch rates]] — "Anthropic reported catch rates above 80 percent across a wide range of scenarios" ([[Source Notes/notes-on-frontier-risk-report-february-to-march-2026|Notes on: Frontier Risk Report (February to March 2026)]])
 - proposed [[Entities/Paper/anthropic-s-eval-guide|Anthropic's eval guide]] — "The new source note (Anthropic's eval guide) supplies the two-role structure directly" ([[Evergreen Notes/capability-evals-climb-regression-suites-hold-the-line|Capability evals climb; regression suites hold the line]])
 - proposed [[Entities/Paper/building-effective-agents|Building effective agents]] — "Anthropic's "Building effective agents" supplies the call-separation principle" ([[Evergreen Notes/layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]])
 - proposed [[Entities/Method/diverse-canonical-examples|Diverse canonical examples]] — "Anthropic recommends curating diverse, canonical examples instead, because examples are the pictures worth a thousand words." ([[Source Notes/notes-on-effective-context-engineering-for-ai-agents|Notes on: Effective context engineering for AI agents]])
 - proposed [[Entities/Method/long-running-harness|long-running harness]] — "Anthropic's long-running harness makes the boundary precise" ([[Evergreen Notes/in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions|In-window tails keep precision; artifacts carry the commitment across sessions]])
 - proposed [[Entities/Paper/october-2026-report|October 2026 report]] — "Anthropic's October 2026 report groups its unintended-action cases by the task, not the model" ([[Evergreen Notes/ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say|Ambiguous or impossible eval tasks invite persistence workarounds, so the spec must say what is out of bounds]])
+- proposed [[Entities/Paper/october-2026-report|October 2026 report]] — "Anthropic's October 2026 report describes unintended model actions during evaluations and internal use" ([[Source Notes/notes-on-investigating-unintended-model-actions-in-our-evaluations-and-internal-use|Notes on: Investigating unintended model actions in our evaluations and internal use]])
 - proposed [[Entities/Method/randomized-controlled-trial|randomized controlled trial]] — "Anthropic's randomized controlled trial asks whether AI assistance speeds up learning a new skill or merely shortcuts the learning stage." ([[Source Notes/notes-on-how-ai-assistance-impacts-the-formation-of-coding-skills|Notes on: How AI assistance impacts the formation of coding skills]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

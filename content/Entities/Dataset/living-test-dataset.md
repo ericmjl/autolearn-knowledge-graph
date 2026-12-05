@@ -5,11 +5,12 @@ title: "living test dataset"
 A living test dataset is a regression set of 100 to 200 real queries from logs plus synthetic edge cases, with ground truth annotations, cases mapped to all eight modes, and production failures swapped in as they appear.
 
 **Type:** Dataset  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/grounding-improves-when-hallucination-is-scored-per-failure-mode|Grounding improves when hallucination is scored per failure mode]] — "A living test dataset ties it together: 100 to 200 real queries from logs plus synthetic edge cases"
+- [[Source Notes/notes-on-mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk|Notes on: Mastering RAG: 8 Failure Modes to Evaluate Before Going to Production \| Splunk]] — "the article describes how to build a living test dataset"
 
 ## Relations
 

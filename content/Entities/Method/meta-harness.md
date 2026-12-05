@@ -5,7 +5,7 @@ title: "Meta-Harness"
 Meta-Harness is a method that optimizes harness code, the code deciding what is stored, retrieved, and presented, using a coding agent to propose candidates over a filesystem.
 
 **Type:** Method  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -13,9 +13,15 @@ Meta-Harness is a method that optimizes harness code, the code deciding what is 
 - [[Evergreen Notes/harness-evolution-makes-the-harness-itself-the-optimization-target|Harness evolution makes the harness itself the optimization target]] — "Meta-Harness goes one level deeper, treating the code that decides what is stored, retrieved, and presented as the optimized object"
 - [[Evergreen Notes/hold-the-held-out-set-untouched-until-the-final-evaluation-never-during-the-loop|Hold the held-out set untouched until the final evaluation, never during the loop]] — "The new Meta-Harness note shows the proposer given a filesystem with the source, scores, and execution traces of every prior candidate"
 - [[Source Notes/notes-on-harness-engineering-for-self-improvement|Notes on: Harness Engineering for Self-Improvement]] — "Meta-Harness optimizes harness code, not prompts."
+- [[Source Notes/notes-on-meta-harness-end-to-end-optimization-of-model-harnesses|Notes on: Meta-Harness: End-to-End Optimization of Model Harnesses]] — "Meta-Harness, by Yoonho Lee et al., optimizes the full coding harness"
 
 ## Relations
 
 - evaluated on [[Entities/Dataset/deepswe|DeepSWE]] — "Meta-Harness gains 2.0 points on the evolution set but loses 4.1 points on DeepSWE v1.1" ([[Evergreen Notes/a-held-out-partition-inside-the-benchmark-hides-harness-overfitting|A held-out partition inside the benchmark hides harness overfitting]])
+- improves on [[Entities/Method/openevolve|OpenEvolve]] — "Meta-Harness matches the final accuracy of OpenEvolve and TTT-Discover (with PUCT selection) at 10x fewer evaluations, and its final accuracy surpasses theirs by more than 10 points" ([[Source Notes/notes-on-meta-harness-end-to-end-optimization-of-model-harnesses|Notes on: Meta-Harness: End-to-End Optimization of Model Harnesses]])
+- improves on [[Entities/Tool/terminus-kira|Terminus-KIRA]] — "Starting from Terminus-KIRA at 28.5%, Meta-Harness reaches 46.5% by iteration 7" ([[Source Notes/notes-on-meta-harness-end-to-end-optimization-of-model-harnesses|Notes on: Meta-Harness: End-to-End Optimization of Model Harnesses]])
+- improves on [[Entities/Method/ttt-discover|TTT-Discover]] — "Meta-Harness matches the final accuracy of OpenEvolve and TTT-Discover (with PUCT selection) at 10x fewer evaluations, and its final accuracy surpasses theirs by more than 10 points" ([[Source Notes/notes-on-meta-harness-end-to-end-optimization-of-model-harnesses|Notes on: Meta-Harness: End-to-End Optimization of Model Harnesses]])
+- measured by [[Entities/Metric/accuracy|accuracy]] — "Meta-Harness matches OpenEvolve and TTT-Discover accuracy with 10x fewer evaluations" ([[Source Notes/notes-on-meta-harness-end-to-end-optimization-of-model-harnesses|Notes on: Meta-Harness: End-to-End Optimization of Model Harnesses]])
+- proposed by [[Entities/Person/yoonho-lee|Yoonho Lee]] — "Meta-Harness, by Yoonho Lee et al., optimizes the full coding harness" ([[Source Notes/notes-on-meta-harness-end-to-end-optimization-of-model-harnesses|Notes on: Meta-Harness: End-to-End Optimization of Model Harnesses]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

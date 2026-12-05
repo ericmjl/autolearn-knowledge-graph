@@ -24,3 +24,13 @@ Model routing is the most reliable LLM cost optimization that does not touch qua
 - **Escalation rate is a monitored metric with a budget, not a set-and-forget config.** Routers drift toward caution as a few bad cheap answers trigger wider escalation criteria; six months later 60% of traffic may be hitting the premium model.
 - **Retries concentrate on escalated (expensive) calls.** Failures concentrate on the hard requests, which are already on the premium model, often mid-chain; retry spend is disproportionately premium spend.
 - **Routing pays only when traffic is mixed, volume matters, and quality per tier is measurable.** If 90% of requests need frontier reasoning, pick a single model; a 52% saving on $50/mo does not pay for the engineering time but on $3,000/mo it does; routing without evals is how escalation creep starts.
+
+## Entities mentioned
+
+- [[Entities/Concept/escalation-creep|escalation creep]] (Concept)
+- [[Entities/Method/router|router]] (Method)
+- [[Entities/Method/routing|routing]] (Method)
+- [[Entities/Tool/gemini-2.5-flash|Gemini-2.5-Flash]] (Tool)
+- [[Entities/Tool/haiku-5.5|Haiku 5.5]] (Tool)
+- [[Entities/Tool/sonnet-5.5|Sonnet 5.5]] (Tool)
+- [[Entities/Metric/escalation-rate|escalation rate]] (Metric)

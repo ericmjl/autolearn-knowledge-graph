@@ -2,6 +2,8 @@
 title: "external verification gates"
 ---
 
+External verification gates are hard tool-mediated evidence required before an agent exits.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

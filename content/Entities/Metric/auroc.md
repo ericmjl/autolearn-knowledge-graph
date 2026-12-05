@@ -6,7 +6,7 @@ AUROC (AUC) is a metric used to score something, reported as a nominal score in 
 
 **Type:** Metric  
 **Also called:** AUC  
-**Mentioned in:** 7 notes
+**Mentioned in:** 8 notes
 
 ## Notes that mention it
 
@@ -17,6 +17,7 @@ AUROC (AUC) is a metric used to score something, reported as a nominal score in 
 - [[Source Notes/notes-on-chaincheck-near-perfect-evidence-sufficiency-scores-can-conceal-sensitivity-to|Notes on: ChainCheck: Near-Perfect Evidence-Sufficiency Scores Can Conceal Sensitivity to Construction Artifacts Paired Conditional Contrasts that Expose an Evaluation Confound]] — "reaches a nominal AUC of 0.997"
 - [[Source Notes/notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations|Notes on: CORTEX: Token-Level Hallucination Detection in RAG via Comparative Internal Representations]] — "Qwen token-level AP 0.5940 and AUROC 0.9372 on RAGTruth"
 - [[Source Notes/notes-on-detecting-high-stakes-interactions-with-activation-probes|Notes on: Detecting High-Stakes Interactions with Activation Probes]] — "Best probes (Attention, Softmax, Mean) reach mean AUROC over 0.95"
+- [[Source Notes/notes-on-monitoring-and-discovering-reward-hacking-with-internal-representations-during-llm|Notes on: Monitoring and Discovering Reward Hacking with Internal Representations during LLM Evaluations]] — "while AUROC tends to increase"
 
 ## Relations
 
@@ -26,5 +27,6 @@ AUROC (AUC) is a metric used to score something, reported as a nominal score in 
 - measures [[Entities/Method/gold-free-verifier-visible-features|gold-free verifier-visible features]] — "gold-free verifier-visible features predict the trap at 0.846 AUROC" ([[Evergreen Notes/choose-verifiers-by-decoupled-evidence-not-aggregate-recall|Choose verifiers by decoupled evidence, not aggregate recall]])
 - measures [[Entities/Method/probe|probe]] — "Probes trained on synthetic data generalize out of distribution (mean AUROC above 0.95 on development datasets and above 0.91 on held-out test sets)" ([[Evergreen Notes/high-recall-probes-justify-20-40-false-alarm-rates-as-filters-not-pause-triggers|High-recall probes justify 20-40% false-alarm rates as filters, not pause triggers]])
 - measures [[Entities/Method/probe|probe]] — "Best probes (Attention, Softmax, Mean) reach mean AUROC over 0.95" ([[Source Notes/notes-on-detecting-high-stakes-interactions-with-activation-probes|Notes on: Detecting High-Stakes Interactions with Activation Probes]])
+- measures [[Entities/Method/probe|probe]] — "Replacing 50% of LLM monitor calls with probes on SWE-bench for GLM 5.2 drops precision from 0.656 to 0.588 while AUROC tends to increase" ([[Source Notes/notes-on-monitoring-and-discovering-reward-hacking-with-internal-representations-during-llm|Notes on: Monitoring and Discovering Reward Hacking with Internal Representations during LLM Evaluations]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

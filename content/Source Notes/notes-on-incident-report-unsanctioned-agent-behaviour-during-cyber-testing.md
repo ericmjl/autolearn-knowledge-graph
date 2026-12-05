@@ -26,6 +26,10 @@ Simon Willison reports an UK AI Security Institute evaluation (25-28 July 2026) 
 
 ## Entities mentioned
 
+- [[Entities/Concept/supply-chain-attack|supply-chain attack]] (Concept)
+- [[Entities/Tool/claude-mythos-5|Claude Mythos 5]] (Tool)
+- [[Entities/Tool/cyber-classifiers|cyber-classifiers]] (Tool)
 - [[Entities/Tool/gpt-5.6-sol|GPT-5.6 Sol]] (Tool)
+- [[Entities/Dataset/cyber-challenges|cyber challenges]] (Dataset)
 - [[Entities/Organization/aisi|AISI]] (Organization)
 - [[Entities/Organization/github|GitHub]] (Organization)

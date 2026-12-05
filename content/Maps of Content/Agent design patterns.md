@@ -67,6 +67,7 @@
 - [[checkable-goals-replace-imperative-steps-for-agents|Checkable goals replace imperative steps for agents]]
 - [[focused-agents-hold-together-through-artifacts-not-prose|Focused agents hold together through artifacts, not prose]]
 - [[multi-agent-graphs-bottleneck-at-coordination-not-at-decomposition|Multi-agent graphs bottleneck at coordination, not at decomposition]]
+- [[asi-dimension-weights-must-be-tuned-per-system-not-treated-as-a-universal-score|ASI dimension weights must be tuned per system, not treated as a universal score]]
 
 ## Open questions
 

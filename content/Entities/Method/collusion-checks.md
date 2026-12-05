@@ -2,6 +2,8 @@
 title: "collusion checks"
 ---
 
+Collusion checks are control evaluations included in adversarially-constructed distributions to estimate monitor recall.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

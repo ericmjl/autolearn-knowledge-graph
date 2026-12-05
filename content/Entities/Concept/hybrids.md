@@ -6,12 +6,13 @@ Hybrids are a strategy that combine up-front loading with just-in-time explorati
 
 **Type:** Concept  
 **Also called:** hybrid strategy  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/compiled-wikis-beat-per-query-rag-at-moderate-scale|Compiled wikis pay off when recurring synthesis outweighs ingest cost]] — "Hybrids capture both: wiki-first with RAG fallback for newly ingested pages"
 - [[Source Notes/notes-on-effective-context-engineering-for-ai-agents|Notes on: Effective context engineering for AI agents]] — "The hybrid strategy: load some up front, explore just-in-time."
+- [[Source Notes/notes-on-llm-wiki-vs-rag-when-does-each-approach-win-learnai|Notes on: LLM Wiki vs RAG: When Does Each Approach Win? \| LearnAI]] — "Hybrids (wiki-first with RAG fallback, or progressive RAG-to-wiki compilation) capture both strengths."
 
 ## Relations
 

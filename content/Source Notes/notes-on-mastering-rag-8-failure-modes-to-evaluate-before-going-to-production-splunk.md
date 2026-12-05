@@ -25,3 +25,18 @@ Splunk argues that RAG systems fail quietly in production because they were neve
 - **Security breaches are a separate category from misuse.** Emotional manipulation, prefix injection, refusal suppression, and mismatched generalization are attack patterns, covered by a Prompt Injection evaluator against malicious inputs attempting to override system instructions.
 - **The test dataset must be living and balanced.** Extract 100 to 200 real queries from logs, add synthetic cases targeting each failure mode, record ground truth (expected document IDs, required facts, acceptable formats, unacceptable hallucinations), and map test cases to all eight modes so no mode is under-tested.
 - **Production failures become regression tests.** Version the dataset alongside model versions, add production failures immediately as tests, expect 10 to 20 percent quarterly growth, and audit quarterly for outdated annotations and missing query patterns.
+
+## Entities mentioned
+
+- [[Entities/Concept/hallucination|hallucination]] (Concept)
+- [[Entities/Concept/privacy|Privacy]] (Concept)
+- [[Entities/Concept/rag|RAG]] (Concept)
+- [[Entities/Concept/retrieval-quality|Retrieval quality]] (Concept)
+- [[Entities/Concept/security-breaches|Security breaches]] (Concept)
+- [[Entities/Tool/pii-evaluator|PII evaluator]] (Tool)
+- [[Entities/Tool/prompt-injection-evaluator|Prompt Injection evaluator]] (Tool)
+- [[Entities/Dataset/living-test-dataset|living test dataset]] (Dataset)
+- [[Entities/Metric/chunk-relevance|Chunk Relevance]] (Metric)
+- [[Entities/Metric/completeness|Completeness]] (Metric)
+- [[Entities/Metric/context-adherence|Context Adherence]] (Metric)
+- [[Entities/Metric/context-relevance|Context Relevance]] (Metric)

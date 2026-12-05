@@ -24,3 +24,15 @@ Orzed argues that most multi-agent systems are single-agent systems with extra s
 - **Confidence-routed fallback cuts average cost without quality regression.** A cheap fast primary handles a clear majority (typically 70-90 percent) of cases at adequate quality, with a confidence threshold (router, log-probability, verifier model, or deterministic check) sending the residual to a more expensive fallback. Example economics: with a primary at 0.3 cents and a fallback at 1.2 cents and 80% routing to primary, average cost is 0.8*0.3 + 0.2*1.2 = 0.48 cents, a 2.5x reduction against 1.2 cents on the fallback alone.
 - **Lost-in-handoff, cascading hallucination, and latency stack are the three failure modes to design against.** Lost-in-handoff causes are free-form chat history instead of a typed payload, a prompt that does not establish this input is data not instructions, or schema fields the second agent's prompt does not reference; the fix is typed contracts and deterministic validation before the handoff. Cascading hallucination means each handoff is plausible while the chain is wrong; every agent that produces facts must cite sources and every consumer must validate or surface the citation. Latency stack means each agent adds 1-5 seconds and a four-agent pipeline takes 20 seconds; the fix is parallelising independent agents, minimising the agents in the critical path, and budgeting end-to-end latency at design time.
 - **Per-handoff observability and contribution attribution are the first measurements.** A multi-agent system without per-handoff observability is a system the team cannot debug. Before orchestration work begins, the article's approach is contribution attribution: pull a sample of recent traces, identify cases where each agent's material contribution was material, and produce a report. The report usually shows one or two agents do most of the work; removing the others simplifies the architecture, reduces cost, and almost always improves quality. The right number of agents is the smallest number that meets the quality bar (four-agent systems collapse to one without quality loss; one-agent systems gain 12 percentage points in correctness by adding a verifier).
+
+## Entities mentioned
+
+- [[Entities/Concept/confidence-threshold|confidence threshold]] (Concept)
+- [[Entities/Concept/contribution-attribution|Contribution attribution]] (Concept)
+- [[Entities/Concept/empirical-pruning|empirical pruning]] (Concept)
+- [[Entities/Concept/lost-in-handoff|lost-in-handoff]] (Concept)
+- [[Entities/Concept/quality-bar|quality bar]] (Concept)
+- [[Entities/Concept/shared-chat-history|shared chat history]] (Concept)
+- [[Entities/Concept/typed-payload|typed payload]] (Concept)
+- [[Entities/Method/confidence-routed-fallback|confidence-routed fallback]] (Method)
+- [[Entities/Method/structured-baton-pass|structured baton-pass]] (Method)

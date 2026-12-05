@@ -2,6 +2,8 @@
 title: "internal dogfooding"
 ---
 
+Internal dogfooding is a method of using the product in real workflows to surface bugs and edge cases that benchmarks alone cannot capture.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

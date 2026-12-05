@@ -55,6 +55,13 @@
   "publication": "arXiv.org",
   "date": "2026-01-07"
  },
+ "agent-drift-why-multi-agent-ai-systems-degrade-over-time-odella-blog": {
+  "title": "Agent Drift: Why Multi-Agent AI Systems Degrade Over Time | Odella Blog",
+  "url": "https://www.odella.ai/blog/agent-drift-multi-agent-llm-degradation-research",
+  "authors": "Odella, Chloe",
+  "publication": "Odella",
+  "date": "2026-07-06"
+ },
  "agent-eval-gold-set-drift-three-numbers-that-catch-your-labeled-reference-set-rotting": {
   "title": "Agent eval gold set drift: three numbers that catch your labeled reference set rotting before a model swap ships on it",
   "url": "https://fde10x.com/t/agent-eval-gold-set-drift",
@@ -1370,6 +1377,13 @@
   "authors": "Paul J L Ammann",
   "publication": "arXiv",
   "date": "2026-01-31"
+ },
+ "rag-knowledge-base-freshness-the-staleness-problem-teams-solve-last-tianpan-co": {
+  "title": "RAG Knowledge Base Freshness: The Staleness Problem Teams Solve Last - TianPan.co",
+  "url": "https://tianpan.co/blog/2026/04/20/rag-knowledge-base-freshness-index-rot",
+  "authors": "Tian Pan",
+  "publication": "Tianpan_Co",
+  "date": "2026-04-20"
  },
  "rag-wikipedia": {
   "title": "Rag - Wikipedia",

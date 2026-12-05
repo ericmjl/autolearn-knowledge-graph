@@ -2,7 +2,7 @@
 title: "real-time monitoring"
 ---
 
-Real-time monitoring is a tier of continuous evaluation that tracks predictions, latency and confidence scores on every inference.
+Real-time monitoring is a continuous-evaluation tier that tracks predictions, latency and confidence scores on every inference, and can flag or block out-of-scope actions.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

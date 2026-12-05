@@ -24,3 +24,18 @@ According to the paper, most multi-agent LLM evaluations confound coordination w
 - **Gains depend on task decomposability and baseline competence.** Kim et al. report that multi-agent gains in tool use depend on task decomposability and saturate once single-agent accuracy reaches about 45%; orchestrator architectures gain on parallel tasks but fail on ordered sequential deduction. Under matched thinking tokens, single agents match or beat debate from 500 tokens upward.
 - **Communication overhead and scaffold dilution tax effective reasoning.** System prompts, role headers, and echoed message histories consume a growing share of a shared token ceiling, leaving fewer effective reasoning tokens per agent call; under matched iterations the mean difference is -0.042 (-0.017 on SWE-bench Verified, -0.067 on Terminal-Bench), and a cost audit finds multi-agent systems at median 8.1x (mean 27.1x, up to 225x) the dollar cost of greedy chain-of-thought.
 - **Positive returns require partitioned evidence, external verification, or error diversity.** Communication adds no information when agents share identical evidence; positive returns require input contexts exceeding single-model windows, independent parallel tools, sandboxed execution, an external verifier, or diverse models and initializations. Practitioner rules: exhaust single-agent search before introducing multi-agent topologies, deploy based on task structure rather than accuracy targets, and enforce external verification against ground truth.
+
+## Entities mentioned
+
+- [[Entities/Concept/external-verification|external verification]] (Concept)
+- [[Entities/Concept/sampling-gap|sampling gap]] (Concept)
+- [[Entities/Concept/single-scalar-compute-accounting|single-scalar compute accounting]] (Concept)
+- [[Entities/Method/debate|debate]] (Method)
+- [[Entities/Method/mixture-of-agents|mixture-of-agents]] (Method)
+- [[Entities/Method/pace|PACE]] (Method)
+- [[Entities/Method/self-consistency|self-consistency]] (Method)
+- [[Entities/Method/six-dimension-resource-vector|six-dimension resource vector]] (Method)
+- [[Entities/Dataset/mmlu-pro|MMLU-Pro]] (Dataset)
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)
+- [[Entities/Dataset/terminal-bench|Terminal-Bench]] (Dataset)
+- [[Entities/Paper/more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test-time-compute-in-multi-agent-llms|More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs]] (Paper)

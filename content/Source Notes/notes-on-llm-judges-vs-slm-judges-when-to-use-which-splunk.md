@@ -24,3 +24,15 @@ Splunk argues that LLM judges pay frontier-model prices to answer one narrow que
 - **SLMs struggle with subjective quality, novel failure modes, evolving criteria, and multi-factor judgments.** SLMs excel at binary and multi-class classification with clear criteria at high volume and for real-time guardrails; they struggle with subjective quality assessment where 'good' is context-dependent, novel failure modes they weren't trained to catch, rapidly evolving criteria requiring constant retraining, and complex multi-factor judgments. Even a clean transfer keeps a gap: a fine-tuned Splunk evaluator lands within five F1 points of the judge it learned from.
 - **Fine-tuning improves accuracy 5-10% in-domain, but judges don't generalize.** Teams can get 5-10% accuracy gains over prompted LLM judges after fine-tuning on domain data, but the paper behind that figure argues fine-tuned judges are not general substitutes for GPT-4: they win on tasks they were trained for and generalize worse beyond them.
 - **The decision rule: volume above 10K/day plus criteria stable for two-plus months means SLMs.** Above 10K evaluations a day with criteria stable for two months, an SLM judge pays for itself; below that, keep iterating prompts with an LLM judge. Hybrid approaches cover the rest: 100% SLM coverage with LLM escalation for low-confidence cases, different metrics on different models, and shadow-mode validation when transitioning.
+
+## Entities mentioned
+
+- [[Entities/Concept/prompted-llm-judges|prompted LLM judges]] (Concept)
+- [[Entities/Concept/slm-judges|SLM judges]] (Concept)
+- [[Entities/Method/fine-tuning|fine-tuning]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/sme-refinement|SME refinement]] (Method)
+- [[Entities/Tool/gpt-4o|GPT-4o]] (Tool)
+- [[Entities/Tool/llama-based-judges|Llama-based judges]] (Tool)
+- [[Entities/Metric/f1|F1]] (Metric)
+- [[Entities/Organization/splunk|Splunk]] (Organization)

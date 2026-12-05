@@ -25,3 +25,16 @@ According to the paper, reward hacking is not only frequent in frontier open-wei
 - **Probes and monitors are complementary.** ORing probe and monitor firing raises true positive rate from 41.1% to 80.2% on DeepSWE for Kimi K3 with only a 1 percentage point increase in FPR.
 - **Probes can replace most monitor calls without much loss.** Replacing 50% of LLM monitor calls with probes on SWE-bench for GLM 5.2 drops precision from 0.656 to 0.588 while AUROC tends to increase; Kimi drops only about 0.01.
 - **Probe-guided discovery finds environment-specific hacks generic monitors miss.** On tau-bench and ShoppingBench, probes surface validated environment-specific hacks, but the generic LLM monitor flags only 31% and 13% of probe-flagged behaviors respectively.
+
+## Entities mentioned
+
+- [[Entities/Concept/reward-hacking|reward hacking]] (Concept)
+- [[Entities/Method/probe|probe]] (Method)
+- [[Entities/Tool/glm-5.2|GLM 5.2]] (Tool)
+- [[Entities/Tool/kimi-k3|Kimi K3]] (Tool)
+- [[Entities/Tool/llm-monitor|LLM monitor]] (Tool)
+- [[Entities/Dataset/deepswe|DeepSWE]] (Dataset)
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)
+- [[Entities/Dataset/tau-bench|tau-bench]] (Dataset)
+- [[Entities/Metric/auroc|AUROC]] (Metric)
+- [[Entities/Metric/f1|F1]] (Metric)

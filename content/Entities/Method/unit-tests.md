@@ -5,11 +5,12 @@ title: "unit tests"
 Unit tests are fast, scoped checks in a layered eval stack that run on every change.
 
 **Type:** Method  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]] — "Evals work best as a layered stack of unit tests, model/human eval, and A/B testing"
+- [[Source Notes/notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they|Notes on: Multi-Agent Simulation: How to Test Complex Agentic Workflows in a Sandbox Before They Touch Production]] — "Unit tests are necessary but insufficient for multi-agent swarms."
 
 ## Relations
 

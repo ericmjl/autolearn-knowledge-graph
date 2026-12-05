@@ -25,3 +25,15 @@ METR ran a randomized controlled trial of 16 experienced open-source developers 
 - **Benchmarks and anecdotal reports are both misleading.** Benchmarks sacrifice realism for scale and overestimate capabilities on well-scoped, algorithmically scorable tasks; self-reports/estimates of speed-up can be very inaccurate and overoptimistic.
 - **Learning effects beyond the study window remain possible.** Strong learning effects for AI tools like Cursor may only appear after several hundred hours of usage; the developers typically used Cursor for only a few dozen hours before and during the study.
 - **AI may still be useful in other settings.** METR notes AI tools could be useful for less experienced developers, or for developers working in an unfamiliar codebase.
+
+## Entities mentioned
+
+- [[Entities/Concept/benchmarks|Benchmarks]] (Concept)
+- [[Entities/Concept/high-quality-standard-settings|high-quality-standard settings]] (Concept)
+- [[Entities/Concept/learning-effects|learning effects]] (Concept)
+- [[Entities/Concept/self-reports|self-reports]] (Concept)
+- [[Entities/Method/randomized-controlled-trial|randomized controlled trial]] (Method)
+- [[Entities/Tool/claude-3.5-3.7-sonnet|Claude 3.5/3.7 Sonnet]] (Tool)
+- [[Entities/Tool/cursor-pro|Cursor Pro]] (Tool)
+- [[Entities/Dataset/246-real-issues|246 real issues]] (Dataset)
+- [[Entities/Organization/metr|METR]] (Organization)

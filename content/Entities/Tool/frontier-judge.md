@@ -5,17 +5,21 @@ title: "Frontier judge"
 Frontier judge is a judge model used to score agent behavior; it cannot reliably locate the first mistake and is biased toward over- or under-flagging.
 
 **Type:** Tool  
-**Also called:** Frontier judges  
-**Mentioned in:** 2 notes
+**Also called:** Frontier judges, frontier judges  
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals|First-mistake localization is the missing signal in reliability-aware evals]] — "Frontier judges cannot locate the first mistake"
 - [[Source Notes/notes-on-agent-observability-splunk|Notes on: Agent Observability \| Splunk]] — "scores and protects traffic at a fraction of the cost of a frontier judge"
+- [[Source Notes/notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost|Notes on: LLM-as-Judge Best Practices in 2026: Calibration, Bias, and Cost]] — "prefer distilled judges over frontier judges by 10-50x"
+- [[Source Notes/notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable|Notes on: Locating Hidden Failures Makes Long-Horizon Agents More Reliable]] — "Six frontier judges pinpoint the first mistake on only 7.2% to 26.8% of software-engineering runs"
 
 ## Relations
 
 - improved on by [[Entities/Tool/4b-verifier|4B verifier]] — "Frontier judges cannot locate the first mistake, with no model exceeding roughly a third exact match (7.2% to 26.8% on software engineering, 22.7% to 32.3% on computer use), and every judge is biased toward over- or under-flagging at the detection level. A small 4B verifier trained on human-labeled first-mistake annotations beats those judges" ([[Evergreen Notes/first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals|First-mistake localization is the missing signal in reliability-aware evals]])
+- improved on by [[Entities/Method/distilled-judges|distilled judges]] — "prefer distilled judges over frontier judges by 10-50x" ([[Source Notes/notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost|Notes on: LLM-as-Judge Best Practices in 2026: Calibration, Bias, and Cost]])
 - improved on by [[Entities/Tool/eval-g1|Eval-G1]] — "Eval-G1, a purpose-built small language model, scores and protects traffic at a fraction of the cost of a frontier judge" ([[Source Notes/notes-on-agent-observability-splunk|Notes on: Agent Observability \| Splunk]])
+- improved on by [[Entities/Tool/scout|Scout]] — "Scout, a 4B-parameter model trained on label-faithful trajectories with supervised fine-tuning then GRPO, locates failure far better than the frontier judges" ([[Source Notes/notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable|Notes on: Locating Hidden Failures Makes Long-Horizon Agents More Reliable]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

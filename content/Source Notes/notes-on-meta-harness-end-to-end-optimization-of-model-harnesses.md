@@ -23,3 +23,15 @@ Meta-Harness, by Yoonho Lee et al., optimizes the full coding harness (system pr
 - **A single evolved harness transfers to unseen models and unseen problems.** For retrieval-augmented math solving, the team evolved a single retrieval harness on a 250-problem search set, evaluated it on 200 held-out IMO-level problems, and then tested that same harness on five models unseen during search.
 - **TerminalBench-2 is 89 Dockerized tasks with binary pass/fail grading and 5 independent trials per task.** TerminalBench-2 evaluates LLM agents on 89 Dockerized tasks spanning code translation, distributed ML setup, systems programming, bioinformatics, and cryptanalysis, with binary pass/fail grading and 5 independent trials per task, requiring long-horizon fully autonomous execution.
 - **Starting from Terminus-KIRA at 28.5%, Meta-Harness reaches 46.5% by iteration 7 on a difficult 19-task subset.** The demo shows the search approach, starting from Terminus-KIRA at 28.5% on a difficult 19-task subset of TerminalBench-2, reaching 46.5% by iteration 7. The proposer reads per-task execution traces (command logs, error messages, timeout behavior) to diagnose failure modes and propose targeted fixes.
+
+## Entities mentioned
+
+- [[Entities/Method/meta-harness|Meta-Harness]] (Method)
+- [[Entities/Method/openevolve|OpenEvolve]] (Method)
+- [[Entities/Method/puct|PUCT]] (Method)
+- [[Entities/Method/ttt-discover|TTT-Discover]] (Method)
+- [[Entities/Tool/terminus-kira|Terminus-KIRA]] (Tool)
+- [[Entities/Dataset/terminalbench-2|TerminalBench-2]] (Dataset)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/binary-pass-fail-grading|binary pass/fail grading]] (Metric)
+- [[Entities/Person/yoonho-lee|Yoonho Lee]] (Person)

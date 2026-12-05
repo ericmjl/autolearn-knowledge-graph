@@ -2,6 +2,8 @@
 title: "GPT-5.4 Thinking"
 ---
 
+GPT-5.4 Thinking is a strong reasoning model that reviews chains of thought, tool calls, and outputs, categorizes each interaction by severity, and alerts humans within 30 minutes of completion.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -25,3 +25,18 @@ The Reliable Context 2026 protocol makes an LLM groundedness judge a release ins
 - **Hold out a final set and fix thresholds before final evaluation.** The labeling workflow freezes evidence, segments material claims, blinds two labelers, requires rationales, adjudicates disagreements, locks the reference set, and holds out a final set. Do not tune the judge prompt or threshold on the release-test partition.
 - **Recalibrate after material changes.** Recalibration is required after a judge change (new model, prompt, rubric, decoding setting), a generator change, a population change, a label-policy change, or observed drift (confidence distribution, abstention rate, disagreement rate, or audited error moves past a control limit). A scheduled frozen-set replay detects degradation even without a declared change.
 - **Public benchmarks are challenge sets, not substitutes for local calibration.** Public groundedness benchmarks (GroUSE with 144 unit tests across seven failure modes, FaithEval with 4,900 problems, GaRAGe with more than 35,000 passages) help reveal missing strata, but they cannot encode local evidence permissions, source forms, generator behavior, or false-negative cost. The July 2026 Eval-Pair Matrix study used 300 records, 897 labeled outputs, 2,683 verdicts, and 275 fully validated records, and its paired same-model recall effect was -0.5 percentage points with a 95% cluster-bootstrap CI from -2.7 to +1.7 points.
+
+## Entities mentioned
+
+- [[Entities/Concept/llm-groundedness-judge|LLM groundedness judge]] (Concept)
+- [[Entities/Concept/release-gate|Release gate]] (Concept)
+- [[Entities/Concept/vibes-based-score|vibes-based score]] (Concept)
+- [[Entities/Method/cluster-bootstrap|cluster-bootstrap]] (Method)
+- [[Entities/Method/controlled-answer-causal-contradiction|controlled answer-causal contradiction]] (Method)
+- [[Entities/Method/wilson|Wilson]] (Method)
+- [[Entities/Dataset/calibration-set|calibration set]] (Dataset)
+- [[Entities/Dataset/grouse|GroUSE]] (Dataset)
+- [[Entities/Dataset/public-groundedness-benchmarks|public groundedness benchmarks]] (Dataset)
+- [[Entities/Metric/per-class-metrics|per-class metrics]] (Metric)
+- [[Entities/Metric/recall|recall]] (Metric)
+- [[Entities/Paper/eval-pair-matrix|Eval-Pair Matrix]] (Paper)

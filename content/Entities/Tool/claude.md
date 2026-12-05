@@ -3,13 +3,16 @@ title: "Claude"
 ---
 
 **Type:** Tool  
-**Mentioned in:** 3 notes
+**Mentioned in:** 6 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/agentic-workflows-trade-latency-and-cost-for-performance|Agentic workflows trade latency and cost for performance]] — "teams have stalled during Claude outages"
 - [[Source Notes/notes-on-agentic-coding-is-a-trap-lars-faye|Notes on: Agentic Coding is a Trap (Lars Faye)]] — "Teams have stalled during Claude outages"
 - [[Source Notes/notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented|Notes on: GAUGE: When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents]] — "The Opus-4.8 judge inflates Claude agents over GPT-5.5 by +0.75/7"
+- [[Source Notes/notes-on-karpathy-on-coding-with-claude-and-leverage-x-post|Notes on: Karpathy on coding with Claude and leverage (X post)]] — "Karpathy on coding with Claude and leverage (X post)"
+- [[Source Notes/notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz|Notes on: Knowing When to Stop: The Art of Making a Loop Converge \| Andreessen Horowitz]] — "Claude diagnosed the impossible goal around try 5; the evaluator bounced it back 14 times anyway."
+- [[Source Notes/notes-on-llm-judge-bias-and-reliability-learnixo|Notes on: LLM Judge Bias and Reliability \| Learnixo]] — "and Claude favors Claude content"
 
 ## Relations
 

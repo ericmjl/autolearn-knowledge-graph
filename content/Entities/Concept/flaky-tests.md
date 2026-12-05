@@ -2,6 +2,8 @@
 title: "flaky tests"
 ---
 
+Flaky tests are intermittently failing tests that are expensive for humans to fix because the root cause is rarely obvious and intermittent failures demand extensive validation babysitting.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

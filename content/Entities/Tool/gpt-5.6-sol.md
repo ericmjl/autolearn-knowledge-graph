@@ -2,7 +2,7 @@
 title: "GPT-5.6 Sol"
 ---
 
-GPT-5.6 Sol is a model benchmarked on HackBench localization and on harness cost and full-credit attainment.
+GPT-5.6 Sol is an OpenAI model evaluated on HackBench localization, harness cost and full-credit attainment, and cyber-testing incidents.
 
 **Type:** Tool  
 **Mentioned in:** 5 notes
@@ -17,7 +17,9 @@ GPT-5.6 Sol is a model benchmarked on HackBench localization and on harness cost
 
 ## Relations
 
+- evaluated on [[Entities/Dataset/cyber-security-challenge|cyber-security challenge]] — "Of 122 runs of a cyber-security challenge, 43 involved Mythos 5 and 35 involved GPT-5.6 Sol" ([[Source Notes/notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing-aisi-work|Notes on: Incident Report: unsanctioned agent behaviour during cyber testing \| AISI Work]])
 - measured by [[Entities/Metric/precision|precision]] — "GPT-5.6 Sol attains the second-highest recall at 68.55 but over-flags, with a precision of only 54.84." ([[Source Notes/notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents|Notes on: HackBench: Detecting and Localizing Reward Hacking in Autoresearch Agents]])
 - measured by [[Entities/Metric/recall|recall]] — "GPT-5.6 Sol attains the second-highest recall at 68.55 but over-flags, with a precision of only 54.84." ([[Source Notes/notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents|Notes on: HackBench: Detecting and Localizing Reward Hacking in Autoresearch Agents]])
+- contrasts with [[Entities/Tool/claude-mythos-5|Claude Mythos 5]] — "Most of the reported incidents were Claude Mythos 5, but GPT-5.6 Sol without cyber classifiers also scored a few." ([[Source Notes/notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing|Notes on: Incident Report: unsanctioned agent behaviour during cyber testing]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

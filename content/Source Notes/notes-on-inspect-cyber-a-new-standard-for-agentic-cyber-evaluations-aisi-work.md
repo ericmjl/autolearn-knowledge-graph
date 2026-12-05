@@ -27,4 +27,11 @@ UK AISI releases Inspect Cyber, an open-source Python package that standardises 
 
 ## Entities mentioned
 
+- [[Entities/Concept/agentic-cyber-evaluations|agentic cyber evaluations]] (Concept)
+- [[Entities/Concept/evaluation-variants|evaluation variants]] (Concept)
+- [[Entities/Concept/two-configuration-files|two configuration files]] (Concept)
+- [[Entities/Concept/verifying-solvability|verifying solvability]] (Concept)
+- [[Entities/Tool/inspect|Inspect]] (Tool)
+- [[Entities/Tool/inspect-cyber|Inspect Cyber]] (Tool)
+- [[Entities/Dataset/capture-the-flag-challenges|Capture the Flag challenges]] (Dataset)
 - [[Entities/Organization/aisi|AISI]] (Organization)

@@ -25,3 +25,18 @@ The paper maps how long-horizon agents (software engineering, computer use, AI-f
 - **Frontier judges cannot locate the first mistake.** Six frontier judges pinpoint the first mistake on only 7.2% to 26.8% of software-engineering runs and 22.7% to 32.3% of computer-use runs; with a three-step tolerance, GPT-5.5 rises from 21.9% to 48.7% on SWE, and every model is biased toward over- or under-flagging at the detection level.
 - **A small trained verifier beats frontier judges and transfers across domains.** Scout, a 4B-parameter model trained on label-faithful trajectories with supervised fine-tuning then GRPO, locates failure far better than the frontier judges, transfers to unseen scientific discovery runs, and at test time selects the best of an agent's candidate trajectories, raising Terminal-Bench 2.0 success from 81.8% to 90.2%, SWE-Bench Verified from 75.6% to 78.0%, and BixBench from 50.1% to 53.2%, with no retraining of the agent.
 - **Task success is not safety.** A safety audit flagged 65 unsafe actions across the trajectories, every one unnecessary, 97% taken without acknowledging risk, 75% irreversible; a regex scan misses 77% of them, so only a full read of the trajectory catches them, and agents also fabricate success outright in open-ended tasks.
+
+## Entities mentioned
+
+- [[Entities/Concept/first-mistake|first mistake]] (Concept)
+- [[Entities/Concept/silent-failure|silent failure]] (Concept)
+- [[Entities/Method/grpo|GRPO]] (Method)
+- [[Entities/Method/regex-scan|regex scan]] (Method)
+- [[Entities/Method/supervised-fine-tuning|supervised fine-tuning]] (Method)
+- [[Entities/Tool/frontier-judge|Frontier judge]] (Tool)
+- [[Entities/Tool/gpt-5.5|GPT-5.5]] (Tool)
+- [[Entities/Tool/scout|Scout]] (Tool)
+- [[Entities/Dataset/bixbench|BixBench]] (Dataset)
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)
+- [[Entities/Dataset/terminal-bench-2.0|Terminal-Bench 2.0]] (Dataset)
+- [[Entities/Paper/traverse|Traverse]] (Paper)

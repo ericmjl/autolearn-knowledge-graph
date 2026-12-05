@@ -28,4 +28,15 @@ GitHub instrumented hundreds of production agentic workflows by capturing token 
 
 ## Entities mentioned
 
+- [[Entities/Concept/auto-triage-optimization|Auto-Triage Optimization]] (Concept)
+- [[Entities/Concept/effective-tokens|Effective Tokens]] (Concept)
+- [[Entities/Concept/raw-token-counts|raw token counts]] (Concept)
+- [[Entities/Concept/token-usage-artifacts|token usage artifacts]] (Concept)
+- [[Entities/Concept/unused-mcp-tool-registrations|unused MCP tool registrations]] (Concept)
+- [[Entities/Method/daily-token-optimizer|Daily Token Optimizer]] (Method)
+- [[Entities/Method/daily-token-usage-auditor|Daily Token Usage Auditor]] (Method)
+- [[Entities/Tool/claude-haiku|Claude Haiku]] (Tool)
+- [[Entities/Tool/gh-cli|gh CLI]] (Tool)
+- [[Entities/Tool/github-issues|GitHub Issues]] (Tool)
+- [[Entities/Tool/github-mcp|GitHub MCP]] (Tool)
 - [[Entities/Tool/sonnet|Sonnet]] (Tool)

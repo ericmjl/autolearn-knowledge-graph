@@ -5,11 +5,13 @@ title: "frontier models"
 Frontier models are the models used for judging that purpose-built Eval-G1 models replace.
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Also called:** frontier model  
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-agent-observability-splunk-ca1da2|Notes on: Agent Observability \| Splunk]] — "Evaluations and guardrails run on purpose-built small language models called Eval-G1 instead of frontier models, which makes it economically viable to score and protect 100% of production traffic rather than a small sample."
+- [[Source Notes/notes-on-model-routing-as-an-eval-problem-mercor-enterprise|Notes on: Model Routing as an Eval Problem \| Mercor Enterprise]] — "Keep a frontier model as the main agent"
 
 ## Relations
 

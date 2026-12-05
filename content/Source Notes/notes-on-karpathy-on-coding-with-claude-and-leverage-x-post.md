@@ -25,3 +25,18 @@ Karpathy reports a rapid shift in his own coding workflow from roughly 80% manua
 - **Gains are expansion more than speedup.** He does more than he would have before—coding things not previously worth coding and approaching code blocked by knowledge/skill gaps.
 - **Leverage comes from declarative success criteria.** Give agents goals and success criteria rather than instructions: write tests first, use a browser MCP, write a naive correct algorithm then optimize it.
 - **Manual coding ability is atrophying.** Generation and discrimination are different brain capabilities; he can still review code even as writing it manually declines.
+
+## Entities mentioned
+
+- [[Entities/Concept/agent-swarm|agent swarm]] (Concept)
+- [[Entities/Concept/declarative-success-criteria|declarative success criteria]] (Concept)
+- [[Entities/Concept/imperative-instructions|imperative instructions]] (Concept)
+- [[Entities/Concept/manual-coding-ability|manual coding ability]] (Concept)
+- [[Entities/Concept/programming-in-english|programming in English]] (Concept)
+- [[Entities/Concept/stamina-bottleneck|stamina bottleneck]] (Concept)
+- [[Entities/Method/naive-then-optimize|naive-then-optimize]] (Method)
+- [[Entities/Method/plan-mode|plan mode]] (Method)
+- [[Entities/Method/tests-first|tests first]] (Method)
+- [[Entities/Tool/browser-mcp|browser MCP]] (Tool)
+- [[Entities/Tool/claude|Claude]] (Tool)
+- [[Entities/Person/karpathy|Karpathy]] (Person)

@@ -2,6 +2,8 @@
 title: "deterministic state machine"
 ---
 
+A deterministic state machine is a termination mechanism that Kimi-K2 needs.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

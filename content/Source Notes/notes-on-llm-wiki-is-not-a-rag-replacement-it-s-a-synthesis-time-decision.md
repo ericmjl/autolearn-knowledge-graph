@@ -25,3 +25,31 @@ Ranjan Kumar's April 2026 essay argues that LLM Wiki and RAG are not competitors
 - **Compile stable structural knowledge; never compile precise, legal, or financial documents.** Compile at ingest when knowledge is structural and stable, the corpus is bounded under ~100-200 pages, one owner reviews output, and precision on specific numbers is not critical. Synthesize at query time for documents that are authoritative, change frequently, or require exact citations; never compile documents with specific numbers, dates, legal language, or larger-than-index-navigable corpora.
 - **Chain-of-custody routing rules prevent wiki pages being treated as authoritative.** Add chain_of_custody frontmatter and a claims_requiring_verification list on every wiki page synthesized from authoritative docs, plus query routing rules in the schema file: architectural questions route to the wiki, authoritative/precise questions route to raw retrieval with exact citation.
 - **Team scale needs write governance and weekly fidelity checks.** At team scale with no single reviewer, multiple agents can write the same pages last-write-wins; governance requires superseded_by notes with timestamps and sources, history/, a conflicts/ page for unresolved contradictions, log.md appends, and a weekly lint-extension that samples ~10 pages, extracts specific claims (numbers, dates, percentages), and verifies them against the source spans. Lint alone validates wiki-to-wiki consistency, not fidelity to source.
+
+## Entities mentioned
+
+- [[Entities/Concept/chain_of_custody|chain_of_custody]] (Concept)
+- [[Entities/Concept/claims_requiring_verification|claims_requiring_verification]] (Concept)
+- [[Entities/Concept/compile-stable-structural-knowledge|Compile stable structural knowledge]] (Concept)
+- [[Entities/Concept/freeze-axis|freeze axis]] (Concept)
+- [[Entities/Concept/hybrid-search|hybrid search]] (Concept)
+- [[Entities/Concept/llm-wiki|LLM Wiki]] (Concept)
+- [[Entities/Concept/rag|RAG]] (Concept)
+- [[Entities/Concept/silent-drift|silent drift]] (Concept)
+- [[Entities/Concept/superseded_by|superseded_by]] (Concept)
+- [[Entities/Concept/synthesis-horizon|Synthesis Horizon]] (Concept)
+- [[Entities/Concept/synthesis-time-decision|Synthesis-Time Decision]] (Concept)
+- [[Entities/Concept/team-scale|team scale]] (Concept)
+- [[Entities/Concept/write-governance|write governance]] (Concept)
+- [[Entities/Method/bm25|BM25]] (Method)
+- [[Entities/Method/corpus-stratification|corpus stratification]] (Method)
+- [[Entities/Method/query-routing-rules|query routing rules]] (Method)
+- [[Entities/Method/synthesize-at-query-time|Synthesize at query time]] (Method)
+- [[Entities/Method/weekly-fidelity-check|weekly fidelity check]] (Method)
+- [[Entities/Tool/lint-extension|lint-extension]] (Tool)
+- [[Entities/Tool/qmd|qmd]] (Tool)
+- [[Entities/Tool/schema-file|schema file]] (Tool)
+- [[Entities/Organization/atlan|Atlan]] (Organization)
+- [[Entities/Person/karpathy|Karpathy]] (Person)
+- [[Entities/Person/ranjan-kumar|Ranjan Kumar]] (Person)
+- [[Entities/Person/tobi-lutke|Tobi Lutke]] (Person)

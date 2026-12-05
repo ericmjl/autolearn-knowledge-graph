@@ -25,3 +25,14 @@ The source describes an "LLM Wiki" pattern for building personal knowledge bases
 - **index.md avoids embedding-based RAG at moderate scale.** A content-oriented catalog of pages with one-line summaries lets the LLM read the index first and drill in, working well around ~100 sources and hundreds of pages.
 - **log.md is an append-only, parseable timeline.** Chronological entries with a consistent prefix (e.g. '## [2026-04-02] ingest | Title') make the log parseable with simple unix tools like grep and tail.
 - **LLM maintenance cost is near zero, unlike human-maintained wikis.** Humans abandon wikis because bookkeeping grows faster than value; LLMs don't get bored, don't forget cross-references, and can touch ~15 files in one pass.
+
+## Entities mentioned
+
+- [[Entities/Concept/llm-wiki|LLM Wiki]] (Concept)
+- [[Entities/Concept/rag|RAG]] (Concept)
+- [[Entities/Concept/schema|schema]] (Concept)
+- [[Entities/Method/ingest|ingest]] (Method)
+- [[Entities/Method/query|query]] (Method)
+- [[Entities/Tool/index.md|Index.md]] (Tool)
+- [[Entities/Tool/lint|lint]] (Tool)
+- [[Entities/Person/andrej-karpathy|Andrej Karpathy]] (Person)

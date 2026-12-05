@@ -1,0 +1,18 @@
+---
+title: "Inspect"
+---
+
+Inspect is a tool for running AI evaluations across diverse models, supporting custom agents, scoring mechanisms, sandbox environments, and policies for human oversight or baselining.
+
+**Type:** Tool  
+**Mentioned in:** 1 note
+
+## Notes that mention it
+
+- [[Source Notes/notes-on-inspect-cyber-a-new-standard-for-agentic-cyber-evaluations-aisi-work|Notes on: Inspect Cyber: A New Standard for Agentic Cyber Evaluations \| AISI Work]] — "Because it is built on Inspect"
+
+## Relations
+
+No verified relations yet.
+
+Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

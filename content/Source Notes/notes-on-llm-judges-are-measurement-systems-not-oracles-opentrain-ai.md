@@ -25,3 +25,18 @@ OpenTrain AI argues that LLM judges are measurement systems, not oracles: early 
 - **A production judge stack needs calibration, versioning, and human escalation.** The minimum contract: pin the judge model version, judge prompt, rubric text, reference policy, tie policy, and aggregation logic; maintain a human-labeled calibration set for the exact release distribution including high-risk slices; report at least one chance-corrected agreement metric plus one rank or separability metric; audit order effects, style and length effects, self-family preference, and reference sensitivity; separate training-time reward selection from release-time acceptance; escalate low-margin, high-disagreement, or newly shifted slices to human adjudication.
 - **Judge drift requires re-baselining on a judge change, task-mix shift, or slice failure.** The team must know when a judge change, task-mix shift, or slice failure requires re-baselining; Anthropic reports that a single LLM judge can be consistent for clear-answer components of a research system, while human testing remains essential for hallucinations, system failures, and source-quality errors that automation misses. SLMEval argues several calibrated evaluators fail on real-world open-ended tasks and reports production-use-case improvement using small amounts of human preference data plus entropy-based calibration; an IRT-based reliability paper separates intrinsic consistency (stability under prompt variation) from human alignment (whether that stable behavior matches human quality assessments).
 - **Judges are not portable truth meters; a single average judge score is not a universal pass threshold.** OpenAI's grader docs treat graders as first-class objects for evals and reinforcement fine-tuning and define grader hacking as a model scoring highly on grader evals but poorly on expert human evaluations. Teams that treat judges as measurement infrastructure can use them for daily regression detection, candidate filtering, reward-model selection, and selective human escalation; teams that do not will eventually optimize into their blind spots.
+
+## Entities mentioned
+
+- [[Entities/Concept/grader-hacking|grader hacking]] (Concept)
+- [[Entities/Concept/human-testing|human testing]] (Concept)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Tool/gpt-4o|GPT-4o]] (Tool)
+- [[Entities/Dataset/judge-bench|JUDGE-BENCH]] (Dataset)
+- [[Entities/Dataset/judgebench|JudgeBench]] (Dataset)
+- [[Entities/Dataset/mt-bench|MT-Bench]] (Dataset)
+- [[Entities/Dataset/rewardbench|RewardBench]] (Dataset)
+- [[Entities/Dataset/rewardbench-2|RewardBench 2]] (Dataset)
+- [[Entities/Metric/chance-corrected-agreement|chance-corrected agreement]] (Metric)
+- [[Entities/Metric/separability|separability]] (Metric)
+- [[Entities/Organization/openai|OpenAI]] (Organization)

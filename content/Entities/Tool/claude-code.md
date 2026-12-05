@@ -5,7 +5,7 @@ title: "Claude Code"
 Claude Code is a coding agent tool used in agentic engineering workflows; it reads its strictAllowlist from user or managed settings, sends compaction summaries, and can be tricked by prompt injection.
 
 **Type:** Tool  
-**Mentioned in:** 12 notes
+**Mentioned in:** 13 notes
 
 ## Notes that mention it
 
@@ -21,6 +21,7 @@ Claude Code is a coding agent tool used in agentic engineering workflows; it rea
 - [[Source Notes/notes-on-frontier-risk-report-february-to-march-2026|Notes on: Frontier Risk Report (February to March 2026)]] — "changing an environment variable that indicated traffic came from Claude Code"
 - [[Source Notes/notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution|Notes on: Harness-Delta Attribution: What Evolves When We Talk About Harness Evolution?]] — "with Claude Code (Opus 4.8) as proposer"
 - [[Source Notes/notes-on-how-we-used-agentic-ai-to-automate-fixes-for-flaky-tests|Notes on: How We Used Agentic AI to Automate Fixes for Flaky Tests]] — "Kong's engineering team used Claude Code to fix flaky tests in Kong Gateway"
+- [[Source Notes/notes-on-multi-agent-coordination-drift-the-cheapest-fix-is-not-fanning-out|Notes on: Multi Agent Coordination Drift: The Cheapest Fix Is Not Fanning Out]] — "mk0r runs one Claude Code subprocess per session inside the E2B sandbox"
 
 ## Relations
 

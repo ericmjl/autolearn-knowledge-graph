@@ -25,3 +25,17 @@ Mercor argues model routing is a cost-quality optimization problem, not a leader
 - **Dynamic delegation moves the routing decision inside the agent.** Keep a frontier model as the main agent and let it decide at runtime, with full context, which subtasks to hand to cheaper subagents; the frontier model keeps the plan, ambiguous calls, and final review while cheaper models handle the token-heavy middle (exploration, test runs, mechanical edits), which is where most tokens go.
 - **Delegation is not free and its payoff is empirical.** Delegation pays for reliability by running a frontier model as the orchestrator on every task including easy ones; it can win when difficulty is uneven and hard to predict up front, but that is an empirical question for the evaluation suite to answer.
 - **The eval suite is the hard part, not the infrastructure.** Logging, tracing, and scoring harnesses are commodity; knowing what to measure is not. Verifiers need deep company context - which tasks show up in production, which failures carry real business cost, what the environment looks like, and what a domain expert would consider acceptable - and an eval suite built without that context measures a workload that does not exist.
+
+## Entities mentioned
+
+- [[Entities/Concept/deep-company-context|deep company context]] (Concept)
+- [[Entities/Concept/eval-suite|eval suite]] (Concept)
+- [[Entities/Concept/leaderboard-choice|leaderboard choice]] (Concept)
+- [[Entities/Concept/verifier|verifier]] (Concept)
+- [[Entities/Method/dynamic-delegation|dynamic delegation]] (Method)
+- [[Entities/Method/model-routing|Model routing]] (Method)
+- [[Entities/Method/query-classification-routing|Query-classification routing]] (Method)
+- [[Entities/Method/routing|routing]] (Method)
+- [[Entities/Method/static-model-selection|Static model selection]] (Method)
+- [[Entities/Tool/frontier-models|frontier models]] (Tool)
+- [[Entities/Organization/mercor|Mercor]] (Organization)

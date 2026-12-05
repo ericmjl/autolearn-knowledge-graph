@@ -6,7 +6,7 @@ Terminal-Bench 2.0 is a benchmark of terminal-based tasks used to measure agent 
 
 **Type:** Dataset  
 **Also called:** Terminal-Bench 2.1, Terminal-Bench-2  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -14,11 +14,13 @@ Terminal-Bench 2.0 is a benchmark of terminal-based tasks used to measure agent 
 - [[Evergreen Notes/harness-evolution-pays-off-only-with-a-dense-held-out-oracle|Harness evolution adapts on dense execution traces, gated by held-out oracles]] — "On Terminal-Bench 2.1, automatic harness evolution loses to simple test-time scaling under a matched budget"
 - [[Evergreen Notes/harness-evolution-makes-the-harness-itself-the-optimization-target|Harness evolution makes the harness itself the optimization target]] — "improves held-out pass rates on Terminal-Bench-2"
 - [[Source Notes/notes-on-1-introduction|Notes on: 1 Introduction]] — "Terminal-Bench 2.1 rises from 55.1% to 67.8%"
+- [[Source Notes/notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable|Notes on: Locating Hidden Failures Makes Long-Horizon Agents More Reliable]] — "raising Terminal-Bench 2.0 success from 81.8% to 90.2%"
 
 ## Relations
 
 - used to evaluate [[Entities/Tool/4b-verifier|4B verifier]] — "A small 4B verifier trained on human-labeled first-mistake annotations beats those judges and, used at test time to select among candidate trajectories, lifts Terminal-Bench 2.0 success from 81.8% to 90.2%" ([[Evergreen Notes/first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals|First-mistake localization is the missing signal in reliability-aware evals]])
 - used to evaluate [[Entities/Concept/harness-evolution|harness evolution]] — "On Terminal-Bench 2.1, automatic harness evolution loses to simple test-time scaling under a matched budget" ([[Evergreen Notes/harness-evolution-pays-off-only-with-a-dense-held-out-oracle|Harness evolution adapts on dense execution traces, gated by held-out oracles]])
+- used to evaluate [[Entities/Tool/scout|Scout]] — "Scout, a 4B-parameter model trained on label-faithful trajectories with supervised fine-tuning then GRPO, locates failure far better than the frontier judges, transfers to unseen scientific discovery runs, and at test time selects the best of an agent's candidate trajectories, raising Terminal-Bench 2.0 success from 81.8% to 90.2%" ([[Source Notes/notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable|Notes on: Locating Hidden Failures Makes Long-Horizon Agents More Reliable]])
 - used to evaluate [[Entities/Method/self-harness|Self-Harness]] — "Self-Harness learns model-specific harness instructions that target different weaknesses of different base models and improves held-out pass rates on Terminal-Bench-2" ([[Evergreen Notes/harness-evolution-makes-the-harness-itself-the-optimization-target|Harness evolution makes the harness itself the optimization target]])
 - used to evaluate [[Entities/Method/tthe|TTHE]] — "TTHE improves fixed ReAct-style baselines; on BIRD it reaches 48.7% mean execution accuracy versus 12.7% for the fixed baseline and 16.0% for a 10-run consistency-voting control. Terminal-Bench 2.1 rises from 55.1% to 67.8%" ([[Source Notes/notes-on-1-introduction|Notes on: 1 Introduction]])
 

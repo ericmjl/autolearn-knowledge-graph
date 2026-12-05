@@ -1,0 +1,18 @@
+---
+title: "fine-tuning"
+---
+
+**Type:** Method  
+**Mentioned in:** 2 notes
+
+## Notes that mention it
+
+- [[Source Notes/notes-on-large-language-model-wikipedia|Notes on: Large language model (Wikipedia)]] — "Few-shot prompting adapts LLMs without fine-tuning."
+- [[Source Notes/notes-on-llm-judges-vs-slm-judges-when-to-use-which-splunk|Notes on: LLM Judges vs. SLM Judges: When To Use Which \| Splunk]] — "after fine-tuning on domain data"
+
+## Relations
+
+- improves on [[Entities/Concept/prompted-llm-judges|prompted LLM judges]] — "Teams can get 5-10% accuracy gains over prompted LLM judges after fine-tuning on domain data" ([[Source Notes/notes-on-llm-judges-vs-slm-judges-when-to-use-which-splunk|Notes on: LLM Judges vs. SLM Judges: When To Use Which \| Splunk]])
+- contrasts with [[Entities/Method/few-shot-prompting|Few-shot prompting]] — "Few-shot prompting adapts LLMs without fine-tuning. Providing a few rounds of Q&A or task examples in the input lets an LLM understand the desired format and adapt to any task without fine-tuning." ([[Source Notes/notes-on-large-language-model-wikipedia|Notes on: Large language model (Wikipedia)]])
+
+Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

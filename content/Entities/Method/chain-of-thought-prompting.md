@@ -5,7 +5,7 @@ title: "Chain-of-thought prompting"
 Chain-of-thought prompting is a technique that provides a few chain-of-thought demonstrations as exemplars in the prompt to elicit intermediate reasoning steps; it can improve complex reasoning but may raise judge self-preference.
 
 **Type:** Method  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -13,6 +13,7 @@ Chain-of-thought prompting is a technique that provides a few chain-of-thought d
 - [[Evergreen Notes/calibrated-judges-not-trusted-ones-keep-evaluation-honest|Judges need calibration against human labels and re-calibration after upgrades]] — "chain-of-thought prompting can raise it"
 - [[Source Notes/notes-on-chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al|Notes on: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)]] — "It introduces chain-of-thought prompting, where a few chain-of-thought demonstrations are provided as exemplars in the prompt"
 - [[Source Notes/notes-on-deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context|Notes on: Deeper insights into retrieval augmented generation: The role of sufficient context]] — "optimized with chain-of-thought prompting and 1-shot examples"
+- [[Source Notes/notes-on-large-language-model-wikipedia|Notes on: Large language model (Wikipedia)]] — "Chain-of-thought prompting improves correctness."
 
 ## Relations
 

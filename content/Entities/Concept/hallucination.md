@@ -5,7 +5,8 @@ title: "hallucination"
 Hallucination is a failure mode where a model produces unsupported output; grounding and retrieval can reduce it but cannot eliminate it.
 
 **Type:** Concept  
-**Mentioned in:** 5 notes
+**Also called:** hallucinations  
+**Mentioned in:** 7 notes
 
 ## Notes that mention it
 
@@ -14,9 +15,12 @@ Hallucination is a failure mode where a model produces unsupported output; groun
 - [[Evergreen Notes/grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]] — "Grounding reduces hallucination but cannot eliminate it or detect uncertainty."
 - [[Evergreen Notes/interleaved-reasoning-and-acting-ground-steps-in-external-sources|Interleaved reasoning and acting ground steps in external sources]] — "reduces hallucination and error propagation"
 - [[Source Notes/notes-on-deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context|Notes on: Deeper insights into retrieval augmented generation: The role of sufficient context]] — "RAG paradoxically reduces abstention and increases hallucination"
+- [[Source Notes/notes-on-llm-wiki-vs-rag-the-karpathy-concept-and-enterprise-reality|Notes on: LLM Wiki vs RAG: The Karpathy Concept and Enterprise Reality]] — "improving consistency and reducing hallucinations"
+- [[Source Notes/notes-on-mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk|Notes on: Mastering RAG: 8 Failure Modes to Evaluate Before Going to Production \| Splunk]] — "Hallucination has six patterns to watch for."
 
 ## Relations
 
 - measured by [[Entities/Metric/context-adherence|Context Adherence]] — "The new evidence replaces that binary with a 0-to-1 Context Adherence score for closed-domain hallucination" ([[Evergreen Notes/grounding-improves-when-hallucination-is-scored-per-failure-mode|Grounding improves when hallucination is scored per failure mode]])
+- measured by [[Entities/Metric/context-adherence|Context Adherence]] — "Context Adherence measures closed-domain hallucination (0 to 1)" ([[Source Notes/notes-on-mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk|Notes on: Mastering RAG: 8 Failure Modes to Evaluate Before Going to Production \| Splunk]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

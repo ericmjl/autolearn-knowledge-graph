@@ -2,7 +2,7 @@
 title: "Kimi-K2"
 ---
 
-Kimi-K2 is a model compared in agentic token-cost measurements, using more tokens than GPT-5 on the same tasks.
+Kimi-K2 is a model evaluated in agentic-AI studies of token consumption and failure modes.
 
 **Type:** Tool  
 **Mentioned in:** 3 notes

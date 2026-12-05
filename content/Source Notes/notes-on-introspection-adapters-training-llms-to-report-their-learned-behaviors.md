@@ -26,3 +26,15 @@ Anthropic alignment researchers introduce introspection adapters (IA): a single 
 - **IA accuracy scales with model size and training-data diversity, but OOD gains plateau.** Accuracy rises from 37.7% at 0.6B parameters to 77.3% at 14B on Qwen3; in-distribution verbalization rises from 20.5% with one category to 64.4% with seven, while OOD AuditBench improves only from 1.9% (one category) to 10.0% (five settings) and plateaus afterwards.
 - **IAs hallucinate training-distribution behaviors on clean models and degrade for behaviors present in the base model.** Applied to models with no specific trained behaviors, IAs tend to report behaviors from the training distribution, most pronounced on the original base model; on AuditBench behaviors, verbalization is 22-26% when added after training but only 8-10% when already present throughout IA training, versus 0% under direct questioning.
 - **IAs elicit latent introspection rather than teach a new capability, and they are expensive.** Even a rank-1 LoRA and a single steering vector achieve non-trivial verbalization, suggesting the behavioral information is already accessible in the model's representations; the method requires constructing and training many model organisms plus multi-stage SFT and DPO, limiting practicality.
+
+## Entities mentioned
+
+- [[Entities/Method/activation-oracle|Activation Oracle]] (Method)
+- [[Entities/Method/dpo|DPO]] (Method)
+- [[Entities/Method/ia|IA]] (Method)
+- [[Entities/Method/lora|LoRA]] (Method)
+- [[Entities/Method/sft|SFT]] (Method)
+- [[Entities/Tool/llama3.3-70b-instruct|Llama3.3-70B-Instruct]] (Tool)
+- [[Entities/Tool/qwen3|Qwen3]] (Tool)
+- [[Entities/Dataset/auditbench|AuditBench]] (Dataset)
+- [[Entities/Metric/investigator-agent-success|investigator-agent success]] (Metric)

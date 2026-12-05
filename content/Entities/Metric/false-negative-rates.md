@@ -2,6 +2,8 @@
 title: "false-negative rates"
 ---
 
+False-negative rates are the rates of false negatives in monitoring misalignment-relevant behaviors; on open-ended real-world traffic they remain unquantified without dedicated control evaluations and red-teaming.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

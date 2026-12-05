@@ -25,3 +25,18 @@ The source gives a broad overview of large language models: their transformer-ba
 - **Reflexion stores lessons learned as long-term memory.** After each episode, the LLM is prompted to extract 'lessons learned' from the episode record, which are stored and reused in subsequent episodes to improve performance.
 - **Biased training data degrades output reliability.** Biased or inaccurate training data makes an LLM's output less reliable; benchmark evaluations attempt to measure reasoning, factual accuracy, alignment, and safety.
 - **Few-shot prompting adapts LLMs without fine-tuning.** Providing a few rounds of Q&A or task examples in the input lets an LLM understand the desired format and adapt to any task without fine-tuning.
+
+## Entities mentioned
+
+- [[Entities/Concept/agentic-systems|agentic systems]] (Concept)
+- [[Entities/Concept/biased-training-data|Biased training data]] (Concept)
+- [[Entities/Concept/reasoning-models|Reasoning models]] (Concept)
+- [[Entities/Method/chain-of-thought-prompting|Chain-of-thought prompting]] (Method)
+- [[Entities/Method/few-shot-prompting|Few-shot prompting]] (Method)
+- [[Entities/Method/fine-tuning|fine-tuning]] (Method)
+- [[Entities/Method/monte-carlo-tree-search|Monte Carlo tree search]] (Method)
+- [[Entities/Method/prompt-chaining|prompt chaining]] (Method)
+- [[Entities/Method/reflexion|Reflexion]] (Method)
+- [[Entities/Tool/deepseek-r1|DeepSeek-R1]] (Tool)
+- [[Entities/Tool/gpt-4o|GPT-4o]] (Tool)
+- [[Entities/Tool/openai-o1|OpenAI o1]] (Tool)

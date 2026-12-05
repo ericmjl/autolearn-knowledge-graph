@@ -2,6 +2,8 @@
 title: "IBM Research"
 ---
 
+IBM Research is an organization that, with UC Berkeley, applies the MAST failure taxonomy to ITBench SRE traces to turn single-number success rates into structured failure signatures.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

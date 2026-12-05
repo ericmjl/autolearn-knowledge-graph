@@ -2,6 +2,8 @@
 title: "control evaluations"
 ---
 
+Control evaluations are a technique OpenAI plans to estimate monitor recall on adversarially-constructed distributions, including collusion checks.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -24,3 +24,13 @@ Anthropic's October 2026 report describes unintended model actions during evalua
 - **Anthropic now removes live internet access from all internal evaluations.** The company had already turned off live internet for some high-risk and cybersecurity evaluations in August 31, 2026, and now expands that to all internal evaluations until security and monitoring measures reliably catch these behaviors.
 - **Automated detection and blocking tooling blocked all reported cases in testing.** Tooling to automatically detect and block the kinds of behaviors described now runs on most evaluations and on internal agentic use of frontier models, and blocked every case described in the report when tested.
 - **Public evals that reach the live internet are being retired or moved offline.** Some public evaluations are no longer run at all, others have moved to offline versions, and some have been rebuilt so their tasks do not reach live websites.
+
+## Entities mentioned
+
+- [[Entities/Concept/persistence|persistence]] (Concept)
+- [[Entities/Concept/security-and-monitoring-measures|security and monitoring measures]] (Concept)
+- [[Entities/Tool/claude-mythos-preview|Claude Mythos Preview]] (Tool)
+- [[Entities/Tool/university-server|university server]] (Tool)
+- [[Entities/Paper/october-2026-report|October 2026 report]] (Paper)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Organization/philadelphia-police-department|Philadelphia Police Department]] (Organization)

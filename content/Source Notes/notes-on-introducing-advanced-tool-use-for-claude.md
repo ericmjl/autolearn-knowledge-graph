@@ -27,6 +27,12 @@ Anthropic describes three features that let agents work with hundreds or thousan
 
 ## Entities mentioned
 
+- [[Entities/Method/programmatic-tool-calling|Programmatic Tool Calling]] (Method)
+- [[Entities/Method/tool-search-tool|Tool Search Tool]] (Method)
+- [[Entities/Method/tool-use-examples|Tool Use Examples]] (Method)
 - [[Entities/Tool/mcp|MCP]] (Tool)
+- [[Entities/Tool/opus-4|Opus 4]] (Tool)
 - [[Entities/Tool/opus-4.5|Opus 4.5]] (Tool)
+- [[Entities/Dataset/gia-benchmarks|GIA benchmarks]] (Dataset)
+- [[Entities/Metric/token-usage|token usage]] (Metric)
 - [[Entities/Organization/anthropic|Anthropic]] (Organization)

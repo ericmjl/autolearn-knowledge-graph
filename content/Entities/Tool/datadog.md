@@ -2,7 +2,7 @@
 title: "Datadog"
 ---
 
-Datadog is a distributed tracing tool used to correlate events across boundaries.
+Datadog is a software tool used for distributed tracing and CI-log data in agent workflows.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

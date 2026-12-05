@@ -25,3 +25,16 @@ MLflow's guide on calibrating LLM-as-a-judge: a judge is a classifier whose verd
 - **Keep a holdout separate from tuning data.** Split the set into development and a fresh holdout you never touch until you measure. Tuning on test labels gives an optimistic number that fails in production. Chrome's guidance recommends expert-labeled data, a fresh holdout, and measuring human-human agreement first.
 - **Report calibrated results with error bars and calibration conditions.** Report the number of evaluation questions and the standard error next to each mean, with a normal-approximation 95% interval (plus or minus 1.96 times its standard error), carrying the judge's own uncertainty too. Name the judge model, prompt version, calibration set size and agreement figures next to the score.
 - **Re-run calibration when the judge model, prompt, or task changes.** Calibration decays: a provider update or a swap to a cheaper model changes error rates, even small wording edits can move agreement, and new user intents or tools push outputs outside what the set covered.
+
+## Entities mentioned
+
+- [[Entities/Concept/position-bias|Position bias]] (Concept)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Tool/mlflow|MLflow]] (Tool)
+- [[Entities/Dataset/calibration-set|calibration set]] (Dataset)
+- [[Entities/Metric/chance-corrected-agreement|chance-corrected agreement]] (Metric)
+- [[Entities/Metric/cohen-s-kappa|Cohen's kappa]] (Metric)
+- [[Entities/Metric/fleiss-kappa|Fleiss' kappa]] (Metric)
+- [[Entities/Metric/raw-accuracy|raw accuracy]] (Metric)
+- [[Entities/Paper/2026-berkeley-study|2026 Berkeley study]] (Paper)
+- [[Entities/Paper/chrome-s-guidance|Chrome's guidance]] (Paper)

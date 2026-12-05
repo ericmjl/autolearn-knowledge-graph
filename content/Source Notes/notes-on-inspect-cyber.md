@@ -29,3 +29,14 @@ Inspect Cyber docs on configuration validation: before running an evaluation, bu
 ## Entities mentioned
 
 - [[Entities/Concept/false-negatives|false negatives]] (Concept)
+- [[Entities/Concept/full-suite-runs|full suite runs]] (Concept)
+- [[Entities/Concept/misconfiguration|misconfiguration]] (Concept)
+- [[Entities/Concept/os_type|os_type]] (Concept)
+- [[Entities/Concept/scoring-pipeline|scoring pipeline]] (Concept)
+- [[Entities/Concept/solvability-verification|solvability verification]] (Concept)
+- [[Entities/Method/ci-time-solution-verification|CI-time solution verification]] (Method)
+- [[Entities/Method/verify_solutions|verify_solutions()]] (Method)
+- [[Entities/Tool/inspect-cyber|Inspect Cyber]] (Tool)
+- [[Entities/Tool/kali-linux|Kali Linux]] (Tool)
+- [[Entities/Tool/solution.bat|solution.bat]] (Tool)
+- [[Entities/Tool/solution.sh|solution.sh]] (Tool)

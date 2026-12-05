@@ -25,3 +25,18 @@ An LLM-as-judge pipeline runs two clocks, not one: the candidate clock ticks on 
 - **Read every disagreement, never average it away.** Every primary-vs-calibration-judge disagreement is a trace. Usually one of three things is true: the rubric is ambiguous (fix the rubric), one judge carries a bias the other lacks (document it), or the traces sit on a genuine boundary (mark the category high-variance and require human review). None of them is 'upgrade the judge.'
 - **Judge metadata must be a first-class eval column.** The eval runner refuses to write a score row without a fully-qualified judge record: model ID with snapshot date, temperature, decoding parameters, rubric version hash, and the few-shot examples active at judgment time. Dashboards filter by judge identity and refuse to draw lines through judge discontinuities.
 - **Kappa and alpha mislead; use AC2 or rank correlations.** Cohen's Kappa and Krippendorff's Alpha misbehave in the skewed score distributions typical of production evals; Gwet's AC2 is more robust to that skew. Spearman and Kendall rank correlations sidestep the rubric-boundary problem by answering whether two judges order traces the same way.
+
+## Entities mentioned
+
+- [[Entities/Concept/judge-drift|judge drift]] (Concept)
+- [[Entities/Concept/judge-metadata|Judge metadata]] (Concept)
+- [[Entities/Concept/phantom-regressions|phantom regressions]] (Concept)
+- [[Entities/Concept/phantom-win|phantom win]] (Concept)
+- [[Entities/Method/calibrate-judge-vs-judge-weekly|Calibrate judge-vs-judge weekly]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/pin-the-baseline-judge-by-snapshot-id|Pin the baseline judge by snapshot ID]] (Method)
+- [[Entities/Metric/cohen-s-kappa|Cohen's kappa]] (Metric)
+- [[Entities/Metric/gwet-s-ac2|Gwet's AC2]] (Metric)
+- [[Entities/Metric/kendall|Kendall]] (Metric)
+- [[Entities/Metric/krippendorff-s-alpha|Krippendorff's alpha]] (Metric)
+- [[Entities/Metric/spearman|Spearman]] (Metric)

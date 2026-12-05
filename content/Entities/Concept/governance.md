@@ -5,11 +5,12 @@ title: "governance"
 Governance is the constraints applied to agents; it is not a dial that improves things monotonically, and more constraints are not the fix.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/group-diversity-not-identity-probes-is-the-drift-signal|Group diversity, not identity probes, is the drift signal]] — "full persona governance eroded -5.4% composite diversity"
+- [[Source Notes/notes-on-llm-wiki-vs-rag-the-karpathy-concept-and-enterprise-reality|Notes on: LLM Wiki vs RAG: The Karpathy Concept and Enterprise Reality]] — "Governance, not retrieval architecture, decides the outcome."
 
 ## Relations
 

@@ -5,12 +5,13 @@ title: "independent scratchpads"
 Independent scratchpads are separate per-agent scratchpads in multi-agent setups, with only final responses appended to the global record.
 
 **Type:** Concept  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable|High-level trace patterns, not raw transcripts, make multi-agent coordination auditable]] — "independent scratchpads, final responses only in the global one"
 - [[Evergreen Notes/independent-oversight-roles-not-shared-visibility-keep-agents-honest|Independent oversight roles, not shared visibility, keep agents honest]] — "supervisors respond by keeping independent scratchpads"
+- [[Source Notes/notes-on-langgraph-multi-agent-workflows-langchain|Notes on: LangGraph: Multi-Agent Workflows (LangChain)]] — "**Supervisor pattern uses independent scratchpads.**"
 
 ## Relations
 
