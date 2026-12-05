@@ -2,6 +2,8 @@
 title: "Deterministic Guardrails"
 ---
 
+Deterministic Guardrails are structural constraints in the PROCTOR Teacher-Student loop: hermetic sandboxes, capability-disjoint roles, acceptance checks that outrank the Teacher, frozen holdouts, and canary cases.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

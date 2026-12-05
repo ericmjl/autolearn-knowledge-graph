@@ -2,15 +2,17 @@
 title: "Coordination drift"
 ---
 
-Coordination drift is the breakdown in multi-agent consensus mechanisms, one of three named drift modes in the 2026 Agent Drift paper, and a property of architectures that route work across multiple LLM contexts.
+Coordination drift is the slow divergence of two or more agents' working models of a shared task as work passes between them, a breakdown in multi-agent consensus mechanisms.
 
 **Type:** Concept  
-**Mentioned in:** 3 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
+- [[Evergreen Notes/asi-dimension-weights-must-be-tuned-per-system-not-treated-as-a-universal-score|ASI dimension weights must be tuned per system, not treated as a universal score]] — "A router that fans out to specialists feels coordination drift before response-consistency drift."
 - [[Evergreen Notes/focused-agents-hold-together-through-artifacts-not-prose|Focused agents hold together through artifacts, not prose]] — "Coordination drift is a property of architectures that route work across multiple LLM contexts, not of the models themselves; it is one of three named drift modes in the 2026 Agent Drift paper, alongside semantic drift and behavioral drift."
 - [[Source Notes/notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended|Notes on: Agent Drift: Quantifying Behavioral Degradation in Multi-Agent LLM Systems Over Extended Interactions]] — "coordination drift (breakdown in multi-agent consensus mechanisms)"
+- [[Source Notes/notes-on-agent-drift-why-multi-agent-ai-systems-degrade-over-time-odella-blog|Notes on: Agent Drift: Why Multi-Agent AI Systems Degrade Over Time \| Odella Blog]] — "coordination drift is breakdown in multi-agent consensus mechanisms"
 - [[Source Notes/notes-on-multi-agent-coordination-drift-the-cheapest-fix-is-not-fanning-out|Notes on: Multi Agent Coordination Drift: The Cheapest Fix Is Not Fanning Out]] — "Coordination drift is the slow divergence of two or more agents' working models of a shared task as work passes between them"
 
 ## Relations

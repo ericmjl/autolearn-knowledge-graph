@@ -25,3 +25,18 @@ Addy Osmani argues that LLM coding tools in 2026 are powerful but require discip
 - **Keep a human in the loop and test everything.** Never blindly trust LLM output; review line by line, run tests, and use a tight write-code/run-tests/fix loop, since agents without tests may falsely report success.
 - **Commit often and use version control as a safety net.** Ultra-granular commits act as save points for rollback; branches and worktrees isolate parallel AI experiments so failures don't pollute main.
 - **Customize AI behavior with rules and examples.** Rules files like CLAUDE.md, custom instructions, inline examples, and anti-hallucination clauses steer the model toward project conventions and reduce off-script output.
+
+## Entities mentioned
+
+- [[Entities/Concept/ai-assisted-engineering|AI-assisted engineering]] (Concept)
+- [[Entities/Concept/spec.md|spec.md]] (Concept)
+- [[Entities/Tool/claude-code|Claude Code]] (Tool)
+- [[Entities/Tool/claude.md|CLAUDE.md]] (Tool)
+- [[Entities/Tool/codex-cli|Codex CLI]] (Tool)
+- [[Entities/Tool/copilot|Copilot]] (Tool)
+- [[Entities/Tool/gemini-cli|Gemini CLI]] (Tool)
+- [[Entities/Tool/gitingest|gitingest]] (Tool)
+- [[Entities/Tool/jules|Jules]] (Tool)
+- [[Entities/Tool/mcp|MCP]] (Tool)
+- [[Entities/Tool/repo2txt|repo2txt]] (Tool)
+- [[Entities/Person/addy-osmani|Addy Osmani]] (Person)

@@ -2,7 +2,7 @@
 title: "independent scratchpads"
 ---
 
-Independent scratchpads are separate per-agent scratchpads in multi-agent setups, with only final responses appended to the global record.
+Independent scratchpads are per-agent scratchpads in a supervisor pattern, where agents keep their own scratchpads and append only final responses to a global scratchpad while a supervisor routes to individual agents.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

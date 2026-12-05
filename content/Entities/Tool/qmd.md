@@ -2,6 +2,8 @@
 title: "qmd"
 ---
 
+qmd is a hybrid BM25/vector search tool with LLM re-ranking, recommended for hybrid search at the 100-500 page scale.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

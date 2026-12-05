@@ -25,3 +25,17 @@ TRACE targets multi-turn agentic reinforcement learning by treating each ReAct-s
 - **Prefix-level scoring beats prompt-only scoring.** Prefix information improves group difficulty prediction: prediction error at a prefix is no worse than at the root, so prefix-level scoring is at least as informative as prompt-only scoring.
 - **Prefix expansion value is a reward-flip probability.** Assigning k continuations to a visited prefix has value equal to the probability that at least one new continuation flips the observed reward.
 - **TRACE improves accuracy at equal budget across agentic settings.** Across Mathematical Reasoning, Multi-Hop QA, and Function Calling, TRACE improves accuracy at equal sampling cost, e.g. +2.8 points on Qwen3-14B Multi-Hop QA over competitive baselines.
+
+## Entities mentioned
+
+- [[Entities/Concept/mixed-reward-contrast-construction|mixed-reward contrast construction]] (Concept)
+- [[Entities/Concept/prefix-level-scoring|prefix-level scoring]] (Concept)
+- [[Entities/Concept/prompt-only-scoring|prompt-only scoring]] (Concept)
+- [[Entities/Concept/rlvr|RLVR]] (Concept)
+- [[Entities/Method/competitive-baselines|competitive baselines]] (Method)
+- [[Entities/Method/trace|TRACE]] (Method)
+- [[Entities/Tool/qwen3-14b|Qwen3-14B]] (Tool)
+- [[Entities/Dataset/function-calling|Function Calling]] (Dataset)
+- [[Entities/Dataset/mathematical-reasoning|Mathematical Reasoning]] (Dataset)
+- [[Entities/Dataset/multi-hop-qa|Multi-Hop QA]] (Dataset)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)

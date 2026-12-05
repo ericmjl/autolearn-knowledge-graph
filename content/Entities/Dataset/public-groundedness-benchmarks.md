@@ -2,6 +2,8 @@
 title: "public groundedness benchmarks"
 ---
 
+Public groundedness benchmarks are public challenge sets that help reveal missing strata, but they cannot encode local evidence permissions, source forms, generator behavior, or false-negative cost.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

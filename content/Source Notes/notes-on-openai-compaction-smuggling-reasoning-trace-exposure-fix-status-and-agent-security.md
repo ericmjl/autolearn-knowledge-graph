@@ -25,3 +25,16 @@ A technical recap of Xint's October 26, 2026 compaction-smuggling disclosure: pr
 - **State-export and debugging paths are the main exposure surface.** The audit checklist includes persisted agent checkpoints with complete provider response objects, cross-model fallback reuse, session-sharing features, test fixtures built from real transcripts, observability systems uploading full requests and responses, and support bundles with encrypted reasoning fields.
 - **Zero Data Retention does not replace application-side boundaries.** OpenAI documents stateless compaction as compatible with Zero Data Retention workflows, and encrypted reasoning items allow continuity with store=false. An application that saves and redistributes opaque items still needs its own user and tenant boundaries; retention configuration and confidentiality of reasoning are related concerns with different controls.
 - **Agent teams should test boundaries they own with observable synthetic checks.** A safe regression test checks tenant separation, session isolation, checkpoint export hygiene, logging policy, model fallback, tool permissions, retention expiry and auditability with synthetic data, measuring observable behavior such as rejected access and missing sensitive fields rather than model-generated explanations.
+
+## Entities mentioned
+
+- [[Entities/Concept/application-side-boundaries|application-side boundaries]] (Concept)
+- [[Entities/Concept/compaction-smuggling|compaction-smuggling]] (Concept)
+- [[Entities/Concept/protected-reasoning|Protected reasoning]] (Concept)
+- [[Entities/Concept/state-export-and-debugging-paths|state-export and debugging paths]] (Concept)
+- [[Entities/Concept/stolen-thoughts|Stolen Thoughts]] (Concept)
+- [[Entities/Concept/zero-data-retention|Zero Data Retention]] (Concept)
+- [[Entities/Method/synthetic-checks|synthetic checks]] (Method)
+- [[Entities/Tool/responses-api|Responses API]] (Tool)
+- [[Entities/Organization/openai|OpenAI]] (Organization)
+- [[Entities/Organization/xint|Xint]] (Organization)

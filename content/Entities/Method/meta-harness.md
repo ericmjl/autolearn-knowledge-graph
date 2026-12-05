@@ -2,7 +2,7 @@
 title: "Meta-Harness"
 ---
 
-Meta-Harness is a method that optimizes harness code, the code deciding what is stored, retrieved, and presented, using a coding agent to propose candidates over a filesystem.
+Meta-Harness is a method that optimizes the full coding harness, including system prompts, tool definitions, completion-checking logic, and context management, by evolving it online from a filesystem of source, scores, and execution traces.
 
 **Type:** Method  
 **Mentioned in:** 5 notes

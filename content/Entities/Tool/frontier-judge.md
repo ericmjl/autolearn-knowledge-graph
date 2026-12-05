@@ -2,7 +2,7 @@
 title: "Frontier judge"
 ---
 
-Frontier judge is a judge model used to score agent behavior; it cannot reliably locate the first mistake and is biased toward over- or under-flagging.
+Frontier judges are evaluation models used to score agent trajectories; they cannot reliably locate the first mistake, are biased toward over- or under-flagging, and cost more than distilled judges.
 
 **Type:** Tool  
 **Also called:** Frontier judges, frontier judges  

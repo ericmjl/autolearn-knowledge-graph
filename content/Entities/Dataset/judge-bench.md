@@ -2,6 +2,8 @@
 title: "JUDGE-BENCH"
 ---
 
+JUDGE-BENCH is a benchmark across 20 NLP tasks and 11 judge models that reports modest chance-corrected agreement for the highest-valid-response models, with very large variance by dataset.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

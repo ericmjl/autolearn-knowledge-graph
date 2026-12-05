@@ -2,6 +2,8 @@
 title: "GPT-4"
 ---
 
+GPT-4 is a model used as an LLM judge and in downstream evaluations; it shows position bias and can over-reward its own outputs.
+
 **Type:** Tool  
 **Mentioned in:** 6 notes
 

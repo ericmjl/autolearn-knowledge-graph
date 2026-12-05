@@ -2,6 +2,8 @@
 title: "distilled judges"
 ---
 
+Distilled judges are smaller judge models preferred over frontier judges to cut judge cost, by 10-50x.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,14 +2,15 @@
 title: "episodic memory consolidation"
 ---
 
-Episodic memory consolidation is a mitigation for agent drift, one of three proposed to counter progressive degradation of agent behavior, decision quality, and inter-agent coherence over extended interaction sequences.
+Episodic memory consolidation is a mitigation that periodically compresses what the system remembers.
 
 **Type:** Method  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended|Notes on: Agent Drift: Quantifying Behavioral Degradation in Multi-Agent LLM Systems Over Extended Interactions]] — "episodic memory consolidation, drift-aware routing protocols, and adaptive behavioral anchoring"
+- [[Source Notes/notes-on-agent-drift-why-multi-agent-ai-systems-degrade-over-time-odella-blog|Notes on: Agent Drift: Why Multi-Agent AI Systems Degrade Over Time \| Odella Blog]] — "Episodic memory consolidation periodically compresses what the system remembers"
 
 ## Relations
 

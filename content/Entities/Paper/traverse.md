@@ -2,7 +2,7 @@
 title: "Traverse"
 ---
 
-Traverse is a paper that shows why the gap between pass^k and end-state scoring and where a run actually went wrong matters at long horizons.
+Traverse is a human-verified benchmark of first-mistake localization used to show where long-horizon agent runs derail.
 
 **Type:** Paper  
 **Mentioned in:** 2 notes

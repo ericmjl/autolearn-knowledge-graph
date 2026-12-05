@@ -2,6 +2,8 @@
 title: "Kendall"
 ---
 
+Kendall is a rank correlation that answers whether two judges order traces the same way.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

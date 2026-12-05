@@ -28,8 +28,14 @@ According to the article, a single agent can be unit-tested but a multi-agent sw
 ## Entities mentioned
 
 - [[Entities/Concept/evaluation|evaluation]] (Concept)
+- [[Entities/Concept/project-sid|Project Sid]] (Concept)
 - [[Entities/Concept/sandbox|sandbox]] (Concept)
+- [[Entities/Concept/simulation|simulation]] (Concept)
+- [[Entities/Method/minimal-harness|minimal harness]] (Method)
 - [[Entities/Method/unit-tests|unit tests]] (Method)
 - [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)
 - [[Entities/Dataset/tau-bench|tau-bench]] (Dataset)
+- [[Entities/Metric/pass-rate-score|pass-rate score]] (Metric)
+- [[Entities/Paper/generative-agents-smallville|Generative Agents Smallville]] (Paper)
+- [[Entities/Organization/altera|Altera]] (Organization)
 - [[Entities/Organization/sierra|Sierra]] (Organization)

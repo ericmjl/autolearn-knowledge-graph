@@ -2,6 +2,8 @@
 title: "ensemble of judges"
 ---
 
+Ensemble of judges is a mitigation for systematic biases in LLM-as-judge evaluation, listed alongside randomizing order, anti-verbosity prompt instructions, different model family as judge, and validation against human-labeled examples.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

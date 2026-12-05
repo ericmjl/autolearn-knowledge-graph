@@ -2,7 +2,7 @@
 title: "git"
 ---
 
-git is the version-control tool used to track the working tree and commits (one git tree at /app, one commit per turn) and to version golden eval datasets.
+Git is a version-control tool used to version golden datasets and to commit agent working trees, such as one commit per turn.
 
 **Type:** Tool  
 **Mentioned in:** 4 notes

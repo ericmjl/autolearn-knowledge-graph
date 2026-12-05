@@ -2,6 +2,8 @@
 title: "OpenAI o1"
 ---
 
+OpenAI o1 is a reasoning model that generates step-by-step analysis and outperforms GPT-4o on math/logic tasks, but requires more computational resources per query.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

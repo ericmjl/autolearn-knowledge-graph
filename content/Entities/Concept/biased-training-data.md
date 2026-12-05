@@ -2,6 +2,8 @@
 title: "Biased training data"
 ---
 
+Biased training data is biased or inaccurate training data that makes an LLM's output less reliable.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

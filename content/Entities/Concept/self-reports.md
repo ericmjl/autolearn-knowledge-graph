@@ -2,6 +2,8 @@
 title: "self-reports"
 ---
 
+Self-reports are self-reported measures of AI impact that are inaccurate, overoptimistic, and overstate AI's effect.
+
 **Type:** Concept  
 **Also called:** self-report  
 **Mentioned in:** 2 notes

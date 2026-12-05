@@ -2,6 +2,8 @@
 title: "E2B"
 ---
 
+E2B is a sandbox where mk0r runs one Claude Code subprocess per session.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

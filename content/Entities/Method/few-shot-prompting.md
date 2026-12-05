@@ -2,6 +2,8 @@
 title: "Few-shot prompting"
 ---
 
+Few-shot prompting is a method that adapts LLMs without fine-tuning by providing a few rounds of Q&A or task examples in the input so the model understands the desired format and adapts to a task.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

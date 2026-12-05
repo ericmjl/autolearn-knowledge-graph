@@ -2,6 +2,8 @@
 title: "cluster-bootstrap"
 ---
 
+cluster-bootstrap is a method for confidence intervals.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

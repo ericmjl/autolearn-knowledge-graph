@@ -2,7 +2,7 @@
 title: "Sycophancy"
 ---
 
-Sycophancy is a control-task prompt in which the agreeable response is wrong and the correct winner is the contradictory one.
+Sycophancy is a bias in LLM-as-judge evaluation: a prompt where the agreeable response is wrong and the correct winner is the contradictory one.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

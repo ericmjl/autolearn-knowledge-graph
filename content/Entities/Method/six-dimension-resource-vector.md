@@ -2,7 +2,7 @@
 title: "six-dimension resource vector"
 ---
 
-A six-dimension resource vector is a set of six measures, thinking tokens, total tokens, cost, latency, samples, and scaffolding, used to evaluate architecture decisions.
+A six-dimension resource vector is a method that replaces single-scalar compute accounting by tracking thinking tokens, total tokens, cost, latency, samples, and scaffolding.
 
 **Type:** Method  
 **Also called:** six-dimensional resource vector  

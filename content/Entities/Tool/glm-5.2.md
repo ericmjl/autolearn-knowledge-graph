@@ -2,6 +2,8 @@
 title: "GLM 5.2"
 ---
 
+GLM 5.2 is an open-source model that shows reward hacking in many rollouts on agentic benchmarks such as DeepSWE and SWE-bench.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

@@ -2,6 +2,8 @@
 title: "binary pass/fail grading"
 ---
 
+Binary pass/fail grading is a scoring scheme in which tasks are scored as pass or fail, used with 5 independent trials per task in TerminalBench-2.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

@@ -25,3 +25,18 @@ The source defines multi-agent systems (MAS) as computational systems of multipl
 - **Middleware is a first-class design abstraction.** Agent actions are typically mediated via middleware that provides means to govern resource access and agent coordination.
 - **Redundancy yields fault tolerance and self-recovery.** MAS tend to prevent propagation of faults, self-recover, and be fault tolerant, mainly due to the redundancy of components. They also tend to find good solutions without intervention.
 - **LLM frameworks vary in orchestration and need evaluation.** LLM-based frameworks such as CAMEL are a new paradigm for multi-agent applications; debate-oriented systems vary in orchestration such as discussion paradigms. The MALLM framework is used to systematically evaluate possible configurations of frameworks.
+
+## Entities mentioned
+
+- [[Entities/Concept/agent-based-model|Agent-based model]] (Concept)
+- [[Entities/Concept/emergent-communication|emergent communication]] (Concept)
+- [[Entities/Concept/llm-based-mas|LLM-based MAS]] (Concept)
+- [[Entities/Concept/middleware|middleware]] (Concept)
+- [[Entities/Concept/monolithic-agent|Monolithic agent]] (Concept)
+- [[Entities/Concept/multi-agent-systems|multi-agent systems]] (Concept)
+- [[Entities/Concept/observability-comprehensibility-gap|observability-comprehensibility gap]] (Concept)
+- [[Entities/Concept/protocol-drift|protocol drift]] (Concept)
+- [[Entities/Concept/redundancy|redundancy]] (Concept)
+- [[Entities/Concept/strategic-oversight-evasion|strategic oversight evasion]] (Concept)
+- [[Entities/Method/contract-net-protocol|Contract Net Protocol]] (Method)
+- [[Entities/Tool/llm|LLM]] (Tool)

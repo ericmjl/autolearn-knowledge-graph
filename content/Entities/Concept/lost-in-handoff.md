@@ -2,6 +2,8 @@
 title: "lost-in-handoff"
 ---
 
+Lost-in-handoff is a failure mode in multi-agent handoffs, caused by free-form chat history instead of a typed payload, a prompt that does not establish input as data rather than instructions, or unreferenced schema fields; the fix is typed contracts and deterministic validation.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

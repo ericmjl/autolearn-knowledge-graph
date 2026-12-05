@@ -2,6 +2,8 @@
 title: "commitTurn"
 ---
 
+commitTurn is the per-turn commit step that stages all changes, makes a quiet commit, and returns the new HEAD.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

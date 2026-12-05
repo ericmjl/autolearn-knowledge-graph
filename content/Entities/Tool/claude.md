@@ -2,6 +2,8 @@
 title: "Claude"
 ---
 
+Claude is a model used in coding and agentic workflows; teams rely on it, and evaluations compare Claude agents against other models.
+
 **Type:** Tool  
 **Mentioned in:** 6 notes
 

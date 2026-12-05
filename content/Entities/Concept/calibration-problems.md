@@ -2,6 +2,8 @@
 title: "calibration problems"
 ---
 
+Calibration problems are a bias in LLM-as-judge evaluation, marked by nondeterminism even at low temperature.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

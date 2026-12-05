@@ -22,3 +22,14 @@ The source is a Wikipedia disambiguation page for 'oversight'. Across its meanin
 - **Congress oversees federal agencies.** Congressional oversight over U.S. federal agencies and other institutions is exercised by the United States Congress.
 - **Internal oversight bodies audit the organization from inside.** The UN internal oversight is handled by the Office of Internal Oversight Services.
 - **External parties face registration, inspection, standard setting and enforcement.** Auditors are overseen through registration, inspection, standard setting and enforcement (Public Company Accounting Oversight Board); IFAC is overseen by the Public Interest Oversight Board.
+
+## Entities mentioned
+
+- [[Entities/Concept/congressional-oversight|Congressional oversight]] (Concept)
+- [[Entities/Concept/internal-oversight|internal oversight]] (Concept)
+- [[Entities/Concept/oversight|oversight]] (Concept)
+- [[Entities/Organization/ifac|IFAC]] (Organization)
+- [[Entities/Organization/public-company-accounting-oversight-board|Public Company Accounting Oversight Board]] (Organization)
+- [[Entities/Organization/public-interest-oversight-board|Public Interest Oversight Board]] (Organization)
+- [[Entities/Organization/un-office-of-internal-oversight-services|UN Office of Internal Oversight Services]] (Organization)
+- [[Entities/Organization/united-states-congress|United States Congress]] (Organization)

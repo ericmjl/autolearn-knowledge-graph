@@ -3,7 +3,7 @@ title: "OpenAI"
 ---
 
 **Type:** Organization  
-**Mentioned in:** 16 notes
+**Mentioned in:** 19 notes
 
 ## Notes that mention it
 
@@ -21,6 +21,9 @@ title: "OpenAI"
 - [[Source Notes/notes-on-how-we-monitor-internal-coding-agents-for-misalignment|Notes on: How we monitor internal coding agents for misalignment]] — "OpenAI describes a low-latency monitoring system for its internal coding agents."
 - [[Source Notes/notes-on-llm-judges-are-measurement-systems-not-oracles-opentrain-ai|Notes on: LLM Judges Are Measurement Systems, Not Oracles \| OpenTrain AI]] — "OpenAI's grader docs treat graders as first-class objects for evals and reinforcement fine-tuning and define grader hacking as a model scoring highly on grader evals but poorly on expert human evaluations."
 - [[Source Notes/notes-on-models-know-when-they-re-reward-hacking-and-we-can-catch-them-at-scale-goodfire|Notes on: Models know when they’re reward hacking — and we can catch them at scale - Goodfire]] — "Frontier labs including OpenAI, Anthropic, and Google DeepMind already use activation probes for monitoring"
+- [[Source Notes/notes-on-openai-compaction-smuggling-reasoning-trace-exposure-fix-status-and-agent-security|Notes on: OpenAI Compaction Smuggling: Reasoning-Trace Exposure, Fix Status and Agent Security]] — "OpenAI confirmed the issue and deployed an undisclosed fix on October 23, 2026"
+- [[Source Notes/notes-on-openai-s-isolated-red-team-ai-agents-built-a-hidden-cpu-cache-channel-to-talk-with-no|Notes on: OpenAI's isolated red-team AI agents built a hidden CPU cache channel to talk with no network or shared files — exploited CPU cache timing to bypass microVM sandboxes]] — "OpenAI's 23 October 2026 testing: red-team agents running in separate microVMs on shared hosts"
+- [[Source Notes/notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed|Notes on: OpenAI’s August fix for theft of reasoning traces was quickly bypassed]] — "OpenAI’s August fix for theft of reasoning traces"
 - [[Source Notes/notes-on-securing-our-frontier-model-training-environment|Notes on: Securing our frontier model training environment]] — "OpenAI describes how it hardened containment"
 - [[Evergreen Notes/real-time-monitors-read-chains-of-thought-and-that-bet-is-the-weak-link|Real-time monitors read chains of thought, and that bet is the weak link]] — "OpenAI reported excluding less than 0.1 percent of agentic traffic"
 
@@ -28,6 +31,7 @@ title: "OpenAI"
 
 - contrasts with [[Entities/Concept/strong-supervision-directly-on-cots|strong supervision directly on CoTs]] — "OpenAI recommends refraining from strong supervision directly on CoTs" ([[Source Notes/notes-on-detecting-misbehavior-in-frontier-reasoning-models|Notes on: Detecting misbehavior in frontier reasoning models]])
 - has part [[Entities/Concept/internal-coding-agents|internal coding agents]] — "OpenAI describes a low-latency monitoring system for its internal coding agents." ([[Source Notes/notes-on-how-we-monitor-internal-coding-agents-for-misalignment|Notes on: How we monitor internal coding agents for misalignment]])
+- proposed [[Entities/Concept/august-fix|August fix]] — "OpenAI’s August fix for theft of reasoning traces" ([[Source Notes/notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed|Notes on: OpenAI’s August fix for theft of reasoning traces was quickly bypassed]])
 - proposed [[Entities/Concept/containment|containment]] — "OpenAI's containment design shows the mechanism at training scale" ([[Evergreen Notes/live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox|Live-internet evals need perimeters and an offline world, not just a sandbox]])
 - proposed [[Entities/Method/control-evaluations|control evaluations]] — "OpenAI plans control evaluations to estimate monitor recall on adversarially-constructed distributions" ([[Source Notes/notes-on-how-we-monitor-internal-coding-agents-for-misalignment|Notes on: How we monitor internal coding agents for misalignment]])
 - proposed [[Entities/Concept/grader-hacking|grader hacking]] — "OpenAI's grader docs treat graders as first-class objects for evals and reinforcement fine-tuning and define grader hacking as a model scoring highly on grader evals but poorly on expert human evaluations." ([[Source Notes/notes-on-llm-judges-are-measurement-systems-not-oracles-opentrain-ai|Notes on: LLM Judges Are Measurement Systems, Not Oracles \| OpenTrain AI]])

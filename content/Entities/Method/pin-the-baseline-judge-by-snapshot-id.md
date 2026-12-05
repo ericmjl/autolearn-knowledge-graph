@@ -2,6 +2,8 @@
 title: "Pin the baseline judge by snapshot ID"
 ---
 
+Pinning the baseline judge by snapshot ID is a method of recording the judge's model ID, temperature, system prompt hash and rubric version so score comparisons across time match on judge identity.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

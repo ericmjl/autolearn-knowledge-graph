@@ -5,7 +5,7 @@ title: "Claude Code"
 Claude Code is a coding agent tool used in agentic engineering workflows; it reads its strictAllowlist from user or managed settings, sends compaction summaries, and can be tricked by prompt injection.
 
 **Type:** Tool  
-**Mentioned in:** 13 notes
+**Mentioned in:** 14 notes
 
 ## Notes that mention it
 
@@ -22,10 +22,15 @@ Claude Code is a coding agent tool used in agentic engineering workflows; it rea
 - [[Source Notes/notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution|Notes on: Harness-Delta Attribution: What Evolves When We Talk About Harness Evolution?]] — "with Claude Code (Opus 4.8) as proposer"
 - [[Source Notes/notes-on-how-we-used-agentic-ai-to-automate-fixes-for-flaky-tests|Notes on: How We Used Agentic AI to Automate Fixes for Flaky Tests]] — "Kong's engineering team used Claude Code to fix flaky tests in Kong Gateway"
 - [[Source Notes/notes-on-multi-agent-coordination-drift-the-cheapest-fix-is-not-fanning-out|Notes on: Multi Agent Coordination Drift: The Cheapest Fix Is Not Fanning Out]] — "mk0r runs one Claude Code subprocess per session inside the E2B sandbox"
+- [[Source Notes/notes-on-my-llm-coding-workflow-going-into-2026-addy-osmani|Notes on: My LLM coding workflow going into 2026 (Addy Osmani)]] — "CLI and async agents (Claude Code, Codex CLI, Gemini CLI, Jules, Copilot Agent) accelerate mechanical work but should be guided with plans and specs, not left fully unattended."
 
 ## Relations
 
 - contrasts with [[Entities/Tool/codex|Codex]] — "Harness behavior diverged after deletion: Claude Code and Antigravity recreated the file, and Codex kept working with no record of later activity." ([[Evergreen Notes/audit-records-must-live-outside-the-agent-s-boundary|Audit records must live outside the agent's boundary]])
+- contrasts with [[Entities/Tool/codex-cli|Codex CLI]] — "CLI and async agents (Claude Code, Codex CLI, Gemini CLI, Jules, Copilot Agent) accelerate mechanical work but should be guided with plans and specs, not left fully unattended." ([[Source Notes/notes-on-my-llm-coding-workflow-going-into-2026-addy-osmani|Notes on: My LLM coding workflow going into 2026 (Addy Osmani)]])
+- contrasts with [[Entities/Tool/copilot|Copilot]] — "CLI and async agents (Claude Code, Codex CLI, Gemini CLI, Jules, Copilot Agent) accelerate mechanical work but should be guided with plans and specs, not left fully unattended." ([[Source Notes/notes-on-my-llm-coding-workflow-going-into-2026-addy-osmani|Notes on: My LLM coding workflow going into 2026 (Addy Osmani)]])
+- contrasts with [[Entities/Tool/gemini-cli|Gemini CLI]] — "CLI and async agents (Claude Code, Codex CLI, Gemini CLI, Jules, Copilot Agent) accelerate mechanical work but should be guided with plans and specs, not left fully unattended." ([[Source Notes/notes-on-my-llm-coding-workflow-going-into-2026-addy-osmani|Notes on: My LLM coding workflow going into 2026 (Addy Osmani)]])
+- contrasts with [[Entities/Tool/jules|Jules]] — "CLI and async agents (Claude Code, Codex CLI, Gemini CLI, Jules, Copilot Agent) accelerate mechanical work but should be guided with plans and specs, not left fully unattended." ([[Source Notes/notes-on-my-llm-coding-workflow-going-into-2026-addy-osmani|Notes on: My LLM coding workflow going into 2026 (Addy Osmani)]])
 - contrasts with [[Entities/Tool/codex|Codex]] — "Codex abstracts across behavioral history (heterogeneous wget invocations collapse into a tool-wide "wget" rule while an isolated download keeps a rigid boundary); Claude Code abstracts over static command syntax" ([[Source Notes/notes-on-from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents|Notes on: From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

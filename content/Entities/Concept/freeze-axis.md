@@ -2,6 +2,8 @@
 title: "freeze axis"
 ---
 
+The freeze axis is the axis on which LLM Wiki and RAG sit as two positions, both deciding when synthesis happens, at ingest or at query time.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

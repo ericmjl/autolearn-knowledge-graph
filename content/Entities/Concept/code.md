@@ -2,6 +2,8 @@
 title: "Code"
 ---
 
+Code is an editable, relatively strongly verified representation that loops converge on.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

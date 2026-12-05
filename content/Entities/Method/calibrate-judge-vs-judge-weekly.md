@@ -2,6 +2,8 @@
 title: "Calibrate judge-vs-judge weekly"
 ---
 
+Calibrate judge-vs-judge weekly is a method of checking judge agreement by running an independent judge on a stratified sample of the traces the primary judge scores.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

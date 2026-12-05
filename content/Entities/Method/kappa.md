@@ -2,7 +2,7 @@
 title: "kappa"
 ---
 
-Kappa is a chance-corrected agreement measure used to judge inter-annotator and judge reliability, with thresholds such as 0.70 and 0.80.
+Kappa is a chance-corrected agreement measure used to calibrate LLM judges and size calibration sets, with kappa >= 0.70 for substantial agreement and kappa >= 0.80 for strong agreement.
 
 **Type:** Method  
 **Mentioned in:** 5 notes

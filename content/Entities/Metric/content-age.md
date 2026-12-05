@@ -2,6 +2,8 @@
 title: "content age"
 ---
 
+Content age is a freshness dimension that measures time since last human verification.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

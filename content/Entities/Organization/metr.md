@@ -2,7 +2,7 @@
 title: "METR"
 ---
 
-METR is an organization that studies AI-agent performance and risk, running randomized trials and assessments of misalignment and monitoring.
+METR is an organization that runs randomized trials and surveys on AI's effect on developer and technical-worker productivity and assesses misalignment risk from internal AI agents.
 
 **Type:** Organization  
 **Mentioned in:** 5 notes

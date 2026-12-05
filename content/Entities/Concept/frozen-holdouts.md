@@ -2,6 +2,8 @@
 title: "frozen holdouts"
 ---
 
+Frozen holdouts are held-out cases used as a structural guardrail in agentic evaluation, and they only hold when metered as a finite supply.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

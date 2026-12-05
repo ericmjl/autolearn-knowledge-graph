@@ -2,6 +2,8 @@
 title: "schema"
 ---
 
+A schema is a document fitted to the domain that configures an LLM's behavior.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

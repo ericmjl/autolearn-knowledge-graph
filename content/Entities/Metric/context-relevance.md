@@ -2,6 +2,8 @@
 title: "Context Relevance"
 ---
 
+Context Relevance is a metric that scores relevance of retrieved content against query intent.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

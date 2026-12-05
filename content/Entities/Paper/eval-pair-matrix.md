@@ -2,6 +2,8 @@
 title: "Eval-Pair Matrix"
 ---
 
+Eval-Pair Matrix is a July 2026 study of groundedness evaluation that used 300 records, 897 labeled outputs, 2,683 verdicts, and 275 fully validated records to measure a paired same-model recall effect.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "active metadata platforms"
 ---
 
+Active metadata platforms are tools that turn freshness scoring into remediation through source monitoring, owner notification, and certification workflows.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

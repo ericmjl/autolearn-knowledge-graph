@@ -2,7 +2,7 @@
 title: "LangGraph"
 ---
 
-LangGraph is a framework for multi-agent systems; it provides StateGraphs and recommends a supervisor shape with independent scratchpads when shared scratchpads bloat.
+LangGraph is a framework for multi-agent workflows that uses an explicit graph/transition-probability model, is LangChain/LangSmith-integrated, and offers lower-level controllability.
 
 **Type:** Tool  
 **Mentioned in:** 4 notes

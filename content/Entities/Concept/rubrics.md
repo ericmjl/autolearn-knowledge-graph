@@ -2,7 +2,7 @@
 title: "rubrics"
 ---
 
-Rubrics are human-reviewed binary or analytic criteria used to evaluate outputs and sort failures into real failures, rubric problems, and ungradeable ambiguities.
+Rubrics are explicit, versioned criteria for grading outputs, defining the metric, output format, examples and edge cases.
 
 **Type:** Concept  
 **Also called:** rubric  

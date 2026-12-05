@@ -2,7 +2,7 @@
 title: "lint"
 ---
 
-Lint is a tool that flags contradictions and stale claims that vector search cannot see.
+Lint is a wiki health-check tool that flags contradictions and stale claims and looks for orphan pages, missing concept pages, missing cross-references, and data gaps, and can suggest new questions and sources.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

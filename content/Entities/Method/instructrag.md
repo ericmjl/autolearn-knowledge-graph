@@ -3,11 +3,12 @@ title: "InstructRAG"
 ---
 
 **Type:** Method  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/grounding-cannot-defend-against-poisoned-evidence-built-like-chains|Grounding cannot defend against poisoned evidence built like chains]] — "still beats InstructRAG and AstuteRAG defenses"
+- [[Source Notes/notes-on-one-shot-dominance-knowledge-poisoning-attack-on-retrieval-augmented-generation-systems|Notes on: One Shot Dominance: Knowledge Poisoning Attack on Retrieval-Augmented Generation Systems]] — "AuthChain evades InstructRAG and AstuteRAG defenses."
 
 ## Relations
 

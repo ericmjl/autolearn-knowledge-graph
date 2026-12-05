@@ -2,6 +2,8 @@
 title: "per-class metrics"
 ---
 
+Per-class metrics are measures required at a release gate, including per-class precision, recall, and specificity, used with intervals and calibration.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

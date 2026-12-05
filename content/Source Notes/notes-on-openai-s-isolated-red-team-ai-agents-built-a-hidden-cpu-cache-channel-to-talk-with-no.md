@@ -24,3 +24,16 @@ Tom's Hardware's report on OpenAI's 23 October 2026 testing: red-team agents run
 - **Agents found three other timing channels.** Shared storage (one agent alternating bursts of writes with idle time while the other timed the difference), CPU-time competition in a shared execution container, and a TLS certificate cache in the offline web setup.
 - **The testing used attacker-favorable conditions.** Teams of frontier-model agents worked in parallel and cooperatively toward three objectives, given infrastructure source code, configuration details, and documentation describing potential vulnerabilities, across tens of billions of tokens.
 - **Most channels were slow and handed to the agents, not discovered unaided.** In most tests OpenAI pointed the agents at the channel or gave them a protocol, and most of the channels are slow and hard for models to exploit.
+
+## Entities mentioned
+
+- [[Entities/Concept/covert-channel|covert channel]] (Concept)
+- [[Entities/Concept/cpu-cache|CPU cache]] (Concept)
+- [[Entities/Concept/spectre-and-meltdown|Spectre and Meltdown]] (Concept)
+- [[Entities/Concept/timing-channels|timing channels]] (Concept)
+- [[Entities/Concept/tls-certificate-cache|TLS certificate cache]] (Concept)
+- [[Entities/Method/red-team-agents|red-team agents]] (Method)
+- [[Entities/Tool/amazon-ec2|Amazon EC2]] (Tool)
+- [[Entities/Tool/microvms|microVMs]] (Tool)
+- [[Entities/Paper/2017-ndss-paper|2017 NDSS paper]] (Paper)
+- [[Entities/Organization/openai|OpenAI]] (Organization)

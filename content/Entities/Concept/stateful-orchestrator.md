@@ -2,7 +2,7 @@
 title: "stateful orchestrator"
 ---
 
-A stateful orchestrator holds every tool and applies an approved patch, while stateless subagents diagnose failures and draft mutations but cannot apply them.
+A stateful orchestrator is the component in PROCTOR that holds every tool and applies an approved patch, while stateless subagents only diagnose failures and draft mutations.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

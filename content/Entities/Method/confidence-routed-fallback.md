@@ -2,7 +2,7 @@
 title: "confidence-routed fallback"
 ---
 
-A confidence-routed fallback is a routing pattern where a cheap primary handles 70 to 90 percent of cases and only the residual goes to the stronger agent.
+Confidence-routed fallback is a routing pattern where a cheap fast primary handles a clear majority of cases and a confidence threshold sends the residual to a more expensive fallback, cutting average cost without quality regression.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

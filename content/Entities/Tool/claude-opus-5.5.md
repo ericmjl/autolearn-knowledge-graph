@@ -2,7 +2,7 @@
 title: "Claude Opus 5.5"
 ---
 
-Claude Opus 5.5 is a model used as a frontier judge and evaluator, reaching high accuracy on escalated cases and serving as a benchmark for conciseness and guardrail recall.
+Claude Opus 5.5 is a frontier model used as a judge and escalation target in evaluation and routing comparisons.
 
 **Type:** Tool  
 **Mentioned in:** 4 notes

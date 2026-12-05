@@ -2,6 +2,8 @@
 title: "Claude 3.5/3.7 Sonnet"
 ---
 
+Claude 3.5/3.7 Sonnet is a model used primarily with Cursor Pro.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

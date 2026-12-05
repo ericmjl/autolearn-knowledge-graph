@@ -2,7 +2,7 @@
 title: "Context Adherence"
 ---
 
-Context Adherence is a 0-to-1 score for closed-domain hallucination.
+Context Adherence is a 0-to-1 metric for closed-domain hallucination, acting as the precision analog for grounding.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

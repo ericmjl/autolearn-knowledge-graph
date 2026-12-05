@@ -2,6 +2,8 @@
 title: "PROCTOR"
 ---
 
+PROCTOR is a Teacher-Student loop with stateless subagents, a stateful orchestrator, and five deterministic guardrails.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -24,3 +24,14 @@ Xint published a compaction-smuggling attack that bypassed OpenAI's August fix f
 - **AI platform flaws arrive without CVEs or advisories.** CISO operations built on CVE feeds and vendor advisories are blind to these flaws; CISOs should write security notification obligations into contracts and ask whether a fix addressed the report or the class.
 - **The feature and the vulnerability are one capability.** Compaction's portability across models exists so agentic tools like Codex let users switch models mid-session, so every new path on a combinatorial feature surface is a fresh route to the same asset.
 - **Bounty pricing lags the reported severity.** A $6,000 bounty was paid for a bug enabling industrial-scale distillation the NSA, CISA, and FBI warned about in a September joint advisory.
+
+## Entities mentioned
+
+- [[Entities/Concept/august-fix|August fix]] (Concept)
+- [[Entities/Concept/compaction-smuggling|compaction-smuggling]] (Concept)
+- [[Entities/Method/compaction|Compaction]] (Method)
+- [[Entities/Tool/codex|Codex]] (Tool)
+- [[Entities/Tool/gpt-4.1|GPT-4.1]] (Tool)
+- [[Entities/Tool/gpt-4o|GPT-4o]] (Tool)
+- [[Entities/Organization/openai|OpenAI]] (Organization)
+- [[Entities/Organization/xint|Xint]] (Organization)

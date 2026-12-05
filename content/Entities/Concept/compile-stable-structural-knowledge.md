@@ -2,6 +2,8 @@
 title: "Compile stable structural knowledge"
 ---
 
+Compile stable structural knowledge is compiling structural, stable knowledge at ingest when the corpus is bounded under ~100-200 pages, one owner reviews the output, and precision on specific numbers is not critical; precise legal or financial documents should not be compiled.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "embedding lag"
 ---
 
+Embedding lag is a freshness metric measuring the delay between a source update and the indexed embedding.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

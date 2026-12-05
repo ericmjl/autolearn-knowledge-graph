@@ -2,7 +2,7 @@
 title: "cascade"
 ---
 
-A cascade is a routing pattern in which every output is graded by a cheap calibrated decision model and only the items inside the escalation band are forwarded to a frontier judge, keeping frontier accuracy at a fraction of the bill.
+Cascade is a routing pattern where a cheap calibrated judge grades every output and forwards only items in the escalation band to a frontier judge, keeping frontier accuracy at a fraction of the bill.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

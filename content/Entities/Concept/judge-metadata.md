@@ -2,6 +2,8 @@
 title: "Judge metadata"
 ---
 
+Judge metadata is the fully-qualified record of a judge used in evaluation, including model ID with snapshot date, temperature, decoding parameters, rubric version hash, and the few-shot examples active at judgment time. It is a first-class eval column.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

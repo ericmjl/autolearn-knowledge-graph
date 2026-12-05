@@ -2,7 +2,7 @@
 title: "JudgeBench"
 ---
 
-JudgeBench is a benchmark that discriminates across judges via kappa, spreading the cohort over 60.4 pp of kappa.
+JudgeBench is a benchmark across 20 NLP tasks and 11 judge models that measures agreement and kappa for LLM-as-judge models, spreading the cohort over 60.4 pp of kappa.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

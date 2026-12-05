@@ -2,6 +2,8 @@
 title: "chain_of_custody"
 ---
 
+chain_of_custody is frontmatter added to wiki pages synthesized from authoritative docs, alongside a claims_requiring_verification list, to keep those pages from being treated as authoritative.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Cascaded Selective Evaluation"
 ---
 
+Cascaded Selective Evaluation is a method in which cheaper judges go first and stronger judges are used only when needed, with a statistical guarantee of agreement with human raters.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

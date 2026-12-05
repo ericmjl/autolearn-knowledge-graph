@@ -2,6 +2,8 @@
 title: "corrupted ground-truth label"
 ---
 
+A corrupted ground-truth label is a wrong label that causes capability regression, such as making an optimizer delete correct compliance rules to agree with it.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

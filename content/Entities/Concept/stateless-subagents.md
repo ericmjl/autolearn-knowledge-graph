@@ -2,7 +2,7 @@
 title: "stateless subagents"
 ---
 
-Stateless subagents are subagents that diagnose failures and draft mutations but cannot apply them.
+Stateless subagents are the PROCTOR components that diagnose failures and draft mutations but cannot apply them.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

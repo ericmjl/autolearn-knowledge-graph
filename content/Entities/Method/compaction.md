@@ -5,7 +5,7 @@ title: "Compaction"
 Compaction is a method agent systems use when they run low on tokens in their context window: it shrinks older messages (trimming, clearing, or summarizing them) while preserving recent context and tool-call integrity, keeping history inside the context window.
 
 **Type:** Method  
-**Mentioned in:** 7 notes
+**Mentioned in:** 9 notes
 
 ## Notes that mention it
 
@@ -16,12 +16,16 @@ Compaction is a method agent systems use when they run low on tokens in their co
 - [[Source Notes/notes-on-compaction|Notes on: Compaction]] — "**Compaction keeps history inside the context window.**"
 - [[Source Notes/notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook|Notes on: Context engineering: memory, compaction, and tool clearing \| Claude Cookbook]] — "Compaction distills user messages, assistant messages, tool calls, and tool results into a summary"
 - [[Source Notes/notes-on-effective-context-engineering-for-ai-agents|Notes on: Effective context engineering for AI agents]] — "For long-horizon tasks, agents use compaction, structured note-taking, and multi-agent architectures instead of relying on a bigger window."
+- [[Source Notes/notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed|Notes on: OpenAI’s August fix for theft of reasoning traces was quickly bypassed]] — "Compaction's portability across models exists"
+- [[Source Notes/notes-on-optimal-context-window-for-coding-agents-langwatch|Notes on: Optimal Context Window for Coding Agents \| LangWatch]] — "compaction carries a real behavioural cost"
 
 ## Relations
 
 - contrasts with [[Entities/Method/clearing|Clearing]] — "lossiness runs a spectrum from lossless (clearing, memory on what is saved) to lossy (compaction)" ([[Source Notes/notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook|Notes on: Context engineering: memory, compaction, and tool clearing \| Claude Cookbook]])
+- measured by [[Entities/Metric/operator-corrections|operator corrections]] — "operator corrections rise to 41.9% in the five steps after a compaction against a 17.7% within-session baseline" ([[Source Notes/notes-on-optimal-context-window-for-coding-agents-langwatch|Notes on: Optimal Context Window for Coding Agents \| LangWatch]])
 - measured by [[Entities/Metric/peak|peak]] — "Compaction (trigger 180K) held the peak at 169,164 with a ~2,783-token summary" ([[Evergreen Notes/clearing-compaction-and-memory-divide-context-management-by-failure-mode|Clearing, compaction, and memory divide context management by failure mode]])
 - part of [[Entities/Concept/long-horizon-coherence|long-horizon coherence]] — "Long-horizon coherence comes from compaction, note-taking, and sub-agents." ([[Source Notes/notes-on-effective-context-engineering-for-ai-agents|Notes on: Effective context engineering for AI agents]])
+- depended on by [[Entities/Tool/codex|Codex]] — "Compaction's portability across models exists so agentic tools like Codex let users switch models mid-session" ([[Source Notes/notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed|Notes on: OpenAI’s August fix for theft of reasoning traces was quickly bypassed]])
 - improved on by [[Entities/Concept/handoff-files|handoff files]] — "compaction alone could not support long tasks, so context resets with structured handoff files became essential" ([[Evergreen Notes/in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions|In-window tails keep precision; artifacts carry the commitment across sessions]])
 - has part [[Entities/Method/tool-result-clearing|tool result clearing]] — "The art of compaction is selection of what to keep versus discard; start by maximizing recall on complex traces, then iterate to eliminate superfluous content, and prefer tool result clearing as the lightest safe cut." ([[Source Notes/notes-on-effective-context-engineering-for-ai-agents|Notes on: Effective context engineering for AI agents]])
 

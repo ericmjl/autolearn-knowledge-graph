@@ -2,6 +2,8 @@
 title: "confidence threshold"
 ---
 
+A confidence threshold is a router, log-probability, verifier model, or deterministic check that sends the residual cases to a more expensive fallback.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

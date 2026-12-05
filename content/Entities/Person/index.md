@@ -2,10 +2,10 @@
 title: "Person entities"
 ---
 
-29 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
+30 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Person/karpathy|Karpathy]] (7)
-- [[Entities/Person/addy-osmani|Addy Osmani]] (4): Addy Osmani is a practitioner who argues that coding agents need plans, specs, context, and verification rather than blind trust.
+- [[Entities/Person/addy-osmani|Addy Osmani]] (5): Addy Osmani is a practitioner who argues that coding agents need plans, specs, context, and verification rather than blind trust.
 - [[Entities/Person/lars-faye|Lars Faye]] (3): Lars Faye is the author of "Agentic Coding is a Trap," arguing that agentic coding erodes coding and debugging skills and weakens supervision, especially for juniors.
 - [[Entities/Person/andrej-karpathy|Andrej Karpathy]] (2)
 - [[Entities/Person/faye|Faye]] (2)
@@ -13,6 +13,7 @@ title: "Person entities"
 - [[Entities/Person/igor-yakushev|Igor Yakushev]] (2)
 - [[Entities/Person/karim-bhalwani|Karim Bhalwani]] (2)
 - [[Entities/Person/abhijith-hk|Abhijith HK]] (1): Abhijith HK is the founder of Codewave who argues that a trustworthy agent eval evaluates the full job, including what the agent chose not to do, rather than the final message.
+- [[Entities/Person/abhishek-rath|Abhishek Rath]] (1)
 - [[Entities/Person/antaripa-saha|Antaripa Saha]] (1): Antaripa Saha is a person who, with Hamel Husain, evaluates decision models as low-cost alternatives to LLM judges for automated evals.
 - [[Entities/Person/chase-w-hughes|Chase W Hughes]] (1)
 - [[Entities/Person/daniel-usvyat|Daniel Usvyat]] (1)

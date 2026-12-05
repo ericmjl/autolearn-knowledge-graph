@@ -2,6 +2,8 @@
 title: "human testing"
 ---
 
+Human testing is the manual review that remains essential for hallucinations, system failures, and source-quality errors that automation misses.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "quality bar"
 ---
 
+A quality bar is the performance threshold a multi-agent system must meet; the right number of agents is the smallest number that meets it.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

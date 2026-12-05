@@ -2,7 +2,7 @@
 title: "SWE-Bench Verified"
 ---
 
-SWE-Bench Verified is a benchmark used to measure agent pass rates on software-engineering tasks.
+SWE-Bench Verified is a software-engineering benchmark used to measure agent pass rates and gains from harnesses, verifiers and post-training.
 
 **Type:** Dataset  
 **Also called:** SWE-Bench, SWE-bench, SWE-bench-verified  
@@ -34,6 +34,7 @@ SWE-Bench Verified is a benchmark used to measure agent pass rates on software-e
 
 - measured by [[Entities/Metric/discovery|discovery]] — "On SWE-Bench, discovery reaches 53.4-98.2% while interaction stays in the 5.9-17.4% band." ([[Source Notes/notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity|Notes on: Agents Explore but Agents Ignore: LLMs Lack Environmental Curiosity]])
 - measured by [[Entities/Metric/interaction-1|interaction@1]] — "On SWE-Bench, interaction@1 increases from 0.78% to 17.42%." ([[Source Notes/notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity|Notes on: Agents Explore but Agents Ignore: LLMs Lack Environmental Curiosity]])
+- contrasts with [[Entities/Paper/generative-agents-smallville|Generative Agents Smallville]] — "Generative Agents Smallville shows open-ended emergence in a controlled sandbox; SWE-bench shows verifiable action with the test suite as unforgeable grader" ([[Source Notes/notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they|Notes on: Multi-Agent Simulation: How to Test Complex Agentic Workflows in a Sandbox Before They Touch Production]])
 - used to evaluate [[Entities/Tool/4b-verifier|4B verifier]] — "A small 4B verifier trained on human-labeled first-mistake annotations beats those judges and, used at test time to select among candidate trajectories, lifts Terminal-Bench 2.0 success from 81.8% to 90.2% and SWE-Bench Verified from 75.6% to 78.0%" ([[Evergreen Notes/first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals|First-mistake localization is the missing signal in reliability-aware evals]])
 - used to evaluate [[Entities/Method/acm-post-trained|ACM-Post-Trained]] — "ACM-Post-Trained improves a 9B model by 27% on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over ReAct" ([[Evergreen Notes/long-horizon-agents-need-agent-initiated-context-management-not-just-bigger-windows|Long-horizon agents need agent-initiated context management, not just bigger windows]])
 - used to evaluate [[Entities/Method/acm-post-trained|ACM-Post-Trained]] — "ACM-Post-Trained improves Qwen3.5-9B by 27% relative on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over ReAct" ([[Source Notes/notes-on-acm-agentic-context-management-for-long-horizon-tasks|Notes on: ACM: Agentic Context Management for Long Horizon Tasks]])

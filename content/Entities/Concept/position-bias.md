@@ -2,7 +2,7 @@
 title: "Position bias"
 ---
 
-Position bias is a judge failure mode where the verdict favors whichever answer sits in a particular position rather than the better answer.
+Position bias is a systematic bias in LLM-as-judge evaluation in which a judge favors the answer in position A; it is detected by running pairs in AB and BA order and counting flips.
 
 **Type:** Concept  
 **Mentioned in:** 5 notes

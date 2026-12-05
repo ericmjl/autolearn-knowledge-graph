@@ -2,6 +2,8 @@
 title: "RewardBench"
 ---
 
+RewardBench is a benchmark for direct reward-model evaluation through prompt, chosen, and rejected triples; RewardBench 2 is a harder benchmark built from mostly unseen human prompts.
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

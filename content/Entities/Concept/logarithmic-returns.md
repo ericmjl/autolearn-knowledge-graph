@@ -2,6 +2,8 @@
 title: "logarithmic returns"
 ---
 
+Logarithmic returns is the pattern where each additional increment of quality costs exponentially more attempts, so marginal iterations can turn negative.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

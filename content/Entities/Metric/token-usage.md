@@ -2,7 +2,7 @@
 title: "token usage"
 ---
 
-Token usage is a measure of token consumption, reported as reductions in token use and as token counts consumed by tool definitions.
+Token usage is a metric for measuring how many tokens an agent or workflow consumes, used to compare approaches such as tool-loading and wiki-based retrieval.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

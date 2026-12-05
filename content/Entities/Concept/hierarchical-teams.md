@@ -2,6 +2,8 @@
 title: "hierarchical teams"
 ---
 
+Hierarchical teams nest LangGraph agents as nodes; the nodes are themselves other LangGraph objects, connected by a supervisor agent, offering more flexibility than LangChain AgentExecutor runtimes.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

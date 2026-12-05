@@ -2,6 +2,8 @@
 title: "production LLM cost"
 ---
 
+Production LLM cost is the cost of LLM usage in production, used as the reference for keeping judge cost under 10-15% of it.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

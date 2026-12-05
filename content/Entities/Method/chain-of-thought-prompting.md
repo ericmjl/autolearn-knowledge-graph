@@ -2,7 +2,7 @@
 title: "Chain-of-thought prompting"
 ---
 
-Chain-of-thought prompting is a technique that provides a few chain-of-thought demonstrations as exemplars in the prompt to elicit intermediate reasoning steps; it can improve complex reasoning but may raise judge self-preference.
+Chain-of-thought prompting is a technique that asks an LLM to produce intermediate reasoning steps before answering, using demonstrations or a prompt such as 'Let's think step by step' to improve accuracy on complex tasks.
 
 **Type:** Method  
 **Mentioned in:** 5 notes

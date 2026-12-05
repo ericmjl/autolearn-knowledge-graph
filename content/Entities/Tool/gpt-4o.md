@@ -5,7 +5,7 @@ title: "GPT-4o"
 GPT-4o is a large language model evaluated on benchmarks and reliability studies, including pairwise vulnerability discrimination, reasoning search, and agent task completion.
 
 **Type:** Tool  
-**Mentioned in:** 13 notes
+**Mentioned in:** 14 notes
 
 ## Notes that mention it
 
@@ -21,6 +21,7 @@ GPT-4o is a large language model evaluated on benchmarks and reliability studies
 - [[Source Notes/notes-on-llm-judge-bias-and-reliability-learnixo|Notes on: LLM Judge Bias and Reliability \| Learnixo]] — "self-enhancement bias (GPT-4o judges rate GPT-4o-generated responses more highly than other models' outputs"
 - [[Source Notes/notes-on-llm-judges-are-measurement-systems-not-oracles-opentrain-ai|Notes on: LLM Judges Are Measurement Systems, Not Oracles \| OpenTrain AI]] — "JudgeBench found many strong judges, including GPT-4o, perform only slightly better than random guessing on harder response pairs."
 - [[Source Notes/notes-on-llm-judges-vs-slm-judges-when-to-use-which-splunk|Notes on: LLM Judges vs. SLM Judges: When To Use Which \| Splunk]] — "about 125x cheaper than GPT-4o"
+- [[Source Notes/notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed|Notes on: OpenAI’s August fix for theft of reasoning traces was quickly bypassed]] — "replayed inside a compaction item to gpt-4.1 and gpt-4o"
 - [[Source Notes/notes-on-bench-benchmarking-ai-agents-for-the-real-world|Notes on: 𝜏-Bench: Benchmarking AI agents for the real-world]] — "the best, GPT-4o, averaged under 50%"
 
 ## Relations

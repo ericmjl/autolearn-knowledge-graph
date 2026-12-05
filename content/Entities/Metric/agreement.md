@@ -2,7 +2,7 @@
 title: "agreement"
 ---
 
-Agreement is a metric measuring how closely a judge or evaluator matches humans, used to trigger re-calibration and to gate alerts and release.
+Agreement is the measure of how closely a judge or evaluator matches human raters, used for judge calibration and release gates.
 
 **Type:** Metric  
 **Mentioned in:** 3 notes

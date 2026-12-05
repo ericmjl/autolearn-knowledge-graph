@@ -23,3 +23,15 @@ A case study of one engineer's agentic coding fleet over 162 days (287,748 dedup
 - **Compaction carries a measurable behavioural cost.** Over 128,853 observations, operator corrections reach 41.9% in the five steps after compaction against a 17.7% baseline (2.37x), persist beyond 100 steps, and do not track tool-error rate (flat at 2.6-3.2%). The audit that scores steps is blind to exactly this failure mode, so every compaction verdict is biased optimistic.
 - **Recommended operating range is 250,000-450,000 tokens, differentiated by task type.** PR driving 200k-250k (2% verbatim dependence, zero materially degraded), research 250k-300k, QA and dogfooding 250k-350k, building 300k-450k, code understanding 300k-450k (slowest decay). 14% of steps require verbatim old context, concentrated in exact-string reproduction.
 - **Preserving a verbatim tail dominates widening the window.** The median compaction event reduces a 574,875-token window to a 4,382-token summary, preserving 0.8% of the raw material. Preserving 30k-60k verbatim tokens costs 25% less per unit of productive work than 600k with a bare digest. The largest determinant of cost is where the agent starts: fresh subagents begin near 30k, while the two incident subagents started at 523,544 and 304,404 tokens.
+
+## Entities mentioned
+
+- [[Entities/Concept/active-context|active context]] (Concept)
+- [[Entities/Concept/cumulative-cost|cumulative cost]] (Concept)
+- [[Entities/Concept/verbatim-tail|verbatim tail]] (Concept)
+- [[Entities/Concept/widening-the-window|widening the window]] (Concept)
+- [[Entities/Method/compaction|Compaction]] (Method)
+- [[Entities/Method/prompt-caching|prompt caching]] (Method)
+- [[Entities/Metric/operator-corrections|operator corrections]] (Metric)
+- [[Entities/Metric/r-2|R^2]] (Metric)
+- [[Entities/Paper/optimal-context-window-for-coding-agents-langwatch|Optimal Context Window for Coding Agents \| LangWatch]] (Paper)

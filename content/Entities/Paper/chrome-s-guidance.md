@@ -2,6 +2,8 @@
 title: "Chrome's guidance"
 ---
 
+Chrome's guidance is a paper that recommends expert-labeled data, a fresh holdout, and measuring human-human agreement first.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

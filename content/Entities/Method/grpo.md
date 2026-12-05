@@ -2,7 +2,7 @@
 title: "GRPO"
 ---
 
-GRPO is a reinforcement-learning training method used to optimize models, including resampling until hacking and memory-aware training with trajectory splitting and step-level credit masks.
+GRPO (Group Relative Policy Optimization) is a reinforcement-learning training method used to fine-tune models, including verifiers and memory-aware agents.
 
 **Type:** Method  
 **Mentioned in:** 4 notes

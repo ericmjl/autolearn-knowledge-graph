@@ -2,6 +2,8 @@
 title: "GroUSE"
 ---
 
+GroUSE is a public groundedness benchmark with 144 unit tests across seven failure modes.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

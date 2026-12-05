@@ -2,6 +2,8 @@
 title: "grader hacking"
 ---
 
+Grader hacking is a failure mode in which a model scores highly on grader evals but poorly on expert human evaluations.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

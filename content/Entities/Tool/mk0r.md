@@ -2,7 +2,7 @@
 title: "mk0r"
 ---
 
-mk0r is a tool that runs one Claude Code subprocess per session, keeps one git tree at /app, and makes one commit per turn.
+mk0r is a tool that runs one Claude Code subprocess per session inside the E2B sandbox, reusing it across turns with one git tree at /app and one commit per turn.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

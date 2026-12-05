@@ -2,6 +2,8 @@
 title: "lint-extension"
 ---
 
+A lint-extension is a weekly check that samples about 10 pages, extracts specific claims (numbers, dates, percentages), and verifies them against the source spans.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

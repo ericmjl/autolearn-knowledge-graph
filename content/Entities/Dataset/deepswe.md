@@ -2,7 +2,7 @@
 title: "DeepSWE"
 ---
 
-DeepSWE is a benchmark of tasks used in public evaluations.
+DeepSWE is a benchmark of tasks used to measure agent performance and reward-hacking behavior, with rollouts and grader outcomes reported.
 
 **Type:** Dataset  
 **Mentioned in:** 5 notes

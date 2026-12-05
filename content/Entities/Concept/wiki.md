@@ -2,7 +2,7 @@
 title: "Wiki"
 ---
 
-Wiki is a persistent, cross-referenced artifact that trades per-query RAG retrieval for compiled knowledge.
+A wiki is a persistent, cross-referenced artifact that trades per-query RAG retrieval for a compiled knowledge base, scoped to individual researchers and personal corpora.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

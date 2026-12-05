@@ -2,7 +2,7 @@
 title: "AutoGen"
 ---
 
-AutoGen is a production agent framework whose BufferedChatCompletionContext uses recency eviction and can drop a policy deterministically.
+AutoGen is a production agent framework whose BufferedChatCompletionContext uses recency eviction and whose conversation framing differs from LangGraph's explicit graph model.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

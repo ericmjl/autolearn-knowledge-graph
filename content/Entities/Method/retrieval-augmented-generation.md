@@ -5,12 +5,13 @@ title: "Retrieval-augmented generation"
 Retrieval-augmented generation is a technique where an LLM refers to a specified set of external documents before responding, supplementing static training data with domain-specific or updated content.
 
 **Type:** Method  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]] — "Retrieval-augmented generation works by having the LLM refer to a specified set of external documents before responding"
 - [[Evergreen Notes/interleaved-reasoning-and-acting-ground-steps-in-external-sources|Interleaved reasoning and acting ground steps in external sources]] — ""Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks" supplies"
+- [[Source Notes/notes-on-one-shot-dominance-knowledge-poisoning-attack-on-retrieval-augmented-generation-systems|Notes on: One Shot Dominance: Knowledge Poisoning Attack on Retrieval-Augmented Generation Systems]] — "The paper presents AuthChain, a single-document poisoning attack against Retrieval-Augmented Generation systems."
 
 ## Relations
 

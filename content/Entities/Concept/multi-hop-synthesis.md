@@ -2,6 +2,8 @@
 title: "multi-hop synthesis"
 ---
 
+Multi-hop synthesis is cross-document synthesis requiring more than ~5-10 documents' worth of content; quality degrades beyond that, with significant drops past 3-hop reasoning.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

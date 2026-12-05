@@ -2,6 +2,8 @@
 title: "parallel tool calls"
 ---
 
+Parallel tool calls are a technique where independent work, such as ten reads or ten searches, runs concurrently in one agent, with no handoff and no summary.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

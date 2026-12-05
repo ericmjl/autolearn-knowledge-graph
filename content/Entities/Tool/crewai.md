@@ -2,6 +2,8 @@
 title: "CrewAI"
 ---
 
+CrewAI is a framework; it is higher-level than LangGraph, which offers lower-level controllability.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

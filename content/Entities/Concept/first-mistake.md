@@ -2,6 +2,8 @@
 title: "first mistake"
 ---
 
+First mistake is the earliest error in a run; frontier judges locate it only in a minority of runs, even though the final step often looks correct.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

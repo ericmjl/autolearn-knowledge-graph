@@ -2,6 +2,8 @@
 title: "activation probes"
 ---
 
+Activation probes are a monitoring technique used by frontier labs to catch reward hacking; adjusting the firing threshold controls the tradeoff between catching more hacks and fewer false alarms.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

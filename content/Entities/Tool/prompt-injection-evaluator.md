@@ -2,6 +2,8 @@
 title: "Prompt Injection evaluator"
 ---
 
+A Prompt Injection evaluator is a tool that tests malicious inputs attempting to override system instructions, covering attack patterns such as emotional manipulation, prefix injection, refusal suppression, and mismatched generalization.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

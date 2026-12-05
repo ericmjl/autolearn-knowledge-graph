@@ -2,7 +2,7 @@
 title: "unit tests"
 ---
 
-Unit tests are fast, scoped checks in a layered eval stack that run on every change.
+Unit tests are fast, scoped checks that run on every change and form one layer of evals, though they are insufficient on their own for multi-agent swarms.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

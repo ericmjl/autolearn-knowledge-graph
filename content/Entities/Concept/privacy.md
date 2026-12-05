@@ -2,6 +2,8 @@
 title: "Privacy"
 ---
 
+Privacy is a concern that needs an audit, not just a metric, covering PII retrieval and context leakage as well as data retention violations.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "multi-agent workflows"
 ---
 
+Multi-agent workflows are multiple independent LLM-powered actors connected as a graph, with agents as nodes and edges managing control flow and shared graph state, so tools, prompts and fine-tuned LLMs can be grouped and evaluated separately.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

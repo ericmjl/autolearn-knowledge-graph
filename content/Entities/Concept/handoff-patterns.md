@@ -2,7 +2,7 @@
 title: "handoff patterns"
 ---
 
-Handoff patterns are the four patterns cataloged for agent handoff protocols: sequential, hierarchical routing, parallel delegation, and event-driven.
+Handoff patterns are the four ways control, context, and decision authority pass between agents in multi-agent systems: sequential, hierarchical routing, parallel delegation, and event-driven.
 
 **Type:** Concept  
 **Also called:** handoff  

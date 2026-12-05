@@ -2,6 +2,8 @@
 title: "claims_requiring_verification"
 ---
 
+claims_requiring_verification is a list added to every wiki page synthesized from authoritative docs.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

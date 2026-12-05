@@ -2,6 +2,8 @@
 title: "deterministic verification layer"
 ---
 
+A deterministic verification layer is a gate that every change must pass, which the judge cannot override.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

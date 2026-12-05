@@ -2,6 +2,8 @@
 title: "ingest"
 ---
 
+Ingest is the LLM Wiki workflow in which the LLM incrementally reads, extracts, and integrates sources into a persistent, interlinked markdown wiki.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

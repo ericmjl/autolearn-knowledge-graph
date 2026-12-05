@@ -2,7 +2,7 @@
 title: "probe"
 ---
 
-A probe is an activation-based method that reads residual-stream activations to flag proxy reward hacking or high-stakes LLM interactions, at low cost and before the model acts.
+A probe is a cheap white-box technique that reads residual-stream activations to detect behaviors such as proxy reward hacking or high-stakes LLM interactions before or alongside model outputs.
 
 **Type:** Method  
 **Also called:** probes  

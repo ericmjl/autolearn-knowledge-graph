@@ -2,8 +2,6 @@
 title: "LangChain"
 ---
 
-LangChain is an organization whose checklist walks from the simplest end-to-end baseline through trace-level evaluation, dataset construction, grader design, and production hardening.
-
 **Type:** Organization  
 **Mentioned in:** 2 notes
 

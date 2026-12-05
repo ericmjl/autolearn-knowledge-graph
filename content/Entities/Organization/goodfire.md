@@ -2,6 +2,8 @@
 title: "Goodfire"
 ---
 
+Goodfire is an organization whose research studies reward hacking in top open-source models and activation probes that read internal representations of cheating.
+
 **Type:** Organization  
 **Mentioned in:** 2 notes
 

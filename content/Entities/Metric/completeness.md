@@ -2,7 +2,7 @@
 title: "Completeness"
 ---
 
-Completeness is a metric that acts as the recall analog for what a response leaves out: it fails an agent for missing any required claim, while extra information passes.
+Completeness is a metric that measures whether a response incorporates all relevant context or required claims, failing the agent when any required claim is missing.
 
 **Type:** Metric  
 **Mentioned in:** 3 notes

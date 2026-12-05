@@ -2,6 +2,8 @@
 title: "Difference-of-means probes"
 ---
 
+Difference-of-means probes are a detection method that match or beat LLM chain-of-thought monitors for reward hacking and generalize beyond their training environments.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

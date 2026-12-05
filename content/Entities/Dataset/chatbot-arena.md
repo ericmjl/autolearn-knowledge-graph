@@ -2,7 +2,7 @@
 title: "Chatbot Arena"
 ---
 
-Chatbot Arena is a benchmark used to evaluate LLM judges and validate corrections and coverage; in a subset, GPT-4 almost never reached 80% agreement.
+Chatbot Arena is a dataset/benchmark used to test LLM judges and agreement with human raters.
 
 **Type:** Dataset  
 **Mentioned in:** 3 notes

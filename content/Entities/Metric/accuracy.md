@@ -5,7 +5,7 @@ title: "accuracy"
 Accuracy is a measure used to score how well a model, judge, or configuration performs, reported as a percentage.
 
 **Type:** Metric  
-**Mentioned in:** 23 notes
+**Mentioned in:** 24 notes
 
 ## Notes that mention it
 
@@ -32,6 +32,7 @@ Accuracy is a measure used to score how well a model, judge, or configuration pe
 - [[Source Notes/notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial|Notes on: How to align LLM judge with human labels: a hands-on tutorial]] — "Appending 'Always explain your reasoning' to the same prompt boosted performance to 98% accuracy with a single error across the dataset."
 - [[Source Notes/notes-on-llm-judge-model-frontier-small-or-decision-model-trueiq|Notes on: LLM Judge Model: Frontier, Small or Decision Model? \| TrueIQ]] — "accuracy reached 98.8% at $0.88 per 1,000 on the first test"
 - [[Source Notes/notes-on-meta-harness-end-to-end-optimization-of-model-harnesses|Notes on: Meta-Harness: End-to-End Optimization of Model Harnesses]] — "Meta-Harness matches OpenEvolve and TTT-Discover accuracy with 10x fewer evaluations"
+- [[Source Notes/notes-on-paper-page-trace-a-unified-rollout-budget-allocation-framework-for-efficient-agentic|Notes on: Paper page - TRACE: A Unified Rollout Budget Allocation Framework for Efficient Agentic Reinforcement Learning]] — "TRACE improves accuracy at equal sampling cost"
 
 ## Relations
 
@@ -49,5 +50,6 @@ Accuracy is a measure used to score how well a model, judge, or configuration pe
 - measures [[Entities/Tool/opus|Opus]] — "reaching 98.8% accuracy on an easy set at $0.88 per 1,000 profiles with Jev, versus 89.1% for Jev alone and 95.1% for Opus alone" ([[Evergreen Notes/escalation-thresholds-come-from-measured-error-rates-per-score-band|Escalation thresholds come from measured error rates per score band]])
 - measures [[Entities/Method/standard-rag|Standard RAG]] — "Under worst-case misconception injection, Standard RAG reaches only 15.0% accuracy." ([[Source Notes/notes-on-does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-knowledge|Notes on: Does RAG Know When Retrieval Is Wrong? Diagnosing Context Compliance under Knowledge Conflict]])
 - measures [[Entities/Method/static-unweighted-majority-voting|static unweighted majority voting]] — "Static unweighted majority voting already lifts accuracy 5-14 points" ([[Evergreen Notes/capability-dependent-judge-leniency-calls-for-calibrated-multi-judge-ensembles|Capability-dependent judge leniency calls for calibrated multi-judge ensembles]])
+- measures [[Entities/Method/trace|TRACE]] — "Across Mathematical Reasoning, Multi-Hop QA, and Function Calling, TRACE improves accuracy at equal sampling cost" ([[Source Notes/notes-on-paper-page-trace-a-unified-rollout-budget-allocation-framework-for-efficient-agentic|Notes on: Paper page - TRACE: A Unified Rollout Budget Allocation Framework for Efficient Agentic Reinforcement Learning]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

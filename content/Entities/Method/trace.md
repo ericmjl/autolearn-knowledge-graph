@@ -6,7 +6,7 @@ TRACE is a method that allocates budget across multi-turn agentic rollouts, mode
 
 **Type:** Method  
 **Also called:** traces  
-**Mentioned in:** 5 notes
+**Mentioned in:** 6 notes
 
 ## Notes that mention it
 
@@ -15,11 +15,17 @@ TRACE is a method that allocates budget across multi-turn agentic rollouts, mode
 - [[Evergreen Notes/harness-evolution-pays-off-only-with-a-dense-held-out-oracle|Harness evolution adapts on dense execution traces, gated by held-out oracles]] — "TTHE evolves a population of candidate harnesses on each unlabeled batch, with three proposer roles (conservative repair, exploratory, adversarial) and a judge that selects on traces plus proxies"
 - [[Source Notes/notes-on-agent-observability-patterns-for-production-ai-agents-mlflow|Notes on: Agent Observability Patterns for Production AI Agents \| MLflow]] — "with traces and metrics but no evaluation"
 - [[Source Notes/notes-on-benchmarking-reward-hack-detection-in-code-environments-via-contrastive-analysis|Notes on: Benchmarking Reward Hack Detection in Code Environments via Contrastive Analysis]] — "TRACE (Testing Reward Anomalies in Code Environments), an ICML 2026 benchmark from Deshpande, Kannappan, and Qian, introduces a 54-category taxonomy of reward exploits across 517 synthetically curated, human-verified trajectories for code-based RL."
+- [[Source Notes/notes-on-paper-page-trace-a-unified-rollout-budget-allocation-framework-for-efficient-agentic|Notes on: Paper page - TRACE: A Unified Rollout Budget Allocation Framework for Efficient Agentic Reinforcement Learning]] — "TRACE targets multi-turn agentic reinforcement learning"
 
 ## Relations
 
+- evaluated on [[Entities/Dataset/function-calling|Function Calling]] — "Across Mathematical Reasoning, Multi-Hop QA, and Function Calling, TRACE improves accuracy at equal sampling cost" ([[Source Notes/notes-on-paper-page-trace-a-unified-rollout-budget-allocation-framework-for-efficient-agentic|Notes on: Paper page - TRACE: A Unified Rollout Budget Allocation Framework for Efficient Agentic Reinforcement Learning]])
+- evaluated on [[Entities/Dataset/mathematical-reasoning|Mathematical Reasoning]] — "Across Mathematical Reasoning, Multi-Hop QA, and Function Calling, TRACE improves accuracy at equal sampling cost" ([[Source Notes/notes-on-paper-page-trace-a-unified-rollout-budget-allocation-framework-for-efficient-agentic|Notes on: Paper page - TRACE: A Unified Rollout Budget Allocation Framework for Efficient Agentic Reinforcement Learning]])
 - evaluated on [[Entities/Dataset/multi-hop-qa|Multi-Hop QA]] — "TRACE reports +2.8 points on Qwen3-14B Multi-Hop QA" ([[Evergreen Notes/adaptive-width-and-depth-hold-in-multi-turn-agentic-loops|Adaptive width and depth hold in multi-turn agentic loops]])
+- evaluated on [[Entities/Dataset/multi-hop-qa|Multi-Hop QA]] — "Across Mathematical Reasoning, Multi-Hop QA, and Function Calling, TRACE improves accuracy at equal sampling cost" ([[Source Notes/notes-on-paper-page-trace-a-unified-rollout-budget-allocation-framework-for-efficient-agentic|Notes on: Paper page - TRACE: A Unified Rollout Budget Allocation Framework for Efficient Agentic Reinforcement Learning]])
 - improves on [[Entities/Method/ab-mcts|AB-MCTS]] — "TRACE adds a prefix-level refinement that AB-MCTS does not have" ([[Evergreen Notes/adaptive-width-and-depth-hold-in-multi-turn-agentic-loops|Adaptive width and depth hold in multi-turn agentic loops]])
+- improves on [[Entities/Method/competitive-baselines|competitive baselines]] — "TRACE improves accuracy at equal sampling cost, e.g. +2.8 points on Qwen3-14B Multi-Hop QA over competitive baselines" ([[Source Notes/notes-on-paper-page-trace-a-unified-rollout-budget-allocation-framework-for-efficient-agentic|Notes on: Paper page - TRACE: A Unified Rollout Budget Allocation Framework for Efficient Agentic Reinforcement Learning]])
+- measured by [[Entities/Metric/accuracy|accuracy]] — "Across Mathematical Reasoning, Multi-Hop QA, and Function Calling, TRACE improves accuracy at equal sampling cost" ([[Source Notes/notes-on-paper-page-trace-a-unified-rollout-budget-allocation-framework-for-efficient-agentic|Notes on: Paper page - TRACE: A Unified Rollout Budget Allocation Framework for Efficient Agentic Reinforcement Learning]])
 - part of [[Entities/Concept/four-telemetry-streams|four telemetry streams]] — "collect four telemetry streams (traces, metrics, logs, evaluations) rather than one" ([[Source Notes/notes-on-agent-observability-patterns-for-production-ai-agents-mlflow|Notes on: Agent Observability Patterns for Production AI Agents \| MLflow]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

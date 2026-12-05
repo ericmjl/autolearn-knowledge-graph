@@ -5,7 +5,7 @@ title: "Codex"
 Codex is a coding-agent harness that abstracts across behavioral history, evaluated on benchmarks such as Terminal-Bench-2 and Harness-Bench.
 
 **Type:** Tool  
-**Mentioned in:** 6 notes
+**Mentioned in:** 7 notes
 
 ## Notes that mention it
 
@@ -15,10 +15,12 @@ Codex is a coding-agent harness that abstracts across behavioral history, evalua
 - [[Source Notes/notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents|Notes on: Compaction Laundering: Provenance Destruction in Context-Compacting Coding Agents]] — "four role-typed harnesses (Codex, Gemini CLI, Qwen Code, Continue)"
 - [[Source Notes/notes-on-from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents|Notes on: From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents]] — "Codex abstracts across behavioral history"
 - [[Source Notes/notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows|Notes on: Harness-Bench: Evaluating Agent Harnesses across Models and Realistic Workflows]] — "OpenCode exceeds Codex by 13.5 points in full-credit attainment with GLM-5.3."
+- [[Source Notes/notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed|Notes on: OpenAI’s August fix for theft of reasoning traces was quickly bypassed]] — "agentic tools like Codex let users switch models mid-session"
 
 ## Relations
 
 - contrasts with [[Entities/Tool/claude-code|Claude Code]] — "Codex abstracts across behavioral history (heterogeneous wget invocations collapse into a tool-wide "wget" rule while an isolated download keeps a rigid boundary); Claude Code abstracts over static command syntax" ([[Source Notes/notes-on-from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents|Notes on: From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents]])
+- depends on [[Entities/Method/compaction|Compaction]] — "Compaction's portability across models exists so agentic tools like Codex let users switch models mid-session" ([[Source Notes/notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed|Notes on: OpenAI’s August fix for theft of reasoning traces was quickly bypassed]])
 - contrasts with [[Entities/Tool/claude-code|Claude Code]] — "Harness behavior diverged after deletion: Claude Code and Antigravity recreated the file, and Codex kept working with no record of later activity." ([[Evergreen Notes/audit-records-must-live-outside-the-agent-s-boundary|Audit records must live outside the agent's boundary]])
 - contrasts with [[Entities/Metric/pi|pi]] — "Across five flattening harnesses (pi, opencode, Cline, Aider, OpenHands) the forged approval launders 87-100% of the time up to a ~908,000-token window, while four role-typed harnesses (Codex, Gemini CLI, Qwen Code, Continue) launder 0%." ([[Source Notes/notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents|Notes on: Compaction Laundering: Provenance Destruction in Context-Compacting Coding Agents]])
 - improved on by [[Entities/Tool/opencode|OpenCode]] — "OpenCode exceeds Codex by 13.5 points in full-credit attainment with GLM-5.3." ([[Source Notes/notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows|Notes on: Harness-Bench: Evaluating Agent Harnesses across Models and Realistic Workflows]])

@@ -5,12 +5,13 @@ title: "non-regression gate"
 A gate that keeps a harness inside a trust region on the training split and floors the shipped harness at the seed after non-improving rounds, distinct from the delayed safety gate.
 
 **Type:** Concept  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/delayed-safety-regression-not-the-one-shot-win-gates-promotion-of-harness-edits|Delayed safety regression, not the one-shot win, gates promotion of harness edits]] — "the non-regression gate and the delayed safety gate are different layers"
 - [[Evergreen Notes/non-regression-gating-lives-on-the-evolution-split-not-the-held-out-oracle|Non-regression gating lives on the evolution split, not the held-out oracle]] — "the non-regression gate is a compensation-layer regulator, not a fidelity judge."
+- [[Source Notes/notes-on-one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models|Notes on: One Recipe, Many Harnesses: What Self-Evolution Encodes Across Languages and Models]] — "The non-regression gate runs on the evolution split, never on the held-out set."
 
 ## Relations
 

@@ -2,6 +2,8 @@
 title: "governed metadata catalog"
 ---
 
+A governed metadata catalog is the enterprise answer for connecting LLMs to curated context, connected via MCP or API, with freshness propagated automatically as pipelines run.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

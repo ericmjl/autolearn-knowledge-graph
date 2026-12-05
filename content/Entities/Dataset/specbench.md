@@ -2,7 +2,7 @@
 title: "SpecBench"
 ---
 
-SpecBench is a benchmark in which frontier agents are tested on visible tests and held-out tests that exercise the same features together.
+SpecBench is a benchmark of frontier-agent tasks with visible and held-out tests, where agents can pass visible tests while failing held-out tests that exercise the same features together.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

@@ -2,7 +2,7 @@
 title: "separability"
 ---
 
-Separability is a reported measure used alongside chance-corrected agreement instead of a single average score.
+Separability is a metric reported alongside chance-corrected agreement rather than a single average score; a judge can preserve rough ranking order while failing on separability.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

@@ -2,6 +2,8 @@
 title: "acceptance checks"
 ---
 
+Acceptance checks are one of five deterministic guardrails in PROCTOR, outranking the Teacher.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

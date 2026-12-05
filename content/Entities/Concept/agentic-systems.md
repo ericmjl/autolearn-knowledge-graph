@@ -2,7 +2,7 @@
 title: "agentic systems"
 ---
 
-Agentic systems are systems where retries re-process the full conversation context, so resilience depends on layered retry budgets, structured error classification, and observability signals.
+Agentic systems are LLM-based systems that extend beyond basic text generation through agentic patterns such as prompt chaining, Reflexion, DEPS, and Monte Carlo tree search; retries re-process the full conversation context.
 
 **Type:** Concept  
 **Also called:** agentic patterns  

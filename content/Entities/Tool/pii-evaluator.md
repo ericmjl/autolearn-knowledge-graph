@@ -2,6 +2,8 @@
 title: "PII evaluator"
 ---
 
+A PII evaluator is a tool that catches PII retrieval and context leakage.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

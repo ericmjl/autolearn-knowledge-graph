@@ -2,6 +2,8 @@
 title: "prompted LLM judges"
 ---
 
+Prompted LLM judges are prompt-based LLM judges used as the baseline that fine-tuned judges can beat by 5-10% in-domain.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

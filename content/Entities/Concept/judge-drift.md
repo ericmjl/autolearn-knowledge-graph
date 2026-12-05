@@ -2,7 +2,7 @@
 title: "judge drift"
 ---
 
-Judge drift is the gradual shift in an LLM judge's scoring behavior after provider model updates or prompt changes, so scores can move while human agreement quietly decouples.
+Judge drift is the tendency of an LLM judge to change scoring behavior after provider updates or prompt changes, so scores move without real improvement; it is directional rather than zero-mean noise.
 
 **Type:** Concept  
 **Mentioned in:** 5 notes

@@ -5,11 +5,12 @@ title: "falsifiable contract"
 A falsifiable contract is a record of an edit that is scored checkpoint-level on a 20-instance evolution split.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/non-regression-gating-lives-on-the-evolution-split-not-the-held-out-oracle|Non-regression gating lives on the evolution split, not the held-out oracle]] — "records every edit as a falsifiable contract, scored checkpoint-level on a 20-instance evolution split"
+- [[Source Notes/notes-on-one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models|Notes on: One Recipe, Many Harnesses: What Self-Evolution Encodes Across Languages and Models]] — "recording it as a falsifiable contract"
 
 ## Relations
 

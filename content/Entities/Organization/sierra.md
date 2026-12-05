@@ -2,6 +2,8 @@
 title: "Sierra"
 ---
 
+Sierra is an organization whose tau-bench evaluates agents on dynamic, multi-exchange tasks with LLM-simulated users and programmatic APIs.
+
 **Type:** Organization  
 **Mentioned in:** 2 notes
 

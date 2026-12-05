@@ -2,6 +2,8 @@
 title: "knowledge graphs"
 ---
 
+Knowledge graphs are systems that fail through entity decay.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

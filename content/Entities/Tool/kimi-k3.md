@@ -2,8 +2,6 @@
 title: "Kimi K3"
 ---
 
-Kimi K3 is a model evaluated on DeepSWE and ImpossibleBench, where probes catch reward hacks the LLM monitor misses.
-
 **Type:** Tool  
 **Mentioned in:** 3 notes
 

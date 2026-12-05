@@ -2,7 +2,7 @@
 title: "escalation rate"
 ---
 
-Escalation rate is a monitored metric for how much traffic is escalated; it is tracked as a budget line and re-tuned as models or traffic change.
+Escalation rate is the fraction of cases sent to a more expensive model, monitored as a budget and as the number that decides whether routing pays.
 
 **Type:** Metric  
 **Mentioned in:** 4 notes

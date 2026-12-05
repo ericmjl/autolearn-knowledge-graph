@@ -2,7 +2,7 @@
 title: "gold set"
 ---
 
-The gold set is a dataset that is rebuilt from the trailing 30 days of production when all three drift signals are over threshold.
+A gold set is a hand-labeled set of traces used to anchor drift detection and calibration for judges, refreshed from production traces to stay representative of the current workload.
 
 **Type:** Dataset  
 **Also called:** gold-set  

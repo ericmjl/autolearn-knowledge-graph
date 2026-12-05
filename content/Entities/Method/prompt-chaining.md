@@ -2,6 +2,8 @@
 title: "prompt chaining"
 ---
 
+Prompt chaining is a method that decomposes complex problems into steps, feeding each step's output into the next.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

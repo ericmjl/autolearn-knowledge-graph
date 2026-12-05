@@ -2,7 +2,7 @@
 title: "GPT-5.5"
 ---
 
-GPT-5.5 is a model used in cybersecurity audits, harness-evolution, context-management, and judge-comparison studies.
+GPT-5.5 is a frontier model used in agentic evaluations, where it rarely invokes context management and makes near-zero calls to manage_context and query_memory.
 
 **Type:** Tool  
 **Mentioned in:** 5 notes

@@ -2,7 +2,7 @@
 title: "Spearman"
 ---
 
-Spearman is a metric used in a reproducibility gate, with a minimum Spearman of 0.990383.
+Spearman is a rank correlation used to compare orderings, answering whether two judges order traces the same way and serving as a reproducibility gate threshold.
 
 **Type:** Metric  
 **Mentioned in:** 3 notes

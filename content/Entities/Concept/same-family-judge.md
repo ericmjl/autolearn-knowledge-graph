@@ -2,6 +2,8 @@
 title: "Same-family judge"
 ---
 
+A same-family judge is a judge from the same model family as the generator; it over-rewards that family's outputs and is treated as untrustworthy even when it clears discriminability.
+
 **Type:** Concept  
 **Also called:** same-family judges  
 **Mentioned in:** 2 notes

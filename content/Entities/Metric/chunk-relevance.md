@@ -2,7 +2,7 @@
 title: "Chunk Relevance"
 ---
 
-Chunk Relevance is a metric used to separate retrieval problems from generation problems.
+Chunk Relevance is a metric that tells which retrieved chunks actually contained useful information, separating retrieval problems from generation problems.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

@@ -2,6 +2,8 @@
 title: "external verification"
 ---
 
+External verification is a condition for positive returns in multi-agent systems, alongside partitioned evidence and error diversity.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

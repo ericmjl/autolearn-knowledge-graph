@@ -2,6 +2,8 @@
 title: "high-quality-standard settings"
 ---
 
+High-quality-standard settings are settings with very high quality standards, or with many implicit requirements such as documentation, testing coverage, or linting/formatting that take humans substantial time to learn.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

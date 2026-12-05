@@ -2,6 +2,8 @@
 title: "eval suite"
 ---
 
+Eval suite is the set of measurements used to judge whether a setup, such as model delegation, pays off; it is harder than infrastructure because knowing what to measure is not commodity.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

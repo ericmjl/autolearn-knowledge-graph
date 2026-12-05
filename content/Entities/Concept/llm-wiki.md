@@ -2,7 +2,7 @@
 title: "LLM Wiki"
 ---
 
-LLM Wiki is a wiki approach that wins for active accumulation over weeks or months, recurring queries on the same base, cross-document synthesis, contradiction detection over time, and human-selected ingestion.
+LLM Wiki is a pattern for building personal knowledge bases in which an LLM incrementally reads, extracts, and integrates sources into a persistent, interlinked markdown wiki that is compiled once and kept current, rather than retrieving raw documents at query time.
 
 **Type:** Concept  
 **Also called:** LLM Wiki pattern  

@@ -2,6 +2,8 @@
 title: "246 real issues"
 ---
 
+246 real issues are the issues assigned randomly to allow or disallow AI in METR's randomized controlled trial of 16 experienced open-source developers.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

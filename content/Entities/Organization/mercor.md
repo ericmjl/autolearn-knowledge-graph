@@ -2,6 +2,8 @@
 title: "Mercor"
 ---
 
+Mercor is an organization that frames model routing as a cost-quality optimization problem, aiming for the least expensive model that still delivers required performance.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

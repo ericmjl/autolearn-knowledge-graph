@@ -6,7 +6,7 @@ An LLM is a large language model used to score retrieval results, ground respons
 
 **Type:** Tool  
 **Also called:** LLM agents  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -14,9 +14,10 @@ An LLM is a large language model used to score retrieval results, ground respons
 - [[Evergreen Notes/grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]] — "Retrieval-augmented generation works by having the LLM refer to a specified set of external documents before responding"
 - [[Source Notes/notes-on-agentic-verification|Notes on: Agentic Verification]] — "Addy Osmani argues that the bottleneck for LLM agents has moved from writing code to verifying it."
 - [[Source Notes/notes-on-dat-dynamic-alpha-tuning-for-hybrid-retrieval-in-retrieval-augmented-generation|Notes on: DAT: Dynamic Alpha Tuning for Hybrid Retrieval in Retrieval-Augmented Generation]] — "DAT leverages a large language model (LLM) to evaluate the effectiveness of the top-1 results from both retrieval methods, assigning an effectiveness score to each."
+- [[Source Notes/notes-on-multi-agent-system-wikipedia|Notes on: Multi-agent system (Wikipedia)]] — "With LLM agents, interaction shifts to unstructured natural-language exchange"
 
 ## Relations
 
-No verified relations yet.
+- contrasts with [[Entities/Method/contract-net-protocol|Contract Net Protocol]] — "Contract Net Protocol that traditionally rely on deterministic, predefined protocols. With LLM agents, interaction shifts to unstructured natural-language exchange" ([[Source Notes/notes-on-multi-agent-system-wikipedia|Notes on: Multi-agent system (Wikipedia)]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

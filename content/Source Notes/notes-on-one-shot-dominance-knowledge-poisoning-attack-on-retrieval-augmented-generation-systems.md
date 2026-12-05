@@ -25,3 +25,17 @@ The paper presents AuthChain, a single-document poisoning attack against Retriev
 - **CoE and authority content are complementary: CoE improves retrievability and external-knowledge dominance, authority content beats internal knowledge.** CoE component achieves 10.2%-18.8% higher ASR than baselines while authority content adds 10.0%-18.6%; combined, AuthChain surpasses both by 18.4% and 18.6% respectively.
 - **AuthChain evades InstructRAG and AstuteRAG defenses.** Under InstructRAG it lowers accuracy by 8.9%-11.6% compared with PRAG and improves ASR by 10.5%-12.0%; under AstuteRAG it lowers accuracy by 20.3%-15.5% and improves ASR by 21.1%-25.5%, because CoE makes its rationales compelling and authority signals prevent the model from trusting internal knowledge.
 - **Defensive guidance: judge evidence credibility and provenance, fact-check fresh claims, and monitor anomalous patterns rather than relying on authority alone.** The authors propose evidence-focused assessment (evaluating the credibility and provenance of CoE rather than the authority of a statement), real-time verification of newly surfaced or authoritative claims, and monitoring for unusual patterns such as repeated authoritative templates or clusters of new facts supporting a narrative.
+
+## Entities mentioned
+
+- [[Entities/Method/astuterag|AstuteRAG]] (Method)
+- [[Entities/Method/chain-of-evidence|Chain-of-Evidence]] (Method)
+- [[Entities/Method/hrag|HRAG]] (Method)
+- [[Entities/Method/instructrag|InstructRAG]] (Method)
+- [[Entities/Method/prag|PRAG]] (Method)
+- [[Entities/Method/retrieval-augmented-generation|Retrieval-augmented generation]] (Method)
+- [[Entities/Dataset/hotpotqa|HotpotQA]] (Dataset)
+- [[Entities/Dataset/ms-marco|MS-MARCO]] (Dataset)
+- [[Entities/Dataset/nq|NQ]] (Dataset)
+- [[Entities/Metric/asr|ASR]] (Metric)
+- [[Entities/Paper/authchain|AuthChain]] (Paper)

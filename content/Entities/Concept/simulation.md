@@ -1,0 +1,17 @@
+---
+title: "simulation"
+---
+
+**Type:** Concept  
+**Mentioned in:** 1 note
+
+## Notes that mention it
+
+- [[Source Notes/notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they|Notes on: Multi-Agent Simulation: How to Test Complex Agentic Workflows in a Sandbox Before They Touch Production]] — "It contrasts evaluation (a snapshot against a reference) with simulation (the film of behavior over time)"
+
+## Relations
+
+- contrasts with [[Entities/Concept/evaluation|evaluation]] — "Evaluation is a snapshot; simulation is the film." ([[Source Notes/notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they|Notes on: Multi-Agent Simulation: How to Test Complex Agentic Workflows in a Sandbox Before They Touch Production]])
+- has part [[Entities/Concept/sandbox|sandbox]] — "It defines multi-agent simulation as four bolted-together parts, a scenario, a sandbox, the swarm running end-to-end, and a measurement layer" ([[Source Notes/notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they|Notes on: Multi-Agent Simulation: How to Test Complex Agentic Workflows in a Sandbox Before They Touch Production]])
+
+Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

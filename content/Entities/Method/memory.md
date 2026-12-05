@@ -2,7 +2,7 @@
 title: "Memory"
 ---
 
-Memory is a structured note-taking primitive that writes into persistent storage that survives across sessions; it saved a follow-up session four file reads (172,623 peak vs 333,977 without).
+Memory is a technique for structured note-taking into persistent storage that survives across sessions, helping carry context between sessions.
 
 **Type:** Method  
 **Also called:** memory systems  

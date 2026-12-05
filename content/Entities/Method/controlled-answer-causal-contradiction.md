@@ -2,6 +2,8 @@
 title: "controlled answer-causal contradiction"
 ---
 
+A controlled answer-causal contradiction is a perturbation added to a calibration set that contradicts the answer while retaining the original evidence.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

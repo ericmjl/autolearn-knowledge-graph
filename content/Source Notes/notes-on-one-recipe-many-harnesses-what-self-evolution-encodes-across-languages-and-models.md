@@ -24,3 +24,29 @@ The authors hold a harness self-evolution recipe fixed across eight programming 
 - **The portable core is real but incomplete.** Transplanting a natively evolved harness onto a foreign language helps in 18 of 20 ordered pairs but falls short in 14 of 20; distilling the shared core into a language-agnostic harness recovers only 48-68% of native gains on Java (0.68), C++ (0.65), and TypeScript (0.48), while generic targets like Go (1.08) and JavaScript (1.13) are indistinguishable from native.
 - **The non-regression gate runs on the evolution split, never on the held-out set.** Edits are scored checkpoint-level on the 20-instance evolution split with a 0.12 tolerance band kept without counting against patience; the loop reverts to the incumbent only after 2 non-improving rounds or a 0.25 catastrophic drop, and the shipped harness is the best-scoring checkpoint floored at the seed, so held-out gain is lower-bounded by zero by construction.
 - **The held-out split is never used to propose, score, or select an edit.** The disjoint held-out split (50 instances per language) is reserved for final evaluation on the promoted checkpoint and never proposes, scores, or selects an edit; combining this with checkpoint-level validation is what makes the held-out gain a post-hoc audit rather than the gating signal.
+
+## Entities mentioned
+
+- [[Entities/Concept/defect-mass-mechanism|defect-mass mechanism]] (Concept)
+- [[Entities/Concept/discipline-level-playbook|discipline-level playbook]] (Concept)
+- [[Entities/Concept/ecosystem-machinery|ecosystem machinery]] (Concept)
+- [[Entities/Concept/ecosystem-margin|ecosystem margin]] (Concept)
+- [[Entities/Concept/evolution-split|evolution split]] (Concept)
+- [[Entities/Concept/falsifiable-contract|falsifiable contract]] (Concept)
+- [[Entities/Concept/final-evaluation|final evaluation]] (Concept)
+- [[Entities/Concept/held-out-split|held-out split]] (Concept)
+- [[Entities/Concept/minimal-seed|minimal seed]] (Concept)
+- [[Entities/Concept/native-ceiling|native ceiling]] (Concept)
+- [[Entities/Concept/non-regression-gate|non-regression gate]] (Concept)
+- [[Entities/Concept/portable-core|portable core]] (Concept)
+- [[Entities/Concept/self-evolving-harnesses|self-evolving harnesses]] (Concept)
+- [[Entities/Concept/typed-failure-signal|typed failure signal]] (Concept)
+- [[Entities/Method/harness-self-evolution-recipe|harness self-evolution recipe]] (Method)
+- [[Entities/Method/native-re-evolution|native re-evolution]] (Method)
+- [[Entities/Method/triage|TRIAGE]] (Method)
+- [[Entities/Tool/gpt-5-mini|GPT-5-mini]] (Tool)
+- [[Entities/Tool/mini-swe-agent|mini-SWE-agent]] (Tool)
+- [[Entities/Metric/0.12-tolerance-band|0.12 tolerance band]] (Metric)
+- [[Entities/Metric/held-out-solve-rates|held-out solve rates]] (Metric)
+- [[Entities/Metric/jaccard-overlap|Jaccard overlap]] (Metric)
+- [[Entities/Paper/one-recipe-many-harnesses|One Recipe, Many Harnesses]] (Paper)

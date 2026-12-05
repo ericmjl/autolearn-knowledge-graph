@@ -2,7 +2,7 @@
 title: "Mistral-7B"
 ---
 
-Mistral-7B is a model used in multi-agent debate and RAG hallucination evaluations; it reached 76.7% ambiguity detection.
+Mistral-7B is a small language model used in ambiguity detection, token-level hallucination detection, and cascaded selective evaluation.
 
 **Type:** Tool  
 **Mentioned in:** 4 notes

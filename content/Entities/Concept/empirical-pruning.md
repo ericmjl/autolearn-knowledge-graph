@@ -2,6 +2,8 @@
 title: "empirical pruning"
 ---
 
+Empirical pruning is a step that attributes contribution per agent, then collapses the system to the smallest number that meets the quality bar.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

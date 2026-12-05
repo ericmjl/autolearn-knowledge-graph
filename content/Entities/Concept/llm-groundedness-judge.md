@@ -2,6 +2,8 @@
 title: "LLM groundedness judge"
 ---
 
+An LLM groundedness judge is a release instrument for checking whether answers are supported, contradicted, insufficient or answerable-but-abstained, with per-class error bounds and calibration rather than one average score.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

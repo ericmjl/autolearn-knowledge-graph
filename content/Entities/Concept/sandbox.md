@@ -2,7 +2,7 @@
 title: "sandbox"
 ---
 
-A sandbox is a containment boundary for agents that bounds the blast radius; it is used to run unattended agents in containers, VMs or OS sandboxes with restricted egress and no access to sensitive files or credentials.
+A sandbox is an isolated environment for running agents that bounds the blast radius and provides isolation, determinism, resource caps, observability and repeatability.
 
 **Type:** Concept  
 **Mentioned in:** 4 notes
@@ -16,6 +16,7 @@ A sandbox is a containment boundary for agents that bounds the blast radius; it 
 
 ## Relations
 
+- part of [[Entities/Concept/simulation|simulation]] — "It defines multi-agent simulation as four bolted-together parts, a scenario, a sandbox, the swarm running end-to-end, and a measurement layer" ([[Source Notes/notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they|Notes on: Multi-Agent Simulation: How to Test Complex Agentic Workflows in a Sandbox Before They Touch Production]])
 - contrasts with [[Entities/Concept/allowlist|allowlist]] — "the sandbox bounds the blast radius, but the egress allowlist is the only layer that can make an exfiltration path impossible rather than unlikely." ([[Evergreen Notes/egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials|Egress allowlists must be read, justified, and paired with per-agent credentials]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

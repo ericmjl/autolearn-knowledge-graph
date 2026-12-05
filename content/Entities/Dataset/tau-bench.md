@@ -2,7 +2,7 @@
 title: "tau-bench"
 ---
 
-tau-bench is a benchmark whose pass^k measure is the probability that an agent succeeds at the same task on all k attempts rather than at least one.
+tau-bench is a benchmark where an LLM plays a realistic customer across turns with real tool calls and a changing database; it measures pass^k, the probability that an agent succeeds on all k attempts, and reports consistency across many runs.
 
 **Type:** Dataset  
 **Mentioned in:** 3 notes

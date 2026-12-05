@@ -2,7 +2,7 @@
 title: "Krippendorff's alpha"
 ---
 
-Krippendorff's alpha is a measure of agreement used to score how well answers graded by one judge family agree with a juror from another.
+Krippendorff's alpha is a metric for agreement between judges or raters, used to score how well they agree; it can misbehave in skewed score distributions.
 
 **Type:** Metric  
 **Mentioned in:** 3 notes

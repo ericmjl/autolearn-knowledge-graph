@@ -24,3 +24,18 @@ A plain-English walkthrough of the Agent Drift paper by Abhishek Rath. It define
 - **Short-horizon success misses drift.** The paper's core observation is that short-horizon evaluation tells you almost nothing about long-horizon stability. Systems that pass a five-minute demo can look crisp on day one and visibly degraded by day four.
 - **ASI dimensions will not weigh the same everywhere.** The Agent Stability Index defines twelve sensible dimensions, but which ones matter most, and how to weight them, will vary by system and use case. Treat it as a starting scaffold to adapt, not a universal score.
 - **Drift is a longitudinal reliability property.** The article argues that reliability is a longitudinal metric, not a launch-day one. Evaluation that stops at single-turn or single-session performance is measuring the wrong thing.
+
+## Entities mentioned
+
+- [[Entities/Concept/behavior-drift|behavior drift]] (Concept)
+- [[Entities/Concept/coordination-drift|Coordination drift]] (Concept)
+- [[Entities/Concept/drift|drift]] (Concept)
+- [[Entities/Concept/long-horizon-stability|long-horizon stability]] (Concept)
+- [[Entities/Concept/semantic-drift|semantic drift]] (Concept)
+- [[Entities/Concept/short-horizon-evaluation|short-horizon evaluation]] (Concept)
+- [[Entities/Method/adaptive-behavioral-anchoring|adaptive behavioral anchoring]] (Method)
+- [[Entities/Method/drift-aware-routing|drift-aware routing]] (Method)
+- [[Entities/Method/episodic-memory-consolidation|episodic memory consolidation]] (Method)
+- [[Entities/Metric/agent-stability-index|Agent Stability Index]] (Metric)
+- [[Entities/Paper/agent-drift-paper|Agent Drift paper]] (Paper)
+- [[Entities/Person/abhishek-rath|Abhishek Rath]] (Person)

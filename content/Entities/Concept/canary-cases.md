@@ -2,7 +2,7 @@
 title: "canary cases"
 ---
 
-Canary cases are deterministic checks engineered so that a perfect score is itself evidence of cheating.
+Canary cases are deterministic guardrails engineered so that a perfect score is itself evidence of cheating.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

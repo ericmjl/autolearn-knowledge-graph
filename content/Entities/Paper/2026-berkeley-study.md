@@ -2,6 +2,8 @@
 title: "2026 Berkeley study"
 ---
 
+A 2026 Berkeley study is a paper describing a consistency-bias paradox: test-retest reliability above 0.95 can coexist with position bias above 0.10.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

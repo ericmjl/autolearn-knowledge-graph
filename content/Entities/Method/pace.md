@@ -2,6 +2,8 @@
 title: "PACE"
 ---
 
+PACE is the Parity-Aware Compute Evaluation protocol that records thinking tokens, total tokens, monetary cost, execution latency, sample count, and tool scaffolding, each in one of four verification states.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Benchmarks"
 ---
 
+Benchmarks are standardized evaluations used alongside surveys, RCTs, and broad-deployment data; they overestimate capabilities and are external-validity-limited.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

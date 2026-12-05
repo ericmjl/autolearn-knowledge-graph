@@ -2,7 +2,7 @@
 title: "Model routing"
 ---
 
-Model routing is a per-request classifier that sends easy calls to a cheap model and escalates hard ones; it pays off only when the price gap between cheap and frontier models covers the classification cost and the escalation rate stays low and measurable.
+Model routing is a technique that sends easy requests to a cheap model and escalates hard ones, aiming for the least expensive model that still delivers required performance.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

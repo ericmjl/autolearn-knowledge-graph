@@ -2,7 +2,7 @@
 title: "chance-corrected agreement"
 ---
 
-Chance-corrected agreement is a metric for judge agreement that can overstate reliability by 33 to 41 percentage points.
+Chance-corrected agreement is a metric for judge and rater reliability, reported beside headline agreement instead of raw accuracy.
 
 **Type:** Metric  
 **Mentioned in:** 4 notes

@@ -2,7 +2,7 @@
 title: "Index.md"
 ---
 
-Index.md is a single index file kept as a human-readable catalog for an LLM wiki, working up to one or two hundred pages before it can no longer be read in one pass.
+Index.md is a content-oriented catalog of wiki pages with one-line summaries that an LLM reads first and drills in from; it works at moderate scale and is kept as a human-readable catalog beyond that.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

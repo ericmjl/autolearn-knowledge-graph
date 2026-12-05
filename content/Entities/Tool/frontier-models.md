@@ -2,7 +2,7 @@
 title: "frontier models"
 ---
 
-Frontier models are the models used for judging that purpose-built Eval-G1 models replace.
+Frontier models are expensive models used as the main agent or orchestrator in agentic systems, with cheaper models handling subtasks.
 
 **Type:** Tool  
 **Also called:** frontier model  

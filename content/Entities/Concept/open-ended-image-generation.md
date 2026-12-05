@@ -2,7 +2,7 @@
 title: "Open-ended image generation"
 ---
 
-Open-ended image generation is a task where another iteration is a new sample with global feedback, not a local repair.
+Open-ended image generation is a task where another iteration is a new sample with global feedback rather than a local repair, and where specific decisions cannot be repaired or closeness to intent verified.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

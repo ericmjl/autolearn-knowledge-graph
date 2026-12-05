@@ -2,6 +2,8 @@
 title: "human-labeled examples"
 ---
 
+Human-labeled examples are examples used to calibrate or validate an LLM judge, with validation typically against 50-100 examples.
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

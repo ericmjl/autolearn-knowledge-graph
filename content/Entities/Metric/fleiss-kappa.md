@@ -2,6 +2,8 @@
 title: "Fleiss' kappa"
 ---
 
+Fleiss' kappa is a kappa measure for three or more raters, used to judge agreement and trigger rubric iteration when it falls below about 0.61.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "LLM-as-a-judge evaluations"
 ---
 
+LLM-as-a-judge evaluations are evaluations in which an LLM judges responses; they are reported with a statistical framework because the naive fraction-correct metric is biased, and they carry systematic biases such as position, verbosity, self-enhancement, calibration and sycophancy.
+
 **Type:** Concept  
 **Also called:** LLM-as-judge evaluation  
 **Mentioned in:** 2 notes
