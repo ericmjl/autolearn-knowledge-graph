@@ -13,7 +13,7 @@ dependencies = [
     "sentence-transformers",
     "einops",
     # rerankers ColBERT breaks on transformers 5.x (all_tied_weights_keys)
-    "transformers<5",
+    "transformers<6",
     "torch",
 ]
 
