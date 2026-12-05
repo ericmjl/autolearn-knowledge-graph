@@ -6,7 +6,7 @@ TRACE is a method for multi-turn agentic loops that models each thought-action-o
 
 **Type:** Method  
 **Also called:** traces  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -14,6 +14,7 @@ TRACE is a method for multi-turn agentic loops that models each thought-action-o
 - [[Evergreen Notes/agent-observability-is-a-lifecycle-not-a-dashboard|Agent observability is a lifecycle, not a dashboard]] — "collect four streams instead of one (traces, metrics, logs and evaluations)"
 - [[Evergreen Notes/harness-evolution-pays-off-only-with-a-dense-held-out-oracle|Harness evolution adapts on dense execution traces, gated by held-out oracles]] — "TTHE evolves a population of candidate harnesses on each unlabeled batch, with three proposer roles (conservative repair, exploratory, adversarial) and a judge that selects on traces plus proxies"
 - [[Source Notes/notes-on-agent-observability-patterns-for-production-ai-agents-mlflow|Notes on: Agent Observability Patterns for Production AI Agents \| MLflow]] — "with traces and metrics but no evaluation"
+- [[Source Notes/notes-on-benchmarking-reward-hack-detection-in-code-environments-via-contrastive-analysis|Notes on: Benchmarking Reward Hack Detection in Code Environments via Contrastive Analysis]] — "TRACE (Testing Reward Anomalies in Code Environments), an ICML 2026 benchmark from Deshpande, Kannappan, and Qian, introduces a 54-category taxonomy of reward exploits across 517 synthetically curated, human-verified trajectories for code-based RL."
 
 ## Relations
 

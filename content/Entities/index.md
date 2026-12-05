@@ -2,7 +2,7 @@
 title: "Entities"
 ---
 
-People, tools, methods, datasets, metrics and ideas that the wiki's notes talk about. 1785 entities from 216 notes so far, with 745 verified relations between them. The list grows as more notes are processed.
+People, tools, methods, datasets, metrics and ideas that the wiki's notes talk about. 1785 entities from 217 notes so far, with 745 verified relations between them. The list grows as more notes are processed.
 
 Each entity page lists the notes that mention it and its verified relations, each with the quote it comes from.
 
@@ -781,8 +781,8 @@ Each entity page lists the notes that mention it and its verified relations, eac
 - [[Entities/Method/react|ReAct]] (7): ReAct is a method that interleaves reasoning and acting in language-model agents, letting them reason, act, and observe across turns rather than relying on static chain-of-thought.
 - [[Entities/Method/chase|CHASE]] (5): CHASE is a method that stress-tests harness gains: a Proposer edits a harness around a fixed model while a Challenger searches executable protocol transforms to maximize gain destruction, accepting only transforms that preserve the task and keep destruction at or below epsilon.
 - [[Entities/Method/harnessevolve|HarnessEvolve]] (5)
+- [[Entities/Method/trace|TRACE]] (5): TRACE is a method for multi-turn agentic loops that models each thought-action-observation step as a semantically distinct node and allocates budget to prompt roots and turn-level prefixes.
 - [[Entities/Method/compaction|Compaction]] (4): Compaction is a method agent systems use when they run low on tokens in their context window: the agent summarizes prior work and keeps going with more headroom, optimizing for task continuity while preserving only a small fraction of the replaced window.
-- [[Entities/Method/trace|TRACE]] (4): TRACE is a method for multi-turn agentic loops that models each thought-action-observation step as a semantically distinct node and allocates budget to prompt roots and turn-level prefixes.
 - [[Entities/Method/challenger|Challenger]] (3): Challenger is the CHASE component that searches executable protocol transforms to maximize gain destruction, looking for changes that preserve the tasks while cutting the updated harness's gain over the initial harness.
 - [[Entities/Method/kappa|kappa]] (3): Kappa is a chance-corrected inter-annotator agreement statistic used to judge judge reliability and selection.
 - [[Entities/Method/meta-harness|Meta-Harness]] (3): Meta-Harness is a method that treats the code deciding what is stored, retrieved, and presented as the optimized object, using a coding agent to propose harness candidates over a file system.

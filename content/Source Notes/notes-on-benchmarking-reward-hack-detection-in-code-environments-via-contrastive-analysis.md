@@ -22,3 +22,7 @@ TRACE (Testing Reward Anomalies in Code Environments), an ICML 2026 benchmark fr
 - **Semantically contextualized hacks are harder to detect than syntactic ones.** State-of-the-art models struggle significantly more with semantically contextualized reward hacks compared to syntactically contextualized ones.
 - **Benign-to-hacked ratio and cluster size move detection performance.** Ablation studies show the ratio of benign to hacked trajectories and analysis cluster sizes substantially impact detection performance.
 - **TRACE ships a benchmark and harness for community expansion.** The authors release the benchmark and evaluation harness so the community can expand TRACE and evaluate their models.
+
+## Entities mentioned
+
+- [[Entities/Method/trace|TRACE]] (Method)

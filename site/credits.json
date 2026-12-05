@@ -1119,6 +1119,13 @@
   "publication": "Splunk",
   "date": "2026-09-07"
  },
+ "measuring-and-improving-coding-audit-realism-with-deployment-resources": {
+  "title": "Measuring and improving coding audit realism with deployment resources",
+  "url": "https://alignment.anthropic.com/2026/coding-audit-realism/",
+  "authors": "Connor Kissane 1, Monte MacDiarmid 2, Fabien Roger",
+  "publication": "alignment.anthropic.com",
+  "date": "2026-03-23"
+ },
  "measuring-the-impact-of-early-2025-ai-on-experienced-open-source-developer-productivity": {
   "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
   "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
