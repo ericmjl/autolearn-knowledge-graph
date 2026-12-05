@@ -1035,6 +1035,13 @@
   "publication": "Tianpan_Co",
   "date": "2026-04-23"
  },
+ "llm-confidence-scoring-and-abstention-a-practical-guide": {
+  "title": "LLM Confidence Scoring and Abstention: A Practical Guide",
+  "url": "https://sincllm.com/blog/llm-confidence-scoring-abstention",
+  "authors": "Mario Alexandre",
+  "publication": "Sinc-Llm",
+  "date": "2026-07-10"
+ },
  "llm-judge-bias-and-reliability-learnixo": {
   "title": "LLM Judge Bias and Reliability | Learnixo",
   "url": "https://learnixo.io/blog/eval-judge-bias",

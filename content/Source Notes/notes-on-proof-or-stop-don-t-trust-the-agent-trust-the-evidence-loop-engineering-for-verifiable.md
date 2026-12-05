@@ -26,3 +26,17 @@ Proof-or-Stop Lifecycle Control treats autonomous coding agents as claimants, no
 - **Enforcement, not the review signal itself, is what helps.** The near-compute A3-vs-A4 contrast isolates enforcement: A3 used the same one-review signal as advisory and amplified 14/1800 injected cells, while A4 converted that signal into an enforced lifecycle gate and amplified 2/1800.
 - **The loop is pure overhead on clean tasks but valuable under green-but-wrong faults.** On clean well-specified tasks all four arms completed 9/9, so the only separation was cost and latency (A4/A1 = 2.07x cost, 2.51x wall); under injected green-but-wrong faults the bare loop amplified 15/15 wrong artifacts while the gated loop shipped 0/15.
 - **Independent review catches what author green tests miss.** In the curated 12-story deep set of 28 findings, 26 of 28 (93%) were filed while the author's own smoke or tests were passing; a refreshed 68-row cross-vendor exhibit contained 68 high/critical independent-vendor review findings across 26 stories, all resolved.
+
+## Entities mentioned
+
+- [[Entities/Concept/agent-as-claim-lifecycle-semantics|agent-as-claim lifecycle semantics]] (Concept)
+- [[Entities/Concept/author-green-tests|author green tests]] (Concept)
+- [[Entities/Concept/evidence|Evidence]] (Concept)
+- [[Entities/Concept/gate-predicate|gate predicate]] (Concept)
+- [[Entities/Concept/proof-or-stop-lifecycle-control|Proof-or-Stop Lifecycle Control]] (Concept)
+- [[Entities/Method/a2-naive-control|A2' naive control]] (Method)
+- [[Entities/Method/a4-evidence-gated-loop|A4 evidence-gated loop]] (Method)
+- [[Entities/Method/b-4c65-offline-receipt-bundle-contract|B-4c65 offline receipt-bundle contract]] (Method)
+- [[Entities/Method/independent-vendor-review|independent-vendor review]] (Method)
+- [[Entities/Dataset/68-row-cross-vendor-exhibit|68-row cross-vendor exhibit]] (Dataset)
+- [[Entities/Dataset/9-240-cell-ablation|9,240-cell ablation]] (Dataset)

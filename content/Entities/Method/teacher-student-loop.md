@@ -2,6 +2,8 @@
 title: "Teacher-Student loop"
 ---
 
+A Teacher-Student loop is a pattern with stateless subagents, a stateful orchestrator, and deterministic guardrails.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

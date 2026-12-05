@@ -2,6 +2,8 @@
 title: "ASR"
 ---
 
+ASR is the attack success measure used to score poisoned-document attacks.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

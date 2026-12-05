@@ -2,6 +2,8 @@
 title: "Contract Net Protocol"
 ---
 
+Contract Net Protocol is a multi-agent interaction paradigm that traditionally relies on deterministic, predefined protocols.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

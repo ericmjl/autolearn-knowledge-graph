@@ -1,0 +1,16 @@
+---
+title: "Standard attention"
+---
+
+**Type:** Method  
+**Mentioned in:** 1 note
+
+## Notes that mention it
+
+- [[Source Notes/notes-on-probes-in-production|Notes on: Probes in Production]] — "versus 87.9% for standard attention"
+
+## Relations
+
+- improved on by [[Entities/Method/multimax|MultiMax]] — "MultiMax replaces the softmax average with a hard max per head, reducing long-context false-negative rate to 1.7%; Max of Rolling Means Attention (w=10) achieves 3.0%, versus 87.9% for standard attention." ([[Source Notes/notes-on-probes-in-production|Notes on: Probes in Production]])
+
+Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

@@ -2,6 +2,8 @@
 title: "Qwen3-14B"
 ---
 
+Qwen3-14B is a model evaluated on Multi-Hop QA; TRACE reports +2.8 points on Qwen3-14B Multi-Hop QA over competitive baselines at equal sampling cost.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

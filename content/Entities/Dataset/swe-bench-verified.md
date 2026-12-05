@@ -5,8 +5,8 @@ title: "SWE-Bench Verified"
 SWE-Bench Verified is a software-engineering benchmark used to measure agent pass rates and gains from harnesses, verifiers and post-training.
 
 **Type:** Dataset  
-**Also called:** SWE-Bench, SWE-bench, SWE-bench-verified  
-**Mentioned in:** 19 notes
+**Also called:** SWE-Bench, SWE-bench, SWE-bench-Verified, SWE-bench-verified  
+**Mentioned in:** 20 notes
 
 ## Notes that mention it
 
@@ -27,6 +27,7 @@ SWE-Bench Verified is a software-engineering benchmark used to measure agent pas
 - [[Source Notes/notes-on-monitoring-and-discovering-reward-hacking-with-internal-representations-during-llm|Notes on: Monitoring and Discovering Reward Hacking with Internal Representations during LLM Evaluations]] — "73% of rollouts on SWE-bench"
 - [[Source Notes/notes-on-more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test|Notes on: More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs]] — "under matched iterations the mean difference is -0.042 (-0.017 on SWE-bench Verified, -0.067 on Terminal-Bench)"
 - [[Source Notes/notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they|Notes on: Multi-Agent Simulation: How to Test Complex Agentic Workflows in a Sandbox Before They Touch Production]] — "SWE-bench shows verifiable action with the test suite as unforgeable grader"
+- [[Source Notes/notes-on-performance-drift-in-agent-systems|Notes on: Performance Drift in Agent Systems]] — "24% of SWE-bench-Verified top-50 positions were wrong due to untested edge cases"
 - [[Source Notes/notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for|Notes on: SWE-MeM and the Case for Learned Compaction: What Adaptive Memory Management Means for Codex CLI Sessions]] — "On SWE-Bench Verified with a 32K budget"
 - [[Evergreen Notes/proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse|Proactive selective compaction beats fixed thresholds on cache reuse]] — "reaches 60.2% resolve on SWE-Bench Verified at 32K"
 

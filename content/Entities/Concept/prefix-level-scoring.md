@@ -2,6 +2,8 @@
 title: "prefix-level scoring"
 ---
 
+Prefix-level scoring is a scoring approach that uses prefix histories to estimate conditional success probability and guide allocation; it is at least as informative as prompt-only scoring.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

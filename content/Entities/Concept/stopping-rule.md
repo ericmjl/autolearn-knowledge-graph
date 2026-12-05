@@ -2,6 +2,8 @@
 title: "stopping rule"
 ---
 
+A stopping rule is the criterion that tells a loop when to stop; it should come from outside the generator and account for cost.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

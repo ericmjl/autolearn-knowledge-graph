@@ -2,6 +2,8 @@
 title: "CLAUDE.md"
 ---
 
+CLAUDE.md is a rules file that steers an LLM toward project conventions and reduces off-script output.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

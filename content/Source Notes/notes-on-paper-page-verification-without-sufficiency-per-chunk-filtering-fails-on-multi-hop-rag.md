@@ -24,3 +24,18 @@ Per-chunk verification cannot work for multi-hop retrieval: no single chunk is a
 - **Decomposition-conditioned verification recovers accuracy.** Using MuSiQue's gold decomposition, entailment on a later hop rises from 0.546 (chance) to 0.840, a paired lift of +0.355 with a bootstrap interval of [0.331, 0.382].
 - **Off-the-shelf decomposers capture only part of the ceiling.** An off-the-shelf Qwen2.5-7B decomposer, given the question and the top retrieved paragraph, reaches 0.637 and captures 31% of that ceiling; decomposing without retrieval reaches 0.533, below the original question.
 - **Iterative retrievers already throw away the repair.** Iterative retrieval systems already produce such decompositions and discard them before verifying.
+
+## Entities mentioned
+
+- [[Entities/Concept/multi-hop-retrieval|multi-hop retrieval]] (Concept)
+- [[Entities/Concept/per-chunk-gating|per-chunk gating]] (Concept)
+- [[Entities/Method/decomposition-conditioned-verification|Decomposition-conditioned verification]] (Method)
+- [[Entities/Method/entailment-scoring|entailment scoring]] (Method)
+- [[Entities/Method/per-chunk-filtering|Per-Chunk Filtering]] (Method)
+- [[Entities/Tool/qwen2.5-7b|Qwen2.5-7B]] (Tool)
+- [[Entities/Dataset/2wikimultihopqa|2WikiMultiHopQA]] (Dataset)
+- [[Entities/Dataset/hotpotqa|HotpotQA]] (Dataset)
+- [[Entities/Dataset/musique|MuSiQue]] (Dataset)
+- [[Entities/Dataset/squad|SQuAD]] (Dataset)
+- [[Entities/Metric/auroc|AUROC]] (Metric)
+- [[Entities/Paper/verification-without-sufficiency|Verification Without Sufficiency]] (Paper)

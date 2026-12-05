@@ -5,11 +5,12 @@ title: "Fixed delegation"
 Fixed delegation is a delegation pattern that yields a one-dimensional learning-decay process with a single stable equilibrium.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/adaptive-delegation-compounds-skill-loss-past-the-single-session-effect|Adaptive delegation compounds skill loss past the single-session effect]] — "Fixed delegation yields a one-dimensional learning-decay process with a single stable equilibrium"
+- [[Source Notes/notes-on-path-dependence-under-adaptive-ai-delegation-oscholar|Notes on: Path Dependence under Adaptive AI Delegation \| Oscholar]] — "With fixed delegation, skill follows a one-dimensional learning-decay process with a single stable equilibrium."
 
 ## Relations
 

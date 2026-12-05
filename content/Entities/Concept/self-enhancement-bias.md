@@ -2,6 +2,8 @@
 title: "self-enhancement bias"
 ---
 
+Self-enhancement bias is a systematic bias in LLM-as-judge evaluation in which a model rates its own generated responses more highly than other models' outputs.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

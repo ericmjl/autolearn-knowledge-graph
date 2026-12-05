@@ -2,6 +2,8 @@
 title: "SVG"
 ---
 
+SVG is a path-based representation of an open-ended image that moves it up the editability axis, unlike open-ended image generation.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

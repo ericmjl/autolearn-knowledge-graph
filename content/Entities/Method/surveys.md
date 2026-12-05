@@ -2,6 +2,8 @@
 title: "surveys"
 ---
 
+Surveys are a cheap, broad method for capturing qualitative questions that complement benchmarks, RCTs, and broad-deployment data, often targeting managers and productivity researchers to distinguish value uplift from speed uplift.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

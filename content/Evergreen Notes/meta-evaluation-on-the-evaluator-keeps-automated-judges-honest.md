@@ -27,3 +27,17 @@ Treat the judge as a versioned dependency on the quality path, not a service: pi
 ## What this builds on
 
 - [[monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest|Calibration cadence and snapshot pinning keep LLM judges honest over time]]
+
+## Entities mentioned
+
+- [[Entities/Concept/automated-judges|Automated judges]] (Concept)
+- [[Entities/Method/best-of-14-model-ensembles|Best-of-14 model ensembles]] (Method)
+- [[Entities/Method/criteria-versioning|Criteria versioning]] (Method)
+- [[Entities/Method/meta-evaluation|Meta-evaluation]] (Method)
+- [[Entities/Method/minority-veto|Minority veto]] (Method)
+- [[Entities/Method/regression-based-bias-correction|Regression-based bias correction]] (Method)
+- [[Entities/Method/single-judge-pipelines|Single-judge pipelines]] (Method)
+- [[Entities/Dataset/held-out-golden-set|held-out golden set]] (Dataset)
+- [[Entities/Metric/judge-human-correlation|Judge-human correlation]] (Metric)
+- [[Entities/Metric/repetition-stability|Repetition stability]] (Metric)
+- [[Entities/Paper/eval-automation-trap|The Eval Automation Trap]] (Paper)

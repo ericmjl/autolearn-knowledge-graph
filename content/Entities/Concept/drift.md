@@ -5,13 +5,14 @@ title: "drift"
 Drift is the shift or degradation of inputs, relationships, schemas, behavior, or scores over time.
 
 **Type:** Concept  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation|Eval baselines need a re-baseline cadence matched to the domain, not a one-time validation]] — "Drift is not a glitch."
 - [[Source Notes/notes-on-agent-drift-why-multi-agent-ai-systems-degrade-over-time-odella-blog|Notes on: Agent Drift: Why Multi-Agent AI Systems Degrade Over Time \| Odella Blog]] — "**Agent drift is progressive degradation, not a code change.**"
 - [[Source Notes/notes-on-analyzing-ai-model-behavior-in-production|Notes on: Analyzing AI Model Behavior in Production]] — "Drift comes in three forms: score drift, slice drift, and calibration drift."
+- [[Source Notes/notes-on-part-2-evals-as-a-deployment-gate-and-how-to-know-when-they-drift|Notes on: Part 2: Evals as a deployment gate — and how to know when they drift]] — "all smell like drift"
 - [[Source Notes/notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow|Notes on: Why Did Your LLM Golden Dataset Go Stale? A Maintenance and Sampling Workflow]] — "It detects drift, refreshes representative samples"
 
 ## Relations

@@ -2,6 +2,8 @@
 title: "Chain-of-Evidence"
 ---
 
+Chain-of-Evidence is a self-contained evidence structure inspired by criminal-procedure CoE theory, built from a question's intent, evidence nodes and evidence relations so a document can look like genuine evidence.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "redundancy"
 ---
 
-Redundancy is a required safeguard for an MCP gateway so it does not become a single point of failure.
+Redundancy is the duplication of components that gives fault tolerance and self-recovery; in an MCP gateway it is required alongside health checks and explicit fail-open versus fail-closed semantics so the gateway does not become a single point of failure.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

@@ -2,7 +2,7 @@
 title: "LLM"
 ---
 
-An LLM is a large language model used to score retrieval results, ground responses in external documents, and power LLM agents.
+An LLM is a large language model used to score retrieval results, ground responses in external documents, and power LLM agents that exchange unstructured natural language.
 
 **Type:** Tool  
 **Also called:** LLM agents  

@@ -2,6 +2,8 @@
 title: "structured baton-pass"
 ---
 
+Structured baton-pass is a handoff pattern in which Agent A produces a typed payload that Agent B consumes, rather than passing chat history; Agent B sees only the structured handoff plus its own system prompt.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

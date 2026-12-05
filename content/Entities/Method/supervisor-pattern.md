@@ -2,6 +2,8 @@
 title: "Supervisor pattern"
 ---
 
+The Supervisor pattern is a multi-agent workflow pattern in which agents keep independent scratchpads, append only final responses to a global scratchpad, and are routed to by a supervisor.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

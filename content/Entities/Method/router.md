@@ -2,6 +2,8 @@
 title: "router"
 ---
 
+A router is a routing method that sends most requests to a cheaper model and escalates only some to a stronger one, cutting cost when the easy/hard split is favorable; the escalation rate decides whether routing pays.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

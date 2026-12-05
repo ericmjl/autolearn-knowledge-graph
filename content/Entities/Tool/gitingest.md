@@ -2,6 +2,8 @@
 title: "gitingest"
 ---
 
+Gitingest is a tool used to package context for a model, alongside MCP and repo2txt.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

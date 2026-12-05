@@ -2,6 +2,8 @@
 title: "TLS certificate cache"
 ---
 
+A TLS certificate cache is a timing channel found in an offline web setup.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

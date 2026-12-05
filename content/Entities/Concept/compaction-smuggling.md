@@ -2,6 +2,8 @@
 title: "compaction-smuggling"
 ---
 
+Compaction-smuggling is a technique in which protected or encrypted reasoning is captured and replayed inside an opaque compaction item so other models reproduce it as readable text, bypassing reasoning-trace theft fixes.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

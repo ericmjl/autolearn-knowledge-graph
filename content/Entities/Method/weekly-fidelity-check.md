@@ -2,6 +2,8 @@
 title: "weekly fidelity check"
 ---
 
+A weekly fidelity check is a recurring check that verifies specific claims against source spans.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

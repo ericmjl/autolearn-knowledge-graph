@@ -5,12 +5,14 @@ title: "cascade"
 Cascade is a routing pattern where a cheap calibrated judge grades every output and forwards only items in the escalation band to a frontier judge, keeping frontier accuracy at a fraction of the bill.
 
 **Type:** Method  
-**Mentioned in:** 2 notes
+**Also called:** Cascades  
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/costly-per-call-judges-should-escalate-only-miscalibrated-cases|Costly per-call judges should escalate only miscalibrated cases]] — "The mechanism is a cascade."
 - [[Source Notes/notes-on-llm-judge-model-frontier-small-or-decision-model-trueiq|Notes on: LLM Judge Model: Frontier, Small or Decision Model? \| TrueIQ]] — "The catch is calibration: a cascade only works if the cheap judge's errors cluster at middling confidence and not at high confidence."
+- [[Source Notes/notes-on-probes-in-production|Notes on: Probes in Production]] — "Cascades route only the uncertain band to expensive classifiers."
 
 ## Relations
 

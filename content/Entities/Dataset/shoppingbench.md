@@ -2,6 +2,8 @@
 title: "ShoppingBench"
 ---
 
+ShoppingBench is a shopping benchmark used to test probes and monitors on wrong-product recommendations and dropped requirements.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

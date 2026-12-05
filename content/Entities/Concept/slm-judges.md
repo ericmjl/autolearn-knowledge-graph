@@ -2,6 +2,8 @@
 title: "SLM judges"
 ---
 
+SLM judges are purpose-built 3-8B models that dedicate their whole capacity to a narrow judging task, cutting cost 10-30x with millisecond latency.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "internal oversight"
 ---
 
+Internal oversight is the auditing of an organization from inside; the UN internal oversight is handled by the Office of Internal Oversight Services.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

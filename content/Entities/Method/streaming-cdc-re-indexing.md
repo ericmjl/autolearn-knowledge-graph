@@ -2,6 +2,8 @@
 title: "streaming CDC re-indexing"
 ---
 
+Streaming CDC re-indexing is a re-indexing approach that keeps staleness to low single-digit seconds, but only for documents with known change events.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

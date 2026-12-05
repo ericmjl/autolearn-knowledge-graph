@@ -2,6 +2,8 @@
 title: "repo2txt"
 ---
 
+repo2txt is a tool used to package context.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

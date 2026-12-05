@@ -2,6 +2,8 @@
 title: "AstuteRAG"
 ---
 
+AstuteRAG is a defense for retrieval-augmented generation systems that AuthChain evades.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

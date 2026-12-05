@@ -2,10 +2,10 @@
 title: "Person entities"
 ---
 
-30 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
+31 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Person/karpathy|Karpathy]] (7)
-- [[Entities/Person/addy-osmani|Addy Osmani]] (5): Addy Osmani is a practitioner who argues that coding agents need plans, specs, context, and verification rather than blind trust.
+- [[Entities/Person/addy-osmani|Addy Osmani]] (5)
 - [[Entities/Person/lars-faye|Lars Faye]] (3): Lars Faye is the author of "Agentic Coding is a Trap," arguing that agentic coding erodes coding and debugging skills and weakens supervision, especially for juniors.
 - [[Entities/Person/andrej-karpathy|Andrej Karpathy]] (2)
 - [[Entities/Person/faye|Faye]] (2)
@@ -18,6 +18,7 @@ title: "Person entities"
 - [[Entities/Person/chase-w-hughes|Chase W Hughes]] (1)
 - [[Entities/Person/daniel-usvyat|Daniel Usvyat]] (1)
 - [[Entities/Person/hamel|Hamel]] (1)
+- [[Entities/Person/huang|Huang]] (1)
 - [[Entities/Person/husain|Husain]] (1): Husain is a person associated with three levels of evaluation, unit tests, model/human eval, and A/B testing, kept as separate calls.
 - [[Entities/Person/jason-lemkin|Jason Lemkin]] (1)
 - [[Entities/Person/len-p.-van-der-hof|Len P. van der Hof]] (1)

@@ -2,6 +2,8 @@
 title: "value uplift"
 ---
 
+Value uplift is the increase in value a worker creates from frontier AI tools, separated from speed uplift, or raw time saved.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

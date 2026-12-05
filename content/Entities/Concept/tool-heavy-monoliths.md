@@ -2,6 +2,8 @@
 title: "tool-heavy monoliths"
 ---
 
+Tool-heavy monoliths are single agents that select from dozens of tools; focused agents with separate prompts and responsibilities outperform them.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

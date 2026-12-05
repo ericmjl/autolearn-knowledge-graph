@@ -25,3 +25,18 @@ The eval automation trap: automated judges score proxies that degrade under opti
 - **Judge models should be treated as versioned dependencies.** Pin every judge model to a specific version. Any upstream model change triggers an automated comparison run on the same sample set, surfacing the delta in judge score distribution before production. Dramatic judge score gains on a new variant signal to investigate, not celebrate.
 - **Criteria versioning makes historical scores comparable.** Rubrics should be versioned and annotated (v1.0, v1.1, v2.0) with documentation of what changed. Historical scores measured under old criteria are not comparable to current scores without explicit adjustment; most trend charts compare measurements made with different rulers.
 - **Meta-evaluation gives the signal to recalibrate: repetition stability, golden-set correlation, confidence-outcome calibration.** Run the same evaluation multiple times for stability (>0.85 means systematic, not random). Maintain a held-out human-annotated golden set, never used for calibration, and track judge-human correlation monthly. For judges with confidence scores, track whether stated confidence matches accuracy against human labels. 5-10 human-annotated examples with regression-based bias correction cut residual judge error in half versus best-of-14 ensembles.
+
+## Entities mentioned
+
+- [[Entities/Concept/confidence-outcome-calibration|confidence-outcome calibration]] (Concept)
+- [[Entities/Concept/criteria-drift|Criteria drift]] (Concept)
+- [[Entities/Concept/golden-set-correlation|golden-set correlation]] (Concept)
+- [[Entities/Concept/goodhart-s-law|Goodhart's law]] (Concept)
+- [[Entities/Concept/human-alignment|Human alignment]] (Concept)
+- [[Entities/Method/best-of-14-ensembles|best-of-14 ensembles]] (Method)
+- [[Entities/Method/meta-evaluation|Meta-evaluation]] (Method)
+- [[Entities/Method/regression-based-bias-correction|Regression-based bias correction]] (Method)
+- [[Entities/Method/three-tier-spot-check-cadence|three-tier spot-check cadence]] (Method)
+- [[Entities/Tool/judge-models|Judge models]] (Tool)
+- [[Entities/Metric/repetition-stability|Repetition stability]] (Metric)
+- [[Entities/Paper/eval-automation-trap|The Eval Automation Trap]] (Paper)

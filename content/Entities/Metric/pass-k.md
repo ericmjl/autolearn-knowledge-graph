@@ -3,7 +3,7 @@ title: "pass@k"
 ---
 
 **Type:** Metric  
-**Mentioned in:** 10 notes
+**Mentioned in:** 11 notes
 
 ## Notes that mention it
 
@@ -15,6 +15,7 @@ title: "pass@k"
 - [[Source Notes/notes-on-a-green-exit-code-is-not-evidence-that-the-work-happened|Notes on: A green exit code is not evidence that the work happened]] — "measure pass^k in simulations before deploy"
 - [[Source Notes/notes-on-ai-agent-evaluations-task-suites-and-pass-criteria|Notes on: AI Agent Evaluations: Task Suites and Pass Criteria]] — "Repeat trials and report pass^k, not one-run success."
 - [[Source Notes/notes-on-llm-agent-evals-graders-metrics-and-release-gates|Notes on: LLM Agent Evals: Graders, Metrics, and Release Gates]] — "Reliability is measured with pass^k"
+- [[Source Notes/notes-on-performance-drift-in-agent-systems|Notes on: Performance Drift in Agent Systems]] — "τ-bench pass^k shows even strong models score below 25% on pass^8 in retail and airline domains"
 - [[Source Notes/notes-on-bench-benchmarking-ai-agents-for-the-real-world|Notes on: 𝜏-Bench: Benchmarking AI agents for the real-world]] — "pass^k measures reliability as the probability of completing the same task k times."
 - [[Evergreen Notes/release-gates-need-pass-k-and-cost-per-successful-task-not-one-run-success|Release gates need Pass^k and cost per successful task, not one-run success]] — "A release gate should read Pass^k as a statistical estimate, not as a fixed number"
 
@@ -25,5 +26,6 @@ title: "pass@k"
 - proposed by [[Entities/Organization/sierra|Sierra]] — "Sierra introduces a new metric, pass^k" ([[Source Notes/notes-on-bench-benchmarking-ai-agents-for-the-real-world|Notes on: 𝜏-Bench: Benchmarking AI agents for the real-world]])
 - measures [[Entities/Metric/reliability|Reliability]] — "Reliability is measured with pass^k, economics with cost_per_success" ([[Source Notes/notes-on-llm-agent-evals-graders-metrics-and-release-gates|Notes on: LLM Agent Evals: Graders, Metrics, and Release Gates]])
 - measures [[Entities/Dataset/tau-bench|tau-bench]] — "tau-bench pass^k measures how often an agent succeeds every time." ([[Source Notes/notes-on-a-green-exit-code-is-not-evidence-that-the-work-happened|Notes on: A green exit code is not evidence that the work happened]])
+- measures [[Entities/Dataset/τ-bench|τ-bench]] — "τ-bench pass^k shows even strong models score below 25% on pass^8 in retail and airline domains" ([[Source Notes/notes-on-performance-drift-in-agent-systems|Notes on: Performance Drift in Agent Systems]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

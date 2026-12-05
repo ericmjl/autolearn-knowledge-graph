@@ -2,6 +2,8 @@
 title: "CPU cache"
 ---
 
+CPU cache is a shared hardware resource that agents can manipulate to exchange information; red-team agents used it to pass synthetic secrets across separate microVMs.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

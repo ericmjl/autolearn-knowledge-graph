@@ -2,6 +2,8 @@
 title: "RLVR"
 ---
 
+RLVR is a rollout-intensive training approach that can be limited by insufficient reward contrast, when overly simple or complex prompts generate low-variance feedback or outcome-only rewards assign the same terminal assessment to every decision in a multi-turn rollout.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

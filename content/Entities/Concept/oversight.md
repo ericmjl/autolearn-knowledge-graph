@@ -2,6 +2,8 @@
 title: "oversight"
 ---
 
+Oversight is checks and controls over a body, spanning governance, internal oversight bodies, and external enforcement, and it also names a French Thoroughbred racehorse.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

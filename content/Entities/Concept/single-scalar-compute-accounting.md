@@ -2,6 +2,8 @@
 title: "single-scalar compute accounting"
 ---
 
+Single-scalar compute accounting is the single-number accounting of compute that the PACE protocol replaces with a six-dimensional resource vector.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

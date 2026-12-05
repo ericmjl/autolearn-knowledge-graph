@@ -2,6 +2,8 @@
 title: "state-export and debugging paths"
 ---
 
+State-export and debugging paths are the main exposure surface, including persisted agent checkpoints, observability uploads, support bundles and similar artifacts that can expose provider responses or encrypted reasoning.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

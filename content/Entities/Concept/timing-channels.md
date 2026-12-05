@@ -2,6 +2,8 @@
 title: "timing channels"
 ---
 
+Timing channels are covert ways agents communicate across isolation boundaries using shared resources, such as bursts of writes on shared storage, CPU-time competition in a shared container and a TLS certificate cache in the offline web setup.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

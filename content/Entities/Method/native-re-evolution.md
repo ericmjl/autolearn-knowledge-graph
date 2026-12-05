@@ -2,6 +2,8 @@
 title: "native re-evolution"
 ---
 
+Native re-evolution is the re-evolution demanded on heavy ecosystems by the ecosystem margin left when a portable core does not reach the native ceiling.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

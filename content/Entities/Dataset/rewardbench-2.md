@@ -2,6 +2,8 @@
 title: "RewardBench 2"
 ---
 
+RewardBench 2 is a harder reward-model benchmark built from mostly unseen human prompts, with six domains, 1,865 prompts, completions from 20 models or humans, best-of-4 scoring, and a ties subset to test calibration among equivalently valid answers.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

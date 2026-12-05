@@ -2,6 +2,8 @@
 title: "Public Interest Oversight Board"
 ---
 
+The Public Interest Oversight Board is an organization that oversees IFAC.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

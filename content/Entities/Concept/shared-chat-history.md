@@ -2,6 +2,8 @@
 title: "shared chat history"
 ---
 
+Shared chat history is the handoff approach that structured baton-pass beats, where agents exchange chat context instead of a typed payload.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

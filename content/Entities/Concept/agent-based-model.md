@@ -2,7 +2,7 @@
 title: "Agent-based model"
 ---
 
-An agent-based model is a computational model for simulating the actions and interactions of individuals.
+An agent-based model is a computational model for simulating the actions and interactions of individuals, seeking explanatory insight into collective behavior rather than engineering solutions.
 
 **Type:** Concept  
 **Also called:** agent-based models (ABM)  

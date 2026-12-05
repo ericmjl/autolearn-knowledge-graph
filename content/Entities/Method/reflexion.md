@@ -2,6 +2,8 @@
 title: "Reflexion"
 ---
 
+Reflexion is a method that stores lessons learned as long-term memory: after each episode, the LLM is prompted to extract lessons learned from the episode record, which are stored and reused in later episodes to improve performance.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

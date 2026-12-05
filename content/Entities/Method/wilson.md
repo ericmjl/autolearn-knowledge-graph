@@ -2,6 +2,8 @@
 title: "Wilson"
 ---
 
+Wilson is a confidence-interval method used for per-class metrics in a release gate.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

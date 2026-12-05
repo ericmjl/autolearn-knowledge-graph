@@ -2,6 +2,8 @@
 title: "simulation"
 ---
 
+Simulation is the film of behavior over time, contrasted with evaluation as a snapshot against a reference.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

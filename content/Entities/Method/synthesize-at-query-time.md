@@ -2,6 +2,8 @@
 title: "Synthesize at query time"
 ---
 
+Synthesize at query time is a method for answering from documents at query time rather than compiling them ahead of time, used for authoritative, frequently changing, or citation-exact documents.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

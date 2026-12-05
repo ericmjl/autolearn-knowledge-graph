@@ -2,6 +2,8 @@
 title: "Gemini CLI"
 ---
 
+Gemini CLI is a CLI coding agent and role-typed harness that includes an in-prompt anti-injection rule.
+
 **Type:** Tool  
 **Mentioned in:** 3 notes
 

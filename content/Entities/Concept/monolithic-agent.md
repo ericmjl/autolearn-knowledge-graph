@@ -2,7 +2,7 @@
 title: "Monolithic agent"
 ---
 
-A monolithic agent is an agent constrained by its tool selection and single prompt.
+A monolithic agent is a single-agent system constrained by its tool selection and single prompt, unable to solve problems beyond single-agent reach.
 
 **Type:** Concept  
 **Also called:** monolithic system  

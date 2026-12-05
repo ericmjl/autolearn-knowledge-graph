@@ -2,6 +2,8 @@
 title: "Jules"
 ---
 
+Jules is a CLI/async coding agent that accelerates mechanical work, best guided with plans and specs rather than left fully unattended.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

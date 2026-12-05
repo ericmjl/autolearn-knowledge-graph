@@ -2,6 +2,8 @@
 title: "ecosystem machinery"
 ---
 
+Ecosystem machinery is the near-disjoint machinery that evolved harnesses instantiate around a shared discipline-level playbook.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

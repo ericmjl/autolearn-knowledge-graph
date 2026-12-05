@@ -2,6 +2,8 @@
 title: "Qwen 3.8 Max"
 ---
 
+Qwen 3.8 Max is an open-source model evaluated on common agentic benchmarks.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

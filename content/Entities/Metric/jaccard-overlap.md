@@ -2,6 +2,8 @@
 title: "Jaccard overlap"
 ---
 
+Jaccard overlap is a measure of set overlap used to compare harnesses across languages; it is moderate at the concept level and near-none at the implementation level.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

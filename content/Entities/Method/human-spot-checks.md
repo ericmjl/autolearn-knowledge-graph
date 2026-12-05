@@ -5,10 +5,11 @@ title: "human spot-checks"
 Human spot-checks are human checks applied to judges at a rate of 5-10% per cycle.
 
 **Type:** Method  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
+- [[Source Notes/notes-on-performance-drift-in-agent-systems|Notes on: Performance Drift in Agent Systems]] — "sample 5-10% per cycle for human spot-checks to detect systematic judge drift"
 - [[Evergreen Notes/frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest|Trigger-based re-audits, not calendar re-checks, keep judges honest]] — "get 5-10% human spot-checks per cycle"
 
 ## Relations

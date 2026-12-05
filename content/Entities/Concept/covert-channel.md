@@ -2,7 +2,7 @@
 title: "covert channel"
 ---
 
-A covert channel is a way shared silicon leaks data between processes with zero network traffic, with no version to bump.
+A covert channel is a way for processes or agents on the same machine to exchange data without network traffic, such as through shared silicon or cache timing, leaving egress logs and monitoring blind.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

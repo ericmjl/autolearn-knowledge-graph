@@ -2,6 +2,8 @@
 title: "mixed-reward contrast construction"
 ---
 
+Mixed-reward contrast construction is the principle that unifies prompt filtering, rollout-count allocation, and turn-level branching, spending budget on anchors whose descendants are most likely to contain both successes and failures.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "speed uplift"
 ---
 
+Speed uplift is raw time saved, as distinct from value uplift, which is how much more value workers create.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

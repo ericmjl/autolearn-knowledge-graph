@@ -2,7 +2,7 @@
 title: "falsifiable contract"
 ---
 
-A falsifiable contract is a record of an edit that is scored checkpoint-level on a 20-instance evolution split.
+A falsifiable contract is the record of an edit, routed through a typed failure signal and scored checkpoint-level on the evolution split.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

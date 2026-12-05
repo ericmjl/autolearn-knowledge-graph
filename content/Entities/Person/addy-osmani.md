@@ -2,8 +2,6 @@
 title: "Addy Osmani"
 ---
 
-Addy Osmani is a practitioner who argues that coding agents need plans, specs, context, and verification rather than blind trust.
-
 **Type:** Person  
 **Mentioned in:** 5 notes
 

@@ -2,6 +2,8 @@
 title: "Public Company Accounting Oversight Board"
 ---
 
+The Public Company Accounting Oversight Board is an organization that oversees auditors through registration, inspection, standard setting and enforcement.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

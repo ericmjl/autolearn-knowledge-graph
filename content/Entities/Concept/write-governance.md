@@ -2,6 +2,8 @@
 title: "write governance"
 ---
 
+Write governance is the set of controls for team-scale wiki writing: superseded_by notes with timestamps and sources, history/, a conflicts/ page, log.md appends, and weekly checks that sample pages and verify specific claims against source spans.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

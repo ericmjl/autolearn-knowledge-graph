@@ -2,6 +2,8 @@
 title: "Copilot"
 ---
 
+Copilot (Copilot Agent) is one of the CLI and async agents used in coding workflows; it accelerates mechanical work but should be guided with plans and specs, not left fully unattended.
+
 **Type:** Tool  
 **Also called:** Copilot Agent  
 **Mentioned in:** 2 notes

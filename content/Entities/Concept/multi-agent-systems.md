@@ -2,7 +2,7 @@
 title: "multi-agent systems"
 ---
 
-A multi-agent system is a setup of multiple agents that coordinate to solve problems that are difficult or impossible for an individual agent or a monolithic system.
+Multi-agent systems are designs that group tools and responsibilities across separate agents, enabling problems that are difficult or impossible for an individual agent or a monolithic system. LLM-based multi-agent systems extend this with more sophisticated interaction and coordination.
 
 **Type:** Concept  
 **Also called:** multi-agent system  

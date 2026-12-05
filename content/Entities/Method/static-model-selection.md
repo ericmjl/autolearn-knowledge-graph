@@ -2,6 +2,8 @@
 title: "Static model selection"
 ---
 
+Static model selection is one of three routing strategies for model routing, alongside query-classification routing and dynamic delegation.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

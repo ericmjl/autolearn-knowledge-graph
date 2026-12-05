@@ -2,7 +2,7 @@
 title: "LLM-based MAS"
 ---
 
-LLM-based MAS is a multi-agent approach that extends multi-agent systems through more sophisticated interaction and coordination, helping solve problems difficult or impossible for an individual agent or monolithic system.
+LLM-based MAS are multi-agent systems built around LLMs that extend multi-agent systems with more sophisticated interactions and coordination.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

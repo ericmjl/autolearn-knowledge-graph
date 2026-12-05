@@ -2,6 +2,8 @@
 title: "synthetic checks"
 ---
 
+Synthetic checks are observable regression tests using synthetic data to check boundaries such as tenant separation, session isolation, retention expiry and auditability, measuring behavior like rejected access and missing sensitive fields.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

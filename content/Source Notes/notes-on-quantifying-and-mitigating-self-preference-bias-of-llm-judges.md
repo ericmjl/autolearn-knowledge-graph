@@ -24,3 +24,17 @@ The paper quantifies Self-Preference Bias (SPB), the systematic favoring of a ju
 - **Structured multi-dimensional forced-choice evaluation reduces SPB by at least 31.5% on average.** Replacing holistic pointwise scoring with pairwise per-dimension choices (Relevance, Accuracy, Depth, Logic, Clarity) before a majority-vote verdict reduces the average SPB of high-bias models by 31.5%, with LongCat-Flash-Chat recovering 69.9%, while preserving high-contrast discriminability.
 - **Judge selection should consider discriminability and bias, not model reputation or size.** The authors classify models into Objective, Machiavellian, Incompetent Randomizer, and Blindly Biased Judges using pi and beta thresholds (pi >= 0.8, |beta| <= 0.08) and recommend jointly considering both rather than generation quality or benchmark reputation.
 - **Gold-standard-free SPB measurement is far cheaper than human annotation.** Benchmark-judge scoring consumed 8.508M input and 2.879M output tokens for $77.81, versus an estimated $5,000-$7,500 for human annotation of the same 2,000 model responses.
+
+## Entities mentioned
+
+- [[Entities/Concept/machiavellian-judges|Machiavellian Judges]] (Concept)
+- [[Entities/Concept/self-preference-bias|Self-Preference Bias]] (Concept)
+- [[Entities/Method/holistic-pointwise-scoring|holistic pointwise scoring]] (Method)
+- [[Entities/Method/structured-multi-dimensional-pairwise-forced-choice-protocol|structured multi-dimensional pairwise forced-choice protocol]] (Method)
+- [[Entities/Tool/deepseek-v3-0324|DeepSeek-V3-0324]] (Tool)
+- [[Entities/Tool/deepseek-v3.2|DeepSeek-V3.2]] (Tool)
+- [[Entities/Tool/longcat-flash-chat|LongCat-Flash-Chat]] (Tool)
+- [[Entities/Tool/qwen3-235b-a22b-thinking-2507|Qwen3-235B-A22B-Thinking-2507]] (Tool)
+- [[Entities/Metric/beta|beta]] (Metric)
+- [[Entities/Metric/null-pir-baseline|Null-PIR baseline]] (Metric)
+- [[Entities/Metric/pir|PIR]] (Metric)

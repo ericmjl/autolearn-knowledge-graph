@@ -5,12 +5,13 @@ title: "evaluation drift"
 Evaluation drift is the loss of validity of an evaluation: the instrument stops measuring the behavior the team cares about, so scores can look stable or improve while the product degrades.
 
 **Type:** Concept  
-**Mentioned in:** 3 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog|Notes on: Eval Drift: Why Your LLM Evaluations Stop Working (And How to Detect It) \| Composo Blog]] — "**Evaluation drift is silent decoupling of the eval from reality.**"
 - [[Source Notes/notes-on-evaluation-drift|Notes on: Evaluation drift]] — "Arize AI explains evaluation drift: when the instrument stops measuring the behavior the team cares about while the system under test may not have changed at all."
+- [[Source Notes/notes-on-performance-drift-in-agent-systems|Notes on: Performance Drift in Agent Systems]] — "Evaluation drift is a distinct failure mode to manage."
 - [[Evergreen Notes/frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest|Trigger-based re-audits, not calendar re-checks, keep judges honest]] — "evaluation drift is structural and multi-layered"
 
 ## Relations

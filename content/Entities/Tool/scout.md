@@ -2,6 +2,8 @@
 title: "Scout"
 ---
 
+Scout is a 4B-parameter model trained on label-faithful trajectories with supervised fine-tuning then GRPO; it locates failures and selects the best of an agent's candidate trajectories at test time.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

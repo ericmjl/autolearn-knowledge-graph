@@ -2,6 +2,8 @@
 title: "single frontier judge"
 ---
 
+A single frontier judge is a frontier judge that a two-tier judge, combining a cheap cascade plus a frontier model, beats on cost and accuracy.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

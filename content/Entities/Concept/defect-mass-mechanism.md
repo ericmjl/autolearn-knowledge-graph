@@ -2,6 +2,8 @@
 title: "defect-mass mechanism"
 ---
 
+The defect-mass mechanism explains null regions in self-evolving harnesses, tied to recoverable execution defects whose dominant type varies by cell.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

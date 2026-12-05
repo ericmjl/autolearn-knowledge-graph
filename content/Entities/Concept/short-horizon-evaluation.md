@@ -2,6 +2,8 @@
 title: "short-horizon evaluation"
 ---
 
+Short-horizon evaluation is a quick check that misses drift and tells you almost nothing about long-horizon stability.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

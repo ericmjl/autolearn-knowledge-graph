@@ -2,6 +2,8 @@
 title: "superseded_by"
 ---
 
+superseded_by is a governance note with timestamps and sources, required for team-scale wiki write governance.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

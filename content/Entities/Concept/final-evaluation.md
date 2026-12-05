@@ -2,6 +2,8 @@
 title: "final evaluation"
 ---
 
+Final evaluation is the use of the disjoint held-out split to evaluate the promoted checkpoint, without proposing, scoring, or selecting an edit.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

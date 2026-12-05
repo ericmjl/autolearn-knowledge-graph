@@ -2,6 +2,8 @@
 title: "silent drift"
 ---
 
+Silent drift is a failure mode where the wrong corpus-type choice makes summaries lose precision and become the indexed source, while lint checks wiki-to-wiki consistency rather than wiki-to-source fidelity.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

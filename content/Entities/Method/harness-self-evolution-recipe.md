@@ -2,6 +2,8 @@
 title: "harness self-evolution recipe"
 ---
 
+A harness self-evolution recipe is a method that routes every edit through a typed failure signal and records it as a falsifiable contract, held fixed across programming languages and base models.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

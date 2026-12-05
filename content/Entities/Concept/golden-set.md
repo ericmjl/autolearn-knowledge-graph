@@ -6,7 +6,7 @@ A golden set is a curated, versioned collection of cases, such as real productio
 
 **Type:** Concept  
 **Also called:** Golden sets, golden-set  
-**Mentioned in:** 8 notes
+**Mentioned in:** 10 notes
 
 ## Notes that mention it
 
@@ -16,6 +16,8 @@ A golden set is a curated, versioned collection of cases, such as real productio
 - [[Evergreen Notes/held-out-tool-tests-not-end-to-end-scores-prove-tool-selection-quality|Held-out tool tests, not end-to-end scores, prove tool-selection quality]] — "promote every degraded live session back into the golden set"
 - [[Source Notes/notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock|Notes on: Building trust in AI agents: A production-ready evaluation framework with Amazon Bedrock AgentCore \| Amazon Web Services]] — "At each level (tool, agent, multi-agent) a golden set is built from production-derived, failure-derived, and synthetic sources"
 - [[Source Notes/notes-on-evaluation-how-do-you-know-any-of-this-is-working|Notes on: Evaluation: how do you know any of this is working?]] — "Online instrumentation catches regressions the golden set misses."
+- [[Source Notes/notes-on-part-2-evals-as-a-deployment-gate-and-how-to-know-when-they-drift|Notes on: Part 2: Evals as a deployment gate — and how to know when they drift]] — "feed failures back into the golden set"
+- [[Source Notes/notes-on-performance-drift-in-agent-systems|Notes on: Performance Drift in Agent Systems]] — "**A golden set is the only absolute reference when everything else drifts.**"
 - [[Source Notes/notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow|Notes on: Why Did Your LLM Golden Dataset Go Stale? A Maintenance and Sampling Workflow]] — "a dataset health dashboard comparing a recent production window against the golden set"
 - [[Evergreen Notes/frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest|Trigger-based re-audits, not calendar re-checks, keep judges honest]] — "the golden set, 100-500 human-adjudicated cases frozen at least six months"
 

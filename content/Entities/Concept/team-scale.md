@@ -2,6 +2,8 @@
 title: "team scale"
 ---
 
+Team scale is a condition where multiple agents write without a single reviewer, so pages can be overwritten last-write-wins and write governance plus weekly fidelity checks are needed.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

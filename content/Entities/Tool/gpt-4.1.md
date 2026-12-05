@@ -2,6 +2,8 @@
 title: "GPT-4.1"
 ---
 
+GPT-4.1 is a model evaluated in behavioral, long-context and compaction settings, including refusals and verbatim output of reasoning.
+
 **Type:** Tool  
 **Mentioned in:** 3 notes
 

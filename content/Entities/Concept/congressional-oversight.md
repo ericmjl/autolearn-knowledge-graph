@@ -2,6 +2,8 @@
 title: "Congressional oversight"
 ---
 
+Congressional oversight is the exercise of checks and controls by Congress over U.S. federal agencies and other institutions.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

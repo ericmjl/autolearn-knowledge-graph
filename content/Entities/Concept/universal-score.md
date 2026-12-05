@@ -2,6 +2,8 @@
 title: "universal score"
 ---
 
+A universal score is a single composite threshold applied across systems; the ASI is a starting scaffold, not one.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

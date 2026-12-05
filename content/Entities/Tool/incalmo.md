@@ -3,11 +3,12 @@ title: "Incalmo"
 ---
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure|Cybersecurity evals reward outcomes over methods and harness structure]] — "Incalmo jumped success from 3 of 40 networks to 37 of 40"
+- [[Source Notes/notes-on-patterns-for-building-cybersecurity-evals|Notes on: Patterns for Building Cybersecurity Evals]] — "Incalmo, which decouples planning (scan, lateral move, escalate, find, exfiltrate) from execution with auxiliary state and attack-graph services"
 
 ## Relations
 

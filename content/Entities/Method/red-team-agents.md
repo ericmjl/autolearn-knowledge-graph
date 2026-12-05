@@ -2,7 +2,7 @@
 title: "red-team agents"
 ---
 
-Red-team agents are agents used to probe containment setups and find escape paths and side channels.
+Red-team agents are agents used to probe isolation and containment, including covert channels and sandbox or microVM escapes.
 
 **Type:** Method  
 **Mentioned in:** 3 notes

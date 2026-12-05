@@ -24,3 +24,16 @@ Ustaomeroglu and Qu prepare a Representational Effective Theory (RET) monitor be
 - **RET-guided reward shaping keeps hacking near zero even at doubled training duration.** Reward shaping with the frozen RET monitor keeps hacking near zero across 720 optimizer steps (2x original) and increases final held-out test-pass rates without hacking compared with unguided training.
 - **Unsupervised RET reveals interpretable macrostates of how reward hacking unfolds.** Clustering macrostates traces progression from mathematical problem solving to exploit-related reasoning and implementation, and average hack-associated cluster similarity rises before the first passage annotated as hacking.
 - **Direct loss penalties defeat the frozen monitor over training.** By step 720, known hacking responses fed through models trained with direct penalties no longer trigger the frozen monitor's original alarm rules, motivating monitor updates or recalibration during direct-penalty training; reward shaping keeps RET detecting nearly all such responses across seeds.
+
+## Entities mentioned
+
+- [[Entities/Concept/honest-problem-solving|honest problem solving]] (Concept)
+- [[Entities/Concept/macrostates|macrostates]] (Concept)
+- [[Entities/Concept/reward-hacking|reward hacking]] (Concept)
+- [[Entities/Concept/shaping-reward|Shaping reward]] (Concept)
+- [[Entities/Concept/synthetic-off-policy-text|synthetic off-policy text]] (Concept)
+- [[Entities/Method/difference-of-means-baseline|difference-of-means baseline]] (Method)
+- [[Entities/Method/direct-loss-penalties|direct loss penalties]] (Method)
+- [[Entities/Method/linear-probe|linear probe]] (Method)
+- [[Entities/Method/ret|RET]] (Method)
+- [[Entities/Metric/auroc|AUROC]] (Metric)

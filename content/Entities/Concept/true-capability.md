@@ -2,6 +2,8 @@
 title: "true capability"
 ---
 
+True capability is the actual ability that a pass rate can conceal; a 100% pass rate can hide 68% true capability.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,8 +2,6 @@
 title: "Multi-Hop QA"
 ---
 
-Multi-Hop QA is a benchmark of multi-hop question answering used to evaluate models.
-
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

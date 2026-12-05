@@ -2,6 +2,8 @@
 title: "verbosity bias"
 ---
 
+Verbosity bias is an LLM-as-judge evaluation bias in which longer responses win even when shorter is more appropriate.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

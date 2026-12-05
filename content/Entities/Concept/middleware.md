@@ -2,6 +2,8 @@
 title: "middleware"
 ---
 
+Middleware is a first-class design abstraction that mediates agent actions and provides means to govern resource access and agent coordination.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

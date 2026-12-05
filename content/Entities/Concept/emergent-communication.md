@@ -2,6 +2,8 @@
 title: "emergent communication"
 ---
 
+Emergent communication is the spontaneous compressed shorthand, domain-specific metaphors, and opaque dialects that autonomous LLM agents develop over extended horizons without strict protocol constraints.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

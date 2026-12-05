@@ -2,6 +2,8 @@
 title: "sampling gap"
 ---
 
+The sampling gap is the gap between multi-agent accuracy and baselines matched on sample count or budget; it is negative in every study that reports both baselines.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

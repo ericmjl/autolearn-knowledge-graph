@@ -2,6 +2,8 @@
 title: "cumulative cost"
 ---
 
+Cumulative cost is the total cost of reaching a context-window size C; it grows roughly as C^2.5, so doubling the window costs about 6x.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

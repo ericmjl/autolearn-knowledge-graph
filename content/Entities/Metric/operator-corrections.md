@@ -2,6 +2,8 @@
 title: "operator corrections"
 ---
 
+Operator corrections are a metric used to measure how often operators correct the agent, used to track the behavioral cost of context compaction.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

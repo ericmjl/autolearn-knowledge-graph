@@ -2,6 +2,8 @@
 title: "discipline-level playbook"
 ---
 
+A discipline-level playbook is the shared playbook that evolved harnesses instantiate across languages and models, while their ecosystem machinery stays near-disjoint.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

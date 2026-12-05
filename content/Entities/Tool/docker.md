@@ -5,11 +5,12 @@ title: "Docker"
 Docker is a software tool used to run vulnerable targets in a sandbox for benchmarks.
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure|Cybersecurity evals reward outcomes over methods and harness structure]] — "every benchmark runs the vulnerable target in Docker"
+- [[Source Notes/notes-on-patterns-for-building-cybersecurity-evals|Notes on: Patterns for Building Cybersecurity Evals]] — "A sandboxed target (Docker containers)"
 
 ## Relations
 

@@ -2,6 +2,8 @@
 title: "microVMs"
 ---
 
+microVMs are separate isolated environments in which red-team agents run on shared hosts, with no network connection and no shared writable files.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

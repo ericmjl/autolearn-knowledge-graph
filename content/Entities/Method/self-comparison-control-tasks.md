@@ -2,6 +2,8 @@
 title: "self-comparison control tasks"
 ---
 
+Self-comparison control tasks detect position bias by comparing a response against itself in both positions; a tie is expected, and any other result reveals position bias.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

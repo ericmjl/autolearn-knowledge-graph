@@ -2,6 +2,8 @@
 title: "TRIAGE"
 ---
 
+TRIAGE is a method that routes failure signals through a fixed typed attribution schema and records each edit as a falsifiable contract with predicted fixes and regressions scored next round.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

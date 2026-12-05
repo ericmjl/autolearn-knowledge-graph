@@ -2,6 +2,8 @@
 title: "silent parser fallback"
 ---
 
+A silent parser fallback is a technique that can promote a syntactically broken prompt as the winning candidate by improving the metric.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

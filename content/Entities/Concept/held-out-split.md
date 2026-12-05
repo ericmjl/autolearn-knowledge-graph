@@ -2,6 +2,8 @@
 title: "held-out split"
 ---
 
+A disjoint set of instances reserved for final evaluation on the promoted checkpoint, never used to propose, score, or select an edit.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

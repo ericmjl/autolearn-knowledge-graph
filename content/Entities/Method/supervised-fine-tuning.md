@@ -2,6 +2,8 @@
 title: "supervised fine-tuning"
 ---
 
+Supervised fine-tuning is a training step used to train a model on label-faithful trajectories, followed by GRPO.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

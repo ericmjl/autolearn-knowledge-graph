@@ -25,3 +25,21 @@ Ventor-QTest audits hosted open-weight model APIs by formalizing hosted model ro
 - **EFL varies by route.** Across seven route snapshots, 20-run sequence probes reveal route-specific EFL variation.
 - **AFL and EFL correlate weakly with GPQA-Diamond accuracy but EFL tracks Terminal-Bench decline.** AFL and EFL have little detectable route-level association with GPQA-Diamond accuracy; pronounced EFL coincides with a decline in Terminal-Bench pass rate as task exposure increases.
 - **AFL and EFL should be reported jointly, especially for long-horizon agentic tasks.** The results motivate reporting AFL and EFL jointly, particularly when auditing long-horizon agentic tasks.
+
+## Entities mentioned
+
+- [[Entities/Concept/hosted-model-routing|hosted model routing]] (Concept)
+- [[Entities/Concept/long-horizon-agentic-tasks|long-horizon agentic tasks]] (Concept)
+- [[Entities/Concept/stochastic-process|stochastic process]] (Concept)
+- [[Entities/Method/composite-black-box-audit|composite black-box audit]] (Method)
+- [[Entities/Method/logprob-derived-coarsened-kl-comparator|logprob-derived coarsened-KL comparator]] (Method)
+- [[Entities/Method/long-sequence-component|long-sequence component]] (Method)
+- [[Entities/Method/repeated-request-component|repeated-request component]] (Method)
+- [[Entities/Tool/hosted-open-weight-model-apis|hosted open-weight model APIs]] (Tool)
+- [[Entities/Tool/ventor-qtest|Ventor-QTest]] (Tool)
+- [[Entities/Dataset/gpqa-diamond|GPQA-Diamond]] (Dataset)
+- [[Entities/Dataset/terminal-bench|Terminal-Bench]] (Dataset)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/afl|AFL]] (Metric)
+- [[Entities/Metric/efl|EFL]] (Metric)
+- [[Entities/Metric/pass-rate|pass rate]] (Metric)

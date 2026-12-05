@@ -2,6 +2,8 @@
 title: "regex scan"
 ---
 
+A regex scan is a check over agent trajectories that misses 77% of unsafe actions, so only a full read of the trajectory catches them.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

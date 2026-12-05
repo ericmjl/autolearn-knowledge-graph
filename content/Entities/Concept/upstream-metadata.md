@@ -2,6 +2,8 @@
 title: "upstream metadata"
 ---
 
+Upstream metadata is the infrastructure needed for freshness scoring, including last_verified, updated_at and owner fields on every document.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

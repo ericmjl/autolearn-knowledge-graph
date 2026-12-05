@@ -5,11 +5,12 @@ title: "Adaptive delegation"
 Adaptive delegation is the pattern where each successful AI-assisted task raises the learner's tendency to delegate further and lowers the skill available for the next independent task, so harm grows across weeks rather than minutes.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/adaptive-delegation-compounds-skill-loss-past-the-single-session-effect|Adaptive delegation compounds skill loss past the single-session effect]] — "Adaptive delegation compounds skill loss past the single-session effect"
+- [[Source Notes/notes-on-path-dependence-under-adaptive-ai-delegation-oscholar|Notes on: Path Dependence under Adaptive AI Delegation \| Oscholar]] — "With adaptive delegation, the coupled system has two attracting equilibria separated by the stable manifold of an interior saddle."
 
 ## Relations
 

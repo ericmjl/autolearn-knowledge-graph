@@ -2,6 +2,8 @@
 title: "Reasoning models"
 ---
 
+Reasoning models trade compute for accuracy: they generate step-by-step analysis, outperform GPT-4o on math/logic tasks, and require more computational resources per query.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

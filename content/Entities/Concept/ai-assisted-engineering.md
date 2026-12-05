@@ -2,6 +2,8 @@
 title: "AI-assisted engineering"
 ---
 
+AI-assisted engineering is the stance of leveraging AI aggressively while remaining accountable for the software.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

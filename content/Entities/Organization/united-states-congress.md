@@ -2,6 +2,8 @@
 title: "United States Congress"
 ---
 
+The United States Congress is the body that exercises congressional oversight over U.S. federal agencies and other institutions.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

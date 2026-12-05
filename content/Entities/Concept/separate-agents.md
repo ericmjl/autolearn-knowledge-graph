@@ -2,6 +2,8 @@
 title: "separate agents"
 ---
 
+Separate agents are warranted only for genuinely hard isolation, such as different runtimes, different secrets, or different hosts.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

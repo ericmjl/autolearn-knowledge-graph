@@ -2,6 +2,8 @@
 title: "ecosystem margin"
 ---
 
+Ecosystem margin is the gap left when a portable evolved harness does not reach the native ceiling, demanding native re-evolution on heavy ecosystems.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

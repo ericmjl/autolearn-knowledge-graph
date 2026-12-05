@@ -2,6 +2,8 @@
 title: "prompt caching"
 ---
 
+Prompt caching is a technique that multiplies the constant, not the exponent, in token-cost growth.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

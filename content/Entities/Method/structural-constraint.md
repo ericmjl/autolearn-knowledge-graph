@@ -2,6 +2,8 @@
 title: "structural constraint"
 ---
 
+A structural constraint is a constraint on output order that gives reliable gains when rubric rewriting does not.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

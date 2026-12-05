@@ -25,3 +25,18 @@ According to the article, a CI eval gate protects the moment of deploy but canno
 - **Shadow evals turn production failures into new golden cases.** A shadow eval samples real de-identified inputs (for example 5% of live decisions) using a deterministic hash of the id rather than RNG, scores the actual decisions asynchronously off the hot path, and feeds failures into a review queue as candidate new golden cases.
 - **Watch trends and early-warning signals, not points.** Human override rate up, confidence distribution shift, judge disagreement ratio up, and abstention rate up all smell like drift. A single bad hour is noise; a two-week slide is drift.
 - **When drift fires, investigate then re-baseline.** Confirm the signal is real (meaningful plus 2-sigma), localize it by slice and capability, find the cause (model update, prompt change, input shift), fix via the normal change process, then re-baseline once validated. The article rejects auto-rollback.
+
+## Entities mentioned
+
+- [[Entities/Concept/auto-re-baselining|auto re-baselining]] (Concept)
+- [[Entities/Concept/drift|drift]] (Concept)
+- [[Entities/Concept/golden-set|golden set]] (Concept)
+- [[Entities/Concept/known-good-release|known-good release]] (Concept)
+- [[Entities/Concept/pre-deploy-gate|pre-deploy gate]] (Concept)
+- [[Entities/Concept/slow-leaks|slow leaks]] (Concept)
+- [[Entities/Method/deterministic-hash|deterministic hash]] (Method)
+- [[Entities/Method/shadow-eval|shadow eval]] (Method)
+- [[Entities/Method/significance-check|significance check]] (Method)
+- [[Entities/Method/two-proportion-z-test|two-proportion z-test]] (Method)
+- [[Entities/Tool/ci|CI]] (Tool)
+- [[Entities/Metric/pass-rate|pass rate]] (Metric)

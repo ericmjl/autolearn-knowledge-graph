@@ -25,3 +25,18 @@ This page from Learn Mechanistic Interpretability traces how activation probes m
 - **Cascades route only the uncertain band to expensive classifiers.** Anthropic's cascade defers about 5.5% of traffic and cuts cost 5.4x; Google's defers about 8% and achieves accuracy better than the LLM classifier alone at roughly 1/50th the inference cost.
 - **Probes cost roughly 377K FLOPs per token vs 8B FLOPs for a small external classifier.** A multi-layer linear probe on a 27B-parameter model runs over 10,000x lower cost than LLM-based classifiers, while Anthropic's production system holds a 0.05% false-refusal rate (about 1 in 2,000 legitimate requests) after 1,736 cumulative hours of red-teaming across ~198,000 attempts.
 - **Cascade thresholds trade accuracy against cost and must be widened in safety-critical settings.** Too-narrow uncertain band pushes borderline cases to the probe, increasing false positives and false negatives; too-wide a band escalates too much traffic and approaches full-classifier cost; safety-critical systems should widen the band to escalate more aggressively.
+
+## Entities mentioned
+
+- [[Entities/Concept/distribution-shift|distribution shift]] (Concept)
+- [[Entities/Concept/sequence-length-mismatch|Sequence-length mismatch]] (Concept)
+- [[Entities/Method/cascade|cascade]] (Method)
+- [[Entities/Method/max-of-rolling-means-attention|Max of Rolling Means Attention]] (Method)
+- [[Entities/Method/multi-layer-linear-probe|Multi-layer linear probe]] (Method)
+- [[Entities/Method/multimax|MultiMax]] (Method)
+- [[Entities/Method/standard-attention|Standard attention]] (Method)
+- [[Entities/Tool/llm-classifiers|LLM classifiers]] (Tool)
+- [[Entities/Metric/false-negative-rates|false-negative rates]] (Metric)
+- [[Entities/Metric/false-refusal-rate|False-refusal rate]] (Metric)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Organization/google|Google]] (Organization)

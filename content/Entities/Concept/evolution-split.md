@@ -2,7 +2,7 @@
 title: "evolution split"
 ---
 
-An evolution split is a 20-instance set used to score checkpoints for non-regression gating.
+The evolution split is the 20-instance set used to score edits checkpoint-level for non-regression gating, separate from the held-out split reserved for final evaluation.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

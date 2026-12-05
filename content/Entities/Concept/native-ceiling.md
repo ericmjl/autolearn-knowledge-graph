@@ -2,6 +2,8 @@
 title: "native ceiling"
 ---
 
+The native ceiling is the limit that a portable self-evolution core does not reach, leaving an ecosystem margin.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

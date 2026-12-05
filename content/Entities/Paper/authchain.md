@@ -2,6 +2,8 @@
 title: "AuthChain"
 ---
 
+AuthChain is a single-document poisoning attack against Retrieval-Augmented Generation systems.
+
 **Type:** Paper  
 **Mentioned in:** 2 notes
 

@@ -2,6 +2,8 @@
 title: "verbatim tail"
 ---
 
+The verbatim tail is the text preserved verbatim across compaction; enlarging it is the dominant lever rather than widening the window.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

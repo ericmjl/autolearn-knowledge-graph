@@ -2,6 +2,8 @@
 title: "spec.md"
 ---
 
+spec.md is a detailed specification covering requirements, architecture, data models and testing strategy, brainstormed with AI and used to produce a step-by-step plan.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 
