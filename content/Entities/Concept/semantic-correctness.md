@@ -5,11 +5,12 @@ title: "semantic correctness"
 Semantic correctness is the plausible entity inferred rather than retrieved, the answer the evidence does not support; it cannot be promoted into a gate.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/gates-automate-ending-the-run-but-semantics-need-an-external-check|Gates automate ending the run, but semantics need an external check]] — "zero-effect detection and syntactic correctness do not share a failure mode with the work and can run fully automated, but semantic correctness - the plausible entity inferred rather than retrieved, the answer the evidence does not support - cannot be promoted into a gate."
+- [[Source Notes/notes-on-ears-explanatory-abstention-for-reliable-sub-agent-modeling-in-large-scale-multi-agent|Notes on: EARS: Explanatory Abstention for Reliable Sub-Agent Modeling in Large-Scale Multi-Agent Systems]] — "the gains for EARS concentrate in segmentation, where semantic correctness rises from 61.9% to 82.7%"
 
 ## Relations
 

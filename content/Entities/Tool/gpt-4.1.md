@@ -2,14 +2,13 @@
 title: "GPT-4.1"
 ---
 
-GPT-4.1 is a model; trained confession cuts undetected successful attacks for it from 56% to 6%.
-
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/behavioral-self-awareness-transfers-across-personas-but-not-across-trigger-directions|Behavioral self-awareness transfers across personas but not across trigger directions]] — "cutting undetected successful attacks from 56% to 6% for GPT-4.1."
+- [[Source Notes/notes-on-context-rot-how-increasing-input-tokens-impacts-llm-performance|Notes on: Context Rot: How Increasing Input Tokens Impacts LLM Performance]] — "GPT-4.1 refuses about 2.55% of tasks"
 
 ## Relations
 

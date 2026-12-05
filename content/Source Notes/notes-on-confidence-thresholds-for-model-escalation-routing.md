@@ -28,6 +28,14 @@ OpenRouter's guide on confidence-based escalation for model routing: a cheap mod
 
 ## Entities mentioned
 
+- [[Entities/Concept/calibrated-probability|calibrated probability]] (Concept)
+- [[Entities/Concept/confidence-based-escalation|confidence-based escalation]] (Concept)
+- [[Entities/Concept/routing-code|routing code]] (Concept)
+- [[Entities/Concept/self-confidence-score|self-confidence score]] (Concept)
+- [[Entities/Concept/self-reported-confidence|self-reported confidence]] (Concept)
+- [[Entities/Concept/stronger-model|stronger model]] (Concept)
+- [[Entities/Method/free-text|free text]] (Method)
+- [[Entities/Method/structured-outputs|structured outputs]] (Method)
 - [[Entities/Tool/openrouter|OpenRouter]] (Tool)
 - [[Entities/Metric/error-rate|Error rate]] (Metric)
 - [[Entities/Metric/escalation-rate|escalation rate]] (Metric)

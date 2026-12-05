@@ -24,3 +24,18 @@ Chroma's technical report evaluates 18 frontier and open-weights LLMs across nee
 - **Focused prompts beat full prompts by a wide margin.** On LongMemEval, full 113k-token prompts force retrieval plus reasoning in one call and underperform focused ~300-token prompts across Claude, GPT, Gemini, and Qwen families even with thinking modes enabled.
 - **Position of the needle does not matter much for retrieval.** Testing across 11 needle positions shows no notable variation in performance for the NIAH task.
 - **Refusals and non-attempts appear at long lengths.** In the repeated-words task across up to 10,000 words, GPT-4.1 refuses about 2.55% of tasks (typically starting around 2,500 words) and Sonnet 3.5 outperforms newer Claude models up to its 8,192-token output limit.
+
+## Entities mentioned
+
+- [[Entities/Concept/context-engineering|context engineering]] (Concept)
+- [[Entities/Concept/context-rot|context rot]] (Concept)
+- [[Entities/Concept/context-size|context size]] (Concept)
+- [[Entities/Tool/claude-models|Claude models]] (Tool)
+- [[Entities/Tool/gpt-models|GPT models]] (Tool)
+- [[Entities/Tool/gpt-4.1|GPT-4.1]] (Tool)
+- [[Entities/Tool/sonnet-3.7|Sonnet 3.7]] (Tool)
+- [[Entities/Tool/text-embedding-3-small|text-embedding-3-small]] (Tool)
+- [[Entities/Dataset/longmemeval|LongMemEval]] (Dataset)
+- [[Entities/Dataset/needle-in-a-haystack|Needle-in-a-haystack]] (Dataset)
+- [[Entities/Dataset/repeated-words-replication-task|repeated-words replication task]] (Dataset)
+- [[Entities/Organization/chroma|Chroma]] (Organization)

@@ -6,7 +6,7 @@ SWE-Bench Verified is a benchmark used to measure agent pass rates on software-e
 
 **Type:** Dataset  
 **Also called:** SWE-Bench, SWE-bench-verified  
-**Mentioned in:** 11 notes
+**Mentioned in:** 13 notes
 
 ## Notes that mention it
 
@@ -19,6 +19,8 @@ SWE-Bench Verified is a benchmark used to measure agent pass rates on software-e
 - [[Source Notes/notes-on-acm-agentic-context-management-for-long-horizon-tasks|Notes on: ACM: Agentic Context Management for Long Horizon Tasks]] — "lifting Qwen3.5-9B by 27% on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over the ReAct baseline"
 - [[Source Notes/notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity|Notes on: Agents Explore but Agents Ignore: LLMs Lack Environmental Curiosity]] — "On SWE-Bench, discovery reaches 53.4-98.2% while interaction stays in the 5.9-17.4% band."
 - [[Source Notes/notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab|Notes on: Capable language models can outgrow the benefits of collaboration – MIT Media Lab]] — "in 94% of validation configurations on SWE-bench Verified and Terminal-Bench"
+- [[Source Notes/notes-on-demystifying-evals-for-ai-agents|Notes on: Demystifying evals for AI agents]] — "SWE-Bench Verified went from 30% to >80%"
+- [[Source Notes/notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org|Notes on: Designing Tools for Agents: The Agent-Computer Interface \| AgentEngineering.org]] — "Claude Sonnet 3.5 reached state-of-the-art on SWE-bench Verified after precise refinements to tool descriptions"
 - [[Source Notes/notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for|Notes on: SWE-MeM and the Case for Learned Compaction: What Adaptive Memory Management Means for Codex CLI Sessions]] — "On SWE-Bench Verified with a 32K budget"
 - [[Evergreen Notes/proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse|Proactive selective compaction beats fixed thresholds on cache reuse]] — "reaches 60.2% resolve on SWE-Bench Verified at 32K"
 
@@ -30,6 +32,7 @@ SWE-Bench Verified is a benchmark used to measure agent pass rates on software-e
 - used to evaluate [[Entities/Method/acm-post-trained|ACM-Post-Trained]] — "ACM-Post-Trained improves a 9B model by 27% on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over ReAct" ([[Evergreen Notes/long-horizon-agents-need-agent-initiated-context-management-not-just-bigger-windows|Long-horizon agents need agent-initiated context management, not just bigger windows]])
 - used to evaluate [[Entities/Method/acm-post-trained|ACM-Post-Trained]] — "ACM-Post-Trained improves Qwen3.5-9B by 27% relative on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over ReAct" ([[Source Notes/notes-on-acm-agentic-context-management-for-long-horizon-tasks|Notes on: ACM: Agentic Context Management for Long Horizon Tasks]])
 - used to evaluate [[Entities/Concept/capability-saturation-threshold|capability-saturation threshold]] — "an empirical capability-saturation threshold (roughly 45% baseline) predicts the sign of multi-agent gains in 94% of validation configurations on SWE-bench Verified and Terminal-Bench." ([[Source Notes/notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab|Notes on: Capable language models can outgrow the benefits of collaboration – MIT Media Lab]])
+- used to evaluate [[Entities/Tool/claude-sonnet-4.5|Claude Sonnet-4.5]] — "Claude Sonnet 3.5 reached state-of-the-art on SWE-bench Verified after precise refinements to tool descriptions" ([[Source Notes/notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org|Notes on: Designing Tools for Agents: The Agent-Computer Interface \| AgentEngineering.org]])
 - used to evaluate [[Entities/Method/learned-policy|learned policy]] — "The learned policy, proactive triggers plus selective span compression, reaches 60.2% resolve on SWE-Bench Verified at 32K" ([[Evergreen Notes/proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse|Proactive selective compaction beats fixed thresholds on cache reuse]])
 - used to evaluate [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] — "LLM-as-a-judge analysis shows deliberate rejection occurs in zero cases; on SWE-Bench, no-acknowledgment rates exceed 96%" ([[Source Notes/notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity|Notes on: Agents Explore but Agents Ignore: LLMs Lack Environmental Curiosity]])
 - used to evaluate [[Entities/Concept/multi-agent-coordination|multi-agent coordination]] — "the threshold correctly predicts the effect of multi-agent coordination on performance in 94% of validation configurations on SWE-bench Verified and Terminal-Bench." ([[Source Notes/notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab|Notes on: Capable language models can outgrow the benefits of collaboration – MIT Media Lab]])

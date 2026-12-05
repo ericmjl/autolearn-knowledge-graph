@@ -2,7 +2,7 @@
 title: "provenance"
 ---
 
-Provenance is an open problem in retrieval-augmented generation, alongside world-knowledge updating.
+Provenance is the origin of messages or content, especially whether a line came from the user or was forged; flattening can destroy it before a summarizer runs.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

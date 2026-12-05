@@ -5,11 +5,12 @@ title: "Epi-Scale"
 Epi-Scale is a synthetic stress test with 2,250 adversarial records.
 
 **Type:** Dataset  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/grounding-alone-cannot-show-which-source-controlled-the-answer|Grounding alone cannot show which source controlled the answer]] — "On the Epi-Scale synthetic stress test"
+- [[Source Notes/notes-on-does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-knowledge|Notes on: Does RAG Know When Retrieval Is Wrong? Diagnosing Context Compliance under Knowledge Conflict]] — "On 2,250 Epi-Scale adversarial records"
 
 ## Relations
 

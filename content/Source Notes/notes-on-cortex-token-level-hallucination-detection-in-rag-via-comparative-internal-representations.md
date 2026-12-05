@@ -24,3 +24,17 @@ CORTEX is a post-hoc, token-level hallucination detection method for retrieval-a
 - **CORTEX wins token-level detection across both benchmarks and all three LLMs.** On RAGTruth and HalluRAG with Llama-3.1-8B, Qwen3-8B and Mistral-7B, CORTEX achieves the best token-level AP and AUROC in every setting (e.g. Qwen token-level AP 0.5940 and AUROC 0.9372 on RAGTruth), with all components contributing gains in ablations (0.4732 -> 0.5335 -> 0.5940).
 - **Answer-level detection needs more than token-level signals.** Aggregating token-level scores by max token score gives competitive answer-level performance, but some answer-level baselines still lead, so the authors conclude token-level and answer-level detection are complementary problems rather than interchangeable ones.
 - **The generator can stay closed-weight; an open-weight post-hoc model does the detecting.** The closed-weight generator (e.g. an API model) produces the answer; a separate open-weight LLM exposes hidden states and attention weights and performs the analysis, so no modification of the generation pipeline is needed.
+
+## Entities mentioned
+
+- [[Entities/Concept/rag|RAG]] (Concept)
+- [[Entities/Method/contextual-residual|contextual residual]] (Method)
+- [[Entities/Method/cortex|CORTEX]] (Method)
+- [[Entities/Method/label-persistence-smoothing|label-persistence smoothing]] (Method)
+- [[Entities/Tool/llama-3.1-8b|Llama-3.1-8B]] (Tool)
+- [[Entities/Tool/mistral-7b|Mistral-7B]] (Tool)
+- [[Entities/Tool/qwen-3-8b|Qwen 3 8B]] (Tool)
+- [[Entities/Dataset/hallurag|HalluRAG]] (Dataset)
+- [[Entities/Dataset/ragtruth|RAGTruth]] (Dataset)
+- [[Entities/Metric/ap|AP]] (Metric)
+- [[Entities/Metric/auroc|AUROC]] (Metric)

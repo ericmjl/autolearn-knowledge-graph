@@ -2,10 +2,10 @@
 title: "pass rate"
 ---
 
-Pass rate is a metric for scoring evaluation outcomes, used in deploy-time gates and to compare how often a model solves a task; averages can hide per-task gaps.
+Pass rate is a measure of how often tasks are solved, used to gate deploys, compare capability, and track drift.
 
 **Type:** Metric  
-**Mentioned in:** 4 notes
+**Mentioned in:** 6 notes
 
 ## Notes that mention it
 
@@ -13,6 +13,8 @@ Pass rate is a metric for scoring evaluation outcomes, used in deploy-time gates
 - [[Evergreen Notes/a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them|A CI gate misses slow leaks; baselines and shadow evals catch them]] — "The deploy-time gate fails the build when pass rate drops below a bar"
 - [[Evergreen Notes/eval-graders-should-turn-scores-into-a-baseline-decision-not-a-headline|Eval graders should turn scores into a baseline decision, not a headline]] — "Average pass rate hides the gap between a model that solves a task every time and one that solves it one time in three"
 - [[Evergreen Notes/extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing|Extreme fidelity loss, not average accuracy, exposes degraded hosted routing]] — "decline in Terminal-Bench pass rate as task exposure increases"
+- [[Source Notes/notes-on-demystifying-evals-for-ai-agents|Notes on: Demystifying evals for AI agents]] — "Capability evals start at a low pass rate"
+- [[Source Notes/notes-on-ears-explanatory-abstention-for-reliable-sub-agent-modeling-in-large-scale-multi-agent|Notes on: EARS: Explanatory Abstention for Reliable Sub-Agent Modeling in Large-Scale Multi-Agent Systems]] — "Overall pass rate rises from 68.5% (baseline) to 70.5% with prompt-only abstention and 78.9% with EARS fine-tuning"
 
 ## Relations
 

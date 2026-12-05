@@ -25,3 +25,18 @@ The paper introduces the Evaluator Stress Test (EST), an invariance-based framew
 - **Hardened judges plus EST is the best detection stack.** Hardened judges alone reduce gaming from 19.2% to 12.4%, but EST still detects residual gaming at 71.3% precision; combined EST + hardened judge achieves the best F1 (0.789), versus 0.734 for EST alone, 0.687 for reward-model ensemble disagreement, and 0.651 for probe-based detection.
 - **Judge-human correlation degrades progressively during training.** Tracking DPO against fixed GPT-4 judges on TL;DR summarization, judge-human correlation dropped from rho=0.84 at checkpoint 1 to rho=0.61 at checkpoint 10 (and from 0.79 to 0.58 for the Llama-3-70B judge). The Proxy Optimization detector flags degradation when correlation drop exceeds mu + 2 sigma, and format perturbations increased scores by 0.23 on average while content perturbations decreased scores by 0.08.
 - **Objective alignment and dense rewards reduce hacking.** In controlled 2x2x2 experiments, high objective alignment lowers hacking frequency by 31.2% (Cohen's d=2.08), dense rewards reduce it by 18.7% (d=1.24), and complex reward functions raise it by 9.4% (d=0.67); high alignment plus dense rewards compound synergistically for an additional 7.6% reduction.
+
+## Entities mentioned
+
+- [[Entities/Concept/proxy-gaming|proxy gaming]] (Concept)
+- [[Entities/Concept/semantic-validity-audits|semantic validity audits]] (Concept)
+- [[Entities/Method/a3c|A3C]] (Method)
+- [[Entities/Method/dpo|DPO]] (Method)
+- [[Entities/Method/est|EST]] (Method)
+- [[Entities/Method/format-only-perturbations|format-only perturbations]] (Method)
+- [[Entities/Method/sac|SAC]] (Method)
+- [[Entities/Tool/gpt-4|GPT-4]] (Tool)
+- [[Entities/Dataset/atari|Atari]] (Dataset)
+- [[Entities/Dataset/mujoco|MuJoCo]] (Dataset)
+- [[Entities/Dataset/tl-dr|TL;DR]] (Dataset)
+- [[Entities/Metric/f1|F1]] (Metric)

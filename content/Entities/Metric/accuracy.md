@@ -5,7 +5,7 @@ title: "accuracy"
 Accuracy is a measure used to score how well a model, judge, or configuration performs, reported as a percentage.
 
 **Type:** Metric  
-**Mentioned in:** 13 notes
+**Mentioned in:** 15 notes
 
 ## Notes that mention it
 
@@ -21,6 +21,8 @@ Accuracy is a measure used to score how well a model, judge, or configuration pe
 - [[Source Notes/notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan|Notes on: AI Agents That Matter (Kapoor, Stroebl, Siegel, Nadgir, Narayanan)]] — "Current agent benchmarks and evaluation practices narrowly focus on accuracy without attention to other metrics."
 - [[Source Notes/notes-on-bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts|Notes on: Bad Genius: Counterfactual-Guided Harness Evolution Beyond Task-Specific Shortcuts]] — "removing the known shortcuts yields 38.30% accuracy for CHASE and 18.27% for HarnessEvolve."
 - [[Source Notes/notes-on-chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al|Notes on: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)]] — "reaches state-of-the-art accuracy on GSM8K"
+- [[Source Notes/notes-on-detect-hallucinations-for-rag-based-systems-amazon-web-services|Notes on: Detect hallucinations for RAG-based systems \| Amazon Web Services]] — "It scored 0.75 accuracy and 0.94 precision with 1 LLM call."
+- [[Source Notes/notes-on-does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-knowledge|Notes on: Does RAG Know When Retrieval Is Wrong? Diagnosing Context Compliance under Knowledge Conflict]] — "Standard RAG reaches only 15.0% accuracy"
 - [[Source Notes/notes-on-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt|Notes on: GitHub - paradime-io/dbt-llm-evals: The warehouse-native LLM evaluation package for dbt™ - monitor AI quality without data egress]] — "scores across criteria such as accuracy, relevance, tone, completeness and consistency"
 
 ## Relations
@@ -33,6 +35,7 @@ Accuracy is a measure used to score how well a model, judge, or configuration pe
 - measures [[Entities/Method/harnessevolve|HarnessEvolve]] — "removing the known shortcuts yields 38.30% accuracy for CHASE and 18.27% for HarnessEvolve." ([[Source Notes/notes-on-bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts|Notes on: Bad Genius: Counterfactual-Guided Harness Evolution Beyond Task-Specific Shortcuts]])
 - measures [[Entities/Tool/jev|Jev]] — "reaching 98.8% accuracy on an easy set at $0.88 per 1,000 profiles with Jev, versus 89.1% for Jev alone and 95.1% for Opus alone" ([[Evergreen Notes/escalation-thresholds-come-from-measured-error-rates-per-score-band|Escalation thresholds come from measured error rates per score band]])
 - measures [[Entities/Tool/opus|Opus]] — "reaching 98.8% accuracy on an easy set at $0.88 per 1,000 profiles with Jev, versus 89.1% for Jev alone and 95.1% for Opus alone" ([[Evergreen Notes/escalation-thresholds-come-from-measured-error-rates-per-score-band|Escalation thresholds come from measured error rates per score band]])
+- measures [[Entities/Method/standard-rag|Standard RAG]] — "Under worst-case misconception injection, Standard RAG reaches only 15.0% accuracy." ([[Source Notes/notes-on-does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-knowledge|Notes on: Does RAG Know When Retrieval Is Wrong? Diagnosing Context Compliance under Knowledge Conflict]])
 - measures [[Entities/Method/static-unweighted-majority-voting|static unweighted majority voting]] — "Static unweighted majority voting already lifts accuracy 5-14 points" ([[Evergreen Notes/capability-dependent-judge-leniency-calls-for-calibrated-multi-judge-ensembles|Capability-dependent judge leniency calls for calibrated multi-judge ensembles]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

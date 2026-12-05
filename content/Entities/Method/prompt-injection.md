@@ -5,14 +5,15 @@ title: "prompt-injection"
 Prompt injection is a technique that tricks a model into following instructions it should not, including exfiltrating private data.
 
 **Type:** Method  
-**Also called:** prompt injection  
-**Mentioned in:** 3 notes
+**Also called:** Prompt injection, prompt injection  
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/encrypted-reasoning-traces-replay-as-trusted-state-across-sessions|Encrypted reasoning traces replay as trusted state across sessions]] — "The paper also shows a prompt-injection variant: trick a model into thinking about exfiltrating data as part of its trace"
 - [[Evergreen Notes/mcp-tool-mixing-expands-capability-but-risks-the-lethal-trifecta|MCP tool mixing expands capability but risks the lethal trifecta]] — "the trifecta—private data access, exposure to untrusted content, and external communication—enables prompt injection that can exfiltrate private data"
 - [[Source Notes/notes-on-breaking-claude-code-opus-5-auto-mode|Notes on: Breaking Claude Code Opus 5 Auto Mode]] — "protecting coding agents against prompt injection"
+- [[Source Notes/notes-on-detecting-intent-drift-in-ai-agents-with-runtime-behavioral-data-armo|Notes on: Detecting Intent Drift in AI Agents With Runtime Behavioral Data - ARMO]] — "Prompt injection (fastest, often under thirty seconds)"
 
 ## Relations
 

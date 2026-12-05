@@ -2,8 +2,6 @@
 title: "Gemini CLI"
 ---
 
-Gemini CLI is a tool that includes an in-prompt anti-injection rule.
-
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

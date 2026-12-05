@@ -6,12 +6,14 @@ Gemini 2.5 Flash is a model used as the low-cost classifier for routing and in a
 
 **Type:** Tool  
 **Also called:** Gemini 2.5 Flash  
-**Mentioned in:** 2 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/grounding-alone-cannot-show-which-source-controlled-the-answer|Grounding alone cannot show which source controlled the answer]] — "Gemini-2.5-Flash accuracy"
 - [[Evergreen Notes/model-routing-pays-only-when-the-price-gap-covers-the-judge-tax|Model routing pays only when the price gap covers the judge tax]] — "The classifier must run on the cheapest capable model, Gemini 2.5 Flash at ~$4/mo versus Sonnet at ~$36/mo"
+- [[Source Notes/notes-on-does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-knowledge|Notes on: Does RAG Know When Retrieval Is Wrong? Diagnosing Context Compliance under Knowledge Conflict]] — "(Gemini-2.5-Flash)"
+- [[Source Notes/notes-on-ears-explanatory-abstention-for-reliable-sub-agent-modeling-in-large-scale-multi-agent|Notes on: EARS: Explanatory Abstention for Reliable Sub-Agent Modeling in Large-Scale Multi-Agent Systems]] — "inference-time gating costs roughly $90K per month for a single gemini-2.5-flash judge"
 
 ## Relations
 

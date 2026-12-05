@@ -25,3 +25,10 @@ EARS reframes sub-agent abstention in centralized multi-agent systems as an inte
 - **Abstention is concentrated in sub-agents with weaker boundary coverage.** 23.8% of customer segmentation queries are predicted to require abstention versus fewer than 2% of analytics queries; the gains for EARS concentrate in segmentation, where semantic correctness rises from 61.9% to 82.7%.
 - **Offline fine-tuning beats inference-time judge gating on cost.** For 10M queries, inference-time gating costs roughly $90K per month for a single gemini-2.5-flash judge ($1.83M with four-judge consensus), while the one-time offline cost of EARS is $3,293 ($2,525 curation plus $768 training on eight H200 GPUs).
 - **Human annotation plus curated ensemble supervision outperforms human labels alone.** Human-annotated data raises the pass rate 10.2% relatively, but mixing human data with raw production interaction data injects label inconsistencies; EARS curation corrects these by retaining only high-agreement cases, adding a further 4.5% gain for consensus curation over single-judge curation.
+
+## Entities mentioned
+
+- [[Entities/Concept/semantic-correctness|semantic correctness]] (Concept)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Tool/gemini-2.5-flash|Gemini-2.5-Flash]] (Tool)
+- [[Entities/Metric/pass-rate|pass rate]] (Metric)

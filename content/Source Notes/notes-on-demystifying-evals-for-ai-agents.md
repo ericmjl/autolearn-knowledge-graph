@@ -24,3 +24,18 @@ Anthropic details how to design, build, and maintain evaluations for AI agents, 
 - **Graders should reward outcomes, not paths, and combine deterministic, model-based, and human graders.** Checking agents followed a specific sequence of tool calls is too rigid and results in brittle tests; it is often better to grade what the agent produced, not the path it took, using deterministic graders where possible, LLM graders where necessary, and human graders judiciously.
 - **Eval saturation makes scores deceptive and hides real progress.** An eval at 100% tracks regressions but provides no signal for improvement; SWE-Bench Verified went from 30% to >80%, and Qodo, initially unimpressed by Opus 4.5's one-shot coding evals, built a new agentic eval framework to better capture gains on longer, more complex tasks.
 - **Evals should be paired with production monitoring, A/B testing, transcript review, and systematic human studies rather than used in isolation.** No single evaluation layer catches every issue, like the Swiss Cheese Model; automated evals run at scale pre-launch and in CI/CD, production monitoring catches distribution drift post-launch, and manual transcript review builds intuition for failure modes.
+
+## Entities mentioned
+
+- [[Entities/Concept/agent-evals|agent evals]] (Concept)
+- [[Entities/Concept/capability-evals|capability evals]] (Concept)
+- [[Entities/Concept/one-shot-coding-evals|one-shot coding evals]] (Concept)
+- [[Entities/Concept/regression-evals|regression evals]] (Concept)
+- [[Entities/Concept/regression-suite|regression suite]] (Concept)
+- [[Entities/Concept/swiss-cheese-model|Swiss Cheese Model]] (Concept)
+- [[Entities/Tool/claude-code|Claude Code]] (Tool)
+- [[Entities/Tool/opus-4.5|Opus 4.5]] (Tool)
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)
+- [[Entities/Metric/pass-rate|pass rate]] (Metric)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Organization/qodo|Qodo]] (Organization)

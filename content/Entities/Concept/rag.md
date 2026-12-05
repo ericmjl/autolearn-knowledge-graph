@@ -2,10 +2,10 @@
 title: "RAG"
 ---
 
-RAG is a retrieval-and-generation approach that retrieves and re-incorporates external documents on every question, re-deriving knowledge from scratch rather than compiling it once.
+RAG (retrieval-augmented generation) is a concept in which external documents are retrieved and re-incorporated on every question, re-deriving knowledge from scratch each time.
 
 **Type:** Concept  
-**Mentioned in:** 5 notes
+**Mentioned in:** 8 notes
 
 ## Notes that mention it
 
@@ -14,6 +14,9 @@ RAG is a retrieval-and-generation approach that retrieves and re-incorporates ex
 - [[Evergreen Notes/debate-on-contested-questions-manufactures-agreement-instead-of-truth|Debate on contested questions manufactures agreement instead of truth]] — "The RAG evergreen reaches the same boundary from the model side"
 - [[Evergreen Notes/grounding-holds-only-when-every-rag-stage-fails-closed|Grounding holds only when every RAG stage fails closed]] — "RAG redistributes risk across the data pipeline, so each stage needs its own control"
 - [[Evergreen Notes/grounding-improves-when-hallucination-is-scored-per-failure-mode|Grounding improves when hallucination is scored per failure mode]] — "The mechanism: RAG combines two components that each carry their own failure point"
+- [[Source Notes/notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations|Notes on: CORTEX: Token-Level Hallucination Detection in RAG via Comparative Internal Representations]] — "retrieval-augmented generation (RAG)"
+- [[Source Notes/notes-on-dat-dynamic-alpha-tuning-for-hybrid-retrieval-in-retrieval-augmented-generation|Notes on: DAT: Dynamic Alpha Tuning for Hybrid Retrieval in Retrieval-Augmented Generation]] — "DAT (Dynamic Alpha Tuning) is a hybrid-retrieval framework for RAG that abandons fixed weighting between sparse (BM25) and dense retrieval."
+- [[Source Notes/notes-on-detect-hallucinations-for-rag-based-systems-amazon-web-services|Notes on: Detect hallucinations for RAG-based systems \| Amazon Web Services]] — "RAG reduces but does not remove hallucinations, so detection must run on the context-question-answer triple."
 
 ## Relations
 

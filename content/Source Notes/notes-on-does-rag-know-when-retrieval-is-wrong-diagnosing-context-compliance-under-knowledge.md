@@ -24,3 +24,15 @@ The paper asks whether a RAG model follows retrieved evidence or its parametric 
 - **Accuracy gains transfer across model families while causal sensitivity does not.** On Gemini-2.5-Flash, mistake injection drops CDD accuracy from 78.1% to 28.0% (64.1% sensitivity), but all three Claude CDD sensitivities fall within [-3%, +7%] at N=2,250, despite positive adversarial accuracy gains.
 - **CDD trades clean-context accuracy for adversarial robustness.** CDD scores 67.2% clean / 78.1% adversarial (72.23% harmonic mean) versus Standard RAG's 84.9% clean / 63.0% adversarial (72.33% harmonic mean), statistically tied overall.
 - **CDD-alpha routes only high-conflict samples to deep decomposition.** With a prompted contradiction gate at tau=0.7, 30.0% of samples route to deep CDD and 70% to Standard RAG, yielding 68.5% adversarial accuracy, only about 1.0 point above the analytical random-routing expectation of 67.5%.
+
+## Entities mentioned
+
+- [[Entities/Method/context-driven-decomposition|Context-Driven Decomposition]] (Method)
+- [[Entities/Method/standard-rag|Standard RAG]] (Method)
+- [[Entities/Tool/gemini-2.5-flash|Gemini-2.5-Flash]] (Tool)
+- [[Entities/Dataset/epi-scale|Epi-Scale]] (Dataset)
+- [[Entities/Dataset/truthfulqa|TruthfulQA]] (Dataset)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/harmonic-mean|harmonic mean]] (Metric)
+- [[Entities/Metric/macro-average|macro average]] (Metric)
+- [[Entities/Metric/sensitivity|sensitivity]] (Metric)

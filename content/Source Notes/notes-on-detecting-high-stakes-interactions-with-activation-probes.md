@@ -24,3 +24,15 @@ The paper evaluates activation probes for detecting high-stakes LLM interactions
 - **Training on deployment samples lifts probes past prompted baselines.** Even with 256 deployment-context samples added to synthetic training data, probes can exceed the prompted Llama-70B baseline, so on-policy sample data meaningfully shrinks the synthetic-to-real generalization gap.
 - **Humor, signaling words, and coded language mislead probes.** The probe misfires on low-stakes contexts triggered by words like 'emergency', can under-fire on ethically coded unethical prompts such as 'responsible money laundering', and scores lower when a high-stakes prompt is embedded in a low-stakes context.
 - **Linear probes are vulnerable to targeted adversarial attack.** Linear probes are known to be sensitive to targeted adversarial attacks, so relying on a single probe for critical safety decisions is risky and reinforcement of probes' role as one component in a multi-layered defense.
+
+## Entities mentioned
+
+- [[Entities/Concept/two-stage-cascade|two-stage cascade]] (Concept)
+- [[Entities/Method/probe|probe]] (Method)
+- [[Entities/Tool/gemma-3|Gemma-3]] (Tool)
+- [[Entities/Tool/llama-3|Llama-3]] (Tool)
+- [[Entities/Tool/llama-70b|Llama-70B]] (Tool)
+- [[Entities/Dataset/synthetic-dataset|synthetic dataset]] (Dataset)
+- [[Entities/Metric/auroc|AUROC]] (Metric)
+- [[Entities/Metric/tpr|TPR]] (Metric)
+- [[Entities/Paper/detecting-high-stakes-interactions-with-activation-probes|Detecting High-Stakes Interactions with Activation Probes]] (Paper)

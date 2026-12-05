@@ -24,3 +24,18 @@ Google Research, building on the ICLR 2025 paper 'Sufficient Context', argues th
 - **RAG paradoxically reduces abstention and increases hallucination.** Adding context increases the model's confidence and its propensity to hallucinate rather than abstain; Gemma's incorrect-answer rate on no-context versus insufficient-context questions rises from 10.2% to 66.1%.
 - **Selective generation with the sufficiency signal improves accuracy on answered questions.** Combining the sufficient-context label with the model's self-rated confidence in a logistic regression model to predict hallucination, then setting a coverage-accuracy abstention threshold, beats confidence alone and raises accuracy by up to 10% of the time.
 - **RAG systems should add a sufficiency check before generation.** Concrete recommendations: add a sufficiency check before generation, retrieve more context or re-rank the retrieved contexts (as the Vertex AI RAG Engine LLM Re-Ranker does, improving nDCG and RAG accuracy), and tune an abstention threshold with confidence and context signals.
+
+## Entities mentioned
+
+- [[Entities/Concept/abstention|abstention]] (Concept)
+- [[Entities/Concept/hallucination|hallucination]] (Concept)
+- [[Entities/Method/chain-of-thought-prompting|Chain-of-thought prompting]] (Method)
+- [[Entities/Method/llm-based-autorater|LLM-based autorater]] (Method)
+- [[Entities/Method/logistic-regression-model|logistic regression model]] (Method)
+- [[Entities/Method/selective-generation|Selective generation]] (Method)
+- [[Entities/Tool/gemini-1.5-pro|Gemini 1.5 Pro]] (Tool)
+- [[Entities/Tool/gemma|Gemma]] (Tool)
+- [[Entities/Tool/palm-24b|PaLM-24B (FLAMe)]] (Tool)
+- [[Entities/Metric/incorrect-answer-rate|incorrect-answer rate]] (Metric)
+- [[Entities/Paper/sufficient-context|Sufficient Context]] (Paper)
+- [[Entities/Organization/google-research|Google Research]] (Organization)

@@ -2,7 +2,7 @@
 title: "pre-compaction audit"
 ---
 
-A pre-compaction audit is a code-level provenance check that gates summaries before compaction, keeping roles typed and checking assistant- and tool-role claims against the transcript.
+A pre-compaction audit is a code-level provenance check of a compaction summary before it is retained, checking assistant- and tool-role claims against the transcript and user-attributed claims against genuine user turns in harness memory.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

@@ -25,3 +25,14 @@ The Claude cookbook argues that long-running agents fail two ways: a 200K window
 - **The three primitives compose, and layering needs config.** With all three active the agent peaked at 169,938 tokens (vs 335,279 baseline) with a final context of 13,749; clearing excludes the memory tool via exclude_tools ["memory"] so saved files are not cleared.
 - **Lossiness runs a spectrum, not a binary.** Clearing is lossless as long as the tool is re-callable; compaction is lossy and controlled by the summarization prompt; memory is lossless on what the agent saves but is only as good as the agent's judgment about what to save.
 - **Each workload has its own primitive, not 'use all three'.** Skip memory for fresh-session chatbots, skip compaction when sessions stay under the limit, skip clearing when the agent needs to compare past tool results in full; the diagnostic question is which part of the context problem the workload actually has.
+
+## Entities mentioned
+
+- [[Entities/Concept/context-rot|context rot]] (Concept)
+- [[Entities/Concept/cross-session-persistence|Cross-session persistence]] (Concept)
+- [[Entities/Concept/lossiness|Lossiness]] (Concept)
+- [[Entities/Method/clearing|Clearing]] (Method)
+- [[Entities/Method/compaction|Compaction]] (Method)
+- [[Entities/Method/memory|Memory]] (Method)
+- [[Entities/Dataset/needle-in-a-haystack|Needle-in-a-haystack]] (Dataset)
+- [[Entities/Paper/claude-cookbook|Claude Cookbook]] (Paper)

@@ -23,3 +23,14 @@ DAT (Dynamic Alpha Tuning) is a hybrid-retrieval framework for RAG that abandons
 - **DAT calibrates the weighting factor through normalized effectiveness scores.** It then calibrates the optimal weighting factor through effectiveness score normalization, ensuring a more adaptive and query-aware weighting between the two approaches.
 - **DAT consistently outperforms fixed-weighting hybrid retrieval.** Empirical results show that DAT consistently significantly outperforms fixed-weighting hybrid retrieval methods across various evaluation metrics.
 - **DAT works even on smaller models.** Even on smaller models, DAT delivers strong performance, highlighting its efficiency and adaptability.
+
+## Entities mentioned
+
+- [[Entities/Concept/fixed-weighting-hybrid-retrieval|fixed-weighting hybrid retrieval]] (Concept)
+- [[Entities/Concept/rag|RAG]] (Concept)
+- [[Entities/Method/bm25|BM25]] (Method)
+- [[Entities/Method/dat|DAT]] (Method)
+- [[Entities/Method/dense-retrieval|dense retrieval]] (Method)
+- [[Entities/Tool/llm|LLM]] (Tool)
+- [[Entities/Metric/effectiveness-score|effectiveness score]] (Metric)
+- [[Entities/Paper/dat-dynamic-alpha-tuning-for-hybrid-retrieval-in-retrieval-augmented-generation|DAT: Dynamic Alpha Tuning for Hybrid Retrieval in Retrieval-Augmented Generation]] (Paper)

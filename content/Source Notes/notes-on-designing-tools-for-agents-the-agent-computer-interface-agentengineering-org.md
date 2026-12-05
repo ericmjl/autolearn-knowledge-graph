@@ -24,3 +24,18 @@ Anthropic's tool-design guidance translated into a practical guide: a tool surfa
 - **Make wrong calls structurally unrepresentable.** Poka-yoke rules: name the thing actually wanted (user_id not user), use enums and structure to rule out invalid states, do not expose identifiers already known in the runtime, constrain ranges in the schema rather than prose, and let the runtime inject identity/tenant/tokens rather than accept them from the model.
 - **Responses and errors should carry the next decision.** Return high-signal information, resolve opaque UUIDs into semantically meaningful names (reported to improve Claude's retrieval precision), expose a response_format enum (concise used about a third of detailed tokens in Slack tooling), and make truncation explicit with a next_step; error text should identify the confusion, name the tool that produces the missing value, and say whether retrying helps.
 - **Evaluate the tool surface separately from end-to-end success.** Anthropic describes a loop of realistic, verifiable tasks run programmatically, collecting tool errors, call counts, and token consumption; first-call selection evals isolate selection from downstream behavior, and held-out sets are needed because descriptions are easy to overfit.
+
+## Entities mentioned
+
+- [[Entities/Concept/end-to-end-success|end-to-end success]] (Concept)
+- [[Entities/Concept/poka-yoke|poka-yoke]] (Concept)
+- [[Entities/Concept/tool-surface|tool surface]] (Concept)
+- [[Entities/Method/deferred-tool-loading|deferred tool loading]] (Method)
+- [[Entities/Method/endpoint-shaped-tools|endpoint-shaped tools]] (Method)
+- [[Entities/Method/first-call-selection-evals|first-call selection evals]] (Method)
+- [[Entities/Method/intern-test|intern test]] (Method)
+- [[Entities/Method/task-shaped-tools|task-shaped tools]] (Method)
+- [[Entities/Tool/claude-sonnet-4.5|Claude Sonnet-4.5]] (Tool)
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)
+- [[Entities/Metric/retrieval-precision|retrieval precision]] (Metric)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)

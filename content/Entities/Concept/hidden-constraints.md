@@ -2,6 +2,8 @@
 title: "hidden constraints"
 ---
 
+Hidden constraints are the unstated limits in old codebases that agentic engineering makes visible so cheap changes become trustworthy.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

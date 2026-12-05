@@ -5,7 +5,7 @@ title: "GPT-4o"
 GPT-4o is a large language model evaluated on benchmarks and reliability studies, including pairwise vulnerability discrimination, reasoning search, and agent task completion.
 
 **Type:** Tool  
-**Mentioned in:** 7 notes
+**Mentioned in:** 8 notes
 
 ## Notes that mention it
 
@@ -15,6 +15,7 @@ GPT-4o is a large language model evaluated on benchmarks and reliability studies
 - [[Evergreen Notes/decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag|Decomposition-conditioned verification repairs chunk-level gating in multi-hop RAG]] — "where GPT-4o reaches 0.7389 unsafe-F1"
 - [[Evergreen Notes/diversity-of-reasoning-paths-beats-deeper-search-in-one-tree|Diversity of reasoning paths beats deeper search in one tree]] — "above rStar-Math (95.20%) and GPT-4o (92.90%)"
 - [[Source Notes/notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code|Notes on: Benchmarking LLMs and LLM-based Agents in Practical Vulnerability Detection for Code Repositories]] — "GPT-4o outperforms GPT-4o-mini"
+- [[Source Notes/notes-on-detecting-misbehavior-in-frontier-reasoning-models|Notes on: Detecting misbehavior in frontier reasoning models]] — "GPT-4o re-purposed via a simple prompt was used to monitor a frontier reasoning model in coding tasks"
 - [[Source Notes/notes-on-bench-benchmarking-ai-agents-for-the-real-world|Notes on: 𝜏-Bench: Benchmarking AI agents for the real-world]] — "the best, GPT-4o, averaged under 50%"
 
 ## Relations

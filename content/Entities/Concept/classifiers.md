@@ -6,7 +6,7 @@ Classifiers are decision components that sort or route inputs, such as sending e
 
 **Type:** Concept  
 **Also called:** classifier  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -14,6 +14,7 @@ Classifiers are decision components that sort or route inputs, such as sending e
 - [[Evergreen Notes/live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox|Live-internet evals need perimeters and an offline world, not just a sandbox]] — "classifiers stay enabled for the record without being mistaken for containment"
 - [[Evergreen Notes/model-routing-pays-only-when-the-price-gap-covers-the-judge-tax|Model routing pays only when the price gap covers the judge tax]] — "The mechanism is a per-request classifier that sends easy calls to a cheap model and escalates hard ones"
 - [[Source Notes/notes-on-ai-router-v-m-srazil-et-na-polovinu-te-ale-bloud-naslepo-ai-founders|Notes on: AI router vám srazil účet na polovinu. Teď ale bloudí naslepo. - AI Founders]] — "A classifier is trained against a specific roster of models"
+- [[Source Notes/notes-on-detecting-and-preventing-distillation-attacks|Notes on: Detecting and preventing distillation attacks]] — "Anthropic builds classifiers and behavioral fingerprinting systems to identify distillation patterns in API traffic"
 
 ## Relations
 

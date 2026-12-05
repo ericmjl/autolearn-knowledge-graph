@@ -2,7 +2,7 @@
 title: "OpenCode"
 ---
 
-OpenCode is a human-designed agent harness evaluated on Terminal-Bench-2 and general-task benchmarks, where it leads mean score at 66.3.
+OpenCode is a human-designed agent harness; it is a flattening harness and leads mean score at 66.3 in Harness Bench.
 
 **Type:** Tool  
 **Mentioned in:** 5 notes

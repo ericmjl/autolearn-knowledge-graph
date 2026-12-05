@@ -1728,6 +1728,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token": {
+  "title": "The Retry Storm Problem in Agentic Systems: Why Every Failed Tool Call Burns Your Token Budget - TianPan.co",
+  "url": "https://tianpan.co/blog/2026/04/10/retry-storm-problem-agentic-systems",
+  "authors": "Tian Pan",
+  "publication": "Tianpan_Co",
+  "date": "2026-04-10"
+ },
  "tinyastral-transferring-self-evolving-harnesses-to-tiny-generalist-manipulation-agents": {
   "title": "TinyAstral: Transferring Self-Evolving Harnesses to Tiny Generalist Manipulation Agents",
   "url": "https://arxiv.org/html/2610.41216v1",

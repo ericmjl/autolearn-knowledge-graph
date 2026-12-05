@@ -2,14 +2,15 @@
 title: "Opus 4.5"
 ---
 
-Opus 4.5 is a model that largely removed context anxiety on its own, allowing one continuous session with automatic compaction instead of context resets.
+Opus 4.5 is a model that largely removes context anxiety, letting long-running agents run in one continuous session with automatic compaction instead of resets.
 
 **Type:** Tool  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions|In-window tails keep precision; artifacts carry the commitment across sessions]] — "Under Opus 4.5, the anxiety largely went away"
+- [[Source Notes/notes-on-demystifying-evals-for-ai-agents|Notes on: Demystifying evals for AI agents]] — "Qodo, initially unimpressed by Opus 4.5's one-shot coding evals, built a new agentic eval framework to better capture gains on longer, more complex tasks."
 - [[Source Notes/notes-on-harness-design-for-long-running-apps|Notes on: Harness design for long-running apps]] — "Opus 4.5 largely removed that behavior on its own"
 
 ## Relations

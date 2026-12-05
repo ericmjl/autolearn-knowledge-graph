@@ -23,3 +23,18 @@ AWS describes four practical techniques for detecting hallucinations in RAG syst
 - **Semantic similarity and token similarity detectors are fast and cheap but only catch the most obvious hallucinations.** Semantic similarity uses cosine similarity between embeddings of context and answer (1 minus the similarity as the hallucination score). Token similarity counts shared tokens and BLEU between answer and context. Both showed accuracy around 0.47-0.48, precision near 0.90-0.96, and recall near 0.02-0.03.
 - **The LLM prompt-based detector is the most cost-effective because its cost is constant in context and response size.** Unlike the semantic similarity detector, whose cost is proportional to the number of sentences in the context and response, the LLM prompt-based detector uses a single LLM call regardless of length (cost varies with input tokens).
 - **The recommended pipeline layers a cheap filter with a stronger detector.** The authors recommend using a token similarity detector to filter out the most evident hallucinations and an LLM-based detector to identify more difficult ones. BERT stochastic checking is preferred when recall is the priority; LLM prompt-based and semantic methods when precision is the priority.
+
+## Entities mentioned
+
+- [[Entities/Concept/context-question-answer-triple|context-question-answer triple]] (Concept)
+- [[Entities/Concept/rag|RAG]] (Concept)
+- [[Entities/Method/bert-stochastic-checker|BERT stochastic checker]] (Method)
+- [[Entities/Method/llm-prompt-based-detector|LLM prompt-based detector]] (Method)
+- [[Entities/Method/semantic-similarity|semantic similarity]] (Method)
+- [[Entities/Method/token-similarity|token similarity]] (Method)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/bleu|BLEU]] (Metric)
+- [[Entities/Metric/cosine-similarity|cosine similarity]] (Metric)
+- [[Entities/Metric/precision|precision]] (Metric)
+- [[Entities/Metric/recall|recall]] (Metric)
+- [[Entities/Organization/amazon-web-services|Amazon Web Services]] (Organization)

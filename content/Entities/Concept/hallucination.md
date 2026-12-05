@@ -5,7 +5,7 @@ title: "hallucination"
 Hallucination is the failure mode where a model's output is not faithful to its sources; grounding reduces it but cannot eliminate it or detect uncertainty.
 
 **Type:** Concept  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -13,6 +13,7 @@ Hallucination is the failure mode where a model's output is not faithful to its 
 - [[Evergreen Notes/grounding-improves-when-hallucination-is-scored-per-failure-mode|Grounding improves when hallucination is scored per failure mode]] — "Grounding reduces hallucination but only holds up when hallucination is scored against an explicit failure taxonomy rather than trusted as a default."
 - [[Evergreen Notes/grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]] — "Grounding reduces hallucination but cannot eliminate it or detect uncertainty."
 - [[Evergreen Notes/interleaved-reasoning-and-acting-ground-steps-in-external-sources|Interleaved reasoning and acting ground steps in external sources]] — "reduces hallucination and error propagation"
+- [[Source Notes/notes-on-deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context|Notes on: Deeper insights into retrieval augmented generation: The role of sufficient context]] — "RAG paradoxically reduces abstention and increases hallucination"
 
 ## Relations
 

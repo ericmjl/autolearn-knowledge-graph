@@ -2,16 +2,17 @@
 title: "Qwen 3 8B"
 ---
 
-Qwen 3 8B is a small model used as a verifier/judge; it gives limited verification lift and high test-retest reliability despite position bias.
+Qwen 3 8B is a small language model used as a verifier, judge, and token-level hallucination detector.
 
 **Type:** Tool  
 **Also called:** Qwen3-8B  
-**Mentioned in:** 3 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/a-fixed-verifier-goes-stale-as-the-harness-evolves|A fixed verifier goes stale as the harness evolves]] — "with Qwen3-8B and 7.19 points"
 - [[Evergreen Notes/independent-verification-beats-shared-visibility-for-agent-quality|Independent verification beats shared visibility for agent quality]] — "A stock small verifier (Qwen3-8B) recovers barely anything, 60.1 to 62.5"
+- [[Source Notes/notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations|Notes on: CORTEX: Token-Level Hallucination Detection in RAG via Comparative Internal Representations]] — "On RAGTruth and HalluRAG with Llama-3.1-8B, Qwen3-8B and Mistral-7B"
 - [[Source Notes/notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models|Notes on: Reliability without Validity: A Systematic, Large-Scale Evaluation of LLM-as-a-Judge Models Across Agreement, Consistency, and Bias]] — "Qwen 3 8B achieves 0.992 test-retest reliability while exhibiting position bias of 0.192 and the third-lowest JudgeBench kappa (0.289)"
 
 ## Relations

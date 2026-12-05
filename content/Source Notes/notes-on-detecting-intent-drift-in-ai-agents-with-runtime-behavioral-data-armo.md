@@ -25,3 +25,16 @@ ARMO argues that behavioral baselines structurally fail for AI agents on Kuberne
 - **Runtime-derived AI-BOM turns CI/CD changes into observable events.** Instead of flagging every behavioral shift as an anomaly, ARMO's AI workload discovery tracks which model version, tools, and dependencies actually executed versus what was declared.
 - **Attack story generation correlates full-stack signals into a single narrative.** Cloud, container, Kubernetes, and application events assemble into an investigation-ready story that reduces investigation and triage time by over 90%.
 - **Kernel-level alone catches symptoms, not root cause.** Kernel-level signals miss prompt content, tool invocation parameters, and agent state; L7 application-layer context captures the why behind syscall activity.
+
+## Entities mentioned
+
+- [[Entities/Concept/application-profile-dna|Application Profile DNA]] (Concept)
+- [[Entities/Concept/behavioral-anomaly|Behavioral anomaly]] (Concept)
+- [[Entities/Concept/intent-drift|Intent drift]] (Concept)
+- [[Entities/Concept/l7-application-layer-context|L7 application-layer context]] (Concept)
+- [[Entities/Method/attack-story-generation|Attack story generation]] (Method)
+- [[Entities/Method/prompt-injection|prompt-injection]] (Method)
+- [[Entities/Tool/ai-bom|AI-BOM]] (Tool)
+- [[Entities/Tool/ebpf|eBPF]] (Tool)
+- [[Entities/Tool/kubernetes|Kubernetes]] (Tool)
+- [[Entities/Organization/armo|ARMO]] (Organization)

@@ -24,3 +24,18 @@ Anthropic's February 2026 report describes industrial-scale distillation campaig
 - **The attack pattern is mass volume concentrated in narrow capabilities.** A prompt that seems benign on its own, such as asking for data-driven analysis grounded in transparent reasoning, becomes a distillation signal when variations arrive tens of thousands of times across hundreds of coordinated accounts targeting the same narrow capability. Massive volume, repetitive structures, and content mapping to training value are the hallmarks.
 - **Anthropic's server-side defenses combine detection, intelligence sharing, access controls, and countermeasures.** Anthropic builds classifiers and behavioral fingerprinting systems to identify distillation patterns in API traffic, including chain-of-thought elicitation and coordinated activity across large numbers of accounts. It shares technical indicators with other labs, cloud providers, and authorities; strengthens verification for educational accounts, security research programs, and startup organizations; and develops product, API, and model-level safeguards that reduce distillation efficacy without degrading legitimate customers.
 - **Illicit distillation undermines export-control rationale.** Models built through illicit distillation lack the safeguards American labs build in, so dangerous capabilities can proliferate into military, intelligence, and surveillance systems. Without visibility, advancements look like export-control failures, but they depend on extracted American capabilities; restricted chip access limits both direct training and the scale of illicit distillation.
+
+## Entities mentioned
+
+- [[Entities/Concept/classifiers|classifiers]] (Concept)
+- [[Entities/Concept/distillation-attacks|Distillation attacks]] (Concept)
+- [[Entities/Concept/hydra-cluster-proxies|hydra-cluster proxies]] (Concept)
+- [[Entities/Concept/reasoning-trace|reasoning trace]] (Concept)
+- [[Entities/Method/access-controls|access controls]] (Method)
+- [[Entities/Method/behavioral-fingerprinting|behavioral fingerprinting]] (Method)
+- [[Entities/Method/countermeasures|countermeasures]] (Method)
+- [[Entities/Method/intelligence-sharing|intelligence sharing]] (Method)
+- [[Entities/Method/rubric-based-grading|rubric-based grading]] (Method)
+- [[Entities/Tool/deepseek|DeepSeek]] (Tool)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Organization/moonshot|Moonshot]] (Organization)

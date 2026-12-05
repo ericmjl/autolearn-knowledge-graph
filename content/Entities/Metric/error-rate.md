@@ -2,7 +2,7 @@
 title: "Error rate"
 ---
 
-Error rate is a metric used to place escalation cutoffs, with the cutoff set where the error rate climbs.
+Error rate is the measure of incorrect answers used to set escalation thresholds: it is computed per score band on a representative sample of traffic, and the cutoff is placed where the error rate climbs.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

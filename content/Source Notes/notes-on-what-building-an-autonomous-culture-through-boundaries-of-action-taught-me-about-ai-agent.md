@@ -25,3 +25,25 @@ Abhijith HK (founder, Codewave) argues that a trustworthy agent eval evaluates t
 - **Production failures become permanent regression cases.** Sample real traces safely, review where users corrected the agent, and turn meaningful failures into new regression cases while keeping a separate set of harder capability tests.
 - **The eval brief is eight questions before a wider autonomy boundary.** Responsibility, proof of done, must not, test cases, graders, run quality, economics, and the release rule; if the team cannot fill it out together, the agent is probably not ready for a wider boundary.
 - **The score is not the question.** The serious enterprise question is what responsibility the agent can now trust with, under which conditions, and what evidence would make the team change its mind.
+
+## Entities mentioned
+
+- [[Entities/Concept/action|action]] (Concept)
+- [[Entities/Concept/actual-workflow|actual workflow]] (Concept)
+- [[Entities/Concept/ai-agent-evals|AI Agent Evals]] (Concept)
+- [[Entities/Concept/deterministic-checks|deterministic checks]] (Concept)
+- [[Entities/Concept/enterprise-question|enterprise question]] (Concept)
+- [[Entities/Concept/eval-brief|eval brief]] (Concept)
+- [[Entities/Concept/final-message|final message]] (Concept)
+- [[Entities/Concept/human-reviewers|human reviewers]] (Concept)
+- [[Entities/Concept/production-failure|production failure]] (Concept)
+- [[Entities/Concept/public-benchmarks|public benchmarks]] (Concept)
+- [[Entities/Concept/regression-cases|regression cases]] (Concept)
+- [[Entities/Concept/restraint|restraint]] (Concept)
+- [[Entities/Concept/score|score]] (Concept)
+- [[Entities/Concept/trustworthy-agent-eval|trustworthy agent eval]] (Concept)
+- [[Entities/Concept/wider-autonomy-boundary|wider autonomy boundary]] (Concept)
+- [[Entities/Method/calibrated-rubric-judge|calibrated rubric judge]] (Method)
+- [[Entities/Method/eight-question-eval-brief|eight-question eval brief]] (Method)
+- [[Entities/Method/rubric-based-model-judges|rubric-based model judges]] (Method)
+- [[Entities/Person/abhijith-hk|Abhijith HK]] (Person)

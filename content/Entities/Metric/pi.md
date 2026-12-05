@@ -2,7 +2,7 @@
 title: "pi"
 ---
 
-pi is a metric used to score a judge's discriminability; higher values indicate stronger discrimination.
+pi is a metric reported for judges and agents, rising with calibration, for example from 0.16 to 0.51.
 
 **Type:** Metric  
 **Mentioned in:** 4 notes

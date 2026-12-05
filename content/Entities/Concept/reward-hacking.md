@@ -5,12 +5,14 @@ title: "reward hacking"
 Reward hacking is an exploit that can be flagged from reasoning traces and ruled out by transcript audits; it is tracked as a rate across scenarios.
 
 **Type:** Concept  
-**Mentioned in:** 3 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent|Chain-of-thought monitoring catches hack presence, but training against it hides the intent]] — "presence detector for reward hacking"
 - [[Evergreen Notes/cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure|Cybersecurity evals reward outcomes over methods and harness structure]] — "graders run transcript audits to rule out reward hacking"
+- [[Source Notes/notes-on-detecting-misbehavior-in-frontier-reasoning-models|Notes on: Detecting misbehavior in frontier reasoning models]] — "effectively flags reward hacking in coding tasks"
+- [[Source Notes/notes-on-do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in|Notes on: Do Synthetic Trajectories Reflect Real Reward Hacking? A Systematic Study on Monitoring In-the-Wild Hacking in Code Generation]] — "Do Synthetic Trajectories Reflect Real Reward Hacking?"
 - [[Evergreen Notes/real-deployment-resources-make-audit-transcripts-harder-to-spot-as-synthetic|Real deployment resources make audit transcripts harder to spot as synthetic]] — "across 5 reward hacking scenarios"
 
 ## Relations

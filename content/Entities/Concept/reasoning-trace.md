@@ -5,11 +5,13 @@ title: "reasoning trace"
 A reasoning trace is the chain-of-thought text an LLM monitor uses to flag exploits that actions alone would not reveal.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Also called:** reasoning traces  
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent|Chain-of-thought monitoring catches hack presence, but training against it hides the intent]] — "a plain LLM monitor given the reasoning trace flags exploits"
+- [[Source Notes/notes-on-detecting-and-preventing-distillation-attacks|Notes on: Detecting and preventing distillation attacks]] — "Moonshot (Kimi models) employed hundreds of fraudulent accounts across multiple access pathways, and in a later phase attempted to extract and reconstruct Claude's reasoning traces."
 
 ## Relations
 

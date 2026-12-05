@@ -6,7 +6,7 @@ LLM-as-a-judge is a method that uses an LLM to score or label outputs, claims, o
 
 **Type:** Method  
 **Also called:** LLM judge, LLM judges, LLM-as-judge  
-**Mentioned in:** 25 notes
+**Mentioned in:** 27 notes
 
 ## Notes that mention it
 
@@ -30,6 +30,8 @@ LLM-as-a-judge is a method that uses an LLM to score or label outputs, claims, o
 - [[Source Notes/notes-on-ai-agent-regression-testing-from-production-failures|Notes on: AI Agent Regression Testing From Production Failures]] — "reserve LLM-as-a-judge for grounding and tone"
 - [[Source Notes/notes-on-building-a-golden-eval-dataset-from-production-traffic|Notes on: Building a Golden Eval Dataset from Production Traffic]] — "LLM judges need calibration and seed robustness."
 - [[Source Notes/notes-on-calibration-set-size-for-llm-as-judge-when-50-traces-is-enough-and-when-200-is-mandatory|Notes on: Calibration set size for LLM-as-judge: when 50 traces is enough and when 200 is mandatory]] — "the human-labeled calibration set for an LLM-as-judge does not have a fixed size"
+- [[Source Notes/notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow|Notes on: Continuous LLM Evaluation: A Practical Guide for Production Teams \| MLflow]] — "LLM judges need calibration against human labels before being trusted."
+- [[Source Notes/notes-on-ears-explanatory-abstention-for-reliable-sub-agent-modeling-in-large-scale-multi-agent|Notes on: EARS: Explanatory Abstention for Reliable Sub-Agent Modeling in Large-Scale Multi-Agent Systems]] — "calibrates LLM-as-a-Judge models iteratively on that seed set"
 - [[Source Notes/notes-on-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt|Notes on: GitHub - paradime-io/dbt-llm-evals: The warehouse-native LLM evaluation package for dbt™ - monitor AI quality without data egress]] — "It scores outputs with an LLM-as-a-Judge against baseline examples.**"
 - [[Source Notes/notes-on-llm-agent-evals-graders-metrics-and-release-gates|Notes on: LLM Agent Evals: Graders, Metrics, and Release Gates]] — "a calibrated LLM-as-judge"
 - [[Source Notes/notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive|Notes on: Online vs offline evaluation for LLM apps \| HoneyHive]] — "Python evaluators can often run at 100% while LLM judges are sampled"
@@ -40,6 +42,7 @@ LLM-as-a-judge is a method that uses an LLM to score or label outputs, claims, o
 
 - contrasts with [[Entities/Concept/deterministic-checks|deterministic checks]] — "An LLM judge advises while deterministic checks decide." ([[Evergreen Notes/an-llm-judge-advises-while-deterministic-checks-decide|An LLM judge advises while deterministic checks decide]])
 - depends on [[Entities/Method/blinded-randomized-overlap-set|blinded randomized overlap set]] — "For subjective criteria, send a blinded randomized overlap set to multiple reviewers, track raw agreement and disagreements by class, and recalibrate the LLM judge against the newly adjudicated sample before scaling it." ([[Source Notes/notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow|Notes on: Why Did Your LLM Golden Dataset Go Stale? A Maintenance and Sampling Workflow]])
+- depends on [[Entities/Concept/calibration|calibration]] — "LLM judges need calibration against human labels before being trusted." ([[Source Notes/notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow|Notes on: Continuous LLM Evaluation: A Practical Guide for Production Teams \| MLflow]])
 - depends on [[Entities/Dataset/human-labeled-examples|human-labeled examples]] — "LLM judges need calibration and seed robustness. Binary criteria and a no-prose instruction keep judge output parseable; one study found inter-rater reliability between judges ranging from 0.167 to 1.00 across random-seed replications, so calibrate the judge against human-labeled examples" ([[Source Notes/notes-on-building-a-golden-eval-dataset-from-production-traffic|Notes on: Building a Golden Eval Dataset from Production Traffic]])
 - depends on [[Entities/Tool/token-similarity-filter|token-similarity filter]] — "a token-similarity filter feeding a separate LLM judge" ([[Evergreen Notes/local-calibration-not-headline-accuracy-gates-sentence-level-grounding-judges|Local calibration, not headline accuracy, gates sentence-level grounding judges]])
 - evaluated on [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] — "LLM-as-a-judge analysis shows deliberate rejection occurs in zero cases; on SWE-Bench, no-acknowledgment rates exceed 96%" ([[Source Notes/notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity|Notes on: Agents Explore but Agents Ignore: LLMs Lack Environmental Curiosity]])

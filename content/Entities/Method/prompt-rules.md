@@ -2,6 +2,8 @@
 title: "prompt rules"
 ---
 
+Prompt rules are in-prompt instructions for steering model behavior; they are weaker than code-level provenance checks and an in-prompt anti-injection rule stops only a small fraction of laundering.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

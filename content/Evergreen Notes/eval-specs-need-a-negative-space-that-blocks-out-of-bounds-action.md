@@ -27,3 +27,15 @@ Ambiguity invites workarounds because the model reads the environment as unfinis
 ## What this builds on
 
 - [[ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say|Ambiguous or impossible eval tasks invite persistence workarounds, so the spec must say what is out of bounds]]
+
+## Entities mentioned
+
+- [[Entities/Concept/boundary-failure|boundary failure]] (Concept)
+- [[Entities/Concept/must-not|must-not]] (Concept)
+- [[Entities/Concept/negative-space|negative space]] (Concept)
+- [[Entities/Concept/out-of-bounds-line|out-of-bounds line]] (Concept)
+- [[Entities/Concept/persistence-workarounds|persistence workarounds]] (Concept)
+- [[Entities/Concept/production-loop|production loop]] (Concept)
+- [[Entities/Concept/restraint-cases|restraint cases]] (Concept)
+- [[Entities/Method/eight-question-eval-brief|eight-question eval brief]] (Method)
+- [[Entities/Method/four-lens-separation|four-lens separation]] (Method)

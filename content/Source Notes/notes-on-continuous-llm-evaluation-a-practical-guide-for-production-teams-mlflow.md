@@ -25,3 +25,18 @@ MLflow's guide treats LLM evaluation as a continuous function of development and
 - **Goodhart effects push teams to tune prompts against the golden set while real quality stalls.** If you tune a prompt only against the golden set, scores rise while real quality stalls; refresh the set with new production cases regularly and hold out a slice you never tune against.
 - **Calibration sets go stale and judges drift, so recalibration is a scheduled maintenance task.** Policies change; review the human-labeled calibration set on a schedule, quarterly is a common cadence in layered evaluation guidance, and re-check judge agreement afterward; if the model behind your judge is updated, re-run calibration before trusting trend lines.
 - **After rollout, the work is maintenance: add cases, retire obsolete ones, recalibrate on a schedule, tighten thresholds.** The 30-day rollout ends with 'the work is maintenance: add cases, retire obsolete ones, recalibrate on a schedule and tighten thresholds as quality improves.'
+
+## Entities mentioned
+
+- [[Entities/Concept/calibration|calibration]] (Concept)
+- [[Entities/Concept/goodhart-effects|Goodhart effects]] (Concept)
+- [[Entities/Concept/human-labels|Human labels]] (Concept)
+- [[Entities/Concept/human-review-queue|human review queue]] (Concept)
+- [[Entities/Concept/live-traffic|live traffic]] (Concept)
+- [[Entities/Concept/llm-evaluation|LLM evaluation]] (Concept)
+- [[Entities/Concept/production-evaluation|production evaluation]] (Concept)
+- [[Entities/Method/ci-gate|CI gate]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Tool/mlflow|MLflow]] (Tool)
+- [[Entities/Dataset/golden-dataset|Golden dataset]] (Dataset)
+- [[Entities/Organization/airbnb|Airbnb]] (Organization)

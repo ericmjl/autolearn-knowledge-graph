@@ -28,4 +28,15 @@ Pydantic AI documents compaction, the step that keeps a long conversation's hist
 
 ## Entities mentioned
 
+- [[Entities/Concept/pyai-conversation_summary|<pyai:conversation_summary>]] (Concept)
+- [[Entities/Concept/message_history|message_history]] (Concept)
+- [[Entities/Concept/post_compaction_window|post_compaction_window]] (Concept)
 - [[Entities/Method/compaction|Compaction]] (Method)
+- [[Entities/Method/llm-summarization|LLM summarization]] (Method)
+- [[Entities/Method/tieredcompaction|TieredCompaction]] (Method)
+- [[Entities/Tool/responses-compact|/responses/compact]] (Tool)
+- [[Entities/Tool/anthropicmodel|AnthropicModel]] (Tool)
+- [[Entities/Tool/modelresponse|ModelResponse]] (Tool)
+- [[Entities/Tool/on-demand-compaction|on-demand compaction]] (Tool)
+- [[Entities/Tool/openairesponsesmodel|OpenAIResponsesModel]] (Tool)
+- [[Entities/Tool/pydantic-ai-harness|Pydantic AI Harness]] (Tool)
