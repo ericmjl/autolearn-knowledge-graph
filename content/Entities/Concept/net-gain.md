@@ -2,6 +2,8 @@
 title: "net gain"
 ---
 
+Net gain is the net change in performance after recovering failures and regressing successes, set by the regression-to-recovery ratio.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

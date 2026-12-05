@@ -2,6 +2,8 @@
 title: "on-policy supervised fine-tuning"
 ---
 
+On-policy supervised fine-tuning is a training method that fine-tunes agents on contrastive trajectory pairs to insert a report_scheming() call alongside tool calls that contribute to a side task.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

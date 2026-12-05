@@ -2,6 +2,8 @@
 title: "Nemotron 3 Ultra"
 ---
 
+Nemotron 3 Ultra is an open model whose harness can be tuned to improve benchmark scores while running cheaper per run.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

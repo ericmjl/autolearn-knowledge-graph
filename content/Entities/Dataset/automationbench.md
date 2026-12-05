@@ -2,6 +2,8 @@
 title: "AutomationBench"
 ---
 
+AutomationBench is a benchmark of stateful enterprise tasks, including Finance and scheduling tasks.
+
 **Type:** Dataset  
 **Mentioned in:** 3 notes
 

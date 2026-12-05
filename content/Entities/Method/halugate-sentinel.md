@@ -2,6 +2,8 @@
 title: "HaluGate Sentinel"
 ---
 
+HaluGate Sentinel is a ModernBERT-base + LoRA adapter trained on 50,000 samples from 14 datasets that skips detection for non-factual queries.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

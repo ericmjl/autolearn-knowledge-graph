@@ -26,8 +26,15 @@ This EMNLP 2026 paper shows that test-time selection over sampled candidates fai
 
 ## Entities mentioned
 
+- [[Entities/Concept/decoupled-evidence|decoupled evidence]] (Concept)
 - [[Entities/Concept/false-premise|false premise]] (Concept)
+- [[Entities/Concept/hidden-test-wrong-candidate|hidden-test-wrong candidate]] (Concept)
 - [[Entities/Concept/verification-trap|Verification Trap]] (Concept)
+- [[Entities/Concept/verifier-visible-features|verifier-visible features]] (Concept)
 - [[Entities/Method/coupled-scaling|coupled scaling]] (Method)
+- [[Entities/Method/gold-free-predictor|gold-free predictor]] (Method)
 - [[Entities/Method/premise-agnostic-robustness-auditors|premise-agnostic robustness auditors]] (Method)
+- [[Entities/Method/test-time-selection|test-time selection]] (Method)
+- [[Entities/Method/verifier-written-tests|verifier-written tests]] (Method)
 - [[Entities/Metric/auroc|AUROC]] (Metric)
+- [[Entities/Paper/emnlp-2026-paper|EMNLP 2026 paper]] (Paper)

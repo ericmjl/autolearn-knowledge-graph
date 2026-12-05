@@ -2,6 +2,8 @@
 title: "three report fields"
 ---
 
+Three report fields is a Terminal Bench 2.0 task requirement where the instructions name and show only two fields and do not define the third.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

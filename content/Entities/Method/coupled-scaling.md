@@ -2,6 +2,8 @@
 title: "coupled scaling"
 ---
 
+Coupled scaling is a mitigation approach that provides limited recovery; decoupled evidence and premise-agnostic robustness auditors recover more oracle headroom.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

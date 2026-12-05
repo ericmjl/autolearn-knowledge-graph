@@ -5,7 +5,7 @@ title: "RAG poisoning"
 RAG poisoning is a failure mode in retrieval-augmented generation where models retrieve factually correct but misleading sources or are misled by conflicting, outdated, or wrong answers.
 
 **Type:** Concept  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -13,9 +13,11 @@ RAG poisoning is a failure mode in retrieval-augmented generation where models r
 - [[Evergreen Notes/grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]] — "RAG poisoning can also mislead models into retrieving factually correct but misleading sources."
 - [[Evergreen Notes/hybrid-retrieval-is-the-first-line-defense-against-rag-poisoning|Hybrid retrieval is the first-line defense against RAG poisoning]] — "Hybrid retrieval is the first-line architectural defense against RAG poisoning"
 - [[Source Notes/notes-on-retrieval-augmented-generation-wikipedia|Notes on: Retrieval-augmented generation (Wikipedia)]] — "RAG poisoning can mislead models."
+- [[Source Notes/notes-on-what-is-rag-poisoning-attacks-risks-2026-defenses|Notes on: What Is RAG Poisoning? Attacks, Risks & 2026 Defenses]] — "RAG poisoning is an integrity attack on the retrieval corpus, not the model"
 
 ## Relations
 
-No verified relations yet.
+- contrasts with [[Entities/Method/prompt-injection|prompt-injection]] — "RAG poisoning is distinct from prompt injection and training poisoning." ([[Source Notes/notes-on-what-is-rag-poisoning-attacks-risks-2026-defenses|Notes on: What Is RAG Poisoning? Attacks, Risks & 2026 Defenses]])
+- contrasts with [[Entities/Concept/training-poisoning|training poisoning]] — "Training poisoning corrupts the model before ship; prompt injection hijacks instructions while RAG poisoning corrupts facts." ([[Source Notes/notes-on-what-is-rag-poisoning-attacks-risks-2026-defenses|Notes on: What Is RAG Poisoning? Attacks, Risks & 2026 Defenses]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

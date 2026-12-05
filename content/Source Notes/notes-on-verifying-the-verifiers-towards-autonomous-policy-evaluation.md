@@ -26,3 +26,33 @@ Project APE (Social Catalyst Lab and University of Zurich) quantifies how reliab
 - **Per-error outcomes flip between identical runs even when aggregate recall is stable.** Aggregate recall differs by only 0-4 percentage points across two identical runs, yet mid-ranked models flip up to 28% of per-error outcomes; Codex 5.5 high changes 1% of outcomes while DeepSeek V4 Flash xhigh changes 15%.
 - **Confidence is miscalibrated and does not order with recall.** The current recall leader has AUROC 0.72 for confidence discrimination, below the at-scale median of 0.74; Fable 5 med, a 96.0%-recall configuration, is the best discriminator at AUROC 0.85; among findings above 90% confidence, 16% of Codex 5.6 Sol high's findings detect the injected error compared with 84% of Opus 4.8's.
 - **Attribution lags detection.** Among credited findings, the correct chapter is named 93% of the time; 18% of credited PCI findings are emitted as PTI, which accounts for 83% of all misattribution in the pool.
+
+## Entities mentioned
+
+- [[Entities/Concept/confidence|confidence]] (Concept)
+- [[Entities/Concept/cred-codebook|CRED codebook]] (Concept)
+- [[Entities/Concept/llm-powered-verifiers|LLM-powered verifiers]] (Concept)
+- [[Entities/Concept/open-weight-models|open-weight models]] (Concept)
+- [[Entities/Concept/paper-code-inconsistency|paper-code inconsistency]] (Concept)
+- [[Entities/Concept/per-error-outcomes|per-error outcomes]] (Concept)
+- [[Entities/Concept/project-ape|Project APE]] (Concept)
+- [[Entities/Concept/redundancy|redundancy]] (Concept)
+- [[Entities/Method/deterministic-matcher|deterministic matcher]] (Method)
+- [[Entities/Method/ensembles|Ensembles]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/wilson-interval|Wilson interval]] (Method)
+- [[Entities/Tool/codex-5.5|Codex 5.5]] (Tool)
+- [[Entities/Tool/codex-5.5-high|Codex 5.5 high]] (Tool)
+- [[Entities/Tool/codex-5.6-sol|Codex 5.6 Sol]] (Tool)
+- [[Entities/Tool/codex-5.6-sol-high|Codex 5.6 Sol high]] (Tool)
+- [[Entities/Tool/deepseek-v4-flash-xhigh|DeepSeek V4 Flash xhigh]] (Tool)
+- [[Entities/Tool/fable-5-med|Fable 5 med]] (Tool)
+- [[Entities/Tool/opus-4.8|Opus 4.8]] (Tool)
+- [[Entities/Tool/sonnet-4.6|Sonnet 4.6]] (Tool)
+- [[Entities/Dataset/single-error-pool|single-error pool]] (Dataset)
+- [[Entities/Metric/auroc|AUROC]] (Metric)
+- [[Entities/Metric/detection-recall|detection recall]] (Metric)
+- [[Entities/Metric/recall|recall]] (Metric)
+- [[Entities/Paper/verifying-the-verifiers-towards-autonomous-policy-evaluation|Verifying the Verifiers: Towards Autonomous Policy Evaluation]] (Paper)
+- [[Entities/Organization/social-catalyst-lab|Social Catalyst Lab]] (Organization)
+- [[Entities/Organization/university-of-zurich|University of Zurich]] (Organization)

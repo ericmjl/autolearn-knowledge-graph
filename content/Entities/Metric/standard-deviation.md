@@ -2,7 +2,7 @@
 title: "Standard deviation"
 ---
 
-Standard deviation is a measure used in calibration checks: rerunning the same judgment 2-3 times, a value above 0.5 on a 1-5 scale flags unreliable inputs.
+Standard deviation is a measure of variability used to flag unreliable judgments and compare per-task detection rates.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

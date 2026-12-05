@@ -2,6 +2,8 @@
 title: "external side effects"
 ---
 
+External side effects are effects that must be reconciled rather than trusted from the summary.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

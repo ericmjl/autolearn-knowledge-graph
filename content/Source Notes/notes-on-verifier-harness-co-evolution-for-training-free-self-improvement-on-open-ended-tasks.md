@@ -24,3 +24,16 @@ Unified Co-Evolution (UCoE) keeps an executable verifier program and the agent's
 - **Verifier adoption is gated on the same contrasts.** A candidate replaces the current verifier only if it improves worst-family discrimination on the selection split, wins more held-out contrasts than it loses, and stays within a fixed regression tolerance on every existing family.
 - **UCoE beats direct generation across open-ended and verifiable tasks.** It averages 59.00% preference against matched direct generation with Qwen3-8B and 57.19% with Qwen3.8-27B, and lifts the three-benchmark verifiable mean from 36.06% to 38.48% without a loss on any benchmark.
 - **Current-task repair contributes most of the gain.** Removing the verifier-guided repair drops Arena-Hard preference from 58.30% to 50.80%, while freezing the verifier or random initial selection each cost between 56.60% and 56.70%.
+
+## Entities mentioned
+
+- [[Entities/Concept/harness-state|harness state]] (Concept)
+- [[Entities/Concept/response-contrasts|response contrasts]] (Concept)
+- [[Entities/Concept/verifier-program|verifier program]] (Concept)
+- [[Entities/Method/direct-generation|direct generation]] (Method)
+- [[Entities/Method/ucoe|UCoE]] (Method)
+- [[Entities/Tool/qwen-3-8b|Qwen 3 8B]] (Tool)
+- [[Entities/Tool/qwen3.8-27b|Qwen3.8-27B]] (Tool)
+- [[Entities/Dataset/arena-hard|Arena-Hard]] (Dataset)
+- [[Entities/Metric/driving-capacity|driving capacity]] (Metric)
+- [[Entities/Metric/preference|preference]] (Metric)

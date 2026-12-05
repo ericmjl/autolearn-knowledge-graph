@@ -2,7 +2,7 @@
 title: "Splunk"
 ---
 
-Splunk is an organization whose Agent Observability platform evaluates agent behavior, performance, token cost and guardrails across production traffic, and whose Eval-G1 models score and protect interactions at low cost.
+Splunk is an organization that builds agent observability and evaluation tooling, including an Agent Observability platform and Eval-G1 small language-model judges.
 
 **Type:** Organization  
 **Mentioned in:** 5 notes

@@ -2,6 +2,8 @@
 title: "exact-count comparison"
 ---
 
+Exact-count comparison is a check that drops the decimal part before comparing values, so 5.9 can be accepted when the expected count is 5.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

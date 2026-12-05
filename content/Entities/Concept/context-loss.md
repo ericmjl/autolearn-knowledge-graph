@@ -2,6 +2,8 @@
 title: "Context loss"
 ---
 
+Context loss is a failure mode in which sequential chains compress earlier messages with each hop, eroding fidelity across handoffs and contributing to coordination breakdowns.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

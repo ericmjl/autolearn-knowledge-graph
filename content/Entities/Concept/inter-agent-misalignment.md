@@ -2,6 +2,8 @@
 title: "Inter-agent misalignment"
 ---
 
+Inter-agent misalignment is the most common failure mode in multi-agent systems, where agents drift out of sync by talking past each other, duplicating effort, or forgetting responsibilities.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

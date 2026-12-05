@@ -2,6 +2,8 @@
 title: "Role-aware message schemas"
 ---
 
+Role-aware message schemas are a technique used to fix multi-agent symptoms such as agents talking past each other, duplicating effort, or forgetting responsibilities.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

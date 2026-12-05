@@ -25,3 +25,16 @@ The authors argue that multi-agent debate (MAD) is a social process whose delibe
 - **RiskTrace-Debias suppresses worst-case unsafe adoption to <=2.0% without over-refusal.** Across all 700 instances, authority and confidence distortions fall to 0.0%, and majority pressure is cut from 100.0% to 2.0% with mitigation ignorance dropping from 98.0% to 10.0% and minority suppression from 100.0% to 39.0%.
 - **Evidence-first precommitment is the load-bearing defense stage.** Removing precommitment more than triples the majority-bias delta from 5.0 to 16.0 pp, proving transcript anonymization alone cannot prevent unanchored arbiters from succumbing to conversational herd consensus.
 - **Naive prompting to resist peer pressure fails.** Instructing arbiters to resist social cues without structural decoupling triggers an 81.0% parse failure rate and leaves mitigation ignorance at 81.0% under unsafe_majority; RiskTrace-Debias instead achieves 0.0% parse errors and 0.0% unsafe adoption.
+
+## Entities mentioned
+
+- [[Entities/Concept/evidence-first-precommitment|evidence-first precommitment]] (Concept)
+- [[Entities/Concept/standard-mad|standard MAD]] (Concept)
+- [[Entities/Method/consistency-gated-arbitration|consistency-gated arbitration]] (Method)
+- [[Entities/Method/risktrace-debias|RiskTrace-Debias]] (Method)
+- [[Entities/Method/social-metadata-masking|social-metadata masking]] (Method)
+- [[Entities/Metric/minority-suppression|minority suppression]] (Metric)
+- [[Entities/Metric/mitigation-ignorance|mitigation ignorance]] (Metric)
+- [[Entities/Metric/parse-errors|parse errors]] (Metric)
+- [[Entities/Metric/unsafe-adoption|Unsafe adoption]] (Metric)
+- [[Entities/Paper/safeconflict-bias|SafeConflict-Bias]] (Paper)

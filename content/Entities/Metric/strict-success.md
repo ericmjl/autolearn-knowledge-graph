@@ -2,7 +2,7 @@
 title: "strict success"
 ---
 
-Strict success is a metric used to score performance on RoboTwin, reported as a percentage.
+Strict success is the success measure reported on RoboTwin, used to compare the teacher before and after harness evolution.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

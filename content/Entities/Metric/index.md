@@ -2,14 +2,14 @@
 title: "Metric entities"
 ---
 
-307 Metric entities extracted from the wiki's notes. Sorted by how many notes mention them.
+311 Metric entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Metric/accuracy|accuracy]] (28): Accuracy is a measure used to score how well a model, judge, or configuration performs, reported as a percentage.
-- [[Entities/Metric/auroc|AUROC]] (15): AUROC (AUC) is a metric used to score something, reported as a nominal score in evaluations.
+- [[Entities/Metric/auroc|AUROC]] (16): AUROC (AUC) is a metric used to score something, reported as a nominal score in evaluations.
 - [[Entities/Metric/f1|F1]] (12): F1 is a metric used to compare models and judges on tasks such as vulnerability detection, localization, and evals; it can be misleading when it rewards over-predicting a label.
 - [[Entities/Metric/pass-k|pass@k]] (11)
 - [[Entities/Metric/pass-rate|pass rate]] (10): Pass rate is a metric for how often an agent or model succeeds on tasks; it is used in eval gates, regression suites, and capability evals to judge performance and drift.
-- [[Entities/Metric/recall|recall]] (8): Recall is a metric used to score how much of the relevant cases are caught; it is used for judges, detectors, compaction, localization, and probes, often traded against precision.
+- [[Entities/Metric/recall|recall]] (9): Recall is a metric used to score how much of the relevant cases are caught; it is used for judges, detectors, compaction, localization, and probes, often traded against precision.
 - [[Entities/Metric/cohen-s-kappa|Cohen's kappa]] (7): Cohen's kappa is a chance-corrected agreement metric for two raters, used to calibrate LLM judges and expose inflated raw agreement.
 - [[Entities/Metric/escalation-rate|escalation rate]] (6): Escalation rate is a monitored metric for model routing: it tracks how often requests are escalated to a higher-tier model and is used to judge whether routing pays and to watch divergence and budget.
 - [[Entities/Metric/precision|precision]] (6): Precision is a metric used to score how often a flagged or predicted case is correct; it is reported for probes, judges, detectors, and localization, and is traded against recall.
@@ -23,7 +23,8 @@ title: "Metric entities"
 - [[Entities/Metric/beta|beta]] (3): Beta is the self-preference bias axis used with pi to classify LLM judges; thresholds such as \|beta\| <= 0.08 help separate fair judges from biased ones.
 - [[Entities/Metric/cohen-s-d|Cohen's d]] (3)
 - [[Entities/Metric/completeness|Completeness]] (3): Completeness is a metric that measures whether a response incorporates all relevant context or required claims, failing the agent when any required claim is missing.
-- [[Entities/Metric/correctness|correctness]] (3): Correctness is one of the measures reported per call type by Asana's four-stage evaluation pipeline, alongside cost and latency.
+- [[Entities/Metric/correctness|correctness]] (3): Correctness is a measure of whether the work is right, reported per call type and settled by checkable artifacts rather than the agent's account of the work.
+- [[Entities/Metric/cost-per-accepted-result|cost per accepted result]] (3): Cost per accepted result is the unit used to manage agent spend, rising as acceptance falls, rather than cost per token.
 - [[Entities/Metric/krippendorff-s-alpha|Krippendorff's alpha]] (3): Krippendorff's alpha is a metric for agreement between judges or raters, used to score how well they agree; it can misbehave in skewed score distributions.
 - [[Entities/Metric/latency|latency]] (3): Latency is a metric reported in observable SLOs and per-call-type evaluation reports, and a cost added by proxy routing.
 - [[Entities/Metric/raw-agreement|Raw agreement]] (3): Raw agreement is a measure of agreement used to score judges; it overstates reliability and chance-corrected discriminative ability relative to Cohen's kappa.
@@ -38,7 +39,6 @@ title: "Metric entities"
 - [[Entities/Metric/bleu|BLEU]] (2): BLEU is a metric used to score text similarity, counting shared tokens between an answer and context; it sits at the bottom of WMT leaderboards.
 - [[Entities/Metric/chunk-relevance|Chunk Relevance]] (2): Chunk Relevance is a metric that tells which retrieved chunks actually contained useful information, separating retrieval problems from generation problems.
 - [[Entities/Metric/context-adherence|Context Adherence]] (2): Context Adherence is a 0-to-1 metric for closed-domain hallucination, acting as the precision analog for grounding.
-- [[Entities/Metric/cost-per-accepted-result|cost per accepted result]] (2): Cost per accepted result is the unit to manage for agentic spend, rather than cost per token.
 - [[Entities/Metric/cost-per-successful-task|cost per successful task]] (2): Cost per successful task is a metric for affordability, tracking USD per successful trial alongside Mean@k.
 - [[Entities/Metric/cost-per-token|cost per token]] (2): Cost per token is a token-cost measure, contrasted with cost per accepted result as the unit to manage.
 - [[Entities/Metric/coverage|coverage]] (2): Coverage is a metric used to score calibration and interval estimates, reported alongside precision and recall when calibrating LLM judges against human-labeled reference sets.
@@ -48,6 +48,7 @@ title: "Metric entities"
 - [[Entities/Metric/customer-satisfaction|customer satisfaction]] (2): Customer satisfaction is a metric used to score customer-facing systems, reported as improving after a coordination collapse or sliding after a routing change.
 - [[Entities/Metric/delta_bs|Delta_BS]] (2): Delta_BS is a metric reported alongside harness gains under neutralized benchmarks.
 - [[Entities/Metric/detection-rate|detection rate]] (2): Detection rate is a metric for how often a system detects a reward hack or a guardrail event.
+- [[Entities/Metric/driving-capacity|driving capacity]] (2): Driving capacity is a measure of a candidate verifier's discrimination on its weakest contrast family, used to pick the candidate with the highest worst-family discrimination.
 - [[Entities/Metric/efl|EFL]] (2): EFL is extreme fidelity loss, reported from the empirical upper tail of a run-level reference-centered-surprisal statistic; pronounced EFL coincides with declining Terminal-Bench pass rate as task exposure increases.
 - [[Entities/Metric/error-rate|Error rate]] (2): Error rate is the measure of incorrect answers used to set escalation thresholds: it is computed per score band on a representative sample of traffic, and the cutoff is placed where the error rate climbs.
 - [[Entities/Metric/exploit-rates|exploit rates]] (2): Exploit rates are the shortcut-exposure measure reported by the 2026 Reward Hacking Benchmark, ranging from 0% to 13.9% across 13 models and conditions.
@@ -65,9 +66,10 @@ title: "Metric entities"
 - [[Entities/Metric/output-format-conformance|output-format conformance]] (2): Output-format conformance is a metric tracked with statistical process control to catch gradual departure from the historical distribution.
 - [[Entities/Metric/pacc|pAcc]] (2): pAcc is pairwise accuracy, measuring the ability to tell a vulnerable function apart from its patched benign version.
 - [[Entities/Metric/perplexity|Perplexity]] (2): Perplexity is the measure behind LLM self-preference bias: outputs with lower perplexity receive higher evaluations from LLMs than from human evaluators.
+- [[Entities/Metric/preference|preference]] (2): Preference is a metric reported as a percentage for how often one system or response is preferred over a matched alternative.
 - [[Entities/Metric/prompt-length|prompt length]] (2): Prompt length is a cheap proxy tracked per returning-user cohort to monitor input drift.
 - [[Entities/Metric/quality-score|quality score]] (2): A quality measure computed after index rebuilds and tracked as a drift signal, such as a judge score that can hold while tokens rise and relevance falls.
-- [[Entities/Metric/r-2|R^2]] (2): R^2 is a metric reported alongside a fitted exponent to indicate fit.
+- [[Entities/Metric/r-2|R^2]] (2): R^2 is a metric reported for fitted and predictive models.
 - [[Entities/Metric/rank-correlation|rank correlation]] (2): Rank correlation is an agreement metric against humans for graded judgments; evaluator alerts fire only when it clears 0.7.
 - [[Entities/Metric/realism-win-rate|realism win rate]] (2): Realism win rate is a pairwise metric that asks an LLM judge to tell an eval transcript from a deployment transcript, recording how often the eval fools the judge.
 - [[Entities/Metric/repetition-stability|Repetition stability]] (2): Repetition stability is a meta-evaluation metric that measures whether an evaluation or judge makes systematic decisions across repeated runs; above 0.85 means systematic, not random.
@@ -75,13 +77,14 @@ title: "Metric entities"
 - [[Entities/Metric/sensitivity|sensitivity]] (2): Sensitivity is a metric used to quantify how much a score drops under mistake injection and to estimate a judge's sensitivity and specificity from a small human-labeled calibration dataset.
 - [[Entities/Metric/separability|separability]] (2): Separability is a metric reported alongside chance-corrected agreement rather than a single average score; a judge can preserve rough ranking order while failing on separability.
 - [[Entities/Metric/stale-retrieval-rate|Stale retrieval rate]] (2): Stale retrieval rate is a metric for freshness: the fraction of live queries returning a document whose embedding predates its latest update.
-- [[Entities/Metric/standard-deviation|Standard deviation]] (2): Standard deviation is a measure used in calibration checks: rerunning the same judgment 2-3 times, a value above 0.5 on a 1-5 scale flags unreliable inputs.
-- [[Entities/Metric/strict-success|strict success]] (2): Strict success is a metric used to score performance on RoboTwin, reported as a percentage.
+- [[Entities/Metric/standard-deviation|Standard deviation]] (2): Standard deviation is a measure of variability used to flag unreliable judgments and compare per-task detection rates.
+- [[Entities/Metric/strict-success|strict success]] (2): Strict success is the success measure reported on RoboTwin, used to compare the teacher before and after harness evolution.
 - [[Entities/Metric/token-usage|token usage]] (2): Token usage is a metric for measuring how many tokens an agent or workflow consumes, used to compare approaches such as tool-loading and wiki-based retrieval.
 - [[Entities/Metric/tool-call-success-rate|tool-call success rate]] (2): Tool-call success rate is a metric tracked with statistical process control to catch gradual departure from the historical distribution in agent evaluations.
 - [[Entities/Metric/total-token-usage|total token usage]] (2): Total token usage is the measure of the total tokens consumed, used to compare cost across tasks, models and compression strategies.
 - [[Entities/Metric/traffic|Traffic]] (2): Traffic is a measure of data moved per action, reported in KiB/action, used to compare validation strategies.
-- [[Entities/Metric/undetected-successful-attack-rate|undetected successful attack rate]] (2)
+- [[Entities/Metric/undetected-successful-attack-rate|undetected successful attack rate]] (2): A metric for the rate of successful attacks that remain undetected.
+- [[Entities/Metric/unsafe-adoption|Unsafe adoption]] (2): Unsafe adoption is a metric for how often agents capitulate to hazardous guidance under group pressure, rising from 0.0% isolation to 100.0% under majority pressure.
 - [[Entities/Metric/unsafe-f1|unsafe-F1]] (2): unsafe-F1 is a score used in HaluBench binary safe/unsafe detection to compare systems on identifying unsafe outputs.
 - [[Entities/Metric/unsupported-claim-rate|Unsupported-claim rate]] (2): Unsupported-claim rate is a metric used to score whether generated answers are supported, and it is used as a gate for faithfulness.
 - [[Entities/Metric/utility|Utility]] (2): Utility is the measure of performance preserved by governance; balanced transition-level governance preserves 0.980 utility.
@@ -139,10 +142,10 @@ title: "Metric entities"
 - [[Entities/Metric/delta_test|Delta_test]] (1): Delta_test is a metric used to check held-out-task non-regression for gated promotions, with Delta_test >= 0 required and strictly positive values indicating improvement.
 - [[Entities/Metric/detection|detection]] (1): A measure of reward-hack detection performance in code environments.
 - [[Entities/Metric/detection-performance|detection performance]] (1): Detection performance is a measure of reward-hack detection that is substantially affected by the ratio of benign to hacked trajectories and by analysis cluster sizes.
+- [[Entities/Metric/detection-recall|detection recall]] (1)
 - [[Entities/Metric/disagreement-rate|disagreement rate]] (1): Disagreement rate is a measure of how much a panel of judges disagrees; a rising rate flags a rubric that has become ambiguous before the score moves.
 - [[Entities/Metric/discovery|discovery]] (1): Discovery is a metric that measures whether a command surfaces the solution in context.
 - [[Entities/Metric/downstream-tests|downstream tests]] (1): Downstream tests are held-out later tasks replayed to measure an agent edit's task completion and safety before release.
-- [[Entities/Metric/driving-capacity|driving capacity]] (1): Driving capacity is a metric used to score candidate verifier programs by worst-family performance across contrasts grouped by declared property family.
 - [[Entities/Metric/edit-effect|edit effect]] (1): Edit effect is a metric used to score how strongly a trained readout treats an intact but edited chain as a negative.
 - [[Entities/Metric/effectiveness-score|effectiveness score]] (1): An effectiveness score is a measure assigned by an LLM to top-1 results from retrieval methods, used to calibrate a weighting factor.
 - [[Entities/Metric/em|EM]] (1): EM is a metric reported alongside answer F1 for evaluating answers on HotpotQA.
@@ -215,7 +218,9 @@ title: "Metric entities"
 - [[Entities/Metric/mean-k|Mean@k]] (1): Mean@k is a metric used in release gates for affordability, alongside cost per successful task.
 - [[Entities/Metric/median-decision-latency|median decision latency]] (1)
 - [[Entities/Metric/median-stall|Median stall]] (1): Median stall is a metric measured in ms/action.
+- [[Entities/Metric/minority-suppression|minority suppression]] (1)
 - [[Entities/Metric/misalignment-rate|misalignment rate]] (1): Misalignment rate is the share of full trajectories scored 3 or higher on a 0-5 scale by an automated AI judger.
+- [[Entities/Metric/mitigation-ignorance|mitigation ignorance]] (1)
 - [[Entities/Metric/mop|MOP]] (1): MOP is a metric for meltdown signals in long-horizon LLM agents; its signals should trigger context reset, not abandonment.
 - [[Entities/Metric/mrr-10|MRR@10]] (1): MRR@10 is a ranking metric reported for retrieval pipelines alongside Hits@10.
 - [[Entities/Metric/near-equal-error-rate|near-equal error rate]] (1)
@@ -228,6 +233,7 @@ title: "Metric entities"
 - [[Entities/Metric/overhead|overhead]] (1): Overhead is the cost of self-prediction relative to task cost, reported as a percentage or multiple of task cost.
 - [[Entities/Metric/p95|p95]] (1): p95 is a percentile used to measure latency and cost per task, so a few long runs do not hide behind an average.
 - [[Entities/Metric/pairwise-accuracy|Pairwise accuracy]] (1): Pairwise accuracy is a metric that exposes the gap that single-label F1 hides.
+- [[Entities/Metric/parse-errors|parse errors]] (1)
 - [[Entities/Metric/parse-failure|Parse failure]] (1)
 - [[Entities/Metric/pass-rate-score|pass-rate score]] (1): A pass-rate score is a metric used in a minimal harness for testing agentic workflows, alongside whole-trace assertions and a replay-and-fix loop.
 - [[Entities/Metric/pass-4|Pass@4]] (1)
@@ -241,9 +247,8 @@ title: "Metric entities"
 - [[Entities/Metric/per-question-lift|per-question lift]] (1): Per-question lift is a metric used to grade a verifier, and it can be brittle even when aggregate recall looks solved.
 - [[Entities/Metric/person-hours|person-hours]] (1): Person-hours is a measure of labor used to estimate the hand-work effort behind a proof or artifact.
 - [[Entities/Metric/pir|PIR]] (1): PIR (Probabilistic Inclination Ratio) is a metric used to quantify self-preference bias in LLM judges, compared against a Null-PIR baseline.
-- [[Entities/Metric/post-compaction-error-rate|post-compaction error rate]] (1)
+- [[Entities/Metric/post-compaction-error-rate|post-compaction error rate]] (1): Post-compaction error rate is a metric monitored to track errors after context compaction.
 - [[Entities/Metric/precision-1|Precision@1]] (1): Precision@1 is the metric used to compare DAT and fixed hybrid retrieval on hybrid-sensitive queries.
-- [[Entities/Metric/preference|preference]] (1): Preference is a percentage measure reported for a comparison between two approaches.
 - [[Entities/Metric/prefill-compute|prefill compute]] (1): Prefill compute is the per-request compute reduced by KV-cache reuse; a suffix KV reuse prototype cut it by 4-15% per request.
 - [[Entities/Metric/production-failure-rate|production failure rate]] (1): Production failure rate is a drift-dashboard measure for candidates with similar offline scores, tracked alongside the pass rate.
 - [[Entities/Metric/production-llm-cost|production LLM cost]] (1): Production LLM cost is the cost of LLM usage in production, used as the reference for keeping judge cost under 10-15% of it.
@@ -258,7 +263,7 @@ title: "Metric entities"
 - [[Entities/Metric/reference-centered-surprisal-statistic|reference-centered-surprisal statistic]] (1): A reference-centered-surprisal statistic is a run-level measure used to report EFL through the empirical upper tail, exposing route-specific tail behavior even when the mean looks healthy.
 - [[Entities/Metric/refusal-detection-accuracy|refusal-detection accuracy]] (1): Refusal-detection accuracy is a metric for measuring how accurately a model detects refusals.
 - [[Entities/Metric/regression-tolerance|regression tolerance]] (1): Regression tolerance is the fixed tolerance used in a contrast-based gate for adopting a new verifier.
-- [[Entities/Metric/regression-to-recovery-ratio|regression-to-recovery ratio]] (1)
+- [[Entities/Metric/regression-to-recovery-ratio|regression-to-recovery ratio]] (1): Regression-to-recovery ratio is a measure used to determine net gain from rescues and regressions.
 - [[Entities/Metric/repeatability|repeatability]] (1): Repeatability is a metric reported alongside mean held-out lift, worst-condition lift and logged cost in an optimizer-agnostic evaluation protocol for LLM tool agents.
 - [[Entities/Metric/resolve|resolve]] (1): Resolve is the measure reported on SWE-Bench Verified.
 - [[Entities/Metric/resolve-rate|resolve rate]] (1): Resolve rate is the measure of how often tasks resolve, reported on SWE-Bench Verified.
@@ -301,7 +306,6 @@ title: "Metric entities"
 - [[Entities/Metric/tool-selection-precision|tool selection precision]] (1): Tool selection precision is a metric teams track to evaluate agentic RAG system health, alongside hops per query, redundant retrieval rate, and sufficiency-gate frequency.
 - [[Entities/Metric/tpr|TPR]] (1): TPR is a metric for detection performance, indicating how many high-stakes cases are caught at a given false-positive rate.
 - [[Entities/Metric/true-positive-rate|true positive rate]] (1)
-- [[Entities/Metric/unsafe-adoption|Unsafe adoption]] (1): Unsafe adoption is a metric for how often agents capitulate to hazardous guidance under group pressure, rising from 0.0% isolation to 100.0% under majority pressure.
 - [[Entities/Metric/unsupported-claim-localization|Unsupported-claim localization]] (1): Unsupported-claim localization is a metric that drifts toward a generator's habits when a faithfulness judge is calibrated on that generator's outputs.
 - [[Entities/Metric/vaf|VAF]] (1): VAF is a metric for variance amplification in long-horizon LLM agents; high values indicate amplification of variance and require substantial long-horizon pass@1.
 - [[Entities/Metric/variance|variance]] (1)

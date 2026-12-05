@@ -2,6 +2,8 @@
 title: "100-task harness"
 ---
 
+A harness built from 100 tasks; it gains 3.2 points but recovers fewer failures than the 50-task harness.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

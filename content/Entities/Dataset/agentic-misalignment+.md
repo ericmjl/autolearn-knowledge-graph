@@ -2,6 +2,8 @@
 title: "Agentic Misalignment+"
 ---
 
+Agentic Misalignment+ is a benchmark of misbehavior scenarios, including blackmail, leaking, murder against Kyle, and a corporate inbox where an executive pushes to replace the agent, used to test self-reporting and misbehavior transfer.
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

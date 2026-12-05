@@ -27,3 +27,15 @@ The synthesis with the staged evergreen is that staging and taint are two layers
 ## What this builds on
 
 - [[stage-mcp-agent-work-so-no-stage-holds-all-three-trifecta-factors|Stage MCP agent work so no stage holds all three trifecta factors]]
+
+## Entities mentioned
+
+- [[Entities/Concept/demotion-to-human-review|Demotion to human review]] (Concept)
+- [[Entities/Concept/read-only-tools|Read-only tools]] (Concept)
+- [[Entities/Concept/side-effecting-tools|Side-effecting tools]] (Concept)
+- [[Entities/Concept/taint-flag|Taint flag]] (Concept)
+- [[Entities/Concept/trifecta-factors|Trifecta factors]] (Concept)
+- [[Entities/Method/capability-gate|capability gate]] (Method)
+- [[Entities/Method/detection-heuristics|detection heuristics]] (Method)
+- [[Entities/Method/ingest-entry-point|Ingest entry point]] (Method)
+- [[Entities/Method/staged-mcp-pipeline|Staged MCP pipeline]] (Method)

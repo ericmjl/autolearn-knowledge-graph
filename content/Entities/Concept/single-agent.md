@@ -2,7 +2,7 @@
 title: "single agent"
 ---
 
-A single agent is the baseline for comparison on sequential-reasoning tasks, against which every multi-agent setup degrades performance by 39 to 70 percent.
+A single agent is the lone-agent comparison point in multi-agent evaluations; it outperforms swarms in about 80% of cases and is stronger on sequential reasoning.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

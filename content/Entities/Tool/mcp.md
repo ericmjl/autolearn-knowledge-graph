@@ -2,10 +2,10 @@
 title: "MCP"
 ---
 
-MCP (Model Context Protocol) is a protocol that lets agents discover capabilities and mix tools from different sources at runtime, replacing static, developer-controlled API integrations.
+MCP (Model Context Protocol) is a tool-discovery and tool-composition protocol that lets agents discover capabilities and mix tools from different sources; its tool returns are external-text inputs that pass through an ingest path.
 
 **Type:** Tool  
-**Mentioned in:** 14 notes
+**Mentioned in:** 16 notes
 
 ## Notes that mention it
 
@@ -14,6 +14,7 @@ MCP (Model Context Protocol) is a protocol that lets agents discover capabilitie
 - [[Evergreen Notes/an-mcp-gateway-turns-tool-policy-into-a-class-level-invariant|An MCP gateway turns tool policy into a class-level invariant]] — "Securing the Model Context Protocol (MCP): Risks, Controls, and Governance"
 - [[Evergreen Notes/context-packing-and-tailored-interfaces-rival-model-choice|Context packing and tailored interfaces rival model choice]] — "feed the model relevant code, docs, constraints, and pitfalls (via MCP, gitingest, or repo2txt)"
 - [[Evergreen Notes/mcp-tool-mixing-expands-capability-but-risks-the-lethal-trifecta|MCP tool mixing expands capability but risks the lethal trifecta]] — "MCP lets users mix tools from different sources"
+- [[Source Notes/notes-on-before-a-stray-instruction-in-a-fetched-page-drives-your-unattended-agent-tainting-inputs|Notes on: Before a Stray Instruction in a Fetched Page Drives Your Unattended Agent — Tainting Inputs to Downgrade Capabilities]] — "Web fetches, PDF reads, and MCP tool returns all pass through a single ingest() function"
 - [[Source Notes/notes-on-building-a-least-privilege-ai-agent-gateway-for-infrastructure-automation-with-mcp-opa|Notes on: Building a Least-Privilege AI Agent Gateway for Infrastructure Automation with MCP, OPA, and Ephemeral Runners]] — "agents discover capabilities over MCP and submit JSON-RPC requests"
 - [[Source Notes/notes-on-effective-context-engineering-for-ai-agents|Notes on: Effective context engineering for AI agents]] — "including everything outside the prompt: system instructions, tools, MCP, external data, and message history"
 - [[Source Notes/notes-on-how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies|Notes on: How to sandbox AI agents in 2026: Firecracker, gVisor, runtimes & isolation strategies]] — "MCP tool manifests could drive sandbox security policy"
@@ -23,6 +24,7 @@ MCP (Model Context Protocol) is a protocol that lets agents discover capabilitie
 - [[Source Notes/notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments|Notes on: StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments]] — "StarHarness evolves a frozen model's harness (prompts, tools, skills, MCP providers, subagents, loop config)"
 - [[Source Notes/notes-on-the-agent-access-model|Notes on: The Agent Access Model]] — "MCP does not define per-tool or argument policy."
 - [[Source Notes/notes-on-the-lethal-trifecta-for-ai-agents-simon-willison|Notes on: The lethal trifecta for AI agents (Simon Willison)]] — "users who mix and match tools (e.g., via MCP)"
+- [[Source Notes/notes-on-what-your-agent-sandbox-can-reach-by-default-workos|Notes on: What your agent sandbox can reach by default — WorkOS]] — "file tools, MCP servers, and hooks run on the host"
 
 ## Relations
 

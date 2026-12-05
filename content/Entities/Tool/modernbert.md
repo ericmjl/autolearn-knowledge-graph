@@ -2,7 +2,7 @@
 title: "ModernBERT"
 ---
 
-ModernBERT is a model used as a monitor in the Trace-and-Amplify framework.
+ModernBERT is a model used as a classifier and token-level detector, including a fine-tuned monitor and a detector over answer tokens.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

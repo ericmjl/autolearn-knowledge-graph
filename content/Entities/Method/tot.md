@@ -2,7 +2,7 @@
 title: "ToT"
 ---
 
-ToT is a tree-based reasoning method with leaf nodes, used as a baseline for test-time compute scaling and compared against CoT and FoT.
+Tree of Thoughts (ToT) is a framework for language-model inference that generalizes Chain of Thought prompting by exploring coherent units of text as intermediate problem-solving steps.
 
 **Type:** Method  
 **Mentioned in:** 3 notes

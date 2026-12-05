@@ -2,7 +2,7 @@
 title: "Person entities"
 ---
 
-35 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
+36 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Person/karpathy|Karpathy]] (7)
 - [[Entities/Person/addy-osmani|Addy Osmani]] (5)
@@ -32,6 +32,7 @@ title: "Person entities"
 - [[Entities/Person/osmani|Osmani]] (1)
 - [[Entities/Person/randy-olson|Randy Olson]] (1)
 - [[Entities/Person/ranjan-kumar|Ranjan Kumar]] (1)
+- [[Entities/Person/sebastian-mueller|Sebastian Mueller]] (1)
 - [[Entities/Person/tian-pan|Tian Pan]] (1)
 - [[Entities/Person/tianpan|Tianpan]] (1)
 - [[Entities/Person/tobi-lutke|Tobi Lutke]] (1)

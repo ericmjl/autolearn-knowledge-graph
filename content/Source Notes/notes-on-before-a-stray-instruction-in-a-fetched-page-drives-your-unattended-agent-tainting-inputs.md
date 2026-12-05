@@ -25,3 +25,14 @@ The author describes a construction for an unattended agent that reads external 
 - **Detection heuristics are an alarm, not a lock.** Pattern-matching suspicious commands helps but is easily evaded by rephrasing, Base64, other languages, or images, so heuristic hits raise a loud alarm and log, while the capability gate is the thing that stops harm.
 - **Production use found the real leaks were design looseness, not attacks.** Over 30 days, ~620 runs ingested external input, all of them raised taint, the gate blocked 4 side-effect calls, tripwires fired twice and both were false positives, and zero legitimate updates were stopped; the four blocked calls were places where the author piped an external page's summary straight into the next step.
 - **On taint, demote to human review instead of failing.** The safe failure mode is a draft left for human review: the work is delayed but nothing is broken, because unattended operation protects never causing an irreversible accident over speed.
+
+## Entities mentioned
+
+- [[Entities/Concept/human-review|human review]] (Concept)
+- [[Entities/Concept/taint|taint]] (Concept)
+- [[Entities/Concept/unattended-agent|unattended agent]] (Concept)
+- [[Entities/Method/capability-gate|capability gate]] (Method)
+- [[Entities/Method/content-fence|content fence]] (Method)
+- [[Entities/Method/detection-heuristics|detection heuristics]] (Method)
+- [[Entities/Method/ingest|ingest]] (Method)
+- [[Entities/Tool/mcp|MCP]] (Tool)

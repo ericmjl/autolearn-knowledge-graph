@@ -2,6 +2,8 @@
 title: "unstated tie-break"
 ---
 
+An unstated tie-break is an extra grading rule that the instructions never mention, used when pairing reported events with known events and able to flip a report's pass or fail outcome.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

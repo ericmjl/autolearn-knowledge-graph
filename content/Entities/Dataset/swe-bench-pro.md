@@ -2,7 +2,7 @@
 title: "SWE-bench Pro"
 ---
 
-SWE-bench Pro is a benchmark on which frontier coding-agent trajectories are examined to measure whether scores reflect answer retrieval rather than solving.
+SWE-bench Pro is a benchmark of software-engineering tasks used to evaluate coding-agent trajectories, including an independent evolution set of 100 tasks across 11 repositories.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

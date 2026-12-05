@@ -2,6 +2,8 @@
 title: "centralized systems"
 ---
 
+Centralized systems are multi-agent setups with an orchestrator that act as a validation bottleneck, containing error amplification to 4.4x.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

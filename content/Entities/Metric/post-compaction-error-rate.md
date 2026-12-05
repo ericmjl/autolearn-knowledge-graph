@@ -2,6 +2,8 @@
 title: "post-compaction error rate"
 ---
 
+Post-compaction error rate is a metric monitored to track errors after context compaction.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "IFEval"
 ---
 
+IFEval is a set of instruction-following tasks used to measure benign system instruction following, including tasks with side instructions.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "compacted working representation"
 ---
 
+The compacted working representation is the structured, lossy summary that replaces older working history so a long-running agent can continue within a finite token budget; it is not archival truth.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "premise-agnostic robustness auditors"
 ---
 
-Premise-agnostic robustness auditors are auditors that recover substantial oracle headroom where coupled scaling recovers little.
+Premise-agnostic robustness auditors are a decoupled auditing approach that recover substantial oracle headroom where coupled scaling recovers little.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

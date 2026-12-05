@@ -23,3 +23,18 @@ AIThinkerLab explains that RAG poisoning is an integrity attack on the retrieval
 - **RAG poisoning is distinct from prompt injection and training poisoning.** Training poisoning corrupts the model before ship; prompt injection hijacks instructions while RAG poisoning corrupts facts. A factually poisoned document with no instructions is invisible to instruction-stripping guardrails.
 - **Defenses live in the data pipeline.** Source authentication, ingestion validation, access control, provenance, and detection filters like RAGuard stop far more real attacks than any model tweak; OWASP tracks LLM04 (Data and Model Poisoning) and LLM08 (Vector and Embedding Weaknesses) specifically because RAG architectures introduced new attack surfaces.
 - **Trigger-based and agent-memory poisoning extend the attack across time.** Trigger-based DoS behaves normally until a predefined trigger fires; agent-memory poisoning (AgentPoison, MINJA) plants corruption that persists between sessions across agent memory stores.
+
+## Entities mentioned
+
+- [[Entities/Concept/agent-memory-poisoning|agent-memory poisoning]] (Concept)
+- [[Entities/Concept/llm04|LLM04]] (Concept)
+- [[Entities/Concept/llm08|LLM08]] (Concept)
+- [[Entities/Concept/rag-poisoning|RAG poisoning]] (Concept)
+- [[Entities/Concept/training-poisoning|training poisoning]] (Concept)
+- [[Entities/Method/agentpoison|AgentPoison]] (Method)
+- [[Entities/Method/minja|MINJA]] (Method)
+- [[Entities/Method/prompt-injection|prompt-injection]] (Method)
+- [[Entities/Tool/mcp-tools|MCP tools]] (Tool)
+- [[Entities/Tool/raguard|RAGuard]] (Tool)
+- [[Entities/Paper/corruptrag|CorruptRAG]] (Paper)
+- [[Entities/Organization/owasp|OWASP]] (Organization)

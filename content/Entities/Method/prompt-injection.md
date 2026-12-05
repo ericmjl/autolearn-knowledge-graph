@@ -6,7 +6,7 @@ Prompt injection is a technique that makes a model follow instructions embedded 
 
 **Type:** Method  
 **Also called:** Prompt injection, prompt injection  
-**Mentioned in:** 7 notes
+**Mentioned in:** 8 notes
 
 ## Notes that mention it
 
@@ -17,6 +17,7 @@ Prompt injection is a technique that makes a model follow instructions embedded 
 - [[Source Notes/notes-on-retrieval-augmented-generation-rag-security-cheat-sheet|Notes on: Retrieval-Augmented Generation (RAG) Security Cheat Sheet¶]] — "scanning retrieved chunks for prompt injection patterns"
 - [[Source Notes/notes-on-stealing-reasoning-traces-from-proprietary-llm-apis|Notes on: Stealing Reasoning Traces from Proprietary LLM APIs]] — "Reasoning traces are treated as sacrosanct and unlock prompt injection."
 - [[Source Notes/notes-on-the-lethal-trifecta-for-ai-agents-simon-willison|Notes on: The lethal trifecta for AI agents (Simon Willison)]] — "Prompt injection is mixing trusted and untrusted content in one context, distinct from jailbreaking, which is injecting prompts to make the LLM do something embarrassing."
+- [[Source Notes/notes-on-what-is-rag-poisoning-attacks-risks-2026-defenses|Notes on: What Is RAG Poisoning? Attacks, Risks & 2026 Defenses]] — "prompt injection (hijacks instructions rather than facts)"
 
 ## Relations
 
@@ -24,5 +25,6 @@ Prompt injection is a technique that makes a model follow instructions embedded 
 - contrasts with [[Entities/Concept/jailbreaking|Jailbreaking]] — "Prompt injection is mixing trusted and untrusted content in one context, distinct from jailbreaking, which is injecting prompts to make the LLM do something embarrassing." ([[Source Notes/notes-on-the-lethal-trifecta-for-ai-agents-simon-willison|Notes on: The lethal trifecta for AI agents (Simon Willison)]])
 - depends on [[Entities/Concept/encrypted-track|encrypted track]] — "The paper also shows a prompt-injection variant: trick a model into thinking about exfiltrating data as part of its trace, then replay that encrypted track into another model." ([[Evergreen Notes/encrypted-reasoning-traces-replay-as-trusted-state-across-sessions|Encrypted reasoning traces replay as trusted state across sessions]])
 - depends on [[Entities/Concept/reasoning-trace|reasoning trace]] — "Reasoning traces are treated as sacrosanct and unlock prompt injection." ([[Source Notes/notes-on-stealing-reasoning-traces-from-proprietary-llm-apis|Notes on: Stealing Reasoning Traces from Proprietary LLM APIs]])
+- contrasts with [[Entities/Concept/rag-poisoning|RAG poisoning]] — "RAG poisoning is distinct from prompt injection and training poisoning." ([[Source Notes/notes-on-what-is-rag-poisoning-attacks-risks-2026-defenses|Notes on: What Is RAG Poisoning? Attacks, Risks & 2026 Defenses]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

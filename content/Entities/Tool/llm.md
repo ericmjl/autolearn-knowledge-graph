@@ -2,10 +2,8 @@
 title: "LLM"
 ---
 
-An LLM is a large language model used to score and evaluate results, refer to external documents, and support LLM agents.
-
 **Type:** Tool  
-**Also called:** LLM agents  
+**Also called:** LLM Agents, LLM agents  
 **Mentioned in:** 7 notes
 
 ## Notes that mention it

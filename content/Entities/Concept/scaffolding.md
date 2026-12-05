@@ -2,7 +2,7 @@
 title: "scaffolding"
 ---
 
-Scaffolding is the structure around a model in agentic work, including context packaging, rules and examples, and documented and tested tools, and it is one of the resource dimensions tracked for architecture decisions.
+Scaffolding is the context packaging, rules and examples, and documented and tested tools around a model that carries much of the leverage in agentic work.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

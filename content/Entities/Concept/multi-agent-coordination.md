@@ -2,7 +2,7 @@
 title: "multi-agent coordination"
 ---
 
-Multi-agent coordination is the coordination of multiple agents; it helps parallelizable work but degrades sequential tasks, and its gains depend on equal-compute baselines and task structure.
+Multi-agent coordination is the use of multiple agents together; it helps parallelizable work but degrades sequential tasks.
 
 **Type:** Concept  
 **Mentioned in:** 5 notes

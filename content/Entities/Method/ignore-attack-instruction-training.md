@@ -2,6 +2,8 @@
 title: "Ignore-Attack-Instruction training"
 ---
 
+Ignore-Attack-Instruction training is a training method that teaches a model to ignore system instructions framed as side tasks, degrading benign instruction following.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

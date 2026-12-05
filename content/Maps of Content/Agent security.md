@@ -60,6 +60,7 @@
 - [[notes-on-frontier-risk-report-february-to-march-2026|Frontier Risk Report (February to March 2026)]]
 - [[notes-on-cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings|Cracking the Vault: How Encrypted Reasoning Leaks Through Model Siblings]]
 - [[notes-on-before-a-stray-instruction-in-a-fetched-page-drives-your-unattended-agent-tainting-inputs|Before a Stray Instruction in a Fetched Page Drives Your Unattended Agent — Tainting Inputs to Downgrade Capabilities]]
+- [[notes-on-llamafirewall-an-open-source-guardrail-system-for-building-secure-ai-agents|LlamaFirewall: An open source guardrail system for building secure AI agents]]
 
 ## Notes
 
@@ -121,6 +122,7 @@
 - [[real-time-monitors-read-chains-of-thought-and-that-bet-is-the-weak-link|Real-time monitors read chains of thought, and that bet is the weak link]]
 - [[portable-reasoning-blocks-are-a-key-scope-defect-not-a-broken-cipher|Portable reasoning blocks are a key-scope defect, not a broken cipher]]
 - [[taint-and-a-capability-gate-are-the-handoff-control-for-untrusted-stages|Taint and a capability gate are the handoff control for untrusted stages]]
+- [[per-agent-calibration-needs-a-real-time-final-layer-guardrail-monitor|Per-agent calibration needs a real-time final-layer guardrail monitor]]
 
 ## Open questions
 

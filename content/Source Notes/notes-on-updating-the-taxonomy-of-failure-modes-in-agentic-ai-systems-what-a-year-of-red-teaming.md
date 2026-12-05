@@ -24,3 +24,17 @@ Microsoft AI Red Team updated its agentic AI failure taxonomy from v1.0 (April 2
 - **Session context contamination is hard to detect.** Neither the contaminating input nor any individual escalation step is anomalous in isolation; detection requires behavioral analysis across the full session.
 - **Capability disclosure is a key enabler of follow-on attacks.** Extracting tool names, schemas, and guardrail inconsistencies often needs only a direct request and consistently opens attack paths that would otherwise require external reconnaissance.
 - **The taxonomy is a living threat-modeling tool.** As agentic systems gain new capabilities (persistent memory at scale, autonomous spawning, physical environment interaction), the failure mode surface expands; each category should be checked against the deployed system under what conditions it could occur and whether a control detects or prevents it.
+
+## Entities mentioned
+
+- [[Entities/Concept/agentic-ai-failure-taxonomy|agentic AI failure taxonomy]] (Concept)
+- [[Entities/Concept/capability-disclosure|capability disclosure]] (Concept)
+- [[Entities/Concept/goal-hijacking|goal hijacking]] (Concept)
+- [[Entities/Concept/hitl-bypass|HitL bypass]] (Concept)
+- [[Entities/Concept/mcp-plugin-abuse|MCP/plugin abuse]] (Concept)
+- [[Entities/Concept/memory-poisoning|memory poisoning]] (Concept)
+- [[Entities/Concept/session-context-contamination|session context contamination]] (Concept)
+- [[Entities/Concept/v1.0|v1.0]] (Concept)
+- [[Entities/Concept/v2.0|v2.0]] (Concept)
+- [[Entities/Concept/xpia|XPIA]] (Concept)
+- [[Entities/Organization/microsoft-ai-red-team|Microsoft AI Red Team]] (Organization)

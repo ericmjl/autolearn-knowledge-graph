@@ -5,15 +5,18 @@ title: "unit tests"
 Unit tests are fast, scoped checks that run on every change and form one layer of evals, though they are insufficient on their own for multi-agent swarms.
 
 **Type:** Method  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]] — "Evals work best as a layered stack of unit tests, model/human eval, and A/B testing"
 - [[Source Notes/notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they|Notes on: Multi-Agent Simulation: How to Test Complex Agentic Workflows in a Sandbox Before They Touch Production]] — "Unit tests are necessary but insufficient for multi-agent swarms."
+- [[Source Notes/notes-on-what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous|Notes on: What we learned evaluating an LLM classifier and a code parser against their previous results \| Endor Labs]] — "something unit tests never measured"
 
 ## Relations
 
 - part of [[Entities/Concept/layered-stack|layered stack]] — "Evals work best as a layered stack of unit tests, model/human eval, and A/B testing" ([[Evergreen Notes/layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]])
+- contrasts with [[Entities/Concept/deterministic-parser-eval|deterministic parser eval]] — "The deterministic parser eval caught a six-file regression hidden behind six improved codebases, something unit tests never measured." ([[Source Notes/notes-on-what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous|Notes on: What we learned evaluating an LLM classifier and a code parser against their previous results \| Endor Labs]])
+- contrasts with [[Entities/Method/evals|evals]] — "Evals catch trade-offs hidden behind green unit tests." ([[Source Notes/notes-on-what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous|Notes on: What we learned evaluating an LLM classifier and a code parser against their previous results \| Endor Labs]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

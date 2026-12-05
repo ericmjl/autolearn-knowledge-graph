@@ -5,11 +5,12 @@ title: "Codex cloud"
 Codex cloud is an agent environment that blocks the agent phase but still runs setup scripts with unrestricted internet access.
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials|Egress allowlists must be read, justified, and paired with per-agent credentials]] — "Codex cloud blocks the agent phase but still runs setup scripts with unrestricted internet access"
+- [[Source Notes/notes-on-what-your-agent-sandbox-can-reach-by-default-workos|Notes on: What your agent sandbox can reach by default — WorkOS]] — "Codex cloud blocks the agent phase by default but still runs setup scripts with unrestricted internet access"
 
 ## Relations
 

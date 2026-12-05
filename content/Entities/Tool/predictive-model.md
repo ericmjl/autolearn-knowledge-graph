@@ -2,7 +2,7 @@
 title: "predictive model"
 ---
 
-A predictive model is a tool that identifies the optimal architecture for unseen tasks.
+A predictive model uses measurable task properties such as tool count and decomposability to predict which agent architecture will perform best.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

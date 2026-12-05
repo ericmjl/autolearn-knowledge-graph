@@ -2,7 +2,7 @@
 title: "judge"
 ---
 
-A judge selects a candidate using traces and execution-derived proxy signals; in production it runs on a biased sample rather than all traffic.
+A judge is a component or role that evaluates candidates or outputs, selecting among candidates via traces and proxy signals or scoring results, and can be limited when it shares the actor's blind spots.
 
 **Type:** Concept  
 **Also called:** judges  

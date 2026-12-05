@@ -2,6 +2,8 @@
 title: "LangChain"
 ---
 
+LangChain is an organization behind LangGraph and agent-evaluation tooling, producing checklists for building, running, and shipping agent evals and integrating with LangSmith.
+
 **Type:** Organization  
 **Mentioned in:** 3 notes
 

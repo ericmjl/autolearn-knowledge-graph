@@ -2,6 +2,8 @@
 title: "TrueForge article"
 ---
 
+The TrueForge article is a paper that explains context compaction as the state transition that replaces older working history with a structured, lossy summary so a long-running agent can continue within a finite token budget.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

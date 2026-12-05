@@ -2,6 +2,8 @@
 title: "human corrections"
 ---
 
+Human corrections are user corrections to earlier facts that should be absorbed back into calibration and preserved as explicit state transitions.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

@@ -2,7 +2,7 @@
 title: "Verification Trap"
 ---
 
-The Verification Trap is a failure mode in which a generator and verifier share a false premise, so the verifier inherits the same blind spot and can select a hidden-test-wrong candidate even when a hidden-test-correct program exists in the pool.
+A failure mode in test-time selection where generator and verifier share a false premise, so verifier-visible tests inherit the same blind spot and can select a hidden-test-wrong candidate.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

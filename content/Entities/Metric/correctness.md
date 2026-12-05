@@ -2,7 +2,7 @@
 title: "correctness"
 ---
 
-Correctness is one of the measures reported per call type by Asana's four-stage evaluation pipeline, alongside cost and latency.
+Correctness is a measure of whether the work is right, reported per call type and settled by checkable artifacts rather than the agent's account of the work.
 
 **Type:** Metric  
 **Mentioned in:** 3 notes

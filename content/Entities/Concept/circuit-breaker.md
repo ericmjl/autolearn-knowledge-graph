@@ -2,7 +2,7 @@
 title: "Circuit breaker"
 ---
 
-A circuit breaker is a limit that stops a failing process, such as a dollar-denominated breaker that stops retry spend without progress, and is required for infrastructure-systemic failures.
+A circuit breaker is a control that stops runaway retry spend or systemic failure and triggers fallback or escalation.
 
 **Type:** Concept  
 **Also called:** Circuit breakers  

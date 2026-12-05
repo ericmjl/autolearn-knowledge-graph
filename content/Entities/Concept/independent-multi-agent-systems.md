@@ -2,6 +2,8 @@
 title: "independent multi-agent systems"
 ---
 
+Independent multi-agent systems are multi-agent setups without a mechanism to check each other's work, where errors by one agent cascade unchecked and amplify errors.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

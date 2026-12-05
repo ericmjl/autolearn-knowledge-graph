@@ -2,6 +2,8 @@
 title: "regression-to-recovery ratio"
 ---
 
+Regression-to-recovery ratio is a measure used to determine net gain from rescues and regressions.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

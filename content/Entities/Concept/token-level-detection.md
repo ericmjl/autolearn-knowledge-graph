@@ -2,6 +2,8 @@
 title: "token-level detection"
 ---
 
+Token-level detection is a hallucination-detection method that is recall-biased and needs NLI for precision, used to supply recall in a two-stage approach.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

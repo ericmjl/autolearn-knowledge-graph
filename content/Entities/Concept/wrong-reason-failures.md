@@ -2,6 +2,8 @@
 title: "wrong-reason failures"
 ---
 
+Wrong-reason failures are cases where the verdict is right for the wrong reason, distinct from wrong labels.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

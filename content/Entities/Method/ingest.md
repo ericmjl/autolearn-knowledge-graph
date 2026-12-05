@@ -2,13 +2,14 @@
 title: "ingest"
 ---
 
-Ingest is the LLM Wiki workflow in which the LLM incrementally reads, extracts, and integrates sources into a persistent, interlinked markdown wiki.
+Ingest is the entry point or workflow that brings external sources into a system, funneling external text through one ingest() function or incrementally reading, extracting, and integrating sources into a persistent wiki.
 
 **Type:** Method  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
+- [[Source Notes/notes-on-before-a-stray-instruction-in-a-fetched-page-drives-your-unattended-agent-tainting-inputs|Notes on: Before a Stray Instruction in a Fetched Page Drives Your Unattended Agent — Tainting Inputs to Downgrade Capabilities]] — "Web fetches, PDF reads, and MCP tool returns all pass through a single ingest() function"
 - [[Source Notes/notes-on-llm-wiki-pattern-andrej-karpathy|Notes on: LLM Wiki pattern (Andrej Karpathy)]] — "plus three workflows: ingest, query, and lint"
 
 ## Relations

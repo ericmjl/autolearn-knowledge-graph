@@ -2,6 +2,8 @@
 title: "GPT-4.1"
 ---
 
+GPT-4.1 is a model used in agentic evaluations and studies, including test-time scaling on GAIA, self-report of misbehavior, and reasoning-trace compaction attacks.
+
 **Type:** Tool  
 **Mentioned in:** 7 notes
 

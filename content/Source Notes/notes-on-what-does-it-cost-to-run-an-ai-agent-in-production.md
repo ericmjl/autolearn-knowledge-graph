@@ -25,3 +25,13 @@ MING Labs' editorial answer to how to cost an AI agent in production: budget thr
 - **The €1.27 compute figure is not a benchmark.** Sebastian Mueller's September 2026 operating report describes €1.27 in computing costs per proposal draft plus 15-25 minutes of human review, but never publishes the sample size, measurement dates or underlying logs. His four operator hours per agent per week is an estimate.
 - **Define acceptance before the trial.** Define what accepted means before the trial (for a proposal draft: the account lead checked it and approved it for the intended next step). Counting drafts alone misses the distinction between output and usable results.
 - **A named human owner decides whether the result is good enough.** When checking an agent's work takes almost as long as doing the job, examine the assignment: too broad a scope, no clear acceptance standard, or work requiring a person's judgment. The ABC Framework separates human judgment, shared expert work and routine operations to narrow the role.
+
+## Entities mentioned
+
+- [[Entities/Concept/acceptance|acceptance]] (Concept)
+- [[Entities/Concept/agent-running-cost|Agent running cost]] (Concept)
+- [[Entities/Concept/quarter-rule|Quarter Rule]] (Concept)
+- [[Entities/Method/abc-framework|ABC Framework]] (Method)
+- [[Entities/Metric/cost-per-accepted-result|cost per accepted result]] (Metric)
+- [[Entities/Organization/ming-labs|MING Labs]] (Organization)
+- [[Entities/Person/sebastian-mueller|Sebastian Mueller]] (Person)

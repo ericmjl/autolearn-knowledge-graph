@@ -26,3 +26,32 @@ Endor Labs lessons from running two evals (an LLM classifier and a deterministic
 - **A missing result is never a pass.** Count unanswered checks as inconclusive, keep them out of every score, and treat a run with no results at all as a failure rather than a quiet green. A grader that counts a timeout as a pass hides the exact failure the eval exists to catch.
 - **Only stable cases belong in PR checks.** A case that flips between runs fails pull requests at random; keep unstable cases in the nightly run, and promote a case to the PR slice only once it has held steady.
 - **Some labels are honestly a range.** When two reviewers would reasonably disagree, let the case accept either adjacent severity level instead of forcing a coin flip into the answer key.
+
+## Entities mentioned
+
+- [[Entities/Concept/answer-key|answer key]] (Concept)
+- [[Entities/Concept/baselines|baselines]] (Concept)
+- [[Entities/Concept/classifier-eval|classifier eval]] (Concept)
+- [[Entities/Concept/classifiers|classifiers]] (Concept)
+- [[Entities/Concept/code-parser|code parser]] (Concept)
+- [[Entities/Concept/dataset|dataset]] (Concept)
+- [[Entities/Concept/deterministic-parser-eval|deterministic parser eval]] (Concept)
+- [[Entities/Concept/flip|flip]] (Concept)
+- [[Entities/Concept/four-part-structure|four-part structure]] (Concept)
+- [[Entities/Concept/grader|grader]] (Concept)
+- [[Entities/Concept/nightly-run|nightly run]] (Concept)
+- [[Entities/Concept/parser|parser]] (Concept)
+- [[Entities/Concept/pass-fail-smoke-detector|pass/fail smoke detector]] (Concept)
+- [[Entities/Concept/pr-checks|PR checks]] (Concept)
+- [[Entities/Concept/runner|runner]] (Concept)
+- [[Entities/Concept/severity-level|severity level]] (Concept)
+- [[Entities/Concept/stable-cases|stable cases]] (Concept)
+- [[Entities/Concept/trade-offs|trade-offs]] (Concept)
+- [[Entities/Concept/unstable-cases|unstable cases]] (Concept)
+- [[Entities/Method/evals|evals]] (Method)
+- [[Entities/Method/majority|majority]] (Method)
+- [[Entities/Method/repeated-sampling|repeated sampling]] (Method)
+- [[Entities/Method/unit-tests|unit tests]] (Method)
+- [[Entities/Tool/llm-classifiers|LLM classifiers]] (Tool)
+- [[Entities/Paper/what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous-results|What we learned evaluating an LLM classifier and a code parser against their previous results]] (Paper)
+- [[Entities/Organization/endor-labs|Endor Labs]] (Organization)

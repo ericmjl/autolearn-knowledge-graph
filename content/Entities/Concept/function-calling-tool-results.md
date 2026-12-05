@@ -2,6 +2,8 @@
 title: "function-calling tool results"
 ---
 
+Function-calling tool results are tool outputs reused as ground truth instead of calling another LLM as a judge.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

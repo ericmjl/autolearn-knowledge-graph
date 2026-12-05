@@ -2,7 +2,7 @@
 title: "supervision strategy"
 ---
 
-A supervision strategy is the sustained set of interventions used while delegating to agents, such as writing tests or criteria first, pairing, requesting explanations, and alternating manual implementation.
+Supervision strategy is the sustained set of interventions used while delegating to agents, such as declarative success criteria, fresh-context review, automated verification, TDD, pairing, explaining-to-AI, and alternating manual work.
 
 **Type:** Concept  
 **Also called:** supervision patterns  

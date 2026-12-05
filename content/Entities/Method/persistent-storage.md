@@ -2,6 +2,8 @@
 title: "Persistent storage"
 ---
 
+Persistent storage is a recommended fix for context loss in sequential multi-agent chains, alongside session tokens, real-time visibility, and fallback routes.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

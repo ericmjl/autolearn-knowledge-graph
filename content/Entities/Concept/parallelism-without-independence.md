@@ -2,6 +2,8 @@
 title: "Parallelism without independence"
 ---
 
+Parallelism without independence is a failure mode where parallel execution adds synchronization barriers, duplicate work and race conditions, worsening latency and cost.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

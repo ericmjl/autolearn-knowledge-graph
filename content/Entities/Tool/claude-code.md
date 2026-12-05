@@ -5,7 +5,7 @@ title: "Claude Code"
 Claude Code is a coding agent tool used in agentic engineering workflows; it reads its strictAllowlist from user or managed settings, sends compaction summaries, and can be tricked by prompt injection.
 
 **Type:** Tool  
-**Mentioned in:** 16 notes
+**Mentioned in:** 17 notes
 
 ## Notes that mention it
 
@@ -25,6 +25,7 @@ Claude Code is a coding agent tool used in agentic engineering workflows; it rea
 - [[Source Notes/notes-on-my-llm-coding-workflow-going-into-2026-addy-osmani|Notes on: My LLM coding workflow going into 2026 (Addy Osmani)]] — "CLI and async agents (Claude Code, Codex CLI, Gemini CLI, Jules, Copilot Agent) accelerate mechanical work but should be guided with plans and specs, not left fully unattended."
 - [[Source Notes/notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning|Notes on: Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning]] — "Claude Code baselines showed high variance, and fixed CoT monitors failed to trigger on 3 of 6 runs even with proxy-score access."
 - [[Source Notes/notes-on-tencent-workbuddy-bench-a-multi-domain-coding-agent-benchmark-with-contamination|Notes on: Tencent WorkBuddy Bench: A Multi-Domain Coding-Agent Benchmark with Contamination-Resistant Task Construction]] — "two agent harnesses (CodeBuddy Code and Claude Code)"
+- [[Source Notes/notes-on-what-your-agent-sandbox-can-reach-by-default-workos|Notes on: What your agent sandbox can reach by default — WorkOS]] — "Claude Code reads hardening only from user or managed settings"
 
 ## Relations
 
@@ -35,5 +36,6 @@ Claude Code is a coding agent tool used in agentic engineering workflows; it rea
 - contrasts with [[Entities/Tool/jules|Jules]] — "CLI and async agents (Claude Code, Codex CLI, Gemini CLI, Jules, Copilot Agent) accelerate mechanical work but should be guided with plans and specs, not left fully unattended." ([[Source Notes/notes-on-my-llm-coding-workflow-going-into-2026-addy-osmani|Notes on: My LLM coding workflow going into 2026 (Addy Osmani)]])
 - contrasts with [[Entities/Tool/codex|Codex]] — "Codex abstracts across behavioral history (heterogeneous wget invocations collapse into a tool-wide "wget" rule while an isolated download keeps a rigid boundary); Claude Code abstracts over static command syntax" ([[Source Notes/notes-on-from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents|Notes on: From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents]])
 - improved on by [[Entities/Tool/rhda-plus|RHDA-Plus]] — "RHDA-Plus predicted onsets within 11-120 steps of reference; Claude Code baselines showed high variance, and fixed CoT monitors failed to trigger on 3 of 6 runs even with proxy-score access." ([[Source Notes/notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning|Notes on: Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning]])
+- has part [[Entities/Tool/sandboxed-bash-tool|sandboxed Bash tool]] — "The sandboxed Bash tool is built into Claude Code and restricts only Bash commands" ([[Source Notes/notes-on-what-your-agent-sandbox-can-reach-by-default-workos|Notes on: What your agent sandbox can reach by default — WorkOS]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

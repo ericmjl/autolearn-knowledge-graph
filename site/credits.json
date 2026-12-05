@@ -1028,6 +1028,13 @@
   "publication": "Wikipedia",
   "date": "2023-03-09"
  },
+ "llamafirewall-an-open-source-guardrail-system-for-building-secure-ai-agents": {
+  "title": "LlamaFirewall: An open source guardrail system for building secure AI agents",
+  "url": "https://arxiv.org/abs/2505.03574",
+  "authors": "Chennabasappa, Sahana, Nikolaidis, Cyrus, Song, Daniel, Molnar, David, Ding, Stephanie, Wan, Shengye, Whitman, Spencer, Deason, Lauren, Doucette, Nicholas, Montilla, Abraham, Gampa, Alekhya, De Paola, Beto, Gabi, Dominik, Crnkovich, James, Testud, Jean-Christophe, He, Kat, Chaturvedi, Rashnil, Zhou, Wu, Saxe, Joshua",
+  "publication": "arXiv.org",
+  "date": "2025-05-06"
+ },
  "llm-agent-evals-graders-metrics-and-release-gates": {
   "title": "LLM Agent Evals: Graders, Metrics, and Release Gates",
   "url": "https://igor-ya.com/posts/llm-agent-evals-production-framework/",

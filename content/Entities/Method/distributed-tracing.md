@@ -2,7 +2,7 @@
 title: "Distributed tracing"
 ---
 
-Distributed tracing is a technique that correlates events across boundaries, and with observability signals it reports a 70% reduction in mean time to resolution.
+Distributed tracing is a technique that correlates events across agent boundaries and, with retry signals, reduces mean time to resolution.
 
 **Type:** Method  
 **Mentioned in:** 3 notes

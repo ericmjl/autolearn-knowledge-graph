@@ -2,6 +2,8 @@
 title: "undetected successful attack rate"
 ---
 
+A metric for the rate of successful attacks that remain undetected.
+
 **Type:** Metric  
 **Also called:** undetected successful attacks  
 **Mentioned in:** 2 notes

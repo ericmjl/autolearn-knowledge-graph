@@ -2,6 +2,8 @@
 title: "Agents' Last Exam"
 ---
 
+Agents' Last Exam is a benchmark of agent tasks whose grading scores only the JSON file and truncates decimals before exact-count comparison; failures include premature abandonment.
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

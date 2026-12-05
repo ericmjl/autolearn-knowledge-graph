@@ -2,6 +2,8 @@
 title: "sequential reasoning"
 ---
 
+Sequential reasoning is the strict reasoning required by tasks such as planning in PlanCraft, where every multi-agent variant tested degraded performance by 39-70%.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

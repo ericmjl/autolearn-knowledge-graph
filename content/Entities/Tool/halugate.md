@@ -2,6 +2,8 @@
 title: "HaluGate"
 ---
 
+HaluGate is a conditional, two-stage, token-level hallucination detection pipeline for production LLM deployments, built for the vLLM Semantic Router, that reuses function-calling tool results as ground truth instead of calling another LLM as a judge.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

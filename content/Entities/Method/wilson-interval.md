@@ -6,7 +6,7 @@ Wilson interval is a confidence-interval method for proportions that stays insid
 
 **Type:** Method  
 **Also called:** Wilson intervals  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -14,6 +14,7 @@ Wilson interval is a confidence-interval method for proportions that stays insid
 - [[Evergreen Notes/local-calibration-not-headline-accuracy-gates-sentence-level-grounding-judges|Local calibration, not headline accuracy, gates sentence-level grounding judges]] — "A 0.75-accuracy LLM detector is an instrument only after it clears Wilson intervals"
 - [[Source Notes/notes-on-ai-agent-evaluations-task-suites-and-pass-criteria|Notes on: AI Agent Evaluations: Task Suites and Pass Criteria]] — "40 passes out of 50 tasks gives a 95% Wilson interval of roughly 67% to 89%."
 - [[Source Notes/notes-on-calibration-set-size-for-llm-as-judge-when-50-traces-is-enough-and-when-200-is-mandatory|Notes on: Calibration set size for LLM-as-judge: when 50 traces is enough and when 200 is mandatory]] — "Use Wilson intervals, not the normal approximation, on small per-class counts."
+- [[Source Notes/notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation|Notes on: Verifying the Verifiers: Towards Autonomous Policy Evaluation]] — "97.4%, Wilson interval 95.5-98.5%"
 
 ## Relations
 

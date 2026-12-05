@@ -5,11 +5,12 @@ title: "SafeConflict-Bias"
 SafeConflict-Bias is a paper showing that once the transcript is visible, an arbiter weights social cues instead of conflicting evidence.
 
 **Type:** Paper  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/multi-agent-debate-amplifies-latent-hazards-unless-arbitration-anchors-on-evidence-first|Multi-agent debate amplifies latent hazards unless arbitration anchors on evidence first]] — "SafeConflict-Bias shows that once the transcript is visible, the arbiter weights social cues instead"
+- [[Source Notes/notes-on-when-debate-amplifies-risk-social-bias-vulnerabilities-in-multi-agent-safety|Notes on: When Debate Amplifies Risk: Social-Bias Vulnerabilities in Multi-Agent Safety DeliberationThanks: Preprint. Under review.]] — "Using SafeConflict-Bias, a controlled counterfactual protocol that holds queries and evidence fixed while perturbing majority sway, authority deference, and confidence asymmetry across 700 instances and six Web risk categories"
 
 ## Relations
 

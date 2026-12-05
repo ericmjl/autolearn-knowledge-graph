@@ -6,7 +6,7 @@ Classifiers are components that sort or route inputs, used for model routing, sa
 
 **Type:** Concept  
 **Also called:** classifier  
-**Mentioned in:** 5 notes
+**Mentioned in:** 6 notes
 
 ## Notes that mention it
 
@@ -15,6 +15,7 @@ Classifiers are components that sort or route inputs, used for model routing, sa
 - [[Evergreen Notes/model-routing-pays-only-when-the-price-gap-covers-the-judge-tax|Model routing pays only when the price gap covers the judge tax]] — "The mechanism is a per-request classifier that sends easy calls to a cheap model and escalates hard ones"
 - [[Source Notes/notes-on-ai-router-v-m-srazil-et-na-polovinu-te-ale-bloud-naslepo-ai-founders|Notes on: AI router vám srazil účet na polovinu. Teď ale bloudí naslepo. - AI Founders]] — "A classifier is trained against a specific roster of models"
 - [[Source Notes/notes-on-detecting-and-preventing-distillation-attacks|Notes on: Detecting and preventing distillation attacks]] — "Anthropic builds classifiers and behavioral fingerprinting systems to identify distillation patterns in API traffic"
+- [[Source Notes/notes-on-what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous|Notes on: What we learned evaluating an LLM classifier and a code parser against their previous results \| Endor Labs]] — "The classifier eval sends every case three times and takes majority"
 
 ## Relations
 

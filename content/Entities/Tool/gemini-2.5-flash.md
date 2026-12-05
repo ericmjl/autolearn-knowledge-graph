@@ -2,7 +2,7 @@
 title: "Gemini-2.5-Flash"
 ---
 
-Gemini-2.5-Flash is a model used as a low-cost classifier and judge, and in accuracy evaluations.
+Gemini-2.5-Flash is a model used in evaluations and as a low-cost classifier or judge, with reported accuracy on adversarial records and roughly $4/mo classifier cost.
 
 **Type:** Tool  
 **Also called:** Gemini 2.0 Flash, Gemini 2.5 Flash  

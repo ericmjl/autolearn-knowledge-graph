@@ -2,6 +2,8 @@
 title: "Beaker"
 ---
 
+Beaker is an organization that reviews AI benchmarks, comparing task instructions, grading rules, and source files to flag errors.
+
 **Type:** Organization  
 **Mentioned in:** 2 notes
 

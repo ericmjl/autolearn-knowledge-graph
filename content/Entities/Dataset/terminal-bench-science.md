@@ -2,6 +2,8 @@
 title: "Terminal Bench Science"
 ---
 
+Terminal Bench Science is a benchmark.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "independent evolution set"
 ---
 
+The independent evolution set is a curated set of 100 SWE-bench Pro tasks across 11 repositories and 300 trajectories, sharing none of DeepSWE's 91 repositories.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

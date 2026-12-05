@@ -2,6 +2,8 @@
 title: "construction review"
 ---
 
+Construction review is a method that converts unreviewed interventions into transferable ones, improving a harness's recoveries and reducing regressions.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

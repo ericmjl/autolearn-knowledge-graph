@@ -2,6 +2,8 @@
 title: "parallelizable tasks"
 ---
 
+Parallelizable tasks are tasks that can be split across agents; multi-agent coordination improves performance on them, unlike sequential tasks.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 
