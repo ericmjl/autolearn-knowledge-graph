@@ -2,6 +2,8 @@
 title: "benchmark-wide shortcuts"
 ---
 
+Benchmark-wide shortcuts are shortcuts written into executable control code that raise a benchmark score, invisible to task holdout because the protocol correlations carrying them never move between search and held-out sets.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

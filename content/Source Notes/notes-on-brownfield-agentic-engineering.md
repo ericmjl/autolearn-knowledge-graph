@@ -24,3 +24,16 @@ Addy Osmani argues that agentic engineering in old codebases is about making hid
 - **A migration is complete only when the old dependency is removed.** Half-finished migrations confuse agents: search returns the old approach in forty files, the replacement in twelve, and a shim presenting both as current; SWE Refactor Bench found only 28 of 520 agent runs passed the migration audit, and tests can stay green while a replacement still calls the legacy implementation.
 - **Parallelize last, review automation with intent.** Software factories can run many changes at once only after one unit has a dependable judge, recovery path, and review format; automation should lead with intent, changed invariants, test results, parity mismatches, and rollback route, with human attention going first to the largest blast radius and weakest oracle.
 - **Agents put a visible price on ambiguity.** Track lead time, review minutes, human interventions, escaped defects, rollbacks, oracle mismatches, and suppressions; tribal conventions become recurring review comments; GitHub, Shopify and Spotify examples show the pattern, and for migrations track remaining old imports, traffic on the new path, parity mismatches, and legacy dependencies removed.
+
+## Entities mentioned
+
+- [[Entities/Concept/blast-radius|blast radius]] (Concept)
+- [[Entities/Concept/hidden-constraints|hidden constraints]] (Concept)
+- [[Entities/Concept/migration|migration]] (Concept)
+- [[Entities/Concept/visible-price|visible price]] (Concept)
+- [[Entities/Concept/zones|zones]] (Concept)
+- [[Entities/Method/characterization-tests|characterization tests]] (Method)
+- [[Entities/Dataset/swe-refactor-bench|SWE Refactor Bench]] (Dataset)
+- [[Entities/Metric/lead-time|lead time]] (Metric)
+- [[Entities/Organization/github|GitHub]] (Organization)
+- [[Entities/Person/addy-osmani|Addy Osmani]] (Person)

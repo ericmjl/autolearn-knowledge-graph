@@ -25,3 +25,16 @@ Anthropic's alignment team measured how distinguishable Petri audit transcripts 
 - **Resources reduce 'too clean' tells but can increase inconsistent tool results.** The realism judge's reasoning more often cited 'too clean' and unrealistic user behavior as tells without resources, while resources were associated with a slight increase in inconsistent tool results.
 - **Resources do not help much for chat-focused audits.** Giving the auditor real user prompts from vulnerable WildChat did not yield substantial realism win rate uplift across 5 single-turn sycophancy audit scenarios.
 - **All three realism metrics agreed that resources improve realism.** Post-hoc realism, verbalized situational awareness, and realism win rate all agreed that resources improve realism over default Petri and Petri with a realism filter.
+
+## Entities mentioned
+
+- [[Entities/Concept/post-hoc-realism-ratings|post-hoc realism ratings]] (Concept)
+- [[Entities/Concept/realism-filter|realism filter]] (Concept)
+- [[Entities/Concept/reward-hacking-scenarios|reward hacking scenarios]] (Concept)
+- [[Entities/Concept/verbalized-situational-awareness|verbalized situational awareness]] (Concept)
+- [[Entities/Tool/claude-sonnet-4.5|Claude Sonnet-4.5]] (Tool)
+- [[Entities/Tool/petri|Petri]] (Tool)
+- [[Entities/Tool/sonnet-3.7|Sonnet 3.7]] (Tool)
+- [[Entities/Dataset/mixed-deployment-data|Mixed Deployment data]] (Dataset)
+- [[Entities/Dataset/wildchat|WildChat]] (Dataset)
+- [[Entities/Metric/realism-win-rate|realism win rate]] (Metric)

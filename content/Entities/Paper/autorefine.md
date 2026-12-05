@@ -2,6 +2,8 @@
 title: "AutoRefine"
 ---
 
+AutoRefine is a paper describing a method that calibrates an LLM code judge from labels the development workflow already emits, instead of hand-labeled datasets.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

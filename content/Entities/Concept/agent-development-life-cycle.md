@@ -2,6 +2,8 @@
 title: "Agent Development Life Cycle"
 ---
 
+The Agent Development Life Cycle is a process Sierra pairs with τ-bench and supervisory LM models to support rapid iteration and improve agent quality and policy compliance.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

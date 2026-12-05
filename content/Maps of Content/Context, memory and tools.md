@@ -30,6 +30,7 @@
 - [[notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows|Harness-Bench: Evaluating Agent Harnesses across Models and Realistic Workflows]]
 - [[notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long|Governance Decay: How Context Compaction Silently Erases Safety Constraints in Long-Horizon LLM Agents]]
 - [[notes-on-stateful-context-pruning-for-long-horizon-agents|Stateful context pruning for long-horizon agents]]
+- [[notes-on-securing-the-model-context-protocol-mcp-risks-controls-and-governance|Securing the Model Context Protocol (MCP): Risks, Controls, and Governance]]
 
 ## Notes
 
@@ -57,6 +58,7 @@
 - [[compaction-erases-in-context-constraints-pinning-restores-them|Compaction erases in-context constraints; pinning restores them]]
 - [[in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions|In-window tails keep precision; artifacts carry the commitment across sessions]]
 - [[deferred-compression-must-run-off-the-critical-path|Deferred compression must run off the critical path]]
+- [[an-mcp-gateway-turns-tool-policy-into-a-class-level-invariant|An MCP gateway turns tool policy into a class-level invariant]]
 
 ## Open questions
 

@@ -25,3 +25,17 @@ Anthropic argues that effective agentic systems are built with simple, composabl
 - **Parallelization improves complex tasks.** Sectioning independent subtasks and voting across multiple attempts yield better results; guardrails and evals work better when split across separate LLM calls.
 - **Agents need environmental ground truth and guardrails.** Agents should gain ground truth from tool results or code execution each step, use stopping conditions, and be tested extensively in sandboxed environments due to compounding errors and higher costs.
 - **Tool design matters as much as prompts.** Tool definitions need prompt-engineering attention; formats should be easy for the model to write, tools should be documented like docstrings, tested, and poka-yoke'd (e.g., absolute filepaths).
+
+## Entities mentioned
+
+- [[Entities/Concept/agents|agents]] (Concept)
+- [[Entities/Concept/augmented-llm|augmented LLM]] (Concept)
+- [[Entities/Concept/complex-frameworks|complex frameworks]] (Concept)
+- [[Entities/Concept/frameworks|Frameworks]] (Concept)
+- [[Entities/Concept/simple-composable-patterns|simple, composable patterns]] (Concept)
+- [[Entities/Concept/tool-definitions|Tool definitions]] (Concept)
+- [[Entities/Method/parallelization|parallelization]] (Method)
+- [[Entities/Method/prompt-engineering|prompt-engineering]] (Method)
+- [[Entities/Method/workflows|workflows]] (Method)
+- [[Entities/Tool/llm-apis|LLM APIs]] (Tool)
+- [[Entities/Tool/model-context-protocol|Model Context Protocol]] (Tool)

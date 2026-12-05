@@ -2,6 +2,8 @@
 title: "LLM code judge"
 ---
 
+An LLM code judge is calibrated from labels the development workflow already emits, such as tests passing or failing and changes landing or being abandoned, instead of hand-labeled datasets.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

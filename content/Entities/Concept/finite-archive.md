@@ -2,6 +2,8 @@
 title: "finite archive"
 ---
 
+A finite archive is a bounded set of confirmed gain losses that constrains later harness updates and can bound gain loss in the shortcut-free ideal.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

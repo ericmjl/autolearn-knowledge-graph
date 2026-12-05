@@ -2,7 +2,7 @@
 title: "CHASE"
 ---
 
-CHASE is a method that stress-tests harness gains: a Proposer edits a harness around a fixed model while a Challenger searches executable protocol transforms to maximize gain destruction, accepting only transforms that preserve the task and keep destruction at or below epsilon.
+CHASE is a counterfactual harness-evolution method that edits a harness around a fixed model, then searches executable protocol transforms that preserve the tasks but cut the gain, keeping only transforms that pass a confirmation threshold.
 
 **Type:** Method  
 **Mentioned in:** 5 notes

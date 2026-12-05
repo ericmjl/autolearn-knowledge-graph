@@ -2,7 +2,7 @@
 title: "Syn-Ledger"
 ---
 
-Syn-Ledger is a benchmark used to test whether harness gains survive neutralization and removal of known shortcuts.
+Syn-Ledger is a dataset/benchmark used to compare harness-evolution methods under released and neutralized or shortcut-removed settings.
 
 **Type:** Dataset  
 **Mentioned in:** 4 notes

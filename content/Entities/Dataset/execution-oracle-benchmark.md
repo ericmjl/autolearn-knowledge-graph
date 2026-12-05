@@ -2,6 +2,8 @@
 title: "execution-oracle benchmark"
 ---
 
+The execution-oracle benchmark is a benchmark used to measure rubric-judge performance, including failure recall and pass recall.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

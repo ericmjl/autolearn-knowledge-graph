@@ -2,7 +2,7 @@
 title: "TRACE"
 ---
 
-TRACE is a method for multi-turn agentic loops that models each thought-action-observation step as a semantically distinct node and allocates budget to prompt roots and turn-level prefixes.
+TRACE is a method that allocates budget across multi-turn agentic rollouts, modeling each thought-action-observation step as a semantically distinct node; the name is also used for an ICML 2026 benchmark of reward-hack detection in code-based RL.
 
 **Type:** Method  
 **Also called:** traces  

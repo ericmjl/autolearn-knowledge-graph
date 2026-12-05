@@ -25,3 +25,8 @@ The paper studies absolute-scoring bias in LLM judges across QuALITY, GSM8K, MBP
 - **Self-preference persists across difficulty strata.** On GSM8K and QuALITY, self-preference FPR gap increases with easier questions (+16.9 to +31.3 and +10.5 to +19.4); bias persists at all difficulty levels, so difficulty stratification alone does not eliminate it.
 - **Calibrated WMV matches an oracle without labels.** Under a simulated 12-week deployment with drifting task mix, the disagreement-based WMV estimator tracks an oracle with perfect FPR/FNR knowledge within 0.5 percentage points on average, while unweighted majority vote degrades under drift.
 - **Use per-judge FPR/FNR, not aggregate accuracy, in evaluation reports.** A judge can score accurate overall while systematically inflating the scores of stronger models; evaluation reports should include per-judge FPR and FNR, and when multiple judges are available, calibrated WMV should be preferred over single-judge or unweighted voting.
+
+## Entities mentioned
+
+- [[Entities/Concept/self-preference|Self-preference]] (Concept)
+- [[Entities/Dataset/gsm8k|GSM8K]] (Dataset)

@@ -2,7 +2,7 @@
 title: "SWE-Bench Pro V2"
 ---
 
-SWE-Bench Pro V2 is a benchmark of certification tasks used to test whether harness gains survive protocol changes such as issue formatting and tool-output field order.
+SWE-Bench Pro V2 is a benchmark dataset of certification tasks used to test whether harness gains survive protocol changes such as issue formatting and tool-output field order.
 
 **Type:** Dataset  
 **Mentioned in:** 3 notes

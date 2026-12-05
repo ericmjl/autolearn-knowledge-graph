@@ -24,3 +24,10 @@ According to the article, debate-style multi-agent systems are two different mac
 - **Structured friction recovers trust.** Rotating leader-follower roles (Mistral-7B reached 76.7% in ambiguity detection), a dedicated agreement-detection agent, and devil's-advocate roles measurably cut silent agreement and stalling.
 - **Bare scaling makes things worse.** Coordination degrades predictably with group size; agents accept neighbors' claims without verification, propagating errors, and groups frequently fail to reach valid agreement.
 - **Output format matters.** Dung-style formal argumentation restructures outputs as traversable attack/defense graphs, and the human ideal is dialectical reconciliation (positions compatible but not identical) rather than false agreement or one-side-wins persuasion.
+
+## Entities mentioned
+
+- [[Entities/Concept/chain-of-thought-2|chain of thought]] (Concept)
+- [[Entities/Method/devil-s-advocate-roles|devil's-advocate roles]] (Method)
+- [[Entities/Method/rlhf|RLHF]] (Method)
+- [[Entities/Tool/mistral-7b|Mistral-7B]] (Tool)

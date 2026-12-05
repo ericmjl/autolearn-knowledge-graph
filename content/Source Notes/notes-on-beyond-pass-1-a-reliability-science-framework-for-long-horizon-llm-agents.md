@@ -29,7 +29,13 @@ According to the paper, capability (pass@1) and reliability diverge systematical
 ## Entities mentioned
 
 - [[Entities/Concept/pass-1|pass@1]] (Concept)
+- [[Entities/Method/memory-augmented-scaffold|memory-augmented scaffold]] (Method)
 - [[Entities/Method/react|ReAct]] (Method)
+- [[Entities/Method/task-decomposition|task decomposition]] (Method)
 - [[Entities/Tool/deepseek-v3|DeepSeek-V3]] (Tool)
+- [[Entities/Tool/glm-4.5-air|GLM-4.5 Air]] (Tool)
 - [[Entities/Tool/llama-3.3-70b|Llama 3.3 70B]] (Tool)
+- [[Entities/Tool/qwen3-30b|Qwen3 30B]] (Tool)
+- [[Entities/Metric/mop|MOP]] (Metric)
 - [[Entities/Metric/reliability|Reliability]] (Metric)
+- [[Entities/Metric/vaf|VAF]] (Metric)

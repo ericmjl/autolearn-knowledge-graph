@@ -2,7 +2,7 @@
 title: "CoT"
 ---
 
-CoT is a reasoning method that gives the reasoning scaffold for multi-path exploration.
+CoT is a chain-of-thought reasoning method that gives LLMs a step-by-step reasoning scaffold and can improve pairwise accuracy.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

@@ -2,7 +2,7 @@
 title: "schema validation"
 ---
 
-Schema validation is a step in agent handoff protocols that checks typed state at both ends of every handoff.
+Schema validation is a deterministic check run on all traffic, including at both ends of every agent handoff, at near-zero cost.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

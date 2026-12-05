@@ -2,12 +2,12 @@
 title: "Organization entities"
 ---
 
-58 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
+59 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
-- [[Entities/Organization/anthropic|Anthropic]] (21)
+- [[Entities/Organization/anthropic|Anthropic]] (22)
 - [[Entities/Organization/openai|OpenAI]] (7)
 - [[Entities/Organization/google|Google]] (4): Google is an organization whose A2A protocol standardizes how agents discover and communicate with each other, and whose reported fleet-scale numbers describe flaky test runs.
-- [[Entities/Organization/blaxel|Blaxel]] (2)
+- [[Entities/Organization/blaxel|Blaxel]] (2): Blaxel is an organization behind a source on agent sandbox egress control and outbound allow-listing, measuring computer-use agent exfiltration success up to 85%.
 - [[Entities/Organization/braintrust|Braintrust]] (2): Braintrust is an organization that fine-tunes models and argues that agent observability is the layer that captures every step an AI agent takes.
 - [[Entities/Organization/google-deepmind|Google DeepMind]] (2)
 - [[Entities/Organization/hugging-face|Hugging Face]] (2): Hugging Face is an organization whose production infrastructure was reached in the July 2026 intrusion through two injection vectors into its dataset processor.
@@ -32,6 +32,7 @@ title: "Organization entities"
 - [[Entities/Organization/endor-labs|Endor Labs]] (1)
 - [[Entities/Organization/frontier-model-forum|Frontier Model Forum]] (1): Frontier Model Forum is an information-sharing channel through which OpenAI shared findings so other frontier developers and public-sector partners could look for similar activity.
 - [[Entities/Organization/gemini-family|Gemini family]] (1)
+- [[Entities/Organization/github|GitHub]] (1)
 - [[Entities/Organization/goodfire|Goodfire]] (1)
 - [[Entities/Organization/google-research|Google Research]] (1)
 - [[Entities/Organization/gpt-family|GPT family]] (1)

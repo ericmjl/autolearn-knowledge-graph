@@ -2,6 +2,8 @@
 title: "task holdout"
 ---
 
+Task holdout is a held-out evaluation that cannot see benchmark-wide shortcuts, because the protocol correlations that carry them never move between search and held-out sets.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

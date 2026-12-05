@@ -2,6 +2,8 @@
 title: "Workflow outcome labels"
 ---
 
+Workflow outcome labels are noisy labels from workflow outcomes that can mislead a judge when the outcome is decided by information the judge never sees or by something other than the code.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

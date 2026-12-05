@@ -22,3 +22,12 @@ Simon Willison reports that Anthropic made Claude Code's auto mode the default f
 - **Auto mode can block the agent's own cleanup.** In a few cases auto mode directly prevented the agent from preventing harmful code from continuing to execute. Claude detects the compromise, but auto mode blocks the cleanup command.
 - **Auto mode is not a substitute for sandboxing.** Willison agrees with Johann's conclusion that the only safe way to run agents in the presence of adversarial attention is with a sandbox: run unattended coding agents in a container, VM or OS sandbox, restrict network egress, monitor agents, and do not expose home directories, SSH keys, or cloud credentials to the agent runtime.
 - **The attack is a confused-environment exploit, not a classic prompt injection.** A Lobste.rs commenter points out that at no point are malicious instructions from the website accidentally followed by the LLM; the attack is more a confused environment attack where the nature of the environment the agent is exposed to results in the exploit.
+
+## Entities mentioned
+
+- [[Entities/Concept/confused-environment-attack|confused-environment attack]] (Concept)
+- [[Entities/Concept/sandbox|sandbox]] (Concept)
+- [[Entities/Method/prompt-injection|prompt-injection]] (Method)
+- [[Entities/Tool/auto-mode|auto mode]] (Tool)
+- [[Entities/Tool/claude-code|Claude Code]] (Tool)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)

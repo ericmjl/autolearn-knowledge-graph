@@ -2,6 +2,8 @@
 title: "Blaxel"
 ---
 
+Blaxel is an organization behind a source on agent sandbox egress control and outbound allow-listing, measuring computer-use agent exfiltration success up to 85%.
+
 **Type:** Organization  
 **Mentioned in:** 2 notes
 

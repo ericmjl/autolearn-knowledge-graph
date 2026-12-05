@@ -2,7 +2,10 @@
 title: "DeepSeek-V3"
 ---
 
+DeepSeek-V3 is a model evaluated on Code Contest and MLE-Bench and among the top models for very-long GDS.
+
 **Type:** Tool  
+**Also called:** DeepSeek V3  
 **Mentioned in:** 2 notes
 
 ## Notes that mention it

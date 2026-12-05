@@ -2,6 +2,8 @@
 title: "Delta_BS"
 ---
 
+Delta_BS is a metric reported alongside harness gains under neutralized benchmarks.
+
 **Type:** Metric  
 **Mentioned in:** 2 notes
 

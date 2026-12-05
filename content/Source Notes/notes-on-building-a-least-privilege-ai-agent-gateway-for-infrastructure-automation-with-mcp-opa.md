@@ -24,3 +24,16 @@ The article builds a reference AI Agent Gateway between autonomous agents and in
 - **Enterprise scale adds isolation, signatures, human approval, and regional runners.** At scale, teams move ephemeral runners into lightweight VMs (Firecracker or Kata Containers) or dedicated short-lived clusters, replace plan-hash checks with signed plan catalogs (Sigstore-style) for chain of custody, return a Pending status with an external signed approval token (Slack or Jira) for high-risk actions, and deploy runners regionally with policy determining where execution is permitted.
 - **Separating intent from execution makes safety and debugging simpler.** Letting agents describe what they wanted to do while runners control how it happened simplifies both safety and debugging: policy violations, invalid requests, and execution failures surface as distinct signals instead of being tangled together.
 - **Guardrails must execute as part of the system, not as documentation.** Static guidelines, access reviews, and best-practice documents were easy to bypass; controls enforced by the gateway and evaluated on every request consistently held because agents never interacted with infrastructure APIs directly.
+
+## Entities mentioned
+
+- [[Entities/Concept/rbac|RBAC]] (Concept)
+- [[Entities/Concept/runner|runner]] (Concept)
+- [[Entities/Tool/ai-agent-gateway|AI Agent Gateway]] (Tool)
+- [[Entities/Tool/firecracker|Firecracker]] (Tool)
+- [[Entities/Tool/kubectl|kubectl]] (Tool)
+- [[Entities/Tool/mcp|MCP]] (Tool)
+- [[Entities/Tool/opentelemetry|OpenTelemetry]] (Tool)
+- [[Entities/Tool/tofu|tofu]] (Tool)
+- [[Entities/Tool/zod|Zod]] (Tool)
+- [[Entities/Metric/slos|SLOs]] (Metric)

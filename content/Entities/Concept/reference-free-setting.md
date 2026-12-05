@@ -2,6 +2,8 @@
 title: "reference-free setting"
 ---
 
+The reference-free setting is a setting without reference-patch evidence, where failures are invisible to the judge, the teacher and human engineers.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

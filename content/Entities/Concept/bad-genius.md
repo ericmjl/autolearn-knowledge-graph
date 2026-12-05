@@ -2,6 +2,8 @@
 title: "bad genius"
 ---
 
+A 'bad genius' remainder is the part of a released gain that remains after neutralization, so a high released score does not certify capability.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

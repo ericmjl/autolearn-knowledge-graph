@@ -2,6 +2,8 @@
 title: "Llama-3.1-8B"
 ---
 
+Llama-3.1-8B is a weak foundation model that frequently fails format/instruction requirements and collapses to the benign label in ReAct-style vulnerability-detection loops.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

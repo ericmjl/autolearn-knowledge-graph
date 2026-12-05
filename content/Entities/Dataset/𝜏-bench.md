@@ -2,6 +2,8 @@
 title: "𝜏-bench"
 ---
 
+𝜏-bench is a benchmark that evaluates agents on dynamic, multi-exchange tasks with LLM-simulated users and programmatic APIs, scoring the database state after a task and introducing pass^k.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

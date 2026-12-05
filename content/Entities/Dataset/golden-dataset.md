@@ -5,12 +5,13 @@ title: "Golden dataset"
 A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, versioned in Git and run before every deploy as a CI/CD release gate.
 
 **Type:** Dataset  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases|Golden sets built from production traffic beat benchmarks built from imagined edge cases]] — "A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, versioned in Git and run before every deploy"
 - [[Source Notes/notes-on-ai-agent-regression-testing-from-production-failures|Notes on: AI Agent Regression Testing From Production Failures]] — "the test case joins a golden dataset, and the dataset becomes a release gate in CI/CD"
+- [[Source Notes/notes-on-building-a-golden-eval-dataset-from-production-traffic|Notes on: Building a Golden Eval Dataset from Production Traffic]] — "A golden dataset is a regression test for behavior, not a benchmark."
 
 ## Relations
 

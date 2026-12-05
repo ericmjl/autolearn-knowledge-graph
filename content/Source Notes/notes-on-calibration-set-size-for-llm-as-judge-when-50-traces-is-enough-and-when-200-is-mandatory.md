@@ -25,3 +25,18 @@ The author explains that the human-labeled calibration set for an LLM-as-judge d
 - **Stratify across time windows to detect drift.** Naive sampling breaks over time: a factual-accuracy judge went from kappa 0.61 on dev to 0.39 three weeks later after the input distribution shifted. Pull traces in weekly strata, sample within each week proportionally, and oversample rare classes so a kappa outside last week's interval is a drift signal.
 - **Judge performance claims without uncertainty are noise rounded to two decimals.** Reporting 'the judge has 0.81 recall on hallucinations' from a sample with seven hallucinations is noise, not measurement. Bootstrap the variance and quote the percentile CI; resample pairs, not labels.
 - **Use McNemar's test for paired judge-prompt comparisons.** When you changed the judge prompt and want to know whether agreement improved on the same traces, McNemar's test looks only at the discordant pairs and tests whether the split between the two kinds of disagreement is significant.
+
+## Entities mentioned
+
+- [[Entities/Concept/binary-criteria|binary criteria]] (Concept)
+- [[Entities/Concept/normal-approximation|normal approximation]] (Concept)
+- [[Entities/Concept/ordinal-scales|ordinal scales]] (Concept)
+- [[Entities/Concept/paired-judge-prompt-comparisons|paired judge-prompt comparisons]] (Concept)
+- [[Entities/Method/bootstrap|bootstrap]] (Method)
+- [[Entities/Method/kappa|kappa]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/mcnemar-s-test|McNemar's test]] (Method)
+- [[Entities/Method/naive-sampling|naive sampling]] (Method)
+- [[Entities/Method/weekly-strata|weekly strata]] (Method)
+- [[Entities/Method/wilson-interval|Wilson interval]] (Method)
+- [[Entities/Dataset/calibration-set|calibration set]] (Dataset)

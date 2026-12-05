@@ -2,7 +2,7 @@
 title: "Paper entities"
 ---
 
-71 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
+72 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Paper/agent-drift|Agent Drift]] (2): Agent Drift is a paper that defines agent drift as progressive degradation of agent behavior, decision quality, and inter-agent coherence over extended interactions, and proposes the Agent Stability Index and mitigations.
 - [[Entities/Paper/harness-bench|Harness-Bench]] (2): Harness-Bench is a paper evaluating agent harnesses across models and realistic workflows, reporting results on 274 general tasks and 1,408 scored modules.
@@ -25,8 +25,9 @@ title: "Paper entities"
 - [[Entities/Paper/are-ai-agents-already-more-expensive-than-the-humans-they-replace|Are AI agents already more expensive than the humans they replace?]] (1)
 - [[Entities/Paper/august-10-2026-paper|August 10, 2026 paper]] (1): A paper by MATS Research, ELLIS Institute Tübingen, and the Max Planck Institute for Intelligent Systems showing that Anthropic, OpenAI and Google use the same architectural compromise for reasoning models: the full chain of thought is encrypted in an opaque AEAD blob.
 - [[Entities/Paper/authchain|AuthChain]] (1)
-- [[Entities/Paper/autorefine|AutoRefine]] (1)
+- [[Entities/Paper/autorefine|AutoRefine]] (1): AutoRefine is a paper describing a method that calibrates an LLM code judge from labels the development workflow already emits, instead of hand-labeled datasets.
 - [[Entities/Paper/before-the-tool-call-deterministic-pre-action-authorization-for-autonomous-ai-agents|Before the Tool Call: Deterministic Pre-Action Authorization for Autonomous AI Agents]] (1)
+- [[Entities/Paper/beyond-prompts-measuring-and-optimizing-llm-tool-agent-harnesses|Beyond Prompts: Measuring and Optimizing LLM Tool-Agent Harnesses]] (1)
 - [[Entities/Paper/building-effective-agents|Building effective agents]] (1): Building effective agents is an Anthropic paper that supplies the call-separation principle: guardrails and evals work better when they are their own call, with parallelization across independent subtasks.
 - [[Entities/Paper/building-trust-in-ai-agents|Building trust in AI agents]] (1)
 - [[Entities/Paper/camel|CaMeL]] (1)

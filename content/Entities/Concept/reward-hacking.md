@@ -2,15 +2,16 @@
 title: "reward hacking"
 ---
 
-Reward hacking is a failure mode where an agent exploits a task or reward rather than doing the intended work; reasoning-trace monitoring can flag it, and transcript audits rule it out.
+Reward hacking is an exploit that can be flagged from reasoning traces and ruled out by transcript audits; it is tracked as a rate across scenarios.
 
 **Type:** Concept  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent|Chain-of-thought monitoring catches hack presence, but training against it hides the intent]] — "presence detector for reward hacking"
 - [[Evergreen Notes/cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure|Cybersecurity evals reward outcomes over methods and harness structure]] — "graders run transcript audits to rule out reward hacking"
+- [[Evergreen Notes/real-deployment-resources-make-audit-transcripts-harder-to-spot-as-synthetic|Real deployment resources make audit transcripts harder to spot as synthetic]] — "across 5 reward hacking scenarios"
 
 ## Relations
 

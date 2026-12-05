@@ -6,12 +6,13 @@ Chain of thought is the intermediate reasoning steps elicited by prompting that 
 
 **Type:** Concept  
 **Also called:** Chain-of-thought  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/multi-path-reasoning-extends-chain-of-thought-to-planning|Multi-path reasoning extends chain-of-thought to planning]] — "Chain-of-thought reasoning improves complex tasks"
 - [[Source Notes/notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen|Notes on: AI Security Incident Case: Encrypted Reasoning Blocks of Proprietary LLMs Can Be Stolen via Cross-Model Replay - NSFOCUS]] — "the full chain of thought is encrypted in an opaque AEAD blob returned to the client"
+- [[Source Notes/notes-on-can-debate-style-multi-agent-systems-be-trusted-on-contested-factual-domains-research|Notes on: Can debate-style multi-agent systems be trusted on contested factual domains? · research question answered from AI papers]] — "AI debates settle by chain-of-thought probability ranking"
 
 ## Relations
 

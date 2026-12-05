@@ -1490,6 +1490,13 @@
   "publication": "OpenAI",
   "date": "2026-10-23"
  },
+ "securing-the-model-context-protocol-mcp-risks-controls-and-governance": {
+  "title": "Securing the Model Context Protocol (MCP): Risks, Controls, and Governance",
+  "url": "https://arxiv.org/html/2511.20920v1",
+  "authors": "Herman Errico Affiliation Vanta Email herman errico com",
+  "publication": "arXiv",
+  "date": "2025-02-06"
+ },
  "seeing-the-whole-elephant-a-benchmark-for-failure-attribution-in-llm-based-multi-agent": {
   "title": "Seeing the Whole Elephant: A Benchmark for Failure Attribution in LLM-based Multi-Agent Systems",
   "url": "https://arxiv.org/html/2604.22708v1",

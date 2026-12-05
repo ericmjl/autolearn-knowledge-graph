@@ -2,6 +2,8 @@
 title: "formatting conventions"
 ---
 
+Formatting conventions are shared surface patterns that an optimized agent harness can rely on to improve on held-out tasks, rather than real capability.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

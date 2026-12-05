@@ -2,7 +2,7 @@
 title: "gain"
 ---
 
-Gain is a percentage-point measure of a harness's improvement, reported for systems such as HarnessEvolve and CHASE.
+Gain is the improvement over the initial harness, reported in percentage points.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

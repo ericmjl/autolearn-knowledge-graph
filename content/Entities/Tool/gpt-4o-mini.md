@@ -2,7 +2,7 @@
 title: "GPT-4o-mini"
 ---
 
-GPT-4o-mini is a model used in evaluations of ReAct agents and judge prompts.
+GPT-4o-mini is a model evaluated in pairwise vulnerability, agent and judge studies, where it is compared with GPT-4o and other models.
 
 **Type:** Tool  
 **Also called:** GPT-4o mini  

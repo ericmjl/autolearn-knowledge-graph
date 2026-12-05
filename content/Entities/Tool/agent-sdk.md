@@ -2,6 +2,8 @@
 title: "Agent SDK"
 ---
 
+Agent SDK is Sierra's software that enables declarative specification of agent behavior, governed by supervisory LM models to ensure consistent, predictable performance.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

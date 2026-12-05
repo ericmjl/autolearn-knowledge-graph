@@ -25,3 +25,11 @@ AWS describes a nine-stage, multi-level evaluation framework for production agen
 - **The Quality Gate runs a 200-question held-out end-to-end pass with three automatic stop conditions.** The candidate agent answers 200 held-out questions scored by an LLM-as-judge rubric across all evaluator dimensions. The gate shuts if the aggregate score regresses against the candidate's own prior run, fails to beat the current production baseline, or more than a defined percentage of questions falls below the per-question threshold.
 - **Canary cadence: 30-minute windows, three-window paging, daily full-golden-set confirmation.** 15-minute cycles generated too many false alarms and 60-minute cycles let two hours pass before a real degradation registered, so 30-minute windows catch a trend within 90 minutes with three consecutive window failures before oncall is paged. Each window scores a round-robin selection across the golden set for full coverage in 24 hours; once per day the full golden set runs at gate thresholds as the authoritative daily scorecard.
 - **Drift detection promotes low-scoring live sessions back into the golden set.** 10 percent of live traffic is sampled continuously through the evaluators; the Quality-State Calculator surfaced 98 percent at 1:30am, 81 percent at 2:00am, and 80 percent at 2:30am as sellers queried with ticker symbols and shorthand names. The fix expanded the golden set with the low-scoring sessions and update the disambiguation tool to normalize input formats; accuracy recovered within the next evaluation cycle.
+
+## Entities mentioned
+
+- [[Entities/Concept/evaluation|evaluation]] (Concept)
+- [[Entities/Concept/feedback-loop|feedback loop]] (Concept)
+- [[Entities/Concept/golden-set|golden set]] (Concept)
+- [[Entities/Tool/amazon-bedrock-agentcore|Amazon Bedrock AgentCore]] (Tool)
+- [[Entities/Dataset/replay-datasets|replay datasets]] (Dataset)

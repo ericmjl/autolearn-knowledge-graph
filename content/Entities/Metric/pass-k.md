@@ -2,8 +2,6 @@
 title: "pass@k"
 ---
 
-pass@k is a metric that scores whether a task succeeds, treating rigid plan execution and adaptive success the same; it is used when retry is free and invisible to the user.
-
 **Type:** Metric  
 **Mentioned in:** 10 notes
 

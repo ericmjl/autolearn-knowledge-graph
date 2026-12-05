@@ -2,7 +2,7 @@
 title: "OfficeQA"
 ---
 
-OfficeQA is a dataset used to compare harness results, with released score, archive average, archive worst-case and cross-corpus Pro V2 reported.
+OfficeQA is a dataset/benchmark used to compare harness performance, with OfficeQA Full questions often mentioning numerical scales.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

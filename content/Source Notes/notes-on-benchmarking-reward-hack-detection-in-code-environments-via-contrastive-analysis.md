@@ -25,4 +25,20 @@ TRACE (Testing Reward Anomalies in Code Environments), an ICML 2026 benchmark fr
 
 ## Entities mentioned
 
+- [[Entities/Concept/54-category-taxonomy|54-category taxonomy]] (Concept)
+- [[Entities/Concept/analysis-cluster-sizes|analysis cluster sizes]] (Concept)
+- [[Entities/Concept/reward-hack-detection|Reward Hack Detection]] (Concept)
+- [[Entities/Concept/semantically-contextualized-hacks|semantically contextualized hacks]] (Concept)
+- [[Entities/Concept/syntactically-contextualized-hacks|syntactically contextualized hacks]] (Concept)
+- [[Entities/Concept/syntactically-contextualized-ones|syntactically contextualized ones]] (Concept)
+- [[Entities/Method/contrastive-analysis|Contrastive Analysis]] (Method)
+- [[Entities/Method/contrastive-anomaly-detection-setup|contrastive anomaly-detection setup]] (Method)
+- [[Entities/Method/contrastive-setup|contrastive setup]] (Method)
+- [[Entities/Method/isolated-classification|isolated classification]] (Method)
+- [[Entities/Method/isolated-classification-mode|isolated classification mode]] (Method)
 - [[Entities/Method/trace|TRACE]] (Method)
+- [[Entities/Tool/gpt-5.2|GPT-5.2]] (Tool)
+- [[Entities/Metric/detection|detection]] (Metric)
+- [[Entities/Metric/detection-performance|detection performance]] (Metric)
+- [[Entities/Metric/detection-rate|detection rate]] (Metric)
+- [[Entities/Metric/ratio-of-benign-to-hacked-trajectories|ratio of benign to hacked trajectories]] (Metric)

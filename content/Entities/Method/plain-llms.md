@@ -2,7 +2,7 @@
 title: "Plain LLMs"
 ---
 
-Plain LLMs are the non-agent baseline in the JitVul pairwise vulnerability benchmark, compared with ReAct and dependency-augmented LLMs on pairwise accuracy and F1.
+Plain LLMs are the baseline LLM approach compared with dependency-augmented and ReAct agents; they post higher F1 scores but lower pairwise accuracy.
 
 **Type:** Method  
 **Also called:** Plain LLM  

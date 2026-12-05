@@ -2,6 +2,8 @@
 title: "Pro V2"
 ---
 
+Pro V2 is a cross-corpus benchmark used to compare agent scores.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "pi"
 ---
 
-pi is a metric for judge discriminability, reported alongside beta self-preference in evaluation of judges.
+pi is a metric used to score a judge's discriminability; higher values indicate stronger discrimination.
 
 **Type:** Metric  
 **Mentioned in:** 3 notes

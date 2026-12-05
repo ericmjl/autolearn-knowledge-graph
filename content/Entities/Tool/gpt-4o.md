@@ -2,7 +2,7 @@
 title: "GPT-4o"
 ---
 
-GPT-4o is a model used in evaluations and benchmarks, including pairwise vulnerability accuracy, Code Contest, GSM8K and HaluBench.
+GPT-4o is a large language model evaluated on benchmarks and reliability studies, including pairwise vulnerability discrimination, reasoning search, and agent task completion.
 
 **Type:** Tool  
 **Mentioned in:** 7 notes

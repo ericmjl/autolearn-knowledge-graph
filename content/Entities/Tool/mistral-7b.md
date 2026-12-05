@@ -3,11 +3,12 @@ title: "Mistral-7B"
 ---
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/debate-on-contested-questions-manufactures-agreement-instead-of-truth|Debate on contested questions manufactures agreement instead of truth]] — "Mistral-7B reached 76.7% ambiguity detection"
+- [[Source Notes/notes-on-can-debate-style-multi-agent-systems-be-trusted-on-contested-factual-domains-research|Notes on: Can debate-style multi-agent systems be trusted on contested factual domains? · research question answered from AI papers]] — "Mistral-7B reached 76.7% in ambiguity detection"
 
 ## Relations
 

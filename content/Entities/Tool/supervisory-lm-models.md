@@ -2,6 +2,8 @@
 title: "supervisory LM models"
 ---
 
+Supervisory LM models govern agent behavior to ensure consistent, predictable performance.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

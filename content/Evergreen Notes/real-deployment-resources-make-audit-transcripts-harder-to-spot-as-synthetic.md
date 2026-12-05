@@ -25,3 +25,18 @@ This is how audits keep pace with stronger models: measure realism with a pairwi
 ## What this builds on
 
 - [[cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure|Cybersecurity evals reward outcomes over methods and harness structure]]
+
+## Entities mentioned
+
+- [[Entities/Concept/environment-realism|environment realism]] (Concept)
+- [[Entities/Concept/real-system-prompts-tool-definitions-and-codebases|real system prompts, tool definitions, and codebases]] (Concept)
+- [[Entities/Concept/reward-hacking|reward hacking]] (Concept)
+- [[Entities/Concept/scenario-realism|scenario realism]] (Concept)
+- [[Entities/Concept/synthetic-audit-transcripts|synthetic audit transcripts]] (Concept)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/pairwise-judge|pairwise judge]] (Method)
+- [[Entities/Tool/claude-sonnet-4.5|Claude Sonnet-4.5]] (Tool)
+- [[Entities/Tool/petri-auditor|Petri auditor]] (Tool)
+- [[Entities/Dataset/real-deployment-data|real deployment data]] (Dataset)
+- [[Entities/Metric/0-to-10-realism-ratings|0-to-10 realism ratings]] (Metric)
+- [[Entities/Metric/realism-win-rate|realism win rate]] (Metric)

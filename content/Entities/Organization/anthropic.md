@@ -3,7 +3,7 @@ title: "Anthropic"
 ---
 
 **Type:** Organization  
-**Mentioned in:** 21 notes
+**Mentioned in:** 22 notes
 
 ## Notes that mention it
 
@@ -26,6 +26,7 @@ title: "Anthropic"
 - [[Source Notes/notes-on-agentic-misalignment-in-summer-2026|Notes on: Agentic Misalignment in Summer 2026]] — "Anthropic reports four summer 2026 misalignment case studies across frontier models"
 - [[Source Notes/notes-on-ai-agent-goals-how-to-define-and-test-success|Notes on: AI Agent Goals: How to Define and Test Success]] — "Anthropic's simulated boat-racing agent circles reward checkpoints"
 - [[Source Notes/notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen|Notes on: AI Security Incident Case: Encrypted Reasoning Blocks of Proprietary LLMs Can Be Stolen via Cross-Model Replay - NSFOCUS]] — "Anthropic, OpenAI, and Google all use the same architectural compromise for reasoning models"
+- [[Source Notes/notes-on-breaking-claude-code-opus-5-auto-mode|Notes on: Breaking Claude Code Opus 5 Auto Mode]] — "Anthropic made Claude Code's auto mode the default"
 - [[Source Notes/notes-on-harness-design-for-long-running-apps|Notes on: Harness design for long-running apps]] — "Anthropic's engineering post describes a three-agent harness (planner, generator, evaluator)"
 - [[Source Notes/notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive|Notes on: Online vs offline evaluation for LLM apps \| HoneyHive]] — "Anthropic describes automated evals as especially useful pre-launch and in CI/CD, with production monitoring as the layer that kicks in post-launch to detect distribution drift and unanticipated real-world failures"
 

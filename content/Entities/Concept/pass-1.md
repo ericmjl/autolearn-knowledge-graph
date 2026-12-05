@@ -2,7 +2,7 @@
 title: "pass@1"
 ---
 
-pass@1 is the benchmark score reported for agents, used to compare prompts, cleanup, and harness strategies; it can rise with exploration-oriented prompts and fall with cleanup or weaker harness evolution.
+pass@1 is a reliability metric for agents, measuring whether a task succeeds on a single attempt; it drops as task duration grows and is affected by prompts, tools and fine-tuning.
 
 **Type:** Concept  
 **Mentioned in:** 6 notes
