@@ -54,6 +54,7 @@
 - [[decay-is-per-page-type-and-access-resets-the-clock|Decay is per page type, and access resets the clock]]
 - [[dynamic-per-query-alpha-beats-fixed-hybrid-weighting|Dynamic per-query alpha beats fixed hybrid weighting]]
 - [[an-llm-wiki-stays-current-through-typed-drift-checks-and-risk-scaled-review|An LLM wiki stays current through typed drift checks and risk-scaled review]]
+- [[query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set|Query novelty is the trigger to refresh a frozen canary set]]
 
 ## Open questions
 

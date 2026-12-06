@@ -1315,6 +1315,13 @@
   "publication": "Shipwithjev",
   "date": "2026-09-30"
  },
+ "monitoring-rag-quality-in-production-rag-eval": {
+  "title": "Monitoring RAG Quality in Production — RAG Eval",
+  "url": "https://what-is-rag.net/blogs/monitoring-rag-quality-production/",
+  "authors": "",
+  "publication": "RAG Eval",
+  "date": "2026-07-27"
+ },
  "more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test": {
   "title": "More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs",
   "url": "https://arxiv.org/html/2611.17610v1",

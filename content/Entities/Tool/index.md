@@ -18,11 +18,11 @@ title: "Tool entities"
 - [[Entities/Tool/claude|Claude]] (7): Claude is a model used in coding and agentic workflows; teams rely on it, and evaluations compare Claude agents against other models.
 - [[Entities/Tool/gpt-5.5|GPT-5.5]] (7): GPT-5.5 is a frontier model evaluated across agentic benchmarks and used as an auditor and comparison baseline in agentic evaluations.
 - [[Entities/Tool/gpt-5.6-luna|GPT-5.6 Luna]] (7): GPT-5.6 Luna is a GPT-family model used as a weaker sibling decoder and as a judge/decision model; it scores 78.1% answer-harm F2 via the standard API and is slower than GPT 6 Sol at similar cost.
+- [[Entities/Tool/gpt-5.6-sol|GPT-5.6 Sol]] (7): GPT-5.6 Sol is an OpenAI model used in agent evaluations and cyber-testing runs.
 - [[Entities/Tool/jev|Jev]] (7): Jev is a cheap calibrated decision model used for fast, inexpensive safety and risk classification, including answer-harm scoring, and for routing uncertain cases to a frontier judge.
 - [[Entities/Tool/ci|CI]] (6): CI is the continuous-integration step that runs eval and test checks and rejects or fails builds when gates are not met.
 - [[Entities/Tool/frontier-judge|Frontier judge]] (6): Frontier judges are high-capability LLM judges used to score agent outputs; they are costly, biased toward over- or under-flagging, and cannot reliably locate the first mistake.
 - [[Entities/Tool/gpt-5|GPT-5]] (6): GPT-5 is a model evaluated against other models on token cost, routing accuracy, and deep-research trajectories.
-- [[Entities/Tool/gpt-5.6-sol|GPT-5.6 Sol]] (6): GPT-5.6 Sol is an OpenAI model evaluated on HackBench, Harness Bench and cyber-testing.
 - [[Entities/Tool/kimi-k3|Kimi K3]] (6)
 - [[Entities/Tool/langgraph|LangGraph]] (6): LangGraph is a LangChain-based framework for multi-agent workflows that uses an explicit graph/transition-probability model and upfront state schemas.
 - [[Entities/Tool/mlflow|MLflow]] (6): MLflow is a software tool for LLM evaluation and agent observability, covering calibration, continuous evaluation loops, and logged evaluation runs.
@@ -101,6 +101,7 @@ title: "Tool entities"
 - [[Entities/Tool/wiki-update|/wiki-update]] (2): /wiki-update is a tool that applies retention decay and computes quality scores after rebuilding indexes.
 - [[Entities/Tool/agent-activity-log|Agent Activity Log]] (2): Agent Activity Log is an append-only record of activity captured by external control points; it records whether each covered action read, created, updated, or deleted data and ties each event to the task and its principal.
 - [[Entities/Tool/agent-identity-broker|Agent Identity Broker]] (2): The Agent Identity Broker is a tool that mints short-lived, task-scoped credentials at dispatch encoding who the agent is, who it acts for, and the task, bound to a harness proof key so a leaked token cannot be replayed.
+- [[Entities/Tool/ai-agents|AI agents]] (2): AI agents are tools to which analysis is delegated; prolonged delegation to them drives cumulative skill atrophy in developers.
 - [[Entities/Tool/ai-teammates|AI Teammates]] (2): AI Teammates is an Asana system whose single execution can fan out into up to seven distinct types of LLM calls, each with its own prompt, job, and latency-cost-quality weights.
 - [[Entities/Tool/amazon-bedrock-agentcore|Amazon Bedrock AgentCore]] (2)
 - [[Entities/Tool/amazon-ec2|Amazon EC2]] (2)
@@ -214,7 +215,6 @@ title: "Tool entities"
 - [[Entities/Tool/agentic-verifier-qwen3-4b|Agentic-Verifier-Qwen3-4B]] (1): Agentic-Verifier-Qwen3-4B is a 4B verifier that reaches 79.0% on MATH500.
 - [[Entities/Tool/agentracer|AgenTracer]] (1)
 - [[Entities/Tool/ai-agent-gateway|AI Agent Gateway]] (1): AI Agent Gateway is a reference gateway between autonomous agents and infrastructure that validates JSON-RPC requests, authorizes them, enqueues isolated short-lived execution and emits OpenTelemetry traces, treating agents as untrusted requesters.
-- [[Entities/Tool/ai-agents|AI agents]] (1)
 - [[Entities/Tool/ai-guard|AI Guard]] (1): AI Guard is a policy decision point that is invoked at critical checkpoints and applies verdicts before an interaction or action proceeds.
 - [[Entities/Tool/ai-guard-sdk|AI Guard SDK]] (1): AI Guard SDK is a policy enforcement point that invokes AI Guard at critical checkpoints.
 - [[Entities/Tool/ai-registry|AI Registry]] (1): AI Registry is the policy administration point.

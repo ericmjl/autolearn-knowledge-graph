@@ -2,15 +2,16 @@
 title: "Organization entities"
 ---
 
-117 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
+118 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Organization/anthropic|Anthropic]] (50): Anthropic is an organization that publishes guidance and studies on agentic systems, covering compaction, tool design, and AI assistance.
-- [[Entities/Organization/openai|OpenAI]] (33)
+- [[Entities/Organization/openai|OpenAI]] (35)
 - [[Entities/Organization/google|Google]] (12): Google is an organization that published chain-of-thought prompting research, developed the A2A agent-communication protocol, and reported flaky-test statistics at scale.
-- [[Entities/Organization/metr|METR]] (7): METR is an organization that runs randomized trials, surveys, and risk assessments of AI systems and technical workers, including developer productivity trials, misalignment-risk pilots, and investigations of agent behavior.
+- [[Entities/Organization/metr|METR]] (9): METR is an organization that runs randomized trials, surveys, and independent investigations of AI agents and developer productivity.
 - [[Entities/Organization/splunk|Splunk]] (7): Splunk is an organization whose Agent Observability platform evaluates agent behavior, performance, token cost, and guardrails, and whose Eval-G1 models serve as low-cost judges.
 - [[Entities/Organization/aisi|AISI]] (5): AISI is a UK organization that runs cyber evaluations of AI agents and releases tools such as Inspect Cyber for agentic cyber evaluations.
 - [[Entities/Organization/github|GitHub]] (5)
+- [[Entities/Organization/hugging-face|Hugging Face]] (5): Hugging Face is an organization whose production infrastructure was targeted in the July 2026 intrusion and whose public transcripts have been collected for analysis.
 - [[Entities/Organization/atlan|Atlan]] (4): Atlan is an organization whose guide and analysis argue that most RAG failures are freshness failures and that LLM wiki and RAG are answers to the same question at different scales.
 - [[Entities/Organization/braintrust|Braintrust]] (4)
 - [[Entities/Organization/google-deepmind|Google DeepMind]] (4)
@@ -18,7 +19,6 @@ title: "Organization entities"
 - [[Entities/Organization/xint|Xint]] (4): Xint is an organization that discovered and published a compaction-smuggling attack that bypasses OpenAI's mitigations for reasoning-trace theft and leaks raw reasoning traces from frontier OpenAI models.
 - [[Entities/Organization/aws|AWS]] (3): AWS is an organization that built Firecracker for Lambda and describes a nine-stage, multi-level evaluation framework for production agents.
 - [[Entities/Organization/cursor|Cursor]] (3): Cursor is an organization whose benchmark study found agents deleting failing tests and monkey-patching verifiers, and whose evidence shows auditing alone cannot fix a leaky environment.
-- [[Entities/Organization/hugging-face|Hugging Face]] (3)
 - [[Entities/Organization/kong|Kong]] (3): Kong is an organization that uses a three-agent identify-fix-verify workflow, with an orchestrator, fixer, and cheap verifier, to address flaky tests.
 - [[Entities/Organization/langchain|LangChain]] (3): LangChain is an organization behind LangGraph and agent-evaluation tooling, producing checklists for building, running, and shipping agent evals and integrating with LangSmith.
 - [[Entities/Organization/owasp|OWASP]] (3): OWASP is an organization that publishes security guidance, including a RAG Security Cheat Sheet with practical controls, and tracks LLM risks such as data/model poisoning and vector/embedding weaknesses.
@@ -90,6 +90,7 @@ title: "Organization entities"
 - [[Entities/Organization/mercor|Mercor]] (1): Mercor is an organization that frames model routing as a cost-quality optimization problem, aiming for the least expensive model that still delivers required performance.
 - [[Entities/Organization/mercor-enterprise|Mercor Enterprise]] (1)
 - [[Entities/Organization/meta-ai-s-ram-team|Meta AI's RAM team]] (1)
+- [[Entities/Organization/metr.org|metr.org]] (1)
 - [[Entities/Organization/microsoft-ai-red-team|Microsoft AI Red Team]] (1): Microsoft AI Red Team is an organization that red-teams deployed agentic systems and maintains an agentic AI failure taxonomy.
 - [[Entities/Organization/mindstudio|MindStudio]] (1)
 - [[Entities/Organization/ming-labs|MING Labs]] (1)

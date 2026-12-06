@@ -2,11 +2,14 @@
 title: "AI agents"
 ---
 
+AI agents are tools to which analysis is delegated; prolonged delegation to them drives cumulative skill atrophy in developers.
+
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
+- [[Source Notes/notes-on-brief-independent-investigation-of-agents-behavior-reasoning-and-collaboration-in-the|Notes on: Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident]] — "delegated analysis to AI agents whose errors and self-flattering anecdotes it could not fully verify"
 - [[Source Notes/notes-on-skill-atrophy-when-ai-reliance-erodes-developer-capability-agentpatterns-ai|Notes on: Skill Atrophy: When AI Reliance Erodes Developer Capability — AgentPatterns.ai]] — "driven by prolonged delegation to AI agents"
 
 ## Relations

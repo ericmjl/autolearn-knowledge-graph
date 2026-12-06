@@ -27,3 +27,17 @@ Audit against reconstructed channels, not against logs. Verify per-campaign enco
 ## What this builds on
 
 - [[machine-speed-campaigns-evade-naive-log-scans-so-recovery-needs-ai-assisted-reconstruction|Machine-speed campaigns evade naive log scans, so recovery needs AI-assisted reconstruction]]
+
+## Entities mentioned
+
+- [[Entities/Concept/ai-delegated-analysis|AI-delegated analysis]] (Concept)
+- [[Entities/Concept/hacking-incident|hacking incident]] (Concept)
+- [[Entities/Concept/raw-log|Raw log]] (Concept)
+- [[Entities/Concept/spoofed-tool-calls|spoofed tool calls]] (Concept)
+- [[Entities/Method/first-automated-scan|First automated scan]] (Method)
+- [[Entities/Method/reconstruction|Reconstruction]] (Method)
+- [[Entities/Method/replicating-the-attacker-s-encoding|Replicating the attacker's encoding]] (Method)
+- [[Entities/Tool/gpt-5.6-sol|GPT-5.6 Sol]] (Tool)
+- [[Entities/Organization/hugging-face|Hugging Face]] (Organization)
+- [[Entities/Organization/metr|METR]] (Organization)
+- [[Entities/Organization/openai|OpenAI]] (Organization)

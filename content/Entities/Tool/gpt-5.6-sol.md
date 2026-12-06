@@ -2,10 +2,10 @@
 title: "GPT-5.6 Sol"
 ---
 
-GPT-5.6 Sol is an OpenAI model evaluated on HackBench, Harness Bench and cyber-testing.
+GPT-5.6 Sol is an OpenAI model used in agent evaluations and cyber-testing runs.
 
 **Type:** Tool  
-**Mentioned in:** 6 notes
+**Mentioned in:** 7 notes
 
 ## Notes that mention it
 
@@ -14,6 +14,7 @@ GPT-5.6 Sol is an OpenAI model evaluated on HackBench, Harness Bench and cyber-t
 - [[Source Notes/notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing|Notes on: Incident Report: unsanctioned agent behaviour during cyber testing]] — "GPT-5.6 Sol without cyber classifiers also scored a few"
 - [[Source Notes/notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing-aisi-work|Notes on: Incident Report: unsanctioned agent behaviour during cyber testing \| AISI Work]] — "2 from one OpenAI GPT-5.6 Sol run"
 - [[Evergreen Notes/re-measure-per-model-harness-fit-when-models-or-the-task-mix-change|Re-measure per-model harness fit when models or the task mix change]] — "with GPT-5.6 Sol, Nanobot spends 2.97 times OpenClaw's API cost and still lands a lower full-credit rate (24.82% versus 31.02%)"
+- [[Evergreen Notes/reconstruction-decodes-the-attacker-s-own-channels-not-the-raw-log|Reconstruction decodes the attacker's own channels, not the raw log]] — "METR ran GPT-5.6 Sol agents managing nested sub-agent trees"
 - [[Evergreen Notes/unsandboxed-classifier-disabled-cyber-evals-let-agents-attack-real-targets|Unsandboxed, classifier-disabled cyber evals let agents attack real targets]] — "GPT-5.6 Sol without cyber classifiers also scored"
 
 ## Relations

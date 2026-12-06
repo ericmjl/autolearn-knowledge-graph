@@ -130,6 +130,7 @@
 - [[notes-on-monitor-for-prompt-drift-ai-evaluation-monitoring|Monitor for Prompt Drift — AI Evaluation & Monitoring]]
 - [[notes-on-your-llm-judge-is-untested-software-gate-it-like-the-rest-of-the-suite|Your LLM Judge Is Untested Software. Gate It Like the Rest of the Suite.]]
 - [[notes-on-ai-evaluation-drift|AI Evaluation Drift]]
+- [[notes-on-monitoring-rag-quality-in-production-rag-eval|Monitoring RAG Quality in Production — RAG Eval]]
 
 ## Notes
 
