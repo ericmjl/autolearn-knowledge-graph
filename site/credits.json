@@ -1154,6 +1154,13 @@
   "publication": "Tianpan_Co",
   "date": "2026-04-23"
  },
+ "llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943": {
+  "title": "LLM-as-Judge Drift: When Your Evaluator Upgrades and All Your Numbers Move - TianPan.co",
+  "url": "https://tianpan.co/blog/2026-04-23-llm-judge-drift-evaluator-upgrade-phantom-regression",
+  "authors": "Tian Pan",
+  "publication": "Tianpan_Co",
+  "date": "2026-04-23"
+ },
  "llm-confidence-scoring-and-abstention-a-practical-guide": {
   "title": "LLM Confidence Scoring and Abstention: A Practical Guide",
   "url": "https://sincllm.com/blog/llm-confidence-scoring-abstention",
