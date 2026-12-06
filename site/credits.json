@@ -2169,6 +2169,13 @@
   "publication": "InfoQ",
   "date": "2026-06-02"
  },
+ "why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co": {
+  "title": "Why Your LLM Evaluators Are Miscalibrated — and the Data-First Fix - TianPan.co",
+  "url": "https://tianpan.co/blog/2026/02/18/llm-evaluator-calibration-data-first-approach",
+  "authors": "Tian Pan",
+  "publication": "Tianpan_Co",
+  "date": "2026-02-18"
+ },
  "wider-or-deeper-scaling-llm-inference-time-compute-with-adaptive-branching-tree-search": {
   "title": "Wider or Deeper? Scaling LLM Inference-Time Compute with Adaptive Branching Tree Search",
   "url": "https://arxiv.org/html/2503.04412v1",
