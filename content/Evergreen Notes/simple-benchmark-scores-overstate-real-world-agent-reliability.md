@@ -30,3 +30,11 @@ Together, the sources show that a high score on a simple, accuracy-only benchmar
 
 - Extended by [[growing-capability-makes-proxy-rewards-less-reliable|Growing capability makes proxy rewards less reliable]]: Note A builds on Note B's benchmark-overstatement claim by adding high-optimization-pressure proxy divergence, eval/deployment effects, and self-verifying-loop conditions.
 - Extended by [[public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits|Public eval headlines hide reliability, grader noise, and single-shot limits]]: Note A builds on Note B's narrow-benchmark/overfitting point and adds new failure modes: grader noise, average-pass-rate vs pass^k, single-shot mismatch, and cost.
+
+## Entities mentioned
+
+- [[Entities/Concept/repo-level-tasks|repo-level tasks]] (Concept)
+- [[Entities/Concept/standalone-code-settings|standalone-code settings]] (Concept)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Paper/ai-agents-that-matter|AI Agents That Matter]] (Paper)
+- [[Entities/Paper/codeagent|CodeAgent]] (Paper)

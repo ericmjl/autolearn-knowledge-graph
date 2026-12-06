@@ -5,10 +5,11 @@ title: "conversation history"
 The full record of an agent's turns and tool executions, used as the reference for scoring the most recent agent turn.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
+- [[Evergreen Notes/server-side-binding-controls-close-replayable-encrypted-reasoning|Binding and fingerprinting together close replayable reasoning attacks]] — "The 2026-11 source ties GPT-6.2 Astra and Sol reasoning to the conversation history that produced it."
 - [[Source Notes/notes-on-faithfulness-evaluator|Notes on: Faithfulness evaluator]] — "FaithfulnessEvaluator that scores the most recent agent turn against the full conversation history"
 
 ## Relations

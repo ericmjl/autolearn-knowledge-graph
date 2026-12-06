@@ -4,7 +4,7 @@ title: "Organization entities"
 
 109 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
-- [[Entities/Organization/anthropic|Anthropic]] (43): Anthropic is an organization that publishes guidance and studies on agentic systems, covering compaction, tool design, and AI assistance.
+- [[Entities/Organization/anthropic|Anthropic]] (45): Anthropic is an organization that publishes guidance and studies on agentic systems, covering compaction, tool design, and AI assistance.
 - [[Entities/Organization/openai|OpenAI]] (31)
 - [[Entities/Organization/google|Google]] (12): Google is an organization that published chain-of-thought prompting research, developed the A2A agent-communication protocol, and reported flaky-test statistics at scale.
 - [[Entities/Organization/splunk|Splunk]] (7): Splunk is an organization whose Agent Observability platform evaluates agent behavior, performance, token cost, and guardrails, and whose Eval-G1 models serve as low-cost judges.
@@ -17,6 +17,7 @@ title: "Organization entities"
 - [[Entities/Organization/aws|AWS]] (3): AWS is an organization that built Firecracker for Lambda and describes a nine-stage, multi-level evaluation framework for production agents.
 - [[Entities/Organization/google-research|Google Research]] (3): Google Research is an organization that studies agent systems and retrieval-augmented generation, running controlled evaluations of agent configurations and building LLM-based autoraters for context sufficiency.
 - [[Entities/Organization/hugging-face|Hugging Face]] (3)
+- [[Entities/Organization/kong|Kong]] (3)
 - [[Entities/Organization/langchain|LangChain]] (3): LangChain is an organization behind LangGraph and agent-evaluation tooling, producing checklists for building, running, and shipping agent evals and integrating with LangSmith.
 - [[Entities/Organization/owasp|OWASP]] (3): OWASP is an organization that publishes security guidance, including a RAG Security Cheat Sheet with practical controls, and tracks LLM risks such as data/model poisoning and vector/embedding weaknesses.
 - [[Entities/Organization/sierra|Sierra]] (3)
@@ -27,6 +28,7 @@ title: "Organization entities"
 - [[Entities/Organization/asana|Asana]] (2): Asana is an organization that builds custom, customer-feedback-driven benchmarks to choose models for each call type in one agent execution, then grades them with a four-stage pipeline reporting cost, latency, and correctness.
 - [[Entities/Organization/beaker|Beaker]] (2): Beaker is an organization that reviews AI benchmarks, comparing task instructions, grading rules, and source files to flag errors.
 - [[Entities/Organization/blaxel|Blaxel]] (2): Blaxel is an organization behind a source on agent sandbox egress control and outbound allow-listing, measuring computer-use agent exfiltration success up to 85%.
+- [[Entities/Organization/cloudflare|Cloudflare]] (2): Cloudflare is an organization that proposes the Agent Access Model (AAM), an access architecture for task-scoped agent runs, arguing that least privilege must become a real-time system with an audit trail.
 - [[Entities/Organization/cresta|Cresta]] (2): Cresta is an organization whose forward-deployed team evaluates customer-experience agents at scale by pairing conversation transcripts with layered deterministic and LLM evaluators.
 - [[Entities/Organization/cursor|Cursor]] (2)
 - [[Entities/Organization/devsecops-teams|DevSecOps teams]] (2): DevSecOps teams are teams for which, per surveys, the hard part is reviewing and validating what the machine wrote rather than writing code.
@@ -35,7 +37,6 @@ title: "Organization entities"
 - [[Entities/Organization/goodfire|Goodfire]] (2): Goodfire is an organization whose research studies reward hacking in top open-source models and activation probes that read internal representations of cheating.
 - [[Entities/Organization/huawei-noah-s-ark-lab|Huawei Noah's Ark Lab]] (2): Huawei Noah's Ark Lab is an organization behind Forest-of-Thought (FoT), which scales test-time compute by combining multiple reasoning trees behind sparse activation, dynamic self-correction, and consensus-guided decision-making.
 - [[Entities/Organization/ibm-research|IBM Research]] (2): IBM Research is an organization that, with UC Berkeley, applies the MAST failure taxonomy to ITBench SRE traces to turn single-number success rates into structured failure signatures that point to targeted fixes.
-- [[Entities/Organization/kong|Kong]] (2)
 - [[Entities/Organization/langfuse|Langfuse]] (2)
 - [[Entities/Organization/managed-code|Managed Code]] (2): Managed Code is an organization whose 2026 write-up reports that heavy agentic setups can cost more than the humans they replace and argues for scoping agents to bounded, verifiable tasks and measuring cost per accepted result.
 - [[Entities/Organization/microsoft|Microsoft]] (2)
@@ -59,7 +60,6 @@ title: "Organization entities"
 - [[Entities/Organization/arthur-ai|Arthur AI]] (1): Arthur AI is an organization that argues the highest-value regression test dataset for an AI agent comes from production failures, not handcrafted synthetic prompts.
 - [[Entities/Organization/chroma|Chroma]] (1)
 - [[Entities/Organization/claude-ecosystem|Claude ecosystem]] (1)
-- [[Entities/Organization/cloudflare|Cloudflare]] (1): Cloudflare is an organization that proposes the Agent Access Model (AAM), an access architecture for task-scoped agent runs, arguing that least privilege must become a real-time system with an audit trail.
 - [[Entities/Organization/codexical|Codexical]] (1)
 - [[Entities/Organization/composo-blog|Composo Blog]] (1)
 - [[Entities/Organization/congress|Congress]] (1): Congress is an organization that oversees U.S. federal agencies.

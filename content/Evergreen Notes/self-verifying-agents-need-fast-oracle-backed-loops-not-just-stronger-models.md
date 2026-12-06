@@ -38,3 +38,18 @@ Together, the two sources show that oracle rot is a verification-design problem,
 ## Referenced by
 
 - Extended by [[flaky-test-substrate-poisons-agent-loops-quarantine-and-attribution-precede-the-loop|Flaky test substrate poisons agent loops; quarantine and attribution precede the loop]]: A builds on B's fast/deterministic oracle loop and adds the quarantine-and-attribution pre-loop mechanism.
+
+## Entities mentioned
+
+- [[Entities/Concept/evals-tailored-to-users-tasks|evals tailored to users' tasks]] (Concept)
+- [[Entities/Concept/generic-benchmarks|generic benchmarks]] (Concept)
+- [[Entities/Concept/model-strength-problem|model-strength problem]] (Concept)
+- [[Entities/Concept/oracle-rot|oracle rot]] (Concept)
+- [[Entities/Concept/oracle-backed-loop|Oracle-backed loop]] (Concept)
+- [[Entities/Concept/self-verifying-agents|self-verifying agents]] (Concept)
+- [[Entities/Method/identify-fix-verify-workflow|identify-fix-verify workflow]] (Method)
+- [[Entities/Method/property-based-tests|property-based tests]] (Method)
+- [[Entities/Tool/fast-check|fast-check]] (Tool)
+- [[Entities/Tool/haiku|Haiku]] (Tool)
+- [[Entities/Tool/opus|Opus]] (Tool)
+- [[Entities/Organization/kong|Kong]] (Organization)

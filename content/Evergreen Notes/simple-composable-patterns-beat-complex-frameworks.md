@@ -31,3 +31,14 @@ Together, the two sources show that complexity is often an artifact of accuracy-
 ## Referenced by
 
 - Extended by [[task-properties-not-agent-count-decide-when-multi-agent-complexity-pays|Task properties, not agent count, decide when multi-agent complexity pays]]: A keeps B’s “add complexity only when it pays” rule but adds a more specific mechanism/scope: baseline capability headroom, decomposability, and tool density determine whether coordination helps.
+
+## Entities mentioned
+
+- [[Entities/Concept/complex-frameworks|complex frameworks]] (Concept)
+- [[Entities/Concept/overfitting|overfitting]] (Concept)
+- [[Entities/Concept/simple-composable-patterns|simple, composable patterns]] (Concept)
+- [[Entities/Method/joint-cost-accuracy-optimization|joint cost-accuracy optimization]] (Method)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Paper/ai-agents-that-matter|AI Agents That Matter]] (Paper)
+- [[Entities/Paper/building-effective-agents|Building effective agents]] (Paper)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)

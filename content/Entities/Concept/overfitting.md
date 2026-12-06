@@ -5,12 +5,13 @@ title: "overfitting"
 In Harness-Delta Attribution, overfitting is the share of the score gap from task-specific shortcuts that do not transfer.
 
 **Type:** Concept  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer|Harness-evolution gains decompose into shortcuts, compute, and small residual transfer]] — "Harness-Delta Attribution (HDA) decomposes the score gap between a baseline and the evolved harness into overfitting, test-time scaling, and a residual"
 - [[Source Notes/notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution|Notes on: Harness-Delta Attribution: What Evolves When We Talk About Harness Evolution?]] — "overfitting (task-specific shortcuts that do not transfer)"
+- [[Evergreen Notes/simple-composable-patterns-beat-complex-frameworks|Simple composable patterns beat complex frameworks]] — "better holdout sets and standardization to avoid overfitting and fragile agents"
 
 ## Relations
 

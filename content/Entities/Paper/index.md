@@ -4,16 +4,17 @@ title: "Paper entities"
 
 155 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
+- [[Entities/Paper/ai-agents-that-matter|AI Agents That Matter]] (4): AI Agents That Matter is a paper arguing that current benchmarks narrowly focus on accuracy, making state-of-the-art agents needlessly complex and costly and leading the community to mistaken conclusions about the sources of accuracy gains.
 - [[Entities/Paper/agent-drift|Agent Drift]] (3): Agent Drift is a paper that defines agent drift as progressive degradation of agent behavior, decision quality, and inter-agent coherence over extended interaction sequences, and proposes the Agent Stability Index and mitigations.
+- [[Entities/Paper/building-effective-agents|Building effective agents]] (3): Building effective agents is an Anthropic paper arguing for simple, composable agent patterns and for guardrails and evals to be their own calls, with parallelization across independent subtasks.
+- [[Entities/Paper/codeagent|CodeAgent]] (3): CodeAgent is an LLM-based agent framework for real-world repository-level code generation.
 - [[Entities/Paper/software-agent|Software agent]] (3): Software agent is a Wikipedia entry that defines a software agent as a program acting for a user or another program with authority to decide appropriate action, and surveys agent types and design issues.
 - [[Entities/Paper/2017-ndss-paper|2017 NDSS paper]] (2)
-- [[Entities/Paper/ai-agents-that-matter|AI Agents That Matter]] (2): AI Agents That Matter is a paper arguing that current benchmarks narrowly focus on accuracy, making state-of-the-art agents needlessly complex and costly and leading the community to mistaken conclusions about the sources of accuracy gains.
+- [[Entities/Paper/agentv-rl|AgentV-RL]] (2): AgentV-RL is a paper that reframes reward modeling as a multi-turn, tool-augmented deliberative process, pairing a forward agent with a backward agent and distilling that bidirectional behavior into a single model.
 - [[Entities/Paper/anthropic-study|Anthropic study]] (2): Anthropic study is a paper on AI-assisted coding skill loss: it reports a 47% drop-off in debugging skills and measured full delegation of code generation with about a 17 percentage-point comprehension gap.
 - [[Entities/Paper/authchain|AuthChain]] (2): AuthChain is a single-document poisoning attack against Retrieval-Augmented Generation systems.
-- [[Entities/Paper/building-effective-agents|Building effective agents]] (2): Building effective agents is an Anthropic paper arguing for simple, composable agent patterns and for guardrails and evals to be their own calls, with parallelization across independent subtasks.
 - [[Entities/Paper/chain-of-thought-prompting-elicits-reasoning-in-large-language-models|Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)]] (2): Chain-of-Thought Prompting Elicits Reasoning in Large Language Models is a paper showing that generating a chain of thought significantly improves large language models on arithmetic, commonsense, and symbolic reasoning.
 - [[Entities/Paper/characterizing-and-detecting-unfaithful-work-reports-by-coding-agents|Characterizing and Detecting Unfaithful Work Reports by Coding Agents]] (2)
-- [[Entities/Paper/codeagent|CodeAgent]] (2): CodeAgent is an LLM-based agent framework for real-world repository-level code generation.
 - [[Entities/Paper/corruptrag|CorruptRAG]] (2): CorruptRAG is a 2025 research study showing that one injected text per query can achieve high success rates and flip a targeted answer.
 - [[Entities/Paper/deception-report|deception report]] (2): A deception report is an OpenAI report that gives a rate rather than a count for summaries carrying instructions to conceal something from the user.
 - [[Entities/Paper/from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents|From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents]] (2)
@@ -45,7 +46,6 @@ title: "Paper entities"
 - [[Entities/Paper/agent-that-matters|Agent That Matters]] (1): Agent That Matters is a paper about an attribution framework for multi-agent LLMs.
 - [[Entities/Paper/agentic-coding-is-a-trap|Agentic Coding is a Trap]] (1): Lars Faye's paper argues that skills can atrophy and dissipate within months, citing a 47% drop-off in debugging skills, and that replacing direct code work with review truncates juniors' learning.
 - [[Entities/Paper/agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever|Agentic RAG Needs a Search Budget: Stop Letting Retrieval Loop Forever]] (1)
-- [[Entities/Paper/agentv-rl|AgentV-RL]] (1): AgentV-RL is a paper that reframes reward modeling as a multi-turn, tool-augmented deliberative process, pairing a forward agent with a backward agent and distilling that bidirectional behavior into a single model.
 - [[Entities/Paper/ai-security-incident-case|AI Security Incident Case]] (1): An AI Security Incident Case is a paper about encrypted reasoning blocks of proprietary LLMs being stolen via cross-model replay.
 - [[Entities/Paper/amodei-et-al.-2016|Amodei et al. 2016]] (1): Amodei et al.
 - [[Entities/Paper/anthropic-rct|Anthropic RCT]] (1): The Anthropic RCT is a randomized controlled trial of 52 junior Python developers learning a new Trio library, showing that delegation removes the error-encounter loop and scores 50% vs 67% on quizzes, with the largest gaps on debugging questions.

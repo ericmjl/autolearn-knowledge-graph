@@ -5,7 +5,7 @@ title: "calibration"
 Calibration is the check and adjustment of an evaluator, judge, or decision model so its outputs match human labels or reality; it is rerun when the rubric, judge model, harness, mappings, or agent behavior changes.
 
 **Type:** Concept  
-**Mentioned in:** 9 notes
+**Mentioned in:** 10 notes
 
 ## Notes that mention it
 
@@ -18,11 +18,15 @@ Calibration is the check and adjustment of an evaluator, judge, or decision mode
 - [[Source Notes/notes-on-llm-judge-model-frontier-small-or-decision-model-trueiq|Notes on: LLM Judge Model: Frontier, Small or Decision Model? \| TrueIQ]] — "The catch is calibration: a cascade only works if the cheap judge's errors cluster at middling confidence and not at high confidence."
 - [[Source Notes/notes-on-who-watches-the-judge-calibrating-llm-as-a-judge|Notes on: Who Watches the Judge? Calibrating LLM-as-a-Judge]] — "Calibration is the ongoing process of checking your automated judge against that human-scored sample"
 - [[Source Notes/notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow|Notes on: Why Did Your LLM Golden Dataset Go Stale? A Maintenance and Sampling Workflow]] — "a repeatable refresh cycle (freeze a window, generate candidates, deduplicate, stratified labeling, re-run calibration, publish a new immutable version)"
+- [[Evergreen Notes/semantic-gates-need-an-independent-calibrated-judge-not-the-actor-s-own-check|Semantic gates need an independent, calibrated judge, not the actor's own check]] — "Calibration against a versioned human-labeled set"
 
 ## Relations
 
 - depends on [[Entities/Concept/agent-behavior|agent behavior]] — "calibration reruns whenever the rubric, the judge model, the harness, the mappings, or the agent behavior changes" ([[Evergreen Notes/eval-suites-stay-honest-when-production-failures-feed-back-into-them|Eval suites stay honest when production failures feed back into them]])
 - depends on [[Entities/Dataset/human-scored-sample|human-scored sample]] — "Calibration is the ongoing process of checking your automated judge against that human-scored sample" ([[Source Notes/notes-on-who-watches-the-judge-calibrating-llm-as-a-judge|Notes on: Who Watches the Judge? Calibrating LLM-as-a-Judge]])
+- evaluated on [[Entities/Dataset/versioned-human-labeled-set|Versioned human-labeled set]] — "Calibration against a versioned human-labeled set, with false accepts and false rejects tracked separately, is the counterweight." ([[Evergreen Notes/semantic-gates-need-an-independent-calibrated-judge-not-the-actor-s-own-check|Semantic gates need an independent, calibrated judge, not the actor's own check]])
+- measured by [[Entities/Metric/false-accepts|False accepts]] — "Calibration against a versioned human-labeled set, with false accepts and false rejects tracked separately, is the counterweight." ([[Evergreen Notes/semantic-gates-need-an-independent-calibrated-judge-not-the-actor-s-own-check|Semantic gates need an independent, calibrated judge, not the actor's own check]])
+- measured by [[Entities/Metric/false-rejects|False rejects]] — "Calibration against a versioned human-labeled set, with false accepts and false rejects tracked separately, is the counterweight." ([[Evergreen Notes/semantic-gates-need-an-independent-calibrated-judge-not-the-actor-s-own-check|Semantic gates need an independent, calibrated judge, not the actor's own check]])
 - measured by [[Entities/Metric/standard-deviation|Standard deviation]] — "calibration (rerun the same judgment 2-3 times; standard deviation above 0.5 on a 1-5 scale flags unreliable inputs)" ([[Evergreen Notes/ground-truth-free-control-tasks-expose-judge-bias-that-blind-evaluation-hides|Ground-truth-free control tasks expose judge bias that blind evaluation hides]])
 - part of [[Entities/Method/refresh-cycle|refresh cycle]] — "a repeatable refresh cycle (freeze a window, generate candidates, deduplicate, stratified labeling, re-run calibration, publish a new immutable version)" ([[Source Notes/notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow|Notes on: Why Did Your LLM Golden Dataset Go Stale? A Maintenance and Sampling Workflow]])
 - depended on by [[Entities/Method/cascade|cascade]] — "The catch is calibration: a cascade only works if the cheap judge's errors cluster at middling confidence and not at high confidence." ([[Source Notes/notes-on-llm-judge-model-frontier-small-or-decision-model-trueiq|Notes on: LLM Judge Model: Frontier, Small or Decision Model? \| TrueIQ]])

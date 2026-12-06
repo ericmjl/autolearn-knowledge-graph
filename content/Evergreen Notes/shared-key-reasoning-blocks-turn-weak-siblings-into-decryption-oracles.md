@@ -36,3 +36,14 @@ This generalizes the trust-gap shape already documented for reasoning traces: a 
 ## Referenced by
 
 - Extended by [[server-side-binding-controls-close-replayable-encrypted-reasoning|Binding and fingerprinting together close replayable reasoning attacks]]: A builds on B’s portable-block/replay threat by adding the binding/fingerprinting and request-level protections that close that surface.
+
+## Entities mentioned
+
+- [[Entities/Concept/chain-of-thought-2|chain of thought]] (Concept)
+- [[Entities/Concept/hidden-reasoning|hidden reasoning]] (Concept)
+- [[Entities/Concept/pii|PII]] (Concept)
+- [[Entities/Tool/gemini-robotics-er-1.6|Gemini Robotics ER-1.6]] (Tool)
+- [[Entities/Tool/gpt-5.6-luna|GPT-5.6 Luna]] (Tool)
+- [[Entities/Tool/haiku-4.5|Haiku 4.5]] (Tool)
+- [[Entities/Tool/opus-4.8|Opus 4.8]] (Tool)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)

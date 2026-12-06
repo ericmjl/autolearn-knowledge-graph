@@ -5,12 +5,13 @@ title: "cost per successful task"
 Cost per successful task is a metric for affordability, tracking USD per successful trial alongside Mean@k.
 
 **Type:** Metric  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-ai-agent-evaluations-task-suites-and-pass-criteria|Notes on: AI Agent Evaluations: Task Suites and Pass Criteria]] — "Cost per successful task and uncertainty intervals belong in the metric set."
 - [[Evergreen Notes/release-gates-need-pass-k-and-cost-per-successful-task-not-one-run-success|Release gates need Pass^k and cost per successful task, not one-run success]] — "Mean@k and cost per successful task for affordability"
+- [[Evergreen Notes/sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest|Sealed holdouts and real-case task suites keep agent evals honest]] — "report pass^k consistency and cost per successful task, not one-run success"
 
 ## Relations
 

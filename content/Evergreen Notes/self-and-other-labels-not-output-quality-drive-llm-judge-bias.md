@@ -36,3 +36,17 @@ This means the independence constraint from the judging note is not full protect
 - Extended by [[capability-dependent-judge-leniency-calls-for-calibrated-multi-judge-ensembles|Capability-dependent judge leniency calls for calibrated multi-judge ensembles]]: A builds on B by adding the capability-leniency channel and calibrated ensemble remedy beyond B's label-driven bias account.
 - Extended by [[ground-truth-free-control-tasks-expose-judge-bias-that-blind-evaluation-hides|Ground-truth-free control tasks expose judge bias that blind evaluation hides]]: Note A builds on Note B's label-driven bias claim by adding a concrete battery of ground-truth-free control tasks to expose and correct it.
 - Extended by [[statistical-calibration-corrects-error-rate-bias-but-not-authorship-bias|Statistical calibration corrects error-rate bias but not authorship bias]]: Note A builds on Note B's authorship-label mechanism and adds the orthogonal error-rate/calibration channel.
+
+## Entities mentioned
+
+- [[Entities/Concept/authorship-signal|authorship signal]] (Concept)
+- [[Entities/Concept/blind-evaluation|Blind evaluation]] (Concept)
+- [[Entities/Concept/judge-call|judge call]] (Concept)
+- [[Entities/Concept/llm-judge-bias|llm judge bias]] (Concept)
+- [[Entities/Concept/matched-quality|matched quality]] (Concept)
+- [[Entities/Concept/output-quality|output quality]] (Concept)
+- [[Entities/Concept/q-a-call|q&a call]] (Concept)
+- [[Entities/Concept/scoring-prompt|scoring prompt]] (Concept)
+- [[Entities/Concept/self--and-other-labels|self- and other-labels]] (Concept)
+- [[Entities/Method/independent-judge|independent judge]] (Method)
+- [[Entities/Method/sentence-level-judgments|sentence-level judgments]] (Method)

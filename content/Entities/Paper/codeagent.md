@@ -5,12 +5,13 @@ title: "CodeAgent"
 CodeAgent is an LLM-based agent framework for real-world repository-level code generation.
 
 **Type:** Paper  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/agents-degrade-on-repo-tasks-and-may-falsely-report-success|Agents degrade on repo tasks and may falsely report success]] — "The CodeAgent source reports that nine leading LLMs show declining performance"
 - [[Source Notes/notes-on-codeagent-enhancing-code-generation-with-tool-integrated-agent-systems-for-real|Notes on: CodeAgent: Enhancing Code Generation with Tool-Integrated Agent Systems for Real-World Repo-level Coding Challenges]] — "The source introduces CodeAgent, an LLM-based agent framework for real-world repository-level code generation"
+- [[Evergreen Notes/simple-benchmark-scores-overstate-real-world-agent-reliability|Simple benchmark scores overstate real-world agent reliability]] — "In "CodeAgent: Enhancing Code Generation with Tool-Integrated Agent Systems for Real-World Repo-level Coding Challenges," nine leading LLMs show declining performance"
 
 ## Relations
 

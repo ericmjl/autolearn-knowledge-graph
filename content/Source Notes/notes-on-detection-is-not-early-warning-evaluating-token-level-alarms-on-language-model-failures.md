@@ -25,3 +25,18 @@ This paper asks how a monitor that reads the model during generation should be e
 - **Low-rank adapters more than double warning coverage but barely raise the early-warning rate.** Adaptation more than doubles warning coverage and raises post-onset coverage on every model, but barely raises the early-warning rate, because the rate counts a response once at its first alarm. Most of the added flags fall long before the onset.
 - **No untrained baseline warns much more often than random alarms.** Text repetition rules, entropy, and confidence baselines detect the loop but cannot warn of it; on every model the probes have the highest early-warning rate and the earliest median first alarm, and on APERTUS and LLAMA they are the only scorers with an early-warning rate above one half.
 - **On held-out sources, frozen probes degrade; adapted probes degrade less.** On the sources held out entirely from training, the frozen probes of LLAMA and MISTRAL drop to early-warning rates of 0.20 and 0.12 and their median first alarm comes after the onset, while the adapted probes degrade less and warn before almost all of the 24 degenerate held-out responses of APERTUS.
+
+## Entities mentioned
+
+- [[Entities/Concept/degeneration|degeneration]] (Concept)
+- [[Entities/Concept/onset|onset]] (Concept)
+- [[Entities/Concept/warning-tier|warning tier]] (Concept)
+- [[Entities/Method/frozen-linear-probes|frozen linear probes]] (Method)
+- [[Entities/Method/low-rank-adapters|low-rank adapters]] (Method)
+- [[Entities/Method/prewarn|PREWARN]] (Method)
+- [[Entities/Tool/apertus|Apertus]] (Tool)
+- [[Entities/Tool/llama|Llama]] (Tool)
+- [[Entities/Tool/mistral|Mistral]] (Tool)
+- [[Entities/Metric/auroc|AUROC]] (Metric)
+- [[Entities/Metric/early-warning-rate|early-warning rate]] (Metric)
+- [[Entities/Metric/kendall-s-tau|Kendall's tau]] (Metric)

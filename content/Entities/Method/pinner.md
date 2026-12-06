@@ -2,6 +2,8 @@
 title: "pinner"
 ---
 
+The pinner is a runtime control that addresses rug-pull, changes after approval.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

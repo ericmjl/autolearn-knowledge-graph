@@ -5,7 +5,7 @@ title: "HotpotQA"
 HotpotQA is a multi-hop question-answering dataset used to evaluate retrieval, verification, and reasoning systems.
 
 **Type:** Dataset  
-**Mentioned in:** 12 notes
+**Mentioned in:** 13 notes
 
 ## Notes that mention it
 
@@ -21,6 +21,7 @@ HotpotQA is a multi-hop question-answering dataset used to evaluate retrieval, v
 - [[Source Notes/notes-on-question-decomposition-for-retrieval-augmented-generation|Notes on: Question Decomposition for Retrieval-Augmented Generation]] — "On MultiHop-RAG and HotpotQA"
 - [[Source Notes/notes-on-react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2023|Notes on: ReAct: Synergizing Reasoning and Acting in Language Models (Yao et al., ICLR 2023)]] — "On HotpotQA and Fever, interacting with a simple Wikipedia API helps overcome hallucination and error propagation prevalent in chain-of-thought reasoning."
 - [[Source Notes/notes-on-tasr-training-free-adaptive-stopping-for-iterative-retrieval|Notes on: TASR: Training-Free Adaptive Stopping for Iterative Retrieval]] — "normalized by the standard HotpotQA scoring procedure"
+- [[Evergreen Notes/sft-on-synthetic-multi-turn-trajectories-lifts-small-verifiers-past-large-outcome-reward|SFT on synthetic multi-turn trajectories lifts small verifiers past large outcome reward models]] — "HotpotQA multi-hop QA (retrieval-grounded)"
 
 ## Relations
 

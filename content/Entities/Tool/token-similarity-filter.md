@@ -5,11 +5,12 @@ title: "token-similarity filter"
 A token-similarity filter is a detector that feeds a separate LLM judge, with the BERT stochastic checker for recall.
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/local-calibration-not-headline-accuracy-gates-sentence-level-grounding-judges|Local calibration, not headline accuracy, gates sentence-level grounding judges]] — "a token-similarity filter feeding a separate LLM judge"
+- [[Evergreen Notes/sentence-level-judgments-detect-when-grounded-agents-misread-context|Sentence-level judgments detect when grounded agents misread context]] — "a token-similarity filter to drop the most evident hallucinations, then the LLM prompt-based detector to catch the harder ones"
 
 ## Relations
 

@@ -258,6 +258,13 @@
   "publication": "OrcaRouter",
   "date": "2026-08-10"
  },
+ "autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents": {
+  "title": "AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents",
+  "url": "https://autocompact.github.io/",
+  "authors": "Equal Contribution Contact Xuanzhang",
+  "publication": "autocompact.github.io",
+  "date": "2026-07-30"
+ },
  "autorefine-auto-calibrating-code-judges-from-workflow-outcomesthanks-these-authors": {
   "title": "AutoRefine: Auto-Calibrating Code Judges from Workflow OutcomesThanks: *These authors contributed equally to this work",
   "url": "https://arxiv.org/html/2611.09291v1",

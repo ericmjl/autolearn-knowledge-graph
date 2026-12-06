@@ -36,3 +36,17 @@ Practical rule: treat the wiki as a bounded-scale tool with a hard token ceiling
 ## Referenced by
 
 - Extended by [[retrieval-quality-not-token-count-alone-sets-the-wiki-ceiling|Retrieval quality, not token count alone, sets the wiki ceiling]]: Note A builds on Note B's hard 50,000-100,000-token crossover and adds a new mechanism/scope: the ceiling depends on the fused retrieval stack and exact-entity task success, not token count alone.
+
+## Entities mentioned
+
+- [[Entities/Concept/catalog|catalog]] (Concept)
+- [[Entities/Concept/compiled-wiki|Compiled wiki]] (Concept)
+- [[Entities/Concept/compiled-interlinked-wiki|compiled, interlinked wiki]] (Concept)
+- [[Entities/Concept/per-query-rag|per-query RAG]] (Concept)
+- [[Entities/Concept/per-query-retrieval|per-query retrieval]] (Concept)
+- [[Entities/Concept/rbac|RBAC]] (Concept)
+- [[Entities/Method/naive-full-document-loading|naive full-document loading]] (Method)
+- [[Entities/Method/three-folder-wiki|three-folder wiki]] (Method)
+- [[Entities/Tool/api|API]] (Tool)
+- [[Entities/Tool/mcp|MCP]] (Tool)
+- [[Entities/Metric/token-usage|token usage]] (Metric)

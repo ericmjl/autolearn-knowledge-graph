@@ -5,7 +5,7 @@ title: "Anthropic"
 Anthropic is an organization that publishes guidance and studies on agentic systems, covering compaction, tool design, and AI assistance.
 
 **Type:** Organization  
-**Mentioned in:** 43 notes
+**Mentioned in:** 45 notes
 
 ## Notes that mention it
 
@@ -52,6 +52,8 @@ Anthropic is an organization that publishes guidance and studies on agentic syst
 - [[Evergreen Notes/probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix|Probe recall collapses under sequence-length drift; aggregation architecture is the fix]] — "about 5.5% of traffic at Anthropic"
 - [[Evergreen Notes/provider-patches-close-the-replay-path-but-leave-old-transcripts-behind|Provider patches close the replay path but leave old transcripts behind]] — "all three providers (Anthropic, OpenAI, Google) shipped mitigations before publication"
 - [[Evergreen Notes/real-time-monitors-read-chains-of-thought-and-that-bet-is-the-weak-link|Real-time monitors read chains of thought, and that bet is the weak link]] — "with 17 of the 19 from a single Anthropic agent"
+- [[Evergreen Notes/shared-key-reasoning-blocks-turn-weak-siblings-into-decryption-oracles|Shared-key reasoning blocks turn weak siblings into decryption oracles]] — "Anthropic, OpenAI, and Google encrypt the full chain of thought returned to clients in AEAD blobs"
+- [[Evergreen Notes/simple-composable-patterns-beat-complex-frameworks|Simple composable patterns beat complex frameworks]] — "Anthropic's "Building effective agents" argues that the most successful implementations used simple, composable patterns rather than complex frameworks or specialized libraries"
 
 ## Relations
 
@@ -61,6 +63,7 @@ Anthropic is an organization that publishes guidance and studies on agentic syst
 - measured by [[Entities/Metric/false-refusal-rate|False-refusal rate]] — "Anthropic's production system holds a 0.05% false-refusal rate (about 1 in 2,000 legitimate requests) after 1,736 cumulative hours of red-teaming across ~198,000 attempts." ([[Source Notes/notes-on-probes-in-production|Notes on: Probes in Production]])
 - proposed [[Entities/Paper/anthropic-s-eval-guide|Anthropic's eval guide]] — "The new source note (Anthropic's eval guide) supplies the two-role structure directly" ([[Evergreen Notes/capability-evals-climb-regression-suites-hold-the-line|Capability evals climb; regression suites hold the line]])
 - proposed [[Entities/Paper/building-effective-agents|Building effective agents]] — "Anthropic's "Building effective agents" supplies the call-separation principle" ([[Evergreen Notes/layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]])
+- proposed [[Entities/Paper/building-effective-agents|Building effective agents]] — "Anthropic's "Building effective agents" argues that the most successful implementations used simple, composable patterns rather than complex frameworks or specialized libraries" ([[Evergreen Notes/simple-composable-patterns-beat-complex-frameworks|Simple composable patterns beat complex frameworks]])
 - proposed [[Entities/Method/diverse-canonical-examples|Diverse canonical examples]] — "Anthropic recommends curating diverse, canonical examples instead, because examples are the pictures worth a thousand words." ([[Source Notes/notes-on-effective-context-engineering-for-ai-agents|Notes on: Effective context engineering for AI agents]])
 - proposed [[Entities/Method/long-running-harness|long-running harness]] — "Anthropic's long-running harness makes the boundary precise" ([[Evergreen Notes/in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions|In-window tails keep precision; artifacts carry the commitment across sessions]])
 - proposed [[Entities/Paper/october-2026-report|October 2026 report]] — "Anthropic's October 2026 report groups its unintended-action cases by the task, not the model" ([[Evergreen Notes/ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say|Ambiguous or impossible eval tasks invite persistence workarounds, so the spec must say what is out of bounds]])

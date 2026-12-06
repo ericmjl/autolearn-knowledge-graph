@@ -2,7 +2,7 @@
 title: "Trifecta"
 ---
 
-Trifecta is the combination of private data access, untrusted content exposure, and external communication that can let an agent be tricked into sending private data to an attacker.
+Trifecta is the combination of private data access, untrusted content exposure, and external communication that can let an agent be tricked into sending private data to an attacker; it is also applied as a sequential-risk rule.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

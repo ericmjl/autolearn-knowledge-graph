@@ -5,7 +5,8 @@ title: "lethal trifecta"
 The lethal trifecta is the combination of private-data access, untrusted content, and external communication that lets an agent be manipulated into leaking private data.
 
 **Type:** Concept  
-**Mentioned in:** 5 notes
+**Also called:** lethal-trifecta  
+**Mentioned in:** 6 notes
 
 ## Notes that mention it
 
@@ -14,6 +15,7 @@ The lethal trifecta is the combination of private-data access, untrusted content
 - [[Source Notes/notes-on-securing-the-model-context-protocol-mcp-risks-controls-and-governance|Notes on: Securing the Model Context Protocol (MCP): Risks, Controls, and Governance]] — "The lethal trifecta makes agents bridging conduits for exfiltration."
 - [[Evergreen Notes/per-call-authorization-leaves-sequential-structuring-attacks-open|Per-call authorization leaves sequential structuring attacks open]] — "yet OAP v1.0 evaluates each tool call independently, so a chain of small transfers each below the per-transaction limit can still exceed an aggregate ceiling: the sampled evergreen's trajectory evaluator treats the lethal trifecta as a sequential-risk rule, while the new source shows the per-call engine cannot see it."
 - [[Evergreen Notes/prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication|Prompt injection defeats prompt defenses; separate data, content, and communication]] — "The lethal trifecta for AI agents (Simon Willison)"
+- [[Evergreen Notes/safety-classifiers-fail-unattended-agents-need-a-real-sandbox|Safety classifiers fail; unattended agents need a real sandbox]] — "According to the lethal-trifecta source, architectural separation of private data, untrusted content, and external communication is needed"
 
 ## Relations
 

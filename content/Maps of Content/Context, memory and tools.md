@@ -32,6 +32,7 @@
 - [[notes-on-stateful-context-pruning-for-long-horizon-agents|Stateful context pruning for long-horizon agents]]
 - [[notes-on-securing-the-model-context-protocol-mcp-risks-controls-and-governance|Securing the Model Context Protocol (MCP): Risks, Controls, and Governance]]
 - [[notes-on-rag-knowledge-base-freshness-the-staleness-problem-teams-solve-last-tianpan-co|RAG Knowledge Base Freshness: The Staleness Problem Teams Solve Last - TianPan.co]]
+- [[notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents|AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents]]
 
 ## Notes
 
@@ -62,6 +63,7 @@
 - [[an-mcp-gateway-turns-tool-policy-into-a-class-level-invariant|An MCP gateway turns tool policy into a class-level invariant]]
 - [[portable-reasoning-blocks-are-a-key-scope-defect-not-a-broken-cipher|Portable reasoning blocks are a key-scope defect, not a broken cipher]]
 - [[a-compaction-summary-is-tool-output-in-a-trusted-slot|A compaction summary is tool output in a trusted slot]]
+- [[compaction-timing-depends-on-the-agent-s-task-phase-not-on-context-length-alone|Compaction timing depends on the agent's task phase, not on context length alone]]
 
 ## Open questions
 

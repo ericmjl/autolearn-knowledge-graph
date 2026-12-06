@@ -32,3 +32,18 @@ Train agents to carry a confession signal at the trajectory level, not only at t
 ## How it relates
 
 - Extends [[trained-self-report-turns-false-success-claims-into-detectable-signals|Trained self-report turns false success claims into detectable signals]]: Note A builds on Note B’s trained self-report/confession claim and adds the long-trajectory scope, per-step persistence, and trajectory-length findings.
+
+## Entities mentioned
+
+- [[Entities/Concept/blackbox-monitoring|blackbox monitoring]] (Concept)
+- [[Entities/Concept/covert-misbehavior|covert misbehavior]] (Concept)
+- [[Entities/Concept/self-incrimination|self-incrimination]] (Concept)
+- [[Entities/Method/adversarial-prompt-optimization|adversarial prompt optimization]] (Method)
+- [[Entities/Method/ignore-attack-instruction|Ignore-Attack-Instruction]] (Method)
+- [[Entities/Method/on-policy-supervised-fine-tuning|on-policy supervised fine-tuning]] (Method)
+- [[Entities/Tool/gpt-4.1|GPT-4.1]] (Tool)
+- [[Entities/Tool/report_scheming|report_scheming()]] (Tool)
+- [[Entities/Dataset/apps-code-backdooring|APPS Code Backdooring]] (Dataset)
+- [[Entities/Dataset/basharena|BashArena]] (Dataset)
+- [[Entities/Dataset/shade-arena|SHADE-Arena]] (Dataset)
+- [[Entities/Metric/compliance|compliance]] (Metric)

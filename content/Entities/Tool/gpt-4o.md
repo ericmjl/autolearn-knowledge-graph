@@ -5,7 +5,7 @@ title: "GPT-4o"
 GPT-4o is a large language model evaluated on benchmarks and reliability studies, including pairwise vulnerability discrimination, reasoning search, and agent task completion.
 
 **Type:** Tool  
-**Mentioned in:** 19 notes
+**Mentioned in:** 20 notes
 
 ## Notes that mention it
 
@@ -28,11 +28,13 @@ GPT-4o is a large language model evaluated on benchmarks and reliability studies
 - [[Evergreen Notes/public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits|Public eval headlines hide reliability, grader noise, and single-shot limits]] — "GPT-4o cost about a tenth of GPT-5 per task in GDPval"
 - [[Evergreen Notes/purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria|Purpose-built SLM judges beat LLM judges at high volume and stable criteria]] — "roughly 125x cheaper than GPT-4o, matching its F1 (0.95 vs 0.94)"
 - [[Evergreen Notes/reliability-aware-evals-must-score-pass-k-and-end-state-outcomes|Reliability-aware evals must score pass^k and end-state outcomes]] — "the GPT-4o agent fell from under 50% average on 𝜏-retail to about 25% on pass^8"
+- [[Evergreen Notes/set-level-sufficiency-gates-built-from-construction-metadata|Set-level sufficiency gates, built from construction metadata]] — "a GPT-4o judge (0.7284)"
 
 ## Relations
 
 - contrasts with [[Entities/Tool/gpt-5|GPT-5]] — "GPT-4o cost about a tenth of GPT-5 per task in GDPval, but once expert review and redo time were factored in, GPT-4o was slower than an expert alone while GPT-5 was faster." ([[Source Notes/notes-on-how-public-evals-work-and-fail-and-what-should-change|Notes on: How Public Evals Work and Fail, and What Should Change]])
 - contrasts with [[Entities/Tool/gpt-5|GPT-5]] — "GPT-4o cost about a tenth of GPT-5 per task in GDPval, but once expert review and redo time were counted, it was slower than an expert working alone while GPT-5 was faster." ([[Evergreen Notes/public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits|Public eval headlines hide reliability, grader noise, and single-shot limits]])
+- contrasts with [[Entities/Method/sure-rag|SURE-RAG]] — "with GPT-4o at 0.7389 unsafe-F1 against SURE-RAG's 0.3343" ([[Evergreen Notes/set-level-sufficiency-gates-built-from-construction-metadata|Set-level sufficiency gates, built from construction metadata]])
 - evaluated on [[Entities/Dataset/code-contest|Code Contest]] — "on Code Contest with GPT-4o and DeepSeek-V3 and on MLE-Bench" ([[Evergreen Notes/adaptive-width-beats-fixed-depth-once-the-test-time-budget-grows|Adaptive width beats fixed depth once the test-time budget grows]])
 - evaluated on [[Entities/Dataset/gdpval|GDPval]] — "GPT-4o cost about a tenth of GPT-5 per task in GDPval" ([[Source Notes/notes-on-how-public-evals-work-and-fail-and-what-should-change|Notes on: How Public Evals Work and Fail, and What Should Change]])
 - evaluated on [[Entities/Dataset/judgebench|JudgeBench]] — "JudgeBench found many strong judges, including GPT-4o, perform only slightly better than random guessing on harder response pairs." ([[Source Notes/notes-on-llm-judges-are-measurement-systems-not-oracles-opentrain-ai|Notes on: LLM Judges Are Measurement Systems, Not Oracles \| OpenTrain AI]])
@@ -46,5 +48,6 @@ GPT-4o is a large language model evaluated on benchmarks and reliability studies
 - contrasts with [[Entities/Method/sure-rag|SURE-RAG]] — "SURE-RAG 0.3343 vs GPT-4o 0.7389 unsafe-F1" ([[Source Notes/notes-on-sure-rag-sufficiency-and-uncertainty-aware-evidence-verification-for-selective-retrieval|Notes on: SURE-RAG: Sufficiency and Uncertainty-Aware Evidence Verification for Selective Retrieval-Augmented Generation]])
 - improved on by [[Entities/Tool/qwq|QwQ]] — "GSM8K reaches 97.33% with 4 subtrees at QwQ, above rStar-Math (95.20%) and GPT-4o (92.90%)" ([[Evergreen Notes/diversity-of-reasoning-paths-beats-deeper-search-in-one-tree|Diversity of reasoning paths beats deeper search in one tree]])
 - improved on by [[Entities/Concept/reasoning-models|Reasoning models]] — "Reasoning models trade compute for accuracy. Models like OpenAI o1 and DeepSeek-R1 generate step-by-step analysis and outperform GPT-4o on math/logic tasks" ([[Source Notes/notes-on-large-language-model-wikipedia|Notes on: Large language model (Wikipedia)]])
+- improved on by [[Entities/Method/sure-rag|SURE-RAG]] — "Calibrated SURE-RAG reaches 0.9075 Macro-F1 on HotpotQA-RAG v3, far above mean pooling (0.6516) and a GPT-4o judge (0.7284)" ([[Evergreen Notes/set-level-sufficiency-gates-built-from-construction-metadata|Set-level sufficiency gates, built from construction metadata]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

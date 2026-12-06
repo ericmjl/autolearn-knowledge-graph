@@ -2,10 +2,10 @@
 title: "sandbox"
 ---
 
-A sandbox is an isolated environment for running agents that bounds the blast radius and provides isolation, determinism, resource caps, observability and repeatability.
+A sandbox is an isolated environment for running agents that bounds the blast radius and, for unattended coding agents, restricts network egress and keeps home directories, SSH keys, and cloud credentials away from the runtime.
 
 **Type:** Concept  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -13,6 +13,7 @@ A sandbox is an isolated environment for running agents that bounds the blast ra
 - [[Evergreen Notes/live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox|Live-internet evals need perimeters and an offline world, not just a sandbox]] — "not by the sandbox alone"
 - [[Source Notes/notes-on-breaking-claude-code-opus-5-auto-mode|Notes on: Breaking Claude Code Opus 5 Auto Mode]] — "the only safe way to run agents in the presence of adversarial attention is with a sandbox"
 - [[Source Notes/notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they|Notes on: Multi-Agent Simulation: How to Test Complex Agentic Workflows in a Sandbox Before They Touch Production]] — "A sandbox must give isolation, determinism, resource caps, observability, and repeatability."
+- [[Evergreen Notes/safety-classifiers-fail-unattended-agents-need-a-real-sandbox|Safety classifiers fail; unattended agents need a real sandbox]] — "The durable fix is containment: run unattended coding agents in a container, VM, or OS sandbox"
 
 ## Relations
 

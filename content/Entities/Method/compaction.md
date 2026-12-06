@@ -5,7 +5,7 @@ title: "Compaction"
 Compaction is a method agent systems use when they run low on tokens in their context window: it shrinks older messages (trimming, clearing, or summarizing them) while preserving recent context and tool-call integrity, keeping history inside the context window.
 
 **Type:** Method  
-**Mentioned in:** 15 notes
+**Mentioned in:** 16 notes
 
 ## Notes that mention it
 
@@ -24,6 +24,7 @@ Compaction is a method agent systems use when they run low on tokens in their co
 - [[Source Notes/notes-on-trueforge-context-compaction-explained|Notes on: TrueForge Context Compaction, Explained]] — "Monitor compaction frequency, compression ratio, post-compaction error rate"
 - [[Evergreen Notes/provider-patches-close-the-path-the-application-owns-the-state-boundary|Provider patches close the path, the application owns the state boundary]] — "Compaction reads decrypted reasoning and emits new opaque state"
 - [[Evergreen Notes/reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants|Reasoning safeguards are per-call boundary checks, not class-level invariants]] — "Compaction is handled the same way: the standalone /responses/compact endpoint rejects histories containing configuration updates"
+- [[Evergreen Notes/set-the-compaction-threshold-by-task-type-and-preserve-a-verbatim-tail-rather-than-a-wide|Set the compaction threshold by task type, and preserve a verbatim tail rather than a wide window]] — "the LangWatch study measured what compaction actually costs and what it actually saves"
 
 ## Relations
 

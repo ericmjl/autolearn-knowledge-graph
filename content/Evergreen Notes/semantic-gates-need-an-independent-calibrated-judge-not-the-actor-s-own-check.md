@@ -36,3 +36,17 @@ Run the deterministic gates first, then the judge, then review: start with check
 ## Referenced by
 
 - Extended by [[an-llm-judge-advises-while-deterministic-checks-decide|An LLM judge advises while deterministic checks decide]]: A builds on B's independent-judge claim by adding ordered authority, deterministic-check precedence, canary/holdout metering, and the point that calibration alone is not the fix.
+
+## Entities mentioned
+
+- [[Entities/Concept/abstain-state|Abstain state]] (Concept)
+- [[Entities/Concept/calibration|calibration]] (Concept)
+- [[Entities/Concept/judge|judge]] (Concept)
+- [[Entities/Concept/second-model|Second model]] (Concept)
+- [[Entities/Concept/semantic-gates|Semantic gates]] (Concept)
+- [[Entities/Concept/semantic-half|Semantic half]] (Concept)
+- [[Entities/Concept/three-part-shape|Three-part shape]] (Concept)
+- [[Entities/Method/deterministic-gates|deterministic gates]] (Method)
+- [[Entities/Dataset/versioned-human-labeled-set|Versioned human-labeled set]] (Dataset)
+- [[Entities/Metric/false-accepts|False accepts]] (Metric)
+- [[Entities/Metric/false-rejects|False rejects]] (Metric)

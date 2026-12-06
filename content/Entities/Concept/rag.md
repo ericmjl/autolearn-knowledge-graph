@@ -5,7 +5,8 @@ title: "RAG"
 RAG (retrieval-augmented generation) is a concept in which external documents are retrieved and re-incorporated on every question, re-deriving knowledge from scratch each time.
 
 **Type:** Concept  
-**Mentioned in:** 22 notes
+**Also called:** RAG pipeline  
+**Mentioned in:** 23 notes
 
 ## Notes that mention it
 
@@ -31,6 +32,7 @@ RAG (retrieval-augmented generation) is a concept in which external documents ar
 - [[Evergreen Notes/past-the-synthesis-horizon-wikis-need-corpus-stratification-not-a-bigger-index|Past the Synthesis Horizon, wikis need corpus stratification, not a bigger index]] — "a compiled wiki beats per-query RAG at moderate scale"
 - [[Evergreen Notes/per-agent-calibration-not-static-thresholds-tunes-guardrails-in-production|Per-agent calibration, not static thresholds, tunes guardrails in production]] — "even full-traffic evaluation misses the 5-10% factual inconsistency that inheres in RAG and prompt-engineered systems"
 - [[Evergreen Notes/rag-grounds-generation-but-does-not-eliminate-factual-errors|RAG grounds generation but does not eliminate factual errors]] — "RAG grounds LLM responses in external documents and improves factuality"
+- [[Evergreen Notes/sentence-level-judgments-detect-when-grounded-agents-misread-context|Sentence-level judgments detect when grounded agents misread context]] — "the RAG pipeline stores the context, question, and answer for each query"
 
 ## Relations
 

@@ -36,3 +36,12 @@ Start with one bounded agent that touches a system of record, replace standing k
 ## Referenced by
 
 - Extended by [[reusable-allow-rules-widen-authority-beyond-the-approved-task|Reusable allow-rules widen authority beyond the approved task]]: A builds on B’s task-scoped credential/harness-enforcement framing and adds the reusable allow-rule failure mode and new controls.
+
+## Entities mentioned
+
+- [[Entities/Concept/trust-ratchet|Trust Ratchet]] (Concept)
+- [[Entities/Method/oauth|OAuth]] (Method)
+- [[Entities/Tool/agent-activity-log|Agent Activity Log]] (Tool)
+- [[Entities/Tool/agent-identity-broker|Agent Identity Broker]] (Tool)
+- [[Entities/Tool/mcp|MCP]] (Tool)
+- [[Entities/Organization/cloudflare|Cloudflare]] (Organization)

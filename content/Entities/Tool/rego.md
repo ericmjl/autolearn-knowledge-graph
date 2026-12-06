@@ -2,6 +2,8 @@
 title: "Rego"
 ---
 
+Rego is a tool used to write policies that check every proposed call against structured annotations and call history before it runs.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

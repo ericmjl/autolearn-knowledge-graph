@@ -5,11 +5,12 @@ title: "property-based tests"
 Property-based tests are a kind of agent test used to check what must never happen.
 
 **Type:** Method  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-agentic-verification|Notes on: Agentic Verification]] — "property-based tests for what must never happen"
+- [[Evergreen Notes/self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models|Self-verifying agents need fast, oracle-backed loops, not just stronger models]] — "property-based tests for what must never happen (fast-check for JS/TS, Hypothesis for Python, proptest for Rust)"
 
 ## Relations
 

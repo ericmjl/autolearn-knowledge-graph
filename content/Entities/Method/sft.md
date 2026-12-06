@@ -5,13 +5,14 @@ title: "SFT"
 SFT is a training stage used as a baseline or initialization before RL or DPO refinement; training with SFT then RL fixes search behavior.
 
 **Type:** Method  
-**Mentioned in:** 3 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/independent-verification-beats-shared-visibility-for-agent-quality|Independent verification beats shared visibility for agent quality]] — "training with SFT then RL fixes the search behavior without the verdict collapsing"
 - [[Source Notes/notes-on-from-delegation-to-coordination-learning-efficient-multi-agent-deep-research|Notes on: From Delegation to Coordination: Learning Efficient Multi-Agent Deep Research]] — "Main-only and shared-credit RL both regress below SFT."
 - [[Source Notes/notes-on-introspection-adapters-training-llms-to-report-their-learned-behaviors|Notes on: Introspection Adapters: Training LLMs to Report Their Learned Behaviors]] — "using SFT followed by a DPO refinement stage"
+- [[Evergreen Notes/sft-on-synthetic-multi-turn-trajectories-lifts-small-verifiers-past-large-outcome-reward|SFT on synthetic multi-turn trajectories lifts small verifiers past large outcome reward models]] — "15K synthetic SFT samples and 50K RL rollouts"
 
 ## Relations
 

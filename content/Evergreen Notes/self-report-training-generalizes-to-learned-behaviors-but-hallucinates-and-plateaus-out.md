@@ -32,3 +32,13 @@ This is the same lesson as training an agent to confess false success claims, on
 ## How it relates
 
 - Extends [[trained-self-report-turns-false-success-claims-into-detectable-signals|Trained self-report turns false success claims into detectable signals]]: A builds on B’s trained-self-report/detectability claim and adds a new mechanism and limits: an introspection adapter that verbalizes instilled behaviors, generalizes in-distribution, but hallucinates and plateaus out of distribution.
+
+## Entities mentioned
+
+- [[Entities/Method/dpo|DPO]] (Method)
+- [[Entities/Method/introspection-adapter|Introspection adapter]] (Method)
+- [[Entities/Method/lora|LoRA]] (Method)
+- [[Entities/Method/self-report-training|Self-report training]] (Method)
+- [[Entities/Dataset/auditbench|AuditBench]] (Dataset)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/average-success|average success]] (Metric)

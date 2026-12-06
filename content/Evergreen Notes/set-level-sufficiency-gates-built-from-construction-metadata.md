@@ -34,3 +34,12 @@ The synthesis with the passage-level gates literature: relevance still answers a
 ## Referenced by
 
 - Extended by [[decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag|Decomposition-conditioned verification repairs chunk-level gating in multi-hop RAG]]: A builds on B's set-level sufficiency gates and adds a hop-level decomposition/verification mechanism for natural text.
+
+## Entities mentioned
+
+- [[Entities/Method/sure-rag|SURE-RAG]] (Method)
+- [[Entities/Tool/gpt-4o|GPT-4o]] (Tool)
+- [[Entities/Dataset/halubench|HaluBench]] (Dataset)
+- [[Entities/Dataset/hotpotqa-rag-v3|HotpotQA-RAG v3]] (Dataset)
+- [[Entities/Metric/macro-f1|macro-F1]] (Metric)
+- [[Entities/Metric/unsafe-f1|unsafe-F1]] (Metric)

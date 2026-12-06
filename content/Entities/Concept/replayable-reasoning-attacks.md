@@ -3,10 +3,11 @@ title: "replayable reasoning attacks"
 ---
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
+- [[Evergreen Notes/server-side-binding-controls-close-replayable-encrypted-reasoning|Binding and fingerprinting together close replayable reasoning attacks]] — "Binding and fingerprinting together close replayable reasoning attacks"
 - [[Evergreen Notes/leak-detection-must-live-at-the-decoder-and-gateway-not-the-conversation|Leak detection must live at the decoder and gateway, not the conversation]] — "binding and fingerprinting close replayable reasoning attacks by tying each block to the conversation that produced it and by scanning assistant messages and tool-call arguments"
 
 ## Relations

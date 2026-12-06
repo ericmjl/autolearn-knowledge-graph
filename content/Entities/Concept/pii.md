@@ -5,11 +5,12 @@ title: "PII"
 PII is personal data that evaluators are tuned to catch when it leaks.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to|Notes on: Introducing the Evaluation Engine: Build High-Accuracy Evaluators and Guardrails Fitted to Your Agents \| Splunk]] — "On PII, the tuned evaluator caught more than any tested model."
+- [[Evergreen Notes/shared-key-reasoning-blocks-turn-weak-siblings-into-decryption-oracles|Shared-key reasoning blocks turn weak siblings into decryption oracles]] — "the team recovered 367 pieces of PII, including 30 personal email addresses"
 
 ## Relations
 

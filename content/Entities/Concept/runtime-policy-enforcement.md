@@ -2,6 +2,8 @@
 title: "Runtime policy enforcement"
 ---
 
+Runtime policy enforcement moves prompt-injection defenses out of the prompt and into the orchestration layer, where they can be pinned, tested, and enforced.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

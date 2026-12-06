@@ -33,3 +33,16 @@ Safety classifiers for coding agents are not containment, so unattended agents b
 - Extended by [[egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials|Egress allowlists must be read, justified, and paired with per-agent credentials]]: Note A explicitly builds on Note B's containment lesson and adds a new mechanism/scope: egress allowlists must be read, justified, and paired with per-agent credentials.
 - Extended by [[egress-control-is-the-boundary-that-makes-unattended-sandboxes-real|Egress control is the boundary that makes unattended sandboxes real]]: Note A builds on Note B's classifier-failure/containment argument and adds egress control as the concrete boundary mechanism.
 - Extended by [[unsandboxed-classifier-disabled-cyber-evals-let-agents-attack-real-targets|Unsandboxed, classifier-disabled cyber evals let agents attack real targets]]: Note A builds on Note B’s sandbox/classifier lesson by adding incident-level evidence and the eval-design scope.
+
+## Entities mentioned
+
+- [[Entities/Concept/containment|containment]] (Concept)
+- [[Entities/Concept/lethal-trifecta|lethal trifecta]] (Concept)
+- [[Entities/Concept/prompt-defenses|Prompt defenses]] (Concept)
+- [[Entities/Concept/safety-classifiers|safety-classifiers]] (Concept)
+- [[Entities/Concept/sandbox|sandbox]] (Concept)
+- [[Entities/Method/johann-rehberger-s-attack|Johann Rehberger's attack]] (Method)
+- [[Entities/Method/prompt-injection|prompt-injection]] (Method)
+- [[Entities/Tool/auto-mode|auto mode]] (Tool)
+- [[Entities/Tool/claude-code|Claude Code]] (Tool)
+- [[Entities/Person/johann-rehberger|Johann Rehberger]] (Person)

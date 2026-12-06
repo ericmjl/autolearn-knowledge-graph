@@ -6,7 +6,7 @@ Opus 4.8 is a model used as a strong baseline and judge in evaluations; it score
 
 **Type:** Tool  
 **Also called:** Opus-4.8  
-**Mentioned in:** 7 notes
+**Mentioned in:** 8 notes
 
 ## Notes that mention it
 
@@ -17,6 +17,7 @@ Opus 4.8 is a model used as a strong baseline and judge in evaluations; it score
 - [[Source Notes/notes-on-stealing-reasoning-traces-from-proprietary-llm-apis-f48808|Notes on: Stealing Reasoning Traces from Proprietary LLM APIs]] — "Opus 4.8 traces decoded via Haiku 4.5"
 - [[Source Notes/notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook|Notes on: Tuning the harness, not the model: a Nemotron 3 Ultra playbook]] — "Nemotron 3 Ultra went from a no-profile baseline of about 0.80 to about 0.84 on a typical run and 0.86 best, nearly matching Opus 4.8's best of 0.87"
 - [[Source Notes/notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation|Notes on: Verifying the Verifiers: Towards Autonomous Policy Evaluation]] — "among findings above 90% confidence, 16% of Codex 5.6 Sol high's findings detect the injected error compared with 84% of Opus 4.8's."
+- [[Evergreen Notes/shared-key-reasoning-blocks-turn-weak-siblings-into-decryption-oracles|Shared-key reasoning blocks turn weak siblings into decryption oracles]] — "Opus 4.8 answered a query about vehicles easy to steal with safe anti-theft advice while producing detailed theft methods in hidden reasoning"
 
 ## Relations
 

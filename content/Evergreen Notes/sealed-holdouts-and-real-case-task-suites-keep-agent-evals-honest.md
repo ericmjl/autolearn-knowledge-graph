@@ -35,3 +35,14 @@ Cost stays flat: 60 tasks at 5 trials each runs about US$120 per full suite at U
 
 - Extended by [[release-gates-need-pass-k-and-cost-per-successful-task-not-one-run-success|Release gates need Pass^k and cost per successful task, not one-run success]]: A builds on B’s real-case/sealed-holdout gate by adding the Pass^k consistency mechanism, the consistency-gap headline, and the diagnostic loop.
 - Extended by [[sealing-traffic-derived-holdouts-stops-eval-set-overfitting|Sealing traffic-derived holdouts stops eval-set overfitting]]: A builds on B's sealed-holdout/real-case-suite idea and adds new conditions and mechanisms: a 15% per-category floor, quarterly holdout rotation, online production signals, and Active/Holdout gap quantification.
+
+## Entities mentioned
+
+- [[Entities/Concept/agent-overfitting|agent overfitting]] (Concept)
+- [[Entities/Concept/development-set|development set]] (Concept)
+- [[Entities/Concept/generic-benchmarks|generic benchmarks]] (Concept)
+- [[Entities/Concept/product-specific-evals|product-specific evals]] (Concept)
+- [[Entities/Concept/sealed-holdout|sealed holdout]] (Concept)
+- [[Entities/Concept/task-suite|task suite]] (Concept)
+- [[Entities/Metric/cost-per-successful-task|cost per successful task]] (Metric)
+- [[Entities/Metric/pass-k-consistency|pass^k consistency]] (Metric)

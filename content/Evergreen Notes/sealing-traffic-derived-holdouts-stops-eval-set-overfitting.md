@@ -26,3 +26,18 @@ Sealing a 30% holdout of traffic-derived cases stops eval-set overfitting, becau
 ## How it relates
 
 - Extends [[sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest|Sealed holdouts and real-case task suites keep agent evals honest]]: A builds on B's sealed-holdout/real-case-suite idea and adds new conditions and mechanisms: a 15% per-category floor, quarterly holdout rotation, online production signals, and Active/Holdout gap quantification.
+
+## Entities mentioned
+
+- [[Entities/Concept/30-holdout|30% holdout]] (Concept)
+- [[Entities/Concept/active-pool|Active pool]] (Concept)
+- [[Entities/Concept/eval-set-overfitting|eval-set overfitting]] (Concept)
+- [[Entities/Concept/holdout|holdout]] (Concept)
+- [[Entities/Concept/online-production-signals|online production signals]] (Concept)
+- [[Entities/Concept/production-traffic|production traffic]] (Concept)
+- [[Entities/Concept/real-case-suite|real-case suite]] (Concept)
+- [[Entities/Concept/sealed-holdout|sealed holdout]] (Concept)
+- [[Entities/Method/holdout-rotation|Holdout rotation]] (Method)
+- [[Entities/Method/uniform-volume-sampling|uniform volume sampling]] (Method)
+- [[Entities/Method/versioned-suite|versioned suite]] (Method)
+- [[Entities/Metric/segment-deltas|segment deltas]] (Metric)

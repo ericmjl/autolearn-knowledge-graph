@@ -30,3 +30,12 @@ The largest cost driver is where the agent starts, not where it compacts. A fres
 ## How it relates
 
 - Extends [[clearing-compaction-and-memory-divide-context-management-by-failure-mode|Clearing, compaction, and memory divide context management by failure mode]]: A builds on B’s clearing/compaction/memory division by adding a per-task-type threshold, verbatim-tail preservation, and new behavioral/cost evidence.
+
+## Entities mentioned
+
+- [[Entities/Concept/active-context|active context]] (Concept)
+- [[Entities/Concept/cumulative-cost|cumulative cost]] (Concept)
+- [[Entities/Concept/digests|digests]] (Concept)
+- [[Entities/Concept/verbatim-tail|verbatim tail]] (Concept)
+- [[Entities/Method/compaction|Compaction]] (Method)
+- [[Entities/Metric/operator-corrections|operator corrections]] (Metric)

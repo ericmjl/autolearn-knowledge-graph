@@ -2,7 +2,7 @@
 title: "Person entities"
 ---
 
-40 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
+41 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Person/karpathy|Karpathy]] (8)
 - [[Entities/Person/addy-osmani|Addy Osmani]] (5)
@@ -27,6 +27,7 @@ title: "Person entities"
 - [[Entities/Person/huang|Huang]] (1): Huang is a person who, with Vishnoi, develops a mathematical framework for the long-run tradeoff of repeated AI assistance.
 - [[Entities/Person/husain|Husain]] (1): Husain is a person associated with three levels of evaluation, unit tests, model/human eval, and A/B testing, kept as separate calls.
 - [[Entities/Person/jason-lemkin|Jason Lemkin]] (1)
+- [[Entities/Person/johann-rehberger|Johann Rehberger]] (1)
 - [[Entities/Person/john-zhang|John Zhang]] (1)
 - [[Entities/Person/kapoor-and-narayanan|Kapoor and Narayanan]] (1)
 - [[Entities/Person/kou-misaki|Kou Misaki]] (1)

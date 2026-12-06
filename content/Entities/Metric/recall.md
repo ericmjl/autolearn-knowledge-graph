@@ -5,7 +5,7 @@ title: "recall"
 Recall is a metric used to score how much of the relevant cases are caught; it is used for judges, detectors, compaction, localization, and probes, often traded against precision.
 
 **Type:** Metric  
-**Mentioned in:** 9 notes
+**Mentioned in:** 10 notes
 
 ## Notes that mention it
 
@@ -18,11 +18,13 @@ Recall is a metric used to score how much of the relevant cases are caught; it i
 - [[Source Notes/notes-on-introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to|Notes on: Introducing the Evaluation Engine: Build High-Accuracy Evaluators and Guardrails Fitted to Your Agents \| Splunk]] — "Gemini 3.8 Flash recall 0.593"
 - [[Source Notes/notes-on-llm-judge-groundedness-evaluation-calibration-protocol|Notes on: LLM Judge Groundedness Evaluation Calibration Protocol]] — "its paired same-model recall effect was -0.5 percentage points"
 - [[Source Notes/notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation|Notes on: Verifying the Verifiers: Towards Autonomous Policy Evaluation]] — "Detection recall climbed from 12-14% in July 2024 to 99% in July 2026."
+- [[Evergreen Notes/sentence-level-judgments-detect-when-grounded-agents-misread-context|Sentence-level judgments detect when grounded agents misread context]] — "the BERT stochastic checker scored 0.76 accuracy and 0.90 recall at N+1 calls"
 
 ## Relations
 
 - contrasts with [[Entities/Concept/per-error-outcomes|per-error outcomes]] — "Aggregate recall differs by only 0-4 percentage points across two identical runs, yet mid-ranked models flip up to 28% of per-error outcomes" ([[Source Notes/notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation|Notes on: Verifying the Verifiers: Towards Autonomous Policy Evaluation]])
 - contrasts with [[Entities/Concept/confidence|confidence]] — "Confidence is miscalibrated and does not order with recall." ([[Source Notes/notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation|Notes on: Verifying the Verifiers: Towards Autonomous Policy Evaluation]])
+- measures [[Entities/Method/bert-stochastic-checker|BERT stochastic checker]] — "the BERT stochastic checker scored 0.76 accuracy and 0.90 recall at N+1 calls" ([[Evergreen Notes/sentence-level-judgments-detect-when-grounded-agents-misread-context|Sentence-level judgments detect when grounded agents misread context]])
 - measures [[Entities/Tool/codex-5.5|Codex 5.5]] — "Codex 5.5 climbs from 88.5% to 96.5% recall across its effort ladder for 1.9x the cost, Sonnet 4.6 from 72% to 83.5% for 2.6x the cost, and Codex 5.6 Sol from 94.5% to 99% for 2.0x the cost" ([[Source Notes/notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation|Notes on: Verifying the Verifiers: Towards Autonomous Policy Evaluation]])
 - measures [[Entities/Tool/codex-5.6-sol|Codex 5.6 Sol]] — "Codex 5.5 climbs from 88.5% to 96.5% recall across its effort ladder for 1.9x the cost, Sonnet 4.6 from 72% to 83.5% for 2.6x the cost, and Codex 5.6 Sol from 94.5% to 99% for 2.0x the cost" ([[Source Notes/notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation|Notes on: Verifying the Verifiers: Towards Autonomous Policy Evaluation]])
 - measures [[Entities/Method/ensembles|Ensembles]] — "A four-member ensemble reaches 99.3% recall at about $0.07 per paper" ([[Source Notes/notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation|Notes on: Verifying the Verifiers: Towards Autonomous Policy Evaluation]])

@@ -2,6 +2,8 @@
 title: "Prompt-injection defenses"
 ---
 
+Prompt-injection defenses are safeguards against prompt injection; runtime policy enforcement moves them out of the prompt and into the orchestration layer, where they can be pinned, tested, and enforced.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -38,3 +38,12 @@ Treat reasoning blocks and extraction traffic as one threat surface: bind each b
 ## Referenced by
 
 - Extended by [[leak-detection-must-live-at-the-decoder-and-gateway-not-the-conversation|Leak detection must live at the decoder and gateway, not the conversation]]: Note A builds on Note B’s binding/fingerprinting defense and adds a new scope: decoder-side, gateway-level, and public-trace leak surfaces beyond the conversation.
+
+## Entities mentioned
+
+- [[Entities/Concept/conversation-history|conversation history]] (Concept)
+- [[Entities/Concept/encrypted-reasoning-traces|encrypted reasoning traces]] (Concept)
+- [[Entities/Concept/replayable-reasoning-attacks|replayable reasoning attacks]] (Concept)
+- [[Entities/Tool/gpt-6-astra|GPT-6 Astra]] (Tool)
+- [[Entities/Tool/output-classifiers|Output classifiers]] (Tool)
+- [[Entities/Metric/attack-success-rate|attack success rate]] (Metric)

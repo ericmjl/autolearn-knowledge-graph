@@ -27,3 +27,13 @@ Pair a trained small verifier with the checker-outside-the-shared-record discipl
 ## What this builds on
 
 - [[independent-verification-beats-shared-visibility-for-agent-quality|Independent verification beats shared visibility for agent quality]]
+
+## Entities mentioned
+
+- [[Entities/Method/sft|SFT]] (Method)
+- [[Entities/Tool/qwen3-4b|Qwen3-4B]] (Tool)
+- [[Entities/Dataset/gaokao2023|Gaokao2023]] (Dataset)
+- [[Entities/Dataset/hotpotqa|HotpotQA]] (Dataset)
+- [[Entities/Dataset/livecodebench|LiveCodeBench]] (Dataset)
+- [[Entities/Dataset/math500|MATH500]] (Dataset)
+- [[Entities/Paper/agentv-rl|AgentV-RL]] (Paper)

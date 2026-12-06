@@ -5,7 +5,7 @@ title: "Claude Code"
 Claude Code is a coding agent tool used in agentic engineering workflows; it reads its strictAllowlist from user or managed settings, sends compaction summaries, and can be tricked by prompt injection.
 
 **Type:** Tool  
-**Mentioned in:** 19 notes
+**Mentioned in:** 20 notes
 
 ## Notes that mention it
 
@@ -28,6 +28,7 @@ Claude Code is a coding agent tool used in agentic engineering workflows; it rea
 - [[Source Notes/notes-on-what-your-agent-sandbox-can-reach-by-default-workos|Notes on: What your agent sandbox can reach by default — WorkOS]] — "Claude Code reads hardening only from user or managed settings"
 - [[Source Notes/notes-on-when-the-ai-agent-can-edit-the-evidence-workos|Notes on: When the AI agent can edit the evidence — WorkOS]] — "Claude Code and Antigravity recreated the trace file after deletion."
 - [[Evergreen Notes/reusable-allow-rules-widen-authority-beyond-the-approved-task|Reusable allow-rules widen authority beyond the approved task]] — "Codex and Claude Code generalize that rule along different axes"
+- [[Evergreen Notes/safety-classifiers-fail-unattended-agents-need-a-real-sandbox|Safety classifiers fail; unattended agents need a real sandbox]] — "Johann Rehberger's attack against Claude Code's auto mode works about 80% of the time"
 
 ## Relations
 
@@ -39,6 +40,7 @@ Claude Code is a coding agent tool used in agentic engineering workflows; it rea
 - contrasts with [[Entities/Tool/codex|Codex]] — "Codex abstracts across behavioral history (heterogeneous wget invocations collapse into a tool-wide "wget" rule while an isolated download keeps a rigid boundary); Claude Code abstracts over static command syntax" ([[Source Notes/notes-on-from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents|Notes on: From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents]])
 - contrasts with [[Entities/Tool/codex|Codex]] — "Codex and Claude Code generalize that rule along different axes" ([[Evergreen Notes/reusable-allow-rules-widen-authority-beyond-the-approved-task|Reusable allow-rules widen authority beyond the approved task]])
 - improved on by [[Entities/Tool/rhda-plus|RHDA-Plus]] — "RHDA-Plus predicted onsets within 11-120 steps of reference; Claude Code baselines showed high variance, and fixed CoT monitors failed to trigger on 3 of 6 runs even with proxy-score access." ([[Source Notes/notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning|Notes on: Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning]])
+- has part [[Entities/Tool/auto-mode|auto mode]] — "Johann Rehberger's attack against Claude Code's auto mode works about 80% of the time" ([[Evergreen Notes/safety-classifiers-fail-unattended-agents-need-a-real-sandbox|Safety classifiers fail; unattended agents need a real sandbox]])
 - has part [[Entities/Tool/sandboxed-bash-tool|sandboxed Bash tool]] — "The sandboxed Bash tool is built into Claude Code and restricts only Bash commands" ([[Source Notes/notes-on-what-your-agent-sandbox-can-reach-by-default-workos|Notes on: What your agent sandbox can reach by default — WorkOS]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

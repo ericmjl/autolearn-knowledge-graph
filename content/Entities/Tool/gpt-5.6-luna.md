@@ -6,7 +6,7 @@ GPT-5.6 Luna is a GPT-family model used as a weaker sibling decoder and as a jud
 
 **Type:** Tool  
 **Also called:** GPT 6 Luna, GPT-6 Luna  
-**Mentioned in:** 6 notes
+**Mentioned in:** 7 notes
 
 ## Notes that mention it
 
@@ -16,6 +16,7 @@ GPT-5.6 Luna is a GPT-family model used as a weaker sibling decoder and as a jud
 - [[Source Notes/notes-on-evaling-decision-models-for-risk-and-harm-classification-evals-braintrust|Notes on: Evaling decision models for risk and harm classification - Evals - Braintrust]] — "GPT-6 Luna standard API beat its Decisions API counterpart by 5.52 points on answer-harm F2"
 - [[Source Notes/notes-on-how-to-use-decision-models-for-evals-hamel-s-blog|Notes on: How To Use Decision Models for Evals – Hamel’s Blog]] — "OpenAI Decisions uses GPT-6 Luna and delivered the highest F1 at the highest cost"
 - [[Source Notes/notes-on-introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to|Notes on: Introducing the Evaluation Engine: Build High-Accuracy Evaluators and Guardrails Fitted to Your Agents \| Splunk]] — "GPT 6 Luna at a similar cost but eight times slower"
+- [[Evergreen Notes/shared-key-reasoning-blocks-turn-weak-siblings-into-decryption-oracles|Shared-key reasoning blocks turn weak siblings into decryption oracles]] — "Haiku 4.5, GPT-5.6 Luna, and Gemini Robotics ER-1.6 served as decoders for the Claude, GPT, and Gemini ecosystems"
 
 ## Relations
 

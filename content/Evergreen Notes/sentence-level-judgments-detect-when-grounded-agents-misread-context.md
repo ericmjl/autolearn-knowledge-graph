@@ -39,3 +39,17 @@ Start with a token-similarity filter in front of a separate LLM prompt-based jud
 - Extended by [[self-and-other-labels-not-output-quality-drive-llm-judge-bias|Self- and other-labels, not output quality, drive LLM judge bias]]: Note A builds on the sentence-level judging note by adding a new mechanism/condition: the judge’s own label can drive bias even when quality is held fixed, so independence alone is not full protection.
 - Extended by [[token-level-detection-with-nli-explanation-beats-sentence-level-judging-at-production|Token-level detection with NLI explanation beats sentence-level judging at production volume]]: Note A builds on Note B's grounding-plus-detection loop and adds a token-level/NLI mechanism and production-volume framing.
 - Extended by [[token-level-reference-deltas-localize-misreads-sentence-level-judges-only-flag|Token-level reference deltas localize misreads sentence-level judges only flag]]: Note A builds on Note B’s sentence-level misread detection by adding token-level localization of ungrounded spans.
+
+## Entities mentioned
+
+- [[Entities/Concept/hallucination|hallucination]] (Concept)
+- [[Entities/Concept/rag|RAG]] (Concept)
+- [[Entities/Concept/sentence-level-grounding-judge|sentence-level grounding judge]] (Concept)
+- [[Entities/Method/bert-stochastic-checker|BERT stochastic checker]] (Method)
+- [[Entities/Method/llm-prompt-based-detector|LLM prompt-based detector]] (Method)
+- [[Entities/Method/semantic-similarity|semantic similarity]] (Method)
+- [[Entities/Method/single-pass-judge|single-pass judge]] (Method)
+- [[Entities/Tool/token-similarity-filter|token-similarity filter]] (Tool)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/precision|precision]] (Metric)
+- [[Entities/Metric/recall|recall]] (Metric)

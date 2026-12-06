@@ -27,3 +27,15 @@ Report the early-warning rate, lead time, and warning coverage separately from A
 ## What this builds on
 
 - [[probe-first-alerts-often-arrive-too-late-to-interrupt-the-action|Probe first alerts often arrive too late to interrupt the action]]
+
+## Entities mentioned
+
+- [[Entities/Concept/annotated-onset|annotated onset]] (Concept)
+- [[Entities/Concept/response-level-metrics|Response-level metrics]] (Concept)
+- [[Entities/Method/frozen-probes|frozen probes]] (Method)
+- [[Entities/Method/low-rank-adapters|low-rank adapters]] (Method)
+- [[Entities/Method/prewarn-protocol|PREWARN protocol]] (Method)
+- [[Entities/Tool/apertus|Apertus]] (Tool)
+- [[Entities/Tool/mistral|Mistral]] (Tool)
+- [[Entities/Metric/early-warning-rate|early-warning rate]] (Metric)
+- [[Entities/Metric/warning-coverage|warning coverage]] (Metric)

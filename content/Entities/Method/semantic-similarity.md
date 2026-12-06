@@ -5,12 +5,13 @@ title: "semantic similarity"
 Semantic similarity is a comparison method that uses cosine similarity between embeddings, such as context and answer or baseline outputs, to score hallucination or drift.
 
 **Type:** Method  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-detect-hallucinations-for-rag-based-systems-amazon-web-services|Notes on: Detect hallucinations for RAG-based systems \| Amazon Web Services]] — "Semantic similarity uses cosine similarity between embeddings of context and answer (1 minus the similarity as the hallucination score)."
 - [[Evergreen Notes/reference-datasets-on-a-cadence-turn-static-evals-into-a-production-watch|Reference datasets on a cadence turn static evals into a production watch]] — "semantic similarity to baseline outputs for each anchor"
+- [[Evergreen Notes/sentence-level-judgments-detect-when-grounded-agents-misread-context|Sentence-level judgments detect when grounded agents misread context]] — "semantic similarity and token similarity detectors are cheap and precise but weak in recall (0.02 to 0.03)"
 
 ## Relations
 

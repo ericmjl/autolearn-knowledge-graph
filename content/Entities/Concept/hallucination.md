@@ -6,7 +6,7 @@ Hallucination is a failure mode where a model produces unsupported content; grou
 
 **Type:** Concept  
 **Also called:** hallucinations  
-**Mentioned in:** 10 notes
+**Mentioned in:** 11 notes
 
 ## Notes that mention it
 
@@ -20,6 +20,7 @@ Hallucination is a failure mode where a model produces unsupported content; grou
 - [[Source Notes/notes-on-retrieval-augmented-generation-wikipedia|Notes on: Retrieval-augmented generation (Wikipedia)]] — "RAG reduces hallucinations but does not eliminate them."
 - [[Evergreen Notes/production-failures-not-synthetic-prompts-build-the-living-regression-dataset|Production failures, not synthetic prompts, build the living regression dataset]] — "The grounding note scores hallucination per failure mode"
 - [[Evergreen Notes/rag-grounds-generation-but-does-not-eliminate-factual-errors|RAG grounds generation but does not eliminate factual errors]] — "RAG reduces hallucinations"
+- [[Evergreen Notes/sentence-level-judgments-detect-when-grounded-agents-misread-context|Sentence-level judgments detect when grounded agents misread context]] — "RAG reduces hallucinations and retraining cost but cannot eliminate them"
 
 ## Relations
 

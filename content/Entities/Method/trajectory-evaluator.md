@@ -2,6 +2,8 @@
 title: "trajectory evaluator"
 ---
 
+A trajectory evaluator applies the trifecta as a sequential-risk rule rather than as a static configuration.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 
