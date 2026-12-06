@@ -5,6 +5,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 ## Sources
 
 - [[notes-on-use-coding-agents-to-write-marimo-notebooks|Use coding agents to write Marimo notebooks]]
+- [[notes-on-agent-assisted-data-science-with-marimo-notebooks|Agent-assisted data science with marimo notebooks]]
 
 ## Notes
 

@@ -48,6 +48,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "agent-assisted-data-science-with-marimo-notebooks": {
+  "title": "Agent-assisted data science with marimo notebooks",
+  "url": "https://ericmjl.github.io/blog/2026/10/14/agent-assisted-data-science-with-marimo/",
+  "authors": "Eric J Ma",
+  "publication": "ericmjl.github.io",
+  "date": "2026-10-14"
+ },
  "agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended": {
   "title": "Agent Drift: Quantifying Behavioral Degradation in Multi-Agent LLM Systems Over Extended Interactions",
   "url": "https://arxiv.org/abs/2601.04170",
