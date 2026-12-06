@@ -1,0 +1,70 @@
+{
+ "note": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1163,
+ "completion_tokens": 1184,
+ "reasoning_tokens": 895,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 32.9,
+ "completion_tokens_all": 1184,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GLM-4.5-Air-style monitor",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "Quote reports the monitor's 97% recall at 1% FPR."
+  },
+  {
+   "id": 1,
+   "source": "GLM-4.5-Air-style monitor",
+   "relation": "contrasts_with",
+   "target": "LLM judge",
+   "verdict": "supported",
+   "reason": "Quote sets the monitor against an LLM judge at the same FPR."
+  },
+  {
+   "id": 2,
+   "source": "probe-plus-LLM cascade",
+   "relation": "improves_on",
+   "target": "LLM monitor",
+   "verdict": "supported",
+   "reason": "Quote says probes catch missed hacks and cascade cuts cost by 90%."
+  },
+  {
+   "id": 3,
+   "source": "recall",
+   "relation": "contrasts_with",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote contrasts recall swinging with AUROC staying flat."
+  },
+  {
+   "id": 4,
+   "source": "probe-plus-LLM cascade",
+   "relation": "measured_by",
+   "target": "precision",
+   "verdict": "supported",
+   "reason": "Quote reports only about a 1% precision drop for the cascade."
+  },
+  {
+   "id": 5,
+   "source": "threshold",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "Quote says tune the threshold on recall at fixed FPR."
+  },
+  {
+   "id": 6,
+   "source": "threshold",
+   "relation": "contrasts_with",
+   "target": "AUROC",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts recall vs AUROC as tuning targets, not threshold vs AUROC."
+  }
+ ]
+}

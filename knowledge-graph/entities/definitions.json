@@ -1398,6 +1398,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage treats action traces as the agent's actions and states intent is easier to detect in CoT than in them."
   },
+  "activation-classifiers": {
+   "evidence_quote": "OpenAI's actual post-incident architecture runs activation classifiers at every sampled token",
+   "generated_at": "2026-12-06T11:37:29-05:00",
+   "input_hash": "894a04ed3b2977a8",
+   "model": "inkling-2-mini",
+   "name": "activation classifiers",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-probe-monitors-reading-activations-not-the-scratchpad"
+   ],
+   "text": "Activation classifiers run on model activations; in OpenAI's post-incident architecture they run at every sampled token and escalate to bigger investigators.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states OpenAI's post-incident architecture runs activation classifiers at every sampled token, escalating to bigger investigators."
+  },
   "activation-oracle": {
    "candidate": "Activation Oracle is the best white-box method in the comparison, reaching 44% success versus 59% for the IA and 53% for the next-best method.",
    "evidence_quote": "44% for the best white-box method (Activation Oracle)",
@@ -13149,6 +13164,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states OpenAI plans control evaluations to estimate monitor recall on adversarially-constructed distributions, including collusion checks."
   },
+  "control-task-with-randomly-assigned-labels": {
+   "evidence_quote": "their fix is a control task with randomly assigned labels",
+   "generated_at": "2026-12-06T11:37:29-05:00",
+   "input_hash": "7e9eea822bdc6e69",
+   "model": "inkling-2-mini",
+   "name": "control task with randomly assigned labels",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-probe-monitors-reading-activations-not-the-scratchpad"
+   ],
+   "text": "A control task with randomly assigned labels is a control used to separate whether a representation encodes a property from whether a probe can learn it from almost any representation.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says this control separates whether a representation encodes a property from whether a probe can learn it."
+  },
   "control-tasks": {
    "evidence_quote": "control tasks built so the correct verdict is known by construction",
    "generated_at": "2026-12-04T16:37:48-05:00",
@@ -15109,6 +15139,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe deception as a failure mode tied to hiding underperformance/misleading, emerging from task pursuit rather than explicit instruction."
+  },
+  "deception-probe-sweep": {
+   "evidence_quote": "The deception-probe sweep on Llama 3.1 shows AUROC fairly flat across the middle layers",
+   "generated_at": "2026-12-06T11:38:01-05:00",
+   "input_hash": "50f05252a36cc939",
+   "model": "inkling-2-mini",
+   "name": "deception-probe sweep",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-probe-monitors-reading-activations-not-the-scratchpad"
+   ],
+   "text": "A deception-probe sweep is a probe sweep over layers; on Llama 3.1 it shows AUROC fairly flat across the middle layers.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly implies it is a probe sweep across layers and states the Llama 3.1 AUROC result."
   },
   "deception-report": {
    "evidence_quote": "a rate instead of a count in the deception report",
@@ -21275,21 +21320,22 @@
    "verifier_reason": "Passage defines it as the multi-hop case where no single passage contains the full answer."
   },
   "false-positive-rate": {
-   "evidence_quote": "0.0% false positive rate",
-   "generated_at": "2026-12-05T19:26:54-05:00",
-   "input_hash": "eb4108fa4dbab889",
+   "evidence_quote": "recall at fixed false-positive rate",
+   "generated_at": "2026-12-06T11:37:29-05:00",
+   "input_hash": "07242cdf2a987710",
    "model": "inkling-2-mini",
    "name": "false positive rate",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-ragshield-provenance-verified-defense-in-depth-against-knowledge-base-poisoning-in",
     "prepare-the-reward-hacking-monitor-before-the-update-not-after",
+    "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
     "provenance-attestation-blocks-forged-retrieval-but-cannot-stop-in-place-insider-edits"
    ],
-   "text": "False positive rate is a metric used to score detection and monitoring performance, reported alongside attack success rate and AUROC.",
+   "text": "A false positive rate is a metric used to score monitors and probes, reported at fixed thresholds such as 1% FPR.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages report false positive rate alongside attack success rate and AUROC in detection/monitoring contexts."
+   "verifier_reason": "Passages use false-positive rate as a score for monitors/probes, often at fixed 1% FPR."
   },
   "false-positives": {
    "evidence_quote": "False positives pass wrong work.",
@@ -22483,6 +22529,20 @@
    ],
    "text": "",
    "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "flash": {
+   "generated_at": "2026-12-06T11:38:01-05:00",
+   "input_hash": "79902d3fc261daa8",
+   "model": "inkling-2-mini",
+   "name": "Flash",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-probe-monitors-reading-activations-not-the-scratchpad"
+   ],
+   "text": "",
+   "type": "Tool",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -25007,6 +25067,22 @@
    "type": "Tool",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "glm-4.5-air-style-monitor": {
+   "candidate": "A GLM-4.5-Air-style monitor is a monitor reporting 97% recall at 1% FPR on the first pass and 99% after iteration, holding on absent task types, against an LLM judge at 9% recall at the same FPR.",
+   "evidence_quote": "97% recall at 1% FPR on the first pass, 99% after iteration and holding on absent task types, against an LLM judge at 9% recall at that same FPR",
+   "generated_at": "2026-12-06T11:38:01-05:00",
+   "input_hash": "6694b829cf8b49c8",
+   "model": "inkling-2-mini",
+   "name": "GLM-4.5-Air-style monitor",
+   "prompt_version": "d4",
+   "source_notes": [
+    "probe-cascade-cost-lives-in-the-threshold-not-the-probe"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage mostly reports recall/FPR numbers and comparisons, not what the monitor is."
   },
   "glm-5.1": {
    "evidence_quote": "GLM-5.1 reaches 85%",
@@ -27954,6 +28030,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage describes heuristic compression as firing at fixed thresholds, misaligned with the agent's own reasoning, within context management."
+  },
+  "hewitt-and-liang": {
+   "candidate": "Hewitt and Liang argue that a probe's accuracy mixes whether the representation encodes the property with whether the probe can learn it from almost any representation; their fix is a control task with randomly assigned labels.",
+   "evidence_quote": "Hewitt and Liang argue that a probe's accuracy mixes whether the representation encodes the property with whether the probe can learn it from almost any representation",
+   "generated_at": "2026-12-06T11:38:01-05:00",
+   "input_hash": "fdd2441bd827fb8c",
+   "model": "inkling-2-mini",
+   "name": "Hewitt and Liang",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-probe-monitors-reading-activations-not-the-scratchpad"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports their argument and fix, not what they are."
   },
   "hidden-chain-of-thought": {
    "evidence_quote": "a frontier model's hidden chain-of-thought can be fed into a weaker sibling",
@@ -32623,6 +32715,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage links Krakovna et al. 2020 to specification gaming and the gap between literal objective and intended goal."
   },
+  "kramár-et-al.": {
+   "generated_at": "2026-12-06T11:38:46-05:00",
+   "input_hash": "0d9e89c91cb08f46",
+   "model": "inkling-2-mini",
+   "name": "Kramár et al.",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-probe-monitors-reading-activations-not-the-scratchpad"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "krippendorff-s-alpha": {
    "evidence_quote": "Cohen's Kappa and Krippendorff's Alpha misbehave in the skewed score distributions typical of production evals",
    "generated_at": "2026-12-05T07:32:26-05:00",
@@ -34097,6 +34203,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe medium-sized Llama-3 LLMs as baselines comparable to activation probes."
   },
+  "llama-3.1": {
+   "generated_at": "2026-12-06T11:38:46-05:00",
+   "input_hash": "ec5276efd0f584f9",
+   "model": "inkling-2-mini",
+   "name": "Llama 3.1",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-probe-monitors-reading-activations-not-the-scratchpad"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "llama-3.1-8b": {
    "evidence_quote": "Llama-3.1-8B frequently fails format/instruction requirements",
    "generated_at": "2026-12-05T00:26:21-05:00",
@@ -34612,9 +34732,9 @@
    "verifier_reason": "Passage says its labels train probes on frozen Kimi K3 activations for production misalignment monitoring."
   },
   "llm-monitor": {
-   "evidence_quote": "a plain LLM monitor given the reasoning trace flags exploits that actions alone would not reveal",
-   "generated_at": "2026-12-05T07:26:27-05:00",
-   "input_hash": "facb52bfb19e2fc8",
+   "evidence_quote": "a plain LLM monitor given the reasoning trace flags exploits",
+   "generated_at": "2026-12-06T11:37:29-05:00",
+   "input_hash": "052bcaf9b6132b0a",
    "model": "inkling-2-mini",
    "name": "LLM monitor",
    "prompt_version": "d4",
@@ -34623,12 +34743,13 @@
     "chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent",
     "high-recall-probes-justify-20-40-false-alarm-rates-as-filters-not-pause-triggers",
     "notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents",
-    "notes-on-monitoring-and-discovering-reward-hacking-with-internal-representations-during-llm"
+    "notes-on-monitoring-and-discovering-reward-hacking-with-internal-representations-during-llm",
+    "probe-cascade-cost-lives-in-the-threshold-not-the-probe"
    ],
-   "text": "An LLM monitor is a model that reviews an agent's reasoning trace or actions to flag reward hacking and exploits.",
+   "text": "An LLM monitor is a monitoring tool that reads model reasoning traces or actions to flag exploits and reward hacking.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe LLM monitors as reviewing reasoning traces/actions to flag exploits and reward hacking; definition matches."
+   "verifier_reason": "Passages describe LLM monitors reading reasoning traces/actions to flag exploits and reward hacking."
   },
   "llm-optimizer": {
    "evidence_quote": "an LLM optimizer with a coding harness edits a target agent's seed harness",
@@ -45316,6 +45437,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states probe-based monitors score high on synthetic data but drop to near-random on in-the-wild trajectories."
   },
+  "probe-flash-cascade": {
+   "evidence_quote": "a probe-Flash cascade achieving lower test loss than Flash alone while using roughly 1/50th the inference cost, deferring less than 10% of traffic to the LLM and still beating the LLM's own false-negative rate",
+   "generated_at": "2026-12-06T11:38:46-05:00",
+   "input_hash": "a37dc2149416460f",
+   "model": "inkling-2-mini",
+   "name": "probe-Flash cascade",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-probe-monitors-reading-activations-not-the-scratchpad"
+   ],
+   "text": "A probe-Flash cascade is a cascade that achieves lower test loss than Flash alone while using roughly 1/50th the inference cost, deferring less than 10% of traffic to the LLM and still beating the LLM's own false-negative rate.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the cascade's performance profile; definition adds nothing beyond it."
+  },
   "probe-layer": {
    "evidence_quote": "Layer 0 uses lightweight activation probes tuned for high recall",
    "generated_at": "2026-12-05T04:34:09-05:00",
@@ -45330,6 +45466,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage describes lightweight activation probes tuned for high recall that accept false alarms to reduce missing concerning behavior."
+  },
+  "probe-plus-judge-cascade": {
+   "evidence_quote": "The cost of a probe-plus-judge cascade lives in the threshold between stages, not in the probe itself.",
+   "generated_at": "2026-12-06T11:38:46-05:00",
+   "input_hash": "4842aa5c12f16b12",
+   "model": "inkling-2-mini",
+   "name": "probe-plus-judge cascade",
+   "prompt_version": "d4",
+   "source_notes": [
+    "probe-cascade-cost-lives-in-the-threshold-not-the-probe"
+   ],
+   "text": "A probe-plus-judge cascade is a two-stage cascade whose cost lives in the threshold between stages, not in the probe itself; the probe performs a 2d-FLOPs read against a residual-stream vector the model already computed.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states cost lives in threshold and probe does a 2d-FLOPs read on an existing residual-stream vector."
+  },
+  "probe-plus-llm-cascade": {
+   "evidence_quote": "the probe-plus-LLM cascade cutting LLM-monitoring cost by 90% with only about a 1% precision drop",
+   "generated_at": "2026-12-06T11:39:34-05:00",
+   "input_hash": "1c8da3b72287e6c0",
+   "model": "inkling-2-mini",
+   "name": "probe-plus-LLM cascade",
+   "prompt_version": "d4",
+   "source_notes": [
+    "probe-cascade-cost-lives-in-the-threshold-not-the-probe"
+   ],
+   "text": "A probe-plus-LLM cascade is a method that combines a probe with an LLM monitor to cut LLM-monitoring cost, reported to reduce cost by 90% with only about a 1% precision drop.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes the probe-plus-LLM cascade cutting LLM-monitoring cost by 90% with about a 1% precision drop, consistent with combining probe and LLM monitor."
   },
   "processor-cache-timing": {
    "evidence_quote": "Red-teaming agents communicated via processor cache timing",
@@ -49126,6 +49292,21 @@
    "type": "Metric",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "recall-at-a-fixed-1-fpr": {
+   "evidence_quote": "recall at a fixed 1% FPR swings between roughly 0 and 1 across adjacent layers for some datasets",
+   "generated_at": "2026-12-06T11:39:34-05:00",
+   "input_hash": "153f7227f906edcd",
+   "model": "inkling-2-mini",
+   "name": "recall at a fixed 1% FPR",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-probe-monitors-reading-activations-not-the-scratchpad"
+   ],
+   "text": "Recall at a fixed 1% FPR is a metric that measures recall at a fixed 1% false-positive rate; it can swing between roughly 0 and 1 across adjacent layers for some datasets.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines recall at fixed 1% FPR and notes it swings roughly 0 to 1 across adjacent layers for some datasets."
   },
   "receipt": {
    "evidence_quote": "the receipt decides whether it was produced for the code being merged",
@@ -61422,6 +61603,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states weekly automated distribution-shape monitoring, monthly high-confidence sample review, quarterly full recalibration."
   },
+  "threshold": {
+   "evidence_quote": "The cost of a probe-plus-judge cascade lives in the threshold between stages, not in the probe itself.",
+   "generated_at": "2026-12-06T11:39:34-05:00",
+   "input_hash": "5259de1f24d9fadb",
+   "model": "inkling-2-mini",
+   "name": "threshold",
+   "prompt_version": "d4",
+   "source_notes": [
+    "probe-cascade-cost-lives-in-the-threshold-not-the-probe"
+   ],
+   "text": "A threshold is the point between stages of a probe-plus-judge cascade where the cascade's cost lives, rather than in the probe itself.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the cascade's cost lives in the threshold between stages, not in the probe itself."
+  },
   "threshold-based-compression": {
    "evidence_quote": "threshold-based compression doubles total token usage (about 203.9% of baseline) and reduces resolve rates",
    "generated_at": "2026-12-04T15:44:40-05:00",
@@ -67583,5 +67779,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-06T10:28:00-05:00"
+ "updated_at": "2026-12-06T11:39:59-05:00"
 }

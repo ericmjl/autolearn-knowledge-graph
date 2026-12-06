@@ -37854,6 +37854,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+  "kind": "source-note",
+  "surface": "deception-probe sweep",
+  "type": "Method",
+  "quote": "The deception-probe sweep on Llama 3.1 shows AUROC fairly flat across the middle layers",
+  "id": "deception-probe-sweep",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+  "kind": "source-note",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "AUROC is a stable metric across middle layers while recall at fixed 1% false-positive rate is noisy between adjacent layers.",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+  "kind": "source-note",
+  "surface": "recall at a fixed 1% FPR",
+  "type": "Metric",
+  "quote": "but recall at a fixed 1% FPR swings between roughly 0 and 1 across adjacent layers for some datasets",
+  "id": "recall-at-a-fixed-1-fpr",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+  "kind": "source-note",
+  "surface": "Llama 3.1",
+  "type": "Tool",
+  "quote": "The deception-probe sweep on Llama 3.1 shows AUROC fairly flat across the middle layers",
+  "id": "llama-3.1",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+  "kind": "source-note",
+  "surface": "Hewitt and Liang",
+  "type": "Person",
+  "quote": "Hewitt and Liang argue that a probe's accuracy mixes whether the representation encodes the property",
+  "id": "hewitt-and-liang",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+  "kind": "source-note",
+  "surface": "control task with randomly assigned labels",
+  "type": "Method",
+  "quote": "their fix is a control task with randomly assigned labels",
+  "id": "control-task-with-randomly-assigned-labels",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+  "kind": "source-note",
+  "surface": "Kramár et al.",
+  "type": "Person",
+  "quote": "Kramár et al. report a probe-Flash cascade achieving lower test loss than Flash alone",
+  "id": "kramár-et-al.",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+  "kind": "source-note",
+  "surface": "probe-Flash cascade",
+  "type": "Method",
+  "quote": "Kramár et al. report a probe-Flash cascade achieving lower test loss than Flash alone",
+  "id": "probe-flash-cascade",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+  "kind": "source-note",
+  "surface": "Flash",
+  "type": "Tool",
+  "quote": "achieving lower test loss than Flash alone",
+  "id": "flash",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "OpenAI's actual post-incident architecture runs activation classifiers at every sampled token",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic's cybersecurity work created new cyber-specific probes with real-time blocking as a stated option",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+  "kind": "source-note",
+  "surface": "activation classifiers",
+  "type": "Tool",
+  "quote": "OpenAI's actual post-incident architecture runs activation classifiers at every sampled token",
+  "id": "activation-classifiers",
+  "how": "new"
+ },
+ {
   "note": "notes-on-probes-in-production",
   "kind": "source-note",
   "surface": "Distribution shift",
@@ -47931,7 +48039,7 @@
   "type": "Method",
   "quote": "The fix is a data-first workflow: label 20-50 real model outputs pass or fail with no rubric",
   "id": "data-first-workflow",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
@@ -47940,7 +48048,7 @@
   "type": "Concept",
   "quote": "Criteria-first evaluation mispredicts the model.",
   "id": "criteria-first-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
@@ -47949,7 +48057,7 @@
   "type": "Method",
   "quote": "Binary labels outperform multi-point scales.",
   "id": "binary-labels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
@@ -47958,7 +48066,7 @@
   "type": "Concept",
   "quote": "Binary labels outperform multi-point scales.",
   "id": "multi-point-scales",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
@@ -47976,7 +48084,7 @@
   "type": "Method",
   "quote": "Specialized evaluators beat one general judge.",
   "id": "specialized-evaluators",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
@@ -47985,7 +48093,7 @@
   "type": "Concept",
   "quote": "Specialized evaluators beat one general judge.",
   "id": "general-judge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
@@ -47994,7 +48102,7 @@
   "type": "Concept",
   "quote": "Eval infrastructure needs continuous investment.",
   "id": "eval-infrastructure",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
@@ -48012,7 +48120,7 @@
   "type": "Tool",
   "quote": "run one fast, cheap evaluator per dimension (gpt-4o-mini or claude-3-haiku)",
   "id": "claude-3-haiku",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
@@ -51075,6 +51183,114 @@
   "how": "alias"
  },
  {
+  "note": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
+  "kind": "evergreen",
+  "surface": "probe-plus-judge cascade",
+  "type": "Method",
+  "quote": "The cost of a probe-plus-judge cascade lives in the threshold between stages, not in the probe itself.",
+  "id": "probe-plus-judge-cascade",
+  "how": "new"
+ },
+ {
+  "note": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
+  "kind": "evergreen",
+  "surface": "threshold",
+  "type": "Concept",
+  "quote": "The cost of a probe-plus-judge cascade lives in the threshold between stages, not in the probe itself.",
+  "id": "threshold",
+  "how": "new"
+ },
+ {
+  "note": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
+  "kind": "evergreen",
+  "surface": "GLM-4.5-Air-style monitor",
+  "type": "Tool",
+  "quote": "The authors of the new source work out this arithmetic for the GLM-4.5-Air-style monitor: 97% recall at 1% FPR on the first pass",
+  "id": "glm-4.5-air-style-monitor",
+  "how": "new"
+ },
+ {
+  "note": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
+  "kind": "evergreen",
+  "surface": "LLM judge",
+  "type": "Tool",
+  "quote": "against an LLM judge at 9% recall at that same FPR",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
+  "kind": "evergreen",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "no ROC curve, no AUROC, no confidence interval",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
+  "kind": "evergreen",
+  "surface": "recall",
+  "type": "Metric",
+  "quote": "97% recall at 1% FPR on the first pass",
+  "id": "recall",
+  "how": "alias"
+ },
+ {
+  "note": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
+  "kind": "evergreen",
+  "surface": "false-positive rate",
+  "type": "Metric",
+  "quote": "Tune the threshold on recall at fixed false-positive rate with representative validation sets rather than on AUROC",
+  "id": "false-positive-rate",
+  "how": "alias"
+ },
+ {
+  "note": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
+  "kind": "evergreen",
+  "surface": "precision",
+  "type": "Metric",
+  "quote": "the probe-plus-LLM cascade cutting LLM-monitoring cost by 90% with only about a 1% precision drop",
+  "id": "precision",
+  "how": "alias"
+ },
+ {
+  "note": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
+  "kind": "evergreen",
+  "surface": "Kimi K3",
+  "type": "Tool",
+  "quote": "probes flagging hacks an LLM monitor missed on Kimi K3",
+  "id": "kimi-k3",
+  "how": "alias"
+ },
+ {
+  "note": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
+  "kind": "evergreen",
+  "surface": "calibration",
+  "type": "Concept",
+  "quote": "Calibration is therefore the decision, not the probe.",
+  "id": "calibration",
+  "how": "alias"
+ },
+ {
+  "note": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
+  "kind": "evergreen",
+  "surface": "LLM monitor",
+  "type": "Tool",
+  "quote": "probes flagging hacks an LLM monitor missed on Kimi K3",
+  "id": "llm-monitor",
+  "how": "alias"
+ },
+ {
+  "note": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
+  "kind": "evergreen",
+  "surface": "probe-plus-LLM cascade",
+  "type": "Method",
+  "quote": "the probe-plus-LLM cascade cutting LLM-monitoring cost by 90% with only about a 1% precision drop",
+  "id": "probe-plus-llm-cascade",
+  "how": "new"
+ },
+ {
   "note": "probe-first-alerts-often-arrive-too-late-to-interrupt-the-action",
   "kind": "evergreen",
   "surface": "Activation-probe",
@@ -52665,7 +52881,7 @@
   "type": "Concept",
   "quote": "Re-calibrating a production judge starts with labeled data, not criteria",
   "id": "labeled-data",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
@@ -52683,7 +52899,7 @@
   "type": "Concept",
   "quote": "a sustained drop in the k=0 pass rate signals a generator-side regression",
   "id": "generator-side-regression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
@@ -52701,7 +52917,7 @@
   "type": "Method",
   "quote": "small ensembles of specialized evaluators beat one general judge because a failure localizes to a dimension",
   "id": "small-ensembles-of-specialized-evaluators",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
@@ -52719,7 +52935,7 @@
   "type": "Metric",
   "quote": "a break in judge-versus-human agreement or a moved rubric version signals judge drift",
   "id": "human-versus-judge-agreement",
-  "how": "auto-merge string=1.00 cos=0.97"
+  "how": "alias"
  },
  {
   "note": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
@@ -52737,7 +52953,7 @@
   "type": "Concept",
   "quote": "re-runs the discriminability and agreement checks rather than trusting the old rubric",
   "id": "discriminability-and-agreement-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
@@ -52746,7 +52962,7 @@
   "type": "Paper",
   "quote": "Why Your LLM Evaluators Are Miscalibrated — and the Data-First Fix - TianPan.co",
   "id": "why-your-llm-evaluators-are-miscalibrated---and-the-data-first-fix",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "re-measure-per-model-harness-fit-when-models-or-the-task-mix-change",

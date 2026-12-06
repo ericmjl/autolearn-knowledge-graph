@@ -1,0 +1,156 @@
+{
+ "note": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b7f9fd86000d94da",
+ "extracted_at": "2026-12-06T11:13:58-05:00",
+ "prompt_tokens": 1472,
+ "completion_tokens": 4326,
+ "reasoning_tokens": 3133,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 94.2,
+ "completion_tokens_all": 4326,
+ "entities": [
+  {
+   "name": "probe-plus-judge cascade",
+   "type": "Method",
+   "quote": "The cost of a probe-plus-judge cascade lives in the threshold between stages, not in the probe itself."
+  },
+  {
+   "name": "threshold",
+   "type": "Concept",
+   "quote": "The cost of a probe-plus-judge cascade lives in the threshold between stages, not in the probe itself."
+  },
+  {
+   "name": "GLM-4.5-Air-style monitor",
+   "type": "Tool",
+   "quote": "The authors of the new source work out this arithmetic for the GLM-4.5-Air-style monitor: 97% recall at 1% FPR on the first pass"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Tool",
+   "quote": "against an LLM judge at 9% recall at that same FPR"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "no ROC curve, no AUROC, no confidence interval"
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "97% recall at 1% FPR on the first pass"
+  },
+  {
+   "name": "false-positive rate",
+   "type": "Metric",
+   "quote": "Tune the threshold on recall at fixed false-positive rate with representative validation sets rather than on AUROC"
+  },
+  {
+   "name": "precision",
+   "type": "Metric",
+   "quote": "the probe-plus-LLM cascade cutting LLM-monitoring cost by 90% with only about a 1% precision drop"
+  },
+  {
+   "name": "Kimi K3",
+   "type": "Tool",
+   "quote": "probes flagging hacks an LLM monitor missed on Kimi K3"
+  },
+  {
+   "name": "calibration",
+   "type": "Concept",
+   "quote": "Calibration is therefore the decision, not the probe."
+  },
+  {
+   "name": "LLM monitor",
+   "type": "Tool",
+   "quote": "probes flagging hacks an LLM monitor missed on Kimi K3"
+  },
+  {
+   "name": "probe-plus-LLM cascade",
+   "type": "Method",
+   "quote": "the probe-plus-LLM cascade cutting LLM-monitoring cost by 90% with only about a 1% precision drop"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GLM-4.5-Air-style monitor",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "for the GLM-4.5-Air-style monitor: 97% recall at 1% FPR on the first pass",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports the monitor's 97% recall at 1% FPR."
+  },
+  {
+   "source": "GLM-4.5-Air-style monitor",
+   "relation": "contrasts_with",
+   "target": "LLM judge",
+   "quote": "for the GLM-4.5-Air-style monitor: 97% recall at 1% FPR on the first pass, 99% after iteration and holding on absent task types, against an LLM judge at 9% recall at that same FPR",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets the monitor against an LLM judge at the same FPR."
+  },
+  {
+   "source": "probe-plus-LLM cascade",
+   "relation": "improves_on",
+   "target": "LLM monitor",
+   "quote": "probes flagging hacks an LLM monitor missed on Kimi K3 and the probe-plus-LLM cascade cutting LLM-monitoring cost by 90%",
+   "verifier": "supported",
+   "verifier_reason": "Quote says probes catch missed hacks and cascade cuts cost by 90%."
+  },
+  {
+   "source": "recall",
+   "relation": "contrasts_with",
+   "target": "AUROC",
+   "quote": "recall at fixed 1% FPR swings between adjacent layers while AUROC stays flat",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts recall swinging with AUROC staying flat."
+  },
+  {
+   "source": "probe-plus-LLM cascade",
+   "relation": "measured_by",
+   "target": "precision",
+   "quote": "the probe-plus-LLM cascade cutting LLM-monitoring cost by 90% with only about a 1% precision drop",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports only about a 1% precision drop for the cascade."
+  },
+  {
+   "source": "threshold",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "Tune the threshold on recall at fixed false-positive rate with representative validation sets rather than on AUROC",
+   "verifier": "supported",
+   "verifier_reason": "Quote says tune the threshold on recall at fixed FPR."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "GLM-4.5-Air-style monitor",
+    "relation": "measured_by",
+    "target": "false-positive rate",
+    "quote": "for the GLM-4.5-Air-style monitor: 97% recall at 1% FPR on the first pass"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "threshold",
+   "relation": "contrasts_with",
+   "target": "AUROC",
+   "quote": "Tune the threshold on recall at fixed false-positive rate with representative validation sets rather than on AUROC",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote contrasts recall vs AUROC as tuning targets, not threshold vs AUROC."
+  }
+ ]
+}

@@ -18508,7 +18508,8 @@
    "name": "false positive rate",
    "type": "Metric",
    "aliases": [
-    "false-positive rates"
+    "false-positive rates",
+    "false-positive rate"
    ],
    "status": "auto"
   },
@@ -26805,6 +26806,84 @@
   "why-your-llm-evaluators-are-miscalibrated---and-the-data-first-fix": {
    "name": "Why Your LLM Evaluators Are Miscalibrated — and the Data-First Fix",
    "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deception-probe-sweep": {
+   "name": "deception-probe sweep",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recall-at-a-fixed-1-fpr": {
+   "name": "recall at a fixed 1% FPR",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llama-3.1": {
+   "name": "Llama 3.1",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hewitt-and-liang": {
+   "name": "Hewitt and Liang",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "control-task-with-randomly-assigned-labels": {
+   "name": "control task with randomly assigned labels",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kramár-et-al.": {
+   "name": "Kramár et al.",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "probe-flash-cascade": {
+   "name": "probe-Flash cascade",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flash": {
+   "name": "Flash",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "activation-classifiers": {
+   "name": "activation classifiers",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "probe-plus-judge-cascade": {
+   "name": "probe-plus-judge cascade",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "threshold": {
+   "name": "threshold",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "glm-4.5-air-style-monitor": {
+   "name": "GLM-4.5-Air-style monitor",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "probe-plus-llm-cascade": {
+   "name": "probe-plus-LLM cascade",
+   "type": "Method",
    "aliases": [],
    "status": "auto"
   }
@@ -37662,6 +37741,36 @@
    "string": 0.615,
    "cosine": 0.872,
    "note": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Llama 3.1",
+   "b": "Llama-3",
+   "b_id": "llama-3",
+   "string": 0.875,
+   "cosine": 0.899,
+   "note": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "threshold",
+   "b": "fixed thresholds",
+   "b_id": "fixed-thresholds",
+   "string": 0.75,
+   "cosine": 0.842,
+   "note": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "probe-plus-LLM cascade",
+   "b": "probe-plus-judge cascade",
+   "b_id": "probe-plus-judge-cascade",
+   "string": 0.826,
+   "cosine": 0.835,
+   "note": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

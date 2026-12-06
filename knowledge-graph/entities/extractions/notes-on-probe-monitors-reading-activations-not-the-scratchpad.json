@@ -1,0 +1,139 @@
+{
+ "note": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3ed467c756308388",
+ "extracted_at": "2026-12-06T11:15:01-05:00",
+ "prompt_tokens": 1973,
+ "completion_tokens": 7016,
+ "reasoning_tokens": 5926,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 157.3,
+ "completion_tokens_all": 7016,
+ "entities": [
+  {
+   "name": "deception-probe sweep",
+   "type": "Method",
+   "quote": "The deception-probe sweep on Llama 3.1 shows AUROC fairly flat across the middle layers"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "AUROC is a stable metric across middle layers while recall at fixed 1% false-positive rate is noisy between adjacent layers."
+  },
+  {
+   "name": "recall at a fixed 1% FPR",
+   "type": "Metric",
+   "quote": "but recall at a fixed 1% FPR swings between roughly 0 and 1 across adjacent layers for some datasets"
+  },
+  {
+   "name": "Llama 3.1",
+   "type": "Tool",
+   "quote": "The deception-probe sweep on Llama 3.1 shows AUROC fairly flat across the middle layers"
+  },
+  {
+   "name": "Hewitt and Liang",
+   "type": "Person",
+   "quote": "Hewitt and Liang argue that a probe's accuracy mixes whether the representation encodes the property"
+  },
+  {
+   "name": "control task with randomly assigned labels",
+   "type": "Method",
+   "quote": "their fix is a control task with randomly assigned labels"
+  },
+  {
+   "name": "Kramár et al.",
+   "type": "Person",
+   "quote": "Kramár et al. report a probe-Flash cascade achieving lower test loss than Flash alone"
+  },
+  {
+   "name": "probe-Flash cascade",
+   "type": "Method",
+   "quote": "Kramár et al. report a probe-Flash cascade achieving lower test loss than Flash alone"
+  },
+  {
+   "name": "Flash",
+   "type": "Tool",
+   "quote": "achieving lower test loss than Flash alone"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI's actual post-incident architecture runs activation classifiers at every sampled token"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic's cybersecurity work created new cyber-specific probes with real-time blocking as a stated option"
+  },
+  {
+   "name": "activation classifiers",
+   "type": "Tool",
+   "quote": "OpenAI's actual post-incident architecture runs activation classifiers at every sampled token"
+  }
+ ],
+ "relations": [
+  {
+   "source": "deception-probe sweep",
+   "relation": "evaluated_on",
+   "target": "Llama 3.1",
+   "quote": "The deception-probe sweep on Llama 3.1 shows AUROC fairly flat across the middle layers",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the sweep is on Llama 3.1 and reports its AUROC."
+  },
+  {
+   "source": "AUROC",
+   "relation": "contrasts_with",
+   "target": "recall at a fixed 1% FPR",
+   "quote": "The deception-probe sweep on Llama 3.1 shows AUROC fairly flat across the middle layers, but recall at a fixed 1% FPR swings between roughly 0 and 1 across adjacent layers for some datasets",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts flat AUROC with swinging recall at fixed 1% FPR."
+  },
+  {
+   "source": "control task with randomly assigned labels",
+   "relation": "proposed_by",
+   "target": "Hewitt and Liang",
+   "quote": "Hewitt and Liang argue that a probe's accuracy mixes whether the representation encodes the property with whether the probe can learn it from almost any representation, and their fix is a control task with randomly assigned labels.",
+   "verifier": "supported",
+   "verifier_reason": "Hewitt and Liang's fix is the control task with random labels."
+  },
+  {
+   "source": "probe-Flash cascade",
+   "relation": "improves_on",
+   "target": "Flash",
+   "quote": "Kramár et al. report a probe-Flash cascade achieving lower test loss than Flash alone while using roughly 1/50th the inference cost",
+   "verifier": "supported",
+   "verifier_reason": "Cascade achieves lower test loss than Flash alone."
+  },
+  {
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "activation classifiers",
+   "quote": "OpenAI's actual post-incident architecture runs activation classifiers at every sampled token escalating to bigger investigators at about 20% of the inference compute being monitored.",
+   "verifier": "supported",
+   "verifier_reason": "OpenAI's architecture runs activation classifiers.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "probe-Flash cascade",
+   "relation": "proposed_by",
+   "target": "Kramár et al.",
+   "quote": "Kramár et al. report a probe-Flash cascade achieving lower test loss than Flash alone while using roughly 1/50th the inference cost",
+   "verifier": "co_mention",
+   "verifier_reason": "Kramár et al. report the cascade; no proposal/introduction is stated."
+  }
+ ]
+}

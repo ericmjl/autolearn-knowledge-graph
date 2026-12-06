@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1160,
+ "completion_tokens": 695,
+ "reasoning_tokens": 448,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.2,
+ "completion_tokens_all": 695,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "deception-probe sweep",
+   "relation": "evaluated_on",
+   "target": "Llama 3.1",
+   "verdict": "supported",
+   "reason": "Quote says the sweep is on Llama 3.1 and reports its AUROC."
+  },
+  {
+   "id": 1,
+   "source": "AUROC",
+   "relation": "contrasts_with",
+   "target": "recall at a fixed 1% FPR",
+   "verdict": "supported",
+   "reason": "Quote contrasts flat AUROC with swinging recall at fixed 1% FPR."
+  },
+  {
+   "id": 2,
+   "source": "control task with randomly assigned labels",
+   "relation": "proposed_by",
+   "target": "Hewitt and Liang",
+   "verdict": "supported",
+   "reason": "Hewitt and Liang's fix is the control task with random labels."
+  },
+  {
+   "id": 3,
+   "source": "probe-Flash cascade",
+   "relation": "improves_on",
+   "target": "Flash",
+   "verdict": "supported",
+   "reason": "Cascade achieves lower test loss than Flash alone."
+  },
+  {
+   "id": 4,
+   "source": "probe-Flash cascade",
+   "relation": "proposed_by",
+   "target": "Kramár et al.",
+   "verdict": "co_mention",
+   "reason": "Kramár et al. report the cascade; no proposal/introduction is stated."
+  },
+  {
+   "id": 5,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "activation classifiers",
+   "verdict": "supported",
+   "reason": "OpenAI's architecture runs activation classifiers."
+  }
+ ]
+}
