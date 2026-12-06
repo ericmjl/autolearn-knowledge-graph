@@ -1,0 +1,30 @@
+{
+ "note": "delayed-safety-regression-not-the-one-shot-win-gates-promotion-of-harness-edits",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 931,
+ "completion_tokens": 265,
+ "reasoning_tokens": 178,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 5.6,
+ "completion_tokens_all": 265,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "one-shot win",
+   "relation": "contrasts_with",
+   "target": "delayed safety regression",
+   "verdict": "supported",
+   "reason": "Quote sets one-shot win against delayed safety regression as distinct concerns."
+  },
+  {
+   "id": 1,
+   "source": "non-regression gate",
+   "relation": "contrasts_with",
+   "target": "delayed safety gate",
+   "verdict": "supported",
+   "reason": "Quote explicitly says the two gates are different layers."
+  }
+ ]
+}

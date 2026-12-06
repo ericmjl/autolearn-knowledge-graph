@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-verification-as-an-architectural-layer-for-llm-agents",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1397,
+ "completion_tokens": 2428,
+ "reasoning_tokens": 1969,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.6,
+ "completion_tokens_all": 2428,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "four-hop stratum",
+   "relation": "part_of",
+   "target": "MuSiQue",
+   "verdict": "supported",
+   "reason": "Quote explicitly places four-hop stratum within MuSiQue."
+  },
+  {
+   "id": 1,
+   "source": "deterministic core",
+   "relation": "evaluated_on",
+   "target": "four-hop stratum",
+   "verdict": "supported",
+   "reason": "Pilot on four-hop stratum shows deterministic core matters."
+  },
+  {
+   "id": 2,
+   "source": "deterministic gate",
+   "relation": "contrasts_with",
+   "target": "LLM judge",
+   "verdict": "supported",
+   "reason": "Verifier splits deterministic gate from optional LLM judge."
+  },
+  {
+   "id": 3,
+   "source": "self-assessment",
+   "relation": "contrasts_with",
+   "target": "asymmetric verification",
+   "verdict": "supported",
+   "reason": "Self-assessment is limited; asymmetric verification is proposed alternative."
+  },
+  {
+   "id": 4,
+   "source": "self-assessment",
+   "relation": "contrasts_with",
+   "target": "ground-truth-constrained verification",
+   "verdict": "supported",
+   "reason": "Self-assessment limited; ground-truth-constrained verification proposed."
+  },
+  {
+   "id": 5,
+   "source": "asymmetric verification",
+   "relation": "contrasts_with",
+   "target": "ground-truth-constrained verification",
+   "verdict": "supported",
+   "reason": "Asymmetric and ground-truth-constrained verification are alternatives."
+  },
+  {
+   "id": 6,
+   "source": "llama-3.1-8b-instant",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "verdict": "supported",
+   "reason": "Executions on MuSiQue four-hop stratum use llama-3.1-8b-instant."
+  },
+  {
+   "id": 7,
+   "source": "VG",
+   "relation": "improves_on",
+   "target": "unverified configurations",
+   "verdict": "supported",
+   "reason": "VG answers 8/10 vs unverified 0/10."
+  },
+  {
+   "id": 8,
+   "source": "Planning",
+   "relation": "contrasts_with",
+   "target": "Verification",
+   "verdict": "supported",
+   "reason": "Planning degrades performance once verification is present."
+  },
+  {
+   "id": 9,
+   "source": "unverified agent",
+   "relation": "contrasts_with",
+   "target": "verified agent",
+   "verdict": "supported",
+   "reason": "Unverified never abstains; verified always states a reason."
+  },
+  {
+   "id": 10,
+   "source": "runtime judging",
+   "relation": "contrasts_with",
+   "target": "gates",
+   "verdict": "supported",
+   "reason": "Gates during construction vs runtime judging for semantic class."
+  },
+  {
+   "id": 11,
+   "source": "self-assessment",
+   "relation": "depends_on",
+   "target": "judge",
+   "verdict": "co_mention",
+   "reason": "Judge condition mentioned, but no dependency asserted."
+  }
+ ]
+}

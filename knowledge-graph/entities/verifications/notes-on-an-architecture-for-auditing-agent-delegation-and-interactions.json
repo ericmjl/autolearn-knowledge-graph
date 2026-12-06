@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-an-architecture-for-auditing-agent-delegation-and-interactions",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 973,
+ "completion_tokens": 311,
+ "reasoning_tokens": 176,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.0,
+ "completion_tokens_all": 311,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Internet-Draft",
+   "relation": "proposed_by",
+   "target": "Mirja Kühlewind",
+   "verdict": "supported",
+   "reason": "Quote says the Internet-Draft is by Mirja Kühlewind and proposes the architecture."
+  },
+  {
+   "id": 1,
+   "source": "Internet-Draft",
+   "relation": "proposed_by",
+   "target": "Henk Birkholz",
+   "verdict": "supported",
+   "reason": "Quote says the Internet-Draft is by Henk Birkholz and proposes the architecture."
+  },
+  {
+   "id": 2,
+   "source": "RATS",
+   "relation": "contrasts_with",
+   "target": "SCITT",
+   "verdict": "supported",
+   "reason": "Quote sets RATS and SCITT against each other as answering different questions."
+  }
+ ]
+}

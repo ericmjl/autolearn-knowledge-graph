@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-dat-dynamic-alpha-tuning-for-hybrid-retrieval-in-retrieval-augmented-generation",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1021,
+ "completion_tokens": 436,
+ "reasoning_tokens": 227,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.0,
+ "completion_tokens_all": 436,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "DAT",
+   "relation": "uses",
+   "target": "BM25",
+   "verdict": "supported",
+   "reason": "Quote says DAT balances dense retrieval and BM25 for each query."
+  },
+  {
+   "id": 1,
+   "source": "DAT",
+   "relation": "uses",
+   "target": "dense retrieval",
+   "verdict": "supported",
+   "reason": "Quote says DAT balances dense retrieval and BM25 for each query."
+  },
+  {
+   "id": 2,
+   "source": "DAT",
+   "relation": "uses",
+   "target": "LLM",
+   "verdict": "supported",
+   "reason": "Quote says DAT leverages a large language model (LLM)."
+  },
+  {
+   "id": 3,
+   "source": "DAT",
+   "relation": "uses",
+   "target": "effectiveness score",
+   "verdict": "co_mention",
+   "reason": "DAT assigns an effectiveness score; it does not use the score."
+  },
+  {
+   "id": 4,
+   "source": "DAT",
+   "relation": "improves_on",
+   "target": "fixed-weighting hybrid retrieval",
+   "verdict": "supported",
+   "reason": "Quote says DAT consistently significantly outperforms fixed-weighting hybrid retrieval."
+  }
+ ]
+}

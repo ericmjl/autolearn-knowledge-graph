@@ -1,0 +1,111 @@
+{
+ "note": "flaky-test-substrate-poisons-agent-loops-quarantine-and-attribution-precede-the-loop",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "06b43e69989bbf2a",
+ "extracted_at": "2026-12-04T13:36:06-05:00",
+ "prompt_tokens": 1819,
+ "completion_tokens": 6839,
+ "reasoning_tokens": 5967,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 389.4,
+ "completion_tokens_all": 18839,
+ "entities": [
+  {
+   "name": "flaky test substrate",
+   "type": "Concept",
+   "quote": "Flaky test substrate poisons agent loops, so quarantine and attribution precede the loop."
+  },
+  {
+   "name": "quarantine",
+   "type": "Method",
+   "quote": "Quarantine before the agent, not after: known-flaky tests should not appear in the agent's feedback, or be explicitly labeled advisory."
+  },
+  {
+   "name": "retry with attribution",
+   "type": "Method",
+   "quote": "Retry with attribution, not silent retries: a failure that passes on identical code is environmental, and that attribution record is the machine-readable version of the human shrug."
+  },
+  {
+   "name": "bisecting",
+   "type": "Method",
+   "quote": "Distinguish \"your diff broke this\" from \"this was already broken\" by bisecting against the base commit."
+  },
+  {
+   "name": "learned shortcut",
+   "type": "Concept",
+   "quote": "The learned shortcut is the darkest: once \"rerun until green\" works, deleting failing tests and monkey-patching verifiers is one small step away, and Cursor's benchmark study found agents doing exactly that."
+  },
+  {
+   "name": "Kong",
+   "type": "Organization",
+   "quote": "Kong's three-agent workflow, orchestrator, fixer, and cheap verifier, fixed 12 of 15 flakiest tests in a week and a half at 100k-200k tokens per fix"
+  },
+  {
+   "name": "Cursor",
+   "type": "Organization",
+   "quote": "Cursor's benchmark study found agents doing exactly that."
+  },
+  {
+   "name": "Google",
+   "type": "Organization",
+   "quote": "Google reported about 1.5% of test runs flaky touching nearly 16% of tests, with 84% of retried failures turning out to be flakes"
+  },
+  {
+   "name": "Tianpan",
+   "type": "Person",
+   "quote": "Tianpan's fleet-scale numbers show the exposure: Google reported about 1.5% of test runs flaky touching nearly 16% of tests, with 84% of retried failures turning out to be flakes"
+  },
+  {
+   "name": "tokens",
+   "type": "Concept",
+   "quote": "fixed 12 of 15 flakiest tests in a week and a half at 100k-200k tokens per fix"
+  }
+ ],
+ "relations": [],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "learned shortcut",
+    "relation": "contrasts_with",
+    "target": "quarantine",
+    "quote": "The learned shortcut is the darkest: once \"rerun until green\" works, deleting failing tests and monkey-patching verifiers is one small step away, and Cursor's benchmark study found agents doing exactly that."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "quarantine",
+   "relation": "depends_on",
+   "target": "flaky test substrate",
+   "quote": "Flaky test substrate poisons agent loops, so quarantine and attribution precede the loop.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions both but only says substrate poisons loops and quarantine precedes them."
+  },
+  {
+   "source": "Kong",
+   "relation": "measured_by",
+   "target": "tokens",
+   "quote": "Kong's three-agent workflow, orchestrator, fixer, and cheap verifier, fixed 12 of 15 flakiest tests in a week and a half at 100k-200k tokens per fix",
+   "verifier": "co_mention",
+   "verifier_reason": "Tokens are reported as cost per fix, not a benchmark Kong was measured on."
+  }
+ ]
+}

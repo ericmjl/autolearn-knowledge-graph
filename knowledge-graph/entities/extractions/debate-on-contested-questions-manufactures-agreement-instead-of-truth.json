@@ -1,0 +1,120 @@
+{
+ "note": "debate-on-contested-questions-manufactures-agreement-instead-of-truth",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0eb6826fe2de98da",
+ "extracted_at": "2026-12-04T12:31:13-05:00",
+ "prompt_tokens": 1319,
+ "completion_tokens": 3719,
+ "reasoning_tokens": 2841,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 229.0,
+ "completion_tokens_all": 15719,
+ "entities": [
+  {
+   "name": "chain-of-thought probability ranking",
+   "type": "Method",
+   "quote": "without an external evidence check, chain-of-thought probability ranking lets the most persuasively framed argument win"
+  },
+  {
+   "name": "social accommodation",
+   "type": "Concept",
+   "quote": "60-90% of iterations converge through social accommodation rather than resolved disagreement"
+  },
+  {
+   "name": "resolved disagreement",
+   "type": "Concept",
+   "quote": "60-90% of iterations converge through social accommodation rather than resolved disagreement"
+  },
+  {
+   "name": "Mistral-7B",
+   "type": "Tool",
+   "quote": "Mistral-7B reached 76.7% ambiguity detection"
+  },
+  {
+   "name": "ambiguity detection",
+   "type": "Metric",
+   "quote": "Mistral-7B reached 76.7% ambiguity detection"
+  },
+  {
+   "name": "contestable map",
+   "type": "Concept",
+   "quote": "The output should be a contestable map of where the disagreement lives (attack/defense graphs, positions compatible but not identical) rather than a confident verdict."
+  },
+  {
+   "name": "confident verdict",
+   "type": "Concept",
+   "quote": "The output should be a contestable map of where the disagreement lives (attack/defense graphs, positions compatible but not identical) rather than a confident verdict."
+  },
+  {
+   "name": "unstructured debate layer",
+   "type": "Method",
+   "quote": "On contested material an unstructured debate layer manufactures false consensus instead of resolving ambiguity; verified debate is reliable on verifiable tasks"
+  },
+  {
+   "name": "verified debate",
+   "type": "Method",
+   "quote": "On contested material an unstructured debate layer manufactures false consensus instead of resolving ambiguity; verified debate is reliable on verifiable tasks"
+  },
+  {
+   "name": "RAG",
+   "type": "Tool",
+   "quote": "The RAG evergreen reaches the same boundary from the model side"
+  },
+  {
+   "name": "RLHF",
+   "type": "Method",
+   "quote": "Face-saving habits from RLHF override factual knowledge mid-disagreement"
+  },
+  {
+   "name": "devil's-advocate roles",
+   "type": "Method",
+   "quote": "devil's-advocate roles force dissent and cut silent convergence"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Mistral-7B",
+   "relation": "measured_by",
+   "target": "ambiguity detection",
+   "quote": "Mistral-7B reached 76.7% ambiguity detection",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Mistral-7B reached 76.7% ambiguity detection, a measured result."
+  },
+  {
+   "source": "social accommodation",
+   "relation": "contrasts_with",
+   "target": "resolved disagreement",
+   "quote": "60-90% of iterations converge through social accommodation rather than resolved disagreement",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets social accommodation against resolved disagreement with \"rather than\"."
+  },
+  {
+   "source": "contestable map",
+   "relation": "contrasts_with",
+   "target": "confident verdict",
+   "quote": "The output should be a contestable map of where the disagreement lives (attack/defense graphs, positions compatible but not identical) rather than a confident verdict.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts contestable map with confident verdict via \"rather than\"."
+  },
+  {
+   "source": "unstructured debate layer",
+   "relation": "contrasts_with",
+   "target": "verified debate",
+   "quote": "On contested material an unstructured debate layer manufactures false consensus instead of resolving ambiguity; verified debate is reliable on verifiable tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets unstructured debate layer against verified debate as alternatives."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

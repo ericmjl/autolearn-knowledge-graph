@@ -1,0 +1,125 @@
+{
+ "note": "notes-on-fresh-memory-stale-plans-dependency-scoped-validation-for-distributed-llm-agent-memory",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "eb5b31a9f3c9e704",
+ "extracted_at": "2026-12-05T02:15:40-05:00",
+ "prompt_tokens": 1817,
+ "completion_tokens": 4451,
+ "reasoning_tokens": 3642,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 320.5,
+ "completion_tokens_all": 16451,
+ "entities": [
+  {
+   "name": "stale-plan execution",
+   "type": "Concept",
+   "quote": "The authors call this stale-plan execution and introduce PlanFence"
+  },
+  {
+   "name": "PlanFence",
+   "type": "Method",
+   "quote": "introduce PlanFence, a dependency-scoped action-validation protocol"
+  },
+  {
+   "name": "freshness-only executor",
+   "type": "Concept",
+   "quote": "a freshness-only executor issued an obsolete action in every task"
+  },
+  {
+   "name": "centralized lineage",
+   "type": "Method",
+   "quote": "centralized lineage and PlanFence each completed 30/30"
+  },
+  {
+   "name": "owner-head freshness",
+   "type": "Concept",
+   "quote": "owner-head freshness issued the stale action"
+  },
+  {
+   "name": "stall",
+   "type": "Metric",
+   "quote": "median stall from 115.5 to 67.8 ms/action"
+  },
+  {
+   "name": "traffic",
+   "type": "Metric",
+   "quote": "traffic near 8.1 KiB/action"
+  }
+ ],
+ "relations": [
+  {
+   "source": "PlanFence",
+   "relation": "improves_on",
+   "target": "freshness-only executor",
+   "quote": "a freshness-only executor issued an obsolete action in every task, while PlanFence and centralized lineage completed all tasks with no invalid action.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts PlanFence's clean completion with freshness-only executor's obsolete actions."
+  },
+  {
+   "source": "freshness-only executor",
+   "relation": "contrasts_with",
+   "target": "centralized lineage",
+   "quote": "a freshness-only executor issued an obsolete action in every task, while PlanFence and centralized lineage completed all tasks with no invalid action.",
+   "verifier": "supported",
+   "verifier_reason": "Freshness-only executor is set against centralized lineage (and PlanFence) in the same clause."
+  },
+  {
+   "source": "owner-head freshness",
+   "relation": "contrasts_with",
+   "target": "centralized lineage",
+   "quote": "owner-head freshness issued the stale action and failed all 30 reservation/fulfillment/deployment tasks; centralized lineage and PlanFence each completed 30/30 with one successful replan per task.",
+   "verifier": "supported",
+   "verifier_reason": "Owner-head freshness failed all tasks while centralized lineage completed 30/30."
+  },
+  {
+   "source": "PlanFence",
+   "relation": "measured_by",
+   "target": "stall",
+   "quote": "PlanFence lowers median stall from 115.5 to 67.8 ms/action at 8 loopback keys",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports PlanFence lowering median stall, a metric it is scored by."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "lineage",
+    "type": "Concept",
+    "quote": "every exact-lineage policy completed 330/330 valid actions"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "owner-head freshness",
+    "relation": "contrasts_with",
+    "target": "lineage",
+    "quote": "Local replicas and owner-head freshness without lineage issued 330/330 invalid actions in the controlled replay, while every exact-lineage policy completed 330/330 valid actions."
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "PlanFence",
+    "relation": "measured_by",
+    "target": "traffic",
+    "quote": "with traffic near 8.1 KiB/action versus 16.4-81.7 KiB/action"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

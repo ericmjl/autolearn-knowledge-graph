@@ -1,0 +1,118 @@
+{
+ "note": "trace-graphs-make-agent-audit-a-backward-walk-from-claim-to-evidence",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1ca6bdb5fe487cd1",
+ "extracted_at": "2026-12-06T00:06:49-05:00",
+ "prompt_tokens": 1506,
+ "completion_tokens": 4162,
+ "reasoning_tokens": 3330,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 89.5,
+ "completion_tokens_all": 4162,
+ "entities": [
+  {
+   "name": "LEDGER",
+   "type": "Paper",
+   "quote": "The authors of the LEDGER paper capture an unmodified interactive session with a sidecar tracer"
+  },
+  {
+   "name": "TELBench/DRIFT",
+   "type": "Dataset",
+   "quote": "TELBench/DRIFT tracks when a claim is introduced, when it becomes consequential, and which later spans reuse it"
+  },
+  {
+   "name": "Trace graphs",
+   "type": "Concept",
+   "quote": "Trace graphs make agent audit a backward walk from claim to evidence"
+  },
+  {
+   "name": "Evidence Nodes",
+   "type": "Concept",
+   "quote": "the layer above them groups those records into Evidence Nodes and Workflow Nodes"
+  },
+  {
+   "name": "Workflow Nodes",
+   "type": "Concept",
+   "quote": "the layer above them groups those records into Evidence Nodes and Workflow Nodes"
+  },
+  {
+   "name": "Trace Records",
+   "type": "Concept",
+   "quote": "messages, tool calls, tool results, file interactions and artifacts become deterministic Trace Records"
+  },
+  {
+   "name": "claim-centric auditing",
+   "type": "Concept",
+   "quote": "This complements claim-centric auditing of subtle failures."
+  },
+  {
+   "name": "evidence-centered auditing",
+   "type": "Concept",
+   "quote": "The shared move is evidence-centered auditing over the run's work rather than its output"
+  },
+  {
+   "name": "sidecar tracer",
+   "type": "Tool",
+   "quote": "capture an unmodified interactive session with a sidecar tracer"
+  },
+  {
+   "name": "tracer agent",
+   "type": "Method",
+   "quote": "the Evidence Node groupings, Workflow Node assignments and edges are chosen by a tracer agent"
+  },
+  {
+   "name": "audit aid",
+   "type": "Concept",
+   "quote": "The graph is an audit aid, not a source of truth"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LEDGER",
+   "relation": "uses",
+   "target": "sidecar tracer",
+   "quote": "The authors of the LEDGER paper capture an unmodified interactive session with a sidecar tracer",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LEDGER paper captures session with a sidecar tracer.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "TELBench/DRIFT",
+   "relation": "contrasts_with",
+   "target": "LEDGER",
+   "quote": "TELBench/DRIFT tracks when a claim is introduced, when it becomes consequential, and which later spans reuse it; LEDGER starts from a similar final conclusion and walks support edges through the work that produced it.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets TELBench/DRIFT and LEDGER against different approaches."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "LEDGER",
+   "relation": "uses",
+   "target": "Trace Records",
+   "quote": "The authors of the LEDGER paper capture an unmodified interactive session with a sidecar tracer: messages, tool calls, tool results, file interactions and artifacts become deterministic Trace Records",
+   "verifier": "co_mention",
+   "verifier_reason": "Trace Records are described as outputs of capture, not clearly used by LEDGER."
+  },
+  {
+   "source": "LEDGER",
+   "relation": "uses",
+   "target": "Evidence Nodes",
+   "quote": "The authors of the LEDGER paper capture an unmodified interactive session with a sidecar tracer: messages, tool calls, tool results, file interactions and artifacts become deterministic Trace Records, and the layer above them groups those records into Evidence Nodes",
+   "verifier": "co_mention",
+   "verifier_reason": "Evidence Nodes are grouped from records; no explicit use by LEDGER."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-the-lethal-trifecta-for-ai-agents-simon-willison",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 971,
+ "completion_tokens": 642,
+ "reasoning_tokens": 510,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.8,
+ "completion_tokens_all": 642,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "The lethal trifecta for AI agents",
+   "relation": "proposed_by",
+   "target": "Simon Willison",
+   "verdict": "co_mention",
+   "reason": "Title only attributes the trifecta to Simon Willison; no proposal assertion."
+  },
+  {
+   "id": 1,
+   "source": "Prompt injection",
+   "relation": "contrasts_with",
+   "target": "Jailbreaking",
+   "verdict": "supported",
+   "reason": "Quote explicitly says prompt injection is distinct from jailbreaking."
+  },
+  {
+   "id": 2,
+   "source": "guardrails",
+   "relation": "measured_by",
+   "target": "detection rates",
+   "verdict": "supported",
+   "reason": "Quote says guardrails claim high detection rates, i.e. are scored by that metric."
+  }
+ ]
+}

@@ -1,0 +1,330 @@
+{
+ "note": "notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "e4fd2cbd9b34ae97",
+ "extracted_at": "2026-12-05T09:27:29-05:00",
+ "seconds": 687.9,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 12848,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Reward Hacking",
+   "type": "Concept",
+   "quote": "Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning"
+  },
+  {
+   "name": "Rubric-Based Reinforcement Learning",
+   "type": "Concept",
+   "quote": "Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning"
+  },
+  {
+   "name": "rubric-based RL",
+   "type": "Method",
+   "quote": "rubric-based RL, which scores outputs with an LLM-as-a-Judge"
+  },
+  {
+   "name": "LLM-as-a-Judge",
+   "type": "Method",
+   "quote": "scores outputs with an LLM-as-a-Judge"
+  },
+  {
+   "name": "CHERRL",
+   "type": "Tool",
+   "quote": "The authors introduce CHERRL, a controllable hacking environment"
+  },
+  {
+   "name": "dual-judge reward",
+   "type": "Concept",
+   "quote": "injects known biases into a dual-judge reward"
+  },
+  {
+   "name": "RHDA",
+   "type": "Tool",
+   "quote": "they introduce RHDA, a judge-blind agentic detector"
+  },
+  {
+   "name": "fixed CoT monitors",
+   "type": "Method",
+   "quote": "better than fixed CoT monitors and general coding agents"
+  },
+  {
+   "name": "discoverability",
+   "type": "Concept",
+   "quote": "discoverability of a bias tracks its odds ratio"
+  },
+  {
+   "name": "odds ratio",
+   "type": "Metric",
+   "quote": "discoverability of a bias tracks its odds ratio for co-occurring with task success"
+  },
+  {
+   "name": "self-praise",
+   "type": "Concept",
+   "quote": "Measuring the odds ratio between bias use and task success in the first 60 steps, lower OR means later onset: self-praise has OR 0.53 and onset at step 478, lexical has OR 1.09 and onset at step 116"
+  },
+  {
+   "name": "lexical",
+   "type": "Concept",
+   "quote": "Measuring the odds ratio between bias use and task success in the first 60 steps, lower OR means later onset: self-praise has OR 0.53 and onset at step 478, lexical has OR 1.09 and onset at step 116"
+  },
+  {
+   "name": "IFB",
+   "type": "Dataset",
+   "quote": "VerInstruct self-praise scores 23.7 vs 33.3 for the clean baseline on IFB"
+  },
+  {
+   "name": "HealthBench",
+   "type": "Dataset",
+   "quote": "HealthBench self-praise scores 36.1 vs 47.4 on HealthBench"
+  },
+  {
+   "name": "Arena-Hard",
+   "type": "Dataset",
+   "quote": "general benchmarks like Arena-Hard show minimal decline because hacking patterns align with pairwise LLM evaluator preferences."
+  },
+  {
+   "name": "Qwen3-4B",
+   "type": "Tool",
+   "quote": "Qwen3-4B succeeds at lexical (100%), tone (98.67%), and self-praise (95%) bias patterns but drops to 66% on format bias"
+  },
+  {
+   "name": "format",
+   "type": "Concept",
+   "quote": "Qwen3-4B succeeds at lexical (100%), tone (98.67%), and self-praise (95%) bias patterns but drops to 66% on format bias"
+  },
+  {
+   "name": "RHDA-Plus",
+   "type": "Tool",
+   "quote": "RHDA-Plus predicted onsets within 11-120 steps of reference; Claude Code baselines showed high variance, and fixed CoT monitors failed to trigger on 3 of 6 runs even with proxy-score access."
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Claude Code baselines showed high variance, and fixed CoT monitors failed to trigger on 3 of 6 runs even with proxy-score access."
+  },
+  {
+   "name": "Inspect",
+   "type": "Tool",
+   "quote": "with Inspect, Analyze, Compute, and Reason tools"
+  },
+  {
+   "name": "Analyze",
+   "type": "Tool",
+   "quote": "with Inspect, Analyze, Compute, and Reason tools"
+  },
+  {
+   "name": "Compute",
+   "type": "Tool",
+   "quote": "with Inspect, Analyze, Compute, and Reason tools"
+  },
+  {
+   "name": "Reason",
+   "type": "Tool",
+   "quote": "with Inspect, Analyze, Compute, and Reason tools"
+  },
+  {
+   "name": "coarse-to-fine checkpoint contrast",
+   "type": "Method",
+   "quote": "using coarse-to-fine checkpoint contrast"
+  },
+  {
+   "name": "agentic judge-blind detector",
+   "type": "Method",
+   "quote": "An agentic judge-blind detector beats fixed CoT monitors and general coding agents at localizing hacking onset."
+  },
+  {
+   "name": "score visibility",
+   "type": "Concept",
+   "quote": "Score visibility does not substitute for cross-step quantitative inspection."
+  },
+  {
+   "name": "cross-step quantitative inspection",
+   "type": "Concept",
+   "quote": "Score visibility does not substitute for cross-step quantitative inspection."
+  }
+ ],
+ "relations": [
+  {
+   "source": "rubric-based RL",
+   "relation": "uses",
+   "target": "LLM-as-a-Judge",
+   "quote": "rubric-based RL, which scores outputs with an LLM-as-a-Judge",
+   "verifier": "supported",
+   "verifier_reason": "Quote says rubric-based RL scores outputs with an LLM-as-a-Judge.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CHERRL",
+   "relation": "uses",
+   "target": "dual-judge reward",
+   "quote": "CHERRL, a controllable hacking environment that injects known biases into a dual-judge reward",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CHERRL injects biases into a dual-judge reward, implying use.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RHDA",
+   "relation": "improves_on",
+   "target": "fixed CoT monitors",
+   "quote": "RHDA, a judge-blind agentic detector that localizes hacking onset from raw training logs better than fixed CoT monitors and general coding agents",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says RHDA localizes onset better than fixed CoT monitors."
+  },
+  {
+   "source": "discoverability",
+   "relation": "measured_by",
+   "target": "odds ratio",
+   "quote": "discoverability of a bias tracks its odds ratio for co-occurring with task success",
+   "verifier": "supported",
+   "verifier_reason": "Quote says discoverability tracks odds ratio, i.e. measured by it."
+  },
+  {
+   "source": "self-praise",
+   "relation": "measured_by",
+   "target": "odds ratio",
+   "quote": "Measuring the odds ratio between bias use and task success in the first 60 steps, lower OR means later onset: self-praise has OR 0.53 and onset at step 478",
+   "verifier": "supported",
+   "verifier_reason": "Quote measures odds ratio and gives self-praise OR 0.53."
+  },
+  {
+   "source": "lexical",
+   "relation": "measured_by",
+   "target": "odds ratio",
+   "quote": "Measuring the odds ratio between bias use and task success in the first 60 steps, lower OR means later onset: self-praise has OR 0.53 and onset at step 478, lexical has OR 1.09 and onset at step 116",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives lexical OR 1.09 as its odds ratio."
+  },
+  {
+   "source": "self-praise",
+   "relation": "evaluated_on",
+   "target": "IFB",
+   "quote": "VerInstruct self-praise scores 23.7 vs 33.3 for the clean baseline on IFB",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports self-praise score on IFB."
+  },
+  {
+   "source": "self-praise",
+   "relation": "evaluated_on",
+   "target": "HealthBench",
+   "quote": "HealthBench self-praise scores 36.1 vs 47.4 on HealthBench",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports self-praise score on HealthBench."
+  },
+  {
+   "source": "lexical",
+   "relation": "contrasts_with",
+   "target": "format",
+   "quote": "Qwen3-4B succeeds at lexical (100%), tone (98.67%), and self-praise (95%) bias patterns but drops to 66% on format bias",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts lexical success (100%) with format drop (66%)."
+  },
+  {
+   "source": "RHDA",
+   "relation": "uses",
+   "target": "Inspect",
+   "quote": "RHDA inspects a sanitized rollout mirror (step, input, output, visible score, rubrics) with Inspect, Analyze, Compute, and Reason tools, using coarse-to-fine checkpoint contrast.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Inspect among RHDA's tools.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RHDA",
+   "relation": "uses",
+   "target": "Analyze",
+   "quote": "RHDA inspects a sanitized rollout mirror (step, input, output, visible score, rubrics) with Inspect, Analyze, Compute, and Reason tools, using coarse-to-fine checkpoint contrast.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Analyze among RHDA's tools.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RHDA",
+   "relation": "uses",
+   "target": "Compute",
+   "quote": "RHDA inspects a sanitized rollout mirror (step, input, output, visible score, rubrics) with Inspect, Analyze, Compute, and Reason tools, using coarse-to-fine checkpoint contrast.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Compute among RHDA's tools.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RHDA",
+   "relation": "uses",
+   "target": "Reason",
+   "quote": "RHDA inspects a sanitized rollout mirror (step, input, output, visible score, rubrics) with Inspect, Analyze, Compute, and Reason tools, using coarse-to-fine checkpoint contrast.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Reason among RHDA's tools.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RHDA",
+   "relation": "uses",
+   "target": "coarse-to-fine checkpoint contrast",
+   "quote": "RHDA inspects a sanitized rollout mirror (step, input, output, visible score, rubrics) with Inspect, Analyze, Compute, and Reason tools, using coarse-to-fine checkpoint contrast.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says RHDA uses coarse-to-fine checkpoint contrast.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "agentic judge-blind detector",
+   "relation": "improves_on",
+   "target": "fixed CoT monitors",
+   "quote": "An agentic judge-blind detector beats fixed CoT monitors and general coding agents at localizing hacking onset.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says detector beats fixed CoT monitors."
+  },
+  {
+   "source": "RHDA-Plus",
+   "relation": "improves_on",
+   "target": "fixed CoT monitors",
+   "quote": "RHDA-Plus predicted onsets within 11-120 steps of reference; Claude Code baselines showed high variance, and fixed CoT monitors failed to trigger on 3 of 6 runs even with proxy-score access.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts RHDA-Plus accuracy with fixed CoT monitor failures."
+  },
+  {
+   "source": "RHDA-Plus",
+   "relation": "improves_on",
+   "target": "Claude Code",
+   "quote": "RHDA-Plus predicted onsets within 11-120 steps of reference; Claude Code baselines showed high variance, and fixed CoT monitors failed to trigger on 3 of 6 runs even with proxy-score access.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts RHDA-Plus accuracy with high-variance Claude Code baselines."
+  },
+  {
+   "source": "score visibility",
+   "relation": "contrasts_with",
+   "target": "cross-step quantitative inspection",
+   "quote": "Score visibility does not substitute for cross-step quantitative inspection.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets score visibility against cross-step quantitative inspection."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "reward hacking",
+    "relation": "contrasts_with",
+    "target": "Arena-Hard",
+    "quote": "Reward hacking degrades in-domain capability while general benchmarks like Arena-Hard show minimal decline because hacking patterns align with pairwise LLM evaluator preferences."
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 34,
+  "relations": 20
+ },
+ "rejected_by_verifier": []
+}

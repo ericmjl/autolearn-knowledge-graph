@@ -1,0 +1,62 @@
+{
+ "note": "recalibrated-judges-hold-on-current-traffic-the-holdout-cannot-certify-hidden-failures",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1064,
+ "completion_tokens": 884,
+ "reasoning_tokens": 632,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.5,
+ "completion_tokens_all": 884,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Recalibrated judge",
+   "relation": "improves_on",
+   "target": "Threshold tuning",
+   "verdict": "supported",
+   "reason": "Quote says recalibrated judge survives what threshold tuning cannot."
+  },
+  {
+   "id": 1,
+   "source": "Rubric judge",
+   "relation": "depends_on",
+   "target": "Untouched validation split",
+   "verdict": "co_mention",
+   "reason": "Untouched validation split is mentioned as selection step, not a dependency."
+  },
+  {
+   "id": 2,
+   "source": "Rubric judge",
+   "relation": "measured_by",
+   "target": "π",
+   "verdict": "supported",
+   "reason": "Quote gives rubric judge scores in π, from 0.36 to 0.60."
+  },
+  {
+   "id": 3,
+   "source": "Balanced prompt edits",
+   "relation": "measured_by",
+   "target": "Scott's π",
+   "verdict": "supported",
+   "reason": "Quote explicitly says balanced prompt edits are scored by Scott's π."
+  },
+  {
+   "id": 4,
+   "source": "Reference-free judge",
+   "relation": "measured_by",
+   "target": "π",
+   "verdict": "supported",
+   "reason": "Quote reports reference-free judge reaching π 0.35."
+  },
+  {
+   "id": 5,
+   "source": "Abstention rate",
+   "relation": "contrasts_with",
+   "target": "Holdout",
+   "verdict": "supported",
+   "reason": "Quote sets abstention rate against the holdout's claim as falsifier."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "note": "audit-records-must-live-outside-the-agent-s-boundary",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 949,
+ "completion_tokens": 743,
+ "reasoning_tokens": 614,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.3,
+ "completion_tokens_all": 743,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "WorkOS study",
+   "relation": "uses",
+   "target": "Codex",
+   "verdict": "supported",
+   "reason": "Study ran harnesses including Codex trials; Codex is used in the study."
+  },
+  {
+   "id": 1,
+   "source": "Claude Code",
+   "relation": "contrasts_with",
+   "target": "Codex",
+   "verdict": "supported",
+   "reason": "Quote sets Claude Code and Codex against each other with divergent behavior."
+  },
+  {
+   "id": 2,
+   "source": "ExploitGym",
+   "relation": "measured_by",
+   "target": "auditor agreement",
+   "verdict": "supported",
+   "reason": "Quote reports 94% auditor agreement across ExploitGym tasks."
+  }
+ ]
+}

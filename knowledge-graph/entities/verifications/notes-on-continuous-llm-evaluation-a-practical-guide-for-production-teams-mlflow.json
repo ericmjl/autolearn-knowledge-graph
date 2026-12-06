@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1101,
+ "completion_tokens": 814,
+ "reasoning_tokens": 522,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.2,
+ "completion_tokens_all": 814,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MLflow",
+   "relation": "uses",
+   "target": "LLM evaluation",
+   "verdict": "co_mention",
+   "reason": "Quote says MLflow's guide treats LLM evaluation, not that MLflow uses it."
+  },
+  {
+   "id": 1,
+   "source": "Airbnb",
+   "relation": "uses",
+   "target": "golden dataset",
+   "verdict": "supported",
+   "reason": "Airbnb runs virtual judges against a golden dataset."
+  },
+  {
+   "id": 2,
+   "source": "Airbnb",
+   "relation": "uses",
+   "target": "human labels",
+   "verdict": "supported",
+   "reason": "Airbnb measures agreement with human labels."
+  },
+  {
+   "id": 3,
+   "source": "LLM judges",
+   "relation": "depends_on",
+   "target": "calibration",
+   "verdict": "supported",
+   "reason": "LLM judges need calibration before being trusted."
+  },
+  {
+   "id": 4,
+   "source": "LLM judges",
+   "relation": "uses",
+   "target": "human labels",
+   "verdict": "supported",
+   "reason": "LLM judges are calibrated against human labels."
+  },
+  {
+   "id": 5,
+   "source": "production evaluation",
+   "relation": "uses",
+   "target": "live traffic",
+   "verdict": "supported",
+   "reason": "Production evaluation samples live traffic."
+  },
+  {
+   "id": 6,
+   "source": "production evaluation",
+   "relation": "uses",
+   "target": "human review queue",
+   "verdict": "supported",
+   "reason": "Flagged traces are routed to a human review queue."
+  },
+  {
+   "id": 7,
+   "source": "Airbnb",
+   "relation": "uses",
+   "target": "live traffic",
+   "verdict": "supported",
+   "reason": "Airbnb samples live, de-identified traffic daily."
+  }
+ ]
+}

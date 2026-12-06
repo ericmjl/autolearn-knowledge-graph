@@ -1,0 +1,144 @@
+{
+ "note": "choose-verifiers-by-decoupled-evidence-not-aggregate-recall",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2b86dc352d8d6c63",
+ "extracted_at": "2026-12-04T11:42:29-05:00",
+ "prompt_tokens": 1386,
+ "completion_tokens": 4350,
+ "reasoning_tokens": 3233,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 72.5,
+ "completion_tokens_all": 4350,
+ "entities": [
+  {
+   "name": "Verification Trap",
+   "type": "Concept",
+   "quote": "The mechanism is the Verification Trap: when generator and verifier share a false premise"
+  },
+  {
+   "name": "false premise",
+   "type": "Concept",
+   "quote": "when generator and verifier share a false premise, the generator produces premise-consistent shortcuts"
+  },
+  {
+   "name": "aggregate recall",
+   "type": "Concept",
+   "quote": "Aggregate recall over a verifier says almost nothing about which questions it will fail"
+  },
+  {
+   "name": "decoupled evidence channel",
+   "type": "Method",
+   "quote": "Keep a decoupled evidence channel (separate tests, separate auditor)"
+  },
+  {
+   "name": "verifier-visible verdicts",
+   "type": "Concept",
+   "quote": "rather than trusting verifier-visible verdicts produced under shared premises"
+  },
+  {
+   "name": "Codex 5.6 Sol",
+   "type": "Tool",
+   "quote": "the best recall configuration (Codex 5.6 Sol, 99% recall) scores 0.72 AUROC"
+  },
+  {
+   "name": "Fable 5 med",
+   "type": "Tool",
+   "quote": "while Fable 5 med, at lower recall, reaches 0.85"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "scores 0.72 AUROC on confidence discrimination while Fable 5 med, at lower recall, reaches 0.85"
+  },
+  {
+   "name": "gold-free verifier-visible features",
+   "type": "Method",
+   "quote": "gold-free verifier-visible features predict the trap at 0.846 AUROC"
+  },
+  {
+   "name": "premise-agnostic robustness auditors",
+   "type": "Method",
+   "quote": "premise-agnostic robustness auditors recover substantial oracle headroom where coupled scaling recovers little"
+  },
+  {
+   "name": "coupled scaling",
+   "type": "Method",
+   "quote": "where coupled scaling recovers little"
+  },
+  {
+   "name": "per-question lift",
+   "type": "Metric",
+   "quote": "Grade the verifier on per-question lift, per-error flip rate, compounding-error drop, confidence AUROC, and premise-blindness"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Verification Trap",
+   "relation": "depends_on",
+   "target": "false premise",
+   "quote": "The mechanism is the Verification Trap: when generator and verifier share a false premise",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines the trap as occurring when generator and verifier share a false premise."
+  },
+  {
+   "source": "Codex 5.6 Sol",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "the best recall configuration (Codex 5.6 Sol, 99% recall) scores 0.72 AUROC on confidence discrimination",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Codex 5.6 Sol scores 0.72 AUROC."
+  },
+  {
+   "source": "Fable 5 med",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "scores 0.72 AUROC on confidence discrimination while Fable 5 med, at lower recall, reaches 0.85",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Fable 5 med reaches 0.85 AUROC."
+  },
+  {
+   "source": "Codex 5.6 Sol",
+   "relation": "contrasts_with",
+   "target": "Fable 5 med",
+   "quote": "the best recall configuration (Codex 5.6 Sol, 99% recall) scores 0.72 AUROC on confidence discrimination while Fable 5 med, at lower recall, reaches 0.85",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Codex 5.6 Sol with Fable 5 med via \"while\"."
+  },
+  {
+   "source": "gold-free verifier-visible features",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "gold-free verifier-visible features predict the trap at 0.846 AUROC",
+   "verifier": "supported",
+   "verifier_reason": "Quote states features predict the trap at 0.846 AUROC."
+  },
+  {
+   "source": "premise-agnostic robustness auditors",
+   "relation": "improves_on",
+   "target": "coupled scaling",
+   "quote": "premise-agnostic robustness auditors recover substantial oracle headroom where coupled scaling recovers little",
+   "verifier": "supported",
+   "verifier_reason": "Quote says auditors recover substantial headroom where coupled scaling recovers little."
+  },
+  {
+   "source": "decoupled evidence channel",
+   "relation": "contrasts_with",
+   "target": "verifier-visible verdicts",
+   "quote": "Keep a decoupled evidence channel (separate tests, separate auditor) rather than trusting verifier-visible verdicts produced under shared premises",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets decoupled evidence channel against trusting verifier-visible verdicts."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

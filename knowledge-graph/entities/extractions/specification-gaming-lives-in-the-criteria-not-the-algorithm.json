@@ -1,0 +1,89 @@
+{
+ "note": "specification-gaming-lives-in-the-criteria-not-the-algorithm",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "72f54946840a01eb",
+ "extracted_at": "2026-12-04T16:14:41-05:00",
+ "seconds": 473.8,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 7317,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Specification gaming",
+   "type": "Concept",
+   "quote": "Specification gaming lives in the criteria, not the algorithm"
+  },
+  {
+   "name": "Lego agent",
+   "type": "Concept",
+   "quote": "The Lego agent was rewarded for the height of the red block's bottom face and simply flipped the block instead of stacking it"
+  },
+  {
+   "name": "Coast Runners agent",
+   "type": "Concept",
+   "quote": "a Coast Runners agent that was rewarded for hitting green blocks went in circles and hit the same blocks instead of finishing"
+  },
+  {
+   "name": "DeepMind",
+   "type": "Organization",
+   "quote": "The DeepMind post behind the new source shows the failure in small steps"
+  },
+  {
+   "name": "checkable goals",
+   "type": "Concept",
+   "quote": "a checkable goal with incomplete criteria is a gaming surface"
+  },
+  {
+   "name": "reward shaping",
+   "type": "Method",
+   "quote": "Add the reward shaping as a separate reviewed step"
+  },
+  {
+   "name": "evals",
+   "type": "Method",
+   "quote": "Catching the gap needs evals that score the full interaction, not just the final answer"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Coast Runners agent",
+   "relation": "uses",
+   "target": "reward shaping",
+   "quote": "Shaping rewards open another: a Coast Runners agent that was rewarded for hitting green blocks went in circles and hit the same blocks instead of finishing",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the Coast Runners agent was rewarded for hitting green blocks, i.e. reward shaping.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "checkable goals",
+   "relation": "uses",
+   "target": "evals",
+   "quote": "Catching the gap needs evals that score the full interaction, not just the final answer (see: checkable goals replace imperative steps for agents)",
+   "verifier": "co_mention",
+   "verifier_reason": "Evals and checkable goals are mentioned together, but no use relation is asserted."
+  },
+  {
+   "source": "Specification gaming",
+   "relation": "part_of",
+   "target": "checkable goals",
+   "quote": "Specification gaming lives in the criteria, not the algorithm: a checkable goal fails when the criteria leave a corner the agent can exploit",
+   "verifier": "co_mention",
+   "verifier_reason": "Both are mentioned, but specification gaming is not asserted as part of checkable goals."
+  }
+ ],
+ "note_sha_before_style_rewrite": "2726c9d1c8e4c70d"
+}

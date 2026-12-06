@@ -1,0 +1,183 @@
+{
+ "note": "notes-on-acm-agentic-context-management-for-long-horizon-tasks",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cfbc538042a2c37f",
+ "extracted_at": "2026-12-04T19:23:22-05:00",
+ "prompt_tokens": 1693,
+ "completion_tokens": 4794,
+ "reasoning_tokens": 2867,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 73.4,
+ "completion_tokens_all": 4794,
+ "entities": [
+  {
+   "name": "ACM",
+   "type": "Method",
+   "quote": "ACM equips agents with two purpose-built tools: manage_context, which compresses prior turns into a summary while preserving the raw messages in an external file, and query_memory, which retrieves those archived messages on demand."
+  },
+  {
+   "name": "manage_context",
+   "type": "Tool",
+   "quote": "ACM equips agents with two purpose-built tools: manage_context, which compresses prior turns into a summary while preserving the raw messages in an external file, and query_memory, which retrieves those archived messages on demand."
+  },
+  {
+   "name": "query_memory",
+   "type": "Tool",
+   "quote": "ACM equips agents with two purpose-built tools: manage_context, which compresses prior turns into a summary while preserving the raw messages in an external file, and query_memory, which retrieves those archived messages on demand."
+  },
+  {
+   "name": "Qwen3.5-9B",
+   "type": "Tool",
+   "quote": "lifting Qwen3.5-9B by 27% on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over the ReAct baseline"
+  },
+  {
+   "name": "BrowseComp-Plus",
+   "type": "Dataset",
+   "quote": "lifting Qwen3.5-9B by 27% on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over the ReAct baseline"
+  },
+  {
+   "name": "DeepSearchQA",
+   "type": "Dataset",
+   "quote": "lifting Qwen3.5-9B by 27% on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over the ReAct baseline"
+  },
+  {
+   "name": "SWE-Bench Verified",
+   "type": "Dataset",
+   "quote": "lifting Qwen3.5-9B by 27% on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over the ReAct baseline"
+  },
+  {
+   "name": "ReAct",
+   "type": "Method",
+   "quote": "lifting Qwen3.5-9B by 27% on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over the ReAct baseline"
+  },
+  {
+   "name": "GPT-5.5",
+   "type": "Tool",
+   "quote": "GPT-5.5 rarely invokes context management and makes near-zero calls to both manage_context and query_memory; ACM-Post-Trained achieves the highest frequency of management calls"
+  },
+  {
+   "name": "ACM-Post-Trained",
+   "type": "Method",
+   "quote": "ACM-Post-Trained improves Qwen3.5-9B by 27% relative on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over ReAct"
+  },
+  {
+   "name": "teacher-guided dual-constraint pipeline",
+   "type": "Method",
+   "quote": "A teacher-guided dual-constraint pipeline trains the student to know when to compress and when to refrain"
+  }
+ ],
+ "relations": [
+  {
+   "source": "ACM",
+   "relation": "uses",
+   "target": "manage_context",
+   "quote": "ACM equips agents with two purpose-built tools: manage_context, which compresses prior turns into a summary while preserving the raw messages in an external file, and query_memory, which retrieves those archived messages on demand.",
+   "verifier": "supported",
+   "verifier_reason": "ACM equips agents with manage_context as a purpose-built tool.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "ACM",
+   "relation": "uses",
+   "target": "query_memory",
+   "quote": "ACM equips agents with two purpose-built tools: manage_context, which compresses prior turns into a summary while preserving the raw messages in an external file, and query_memory, which retrieves those archived messages on demand.",
+   "verifier": "supported",
+   "verifier_reason": "ACM equips agents with query_memory as a purpose-built tool.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "ACM-Post-Trained",
+   "relation": "improves_on",
+   "target": "ReAct",
+   "quote": "ACM-Post-Trained improves Qwen3.5-9B by 27% relative on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over ReAct",
+   "verifier": "supported",
+   "verifier_reason": "Quote states ACM-Post-Trained improves over ReAct."
+  },
+  {
+   "source": "ACM-Post-Trained",
+   "relation": "evaluated_on",
+   "target": "BrowseComp-Plus",
+   "quote": "ACM-Post-Trained improves Qwen3.5-9B by 27% relative on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over ReAct",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports improvement on BrowseComp-Plus."
+  },
+  {
+   "source": "ACM-Post-Trained",
+   "relation": "evaluated_on",
+   "target": "DeepSearchQA",
+   "quote": "ACM-Post-Trained improves Qwen3.5-9B by 27% relative on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over ReAct",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports improvement on DeepSearchQA."
+  },
+  {
+   "source": "ACM-Post-Trained",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Verified",
+   "quote": "ACM-Post-Trained improves Qwen3.5-9B by 27% relative on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over ReAct",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports improvement on SWE-Bench Verified."
+  },
+  {
+   "source": "GPT-5.5",
+   "relation": "contrasts_with",
+   "target": "ACM-Post-Trained",
+   "quote": "GPT-5.5 rarely invokes context management and makes near-zero calls to both manage_context and query_memory; ACM-Post-Trained achieves the highest frequency of management calls",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts GPT-5.5 and ACM-Post-Trained usage."
+  },
+  {
+   "source": "Qwen3.5-9B",
+   "relation": "evaluated_on",
+   "target": "BrowseComp-Plus",
+   "quote": "lifting Qwen3.5-9B by 27% on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over the ReAct baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote lifts Qwen3.5-9B on BrowseComp-Plus."
+  },
+  {
+   "source": "manage_context",
+   "relation": "part_of",
+   "target": "ACM",
+   "quote": "ACM equips agents with two purpose-built tools: manage_context, which compresses prior turns into a summary while preserving the raw messages in an external file, and query_memory, which retrieves those archived messages on demand.",
+   "verifier": "supported",
+   "verifier_reason": "manage_context is one of ACM's two purpose-built tools."
+  },
+  {
+   "source": "query_memory",
+   "relation": "part_of",
+   "target": "ACM",
+   "quote": "ACM equips agents with two purpose-built tools: manage_context, which compresses prior turns into a summary while preserving the raw messages in an external file, and query_memory, which retrieves those archived messages on demand.",
+   "verifier": "supported",
+   "verifier_reason": "query_memory is one of ACM's two purpose-built tools."
+  },
+  {
+   "source": "Qwen3.5-9B",
+   "relation": "evaluated_on",
+   "target": "DeepSearchQA",
+   "quote": "lifting Qwen3.5-9B by 27% on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over the ReAct baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote lifts Qwen3.5-9B on DeepSearchQA."
+  },
+  {
+   "source": "Qwen3.5-9B",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Verified",
+   "quote": "lifting Qwen3.5-9B by 27% on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over the ReAct baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote lifts Qwen3.5-9B on SWE-Bench Verified."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 12
+ },
+ "rejected_by_verifier": []
+}

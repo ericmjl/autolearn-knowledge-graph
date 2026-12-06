@@ -1,0 +1,38 @@
+{
+ "note": "specification-gaming-lives-in-the-criteria-not-the-algorithm",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 962,
+ "completion_tokens": 604,
+ "reasoning_tokens": 455,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.7,
+ "completion_tokens_all": 604,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Coast Runners agent",
+   "relation": "uses",
+   "target": "reward shaping",
+   "verdict": "supported",
+   "reason": "Quote says the Coast Runners agent was rewarded for hitting green blocks, i.e. reward shaping."
+  },
+  {
+   "id": 1,
+   "source": "checkable goals",
+   "relation": "uses",
+   "target": "evals",
+   "verdict": "co_mention",
+   "reason": "Evals and checkable goals are mentioned together, but no use relation is asserted."
+  },
+  {
+   "id": 2,
+   "source": "Specification gaming",
+   "relation": "part_of",
+   "target": "checkable goals",
+   "verdict": "co_mention",
+   "reason": "Both are mentioned, but specification gaming is not asserted as part of checkable goals."
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "note": "notes-on-rrsi-regularized-recursive-self-improvement-of-agent-harnesses",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "50d57f73eca42e00",
+ "extracted_at": "2026-12-05T09:49:46-05:00",
+ "prompt_tokens": 1857,
+ "completion_tokens": 5159,
+ "reasoning_tokens": 3515,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 87.0,
+ "completion_tokens_all": 5159,
+ "entities": [
+  {
+   "name": "RRSI",
+   "type": "Method",
+   "quote": "RRSI (Regularized Recursive Self-Improvement of Agent Harnesses), from Google Cloud AI Research"
+  },
+  {
+   "name": "Google Cloud AI Research",
+   "type": "Organization",
+   "quote": "RRSI (Regularized Recursive Self-Improvement of Agent Harnesses), from Google Cloud AI Research"
+  },
+  {
+   "name": "Terminal-Bench 2.1",
+   "type": "Dataset",
+   "quote": "RRSI gains 6.0 points on Terminal-Bench 2.1, 4.9 on EngDesign and 1.1 on Harvey LAB"
+  },
+  {
+   "name": "EngDesign",
+   "type": "Dataset",
+   "quote": "RRSI gains 6.0 points on Terminal-Bench 2.1, 4.9 on EngDesign and 1.1 on Harvey LAB"
+  },
+  {
+   "name": "Harvey LAB",
+   "type": "Dataset",
+   "quote": "RRSI gains 6.0 points on Terminal-Bench 2.1, 4.9 on EngDesign and 1.1 on Harvey LAB"
+  },
+  {
+   "name": "Meta-Harness",
+   "type": "Method",
+   "quote": "Meta-Harness adds only 0.9 OOD and AHE and TTHE finish below the unevolved harness."
+  },
+  {
+   "name": "AHE",
+   "type": "Method",
+   "quote": "Meta-Harness adds only 0.9 OOD and AHE and TTHE finish below the unevolved harness."
+  },
+  {
+   "name": "TTHE",
+   "type": "Method",
+   "quote": "Meta-Harness adds only 0.9 OOD and AHE and TTHE finish below the unevolved harness."
+  },
+  {
+   "name": "Gemini 3.5 Flash",
+   "type": "Tool",
+   "quote": "The final coding harness, evolved with Gemini 3.5 Flash, evaluated unchanged with Gemini 3.1 Flash Lite"
+  },
+  {
+   "name": "Gemini 3.1 Flash Lite",
+   "type": "Tool",
+   "quote": "The final coding harness, evolved with Gemini 3.5 Flash, evaluated unchanged with Gemini 3.1 Flash Lite"
+  },
+  {
+   "name": "evolve-set-only tuning",
+   "type": "Concept",
+   "quote": "RRSI produces the lightest evolved harness and needs evolve-set-only tuning."
+  }
+ ],
+ "relations": [
+  {
+   "source": "RRSI",
+   "relation": "proposed_by",
+   "target": "Google Cloud AI Research",
+   "quote": "RRSI (Regularized Recursive Self-Improvement of Agent Harnesses), from Google Cloud AI Research",
+   "verifier": "supported",
+   "verifier_reason": "Quote says RRSI is from Google Cloud AI Research."
+  },
+  {
+   "source": "RRSI",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "quote": "RRSI gains 6.0 points on Terminal-Bench 2.1",
+   "verifier": "supported",
+   "verifier_reason": "Quote says RRSI gains 6.0 points on Terminal-Bench 2.1."
+  },
+  {
+   "source": "RRSI",
+   "relation": "evaluated_on",
+   "target": "EngDesign",
+   "quote": "RRSI gains 6.0 points on Terminal-Bench 2.1, 4.9 on EngDesign and 1.1 on Harvey LAB",
+   "verifier": "supported",
+   "verifier_reason": "Quote says RRSI gains 4.9 points on EngDesign."
+  },
+  {
+   "source": "RRSI",
+   "relation": "evaluated_on",
+   "target": "Harvey LAB",
+   "quote": "RRSI gains 6.0 points on Terminal-Bench 2.1, 4.9 on EngDesign and 1.1 on Harvey LAB",
+   "verifier": "supported",
+   "verifier_reason": "Quote says RRSI gains 1.1 points on Harvey LAB."
+  },
+  {
+   "source": "RRSI",
+   "relation": "improves_on",
+   "target": "Meta-Harness",
+   "quote": "RRSI gains 6.0 points on Terminal-Bench 2.1, 4.9 on EngDesign and 1.1 on Harvey LAB, and improves all six held-out splits, up to 4.7 points out of distribution (43.6 vs 39.7 average) with no held-out regression; Meta-Harness adds only 0.9 OOD",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts RRSI's held-out gains with Meta-Harness's 0.9 OOD."
+  },
+  {
+   "source": "RRSI",
+   "relation": "contrasts_with",
+   "target": "AHE",
+   "quote": "RRSI gains 6.0 points on Terminal-Bench 2.1, 4.9 on EngDesign and 1.1 on Harvey LAB, and improves all six held-out splits, up to 4.7 points out of distribution (43.6 vs 39.7 average) with no held-out regression; Meta-Harness adds only 0.9 OOD and AHE and TTHE finish below the unevolved harness.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets RRSI's held-out gains against AHE finishing below unevolved harness."
+  },
+  {
+   "source": "RRSI",
+   "relation": "contrasts_with",
+   "target": "TTHE",
+   "quote": "RRSI gains 6.0 points on Terminal-Bench 2.1, 4.9 on EngDesign and 1.1 on Harvey LAB, and improves all six held-out splits, up to 4.7 points out of distribution (43.6 vs 39.7 average) with no held-out regression; Meta-Harness adds only 0.9 OOD and AHE and TTHE finish below the unevolved harness.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets RRSI's held-out gains against TTHE finishing below unevolved harness."
+  },
+  {
+   "source": "Gemini 3.5 Flash",
+   "relation": "contrasts_with",
+   "target": "Gemini 3.1 Flash Lite",
+   "quote": "The final coding harness, evolved with Gemini 3.5 Flash, evaluated unchanged with Gemini 3.1 Flash Lite (a smaller model that never took part in the search)",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Gemini 3.5 Flash search with smaller Gemini 3.1 Flash Lite evaluation."
+  },
+  {
+   "source": "RRSI",
+   "relation": "depends_on",
+   "target": "evolve-set-only tuning",
+   "quote": "RRSI produces the lightest evolved harness and needs evolve-set-only tuning.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says RRSI needs evolve-set-only tuning."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 11
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Gemini 3.1 Flash Lite",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "quote": "The final coding harness, evolved with Gemini 3.5 Flash, evaluated unchanged with Gemini 3.1 Flash Lite (a smaller model that never took part in the search) rose from 11.2 to 14.6 on Terminal-Bench 2.1",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says harness evaluated with Gemini 3.1 Flash Lite, not the model itself."
+  },
+  {
+   "source": "RRSI",
+   "relation": "improves_on",
+   "target": "AHE",
+   "quote": "AHE: 3.82M tokens vs 2.42M for RRSI",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only reports token counts for AHE and RRSI, not explicit superiority."
+  }
+ ]
+}

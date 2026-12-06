@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-securing-ai-agents-lessons-from-real-world-deployment",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1359,
+ "completion_tokens": 1908,
+ "reasoning_tokens": 1443,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 42.5,
+ "completion_tokens_all": 1908,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "defense-in-depth framework",
+   "relation": "proposed_by",
+   "target": "Uber",
+   "verdict": "supported",
+   "reason": "Uber describes the defense-in-depth framework, indicating Uber introduced/described it."
+  },
+  {
+   "id": 1,
+   "source": "Uber",
+   "relation": "uses",
+   "target": "small specialized models",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Uber uses small specialized models."
+  },
+  {
+   "id": 2,
+   "source": "Agent Guard",
+   "relation": "uses",
+   "target": "AI Guard",
+   "verdict": "supported",
+   "reason": "Agent Guard invokes AI Guard at critical checkpoints."
+  },
+  {
+   "id": 3,
+   "source": "Agent Guard",
+   "relation": "uses",
+   "target": "LangFx",
+   "verdict": "supported",
+   "reason": "Agent Guard runtime hooks with LangFx."
+  },
+  {
+   "id": 4,
+   "source": "Agent Guard",
+   "relation": "uses",
+   "target": "AI Guard SDK",
+   "verdict": "supported",
+   "reason": "Agent Guard hooks with the AI Guard SDK."
+  },
+  {
+   "id": 5,
+   "source": "explicit intents and constraints",
+   "relation": "proposed_by",
+   "target": "Uber",
+   "verdict": "co_mention",
+   "reason": "Uber found the mitigation; it did not introduce explicit intents/constraints."
+  },
+  {
+   "id": 6,
+   "source": "uniform guardrails and static thresholds",
+   "relation": "contrasts_with",
+   "target": "shadow-mode deployment",
+   "verdict": "co_mention",
+   "reason": "Uniform guardrails failed; shadow-mode deployments are calibration inputs, not direct contrast."
+  },
+  {
+   "id": 7,
+   "source": "uniform guardrails and static thresholds",
+   "relation": "contrasts_with",
+   "target": "traffic replay",
+   "verdict": "co_mention",
+   "reason": "Traffic replay is listed as a calibration source, not set against uniform guardrails."
+  },
+  {
+   "id": 8,
+   "source": "AI Registry",
+   "relation": "contrasts_with",
+   "target": "AI Guard",
+   "verdict": "co_mention",
+   "reason": "Distinct policy roles are named, but not framed as alternatives."
+  },
+  {
+   "id": 9,
+   "source": "AI Guard",
+   "relation": "contrasts_with",
+   "target": "Agent Guard",
+   "verdict": "co_mention",
+   "reason": "Distinct decision/enforcement roles, not a contrast."
+  },
+  {
+   "id": 10,
+   "source": "AI Registry",
+   "relation": "contrasts_with",
+   "target": "Agent Guard",
+   "verdict": "co_mention",
+   "reason": "Distinct administration/enforcement roles, not alternatives."
+  },
+  {
+   "id": 11,
+   "source": "shadow-mode deployment",
+   "relation": "uses",
+   "target": "traffic replay",
+   "verdict": "co_mention",
+   "reason": "Both are listed as calibration means; no uses relation."
+  }
+ ]
+}

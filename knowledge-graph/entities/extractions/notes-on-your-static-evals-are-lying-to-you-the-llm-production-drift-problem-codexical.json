@@ -1,0 +1,138 @@
+{
+ "note": "notes-on-your-static-evals-are-lying-to-you-the-llm-production-drift-problem-codexical",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "b955cc7e48b547a3",
+ "extracted_at": "2026-12-05T16:38:35-05:00",
+ "seconds": 911.2,
+ "chunks": 4,
+ "chunk_errors": [
+  {
+   "chunk": 2,
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "completion_tokens_all": 29357,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Your Static Evals Are Lying to You: The LLM Production Drift Problem",
+   "type": "Paper",
+   "quote": "Notes on: Your Static Evals Are Lying to You: The LLM Production Drift Problem — Codexical"
+  },
+  {
+   "name": "Codexical",
+   "type": "Organization",
+   "quote": "Your Static Evals Are Lying to You: The LLM Production Drift Problem — Codexical"
+  },
+  {
+   "name": "LLM Production Drift Problem",
+   "type": "Concept",
+   "quote": "Your Static Evals Are Lying to You: The LLM Production Drift Problem — Codexical"
+  },
+  {
+   "name": "Static evals",
+   "type": "Concept",
+   "quote": "Static evals go stale at deployment"
+  },
+  {
+   "name": "production LLM behavior",
+   "type": "Concept",
+   "quote": "production LLM behavior drifts through provider updates"
+  },
+  {
+   "name": "provider updates",
+   "type": "Concept",
+   "quote": "production LLM behavior drifts through provider updates"
+  },
+  {
+   "name": "shifting input distributions",
+   "type": "Concept",
+   "quote": "shifting input distributions"
+  },
+  {
+   "name": "prompt accumulation",
+   "type": "Concept",
+   "quote": "prompt accumulation"
+  },
+  {
+   "name": "context-length mismatch",
+   "type": "Concept",
+   "quote": "context-length mismatch"
+  },
+  {
+   "name": "reference dataset of behavioral anchors",
+   "type": "Dataset",
+   "quote": "reference dataset of behavioral anchors evaluated continuously against the model's own baseline"
+  },
+  {
+   "name": "frozen golden set",
+   "type": "Dataset",
+   "quote": "rather than a frozen golden set"
+  },
+  {
+   "name": "model's own baseline",
+   "type": "Concept",
+   "quote": "against the model's own baseline"
+  },
+  {
+   "name": "Eval architecture",
+   "type": "Concept",
+   "quote": "Eval architecture has two jobs: gating deploys and watching production."
+  },
+  {
+   "name": "gating deploys",
+   "type": "Concept",
+   "quote": "Eval architecture has two jobs: gating deploys and watching production."
+  },
+  {
+   "name": "watching production",
+   "type": "Concept",
+   "quote": "the second is watching production, tracking whether the running system behaves the same way it did last week against a fixed reference"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Your Static Evals Are Lying to You: The LLM Production Drift Problem",
+   "relation": "proposed_by",
+   "target": "Codexical",
+   "quote": "Your Static Evals Are Lying to You: The LLM Production Drift Problem — Codexical",
+   "verifier": "supported",
+   "verifier_reason": "Title line attributes the post to Codexical, indicating authorship."
+  },
+  {
+   "source": "reference dataset of behavioral anchors",
+   "relation": "contrasts_with",
+   "target": "frozen golden set",
+   "quote": "reference dataset of behavioral anchors evaluated continuously against the model's own baseline rather than a frozen golden set",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts continuous baseline evaluation with a frozen golden set."
+  },
+  {
+   "source": "gating deploys",
+   "relation": "part_of",
+   "target": "Eval architecture",
+   "quote": "Eval architecture has two jobs: gating deploys and watching production.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists gating deploys as one of two Eval architecture jobs."
+  },
+  {
+   "source": "watching production",
+   "relation": "part_of",
+   "target": "Eval architecture",
+   "quote": "Eval architecture has two jobs: gating deploys and watching production.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists watching production as one of two Eval architecture jobs."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 15,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

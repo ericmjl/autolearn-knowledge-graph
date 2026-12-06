@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-harness-design-for-long-running-apps",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1237,
+ "completion_tokens": 1007,
+ "reasoning_tokens": 597,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.7,
+ "completion_tokens_all": 1007,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "three-agent harness",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "co_mention",
+   "reason": "Anthropic's post describes the harness; it does not say Anthropic introduced it."
+  },
+  {
+   "id": 1,
+   "source": "planner",
+   "relation": "part_of",
+   "target": "three-agent harness",
+   "verdict": "supported",
+   "reason": "Planner is listed as one of the three components of the harness."
+  },
+  {
+   "id": 2,
+   "source": "generator",
+   "relation": "part_of",
+   "target": "three-agent harness",
+   "verdict": "supported",
+   "reason": "Generator is listed as one of the three components of the harness."
+  },
+  {
+   "id": 3,
+   "source": "evaluator",
+   "relation": "part_of",
+   "target": "three-agent harness",
+   "verdict": "supported",
+   "reason": "Evaluator is listed as one of the three components of the harness."
+  },
+  {
+   "id": 4,
+   "source": "evaluator",
+   "relation": "uses",
+   "target": "Playwright",
+   "verdict": "supported",
+   "reason": "Evaluator drives the running app through Playwright."
+  },
+  {
+   "id": 5,
+   "source": "Sonnet 4.5",
+   "relation": "depends_on",
+   "target": "Context resets with structured handoff files",
+   "verdict": "supported",
+   "reason": "Context resets were essential for Sonnet 4.5."
+  },
+  {
+   "id": 6,
+   "source": "Opus 4.5",
+   "relation": "uses",
+   "target": "automatic compaction",
+   "verdict": "supported",
+   "reason": "Opus 4.5 uses a continuous session with the SDK's automatic compaction."
+  },
+  {
+   "id": 7,
+   "source": "Opus 4.5",
+   "relation": "contrasts_with",
+   "target": "Sonnet 4.5",
+   "verdict": "supported",
+   "reason": "Sonnet 4.5's context anxiety is contrasted with Opus 4.5 removing that behavior."
+  },
+  {
+   "id": 8,
+   "source": "evaluator",
+   "relation": "uses",
+   "target": "sprint contract",
+   "verdict": "supported",
+   "reason": "The evaluator negotiates a sprint contract."
+  },
+  {
+   "id": 9,
+   "source": "evaluator",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "co_mention",
+   "reason": "Anthropic's post describes the evaluator; it does not say Anthropic proposed it."
+  }
+ ]
+}

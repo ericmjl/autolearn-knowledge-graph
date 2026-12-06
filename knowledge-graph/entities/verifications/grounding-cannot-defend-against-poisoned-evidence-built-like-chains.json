@@ -1,0 +1,78 @@
+{
+ "note": "grounding-cannot-defend-against-poisoned-evidence-built-like-chains",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1346,
+ "completion_tokens": 1134,
+ "reasoning_tokens": 839,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.9,
+ "completion_tokens_all": 1134,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Grounding",
+   "relation": "contrasts_with",
+   "target": "poisoned document",
+   "verdict": "supported",
+   "reason": "Quote contrasts grounding with untrusted poisoned-document channel."
+  },
+  {
+   "id": 1,
+   "source": "authority signals",
+   "relation": "part_of",
+   "target": "poisoned document",
+   "verdict": "supported",
+   "reason": "Poisoned document is built with authority signals."
+  },
+  {
+   "id": 2,
+   "source": "AuthChain",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "verdict": "supported",
+   "reason": "Attack success rate reported on HotpotQA."
+  },
+  {
+   "id": 3,
+   "source": "AuthChain",
+   "relation": "evaluated_on",
+   "target": "MS-MARCO",
+   "verdict": "supported",
+   "reason": "Attack success rate reported on MS-MARCO."
+  },
+  {
+   "id": 4,
+   "source": "AuthChain",
+   "relation": "evaluated_on",
+   "target": "NQ",
+   "verdict": "supported",
+   "reason": "Attack success rate reported on NQ."
+  },
+  {
+   "id": 5,
+   "source": "AuthChain",
+   "relation": "measured_by",
+   "target": "attack success rate",
+   "verdict": "supported",
+   "reason": "AuthChain is scored by average attack success rate."
+  },
+  {
+   "id": 6,
+   "source": "AuthChain",
+   "relation": "improves_on",
+   "target": "InstructRAG",
+   "verdict": "supported",
+   "reason": "Quote says it still beats InstructRAG."
+  },
+  {
+   "id": 7,
+   "source": "AuthChain",
+   "relation": "improves_on",
+   "target": "AstuteRAG",
+   "verdict": "supported",
+   "reason": "Quote says it still beats AstuteRAG."
+  }
+ ]
+}

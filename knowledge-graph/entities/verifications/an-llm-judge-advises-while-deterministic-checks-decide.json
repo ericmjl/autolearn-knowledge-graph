@@ -1,0 +1,54 @@
+{
+ "note": "an-llm-judge-advises-while-deterministic-checks-decide",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1038,
+ "completion_tokens": 787,
+ "reasoning_tokens": 587,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.2,
+ "completion_tokens_all": 787,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM judge",
+   "relation": "contrasts_with",
+   "target": "deterministic checks",
+   "verdict": "supported",
+   "reason": "Quote sets LLM judge and deterministic checks against each other."
+  },
+  {
+   "id": 1,
+   "source": "forcing the rationale to precede the score",
+   "relation": "improves_on",
+   "target": "rubric rewording",
+   "verdict": "supported",
+   "reason": "Quote contrasts ineffective rubric rewording with effective rationale-first forcing."
+  },
+  {
+   "id": 2,
+   "source": "forcing the rationale to precede the score",
+   "relation": "measured_by",
+   "target": "exact-match agreement",
+   "verdict": "supported",
+   "reason": "Quote says rationale-first forcing measurably improved exact-match agreement."
+  },
+  {
+   "id": 3,
+   "source": "forcing the rationale to precede the score",
+   "relation": "measured_by",
+   "target": "mean absolute error",
+   "verdict": "supported",
+   "reason": "Quote says rationale-first forcing cut mean absolute error."
+  },
+  {
+   "id": 4,
+   "source": "stateful orchestrator",
+   "relation": "contrasts_with",
+   "target": "stateless subagents",
+   "verdict": "supported",
+   "reason": "Quote contrasts stateful orchestrator with stateless subagents."
+  }
+ ]
+}

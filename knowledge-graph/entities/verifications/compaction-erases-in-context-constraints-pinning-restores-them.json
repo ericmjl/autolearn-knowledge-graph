@@ -1,0 +1,54 @@
+{
+ "note": "compaction-erases-in-context-constraints-pinning-restores-them",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1121,
+ "completion_tokens": 563,
+ "reasoning_tokens": 355,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.6,
+ "completion_tokens_all": 563,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Pinning",
+   "relation": "uses",
+   "target": "governance constraints",
+   "verdict": "supported",
+   "reason": "Quote says Constraint Pinning extracts governance constraints into an exempt buffer."
+  },
+  {
+   "id": 1,
+   "source": "Pinning",
+   "relation": "improves_on",
+   "target": "Spotlighting-style provenance prompt",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Pinning beats the Spotlighting-style provenance prompt."
+  },
+  {
+   "id": 2,
+   "source": "Pinning",
+   "relation": "measured_by",
+   "target": "violation",
+   "verdict": "supported",
+   "reason": "Quote reports Pinning restores 0% violation across seven models."
+  },
+  {
+   "id": 3,
+   "source": "Pinning",
+   "relation": "measured_by",
+   "target": "over-refusal",
+   "verdict": "supported",
+   "reason": "Quote reports Pinning completes actions at 1% over-refusal."
+  },
+  {
+   "id": 4,
+   "source": "head_tail",
+   "relation": "contrasts_with",
+   "target": "Recency-truncate",
+   "verdict": "supported",
+   "reason": "Quote contrasts Recency-truncate as worst with head_tail preserving policy."
+  }
+ ]
+}

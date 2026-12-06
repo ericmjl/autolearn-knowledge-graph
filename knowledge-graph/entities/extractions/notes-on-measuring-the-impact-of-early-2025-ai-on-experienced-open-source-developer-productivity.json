@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-measuring-the-impact-of-early-2025-ai-on-experienced-open-source-developer-productivity",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "287131603948b410",
+ "extracted_at": "2026-12-05T06:39:22-05:00",
+ "prompt_tokens": 1654,
+ "completion_tokens": 3550,
+ "reasoning_tokens": 2928,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 67.2,
+ "completion_tokens_all": 3550,
+ "entities": [
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "METR ran a randomized controlled trial of 16 experienced open-source developers"
+  },
+  {
+   "name": "randomized controlled trial",
+   "type": "Method",
+   "quote": "METR ran a randomized controlled trial of 16 experienced open-source developers"
+  },
+  {
+   "name": "Cursor Pro",
+   "type": "Tool",
+   "quote": "primarily Cursor Pro with Claude 3.5/3.7 Sonnet"
+  },
+  {
+   "name": "Claude 3.5/3.7 Sonnet",
+   "type": "Tool",
+   "quote": "primarily Cursor Pro with Claude 3.5/3.7 Sonnet"
+  },
+  {
+   "name": "Benchmarks",
+   "type": "Concept",
+   "quote": "Benchmarks overestimate capabilities (scoped algorithmic tasks)"
+  },
+  {
+   "name": "self-reports",
+   "type": "Concept",
+   "quote": "self-reports are inaccurate and overoptimistic"
+  },
+  {
+   "name": "learning effects",
+   "type": "Concept",
+   "quote": "learning effects that appear after hundreds of hours of tool use"
+  },
+  {
+   "name": "high-quality-standard settings",
+   "type": "Concept",
+   "quote": "The slowdown is most relevant in high-quality-standard, implicit-requirement settings"
+  },
+  {
+   "name": "246 real issues",
+   "type": "Dataset",
+   "quote": "with 246 real issues assigned randomly to allow or disallow AI"
+  }
+ ],
+ "relations": [
+  {
+   "source": "METR",
+   "relation": "uses",
+   "target": "randomized controlled trial",
+   "quote": "METR ran a randomized controlled trial of 16 experienced open-source developers",
+   "verifier": "supported",
+   "verifier_reason": "METR ran a randomized controlled trial.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Cursor Pro",
+   "relation": "uses",
+   "target": "Claude 3.5/3.7 Sonnet",
+   "quote": "primarily Cursor Pro with Claude 3.5/3.7 Sonnet",
+   "verifier": "supported",
+   "verifier_reason": "Quote says primarily Cursor Pro with Claude 3.5/3.7 Sonnet.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "randomized controlled trial",
+   "relation": "evaluated_on",
+   "target": "246 real issues",
+   "quote": "METR ran a randomized controlled trial of 16 experienced open-source developers (repositories averaging 22k+ stars and 1M+ lines of code, worked on for multiple years) with 246 real issues assigned randomly to allow or disallow AI.",
+   "verifier": "co_mention",
+   "verifier_reason": "246 issues are assigned in the trial, not a benchmark it is evaluated on."
+  }
+ ]
+}

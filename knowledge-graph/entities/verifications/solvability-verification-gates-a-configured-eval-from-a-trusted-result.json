@@ -1,0 +1,30 @@
+{
+ "note": "solvability-verification-gates-a-configured-eval-from-a-trusted-result",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 907,
+ "completion_tokens": 451,
+ "reasoning_tokens": 363,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.4,
+ "completion_tokens_all": 451,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "verify_solutions()",
+   "relation": "uses",
+   "target": "solution.sh",
+   "verdict": "supported",
+   "reason": "Quote says verify_solutions() runs ./solution.sh."
+  },
+  {
+   "id": 1,
+   "source": "verify_solutions()",
+   "relation": "uses",
+   "target": "os_type",
+   "verdict": "supported",
+   "reason": "Quote says solution.bat on Windows is selected by os_type metadata."
+  }
+ ]
+}

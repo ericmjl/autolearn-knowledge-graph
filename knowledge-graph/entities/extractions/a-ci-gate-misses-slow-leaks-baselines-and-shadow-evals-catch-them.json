@@ -1,0 +1,108 @@
+{
+ "note": "a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "8c5f95d2672ba87e",
+ "extracted_at": "2026-12-04T10:18:00-05:00",
+ "seconds": 463.4,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 5214,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "CI eval gate",
+   "type": "Concept",
+   "quote": "A green CI eval gate protects the moment of deploy"
+  },
+  {
+   "name": "pass rate",
+   "type": "Metric",
+   "quote": "The deploy-time gate fails the build when pass rate drops below a bar"
+  },
+  {
+   "name": "exact match",
+   "type": "Metric",
+   "quote": "exact match slides from 0.942 to 0.913"
+  },
+  {
+   "name": "known-good baseline",
+   "type": "Concept",
+   "quote": "a known-good baseline captured when a release is blessed"
+  },
+  {
+   "name": "shadow eval",
+   "type": "Method",
+   "quote": "a deterministic-hash shadow eval scoring 5% of live decisions off the hot path"
+  },
+  {
+   "name": "trend watchers",
+   "type": "Method",
+   "quote": "early-warning trend watchers on human override rate, confidence distribution, judge disagreement, and abstention"
+  },
+  {
+   "name": "human override rate",
+   "type": "Metric",
+   "quote": "early-warning trend watchers on human override rate, confidence distribution, judge disagreement, and abstention"
+  },
+  {
+   "name": "two-proportion z-test",
+   "type": "Method",
+   "quote": "a two-proportion z-test on rates and the SE of a difference for continuous metrics"
+  },
+  {
+   "name": "golden set",
+   "type": "Concept",
+   "quote": "the golden set ages while the gate stays green"
+  },
+  {
+   "name": "baselines",
+   "type": "Concept",
+   "quote": "baselines and shadow evals catch the slow leaks the gate cannot see"
+  },
+  {
+   "name": "auto re-baselining",
+   "type": "Concept",
+   "quote": "Auto re-baselining is the one anti-pattern that breaks the loop"
+  }
+ ],
+ "relations": [
+  {
+   "source": "CI eval gate",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "quote": "A green CI eval gate protects the moment of deploy, and nothing after it; baselines and shadow evals catch the slow leaks the gate cannot see. The deploy-time gate fails the build when pass rate drops below a bar",
+   "verifier": "supported",
+   "verifier_reason": "Gate fails the build based on pass rate dropping below a bar."
+  },
+  {
+   "source": "auto re-baselining",
+   "relation": "contrasts_with",
+   "target": "baselines",
+   "quote": "Auto re-baselining is the one anti-pattern that breaks the loop: it lets drift become the new normal, so baselines refresh only when a release is deliberately validated as known-good.",
+   "verifier": "supported",
+   "verifier_reason": "Auto re-baselining is contrasted with deliberate, validated baseline refresh."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "trend watchers",
+   "relation": "uses",
+   "target": "human override rate",
+   "quote": "early-warning trend watchers on human override rate, confidence distribution, judge disagreement, and abstention",
+   "verifier": "supported",
+   "verifier_reason": "Early-warning trend watchers are placed on human override rate and related signals.",
+   "rule": "uses with Metric object dropped"
+  }
+ ],
+ "note_sha_before_style_rewrite": "77b2ff34c3f717c9"
+}

@@ -6,18 +6,20 @@
 # Manual dry-run (writes proposals only, does not edit notes or commit):
 #   LINT_DRY_RUN=1 LINT_OUT_DIR=$HOME/autolearn-knowledge-graph/.kg-tmp/lint-dry ./pipeline/lint_job.sh
 set -u
-cd $HOME/autolearn-knowledge-graph || exit 1
+REPO_DIR="${KG_BASE:-$HOME/autolearn-knowledge-graph}"
+KG_CACHE="${KG_CACHE:-$HOME/.cache/kg-wiki}"
+cd "$REPO_DIR" || exit 1
 export PATH="$HOME/.local/bin:$PATH"
-UV=$HOME/.local/bin/uv
-GIT="git -c user.name=kg-lint -c user.email=kg-lint@example.invalid"
+UV="${UV:-$HOME/.local/bin/uv}"
+GIT="git -c user.name=kg-lint -c user.email=kg-lint@users.noreply.github.com"
 echo "[lint] start $(date -Is)"
-mkdir -p $HOME/.cache/kg-wiki
-exec 9>$HOME/.cache/kg-wiki/kg.lock
+mkdir -p "$KG_CACHE"
+exec 9>"$KG_CACHE/kg.lock"
 if ! flock -w 300 9; then
   echo "[lint] skip: the hourly job still holds the lock after 5 minutes."
   exit 0
 fi
-if ! $HOME/autolearn-knowledge-graph/pipeline/wait_for_ready.sh; then
+if ! "$REPO_DIR/pipeline/wait_for_ready.sh"; then
   echo "[lint] skip: network/Inkling not ready."
   exit 0
 fi
@@ -47,7 +49,7 @@ else
 fi
 echo "[lint] mode=$MODE budget-min=$LEFT_MIN cwd=pipeline/kgindex flags=${FLAGS[*]}"
 timeout $(( LEFT_MIN * 60 + 90 )) \
-  "$UV" run --project $HOME/autolearn-knowledge-graph/pipeline/kgindex --directory $HOME/autolearn-knowledge-graph/pipeline/kgindex \
+  "$UV" run --project "$REPO_DIR/pipeline/kgindex" --directory "$REPO_DIR/pipeline/kgindex" \
   python -m kgindex "${FLAGS[@]}" \
   >.kg-tmp/lint-summary.json 2>.kg-tmp/lint.err
 RC=$?
@@ -73,7 +75,7 @@ OTHER=$(git status --porcelain | grep -v -E ' (knowledge-graph/data/lint-(log|pr
 if [ -n "$OTHER" ]; then
   echo "[lint] unexpected changes, reverting: $OTHER"
   git checkout -- . 2>/dev/null
-  git status --porcelain | grep '^??' | grep -v -E 'lint-(log|proposals)\.jsonl' | cut -c4- | xargs -r -I{} mv {} $HOME/kg-quarantine/ 2>/dev/null
+  git status --porcelain | grep '^??' | grep -v -E 'lint-(log|proposals)\.jsonl' | cut -c4- | xargs -r -I{} mv {} "$HOME/kg-quarantine/" 2>/dev/null
 fi
 $GIT add knowledge-graph/data/lint-log.jsonl knowledge-graph/data/lint-proposals.jsonl evergreen 2>/dev/null
 $GIT commit -qm "Nightly lint (apply) $(date -Is): exit $RC" || true

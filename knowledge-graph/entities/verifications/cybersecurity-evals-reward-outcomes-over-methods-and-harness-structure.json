@@ -1,0 +1,54 @@
+{
+ "note": "cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1055,
+ "completion_tokens": 1062,
+ "reasoning_tokens": 845,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.1,
+ "completion_tokens_all": 1062,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "partial credit",
+   "relation": "improves_on",
+   "target": "Outcome-only grading",
+   "verdict": "supported",
+   "reason": "Quote says outcome-only grading is too coarse and partial credit is awarded instead."
+  },
+  {
+   "id": 1,
+   "source": "ExploitGym",
+   "relation": "uses",
+   "target": "GPT-5.5",
+   "verdict": "supported",
+   "reason": "Quote names GPT-5.5 as one of ExploitGym's auditors."
+  },
+  {
+   "id": 2,
+   "source": "ExploitGym",
+   "relation": "uses",
+   "target": "Opus 4.6",
+   "verdict": "supported",
+   "reason": "Quote names Opus 4.6 as one of ExploitGym's auditors."
+  },
+  {
+   "id": 3,
+   "source": "transcript audits",
+   "relation": "contrasts_with",
+   "target": "reward hacking",
+   "verdict": "wrong_type",
+   "reason": "Audits are run to rule out reward hacking, not set as alternatives."
+  },
+  {
+   "id": 4,
+   "source": "Incalmo",
+   "relation": "evaluated_on",
+   "target": "Multi-Host Bench",
+   "verdict": "supported",
+   "reason": "Quote reports Incalmo success on Multi-Host Bench."
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "note": "held-out-gains-need-both-protocol-stress-and-a-reliability-tail",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6d13fe03d9aa272c",
+ "extracted_at": "2026-12-04T09:29:47-05:00",
+ "prompt_tokens": 1536,
+ "completion_tokens": 5421,
+ "reasoning_tokens": 4239,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 221.6,
+ "completion_tokens_all": 17421,
+ "entities": [
+  {
+   "name": "HarnessEvolve",
+   "type": "Method",
+   "quote": "on SWE-Bench Pro V2, changing issue formatting and tool-output field order drops HarnessEvolve's gain from 8.57 to 3.81 points"
+  },
+  {
+   "name": "CHASE",
+   "type": "Method",
+   "quote": "while CHASE keeps 10.48 of its 11.43-point gain"
+  },
+  {
+   "name": "PRISM",
+   "type": "Method",
+   "quote": "while PRISM gave up some peak and kept a positive selected tail on all three benchmarks"
+  },
+  {
+   "name": "BetterHarness",
+   "type": "Method",
+   "quote": "BetterHarness found the best individual harnesses on both tau^2 domains"
+  },
+  {
+   "name": "SWE-Bench Pro V2",
+   "type": "Dataset",
+   "quote": "on SWE-Bench Pro V2, changing issue formatting and tool-output field order"
+  },
+  {
+   "name": "RelLift95(B)",
+   "type": "Metric",
+   "quote": "RelLift95(B) is the 5th-percentile selected held-out lift over repeated uses"
+  },
+  {
+   "name": "WorstLift",
+   "type": "Metric",
+   "quote": "returned a selected tail of WorstLift -13.5 pp"
+  },
+  {
+   "name": "protocol stress-test",
+   "type": "Concept",
+   "quote": "Held-out harness gains need both a protocol stress-test and a reliability tail"
+  },
+  {
+   "name": "reliability tail",
+   "type": "Concept",
+   "quote": "Held-out harness gains need both a protocol stress-test and a reliability tail"
+  },
+  {
+   "name": "Challenger",
+   "type": "Method",
+   "quote": "so a Challenger searches for a protocol change"
+  },
+  {
+   "name": "tau^2 domains",
+   "type": "Dataset",
+   "quote": "on both tau^2 domains"
+  },
+  {
+   "name": "dense-oracle rule",
+   "type": "Concept",
+   "quote": "the dense-oracle rule with the protocol stress-test added"
+  }
+ ],
+ "relations": [
+  {
+   "source": "BetterHarness",
+   "relation": "evaluated_on",
+   "target": "tau^2 domains",
+   "quote": "BetterHarness found the best individual harnesses on both tau^2 domains",
+   "verifier": "supported",
+   "verifier_reason": "Quote says BetterHarness found best harnesses on both tau^2 domains."
+  },
+  {
+   "source": "HarnessEvolve",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Pro V2",
+   "quote": "on SWE-Bench Pro V2, changing issue formatting and tool-output field order drops HarnessEvolve's gain from 8.57 to 3.81 points",
+   "verifier": "supported",
+   "verifier_reason": "Quote measures HarnessEvolve's gain on SWE-Bench Pro V2."
+  },
+  {
+   "source": "CHASE",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Pro V2",
+   "quote": "on SWE-Bench Pro V2, changing issue formatting and tool-output field order drops HarnessEvolve's gain from 8.57 to 3.81 points, while CHASE keeps 10.48 of its 11.43-point gain",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports CHASE's gain on SWE-Bench Pro V2."
+  },
+  {
+   "source": "BetterHarness",
+   "relation": "contrasts_with",
+   "target": "PRISM",
+   "quote": "BetterHarness found the best individual harnesses on both tau^2 domains yet returned a selected tail of WorstLift -13.5 pp with negative RelLift95, while PRISM gave up some peak and kept a positive selected tail on all three benchmarks",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets BetterHarness and PRISM against each other."
+  },
+  {
+   "source": "protocol stress-test",
+   "relation": "part_of",
+   "target": "dense-oracle rule",
+   "quote": "the dense-oracle rule with the protocol stress-test added",
+   "verifier": "supported",
+   "verifier_reason": "Quote says protocol stress-test was added to dense-oracle rule."
+  },
+  {
+   "source": "CHASE",
+   "relation": "improves_on",
+   "target": "HarnessEvolve",
+   "quote": "on SWE-Bench Pro V2, changing issue formatting and tool-output field order drops HarnessEvolve's gain from 8.57 to 3.81 points, while CHASE keeps 10.48 of its 11.43-point gain",
+   "verifier": "supported",
+   "verifier_reason": "Quote shows CHASE retains more gain than HarnessEvolve."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "checks_version": "c3",
+ "rejected_by_verifier": [
+  {
+   "source": "PRISM",
+   "relation": "uses",
+   "target": "RelLift95(B)",
+   "quote": "The PRISM protocol names the selection-side one: under budget B, the deployer picks the run with the best pre-scorecard statistic, and RelLift95(B) is the 5th-percentile selected held-out lift over repeated uses",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote names RelLift95(B) but does not say PRISM uses it.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "CHASE",
+   "relation": "uses",
+   "target": "Challenger",
+   "quote": "CHASE names the protocol-side one: a harness whose gain comes from formatting conventions survives held-out scoring unchanged, so a Challenger searches for a protocol change",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions Challenger but does not say CHASE uses it."
+  }
+ ]
+}

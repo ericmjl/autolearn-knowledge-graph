@@ -1,0 +1,54 @@
+{
+ "note": "judge-calibration-re-baselines-on-judge-change-task-mix-shift-or-slice-failure",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1012,
+ "completion_tokens": 743,
+ "reasoning_tokens": 527,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.7,
+ "completion_tokens_all": 743,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Calibration drift",
+   "relation": "measured_by",
+   "target": "Agreement",
+   "verdict": "supported",
+   "reason": "Quote defines calibration drift as judge-human agreement decaying >0.05."
+  },
+  {
+   "id": 1,
+   "source": "Agreement",
+   "relation": "measured_by",
+   "target": "Matthews",
+   "verdict": "supported",
+   "reason": "Agreement must clear Matthews 0.6 for alerts to fire."
+  },
+  {
+   "id": 2,
+   "source": "Agreement",
+   "relation": "measured_by",
+   "target": "rank correlation",
+   "verdict": "supported",
+   "reason": "Agreement must clear rank correlation 0.7 as an alternative threshold."
+  },
+  {
+   "id": 3,
+   "source": "chance-corrected agreement",
+   "relation": "contrasts_with",
+   "target": "single average score",
+   "verdict": "supported",
+   "reason": "\"rather than a single average score\" sets the two against each other."
+  },
+  {
+   "id": 4,
+   "source": "re-calibration",
+   "relation": "contrasts_with",
+   "target": "monthly cadence",
+   "verdict": "supported",
+   "reason": "\"rather than waiting for the monthly cadence\" contrasts the two."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "note": "grounding-alone-cannot-show-which-source-controlled-the-answer",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1302,
+ "completion_tokens": 1375,
+ "reasoning_tokens": 1037,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.4,
+ "completion_tokens_all": 1375,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CDD",
+   "relation": "improves_on",
+   "target": "Standard RAG",
+   "verdict": "supported",
+   "reason": "Quote directly compares CDD 62.0% vs Standard RAG 15.0%."
+  },
+  {
+   "id": 1,
+   "source": "CDD",
+   "relation": "evaluated_on",
+   "target": "TruthfulQA",
+   "verdict": "supported",
+   "reason": "Quote ties TruthfulQA context/N=500 to CDD and Standard RAG scores."
+  },
+  {
+   "id": 2,
+   "source": "CDD",
+   "relation": "evaluated_on",
+   "target": "Epi-Scale",
+   "verdict": "supported",
+   "reason": "Quote explicitly places CDD on Epi-Scale synthetic stress test."
+  },
+  {
+   "id": 3,
+   "source": "CDD",
+   "relation": "evaluated_on",
+   "target": "Entity Swap",
+   "verdict": "supported",
+   "reason": "Quote reports CDD 88.0% on Entity Swap vs baseline."
+  },
+  {
+   "id": 4,
+   "source": "CDD",
+   "relation": "evaluated_on",
+   "target": "Logical Contradiction",
+   "verdict": "supported",
+   "reason": "Quote reports CDD 83.2% on Logical Contradiction."
+  },
+  {
+   "id": 5,
+   "source": "CDD",
+   "relation": "measured_by",
+   "target": "macro",
+   "verdict": "supported",
+   "reason": "Quote states CDD reaches 78.1% macro."
+  },
+  {
+   "id": 6,
+   "source": "Gemini-2.5-Flash",
+   "relation": "measured_by",
+   "target": "causal sensitivity",
+   "verdict": "supported",
+   "reason": "Quote reports Gemini-2.5-Flash 64.1% causal sensitivity."
+  },
+  {
+   "id": 7,
+   "source": "Gemini-2.5-Flash",
+   "relation": "contrasts_with",
+   "target": "Claude-family",
+   "verdict": "supported",
+   "reason": "Quote contrasts Gemini-2.5-Flash sensitivity with Claude-family range."
+  }
+ ]
+}

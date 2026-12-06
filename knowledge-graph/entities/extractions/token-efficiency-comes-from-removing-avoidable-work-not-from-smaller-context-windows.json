@@ -1,0 +1,116 @@
+{
+ "note": "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3ec08be3008c2c85",
+ "extracted_at": "2026-12-06T00:49:14-05:00",
+ "prompt_tokens": 1627,
+ "completion_tokens": 4534,
+ "reasoning_tokens": 3780,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 243.1,
+ "completion_tokens_all": 16534,
+ "entities": [
+  {
+   "name": "token efficiency",
+   "type": "Concept",
+   "quote": "Token efficiency comes from removing avoidable work, not from fitting more into a small window."
+  },
+  {
+   "name": "GitHub's Agentic Workflows team",
+   "type": "Organization",
+   "quote": "GitHub's Agentic Workflows team instrumented hundreds of production workflows"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "pruning MCP registrations the agent never calls"
+  },
+  {
+   "name": "Effective Tokens",
+   "type": "Concept",
+   "quote": "an Effective Tokens metric applies model multipliers"
+  },
+  {
+   "name": "Haiku",
+   "type": "Tool",
+   "quote": "Haiku 0.25x"
+  },
+  {
+   "name": "Sonnet",
+   "type": "Tool",
+   "quote": "Sonnet 1.0x"
+  },
+  {
+   "name": "Opus",
+   "type": "Tool",
+   "quote": "Opus 5.0x"
+  },
+  {
+   "name": "workload drift",
+   "type": "Concept",
+   "quote": "workload drift masquerades as efficiency"
+  },
+  {
+   "name": "agentic workflows",
+   "type": "Concept",
+   "quote": "agentic workflows buy latency and tokens for performance"
+  },
+  {
+   "name": "raw token counts",
+   "type": "Metric",
+   "quote": "Raw token counts mislead."
+  }
+ ],
+ "relations": [],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "Effective Tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Effective Tokens",
+   "relation": "uses",
+   "target": "Haiku",
+   "quote": "an Effective Tokens metric applies model multipliers (Haiku 0.25x, Sonnet 1.0x, Opus 5.0x)",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote lists Haiku as a model multiplier, not as something Effective Tokens uses."
+  },
+  {
+   "source": "Effective Tokens",
+   "relation": "uses",
+   "target": "Sonnet",
+   "quote": "an Effective Tokens metric applies model multipliers (Haiku 0.25x, Sonnet 1.0x, Opus 5.0x)",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote lists Sonnet as a model multiplier, not as something Effective Tokens uses."
+  },
+  {
+   "source": "Effective Tokens",
+   "relation": "uses",
+   "target": "Opus",
+   "quote": "an Effective Tokens metric applies model multipliers (Haiku 0.25x, Sonnet 1.0x, Opus 5.0x)",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote lists Opus as a model multiplier, not as something Effective Tokens uses."
+  },
+  {
+   "source": "GitHub's Agentic Workflows team",
+   "relation": "uses",
+   "target": "MCP",
+   "quote": "GitHub's Agentic Workflows team instrumented hundreds of production workflows and found that a run spending many turns on deterministic data-gathering (fetching issue metadata, scanning labels, reading diffs) burns LLM turns for work a shell command can do. Migrating that work into pre-agentic CLI setup steps, and pruning MCP registrations the agent never calls, removed that spend from the reasoning loop entirely.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions pruning unused MCP registrations; no use of MCP is asserted."
+  }
+ ]
+}

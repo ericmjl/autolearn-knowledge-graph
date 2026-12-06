@@ -1,0 +1,100 @@
+{
+ "note": "sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1e00beee4885e3a4",
+ "extracted_at": "2026-12-05T21:16:11-05:00",
+ "prompt_tokens": 1327,
+ "completion_tokens": 3645,
+ "reasoning_tokens": 3014,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 246.0,
+ "completion_tokens_all": 15645,
+ "entities": [
+  {
+   "name": "agent overfitting",
+   "type": "Concept",
+   "quote": "Product teams avoid agent overfitting by splitting a versioned task suite into a development set they tune against and a sealed holdout run only before releases and model upgrades."
+  },
+  {
+   "name": "task suite",
+   "type": "Concept",
+   "quote": "splitting a versioned task suite into a development set they tune against and a sealed holdout"
+  },
+  {
+   "name": "development set",
+   "type": "Concept",
+   "quote": "splitting a versioned task suite into a development set they tune against and a sealed holdout"
+  },
+  {
+   "name": "sealed holdout",
+   "type": "Concept",
+   "quote": "splitting a versioned task suite into a development set they tune against and a sealed holdout"
+  },
+  {
+   "name": "pass^k consistency",
+   "type": "Metric",
+   "quote": "report pass^k consistency and cost per successful task, not one-run success"
+  },
+  {
+   "name": "cost per successful task",
+   "type": "Metric",
+   "quote": "report pass^k consistency and cost per successful task, not one-run success"
+  },
+  {
+   "name": "product-specific evals",
+   "type": "Concept",
+   "quote": "product-specific evals beat generic benchmarks"
+  },
+  {
+   "name": "generic benchmarks",
+   "type": "Concept",
+   "quote": "product-specific evals beat generic benchmarks"
+  }
+ ],
+ "relations": [
+  {
+   "source": "development set",
+   "relation": "part_of",
+   "target": "task suite",
+   "quote": "splitting a versioned task suite into a development set they tune against and a sealed holdout",
+   "verifier": "supported",
+   "verifier_reason": "Quote splits task suite into development set and holdout."
+  },
+  {
+   "source": "sealed holdout",
+   "relation": "part_of",
+   "target": "task suite",
+   "quote": "splitting a versioned task suite into a development set they tune against and a sealed holdout",
+   "verifier": "supported",
+   "verifier_reason": "Quote splits task suite into development set and sealed holdout."
+  },
+  {
+   "source": "development set",
+   "relation": "contrasts_with",
+   "target": "sealed holdout",
+   "quote": "splitting a versioned task suite into a development set they tune against and a sealed holdout",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets tunable development set against sealed holdout."
+  },
+  {
+   "source": "product-specific evals",
+   "relation": "improves_on",
+   "target": "generic benchmarks",
+   "quote": "product-specific evals beat generic benchmarks",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says product-specific evals beat generic benchmarks."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

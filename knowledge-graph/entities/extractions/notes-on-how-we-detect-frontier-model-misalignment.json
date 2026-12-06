@@ -1,0 +1,167 @@
+{
+ "note": "notes-on-how-we-detect-frontier-model-misalignment",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "875681608ad563da",
+ "extracted_at": "2026-12-05T03:51:14-05:00",
+ "prompt_tokens": 1928,
+ "completion_tokens": 5633,
+ "reasoning_tokens": 4483,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 102.8,
+ "completion_tokens_all": 5633,
+ "entities": [
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI describes how its multi-layer monitoring system detects frontier-model misalignment"
+  },
+  {
+   "name": "multi-layer monitoring system",
+   "type": "Concept",
+   "quote": "OpenAI describes how its multi-layer monitoring system detects frontier-model misalignment"
+  },
+  {
+   "name": "lightweight activation probes",
+   "type": "Method",
+   "quote": "Lightweight activation probes at layer 0 pass flagged cases to a model-based reviewer at layer 1"
+  },
+  {
+   "name": "model-based reviewer",
+   "type": "Method",
+   "quote": "Lightweight activation probes at layer 0 pass flagged cases to a model-based reviewer at layer 1"
+  },
+  {
+   "name": "investigative agents",
+   "type": "Method",
+   "quote": "model-based reviewer at layer 1 and onward to investigative agents"
+  },
+  {
+   "name": "frontier RL",
+   "type": "Concept",
+   "quote": "Frontier RL runs and internal Codex traffic skip the probe layer"
+  },
+  {
+   "name": "internal Codex traffic",
+   "type": "Concept",
+   "quote": "Frontier RL runs and internal Codex traffic skip the probe layer"
+  },
+  {
+   "name": "probe layer",
+   "type": "Concept",
+   "quote": "Frontier RL runs and internal Codex traffic skip the probe layer"
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "Layer 0 uses lightweight activation probes tuned for high recall"
+  },
+  {
+   "name": "central dashboard",
+   "type": "Tool",
+   "quote": "recall at each threshold is tracked on a central dashboard"
+  },
+  {
+   "name": "simulated attacks",
+   "type": "Concept",
+   "quote": "simulated attacks (OAI-repo Sabotage v2 and Sneaky Sandbox Escape)"
+  },
+  {
+   "name": "OAI-repo Sabotage v2",
+   "type": "Dataset",
+   "quote": "simulated attacks (OAI-repo Sabotage v2 and Sneaky Sandbox Escape)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "multi-layer monitoring system",
+   "quote": "OpenAI describes how its multi-layer monitoring system detects frontier-model misalignment",
+   "verifier": "supported",
+   "verifier_reason": "OpenAI describes its own multi-layer monitoring system.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "lightweight activation probes",
+   "relation": "part_of",
+   "target": "multi-layer monitoring system",
+   "quote": "OpenAI describes how its multi-layer monitoring system detects frontier-model misalignment across training, evaluation, and internal and external deployment. Lightweight activation probes at layer 0 pass flagged cases to a model-based reviewer at layer 1",
+   "verifier": "supported",
+   "verifier_reason": "Probes are at layer 0 of the multi-layer system."
+  },
+  {
+   "source": "lightweight activation probes",
+   "relation": "uses",
+   "target": "model-based reviewer",
+   "quote": "Lightweight activation probes at layer 0 pass flagged cases to a model-based reviewer at layer 1",
+   "verifier": "supported",
+   "verifier_reason": "Probes pass flagged cases to the model-based reviewer.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "model-based reviewer",
+   "relation": "uses",
+   "target": "investigative agents",
+   "quote": "model-based reviewer at layer 1 and onward to investigative agents",
+   "verifier": "supported",
+   "verifier_reason": "Reviewer at layer 1 flows onward to investigative agents.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "lightweight activation probes",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "Layer 0 uses lightweight activation probes tuned for high recall",
+   "verifier": "supported",
+   "verifier_reason": "Probes are tuned for high recall."
+  },
+  {
+   "source": "OAI-repo Sabotage v2",
+   "relation": "part_of",
+   "target": "simulated attacks",
+   "quote": "simulated attacks (OAI-repo Sabotage v2 and Sneaky Sandbox Escape)",
+   "verifier": "supported",
+   "verifier_reason": "OAI-repo Sabotage v2 is listed among simulated attacks."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "frontier RL",
+   "relation": "contrasts_with",
+   "target": "probe layer",
+   "quote": "Frontier RL runs and internal Codex traffic skip the probe layer",
+   "verifier": "co_mention",
+   "verifier_reason": "Frontier RL runs skip the probe layer; no contrast asserted."
+  },
+  {
+   "source": "internal Codex traffic",
+   "relation": "contrasts_with",
+   "target": "probe layer",
+   "quote": "Frontier RL runs and internal Codex traffic skip the probe layer",
+   "verifier": "co_mention",
+   "verifier_reason": "Internal Codex traffic skips the probe layer; no contrast asserted."
+  },
+  {
+   "source": "recall",
+   "relation": "uses",
+   "target": "central dashboard",
+   "quote": "recall at each threshold is tracked on a central dashboard",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Recall is tracked on the dashboard, not vice versa."
+  }
+ ]
+}

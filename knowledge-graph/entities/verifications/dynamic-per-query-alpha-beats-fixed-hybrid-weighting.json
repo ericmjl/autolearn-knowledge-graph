@@ -1,0 +1,62 @@
+{
+ "note": "dynamic-per-query-alpha-beats-fixed-hybrid-weighting",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1060,
+ "completion_tokens": 1101,
+ "reasoning_tokens": 870,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.8,
+ "completion_tokens_all": 1101,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Dynamic per-query alpha",
+   "relation": "improves_on",
+   "target": "fixed hybrid weighting",
+   "verdict": "supported",
+   "reason": "Quote says dynamic per-query alpha beats fixed hybrid weighting."
+  },
+  {
+   "id": 1,
+   "source": "DAT",
+   "relation": "uses",
+   "target": "LLM",
+   "verdict": "supported",
+   "reason": "Quote says DAT scores results with an LLM."
+  },
+  {
+   "id": 2,
+   "source": "DAT",
+   "relation": "uses",
+   "target": "0-5 effectiveness rubric",
+   "verdict": "supported",
+   "reason": "Quote says DAT scores on a 0-5 effectiveness rubric."
+  },
+  {
+   "id": 3,
+   "source": "DAT",
+   "relation": "measured_by",
+   "target": "Precision@1",
+   "verdict": "supported",
+   "reason": "Quote reports DAT's gain in Precision@1 points."
+  },
+  {
+   "id": 4,
+   "source": "DAT",
+   "relation": "evaluated_on",
+   "target": "hybrid-sensitive subset",
+   "verdict": "supported",
+   "reason": "Quote places DAT's result on the hybrid-sensitive subset."
+  },
+  {
+   "id": 5,
+   "source": "14B open model",
+   "relation": "improves_on",
+   "target": "fixed alpha = 0.6 baseline",
+   "verdict": "supported",
+   "reason": "Quote says 14B open model gains over fixed alpha baseline."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-which-model-is-actually-serving-you-iris-budgeted-black-box-auditing-of-model",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 987,
+ "completion_tokens": 696,
+ "reasoning_tokens": 504,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.4,
+ "completion_tokens_all": 696,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "IRIS",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote states IRIS verifies backend at 0.99 AUROC, a metric score."
+  },
+  {
+   "id": 1,
+   "source": "IRIS",
+   "relation": "measured_by",
+   "target": "mean power",
+   "verdict": "supported",
+   "reason": "Quote states IRIS catches dilution at 0.85 mean power, a metric score."
+  },
+  {
+   "id": 2,
+   "source": "IRIS",
+   "relation": "measured_by",
+   "target": "target-hit rate",
+   "verdict": "supported",
+   "reason": "Quote reports target-hit rate lifted from 73% to 87%, a metric score."
+  },
+  {
+   "id": 3,
+   "source": "IRIS",
+   "relation": "improves_on",
+   "target": "black-box auditors",
+   "verdict": "supported",
+   "reason": "Quote says IRIS matches or beats comparable black-box auditors on shared tasks."
+  }
+ ]
+}

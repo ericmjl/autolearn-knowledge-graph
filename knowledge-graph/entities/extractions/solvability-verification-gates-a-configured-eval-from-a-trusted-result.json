@@ -1,0 +1,78 @@
+{
+ "note": "solvability-verification-gates-a-configured-eval-from-a-trusted-result",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c242e595bdea2e79",
+ "extracted_at": "2026-12-05T22:44:16-05:00",
+ "prompt_tokens": 1399,
+ "completion_tokens": 3608,
+ "reasoning_tokens": 3196,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 70.9,
+ "completion_tokens_all": 3608,
+ "entities": [
+  {
+   "name": "Solvability verification",
+   "type": "Concept",
+   "quote": "Solvability verification gates a configured eval from a trusted result."
+  },
+  {
+   "name": "verify_solutions()",
+   "type": "Method",
+   "quote": "a verify_solutions() solver bypasses the model entirely, executes a reference solution script in the sandbox"
+  },
+  {
+   "name": "Inspect Cyber",
+   "type": "Organization",
+   "quote": "Inspect Cyber's configuration-validation page shows the mechanism"
+  },
+  {
+   "name": "CI",
+   "type": "Tool",
+   "quote": "developers who verify solutions as part of CI would have spotted the break sooner"
+  },
+  {
+   "name": "solution.sh",
+   "type": "Tool",
+   "quote": "runs ./solution.sh in the sandbox"
+  },
+  {
+   "name": "os_type",
+   "type": "Concept",
+   "quote": "selected by os_type: windows metadata"
+  }
+ ],
+ "relations": [
+  {
+   "source": "verify_solutions()",
+   "relation": "uses",
+   "target": "solution.sh",
+   "quote": "verify_solutions() ignores the prompt, runs ./solution.sh in the sandbox",
+   "verifier": "supported",
+   "verifier_reason": "Quote says verify_solutions() runs ./solution.sh.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "verify_solutions()",
+   "relation": "uses",
+   "target": "os_type",
+   "quote": "verify_solutions() ignores the prompt, runs ./solution.sh in the sandbox (solution.bat on Windows, selected by os_type: windows metadata)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says solution.bat on Windows is selected by os_type metadata.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 6,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

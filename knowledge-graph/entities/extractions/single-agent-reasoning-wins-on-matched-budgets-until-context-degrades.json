@@ -1,0 +1,185 @@
+{
+ "note": "single-agent-reasoning-wins-on-matched-budgets-until-context-degrades",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "063a45f865c9f470",
+ "extracted_at": "2026-12-05T22:12:04-05:00",
+ "prompt_tokens": 1449,
+ "completion_tokens": 7142,
+ "reasoning_tokens": 5508,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 121.3,
+ "completion_tokens_all": 7142,
+ "entities": [
+  {
+   "name": "SAS",
+   "type": "Method",
+   "quote": "SAS matched or beat Sequential, Debate, Parallel-roles, Ensemble, and Subtask-parallel at every budget above 100 tokens"
+  },
+  {
+   "name": "Sequential",
+   "type": "Method",
+   "quote": "SAS matched or beat Sequential, Debate, Parallel-roles, Ensemble, and Subtask-parallel at every budget above 100 tokens"
+  },
+  {
+   "name": "Qwen3",
+   "type": "Tool",
+   "quote": "In a controlled study across Qwen3, DeepSeek-R1-Distill-Llama, and Gemini 2.5 on FRAMES and MuSiQue 4-hop"
+  },
+  {
+   "name": "DeepSeek-R1-Distill-Llama",
+   "type": "Tool",
+   "quote": "In a controlled study across Qwen3, DeepSeek-R1-Distill-Llama, and Gemini 2.5 on FRAMES and MuSiQue 4-hop"
+  },
+  {
+   "name": "Gemini 2.5",
+   "type": "Tool",
+   "quote": "In a controlled study across Qwen3, DeepSeek-R1-Distill-Llama, and Gemini 2.5 on FRAMES and MuSiQue 4-hop"
+  },
+  {
+   "name": "FRAMES",
+   "type": "Dataset",
+   "quote": "In a controlled study across Qwen3, DeepSeek-R1-Distill-Llama, and Gemini 2.5 on FRAMES and MuSiQue 4-hop"
+  },
+  {
+   "name": "MuSiQue 4-hop",
+   "type": "Dataset",
+   "quote": "In a controlled study across Qwen3, DeepSeek-R1-Distill-Llama, and Gemini 2.5 on FRAMES and MuSiQue 4-hop"
+  },
+  {
+   "name": "Data Processing Inequality",
+   "type": "Concept",
+   "quote": "the Data Processing Inequality says those messages carry strictly less information about the answer than the full context a single agent sees"
+  },
+  {
+   "name": "effective context utilization",
+   "type": "Concept",
+   "quote": "the boundary is not agent count or architecture sophistication but effective context utilization under matched compute"
+  },
+  {
+   "name": "context degradation",
+   "type": "Concept",
+   "quote": "The crossover comes from context degradation"
+  },
+  {
+   "name": "thinking tokens",
+   "type": "Concept",
+   "quote": "while consuming far fewer thinking tokens"
+  }
+ ],
+ "relations": [
+  {
+   "source": "SAS",
+   "relation": "evaluated_on",
+   "target": "FRAMES",
+   "quote": "In a controlled study across Qwen3, DeepSeek-R1-Distill-Llama, and Gemini 2.5 on FRAMES and MuSiQue 4-hop, SAS matched or beat Sequential",
+   "verifier": "supported",
+   "verifier_reason": "Study is explicitly on FRAMES and MuSiQue 4-hop, with SAS compared."
+  },
+  {
+   "source": "SAS",
+   "relation": "evaluated_on",
+   "target": "MuSiQue 4-hop",
+   "quote": "In a controlled study across Qwen3, DeepSeek-R1-Distill-Llama, and Gemini 2.5 on FRAMES and MuSiQue 4-hop, SAS matched or beat Sequential",
+   "verifier": "supported",
+   "verifier_reason": "Study is explicitly on FRAMES and MuSiQue 4-hop, with SAS compared."
+  },
+  {
+   "source": "Qwen3",
+   "relation": "evaluated_on",
+   "target": "FRAMES",
+   "quote": "In a controlled study across Qwen3, DeepSeek-R1-Distill-Llama, and Gemini 2.5 on FRAMES and MuSiQue 4-hop, SAS matched or beat Sequential",
+   "verifier": "supported",
+   "verifier_reason": "Qwen3 is named as one of the models studied on FRAMES."
+  },
+  {
+   "source": "DeepSeek-R1-Distill-Llama",
+   "relation": "evaluated_on",
+   "target": "MuSiQue 4-hop",
+   "quote": "In a controlled study across Qwen3, DeepSeek-R1-Distill-Llama, and Gemini 2.5 on FRAMES and MuSiQue 4-hop, SAS matched or beat Sequential",
+   "verifier": "supported",
+   "verifier_reason": "DeepSeek-R1-Distill-Llama is named as studied on MuSiQue 4-hop."
+  },
+  {
+   "source": "Gemini 2.5",
+   "relation": "evaluated_on",
+   "target": "FRAMES",
+   "quote": "In a controlled study across Qwen3, DeepSeek-R1-Distill-Llama, and Gemini 2.5 on FRAMES and MuSiQue 4-hop, SAS matched or beat Sequential",
+   "verifier": "supported",
+   "verifier_reason": "Gemini 2.5 is named as studied on FRAMES."
+  },
+  {
+   "source": "SAS",
+   "relation": "improves_on",
+   "target": "Sequential",
+   "quote": "SAS matched or beat Sequential, Debate, Parallel-roles, Ensemble, and Subtask-parallel at every budget above 100 tokens",
+   "verifier": "supported",
+   "verifier_reason": "Quote says SAS matched or beat Sequential."
+  },
+  {
+   "source": "Sequential",
+   "relation": "improves_on",
+   "target": "SAS",
+   "quote": "when tokens are masked or substituted at heavy levels (alpha=0.7), Sequential MAS becomes clearly better than SAS",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Sequential MAS becomes clearly better than SAS."
+  },
+  {
+   "source": "SAS",
+   "relation": "contrasts_with",
+   "target": "Sequential",
+   "quote": "SAS anchors tightly to the question's lexical cues and sometimes drops the gold span in its final answer, while Sequential MAS over-explores and canvasses about twice as many entities",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts SAS's lexical anchoring with Sequential's over-exploration."
+  },
+  {
+   "source": "SAS",
+   "relation": "measured_by",
+   "target": "thinking tokens",
+   "quote": "SAS matched or beat Sequential, Debate, Parallel-roles, Ensemble, and Subtask-parallel at every budget above 100 tokens while consuming far fewer thinking tokens",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares SAS at token budgets and notes fewer thinking tokens consumed."
+  },
+  {
+   "source": "Qwen3",
+   "relation": "evaluated_on",
+   "target": "MuSiQue 4-hop",
+   "quote": "In a controlled study across Qwen3, DeepSeek-R1-Distill-Llama, and Gemini 2.5 on FRAMES and MuSiQue 4-hop, SAS matched or beat Sequential",
+   "verifier": "supported",
+   "verifier_reason": "Qwen3 is named as studied on MuSiQue 4-hop."
+  },
+  {
+   "source": "DeepSeek-R1-Distill-Llama",
+   "relation": "evaluated_on",
+   "target": "FRAMES",
+   "quote": "In a controlled study across Qwen3, DeepSeek-R1-Distill-Llama, and Gemini 2.5 on FRAMES and MuSiQue 4-hop, SAS matched or beat Sequential",
+   "verifier": "supported",
+   "verifier_reason": "DeepSeek-R1-Distill-Llama is named as studied on FRAMES."
+  },
+  {
+   "source": "Gemini 2.5",
+   "relation": "evaluated_on",
+   "target": "MuSiQue 4-hop",
+   "quote": "In a controlled study across Qwen3, DeepSeek-R1-Distill-Llama, and Gemini 2.5 on FRAMES and MuSiQue 4-hop, SAS matched or beat Sequential",
+   "verifier": "supported",
+   "verifier_reason": "Gemini 2.5 is named as studied on MuSiQue 4-hop."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "thinking tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 12
+ },
+ "rejected_by_verifier": []
+}

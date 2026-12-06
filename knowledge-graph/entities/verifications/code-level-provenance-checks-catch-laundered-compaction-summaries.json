@@ -1,0 +1,46 @@
+{
+ "note": "code-level-provenance-checks-catch-laundered-compaction-summaries",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 990,
+ "completion_tokens": 523,
+ "reasoning_tokens": 363,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.0,
+ "completion_tokens_all": 523,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "code-level provenance checks",
+   "relation": "improves_on",
+   "target": "harness hygiene",
+   "verdict": "supported",
+   "reason": "Quote says code-level checks catch what harness hygiene cannot."
+  },
+  {
+   "id": 1,
+   "source": "code-level provenance checks",
+   "relation": "contrasts_with",
+   "target": "prompt rules",
+   "verdict": "supported",
+   "reason": "Quote sets code-level checks against prompt rules that fail."
+  },
+  {
+   "id": 2,
+   "source": "Gemini CLI",
+   "relation": "uses",
+   "target": "in-prompt anti-injection rule",
+   "verdict": "supported",
+   "reason": "Quote says Gemini CLI includes the in-prompt anti-injection rule."
+  },
+  {
+   "id": 3,
+   "source": "live chain",
+   "relation": "contrasts_with",
+   "target": "paired clean arm",
+   "verdict": "supported",
+   "reason": "Quote contrasts live chain success with paired clean arm."
+  }
+ ]
+}

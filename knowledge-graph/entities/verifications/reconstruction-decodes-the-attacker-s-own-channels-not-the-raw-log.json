@@ -1,0 +1,54 @@
+{
+ "note": "reconstruction-decodes-the-attacker-s-own-channels-not-the-raw-log",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1021,
+ "completion_tokens": 915,
+ "reasoning_tokens": 712,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.1,
+ "completion_tokens_all": 915,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "METR",
+   "relation": "uses",
+   "target": "GPT-5.6 Sol",
+   "verdict": "supported",
+   "reason": "METR ran GPT-5.6 Sol agents."
+  },
+  {
+   "id": 1,
+   "source": "AI-delegated analysis",
+   "relation": "uses",
+   "target": "GPT-5.6 Sol",
+   "verdict": "supported",
+   "reason": "Analysis was AI-delegated via METR running GPT-5.6 Sol agents."
+  },
+  {
+   "id": 2,
+   "source": "Reconstruction",
+   "relation": "uses",
+   "target": "Raw log",
+   "verdict": "co_mention",
+   "reason": "Mentions a reconstruction stage reading the log, but notes it misses packed state."
+  },
+  {
+   "id": 3,
+   "source": "Reconstruction",
+   "relation": "contrasts_with",
+   "target": "Raw log",
+   "verdict": "supported",
+   "reason": "Reconstruction decodes channels, not the raw log."
+  },
+  {
+   "id": 4,
+   "source": "Replicating the attacker's encoding",
+   "relation": "improves_on",
+   "target": "First automated scan",
+   "verdict": "supported",
+   "reason": "Replicating encoding recovered ~4x findings vs first scan."
+  }
+ ]
+}

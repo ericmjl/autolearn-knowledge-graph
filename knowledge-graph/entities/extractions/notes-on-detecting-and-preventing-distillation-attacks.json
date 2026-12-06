@@ -1,0 +1,167 @@
+{
+ "note": "notes-on-detecting-and-preventing-distillation-attacks",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "baa418263e000caa",
+ "extracted_at": "2026-12-05T00:44:03-05:00",
+ "prompt_tokens": 1778,
+ "completion_tokens": 4700,
+ "reasoning_tokens": 3539,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 85.9,
+ "completion_tokens_all": 4700,
+ "entities": [
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic's server-side defenses combine detection, intelligence sharing, access controls, and countermeasures."
+  },
+  {
+   "name": "DeepSeek",
+   "type": "Organization",
+   "quote": "The DeepSeek campaign generated over 150,000 exchanges aimed at reasoning capabilities across diverse tasks, rubric-based grading tasks that made Claude function as a reward model for reinforcement learning"
+  },
+  {
+   "name": "Moonshot",
+   "type": "Organization",
+   "quote": "Moonshot (Kimi models) employed hundreds of fraudulent accounts across multiple access pathways, and in a later phase attempted to extract and reconstruct Claude's reasoning traces."
+  },
+  {
+   "name": "Distillation attacks",
+   "type": "Concept",
+   "quote": "Distillation attacks use hydra-cluster proxies and coordinated traffic."
+  },
+  {
+   "name": "hydra-cluster proxies",
+   "type": "Concept",
+   "quote": "Distillation attacks use hydra-cluster proxies and coordinated traffic."
+  },
+  {
+   "name": "rubric-based grading",
+   "type": "Method",
+   "quote": "The DeepSeek campaign generated over 150,000 exchanges aimed at reasoning capabilities across diverse tasks, rubric-based grading tasks that made Claude function as a reward model for reinforcement learning"
+  },
+  {
+   "name": "classifiers",
+   "type": "Tool",
+   "quote": "Anthropic builds classifiers and behavioral fingerprinting systems to identify distillation patterns in API traffic"
+  },
+  {
+   "name": "behavioral fingerprinting",
+   "type": "Method",
+   "quote": "Anthropic builds classifiers and behavioral fingerprinting systems to identify distillation patterns in API traffic"
+  },
+  {
+   "name": "intelligence sharing",
+   "type": "Method",
+   "quote": "Anthropic's server-side defenses combine detection, intelligence sharing, access controls, and countermeasures."
+  },
+  {
+   "name": "access controls",
+   "type": "Method",
+   "quote": "Anthropic's server-side defenses combine detection, intelligence sharing, access controls, and countermeasures."
+  },
+  {
+   "name": "countermeasures",
+   "type": "Method",
+   "quote": "Anthropic's server-side defenses combine detection, intelligence sharing, access controls, and countermeasures."
+  },
+  {
+   "name": "reasoning traces",
+   "type": "Concept",
+   "quote": "Moonshot (Kimi models) employed hundreds of fraudulent accounts across multiple access pathways, and in a later phase attempted to extract and reconstruct Claude's reasoning traces."
+  }
+ ],
+ "relations": [
+  {
+   "source": "DeepSeek",
+   "relation": "uses",
+   "target": "rubric-based grading",
+   "quote": "The DeepSeek campaign generated over 150,000 exchanges aimed at reasoning capabilities across diverse tasks, rubric-based grading tasks that made Claude function as a reward model for reinforcement learning",
+   "verifier": "supported",
+   "verifier_reason": "DeepSeek campaign generated rubric-based grading tasks.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Distillation attacks",
+   "relation": "uses",
+   "target": "hydra-cluster proxies",
+   "quote": "Distillation attacks use hydra-cluster proxies and coordinated traffic.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly states distillation attacks use hydra-cluster proxies.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "classifiers",
+   "quote": "Anthropic builds classifiers and behavioral fingerprinting systems to identify distillation patterns in API traffic",
+   "verifier": "supported",
+   "verifier_reason": "Anthropic builds classifiers to identify distillation patterns.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "behavioral fingerprinting",
+   "quote": "Anthropic builds classifiers and behavioral fingerprinting systems to identify distillation patterns in API traffic",
+   "verifier": "supported",
+   "verifier_reason": "Anthropic builds behavioral fingerprinting systems.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "intelligence sharing",
+   "quote": "Anthropic's server-side defenses combine detection, intelligence sharing, access controls, and countermeasures.",
+   "verifier": "supported",
+   "verifier_reason": "Server-side defenses combine intelligence sharing.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "access controls",
+   "quote": "Anthropic's server-side defenses combine detection, intelligence sharing, access controls, and countermeasures.",
+   "verifier": "supported",
+   "verifier_reason": "Server-side defenses combine access controls.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "countermeasures",
+   "quote": "Anthropic's server-side defenses combine detection, intelligence sharing, access controls, and countermeasures.",
+   "verifier": "supported",
+   "verifier_reason": "Server-side defenses combine countermeasures.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Moonshot",
+   "relation": "uses",
+   "target": "reasoning traces",
+   "quote": "Moonshot (Kimi models) employed hundreds of fraudulent accounts across multiple access pathways, and in a later phase attempted to extract and reconstruct Claude's reasoning traces.",
+   "verifier": "co_mention",
+   "verifier_reason": "Moonshot attempted to extract/reconstruct traces, not use them."
+  }
+ ]
+}

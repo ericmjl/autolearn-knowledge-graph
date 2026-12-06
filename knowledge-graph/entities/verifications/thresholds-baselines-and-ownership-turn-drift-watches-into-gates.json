@@ -1,0 +1,78 @@
+{
+ "note": "thresholds-baselines-and-ownership-turn-drift-watches-into-gates",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1269,
+ "completion_tokens": 1482,
+ "reasoning_tokens": 1128,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.7,
+ "completion_tokens_all": 1482,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "dbt-llm-evals",
+   "relation": "uses",
+   "target": "dbt",
+   "verdict": "supported",
+   "reason": "Quote says evals run as dbt models, indicating dbt-llm-evals uses dbt."
+  },
+  {
+   "id": 1,
+   "source": "dbt-llm-evals",
+   "relation": "uses",
+   "target": "llm_evals_drift_stddev_threshold",
+   "verdict": "supported",
+   "reason": "Quote says the package sets llm_evals_drift_stddev_threshold to 2."
+  },
+  {
+   "id": 2,
+   "source": "dbt-llm-evals",
+   "relation": "uses",
+   "target": "1-10 judge scale",
+   "verdict": "supported",
+   "reason": "Quote places pass/warn thresholds on a 1-10 judge scale."
+  },
+  {
+   "id": 3,
+   "source": "model register",
+   "relation": "part_of",
+   "target": "dbt-llm-evals",
+   "verdict": "co_mention",
+   "reason": "Quote mentions the model register but does not assert it is part of dbt-llm-evals."
+  },
+  {
+   "id": 4,
+   "source": "pass/warn thresholds",
+   "relation": "measured_by",
+   "target": "1-10 judge scale",
+   "verdict": "co_mention",
+   "reason": "Quote gives thresholds on a scale but does not say they are measured by it."
+  },
+  {
+   "id": 5,
+   "source": "dbt-llm-evals",
+   "relation": "uses",
+   "target": "baseline",
+   "verdict": "supported",
+   "reason": "Quote says the package auto-creates a baseline on first run."
+  },
+  {
+   "id": 6,
+   "source": "dbt-llm-evals",
+   "relation": "uses",
+   "target": "model register",
+   "verdict": "co_mention",
+   "reason": "Quote describes the model register but does not say dbt-llm-evals uses it."
+  },
+  {
+   "id": 7,
+   "source": "drift watches",
+   "relation": "depends_on",
+   "target": "baseline",
+   "verdict": "supported",
+   "reason": "Quote says drift watches become enforceable only when baselines are explicit."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "note": "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1242,
+ "completion_tokens": 1052,
+ "reasoning_tokens": 734,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.9,
+ "completion_tokens_all": 1052,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "overfitting",
+   "relation": "part_of",
+   "target": "HDA",
+   "verdict": "supported",
+   "reason": "HDA decomposes gap into overfitting, test-time scaling, residual; overfitting is a component."
+  },
+  {
+   "id": 1,
+   "source": "test-time scaling",
+   "relation": "part_of",
+   "target": "HDA",
+   "verdict": "supported",
+   "reason": "Same decomposition quote lists test-time scaling as an HDA component."
+  },
+  {
+   "id": 2,
+   "source": "residual",
+   "relation": "part_of",
+   "target": "HDA",
+   "verdict": "supported",
+   "reason": "Same decomposition quote lists residual as an HDA component."
+  },
+  {
+   "id": 3,
+   "source": "HDA",
+   "relation": "evaluated_on",
+   "target": "ALFWorld",
+   "verdict": "co_mention",
+   "reason": "HDA is applied to ALFWorld results, not itself tested/measured on ALFWorld."
+  },
+  {
+   "id": 4,
+   "source": "Qwen3-4B-Instruct-2507",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "verdict": "supported",
+   "reason": "Quote places Qwen3-4B-Instruct-2507 harness on SWE-bench Verified with held-out test gains."
+  },
+  {
+   "id": 5,
+   "source": "Claude Haiku 4.5",
+   "relation": "evaluated_on",
+   "target": "CREATE",
+   "verdict": "supported",
+   "reason": "Quote places Claude Haiku 4.5 in CREATE with gain recovery measured there."
+  },
+  {
+   "id": 6,
+   "source": "Qwen3.6-35B-A3B",
+   "relation": "evaluated_on",
+   "target": "CREATE",
+   "verdict": "supported",
+   "reason": "Quote places Qwen3.6-35B-A3B in CREATE with evolved harness comparison."
+  }
+ ]
+}

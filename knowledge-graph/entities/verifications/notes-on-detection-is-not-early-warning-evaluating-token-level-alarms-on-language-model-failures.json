@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-detection-is-not-early-warning-evaluating-token-level-alarms-on-language-model-failures",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1326,
+ "completion_tokens": 1517,
+ "reasoning_tokens": 1134,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.9,
+ "completion_tokens_all": 1517,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "PREWARN",
+   "relation": "uses",
+   "target": "degeneration",
+   "verdict": "co_mention",
+   "reason": "Degeneration is a failure type/context, not a tool PREWARN uses."
+  },
+  {
+   "id": 1,
+   "source": "warning tier",
+   "relation": "depends_on",
+   "target": "onset",
+   "verdict": "co_mention",
+   "reason": "Onset is mentioned as a token; warning tier is a task, no dependence asserted."
+  },
+  {
+   "id": 2,
+   "source": "PREWARN",
+   "relation": "depends_on",
+   "target": "onset",
+   "verdict": "supported",
+   "reason": "PREWARN scores alarms relative to the annotated onset, relying on it."
+  },
+  {
+   "id": 3,
+   "source": "AUROC",
+   "relation": "contrasts_with",
+   "target": "PREWARN",
+   "verdict": "supported",
+   "reason": "AUROC saturates while the paper proposes PREWARN, setting them against each other."
+  },
+  {
+   "id": 4,
+   "source": "AUROC",
+   "relation": "measured_by",
+   "target": "Kendall's tau",
+   "verdict": "supported",
+   "reason": "AUROC is reported as reaching Kendall's tau 0.33."
+  },
+  {
+   "id": 5,
+   "source": "low-rank adapters",
+   "relation": "improves_on",
+   "target": "frozen linear probes",
+   "verdict": "supported",
+   "reason": "Low-rank adapters more than double warning coverage vs frozen probes."
+  },
+  {
+   "id": 6,
+   "source": "low-rank adapters",
+   "relation": "measured_by",
+   "target": "early-warning rate",
+   "verdict": "supported",
+   "reason": "Low-rank adapters are reported to slightly raise the early-warning rate."
+  },
+  {
+   "id": 7,
+   "source": "Apertus",
+   "relation": "contrasts_with",
+   "target": "Mistral",
+   "verdict": "supported",
+   "reason": "Apertus (with Llama) is contrasted with Mistral on probe timing."
+  },
+  {
+   "id": 8,
+   "source": "Llama",
+   "relation": "contrasts_with",
+   "target": "Mistral",
+   "verdict": "supported",
+   "reason": "Llama is grouped with Apertus against Mistral in the same contrast."
+  }
+ ]
+}

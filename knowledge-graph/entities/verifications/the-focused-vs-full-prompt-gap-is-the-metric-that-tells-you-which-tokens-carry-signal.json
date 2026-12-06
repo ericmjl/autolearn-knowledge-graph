@@ -1,0 +1,38 @@
+{
+ "note": "the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 917,
+ "completion_tokens": 479,
+ "reasoning_tokens": 341,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.8,
+ "completion_tokens_all": 479,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Chroma's context-rot report",
+   "relation": "proposed_by",
+   "target": "Chroma",
+   "verdict": "co_mention",
+   "reason": "Quote mentions Chroma's report as source of instrument; does not say Chroma proposed it."
+  },
+  {
+   "id": 1,
+   "source": "Claude",
+   "relation": "contrasts_with",
+   "target": "GPT",
+   "verdict": "supported",
+   "reason": "Quote sets Claude and GPT against each other with contrasting behavior."
+  },
+  {
+   "id": 2,
+   "source": "full conversational history",
+   "relation": "contrasts_with",
+   "target": "focused prompt",
+   "verdict": "supported",
+   "reason": "Quote contrasts full conversational history's tax with focused prompt's avoidance."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "note": "typed-handoff-payloads-validated-at-both-ends-carry-state-without-transcripts",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1094,
+ "completion_tokens": 943,
+ "reasoning_tokens": 671,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.2,
+ "completion_tokens_all": 943,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "typed schema",
+   "relation": "part_of",
+   "target": "multi-agent coordination",
+   "verdict": "supported",
+   "reason": "Quote calls typed schema the load-bearing piece of multi-agent coordination."
+  },
+  {
+   "id": 1,
+   "source": "typed schema",
+   "relation": "uses",
+   "target": "Pydantic",
+   "verdict": "co_mention",
+   "reason": "Pydantic is listed as an example of typed schema, not as a use."
+  },
+  {
+   "id": 2,
+   "source": "LangGraph",
+   "relation": "improves_on",
+   "target": "naive context passing",
+   "verdict": "supported",
+   "reason": "Quote says LangGraph cuts failures versus naive context passing."
+  },
+  {
+   "id": 3,
+   "source": "hierarchical state storage",
+   "relation": "uses",
+   "target": "Redis",
+   "verdict": "supported",
+   "reason": "Quote places hierarchical state storage in Redis or PostgreSQL."
+  },
+  {
+   "id": 4,
+   "source": "hierarchical state storage",
+   "relation": "uses",
+   "target": "PostgreSQL",
+   "verdict": "supported",
+   "reason": "Quote places hierarchical state storage in Redis or PostgreSQL."
+  },
+  {
+   "id": 5,
+   "source": "CrewAI",
+   "relation": "uses",
+   "target": "Python pickle deserialization",
+   "verdict": "supported",
+   "reason": "Quote says Python pickle deserialization occurs in CrewAI."
+  },
+  {
+   "id": 6,
+   "source": "structured baton-pass contract",
+   "relation": "uses",
+   "target": "typed payload",
+   "verdict": "supported",
+   "reason": "Quote says the contract has agent B consume a typed payload."
+  }
+ ]
+}

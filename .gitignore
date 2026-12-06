@@ -1,8 +1,42 @@
-.content-staging/
-.quartz-src/
-node_modules/
-public/
+# Single-source repo: the hourly job runs `git add -A`, so anything not ignored here is publishable.
+# scripts/check_public.py (pre-commit, pre-push, CI) is the second line of defence.
+
+# Environments, caches, build output
+.venv/
+**/.venv/
 __pycache__/
 *.pyc
+.pytest_cache/
+node_modules/
+.quartz-src/
+.content-staging/
+public/
 .DS_Store
+
+# Local scratch, locks and logs
+.kg-tmp/
+.state.lock
+.definitions.lock
+*.log
 publish.log
+
+# Secrets and keys (none should ever exist in this tree)
+.env
+.env.*
+*.pem
+*.key
+
+# Local-only folders on the machine that runs the loop
+/archive/
+/webapp/
+
+# Run state (local only)
+/questions.jsonl
+/questions.jsonl.bak
+/knowledge-graph/data/run-log.jsonl
+
+# Entity-layer prototype and spot-check files (local only)
+/knowledge-graph/entities/phase1/
+/knowledge-graph/entities/history/
+/knowledge-graph/entities/sample.json
+/knowledge-graph/entities/*_SPOTCHECK.md

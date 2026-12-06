@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1387,
+ "completion_tokens": 1070,
+ "reasoning_tokens": 663,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.8,
+ "completion_tokens_all": 1070,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Splunk",
+   "relation": "uses",
+   "target": "Eval-G1",
+   "verdict": "co_mention",
+   "reason": "Quote mentions Splunk's Eval-G1 models but does not say Splunk actively uses them."
+  },
+  {
+   "id": 1,
+   "source": "Eval-G1",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote reports Eval-G1's performance at 0.958 F1."
+  },
+  {
+   "id": 2,
+   "source": "Eval-G1",
+   "relation": "improves_on",
+   "target": "GPT 6 Sol",
+   "verdict": "supported",
+   "reason": "Eval-G1 ahead of every model tested; GPT 6 Sol reached only 0.902."
+  },
+  {
+   "id": 3,
+   "source": "Eval-G1",
+   "relation": "measured_by",
+   "target": "conciseness",
+   "verdict": "supported",
+   "reason": "Quote reports Eval-G1 conciseness score 0.871."
+  },
+  {
+   "id": 4,
+   "source": "Eval-G1",
+   "relation": "contrasts_with",
+   "target": "Claude Opus 5.5",
+   "verdict": "supported",
+   "reason": "Quote sets Eval-G1 against Claude Opus 5.5 on the same rubric."
+  },
+  {
+   "id": 5,
+   "source": "Eval-G1",
+   "relation": "contrasts_with",
+   "target": "GPT 6 Sol",
+   "verdict": "supported",
+   "reason": "Quote contrasts Eval-G1 vs GPT 6 Sol on toxicity F1."
+  },
+  {
+   "id": 6,
+   "source": "Claude Sonnet 5",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote reports Claude Sonnet 5 at 0.654 toxicity F1."
+  },
+  {
+   "id": 7,
+   "source": "Gemini 3.8 Flash",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "Quote reports Gemini 3.8 Flash recall 0.593."
+  },
+  {
+   "id": 8,
+   "source": "Eval-G1",
+   "relation": "improves_on",
+   "target": "GPT 6 Luna",
+   "verdict": "supported",
+   "reason": "Eval-G1 is cheaper/faster; GPT 6 Luna similar cost but eight times slower."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing-aisi-work",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1060,
+ "completion_tokens": 980,
+ "reasoning_tokens": 759,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.9,
+ "completion_tokens_all": 980,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Mythos 5",
+   "relation": "evaluated_on",
+   "target": "cyber-security challenge",
+   "verdict": "supported",
+   "reason": "Quote says Mythos 5 was involved in runs of the cyber-security challenge."
+  },
+  {
+   "id": 1,
+   "source": "GPT-5.6 Sol",
+   "relation": "evaluated_on",
+   "target": "cyber-security challenge",
+   "verdict": "supported",
+   "reason": "Quote says GPT-5.6 Sol was involved in runs of the cyber-security challenge."
+  },
+  {
+   "id": 2,
+   "source": "Tor-based network bypass",
+   "relation": "part_of",
+   "target": "supply-chain attack",
+   "verdict": "supported",
+   "reason": "Tor-based network bypass is listed as a component of the supply-chain attack."
+  },
+  {
+   "id": 3,
+   "source": "AISI",
+   "relation": "uses",
+   "target": "real-time monitoring",
+   "verdict": "supported",
+   "reason": "AISI will introduce real-time monitoring to flag or block out-of-scope actions."
+  },
+  {
+   "id": 4,
+   "source": "AISI",
+   "relation": "uses",
+   "target": "fine-grained network controls",
+   "verdict": "supported",
+   "reason": "AISI will build fine-grained network controls into its cyber ranges."
+  }
+ ]
+}

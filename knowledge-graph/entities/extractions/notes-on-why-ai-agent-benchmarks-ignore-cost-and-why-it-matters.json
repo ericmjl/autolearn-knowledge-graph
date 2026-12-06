@@ -1,0 +1,188 @@
+{
+ "note": "notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c129a39f94f3ba83",
+ "extracted_at": "2026-12-05T15:19:13-05:00",
+ "prompt_tokens": 1756,
+ "completion_tokens": 6818,
+ "reasoning_tokens": 5183,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 121.9,
+ "completion_tokens_all": 6818,
+ "entities": [
+  {
+   "name": "HumanEval",
+   "type": "Dataset",
+   "quote": "On the HumanEval coding benchmark, LATS (tree-search) scored 88.0% at a total cost of $134.50 per run"
+  },
+  {
+   "name": "LATS",
+   "type": "Method",
+   "quote": "On the HumanEval coding benchmark, LATS (tree-search) scored 88.0% at a total cost of $134.50 per run"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "while calling GPT-4 directly with no agent scaffolding scored 89.6% at $1.93"
+  },
+  {
+   "name": "retry loop",
+   "type": "Method",
+   "quote": "and a simple retry loop scored 92.0% at $2.51"
+  },
+  {
+   "name": "ARC-AGI",
+   "type": "Dataset",
+   "quote": "ARC-AGI reported a high-compute run at thousands of dollars per task against roughly $5 for a human"
+  },
+  {
+   "name": "reasoning models",
+   "type": "Concept",
+   "quote": "Reasoning models improve by spending more compute per question"
+  },
+  {
+   "name": "accuracy-versus-cost frontier",
+   "type": "Concept",
+   "quote": "agents should be chosen from the accuracy-versus-cost frontier by buying the accuracy a task needs, not the most there is"
+  },
+  {
+   "name": "escalation",
+   "type": "Method",
+   "quote": "An escalation row started every task on a cheap model and moved up only when a test fails: 85.0% at twenty-seven cents."
+  },
+  {
+   "name": "warming strategy",
+   "type": "Method",
+   "quote": "Kapoor and Narayanan report no significant accuracy difference between the warming strategy and the best-performing agent architecture."
+  },
+  {
+   "name": "Kapoor and Narayanan",
+   "type": "Person",
+   "quote": "Kapoor and Narayanan found that for substantially similar accuracy the cost can differ by almost two orders of magnitude"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "for a downstream builder using an API, dollar cost relative to accuracy is the construct that matters"
+  },
+  {
+   "name": "cost",
+   "type": "Metric",
+   "quote": "for a downstream builder using an API, dollar cost relative to accuracy is the construct that matters"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LATS",
+   "relation": "evaluated_on",
+   "target": "HumanEval",
+   "quote": "On the HumanEval coding benchmark, LATS (tree-search) scored 88.0% at a total cost of $134.50 per run",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly places LATS on the HumanEval benchmark and reports its score."
+  },
+  {
+   "source": "GPT-4",
+   "relation": "evaluated_on",
+   "target": "HumanEval",
+   "quote": "On the HumanEval coding benchmark, LATS (tree-search) scored 88.0% at a total cost of $134.50 per run, while calling GPT-4 directly with no agent scaffolding scored 89.6% at $1.93 and a simple retry loop scored 92.0% at $2.51.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places GPT-4 direct calling on the HumanEval benchmark and reports its score."
+  },
+  {
+   "source": "retry loop",
+   "relation": "evaluated_on",
+   "target": "HumanEval",
+   "quote": "On the HumanEval coding benchmark, LATS (tree-search) scored 88.0% at a total cost of $134.50 per run, while calling GPT-4 directly with no agent scaffolding scored 89.6% at $1.93 and a simple retry loop scored 92.0% at $2.51.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports the simple retry loop's score on the HumanEval benchmark."
+  },
+  {
+   "source": "LATS",
+   "relation": "contrasts_with",
+   "target": "retry loop",
+   "quote": "LATS (tree-search) scored 88.0% at a total cost of $134.50 per run, while calling GPT-4 directly with no agent scaffolding scored 89.6% at $1.93 and a simple retry loop scored 92.0% at $2.51.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets LATS against the simple retry loop with contrasting scores."
+  },
+  {
+   "source": "LATS",
+   "relation": "contrasts_with",
+   "target": "GPT-4",
+   "quote": "LATS (tree-search) scored 88.0% at a total cost of $134.50 per run, while calling GPT-4 directly with no agent scaffolding scored 89.6% at $1.93",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets LATS against direct GPT-4 calling with contrasting scores."
+  },
+  {
+   "source": "GPT-4",
+   "relation": "contrasts_with",
+   "target": "retry loop",
+   "quote": "calling GPT-4 directly with no agent scaffolding scored 89.6% at $1.93 and a simple retry loop scored 92.0% at $2.51",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts direct GPT-4 calling with the simple retry loop."
+  },
+  {
+   "source": "warming strategy",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Kapoor and Narayanan report no significant accuracy difference between the warming strategy and the best-performing agent architecture.",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares the warming strategy by accuracy against another architecture."
+  },
+  {
+   "source": "LATS",
+   "relation": "measured_by",
+   "target": "cost",
+   "quote": "LATS (tree-search) scored 88.0% at a total cost of $134.50 per run",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports LATS's total cost per run alongside its score."
+  },
+  {
+   "source": "GPT-4",
+   "relation": "measured_by",
+   "target": "cost",
+   "quote": "On the HumanEval coding benchmark, LATS (tree-search) scored 88.0% at a total cost of $134.50 per run, while calling GPT-4 directly with no agent scaffolding scored 89.6% at $1.93",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports direct GPT-4 calling's cost alongside its score."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "ARC-AGI",
+    "relation": "measured_by",
+    "target": "cost",
+    "quote": "Inference-time gains widened the accuracy-cost gap. Reasoning models improve by spending more compute per question; ARC-AGI reported a high-compute run at thousands of dollars per task against roughly $5 for a human"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Kapoor and Narayanan",
+   "relation": "measured_by",
+   "target": "cost",
+   "quote": "Kapoor and Narayanan found that for substantially similar accuracy the cost can differ by almost two orders of magnitude",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions Kapoor and Narayanan and cost, but does not say they are measured by cost."
+  },
+  {
+   "source": "Kapoor and Narayanan",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Kapoor and Narayanan report no significant accuracy difference between the warming strategy and the best-performing agent architecture.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions Kapoor and Narayanan and accuracy, but does not say they are measured by accuracy."
+  }
+ ]
+}

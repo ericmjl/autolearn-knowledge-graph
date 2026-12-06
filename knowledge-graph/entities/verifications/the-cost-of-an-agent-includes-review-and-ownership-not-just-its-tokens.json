@@ -1,0 +1,70 @@
+{
+ "note": "the-cost-of-an-agent-includes-review-and-ownership-not-just-its-tokens",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1202,
+ "completion_tokens": 1099,
+ "reasoning_tokens": 838,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.3,
+ "completion_tokens_all": 1099,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "runtime",
+   "relation": "part_of",
+   "target": "three-line budget",
+   "verdict": "supported",
+   "reason": "Quote lists runtime as one of three budget components."
+  },
+  {
+   "id": 1,
+   "source": "review",
+   "relation": "part_of",
+   "target": "three-line budget",
+   "verdict": "supported",
+   "reason": "Quote lists review as one of three budget components."
+  },
+  {
+   "id": 2,
+   "source": "ownership",
+   "relation": "part_of",
+   "target": "three-line budget",
+   "verdict": "supported",
+   "reason": "Quote lists ownership as one of three budget components."
+  },
+  {
+   "id": 3,
+   "source": "cost per accepted result",
+   "relation": "contrasts_with",
+   "target": "cost per token",
+   "verdict": "supported",
+   "reason": "Quote contrasts cost per accepted result with cost per token."
+  },
+  {
+   "id": 4,
+   "source": "Quarter Rule",
+   "relation": "uses",
+   "target": "25%",
+   "verdict": "supported",
+   "reason": "Quote defines Quarter Rule using a 25% threshold."
+  },
+  {
+   "id": 5,
+   "source": "ABC Framework",
+   "relation": "uses",
+   "target": "human judgment",
+   "verdict": "co_mention",
+   "reason": "Quote separates human judgment; does not say ABC uses it."
+  },
+  {
+   "id": 6,
+   "source": "freed-hour math",
+   "relation": "contrasts_with",
+   "target": "payroll",
+   "verdict": "supported",
+   "reason": "Quote contrasts freed-hour math with payroll reduction."
+  }
+ ]
+}

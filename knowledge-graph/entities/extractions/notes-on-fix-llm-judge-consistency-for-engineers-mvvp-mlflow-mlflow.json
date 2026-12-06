@@ -1,0 +1,140 @@
+{
+ "note": "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a532cfd78fab0c88",
+ "extracted_at": "2026-12-05T01:27:48-05:00",
+ "prompt_tokens": 1711,
+ "completion_tokens": 9391,
+ "reasoning_tokens": 8376,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 183.2,
+ "completion_tokens_all": 9391,
+ "entities": [
+  {
+   "name": "MVVP",
+   "type": "Method",
+   "quote": "The MLflow article lays out a minimum viable validation protocol (MVVP) for LLM judges"
+  },
+  {
+   "name": "MLflow",
+   "type": "Tool",
+   "quote": "MLflow automates the replicates, AB/BA jobs, and metric computation as logged evaluation runs."
+  },
+  {
+   "name": "MT-Bench",
+   "type": "Dataset",
+   "quote": "On MT-Bench, the gap between raw agreement and Cohen's kappa runs 33.8 to 41.3 percentage points"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "On MT-Bench, the gap between raw agreement and Cohen's kappa runs 33.8 to 41.3 percentage points"
+  },
+  {
+   "name": "raw agreement",
+   "type": "Metric",
+   "quote": "the gap between raw agreement and Cohen's kappa runs 33.8 to 41.3 percentage points"
+  },
+  {
+   "name": "Judge Sensitivity Score",
+   "type": "Metric",
+   "quote": "Through the Judge Sensitivity Score, paraphrasing an evaluation prompt without changing its meaning shifts a judge's verdict"
+  },
+  {
+   "name": "LLJ card",
+   "type": "Concept",
+   "quote": "Validation reports should carry an LLJ card."
+  },
+  {
+   "name": "validation reports",
+   "type": "Concept",
+   "quote": "Validation reports should carry an LLJ card."
+  },
+  {
+   "name": "consistency-bias paradox",
+   "type": "Concept",
+   "quote": "The consistency-bias paradox: a judge reproduces its own verdict on the same input above 0.95 while favoring whichever answer sits in position A."
+  },
+  {
+   "name": "calibration set",
+   "type": "Dataset",
+   "quote": "assemble a frozen human-labeled calibration set"
+  },
+  {
+   "name": "test-retest reliability",
+   "type": "Metric",
+   "quote": "Test-retest reliability above 0.95 can coexist with severe position bias."
+  },
+  {
+   "name": "position bias",
+   "type": "Concept",
+   "quote": "Test-retest reliability above 0.95 can coexist with severe position bias."
+  }
+ ],
+ "relations": [
+  {
+   "source": "calibration set",
+   "relation": "part_of",
+   "target": "MVVP",
+   "quote": "The MLflow article lays out a minimum viable validation protocol (MVVP) for LLM judges: assemble a frozen human-labeled calibration set",
+   "verifier": "supported",
+   "verifier_reason": "MVVP is defined as assembling a frozen human-labeled calibration set."
+  },
+  {
+   "source": "test-retest reliability",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "quote": "The cohort mean test-retest reliability on MT-Bench is about 0.943",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives cohort mean test-retest reliability on MT-Bench."
+  },
+  {
+   "source": "Cohen's kappa",
+   "relation": "contrasts_with",
+   "target": "raw agreement",
+   "quote": "the gap between raw agreement and Cohen's kappa runs 33.8 to 41.3 percentage points",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly compares raw agreement and Cohen's kappa via a gap."
+  },
+  {
+   "source": "LLJ card",
+   "relation": "part_of",
+   "target": "validation reports",
+   "quote": "Validation reports should carry an LLJ card.",
+   "verifier": "supported",
+   "verifier_reason": "Validation reports should carry an LLJ card."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "MVVP",
+    "relation": "proposed_by",
+    "target": "MLflow",
+    "quote": "The MLflow article lays out a minimum viable validation protocol (MVVP) for LLM judges"
+   },
+   "reason": "proposed_by target is Tool"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "consistency-bias paradox",
+   "relation": "depends_on",
+   "target": "position bias",
+   "quote": "Test-retest reliability above 0.95 can coexist with severe position bias. The consistency-bias paradox: a judge reproduces its own verdict on the same input above 0.95 while favoring whichever answer sits in position A.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions position bias alongside the paradox but does not assert dependency."
+  }
+ ]
+}

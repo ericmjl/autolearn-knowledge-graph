@@ -1,0 +1,142 @@
+{
+ "note": "independent-verification-beats-shared-visibility-for-agent-quality",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "e58514b33469ebed",
+ "extracted_at": "2026-12-04T15:30:23-05:00",
+ "seconds": 757.7,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 17558,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "independent verification",
+   "type": "Concept",
+   "quote": "Independent verification beats shared visibility for agent quality."
+  },
+  {
+   "name": "shared visibility",
+   "type": "Concept",
+   "quote": "Independent verification beats shared visibility for agent quality."
+  },
+  {
+   "name": "re-research",
+   "type": "Concept",
+   "quote": "The mechanism is re-research, not re-inspection."
+  },
+  {
+   "name": "re-inspection",
+   "type": "Concept",
+   "quote": "The mechanism is re-research, not re-inspection."
+  },
+  {
+   "name": "search-and-veto loop",
+   "type": "Method",
+   "quote": "A verifier given the candidate answer runs its own search-and-veto loop"
+  },
+  {
+   "name": "Claude Opus",
+   "type": "Tool",
+   "quote": "a Claude Opus verifier lifted a frontier ensemble from 83.3 to 93.4 on FACTS-Search"
+  },
+  {
+   "name": "Qwen3-8B",
+   "type": "Tool",
+   "quote": "A stock small verifier (Qwen3-8B) recovers barely anything, 60.1 to 62.5"
+  },
+  {
+   "name": "FACTS-Search",
+   "type": "Dataset",
+   "quote": "from 83.3 to 93.4 on FACTS-Search"
+  },
+  {
+   "name": "SFT",
+   "type": "Method",
+   "quote": "training with SFT then RL fixes the search behavior without the verdict collapsing"
+  },
+  {
+   "name": "rollout-level metrics",
+   "type": "Metric",
+   "quote": "rollout-level metrics routinely improve while the system degrades"
+  },
+  {
+   "name": "AI21",
+   "type": "Organization",
+   "quote": "You don't need a frontier model. You need a verifier. | AI21"
+  }
+ ],
+ "relations": [
+  {
+   "source": "independent verification",
+   "relation": "contrasts_with",
+   "target": "shared visibility",
+   "quote": "Independent verification beats shared visibility for agent quality.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts independent verification with shared visibility."
+  },
+  {
+   "source": "re-research",
+   "relation": "contrasts_with",
+   "target": "re-inspection",
+   "quote": "The mechanism is re-research, not re-inspection.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts re-research with re-inspection."
+  },
+  {
+   "source": "Claude Opus",
+   "relation": "evaluated_on",
+   "target": "FACTS-Search",
+   "quote": "a Claude Opus verifier lifted a frontier ensemble from 83.3 to 93.4 on FACTS-Search",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Claude Opus verifier improvement on FACTS-Search."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "per-question metrics",
+    "type": "Metric",
+    "quote": "Metrics must be computed per question and averaged"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "per-question metrics",
+    "relation": "contrasts_with",
+    "target": "rollout-level metrics",
+    "quote": "Metrics must be computed per question and averaged, because rollout-level metrics routinely improve while the system degrades"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "search-and-veto loop",
+   "relation": "part_of",
+   "target": "re-research",
+   "quote": "The mechanism is re-research, not re-inspection. A verifier given the candidate answer runs its own search-and-veto loop",
+   "verifier": "co_mention",
+   "verifier_reason": "Both appear, but quote does not explicitly state search-and-veto loop is part of re-research."
+  },
+  {
+   "source": "SFT",
+   "relation": "improves_on",
+   "target": "Qwen3-8B",
+   "quote": "A stock small verifier (Qwen3-8B) recovers barely anything, 60.1 to 62.5, because the verification skill does not come free with parameters; training with SFT then RL fixes the search behavior without the verdict collapsing.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote contrasts stock Qwen3-8B with SFT then RL, not SFT alone."
+  }
+ ]
+}

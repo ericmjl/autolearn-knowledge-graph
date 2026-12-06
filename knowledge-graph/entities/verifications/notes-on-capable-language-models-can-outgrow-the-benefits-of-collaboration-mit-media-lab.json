@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1136,
+ "completion_tokens": 791,
+ "reasoning_tokens": 563,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.2,
+ "completion_tokens_all": 791,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Capable language models can outgrow the benefits of collaboration",
+   "relation": "proposed_by",
+   "target": "MIT Media Lab",
+   "verdict": "supported",
+   "reason": "Title attributes the work to MIT Media Lab."
+  },
+  {
+   "id": 1,
+   "source": "capability-saturation threshold",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "verdict": "supported",
+   "reason": "Threshold predicts gains on SWE-bench Verified."
+  },
+  {
+   "id": 2,
+   "source": "capability-saturation threshold",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench",
+   "verdict": "supported",
+   "reason": "Threshold predicts gains on Terminal-Bench."
+  },
+  {
+   "id": 3,
+   "source": "fitted model",
+   "relation": "measured_by",
+   "target": "R2",
+   "verdict": "supported",
+   "reason": "Fitted model achieves cross-validated R2 = 0.373."
+  },
+  {
+   "id": 4,
+   "source": "multi-agent coordination",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "verdict": "supported",
+   "reason": "Multi-agent coordination effect measured on SWE-bench Verified."
+  },
+  {
+   "id": 5,
+   "source": "multi-agent coordination",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench",
+   "verdict": "supported",
+   "reason": "Multi-agent coordination effect measured on Terminal-Bench."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1188,
+ "completion_tokens": 1586,
+ "reasoning_tokens": 1305,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.6,
+ "completion_tokens_all": 1586,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AEAD envelopes",
+   "relation": "uses",
+   "target": "global key",
+   "verdict": "supported",
+   "reason": "Quote says AEAD envelopes use one global key."
+  },
+  {
+   "id": 1,
+   "source": "portable reasoning",
+   "relation": "depends_on",
+   "target": "global key",
+   "verdict": "supported",
+   "reason": "Quote says global key is root cause of portable reasoning."
+  },
+  {
+   "id": 2,
+   "source": "fuzzy decoding",
+   "relation": "part_of",
+   "target": "extraction protocol",
+   "verdict": "supported",
+   "reason": "Parenthetical defines extraction protocol as fuzzy decoding."
+  },
+  {
+   "id": 3,
+   "source": "Kimi-K3",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "supported",
+   "reason": "Quote gives Kimi-K3 AUC 0.93."
+  },
+  {
+   "id": 4,
+   "source": "GLM-5.2",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "supported",
+   "reason": "Quote gives GLM-5.2 AUC 0.94."
+  },
+  {
+   "id": 5,
+   "source": "Kimi-K3",
+   "relation": "measured_by",
+   "target": "Best-of-k overlap",
+   "verdict": "supported",
+   "reason": "Quote ties Kimi-K3 prefilling to Best-of-k overlap lift."
+  },
+  {
+   "id": 6,
+   "source": "GLM-5.2",
+   "relation": "measured_by",
+   "target": "Best-of-k overlap",
+   "verdict": "supported",
+   "reason": "Quote ties GLM-5.2 prefilling to Best-of-k overlap lift."
+  }
+ ]
+}

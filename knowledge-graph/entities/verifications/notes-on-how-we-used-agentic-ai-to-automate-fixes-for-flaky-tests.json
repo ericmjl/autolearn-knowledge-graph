@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-how-we-used-agentic-ai-to-automate-fixes-for-flaky-tests",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1143,
+ "completion_tokens": 699,
+ "reasoning_tokens": 422,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.5,
+ "completion_tokens_all": 699,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Kong's engineering team",
+   "relation": "uses",
+   "target": "Claude Code",
+   "verdict": "supported",
+   "reason": "Quote says team used Claude Code to fix flaky tests."
+  },
+  {
+   "id": 1,
+   "source": "Opus",
+   "relation": "part_of",
+   "target": "identify-fix-verify loop",
+   "verdict": "supported",
+   "reason": "Opus orchestrator is a component of the identify-fix-verify loop."
+  },
+  {
+   "id": 2,
+   "source": "Haiku",
+   "relation": "part_of",
+   "target": "identify-fix-verify loop",
+   "verdict": "supported",
+   "reason": "Haiku flake-verifier subagent is a component of the loop."
+  },
+  {
+   "id": 3,
+   "source": "Opus",
+   "relation": "uses",
+   "target": "Datadog",
+   "verdict": "supported",
+   "reason": "Opus orchestrator reads a Datadog CSV seed."
+  },
+  {
+   "id": 4,
+   "source": "identify-fix-verify loop",
+   "relation": "uses",
+   "target": "CI logs",
+   "verdict": "supported",
+   "reason": "Loop's orchestrator downloads CI logs for a seed test."
+  },
+  {
+   "id": 5,
+   "source": "Opus",
+   "relation": "uses",
+   "target": "CI logs",
+   "verdict": "supported",
+   "reason": "Opus orchestrator downloads recent CI logs."
+  },
+  {
+   "id": 6,
+   "source": "flaky tests",
+   "relation": "part_of",
+   "target": "Kong Gateway",
+   "verdict": "co_mention",
+   "reason": "Flaky tests are located in Kong Gateway, not components of it."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "note": "well-crafted-tool-interfaces-rival-model-choice",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1197,
+ "completion_tokens": 737,
+ "reasoning_tokens": 442,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.0,
+ "completion_tokens_all": 737,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "interface",
+   "relation": "improves_on",
+   "target": "model choice",
+   "verdict": "supported",
+   "reason": "Quote ranks interface first and model choice second."
+  },
+  {
+   "id": 1,
+   "source": "context",
+   "relation": "improves_on",
+   "target": "model choice",
+   "verdict": "supported",
+   "reason": "Quote ranks context first and model choice second."
+  },
+  {
+   "id": 2,
+   "source": "description precision",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "Anthropic's fixes are described as description precision."
+  },
+  {
+   "id": 3,
+   "source": "poka-yoke schemas",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "Anthropic's fixes include poka-yoke schemas."
+  },
+  {
+   "id": 4,
+   "source": "context-shaped responses",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "Anthropic's fixes include context-shaped responses."
+  },
+  {
+   "id": 5,
+   "source": "description precision",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "verdict": "supported",
+   "reason": "Description precision fixes were validated on SWE-bench Verified."
+  },
+  {
+   "id": 6,
+   "source": "tool design",
+   "relation": "uses",
+   "target": "prompt engineering",
+   "verdict": "supported",
+   "reason": "Quote equates tool design with prompt engineering."
+  },
+  {
+   "id": 7,
+   "source": "first-call selection evals",
+   "relation": "part_of",
+   "target": "tool design",
+   "verdict": "supported",
+   "reason": "First-call selection evals are listed as part of tool design."
+  }
+ ]
+}

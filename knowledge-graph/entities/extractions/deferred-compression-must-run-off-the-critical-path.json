@@ -1,0 +1,125 @@
+{
+ "note": "deferred-compression-must-run-off-the-critical-path",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c2d478b81df8d2a5",
+ "extracted_at": "2026-12-04T20:06:35-05:00",
+ "prompt_tokens": 1354,
+ "completion_tokens": 4261,
+ "reasoning_tokens": 3411,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 77.0,
+ "completion_tokens_all": 4261,
+ "entities": [
+  {
+   "name": "Deferred compression",
+   "type": "Concept",
+   "quote": "Deferred compression still pays its latency cost unless it runs off the critical path."
+  },
+  {
+   "name": "Hybrid store",
+   "type": "Concept",
+   "quote": "The fix: a hybrid store, an append-only raw log plus a semantic summary that navigates it."
+  },
+  {
+   "name": "Raw log",
+   "type": "Concept",
+   "quote": "The fix: a hybrid store, an append-only raw log plus a semantic summary that navigates it."
+  },
+  {
+   "name": "Semantic summary",
+   "type": "Concept",
+   "quote": "The fix: a hybrid store, an append-only raw log plus a semantic summary that navigates it."
+  },
+  {
+   "name": "Background summarizer",
+   "type": "Method",
+   "quote": "a background summarizer compresses the oldest chunk into a vector store on a timer near 70% capacity"
+  },
+  {
+   "name": "Vector store",
+   "type": "Tool",
+   "quote": "a background summarizer compresses the oldest chunk into a vector store on a timer near 70% capacity"
+  },
+  {
+   "name": "Sliding-window truncation",
+   "type": "Method",
+   "quote": "Sliding-window truncation keeps responses real-time but loses immediate access to old turns."
+  },
+  {
+   "name": "Semantic summarization",
+   "type": "Method",
+   "quote": "Semantic summarization compresses well but erases dates, IDs, and exact error codes"
+  },
+  {
+   "name": "Shadow-mode summaries",
+   "type": "Method",
+   "quote": "Shadow-mode summaries validated against raw history catch dropped constraints before the prune happens."
+  },
+  {
+   "name": "Raw history",
+   "type": "Concept",
+   "quote": "Shadow-mode summaries validated against raw history catch dropped constraints before the prune happens."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Hybrid store",
+   "relation": "uses",
+   "target": "Raw log",
+   "quote": "The fix: a hybrid store, an append-only raw log plus a semantic summary that navigates it.",
+   "verifier": "supported",
+   "verifier_reason": "Hybrid store is defined as raw log plus semantic summary; it uses the raw log.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Hybrid store",
+   "relation": "uses",
+   "target": "Semantic summary",
+   "quote": "The fix: a hybrid store, an append-only raw log plus a semantic summary that navigates it.",
+   "verifier": "supported",
+   "verifier_reason": "Hybrid store includes a semantic summary that navigates the raw log.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Background summarizer",
+   "relation": "uses",
+   "target": "Vector store",
+   "quote": "a background summarizer compresses the oldest chunk into a vector store on a timer near 70% capacity",
+   "verifier": "supported",
+   "verifier_reason": "Summarizer compresses chunks into a vector store.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Sliding-window truncation",
+   "relation": "contrasts_with",
+   "target": "Semantic summarization",
+   "quote": "Sliding-window truncation keeps responses real-time but loses immediate access to old turns. Semantic summarization compresses well but erases dates, IDs, and exact error codes",
+   "verifier": "supported",
+   "verifier_reason": "The two are presented as alternatives with contrasting tradeoffs."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Shadow-mode summaries",
+   "relation": "uses",
+   "target": "Raw history",
+   "quote": "Shadow-mode summaries validated against raw history catch dropped constraints before the prune happens.",
+   "verifier": "wrong_type",
+   "verifier_reason": "Summaries are validated against raw history, i.e. evaluated on it, not used."
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-rethinking-the-evaluation-of-harness-evolution-for-agents",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1297,
+ "completion_tokens": 1088,
+ "reasoning_tokens": 721,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.0,
+ "completion_tokens_all": 1088,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Harness Evolution",
+   "relation": "contrasts_with",
+   "target": "test-time scaling",
+   "verdict": "supported",
+   "reason": "Quote sets harness evolution against test-time scaling baselines."
+  },
+  {
+   "id": 1,
+   "source": "Harness Evolution",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "verdict": "supported",
+   "reason": "Quote reports Harness Evolution results on Terminal-Bench 2.1."
+  },
+  {
+   "id": 2,
+   "source": "Harness Evolution",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "verdict": "supported",
+   "reason": "Quote scores Harness Evolution using pass@1."
+  },
+  {
+   "id": 3,
+   "source": "Harness Evolution",
+   "relation": "contrasts_with",
+   "target": "Parallel Sampling",
+   "verdict": "supported",
+   "reason": "Quote compares Harness Evolution vs Parallel Sampling."
+  },
+  {
+   "id": 4,
+   "source": "Harness Evolution",
+   "relation": "contrasts_with",
+   "target": "Sequential Refinement",
+   "verdict": "supported",
+   "reason": "Quote sets Sequential Refinement against Harness Evolution."
+  },
+  {
+   "id": 5,
+   "source": "Harness Evolution",
+   "relation": "improves_on",
+   "target": "Sequential Refinement",
+   "verdict": "supported",
+   "reason": "Quote says harness evolution beats sequential refinement."
+  },
+  {
+   "id": 6,
+   "source": "Harness Evolution",
+   "relation": "evaluated_on",
+   "target": "ARC-AGI-3",
+   "verdict": "supported",
+   "reason": "Quote reports harness evolution performance on ARC-AGI-3."
+  },
+  {
+   "id": 7,
+   "source": "Harness Evolution",
+   "relation": "evaluated_on",
+   "target": "EdgeBench",
+   "verdict": "supported",
+   "reason": "Quote reports harness evolution performance on EdgeBench."
+  },
+  {
+   "id": 8,
+   "source": "Harness Evolution",
+   "relation": "depends_on",
+   "target": "verifiable feedback",
+   "verdict": "supported",
+   "reason": "Quote conditions payoff on dense verifiable feedback."
+  },
+  {
+   "id": 9,
+   "source": "Harness Evolution",
+   "relation": "depends_on",
+   "target": "unit test cases",
+   "verdict": "supported",
+   "reason": "Quote shows performance drops without unit test cases."
+  }
+ ]
+}

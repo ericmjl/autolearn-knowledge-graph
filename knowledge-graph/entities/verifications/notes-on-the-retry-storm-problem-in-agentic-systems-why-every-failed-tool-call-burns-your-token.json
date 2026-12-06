@@ -1,0 +1,142 @@
+{
+ "note": "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token",
+ "verifier_version": "v2",
+ "candidates": 16,
+ "prompt_tokens": 1964,
+ "completion_tokens": 2453,
+ "reasoning_tokens": 1812,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 60.4,
+ "completion_tokens_all": 2453,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Retry Storm Problem",
+   "relation": "proposed_by",
+   "target": "TianPan.co",
+   "verdict": "co_mention",
+   "reason": "Title names both, but does not explicitly say TianPan.co introduced the problem."
+  },
+  {
+   "id": 1,
+   "source": "agentic systems",
+   "relation": "contrasts_with",
+   "target": "microservice retries",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts agentic-system retries with microservice retries."
+  },
+  {
+   "id": 2,
+   "source": "two-axis failure framework",
+   "relation": "uses",
+   "target": "cause x scope",
+   "verdict": "supported",
+   "reason": "Framework is defined as cause x scope, indicating it uses those axes."
+  },
+  {
+   "id": 3,
+   "source": "Retry storms",
+   "relation": "measured_by",
+   "target": "Retry ratio",
+   "verdict": "supported",
+   "reason": "Retry ratio is listed as a signal making retry storms visible."
+  },
+  {
+   "id": 4,
+   "source": "Retry storms",
+   "relation": "measured_by",
+   "target": "Waste-token share",
+   "verdict": "supported",
+   "reason": "Waste-token share is listed as a signal making retry storms visible."
+  },
+  {
+   "id": 5,
+   "source": "Retry storms",
+   "relation": "measured_by",
+   "target": "Cascade depth",
+   "verdict": "supported",
+   "reason": "Cascade depth is listed as a signal making retry storms visible."
+  },
+  {
+   "id": 6,
+   "source": "Tool-level retry budgets",
+   "relation": "uses",
+   "target": "Exponential backoff",
+   "verdict": "supported",
+   "reason": "Tool-level budgets use exponential backoff as a sensible default."
+  },
+  {
+   "id": 7,
+   "source": "Tool-level retry budgets",
+   "relation": "part_of",
+   "target": "Execution wrapper",
+   "verdict": "supported",
+   "reason": "Quote states tool-level retry budgets live in the execution wrapper."
+  },
+  {
+   "id": 8,
+   "source": "Agent-level failure budgets",
+   "relation": "uses",
+   "target": "Circuit breaker",
+   "verdict": "supported",
+   "reason": "Agent-level failure budgets include a dollar-denominated circuit breaker."
+  },
+  {
+   "id": 9,
+   "source": "Distributed tracing",
+   "relation": "measured_by",
+   "target": "Mean time to resolution",
+   "verdict": "supported",
+   "reason": "Tracing reports a reduction in mean time to resolution."
+  },
+  {
+   "id": 10,
+   "source": "Distributed tracing",
+   "relation": "uses",
+   "target": "Retry ratio",
+   "verdict": "supported",
+   "reason": "Tracing uses the listed signals, including retry ratio."
+  },
+  {
+   "id": 11,
+   "source": "Distributed tracing",
+   "relation": "uses",
+   "target": "Waste-token share",
+   "verdict": "supported",
+   "reason": "Tracing uses the listed signals, including waste-token share."
+  },
+  {
+   "id": 12,
+   "source": "Distributed tracing",
+   "relation": "uses",
+   "target": "Cascade depth",
+   "verdict": "supported",
+   "reason": "Tracing uses the listed signals, including cascade depth."
+  },
+  {
+   "id": 13,
+   "source": "Exponential backoff",
+   "relation": "part_of",
+   "target": "Tool-level retry budgets",
+   "verdict": "supported",
+   "reason": "Exponential backoff is part of the tool-level retry budget default."
+  },
+  {
+   "id": 14,
+   "source": "Circuit breaker",
+   "relation": "part_of",
+   "target": "Agent-level failure budgets",
+   "verdict": "supported",
+   "reason": "Circuit breaker is part of the agent-level failure budget mechanism."
+  },
+  {
+   "id": 15,
+   "source": "simple tool call",
+   "relation": "contrasts_with",
+   "target": "complex multi-tool sequence",
+   "verdict": "supported",
+   "reason": "Quote contrasts simple tool call retries with complex multi-tool sequence retries."
+  }
+ ]
+}

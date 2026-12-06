@@ -1,0 +1,54 @@
+{
+ "note": "tool-evaluation-must-measure-more-than-accuracy",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1006,
+ "completion_tokens": 1138,
+ "reasoning_tokens": 952,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.0,
+ "completion_tokens_all": 1138,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CodeAgent",
+   "relation": "measured_by",
+   "target": "gains",
+   "verdict": "supported",
+   "reason": "Quote says CodeAgent reports gains."
+  },
+  {
+   "id": 1,
+   "source": "held-out tasks",
+   "relation": "measured_by",
+   "target": "call counts",
+   "verdict": "supported",
+   "reason": "Call counts are tracked on held-out tasks."
+  },
+  {
+   "id": 2,
+   "source": "held-out tasks",
+   "relation": "measured_by",
+   "target": "tokens",
+   "verdict": "supported",
+   "reason": "Tokens are tracked on held-out tasks."
+  },
+  {
+   "id": 3,
+   "source": "held-out tasks",
+   "relation": "measured_by",
+   "target": "errors",
+   "verdict": "supported",
+   "reason": "Errors are tracked on held-out tasks."
+  },
+  {
+   "id": 4,
+   "source": "held-out tasks",
+   "relation": "measured_by",
+   "target": "verifier-checked outcomes",
+   "verdict": "supported",
+   "reason": "Verifier-checked outcomes are tracked on held-out tasks."
+  }
+ ]
+}

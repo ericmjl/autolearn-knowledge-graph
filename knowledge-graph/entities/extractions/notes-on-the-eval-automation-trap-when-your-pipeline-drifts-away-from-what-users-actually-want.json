@@ -1,0 +1,137 @@
+{
+ "note": "notes-on-the-eval-automation-trap-when-your-pipeline-drifts-away-from-what-users-actually-want",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9310b595cd557fcd",
+ "extracted_at": "2026-12-05T08:13:18-05:00",
+ "prompt_tokens": 1905,
+ "completion_tokens": 6109,
+ "reasoning_tokens": 5006,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 432.7,
+ "completion_tokens_all": 18109,
+ "entities": [
+  {
+   "name": "eval automation trap",
+   "type": "Concept",
+   "quote": "The eval automation trap: automated judges score proxies that degrade under optimization pressure, and the failure is silent until humans review."
+  },
+  {
+   "name": "Goodhart's law",
+   "type": "Concept",
+   "quote": "The source argues that criteria drift and Goodhart's law compound"
+  },
+  {
+   "name": "Criteria drift",
+   "type": "Concept",
+   "quote": "Criteria drift creates a feedback dependency: the judge's rubric was shaped by the model behavior seen during development"
+  },
+  {
+   "name": "three-tier spot-check cadence",
+   "type": "Method",
+   "quote": "A three-tier spot-check cadence exists: weekly distribution monitoring, monthly review of high-confidence samples, quarterly full recalibration."
+  },
+  {
+   "name": "Meta-evaluation",
+   "type": "Method",
+   "quote": "Meta-evaluation gives the signal to recalibrate: repetition stability, golden-set correlation, confidence-outcome calibration."
+  },
+  {
+   "name": "repetition stability",
+   "type": "Concept",
+   "quote": "Meta-evaluation gives the signal to recalibrate: repetition stability, golden-set correlation, confidence-outcome calibration."
+  },
+  {
+   "name": "golden-set correlation",
+   "type": "Concept",
+   "quote": "Meta-evaluation gives the signal to recalibrate: repetition stability, golden-set correlation, confidence-outcome calibration."
+  },
+  {
+   "name": "confidence-outcome calibration",
+   "type": "Concept",
+   "quote": "Meta-evaluation gives the signal to recalibrate: repetition stability, golden-set correlation, confidence-outcome calibration."
+  },
+  {
+   "name": "regression-based bias correction",
+   "type": "Method",
+   "quote": "5-10 human-annotated examples with regression-based bias correction cut residual judge error in half versus best-of-14 ensembles."
+  },
+  {
+   "name": "best-of-14 ensembles",
+   "type": "Method",
+   "quote": "5-10 human-annotated examples with regression-based bias correction cut residual judge error in half versus best-of-14 ensembles."
+  },
+  {
+   "name": "Judge models",
+   "type": "Tool",
+   "quote": "Judge models should be treated as versioned dependencies."
+  },
+  {
+   "name": "Human alignment",
+   "type": "Concept",
+   "quote": "Human alignment of frontier LLM judges stays below 0.7, and 60-70% in expert domains."
+  }
+ ],
+ "relations": [
+  {
+   "source": "repetition stability",
+   "relation": "part_of",
+   "target": "Meta-evaluation",
+   "quote": "Meta-evaluation gives the signal to recalibrate: repetition stability, golden-set correlation, confidence-outcome calibration.",
+   "verifier": "supported",
+   "verifier_reason": "Repetition stability is listed as one of Meta-evaluation's recalibration signals."
+  },
+  {
+   "source": "golden-set correlation",
+   "relation": "part_of",
+   "target": "Meta-evaluation",
+   "quote": "Meta-evaluation gives the signal to recalibrate: repetition stability, golden-set correlation, confidence-outcome calibration.",
+   "verifier": "supported",
+   "verifier_reason": "Golden-set correlation is listed as one of Meta-evaluation's recalibration signals."
+  },
+  {
+   "source": "confidence-outcome calibration",
+   "relation": "part_of",
+   "target": "Meta-evaluation",
+   "quote": "Meta-evaluation gives the signal to recalibrate: repetition stability, golden-set correlation, confidence-outcome calibration.",
+   "verifier": "supported",
+   "verifier_reason": "Confidence-outcome calibration is listed as one of Meta-evaluation's recalibration signals."
+  },
+  {
+   "source": "regression-based bias correction",
+   "relation": "improves_on",
+   "target": "best-of-14 ensembles",
+   "quote": "5-10 human-annotated examples with regression-based bias correction cut residual judge error in half versus best-of-14 ensembles.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says regression-based bias correction halves residual judge error versus best-of-14 ensembles."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Goodhart's law",
+   "relation": "part_of",
+   "target": "eval automation trap",
+   "quote": "The eval automation trap: automated judges score proxies that degrade under optimization pressure, and the failure is silent until humans review. The source argues that criteria drift and Goodhart's law compound",
+   "verifier": "co_mention",
+   "verifier_reason": "Goodhart's law is mentioned as compounding with criteria drift, not as a component of the trap."
+  },
+  {
+   "source": "Criteria drift",
+   "relation": "part_of",
+   "target": "eval automation trap",
+   "quote": "The eval automation trap: automated judges score proxies that degrade under optimization pressure, and the failure is silent until humans review. The source argues that criteria drift and Goodhart's law compound",
+   "verifier": "co_mention",
+   "verifier_reason": "Criteria drift is mentioned as compounding with Goodhart's law, not as a part of the trap."
+  }
+ ]
+}

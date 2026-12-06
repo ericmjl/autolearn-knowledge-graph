@@ -1,0 +1,116 @@
+{
+ "note": "golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d87a441ecc811d5c",
+ "extracted_at": "2026-12-04T18:28:17-05:00",
+ "prompt_tokens": 1432,
+ "completion_tokens": 4089,
+ "reasoning_tokens": 3332,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 387.4,
+ "completion_tokens_all": 16089,
+ "entities": [
+  {
+   "name": "Golden sets",
+   "type": "Concept",
+   "quote": "Golden sets built from production traffic beat benchmarks built from imagined edge cases"
+  },
+  {
+   "name": "production traffic",
+   "type": "Concept",
+   "quote": "Golden sets built from production traffic beat benchmarks built from imagined edge cases"
+  },
+  {
+   "name": "benchmarks built from imagined edge cases",
+   "type": "Concept",
+   "quote": "Golden sets built from production traffic beat benchmarks built from imagined edge cases"
+  },
+  {
+   "name": "golden dataset",
+   "type": "Concept",
+   "quote": "A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, versioned in Git and run before every deploy"
+  },
+  {
+   "name": "Git",
+   "type": "Tool",
+   "quote": "A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, versioned in Git and run before every deploy"
+  },
+  {
+   "name": "distribution match",
+   "type": "Concept",
+   "quote": "The mechanism is distribution match."
+  },
+  {
+   "name": "accuracy-only evaluation",
+   "type": "Concept",
+   "quote": "accuracy-only evaluation misleads and tasks must be tailored to users' actual work"
+  },
+  {
+   "name": "overfitting to a benchmark",
+   "type": "Concept",
+   "quote": "overfitting to a benchmark masks cost and complexity"
+  },
+  {
+   "name": "binary rubrics",
+   "type": "Method",
+   "quote": "write expected outputs as binary or analytic rubrics that two reviewers grade the same way"
+  },
+  {
+   "name": "cost per call",
+   "type": "Metric",
+   "quote": "watching cost per call because a two-percentage-point accuracy gain can mean thirty times the cost"
+  },
+  {
+   "name": "A/B test",
+   "type": "Method",
+   "quote": "run every deployment candidate against the frozen set before any A/B test"
+  },
+  {
+   "name": "regression suite",
+   "type": "Concept",
+   "quote": "a product-specific eval set is a continuously maintained regression suite for behavior"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Golden sets",
+   "relation": "uses",
+   "target": "production traffic",
+   "quote": "Golden sets built from production traffic beat benchmarks built from imagined edge cases",
+   "verifier": "supported",
+   "verifier_reason": "Quote says golden sets are built from production traffic.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Golden sets",
+   "relation": "improves_on",
+   "target": "benchmarks built from imagined edge cases",
+   "quote": "Golden sets built from production traffic beat benchmarks built from imagined edge cases",
+   "verifier": "supported",
+   "verifier_reason": "Quote says golden sets beat benchmarks built from imagined edge cases."
+  },
+  {
+   "source": "golden dataset",
+   "relation": "uses",
+   "target": "Git",
+   "quote": "A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, versioned in Git and run before every deploy",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the golden dataset is versioned in Git.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

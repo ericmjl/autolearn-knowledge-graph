@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-llm-judge-model-frontier-small-or-decision-model-trueiq",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1350,
+ "completion_tokens": 1141,
+ "reasoning_tokens": 843,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.0,
+ "completion_tokens_all": 1141,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "cascade",
+   "relation": "improves_on",
+   "target": "single frontier judge",
+   "verdict": "supported",
+   "reason": "Quote says the cascade beats a single frontier judge."
+  },
+  {
+   "id": 1,
+   "source": "cascade",
+   "relation": "depends_on",
+   "target": "calibration",
+   "verdict": "supported",
+   "reason": "Quote says a cascade only works under calibration conditions."
+  },
+  {
+   "id": 2,
+   "source": "Hightouch",
+   "relation": "uses",
+   "target": "Claude Opus 5.5",
+   "verdict": "supported",
+   "reason": "Hightouch sends cases to Claude Opus 5.5."
+  },
+  {
+   "id": 3,
+   "source": "Hightouch",
+   "relation": "uses",
+   "target": "Jev",
+   "verdict": "supported",
+   "reason": "Hightouch routes cases based on Jev's probability."
+  },
+  {
+   "id": 4,
+   "source": "Jev",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "co_mention",
+   "reason": "Accuracy is reported for the test, not Jev specifically."
+  },
+  {
+   "id": 5,
+   "source": "Cascaded Selective Evaluation",
+   "relation": "evaluated_on",
+   "target": "Chatbot Arena",
+   "verdict": "supported",
+   "reason": "It was evaluated on a Chatbot Arena subset."
+  },
+  {
+   "id": 6,
+   "source": "Cascaded Selective Evaluation",
+   "relation": "uses",
+   "target": "Mistral-7B",
+   "verdict": "supported",
+   "reason": "It used models as small as Mistral-7B."
+  },
+  {
+   "id": 7,
+   "source": "Cascaded Selective Evaluation",
+   "relation": "measured_by",
+   "target": "agreement",
+   "verdict": "supported",
+   "reason": "It guaranteed agreement with human raters."
+  }
+ ]
+}

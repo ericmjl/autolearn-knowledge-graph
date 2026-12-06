@@ -1,0 +1,163 @@
+{
+ "note": "notes-on-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e5e270fe76b8b07f",
+ "extracted_at": "2026-12-06T00:07:44-05:00",
+ "prompt_tokens": 1678,
+ "completion_tokens": 8012,
+ "reasoning_tokens": 6745,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 144.8,
+ "completion_tokens_all": 8012,
+ "entities": [
+  {
+   "name": "LEDGER",
+   "type": "Tool",
+   "quote": "The LEDGER system, from a 2026 arXiv paper, builds a layered trace graph over observed agent sessions"
+  },
+  {
+   "name": "layered trace graph",
+   "type": "Concept",
+   "quote": "The LEDGER system, from a 2026 arXiv paper, builds a layered trace graph over observed agent sessions"
+  },
+  {
+   "name": "sidecar tracer",
+   "type": "Method",
+   "quote": "It runs a sidecar tracer alongside an unmodified interactive session, parses messages, tool calls, tool results, file interactions and artifacts into deterministic Trace Records"
+  },
+  {
+   "name": "Trace Records",
+   "type": "Concept",
+   "quote": "Trace Records come from deterministic transcript parsing and hook-event logs (Codex SessionStart, UserPromptSubmit, PreToolUse, PostToolUse, PermissionRequest, Stop)."
+  },
+  {
+   "name": "Evidence Nodes",
+   "type": "Concept",
+   "quote": "then groups those records into Evidence Nodes and Workflow Nodes with typed semantic edges"
+  },
+  {
+   "name": "Workflow Nodes",
+   "type": "Concept",
+   "quote": "then groups those records into Evidence Nodes and Workflow Nodes with typed semantic edges"
+  },
+  {
+   "name": "typed semantic edges",
+   "type": "Concept",
+   "quote": "then groups those records into Evidence Nodes and Workflow Nodes with typed semantic edges"
+  },
+  {
+   "name": "tracer agent",
+   "type": "Tool",
+   "quote": "The Evidence Layer and Workflow Node assignments and edges are produced by a tracer agent reading those records"
+  },
+  {
+   "name": "deterministic transcript parsing",
+   "type": "Method",
+   "quote": "Trace Records come from deterministic transcript parsing and hook-event logs (Codex SessionStart, UserPromptSubmit, PreToolUse, PostToolUse, PermissionRequest, Stop)."
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "Trace Records come from deterministic transcript parsing and hook-event logs (Codex SessionStart, UserPromptSubmit, PreToolUse, PostToolUse, PermissionRequest, Stop)."
+  },
+  {
+   "name": "Evidence Layer",
+   "type": "Concept",
+   "quote": "The Evidence Layer and Workflow Node assignments and edges are produced by a tracer agent reading those records"
+  },
+  {
+   "name": "hand-reconstruction",
+   "type": "Concept",
+   "quote": "The graph replaces hand-reconstruction with a traversable audit path."
+  }
+ ],
+ "relations": [
+  {
+   "source": "LEDGER",
+   "relation": "uses",
+   "target": "layered trace graph",
+   "quote": "The LEDGER system, from a 2026 arXiv paper, builds a layered trace graph over observed agent sessions",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LEDGER builds a layered trace graph.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "sidecar tracer",
+   "relation": "uses",
+   "target": "Trace Records",
+   "quote": "It runs a sidecar tracer alongside an unmodified interactive session, parses messages, tool calls, tool results, file interactions and artifacts into deterministic Trace Records",
+   "verifier": "supported",
+   "verifier_reason": "Quote says sidecar tracer parses into deterministic Trace Records.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "sidecar tracer",
+   "relation": "uses",
+   "target": "Evidence Nodes",
+   "quote": "It runs a sidecar tracer alongside an unmodified interactive session, parses messages, tool calls, tool results, file interactions and artifacts into deterministic Trace Records, then groups those records into Evidence Nodes and Workflow Nodes",
+   "verifier": "supported",
+   "verifier_reason": "Quote says records are grouped into Evidence Nodes.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "sidecar tracer",
+   "relation": "uses",
+   "target": "Workflow Nodes",
+   "quote": "It runs a sidecar tracer alongside an unmodified interactive session, parses messages, tool calls, tool results, file interactions and artifacts into deterministic Trace Records, then groups those records into Evidence Nodes and Workflow Nodes",
+   "verifier": "supported",
+   "verifier_reason": "Quote says records are grouped into Workflow Nodes.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "sidecar tracer",
+   "relation": "uses",
+   "target": "typed semantic edges",
+   "quote": "It runs a sidecar tracer alongside an unmodified interactive session, parses messages, tool calls, tool results, file interactions and artifacts into deterministic Trace Records, then groups those records into Evidence Nodes and Workflow Nodes with typed semantic edges",
+   "verifier": "supported",
+   "verifier_reason": "Quote says nodes are grouped with typed semantic edges.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Trace Records",
+   "relation": "depends_on",
+   "target": "deterministic transcript parsing",
+   "quote": "Trace Records come from deterministic transcript parsing and hook-event logs (Codex SessionStart, UserPromptSubmit, PreToolUse, PostToolUse, PermissionRequest, Stop).",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Trace Records come from deterministic transcript parsing."
+  },
+  {
+   "source": "Evidence Layer",
+   "relation": "depends_on",
+   "target": "tracer agent",
+   "quote": "The Evidence Layer and Workflow Node assignments and edges are produced by a tracer agent reading those records",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Evidence Layer is produced by a tracer agent."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Trace Records",
+   "relation": "uses",
+   "target": "Codex",
+   "quote": "Trace Records come from deterministic transcript parsing and hook-event logs (Codex SessionStart, UserPromptSubmit, PreToolUse, PostToolUse, PermissionRequest, Stop).",
+   "verifier": "co_mention",
+   "verifier_reason": "Codex appears only as example hook-event log source."
+  }
+ ]
+}

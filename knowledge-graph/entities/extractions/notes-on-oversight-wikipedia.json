@@ -1,0 +1,96 @@
+{
+ "note": "notes-on-oversight-wikipedia",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1f8bee06f619f425",
+ "extracted_at": "2026-12-05T07:29:30-05:00",
+ "prompt_tokens": 1349,
+ "completion_tokens": 4453,
+ "reasoning_tokens": 3857,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 108.5,
+ "completion_tokens_all": 4453,
+ "entities": [
+  {
+   "name": "oversight",
+   "type": "Concept",
+   "quote": "Across its meanings, it treats oversight as checks and controls over a body"
+  },
+  {
+   "name": "Congressional oversight",
+   "type": "Concept",
+   "quote": "ending in Congressional oversight of U.S. federal agencies"
+  },
+  {
+   "name": "United States Congress",
+   "type": "Organization",
+   "quote": "Congressional oversight over U.S. federal agencies and other institutions is exercised by the United States Congress."
+  },
+  {
+   "name": "internal oversight",
+   "type": "Concept",
+   "quote": "The UN internal oversight is handled by the Office of Internal Oversight Services."
+  },
+  {
+   "name": "Office of Internal Oversight Services",
+   "type": "Organization",
+   "quote": "The UN internal oversight is handled by the Office of Internal Oversight Services."
+  },
+  {
+   "name": "IFAC",
+   "type": "Organization",
+   "quote": "IFAC is overseen by the Public Interest Oversight Board."
+  },
+  {
+   "name": "Public Interest Oversight Board",
+   "type": "Organization",
+   "quote": "IFAC is overseen by the Public Interest Oversight Board."
+  },
+  {
+   "name": "Public Company Accounting Oversight Board",
+   "type": "Organization",
+   "quote": "Auditors are overseen through registration, inspection, standard setting and enforcement (Public Company Accounting Oversight Board)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Congressional oversight",
+   "relation": "part_of",
+   "target": "oversight",
+   "quote": "The page maps 'oversight' across governance (regulation, checks and balances, Congressional oversight, internal oversight)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Congressional oversight as a component/example of oversight."
+  },
+  {
+   "source": "United States Congress",
+   "relation": "uses",
+   "target": "Congressional oversight",
+   "quote": "Congressional oversight over U.S. federal agencies and other institutions is exercised by the United States Congress.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Congress exercises Congressional oversight.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Office of Internal Oversight Services",
+   "relation": "uses",
+   "target": "internal oversight",
+   "quote": "The UN internal oversight is handled by the Office of Internal Oversight Services.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the office handles UN internal oversight.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

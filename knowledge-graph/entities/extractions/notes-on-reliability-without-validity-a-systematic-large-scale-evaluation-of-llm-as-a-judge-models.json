@@ -1,0 +1,179 @@
+{
+ "note": "notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "be3bc56e5d786c7b",
+ "extracted_at": "2026-12-04T09:07:26-05:00",
+ "prompt_tokens": 1959,
+ "completion_tokens": 7230,
+ "reasoning_tokens": 5542,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 140.6,
+ "completion_tokens_all": 7230,
+ "entities": [
+  {
+   "name": "Reliability without Validity",
+   "type": "Paper",
+   "quote": "# Notes on: Reliability without Validity: A Systematic, Large-Scale Evaluation of LLM-as-a-Judge Models Across Agreement, Consistency, and Bias"
+  },
+  {
+   "name": "MT-Bench",
+   "type": "Dataset",
+   "quote": "run across MT-Bench, JudgeBench, and RewardBench"
+  },
+  {
+   "name": "JudgeBench",
+   "type": "Dataset",
+   "quote": "JudgeBench spreads the cohort over 60.4 pp of kappa versus 13.5 pp on MT-Bench"
+  },
+  {
+   "name": "RewardBench",
+   "type": "Dataset",
+   "quote": "run across MT-Bench, JudgeBench, and RewardBench"
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "the best-performing Gemini 3.1 Pro shows exact match 0.849 versus kappa 0.511"
+  },
+  {
+   "name": "exact match",
+   "type": "Metric",
+   "quote": "the best-performing Gemini 3.1 Pro shows exact match 0.849 versus kappa 0.511"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "report Cohen's kappa or Krippendorff's alpha alongside exact match"
+  },
+  {
+   "name": "Minimum Viable Validation Protocol",
+   "type": "Method",
+   "quote": "The recommended Minimum Viable Validation Protocol: chance-correct, swap positions, replicate, cross-validate, audit the paradox."
+  },
+  {
+   "name": "consistency-bias paradox",
+   "type": "Concept",
+   "quote": "The authors call this the consistency-bias paradox: output stability is not decision-process correctness."
+  },
+  {
+   "name": "Gemini 3.1 Pro",
+   "type": "Tool",
+   "quote": "the best-performing Gemini 3.1 Pro shows exact match 0.849 versus kappa 0.511"
+  },
+  {
+   "name": "Llama 3.3 70B",
+   "type": "Tool",
+   "quote": "the largest shift is Llama 3.3 70B moving 15 positions (MT rank 5 to JudgeBench rank 19)"
+  },
+  {
+   "name": "Qwen 3 8B",
+   "type": "Tool",
+   "quote": "Qwen 3 8B achieves 0.992 test-retest reliability while exhibiting position bias of 0.192 and the third-lowest JudgeBench kappa (0.289)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Gemini 3.1 Pro",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "quote": "On MT-Bench, every judge in the cohort shows kappa deflation of 33.8-41.3 percentage points (cohort mean 38.6 pp); the best-performing Gemini 3.1 Pro shows exact match 0.849 versus kappa 0.511.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places Gemini 3.1 Pro's exact match/kappa results on MT-Bench."
+  },
+  {
+   "source": "Llama 3.3 70B",
+   "relation": "evaluated_on",
+   "target": "JudgeBench",
+   "quote": "the largest shift is Llama 3.3 70B moving 15 positions (MT rank 5 to JudgeBench rank 19)",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Llama 3.3 70B a JudgeBench rank."
+  },
+  {
+   "source": "Qwen 3 8B",
+   "relation": "evaluated_on",
+   "target": "JudgeBench",
+   "quote": "Qwen 3 8B achieves 0.992 test-retest reliability while exhibiting position bias of 0.192 and the third-lowest JudgeBench kappa (0.289)",
+   "verifier": "supported",
+   "verifier_reason": "Quote cites Qwen 3 8B's JudgeBench kappa."
+  },
+  {
+   "source": "exact match",
+   "relation": "contrasts_with",
+   "target": "kappa",
+   "quote": "the best-performing Gemini 3.1 Pro shows exact match 0.849 versus kappa 0.511",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets exact match versus kappa."
+  },
+  {
+   "source": "MT-Bench",
+   "relation": "contrasts_with",
+   "target": "JudgeBench",
+   "quote": "JudgeBench spreads the cohort over 60.4 pp of kappa versus 13.5 pp on MT-Bench, a 4.5x sharper discriminator.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts JudgeBench with MT-Bench."
+  },
+  {
+   "source": "Cohen's kappa",
+   "relation": "part_of",
+   "target": "Minimum Viable Validation Protocol",
+   "quote": "The recommended Minimum Viable Validation Protocol: chance-correct, swap positions, replicate, cross-validate, audit the paradox. Before deploying a judge: report Cohen's kappa or Krippendorff's alpha alongside exact match",
+   "verifier": "supported",
+   "verifier_reason": "Protocol step is to report Cohen's kappa."
+  },
+  {
+   "source": "exact match",
+   "relation": "part_of",
+   "target": "Minimum Viable Validation Protocol",
+   "quote": "The recommended Minimum Viable Validation Protocol: chance-correct, swap positions, replicate, cross-validate, audit the paradox. Before deploying a judge: report Cohen's kappa or Krippendorff's alpha alongside exact match",
+   "verifier": "supported",
+   "verifier_reason": "Protocol step is to report exact match alongside kappa."
+  },
+  {
+   "source": "Llama 3.3 70B",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "quote": "Seven of the 16 judges in the consistency protocol show position flip-rate increases of at least 1.5x from MT-Bench to JudgeBench (Llama 3.3 70B 3.3x, GPT-4o-mini 3.0x, GLM-5 2.4x)",
+   "verifier": "supported",
+   "verifier_reason": "Quote places Llama 3.3 70B in MT-Bench-to-JudgeBench comparison."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 11
+ },
+ "checks_version": "c3",
+ "rejected_by_verifier": [
+  {
+   "source": "Minimum Viable Validation Protocol",
+   "relation": "uses",
+   "target": "Cohen's kappa",
+   "quote": "The recommended Minimum Viable Validation Protocol: chance-correct, swap positions, replicate, cross-validate, audit the paradox. Before deploying a judge: report Cohen's kappa or Krippendorff's alpha alongside exact match",
+   "verifier": "co_mention",
+   "verifier_reason": "Protocol reports Cohen's kappa; metric is not actively used.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "exact match",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "quote": "On MT-Bench, every judge in the cohort shows kappa deflation of 33.8-41.3 percentage points (cohort mean 38.6 pp); the best-performing Gemini 3.1 Pro shows exact match 0.849 versus kappa 0.511.",
+   "verifier": "co_mention",
+   "verifier_reason": "Exact match is a score on MT-Bench, not evaluated on it."
+  },
+  {
+   "source": "kappa",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "quote": "On MT-Bench, every judge in the cohort shows kappa deflation of 33.8-41.3 percentage points (cohort mean 38.6 pp); the best-performing Gemini 3.1 Pro shows exact match 0.849 versus kappa 0.511.",
+   "verifier": "co_mention",
+   "verifier_reason": "Kappa is a metric reported on MT-Bench, not evaluated on it."
+  }
+ ]
+}

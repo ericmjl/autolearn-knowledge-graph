@@ -1,0 +1,112 @@
+{
+ "note": "notes-on-how-to-evaluate-an-ai-agent-before-production",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b90e9da83b1ebf2e",
+ "extracted_at": "2026-12-05T17:08:35-05:00",
+ "prompt_tokens": 1897,
+ "completion_tokens": 5524,
+ "reasoning_tokens": 4737,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 127.0,
+ "completion_tokens_all": 5524,
+ "entities": [
+  {
+   "name": "tau-bench",
+   "type": "Dataset",
+   "quote": "In the tau-bench 2024 paper, best function-calling agents solved fewer than half the tasks and pass^8 in retail dropped below 25%"
+  },
+  {
+   "name": "AgentDojo",
+   "type": "Tool",
+   "quote": "security tests indirect prompt injection with AgentDojo's 97 tasks and 629 injection cases"
+  },
+  {
+   "name": "pass^k",
+   "type": "Metric",
+   "quote": "Pass^k replaces single-run scoring for non-deterministic agents."
+  },
+  {
+   "name": "single-run scoring",
+   "type": "Concept",
+   "quote": "Pass^k replaces single-run scoring for non-deterministic agents."
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "Calibrate the judge with Cohen's kappa, not raw agreement."
+  },
+  {
+   "name": "LLM judge",
+   "type": "Concept",
+   "quote": "An LLM judge needs binary criteria, reasoning, an unknown option, and a different model family."
+  },
+  {
+   "name": "quality gates",
+   "type": "Concept",
+   "quote": "Every change passes quality gates on a fixed regression set."
+  },
+  {
+   "name": "regression set",
+   "type": "Concept",
+   "quote": "Every change passes quality gates on a fixed regression set."
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "even GPT-4 gave the same verdict after swapping order in only ~65% of cases"
+  },
+  {
+   "name": "Thinking Machines",
+   "type": "Organization",
+   "quote": "Thinking Machines showed 1,000 completions of the same prompt at temperature 0 produced 80 different versions"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic advises starting with 20-50 simple tasks drawn from real failures."
+  }
+ ],
+ "relations": [
+  {
+   "source": "pass^k",
+   "relation": "contrasts_with",
+   "target": "single-run scoring",
+   "quote": "Pass^k replaces single-run scoring for non-deterministic agents.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Pass^k replaces single-run scoring, an alternative/contrast."
+  },
+  {
+   "source": "quality gates",
+   "relation": "uses",
+   "target": "regression set",
+   "quote": "Every change passes quality gates on a fixed regression set.",
+   "verifier": "supported",
+   "verifier_reason": "Quality gates are applied on a fixed regression set, i.e., used with it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "pass^k",
+    "relation": "contrasts_with",
+    "target": "pass@k",
+    "quote": "The authors define pass^k as the probability that all k independent attempts at a task succeed, estimated as C(c,k)/C(n,k), and contrast it with pass@k, which rises with k."
+   },
+   "reason": "self relation"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

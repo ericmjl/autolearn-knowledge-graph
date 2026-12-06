@@ -1,0 +1,46 @@
+{
+ "note": "runtime-budget-caps-not-self-prediction-keep-agent-cost-inside-a-per-task-ceiling",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 970,
+ "completion_tokens": 600,
+ "reasoning_tokens": 428,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.3,
+ "completion_tokens_all": 600,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Runtime budget caps",
+   "relation": "contrasts_with",
+   "target": "Self-prediction",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts runtime budget caps with agent self-prediction."
+  },
+  {
+   "id": 1,
+   "source": "Runtime budget caps",
+   "relation": "uses",
+   "target": "Per-task ceiling",
+   "verdict": "co_mention",
+   "reason": "Caps keep cost inside a ceiling; no active use of the ceiling."
+  },
+  {
+   "id": 2,
+   "source": "Agent runtime budget",
+   "relation": "proposed_by",
+   "target": "Len P. van der Hof",
+   "verdict": "supported",
+   "reason": "Title attributes Agent runtime budget to Len P. van der Hof."
+  },
+  {
+   "id": 3,
+   "source": "Token cost",
+   "relation": "measured_by",
+   "target": "Correlation",
+   "verdict": "co_mention",
+   "reason": "Correlations below 0.4 are mentioned, but token cost is not measured by correlation."
+  }
+ ]
+}

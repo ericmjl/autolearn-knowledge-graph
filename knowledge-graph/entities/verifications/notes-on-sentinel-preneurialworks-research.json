@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-sentinel-preneurialworks-research",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 923,
+ "completion_tokens": 631,
+ "reasoning_tokens": 502,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.2,
+ "completion_tokens_all": 631,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "vocabulary diversity",
+   "relation": "measured_by",
+   "target": "Shannon diversity index",
+   "verdict": "supported",
+   "reason": "Quote says Shannon diversity index showed vocabulary diversity collapsing."
+  },
+  {
+   "id": 1,
+   "source": "conformity",
+   "relation": "measured_by",
+   "target": "sentiment",
+   "verdict": "co_mention",
+   "reason": "Quote links conformity to a sentiment shift, not measurement of conformity by sentiment."
+  },
+  {
+   "id": 2,
+   "source": "identity probes",
+   "relation": "contrasts_with",
+   "target": "Shannon diversity index",
+   "verdict": "supported",
+   "reason": "Quote contrasts stable identity probe scores with collapsing Shannon diversity."
+  }
+ ]
+}

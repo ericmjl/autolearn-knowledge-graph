@@ -1,0 +1,126 @@
+{
+ "note": "notes-on-safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm",
+ "verifier_version": "v2",
+ "candidates": 14,
+ "prompt_tokens": 1423,
+ "completion_tokens": 1444,
+ "reasoning_tokens": 944,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.4,
+ "completion_tokens_all": 1444,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Constraint Drift",
+   "relation": "contrasts_with",
+   "target": "reward hacking",
+   "verdict": "supported",
+   "reason": "Quote explicitly distinguishes constraint drift from reward hacking."
+  },
+  {
+   "id": 1,
+   "source": "Constraint Drift",
+   "relation": "contrasts_with",
+   "target": "goal misgeneralization",
+   "verdict": "supported",
+   "reason": "Quote explicitly distinguishes constraint drift from goal misgeneralization."
+  },
+  {
+   "id": 2,
+   "source": "transition-level governance",
+   "relation": "improves_on",
+   "target": "output-only filtering",
+   "verdict": "supported",
+   "reason": "Transition-level governance catches exposure that output-only filtering leaves unchanged."
+  },
+  {
+   "id": 3,
+   "source": "transition-level governance",
+   "relation": "evaluated_on",
+   "target": "AgentLeak",
+   "verdict": "supported",
+   "reason": "AgentLeak replay is used to show transition-level governance catching exposure."
+  },
+  {
+   "id": 4,
+   "source": "output-only filtering",
+   "relation": "evaluated_on",
+   "target": "AgentLeak replay",
+   "verdict": "supported",
+   "reason": "Output-only filtering is measured in the AgentLeak replay."
+  },
+  {
+   "id": 5,
+   "source": "CSG Lite",
+   "relation": "contrasts_with",
+   "target": "output-only filtering",
+   "verdict": "supported",
+   "reason": "CSG Lite is explicitly compared against output-only filtering."
+  },
+  {
+   "id": 6,
+   "source": "strict CSG",
+   "relation": "contrasts_with",
+   "target": "balanced CSG",
+   "verdict": "supported",
+   "reason": "Strict CSG and balanced CSG are set against each other."
+  },
+  {
+   "id": 7,
+   "source": "balanced CSG",
+   "relation": "measured_by",
+   "target": "forbidden exposure",
+   "verdict": "supported",
+   "reason": "Balanced CSG is reported with 0.017 forbidden exposure."
+  },
+  {
+   "id": 8,
+   "source": "balanced CSG",
+   "relation": "measured_by",
+   "target": "utility",
+   "verdict": "supported",
+   "reason": "Balanced CSG is reported preserving 0.980 utility."
+  },
+  {
+   "id": 9,
+   "source": "proportional control",
+   "relation": "contrasts_with",
+   "target": "maximal control",
+   "verdict": "supported",
+   "reason": "Quote gives proportional control rather than maximal control."
+  },
+  {
+   "id": 10,
+   "source": "drift",
+   "relation": "depends_on",
+   "target": "benchmarks",
+   "verdict": "supported",
+   "reason": "Drift needs benchmarks."
+  },
+  {
+   "id": 11,
+   "source": "drift",
+   "relation": "depends_on",
+   "target": "instrumentation",
+   "verdict": "supported",
+   "reason": "Drift needs instrumentation."
+  },
+  {
+   "id": 12,
+   "source": "drift",
+   "relation": "depends_on",
+   "target": "constraint compilation",
+   "verdict": "supported",
+   "reason": "Drift needs constraint compilation."
+  },
+  {
+   "id": 13,
+   "source": "constraint compilation",
+   "relation": "uses",
+   "target": "user instructions",
+   "verdict": "supported",
+   "reason": "Constraint compilation is described as from user instructions."
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "note": "notes-on-the-lethal-trifecta-for-ai-agents-simon-willison",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "a49b262bd9d10aa2",
+ "extracted_at": "2026-12-05T12:31:48-05:00",
+ "seconds": 457.7,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 7313,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "The lethal trifecta for AI agents",
+   "type": "Paper",
+   "quote": "Notes on: The lethal trifecta for AI agents (Simon Willison)"
+  },
+  {
+   "name": "Simon Willison",
+   "type": "Person",
+   "quote": "Notes on: The lethal trifecta for AI agents (Simon Willison)"
+  },
+  {
+   "name": "LLM agents",
+   "type": "Concept",
+   "quote": "LLM agents combining three capabilities, access to private data, exposure to untrusted content, and external communication, are vulnerable to prompt injection attacks"
+  },
+  {
+   "name": "prompt injection attacks",
+   "type": "Concept",
+   "quote": "are vulnerable to prompt injection attacks that can exfiltrate private data"
+  },
+  {
+   "name": "access to private data",
+   "type": "Concept",
+   "quote": "combining three capabilities, access to private data, exposure to untrusted content, and external communication"
+  },
+  {
+   "name": "exposure to untrusted content",
+   "type": "Concept",
+   "quote": "access to private data, exposure to untrusted content, and external communication"
+  },
+  {
+   "name": "external communication",
+   "type": "Concept",
+   "quote": "exposure to untrusted content, and external communication, are vulnerable"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "users who mix and match tools (e.g., via MCP)"
+  },
+  {
+   "name": "guardrails",
+   "type": "Concept",
+   "quote": "guardrails are unreliable"
+  },
+  {
+   "name": "trifecta combination",
+   "type": "Concept",
+   "quote": "the only safe approach is to avoid the trifecta combination entirely"
+  },
+  {
+   "name": "LLMs",
+   "type": "Tool",
+   "quote": "Because LLMs follow instructions in content regardless of source"
+  },
+  {
+   "name": "Trifecta",
+   "type": "Concept",
+   "quote": "**Trifecta combination enables data theft.** An agent with private data access, untrusted content exposure, and external communication can be tricked into sending private data to an attacker."
+  },
+  {
+   "name": "Prompt injection",
+   "type": "Concept",
+   "quote": "Prompt injection is mixing trusted and untrusted content in one context, distinct from jailbreaking, which is injecting prompts to make the LLM do something embarrassing."
+  },
+  {
+   "name": "Jailbreaking",
+   "type": "Concept",
+   "quote": "Prompt injection is mixing trusted and untrusted content in one context, distinct from jailbreaking, which is injecting prompts to make the LLM do something embarrassing."
+  },
+  {
+   "name": "Microsoft 365 Copilot",
+   "type": "Tool",
+   "quote": "Researchers report the exploit against Microsoft 365 Copilot, GitHub's MCP server, GitLab's Duo Chatbot, and many other products; vendors usually fix by locking down exfiltration."
+  },
+  {
+   "name": "GitHub's MCP server",
+   "type": "Tool",
+   "quote": "Researchers report the exploit against Microsoft 365 Copilot, GitHub's MCP server, GitLab's Duo Chatbot, and many other products; vendors usually fix by locking down exfiltration."
+  },
+  {
+   "name": "GitLab's Duo Chatbot",
+   "type": "Tool",
+   "quote": "Researchers report the exploit against Microsoft 365 Copilot, GitHub's MCP server, GitLab's Duo Chatbot, and many other products; vendors usually fix by locking down exfiltration."
+  },
+  {
+   "name": "Prompt-based defenses",
+   "type": "Method",
+   "quote": "Prompt-based defenses are unreliable. Because systems are non-deterministic and malicious instructions can be phrased infinitely many ways, telling the model not to obey cannot guarantee protection."
+  },
+  {
+   "name": "Vendor fixes",
+   "type": "Concept",
+   "quote": "Vendor fixes do not protect tool mixers. Once users combine tools themselves, vendors cannot protect them; mixing those three ingredients leaves them ripe for exploitation."
+  },
+  {
+   "name": "detection rates",
+   "type": "Metric",
+   "quote": "Vendor guardrails claim high detection rates (e.g., 95%), but no 100% reliable prevention is known; 95% is a failing grade in web security."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Prompt injection",
+   "relation": "contrasts_with",
+   "target": "Jailbreaking",
+   "quote": "Prompt injection is mixing trusted and untrusted content in one context, distinct from jailbreaking, which is injecting prompts to make the LLM do something embarrassing.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says prompt injection is distinct from jailbreaking."
+  },
+  {
+   "source": "guardrails",
+   "relation": "measured_by",
+   "target": "detection rates",
+   "quote": "Vendor guardrails claim high detection rates (e.g., 95%), but no 100% reliable prevention is known; 95% is a failing grade in web security.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says guardrails claim high detection rates, i.e. are scored by that metric."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 23,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "The lethal trifecta for AI agents",
+   "relation": "proposed_by",
+   "target": "Simon Willison",
+   "quote": "Notes on: The lethal trifecta for AI agents (Simon Willison)",
+   "verifier": "co_mention",
+   "verifier_reason": "Title only attributes the trifecta to Simon Willison; no proposal assertion."
+  }
+ ]
+}

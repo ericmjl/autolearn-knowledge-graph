@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-acm-agentic-context-management-for-long-horizon-tasks",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1642,
+ "completion_tokens": 1120,
+ "reasoning_tokens": 648,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.5,
+ "completion_tokens_all": 1120,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "ACM",
+   "relation": "uses",
+   "target": "manage_context",
+   "verdict": "supported",
+   "reason": "ACM equips agents with manage_context as a purpose-built tool."
+  },
+  {
+   "id": 1,
+   "source": "ACM",
+   "relation": "uses",
+   "target": "query_memory",
+   "verdict": "supported",
+   "reason": "ACM equips agents with query_memory as a purpose-built tool."
+  },
+  {
+   "id": 2,
+   "source": "ACM-Post-Trained",
+   "relation": "improves_on",
+   "target": "ReAct",
+   "verdict": "supported",
+   "reason": "Quote states ACM-Post-Trained improves over ReAct."
+  },
+  {
+   "id": 3,
+   "source": "ACM-Post-Trained",
+   "relation": "evaluated_on",
+   "target": "BrowseComp-Plus",
+   "verdict": "supported",
+   "reason": "Quote reports improvement on BrowseComp-Plus."
+  },
+  {
+   "id": 4,
+   "source": "ACM-Post-Trained",
+   "relation": "evaluated_on",
+   "target": "DeepSearchQA",
+   "verdict": "supported",
+   "reason": "Quote reports improvement on DeepSearchQA."
+  },
+  {
+   "id": 5,
+   "source": "ACM-Post-Trained",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Verified",
+   "verdict": "supported",
+   "reason": "Quote reports improvement on SWE-Bench Verified."
+  },
+  {
+   "id": 6,
+   "source": "GPT-5.5",
+   "relation": "contrasts_with",
+   "target": "ACM-Post-Trained",
+   "verdict": "supported",
+   "reason": "Quote contrasts GPT-5.5 and ACM-Post-Trained usage."
+  },
+  {
+   "id": 7,
+   "source": "Qwen3.5-9B",
+   "relation": "evaluated_on",
+   "target": "BrowseComp-Plus",
+   "verdict": "supported",
+   "reason": "Quote lifts Qwen3.5-9B on BrowseComp-Plus."
+  },
+  {
+   "id": 8,
+   "source": "manage_context",
+   "relation": "part_of",
+   "target": "ACM",
+   "verdict": "supported",
+   "reason": "manage_context is one of ACM's two purpose-built tools."
+  },
+  {
+   "id": 9,
+   "source": "query_memory",
+   "relation": "part_of",
+   "target": "ACM",
+   "verdict": "supported",
+   "reason": "query_memory is one of ACM's two purpose-built tools."
+  },
+  {
+   "id": 10,
+   "source": "Qwen3.5-9B",
+   "relation": "evaluated_on",
+   "target": "DeepSearchQA",
+   "verdict": "supported",
+   "reason": "Quote lifts Qwen3.5-9B on DeepSearchQA."
+  },
+  {
+   "id": 11,
+   "source": "Qwen3.5-9B",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Verified",
+   "verdict": "supported",
+   "reason": "Quote lifts Qwen3.5-9B on SWE-Bench Verified."
+  }
+ ]
+}

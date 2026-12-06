@@ -1,0 +1,62 @@
+{
+ "note": "per-call-judges-need-risk-calibrated-guardrails-not-just-cheap-evals",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1192,
+ "completion_tokens": 895,
+ "reasoning_tokens": 638,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.8,
+ "completion_tokens_all": 895,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "per-call product-specific evaluation",
+   "relation": "depends_on",
+   "target": "risk-calibrated guardrail layer",
+   "verdict": "supported",
+   "reason": "Quote says per-call evaluation must be paired with the guardrail layer."
+  },
+  {
+   "id": 1,
+   "source": "100%-of-traffic evaluation",
+   "relation": "depends_on",
+   "target": "risk-calibrated guardrail layer",
+   "verdict": "supported",
+   "reason": "Quote says 100%-of-traffic evaluation must be paired with the guardrail layer."
+  },
+  {
+   "id": 2,
+   "source": "calibrated-bar",
+   "relation": "proposed_by",
+   "target": "Eugene Yan",
+   "verdict": "supported",
+   "reason": "Quote says the Eugene Yan source adds the calibrated-bar half."
+  },
+  {
+   "id": 3,
+   "source": "external-facing deployments",
+   "relation": "contrasts_with",
+   "target": "internal-facing deployments",
+   "verdict": "supported",
+   "reason": "Quote sets external-facing and internal-facing deployments against different bars."
+  },
+  {
+   "id": 4,
+   "source": "Voiceflow",
+   "relation": "uses",
+   "target": "Voiceflow's harness",
+   "verdict": "co_mention",
+   "reason": "Quote mentions Voiceflow's harness catching a drop, not Voiceflow using it."
+  },
+  {
+   "id": 5,
+   "source": "accuracy",
+   "relation": "contrasts_with",
+   "target": "ROC-AUC",
+   "verdict": "supported",
+   "reason": "Quote contrasts coarse accuracy with ROC-AUC as the right metric."
+  }
+ ]
+}

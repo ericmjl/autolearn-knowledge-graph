@@ -1,0 +1,128 @@
+{
+ "note": "notes-on-you-don-t-need-a-frontier-model-you-need-a-verifier-ai21",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "01c53a75aa941162",
+ "extracted_at": "2026-12-05T15:24:48-05:00",
+ "prompt_tokens": 1821,
+ "completion_tokens": 5210,
+ "reasoning_tokens": 4297,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 96.9,
+ "completion_tokens_all": 5210,
+ "entities": [
+  {
+   "name": "selection",
+   "type": "Concept",
+   "quote": "The binding constraint in agentic search is selection, not generation."
+  },
+  {
+   "name": "majority voting",
+   "type": "Method",
+   "quote": "scores 83.3 under plain majority voting and 93.4 with a Claude Opus verifier on top"
+  },
+  {
+   "name": "independent verifier",
+   "type": "Method",
+   "quote": "Adding an independent verifier that re-researches each candidate and vetoes the wrong ones"
+  },
+  {
+   "name": "SFT then RL",
+   "type": "Method",
+   "quote": "Verifier training needs SFT then RL."
+  },
+  {
+   "name": "Opus",
+   "type": "Tool",
+   "quote": "with a Claude Opus verifier on top"
+  },
+  {
+   "name": "Qwen3-8B",
+   "type": "Tool",
+   "quote": "A stock Qwen3-8B verifier moves the efficient pool"
+  },
+  {
+   "name": "FACTS-Search",
+   "type": "Dataset",
+   "quote": "lifts a frontier pool from 83.3 to 93.4 on FACTS-Search"
+  },
+  {
+   "name": "BrowseComp-Plus",
+   "type": "Dataset",
+   "quote": "transfers out-of-the-box to BrowseComp-Plus"
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "single-shot accuracy (pass@1)"
+  },
+  {
+   "name": "pass@k",
+   "type": "Metric",
+   "quote": "Pass@k sits far above"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "accuracy, precision, recall, F1"
+  },
+  {
+   "name": "FACTS-trained verifier",
+   "type": "Method",
+   "quote": "The FACTS-trained verifier transfers out-of-the-box to BrowseComp-Plus"
+  }
+ ],
+ "relations": [
+  {
+   "source": "independent verifier",
+   "relation": "evaluated_on",
+   "target": "FACTS-Search",
+   "quote": "Adding an independent verifier that re-researches each candidate and vetoes the wrong ones lifts a frontier pool from 83.3 to 93.4 on FACTS-Search",
+   "verifier": "supported",
+   "verifier_reason": "Quote says verifier lifts pool on FACTS-Search."
+  },
+  {
+   "source": "Opus",
+   "relation": "improves_on",
+   "target": "majority voting",
+   "quote": "scores 83.3 under plain majority voting and 93.4 with a Claude Opus verifier on top",
+   "verifier": "supported",
+   "verifier_reason": "Opus verifier raises score vs plain majority voting."
+  },
+  {
+   "source": "Qwen3-8B",
+   "relation": "contrasts_with",
+   "target": "Opus",
+   "quote": "A stock Qwen3-8B verifier moves the efficient pool from 60.1 to 62.5 (plus 2.4 points), against Opus's plus 20.3 on the same candidates.",
+   "verifier": "supported",
+   "verifier_reason": "Qwen3-8B and Opus are compared on same candidates."
+  },
+  {
+   "source": "pass@k",
+   "relation": "contrasts_with",
+   "target": "pass@1",
+   "quote": "Pass@k sits far above single-shot accuracy (pass@1)",
+   "verifier": "supported",
+   "verifier_reason": "Pass@k is set against pass@1 as far above it."
+  },
+  {
+   "source": "FACTS-trained verifier",
+   "relation": "evaluated_on",
+   "target": "BrowseComp-Plus",
+   "quote": "The FACTS-trained verifier transfers out-of-the-box to BrowseComp-Plus, lifting the downstream vote from 39% to 51%",
+   "verifier": "supported",
+   "verifier_reason": "Verifier is tested on BrowseComp-Plus, improving vote."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

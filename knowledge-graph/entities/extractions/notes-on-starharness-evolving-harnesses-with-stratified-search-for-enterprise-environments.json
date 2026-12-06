@@ -1,0 +1,96 @@
+{
+ "note": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ef8a66daace8eef9",
+ "extracted_at": "2026-12-05T11:35:05-05:00",
+ "prompt_tokens": 1736,
+ "completion_tokens": 2925,
+ "reasoning_tokens": 2223,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 55.1,
+ "completion_tokens_all": 2925,
+ "entities": [
+  {
+   "name": "StarHarness",
+   "type": "Method",
+   "quote": "StarHarness evolves a frozen model's harness (prompts, tools, skills, MCP providers, subagents, loop config)"
+  },
+  {
+   "name": "ITBench",
+   "type": "Dataset",
+   "quote": "Across three stateful enterprise benchmarks (ITBench SRE, EnterpriseOps-Gym ITSM, AutomationBench Finance)"
+  },
+  {
+   "name": "EnterpriseOps-Gym",
+   "type": "Dataset",
+   "quote": "Across three stateful enterprise benchmarks (ITBench SRE, EnterpriseOps-Gym ITSM, AutomationBench Finance)"
+  },
+  {
+   "name": "AutomationBench",
+   "type": "Dataset",
+   "quote": "Across three stateful enterprise benchmarks (ITBench SRE, EnterpriseOps-Gym ITSM, AutomationBench Finance)"
+  },
+  {
+   "name": "GPT-5.4",
+   "type": "Tool",
+   "quote": "StarHarness reduces estimated GPT-5.4 inference cost by 17% on ITBench"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "StarHarness evolves a frozen model's harness (prompts, tools, skills, MCP providers, subagents, loop config)"
+  },
+  {
+   "name": "Meta-Harness",
+   "type": "Tool",
+   "quote": "The authors critique Meta-Harness, which uses held-out sets for text classification and math"
+  }
+ ],
+ "relations": [
+  {
+   "source": "StarHarness",
+   "relation": "evaluated_on",
+   "target": "ITBench",
+   "quote": "StarHarness reduces estimated GPT-5.4 inference cost by 17% on ITBench, 53% on EnterpriseOps-Gym, and 29% on AutomationBench at published rates.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports StarHarness cost reduction on ITBench, indicating evaluation there."
+  },
+  {
+   "source": "StarHarness",
+   "relation": "evaluated_on",
+   "target": "EnterpriseOps-Gym",
+   "quote": "StarHarness reduces estimated GPT-5.4 inference cost by 17% on ITBench, 53% on EnterpriseOps-Gym, and 29% on AutomationBench at published rates.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports StarHarness cost reduction on EnterpriseOps-Gym, indicating evaluation there."
+  },
+  {
+   "source": "StarHarness",
+   "relation": "evaluated_on",
+   "target": "AutomationBench",
+   "quote": "StarHarness reduces estimated GPT-5.4 inference cost by 17% on ITBench, 53% on EnterpriseOps-Gym, and 29% on AutomationBench at published rates.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports StarHarness cost reduction on AutomationBench, indicating evaluation there."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "StarHarness",
+   "relation": "uses",
+   "target": "MCP",
+   "quote": "StarHarness evolves a frozen model's harness (prompts, tools, skills, MCP providers, subagents, loop config)",
+   "verifier": "co_mention",
+   "verifier_reason": "MCP providers are listed as harness components, not as something StarHarness actively uses."
+  }
+ ]
+}

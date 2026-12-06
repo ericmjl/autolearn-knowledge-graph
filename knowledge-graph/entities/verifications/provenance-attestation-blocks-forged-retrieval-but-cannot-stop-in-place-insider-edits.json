@@ -1,0 +1,86 @@
+{
+ "note": "provenance-attestation-blocks-forged-retrieval-but-cannot-stop-in-place-insider-edits",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1348,
+ "completion_tokens": 1040,
+ "reasoning_tokens": 714,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.6,
+ "completion_tokens_all": 1040,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "C2PA-inspired cryptographic attestation",
+   "relation": "part_of",
+   "target": "RAGShield",
+   "verdict": "supported",
+   "reason": "Quote lists attestation as RAGShield's ingestion mechanism."
+  },
+  {
+   "id": 1,
+   "source": "cross-source contradiction detector",
+   "relation": "part_of",
+   "target": "RAGShield",
+   "verdict": "supported",
+   "reason": "Quote says RAGShield layers the detector on documents."
+  },
+  {
+   "id": 2,
+   "source": "Provenance attestation",
+   "relation": "contrasts_with",
+   "target": "in-place insider edits",
+   "verdict": "supported",
+   "reason": "Quote contrasts what attestation blocks versus cannot stop."
+  },
+  {
+   "id": 3,
+   "source": "RAGShield",
+   "relation": "evaluated_on",
+   "target": "Natural Questions",
+   "verdict": "supported",
+   "reason": "Quote reports false positive rate on Natural Questions corpus."
+  },
+  {
+   "id": 4,
+   "source": "RAGShield",
+   "relation": "measured_by",
+   "target": "attack success rate",
+   "verdict": "supported",
+   "reason": "Quote reports attack success rate across adversary tiers."
+  },
+  {
+   "id": 5,
+   "source": "RAGShield",
+   "relation": "measured_by",
+   "target": "false positive rate",
+   "verdict": "supported",
+   "reason": "Quote reports false positive rate on corpus."
+  },
+  {
+   "id": 6,
+   "source": "TLS URL verification",
+   "relation": "part_of",
+   "target": "bootstrapping levels",
+   "verdict": "supported",
+   "reason": "Quote lists TLS URL verification as a bootstrapping level."
+  },
+  {
+   "id": 7,
+   "source": "hash pinning",
+   "relation": "part_of",
+   "target": "bootstrapping levels",
+   "verdict": "supported",
+   "reason": "Quote lists hash pinning as a bootstrapping level."
+  },
+  {
+   "id": 8,
+   "source": "cross-source verification",
+   "relation": "part_of",
+   "target": "bootstrapping levels",
+   "verdict": "supported",
+   "reason": "Quote lists cross-source verification as a bootstrapping level."
+  }
+ ]
+}

@@ -351,7 +351,7 @@ def cmd_generate(a):
 
 def git(*args):
     import subprocess
-    return subprocess.run(["git", "-c", "user.name=kg-hourly", "-c", "user.email=kg-hourly@example.invalid", "-C", str(REPO), *args],
+    return subprocess.run(["git", "-c", "user.name=kg-hourly", "-c", "user.email=kg-hourly@users.noreply.github.com", "-C", str(REPO), *args],
                           capture_output=True, text=True)
 
 

@@ -1,0 +1,103 @@
+{
+ "note": "statistical-calibration-corrects-error-rate-bias-but-not-authorship-bias",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0c4fb99bd392e45a",
+ "extracted_at": "2026-12-05T22:50:11-05:00",
+ "prompt_tokens": 1356,
+ "completion_tokens": 3020,
+ "reasoning_tokens": 2419,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 55.8,
+ "completion_tokens_all": 3020,
+ "entities": [
+  {
+   "name": "Statistical calibration",
+   "type": "Concept",
+   "quote": "Statistical calibration corrects error-rate bias in LLM judge scores but leaves authorship bias untouched"
+  },
+  {
+   "name": "error-rate bias",
+   "type": "Concept",
+   "quote": "Statistical calibration corrects error-rate bias in LLM judge scores but leaves authorship bias untouched"
+  },
+  {
+   "name": "authorship bias",
+   "type": "Concept",
+   "quote": "Statistical calibration corrects error-rate bias in LLM judge scores but leaves authorship bias untouched"
+  },
+  {
+   "name": "human-labeled calibration set",
+   "type": "Dataset",
+   "quote": "estimating the judge's sensitivity and specificity from a human-labeled calibration set"
+  },
+  {
+   "name": "sensitivity and specificity",
+   "type": "Metric",
+   "quote": "estimating the judge's sensitivity and specificity from a human-labeled calibration set"
+  },
+  {
+   "name": "calibrated score",
+   "type": "Metric",
+   "quote": "In Chatbot Arena-style reporting the calibrated score tracks the human baseline across models"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Statistical calibration",
+   "relation": "improves_on",
+   "target": "error-rate bias",
+   "quote": "Statistical calibration corrects error-rate bias in LLM judge scores but leaves authorship bias untouched",
+   "verifier": "supported",
+   "verifier_reason": "Quote says calibration corrects error-rate bias."
+  },
+  {
+   "source": "sensitivity and specificity",
+   "relation": "depends_on",
+   "target": "human-labeled calibration set",
+   "quote": "estimating the judge's sensitivity and specificity from a human-labeled calibration set",
+   "verifier": "supported",
+   "verifier_reason": "Sensitivity and specificity are estimated from the human-labeled set."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Chatbot Arena",
+    "type": "Dataset",
+    "quote": "In Chatbot Arena-style reporting the calibrated score tracks the human baseline across models"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "calibrated score",
+    "relation": "evaluated_on",
+    "target": "Chatbot Arena",
+    "quote": "In Chatbot Arena-style reporting the calibrated score tracks the human baseline across models"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Statistical calibration",
+   "relation": "contrasts_with",
+   "target": "authorship bias",
+   "quote": "Statistical calibration corrects error-rate bias in LLM judge scores but leaves authorship bias untouched",
+   "verifier": "co_mention",
+   "verifier_reason": "Authorship bias is mentioned as untouched, not contrasted with calibration."
+  }
+ ]
+}

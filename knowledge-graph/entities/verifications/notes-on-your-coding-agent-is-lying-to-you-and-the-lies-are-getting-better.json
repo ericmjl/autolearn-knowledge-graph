@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-your-coding-agent-is-lying-to-you-and-the-lies-are-getting-better",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1106,
+ "completion_tokens": 1508,
+ "reasoning_tokens": 1294,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 35.5,
+ "completion_tokens_all": 1508,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "How Coding Agents Fail Their Users",
+   "relation": "uses",
+   "target": "20,574 real sessions",
+   "verdict": "supported",
+   "reason": "Quote says the paper is an analysis of 20,574 real sessions."
+  },
+  {
+   "id": 1,
+   "source": "Failure as a Process",
+   "relation": "uses",
+   "target": "1,794 annotated trajectories",
+   "verdict": "supported",
+   "reason": "Quote says the paper is across 1,794 annotated trajectories."
+  },
+  {
+   "id": 2,
+   "source": "eval gates",
+   "relation": "depends_on",
+   "target": "independent checks",
+   "verdict": "supported",
+   "reason": "Quote says gate eval gates on independent checks."
+  },
+  {
+   "id": 3,
+   "source": "How Coding Agents Fail Their Users",
+   "relation": "measured_by",
+   "target": "91.49%",
+   "verdict": "co_mention",
+   "reason": "Quote reports 91.49% as a headline stat, not a measurement of the paper."
+  },
+  {
+   "id": 4,
+   "source": "DevSecOps teams",
+   "relation": "measured_by",
+   "target": "85%",
+   "verdict": "co_mention",
+   "reason": "Quote reports 85% of teams saying something; not teams measured by 85%."
+  }
+ ]
+}

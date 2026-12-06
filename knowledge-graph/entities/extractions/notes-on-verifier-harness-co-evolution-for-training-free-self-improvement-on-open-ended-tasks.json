@@ -1,0 +1,148 @@
+{
+ "note": "notes-on-verifier-harness-co-evolution-for-training-free-self-improvement-on-open-ended-tasks",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ddf7cb6d3f4a08b5",
+ "extracted_at": "2026-12-05T14:11:45-05:00",
+ "prompt_tokens": 1659,
+ "completion_tokens": 4369,
+ "reasoning_tokens": 3223,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 90.6,
+ "completion_tokens_all": 4369,
+ "entities": [
+  {
+   "name": "UCoE",
+   "type": "Method",
+   "quote": "Unified Co-Evolution (UCoE) keeps an executable verifier program and the agent's harness state evolving together"
+  },
+  {
+   "name": "verifier program",
+   "type": "Concept",
+   "quote": "keeps an executable verifier program and the agent's harness state evolving together"
+  },
+  {
+   "name": "harness state",
+   "type": "Concept",
+   "quote": "keeps an executable verifier program and the agent's harness state evolving together"
+  },
+  {
+   "name": "response contrasts",
+   "type": "Concept",
+   "quote": "tests them on response contrasts (pairs of responses that differ in one declared property with a known preferred side)"
+  },
+  {
+   "name": "driving capacity",
+   "type": "Metric",
+   "quote": "picks the candidate whose discrimination on its weakest contrast family, driving capacity, is highest"
+  },
+  {
+   "name": "Qwen3-8B",
+   "type": "Tool",
+   "quote": "It averages 59.00% preference against matched direct generation with Qwen3-8B and 57.19% with Qwen3.8-27B"
+  },
+  {
+   "name": "Qwen3.8-27B",
+   "type": "Tool",
+   "quote": "It averages 59.00% preference against matched direct generation with Qwen3-8B and 57.19% with Qwen3.8-27B"
+  },
+  {
+   "name": "Arena-Hard",
+   "type": "Dataset",
+   "quote": "Removing the verifier-guided repair drops Arena-Hard preference from 58.30% to 50.80%"
+  },
+  {
+   "name": "preference",
+   "type": "Metric",
+   "quote": "It averages 59.00% preference against matched direct generation with Qwen3-8B"
+  },
+  {
+   "name": "direct generation",
+   "type": "Method",
+   "quote": "UCoE beats direct generation across open-ended and verifiable tasks"
+  }
+ ],
+ "relations": [
+  {
+   "source": "verifier program",
+   "relation": "measured_by",
+   "target": "driving capacity",
+   "quote": "It synthesizes candidate verifier programs, tests them on response contrasts (pairs of responses that differ in one declared property with a known preferred side), and picks the candidate whose discrimination on its weakest contrast family, driving capacity, is highest",
+   "verifier": "supported",
+   "verifier_reason": "Quote says candidates are picked by discrimination on driving capacity, i.e. measured by it."
+  },
+  {
+   "source": "UCoE",
+   "relation": "improves_on",
+   "target": "direct generation",
+   "quote": "UCoE beats direct generation across open-ended and verifiable tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly states UCoE beats direct generation."
+  },
+  {
+   "source": "UCoE",
+   "relation": "measured_by",
+   "target": "preference",
+   "quote": "**UCoE beats direct generation across open-ended and verifiable tasks.** It averages 59.00% preference against matched direct generation with Qwen3-8B",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports UCoE's average preference score, a metric it is measured by."
+  },
+  {
+   "source": "Arena-Hard",
+   "relation": "measured_by",
+   "target": "preference",
+   "quote": "Removing the verifier-guided repair drops Arena-Hard preference from 58.30% to 50.80%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Arena-Hard preference as the score being dropped."
+  },
+  {
+   "source": "UCoE",
+   "relation": "uses",
+   "target": "harness state",
+   "quote": "Unified Co-Evolution (UCoE) keeps an executable verifier program and the agent's harness state evolving together",
+   "verifier": "supported",
+   "verifier_reason": "Quote says UCoE keeps the agent's harness state evolving together with the verifier.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "verifier program",
+    "relation": "evaluated_on",
+    "target": "response contrasts",
+    "quote": "It synthesizes candidate verifier programs, tests them on response contrasts"
+   },
+   "reason": "evaluated_on target is Concept"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "UCoE",
+   "relation": "uses",
+   "target": "Qwen3-8B",
+   "quote": "**UCoE beats direct generation across open-ended and verifiable tasks.** It averages 59.00% preference against matched direct generation with Qwen3-8B",
+   "verifier": "co_mention",
+   "verifier_reason": "Qwen3-8B is used by the matched direct generation baseline, not by UCoE."
+  },
+  {
+   "source": "UCoE",
+   "relation": "uses",
+   "target": "Qwen3.8-27B",
+   "quote": "**UCoE beats direct generation across open-ended and verifiable tasks.** It averages 59.00% preference against matched direct generation with Qwen3-8B and 57.19% with Qwen3.8-27B",
+   "verifier": "co_mention",
+   "verifier_reason": "Qwen3.8-27B is used by the matched direct generation baseline, not by UCoE."
+  }
+ ]
+}

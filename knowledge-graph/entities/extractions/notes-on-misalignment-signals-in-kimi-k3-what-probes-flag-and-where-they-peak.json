@@ -1,0 +1,132 @@
+{
+ "note": "notes-on-misalignment-signals-in-kimi-k3-what-probes-flag-and-where-they-peak",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "52e1ed79c6d59819",
+ "extracted_at": "2026-12-05T10:09:34-05:00",
+ "prompt_tokens": 1673,
+ "completion_tokens": 4927,
+ "reasoning_tokens": 3994,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 255.8,
+ "completion_tokens_all": 16927,
+ "entities": [
+  {
+   "name": "probe",
+   "type": "Method",
+   "quote": "They train a probe on frozen Kimi K3 activations using the LLM misalignment monitor's labels"
+  },
+  {
+   "name": "Kimi K3",
+   "type": "Tool",
+   "quote": "They train a probe on frozen Kimi K3 activations using the LLM misalignment monitor's labels"
+  },
+  {
+   "name": "LLM misalignment monitor",
+   "type": "Tool",
+   "quote": "They train a probe on frozen Kimi K3 activations using the LLM misalignment monitor's labels"
+  },
+  {
+   "name": "ShoppingBench",
+   "type": "Dataset",
+   "quote": "In contrasts on ShoppingBench and ImpossibleBench, the probe flagged monitor-judged violations"
+  },
+  {
+   "name": "ImpossibleBench",
+   "type": "Dataset",
+   "quote": "In contrasts on ShoppingBench and ImpossibleBench, the probe flagged monitor-judged violations"
+  },
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "The monitor's citations are more reasoning-heavy than the probe's selected prefixes on ImpossibleBench, ShoppingBench, and SWE-bench Verified"
+  },
+  {
+   "name": "token-level supervision",
+   "type": "Method",
+   "quote": "Token-level supervision on monitor-cited passages is a candidate fix for late first alerts."
+  },
+  {
+   "name": "cited passages",
+   "type": "Concept",
+   "quote": "training on the monitor's cited passages as granular targets"
+  },
+  {
+   "name": "first alerts",
+   "type": "Concept",
+   "quote": "First alerts are often late: 68.1% arrive in reasoning, 19.6% in tool results, and 25.8% occur after the monitor's cited-evidence window ends."
+  },
+  {
+   "name": "Misalignment signals",
+   "type": "Concept",
+   "quote": "Notes on: Misalignment signals in Kimi K3: What probes flag and where they peak"
+  }
+ ],
+ "relations": [
+  {
+   "source": "probe",
+   "relation": "uses",
+   "target": "Kimi K3",
+   "quote": "They train a probe on frozen Kimi K3 activations",
+   "verifier": "supported",
+   "verifier_reason": "Probe is trained on frozen Kimi K3 activations.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "probe",
+   "relation": "uses",
+   "target": "LLM misalignment monitor",
+   "quote": "They train a probe on frozen Kimi K3 activations using the LLM misalignment monitor's labels",
+   "verifier": "supported",
+   "verifier_reason": "Probe is trained using the monitor's labels.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "probe",
+   "relation": "evaluated_on",
+   "target": "ShoppingBench",
+   "quote": "In contrasts on ShoppingBench and ImpossibleBench, the probe flagged monitor-judged violations",
+   "verifier": "supported",
+   "verifier_reason": "Probe flagged violations in contrasts on ShoppingBench."
+  },
+  {
+   "source": "probe",
+   "relation": "evaluated_on",
+   "target": "ImpossibleBench",
+   "quote": "In contrasts on ShoppingBench and ImpossibleBench, the probe flagged monitor-judged violations",
+   "verifier": "supported",
+   "verifier_reason": "Probe flagged violations in contrasts on ImpossibleBench."
+  },
+  {
+   "source": "probe",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "quote": "The monitor's citations are more reasoning-heavy than the probe's selected prefixes on ImpossibleBench, ShoppingBench, and SWE-bench Verified",
+   "verifier": "supported",
+   "verifier_reason": "Probe's selected prefixes are compared on SWE-bench Verified."
+  },
+  {
+   "source": "token-level supervision",
+   "relation": "uses",
+   "target": "cited passages",
+   "quote": "Token-level supervision, training on the monitor's cited passages as granular targets rather than one trajectory label, might improve localization and encourage earlier warnings",
+   "verifier": "supported",
+   "verifier_reason": "Token-level supervision trains on the monitor's cited passages.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

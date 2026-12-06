@@ -1,0 +1,54 @@
+{
+ "note": "held-out-evaluation-gates-harness-evolution-layered-checks-only-guide-it",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1040,
+ "completion_tokens": 856,
+ "reasoning_tokens": 646,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.4,
+ "completion_tokens_all": 856,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "harness evolution",
+   "relation": "depends_on",
+   "target": "held-out evaluation",
+   "verdict": "supported",
+   "reason": "Quote says held-out evaluation gates harness evolution."
+  },
+  {
+   "id": 1,
+   "source": "harness optimization",
+   "relation": "depends_on",
+   "target": "held-out evaluation",
+   "verdict": "supported",
+   "reason": "Quote says harness optimization is gated by held-out evaluation."
+  },
+  {
+   "id": 2,
+   "source": "layered evals",
+   "relation": "contrasts_with",
+   "target": "held-out evaluation",
+   "verdict": "supported",
+   "reason": "Quote contrasts layered evals and held-out evaluation by purpose."
+  },
+  {
+   "id": 3,
+   "source": "HarnessOpt-Bench",
+   "relation": "uses",
+   "target": "case passes",
+   "verdict": "co_mention",
+   "reason": "Case passes are the optimizer budget metric, not something HarnessOpt-Bench uses."
+  },
+  {
+   "id": 4,
+   "source": "HarnessOpt-Bench",
+   "relation": "uses",
+   "target": "evaluation calls",
+   "verdict": "co_mention",
+   "reason": "The median optimizer uses evaluation calls; HarnessOpt-Bench only reports this."
+  }
+ ]
+}

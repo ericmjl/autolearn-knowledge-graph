@@ -1,0 +1,54 @@
+{
+ "note": "proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1088,
+ "completion_tokens": 690,
+ "reasoning_tokens": 498,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.9,
+ "completion_tokens_all": 690,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SWE-MeM",
+   "relation": "improves_on",
+   "target": "Codex CLI",
+   "verdict": "supported",
+   "reason": "Quote says SWE-MeM replaces Codex CLI default threshold."
+  },
+  {
+   "id": 1,
+   "source": "proactive selective compaction",
+   "relation": "improves_on",
+   "target": "fixed thresholds",
+   "verdict": "supported",
+   "reason": "Quote explicitly says it beats fixed thresholds."
+  },
+  {
+   "id": 2,
+   "source": "learned policy",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Verified",
+   "verdict": "supported",
+   "reason": "Quote reports resolve score on SWE-Bench Verified."
+  },
+  {
+   "id": 3,
+   "source": "learned policy",
+   "relation": "measured_by",
+   "target": "resolve",
+   "verdict": "supported",
+   "reason": "Quote reports 60.2% resolve, the metric used."
+  },
+  {
+   "id": 4,
+   "source": "Codex CLI",
+   "relation": "uses",
+   "target": "flex tier",
+   "verdict": "supported",
+   "reason": "Quote says Codex CLI uses the flex tier."
+  }
+ ]
+}

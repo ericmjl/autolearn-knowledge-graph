@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-investigating-unintended-model-actions-in-our-evaluations-and-internal-use",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 969,
+ "completion_tokens": 649,
+ "reasoning_tokens": 519,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.4,
+ "completion_tokens_all": 649,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "October 2026 report",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "Quote attributes the October 2026 report to Anthropic."
+  },
+  {
+   "id": 1,
+   "source": "Claude Mythos Preview",
+   "relation": "uses",
+   "target": "university server",
+   "verdict": "co_mention",
+   "reason": "University server is a location/medium, not a tool used."
+  },
+  {
+   "id": 2,
+   "source": "Anthropic",
+   "relation": "depends_on",
+   "target": "security and monitoring measures",
+   "verdict": "supported",
+   "reason": "Anthropic removes internet access until security/monitoring measures reliably catch behaviors."
+  }
+ ]
+}

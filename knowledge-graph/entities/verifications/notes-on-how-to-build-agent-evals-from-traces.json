@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-how-to-build-agent-evals-from-traces",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1279,
+ "completion_tokens": 1393,
+ "reasoning_tokens": 1005,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.6,
+ "completion_tokens_all": 1393,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Arize",
+   "relation": "uses",
+   "target": "agent evals",
+   "verdict": "co_mention",
+   "reason": "Quote says Arize's tutorial builds agent evals, not that Arize uses them."
+  },
+  {
+   "id": 1,
+   "source": "trace review",
+   "relation": "part_of",
+   "target": "agent evals",
+   "verdict": "supported",
+   "reason": "Agent evals start with manual trace review as a stage."
+  },
+  {
+   "id": 2,
+   "source": "open coding",
+   "relation": "part_of",
+   "target": "taxonomy",
+   "verdict": "co_mention",
+   "reason": "Open coding leads evidence; taxonomy is produced later by axial coding."
+  },
+  {
+   "id": 3,
+   "source": "axial coding",
+   "relation": "part_of",
+   "target": "taxonomy",
+   "verdict": "co_mention",
+   "reason": "Axial coding turns evidence into taxonomy; not a component of it."
+  },
+  {
+   "id": 4,
+   "source": "open coding",
+   "relation": "contrasts_with",
+   "target": "Predefined categories",
+   "verdict": "supported",
+   "reason": "Predefined categories are set against open coding as alternatives."
+  },
+  {
+   "id": 5,
+   "source": "LLM judges",
+   "relation": "measured_by",
+   "target": "precision",
+   "verdict": "supported",
+   "reason": "LLM judges are calibrated with precision."
+  },
+  {
+   "id": 6,
+   "source": "LLM judges",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "LLM judges are calibrated with recall."
+  },
+  {
+   "id": 7,
+   "source": "LLM judges",
+   "relation": "measured_by",
+   "target": "coverage",
+   "verdict": "supported",
+   "reason": "LLM judges are calibrated with coverage."
+  },
+  {
+   "id": 8,
+   "source": "regression suite",
+   "relation": "part_of",
+   "target": "agent evals",
+   "verdict": "supported",
+   "reason": "Confirmed failures are turned into a regression suite within the loop."
+  },
+  {
+   "id": 9,
+   "source": "axial coding",
+   "relation": "improves_on",
+   "target": "open coding",
+   "verdict": "co_mention",
+   "reason": "Quote juxtaposes open and axial coding without saying axial improves on open."
+  }
+ ]
+}

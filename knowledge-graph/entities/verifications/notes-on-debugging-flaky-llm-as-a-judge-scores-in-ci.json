@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-debugging-flaky-llm-as-a-judge-scores-in-ci",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1039,
+ "completion_tokens": 673,
+ "reasoning_tokens": 477,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.3,
+ "completion_tokens_all": 673,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "flaky judge scores",
+   "relation": "contrasts_with",
+   "target": "random test noise",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts flaky judge scores with random test noise."
+  },
+  {
+   "id": 1,
+   "source": "variance root-cause tree",
+   "relation": "part_of",
+   "target": "stabilization recipe",
+   "verdict": "supported",
+   "reason": "Recipe builds the variance root-cause tree as a stage."
+  },
+  {
+   "id": 2,
+   "source": "variance root-cause tree",
+   "relation": "improves_on",
+   "target": "single generic root cause",
+   "verdict": "supported",
+   "reason": "Quote says the tree beats a single generic root cause."
+  },
+  {
+   "id": 3,
+   "source": "decision policy",
+   "relation": "improves_on",
+   "target": "single mean cutoffs",
+   "verdict": "supported",
+   "reason": "Decision policy replaces oscillating single mean cutoffs."
+  },
+  {
+   "id": 4,
+   "source": "decision policy",
+   "relation": "depends_on",
+   "target": "human review",
+   "verdict": "co_mention",
+   "reason": "Human review is an optional boundary action, not a stated dependency."
+  }
+ ]
+}

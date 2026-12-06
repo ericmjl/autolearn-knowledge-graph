@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-part-2-evals-as-a-deployment-gate-and-how-to-know-when-they-drift",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1034,
+ "completion_tokens": 882,
+ "reasoning_tokens": 670,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.2,
+ "completion_tokens_all": 882,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "pre-deploy gate",
+   "relation": "contrasts_with",
+   "target": "slow leaks",
+   "verdict": "supported",
+   "reason": "Quote sets pre-deploy gate and slow leaks against each other with \"while\"."
+  },
+  {
+   "id": 1,
+   "source": "CI",
+   "relation": "uses",
+   "target": "pass rate",
+   "verdict": "supported",
+   "reason": "CI command fails build based on pass rate dropping below the bar."
+  },
+  {
+   "id": 2,
+   "source": "two-proportion z-test",
+   "relation": "part_of",
+   "target": "significance check",
+   "verdict": "supported",
+   "reason": "Two-proportion z-test is listed as part of the significance check."
+  },
+  {
+   "id": 3,
+   "source": "drift",
+   "relation": "uses",
+   "target": "known-good release",
+   "verdict": "co_mention",
+   "reason": "Quote mentions drift and known-good release but does not say drift uses it."
+  },
+  {
+   "id": 4,
+   "source": "shadow eval",
+   "relation": "uses",
+   "target": "deterministic hash",
+   "verdict": "supported",
+   "reason": "Shadow eval samples inputs using a deterministic hash of the id."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "note": "trajectory-level-evals-expose-the-misalignment-task-success-hides",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1047,
+ "completion_tokens": 704,
+ "reasoning_tokens": 517,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.1,
+ "completion_tokens_all": 704,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "GPT-5.4 Thinking",
+   "verdict": "supported",
+   "reason": "OpenAI runs GPT-5.4 Thinking, actively employing it."
+  },
+  {
+   "id": 1,
+   "source": "Claude-Opus-4.5",
+   "relation": "measured_by",
+   "target": "misalignment rates",
+   "verdict": "supported",
+   "reason": "Claude-Opus-4.5 is assigned a misalignment rate of 1.3%."
+  },
+  {
+   "id": 2,
+   "source": "Gemini-3-Pro-Preview",
+   "relation": "measured_by",
+   "target": "misalignment rates",
+   "verdict": "supported",
+   "reason": "Gemini-3-Pro-Preview is assigned a misalignment rate of 71.4%."
+  },
+  {
+   "id": 3,
+   "source": "ODCV-Bench",
+   "relation": "measured_by",
+   "target": "severity",
+   "verdict": "co_mention",
+   "reason": "Severity is a misalignment threshold, not a measure of ODCV-Bench."
+  }
+ ]
+}

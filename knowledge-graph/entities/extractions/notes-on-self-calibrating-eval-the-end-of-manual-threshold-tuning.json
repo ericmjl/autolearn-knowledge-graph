@@ -1,0 +1,109 @@
+{
+ "note": "notes-on-self-calibrating-eval-the-end-of-manual-threshold-tuning",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e7810caa4f436e26",
+ "extracted_at": "2026-12-05T19:08:26-05:00",
+ "prompt_tokens": 1731,
+ "completion_tokens": 3313,
+ "reasoning_tokens": 2544,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 72.9,
+ "completion_tokens_all": 3313,
+ "entities": [
+  {
+   "name": "self-calibrating eval",
+   "type": "Concept",
+   "quote": "self-calibrating eval (monitor scoring distributions, detect distribution shifts, recommend threshold adjustments, human approves)"
+  },
+  {
+   "name": "hardcoded eval thresholds",
+   "type": "Concept",
+   "quote": "hardcoded eval thresholds decay within months because the environment shifts around them"
+  },
+  {
+   "name": "threshold drift",
+   "type": "Concept",
+   "quote": "Threshold drift must be separated from quality drift"
+  },
+  {
+   "name": "quality drift",
+   "type": "Concept",
+   "quote": "Threshold drift must be separated from quality drift"
+  },
+  {
+   "name": "eval advisor",
+   "type": "Method",
+   "quote": "Eval advisor adds attribution, trend, and recommendation."
+  },
+  {
+   "name": "Stanford/Berkeley study",
+   "type": "Paper",
+   "quote": "A Stanford/Berkeley study (Chen et al., 2023) found GPT-4's rate of directly executable code generations dropped from 52% to 10% in just three months"
+  },
+  {
+   "name": "LangChain State of Agent Engineering survey",
+   "type": "Paper",
+   "quote": "The LangChain State of Agent Engineering survey (1,340 respondents, late 2025) found only 37% of teams run online evals on production traffic"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "found GPT-4's rate of directly executable code generations dropped from 52% to 10% in just three months"
+  },
+  {
+   "name": "rate of directly executable code generations",
+   "type": "Metric",
+   "quote": "found GPT-4's rate of directly executable code generations dropped from 52% to 10% in just three months"
+  }
+ ],
+ "relations": [
+  {
+   "source": "threshold drift",
+   "relation": "contrasts_with",
+   "target": "quality drift",
+   "quote": "Threshold drift must be separated from quality drift",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly separates threshold drift from quality drift."
+  },
+  {
+   "source": "GPT-4",
+   "relation": "measured_by",
+   "target": "rate of directly executable code generations",
+   "quote": "found GPT-4's rate of directly executable code generations dropped from 52% to 10% in just three months",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT-4's rate of directly executable code generations."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "self-calibrating eval",
+    "relation": "improves_on",
+    "target": "hardcoded eval thresholds",
+    "quote": "hardcoded eval thresholds decay within months because the environment shifts around them, and that self-calibrating eval ... keep an eval system useful"
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Stanford/Berkeley study",
+   "relation": "evaluated_on",
+   "target": "GPT-4",
+   "quote": "A Stanford/Berkeley study (Chen et al., 2023) found GPT-4's rate of directly executable code generations dropped from 52% to 10% in just three months",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Study measured GPT-4, not the study being measured on GPT-4."
+  }
+ ]
+}

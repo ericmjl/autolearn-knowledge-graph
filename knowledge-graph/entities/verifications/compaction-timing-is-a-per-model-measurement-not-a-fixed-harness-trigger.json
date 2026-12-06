@@ -1,0 +1,54 @@
+{
+ "note": "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1086,
+ "completion_tokens": 796,
+ "reasoning_tokens": 569,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.7,
+ "completion_tokens_all": 796,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GPT-6.1 Sol",
+   "relation": "evaluated_on",
+   "target": "OfficeQA Pro v2",
+   "verdict": "supported",
+   "reason": "Quote reports GPT-6.1 Sol's score change on OfficeQA Pro v2."
+  },
+  {
+   "id": 1,
+   "source": "Claude Opus 5.5",
+   "relation": "contrasts_with",
+   "target": "GPT-6.1 Sol",
+   "verdict": "supported",
+   "reason": "Quote sets GPT-6.1 Sol and Claude Opus 5.5 against each other with \"while\"."
+  },
+  {
+   "id": 2,
+   "source": "Kimi",
+   "relation": "measured_by",
+   "target": "compression",
+   "verdict": "supported",
+   "reason": "Quote reports Kimi's median compression value (2.1x)."
+  },
+  {
+   "id": 3,
+   "source": "DeepSeek",
+   "relation": "measured_by",
+   "target": "compression",
+   "verdict": "supported",
+   "reason": "Quote reports DeepSeek's median compression value (1.8x)."
+  },
+  {
+   "id": 4,
+   "source": "SGLang",
+   "relation": "uses",
+   "target": "Qwen3.6-27B",
+   "verdict": "supported",
+   "reason": "Quote says the prototype ran in SGLang with Qwen3.6-27B."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "note": "agentic-spend-is-engineered-not-priced-by-the-token",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 919,
+ "completion_tokens": 430,
+ "reasoning_tokens": 302,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.0,
+ "completion_tokens_all": 430,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "cost per accepted result",
+   "relation": "contrasts_with",
+   "target": "cost per token",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets cost per accepted result against cost per token."
+  },
+  {
+   "id": 1,
+   "source": "agentic workflows",
+   "relation": "contrasts_with",
+   "target": "chatbot",
+   "verdict": "supported",
+   "reason": "Quote compares agentic workflows against a chatbot on token use."
+  },
+  {
+   "id": 2,
+   "source": "Managed Code",
+   "relation": "uses",
+   "target": "scope",
+   "verdict": "co_mention",
+   "reason": "Scope is mentioned as deciding factor, not as used by Managed Code."
+  }
+ ]
+}

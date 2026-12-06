@@ -1,0 +1,177 @@
+{
+ "note": "notes-on-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1e3f4fa3c145bf98",
+ "extracted_at": "2026-12-05T11:35:49-05:00",
+ "prompt_tokens": 1637,
+ "completion_tokens": 5793,
+ "reasoning_tokens": 4280,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 99.1,
+ "completion_tokens_all": 5793,
+ "entities": [
+  {
+   "name": "standard RAG",
+   "type": "Concept",
+   "quote": "standard RAG, which decides how to retrieve at design time, fails on multi-hop questions"
+  },
+  {
+   "name": "agentic RAG",
+   "type": "Concept",
+   "quote": "Agentic RAG defers the retrieval decision to runtime."
+  },
+  {
+   "name": "ReAct/chain-of-thought",
+   "type": "Method",
+   "quote": "A planner decomposes the question before anything gets embedded (ReAct/chain-of-thought)"
+  },
+  {
+   "name": "MCP servers",
+   "type": "Tool",
+   "quote": "MCP servers serve as the declarative integration seam"
+  },
+  {
+   "name": "sufficiency gate",
+   "type": "Concept",
+   "quote": "The sufficiency gate is what keeps the agentic loop's cost viable."
+  },
+  {
+   "name": "agentic loop",
+   "type": "Concept",
+   "quote": "The sufficiency gate is what keeps the agentic loop's cost viable."
+  },
+  {
+   "name": "hops per query",
+   "type": "Metric",
+   "quote": "teams must track hops per query, tool selection precision, redundant retrieval rate"
+  },
+  {
+   "name": "tool selection precision",
+   "type": "Metric",
+   "quote": "teams must track hops per query, tool selection precision, redundant retrieval rate"
+  },
+  {
+   "name": "redundant retrieval rate",
+   "type": "Metric",
+   "quote": "teams must track hops per query, tool selection precision, redundant retrieval rate"
+  },
+  {
+   "name": "trace",
+   "type": "Concept",
+   "quote": "emit a trace on every request"
+  },
+  {
+   "name": "top-k lookup",
+   "type": "Method",
+   "quote": "Standard RAG embeds the whole query and returns one top-k lookup"
+  },
+  {
+   "name": "short- and long-term memory",
+   "type": "Concept",
+   "quote": "short- and long-term memory carry state across turns"
+  }
+ ],
+ "relations": [
+  {
+   "source": "standard RAG",
+   "relation": "contrasts_with",
+   "target": "agentic RAG",
+   "quote": "standard RAG, which decides how to retrieve at design time, fails on multi-hop questions because a single vector search hands the model topically adjacent but factually useless chunks, while agentic RAG moves the retrieval decision to runtime",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets standard RAG and agentic RAG against each other."
+  },
+  {
+   "source": "agentic RAG",
+   "relation": "uses",
+   "target": "ReAct/chain-of-thought",
+   "quote": "Agentic RAG defers the retrieval decision to runtime. A planner decomposes the question before anything gets embedded (ReAct/chain-of-thought)",
+   "verifier": "supported",
+   "verifier_reason": "Planner decomposes question using ReAct/chain-of-thought.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "agentic RAG",
+   "relation": "uses",
+   "target": "MCP servers",
+   "quote": "Agentic RAG defers the retrieval decision to runtime. A planner decomposes the question before anything gets embedded (ReAct/chain-of-thought), retrieval fans out across heterogeneous backends in their native language, MCP servers serve as the declarative integration seam",
+   "verifier": "supported",
+   "verifier_reason": "MCP servers serve as the integration seam for agentic RAG.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "agentic loop",
+   "relation": "depends_on",
+   "target": "sufficiency gate",
+   "quote": "The sufficiency gate is what keeps the agentic loop's cost viable.",
+   "verifier": "supported",
+   "verifier_reason": "Sufficiency gate keeps the agentic loop's cost viable."
+  },
+  {
+   "source": "agentic RAG",
+   "relation": "measured_by",
+   "target": "hops per query",
+   "quote": "Agentic RAG failures are harder to reproduce and evaluate. The same question can take different paths and produce different answers; answer quality is no longer a proxy for system health, so teams must track hops per query, tool selection precision, redundant retrieval rate, and how often the sufficiency gate fires, and emit a trace on every request.",
+   "verifier": "supported",
+   "verifier_reason": "Teams must track hops per query for agentic RAG."
+  },
+  {
+   "source": "agentic RAG",
+   "relation": "measured_by",
+   "target": "tool selection precision",
+   "quote": "Agentic RAG failures are harder to reproduce and evaluate. The same question can take different paths and produce different answers; answer quality is no longer a proxy for system health, so teams must track hops per query, tool selection precision, redundant retrieval rate, and how often the sufficiency gate fires, and emit a trace on every request.",
+   "verifier": "supported",
+   "verifier_reason": "Teams must track tool selection precision."
+  },
+  {
+   "source": "agentic RAG",
+   "relation": "measured_by",
+   "target": "redundant retrieval rate",
+   "quote": "Agentic RAG failures are harder to reproduce and evaluate. The same question can take different paths and produce different answers; answer quality is no longer a proxy for system health, so teams must track hops per query, tool selection precision, redundant retrieval rate, and how often the sufficiency gate fires, and emit a trace on every request.",
+   "verifier": "supported",
+   "verifier_reason": "Teams must track redundant retrieval rate."
+  },
+  {
+   "source": "standard RAG",
+   "relation": "uses",
+   "target": "top-k lookup",
+   "quote": "Standard RAG embeds the whole query and returns one top-k lookup, which fails on multi-hop questions.",
+   "verifier": "supported",
+   "verifier_reason": "Standard RAG returns one top-k lookup.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "agentic RAG",
+   "relation": "uses",
+   "target": "short- and long-term memory",
+   "quote": "Agentic RAG defers the retrieval decision to runtime. A planner decomposes the question before anything gets embedded (ReAct/chain-of-thought), retrieval fans out across heterogeneous backends in their native language, MCP servers serve as the declarative integration seam, and short- and long-term memory carry state across turns.",
+   "verifier": "supported",
+   "verifier_reason": "Short- and long-term memory carry state across turns.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "agentic RAG",
+   "relation": "uses",
+   "target": "trace",
+   "quote": "Agentic RAG failures are harder to reproduce and evaluate. The same question can take different paths and produce different answers; answer quality is no longer a proxy for system health, so teams must track hops per query, tool selection precision, redundant retrieval rate, and how often the sufficiency gate fires, and emit a trace on every request.",
+   "verifier": "co_mention",
+   "verifier_reason": "Trace is emitted/returned, not used by agentic RAG."
+  }
+ ]
+}

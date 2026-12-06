@@ -1,0 +1,70 @@
+{
+ "note": "prepare-the-reward-hacking-monitor-before-the-update-not-after",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1172,
+ "completion_tokens": 1820,
+ "reasoning_tokens": 1501,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.2,
+ "completion_tokens_all": 1820,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RET",
+   "relation": "uses",
+   "target": "synthetic off-policy text",
+   "verdict": "co_mention",
+   "reason": "RET shows a path involving synthetic off-policy text; it does not say RET itself uses it."
+  },
+  {
+   "id": 1,
+   "source": "fixed monitor",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote explicitly says the fixed monitor localizes tokens with AUROC 0.995."
+  },
+  {
+   "id": 2,
+   "source": "fixed monitor",
+   "relation": "improves_on",
+   "target": "linear probe",
+   "verdict": "supported",
+   "reason": "Quote says fixed monitor AUROC 0.995 is above a linear probe."
+  },
+  {
+   "id": 3,
+   "source": "fixed monitor",
+   "relation": "improves_on",
+   "target": "difference-of-means baseline",
+   "verdict": "supported",
+   "reason": "Quote says fixed monitor AUROC 0.995 is above the difference-of-means baseline."
+  },
+  {
+   "id": 4,
+   "source": "RET",
+   "relation": "contrasts_with",
+   "target": "Stratified validation",
+   "verdict": "supported",
+   "reason": "Quote sets RET's limits against Stratified validation's reporting of weak slices."
+  },
+  {
+   "id": 5,
+   "source": "RET",
+   "relation": "uses",
+   "target": "macrostate trajectory similarity",
+   "verdict": "co_mention",
+   "reason": "RET flags that macrostate trajectory similarity rises; it does not say RET uses it."
+  },
+  {
+   "id": 6,
+   "source": "macrostate trajectory similarity",
+   "relation": "part_of",
+   "target": "behavioral tripwire",
+   "verdict": "co_mention",
+   "reason": "Similarity gives a behavioral tripwire; it is not stated to be a component of it."
+  }
+ ]
+}

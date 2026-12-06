@@ -1,0 +1,160 @@
+{
+ "note": "notes-on-your-ai-product-needs-evals-hamel-husain",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fa8f997bd0b35c53",
+ "extracted_at": "2026-12-05T16:14:15-05:00",
+ "prompt_tokens": 1602,
+ "completion_tokens": 3475,
+ "reasoning_tokens": 2364,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 244.5,
+ "completion_tokens_all": 15475,
+ "entities": [
+  {
+   "name": "Hamel Husain",
+   "type": "Person",
+   "quote": "Hamel Husain argues that unsuccessful AI products almost always share a root cause: a failure to build robust evaluation systems"
+  },
+  {
+   "name": "vibe checks",
+   "type": "Concept",
+   "quote": "Vibe checks are useful but not enough."
+  },
+  {
+   "name": "product evals",
+   "type": "Concept",
+   "quote": "product evals tailored to users' tasks are needed beyond vibe checks and general model benchmarks"
+  },
+  {
+   "name": "general model benchmarks",
+   "type": "Concept",
+   "quote": "product evals tailored to users' tasks are needed beyond vibe checks and general model benchmarks"
+  },
+  {
+   "name": "A/B testing",
+   "type": "Method",
+   "quote": "He describes a three-level evaluation stack—unit tests, human/model eval, and A/B testing"
+  },
+  {
+   "name": "Rechat's Lucy assistant",
+   "type": "Tool",
+   "quote": "The case study of Rechat's Lucy assistant illustrates how plateauing performance was broken by systematic evaluation rather than more prompt engineering."
+  },
+  {
+   "name": "systematic evaluation",
+   "type": "Method",
+   "quote": "The case study of Rechat's Lucy assistant illustrates how plateauing performance was broken by systematic evaluation rather than more prompt engineering."
+  },
+  {
+   "name": "prompt engineering",
+   "type": "Method",
+   "quote": "The case study of Rechat's Lucy assistant illustrates how plateauing performance was broken by systematic evaluation rather than more prompt engineering."
+  },
+  {
+   "name": "fine-tuning",
+   "type": "Method",
+   "quote": "eval-driven data curation/synthesis feeds fine-tuning, which is best for syntax, style, and rules."
+  },
+  {
+   "name": "data curation/synthesis",
+   "type": "Concept",
+   "quote": "eval-driven data curation/synthesis feeds fine-tuning, which is best for syntax, style, and rules."
+  }
+ ],
+ "relations": [
+  {
+   "source": "product evals",
+   "relation": "contrasts_with",
+   "target": "vibe checks",
+   "quote": "product evals tailored to users' tasks are needed beyond vibe checks and general model benchmarks",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets product evals beyond vibe checks, contrasting them."
+  },
+  {
+   "source": "Rechat's Lucy assistant",
+   "relation": "uses",
+   "target": "systematic evaluation",
+   "quote": "The case study of Rechat's Lucy assistant illustrates how plateauing performance was broken by systematic evaluation rather than more prompt engineering.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Lucy assistant's plateau was broken by systematic evaluation.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "fine-tuning",
+   "relation": "depends_on",
+   "target": "data curation/synthesis",
+   "quote": "eval-driven data curation/synthesis feeds fine-tuning, which is best for syntax, style, and rules.",
+   "verifier": "supported",
+   "verifier_reason": "Data curation/synthesis feeds fine-tuning, implying dependence."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "three-level evaluation stack",
+    "type": "Concept",
+    "quote": "He describes a three-level evaluation stack—unit tests, human/model eval, and A/B testing"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "entity",
+   "item": {
+    "name": "unit tests",
+    "type": "Method",
+    "quote": "He describes a three-level evaluation stack—unit tests, human/model eval, and A/B testing"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "unit tests",
+    "relation": "part_of",
+    "target": "three-level evaluation stack",
+    "quote": "He describes a three-level evaluation stack—unit tests, human/model eval, and A/B testing"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "A/B testing",
+    "relation": "part_of",
+    "target": "three-level evaluation stack",
+    "quote": "He describes a three-level evaluation stack—unit tests, human/model eval, and A/B testing"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "vibe checks",
+   "relation": "contrasts_with",
+   "target": "general model benchmarks",
+   "quote": "product evals tailored to users' tasks are needed beyond vibe checks and general model benchmarks",
+   "verifier": "co_mention",
+   "verifier_reason": "Vibe checks and benchmarks are both mentioned as things product evals go beyond; not set against each other."
+  },
+  {
+   "source": "Rechat's Lucy assistant",
+   "relation": "contrasts_with",
+   "target": "prompt engineering",
+   "quote": "The case study of Rechat's Lucy assistant illustrates how plateauing performance was broken by systematic evaluation rather than more prompt engineering.",
+   "verifier": "co_mention",
+   "verifier_reason": "Contrast is between systematic evaluation and prompt engineering, not the assistant."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-context-rot-how-increasing-input-tokens-impacts-llm-performance",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1122,
+ "completion_tokens": 767,
+ "reasoning_tokens": 518,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.5,
+ "completion_tokens_all": 767,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Chroma",
+   "relation": "evaluated_on",
+   "target": "LongMemEval",
+   "verdict": "co_mention",
+   "reason": "Report evaluates LLMs across LongMemEval, not Chroma itself."
+  },
+  {
+   "id": 1,
+   "source": "Chroma",
+   "relation": "evaluated_on",
+   "target": "needle-in-a-haystack",
+   "verdict": "co_mention",
+   "reason": "Needle-in-a-haystack is mentioned as an evaluation axis, not Chroma tested."
+  },
+  {
+   "id": 2,
+   "source": "Chroma",
+   "relation": "evaluated_on",
+   "target": "repeated-words replication task",
+   "verdict": "co_mention",
+   "reason": "Repeated-words task is mentioned as an evaluation axis, not Chroma tested."
+  },
+  {
+   "id": 3,
+   "source": "context engineering",
+   "relation": "contrasts_with",
+   "target": "context size",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts context engineering with context size."
+  },
+  {
+   "id": 4,
+   "source": "Sonnet 3.5",
+   "relation": "improves_on",
+   "target": "Claude models",
+   "verdict": "supported",
+   "reason": "Quote says Sonnet 3.5 outperforms newer Claude models."
+  },
+  {
+   "id": 5,
+   "source": "Claude models",
+   "relation": "contrasts_with",
+   "target": "GPT models",
+   "verdict": "supported",
+   "reason": "Quote sets Claude and GPT models against each other."
+  }
+ ]
+}

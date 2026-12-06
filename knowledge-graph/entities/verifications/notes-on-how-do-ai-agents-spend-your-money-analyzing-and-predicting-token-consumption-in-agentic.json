@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1313,
+ "completion_tokens": 2051,
+ "reasoning_tokens": 1684,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 49.3,
+ "completion_tokens_all": 2051,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Claude Sonnet 3.7/4/4.5",
+   "relation": "uses",
+   "target": "OpenHands",
+   "verdict": "supported",
+   "reason": "Quote says LLMs were run via OpenHands."
+  },
+  {
+   "id": 1,
+   "source": "Claude Sonnet 3.7/4/4.5",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "verdict": "supported",
+   "reason": "Quote says LLMs were run on SWE-bench Verified."
+  },
+  {
+   "id": 2,
+   "source": "Kimi-K2",
+   "relation": "contrasts_with",
+   "target": "GPT-5",
+   "verdict": "supported",
+   "reason": "Kimi-K2 is compared against GPT-5 on token use."
+  },
+  {
+   "id": 3,
+   "source": "Claude Sonnet-4.5",
+   "relation": "contrasts_with",
+   "target": "GPT-5",
+   "verdict": "supported",
+   "reason": "Claude Sonnet-4.5 is compared against GPT-5 on token use."
+  },
+  {
+   "id": 4,
+   "source": "total token usage",
+   "relation": "measured_by",
+   "target": "Kendall tau_b",
+   "verdict": "co_mention",
+   "reason": "Kendall tau_b is a correlation involving total token usage, not a measurement of it."
+  },
+  {
+   "id": 5,
+   "source": "self-prediction",
+   "relation": "measured_by",
+   "target": "correlations",
+   "verdict": "supported",
+   "reason": "Quote states self-prediction correlations reach weak-to-moderate levels."
+  },
+  {
+   "id": 6,
+   "source": "Sonnet 4.5",
+   "relation": "measured_by",
+   "target": "correlations",
+   "verdict": "co_mention",
+   "reason": "Quote gives correlation for Sonnet 4.5 output tokens, not Sonnet 4.5 itself."
+  },
+  {
+   "id": 7,
+   "source": "GPT-5.2",
+   "relation": "measured_by",
+   "target": "overhead",
+   "verdict": "supported",
+   "reason": "Quote states GPT-5.2 drops below 6% overhead."
+  },
+  {
+   "id": 8,
+   "source": "cache reads",
+   "relation": "part_of",
+   "target": "agentic cost",
+   "verdict": "supported",
+   "reason": "Quote says cache reads dominate agentic cost."
+  }
+ ]
+}

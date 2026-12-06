@@ -1,0 +1,70 @@
+{
+ "note": "judge-drift-is-caught-by-strategic-sampling-over-component-level-traces",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1125,
+ "completion_tokens": 827,
+ "reasoning_tokens": 553,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.1,
+ "completion_tokens_all": 827,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Judge drift",
+   "relation": "uses",
+   "target": "component-level trace visibility",
+   "verdict": "supported",
+   "reason": "Quote says judge drift is caught by component-level trace visibility."
+  },
+  {
+   "id": 1,
+   "source": "Judge drift",
+   "relation": "uses",
+   "target": "strategic manual sampling",
+   "verdict": "supported",
+   "reason": "Quote says judge drift is caught by strategic manual sampling."
+  },
+  {
+   "id": 2,
+   "source": "Judge drift",
+   "relation": "contrasts_with",
+   "target": "aggregate quality scores",
+   "verdict": "supported",
+   "reason": "Quote contrasts catching drift with aggregate quality scores."
+  },
+  {
+   "id": 3,
+   "source": "quality score",
+   "relation": "contrasts_with",
+   "target": "total tokens",
+   "verdict": "supported",
+   "reason": "Quality score held while total tokens rose, set against each other."
+  },
+  {
+   "id": 4,
+   "source": "quality score",
+   "relation": "contrasts_with",
+   "target": "average relevance",
+   "verdict": "supported",
+   "reason": "Quality score held while average relevance fell, set against each other."
+  },
+  {
+   "id": 5,
+   "source": "calibration set",
+   "relation": "part_of",
+   "target": "drift loop",
+   "verdict": "co_mention",
+   "reason": "Drift loop keeps calibration set frozen/versioned; not stated as component."
+  },
+  {
+   "id": 6,
+   "source": "staged rubric change",
+   "relation": "depends_on",
+   "target": "human review gate",
+   "verdict": "supported",
+   "reason": "Staged rubric change is behind a human review gate, implying dependence."
+  }
+ ]
+}

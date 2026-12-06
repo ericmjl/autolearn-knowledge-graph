@@ -1,0 +1,115 @@
+{
+ "note": "a-failure-mode-taxonomy-is-a-living-threat-modeling-tool-not-a-static-checklist",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7a396153f6b279d6",
+ "extracted_at": "2026-12-04T10:19:47-05:00",
+ "prompt_tokens": 1590,
+ "completion_tokens": 5047,
+ "reasoning_tokens": 4045,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 87.3,
+ "completion_tokens_all": 5047,
+ "entities": [
+  {
+   "name": "failure-mode taxonomy",
+   "type": "Concept",
+   "quote": "A failure-mode taxonomy survives drift only when it is refreshed against live operational evidence, not frozen at design time."
+  },
+  {
+   "name": "live operational evidence",
+   "type": "Concept",
+   "quote": "A failure-mode taxonomy survives drift only when it is refreshed against live operational evidence, not frozen at design time."
+  },
+  {
+   "name": "v1.0 taxonomy",
+   "type": "Concept",
+   "quote": "Microsoft's v1.0 taxonomy for agentic AI was forward-looking: built from practitioner interviews and early experience in April 2025"
+  },
+  {
+   "name": "Microsoft",
+   "type": "Organization",
+   "quote": "Microsoft's v1.0 taxonomy for agentic AI was forward-looking"
+  },
+  {
+   "name": "OpenClaw",
+   "type": "Tool",
+   "quote": "open-source frameworks like OpenClaw pulling 336,000 GitHub stars and thousands of agents in 48 hours"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "MCP ecosystems plus computer-use agents adding attack surfaces with no pre-agent precedent"
+  },
+  {
+   "name": "frozen taxonomy",
+   "type": "Concept",
+   "quote": "A frozen taxonomy, like a frozen baseline, reports clean on yesterday's failures."
+  },
+  {
+   "name": "living taxonomy",
+   "type": "Concept",
+   "quote": "A living taxonomy names what can occur in your system, under what conditions, and whether a control would detect or prevent it."
+  },
+  {
+   "name": "grounding-per-failure-mode discipline",
+   "type": "Concept",
+   "quote": "The grounding-per-failure-mode discipline and the red-team taxonomy are two views of the same surface."
+  },
+  {
+   "name": "red-team taxonomy",
+   "type": "Concept",
+   "quote": "The grounding-per-failure-mode discipline and the red-team taxonomy are two views of the same surface."
+  },
+  {
+   "name": "Updating the taxonomy of failure modes in agentic AI systems",
+   "type": "Paper",
+   "quote": "[[notes-on-updating-the-taxonomy-of-failure-modes-in-agentic-ai-systems-what-a-year-of-red-teaming|Updating the taxonomy of failure modes in agentic AI systems: What a year of red teaming taught us | Microsoft Security Blog]]"
+  }
+ ],
+ "relations": [
+  {
+   "source": "failure-mode taxonomy",
+   "relation": "depends_on",
+   "target": "live operational evidence",
+   "quote": "A failure-mode taxonomy survives drift only when it is refreshed against live operational evidence, not frozen at design time.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says taxonomy survives drift only when refreshed against live operational evidence."
+  },
+  {
+   "source": "v1.0 taxonomy",
+   "relation": "proposed_by",
+   "target": "Microsoft",
+   "quote": "Microsoft's v1.0 taxonomy for agentic AI was forward-looking: built from practitioner interviews and early experience in April 2025",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the v1.0 taxonomy to Microsoft and describes its origin."
+  },
+  {
+   "source": "living taxonomy",
+   "relation": "contrasts_with",
+   "target": "frozen taxonomy",
+   "quote": "A frozen taxonomy, like a frozen baseline, reports clean on yesterday's failures. A living taxonomy names what can occur in your system",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets frozen and living taxonomies against each other."
+  },
+  {
+   "source": "Updating the taxonomy of failure modes in agentic AI systems",
+   "relation": "proposed_by",
+   "target": "Microsoft",
+   "quote": "[[notes-on-updating-the-taxonomy-of-failure-modes-in-agentic-ai-systems-what-a-year-of-red-teaming|Updating the taxonomy of failure modes in agentic AI systems: What a year of red teaming taught us | Microsoft Security Blog]]",
+   "verifier": "supported",
+   "verifier_reason": "Quote is a Microsoft Security Blog article on updating the taxonomy."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

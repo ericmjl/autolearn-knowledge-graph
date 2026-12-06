@@ -1,0 +1,62 @@
+{
+ "note": "structured-abstention-rationales-turn-judge-refusal-into-a-coordination-signal",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1191,
+ "completion_tokens": 1175,
+ "reasoning_tokens": 935,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.3,
+ "completion_tokens_all": 1175,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "EARS",
+   "relation": "uses",
+   "target": "human-annotated seed set",
+   "verdict": "co_mention",
+   "reason": "Quote says EARS builds the seed set, not that it uses it."
+  },
+  {
+   "id": 1,
+   "source": "EARS",
+   "relation": "uses",
+   "target": "13.8K production interaction set",
+   "verdict": "supported",
+   "reason": "EARS fine-tunes sub-agents on the 13.8K production interaction set."
+  },
+  {
+   "id": 2,
+   "source": "EARS",
+   "relation": "evaluated_on",
+   "target": "e-commerce BI assistant",
+   "verdict": "supported",
+   "reason": "Quote places EARS results in the e-commerce BI assistant context."
+  },
+  {
+   "id": 3,
+   "source": "EARS",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "verdict": "supported",
+   "reason": "Quote reports EARS lifting overall pass rate."
+  },
+  {
+   "id": 4,
+   "source": "EARS",
+   "relation": "measured_by",
+   "target": "semantic correctness",
+   "verdict": "supported",
+   "reason": "Quote reports EARS lifting segmentation semantic correctness."
+  },
+  {
+   "id": 5,
+   "source": "informed teacher",
+   "relation": "contrasts_with",
+   "target": "reference-free judge",
+   "verdict": "supported",
+   "reason": "Quote contrasts informed teacher and reference-free judge performance."
+  }
+ ]
+}

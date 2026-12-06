@@ -1,0 +1,38 @@
+{
+ "note": "loops-converge-only-on-re-represented-tasks-with-real-stop-conditions",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 962,
+ "completion_tokens": 539,
+ "reasoning_tokens": 412,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.3,
+ "completion_tokens_all": 539,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "re-represented tasks",
+   "relation": "depends_on",
+   "target": "real stop conditions",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both together but does not assert dependency direction."
+  },
+  {
+   "id": 1,
+   "source": "coding loops",
+   "relation": "contrasts_with",
+   "target": "Open-ended image generation",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts coding loops with open-ended image generation."
+  },
+  {
+   "id": 2,
+   "source": "verifier",
+   "relation": "contrasts_with",
+   "target": "user's intent",
+   "verdict": "supported",
+   "reason": "Quote sets verifier against user's intent with \"not\"."
+  }
+ ]
+}

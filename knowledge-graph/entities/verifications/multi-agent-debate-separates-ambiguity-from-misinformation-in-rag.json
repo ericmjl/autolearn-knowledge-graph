@@ -1,0 +1,62 @@
+{
+ "note": "multi-agent-debate-separates-ambiguity-from-misinformation-in-rag",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1109,
+ "completion_tokens": 1296,
+ "reasoning_tokens": 1005,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.1,
+ "completion_tokens_all": 1296,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MADAM-RAG",
+   "relation": "evaluated_on",
+   "target": "RAMDocs",
+   "verdict": "supported",
+   "reason": "Quote identifies RAMDocs as the benchmark MADAM-RAG struggles on."
+  },
+  {
+   "id": 1,
+   "source": "MADAM-RAG",
+   "relation": "evaluated_on",
+   "target": "FaithEval",
+   "verdict": "co_mention",
+   "reason": "FaithEval is mentioned with a 57.70 score, but not clearly as MADAM-RAG's score."
+  },
+  {
+   "id": 2,
+   "source": "MADAM-RAG",
+   "relation": "evaluated_on",
+   "target": "AmbigDocs",
+   "verdict": "supported",
+   "reason": "Quote states MADAM-RAG gains on AmbigDocs."
+  },
+  {
+   "id": 3,
+   "source": "MADAM-RAG",
+   "relation": "measured_by",
+   "target": "exact match",
+   "verdict": "co_mention",
+   "reason": "Exact match is attached to Llama3.3-70B-Instruct, not explicitly to MADAM-RAG."
+  },
+  {
+   "id": 4,
+   "source": "MADAM-RAG",
+   "relation": "improves_on",
+   "target": "Llama3.3-70B-Instruct",
+   "verdict": "supported",
+   "reason": "MADAM-RAG's 34.40 exceeds Llama3.3-70B-Instruct's 32.60."
+  },
+  {
+   "id": 5,
+   "source": "Llama3.3-70B-Instruct",
+   "relation": "measured_by",
+   "target": "exact match",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Llama3.3-70B-Instruct scores 32.60 exact match."
+  }
+ ]
+}

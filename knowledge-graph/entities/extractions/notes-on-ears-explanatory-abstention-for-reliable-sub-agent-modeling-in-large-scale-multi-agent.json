@@ -1,0 +1,134 @@
+{
+ "note": "notes-on-ears-explanatory-abstention-for-reliable-sub-agent-modeling-in-large-scale-multi-agent",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "91744eff2f6d1657",
+ "extracted_at": "2026-12-05T00:49:39-05:00",
+ "prompt_tokens": 1975,
+ "completion_tokens": 5321,
+ "reasoning_tokens": 4204,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 73.0,
+ "completion_tokens_all": 5321,
+ "entities": [
+  {
+   "name": "EARS",
+   "type": "Method",
+   "quote": "EARS reframes sub-agent abstention in centralized multi-agent systems as an inter-agent communication protocol"
+  },
+  {
+   "name": "LLM-as-a-Judge",
+   "type": "Method",
+   "quote": "calibrates LLM-as-a-Judge models iteratively on that seed set"
+  },
+  {
+   "name": "human-annotated seed set",
+   "type": "Dataset",
+   "quote": "builds a human-annotated seed set of 600 solvable and 602 abstention queries"
+  },
+  {
+   "name": "production interaction set",
+   "type": "Dataset",
+   "quote": "applies a unanimous-agreement ensemble of curation judges to a 13.8K-example production interaction set"
+  },
+  {
+   "name": "prompt-only abstention",
+   "type": "Method",
+   "quote": "Overall pass rate rises from 68.5% (baseline) to 70.5% with prompt-only abstention and 78.9% with EARS fine-tuning"
+  },
+  {
+   "name": "pass rate",
+   "type": "Metric",
+   "quote": "Overall pass rate rises from 68.5% (baseline) to 70.5% with prompt-only abstention and 78.9% with EARS fine-tuning"
+  },
+  {
+   "name": "semantic correctness",
+   "type": "Metric",
+   "quote": "the gains for EARS concentrate in segmentation, where semantic correctness rises from 61.9% to 82.7%"
+  },
+  {
+   "name": "inference-time judge gating",
+   "type": "Method",
+   "quote": "Offline fine-tuning beats inference-time judge gating on cost"
+  },
+  {
+   "name": "gemini-2.5-flash",
+   "type": "Tool",
+   "quote": "inference-time gating costs roughly $90K per month for a single gemini-2.5-flash judge"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM-as-a-Judge",
+   "relation": "uses",
+   "target": "human-annotated seed set",
+   "quote": "human-annotated seed set of 600 solvable and 602 abstention queries under a four-category taxonomy (Ambiguous Query, Insufficient Input, Missing Capability, Misrouting), calibrates LLM-as-a-Judge models iteratively on that seed set",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LLM-as-a-Judge models are calibrated iteratively on the human-annotated seed set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "EARS",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "quote": "Overall pass rate rises from 68.5% (baseline) to 70.5% with prompt-only abstention and 78.9% with EARS fine-tuning",
+   "verifier": "supported",
+   "verifier_reason": "Pass rate rises to 78.9% with EARS fine-tuning, showing EARS measured by pass rate."
+  },
+  {
+   "source": "EARS",
+   "relation": "improves_on",
+   "target": "prompt-only abstention",
+   "quote": "Overall pass rate rises from 68.5% (baseline) to 70.5% with prompt-only abstention and 78.9% with EARS fine-tuning",
+   "verifier": "supported",
+   "verifier_reason": "Pass rate rises from 70.5% (prompt-only) to 78.9% with EARS fine-tuning."
+  },
+  {
+   "source": "EARS",
+   "relation": "measured_by",
+   "target": "semantic correctness",
+   "quote": "the gains for EARS concentrate in segmentation, where semantic correctness rises from 61.9% to 82.7%",
+   "verifier": "supported",
+   "verifier_reason": "Semantic correctness rises from 61.9% to 82.7% for EARS gains."
+  },
+  {
+   "source": "EARS",
+   "relation": "contrasts_with",
+   "target": "inference-time judge gating",
+   "quote": "inference-time gating costs roughly $90K per month for a single gemini-2.5-flash judge ($1.83M with four-judge consensus), while the one-time offline cost of EARS is $3,293",
+   "verifier": "supported",
+   "verifier_reason": "Inference-time gating cost is set against EARS one-time offline cost."
+  },
+  {
+   "source": "inference-time judge gating",
+   "relation": "uses",
+   "target": "gemini-2.5-flash",
+   "quote": "inference-time gating costs roughly $90K per month for a single gemini-2.5-flash judge",
+   "verifier": "supported",
+   "verifier_reason": "Quote states inference-time gating uses a single gemini-2.5-flash judge.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "LLM-as-a-Judge",
+   "relation": "uses",
+   "target": "production interaction set",
+   "quote": "calibrates LLM-as-a-Judge models iteratively on that seed set, then applies a unanimous-agreement ensemble of curation judges to a 13.8K-example production interaction set",
+   "verifier": "co_mention",
+   "verifier_reason": "Production interaction set is applied to curation judges, not to LLM-as-a-Judge."
+  }
+ ]
+}

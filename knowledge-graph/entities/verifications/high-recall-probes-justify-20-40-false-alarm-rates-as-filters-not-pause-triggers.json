@@ -1,0 +1,70 @@
+{
+ "note": "high-recall-probes-justify-20-40-false-alarm-rates-as-filters-not-pause-triggers",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1145,
+ "completion_tokens": 869,
+ "reasoning_tokens": 587,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.8,
+ "completion_tokens_all": 869,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "probes",
+   "relation": "part_of",
+   "target": "monitoring cascade",
+   "verdict": "supported",
+   "reason": "Quote places probes in the filter stage of a monitoring cascade."
+  },
+  {
+   "id": 1,
+   "source": "probes",
+   "relation": "part_of",
+   "target": "two-stage cascade",
+   "verdict": "supported",
+   "reason": "Quote says probes form the efficient front of a two-stage cascade."
+  },
+  {
+   "id": 2,
+   "source": "probes",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote reports probes' out-of-distribution generalization via mean AUROC."
+  },
+  {
+   "id": 3,
+   "source": "probes",
+   "relation": "uses",
+   "target": "synthetic data",
+   "verdict": "supported",
+   "reason": "Quote states probes are trained on synthetic data."
+  },
+  {
+   "id": 4,
+   "source": "probes",
+   "relation": "uses",
+   "target": "deployment samples",
+   "verdict": "supported",
+   "reason": "Quote states probes are trained on synthetic plus ~256 deployment samples."
+  },
+  {
+   "id": 5,
+   "source": "probes",
+   "relation": "improves_on",
+   "target": "Llama-70B",
+   "verdict": "supported",
+   "reason": "Quote says probes outperform the prompted Llama-70B baseline."
+  },
+  {
+   "id": 6,
+   "source": "probes",
+   "relation": "contrasts_with",
+   "target": "LLM monitors",
+   "verdict": "supported",
+   "reason": "Quote contrasts probes' cost with prompted LLM monitors."
+  }
+ ]
+}

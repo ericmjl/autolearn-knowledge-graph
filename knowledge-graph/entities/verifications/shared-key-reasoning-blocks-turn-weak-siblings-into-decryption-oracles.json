@@ -1,0 +1,38 @@
+{
+ "note": "shared-key-reasoning-blocks-turn-weak-siblings-into-decryption-oracles",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 946,
+ "completion_tokens": 727,
+ "reasoning_tokens": 583,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.9,
+ "completion_tokens_all": 727,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "AEAD blobs",
+   "verdict": "co_mention",
+   "reason": "AEAD blobs are the medium/location of encryption, not a tool Anthropic uses."
+  },
+  {
+   "id": 1,
+   "source": "Shared-key reasoning blocks",
+   "relation": "uses",
+   "target": "Chain of thought",
+   "verdict": "co_mention",
+   "reason": "Chain of thought is content decoded by the blocks, not a tool the blocks use."
+  },
+  {
+   "id": 2,
+   "source": "Opus 4.8",
+   "relation": "uses",
+   "target": "Hidden reasoning",
+   "verdict": "co_mention",
+   "reason": "Hidden reasoning is the medium/location where methods are produced, not a tool used."
+  }
+ ]
+}

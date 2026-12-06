@@ -1,0 +1,201 @@
+{
+ "note": "notes-on-how-cresta-grades-its-ai-agent-evaluators",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e6611b32e4679d32",
+ "extracted_at": "2026-12-05T03:21:34-05:00",
+ "prompt_tokens": 1781,
+ "completion_tokens": 7566,
+ "reasoning_tokens": 6005,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 163.5,
+ "completion_tokens_all": 7566,
+ "entities": [
+  {
+   "name": "Cresta",
+   "type": "Organization",
+   "quote": "Cresta describes how its forward-deployed team evaluates customer-experience agents at scale."
+  },
+  {
+   "name": "trajectory evaluation",
+   "type": "Concept",
+   "quote": "Trajectory evaluation judges the path, final outcome evaluation judges the result."
+  },
+  {
+   "name": "final outcome evaluation",
+   "type": "Concept",
+   "quote": "Trajectory evaluation judges the path, final outcome evaluation judges the result."
+  },
+  {
+   "name": "global evaluators",
+   "type": "Concept",
+   "quote": "Global evaluators come from a Requirements Adherence List."
+  },
+  {
+   "name": "Requirements Adherence List",
+   "type": "Concept",
+   "quote": "Global evaluators come from a Requirements Adherence List."
+  },
+  {
+   "name": "deterministic evaluators",
+   "type": "Method",
+   "quote": "Cresta's deterministic evaluators cover Tool Match (specific tool invoked with expected parameters), Article Match (correct knowledge base article retrieved), Variable Match (structured fields captured correctly), and Action Match (platform-level actions like transfers, hang-ups, escalations actually fired)."
+  },
+  {
+   "name": "Tool Match",
+   "type": "Method",
+   "quote": "Cresta's deterministic evaluators cover Tool Match (specific tool invoked with expected parameters), Article Match (correct knowledge base article retrieved), Variable Match (structured fields captured correctly), and Action Match (platform-level actions like transfers, hang-ups, escalations actually fired)."
+  },
+  {
+   "name": "LLM judge",
+   "type": "Method",
+   "quote": "because the LLM judge had been inferring authentication from conversational context."
+  },
+  {
+   "name": "Completeness",
+   "type": "Concept",
+   "quote": "Completeness fails the agent for missing any required claim (extra information passes)"
+  },
+  {
+   "name": "Accuracy",
+   "type": "Metric",
+   "quote": "Accuracy fails it for including any out-of-scope claim (missing some is acceptable)"
+  },
+  {
+   "name": "test cases",
+   "type": "Concept",
+   "quote": "Effective test cases layer evaluators like Swiss cheese."
+  },
+  {
+   "name": "Swiss cheese",
+   "type": "Concept",
+   "quote": "Effective test cases layer evaluators like Swiss cheese."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Cresta",
+   "relation": "uses",
+   "target": "trajectory evaluation",
+   "quote": "Cresta splits its grading into trajectory evaluation (reasoning steps, tool calls, procedures followed, decisions along the way) and final outcome evaluation",
+   "verifier": "supported",
+   "verifier_reason": "Cresta splits grading into trajectory evaluation.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Cresta",
+   "relation": "uses",
+   "target": "final outcome evaluation",
+   "quote": "Cresta splits its grading into trajectory evaluation (reasoning steps, tool calls, procedures followed, decisions along the way) and final outcome evaluation (only what the end result produced, regardless of path).",
+   "verifier": "supported",
+   "verifier_reason": "Cresta splits grading into final outcome evaluation.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "trajectory evaluation",
+   "relation": "contrasts_with",
+   "target": "final outcome evaluation",
+   "quote": "Trajectory evaluation judges the path, final outcome evaluation judges the result.",
+   "verifier": "supported",
+   "verifier_reason": "Path vs result are set against each other."
+  },
+  {
+   "source": "global evaluators",
+   "relation": "uses",
+   "target": "Requirements Adherence List",
+   "quote": "Global evaluators come from a Requirements Adherence List.",
+   "verifier": "supported",
+   "verifier_reason": "Global evaluators come from a Requirements Adherence List.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Cresta",
+   "relation": "uses",
+   "target": "deterministic evaluators",
+   "quote": "Cresta's deterministic evaluators cover Tool Match (specific tool invoked with expected parameters), Article Match (correct knowledge base article retrieved), Variable Match (structured fields captured correctly), and Action Match (platform-level actions like transfers, hang-ups, escalations actually fired).",
+   "verifier": "supported",
+   "verifier_reason": "Cresta's deterministic evaluators are explicitly named.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "deterministic evaluators",
+   "relation": "uses",
+   "target": "Tool Match",
+   "quote": "Cresta's deterministic evaluators cover Tool Match (specific tool invoked with expected parameters), Article Match (correct knowledge base article retrieved), Variable Match (structured fields captured correctly), and Action Match (platform-level actions like transfers, hang-ups, escalations actually fired).",
+   "verifier": "supported",
+   "verifier_reason": "Deterministic evaluators cover Tool Match.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Tool Match",
+   "relation": "contrasts_with",
+   "target": "LLM judge",
+   "quote": "A loan servicing agent passed an LLM requirement evaluator at a 94% rate across test cases; adding a Tool Match evaluator that checked the authentication tool was actually called dropped the combined pass rate to 71%, because the LLM judge had been inferring authentication from conversational context.",
+   "verifier": "supported",
+   "verifier_reason": "Tool Match is contrasted with the LLM judge's inference."
+  },
+  {
+   "source": "Completeness",
+   "relation": "contrasts_with",
+   "target": "Accuracy",
+   "quote": "Completeness fails the agent for missing any required claim (extra information passes); Accuracy fails it for including any out-of-scope claim (missing some is acceptable)",
+   "verifier": "supported",
+   "verifier_reason": "Completeness and Accuracy are set against each other."
+  },
+  {
+   "source": "trajectory evaluation",
+   "relation": "part_of",
+   "target": "Cresta",
+   "quote": "Cresta splits its grading into trajectory evaluation (reasoning steps, tool calls, procedures followed, decisions along the way) and final outcome evaluation",
+   "verifier": "supported",
+   "verifier_reason": "Trajectory evaluation is a component of Cresta's grading."
+  },
+  {
+   "source": "final outcome evaluation",
+   "relation": "part_of",
+   "target": "Cresta",
+   "quote": "Cresta splits its grading into trajectory evaluation (reasoning steps, tool calls, procedures followed, decisions along the way) and final outcome evaluation (only what the end result produced, regardless of path).",
+   "verifier": "supported",
+   "verifier_reason": "Final outcome evaluation is a component of Cresta's grading."
+  },
+  {
+   "source": "Tool Match",
+   "relation": "part_of",
+   "target": "deterministic evaluators",
+   "quote": "Cresta's deterministic evaluators cover Tool Match (specific tool invoked with expected parameters), Article Match (correct knowledge base article retrieved), Variable Match (structured fields captured correctly), and Action Match (platform-level actions like transfers, hang-ups, escalations actually fired).",
+   "verifier": "supported",
+   "verifier_reason": "Deterministic evaluators cover Tool Match."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "Accuracy",
+   "from": "Concept",
+   "to": "Metric"
+  }
+ ],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "test cases",
+   "relation": "uses",
+   "target": "Swiss cheese",
+   "quote": "Effective test cases layer evaluators like Swiss cheese.",
+   "verifier": "co_mention",
+   "verifier_reason": "Swiss cheese is a metaphor for layering, not a tool used."
+  }
+ ]
+}

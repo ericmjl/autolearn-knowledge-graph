@@ -1,0 +1,30 @@
+{
+ "note": "sufficiency-gates-bound-multi-hop-retrieval-loops",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 981,
+ "completion_tokens": 259,
+ "reasoning_tokens": 162,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 5.0,
+ "completion_tokens_all": 259,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Agentic RAG",
+   "relation": "uses",
+   "target": "SQL warehouses",
+   "verdict": "supported",
+   "reason": "Quote says Agentic RAG fans out across SQL warehouses, actively using them."
+  },
+  {
+   "id": 1,
+   "source": "Agentic RAG",
+   "relation": "uses",
+   "target": "short- and long-term memory",
+   "verdict": "supported",
+   "reason": "Quote says Agentic RAG carries retrieval state in short- and long-term memory."
+  }
+ ]
+}

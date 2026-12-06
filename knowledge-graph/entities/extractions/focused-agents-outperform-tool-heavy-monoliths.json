@@ -1,0 +1,106 @@
+{
+ "note": "focused-agents-outperform-tool-heavy-monoliths",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "00be390ed07fde95",
+ "extracted_at": "2026-12-04T13:37:49-05:00",
+ "prompt_tokens": 1358,
+ "completion_tokens": 4188,
+ "reasoning_tokens": 3444,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 88.8,
+ "completion_tokens_all": 4188,
+ "entities": [
+  {
+   "name": "Focused agents",
+   "type": "Concept",
+   "quote": "Splitting tools and responsibilities across focused agents with separate prompts outperforms one agent selecting from dozens of tools."
+  },
+  {
+   "name": "Decomposition",
+   "type": "Concept",
+   "quote": "The mechanism is decomposition: each agent gets its own prompt, LLM, tools, and custom code"
+  },
+  {
+   "name": "Monolithic agent",
+   "type": "Concept",
+   "quote": "a monolithic agent is constrained by its tool selection and single prompt, while a graph of focused agents gains specialized instructions"
+  },
+  {
+   "name": "Multi-agent systems",
+   "type": "Concept",
+   "quote": "multi-agent systems can solve problems that are difficult or impossible for an individual agent or a monolithic system"
+  },
+  {
+   "name": "LLM-based MAS",
+   "type": "Concept",
+   "quote": "with LLM-based MAS extending this through more sophisticated interaction and coordination"
+  },
+  {
+   "name": "Deliberate graph structure",
+   "type": "Concept",
+   "quote": "the benefit of focused agents depends on deliberate graph structure rather than open-ended swarming"
+  },
+  {
+   "name": "Open-ended swarming",
+   "type": "Concept",
+   "quote": "the benefit of focused agents depends on deliberate graph structure rather than open-ended swarming"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Focused agents",
+   "relation": "uses",
+   "target": "Decomposition",
+   "quote": "Splitting tools and responsibilities across focused agents with separate prompts outperforms one agent selecting from dozens of tools. The mechanism is decomposition: each agent gets its own prompt, LLM, tools, and custom code",
+   "verifier": "supported",
+   "verifier_reason": "Quote states decomposition is the mechanism behind focused agents.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Focused agents",
+   "relation": "improves_on",
+   "target": "Monolithic agent",
+   "quote": "a monolithic agent is constrained by its tool selection and single prompt, while a graph of focused agents gains specialized instructions, independent evaluation, and the ability to tackle problems beyond single-agent reach.",
+   "verifier": "supported",
+   "verifier_reason": "Focused agents gain advantages over constrained monolithic agent."
+  },
+  {
+   "source": "LLM-based MAS",
+   "relation": "improves_on",
+   "target": "Multi-agent systems",
+   "quote": "multi-agent systems can solve problems that are difficult or impossible for an individual agent or a monolithic system, with LLM-based MAS extending this through more sophisticated interaction and coordination.",
+   "verifier": "supported",
+   "verifier_reason": "LLM-based MAS extends multi-agent systems via more sophisticated coordination."
+  },
+  {
+   "source": "Focused agents",
+   "relation": "depends_on",
+   "target": "Deliberate graph structure",
+   "quote": "the benefit of focused agents depends on deliberate graph structure rather than open-ended swarming",
+   "verifier": "supported",
+   "verifier_reason": "Benefit of focused agents depends on deliberate graph structure."
+  },
+  {
+   "source": "Deliberate graph structure",
+   "relation": "contrasts_with",
+   "target": "Open-ended swarming",
+   "quote": "the benefit of focused agents depends on deliberate graph structure rather than open-ended swarming",
+   "verifier": "supported",
+   "verifier_reason": "Deliberate graph structure is set against open-ended swarming with 'rather than'."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 5
+ },
+ "rejected_by_verifier": [],
+ "note_sha_before_style_rewrite": "fd372eea29282fb7"
+}

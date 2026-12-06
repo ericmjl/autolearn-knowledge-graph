@@ -1,0 +1,98 @@
+{
+ "note": "notes-on-chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f6766f5b90a432de",
+ "extracted_at": "2026-12-04T23:11:17-05:00",
+ "prompt_tokens": 1480,
+ "completion_tokens": 3116,
+ "reasoning_tokens": 2271,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 73.5,
+ "completion_tokens_all": 3116,
+ "entities": [
+  {
+   "name": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+   "type": "Paper",
+   "quote": "Notes on: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)"
+  },
+  {
+   "name": "chain-of-thought prompting",
+   "type": "Method",
+   "quote": "It introduces chain-of-thought prompting, where a few chain-of-thought demonstrations are provided as exemplars in the prompt"
+  },
+  {
+   "name": "GSM8K",
+   "type": "Dataset",
+   "quote": "with striking gains on benchmarks such as GSM8K"
+  },
+  {
+   "name": "GPT-3",
+   "type": "Tool",
+   "quote": "surpassing even finetuned GPT-3 with a verifier"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "reaches state-of-the-art accuracy on GSM8K"
+  },
+  {
+   "name": "Wei",
+   "type": "Person",
+   "quote": "(Wei et al., Google, 2022)"
+  },
+  {
+   "name": "Google",
+   "type": "Organization",
+   "quote": "(Wei et al., Google, 2022)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+   "relation": "proposed_by",
+   "target": "Wei",
+   "quote": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the paper to Wei et al."
+  },
+  {
+   "source": "chain-of-thought prompting",
+   "relation": "evaluated_on",
+   "target": "GSM8K",
+   "quote": "Prompting a 540B-parameter language model with just eight chain-of-thought exemplars achieves state-of-the-art accuracy on the GSM8K benchmark of math word problems.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states accuracy on the GSM8K benchmark."
+  },
+  {
+   "source": "chain-of-thought prompting",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Prompting a 540B-parameter language model with just eight chain-of-thought exemplars achieves state-of-the-art accuracy on the GSM8K benchmark of math word problems.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says it achieves state-of-the-art accuracy."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "chain-of-thought prompting",
+    "relation": "improves_on",
+    "target": "GPT-3",
+    "quote": "a 540B-parameter model prompted with eight chain-of-thought exemplars reaches state-of-the-art accuracy on GSM8K, surpassing even finetuned GPT-3 with a verifier."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

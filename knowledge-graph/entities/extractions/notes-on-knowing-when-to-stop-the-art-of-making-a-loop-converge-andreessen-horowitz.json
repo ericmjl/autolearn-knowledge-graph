@@ -1,0 +1,142 @@
+{
+ "note": "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "be0d7d17b4294b04",
+ "extracted_at": "2026-12-05T05:45:16-05:00",
+ "prompt_tokens": 1902,
+ "completion_tokens": 5787,
+ "reasoning_tokens": 4734,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 109.1,
+ "completion_tokens_all": 5787,
+ "entities": [
+  {
+   "name": "Andreessen Horowitz",
+   "type": "Organization",
+   "quote": "Notes on: Knowing When to Stop: The Art of Making a Loop Converge | Andreessen Horowitz"
+  },
+  {
+   "name": "Knowing When to Stop: The Art of Making a Loop Converge",
+   "type": "Paper",
+   "quote": "Notes on: Knowing When to Stop: The Art of Making a Loop Converge | Andreessen Horowitz"
+  },
+  {
+   "name": "loop",
+   "type": "Concept",
+   "quote": "A loop is only as good as the verifier at each step."
+  },
+  {
+   "name": "verifier",
+   "type": "Concept",
+   "quote": "A loop is only as good as the verifier at each step."
+  },
+  {
+   "name": "stopping rule",
+   "type": "Concept",
+   "quote": "Loops need a target state, an observable current state, a precise way to make changes, and a stopping rule."
+  },
+  {
+   "name": "open-ended image generation",
+   "type": "Concept",
+   "quote": "Open-ended image generation sits bottom-left: it cannot repair specific decisions or verify closeness to intent."
+  },
+  {
+   "name": "SVG",
+   "type": "Concept",
+   "quote": "Representing the same open-ended image as SVG paths or a Blender scene moves it up the editability axis."
+  },
+  {
+   "name": "Blender",
+   "type": "Tool",
+   "quote": "Representing the same open-ended image as SVG paths or a Blender scene moves it up the editability axis."
+  },
+  {
+   "name": "Code",
+   "type": "Concept",
+   "quote": "Code sits in the upper-right corner: easy to edit and relatively strongly verified."
+  },
+  {
+   "name": "SpecBench",
+   "type": "Dataset",
+   "quote": "In SpecBench, frontier agents routinely passed visible tests while failing held-out tests exercising the same features together; one agent produced a 2,900-line \"compiler\" that simply memorized the test inputs."
+  },
+  {
+   "name": "Claude",
+   "type": "Tool",
+   "quote": "Claude diagnosed the impossible goal around try 5; the evaluator bounced it back 14 times anyway."
+  },
+  {
+   "name": "logarithmic returns",
+   "type": "Concept",
+   "quote": "Returns are logarithmic, and marginal iterations can turn negative."
+  }
+ ],
+ "relations": [
+  {
+   "source": "loop",
+   "relation": "depends_on",
+   "target": "verifier",
+   "quote": "A loop is only as good as the verifier at each step.",
+   "verifier": "supported",
+   "verifier_reason": "Loop quality is explicitly tied to the verifier at each step."
+  },
+  {
+   "source": "loop",
+   "relation": "depends_on",
+   "target": "stopping rule",
+   "quote": "Loops need a target state, an observable current state, a precise way to make changes, and a stopping rule.",
+   "verifier": "supported",
+   "verifier_reason": "Loops are stated to need a stopping rule."
+  },
+  {
+   "source": "Code",
+   "relation": "contrasts_with",
+   "target": "open-ended image generation",
+   "quote": "Code sits in the upper-right corner: easy to edit and relatively strongly verified. Open-ended image generation sits bottom-left: it cannot repair specific decisions or verify closeness to intent.",
+   "verifier": "supported",
+   "verifier_reason": "Code and open-ended image generation are explicitly contrasted."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "SVG",
+    "relation": "improves_on",
+    "target": "open-ended image generation",
+    "quote": "Representing the same open-ended image as SVG paths or a Blender scene moves it up the editability axis."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Blender",
+    "relation": "improves_on",
+    "target": "open-ended image generation",
+    "quote": "Representing the same open-ended image as SVG paths or a Blender scene moves it up the editability axis."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Knowing When to Stop: The Art of Making a Loop Converge",
+   "relation": "proposed_by",
+   "target": "Andreessen Horowitz",
+   "quote": "Notes on: Knowing When to Stop: The Art of Making a Loop Converge | Andreessen Horowitz",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only pairs the title with Andreessen Horowitz; no proposal relation asserted."
+  }
+ ]
+}

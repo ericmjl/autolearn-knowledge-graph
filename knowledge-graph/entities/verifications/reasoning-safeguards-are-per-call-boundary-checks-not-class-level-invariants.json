@@ -1,0 +1,62 @@
+{
+ "note": "reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1133,
+ "completion_tokens": 1171,
+ "reasoning_tokens": 925,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.2,
+ "completion_tokens_all": 1171,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "per-call boundary checks",
+   "verdict": "supported",
+   "reason": "OpenAI guards its surface with per-call boundary checks."
+  },
+  {
+   "id": 1,
+   "source": "per-call boundary checks",
+   "relation": "contrasts_with",
+   "target": "class-level invariant",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts per-call checks with class-level invariants."
+  },
+  {
+   "id": 2,
+   "source": "compaction",
+   "relation": "uses",
+   "target": "/responses/compact endpoint",
+   "verdict": "co_mention",
+   "reason": "Endpoint is mentioned as rejecting histories, not as used by compaction."
+  },
+  {
+   "id": 3,
+   "source": "August fix",
+   "relation": "contrasts_with",
+   "target": "compaction smuggling",
+   "verdict": "supported",
+   "reason": "August fix stopped replay, but compaction smuggling bypassed it."
+  },
+  {
+   "id": 4,
+   "source": "containment model",
+   "relation": "contrasts_with",
+   "target": "Xint disclosure",
+   "verdict": "supported",
+   "reason": "Containment model and Xint disclosure present opposing views."
+  },
+  {
+   "id": 5,
+   "source": "encrypted_content",
+   "relation": "contrasts_with",
+   "target": "compaction",
+   "verdict": "supported",
+   "reason": "Encrypted_content assumptions are set against compaction's new surfaces."
+  }
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "note": "notes-on-agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever-hackernoon",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "09f26f5004a54e93",
+ "extracted_at": "2026-12-04T20:38:20-05:00",
+ "seconds": 546.5,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 10556,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Agentic RAG",
+   "type": "Concept",
+   "quote": "Agentic RAG Needs a Search Budget: Stop Letting Retrieval Loop Forever | HackerNoon"
+  },
+  {
+   "name": "Search budget",
+   "type": "Concept",
+   "quote": "Agentic RAG Needs a Search Budget: Stop Letting Retrieval Loop Forever"
+  },
+  {
+   "name": "Retrieval loop",
+   "type": "Concept",
+   "quote": "Stop Letting Retrieval Loop Forever"
+  },
+  {
+   "name": "HackerNoon",
+   "type": "Organization",
+   "quote": "Agentic RAG Needs a Search Budget: Stop Letting Retrieval Loop Forever | HackerNoon"
+  },
+  {
+   "name": "adaptive search policy",
+   "type": "Concept",
+   "quote": "agentic RAG turns retrieval into an adaptive search policy"
+  },
+  {
+   "name": "budget",
+   "type": "Concept",
+   "quote": "production systems need a budget and a stop contract"
+  },
+  {
+   "name": "stop contract",
+   "type": "Concept",
+   "quote": "production systems need a budget and a stop contract"
+  },
+  {
+   "name": "runtime",
+   "type": "Tool",
+   "quote": "The runtime, not the model, owns the budget, tool access, and termination"
+  },
+  {
+   "name": "model",
+   "type": "Tool",
+   "quote": "the model only prioritizes the next evidence gap"
+  },
+  {
+   "name": "evidence gap",
+   "type": "Concept",
+   "quote": "the model only prioritizes the next evidence gap"
+  },
+  {
+   "name": "search policy",
+   "type": "Concept",
+   "quote": "Agentic RAG is a search policy, not a pipeline."
+  },
+  {
+   "name": "child branches",
+   "type": "Concept",
+   "quote": "Child branches inherit a slice of the parent budget. Delegation cannot reset the budget and a retry spends from the same deadline; every child branch receives a slice of the parent budget."
+  },
+  {
+   "name": "parent budget",
+   "type": "Concept",
+   "quote": "Child branches inherit a slice of the parent budget. Delegation cannot reset the budget and a retry spends from the same deadline; every child branch receives a slice of the parent budget."
+  },
+  {
+   "name": "sufficiency",
+   "type": "Concept",
+   "quote": "Sufficiency is task-specific and must be defined over claims. The question decomposes into claims (e.g. current stable protocol version, authorization requirements) tracked in an evidence ledger with status, sources, authority, and contradictions, with sufficiency requiring every must-answer claim to have evidence meeting an authority threshold."
+  },
+  {
+   "name": "evidence ledger",
+   "type": "Concept",
+   "quote": "Sufficiency is task-specific and must be defined over claims. The question decomposes into claims (e.g. current stable protocol version, authorization requirements) tracked in an evidence ledger with status, sources, authority, and contradictions, with sufficiency requiring every must-answer claim to have evidence meeting an authority threshold."
+  },
+  {
+   "name": "stop reasons",
+   "type": "Concept",
+   "quote": "Stop reasons must be explicit. A run terminates with SUFFICIENT, BUDGET_EXHAUSTED, DEADLINE_EXCEEDED, SOURCE_UNAVAILABLE, PERMISSION_BLOCKED, CONTRADICTION_UNRESOLVED, NO_AUTHORITY_FOUND, or USER_CLARIFICATION_REQUIRED; only SUFFICIENT means the evidence contract passed."
+  },
+  {
+   "name": "redundant evidence",
+   "type": "Concept",
+   "quote": "Redundant evidence must be penalized. Track source lineage and independence, and reward only marginal coverage: a retrieval that supports a new claim, resolves a contradiction, improves authority, or increases freshness. If not, stop spending."
+  },
+  {
+   "name": "vector RAG",
+   "type": "Method",
+   "quote": "Exact ID or clause routes to metadata/lexical search, semantic factual questions to vector RAG, entity neighborhoods to local graph search, corpus-wide themes to global graph search, and real-time user state to a direct API/tool."
+  },
+  {
+   "name": "metadata/lexical search",
+   "type": "Method",
+   "quote": "Exact ID or clause routes to metadata/lexical search, semantic factual questions to vector RAG, entity neighborhoods to local graph search, corpus-wide themes to global graph search, and real-time user state to a direct API/tool."
+  },
+  {
+   "name": "direct API/tool",
+   "type": "Method",
+   "quote": "Exact ID or clause routes to metadata/lexical search, semantic factual questions to vector RAG, entity neighborhoods to local graph search, corpus-wide themes to global graph search, and real-time user state to a direct API/tool."
+  },
+  {
+   "name": "bounded loop",
+   "type": "Method",
+   "quote": "A bounded loop runs while budget remains"
+  },
+  {
+   "name": "SUFFICIENT",
+   "type": "Concept",
+   "quote": "stop with SUFFICIENT or an explicit incomplete reason"
+  },
+  {
+   "name": "claim coverage",
+   "type": "Concept",
+   "quote": "update claim coverage and contradictions"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Agentic RAG",
+   "relation": "depends_on",
+   "target": "Search budget",
+   "quote": "Agentic RAG Needs a Search Budget: Stop Letting Retrieval Loop Forever",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Agentic RAG needs a search budget."
+  },
+  {
+   "source": "Agentic RAG",
+   "relation": "uses",
+   "target": "adaptive search policy",
+   "quote": "agentic RAG turns retrieval into an adaptive search policy",
+   "verifier": "supported",
+   "verifier_reason": "Quote says agentic RAG turns retrieval into an adaptive search policy.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "runtime",
+   "relation": "contrasts_with",
+   "target": "model",
+   "quote": "The runtime, not the model, owns the budget, tool access, and termination",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts runtime with model as owners of budget/access/termination."
+  },
+  {
+   "source": "child branches",
+   "relation": "depends_on",
+   "target": "parent budget",
+   "quote": "Child branches inherit a slice of the parent budget. Delegation cannot reset the budget and a retry spends from the same deadline; every child branch receives a slice of the parent budget.",
+   "verifier": "supported",
+   "verifier_reason": "Child branches inherit a slice of the parent budget."
+  },
+  {
+   "source": "sufficiency",
+   "relation": "depends_on",
+   "target": "evidence ledger",
+   "quote": "Sufficiency is task-specific and must be defined over claims. The question decomposes into claims (e.g. current stable protocol version, authorization requirements) tracked in an evidence ledger with status, sources, authority, and contradictions, with sufficiency requiring every must-answer claim to have evidence meeting an authority threshold.",
+   "verifier": "supported",
+   "verifier_reason": "Sufficiency requires claims tracked in an evidence ledger with evidence thresholds."
+  },
+  {
+   "source": "metadata/lexical search",
+   "relation": "contrasts_with",
+   "target": "vector RAG",
+   "quote": "Exact ID or clause routes to metadata/lexical search, semantic factual questions to vector RAG, entity neighborhoods to local graph search, corpus-wide themes to global graph search, and real-time user state to a direct API/tool.",
+   "verifier": "supported",
+   "verifier_reason": "Different query types route to metadata/lexical vs vector RAG as alternatives."
+  },
+  {
+   "source": "vector RAG",
+   "relation": "contrasts_with",
+   "target": "direct API/tool",
+   "quote": "Exact ID or clause routes to metadata/lexical search, semantic factual questions to vector RAG, entity neighborhoods to local graph search, corpus-wide themes to global graph search, and real-time user state to a direct API/tool.",
+   "verifier": "supported",
+   "verifier_reason": "Different query types route to vector RAG vs direct API/tool as alternatives."
+  },
+  {
+   "source": "bounded loop",
+   "relation": "depends_on",
+   "target": "budget",
+   "quote": "A bounded loop runs while budget remains",
+   "verifier": "supported",
+   "verifier_reason": "Bounded loop runs while budget remains."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 29,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

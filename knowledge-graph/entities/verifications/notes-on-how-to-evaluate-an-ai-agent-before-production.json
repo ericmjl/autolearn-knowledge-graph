@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-how-to-evaluate-an-ai-agent-before-production",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 882,
+ "completion_tokens": 363,
+ "reasoning_tokens": 264,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.0,
+ "completion_tokens_all": 363,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "pass^k",
+   "relation": "contrasts_with",
+   "target": "single-run scoring",
+   "verdict": "supported",
+   "reason": "Quote says Pass^k replaces single-run scoring, an alternative/contrast."
+  },
+  {
+   "id": 1,
+   "source": "quality gates",
+   "relation": "uses",
+   "target": "regression set",
+   "verdict": "supported",
+   "reason": "Quality gates are applied on a fixed regression set, i.e., used with it."
+  }
+ ]
+}

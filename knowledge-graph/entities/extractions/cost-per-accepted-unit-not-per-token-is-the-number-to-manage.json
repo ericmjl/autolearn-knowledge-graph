@@ -1,0 +1,115 @@
+{
+ "note": "cost-per-accepted-unit-not-per-token-is-the-number-to-manage",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5e9a4404b9246c86",
+ "extracted_at": "2026-12-04T12:17:58-05:00",
+ "prompt_tokens": 1558,
+ "completion_tokens": 5797,
+ "reasoning_tokens": 5063,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 279.1,
+ "completion_tokens_all": 17797,
+ "entities": [
+  {
+   "name": "cost per accepted unit",
+   "type": "Metric",
+   "quote": "Cost per accepted unit, not per token, is the number to manage"
+  },
+  {
+   "name": "token volume",
+   "type": "Concept",
+   "quote": "Agentic spend should be managed as cost per accepted unit of work, not as token volume"
+  },
+  {
+   "name": "crossover arithmetic",
+   "type": "Method",
+   "quote": "The mechanism is crossover arithmetic."
+  },
+  {
+   "name": "145-task routing benchmark",
+   "type": "Dataset",
+   "quote": "On the 145-task routing benchmark, frontier-only cost $11.45 at 86% accuracy"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "frontier-only cost $11.45 at 86% accuracy"
+  },
+  {
+   "name": "escalation frequency",
+   "type": "Concept",
+   "quote": "escalation frequency is the sharpest line in the budget"
+  },
+  {
+   "name": "67% cost swing",
+   "type": "Metric",
+   "quote": "the benchmark's 67% cost swing across five runs"
+  },
+  {
+   "name": "agentic spend",
+   "type": "Concept",
+   "quote": "Agentic spend should be managed as cost per accepted unit of work"
+  },
+  {
+   "name": "accepted-unit contract",
+   "type": "Concept",
+   "quote": "Start by writing the accepted-unit contract for your highest-volume workflow"
+  }
+ ],
+ "relations": [
+  {
+   "source": "cost per accepted unit",
+   "relation": "contrasts_with",
+   "target": "token volume",
+   "quote": "Agentic spend should be managed as cost per accepted unit of work, not as token volume",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets cost per accepted unit against token volume with \"not as\"."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "agentic spend",
+   "relation": "uses",
+   "target": "cost per accepted unit",
+   "quote": "Agentic spend should be managed as cost per accepted unit of work, not as token volume",
+   "verifier": "supported",
+   "verifier_reason": "Quote says agentic spend should be managed as cost per accepted unit.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "crossover arithmetic",
+   "relation": "uses",
+   "target": "145-task routing benchmark",
+   "quote": "The mechanism is crossover arithmetic. On the 145-task routing benchmark, frontier-only cost $11.45 at 86% accuracy",
+   "verifier": "wrong_type",
+   "verifier_reason": "Benchmark is context for reported cost/accuracy, not something crossover arithmetic uses."
+  },
+  {
+   "source": "escalation frequency",
+   "relation": "measured_by",
+   "target": "67% cost swing",
+   "quote": "the benchmark's 67% cost swing across five runs shows escalation frequency is the sharpest line in the budget",
+   "verifier": "co_mention",
+   "verifier_reason": "Cost swing is evidence showing escalation frequency, not a measurement of it."
+  },
+  {
+   "source": "145-task routing benchmark",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "On the 145-task routing benchmark, frontier-only cost $11.45 at 86% accuracy",
+   "verifier": "co_mention",
+   "verifier_reason": "Accuracy is reported for frontier-only cost on the benchmark, not as a measure of the benchmark."
+  }
+ ]
+}

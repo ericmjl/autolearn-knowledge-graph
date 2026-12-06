@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-agent-observability-splunk-ca1da2",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1178,
+ "completion_tokens": 1328,
+ "reasoning_tokens": 1081,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 40.1,
+ "completion_tokens_all": 1328,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Splunk",
+   "relation": "uses",
+   "target": "Agent Observability",
+   "verdict": "co_mention",
+   "reason": "Splunk and Agent Observability appear together, but quote does not say Splunk actively uses it."
+  },
+  {
+   "id": 1,
+   "source": "Eval-G1",
+   "relation": "contrasts_with",
+   "target": "frontier models",
+   "verdict": "supported",
+   "reason": "Eval-G1 is explicitly used instead of frontier models."
+  },
+  {
+   "id": 2,
+   "source": "Agent Observability",
+   "relation": "contrasts_with",
+   "target": "General-purpose monitoring",
+   "verdict": "supported",
+   "reason": "General-purpose monitoring is contrasted with Splunk Agent Observability."
+  },
+  {
+   "id": 3,
+   "source": "guardrails",
+   "relation": "part_of",
+   "target": "Agent Observability",
+   "verdict": "supported",
+   "reason": "Guardrails are listed among what Agent Observability brings together."
+  },
+  {
+   "id": 4,
+   "source": "Agent Observability",
+   "relation": "uses",
+   "target": "tokenomics",
+   "verdict": "supported",
+   "reason": "Tokenomics is listed as one of the components brought together."
+  },
+  {
+   "id": 5,
+   "source": "Agent Observability",
+   "relation": "proposed_by",
+   "target": "Splunk",
+   "verdict": "co_mention",
+   "reason": "Quote says Splunk's platform but does not state Splunk introduced it."
+  }
+ ]
+}

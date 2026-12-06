@@ -1,0 +1,141 @@
+{
+ "note": "per-agent-calibration-needs-a-real-time-final-layer-guardrail-monitor",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a61762225c0ad819",
+ "extracted_at": "2026-12-05T15:10:58-05:00",
+ "prompt_tokens": 1438,
+ "completion_tokens": 6797,
+ "reasoning_tokens": 5848,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 158.6,
+ "completion_tokens_all": 6797,
+ "entities": [
+  {
+   "name": "per-agent calibration",
+   "type": "Concept",
+   "quote": "According to the per-agent calibration note, shadow mode, replay, and continuous feedback measure false blocks and false allows"
+  },
+  {
+   "name": "runtime monitor",
+   "type": "Concept",
+   "quote": "a bar with no runtime monitor is a number on a page"
+  },
+  {
+   "name": "shadow mode",
+   "type": "Method",
+   "quote": "Run shadow mode and replay to set the bar"
+  },
+  {
+   "name": "replay",
+   "type": "Method",
+   "quote": "Run shadow mode and replay to set the bar"
+  },
+  {
+   "name": "continuous feedback",
+   "type": "Method",
+   "quote": "According to the per-agent calibration note, shadow mode, replay, and continuous feedback measure false blocks and false allows"
+  },
+  {
+   "name": "LlamaFirewall",
+   "type": "Tool",
+   "quote": "According to the LlamaFirewall source"
+  },
+  {
+   "name": "PromptGuard 2",
+   "type": "Tool",
+   "quote": "PromptGuard 2 catches universal jailbreaks"
+  },
+  {
+   "name": "Agent Alignment Checks",
+   "type": "Tool",
+   "quote": "Agent Alignment Checks audits the agent's own chain of thought for goal misalignment"
+  },
+  {
+   "name": "CodeShield",
+   "type": "Tool",
+   "quote": "CodeShield runs online static analysis to stop insecure code from coding agents"
+  },
+  {
+   "name": "regex or LLM-prompt scanners",
+   "type": "Method",
+   "quote": "keep PromptGuard 2, Agent Alignment Checks, and CodeShield in the hot path with regex or LLM-prompt scanners"
+  },
+  {
+   "name": "online static analysis",
+   "type": "Method",
+   "quote": "CodeShield runs online static analysis to stop insecure code from coding agents"
+  },
+  {
+   "name": "chain of thought",
+   "type": "Concept",
+   "quote": "Agent Alignment Checks audits the agent's own chain of thought for goal misalignment"
+  }
+ ],
+ "relations": [
+  {
+   "source": "per-agent calibration",
+   "relation": "contrasts_with",
+   "target": "runtime monitor",
+   "quote": "a bar with no runtime monitor is a number on a page, and a monitor with no per-agent calibration is a guess",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets per-agent calibration and runtime monitor against each other as complementary halves."
+  },
+  {
+   "source": "PromptGuard 2",
+   "relation": "uses",
+   "target": "regex or LLM-prompt scanners",
+   "quote": "keep PromptGuard 2, Agent Alignment Checks, and CodeShield in the hot path with regex or LLM-prompt scanners",
+   "verifier": "supported",
+   "verifier_reason": "Quote says keep PromptGuard 2 in the hot path with regex or LLM-prompt scanners.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CodeShield",
+   "relation": "uses",
+   "target": "online static analysis",
+   "quote": "CodeShield runs online static analysis to stop insecure code from coding agents",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CodeShield runs online static analysis.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "per-agent calibration",
+   "relation": "uses",
+   "target": "shadow mode",
+   "quote": "According to the per-agent calibration note, shadow mode, replay, and continuous feedback measure false blocks and false allows",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote lists shadow mode as measuring false blocks/allows, not as used by per-agent calibration."
+  },
+  {
+   "source": "per-agent calibration",
+   "relation": "uses",
+   "target": "replay",
+   "quote": "According to the per-agent calibration note, shadow mode, replay, and continuous feedback measure false blocks and false allows",
+   "verifier": "co_mention",
+   "verifier_reason": "Replay is mentioned as measuring false blocks/allows, not as used by per-agent calibration."
+  },
+  {
+   "source": "per-agent calibration",
+   "relation": "uses",
+   "target": "continuous feedback",
+   "quote": "According to the per-agent calibration note, shadow mode, replay, and continuous feedback measure false blocks and false allows",
+   "verifier": "co_mention",
+   "verifier_reason": "Continuous feedback is mentioned as measuring false blocks/allows, not as used by per-agent calibration."
+  }
+ ]
+}

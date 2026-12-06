@@ -1,0 +1,102 @@
+{
+ "note": "credit-a-harness-gain-only-when-a-valid-protocol-transform-says-what-survives",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1529,
+ "completion_tokens": 1528,
+ "reasoning_tokens": 1109,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.9,
+ "completion_tokens_all": 1528,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Proposer",
+   "relation": "part_of",
+   "target": "CHASE",
+   "verdict": "supported",
+   "reason": "Quote describes Proposer as a component/role within CHASE."
+  },
+  {
+   "id": 1,
+   "source": "Challenger",
+   "relation": "part_of",
+   "target": "CHASE",
+   "verdict": "supported",
+   "reason": "Quote describes Challenger as a component/role within CHASE."
+  },
+  {
+   "id": 2,
+   "source": "validity firewall",
+   "relation": "part_of",
+   "target": "CHASE",
+   "verdict": "supported",
+   "reason": "Quote includes validity firewall as part of CHASE's credit rule."
+  },
+  {
+   "id": 3,
+   "source": "HarnessEvolve",
+   "relation": "evaluated_on",
+   "target": "Syn-Ledger",
+   "verdict": "supported",
+   "reason": "Quote explicitly places HarnessEvolve results on Syn-Ledger."
+  },
+  {
+   "id": 4,
+   "source": "CHASE",
+   "relation": "evaluated_on",
+   "target": "Syn-Ledger",
+   "verdict": "supported",
+   "reason": "Quote places CHASE results on Syn-Ledger neutralized benchmark."
+  },
+  {
+   "id": 5,
+   "source": "HarnessEvolve",
+   "relation": "evaluated_on",
+   "target": "OfficeQA",
+   "verdict": "supported",
+   "reason": "Quote explicitly places HarnessEvolve results on OfficeQA."
+  },
+  {
+   "id": 6,
+   "source": "CHASE",
+   "relation": "evaluated_on",
+   "target": "OfficeQA",
+   "verdict": "supported",
+   "reason": "Quote explicitly places CHASE results on OfficeQA."
+  },
+  {
+   "id": 7,
+   "source": "HarnessEvolve",
+   "relation": "measured_by",
+   "target": "Delta_BS",
+   "verdict": "supported",
+   "reason": "Quote reports HarnessEvolve's Delta_BS statistic."
+  },
+  {
+   "id": 8,
+   "source": "CHASE",
+   "relation": "measured_by",
+   "target": "Delta_BS",
+   "verdict": "supported",
+   "reason": "Quote reports CHASE's Delta_BS statistic."
+  },
+  {
+   "id": 9,
+   "source": "HarnessEvolve",
+   "relation": "contrasts_with",
+   "target": "CHASE",
+   "verdict": "supported",
+   "reason": "Quote sets HarnessEvolve and CHASE against each other on OfficeQA."
+  },
+  {
+   "id": 10,
+   "source": "CHASE",
+   "relation": "improves_on",
+   "target": "HarnessEvolve",
+   "verdict": "supported",
+   "reason": "Quote says CHASE leads neutralized benchmark with better surviving gain."
+  }
+ ]
+}

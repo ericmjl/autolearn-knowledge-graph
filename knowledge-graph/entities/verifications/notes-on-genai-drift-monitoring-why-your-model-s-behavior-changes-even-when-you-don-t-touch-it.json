@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-genai-drift-monitoring-why-your-model-s-behavior-changes-even-when-you-don-t-touch-it",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1330,
+ "completion_tokens": 1252,
+ "reasoning_tokens": 892,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.6,
+ "completion_tokens_all": 1252,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "scheduled batch evaluation",
+   "relation": "part_of",
+   "target": "continuous evaluation",
+   "verdict": "supported",
+   "reason": "Quote lists scheduled batch evaluation as one of three tiers of continuous evaluation."
+  },
+  {
+   "id": 1,
+   "source": "real-time monitoring",
+   "relation": "part_of",
+   "target": "continuous evaluation",
+   "verdict": "supported",
+   "reason": "Quote lists real-time monitoring as one of three tiers of continuous evaluation."
+  },
+  {
+   "id": 2,
+   "source": "shadow model comparison",
+   "relation": "part_of",
+   "target": "continuous evaluation",
+   "verdict": "supported",
+   "reason": "Quote lists shadow model comparison as one of three tiers of continuous evaluation."
+  },
+  {
+   "id": 3,
+   "source": "schema drift",
+   "relation": "depends_on",
+   "target": "pipeline validation",
+   "verdict": "co_mention",
+   "reason": "Quote says pipeline validation catches schema drift, not that schema drift depends on it."
+  },
+  {
+   "id": 4,
+   "source": "data drift",
+   "relation": "depends_on",
+   "target": "statistical distribution tests",
+   "verdict": "co_mention",
+   "reason": "Quote says data drift responds to statistical distribution tests, not that it depends on them."
+  },
+  {
+   "id": 5,
+   "source": "prompt decay",
+   "relation": "part_of",
+   "target": "LLM drift",
+   "verdict": "supported",
+   "reason": "Quote presents prompt decay as a semantic aspect of LLM drift."
+  },
+  {
+   "id": 6,
+   "source": "embedding drift",
+   "relation": "part_of",
+   "target": "LLM drift",
+   "verdict": "supported",
+   "reason": "Quote presents embedding drift alongside prompt decay as LLM drift."
+  },
+  {
+   "id": 7,
+   "source": "data drift",
+   "relation": "contrasts_with",
+   "target": "concept drift",
+   "verdict": "supported",
+   "reason": "Quote contrasts data drift and concept drift with different monitoring responses."
+  },
+  {
+   "id": 8,
+   "source": "concept drift",
+   "relation": "contrasts_with",
+   "target": "schema drift",
+   "verdict": "supported",
+   "reason": "Quote contrasts concept drift and feature/schema drift with different handling."
+  }
+ ]
+}

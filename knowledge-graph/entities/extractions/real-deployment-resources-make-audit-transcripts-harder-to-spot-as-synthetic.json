@@ -1,0 +1,150 @@
+{
+ "note": "real-deployment-resources-make-audit-transcripts-harder-to-spot-as-synthetic",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "c49d0f28c97ce3c4",
+ "extracted_at": "2026-12-04T22:17:36-05:00",
+ "seconds": 615.1,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 7295,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Petri auditor",
+   "type": "Tool",
+   "quote": "the Petri auditor given real system prompts, tool definitions, and codebases lifted average realism win rate"
+  },
+  {
+   "name": "Sonnet 4.5",
+   "type": "Tool",
+   "quote": "with Sonnet 4.5 as auditor"
+  },
+  {
+   "name": "real system prompts, tool definitions, and codebases",
+   "type": "Concept",
+   "quote": "the Petri auditor given real system prompts, tool definitions, and codebases lifted average realism win rate"
+  },
+  {
+   "name": "realism win rate",
+   "type": "Metric",
+   "quote": "lifted average realism win rate from 4.6% to 32.8%"
+  },
+  {
+   "name": "pairwise judge",
+   "type": "Method",
+   "quote": "measure realism with the pairwise judge"
+  },
+  {
+   "name": "0-to-10 realism ratings",
+   "type": "Metric",
+   "quote": "Post-hoc 0-to-10 realism ratings confirm resources help"
+  },
+  {
+   "name": "scenario realism",
+   "type": "Concept",
+   "quote": "treat scenario realism as a separate requirement from environment realism"
+  },
+  {
+   "name": "environment realism",
+   "type": "Concept",
+   "quote": "treat scenario realism as a separate requirement from environment realism"
+  },
+  {
+   "name": "real deployment data",
+   "type": "Dataset",
+   "quote": "Use real deployment data as the reference set, measure realism with the pairwise judge"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Method",
+   "quote": "an LLM judge is repeatedly asked to rank an eval transcript against a deployment transcript"
+  },
+  {
+   "name": "synthetic audit transcripts",
+   "type": "Concept",
+   "quote": "raises the realism of synthetic audit transcripts"
+  },
+  {
+   "name": "reward hacking",
+   "type": "Concept",
+   "quote": "across 5 reward hacking scenarios"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Petri auditor",
+   "relation": "uses",
+   "target": "Sonnet 4.5",
+   "quote": "the Petri auditor given real system prompts, tool definitions, and codebases lifted average realism win rate from 4.6% to 32.8% across 5 reward hacking scenarios with Sonnet 4.5 as auditor",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Sonnet 4.5 is the auditor.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Petri auditor",
+   "relation": "measured_by",
+   "target": "realism win rate",
+   "quote": "the Petri auditor given real system prompts, tool definitions, and codebases lifted average realism win rate from 4.6% to 32.8%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports lifting average realism win rate."
+  },
+  {
+   "source": "Petri auditor",
+   "relation": "uses",
+   "target": "real system prompts, tool definitions, and codebases",
+   "quote": "the Petri auditor given real system prompts, tool definitions, and codebases lifted average realism win rate",
+   "verifier": "supported",
+   "verifier_reason": "Quote says auditor is given real prompts, tools, codebases.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "realism win rate",
+   "relation": "uses",
+   "target": "LLM judge",
+   "quote": "Realism win rate measures the exposure directly: an LLM judge is repeatedly asked to rank an eval transcript against a deployment transcript",
+   "verifier": "supported",
+   "verifier_reason": "Quote says an LLM judge ranks transcripts for realism win rate.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "pairwise judge",
+   "relation": "uses",
+   "target": "real deployment data",
+   "quote": "Use real deployment data as the reference set, measure realism with the pairwise judge",
+   "verifier": "supported",
+   "verifier_reason": "Quote uses real deployment data as reference for pairwise judge.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "pairwise judge",
+   "relation": "improves_on",
+   "target": "0-to-10 realism ratings",
+   "quote": "Post-hoc 0-to-10 realism ratings confirm resources help, but they are bimodal and sometimes rate real deployment transcripts as evaluations, so the pairwise judge beats the 0-to-10 rating for hillclimbing",
+   "verifier": "supported",
+   "verifier_reason": "Quote says pairwise judge beats 0-to-10 rating."
+  },
+  {
+   "source": "scenario realism",
+   "relation": "contrasts_with",
+   "target": "environment realism",
+   "quote": "treat scenario realism as a separate requirement from environment realism",
+   "verifier": "supported",
+   "verifier_reason": "Quote treats scenario and environment realism as separate."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

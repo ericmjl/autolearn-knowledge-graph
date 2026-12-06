@@ -1,0 +1,97 @@
+{
+ "note": "a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "88601c5fe2332f46",
+ "extracted_at": "2026-12-04T09:24:05-05:00",
+ "seconds": 460.8,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 4872,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "routing audit trail",
+   "type": "Concept",
+   "quote": "A routing audit trail is only as trustworthy as the independent check behind it"
+  },
+  {
+   "name": "IRIS",
+   "type": "Method",
+   "quote": "IRIS shows the served backend may not match the advertised one"
+  },
+  {
+   "name": "Qwen3",
+   "type": "Tool",
+   "quote": "On an intra-family Qwen3 ladder IRIS verifies the backend at 0.99 AUROC"
+  },
+  {
+   "name": "OpenRouter",
+   "type": "Organization",
+   "quote": "across a commercial OpenRouter library it catches epsilon=0.3 dilution at 0.85 mean power"
+  },
+  {
+   "name": "MET traces",
+   "type": "Dataset",
+   "quote": "corroborated on third-party MET traces"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "IRIS verifies the backend at 0.99 AUROC"
+  },
+  {
+   "name": "target-hit rate",
+   "type": "Metric",
+   "quote": "Adaptive allocation lifts the matched-budget target-hit rate from 73% to 87%"
+  },
+  {
+   "name": "Adaptive allocation",
+   "type": "Method",
+   "quote": "Adaptive allocation lifts the matched-budget target-hit rate from 73% to 87%"
+  },
+  {
+   "name": "black-box audit",
+   "type": "Method",
+   "quote": "run a black-box audit of the served backend on a self-sized budget"
+  },
+  {
+   "name": "routing savings",
+   "type": "Concept",
+   "quote": "Routing savings and the audit trail make the deployment look correct"
+  }
+ ],
+ "relations": [],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "IRIS",
+    "relation": "evaluated_on",
+    "target": "OpenRouter",
+    "quote": "On an intra-family Qwen3 ladder IRIS verifies the backend at 0.99 AUROC and sharpens attribution as queries accumulate; across a commercial OpenRouter library it catches epsilon=0.3 dilution at 0.85 mean power"
+   },
+   "reason": "evaluated_on target is Organization"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 2
+ },
+ "checks_version": "c3",
+ "rejected_by_verifier": [
+  {
+   "source": "IRIS",
+   "relation": "evaluated_on",
+   "target": "Qwen3",
+   "quote": "On an intra-family Qwen3 ladder IRIS verifies the backend at 0.99 AUROC",
+   "verifier": "co_mention",
+   "verifier_reason": "Qwen3 is a model family/ladder, not a benchmark; quote only places IRIS on it."
+  }
+ ],
+ "note_sha_before_style_rewrite": "1407178b9d66741d"
+}

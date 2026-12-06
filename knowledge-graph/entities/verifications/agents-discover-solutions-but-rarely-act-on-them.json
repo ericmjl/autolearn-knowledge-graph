@@ -1,0 +1,46 @@
+{
+ "note": "agents-discover-solutions-but-rarely-act-on-them",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1036,
+ "completion_tokens": 646,
+ "reasoning_tokens": 482,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.9,
+ "completion_tokens_all": 646,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "solution injection",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench",
+   "verdict": "supported",
+   "reason": "Quote reports solution-injection discovery rates across Terminal-Bench."
+  },
+  {
+   "id": 1,
+   "source": "pass@1",
+   "relation": "contrasts_with",
+   "target": "pass@10",
+   "verdict": "supported",
+   "reason": "Quote contrasts rising pass@1 with falling pass@10."
+  },
+  {
+   "id": 2,
+   "source": "bash-only scaffold",
+   "relation": "improves_on",
+   "target": "str_replace_editor",
+   "verdict": "co_mention",
+   "reason": "Only compares interaction frequency, not improvement."
+  },
+  {
+   "id": 3,
+   "source": "LLM-as-a-judge",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench",
+   "verdict": "co_mention",
+   "reason": "Mentions LLM-as-a-judge traces and SWE-Bench cases together."
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "note": "notes-on-question-decomposition-for-retrieval-augmented-generation",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b7f72dbfe227aef8",
+ "extracted_at": "2026-12-05T09:11:49-05:00",
+ "prompt_tokens": 1833,
+ "completion_tokens": 6085,
+ "reasoning_tokens": 4773,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 105.2,
+ "completion_tokens_all": 6085,
+ "entities": [
+  {
+   "name": "Question Decomposition for Retrieval-Augmented Generation",
+   "type": "Paper",
+   "quote": "Notes on: Question Decomposition for Retrieval-Augmented Generation"
+  },
+  {
+   "name": "qd+rr",
+   "type": "Method",
+   "quote": "the combined pipeline (qd+rr)"
+  },
+  {
+   "name": "cross-encoder",
+   "type": "Tool",
+   "quote": "re-ranks with an off-the-shelf cross-encoder"
+  },
+  {
+   "name": "MultiHop-RAG",
+   "type": "Dataset",
+   "quote": "On MultiHop-RAG and HotpotQA"
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "On MultiHop-RAG and HotpotQA"
+  },
+  {
+   "name": "Hits@10",
+   "type": "Metric",
+   "quote": "Hits@10 of 87.2%"
+  },
+  {
+   "name": "MRR@10",
+   "type": "Metric",
+   "quote": "MRR@10 of 0.635"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "answer F1 of 35.0"
+  },
+  {
+   "name": "EM",
+   "type": "Metric",
+   "quote": "EM of 28.1"
+  },
+  {
+   "name": "latency tax",
+   "type": "Concept",
+   "quote": "The latency tax is large but cacheable."
+  },
+  {
+   "name": "single-shot",
+   "type": "Concept",
+   "quote": "The pipeline is single-shot with no iterative retrieval."
+  },
+  {
+   "name": "naive RAG",
+   "type": "Method",
+   "quote": "versus naive RAG at 31.3 F1 / 25.4 EM"
+  }
+ ],
+ "relations": [
+  {
+   "source": "qd+rr",
+   "relation": "evaluated_on",
+   "target": "MultiHop-RAG",
+   "quote": "The combined qd+rr system reaches 87.2% Hits@10 and 0.635 MRR@10 on MultiHop-RAG",
+   "verifier": "supported",
+   "verifier_reason": "Quote states qd+rr reaches metrics on MultiHop-RAG."
+  },
+  {
+   "source": "qd+rr",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "quote": "The combined qd+rr system reaches 87.2% Hits@10 and 0.635 MRR@10 on MultiHop-RAG (+16.5% and +8.4% over the prior strongest 74.7% Hits@10 / 0.586 MRR@10), and 35.0 F1 / 28.1 EM on HotpotQA, versus naive RAG at 31.3 F1 / 25.4 EM.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states qd+rr reaches 35.0 F1 / 28.1 EM on HotpotQA."
+  },
+  {
+   "source": "qd+rr",
+   "relation": "measured_by",
+   "target": "Hits@10",
+   "quote": "The combined qd+rr system reaches 87.2% Hits@10 and 0.635 MRR@10 on MultiHop-RAG",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports qd+rr score as 87.2% Hits@10."
+  },
+  {
+   "source": "qd+rr",
+   "relation": "measured_by",
+   "target": "MRR@10",
+   "quote": "The combined qd+rr system reaches 87.2% Hits@10 and 0.635 MRR@10 on MultiHop-RAG",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports qd+rr score as 0.635 MRR@10."
+  },
+  {
+   "source": "qd+rr",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "The combined qd+rr system reaches 87.2% Hits@10 and 0.635 MRR@10 on MultiHop-RAG (+16.5% and +8.4% over the prior strongest 74.7% Hits@10 / 0.586 MRR@10), and 35.0 F1 / 28.1 EM on HotpotQA, versus naive RAG at 31.3 F1 / 25.4 EM.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports qd+rr score as 35.0 F1 on HotpotQA."
+  },
+  {
+   "source": "qd+rr",
+   "relation": "measured_by",
+   "target": "EM",
+   "quote": "The combined qd+rr system reaches 87.2% Hits@10 and 0.635 MRR@10 on MultiHop-RAG (+16.5% and +8.4% over the prior strongest 74.7% Hits@10 / 0.586 MRR@10), and 35.0 F1 / 28.1 EM on HotpotQA, versus naive RAG at 31.3 F1 / 25.4 EM.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports qd+rr score as 28.1 EM on HotpotQA."
+  },
+  {
+   "source": "qd+rr",
+   "relation": "contrasts_with",
+   "target": "naive RAG",
+   "quote": "The combined qd+rr system reaches 87.2% Hits@10 and 0.635 MRR@10 on MultiHop-RAG (+16.5% and +8.4% over the prior strongest 74.7% Hits@10 / 0.586 MRR@10), and 35.0 F1 / 28.1 EM on HotpotQA, versus naive RAG at 31.3 F1 / 25.4 EM.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets qd+rr against naive RAG with 'versus'."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

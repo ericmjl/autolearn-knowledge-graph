@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-breaking-claude-code-opus-5-auto-mode",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 913,
+ "completion_tokens": 385,
+ "reasoning_tokens": 257,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.9,
+ "completion_tokens_all": 385,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "auto mode",
+   "verdict": "co_mention",
+   "reason": "Quote only names auto mode as Claude Code's feature; no use asserted."
+  },
+  {
+   "id": 1,
+   "source": "auto mode",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "co_mention",
+   "reason": "Anthropic made auto mode default, not introduced it."
+  },
+  {
+   "id": 2,
+   "source": "prompt injection",
+   "relation": "contrasts_with",
+   "target": "confused-environment attack",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts prompt injection with confused-environment attack."
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "note": "probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "30b967e78e369958",
+ "extracted_at": "2026-12-05T17:49:10-05:00",
+ "prompt_tokens": 1598,
+ "completion_tokens": 4721,
+ "reasoning_tokens": 3894,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 84.9,
+ "completion_tokens_all": 4721,
+ "entities": [
+  {
+   "name": "activation probes",
+   "type": "Concept",
+   "quote": "High-recall activation probes degrade under sequence-length distribution shift"
+  },
+  {
+   "name": "sequence-length drift",
+   "type": "Concept",
+   "quote": "Probe recall collapses under sequence-length drift"
+  },
+  {
+   "name": "hard-max-style aggregation",
+   "type": "Concept",
+   "quote": "The production evidence pins the fix to hard-max-style aggregation"
+  },
+  {
+   "name": "false negatives",
+   "type": "Metric",
+   "quote": "cuts long-context false negatives to 1.7%"
+  },
+  {
+   "name": "MultiMax",
+   "type": "Method",
+   "quote": "MultiMax replaces the softmax average with a per-head hard max"
+  },
+  {
+   "name": "Max of Rolling Means Attention",
+   "type": "Method",
+   "quote": "Max of Rolling Means Attention (window 10, max across windows) hits 3.0%"
+  },
+  {
+   "name": "Multi-layer concatenation",
+   "type": "Method",
+   "quote": "Multi-layer concatenation (Cunningham et al. used all 46 layers of Gemma 3 27B)"
+  },
+  {
+   "name": "SWiM sliding-window smoothing",
+   "type": "Method",
+   "quote": "SWiM sliding-window smoothing (M=16)"
+  },
+  {
+   "name": "Gemma 3 27B",
+   "type": "Tool",
+   "quote": "used all 46 layers of Gemma 3 27B"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "about 5.5% of traffic at Anthropic"
+  },
+  {
+   "name": "Google",
+   "type": "Organization",
+   "quote": "about 8% at Google"
+  }
+ ],
+ "relations": [
+  {
+   "source": "MultiMax",
+   "relation": "measured_by",
+   "target": "false negatives",
+   "quote": "MultiMax replaces the softmax average with a per-head hard max and cuts long-context false negatives to 1.7%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports MultiMax cutting long-context false negatives to 1.7%."
+  },
+  {
+   "source": "MultiMax",
+   "relation": "improves_on",
+   "target": "Max of Rolling Means Attention",
+   "quote": "MultiMax replaces the softmax average with a per-head hard max and cuts long-context false negatives to 1.7%; Max of Rolling Means Attention (window 10, max across windows) hits 3.0%",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts MultiMax 1.7% false negatives with Max of Rolling Means Attention 3.0%."
+  },
+  {
+   "source": "MultiMax",
+   "relation": "uses",
+   "target": "hard-max-style aggregation",
+   "quote": "The production evidence pins the fix to hard-max-style aggregation. MultiMax replaces the softmax average with a per-head hard max",
+   "verifier": "supported",
+   "verifier_reason": "Quote says MultiMax replaces softmax average with per-head hard max.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Multi-layer concatenation",
+   "relation": "uses",
+   "target": "Gemma 3 27B",
+   "quote": "Multi-layer concatenation (Cunningham et al. used all 46 layers of Gemma 3 27B)",
+   "verifier": "co_mention",
+   "verifier_reason": "Gemma 3 27B is attributed to Cunningham et al., not explicitly to Multi-layer concatenation."
+  }
+ ]
+}

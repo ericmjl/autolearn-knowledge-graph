@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-ai-agent-evaluations-task-suites-and-pass-criteria",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1082,
+ "completion_tokens": 1056,
+ "reasoning_tokens": 790,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.8,
+ "completion_tokens_all": 1056,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "evaluation suite",
+   "relation": "proposed_by",
+   "target": "Levy Street",
+   "verdict": "supported",
+   "reason": "Levy Street lays out how to build the evaluation suite."
+  },
+  {
+   "id": 1,
+   "source": "development set",
+   "relation": "part_of",
+   "target": "suite",
+   "verdict": "supported",
+   "reason": "Suites are split into a development set and a sealed holdout."
+  },
+  {
+   "id": 2,
+   "source": "sealed holdout",
+   "relation": "part_of",
+   "target": "suite",
+   "verdict": "supported",
+   "reason": "Suites are split into a development set and a sealed holdout."
+  },
+  {
+   "id": 3,
+   "source": "development set",
+   "relation": "contrasts_with",
+   "target": "sealed holdout",
+   "verdict": "supported",
+   "reason": "Development set and sealed holdout are set as distinct splits."
+  },
+  {
+   "id": 4,
+   "source": "tasks",
+   "relation": "part_of",
+   "target": "suite",
+   "verdict": "co_mention",
+   "reason": "Tasks share one suite version; not explicitly part of it."
+  },
+  {
+   "id": 5,
+   "source": "grader",
+   "relation": "uses",
+   "target": "final system state",
+   "verdict": "supported",
+   "reason": "Graders must check final system state."
+  },
+  {
+   "id": 6,
+   "source": "cost per successful task",
+   "relation": "part_of",
+   "target": "metric set",
+   "verdict": "supported",
+   "reason": "Cost per successful task belongs in the metric set."
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "note": "judge-calibration-re-baselines-on-judge-change-task-mix-shift-or-slice-failure",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "bbe9804091f05403",
+ "extracted_at": "2026-12-04T15:36:02-05:00",
+ "prompt_tokens": 1410,
+ "completion_tokens": 5106,
+ "reasoning_tokens": 4083,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 115.4,
+ "completion_tokens_all": 5106,
+ "entities": [
+  {
+   "name": "Judge calibration",
+   "type": "Concept",
+   "quote": "Judge calibration re-baselines on judge change, task-mix shift, or slice failure, not on a calendar."
+  },
+  {
+   "name": "Calibration drift",
+   "type": "Concept",
+   "quote": "Calibration drift, agreement between the judge and humans decaying more than 0.05, triggers immediate re-calibration"
+  },
+  {
+   "name": "task-mix shift",
+   "type": "Concept",
+   "quote": "Judge calibration re-baselines on judge change, task-mix shift, or slice failure, not on a calendar."
+  },
+  {
+   "name": "slice failure",
+   "type": "Concept",
+   "quote": "Judge calibration re-baselines on judge change, task-mix shift, or slice failure, not on a calendar."
+  },
+  {
+   "name": "Agreement",
+   "type": "Metric",
+   "quote": "Calibration drift, agreement between the judge and humans decaying more than 0.05, triggers immediate re-calibration"
+  },
+  {
+   "name": "Matthews",
+   "type": "Metric",
+   "quote": "Alerts fire only from evaluators whose agreement clears Matthews 0.6 or rank correlation 0.7"
+  },
+  {
+   "name": "rank correlation",
+   "type": "Metric",
+   "quote": "Alerts fire only from evaluators whose agreement clears Matthews 0.6 or rank correlation 0.7"
+  },
+  {
+   "name": "chance-corrected agreement",
+   "type": "Metric",
+   "quote": "with chance-corrected agreement plus separability reported rather than a single average score"
+  },
+  {
+   "name": "separability",
+   "type": "Metric",
+   "quote": "with chance-corrected agreement plus separability reported rather than a single average score"
+  },
+  {
+   "name": "single average score",
+   "type": "Metric",
+   "quote": "with chance-corrected agreement plus separability reported rather than a single average score"
+  },
+  {
+   "name": "re-calibration",
+   "type": "Concept",
+   "quote": "triggers immediate re-calibration rather than waiting for the monthly cadence"
+  },
+  {
+   "name": "monthly cadence",
+   "type": "Concept",
+   "quote": "triggers immediate re-calibration rather than waiting for the monthly cadence"
+  },
+  {
+   "name": "upstream judge-model update",
+   "type": "Concept",
+   "quote": "the worked example relabels 40 of 80 examples after an upstream judge-model update, restoring agreement from 0.52 to 0.66"
+  },
+  {
+   "name": "versioned tuple",
+   "type": "Concept",
+   "quote": "Provision alerts tied to the versioned tuple"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Calibration drift",
+   "relation": "measured_by",
+   "target": "Agreement",
+   "quote": "Calibration drift, agreement between the judge and humans decaying more than 0.05, triggers immediate re-calibration",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines calibration drift as judge-human agreement decaying >0.05."
+  },
+  {
+   "source": "Agreement",
+   "relation": "measured_by",
+   "target": "Matthews",
+   "quote": "Alerts fire only from evaluators whose agreement clears Matthews 0.6 or rank correlation 0.7",
+   "verifier": "supported",
+   "verifier_reason": "Agreement must clear Matthews 0.6 for alerts to fire."
+  },
+  {
+   "source": "Agreement",
+   "relation": "measured_by",
+   "target": "rank correlation",
+   "quote": "Alerts fire only from evaluators whose agreement clears Matthews 0.6 or rank correlation 0.7",
+   "verifier": "supported",
+   "verifier_reason": "Agreement must clear rank correlation 0.7 as an alternative threshold."
+  },
+  {
+   "source": "chance-corrected agreement",
+   "relation": "contrasts_with",
+   "target": "single average score",
+   "quote": "with chance-corrected agreement plus separability reported rather than a single average score",
+   "verifier": "supported",
+   "verifier_reason": "\"rather than a single average score\" sets the two against each other."
+  },
+  {
+   "source": "re-calibration",
+   "relation": "contrasts_with",
+   "target": "monthly cadence",
+   "quote": "triggers immediate re-calibration rather than waiting for the monthly cadence",
+   "verifier": "supported",
+   "verifier_reason": "\"rather than waiting for the monthly cadence\" contrasts the two."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 14,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

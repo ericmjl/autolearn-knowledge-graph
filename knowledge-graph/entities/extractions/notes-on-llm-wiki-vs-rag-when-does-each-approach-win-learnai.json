@@ -1,0 +1,84 @@
+{
+ "note": "notes-on-llm-wiki-vs-rag-when-does-each-approach-win-learnai",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e20fd5c72185853f",
+ "extracted_at": "2026-12-05T06:28:34-05:00",
+ "prompt_tokens": 1700,
+ "completion_tokens": 2795,
+ "reasoning_tokens": 2238,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 56.4,
+ "completion_tokens_all": 2795,
+ "entities": [
+  {
+   "name": "LLM Wiki",
+   "type": "Concept",
+   "quote": "The article compares LLM Wiki (synthesis compiled at ingest time into a persistent, interlinked wiki) with per-query RAG (retrieval at query time)."
+  },
+  {
+   "name": "RAG",
+   "type": "Method",
+   "quote": "RAG scales to millions of documents because the index is built once and shared"
+  },
+  {
+   "name": "Karpathy",
+   "type": "Person",
+   "quote": "Karpathy estimates LLM Wiki works surprisingly well at moderate scale (~100 sources, ~hundreds of pages)"
+  },
+  {
+   "name": "Hybrids",
+   "type": "Method",
+   "quote": "Hybrids (wiki-first with RAG fallback, or progressive RAG-to-wiki compilation) capture both strengths."
+  },
+  {
+   "name": "multi-hop synthesis",
+   "type": "Concept",
+   "quote": "RAG struggles with multi-hop synthesis past ~5-10 documents."
+  },
+  {
+   "name": "contradiction tracking",
+   "type": "Concept",
+   "quote": "LLM Wiki suits active accumulation over weeks or months, recurring queries on the same base, cross-document synthesis, and contradiction tracking"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM Wiki",
+   "relation": "contrasts_with",
+   "target": "RAG",
+   "quote": "The article compares LLM Wiki (synthesis compiled at ingest time into a persistent, interlinked wiki) with per-query RAG (retrieval at query time).",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly compares LLM Wiki with per-query RAG."
+  },
+  {
+   "source": "LLM Wiki",
+   "relation": "improves_on",
+   "target": "RAG",
+   "quote": "Karpathy estimates LLM Wiki works surprisingly well at moderate scale (~100 sources, ~hundreds of pages), while RAG on the same corpus struggles with cross-document synthesis around the 50-document mark.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts LLM Wiki's moderate-scale success with RAG's struggles."
+  },
+  {
+   "source": "Hybrids",
+   "relation": "uses",
+   "target": "RAG",
+   "quote": "Hybrids (wiki-first with RAG fallback, or progressive RAG-to-wiki compilation) capture both strengths.",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes hybrids using RAG fallback / RAG-to-wiki compilation.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 6,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

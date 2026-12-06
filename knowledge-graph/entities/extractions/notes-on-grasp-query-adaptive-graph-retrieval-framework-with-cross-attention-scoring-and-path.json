@@ -1,0 +1,168 @@
+{
+ "note": "notes-on-grasp-query-adaptive-graph-retrieval-framework-with-cross-attention-scoring-and-path",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c2c31446785d3fe4",
+ "extracted_at": "2026-12-05T02:25:44-05:00",
+ "prompt_tokens": 1921,
+ "completion_tokens": 5642,
+ "reasoning_tokens": 4312,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 97.7,
+ "completion_tokens_all": 5642,
+ "entities": [
+  {
+   "name": "GRASP",
+   "type": "Method",
+   "quote": "GRASP is a query-adaptive graph retrieval framework for multi-hop biomedical question answering"
+  },
+  {
+   "name": "cross-attention scorer",
+   "type": "Method",
+   "quote": "A cross-attention scorer aligns individual query tokens with candidate edges"
+  },
+  {
+   "name": "sufficiency classifier",
+   "type": "Method",
+   "quote": "Removing the sufficiency classifier lowers Hits@1 by only 1.7%"
+  },
+  {
+   "name": "Unsupported Claim Rate",
+   "type": "Metric",
+   "quote": "lowers the Unsupported Claim Rate by 8.9 to 13.2 percentage points"
+  },
+  {
+   "name": "Hits@1",
+   "type": "Metric",
+   "quote": "4.1% and 3.9% in Hits@1"
+  },
+  {
+   "name": "Path Recall",
+   "type": "Metric",
+   "quote": "Path Recall falls only 2.1% for GRASP and 3.4% for MINERVA"
+  },
+  {
+   "name": "RiTeK",
+   "type": "Dataset",
+   "quote": "Evaluated on three biomedical benchmarks (RiTeK, MedKGent-KG, PMC)"
+  },
+  {
+   "name": "MedKGent-KG",
+   "type": "Dataset",
+   "quote": "Evaluated on three biomedical benchmarks (RiTeK, MedKGent-KG, PMC)"
+  },
+  {
+   "name": "PMC",
+   "type": "Dataset",
+   "quote": "Evaluated on three biomedical benchmarks (RiTeK, MedKGent-KG, PMC)"
+  },
+  {
+   "name": "MINERVA",
+   "type": "Tool",
+   "quote": "Path Recall falls only 2.1% for GRASP and 3.4% for MINERVA and GRASP keeps its lead."
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "the classifier reaches F1 0.87 on synthetic corruption pools"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GRASP",
+   "relation": "uses",
+   "target": "cross-attention scorer",
+   "quote": "GRASP is a query-adaptive graph retrieval framework for multi-hop biomedical question answering that coordinates three decisions that earlier methods treat separately: candidate-edge scoring, traversal termination, and path-level evidence sufficiency. A cross-attention scorer aligns individual query tokens with candidate edges",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes GRASP using a cross-attention scorer to align query tokens with candidate edges.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GRASP",
+   "relation": "evaluated_on",
+   "target": "RiTeK",
+   "quote": "Evaluated on three biomedical benchmarks (RiTeK, MedKGent-KG, PMC), GRASP improves over the strongest learned baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says GRASP is evaluated on RiTeK among three benchmarks."
+  },
+  {
+   "source": "GRASP",
+   "relation": "evaluated_on",
+   "target": "MedKGent-KG",
+   "quote": "Evaluated on three biomedical benchmarks (RiTeK, MedKGent-KG, PMC), GRASP improves over the strongest learned baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly lists MedKGent-KG among benchmarks GRASP is evaluated on."
+  },
+  {
+   "source": "GRASP",
+   "relation": "evaluated_on",
+   "target": "PMC",
+   "quote": "Evaluated on three biomedical benchmarks (RiTeK, MedKGent-KG, PMC), GRASP improves over the strongest learned baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly lists PMC among benchmarks GRASP is evaluated on."
+  },
+  {
+   "source": "GRASP",
+   "relation": "measured_by",
+   "target": "Unsupported Claim Rate",
+   "quote": "GRASP improves over the strongest learned baseline and lowers the Unsupported Claim Rate by 8.9 to 13.2 percentage points",
+   "verifier": "supported",
+   "verifier_reason": "Quote states GRASP lowers the Unsupported Claim Rate, indicating it is scored by that metric."
+  },
+  {
+   "source": "GRASP",
+   "relation": "measured_by",
+   "target": "Hits@1",
+   "quote": "Masking the tail entity lowers Hits@1 for both models, but by less for GRASP (17.1% vs 19.1%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Hits@1 for GRASP (17.1%), indicating measurement by Hits@1."
+  },
+  {
+   "source": "GRASP",
+   "relation": "measured_by",
+   "target": "Path Recall",
+   "quote": "Path Recall falls only 2.1% for GRASP and 3.4% for MINERVA and GRASP keeps its lead.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Path Recall for GRASP (falls 2.1%), indicating measurement by Path Recall."
+  },
+  {
+   "source": "GRASP",
+   "relation": "contrasts_with",
+   "target": "MINERVA",
+   "quote": "Path Recall falls only 2.1% for GRASP and 3.4% for MINERVA and GRASP keeps its lead.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets GRASP and MINERVA against each other on Path Recall decline."
+  },
+  {
+   "source": "sufficiency classifier",
+   "relation": "measured_by",
+   "target": "Unsupported Claim Rate",
+   "quote": "Removing the sufficiency classifier lowers Hits@1 by only 1.7% (76.8% to 75.1%) but raises the Unsupported Claim Rate by 6.2 points (15.1% to 21.3%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote links the sufficiency classifier to Unsupported Claim Rate via ablation effect."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "sufficiency classifier",
+    "relation": "measured_by",
+    "target": "F1",
+    "quote": "the classifier reaches F1 0.87 on synthetic corruption pools and only 0.78 on hard negatives from Stage B"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 10
+ },
+ "rejected_by_verifier": []
+}

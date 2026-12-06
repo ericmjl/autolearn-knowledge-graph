@@ -1,0 +1,131 @@
+{
+ "note": "notes-on-tinyastral-transferring-self-evolving-harnesses-to-tiny-generalist-manipulation-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "14b126b5f8b9e217",
+ "extracted_at": "2026-12-05T12:29:21-05:00",
+ "prompt_tokens": 1849,
+ "completion_tokens": 5447,
+ "reasoning_tokens": 4319,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 97.1,
+ "completion_tokens_all": 5447,
+ "entities": [
+  {
+   "name": "TinyAstral",
+   "type": "Paper",
+   "quote": "TinyAstral shows that a robot harness evolved around a frozen teacher can carry its gains into a tiny distilled student."
+  },
+  {
+   "name": "evolved harness",
+   "type": "Method",
+   "quote": "The same evolved harness improves DeepSeek-V4.1-Flash (not used during evolution) by 30.6 pp"
+  },
+  {
+   "name": "Qwen3.8-Flash-Next",
+   "type": "Tool",
+   "quote": "the teacher weights (Qwen3.8-Flash-Next) stay fixed"
+  },
+  {
+   "name": "DeepSeek-V4.1-Flash",
+   "type": "Tool",
+   "quote": "The same evolved harness improves DeepSeek-V4.1-Flash (not used during evolution) by 30.6 pp"
+  },
+  {
+   "name": "4B student",
+   "type": "Tool",
+   "quote": "the 4B student reaches 62.8%"
+  },
+  {
+   "name": "untrained 4B planner",
+   "type": "Tool",
+   "quote": "the untrained 4B planner from 14.6% to 41.2%"
+  },
+  {
+   "name": "RoboTwin",
+   "type": "Dataset",
+   "quote": "Evolution lifts the teacher from 33.4% to 63.6% strict success on RoboTwin"
+  },
+  {
+   "name": "Guava",
+   "type": "Dataset",
+   "quote": "93.6% vs 94.7% Guava"
+  },
+  {
+   "name": "LIBERO-PRO",
+   "type": "Dataset",
+   "quote": "78.3% vs 80.0% LIBERO-PRO"
+  },
+  {
+   "name": "strict success",
+   "type": "Metric",
+   "quote": "Evolution lifts the teacher from 33.4% to 63.6% strict success on RoboTwin"
+  },
+  {
+   "name": "accelerator-seconds",
+   "type": "Metric",
+   "quote": "runs at 25.3 accelerator-seconds vs 123.8 for the teacher in deployment"
+  }
+ ],
+ "relations": [
+  {
+   "source": "evolved harness",
+   "relation": "improves_on",
+   "target": "DeepSeek-V4.1-Flash",
+   "quote": "The same evolved harness improves DeepSeek-V4.1-Flash (not used during evolution) by 30.6 pp",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the evolved harness improves DeepSeek-V4.1-Flash by 30.6 pp."
+  },
+  {
+   "source": "evolved harness",
+   "relation": "improves_on",
+   "target": "untrained 4B planner",
+   "quote": "The same evolved harness improves DeepSeek-V4.1-Flash (not used during evolution) by 30.6 pp and the untrained 4B planner from 14.6% to 41.2%",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the evolved harness improves the untrained 4B planner from 14.6% to 41.2%."
+  },
+  {
+   "source": "4B student",
+   "relation": "evaluated_on",
+   "target": "RoboTwin",
+   "quote": "Four independently trained 4B students (H1, H7, H16, H*) score 36.2%, 49.8%, 60.0%, and 62.8% on RoboTwin",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the 4B students score on RoboTwin."
+  },
+  {
+   "source": "4B student",
+   "relation": "evaluated_on",
+   "target": "Guava",
+   "quote": "the 4B student reaches 62.8%, stays close on the training benchmarks (93.6% vs 94.7% Guava; 78.3% vs 80.0% LIBERO-PRO)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports the 4B student at 93.6% on Guava."
+  },
+  {
+   "source": "4B student",
+   "relation": "evaluated_on",
+   "target": "LIBERO-PRO",
+   "quote": "the 4B student reaches 62.8%, stays close on the training benchmarks (93.6% vs 94.7% Guava; 78.3% vs 80.0% LIBERO-PRO)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports the 4B student at 78.3% on LIBERO-PRO."
+  },
+  {
+   "source": "4B student",
+   "relation": "measured_by",
+   "target": "accelerator-seconds",
+   "quote": "the 4B student reaches 62.8%, stays close on the training benchmarks (93.6% vs 94.7% Guava; 78.3% vs 80.0% LIBERO-PRO), and runs at 25.3 accelerator-seconds vs 123.8 for the teacher in deployment",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports the 4B student runs at 25.3 accelerator-seconds."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

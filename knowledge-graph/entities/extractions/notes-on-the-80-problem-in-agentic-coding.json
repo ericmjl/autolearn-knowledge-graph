@@ -1,0 +1,153 @@
+{
+ "note": "notes-on-the-80-problem-in-agentic-coding",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "09227a63b5245a0d",
+ "extracted_at": "2026-12-05T12:19:01-05:00",
+ "prompt_tokens": 1684,
+ "completion_tokens": 8106,
+ "reasoning_tokens": 6848,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 337.4,
+ "completion_tokens_all": 20106,
+ "entities": [
+  {
+   "name": "agentic coding",
+   "type": "Concept",
+   "quote": "agentic coding has shifted from a 70%-completion tool to an 80%-plus one"
+  },
+  {
+   "name": "comprehension debt",
+   "type": "Concept",
+   "quote": "the cost is comprehension debt: generation and discrimination are different capabilities"
+  },
+  {
+   "name": "verification bottleneck",
+   "type": "Concept",
+   "quote": "The verification bottleneck overtook code generation."
+  },
+  {
+   "name": "code generation",
+   "type": "Concept",
+   "quote": "The verification bottleneck overtook code generation."
+  },
+  {
+   "name": "supervision patterns",
+   "type": "Concept",
+   "quote": "The durable response is deliberate supervision patterns: declarative success criteria, fresh-context review, automated verification, TDD, pairing, explaining-to-AI, and alternating manual work to maintain muscle memory."
+  },
+  {
+   "name": "declarative success criteria",
+   "type": "Method",
+   "quote": "The durable response is deliberate supervision patterns: declarative success criteria, fresh-context review, automated verification, TDD, pairing, explaining-to-AI, and alternating manual work to maintain muscle memory."
+  },
+  {
+   "name": "automated verification",
+   "type": "Method",
+   "quote": "The durable response is deliberate supervision patterns: declarative success criteria, fresh-context review, automated verification, TDD, pairing, explaining-to-AI, and alternating manual work to maintain muscle memory."
+  },
+  {
+   "name": "fresh-context review",
+   "type": "Method",
+   "quote": "The durable response is deliberate supervision patterns: declarative success criteria, fresh-context review, automated verification, TDD, pairing, explaining-to-AI, and alternating manual work to maintain muscle memory."
+  },
+  {
+   "name": "TDD",
+   "type": "Method",
+   "quote": "The durable response is deliberate supervision patterns: declarative success criteria, fresh-context review, automated verification, TDD, pairing, explaining-to-AI, and alternating manual work to maintain muscle memory."
+  },
+  {
+   "name": "counter-patterns",
+   "type": "Concept",
+   "quote": "Skill atrophy needs deliberate counter-patterns."
+  },
+  {
+   "name": "skill atrophy",
+   "type": "Concept",
+   "quote": "Skill atrophy needs deliberate counter-patterns."
+  },
+  {
+   "name": "70%-completion tool",
+   "type": "Concept",
+   "quote": "agentic coding has shifted from a 70%-completion tool to an 80%-plus one"
+  }
+ ],
+ "relations": [
+  {
+   "source": "agentic coding",
+   "relation": "improves_on",
+   "target": "70%-completion tool",
+   "quote": "agentic coding has shifted from a 70%-completion tool to an 80%-plus one",
+   "verifier": "supported",
+   "verifier_reason": "Quote says agentic coding shifted from a 70%-completion tool to an 80%-plus one."
+  },
+  {
+   "source": "declarative success criteria",
+   "relation": "part_of",
+   "target": "supervision patterns",
+   "quote": "The durable response is deliberate supervision patterns: declarative success criteria, fresh-context review, automated verification, TDD, pairing, explaining-to-AI, and alternating manual work to maintain muscle memory.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists declarative success criteria among deliberate supervision patterns."
+  },
+  {
+   "source": "automated verification",
+   "relation": "part_of",
+   "target": "supervision patterns",
+   "quote": "The durable response is deliberate supervision patterns: declarative success criteria, fresh-context review, automated verification, TDD, pairing, explaining-to-AI, and alternating manual work to maintain muscle memory.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists automated verification among deliberate supervision patterns."
+  },
+  {
+   "source": "fresh-context review",
+   "relation": "part_of",
+   "target": "supervision patterns",
+   "quote": "The durable response is deliberate supervision patterns: declarative success criteria, fresh-context review, automated verification, TDD, pairing, explaining-to-AI, and alternating manual work to maintain muscle memory.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists fresh-context review among deliberate supervision patterns."
+  },
+  {
+   "source": "TDD",
+   "relation": "part_of",
+   "target": "supervision patterns",
+   "quote": "The durable response is deliberate supervision patterns: declarative success criteria, fresh-context review, automated verification, TDD, pairing, explaining-to-AI, and alternating manual work to maintain muscle memory.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists TDD among deliberate supervision patterns."
+  },
+  {
+   "source": "TDD",
+   "relation": "part_of",
+   "target": "counter-patterns",
+   "quote": "counter-patterns are TDD (write tests or think through cases first), pairing with seniors, asking the AI to justify its approach, and alternating some manual implementation to maintain muscle memory.",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines counter-patterns as including TDD."
+  },
+  {
+   "source": "skill atrophy",
+   "relation": "depends_on",
+   "target": "counter-patterns",
+   "quote": "Skill atrophy needs deliberate counter-patterns.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says skill atrophy needs deliberate counter-patterns."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "verification bottleneck",
+   "relation": "improves_on",
+   "target": "code generation",
+   "quote": "The verification bottleneck overtook code generation.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says verification bottleneck overtook code generation, not that it improves on it."
+  }
+ ]
+}

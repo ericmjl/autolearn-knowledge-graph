@@ -1,0 +1,30 @@
+{
+ "note": "test-scopes-mirror-eval-layers",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 910,
+ "completion_tokens": 478,
+ "reasoning_tokens": 380,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.4,
+ "completion_tokens_all": 478,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "agent loop",
+   "relation": "uses",
+   "target": "unit-scope check",
+   "verdict": "supported",
+   "reason": "Quote places a unit-scope check inside the agent loop, asserting the loop uses it."
+  },
+  {
+   "id": 1,
+   "source": "Test scopes",
+   "relation": "part_of",
+   "target": "eval layer",
+   "verdict": "supported",
+   "reason": "Quote says each test scope is assigned to an eval layer, indicating membership in the eval layer."
+  }
+ ]
+}

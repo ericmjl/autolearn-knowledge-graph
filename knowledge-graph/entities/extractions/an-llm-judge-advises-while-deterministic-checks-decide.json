@@ -1,0 +1,124 @@
+{
+ "note": "an-llm-judge-advises-while-deterministic-checks-decide",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "07cec7bf6d45de84",
+ "extracted_at": "2026-12-04T11:20:11-05:00",
+ "prompt_tokens": 1528,
+ "completion_tokens": 4433,
+ "reasoning_tokens": 3546,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 265.3,
+ "completion_tokens_all": 16433,
+ "entities": [
+  {
+   "name": "LLM judge",
+   "type": "Concept",
+   "quote": "An LLM judge advises while deterministic checks decide."
+  },
+  {
+   "name": "deterministic checks",
+   "type": "Concept",
+   "quote": "An LLM judge advises while deterministic checks decide."
+  },
+  {
+   "name": "PROCTOR field report",
+   "type": "Paper",
+   "quote": "The PROCTOR field report shows that in a closed optimization loop the judge sits in the position of final authority"
+  },
+  {
+   "name": "canary cases",
+   "type": "Concept",
+   "quote": "Canary cases are engineered so a perfect score is itself evidence of cheating."
+  },
+  {
+   "name": "frozen holdouts",
+   "type": "Concept",
+   "quote": "frozen holdouts and leak prohibition only hold when the holdout is also metered as a finite supply"
+  },
+  {
+   "name": "stateful orchestrator",
+   "type": "Concept",
+   "quote": "A stateful orchestrator holds every tool and applies an approved patch"
+  },
+  {
+   "name": "stateless subagents",
+   "type": "Concept",
+   "quote": "stateless subagents diagnose failures and draft mutations but cannot apply them"
+  },
+  {
+   "name": "forcing the rationale to precede the score",
+   "type": "Method",
+   "quote": "forcing the rationale to precede the score measurably improved exact-match agreement and cut mean absolute error across the benchmark"
+  },
+  {
+   "name": "rubric rewording",
+   "type": "Method",
+   "quote": "no rubric rewording helped across months of attempts, while forcing the rationale to precede the score"
+  },
+  {
+   "name": "exact-match agreement",
+   "type": "Metric",
+   "quote": "forcing the rationale to precede the score measurably improved exact-match agreement and cut mean absolute error across the benchmark"
+  },
+  {
+   "name": "mean absolute error",
+   "type": "Metric",
+   "quote": "forcing the rationale to precede the score measurably improved exact-match agreement and cut mean absolute error across the benchmark"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM judge",
+   "relation": "contrasts_with",
+   "target": "deterministic checks",
+   "quote": "An LLM judge advises while deterministic checks decide.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets LLM judge and deterministic checks against each other."
+  },
+  {
+   "source": "forcing the rationale to precede the score",
+   "relation": "improves_on",
+   "target": "rubric rewording",
+   "quote": "no rubric rewording helped across months of attempts, while forcing the rationale to precede the score",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts ineffective rubric rewording with effective rationale-first forcing."
+  },
+  {
+   "source": "forcing the rationale to precede the score",
+   "relation": "measured_by",
+   "target": "exact-match agreement",
+   "quote": "forcing the rationale to precede the score measurably improved exact-match agreement and cut mean absolute error across the benchmark",
+   "verifier": "supported",
+   "verifier_reason": "Quote says rationale-first forcing measurably improved exact-match agreement."
+  },
+  {
+   "source": "forcing the rationale to precede the score",
+   "relation": "measured_by",
+   "target": "mean absolute error",
+   "quote": "forcing the rationale to precede the score measurably improved exact-match agreement and cut mean absolute error across the benchmark",
+   "verifier": "supported",
+   "verifier_reason": "Quote says rationale-first forcing cut mean absolute error."
+  },
+  {
+   "source": "stateful orchestrator",
+   "relation": "contrasts_with",
+   "target": "stateless subagents",
+   "quote": "A stateful orchestrator holds every tool and applies an approved patch; stateless subagents diagnose failures and draft mutations but cannot apply them",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts stateful orchestrator with stateless subagents."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [],
+ "note_sha_before_style_rewrite": "12ed4cc680dc3bca"
+}

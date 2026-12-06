@@ -1,0 +1,139 @@
+{
+ "note": "notes-on-ai-evaluation-drift",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f03611e59c4ab2eb",
+ "extracted_at": "2026-12-06T06:06:07-05:00",
+ "prompt_tokens": 1422,
+ "completion_tokens": 3306,
+ "reasoning_tokens": 2359,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 63.3,
+ "completion_tokens_all": 3306,
+ "entities": [
+  {
+   "name": "product drift",
+   "type": "Concept",
+   "quote": "how to tell product drift apart from measurement drift in production evals"
+  },
+  {
+   "name": "measurement drift",
+   "type": "Concept",
+   "quote": "how to tell product drift apart from measurement drift in production evals"
+  },
+  {
+   "name": "judge drift",
+   "type": "Concept",
+   "quote": "Judge drift imitates product drift and needs paired replay."
+  },
+  {
+   "name": "paired replay",
+   "type": "Method",
+   "quote": "Judge drift imitates product drift and needs paired replay."
+  },
+  {
+   "name": "paired comparisons",
+   "type": "Method",
+   "quote": "Paired comparisons isolate which side moved. A frozen judge isolates application behavior"
+  },
+  {
+   "name": "frozen judge",
+   "type": "Method",
+   "quote": "Paired comparisons isolate which side moved. A frozen judge isolates application behavior"
+  },
+  {
+   "name": "stratified risk-weighted sampling",
+   "type": "Method",
+   "quote": "Random samples can leave a rare, high-impact slice with too few cases; stratified, risk-weighted sampling spends evidence where decisions are made"
+  },
+  {
+   "name": "Random samples",
+   "type": "Method",
+   "quote": "Random samples can leave a rare, high-impact slice with too few cases; stratified, risk-weighted sampling spends evidence where decisions are made"
+  },
+  {
+   "name": "regression-set refreshes",
+   "type": "Method",
+   "quote": "bounded release actions with slice-aware sampling, exposure caps, and regression-set refreshes that preserve a hidden holdout"
+  },
+  {
+   "name": "bounded release actions",
+   "type": "Concept",
+   "quote": "bounded release actions with slice-aware sampling, exposure caps, and regression-set refreshes that preserve a hidden holdout"
+  },
+  {
+   "name": "continuous evaluation",
+   "type": "Concept",
+   "quote": "Continuous evaluation is a join across five versioned stores."
+  },
+  {
+   "name": "five versioned stores",
+   "type": "Concept",
+   "quote": "Continuous evaluation is a join across five versioned stores."
+  }
+ ],
+ "relations": [
+  {
+   "source": "product drift",
+   "relation": "contrasts_with",
+   "target": "measurement drift",
+   "quote": "how to tell product drift apart from measurement drift in production evals",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts product drift with measurement drift."
+  },
+  {
+   "source": "judge drift",
+   "relation": "depends_on",
+   "target": "paired replay",
+   "quote": "Judge drift imitates product drift and needs paired replay.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says judge drift needs paired replay."
+  },
+  {
+   "source": "stratified risk-weighted sampling",
+   "relation": "improves_on",
+   "target": "Random samples",
+   "quote": "Random samples can leave a rare, high-impact slice with too few cases; stratified, risk-weighted sampling spends evidence where decisions are made",
+   "verifier": "supported",
+   "verifier_reason": "Stratified sampling is contrasted favorably against random samples."
+  },
+  {
+   "source": "regression-set refreshes",
+   "relation": "part_of",
+   "target": "bounded release actions",
+   "quote": "bounded release actions with slice-aware sampling, exposure caps, and regression-set refreshes that preserve a hidden holdout",
+   "verifier": "supported",
+   "verifier_reason": "Regression-set refreshes listed as a component of bounded release actions."
+  },
+  {
+   "source": "continuous evaluation",
+   "relation": "uses",
+   "target": "five versioned stores",
+   "quote": "Continuous evaluation is a join across five versioned stores.",
+   "verifier": "supported",
+   "verifier_reason": "Continuous evaluation is defined as a join across five versioned stores.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "paired comparisons",
+   "relation": "uses",
+   "target": "frozen judge",
+   "quote": "Paired comparisons isolate which side moved. A frozen judge isolates application behavior",
+   "verifier": "co_mention",
+   "verifier_reason": "Paired comparisons and frozen judge are separate isolations, not a use relation."
+  }
+ ]
+}

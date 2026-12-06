@@ -1,0 +1,81 @@
+{
+ "note": "notes-on-writing-effective-tools-for-ai-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a027c9e7573a6616",
+ "extracted_at": "2026-12-05T15:25:51-05:00",
+ "prompt_tokens": 1701,
+ "completion_tokens": 3035,
+ "reasoning_tokens": 2361,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 240.2,
+ "completion_tokens_all": 15035,
+ "entities": [
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic describes how to build, evaluate, and improve tools for LLM agents."
+  },
+  {
+   "name": "Claude Sonnet 3.5",
+   "type": "Tool",
+   "quote": "small refinements led Claude Sonnet 3.5 to SOTA on SWE-bench Verified"
+  },
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "small refinements led Claude Sonnet 3.5 to SOTA on SWE-bench Verified"
+  },
+  {
+   "name": "held-out test sets",
+   "type": "Concept",
+   "quote": "The team relied on held-out test sets, which revealed additional performance improvements even beyond expert tool implementations"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "Beyond accuracy, collect total runtime of individual tool calls and tasks, total number of tool calls, total token consumption, and tool errors"
+  },
+  {
+   "name": "total token consumption",
+   "type": "Metric",
+   "quote": "Beyond accuracy, collect total runtime of individual tool calls and tasks, total number of tool calls, total token consumption, and tool errors"
+  },
+  {
+   "name": "tool errors",
+   "type": "Metric",
+   "quote": "Beyond accuracy, collect total runtime of individual tool calls and tasks, total number of tool calls, total token consumption, and tool errors"
+  },
+  {
+   "name": "tool descriptions",
+   "type": "Concept",
+   "quote": "Tool descriptions are loaded into the agent's context and steer behavior"
+  },
+  {
+   "name": "schedule_event",
+   "type": "Tool",
+   "quote": "better to build schedule_event, search_logs, and get_customer_context instead of list_users/list_events/create_event"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Claude Sonnet 3.5",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "quote": "small refinements led Claude Sonnet 3.5 to SOTA on SWE-bench Verified",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Claude Sonnet 3.5 reached SOTA on SWE-bench Verified, i.e., was measured there."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 1
+ },
+ "rejected_by_verifier": []
+}

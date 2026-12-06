@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-scaling-test-time-compute-for-llm-agents",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1383,
+ "completion_tokens": 1112,
+ "reasoning_tokens": 732,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.7,
+ "completion_tokens_all": 1112,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "ATTS",
+   "relation": "uses",
+   "target": "GPT-4.1",
+   "verdict": "supported",
+   "reason": "Quote says running GPT-4.1 as part of ATTS."
+  },
+  {
+   "id": 1,
+   "source": "ATTS",
+   "relation": "uses",
+   "target": "SmoLAgents",
+   "verdict": "supported",
+   "reason": "Quote says GPT-4.1 is run on SmoLAgents."
+  },
+  {
+   "id": 2,
+   "source": "ATTS",
+   "relation": "evaluated_on",
+   "target": "GAIA",
+   "verdict": "supported",
+   "reason": "Quote places ATTS over the GAIA validation set."
+  },
+  {
+   "id": 3,
+   "source": "BoN",
+   "relation": "evaluated_on",
+   "target": "GAIA",
+   "verdict": "supported",
+   "reason": "Quote reports BoN score on GAIA."
+  },
+  {
+   "id": 4,
+   "source": "BoN-wise",
+   "relation": "evaluated_on",
+   "target": "GAIA",
+   "verdict": "supported",
+   "reason": "Quote reports BoN-wise score on GAIA."
+  },
+  {
+   "id": 5,
+   "source": "BoN-wise",
+   "relation": "improves_on",
+   "target": "BoN",
+   "verdict": "supported",
+   "reason": "BoN-wise 38.46 is above BoN 30.77."
+  },
+  {
+   "id": 6,
+   "source": "Beam-Search",
+   "relation": "depends_on",
+   "target": "verify-model signal accuracy",
+   "verdict": "supported",
+   "reason": "Quote says Beam-Search depends on verify-model signal accuracy."
+  },
+  {
+   "id": 7,
+   "source": "DVTS",
+   "relation": "depends_on",
+   "target": "verify-model signal accuracy",
+   "verdict": "supported",
+   "reason": "Quote says DVTS depends on verify-model signal accuracy."
+  },
+  {
+   "id": 8,
+   "source": "list-wise verification",
+   "relation": "improves_on",
+   "target": "scoring",
+   "verdict": "supported",
+   "reason": "List-wise verification beats scoring by 3 points."
+  },
+  {
+   "id": 9,
+   "source": "GPT-4.1",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "verdict": "supported",
+   "reason": "Quote reports Pass@1 for GPT-4.1 alone."
+  }
+ ]
+}

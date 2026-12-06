@@ -1,0 +1,46 @@
+{
+ "note": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 949,
+ "completion_tokens": 755,
+ "reasoning_tokens": 570,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.0,
+ "completion_tokens_all": 755,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "harness evolution",
+   "relation": "uses",
+   "target": "Stratified search",
+   "verdict": "supported",
+   "reason": "Quote presents stratified search as part of what keeps harness evolution honest."
+  },
+  {
+   "id": 1,
+   "source": "harness evolution",
+   "relation": "depends_on",
+   "target": "proposer-hidden selection tasks",
+   "verdict": "co_mention",
+   "reason": "Proposer-hidden selection tasks are mentioned as keeping harness evolution honest, not as a dependency."
+  },
+  {
+   "id": 2,
+   "source": "StarHarness",
+   "relation": "uses",
+   "target": "verifier",
+   "verdict": "co_mention",
+   "reason": "StarHarness gives concrete shape to an outside-loop verifier; no active use is asserted."
+  },
+  {
+   "id": 3,
+   "source": "Meta-Harness",
+   "relation": "evaluated_on",
+   "target": "TerminalBench-2",
+   "verdict": "supported",
+   "reason": "Meta-Harness searches and reports TerminalBench-2 on the same 89 tasks."
+  }
+ ]
+}

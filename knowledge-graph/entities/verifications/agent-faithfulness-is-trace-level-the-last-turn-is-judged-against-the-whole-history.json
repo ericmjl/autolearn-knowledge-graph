@@ -1,0 +1,38 @@
+{
+ "note": "agent-faithfulness-is-trace-level-the-last-turn-is-judged-against-the-whole-history",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 990,
+ "completion_tokens": 611,
+ "reasoning_tokens": 481,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.2,
+ "completion_tokens_all": 611,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Agent faithfulness",
+   "relation": "contrasts_with",
+   "target": "single-shot QA check",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts trace-level agent faithfulness with single-shot QA anchoring."
+  },
+  {
+   "id": 1,
+   "source": "Strands Agents FaithfulnessEvaluator",
+   "relation": "measured_by",
+   "target": "five-level scale",
+   "verdict": "supported",
+   "reason": "Quote says the evaluator scores on a five-level scale."
+  },
+  {
+   "id": 2,
+   "source": "fabricated claim",
+   "relation": "contrasts_with",
+   "target": "multi-turn drift",
+   "verdict": "supported",
+   "reason": "Quote presents fabricated claim and multi-turn drift as three different bugs."
+  }
+ ]
+}

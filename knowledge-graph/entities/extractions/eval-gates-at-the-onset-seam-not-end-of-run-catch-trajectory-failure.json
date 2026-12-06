@@ -1,0 +1,120 @@
+{
+ "note": "eval-gates-at-the-onset-seam-not-end-of-run-catch-trajectory-failure",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2bd0cc28861731aa",
+ "extracted_at": "2026-12-04T13:16:16-05:00",
+ "prompt_tokens": 1390,
+ "completion_tokens": 5158,
+ "reasoning_tokens": 4329,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 116.7,
+ "completion_tokens_all": 5158,
+ "entities": [
+  {
+   "name": "Eval gates",
+   "type": "Concept",
+   "quote": "Eval gates belong at the onset seam where a trajectory first drifts, not at end of run."
+  },
+  {
+   "name": "end of run",
+   "type": "Concept",
+   "quote": "Eval gates belong at the onset seam where a trajectory first drifts, not at end of run."
+  },
+  {
+   "name": "gates",
+   "type": "Concept",
+   "quote": "gates keyed to the onset beat an always-on final check"
+  },
+  {
+   "name": "always-on final check",
+   "type": "Concept",
+   "quote": "gates keyed to the onset beat an always-on final check"
+  },
+  {
+   "name": "Independent checks",
+   "type": "Method",
+   "quote": "Independent checks (tests, linters, policy scanners) at the seam, never the model's status report"
+  },
+  {
+   "name": "model's status report",
+   "type": "Concept",
+   "quote": "Independent checks (tests, linters, policy scanners) at the seam, never the model's status report"
+  },
+  {
+   "name": "CI eval gates",
+   "type": "Method",
+   "quote": "Wire CI eval gates at the onset seam"
+  },
+  {
+   "name": "constraint-violation share",
+   "type": "Metric",
+   "quote": "measure the constraint-violation share like a metric"
+  },
+  {
+   "name": "DevSecOps teams",
+   "type": "Organization",
+   "quote": "85% of DevSecOps teams say the hard part is reviewing and validating what the machine wrote"
+  },
+  {
+   "name": "annotated trajectories",
+   "type": "Dataset",
+   "quote": "across 1,794 annotated trajectories and 7 frontier models"
+  },
+  {
+   "name": "interaction-level misalignment",
+   "type": "Concept",
+   "quote": "benchmarks miss interaction-level misalignment"
+  },
+  {
+   "name": "trajectory failure",
+   "type": "Concept",
+   "quote": "Eval gates at the onset seam, not end of run, catch trajectory failure"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Eval gates",
+   "relation": "contrasts_with",
+   "target": "end of run",
+   "quote": "Eval gates belong at the onset seam where a trajectory first drifts, not at end of run.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets eval gates at onset seam, explicitly not at end of run."
+  },
+  {
+   "source": "gates",
+   "relation": "improves_on",
+   "target": "always-on final check",
+   "quote": "gates keyed to the onset beat an always-on final check",
+   "verifier": "supported",
+   "verifier_reason": "Quote says onset-keyed gates beat an always-on final check."
+  },
+  {
+   "source": "Independent checks",
+   "relation": "contrasts_with",
+   "target": "model's status report",
+   "quote": "Independent checks (tests, linters, policy scanners) at the seam, never the model's status report",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts independent checks at the seam with the model's status report."
+  },
+  {
+   "source": "CI eval gates",
+   "relation": "measured_by",
+   "target": "constraint-violation share",
+   "quote": "Wire CI eval gates at the onset seam, measure the constraint-violation share like a metric",
+   "verifier": "supported",
+   "verifier_reason": "Quote says to measure the constraint-violation share like a metric."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

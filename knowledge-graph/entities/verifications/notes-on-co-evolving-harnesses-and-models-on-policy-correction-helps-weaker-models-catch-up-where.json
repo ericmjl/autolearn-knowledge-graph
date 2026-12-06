@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1056,
+ "completion_tokens": 1693,
+ "reasoning_tokens": 1508,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 46.9,
+ "completion_tokens_all": 1693,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "on-policy expert correction",
+   "relation": "uses",
+   "target": "MLE agent",
+   "verdict": "supported",
+   "reason": "Quote describes on-policy expert correction using a self-directed MLE agent."
+  },
+  {
+   "id": 1,
+   "source": "LoRA-SFT",
+   "relation": "measured_by",
+   "target": "mean test success",
+   "verdict": "co_mention",
+   "reason": "Mean test success is Qwen's metric; LoRA-SFT is an intervention affecting it."
+  },
+  {
+   "id": 2,
+   "source": "Qwen",
+   "relation": "measured_by",
+   "target": "mean test success",
+   "verdict": "supported",
+   "reason": "Quote reports Qwen's mean test success across seven enterprise tasks."
+  },
+  {
+   "id": 3,
+   "source": "Gemma-4-26b-a4b-it",
+   "relation": "evaluated_on",
+   "target": "Webarena",
+   "verdict": "supported",
+   "reason": "Quote states Gemma-4-26b-a4b-it improves on the evolved Webarena harness."
+  }
+ ]
+}

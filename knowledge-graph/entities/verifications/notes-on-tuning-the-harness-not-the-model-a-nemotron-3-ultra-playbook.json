@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1057,
+ "completion_tokens": 708,
+ "reasoning_tokens": 534,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.0,
+ "completion_tokens_all": 708,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LangChain",
+   "relation": "uses",
+   "target": "Nemotron 3 Ultra",
+   "verdict": "supported",
+   "reason": "Quote says LangChain tuned the harness around Nemotron 3 Ultra."
+  },
+  {
+   "id": 1,
+   "source": "Nemotron 3 Ultra",
+   "relation": "contrasts_with",
+   "target": "Opus 4.8",
+   "verdict": "supported",
+   "reason": "Quote compares Nemotron 3 Ultra performance against Opus 4.8."
+  },
+  {
+   "id": 2,
+   "source": "gpt-5.2-codex",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.0",
+   "verdict": "supported",
+   "reason": "Quote reports gpt-5.2-codex scores on Terminal-Bench 2.0."
+  },
+  {
+   "id": 3,
+   "source": "post-training",
+   "relation": "contrasts_with",
+   "target": "scaffolding",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts post-training with scaffolding."
+  }
+ ]
+}

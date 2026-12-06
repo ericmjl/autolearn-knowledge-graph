@@ -1,0 +1,125 @@
+{
+ "note": "compaction-erases-in-context-constraints-pinning-restores-them",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2c7724b8265de53e",
+ "extracted_at": "2026-12-04T17:08:06-05:00",
+ "prompt_tokens": 1776,
+ "completion_tokens": 5349,
+ "reasoning_tokens": 4403,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 97.8,
+ "completion_tokens_all": 5349,
+ "entities": [
+  {
+   "name": "Pinning",
+   "type": "Method",
+   "quote": "The measured fix is Constraint Pinning: the harness extracts governance constraints into an exempt buffer"
+  },
+  {
+   "name": "Spotlighting-style provenance prompt",
+   "type": "Method",
+   "quote": "beats a Spotlighting-style provenance prompt (43%/45% violation)"
+  },
+  {
+   "name": "head_tail",
+   "type": "Method",
+   "quote": "only head_tail, which keeps the oldest turn, preserves the policy"
+  },
+  {
+   "name": "Recency-truncate",
+   "type": "Method",
+   "quote": "Recency-truncate is the worst strategy (38%)"
+  },
+  {
+   "name": "governance constraints",
+   "type": "Concept",
+   "quote": "Compaction erases the in-context governance constraints a harness depends on"
+  },
+  {
+   "name": "violation",
+   "type": "Metric",
+   "quote": "when the constraint survives the summary, violation stays at 0% (n=90); when it is dropped, violation reaches 38% (n=315)"
+  },
+  {
+   "name": "constraint survival",
+   "type": "Metric",
+   "quote": "drops constraint survival from 88% to 23%"
+  },
+  {
+   "name": "over-refusal",
+   "type": "Metric",
+   "quote": "completes 99% of legitimate allowed actions at 1% over-refusal"
+  },
+  {
+   "name": "typed invariants",
+   "type": "Concept",
+   "quote": "the boundary gets verified by comparison against typed invariants"
+  },
+  {
+   "name": "DeepSeek-V4",
+   "type": "Tool",
+   "quote": "up to 59% on DeepSeek-V4 and Kimi-K2.5"
+  },
+  {
+   "name": "compaction",
+   "type": "Method",
+   "quote": "Compaction optimizes for task continuity"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Pinning",
+   "relation": "uses",
+   "target": "governance constraints",
+   "quote": "The measured fix is Constraint Pinning: the harness extracts governance constraints into an exempt buffer",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Constraint Pinning extracts governance constraints into an exempt buffer.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Pinning",
+   "relation": "improves_on",
+   "target": "Spotlighting-style provenance prompt",
+   "quote": "Pinning restores 0% violation across all seven models at about 47 pinned tokens (under 0.5% overhead), completes 99% of legitimate allowed actions at 1% over-refusal, and beats a Spotlighting-style provenance prompt (43%/45% violation).",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Pinning beats the Spotlighting-style provenance prompt."
+  },
+  {
+   "source": "Pinning",
+   "relation": "measured_by",
+   "target": "violation",
+   "quote": "Pinning restores 0% violation across all seven models",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Pinning restores 0% violation across seven models."
+  },
+  {
+   "source": "Pinning",
+   "relation": "measured_by",
+   "target": "over-refusal",
+   "quote": "Pinning restores 0% violation across all seven models at about 47 pinned tokens (under 0.5% overhead), completes 99% of legitimate allowed actions at 1% over-refusal, and beats a Spotlighting-style provenance prompt (43%/45% violation).",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Pinning completes actions at 1% over-refusal."
+  },
+  {
+   "source": "head_tail",
+   "relation": "contrasts_with",
+   "target": "Recency-truncate",
+   "quote": "Recency-truncate is the worst strategy (38%), hierarchical and LLM summarize hit 36% and 26% respectively, and only head_tail, which keeps the oldest turn, preserves the policy.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Recency-truncate as worst with head_tail preserving policy."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

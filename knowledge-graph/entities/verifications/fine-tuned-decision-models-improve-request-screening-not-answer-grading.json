@@ -1,0 +1,110 @@
+{
+ "note": "fine-tuned-decision-models-improve-request-screening-not-answer-grading",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1496,
+ "completion_tokens": 1858,
+ "reasoning_tokens": 1362,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 45.8,
+ "completion_tokens_all": 1858,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Braintrust",
+   "relation": "uses",
+   "target": "Aegis",
+   "verdict": "supported",
+   "reason": "Braintrust fine-tuned on Aegis examples, using Aegis as training data."
+  },
+  {
+   "id": 1,
+   "source": "Braintrust",
+   "relation": "uses",
+   "target": "Qwen3.5-4B",
+   "verdict": "supported",
+   "reason": "Braintrust fine-tuned Qwen3.5-4B, actively employing the model."
+  },
+  {
+   "id": 2,
+   "source": "Qwen3.5-4B",
+   "relation": "evaluated_on",
+   "target": "WildGuardTest",
+   "verdict": "supported",
+   "reason": "WildGuardTest request-harm F2 is reported for the fine-tuned Qwen3.5-4B."
+  },
+  {
+   "id": 3,
+   "source": "Qwen3.5-4B",
+   "relation": "measured_by",
+   "target": "F2",
+   "verdict": "supported",
+   "reason": "Request-harm F2 is explicitly reported as the metric."
+  },
+  {
+   "id": 4,
+   "source": "request screening",
+   "relation": "contrasts_with",
+   "target": "answer grading",
+   "verdict": "supported",
+   "reason": "Request screening and answer grading are set against each other."
+  },
+  {
+   "id": 5,
+   "source": "answer grading",
+   "relation": "measured_by",
+   "target": "F2",
+   "verdict": "co_mention",
+   "reason": "F2 is explicit for request screening; answer grading is only implied."
+  },
+  {
+   "id": 6,
+   "source": "Jev",
+   "relation": "measured_by",
+   "target": "F2",
+   "verdict": "supported",
+   "reason": "Jev is explicitly reported at 82.5% answer-harm F2."
+  },
+  {
+   "id": 7,
+   "source": "GPT-6 Luna",
+   "relation": "measured_by",
+   "target": "F2",
+   "verdict": "supported",
+   "reason": "GPT-6 Luna is scored 78.1% in the same F2 table context."
+  },
+  {
+   "id": 8,
+   "source": "Jev",
+   "relation": "contrasts_with",
+   "target": "GPT-6 Luna",
+   "verdict": "supported",
+   "reason": "Jev and GPT-6 Luna are contrasted with while."
+  },
+  {
+   "id": 9,
+   "source": "WildGuardTest",
+   "relation": "contrasts_with",
+   "target": "XSTest",
+   "verdict": "co_mention",
+   "reason": "Both benchmarks appear, but the contrast is between tradeoffs, not benchmarks."
+  },
+  {
+   "id": 10,
+   "source": "WildGuardTest",
+   "relation": "measured_by",
+   "target": "F2",
+   "verdict": "supported",
+   "reason": "WildGuardTest request-harm F2 is explicitly reported."
+  },
+  {
+   "id": 11,
+   "source": "XSTest",
+   "relation": "measured_by",
+   "target": "F2",
+   "verdict": "supported",
+   "reason": "XSTest request F2 is explicitly reported."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "note": "costly-per-call-judges-should-escalate-only-miscalibrated-cases",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1297,
+ "completion_tokens": 1075,
+ "reasoning_tokens": 785,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.6,
+ "completion_tokens_all": 1075,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "cascade",
+   "relation": "uses",
+   "target": "escalation band",
+   "verdict": "supported",
+   "reason": "Cascade forwards items inside the escalation band to a frontier judge; it uses the band."
+  },
+  {
+   "id": 1,
+   "source": "Trust or Escalate",
+   "relation": "evaluated_on",
+   "target": "Chatbot Arena",
+   "verdict": "supported",
+   "reason": "Paper is described as operating in a Chatbot Arena subset."
+  },
+  {
+   "id": 2,
+   "source": "Trust or Escalate",
+   "relation": "measured_by",
+   "target": "human agreement",
+   "verdict": "supported",
+   "reason": "Paper provides statistical guarantees of human agreement."
+  },
+  {
+   "id": 3,
+   "source": "GPT-4",
+   "relation": "measured_by",
+   "target": "human agreement",
+   "verdict": "supported",
+   "reason": "GPT-4 almost never reached 80% agreement in the subset."
+  },
+  {
+   "id": 4,
+   "source": "Claude Opus 5.5",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Sending band cases to Claude Opus 5.5 reached 98.8% accuracy."
+  },
+  {
+   "id": 5,
+   "source": "Jev",
+   "relation": "contrasts_with",
+   "target": "Luna",
+   "verdict": "supported",
+   "reason": "Jev and Luna are directly compared on error confidence patterns."
+  },
+  {
+   "id": 6,
+   "source": "Red Hat",
+   "relation": "contrasts_with",
+   "target": "cascade",
+   "verdict": "supported",
+   "reason": "Red Hat's single-judge result is set against the cascade gain."
+  }
+ ]
+}

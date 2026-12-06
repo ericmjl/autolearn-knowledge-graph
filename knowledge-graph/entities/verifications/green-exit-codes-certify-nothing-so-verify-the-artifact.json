@@ -1,0 +1,54 @@
+{
+ "note": "green-exit-codes-certify-nothing-so-verify-the-artifact",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1056,
+ "completion_tokens": 882,
+ "reasoning_tokens": 684,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.6,
+ "completion_tokens_all": 882,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "green exit code",
+   "relation": "contrasts_with",
+   "target": "work product",
+   "verdict": "supported",
+   "reason": "Quote sets green exit code against work product as claim vs measurement."
+  },
+  {
+   "id": 1,
+   "source": "outcome-side checks",
+   "relation": "uses",
+   "target": "artifact",
+   "verdict": "supported",
+   "reason": "Outcome-side checks are described as checks on artifacts."
+  },
+  {
+   "id": 2,
+   "source": "test-driven loop",
+   "relation": "contrasts_with",
+   "target": "outcome-side checks",
+   "verdict": "supported",
+   "reason": "Test-driven loop and outcome-side checks are set against each other."
+  },
+  {
+   "id": 3,
+   "source": "silent failure",
+   "relation": "contrasts_with",
+   "target": "artifact",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts silent failure with a passing artifact check, not artifact itself."
+  },
+  {
+   "id": 4,
+   "source": "write-code/run-tests/fix loop",
+   "relation": "proposed_by",
+   "target": "Osmani",
+   "verdict": "supported",
+   "reason": "Quote attributes the tight loop to Osmani."
+  }
+ ]
+}

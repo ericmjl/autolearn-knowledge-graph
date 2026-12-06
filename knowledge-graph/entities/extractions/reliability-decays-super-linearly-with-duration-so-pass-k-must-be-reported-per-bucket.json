@@ -1,0 +1,107 @@
+{
+ "note": "reliability-decays-super-linearly-with-duration-so-pass-k-must-be-reported-per-bucket",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8f2710aed522ebc0",
+ "extracted_at": "2026-12-05T19:44:42-05:00",
+ "prompt_tokens": 1414,
+ "completion_tokens": 4761,
+ "reasoning_tokens": 4075,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 83.5,
+ "completion_tokens_all": 4761,
+ "entities": [
+  {
+   "name": "Reliability",
+   "type": "Metric",
+   "quote": "Reliability must be measured along the duration axis, with pass^k reported per bucket and per domain"
+  },
+  {
+   "name": "pass^k",
+   "type": "Metric",
+   "quote": "pass^k must be reported as a decay profile per duration bucket"
+  },
+  {
+   "name": "positive inter-step error correlation",
+   "type": "Concept",
+   "quote": "The mechanism is positive inter-step error correlation"
+  },
+  {
+   "name": "i.i.d.-step baseline",
+   "type": "Concept",
+   "quote": "long tasks accumulate failure at a rate faster than the geometric i.i.d.-step baseline"
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "aggregate pass@1 falls from 76.3% at short horizon to 52.1% at very-long"
+  },
+  {
+   "name": "GDS",
+   "type": "Metric",
+   "quote": "SE collapses (GDS 0.90 to 0.44)"
+  },
+  {
+   "name": "VAF",
+   "type": "Metric",
+   "quote": "high VAF is a capability signature, not instability"
+  },
+  {
+   "name": "duration bucket",
+   "type": "Concept",
+   "quote": "pass^k must be reported as a decay profile per duration bucket"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Reliability",
+   "relation": "measured_by",
+   "target": "pass^k",
+   "quote": "Reliability must be measured along the duration axis, with pass^k reported per bucket and per domain",
+   "verifier": "supported",
+   "verifier_reason": "Quote says reliability is measured with pass^k reported per bucket/domain."
+  },
+  {
+   "source": "Reliability",
+   "relation": "depends_on",
+   "target": "positive inter-step error correlation",
+   "quote": "Reliability decays super-linearly with task duration, so pass^k must be reported as a decay profile per duration bucket, not a single headline number. The mechanism is positive inter-step error correlation",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies positive inter-step error correlation as the mechanism behind reliability decay."
+  },
+  {
+   "source": "positive inter-step error correlation",
+   "relation": "contrasts_with",
+   "target": "i.i.d.-step baseline",
+   "quote": "positive inter-step error correlation: once an agent makes an incorrect tool call, it tends to persist in that error rather than recover, so long tasks accumulate failure at a rate faster than the geometric i.i.d.-step baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts faster-than-geometric accumulation with the i.i.d.-step baseline."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "Reliability",
+   "from": "Concept",
+   "to": "Metric"
+  }
+ ],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "pass^k",
+   "relation": "depends_on",
+   "target": "duration bucket",
+   "quote": "pass^k must be reported as a decay profile per duration bucket",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says pass^k is reported per duration bucket, not that it depends on it."
+  }
+ ]
+}

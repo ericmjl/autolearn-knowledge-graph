@@ -1,0 +1,151 @@
+{
+ "note": "notes-on-improving-token-efficiency-in-github-agentic-workflows",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e4d50f6b9907b86d",
+ "extracted_at": "2026-12-05T04:44:15-05:00",
+ "prompt_tokens": 2167,
+ "completion_tokens": 4634,
+ "reasoning_tokens": 3633,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 90.4,
+ "completion_tokens_all": 4634,
+ "entities": [
+  {
+   "name": "Effective Tokens",
+   "type": "Concept",
+   "quote": "The Effective Tokens metric applies model multipliers (Haiku = 0.25x, Sonnet = 1.0x, Opus = 5.0x)"
+  },
+  {
+   "name": "raw token counts",
+   "type": "Concept",
+   "quote": "Raw token counts confound efficiency with workload and model choice."
+  },
+  {
+   "name": "gh CLI",
+   "type": "Tool",
+   "quote": "Replacing GitHub MCP data-fetching with gh CLI removes work from the reasoning loop."
+  },
+  {
+   "name": "GitHub MCP",
+   "type": "Tool",
+   "quote": "Replacing GitHub MCP data-fetching with gh CLI removes work from the reasoning loop."
+  },
+  {
+   "name": "GitHub Issues",
+   "type": "Tool",
+   "quote": "A Daily Token Optimizer cross-references tool manifests against actual tool calls and creates GitHub Issues describing concrete inefficiencies."
+  },
+  {
+   "name": "Daily Token Optimizer",
+   "type": "Method",
+   "quote": "A Daily Token Optimizer cross-references tool manifests against actual tool calls and creates GitHub Issues describing concrete inefficiencies."
+  },
+  {
+   "name": "Auto-Triage Optimization",
+   "type": "Concept",
+   "quote": "Auto-Triage Optimization saved roughly 7.8M ET in aggregate assuming the pre-optimization rate."
+  },
+  {
+   "name": "Claude Haiku",
+   "type": "Tool",
+   "quote": "Claude Haiku costs roughly 4x less per token than Sonnet"
+  },
+  {
+   "name": "Sonnet",
+   "type": "Tool",
+   "quote": "Claude Haiku costs roughly 4x less per token than Sonnet"
+  },
+  {
+   "name": "unused MCP tool registrations",
+   "type": "Concept",
+   "quote": "Unused MCP tool registrations are the most common inefficiency."
+  },
+  {
+   "name": "Daily Token Usage Auditor",
+   "type": "Method",
+   "quote": "A Daily Token Usage Auditor reads token usage artifacts, aggregates consumption by workflow, and posts structured reports"
+  },
+  {
+   "name": "token usage artifacts",
+   "type": "Concept",
+   "quote": "A Daily Token Usage Auditor reads token usage artifacts, aggregates consumption by workflow, and posts structured reports"
+  }
+ ],
+ "relations": [
+  {
+   "source": "gh CLI",
+   "relation": "improves_on",
+   "target": "GitHub MCP",
+   "quote": "Replacing GitHub MCP data-fetching with gh CLI removes work from the reasoning loop.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says gh CLI replaces GitHub MCP data-fetching, removing work."
+  },
+  {
+   "source": "Daily Token Optimizer",
+   "relation": "uses",
+   "target": "GitHub Issues",
+   "quote": "A Daily Token Optimizer cross-references tool manifests against actual tool calls and creates GitHub Issues describing concrete inefficiencies.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the optimizer creates GitHub Issues describing inefficiencies.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Claude Haiku",
+   "relation": "contrasts_with",
+   "target": "Sonnet",
+   "quote": "Claude Haiku costs roughly 4x less per token than Sonnet",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Haiku and Sonnet by comparing per-token cost."
+  },
+  {
+   "source": "Daily Token Usage Auditor",
+   "relation": "uses",
+   "target": "token usage artifacts",
+   "quote": "A Daily Token Usage Auditor reads token usage artifacts, aggregates consumption by workflow, and posts structured reports",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the auditor reads token usage artifacts.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Auto-Triage Optimization",
+    "relation": "measured_by",
+    "target": "Effective Tokens",
+    "quote": "Auto-Triage Optimization saved roughly 7.8M ET in aggregate assuming the pre-optimization rate."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Effective Tokens",
+    "relation": "contrasts_with",
+    "target": "raw token counts",
+    "quote": "Raw token counts confound efficiency with workload and model choice. The Effective Tokens metric applies model multipliers"
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "Effective Tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

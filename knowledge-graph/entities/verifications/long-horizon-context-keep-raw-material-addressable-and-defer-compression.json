@@ -1,0 +1,54 @@
+{
+ "note": "long-horizon-context-keep-raw-material-addressable-and-defer-compression",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1011,
+ "completion_tokens": 764,
+ "reasoning_tokens": 546,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.1,
+ "completion_tokens_all": 764,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Recursive Language Models",
+   "relation": "uses",
+   "target": "Python scripts",
+   "verdict": "supported",
+   "reason": "Quote says the model writes Python scripts to grep/count/extract."
+  },
+  {
+   "id": 1,
+   "source": "summaries",
+   "relation": "contrasts_with",
+   "target": "raw material",
+   "verdict": "supported",
+   "reason": "Summaries are useful but brittle when they replace the raw material."
+  },
+  {
+   "id": 2,
+   "source": "sub-agents",
+   "relation": "uses",
+   "target": "summaries",
+   "verdict": "supported",
+   "reason": "Sub-agents use 1,000-2,000-token summaries to keep working memory clean."
+  },
+  {
+   "id": 3,
+   "source": "Querying",
+   "relation": "uses",
+   "target": "grep",
+   "verdict": "supported",
+   "reason": "Querying is tied to grep; a zero-match grep result is itself information."
+  },
+  {
+   "id": 4,
+   "source": "just-in-time",
+   "relation": "uses",
+   "target": "metadata",
+   "verdict": "supported",
+   "reason": "Data is pulled just-in-time with metadata as the cue."
+  }
+ ]
+}

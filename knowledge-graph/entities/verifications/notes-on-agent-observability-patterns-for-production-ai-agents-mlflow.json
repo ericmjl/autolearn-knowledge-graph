@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1129,
+ "completion_tokens": 806,
+ "reasoning_tokens": 575,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.0,
+ "completion_tokens_all": 806,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "span tree",
+   "relation": "part_of",
+   "target": "seven patterns",
+   "verdict": "supported",
+   "reason": "Quote lists span tree as one of seven patterns."
+  },
+  {
+   "id": 1,
+   "source": "OpenTelemetry GenAI conventions",
+   "relation": "part_of",
+   "target": "seven patterns",
+   "verdict": "supported",
+   "reason": "Quote lists propagating OpenTelemetry GenAI conventions as a pattern."
+  },
+  {
+   "id": 2,
+   "source": "four telemetry streams",
+   "relation": "part_of",
+   "target": "seven patterns",
+   "verdict": "supported",
+   "reason": "Quote lists collecting four telemetry streams as a pattern."
+  },
+  {
+   "id": 3,
+   "source": "traces",
+   "relation": "part_of",
+   "target": "four telemetry streams",
+   "verdict": "supported",
+   "reason": "Quote lists traces among four telemetry streams."
+  },
+  {
+   "id": 4,
+   "source": "LLM-as-a-judge",
+   "relation": "uses",
+   "target": "traces",
+   "verdict": "supported",
+   "reason": "Quote says traces are sampled for LLM-as-a-judge scoring."
+  },
+  {
+   "id": 5,
+   "source": "behavior drift",
+   "relation": "measured_by",
+   "target": "p95",
+   "verdict": "co_mention",
+   "reason": "p95 latency is mentioned separately from behavior-drift alerts."
+  }
+ ]
+}

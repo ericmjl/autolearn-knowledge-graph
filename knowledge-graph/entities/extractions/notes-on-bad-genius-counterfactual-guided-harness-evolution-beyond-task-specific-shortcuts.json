@@ -1,0 +1,124 @@
+{
+ "note": "notes-on-bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "66c1f02ea82fb06e",
+ "extracted_at": "2026-12-04T21:15:06-05:00",
+ "prompt_tokens": 1600,
+ "completion_tokens": 4340,
+ "reasoning_tokens": 3275,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 83.5,
+ "completion_tokens_all": 4340,
+ "entities": [
+  {
+   "name": "CHASE",
+   "type": "Method",
+   "quote": "The CHASE paper shows that an optimized agent harness can look better on held-out tasks while still relying on formatting conventions shared with the rest of the benchmark."
+  },
+  {
+   "name": "HarnessEvolve",
+   "type": "Method",
+   "quote": "On Syn-Ledger, removing the known shortcuts yields 38.30% accuracy for CHASE and 18.27% for HarnessEvolve."
+  },
+  {
+   "name": "Syn-Ledger",
+   "type": "Dataset",
+   "quote": "On Syn-Ledger, removing the known shortcuts yields 38.30% accuracy for CHASE and 18.27% for HarnessEvolve."
+  },
+  {
+   "name": "SWE-Bench Pro V2",
+   "type": "Dataset",
+   "quote": "On the 21 certification tasks from SWE-Bench Pro V2 HARD-51, changing the issue formatting and tool-output field order reduces HarnessEvolve's gain over the initial harness from 8.57 to 3.81 percentage points, while the final CHASE harness retains 10.48 points of its 11.43-point gain under the same change."
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "removing the known shortcuts yields 38.30% accuracy for CHASE and 18.27% for HarnessEvolve."
+  },
+  {
+   "name": "gain",
+   "type": "Metric",
+   "quote": "while the final CHASE harness retains 10.48 points of its 11.43-point gain under the same change."
+  },
+  {
+   "name": "formatting conventions",
+   "type": "Concept",
+   "quote": "An optimized agent harness can improve on held-out tasks by relying on formatting conventions that those tasks share with the rest of the benchmark."
+  },
+  {
+   "name": "finite archive",
+   "type": "Concept",
+   "quote": "A finite archive can bound gain loss in the shortcut-free ideal."
+  }
+ ],
+ "relations": [
+  {
+   "source": "CHASE",
+   "relation": "evaluated_on",
+   "target": "Syn-Ledger",
+   "quote": "On Syn-Ledger, removing the known shortcuts yields 38.30% accuracy for CHASE and 18.27% for HarnessEvolve.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly places CHASE on Syn-Ledger and reports its accuracy."
+  },
+  {
+   "source": "CHASE",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Pro V2",
+   "quote": "On the 21 certification tasks from SWE-Bench Pro V2 HARD-51, changing the issue formatting and tool-output field order reduces HarnessEvolve's gain over the initial harness from 8.57 to 3.81 percentage points, while the final CHASE harness retains 10.48 points of its 11.43-point gain under the same change.",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties CHASE harness results to SWE-Bench Pro V2 HARD-51 tasks."
+  },
+  {
+   "source": "CHASE",
+   "relation": "improves_on",
+   "target": "HarnessEvolve",
+   "quote": "CHASE beats HarnessEvolve after shortcut removal.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states CHASE beats HarnessEvolve after shortcut removal."
+  },
+  {
+   "source": "CHASE",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "removing the known shortcuts yields 38.30% accuracy for CHASE and 18.27% for HarnessEvolve.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports CHASE accuracy (38.30%)."
+  },
+  {
+   "source": "HarnessEvolve",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "removing the known shortcuts yields 38.30% accuracy for CHASE and 18.27% for HarnessEvolve.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports HarnessEvolve accuracy (18.27%)."
+  },
+  {
+   "source": "CHASE",
+   "relation": "measured_by",
+   "target": "gain",
+   "quote": "while the final CHASE harness retains 10.48 points of its 11.43-point gain under the same change.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports CHASE gain points (10.48 of 11.43)."
+  },
+  {
+   "source": "HarnessEvolve",
+   "relation": "measured_by",
+   "target": "gain",
+   "quote": "changing the issue formatting and tool-output field order reduces HarnessEvolve's gain over the initial harness from 8.57 to 3.81 percentage points",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports HarnessEvolve gain points (8.57 to 3.81)."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

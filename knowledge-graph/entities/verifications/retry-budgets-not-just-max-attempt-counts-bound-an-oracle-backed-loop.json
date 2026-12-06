@@ -1,0 +1,54 @@
+{
+ "note": "retry-budgets-not-just-max-attempt-counts-bound-an-oracle-backed-loop",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1121,
+ "completion_tokens": 768,
+ "reasoning_tokens": 567,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.2,
+ "completion_tokens_all": 768,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Retry budgets",
+   "relation": "contrasts_with",
+   "target": "Max attempt count",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts retry budgets with max attempt counts."
+  },
+  {
+   "id": 1,
+   "source": "Layered budgets",
+   "relation": "uses",
+   "target": "Execution wrapper",
+   "verdict": "supported",
+   "reason": "Layered budgets are enforced in the execution wrapper."
+  },
+  {
+   "id": 2,
+   "source": "Kong flake-fixer loop",
+   "relation": "uses",
+   "target": "Max attempt count",
+   "verdict": "supported",
+   "reason": "Loop stops when a max attempt count is hit."
+  },
+  {
+   "id": 3,
+   "source": "Failure classification",
+   "relation": "uses",
+   "target": "Exponential backoff with jitter",
+   "verdict": "co_mention",
+   "reason": "Backoff applies to infrastructure-local failures, not to classification itself."
+  },
+  {
+   "id": 4,
+   "source": "Kong flake-fixer loop",
+   "relation": "contrasts_with",
+   "target": "Max attempt count",
+   "verdict": "co_mention",
+   "reason": "Max attempt count is a cap/weak point, not contrasted with the loop."
+  }
+ ]
+}

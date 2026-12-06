@@ -1,0 +1,54 @@
+{
+ "note": "rag-poisoning-is-a-corpus-attack-not-a-model-failure",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1006,
+ "completion_tokens": 486,
+ "reasoning_tokens": 289,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 6.6,
+ "completion_tokens_all": 486,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RAG poisoning",
+   "relation": "contrasts_with",
+   "target": "model failure",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts RAG poisoning with model failure."
+  },
+  {
+   "id": 1,
+   "source": "training poisoning",
+   "relation": "contrasts_with",
+   "target": "prompt injection",
+   "verdict": "supported",
+   "reason": "Quote says the two are distinct categories, set against each other."
+  },
+  {
+   "id": 2,
+   "source": "RAGuard",
+   "relation": "part_of",
+   "target": "detection filters",
+   "verdict": "supported",
+   "reason": "RAGuard is given as an example of detection filters."
+  },
+  {
+   "id": 3,
+   "source": "source authentication",
+   "relation": "part_of",
+   "target": "data pipeline",
+   "verdict": "supported",
+   "reason": "Source authentication is listed as a component of the data-pipeline defense."
+  },
+  {
+   "id": 4,
+   "source": "ingestion validation",
+   "relation": "part_of",
+   "target": "data pipeline",
+   "verdict": "supported",
+   "reason": "Ingestion validation is listed as a component of the data-pipeline defense."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "note": "decomposition-transfers-to-real-rag-only-with-a-precision-filter",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1865,
+ "completion_tokens": 1412,
+ "reasoning_tokens": 1070,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.9,
+ "completion_tokens_all": 1412,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "QD-for-RAG",
+   "relation": "evaluated_on",
+   "target": "MultiHop-RAG",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports QD-for-RAG results on MultiHop-RAG."
+  },
+  {
+   "id": 1,
+   "source": "QD-for-RAG",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports QD-for-RAG results on HotpotQA."
+  },
+  {
+   "id": 2,
+   "source": "QD-for-RAG",
+   "relation": "measured_by",
+   "target": "Hits@10",
+   "verdict": "supported",
+   "reason": "Quote says QD-for-RAG reaches 87.2% Hits@10."
+  },
+  {
+   "id": 3,
+   "source": "QD-for-RAG",
+   "relation": "measured_by",
+   "target": "answer F1",
+   "verdict": "supported",
+   "reason": "Quote says QD-for-RAG reaches 35.0 answer F1."
+  },
+  {
+   "id": 4,
+   "source": "QD-for-RAG",
+   "relation": "improves_on",
+   "target": "naive RAG",
+   "verdict": "supported",
+   "reason": "Quote compares QD-for-RAG favorably to naive RAG."
+  },
+  {
+   "id": 5,
+   "source": "QD-for-RAG",
+   "relation": "uses",
+   "target": "cross-encoder",
+   "verdict": "supported",
+   "reason": "Quote says it re-ranks with an off-the-shelf cross-encoder."
+  },
+  {
+   "id": 6,
+   "source": "CDD",
+   "relation": "part_of",
+   "target": "decomposition",
+   "verdict": "supported",
+   "reason": "Quote calls CDD and QD complementary halves of decomposition."
+  },
+  {
+   "id": 7,
+   "source": "QD",
+   "relation": "contrasts_with",
+   "target": "CDD",
+   "verdict": "supported",
+   "reason": "Quote sets QD and CDD against each other with distinct roles/failure modes."
+  }
+ ]
+}

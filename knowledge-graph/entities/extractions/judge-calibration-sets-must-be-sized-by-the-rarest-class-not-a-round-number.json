@@ -1,0 +1,145 @@
+{
+ "note": "judge-calibration-sets-must-be-sized-by-the-rarest-class-not-a-round-number",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2493fffd8def34f9",
+ "extracted_at": "2026-12-04T15:41:46-05:00",
+ "prompt_tokens": 1587,
+ "completion_tokens": 5071,
+ "reasoning_tokens": 4090,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 323.3,
+ "completion_tokens_all": 17071,
+ "entities": [
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "gives kappa 0.78 on 50 examples"
+  },
+  {
+   "name": "Wilson interval",
+   "type": "Method",
+   "quote": "a Wilson interval stays inside [0, 1]"
+  },
+  {
+   "name": "normal approximation",
+   "type": "Concept",
+   "quote": "the normal approximation fails exactly when n is small"
+  },
+  {
+   "name": "balanced binary criteria",
+   "type": "Method",
+   "quote": "three balanced binary criteria gives kappa 0.78"
+  },
+  {
+   "name": "5-class Likert scale",
+   "type": "Concept",
+   "quote": "A 5-class Likert scale spreads marginals thin across cells"
+  },
+  {
+   "name": "chance-correction denominator",
+   "type": "Concept",
+   "quote": "The mechanism is the chance-correction denominator"
+  },
+  {
+   "name": "weekly stratified sampling",
+   "type": "Method",
+   "quote": "weekly stratified sampling with rare-class oversampling"
+  },
+  {
+   "name": "rare-class oversampling",
+   "type": "Method",
+   "quote": "weekly stratified sampling with rare-class oversampling"
+  },
+  {
+   "name": "interval width",
+   "type": "Metric",
+   "quote": "interval width instead of the kappa point estimate"
+  },
+  {
+   "name": "fixed round size",
+   "type": "Concept",
+   "quote": "over any fixed round size"
+  },
+  {
+   "name": "6 percent minority class",
+   "type": "Concept",
+   "quote": "a 6 percent minority class"
+  },
+  {
+   "name": "quality SLO",
+   "type": "Concept",
+   "quote": "A green quality SLO on an uncalibrated judge"
+  }
+ ],
+ "relations": [
+  {
+   "source": "balanced binary criteria",
+   "relation": "improves_on",
+   "target": "5-class Likert scale",
+   "quote": "A 5-class Likert scale spreads marginals thin across cells and gives kappa 0.47 with an interval too wide to ship on, while decomposing the same traces into three balanced binary criteria gives kappa 0.78 on 50 examples.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts kappa 0.47 vs 0.78, showing balanced binary criteria better."
+  },
+  {
+   "source": "balanced binary criteria",
+   "relation": "measured_by",
+   "target": "kappa",
+   "quote": "decomposing the same traces into three balanced binary criteria gives kappa 0.78 on 50 examples",
+   "verifier": "supported",
+   "verifier_reason": "Quote says balanced binary criteria gives kappa 0.78."
+  },
+  {
+   "source": "kappa",
+   "relation": "depends_on",
+   "target": "chance-correction denominator",
+   "quote": "The mechanism is the chance-correction denominator. Cohen's kappa is (p_o - p_e)/(1 - p_e), and p_e is a function of the label marginals.",
+   "verifier": "supported",
+   "verifier_reason": "Kappa formula explicitly depends on chance-correction denominator p_e."
+  },
+  {
+   "source": "Wilson interval",
+   "relation": "contrasts_with",
+   "target": "normal approximation",
+   "quote": "the normal approximation fails exactly when n is small or the proportion near 0 or 1; a Wilson interval stays inside [0, 1]",
+   "verifier": "supported",
+   "verifier_reason": "Normal approximation and Wilson interval are set against each other."
+  },
+  {
+   "source": "rare-class oversampling",
+   "relation": "part_of",
+   "target": "weekly stratified sampling",
+   "quote": "weekly stratified sampling with rare-class oversampling over any fixed round size",
+   "verifier": "supported",
+   "verifier_reason": "Rare-class oversampling is embedded in weekly stratified sampling."
+  },
+  {
+   "source": "interval width",
+   "relation": "contrasts_with",
+   "target": "kappa",
+   "quote": "interval width instead of the kappa point estimate as the number to watch",
+   "verifier": "supported",
+   "verifier_reason": "Interval width is presented instead of kappa point estimate."
+  },
+  {
+   "source": "weekly stratified sampling",
+   "relation": "improves_on",
+   "target": "fixed round size",
+   "quote": "weekly stratified sampling with rare-class oversampling over any fixed round size",
+   "verifier": "supported",
+   "verifier_reason": "Weekly stratified sampling is preferred over any fixed round size."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [],
+ "note_sha_before_style_rewrite": "3defbb879936bc98"
+}

@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-stealing-reasoning-traces-from-proprietary-llm-apis",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 904,
+ "completion_tokens": 450,
+ "reasoning_tokens": 356,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.4,
+ "completion_tokens_all": 450,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "prompt injection",
+   "relation": "depends_on",
+   "target": "reasoning traces",
+   "verdict": "supported",
+   "reason": "Quote says reasoning traces unlock prompt injection, implying dependence."
+  },
+  {
+   "id": 1,
+   "source": "Claude Haiku 4.5",
+   "relation": "uses",
+   "target": "thinking-copy tags",
+   "verdict": "co_mention",
+   "reason": "Tags are used in the attack prompt, not clearly by Claude Haiku 4.5 itself."
+  }
+ ]
+}

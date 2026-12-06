@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-quantifying-and-mitigating-self-preference-bias-of-llm-judges",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1200,
+ "completion_tokens": 921,
+ "reasoning_tokens": 636,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.9,
+ "completion_tokens_all": 921,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LongCat-Flash-Chat",
+   "relation": "part_of",
+   "target": "Machiavellian Judges",
+   "verdict": "supported",
+   "reason": "Quote lists LongCat-Flash-Chat among six models called Machiavellian Judges."
+  },
+  {
+   "id": 1,
+   "source": "DeepSeek-V3.2",
+   "relation": "part_of",
+   "target": "Machiavellian Judges",
+   "verdict": "supported",
+   "reason": "Quote lists DeepSeek-V3.2 among six models called Machiavellian Judges."
+  },
+  {
+   "id": 2,
+   "source": "DeepSeek-V3-0324",
+   "relation": "contrasts_with",
+   "target": "LongCat-Flash-Chat",
+   "verdict": "supported",
+   "reason": "Quote contrasts DeepSeek-V3-0324 with LongCat-Flash-Chat via \"while\"."
+  },
+  {
+   "id": 3,
+   "source": "DeepSeek-V3.2",
+   "relation": "contrasts_with",
+   "target": "DeepSeek-V3-0324",
+   "verdict": "supported",
+   "reason": "Quote contrasts DeepSeek-V3-0324 with DeepSeek-V3.2 via \"while\"."
+  },
+  {
+   "id": 4,
+   "source": "Qwen3-235B-A22B-Thinking-2507",
+   "relation": "measured_by",
+   "target": "beta",
+   "verdict": "supported",
+   "reason": "Quote says Qwen3-235B-A22B-Thinking-2507 reaches beta=0.540."
+  },
+  {
+   "id": 5,
+   "source": "LongCat-Flash-Chat",
+   "relation": "measured_by",
+   "target": "beta",
+   "verdict": "supported",
+   "reason": "Quote reports LongCat-Flash-Chat beta=0.307."
+  }
+ ]
+}

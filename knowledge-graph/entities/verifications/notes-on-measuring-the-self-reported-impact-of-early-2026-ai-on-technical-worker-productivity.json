@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-measuring-the-self-reported-impact-of-early-2026-ai-on-technical-worker-productivity",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 980,
+ "completion_tokens": 359,
+ "reasoning_tokens": 216,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.4,
+ "completion_tokens_all": 359,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "value uplift",
+   "relation": "contrasts_with",
+   "target": "speed uplift",
+   "verdict": "supported",
+   "reason": "Quote explicitly separates value uplift from speed uplift, setting them against each other."
+  },
+  {
+   "id": 1,
+   "source": "surveys",
+   "relation": "contrasts_with",
+   "target": "benchmarks",
+   "verdict": "supported",
+   "reason": "Benchmarks are described as standardized but limited; surveys as cheap and broad, contrasting them."
+  },
+  {
+   "id": 2,
+   "source": "surveys",
+   "relation": "contrasts_with",
+   "target": "RCTs",
+   "verdict": "supported",
+   "reason": "RCTs are expensive while surveys are cheap and broad, explicitly contrasting the two."
+  }
+ ]
+}

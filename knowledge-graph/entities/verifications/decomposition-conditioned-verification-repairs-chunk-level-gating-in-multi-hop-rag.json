@@ -1,0 +1,38 @@
+{
+ "note": "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 944,
+ "completion_tokens": 663,
+ "reasoning_tokens": 527,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.9,
+ "completion_tokens_all": 663,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Decomposition-conditioned verification",
+   "relation": "improves_on",
+   "target": "Per-chunk filtering",
+   "verdict": "supported",
+   "reason": "Quote says it restores accuracy that per-chunk filtering destroys."
+  },
+  {
+   "id": 1,
+   "source": "MuSiQue",
+   "relation": "measured_by",
+   "target": "Entailment",
+   "verdict": "co_mention",
+   "reason": "Quote mentions MuSiQue and entailment but does not assert MuSiQue is measured by entailment."
+  },
+  {
+   "id": 2,
+   "source": "routing decomposition by question structure",
+   "relation": "proposed_by",
+   "target": "Berry Mingus",
+   "verdict": "supported",
+   "reason": "Quote says Berry Mingus argues for routing decomposition by question structure."
+  }
+ ]
+}

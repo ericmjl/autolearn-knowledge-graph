@@ -1,0 +1,62 @@
+{
+ "note": "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1133,
+ "completion_tokens": 833,
+ "reasoning_tokens": 594,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.7,
+ "completion_tokens_all": 833,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "sufficiency gates",
+   "relation": "contrasts_with",
+   "target": "relevance scores",
+   "verdict": "supported",
+   "reason": "Quote sets sufficiency gates against relevance scores with \"not\"."
+  },
+  {
+   "id": 1,
+   "source": "autorater",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Autorater is validated against gold labels at roughly 93% accuracy."
+  },
+  {
+   "id": 2,
+   "source": "autorater",
+   "relation": "improves_on",
+   "target": "PaLM-24B",
+   "verdict": "supported",
+   "reason": "Quote says autorater outperforms fine-tuned PaLM-24B."
+  },
+  {
+   "id": 3,
+   "source": "Gemma",
+   "relation": "measured_by",
+   "target": "incorrect-answer rate",
+   "verdict": "supported",
+   "reason": "Quote reports Gemma's incorrect-answer rate changing across contexts."
+  },
+  {
+   "id": 4,
+   "source": "selective generation step",
+   "relation": "uses",
+   "target": "logistic regression",
+   "verdict": "supported",
+   "reason": "Selective generation step is trained as a logistic regression model."
+  },
+  {
+   "id": 5,
+   "source": "selective generation step",
+   "relation": "improves_on",
+   "target": "confidence",
+   "verdict": "supported",
+   "reason": "Quote says the step beats confidence alone."
+  }
+ ]
+}

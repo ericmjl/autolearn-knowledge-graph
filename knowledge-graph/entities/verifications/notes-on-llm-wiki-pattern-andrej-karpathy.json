@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-llm-wiki-pattern-andrej-karpathy",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1348,
+ "completion_tokens": 510,
+ "reasoning_tokens": 271,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.7,
+ "completion_tokens_all": 510,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM Wiki pattern",
+   "relation": "contrasts_with",
+   "target": "RAG",
+   "verdict": "supported",
+   "reason": "Quote sets LLM Wiki pattern \"rather than\" RAG, contrasting the two."
+  },
+  {
+   "id": 1,
+   "source": "schema",
+   "relation": "part_of",
+   "target": "LLM Wiki pattern",
+   "verdict": "supported",
+   "reason": "Quote lists schema document as one of three layers of the pattern."
+  },
+  {
+   "id": 2,
+   "source": "ingest",
+   "relation": "part_of",
+   "target": "LLM Wiki pattern",
+   "verdict": "supported",
+   "reason": "Quote lists ingest among three workflows of the pattern."
+  },
+  {
+   "id": 3,
+   "source": "query",
+   "relation": "part_of",
+   "target": "LLM Wiki pattern",
+   "verdict": "supported",
+   "reason": "Quote lists query among three workflows of the pattern."
+  },
+  {
+   "id": 4,
+   "source": "lint",
+   "relation": "part_of",
+   "target": "LLM Wiki pattern",
+   "verdict": "supported",
+   "reason": "Quote lists lint among three workflows of the pattern."
+  },
+  {
+   "id": 5,
+   "source": "index.md",
+   "relation": "contrasts_with",
+   "target": "RAG",
+   "verdict": "supported",
+   "reason": "Quote says index.md avoids embedding-based RAG, setting them against each other."
+  }
+ ]
+}

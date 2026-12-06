@@ -1,0 +1,187 @@
+{
+ "note": "notes-on-building-a-golden-eval-dataset-from-production-traffic",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "b6565a60a657ea3f",
+ "extracted_at": "2026-12-04T22:29:19-05:00",
+ "seconds": 628.6,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 10044,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Golden Eval Dataset",
+   "type": "Concept",
+   "quote": "Building a Golden Eval Dataset from Production Traffic"
+  },
+  {
+   "name": "OpenRouter",
+   "type": "Organization",
+   "quote": "OpenRouter's guide argues that a golden eval dataset"
+  },
+  {
+   "name": "public benchmarks",
+   "type": "Concept",
+   "quote": "closes the gap between public benchmarks and the traffic a product actually serves"
+  },
+  {
+   "name": "production traffic",
+   "type": "Concept",
+   "quote": "pulling a sample of production traffic"
+  },
+  {
+   "name": "Git",
+   "type": "Tool",
+   "quote": "versioned in Git and run on every deploy"
+  },
+  {
+   "name": "CI",
+   "type": "Tool",
+   "quote": "wiring the set into CI with a refresh cadence"
+  },
+  {
+   "name": "OpenAI-compatible API",
+   "type": "Tool",
+   "quote": "through one OpenAI-compatible API"
+  },
+  {
+   "name": "rubrics",
+   "type": "Concept",
+   "quote": "writing human-reviewed binary or analytic rubrics"
+  },
+  {
+   "name": "golden dataset",
+   "type": "Concept",
+   "quote": "A golden dataset is a regression test for behavior, not a benchmark."
+  },
+  {
+   "name": "synthetic data",
+   "type": "Concept",
+   "quote": "Production traffic is the better foundation than synthetic data."
+  },
+  {
+   "name": "binary criteria",
+   "type": "Concept",
+   "quote": "binary criteria and analytic rubrics over holistic ones"
+  },
+  {
+   "name": "holistic rubrics",
+   "type": "Concept",
+   "quote": "binary criteria and analytic rubrics over holistic ones"
+  },
+  {
+   "name": "first evaluation pass",
+   "type": "Method",
+   "quote": "The first evaluation pass is where the set is hardened."
+  },
+  {
+   "name": "production model",
+   "type": "Tool",
+   "quote": "Run the current production model against the set"
+  },
+  {
+   "name": "LLM judges",
+   "type": "Concept",
+   "quote": "LLM judges need calibration and seed robustness."
+  },
+  {
+   "name": "inter-rater reliability",
+   "type": "Metric",
+   "quote": "one study found inter-rater reliability between judges ranging from 0.167 to 1.00 across random-seed replications"
+  },
+  {
+   "name": "human-labeled examples",
+   "type": "Dataset",
+   "quote": "calibrate the judge against human-labeled examples"
+  },
+  {
+   "name": "no-prose instruction",
+   "type": "Method",
+   "quote": "Binary criteria and a no-prose instruction keep judge output parseable"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Golden Eval Dataset",
+   "relation": "uses",
+   "target": "Git",
+   "quote": "a golden eval dataset - reviewed production inputs paired with expected outputs, versioned in Git and run on every deploy",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the dataset is versioned in Git.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "golden dataset",
+   "relation": "uses",
+   "target": "CI",
+   "quote": "A golden dataset is a regression test for behavior, not a benchmark. It is a curated collection of production inputs paired with reviewed expected outputs, held out from training and evaluated on every release candidate; it runs in CI",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the golden dataset runs in CI.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "production traffic",
+   "relation": "contrasts_with",
+   "target": "synthetic data",
+   "quote": "Production traffic is the better foundation than synthetic data.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly ranks production traffic above synthetic data."
+  },
+  {
+   "source": "binary criteria",
+   "relation": "improves_on",
+   "target": "holistic rubrics",
+   "quote": "binary criteria and analytic rubrics over holistic ones",
+   "verifier": "supported",
+   "verifier_reason": "Quote prefers binary criteria over holistic rubrics."
+  },
+  {
+   "source": "first evaluation pass",
+   "relation": "uses",
+   "target": "production model",
+   "quote": "The first evaluation pass is where the set is hardened. Run the current production model against the set",
+   "verifier": "supported",
+   "verifier_reason": "Quote says run the current production model in the first pass.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LLM judges",
+   "relation": "measured_by",
+   "target": "inter-rater reliability",
+   "quote": "LLM judges need calibration and seed robustness. Binary criteria and a no-prose instruction keep judge output parseable; one study found inter-rater reliability between judges ranging from 0.167 to 1.00 across random-seed replications",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports inter-rater reliability between judges."
+  },
+  {
+   "source": "LLM judges",
+   "relation": "depends_on",
+   "target": "human-labeled examples",
+   "quote": "LLM judges need calibration and seed robustness. Binary criteria and a no-prose instruction keep judge output parseable; one study found inter-rater reliability between judges ranging from 0.167 to 1.00 across random-seed replications, so calibrate the judge against human-labeled examples",
+   "verifier": "supported",
+   "verifier_reason": "Quote says calibrate the judge against human-labeled examples."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 24,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Golden Eval Dataset",
+   "relation": "contrasts_with",
+   "target": "public benchmarks",
+   "quote": "a golden eval dataset - reviewed production inputs paired with expected outputs, versioned in Git and run on every deploy - closes the gap between public benchmarks and the traffic a product actually serves",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote contrasts public benchmarks with traffic, not golden dataset with benchmarks."
+  }
+ ]
+}

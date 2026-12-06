@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1340,
+ "completion_tokens": 1918,
+ "reasoning_tokens": 1544,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.9,
+ "completion_tokens_all": 1918,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Building trust in AI agents: A production-ready evaluation framework with Amazon Bedrock AgentCore",
+   "relation": "uses",
+   "target": "Amazon Bedrock AgentCore",
+   "verdict": "supported",
+   "reason": "Title says framework is built with Amazon Bedrock AgentCore."
+  },
+  {
+   "id": 1,
+   "source": "Building trust in AI agents: A production-ready evaluation framework with Amazon Bedrock AgentCore",
+   "relation": "proposed_by",
+   "target": "Amazon Web Services",
+   "verdict": "supported",
+   "reason": "Title attributes the framework to Amazon Web Services."
+  },
+  {
+   "id": 2,
+   "source": "evaluation framework",
+   "relation": "proposed_by",
+   "target": "AWS",
+   "verdict": "co_mention",
+   "reason": "AWS describes the framework but does not say it proposed it."
+  },
+  {
+   "id": 3,
+   "source": "evaluation framework",
+   "relation": "uses",
+   "target": "golden set",
+   "verdict": "supported",
+   "reason": "Framework builds a golden set at each level."
+  },
+  {
+   "id": 4,
+   "source": "golden set",
+   "relation": "depends_on",
+   "target": "sentinel set",
+   "verdict": "co_mention",
+   "reason": "Golden set is checked by sentinel set; no depends_on asserted."
+  },
+  {
+   "id": 5,
+   "source": "feedback loop",
+   "relation": "uses",
+   "target": "golden set",
+   "verdict": "supported",
+   "reason": "Feedback loop promotes sessions back into the golden set."
+  },
+  {
+   "id": 6,
+   "source": "replay dataset",
+   "relation": "depends_on",
+   "target": "golden set",
+   "verdict": "supported",
+   "reason": "Replay dataset is frozen from validated answers derived from golden set."
+  },
+  {
+   "id": 7,
+   "source": "golden set",
+   "relation": "uses",
+   "target": "drift detection",
+   "verdict": "supported",
+   "reason": "Golden set includes cases promoted in drift detection."
+  },
+  {
+   "id": 8,
+   "source": "ticker-symbol disambiguation",
+   "relation": "part_of",
+   "target": "synthetic edge cases",
+   "verdict": "supported",
+   "reason": "Ticker-symbol disambiguation is an example covered by synthetic edge cases."
+  },
+  {
+   "id": 9,
+   "source": "four question types",
+   "relation": "part_of",
+   "target": "synthetic edge cases",
+   "verdict": "supported",
+   "reason": "Four question types are examples covered by synthetic edge cases."
+  }
+ ]
+}

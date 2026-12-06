@@ -1,0 +1,38 @@
+{
+ "note": "frozen-replay-and-falling-human-agreement-catch-judge-drift-the-score-cannot-see",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 955,
+ "completion_tokens": 995,
+ "reasoning_tokens": 876,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.4,
+ "completion_tokens_all": 995,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "labeled audit set",
+   "relation": "proposed_by",
+   "target": "Arize",
+   "verdict": "supported",
+   "reason": "Arize source adds the small labeled audit set."
+  },
+  {
+   "id": 1,
+   "source": "labeled audit set",
+   "relation": "measured_by",
+   "target": "scorer-to-human agreement rate",
+   "verdict": "supported",
+   "reason": "Audit set is scored; agreement rate is the key signal."
+  },
+  {
+   "id": 2,
+   "source": "panel of judges",
+   "relation": "measured_by",
+   "target": "disagreement rate",
+   "verdict": "supported",
+   "reason": "Panel’s rising disagreement rate is the flagged signal."
+  }
+ ]
+}

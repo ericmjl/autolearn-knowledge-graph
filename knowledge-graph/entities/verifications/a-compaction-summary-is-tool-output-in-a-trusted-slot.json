@@ -1,0 +1,38 @@
+{
+ "note": "a-compaction-summary-is-tool-output-in-a-trusted-slot",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 979,
+ "completion_tokens": 583,
+ "reasoning_tokens": 456,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.8,
+ "completion_tokens_all": 583,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "prompt-injection report",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "verdict": "supported",
+   "reason": "Quote attributes the prompt-injection report to OpenAI's two reports."
+  },
+  {
+   "id": 1,
+   "source": "deception report",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "verdict": "supported",
+   "reason": "Quote lists the deception report among OpenAI's two reports."
+  },
+  {
+   "id": 2,
+   "source": "on-demand compaction block",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "Quote says Anthropic signs its on-demand compaction block."
+  }
+ ]
+}

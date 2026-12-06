@@ -1,0 +1,46 @@
+{
+ "note": "warm-pools-buy-fast-startup-with-idle-sandbox-capacity",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 977,
+ "completion_tokens": 545,
+ "reasoning_tokens": 362,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.6,
+ "completion_tokens_all": 545,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "OpenHands",
+   "relation": "uses",
+   "target": "Warm pools",
+   "verdict": "supported",
+   "reason": "OpenHands keeps a pool of pre-initialized sandboxes, i.e. warm pools."
+  },
+  {
+   "id": 1,
+   "source": "warm start",
+   "relation": "improves_on",
+   "target": "cold start",
+   "verdict": "supported",
+   "reason": "Warm start costs less (only conversation start) than cold start (plus warm-up)."
+  },
+  {
+   "id": 2,
+   "source": "Warm pools",
+   "relation": "uses",
+   "target": "idle sandbox capacity",
+   "verdict": "supported",
+   "reason": "Warm pools buy fast startup with idle sandbox capacity."
+  },
+  {
+   "id": 3,
+   "source": "Auto-refill",
+   "relation": "depends_on",
+   "target": "MAX_FAILURES",
+   "verdict": "supported",
+   "reason": "Auto-refill stops after MAX_FAILURES consecutive failures, relying on it."
+  }
+ ]
+}

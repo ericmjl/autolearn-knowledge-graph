@@ -1,0 +1,151 @@
+{
+ "note": "self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5e856bf77ebf8964",
+ "extracted_at": "2026-12-05T21:25:48-05:00",
+ "prompt_tokens": 1882,
+ "completion_tokens": 8914,
+ "reasoning_tokens": 7838,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 359.7,
+ "completion_tokens_all": 20914,
+ "entities": [
+  {
+   "name": "Self-verifying agents",
+   "type": "Concept",
+   "quote": "Self-verifying agents need fast, oracle-backed loops, not just stronger models"
+  },
+  {
+   "name": "oracle-backed loops",
+   "type": "Concept",
+   "quote": "Self-verifying agents need fast, oracle-backed loops, not just stronger models"
+  },
+  {
+   "name": "oracle rot",
+   "type": "Concept",
+   "quote": "oracle rot is a verification-design problem, not a model-strength problem"
+  },
+  {
+   "name": "model-strength problem",
+   "type": "Concept",
+   "quote": "oracle rot is a verification-design problem, not a model-strength problem"
+  },
+  {
+   "name": "evals tailored to users' tasks",
+   "type": "Concept",
+   "quote": "evals tailored to users' tasks beat generic benchmarks"
+  },
+  {
+   "name": "generic benchmarks",
+   "type": "Dataset",
+   "quote": "evals tailored to users' tasks beat generic benchmarks"
+  },
+  {
+   "name": "property-based tests",
+   "type": "Method",
+   "quote": "property-based tests for what must never happen (fast-check for JS/TS, Hypothesis for Python, proptest for Rust)"
+  },
+  {
+   "name": "fast-check",
+   "type": "Tool",
+   "quote": "property-based tests for what must never happen (fast-check for JS/TS, Hypothesis for Python, proptest for Rust)"
+  },
+  {
+   "name": "identify-fix-verify workflow",
+   "type": "Method",
+   "quote": "The Kong identify-fix-verify workflow shows what this loop looks like when the check itself is flaky."
+  },
+  {
+   "name": "Kong",
+   "type": "Organization",
+   "quote": "The Kong identify-fix-verify workflow shows what this loop looks like when the check itself is flaky."
+  },
+  {
+   "name": "Opus",
+   "type": "Tool",
+   "quote": "Its Opus orchestrator pulls CI failure logs for a seeded flaky test"
+  },
+  {
+   "name": "Haiku",
+   "type": "Tool",
+   "quote": "then launches a cheap Haiku verifier that polls each rerun"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Self-verifying agents",
+   "relation": "depends_on",
+   "target": "oracle-backed loops",
+   "quote": "Self-verifying agents need fast, oracle-backed loops, not just stronger models",
+   "verifier": "supported",
+   "verifier_reason": "Quote says self-verifying agents need oracle-backed loops."
+  },
+  {
+   "source": "oracle rot",
+   "relation": "contrasts_with",
+   "target": "model-strength problem",
+   "quote": "oracle rot is a verification-design problem, not a model-strength problem",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts oracle rot with model-strength problem."
+  },
+  {
+   "source": "evals tailored to users' tasks",
+   "relation": "improves_on",
+   "target": "generic benchmarks",
+   "quote": "evals tailored to users' tasks beat generic benchmarks",
+   "verifier": "supported",
+   "verifier_reason": "Quote says tailored evals beat generic benchmarks."
+  },
+  {
+   "source": "property-based tests",
+   "relation": "uses",
+   "target": "fast-check",
+   "quote": "property-based tests for what must never happen (fast-check for JS/TS, Hypothesis for Python, proptest for Rust)",
+   "verifier": "supported",
+   "verifier_reason": "Quote maps fast-check to property-based tests for JS/TS.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "identify-fix-verify workflow",
+   "relation": "uses",
+   "target": "Opus",
+   "quote": "The Kong identify-fix-verify workflow shows what this loop looks like when the check itself is flaky. Its Opus orchestrator pulls CI failure logs",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the workflow has an Opus orchestrator.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Opus",
+   "relation": "uses",
+   "target": "Haiku",
+   "quote": "Its Opus orchestrator pulls CI failure logs for a seeded flaky test, spawns an Opus flake-fixer subagent that produces exactly one analysis and one fix and hands a summary back so context stays small, then launches a cheap Haiku verifier",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the Opus orchestrator launches a Haiku verifier.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "identify-fix-verify workflow",
+   "relation": "proposed_by",
+   "target": "Kong",
+   "quote": "The Kong identify-fix-verify workflow shows what this loop looks like when the check itself is flaky.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote names Kong's workflow but does not say Kong introduced it."
+  }
+ ]
+}

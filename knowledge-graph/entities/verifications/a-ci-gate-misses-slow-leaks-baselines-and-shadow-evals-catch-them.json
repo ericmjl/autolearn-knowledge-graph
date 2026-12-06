@@ -1,0 +1,38 @@
+{
+ "note": "a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 984,
+ "completion_tokens": 832,
+ "reasoning_tokens": 703,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.5,
+ "completion_tokens_all": 832,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CI eval gate",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "verdict": "supported",
+   "reason": "Gate fails the build based on pass rate dropping below a bar."
+  },
+  {
+   "id": 1,
+   "source": "trend watchers",
+   "relation": "uses",
+   "target": "human override rate",
+   "verdict": "supported",
+   "reason": "Early-warning trend watchers are placed on human override rate and related signals."
+  },
+  {
+   "id": 2,
+   "source": "auto re-baselining",
+   "relation": "contrasts_with",
+   "target": "baselines",
+   "verdict": "supported",
+   "reason": "Auto re-baselining is contrasted with deliberate, validated baseline refresh."
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "note": "rag-poisoning-is-a-corpus-attack-not-a-model-failure",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "f7ebb557b0b14367",
+ "extracted_at": "2026-12-05T18:55:22-05:00",
+ "seconds": 376.8,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 6129,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "RAG poisoning",
+   "type": "Concept",
+   "quote": "RAG poisoning is a corpus attack, not a model failure."
+  },
+  {
+   "name": "model failure",
+   "type": "Concept",
+   "quote": "RAG poisoning is a corpus attack, not a model failure."
+  },
+  {
+   "name": "ordinary retrieval misinterpretation",
+   "type": "Concept",
+   "quote": "The mechanism separates poisoning from ordinary retrieval misinterpretation."
+  },
+  {
+   "name": "RAGuard",
+   "type": "Tool",
+   "quote": "detection filters like RAGuard"
+  },
+  {
+   "name": "detection filters",
+   "type": "Method",
+   "quote": "detection filters like RAGuard"
+  },
+  {
+   "name": "data pipeline",
+   "type": "Concept",
+   "quote": "The defense lives in the data pipeline, not the model"
+  },
+  {
+   "name": "source authentication",
+   "type": "Method",
+   "quote": "Pin source authentication and ingestion validation at the boundary"
+  },
+  {
+   "name": "ingestion validation",
+   "type": "Method",
+   "quote": "Pin source authentication and ingestion validation at the boundary"
+  },
+  {
+   "name": "training poisoning",
+   "type": "Concept",
+   "quote": "training poisoning (baked into weights)"
+  },
+  {
+   "name": "prompt injection",
+   "type": "Concept",
+   "quote": "prompt injection (hijacks instructions, not facts)"
+  },
+  {
+   "name": "grounding",
+   "type": "Concept",
+   "quote": "grounding lowers hallucination but cannot tell an authoritative chunk from a planted one"
+  },
+  {
+   "name": "CorruptRAG",
+   "type": "Dataset",
+   "quote": "one poisoned text per query can flip a targeted answer (CorruptRAG)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "RAG poisoning",
+   "relation": "contrasts_with",
+   "target": "model failure",
+   "quote": "RAG poisoning is a corpus attack, not a model failure.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts RAG poisoning with model failure."
+  },
+  {
+   "source": "training poisoning",
+   "relation": "contrasts_with",
+   "target": "prompt injection",
+   "quote": "training poisoning (baked into weights) and prompt injection (hijacks instructions, not facts) are distinct categories",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the two are distinct categories, set against each other."
+  },
+  {
+   "source": "RAGuard",
+   "relation": "part_of",
+   "target": "detection filters",
+   "quote": "detection filters like RAGuard",
+   "verifier": "supported",
+   "verifier_reason": "RAGuard is given as an example of detection filters."
+  },
+  {
+   "source": "source authentication",
+   "relation": "part_of",
+   "target": "data pipeline",
+   "quote": "The defense lives in the data pipeline, not the model: source authentication, ingestion validation, provenance, and detection filters like RAGuard",
+   "verifier": "supported",
+   "verifier_reason": "Source authentication is listed as a component of the data-pipeline defense."
+  },
+  {
+   "source": "ingestion validation",
+   "relation": "part_of",
+   "target": "data pipeline",
+   "quote": "The defense lives in the data pipeline, not the model: source authentication, ingestion validation, provenance, and detection filters like RAGuard",
+   "verifier": "supported",
+   "verifier_reason": "Ingestion validation is listed as a component of the data-pipeline defense."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 13,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

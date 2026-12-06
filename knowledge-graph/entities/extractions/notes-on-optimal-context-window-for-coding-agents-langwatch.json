@@ -1,0 +1,97 @@
+{
+ "note": "notes-on-optimal-context-window-for-coding-agents-langwatch",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4c8ebcc9a3b91487",
+ "extracted_at": "2026-12-05T07:26:57-05:00",
+ "prompt_tokens": 1918,
+ "completion_tokens": 2914,
+ "reasoning_tokens": 2299,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 80.3,
+ "completion_tokens_all": 2914,
+ "entities": [
+  {
+   "name": "Optimal Context Window for Coding Agents | LangWatch",
+   "type": "Paper",
+   "quote": "Notes on: Optimal Context Window for Coding Agents | LangWatch"
+  },
+  {
+   "name": "active context",
+   "type": "Concept",
+   "quote": "The active context is invariant to window size."
+  },
+  {
+   "name": "compaction",
+   "type": "Concept",
+   "quote": "compaction carries a real behavioural cost"
+  },
+  {
+   "name": "verbatim tail",
+   "type": "Concept",
+   "quote": "the dominant lever is enlarging the verbatim tail preserved across compaction"
+  },
+  {
+   "name": "widening the window",
+   "type": "Concept",
+   "quote": "Preserving a verbatim tail dominates widening the window."
+  },
+  {
+   "name": "operator corrections",
+   "type": "Metric",
+   "quote": "operator corrections rise to 41.9% in the five steps after a compaction"
+  },
+  {
+   "name": "R^2",
+   "type": "Metric",
+   "quote": "Fitted exponent 2.55 with R^2 = 0.994"
+  },
+  {
+   "name": "cumulative cost",
+   "type": "Concept",
+   "quote": "Cumulative cost of reaching a window size C grows as C^2.5."
+  },
+  {
+   "name": "prompt caching",
+   "type": "Method",
+   "quote": "Prompt caching multiplies the constant, not the exponent."
+  }
+ ],
+ "relations": [
+  {
+   "source": "cumulative cost",
+   "relation": "measured_by",
+   "target": "R^2",
+   "quote": "Cumulative cost of reaching a window size C grows as C^2.5. Fitted exponent 2.55 with R^2 = 0.994",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports R^2 as the fit statistic for cumulative cost."
+  },
+  {
+   "source": "compaction",
+   "relation": "measured_by",
+   "target": "operator corrections",
+   "quote": "operator corrections rise to 41.9% in the five steps after a compaction against a 17.7% within-session baseline",
+   "verifier": "supported",
+   "verifier_reason": "Operator corrections are used to assess the effect of compaction."
+  },
+  {
+   "source": "verbatim tail",
+   "relation": "improves_on",
+   "target": "widening the window",
+   "quote": "Preserving a verbatim tail dominates widening the window.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says verbatim tail dominates widening the window."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

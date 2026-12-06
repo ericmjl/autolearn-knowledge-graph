@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1043,
+ "completion_tokens": 890,
+ "reasoning_tokens": 680,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.2,
+ "completion_tokens_all": 890,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Codex",
+   "relation": "contrasts_with",
+   "target": "Claude Code",
+   "verdict": "supported",
+   "reason": "Quote sets Codex and Claude Code against each other with different abstraction styles."
+  },
+  {
+   "id": 1,
+   "source": "reusable dynamic permissions",
+   "relation": "contrasts_with",
+   "target": "CapScope",
+   "verdict": "supported",
+   "reason": "Quote contrasts CapScope defenses with reusable dynamic permissions enabling attacks."
+  },
+  {
+   "id": 2,
+   "source": "allow-rules",
+   "relation": "measured_by",
+   "target": "58%",
+   "verdict": "supported",
+   "reason": "Quote reports allow-rules elicited in 58% of experimental instances."
+  },
+  {
+   "id": 3,
+   "source": "Permission Acquisition",
+   "relation": "part_of",
+   "target": "two-stage framework",
+   "verdict": "supported",
+   "reason": "Quote lists Permission Acquisition as a component of the two-stage framework."
+  },
+  {
+   "id": 4,
+   "source": "Authority Reuse",
+   "relation": "part_of",
+   "target": "two-stage framework",
+   "verdict": "supported",
+   "reason": "Quote lists Authority Reuse as a component of the two-stage framework."
+  }
+ ]
+}

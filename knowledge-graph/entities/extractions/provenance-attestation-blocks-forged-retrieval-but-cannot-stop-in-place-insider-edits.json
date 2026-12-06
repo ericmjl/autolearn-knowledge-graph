@@ -1,0 +1,160 @@
+{
+ "note": "provenance-attestation-blocks-forged-retrieval-but-cannot-stop-in-place-insider-edits",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "52ff6a56a40a4352",
+ "extracted_at": "2026-12-05T18:11:52-05:00",
+ "prompt_tokens": 1604,
+ "completion_tokens": 5503,
+ "reasoning_tokens": 3969,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 106.4,
+ "completion_tokens_all": 5503,
+ "entities": [
+  {
+   "name": "RAGShield",
+   "type": "Tool",
+   "quote": "RAGShield treats knowledge base poisoning as a software supply chain attack"
+  },
+  {
+   "name": "Provenance attestation",
+   "type": "Concept",
+   "quote": "Provenance attestation blocks forged retrieval but cannot stop in-place insider edits"
+  },
+  {
+   "name": "in-place insider edits",
+   "type": "Concept",
+   "quote": "Provenance attestation blocks forged retrieval but cannot stop in-place insider edits"
+  },
+  {
+   "name": "C2PA-inspired cryptographic attestation",
+   "type": "Method",
+   "quote": "C2PA-inspired cryptographic attestation at ingestion"
+  },
+  {
+   "name": "cross-source contradiction detector",
+   "type": "Method",
+   "quote": "RAGShield layers a cross-source contradiction detector on newly ingested documents"
+  },
+  {
+   "name": "Natural Questions",
+   "type": "Dataset",
+   "quote": "RAGShield reports 0.0% attack success rate across six adversary tiers, including an adaptive RAGShield-aware adversary, with 0.0% false positive rate on a 500-passage Natural Questions corpus"
+  },
+  {
+   "name": "attack success rate",
+   "type": "Metric",
+   "quote": "RAGShield reports 0.0% attack success rate across six adversary tiers"
+  },
+  {
+   "name": "false positive rate",
+   "type": "Metric",
+   "quote": "RAGShield reports 0.0% attack success rate across six adversary tiers, including an adaptive RAGShield-aware adversary, with 0.0% false positive rate on a 500-passage Natural Questions corpus"
+  },
+  {
+   "name": "bootstrapping levels",
+   "type": "Concept",
+   "quote": "Where signing infrastructure is weak, graduate the bootstrapping levels: TLS URL verification capped at 0.5, hash pinning at 0.6, cross-source verification at 0.8, and full C2PA-style attestation at 1.0."
+  },
+  {
+   "name": "TLS URL verification",
+   "type": "Method",
+   "quote": "Where signing infrastructure is weak, graduate the bootstrapping levels: TLS URL verification capped at 0.5, hash pinning at 0.6, cross-source verification at 0.8, and full C2PA-style attestation at 1.0."
+  },
+  {
+   "name": "hash pinning",
+   "type": "Method",
+   "quote": "Where signing infrastructure is weak, graduate the bootstrapping levels: TLS URL verification capped at 0.5, hash pinning at 0.6, cross-source verification at 0.8, and full C2PA-style attestation at 1.0."
+  },
+  {
+   "name": "cross-source verification",
+   "type": "Method",
+   "quote": "Where signing infrastructure is weak, graduate the bootstrapping levels: TLS URL verification capped at 0.5, hash pinning at 0.6, cross-source verification at 0.8, and full C2PA-style attestation at 1.0."
+  }
+ ],
+ "relations": [
+  {
+   "source": "C2PA-inspired cryptographic attestation",
+   "relation": "part_of",
+   "target": "RAGShield",
+   "quote": "RAGShield treats knowledge base poisoning as a software supply chain attack: C2PA-inspired cryptographic attestation at ingestion",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists attestation as RAGShield's ingestion mechanism."
+  },
+  {
+   "source": "cross-source contradiction detector",
+   "relation": "part_of",
+   "target": "RAGShield",
+   "quote": "RAGShield layers a cross-source contradiction detector on newly ingested documents",
+   "verifier": "supported",
+   "verifier_reason": "Quote says RAGShield layers the detector on documents."
+  },
+  {
+   "source": "Provenance attestation",
+   "relation": "contrasts_with",
+   "target": "in-place insider edits",
+   "quote": "Provenance attestation blocks forged retrieval but cannot stop in-place insider edits",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts what attestation blocks versus cannot stop."
+  },
+  {
+   "source": "RAGShield",
+   "relation": "evaluated_on",
+   "target": "Natural Questions",
+   "quote": "RAGShield reports 0.0% attack success rate across six adversary tiers, including an adaptive RAGShield-aware adversary, with 0.0% false positive rate on a 500-passage Natural Questions corpus",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports false positive rate on Natural Questions corpus."
+  },
+  {
+   "source": "RAGShield",
+   "relation": "measured_by",
+   "target": "attack success rate",
+   "quote": "RAGShield reports 0.0% attack success rate across six adversary tiers",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports attack success rate across adversary tiers."
+  },
+  {
+   "source": "RAGShield",
+   "relation": "measured_by",
+   "target": "false positive rate",
+   "quote": "RAGShield reports 0.0% attack success rate across six adversary tiers, including an adaptive RAGShield-aware adversary, with 0.0% false positive rate on a 500-passage Natural Questions corpus",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports false positive rate on corpus."
+  },
+  {
+   "source": "TLS URL verification",
+   "relation": "part_of",
+   "target": "bootstrapping levels",
+   "quote": "Where signing infrastructure is weak, graduate the bootstrapping levels: TLS URL verification capped at 0.5, hash pinning at 0.6, cross-source verification at 0.8, and full C2PA-style attestation at 1.0.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists TLS URL verification as a bootstrapping level."
+  },
+  {
+   "source": "hash pinning",
+   "relation": "part_of",
+   "target": "bootstrapping levels",
+   "quote": "Where signing infrastructure is weak, graduate the bootstrapping levels: TLS URL verification capped at 0.5, hash pinning at 0.6, cross-source verification at 0.8, and full C2PA-style attestation at 1.0.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists hash pinning as a bootstrapping level."
+  },
+  {
+   "source": "cross-source verification",
+   "relation": "part_of",
+   "target": "bootstrapping levels",
+   "quote": "Where signing infrastructure is weak, graduate the bootstrapping levels: TLS URL verification capped at 0.5, hash pinning at 0.6, cross-source verification at 0.8, and full C2PA-style attestation at 1.0.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists cross-source verification as a bootstrapping level."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

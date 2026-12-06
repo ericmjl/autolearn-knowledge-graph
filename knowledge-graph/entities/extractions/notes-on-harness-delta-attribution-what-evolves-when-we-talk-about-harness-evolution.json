@@ -1,0 +1,176 @@
+{
+ "note": "notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "13287228d10cf8da",
+ "extracted_at": "2026-12-05T02:33:10-05:00",
+ "prompt_tokens": 2000,
+ "completion_tokens": 5226,
+ "reasoning_tokens": 3899,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 120.6,
+ "completion_tokens_all": 5226,
+ "entities": [
+  {
+   "name": "Harness-Delta Attribution",
+   "type": "Concept",
+   "quote": "Harness-Delta Attribution (HDA) decomposes the score gain from harness evolution into three mechanisms"
+  },
+  {
+   "name": "overfitting",
+   "type": "Concept",
+   "quote": "overfitting (task-specific shortcuts that do not transfer)"
+  },
+  {
+   "name": "test-time scaling",
+   "type": "Concept",
+   "quote": "test-time scaling (extra inference compute the baseline can match by budget-matching)"
+  },
+  {
+   "name": "generalizable improvement",
+   "type": "Concept",
+   "quote": "generalizable improvement (the residual)"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "with Claude Code (Opus 4.8) as proposer"
+  },
+  {
+   "name": "LiveMath",
+   "type": "Dataset",
+   "quote": "on LiveMath, CREATE, ALFWorld, and SWE-bench Verified"
+  },
+  {
+   "name": "CREATE",
+   "type": "Dataset",
+   "quote": "CREATE gains are mostly test-time scaling."
+  },
+  {
+   "name": "ALFWorld",
+   "type": "Dataset",
+   "quote": "ALFWorld gains are 98% overfitting."
+  },
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "SWE-bench Verified is where evolution produces the most faithful gains"
+  },
+  {
+   "name": "Validation-based selection",
+   "type": "Method",
+   "quote": "Validation-based selection offers limited protection."
+  },
+  {
+   "name": "Qwen3-4B-Instruct-2507",
+   "type": "Tool",
+   "quote": "Validation-selected Qwen3-4B-Instruct-2507 improves held-out test from 4% to 22%"
+  }
+ ],
+ "relations": [
+  {
+   "source": "overfitting",
+   "relation": "part_of",
+   "target": "Harness-Delta Attribution",
+   "quote": "Harness-Delta Attribution (HDA) decomposes the score gain from harness evolution into three mechanisms: overfitting (task-specific shortcuts that do not transfer), test-time scaling (extra inference compute the baseline can match by budget-matching), and generalizable improvement (the residual).",
+   "verifier": "supported",
+   "verifier_reason": "HDA decomposes score gain into three mechanisms, listing overfitting as one."
+  },
+  {
+   "source": "test-time scaling",
+   "relation": "part_of",
+   "target": "Harness-Delta Attribution",
+   "quote": "Harness-Delta Attribution (HDA) decomposes the score gain from harness evolution into three mechanisms: overfitting (task-specific shortcuts that do not transfer), test-time scaling (extra inference compute the baseline can match by budget-matching), and generalizable improvement (the residual).",
+   "verifier": "supported",
+   "verifier_reason": "HDA decomposes score gain into three mechanisms, listing test-time scaling as one."
+  },
+  {
+   "source": "generalizable improvement",
+   "relation": "part_of",
+   "target": "Harness-Delta Attribution",
+   "quote": "Harness-Delta Attribution (HDA) decomposes the score gain from harness evolution into three mechanisms: overfitting (task-specific shortcuts that do not transfer), test-time scaling (extra inference compute the baseline can match by budget-matching), and generalizable improvement (the residual).",
+   "verifier": "supported",
+   "verifier_reason": "HDA decomposes score gain into three mechanisms, listing generalizable improvement as one."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Meta-Harness",
+    "type": "Method",
+    "quote": "Meta-Harness-style evolution"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Meta-Harness",
+    "relation": "uses",
+    "target": "Claude Code",
+    "quote": "evaluate Meta-Harness-style evolution with Claude Code (Opus 4.8) as proposer"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Meta-Harness",
+    "relation": "evaluated_on",
+    "target": "LiveMath",
+    "quote": "evaluate Meta-Harness-style evolution with Claude Code (Opus 4.8) as proposer on LiveMath, CREATE, ALFWorld, and SWE-bench Verified"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Meta-Harness",
+    "relation": "evaluated_on",
+    "target": "CREATE",
+    "quote": "evaluate Meta-Harness-style evolution with Claude Code (Opus 4.8) as proposer on LiveMath, CREATE, ALFWorld, and SWE-bench Verified"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Meta-Harness",
+    "relation": "evaluated_on",
+    "target": "ALFWorld",
+    "quote": "evaluate Meta-Harness-style evolution with Claude Code (Opus 4.8) as proposer on LiveMath, CREATE, ALFWorld, and SWE-bench Verified"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Meta-Harness",
+    "relation": "evaluated_on",
+    "target": "SWE-bench Verified",
+    "quote": "evaluate Meta-Harness-style evolution with Claude Code (Opus 4.8) as proposer on LiveMath, CREATE, ALFWorld, and SWE-bench Verified"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Qwen3-4B-Instruct-2507",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "quote": "SWE-bench Verified is where evolution produces the most faithful gains, mainly for weaker executors. Validation-selected Qwen3-4B-Instruct-2507 improves held-out test from 4% to 22%",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions SWE-bench Verified and Qwen, but does not explicitly say Qwen was evaluated on it."
+  }
+ ]
+}

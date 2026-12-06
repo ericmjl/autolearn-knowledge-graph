@@ -1,0 +1,124 @@
+{
+ "note": "notes-on-sure-rag-sufficiency-and-uncertainty-aware-evidence-verification-for-selective-retrieval",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1099fe54f6656fac",
+ "extracted_at": "2026-12-05T11:46:25-05:00",
+ "prompt_tokens": 1978,
+ "completion_tokens": 2688,
+ "reasoning_tokens": 1715,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 43.5,
+ "completion_tokens_all": 2688,
+ "entities": [
+  {
+   "name": "SURE-RAG",
+   "type": "Method",
+   "quote": "SURE-RAG treats evidence sufficiency in retrieval-augmented generation as a set-level property rather than a per-passage entailment score."
+  },
+  {
+   "name": "HotpotQA-RAG v3",
+   "type": "Dataset",
+   "quote": "HotpotQA-RAG v3 isolates controlled evidence-sufficiency conditions."
+  },
+  {
+   "name": "HaluBench",
+   "type": "Dataset",
+   "quote": "On HaluBench binary safe/unsafe detection the ranking reverses"
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "contrasted with GPT-4o on HaluBench to map the boundary"
+  },
+  {
+   "name": "DeBERTa mean-pooling",
+   "type": "Method",
+   "quote": "well above DeBERTa mean-pooling (0.6516) and GPT-4o (0.7284)"
+  },
+  {
+   "name": "Macro-F1",
+   "type": "Metric",
+   "quote": "Calibrated SURE-RAG reaches 0.9075 Macro-F1 (raw 0.8951)"
+  },
+  {
+   "name": "Risk@30",
+   "type": "Metric",
+   "quote": "At 30% coverage, SURE-RAG reaches Risk@30 of 0.1642"
+  },
+  {
+   "name": "unsafe-F1",
+   "type": "Metric",
+   "quote": "SURE-RAG 0.3343 vs GPT-4o 0.7389 unsafe-F1"
+  }
+ ],
+ "relations": [
+  {
+   "source": "SURE-RAG",
+   "relation": "evaluated_on",
+   "target": "HotpotQA-RAG v3",
+   "quote": "Calibrated SURE-RAG reaches 0.9075 Macro-F1 (raw 0.8951) on HotpotQA-RAG v3",
+   "verifier": "supported",
+   "verifier_reason": "Quote states SURE-RAG reaches a score on HotpotQA-RAG v3."
+  },
+  {
+   "source": "SURE-RAG",
+   "relation": "evaluated_on",
+   "target": "HaluBench",
+   "quote": "On HaluBench binary safe/unsafe detection the ranking reverses (SURE-RAG 0.3343 vs GPT-4o 0.7389 unsafe-F1",
+   "verifier": "supported",
+   "verifier_reason": "Quote places SURE-RAG in HaluBench binary safe/unsafe detection."
+  },
+  {
+   "source": "SURE-RAG",
+   "relation": "measured_by",
+   "target": "Macro-F1",
+   "quote": "Calibrated SURE-RAG reaches 0.9075 Macro-F1 (raw 0.8951)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports SURE-RAG's Macro-F1 value."
+  },
+  {
+   "source": "SURE-RAG",
+   "relation": "measured_by",
+   "target": "Risk@30",
+   "quote": "At 30% coverage, SURE-RAG reaches Risk@30 of 0.1642",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports SURE-RAG's Risk@30 value."
+  },
+  {
+   "source": "SURE-RAG",
+   "relation": "measured_by",
+   "target": "unsafe-F1",
+   "quote": "SURE-RAG 0.3343 vs GPT-4o 0.7389 unsafe-F1",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports SURE-RAG's unsafe-F1 value."
+  },
+  {
+   "source": "SURE-RAG",
+   "relation": "improves_on",
+   "target": "DeBERTa mean-pooling",
+   "quote": "Calibrated SURE-RAG reaches 0.9075 Macro-F1 (raw 0.8951) on HotpotQA-RAG v3, well above DeBERTa mean-pooling (0.6516)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says SURE-RAG is well above DeBERTa mean-pooling."
+  },
+  {
+   "source": "SURE-RAG",
+   "relation": "contrasts_with",
+   "target": "GPT-4o",
+   "quote": "SURE-RAG 0.3343 vs GPT-4o 0.7389 unsafe-F1",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets SURE-RAG against GPT-4o with \"vs\"."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,101 @@
+{
+ "note": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f299e9b30419b75f",
+ "extracted_at": "2026-12-04T10:29:26-05:00",
+ "prompt_tokens": 1456,
+ "completion_tokens": 2021,
+ "reasoning_tokens": 1312,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 35.2,
+ "completion_tokens_all": 2021,
+ "entities": [
+  {
+   "name": "Adaptive delegation",
+   "type": "Concept",
+   "quote": "Adaptive delegation compounds skill loss past the single-session effect"
+  },
+  {
+   "name": "Skill loss",
+   "type": "Concept",
+   "quote": "Adaptive delegation compounds skill loss past the single-session effect"
+  },
+  {
+   "name": "Anthropic one-shot 17% gap",
+   "type": "Concept",
+   "quote": "The Anthropic one-shot 17% gap (50% vs 67%, Cohen's d=0.738) is the visible first step of that loop"
+  },
+  {
+   "name": "Cohen's d",
+   "type": "Metric",
+   "quote": "The Anthropic one-shot 17% gap (50% vs 67%, Cohen's d=0.738) is the visible first step of that loop"
+  },
+  {
+   "name": "Fixed delegation",
+   "type": "Concept",
+   "quote": "Fixed delegation yields a one-dimensional learning-decay process with a single stable equilibrium"
+  },
+  {
+   "name": "AI assistance",
+   "type": "Concept",
+   "quote": "AI assistance can improve short-run performance while producing worse long-run performance than a no-AI baseline"
+  },
+  {
+   "name": "no-AI baseline",
+   "type": "Concept",
+   "quote": "AI assistance can improve short-run performance while producing worse long-run performance than a no-AI baseline"
+  },
+  {
+   "name": "Path Dependence under Adaptive AI Delegation",
+   "type": "Paper",
+   "quote": "Path Dependence under Adaptive AI Delegation | Oscholar"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Adaptive delegation",
+   "relation": "contrasts_with",
+   "target": "Fixed delegation",
+   "quote": "Fixed delegation yields a one-dimensional learning-decay process with a single stable equilibrium. Adaptive delegation yields two attracting equilibria",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets fixed and adaptive delegation against each other."
+  },
+  {
+   "source": "Anthropic one-shot 17% gap",
+   "relation": "measured_by",
+   "target": "Cohen's d",
+   "quote": "The Anthropic one-shot 17% gap (50% vs 67%, Cohen's d=0.738) is the visible first step of that loop",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Cohen's d=0.738 for the Anthropic one-shot gap."
+  },
+  {
+   "source": "AI assistance",
+   "relation": "contrasts_with",
+   "target": "no-AI baseline",
+   "quote": "AI assistance can improve short-run performance while producing worse long-run performance than a no-AI baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts AI assistance with the no-AI baseline."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Adaptive delegation",
+   "relation": "part_of",
+   "target": "Skill loss",
+   "quote": "Adaptive delegation compounds skill loss past the single-session effect",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says adaptive delegation compounds skill loss, not that it is part of it."
+  }
+ ]
+}

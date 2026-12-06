@@ -1,0 +1,146 @@
+{
+ "note": "dynamic-per-query-alpha-beats-fixed-hybrid-weighting",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7c42eaf3028f187b",
+ "extracted_at": "2026-12-04T12:48:05-05:00",
+ "prompt_tokens": 1583,
+ "completion_tokens": 4077,
+ "reasoning_tokens": 3060,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 100.8,
+ "completion_tokens_all": 4077,
+ "entities": [
+  {
+   "name": "Dynamic per-query alpha",
+   "type": "Method",
+   "quote": "Dynamic per-query alpha beats fixed hybrid weighting in retrieval."
+  },
+  {
+   "name": "fixed hybrid weighting",
+   "type": "Method",
+   "quote": "Dynamic per-query alpha beats fixed hybrid weighting in retrieval."
+  },
+  {
+   "name": "DAT",
+   "type": "Method",
+   "quote": "DAT scores the top-1 result from each retriever with an LLM on a 0-5 effectiveness rubric"
+  },
+  {
+   "name": "LLM",
+   "type": "Tool",
+   "quote": "DAT scores the top-1 result from each retriever with an LLM on a 0-5 effectiveness rubric"
+  },
+  {
+   "name": "0-5 effectiveness rubric",
+   "type": "Metric",
+   "quote": "DAT scores the top-1 result from each retriever with an LLM on a 0-5 effectiveness rubric"
+  },
+  {
+   "name": "Precision@1",
+   "type": "Metric",
+   "quote": "DAT beats fixed hybrid by roughly 5-7.5 points of Precision@1"
+  },
+  {
+   "name": "hybrid-sensitive subset",
+   "type": "Dataset",
+   "quote": "On the hybrid-sensitive subset (queries where BM25 and dense rankings actually differ), DAT beats fixed hybrid"
+  },
+  {
+   "name": "RAG poisoning",
+   "type": "Concept",
+   "quote": "hybrid retrieval is the first-line defense against RAG poisoning"
+  },
+  {
+   "name": "v2 Frontier-DAT extension",
+   "type": "Method",
+   "quote": "the v2 Frontier-DAT extension replaces weight prediction with selection over executable outcomes"
+  },
+  {
+   "name": "14B open model",
+   "type": "Tool",
+   "quote": "with even a 14B open model gaining about 5.4 points over the fixed alpha = 0.6 baseline"
+  },
+  {
+   "name": "fixed alpha = 0.6 baseline",
+   "type": "Concept",
+   "quote": "with even a 14B open model gaining about 5.4 points over the fixed alpha = 0.6 baseline"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Dynamic per-query alpha",
+   "relation": "improves_on",
+   "target": "fixed hybrid weighting",
+   "quote": "Dynamic per-query alpha beats fixed hybrid weighting in retrieval.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says dynamic per-query alpha beats fixed hybrid weighting."
+  },
+  {
+   "source": "DAT",
+   "relation": "uses",
+   "target": "LLM",
+   "quote": "DAT scores the top-1 result from each retriever with an LLM on a 0-5 effectiveness rubric",
+   "verifier": "supported",
+   "verifier_reason": "Quote says DAT scores results with an LLM.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "DAT",
+   "relation": "measured_by",
+   "target": "Precision@1",
+   "quote": "DAT beats fixed hybrid by roughly 5-7.5 points of Precision@1",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports DAT's gain in Precision@1 points."
+  },
+  {
+   "source": "DAT",
+   "relation": "evaluated_on",
+   "target": "hybrid-sensitive subset",
+   "quote": "On the hybrid-sensitive subset (queries where BM25 and dense rankings actually differ), DAT beats fixed hybrid",
+   "verifier": "supported",
+   "verifier_reason": "Quote places DAT's result on the hybrid-sensitive subset."
+  },
+  {
+   "source": "14B open model",
+   "relation": "improves_on",
+   "target": "fixed alpha = 0.6 baseline",
+   "quote": "with even a 14B open model gaining about 5.4 points over the fixed alpha = 0.6 baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote says 14B open model gains over fixed alpha baseline."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "v2 Frontier-DAT extension",
+    "relation": "improves_on",
+    "target": "DAT",
+    "quote": "the v2 Frontier-DAT extension replaces weight prediction with selection over executable outcomes"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "DAT",
+   "relation": "uses",
+   "target": "0-5 effectiveness rubric",
+   "quote": "DAT scores the top-1 result from each retriever with an LLM on a 0-5 effectiveness rubric",
+   "verifier": "supported",
+   "verifier_reason": "Quote says DAT scores on a 0-5 effectiveness rubric.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

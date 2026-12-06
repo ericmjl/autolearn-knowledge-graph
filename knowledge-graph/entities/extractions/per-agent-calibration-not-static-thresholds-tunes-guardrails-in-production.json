@@ -1,0 +1,145 @@
+{
+ "note": "per-agent-calibration-not-static-thresholds-tunes-guardrails-in-production",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "caf3eda799502c91",
+ "extracted_at": "2026-12-05T17:18:38-05:00",
+ "prompt_tokens": 1552,
+ "completion_tokens": 5512,
+ "reasoning_tokens": 4351,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 296.1,
+ "completion_tokens_all": 17512,
+ "entities": [
+  {
+   "name": "Per-agent calibration",
+   "type": "Concept",
+   "quote": "Per-agent calibration, not static thresholds, is what makes risk-calibrated guardrails hold up in production."
+  },
+  {
+   "name": "Static thresholds",
+   "type": "Concept",
+   "quote": "Per-agent calibration, not static thresholds, is what makes risk-calibrated guardrails hold up in production."
+  },
+  {
+   "name": "Risk-calibrated guardrails",
+   "type": "Concept",
+   "quote": "Per-agent calibration, not static thresholds, is what makes risk-calibrated guardrails hold up in production."
+  },
+  {
+   "name": "Closed loop",
+   "type": "Concept",
+   "quote": "The mechanism is a closed loop: shadow-mode deployment and traffic replay measure false blocks and false allows against real agent behavior"
+  },
+  {
+   "name": "Shadow-mode deployment",
+   "type": "Method",
+   "quote": "The mechanism is a closed loop: shadow-mode deployment and traffic replay measure false blocks and false allows against real agent behavior"
+  },
+  {
+   "name": "Traffic replay",
+   "type": "Method",
+   "quote": "The mechanism is a closed loop: shadow-mode deployment and traffic replay measure false blocks and false allows against real agent behavior"
+  },
+  {
+   "name": "Small judge",
+   "type": "Method",
+   "quote": "a purpose-built small judge makes 100%-of-traffic evaluation affordable"
+  },
+  {
+   "name": "Registry-AI Guard-runtime-hook split",
+   "type": "Tool",
+   "quote": "Uber adds the moving pieces the sampled note lacks: the Registry-AI Guard-runtime-hook split"
+  },
+  {
+   "name": "Continuous-assurance loop",
+   "type": "Method",
+   "quote": "a continuous-assurance loop that replays recorded traces against candidate guardrails before enforcement"
+  },
+  {
+   "name": "Uber",
+   "type": "Organization",
+   "quote": "Uber adds the moving pieces the sampled note lacks: the Registry-AI Guard-runtime-hook split"
+  },
+  {
+   "name": "5-10% factual inconsistency",
+   "type": "Concept",
+   "quote": "even full-traffic evaluation misses the 5-10% factual inconsistency that inheres in RAG and prompt-engineered systems"
+  },
+  {
+   "name": "RAG",
+   "type": "Method",
+   "quote": "even full-traffic evaluation misses the 5-10% factual inconsistency that inheres in RAG and prompt-engineered systems"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Risk-calibrated guardrails",
+   "relation": "depends_on",
+   "target": "Per-agent calibration",
+   "quote": "Per-agent calibration, not static thresholds, is what makes risk-calibrated guardrails hold up in production.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says per-agent calibration is what makes guardrails hold up."
+  },
+  {
+   "source": "Per-agent calibration",
+   "relation": "contrasts_with",
+   "target": "Static thresholds",
+   "quote": "Per-agent calibration, not static thresholds, is what makes risk-calibrated guardrails hold up in production.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts per-agent calibration with static thresholds."
+  },
+  {
+   "source": "Shadow-mode deployment",
+   "relation": "part_of",
+   "target": "Closed loop",
+   "quote": "The mechanism is a closed loop: shadow-mode deployment and traffic replay measure false blocks and false allows against real agent behavior",
+   "verifier": "supported",
+   "verifier_reason": "Shadow-mode deployment is listed as part of the closed loop."
+  },
+  {
+   "source": "Traffic replay",
+   "relation": "part_of",
+   "target": "Closed loop",
+   "quote": "The mechanism is a closed loop: shadow-mode deployment and traffic replay measure false blocks and false allows against real agent behavior",
+   "verifier": "supported",
+   "verifier_reason": "Traffic replay is listed as part of the closed loop."
+  },
+  {
+   "source": "Registry-AI Guard-runtime-hook split",
+   "relation": "proposed_by",
+   "target": "Uber",
+   "quote": "Uber adds the moving pieces the sampled note lacks: the Registry-AI Guard-runtime-hook split",
+   "verifier": "supported",
+   "verifier_reason": "Uber is said to add the Registry-AI Guard-runtime-hook split."
+  },
+  {
+   "source": "Continuous-assurance loop",
+   "relation": "proposed_by",
+   "target": "Uber",
+   "quote": "Uber adds the moving pieces the sampled note lacks: the Registry-AI Guard-runtime-hook split, local specialized models running in parallel to meet latency budgets, and a continuous-assurance loop",
+   "verifier": "supported",
+   "verifier_reason": "Uber is said to add the continuous-assurance loop."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Small judge",
+   "relation": "contrasts_with",
+   "target": "5-10% factual inconsistency",
+   "quote": "a purpose-built small judge makes 100%-of-traffic evaluation affordable, but even full-traffic evaluation misses the 5-10% factual inconsistency",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote contrasts affordable evaluation with missed factual inconsistency, not the judge itself."
+  }
+ ]
+}

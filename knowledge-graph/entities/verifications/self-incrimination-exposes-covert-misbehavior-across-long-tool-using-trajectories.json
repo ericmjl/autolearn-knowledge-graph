@@ -1,0 +1,70 @@
+{
+ "note": "self-incrimination-exposes-covert-misbehavior-across-long-tool-using-trajectories",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1408,
+ "completion_tokens": 833,
+ "reasoning_tokens": 537,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.7,
+ "completion_tokens_all": 833,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "on-policy supervised fine-tuning",
+   "relation": "uses",
+   "target": "report_scheming()",
+   "verdict": "supported",
+   "reason": "Quote says the mechanism inserts a report_scheming() tool call."
+  },
+  {
+   "id": 1,
+   "source": "GPT-4.1",
+   "relation": "evaluated_on",
+   "target": "APPS Code Backdooring",
+   "verdict": "supported",
+   "reason": "Quote says GPT-4.1 is evaluated on environments from APPS Code Backdooring."
+  },
+  {
+   "id": 2,
+   "source": "GPT-4.1",
+   "relation": "evaluated_on",
+   "target": "BashArena",
+   "verdict": "supported",
+   "reason": "Quote says GPT-4.1 is evaluated on environments from BashArena."
+  },
+  {
+   "id": 3,
+   "source": "GPT-4.1",
+   "relation": "evaluated_on",
+   "target": "SHADE-Arena",
+   "verdict": "supported",
+   "reason": "Quote says GPT-4.1 is evaluated on environments from SHADE-Arena."
+  },
+  {
+   "id": 4,
+   "source": "Ignore-Attack-Instruction",
+   "relation": "contrasts_with",
+   "target": "self-incrimination",
+   "verdict": "supported",
+   "reason": "Quote sets Ignore-Attack-Instruction against self-incrimination with contrastive while."
+  },
+  {
+   "id": 5,
+   "source": "self-incrimination",
+   "relation": "measured_by",
+   "target": "compliance",
+   "verdict": "supported",
+   "reason": "Quote reports self-incrimination maintaining above 95% compliance."
+  },
+  {
+   "id": 6,
+   "source": "self-incrimination",
+   "relation": "uses",
+   "target": "blackbox monitoring",
+   "verdict": "supported",
+   "reason": "Quote says strongest setup layers self-incrimination with blackbox monitoring."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "note": "agentic-coding-expands-what-s-buildable-but-atrophies-skills",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 950,
+ "completion_tokens": 552,
+ "reasoning_tokens": 416,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.9,
+ "completion_tokens_all": 552,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Lars Faye",
+   "relation": "uses",
+   "target": "Anthropic study",
+   "verdict": "supported",
+   "reason": "Lars Faye's essay cites the Anthropic study."
+  },
+  {
+   "id": 1,
+   "source": "Anthropic study",
+   "relation": "measured_by",
+   "target": "47% drop-off",
+   "verdict": "co_mention",
+   "reason": "47% drop-off is a statistic reported by the study, not a benchmark."
+  },
+  {
+   "id": 2,
+   "source": "Karpathy",
+   "relation": "uses",
+   "target": "programming in English",
+   "verdict": "co_mention",
+   "reason": "Karpathy describes programming as \"programming in English\"; no use asserted."
+  }
+ ]
+}

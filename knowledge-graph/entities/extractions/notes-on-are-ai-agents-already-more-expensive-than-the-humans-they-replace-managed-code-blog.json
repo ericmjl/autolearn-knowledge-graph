@@ -1,0 +1,95 @@
+{
+ "note": "notes-on-are-ai-agents-already-more-expensive-than-the-humans-they-replace-managed-code-blog",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "22cc7e82242653f1",
+ "extracted_at": "2026-12-04T21:12:02-05:00",
+ "prompt_tokens": 1634,
+ "completion_tokens": 4250,
+ "reasoning_tokens": 3669,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 112.4,
+ "completion_tokens_all": 4250,
+ "entities": [
+  {
+   "name": "Are AI agents already more expensive than the humans they replace?",
+   "type": "Paper",
+   "quote": "Notes on: Are AI agents already more expensive than the humans they replace? | Managed Code Blog"
+  },
+  {
+   "name": "Managed Code",
+   "type": "Organization",
+   "quote": "According to Managed Code's 2026 write-up"
+  },
+  {
+   "name": "cost per accepted result",
+   "type": "Metric",
+   "quote": "all measured as cost per accepted result rather than cost per token"
+  },
+  {
+   "name": "cost per token",
+   "type": "Metric",
+   "quote": "all measured as cost per accepted result rather than cost per token"
+  },
+  {
+   "name": "automated verification",
+   "type": "Method",
+   "quote": "replacing manual review with automated verification"
+  },
+  {
+   "name": "MCAF framework",
+   "type": "Tool",
+   "quote": "verify automatically via tests and quality gates (the MCAF framework)"
+  },
+  {
+   "name": "escalation rate",
+   "type": "Metric",
+   "quote": "escalate hard cases while watching the escalation rate as the budget line"
+  },
+  {
+   "name": "bounded, verifiable tasks",
+   "type": "Concept",
+   "quote": "scoping them to bounded, verifiable tasks"
+  },
+  {
+   "name": "token control",
+   "type": "Concept",
+   "quote": "The levers are scope, routing, automated verification, and token control."
+  },
+  {
+   "name": "hidden second bill",
+   "type": "Concept",
+   "quote": "teams also pay a hidden second bill for the humans who still monitor"
+  }
+ ],
+ "relations": [
+  {
+   "source": "cost per accepted result",
+   "relation": "contrasts_with",
+   "target": "cost per token",
+   "quote": "all measured as cost per accepted result rather than cost per token",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts \"cost per accepted result\" with \"cost per token\" (\"rather than\")."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Are AI agents already more expensive than the humans they replace?",
+   "relation": "proposed_by",
+   "target": "Managed Code",
+   "quote": "Notes on: Are AI agents already more expensive than the humans they replace? | Managed Code Blog",
+   "verifier": "co_mention",
+   "verifier_reason": "Title only pairs the question with Managed Code Blog; no clear assertion that Managed Code proposed it."
+  }
+ ]
+}

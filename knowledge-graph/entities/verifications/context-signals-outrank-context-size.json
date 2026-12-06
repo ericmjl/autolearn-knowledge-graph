@@ -1,0 +1,46 @@
+{
+ "note": "context-signals-outrank-context-size",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 962,
+ "completion_tokens": 399,
+ "reasoning_tokens": 248,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.3,
+ "completion_tokens_all": 399,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "context signals",
+   "relation": "improves_on",
+   "target": "context size",
+   "verdict": "supported",
+   "reason": "Quote says context signals outrank context size."
+  },
+  {
+   "id": 1,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "CLAUDE.md",
+   "verdict": "co_mention",
+   "reason": "Quote says CLAUDE.md is dropped, not used."
+  },
+  {
+   "id": 2,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "glob",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Claude Code pattern uses glob."
+  },
+  {
+   "id": 3,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "grep",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Claude Code pattern uses grep."
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "note": "notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e95dd97c56307787",
+ "extracted_at": "2026-12-04T10:09:31-05:00",
+ "prompt_tokens": 1956,
+ "completion_tokens": 6495,
+ "reasoning_tokens": 5525,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 260.1,
+ "completion_tokens_all": 18495,
+ "entities": [
+  {
+   "name": "SWE-MeM",
+   "type": "Method",
+   "quote": "SWE-MeM replaces the fixed threshold with a learned compression policy"
+  },
+  {
+   "name": "Codex CLI",
+   "type": "Tool",
+   "quote": "Codex CLI's static threshold-based compaction pays cache invalidation"
+  },
+  {
+   "name": "SWE-Bench Verified",
+   "type": "Dataset",
+   "quote": "On SWE-Bench Verified with a 32K budget"
+  },
+  {
+   "name": "Self-GC",
+   "type": "Method",
+   "quote": "Self-GC prunes 43.95% of prefix tokens"
+  },
+  {
+   "name": "Proprioceptive Dashboard",
+   "type": "Tool",
+   "quote": "The Proprioceptive Dashboard provides agents with a real-time token budget display"
+  },
+  {
+   "name": "TraceLab",
+   "type": "Organization",
+   "quote": "TraceLab's study of 350,000 LLM steps"
+  },
+  {
+   "name": "GRPO",
+   "type": "Method",
+   "quote": "memory-aware GRPO with trajectory splitting and step-level credit masks"
+  },
+  {
+   "name": "curriculum SFT",
+   "type": "Method",
+   "quote": "curriculum SFT (proactive triggers"
+  },
+  {
+   "name": "threshold-based compression",
+   "type": "Method",
+   "quote": "threshold-based compression doubles total token usage"
+  },
+  {
+   "name": "resolve rate",
+   "type": "Metric",
+   "quote": "highest resolve rate"
+  },
+  {
+   "name": "total token usage",
+   "type": "Metric",
+   "quote": "doubles total token usage"
+  },
+  {
+   "name": "prefix tokens",
+   "type": "Concept",
+   "quote": "prefix tokens accounting for 59.5% of total cost"
+  }
+ ],
+ "relations": [
+  {
+   "source": "SWE-MeM",
+   "relation": "uses",
+   "target": "curriculum SFT",
+   "quote": "SWE-MeM replaces the fixed threshold with a learned compression policy: the agent receives a compress tool that selects a span of its trajectory, replaces it with a summary, and appends remaining-work notes, trained via curriculum SFT",
+   "verifier": "supported",
+   "verifier_reason": "Quote says SWE-MeM is trained via curriculum SFT.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "SWE-MeM",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Verified",
+   "quote": "On SWE-Bench Verified with a 32K budget, threshold-based compression doubles total token usage (about 203.9% of baseline) and reduces resolve rates, while SWE-MeM achieves the highest resolve rate with fewer total tokens than the uncompressed baseline.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places SWE-MeM evaluation on SWE-Bench Verified."
+  },
+  {
+   "source": "SWE-MeM",
+   "relation": "measured_by",
+   "target": "resolve rate",
+   "quote": "while SWE-MeM achieves the highest resolve rate with fewer total tokens",
+   "verifier": "supported",
+   "verifier_reason": "Quote states SWE-MeM achieves the highest resolve rate."
+  },
+  {
+   "source": "SWE-MeM",
+   "relation": "improves_on",
+   "target": "threshold-based compression",
+   "quote": "Codex CLI's static threshold-based compaction pays cache invalidation, information loss, and cascading compaction as costs. SWE-MeM replaces the fixed threshold with a learned compression policy",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts costly threshold-based compaction with SWE-MeM's learned policy."
+  },
+  {
+   "source": "threshold-based compression",
+   "relation": "measured_by",
+   "target": "total token usage",
+   "quote": "threshold-based compression doubles total token usage (about 203.9% of baseline)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports threshold-based compression doubling total token usage."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Codex CLI",
+   "relation": "uses",
+   "target": "SWE-MeM",
+   "quote": "Codex CLI config can encode SWE-MeM principles today",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only says Codex CLI config can encode SWE-MeM principles."
+  }
+ ]
+}

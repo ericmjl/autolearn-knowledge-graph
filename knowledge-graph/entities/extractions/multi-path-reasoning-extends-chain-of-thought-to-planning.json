@@ -1,0 +1,109 @@
+{
+ "note": "multi-path-reasoning-extends-chain-of-thought-to-planning",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "006e49237af5caee",
+ "extracted_at": "2026-12-04T09:26:02-05:00",
+ "prompt_tokens": 1362,
+ "completion_tokens": 5883,
+ "reasoning_tokens": 4922,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 103.1,
+ "completion_tokens_all": 5883,
+ "entities": [
+  {
+   "name": "Chain-of-thought",
+   "type": "Method",
+   "quote": "Chain-of-thought reasoning improves complex tasks"
+  },
+  {
+   "name": "Tree of Thoughts",
+   "type": "Method",
+   "quote": "Tree of Thoughts generalizes that approach by treating coherent units of text as intermediate problem-solving steps and exploring multiple reasoning paths"
+  },
+  {
+   "name": "Multi-path exploration",
+   "type": "Concept",
+   "quote": "deliberate multi-path exploration with lookahead and backtracking extends it to planning problems"
+  },
+  {
+   "name": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)",
+   "type": "Paper",
+   "quote": "In \"Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)\", generating a chain of thought significantly improves large language models"
+  },
+  {
+   "name": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+   "type": "Paper",
+   "quote": "In \"Tree of Thoughts: Deliberate Problem Solving with Large Language Models\", standard token-level left-to-right decoding falls short"
+  },
+  {
+   "name": "GSM8K",
+   "type": "Dataset",
+   "quote": "strong GSM8K results"
+  },
+  {
+   "name": "Game of 24",
+   "type": "Dataset",
+   "quote": "significant gains on Game of 24"
+  },
+  {
+   "name": "Google",
+   "type": "Organization",
+   "quote": "Wei et al., Google, 2022"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Tree of Thoughts",
+   "relation": "improves_on",
+   "target": "Chain-of-thought",
+   "quote": "Chain-of-thought prompting elicits intermediate reasoning steps that help large models on complex reasoning, while Tree of Thoughts generalizes that approach",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Tree of Thoughts generalizes Chain-of-thought approach."
+  },
+  {
+   "source": "Multi-path exploration",
+   "relation": "improves_on",
+   "target": "Chain-of-thought",
+   "quote": "Chain-of-thought reasoning improves complex tasks, but deliberate multi-path exploration with lookahead and backtracking extends it to planning problems.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says multi-path exploration extends Chain-of-thought to planning."
+  },
+  {
+   "source": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)",
+   "relation": "evaluated_on",
+   "target": "GSM8K",
+   "quote": "In \"Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)\", generating a chain of thought significantly improves large language models on arithmetic, commonsense, and symbolic reasoning, with reasoning emerging naturally in sufficiently large models and strong GSM8K results.",
+   "verifier": "supported",
+   "verifier_reason": "Quote cites strong GSM8K results for the paper."
+  },
+  {
+   "source": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+   "relation": "evaluated_on",
+   "target": "Game of 24",
+   "quote": "In \"Tree of Thoughts: Deliberate Problem Solving with Large Language Models\", standard token-level left-to-right decoding falls short when tasks require exploration, strategic lookahead, or pivotal early decisions; ToT lets models self-evaluate choices, look ahead, and backtrack, with significant gains on Game of 24, Creative Writing, and Mini Crosswords.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports significant gains on Game of 24."
+  },
+  {
+   "source": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)",
+   "relation": "proposed_by",
+   "target": "Google",
+   "quote": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)",
+   "verifier": "supported",
+   "verifier_reason": "Title attributes the paper to Wei et al., Google."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 5
+ },
+ "checks_version": "c3",
+ "rejected_by_verifier": []
+}

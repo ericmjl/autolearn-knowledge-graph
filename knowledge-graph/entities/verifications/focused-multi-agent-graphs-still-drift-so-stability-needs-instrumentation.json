@@ -1,0 +1,54 @@
+{
+ "note": "focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1107,
+ "completion_tokens": 538,
+ "reasoning_tokens": 341,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.7,
+ "completion_tokens_all": 538,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Event Monitor",
+   "relation": "part_of",
+   "target": "SentinelAgent",
+   "verdict": "supported",
+   "reason": "Quote lists Event Monitor as a SentinelAgent component."
+  },
+  {
+   "id": 1,
+   "source": "Behavior Analyzer",
+   "relation": "part_of",
+   "target": "SentinelAgent",
+   "verdict": "supported",
+   "reason": "Quote lists Behavior Analyzer as a SentinelAgent component."
+  },
+  {
+   "id": 2,
+   "source": "Risk Responder",
+   "relation": "part_of",
+   "target": "SentinelAgent",
+   "verdict": "supported",
+   "reason": "Quote lists Risk Responder as a SentinelAgent component."
+  },
+  {
+   "id": 3,
+   "source": "SentinelAgent",
+   "relation": "uses",
+   "target": "dynamic interaction graph",
+   "verdict": "supported",
+   "reason": "Quote says SentinelAgent execution is modeled as a dynamic interaction graph."
+  },
+  {
+   "id": 4,
+   "source": "Round-robin pipelines",
+   "relation": "contrasts_with",
+   "target": "central orchestrator",
+   "verdict": "supported",
+   "reason": "Quote sets round-robin pipelines and central orchestrator against each other."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-building-effective-agents-anthropic",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1132,
+ "completion_tokens": 787,
+ "reasoning_tokens": 562,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.4,
+ "completion_tokens_all": 787,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "simple, composable patterns",
+   "relation": "contrasts_with",
+   "target": "complex frameworks",
+   "verdict": "supported",
+   "reason": "Quote contrasts simple patterns with complex frameworks directly."
+  },
+  {
+   "id": 1,
+   "source": "Workflows",
+   "relation": "contrasts_with",
+   "target": "agents",
+   "verdict": "supported",
+   "reason": "Quote sets workflows and agents against each other."
+  },
+  {
+   "id": 2,
+   "source": "Augmented LLM",
+   "relation": "uses",
+   "target": "Model Context Protocol",
+   "verdict": "co_mention",
+   "reason": "MCP is only an example interface, not clearly used by Augmented LLM."
+  },
+  {
+   "id": 3,
+   "source": "parallelization",
+   "relation": "part_of",
+   "target": "Workflows",
+   "verdict": "supported",
+   "reason": "Parallelization is listed among common workflow patterns."
+  },
+  {
+   "id": 4,
+   "source": "Tool definitions",
+   "relation": "depends_on",
+   "target": "prompt-engineering",
+   "verdict": "supported",
+   "reason": "Tool definitions are said to need prompt-engineering attention."
+  },
+  {
+   "id": 5,
+   "source": "Frameworks",
+   "relation": "contrasts_with",
+   "target": "LLM APIs",
+   "verdict": "supported",
+   "reason": "Frameworks are contrasted with direct LLM APIs."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "note": "simple-composable-patterns-beat-complex-frameworks",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 952,
+ "completion_tokens": 443,
+ "reasoning_tokens": 314,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.9,
+ "completion_tokens_all": 443,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Simple composable patterns",
+   "relation": "improves_on",
+   "target": "Complex frameworks",
+   "verdict": "supported",
+   "reason": "Quote explicitly says simple patterns outperform complex frameworks."
+  },
+  {
+   "id": 1,
+   "source": "Building effective agents",
+   "relation": "contrasts_with",
+   "target": "Complex frameworks",
+   "verdict": "co_mention",
+   "reason": "Contrast is between simple patterns and complex frameworks, not the article."
+  },
+  {
+   "id": 2,
+   "source": "Building effective agents",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "Possessive \"Anthropic's\" attributes the article to Anthropic."
+  }
+ ]
+}

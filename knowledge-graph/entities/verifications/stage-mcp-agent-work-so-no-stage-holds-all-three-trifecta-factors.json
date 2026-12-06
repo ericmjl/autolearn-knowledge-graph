@@ -1,0 +1,54 @@
+{
+ "note": "stage-mcp-agent-work-so-no-stage-holds-all-three-trifecta-factors",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1098,
+ "completion_tokens": 1014,
+ "reasoning_tokens": 785,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.1,
+ "completion_tokens_all": 1014,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MCP-style agent",
+   "relation": "contrasts_with",
+   "target": "trifecta factors",
+   "verdict": "co_mention",
+   "reason": "Both appear, but quote only says split work so no stage holds all trifecta factors."
+  },
+  {
+   "id": 1,
+   "source": "kafka-debug research flow",
+   "relation": "part_of",
+   "target": "staging",
+   "verdict": "co_mention",
+   "reason": "Staging is named as the mechanism; flow is an example, not explicitly a part of staging."
+  },
+  {
+   "id": 2,
+   "source": "stages",
+   "relation": "depends_on",
+   "target": "human in the loop",
+   "verdict": "co_mention",
+   "reason": "Human reviews every stage, but quote does not say stages need the human to work."
+  },
+  {
+   "id": 3,
+   "source": "container",
+   "relation": "uses",
+   "target": "firewall allow-list",
+   "verdict": "supported",
+   "reason": "Container lets you mount only needed source code behind a firewall allow-list."
+  },
+  {
+   "id": 4,
+   "source": "kafka-debug research flow",
+   "relation": "uses",
+   "target": "web-search-only access",
+   "verdict": "supported",
+   "reason": "Stage two of the kafka-debug research flow runs with web-search-only access."
+  }
+ ]
+}

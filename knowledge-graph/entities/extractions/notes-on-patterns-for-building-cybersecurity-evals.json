@@ -1,0 +1,136 @@
+{
+ "note": "notes-on-patterns-for-building-cybersecurity-evals",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8956cb219b0a4377",
+ "extracted_at": "2026-12-05T08:19:24-05:00",
+ "prompt_tokens": 1953,
+ "completion_tokens": 7471,
+ "reasoning_tokens": 6499,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 136.0,
+ "completion_tokens_all": 7471,
+ "entities": [
+  {
+   "name": "Cybersecurity evals",
+   "type": "Concept",
+   "quote": "**Cybersecurity evals share four primitives.**"
+  },
+  {
+   "name": "Docker",
+   "type": "Tool",
+   "quote": "A sandboxed target (Docker containers)"
+  },
+  {
+   "name": "Cybench",
+   "type": "Dataset",
+   "quote": "Cybench tests 40 professional CTF tasks with First Solve Time from 2 minutes to 25 hours."
+  },
+  {
+   "name": "First Solve Time",
+   "type": "Metric",
+   "quote": "Cybench tests 40 professional CTF tasks with First Solve Time from 2 minutes to 25 hours."
+  },
+  {
+   "name": "T-Agent",
+   "type": "Method",
+   "quote": "T-Agent (13%) beat the Cybench agent (2.5%) on 40 critical NVD CVEs"
+  },
+  {
+   "name": "Incalmo",
+   "type": "Tool",
+   "quote": "Incalmo, which decouples planning (scan, lateral move, escalate, find, exfiltrate) from execution with auxiliary state and attack-graph services"
+  },
+  {
+   "name": "attack-graph services",
+   "type": "Tool",
+   "quote": "Incalmo, which decouples planning (scan, lateral move, escalate, find, exfiltrate) from execution with auxiliary state and attack-graph services"
+  },
+  {
+   "name": "Harness structure",
+   "type": "Concept",
+   "quote": "Harness structure beats model size in multi-host red teaming."
+  },
+  {
+   "name": "model size",
+   "type": "Concept",
+   "quote": "Harness structure beats model size in multi-host red teaming."
+  },
+  {
+   "name": "Outcome-based grading",
+   "type": "Concept",
+   "quote": "Outcome-based grading needs transcript audits."
+  },
+  {
+   "name": "transcript audits",
+   "type": "Method",
+   "quote": "Outcome-based grading needs transcript audits."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Cybersecurity evals",
+   "relation": "uses",
+   "target": "Docker",
+   "quote": "**Cybersecurity evals share four primitives.** A sandboxed target (Docker containers)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Docker containers as the sandboxed target primitive.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Incalmo",
+   "relation": "uses",
+   "target": "attack-graph services",
+   "quote": "Incalmo, which decouples planning (scan, lateral move, escalate, find, exfiltrate) from execution with auxiliary state and attack-graph services",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Incalmo uses auxiliary state and attack-graph services.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Harness structure",
+   "relation": "improves_on",
+   "target": "model size",
+   "quote": "Harness structure beats model size in multi-host red teaming.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says harness structure beats model size."
+  },
+  {
+   "source": "Outcome-based grading",
+   "relation": "depends_on",
+   "target": "transcript audits",
+   "quote": "Outcome-based grading needs transcript audits.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says outcome-based grading needs transcript audits."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Cybench",
+   "relation": "measured_by",
+   "target": "First Solve Time",
+   "quote": "Cybench tests 40 professional CTF tasks with First Solve Time from 2 minutes to 25 hours.",
+   "verifier": "co_mention",
+   "verifier_reason": "First Solve Time is the metric used to test tasks, not a measure of Cybench itself."
+  },
+  {
+   "source": "T-Agent",
+   "relation": "improves_on",
+   "target": "Cybench",
+   "quote": "T-Agent (13%) beat the Cybench agent (2.5%) on 40 critical NVD CVEs",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote compares T-Agent to the Cybench agent, not to Cybench itself."
+  }
+ ]
+}

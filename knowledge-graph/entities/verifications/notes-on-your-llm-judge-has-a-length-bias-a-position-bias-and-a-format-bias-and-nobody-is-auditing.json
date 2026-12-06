@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-your-llm-judge-has-a-length-bias-a-position-bias-and-a-format-bias-and-nobody-is-auditing",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1350,
+ "completion_tokens": 1125,
+ "reasoning_tokens": 834,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.9,
+ "completion_tokens_all": 1125,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AlpacaEval 2.0",
+   "relation": "improves_on",
+   "target": "AlpacaEval",
+   "verdict": "supported",
+   "reason": "Quote says 2.0 built a fix because original favored more tokens."
+  },
+  {
+   "id": 1,
+   "source": "AlpacaEval 2.0",
+   "relation": "uses",
+   "target": "regression-based length-controlled win rate",
+   "verdict": "co_mention",
+   "reason": "Quote says 2.0 built the win rate; it is a defined metric, not a tool used."
+  },
+  {
+   "id": 2,
+   "source": "length-controlled pairs",
+   "relation": "part_of",
+   "target": "three audits",
+   "verdict": "supported",
+   "reason": "Length-controlled pairs are listed among the three audits."
+  },
+  {
+   "id": 3,
+   "source": "position-swapped controls",
+   "relation": "part_of",
+   "target": "three audits",
+   "verdict": "supported",
+   "reason": "Position-swapped controls are listed among the three audits."
+  },
+  {
+   "id": 4,
+   "source": "format-stripped comparisons",
+   "relation": "part_of",
+   "target": "three audits",
+   "verdict": "supported",
+   "reason": "Format-stripped comparisons are listed among the three audits."
+  },
+  {
+   "id": 5,
+   "source": "length-controlled pairs",
+   "relation": "measured_by",
+   "target": "flip rate",
+   "verdict": "wrong_direction",
+   "reason": "Pairs measure the flip rate; they are not measured by it."
+  },
+  {
+   "id": 6,
+   "source": "format-stripped comparisons",
+   "relation": "measured_by",
+   "target": "score delta",
+   "verdict": "wrong_direction",
+   "reason": "Comparisons measure the score delta; they are not measured by it."
+  }
+ ]
+}

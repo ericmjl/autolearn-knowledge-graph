@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-agent-that-matters-an-attribution-framework-for-multi-agent-llms",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1010,
+ "completion_tokens": 497,
+ "reasoning_tokens": 292,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.7,
+ "completion_tokens_all": 497,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MetaGPT",
+   "relation": "evaluated_on",
+   "target": "HumanEval",
+   "verdict": "supported",
+   "reason": "Quote explicitly says \"Evaluating MetaGPT on HumanEval\"."
+  },
+  {
+   "id": 1,
+   "source": "MetaGPT",
+   "relation": "evaluated_on",
+   "target": "MBPP",
+   "verdict": "supported",
+   "reason": "Quote explicitly says \"Evaluating MetaGPT on ... MBPP\"."
+  },
+  {
+   "id": 2,
+   "source": "Product Manager",
+   "relation": "contrasts_with",
+   "target": "QA Engineer",
+   "verdict": "supported",
+   "reason": "Quote contrasts dominant Product Manager with negligible/negative QA Engineer."
+  },
+  {
+   "id": 3,
+   "source": "LOO",
+   "relation": "contrasts_with",
+   "target": "in-context ablation",
+   "verdict": "supported",
+   "reason": "Quote contrasts reliable LOO with failing in-context ablation."
+  },
+  {
+   "id": 4,
+   "source": "in-context ablation",
+   "relation": "contrasts_with",
+   "target": "exact removal",
+   "verdict": "supported",
+   "reason": "Quote says in-context ablation fails as substitute for exact removal."
+  }
+ ]
+}

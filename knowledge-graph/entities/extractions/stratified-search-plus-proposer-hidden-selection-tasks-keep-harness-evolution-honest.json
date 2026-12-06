@@ -1,0 +1,121 @@
+{
+ "note": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "92cdcc26a84e3607",
+ "extracted_at": "2026-12-05T23:16:55-05:00",
+ "seconds": 409.2,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 4890,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "harness evolution",
+   "type": "Concept",
+   "quote": "Harness evolution stays trustworthy only when the tasks that steer the search stay hidden from the proposer and the holdout is never consulted."
+  },
+  {
+   "name": "Stratified search",
+   "type": "Method",
+   "quote": "Stratified search plus proposer-hidden selection tasks keep harness evolution honest"
+  },
+  {
+   "name": "proposer-hidden selection tasks",
+   "type": "Concept",
+   "quote": "split into proposer-visible search tasks and proposer-hidden selection tasks with matched distributions"
+  },
+  {
+   "name": "StarHarness",
+   "type": "Tool",
+   "quote": "StarHarness gives that concrete shape."
+  },
+  {
+   "name": "Meta-Harness",
+   "type": "Tool",
+   "quote": "Meta-Harness searches and reports TerminalBench-2 on the same 89 tasks"
+  },
+  {
+   "name": "TerminalBench-2",
+   "type": "Dataset",
+   "quote": "Meta-Harness searches and reports TerminalBench-2 on the same 89 tasks"
+  },
+  {
+   "name": "ITBench",
+   "type": "Dataset",
+   "quote": "(40.0% to 75.0% on ITBench)"
+  },
+  {
+   "name": "verifier",
+   "type": "Concept",
+   "quote": "a verifier owned outside the loop; StarHarness gives that concrete shape"
+  },
+  {
+   "name": "identity-collision trap",
+   "type": "Concept",
+   "quote": "The contrast with the flat practice is the identity-collision trap the existing note names"
+  },
+  {
+   "name": "GPT",
+   "type": "Tool",
+   "quote": "transfer without re-evolution across GPT and Qwen model families"
+  },
+  {
+   "name": "Qwen",
+   "type": "Tool",
+   "quote": "transfer without re-evolution across GPT and Qwen model families"
+  },
+  {
+   "name": "verifier pass rate",
+   "type": "Metric",
+   "quote": "baseline failure-mode, baseline score, and verifier pass rate"
+  }
+ ],
+ "relations": [
+  {
+   "source": "harness evolution",
+   "relation": "uses",
+   "target": "Stratified search",
+   "quote": "Stratified search plus proposer-hidden selection tasks keep harness evolution honest",
+   "verifier": "supported",
+   "verifier_reason": "Quote presents stratified search as part of what keeps harness evolution honest.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Meta-Harness",
+   "relation": "evaluated_on",
+   "target": "TerminalBench-2",
+   "quote": "Meta-Harness searches and reports TerminalBench-2 on the same 89 tasks",
+   "verifier": "supported",
+   "verifier_reason": "Meta-Harness searches and reports TerminalBench-2 on the same 89 tasks."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "harness evolution",
+   "relation": "depends_on",
+   "target": "proposer-hidden selection tasks",
+   "quote": "Stratified search plus proposer-hidden selection tasks keep harness evolution honest",
+   "verifier": "co_mention",
+   "verifier_reason": "Proposer-hidden selection tasks are mentioned as keeping harness evolution honest, not as a dependency."
+  },
+  {
+   "source": "StarHarness",
+   "relation": "uses",
+   "target": "verifier",
+   "quote": "a verifier owned outside the loop; StarHarness gives that concrete shape",
+   "verifier": "co_mention",
+   "verifier_reason": "StarHarness gives concrete shape to an outside-loop verifier; no active use is asserted."
+  }
+ ]
+}

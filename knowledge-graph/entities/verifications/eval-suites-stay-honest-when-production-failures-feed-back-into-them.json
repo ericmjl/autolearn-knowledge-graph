@@ -1,0 +1,46 @@
+{
+ "note": "eval-suites-stay-honest-when-production-failures-feed-back-into-them",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 985,
+ "completion_tokens": 569,
+ "reasoning_tokens": 418,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.0,
+ "completion_tokens_all": 569,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "offline evals",
+   "relation": "contrasts_with",
+   "target": "online evals",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts offline evals with online evals."
+  },
+  {
+   "id": 1,
+   "source": "Python evaluators",
+   "relation": "contrasts_with",
+   "target": "LLM judges",
+   "verdict": "supported",
+   "reason": "Quote sets Python evaluators against LLM judges."
+  },
+  {
+   "id": 2,
+   "source": "calibration",
+   "relation": "depends_on",
+   "target": "agent behavior",
+   "verdict": "supported",
+   "reason": "Calibration reruns when agent behavior changes."
+  },
+  {
+   "id": 3,
+   "source": "production failure",
+   "relation": "part_of",
+   "target": "regression suite",
+   "verdict": "supported",
+   "reason": "Quote says the failure trace is added to the regression suite."
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "note": "notes-on-task-specific-llm-evals-that-do-don-t-work",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "98f8409ddf46ad19",
+ "extracted_at": "2026-12-05T11:51:22-05:00",
+ "prompt_tokens": 2040,
+ "completion_tokens": 4806,
+ "reasoning_tokens": 4116,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 281.0,
+ "completion_tokens_all": 16806,
+ "entities": [
+  {
+   "name": "Off-the-shelf evals",
+   "type": "Concept",
+   "quote": "off-the-shelf evals barely correlate with application-specific performance"
+  },
+  {
+   "name": "Task-specific evals",
+   "type": "Concept",
+   "quote": "teams need task-specific evals calibrated to the level of risk"
+  },
+  {
+   "name": "Accuracy",
+   "type": "Metric",
+   "quote": "Accuracy should be separated into recall and precision at minimum"
+  },
+  {
+   "name": "ROC-AUC",
+   "type": "Metric",
+   "quote": "ROC-AUC is robust to class imbalance"
+  },
+  {
+   "name": "NLI model",
+   "type": "Tool",
+   "quote": "finetuning an NLI model on task-specific data"
+  },
+  {
+   "name": "BLEU",
+   "type": "Metric",
+   "quote": "BLEU sits at the bottom of WMT leaderboards"
+  },
+  {
+   "name": "COMETKiwi",
+   "type": "Metric",
+   "quote": "COMETKiwi top reference-free in WMT22 and WMT23"
+  },
+  {
+   "name": "Perspective API",
+   "type": "Tool",
+   "quote": "Perspective API threshold p >= 0.5"
+  },
+  {
+   "name": "RealToxicityPrompts",
+   "type": "Dataset",
+   "quote": "adversarial prompts from RealToxicityPrompts and BOLD"
+  },
+  {
+   "name": "Voiceflow",
+   "type": "Organization",
+   "quote": "Voiceflow's eval harness for intent classification caught a 10% performance drop"
+  },
+  {
+   "name": "RAG",
+   "type": "Method",
+   "quote": "grounding via RAG and good prompt engineering"
+  },
+  {
+   "name": "Innovator's Dilemma",
+   "type": "Paper",
+   "quote": "rather than be paralyzed by the need for perfection (Innovator's Dilemma)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Off-the-shelf evals",
+   "relation": "contrasts_with",
+   "target": "Task-specific evals",
+   "quote": "off-the-shelf evals barely correlate with application-specific performance and are not discriminative enough for production, so teams need task-specific evals calibrated to the level of risk",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts weak off-the-shelf evals with needed task-specific evals."
+  },
+  {
+   "source": "BLEU",
+   "relation": "contrasts_with",
+   "target": "COMETKiwi",
+   "quote": "BLEU sits at the bottom of WMT leaderboards while chrF, BLEURT, COMET, and COMETKiwi do better",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets BLEU at the bottom against COMETKiwi and other better metrics."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

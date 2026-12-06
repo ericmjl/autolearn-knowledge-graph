@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 903,
+ "completion_tokens": 408,
+ "reasoning_tokens": 307,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.1,
+ "completion_tokens_all": 408,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "blind evaluation",
+   "relation": "contrasts_with",
+   "target": "self-preference",
+   "verdict": "supported",
+   "reason": "Quote contrasts blind evaluation with self-preference, saying the latter disappears under it."
+  },
+  {
+   "id": 1,
+   "source": "ground-truth-free tasks",
+   "relation": "depends_on",
+   "target": "model-specific signature",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both but only says tasks retain a recoverable signature, not that they depend on it."
+  }
+ ]
+}

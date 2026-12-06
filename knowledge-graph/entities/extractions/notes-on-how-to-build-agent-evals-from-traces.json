@@ -1,0 +1,169 @@
+{
+ "note": "notes-on-how-to-build-agent-evals-from-traces",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "40dd3f48f6ee021e",
+ "extracted_at": "2026-12-05T03:38:52-05:00",
+ "prompt_tokens": 1729,
+ "completion_tokens": 7008,
+ "reasoning_tokens": 5766,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 131.0,
+ "completion_tokens_all": 7008,
+ "entities": [
+  {
+   "name": "Arize",
+   "type": "Organization",
+   "quote": "Arize's tutorial builds agent evals from traces as a closed loop."
+  },
+  {
+   "name": "agent evals",
+   "type": "Concept",
+   "quote": "Arize's tutorial builds agent evals from traces as a closed loop."
+  },
+  {
+   "name": "trace review",
+   "type": "Method",
+   "quote": "It starts with manual trace review and open/axial coding to derive a failure taxonomy"
+  },
+  {
+   "name": "open coding",
+   "type": "Method",
+   "quote": "open coding lets the evidence lead, axial coding turns it into an automate-able taxonomy."
+  },
+  {
+   "name": "axial coding",
+   "type": "Method",
+   "quote": "open coding lets the evidence lead, axial coding turns it into an automate-able taxonomy."
+  },
+  {
+   "name": "taxonomy",
+   "type": "Concept",
+   "quote": "Open coding then axial coding builds a taxonomy the evidence supports."
+  },
+  {
+   "name": "Predefined categories",
+   "type": "Concept",
+   "quote": "Predefined categories can make you overlook unexpected failures; open coding lets the evidence lead"
+  },
+  {
+   "name": "LLM judges",
+   "type": "Tool",
+   "quote": "calibrates LLM judges against human-labeled reference sets with precision, recall, and coverage"
+  },
+  {
+   "name": "precision",
+   "type": "Metric",
+   "quote": "calibrates LLM judges against human-labeled reference sets with precision, recall, and coverage"
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "calibrates LLM judges against human-labeled reference sets with precision, recall, and coverage"
+  },
+  {
+   "name": "coverage",
+   "type": "Metric",
+   "quote": "calibrates LLM judges against human-labeled reference sets with precision, recall, and coverage"
+  },
+  {
+   "name": "regression suite",
+   "type": "Concept",
+   "quote": "turns confirmed failures into a regression suite"
+  }
+ ],
+ "relations": [
+  {
+   "source": "trace review",
+   "relation": "part_of",
+   "target": "agent evals",
+   "quote": "Arize's tutorial builds agent evals from traces as a closed loop. It starts with manual trace review and open/axial coding to derive a failure taxonomy, covers the capability-versus-regression split, calibrates LLM judges against human-labeled reference sets with precision, recall, and coverage, and turns confirmed failures into a regression suite.",
+   "verifier": "supported",
+   "verifier_reason": "Agent evals start with manual trace review as a stage."
+  },
+  {
+   "source": "open coding",
+   "relation": "contrasts_with",
+   "target": "Predefined categories",
+   "quote": "Predefined categories can make you overlook unexpected failures; open coding lets the evidence lead",
+   "verifier": "supported",
+   "verifier_reason": "Predefined categories are set against open coding as alternatives."
+  },
+  {
+   "source": "LLM judges",
+   "relation": "measured_by",
+   "target": "precision",
+   "quote": "calibrates LLM judges against human-labeled reference sets with precision, recall, and coverage",
+   "verifier": "supported",
+   "verifier_reason": "LLM judges are calibrated with precision."
+  },
+  {
+   "source": "LLM judges",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "calibrates LLM judges against human-labeled reference sets with precision, recall, and coverage",
+   "verifier": "supported",
+   "verifier_reason": "LLM judges are calibrated with recall."
+  },
+  {
+   "source": "LLM judges",
+   "relation": "measured_by",
+   "target": "coverage",
+   "quote": "calibrates LLM judges against human-labeled reference sets with precision, recall, and coverage",
+   "verifier": "supported",
+   "verifier_reason": "LLM judges are calibrated with coverage."
+  },
+  {
+   "source": "regression suite",
+   "relation": "part_of",
+   "target": "agent evals",
+   "quote": "Arize's tutorial builds agent evals from traces as a closed loop. It starts with manual trace review and open/axial coding to derive a failure taxonomy, covers the capability-versus-regression split, calibrates LLM judges against human-labeled reference sets with precision, recall, and coverage, and turns confirmed failures into a regression suite.",
+   "verifier": "supported",
+   "verifier_reason": "Confirmed failures are turned into a regression suite within the loop."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Arize",
+   "relation": "uses",
+   "target": "agent evals",
+   "quote": "Arize's tutorial builds agent evals from traces as a closed loop.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says Arize's tutorial builds agent evals, not that Arize uses them."
+  },
+  {
+   "source": "open coding",
+   "relation": "part_of",
+   "target": "taxonomy",
+   "quote": "open coding lets the evidence lead, axial coding turns it into an automate-able taxonomy.",
+   "verifier": "co_mention",
+   "verifier_reason": "Open coding leads evidence; taxonomy is produced later by axial coding."
+  },
+  {
+   "source": "axial coding",
+   "relation": "part_of",
+   "target": "taxonomy",
+   "quote": "open coding lets the evidence lead, axial coding turns it into an automate-able taxonomy.",
+   "verifier": "co_mention",
+   "verifier_reason": "Axial coding turns evidence into taxonomy; not a component of it."
+  },
+  {
+   "source": "axial coding",
+   "relation": "improves_on",
+   "target": "open coding",
+   "quote": "open coding lets the evidence lead, axial coding turns it into an automate-able taxonomy.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote juxtaposes open and axial coding without saying axial improves on open."
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "note": "answer-stability-plus-a-calibrated-margin-stops-wasteful-retrieval-loops",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "be4e6bc07813d816",
+ "extracted_at": "2026-12-05T18:08:30-05:00",
+ "prompt_tokens": 1490,
+ "completion_tokens": 5789,
+ "reasoning_tokens": 4854,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 135.9,
+ "completion_tokens_all": 5789,
+ "entities": [
+  {
+   "name": "Answer stability",
+   "type": "Concept",
+   "quote": "Answer stability plus a calibrated margin stops wasteful retrieval loops"
+  },
+  {
+   "name": "calibrated margin",
+   "type": "Concept",
+   "quote": "Answer stability plus a calibrated margin stops wasteful retrieval loops"
+  },
+  {
+   "name": "AND-gate",
+   "type": "Method",
+   "quote": "The mechanism is two non-redundant signals in an AND-gate"
+  },
+  {
+   "name": "isotonic calibration",
+   "type": "Method",
+   "quote": "Use the same AND-gate with per-round isotonic calibration and a locked threshold"
+  },
+  {
+   "name": "logit margin",
+   "type": "Concept",
+   "quote": "while the continuous logit margin keeps 2.75 nats of class-conditional separation"
+  },
+  {
+   "name": "Verbalized 1-5 confidence",
+   "type": "Concept",
+   "quote": "Verbalized 1-5 confidence cannot serve as the snapshot guard"
+  },
+  {
+   "name": "adaptive interleaving",
+   "type": "Method",
+   "quote": "adaptive interleaving beats static chain-of-thought"
+  },
+  {
+   "name": "static chain-of-thought",
+   "type": "Method",
+   "quote": "adaptive interleaving beats static chain-of-thought"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "Gemma: +8.59 F1 on distractor cells"
+  },
+  {
+   "name": "Gemma",
+   "type": "Tool",
+   "quote": "Gemma: +8.59 F1 on distractor cells"
+  },
+  {
+   "name": "TASR",
+   "type": "Paper",
+   "quote": "According to the TASR paper, the same interleaved loop needs the stopping rule"
+  },
+  {
+   "name": "BM25",
+   "type": "Method",
+   "quote": "survives open-domain BM25 cells"
+  }
+ ],
+ "relations": [
+  {
+   "source": "AND-gate",
+   "relation": "uses",
+   "target": "isotonic calibration",
+   "quote": "Use the same AND-gate with per-round isotonic calibration and a locked threshold",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly pairs AND-gate with per-round isotonic calibration.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "AND-gate",
+   "relation": "uses",
+   "target": "logit margin",
+   "quote": "The mechanism is two non-redundant signals in an AND-gate: the round answer, normalized, must equal the previous round's answer, and the per-round isotonically calibrated logit margin at the answer-commitment token must exceed a fixed 0.25 threshold.",
+   "verifier": "supported",
+   "verifier_reason": "AND-gate includes per-round calibrated logit margin as a signal.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "logit margin",
+   "relation": "contrasts_with",
+   "target": "Verbalized 1-5 confidence",
+   "quote": "Verbalized 1-5 confidence cannot serve as the snapshot guard, because on RLHF-tuned models 96.5% of reported values equal 5 (entropy 0.182 nats), while the continuous logit margin keeps 2.75 nats of class-conditional separation, about 40x better.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Verbalized 1-5 confidence with continuous logit margin."
+  },
+  {
+   "source": "Gemma",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "Weak, overconfident models gain the most (Gemma: +8.59 F1 on distractor cells)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Gemma gain in F1, indicating F1 measurement."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "adaptive interleaving",
+   "relation": "contrasts_with",
+   "target": "static chain-of-thought",
+   "quote": "According to the sampled evergreen, adaptive interleaving beats static chain-of-thought on context-dependent discrimination",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says adaptive interleaving beats static chain-of-thought, i.e. improves_on."
+  }
+ ]
+}

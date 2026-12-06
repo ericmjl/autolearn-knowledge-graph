@@ -1,0 +1,46 @@
+{
+ "note": "reliability-decays-super-linearly-with-duration-so-pass-k-must-be-reported-per-bucket",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1027,
+ "completion_tokens": 841,
+ "reasoning_tokens": 662,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.4,
+ "completion_tokens_all": 841,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Reliability",
+   "relation": "measured_by",
+   "target": "pass^k",
+   "verdict": "supported",
+   "reason": "Quote says reliability is measured with pass^k reported per bucket/domain."
+  },
+  {
+   "id": 1,
+   "source": "Reliability",
+   "relation": "depends_on",
+   "target": "positive inter-step error correlation",
+   "verdict": "supported",
+   "reason": "Quote identifies positive inter-step error correlation as the mechanism behind reliability decay."
+  },
+  {
+   "id": 2,
+   "source": "positive inter-step error correlation",
+   "relation": "contrasts_with",
+   "target": "i.i.d.-step baseline",
+   "verdict": "supported",
+   "reason": "Quote contrasts faster-than-geometric accumulation with the i.i.d.-step baseline."
+  },
+  {
+   "id": 3,
+   "source": "pass^k",
+   "relation": "depends_on",
+   "target": "duration bucket",
+   "verdict": "co_mention",
+   "reason": "Quote says pass^k is reported per duration bucket, not that it depends on it."
+  }
+ ]
+}

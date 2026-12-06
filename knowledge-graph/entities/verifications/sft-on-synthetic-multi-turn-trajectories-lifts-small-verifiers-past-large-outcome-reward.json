@@ -1,0 +1,54 @@
+{
+ "note": "sft-on-synthetic-multi-turn-trajectories-lifts-small-verifiers-past-large-outcome-reward",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1087,
+ "completion_tokens": 882,
+ "reasoning_tokens": 661,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.1,
+ "completion_tokens_all": 882,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Qwen3-4B",
+   "relation": "evaluated_on",
+   "target": "MATH500",
+   "verdict": "supported",
+   "reason": "Quote gives Qwen3-4B's 79.0% on MATH500."
+  },
+  {
+   "id": 1,
+   "source": "Qwen3-4B",
+   "relation": "improves_on",
+   "target": "INF-ORM",
+   "verdict": "supported",
+   "reason": "Quote says Qwen3-4B is clear of the 70B INF-ORM baseline."
+  },
+  {
+   "id": 2,
+   "source": "AgentV-RL",
+   "relation": "evaluated_on",
+   "target": "Gaokao2023",
+   "verdict": "supported",
+   "reason": "Quote reports AgentV-RL-related gains on Gaokao2023."
+  },
+  {
+   "id": 3,
+   "source": "AgentV-RL",
+   "relation": "uses",
+   "target": "SFT",
+   "verdict": "supported",
+   "reason": "Quote cites 15K synthetic SFT samples used by AgentV-RL."
+  },
+  {
+   "id": 4,
+   "source": "AgentV-RL",
+   "relation": "uses",
+   "target": "RL",
+   "verdict": "supported",
+   "reason": "Quote cites 50K RL rollouts used by AgentV-RL."
+  }
+ ]
+}

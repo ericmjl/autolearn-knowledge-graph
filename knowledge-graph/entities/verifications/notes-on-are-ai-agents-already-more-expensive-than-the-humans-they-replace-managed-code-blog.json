@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-are-ai-agents-already-more-expensive-than-the-humans-they-replace-managed-code-blog",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 898,
+ "completion_tokens": 402,
+ "reasoning_tokens": 290,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.2,
+ "completion_tokens_all": 402,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Are AI agents already more expensive than the humans they replace?",
+   "relation": "proposed_by",
+   "target": "Managed Code",
+   "verdict": "co_mention",
+   "reason": "Title only pairs the question with Managed Code Blog; no clear assertion that Managed Code proposed it."
+  },
+  {
+   "id": 1,
+   "source": "cost per accepted result",
+   "relation": "contrasts_with",
+   "target": "cost per token",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts \"cost per accepted result\" with \"cost per token\" (\"rather than\")."
+  }
+ ]
+}

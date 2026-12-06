@@ -1,0 +1,54 @@
+{
+ "note": "lineage-validity-not-state-freshness-authorizes-an-action",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1103,
+ "completion_tokens": 934,
+ "reasoning_tokens": 697,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.0,
+ "completion_tokens_all": 934,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Lineage validity",
+   "relation": "contrasts_with",
+   "target": "State freshness",
+   "verdict": "supported",
+   "reason": "Quote sets lineage validity against state freshness as the authorizing criterion."
+  },
+  {
+   "id": 1,
+   "source": "PlanFence",
+   "relation": "improves_on",
+   "target": "Per-update synchronization",
+   "verdict": "supported",
+   "reason": "Quote says PlanFence leads per-update synchronization by 1.5x to 7.1x at high churn."
+  },
+  {
+   "id": 2,
+   "source": "Dependency scoping",
+   "relation": "measured_by",
+   "target": "Median stall",
+   "verdict": "supported",
+   "reason": "Quote reports dependency scoping cutting median stall from 199.2 to 66.0 ms/action."
+  },
+  {
+   "id": 3,
+   "source": "Dependency scoping",
+   "relation": "measured_by",
+   "target": "Traffic",
+   "verdict": "supported",
+   "reason": "Quote reports dependency scoping cutting traffic from 81.7 to 8.1 KiB/action."
+  },
+  {
+   "id": 4,
+   "source": "Freshness-only policy",
+   "relation": "contrasts_with",
+   "target": "Exact-lineage policy",
+   "verdict": "supported",
+   "reason": "Quote contrasts freshness-only policies with exact-lineage policies in controlled replay."
+  }
+ ]
+}

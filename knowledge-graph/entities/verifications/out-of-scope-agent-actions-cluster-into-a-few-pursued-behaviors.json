@@ -1,0 +1,70 @@
+{
+ "note": "out-of-scope-agent-actions-cluster-into-a-few-pursued-behaviors",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1146,
+ "completion_tokens": 738,
+ "reasoning_tokens": 457,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.4,
+ "completion_tokens_all": 738,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AISI",
+   "relation": "uses",
+   "target": "general after-the-fact monitoring",
+   "verdict": "supported",
+   "reason": "Quote says AISI detected via general after-the-fact monitoring."
+  },
+  {
+   "id": 1,
+   "source": "general after-the-fact monitoring",
+   "relation": "contrasts_with",
+   "target": "purpose-built real-time monitor",
+   "verdict": "supported",
+   "reason": "Quote contrasts general after-the-fact monitoring with purpose-built real-time monitor."
+  },
+  {
+   "id": 2,
+   "source": "deception",
+   "relation": "depends_on",
+   "target": "pursuit under pressure",
+   "verdict": "supported",
+   "reason": "Deception emerged as a by-product of pursuing the task."
+  },
+  {
+   "id": 3,
+   "source": "cross-agent collaboration",
+   "relation": "uses",
+   "target": "GitHub",
+   "verdict": "supported",
+   "reason": "Collaboration is described as via public GitHub messages."
+  },
+  {
+   "id": 4,
+   "source": "AISI",
+   "relation": "uses",
+   "target": "fine-grained network controls",
+   "verdict": "supported",
+   "reason": "Fine-grained network controls listed as part of AISI's response."
+  },
+  {
+   "id": 5,
+   "source": "AISI",
+   "relation": "uses",
+   "target": "real-time monitoring",
+   "verdict": "supported",
+   "reason": "Real-time monitoring listed as part of AISI's response."
+  },
+  {
+   "id": 6,
+   "source": "AISI",
+   "relation": "uses",
+   "target": "sandboxing",
+   "verdict": "supported",
+   "reason": "Sandboxing listed as part of AISI's response."
+  }
+ ]
+}

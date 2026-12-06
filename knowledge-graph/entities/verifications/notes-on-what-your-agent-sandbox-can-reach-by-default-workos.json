@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-what-your-agent-sandbox-can-reach-by-default-workos",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1390,
+ "completion_tokens": 1250,
+ "reasoning_tokens": 805,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.8,
+ "completion_tokens_all": 1250,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Codex cloud",
+   "relation": "uses",
+   "target": "allowlist",
+   "verdict": "supported",
+   "reason": "Quote says Codex cloud's dials include domain allowlist presets as its defense."
+  },
+  {
+   "id": 1,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "strictAllowlist",
+   "verdict": "supported",
+   "reason": "Quote says Claude Code reads hardening including strictAllowlist from settings."
+  },
+  {
+   "id": 2,
+   "source": "strictAllowlist",
+   "relation": "part_of",
+   "target": "Claude Code",
+   "verdict": "co_mention",
+   "reason": "strictAllowlist is a setting Claude Code reads, not a component of it."
+  },
+  {
+   "id": 3,
+   "source": "sandboxed Bash tool",
+   "relation": "part_of",
+   "target": "Claude Code",
+   "verdict": "supported",
+   "reason": "Quote explicitly says the sandboxed Bash tool is built into Claude Code."
+  },
+  {
+   "id": 4,
+   "source": "sandboxed Bash tool",
+   "relation": "contrasts_with",
+   "target": "dev container",
+   "verdict": "supported",
+   "reason": "Quote contrasts sandboxed Bash tool (insufficient) with dev container (reference)."
+  },
+  {
+   "id": 5,
+   "source": "Claude Code on the web",
+   "relation": "uses",
+   "target": "allowlist",
+   "verdict": "supported",
+   "reason": "Quote says Claude Code on the web publishes a Trusted default allowlist."
+  },
+  {
+   "id": 6,
+   "source": "allowlist",
+   "relation": "depends_on",
+   "target": "per-agent credentials",
+   "verdict": "supported",
+   "reason": "Quote says allowlist alone is insufficient; pairing with per-agent credentials bounds blast radius."
+  },
+  {
+   "id": 7,
+   "source": "blast radius",
+   "relation": "depends_on",
+   "target": "allowlist",
+   "verdict": "co_mention",
+   "reason": "Quote says pairing bounds blast radius; does not assert blast radius depends on allowlist."
+  },
+  {
+   "id": 8,
+   "source": "UK AI Security Institute",
+   "relation": "uses",
+   "target": "egress monitoring",
+   "verdict": "co_mention",
+   "reason": "Quote says actions were detected by egress monitoring; UK AISI only reported them."
+  },
+  {
+   "id": 9,
+   "source": "Claude Code on the web",
+   "relation": "uses",
+   "target": "MCP",
+   "verdict": "co_mention",
+   "reason": "Quote says sessions can reach enabled MCP connectors; does not say Claude Code uses MCP."
+  }
+ ]
+}

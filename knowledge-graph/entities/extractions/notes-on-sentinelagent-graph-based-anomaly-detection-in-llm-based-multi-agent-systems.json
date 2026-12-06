@@ -1,0 +1,134 @@
+{
+ "note": "notes-on-sentinelagent-graph-based-anomaly-detection-in-llm-based-multi-agent-systems",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2f0f77f7c7dcc90a",
+ "extracted_at": "2026-12-05T11:14:32-05:00",
+ "prompt_tokens": 1733,
+ "completion_tokens": 3647,
+ "reasoning_tokens": 2733,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 64.4,
+ "completion_tokens_all": 3647,
+ "entities": [
+  {
+   "name": "SentinelAgent",
+   "type": "Tool",
+   "quote": "It presents SentinelAgent, a system-level anomaly detection framework that models MAS execution as a dynamic interaction graph"
+  },
+  {
+   "name": "dynamic interaction graph",
+   "type": "Concept",
+   "quote": "It presents SentinelAgent, a system-level anomaly detection framework that models MAS execution as a dynamic interaction graph"
+  },
+  {
+   "name": "LLM-powered oversight agent",
+   "type": "Tool",
+   "quote": "and adds an LLM-powered oversight agent that observes, analyzes, and intervenes at runtime"
+  },
+  {
+   "name": "Event Monitor",
+   "type": "Tool",
+   "quote": "The Event Monitor collects traces via OpenTelemetry and the Arize Phoenix platform into the interaction graph."
+  },
+  {
+   "name": "OpenTelemetry",
+   "type": "Tool",
+   "quote": "The Event Monitor collects traces via OpenTelemetry and the Arize Phoenix platform into the interaction graph."
+  },
+  {
+   "name": "Arize Phoenix",
+   "type": "Tool",
+   "quote": "The Event Monitor collects traces via OpenTelemetry and the Arize Phoenix platform into the interaction graph."
+  },
+  {
+   "name": "Behavior Analyzer",
+   "type": "Tool",
+   "quote": "The Behavior Analyzer runs IBM Granite Guardian 3.2 and LlamaFirewall checks, then double-checks suspicious paths at stricter thresholds."
+  },
+  {
+   "name": "IBM Granite Guardian 3.2",
+   "type": "Tool",
+   "quote": "The Behavior Analyzer runs IBM Granite Guardian 3.2 and LlamaFirewall checks, then double-checks suspicious paths at stricter thresholds."
+  },
+  {
+   "name": "LlamaFirewall",
+   "type": "Tool",
+   "quote": "The Behavior Analyzer runs IBM Granite Guardian 3.2 and LlamaFirewall checks, then double-checks suspicious paths at stricter thresholds."
+  }
+ ],
+ "relations": [
+  {
+   "source": "SentinelAgent",
+   "relation": "uses",
+   "target": "dynamic interaction graph",
+   "quote": "It presents SentinelAgent, a system-level anomaly detection framework that models MAS execution as a dynamic interaction graph",
+   "verifier": "supported",
+   "verifier_reason": "SentinelAgent models MAS execution as a dynamic interaction graph.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Event Monitor",
+   "relation": "uses",
+   "target": "OpenTelemetry",
+   "quote": "The Event Monitor collects traces via OpenTelemetry and the Arize Phoenix platform into the interaction graph.",
+   "verifier": "supported",
+   "verifier_reason": "Event Monitor collects traces via OpenTelemetry.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Event Monitor",
+   "relation": "uses",
+   "target": "Arize Phoenix",
+   "quote": "The Event Monitor collects traces via OpenTelemetry and the Arize Phoenix platform into the interaction graph.",
+   "verifier": "supported",
+   "verifier_reason": "Event Monitor collects traces via the Arize Phoenix platform.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Behavior Analyzer",
+   "relation": "uses",
+   "target": "IBM Granite Guardian 3.2",
+   "quote": "The Behavior Analyzer runs IBM Granite Guardian 3.2 and LlamaFirewall checks, then double-checks suspicious paths at stricter thresholds.",
+   "verifier": "supported",
+   "verifier_reason": "Behavior Analyzer runs IBM Granite Guardian 3.2.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Behavior Analyzer",
+   "relation": "uses",
+   "target": "LlamaFirewall",
+   "quote": "The Behavior Analyzer runs IBM Granite Guardian 3.2 and LlamaFirewall checks, then double-checks suspicious paths at stricter thresholds.",
+   "verifier": "supported",
+   "verifier_reason": "Behavior Analyzer runs LlamaFirewall checks.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "SentinelAgent",
+    "relation": "uses",
+    "target": "LLM-powered oversight agent",
+    "quote": "and adds an LLM-powered oversight agent that observes, analyzes, and intervenes at runtime"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-how-to-evaluate-rag-faithfulness-with-llm-as-a-judge-langfuse",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 958,
+ "completion_tokens": 868,
+ "reasoning_tokens": 666,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.7,
+ "completion_tokens_all": 868,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RAG faithfulness",
+   "relation": "uses",
+   "target": "LLM-as-a-judge",
+   "verdict": "supported",
+   "reason": "Quote says evaluate RAG faithfulness with LLM-as-a-judge, i.e., it employs it."
+  },
+  {
+   "id": 1,
+   "source": "Claim-based decomposition",
+   "relation": "contrasts_with",
+   "target": "holistic judgment",
+   "verdict": "wrong_type",
+   "reason": "\"beats\" asserts claim-based decomposition improves on holistic judgment, not contrasts."
+  },
+  {
+   "id": 2,
+   "source": "offline experiment runs",
+   "relation": "uses",
+   "target": "Langfuse Python SDK",
+   "verdict": "supported",
+   "reason": "\"offline experiment runs via the Langfuse Python SDK\" asserts use of the SDK."
+  },
+  {
+   "id": 3,
+   "source": "offline CI gates",
+   "relation": "contrasts_with",
+   "target": "online monitoring/triage",
+   "verdict": "supported",
+   "reason": "\"distinction between offline CI gates and online monitoring/triage\" sets them against each other."
+  }
+ ]
+}

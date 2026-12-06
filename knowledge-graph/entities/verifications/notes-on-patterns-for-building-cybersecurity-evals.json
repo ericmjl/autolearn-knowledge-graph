@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-patterns-for-building-cybersecurity-evals",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1052,
+ "completion_tokens": 1343,
+ "reasoning_tokens": 1098,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.0,
+ "completion_tokens_all": 1343,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Cybersecurity evals",
+   "relation": "uses",
+   "target": "Docker",
+   "verdict": "supported",
+   "reason": "Quote lists Docker containers as the sandboxed target primitive."
+  },
+  {
+   "id": 1,
+   "source": "Cybench",
+   "relation": "measured_by",
+   "target": "First Solve Time",
+   "verdict": "co_mention",
+   "reason": "First Solve Time is the metric used to test tasks, not a measure of Cybench itself."
+  },
+  {
+   "id": 2,
+   "source": "T-Agent",
+   "relation": "improves_on",
+   "target": "Cybench",
+   "verdict": "co_mention",
+   "reason": "Quote compares T-Agent to the Cybench agent, not to Cybench itself."
+  },
+  {
+   "id": 3,
+   "source": "Incalmo",
+   "relation": "uses",
+   "target": "attack-graph services",
+   "verdict": "supported",
+   "reason": "Quote says Incalmo uses auxiliary state and attack-graph services."
+  },
+  {
+   "id": 4,
+   "source": "Harness structure",
+   "relation": "improves_on",
+   "target": "model size",
+   "verdict": "supported",
+   "reason": "Quote explicitly says harness structure beats model size."
+  },
+  {
+   "id": 5,
+   "source": "Outcome-based grading",
+   "relation": "depends_on",
+   "target": "transcript audits",
+   "verdict": "supported",
+   "reason": "Quote says outcome-based grading needs transcript audits."
+  }
+ ]
+}

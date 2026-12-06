@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2023",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1230,
+ "completion_tokens": 824,
+ "reasoning_tokens": 569,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.9,
+ "completion_tokens_all": 824,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "ReAct",
+   "relation": "uses",
+   "target": "reasoning traces",
+   "verdict": "supported",
+   "reason": "Quote says ReAct interleaves reasoning traces with actions."
+  },
+  {
+   "id": 1,
+   "source": "ReAct",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "verdict": "supported",
+   "reason": "Quote places ReAct results on HotpotQA."
+  },
+  {
+   "id": 2,
+   "source": "ReAct",
+   "relation": "evaluated_on",
+   "target": "Fever",
+   "verdict": "supported",
+   "reason": "Quote places ReAct results on Fever."
+  },
+  {
+   "id": 3,
+   "source": "ReAct",
+   "relation": "evaluated_on",
+   "target": "ALFWorld",
+   "verdict": "supported",
+   "reason": "Quote says ReAct outperforms on ALFWorld."
+  },
+  {
+   "id": 4,
+   "source": "ReAct",
+   "relation": "evaluated_on",
+   "target": "WebShop",
+   "verdict": "supported",
+   "reason": "Quote says ReAct outperforms on WebShop."
+  },
+  {
+   "id": 5,
+   "source": "ReAct",
+   "relation": "measured_by",
+   "target": "absolute success rates",
+   "verdict": "supported",
+   "reason": "Quote reports absolute success rates as the measure."
+  },
+  {
+   "id": 6,
+   "source": "ReAct",
+   "relation": "contrasts_with",
+   "target": "chain-of-thought reasoning",
+   "verdict": "supported",
+   "reason": "Quote contrasts ReAct with chain-of-thought reasoning."
+  }
+ ]
+}

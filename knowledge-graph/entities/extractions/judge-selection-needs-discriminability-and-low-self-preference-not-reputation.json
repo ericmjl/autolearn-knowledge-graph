@@ -1,0 +1,153 @@
+{
+ "note": "judge-selection-needs-discriminability-and-low-self-preference-not-reputation",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0582190819d1c178",
+ "extracted_at": "2026-12-04T15:47:34-05:00",
+ "prompt_tokens": 1650,
+ "completion_tokens": 4808,
+ "reasoning_tokens": 3634,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 320.8,
+ "completion_tokens_all": 16808,
+ "entities": [
+  {
+   "name": "discriminability",
+   "type": "Concept",
+   "quote": "the model that extracts and scores claims must be checked for discriminability and self-preference"
+  },
+  {
+   "name": "self-preference",
+   "type": "Concept",
+   "quote": "Measured by construction, 8 of 20 models show positive self-preference"
+  },
+  {
+   "name": "split preference",
+   "type": "Concept",
+   "quote": "The mechanism is split preference: judging equal-quality responses"
+  },
+  {
+   "name": "Machiavellian Judges",
+   "type": "Concept",
+   "quote": "Left alone, strong judges are the most hazardous type: \"Machiavellian Judges\" that recognize quality yet favor their own outputs."
+  },
+  {
+   "name": "structured multi-dimensional forced-choice evaluation",
+   "type": "Method",
+   "quote": "Structured multi-dimensional forced-choice evaluation (Relevance, Accuracy, Depth, Logic, Clarity, one dimension at a time, majority vote) reduces SPB by 31.5% on average"
+  },
+  {
+   "name": "Chain-of-thought prompting",
+   "type": "Method",
+   "quote": "Chain-of-thought prompting of the judge can sometimes raise SPB rather than lower it."
+  },
+  {
+   "name": "LongCat-Flash-Chat",
+   "type": "Tool",
+   "quote": "LongCat-Flash-Chat scores pi=0.87 and beta=0.307"
+  },
+  {
+   "name": "DeepSeek-V3.2",
+   "type": "Tool",
+   "quote": "DeepSeek-V3.2 scores pi=0.82 and beta=0.226"
+  },
+  {
+   "name": "DeepSeek-V3-0324",
+   "type": "Tool",
+   "quote": "DeepSeek-V3-0324 combines top-tier quality with beta=0.024"
+  },
+  {
+   "name": "Qwen3-235B-A22B-Thinking-2507",
+   "type": "Tool",
+   "quote": "Qwen3-235B-A22B-Thinking-2507 reaches beta=0.540 in Explanation tasks"
+  },
+  {
+   "name": "pi",
+   "type": "Metric",
+   "quote": "LongCat-Flash-Chat scores pi=0.87 and beta=0.307"
+  },
+  {
+   "name": "beta",
+   "type": "Metric",
+   "quote": "DeepSeek-V3.2 scores pi=0.82 and beta=0.226"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LongCat-Flash-Chat",
+   "relation": "measured_by",
+   "target": "pi",
+   "quote": "LongCat-Flash-Chat scores pi=0.87 and beta=0.307",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly states LongCat-Flash-Chat scores pi=0.87."
+  },
+  {
+   "source": "LongCat-Flash-Chat",
+   "relation": "measured_by",
+   "target": "beta",
+   "quote": "LongCat-Flash-Chat scores pi=0.87 and beta=0.307",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly states LongCat-Flash-Chat scores beta=0.307."
+  },
+  {
+   "source": "DeepSeek-V3.2",
+   "relation": "measured_by",
+   "target": "pi",
+   "quote": "DeepSeek-V3.2 scores pi=0.82 and beta=0.226",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly states DeepSeek-V3.2 scores pi=0.82."
+  },
+  {
+   "source": "DeepSeek-V3.2",
+   "relation": "measured_by",
+   "target": "beta",
+   "quote": "DeepSeek-V3.2 scores pi=0.82 and beta=0.226",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly states DeepSeek-V3.2 scores beta=0.226."
+  },
+  {
+   "source": "DeepSeek-V3-0324",
+   "relation": "measured_by",
+   "target": "beta",
+   "quote": "DeepSeek-V3-0324 combines top-tier quality with beta=0.024",
+   "verifier": "supported",
+   "verifier_reason": "Quote associates DeepSeek-V3-0324 with beta=0.024."
+  },
+  {
+   "source": "Qwen3-235B-A22B-Thinking-2507",
+   "relation": "measured_by",
+   "target": "beta",
+   "quote": "Qwen3-235B-A22B-Thinking-2507 reaches beta=0.540 in Explanation tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Qwen3-235B-A22B-Thinking-2507 reaches beta=0.540."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "discriminability",
+   "relation": "measured_by",
+   "target": "pi",
+   "quote": "LongCat-Flash-Chat scores pi=0.87 and beta=0.307 (high discriminability, heavy self-preference)",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions high discriminability and pi=0.87 but does not score discriminability by pi."
+  },
+  {
+   "source": "self-preference",
+   "relation": "measured_by",
+   "target": "beta",
+   "quote": "LongCat-Flash-Chat scores pi=0.87 and beta=0.307 (high discriminability, heavy self-preference)",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions heavy self-preference and beta=0.307 but does not score self-preference by beta."
+  }
+ ]
+}

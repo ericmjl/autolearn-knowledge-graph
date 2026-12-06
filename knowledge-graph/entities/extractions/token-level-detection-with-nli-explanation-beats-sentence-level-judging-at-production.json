@@ -1,0 +1,136 @@
+{
+ "note": "token-level-detection-with-nli-explanation-beats-sentence-level-judging-at-production",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d2e42711feea7f96",
+ "extracted_at": "2026-12-06T00:49:34-05:00",
+ "prompt_tokens": 1439,
+ "completion_tokens": 5380,
+ "reasoning_tokens": 4332,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 263.2,
+ "completion_tokens_all": 17380,
+ "entities": [
+  {
+   "name": "Sentinel ModernBERT classifier",
+   "type": "Tool",
+   "quote": "a Sentinel ModernBERT classifier (96.4% accuracy, ~12ms) throws out the ~35% of queries that are not fact-seeking"
+  },
+  {
+   "name": "token-level detector",
+   "type": "Method",
+   "quote": "a token-level detector classifies answer tokens at ~125ms for 4K-token context and ~365ms for 16K"
+  },
+  {
+   "name": "NLI layer",
+   "type": "Method",
+   "quote": "so the NLI layer supplies precision and explainability"
+  },
+  {
+   "name": "sentence-level LLM judging",
+   "type": "Method",
+   "quote": "Token-level detection with an NLI explanation layer beats sentence-level LLM judging at production volume"
+  },
+  {
+   "name": "token-similarity filter",
+   "type": "Method",
+   "quote": "a cheap token-similarity filter dropping the most obvious hallucinations and then a separate LLM judge"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Method",
+   "quote": "a separate LLM judge (0.75 accuracy, 0.94 precision at one call) catching the harder ones"
+  },
+  {
+   "name": "BERT stochastic checker",
+   "type": "Tool",
+   "quote": "with the BERT stochastic checker as a recall-heavy oracle at N+1 calls"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "a Sentinel ModernBERT classifier (96.4% accuracy, ~12ms) throws out the ~35% of queries that are not fact-seeking"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "token-level detection alone is recall-biased (59% F1 on the hallucinated class"
+  },
+  {
+   "name": "precision",
+   "type": "Metric",
+   "quote": "a separate LLM judge (0.75 accuracy, 0.94 precision at one call) catching the harder ones"
+  },
+  {
+   "name": "token-level detection",
+   "type": "Concept",
+   "quote": "Token-level detection with an NLI explanation layer beats sentence-level LLM judging at production volume"
+  },
+  {
+   "name": "intrinsic hallucinations",
+   "type": "Concept",
+   "quote": "decide how intrinsic hallucinations with no tool context get handled before launch"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Sentinel ModernBERT classifier",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "a Sentinel ModernBERT classifier (96.4% accuracy, ~12ms) throws out the ~35% of queries that are not fact-seeking",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives classifier 96.4% accuracy, a measured metric."
+  },
+  {
+   "source": "token-level detection",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "token-level detection alone is recall-biased (59% F1 on the hallucinated class",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports 59% F1 for token-level detection."
+  },
+  {
+   "source": "LLM judge",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "a separate LLM judge (0.75 accuracy, 0.94 precision at one call) catching the harder ones",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports LLM judge 0.75 accuracy."
+  },
+  {
+   "source": "LLM judge",
+   "relation": "measured_by",
+   "target": "precision",
+   "quote": "a separate LLM judge (0.75 accuracy, 0.94 precision at one call) catching the harder ones",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports LLM judge 0.94 precision."
+  },
+  {
+   "source": "NLI layer",
+   "relation": "improves_on",
+   "target": "token-level detection",
+   "quote": "token-level detection alone is recall-biased (59% F1 on the hallucinated class, one-third of flags false positives), so the NLI layer supplies precision and explainability",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts recall-biased token-level detection with NLI layer supplying precision."
+  },
+  {
+   "source": "token-level detection",
+   "relation": "improves_on",
+   "target": "sentence-level LLM judging",
+   "quote": "Token-level detection with an NLI explanation layer beats sentence-level LLM judging at production volume",
+   "verifier": "supported",
+   "verifier_reason": "Quote says token-level detection (with NLI layer) beats sentence-level LLM judging."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

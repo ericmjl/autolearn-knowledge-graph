@@ -1,0 +1,129 @@
+{
+ "note": "notes-on-agentv-rl-scaling-reward-modeling-with-agentic-verifier",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "02ac3bc85296e1f8",
+ "extracted_at": "2026-12-04T09:01:28-05:00",
+ "prompt_tokens": 1726,
+ "completion_tokens": 5053,
+ "reasoning_tokens": 3893,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 252.6,
+ "completion_tokens_all": 17053,
+ "entities": [
+  {
+   "name": "AgentV-RL",
+   "type": "Paper",
+   "quote": "AgentV-RL reframes reward modeling as a multi-turn, tool-augmented deliberative process."
+  },
+  {
+   "name": "Agentic-Verifier-Qwen3-4B",
+   "type": "Tool",
+   "quote": "Agentic-Verifier-Qwen3-4B reaches 79.0% on MATH500"
+  },
+  {
+   "name": "Skywork-V2-Llama-8B",
+   "type": "Tool",
+   "quote": "surpassing the previous best outcome-level RM Skywork-V2-Llama-8B by 25.2 percentage points"
+  },
+  {
+   "name": "INF-ORM-Llama3.1-70B",
+   "type": "Tool",
+   "quote": "and beats INF-ORM-Llama3.1-70B by a substantial margin"
+  },
+  {
+   "name": "MATH500",
+   "type": "Dataset",
+   "quote": "Agentic-Verifier-Qwen3-4B reaches 79.0% on MATH500"
+  },
+  {
+   "name": "LiveCodeBench",
+   "type": "Dataset",
+   "quote": "Agentic-Verifier-Qwen3-4B generalizes to LiveCodeBench (code, grounded by Python execution)"
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "and HotpotQA (multi-hop QA, grounded by web retrieval), achieving superior performance on both."
+  },
+  {
+   "name": "Gaokao2023",
+   "type": "Dataset",
+   "quote": "The train-free variant already outperforms the base model by up to 2.6 points on Gaokao2023"
+  },
+  {
+   "name": "DeepScaleR-40K",
+   "type": "Dataset",
+   "quote": "For each question, k=8 solutions are sampled from Polaris, DeepScaleR-40K, and AReaL-boba-106k"
+  },
+  {
+   "name": "AReaL-boba-106k",
+   "type": "Dataset",
+   "quote": "For each question, k=8 solutions are sampled from Polaris, DeepScaleR-40K, and AReaL-boba-106k"
+  },
+  {
+   "name": "Polaris",
+   "type": "Dataset",
+   "quote": "For each question, k=8 solutions are sampled from Polaris, DeepScaleR-40K, and AReaL-boba-106k"
+  },
+  {
+   "name": "GRPO",
+   "type": "Method",
+   "quote": "then Group Relative Policy Optimization (GRPO)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Agentic-Verifier-Qwen3-4B",
+   "relation": "evaluated_on",
+   "target": "MATH500",
+   "quote": "Agentic-Verifier-Qwen3-4B reaches 79.0% on MATH500",
+   "verifier": "supported",
+   "verifier_reason": "Quote states it reaches 79.0% on MATH500."
+  },
+  {
+   "source": "Agentic-Verifier-Qwen3-4B",
+   "relation": "improves_on",
+   "target": "Skywork-V2-Llama-8B",
+   "quote": "Agentic-Verifier-Qwen3-4B reaches 79.0% on MATH500, surpassing the previous best outcome-level RM Skywork-V2-Llama-8B by 25.2 percentage points",
+   "verifier": "supported",
+   "verifier_reason": "Quote says it surpasses Skywork-V2-Llama-8B by 25.2 points."
+  },
+  {
+   "source": "Agentic-Verifier-Qwen3-4B",
+   "relation": "improves_on",
+   "target": "INF-ORM-Llama3.1-70B",
+   "quote": "Agentic-Verifier-Qwen3-4B reaches 79.0% on MATH500, surpassing the previous best outcome-level RM Skywork-V2-Llama-8B by 25.2 percentage points, and beats INF-ORM-Llama3.1-70B by a substantial margin",
+   "verifier": "supported",
+   "verifier_reason": "Quote says it beats INF-ORM-Llama3.1-70B by a substantial margin."
+  },
+  {
+   "source": "Agentic-Verifier-Qwen3-4B",
+   "relation": "evaluated_on",
+   "target": "LiveCodeBench",
+   "quote": "Agentic-Verifier-Qwen3-4B generalizes to LiveCodeBench (code, grounded by Python execution)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says it generalizes to LiveCodeBench."
+  },
+  {
+   "source": "Agentic-Verifier-Qwen3-4B",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "quote": "Agentic-Verifier-Qwen3-4B generalizes to LiveCodeBench (code, grounded by Python execution) and HotpotQA (multi-hop QA, grounded by web retrieval), achieving superior performance on both.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says it generalizes to HotpotQA with superior performance."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "checks_version": "c3",
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,137 @@
+{
+ "note": "agents-discover-solutions-but-rarely-act-on-them",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "15c9aa9422516fc1",
+ "extracted_at": "2026-12-04T09:18:29-05:00",
+ "prompt_tokens": 1590,
+ "completion_tokens": 5192,
+ "reasoning_tokens": 4115,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 95.1,
+ "completion_tokens_all": 5192,
+ "entities": [
+  {
+   "name": "Terminal-Bench",
+   "type": "Dataset",
+   "quote": "Across Terminal-Bench, SWE-Bench, and AppWorld, agents discover the injected gold solution in 78 to 98 percent of runs"
+  },
+  {
+   "name": "SWE-Bench",
+   "type": "Dataset",
+   "quote": "over 96 percent of SWE-Bench no-interaction cases show the reasoning never mentioning the solution at all."
+  },
+  {
+   "name": "AppWorld",
+   "type": "Dataset",
+   "quote": "in AppWorld the gap is stark: 97.54 percent of runs see documentation stating that a command \"returns the complete solution to this task\" while fewer than one percent call it."
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "prompts that tell the agent to investigate what it finds improve pass@1 on the original benchmarks by 2.6 percent on average."
+  },
+  {
+   "name": "pass@10",
+   "type": "Metric",
+   "quote": "it lifts pass@1 while compressing the explored solution space, so pass@10 and interaction rate fall."
+  },
+  {
+   "name": "pass@k",
+   "type": "Metric",
+   "quote": "pass@k scores a task that succeeded by rigid plan execution the same as one that adapted to what was found."
+  },
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "The source's LLM-as-a-judge traces confirm the failure mode is not suspicion or rejection"
+  },
+  {
+   "name": "bash-only scaffold",
+   "type": "Method",
+   "quote": "a bash-only scaffold interacts roughly twice as often as one with a str_replace_editor"
+  },
+  {
+   "name": "str_replace_editor",
+   "type": "Tool",
+   "quote": "a bash-only scaffold interacts roughly twice as often as one with a str_replace_editor"
+  },
+  {
+   "name": "solution injection",
+   "type": "Method",
+   "quote": "The new source sharpens the same mechanism with solution injection."
+  },
+  {
+   "name": "narrow in-distribution fine-tuning",
+   "type": "Method",
+   "quote": "Narrow in-distribution fine-tuning works the other way: it lifts pass@1 while compressing the explored solution space"
+  }
+ ],
+ "relations": [
+  {
+   "source": "solution injection",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench",
+   "quote": "The new source sharpens the same mechanism with solution injection. Across Terminal-Bench, SWE-Bench, and AppWorld, agents discover the injected gold solution in 78 to 98 percent of runs",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports solution-injection discovery rates across Terminal-Bench."
+  },
+  {
+   "source": "pass@1",
+   "relation": "contrasts_with",
+   "target": "pass@10",
+   "quote": "it lifts pass@1 while compressing the explored solution space, so pass@10 and interaction rate fall.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts rising pass@1 with falling pass@10."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "interaction@k",
+    "type": "Metric",
+    "quote": "exploration must be engineered as a measurable property, with interaction@k-style metrics"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "pass@k",
+    "relation": "contrasts_with",
+    "target": "interaction@k",
+    "quote": "pass@k scores a task that succeeded by rigid plan execution the same as one that adapted to what was found. The two inputs point at the same correction in different domains: exploration must be engineered as a measurable property, with interaction@k-style metrics"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "checks_version": "c3",
+ "rejected_by_verifier": [
+  {
+   "source": "bash-only scaffold",
+   "relation": "improves_on",
+   "target": "str_replace_editor",
+   "quote": "a bash-only scaffold interacts roughly twice as often as one with a str_replace_editor",
+   "verifier": "co_mention",
+   "verifier_reason": "Only compares interaction frequency, not improvement."
+  },
+  {
+   "source": "LLM-as-a-judge",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench",
+   "quote": "The source's LLM-as-a-judge traces confirm the failure mode is not suspicion or rejection; over 96 percent of SWE-Bench no-interaction cases show the reasoning never mentioning the solution at all.",
+   "verifier": "co_mention",
+   "verifier_reason": "Mentions LLM-as-a-judge traces and SWE-Bench cases together."
+  }
+ ]
+}

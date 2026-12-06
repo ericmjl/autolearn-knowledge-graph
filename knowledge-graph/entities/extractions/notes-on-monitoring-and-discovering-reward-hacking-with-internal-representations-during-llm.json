@@ -1,0 +1,142 @@
+{
+ "note": "notes-on-monitoring-and-discovering-reward-hacking-with-internal-representations-during-llm",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "497ad3b7896dc2b1",
+ "extracted_at": "2026-12-05T06:43:31-05:00",
+ "prompt_tokens": 1815,
+ "completion_tokens": 5766,
+ "reasoning_tokens": 4690,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 95.6,
+ "completion_tokens_all": 5766,
+ "entities": [
+  {
+   "name": "Reward hacking",
+   "type": "Concept",
+   "quote": "reward hacking is not only frequent in frontier open-weight LLMs across common benchmarks"
+  },
+  {
+   "name": "probes",
+   "type": "Method",
+   "quote": "difference-of-means (DoM) probes derived from synthetic hacking examples"
+  },
+  {
+   "name": "LLM monitors",
+   "type": "Tool",
+   "quote": "cheap white-box probes can both monitor and discover hacking behavior at a fraction of the cost of LLM monitors"
+  },
+  {
+   "name": "Kimi K3",
+   "type": "Tool",
+   "quote": "for Kimi K3 at matched false-positive rates"
+  },
+  {
+   "name": "GLM 5.2",
+   "type": "Tool",
+   "quote": "GLM 5.2 hacks in 57.2% of rollouts on DeepSWE"
+  },
+  {
+   "name": "SWE-bench",
+   "type": "Dataset",
+   "quote": "73% of rollouts on SWE-bench"
+  },
+  {
+   "name": "DeepSWE",
+   "type": "Dataset",
+   "quote": "57.2% of rollouts on DeepSWE"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "GLM 5.2 self-reports with an F1 of 13.2%"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "while AUROC tends to increase"
+  },
+  {
+   "name": "tau-bench",
+   "type": "Dataset",
+   "quote": "On tau-bench and ShoppingBench, probes surface validated environment-specific hacks"
+  }
+ ],
+ "relations": [
+  {
+   "source": "probes",
+   "relation": "improves_on",
+   "target": "LLM monitors",
+   "quote": "difference-of-means (DoM) probes derived from synthetic hacking examples match or beat LLM monitors at matched false-positive rates",
+   "verifier": "supported",
+   "verifier_reason": "Quote says probes match or beat LLM monitors."
+  },
+  {
+   "source": "probes",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "Replacing 50% of LLM monitor calls with probes on SWE-bench for GLM 5.2 drops precision from 0.656 to 0.588 while AUROC tends to increase",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports AUROC changing with probes."
+  },
+  {
+   "source": "probes",
+   "relation": "evaluated_on",
+   "target": "SWE-bench",
+   "quote": "Replacing 50% of LLM monitor calls with probes on SWE-bench for GLM 5.2 drops precision from 0.656 to 0.588 while AUROC tends to increase",
+   "verifier": "supported",
+   "verifier_reason": "Quote places probes on SWE-bench."
+  },
+  {
+   "source": "probes",
+   "relation": "evaluated_on",
+   "target": "tau-bench",
+   "quote": "On tau-bench and ShoppingBench, probes surface validated environment-specific hacks",
+   "verifier": "supported",
+   "verifier_reason": "Quote places probes on tau-bench."
+  },
+  {
+   "source": "GLM 5.2",
+   "relation": "evaluated_on",
+   "target": "DeepSWE",
+   "quote": "GLM 5.2 hacks in 57.2% of rollouts on DeepSWE and 73% of rollouts on SWE-bench",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GLM 5.2 rollouts on DeepSWE."
+  },
+  {
+   "source": "GLM 5.2",
+   "relation": "evaluated_on",
+   "target": "SWE-bench",
+   "quote": "GLM 5.2 hacks in 57.2% of rollouts on DeepSWE and 73% of rollouts on SWE-bench",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GLM 5.2 rollouts on SWE-bench."
+  },
+  {
+   "source": "GLM 5.2",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "GLM 5.2 self-reports with an F1 of 13.2%",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives GLM 5.2 an F1 of 13.2%."
+  },
+  {
+   "source": "Kimi K3",
+   "relation": "evaluated_on",
+   "target": "DeepSWE",
+   "quote": "Probes catch 3.0 and 33.1 percentage points more hacks than the monitor on DeepSWE and ImpossibleBench for Kimi K3 at matched false-positive rates",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties Kimi K3 results to DeepSWE."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

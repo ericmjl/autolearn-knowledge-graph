@@ -1,0 +1,54 @@
+{
+ "note": "sealing-traffic-derived-holdouts-stops-eval-set-overfitting",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1058,
+ "completion_tokens": 932,
+ "reasoning_tokens": 723,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.2,
+ "completion_tokens_all": 932,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "30% holdout",
+   "relation": "improves_on",
+   "target": "eval-set overfitting",
+   "verdict": "supported",
+   "reason": "Quote says sealing the 30% holdout stops eval-set overfitting."
+  },
+  {
+   "id": 1,
+   "source": "Active pool",
+   "relation": "contrasts_with",
+   "target": "Holdout",
+   "verdict": "supported",
+   "reason": "Active pool and Holdout are set against distinct roles."
+  },
+  {
+   "id": 2,
+   "source": "real-case suite",
+   "relation": "part_of",
+   "target": "sealed holdouts",
+   "verdict": "co_mention",
+   "reason": "Both are named as one system, not suite as part of holdouts."
+  },
+  {
+   "id": 3,
+   "source": "holdout rotation",
+   "relation": "part_of",
+   "target": "sealed holdouts",
+   "verdict": "co_mention",
+   "reason": "Holdout rotation is mentioned with sealed holdouts, no part_of asserted."
+  },
+  {
+   "id": 4,
+   "source": "production traffic",
+   "relation": "contrasts_with",
+   "target": "uniform volume sampling",
+   "verdict": "supported",
+   "reason": "Production traffic is contrasted with never uniform volume sampling."
+  }
+ ]
+}

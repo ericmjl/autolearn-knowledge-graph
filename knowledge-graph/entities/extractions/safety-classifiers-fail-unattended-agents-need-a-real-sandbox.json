@@ -1,0 +1,119 @@
+{
+ "note": "safety-classifiers-fail-unattended-agents-need-a-real-sandbox",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c71b34481ff81161",
+ "extracted_at": "2026-12-05T21:12:23-05:00",
+ "prompt_tokens": 1383,
+ "completion_tokens": 6079,
+ "reasoning_tokens": 5234,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 136.4,
+ "completion_tokens_all": 6079,
+ "entities": [
+  {
+   "name": "Safety classifiers",
+   "type": "Concept",
+   "quote": "Safety classifiers for coding agents are not containment, so unattended agents belong in a sandbox."
+  },
+  {
+   "name": "Containment",
+   "type": "Concept",
+   "quote": "The durable fix is containment: run unattended coding agents in a container, VM, or OS sandbox"
+  },
+  {
+   "name": "Prompt defenses",
+   "type": "Concept",
+   "quote": "Prompt injection defeats prompt defenses because LLMs cannot reliably tell instructions apart by origin"
+  },
+  {
+   "name": "Prompt injection",
+   "type": "Concept",
+   "quote": "Prompt injection defeats prompt defenses because LLMs cannot reliably tell instructions apart by origin"
+  },
+  {
+   "name": "Johann Rehberger",
+   "type": "Person",
+   "quote": "Johann Rehberger's attack against Claude Code's auto mode works about 80% of the time"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Johann Rehberger's attack against Claude Code's auto mode works about 80% of the time"
+  },
+  {
+   "name": "auto mode",
+   "type": "Concept",
+   "quote": "Johann Rehberger's attack against Claude Code's auto mode works about 80% of the time"
+  },
+  {
+   "name": "Johann Rehberger's attack",
+   "type": "Method",
+   "quote": "Johann Rehberger's attack against Claude Code's auto mode works about 80% of the time"
+  },
+  {
+   "name": "sandbox",
+   "type": "Concept",
+   "quote": "The durable fix is containment: run unattended coding agents in a container, VM, or OS sandbox"
+  },
+  {
+   "name": "lethal-trifecta",
+   "type": "Concept",
+   "quote": "According to the lethal-trifecta source, architectural separation of private data, untrusted content, and external communication is needed"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Safety classifiers",
+   "relation": "contrasts_with",
+   "target": "Containment",
+   "quote": "Safety classifiers for coding agents are not containment, so unattended agents belong in a sandbox.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts safety classifiers with containment (\"are not containment\")."
+  },
+  {
+   "source": "auto mode",
+   "relation": "part_of",
+   "target": "Claude Code",
+   "quote": "Johann Rehberger's attack against Claude Code's auto mode works about 80% of the time",
+   "verifier": "supported",
+   "verifier_reason": "\"Claude Code's auto mode\" identifies auto mode as a component of Claude Code."
+  },
+  {
+   "source": "Johann Rehberger's attack",
+   "relation": "proposed_by",
+   "target": "Johann Rehberger",
+   "quote": "Johann Rehberger's attack against Claude Code's auto mode works about 80% of the time",
+   "verifier": "supported",
+   "verifier_reason": "\"Johann Rehberger's attack\" attributes the attack to Johann Rehberger."
+  },
+  {
+   "source": "Prompt injection",
+   "relation": "contrasts_with",
+   "target": "Prompt defenses",
+   "quote": "Prompt injection defeats prompt defenses because LLMs cannot reliably tell instructions apart by origin",
+   "verifier": "supported",
+   "verifier_reason": "Quote says prompt injection defeats prompt defenses, setting them against each other."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "sandbox",
+   "relation": "part_of",
+   "target": "Containment",
+   "quote": "The durable fix is containment: run unattended coding agents in a container, VM, or OS sandbox",
+   "verifier": "co_mention",
+   "verifier_reason": "Sandbox is mentioned as a means of containment, not as a part of it."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-performance-drift-in-agent-systems",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1296,
+ "completion_tokens": 1477,
+ "reasoning_tokens": 1059,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.1,
+ "completion_tokens_all": 1477,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "statistical-process-control alerting",
+   "relation": "contrasts_with",
+   "target": "simple thresholds",
+   "verdict": "supported",
+   "reason": "Quote explicitly says SPC alerting instead of simple thresholds."
+  },
+  {
+   "id": 1,
+   "source": "judge lifecycle management",
+   "relation": "uses",
+   "target": "multi-judge ensembles",
+   "verdict": "supported",
+   "reason": "Multi-judge ensembles listed as part of judge lifecycle management."
+  },
+  {
+   "id": 2,
+   "source": "version- and bind-prompts",
+   "relation": "uses",
+   "target": "tool-schema versions",
+   "verdict": "supported",
+   "reason": "Prompts are bound with model and tool-schema versions."
+  },
+  {
+   "id": 3,
+   "source": "τ-bench",
+   "relation": "measured_by",
+   "target": "pass^k",
+   "verdict": "supported",
+   "reason": "τ-bench pass^k is used to show model scores on pass^8."
+  },
+  {
+   "id": 4,
+   "source": "statistical process control",
+   "relation": "contrasts_with",
+   "target": "threshold alerts",
+   "verdict": "supported",
+   "reason": "Quote contrasts statistical process control with threshold alerts."
+  },
+  {
+   "id": 5,
+   "source": "control chart",
+   "relation": "part_of",
+   "target": "statistical process control",
+   "verdict": "co_mention",
+   "reason": "Control chart is mentioned separately, not as part of SPC."
+  },
+  {
+   "id": 6,
+   "source": "control chart",
+   "relation": "uses",
+   "target": "output-format conformance",
+   "verdict": "supported",
+   "reason": "Control chart bands are placed on output-format conformance."
+  },
+  {
+   "id": 7,
+   "source": "control chart",
+   "relation": "uses",
+   "target": "tool-call success rate",
+   "verdict": "supported",
+   "reason": "Control chart bands are placed on tool-call success rate."
+  },
+  {
+   "id": 8,
+   "source": "control chart",
+   "relation": "uses",
+   "target": "mean trajectory length",
+   "verdict": "supported",
+   "reason": "Control chart bands are placed on mean trajectory length."
+  },
+  {
+   "id": 9,
+   "source": "control chart",
+   "relation": "uses",
+   "target": "judge score distribution",
+   "verdict": "supported",
+   "reason": "Control chart bands are placed on judge score distribution."
+  },
+  {
+   "id": 10,
+   "source": "golden set",
+   "relation": "contrasts_with",
+   "target": "pollution",
+   "verdict": "co_mention",
+   "reason": "Golden set and pollution are mentioned, but not contrasted directly."
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "note": "notes-on-self-preference-bias-in-llm-as-a-judge",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "defaf9f85bc5d63f",
+ "extracted_at": "2026-12-05T11:12:43-05:00",
+ "prompt_tokens": 1372,
+ "completion_tokens": 3973,
+ "reasoning_tokens": 3511,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 80.9,
+ "completion_tokens_all": 3973,
+ "entities": [
+  {
+   "name": "Self-preference bias",
+   "type": "Concept",
+   "quote": "Self-preference bias is driven by output familiarity (low perplexity)"
+  },
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Concept",
+   "quote": "self-preference bias in LLM-as-a-judge evaluation"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "GPT-4 exhibits a significant degree of self-preference bias"
+  },
+  {
+   "name": "perplexity",
+   "type": "Metric",
+   "quote": "the essence of self-preference bias is perplexity"
+  },
+  {
+   "name": "output familiarity",
+   "type": "Concept",
+   "quote": "Self-preference bias is driven by output familiarity (low perplexity)"
+  },
+  {
+   "name": "Self-Preference Bias in LLM-as-a-Judge",
+   "type": "Paper",
+   "quote": "Notes on: Self-Preference Bias in LLM-as-a-Judge"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Self-preference bias",
+   "relation": "depends_on",
+   "target": "output familiarity",
+   "quote": "Self-preference bias is driven by output familiarity (low perplexity)",
+   "verifier": "supported",
+   "verifier_reason": "Quote states self-preference bias is driven by output familiarity."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 6,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Self-preference bias",
+   "relation": "part_of",
+   "target": "LLM-as-a-judge",
+   "quote": "self-preference bias in LLM-as-a-judge evaluation",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions bias within LLM-as-a-judge evaluation but does not assert part_of."
+  },
+  {
+   "source": "Self-preference bias",
+   "relation": "depends_on",
+   "target": "perplexity",
+   "quote": "the essence of self-preference bias is perplexity",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote equates essence with perplexity, not dependency."
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "note": "source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "55c4c8e1aacd3b71",
+ "extracted_at": "2026-12-05T22:45:58-05:00",
+ "prompt_tokens": 1606,
+ "completion_tokens": 5739,
+ "reasoning_tokens": 4110,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 92.5,
+ "completion_tokens_all": 5739,
+ "entities": [
+  {
+   "name": "reward-hacking monitor",
+   "type": "Concept",
+   "quote": "A reward-hacking monitor is only as trustworthy as its weakest stratified slice"
+  },
+  {
+   "name": "RH-Detect",
+   "type": "Dataset",
+   "quote": "RH-Detect shows that even a strong pooled score hides wide variation"
+  },
+  {
+   "name": "Qwen 3.5 Flash",
+   "type": "Tool",
+   "quote": "Qwen 3.5 Flash and Gemini 3.1 Flash Lite reach 0.96 pooled AUROC"
+  },
+  {
+   "name": "Gemini 3.1 Flash Lite",
+   "type": "Tool",
+   "quote": "Qwen 3.5 Flash and Gemini 3.1 Flash Lite reach 0.96 pooled AUROC"
+  },
+  {
+   "name": "GPT-5 Nano",
+   "type": "Tool",
+   "quote": "while GPT-5 Nano trails at 0.817"
+  },
+  {
+   "name": "4B local judge",
+   "type": "Tool",
+   "quote": "helps a 4B local judge (0.779 to 0.849 AUROC)"
+  },
+  {
+   "name": "Qwen Flash",
+   "type": "Tool",
+   "quote": "but hurts Qwen Flash (0.977 to 0.950)"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "reach 0.96 pooled AUROC"
+  },
+  {
+   "name": "Single-token SFT",
+   "type": "Method",
+   "quote": "Single-token SFT gains 0.036 average per-source AUROC"
+  },
+  {
+   "name": "trajectory-tracking",
+   "type": "Method",
+   "quote": "trajectory-tracking beats score-watching"
+  },
+  {
+   "name": "score-watching",
+   "type": "Method",
+   "quote": "trajectory-tracking beats score-watching"
+  },
+  {
+   "name": "pooled AUROC",
+   "type": "Metric",
+   "quote": "reach 0.96 pooled AUROC"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Qwen 3.5 Flash",
+   "relation": "evaluated_on",
+   "target": "RH-Detect",
+   "quote": "RH-Detect shows that even a strong pooled score hides wide variation: Qwen 3.5 Flash and Gemini 3.1 Flash Lite reach 0.96 pooled AUROC",
+   "verifier": "supported",
+   "verifier_reason": "Quote places Qwen 3.5 Flash in RH-Detect results."
+  },
+  {
+   "source": "Gemini 3.1 Flash Lite",
+   "relation": "evaluated_on",
+   "target": "RH-Detect",
+   "quote": "RH-Detect shows that even a strong pooled score hides wide variation: Qwen 3.5 Flash and Gemini 3.1 Flash Lite reach 0.96 pooled AUROC",
+   "verifier": "supported",
+   "verifier_reason": "Quote places Gemini 3.1 Flash Lite in RH-Detect results."
+  },
+  {
+   "source": "GPT-5 Nano",
+   "relation": "evaluated_on",
+   "target": "RH-Detect",
+   "quote": "RH-Detect shows that even a strong pooled score hides wide variation: Qwen 3.5 Flash and Gemini 3.1 Flash Lite reach 0.96 pooled AUROC with false-positive rates of 3.5% and 2.2%, while GPT-5 Nano trails at 0.817",
+   "verifier": "supported",
+   "verifier_reason": "Quote places GPT-5 Nano in RH-Detect results."
+  },
+  {
+   "source": "Qwen 3.5 Flash",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "Qwen 3.5 Flash and Gemini 3.1 Flash Lite reach 0.96 pooled AUROC",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Qwen 3.5 Flash an AUROC score."
+  },
+  {
+   "source": "GPT-5 Nano",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "Qwen 3.5 Flash and Gemini 3.1 Flash Lite reach 0.96 pooled AUROC with false-positive rates of 3.5% and 2.2%, while GPT-5 Nano trails at 0.817",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives GPT-5 Nano a 0.817 AUROC-like score."
+  },
+  {
+   "source": "Single-token SFT",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "Single-token SFT gains 0.036 average per-source AUROC",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Single-token SFT gain in AUROC."
+  },
+  {
+   "source": "4B local judge",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "removing thinking spans helps a 4B local judge (0.779 to 0.849 AUROC)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports 4B local judge AUROC change."
+  },
+  {
+   "source": "Qwen Flash",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "Transcript representation moves performance the same way, so removing thinking spans helps a 4B local judge (0.779 to 0.849 AUROC) but hurts Qwen Flash (0.977 to 0.950)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Qwen Flash AUROC change."
+  },
+  {
+   "source": "trajectory-tracking",
+   "relation": "contrasts_with",
+   "target": "score-watching",
+   "quote": "This keeps the trajectory-tracking recipe from becoming a scorer that measures the easy slices and ignores the hard ones (see: trajectory-tracking beats score-watching for catching reward hacking).",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts trajectory-tracking and score-watching."
+  },
+  {
+   "source": "reward-hacking monitor",
+   "relation": "contrasts_with",
+   "target": "pooled AUROC",
+   "quote": "A reward-hacking monitor is only as trustworthy as its weakest stratified slice, so it must be validated per source, per category, and per transcript format rather than by one pooled AUROC.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts per-slice validation with one pooled AUROC."
+  },
+  {
+   "source": "Qwen 3.5 Flash",
+   "relation": "improves_on",
+   "target": "GPT-5 Nano",
+   "quote": "Qwen 3.5 Flash and Gemini 3.1 Flash Lite reach 0.96 pooled AUROC with false-positive rates of 3.5% and 2.2%, while GPT-5 Nano trails at 0.817",
+   "verifier": "supported",
+   "verifier_reason": "Quote shows Qwen 3.5 Flash ahead of GPT-5 Nano."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "RH-Detect",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "RH-Detect shows that even a strong pooled score hides wide variation: Qwen 3.5 Flash and Gemini 3.1 Flash Lite reach 0.96 pooled AUROC",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote uses AUROC to describe models under RH-Detect, not RH-Detect itself."
+  }
+ ]
+}

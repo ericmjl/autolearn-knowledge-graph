@@ -1,0 +1,70 @@
+{
+ "note": "scale-sets-the-wiki-versus-rag-crossover",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1209,
+ "completion_tokens": 707,
+ "reasoning_tokens": 439,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.7,
+ "completion_tokens_all": 707,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "compiled wiki",
+   "relation": "contrasts_with",
+   "target": "per-query RAG",
+   "verdict": "supported",
+   "reason": "Quote sets compiled wiki and per-query RAG against each other at a crossover."
+  },
+  {
+   "id": 1,
+   "source": "compiled, interlinked wiki",
+   "relation": "improves_on",
+   "target": "per-query retrieval",
+   "verdict": "supported",
+   "reason": "Quote explicitly says compiled wiki beats per-query retrieval."
+  },
+  {
+   "id": 2,
+   "source": "three-folder wiki",
+   "relation": "improves_on",
+   "target": "naive full-document loading",
+   "verdict": "supported",
+   "reason": "Quote says three-folder wiki cuts usage against naive full-document loading."
+  },
+  {
+   "id": 3,
+   "source": "three-folder wiki",
+   "relation": "measured_by",
+   "target": "token usage",
+   "verdict": "supported",
+   "reason": "Quote measures three-folder wiki by token usage reduction."
+  },
+  {
+   "id": 4,
+   "source": "catalog",
+   "relation": "uses",
+   "target": "MCP",
+   "verdict": "supported",
+   "reason": "Quote says catalog is connected to LLMs via MCP."
+  },
+  {
+   "id": 5,
+   "source": "catalog",
+   "relation": "uses",
+   "target": "API",
+   "verdict": "supported",
+   "reason": "Quote says catalog is connected to LLMs via API."
+  },
+  {
+   "id": 6,
+   "source": "RBAC",
+   "relation": "part_of",
+   "target": "catalog",
+   "verdict": "supported",
+   "reason": "Quote lists RBAC among catalog components."
+  }
+ ]
+}

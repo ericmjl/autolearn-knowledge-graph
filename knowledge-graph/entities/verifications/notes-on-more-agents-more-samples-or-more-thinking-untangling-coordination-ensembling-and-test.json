@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1062,
+ "completion_tokens": 575,
+ "reasoning_tokens": 341,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.9,
+ "completion_tokens_all": 575,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "six-dimensional resource vector",
+   "relation": "improves_on",
+   "target": "single-scalar compute accounting",
+   "verdict": "supported",
+   "reason": "Quote says the vector replaces single-scalar accounting, implying it supersedes/improves on it."
+  },
+  {
+   "id": 1,
+   "source": "debate",
+   "relation": "improves_on",
+   "target": "self-consistency",
+   "verdict": "supported",
+   "reason": "Quote says debate leads self-consistency (+1.3pp), i.e. outperforms it."
+  },
+  {
+   "id": 2,
+   "source": "mixture-of-agents",
+   "relation": "improves_on",
+   "target": "self-consistency",
+   "verdict": "supported",
+   "reason": "Quote says mixture-of-agents leads self-consistency (+2.7pp)."
+  },
+  {
+   "id": 3,
+   "source": "debate",
+   "relation": "evaluated_on",
+   "target": "MMLU-Pro",
+   "verdict": "supported",
+   "reason": "Quote places debate's comparison on MMLU-Pro, indicating evaluation there."
+  },
+  {
+   "id": 4,
+   "source": "mixture-of-agents",
+   "relation": "evaluated_on",
+   "target": "MMLU-Pro",
+   "verdict": "supported",
+   "reason": "Quote places mixture-of-agents' comparison on MMLU-Pro, indicating evaluation there."
+  }
+ ]
+}

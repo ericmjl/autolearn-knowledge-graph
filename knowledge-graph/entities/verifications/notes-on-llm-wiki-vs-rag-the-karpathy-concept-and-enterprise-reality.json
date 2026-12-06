@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-llm-wiki-vs-rag-the-karpathy-concept-and-enterprise-reality",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 994,
+ "completion_tokens": 867,
+ "reasoning_tokens": 615,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.4,
+ "completion_tokens_all": 867,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "wiki",
+   "relation": "contrasts_with",
+   "target": "RAG",
+   "verdict": "supported",
+   "reason": "Quote sets wiki and RAG as two answers to the same question, alternatives."
+  },
+  {
+   "id": 1,
+   "source": "wiki",
+   "relation": "proposed_by",
+   "target": "Karpathy",
+   "verdict": "supported",
+   "reason": "Karpathy scoped the wiki, indicating he introduced/defined it."
+  },
+  {
+   "id": 2,
+   "source": "wiki",
+   "relation": "measured_by",
+   "target": "token usage",
+   "verdict": "supported",
+   "reason": "Wiki is described as cutting token usage, a metric it is measured by."
+  },
+  {
+   "id": 3,
+   "source": "wiki",
+   "relation": "part_of",
+   "target": "Hybrid architectures",
+   "verdict": "supported",
+   "reason": "Hybrid architectures layer the wiki over RAG, making wiki a component."
+  },
+  {
+   "id": 4,
+   "source": "Hybrid architectures",
+   "relation": "uses",
+   "target": "RAG",
+   "verdict": "supported",
+   "reason": "Hybrid architectures layer the wiki over RAG, using RAG as base."
+  },
+  {
+   "id": 5,
+   "source": "governed metadata catalog",
+   "relation": "uses",
+   "target": "MCP",
+   "verdict": "supported",
+   "reason": "Catalog is connected to LLMs via MCP, actively using MCP."
+  }
+ ]
+}

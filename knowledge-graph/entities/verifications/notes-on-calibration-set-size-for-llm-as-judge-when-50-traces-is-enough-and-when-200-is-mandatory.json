@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-calibration-set-size-for-llm-as-judge-when-50-traces-is-enough-and-when-200-is-mandatory",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1063,
+ "completion_tokens": 919,
+ "reasoning_tokens": 666,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.1,
+ "completion_tokens_all": 919,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM-as-judge",
+   "relation": "depends_on",
+   "target": "calibration set",
+   "verdict": "co_mention",
+   "reason": "Quote mentions calibration set for LLM-as-judge but does not assert dependency."
+  },
+  {
+   "id": 1,
+   "source": "kappa",
+   "relation": "uses",
+   "target": "bootstrap",
+   "verdict": "co_mention",
+   "reason": "Bootstrap interval is mentioned for kappa, but kappa is not said to use bootstrap."
+  },
+  {
+   "id": 2,
+   "source": "binary criteria",
+   "relation": "improves_on",
+   "target": "ordinal scales",
+   "verdict": "supported",
+   "reason": "Quote says ordinal scales hide the problem and to decompose into binary criteria."
+  },
+  {
+   "id": 3,
+   "source": "Wilson intervals",
+   "relation": "contrasts_with",
+   "target": "normal approximation",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts Wilson intervals with normal approximation."
+  },
+  {
+   "id": 4,
+   "source": "McNemar's test",
+   "relation": "uses",
+   "target": "paired judge-prompt comparisons",
+   "verdict": "supported",
+   "reason": "Quote says to use McNemar's test for paired judge-prompt comparisons."
+  },
+  {
+   "id": 5,
+   "source": "weekly strata",
+   "relation": "improves_on",
+   "target": "naive sampling",
+   "verdict": "supported",
+   "reason": "Quote contrasts failing naive sampling with pulling traces in weekly strata."
+  }
+ ]
+}

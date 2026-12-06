@@ -1,0 +1,183 @@
+{
+ "note": "credit-a-harness-gain-only-when-a-valid-protocol-transform-says-what-survives",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "eea0a5b1bd7b69c6",
+ "extracted_at": "2026-12-04T12:24:20-05:00",
+ "prompt_tokens": 1647,
+ "completion_tokens": 6785,
+ "reasoning_tokens": 5122,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 118.7,
+ "completion_tokens_all": 6785,
+ "entities": [
+  {
+   "name": "CHASE",
+   "type": "Method",
+   "quote": "CHASE operationalizes the credit rule: a Proposer edits the harness around a fixed model, a Challenger searches executable protocol transforms to maximize gain destruction"
+  },
+  {
+   "name": "HarnessEvolve",
+   "type": "Method",
+   "quote": "On Syn-Ledger, HarnessEvolve's released gain of +11.70% (93.59%) keeps only +3.04% under the neutralized benchmark"
+  },
+  {
+   "name": "Syn-Ledger",
+   "type": "Dataset",
+   "quote": "On Syn-Ledger, HarnessEvolve's released gain of +11.70% (93.59%) keeps only +3.04% under the neutralized benchmark"
+  },
+  {
+   "name": "OfficeQA",
+   "type": "Dataset",
+   "quote": "On OfficeQA, HarnessEvolve edges CHASE on released score (69.30% vs 68.86%) but trails on archive average (68.20% vs 68.42%)"
+  },
+  {
+   "name": "Delta_BS",
+   "type": "Metric",
+   "quote": "with Delta_BS +8.65%, while CHASE leads the neutralized benchmark at 38.30% with +23.08% surviving gain and Delta_BS -17.79%"
+  },
+  {
+   "name": "Proposer",
+   "type": "Concept",
+   "quote": "a Proposer edits the harness around a fixed model"
+  },
+  {
+   "name": "Challenger",
+   "type": "Concept",
+   "quote": "a Challenger searches executable protocol transforms to maximize gain destruction"
+  },
+  {
+   "name": "validity firewall",
+   "type": "Concept",
+   "quote": "a validity firewall rejects any transform that alters the semantic task, ground truth, or scoring"
+  },
+  {
+   "name": "neutralized benchmark",
+   "type": "Concept",
+   "quote": "keeps only +3.04% under the neutralized benchmark"
+  },
+  {
+   "name": "protocol perturbations",
+   "type": "Method",
+   "quote": "protocol perturbations hold task semantics fixed, so a gain that evaporates under one reveals itself as protocol-bound"
+  },
+  {
+   "name": "RawHarness",
+   "type": "Tool",
+   "quote": "cross-corpus Pro V2 (24.07% vs 30.37%, RawHarness 27.04%)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Proposer",
+   "relation": "part_of",
+   "target": "CHASE",
+   "quote": "CHASE operationalizes the credit rule: a Proposer edits the harness around a fixed model, a Challenger searches executable protocol transforms to maximize gain destruction",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes Proposer as a component/role within CHASE."
+  },
+  {
+   "source": "Challenger",
+   "relation": "part_of",
+   "target": "CHASE",
+   "quote": "CHASE operationalizes the credit rule: a Proposer edits the harness around a fixed model, a Challenger searches executable protocol transforms to maximize gain destruction",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes Challenger as a component/role within CHASE."
+  },
+  {
+   "source": "validity firewall",
+   "relation": "part_of",
+   "target": "CHASE",
+   "quote": "CHASE operationalizes the credit rule: a Proposer edits the harness around a fixed model, a Challenger searches executable protocol transforms to maximize gain destruction, a validity firewall rejects any transform that alters the semantic task, ground truth, or scoring",
+   "verifier": "supported",
+   "verifier_reason": "Quote includes validity firewall as part of CHASE's credit rule."
+  },
+  {
+   "source": "HarnessEvolve",
+   "relation": "evaluated_on",
+   "target": "Syn-Ledger",
+   "quote": "On Syn-Ledger, HarnessEvolve's released gain of +11.70% (93.59%) keeps only +3.04% under the neutralized benchmark",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly places HarnessEvolve results on Syn-Ledger."
+  },
+  {
+   "source": "CHASE",
+   "relation": "evaluated_on",
+   "target": "Syn-Ledger",
+   "quote": "On Syn-Ledger, HarnessEvolve's released gain of +11.70% (93.59%) keeps only +3.04% under the neutralized benchmark, with Delta_BS +8.65%, while CHASE leads the neutralized benchmark at 38.30%",
+   "verifier": "supported",
+   "verifier_reason": "Quote places CHASE results on Syn-Ledger neutralized benchmark."
+  },
+  {
+   "source": "HarnessEvolve",
+   "relation": "evaluated_on",
+   "target": "OfficeQA",
+   "quote": "On OfficeQA, HarnessEvolve edges CHASE on released score (69.30% vs 68.86%) but trails on archive average (68.20% vs 68.42%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly places HarnessEvolve results on OfficeQA."
+  },
+  {
+   "source": "CHASE",
+   "relation": "evaluated_on",
+   "target": "OfficeQA",
+   "quote": "On OfficeQA, HarnessEvolve edges CHASE on released score (69.30% vs 68.86%) but trails on archive average (68.20% vs 68.42%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly places CHASE results on OfficeQA."
+  },
+  {
+   "source": "HarnessEvolve",
+   "relation": "measured_by",
+   "target": "Delta_BS",
+   "quote": "HarnessEvolve's released gain of +11.70% (93.59%) keeps only +3.04% under the neutralized benchmark, with Delta_BS +8.65%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports HarnessEvolve's Delta_BS statistic."
+  },
+  {
+   "source": "CHASE",
+   "relation": "measured_by",
+   "target": "Delta_BS",
+   "quote": "while CHASE leads the neutralized benchmark at 38.30% with +23.08% surviving gain and Delta_BS -17.79%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports CHASE's Delta_BS statistic."
+  },
+  {
+   "source": "HarnessEvolve",
+   "relation": "contrasts_with",
+   "target": "CHASE",
+   "quote": "On OfficeQA, HarnessEvolve edges CHASE on released score (69.30% vs 68.86%) but trails on archive average (68.20% vs 68.42%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets HarnessEvolve and CHASE against each other on OfficeQA."
+  },
+  {
+   "source": "CHASE",
+   "relation": "improves_on",
+   "target": "HarnessEvolve",
+   "quote": "On Syn-Ledger, HarnessEvolve's released gain of +11.70% (93.59%) keeps only +3.04% under the neutralized benchmark, with Delta_BS +8.65%, while CHASE leads the neutralized benchmark at 38.30% with +23.08% surviving gain and Delta_BS -17.79%",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CHASE leads neutralized benchmark with better surviving gain."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "CHASE",
+    "relation": "evaluated_on",
+    "target": "neutralized benchmark",
+    "quote": "while CHASE leads the neutralized benchmark at 38.30% with +23.08% surviving gain and Delta_BS -17.79%"
+   },
+   "reason": "evaluated_on target is Concept"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 12
+ },
+ "rejected_by_verifier": [],
+ "note_sha_before_style_rewrite": "f1ff0f8f75537ed9"
+}

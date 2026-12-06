@@ -1,0 +1,182 @@
+{
+ "note": "notes-on-introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "504d7e0d60ed96b7",
+ "extracted_at": "2026-12-05T05:11:54-05:00",
+ "prompt_tokens": 1812,
+ "completion_tokens": 5556,
+ "reasoning_tokens": 4052,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 112.4,
+ "completion_tokens_all": 5556,
+ "entities": [
+  {
+   "name": "Splunk",
+   "type": "Organization",
+   "quote": "Splunk argues that product-specific evaluation stops being a sampled audit when the judge is cheap enough to run on every transaction."
+  },
+  {
+   "name": "Eval-G1",
+   "type": "Tool",
+   "quote": "Its Eval-G1 models are small tuned adapters predicting one token per verdict, built from a team's traces and expert labels in an afternoon"
+  },
+  {
+   "name": "GPT 6 Sol",
+   "type": "Tool",
+   "quote": "the best LLM judge, GPT 6 Sol, reached 0.902"
+  },
+  {
+   "name": "GPT 6 Luna",
+   "type": "Tool",
+   "quote": "GPT 6 Luna at a similar cost but eight times slower"
+  },
+  {
+   "name": "Claude Sonnet 5",
+   "type": "Tool",
+   "quote": "Claude Sonnet 5 0.654"
+  },
+  {
+   "name": "Claude Opus 5.5",
+   "type": "Tool",
+   "quote": "within 1.3 points of Claude Opus 5.5 at 0.884"
+  },
+  {
+   "name": "Gemini 3.8 Flash",
+   "type": "Tool",
+   "quote": "Gemini 3.8 Flash recall 0.593"
+  },
+  {
+   "name": "PII",
+   "type": "Concept",
+   "quote": "On PII, the tuned evaluator caught more than any tested model."
+  },
+  {
+   "name": "toxicity",
+   "type": "Concept",
+   "quote": "On toxicity, the tuned evaluator trails the best frontier judge on F1"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "caught 99.4% of leaked personal data at 0.958 F1"
+  },
+  {
+   "name": "conciseness",
+   "type": "Metric",
+   "quote": "Conciseness on the same 549-word rubric: Eval-G1 0.871"
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "Gemini 3.8 Flash recall 0.593"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Eval-G1",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "The Eval-G1 PII evaluator caught 99.4% of leaked personal data at 0.958 F1",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Eval-G1's performance at 0.958 F1."
+  },
+  {
+   "source": "Eval-G1",
+   "relation": "improves_on",
+   "target": "GPT 6 Sol",
+   "quote": "The Eval-G1 PII evaluator caught 99.4% of leaked personal data at 0.958 F1 (precision 0.928, recall 0.994), ahead of every model tested; the best LLM judge, GPT 6 Sol, reached 0.902",
+   "verifier": "supported",
+   "verifier_reason": "Eval-G1 ahead of every model tested; GPT 6 Sol reached only 0.902."
+  },
+  {
+   "source": "Eval-G1",
+   "relation": "measured_by",
+   "target": "conciseness",
+   "quote": "Conciseness on the same 549-word rubric: Eval-G1 0.871, beating three of five frontier judges and within 1.3 points of Claude Opus 5.5 at 0.884.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Eval-G1 conciseness score 0.871."
+  },
+  {
+   "source": "Eval-G1",
+   "relation": "contrasts_with",
+   "target": "Claude Opus 5.5",
+   "quote": "Conciseness on the same 549-word rubric: Eval-G1 0.871, beating three of five frontier judges and within 1.3 points of Claude Opus 5.5 at 0.884.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Eval-G1 against Claude Opus 5.5 on the same rubric."
+  },
+  {
+   "source": "Eval-G1",
+   "relation": "contrasts_with",
+   "target": "GPT 6 Sol",
+   "quote": "Toxicity F1: Eval-G1 0.847 vs GPT 6 Sol 0.903",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Eval-G1 vs GPT 6 Sol on toxicity F1."
+  },
+  {
+   "source": "Claude Sonnet 5",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "Toxicity F1: Eval-G1 0.847 vs GPT 6 Sol 0.903 (GPT 6 Luna 0.902, Claude Sonnet 5 0.654).",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Claude Sonnet 5 at 0.654 toxicity F1."
+  },
+  {
+   "source": "Gemini 3.8 Flash",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "Gemini 3.8 Flash recall 0.593",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Gemini 3.8 Flash recall 0.593."
+  },
+  {
+   "source": "Eval-G1",
+   "relation": "improves_on",
+   "target": "GPT 6 Luna",
+   "quote": "Only GPT 6 Sol matched the tuned evaluator's accuracy on PII and toxicity, at about 16 times the cost per evaluation, and GPT 6 Luna at a similar cost but eight times slower; that makes Eval-G1 cheap enough to score up to 100% of production traffic.",
+   "verifier": "supported",
+   "verifier_reason": "Eval-G1 is cheaper/faster; GPT 6 Luna similar cost but eight times slower."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Eval-G1",
+    "relation": "evaluated_on",
+    "target": "PII",
+    "quote": "The Eval-G1 PII evaluator caught 99.4% of leaked personal data at 0.958 F1"
+   },
+   "reason": "evaluated_on target is Concept"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Eval-G1",
+    "relation": "evaluated_on",
+    "target": "toxicity",
+    "quote": "Toxicity F1: Eval-G1 0.847 vs GPT 6 Sol 0.903 (GPT 6 Luna 0.902, Claude Sonnet 5 0.654)."
+   },
+   "reason": "evaluated_on target is Concept"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 11
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Splunk",
+   "relation": "uses",
+   "target": "Eval-G1",
+   "quote": "Splunk argues that product-specific evaluation stops being a sampled audit when the judge is cheap enough to run on every transaction. Its Eval-G1 models are small tuned adapters",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions Splunk's Eval-G1 models but does not say Splunk actively uses them."
+  }
+ ]
+}

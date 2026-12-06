@@ -1,0 +1,175 @@
+{
+ "note": "notes-on-harness-design-for-long-running-apps",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c8379e94b45f46cc",
+ "extracted_at": "2026-12-04T18:35:35-05:00",
+ "prompt_tokens": 1801,
+ "completion_tokens": 5903,
+ "reasoning_tokens": 4706,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 120.7,
+ "completion_tokens_all": 5903,
+ "entities": [
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic's engineering post describes a three-agent harness (planner, generator, evaluator)"
+  },
+  {
+   "name": "three-agent harness",
+   "type": "Method",
+   "quote": "Anthropic's engineering post describes a three-agent harness (planner, generator, evaluator)"
+  },
+  {
+   "name": "planner",
+   "type": "Concept",
+   "quote": "a three-agent harness (planner, generator, evaluator)"
+  },
+  {
+   "name": "generator",
+   "type": "Concept",
+   "quote": "a three-agent harness (planner, generator, evaluator)"
+  },
+  {
+   "name": "evaluator",
+   "type": "Concept",
+   "quote": "a separate evaluator drives the running app through Playwright"
+  },
+  {
+   "name": "Playwright",
+   "type": "Tool",
+   "quote": "a separate evaluator drives the running app through Playwright"
+  },
+  {
+   "name": "Sonnet 4.5",
+   "type": "Tool",
+   "quote": "Context resets with structured handoff files were essential for Sonnet 4.5"
+  },
+  {
+   "name": "Opus 4.5",
+   "type": "Tool",
+   "quote": "Opus 4.5 largely removed that behavior on its own"
+  },
+  {
+   "name": "Context resets with structured handoff files",
+   "type": "Concept",
+   "quote": "Context resets with structured handoff files were essential for Sonnet 4.5"
+  },
+  {
+   "name": "automatic compaction",
+   "type": "Method",
+   "quote": "the SDK's automatic compaction"
+  },
+  {
+   "name": "sprint contract",
+   "type": "Concept",
+   "quote": "The evaluator negotiates a sprint contract before any code is written."
+  },
+  {
+   "name": "solo run",
+   "type": "Concept",
+   "quote": "The harness ran over 20x more expensive than a solo run yet produced dramatically better output."
+  }
+ ],
+ "relations": [
+  {
+   "source": "planner",
+   "relation": "part_of",
+   "target": "three-agent harness",
+   "quote": "a three-agent harness (planner, generator, evaluator)",
+   "verifier": "supported",
+   "verifier_reason": "Planner is listed as one of the three components of the harness."
+  },
+  {
+   "source": "generator",
+   "relation": "part_of",
+   "target": "three-agent harness",
+   "quote": "a three-agent harness (planner, generator, evaluator)",
+   "verifier": "supported",
+   "verifier_reason": "Generator is listed as one of the three components of the harness."
+  },
+  {
+   "source": "evaluator",
+   "relation": "part_of",
+   "target": "three-agent harness",
+   "quote": "a three-agent harness (planner, generator, evaluator)",
+   "verifier": "supported",
+   "verifier_reason": "Evaluator is listed as one of the three components of the harness."
+  },
+  {
+   "source": "evaluator",
+   "relation": "uses",
+   "target": "Playwright",
+   "quote": "a separate evaluator drives the running app through Playwright",
+   "verifier": "supported",
+   "verifier_reason": "Evaluator drives the running app through Playwright.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Sonnet 4.5",
+   "relation": "depends_on",
+   "target": "Context resets with structured handoff files",
+   "quote": "Context resets with structured handoff files were essential for Sonnet 4.5",
+   "verifier": "supported",
+   "verifier_reason": "Context resets were essential for Sonnet 4.5."
+  },
+  {
+   "source": "Opus 4.5",
+   "relation": "uses",
+   "target": "automatic compaction",
+   "quote": "Opus 4.5 largely removed that behavior on its own, and the author dropped resets in favor of one continuous session with the SDK's automatic compaction.",
+   "verifier": "supported",
+   "verifier_reason": "Opus 4.5 uses a continuous session with the SDK's automatic compaction.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Opus 4.5",
+   "relation": "contrasts_with",
+   "target": "Sonnet 4.5",
+   "quote": "Sonnet 4.5 exhibited context anxiety strongly enough that compaction alone was insufficient for strong long-task performance, so context resets with a structured handoff carrying previous state and next steps became essential. Opus 4.5 largely removed that behavior on its own",
+   "verifier": "supported",
+   "verifier_reason": "Sonnet 4.5's context anxiety is contrasted with Opus 4.5 removing that behavior."
+  },
+  {
+   "source": "evaluator",
+   "relation": "uses",
+   "target": "sprint contract",
+   "quote": "The evaluator negotiates a sprint contract before any code is written.",
+   "verifier": "supported",
+   "verifier_reason": "The evaluator negotiates a sprint contract.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "three-agent harness",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "Anthropic's engineering post describes a three-agent harness (planner, generator, evaluator)",
+   "verifier": "co_mention",
+   "verifier_reason": "Anthropic's post describes the harness; it does not say Anthropic introduced it."
+  },
+  {
+   "source": "evaluator",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "Anthropic's engineering post describes a three-agent harness (planner, generator, evaluator)",
+   "verifier": "co_mention",
+   "verifier_reason": "Anthropic's post describes the evaluator; it does not say Anthropic proposed it."
+  }
+ ]
+}

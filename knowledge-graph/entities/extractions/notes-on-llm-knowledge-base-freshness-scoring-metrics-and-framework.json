@@ -1,0 +1,168 @@
+{
+ "note": "notes-on-llm-knowledge-base-freshness-scoring-metrics-and-framework",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d926774a4a7fba53",
+ "extracted_at": "2026-12-05T06:24:11-05:00",
+ "prompt_tokens": 1706,
+ "completion_tokens": 4475,
+ "reasoning_tokens": 3307,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 79.9,
+ "completion_tokens_all": 4475,
+ "entities": [
+  {
+   "name": "Atlan",
+   "type": "Organization",
+   "quote": "Atlan's guide argues that most RAG failures are freshness failures, not retrieval failures"
+  },
+  {
+   "name": "RAG",
+   "type": "Concept",
+   "quote": "most RAG failures are freshness failures, not retrieval failures"
+  },
+  {
+   "name": "memory systems",
+   "type": "Concept",
+   "quote": "memory systems through personalization drift"
+  },
+  {
+   "name": "knowledge graphs",
+   "type": "Concept",
+   "quote": "knowledge graphs through entity decay"
+  },
+  {
+   "name": "freshness",
+   "type": "Concept",
+   "quote": "Freshness is measured across four dimensions: content age, embedding lag, stale retrieval rate, and coverage drift"
+  },
+  {
+   "name": "content age",
+   "type": "Metric",
+   "quote": "Content age (time since last human verification)"
+  },
+  {
+   "name": "embedding lag",
+   "type": "Metric",
+   "quote": "embedding lag (delay between source update and indexed embedding)"
+  },
+  {
+   "name": "stale retrieval rate",
+   "type": "Metric",
+   "quote": "stale retrieval rate (fraction of live queries returning a document whose embedding predates its latest update)"
+  },
+  {
+   "name": "coverage drift",
+   "type": "Metric",
+   "quote": "coverage drift (fraction of the corpus past its staleness threshold)"
+  },
+  {
+   "name": "upstream metadata",
+   "type": "Concept",
+   "quote": "Freshness scoring requires upstream metadata infrastructure"
+  },
+  {
+   "name": "active metadata platforms",
+   "type": "Tool",
+   "quote": "active metadata platforms turn scoring into remediation"
+  },
+  {
+   "name": "streaming CDC re-indexing",
+   "type": "Method",
+   "quote": "streaming CDC re-indexing low single-digit seconds"
+  }
+ ],
+ "relations": [
+  {
+   "source": "content age",
+   "relation": "part_of",
+   "target": "freshness",
+   "quote": "Freshness is measured across four dimensions: content age, embedding lag, stale retrieval rate, and coverage drift",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists content age as one of four freshness dimensions."
+  },
+  {
+   "source": "embedding lag",
+   "relation": "part_of",
+   "target": "freshness",
+   "quote": "Freshness is measured across four dimensions: content age, embedding lag, stale retrieval rate, and coverage drift",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists embedding lag as one of four freshness dimensions."
+  },
+  {
+   "source": "stale retrieval rate",
+   "relation": "part_of",
+   "target": "freshness",
+   "quote": "Freshness is measured across four dimensions: content age, embedding lag, stale retrieval rate, and coverage drift",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists stale retrieval rate as one of four freshness dimensions."
+  },
+  {
+   "source": "coverage drift",
+   "relation": "part_of",
+   "target": "freshness",
+   "quote": "Freshness is measured across four dimensions: content age, embedding lag, stale retrieval rate, and coverage drift",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists coverage drift as one of four freshness dimensions."
+  },
+  {
+   "source": "freshness",
+   "relation": "depends_on",
+   "target": "upstream metadata",
+   "quote": "Freshness scoring requires upstream metadata infrastructure",
+   "verifier": "supported",
+   "verifier_reason": "Quote says freshness scoring requires upstream metadata infrastructure."
+  },
+  {
+   "source": "RAG",
+   "relation": "contrasts_with",
+   "target": "memory systems",
+   "quote": "RAG, memory systems, and knowledge graphs each fail differently: RAG through document staleness, memory through personalization drift, and knowledge graphs through entity decay.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts RAG and memory systems by their different failure modes."
+  },
+  {
+   "source": "RAG",
+   "relation": "contrasts_with",
+   "target": "knowledge graphs",
+   "quote": "RAG, memory systems, and knowledge graphs each fail differently: RAG through document staleness, memory through personalization drift, and knowledge graphs through entity decay.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts RAG and knowledge graphs by different failure modes."
+  },
+  {
+   "source": "memory systems",
+   "relation": "contrasts_with",
+   "target": "knowledge graphs",
+   "quote": "RAG, memory systems, and knowledge graphs each fail differently: RAG through document staleness, memory through personalization drift, and knowledge graphs through entity decay.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts memory systems and knowledge graphs by different failure modes."
+  },
+  {
+   "source": "stale retrieval rate",
+   "relation": "contrasts_with",
+   "target": "coverage drift",
+   "quote": "Coverage drift is a leading indicator and stale retrieval rate is a lagging one",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts leading coverage drift with lagging stale retrieval rate."
+  },
+  {
+   "source": "active metadata platforms",
+   "relation": "improves_on",
+   "target": "freshness",
+   "quote": "Freshness scoring without active metadata is measurement without remediation. Without ownership fields, source-change monitoring, and certification workflows, the score declines but nothing fixes it; active metadata platforms close the loop by firing recertification events and pulling stale documents from retrieval.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says active metadata platforms close the freshness-scoring loop."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 10
+ },
+ "rejected_by_verifier": []
+}

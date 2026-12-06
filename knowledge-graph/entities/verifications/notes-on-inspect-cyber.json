@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-inspect-cyber",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1002,
+ "completion_tokens": 763,
+ "reasoning_tokens": 594,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.9,
+ "completion_tokens_all": 763,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "verify_solutions()",
+   "relation": "uses",
+   "target": "scoring pipeline",
+   "verdict": "supported",
+   "reason": "Solver pushes result through the scoring pipeline; actively uses it."
+  },
+  {
+   "id": 1,
+   "source": "solution.bat",
+   "relation": "depends_on",
+   "target": "os_type",
+   "verdict": "co_mention",
+   "reason": "Both mentioned for Windows sandboxes; no dependency asserted."
+  },
+  {
+   "id": 2,
+   "source": "solution.sh",
+   "relation": "contrasts_with",
+   "target": "solution.bat",
+   "verdict": "supported",
+   "reason": "Default solution.sh vs solution.bat for Windows; set as alternatives."
+  },
+  {
+   "id": 3,
+   "source": "CI-time solution verification",
+   "relation": "improves_on",
+   "target": "full suite runs",
+   "verdict": "supported",
+   "reason": "CI-time verification catches issues full suite runs only catch later."
+  }
+ ]
+}

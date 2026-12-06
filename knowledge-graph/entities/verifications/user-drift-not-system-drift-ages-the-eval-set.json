@@ -1,0 +1,54 @@
+{
+ "note": "user-drift-not-system-drift-ages-the-eval-set",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 997,
+ "completion_tokens": 1211,
+ "reasoning_tokens": 1013,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.5,
+ "completion_tokens_all": 1211,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "User drift",
+   "relation": "contrasts_with",
+   "target": "System drift",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets user drift against system drift with \"not\"."
+  },
+  {
+   "id": 1,
+   "source": "Eval set",
+   "relation": "evaluated_on",
+   "target": "Production prompts",
+   "verdict": "supported",
+   "reason": "Quote says replay the eval set against production prompts."
+  },
+  {
+   "id": 2,
+   "source": "Jensen-Shannon divergence",
+   "relation": "contrasts_with",
+   "target": "Wasserstein distance",
+   "verdict": "co_mention",
+   "reason": "Both are listed as comparison options; not set against each other."
+  },
+  {
+   "id": 3,
+   "source": "z-score anomaly detection",
+   "relation": "uses",
+   "target": "Pass rate",
+   "verdict": "supported",
+   "reason": "Quote applies z-score anomaly detection on pass rate."
+  },
+  {
+   "id": 4,
+   "source": "Eval set",
+   "relation": "measured_by",
+   "target": "Pass rate",
+   "verdict": "supported",
+   "reason": "Quote alerts when pass rate drops after replaying eval set."
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "note": "notes-on-llm-wiki-maintenance-drift-contradictions-and-review",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7efa83cbecc12c72",
+ "extracted_at": "2026-12-05T20:12:47-05:00",
+ "prompt_tokens": 1799,
+ "completion_tokens": 5562,
+ "reasoning_tokens": 4486,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 342.5,
+ "completion_tokens_all": 17562,
+ "entities": [
+  {
+   "name": "maintenance loop",
+   "type": "Concept",
+   "quote": "needs an explicit maintenance loop, not just good ingest. The source names six drift types (source, concept, terminology, decision, citation, structure), each with its own check, and pairs structural lint with semantic claim-level review"
+  },
+  {
+   "name": "structural lint",
+   "type": "Method",
+   "quote": "pairs structural lint with semantic claim-level review"
+  },
+  {
+   "name": "semantic claim-level review",
+   "type": "Method",
+   "quote": "pairs structural lint with semantic claim-level review"
+  },
+  {
+   "name": "stale-page review",
+   "type": "Concept",
+   "quote": "Stale-page review uses page-type-specific windows."
+  },
+  {
+   "name": "page-type-specific windows",
+   "type": "Concept",
+   "quote": "Stale-page review uses page-type-specific windows."
+  },
+  {
+   "name": "low-risk changes",
+   "type": "Concept",
+   "quote": "Low-risk changes like broken link fixes and typo correction do not need human review."
+  },
+  {
+   "name": "high-risk changes",
+   "type": "Concept",
+   "quote": "High-risk changes, including deleting claims, rewriting canonical pages, changing decision records, and resolving contradictions, should get human review."
+  },
+  {
+   "name": "human review",
+   "type": "Concept",
+   "quote": "High-risk changes, including deleting claims, rewriting canonical pages, changing decision records, and resolving contradictions, should get human review."
+  },
+  {
+   "name": "Git diffs",
+   "type": "Tool",
+   "quote": "Git diffs are the review surface for generated knowledge."
+  },
+  {
+   "name": "contradictions",
+   "type": "Concept",
+   "quote": "Contradictions are compared claim by claim, not by vibes."
+  },
+  {
+   "name": "citation drift",
+   "type": "Concept",
+   "quote": "Citation drift is the most serious failure mode."
+  },
+  {
+   "name": "claim-level citation support",
+   "type": "Method",
+   "quote": "That creates false confidence, so claim-level citation support must be checked"
+  }
+ ],
+ "relations": [
+  {
+   "source": "maintenance loop",
+   "relation": "uses",
+   "target": "structural lint",
+   "quote": "needs an explicit maintenance loop, not just good ingest. The source names six drift types (source, concept, terminology, decision, citation, structure), each with its own check, and pairs structural lint with semantic claim-level review",
+   "verifier": "supported",
+   "verifier_reason": "Quote says maintenance loop pairs structural lint with semantic review.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "maintenance loop",
+   "relation": "uses",
+   "target": "semantic claim-level review",
+   "quote": "needs an explicit maintenance loop, not just good ingest. The source names six drift types (source, concept, terminology, decision, citation, structure), each with its own check, and pairs structural lint with semantic claim-level review",
+   "verifier": "supported",
+   "verifier_reason": "Quote says maintenance loop pairs structural lint with semantic claim-level review.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "stale-page review",
+   "relation": "uses",
+   "target": "page-type-specific windows",
+   "quote": "Stale-page review uses page-type-specific windows.",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly states stale-page review uses page-type-specific windows.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "low-risk changes",
+   "relation": "contrasts_with",
+   "target": "high-risk changes",
+   "quote": "Low-risk changes like broken link fixes and typo correction do not need human review. High-risk changes, including deleting claims, rewriting canonical pages, changing decision records, and resolving contradictions, should get human review.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets low-risk and high-risk changes against each other."
+  },
+  {
+   "source": "high-risk changes",
+   "relation": "depends_on",
+   "target": "human review",
+   "quote": "High-risk changes, including deleting claims, rewriting canonical pages, changing decision records, and resolving contradictions, should get human review.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says high-risk changes should get human review."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "citation drift",
+   "relation": "depends_on",
+   "target": "claim-level citation support",
+   "quote": "Citation drift is the most serious failure mode. A page cites a source, but the claim no longer matches what the source says after a rewrite, and the citation still looks in place. That creates false confidence, so claim-level citation support must be checked",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says claim-level citation support must be checked; does not say citation drift depends on it."
+  }
+ ]
+}

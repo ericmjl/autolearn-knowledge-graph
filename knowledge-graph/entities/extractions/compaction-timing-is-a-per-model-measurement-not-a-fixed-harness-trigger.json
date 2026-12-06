@@ -1,0 +1,120 @@
+{
+ "note": "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a668c70a4bfde508",
+ "extracted_at": "2026-12-04T11:50:05-05:00",
+ "prompt_tokens": 1698,
+ "completion_tokens": 5164,
+ "reasoning_tokens": 4168,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 94.3,
+ "completion_tokens_all": 5164,
+ "entities": [
+  {
+   "name": "Harness-driven compaction",
+   "type": "Method",
+   "quote": "Harness-driven compaction summarizes at a fixed 80% of budget and keeps the initial instructions plus the 10 most recent events."
+  },
+  {
+   "name": "Model-driven management",
+   "type": "Method",
+   "quote": "Model-driven management hands the agent a collapse operation, a retrieve-by-tag operation for archived originals, a live usage indicator, an instruction to compact only at 85% usage, and a warning near the limit."
+  },
+  {
+   "name": "GPT-6.1 Sol",
+   "type": "Tool",
+   "quote": "at a 32K budget, GPT-6.1 Sol rose from 21% to 56% on OfficeQA Pro v2"
+  },
+  {
+   "name": "Claude Opus 5.5",
+   "type": "Tool",
+   "quote": "while Claude Opus 5.5 adopted the API in only 4% of tasks and trailed the harness baseline until the budget was large."
+  },
+  {
+   "name": "Kimi",
+   "type": "Tool",
+   "quote": "Kimi's median first compaction fell from about 84% of the budget to 29% at 128K"
+  },
+  {
+   "name": "DeepSeek",
+   "type": "Tool",
+   "quote": "DeepSeek's from 83% to 40% at 256K"
+  },
+  {
+   "name": "OfficeQA Pro v2",
+   "type": "Dataset",
+   "quote": "GPT-6.1 Sol rose from 21% to 56% on OfficeQA Pro v2"
+  },
+  {
+   "name": "SGLang",
+   "type": "Tool",
+   "quote": "a suffix-KV-reuse prototype cut prefill compute 4-15% per request in SGLang with Qwen3.6-27B."
+  },
+  {
+   "name": "Qwen3.6-27B",
+   "type": "Tool",
+   "quote": "a suffix-KV-reuse prototype cut prefill compute 4-15% per request in SGLang with Qwen3.6-27B."
+  },
+  {
+   "name": "compression",
+   "type": "Metric",
+   "quote": "Median compression is GPT 3.7x, Kimi 2.1x, DeepSeek 1.8x, Opus 1.5x"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GPT-6.1 Sol",
+   "relation": "evaluated_on",
+   "target": "OfficeQA Pro v2",
+   "quote": "at a 32K budget, GPT-6.1 Sol rose from 21% to 56% on OfficeQA Pro v2",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT-6.1 Sol's score change on OfficeQA Pro v2."
+  },
+  {
+   "source": "Claude Opus 5.5",
+   "relation": "contrasts_with",
+   "target": "GPT-6.1 Sol",
+   "quote": "GPT-6.1 Sol rose from 21% to 56% on OfficeQA Pro v2, while Claude Opus 5.5 adopted the API in only 4% of tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets GPT-6.1 Sol and Claude Opus 5.5 against each other with \"while\"."
+  },
+  {
+   "source": "Kimi",
+   "relation": "measured_by",
+   "target": "compression",
+   "quote": "Median compression is GPT 3.7x, Kimi 2.1x, DeepSeek 1.8x, Opus 1.5x",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Kimi's median compression value (2.1x)."
+  },
+  {
+   "source": "DeepSeek",
+   "relation": "measured_by",
+   "target": "compression",
+   "quote": "Median compression is GPT 3.7x, Kimi 2.1x, DeepSeek 1.8x, Opus 1.5x",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports DeepSeek's median compression value (1.8x)."
+  },
+  {
+   "source": "SGLang",
+   "relation": "uses",
+   "target": "Qwen3.6-27B",
+   "quote": "a suffix-KV-reuse prototype cut prefill compute 4-15% per request in SGLang with Qwen3.6-27B.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the prototype ran in SGLang with Qwen3.6-27B.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-rag-wikipedia",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 943,
+ "completion_tokens": 436,
+ "reasoning_tokens": 344,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.9,
+ "completion_tokens_all": 436,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Retrieval-augmented generation",
+   "relation": "uses",
+   "target": "Information retrieval capabilities",
+   "verdict": "supported",
+   "reason": "Quote defines RAG as generative AI with addition of information retrieval capabilities."
+  },
+  {
+   "id": 1,
+   "source": "Retrieval-augmented generation",
+   "relation": "contrasts_with",
+   "target": "recombination-activating gene",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts RAG's agent-relevant meaning with a distinct biology meaning."
+  }
+ ]
+}

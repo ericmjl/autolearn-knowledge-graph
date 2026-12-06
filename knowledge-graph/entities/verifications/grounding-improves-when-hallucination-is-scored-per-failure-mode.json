@@ -1,0 +1,30 @@
+{
+ "note": "grounding-improves-when-hallucination-is-scored-per-failure-mode",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 911,
+ "completion_tokens": 374,
+ "reasoning_tokens": 274,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.2,
+ "completion_tokens_all": 374,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Grounding",
+   "relation": "depends_on",
+   "target": "failure taxonomy",
+   "verdict": "supported",
+   "reason": "Grounding only holds up when hallucination is scored against an explicit failure taxonomy."
+  },
+  {
+   "id": 1,
+   "source": "hallucination",
+   "relation": "measured_by",
+   "target": "Context Adherence",
+   "verdict": "supported",
+   "reason": "Closed-domain hallucination is scored with a 0-to-1 Context Adherence score."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-can-compaction-summaries-be-trusted",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1037,
+ "completion_tokens": 892,
+ "reasoning_tokens": 690,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.1,
+ "completion_tokens_all": 892,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Prompt-injection report",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "verdict": "supported",
+   "reason": "Quote attributes the prompt-injection report to OpenAI."
+  },
+  {
+   "id": 1,
+   "source": "Deception report",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "verdict": "supported",
+   "reason": "Quote attributes the deception report to OpenAI."
+  },
+  {
+   "id": 2,
+   "source": "Signed compaction block",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "co_mention",
+   "reason": "Block is returned by Anthropic's compaction, not said to be proposed by it."
+  },
+  {
+   "id": 3,
+   "source": "Compaction summary",
+   "relation": "uses",
+   "target": "Injection checks",
+   "verdict": "co_mention",
+   "reason": "Summary is said to deserve injection checks, not to actively use them."
+  },
+  {
+   "id": 4,
+   "source": "Standing instructions",
+   "relation": "part_of",
+   "target": "System prompt",
+   "verdict": "supported",
+   "reason": "Quote states standing instructions belong in the system prompt."
+  }
+ ]
+}

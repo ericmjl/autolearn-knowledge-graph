@@ -1,0 +1,61 @@
+{
+ "note": "notes-on-rag-wikipedia",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "67f682abeaceb6f4",
+ "extracted_at": "2026-12-05T09:11:19-05:00",
+ "prompt_tokens": 1302,
+ "completion_tokens": 3639,
+ "reasoning_tokens": 3228,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 75.6,
+ "completion_tokens_all": 3639,
+ "entities": [
+  {
+   "name": "Retrieval-augmented generation",
+   "type": "Concept",
+   "quote": "Retrieval-augmented generation, generative artificial intelligence with the addition of information retrieval capabilities."
+  },
+  {
+   "name": "Information retrieval capabilities",
+   "type": "Concept",
+   "quote": "generative artificial intelligence with the addition of information retrieval capabilities."
+  },
+  {
+   "name": "recombination-activating gene",
+   "type": "Concept",
+   "quote": "The page also lists a distinct biology meaning, the recombination-activating gene and its RAG-1 and RAG-2 enzymes"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Retrieval-augmented generation",
+   "relation": "uses",
+   "target": "Information retrieval capabilities",
+   "quote": "Retrieval-augmented generation, generative artificial intelligence with the addition of information retrieval capabilities.",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines RAG as generative AI with addition of information retrieval capabilities.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Retrieval-augmented generation",
+   "relation": "contrasts_with",
+   "target": "recombination-activating gene",
+   "quote": "Its agent-relevant content is exactly one entry: \"Retrieval-augmented generation, generative artificial intelligence with the addition of information retrieval capabilities.\" The page also lists a distinct biology meaning, the recombination-activating gene and its RAG-1 and RAG-2 enzymes",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts RAG's agent-relevant meaning with a distinct biology meaning."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 3,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

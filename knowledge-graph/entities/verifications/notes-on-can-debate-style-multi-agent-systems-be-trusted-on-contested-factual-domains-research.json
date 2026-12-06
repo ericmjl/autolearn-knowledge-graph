@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-can-debate-style-multi-agent-systems-be-trusted-on-contested-factual-domains-research",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1061,
+ "completion_tokens": 523,
+ "reasoning_tokens": 353,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.2,
+ "completion_tokens_all": 523,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Verifiable tasks",
+   "relation": "contrasts_with",
+   "target": "Contested factual domains",
+   "verdict": "supported",
+   "reason": "Quote contrasts verifiable tasks with contested factual domains."
+  },
+  {
+   "id": 1,
+   "source": "Rotating leader-follower roles",
+   "relation": "part_of",
+   "target": "Structured friction",
+   "verdict": "supported",
+   "reason": "Rotating roles are listed as a component of structured friction."
+  },
+  {
+   "id": 2,
+   "source": "Devil's-advocate roles",
+   "relation": "part_of",
+   "target": "Structured friction",
+   "verdict": "supported",
+   "reason": "Devil's-advocate roles are listed as a component of structured friction."
+  },
+  {
+   "id": 3,
+   "source": "Mistral-7B",
+   "relation": "uses",
+   "target": "Rotating leader-follower roles",
+   "verdict": "co_mention",
+   "reason": "Mistral-7B is only mentioned in a parenthetical; no use asserted."
+  }
+ ]
+}

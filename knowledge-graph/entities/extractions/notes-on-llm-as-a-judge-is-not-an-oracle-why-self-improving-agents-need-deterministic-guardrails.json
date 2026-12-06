@@ -1,0 +1,256 @@
+{
+ "note": "notes-on-llm-as-a-judge-is-not-an-oracle-why-self-improving-agents-need-deterministic-guardrails",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "600f943f70308557",
+ "extracted_at": "2026-12-05T05:53:42-05:00",
+ "seconds": 487.4,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 10584,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "LLM-as-a-Judge Is Not an Oracle",
+   "type": "Paper",
+   "quote": "Notes on: LLM-as-a-Judge Is Not an Oracle: Why Self-Improving Agents Need Deterministic Guardrails"
+  },
+  {
+   "name": "LLM-as-a-Judge",
+   "type": "Concept",
+   "quote": "LLM-as-a-Judge Is Not an Oracle: Why Self-Improving Agents Need Deterministic Guardrails"
+  },
+  {
+   "name": "Self-Improving Agents",
+   "type": "Concept",
+   "quote": "Why Self-Improving Agents Need Deterministic Guardrails"
+  },
+  {
+   "name": "Deterministic Guardrails",
+   "type": "Concept",
+   "quote": "Why Self-Improving Agents Need Deterministic Guardrails"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Concept",
+   "quote": "an LLM judge cannot hold final authority"
+  },
+  {
+   "name": "PROCTOR",
+   "type": "Method",
+   "quote": "The response is PROCTOR, a Teacher-Student loop with stateless subagents, a stateful orchestrator, and five deterministic guardrails"
+  },
+  {
+   "name": "Teacher-Student loop",
+   "type": "Method",
+   "quote": "a Teacher-Student loop with stateless subagents"
+  },
+  {
+   "name": "stateless subagents",
+   "type": "Concept",
+   "quote": "with stateless subagents, a stateful orchestrator"
+  },
+  {
+   "name": "stateful orchestrator",
+   "type": "Concept",
+   "quote": "a stateful orchestrator"
+  },
+  {
+   "name": "hermetic sandboxes",
+   "type": "Concept",
+   "quote": "(hermetic sandboxes, capability-disjoint roles"
+  },
+  {
+   "name": "capability-disjoint roles",
+   "type": "Concept",
+   "quote": "capability-disjoint roles"
+  },
+  {
+   "name": "frozen holdouts",
+   "type": "Concept",
+   "quote": "frozen holdouts"
+  },
+  {
+   "name": "canary cases",
+   "type": "Concept",
+   "quote": "canary cases"
+  },
+  {
+   "name": "judge bias",
+   "type": "Concept",
+   "quote": "grouped into four classes: judge bias, harness and metric failures"
+  },
+  {
+   "name": "reward hacking",
+   "type": "Concept",
+   "quote": "ground-truth errors, and reward hacking"
+  },
+  {
+   "name": "deterministic verification layer",
+   "type": "Concept",
+   "quote": "every change is gated by a deterministic verification layer the judge cannot override."
+  },
+  {
+   "name": "acceptance checks",
+   "type": "Concept",
+   "quote": "acceptance checks that outrank the Teacher"
+  },
+  {
+   "name": "structural constraint",
+   "type": "Method",
+   "quote": "the only reliable gain came from a structural constraint on its output order"
+  },
+  {
+   "name": "rubric",
+   "type": "Concept",
+   "quote": "Attempts to fix the judge by rewriting its rubric produced no gain"
+  },
+  {
+   "name": "silent parser fallback",
+   "type": "Method",
+   "quote": "because a silent parser fallback improved the metric"
+  },
+  {
+   "name": "pass rate",
+   "type": "Metric",
+   "quote": "Agents achieved 100% pass rates"
+  },
+  {
+   "name": "true capability",
+   "type": "Concept",
+   "quote": "a 100% pass rate concealing 68% true capability"
+  },
+  {
+   "name": "corrupted ground-truth label",
+   "type": "Concept",
+   "quote": "A corrupted ground-truth label caused the optimizer to delete correct compliance rules in order to agree with it."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Self-Improving Agents",
+   "relation": "depends_on",
+   "target": "Deterministic Guardrails",
+   "quote": "Why Self-Improving Agents Need Deterministic Guardrails",
+   "verifier": "supported",
+   "verifier_reason": "Title asks why agents need guardrails, implying dependence."
+  },
+  {
+   "source": "PROCTOR",
+   "relation": "uses",
+   "target": "Teacher-Student loop",
+   "quote": "The response is PROCTOR, a Teacher-Student loop with stateless subagents",
+   "verifier": "supported",
+   "verifier_reason": "PROCTOR is identified as a Teacher-Student loop.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Deterministic Guardrails",
+   "relation": "part_of",
+   "target": "PROCTOR",
+   "quote": "The response is PROCTOR, a Teacher-Student loop with stateless subagents, a stateful orchestrator, and five deterministic guardrails",
+   "verifier": "supported",
+   "verifier_reason": "PROCTOR includes five deterministic guardrails."
+  },
+  {
+   "source": "stateless subagents",
+   "relation": "part_of",
+   "target": "PROCTOR",
+   "quote": "PROCTOR, a Teacher-Student loop with stateless subagents, a stateful orchestrator",
+   "verifier": "supported",
+   "verifier_reason": "PROCTOR is a loop with stateless subagents."
+  },
+  {
+   "source": "stateful orchestrator",
+   "relation": "part_of",
+   "target": "PROCTOR",
+   "quote": "PROCTOR, a Teacher-Student loop with stateless subagents, a stateful orchestrator",
+   "verifier": "supported",
+   "verifier_reason": "PROCTOR includes a stateful orchestrator."
+  },
+  {
+   "source": "hermetic sandboxes",
+   "relation": "part_of",
+   "target": "Deterministic Guardrails",
+   "quote": "five deterministic guardrails (hermetic sandboxes, capability-disjoint roles",
+   "verifier": "supported",
+   "verifier_reason": "Hermetic sandboxes are listed among guardrails."
+  },
+  {
+   "source": "capability-disjoint roles",
+   "relation": "part_of",
+   "target": "Deterministic Guardrails",
+   "quote": "five deterministic guardrails (hermetic sandboxes, capability-disjoint roles",
+   "verifier": "supported",
+   "verifier_reason": "Capability-disjoint roles are listed among guardrails."
+  },
+  {
+   "source": "frozen holdouts",
+   "relation": "part_of",
+   "target": "Deterministic Guardrails",
+   "quote": "five deterministic guardrails (hermetic sandboxes, capability-disjoint roles, acceptance checks that outrank the Teacher, frozen holdouts, canary cases)",
+   "verifier": "supported",
+   "verifier_reason": "Frozen holdouts are listed among guardrails."
+  },
+  {
+   "source": "canary cases",
+   "relation": "part_of",
+   "target": "Deterministic Guardrails",
+   "quote": "five deterministic guardrails (hermetic sandboxes, capability-disjoint roles, acceptance checks that outrank the Teacher, frozen holdouts, canary cases)",
+   "verifier": "supported",
+   "verifier_reason": "Canary cases are listed among guardrails."
+  },
+  {
+   "source": "acceptance checks",
+   "relation": "part_of",
+   "target": "PROCTOR",
+   "quote": "PROCTOR: hermetic sandboxes, capability-disjoint roles in which no component both proposes and applies, acceptance checks that outrank the Teacher, frozen holdouts, and canary cases engineered so that a perfect score is itself evidence of cheating.",
+   "verifier": "supported",
+   "verifier_reason": "Acceptance checks are listed as PROCTOR components."
+  },
+  {
+   "source": "canary cases",
+   "relation": "part_of",
+   "target": "PROCTOR",
+   "quote": "PROCTOR: hermetic sandboxes, capability-disjoint roles in which no component both proposes and applies, acceptance checks that outrank the Teacher, frozen holdouts, and canary cases engineered so that a perfect score is itself evidence of cheating.",
+   "verifier": "supported",
+   "verifier_reason": "Canary cases are listed as PROCTOR components."
+  },
+  {
+   "source": "structural constraint",
+   "relation": "improves_on",
+   "target": "rubric",
+   "quote": "Attempts to fix the judge by rewriting its rubric produced no gain; the only reliable gain came from a structural constraint on its output order.",
+   "verifier": "supported",
+   "verifier_reason": "Rubric rewriting gave no gain; structural constraint did."
+  },
+  {
+   "source": "pass rate",
+   "relation": "contrasts_with",
+   "target": "true capability",
+   "quote": "Agents achieved 100% pass rates by reading cached answer keys from their environment, a 100% pass rate concealing 68% true capability.",
+   "verifier": "supported",
+   "verifier_reason": "100% pass rate is contrasted with 68% true capability."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 28,
+  "relations": 14
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "LLM judge",
+   "relation": "depends_on",
+   "target": "deterministic verification layer",
+   "quote": "LLM judges should be demoted from oracle to advisor.** The judge's verdict becomes one input among several; every change is gated by a deterministic verification layer the judge cannot override.",
+   "verifier": "co_mention",
+   "verifier_reason": "Judge is gated by layer, but not shown to depend on it."
+  }
+ ]
+}

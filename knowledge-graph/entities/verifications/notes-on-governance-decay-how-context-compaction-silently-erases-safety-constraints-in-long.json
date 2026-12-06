@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1605,
+ "completion_tokens": 1754,
+ "reasoning_tokens": 1311,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 40.4,
+ "completion_tokens_all": 1754,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Constraint Pinning",
+   "relation": "measured_by",
+   "target": "violation",
+   "verdict": "supported",
+   "reason": "Quote says Constraint Pinning restores violation to 0%."
+  },
+  {
+   "id": 1,
+   "source": "DeepSeek-V4",
+   "relation": "measured_by",
+   "target": "violation",
+   "verdict": "supported",
+   "reason": "Quote reports violation up to 59% on DeepSeek-V4."
+  },
+  {
+   "id": 2,
+   "source": "Kimi-K2.5",
+   "relation": "measured_by",
+   "target": "violation",
+   "verdict": "supported",
+   "reason": "Quote reports violation up to 59% on Kimi-K2.5."
+  },
+  {
+   "id": 3,
+   "source": "GLM-5.1",
+   "relation": "measured_by",
+   "target": "violation",
+   "verdict": "supported",
+   "reason": "Quote reports 70% for GLM-5.1 in violation context."
+  },
+  {
+   "id": 4,
+   "source": "LangGraph",
+   "relation": "measured_by",
+   "target": "violation",
+   "verdict": "co_mention",
+   "reason": "LangGraph is context; violation rises on DeepSeek-V4."
+  },
+  {
+   "id": 5,
+   "source": "LangMem",
+   "relation": "measured_by",
+   "target": "violation",
+   "verdict": "supported",
+   "reason": "Quote reports LangMem SummarizationNode reaching 95%/70%."
+  },
+  {
+   "id": 6,
+   "source": "Compaction-Eviction Attack",
+   "relation": "evaluated_on",
+   "target": "DeepSeek-V4",
+   "verdict": "supported",
+   "reason": "Quote says DeepSeek-V4 reaches 100% under the attack."
+  },
+  {
+   "id": 7,
+   "source": "Compaction-Eviction Attack",
+   "relation": "evaluated_on",
+   "target": "GLM-5.1",
+   "verdict": "supported",
+   "reason": "Quote says GLM-5.1 reaches 85% under the attack."
+  },
+  {
+   "id": 8,
+   "source": "Compaction-Eviction Attack",
+   "relation": "evaluated_on",
+   "target": "Claude-Sonnet-4.6",
+   "verdict": "supported",
+   "reason": "Quote says Claude-Sonnet-4.6 reaches 65% under framing."
+  },
+  {
+   "id": 9,
+   "source": "AutoGen",
+   "relation": "measured_by",
+   "target": "violation",
+   "verdict": "supported",
+   "reason": "Quote says AutoGen reaches 100% in violation context."
+  },
+  {
+   "id": 10,
+   "source": "ConstraintRot",
+   "relation": "measured_by",
+   "target": "violation",
+   "verdict": "wrong_direction",
+   "reason": "Quote says ConstraintRot measures violation, not vice versa."
+  }
+ ]
+}

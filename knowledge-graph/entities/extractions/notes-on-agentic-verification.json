@@ -1,0 +1,171 @@
+{
+ "note": "notes-on-agentic-verification",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "77518e84f71a05db",
+ "extracted_at": "2026-12-04T20:42:07-05:00",
+ "seconds": 461.4,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 7775,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Agentic Verification",
+   "type": "Concept",
+   "quote": "Notes on: Agentic Verification"
+  },
+  {
+   "name": "Addy Osmani",
+   "type": "Person",
+   "quote": "Addy Osmani argues that the bottleneck for LLM agents has moved from writing code to verifying it."
+  },
+  {
+   "name": "LLM agents",
+   "type": "Concept",
+   "quote": "Addy Osmani argues that the bottleneck for LLM agents has moved from writing code to verifying it."
+  },
+  {
+   "name": "self-verifying agent",
+   "type": "Concept",
+   "quote": "A self-verifying agent writes a change, runs a check, reads the output, and retries until the check passes"
+  },
+  {
+   "name": "spectrum of tests",
+   "type": "Concept",
+   "quote": "spectrum of tests suited to agents"
+  },
+  {
+   "name": "E2E tests",
+   "type": "Method",
+   "quote": "E2E tests as the strongest oracle"
+  },
+  {
+   "name": "property-based tests",
+   "type": "Method",
+   "quote": "property-based tests for what must never happen"
+  },
+  {
+   "name": "differential tests",
+   "type": "Method",
+   "quote": "differential tests against the old system during rewrites"
+  },
+  {
+   "name": "fast, deterministic loops",
+   "type": "Method",
+   "quote": "fast, deterministic loops so the agent learns the right incentives"
+  },
+  {
+   "name": "slightly better model",
+   "type": "Concept",
+   "quote": "which is far more valuable than a slightly better model"
+  },
+  {
+   "name": "Verification",
+   "type": "Concept",
+   "quote": "Verification, not code-writing, is now the bottleneck."
+  },
+  {
+   "name": "code-writing",
+   "type": "Concept",
+   "quote": "Verification, not code-writing, is now the bottleneck."
+  },
+  {
+   "name": "human-dominated feedback loops",
+   "type": "Concept",
+   "quote": "Self-verifying agents beat human-dominated feedback loops."
+  },
+  {
+   "name": "example-based tests",
+   "type": "Method",
+   "quote": "Property-based tests reverse the premise of example-based tests."
+  },
+  {
+   "name": "Differential testing",
+   "type": "Method",
+   "quote": "Differential testing uses the old system as the oracle."
+  },
+  {
+   "name": "Tests",
+   "type": "Concept",
+   "quote": "Tests are how agents sense the world."
+  }
+ ],
+ "relations": [
+  {
+   "source": "E2E tests",
+   "relation": "part_of",
+   "target": "spectrum of tests",
+   "quote": "spectrum of tests suited to agents: E2E tests as the strongest oracle, property-based tests for what must never happen, differential tests against the old system during rewrites, and fast, deterministic loops so the agent learns the right incentives",
+   "verifier": "supported",
+   "verifier_reason": "E2E tests listed as an item in the spectrum of tests."
+  },
+  {
+   "source": "property-based tests",
+   "relation": "part_of",
+   "target": "spectrum of tests",
+   "quote": "spectrum of tests suited to agents: E2E tests as the strongest oracle, property-based tests for what must never happen, differential tests against the old system during rewrites, and fast, deterministic loops so the agent learns the right incentives",
+   "verifier": "supported",
+   "verifier_reason": "Property-based tests listed as an item in the spectrum."
+  },
+  {
+   "source": "differential tests",
+   "relation": "part_of",
+   "target": "spectrum of tests",
+   "quote": "spectrum of tests suited to agents: E2E tests as the strongest oracle, property-based tests for what must never happen, differential tests against the old system during rewrites, and fast, deterministic loops so the agent learns the right incentives",
+   "verifier": "supported",
+   "verifier_reason": "Differential tests listed as an item in the spectrum."
+  },
+  {
+   "source": "fast, deterministic loops",
+   "relation": "part_of",
+   "target": "spectrum of tests",
+   "quote": "spectrum of tests suited to agents: E2E tests as the strongest oracle, property-based tests for what must never happen, differential tests against the old system during rewrites, and fast, deterministic loops so the agent learns the right incentives",
+   "verifier": "supported",
+   "verifier_reason": "Fast, deterministic loops listed as an item in the spectrum."
+  },
+  {
+   "source": "self-verifying agent",
+   "relation": "improves_on",
+   "target": "slightly better model",
+   "quote": "A self-verifying agent writes a change, runs a check, reads the output, and retries until the check passes, which is far more valuable than a slightly better model.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says self-verifying agent is far more valuable than a slightly better model."
+  },
+  {
+   "source": "Verification",
+   "relation": "contrasts_with",
+   "target": "code-writing",
+   "quote": "Verification, not code-writing, is now the bottleneck.",
+   "verifier": "supported",
+   "verifier_reason": "Verification set against code-writing as the bottleneck."
+  },
+  {
+   "source": "property-based tests",
+   "relation": "contrasts_with",
+   "target": "example-based tests",
+   "quote": "Property-based tests reverse the premise of example-based tests.",
+   "verifier": "supported",
+   "verifier_reason": "Property-based tests reverse the premise of example-based tests."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 19,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "self-verifying agent",
+   "relation": "contrasts_with",
+   "target": "human-dominated feedback loops",
+   "quote": "Self-verifying agents beat human-dominated feedback loops.",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote asserts superiority ('beat'), i.e. improves_on, not contrast."
+  }
+ ]
+}

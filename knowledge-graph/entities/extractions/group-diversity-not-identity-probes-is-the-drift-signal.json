@@ -1,0 +1,130 @@
+{
+ "note": "group-diversity-not-identity-probes-is-the-drift-signal",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "832b3f60f6a64a07",
+ "extracted_at": "2026-12-04T14:35:12-05:00",
+ "prompt_tokens": 1511,
+ "completion_tokens": 4135,
+ "reasoning_tokens": 3333,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 95.9,
+ "completion_tokens_all": 4135,
+ "entities": [
+  {
+   "name": "group-level diversity metrics",
+   "type": "Concept",
+   "quote": "Group-level diversity metrics, not per-agent identity probes, are the drift signal"
+  },
+  {
+   "name": "identity probes",
+   "type": "Concept",
+   "quote": "Group-level diversity metrics, not per-agent identity probes, are the drift signal"
+  },
+  {
+   "name": "SENTINEL",
+   "type": "Tool",
+   "quote": "in SENTINEL's 5,760 probes"
+  },
+  {
+   "name": "AI Hawthorne effect",
+   "type": "Concept",
+   "quote": "the AI Hawthorne effect quantified"
+  },
+  {
+   "name": "composite diversity",
+   "type": "Metric",
+   "quote": "track a composite diversity index"
+  },
+  {
+   "name": "mutation-fork experiments",
+   "type": "Method",
+   "quote": "five of six mutation-fork experiments collapsed"
+  },
+  {
+   "name": "redundant multi-agent systems",
+   "type": "Concept",
+   "quote": "redundant multi-agent systems need sandboxed testing and guardrails"
+  },
+  {
+   "name": "sandboxed testing",
+   "type": "Method",
+   "quote": "redundant multi-agent systems need sandboxed testing and guardrails"
+  },
+  {
+   "name": "governance",
+   "type": "Concept",
+   "quote": "full persona governance eroded -5.4% composite diversity"
+  },
+  {
+   "name": "baselines",
+   "type": "Concept",
+   "quote": "zero of twelve baselines collapsed while five of six mutation-fork experiments collapsed"
+  },
+  {
+   "name": "vocabulary diversity",
+   "type": "Metric",
+   "quote": "vocabulary diversity -23 to -43%"
+  },
+  {
+   "name": "4-gram overlap",
+   "type": "Metric",
+   "quote": "80% 4-gram overlap"
+  }
+ ],
+ "relations": [
+  {
+   "source": "group-level diversity metrics",
+   "relation": "contrasts_with",
+   "target": "identity probes",
+   "quote": "Group-level diversity metrics, not per-agent identity probes, are the drift signal",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets group-level metrics against per-agent identity probes with \"not\"."
+  },
+  {
+   "source": "baselines",
+   "relation": "contrasts_with",
+   "target": "mutation-fork experiments",
+   "quote": "zero of twelve baselines collapsed while five of six mutation-fork experiments collapsed",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts baselines with mutation-fork experiments via \"while\"."
+  },
+  {
+   "source": "redundant multi-agent systems",
+   "relation": "depends_on",
+   "target": "sandboxed testing",
+   "quote": "redundant multi-agent systems need sandboxed testing and guardrails",
+   "verifier": "supported",
+   "verifier_reason": "Quote says redundant multi-agent systems need sandboxed testing."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "SENTINEL",
+   "relation": "uses",
+   "target": "composite diversity",
+   "quote": "SENTINEL adds the concrete measurement recipe: run probes hidden and shuffled, track a composite diversity index",
+   "verifier": "supported",
+   "verifier_reason": "SENTINEL tracks a composite diversity index as part of its recipe.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "governance",
+   "relation": "measured_by",
+   "target": "composite diversity",
+   "quote": "full persona governance eroded -5.4% composite diversity",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says governance eroded composite diversity, not that it was measured by it."
+  }
+ ]
+}

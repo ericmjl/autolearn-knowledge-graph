@@ -1,0 +1,22 @@
+{
+ "note": "harness-evolution-makes-the-harness-itself-the-optimization-target",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 871,
+ "completion_tokens": 220,
+ "reasoning_tokens": 160,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 5.5,
+ "completion_tokens_all": 220,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Self-Harness",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench-2",
+   "verdict": "supported",
+   "reason": "Quote states Self-Harness improves held-out pass rates on Terminal-Bench-2, indicating evaluation on it."
+  }
+ ]
+}

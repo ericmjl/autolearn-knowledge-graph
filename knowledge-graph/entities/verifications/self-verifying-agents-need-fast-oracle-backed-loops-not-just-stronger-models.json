@@ -1,0 +1,70 @@
+{
+ "note": "self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1142,
+ "completion_tokens": 999,
+ "reasoning_tokens": 725,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.9,
+ "completion_tokens_all": 999,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Self-verifying agents",
+   "relation": "depends_on",
+   "target": "oracle-backed loops",
+   "verdict": "supported",
+   "reason": "Quote says self-verifying agents need oracle-backed loops."
+  },
+  {
+   "id": 1,
+   "source": "oracle rot",
+   "relation": "contrasts_with",
+   "target": "model-strength problem",
+   "verdict": "supported",
+   "reason": "Quote contrasts oracle rot with model-strength problem."
+  },
+  {
+   "id": 2,
+   "source": "evals tailored to users' tasks",
+   "relation": "improves_on",
+   "target": "generic benchmarks",
+   "verdict": "supported",
+   "reason": "Quote says tailored evals beat generic benchmarks."
+  },
+  {
+   "id": 3,
+   "source": "property-based tests",
+   "relation": "uses",
+   "target": "fast-check",
+   "verdict": "supported",
+   "reason": "Quote maps fast-check to property-based tests for JS/TS."
+  },
+  {
+   "id": 4,
+   "source": "identify-fix-verify workflow",
+   "relation": "proposed_by",
+   "target": "Kong",
+   "verdict": "co_mention",
+   "reason": "Quote names Kong's workflow but does not say Kong introduced it."
+  },
+  {
+   "id": 5,
+   "source": "identify-fix-verify workflow",
+   "relation": "uses",
+   "target": "Opus",
+   "verdict": "supported",
+   "reason": "Quote says the workflow has an Opus orchestrator."
+  },
+  {
+   "id": 6,
+   "source": "Opus",
+   "relation": "uses",
+   "target": "Haiku",
+   "verdict": "supported",
+   "reason": "Quote says the Opus orchestrator launches a Haiku verifier."
+  }
+ ]
+}

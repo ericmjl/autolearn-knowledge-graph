@@ -1,0 +1,46 @@
+{
+ "note": "meta-evaluation-on-the-evaluator-keeps-automated-judges-honest",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1019,
+ "completion_tokens": 576,
+ "reasoning_tokens": 395,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.6,
+ "completion_tokens_all": 576,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Meta-evaluation",
+   "relation": "uses",
+   "target": "Repetition stability",
+   "verdict": "co_mention",
+   "reason": "Repetition stability is mentioned as a judge-quality signal, not as something meta-evaluation uses."
+  },
+  {
+   "id": 1,
+   "source": "Judge-human correlation",
+   "relation": "evaluated_on",
+   "target": "Held-out golden set",
+   "verdict": "supported",
+   "reason": "Quote explicitly measures judge-human correlation on a held-out golden set."
+  },
+  {
+   "id": 2,
+   "source": "Minority veto",
+   "relation": "contrasts_with",
+   "target": "Single-judge pipelines",
+   "verdict": "supported",
+   "reason": "Minority veto is set against single-judge pipelines via contrasting true-negative floors."
+  },
+  {
+   "id": 3,
+   "source": "Regression-based bias correction",
+   "relation": "improves_on",
+   "target": "Best-of-14 model ensembles",
+   "verdict": "supported",
+   "reason": "Quote says regression-based correction beats best-of-14 ensembles."
+  }
+ ]
+}

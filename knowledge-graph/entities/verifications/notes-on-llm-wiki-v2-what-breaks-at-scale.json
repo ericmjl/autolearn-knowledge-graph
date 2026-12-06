@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-llm-wiki-v2-what-breaks-at-scale",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1084,
+ "completion_tokens": 681,
+ "reasoning_tokens": 417,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.0,
+ "completion_tokens_all": 681,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "confidence scoring",
+   "relation": "part_of",
+   "target": "memory lifecycle",
+   "verdict": "supported",
+   "reason": "Quote lists confidence scoring as a component of memory lifecycle."
+  },
+  {
+   "id": 1,
+   "source": "supersession",
+   "relation": "part_of",
+   "target": "memory lifecycle",
+   "verdict": "supported",
+   "reason": "Quote lists supersession as a component of memory lifecycle."
+  },
+  {
+   "id": 2,
+   "source": "retention decay",
+   "relation": "part_of",
+   "target": "memory lifecycle",
+   "verdict": "supported",
+   "reason": "Quote lists retention decay as a component of memory lifecycle."
+  },
+  {
+   "id": 3,
+   "source": "retention decay",
+   "relation": "uses",
+   "target": "Ebbinghaus decay",
+   "verdict": "supported",
+   "reason": "Quote ties retention decay to Ebbinghaus decay and exponential decay."
+  },
+  {
+   "id": 4,
+   "source": "typed graph",
+   "relation": "improves_on",
+   "target": "wikilinks",
+   "verdict": "supported",
+   "reason": "Quote says typed graph beats wikilinks for navigation."
+  },
+  {
+   "id": 5,
+   "source": "hybrid search",
+   "relation": "uses",
+   "target": "reciprocal rank fusion",
+   "verdict": "supported",
+   "reason": "Quote says hybrid search fuses methods with reciprocal rank fusion."
+  },
+  {
+   "id": 6,
+   "source": "contradiction resolution",
+   "relation": "part_of",
+   "target": "quality controls",
+   "verdict": "supported",
+   "reason": "Quote lists contradiction resolution as a quality control."
+  }
+ ]
+}

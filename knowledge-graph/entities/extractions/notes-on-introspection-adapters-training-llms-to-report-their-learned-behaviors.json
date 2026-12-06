@@ -1,0 +1,160 @@
+{
+ "note": "notes-on-introspection-adapters-training-llms-to-report-their-learned-behaviors",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e54385573a18daf5",
+ "extracted_at": "2026-12-05T05:11:56-05:00",
+ "prompt_tokens": 1965,
+ "completion_tokens": 4533,
+ "reasoning_tokens": 3500,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 113.6,
+ "completion_tokens_all": 4533,
+ "entities": [
+  {
+   "name": "IA",
+   "type": "Method",
+   "quote": "Anthropic alignment researchers introduce introspection adapters (IA): a single shared LoRA adapter trained across many deliberately fine-tuned model organisms"
+  },
+  {
+   "name": "LoRA",
+   "type": "Method",
+   "quote": "a single shared LoRA adapter trained across many deliberately fine-tuned model organisms"
+  },
+  {
+   "name": "SFT",
+   "type": "Method",
+   "quote": "using SFT followed by a DPO refinement stage"
+  },
+  {
+   "name": "DPO",
+   "type": "Method",
+   "quote": "using SFT followed by a DPO refinement stage"
+  },
+  {
+   "name": "Llama 3.3 70B Instruct",
+   "type": "Tool",
+   "quote": "IAs were trained on a common base (Llama 3.3 70B Instruct and Qwen3)"
+  },
+  {
+   "name": "Qwen3",
+   "type": "Tool",
+   "quote": "IAs were trained on a common base (Llama 3.3 70B Instruct and Qwen3)"
+  },
+  {
+   "name": "AuditBench",
+   "type": "Dataset",
+   "quote": "IAs reach 59% investigator-agent success on AuditBench"
+  },
+  {
+   "name": "Activation Oracle",
+   "type": "Method",
+   "quote": "the IA achieves 59% success versus 53% for the next-best method and 44% for the best white-box method (Activation Oracle)"
+  },
+  {
+   "name": "investigator-agent success",
+   "type": "Metric",
+   "quote": "IAs reach 59% investigator-agent success on AuditBench"
+  }
+ ],
+ "relations": [
+  {
+   "source": "IA",
+   "relation": "uses",
+   "target": "LoRA",
+   "quote": "Anthropic alignment researchers introduce introspection adapters (IA): a single shared LoRA adapter trained across many deliberately fine-tuned model organisms",
+   "verifier": "supported",
+   "verifier_reason": "IA is described as a single shared LoRA adapter.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "IA",
+   "relation": "improves_on",
+   "target": "Activation Oracle",
+   "quote": "the IA achieves 59% success versus 53% for the next-best method and 44% for the best white-box method (Activation Oracle)",
+   "verifier": "supported",
+   "verifier_reason": "IA scores 59% vs Activation Oracle's 44%."
+  },
+  {
+   "source": "DPO",
+   "relation": "improves_on",
+   "target": "SFT",
+   "quote": "DPO refinement after SFT substantially improves verbalization accuracy",
+   "verifier": "supported",
+   "verifier_reason": "DPO refinement after SFT substantially improves accuracy."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "IA",
+    "relation": "uses",
+    "target": "SFT",
+    "quote": "IAs were trained on a common base (Llama 3.3 70B Instruct and Qwen3), spanning eight behavior categories, using SFT followed by a DPO refinement stage"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "IA",
+    "relation": "uses",
+    "target": "DPO",
+    "quote": "IAs were trained on a common base (Llama 3.3 70B Instruct and Qwen3), spanning eight behavior categories, using SFT followed by a DPO refinement stage"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "IA",
+    "relation": "uses",
+    "target": "Llama 3.3 70B Instruct",
+    "quote": "IAs were trained on a common base (Llama 3.3 70B Instruct and Qwen3)"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "IA",
+    "relation": "uses",
+    "target": "Qwen3",
+    "quote": "IAs were trained on a common base (Llama 3.3 70B Instruct and Qwen3)"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "IA",
+    "relation": "evaluated_on",
+    "target": "AuditBench",
+    "quote": "IAs reach 59% investigator-agent success on AuditBench"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "IA",
+    "relation": "measured_by",
+    "target": "investigator-agent success",
+    "quote": "IAs reach 59% investigator-agent success on AuditBench"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

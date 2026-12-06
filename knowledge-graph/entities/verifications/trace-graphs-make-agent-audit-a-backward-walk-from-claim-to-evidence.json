@@ -1,0 +1,46 @@
+{
+ "note": "trace-graphs-make-agent-audit-a-backward-walk-from-claim-to-evidence",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1036,
+ "completion_tokens": 746,
+ "reasoning_tokens": 573,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.8,
+ "completion_tokens_all": 746,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LEDGER",
+   "relation": "uses",
+   "target": "sidecar tracer",
+   "verdict": "supported",
+   "reason": "Quote says LEDGER paper captures session with a sidecar tracer."
+  },
+  {
+   "id": 1,
+   "source": "LEDGER",
+   "relation": "uses",
+   "target": "Trace Records",
+   "verdict": "co_mention",
+   "reason": "Trace Records are described as outputs of capture, not clearly used by LEDGER."
+  },
+  {
+   "id": 2,
+   "source": "LEDGER",
+   "relation": "uses",
+   "target": "Evidence Nodes",
+   "verdict": "co_mention",
+   "reason": "Evidence Nodes are grouped from records; no explicit use by LEDGER."
+  },
+  {
+   "id": 3,
+   "source": "TELBench/DRIFT",
+   "relation": "contrasts_with",
+   "target": "LEDGER",
+   "verdict": "supported",
+   "reason": "Quote sets TELBench/DRIFT and LEDGER against different approaches."
+  }
+ ]
+}

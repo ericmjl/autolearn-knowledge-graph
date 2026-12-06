@@ -1,0 +1,46 @@
+{
+ "note": "query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1024,
+ "completion_tokens": 565,
+ "reasoning_tokens": 391,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.6,
+ "completion_tokens_all": 565,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Query novelty",
+   "relation": "measured_by",
+   "target": "distance to nearest eval question",
+   "verdict": "supported",
+   "reason": "Quote explicitly says query novelty is measured as distance to nearest eval question."
+  },
+  {
+   "id": 1,
+   "source": "canary",
+   "relation": "uses",
+   "target": "gold set",
+   "verdict": "supported",
+   "reason": "Canary is described as seeded from the gold set, indicating it uses it."
+  },
+  {
+   "id": 2,
+   "source": "model drift",
+   "relation": "contrasts_with",
+   "target": "input drift",
+   "verdict": "supported",
+   "reason": "Canary separates model drift from input drift, setting them against each other."
+  },
+  {
+   "id": 3,
+   "source": "Query novelty",
+   "relation": "part_of",
+   "target": "shape signals",
+   "verdict": "co_mention",
+   "reason": "Query novelty is mentioned separately from the shape-signal list, not as a component."
+  }
+ ]
+}

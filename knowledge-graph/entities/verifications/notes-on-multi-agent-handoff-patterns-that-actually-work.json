@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-multi-agent-handoff-patterns-that-actually-work",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1034,
+ "completion_tokens": 1004,
+ "reasoning_tokens": 800,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.4,
+ "completion_tokens_all": 1004,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "structured baton-pass",
+   "relation": "improves_on",
+   "target": "shared chat history",
+   "verdict": "supported",
+   "reason": "Quote directly says structured baton-pass beats shared chat history."
+  },
+  {
+   "id": 1,
+   "source": "confidence-routed fallback",
+   "relation": "uses",
+   "target": "confidence threshold",
+   "verdict": "supported",
+   "reason": "Quote says fallback uses a confidence threshold to route cases."
+  },
+  {
+   "id": 2,
+   "source": "lost-in-handoff",
+   "relation": "contrasts_with",
+   "target": "typed payload",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts free-form chat history with typed payload, not lost-in-handoff."
+  },
+  {
+   "id": 3,
+   "source": "contribution attribution",
+   "relation": "part_of",
+   "target": "empirical pruning",
+   "verdict": "supported",
+   "reason": "Quote lists contribution attribution as a step within empirical pruning."
+  },
+  {
+   "id": 4,
+   "source": "empirical pruning",
+   "relation": "measured_by",
+   "target": "quality bar",
+   "verdict": "supported",
+   "reason": "Quote says pruning collapses to smallest number meeting the quality bar."
+  }
+ ]
+}

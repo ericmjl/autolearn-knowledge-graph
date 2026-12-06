@@ -1,0 +1,30 @@
+{
+ "note": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 899,
+ "completion_tokens": 271,
+ "reasoning_tokens": 172,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 5.5,
+ "completion_tokens_all": 271,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "trajectory-tracking",
+   "relation": "improves_on",
+   "target": "score-watching",
+   "verdict": "supported",
+   "reason": "Quote says trajectory-tracking is preferred over score-watching, i.e., does better."
+  },
+  {
+   "id": 1,
+   "source": "RHDA-Plus",
+   "relation": "contrasts_with",
+   "target": "fixed CoT monitors",
+   "verdict": "supported",
+   "reason": "Quote sets RHDA-Plus against fixed CoT monitors with contrasting outcomes."
+  }
+ ]
+}

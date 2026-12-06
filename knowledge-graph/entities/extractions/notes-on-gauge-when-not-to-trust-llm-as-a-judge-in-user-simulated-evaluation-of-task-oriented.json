@@ -1,0 +1,252 @@
+{
+ "note": "notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "8b4652d30e33c207",
+ "extracted_at": "2026-12-05T02:25:19-05:00",
+ "seconds": 628.0,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 10618,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "GAUGE",
+   "type": "Paper",
+   "quote": "Notes on: GAUGE: When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents"
+  },
+  {
+   "name": "LLM-as-a-Judge",
+   "type": "Method",
+   "quote": "When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents"
+  },
+  {
+   "name": "User-Simulated Evaluation",
+   "type": "Concept",
+   "quote": "When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents"
+  },
+  {
+   "name": "Task-Oriented Agents",
+   "type": "Concept",
+   "quote": "User-Simulated Evaluation of Task-Oriented Agents"
+  },
+  {
+   "name": "composite simulator-plus-judge release gate",
+   "type": "Concept",
+   "quote": "composite simulator-plus-judge release gate"
+  },
+  {
+   "name": "tau^2-bench",
+   "type": "Dataset",
+   "quote": "on the tau^2-bench and SimulatorArena"
+  },
+  {
+   "name": "SimulatorArena",
+   "type": "Dataset",
+   "quote": "on the tau^2-bench and SimulatorArena"
+  },
+  {
+   "name": "ranking validity",
+   "type": "Concept",
+   "quote": "separates ranking validity from construct validity"
+  },
+  {
+   "name": "construct validity",
+   "type": "Concept",
+   "quote": "separates ranking validity from construct validity"
+  },
+  {
+   "name": "calibrate-then-trust cadence",
+   "type": "Method",
+   "quote": "Its remedy is a calibrate-then-trust cadence"
+  },
+  {
+   "name": "judge-free completion bit",
+   "type": "Method",
+   "quote": "a judge-free completion bit as a zero-cost tripwire"
+  },
+  {
+   "name": "prompt repair",
+   "type": "Method",
+   "quote": "not a prompt repair"
+  },
+  {
+   "name": "rho",
+   "type": "Metric",
+   "quote": "(rho=0.94)"
+  },
+  {
+   "name": "Satisfaction",
+   "type": "Concept",
+   "quote": "Satisfaction carries essentially no information about task success."
+  },
+  {
+   "name": "gate",
+   "type": "Tool",
+   "quote": "The gate recovers the verifiable reward ordering at rho=0.94 across the 25-agent ladder"
+  },
+  {
+   "name": "Opus-4.8",
+   "type": "Tool",
+   "quote": "The Opus-4.8 judge inflates Claude agents over GPT-5.5 by +0.75/7"
+  },
+  {
+   "name": "GPT-5.5",
+   "type": "Tool",
+   "quote": "The Opus-4.8 judge inflates Claude agents over GPT-5.5 by +0.75/7"
+  },
+  {
+   "name": "Claude",
+   "type": "Tool",
+   "quote": "The Opus-4.8 judge inflates Claude agents over GPT-5.5 by +0.75/7"
+  },
+  {
+   "name": "completion bit",
+   "type": "Method",
+   "quote": "The completion bit scores rho=0.87 on broken-vs-working (vs 0.80 for the full gate)"
+  },
+  {
+   "name": "Human-anchored persona-reweighting",
+   "type": "Method",
+   "quote": "Human-anchored persona-reweighting lifts in-sample validity from rho=0.71 to 0.80"
+  },
+  {
+   "name": "calibrated abstention",
+   "type": "Method",
+   "quote": "Calibrated abstention is the one signal that reduces near-equal error."
+  },
+  {
+   "name": "four-judge average",
+   "type": "Method",
+   "quote": "a four-judge average reproduces the best single judge's 31% error rate"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GAUGE",
+   "relation": "evaluated_on",
+   "target": "tau^2-bench",
+   "quote": "GAUGE audits the composite simulator-plus-judge release gate for task-oriented agents against a verifiable non-LLM reward across 25 agents from six providers on the tau^2-bench and SimulatorArena.",
+   "verifier": "supported",
+   "verifier_reason": "GAUGE audits agents on tau^2-bench."
+  },
+  {
+   "source": "GAUGE",
+   "relation": "evaluated_on",
+   "target": "SimulatorArena",
+   "quote": "GAUGE audits the composite simulator-plus-judge release gate for task-oriented agents against a verifiable non-LLM reward across 25 agents from six providers on the tau^2-bench and SimulatorArena.",
+   "verifier": "supported",
+   "verifier_reason": "GAUGE audits agents on SimulatorArena."
+  },
+  {
+   "source": "ranking validity",
+   "relation": "contrasts_with",
+   "target": "construct validity",
+   "quote": "It separates ranking validity from construct validity",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly separates the two validity notions."
+  },
+  {
+   "source": "composite simulator-plus-judge release gate",
+   "relation": "measured_by",
+   "target": "rho",
+   "quote": "composite simulator-plus-judge release gate for task-oriented agents against a verifiable non-LLM reward across 25 agents from six providers on the tau^2-bench and SimulatorArena. It separates ranking validity from construct validity: the gate orders agents like the oracle (rho=0.94)",
+   "verifier": "supported",
+   "verifier_reason": "Gate ordering is quantified with rho=0.94."
+  },
+  {
+   "source": "judge-free completion bit",
+   "relation": "part_of",
+   "target": "calibrate-then-trust cadence",
+   "quote": "Its remedy is a calibrate-then-trust cadence - a judge-free completion bit as a zero-cost tripwire for truncation regressions",
+   "verifier": "supported",
+   "verifier_reason": "Cadence is defined as the judge-free completion bit."
+  },
+  {
+   "source": "calibrate-then-trust cadence",
+   "relation": "contrasts_with",
+   "target": "prompt repair",
+   "quote": "Its remedy is a calibrate-then-trust cadence - a judge-free completion bit as a zero-cost tripwire for truncation regressions - not a prompt repair",
+   "verifier": "supported",
+   "verifier_reason": "Cadence is explicitly contrasted with prompt repair."
+  },
+  {
+   "source": "Satisfaction",
+   "relation": "measured_by",
+   "target": "rho",
+   "quote": "Satisfaction carries essentially no information about task success. A blind 3-person panel rated 150 transcripts satisfied (>=5/7) for which 57.5% had failed the customer's task (rho=-0.147)",
+   "verifier": "supported",
+   "verifier_reason": "Satisfaction is quantified via rho=-0.147."
+  },
+  {
+   "source": "gate",
+   "relation": "measured_by",
+   "target": "rho",
+   "quote": "The gate recovers the verifiable reward ordering at rho=0.94 across the 25-agent ladder",
+   "verifier": "supported",
+   "verifier_reason": "Gate recovery is stated at rho=0.94."
+  },
+  {
+   "source": "Claude",
+   "relation": "contrasts_with",
+   "target": "GPT-5.5",
+   "quote": "The Opus-4.8 judge inflates Claude agents over GPT-5.5 by +0.75/7",
+   "verifier": "supported",
+   "verifier_reason": "Claude agents are set against GPT-5.5."
+  },
+  {
+   "source": "completion bit",
+   "relation": "measured_by",
+   "target": "rho",
+   "quote": "The completion bit scores rho=0.87 on broken-vs-working (vs 0.80 for the full gate)",
+   "verifier": "supported",
+   "verifier_reason": "Completion bit scores rho=0.87."
+  },
+  {
+   "source": "Human-anchored persona-reweighting",
+   "relation": "measured_by",
+   "target": "rho",
+   "quote": "Human-anchored persona-reweighting lifts in-sample validity from rho=0.71 to 0.80",
+   "verifier": "supported",
+   "verifier_reason": "Validity is lifted from rho=0.71 to 0.80."
+  },
+  {
+   "source": "calibrated abstention",
+   "relation": "depends_on",
+   "target": "gate",
+   "quote": "Calibrated abstention is the one signal that reduces near-equal error. Declining pairs whose gate gap is within sampling noise halves error on the pairs it ranks (14.8%).",
+   "verifier": "supported",
+   "verifier_reason": "Abstention uses gate gap to rank pairs."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "truncation",
+    "type": "Concept",
+    "quote": "because the degraded failures are truncation-style"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "completion bit",
+    "relation": "depends_on",
+    "target": "truncation",
+    "quote": "The completion bit scores rho=0.87 on broken-vs-working (vs 0.80 for the full gate) because the degraded failures are truncation-style"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 25,
+  "relations": 13
+ },
+ "rejected_by_verifier": []
+}

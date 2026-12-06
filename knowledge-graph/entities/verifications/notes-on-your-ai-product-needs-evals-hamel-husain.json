@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-your-ai-product-needs-evals-hamel-husain",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1041,
+ "completion_tokens": 702,
+ "reasoning_tokens": 487,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.2,
+ "completion_tokens_all": 702,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "product evals",
+   "relation": "contrasts_with",
+   "target": "vibe checks",
+   "verdict": "supported",
+   "reason": "Quote sets product evals beyond vibe checks, contrasting them."
+  },
+  {
+   "id": 1,
+   "source": "vibe checks",
+   "relation": "contrasts_with",
+   "target": "general model benchmarks",
+   "verdict": "co_mention",
+   "reason": "Vibe checks and benchmarks are both mentioned as things product evals go beyond; not set against each other."
+  },
+  {
+   "id": 2,
+   "source": "Rechat's Lucy assistant",
+   "relation": "uses",
+   "target": "systematic evaluation",
+   "verdict": "supported",
+   "reason": "Quote says Lucy assistant's plateau was broken by systematic evaluation."
+  },
+  {
+   "id": 3,
+   "source": "Rechat's Lucy assistant",
+   "relation": "contrasts_with",
+   "target": "prompt engineering",
+   "verdict": "co_mention",
+   "reason": "Contrast is between systematic evaluation and prompt engineering, not the assistant."
+  },
+  {
+   "id": 4,
+   "source": "fine-tuning",
+   "relation": "depends_on",
+   "target": "data curation/synthesis",
+   "verdict": "supported",
+   "reason": "Data curation/synthesis feeds fine-tuning, implying dependence."
+  }
+ ]
+}

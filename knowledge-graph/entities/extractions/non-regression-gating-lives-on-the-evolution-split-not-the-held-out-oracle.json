@@ -1,0 +1,137 @@
+{
+ "note": "non-regression-gating-lives-on-the-evolution-split-not-the-held-out-oracle",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c9a64fe281a0a64c",
+ "extracted_at": "2026-12-04T18:48:28-05:00",
+ "prompt_tokens": 1602,
+ "completion_tokens": 4233,
+ "reasoning_tokens": 3214,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 94.1,
+ "completion_tokens_all": 4233,
+ "entities": [
+  {
+   "name": "non-regression gating",
+   "type": "Concept",
+   "quote": "Non-regression gating lives on the evolution split, not the held-out oracle."
+  },
+  {
+   "name": "evolution split",
+   "type": "Concept",
+   "quote": "scored checkpoint-level on a 20-instance evolution split"
+  },
+  {
+   "name": "held-out oracle",
+   "type": "Concept",
+   "quote": "when the held-out oracle is expensive or unavailable, the substitution is a checkpoint-level contract on the evolution split"
+  },
+  {
+   "name": "falsifiable contract",
+   "type": "Concept",
+   "quote": "records every edit as a falsifiable contract, scored checkpoint-level on a 20-instance evolution split"
+  },
+  {
+   "name": "regret-guided gating",
+   "type": "Method",
+   "quote": "the sampled regret-guided gating note, which decomposes tasks into an atomic checklist and ranks criteria by paired directional regret under a non-regression gate"
+  },
+  {
+   "name": "non-regression gate",
+   "type": "Concept",
+   "quote": "the non-regression gate is a compensation-layer regulator, not a fidelity judge."
+  },
+  {
+   "name": "compensation-layer regulator",
+   "type": "Concept",
+   "quote": "the non-regression gate is a compensation-layer regulator, not a fidelity judge."
+  },
+  {
+   "name": "fidelity judge",
+   "type": "Concept",
+   "quote": "the non-regression gate is a compensation-layer regulator, not a fidelity judge."
+  },
+  {
+   "name": "GPT-5-mini",
+   "type": "Tool",
+   "quote": "a GPT-5-mini harness ships no test-file rule at all"
+  },
+  {
+   "name": "distillation",
+   "type": "Method",
+   "quote": "distillation recovers only 48-68% of native gains on Java, C++, and TypeScript."
+  },
+  {
+   "name": "transplants",
+   "type": "Method",
+   "quote": "transplants help in 18 of 20 ordered pairs but fall short in 14 of 20"
+  },
+  {
+   "name": "tolerance band",
+   "type": "Metric",
+   "quote": "An edit survives only if it clears a 0.12 tolerance band"
+  }
+ ],
+ "relations": [
+  {
+   "source": "non-regression gating",
+   "relation": "contrasts_with",
+   "target": "held-out oracle",
+   "quote": "Non-regression gating lives on the evolution split, not the held-out oracle.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets non-regression gating against the held-out oracle."
+  },
+  {
+   "source": "regret-guided gating",
+   "relation": "depends_on",
+   "target": "non-regression gate",
+   "quote": "the sampled regret-guided gating note, which decomposes tasks into an atomic checklist and ranks criteria by paired directional regret under a non-regression gate",
+   "verifier": "supported",
+   "verifier_reason": "Regret-guided gating ranks criteria under a non-regression gate."
+  },
+  {
+   "source": "non-regression gate",
+   "relation": "contrasts_with",
+   "target": "fidelity judge",
+   "quote": "the non-regression gate is a compensation-layer regulator, not a fidelity judge.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts the gate with a fidelity judge."
+  },
+  {
+   "source": "evolution split",
+   "relation": "contrasts_with",
+   "target": "held-out oracle",
+   "quote": "Non-regression gating lives on the evolution split, not the held-out oracle.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts evolution split with held-out oracle."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "non-regression gating",
+   "relation": "uses",
+   "target": "evolution split",
+   "quote": "Non-regression gating lives on the evolution split, not the held-out oracle.",
+   "verifier": "co_mention",
+   "verifier_reason": "\"Lives on\" indicates location, not active use of the split."
+  },
+  {
+   "source": "falsifiable contract",
+   "relation": "uses",
+   "target": "evolution split",
+   "quote": "records every edit as a falsifiable contract, scored checkpoint-level on a 20-instance evolution split",
+   "verifier": "wrong_type",
+   "verifier_reason": "Contract is scored on the evolution split, i.e. evaluated_on, not uses."
+  }
+ ]
+}

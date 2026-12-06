@@ -1,0 +1,46 @@
+{
+ "note": "production-failures-not-synthetic-prompts-build-the-living-regression-dataset",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1011,
+ "completion_tokens": 860,
+ "reasoning_tokens": 699,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.7,
+ "completion_tokens_all": 860,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "living regression dataset",
+   "relation": "contrasts_with",
+   "target": "synthetic prompts",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts production failures with synthetic prompts, not the dataset itself."
+  },
+  {
+   "id": 1,
+   "source": "living test dataset",
+   "relation": "uses",
+   "target": "grounding taxonomy",
+   "verdict": "supported",
+   "reason": "Quote says the dataset is built with the grounding taxonomy."
+  },
+  {
+   "id": 2,
+   "source": "golden dataset",
+   "relation": "depends_on",
+   "target": "trace",
+   "verdict": "supported",
+   "reason": "Trace becomes test case, which joins the golden dataset."
+  },
+  {
+   "id": 3,
+   "source": "CI/CD release gate",
+   "relation": "depends_on",
+   "target": "golden dataset",
+   "verdict": "supported",
+   "reason": "Golden dataset becomes the CI/CD release gate."
+  }
+ ]
+}

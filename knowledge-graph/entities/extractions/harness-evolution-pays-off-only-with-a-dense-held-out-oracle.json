@@ -1,0 +1,173 @@
+{
+ "note": "harness-evolution-pays-off-only-with-a-dense-held-out-oracle",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5873405e7acd375b",
+ "extracted_at": "2026-12-04T14:42:06-05:00",
+ "prompt_tokens": 1834,
+ "completion_tokens": 8673,
+ "reasoning_tokens": 7177,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 185.1,
+ "completion_tokens_all": 8673,
+ "entities": [
+  {
+   "name": "harness evolution",
+   "type": "Method",
+   "quote": "Harness evolution adapts on dense execution traces, not on a correctness oracle in the loop"
+  },
+  {
+   "name": "dense execution traces",
+   "type": "Concept",
+   "quote": "Harness evolution adapts on dense execution traces, not on a correctness oracle in the loop"
+  },
+  {
+   "name": "held-out oracle",
+   "type": "Concept",
+   "quote": "Harness evolution adapts on dense execution traces, not on a correctness oracle in the loop: proposers and judges reason over traces and execution-derived proxies, while the held-out oracle stays outside as a post-selection gate."
+  },
+  {
+   "name": "Terminal-Bench 2.1",
+   "type": "Dataset",
+   "quote": "On Terminal-Bench 2.1, automatic harness evolution loses to simple test-time scaling under a matched budget"
+  },
+  {
+   "name": "Parallel Sampling",
+   "type": "Method",
+   "quote": "automatic harness evolution loses to simple test-time scaling under a matched budget (67.4 pass@1 without unit tests against Parallel Sampling's 72.3"
+  },
+  {
+   "name": "Sequential Refinement",
+   "type": "Method",
+   "quote": "Sequential Refinement still leading pass@5 at 87.1 against 79.0"
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "automatic harness evolution loses to simple test-time scaling under a matched budget (67.4 pass@1"
+  },
+  {
+   "name": "pass@5",
+   "type": "Metric",
+   "quote": "Sequential Refinement still leading pass@5 at 87.1 against 79.0"
+  },
+  {
+   "name": "TTHE",
+   "type": "Method",
+   "quote": "TTHE evolves a population of candidate harnesses on each unlabeled batch, with three proposer roles (conservative repair, exploratory, adversarial) and a judge that selects on traces plus proxies"
+  },
+  {
+   "name": "traces",
+   "type": "Concept",
+   "quote": "TTHE evolves a population of candidate harnesses on each unlabeled batch, with three proposer roles (conservative repair, exploratory, adversarial) and a judge that selects on traces plus proxies"
+  },
+  {
+   "name": "BIRD",
+   "type": "Dataset",
+   "quote": "It reaches 48.7% mean execution accuracy on BIRD"
+  },
+  {
+   "name": "mean execution accuracy",
+   "type": "Metric",
+   "quote": "It reaches 48.7% mean execution accuracy on BIRD"
+  }
+ ],
+ "relations": [
+  {
+   "source": "harness evolution",
+   "relation": "uses",
+   "target": "dense execution traces",
+   "quote": "Harness evolution adapts on dense execution traces, not on a correctness oracle in the loop",
+   "verifier": "supported",
+   "verifier_reason": "Quote says harness evolution adapts on dense execution traces.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "harness evolution",
+   "relation": "contrasts_with",
+   "target": "held-out oracle",
+   "quote": "Harness evolution adapts on dense execution traces, not on a correctness oracle in the loop: proposers and judges reason over traces and execution-derived proxies, while the held-out oracle stays outside as a post-selection gate.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts traces/proxies with held-out oracle outside the loop."
+  },
+  {
+   "source": "harness evolution",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "quote": "On Terminal-Bench 2.1, automatic harness evolution loses to simple test-time scaling under a matched budget",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly places automatic harness evolution on Terminal-Bench 2.1."
+  },
+  {
+   "source": "harness evolution",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "quote": "automatic harness evolution loses to simple test-time scaling under a matched budget (67.4 pass@1",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports harness evolution's 67.4 pass@1 score."
+  },
+  {
+   "source": "harness evolution",
+   "relation": "contrasts_with",
+   "target": "Parallel Sampling",
+   "quote": "automatic harness evolution loses to simple test-time scaling under a matched budget (67.4 pass@1 without unit tests against Parallel Sampling's 72.3",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets harness evolution's 67.4 against Parallel Sampling's 72.3."
+  },
+  {
+   "source": "Sequential Refinement",
+   "relation": "measured_by",
+   "target": "pass@5",
+   "quote": "Sequential Refinement still leading pass@5 at 87.1 against 79.0",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Sequential Refinement leading pass@5 at 87.1."
+  },
+  {
+   "source": "TTHE",
+   "relation": "uses",
+   "target": "traces",
+   "quote": "TTHE evolves a population of candidate harnesses on each unlabeled batch, with three proposer roles (conservative repair, exploratory, adversarial) and a judge that selects on traces plus proxies",
+   "verifier": "supported",
+   "verifier_reason": "Quote says TTHE's judge selects on traces plus proxies.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "harness evolution",
+   "relation": "contrasts_with",
+   "target": "Sequential Refinement",
+   "quote": "On Terminal-Bench 2.1, automatic harness evolution loses to simple test-time scaling under a matched budget (67.4 pass@1 without unit tests against Parallel Sampling's 72.3, and 69.7 with tests against 82.0, with Sequential Refinement still leading pass@5 at 87.1 against 79.0).",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts harness evolution's 79.0 with Sequential Refinement's 87.1."
+  },
+  {
+   "source": "harness evolution",
+   "relation": "measured_by",
+   "target": "pass@5",
+   "quote": "On Terminal-Bench 2.1, automatic harness evolution loses to simple test-time scaling under a matched budget (67.4 pass@1 without unit tests against Parallel Sampling's 72.3, and 69.7 with tests against 82.0, with Sequential Refinement still leading pass@5 at 87.1 against 79.0).",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports harness evolution's 79.0 in the pass@5 comparison."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "BIRD",
+   "relation": "measured_by",
+   "target": "mean execution accuracy",
+   "quote": "It reaches 48.7% mean execution accuracy on BIRD",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says some system reaches mean execution accuracy on BIRD, not BIRD measured by it."
+  }
+ ]
+}

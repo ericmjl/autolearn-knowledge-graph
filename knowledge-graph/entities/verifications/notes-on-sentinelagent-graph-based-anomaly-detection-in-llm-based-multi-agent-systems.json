@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-sentinelagent-graph-based-anomaly-detection-in-llm-based-multi-agent-systems",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1039,
+ "completion_tokens": 479,
+ "reasoning_tokens": 290,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.4,
+ "completion_tokens_all": 479,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SentinelAgent",
+   "relation": "uses",
+   "target": "dynamic interaction graph",
+   "verdict": "supported",
+   "reason": "SentinelAgent models MAS execution as a dynamic interaction graph."
+  },
+  {
+   "id": 1,
+   "source": "Event Monitor",
+   "relation": "uses",
+   "target": "OpenTelemetry",
+   "verdict": "supported",
+   "reason": "Event Monitor collects traces via OpenTelemetry."
+  },
+  {
+   "id": 2,
+   "source": "Event Monitor",
+   "relation": "uses",
+   "target": "Arize Phoenix",
+   "verdict": "supported",
+   "reason": "Event Monitor collects traces via the Arize Phoenix platform."
+  },
+  {
+   "id": 3,
+   "source": "Behavior Analyzer",
+   "relation": "uses",
+   "target": "IBM Granite Guardian 3.2",
+   "verdict": "supported",
+   "reason": "Behavior Analyzer runs IBM Granite Guardian 3.2."
+  },
+  {
+   "id": 4,
+   "source": "Behavior Analyzer",
+   "relation": "uses",
+   "target": "LlamaFirewall",
+   "verdict": "supported",
+   "reason": "Behavior Analyzer runs LlamaFirewall checks."
+  }
+ ]
+}

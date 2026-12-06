@@ -1,0 +1,38 @@
+{
+ "note": "self-report-training-generalizes-to-learned-behaviors-but-hallucinates-and-plateaus-out",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 944,
+ "completion_tokens": 776,
+ "reasoning_tokens": 650,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.6,
+ "completion_tokens_all": 776,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Introspection adapter",
+   "relation": "uses",
+   "target": "LoRA",
+   "verdict": "supported",
+   "reason": "Quote defines the introspection adapter as a single shared LoRA."
+  },
+  {
+   "id": 1,
+   "source": "LoRA",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote states LoRA moves accuracy from under 10% to 50-77%."
+  },
+  {
+   "id": 2,
+   "source": "DPO",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote says DPO refinement substantially improves verbalization accuracy."
+  }
+ ]
+}

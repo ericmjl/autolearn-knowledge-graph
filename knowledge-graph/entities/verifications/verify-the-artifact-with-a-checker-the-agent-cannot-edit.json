@@ -1,0 +1,54 @@
+{
+ "note": "verify-the-artifact-with-a-checker-the-agent-cannot-edit",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1047,
+ "completion_tokens": 1709,
+ "reasoning_tokens": 1483,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 44.5,
+ "completion_tokens_all": 1709,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Navier-Stokes paper",
+   "relation": "uses",
+   "target": "Lean 4",
+   "verdict": "supported",
+   "reason": "Quote says a Lean 4 formal proof runs alongside the paper's human-readable proof."
+  },
+  {
+   "id": 1,
+   "source": "166-page paper",
+   "relation": "measured_by",
+   "target": "person-hours",
+   "verdict": "supported",
+   "reason": "Quote extrapolates the 166-page paper to about 132,800 person-hours."
+  },
+  {
+   "id": 2,
+   "source": "correctness",
+   "relation": "contrasts_with",
+   "target": "provenance",
+   "verdict": "supported",
+   "reason": "Quote sets correctness against provenance: artifact settles correctness, not provenance."
+  },
+  {
+   "id": 3,
+   "source": "done report",
+   "relation": "contrasts_with",
+   "target": "machine-checkable artifact",
+   "verdict": "supported",
+   "reason": "Quote contrasts self-assessment done report with machine-checkable artifact."
+  },
+  {
+   "id": 4,
+   "source": "Lean 4",
+   "relation": "part_of",
+   "target": "Navier-Stokes paper",
+   "verdict": "supported",
+   "reason": "Lean 4 formal proof is shipped alongside the Navier-Stokes paper's conventional proof."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "note": "task-properties-not-agent-count-decide-when-multi-agent-complexity-pays",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 991,
+ "completion_tokens": 634,
+ "reasoning_tokens": 421,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.5,
+ "completion_tokens_all": 634,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MIT Media Lab controlled study",
+   "relation": "proposed_by",
+   "target": "MIT Media Lab",
+   "verdict": "co_mention",
+   "reason": "Quote only names the study; no introduction/proposal asserted."
+  },
+  {
+   "id": 1,
+   "source": "Google Research scaling study",
+   "relation": "proposed_by",
+   "target": "Google Research",
+   "verdict": "co_mention",
+   "reason": "Quote only cites the study; no proposal relation asserted."
+  },
+  {
+   "id": 2,
+   "source": "Finance Agent",
+   "relation": "uses",
+   "target": "centralized coordination",
+   "verdict": "supported",
+   "reason": "Finance Agent reaches +80.8% with centralized coordination, implying it uses it."
+  },
+  {
+   "id": 3,
+   "source": "Finance Agent",
+   "relation": "contrasts_with",
+   "target": "PlanCraft",
+   "verdict": "supported",
+   "reason": "Finance Agent is set against sequential PlanCraft planning via 'while'."
+  },
+  {
+   "id": 4,
+   "source": "independent agents",
+   "relation": "contrasts_with",
+   "target": "centralized coordination",
+   "verdict": "supported",
+   "reason": "Independent agents vs centralized coordination, with error amplification compared."
+  }
+ ]
+}

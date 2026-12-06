@@ -1,0 +1,62 @@
+{
+ "note": "production-trajectory-evaluation-stacks-deterministic-and-llm-judges",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1138,
+ "completion_tokens": 1157,
+ "reasoning_tokens": 911,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.0,
+ "completion_tokens_all": 1157,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "ODCV-Bench",
+   "relation": "measured_by",
+   "target": "0-5 trajectory scoring",
+   "verdict": "supported",
+   "reason": "Quote says ODCV-Bench operationalizes the layer with 0-5 trajectory scoring."
+  },
+  {
+   "id": 1,
+   "source": "deterministic checks",
+   "relation": "contrasts_with",
+   "target": "LLM judges",
+   "verdict": "supported",
+   "reason": "Quote sets deterministic checks and LLM judges against different evidence types."
+  },
+  {
+   "id": 2,
+   "source": "Tool Match",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "verdict": "co_mention",
+   "reason": "Pass rate describes agent outcome change, not Tool Match being measured."
+  },
+  {
+   "id": 3,
+   "source": "ODCV-Bench",
+   "relation": "contrasts_with",
+   "target": "Cresta",
+   "verdict": "supported",
+   "reason": "Quote sets ODCV-Bench and Cresta as counterparts from opposite sides."
+  },
+  {
+   "id": 4,
+   "source": "claim-based composability",
+   "relation": "contrasts_with",
+   "target": "composite score",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts separate signals with one composite score."
+  },
+  {
+   "id": 5,
+   "source": "Cresta",
+   "relation": "uses",
+   "target": "deterministic checks",
+   "verdict": "supported",
+   "reason": "Quote pairs Cresta transcripts with layered evaluators including deterministic checks."
+  }
+ ]
+}

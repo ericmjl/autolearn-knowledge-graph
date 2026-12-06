@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-what-is-rag-poisoning-attacks-risks-2026-defenses",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 985,
+ "completion_tokens": 443,
+ "reasoning_tokens": 272,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.2,
+ "completion_tokens_all": 443,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RAG poisoning",
+   "relation": "contrasts_with",
+   "target": "prompt injection",
+   "verdict": "supported",
+   "reason": "Quote explicitly says RAG poisoning is distinct from prompt injection."
+  },
+  {
+   "id": 1,
+   "source": "RAG poisoning",
+   "relation": "contrasts_with",
+   "target": "training poisoning",
+   "verdict": "supported",
+   "reason": "Quote sets training poisoning and RAG poisoning against each other as distinct corruptions."
+  },
+  {
+   "id": 2,
+   "source": "AgentPoison",
+   "relation": "part_of",
+   "target": "agent-memory poisoning",
+   "verdict": "supported",
+   "reason": "AgentPoison is given as an instance of agent-memory poisoning."
+  },
+  {
+   "id": 3,
+   "source": "MINJA",
+   "relation": "part_of",
+   "target": "agent-memory poisoning",
+   "verdict": "supported",
+   "reason": "MINJA is given as an instance of agent-memory poisoning."
+  }
+ ]
+}

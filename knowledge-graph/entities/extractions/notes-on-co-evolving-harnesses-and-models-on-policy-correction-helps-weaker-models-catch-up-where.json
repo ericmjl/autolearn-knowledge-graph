@@ -1,0 +1,154 @@
+{
+ "note": "notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "161f67a0727be029",
+ "extracted_at": "2026-12-04T23:16:22-05:00",
+ "prompt_tokens": 1941,
+ "completion_tokens": 5196,
+ "reasoning_tokens": 3909,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 114.9,
+ "completion_tokens_all": 5196,
+ "entities": [
+  {
+   "name": "Co-Evolving Harnesses and Models",
+   "type": "Paper",
+   "quote": "Notes on: Co-Evolving Harnesses and Models: On-Policy Correction Helps Weaker Models Catch Up Where Imitation Fails"
+  },
+  {
+   "name": "harness evolution",
+   "type": "Concept",
+   "quote": "Harness evolution lifts the weaker model from 29.2% to 78.0% mean test success."
+  },
+  {
+   "name": "Imitation",
+   "type": "Concept",
+   "quote": "On-Policy Correction Helps Weaker Models Catch Up Where Imitation Fails"
+  },
+  {
+   "name": "on-policy expert correction",
+   "type": "Concept",
+   "quote": "On-policy expert correction, where a self-directed MLE agent localizes the failing turn in the weaker model's own rollouts and the expert rewrites only that turn"
+  },
+  {
+   "name": "planning-style drift",
+   "type": "Concept",
+   "quote": "The regression is planning-style drift, not lost knowledge or lost scaffold usage."
+  },
+  {
+   "name": "LoRA-SFT",
+   "type": "Method",
+   "quote": "LoRA-SFT on the expert's successful trajectories under the evolved harness lowers Qwen's mean test success from 78.0% to 63.1%"
+  },
+  {
+   "name": "MLE agent",
+   "type": "Method",
+   "quote": "An MLE agent localizes the failing turn in each weaker-model rollout and the expert rewrites only that turn"
+  },
+  {
+   "name": "Qwen",
+   "type": "Tool",
+   "quote": "Evolving the harness with the weaker Qwen model raises mean test success"
+  },
+  {
+   "name": "Gemini-3.1-pro-preview",
+   "type": "Tool",
+   "quote": "Gemini-3.1-pro-preview, evolved for the weak Qwen, improves under the evolved harness from 84.4% to 93.6%"
+  },
+  {
+   "name": "Gemma-4-26b-a4b-it",
+   "type": "Tool",
+   "quote": "Gemma-4-26b-a4b-it rises from 46.7% to 55.6% on the evolved Webarena harness"
+  },
+  {
+   "name": "Webarena",
+   "type": "Dataset",
+   "quote": "Gemma-4-26b-a4b-it rises from 46.7% to 55.6% on the evolved Webarena harness"
+  },
+  {
+   "name": "mean test success",
+   "type": "Metric",
+   "quote": "raises mean test success across seven enterprise tasks from 29.2% under the base harness to 78.0% under the evolved harness"
+  }
+ ],
+ "relations": [
+  {
+   "source": "on-policy expert correction",
+   "relation": "uses",
+   "target": "MLE agent",
+   "quote": "On-policy expert correction, where a self-directed MLE agent localizes the failing turn in the weaker model's own rollouts and the expert rewrites only that turn",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes on-policy expert correction using a self-directed MLE agent.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Qwen",
+   "relation": "measured_by",
+   "target": "mean test success",
+   "quote": "Evolving the harness with the weaker Qwen model raises mean test success across seven enterprise tasks from 29.2% under the base harness to 78.0% under the evolved harness",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Qwen's mean test success across seven enterprise tasks."
+  },
+  {
+   "source": "Gemma-4-26b-a4b-it",
+   "relation": "evaluated_on",
+   "target": "Webarena",
+   "quote": "Gemma-4-26b-a4b-it rises from 46.7% to 55.6% on the evolved Webarena harness",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Gemma-4-26b-a4b-it improves on the evolved Webarena harness."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Qwen",
+    "relation": "uses",
+    "target": "harness evolution",
+    "quote": "Evolving the harness with the weaker Qwen model raises mean test success across seven enterprise tasks from 29.2% under the base harness to 78.0% under the evolved harness"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Gemini-3.1-pro-preview",
+    "relation": "uses",
+    "target": "harness evolution",
+    "quote": "Gemini-3.1-pro-preview, evolved for the weak Qwen, improves under the evolved harness from 84.4% to 93.6%"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Imitation",
+    "relation": "contrasts_with",
+    "target": "on-policy expert correction",
+    "quote": "On-Policy Correction Helps Weaker Models Catch Up Where Imitation Fails"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "LoRA-SFT",
+   "relation": "measured_by",
+   "target": "mean test success",
+   "quote": "LoRA-SFT on the expert's successful trajectories under the evolved harness lowers Qwen's mean test success from 78.0% to 63.1%",
+   "verifier": "co_mention",
+   "verifier_reason": "Mean test success is Qwen's metric; LoRA-SFT is an intervention affecting it."
+  }
+ ]
+}

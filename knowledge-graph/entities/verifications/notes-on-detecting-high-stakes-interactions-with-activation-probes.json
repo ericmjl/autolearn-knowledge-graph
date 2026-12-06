@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-detecting-high-stakes-interactions-with-activation-probes",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 949,
+ "completion_tokens": 483,
+ "reasoning_tokens": 307,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.0,
+ "completion_tokens_all": 483,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "probes",
+   "relation": "uses",
+   "target": "synthetic dataset",
+   "verdict": "supported",
+   "reason": "Probes are trained on the synthetic dataset, i.e. built with it."
+  },
+  {
+   "id": 1,
+   "source": "probes",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Probes reach mean AUROC over 0.95, scored by AUROC."
+  },
+  {
+   "id": 2,
+   "source": "probes",
+   "relation": "measured_by",
+   "target": "TPR",
+   "verdict": "supported",
+   "reason": "Probes reach substantially better TPR, scored by TPR."
+  },
+  {
+   "id": 3,
+   "source": "probes",
+   "relation": "improves_on",
+   "target": "Llama-70B",
+   "verdict": "supported",
+   "reason": "Probes can exceed the prompted Llama-70B baseline."
+  }
+ ]
+}

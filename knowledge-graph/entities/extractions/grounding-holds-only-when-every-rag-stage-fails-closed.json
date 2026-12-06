@@ -1,0 +1,131 @@
+{
+ "note": "grounding-holds-only-when-every-rag-stage-fails-closed",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c197d37301de0db9",
+ "extracted_at": "2026-12-04T18:28:23-05:00",
+ "prompt_tokens": 1376,
+ "completion_tokens": 5663,
+ "reasoning_tokens": 4772,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 155.8,
+ "completion_tokens_all": 5663,
+ "entities": [
+  {
+   "name": "RAG",
+   "type": "Method",
+   "quote": "RAG redistributes risk across the data pipeline, so each stage needs its own control"
+  },
+  {
+   "name": "Grounding",
+   "type": "Concept",
+   "quote": "Grounding holds only when every RAG stage fails closed"
+  },
+  {
+   "name": "Grounding evidence",
+   "type": "Concept",
+   "quote": "The grounding evidence shows that retrieval anchors the model to supplied sources"
+  },
+  {
+   "name": "OWASP cheat sheet",
+   "type": "Paper",
+   "quote": "the OWASP cheat sheet adds the half retrieval alone cannot provide"
+  },
+  {
+   "name": "Document provenance",
+   "type": "Method",
+   "quote": "Document provenance wraps the corpus in a separate signed manifest of SHA-256 digests"
+  },
+  {
+   "name": "SHA-256",
+   "type": "Tool",
+   "quote": "separate signed manifest of SHA-256 digests"
+  },
+  {
+   "name": "Fail-closed behavior",
+   "type": "Concept",
+   "quote": "Fail-closed behavior ties it together"
+  },
+  {
+   "name": "Per-failure-mode scoring",
+   "type": "Method",
+   "quote": "per-failure-mode scoring shows what broke after a response is generated"
+  },
+  {
+   "name": "Citation verification",
+   "type": "Method",
+   "quote": "citation verification alone cannot defend a poisoned corpus"
+  },
+  {
+   "name": "Poisoned corpus",
+   "type": "Concept",
+   "quote": "citation verification alone cannot defend a poisoned corpus"
+  },
+  {
+   "name": "Grounding note",
+   "type": "Paper",
+   "quote": "According to the grounding note, per-failure-mode scoring shows what broke after a response is generated"
+  },
+  {
+   "name": "Security cheat sheet",
+   "type": "Paper",
+   "quote": "according to the security cheat sheet, provenance, delimiter, per-chunk access control, and fail-closed controls show what stops the attack"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Document provenance",
+   "relation": "uses",
+   "target": "SHA-256",
+   "quote": "Document provenance wraps the corpus in a separate signed manifest of SHA-256 digests",
+   "verifier": "supported",
+   "verifier_reason": "Quote says provenance wraps corpus in manifest of SHA-256 digests.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Grounding",
+   "relation": "depends_on",
+   "target": "RAG",
+   "quote": "Grounding holds only when every RAG stage fails closed",
+   "verifier": "supported",
+   "verifier_reason": "Grounding holds only when every RAG stage fails closed."
+  },
+  {
+   "source": "Grounding evidence",
+   "relation": "contrasts_with",
+   "target": "OWASP cheat sheet",
+   "quote": "The grounding evidence shows that retrieval anchors the model to supplied sources, but the model can still misread, blend, or ignore that context; the OWASP cheat sheet adds the half retrieval alone cannot provide",
+   "verifier": "supported",
+   "verifier_reason": "Grounding evidence vs OWASP cheat sheet are set against each other."
+  },
+  {
+   "source": "Grounding note",
+   "relation": "contrasts_with",
+   "target": "Security cheat sheet",
+   "quote": "According to the grounding note, per-failure-mode scoring shows what broke after a response is generated; according to the security cheat sheet, provenance, delimiter, per-chunk access control, and fail-closed controls show what stops the attack before the model ever sees poisoned content.",
+   "verifier": "supported",
+   "verifier_reason": "Grounding note and security cheat sheet are contrasted by what they show."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Citation verification",
+   "relation": "contrasts_with",
+   "target": "Poisoned corpus",
+   "quote": "citation verification alone cannot defend a poisoned corpus",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says citation verification cannot defend a poisoned corpus, not contrast."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-securing-the-model-context-protocol-mcp-risks-controls-and-governance",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 989,
+ "completion_tokens": 689,
+ "reasoning_tokens": 494,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.7,
+ "completion_tokens_all": 689,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Model Context Protocol",
+   "relation": "contrasts_with",
+   "target": "static, developer-controlled API calls",
+   "verdict": "supported",
+   "reason": "Quote contrasts MCP-driven integrations with static, developer-controlled API calls."
+  },
+  {
+   "id": 1,
+   "source": "gateway",
+   "relation": "part_of",
+   "target": "centralized governance",
+   "verdict": "supported",
+   "reason": "Gateway architecture is named as part of centralized governance."
+  },
+  {
+   "id": 2,
+   "source": "private registries",
+   "relation": "part_of",
+   "target": "centralized governance",
+   "verdict": "supported",
+   "reason": "Private registries are named as part of centralized governance."
+  },
+  {
+   "id": 3,
+   "source": "centralized governance",
+   "relation": "uses",
+   "target": "private registries",
+   "verdict": "supported",
+   "reason": "Centralized governance is described as via private registries."
+  },
+  {
+   "id": 4,
+   "source": "centralized governance",
+   "relation": "uses",
+   "target": "gateway",
+   "verdict": "supported",
+   "reason": "Centralized governance is described as via a gateway architecture."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1220,
+ "completion_tokens": 962,
+ "reasoning_tokens": 664,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.4,
+ "completion_tokens_all": 962,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SAS",
+   "relation": "improves_on",
+   "target": "MAS",
+   "verdict": "supported",
+   "reason": "Quote says SAS matches or beats five MAS architectures."
+  },
+  {
+   "id": 1,
+   "source": "SAS",
+   "relation": "contrasts_with",
+   "target": "MAS",
+   "verdict": "supported",
+   "reason": "Quote sets SAS versus MAS as alternatives."
+  },
+  {
+   "id": 2,
+   "source": "SAS",
+   "relation": "evaluated_on",
+   "target": "FRAMES",
+   "verdict": "supported",
+   "reason": "Quote places SAS on FRAMES as best-performing."
+  },
+  {
+   "id": 3,
+   "source": "SAS",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "verdict": "supported",
+   "reason": "Quote places SAS on MuSiQue 4-hop as best-performing."
+  },
+  {
+   "id": 4,
+   "source": "Sequential",
+   "relation": "part_of",
+   "target": "MAS",
+   "verdict": "supported",
+   "reason": "Sequential listed among five MAS architectures."
+  },
+  {
+   "id": 5,
+   "source": "Qwen3",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "verdict": "supported",
+   "reason": "Quote evaluates Qwen3 on MuSiQue under corruption."
+  },
+  {
+   "id": 6,
+   "source": "SAS",
+   "relation": "uses",
+   "target": "Data Processing Inequality",
+   "verdict": "supported",
+   "reason": "Quote says SAS argues via Data Processing Inequality."
+  },
+  {
+   "id": 7,
+   "source": "Gemini 2.5",
+   "relation": "evaluated_on",
+   "target": "FRAMES",
+   "verdict": "supported",
+   "reason": "Quote places Gemini 2.5 Flash/Pro on FRAMES."
+  }
+ ]
+}

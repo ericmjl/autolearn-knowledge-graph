@@ -1,0 +1,110 @@
+{
+ "note": "software-agents-are-autonomous-goal-directed-entities-acting-on-their-environment",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "72828e128c9f8289",
+ "extracted_at": "2026-12-05T22:42:52-05:00",
+ "prompt_tokens": 1329,
+ "completion_tokens": 3957,
+ "reasoning_tokens": 3318,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 72.9,
+ "completion_tokens_all": 3957,
+ "entities": [
+  {
+   "name": "software agents",
+   "type": "Concept",
+   "quote": "Software agents are autonomous, goal-directed entities that observe and act in an external environment."
+  },
+  {
+   "name": "external environment",
+   "type": "Concept",
+   "quote": "Software agents are autonomous, goal-directed entities that observe and act in an external environment."
+  },
+  {
+   "name": "freshness",
+   "type": "Concept",
+   "quote": "so freshness has to be structural, carried by the loop rather than by the model"
+  },
+  {
+   "name": "loop",
+   "type": "Concept",
+   "quote": "build the agent as a loop over live external state"
+  },
+  {
+   "name": "model",
+   "type": "Concept",
+   "quote": "carried by the loop rather than by the model"
+  },
+  {
+   "name": "external source",
+   "type": "Concept",
+   "quote": "treat the external source as the only trustworthy state"
+  },
+  {
+   "name": "interleaved reasoning",
+   "type": "Method",
+   "quote": "interleaved reasoning grounds steps in external sources"
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "the same note shows this across HotpotQA, Fever, ALFWorld and WebShop"
+  }
+ ],
+ "relations": [
+  {
+   "source": "software agents",
+   "relation": "depends_on",
+   "target": "external environment",
+   "quote": "Software agents are autonomous, goal-directed entities that observe and act in an external environment.",
+   "verifier": "supported",
+   "verifier_reason": "Agents observe and act in an external environment, implying dependence on it."
+  },
+  {
+   "source": "freshness",
+   "relation": "depends_on",
+   "target": "loop",
+   "quote": "so freshness has to be structural, carried by the loop rather than by the model",
+   "verifier": "supported",
+   "verifier_reason": "Freshness is carried by the loop, not the model."
+  },
+  {
+   "source": "loop",
+   "relation": "contrasts_with",
+   "target": "model",
+   "quote": "carried by the loop rather than by the model",
+   "verifier": "supported",
+   "verifier_reason": "Loop is set against the model as the carrier of freshness."
+  },
+  {
+   "source": "interleaved reasoning",
+   "relation": "uses",
+   "target": "external source",
+   "quote": "interleaved reasoning grounds steps in external sources",
+   "verifier": "supported",
+   "verifier_reason": "Interleaved reasoning grounds steps in external sources.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "interleaved reasoning",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "quote": "interleaved reasoning grounds steps in external sources; the same note shows this across HotpotQA, Fever, ALFWorld and WebShop",
+   "verifier": "supported",
+   "verifier_reason": "The note shows interleaved reasoning across HotpotQA and other benchmarks."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

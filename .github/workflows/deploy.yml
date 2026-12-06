@@ -1,9 +1,14 @@
-name: Deploy Quartz site to GitHub Pages
+name: Check, render and deploy the wiki
+
+# One repo holds the notes, the pipeline and the site config. This workflow checks that nothing private was
+# committed, renders the notes into Quartz pages (no model calls; author credits come from site/credits.json),
+# builds the site and deploys it to GitHub Pages. Pull requests run the same check and build, without deploying.
 
 on:
   push:
     branches:
       - main
+  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -12,17 +17,20 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  group: pages-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
   cancel-in-progress: true
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout site repo
+      - name: Checkout repo
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+
+      - name: Public-content check
+        run: python3 scripts/check_public.py --tree
 
       - name: Checkout Quartz v4
         uses: actions/checkout@v4
@@ -38,13 +46,14 @@ jobs:
           cache: npm
           cache-dependency-path: .quartz-src/package-lock.json
 
+      - name: Render notes into Quartz content (no model calls)
+        run: python3 scripts/render_site.py --no-llm --out .quartz-src/content
+
       - name: Apply Quartz config, layout and theme
         run: |
           cp site/quartz.config.ts .quartz-src/quartz.config.ts
           cp site/quartz.layout.ts .quartz-src/quartz.layout.ts
           cp site/custom.scss .quartz-src/quartz/styles/custom.scss
-          rm -rf .quartz-src/content
-          cp -r content .quartz-src/content
 
       - name: Install Quartz dependencies
         working-directory: .quartz-src
@@ -61,13 +70,14 @@ jobs:
         run: python3 site/verify_build.py .quartz-src/public
 
       - name: Upload GitHub Pages artifact
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: .quartz-src/public
 
   deploy:
     needs: build
-    if: github.ref == 'refs/heads/main'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

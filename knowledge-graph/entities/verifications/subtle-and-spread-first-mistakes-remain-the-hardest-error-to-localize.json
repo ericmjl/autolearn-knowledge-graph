@@ -1,0 +1,78 @@
+{
+ "note": "subtle-and-spread-first-mistakes-remain-the-hardest-error-to-localize",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1289,
+ "completion_tokens": 1193,
+ "reasoning_tokens": 867,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.5,
+ "completion_tokens_all": 1193,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "TELBench/DRIFT",
+   "relation": "contrasts_with",
+   "target": "decisive-failure story",
+   "verdict": "supported",
+   "reason": "Quote sets TELBench/DRIFT against the decisive-failure story."
+  },
+  {
+   "id": 1,
+   "source": "Support Seeker",
+   "relation": "part_of",
+   "target": "DRIFT",
+   "verdict": "co_mention",
+   "reason": "Both named together, but no explicit part_of relation stated."
+  },
+  {
+   "id": 2,
+   "source": "Dependency Tracer",
+   "relation": "part_of",
+   "target": "DRIFT",
+   "verdict": "co_mention",
+   "reason": "Dependency Tracer listed alongside DRIFT components, not explicitly as part of DRIFT."
+  },
+  {
+   "id": 3,
+   "source": "Support Seeker",
+   "relation": "part_of",
+   "target": "claim-centric auditing",
+   "verdict": "co_mention",
+   "reason": "Support Seeker mentioned under claim-centric auditing, but not explicitly as a component."
+  },
+  {
+   "id": 4,
+   "source": "Qwen variants",
+   "relation": "measured_by",
+   "target": "macro F1",
+   "verdict": "supported",
+   "reason": "Quote evaluates Qwen variants via macro F1."
+  },
+  {
+   "id": 5,
+   "source": "Qwen variants",
+   "relation": "measured_by",
+   "target": "first-error accuracy",
+   "verdict": "supported",
+   "reason": "Quote evaluates Qwen variants via first-error accuracy."
+  },
+  {
+   "id": 6,
+   "source": "first-error accuracy",
+   "relation": "contrasts_with",
+   "target": "aggregate span F1",
+   "verdict": "supported",
+   "reason": "Quote compares first-error accuracy lower than aggregate span F1."
+  },
+  {
+   "id": 7,
+   "source": "hard-split first-error detection",
+   "relation": "contrasts_with",
+   "target": "pass^k",
+   "verdict": "supported",
+   "reason": "Quote contrasts hard-split first-error detection with aggregate pass^k."
+  }
+ ]
+}

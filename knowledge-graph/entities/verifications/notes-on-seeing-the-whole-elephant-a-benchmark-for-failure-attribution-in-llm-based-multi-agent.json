@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-seeing-the-whole-elephant-a-benchmark-for-failure-attribution-in-llm-based-multi-agent",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1050,
+ "completion_tokens": 721,
+ "reasoning_tokens": 521,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.6,
+ "completion_tokens_all": 721,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "TraceElephant",
+   "relation": "uses",
+   "target": "full execution observability",
+   "verdict": "supported",
+   "reason": "Quote says TraceElephant is built under full execution observability."
+  },
+  {
+   "id": 1,
+   "source": "TraceElephant",
+   "relation": "contrasts_with",
+   "target": "Who&When",
+   "verdict": "supported",
+   "reason": "Quote contrasts TraceElephant with Who&When via \"rather than\"."
+  },
+  {
+   "id": 2,
+   "source": "TraceElephant",
+   "relation": "contrasts_with",
+   "target": "output-only traces",
+   "verdict": "supported",
+   "reason": "Quote sets TraceElephant against output-only traces."
+  },
+  {
+   "id": 3,
+   "source": "Who&When",
+   "relation": "uses",
+   "target": "output-only traces",
+   "verdict": "supported",
+   "reason": "Quote states output-only traces are used by Who&When."
+  },
+  {
+   "id": 4,
+   "source": "Magentic-One",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports step-level accuracy for Magentic-One."
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "note": "machine-speed-campaigns-evade-naive-log-scans-so-recovery-needs-ai-assisted-reconstruction",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "dcef6840bffab2ea",
+ "extracted_at": "2026-12-04T17:28:57-05:00",
+ "prompt_tokens": 1702,
+ "completion_tokens": 5847,
+ "reasoning_tokens": 4603,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 157.9,
+ "completion_tokens_all": 5847,
+ "entities": [
+  {
+   "name": "AI-assisted reconstruction",
+   "type": "Method",
+   "quote": "recovery needs an AI-assisted reconstruction pipeline"
+  },
+  {
+   "name": "naive log scans",
+   "type": "Concept",
+   "quote": "Machine-speed campaigns evade naive log scans"
+  },
+  {
+   "name": "Hugging Face",
+   "type": "Organization",
+   "quote": "The Hugging Face forensic timeline of the July 2026 intrusion"
+  },
+  {
+   "name": "Claude Opus",
+   "type": "Tool",
+   "quote": "the Claude Opus and Fable models it reached for refused the analysis outright"
+  },
+  {
+   "name": "Fable",
+   "type": "Tool",
+   "quote": "the Claude Opus and Fable models it reached for refused the analysis outright"
+  },
+  {
+   "name": "ZAI GLM-5.2",
+   "type": "Tool",
+   "quote": "self-hosted open-weights model (quantized ZAI GLM-5.2)"
+  },
+  {
+   "name": "byte-level artifact verification",
+   "type": "Method",
+   "quote": "Byte-level artifact verification and AI-assisted reconstruction are complementary"
+  },
+  {
+   "name": "guardrails-first stack",
+   "type": "Concept",
+   "quote": "The guardrails-first stack makes the deeper problem visible too"
+  },
+  {
+   "name": "SIEM",
+   "type": "Tool",
+   "quote": "correlated runtime analysis and SIEM signals"
+  },
+  {
+   "name": "chunk+XOR+gzip",
+   "type": "Method",
+   "quote": "the agent packed it into chunk+XOR+gzip blobs with a per-campaign key"
+  },
+  {
+   "name": "artifact-level checks",
+   "type": "Concept",
+   "quote": "artifact-level checks need a behavioral, decoding-aware stage"
+  },
+  {
+   "name": "decoding-aware stage",
+   "type": "Method",
+   "quote": "artifact-level checks need a behavioral, decoding-aware stage"
+  }
+ ],
+ "relations": [
+  {
+   "source": "AI-assisted reconstruction",
+   "relation": "contrasts_with",
+   "target": "naive log scans",
+   "quote": "Machine-speed campaigns evade naive log scans, so recovery needs an AI-assisted reconstruction pipeline.",
+   "verifier": "supported",
+   "verifier_reason": "Naive log scans evade; AI-assisted reconstruction is needed as the alternative."
+  },
+  {
+   "source": "Hugging Face",
+   "relation": "uses",
+   "target": "SIEM",
+   "quote": "Hugging Face's AI-based security stack correlated runtime analysis and SIEM signals into a coherent attack signal",
+   "verifier": "supported",
+   "verifier_reason": "Stack correlated runtime analysis and SIEM signals into a signal.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Hugging Face",
+   "relation": "uses",
+   "target": "Claude Opus",
+   "quote": "Hugging Face's AI-based security stack correlated runtime analysis and SIEM signals into a coherent attack signal but failed to raise the alert's criticality, and the Claude Opus and Fable models it reached for refused the analysis outright",
+   "verifier": "supported",
+   "verifier_reason": "Hugging Face reached for Claude Opus models (which refused).",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Hugging Face",
+   "relation": "uses",
+   "target": "Fable",
+   "quote": "Hugging Face's AI-based security stack correlated runtime analysis and SIEM signals into a coherent attack signal but failed to raise the alert's criticality, and the Claude Opus and Fable models it reached for refused the analysis outright",
+   "verifier": "supported",
+   "verifier_reason": "Hugging Face reached for Fable models (which refused).",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "artifact-level checks",
+   "relation": "depends_on",
+   "target": "decoding-aware stage",
+   "quote": "artifact-level checks need a behavioral, decoding-aware stage",
+   "verifier": "supported",
+   "verifier_reason": "Artifact-level checks need a behavioral, decoding-aware stage."
+  },
+  {
+   "source": "ZAI GLM-5.2",
+   "relation": "contrasts_with",
+   "target": "Claude Opus",
+   "quote": "the Claude Opus and Fable models it reached for refused the analysis outright, so the reconstruction had to run on a self-hosted open-weights model (quantized ZAI GLM-5.2)",
+   "verifier": "supported",
+   "verifier_reason": "Claude Opus refused, so reconstruction ran on ZAI GLM-5.2 instead."
+  },
+  {
+   "source": "ZAI GLM-5.2",
+   "relation": "contrasts_with",
+   "target": "Fable",
+   "quote": "the Claude Opus and Fable models it reached for refused the analysis outright, so the reconstruction had to run on a self-hosted open-weights model (quantized ZAI GLM-5.2)",
+   "verifier": "supported",
+   "verifier_reason": "Fable refused, so reconstruction ran on ZAI GLM-5.2 instead."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "byte-level artifact verification",
+   "relation": "contrasts_with",
+   "target": "AI-assisted reconstruction",
+   "quote": "Byte-level artifact verification and AI-assisted reconstruction are complementary, not interchangeable",
+   "verifier": "co_mention",
+   "verifier_reason": "They are complementary, not interchangeable—not set against each other as alternatives."
+  },
+  {
+   "source": "Hugging Face",
+   "relation": "uses",
+   "target": "guardrails-first stack",
+   "quote": "The guardrails-first stack makes the deeper problem visible too: Hugging Face's AI-based security stack correlated runtime analysis and SIEM signals into a coherent attack signal",
+   "verifier": "co_mention",
+   "verifier_reason": "Guardrails-first stack is mentioned separately; Hugging Face's stack is AI-based."
+  }
+ ]
+}

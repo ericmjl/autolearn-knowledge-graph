@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1007,
+ "completion_tokens": 1367,
+ "reasoning_tokens": 1196,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 32.5,
+ "completion_tokens_all": 1367,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM-as-judge",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Quote says the judge needs calibration cadence with Cohen's kappa."
+  },
+  {
+   "id": 1,
+   "source": "LLM-as-judge",
+   "relation": "uses",
+   "target": "gold-set",
+   "verdict": "supported",
+   "reason": "Quote says the judge needs a human-labeled gold-set."
+  },
+  {
+   "id": 2,
+   "source": "GPT-4",
+   "relation": "measured_by",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Quote says GPT-4 judge scored outputs with kappa 0.31."
+  },
+  {
+   "id": 3,
+   "source": "distilled judges",
+   "relation": "improves_on",
+   "target": "frontier judges",
+   "verdict": "supported",
+   "reason": "Quote says prefer distilled judges over frontier judges by 10-50x."
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "note": "notes-on-rethinking-the-evaluation-of-harness-evolution-for-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2707ae5a602b48a7",
+ "extracted_at": "2026-12-05T09:27:18-05:00",
+ "prompt_tokens": 1939,
+ "completion_tokens": 4207,
+ "reasoning_tokens": 2922,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 76.9,
+ "completion_tokens_all": 4207,
+ "entities": [
+  {
+   "name": "Harness Evolution",
+   "type": "Method",
+   "quote": "On Terminal-Bench 2.1, Harness Evolution averaged 67.4 pass@1 vs Parallel Sampling 72.3 without unit test cases"
+  },
+  {
+   "name": "test-time scaling",
+   "type": "Concept",
+   "quote": "automatic harness evolution fails to beat simple test-time scaling baselines"
+  },
+  {
+   "name": "Terminal-Bench 2.1",
+   "type": "Dataset",
+   "quote": "On Terminal-Bench 2.1, Harness Evolution averaged 67.4 pass@1 vs Parallel Sampling 72.3 without unit test cases"
+  },
+  {
+   "name": "ARC-AGI-3",
+   "type": "Dataset",
+   "quote": "task-specific harness evolution beats fixed-harness sequential refinement by roughly 80% on ARC-AGI-3 and 11% on EdgeBench"
+  },
+  {
+   "name": "EdgeBench",
+   "type": "Dataset",
+   "quote": "task-specific harness evolution beats fixed-harness sequential refinement by roughly 80% on ARC-AGI-3 and 11% on EdgeBench"
+  },
+  {
+   "name": "Sequential Refinement",
+   "type": "Method",
+   "quote": "even pass@5 favors Sequential Refinement (87.1) over Harness Evolution (79.0)"
+  },
+  {
+   "name": "Parallel Sampling",
+   "type": "Method",
+   "quote": "On Terminal-Bench 2.1, Harness Evolution averaged 67.4 pass@1 vs Parallel Sampling 72.3 without unit test cases"
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "On Terminal-Bench 2.1, Harness Evolution averaged 67.4 pass@1 vs Parallel Sampling 72.3 without unit test cases"
+  },
+  {
+   "name": "verifiable feedback",
+   "type": "Concept",
+   "quote": "expect harness evolution to pay off where the environment supplies dense, verifiable feedback"
+  },
+  {
+   "name": "unit test cases",
+   "type": "Concept",
+   "quote": "Without unit test cases, Harness Evolution dropped GPT-5.4 from 75.3 to 69.7"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Harness Evolution",
+   "relation": "contrasts_with",
+   "target": "test-time scaling",
+   "quote": "automatic harness evolution fails to beat simple test-time scaling baselines",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets harness evolution against test-time scaling baselines."
+  },
+  {
+   "source": "Harness Evolution",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "quote": "On Terminal-Bench 2.1, Harness Evolution averaged 67.4 pass@1 vs Parallel Sampling 72.3 without unit test cases",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Harness Evolution results on Terminal-Bench 2.1."
+  },
+  {
+   "source": "Harness Evolution",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "quote": "On Terminal-Bench 2.1, Harness Evolution averaged 67.4 pass@1 vs Parallel Sampling 72.3 without unit test cases",
+   "verifier": "supported",
+   "verifier_reason": "Quote scores Harness Evolution using pass@1."
+  },
+  {
+   "source": "Harness Evolution",
+   "relation": "contrasts_with",
+   "target": "Parallel Sampling",
+   "quote": "On Terminal-Bench 2.1, Harness Evolution averaged 67.4 pass@1 vs Parallel Sampling 72.3 without unit test cases",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares Harness Evolution vs Parallel Sampling."
+  },
+  {
+   "source": "Harness Evolution",
+   "relation": "contrasts_with",
+   "target": "Sequential Refinement",
+   "quote": "even pass@5 favors Sequential Refinement (87.1) over Harness Evolution (79.0)",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Sequential Refinement against Harness Evolution."
+  },
+  {
+   "source": "Harness Evolution",
+   "relation": "improves_on",
+   "target": "Sequential Refinement",
+   "quote": "task-specific harness evolution beats fixed-harness sequential refinement by roughly 80% on ARC-AGI-3 and 11% on EdgeBench",
+   "verifier": "supported",
+   "verifier_reason": "Quote says harness evolution beats sequential refinement."
+  },
+  {
+   "source": "Harness Evolution",
+   "relation": "evaluated_on",
+   "target": "ARC-AGI-3",
+   "quote": "task-specific harness evolution beats fixed-harness sequential refinement by roughly 80% on ARC-AGI-3 and 11% on EdgeBench",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports harness evolution performance on ARC-AGI-3."
+  },
+  {
+   "source": "Harness Evolution",
+   "relation": "evaluated_on",
+   "target": "EdgeBench",
+   "quote": "task-specific harness evolution beats fixed-harness sequential refinement by roughly 80% on ARC-AGI-3 and 11% on EdgeBench",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports harness evolution performance on EdgeBench."
+  },
+  {
+   "source": "Harness Evolution",
+   "relation": "depends_on",
+   "target": "verifiable feedback",
+   "quote": "expect harness evolution to pay off where the environment supplies dense, verifiable feedback",
+   "verifier": "supported",
+   "verifier_reason": "Quote conditions payoff on dense verifiable feedback."
+  },
+  {
+   "source": "Harness Evolution",
+   "relation": "depends_on",
+   "target": "unit test cases",
+   "quote": "Without unit test cases, Harness Evolution dropped GPT-5.4 from 75.3 to 69.7",
+   "verifier": "supported",
+   "verifier_reason": "Quote shows performance drops without unit test cases."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 10
+ },
+ "rejected_by_verifier": []
+}

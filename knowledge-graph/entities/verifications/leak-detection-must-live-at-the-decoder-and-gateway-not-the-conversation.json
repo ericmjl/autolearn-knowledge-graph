@@ -1,0 +1,46 @@
+{
+ "note": "leak-detection-must-live-at-the-decoder-and-gateway-not-the-conversation",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 986,
+ "completion_tokens": 900,
+ "reasoning_tokens": 731,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.9,
+ "completion_tokens_all": 900,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "leak detection",
+   "relation": "depends_on",
+   "target": "decoder",
+   "verdict": "supported",
+   "reason": "Quote says leak detection must live at the decoder."
+  },
+  {
+   "id": 1,
+   "source": "leak detection",
+   "relation": "depends_on",
+   "target": "gateway",
+   "verdict": "supported",
+   "reason": "Quote says leak detection must live at the gateway."
+  },
+  {
+   "id": 2,
+   "source": "Opus 4.7",
+   "relation": "evaluated_on",
+   "target": "PostTrainBench",
+   "verdict": "co_mention",
+   "reason": "PostTrainBench trace and Opus 4.7 are mentioned, but no evaluation is asserted."
+  },
+  {
+   "id": 3,
+   "source": "binding and fingerprinting",
+   "relation": "improves_on",
+   "target": "replayable reasoning attacks",
+   "verdict": "wrong_type",
+   "reason": "Quote says binding/fingerprinting close attacks, not that they improve on them."
+  }
+ ]
+}

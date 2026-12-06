@@ -1,0 +1,151 @@
+{
+ "note": "a-held-out-partition-inside-the-benchmark-hides-harness-overfitting",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8a1490eb5741bb19",
+ "extracted_at": "2026-12-04T10:23:30-05:00",
+ "prompt_tokens": 1595,
+ "completion_tokens": 4341,
+ "reasoning_tokens": 3241,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 76.5,
+ "completion_tokens_all": 4341,
+ "entities": [
+  {
+   "name": "Harness overfitting",
+   "type": "Concept",
+   "quote": "A held-out partition inside the benchmark hides harness overfitting"
+  },
+  {
+   "name": "TransHarness",
+   "type": "Method",
+   "quote": "TransHarness quantifies the failure"
+  },
+  {
+   "name": "Meta-Harness",
+   "type": "Method",
+   "quote": "Meta-Harness gains 2.0 points on the evolution set but loses 4.1 points on DeepSWE v1.1"
+  },
+  {
+   "name": "Self-Harness",
+   "type": "Method",
+   "quote": "Self-Harness and RRSI recover failures in 13.3% and 11.5% of paired executions but regress in 13.0% and 11.2%, netting 0.3 points."
+  },
+  {
+   "name": "RRSI",
+   "type": "Method",
+   "quote": "Self-Harness and RRSI recover failures in 13.3% and 11.5% of paired executions but regress in 13.0% and 11.2%, netting 0.3 points."
+  },
+  {
+   "name": "DeepSWE",
+   "type": "Dataset",
+   "quote": "loses 4.1 points on DeepSWE v1.1"
+  },
+  {
+   "name": "Terminal-Bench",
+   "type": "Dataset",
+   "quote": "reaching 76.4% and 95.5% on DeepSWE and Terminal-Bench"
+  },
+  {
+   "name": "GPT-6 Astra",
+   "type": "Tool",
+   "quote": "beating GPT-6 Astra by 2.4 and 5.6 points"
+  },
+  {
+   "name": "HarnessOpt-Bench",
+   "type": "Dataset",
+   "quote": "HarnessOpt-Bench shows the same blind spot from the other side"
+  },
+  {
+   "name": "Regression economics",
+   "type": "Concept",
+   "quote": "The mechanism is regression economics."
+  },
+  {
+   "name": "Held-out partition",
+   "type": "Concept",
+   "quote": "a held-out partition that gates deployment"
+  },
+  {
+   "name": "Net change",
+   "type": "Metric",
+   "quote": "Net change equals (1-p0) times recovery minus p0 times regression."
+  }
+ ],
+ "relations": [
+  {
+   "source": "TransHarness",
+   "relation": "evaluated_on",
+   "target": "DeepSWE",
+   "quote": "TransHarness recovers 13.0% with only 9.7% regressions, reaching 76.4% and 95.5% on DeepSWE and Terminal-Bench",
+   "verifier": "supported",
+   "verifier_reason": "Quote states TransHarness reaches 76.4% on DeepSWE."
+  },
+  {
+   "source": "TransHarness",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench",
+   "quote": "TransHarness recovers 13.0% with only 9.7% regressions, reaching 76.4% and 95.5% on DeepSWE and Terminal-Bench",
+   "verifier": "supported",
+   "verifier_reason": "Quote states TransHarness reaches 95.5% on Terminal-Bench."
+  },
+  {
+   "source": "Meta-Harness",
+   "relation": "evaluated_on",
+   "target": "DeepSWE",
+   "quote": "Meta-Harness gains 2.0 points on the evolution set but loses 4.1 points on DeepSWE v1.1",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Meta-Harness points change on DeepSWE v1.1."
+  },
+  {
+   "source": "Net change",
+   "relation": "part_of",
+   "target": "Regression economics",
+   "quote": "The mechanism is regression economics. Net change equals (1-p0) times recovery minus p0 times regression.",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines net change within the regression economics mechanism."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "TransHarness",
+    "relation": "improves_on",
+    "target": "Meta-Harness",
+    "quote": "beating Meta-Harness (+2.0 source, -4.1 target) and RRSI (+0.3 net)"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "TransHarness",
+    "relation": "improves_on",
+    "target": "RRSI",
+    "quote": "beating Meta-Harness (+2.0 source, -4.1 target) and RRSI (+0.3 net)"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "TransHarness",
+    "relation": "improves_on",
+    "target": "GPT-6 Astra",
+    "quote": "beating GPT-6 Astra by 2.4 and 5.6 points"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

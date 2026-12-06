@@ -1,0 +1,114 @@
+{
+ "note": "notes-on-faithfulness-evaluator",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "25c0e82e091b522f",
+ "extracted_at": "2026-12-05T01:24:36-05:00",
+ "prompt_tokens": 1496,
+ "completion_tokens": 4101,
+ "reasoning_tokens": 3357,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 81.6,
+ "completion_tokens_all": 4101,
+ "entities": [
+  {
+   "name": "FaithfulnessEvaluator",
+   "type": "Tool",
+   "quote": "Strands Agents ships a FaithfulnessEvaluator that scores the most recent agent turn against the full conversation history"
+  },
+  {
+   "name": "Strands Agents",
+   "type": "Organization",
+   "quote": "Strands Agents ships a FaithfulnessEvaluator that scores the most recent agent turn against the full conversation history"
+  },
+  {
+   "name": "conversation history",
+   "type": "Concept",
+   "quote": "FaithfulnessEvaluator that scores the most recent agent turn against the full conversation history"
+  },
+  {
+   "name": "single retrieved context window",
+   "type": "Concept",
+   "quote": "rather than against a single retrieved context window"
+  },
+  {
+   "name": "OpenTelemetry",
+   "type": "Tool",
+   "quote": "requires OpenTelemetry trajectory capture"
+  },
+  {
+   "name": "HelpfulnessEvaluator",
+   "type": "Tool",
+   "quote": "Related evaluators include HelpfulnessEvaluator, OutputEvaluator, ToolParameterAccuracyEvaluator, and GoalSuccessRateEvaluator"
+  },
+  {
+   "name": "OutputEvaluator",
+   "type": "Tool",
+   "quote": "Related evaluators include HelpfulnessEvaluator, OutputEvaluator, ToolParameterAccuracyEvaluator, and GoalSuccessRateEvaluator"
+  },
+  {
+   "name": "ToolParameterAccuracyEvaluator",
+   "type": "Tool",
+   "quote": "Related evaluators include HelpfulnessEvaluator, OutputEvaluator, ToolParameterAccuracyEvaluator, and GoalSuccessRateEvaluator"
+  },
+  {
+   "name": "GoalSuccessRateEvaluator",
+   "type": "Tool",
+   "quote": "Related evaluators include HelpfulnessEvaluator, OutputEvaluator, ToolParameterAccuracyEvaluator, and GoalSuccessRateEvaluator"
+  },
+  {
+   "name": "False negatives and false positives",
+   "type": "Concept",
+   "quote": "False negatives and false positives are known failure modes."
+  },
+  {
+   "name": "five-level categorical scale",
+   "type": "Concept",
+   "quote": "It uses a five-level categorical scale"
+  },
+  {
+   "name": "TRACE_LEVEL",
+   "type": "Concept",
+   "quote": "The evaluator operates at TRACE_LEVEL"
+  }
+ ],
+ "relations": [
+  {
+   "source": "FaithfulnessEvaluator",
+   "relation": "proposed_by",
+   "target": "Strands Agents",
+   "quote": "Strands Agents ships a FaithfulnessEvaluator",
+   "verifier": "supported",
+   "verifier_reason": "Strands Agents ships the FaithfulnessEvaluator, i.e. introduces it."
+  },
+  {
+   "source": "FaithfulnessEvaluator",
+   "relation": "uses",
+   "target": "conversation history",
+   "quote": "FaithfulnessEvaluator that scores the most recent agent turn against the full conversation history",
+   "verifier": "supported",
+   "verifier_reason": "It scores the agent turn against the full conversation history.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "FaithfulnessEvaluator",
+   "relation": "contrasts_with",
+   "target": "single retrieved context window",
+   "quote": "FaithfulnessEvaluator that scores the most recent agent turn against the full conversation history, including tool executions, rather than against a single retrieved context window",
+   "verifier": "supported",
+   "verifier_reason": "It scores against full history rather than a single retrieved context window."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

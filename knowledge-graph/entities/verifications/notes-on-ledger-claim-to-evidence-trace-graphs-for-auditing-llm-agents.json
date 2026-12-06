@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1245,
+ "completion_tokens": 962,
+ "reasoning_tokens": 668,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.4,
+ "completion_tokens_all": 962,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LEDGER",
+   "relation": "uses",
+   "target": "layered trace graph",
+   "verdict": "supported",
+   "reason": "Quote says LEDGER builds a layered trace graph."
+  },
+  {
+   "id": 1,
+   "source": "sidecar tracer",
+   "relation": "uses",
+   "target": "Trace Records",
+   "verdict": "supported",
+   "reason": "Quote says sidecar tracer parses into deterministic Trace Records."
+  },
+  {
+   "id": 2,
+   "source": "sidecar tracer",
+   "relation": "uses",
+   "target": "Evidence Nodes",
+   "verdict": "supported",
+   "reason": "Quote says records are grouped into Evidence Nodes."
+  },
+  {
+   "id": 3,
+   "source": "sidecar tracer",
+   "relation": "uses",
+   "target": "Workflow Nodes",
+   "verdict": "supported",
+   "reason": "Quote says records are grouped into Workflow Nodes."
+  },
+  {
+   "id": 4,
+   "source": "sidecar tracer",
+   "relation": "uses",
+   "target": "typed semantic edges",
+   "verdict": "supported",
+   "reason": "Quote says nodes are grouped with typed semantic edges."
+  },
+  {
+   "id": 5,
+   "source": "Trace Records",
+   "relation": "depends_on",
+   "target": "deterministic transcript parsing",
+   "verdict": "supported",
+   "reason": "Quote says Trace Records come from deterministic transcript parsing."
+  },
+  {
+   "id": 6,
+   "source": "Trace Records",
+   "relation": "uses",
+   "target": "Codex",
+   "verdict": "co_mention",
+   "reason": "Codex appears only as example hook-event log source."
+  },
+  {
+   "id": 7,
+   "source": "Evidence Layer",
+   "relation": "depends_on",
+   "target": "tracer agent",
+   "verdict": "supported",
+   "reason": "Quote says Evidence Layer is produced by a tracer agent."
+  }
+ ]
+}

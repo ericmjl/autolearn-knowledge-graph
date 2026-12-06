@@ -1,0 +1,38 @@
+{
+ "note": "agent-observability-is-a-lifecycle-not-a-dashboard",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 971,
+ "completion_tokens": 801,
+ "reasoning_tokens": 664,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.6,
+ "completion_tokens_all": 801,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "hierarchical span tree",
+   "relation": "uses",
+   "target": "OpenTelemetry GenAI conventions",
+   "verdict": "supported",
+   "reason": "Quote says to propagate OpenTelemetry GenAI conventions across every hop of the span tree."
+  },
+  {
+   "id": 1,
+   "source": "LLM-as-a-judge",
+   "relation": "uses",
+   "target": "traces",
+   "verdict": "co_mention",
+   "reason": "Scores are attached to traces; judge does not itself use traces."
+  },
+  {
+   "id": 2,
+   "source": "behavior drift",
+   "relation": "measured_by",
+   "target": "cost per run",
+   "verdict": "supported",
+   "reason": "Cost per run is listed as a signal for alerting on behavior drift."
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "note": "notes-on-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7943beedb9614fab",
+ "extracted_at": "2026-12-04T19:14:17-05:00",
+ "prompt_tokens": 1988,
+ "completion_tokens": 5422,
+ "reasoning_tokens": 4486,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 137.9,
+ "completion_tokens_all": 5422,
+ "entities": [
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Concept",
+   "quote": "The article bridges LLM-as-a-judge's theoretical promise and its production reliability"
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "inter-annotator agreement at kappa >= 0.70"
+  },
+  {
+   "name": "raw agreement",
+   "type": "Metric",
+   "quote": "raw agreement overstates chance-corrected discriminative ability by 33-41 percentage points"
+  },
+  {
+   "name": "kappa deflation",
+   "type": "Concept",
+   "quote": "a gap they term kappa deflation"
+  },
+  {
+   "name": "consistency-bias paradox",
+   "type": "Concept",
+   "quote": "The consistency-bias paradox: stability does not imply validity."
+  },
+  {
+   "name": "style bias",
+   "type": "Concept",
+   "quote": "style bias coefficients of 0.10-0.76 dwarf position bias"
+  },
+  {
+   "name": "position bias",
+   "type": "Concept",
+   "quote": "position bias (<=0.04)"
+  },
+  {
+   "name": "seed dataset",
+   "type": "Dataset",
+   "quote": "Calibrate every candidate judge against a 150-300 item seed dataset"
+  },
+  {
+   "name": "Norman et al.",
+   "type": "Paper",
+   "quote": "Norman et al. (2026) studied 21 judges from nine providers"
+  },
+  {
+   "name": "Soumik",
+   "type": "Paper",
+   "quote": "Soumik (2026) found judges systematically award higher scores"
+  },
+  {
+   "name": "Amazon Bedrock",
+   "type": "Tool",
+   "quote": "A Practitioner's Guide to LLM-as-a-Judge Calibration on Amazon Bedrock"
+  },
+  {
+   "name": "Claude-family judges",
+   "type": "Tool",
+   "quote": "statistically significant improvements for Claude-family judges"
+  }
+ ],
+ "relations": [
+  {
+   "source": "style bias",
+   "relation": "contrasts_with",
+   "target": "position bias",
+   "quote": "style bias coefficients of 0.10-0.76 dwarf position bias (<=0.04)",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts style bias coefficients with position bias."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "LLM-as-a-judge",
+    "relation": "depends_on",
+    "target": "seed dataset",
+    "quote": "empirical judge selection via calibration on a small, rigorously labelled seed dataset"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "seed dataset",
+   "relation": "measured_by",
+   "target": "kappa",
+   "quote": "Calibrate every candidate judge against a 150-300 item seed dataset drawn from the actual task distribution, spanning every quality level, with at least two human expert annotators per item and inter-annotator agreement at kappa >= 0.70",
+   "verifier": "co_mention",
+   "verifier_reason": "Seed dataset and kappa appear together, but kappa is an agreement threshold, not a measure of the dataset."
+  },
+  {
+   "source": "consistency-bias paradox",
+   "relation": "depends_on",
+   "target": "raw agreement",
+   "quote": "The consistency-bias paradox: stability does not imply validity. A judge can exhibit high test-retest reliability, returning the same scores on repeated runs, while systematically scoring presentational style rather than substantive quality, and it passes a conventional validation check because that check relies on raw agreement",
+   "verifier": "co_mention",
+   "verifier_reason": "Raw agreement is tied to the validation check, not to the paradox itself."
+  },
+  {
+   "source": "Norman et al.",
+   "relation": "measured_by",
+   "target": "raw agreement",
+   "quote": "Norman et al. (2026) studied 21 judges from nine providers across 541,000 individual judgements and found raw agreement overstates chance-corrected discriminative ability by 33-41 percentage points",
+   "verifier": "co_mention",
+   "verifier_reason": "Norman et al. report raw agreement overstates discriminative ability; not measured by it."
+  }
+ ]
+}

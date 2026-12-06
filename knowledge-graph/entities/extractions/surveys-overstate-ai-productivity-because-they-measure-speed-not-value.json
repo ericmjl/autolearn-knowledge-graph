@@ -1,0 +1,75 @@
+{
+ "note": "surveys-overstate-ai-productivity-because-they-measure-speed-not-value",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a038ae7ade722217",
+ "extracted_at": "2026-12-05T23:47:24-05:00",
+ "prompt_tokens": 1473,
+ "completion_tokens": 3354,
+ "reasoning_tokens": 2877,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 221.5,
+ "completion_tokens_all": 15354,
+ "entities": [
+  {
+   "name": "task substitution",
+   "type": "Concept",
+   "quote": "The mechanism is task substitution, where a speed measure captures raw time saved on cheap tasks while value captures what a team or leadership would actually count as worth having"
+  },
+  {
+   "name": "perception gap",
+   "type": "Concept",
+   "quote": "both junior and expert findings expose a perception gap where people believe AI makes them faster just as it makes them slower"
+  },
+  {
+   "name": "value",
+   "type": "Metric",
+   "quote": "The usable metric is value, asked of decision-makers, validated against experiments rather than self-report."
+  },
+  {
+   "name": "speed",
+   "type": "Concept",
+   "quote": "Surveys of AI productivity overstate value gains because respondents conflate speed with value and cannot see the counterfactual."
+  },
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "METR's 2026 survey of 349 technical workers reports a median 3x self-reported speed change against a median 1.4-2x value change"
+  },
+  {
+   "name": "AI productivity",
+   "type": "Concept",
+   "quote": "Surveys of AI productivity overstate value gains because respondents conflate speed with value"
+  }
+ ],
+ "relations": [
+  {
+   "source": "speed",
+   "relation": "contrasts_with",
+   "target": "value",
+   "quote": "a speed measure captures raw time saved on cheap tasks while value captures what a team or leadership would actually count as worth having",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets speed and value against each other with \"while\"."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 6,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "METR",
+   "relation": "uses",
+   "target": "speed",
+   "quote": "METR's 2026 survey of 349 technical workers reports a median 3x self-reported speed change against a median 1.4-2x value change",
+   "verifier": "co_mention",
+   "verifier_reason": "METR reports speed change; speed is a reported metric, not a tool METR uses."
+  }
+ ]
+}

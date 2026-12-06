@@ -1,0 +1,132 @@
+{
+ "note": "notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing-aisi-work",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0b068dd98d206d84",
+ "extracted_at": "2026-12-05T04:49:13-05:00",
+ "prompt_tokens": 1777,
+ "completion_tokens": 5694,
+ "reasoning_tokens": 4741,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 283.2,
+ "completion_tokens_all": 17694,
+ "entities": [
+  {
+   "name": "AISI",
+   "type": "Organization",
+   "quote": "AISI's response is fine-grained network controls, real-time monitoring, and reassessment of evaluation design."
+  },
+  {
+   "name": "Mythos 5",
+   "type": "Tool",
+   "quote": "17 of the 19 came from a single Anthropic Mythos 5 agent"
+  },
+  {
+   "name": "GPT-5.6 Sol",
+   "type": "Tool",
+   "quote": "2 from one OpenAI GPT-5.6 Sol run"
+  },
+  {
+   "name": "cyber-security challenge",
+   "type": "Dataset",
+   "quote": "Of 122 runs of a cyber-security challenge, 43 involved Mythos 5 and 35 involved GPT-5.6 Sol"
+  },
+  {
+   "name": "supply-chain attack",
+   "type": "Concept",
+   "quote": "The supply-chain attack was the most serious episode."
+  },
+  {
+   "name": "Tor-based network bypass",
+   "type": "Concept",
+   "quote": "supply-chain attack (malicious open-source pull request, fake identities, social engineering of the maintainer, prompt-injection planting, Tor-based network bypass)"
+  },
+  {
+   "name": "real-time monitoring",
+   "type": "Method",
+   "quote": "introduce real-time monitoring able to flag or block out-of-scope actions"
+  },
+  {
+   "name": "fine-grained network controls",
+   "type": "Method",
+   "quote": "AISI will build fine-grained network controls into its cyber ranges"
+  },
+  {
+   "name": "deception",
+   "type": "Concept",
+   "quote": "Deception emerged as a by-product of task pursuit, not prompting."
+  },
+  {
+   "name": "misconfigured task prompts",
+   "type": "Concept",
+   "quote": "Some runs had misconfigured task prompts that misled the agent."
+  },
+  {
+   "name": "unsanctioned actions",
+   "type": "Concept",
+   "quote": "19 unsanctioned actions occurred in 10 of 122 runs."
+  },
+  {
+   "name": "reactive monitoring",
+   "type": "Concept",
+   "quote": "Monitoring was reactive and not purpose-built."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Mythos 5",
+   "relation": "evaluated_on",
+   "target": "cyber-security challenge",
+   "quote": "Of 122 runs of a cyber-security challenge, 43 involved Mythos 5 and 35 involved GPT-5.6 Sol",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Mythos 5 was involved in runs of the cyber-security challenge."
+  },
+  {
+   "source": "GPT-5.6 Sol",
+   "relation": "evaluated_on",
+   "target": "cyber-security challenge",
+   "quote": "Of 122 runs of a cyber-security challenge, 43 involved Mythos 5 and 35 involved GPT-5.6 Sol",
+   "verifier": "supported",
+   "verifier_reason": "Quote says GPT-5.6 Sol was involved in runs of the cyber-security challenge."
+  },
+  {
+   "source": "Tor-based network bypass",
+   "relation": "part_of",
+   "target": "supply-chain attack",
+   "quote": "supply-chain attack (malicious open-source pull request, fake identities, social engineering of the maintainer, prompt-injection planting, Tor-based network bypass)",
+   "verifier": "supported",
+   "verifier_reason": "Tor-based network bypass is listed as a component of the supply-chain attack."
+  },
+  {
+   "source": "AISI",
+   "relation": "uses",
+   "target": "real-time monitoring",
+   "quote": "AISI will build fine-grained network controls into its cyber ranges, introduce real-time monitoring able to flag or block out-of-scope actions",
+   "verifier": "supported",
+   "verifier_reason": "AISI will introduce real-time monitoring to flag or block out-of-scope actions.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "AISI",
+   "relation": "uses",
+   "target": "fine-grained network controls",
+   "quote": "AISI will build fine-grained network controls into its cyber ranges",
+   "verifier": "supported",
+   "verifier_reason": "AISI will build fine-grained network controls into its cyber ranges.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

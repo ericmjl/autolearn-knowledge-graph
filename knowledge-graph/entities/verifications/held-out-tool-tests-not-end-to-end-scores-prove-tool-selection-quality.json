@@ -1,0 +1,62 @@
+{
+ "note": "held-out-tool-tests-not-end-to-end-scores-prove-tool-selection-quality",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1122,
+ "completion_tokens": 1112,
+ "reasoning_tokens": 849,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.2,
+ "completion_tokens_all": 1112,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "tool-level held-out tests",
+   "relation": "contrasts_with",
+   "target": "end-to-end score",
+   "verdict": "supported",
+   "reason": "Quote places tool-level held-out tests ahead of end-to-end scores."
+  },
+  {
+   "id": 1,
+   "source": "tool-level held-out tests",
+   "relation": "uses",
+   "target": "replay datasets",
+   "verdict": "co_mention",
+   "reason": "Replay datasets are mentioned as where answers are frozen, not used by tests."
+  },
+  {
+   "id": 2,
+   "source": "sentinels",
+   "relation": "part_of",
+   "target": "tool-level held-out tests",
+   "verdict": "co_mention",
+   "reason": "Sentinels are run on deploys; no part_of relation to held-out tests."
+  },
+  {
+   "id": 3,
+   "source": "200-question held-out pass",
+   "relation": "measured_by",
+   "target": "LLM-as-judge",
+   "verdict": "supported",
+   "reason": "Quote says the pass is scored by an LLM-as-judge."
+  },
+  {
+   "id": 4,
+   "source": "canary cadence",
+   "relation": "contrasts_with",
+   "target": "agent-level average",
+   "verdict": "co_mention",
+   "reason": "Contrast is between tool-level sentinel and agent-level average, not canary cadence."
+  },
+  {
+   "id": 5,
+   "source": "Building trust in AI agents",
+   "relation": "uses",
+   "target": "Amazon Bedrock AgentCore",
+   "verdict": "supported",
+   "reason": "Title describes the framework as built with Amazon Bedrock AgentCore."
+  }
+ ]
+}

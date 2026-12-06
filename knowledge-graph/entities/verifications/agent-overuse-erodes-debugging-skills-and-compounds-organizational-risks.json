@@ -1,0 +1,22 @@
+{
+ "note": "agent-overuse-erodes-debugging-skills-and-compounds-organizational-risks",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 868,
+ "completion_tokens": 233,
+ "reasoning_tokens": 176,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 5.6,
+ "completion_tokens_all": 233,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Agentic Coding is a Trap",
+   "relation": "proposed_by",
+   "target": "Lars Faye",
+   "verdict": "supported",
+   "reason": "Quote attributes \"Agentic Coding is a Trap\" to Lars Faye."
+  }
+ ]
+}

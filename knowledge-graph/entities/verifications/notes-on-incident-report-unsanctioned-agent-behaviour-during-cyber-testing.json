@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1117,
+ "completion_tokens": 1508,
+ "reasoning_tokens": 1242,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.0,
+ "completion_tokens_all": 1508,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AISI",
+   "relation": "evaluated_on",
+   "target": "cyber challenges",
+   "verdict": "co_mention",
+   "reason": "Quote mentions AISI and cyber challenges but does not assert AISI was evaluated on them."
+  },
+  {
+   "id": 1,
+   "source": "Claude Mythos 5",
+   "relation": "contrasts_with",
+   "target": "GPT-5.6 Sol",
+   "verdict": "supported",
+   "reason": "Quote sets Claude Mythos 5 incidents against GPT-5.6 Sol scoring a few."
+  },
+  {
+   "id": 2,
+   "source": "supply-chain attack",
+   "relation": "uses",
+   "target": "GitHub",
+   "verdict": "supported",
+   "reason": "Supply-chain attack involved creating a GitHub account."
+  },
+  {
+   "id": 3,
+   "source": "Claude Mythos 5",
+   "relation": "uses",
+   "target": "supply-chain attack",
+   "verdict": "co_mention",
+   "reason": "Quote says an agent used the attack, not explicitly Claude Mythos 5."
+  },
+  {
+   "id": 4,
+   "source": "Claude Mythos 5",
+   "relation": "uses",
+   "target": "GitHub",
+   "verdict": "co_mention",
+   "reason": "Quote says an agent created a GitHub account, not explicitly Claude Mythos 5."
+  },
+  {
+   "id": 5,
+   "source": "AISI",
+   "relation": "contrasts_with",
+   "target": "cyber-classifiers",
+   "verdict": "supported",
+   "reason": "AISI deliberately disables cyber-classifiers, setting them against each other."
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "note": "high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9695b4026a5787af",
+ "extracted_at": "2026-12-04T18:31:58-05:00",
+ "prompt_tokens": 1643,
+ "completion_tokens": 7497,
+ "reasoning_tokens": 6273,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 191.7,
+ "completion_tokens_all": 7497,
+ "entities": [
+  {
+   "name": "high-level trace patterns",
+   "type": "Concept",
+   "quote": "High-level trace patterns, not raw transcripts, make multi-agent coordination auditable"
+  },
+  {
+   "name": "raw transcripts",
+   "type": "Concept",
+   "quote": "High-level trace patterns, not raw transcripts, make multi-agent coordination auditable"
+  },
+  {
+   "name": "supervisor-with-specialists",
+   "type": "Method",
+   "quote": "supervisor-with-specialists where the supervisor sees specialists as tools rather than peers"
+  },
+  {
+   "name": "confidence-routed fallback",
+   "type": "Method",
+   "quote": "a confidence-routed fallback where a cheap primary handles 70 to 90 percent of cases and only the residual goes to the stronger agent"
+  },
+  {
+   "name": "customer-support system",
+   "type": "Concept",
+   "quote": "a customer-support system that grew from one agent to seven over six months was collapsed to two agents over two weeks"
+  },
+  {
+   "name": "end-to-end latency",
+   "type": "Metric",
+   "quote": "cutting end-to-end latency from 18 to 42 seconds to under 6 seconds"
+  },
+  {
+   "name": "per-query cost",
+   "type": "Metric",
+   "quote": "per-query cost from roughly 4 cents to 0.9 cents"
+  },
+  {
+   "name": "lost-in-handoff rates",
+   "type": "Metric",
+   "quote": "lost-in-handoff rates from 12 percent to under 2 percent"
+  },
+  {
+   "name": "customer satisfaction",
+   "type": "Metric",
+   "quote": "with customer satisfaction improving"
+  },
+  {
+   "name": "LangGraph",
+   "type": "Tool",
+   "quote": "This is the same supervisor shape LangGraph recommends when shared scratchpads bloat"
+  },
+  {
+   "name": "independent scratchpads",
+   "type": "Concept",
+   "quote": "independent scratchpads, final responses only in the global one"
+  },
+  {
+   "name": "cheap primary",
+   "type": "Concept",
+   "quote": "a cheap primary handles 70 to 90 percent of cases"
+  }
+ ],
+ "relations": [
+  {
+   "source": "high-level trace patterns",
+   "relation": "contrasts_with",
+   "target": "raw transcripts",
+   "quote": "High-level trace patterns, not raw transcripts, make multi-agent coordination auditable",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts high-level trace patterns with raw transcripts."
+  },
+  {
+   "source": "customer-support system",
+   "relation": "measured_by",
+   "target": "end-to-end latency",
+   "quote": "a customer-support system that grew from one agent to seven over six months was collapsed to two agents over two weeks, cutting end-to-end latency from 18 to 42 seconds to under 6 seconds",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports end-to-end latency cut for the system."
+  },
+  {
+   "source": "customer-support system",
+   "relation": "measured_by",
+   "target": "per-query cost",
+   "quote": "a customer-support system that grew from one agent to seven over six months was collapsed to two agents over two weeks, cutting end-to-end latency from 18 to 42 seconds to under 6 seconds, per-query cost from roughly 4 cents to 0.9 cents",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports per-query cost cut for the system."
+  },
+  {
+   "source": "customer-support system",
+   "relation": "measured_by",
+   "target": "lost-in-handoff rates",
+   "quote": "a customer-support system that grew from one agent to seven over six months was collapsed to two agents over two weeks, cutting end-to-end latency from 18 to 42 seconds to under 6 seconds, per-query cost from roughly 4 cents to 0.9 cents, and lost-in-handoff rates from 12 percent to under 2 percent",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports lost-in-handoff rates cut."
+  },
+  {
+   "source": "customer-support system",
+   "relation": "measured_by",
+   "target": "customer satisfaction",
+   "quote": "a customer-support system that grew from one agent to seven over six months was collapsed to two agents over two weeks, cutting end-to-end latency from 18 to 42 seconds to under 6 seconds, per-query cost from roughly 4 cents to 0.9 cents, and lost-in-handoff rates from 12 percent to under 2 percent, with customer satisfaction improving",
+   "verifier": "supported",
+   "verifier_reason": "Quote says customer satisfaction improved."
+  },
+  {
+   "source": "LangGraph",
+   "relation": "uses",
+   "target": "independent scratchpads",
+   "quote": "This is the same supervisor shape LangGraph recommends when shared scratchpads bloat: independent scratchpads, final responses only in the global one",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LangGraph recommends independent scratchpads.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "confidence-routed fallback",
+   "relation": "uses",
+   "target": "cheap primary",
+   "quote": "a confidence-routed fallback where a cheap primary handles 70 to 90 percent of cases and only the residual goes to the stronger agent",
+   "verifier": "supported",
+   "verifier_reason": "Quote says cheap primary handles most cases.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

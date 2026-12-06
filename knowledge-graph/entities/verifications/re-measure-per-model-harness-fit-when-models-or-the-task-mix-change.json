@@ -1,0 +1,70 @@
+{
+ "note": "re-measure-per-model-harness-fit-when-models-or-the-task-mix-change",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1152,
+ "completion_tokens": 1138,
+ "reasoning_tokens": 853,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.1,
+ "completion_tokens_all": 1138,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "OpenCode",
+   "relation": "measured_by",
+   "target": "mean score",
+   "verdict": "supported",
+   "reason": "Quote states OpenCode leads mean score at 66.3."
+  },
+  {
+   "id": 1,
+   "source": "OpenClaw",
+   "relation": "measured_by",
+   "target": "full-credit attainment",
+   "verdict": "supported",
+   "reason": "Quote states OpenClaw leads full-credit attainment at 27.1."
+  },
+  {
+   "id": 2,
+   "source": "OpenClaw",
+   "relation": "measured_by",
+   "target": "API cost",
+   "verdict": "supported",
+   "reason": "Quote states OpenClaw has lowest API cost at $0.153 per task."
+  },
+  {
+   "id": 3,
+   "source": "Nanobot",
+   "relation": "contrasts_with",
+   "target": "OpenClaw",
+   "verdict": "supported",
+   "reason": "Quote compares Nanobot and OpenClaw on cost and full-credit rate."
+  },
+  {
+   "id": 4,
+   "source": "Harness-Bench",
+   "relation": "uses",
+   "target": "paired evaluation",
+   "verdict": "supported",
+   "reason": "Quote says Harness-Bench requires running paired evaluation per model."
+  },
+  {
+   "id": 5,
+   "source": "per-model selection",
+   "relation": "improves_on",
+   "target": "single shared harness",
+   "verdict": "supported",
+   "reason": "Quote says per-model selection improves attainment over single shared harness."
+  },
+  {
+   "id": 6,
+   "source": "OpenCode",
+   "relation": "contrasts_with",
+   "target": "OpenClaw",
+   "verdict": "supported",
+   "reason": "Quote contrasts OpenCode and OpenClaw rankings with 'while'."
+  }
+ ]
+}

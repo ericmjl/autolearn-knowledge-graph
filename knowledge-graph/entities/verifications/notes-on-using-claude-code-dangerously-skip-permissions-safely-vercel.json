@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-using-claude-code-dangerously-skip-permissions-safely-vercel",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1077,
+ "completion_tokens": 1081,
+ "reasoning_tokens": 808,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.9,
+ "completion_tokens_all": 1081,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "--dangerously-skip-permissions",
+   "verdict": "supported",
+   "reason": "Quote says Claude Code is run in bypass mode via the flag."
+  },
+  {
+   "id": 1,
+   "source": "Vercel",
+   "relation": "uses",
+   "target": "Firecracker microVM",
+   "verdict": "supported",
+   "reason": "Quote says Vercel supplies a Firecracker microVM per session."
+  },
+  {
+   "id": 2,
+   "source": "Vercel",
+   "relation": "uses",
+   "target": "Herdr plugin",
+   "verdict": "supported",
+   "reason": "Quote identifies Vercel's Herdr plugin as running agents in sandboxes."
+  },
+  {
+   "id": 3,
+   "source": "Auto mode",
+   "relation": "uses",
+   "target": "classifier model",
+   "verdict": "supported",
+   "reason": "Quote says Auto mode replaced approvals with a classifier model."
+  },
+  {
+   "id": 4,
+   "source": "dontAsk",
+   "relation": "contrasts_with",
+   "target": "bypass",
+   "verdict": "supported",
+   "reason": "Quote sets dontAsk against bypass as alternatives."
+  },
+  {
+   "id": 5,
+   "source": "Herdr plugin",
+   "relation": "uses",
+   "target": "Git patch",
+   "verdict": "supported",
+   "reason": "Quote says the plugin exports changes as a Git patch."
+  },
+  {
+   "id": 6,
+   "source": "default-deny egress",
+   "relation": "depends_on",
+   "target": "sandbox firewall",
+   "verdict": "supported",
+   "reason": "Quote ties default-deny egress to the host-side sandbox firewall."
+  }
+ ]
+}

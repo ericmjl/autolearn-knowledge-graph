@@ -1,0 +1,143 @@
+{
+ "note": "notes-on-part-2-evals-as-a-deployment-gate-and-how-to-know-when-they-drift",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6c00c63e66ddb6cc",
+ "extracted_at": "2026-12-05T08:14:38-05:00",
+ "prompt_tokens": 1878,
+ "completion_tokens": 4827,
+ "reasoning_tokens": 3857,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 101.1,
+ "completion_tokens_all": 4827,
+ "entities": [
+  {
+   "name": "pre-deploy gate",
+   "type": "Concept",
+   "quote": "caught by the pre-deploy gate"
+  },
+  {
+   "name": "slow leaks",
+   "type": "Concept",
+   "quote": "slow leaks (0.995 to 0.99 to 0.985 over three releases) slip through an 0.98 floor"
+  },
+  {
+   "name": "CI",
+   "type": "Tool",
+   "quote": "a single command in CI fails the build when pass rate drops below the bar"
+  },
+  {
+   "name": "pass rate",
+   "type": "Metric",
+   "quote": "fails the build when pass rate drops below the bar"
+  },
+  {
+   "name": "significance check",
+   "type": "Method",
+   "quote": "compare every run with a significance check (meaningful delta plus about 2-sigma, two-proportion z-test for rates, SE of a difference for continuous metrics)"
+  },
+  {
+   "name": "two-proportion z-test",
+   "type": "Method",
+   "quote": "significance check (meaningful delta plus about 2-sigma, two-proportion z-test for rates"
+  },
+  {
+   "name": "known-good release",
+   "type": "Concept",
+   "quote": "Capture baselines from the last known-good release (mean, n, std per metric)"
+  },
+  {
+   "name": "drift",
+   "type": "Concept",
+   "quote": "all smell like drift"
+  },
+  {
+   "name": "shadow eval",
+   "type": "Method",
+   "quote": "A shadow eval samples real de-identified inputs"
+  },
+  {
+   "name": "deterministic hash",
+   "type": "Method",
+   "quote": "using a deterministic hash of the id rather than RNG"
+  },
+  {
+   "name": "golden set",
+   "type": "Concept",
+   "quote": "feed failures back into the golden set"
+  },
+  {
+   "name": "auto re-baselining",
+   "type": "Concept",
+   "quote": "auto re-baselining launders drift into the new normal"
+  }
+ ],
+ "relations": [
+  {
+   "source": "pre-deploy gate",
+   "relation": "contrasts_with",
+   "target": "slow leaks",
+   "quote": "A change that drops quality sharply and immediately is caught by the pre-deploy gate, while slow leaks like 0.995 to 0.99 to 0.985 over three releases each stay small enough to trip no floor.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets pre-deploy gate and slow leaks against each other with \"while\"."
+  },
+  {
+   "source": "two-proportion z-test",
+   "relation": "part_of",
+   "target": "significance check",
+   "quote": "significance check (meaningful delta plus about 2-sigma, two-proportion z-test for rates",
+   "verifier": "supported",
+   "verifier_reason": "Two-proportion z-test is listed as part of the significance check."
+  },
+  {
+   "source": "shadow eval",
+   "relation": "uses",
+   "target": "deterministic hash",
+   "quote": "A shadow eval samples real de-identified inputs (for example 5% of live decisions) using a deterministic hash of the id rather than RNG",
+   "verifier": "supported",
+   "verifier_reason": "Shadow eval samples inputs using a deterministic hash of the id.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "drift",
+    "relation": "uses",
+    "target": "significance check",
+    "quote": "compare every run with a significance check (meaningful delta plus about 2-sigma, two-proportion z-test for rates, SE of a difference for continuous metrics), and flag a drift only when the delta is meaningful AND about 2-sigma in the bad direction"
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "CI",
+   "relation": "uses",
+   "target": "pass rate",
+   "quote": "a single command in CI fails the build when pass rate drops below the bar",
+   "verifier": "supported",
+   "verifier_reason": "CI command fails build based on pass rate dropping below the bar.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "drift",
+   "relation": "uses",
+   "target": "known-good release",
+   "quote": "drift asks worse than before. Capture baselines from the last known-good release",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions drift and known-good release but does not say drift uses it."
+  }
+ ]
+}

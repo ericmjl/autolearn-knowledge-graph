@@ -1,0 +1,75 @@
+{
+ "note": "notes-on-a-survey-on-large-language-model-based-autonomous-agents-wang-et-al-2023",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3252c1bf9b041fd0",
+ "extracted_at": "2026-12-04T19:20:14-05:00",
+ "prompt_tokens": 1396,
+ "completion_tokens": 2733,
+ "reasoning_tokens": 2194,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 320.4,
+ "completion_tokens_all": 14733,
+ "entities": [
+  {
+   "name": "A Survey on Large Language Model based Autonomous Agents",
+   "type": "Paper",
+   "quote": "Notes on: A Survey on Large Language Model based Autonomous Agents (Wang et al., 2023)"
+  },
+  {
+   "name": "Wang",
+   "type": "Person",
+   "quote": "A Survey on Large Language Model based Autonomous Agents (Wang et al., 2023)"
+  },
+  {
+   "name": "LLM-based agents",
+   "type": "Concept",
+   "quote": "The survey contrasts LLM-based agents with prior work that trained agents with limited knowledge in isolated environments"
+  },
+  {
+   "name": "isolated environments",
+   "type": "Concept",
+   "quote": "trained agents with limited knowledge in isolated environments"
+  },
+  {
+   "name": "unified framework",
+   "type": "Method",
+   "quote": "The paper proposes a unified framework for constructing LLM-based autonomous agents"
+  },
+  {
+   "name": "human-level intelligence",
+   "type": "Concept",
+   "quote": "LLMs have demonstrated remarkable potential in achieving human-level intelligence through acquisition of vast amounts of web knowledge"
+  }
+ ],
+ "relations": [
+  {
+   "source": "A Survey on Large Language Model based Autonomous Agents",
+   "relation": "proposed_by",
+   "target": "Wang",
+   "quote": "A Survey on Large Language Model based Autonomous Agents (Wang et al., 2023)",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the survey to Wang et al., 2023."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 6,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "LLM-based agents",
+   "relation": "contrasts_with",
+   "target": "isolated environments",
+   "quote": "The survey contrasts LLM-based agents with prior work that trained agents with limited knowledge in isolated environments",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote contrasts LLM-based agents with prior work, not directly with isolated environments."
+  }
+ ]
+}

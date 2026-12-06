@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1582,
+ "completion_tokens": 2944,
+ "reasoning_tokens": 2502,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 69.2,
+ "completion_tokens_all": 2944,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Gemini 3.1 Pro",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "verdict": "supported",
+   "reason": "Quote places Gemini 3.1 Pro's exact match/kappa results on MT-Bench."
+  },
+  {
+   "id": 1,
+   "source": "Llama 3.3 70B",
+   "relation": "evaluated_on",
+   "target": "JudgeBench",
+   "verdict": "supported",
+   "reason": "Quote gives Llama 3.3 70B a JudgeBench rank."
+  },
+  {
+   "id": 2,
+   "source": "Qwen 3 8B",
+   "relation": "evaluated_on",
+   "target": "JudgeBench",
+   "verdict": "supported",
+   "reason": "Quote cites Qwen 3 8B's JudgeBench kappa."
+  },
+  {
+   "id": 3,
+   "source": "exact match",
+   "relation": "contrasts_with",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Quote sets exact match versus kappa."
+  },
+  {
+   "id": 4,
+   "source": "MT-Bench",
+   "relation": "contrasts_with",
+   "target": "JudgeBench",
+   "verdict": "supported",
+   "reason": "Quote contrasts JudgeBench with MT-Bench."
+  },
+  {
+   "id": 5,
+   "source": "Minimum Viable Validation Protocol",
+   "relation": "uses",
+   "target": "Cohen's kappa",
+   "verdict": "co_mention",
+   "reason": "Protocol reports Cohen's kappa; metric is not actively used."
+  },
+  {
+   "id": 6,
+   "source": "Cohen's kappa",
+   "relation": "part_of",
+   "target": "Minimum Viable Validation Protocol",
+   "verdict": "supported",
+   "reason": "Protocol step is to report Cohen's kappa."
+  },
+  {
+   "id": 7,
+   "source": "exact match",
+   "relation": "part_of",
+   "target": "Minimum Viable Validation Protocol",
+   "verdict": "supported",
+   "reason": "Protocol step is to report exact match alongside kappa."
+  },
+  {
+   "id": 8,
+   "source": "Llama 3.3 70B",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "verdict": "supported",
+   "reason": "Quote places Llama 3.3 70B in MT-Bench-to-JudgeBench comparison."
+  },
+  {
+   "id": 9,
+   "source": "exact match",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "verdict": "co_mention",
+   "reason": "Exact match is a score on MT-Bench, not evaluated on it."
+  },
+  {
+   "id": 10,
+   "source": "kappa",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "verdict": "co_mention",
+   "reason": "Kappa is a metric reported on MT-Bench, not evaluated on it."
+  }
+ ]
+}

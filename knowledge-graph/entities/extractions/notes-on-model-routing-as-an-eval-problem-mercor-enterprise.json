@@ -1,0 +1,132 @@
+{
+ "note": "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "72e48dfc0045cf72",
+ "extracted_at": "2026-12-05T06:41:45-05:00",
+ "prompt_tokens": 1766,
+ "completion_tokens": 6249,
+ "reasoning_tokens": 5362,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 130.8,
+ "completion_tokens_all": 6249,
+ "entities": [
+  {
+   "name": "Model routing",
+   "type": "Concept",
+   "quote": "Mercor argues model routing is a cost-quality optimization problem, not a leaderboard choice"
+  },
+  {
+   "name": "leaderboard choice",
+   "type": "Concept",
+   "quote": "Mercor argues model routing is a cost-quality optimization problem, not a leaderboard choice"
+  },
+  {
+   "name": "eval suite",
+   "type": "Concept",
+   "quote": "The eval suite is the hard part, not the infrastructure. Logging, tracing, and scoring harnesses are commodity; knowing what to measure is not. Verifiers need deep company context"
+  },
+  {
+   "name": "Static model selection",
+   "type": "Method",
+   "quote": "It gives three routing strategies (static model selection, query-classification routing, dynamic delegation)"
+  },
+  {
+   "name": "Query-classification routing",
+   "type": "Method",
+   "quote": "It gives three routing strategies (static model selection, query-classification routing, dynamic delegation)"
+  },
+  {
+   "name": "Dynamic delegation",
+   "type": "Method",
+   "quote": "It gives three routing strategies (static model selection, query-classification routing, dynamic delegation)"
+  },
+  {
+   "name": "routing strategies",
+   "type": "Concept",
+   "quote": "It gives three routing strategies (static model selection, query-classification routing, dynamic delegation)"
+  },
+  {
+   "name": "Verifiers",
+   "type": "Concept",
+   "quote": "Verifiers need deep company context"
+  },
+  {
+   "name": "deep company context",
+   "type": "Concept",
+   "quote": "Verifiers need deep company context"
+  },
+  {
+   "name": "Mercor",
+   "type": "Organization",
+   "quote": "Mercor argues model routing is a cost-quality optimization problem"
+  },
+  {
+   "name": "frontier model",
+   "type": "Tool",
+   "quote": "Keep a frontier model as the main agent"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Model routing",
+   "relation": "contrasts_with",
+   "target": "leaderboard choice",
+   "quote": "Mercor argues model routing is a cost-quality optimization problem, not a leaderboard choice",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets model routing against leaderboard choice (\"not a leaderboard choice\")."
+  },
+  {
+   "source": "Static model selection",
+   "relation": "part_of",
+   "target": "routing strategies",
+   "quote": "It gives three routing strategies (static model selection, query-classification routing, dynamic delegation)",
+   "verifier": "supported",
+   "verifier_reason": "Static model selection is listed as one of three routing strategies."
+  },
+  {
+   "source": "Query-classification routing",
+   "relation": "part_of",
+   "target": "routing strategies",
+   "quote": "It gives three routing strategies (static model selection, query-classification routing, dynamic delegation)",
+   "verifier": "supported",
+   "verifier_reason": "Query-classification routing is listed as one of three routing strategies."
+  },
+  {
+   "source": "Dynamic delegation",
+   "relation": "part_of",
+   "target": "routing strategies",
+   "quote": "It gives three routing strategies (static model selection, query-classification routing, dynamic delegation)",
+   "verifier": "supported",
+   "verifier_reason": "Dynamic delegation is listed as one of three routing strategies."
+  },
+  {
+   "source": "Verifiers",
+   "relation": "depends_on",
+   "target": "deep company context",
+   "quote": "Verifiers need deep company context",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly states verifiers need deep company context."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "eval suite",
+   "relation": "depends_on",
+   "target": "deep company context",
+   "quote": "The eval suite is the hard part, not the infrastructure. Logging, tracing, and scoring harnesses are commodity; knowing what to measure is not. Verifiers need deep company context",
+   "verifier": "co_mention",
+   "verifier_reason": "Eval suite and deep company context appear, but dependency is stated for verifiers, not the eval suite."
+  }
+ ]
+}

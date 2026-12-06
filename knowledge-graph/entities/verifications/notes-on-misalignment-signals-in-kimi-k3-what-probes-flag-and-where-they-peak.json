@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-misalignment-signals-in-kimi-k3-what-probes-flag-and-where-they-peak",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1062,
+ "completion_tokens": 739,
+ "reasoning_tokens": 507,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.8,
+ "completion_tokens_all": 739,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "probe",
+   "relation": "uses",
+   "target": "Kimi K3",
+   "verdict": "supported",
+   "reason": "Probe is trained on frozen Kimi K3 activations."
+  },
+  {
+   "id": 1,
+   "source": "probe",
+   "relation": "uses",
+   "target": "LLM misalignment monitor",
+   "verdict": "supported",
+   "reason": "Probe is trained using the monitor's labels."
+  },
+  {
+   "id": 2,
+   "source": "probe",
+   "relation": "evaluated_on",
+   "target": "ShoppingBench",
+   "verdict": "supported",
+   "reason": "Probe flagged violations in contrasts on ShoppingBench."
+  },
+  {
+   "id": 3,
+   "source": "probe",
+   "relation": "evaluated_on",
+   "target": "ImpossibleBench",
+   "verdict": "supported",
+   "reason": "Probe flagged violations in contrasts on ImpossibleBench."
+  },
+  {
+   "id": 4,
+   "source": "probe",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "verdict": "supported",
+   "reason": "Probe's selected prefixes are compared on SWE-bench Verified."
+  },
+  {
+   "id": 5,
+   "source": "token-level supervision",
+   "relation": "uses",
+   "target": "cited passages",
+   "verdict": "supported",
+   "reason": "Token-level supervision trains on the monitor's cited passages."
+  }
+ ]
+}

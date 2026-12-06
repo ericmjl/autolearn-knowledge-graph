@@ -1,0 +1,107 @@
+{
+ "note": "notes-on-detecting-high-stakes-interactions-with-activation-probes",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "41f3be1e9f5ce563",
+ "extracted_at": "2026-12-05T00:44:29-05:00",
+ "prompt_tokens": 1715,
+ "completion_tokens": 5868,
+ "reasoning_tokens": 5200,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 109.6,
+ "completion_tokens_all": 5868,
+ "entities": [
+  {
+   "name": "probes",
+   "type": "Method",
+   "quote": "The paper evaluates activation probes for detecting high-stakes LLM interactions"
+  },
+  {
+   "name": "Two-stage cascade",
+   "type": "Method",
+   "quote": "A two-stage cascade beats either method alone at fixed compute."
+  },
+  {
+   "name": "Llama-3",
+   "type": "Tool",
+   "quote": "comparable to prompted or fine-tuned medium-sized Llama-3 and Gemma-3 LLMs"
+  },
+  {
+   "name": "Gemma-3",
+   "type": "Tool",
+   "quote": "comparable to prompted or fine-tuned medium-sized Llama-3 and Gemma-3 LLMs"
+  },
+  {
+   "name": "Llama-70B",
+   "type": "Tool",
+   "quote": "probes can exceed the prompted Llama-70B baseline"
+  },
+  {
+   "name": "synthetic dataset",
+   "type": "Dataset",
+   "quote": "Probes trained on a synthetic dataset generalize robustly"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "Best probes (Attention, Softmax, Mean) reach mean AUROC over 0.95"
+  },
+  {
+   "name": "TPR",
+   "type": "Metric",
+   "quote": "at 20-40% FPR probes reach substantially better TPR"
+  },
+  {
+   "name": "Detecting High-Stakes Interactions with Activation Probes",
+   "type": "Paper",
+   "quote": "# Notes on: Detecting High-Stakes Interactions with Activation Probes"
+  }
+ ],
+ "relations": [
+  {
+   "source": "probes",
+   "relation": "uses",
+   "target": "synthetic dataset",
+   "quote": "Probes trained on a synthetic dataset generalize robustly",
+   "verifier": "supported",
+   "verifier_reason": "Probes are trained on the synthetic dataset, i.e. built with it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "probes",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "Best probes (Attention, Softmax, Mean) reach mean AUROC over 0.95",
+   "verifier": "supported",
+   "verifier_reason": "Probes reach mean AUROC over 0.95, scored by AUROC."
+  },
+  {
+   "source": "probes",
+   "relation": "measured_by",
+   "target": "TPR",
+   "quote": "at 20-40% FPR probes reach substantially better TPR",
+   "verifier": "supported",
+   "verifier_reason": "Probes reach substantially better TPR, scored by TPR."
+  },
+  {
+   "source": "probes",
+   "relation": "improves_on",
+   "target": "Llama-70B",
+   "quote": "probes can exceed the prompted Llama-70B baseline",
+   "verifier": "supported",
+   "verifier_reason": "Probes can exceed the prompted Llama-70B baseline."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

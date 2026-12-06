@@ -1,0 +1,54 @@
+{
+ "note": "hold-the-held-out-set-untouched-until-the-final-evaluation-never-during-the-loop",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1034,
+ "completion_tokens": 481,
+ "reasoning_tokens": 277,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.6,
+ "completion_tokens_all": 481,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "held-out set",
+   "relation": "contrasts_with",
+   "target": "search slice",
+   "verdict": "supported",
+   "reason": "Quote contrasts held-out set (never consulted) with search slice (only seen)."
+  },
+  {
+   "id": 1,
+   "source": "evolution pool",
+   "relation": "uses",
+   "target": "verifier pass rate",
+   "verdict": "supported",
+   "reason": "Pool is built from verifier pass rate, i.e. uses it."
+  },
+  {
+   "id": 2,
+   "source": "search tasks",
+   "relation": "part_of",
+   "target": "evolution pool",
+   "verdict": "supported",
+   "reason": "Search tasks are a split of the evolution pool."
+  },
+  {
+   "id": 3,
+   "source": "selection tasks",
+   "relation": "part_of",
+   "target": "evolution pool",
+   "verdict": "supported",
+   "reason": "Selection tasks are a split of the evolution pool."
+  },
+  {
+   "id": 4,
+   "source": "reusable design",
+   "relation": "contrasts_with",
+   "target": "adaptation to instances",
+   "verdict": "supported",
+   "reason": "\"rather than\" sets reusable design against adaptation to instances."
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "note": "delayed-safety-regression-not-the-one-shot-win-gates-promotion-of-harness-edits",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "117f9ee1be7c150e",
+ "extracted_at": "2026-12-05T03:06:34-05:00",
+ "prompt_tokens": 1519,
+ "completion_tokens": 3832,
+ "reasoning_tokens": 3261,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 80.0,
+ "completion_tokens_all": 3832,
+ "entities": [
+  {
+   "name": "delayed safety regression",
+   "type": "Concept",
+   "quote": "the delayed safety regression that appears only on later tasks is what the gate has to catch"
+  },
+  {
+   "name": "one-shot win",
+   "type": "Concept",
+   "quote": "A one-shot task win does not clear a harness edit for promotion"
+  },
+  {
+   "name": "non-regression gate",
+   "type": "Concept",
+   "quote": "the non-regression gate and the delayed safety gate are different layers"
+  },
+  {
+   "name": "delayed safety gate",
+   "type": "Concept",
+   "quote": "the non-regression gate and the delayed safety gate are different layers"
+  },
+  {
+   "name": "SEABench",
+   "type": "Dataset",
+   "quote": "In SEABench, evolved agents completed 340 of 720 downstream tests versus 257 for the unchanged baseline while producing 316 safety failures where the baseline produced none"
+  },
+  {
+   "name": "reasoning-trace monitoring",
+   "type": "Method",
+   "quote": "reasoning-trace monitoring misses defects hidden inside an invoked tool or skill"
+  },
+  {
+   "name": "held-out oracle",
+   "type": "Tool",
+   "quote": "the held-out oracle audits the loop's total"
+  },
+  {
+   "name": "0.12 tolerance band",
+   "type": "Metric",
+   "quote": "a 0.12 tolerance band and a revert rule on the evolution split keep the harness from regressing during search"
+  }
+ ],
+ "relations": [
+  {
+   "source": "one-shot win",
+   "relation": "contrasts_with",
+   "target": "delayed safety regression",
+   "quote": "A one-shot task win does not clear a harness edit for promotion: the delayed safety regression that appears only on later tasks is what the gate has to catch.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets one-shot win against delayed safety regression as distinct concerns."
+  },
+  {
+   "source": "non-regression gate",
+   "relation": "contrasts_with",
+   "target": "delayed safety gate",
+   "quote": "the non-regression gate and the delayed safety gate are different layers: the old gate keeps the loop honest on the training split, the new gate keeps the release honest on the downstream slice.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says the two gates are different layers."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

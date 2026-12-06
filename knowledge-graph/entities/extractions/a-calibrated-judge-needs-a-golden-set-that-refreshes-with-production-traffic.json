@@ -1,0 +1,114 @@
+{
+ "note": "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "df772dd8452386d9",
+ "extracted_at": "2026-12-04T18:22:07-05:00",
+ "seconds": 873.1,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 15363,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "staleness",
+   "type": "Concept",
+   "quote": "staleness arrives as traffic, system, knowledge, policy, label, saturation, and contamination drift"
+  },
+  {
+   "name": "versioned refresh cycle",
+   "type": "Method",
+   "quote": "the fix is a versioned refresh cycle that freezes a production sampling window"
+  },
+  {
+   "name": "calibration gate",
+   "type": "Concept",
+   "quote": "the calibration gate itself is discriminability screening, self-preference screening, and human-label agreement above roughly 0.80"
+  },
+  {
+   "name": "golden set",
+   "type": "Dataset",
+   "quote": "A judge calibrated once on last year's golden set is not calibrated"
+  },
+  {
+   "name": "saturation",
+   "type": "Concept",
+   "quote": "Saturation is the quiet failure mode the two notes share"
+  },
+  {
+   "name": "drift dashboard",
+   "type": "Tool",
+   "quote": "the drift dashboard, including share of new incidents matched, human-versus-judge agreement over time, and production failure rate"
+  },
+  {
+   "name": "human-label agreement",
+   "type": "Metric",
+   "quote": "human-label agreement above roughly 0.80"
+  },
+  {
+   "name": "human-versus-judge agreement",
+   "type": "Metric",
+   "quote": "human-versus-judge agreement over time"
+  },
+  {
+   "name": "production failure rate",
+   "type": "Metric",
+   "quote": "production failure rate for candidates with similar offline scores"
+  },
+  {
+   "name": "pass rate",
+   "type": "Metric",
+   "quote": "must ride alongside the pass rate"
+  },
+  {
+   "name": "LLM golden dataset",
+   "type": "Concept",
+   "quote": "Why Did Your LLM Golden Dataset Go Stale? A Maintenance and Sampling Workflow"
+  }
+ ],
+ "relations": [
+  {
+   "source": "calibration gate",
+   "relation": "measured_by",
+   "target": "human-label agreement",
+   "quote": "the calibration gate itself is discriminability screening, self-preference screening, and human-label agreement above roughly 0.80",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines the calibration gate as including human-label agreement above ~0.80."
+  },
+  {
+   "source": "drift dashboard",
+   "relation": "measured_by",
+   "target": "human-versus-judge agreement",
+   "quote": "the drift dashboard, including share of new incidents matched, human-versus-judge agreement over time, and production failure rate",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists human-versus-judge agreement over time as part of the drift dashboard."
+  },
+  {
+   "source": "drift dashboard",
+   "relation": "measured_by",
+   "target": "production failure rate",
+   "quote": "the drift dashboard, including share of new incidents matched, human-versus-judge agreement over time, and production failure rate",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists production failure rate as part of the drift dashboard."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "golden set",
+   "relation": "depends_on",
+   "target": "versioned refresh cycle",
+   "quote": "A judge calibrated once on last year's golden set is not calibrated; it is calibrated to a stale picture of the product. According to the new source note, staleness arrives as traffic, system, knowledge, policy, label, saturation, and contamination drift, and the fix is a versioned refresh cycle",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions both but only says refresh cycle fixes staleness, not golden-set dependency."
+  }
+ ]
+}

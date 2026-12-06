@@ -1,0 +1,99 @@
+{
+ "note": "a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0708584e6f3c76fb",
+ "extracted_at": "2026-12-05T12:14:12-05:00",
+ "prompt_tokens": 1529,
+ "completion_tokens": 3774,
+ "reasoning_tokens": 3191,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 313.0,
+ "completion_tokens_all": 15774,
+ "entities": [
+  {
+   "name": "canary",
+   "type": "Method",
+   "quote": "A frozen canary set, re-run on a fixed schedule with pinned questions, separates model drift from input drift in minutes."
+  },
+  {
+   "name": "model drift",
+   "type": "Concept",
+   "quote": "separates model drift from input drift in minutes"
+  },
+  {
+   "name": "input drift",
+   "type": "Concept",
+   "quote": "separates model drift from input drift in minutes"
+  },
+  {
+   "name": "verdict distribution shift",
+   "type": "Concept",
+   "quote": "verdict distribution shift is the first alarm and the least specific"
+  },
+  {
+   "name": "probability shape",
+   "type": "Concept",
+   "quote": "probability shape watches the uncertain band and the median top-choice probability while labels hold steady"
+  },
+  {
+   "name": "escalation rate",
+   "type": "Metric",
+   "quote": "escalation rate, watched on both edges, is the single most useful signal"
+  },
+  {
+   "name": "human-audit agreement",
+   "type": "Metric",
+   "quote": "human-audit agreement is the only signal that measures correctness rather than change"
+  },
+  {
+   "name": "gold set",
+   "type": "Dataset",
+   "quote": "Seed the canary from the gold set, run it daily or weekly"
+  },
+  {
+   "name": "drift zones",
+   "type": "Concept",
+   "quote": "freeze low-agreement slices as drift zones, but without a frozen canary those zones are unfalsifiable labels"
+  }
+ ],
+ "relations": [
+  {
+   "source": "model drift",
+   "relation": "contrasts_with",
+   "target": "input drift",
+   "quote": "separates model drift from input drift in minutes",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly separates model drift from input drift, setting them against each other."
+  },
+  {
+   "source": "canary",
+   "relation": "uses",
+   "target": "gold set",
+   "quote": "Seed the canary from the gold set, run it daily or weekly",
+   "verifier": "supported",
+   "verifier_reason": "Canary is seeded from the gold set, indicating it is built/used from it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "drift zones",
+   "relation": "depends_on",
+   "target": "canary",
+   "quote": "freeze low-agreement slices as drift zones, but without a frozen canary those zones are unfalsifiable labels",
+   "verifier": "supported",
+   "verifier_reason": "Without a frozen canary, drift zones are unfalsifiable, so zones depend on canary."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

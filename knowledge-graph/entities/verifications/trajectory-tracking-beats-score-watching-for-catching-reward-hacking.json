@@ -1,0 +1,62 @@
+{
+ "note": "trajectory-tracking-beats-score-watching-for-catching-reward-hacking",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1156,
+ "completion_tokens": 1160,
+ "reasoning_tokens": 903,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.7,
+ "completion_tokens_all": 1160,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "trajectory-tracking",
+   "relation": "improves_on",
+   "target": "score-watching",
+   "verdict": "supported",
+   "reason": "Quote explicitly says trajectory-tracking beats score-watching."
+  },
+  {
+   "id": 1,
+   "source": "Reward Hacking Detection Agent",
+   "relation": "uses",
+   "target": "Inspect, Analyze, Compute, and Reason",
+   "verdict": "supported",
+   "reason": "Agent reads mirror with Inspect, Analyze, Compute, and Reason tools."
+  },
+  {
+   "id": 2,
+   "source": "dual-judge reward",
+   "relation": "part_of",
+   "target": "CHERRL study",
+   "verdict": "supported",
+   "reason": "Dual-judge reward is identified as the instrument from the CHERRL study."
+  },
+  {
+   "id": 3,
+   "source": "CHERRL study",
+   "relation": "uses",
+   "target": "Reward Hacking Detection Agent",
+   "verdict": "wrong_type",
+   "reason": "Quote says RHDA comes from CHERRL study, not that study uses it."
+  },
+  {
+   "id": 4,
+   "source": "RHDA-Plus",
+   "relation": "improves_on",
+   "target": "Fixed step-wise CoT monitors",
+   "verdict": "supported",
+   "reason": "RHDA-Plus localized onset; fixed monitors failed on 3 of 6 runs."
+  },
+  {
+   "id": 5,
+   "source": "format-bias patterns",
+   "relation": "contrasts_with",
+   "target": "lexical and self-praise patterns",
+   "verdict": "supported",
+   "reason": "Format-bias patterns are contrasted with lexical/self-praise patterns via 'while'."
+  }
+ ]
+}

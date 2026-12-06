@@ -1,0 +1,54 @@
+{
+ "note": "evolved-harnesses-transfer-to-compact-agents-when-the-state-they-encode-is-frozen-not",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1118,
+ "completion_tokens": 903,
+ "reasoning_tokens": 691,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.9,
+ "completion_tokens_all": 903,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "TinyAstral",
+   "relation": "uses",
+   "target": "master-guided loop",
+   "verdict": "supported",
+   "reason": "Quote says TinyAstral evolves logic through a master-guided loop."
+  },
+  {
+   "id": 1,
+   "source": "TinyAstral",
+   "relation": "uses",
+   "target": "pre-registered paired statistical tests",
+   "verdict": "supported",
+   "reason": "Quote says the loop is run with pre-registered paired statistical tests."
+  },
+  {
+   "id": 2,
+   "source": "TinyAstral",
+   "relation": "evaluated_on",
+   "target": "RoboTwin",
+   "verdict": "supported",
+   "reason": "Quote reports strict success on RoboTwin, indicating evaluation there."
+  },
+  {
+   "id": 3,
+   "source": "TinyAstral",
+   "relation": "measured_by",
+   "target": "strict success",
+   "verdict": "supported",
+   "reason": "Quote reports strict success as the metric used on RoboTwin."
+  },
+  {
+   "id": 4,
+   "source": "4B student",
+   "relation": "depends_on",
+   "target": "frozen harness",
+   "verdict": "wrong_type",
+   "reason": "Quote says the student runs the frozen harness, i.e. uses it, not explicitly depends on it."
+  }
+ ]
+}

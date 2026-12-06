@@ -1,0 +1,119 @@
+{
+ "note": "ai-helps-juniors-on-familiar-work-slows-experienced-engineers",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3a90b8dd266ab58c",
+ "extracted_at": "2026-12-04T11:12:10-05:00",
+ "prompt_tokens": 1480,
+ "completion_tokens": 6331,
+ "reasoning_tokens": 5309,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 125.0,
+ "completion_tokens_all": 6331,
+ "entities": [
+  {
+   "name": "setting-dependence",
+   "type": "Concept",
+   "quote": "The mechanism is setting-dependence: AI helps when the task sits outside the developer's expertise and when implicit requirements are low, but against high quality standards and implicit requirements like documentation, test coverage, and linting, the tool erodes time instead of saving it."
+  },
+  {
+   "name": "skill-atrophy research",
+   "type": "Concept",
+   "quote": "The skill-atrophy research and the METR trial attack the same question from opposite ends."
+  },
+  {
+   "name": "METR trial",
+   "type": "Paper",
+   "quote": "The METR trial shows the mirror image on the other side of expertise: experienced engineers gain nothing and lose 19%."
+  },
+  {
+   "name": "Anthropic RCT",
+   "type": "Paper",
+   "quote": "The Anthropic RCT (52 junior Python developers learning a new Trio library) shows that delegation removes the error-encounter loop, scoring 50% vs 67% on quizzes with the largest gaps on debugging questions."
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "The Anthropic RCT (52 junior Python developers learning a new Trio library) shows that delegation removes the error-encounter loop, scoring 50% vs 67% on quizzes with the largest gaps on debugging questions."
+  },
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "In the METR randomized trial, 16 experienced open-source developers averaging 22k+ stars and 1M+ lines of code took 19% longer with AI allowed, despite expecting 24% speedup and still believing 20% speedup afterward."
+  },
+  {
+   "name": "Trio",
+   "type": "Tool",
+   "quote": "learning a new Trio library"
+  },
+  {
+   "name": "comprehension-first patterns",
+   "type": "Method",
+   "quote": "route juniors to comprehension-first patterns"
+  },
+  {
+   "name": "perception gaps",
+   "type": "Concept",
+   "quote": "Both studies also expose perception gaps that hide the truth."
+  },
+  {
+   "name": "error-encounter loop",
+   "type": "Concept",
+   "quote": "delegation removes the error-encounter loop"
+  }
+ ],
+ "relations": [
+  {
+   "source": "skill-atrophy research",
+   "relation": "contrasts_with",
+   "target": "METR trial",
+   "quote": "The skill-atrophy research and the METR trial attack the same question from opposite ends.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the two attack the same question from opposite ends."
+  },
+  {
+   "source": "Anthropic RCT",
+   "relation": "contrasts_with",
+   "target": "METR trial",
+   "quote": "The Anthropic RCT (52 junior Python developers learning a new Trio library) shows that delegation removes the error-encounter loop, scoring 50% vs 67% on quizzes with the largest gaps on debugging questions. The METR trial shows the mirror image on the other side of expertise: experienced engineers gain nothing and lose 19%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets the two trials against each other as mirror images."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Anthropic RCT",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "The Anthropic RCT (52 junior Python developers learning a new Trio library) shows that delegation removes the error-encounter loop, scoring 50% vs 67% on quizzes with the largest gaps on debugging questions.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote names Anthropic RCT but does not say Anthropic introduced it."
+  },
+  {
+   "source": "METR trial",
+   "relation": "proposed_by",
+   "target": "METR",
+   "quote": "The METR trial shows the mirror image on the other side of expertise: experienced engineers gain nothing and lose 19%.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote names METR trial but does not say METR introduced it."
+  },
+  {
+   "source": "Anthropic RCT",
+   "relation": "uses",
+   "target": "Trio",
+   "quote": "The Anthropic RCT (52 junior Python developers learning a new Trio library) shows that delegation removes the error-encounter loop, scoring 50% vs 67% on quizzes with the largest gaps on debugging questions.",
+   "verifier": "co_mention",
+   "verifier_reason": "Trio is the library developers learn, not clearly used by the RCT itself."
+  }
+ ]
+}

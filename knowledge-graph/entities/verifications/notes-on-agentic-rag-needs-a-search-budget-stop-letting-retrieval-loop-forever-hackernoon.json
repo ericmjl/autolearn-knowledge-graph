@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever-hackernoon",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1225,
+ "completion_tokens": 924,
+ "reasoning_tokens": 613,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.8,
+ "completion_tokens_all": 924,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Agentic RAG",
+   "relation": "depends_on",
+   "target": "Search budget",
+   "verdict": "supported",
+   "reason": "Quote says Agentic RAG needs a search budget."
+  },
+  {
+   "id": 1,
+   "source": "Agentic RAG",
+   "relation": "uses",
+   "target": "adaptive search policy",
+   "verdict": "supported",
+   "reason": "Quote says agentic RAG turns retrieval into an adaptive search policy."
+  },
+  {
+   "id": 2,
+   "source": "runtime",
+   "relation": "contrasts_with",
+   "target": "model",
+   "verdict": "supported",
+   "reason": "Quote contrasts runtime with model as owners of budget/access/termination."
+  },
+  {
+   "id": 3,
+   "source": "child branches",
+   "relation": "depends_on",
+   "target": "parent budget",
+   "verdict": "supported",
+   "reason": "Child branches inherit a slice of the parent budget."
+  },
+  {
+   "id": 4,
+   "source": "sufficiency",
+   "relation": "depends_on",
+   "target": "evidence ledger",
+   "verdict": "supported",
+   "reason": "Sufficiency requires claims tracked in an evidence ledger with evidence thresholds."
+  },
+  {
+   "id": 5,
+   "source": "metadata/lexical search",
+   "relation": "contrasts_with",
+   "target": "vector RAG",
+   "verdict": "supported",
+   "reason": "Different query types route to metadata/lexical vs vector RAG as alternatives."
+  },
+  {
+   "id": 6,
+   "source": "vector RAG",
+   "relation": "contrasts_with",
+   "target": "direct API/tool",
+   "verdict": "supported",
+   "reason": "Different query types route to vector RAG vs direct API/tool as alternatives."
+  },
+  {
+   "id": 7,
+   "source": "bounded loop",
+   "relation": "depends_on",
+   "target": "budget",
+   "verdict": "supported",
+   "reason": "Bounded loop runs while budget remains."
+  }
+ ]
+}

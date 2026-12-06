@@ -1,0 +1,128 @@
+{
+ "note": "notes-on-confidence-thresholds-for-model-escalation-routing",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "12b45507bb663173",
+ "extracted_at": "2026-12-04T23:50:32-05:00",
+ "prompt_tokens": 1888,
+ "completion_tokens": 4506,
+ "reasoning_tokens": 3643,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 95.7,
+ "completion_tokens_all": 4506,
+ "entities": [
+  {
+   "name": "confidence-based escalation",
+   "type": "Concept",
+   "quote": "OpenRouter's guide on confidence-based escalation for model routing"
+  },
+  {
+   "name": "OpenRouter",
+   "type": "Organization",
+   "quote": "OpenRouter's guide on confidence-based escalation for model routing"
+  },
+  {
+   "name": "self-reported confidence",
+   "type": "Concept",
+   "quote": "Self-reported confidence is usable as a ranking, not a calibrated probability."
+  },
+  {
+   "name": "calibrated probability",
+   "type": "Concept",
+   "quote": "Self-reported confidence is usable as a ranking, not a calibrated probability."
+  },
+  {
+   "name": "structured outputs",
+   "type": "Method",
+   "quote": "Force the confidence score with structured outputs, not free text."
+  },
+  {
+   "name": "free text",
+   "type": "Method",
+   "quote": "Force the confidence score with structured outputs, not free text."
+  },
+  {
+   "name": "error rate",
+   "type": "Metric",
+   "quote": "The threshold comes from the error rate per score band on your own traffic."
+  },
+  {
+   "name": "escalation rate",
+   "type": "Metric",
+   "quote": "Log the score distribution, escalation rate, and error rate on non-escalated answers, and re-tune on every change."
+  },
+  {
+   "name": "routing code",
+   "type": "Concept",
+   "quote": "a cheap model answers each request and reports a numeric self-confidence score, and the routing code sends requests below a threshold to a stronger model."
+  },
+  {
+   "name": "self-confidence score",
+   "type": "Concept",
+   "quote": "a cheap model answers each request and reports a numeric self-confidence score, and the routing code sends requests below a threshold to a stronger model."
+  },
+  {
+   "name": "stronger model",
+   "type": "Concept",
+   "quote": "a cheap model answers each request and reports a numeric self-confidence score, and the routing code sends requests below a threshold to a stronger model."
+  }
+ ],
+ "relations": [
+  {
+   "source": "self-reported confidence",
+   "relation": "contrasts_with",
+   "target": "calibrated probability",
+   "quote": "Self-reported confidence is usable as a ranking, not a calibrated probability.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts self-reported confidence with calibrated probability."
+  },
+  {
+   "source": "structured outputs",
+   "relation": "contrasts_with",
+   "target": "free text",
+   "quote": "Force the confidence score with structured outputs, not free text.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts structured outputs with free text."
+  },
+  {
+   "source": "routing code",
+   "relation": "uses",
+   "target": "self-confidence score",
+   "quote": "a cheap model answers each request and reports a numeric self-confidence score, and the routing code sends requests below a threshold to a stronger model.",
+   "verifier": "supported",
+   "verifier_reason": "Routing code acts on the numeric self-confidence score threshold.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "routing code",
+   "relation": "uses",
+   "target": "stronger model",
+   "quote": "a cheap model answers each request and reports a numeric self-confidence score, and the routing code sends requests below a threshold to a stronger model.",
+   "verifier": "supported",
+   "verifier_reason": "Routing code sends requests to a stronger model.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "confidence-based escalation",
+   "relation": "proposed_by",
+   "target": "OpenRouter",
+   "quote": "OpenRouter's guide on confidence-based escalation for model routing",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only names OpenRouter's guide on the topic; no introduction asserted."
+  }
+ ]
+}

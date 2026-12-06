@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1074,
+ "completion_tokens": 658,
+ "reasoning_tokens": 458,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.9,
+ "completion_tokens_all": 658,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AutoCompact",
+   "relation": "uses",
+   "target": "compact()",
+   "verdict": "supported",
+   "reason": "Quote says AutoCompact lets the model call compact()."
+  },
+  {
+   "id": 1,
+   "source": "SFT",
+   "relation": "uses",
+   "target": "GPT-5.5-Codex",
+   "verdict": "supported",
+   "reason": "Quote states SFT uses GPT-5.5-Codex as judge."
+  },
+  {
+   "id": 2,
+   "source": "SFT",
+   "relation": "uses",
+   "target": "SWE-rebench",
+   "verdict": "supported",
+   "reason": "Quote states SFT uses examples from SWE-rebench tasks."
+  },
+  {
+   "id": 3,
+   "source": "AutoCompact-SFT",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "verdict": "supported",
+   "reason": "Quote places AutoCompact-SFT on SWE-bench Verified."
+  },
+  {
+   "id": 4,
+   "source": "AutoCompact-SFT",
+   "relation": "improves_on",
+   "target": "full-history baseline",
+   "verdict": "supported",
+   "reason": "Quote says it solves more tasks than the baseline."
+  }
+ ]
+}

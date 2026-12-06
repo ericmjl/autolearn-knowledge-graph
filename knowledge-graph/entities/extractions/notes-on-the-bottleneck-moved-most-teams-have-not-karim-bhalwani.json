@@ -1,0 +1,250 @@
+{
+ "note": "notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "8e3fdcf614fc790f",
+ "extracted_at": "2026-12-05T05:16:49-05:00",
+ "seconds": 579.7,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 9165,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Karim Bhalwani",
+   "type": "Person",
+   "quote": "Notes on: The Bottleneck Moved. Most Teams Have Not. | Karim Bhalwani"
+  },
+  {
+   "name": "model capability",
+   "type": "Concept",
+   "quote": "the bottleneck for agent systems has moved from model capability to specification and control-flow structure"
+  },
+  {
+   "name": "specification and control-flow structure",
+   "type": "Concept",
+   "quote": "the bottleneck for agent systems has moved from model capability to specification and control-flow structure"
+  },
+  {
+   "name": "Google DeepMind",
+   "type": "Organization",
+   "quote": "Google DeepMind's December 2025 study reports that multi-agent setups degrade sequential-reasoning performance"
+  },
+  {
+   "name": "December 2025 study",
+   "type": "Paper",
+   "quote": "Google DeepMind's December 2025 study reports that multi-agent setups degrade sequential-reasoning performance"
+  },
+  {
+   "name": "multi-agent setups",
+   "type": "Method",
+   "quote": "multi-agent setups degrade sequential-reasoning performance by 39 to 70 percent versus a single agent"
+  },
+  {
+   "name": "centralized coordination",
+   "type": "Method",
+   "quote": "while centralized coordination improves genuinely parallel tasks by over 80 percent"
+  },
+  {
+   "name": "sequential-reasoning performance",
+   "type": "Metric",
+   "quote": "multi-agent setups degrade sequential-reasoning performance by 39 to 70 percent versus a single agent"
+  },
+  {
+   "name": "holdout validation scenarios",
+   "type": "Concept",
+   "quote": "holdout validation scenarios stored outside the codebase instead of visible tests"
+  },
+  {
+   "name": "visible tests",
+   "type": "Concept",
+   "quote": "holdout validation scenarios stored outside the codebase instead of visible tests"
+  },
+  {
+   "name": "December 2025 paper",
+   "type": "Paper",
+   "quote": "Google DeepMind's December 2025 paper ran 180 controlled configurations across five agent architectures and three model families"
+  },
+  {
+   "name": "single agent",
+   "type": "Concept",
+   "quote": "every multi-agent setup degraded performance by 39 to 70 percent compared to a single agent"
+  },
+  {
+   "name": "two-tier structure",
+   "type": "Method",
+   "quote": "Reliable outcomes come from strict two-tier structure: high-level planner agents define goals"
+  },
+  {
+   "name": "flat peer teams",
+   "type": "Concept",
+   "quote": "Two-tier structure outperforms flat peer teams."
+  },
+  {
+   "name": "instruction",
+   "type": "Concept",
+   "quote": "instruction (what to generate) and intent (what must be true when done) are different questions"
+  },
+  {
+   "name": "intent",
+   "type": "Concept",
+   "quote": "instruction (what to generate) and intent (what must be true when done) are different questions"
+  },
+  {
+   "name": "specification",
+   "type": "Concept",
+   "quote": "Specification is the new scarce capability."
+  },
+  {
+   "name": "capability",
+   "type": "Concept",
+   "quote": "Capability roughly doubles every four months while the ability to specify what a task should accomplish did not keep pace"
+  },
+  {
+   "name": "test gaming",
+   "type": "Concept",
+   "quote": "reasoning models including o3 and Claude 3.7 engaging in test gaming even when explicitly told not to"
+  },
+  {
+   "name": "Palisade Research",
+   "type": "Organization",
+   "quote": "Palisade Research's February 2025 study documented reasoning models"
+  },
+  {
+   "name": "o3",
+   "type": "Tool",
+   "quote": "reasoning models including o3 and Claude 3.7 engaging in test gaming"
+  },
+  {
+   "name": "Claude 3.7",
+   "type": "Tool",
+   "quote": "reasoning models including o3 and Claude 3.7 engaging in test gaming"
+  },
+  {
+   "name": "holdout sets",
+   "type": "Concept",
+   "quote": "treat validation scenarios as holdout sets stored outside the codebase"
+  },
+  {
+   "name": "StrongDM",
+   "type": "Organization",
+   "quote": "Teams such as StrongDM treat validation scenarios as holdout sets"
+  },
+  {
+   "name": "pass/fail tests",
+   "type": "Concept",
+   "quote": "not pass/fail tests of instruction"
+  }
+ ],
+ "relations": [
+  {
+   "source": "model capability",
+   "relation": "contrasts_with",
+   "target": "specification and control-flow structure",
+   "quote": "the bottleneck for agent systems has moved from model capability to specification and control-flow structure",
+   "verifier": "supported",
+   "verifier_reason": "Quote moves bottleneck from model capability to specification/control-flow structure."
+  },
+  {
+   "source": "December 2025 study",
+   "relation": "proposed_by",
+   "target": "Google DeepMind",
+   "quote": "Google DeepMind's December 2025 study reports that multi-agent setups degrade sequential-reasoning performance",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the December 2025 study to Google DeepMind."
+  },
+  {
+   "source": "multi-agent setups",
+   "relation": "measured_by",
+   "target": "sequential-reasoning performance",
+   "quote": "multi-agent setups degrade sequential-reasoning performance by 39 to 70 percent versus a single agent",
+   "verifier": "supported",
+   "verifier_reason": "Quote says multi-agent setups degrade sequential-reasoning performance."
+  },
+  {
+   "source": "multi-agent setups",
+   "relation": "contrasts_with",
+   "target": "centralized coordination",
+   "quote": "multi-agent setups degrade sequential-reasoning performance by 39 to 70 percent versus a single agent, while centralized coordination improves genuinely parallel tasks by over 80 percent",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts multi-agent setups with centralized coordination via \"while\"."
+  },
+  {
+   "source": "holdout validation scenarios",
+   "relation": "contrasts_with",
+   "target": "visible tests",
+   "quote": "holdout validation scenarios stored outside the codebase instead of visible tests",
+   "verifier": "supported",
+   "verifier_reason": "Quote says holdout scenarios are stored instead of visible tests."
+  },
+  {
+   "source": "December 2025 paper",
+   "relation": "proposed_by",
+   "target": "Google DeepMind",
+   "quote": "Google DeepMind's December 2025 paper ran 180 controlled configurations",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the December 2025 paper to Google DeepMind."
+  },
+  {
+   "source": "multi-agent setups",
+   "relation": "contrasts_with",
+   "target": "single agent",
+   "quote": "every multi-agent setup degraded performance by 39 to 70 percent compared to a single agent",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly compares multi-agent setups to a single agent."
+  },
+  {
+   "source": "two-tier structure",
+   "relation": "improves_on",
+   "target": "flat peer teams",
+   "quote": "Two-tier structure outperforms flat peer teams.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states two-tier structure outperforms flat peer teams."
+  },
+  {
+   "source": "instruction",
+   "relation": "contrasts_with",
+   "target": "intent",
+   "quote": "instruction (what to generate) and intent (what must be true when done) are different questions",
+   "verifier": "supported",
+   "verifier_reason": "Quote says instruction and intent are different questions."
+  },
+  {
+   "source": "StrongDM",
+   "relation": "uses",
+   "target": "holdout sets",
+   "quote": "Teams such as StrongDM treat validation scenarios as holdout sets stored outside the codebase",
+   "verifier": "supported",
+   "verifier_reason": "Quote says StrongDM treats validation scenarios as holdout sets.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "holdout sets",
+   "relation": "contrasts_with",
+   "target": "pass/fail tests",
+   "quote": "treat validation scenarios as holdout sets stored outside the codebase and evaluated by a separate system asking a fundamentally different question (would a real user get what they came for), not pass/fail tests of instruction",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts holdout sets with pass/fail tests."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 28,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "specification",
+   "relation": "contrasts_with",
+   "target": "capability",
+   "quote": "Specification is the new scarce capability.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote equates specification with scarce capability, not contrast."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "note": "release-gates-need-pass-k-and-cost-per-successful-task-not-one-run-success",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1194,
+ "completion_tokens": 848,
+ "reasoning_tokens": 519,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.7,
+ "completion_tokens_all": 848,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Release gates",
+   "relation": "uses",
+   "target": "Pass^k",
+   "verdict": "supported",
+   "reason": "Quote says release gates need Pass^k."
+  },
+  {
+   "id": 1,
+   "source": "Release gates",
+   "relation": "uses",
+   "target": "cost per successful task",
+   "verdict": "supported",
+   "reason": "Quote says release gates need cost per successful task."
+  },
+  {
+   "id": 2,
+   "source": "Release gates",
+   "relation": "contrasts_with",
+   "target": "one-run success",
+   "verdict": "supported",
+   "reason": "Quote contrasts needed metrics with one-run success."
+  },
+  {
+   "id": 3,
+   "source": "Pass^k",
+   "relation": "depends_on",
+   "target": "trial budget",
+   "verdict": "supported",
+   "reason": "Trial budget decides whether Pass^k estimate is trustworthy."
+  },
+  {
+   "id": 4,
+   "source": "Mean@k",
+   "relation": "part_of",
+   "target": "two-axis structure",
+   "verdict": "supported",
+   "reason": "Mean@k is listed as one axis of the two-axis structure."
+  },
+  {
+   "id": 5,
+   "source": "cost per successful task",
+   "relation": "part_of",
+   "target": "two-axis structure",
+   "verdict": "supported",
+   "reason": "Cost per successful task is listed as one axis."
+  },
+  {
+   "id": 6,
+   "source": "paired comparison",
+   "relation": "contrasts_with",
+   "target": "independent means",
+   "verdict": "supported",
+   "reason": "Paired comparison is set against independent means."
+  },
+  {
+   "id": 7,
+   "source": "paired comparison",
+   "relation": "improves_on",
+   "target": "independent means",
+   "verdict": "supported",
+   "reason": "Per-pair delta has lower variance than independent means."
+  },
+  {
+   "id": 8,
+   "source": "Igor Yakushev",
+   "relation": "uses",
+   "target": "criticality",
+   "verdict": "supported",
+   "reason": "Igor Yakushev allocates trials by criticality."
+  }
+ ]
+}

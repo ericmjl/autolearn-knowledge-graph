@@ -1,0 +1,22 @@
+{
+ "note": "notes-on-self-generated-prompt-injections-in-compaction-summaries",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 851,
+ "completion_tokens": 212,
+ "reasoning_tokens": 158,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 5.5,
+ "completion_tokens_all": 212,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Self-generated prompt injections",
+   "relation": "part_of",
+   "target": "compaction summaries",
+   "verdict": "co_mention",
+   "reason": "Quote only names both in a title; no explicit part_of assertion."
+  }
+ ]
+}

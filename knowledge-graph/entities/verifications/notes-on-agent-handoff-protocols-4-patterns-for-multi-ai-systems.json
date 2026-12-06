@@ -1,0 +1,198 @@
+{
+ "note": "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems",
+ "verifier_version": "v2",
+ "candidates": 23,
+ "prompt_tokens": 2089,
+ "completion_tokens": 2576,
+ "reasoning_tokens": 1644,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 35.2,
+ "completion_tokens_all": 2576,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Agent Handoff Protocols",
+   "relation": "part_of",
+   "target": "multi-agent deployments",
+   "verdict": "supported",
+   "reason": "Quote explicitly calls handoff protocols the under-engineered part of multi-agent deployments."
+  },
+  {
+   "id": 1,
+   "source": "OpenAI Agents SDK",
+   "relation": "uses",
+   "target": "handoff patterns",
+   "verdict": "supported",
+   "reason": "Quote lists OpenAI Agents SDK as a framework-specific implementation of the four handoff patterns."
+  },
+  {
+   "id": 2,
+   "source": "LangGraph",
+   "relation": "uses",
+   "target": "handoff patterns",
+   "verdict": "supported",
+   "reason": "Quote lists LangGraph among framework-specific implementations of handoff patterns."
+  },
+  {
+   "id": 3,
+   "source": "CrewAI",
+   "relation": "uses",
+   "target": "handoff patterns",
+   "verdict": "supported",
+   "reason": "Quote lists CrewAI among framework-specific implementations of handoff patterns."
+  },
+  {
+   "id": 4,
+   "source": "Google A2A",
+   "relation": "uses",
+   "target": "handoff patterns",
+   "verdict": "supported",
+   "reason": "Quote lists Google A2A among framework-specific implementations of handoff patterns."
+  },
+  {
+   "id": 5,
+   "source": "explicit typed state schemas",
+   "relation": "part_of",
+   "target": "five-step design protocol",
+   "verdict": "supported",
+   "reason": "Quote enumerates explicit typed state schemas as a step of the five-step design protocol."
+  },
+  {
+   "id": 6,
+   "source": "schema validation",
+   "relation": "part_of",
+   "target": "five-step design protocol",
+   "verdict": "supported",
+   "reason": "Quote enumerates schema validation as a step of the five-step design protocol."
+  },
+  {
+   "id": 7,
+   "source": "bounded retry",
+   "relation": "part_of",
+   "target": "five-step design protocol",
+   "verdict": "supported",
+   "reason": "Quote enumerates bounded retry with hard timeouts as a step of the protocol."
+  },
+  {
+   "id": 8,
+   "source": "structured logging",
+   "relation": "part_of",
+   "target": "five-step design protocol",
+   "verdict": "supported",
+   "reason": "Quote enumerates structured logging of every transition as a step of the protocol."
+  },
+  {
+   "id": 9,
+   "source": "LangGraph",
+   "relation": "improves_on",
+   "target": "Naive context passing",
+   "verdict": "supported",
+   "reason": "Quote states LangGraph reduces context loss failures ~70% versus naive context passing."
+  },
+  {
+   "id": 10,
+   "source": "OpenAI Agents SDK",
+   "relation": "uses",
+   "target": "input_filter",
+   "verdict": "supported",
+   "reason": "Quote says OpenAI Agents SDK supports handoff() with an input_filter."
+  },
+  {
+   "id": 11,
+   "source": "Redis",
+   "relation": "part_of",
+   "target": "Hierarchical state storage",
+   "verdict": "supported",
+   "reason": "Quote lists Redis as an example of hierarchical state storage."
+  },
+  {
+   "id": 12,
+   "source": "PostgreSQL",
+   "relation": "part_of",
+   "target": "Hierarchical state storage",
+   "verdict": "supported",
+   "reason": "Quote lists PostgreSQL as an example of hierarchical state storage."
+  },
+  {
+   "id": 13,
+   "source": "Context truncation",
+   "relation": "depends_on",
+   "target": "Token budgeting",
+   "verdict": "supported",
+   "reason": "Quote says context truncation needs token budgeting."
+  },
+  {
+   "id": 14,
+   "source": "Parallel delegation",
+   "relation": "contrasts_with",
+   "target": "Sequential handoffs",
+   "verdict": "supported",
+   "reason": "Quote contrasts sequential handoffs with parallel delegation's 40% more comprehensive outputs."
+  },
+  {
+   "id": 15,
+   "source": "Sequential handoffs",
+   "relation": "contrasts_with",
+   "target": "Event-driven handoffs",
+   "verdict": "supported",
+   "reason": "Quote sets sequential handoffs (dominant) against event-driven handoffs (limited)."
+  },
+  {
+   "id": 16,
+   "source": "Silent state serialization failure",
+   "relation": "depends_on",
+   "target": "Python pickle",
+   "verdict": "co_mention",
+   "reason": "Quote ties serialization failure to frameworks using Python pickle, but does not assert depends_on."
+  },
+  {
+   "id": 17,
+   "source": "CrewAI",
+   "relation": "uses",
+   "target": "Python pickle",
+   "verdict": "supported",
+   "reason": "Quote states CrewAI relied on Python pickle for complex nested objects."
+  },
+  {
+   "id": 18,
+   "source": "CrewAI",
+   "relation": "contrasts_with",
+   "target": "LangGraph",
+   "verdict": "supported",
+   "reason": "Quote sets CrewAI and LangGraph against each other via handoff incompatibility."
+  },
+  {
+   "id": 19,
+   "source": "structured logging",
+   "relation": "uses",
+   "target": "Distributed tracing",
+   "verdict": "co_mention",
+   "reason": "Quote layers distributed tracing alongside structured logging; does not say logging uses it."
+  },
+  {
+   "id": 20,
+   "source": "Distributed tracing",
+   "relation": "uses",
+   "target": "Datadog",
+   "verdict": "supported",
+   "reason": "Quote lists Datadog as an example of distributed tracing."
+  },
+  {
+   "id": 21,
+   "source": "A2A",
+   "relation": "proposed_by",
+   "target": "Google",
+   "verdict": "supported",
+   "reason": "Quote calls A2A Google's protocol."
+  },
+  {
+   "id": 22,
+   "source": "A2A",
+   "relation": "uses",
+   "target": "JSON-RPC 2.0",
+   "verdict": "supported",
+   "reason": "Quote describes A2A protocol as JSON-RPC 2.0 over HTTPS."
+  }
+ ]
+}

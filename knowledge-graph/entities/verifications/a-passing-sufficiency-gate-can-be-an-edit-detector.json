@@ -1,0 +1,46 @@
+{
+ "note": "a-passing-sufficiency-gate-can-be-an-edit-detector",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1072,
+ "completion_tokens": 695,
+ "reasoning_tokens": 523,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.2,
+ "completion_tokens_all": 695,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "ChainCheck",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "verdict": "supported",
+   "reason": "Quote places ChainCheck's crossed control on 2,214 HotpotQA pairs."
+  },
+  {
+   "id": 1,
+   "source": "ChainCheck",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "co_mention",
+   "reason": "AUC is reported for an artifact-only scorer, not for ChainCheck."
+  },
+  {
+   "id": 2,
+   "source": "ChainCheck",
+   "relation": "measured_by",
+   "target": "CS4",
+   "verdict": "co_mention",
+   "reason": "CS4 is a statistic scored by systems, not explicitly ChainCheck."
+  },
+  {
+   "id": 3,
+   "source": "ChainCheck",
+   "relation": "uses",
+   "target": "artifact-only baseline",
+   "verdict": "supported",
+   "reason": "ChainCheck audits scores against artifact-only baselines."
+  }
+ ]
+}

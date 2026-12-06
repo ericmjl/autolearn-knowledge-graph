@@ -1,0 +1,54 @@
+{
+ "note": "agents-underestimate-their-own-token-cost-before-execution",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1110,
+ "completion_tokens": 1291,
+ "reasoning_tokens": 1042,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.1,
+ "completion_tokens_all": 1291,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GPT-5",
+   "relation": "contrasts_with",
+   "target": "Kimi-K2",
+   "verdict": "supported",
+   "reason": "Quote sets GPT-5/GPT-5.2 against Kimi-K2/Claude Sonnet-4.5."
+  },
+  {
+   "id": 1,
+   "source": "GPT-5",
+   "relation": "contrasts_with",
+   "target": "Claude Sonnet-4.5",
+   "verdict": "supported",
+   "reason": "Quote contrasts GPT-5/GPT-5.2 with Kimi-K2 and Claude Sonnet-4.5."
+  },
+  {
+   "id": 2,
+   "source": "pre-execution estimates",
+   "relation": "contrasts_with",
+   "target": "runtime budget caps",
+   "verdict": "co_mention",
+   "reason": "Both appear, but quote contrasts estimates with precise invoice/self-reports, not caps."
+  },
+  {
+   "id": 3,
+   "source": "token cost",
+   "relation": "part_of",
+   "target": "agentic workflows",
+   "verdict": "co_mention",
+   "reason": "Token cost is a factor in the latency-and-cost trade, not a component of workflows."
+  },
+  {
+   "id": 4,
+   "source": "Kendall tau_b",
+   "relation": "uses",
+   "target": "token cost",
+   "verdict": "co_mention",
+   "reason": "Kendall tau_b measures correlation with token cost; it does not use it."
+  }
+ ]
+}

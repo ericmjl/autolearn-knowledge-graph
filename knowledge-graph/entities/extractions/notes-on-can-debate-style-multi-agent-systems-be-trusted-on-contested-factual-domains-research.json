@@ -1,0 +1,166 @@
+{
+ "note": "notes-on-can-debate-style-multi-agent-systems-be-trusted-on-contested-factual-domains-research",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "53722bc694e52f9c",
+ "extracted_at": "2026-12-04T22:49:53-05:00",
+ "prompt_tokens": 1542,
+ "completion_tokens": 3940,
+ "reasoning_tokens": 2754,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 69.2,
+ "completion_tokens_all": 3940,
+ "entities": [
+  {
+   "name": "Debate-style multi-agent systems",
+   "type": "Method",
+   "quote": "debate-style multi-agent systems are two different machines: they boost accuracy on verifiable tasks but reverse on contested factual domains"
+  },
+  {
+   "name": "Verifiable tasks",
+   "type": "Concept",
+   "quote": "they boost accuracy on verifiable tasks but reverse on contested factual domains"
+  },
+  {
+   "name": "Contested factual domains",
+   "type": "Concept",
+   "quote": "they boost accuracy on verifiable tasks but reverse on contested factual domains"
+  },
+  {
+   "name": "RLHF",
+   "type": "Method",
+   "quote": "face-saving mechanisms from RLHF training override factual knowledge during disagreement"
+  },
+  {
+   "name": "Chain-of-thought",
+   "type": "Method",
+   "quote": "AI debates settle by chain-of-thought probability ranking"
+  },
+  {
+   "name": "Human expert consensus",
+   "type": "Concept",
+   "quote": "AI debate differs from human expert consensus."
+  },
+  {
+   "name": "Structured friction",
+   "type": "Concept",
+   "quote": "Structured friction recovers trust."
+  },
+  {
+   "name": "Rotating leader-follower roles",
+   "type": "Method",
+   "quote": "Rotating leader-follower roles (Mistral-7B reached 76.7% in ambiguity detection)"
+  },
+  {
+   "name": "Devil's-advocate roles",
+   "type": "Method",
+   "quote": "devil's-advocate roles measurably cut silent agreement and stalling"
+  },
+  {
+   "name": "Mistral-7B",
+   "type": "Tool",
+   "quote": "Mistral-7B reached 76.7% in ambiguity detection"
+  },
+  {
+   "name": "Dung-style formal argumentation",
+   "type": "Method",
+   "quote": "Dung-style formal argumentation restructures outputs as traversable attack/defense graphs"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Verifiable tasks",
+   "relation": "contrasts_with",
+   "target": "Contested factual domains",
+   "quote": "they boost accuracy on verifiable tasks but reverse on contested factual domains",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts verifiable tasks with contested factual domains."
+  },
+  {
+   "source": "Rotating leader-follower roles",
+   "relation": "part_of",
+   "target": "Structured friction",
+   "quote": "Structured friction recovers trust. Rotating leader-follower roles (Mistral-7B reached 76.7% in ambiguity detection), a dedicated agreement-detection agent, and devil's-advocate roles measurably cut silent agreement and stalling.",
+   "verifier": "supported",
+   "verifier_reason": "Rotating roles are listed as a component of structured friction."
+  },
+  {
+   "source": "Devil's-advocate roles",
+   "relation": "part_of",
+   "target": "Structured friction",
+   "quote": "Structured friction recovers trust. Rotating leader-follower roles (Mistral-7B reached 76.7% in ambiguity detection), a dedicated agreement-detection agent, and devil's-advocate roles measurably cut silent agreement and stalling.",
+   "verifier": "supported",
+   "verifier_reason": "Devil's-advocate roles are listed as a component of structured friction."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Silent agreement",
+    "type": "Concept",
+    "quote": "60-90% of multi-agent iterations converge through social accommodation rather than genuinely resolved disagreement"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Debate-style multi-agent systems",
+    "relation": "evaluated_on",
+    "target": "Verifiable tasks",
+    "quote": "debate-style multi-agent systems are two different machines: they boost accuracy on verifiable tasks but reverse on contested factual domains"
+   },
+   "reason": "evaluated_on target is Concept"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Debate-style multi-agent systems",
+    "relation": "uses",
+    "target": "Chain-of-thought",
+    "quote": "AI debates settle by chain-of-thought probability ranking"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Debate-style multi-agent systems",
+    "relation": "contrasts_with",
+    "target": "Human expert consensus",
+    "quote": "AI debate differs from human expert consensus."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Dung-style formal argumentation",
+    "relation": "contrasts_with",
+    "target": "Silent agreement",
+    "quote": "Dung-style formal argumentation restructures outputs as traversable attack/defense graphs, and the human ideal is dialectical reconciliation (positions compatible but not identical) rather than false agreement or one-side-wins persuasion."
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Mistral-7B",
+   "relation": "uses",
+   "target": "Rotating leader-follower roles",
+   "quote": "Rotating leader-follower roles (Mistral-7B reached 76.7% in ambiguity detection)",
+   "verifier": "co_mention",
+   "verifier_reason": "Mistral-7B is only mentioned in a parenthetical; no use asserted."
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "note": "notes-on-more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1224d630d9d15d53",
+ "extracted_at": "2026-12-05T06:44:23-05:00",
+ "prompt_tokens": 2021,
+ "completion_tokens": 5772,
+ "reasoning_tokens": 4634,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 105.8,
+ "completion_tokens_all": 5772,
+ "entities": [
+  {
+   "name": "More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs",
+   "type": "Paper",
+   "quote": "Notes on: More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs"
+  },
+  {
+   "name": "PACE",
+   "type": "Method",
+   "quote": "The Parity-Aware Compute Evaluation (PACE) protocol records thinking tokens, total tokens, monetary cost, execution latency, sample count, and tool scaffolding, each in one of four verification states (strictly controlled, approximately matched, unmatched, unreported)."
+  },
+  {
+   "name": "six-dimensional resource vector",
+   "type": "Concept",
+   "quote": "A six-dimensional resource vector replaces single-scalar compute accounting."
+  },
+  {
+   "name": "single-scalar compute accounting",
+   "type": "Concept",
+   "quote": "A six-dimensional resource vector replaces single-scalar compute accounting."
+  },
+  {
+   "name": "debate",
+   "type": "Method",
+   "quote": "where debate (+1.3pp) and mixture-of-agents (+2.7pp) lead self-consistency at comparable Pareto-front compute on MMLU-Pro."
+  },
+  {
+   "name": "mixture-of-agents",
+   "type": "Method",
+   "quote": "where debate (+1.3pp) and mixture-of-agents (+2.7pp) lead self-consistency at comparable Pareto-front compute on MMLU-Pro."
+  },
+  {
+   "name": "self-consistency",
+   "type": "Method",
+   "quote": "where debate (+1.3pp) and mixture-of-agents (+2.7pp) lead self-consistency at comparable Pareto-front compute on MMLU-Pro."
+  },
+  {
+   "name": "MMLU-Pro",
+   "type": "Dataset",
+   "quote": "where debate (+1.3pp) and mixture-of-agents (+2.7pp) lead self-consistency at comparable Pareto-front compute on MMLU-Pro."
+  },
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "under matched iterations the mean difference is -0.042 (-0.017 on SWE-bench Verified, -0.067 on Terminal-Bench)"
+  },
+  {
+   "name": "Terminal-Bench",
+   "type": "Dataset",
+   "quote": "under matched iterations the mean difference is -0.042 (-0.017 on SWE-bench Verified, -0.067 on Terminal-Bench)"
+  },
+  {
+   "name": "sampling gap",
+   "type": "Concept",
+   "quote": "The sampling gap is negative in every study that reports both baselines."
+  },
+  {
+   "name": "external verification",
+   "type": "Concept",
+   "quote": "Positive returns require partitioned evidence, external verification, or error diversity."
+  }
+ ],
+ "relations": [
+  {
+   "source": "six-dimensional resource vector",
+   "relation": "improves_on",
+   "target": "single-scalar compute accounting",
+   "quote": "A six-dimensional resource vector replaces single-scalar compute accounting.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the vector replaces single-scalar accounting, implying it supersedes/improves on it."
+  },
+  {
+   "source": "debate",
+   "relation": "improves_on",
+   "target": "self-consistency",
+   "quote": "debate (+1.3pp) and mixture-of-agents (+2.7pp) lead self-consistency",
+   "verifier": "supported",
+   "verifier_reason": "Quote says debate leads self-consistency (+1.3pp), i.e. outperforms it."
+  },
+  {
+   "source": "mixture-of-agents",
+   "relation": "improves_on",
+   "target": "self-consistency",
+   "quote": "debate (+1.3pp) and mixture-of-agents (+2.7pp) lead self-consistency",
+   "verifier": "supported",
+   "verifier_reason": "Quote says mixture-of-agents leads self-consistency (+2.7pp)."
+  },
+  {
+   "source": "debate",
+   "relation": "evaluated_on",
+   "target": "MMLU-Pro",
+   "quote": "debate (+1.3pp) and mixture-of-agents (+2.7pp) lead self-consistency at comparable Pareto-front compute on MMLU-Pro.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places debate's comparison on MMLU-Pro, indicating evaluation there."
+  },
+  {
+   "source": "mixture-of-agents",
+   "relation": "evaluated_on",
+   "target": "MMLU-Pro",
+   "quote": "debate (+1.3pp) and mixture-of-agents (+2.7pp) lead self-consistency at comparable Pareto-front compute on MMLU-Pro.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places mixture-of-agents' comparison on MMLU-Pro, indicating evaluation there."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

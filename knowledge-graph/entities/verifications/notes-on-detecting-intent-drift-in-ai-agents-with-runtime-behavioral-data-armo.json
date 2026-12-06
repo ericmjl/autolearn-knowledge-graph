@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-detecting-intent-drift-in-ai-agents-with-runtime-behavioral-data-armo",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 997,
+ "completion_tokens": 603,
+ "reasoning_tokens": 450,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.3,
+ "completion_tokens_all": 603,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "ARMO",
+   "relation": "uses",
+   "target": "eBPF",
+   "verdict": "supported",
+   "reason": "ARMO combines eBPF kernel-layer observation."
+  },
+  {
+   "id": 1,
+   "source": "ARMO",
+   "relation": "uses",
+   "target": "Application Profile DNA",
+   "verdict": "supported",
+   "reason": "ARMO combines deployment-level baselines (Application Profile DNA)."
+  },
+  {
+   "id": 2,
+   "source": "Intent drift",
+   "relation": "contrasts_with",
+   "target": "Behavioral anomaly",
+   "verdict": "supported",
+   "reason": "Quote contrasts behavioral anomaly with intent drift."
+  },
+  {
+   "id": 3,
+   "source": "Application Profile DNA",
+   "relation": "uses",
+   "target": "Kubernetes",
+   "verdict": "supported",
+   "reason": "Application Profile DNA attaches profiles to Kubernetes resources."
+  }
+ ]
+}

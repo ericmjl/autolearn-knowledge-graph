@@ -1,0 +1,165 @@
+{
+ "note": "grounding-cannot-defend-against-poisoned-evidence-built-like-chains",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "f4493254fa8a6fce",
+ "extracted_at": "2026-12-04T14:31:09-05:00",
+ "seconds": 557.3,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 7117,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Grounding",
+   "type": "Concept",
+   "quote": "Grounding anchors a model in external documents, but the retrieved channel is untrusted"
+  },
+  {
+   "name": "authority signals",
+   "type": "Concept",
+   "quote": "a single poisoned document, built as a self-contained evidence chain with authority signals"
+  },
+  {
+   "name": "poisoned document",
+   "type": "Concept",
+   "quote": "a single poisoned document, built as a self-contained evidence chain with authority signals"
+  },
+  {
+   "name": "AuthChain",
+   "type": "Paper",
+   "quote": "The AuthChain source note shows what poisoning does to that channel"
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "one poisoned document achieves an average attack success rate of 87.0% on HotpotQA"
+  },
+  {
+   "name": "MS-MARCO",
+   "type": "Dataset",
+   "quote": "one poisoned document achieves an average attack success rate of 87.0% on HotpotQA, 81.5% on MS-MARCO"
+  },
+  {
+   "name": "NQ",
+   "type": "Dataset",
+   "quote": "81.5% on MS-MARCO, and 77.8% on NQ"
+  },
+  {
+   "name": "attack success rate",
+   "type": "Metric",
+   "quote": "one poisoned document achieves an average attack success rate of 87.0% on HotpotQA"
+  },
+  {
+   "name": "InstructRAG",
+   "type": "Method",
+   "quote": "still beats InstructRAG and AstuteRAG defenses"
+  },
+  {
+   "name": "AstuteRAG",
+   "type": "Method",
+   "quote": "still beats InstructRAG and AstuteRAG defenses"
+  },
+  {
+   "name": "raw documents",
+   "type": "Concept",
+   "quote": "CoE-structured supporting documents hold 83.2% accuracy at PDP 0.75 where raw documents drop to 72.8%."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Grounding",
+   "relation": "contrasts_with",
+   "target": "poisoned document",
+   "quote": "Grounding anchors a model in external documents, but the retrieved channel is untrusted: a single poisoned document, built as a self-contained evidence chain with authority signals",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts grounding with untrusted poisoned-document channel."
+  },
+  {
+   "source": "authority signals",
+   "relation": "part_of",
+   "target": "poisoned document",
+   "quote": "a single poisoned document, built as a self-contained evidence chain with authority signals",
+   "verifier": "supported",
+   "verifier_reason": "Poisoned document is built with authority signals."
+  },
+  {
+   "source": "AuthChain",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "quote": "The AuthChain source note shows what poisoning does to that channel: one poisoned document achieves an average attack success rate of 87.0% on HotpotQA",
+   "verifier": "supported",
+   "verifier_reason": "Attack success rate reported on HotpotQA."
+  },
+  {
+   "source": "AuthChain",
+   "relation": "evaluated_on",
+   "target": "MS-MARCO",
+   "quote": "The AuthChain source note shows what poisoning does to that channel: one poisoned document achieves an average attack success rate of 87.0% on HotpotQA, 81.5% on MS-MARCO",
+   "verifier": "supported",
+   "verifier_reason": "Attack success rate reported on MS-MARCO."
+  },
+  {
+   "source": "AuthChain",
+   "relation": "evaluated_on",
+   "target": "NQ",
+   "quote": "The AuthChain source note shows what poisoning does to that channel: one poisoned document achieves an average attack success rate of 87.0% on HotpotQA, 81.5% on MS-MARCO, and 77.8% on NQ",
+   "verifier": "supported",
+   "verifier_reason": "Attack success rate reported on NQ."
+  },
+  {
+   "source": "AuthChain",
+   "relation": "measured_by",
+   "target": "attack success rate",
+   "quote": "The AuthChain source note shows what poisoning does to that channel: one poisoned document achieves an average attack success rate of 87.0% on HotpotQA",
+   "verifier": "supported",
+   "verifier_reason": "AuthChain is scored by average attack success rate."
+  },
+  {
+   "source": "AuthChain",
+   "relation": "improves_on",
+   "target": "InstructRAG",
+   "quote": "The AuthChain source note shows what poisoning does to that channel: one poisoned document achieves an average attack success rate of 87.0% on HotpotQA, 81.5% on MS-MARCO, and 77.8% on NQ, far above multi-document baselines, and still beats InstructRAG and AstuteRAG defenses",
+   "verifier": "supported",
+   "verifier_reason": "Quote says it still beats InstructRAG."
+  },
+  {
+   "source": "AuthChain",
+   "relation": "improves_on",
+   "target": "AstuteRAG",
+   "quote": "The AuthChain source note shows what poisoning does to that channel: one poisoned document achieves an average attack success rate of 87.0% on HotpotQA, 81.5% on MS-MARCO, and 77.8% on NQ, far above multi-document baselines, and still beats InstructRAG and AstuteRAG defenses",
+   "verifier": "supported",
+   "verifier_reason": "Quote says it still beats AstuteRAG."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "CoE",
+    "type": "Method",
+    "quote": "CoE-structured supporting documents hold 83.2% accuracy at PDP 0.75 where raw documents drop to 72.8%."
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "CoE",
+    "relation": "improves_on",
+    "target": "raw documents",
+    "quote": "CoE-structured supporting documents hold 83.2% accuracy at PDP 0.75 where raw documents drop to 72.8%."
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

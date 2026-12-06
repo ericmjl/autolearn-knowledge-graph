@@ -1,0 +1,136 @@
+{
+ "note": "notes-on-from-delegation-to-coordination-learning-efficient-multi-agent-deep-research",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fdc91f159f4e8eb3",
+ "extracted_at": "2026-12-05T02:14:33-05:00",
+ "prompt_tokens": 1741,
+ "completion_tokens": 3143,
+ "reasoning_tokens": 2201,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 70.4,
+ "completion_tokens_all": 3143,
+ "entities": [
+  {
+   "name": "From Delegation to Coordination: Learning Efficient Multi-Agent Deep Research",
+   "type": "Paper",
+   "quote": "Notes on: From Delegation to Coordination: Learning Efficient Multi-Agent Deep Research"
+  },
+  {
+   "name": "LEAD-RL",
+   "type": "Method",
+   "quote": "LEAD-RL fixes this with a training-time contribution rubric"
+  },
+  {
+   "name": "training-time contribution rubric",
+   "type": "Method",
+   "quote": "LEAD-RL fixes this with a training-time contribution rubric that grades each subagent report helpful, neutral, or harmful"
+  },
+  {
+   "name": "shared-team-credit joint training",
+   "type": "Method",
+   "quote": "LEAD-RL beats shared-team-credit joint training on BrowseComp."
+  },
+  {
+   "name": "SFT",
+   "type": "Method",
+   "quote": "Main-only and shared-credit RL both regress below SFT."
+  },
+  {
+   "name": "BrowseComp",
+   "type": "Dataset",
+   "quote": "LEAD-RL beats shared-team-credit joint training on BrowseComp."
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "LEAD-RL reaches 73.49% accuracy versus 71.00% for joint RL with shared team credit"
+  },
+  {
+   "name": "critical-path cost",
+   "type": "Metric",
+   "quote": "while reducing critical-path cost from 323.30 to 244.22 steps per question"
+  },
+  {
+   "name": "credit assignment",
+   "type": "Concept",
+   "quote": "The hard part is credit assignment: a shared team advantage broadcast to every agent rewards misleading subagent reports and penalizes useful ones."
+  },
+  {
+   "name": "delegation as active context management",
+   "type": "Concept",
+   "quote": "Delegation is active context management."
+  },
+  {
+   "name": "local and global verification",
+   "type": "Concept",
+   "quote": "Local and global verification guard the delegation boundary."
+  }
+ ],
+ "relations": [
+  {
+   "source": "LEAD-RL",
+   "relation": "uses",
+   "target": "training-time contribution rubric",
+   "quote": "LEAD-RL fixes this with a training-time contribution rubric that grades each subagent report helpful, neutral, or harmful",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LEAD-RL fixes this with a training-time contribution rubric.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LEAD-RL",
+   "relation": "evaluated_on",
+   "target": "BrowseComp",
+   "quote": "LEAD-RL beats shared-team-credit joint training on BrowseComp.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LEAD-RL beats joint training on BrowseComp, indicating evaluation there."
+  },
+  {
+   "source": "LEAD-RL",
+   "relation": "improves_on",
+   "target": "shared-team-credit joint training",
+   "quote": "LEAD-RL beats shared-team-credit joint training on BrowseComp.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LEAD-RL beats shared-team-credit joint training."
+  },
+  {
+   "source": "LEAD-RL",
+   "relation": "improves_on",
+   "target": "SFT",
+   "quote": "while LEAD-RL improves accuracy while reducing critical-path cost 39.5% relative to SFT.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LEAD-RL improves accuracy relative to SFT."
+  },
+  {
+   "source": "LEAD-RL",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "LEAD-RL reaches 73.49% accuracy versus 71.00% for joint RL with shared team credit",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports LEAD-RL reaching 73.49% accuracy."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "LEAD-RL",
+    "relation": "measured_by",
+    "target": "critical-path cost",
+    "quote": "while reducing critical-path cost from 323.30 to 244.22 steps per question"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

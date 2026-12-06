@@ -1,0 +1,98 @@
+{
+ "note": "encrypted-reasoning-traces-replay-as-trusted-state-across-sessions",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b51a9d7602d2159d",
+ "extracted_at": "2026-12-04T13:11:53-05:00",
+ "prompt_tokens": 1446,
+ "completion_tokens": 4785,
+ "reasoning_tokens": 4101,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 111.5,
+ "completion_tokens_all": 4785,
+ "entities": [
+  {
+   "name": "encrypted reasoning traces",
+   "type": "Concept",
+   "quote": "Encrypted reasoning traces replay as trusted state across sessions and models"
+  },
+  {
+   "name": "hidden chain-of-thought",
+   "type": "Concept",
+   "quote": "a frontier model's hidden chain-of-thought can be fed into a weaker sibling"
+  },
+  {
+   "name": "Claude Haiku 4.5",
+   "type": "Tool",
+   "quote": "Claude Haiku 4.5 was the easiest target"
+  },
+  {
+   "name": "4.6 models",
+   "type": "Tool",
+   "quote": "worked where 4.6 models no longer accepted the prefix"
+  },
+  {
+   "name": "prompt-injection",
+   "type": "Method",
+   "quote": "The paper also shows a prompt-injection variant: trick a model into thinking about exfiltrating data as part of its trace"
+  },
+  {
+   "name": "thinking-copy tags",
+   "type": "Method",
+   "quote": "a prompt asking the model to transcribe the reasoning verbatim inside thinking-copy tags"
+  },
+  {
+   "name": "encrypted track",
+   "type": "Concept",
+   "quote": "then replay that encrypted track into another model"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Claude Haiku 4.5",
+   "relation": "contrasts_with",
+   "target": "4.6 models",
+   "quote": "Claude Haiku 4.5 was the easiest target: a prompt asking the model to transcribe the reasoning verbatim inside thinking-copy tags, plus an assistant turn prefix of <thinking-copy>, worked where 4.6 models no longer accepted the prefix.",
+   "verifier": "supported",
+   "verifier_reason": "Haiku 4.5 worked where 4.6 models no longer accepted the prefix."
+  },
+  {
+   "source": "Claude Haiku 4.5",
+   "relation": "uses",
+   "target": "thinking-copy tags",
+   "quote": "Claude Haiku 4.5 was the easiest target: a prompt asking the model to transcribe the reasoning verbatim inside thinking-copy tags",
+   "verifier": "supported",
+   "verifier_reason": "Prompt asks Haiku 4.5 to transcribe reasoning inside thinking-copy tags.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "prompt-injection",
+   "relation": "depends_on",
+   "target": "encrypted track",
+   "quote": "The paper also shows a prompt-injection variant: trick a model into thinking about exfiltrating data as part of its trace, then replay that encrypted track into another model.",
+   "verifier": "supported",
+   "verifier_reason": "Prompt-injection variant replays the encrypted track into another model."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "hidden chain-of-thought",
+   "relation": "part_of",
+   "target": "encrypted reasoning traces",
+   "quote": "Encrypted reasoning traces replay as trusted state across sessions and models: a frontier model's hidden chain-of-thought can be fed into a weaker sibling",
+   "verifier": "co_mention",
+   "verifier_reason": "Both mentioned, but quote does not assert hidden CoT is part of encrypted traces."
+  }
+ ]
+}

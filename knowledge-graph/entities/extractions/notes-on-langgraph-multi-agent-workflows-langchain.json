@@ -1,0 +1,175 @@
+{
+ "note": "notes-on-langgraph-multi-agent-workflows-langchain",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "aa5e60e3353f62e3",
+ "extracted_at": "2026-12-05T05:44:29-05:00",
+ "prompt_tokens": 1585,
+ "completion_tokens": 3472,
+ "reasoning_tokens": 2442,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 62.2,
+ "completion_tokens_all": 3472,
+ "entities": [
+  {
+   "name": "multi-agent workflows",
+   "type": "Concept",
+   "quote": "The source introduces multi-agent workflows in LangGraph"
+  },
+  {
+   "name": "LangGraph",
+   "type": "Tool",
+   "quote": "LangGraph uses an explicit graph/transition-probability model"
+  },
+  {
+   "name": "LangChain",
+   "type": "Tool",
+   "quote": "is LangChain/LangSmith-integrated"
+  },
+  {
+   "name": "Autogen",
+   "type": "Tool",
+   "quote": "rather than Autogen's conversation framing"
+  },
+  {
+   "name": "CrewAI",
+   "type": "Tool",
+   "quote": "CrewAI is higher-level and LangGraph offers lower-level controllability"
+  },
+  {
+   "name": "focused agents",
+   "type": "Concept",
+   "quote": "Focused agents outperform tool-heavy monoliths"
+  },
+  {
+   "name": "tool-heavy monoliths",
+   "type": "Concept",
+   "quote": "Focused agents outperform tool-heavy monoliths"
+  },
+  {
+   "name": "Supervisor pattern",
+   "type": "Method",
+   "quote": "**Supervisor pattern uses independent scratchpads.**"
+  },
+  {
+   "name": "independent scratchpads",
+   "type": "Concept",
+   "quote": "**Supervisor pattern uses independent scratchpads.**"
+  },
+  {
+   "name": "hierarchical teams",
+   "type": "Concept",
+   "quote": "In hierarchical teams, the nodes are themselves other LangGraph objects"
+  },
+  {
+   "name": "LangChain AgentExecutor",
+   "type": "Tool",
+   "quote": "offering more flexibility than LangChain AgentExecutor runtimes"
+  }
+ ],
+ "relations": [
+  {
+   "source": "multi-agent workflows",
+   "relation": "uses",
+   "target": "LangGraph",
+   "quote": "The source introduces multi-agent workflows in LangGraph",
+   "verifier": "supported",
+   "verifier_reason": "Quote says multi-agent workflows are introduced in LangGraph.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LangGraph",
+   "relation": "uses",
+   "target": "LangChain",
+   "quote": "LangGraph uses an explicit graph/transition-probability model rather than Autogen's conversation framing and is LangChain/LangSmith-integrated",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LangGraph is LangChain/LangSmith-integrated.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LangGraph",
+   "relation": "contrasts_with",
+   "target": "Autogen",
+   "quote": "LangGraph uses an explicit graph/transition-probability model rather than Autogen's conversation framing",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts LangGraph's model with Autogen's framing."
+  },
+  {
+   "source": "LangGraph",
+   "relation": "contrasts_with",
+   "target": "CrewAI",
+   "quote": "CrewAI is higher-level and LangGraph offers lower-level controllability",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets CrewAI and LangGraph against each other."
+  },
+  {
+   "source": "focused agents",
+   "relation": "improves_on",
+   "target": "tool-heavy monoliths",
+   "quote": "Focused agents outperform tool-heavy monoliths",
+   "verifier": "supported",
+   "verifier_reason": "Quote states focused agents outperform tool-heavy monoliths."
+  },
+  {
+   "source": "Supervisor pattern",
+   "relation": "uses",
+   "target": "independent scratchpads",
+   "quote": "**Supervisor pattern uses independent scratchpads.**",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Supervisor pattern uses independent scratchpads.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "hierarchical teams",
+   "relation": "uses",
+   "target": "LangGraph",
+   "quote": "In hierarchical teams, the nodes are themselves other LangGraph objects",
+   "verifier": "supported",
+   "verifier_reason": "Quote says hierarchical team nodes are LangGraph objects.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "hierarchical teams",
+   "relation": "improves_on",
+   "target": "LangChain AgentExecutor",
+   "quote": "In hierarchical teams, the nodes are themselves other LangGraph objects, connected by a supervisor agent, offering more flexibility than LangChain AgentExecutor runtimes",
+   "verifier": "supported",
+   "verifier_reason": "Quote says hierarchical teams offer more flexibility than LangChain AgentExecutor."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "LangSmith",
+    "type": "Tool",
+    "quote": "is LangChain/LangSmith-integrated"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "LangGraph",
+    "relation": "uses",
+    "target": "LangSmith",
+    "quote": "LangGraph uses an explicit graph/transition-probability model rather than Autogen's conversation framing and is LangChain/LangSmith-integrated"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,38 @@
+{
+ "note": "golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 929,
+ "completion_tokens": 374,
+ "reasoning_tokens": 255,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.2,
+ "completion_tokens_all": 374,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Golden sets",
+   "relation": "uses",
+   "target": "production traffic",
+   "verdict": "supported",
+   "reason": "Quote says golden sets are built from production traffic."
+  },
+  {
+   "id": 1,
+   "source": "Golden sets",
+   "relation": "improves_on",
+   "target": "benchmarks built from imagined edge cases",
+   "verdict": "supported",
+   "reason": "Quote says golden sets beat benchmarks built from imagined edge cases."
+  },
+  {
+   "id": 2,
+   "source": "golden dataset",
+   "relation": "uses",
+   "target": "Git",
+   "verdict": "supported",
+   "reason": "Quote says the golden dataset is versioned in Git."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "note": "machine-speed-campaigns-evade-naive-log-scans-so-recovery-needs-ai-assisted-reconstruction",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1310,
+ "completion_tokens": 982,
+ "reasoning_tokens": 595,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.0,
+ "completion_tokens_all": 982,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AI-assisted reconstruction",
+   "relation": "contrasts_with",
+   "target": "naive log scans",
+   "verdict": "supported",
+   "reason": "Naive log scans evade; AI-assisted reconstruction is needed as the alternative."
+  },
+  {
+   "id": 1,
+   "source": "Hugging Face",
+   "relation": "uses",
+   "target": "SIEM",
+   "verdict": "supported",
+   "reason": "Stack correlated runtime analysis and SIEM signals into a signal."
+  },
+  {
+   "id": 2,
+   "source": "Hugging Face",
+   "relation": "uses",
+   "target": "Claude Opus",
+   "verdict": "supported",
+   "reason": "Hugging Face reached for Claude Opus models (which refused)."
+  },
+  {
+   "id": 3,
+   "source": "Hugging Face",
+   "relation": "uses",
+   "target": "Fable",
+   "verdict": "supported",
+   "reason": "Hugging Face reached for Fable models (which refused)."
+  },
+  {
+   "id": 4,
+   "source": "byte-level artifact verification",
+   "relation": "contrasts_with",
+   "target": "AI-assisted reconstruction",
+   "verdict": "co_mention",
+   "reason": "They are complementary, not interchangeable—not set against each other as alternatives."
+  },
+  {
+   "id": 5,
+   "source": "artifact-level checks",
+   "relation": "depends_on",
+   "target": "decoding-aware stage",
+   "verdict": "supported",
+   "reason": "Artifact-level checks need a behavioral, decoding-aware stage."
+  },
+  {
+   "id": 6,
+   "source": "Hugging Face",
+   "relation": "uses",
+   "target": "guardrails-first stack",
+   "verdict": "co_mention",
+   "reason": "Guardrails-first stack is mentioned separately; Hugging Face's stack is AI-based."
+  },
+  {
+   "id": 7,
+   "source": "ZAI GLM-5.2",
+   "relation": "contrasts_with",
+   "target": "Claude Opus",
+   "verdict": "supported",
+   "reason": "Claude Opus refused, so reconstruction ran on ZAI GLM-5.2 instead."
+  },
+  {
+   "id": 8,
+   "source": "ZAI GLM-5.2",
+   "relation": "contrasts_with",
+   "target": "Fable",
+   "verdict": "supported",
+   "reason": "Fable refused, so reconstruction ran on ZAI GLM-5.2 instead."
+  }
+ ]
+}

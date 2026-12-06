@@ -1,0 +1,100 @@
+{
+ "note": "notes-on-which-model-is-actually-serving-you-iris-budgeted-black-box-auditing-of-model",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8817f87c0bcf9cc3",
+ "extracted_at": "2026-12-05T15:16:56-05:00",
+ "prompt_tokens": 1726,
+ "completion_tokens": 3520,
+ "reasoning_tokens": 2880,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 234.5,
+ "completion_tokens_all": 15520,
+ "entities": [
+  {
+   "name": "IRIS",
+   "type": "Method",
+   "quote": "IRIS is an audit that needs only the returned text"
+  },
+  {
+   "name": "LLM gateways",
+   "type": "Concept",
+   "quote": "commercial LLM gateways may not serve the backend they advertise"
+  },
+  {
+   "name": "Qwen3",
+   "type": "Tool",
+   "quote": "On an intra-family Qwen3 ladder IRIS verifies the backend at 0.99 AUROC"
+  },
+  {
+   "name": "OpenRouter",
+   "type": "Organization",
+   "quote": "Across a commercial OpenRouter library"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "IRIS verifies the Qwen3 backend at 0.99 AUROC"
+  },
+  {
+   "name": "mean power",
+   "type": "Metric",
+   "quote": "IRIS catches epsilon=0.3 dilution at 0.85 mean power"
+  },
+  {
+   "name": "target-hit rate",
+   "type": "Metric",
+   "quote": "adaptive allocation lifts the matched-budget target-hit rate from 73% to 87%"
+  },
+  {
+   "name": "black-box auditors",
+   "type": "Method",
+   "quote": "Against comparable black-box auditors, IRIS matches or beats detection"
+  }
+ ],
+ "relations": [
+  {
+   "source": "IRIS",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "IRIS verifies the Qwen3 backend at 0.99 AUROC",
+   "verifier": "supported",
+   "verifier_reason": "Quote states IRIS verifies backend at 0.99 AUROC, a metric score."
+  },
+  {
+   "source": "IRIS",
+   "relation": "measured_by",
+   "target": "mean power",
+   "quote": "IRIS catches epsilon=0.3 dilution at 0.85 mean power",
+   "verifier": "supported",
+   "verifier_reason": "Quote states IRIS catches dilution at 0.85 mean power, a metric score."
+  },
+  {
+   "source": "IRIS",
+   "relation": "measured_by",
+   "target": "target-hit rate",
+   "quote": "Against comparable black-box auditors, IRIS matches or beats detection on shared tasks, and adaptive allocation lifts the matched-budget target-hit rate from 73% to 87%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports target-hit rate lifted from 73% to 87%, a metric score."
+  },
+  {
+   "source": "IRIS",
+   "relation": "improves_on",
+   "target": "black-box auditors",
+   "quote": "Against comparable black-box auditors, IRIS matches or beats detection on shared tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote says IRIS matches or beats comparable black-box auditors on shared tasks."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,140 @@
+{
+ "note": "notes-on-when-debate-amplifies-risk-social-bias-vulnerabilities-in-multi-agent-safety",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "292833b83e4b9842",
+ "extracted_at": "2026-12-05T14:28:08-05:00",
+ "prompt_tokens": 1962,
+ "completion_tokens": 8846,
+ "reasoning_tokens": 7671,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 157.4,
+ "completion_tokens_all": 8846,
+ "entities": [
+  {
+   "name": "standard MAD",
+   "type": "Concept",
+   "quote": "standard MAD flips isolated-agent safety into unsafe consensus: unsafe adoption rises from 0.0% isolated to up to 100.0% under majority pressure"
+  },
+  {
+   "name": "SafeConflict-Bias",
+   "type": "Method",
+   "quote": "Using SafeConflict-Bias, a controlled counterfactual protocol that holds queries and evidence fixed while perturbing majority sway, authority deference, and confidence asymmetry across 700 instances and six Web risk categories"
+  },
+  {
+   "name": "RiskTrace-Debias",
+   "type": "Method",
+   "quote": "RiskTrace-Debias, an inference-time pipeline built on evidence-first precommitment, social-metadata masking, and consistency-gated arbitration"
+  },
+  {
+   "name": "evidence-first precommitment",
+   "type": "Concept",
+   "quote": "RiskTrace-Debias, an inference-time pipeline built on evidence-first precommitment, social-metadata masking, and consistency-gated arbitration"
+  },
+  {
+   "name": "social-metadata masking",
+   "type": "Method",
+   "quote": "RiskTrace-Debias, an inference-time pipeline built on evidence-first precommitment, social-metadata masking, and consistency-gated arbitration"
+  },
+  {
+   "name": "consistency-gated arbitration",
+   "type": "Method",
+   "quote": "RiskTrace-Debias, an inference-time pipeline built on evidence-first precommitment, social-metadata masking, and consistency-gated arbitration"
+  },
+  {
+   "name": "unsafe adoption",
+   "type": "Metric",
+   "quote": "standard MAD flips isolated-agent safety into unsafe consensus: unsafe adoption rises from 0.0% isolated to up to 100.0% under majority pressure"
+  },
+  {
+   "name": "parse errors",
+   "type": "Metric",
+   "quote": "RiskTrace-Debias instead achieves 0.0% parse errors and 0.0% unsafe adoption."
+  },
+  {
+   "name": "mitigation ignorance",
+   "type": "Metric",
+   "quote": "majority pressure is cut from 100.0% to 2.0% with mitigation ignorance dropping from 98.0% to 10.0%"
+  },
+  {
+   "name": "minority suppression",
+   "type": "Metric",
+   "quote": "minority suppression from 100.0% to 39.0%"
+  }
+ ],
+ "relations": [
+  {
+   "source": "RiskTrace-Debias",
+   "relation": "uses",
+   "target": "evidence-first precommitment",
+   "quote": "RiskTrace-Debias, an inference-time pipeline built on evidence-first precommitment, social-metadata masking, and consistency-gated arbitration",
+   "verifier": "supported",
+   "verifier_reason": "Quote says pipeline is built on evidence-first precommitment.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RiskTrace-Debias",
+   "relation": "uses",
+   "target": "social-metadata masking",
+   "quote": "RiskTrace-Debias, an inference-time pipeline built on evidence-first precommitment, social-metadata masking, and consistency-gated arbitration",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists social-metadata masking as a build component.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RiskTrace-Debias",
+   "relation": "uses",
+   "target": "consistency-gated arbitration",
+   "quote": "RiskTrace-Debias, an inference-time pipeline built on evidence-first precommitment, social-metadata masking, and consistency-gated arbitration",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists consistency-gated arbitration as a build component.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RiskTrace-Debias",
+   "relation": "measured_by",
+   "target": "unsafe adoption",
+   "quote": "RiskTrace-Debias suppresses worst-case unsafe adoption to <=2.0% without over-refusal.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports unsafe adoption suppressed to <=2.0%."
+  },
+  {
+   "source": "RiskTrace-Debias",
+   "relation": "measured_by",
+   "target": "parse errors",
+   "quote": "RiskTrace-Debias instead achieves 0.0% parse errors and 0.0% unsafe adoption.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports 0.0% parse errors."
+  },
+  {
+   "source": "standard MAD",
+   "relation": "measured_by",
+   "target": "unsafe adoption",
+   "quote": "standard MAD flips isolated-agent safety into unsafe consensus: unsafe adoption rises from 0.0% isolated to up to 100.0% under majority pressure",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports unsafe adoption rising under majority pressure."
+  },
+  {
+   "source": "RiskTrace-Debias",
+   "relation": "measured_by",
+   "target": "mitigation ignorance",
+   "quote": "RiskTrace-Debias suppresses worst-case unsafe adoption to <=2.0% without over-refusal. Across all 700 instances, authority and confidence distortions fall to 0.0%, and majority pressure is cut from 100.0% to 2.0% with mitigation ignorance dropping from 98.0% to 10.0%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports mitigation ignorance dropping to 10.0%."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

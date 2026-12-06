@@ -1,0 +1,30 @@
+{
+ "note": "append-only-delegation-records-make-the-full-agent-chain-auditable",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 891,
+ "completion_tokens": 491,
+ "reasoning_tokens": 389,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.3,
+ "completion_tokens_all": 491,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "delegation chain",
+   "relation": "uses",
+   "target": "audit context",
+   "verdict": "wrong_direction",
+   "reason": "Quote says audit context carries the delegation chain, not that the chain uses the audit context."
+  },
+  {
+   "id": 1,
+   "source": "delegation chain",
+   "relation": "uses",
+   "target": "shared trace identifier",
+   "verdict": "co_mention",
+   "reason": "Shared trace identifier and delegation chain are mentioned together; no use relation asserted."
+  }
+ ]
+}

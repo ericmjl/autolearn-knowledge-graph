@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "84850e12c88cb4ea",
+ "extracted_at": "2026-12-05T16:17:46-05:00",
+ "prompt_tokens": 1845,
+ "completion_tokens": 4887,
+ "reasoning_tokens": 4069,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 254.3,
+ "completion_tokens_all": 16887,
+ "entities": [
+  {
+   "name": "pass@k",
+   "type": "Metric",
+   "quote": "It distinguishes pass@k (at least one success in k attempts) from pass^k (all k trials succeed)"
+  },
+  {
+   "name": "saturation",
+   "type": "Concept",
+   "quote": "Saturation is a suite failure, not a milestone"
+  },
+  {
+   "name": "contamination",
+   "type": "Concept",
+   "quote": "Contamination between trials looks exactly like improvement"
+  },
+  {
+   "name": "discrimination",
+   "type": "Concept",
+   "quote": "discrimination, not the mean, is the number to watch"
+  },
+  {
+   "name": "capability suite",
+   "type": "Concept",
+   "quote": "a capability suite that no longer separates candidate from baseline must graduate its tasks into the regression suite"
+  },
+  {
+   "name": "regression suite",
+   "type": "Concept",
+   "quote": "a capability suite that no longer separates candidate from baseline must graduate its tasks into the regression suite"
+  },
+  {
+   "name": "CORE-Bench",
+   "type": "Dataset",
+   "quote": "a CORE-Bench case marked a 96.12 answer wrong because the expected value was 96.124991"
+  },
+  {
+   "name": "Terminal-Bench",
+   "type": "Dataset",
+   "quote": "a Terminal-Bench audit found undeserved failures from unspecified script filepaths"
+  },
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "SWE-bench Verified results from mini-SWE-agent 1.x and 2.x are not comparable"
+  },
+  {
+   "name": "mini-SWE-agent",
+   "type": "Tool",
+   "quote": "SWE-bench Verified results from mini-SWE-agent 1.x and 2.x are not comparable"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic's guidance is that capability evals start at a low pass rate while regression evals sit near 100%"
+  }
+ ],
+ "relations": [
+  {
+   "source": "capability suite",
+   "relation": "measured_by",
+   "target": "discrimination",
+   "quote": "discrimination, not the mean, is the number to watch, so a capability suite at 0.98 with 0.01 separation must graduate its tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote says discrimination is the number to watch for a capability suite."
+  },
+  {
+   "source": "mini-SWE-agent",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "quote": "SWE-bench Verified results from mini-SWE-agent 1.x and 2.x are not comparable",
+   "verifier": "supported",
+   "verifier_reason": "Quote references mini-SWE-agent results on SWE-bench Verified."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "pass@k",
+    "relation": "contrasts_with",
+    "target": "pass^k",
+    "quote": "It distinguishes pass@k (at least one success in k attempts) from pass^k (all k trials succeed)"
+   },
+   "reason": "self relation"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,30 @@
+{
+ "note": "a-least-privilege-agent-gateway-enforces-policy-outside-the-execution-path",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 895,
+ "completion_tokens": 331,
+ "reasoning_tokens": 241,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.7,
+ "completion_tokens_all": 331,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RBAC",
+   "relation": "part_of",
+   "target": "policy as code",
+   "verdict": "supported",
+   "reason": "Quote lists declarative RBAC as a check within policy as code."
+  },
+  {
+   "id": 1,
+   "source": "observable SLOs",
+   "relation": "uses",
+   "target": "latency",
+   "verdict": "co_mention",
+   "reason": "Latency is listed among observable SLOs, not used by them."
+  }
+ ]
+}

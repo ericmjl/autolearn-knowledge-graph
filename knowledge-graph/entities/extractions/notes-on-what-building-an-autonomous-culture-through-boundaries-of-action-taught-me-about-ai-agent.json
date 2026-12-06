@@ -1,0 +1,204 @@
+{
+ "note": "notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "1df979252a748b0a",
+ "extracted_at": "2026-12-05T00:19:33-05:00",
+ "seconds": 707.6,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 10240,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "AI Agent Evals",
+   "type": "Concept",
+   "quote": "What Building an Autonomous Culture Through Boundaries of Action Taught Me About AI Agent Evals"
+  },
+  {
+   "name": "Abhijith HK",
+   "type": "Person",
+   "quote": "Abhijith HK (founder, Codewave) argues that a trustworthy agent eval evaluates the full job"
+  },
+  {
+   "name": "trustworthy agent eval",
+   "type": "Concept",
+   "quote": "Abhijith HK (founder, Codewave) argues that a trustworthy agent eval evaluates the full job"
+  },
+  {
+   "name": "final message",
+   "type": "Concept",
+   "quote": "rather than the final message"
+  },
+  {
+   "name": "rubric-based model judges",
+   "type": "Method",
+   "quote": "rubric-based model judges calibrated against human reviewers"
+  },
+  {
+   "name": "human reviewers",
+   "type": "Concept",
+   "quote": "rubric-based model judges calibrated against human reviewers"
+  },
+  {
+   "name": "production failures",
+   "type": "Concept",
+   "quote": "production failures get captured into regression cases"
+  },
+  {
+   "name": "regression cases",
+   "type": "Concept",
+   "quote": "production failures get captured into regression cases"
+  },
+  {
+   "name": "wider autonomy boundary",
+   "type": "Concept",
+   "quote": "a wider autonomy boundary starts only after an eight-question eval brief can be filled out together"
+  },
+  {
+   "name": "eight-question eval brief",
+   "type": "Concept",
+   "quote": "a wider autonomy boundary starts only after an eight-question eval brief can be filled out together"
+  },
+  {
+   "name": "actual workflow",
+   "type": "Concept",
+   "quote": "Evals must reflect the actual workflow, not a public benchmark."
+  },
+  {
+   "name": "public benchmark",
+   "type": "Concept",
+   "quote": "Evals must reflect the actual workflow, not a public benchmark."
+  },
+  {
+   "name": "restraint",
+   "type": "Concept",
+   "quote": "Test sets must reward restraint, not only action."
+  },
+  {
+   "name": "action",
+   "type": "Concept",
+   "quote": "Test sets must reward restraint, not only action."
+  },
+  {
+   "name": "deterministic checks",
+   "type": "Method",
+   "quote": "Crisp results get deterministic checks; nuance gets a calibrated rubric judge."
+  },
+  {
+   "name": "calibrated rubric judge",
+   "type": "Method",
+   "quote": "Crisp results get deterministic checks; nuance gets a calibrated rubric judge."
+  },
+  {
+   "name": "eval brief",
+   "type": "Concept",
+   "quote": "The eval brief is eight questions before a wider autonomy boundary."
+  },
+  {
+   "name": "score",
+   "type": "Concept",
+   "quote": "**The score is not the question.**"
+  },
+  {
+   "name": "enterprise question",
+   "type": "Concept",
+   "quote": "The serious enterprise question is what responsibility the agent can now trust with, under which conditions, and what evidence would make the team change its mind."
+  }
+ ],
+ "relations": [
+  {
+   "source": "trustworthy agent eval",
+   "relation": "contrasts_with",
+   "target": "final message",
+   "quote": "a trustworthy agent eval evaluates the full job, including what the agent chose not to do, rather than the final message",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets full-job eval against final message."
+  },
+  {
+   "source": "rubric-based model judges",
+   "relation": "depends_on",
+   "target": "human reviewers",
+   "quote": "Grading mixes deterministic code checks with rubric-based model judges calibrated against human reviewers",
+   "verifier": "supported",
+   "verifier_reason": "Judges are calibrated against human reviewers."
+  },
+  {
+   "source": "regression cases",
+   "relation": "depends_on",
+   "target": "production failures",
+   "quote": "production failures get captured into regression cases",
+   "verifier": "supported",
+   "verifier_reason": "Regression cases are captured from production failures."
+  },
+  {
+   "source": "wider autonomy boundary",
+   "relation": "depends_on",
+   "target": "eight-question eval brief",
+   "quote": "a wider autonomy boundary starts only after an eight-question eval brief can be filled out together",
+   "verifier": "supported",
+   "verifier_reason": "Wider boundary starts only after the brief is filled out."
+  },
+  {
+   "source": "actual workflow",
+   "relation": "contrasts_with",
+   "target": "public benchmark",
+   "quote": "Evals must reflect the actual workflow, not a public benchmark.",
+   "verifier": "supported",
+   "verifier_reason": "Actual workflow is contrasted with public benchmark."
+  },
+  {
+   "source": "restraint",
+   "relation": "contrasts_with",
+   "target": "action",
+   "quote": "Test sets must reward restraint, not only action.",
+   "verifier": "supported",
+   "verifier_reason": "Restraint is contrasted with action."
+  },
+  {
+   "source": "deterministic checks",
+   "relation": "contrasts_with",
+   "target": "calibrated rubric judge",
+   "quote": "Crisp results get deterministic checks; nuance gets a calibrated rubric judge.",
+   "verifier": "supported",
+   "verifier_reason": "Deterministic checks and rubric judge are set against different cases."
+  },
+  {
+   "source": "score",
+   "relation": "contrasts_with",
+   "target": "enterprise question",
+   "quote": "**The score is not the question.** The serious enterprise question is what responsibility the agent can now trust with, under which conditions, and what evidence would make the team change its mind.",
+   "verifier": "supported",
+   "verifier_reason": "Score is explicitly not the enterprise question."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "codewave",
+    "type": "Organization",
+    "quote": "Link: <https://codewave.com/insights/ai-agent-evals-outcomes/>"
+   },
+   "reason": "quote does not name the entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 23,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "trustworthy agent eval",
+   "relation": "proposed_by",
+   "target": "Abhijith HK",
+   "quote": "Abhijith HK (founder, Codewave) argues that a trustworthy agent eval evaluates the full job",
+   "verifier": "co_mention",
+   "verifier_reason": "Abhijith HK argues about it, but does not introduce it."
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "note": "notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3b01a59610e997c6",
+ "extracted_at": "2026-12-04T20:51:40-05:00",
+ "prompt_tokens": 1440,
+ "completion_tokens": 6117,
+ "reasoning_tokens": 5525,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 128.2,
+ "completion_tokens_all": 6117,
+ "entities": [
+  {
+   "name": "AI Agents That Matter",
+   "type": "Paper",
+   "quote": "AI Agents That Matter (Kapoor, Stroebl, Siegel, Nadgir, Narayanan)"
+  },
+  {
+   "name": "narrow focus on accuracy",
+   "type": "Concept",
+   "quote": "a narrow focus on accuracy that leaves agents needlessly complex and costly"
+  },
+  {
+   "name": "joint cost-accuracy optimization",
+   "type": "Method",
+   "quote": "Joint cost-accuracy optimization reduces cost."
+  },
+  {
+   "name": "holdout sets",
+   "type": "Concept",
+   "quote": "Many agent benchmarks have inadequate holdout sets, and sometimes none at all."
+  },
+  {
+   "name": "overfit",
+   "type": "Concept",
+   "quote": "Agents overfit and take shortcuts."
+  },
+  {
+   "name": "standardization",
+   "type": "Concept",
+   "quote": "Lack of standardization in evaluation practices leads to a pervasive lack of reproducibility."
+  },
+  {
+   "name": "reproducibility",
+   "type": "Concept",
+   "quote": "Lack of standardization in evaluation practices leads to a pervasive lack of reproducibility."
+  },
+  {
+   "name": "cost",
+   "type": "Metric",
+   "quote": "Joint cost-accuracy optimization reduces cost."
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "Current agent benchmarks and evaluation practices narrowly focus on accuracy without attention to other metrics."
+  }
+ ],
+ "relations": [
+  {
+   "source": "overfit",
+   "relation": "depends_on",
+   "target": "holdout sets",
+   "quote": "Weak holdout sets lead to agents that are fragile because they take shortcuts and overfit to the benchmark.",
+   "verifier": "supported",
+   "verifier_reason": "Weak holdout sets lead to agents that overfit."
+  },
+  {
+   "source": "reproducibility",
+   "relation": "depends_on",
+   "target": "standardization",
+   "quote": "Lack of standardization in evaluation practices leads to a pervasive lack of reproducibility.",
+   "verifier": "supported",
+   "verifier_reason": "Lack of standardization leads to lack of reproducibility."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "joint cost-accuracy optimization",
+   "relation": "measured_by",
+   "target": "cost",
+   "quote": "Joint cost-accuracy optimization reduces cost.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says optimization reduces cost, not that it is measured by cost."
+  }
+ ]
+}

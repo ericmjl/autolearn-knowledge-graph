@@ -1,0 +1,38 @@
+{
+ "note": "transcript-audits-and-sealed-harnesses-separate-capability-from-answer-retrieval",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 992,
+ "completion_tokens": 869,
+ "reasoning_tokens": 736,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.7,
+ "completion_tokens_all": 869,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Opus 4.8 Max",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Pro",
+   "verdict": "supported",
+   "reason": "Quote places Opus 4.8 Max resolutions on SWE-bench Pro."
+  },
+  {
+   "id": 1,
+   "source": "Composer 2.5",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Pro",
+   "verdict": "supported",
+   "reason": "Quote gives Composer 2.5 percentages on SWE-bench Pro."
+  },
+  {
+   "id": 2,
+   "source": "transcript audits",
+   "relation": "contrasts_with",
+   "target": "reward hacking",
+   "verdict": "supported",
+   "reason": "Quote sets transcript audits against reward hacking by ruling it out."
+  }
+ ]
+}

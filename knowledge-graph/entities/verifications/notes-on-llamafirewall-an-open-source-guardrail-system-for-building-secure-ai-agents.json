@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-llamafirewall-an-open-source-guardrail-system-for-building-secure-ai-agents",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1179,
+ "completion_tokens": 613,
+ "reasoning_tokens": 406,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.6,
+ "completion_tokens_all": 613,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "PromptGuard 2",
+   "relation": "part_of",
+   "target": "LlamaFirewall",
+   "verdict": "supported",
+   "reason": "LlamaFirewall combines PromptGuard 2 as one of three guardrails."
+  },
+  {
+   "id": 1,
+   "source": "Agent Alignment Checks",
+   "relation": "part_of",
+   "target": "LlamaFirewall",
+   "verdict": "supported",
+   "reason": "LlamaFirewall combines Agent Alignment Checks as one of three guardrails."
+  },
+  {
+   "id": 2,
+   "source": "CodeShield",
+   "relation": "part_of",
+   "target": "LlamaFirewall",
+   "verdict": "supported",
+   "reason": "LlamaFirewall combines CodeShield as one of three guardrails."
+  },
+  {
+   "id": 3,
+   "source": "customizable scanners",
+   "relation": "part_of",
+   "target": "LlamaFirewall",
+   "verdict": "supported",
+   "reason": "LlamaFirewall includes easy-to-use customizable scanners."
+  },
+  {
+   "id": 4,
+   "source": "Agent Alignment Checks",
+   "relation": "uses",
+   "target": "chain-of-thought",
+   "verdict": "supported",
+   "reason": "Agent Alignment Checks is described as a chain-of-thought auditor."
+  }
+ ]
+}

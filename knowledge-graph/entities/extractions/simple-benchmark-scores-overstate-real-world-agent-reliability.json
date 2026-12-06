@@ -1,0 +1,115 @@
+{
+ "note": "simple-benchmark-scores-overstate-real-world-agent-reliability",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e7c4283c047dcf3e",
+ "extracted_at": "2026-12-05T21:49:57-05:00",
+ "prompt_tokens": 1373,
+ "completion_tokens": 4977,
+ "reasoning_tokens": 4132,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 96.3,
+ "completion_tokens_all": 4977,
+ "entities": [
+  {
+   "name": "weak or absent holdout sets",
+   "type": "Concept",
+   "quote": "weak or absent holdout sets let agents learn benchmark-specific shortcuts instead of durable behavior"
+  },
+  {
+   "name": "benchmark-specific shortcuts",
+   "type": "Concept",
+   "quote": "weak or absent holdout sets let agents learn benchmark-specific shortcuts instead of durable behavior"
+  },
+  {
+   "name": "durable behavior",
+   "type": "Concept",
+   "quote": "weak or absent holdout sets let agents learn benchmark-specific shortcuts instead of durable behavior"
+  },
+  {
+   "name": "repo-level tasks",
+   "type": "Concept",
+   "quote": "nine leading LLMs show declining performance on repo-level tasks compared with simpler standalone-code settings"
+  },
+  {
+   "name": "standalone-code settings",
+   "type": "Concept",
+   "quote": "nine leading LLMs show declining performance on repo-level tasks compared with simpler standalone-code settings"
+  },
+  {
+   "name": "accuracy-only benchmark",
+   "type": "Concept",
+   "quote": "a high score on a simple, accuracy-only benchmark is not evidence of dependable real-world behavior"
+  },
+  {
+   "name": "real-world behavior",
+   "type": "Concept",
+   "quote": "a high score on a simple, accuracy-only benchmark is not evidence of dependable real-world behavior"
+  },
+  {
+   "name": "AI Agents That Matter",
+   "type": "Paper",
+   "quote": "In \"AI Agents That Matter,\" the authors argue that current agent benchmarks focus narrowly on accuracy"
+  },
+  {
+   "name": "CodeAgent",
+   "type": "Paper",
+   "quote": "In \"CodeAgent: Enhancing Code Generation with Tool-Integrated Agent Systems for Real-World Repo-level Coding Challenges,\" nine leading LLMs show declining performance"
+  },
+  {
+   "name": "Kapoor",
+   "type": "Person",
+   "quote": "AI Agents That Matter (Kapoor, Stroebl, Siegel, Nadgir, Narayanan)"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "current agent benchmarks focus narrowly on accuracy"
+  }
+ ],
+ "relations": [
+  {
+   "source": "benchmark-specific shortcuts",
+   "relation": "contrasts_with",
+   "target": "durable behavior",
+   "quote": "weak or absent holdout sets let agents learn benchmark-specific shortcuts instead of durable behavior",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets shortcuts \"instead of\" durable behavior, a direct contrast."
+  },
+  {
+   "source": "repo-level tasks",
+   "relation": "contrasts_with",
+   "target": "standalone-code settings",
+   "quote": "nine leading LLMs show declining performance on repo-level tasks compared with simpler standalone-code settings",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares repo-level tasks with standalone-code settings, contrasting them."
+  },
+  {
+   "source": "accuracy-only benchmark",
+   "relation": "contrasts_with",
+   "target": "real-world behavior",
+   "quote": "a high score on a simple, accuracy-only benchmark is not evidence of dependable real-world behavior",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts accuracy-only benchmark score with dependable real-world behavior."
+  },
+  {
+   "source": "AI Agents That Matter",
+   "relation": "proposed_by",
+   "target": "Kapoor",
+   "quote": "AI Agents That Matter (Kapoor, Stroebl, Siegel, Nadgir, Narayanan)",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the work to Kapoor and co-authors, indicating Kapoor proposed it."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

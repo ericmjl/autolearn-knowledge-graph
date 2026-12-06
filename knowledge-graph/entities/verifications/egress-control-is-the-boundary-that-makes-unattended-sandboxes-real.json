@@ -1,0 +1,54 @@
+{
+ "note": "egress-control-is-the-boundary-that-makes-unattended-sandboxes-real",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1125,
+ "completion_tokens": 617,
+ "reasoning_tokens": 394,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.7,
+ "completion_tokens_all": 617,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "unattended agent sandboxes",
+   "relation": "depends_on",
+   "target": "egress control",
+   "verdict": "supported",
+   "reason": "Quote says sandboxes fail without egress controls, i.e. they need them."
+  },
+  {
+   "id": 1,
+   "source": "classifiers",
+   "relation": "contrasts_with",
+   "target": "egress control",
+   "verdict": "supported",
+   "reason": "\"while\" sets classifiers (fail on same inputs) against egress control (binds network)."
+  },
+  {
+   "id": 2,
+   "source": "default-deny domain filtering",
+   "relation": "proposed_by",
+   "target": "Blaxel",
+   "verdict": "supported",
+   "reason": "Blaxel source lays out default-deny domain filtering as a closing pattern."
+  },
+  {
+   "id": 3,
+   "source": "static egress IPs",
+   "relation": "proposed_by",
+   "target": "Blaxel",
+   "verdict": "supported",
+   "reason": "Blaxel source lays out static egress IPs among the closing patterns."
+  },
+  {
+   "id": 4,
+   "source": "managed-proxy routes",
+   "relation": "proposed_by",
+   "target": "Blaxel",
+   "verdict": "supported",
+   "reason": "Blaxel source lays out managed-proxy routes among the closing patterns."
+  }
+ ]
+}

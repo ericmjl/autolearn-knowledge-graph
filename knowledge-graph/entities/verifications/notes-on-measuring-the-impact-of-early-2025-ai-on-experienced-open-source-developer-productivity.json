@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-measuring-the-impact-of-early-2025-ai-on-experienced-open-source-developer-productivity",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 958,
+ "completion_tokens": 420,
+ "reasoning_tokens": 293,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.7,
+ "completion_tokens_all": 420,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "METR",
+   "relation": "uses",
+   "target": "randomized controlled trial",
+   "verdict": "supported",
+   "reason": "METR ran a randomized controlled trial."
+  },
+  {
+   "id": 1,
+   "source": "randomized controlled trial",
+   "relation": "evaluated_on",
+   "target": "246 real issues",
+   "verdict": "co_mention",
+   "reason": "246 issues are assigned in the trial, not a benchmark it is evaluated on."
+  },
+  {
+   "id": 2,
+   "source": "Cursor Pro",
+   "relation": "uses",
+   "target": "Claude 3.5/3.7 Sonnet",
+   "verdict": "supported",
+   "reason": "Quote says primarily Cursor Pro with Claude 3.5/3.7 Sonnet."
+  }
+ ]
+}

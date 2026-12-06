@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-agent-evaluation-readiness-checklist",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1044,
+ "completion_tokens": 643,
+ "reasoning_tokens": 463,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.2,
+ "completion_tokens_all": 643,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "capability evals",
+   "relation": "contrasts_with",
+   "target": "regression evals",
+   "verdict": "supported",
+   "reason": "Quote sets capability and regression evals against each other with distinct purposes."
+  },
+  {
+   "id": 1,
+   "source": "code-based graders",
+   "relation": "contrasts_with",
+   "target": "LLM-as-judge",
+   "verdict": "supported",
+   "reason": "Quote contrasts code-based graders and LLM-as-judge by objective vs subjective checks."
+  },
+  {
+   "id": 2,
+   "source": "failure taxonomy",
+   "relation": "part_of",
+   "target": "error analysis",
+   "verdict": "supported",
+   "reason": "Failure taxonomy is grouped as part of the error-analysis workflow."
+  },
+  {
+   "id": 3,
+   "source": "LangSmith",
+   "relation": "uses",
+   "target": "annotation queues",
+   "verdict": "co_mention",
+   "reason": "Quote mentions LangSmith traces and annotation queues together but does not assert LangSmith uses annotation queues."
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "note": "notes-on-llm-wiki-pattern-andrej-karpathy",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e88dfc2f14a8d25a",
+ "extracted_at": "2026-12-05T06:25:52-05:00",
+ "prompt_tokens": 1637,
+ "completion_tokens": 3013,
+ "reasoning_tokens": 1982,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 55.0,
+ "completion_tokens_all": 3013,
+ "entities": [
+  {
+   "name": "LLM Wiki pattern",
+   "type": "Concept",
+   "quote": "The source describes an \"LLM Wiki\" pattern for building personal knowledge bases"
+  },
+  {
+   "name": "RAG",
+   "type": "Concept",
+   "quote": "rather than retrieving raw documents at query time (RAG)"
+  },
+  {
+   "name": "Andrej Karpathy",
+   "type": "Person",
+   "quote": "Notes on: LLM Wiki pattern (Andrej Karpathy)"
+  },
+  {
+   "name": "schema",
+   "type": "Concept",
+   "quote": "It defines three layers — immutable raw sources, an LLM-owned wiki of markdown pages, and a schema document"
+  },
+  {
+   "name": "ingest",
+   "type": "Method",
+   "quote": "plus three workflows: ingest, query, and lint"
+  },
+  {
+   "name": "query",
+   "type": "Method",
+   "quote": "plus three workflows: ingest, query, and lint"
+  },
+  {
+   "name": "lint",
+   "type": "Method",
+   "quote": "Lint periodically health-checks the wiki."
+  },
+  {
+   "name": "index.md",
+   "type": "Tool",
+   "quote": "index.md avoids embedding-based RAG at moderate scale."
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM Wiki pattern",
+   "relation": "contrasts_with",
+   "target": "RAG",
+   "quote": "The source describes an \"LLM Wiki\" pattern for building personal knowledge bases: rather than retrieving raw documents at query time (RAG)",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets LLM Wiki pattern \"rather than\" RAG, contrasting the two."
+  },
+  {
+   "source": "schema",
+   "relation": "part_of",
+   "target": "LLM Wiki pattern",
+   "quote": "The source describes an \"LLM Wiki\" pattern for building personal knowledge bases: rather than retrieving raw documents at query time (RAG), the LLM incrementally reads, extracts, and integrates sources into a persistent, interlinked markdown wiki that is compiled once and kept current. It defines three layers — immutable raw sources, an LLM-owned wiki of markdown pages, and a schema document",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists schema document as one of three layers of the pattern."
+  },
+  {
+   "source": "ingest",
+   "relation": "part_of",
+   "target": "LLM Wiki pattern",
+   "quote": "The source describes an \"LLM Wiki\" pattern for building personal knowledge bases: rather than retrieving raw documents at query time (RAG), the LLM incrementally reads, extracts, and integrates sources into a persistent, interlinked markdown wiki that is compiled once and kept current. It defines three layers — immutable raw sources, an LLM-owned wiki of markdown pages, and a schema document that configures the LLM's behavior — plus three workflows: ingest, query, and lint.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists ingest among three workflows of the pattern."
+  },
+  {
+   "source": "query",
+   "relation": "part_of",
+   "target": "LLM Wiki pattern",
+   "quote": "The source describes an \"LLM Wiki\" pattern for building personal knowledge bases: rather than retrieving raw documents at query time (RAG), the LLM incrementally reads, extracts, and integrates sources into a persistent, interlinked markdown wiki that is compiled once and kept current. It defines three layers — immutable raw sources, an LLM-owned wiki of markdown pages, and a schema document that configures the LLM's behavior — plus three workflows: ingest, query, and lint.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists query among three workflows of the pattern."
+  },
+  {
+   "source": "lint",
+   "relation": "part_of",
+   "target": "LLM Wiki pattern",
+   "quote": "The source describes an \"LLM Wiki\" pattern for building personal knowledge bases: rather than retrieving raw documents at query time (RAG), the LLM incrementally reads, extracts, and integrates sources into a persistent, interlinked markdown wiki that is compiled once and kept current. It defines three layers — immutable raw sources, an LLM-owned wiki of markdown pages, and a schema document that configures the LLM's behavior — plus three workflows: ingest, query, and lint.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists lint among three workflows of the pattern."
+  },
+  {
+   "source": "index.md",
+   "relation": "contrasts_with",
+   "target": "RAG",
+   "quote": "index.md avoids embedding-based RAG at moderate scale.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says index.md avoids embedding-based RAG, setting them against each other."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

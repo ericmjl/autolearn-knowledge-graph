@@ -1,0 +1,54 @@
+{
+ "note": "future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1077,
+ "completion_tokens": 1103,
+ "reasoning_tokens": 874,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.8,
+ "completion_tokens_all": 1103,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Future-commit leakage",
+   "relation": "depends_on",
+   "target": "Git history",
+   "verdict": "supported",
+   "reason": "Quote ties leakage to retained Git history beyond base commit."
+  },
+  {
+   "id": 1,
+   "source": "Claw-SWE-Bench",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "verdict": "co_mention",
+   "reason": "Claw-SWE-Bench reports Pass@1 changes; not itself measured by Pass@1."
+  },
+  {
+   "id": 2,
+   "source": "Opus 4.7",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "verdict": "supported",
+   "reason": "Opus 4.7 is quantified by Pass@1 drop of 8.0 points."
+  },
+  {
+   "id": 3,
+   "source": "Kimi 2.6",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "verdict": "supported",
+   "reason": "Kimi 2.6 is quantified by Pass@1 drop of 5.0 points."
+  },
+  {
+   "id": 4,
+   "source": "Qwen 3.6-flash",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "verdict": "supported",
+   "reason": "Qwen 3.6-flash is quantified by Pass@1 drop of 2.0 points."
+  }
+ ]
+}

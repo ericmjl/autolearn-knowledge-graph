@@ -1,0 +1,103 @@
+{
+ "note": "egress-control-is-the-boundary-that-makes-unattended-sandboxes-real",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "06355d8671939d5c",
+ "extracted_at": "2026-12-04T13:12:02-05:00",
+ "prompt_tokens": 1324,
+ "completion_tokens": 5128,
+ "reasoning_tokens": 4353,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 120.7,
+ "completion_tokens_all": 5128,
+ "entities": [
+  {
+   "name": "egress control",
+   "type": "Concept",
+   "quote": "Unattended agent sandboxes fail without egress controls."
+  },
+  {
+   "name": "unattended agent sandboxes",
+   "type": "Concept",
+   "quote": "Unattended agent sandboxes fail without egress controls."
+  },
+  {
+   "name": "classifiers",
+   "type": "Concept",
+   "quote": "the safety-sandbox note shows that classifiers read the same environment the agent does, so they fail on the same inputs, while egress control binds the network to a fixed destination list"
+  },
+  {
+   "name": "Blaxel",
+   "type": "Organization",
+   "quote": "The Blaxel source measures computer-use agent exfiltration success up to 85%"
+  },
+  {
+   "name": "default-deny domain filtering",
+   "type": "Method",
+   "quote": "default-deny domain filtering at the network layer"
+  },
+  {
+   "name": "static egress IPs",
+   "type": "Method",
+   "quote": "static egress IPs for source identity where downstream firewalls require them"
+  },
+  {
+   "name": "managed-proxy routes",
+   "type": "Method",
+   "quote": "managed-proxy routes that inject credentials server-side so secrets never touch the execution environment"
+  }
+ ],
+ "relations": [
+  {
+   "source": "unattended agent sandboxes",
+   "relation": "depends_on",
+   "target": "egress control",
+   "quote": "Unattended agent sandboxes fail without egress controls.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says sandboxes fail without egress controls, i.e. they need them."
+  },
+  {
+   "source": "classifiers",
+   "relation": "contrasts_with",
+   "target": "egress control",
+   "quote": "the safety-sandbox note shows that classifiers read the same environment the agent does, so they fail on the same inputs, while egress control binds the network to a fixed destination list",
+   "verifier": "supported",
+   "verifier_reason": "\"while\" sets classifiers (fail on same inputs) against egress control (binds network)."
+  },
+  {
+   "source": "default-deny domain filtering",
+   "relation": "proposed_by",
+   "target": "Blaxel",
+   "quote": "The Blaxel source measures computer-use agent exfiltration success up to 85% and lays out the patterns that close the path: default-deny domain filtering at the network layer",
+   "verifier": "supported",
+   "verifier_reason": "Blaxel source lays out default-deny domain filtering as a closing pattern."
+  },
+  {
+   "source": "static egress IPs",
+   "relation": "proposed_by",
+   "target": "Blaxel",
+   "quote": "The Blaxel source measures computer-use agent exfiltration success up to 85% and lays out the patterns that close the path: default-deny domain filtering at the network layer, static egress IPs for source identity where downstream firewalls require them, managed-proxy routes",
+   "verifier": "supported",
+   "verifier_reason": "Blaxel source lays out static egress IPs among the closing patterns."
+  },
+  {
+   "source": "managed-proxy routes",
+   "relation": "proposed_by",
+   "target": "Blaxel",
+   "quote": "The Blaxel source measures computer-use agent exfiltration success up to 85% and lays out the patterns that close the path: default-deny domain filtering at the network layer, static egress IPs for source identity where downstream firewalls require them, managed-proxy routes",
+   "verifier": "supported",
+   "verifier_reason": "Blaxel source lays out managed-proxy routes among the closing patterns."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

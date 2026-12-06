@@ -1,0 +1,104 @@
+{
+ "note": "notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4616e396972a7ad5",
+ "extracted_at": "2026-12-05T16:11:27-05:00",
+ "prompt_tokens": 1714,
+ "completion_tokens": 4366,
+ "reasoning_tokens": 3676,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 79.7,
+ "completion_tokens_all": 4366,
+ "entities": [
+  {
+   "name": "silent failures",
+   "type": "Concept",
+   "quote": "Plain logging misses silent failures; instrument token counts as metrics."
+  },
+  {
+   "name": "token counts",
+   "type": "Metric",
+   "quote": "Plain logging misses silent failures; instrument token counts as metrics."
+  },
+  {
+   "name": "three-part detector",
+   "type": "Method",
+   "quote": "A three-part detector flags SILENT_FAILURE and UNDERSHOOTING."
+  },
+  {
+   "name": "SILENT_FAILURE",
+   "type": "Concept",
+   "quote": "http_ok plus tokens spent but no content is SILENT_FAILURE"
+  },
+  {
+   "name": "UNDERSHOOTING",
+   "type": "Concept",
+   "quote": "tokens spent below expected minus a threshold is UNDERSHOOTING"
+  },
+  {
+   "name": "Output token count",
+   "type": "Metric",
+   "quote": "Output token count is the canary independent of HTTP status."
+  },
+  {
+   "name": "HTTP status",
+   "type": "Concept",
+   "quote": "Output token count is the canary independent of HTTP status."
+  },
+  {
+   "name": "Silent model refusal",
+   "type": "Concept",
+   "quote": "Silent model refusal returns 200 with an empty response."
+  },
+  {
+   "name": "whitespace or filler generation",
+   "type": "Concept",
+   "quote": "The source maps three shapes of that failure (silent model refusal, whitespace or filler generation, quiet tool failure where the model returns an apology instead of a value)"
+  },
+  {
+   "name": "quiet tool failure",
+   "type": "Concept",
+   "quote": "The source maps three shapes of that failure (silent model refusal, whitespace or filler generation, quiet tool failure where the model returns an apology instead of a value)"
+  },
+  {
+   "name": "Plain logging",
+   "type": "Concept",
+   "quote": "Plain logging misses silent failures; instrument token counts as metrics."
+  },
+  {
+   "name": "HTTP 200",
+   "type": "Concept",
+   "quote": "An agent run can return HTTP 200, spend tokens, and produce nothing"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Output token count",
+   "relation": "contrasts_with",
+   "target": "HTTP status",
+   "quote": "Output token count is the canary independent of HTTP status.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets output token count as independent of HTTP status, contrasting the two."
+  },
+  {
+   "source": "Plain logging",
+   "relation": "contrasts_with",
+   "target": "token counts",
+   "quote": "Plain logging misses silent failures; instrument token counts as metrics.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts plain logging (misses failures) with token counts as metrics."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,46 @@
+{
+ "note": "eval-gates-at-the-onset-seam-not-end-of-run-catch-trajectory-failure",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 980,
+ "completion_tokens": 720,
+ "reasoning_tokens": 550,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.8,
+ "completion_tokens_all": 720,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Eval gates",
+   "relation": "contrasts_with",
+   "target": "end of run",
+   "verdict": "supported",
+   "reason": "Quote sets eval gates at onset seam, explicitly not at end of run."
+  },
+  {
+   "id": 1,
+   "source": "gates",
+   "relation": "improves_on",
+   "target": "always-on final check",
+   "verdict": "supported",
+   "reason": "Quote says onset-keyed gates beat an always-on final check."
+  },
+  {
+   "id": 2,
+   "source": "Independent checks",
+   "relation": "contrasts_with",
+   "target": "model's status report",
+   "verdict": "supported",
+   "reason": "Quote contrasts independent checks at the seam with the model's status report."
+  },
+  {
+   "id": 3,
+   "source": "CI eval gates",
+   "relation": "measured_by",
+   "target": "constraint-violation share",
+   "verdict": "supported",
+   "reason": "Quote says to measure the constraint-violation share like a metric."
+  }
+ ]
+}

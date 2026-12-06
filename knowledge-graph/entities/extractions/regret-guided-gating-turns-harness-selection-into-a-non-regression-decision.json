@@ -1,0 +1,167 @@
+{
+ "note": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ba74e712d3dceca6",
+ "extracted_at": "2026-12-05T19:21:27-05:00",
+ "prompt_tokens": 1728,
+ "completion_tokens": 5373,
+ "reasoning_tokens": 4094,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 280.0,
+ "completion_tokens_all": 17373,
+ "entities": [
+  {
+   "name": "GUARD",
+   "type": "Method",
+   "quote": "According to the GUARD source, the mechanism is to decompose each task into a pre-execution checklist of atomic binary predicates"
+  },
+  {
+   "name": "Soft-HURT",
+   "type": "Method",
+   "quote": "promotion gated by Soft-HURT, which admits an edit only when its gains exceed induced regressions"
+  },
+  {
+   "name": "paired regret",
+   "type": "Method",
+   "quote": "analysis by paired regret, proposal by parallel group-relative pooling"
+  },
+  {
+   "name": "two-layer self-reviewer",
+   "type": "Method",
+   "quote": "grade trajectories against it with a two-layer self-reviewer"
+  },
+  {
+   "name": "parallel group-relative pooling",
+   "type": "Method",
+   "quote": "proposal by parallel group-relative pooling"
+  },
+  {
+   "name": "dense execution-trace judge",
+   "type": "Concept",
+   "quote": "a dense execution-trace judge that picks a harness against the same tasks it is graded on"
+  },
+  {
+   "name": "oracle",
+   "type": "Concept",
+   "quote": "where an oracle over the same final candidates reaches 64.0%"
+  },
+  {
+   "name": "Drift Gauntlet",
+   "type": "Dataset",
+   "quote": "across Drift Gauntlet, EvoHarnessBench, and the professional suites"
+  },
+  {
+   "name": "EvoHarnessBench",
+   "type": "Dataset",
+   "quote": "across Drift Gauntlet, EvoHarnessBench, and the professional suites"
+  },
+  {
+   "name": "held-out scorer",
+   "type": "Concept",
+   "quote": "the held-out scorer moves from the driver of adaptation to a post-selection check"
+  },
+  {
+   "name": "harness-evolution",
+   "type": "Concept",
+   "quote": "the harness-evolution note says the held-out scorer moves"
+  },
+  {
+   "name": "non-regression gate",
+   "type": "Concept",
+   "quote": "promote only through a non-regression gate"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GUARD",
+   "relation": "uses",
+   "target": "paired regret",
+   "quote": "GUARD turns that into a repeatable loop: analysis by paired regret, proposal by parallel group-relative pooling",
+   "verifier": "supported",
+   "verifier_reason": "Quote says GUARD analysis is by paired regret.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GUARD",
+   "relation": "uses",
+   "target": "Soft-HURT",
+   "quote": "GUARD turns that into a repeatable loop: analysis by paired regret, proposal by parallel group-relative pooling (two candidates beats sequential search and cuts rejected gate rounds by 64%), and promotion gated by Soft-HURT",
+   "verifier": "supported",
+   "verifier_reason": "Quote says promotion is gated by Soft-HURT.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GUARD",
+   "relation": "uses",
+   "target": "two-layer self-reviewer",
+   "quote": "According to the GUARD source, the mechanism is to decompose each task into a pre-execution checklist of atomic binary predicates, grade trajectories against it with a two-layer self-reviewer",
+   "verifier": "supported",
+   "verifier_reason": "Quote says trajectories are graded with a two-layer self-reviewer.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "parallel group-relative pooling",
+   "relation": "part_of",
+   "target": "GUARD",
+   "quote": "GUARD turns that into a repeatable loop: analysis by paired regret, proposal by parallel group-relative pooling",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists parallel group-relative pooling as GUARD's proposal stage."
+  },
+  {
+   "source": "GUARD",
+   "relation": "evaluated_on",
+   "target": "Drift Gauntlet",
+   "quote": "GUARD achieves 19/19 non-regressive execution-gated promotions across Drift Gauntlet, EvoHarnessBench, and the professional suites",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GUARD results across Drift Gauntlet."
+  },
+  {
+   "source": "GUARD",
+   "relation": "evaluated_on",
+   "target": "EvoHarnessBench",
+   "quote": "GUARD achieves 19/19 non-regressive execution-gated promotions across Drift Gauntlet, EvoHarnessBench, and the professional suites",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GUARD results across EvoHarnessBench."
+  },
+  {
+   "source": "dense execution-trace judge",
+   "relation": "contrasts_with",
+   "target": "oracle",
+   "quote": "a dense execution-trace judge that picks a harness against the same tasks it is graded on selects 50.0% where an oracle over the same final candidates reaches 64.0%",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts judge's 50.0% with oracle's 64.0%."
+  },
+  {
+   "source": "held-out scorer",
+   "relation": "part_of",
+   "target": "harness-evolution",
+   "quote": "the harness-evolution note says the held-out scorer moves from the driver of adaptation to a post-selection check",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes held-out scorer's role within harness-evolution."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Soft-HURT",
+   "relation": "part_of",
+   "target": "GUARD",
+   "quote": "GUARD turns that into a repeatable loop: analysis by paired regret, proposal by parallel group-relative pooling (two candidates beats sequential search and cuts rejected gate rounds by 64%), and promotion gated by Soft-HURT",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says Soft-HURT gates promotion, i.e. is used, not part_of."
+  }
+ ]
+}

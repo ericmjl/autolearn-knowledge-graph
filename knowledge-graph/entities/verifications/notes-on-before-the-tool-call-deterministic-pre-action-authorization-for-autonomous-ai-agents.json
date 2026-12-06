@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-before-the-tool-call-deterministic-pre-action-authorization-for-autonomous-ai-agents",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 1012,
+ "completion_tokens": 381,
+ "reasoning_tokens": 251,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.3,
+ "completion_tokens_all": 381,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "OAP",
+   "relation": "uses",
+   "target": "before_tool_call hook",
+   "verdict": "supported",
+   "reason": "OAP intercepts tool calls in a before_tool_call hook."
+  },
+  {
+   "id": 1,
+   "source": "OAP",
+   "relation": "evaluated_on",
+   "target": "Vault adversarial testbed",
+   "verdict": "supported",
+   "reason": "OAP policy is tested in the Vault adversarial testbed."
+  },
+  {
+   "id": 2,
+   "source": "OAP v1.1 draft",
+   "relation": "improves_on",
+   "target": "OAP",
+   "verdict": "supported",
+   "reason": "v1.1 draft adds sliding-window policy packs, extending OAP."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "note": "graduate-saturated-capability-tasks-on-discrimination-not-mean-pass-rate",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1133,
+ "completion_tokens": 1320,
+ "reasoning_tokens": 1078,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 41.0,
+ "completion_tokens_all": 1320,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "capability suite",
+   "relation": "measured_by",
+   "target": "mean pass rate",
+   "verdict": "supported",
+   "reason": "Quote says the capability suite reports 0.98 mean pass rate."
+  },
+  {
+   "id": 1,
+   "source": "capability suite",
+   "relation": "measured_by",
+   "target": "separation",
+   "verdict": "supported",
+   "reason": "Quote says the suite reports 0.01 separation."
+  },
+  {
+   "id": 2,
+   "source": "saturation",
+   "relation": "contrasts_with",
+   "target": "headline failure",
+   "verdict": "supported",
+   "reason": "Quote contrasts saturation with headline failure via \"not\"."
+  },
+  {
+   "id": 3,
+   "source": "harness version drift",
+   "relation": "part_of",
+   "target": "contamination",
+   "verdict": "supported",
+   "reason": "Harness version drift is listed among contamination causes."
+  },
+  {
+   "id": 4,
+   "source": "mini-SWE-agent",
+   "relation": "part_of",
+   "target": "harness version drift",
+   "verdict": "co_mention",
+   "reason": "Mini-SWE-agent is an example within harness version drift, not a component."
+  },
+  {
+   "id": 5,
+   "source": "mini-SWE-agent",
+   "relation": "uses",
+   "target": "tool calling",
+   "verdict": "supported",
+   "reason": "Quote states mini-SWE-agent 2.x uses tool calling."
+  }
+ ]
+}

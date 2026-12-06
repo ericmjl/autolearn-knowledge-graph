@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-stateful-context-pruning-for-long-horizon-agents",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 997,
+ "completion_tokens": 431,
+ "reasoning_tokens": 262,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.6,
+ "completion_tokens_all": 431,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "stateful, budgeted pruning",
+   "relation": "contrasts_with",
+   "target": "single summarizing pass",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts pruning \"rather than\" a single summarizing pass."
+  },
+  {
+   "id": 1,
+   "source": "sliding-window truncation",
+   "relation": "contrasts_with",
+   "target": "semantic summary generation",
+   "verdict": "supported",
+   "reason": "Quote sets semantic summary generation (blocks) against sliding-window truncation (keeps running)."
+  },
+  {
+   "id": 2,
+   "source": "background summarizer",
+   "relation": "uses",
+   "target": "vector store",
+   "verdict": "supported",
+   "reason": "Quote says the background summarizer writes to a vector store."
+  },
+  {
+   "id": 3,
+   "source": "retrieval failure",
+   "relation": "depends_on",
+   "target": "raw-log fallback",
+   "verdict": "supported",
+   "reason": "Quote says retrieval failure needs a raw-log fallback."
+  }
+ ]
+}

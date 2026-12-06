@@ -1,0 +1,93 @@
+{
+ "note": "notes-on-trueforge-context-compaction-explained",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c070e5164ce4c7c3",
+ "extracted_at": "2026-12-05T13:21:20-05:00",
+ "prompt_tokens": 1696,
+ "completion_tokens": 5053,
+ "reasoning_tokens": 4520,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 113.6,
+ "completion_tokens_all": 5053,
+ "entities": [
+  {
+   "name": "compaction",
+   "type": "Concept",
+   "quote": "Monitor compaction frequency, compression ratio, post-compaction error rate"
+  },
+  {
+   "name": "compression ratio",
+   "type": "Metric",
+   "quote": "Monitor compaction frequency, compression ratio, post-compaction error rate"
+  },
+  {
+   "name": "post-compaction error rate",
+   "type": "Metric",
+   "quote": "Monitor compaction frequency, compression ratio, post-compaction error rate"
+  },
+  {
+   "name": "persisted event history",
+   "type": "Concept",
+   "quote": "It distinguishes the persisted event history from the compacted working representation"
+  },
+  {
+   "name": "compacted working representation",
+   "type": "Concept",
+   "quote": "It distinguishes the persisted event history from the compacted working representation"
+  },
+  {
+   "name": "Human corrections",
+   "type": "Concept",
+   "quote": "Human corrections must survive the boundary as explicit state transitions"
+  },
+  {
+   "name": "external side effects",
+   "type": "Concept",
+   "quote": "external side effects must be reconciled rather than trusted from the summary"
+  },
+  {
+   "name": "TrueForge article",
+   "type": "Paper",
+   "quote": "The TrueForge article explains context compaction as the state transition"
+  }
+ ],
+ "relations": [
+  {
+   "source": "persisted event history",
+   "relation": "contrasts_with",
+   "target": "compacted working representation",
+   "quote": "It distinguishes the persisted event history from the compacted working representation",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly distinguishes persisted event history from compacted working representation."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "compaction",
+   "relation": "measured_by",
+   "target": "compression ratio",
+   "quote": "Monitor compaction frequency, compression ratio, post-compaction error rate",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote lists compression ratio among metrics to monitor; does not assert measurement."
+  },
+  {
+   "source": "compaction",
+   "relation": "measured_by",
+   "target": "post-compaction error rate",
+   "quote": "Monitor compaction frequency, compression ratio, post-compaction error rate",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote lists post-compaction error rate among metrics to monitor; no measurement assertion."
+  }
+ ]
+}

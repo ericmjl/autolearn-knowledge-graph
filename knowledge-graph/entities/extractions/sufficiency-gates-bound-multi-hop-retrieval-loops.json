@@ -1,0 +1,143 @@
+{
+ "note": "sufficiency-gates-bound-multi-hop-retrieval-loops",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "22abe640b4baa90f",
+ "extracted_at": "2026-12-05T23:44:24-05:00",
+ "prompt_tokens": 1474,
+ "completion_tokens": 8045,
+ "reasoning_tokens": 6972,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 134.2,
+ "completion_tokens_all": 8045,
+ "entities": [
+  {
+   "name": "Sufficiency gates",
+   "type": "Concept",
+   "quote": "Sufficiency gates bound multi-hop retrieval loops by turning the gate into the loop's termination condition."
+  },
+  {
+   "name": "Multi-hop retrieval loops",
+   "type": "Concept",
+   "quote": "Sufficiency gates bound multi-hop retrieval loops by turning the gate into the loop's termination condition."
+  },
+  {
+   "name": "Agentic RAG",
+   "type": "Method",
+   "quote": "Agentic RAG decomposes the question with ReAct-style next-gap checks"
+  },
+  {
+   "name": "Standard RAG",
+   "type": "Concept",
+   "quote": "Standard RAG cannot do this, because its one context window never gets a chance to re-check itself"
+  },
+  {
+   "name": "SQL warehouses",
+   "type": "Tool",
+   "quote": "fans out across SQL warehouses, search indexes, and time-series tools"
+  },
+  {
+   "name": "short- and long-term memory",
+   "type": "Concept",
+   "quote": "carries retrieval state in short- and long-term memory"
+  },
+  {
+   "name": "MAX_HOPS",
+   "type": "Concept",
+   "quote": "MAX_HOPS and a token budget give a worst case you can name"
+  },
+  {
+   "name": "two-stage gate",
+   "type": "Concept",
+   "quote": "Together they form a two-stage gate, one in the loop and one at the last step."
+  },
+  {
+   "name": "false-pass regime",
+   "type": "Concept",
+   "quote": "the false-pass regime in multi-hop where no single passage contains the full answer"
+  },
+  {
+   "name": "cheap classifier",
+   "type": "Method",
+   "quote": "a cheap classifier should route most traffic to standard single-hop RAG"
+  },
+  {
+   "name": "hops per query",
+   "type": "Metric",
+   "quote": "Track hops per query, tool selection precision, redundant retrieval rate, and how often the gate fires"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Agentic RAG",
+   "relation": "uses",
+   "target": "SQL warehouses",
+   "quote": "Agentic RAG decomposes the question with ReAct-style next-gap checks, fans out across SQL warehouses, search indexes, and time-series tools in their native language, and carries retrieval state in short- and long-term memory so hop three does not re-fetch hop one.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Agentic RAG fans out across SQL warehouses, actively using them.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Agentic RAG",
+   "relation": "uses",
+   "target": "short- and long-term memory",
+   "quote": "Agentic RAG decomposes the question with ReAct-style next-gap checks, fans out across SQL warehouses, search indexes, and time-series tools in their native language, and carries retrieval state in short- and long-term memory so hop three does not re-fetch hop one.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Agentic RAG carries retrieval state in short- and long-term memory.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "ReAct",
+    "type": "Method",
+    "quote": "Agentic RAG decomposes the question with ReAct-style next-gap checks"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Agentic RAG",
+    "relation": "uses",
+    "target": "ReAct",
+    "quote": "Agentic RAG decomposes the question with ReAct-style next-gap checks"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Agentic RAG",
+    "relation": "uses",
+    "target": "search indexes",
+    "quote": "Agentic RAG decomposes the question with ReAct-style next-gap checks, fans out across SQL warehouses, search indexes, and time-series tools in their native language, and carries retrieval state in short- and long-term memory so hop three does not re-fetch hop one."
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Agentic RAG",
+    "relation": "uses",
+    "target": "time-series tools",
+    "quote": "Agentic RAG decomposes the question with ReAct-style next-gap checks, fans out across SQL warehouses, search indexes, and time-series tools in their native language, and carries retrieval state in short- and long-term memory so hop three does not re-fetch hop one."
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

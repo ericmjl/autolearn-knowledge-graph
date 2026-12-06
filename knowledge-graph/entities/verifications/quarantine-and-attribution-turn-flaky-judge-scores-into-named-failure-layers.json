@@ -1,0 +1,54 @@
+{
+ "note": "quarantine-and-attribution-turn-flaky-judge-scores-into-named-failure-layers",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1073,
+ "completion_tokens": 836,
+ "reasoning_tokens": 622,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.8,
+ "completion_tokens_all": 836,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "quarantine and attribution",
+   "relation": "uses",
+   "target": "flaky judge scores",
+   "verdict": "supported",
+   "reason": "Quote says quarantine and attribution turn flaky judge scores into named failure layers."
+  },
+  {
+   "id": 1,
+   "source": "decomposition before retries",
+   "relation": "uses",
+   "target": "variance root-cause tree",
+   "verdict": "co_mention",
+   "reason": "Both appear, but quote does not say decomposition before retries uses the tree."
+  },
+  {
+   "id": 2,
+   "source": "repeat matrix",
+   "relation": "uses",
+   "target": "cache-bypassing repeats",
+   "verdict": "supported",
+   "reason": "Repeat matrix context includes cache-bypassing repeats as part of locating variance."
+  },
+  {
+   "id": 3,
+   "source": "decision policy",
+   "relation": "contrasts_with",
+   "target": "mean cutoff",
+   "verdict": "supported",
+   "reason": "Decision policy replaces the mean cutoff, setting them as alternatives."
+  },
+  {
+   "id": 4,
+   "source": "CI gate",
+   "relation": "uses",
+   "target": "grader call",
+   "verdict": "supported",
+   "reason": "CI gate is the agent loop that consumes the grader call result."
+  }
+ ]
+}

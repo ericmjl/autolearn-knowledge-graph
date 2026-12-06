@@ -1,0 +1,105 @@
+{
+ "note": "high-abstention-means-the-holdout-is-not-certifying-the-judge",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ecf3d98d78a6f047",
+ "extracted_at": "2026-12-04T09:19:41-05:00",
+ "prompt_tokens": 1419,
+ "completion_tokens": 4009,
+ "reasoning_tokens": 3231,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 72.2,
+ "completion_tokens_all": 4009,
+ "entities": [
+  {
+   "name": "GAUGE",
+   "type": "Paper",
+   "quote": "In the GAUGE audit, human-anchored persona reweighting lifted in-sample ranking validity from rho=0.71 to 0.80"
+  },
+  {
+   "name": "recalibration",
+   "type": "Concept",
+   "quote": "recalibration can raise an in-sample score while the region it certifies stays narrower than the decision it feeds"
+  },
+  {
+   "name": "abstention",
+   "type": "Concept",
+   "quote": "abstention is the falsifier of the holdout's claim"
+  },
+  {
+   "name": "holdout",
+   "type": "Concept",
+   "quote": "the independent holdout answers reliability questions, not whether the judge's inputs carry the evidence"
+  },
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "GAUGE: When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents"
+  },
+  {
+   "name": "rho",
+   "type": "Metric",
+   "quote": "lifted in-sample ranking validity from rho=0.71 to 0.80, then fell to rho=0.68 under leave-one-stratum-out"
+  },
+  {
+   "name": "near-equal error rate",
+   "type": "Metric",
+   "quote": "a four-judge average exactly reproduced the best single judge's 31% near-equal error rate rather than beating it"
+  },
+  {
+   "name": "satisfied-but-failed rate",
+   "type": "Metric",
+   "quote": "The gate also pairs human-validated satisfaction with a 57.5% satisfied-but-failed rate"
+  },
+  {
+   "name": "free completion tripwire",
+   "type": "Method",
+   "quote": "Diagnose the inputs, run the free completion tripwire, and re-audit on trigger"
+  },
+  {
+   "name": "re-audit on triggers",
+   "type": "Method",
+   "quote": "re-audit on triggers (judge or simulator change, candidate-pool shift, near-equal candidate set), not on a calendar"
+  }
+ ],
+ "relations": [
+  {
+   "source": "abstention",
+   "relation": "contrasts_with",
+   "target": "holdout",
+   "quote": "abstention is the falsifier of the holdout's claim",
+   "verifier": "supported",
+   "verifier_reason": "Quote says abstention falsifies the holdout's claim, setting them against each other."
+  },
+  {
+   "source": "holdout",
+   "relation": "contrasts_with",
+   "target": "satisfied-but-failed rate",
+   "quote": "The gate also pairs human-validated satisfaction with a 57.5% satisfied-but-failed rate, so the holdout can look clean while the judge certifies the wrong construct",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts a clean-looking holdout with the satisfied-but-failed rate revealing the wrong construct."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 3
+ },
+ "checks_version": "c3",
+ "rejected_by_verifier": [
+  {
+   "source": "GAUGE",
+   "relation": "uses",
+   "target": "rho",
+   "quote": "In the GAUGE audit, human-anchored persona reweighting lifted in-sample ranking validity from rho=0.71 to 0.80",
+   "verifier": "co_mention",
+   "verifier_reason": "rho is a reported metric/statistic, not a tool or method GAUGE uses.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

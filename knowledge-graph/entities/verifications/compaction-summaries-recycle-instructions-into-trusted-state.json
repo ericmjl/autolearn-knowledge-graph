@@ -1,0 +1,38 @@
+{
+ "note": "compaction-summaries-recycle-instructions-into-trusted-state",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 959,
+ "completion_tokens": 470,
+ "reasoning_tokens": 321,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 6.4,
+ "completion_tokens_all": 470,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Pydantic AI",
+   "relation": "uses",
+   "target": "compaction",
+   "verdict": "supported",
+   "reason": "Pydantic AI sends a compaction part, actively employing compaction."
+  },
+  {
+   "id": 1,
+   "source": "OpenAI /responses/compact",
+   "relation": "uses",
+   "target": "compaction",
+   "verdict": "co_mention",
+   "reason": "Quote only names OpenAI's /responses/compact as a provider-native API; no use asserted."
+  },
+  {
+   "id": 2,
+   "source": "Anthropic on-demand compaction",
+   "relation": "uses",
+   "target": "compaction",
+   "verdict": "co_mention",
+   "reason": "Quote only names Anthropic's on-demand compaction; no use of compaction asserted."
+  }
+ ]
+}

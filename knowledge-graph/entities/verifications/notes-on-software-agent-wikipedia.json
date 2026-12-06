@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-software-agent-wikipedia",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 928,
+ "completion_tokens": 411,
+ "reasoning_tokens": 314,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.7,
+ "completion_tokens_all": 411,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Bots",
+   "relation": "uses",
+   "target": "user-agent HTTP header",
+   "verdict": "supported",
+   "reason": "Quote says bots should identify themselves in the user-agent HTTP header, i.e., use it."
+  },
+  {
+   "id": 1,
+   "source": "skills erosion",
+   "relation": "part_of",
+   "target": "organizational and cultural risks",
+   "verdict": "supported",
+   "reason": "Skills erosion is listed among the organizational and cultural risks agents carry."
+  }
+ ]
+}

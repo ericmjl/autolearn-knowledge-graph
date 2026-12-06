@@ -1,0 +1,97 @@
+{
+ "note": "test-scopes-mirror-eval-layers",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "18ee6e4c0fbcea0b",
+ "extracted_at": "2026-12-05T23:51:42-05:00",
+ "prompt_tokens": 1323,
+ "completion_tokens": 4620,
+ "reasoning_tokens": 4088,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 245.6,
+ "completion_tokens_all": 16620,
+ "entities": [
+  {
+   "name": "Test scopes",
+   "type": "Concept",
+   "quote": "Start by enumerating the product's test scopes, then assign each to an eval layer with its own cadence"
+  },
+  {
+   "name": "eval layer",
+   "type": "Concept",
+   "quote": "assign each to an eval layer with its own cadence"
+  },
+  {
+   "name": "agent loop",
+   "type": "Concept",
+   "quote": "An agent loop benefits the same way"
+  },
+  {
+   "name": "CI",
+   "type": "Tool",
+   "quote": "wire each layer into CI as a separate step"
+  },
+  {
+   "name": "unit-scope check",
+   "type": "Concept",
+   "quote": "a unit-scope check inside the loop"
+  },
+  {
+   "name": "A/B testing",
+   "type": "Method",
+   "quote": "A/B testing reserved for significant changes"
+  },
+  {
+   "name": "layered evals",
+   "type": "Concept",
+   "quote": "layered evals work best split across separate calls"
+  },
+  {
+   "name": "single-test mistake",
+   "type": "Concept",
+   "quote": "exactly the single-test mistake the taxonomy warns against"
+  }
+ ],
+ "relations": [
+  {
+   "source": "agent loop",
+   "relation": "uses",
+   "target": "unit-scope check",
+   "quote": "An agent loop benefits the same way: a unit-scope check inside the loop, a structural check at the task boundary, and a cohort check on significant changes.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places a unit-scope check inside the agent loop, asserting the loop uses it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Test scopes",
+   "relation": "part_of",
+   "target": "eval layer",
+   "quote": "Start by enumerating the product's test scopes, then assign each to an eval layer with its own cadence",
+   "verifier": "supported",
+   "verifier_reason": "Quote says each test scope is assigned to an eval layer, indicating membership in the eval layer."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "eval layer",
+    "relation": "part_of",
+    "target": "CI",
+    "quote": "wire each layer into CI as a separate step"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

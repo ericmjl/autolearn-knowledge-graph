@@ -1,0 +1,62 @@
+{
+ "note": "capability-evals-climb-regression-suites-hold-the-line",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1066,
+ "completion_tokens": 760,
+ "reasoning_tokens": 518,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.7,
+ "completion_tokens_all": 760,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Capability evals",
+   "relation": "part_of",
+   "target": "two-stage stack",
+   "verdict": "supported",
+   "reason": "Quote says capability evals run as part of the two-stage stack."
+  },
+  {
+   "id": 1,
+   "source": "Regression evals",
+   "relation": "part_of",
+   "target": "two-stage stack",
+   "verdict": "supported",
+   "reason": "Quote says regression evals run as part of the two-stage stack."
+  },
+  {
+   "id": 2,
+   "source": "Capability evals",
+   "relation": "contrasts_with",
+   "target": "Regression evals",
+   "verdict": "supported",
+   "reason": "Quote sets low-pass capability runs against high-pass regression suites."
+  },
+  {
+   "id": 3,
+   "source": "three levels",
+   "relation": "proposed_by",
+   "target": "Husain",
+   "verdict": "supported",
+   "reason": "Quote attributes the three levels to Husain."
+  },
+  {
+   "id": 4,
+   "source": "A/B testing",
+   "relation": "part_of",
+   "target": "three levels",
+   "verdict": "supported",
+   "reason": "Quote lists A/B testing among Husain's three levels."
+  },
+  {
+   "id": 5,
+   "source": "Anthropic's eval guide",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "Quote identifies the guide as Anthropic's, implying Anthropic authored it."
+  }
+ ]
+}

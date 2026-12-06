@@ -1,0 +1,153 @@
+{
+ "note": "multi-agent-graphs-bottleneck-at-coordination-not-at-decomposition",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "81c6cb94fd31d770",
+ "extracted_at": "2026-12-05T05:17:06-05:00",
+ "seconds": 597.2,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 6726,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "coordination",
+   "type": "Concept",
+   "quote": "Multi-agent graphs bottleneck at coordination, not at decomposition"
+  },
+  {
+   "name": "decomposition",
+   "type": "Concept",
+   "quote": "Multi-agent graphs bottleneck at coordination, not at decomposition"
+  },
+  {
+   "name": "Google DeepMind",
+   "type": "Organization",
+   "quote": "Google DeepMind's December 2025 study ran 180 controlled configurations across five architectures and three model families"
+  },
+  {
+   "name": "Google DeepMind's December 2025 study",
+   "type": "Paper",
+   "quote": "Google DeepMind's December 2025 study ran 180 controlled configurations across five architectures and three model families"
+  },
+  {
+   "name": "sequential-reasoning tasks",
+   "type": "Concept",
+   "quote": "found 39 to 70 percent degradation in sequential-reasoning tasks across every multi-agent setup"
+  },
+  {
+   "name": "independent agents",
+   "type": "Concept",
+   "quote": "17x error amplification from independent agents, versus over 80 percent gains from centralized coordination on genuinely parallel tasks"
+  },
+  {
+   "name": "centralized coordination",
+   "type": "Method",
+   "quote": "17x error amplification from independent agents, versus over 80 percent gains from centralized coordination on genuinely parallel tasks"
+  },
+  {
+   "name": "StrongDM",
+   "type": "Organization",
+   "quote": "StrongDM runs a Level 5 pipeline where holdout behavioral scenarios live outside the codebase"
+  },
+  {
+   "name": "Level 5 pipeline",
+   "type": "Method",
+   "quote": "StrongDM runs a Level 5 pipeline where holdout behavioral scenarios live outside the codebase"
+  },
+  {
+   "name": "holdout behavioral scenarios",
+   "type": "Concept",
+   "quote": "StrongDM runs a Level 5 pipeline where holdout behavioral scenarios live outside the codebase"
+  },
+  {
+   "name": "single-agent baseline",
+   "type": "Concept",
+   "quote": "first measure the single-agent baseline and the task's decomposition shape"
+  },
+  {
+   "name": "two-stage test",
+   "type": "Method",
+   "quote": "the boundary reads as a two-stage test: first measure the single-agent baseline and the task's decomposition shape"
+  },
+  {
+   "name": "Karim Bhalwani",
+   "type": "Person",
+   "quote": "The Bottleneck Moved. Most Teams Have Not. | Karim Bhalwani"
+  }
+ ],
+ "relations": [
+  {
+   "source": "coordination",
+   "relation": "contrasts_with",
+   "target": "decomposition",
+   "quote": "Multi-agent graphs bottleneck at coordination, not at decomposition",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts coordination with decomposition directly."
+  },
+  {
+   "source": "Google DeepMind's December 2025 study",
+   "relation": "proposed_by",
+   "target": "Google DeepMind",
+   "quote": "Google DeepMind's December 2025 study ran 180 controlled configurations across five architectures and three model families",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the December 2025 study to Google DeepMind."
+  },
+  {
+   "source": "independent agents",
+   "relation": "contrasts_with",
+   "target": "centralized coordination",
+   "quote": "17x error amplification from independent agents, versus over 80 percent gains from centralized coordination on genuinely parallel tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets independent agents against centralized coordination."
+  },
+  {
+   "source": "StrongDM",
+   "relation": "uses",
+   "target": "Level 5 pipeline",
+   "quote": "StrongDM runs a Level 5 pipeline where holdout behavioral scenarios live outside the codebase",
+   "verifier": "supported",
+   "verifier_reason": "Quote says StrongDM runs a Level 5 pipeline.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "two-stage test",
+   "relation": "depends_on",
+   "target": "single-agent baseline",
+   "quote": "the boundary reads as a two-stage test: first measure the single-agent baseline and the task's decomposition shape",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the two-stage test first measures the single-agent baseline."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Google DeepMind's December 2025 study",
+    "relation": "evaluated_on",
+    "target": "sequential-reasoning tasks",
+    "quote": "Google DeepMind's December 2025 study ran 180 controlled configurations across five architectures and three model families, and found 39 to 70 percent degradation in sequential-reasoning tasks across every multi-agent setup"
+   },
+   "reason": "evaluated_on target is Concept"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 13,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Level 5 pipeline",
+   "relation": "uses",
+   "target": "holdout behavioral scenarios",
+   "quote": "StrongDM runs a Level 5 pipeline where holdout behavioral scenarios live outside the codebase",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions holdout scenarios in the pipeline context, not use."
+  }
+ ]
+}

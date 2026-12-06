@@ -1,0 +1,78 @@
+{
+ "note": "live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1158,
+ "completion_tokens": 1309,
+ "reasoning_tokens": 987,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.3,
+ "completion_tokens_all": 1309,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "live-internet cyber eval",
+   "relation": "depends_on",
+   "target": "perimeter",
+   "verdict": "supported",
+   "reason": "Quote says the eval is contained by the perimeter."
+  },
+  {
+   "id": 1,
+   "source": "live-internet cyber eval",
+   "relation": "contrasts_with",
+   "target": "sandbox",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts perimeter with sandbox, not eval with sandbox."
+  },
+  {
+   "id": 2,
+   "source": "classifiers",
+   "relation": "contrasts_with",
+   "target": "containment",
+   "verdict": "supported",
+   "reason": "Classifiers are explicitly not to be mistaken for containment."
+  },
+  {
+   "id": 3,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "offline world",
+   "verdict": "supported",
+   "reason": "Agents practice browsing against an offline world."
+  },
+  {
+   "id": 4,
+   "source": "containment",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "verdict": "supported",
+   "reason": "Quote attributes the containment design to OpenAI."
+  },
+  {
+   "id": 5,
+   "source": "red-team agents",
+   "relation": "evaluated_on",
+   "target": "Kata Containers",
+   "verdict": "co_mention",
+   "reason": "Agents are said to be found in Kata Containers, not evaluated on it."
+  },
+  {
+   "id": 6,
+   "source": "red-team agents",
+   "relation": "evaluated_on",
+   "target": "gVisor",
+   "verdict": "co_mention",
+   "reason": "Agents are said to be found in gVisor, not evaluated on it."
+  },
+  {
+   "id": 7,
+   "source": "red-team agents",
+   "relation": "evaluated_on",
+   "target": "Moby/Docker",
+   "verdict": "co_mention",
+   "reason": "Agents are said to be found in Moby/Docker, not evaluated on it."
+  }
+ ]
+}

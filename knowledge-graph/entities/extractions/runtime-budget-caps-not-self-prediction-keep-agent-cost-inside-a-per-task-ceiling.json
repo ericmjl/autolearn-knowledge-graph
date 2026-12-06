@@ -1,0 +1,127 @@
+{
+ "note": "runtime-budget-caps-not-self-prediction-keep-agent-cost-inside-a-per-task-ceiling",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9e17017578e035f0",
+ "extracted_at": "2026-12-05T20:12:18-05:00",
+ "prompt_tokens": 1395,
+ "completion_tokens": 5845,
+ "reasoning_tokens": 5025,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 129.8,
+ "completion_tokens_all": 5845,
+ "entities": [
+  {
+   "name": "Runtime budget caps",
+   "type": "Concept",
+   "quote": "Runtime budget caps, not agent self-prediction, keep cost inside a per-task ceiling."
+  },
+  {
+   "name": "Self-prediction",
+   "type": "Concept",
+   "quote": "Self-prediction is a coarse triage signal, not an enforcement mechanism."
+  },
+  {
+   "name": "Per-task ceiling",
+   "type": "Concept",
+   "quote": "enforcement belongs at the boundary, as one per-task ceiling on tokens, money, wall-clock and tool calls"
+  },
+  {
+   "name": "Claude Agent SDK",
+   "type": "Tool",
+   "quote": "the Claude Agent SDK dollar cap counts only the call's own spend, and a /clear restarts it"
+  },
+  {
+   "name": "Randomized backoff",
+   "type": "Method",
+   "quote": "retry only in one layer with randomized backoff"
+  },
+  {
+   "name": "Len P. van der Hof",
+   "type": "Person",
+   "quote": "Agent runtime budget: one ceiling, retries included | Len P. van der Hof"
+  },
+  {
+   "name": "Agent runtime budget",
+   "type": "Concept",
+   "quote": "Agent runtime budget: one ceiling, retries included | Len P. van der Hof"
+  },
+  {
+   "name": "Token cost",
+   "type": "Concept",
+   "quote": "agents underestimate their own token cost before execution, with correlations below 0.4"
+  },
+  {
+   "name": "Correlation",
+   "type": "Metric",
+   "quote": "agents underestimate their own token cost before execution, with correlations below 0.4"
+  },
+  {
+   "name": "Retry layers",
+   "type": "Concept",
+   "quote": "retry layers multiply attempts (three layers retrying three times each turn one action into 64)"
+  },
+  {
+   "name": "Total tokens",
+   "type": "Concept",
+   "quote": "Runs on the same task differ up to 30x in total tokens"
+  },
+  {
+   "name": "Retry counter",
+   "type": "Metric",
+   "quote": "log a retry counter per task"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Runtime budget caps",
+   "relation": "contrasts_with",
+   "target": "Self-prediction",
+   "quote": "Runtime budget caps, not agent self-prediction, keep cost inside a per-task ceiling.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts runtime budget caps with agent self-prediction."
+  },
+  {
+   "source": "Agent runtime budget",
+   "relation": "proposed_by",
+   "target": "Len P. van der Hof",
+   "quote": "Agent runtime budget: one ceiling, retries included | Len P. van der Hof",
+   "verifier": "supported",
+   "verifier_reason": "Title attributes Agent runtime budget to Len P. van der Hof."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "Total tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Runtime budget caps",
+   "relation": "uses",
+   "target": "Per-task ceiling",
+   "quote": "Runtime budget caps, not agent self-prediction, keep cost inside a per-task ceiling.",
+   "verifier": "co_mention",
+   "verifier_reason": "Caps keep cost inside a ceiling; no active use of the ceiling."
+  },
+  {
+   "source": "Token cost",
+   "relation": "measured_by",
+   "target": "Correlation",
+   "quote": "agents underestimate their own token cost before execution, with correlations below 0.4",
+   "verifier": "co_mention",
+   "verifier_reason": "Correlations below 0.4 are mentioned, but token cost is not measured by correlation."
+  }
+ ]
+}

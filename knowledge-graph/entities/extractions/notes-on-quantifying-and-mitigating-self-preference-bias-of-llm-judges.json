@@ -1,0 +1,162 @@
+{
+ "note": "notes-on-quantifying-and-mitigating-self-preference-bias-of-llm-judges",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "80fbc330d27d1312",
+ "extracted_at": "2026-12-05T08:27:20-05:00",
+ "prompt_tokens": 1918,
+ "completion_tokens": 5308,
+ "reasoning_tokens": 3934,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 82.3,
+ "completion_tokens_all": 5308,
+ "entities": [
+  {
+   "name": "Self-Preference Bias",
+   "type": "Concept",
+   "quote": "The paper quantifies Self-Preference Bias (SPB), the systematic favoring of a judge's own outputs"
+  },
+  {
+   "name": "PIR",
+   "type": "Metric",
+   "quote": "quantifies SPB as the difference between the Probabilistic Inclination Ratio (PIR) and a Null-PIR baseline"
+  },
+  {
+   "name": "Null-PIR baseline",
+   "type": "Metric",
+   "quote": "quantifies SPB as the difference between the Probabilistic Inclination Ratio (PIR) and a Null-PIR baseline"
+  },
+  {
+   "name": "structured multi-dimensional pairwise forced-choice protocol",
+   "type": "Method",
+   "quote": "It mitigates bias with a structured multi-dimensional pairwise forced-choice protocol (Relevance, Accuracy, Depth, Logic, Clarity), cutting average SPB by 31.5% without retraining"
+  },
+  {
+   "name": "holistic pointwise scoring",
+   "type": "Method",
+   "quote": "Replacing holistic pointwise scoring with pairwise per-dimension choices"
+  },
+  {
+   "name": "LongCat-Flash-Chat",
+   "type": "Tool",
+   "quote": "with LongCat-Flash-Chat recovering 69.9%"
+  },
+  {
+   "name": "DeepSeek-V3.2",
+   "type": "Tool",
+   "quote": "LongCat-Flash-Chat and DeepSeek-V3.2 combine strong quality with high positive SPB"
+  },
+  {
+   "name": "DeepSeek-V3-0324",
+   "type": "Tool",
+   "quote": "DeepSeek-V3-0324 combines top-tier generation with near-zero bias"
+  },
+  {
+   "name": "Qwen3-235B-A22B-Thinking-2507",
+   "type": "Tool",
+   "quote": "Qwen3-235B-A22B-Thinking-2507 reaches beta=0.540 in Explanation tasks"
+  },
+  {
+   "name": "Machiavellian Judges",
+   "type": "Concept",
+   "quote": "Six models called Machiavellian Judges"
+  },
+  {
+   "name": "beta",
+   "type": "Metric",
+   "quote": "Qwen3-235B-A22B-Thinking-2507 reaches beta=0.540 in Explanation tasks"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LongCat-Flash-Chat",
+   "relation": "part_of",
+   "target": "Machiavellian Judges",
+   "quote": "Six models called Machiavellian Judges (e.g. LongCat-Flash-Chat pi=0.87/beta=0.307, DeepSeek-V3.2 pi=0.82/beta=0.226)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists LongCat-Flash-Chat among six models called Machiavellian Judges."
+  },
+  {
+   "source": "DeepSeek-V3.2",
+   "relation": "part_of",
+   "target": "Machiavellian Judges",
+   "quote": "Six models called Machiavellian Judges (e.g. LongCat-Flash-Chat pi=0.87/beta=0.307, DeepSeek-V3.2 pi=0.82/beta=0.226)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists DeepSeek-V3.2 among six models called Machiavellian Judges."
+  },
+  {
+   "source": "DeepSeek-V3-0324",
+   "relation": "contrasts_with",
+   "target": "LongCat-Flash-Chat",
+   "quote": "DeepSeek-V3-0324 combines top-tier generation with near-zero bias while LongCat-Flash-Chat and DeepSeek-V3.2 combine strong quality with high positive SPB",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts DeepSeek-V3-0324 with LongCat-Flash-Chat via \"while\"."
+  },
+  {
+   "source": "DeepSeek-V3.2",
+   "relation": "contrasts_with",
+   "target": "DeepSeek-V3-0324",
+   "quote": "DeepSeek-V3-0324 combines top-tier generation with near-zero bias while LongCat-Flash-Chat and DeepSeek-V3.2 combine strong quality with high positive SPB",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts DeepSeek-V3-0324 with DeepSeek-V3.2 via \"while\"."
+  },
+  {
+   "source": "Qwen3-235B-A22B-Thinking-2507",
+   "relation": "measured_by",
+   "target": "beta",
+   "quote": "Qwen3-235B-A22B-Thinking-2507 reaches beta=0.540 in Explanation tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Qwen3-235B-A22B-Thinking-2507 reaches beta=0.540."
+  },
+  {
+   "source": "LongCat-Flash-Chat",
+   "relation": "measured_by",
+   "target": "beta",
+   "quote": "LongCat-Flash-Chat pi=0.87/beta=0.307",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports LongCat-Flash-Chat beta=0.307."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Self-Preference Bias",
+    "relation": "measured_by",
+    "target": "PIR",
+    "quote": "quantifies SPB as the difference between the Probabilistic Inclination Ratio (PIR) and a Null-PIR baseline"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Self-Preference Bias",
+    "relation": "measured_by",
+    "target": "Null-PIR baseline",
+    "quote": "quantifies SPB as the difference between the Probabilistic Inclination Ratio (PIR) and a Null-PIR baseline"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "structured multi-dimensional pairwise forced-choice protocol",
+    "relation": "improves_on",
+    "target": "holistic pointwise scoring",
+    "quote": "Replacing holistic pointwise scoring with pairwise per-dimension choices (Relevance, Accuracy, Depth, Logic, Clarity) before a majority-vote verdict reduces the average SPB of high-bias models by 31.5%"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

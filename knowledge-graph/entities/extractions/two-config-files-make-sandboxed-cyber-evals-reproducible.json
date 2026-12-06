@@ -1,0 +1,121 @@
+{
+ "note": "two-config-files-make-sandboxed-cyber-evals-reproducible",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "38cdbc8685dbede1",
+ "extracted_at": "2026-12-06T01:39:51-05:00",
+ "prompt_tokens": 1453,
+ "completion_tokens": 4927,
+ "reasoning_tokens": 4097,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 83.9,
+ "completion_tokens_all": 4927,
+ "entities": [
+  {
+   "name": "Inspect Cyber",
+   "type": "Tool",
+   "quote": "The UK AISI's Inspect Cyber collapses the repetitive setup"
+  },
+  {
+   "name": "Inspect platform",
+   "type": "Tool",
+   "quote": "it inherits sandbox environments, custom agents, scoring mechanisms, and policies for human oversight or baselining from the Inspect platform"
+  },
+  {
+   "name": "UK AISI",
+   "type": "Organization",
+   "quote": "The UK AISI's Inspect Cyber collapses the repetitive setup"
+  },
+  {
+   "name": "solvability verification",
+   "type": "Concept",
+   "quote": "it pushes solvability verification as a best practice before any result is trusted"
+  },
+  {
+   "name": "sandbox",
+   "type": "Concept",
+   "quote": "The evergreen says a sandbox is the containment boundary; Inspect Cyber says a sandbox is also the reproducibility boundary"
+  },
+  {
+   "name": "containment boundary",
+   "type": "Concept",
+   "quote": "The evergreen says a sandbox is the containment boundary; Inspect Cyber says a sandbox is also the reproducibility boundary"
+  },
+  {
+   "name": "reproducibility boundary",
+   "type": "Concept",
+   "quote": "The evergreen says a sandbox is the containment boundary; Inspect Cyber says a sandbox is also the reproducibility boundary"
+  },
+  {
+   "name": "deliberate variants",
+   "type": "Concept",
+   "quote": "because the same eval can be run with different prompts and affordances as deliberate variants"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Inspect Cyber",
+   "relation": "uses",
+   "target": "Inspect platform",
+   "quote": "Inspect Cyber operationalizes that containment half at the framework level: it inherits sandbox environments, custom agents, scoring mechanisms, and policies for human oversight or baselining from the Inspect platform",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Inspect Cyber inherits components from the Inspect platform.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Inspect Cyber",
+   "relation": "proposed_by",
+   "target": "UK AISI",
+   "quote": "The UK AISI's Inspect Cyber collapses the repetitive setup",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes Inspect Cyber to UK AISI (\"The UK AISI's Inspect Cyber\")."
+  },
+  {
+   "source": "Inspect Cyber",
+   "relation": "uses",
+   "target": "solvability verification",
+   "quote": "Inspect Cyber operationalizes that containment half at the framework level: it inherits sandbox environments, custom agents, scoring mechanisms, and policies for human oversight or baselining from the Inspect platform, and it pushes solvability verification as a best practice before any result is trusted",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Inspect Cyber pushes solvability verification as a best practice.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "containment boundary",
+   "relation": "contrasts_with",
+   "target": "reproducibility boundary",
+   "quote": "The evergreen says a sandbox is the containment boundary; Inspect Cyber says a sandbox is also the reproducibility boundary",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote contrasts two claims about sandbox, not the two boundaries directly."
+  },
+  {
+   "source": "Inspect Cyber",
+   "relation": "uses",
+   "target": "deliberate variants",
+   "quote": "Inspect Cyber says a sandbox is also the reproducibility boundary, because the same eval can be run with different prompts and affordances as deliberate variants",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions deliberate variants as a reason, not as used by Inspect Cyber."
+  },
+  {
+   "source": "Inspect Cyber",
+   "relation": "uses",
+   "target": "sandbox",
+   "quote": "Inspect Cyber says a sandbox is also the reproducibility boundary",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only reports what Inspect Cyber says about a sandbox."
+  }
+ ]
+}

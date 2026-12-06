@@ -1,0 +1,30 @@
+{
+ "note": "provider-patches-close-the-replay-path-but-leave-old-transcripts-behind",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 913,
+ "completion_tokens": 431,
+ "reasoning_tokens": 337,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.7,
+ "completion_tokens_all": 431,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "reasoning block",
+   "relation": "uses",
+   "target": "global key",
+   "verdict": "co_mention",
+   "reason": "Quote says block is returned under a global key, not that it uses it."
+  },
+  {
+   "id": 1,
+   "source": "encrypted reasoning traces",
+   "relation": "contrasts_with",
+   "target": "session-local memory",
+   "verdict": "supported",
+   "reason": "Quote contrasts trace as replayable channel rather than session-local memory."
+  }
+ ]
+}

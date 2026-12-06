@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 916,
+ "completion_tokens": 629,
+ "reasoning_tokens": 539,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.1,
+ "completion_tokens_all": 629,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "capability suite",
+   "relation": "measured_by",
+   "target": "discrimination",
+   "verdict": "supported",
+   "reason": "Quote says discrimination is the number to watch for a capability suite."
+  },
+  {
+   "id": 1,
+   "source": "mini-SWE-agent",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "verdict": "supported",
+   "reason": "Quote references mini-SWE-agent results on SWE-bench Verified."
+  }
+ ]
+}

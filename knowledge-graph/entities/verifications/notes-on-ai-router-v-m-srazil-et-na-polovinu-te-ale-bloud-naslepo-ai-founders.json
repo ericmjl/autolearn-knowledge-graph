@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-ai-router-v-m-srazil-et-na-polovinu-te-ale-bloud-naslepo-ai-founders",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 979,
+ "completion_tokens": 623,
+ "reasoning_tokens": 500,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.5,
+ "completion_tokens_all": 623,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "confidence escalation",
+   "relation": "contrasts_with",
+   "target": "classifier",
+   "verdict": "supported",
+   "reason": "Quote sets classifier staleness against model-agnostic confidence escalation."
+  },
+  {
+   "id": 1,
+   "source": "classifier",
+   "relation": "uses",
+   "target": "roster of models",
+   "verdict": "supported",
+   "reason": "Quote says classifier is trained against a specific roster of models."
+  },
+  {
+   "id": 2,
+   "source": "routing accuracy",
+   "relation": "contrasts_with",
+   "target": "satisfaction chart",
+   "verdict": "supported",
+   "reason": "Quote contrasts routing metric/accuracy with satisfaction chart discovery."
+  }
+ ]
+}

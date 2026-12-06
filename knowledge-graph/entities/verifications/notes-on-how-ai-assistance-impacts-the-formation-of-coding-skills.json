@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-how-ai-assistance-impacts-the-formation-of-coding-skills",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1275,
+ "completion_tokens": 1213,
+ "reasoning_tokens": 934,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.3,
+ "completion_tokens_all": 1213,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "randomized controlled trial",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "Quote attributes the randomized controlled trial to Anthropic."
+  },
+  {
+   "id": 1,
+   "source": "AI assistance",
+   "relation": "measured_by",
+   "target": "quiz",
+   "verdict": "supported",
+   "reason": "AI group scores on a quiz are reported, showing measurement by quiz."
+  },
+  {
+   "id": 2,
+   "source": "AI assistance",
+   "relation": "measured_by",
+   "target": "Cohen's d",
+   "verdict": "co_mention",
+   "reason": "Cohen's d is reported as a statistic, not a benchmark/test."
+  },
+  {
+   "id": 3,
+   "source": "AI assistance",
+   "relation": "contrasts_with",
+   "target": "hand-coding",
+   "verdict": "supported",
+   "reason": "AI group is explicitly contrasted with hand-coding group."
+  },
+  {
+   "id": 4,
+   "source": "AI delegation",
+   "relation": "measured_by",
+   "target": "quiz",
+   "verdict": "supported",
+   "reason": "AI delegation is tied to average quiz scores under 40%."
+  },
+  {
+   "id": 5,
+   "source": "conceptual inquiry",
+   "relation": "measured_by",
+   "target": "quiz",
+   "verdict": "supported",
+   "reason": "Conceptual inquiry is tied to average quiz scores of 65%+."
+  },
+  {
+   "id": 6,
+   "source": "AI delegation",
+   "relation": "contrasts_with",
+   "target": "conceptual inquiry",
+   "verdict": "supported",
+   "reason": "Low-scoring AI delegation is contrasted with high-scoring conceptual inquiry."
+  }
+ ]
+}

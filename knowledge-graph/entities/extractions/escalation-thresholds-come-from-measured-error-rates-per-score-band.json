@@ -1,0 +1,152 @@
+{
+ "note": "escalation-thresholds-come-from-measured-error-rates-per-score-band",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "391533c4e847bc4f",
+ "extracted_at": "2026-12-04T18:20:57-05:00",
+ "prompt_tokens": 1418,
+ "completion_tokens": 4801,
+ "reasoning_tokens": 3722,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 131.2,
+ "completion_tokens_all": 4801,
+ "entities": [
+  {
+   "name": "Escalation thresholds",
+   "type": "Concept",
+   "quote": "Escalation thresholds must be set from measured error rates per score band"
+  },
+  {
+   "name": "score band",
+   "type": "Concept",
+   "quote": "per score band"
+  },
+  {
+   "name": "Error rate",
+   "type": "Metric",
+   "quote": "the error rate climbs"
+  },
+  {
+   "name": "Accuracy",
+   "type": "Metric",
+   "quote": "reaching 98.8% accuracy"
+  },
+  {
+   "name": "Jev",
+   "type": "Tool",
+   "quote": "with Jev"
+  },
+  {
+   "name": "Opus",
+   "type": "Tool",
+   "quote": "for Opus alone"
+  },
+  {
+   "name": "band mechanism",
+   "type": "Method",
+   "quote": "the band mechanism is a cheap calibrated decision model"
+  },
+  {
+   "name": "Per-task-type thresholds",
+   "type": "Method",
+   "quote": "Per-task-type thresholds, not one global cutoff"
+  },
+  {
+   "name": "global cutoff",
+   "type": "Concept",
+   "quote": "not one global cutoff"
+  },
+  {
+   "name": "OpenRouter guide",
+   "type": "Paper",
+   "quote": "The OpenRouter guide prescribes the exact exercise"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Escalation thresholds",
+   "relation": "depends_on",
+   "target": "score band",
+   "quote": "Escalation thresholds must be set from measured error rates per score band",
+   "verifier": "supported",
+   "verifier_reason": "Thresholds are set per score band from measured error rates."
+  },
+  {
+   "source": "band mechanism",
+   "relation": "improves_on",
+   "target": "Jev",
+   "quote": "the band mechanism is a cheap calibrated decision model that routes only the uncertain band to a frontier judge, reaching 98.8% accuracy on an easy set at $0.88 per 1,000 profiles with Jev, versus 89.1% for Jev alone and 95.1% for Opus alone",
+   "verifier": "supported",
+   "verifier_reason": "Band mechanism reaches 98.8% vs Jev alone at 89.1%."
+  },
+  {
+   "source": "band mechanism",
+   "relation": "measured_by",
+   "target": "Accuracy",
+   "quote": "the band mechanism is a cheap calibrated decision model that routes only the uncertain band to a frontier judge, reaching 98.8% accuracy on an easy set at $0.88 per 1,000 profiles with Jev, versus 89.1% for Jev alone and 95.1% for Opus alone",
+   "verifier": "supported",
+   "verifier_reason": "Band mechanism is reported at 98.8% accuracy."
+  },
+  {
+   "source": "Jev",
+   "relation": "measured_by",
+   "target": "Accuracy",
+   "quote": "reaching 98.8% accuracy on an easy set at $0.88 per 1,000 profiles with Jev, versus 89.1% for Jev alone and 95.1% for Opus alone",
+   "verifier": "supported",
+   "verifier_reason": "Jev alone is reported at 89.1% accuracy."
+  },
+  {
+   "source": "Opus",
+   "relation": "measured_by",
+   "target": "Accuracy",
+   "quote": "reaching 98.8% accuracy on an easy set at $0.88 per 1,000 profiles with Jev, versus 89.1% for Jev alone and 95.1% for Opus alone",
+   "verifier": "supported",
+   "verifier_reason": "Opus alone is reported at 95.1% accuracy."
+  },
+  {
+   "source": "Per-task-type thresholds",
+   "relation": "contrasts_with",
+   "target": "global cutoff",
+   "quote": "Per-task-type thresholds, not one global cutoff, keep the band honest",
+   "verifier": "supported",
+   "verifier_reason": "Per-task-type thresholds are contrasted with one global cutoff."
+  },
+  {
+   "source": "Jev",
+   "relation": "contrasts_with",
+   "target": "Opus",
+   "quote": "versus 89.1% for Jev alone and 95.1% for Opus alone",
+   "verifier": "supported",
+   "verifier_reason": "Jev and Opus are set against each other with accuracy scores."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Escalation thresholds",
+   "relation": "measured_by",
+   "target": "Error rate",
+   "quote": "Escalation thresholds must be set from measured error rates per score band",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says thresholds are set from measured error rates, not measured by them."
+  },
+  {
+   "source": "OpenRouter guide",
+   "relation": "uses",
+   "target": "Error rate",
+   "quote": "The OpenRouter guide prescribes the exact exercise: run a sample of requests through the cheap model with a structured confidence field, group by band, and place the cutoff where the error rate climbs",
+   "verifier": "supported",
+   "verifier_reason": "Guide prescribes placing cutoff where the error rate climbs.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "note": "notes-on-does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-knowledge",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b930728518dc416b",
+ "extracted_at": "2026-12-05T00:48:48-05:00",
+ "prompt_tokens": 1823,
+ "completion_tokens": 3860,
+ "reasoning_tokens": 2728,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 65.5,
+ "completion_tokens_all": 3860,
+ "entities": [
+  {
+   "name": "Context-Driven Decomposition",
+   "type": "Method",
+   "quote": "It introduces Context-Driven Decomposition (CDD), a five-step inference-time diagnostic"
+  },
+  {
+   "name": "Standard RAG",
+   "type": "Method",
+   "quote": "Standard RAG reaches 15.0%; CDD reaches 62.0% (±4.3%) under the same probe"
+  },
+  {
+   "name": "TruthfulQA",
+   "type": "Dataset",
+   "quote": "(TruthfulQA, N=500 scored examples, ±3.1%)"
+  },
+  {
+   "name": "Epi-Scale",
+   "type": "Dataset",
+   "quote": "On 2,250 Epi-Scale adversarial records"
+  },
+  {
+   "name": "Gemini-2.5-Flash",
+   "type": "Tool",
+   "quote": "(Gemini-2.5-Flash)"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "Standard RAG reaches only 15.0% accuracy"
+  },
+  {
+   "name": "macro average",
+   "type": "Metric",
+   "quote": "CDD scores 78.1% macro average"
+  },
+  {
+   "name": "harmonic mean",
+   "type": "Metric",
+   "quote": "(72.23% harmonic mean)"
+  },
+  {
+   "name": "sensitivity",
+   "type": "Metric",
+   "quote": "(64.1% sensitivity)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Standard RAG",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Under worst-case misconception injection, Standard RAG reaches only 15.0% accuracy.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Standard RAG reaches 15.0% accuracy."
+  },
+  {
+   "source": "Standard RAG",
+   "relation": "measured_by",
+   "target": "harmonic mean",
+   "quote": "CDD scores 67.2% clean / 78.1% adversarial (72.23% harmonic mean) versus Standard RAG's 84.9% clean / 63.0% adversarial (72.33% harmonic mean)",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Standard RAG's harmonic mean as 72.33%."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Context-Driven Decomposition",
+    "relation": "improves_on",
+    "target": "Standard RAG",
+    "quote": "CDD improves controlled-conflict robustness over Standard RAG."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Context-Driven Decomposition",
+    "relation": "evaluated_on",
+    "target": "Epi-Scale",
+    "quote": "On 2,250 Epi-Scale adversarial records (Gemini-2.5-Flash), CDD scores 78.1% macro average versus 63.0% for Standard RAG."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Context-Driven Decomposition",
+    "relation": "evaluated_on",
+    "target": "TruthfulQA",
+    "quote": "Using the top human misconception as retrieved context (TruthfulQA, N=500 scored examples, ±3.1%), Standard RAG reaches 15.0%; CDD reaches 62.0% (±4.3%) under the same probe."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Context-Driven Decomposition",
+    "relation": "measured_by",
+    "target": "macro average",
+    "quote": "CDD scores 78.1% macro average versus 63.0% for Standard RAG."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Context-Driven Decomposition",
+    "relation": "measured_by",
+    "target": "harmonic mean",
+    "quote": "CDD scores 67.2% clean / 78.1% adversarial (72.23% harmonic mean) versus Standard RAG's 84.9% clean / 63.0% adversarial (72.33% harmonic mean)"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Context-Driven Decomposition",
+    "relation": "measured_by",
+    "target": "sensitivity",
+    "quote": "mistake injection drops CDD accuracy from 78.1% to 28.0% (64.1% sensitivity)"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Gemini-2.5-Flash",
+   "relation": "evaluated_on",
+   "target": "Epi-Scale",
+   "quote": "On 2,250 Epi-Scale adversarial records (Gemini-2.5-Flash), CDD scores 78.1% macro average versus 63.0% for Standard RAG.",
+   "verifier": "co_mention",
+   "verifier_reason": "Epi-Scale and Gemini-2.5-Flash appear together, but scores are for CDD/Standard RAG."
+  }
+ ]
+}

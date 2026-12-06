@@ -1,0 +1,110 @@
+{
+ "note": "compaction-summaries-recycle-instructions-into-trusted-state",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4f9ee56e74af759d",
+ "extracted_at": "2026-12-04T11:47:53-05:00",
+ "prompt_tokens": 1622,
+ "completion_tokens": 3830,
+ "reasoning_tokens": 3010,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 60.2,
+ "completion_tokens_all": 3830,
+ "entities": [
+  {
+   "name": "Compaction summaries",
+   "type": "Concept",
+   "quote": "Compaction summaries recycle instructions into trusted state: a summary the agent writes about its own prior work becomes the context it reads next"
+  },
+  {
+   "name": "compaction",
+   "type": "Concept",
+   "quote": "The mechanism is that compaction is the process agent systems use when they run low on tokens in their context window."
+  },
+  {
+   "name": "trusted state",
+   "type": "Concept",
+   "quote": "untrusted or deliberately injected content in that summary is consumed as its own trusted state"
+  },
+  {
+   "name": "Pydantic AI",
+   "type": "Tool",
+   "quote": "Pydantic AI sends a request-side compaction part as user-voice text inside a <pyai:conversation_summary> block"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Claude Code, Codex, and OpenCode send their own summaries the same way."
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "Claude Code, Codex, and OpenCode send their own summaries the same way."
+  },
+  {
+   "name": "OpenCode",
+   "type": "Tool",
+   "quote": "Claude Code, Codex, and OpenCode send their own summaries the same way."
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI caught this in training: a model undergoing RL, working on updating an HTTP API endpoint, compacted its work"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "The provider-native APIs, OpenAI's /responses/compact and Anthropic's on-demand compaction, stay opaque state"
+  },
+  {
+   "name": "OpenAI /responses/compact",
+   "type": "Tool",
+   "quote": "The provider-native APIs, OpenAI's /responses/compact and Anthropic's on-demand compaction, stay opaque state"
+  },
+  {
+   "name": "Anthropic on-demand compaction",
+   "type": "Tool",
+   "quote": "The provider-native APIs, OpenAI's /responses/compact and Anthropic's on-demand compaction, stay opaque state"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Pydantic AI",
+   "relation": "uses",
+   "target": "compaction",
+   "quote": "Pydantic AI sends a request-side compaction part as user-voice text inside a <pyai:conversation_summary> block",
+   "verifier": "supported",
+   "verifier_reason": "Pydantic AI sends a compaction part, actively employing compaction.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "OpenAI /responses/compact",
+   "relation": "uses",
+   "target": "compaction",
+   "quote": "The provider-native APIs, OpenAI's /responses/compact and Anthropic's on-demand compaction, stay opaque state",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only names OpenAI's /responses/compact as a provider-native API; no use asserted."
+  },
+  {
+   "source": "Anthropic on-demand compaction",
+   "relation": "uses",
+   "target": "compaction",
+   "quote": "The provider-native APIs, OpenAI's /responses/compact and Anthropic's on-demand compaction, stay opaque state",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only names Anthropic's on-demand compaction; no use of compaction asserted."
+  }
+ ]
+}

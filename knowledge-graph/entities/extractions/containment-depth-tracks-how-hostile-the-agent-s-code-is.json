@@ -1,0 +1,131 @@
+{
+ "note": "containment-depth-tracks-how-hostile-the-agent-s-code-is",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6bacff4147ddd899",
+ "extracted_at": "2026-12-04T12:11:26-05:00",
+ "prompt_tokens": 1400,
+ "completion_tokens": 5183,
+ "reasoning_tokens": 4255,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 84.4,
+ "completion_tokens_all": 5183,
+ "entities": [
+  {
+   "name": "Containment depth",
+   "type": "Concept",
+   "quote": "Containment depth should track how hostile the agent's code is"
+  },
+  {
+   "name": "gVisor",
+   "type": "Tool",
+   "quote": "gVisor for LLM-generated code"
+  },
+  {
+   "name": "Firecracker microVMs",
+   "type": "Tool",
+   "quote": "Firecracker microVMs for hostile binaries (~125ms boot, ~5MB overhead, dedicated kernel per workload)"
+  },
+  {
+   "name": "LiteBox",
+   "type": "Tool",
+   "quote": "LiteBox for the thinnest experimental surface"
+  },
+  {
+   "name": "SEV-SNP/TDX",
+   "type": "Tool",
+   "quote": "SEV-SNP/TDX confidential computing for PII"
+  },
+  {
+   "name": "safety-classifiers",
+   "type": "Concept",
+   "quote": "The sampled safety-classifiers note shows that a classifier reads the same environment the agent does"
+  },
+  {
+   "name": "microVM fleet",
+   "type": "Concept",
+   "quote": "whether a microVM fleet actually holds sub-second cold starts"
+  },
+  {
+   "name": "warm-pool idle cost",
+   "type": "Concept",
+   "quote": "warm-pool idle cost decide whether a microVM fleet actually holds sub-second cold starts"
+  },
+  {
+   "name": "CNI/networking overhead",
+   "type": "Concept",
+   "quote": "CNI/networking overhead (up to 263% startup latency at ~400 parallel starts)"
+  }
+ ],
+ "relations": [],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "isolation ladder",
+    "type": "Concept",
+    "quote": "The sandbox source note enumerates the concrete ladder"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "gVisor",
+    "relation": "part_of",
+    "target": "isolation ladder",
+    "quote": "The sandbox source note enumerates the concrete ladder: containers for trusted code, gVisor for LLM-generated code, Firecracker microVMs for hostile binaries"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Firecracker microVMs",
+    "relation": "part_of",
+    "target": "isolation ladder",
+    "quote": "The sandbox source note enumerates the concrete ladder: containers for trusted code, gVisor for LLM-generated code, Firecracker microVMs for hostile binaries"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "LiteBox",
+    "relation": "part_of",
+    "target": "isolation ladder",
+    "quote": "The sandbox source note enumerates the concrete ladder: containers for trusted code, gVisor for LLM-generated code, Firecracker microVMs for hostile binaries (~125ms boot, ~5MB overhead, dedicated kernel per workload), LiteBox for the thinnest experimental surface"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "SEV-SNP/TDX",
+    "relation": "part_of",
+    "target": "isolation ladder",
+    "quote": "The sandbox source note enumerates the concrete ladder: containers for trusted code, gVisor for LLM-generated code, Firecracker microVMs for hostile binaries (~125ms boot, ~5MB overhead, dedicated kernel per workload), LiteBox for the thinnest experimental surface, and SEV-SNP/TDX confidential computing for PII"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "microVM fleet",
+   "relation": "depends_on",
+   "target": "warm-pool idle cost",
+   "quote": "warm-pool idle cost decide whether a microVM fleet actually holds sub-second cold starts",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says warm-pool idle cost decides whether the fleet holds cold starts; no dependency asserted."
+  }
+ ]
+}

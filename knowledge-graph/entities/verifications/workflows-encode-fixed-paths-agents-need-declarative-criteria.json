@@ -1,0 +1,78 @@
+{
+ "note": "workflows-encode-fixed-paths-agents-need-declarative-criteria",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1087,
+ "completion_tokens": 924,
+ "reasoning_tokens": 601,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.5,
+ "completion_tokens_all": 924,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Workflows",
+   "relation": "contrasts_with",
+   "target": "agents",
+   "verdict": "supported",
+   "reason": "Quote sets workflows and agents against each other with \"while\"."
+  },
+  {
+   "id": 1,
+   "source": "agents",
+   "relation": "uses",
+   "target": "declarative success criteria",
+   "verdict": "supported",
+   "reason": "\"agents leverage declarative success criteria\" — leverage = uses."
+  },
+  {
+   "id": 2,
+   "source": "declarative success criteria",
+   "relation": "contrasts_with",
+   "target": "imperative instructions",
+   "verdict": "supported",
+   "reason": "Quote contrasts declarative success criteria vs imperative instructions."
+  },
+  {
+   "id": 3,
+   "source": "Workflows",
+   "relation": "uses",
+   "target": "predefined code paths",
+   "verdict": "supported",
+   "reason": "Workflows are defined as LLMs orchestrated through predefined code paths."
+  },
+  {
+   "id": 4,
+   "source": "agents",
+   "relation": "uses",
+   "target": "feedback loop",
+   "verdict": "supported",
+   "reason": "Agents let LLMs direct processes and tool use in a feedback loop."
+  },
+  {
+   "id": 5,
+   "source": "agents",
+   "relation": "uses",
+   "target": "browser MCP",
+   "verdict": "supported",
+   "reason": "Agents are given goals including \"use a browser MCP\"."
+  },
+  {
+   "id": 6,
+   "source": "Building effective agents",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "The post is identified as the Anthropic post."
+  },
+  {
+   "id": 7,
+   "source": "Karpathy on coding with Claude and leverage",
+   "relation": "proposed_by",
+   "target": "Karpathy",
+   "verdict": "supported",
+   "reason": "The post is identified as Karpathy's X post."
+  }
+ ]
+}

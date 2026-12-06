@@ -1,0 +1,128 @@
+{
+ "note": "notes-on-agent-that-matters-an-attribution-framework-for-multi-agent-llms",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d5076e352958b0af",
+ "extracted_at": "2026-12-04T20:22:08-05:00",
+ "prompt_tokens": 1487,
+ "completion_tokens": 4007,
+ "reasoning_tokens": 3201,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 101.8,
+ "completion_tokens_all": 4007,
+ "entities": [
+  {
+   "name": "Agent That Matters",
+   "type": "Paper",
+   "quote": "Notes on: Agent That Matters: An Attribution Framework for Multi-Agent LLMs"
+  },
+  {
+   "name": "MetaGPT",
+   "type": "Tool",
+   "quote": "Evaluating MetaGPT on HumanEval and MBPP"
+  },
+  {
+   "name": "HumanEval",
+   "type": "Dataset",
+   "quote": "Evaluating MetaGPT on HumanEval and MBPP"
+  },
+  {
+   "name": "MBPP",
+   "type": "Dataset",
+   "quote": "Evaluating MetaGPT on HumanEval and MBPP"
+  },
+  {
+   "name": "Product Manager",
+   "type": "Concept",
+   "quote": "we identify the Product Manager as a dominant veto player"
+  },
+  {
+   "name": "QA Engineer",
+   "type": "Concept",
+   "quote": "the QA Engineer exhibits negligible or negative marginal impact"
+  },
+  {
+   "name": "LOO",
+   "type": "Method",
+   "quote": "Leave-One-Out (LOO) attribution serves as a reliable proxy"
+  },
+  {
+   "name": "Shapley",
+   "type": "Method",
+   "quote": "axiomatic estimators like Shapley and Banzhaf values"
+  },
+  {
+   "name": "Banzhaf",
+   "type": "Method",
+   "quote": "axiomatic estimators like Shapley and Banzhaf values"
+  },
+  {
+   "name": "in-context ablation",
+   "type": "Method",
+   "quote": "in-context ablation via introspective removal fails"
+  },
+  {
+   "name": "exact removal",
+   "type": "Concept",
+   "quote": "fails as a faithful substitute for exact removal"
+  },
+  {
+   "name": "cooperative game",
+   "type": "Concept",
+   "quote": "formalizes MAS collaboration as a cooperative game"
+  }
+ ],
+ "relations": [
+  {
+   "source": "MetaGPT",
+   "relation": "evaluated_on",
+   "target": "HumanEval",
+   "quote": "Evaluating MetaGPT on HumanEval and MBPP",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says \"Evaluating MetaGPT on HumanEval\"."
+  },
+  {
+   "source": "MetaGPT",
+   "relation": "evaluated_on",
+   "target": "MBPP",
+   "quote": "Evaluating MetaGPT on HumanEval and MBPP",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says \"Evaluating MetaGPT on ... MBPP\"."
+  },
+  {
+   "source": "Product Manager",
+   "relation": "contrasts_with",
+   "target": "QA Engineer",
+   "quote": "Product Manager as a dominant veto player, while the QA Engineer exhibits negligible or negative marginal impact",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts dominant Product Manager with negligible/negative QA Engineer."
+  },
+  {
+   "source": "LOO",
+   "relation": "contrasts_with",
+   "target": "in-context ablation",
+   "quote": "leave-one-out (LOO) attribution is a reliable proxy for Shapley and Banzhaf values in hierarchical MAS, and demonstrates that in-context ablation via introspective removal fails",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts reliable LOO with failing in-context ablation."
+  },
+  {
+   "source": "in-context ablation",
+   "relation": "contrasts_with",
+   "target": "exact removal",
+   "quote": "in-context ablation via introspective removal fails as a faithful substitute for exact removal",
+   "verifier": "supported",
+   "verifier_reason": "Quote says in-context ablation fails as substitute for exact removal."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

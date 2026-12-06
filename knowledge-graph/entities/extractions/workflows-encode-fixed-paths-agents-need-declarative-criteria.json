@@ -1,0 +1,155 @@
+{
+ "note": "workflows-encode-fixed-paths-agents-need-declarative-criteria",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2841d9ddd0a23077",
+ "extracted_at": "2026-12-06T02:12:56-05:00",
+ "prompt_tokens": 1316,
+ "completion_tokens": 3687,
+ "reasoning_tokens": 2720,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 69.6,
+ "completion_tokens_all": 3687,
+ "entities": [
+  {
+   "name": "Workflows",
+   "type": "Concept",
+   "quote": "Workflows encode predefined code paths, while agents leverage declarative success criteria rather than imperative instructions."
+  },
+  {
+   "name": "agents",
+   "type": "Concept",
+   "quote": "agents leverage declarative success criteria rather than imperative instructions"
+  },
+  {
+   "name": "declarative success criteria",
+   "type": "Concept",
+   "quote": "agents leverage declarative success criteria rather than imperative instructions"
+  },
+  {
+   "name": "imperative instructions",
+   "type": "Concept",
+   "quote": "agents leverage declarative success criteria rather than imperative instructions"
+  },
+  {
+   "name": "predefined code paths",
+   "type": "Concept",
+   "quote": "workflows are defined as LLMs orchestrated through predefined code paths"
+  },
+  {
+   "name": "feedback loop",
+   "type": "Concept",
+   "quote": "agents let LLMs dynamically direct their own processes and tool use in a feedback loop"
+  },
+  {
+   "name": "Building effective agents",
+   "type": "Paper",
+   "quote": "In the Anthropic post \"Building effective agents,\""
+  },
+  {
+   "name": "Karpathy on coding with Claude and leverage",
+   "type": "Paper",
+   "quote": "Karpathy's X post \"Karpathy on coding with Claude and leverage\" supplies the complementary half"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "In the Anthropic post \"Building effective agents,\""
+  },
+  {
+   "name": "Karpathy",
+   "type": "Person",
+   "quote": "Karpathy's X post \"Karpathy on coding with Claude and leverage\" supplies the complementary half"
+  },
+  {
+   "name": "browser MCP",
+   "type": "Tool",
+   "quote": "write tests first, use a browser MCP, write a naive correct algorithm then optimize it"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Workflows",
+   "relation": "contrasts_with",
+   "target": "agents",
+   "quote": "Workflows encode predefined code paths, while agents leverage declarative success criteria rather than imperative instructions.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets workflows and agents against each other with \"while\"."
+  },
+  {
+   "source": "agents",
+   "relation": "uses",
+   "target": "declarative success criteria",
+   "quote": "agents leverage declarative success criteria rather than imperative instructions",
+   "verifier": "supported",
+   "verifier_reason": "\"agents leverage declarative success criteria\" — leverage = uses.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "declarative success criteria",
+   "relation": "contrasts_with",
+   "target": "imperative instructions",
+   "quote": "agents leverage declarative success criteria rather than imperative instructions",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts declarative success criteria vs imperative instructions."
+  },
+  {
+   "source": "Workflows",
+   "relation": "uses",
+   "target": "predefined code paths",
+   "quote": "workflows are defined as LLMs orchestrated through predefined code paths",
+   "verifier": "supported",
+   "verifier_reason": "Workflows are defined as LLMs orchestrated through predefined code paths.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "agents",
+   "relation": "uses",
+   "target": "feedback loop",
+   "quote": "agents let LLMs dynamically direct their own processes and tool use in a feedback loop",
+   "verifier": "supported",
+   "verifier_reason": "Agents let LLMs direct processes and tool use in a feedback loop.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "agents",
+   "relation": "uses",
+   "target": "browser MCP",
+   "quote": "giving agents goals and success criteria—write tests first, use a browser MCP, write a naive correct algorithm then optimize it",
+   "verifier": "supported",
+   "verifier_reason": "Agents are given goals including \"use a browser MCP\".",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Building effective agents",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "In the Anthropic post \"Building effective agents,\"",
+   "verifier": "supported",
+   "verifier_reason": "The post is identified as the Anthropic post."
+  },
+  {
+   "source": "Karpathy on coding with Claude and leverage",
+   "relation": "proposed_by",
+   "target": "Karpathy",
+   "quote": "Karpathy's X post \"Karpathy on coding with Claude and leverage\" supplies the complementary half",
+   "verifier": "supported",
+   "verifier_reason": "The post is identified as Karpathy's X post."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

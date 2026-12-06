@@ -1,0 +1,136 @@
+{
+ "note": "notes-on-react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2023",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a0fdf800c2af2153",
+ "extracted_at": "2026-12-05T09:13:23-05:00",
+ "prompt_tokens": 1462,
+ "completion_tokens": 4470,
+ "reasoning_tokens": 3236,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 82.7,
+ "completion_tokens_all": 4470,
+ "entities": [
+  {
+   "name": "ReAct",
+   "type": "Method",
+   "quote": "ReAct interleaves reasoning traces and task-specific actions so an LLM can both plan and act, rather than treating reasoning and acting as separate modules."
+  },
+  {
+   "name": "chain-of-thought reasoning",
+   "type": "Method",
+   "quote": "On HotpotQA and Fever, interacting with a simple Wikipedia API helps overcome hallucination and error propagation prevalent in chain-of-thought reasoning."
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "On HotpotQA and Fever, interacting with a simple Wikipedia API helps overcome hallucination and error propagation prevalent in chain-of-thought reasoning."
+  },
+  {
+   "name": "Fever",
+   "type": "Dataset",
+   "quote": "On HotpotQA and Fever, interacting with a simple Wikipedia API helps overcome hallucination and error propagation prevalent in chain-of-thought reasoning."
+  },
+  {
+   "name": "ALFWorld",
+   "type": "Dataset",
+   "quote": "On ALFWorld and WebShop, ReAct outperforms imitation and reinforcement learning methods by absolute success rates of 34% and 10% respectively, using only one or two in-context examples."
+  },
+  {
+   "name": "WebShop",
+   "type": "Dataset",
+   "quote": "On ALFWorld and WebShop, ReAct outperforms imitation and reinforcement learning methods by absolute success rates of 34% and 10% respectively, using only one or two in-context examples."
+  },
+  {
+   "name": "Wikipedia API",
+   "type": "Tool",
+   "quote": "On HotpotQA and Fever, interacting with a simple Wikipedia API helps overcome hallucination and error propagation prevalent in chain-of-thought reasoning."
+  },
+  {
+   "name": "reasoning traces",
+   "type": "Concept",
+   "quote": "ReAct interleaves reasoning traces and task-specific actions so an LLM can both plan and act, rather than treating reasoning and acting as separate modules."
+  },
+  {
+   "name": "absolute success rates",
+   "type": "Metric",
+   "quote": "On ALFWorld and WebShop, ReAct outperforms imitation and reinforcement learning methods by absolute success rates of 34% and 10% respectively, using only one or two in-context examples."
+  },
+  {
+   "name": "ReAct: Synergizing Reasoning and Acting in Language Models",
+   "type": "Paper",
+   "quote": "Notes on: ReAct: Synergizing Reasoning and Acting in Language Models (Yao et al., ICLR 2023)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "ReAct",
+   "relation": "uses",
+   "target": "reasoning traces",
+   "quote": "ReAct interleaves reasoning traces and task-specific actions so an LLM can both plan and act, rather than treating reasoning and acting as separate modules.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ReAct interleaves reasoning traces with actions.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "ReAct",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "quote": "**ReAct reduces hallucination and error propagation.** On HotpotQA and Fever, interacting with a simple Wikipedia API helps overcome hallucination and error propagation prevalent in chain-of-thought reasoning.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places ReAct results on HotpotQA."
+  },
+  {
+   "source": "ReAct",
+   "relation": "evaluated_on",
+   "target": "Fever",
+   "quote": "**ReAct reduces hallucination and error propagation.** On HotpotQA and Fever, interacting with a simple Wikipedia API helps overcome hallucination and error propagation prevalent in chain-of-thought reasoning.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places ReAct results on Fever."
+  },
+  {
+   "source": "ReAct",
+   "relation": "evaluated_on",
+   "target": "ALFWorld",
+   "quote": "On ALFWorld and WebShop, ReAct outperforms imitation and reinforcement learning methods by absolute success rates of 34% and 10% respectively, using only one or two in-context examples.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ReAct outperforms on ALFWorld."
+  },
+  {
+   "source": "ReAct",
+   "relation": "evaluated_on",
+   "target": "WebShop",
+   "quote": "On ALFWorld and WebShop, ReAct outperforms imitation and reinforcement learning methods by absolute success rates of 34% and 10% respectively, using only one or two in-context examples.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ReAct outperforms on WebShop."
+  },
+  {
+   "source": "ReAct",
+   "relation": "measured_by",
+   "target": "absolute success rates",
+   "quote": "On ALFWorld and WebShop, ReAct outperforms imitation and reinforcement learning methods by absolute success rates of 34% and 10% respectively, using only one or two in-context examples.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports absolute success rates as the measure."
+  },
+  {
+   "source": "ReAct",
+   "relation": "contrasts_with",
+   "target": "chain-of-thought reasoning",
+   "quote": "**ReAct reduces hallucination and error propagation.** On HotpotQA and Fever, interacting with a simple Wikipedia API helps overcome hallucination and error propagation prevalent in chain-of-thought reasoning.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts ReAct with chain-of-thought reasoning."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

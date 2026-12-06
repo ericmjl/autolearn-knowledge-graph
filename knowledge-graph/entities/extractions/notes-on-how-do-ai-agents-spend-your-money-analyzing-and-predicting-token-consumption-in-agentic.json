@@ -1,0 +1,191 @@
+{
+ "note": "notes-on-how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "2d69d643da11919f",
+ "extracted_at": "2026-12-05T03:29:03-05:00",
+ "seconds": 599.6,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 6729,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks",
+   "type": "Paper",
+   "quote": "How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks"
+  },
+  {
+   "name": "token consumption",
+   "type": "Concept",
+   "quote": "Analyzing and Predicting Token Consumption in Agentic Coding Tasks"
+  },
+  {
+   "name": "OpenHands",
+   "type": "Tool",
+   "quote": "Researchers ran eight frontier LLMs (Claude Sonnet 3.7/4/4.5, GPT-5, GPT-5.2, Qwen3-Coder-480B, Kimi-K2, Gemini-3-Pro) via OpenHands on SWE-bench Verified"
+  },
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "Researchers ran eight frontier LLMs (Claude Sonnet 3.7/4/4.5, GPT-5, GPT-5.2, Qwen3-Coder-480B, Kimi-K2, Gemini-3-Pro) via OpenHands on SWE-bench Verified"
+  },
+  {
+   "name": "Claude Sonnet 3.7/4/4.5",
+   "type": "Tool",
+   "quote": "Researchers ran eight frontier LLMs (Claude Sonnet 3.7/4/4.5, GPT-5, GPT-5.2, Qwen3-Coder-480B, Kimi-K2, Gemini-3-Pro) via OpenHands on SWE-bench Verified"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "more tokens do not buy more accuracy"
+  },
+  {
+   "name": "Kimi-K2",
+   "type": "Tool",
+   "quote": "Kimi-K2 and Claude Sonnet-4.5 consume over 1.5 million more tokens on average than GPT-5 on the same tasks"
+  },
+  {
+   "name": "Claude Sonnet-4.5",
+   "type": "Tool",
+   "quote": "Kimi-K2 and Claude Sonnet-4.5 consume over 1.5 million more tokens on average than GPT-5 on the same tasks"
+  },
+  {
+   "name": "GPT-5",
+   "type": "Tool",
+   "quote": "Kimi-K2 and Claude Sonnet-4.5 consume over 1.5 million more tokens on average than GPT-5 on the same tasks"
+  },
+  {
+   "name": "GPT-5.2",
+   "type": "Tool",
+   "quote": "GPT-5.2 drops below 6% overhead"
+  },
+  {
+   "name": "Sonnet 4.5",
+   "type": "Tool",
+   "quote": "Self-prediction correlations reach only weak-to-moderate levels (max 0.39 for Sonnet 4.5 output tokens)"
+  },
+  {
+   "name": "Kendall tau_b",
+   "type": "Metric",
+   "quote": "Kendall tau_b between expert difficulty labels and total token usage is only 0.32"
+  },
+  {
+   "name": "correlations",
+   "type": "Metric",
+   "quote": "Self-prediction correlations reach only weak-to-moderate levels (max 0.39 for Sonnet 4.5 output tokens)"
+  },
+  {
+   "name": "overhead",
+   "type": "Metric",
+   "quote": "GPT-5.2 drops below 6% overhead"
+  },
+  {
+   "name": "cache reads",
+   "type": "Concept",
+   "quote": "Cache reads dominate agentic cost across phases and rounds."
+  },
+  {
+   "name": "agentic cost",
+   "type": "Concept",
+   "quote": "Cache reads dominate agentic cost across phases and rounds."
+  },
+  {
+   "name": "self-prediction",
+   "type": "Concept",
+   "quote": "Self-prediction is cheap but noisy."
+  },
+  {
+   "name": "total token usage",
+   "type": "Concept",
+   "quote": "Kendall tau_b between expert difficulty labels and total token usage is only 0.32"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Claude Sonnet 3.7/4/4.5",
+   "relation": "uses",
+   "target": "OpenHands",
+   "quote": "Researchers ran eight frontier LLMs (Claude Sonnet 3.7/4/4.5, GPT-5, GPT-5.2, Qwen3-Coder-480B, Kimi-K2, Gemini-3-Pro) via OpenHands on SWE-bench Verified",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LLMs were run via OpenHands.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Claude Sonnet 3.7/4/4.5",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "quote": "Researchers ran eight frontier LLMs (Claude Sonnet 3.7/4/4.5, GPT-5, GPT-5.2, Qwen3-Coder-480B, Kimi-K2, Gemini-3-Pro) via OpenHands on SWE-bench Verified",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LLMs were run on SWE-bench Verified."
+  },
+  {
+   "source": "Kimi-K2",
+   "relation": "contrasts_with",
+   "target": "GPT-5",
+   "quote": "Kimi-K2 and Claude Sonnet-4.5 consume over 1.5 million more tokens on average than GPT-5 on the same tasks",
+   "verifier": "supported",
+   "verifier_reason": "Kimi-K2 is compared against GPT-5 on token use."
+  },
+  {
+   "source": "Claude Sonnet-4.5",
+   "relation": "contrasts_with",
+   "target": "GPT-5",
+   "quote": "Kimi-K2 and Claude Sonnet-4.5 consume over 1.5 million more tokens on average than GPT-5 on the same tasks",
+   "verifier": "supported",
+   "verifier_reason": "Claude Sonnet-4.5 is compared against GPT-5 on token use."
+  },
+  {
+   "source": "self-prediction",
+   "relation": "measured_by",
+   "target": "correlations",
+   "quote": "Self-prediction correlations reach only weak-to-moderate levels (max 0.39 for Sonnet 4.5 output tokens)",
+   "verifier": "supported",
+   "verifier_reason": "Quote states self-prediction correlations reach weak-to-moderate levels."
+  },
+  {
+   "source": "GPT-5.2",
+   "relation": "measured_by",
+   "target": "overhead",
+   "quote": "GPT-5.2 drops below 6% overhead",
+   "verifier": "supported",
+   "verifier_reason": "Quote states GPT-5.2 drops below 6% overhead."
+  },
+  {
+   "source": "cache reads",
+   "relation": "part_of",
+   "target": "agentic cost",
+   "quote": "Cache reads dominate agentic cost across phases and rounds.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says cache reads dominate agentic cost."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 19,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "total token usage",
+   "relation": "measured_by",
+   "target": "Kendall tau_b",
+   "quote": "Kendall tau_b between expert difficulty labels and total token usage is only 0.32",
+   "verifier": "co_mention",
+   "verifier_reason": "Kendall tau_b is a correlation involving total token usage, not a measurement of it."
+  },
+  {
+   "source": "Sonnet 4.5",
+   "relation": "measured_by",
+   "target": "correlations",
+   "quote": "Self-prediction correlations reach only weak-to-moderate levels (max 0.39 for Sonnet 4.5 output tokens)",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote gives correlation for Sonnet 4.5 output tokens, not Sonnet 4.5 itself."
+  }
+ ]
+}

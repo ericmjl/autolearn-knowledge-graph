@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1192,
+ "completion_tokens": 747,
+ "reasoning_tokens": 455,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.2,
+ "completion_tokens_all": 747,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CHASE",
+   "relation": "evaluated_on",
+   "target": "Syn-Ledger",
+   "verdict": "supported",
+   "reason": "Quote explicitly places CHASE on Syn-Ledger and reports its accuracy."
+  },
+  {
+   "id": 1,
+   "source": "CHASE",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Pro V2",
+   "verdict": "supported",
+   "reason": "Quote ties CHASE harness results to SWE-Bench Pro V2 HARD-51 tasks."
+  },
+  {
+   "id": 2,
+   "source": "CHASE",
+   "relation": "improves_on",
+   "target": "HarnessEvolve",
+   "verdict": "supported",
+   "reason": "Quote states CHASE beats HarnessEvolve after shortcut removal."
+  },
+  {
+   "id": 3,
+   "source": "CHASE",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports CHASE accuracy (38.30%)."
+  },
+  {
+   "id": 4,
+   "source": "HarnessEvolve",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports HarnessEvolve accuracy (18.27%)."
+  },
+  {
+   "id": 5,
+   "source": "CHASE",
+   "relation": "measured_by",
+   "target": "gain",
+   "verdict": "supported",
+   "reason": "Quote reports CHASE gain points (10.48 of 11.43)."
+  },
+  {
+   "id": 6,
+   "source": "HarnessEvolve",
+   "relation": "measured_by",
+   "target": "gain",
+   "verdict": "supported",
+   "reason": "Quote reports HarnessEvolve gain points (8.57 to 3.81)."
+  }
+ ]
+}

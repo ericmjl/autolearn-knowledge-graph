@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-langgraph-multi-agent-workflows-langchain",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1100,
+ "completion_tokens": 844,
+ "reasoning_tokens": 537,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.9,
+ "completion_tokens_all": 844,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "multi-agent workflows",
+   "relation": "uses",
+   "target": "LangGraph",
+   "verdict": "supported",
+   "reason": "Quote says multi-agent workflows are introduced in LangGraph."
+  },
+  {
+   "id": 1,
+   "source": "LangGraph",
+   "relation": "uses",
+   "target": "LangChain",
+   "verdict": "supported",
+   "reason": "Quote says LangGraph is LangChain/LangSmith-integrated."
+  },
+  {
+   "id": 2,
+   "source": "LangGraph",
+   "relation": "contrasts_with",
+   "target": "Autogen",
+   "verdict": "supported",
+   "reason": "Quote contrasts LangGraph's model with Autogen's framing."
+  },
+  {
+   "id": 3,
+   "source": "LangGraph",
+   "relation": "contrasts_with",
+   "target": "CrewAI",
+   "verdict": "supported",
+   "reason": "Quote sets CrewAI and LangGraph against each other."
+  },
+  {
+   "id": 4,
+   "source": "focused agents",
+   "relation": "improves_on",
+   "target": "tool-heavy monoliths",
+   "verdict": "supported",
+   "reason": "Quote states focused agents outperform tool-heavy monoliths."
+  },
+  {
+   "id": 5,
+   "source": "Supervisor pattern",
+   "relation": "uses",
+   "target": "independent scratchpads",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Supervisor pattern uses independent scratchpads."
+  },
+  {
+   "id": 6,
+   "source": "hierarchical teams",
+   "relation": "uses",
+   "target": "LangGraph",
+   "verdict": "supported",
+   "reason": "Quote says hierarchical team nodes are LangGraph objects."
+  },
+  {
+   "id": 7,
+   "source": "hierarchical teams",
+   "relation": "improves_on",
+   "target": "LangChain AgentExecutor",
+   "verdict": "supported",
+   "reason": "Quote says hierarchical teams offer more flexibility than LangChain AgentExecutor."
+  }
+ ]
+}

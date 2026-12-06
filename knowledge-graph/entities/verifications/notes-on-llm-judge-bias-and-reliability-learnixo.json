@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-llm-judge-bias-and-reliability-learnixo",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1235,
+ "completion_tokens": 569,
+ "reasoning_tokens": 351,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.4,
+ "completion_tokens_all": 569,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "position bias",
+   "relation": "part_of",
+   "target": "LLM-as-judge evaluation",
+   "verdict": "supported",
+   "reason": "Quote lists position bias as one of four systematic biases in LLM-as-judge evaluation."
+  },
+  {
+   "id": 1,
+   "source": "verbosity bias",
+   "relation": "part_of",
+   "target": "LLM-as-judge evaluation",
+   "verdict": "supported",
+   "reason": "Quote lists verbosity bias among biases in LLM-as-judge evaluation."
+  },
+  {
+   "id": 2,
+   "source": "self-enhancement bias",
+   "relation": "part_of",
+   "target": "LLM-as-judge evaluation",
+   "verdict": "supported",
+   "reason": "Quote lists self-enhancement bias among biases in LLM-as-judge evaluation."
+  },
+  {
+   "id": 3,
+   "source": "calibration problems",
+   "relation": "part_of",
+   "target": "LLM-as-judge evaluation",
+   "verdict": "supported",
+   "reason": "Quote lists calibration problems among biases in LLM-as-judge evaluation."
+  },
+  {
+   "id": 4,
+   "source": "sycophancy",
+   "relation": "part_of",
+   "target": "LLM-as-judge evaluation",
+   "verdict": "supported",
+   "reason": "Quote lists sycophancy as another bias in LLM-as-judge evaluation."
+  }
+ ]
+}

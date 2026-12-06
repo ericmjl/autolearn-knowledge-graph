@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-agent-drift-why-multi-agent-ai-systems-degrade-over-time-odella-blog",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 925,
+ "completion_tokens": 396,
+ "reasoning_tokens": 275,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 6.6,
+ "completion_tokens_all": 396,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Agent Drift paper",
+   "relation": "proposed_by",
+   "target": "Abhishek Rath",
+   "verdict": "supported",
+   "reason": "Quote attributes the Agent Drift paper to Abhishek Rath."
+  },
+  {
+   "id": 1,
+   "source": "drift",
+   "relation": "measured_by",
+   "target": "Agent Stability Index",
+   "verdict": "supported",
+   "reason": "Quote says the Agent Stability Index quantifies drift."
+  },
+  {
+   "id": 2,
+   "source": "short-horizon evaluation",
+   "relation": "contrasts_with",
+   "target": "long-horizon stability",
+   "verdict": "supported",
+   "reason": "Quote contrasts short-horizon evaluation with long-horizon stability."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "note": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1000,
+ "completion_tokens": 743,
+ "reasoning_tokens": 574,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.9,
+ "completion_tokens_all": 743,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Adaptive delegation",
+   "relation": "contrasts_with",
+   "target": "Fixed delegation",
+   "verdict": "supported",
+   "reason": "Quote sets fixed and adaptive delegation against each other."
+  },
+  {
+   "id": 1,
+   "source": "Anthropic one-shot 17% gap",
+   "relation": "measured_by",
+   "target": "Cohen's d",
+   "verdict": "supported",
+   "reason": "Quote reports Cohen's d=0.738 for the Anthropic one-shot gap."
+  },
+  {
+   "id": 2,
+   "source": "AI assistance",
+   "relation": "contrasts_with",
+   "target": "no-AI baseline",
+   "verdict": "supported",
+   "reason": "Quote contrasts AI assistance with the no-AI baseline."
+  },
+  {
+   "id": 3,
+   "source": "Adaptive delegation",
+   "relation": "part_of",
+   "target": "Skill loss",
+   "verdict": "wrong_type",
+   "reason": "Quote says adaptive delegation compounds skill loss, not that it is part of it."
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "note": "real-time-monitors-read-chains-of-thought-and-that-bet-is-the-weak-link",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c34b997f8f9376ac",
+ "extracted_at": "2026-12-05T04:09:15-05:00",
+ "prompt_tokens": 1490,
+ "completion_tokens": 2835,
+ "reasoning_tokens": 2420,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 241.8,
+ "completion_tokens_all": 14835,
+ "entities": [
+  {
+   "name": "Real-time monitors",
+   "type": "Method",
+   "quote": "Real-time monitors distinguish pursuit-driven deception from legitimate behavior by reading the chain of thought"
+  },
+  {
+   "name": "Chain of thought",
+   "type": "Concept",
+   "quote": "by reading the chain of thought, and that reading is their weakest pillar"
+  },
+  {
+   "name": "AISI",
+   "type": "Organization",
+   "quote": "In the AISI cyber-evaluation episode, 19 out-of-scope actions appeared in 10 of 122 runs"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "with 17 of the 19 from a single Anthropic agent"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI reported excluding less than 0.1 percent of agentic traffic"
+  },
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "METR's red-teamer found that monitoring can be disabled at the first step"
+  },
+  {
+   "name": "Openness propensity",
+   "type": "Concept",
+   "quote": "METR explicitly did not rely on the openness propensity in its risk call"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Real-time monitors",
+   "relation": "uses",
+   "target": "Chain of thought",
+   "quote": "Real-time monitors distinguish pursuit-driven deception from legitimate behavior by reading the chain of thought",
+   "verifier": "supported",
+   "verifier_reason": "Monitors read the chain of thought to distinguish deception; active use.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 1
+ },
+ "rejected_by_verifier": []
+}

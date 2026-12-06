@@ -1,0 +1,158 @@
+{
+ "note": "notes-on-building-harvey-s-mcp-policy-engine",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "11a709d53372c594",
+ "extracted_at": "2026-12-04T09:10:12-05:00",
+ "prompt_tokens": 1688,
+ "completion_tokens": 6169,
+ "reasoning_tokens": 5113,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 300.9,
+ "completion_tokens_all": 18169,
+ "entities": [
+  {
+   "name": "Harvey",
+   "type": "Organization",
+   "quote": "Harvey rebuilt its Connector Library around an MCP Policy Engine"
+  },
+  {
+   "name": "MCP Policy Engine",
+   "type": "Tool",
+   "quote": "Harvey rebuilt its Connector Library around an MCP Policy Engine that enforces runtime controls beyond initial connector review."
+  },
+  {
+   "name": "Connector Library",
+   "type": "Tool",
+   "quote": "Harvey rebuilt its Connector Library around an MCP Policy Engine"
+  },
+  {
+   "name": "Sondera",
+   "type": "Paper",
+   "quote": "It draws on Sondera, Progent, ETDI, and CaMeL ideas"
+  },
+  {
+   "name": "Progent",
+   "type": "Paper",
+   "quote": "It draws on Sondera, Progent, ETDI, and CaMeL ideas"
+  },
+  {
+   "name": "ETDI",
+   "type": "Paper",
+   "quote": "It draws on Sondera, Progent, ETDI, and CaMeL ideas"
+  },
+  {
+   "name": "CaMeL",
+   "type": "Paper",
+   "quote": "It draws on Sondera, Progent, ETDI, and CaMeL ideas"
+  },
+  {
+   "name": "Tool Pinner",
+   "type": "Method",
+   "quote": "The engine splits runtime enforcement into a Tool Pinner that compares advertised catalogs against approved baselines"
+  },
+  {
+   "name": "Rego policies",
+   "type": "Tool",
+   "quote": "judges each proposed call against Harvey's structured tool annotations, call history, and Rego policies (Regorus)"
+  },
+  {
+   "name": "Tool poisoning",
+   "type": "Concept",
+   "quote": "In a tool poisoning attack, malicious instructions embedded in a tool's definition redirect the agent's behavior"
+  },
+  {
+   "name": "Rug-pull",
+   "type": "Concept",
+   "quote": "in a rug-pull attack, a server introduces malicious changes after it has been approved"
+  },
+  {
+   "name": "Read/write labels",
+   "type": "Concept",
+   "quote": "Read/write labels do not capture a tool's blast radius."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Harvey",
+   "relation": "uses",
+   "target": "MCP Policy Engine",
+   "quote": "Harvey rebuilt its Connector Library around an MCP Policy Engine",
+   "verifier": "supported",
+   "verifier_reason": "Harvey rebuilt its Connector Library around an MCP Policy Engine, indicating Harvey uses it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "MCP Policy Engine",
+   "relation": "uses",
+   "target": "Sondera",
+   "quote": "Harvey rebuilt its Connector Library around an MCP Policy Engine that enforces runtime controls beyond initial connector review. It draws on Sondera, Progent, ETDI, and CaMeL ideas",
+   "verifier": "supported",
+   "verifier_reason": "MCP Policy Engine \"draws on Sondera\" ideas, indicating it uses Sondera.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "MCP Policy Engine",
+   "relation": "uses",
+   "target": "Progent",
+   "quote": "Harvey rebuilt its Connector Library around an MCP Policy Engine that enforces runtime controls beyond initial connector review. It draws on Sondera, Progent, ETDI, and CaMeL ideas",
+   "verifier": "supported",
+   "verifier_reason": "MCP Policy Engine \"draws on Progent\" ideas, indicating it uses Progent.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "MCP Policy Engine",
+   "relation": "uses",
+   "target": "ETDI",
+   "quote": "Harvey rebuilt its Connector Library around an MCP Policy Engine that enforces runtime controls beyond initial connector review. It draws on Sondera, Progent, ETDI, and CaMeL ideas",
+   "verifier": "supported",
+   "verifier_reason": "MCP Policy Engine \"draws on ETDI\" ideas, indicating it uses ETDI.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "MCP Policy Engine",
+   "relation": "uses",
+   "target": "CaMeL",
+   "quote": "Harvey rebuilt its Connector Library around an MCP Policy Engine that enforces runtime controls beyond initial connector review. It draws on Sondera, Progent, ETDI, and CaMeL ideas",
+   "verifier": "supported",
+   "verifier_reason": "MCP Policy Engine \"draws on CaMeL\" ideas, indicating it uses CaMeL.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Harvey",
+   "relation": "uses",
+   "target": "Connector Library",
+   "quote": "Harvey rebuilt its Connector Library around an MCP Policy Engine",
+   "verifier": "supported",
+   "verifier_reason": "Harvey rebuilt its Connector Library, indicating Harvey uses/has the Connector Library.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "checks_version": "c3",
+ "rejected_by_verifier": [
+  {
+   "source": "MCP Policy Engine",
+   "relation": "proposed_by",
+   "target": "Harvey",
+   "quote": "Harvey rebuilt its Connector Library around an MCP Policy Engine",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote asserts Harvey built around MCP Policy Engine, not that Harvey proposed it."
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "note": "notes-on-karpathy-on-coding-with-claude-and-leverage-x-post",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8cc3508d175ee902",
+ "extracted_at": "2026-12-05T05:13:56-05:00",
+ "prompt_tokens": 1574,
+ "completion_tokens": 3514,
+ "reasoning_tokens": 2742,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 94.6,
+ "completion_tokens_all": 3514,
+ "entities": [
+  {
+   "name": "Karpathy",
+   "type": "Person",
+   "quote": "Karpathy reports a rapid shift in his own coding workflow"
+  },
+  {
+   "name": "Claude",
+   "type": "Tool",
+   "quote": "Karpathy on coding with Claude and leverage (X post)"
+  },
+  {
+   "name": "programming in English",
+   "type": "Concept",
+   "quote": "describing programming increasingly as 'programming in English.'"
+  },
+  {
+   "name": "declarative success criteria",
+   "type": "Concept",
+   "quote": "leverage comes from giving agents declarative success criteria"
+  },
+  {
+   "name": "imperative instructions",
+   "type": "Concept",
+   "quote": "declarative success criteria (tests first, browser MCP, naive-then-optimize) rather than imperative instructions"
+  },
+  {
+   "name": "tests first",
+   "type": "Method",
+   "quote": "write tests first, use a browser MCP"
+  },
+  {
+   "name": "browser MCP",
+   "type": "Tool",
+   "quote": "write tests first, use a browser MCP"
+  },
+  {
+   "name": "naive-then-optimize",
+   "type": "Method",
+   "quote": "declarative success criteria (tests first, browser MCP, naive-then-optimize)"
+  },
+  {
+   "name": "manual coding ability",
+   "type": "Concept",
+   "quote": "Manual coding ability is atrophying."
+  },
+  {
+   "name": "plan mode",
+   "type": "Method",
+   "quote": "Things get better in plan mode"
+  },
+  {
+   "name": "agent swarm",
+   "type": "Concept",
+   "quote": "He cautions that the 'no IDE' and 'agent swarm' hype is premature"
+  },
+  {
+   "name": "stamina bottleneck",
+   "type": "Concept",
+   "quote": "Agents are relentless and increase stamina bottleneck"
+  }
+ ],
+ "relations": [
+  {
+   "source": "tests first",
+   "relation": "part_of",
+   "target": "declarative success criteria",
+   "quote": "declarative success criteria (tests first, browser MCP, naive-then-optimize)",
+   "verifier": "supported",
+   "verifier_reason": "Parenthetical lists \"tests first\" as a component of declarative success criteria."
+  },
+  {
+   "source": "browser MCP",
+   "relation": "part_of",
+   "target": "declarative success criteria",
+   "quote": "declarative success criteria (tests first, browser MCP, naive-then-optimize)",
+   "verifier": "supported",
+   "verifier_reason": "Parenthetical lists \"browser MCP\" as a component of declarative success criteria."
+  },
+  {
+   "source": "naive-then-optimize",
+   "relation": "part_of",
+   "target": "declarative success criteria",
+   "quote": "declarative success criteria (tests first, browser MCP, naive-then-optimize)",
+   "verifier": "supported",
+   "verifier_reason": "Parenthetical lists \"naive-then-optimize\" as a component of declarative success criteria."
+  },
+  {
+   "source": "declarative success criteria",
+   "relation": "contrasts_with",
+   "target": "imperative instructions",
+   "quote": "declarative success criteria (tests first, browser MCP, naive-then-optimize) rather than imperative instructions",
+   "verifier": "supported",
+   "verifier_reason": "\"rather than imperative instructions\" sets declarative criteria against imperative instructions."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

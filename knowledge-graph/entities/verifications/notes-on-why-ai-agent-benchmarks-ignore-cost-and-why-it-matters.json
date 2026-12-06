@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1481,
+ "completion_tokens": 1593,
+ "reasoning_tokens": 1138,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 35.9,
+ "completion_tokens_all": 1593,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LATS",
+   "relation": "evaluated_on",
+   "target": "HumanEval",
+   "verdict": "supported",
+   "reason": "Quote explicitly places LATS on the HumanEval benchmark and reports its score."
+  },
+  {
+   "id": 1,
+   "source": "GPT-4",
+   "relation": "evaluated_on",
+   "target": "HumanEval",
+   "verdict": "supported",
+   "reason": "Quote places GPT-4 direct calling on the HumanEval benchmark and reports its score."
+  },
+  {
+   "id": 2,
+   "source": "retry loop",
+   "relation": "evaluated_on",
+   "target": "HumanEval",
+   "verdict": "supported",
+   "reason": "Quote reports the simple retry loop's score on the HumanEval benchmark."
+  },
+  {
+   "id": 3,
+   "source": "LATS",
+   "relation": "contrasts_with",
+   "target": "retry loop",
+   "verdict": "supported",
+   "reason": "Quote sets LATS against the simple retry loop with contrasting scores."
+  },
+  {
+   "id": 4,
+   "source": "LATS",
+   "relation": "contrasts_with",
+   "target": "GPT-4",
+   "verdict": "supported",
+   "reason": "Quote sets LATS against direct GPT-4 calling with contrasting scores."
+  },
+  {
+   "id": 5,
+   "source": "GPT-4",
+   "relation": "contrasts_with",
+   "target": "retry loop",
+   "verdict": "supported",
+   "reason": "Quote contrasts direct GPT-4 calling with the simple retry loop."
+  },
+  {
+   "id": 6,
+   "source": "Kapoor and Narayanan",
+   "relation": "measured_by",
+   "target": "cost",
+   "verdict": "co_mention",
+   "reason": "Quote mentions Kapoor and Narayanan and cost, but does not say they are measured by cost."
+  },
+  {
+   "id": 7,
+   "source": "Kapoor and Narayanan",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "co_mention",
+   "reason": "Quote mentions Kapoor and Narayanan and accuracy, but does not say they are measured by accuracy."
+  },
+  {
+   "id": 8,
+   "source": "warming strategy",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote compares the warming strategy by accuracy against another architecture."
+  },
+  {
+   "id": 9,
+   "source": "LATS",
+   "relation": "measured_by",
+   "target": "cost",
+   "verdict": "supported",
+   "reason": "Quote reports LATS's total cost per run alongside its score."
+  },
+  {
+   "id": 10,
+   "source": "GPT-4",
+   "relation": "measured_by",
+   "target": "cost",
+   "verdict": "supported",
+   "reason": "Quote reports direct GPT-4 calling's cost alongside its score."
+  }
+ ]
+}

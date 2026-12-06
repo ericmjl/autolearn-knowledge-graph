@@ -1,0 +1,86 @@
+{
+ "note": "compiled-wiki-trades-per-query-retrieval-for-persistent-knowledge",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "12bd2f5344239bcb",
+ "extracted_at": "2026-12-04T11:49:38-05:00",
+ "prompt_tokens": 1404,
+ "completion_tokens": 3541,
+ "reasoning_tokens": 3105,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 67.2,
+ "completion_tokens_all": 3541,
+ "entities": [
+  {
+   "name": "RAG",
+   "type": "Concept",
+   "quote": "RAG, by contrast, retrieves and re-incorporates external documents on every question, re-deriving knowledge from scratch each time."
+  },
+  {
+   "name": "compilation",
+   "type": "Method",
+   "quote": "The mechanism is compilation rather than retrieval: the wiki is a compounding artifact"
+  },
+  {
+   "name": "retrieval",
+   "type": "Concept",
+   "quote": "The mechanism is compilation rather than retrieval: the wiki is a compounding artifact"
+  },
+  {
+   "name": "Andrej Karpathy",
+   "type": "Person",
+   "quote": "LLM Wiki pattern (Andrej Karpathy)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "compilation",
+   "relation": "contrasts_with",
+   "target": "retrieval",
+   "quote": "The mechanism is compilation rather than retrieval",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts compilation with retrieval (\"rather than\")."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "compiled wiki",
+    "type": "Concept",
+    "quote": "An LLM-compiled wiki trades RAG's per-query rediscovery of knowledge for a persistent, cross-referenced artifact."
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "compiled wiki",
+    "relation": "contrasts_with",
+    "target": "RAG",
+    "quote": "An LLM-compiled wiki trades RAG's per-query rediscovery of knowledge for a persistent, cross-referenced artifact."
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "compiled wiki",
+    "relation": "improves_on",
+    "target": "RAG",
+    "quote": "the compiled wiki moves RAG's per-query work into a one-time ingest and maintenance pass"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 5,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

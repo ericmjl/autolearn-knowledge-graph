@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1293,
+ "completion_tokens": 905,
+ "reasoning_tokens": 607,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.9,
+ "completion_tokens_all": 905,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "dbt-llm-evals",
+   "relation": "uses",
+   "target": "LLM-as-a-Judge",
+   "verdict": "supported",
+   "reason": "Quote says it evaluates outputs \"with an LLM-as-a-Judge framework\"."
+  },
+  {
+   "id": 1,
+   "source": "dbt-llm-evals",
+   "relation": "uses",
+   "target": "Snowflake Cortex",
+   "verdict": "supported",
+   "reason": "Quote lists Snowflake Cortex among warehouse-native AI functions used."
+  },
+  {
+   "id": 2,
+   "source": "dbt-llm-evals",
+   "relation": "uses",
+   "target": "BigQuery Vertex AI",
+   "verdict": "supported",
+   "reason": "Quote lists BigQuery Vertex AI among warehouse-native AI functions used."
+  },
+  {
+   "id": 3,
+   "source": "dbt-llm-evals",
+   "relation": "uses",
+   "target": "Databricks AI Functions",
+   "verdict": "supported",
+   "reason": "Quote lists Databricks AI Functions among warehouse-native AI functions used."
+  },
+  {
+   "id": 4,
+   "source": "dbt-llm-evals",
+   "relation": "uses",
+   "target": "drift monitoring",
+   "verdict": "supported",
+   "reason": "Quote says package evaluates outputs \"with ... drift monitoring\"."
+  },
+  {
+   "id": 5,
+   "source": "LLM-as-a-Judge",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "co_mention",
+   "reason": "Accuracy is a criterion the judge scores, not a metric measuring the judge."
+  },
+  {
+   "id": 6,
+   "source": "LLM-as-a-Judge",
+   "relation": "uses",
+   "target": "baseline examples",
+   "verdict": "supported",
+   "reason": "Quote says outputs are scored \"against baseline examples\"."
+  }
+ ]
+}

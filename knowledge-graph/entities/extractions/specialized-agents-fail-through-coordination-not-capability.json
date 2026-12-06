@@ -1,0 +1,102 @@
+{
+ "note": "specialized-agents-fail-through-coordination-not-capability",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "016fddb40bb4404d",
+ "extracted_at": "2026-12-05T22:49:11-05:00",
+ "prompt_tokens": 1440,
+ "completion_tokens": 4075,
+ "reasoning_tokens": 3494,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 274.4,
+ "completion_tokens_all": 16075,
+ "entities": [
+  {
+   "name": "Specialized agents",
+   "type": "Concept",
+   "quote": "Specialized agents fail through coordination, not capability."
+  },
+  {
+   "name": "Inter-agent misalignment",
+   "type": "Concept",
+   "quote": "inter-agent misalignment is the most common breakdown"
+  },
+  {
+   "name": "Context loss across handoffs",
+   "type": "Concept",
+   "quote": "context loss across handoffs erodes fidelity at every hop"
+  },
+  {
+   "name": "Endless loops",
+   "type": "Concept",
+   "quote": "endless loops drain budgets without termination criteria"
+  },
+  {
+   "name": "Role confusion",
+   "type": "Concept",
+   "quote": "role confusion defeats the specialization rationale"
+  },
+  {
+   "name": "Specification flaws",
+   "type": "Concept",
+   "quote": "specification flaws inside a single agent account for the majority of recorded breakdowns"
+  },
+  {
+   "name": "Circuit breakers",
+   "type": "Method",
+   "quote": "fallback routes, circuit breakers, and graph-based visual analytics"
+  },
+  {
+   "name": "Graph-based visual analytics",
+   "type": "Method",
+   "quote": "graph-based visual analytics to reconstruct what happened"
+  },
+  {
+   "name": "Coordination tax",
+   "type": "Concept",
+   "quote": "where the coordination tax is repaid by specialization"
+  },
+  {
+   "name": "Single well-crafted agent",
+   "type": "Concept",
+   "quote": "a single well-crafted agent outperforms a swarm"
+  },
+  {
+   "name": "Swarm",
+   "type": "Concept",
+   "quote": "a single well-crafted agent outperforms a swarm"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Single well-crafted agent",
+   "relation": "improves_on",
+   "target": "Swarm",
+   "quote": "a single well-crafted agent outperforms a swarm",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says the single well-crafted agent outperforms a swarm."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Role confusion",
+    "relation": "contrasts_with",
+    "target": "Specialized agents",
+    "quote": "role confusion defeats the specialization rationale"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

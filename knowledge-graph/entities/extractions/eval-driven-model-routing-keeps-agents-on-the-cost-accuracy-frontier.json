@@ -1,0 +1,109 @@
+{
+ "note": "eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "93eefa5ba9287b9e",
+ "extracted_at": "2026-12-04T13:15:45-05:00",
+ "prompt_tokens": 1539,
+ "completion_tokens": 3788,
+ "reasoning_tokens": 3023,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 92.8,
+ "completion_tokens_all": 3788,
+ "entities": [
+  {
+   "name": "cost-accuracy frontier",
+   "type": "Concept",
+   "quote": "Eval-driven model routing keeps agents on the cost-accuracy frontier"
+  },
+  {
+   "name": "static selection",
+   "type": "Method",
+   "quote": "Static selection fits concentrated-difficulty workloads"
+  },
+  {
+   "name": "query classification",
+   "type": "Method",
+   "quote": "Query classification struggles when difficulty is not visible in the query text"
+  },
+  {
+   "name": "dynamic delegation",
+   "type": "Method",
+   "quote": "Dynamic delegation moves the routing decision inside the agent"
+  },
+  {
+   "name": "evaluation suite",
+   "type": "Concept",
+   "quote": "the evaluation suite, not any single model's leaderboard score, is the system of record"
+  },
+  {
+   "name": "leaderboard score",
+   "type": "Concept",
+   "quote": "the evaluation suite, not any single model's leaderboard score, is the system of record"
+  },
+  {
+   "name": "Model Routing as an Eval Problem",
+   "type": "Paper",
+   "quote": "[[notes-on-model-routing-as-an-eval-problem-mercor-enterprise|Model Routing as an Eval Problem | Mercor Enterprise]]"
+  },
+  {
+   "name": "Mercor Enterprise",
+   "type": "Organization",
+   "quote": "[[notes-on-model-routing-as-an-eval-problem-mercor-enterprise|Model Routing as an Eval Problem | Mercor Enterprise]]"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "which lowers accuracy while raising cost"
+  },
+  {
+   "name": "cost",
+   "type": "Metric",
+   "quote": "which lowers accuracy while raising cost"
+  },
+  {
+   "name": "production workload",
+   "type": "Concept",
+   "quote": "the verifiers need the production workload's tasks, failure costs, and domain-expert acceptance criteria"
+  }
+ ],
+ "relations": [
+  {
+   "source": "evaluation suite",
+   "relation": "contrasts_with",
+   "target": "leaderboard score",
+   "quote": "the evaluation suite, not any single model's leaderboard score, is the system of record",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets evaluation suite against any single model's leaderboard score."
+  },
+  {
+   "source": "static selection",
+   "relation": "contrasts_with",
+   "target": "query classification",
+   "quote": "Static selection fits concentrated-difficulty workloads, where a full model sweep across the suite reveals a knee in the cost-performance curve and static selection mostly solves routing. Query classification struggles when difficulty is not visible in the query text",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts static selection with query classification as alternatives."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Model Routing as an Eval Problem",
+   "relation": "proposed_by",
+   "target": "Mercor Enterprise",
+   "quote": "[[notes-on-model-routing-as-an-eval-problem-mercor-enterprise|Model Routing as an Eval Problem | Mercor Enterprise]]",
+   "verifier": "co_mention",
+   "verifier_reason": "Title mentions both names but does not assert Mercor Enterprise proposed the problem."
+  }
+ ],
+ "note_sha_before_style_rewrite": "44e5263fff55b085"
+}

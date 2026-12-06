@@ -1,0 +1,46 @@
+{
+ "note": "purpose-built-small-evaluators-make-product-specific-evals-run-on-every-transaction",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1006,
+ "completion_tokens": 1118,
+ "reasoning_tokens": 946,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.7,
+ "completion_tokens_all": 1118,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Splunk",
+   "relation": "uses",
+   "target": "Eval-G1",
+   "verdict": "supported",
+   "reason": "Splunk explicitly uses purpose-built Eval-G1 small models."
+  },
+  {
+   "id": 1,
+   "source": "Eval-G1",
+   "relation": "improves_on",
+   "target": "frontier-judge cost",
+   "verdict": "supported",
+   "reason": "Eval-G1 small models are at a fraction of frontier-judge cost."
+  },
+  {
+   "id": 2,
+   "source": "final-only eval",
+   "relation": "contrasts_with",
+   "target": "layered split",
+   "verdict": "supported",
+   "reason": "Final-only eval and layered split are set against each other."
+  },
+  {
+   "id": 3,
+   "source": "CI gate",
+   "relation": "depends_on",
+   "target": "judge cost",
+   "verdict": "co_mention",
+   "reason": "Judge cost and CI gate are mentioned together, but no direct dependency is asserted."
+  }
+ ]
+}

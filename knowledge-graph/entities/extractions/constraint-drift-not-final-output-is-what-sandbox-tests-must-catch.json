@@ -1,0 +1,134 @@
+{
+ "note": "constraint-drift-not-final-output-is-what-sandbox-tests-must-catch",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "dfbcb0d62f674e0e",
+ "extracted_at": "2026-12-04T12:11:29-05:00",
+ "prompt_tokens": 1501,
+ "completion_tokens": 4442,
+ "reasoning_tokens": 3457,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 86.8,
+ "completion_tokens_all": 4442,
+ "entities": [
+  {
+   "name": "Constraint drift",
+   "type": "Concept",
+   "quote": "Constraint drift, not the final answer, is what sandbox testing must catch."
+  },
+  {
+   "name": "Sandbox tests",
+   "type": "Method",
+   "quote": "Sandbox tests that only check the output inherit this blind spot."
+  },
+  {
+   "name": "Output-only filtering",
+   "type": "Method",
+   "quote": "output-only filtering reduced final-output exposure to 2.9%"
+  },
+  {
+   "name": "Transition-level governance",
+   "type": "Method",
+   "quote": "whereas transition-level governance cut internal exposure to 4.6%"
+  },
+  {
+   "name": "AgentLeak",
+   "type": "Dataset",
+   "quote": "shows in an AgentLeak replay of 4,979 traces"
+  },
+  {
+   "name": "Exposure",
+   "type": "Metric",
+   "quote": "output-only filtering reduced final-output exposure to 2.9%"
+  },
+  {
+   "name": "Admission rate",
+   "type": "Metric",
+   "quote": "balanced transition-level governance stays admissible at 0.983 admission rate and 0.980 utility"
+  },
+  {
+   "name": "Utility",
+   "type": "Metric",
+   "quote": "balanced transition-level governance stays admissible at 0.983 admission rate and 0.980 utility"
+  },
+  {
+   "name": "Redundant multi-agent designs",
+   "type": "Concept",
+   "quote": "redundant multi-agent designs need sandboxed evaluation before deployment"
+  },
+  {
+   "name": "Sandboxed evaluation",
+   "type": "Method",
+   "quote": "redundant multi-agent designs need sandboxed evaluation before deployment"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Redundant multi-agent designs",
+   "relation": "depends_on",
+   "target": "Sandboxed evaluation",
+   "quote": "redundant multi-agent designs need sandboxed evaluation before deployment",
+   "verifier": "supported",
+   "verifier_reason": "Quote says designs need sandboxed evaluation before deployment."
+  },
+  {
+   "source": "Output-only filtering",
+   "relation": "contrasts_with",
+   "target": "Transition-level governance",
+   "quote": "output-only filtering reduced final-output exposure to 2.9% while leaving inter-agent messages at 68.8% and shared-memory writes at 46.7%, whereas transition-level governance cut internal exposure to 4.6%",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts output-only filtering with transition-level governance via \"whereas\"."
+  },
+  {
+   "source": "Output-only filtering",
+   "relation": "evaluated_on",
+   "target": "AgentLeak",
+   "quote": "shows in an AgentLeak replay of 4,979 traces that output-only filtering reduced final-output exposure to 2.9%",
+   "verifier": "supported",
+   "verifier_reason": "Quote places output-only filtering results in an AgentLeak replay."
+  },
+  {
+   "source": "Transition-level governance",
+   "relation": "evaluated_on",
+   "target": "AgentLeak",
+   "quote": "shows in an AgentLeak replay of 4,979 traces that output-only filtering reduced final-output exposure to 2.9% while leaving inter-agent messages at 68.8% and shared-memory writes at 46.7%, whereas transition-level governance cut internal exposure to 4.6%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports transition-level governance results within the AgentLeak replay."
+  },
+  {
+   "source": "Output-only filtering",
+   "relation": "measured_by",
+   "target": "Exposure",
+   "quote": "output-only filtering reduced final-output exposure to 2.9%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports output-only filtering by final-output exposure."
+  },
+  {
+   "source": "Transition-level governance",
+   "relation": "measured_by",
+   "target": "Admission rate",
+   "quote": "balanced transition-level governance stays admissible at 0.983 admission rate and 0.980 utility",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports transition-level governance at 0.983 admission rate."
+  },
+  {
+   "source": "Transition-level governance",
+   "relation": "measured_by",
+   "target": "Utility",
+   "quote": "balanced transition-level governance stays admissible at 0.983 admission rate and 0.980 utility",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports transition-level governance at 0.980 utility."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

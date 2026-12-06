@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-path-dependence-under-adaptive-ai-delegation-oscholar",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1054,
+ "completion_tokens": 590,
+ "reasoning_tokens": 400,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.8,
+ "completion_tokens_all": 590,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "mathematical framework",
+   "relation": "proposed_by",
+   "target": "Huang",
+   "verdict": "supported",
+   "reason": "Quote says Huang and Vishnoi develop the framework."
+  },
+  {
+   "id": 1,
+   "source": "latent human skill level",
+   "relation": "part_of",
+   "target": "two state variables",
+   "verdict": "supported",
+   "reason": "Latent human skill level is one of two tracked state variables."
+  },
+  {
+   "id": 2,
+   "source": "delegation level",
+   "relation": "part_of",
+   "target": "two state variables",
+   "verdict": "supported",
+   "reason": "Delegation level is one of two tracked state variables."
+  },
+  {
+   "id": 3,
+   "source": "AI assistance",
+   "relation": "contrasts_with",
+   "target": "no-AI baseline",
+   "verdict": "supported",
+   "reason": "AI assistance is compared against a no-AI baseline."
+  },
+  {
+   "id": 4,
+   "source": "coupling",
+   "relation": "contrasts_with",
+   "target": "AI assistance",
+   "verdict": "supported",
+   "reason": "Coupling is contrasted with AI assistance itself."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "note": "grounding-reduces-hallucination-but-cannot-eliminate-it",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 916,
+ "completion_tokens": 369,
+ "reasoning_tokens": 276,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.2,
+ "completion_tokens_all": 369,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Retrieval-augmented generation",
+   "relation": "uses",
+   "target": "LLM",
+   "verdict": "supported",
+   "reason": "Quote says RAG works by having the LLM refer to external documents."
+  },
+  {
+   "id": 1,
+   "source": "Retrieval-augmented generation",
+   "relation": "improves_on",
+   "target": "Static training data",
+   "verdict": "supported",
+   "reason": "Quote says RAG supplements static training data with domain-specific/updated content."
+  }
+ ]
+}

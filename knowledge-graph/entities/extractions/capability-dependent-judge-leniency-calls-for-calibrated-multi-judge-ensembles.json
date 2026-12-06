@@ -1,0 +1,107 @@
+{
+ "note": "capability-dependent-judge-leniency-calls-for-calibrated-multi-judge-ensembles",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "68499193c11da6f8",
+ "extracted_at": "2026-12-04T11:36:44-05:00",
+ "prompt_tokens": 1490,
+ "completion_tokens": 5144,
+ "reasoning_tokens": 4426,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 91.2,
+ "completion_tokens_all": 5144,
+ "entities": [
+  {
+   "name": "capability-dependent leniency",
+   "type": "Concept",
+   "quote": "Capability-dependent leniency makes single-judge gating unreliable."
+  },
+  {
+   "name": "single-judge gating",
+   "type": "Concept",
+   "quote": "Capability-dependent leniency makes single-judge gating unreliable."
+  },
+  {
+   "name": "calibrated weighted majority voting",
+   "type": "Method",
+   "quote": "Calibrated weighted majority voting is the remedy."
+  },
+  {
+   "name": "disagreement-based estimator",
+   "type": "Method",
+   "quote": "A disagreement-based estimator derives both rates purely from inter-judge agreement patterns"
+  },
+  {
+   "name": "inter-judge agreement patterns",
+   "type": "Concept",
+   "quote": "A disagreement-based estimator derives both rates purely from inter-judge agreement patterns"
+  },
+  {
+   "name": "static unweighted majority voting",
+   "type": "Method",
+   "quote": "Static unweighted majority voting already lifts accuracy 5-14 points and cuts leniency 15-22 points"
+  },
+  {
+   "name": "GSM8K",
+   "type": "Dataset",
+   "quote": "94.4% vs 97.2% on GSM8K"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "Static unweighted majority voting already lifts accuracy 5-14 points"
+  },
+  {
+   "name": "leniency",
+   "type": "Metric",
+   "quote": "cuts leniency 15-22 points"
+  }
+ ],
+ "relations": [
+  {
+   "source": "disagreement-based estimator",
+   "relation": "uses",
+   "target": "inter-judge agreement patterns",
+   "quote": "A disagreement-based estimator derives both rates purely from inter-judge agreement patterns",
+   "verifier": "supported",
+   "verifier_reason": "Quote says estimator derives rates purely from inter-judge agreement patterns.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "static unweighted majority voting",
+   "relation": "evaluated_on",
+   "target": "GSM8K",
+   "quote": "Static unweighted majority voting already lifts accuracy 5-14 points and cuts leniency 15-22 points, but it outvotes the best single judge when the crowd is weaker than the examinee, 94.4% vs 97.2% on GSM8K.",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives 94.4% vs 97.2% on GSM8K, indicating evaluation there."
+  },
+  {
+   "source": "static unweighted majority voting",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Static unweighted majority voting already lifts accuracy 5-14 points",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports lifting accuracy by 5-14 points."
+  },
+  {
+   "source": "static unweighted majority voting",
+   "relation": "measured_by",
+   "target": "leniency",
+   "quote": "Static unweighted majority voting already lifts accuracy 5-14 points and cuts leniency 15-22 points",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports cutting leniency by 15-22 points."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

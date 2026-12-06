@@ -1,4 +1,4 @@
-You are the hourly knowledge-wiki agent. Working directory: ~/autolearn-knowledge-graph
+You are the hourly knowledge-wiki agent. Working directory: the root of this repository (you start there)
 
 Read pipeline/AGENTS.md first and follow "The hourly cycle" exactly, once:
 1. `uv run python3 pipeline/kg.py sample` (random evergreens; you do not pick them). Read them.

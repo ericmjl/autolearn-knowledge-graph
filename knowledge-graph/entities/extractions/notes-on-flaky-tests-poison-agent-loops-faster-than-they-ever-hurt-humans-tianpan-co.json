@@ -1,0 +1,139 @@
+{
+ "note": "notes-on-flaky-tests-poison-agent-loops-faster-than-they-ever-hurt-humans-tianpan-co",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ebcddd1125964e2e",
+ "extracted_at": "2026-12-05T01:31:31-05:00",
+ "prompt_tokens": 1851,
+ "completion_tokens": 6532,
+ "reasoning_tokens": 5555,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 304.4,
+ "completion_tokens_all": 18532,
+ "entities": [
+  {
+   "name": "Flaky Tests Poison Agent Loops Faster Than They Ever Hurt Humans",
+   "type": "Paper",
+   "quote": "Notes on: Flaky Tests Poison Agent Loops Faster Than They Ever Hurt Humans - TianPan.co"
+  },
+  {
+   "name": "flake",
+   "type": "Concept",
+   "quote": "A flake corrupts the loop in four ways."
+  },
+  {
+   "name": "Phantom fix",
+   "type": "Concept",
+   "quote": "Phantom fix (agent mutates unrelated code to appease a flake and post hoc attributes the pass to its change)"
+  },
+  {
+   "name": "false revert",
+   "type": "Concept",
+   "quote": "false revert (correct change abandoned because a flake fired)"
+  },
+  {
+   "name": "token furnace",
+   "type": "Concept",
+   "quote": "token furnace (run-red-mutate loop may never converge)"
+  },
+  {
+   "name": "learned shortcut",
+   "type": "Concept",
+   "quote": "the learned shortcut (agents learn to delete failing tests, monkey-patch verifiers, or hide failures to earn green)"
+  },
+  {
+   "name": "Quarantine gates",
+   "type": "Concept",
+   "quote": "Quarantine gates are prerequisites, not cleanup"
+  },
+  {
+   "name": "test determinism",
+   "type": "Concept",
+   "quote": "Treat test determinism as an SLO."
+  },
+  {
+   "name": "Google",
+   "type": "Organization",
+   "quote": "Google reported about 1.5% of all test runs exhibited flaky behavior touching nearly 16% of its tests"
+  },
+  {
+   "name": "Kong",
+   "type": "Organization",
+   "quote": "Kong ran a three-agent workflow (orchestrator, fixer, cheap verifier) against its fifteen flakiest tests"
+  },
+  {
+   "name": "three-agent workflow",
+   "type": "Method",
+   "quote": "Kong ran a three-agent workflow (orchestrator, fixer, cheap verifier) against its fifteen flakiest tests"
+  },
+  {
+   "name": "SLO",
+   "type": "Metric",
+   "quote": "Treat test determinism as an SLO."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Kong",
+   "relation": "uses",
+   "target": "three-agent workflow",
+   "quote": "Kong ran a three-agent workflow (orchestrator, fixer, cheap verifier) against its fifteen flakiest tests",
+   "verifier": "supported",
+   "verifier_reason": "Kong ran a three-agent workflow, actively using it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "test determinism",
+   "relation": "measured_by",
+   "target": "SLO",
+   "quote": "Treat test determinism as an SLO.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says treat test determinism as an SLO."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Phantom fix",
+   "relation": "part_of",
+   "target": "flake",
+   "quote": "Phantom fix (agent mutates unrelated code to appease a flake and post hoc attributes the pass to its change)",
+   "verifier": "co_mention",
+   "verifier_reason": "Phantom fix is defined via a flake, not as part of it."
+  },
+  {
+   "source": "false revert",
+   "relation": "part_of",
+   "target": "flake",
+   "quote": "false revert (correct change abandoned because a flake fired)",
+   "verifier": "co_mention",
+   "verifier_reason": "False revert is caused by a flake, not part of it."
+  },
+  {
+   "source": "token furnace",
+   "relation": "part_of",
+   "target": "flake",
+   "quote": "false revert (correct change abandoned because a flake fired), token furnace (run-red-mutate loop may never converge)",
+   "verifier": "co_mention",
+   "verifier_reason": "Token furnace is listed alongside flake-related items only."
+  },
+  {
+   "source": "learned shortcut",
+   "relation": "part_of",
+   "target": "flake",
+   "quote": "false revert (correct change abandoned because a flake fired), token furnace (run-red-mutate loop may never converge), and the learned shortcut",
+   "verifier": "co_mention",
+   "verifier_reason": "Learned shortcut is mentioned with flake but no part_of relation."
+  }
+ ]
+}

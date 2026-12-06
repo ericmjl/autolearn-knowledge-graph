@@ -1,0 +1,106 @@
+{
+ "note": "notes-on-openai-compaction-smuggling-reasoning-trace-exposure-fix-status-and-agent-security",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e91f349a659ba952",
+ "extracted_at": "2026-12-05T07:20:41-05:00",
+ "prompt_tokens": 1745,
+ "completion_tokens": 3851,
+ "reasoning_tokens": 3236,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 249.7,
+ "completion_tokens_all": 15851,
+ "entities": [
+  {
+   "name": "Xint",
+   "type": "Organization",
+   "quote": "Xint's October 26, 2026 compaction-smuggling disclosure"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI confirmed the issue and deployed an undisclosed fix on October 23, 2026"
+  },
+  {
+   "name": "compaction-smuggling",
+   "type": "Concept",
+   "quote": "Xint's October 26, 2026 compaction-smuggling disclosure"
+  },
+  {
+   "name": "Stolen Thoughts",
+   "type": "Concept",
+   "quote": "the distinction between Stolen Thoughts and compaction smuggling"
+  },
+  {
+   "name": "Responses API",
+   "type": "Tool",
+   "quote": "what changes for developers using the Responses API"
+  },
+  {
+   "name": "Zero Data Retention",
+   "type": "Concept",
+   "quote": "Zero Data Retention does not replace application-side boundaries"
+  },
+  {
+   "name": "application-side boundaries",
+   "type": "Concept",
+   "quote": "Zero Data Retention does not replace application-side boundaries"
+  },
+  {
+   "name": "protected reasoning",
+   "type": "Concept",
+   "quote": "protected reasoning moved into an opaque compaction item"
+  },
+  {
+   "name": "state-export and debugging paths",
+   "type": "Concept",
+   "quote": "State-export and debugging paths are the main exposure surface"
+  },
+  {
+   "name": "synthetic checks",
+   "type": "Method",
+   "quote": "observable synthetic checks"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Zero Data Retention",
+   "relation": "contrasts_with",
+   "target": "application-side boundaries",
+   "quote": "Zero Data Retention does not replace application-side boundaries",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Zero Data Retention against application-side boundaries as not replacing them."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "compaction-smuggling",
+    "relation": "contrasts_with",
+    "target": "Stolen Thoughts",
+    "quote": "the distinction between Stolen Thoughts and compaction smuggling"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "compaction-smuggling",
+   "relation": "proposed_by",
+   "target": "Xint",
+   "quote": "Xint's October 26, 2026 compaction-smuggling disclosure",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only attributes the disclosure to Xint; no introduction/proposal asserted."
+  }
+ ]
+}

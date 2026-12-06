@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-auto-router-for-llms-when-automatic-model-routing-pays-off",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1070,
+ "completion_tokens": 467,
+ "reasoning_tokens": 304,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.6,
+ "completion_tokens_all": 467,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RouteLLM",
+   "relation": "depends_on",
+   "target": "quality floor",
+   "verdict": "supported",
+   "reason": "Quote says RouteLLM works only when paired with a quality floor."
+  },
+  {
+   "id": 1,
+   "source": "OrcaRouter",
+   "relation": "evaluated_on",
+   "target": "RouterArena",
+   "verdict": "supported",
+   "reason": "RouterArena scores OrcaRouter at 75.5%."
+  },
+  {
+   "id": 2,
+   "source": "OrcaRouter",
+   "relation": "contrasts_with",
+   "target": "GPT-5",
+   "verdict": "supported",
+   "reason": "OrcaRouter is scored against GPT-5 in the same comparison."
+  },
+  {
+   "id": 3,
+   "source": "DeepSeek V4 Flash",
+   "relation": "contrasts_with",
+   "target": "Claude Opus 5",
+   "verdict": "supported",
+   "reason": "DeepSeek V4 Flash is set against Claude Opus 5 on pricing."
+  }
+ ]
+}

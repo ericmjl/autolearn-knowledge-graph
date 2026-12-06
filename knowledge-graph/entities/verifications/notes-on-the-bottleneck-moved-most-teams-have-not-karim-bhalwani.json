@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1299,
+ "completion_tokens": 2128,
+ "reasoning_tokens": 1668,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 49.7,
+ "completion_tokens_all": 2128,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "model capability",
+   "relation": "contrasts_with",
+   "target": "specification and control-flow structure",
+   "verdict": "supported",
+   "reason": "Quote moves bottleneck from model capability to specification/control-flow structure."
+  },
+  {
+   "id": 1,
+   "source": "December 2025 study",
+   "relation": "proposed_by",
+   "target": "Google DeepMind",
+   "verdict": "supported",
+   "reason": "Quote attributes the December 2025 study to Google DeepMind."
+  },
+  {
+   "id": 2,
+   "source": "multi-agent setups",
+   "relation": "measured_by",
+   "target": "sequential-reasoning performance",
+   "verdict": "supported",
+   "reason": "Quote says multi-agent setups degrade sequential-reasoning performance."
+  },
+  {
+   "id": 3,
+   "source": "multi-agent setups",
+   "relation": "contrasts_with",
+   "target": "centralized coordination",
+   "verdict": "supported",
+   "reason": "Quote contrasts multi-agent setups with centralized coordination via \"while\"."
+  },
+  {
+   "id": 4,
+   "source": "holdout validation scenarios",
+   "relation": "contrasts_with",
+   "target": "visible tests",
+   "verdict": "supported",
+   "reason": "Quote says holdout scenarios are stored instead of visible tests."
+  },
+  {
+   "id": 5,
+   "source": "December 2025 paper",
+   "relation": "proposed_by",
+   "target": "Google DeepMind",
+   "verdict": "supported",
+   "reason": "Quote attributes the December 2025 paper to Google DeepMind."
+  },
+  {
+   "id": 6,
+   "source": "multi-agent setups",
+   "relation": "contrasts_with",
+   "target": "single agent",
+   "verdict": "supported",
+   "reason": "Quote explicitly compares multi-agent setups to a single agent."
+  },
+  {
+   "id": 7,
+   "source": "two-tier structure",
+   "relation": "improves_on",
+   "target": "flat peer teams",
+   "verdict": "supported",
+   "reason": "Quote states two-tier structure outperforms flat peer teams."
+  },
+  {
+   "id": 8,
+   "source": "instruction",
+   "relation": "contrasts_with",
+   "target": "intent",
+   "verdict": "supported",
+   "reason": "Quote says instruction and intent are different questions."
+  },
+  {
+   "id": 9,
+   "source": "specification",
+   "relation": "contrasts_with",
+   "target": "capability",
+   "verdict": "co_mention",
+   "reason": "Quote equates specification with scarce capability, not contrast."
+  },
+  {
+   "id": 10,
+   "source": "StrongDM",
+   "relation": "uses",
+   "target": "holdout sets",
+   "verdict": "supported",
+   "reason": "Quote says StrongDM treats validation scenarios as holdout sets."
+  },
+  {
+   "id": 11,
+   "source": "holdout sets",
+   "relation": "contrasts_with",
+   "target": "pass/fail tests",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts holdout sets with pass/fail tests."
+  }
+ ]
+}

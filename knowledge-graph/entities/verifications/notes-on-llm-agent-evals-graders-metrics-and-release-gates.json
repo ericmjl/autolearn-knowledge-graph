@@ -1,0 +1,126 @@
+{
+ "note": "notes-on-llm-agent-evals-graders-metrics-and-release-gates",
+ "verifier_version": "v2",
+ "candidates": 14,
+ "prompt_tokens": 1418,
+ "completion_tokens": 1159,
+ "reasoning_tokens": 623,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.4,
+ "completion_tokens_all": 1159,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "minimal production set",
+   "relation": "proposed_by",
+   "target": "Igor Yakushev",
+   "verdict": "supported",
+   "reason": "Igor Yakushev lays out the minimal production set, i.e. introduces it."
+  },
+  {
+   "id": 1,
+   "source": "capability suite",
+   "relation": "part_of",
+   "target": "minimal production set",
+   "verdict": "supported",
+   "reason": "Capability suite is listed as a component of the minimal production set."
+  },
+  {
+   "id": 2,
+   "source": "regression suite",
+   "relation": "part_of",
+   "target": "minimal production set",
+   "verdict": "supported",
+   "reason": "Regression suite is listed as a component of the minimal production set."
+  },
+  {
+   "id": 3,
+   "source": "trajectory checks",
+   "relation": "part_of",
+   "target": "minimal production set",
+   "verdict": "supported",
+   "reason": "Trajectory checks are listed as a component of the minimal production set."
+  },
+  {
+   "id": 4,
+   "source": "LLM-as-judge",
+   "relation": "part_of",
+   "target": "minimal production set",
+   "verdict": "supported",
+   "reason": "Calibrated LLM-as-judge is listed as a component of the minimal production set."
+  },
+  {
+   "id": 5,
+   "source": "online monitoring",
+   "relation": "part_of",
+   "target": "minimal production set",
+   "verdict": "supported",
+   "reason": "Online monitoring is listed as a component of the minimal production set."
+  },
+  {
+   "id": 6,
+   "source": "Reliability",
+   "relation": "measured_by",
+   "target": "pass^k",
+   "verdict": "supported",
+   "reason": "Quote explicitly says reliability is measured with pass^k."
+  },
+  {
+   "id": 7,
+   "source": "economics",
+   "relation": "measured_by",
+   "target": "cost_per_success",
+   "verdict": "supported",
+   "reason": "Quote explicitly says economics is measured with cost_per_success."
+  },
+  {
+   "id": 8,
+   "source": "gates",
+   "relation": "depends_on",
+   "target": "binomial statistics",
+   "verdict": "supported",
+   "reason": "Gates must account for statistical uncertainty; pass-rate error follows binomial statistics."
+  },
+  {
+   "id": 9,
+   "source": "Release gates",
+   "relation": "uses",
+   "target": "capability_suite",
+   "verdict": "supported",
+   "reason": "Minimal gate set checks capability_suite."
+  },
+  {
+   "id": 10,
+   "source": "Release gates",
+   "relation": "uses",
+   "target": "regression_suite",
+   "verdict": "supported",
+   "reason": "Minimal gate set checks regression_suite."
+  },
+  {
+   "id": 11,
+   "source": "Reliability",
+   "relation": "measured_by",
+   "target": "pass^3",
+   "verdict": "supported",
+   "reason": "Reliability is defined as pass^3 >= 0.7 on critical scenarios."
+  },
+  {
+   "id": 12,
+   "source": "judge calibration",
+   "relation": "measured_by",
+   "target": "agreement",
+   "verdict": "supported",
+   "reason": "Judge calibration is defined as agreement >= 0.8."
+  },
+  {
+   "id": 13,
+   "source": "suite replenishment",
+   "relation": "depends_on",
+   "target": "production logs",
+   "verdict": "supported",
+   "reason": "Suite replenishment comes from production logs."
+  }
+ ]
+}

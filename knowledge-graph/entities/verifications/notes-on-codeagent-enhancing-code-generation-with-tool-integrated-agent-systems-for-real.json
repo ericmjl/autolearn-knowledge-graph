@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-codeagent-enhancing-code-generation-with-tool-integrated-agent-systems-for-real",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 938,
+ "completion_tokens": 288,
+ "reasoning_tokens": 162,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 6.6,
+ "completion_tokens_all": 288,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CodeAgent",
+   "relation": "evaluated_on",
+   "target": "CodeAgentBench",
+   "verdict": "supported",
+   "reason": "Quote states CodeAgent is tested/enhanced on CodeAgentBench."
+  },
+  {
+   "id": 1,
+   "source": "CodeAgent",
+   "relation": "evaluated_on",
+   "target": "HumanEval",
+   "verdict": "supported",
+   "reason": "Quote says further tests on HumanEval confirm CodeAgent's efficacy."
+  },
+  {
+   "id": 2,
+   "source": "CodeAgent",
+   "relation": "improves_on",
+   "target": "GitHub Copilot",
+   "verdict": "supported",
+   "reason": "Quote says CodeAgent outperforms GitHub Copilot."
+  }
+ ]
+}

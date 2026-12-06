@@ -1,0 +1,110 @@
+{
+ "note": "diversity-of-reasoning-paths-beats-deeper-search-in-one-tree",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1432,
+ "completion_tokens": 1404,
+ "reasoning_tokens": 912,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.1,
+ "completion_tokens_all": 1404,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "FoT",
+   "relation": "proposed_by",
+   "target": "Huawei Noah's Ark Lab",
+   "verdict": "supported",
+   "reason": "Parenthetical attributes FoT to Huawei Noah's Ark Lab."
+  },
+  {
+   "id": 1,
+   "source": "FoT",
+   "relation": "uses",
+   "target": "ToT",
+   "verdict": "supported",
+   "reason": "FoT uses ToT-based parallel reasoning trees."
+  },
+  {
+   "id": 2,
+   "source": "FoT",
+   "relation": "uses",
+   "target": "MCTSr",
+   "verdict": "supported",
+   "reason": "FoT uses MCTSr-based parallel reasoning trees."
+  },
+  {
+   "id": 3,
+   "source": "FoT",
+   "relation": "uses",
+   "target": "CGED",
+   "verdict": "supported",
+   "reason": "CGED is listed as an FoT component/feature."
+  },
+  {
+   "id": 4,
+   "source": "ToT",
+   "relation": "improves_on",
+   "target": "CoT",
+   "verdict": "supported",
+   "reason": "ToT lifts Game of 24 from 4% (CoT) to 74%."
+  },
+  {
+   "id": 5,
+   "source": "FoT",
+   "relation": "contrasts_with",
+   "target": "ToT",
+   "verdict": "co_mention",
+   "reason": "Quote mentions ToT but does not set FoT against it."
+  },
+  {
+   "id": 6,
+   "source": "QwQ",
+   "relation": "evaluated_on",
+   "target": "GSM8K",
+   "verdict": "supported",
+   "reason": "GSM8K score reported for QwQ with 4 subtrees."
+  },
+  {
+   "id": 7,
+   "source": "QwQ",
+   "relation": "improves_on",
+   "target": "rStar-Math",
+   "verdict": "supported",
+   "reason": "QwQ at 97.33% is above rStar-Math's 95.20%."
+  },
+  {
+   "id": 8,
+   "source": "QwQ",
+   "relation": "improves_on",
+   "target": "GPT-4o",
+   "verdict": "supported",
+   "reason": "QwQ at 97.33% is above GPT-4o's 92.90%."
+  },
+  {
+   "id": 9,
+   "source": "CoT",
+   "relation": "evaluated_on",
+   "target": "Game of 24",
+   "verdict": "supported",
+   "reason": "CoT is reported at 4.38% on Game of 24."
+  },
+  {
+   "id": 10,
+   "source": "ToT",
+   "relation": "evaluated_on",
+   "target": "Game of 24",
+   "verdict": "supported",
+   "reason": "ToT b=5 is reported at 74.00% on Game of 24."
+  },
+  {
+   "id": 11,
+   "source": "FoT",
+   "relation": "uses",
+   "target": "sparse activation",
+   "verdict": "supported",
+   "reason": "Sparse activation is listed as an FoT mechanism."
+  }
+ ]
+}

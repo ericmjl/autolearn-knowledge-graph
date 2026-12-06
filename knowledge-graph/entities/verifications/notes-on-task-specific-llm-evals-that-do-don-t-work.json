@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-task-specific-llm-evals-that-do-don-t-work",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 930,
+ "completion_tokens": 313,
+ "reasoning_tokens": 217,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.2,
+ "completion_tokens_all": 313,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Off-the-shelf evals",
+   "relation": "contrasts_with",
+   "target": "Task-specific evals",
+   "verdict": "supported",
+   "reason": "Quote contrasts weak off-the-shelf evals with needed task-specific evals."
+  },
+  {
+   "id": 1,
+   "source": "BLEU",
+   "relation": "contrasts_with",
+   "target": "COMETKiwi",
+   "verdict": "supported",
+   "reason": "Quote sets BLEU at the bottom against COMETKiwi and other better metrics."
+  }
+ ]
+}

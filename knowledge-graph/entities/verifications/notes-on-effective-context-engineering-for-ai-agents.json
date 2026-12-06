@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-effective-context-engineering-for-ai-agents",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1326,
+ "completion_tokens": 1282,
+ "reasoning_tokens": 856,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.8,
+ "completion_tokens_all": 1282,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "context engineering",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "co_mention",
+   "reason": "Anthropic argues about context engineering; it does not introduce it."
+  },
+  {
+   "id": 1,
+   "source": "context engineering",
+   "relation": "improves_on",
+   "target": "prompt engineering",
+   "verdict": "supported",
+   "reason": "Quote says context engineering is the natural progression of prompt engineering."
+  },
+  {
+   "id": 2,
+   "source": "MCP",
+   "relation": "part_of",
+   "target": "context engineering",
+   "verdict": "supported",
+   "reason": "Quote lists MCP among components included in context engineering."
+  },
+  {
+   "id": 3,
+   "source": "Just-in-time retrieval",
+   "relation": "improves_on",
+   "target": "pre-loading",
+   "verdict": "supported",
+   "reason": "Quote explicitly says just-in-time retrieval beats pre-loading."
+  },
+  {
+   "id": 4,
+   "source": "Diverse canonical examples",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "Anthropic recommends curating diverse, canonical examples."
+  },
+  {
+   "id": 5,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "hybrid strategy",
+   "verdict": "supported",
+   "reason": "Claude Code loads up front and uses just-in-time retrieval."
+  },
+  {
+   "id": 6,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "glob",
+   "verdict": "supported",
+   "reason": "Quote says glob and grep allow just-in-time retrieval for Claude Code."
+  },
+  {
+   "id": 7,
+   "source": "compaction",
+   "relation": "part_of",
+   "target": "long-horizon coherence",
+   "verdict": "supported",
+   "reason": "Compaction is listed as a source of long-horizon coherence."
+  },
+  {
+   "id": 8,
+   "source": "note-taking",
+   "relation": "part_of",
+   "target": "long-horizon coherence",
+   "verdict": "supported",
+   "reason": "Note-taking is listed as a source of long-horizon coherence."
+  },
+  {
+   "id": 9,
+   "source": "sub-agents",
+   "relation": "part_of",
+   "target": "long-horizon coherence",
+   "verdict": "supported",
+   "reason": "Sub-agents are listed as a source of long-horizon coherence."
+  },
+  {
+   "id": 10,
+   "source": "tool result clearing",
+   "relation": "part_of",
+   "target": "compaction",
+   "verdict": "supported",
+   "reason": "Tool result clearing is preferred within compaction."
+  }
+ ]
+}

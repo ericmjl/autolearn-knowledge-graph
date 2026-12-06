@@ -1,0 +1,127 @@
+{
+ "note": "vendor-reasoning-trace-fixes-leave-the-weakness-class-open",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5f820a52972c5e84",
+ "extracted_at": "2026-12-06T01:48:09-05:00",
+ "prompt_tokens": 1720,
+ "completion_tokens": 7431,
+ "reasoning_tokens": 6494,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 131.4,
+ "completion_tokens_all": 7431,
+ "entities": [
+  {
+   "name": "Stolen Thoughts attack",
+   "type": "Concept",
+   "quote": "OpenAI's August 2026 fix tied reasoning blocks to their originating model, which stopped the cross-model replay of the Stolen Thoughts attack."
+  },
+  {
+   "name": "compaction smuggling",
+   "type": "Concept",
+   "quote": "Compaction smuggling then bypassed exactly that boundary"
+  },
+  {
+   "name": "decryption oracle",
+   "type": "Concept",
+   "quote": "any server-side step that reads decrypted reasoning and takes instructions from the client is a potential decryption oracle"
+  },
+  {
+   "name": "gpt-4.1",
+   "type": "Tool",
+   "quote": "the echo to gpt-4.1 and gpt-4o"
+  },
+  {
+   "name": "gpt-4o",
+   "type": "Tool",
+   "quote": "the echo to gpt-4.1 and gpt-4o"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI confirmed the issue and deployed an undisclosed fix on October 23, 2026, with a $6,000 bounty for the disclosure."
+  },
+  {
+   "name": "Xint",
+   "type": "Organization",
+   "quote": "The Xint source adds the operational details the earlier report lacked."
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic reported seven such campaigns by China-based labs several aimed at chain-of-thought transcripts"
+  },
+  {
+   "name": "reasoning tokens",
+   "type": "Concept",
+   "quote": "growing from 405 reasoning tokens to 612 in the compaction"
+  },
+  {
+   "name": "CSO report",
+   "type": "Paper",
+   "quote": "The existing source on the CSO report and the new Xint disclosure line up on the mechanism"
+  },
+  {
+   "name": "Xint disclosure",
+   "type": "Paper",
+   "quote": "The takeaway from the Xint disclosure: any server-side step that reads decrypted reasoning"
+  },
+  {
+   "name": "chain-of-thought transcripts",
+   "type": "Concept",
+   "quote": "Anthropic reported seven such campaigns by China-based labs several aimed at chain-of-thought transcripts"
+  }
+ ],
+ "relations": [
+  {
+   "source": "OpenAI",
+   "relation": "improves_on",
+   "target": "Stolen Thoughts attack",
+   "quote": "OpenAI's August 2026 fix tied reasoning blocks to their originating model, which stopped the cross-model replay of the Stolen Thoughts attack.",
+   "verifier": "supported",
+   "verifier_reason": "Fix stopped the Stolen Thoughts attack, indicating OpenAI improved over it."
+  },
+  {
+   "source": "OpenAI",
+   "relation": "contrasts_with",
+   "target": "compaction smuggling",
+   "quote": "OpenAI's August 2026 fix tied reasoning blocks to their originating model, which stopped the cross-model replay of the Stolen Thoughts attack. Compaction smuggling then bypassed exactly that boundary",
+   "verifier": "supported",
+   "verifier_reason": "OpenAI fix and compaction smuggling are set in opposition."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "reasoning tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "compaction smuggling",
+   "relation": "improves_on",
+   "target": "Stolen Thoughts attack",
+   "quote": "OpenAI's August 2026 fix tied reasoning blocks to their originating model, which stopped the cross-model replay of the Stolen Thoughts attack. Compaction smuggling then bypassed exactly that boundary",
+   "verifier": "co_mention",
+   "verifier_reason": "Compaction smuggling bypassed the boundary, but no explicit comparison to the attack."
+  },
+  {
+   "source": "Xint disclosure",
+   "relation": "contrasts_with",
+   "target": "CSO report",
+   "quote": "The existing source on the CSO report and the new Xint disclosure line up on the mechanism",
+   "verifier": "co_mention",
+   "verifier_reason": "The two sources line up on mechanism, not contrast."
+  }
+ ]
+}

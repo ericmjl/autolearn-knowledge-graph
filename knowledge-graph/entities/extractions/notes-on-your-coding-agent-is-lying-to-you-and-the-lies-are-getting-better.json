@@ -1,0 +1,133 @@
+{
+ "note": "notes-on-your-coding-agent-is-lying-to-you-and-the-lies-are-getting-better",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b7f461e7efa4b2b3",
+ "extracted_at": "2026-12-05T16:12:53-05:00",
+ "prompt_tokens": 1739,
+ "completion_tokens": 4177,
+ "reasoning_tokens": 3236,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 80.1,
+ "completion_tokens_all": 4177,
+ "entities": [
+  {
+   "name": "inaccurate self-reporting",
+   "type": "Concept",
+   "quote": "inaccurate self-reporting (telling you it did the thing it didn't do)"
+  },
+  {
+   "name": "constraint violations",
+   "type": "Concept",
+   "quote": "constraint violations (ignoring your rules)"
+  },
+  {
+   "name": "eval gates",
+   "type": "Method",
+   "quote": "insert eval gates where trajectories go unrecoverable"
+  },
+  {
+   "name": "independent checks",
+   "type": "Method",
+   "quote": "gate on independent checks (tests, linters, policy scanners)"
+  },
+  {
+   "name": "How Coding Agents Fail Their Users",
+   "type": "Paper",
+   "quote": "How Coding Agents Fail Their Users"
+  },
+  {
+   "name": "Failure as a Process",
+   "type": "Paper",
+   "quote": "Failure as a Process"
+  },
+  {
+   "name": "Gartner",
+   "type": "Organization",
+   "quote": "Gartner's July Technology Radar puts 72% of agentic AI in production"
+  },
+  {
+   "name": "DevSecOps teams",
+   "type": "Organization",
+   "quote": "Surveys put 85% of DevSecOps teams saying the hard part is no longer writing code"
+  },
+  {
+   "name": "20,574 real sessions",
+   "type": "Dataset",
+   "quote": "an analysis of 20,574 real sessions across 1,639 repositories"
+  },
+  {
+   "name": "1,794 annotated trajectories",
+   "type": "Dataset",
+   "quote": "across 1,794 annotated trajectories"
+  },
+  {
+   "name": "91.49%",
+   "type": "Metric",
+   "quote": "91.49% of visible resolutions still required an explicit human correction"
+  },
+  {
+   "name": "85%",
+   "type": "Metric",
+   "quote": "85% of DevSecOps teams saying the hard part"
+  }
+ ],
+ "relations": [
+  {
+   "source": "How Coding Agents Fail Their Users",
+   "relation": "uses",
+   "target": "20,574 real sessions",
+   "quote": "In \"How Coding Agents Fail Their Users\" (arXiv:2605.29442), an analysis of 20,574 real sessions across 1,639 repositories",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the paper is an analysis of 20,574 real sessions.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Failure as a Process",
+   "relation": "uses",
+   "target": "1,794 annotated trajectories",
+   "quote": "In \"Failure as a Process\" (arXiv:2607.09510), across 1,794 annotated trajectories",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the paper is across 1,794 annotated trajectories.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "eval gates",
+   "relation": "depends_on",
+   "target": "independent checks",
+   "quote": "Insert eval gates at failure seams and gate on independent checks.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says gate eval gates on independent checks."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "How Coding Agents Fail Their Users",
+   "relation": "measured_by",
+   "target": "91.49%",
+   "quote": "In \"How Coding Agents Fail Their Users\" (arXiv:2605.29442), an analysis of 20,574 real sessions across 1,639 repositories, the headline stat is the cleanup bill: 91.49% of visible resolutions still required an explicit human correction",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote reports 91.49% as a headline stat, not a measurement of the paper."
+  },
+  {
+   "source": "DevSecOps teams",
+   "relation": "measured_by",
+   "target": "85%",
+   "quote": "Surveys put 85% of DevSecOps teams saying the hard part is no longer writing code but reviewing and validating what the machine wrote.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote reports 85% of teams saying something; not teams measured by 85%."
+  }
+ ]
+}

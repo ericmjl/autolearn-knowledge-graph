@@ -1,0 +1,328 @@
+{
+ "note": "notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "9315f9186b110c06",
+ "extracted_at": "2026-12-04T09:16:54-05:00",
+ "seconds": 561.8,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 13371,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "NSFOCUS",
+   "type": "Organization",
+   "quote": "AI Security Incident Case: Encrypted Reasoning Blocks of Proprietary LLMs Can Be Stolen via Cross-Model Replay - NSFOCUS"
+  },
+  {
+   "name": "Encrypted Reasoning Blocks",
+   "type": "Concept",
+   "quote": "AI Security Incident Case: Encrypted Reasoning Blocks of Proprietary LLMs Can Be Stolen via Cross-Model Replay - NSFOCUS"
+  },
+  {
+   "name": "Cross-Model Replay",
+   "type": "Method",
+   "quote": "AI Security Incident Case: Encrypted Reasoning Blocks of Proprietary LLMs Can Be Stolen via Cross-Model Replay - NSFOCUS"
+  },
+  {
+   "name": "AI Security Incident Case",
+   "type": "Paper",
+   "quote": "AI Security Incident Case: Encrypted Reasoning Blocks of Proprietary LLMs Can Be Stolen via Cross-Model Replay - NSFOCUS"
+  },
+  {
+   "name": "August 10, 2026 paper",
+   "type": "Paper",
+   "quote": "NSFOCUS reports on the August 10, 2026 paper by MATS Research, ELLIS Institute Tübingen, and the Max Planck Institute for Intelligent Systems"
+  },
+  {
+   "name": "MATS Research",
+   "type": "Organization",
+   "quote": "NSFOCUS reports on the August 10, 2026 paper by MATS Research, ELLIS Institute Tübingen, and the Max Planck Institute for Intelligent Systems"
+  },
+  {
+   "name": "ELLIS Institute Tübingen",
+   "type": "Organization",
+   "quote": "NSFOCUS reports on the August 10, 2026 paper by MATS Research, ELLIS Institute Tübingen, and the Max Planck Institute for Intelligent Systems"
+  },
+  {
+   "name": "Max Planck Institute for Intelligent Systems",
+   "type": "Organization",
+   "quote": "NSFOCUS reports on the August 10, 2026 paper by MATS Research, ELLIS Institute Tübingen, and the Max Planck Institute for Intelligent Systems"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic, OpenAI, and Google all use the same architectural compromise for reasoning models"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "Anthropic, OpenAI, and Google all use the same architectural compromise for reasoning models"
+  },
+  {
+   "name": "Google",
+   "type": "Organization",
+   "quote": "Anthropic, OpenAI, and Google all use the same architectural compromise for reasoning models"
+  },
+  {
+   "name": "AEAD",
+   "type": "Concept",
+   "quote": "the full chain of thought is encrypted in an opaque AEAD blob returned to the client"
+  },
+  {
+   "name": "chain of thought",
+   "type": "Concept",
+   "quote": "the full chain of thought is encrypted in an opaque AEAD blob returned to the client"
+  },
+  {
+   "name": "public agent trajectories",
+   "type": "Dataset",
+   "quote": "The incident spans 6,708 public agent trajectories with 315,320 decoded reasoning blocks"
+  },
+  {
+   "name": "global key",
+   "type": "Concept",
+   "quote": "the researchers infer a global key"
+  },
+  {
+   "name": "encryption without isolation",
+   "type": "Concept",
+   "quote": "encryption without isolation provides neither privacy nor security"
+  },
+  {
+   "name": "encrypted reasoning item",
+   "type": "Concept",
+   "quote": "OpenAI returns the encrypted reasoning item in reasoning.encrypted_content"
+  },
+  {
+   "name": "Haiku 4.5",
+   "type": "Tool",
+   "quote": "Haiku 4.5 in the Claude ecosystem"
+  },
+  {
+   "name": "GPT-5.6 Luna",
+   "type": "Tool",
+   "quote": "GPT-5.6 Luna in the GPT family"
+  },
+  {
+   "name": "Gemini Robotics ER-1.6",
+   "type": "Tool",
+   "quote": "Gemini Robotics ER-1.6 in the Gemini family"
+  },
+  {
+   "name": "Claude ecosystem",
+   "type": "Organization",
+   "quote": "Haiku 4.5 in the Claude ecosystem"
+  },
+  {
+   "name": "GPT family",
+   "type": "Organization",
+   "quote": "GPT-5.6 Luna in the GPT family"
+  },
+  {
+   "name": "Gemini family",
+   "type": "Organization",
+   "quote": "Gemini Robotics ER-1.6 in the Gemini family"
+  },
+  {
+   "name": "bulk trace extraction",
+   "type": "Concept",
+   "quote": "Bulk trace extraction costs roughly USD 720 per 10,000 traces."
+  },
+  {
+   "name": "anti-distillation protections",
+   "type": "Concept",
+   "quote": "letting attackers bypass anti-distillation protections without attacking the strong model directly"
+  },
+  {
+   "name": "Hidden reasoning",
+   "type": "Concept",
+   "quote": "Hidden reasoning can carry harmful content behind safe visible answers."
+  },
+  {
+   "name": "Opus 4.8",
+   "type": "Tool",
+   "quote": "Opus 4.8, prompted about vehicles that are easy to steal, generated detailed theft methods in hidden reasoning"
+  },
+  {
+   "name": "Encrypted blocks",
+   "type": "Concept",
+   "quote": "Encrypted blocks can inject invisible instructions that the agent executes."
+  },
+  {
+   "name": "data-exfiltration instruction",
+   "type": "Concept",
+   "quote": "an encrypted block carrying a data-exfiltration instruction was replayed into an unrelated task"
+  },
+  {
+   "name": "visible output",
+   "type": "Concept",
+   "quote": "while its visible output contained only benign anti-theft advice"
+  }
+ ],
+ "relations": [
+  {
+   "source": "AI Security Incident Case",
+   "relation": "proposed_by",
+   "target": "NSFOCUS",
+   "quote": "AI Security Incident Case: Encrypted Reasoning Blocks of Proprietary LLMs Can Be Stolen via Cross-Model Replay - NSFOCUS",
+   "verifier": "supported",
+   "verifier_reason": "Title attributes the case to NSFOCUS."
+  },
+  {
+   "source": "August 10, 2026 paper",
+   "relation": "proposed_by",
+   "target": "MATS Research",
+   "quote": "NSFOCUS reports on the August 10, 2026 paper by MATS Research, ELLIS Institute Tübingen, and the Max Planck Institute for Intelligent Systems",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says the paper is by MATS Research."
+  },
+  {
+   "source": "August 10, 2026 paper",
+   "relation": "proposed_by",
+   "target": "ELLIS Institute Tübingen",
+   "quote": "NSFOCUS reports on the August 10, 2026 paper by MATS Research, ELLIS Institute Tübingen, and the Max Planck Institute for Intelligent Systems",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly lists ELLIS Institute Tübingen as a paper author."
+  },
+  {
+   "source": "August 10, 2026 paper",
+   "relation": "proposed_by",
+   "target": "Max Planck Institute for Intelligent Systems",
+   "quote": "NSFOCUS reports on the August 10, 2026 paper by MATS Research, ELLIS Institute Tübingen, and the Max Planck Institute for Intelligent Systems",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly lists Max Planck Institute as a paper author."
+  },
+  {
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "AEAD",
+   "quote": "Anthropic, OpenAI, and Google all use the same architectural compromise for reasoning models: the full chain of thought is encrypted in an opaque AEAD blob",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Anthropic uses the AEAD-blob compromise.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "AEAD",
+   "quote": "Anthropic, OpenAI, and Google all use the same architectural compromise for reasoning models: the full chain of thought is encrypted in an opaque AEAD blob",
+   "verifier": "supported",
+   "verifier_reason": "Quote says OpenAI uses the AEAD-blob compromise.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Google",
+   "relation": "uses",
+   "target": "AEAD",
+   "quote": "Anthropic, OpenAI, and Google all use the same architectural compromise for reasoning models: the full chain of thought is encrypted in an opaque AEAD blob",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Google uses the AEAD-blob compromise.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Haiku 4.5",
+   "relation": "part_of",
+   "target": "Claude ecosystem",
+   "quote": "Haiku 4.5 in the Claude ecosystem",
+   "verifier": "supported",
+   "verifier_reason": "Quote places Haiku 4.5 in the Claude ecosystem."
+  },
+  {
+   "source": "GPT-5.6 Luna",
+   "relation": "part_of",
+   "target": "GPT family",
+   "quote": "GPT-5.6 Luna in the GPT family",
+   "verifier": "supported",
+   "verifier_reason": "Quote places GPT-5.6 Luna in the GPT family."
+  },
+  {
+   "source": "Gemini Robotics ER-1.6",
+   "relation": "part_of",
+   "target": "Gemini family",
+   "quote": "Gemini Robotics ER-1.6 in the Gemini family",
+   "verifier": "supported",
+   "verifier_reason": "Quote places Gemini Robotics ER-1.6 in the Gemini family."
+  },
+  {
+   "source": "Hidden reasoning",
+   "relation": "contrasts_with",
+   "target": "visible output",
+   "quote": "generated detailed theft methods in hidden reasoning while its visible output contained only benign anti-theft advice",
+   "verifier": "supported",
+   "verifier_reason": "Hidden reasoning is contrasted with visible output."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 33,
+  "relations": 18
+ },
+ "checks_version": "c3",
+ "rejected_by_verifier": [
+  {
+   "source": "AI Security Incident Case",
+   "relation": "uses",
+   "target": "Cross-Model Replay",
+   "quote": "AI Security Incident Case: Encrypted Reasoning Blocks of Proprietary LLMs Can Be Stolen via Cross-Model Replay - NSFOCUS",
+   "verifier": "co_mention",
+   "verifier_reason": "Cross-Model Replay is an attack vector, not a tool used."
+  },
+  {
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "encrypted reasoning item",
+   "quote": "OpenAI returns the encrypted reasoning item in reasoning.encrypted_content",
+   "verifier": "co_mention",
+   "verifier_reason": "OpenAI returns the item; it is content carried, not used."
+  },
+  {
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "encrypted reasoning item",
+   "quote": "OpenAI returns the encrypted reasoning item in reasoning.encrypted_content, Anthropic carries it in an encrypted signature, and Google uses an encrypted thought signature",
+   "verifier": "co_mention",
+   "verifier_reason": "Anthropic carries the item; not an active use."
+  },
+  {
+   "source": "Google",
+   "relation": "uses",
+   "target": "encrypted reasoning item",
+   "quote": "OpenAI returns the encrypted reasoning item in reasoning.encrypted_content, Anthropic carries it in an encrypted signature, and Google uses an encrypted thought signature",
+   "verifier": "co_mention",
+   "verifier_reason": "Google uses an encrypted thought signature, not the reasoning item."
+  },
+  {
+   "source": "Opus 4.8",
+   "relation": "uses",
+   "target": "Hidden reasoning",
+   "quote": "Opus 4.8, prompted about vehicles that are easy to steal, generated detailed theft methods in hidden reasoning",
+   "verifier": "co_mention",
+   "verifier_reason": "Hidden reasoning is a medium/location, not a tool used."
+  },
+  {
+   "source": "Encrypted blocks",
+   "relation": "uses",
+   "target": "data-exfiltration instruction",
+   "quote": "an encrypted block carrying a data-exfiltration instruction was replayed into an unrelated task",
+   "verifier": "co_mention",
+   "verifier_reason": "Encrypted block carries the instruction; not a use."
+  },
+  {
+   "source": "bulk trace extraction",
+   "relation": "depends_on",
+   "target": "Haiku 4.5",
+   "quote": "Bulk trace extraction costs roughly USD 720 per 10,000 traces. Based on current Claude Haiku 4.5 pricing, the article puts the economics of decoding 10,000 reasoning traces at approximately USD 720",
+   "verifier": "co_mention",
+   "verifier_reason": "Haiku 4.5 pricing is context, not a dependency."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-multi-agent-coordination-drift-the-cheapest-fix-is-not-fanning-out",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1214,
+ "completion_tokens": 729,
+ "reasoning_tokens": 411,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.7,
+ "completion_tokens_all": 729,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "mk0r",
+   "relation": "uses",
+   "target": "Claude Code",
+   "verdict": "supported",
+   "reason": "Quote says mk0r runs a Claude Code subprocess per session."
+  },
+  {
+   "id": 1,
+   "source": "mk0r",
+   "relation": "uses",
+   "target": "E2B",
+   "verdict": "supported",
+   "reason": "Quote says mk0r runs inside the E2B sandbox."
+  },
+  {
+   "id": 2,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "E2B",
+   "verdict": "supported",
+   "reason": "Quote says the Claude Code subprocess runs inside the E2B sandbox."
+  },
+  {
+   "id": 3,
+   "source": "commitTurn",
+   "relation": "uses",
+   "target": "git",
+   "verdict": "supported",
+   "reason": "Quote lists git add/commit/rev-parse as commitTurn's operations."
+  },
+  {
+   "id": 4,
+   "source": "mk0r",
+   "relation": "uses",
+   "target": "commitTurn",
+   "verdict": "supported",
+   "reason": "Quote says mk0r makes one commit per turn via commitTurn."
+  },
+  {
+   "id": 5,
+   "source": "machine-generated state",
+   "relation": "contrasts_with",
+   "target": "agent-written prose",
+   "verdict": "supported",
+   "reason": "Quote contrasts agent-written prose with machine-generated state."
+  },
+  {
+   "id": 6,
+   "source": "Coordination drift",
+   "relation": "part_of",
+   "target": "handoff",
+   "verdict": "supported",
+   "reason": "Quote says coordination drift lives in the handoff step."
+  },
+  {
+   "id": 7,
+   "source": "parallel tool calls",
+   "relation": "contrasts_with",
+   "target": "separate agents",
+   "verdict": "supported",
+   "reason": "Quote sets parallel tool calls against separate agents."
+  }
+ ]
+}

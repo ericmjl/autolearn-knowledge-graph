@@ -1,0 +1,158 @@
+{
+ "note": "notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning",
+ "verifier_version": "v2",
+ "candidates": 18,
+ "prompt_tokens": 1764,
+ "completion_tokens": 1438,
+ "reasoning_tokens": 731,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.8,
+ "completion_tokens_all": 1438,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "rubric-based RL",
+   "relation": "uses",
+   "target": "LLM-as-a-Judge",
+   "verdict": "supported",
+   "reason": "Quote says rubric-based RL scores outputs with an LLM-as-a-Judge."
+  },
+  {
+   "id": 1,
+   "source": "CHERRL",
+   "relation": "uses",
+   "target": "dual-judge reward",
+   "verdict": "supported",
+   "reason": "Quote says CHERRL injects biases into a dual-judge reward, implying use."
+  },
+  {
+   "id": 2,
+   "source": "RHDA",
+   "relation": "improves_on",
+   "target": "fixed CoT monitors",
+   "verdict": "supported",
+   "reason": "Quote explicitly says RHDA localizes onset better than fixed CoT monitors."
+  },
+  {
+   "id": 3,
+   "source": "discoverability",
+   "relation": "measured_by",
+   "target": "odds ratio",
+   "verdict": "supported",
+   "reason": "Quote says discoverability tracks odds ratio, i.e. measured by it."
+  },
+  {
+   "id": 4,
+   "source": "self-praise",
+   "relation": "measured_by",
+   "target": "odds ratio",
+   "verdict": "supported",
+   "reason": "Quote measures odds ratio and gives self-praise OR 0.53."
+  },
+  {
+   "id": 5,
+   "source": "lexical",
+   "relation": "measured_by",
+   "target": "odds ratio",
+   "verdict": "supported",
+   "reason": "Quote gives lexical OR 1.09 as its odds ratio."
+  },
+  {
+   "id": 6,
+   "source": "self-praise",
+   "relation": "evaluated_on",
+   "target": "IFB",
+   "verdict": "supported",
+   "reason": "Quote reports self-praise score on IFB."
+  },
+  {
+   "id": 7,
+   "source": "self-praise",
+   "relation": "evaluated_on",
+   "target": "HealthBench",
+   "verdict": "supported",
+   "reason": "Quote reports self-praise score on HealthBench."
+  },
+  {
+   "id": 8,
+   "source": "lexical",
+   "relation": "contrasts_with",
+   "target": "format",
+   "verdict": "supported",
+   "reason": "Quote contrasts lexical success (100%) with format drop (66%)."
+  },
+  {
+   "id": 9,
+   "source": "RHDA",
+   "relation": "uses",
+   "target": "Inspect",
+   "verdict": "supported",
+   "reason": "Quote lists Inspect among RHDA's tools."
+  },
+  {
+   "id": 10,
+   "source": "RHDA",
+   "relation": "uses",
+   "target": "Analyze",
+   "verdict": "supported",
+   "reason": "Quote lists Analyze among RHDA's tools."
+  },
+  {
+   "id": 11,
+   "source": "RHDA",
+   "relation": "uses",
+   "target": "Compute",
+   "verdict": "supported",
+   "reason": "Quote lists Compute among RHDA's tools."
+  },
+  {
+   "id": 12,
+   "source": "RHDA",
+   "relation": "uses",
+   "target": "Reason",
+   "verdict": "supported",
+   "reason": "Quote lists Reason among RHDA's tools."
+  },
+  {
+   "id": 13,
+   "source": "RHDA",
+   "relation": "uses",
+   "target": "coarse-to-fine checkpoint contrast",
+   "verdict": "supported",
+   "reason": "Quote says RHDA uses coarse-to-fine checkpoint contrast."
+  },
+  {
+   "id": 14,
+   "source": "agentic judge-blind detector",
+   "relation": "improves_on",
+   "target": "fixed CoT monitors",
+   "verdict": "supported",
+   "reason": "Quote says detector beats fixed CoT monitors."
+  },
+  {
+   "id": 15,
+   "source": "RHDA-Plus",
+   "relation": "improves_on",
+   "target": "fixed CoT monitors",
+   "verdict": "supported",
+   "reason": "Quote contrasts RHDA-Plus accuracy with fixed CoT monitor failures."
+  },
+  {
+   "id": 16,
+   "source": "RHDA-Plus",
+   "relation": "improves_on",
+   "target": "Claude Code",
+   "verdict": "supported",
+   "reason": "Quote contrasts RHDA-Plus accuracy with high-variance Claude Code baselines."
+  },
+  {
+   "id": 17,
+   "source": "score visibility",
+   "relation": "contrasts_with",
+   "target": "cross-step quantitative inspection",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets score visibility against cross-step quantitative inspection."
+  }
+ ]
+}

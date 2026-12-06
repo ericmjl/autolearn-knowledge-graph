@@ -1,0 +1,46 @@
+{
+ "note": "encrypted-reasoning-traces-replay-as-trusted-state-across-sessions",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1065,
+ "completion_tokens": 824,
+ "reasoning_tokens": 646,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.2,
+ "completion_tokens_all": 824,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "hidden chain-of-thought",
+   "relation": "part_of",
+   "target": "encrypted reasoning traces",
+   "verdict": "co_mention",
+   "reason": "Both mentioned, but quote does not assert hidden CoT is part of encrypted traces."
+  },
+  {
+   "id": 1,
+   "source": "Claude Haiku 4.5",
+   "relation": "contrasts_with",
+   "target": "4.6 models",
+   "verdict": "supported",
+   "reason": "Haiku 4.5 worked where 4.6 models no longer accepted the prefix."
+  },
+  {
+   "id": 2,
+   "source": "Claude Haiku 4.5",
+   "relation": "uses",
+   "target": "thinking-copy tags",
+   "verdict": "supported",
+   "reason": "Prompt asks Haiku 4.5 to transcribe reasoning inside thinking-copy tags."
+  },
+  {
+   "id": 3,
+   "source": "prompt-injection",
+   "relation": "depends_on",
+   "target": "encrypted track",
+   "verdict": "supported",
+   "reason": "Prompt-injection variant replays the encrypted track into another model."
+  }
+ ]
+}

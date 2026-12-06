@@ -1,0 +1,128 @@
+{
+ "note": "stage-mcp-agent-work-so-no-stage-holds-all-three-trifecta-factors",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "da3bf2edddce0942",
+ "extracted_at": "2026-12-05T22:51:40-05:00",
+ "prompt_tokens": 1597,
+ "completion_tokens": 8729,
+ "reasoning_tokens": 7835,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 309.7,
+ "completion_tokens_all": 20729,
+ "entities": [
+  {
+   "name": "MCP-style agent",
+   "type": "Concept",
+   "quote": "The safest way to let an MCP-style agent mix tools is not to avoid mixing them, but to split the work so no single stage holds all three trifecta factors."
+  },
+  {
+   "name": "trifecta factors",
+   "type": "Concept",
+   "quote": "no single stage holds all three trifecta factors"
+  },
+  {
+   "name": "staging",
+   "type": "Method",
+   "quote": "The mechanism is staging."
+  },
+  {
+   "name": "kafka-debug research flow",
+   "type": "Method",
+   "quote": "A kafka-debug research flow, for instance, does not need the same permissions as the fix"
+  },
+  {
+   "name": "stages",
+   "type": "Concept",
+   "quote": "break the work into stages each of which blocks at least one factor"
+  },
+  {
+   "name": "human in the loop",
+   "type": "Method",
+   "quote": "keep a human in the loop to review every stage"
+  },
+  {
+   "name": "container",
+   "type": "Tool",
+   "quote": "A container isolates the agent from host resources"
+  },
+  {
+   "name": "firewall allow-list",
+   "type": "Concept",
+   "quote": "behind a firewall allow-list of domains"
+  },
+  {
+   "name": "web-search-only access",
+   "type": "Concept",
+   "quote": "stage two runs that plan with web-search-only access and no sensitive permissions"
+  },
+  {
+   "name": "secrets CLI",
+   "type": "Tool",
+   "quote": "keep secrets in memory via environment variables and a secrets CLI"
+  },
+  {
+   "name": "browser-automation MCPs",
+   "type": "Tool",
+   "quote": "avoid browser-automation MCPs that connect to the real browser"
+  }
+ ],
+ "relations": [
+  {
+   "source": "container",
+   "relation": "uses",
+   "target": "firewall allow-list",
+   "quote": "A container isolates the agent from host resources and lets you mount only the source code it needs behind a firewall allow-list of domains",
+   "verifier": "supported",
+   "verifier_reason": "Container lets you mount only needed source code behind a firewall allow-list.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "kafka-debug research flow",
+   "relation": "uses",
+   "target": "web-search-only access",
+   "quote": "A kafka-debug research flow, for instance, does not need the same permissions as the fix: stage one examines the codebase and crafts a research plan, stage two runs that plan with web-search-only access and no sensitive permissions, and stage three returns to the codebase to apply the fix.",
+   "verifier": "supported",
+   "verifier_reason": "Stage two of the kafka-debug research flow runs with web-search-only access.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "MCP-style agent",
+   "relation": "contrasts_with",
+   "target": "trifecta factors",
+   "quote": "The safest way to let an MCP-style agent mix tools is not to avoid mixing them, but to split the work so no single stage holds all three trifecta factors.",
+   "verifier": "co_mention",
+   "verifier_reason": "Both appear, but quote only says split work so no stage holds all trifecta factors."
+  },
+  {
+   "source": "kafka-debug research flow",
+   "relation": "part_of",
+   "target": "staging",
+   "quote": "The mechanism is staging. A kafka-debug research flow, for instance, does not need the same permissions as the fix",
+   "verifier": "co_mention",
+   "verifier_reason": "Staging is named as the mechanism; flow is an example, not explicitly a part of staging."
+  },
+  {
+   "source": "stages",
+   "relation": "depends_on",
+   "target": "human in the loop",
+   "quote": "break the work into stages each of which blocks at least one factor, and keep a human in the loop to review every stage",
+   "verifier": "co_mention",
+   "verifier_reason": "Human reviews every stage, but quote does not say stages need the human to work."
+  }
+ ]
+}

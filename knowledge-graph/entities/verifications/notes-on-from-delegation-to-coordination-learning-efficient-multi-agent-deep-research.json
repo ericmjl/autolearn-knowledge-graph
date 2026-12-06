@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-from-delegation-to-coordination-learning-efficient-multi-agent-deep-research",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1028,
+ "completion_tokens": 590,
+ "reasoning_tokens": 379,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.6,
+ "completion_tokens_all": 590,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LEAD-RL",
+   "relation": "uses",
+   "target": "training-time contribution rubric",
+   "verdict": "supported",
+   "reason": "Quote says LEAD-RL fixes this with a training-time contribution rubric."
+  },
+  {
+   "id": 1,
+   "source": "LEAD-RL",
+   "relation": "evaluated_on",
+   "target": "BrowseComp",
+   "verdict": "supported",
+   "reason": "Quote says LEAD-RL beats joint training on BrowseComp, indicating evaluation there."
+  },
+  {
+   "id": 2,
+   "source": "LEAD-RL",
+   "relation": "improves_on",
+   "target": "shared-team-credit joint training",
+   "verdict": "supported",
+   "reason": "Quote says LEAD-RL beats shared-team-credit joint training."
+  },
+  {
+   "id": 3,
+   "source": "LEAD-RL",
+   "relation": "improves_on",
+   "target": "SFT",
+   "verdict": "supported",
+   "reason": "Quote says LEAD-RL improves accuracy relative to SFT."
+  },
+  {
+   "id": 4,
+   "source": "LEAD-RL",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports LEAD-RL reaching 73.49% accuracy."
+  }
+ ]
+}

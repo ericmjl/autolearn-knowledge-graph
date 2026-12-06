@@ -1,0 +1,138 @@
+{
+ "note": "notes-on-how-we-used-agentic-ai-to-automate-fixes-for-flaky-tests",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "50e438ead107659b",
+ "extracted_at": "2026-12-05T04:11:19-05:00",
+ "prompt_tokens": 1981,
+ "completion_tokens": 3802,
+ "reasoning_tokens": 2854,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 70.0,
+ "completion_tokens_all": 3802,
+ "entities": [
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Kong's engineering team used Claude Code to fix flaky tests in Kong Gateway"
+  },
+  {
+   "name": "Kong Gateway",
+   "type": "Tool",
+   "quote": "Kong Gateway, a suite of more than 17,000 test cases x 2 architectures (x86 and ARM)"
+  },
+  {
+   "name": "Kong's engineering team",
+   "type": "Organization",
+   "quote": "Kong's engineering team used Claude Code to fix flaky tests in Kong Gateway"
+  },
+  {
+   "name": "identify-fix-verify loop",
+   "type": "Method",
+   "quote": "The team built an identify-fix-verify loop: an Opus orchestrator (fix-flakes) downloads CI logs for a seed test"
+  },
+  {
+   "name": "Opus",
+   "type": "Tool",
+   "quote": "The fix-flakes orchestrator (Opus) reads a Datadog CSV seed to download recent CI logs"
+  },
+  {
+   "name": "Haiku",
+   "type": "Tool",
+   "quote": "a smaller Haiku flake-verifier subagent polls reruns and filters noise"
+  },
+  {
+   "name": "Datadog",
+   "type": "Tool",
+   "quote": "The fix-flakes orchestrator (Opus) reads a Datadog CSV seed to download recent CI logs"
+  },
+  {
+   "name": "CI logs",
+   "type": "Concept",
+   "quote": "The fix-flakes orchestrator (Opus) reads a Datadog CSV seed to download recent CI logs"
+  },
+  {
+   "name": "flaky tests",
+   "type": "Concept",
+   "quote": "The core insight is that flaky tests are expensive for humans to fix for two reasons"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Kong's engineering team",
+   "relation": "uses",
+   "target": "Claude Code",
+   "quote": "Kong's engineering team used Claude Code to fix flaky tests in Kong Gateway",
+   "verifier": "supported",
+   "verifier_reason": "Quote says team used Claude Code to fix flaky tests.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Opus",
+   "relation": "part_of",
+   "target": "identify-fix-verify loop",
+   "quote": "The team built an identify-fix-verify loop: an Opus orchestrator (fix-flakes) downloads CI logs for a seed test",
+   "verifier": "supported",
+   "verifier_reason": "Opus orchestrator is a component of the identify-fix-verify loop."
+  },
+  {
+   "source": "Haiku",
+   "relation": "part_of",
+   "target": "identify-fix-verify loop",
+   "quote": "The team built an identify-fix-verify loop: an Opus orchestrator (fix-flakes) downloads CI logs for a seed test, an Opus flake-fixer subagent investigates and pushes a fix, and a smaller Haiku flake-verifier subagent polls reruns",
+   "verifier": "supported",
+   "verifier_reason": "Haiku flake-verifier subagent is a component of the loop."
+  },
+  {
+   "source": "Opus",
+   "relation": "uses",
+   "target": "Datadog",
+   "quote": "The fix-flakes orchestrator (Opus) reads a Datadog CSV seed to download recent CI logs",
+   "verifier": "supported",
+   "verifier_reason": "Opus orchestrator reads a Datadog CSV seed.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "identify-fix-verify loop",
+   "relation": "uses",
+   "target": "CI logs",
+   "quote": "The team built an identify-fix-verify loop: an Opus orchestrator (fix-flakes) downloads CI logs for a seed test",
+   "verifier": "supported",
+   "verifier_reason": "Loop's orchestrator downloads CI logs for a seed test.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Opus",
+   "relation": "uses",
+   "target": "CI logs",
+   "quote": "The fix-flakes orchestrator (Opus) reads a Datadog CSV seed to download recent CI logs",
+   "verifier": "supported",
+   "verifier_reason": "Opus orchestrator downloads recent CI logs.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "flaky tests",
+   "relation": "part_of",
+   "target": "Kong Gateway",
+   "quote": "Kong's engineering team used Claude Code to fix flaky tests in Kong Gateway",
+   "verifier": "co_mention",
+   "verifier_reason": "Flaky tests are located in Kong Gateway, not components of it."
+  }
+ ]
+}

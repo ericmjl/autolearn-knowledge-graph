@@ -1,0 +1,133 @@
+{
+ "note": "notes-on-beyond-pass-1-a-reliability-science-framework-for-long-horizon-llm-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "90ad71292c729f7a",
+ "extracted_at": "2026-12-04T21:52:02-05:00",
+ "prompt_tokens": 1840,
+ "completion_tokens": 4491,
+ "reasoning_tokens": 3511,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 245.3,
+ "completion_tokens_all": 16491,
+ "entities": [
+  {
+   "name": "reliability",
+   "type": "Metric",
+   "quote": "capability (pass@1) and reliability diverge systematically as task duration increases"
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "Aggregate pass@1 drops from 76.3% (short) to 52.1% (very-long)"
+  },
+  {
+   "name": "VAF",
+   "type": "Metric",
+   "quote": "The top four models have VAF 2.37-2.60 while the bottom six have VAF below 1.3"
+  },
+  {
+   "name": "MOP",
+   "type": "Metric",
+   "quote": "MOP meltdown signals should trigger context reset, not abandonment."
+  },
+  {
+   "name": "ReAct",
+   "type": "Method",
+   "quote": "the memory-augmented scaffold never improves long-horizon GDS over the ReAct baseline"
+  },
+  {
+   "name": "memory-augmented scaffold",
+   "type": "Method",
+   "quote": "the memory-augmented scaffold never improves long-horizon GDS over the ReAct baseline"
+  },
+  {
+   "name": "task decomposition",
+   "type": "Method",
+   "quote": "Task decomposition is the highest-leverage reliability intervention."
+  },
+  {
+   "name": "DeepSeek V3",
+   "type": "Tool",
+   "quote": "DeepSeek V3 and MiniMax M2.5 achieve the best very-long GDS (0.87, 0.89)"
+  },
+  {
+   "name": "Qwen3 30B",
+   "type": "Tool",
+   "quote": "a 13.1 pp gain for DeepSeek V3 and a 41.5 pp gain for Qwen3 30B."
+  },
+  {
+   "name": "Llama 3.3 70B",
+   "type": "Tool",
+   "quote": "Llama 3.3 70B ranks 5th at short horizon (74.7%) but recovers to 3rd-4th at very-long (54.5%)"
+  },
+  {
+   "name": "GLM-4.5 Air",
+   "type": "Tool",
+   "quote": "while GLM-4.5 Air falls from 1st (94.9%) to 4th (66.7%)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "pass@1",
+   "relation": "contrasts_with",
+   "target": "reliability",
+   "quote": "capability (pass@1) and reliability diverge systematically as task duration increases",
+   "verifier": "supported",
+   "verifier_reason": "Quote says pass@1 and reliability diverge systematically."
+  },
+  {
+   "source": "memory-augmented scaffold",
+   "relation": "contrasts_with",
+   "target": "ReAct",
+   "quote": "the memory-augmented scaffold never improves long-horizon GDS over the ReAct baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets scaffold against ReAct baseline, showing no improvement."
+  },
+  {
+   "source": "Llama 3.3 70B",
+   "relation": "contrasts_with",
+   "target": "GLM-4.5 Air",
+   "quote": "Llama 3.3 70B ranks 5th at short horizon (74.7%) but recovers to 3rd-4th at very-long (54.5%), while GLM-4.5 Air falls from 1st (94.9%) to 4th (66.7%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Llama 3.3 70B and GLM-4.5 Air rankings."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "GDS",
+    "type": "Metric",
+    "quote": "It defines four metrics (Reliability Decay Curve, Variance Amplification Factor, Graceful Degradation Score, Meltdown Onset Point)"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "DeepSeek V3",
+    "relation": "measured_by",
+    "target": "GDS",
+    "quote": "DeepSeek V3 and MiniMax M2.5 achieve the best very-long GDS (0.87, 0.89)"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "reliability",
+   "from": "Concept",
+   "to": "Metric"
+  }
+ ],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

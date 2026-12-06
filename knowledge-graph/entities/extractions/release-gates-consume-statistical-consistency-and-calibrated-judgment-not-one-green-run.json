@@ -1,0 +1,138 @@
+{
+ "note": "release-gates-consume-statistical-consistency-and-calibrated-judgment-not-one-green-run",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "aa8225facce9cdc9",
+ "extracted_at": "2026-12-05T17:08:58-05:00",
+ "prompt_tokens": 1555,
+ "completion_tokens": 6450,
+ "reasoning_tokens": 5555,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 149.6,
+ "completion_tokens_all": 6450,
+ "entities": [
+  {
+   "name": "Release gates",
+   "type": "Concept",
+   "quote": "Release gates consume statistical consistency and calibrated judgment, not one green run"
+  },
+  {
+   "name": "statistical consistency",
+   "type": "Concept",
+   "quote": "Release gates consume statistical consistency and calibrated judgment, not one green run"
+  },
+  {
+   "name": "calibrated judgment",
+   "type": "Concept",
+   "quote": "Release gates consume statistical consistency and calibrated judgment, not one green run"
+  },
+  {
+   "name": "paired trials",
+   "type": "Method",
+   "quote": "the fix is paired trials and fresh state-bound receipts on the exact tree"
+  },
+  {
+   "name": "single pass",
+   "type": "Concept",
+   "quote": "A gate built on a single pass conflates a real regression with sampling noise"
+  },
+  {
+   "name": "pass^k",
+   "type": "Metric",
+   "quote": "pass^k is estimated as C(c,k)/C(n,k)"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "The judge must be calibrated with Cohen's kappa against human labels"
+  },
+  {
+   "name": "judge",
+   "type": "Method",
+   "quote": "The judge must be calibrated with Cohen's kappa against human labels"
+  },
+  {
+   "name": "fresh state-bound receipts",
+   "type": "Concept",
+   "quote": "fresh state-bound receipts on the exact tree"
+  },
+  {
+   "name": "green tests",
+   "type": "Concept",
+   "quote": "fresh state-bound receipts gate release, not green tests"
+  },
+  {
+   "name": "tau-bench",
+   "type": "Dataset",
+   "quote": "because tau-bench shows a correct result reached by a wrong path still breaks the policy"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Release gates",
+   "relation": "uses",
+   "target": "statistical consistency",
+   "quote": "Release gates consume statistical consistency and calibrated judgment, not one green run",
+   "verifier": "supported",
+   "verifier_reason": "Quote says release gates consume statistical consistency.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Release gates",
+   "relation": "uses",
+   "target": "calibrated judgment",
+   "quote": "Release gates consume statistical consistency and calibrated judgment, not one green run",
+   "verifier": "supported",
+   "verifier_reason": "Quote says release gates consume calibrated judgment.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "paired trials",
+   "relation": "improves_on",
+   "target": "single pass",
+   "quote": "A gate built on a single pass conflates a real regression with sampling noise; the fix is paired trials and fresh state-bound receipts on the exact tree",
+   "verifier": "supported",
+   "verifier_reason": "Paired trials are the fix for single-pass conflation."
+  },
+  {
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "quote": "The judge must be calibrated with Cohen's kappa against human labels",
+   "verifier": "supported",
+   "verifier_reason": "Judge must be calibrated with Cohen's kappa."
+  },
+  {
+   "source": "fresh state-bound receipts",
+   "relation": "contrasts_with",
+   "target": "green tests",
+   "quote": "fresh state-bound receipts gate release, not green tests",
+   "verifier": "supported",
+   "verifier_reason": "Receipts gate release, not green tests."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "pass^k",
+    "relation": "contrasts_with",
+    "target": "pass@k",
+    "quote": "pass@k rises with k, pass^k falls"
+   },
+   "reason": "self relation"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

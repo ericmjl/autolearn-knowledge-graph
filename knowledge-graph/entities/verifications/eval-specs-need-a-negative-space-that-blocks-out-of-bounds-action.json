@@ -1,0 +1,38 @@
+{
+ "note": "eval-specs-need-a-negative-space-that-blocks-out-of-bounds-action",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 976,
+ "completion_tokens": 610,
+ "reasoning_tokens": 476,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.4,
+ "completion_tokens_all": 610,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "four-lens separation",
+   "relation": "uses",
+   "target": "boundary failure",
+   "verdict": "co_mention",
+   "reason": "Boundary failure is mentioned as a separate graded aspect, not as something the separation uses."
+  },
+  {
+   "id": 1,
+   "source": "must-not",
+   "relation": "part_of",
+   "target": "eight-question eval brief",
+   "verdict": "supported",
+   "reason": "Quote lists must-not as one of the eight-question eval brief items."
+  },
+  {
+   "id": 2,
+   "source": "production loop",
+   "relation": "uses",
+   "target": "out-of-bounds line",
+   "verdict": "supported",
+   "reason": "Production loop exercises the out-of-bounds line via regression cases."
+  }
+ ]
+}

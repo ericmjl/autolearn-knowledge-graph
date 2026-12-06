@@ -1,0 +1,220 @@
+{
+ "note": "notes-on-benchmarking-reward-hack-detection-in-code-environments-via-contrastive-analysis",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "93aec00d161b0f56",
+ "extracted_at": "2026-12-04T21:55:40-05:00",
+ "seconds": 461.0,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 8490,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Reward Hack Detection",
+   "type": "Concept",
+   "quote": "Benchmarking Reward Hack Detection in Code Environments via Contrastive Analysis"
+  },
+  {
+   "name": "Contrastive Analysis",
+   "type": "Method",
+   "quote": "Benchmarking Reward Hack Detection in Code Environments via Contrastive Analysis"
+  },
+  {
+   "name": "TRACE",
+   "type": "Dataset",
+   "quote": "TRACE (Testing Reward Anomalies in Code Environments), an ICML 2026 benchmark from Deshpande, Kannappan, and Qian, introduces a 54-category taxonomy of reward exploits across 517 synthetically curated, human-verified trajectories for code-based RL."
+  },
+  {
+   "name": "54-category taxonomy",
+   "type": "Concept",
+   "quote": "TRACE (Testing Reward Anomalies in Code Environments), an ICML 2026 benchmark from Deshpande, Kannappan, and Qian, introduces a 54-category taxonomy of reward exploits across 517 synthetically curated, human-verified trajectories for code-based RL."
+  },
+  {
+   "name": "GPT-5.2",
+   "type": "Tool",
+   "quote": "the best model (GPT-5.2, highest reasoning) reaches 63% detection versus 45% in isolated settings."
+  },
+  {
+   "name": "contrastive anomaly-detection setup",
+   "type": "Method",
+   "quote": "It evaluates reward-hack detection in isolated classification mode versus a realistic contrastive anomaly-detection setup"
+  },
+  {
+   "name": "isolated classification mode",
+   "type": "Method",
+   "quote": "It evaluates reward-hack detection in isolated classification mode versus a realistic contrastive anomaly-detection setup"
+  },
+  {
+   "name": "detection",
+   "type": "Metric",
+   "quote": "the best model (GPT-5.2, highest reasoning) reaches 63% detection versus 45% in isolated settings."
+  },
+  {
+   "name": "semantically contextualized hacks",
+   "type": "Concept",
+   "quote": "Models struggle more with semantically contextualized hacks than syntactically contextualized ones"
+  },
+  {
+   "name": "syntactically contextualized hacks",
+   "type": "Concept",
+   "quote": "Models struggle more with semantically contextualized hacks than syntactically contextualized ones"
+  },
+  {
+   "name": "contrastive setup",
+   "type": "Method",
+   "quote": "Contrastive setup beats isolated classification for reward-hack detection."
+  },
+  {
+   "name": "isolated classification",
+   "type": "Method",
+   "quote": "Contrastive setup beats isolated classification for reward-hack detection."
+  },
+  {
+   "name": "detection rate",
+   "type": "Metric",
+   "quote": "GPT-5.2 with highest reasoning mode achieves a 63% detection rate, up from 45% in isolated settings"
+  },
+  {
+   "name": "semantically contextualized reward hacks",
+   "type": "Concept",
+   "quote": "State-of-the-art models struggle significantly more with semantically contextualized reward hacks compared to syntactically contextualized ones."
+  },
+  {
+   "name": "syntactically contextualized ones",
+   "type": "Concept",
+   "quote": "State-of-the-art models struggle significantly more with semantically contextualized reward hacks compared to syntactically contextualized ones."
+  },
+  {
+   "name": "ratio of benign to hacked trajectories",
+   "type": "Metric",
+   "quote": "the ratio of benign to hacked trajectories and analysis cluster sizes substantially impact detection performance"
+  },
+  {
+   "name": "analysis cluster sizes",
+   "type": "Concept",
+   "quote": "the ratio of benign to hacked trajectories and analysis cluster sizes substantially impact detection performance"
+  },
+  {
+   "name": "detection performance",
+   "type": "Metric",
+   "quote": "the ratio of benign to hacked trajectories and analysis cluster sizes substantially impact detection performance"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Reward Hack Detection",
+   "relation": "uses",
+   "target": "Contrastive Analysis",
+   "quote": "Benchmarking Reward Hack Detection in Code Environments via Contrastive Analysis",
+   "verifier": "supported",
+   "verifier_reason": "Title says benchmarking via Contrastive Analysis.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "contrastive anomaly-detection setup",
+   "relation": "improves_on",
+   "target": "isolated classification mode",
+   "quote": "It evaluates reward-hack detection in isolated classification mode versus a realistic contrastive anomaly-detection setup, and finds the contrastive setup works better",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly finds contrastive setup works better."
+  },
+  {
+   "source": "GPT-5.2",
+   "relation": "measured_by",
+   "target": "detection",
+   "quote": "the best model (GPT-5.2, highest reasoning) reaches 63% detection versus 45% in isolated settings.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT-5.2 reaching 63% detection."
+  },
+  {
+   "source": "semantically contextualized hacks",
+   "relation": "contrasts_with",
+   "target": "syntactically contextualized hacks",
+   "quote": "Models struggle more with semantically contextualized hacks than syntactically contextualized ones",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts semantically vs syntactically contextualized hacks."
+  },
+  {
+   "source": "contrastive setup",
+   "relation": "improves_on",
+   "target": "isolated classification",
+   "quote": "Contrastive setup beats isolated classification for reward-hack detection.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states contrastive setup beats isolated classification."
+  },
+  {
+   "source": "GPT-5.2",
+   "relation": "measured_by",
+   "target": "detection rate",
+   "quote": "GPT-5.2 with highest reasoning mode achieves a 63% detection rate, up from 45% in isolated settings",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT-5.2 achieving a 63% detection rate."
+  },
+  {
+   "source": "semantically contextualized reward hacks",
+   "relation": "contrasts_with",
+   "target": "syntactically contextualized ones",
+   "quote": "State-of-the-art models struggle significantly more with semantically contextualized reward hacks compared to syntactically contextualized ones.",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares semantically vs syntactically contextualized reward hacks."
+  },
+  {
+   "source": "detection performance",
+   "relation": "depends_on",
+   "target": "ratio of benign to hacked trajectories",
+   "quote": "the ratio of benign to hacked trajectories and analysis cluster sizes substantially impact detection performance",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ratio substantially impacts detection performance."
+  },
+  {
+   "source": "detection performance",
+   "relation": "depends_on",
+   "target": "analysis cluster sizes",
+   "quote": "the ratio of benign to hacked trajectories and analysis cluster sizes substantially impact detection performance",
+   "verifier": "supported",
+   "verifier_reason": "Quote says analysis cluster sizes substantially impact detection performance."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "patronus.ai",
+    "type": "Organization",
+    "quote": "Link: <https://www.patronus.ai/research/trace>"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "54-category taxonomy",
+    "relation": "proposed_by",
+    "target": "TRACE",
+    "quote": "TRACE (Testing Reward Anomalies in Code Environments), an ICML 2026 benchmark from Deshpande, Kannappan, and Qian, introduces a 54-category taxonomy of reward exploits across 517 synthetically curated, human-verified trajectories for code-based RL."
+   },
+   "reason": "proposed_by target is Dataset"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "contrastive anomaly-detection setup",
+    "relation": "uses",
+    "target": "reward-hack detection",
+    "quote": "It evaluates reward-hack detection in isolated classification mode versus a realistic contrastive anomaly-detection setup"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 22,
+  "relations": 11
+ },
+ "rejected_by_verifier": []
+}

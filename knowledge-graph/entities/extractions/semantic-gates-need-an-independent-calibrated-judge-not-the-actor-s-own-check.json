@@ -1,0 +1,157 @@
+{
+ "note": "semantic-gates-need-an-independent-calibrated-judge-not-the-actor-s-own-check",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "25cad72089a097a4",
+ "extracted_at": "2026-12-05T21:24:31-05:00",
+ "prompt_tokens": 1624,
+ "completion_tokens": 6143,
+ "reasoning_tokens": 5047,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 276.8,
+ "completion_tokens_all": 18143,
+ "entities": [
+  {
+   "name": "Semantic gates",
+   "type": "Concept",
+   "quote": "Semantic gates only hold up when the judge sits outside the actor"
+  },
+  {
+   "name": "Semantic half",
+   "type": "Concept",
+   "quote": "the semantic half - whether the evidence supports the answer - needs a check that is not the actor producing the answer"
+  },
+  {
+   "name": "Deterministic gates",
+   "type": "Concept",
+   "quote": "Run the deterministic gates first, then the judge, then review"
+  },
+  {
+   "name": "judge",
+   "type": "Concept",
+   "quote": "Semantic gates only hold up when the judge sits outside the actor"
+  },
+  {
+   "name": "Abstain state",
+   "type": "Concept",
+   "quote": "to emit structured output with an explicit abstain state"
+  },
+  {
+   "name": "Calibration",
+   "type": "Concept",
+   "quote": "Calibration against a versioned human-labeled set"
+  },
+  {
+   "name": "Versioned human-labeled set",
+   "type": "Dataset",
+   "quote": "Calibration against a versioned human-labeled set"
+  },
+  {
+   "name": "False accepts",
+   "type": "Metric",
+   "quote": "with false accepts and false rejects tracked separately"
+  },
+  {
+   "name": "False rejects",
+   "type": "Metric",
+   "quote": "with false accepts and false rejects tracked separately"
+  },
+  {
+   "name": "Second model",
+   "type": "Concept",
+   "quote": "the semantic half still needs a second model"
+  },
+  {
+   "name": "Three-part shape",
+   "type": "Concept",
+   "quote": "The two inputs converge on a three-part shape"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Semantic gates",
+   "relation": "depends_on",
+   "target": "judge",
+   "quote": "Semantic gates only hold up when the judge sits outside the actor",
+   "verifier": "supported",
+   "verifier_reason": "Semantic gates only hold up when the judge sits outside the actor."
+  },
+  {
+   "source": "Deterministic gates",
+   "relation": "contrasts_with",
+   "target": "Semantic half",
+   "quote": "Deterministic gates can automate the terminating side of success, but the semantic half - whether the evidence supports the answer - needs a check that is not the actor producing the answer.",
+   "verifier": "supported",
+   "verifier_reason": "\"but\" sets deterministic gates against the semantic half."
+  },
+  {
+   "source": "judge",
+   "relation": "depends_on",
+   "target": "Deterministic gates",
+   "quote": "Run the deterministic gates first, then the judge, then review",
+   "verifier": "supported",
+   "verifier_reason": "Deterministic gates run first, then the judge."
+  },
+  {
+   "source": "judge",
+   "relation": "uses",
+   "target": "Abstain state",
+   "quote": "The gate article requires the judge to run only after deterministic checks, to emit structured output with an explicit abstain state",
+   "verifier": "supported",
+   "verifier_reason": "Judge is required to emit structured output with an explicit abstain state.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Calibration",
+   "relation": "measured_by",
+   "target": "False accepts",
+   "quote": "Calibration against a versioned human-labeled set, with false accepts and false rejects tracked separately, is the counterweight.",
+   "verifier": "supported",
+   "verifier_reason": "False accepts are tracked separately as part of calibration."
+  },
+  {
+   "source": "Calibration",
+   "relation": "measured_by",
+   "target": "False rejects",
+   "quote": "Calibration against a versioned human-labeled set, with false accepts and false rejects tracked separately, is the counterweight.",
+   "verifier": "supported",
+   "verifier_reason": "False rejects are tracked separately as part of calibration."
+  },
+  {
+   "source": "Calibration",
+   "relation": "evaluated_on",
+   "target": "Versioned human-labeled set",
+   "quote": "Calibration against a versioned human-labeled set, with false accepts and false rejects tracked separately, is the counterweight.",
+   "verifier": "supported",
+   "verifier_reason": "Calibration is against a versioned human-labeled set."
+  },
+  {
+   "source": "Semantic half",
+   "relation": "depends_on",
+   "target": "Second model",
+   "quote": "according to the verification paper, the semantic half still needs a second model",
+   "verifier": "supported",
+   "verifier_reason": "Semantic half still needs a second model."
+  },
+  {
+   "source": "judge",
+   "relation": "part_of",
+   "target": "Three-part shape",
+   "quote": "The two inputs converge on a three-part shape: deterministic gates that read artifacts the agent did not author; an abstaining, calibrated, independently-run judge above them; and a human-or-second-model check at the boundary where the checked state and the work can share a failure mode.",
+   "verifier": "supported",
+   "verifier_reason": "Judge is one of the three parts of the shape."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

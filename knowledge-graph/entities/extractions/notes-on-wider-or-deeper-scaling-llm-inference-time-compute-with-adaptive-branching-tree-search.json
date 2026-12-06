@@ -1,0 +1,132 @@
+{
+ "note": "notes-on-wider-or-deeper-scaling-llm-inference-time-compute-with-adaptive-branching-tree-search",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a4c01eeb5b45fc39",
+ "extracted_at": "2026-12-05T15:22:56-05:00",
+ "prompt_tokens": 1621,
+ "completion_tokens": 5784,
+ "reasoning_tokens": 4745,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 97.3,
+ "completion_tokens_all": 5784,
+ "entities": [
+  {
+   "name": "AB-MCTS",
+   "type": "Method",
+   "quote": "AB-MCTS, presented by Kou Misaki et al., points out that fixed-width tree search and repeated sampling both fail to scale because they ignore external feedback."
+  },
+  {
+   "name": "Kou Misaki",
+   "type": "Person",
+   "quote": "AB-MCTS, presented by Kou Misaki et al., points out that fixed-width tree search and repeated sampling both fail to scale because they ignore external feedback."
+  },
+  {
+   "name": "repeated sampling",
+   "type": "Method",
+   "quote": "AB-MCTS beats repeated sampling and standard MCTS."
+  },
+  {
+   "name": "standard MCTS",
+   "type": "Method",
+   "quote": "AB-MCTS beats repeated sampling and standard MCTS."
+  },
+  {
+   "name": "AB-MCTS-A",
+   "type": "Method",
+   "quote": "AB-MCTS-A aggregates refinements under a CONT node with Beta/Gaussian conjugate priors."
+  },
+  {
+   "name": "AB-MCTS-M",
+   "type": "Method",
+   "quote": "AB-MCTS-M uses a mixed-effects model with a random intercept per generated-then-refined group"
+  },
+  {
+   "name": "MLE-Bench",
+   "type": "Dataset",
+   "quote": "Adaptive width outperforms on MLE-Bench."
+  },
+  {
+   "name": "Code Contest",
+   "type": "Dataset",
+   "quote": "On Code Contest with GPT-4o, all AB-MCTS variants exceed repeated sampling and standard MCTS across most budgets"
+  }
+ ],
+ "relations": [
+  {
+   "source": "AB-MCTS",
+   "relation": "proposed_by",
+   "target": "Kou Misaki",
+   "quote": "AB-MCTS, presented by Kou Misaki et al., points out that fixed-width tree search and repeated sampling both fail to scale because they ignore external feedback.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says AB-MCTS was presented by Kou Misaki et al."
+  },
+  {
+   "source": "AB-MCTS",
+   "relation": "improves_on",
+   "target": "repeated sampling",
+   "quote": "AB-MCTS beats repeated sampling and standard MCTS.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says AB-MCTS beats repeated sampling."
+  },
+  {
+   "source": "AB-MCTS",
+   "relation": "improves_on",
+   "target": "standard MCTS",
+   "quote": "AB-MCTS beats repeated sampling and standard MCTS.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says AB-MCTS beats standard MCTS."
+  },
+  {
+   "source": "AB-MCTS-A",
+   "relation": "contrasts_with",
+   "target": "AB-MCTS-M",
+   "quote": "AB-MCTS-A is stronger at larger budgets while AB-MCTS-M converges faster early.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts AB-MCTS-A and AB-MCTS-M strengths."
+  },
+  {
+   "source": "AB-MCTS-A",
+   "relation": "evaluated_on",
+   "target": "MLE-Bench",
+   "quote": "On three MLE-Bench competitions, AB-MCTS-A (Gaussian) beats repeated sampling at larger budgets",
+   "verifier": "supported",
+   "verifier_reason": "Quote places AB-MCTS-A on three MLE-Bench competitions."
+  },
+  {
+   "source": "AB-MCTS-M",
+   "relation": "evaluated_on",
+   "target": "MLE-Bench",
+   "quote": "On three MLE-Bench competitions, AB-MCTS-A (Gaussian) beats repeated sampling at larger budgets; AB-MCTS-M converges faster for limited budgets and scores competitively.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places AB-MCTS-M on three MLE-Bench competitions."
+  },
+  {
+   "source": "AB-MCTS",
+   "relation": "evaluated_on",
+   "target": "Code Contest",
+   "quote": "On Code Contest with GPT-4o, all AB-MCTS variants exceed repeated sampling and standard MCTS across most budgets",
+   "verifier": "supported",
+   "verifier_reason": "Quote says all AB-MCTS variants on Code Contest."
+  },
+  {
+   "source": "AB-MCTS-A",
+   "relation": "improves_on",
+   "target": "repeated sampling",
+   "quote": "On three MLE-Bench competitions, AB-MCTS-A (Gaussian) beats repeated sampling at larger budgets",
+   "verifier": "supported",
+   "verifier_reason": "Quote says AB-MCTS-A beats repeated sampling."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

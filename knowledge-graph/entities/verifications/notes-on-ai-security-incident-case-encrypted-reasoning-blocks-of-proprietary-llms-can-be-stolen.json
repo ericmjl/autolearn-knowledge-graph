@@ -1,0 +1,158 @@
+{
+ "note": "notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen",
+ "verifier_version": "v2",
+ "candidates": 18,
+ "prompt_tokens": 1698,
+ "completion_tokens": 2509,
+ "reasoning_tokens": 1825,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 58.0,
+ "completion_tokens_all": 2509,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AI Security Incident Case",
+   "relation": "proposed_by",
+   "target": "NSFOCUS",
+   "verdict": "supported",
+   "reason": "Title attributes the case to NSFOCUS."
+  },
+  {
+   "id": 1,
+   "source": "AI Security Incident Case",
+   "relation": "uses",
+   "target": "Cross-Model Replay",
+   "verdict": "co_mention",
+   "reason": "Cross-Model Replay is an attack vector, not a tool used."
+  },
+  {
+   "id": 2,
+   "source": "August 10, 2026 paper",
+   "relation": "proposed_by",
+   "target": "MATS Research",
+   "verdict": "supported",
+   "reason": "Quote explicitly says the paper is by MATS Research."
+  },
+  {
+   "id": 3,
+   "source": "August 10, 2026 paper",
+   "relation": "proposed_by",
+   "target": "ELLIS Institute Tübingen",
+   "verdict": "supported",
+   "reason": "Quote explicitly lists ELLIS Institute Tübingen as a paper author."
+  },
+  {
+   "id": 4,
+   "source": "August 10, 2026 paper",
+   "relation": "proposed_by",
+   "target": "Max Planck Institute for Intelligent Systems",
+   "verdict": "supported",
+   "reason": "Quote explicitly lists Max Planck Institute as a paper author."
+  },
+  {
+   "id": 5,
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "AEAD",
+   "verdict": "supported",
+   "reason": "Quote says Anthropic uses the AEAD-blob compromise."
+  },
+  {
+   "id": 6,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "AEAD",
+   "verdict": "supported",
+   "reason": "Quote says OpenAI uses the AEAD-blob compromise."
+  },
+  {
+   "id": 7,
+   "source": "Google",
+   "relation": "uses",
+   "target": "AEAD",
+   "verdict": "supported",
+   "reason": "Quote says Google uses the AEAD-blob compromise."
+  },
+  {
+   "id": 8,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "encrypted reasoning item",
+   "verdict": "co_mention",
+   "reason": "OpenAI returns the item; it is content carried, not used."
+  },
+  {
+   "id": 9,
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "encrypted reasoning item",
+   "verdict": "co_mention",
+   "reason": "Anthropic carries the item; not an active use."
+  },
+  {
+   "id": 10,
+   "source": "Google",
+   "relation": "uses",
+   "target": "encrypted reasoning item",
+   "verdict": "co_mention",
+   "reason": "Google uses an encrypted thought signature, not the reasoning item."
+  },
+  {
+   "id": 11,
+   "source": "Haiku 4.5",
+   "relation": "part_of",
+   "target": "Claude ecosystem",
+   "verdict": "supported",
+   "reason": "Quote places Haiku 4.5 in the Claude ecosystem."
+  },
+  {
+   "id": 12,
+   "source": "GPT-5.6 Luna",
+   "relation": "part_of",
+   "target": "GPT family",
+   "verdict": "supported",
+   "reason": "Quote places GPT-5.6 Luna in the GPT family."
+  },
+  {
+   "id": 13,
+   "source": "Gemini Robotics ER-1.6",
+   "relation": "part_of",
+   "target": "Gemini family",
+   "verdict": "supported",
+   "reason": "Quote places Gemini Robotics ER-1.6 in the Gemini family."
+  },
+  {
+   "id": 14,
+   "source": "Opus 4.8",
+   "relation": "uses",
+   "target": "Hidden reasoning",
+   "verdict": "co_mention",
+   "reason": "Hidden reasoning is a medium/location, not a tool used."
+  },
+  {
+   "id": 15,
+   "source": "Hidden reasoning",
+   "relation": "contrasts_with",
+   "target": "visible output",
+   "verdict": "supported",
+   "reason": "Hidden reasoning is contrasted with visible output."
+  },
+  {
+   "id": 16,
+   "source": "Encrypted blocks",
+   "relation": "uses",
+   "target": "data-exfiltration instruction",
+   "verdict": "co_mention",
+   "reason": "Encrypted block carries the instruction; not a use."
+  },
+  {
+   "id": 17,
+   "source": "bulk trace extraction",
+   "relation": "depends_on",
+   "target": "Haiku 4.5",
+   "verdict": "co_mention",
+   "reason": "Haiku 4.5 pricing is context, not a dependency."
+  }
+ ]
+}

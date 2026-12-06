@@ -1,0 +1,132 @@
+{
+ "note": "sentence-level-judgments-detect-when-grounded-agents-misread-context",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "375002ffe7cbb47e",
+ "extracted_at": "2026-12-05T21:26:10-05:00",
+ "prompt_tokens": 1515,
+ "completion_tokens": 3997,
+ "reasoning_tokens": 2972,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 75.6,
+ "completion_tokens_all": 3997,
+ "entities": [
+  {
+   "name": "sentence-level grounding judgments",
+   "type": "Concept",
+   "quote": "Grounding alone cannot tell you whether an agent actually read the retrieved context, but sentence-level grounding judgments can."
+  },
+  {
+   "name": "RAG pipeline",
+   "type": "Tool",
+   "quote": "the RAG pipeline stores the context, question, and answer for each query"
+  },
+  {
+   "name": "LLM prompt-based detector",
+   "type": "Method",
+   "quote": "The LLM prompt-based detector scored 0.75 accuracy and 0.94 precision at one LLM call"
+  },
+  {
+   "name": "BERT stochastic checker",
+   "type": "Method",
+   "quote": "the BERT stochastic checker scored 0.76 accuracy and 0.90 recall at N+1 calls by regenerating the answer and flagging sentences that vary across generations"
+  },
+  {
+   "name": "token-similarity filter",
+   "type": "Method",
+   "quote": "a token-similarity filter to drop the most evident hallucinations, then the LLM prompt-based detector to catch the harder ones"
+  },
+  {
+   "name": "semantic similarity",
+   "type": "Method",
+   "quote": "semantic similarity and token similarity detectors are cheap and precise but weak in recall (0.02 to 0.03)"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "The LLM prompt-based detector scored 0.75 accuracy and 0.94 precision at one LLM call"
+  },
+  {
+   "name": "precision",
+   "type": "Metric",
+   "quote": "The LLM prompt-based detector scored 0.75 accuracy and 0.94 precision at one LLM call"
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "the BERT stochastic checker scored 0.76 accuracy and 0.90 recall at N+1 calls"
+  },
+  {
+   "name": "hallucinations",
+   "type": "Concept",
+   "quote": "RAG reduces hallucinations and retraining cost but cannot eliminate them"
+  },
+  {
+   "name": "single-pass judge",
+   "type": "Method",
+   "quote": "The BERT stochastic checker fits the same loop as a recall-heavy oracle, catching the variation that the single-pass judge misses when the original generation happens to look plausible."
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM prompt-based detector",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "The LLM prompt-based detector scored 0.75 accuracy and 0.94 precision at one LLM call",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the detector scored 0.75 accuracy."
+  },
+  {
+   "source": "LLM prompt-based detector",
+   "relation": "measured_by",
+   "target": "precision",
+   "quote": "The LLM prompt-based detector scored 0.75 accuracy and 0.94 precision at one LLM call",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the detector scored 0.94 precision."
+  },
+  {
+   "source": "BERT stochastic checker",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "the BERT stochastic checker scored 0.76 accuracy and 0.90 recall at N+1 calls",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the checker scored 0.90 recall."
+  },
+  {
+   "source": "BERT stochastic checker",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "the BERT stochastic checker scored 0.76 accuracy and 0.90 recall at N+1 calls",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the checker scored 0.76 accuracy."
+  },
+  {
+   "source": "BERT stochastic checker",
+   "relation": "improves_on",
+   "target": "single-pass judge",
+   "quote": "The BERT stochastic checker fits the same loop as a recall-heavy oracle, catching the variation that the single-pass judge misses when the original generation happens to look plausible.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says it catches variation the single-pass judge misses."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "sentence-level grounding judgments",
+   "relation": "uses",
+   "target": "RAG pipeline",
+   "quote": "sentence-level grounding judgments can. The mechanism is a measurement layer: the RAG pipeline stores the context, question, and answer for each query",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions both but does not assert the judgments use the RAG pipeline."
+  }
+ ]
+}

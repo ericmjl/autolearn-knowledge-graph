@@ -1,0 +1,149 @@
+{
+ "note": "notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4101d0e4ec7fc06c",
+ "extracted_at": "2026-12-04T09:15:03-05:00",
+ "prompt_tokens": 1727,
+ "completion_tokens": 6872,
+ "reasoning_tokens": 5748,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 288.2,
+ "completion_tokens_all": 18872,
+ "entities": [
+  {
+   "name": "golden set",
+   "type": "Concept",
+   "quote": "a dataset health dashboard comparing a recent production window against the golden set"
+  },
+  {
+   "name": "dataset health dashboard",
+   "type": "Tool",
+   "quote": "a dataset health dashboard comparing a recent production window against the golden set"
+  },
+  {
+   "name": "three explicit pools",
+   "type": "Method",
+   "quote": "Three explicit pools: anchors that stay stable unless the contract changes, rolling representative cases whose stratified allocation floors rare but consequential strata, and challenge cases that probe new capabilities without pretending to represent traffic frequency."
+  },
+  {
+   "name": "rolling stratified sample",
+   "type": "Method",
+   "quote": "Use anchor regressions plus a rolling stratified sample."
+  },
+  {
+   "name": "refresh cycle",
+   "type": "Method",
+   "quote": "a repeatable refresh cycle (freeze a window, generate candidates, deduplicate, stratified labeling, re-run calibration, publish a new immutable version)"
+  },
+  {
+   "name": "calibration",
+   "type": "Concept",
+   "quote": "a repeatable refresh cycle (freeze a window, generate candidates, deduplicate, stratified labeling, re-run calibration, publish a new immutable version)"
+  },
+  {
+   "name": "immutable version",
+   "type": "Concept",
+   "quote": "a repeatable refresh cycle (freeze a window, generate candidates, deduplicate, stratified labeling, re-run calibration, publish a new immutable version)"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Tool",
+   "quote": "recalibrate the LLM judge against the newly adjudicated sample before scaling it."
+  },
+  {
+   "name": "blinded randomized overlap set",
+   "type": "Concept",
+   "quote": "send a blinded randomized overlap set to multiple reviewers"
+  },
+  {
+   "name": "staleness",
+   "type": "Concept",
+   "quote": "seven kinds of staleness (traffic, system, knowledge, policy, label, saturation, contamination)"
+  },
+  {
+   "name": "dataset maintenance",
+   "type": "Concept",
+   "quote": "Dataset maintenance is a controlled process, not adding rows."
+  },
+  {
+   "name": "drift",
+   "type": "Concept",
+   "quote": "It detects drift, refreshes representative samples"
+  }
+ ],
+ "relations": [
+  {
+   "source": "dataset health dashboard",
+   "relation": "uses",
+   "target": "golden set",
+   "quote": "a dataset health dashboard comparing a recent production window against the golden set",
+   "verifier": "supported",
+   "verifier_reason": "Dashboard is described as comparing a production window against the golden set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "calibration",
+   "relation": "part_of",
+   "target": "refresh cycle",
+   "quote": "a repeatable refresh cycle (freeze a window, generate candidates, deduplicate, stratified labeling, re-run calibration, publish a new immutable version)",
+   "verifier": "supported",
+   "verifier_reason": "Calibration is listed as a step inside the refresh cycle."
+  },
+  {
+   "source": "LLM judge",
+   "relation": "depends_on",
+   "target": "blinded randomized overlap set",
+   "quote": "For subjective criteria, send a blinded randomized overlap set to multiple reviewers, track raw agreement and disagreements by class, and recalibrate the LLM judge against the newly adjudicated sample before scaling it.",
+   "verifier": "supported",
+   "verifier_reason": "LLM judge is recalibrated against the sample produced from the blinded randomized overlap set."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "checks_version": "c3",
+ "rejected_by_verifier": [
+  {
+   "source": "three explicit pools",
+   "relation": "uses",
+   "target": "rolling stratified sample",
+   "quote": "Use anchor regressions plus a rolling stratified sample. Three explicit pools: anchors that stay stable unless the contract changes, rolling representative cases whose stratified allocation floors rare but consequential strata, and challenge cases that probe new capabilities without pretending to represent traffic frequency.",
+   "verifier": "co_mention",
+   "verifier_reason": "Rolling stratified sample and three pools are mentioned, but pools are not said to use it."
+  },
+  {
+   "source": "refresh cycle",
+   "relation": "uses",
+   "target": "immutable version",
+   "quote": "a repeatable refresh cycle (freeze a window, generate candidates, deduplicate, stratified labeling, re-run calibration, publish a new immutable version)",
+   "verifier": "co_mention",
+   "verifier_reason": "Refresh cycle publishes an immutable version; it does not use it."
+  },
+  {
+   "source": "dataset maintenance",
+   "relation": "uses",
+   "target": "drift",
+   "quote": "Dataset maintenance is a controlled process, not adding rows. It detects drift, refreshes representative samples",
+   "verifier": "co_mention",
+   "verifier_reason": "Maintenance detects drift; it does not use drift."
+  },
+  {
+   "source": "dataset maintenance",
+   "relation": "uses",
+   "target": "staleness",
+   "quote": "dataset maintenance is therefore a controlled process of detecting drift, refreshing representative samples, and distinguishing a changed product contract from a degraded model. It lays out seven kinds of staleness",
+   "verifier": "co_mention",
+   "verifier_reason": "Maintenance lays out kinds of staleness; it does not use staleness."
+  }
+ ],
+ "note_sha_before_style_rewrite": "0e650345e74faa43"
+}

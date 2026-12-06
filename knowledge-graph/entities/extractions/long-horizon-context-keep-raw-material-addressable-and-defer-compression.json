@@ -1,0 +1,147 @@
+{
+ "note": "long-horizon-context-keep-raw-material-addressable-and-defer-compression",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0efd43989d8c30fe",
+ "extracted_at": "2026-12-04T17:25:58-05:00",
+ "prompt_tokens": 1548,
+ "completion_tokens": 4337,
+ "reasoning_tokens": 3480,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 332.7,
+ "completion_tokens_all": 16337,
+ "entities": [
+  {
+   "name": "defer compression",
+   "type": "Concept",
+   "quote": "keep raw context addressable and defer compression until a question exists"
+  },
+  {
+   "name": "Recursive Language Models",
+   "type": "Method",
+   "quote": "The Recursive Language Models framing attacks the problem at the timing of compression"
+  },
+  {
+   "name": "Python scripts",
+   "type": "Method",
+   "quote": "the model writes Python scripts to grep a log"
+  },
+  {
+   "name": "sub-agents",
+   "type": "Method",
+   "quote": "sub-agents with 1,000-2,000-token summaries keep working memory clean"
+  },
+  {
+   "name": "summaries",
+   "type": "Concept",
+   "quote": "Summaries are useful as maps"
+  },
+  {
+   "name": "raw material",
+   "type": "Concept",
+   "quote": "they become brittle when they replace the raw material"
+  },
+  {
+   "name": "upfront summarization",
+   "type": "Concept",
+   "quote": "Deploy upfront summarization only when the horizon is short"
+  },
+  {
+   "name": "Querying",
+   "type": "Method",
+   "quote": "Querying fixes it in a specific way"
+  },
+  {
+   "name": "grep",
+   "type": "Tool",
+   "quote": "a zero-match grep result is itself information"
+  },
+  {
+   "name": "just-in-time",
+   "type": "Concept",
+   "quote": "pull data just-in-time with metadata as the cue"
+  },
+  {
+   "name": "metadata",
+   "type": "Concept",
+   "quote": "pull data just-in-time with metadata as the cue"
+  },
+  {
+   "name": "indexed store",
+   "type": "Tool",
+   "quote": "keep the raw artifacts on disk or in an indexed store"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Recursive Language Models",
+   "relation": "uses",
+   "target": "Python scripts",
+   "quote": "The Recursive Language Models framing attacks the problem at the timing of compression: the model writes Python scripts to grep a log, count matches, or extract rows",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the model writes Python scripts to grep/count/extract.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "summaries",
+   "relation": "contrasts_with",
+   "target": "raw material",
+   "quote": "Summaries are useful as maps, but they become brittle when they replace the raw material",
+   "verifier": "supported",
+   "verifier_reason": "Summaries are useful but brittle when they replace the raw material."
+  },
+  {
+   "source": "sub-agents",
+   "relation": "uses",
+   "target": "summaries",
+   "quote": "sub-agents with 1,000-2,000-token summaries keep working memory clean for long-horizon work",
+   "verifier": "supported",
+   "verifier_reason": "Sub-agents use 1,000-2,000-token summaries to keep working memory clean.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Querying",
+   "relation": "uses",
+   "target": "grep",
+   "quote": "Querying fixes it in a specific way, since a zero-match grep result is itself information",
+   "verifier": "supported",
+   "verifier_reason": "Querying is tied to grep; a zero-match grep result is itself information.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "just-in-time",
+   "relation": "uses",
+   "target": "metadata",
+   "quote": "carry lightweight identifiers and pull data just-in-time with metadata as the cue",
+   "verifier": "supported",
+   "verifier_reason": "Data is pulled just-in-time with metadata as the cue.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "raw material",
+    "relation": "uses",
+    "target": "indexed store",
+    "quote": "keep the raw artifacts on disk or in an indexed store"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

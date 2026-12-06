@@ -1,0 +1,38 @@
+{
+ "note": "reusable-allow-rules-widen-authority-beyond-the-approved-task",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 941,
+ "completion_tokens": 848,
+ "reasoning_tokens": 713,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.6,
+ "completion_tokens_all": 848,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Codex",
+   "relation": "contrasts_with",
+   "target": "Claude Code",
+   "verdict": "supported",
+   "reason": "Quote sets Codex and Claude Code against different axes."
+  },
+  {
+   "id": 1,
+   "source": "claude-sonnet-5",
+   "relation": "contrasts_with",
+   "target": "injection baselines",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts injection baselines with iterative framework, not claude-sonnet-5."
+  },
+  {
+   "id": 2,
+   "source": "allow-rule",
+   "relation": "depends_on",
+   "target": "adversarial repository context",
+   "verdict": "co_mention",
+   "reason": "Quote links context to agent requesting allow-rule, not allow-rule dependency."
+  }
+ ]
+}

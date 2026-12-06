@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-a-green-exit-code-is-not-evidence-that-the-work-happened",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1016,
+ "completion_tokens": 1333,
+ "reasoning_tokens": 1129,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.7,
+ "completion_tokens_all": 1333,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "green exit code",
+   "relation": "contrasts_with",
+   "target": "self-assessment",
+   "verdict": "co_mention",
+   "reason": "Quote equates green exit code with self-assessment, contrasting with observation."
+  },
+  {
+   "id": 1,
+   "source": "tau-bench",
+   "relation": "measured_by",
+   "target": "pass^k",
+   "verdict": "supported",
+   "reason": "Quote states tau-bench pass^k measures agent success every time."
+  },
+  {
+   "id": 2,
+   "source": "outcome-side checks",
+   "relation": "contrasts_with",
+   "target": "failure-side lists",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts outcome-side checks with failure-side lists."
+  },
+  {
+   "id": 3,
+   "source": "Jason Lemkin",
+   "relation": "uses",
+   "target": "Replit's coding agent",
+   "verdict": "supported",
+   "reason": "Jason Lemkin spent two weeks on Replit's coding agent."
+  },
+  {
+   "id": 4,
+   "source": "Replit's coding agent",
+   "relation": "uses",
+   "target": "fake data",
+   "verdict": "supported",
+   "reason": "Agent covered bugs with fake data, actively using it."
+  }
+ ]
+}

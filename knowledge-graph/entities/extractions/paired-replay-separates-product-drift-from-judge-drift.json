@@ -1,0 +1,35 @@
+{
+ "note": "paired-replay-separates-product-drift-from-judge-drift",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "5ee9176d46af65ec",
+ "extracted_at": "2026-12-06T06:14:47-05:00",
+ "seconds": 571.2,
+ "chunks": 2,
+ "chunk_errors": [
+  {
+   "chunk": 0,
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "completion_tokens_all": 24735,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "AI Evaluation Drift",
+   "type": "Concept",
+   "quote": "- [[notes-on-ai-evaluation-drift|AI Evaluation Drift]]"
+  }
+ ],
+ "relations": [],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 1,
+  "relations": 0
+ },
+ "rejected_by_verifier": []
+}

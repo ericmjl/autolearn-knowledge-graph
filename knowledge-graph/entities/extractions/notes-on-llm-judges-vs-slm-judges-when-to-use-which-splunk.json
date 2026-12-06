@@ -1,0 +1,124 @@
+{
+ "note": "notes-on-llm-judges-vs-slm-judges-when-to-use-which-splunk",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "005586e45af0703b",
+ "extracted_at": "2026-12-05T06:22:30-05:00",
+ "prompt_tokens": 1945,
+ "completion_tokens": 5882,
+ "reasoning_tokens": 4933,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 102.4,
+ "completion_tokens_all": 5882,
+ "entities": [
+  {
+   "name": "LLM judges",
+   "type": "Concept",
+   "quote": "LLM judges hit cost and latency ceilings at production scale."
+  },
+  {
+   "name": "SLM judges",
+   "type": "Concept",
+   "quote": "purpose-built 3-8B SLM judges dedicate their whole capacity to that judgment"
+  },
+  {
+   "name": "Splunk",
+   "type": "Organization",
+   "quote": "Splunk argues that LLM judges pay frontier-model prices"
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "about 125x cheaper than GPT-4o"
+  },
+  {
+   "name": "Llama-based judges",
+   "type": "Tool",
+   "quote": "Splunk's 3B and 8B Llama-based judges cost $0.02 per million tokens"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "matching F1 (0.95 vs 0.94)"
+  },
+  {
+   "name": "SME refinement",
+   "type": "Method",
+   "quote": "SME refinement pushes an LLM judge's accuracy from 70% to 94%"
+  },
+  {
+   "name": "fine-tuning",
+   "type": "Method",
+   "quote": "after fine-tuning on domain data"
+  },
+  {
+   "name": "prompted LLM judges",
+   "type": "Concept",
+   "quote": "over prompted LLM judges after fine-tuning"
+  }
+ ],
+ "relations": [
+  {
+   "source": "SLM judges",
+   "relation": "contrasts_with",
+   "target": "LLM judges",
+   "quote": "Splunk argues that LLM judges pay frontier-model prices to answer one narrow question, while purpose-built 3-8B SLM judges dedicate their whole capacity to that judgment",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts LLM judges with purpose-built SLM judges."
+  },
+  {
+   "source": "Llama-based judges",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "Splunk's 3B and 8B Llama-based judges cost $0.02 per million tokens, about 125x cheaper than GPT-4o, matching F1 (0.95 vs 0.94) at 152ms average latency against 3,200ms.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Llama-based judges matching F1 (0.95 vs 0.94)."
+  },
+  {
+   "source": "Llama-based judges",
+   "relation": "contrasts_with",
+   "target": "GPT-4o",
+   "quote": "Splunk's 3B and 8B Llama-based judges cost $0.02 per million tokens, about 125x cheaper than GPT-4o, matching F1 (0.95 vs 0.94) at 152ms average latency against 3,200ms.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Llama-based judges against GPT-4o on cost, F1, latency."
+  },
+  {
+   "source": "SME refinement",
+   "relation": "uses",
+   "target": "LLM judges",
+   "quote": "SME refinement pushes an LLM judge's accuracy from 70% to 94%",
+   "verifier": "supported",
+   "verifier_reason": "Quote says SME refinement pushes an LLM judge's accuracy.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "fine-tuning",
+   "relation": "improves_on",
+   "target": "prompted LLM judges",
+   "quote": "Teams can get 5-10% accuracy gains over prompted LLM judges after fine-tuning on domain data",
+   "verifier": "supported",
+   "verifier_reason": "Quote states fine-tuning gives gains over prompted LLM judges."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Splunk",
+   "relation": "uses",
+   "target": "Llama-based judges",
+   "quote": "Splunk's 3B and 8B Llama-based judges cost $0.02 per million tokens",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only attributes Llama-based judges to Splunk; no explicit use."
+  }
+ ]
+}

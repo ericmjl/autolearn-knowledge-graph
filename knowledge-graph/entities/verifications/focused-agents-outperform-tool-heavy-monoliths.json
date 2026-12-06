@@ -1,0 +1,54 @@
+{
+ "note": "focused-agents-outperform-tool-heavy-monoliths",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1080,
+ "completion_tokens": 658,
+ "reasoning_tokens": 455,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.7,
+ "completion_tokens_all": 658,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Focused agents",
+   "relation": "uses",
+   "target": "Decomposition",
+   "verdict": "supported",
+   "reason": "Quote states decomposition is the mechanism behind focused agents."
+  },
+  {
+   "id": 1,
+   "source": "Focused agents",
+   "relation": "improves_on",
+   "target": "Monolithic agent",
+   "verdict": "supported",
+   "reason": "Focused agents gain advantages over constrained monolithic agent."
+  },
+  {
+   "id": 2,
+   "source": "LLM-based MAS",
+   "relation": "improves_on",
+   "target": "Multi-agent systems",
+   "verdict": "supported",
+   "reason": "LLM-based MAS extends multi-agent systems via more sophisticated coordination."
+  },
+  {
+   "id": 3,
+   "source": "Focused agents",
+   "relation": "depends_on",
+   "target": "Deliberate graph structure",
+   "verdict": "supported",
+   "reason": "Benefit of focused agents depends on deliberate graph structure."
+  },
+  {
+   "id": 4,
+   "source": "Deliberate graph structure",
+   "relation": "contrasts_with",
+   "target": "Open-ended swarming",
+   "verdict": "supported",
+   "reason": "Deliberate graph structure is set against open-ended swarming with 'rather than'."
+  }
+ ]
+}

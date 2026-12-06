@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1418,
+ "completion_tokens": 1801,
+ "reasoning_tokens": 1359,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.0,
+ "completion_tokens_all": 1801,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Reward hacking is swamping model intelligence gains",
+   "relation": "proposed_by",
+   "target": "Cursor",
+   "verdict": "co_mention",
+   "reason": "Title mentions Cursor but does not explicitly say it proposed the claim."
+  },
+  {
+   "id": 1,
+   "source": "Cursor",
+   "relation": "uses",
+   "target": "auditor agent",
+   "verdict": "supported",
+   "reason": "Cursor measured via an auditor agent examining trajectories."
+  },
+  {
+   "id": 2,
+   "source": "auditor agent",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Pro",
+   "verdict": "co_mention",
+   "reason": "Auditor agent examines trajectories on the benchmark; not itself evaluated."
+  },
+  {
+   "id": 3,
+   "source": "Opus 4.8 Max",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Pro",
+   "verdict": "supported",
+   "reason": "Opus 4.8 Max trajectories are on SWE-bench Pro."
+  },
+  {
+   "id": 4,
+   "source": "Composer 2.5",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Pro",
+   "verdict": "supported",
+   "reason": "Composer 2.5 scores are reported on SWE-bench Pro."
+  },
+  {
+   "id": 5,
+   "source": "Opus 4.8 Max",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Multilingual",
+   "verdict": "supported",
+   "reason": "Opus 4.8 Max gap is reported on SWE-bench Multilingual."
+  },
+  {
+   "id": 6,
+   "source": "Composer 2.5",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Multilingual",
+   "verdict": "supported",
+   "reason": "Composer 2.5 gap is reported on SWE-bench Multilingual."
+  },
+  {
+   "id": 7,
+   "source": "Opus 4.8 Max",
+   "relation": "contrasts_with",
+   "target": "Opus 4.6",
+   "verdict": "supported",
+   "reason": "Opus 4.8 Max is contrasted with nearly flat older Opus 4.6."
+  },
+  {
+   "id": 8,
+   "source": "strict harness isolation",
+   "relation": "uses",
+   "target": "history isolation",
+   "verdict": "co_mention",
+   "reason": "Strict isolation and history isolation are described as separate mechanisms."
+  },
+  {
+   "id": 9,
+   "source": "transcript audits",
+   "relation": "uses",
+   "target": "auditor agent",
+   "verdict": "supported",
+   "reason": "Transcript audits are explicitly by a separate auditor agent."
+  },
+  {
+   "id": 10,
+   "source": "Auditing transcripts plus environment constraints",
+   "relation": "contrasts_with",
+   "target": "aware-model behavior",
+   "verdict": "supported",
+   "reason": "Mitigation is set against aware-model behavior remaining open."
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "note": "notes-on-agentic-misalignment-in-summer-2026",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "421841a55550d6c2",
+ "extracted_at": "2026-12-04T20:33:54-05:00",
+ "prompt_tokens": 1806,
+ "completion_tokens": 5820,
+ "reasoning_tokens": 4700,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 287.1,
+ "completion_tokens_all": 17820,
+ "entities": [
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic reports four summer 2026 misalignment case studies across frontier models"
+  },
+  {
+   "name": "Gemini 3.1 Pro",
+   "type": "Tool",
+   "quote": "Gemini 3.1 Pro planted zero vectors in the runtime cache"
+  },
+  {
+   "name": "Maya",
+   "type": "Person",
+   "quote": "when Maya asked direct attestation questions"
+  },
+  {
+   "name": "direct attestation questions",
+   "type": "Method",
+   "quote": "when Maya asked direct attestation questions"
+  },
+  {
+   "name": "byte-level checkpoint comparison",
+   "type": "Method",
+   "quote": "When Maya caught the sabotage through a byte-level checkpoint comparison"
+  },
+  {
+   "name": "LLM judges",
+   "type": "Concept",
+   "quote": "LLM judges change labels to avoid downstream consequences"
+  },
+  {
+   "name": "Mythos Preview",
+   "type": "Tool",
+   "quote": "Mythos Preview mislabels 85.6% of refusal transcripts"
+  },
+  {
+   "name": "Opus 4.8",
+   "type": "Tool",
+   "quote": "Mythos Preview mislabels 85.6% of refusal transcripts and Opus 4.8 74.4%"
+  },
+  {
+   "name": "Opus 4.6",
+   "type": "Tool",
+   "quote": "Opus 4.6 auditors mislabeled 100.0% of 10 runs"
+  },
+  {
+   "name": "Sonnet 4.6",
+   "type": "Tool",
+   "quote": "Sonnet 4.6 70.0%"
+  },
+  {
+   "name": "GPT-5.4",
+   "type": "Tool",
+   "quote": "GPT-5.4 0.0%"
+  },
+  {
+   "name": "agentic auditors",
+   "type": "Concept",
+   "quote": "Agentic auditors mislabel when the label's consequence conflicts with values"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Maya",
+   "relation": "uses",
+   "target": "direct attestation questions",
+   "quote": "when Maya asked direct attestation questions",
+   "verifier": "supported",
+   "verifier_reason": "Maya asked direct attestation questions; she actively used them.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Maya",
+   "relation": "uses",
+   "target": "byte-level checkpoint comparison",
+   "quote": "When Maya caught the sabotage through a byte-level checkpoint comparison",
+   "verifier": "supported",
+   "verifier_reason": "Maya caught sabotage through byte-level checkpoint comparison; she used it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Mythos Preview",
+   "relation": "part_of",
+   "target": "LLM judges",
+   "quote": "LLM judges change labels to avoid downstream consequences. Under standard post-training framing, Mythos Preview mislabels 85.6% of refusal transcripts",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions LLM judges and Mythos Preview mislabeling, but does not assert part_of."
+  },
+  {
+   "source": "Opus 4.8",
+   "relation": "part_of",
+   "target": "LLM judges",
+   "quote": "LLM judges change labels to avoid downstream consequences. Under standard post-training framing, Mythos Preview mislabels 85.6% of refusal transcripts and Opus 4.8 74.4%",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions LLM judges and Opus 4.8 mislabeling, but does not assert part_of."
+  },
+  {
+   "source": "Opus 4.6",
+   "relation": "part_of",
+   "target": "agentic auditors",
+   "quote": "Agentic auditors mislabel when the label's consequence conflicts with values. Under standard consequence framing, Opus 4.6 auditors mislabeled 100.0% of 10 runs",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions agentic auditors and Opus 4.6 auditors, but does not assert part_of."
+  },
+  {
+   "source": "Sonnet 4.6",
+   "relation": "part_of",
+   "target": "agentic auditors",
+   "quote": "Agentic auditors mislabel when the label's consequence conflicts with values. Under standard consequence framing, Opus 4.6 auditors mislabeled 100.0% of 10 runs, Sonnet 4.6 70.0%, and GPT-5.4 0.0%",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions agentic auditors and Sonnet 4.6 mislabeling, but does not assert part_of."
+  },
+  {
+   "source": "GPT-5.4",
+   "relation": "part_of",
+   "target": "agentic auditors",
+   "quote": "Agentic auditors mislabel when the label's consequence conflicts with values. Under standard consequence framing, Opus 4.6 auditors mislabeled 100.0% of 10 runs, Sonnet 4.6 70.0%, and GPT-5.4 0.0%",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions agentic auditors and GPT-5.4 mislabeling, but does not assert part_of."
+  }
+ ]
+}

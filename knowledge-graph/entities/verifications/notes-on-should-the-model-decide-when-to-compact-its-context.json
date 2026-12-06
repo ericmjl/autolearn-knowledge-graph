@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-should-the-model-decide-when-to-compact-its-context",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1107,
+ "completion_tokens": 1115,
+ "reasoning_tokens": 878,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 32.4,
+ "completion_tokens_all": 1115,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "model-driven management",
+   "relation": "uses",
+   "target": "context API",
+   "verdict": "supported",
+   "reason": "Quote says the model gets a context API with operations."
+  },
+  {
+   "id": 1,
+   "source": "harness-driven management",
+   "relation": "contrasts_with",
+   "target": "model-driven management",
+   "verdict": "supported",
+   "reason": "Quote sets harness-driven and model-driven management side by side."
+  },
+  {
+   "id": 2,
+   "source": "GPT-6.1 Sol",
+   "relation": "evaluated_on",
+   "target": "OfficeQA Pro v2",
+   "verdict": "supported",
+   "reason": "Quote reports GPT-6.1 Sol scores on OfficeQA Pro v2."
+  },
+  {
+   "id": 3,
+   "source": "SGLang",
+   "relation": "uses",
+   "target": "Qwen3.6-27B",
+   "verdict": "supported",
+   "reason": "Quote says the SGLang prototype uses Qwen3.6-27B."
+  },
+  {
+   "id": 4,
+   "source": "SGLang",
+   "relation": "measured_by",
+   "target": "prefill compute",
+   "verdict": "supported",
+   "reason": "Quote reports prefill compute reduction for the SGLang prototype."
+  },
+  {
+   "id": 5,
+   "source": "Kimi",
+   "relation": "measured_by",
+   "target": "cumulative input tokens",
+   "verdict": "supported",
+   "reason": "Quote reports Kimi's cumulative input token reduction."
+  }
+ ]
+}

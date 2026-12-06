@@ -1,0 +1,134 @@
+{
+ "note": "local-calibration-not-headline-accuracy-gates-sentence-level-grounding-judges",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c243c6f03b3c7340",
+ "extracted_at": "2026-12-04T17:11:56-05:00",
+ "prompt_tokens": 1463,
+ "completion_tokens": 4041,
+ "reasoning_tokens": 3205,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 98.5,
+ "completion_tokens_all": 4041,
+ "entities": [
+  {
+   "name": "local calibration",
+   "type": "Concept",
+   "quote": "Approved local calibration, not headline accuracy, is what lets a sentence-level grounding judge gate a release."
+  },
+  {
+   "name": "headline accuracy",
+   "type": "Concept",
+   "quote": "Approved local calibration, not headline accuracy, is what lets a sentence-level grounding judge gate a release."
+  },
+  {
+   "name": "sentence-level grounding judge",
+   "type": "Concept",
+   "quote": "Approved local calibration, not headline accuracy, is what lets a sentence-level grounding judge gate a release."
+  },
+  {
+   "name": "calibration loop",
+   "type": "Method",
+   "quote": "The mechanism is the calibration loop from the groundedness protocol"
+  },
+  {
+   "name": "groundedness protocol",
+   "type": "Method",
+   "quote": "The mechanism is the calibration loop from the groundedness protocol"
+  },
+  {
+   "name": "token-similarity filter",
+   "type": "Tool",
+   "quote": "a token-similarity filter feeding a separate LLM judge"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Tool",
+   "quote": "a token-similarity filter feeding a separate LLM judge"
+  },
+  {
+   "name": "LLM detector",
+   "type": "Tool",
+   "quote": "A 0.75-accuracy LLM detector is an instrument only after it clears Wilson intervals"
+  },
+  {
+   "name": "Wilson intervals",
+   "type": "Metric",
+   "quote": "A 0.75-accuracy LLM detector is an instrument only after it clears Wilson intervals"
+  }
+ ],
+ "relations": [
+  {
+   "source": "local calibration",
+   "relation": "contrasts_with",
+   "target": "headline accuracy",
+   "quote": "Approved local calibration, not headline accuracy, is what lets a sentence-level grounding judge gate a release.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts approved local calibration with headline accuracy."
+  },
+  {
+   "source": "sentence-level grounding judge",
+   "relation": "depends_on",
+   "target": "local calibration",
+   "quote": "Approved local calibration, not headline accuracy, is what lets a sentence-level grounding judge gate a release.",
+   "verifier": "supported",
+   "verifier_reason": "Local calibration is what lets the judge gate a release."
+  },
+  {
+   "source": "calibration loop",
+   "relation": "part_of",
+   "target": "groundedness protocol",
+   "quote": "The mechanism is the calibration loop from the groundedness protocol",
+   "verifier": "supported",
+   "verifier_reason": "Calibration loop is identified as the mechanism from the groundedness protocol."
+  },
+  {
+   "source": "LLM judge",
+   "relation": "depends_on",
+   "target": "token-similarity filter",
+   "quote": "a token-similarity filter feeding a separate LLM judge",
+   "verifier": "supported",
+   "verifier_reason": "Token-similarity filter feeds the separate LLM judge."
+  },
+  {
+   "source": "LLM detector",
+   "relation": "depends_on",
+   "target": "Wilson intervals",
+   "quote": "A 0.75-accuracy LLM detector is an instrument only after it clears Wilson intervals",
+   "verifier": "supported",
+   "verifier_reason": "Detector is an instrument only after clearing Wilson intervals."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "accuracy",
+    "type": "Metric",
+    "quote": "A 0.75-accuracy LLM detector is an instrument only after it clears Wilson intervals"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "LLM detector",
+    "relation": "measured_by",
+    "target": "accuracy",
+    "quote": "A 0.75-accuracy LLM detector is an instrument only after it clears Wilson intervals"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": [],
+ "note_sha_before_style_rewrite": "7069fed179415033"
+}

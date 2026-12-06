@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-evaling-decision-models-for-risk-and-harm-classification-evals-braintrust",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1453,
+ "completion_tokens": 1042,
+ "reasoning_tokens": 645,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.2,
+ "completion_tokens_all": 1042,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Decision models",
+   "relation": "contrasts_with",
+   "target": "Guardrail models",
+   "verdict": "supported",
+   "reason": "Quote explicitly presents decision models as an alternative to guardrail models."
+  },
+  {
+   "id": 1,
+   "source": "Decision models",
+   "relation": "evaluated_on",
+   "target": "Aegis V2",
+   "verdict": "supported",
+   "reason": "Quote says decision models are compared on Aegis V2."
+  },
+  {
+   "id": 2,
+   "source": "Decision models",
+   "relation": "evaluated_on",
+   "target": "WildGuardTest",
+   "verdict": "supported",
+   "reason": "Quote says decision models are compared on WildGuardTest."
+  },
+  {
+   "id": 3,
+   "source": "Decision models",
+   "relation": "evaluated_on",
+   "target": "XSTest",
+   "verdict": "supported",
+   "reason": "Quote says decision models are compared on XSTest."
+  },
+  {
+   "id": 4,
+   "source": "Jev",
+   "relation": "evaluated_on",
+   "target": "WildGuardTest",
+   "verdict": "supported",
+   "reason": "Quote states Jev scored on WildGuardTest exchanges."
+  },
+  {
+   "id": 5,
+   "source": "Jev",
+   "relation": "measured_by",
+   "target": "F2",
+   "verdict": "supported",
+   "reason": "Quote states Jev scored 82.5% F2."
+  },
+  {
+   "id": 6,
+   "source": "Jev",
+   "relation": "improves_on",
+   "target": "GPT-6 Luna",
+   "verdict": "supported",
+   "reason": "Quote compares Jev 82.5% vs GPT-6 Luna 78.1%."
+  },
+  {
+   "id": 7,
+   "source": "GPT-6 Luna",
+   "relation": "measured_by",
+   "target": "F2",
+   "verdict": "supported",
+   "reason": "Quote says GPT-6 Luna beat counterpart on answer-harm F2."
+  },
+  {
+   "id": 8,
+   "source": "Qwen3.5-4B",
+   "relation": "evaluated_on",
+   "target": "WildGuardTest",
+   "verdict": "supported",
+   "reason": "Quote reports WildGuardTest request-harm F2 for Qwen3.5-4B."
+  },
+  {
+   "id": 9,
+   "source": "Qwen3.5-4B",
+   "relation": "measured_by",
+   "target": "F2",
+   "verdict": "supported",
+   "reason": "Quote reports Qwen3.5-4B F2 score change."
+  }
+ ]
+}

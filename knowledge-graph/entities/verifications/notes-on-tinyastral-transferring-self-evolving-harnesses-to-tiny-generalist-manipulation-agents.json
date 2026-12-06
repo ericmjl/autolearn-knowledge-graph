@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-tinyastral-transferring-self-evolving-harnesses-to-tiny-generalist-manipulation-agents",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1240,
+ "completion_tokens": 904,
+ "reasoning_tokens": 631,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.5,
+ "completion_tokens_all": 904,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "evolved harness",
+   "relation": "improves_on",
+   "target": "DeepSeek-V4.1-Flash",
+   "verdict": "supported",
+   "reason": "Quote says the evolved harness improves DeepSeek-V4.1-Flash by 30.6 pp."
+  },
+  {
+   "id": 1,
+   "source": "evolved harness",
+   "relation": "improves_on",
+   "target": "untrained 4B planner",
+   "verdict": "supported",
+   "reason": "Quote says the evolved harness improves the untrained 4B planner from 14.6% to 41.2%."
+  },
+  {
+   "id": 2,
+   "source": "4B student",
+   "relation": "evaluated_on",
+   "target": "RoboTwin",
+   "verdict": "supported",
+   "reason": "Quote states the 4B students score on RoboTwin."
+  },
+  {
+   "id": 3,
+   "source": "4B student",
+   "relation": "evaluated_on",
+   "target": "Guava",
+   "verdict": "supported",
+   "reason": "Quote reports the 4B student at 93.6% on Guava."
+  },
+  {
+   "id": 4,
+   "source": "4B student",
+   "relation": "evaluated_on",
+   "target": "LIBERO-PRO",
+   "verdict": "supported",
+   "reason": "Quote reports the 4B student at 78.3% on LIBERO-PRO."
+  },
+  {
+   "id": 5,
+   "source": "4B student",
+   "relation": "measured_by",
+   "target": "accelerator-seconds",
+   "verdict": "supported",
+   "reason": "Quote reports the 4B student runs at 25.3 accelerator-seconds."
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "note": "grounding-improves-when-hallucination-is-scored-per-failure-mode",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5f6b0f76e8cf6ede",
+ "extracted_at": "2026-12-04T14:33:28-05:00",
+ "prompt_tokens": 1495,
+ "completion_tokens": 4228,
+ "reasoning_tokens": 3615,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 110.5,
+ "completion_tokens_all": 4228,
+ "entities": [
+  {
+   "name": "Grounding",
+   "type": "Concept",
+   "quote": "Grounding reduces hallucination but only holds up when hallucination is scored against an explicit failure taxonomy rather than trusted as a default."
+  },
+  {
+   "name": "hallucination",
+   "type": "Concept",
+   "quote": "Grounding reduces hallucination but only holds up when hallucination is scored against an explicit failure taxonomy rather than trusted as a default."
+  },
+  {
+   "name": "failure taxonomy",
+   "type": "Concept",
+   "quote": "hallucination is scored against an explicit failure taxonomy"
+  },
+  {
+   "name": "Context Adherence",
+   "type": "Metric",
+   "quote": "The new evidence replaces that binary with a 0-to-1 Context Adherence score for closed-domain hallucination"
+  },
+  {
+   "name": "Chunk Relevance",
+   "type": "Metric",
+   "quote": "plus Chunk Relevance to separate retrieval problems from generation problems"
+  },
+  {
+   "name": "Completeness",
+   "type": "Metric",
+   "quote": "and Completeness as the recall analog for what the response leaves out"
+  },
+  {
+   "name": "RAG",
+   "type": "Method",
+   "quote": "The mechanism: RAG combines two components that each carry their own failure point"
+  },
+  {
+   "name": "living test dataset",
+   "type": "Dataset",
+   "quote": "A living test dataset ties it together: 100 to 200 real queries from logs plus synthetic edge cases"
+  },
+  {
+   "name": "Mastering RAG: 8 Failure Modes to Evaluate Before Going to Production | Splunk",
+   "type": "Paper",
+   "quote": "Mastering RAG: 8 Failure Modes to Evaluate Before Going to Production | Splunk"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Grounding",
+   "relation": "depends_on",
+   "target": "failure taxonomy",
+   "quote": "Grounding reduces hallucination but only holds up when hallucination is scored against an explicit failure taxonomy rather than trusted as a default.",
+   "verifier": "supported",
+   "verifier_reason": "Grounding only holds up when hallucination is scored against an explicit failure taxonomy."
+  },
+  {
+   "source": "hallucination",
+   "relation": "measured_by",
+   "target": "Context Adherence",
+   "quote": "The new evidence replaces that binary with a 0-to-1 Context Adherence score for closed-domain hallucination",
+   "verifier": "supported",
+   "verifier_reason": "Closed-domain hallucination is scored with a 0-to-1 Context Adherence score."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

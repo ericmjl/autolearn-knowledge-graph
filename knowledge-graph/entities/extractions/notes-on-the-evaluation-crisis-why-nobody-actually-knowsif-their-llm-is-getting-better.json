@@ -1,0 +1,134 @@
+{
+ "note": "notes-on-the-evaluation-crisis-why-nobody-actually-knowsif-their-llm-is-getting-better",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b844555bf0d41756",
+ "extracted_at": "2026-12-05T12:26:01-05:00",
+ "prompt_tokens": 1737,
+ "completion_tokens": 4253,
+ "reasoning_tokens": 3201,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 280.5,
+ "completion_tokens_all": 16253,
+ "entities": [
+  {
+   "name": "Evaluation crisis",
+   "type": "Concept",
+   "quote": "LLM teams chase an evaluation crisis: synthetic benchmark suites, BLEU/ROUGE-style metrics, and unversioned eval sets measure the wrong things"
+  },
+  {
+   "name": "SCORE framework",
+   "type": "Method",
+   "quote": "The fix is the SCORE framework: segmented eval suites, contamination control via holdout rotation"
+  },
+  {
+   "name": "Holdout rotation",
+   "type": "Method",
+   "quote": "Contamination control via holdout rotation, Online signals from production traffic"
+  },
+  {
+   "name": "LLM-as-judge",
+   "type": "Method",
+   "quote": "Layer 2: 3-judge LLM-as-judge on segmented active set per model/prompt change"
+  },
+  {
+   "name": "Eval pyramid",
+   "type": "Concept",
+   "quote": "The eval pyramid runs fast deterministic tests at the bottom and online satisfaction at the top"
+  },
+  {
+   "name": "Hamel Husain",
+   "type": "Person",
+   "quote": "The article cites Hamel Husain's 2025 survey, Braintrust report, and practitioner interviews"
+  },
+  {
+   "name": "Braintrust",
+   "type": "Organization",
+   "quote": "The article cites Hamel Husain's 2025 survey, Braintrust report, and practitioner interviews"
+  },
+  {
+   "name": "Hamel Husain's 2025 survey",
+   "type": "Paper",
+   "quote": "The article cites Hamel Husain's 2025 survey, Braintrust report, and practitioner interviews"
+  },
+  {
+   "name": "Braintrust report",
+   "type": "Paper",
+   "quote": "The article cites Hamel Husain's 2025 survey, Braintrust report, and practitioner interviews"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Evaluation crisis",
+   "relation": "contrasts_with",
+   "target": "SCORE framework",
+   "quote": "LLM teams chase an evaluation crisis: synthetic benchmark suites, BLEU/ROUGE-style metrics, and unversioned eval sets measure the wrong things, so teams ship degraded changes and feel fine. The fix is the SCORE framework",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets the evaluation crisis against the SCORE framework as its fix."
+  },
+  {
+   "source": "SCORE framework",
+   "relation": "uses",
+   "target": "Holdout rotation",
+   "quote": "The SCORE framework has five disciplines. Segmented eval suites, Contamination control via holdout rotation, Online signals from production traffic",
+   "verifier": "supported",
+   "verifier_reason": "SCORE framework lists contamination control via holdout rotation as a discipline.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Eval pyramid",
+   "relation": "uses",
+   "target": "LLM-as-judge",
+   "quote": "The eval pyramid runs fast deterministic tests at the bottom and online satisfaction at the top. Layer 1: exact-match/regex/schema unit tests per commit. Layer 2: 3-judge LLM-as-judge on segmented active set per model/prompt change",
+   "verifier": "supported",
+   "verifier_reason": "Layer 2 of the eval pyramid explicitly uses 3-judge LLM-as-judge.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Holdout rotation",
+   "relation": "part_of",
+   "target": "SCORE framework",
+   "quote": "The SCORE framework has five disciplines. Segmented eval suites, Contamination control via holdout rotation",
+   "verifier": "supported",
+   "verifier_reason": "Holdout rotation is listed as a SCORE framework discipline/component."
+  },
+  {
+   "source": "Hamel Husain's 2025 survey",
+   "relation": "proposed_by",
+   "target": "Hamel Husain",
+   "quote": "The article cites Hamel Husain's 2025 survey, Braintrust report, and practitioner interviews",
+   "verifier": "supported",
+   "verifier_reason": "Quote names it as Hamel Husain's 2025 survey, implying his authorship."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Eval pyramid",
+   "relation": "part_of",
+   "target": "SCORE framework",
+   "quote": "The fix is the SCORE framework: segmented eval suites, contamination control via holdout rotation (30% sealed, 90-day rotation), online production signals, multi-reference golden sets, and ensemble LLM-as-judge with explicit rubrics, built as an eval pyramid with deterministic tests at the bottom and online satisfaction signals at the top",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says SCORE framework is built as an eval pyramid, not that pyramid is a part of it."
+  },
+  {
+   "source": "Braintrust report",
+   "relation": "proposed_by",
+   "target": "Braintrust",
+   "quote": "The article cites Hamel Husain's 2025 survey, Braintrust report, and practitioner interviews",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only cites the Braintrust report; no authorship relation is asserted."
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "note": "notes-on-llm-confidence-scoring-and-abstention-a-practical-guide",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5aa9e1a4903b3c5f",
+ "extracted_at": "2026-12-05T09:07:09-05:00",
+ "prompt_tokens": 1553,
+ "completion_tokens": 4806,
+ "reasoning_tokens": 4143,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 105.0,
+ "completion_tokens_all": 4806,
+ "entities": [
+  {
+   "name": "confidence scoring",
+   "type": "Concept",
+   "quote": "A practical guide to confidence scoring and abstention for LLM systems."
+  },
+  {
+   "name": "abstention",
+   "type": "Concept",
+   "quote": "confidence is a routing decision among response, clarification, review, and abstention"
+  },
+  {
+   "name": "risk-coverage curves",
+   "type": "Method",
+   "quote": "Calibrate with risk-coverage curves, not adjectives."
+  },
+  {
+   "name": "decision-cost matrix",
+   "type": "Concept",
+   "quote": "Thresholds must come from a decision-cost matrix."
+  },
+  {
+   "name": "verifier agreement",
+   "type": "Concept",
+   "quote": "failure modes (accuracy without coverage, one global threshold, verifier agreement as truth, threshold drift, abstention with no recovery)"
+  },
+  {
+   "name": "threshold drift",
+   "type": "Concept",
+   "quote": "failure modes (accuracy without coverage, one global threshold, verifier agreement as truth, threshold drift, abstention with no recovery)"
+  },
+  {
+   "name": "accuracy without coverage",
+   "type": "Concept",
+   "quote": "Accuracy without coverage is a trap."
+  },
+  {
+   "name": "one global threshold",
+   "type": "Concept",
+   "quote": "One global threshold masks rare high-impact slices."
+  },
+  {
+   "name": "abstention with no recovery",
+   "type": "Concept",
+   "quote": "failure modes (accuracy without coverage, one global threshold, verifier agreement as truth, threshold drift, abstention with no recovery)"
+  },
+  {
+   "name": "labeled outcomes",
+   "type": "Dataset",
+   "quote": "scores must be calibrated against labeled outcomes"
+  },
+  {
+   "name": "self-report",
+   "type": "Concept",
+   "quote": "rather than from self-report"
+  },
+  {
+   "name": "recovery path",
+   "type": "Concept",
+   "quote": "Abstention needs a recovery path."
+  }
+ ],
+ "relations": [
+  {
+   "source": "abstention",
+   "relation": "depends_on",
+   "target": "recovery path",
+   "quote": "Abstention needs a recovery path.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says abstention needs a recovery path."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "labeled outcomes",
+   "relation": "contrasts_with",
+   "target": "self-report",
+   "quote": "scores must be calibrated against labeled outcomes and chosen from the cost of errors and missed responses rather than from self-report",
+   "verifier": "co_mention",
+   "verifier_reason": "Self-report is contrasted with cost of errors, not directly with labeled outcomes."
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "note": "notes-on-retrieval-augmented-generation-with-conflicting-evidence",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c5d07fead4188a56",
+ "extracted_at": "2026-12-05T09:43:55-05:00",
+ "prompt_tokens": 1669,
+ "completion_tokens": 4211,
+ "reasoning_tokens": 3108,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 68.5,
+ "completion_tokens_all": 4211,
+ "entities": [
+  {
+   "name": "RAG",
+   "type": "Method",
+   "quote": "Existing RAG systems typically treat information conflicts in isolation, focusing on either filtering out incorrect information or handling ambiguous queries with multiple valid answers"
+  },
+  {
+   "name": "RAMDocs",
+   "type": "Dataset",
+   "quote": "RAMDocs contains 500 ambiguous queries with 1-3 correct answers each, variable document support (1-3 documents per answer), 0-2 misinformation documents, and 0-2 noise documents, averaging 5.53 documents per query."
+  },
+  {
+   "name": "MADAM-RAG",
+   "type": "Method",
+   "quote": "MADAM-RAG, a multi-agent debate framework in which independent per-document agents debate through an aggregator that distinguishes ambiguity from misinformation"
+  },
+  {
+   "name": "AmbigDocs",
+   "type": "Dataset",
+   "quote": "MADAM-RAG improves up to 11.40% absolute accuracy over Astute RAG on AmbigDocs"
+  },
+  {
+   "name": "FaithEval",
+   "type": "Dataset",
+   "quote": "up to 15.80% over the concatenated-prompt baseline on FaithEval with Llama3.3-70B-Instruct"
+  },
+  {
+   "name": "Llama3.3-70B-Instruct",
+   "type": "Tool",
+   "quote": "Llama3.3-70B-Instruct alone scores 32.60 exact match, and MADAM-RAG reaches only 34.40 exact match on RAMDocs"
+  },
+  {
+   "name": "Astute RAG",
+   "type": "Method",
+   "quote": "MADAM-RAG improves up to 11.40% absolute accuracy over Astute RAG on AmbigDocs"
+  },
+  {
+   "name": "concatenated-prompt baseline",
+   "type": "Method",
+   "quote": "up to 15.80% over the concatenated-prompt baseline on FaithEval with Llama3.3-70B-Instruct"
+  },
+  {
+   "name": "exact match",
+   "type": "Metric",
+   "quote": "Llama3.3-70B-Instruct alone scores 32.60 exact match, and MADAM-RAG reaches only 34.40 exact match on RAMDocs"
+  }
+ ],
+ "relations": [
+  {
+   "source": "MADAM-RAG",
+   "relation": "improves_on",
+   "target": "Astute RAG",
+   "quote": "MADAM-RAG improves up to 11.40% absolute accuracy over Astute RAG on AmbigDocs",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says MADAM-RAG improves over Astute RAG."
+  },
+  {
+   "source": "MADAM-RAG",
+   "relation": "evaluated_on",
+   "target": "RAMDocs",
+   "quote": "MADAM-RAG reaches only 34.40 exact match on RAMDocs",
+   "verifier": "supported",
+   "verifier_reason": "Quote says MADAM-RAG reaches a score on RAMDocs."
+  },
+  {
+   "source": "MADAM-RAG",
+   "relation": "measured_by",
+   "target": "exact match",
+   "quote": "MADAM-RAG reaches only 34.40 exact match on RAMDocs",
+   "verifier": "supported",
+   "verifier_reason": "Quote says MADAM-RAG reaches 34.40 exact match."
+  },
+  {
+   "source": "MADAM-RAG",
+   "relation": "uses",
+   "target": "Llama3.3-70B-Instruct",
+   "quote": "MADAM-RAG improves up to 11.40% absolute accuracy over Astute RAG on AmbigDocs and up to 15.80% over the concatenated-prompt baseline on FaithEval with Llama3.3-70B-Instruct.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says MADAM-RAG improves ... with Llama3.3-70B-Instruct.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Llama3.3-70B-Instruct",
+   "relation": "measured_by",
+   "target": "exact match",
+   "quote": "Llama3.3-70B-Instruct alone scores 32.60 exact match",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Llama3.3-70B-Instruct scores 32.60 exact match."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "MADAM-RAG",
+    "relation": "improves_on",
+    "target": "concatenated-prompt baseline",
+    "quote": "up to 15.80% over the concatenated-prompt baseline on FaithEval with Llama3.3-70B-Instruct"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Llama3.3-70B-Instruct",
+   "relation": "evaluated_on",
+   "target": "RAMDocs",
+   "quote": "Llama3.3-70B-Instruct alone scores 32.60 exact match, and MADAM-RAG reaches only 34.40 exact match on RAMDocs",
+   "verifier": "co_mention",
+   "verifier_reason": "RAMDocs is attached to MADAM-RAG, not explicitly to Llama3.3-70B-Instruct."
+  }
+ ]
+}

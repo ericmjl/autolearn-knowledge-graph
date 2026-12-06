@@ -1,0 +1,121 @@
+{
+ "note": "notes-on-mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ed32079f1f338ae5",
+ "extracted_at": "2026-12-05T06:31:30-05:00",
+ "prompt_tokens": 1768,
+ "completion_tokens": 4218,
+ "reasoning_tokens": 3426,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 80.0,
+ "completion_tokens_all": 4218,
+ "entities": [
+  {
+   "name": "RAG",
+   "type": "Concept",
+   "quote": "Splunk argues that RAG systems fail quietly in production"
+  },
+  {
+   "name": "Retrieval quality",
+   "type": "Concept",
+   "quote": "Retrieval quality is measured by five aspects."
+  },
+  {
+   "name": "hallucination",
+   "type": "Concept",
+   "quote": "Hallucination has six patterns to watch for."
+  },
+  {
+   "name": "Context Adherence",
+   "type": "Metric",
+   "quote": "Context Adherence measures closed-domain hallucination (0 to 1)"
+  },
+  {
+   "name": "Completeness",
+   "type": "Metric",
+   "quote": "Completeness measures whether responses incorporate all relevant context available."
+  },
+  {
+   "name": "Chunk Relevance",
+   "type": "Metric",
+   "quote": "Chunk Relevance tells you which retrieved chunks actually contained useful information"
+  },
+  {
+   "name": "Context Relevance",
+   "type": "Metric",
+   "quote": "Relevance (query intent vs retrieved content, scored by Context Relevance)"
+  },
+  {
+   "name": "Privacy",
+   "type": "Concept",
+   "quote": "Privacy needs an audit, not just a metric."
+  },
+  {
+   "name": "PII evaluator",
+   "type": "Tool",
+   "quote": "PII retrieval and context leakage are caught by a PII evaluator"
+  },
+  {
+   "name": "Security breaches",
+   "type": "Concept",
+   "quote": "Security breaches are a separate category from misuse."
+  },
+  {
+   "name": "Prompt Injection evaluator",
+   "type": "Tool",
+   "quote": "covered by a Prompt Injection evaluator against malicious inputs"
+  },
+  {
+   "name": "Living test dataset",
+   "type": "Concept",
+   "quote": "the article describes how to build a living test dataset"
+  }
+ ],
+ "relations": [
+  {
+   "source": "hallucination",
+   "relation": "measured_by",
+   "target": "Context Adherence",
+   "quote": "Context Adherence measures closed-domain hallucination (0 to 1)",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Context Adherence measures closed-domain hallucination."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Retrieval quality",
+   "relation": "measured_by",
+   "target": "Context Relevance",
+   "quote": "Retrieval quality is measured by five aspects. Relevance (query intent vs retrieved content, scored by Context Relevance)",
+   "verifier": "co_mention",
+   "verifier_reason": "Context Relevance scores only the relevance aspect, not all retrieval quality."
+  },
+  {
+   "source": "Privacy",
+   "relation": "uses",
+   "target": "PII evaluator",
+   "quote": "Privacy needs an audit, not just a metric. PII retrieval and context leakage are caught by a PII evaluator",
+   "verifier": "co_mention",
+   "verifier_reason": "PII evaluator catches PII retrieval/leakage, not explicitly Privacy."
+  },
+  {
+   "source": "Security breaches",
+   "relation": "uses",
+   "target": "Prompt Injection evaluator",
+   "quote": "Security breaches are a separate category from misuse. Emotional manipulation, prefix injection, refusal suppression, and mismatched generalization are attack patterns, covered by a Prompt Injection evaluator",
+   "verifier": "co_mention",
+   "verifier_reason": "Prompt Injection evaluator covers attack patterns, not Security breaches."
+  }
+ ]
+}

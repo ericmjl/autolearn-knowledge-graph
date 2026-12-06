@@ -1,0 +1,70 @@
+{
+ "note": "layered-evals-work-best-split-across-separate-calls",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1186,
+ "completion_tokens": 987,
+ "reasoning_tokens": 684,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.3,
+ "completion_tokens_all": 987,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Your AI Product Needs Evals",
+   "relation": "proposed_by",
+   "target": "Hamel Husain",
+   "verdict": "supported",
+   "reason": "Quote attributes the work to Hamel Husain (\"Hamel Husain's ...\")."
+  },
+  {
+   "id": 1,
+   "source": "Building effective agents",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "Quote attributes the work to Anthropic (\"Anthropic's ...\")."
+  },
+  {
+   "id": 2,
+   "source": "How Asana built a custom LLM evaluation framework for AI Teammates",
+   "relation": "proposed_by",
+   "target": "Asana",
+   "verdict": "supported",
+   "reason": "Title says \"How Asana built...\", attributing the work to Asana."
+  },
+  {
+   "id": 3,
+   "source": "unit tests",
+   "relation": "part_of",
+   "target": "layered stack",
+   "verdict": "supported",
+   "reason": "Quote lists unit tests as a component of the layered stack."
+  },
+  {
+   "id": 4,
+   "source": "A/B testing",
+   "relation": "part_of",
+   "target": "layered stack",
+   "verdict": "supported",
+   "reason": "Quote lists A/B testing as a component of the layered stack."
+  },
+  {
+   "id": 5,
+   "source": "code-run evals",
+   "relation": "part_of",
+   "target": "four-stage pipeline",
+   "verdict": "supported",
+   "reason": "Quote lists code-run evals as one of four pipeline stages."
+  },
+  {
+   "id": 6,
+   "source": "AI Teammates",
+   "relation": "part_of",
+   "target": "Asana",
+   "verdict": "co_mention",
+   "reason": "Quote mentions AI Teammates and Asana but does not assert part_of."
+  }
+ ]
+}

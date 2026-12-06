@@ -1,0 +1,54 @@
+{
+ "note": "software-agents-are-autonomous-goal-directed-entities-acting-on-their-environment",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 985,
+ "completion_tokens": 605,
+ "reasoning_tokens": 406,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.1,
+ "completion_tokens_all": 605,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "software agents",
+   "relation": "depends_on",
+   "target": "external environment",
+   "verdict": "supported",
+   "reason": "Agents observe and act in an external environment, implying dependence on it."
+  },
+  {
+   "id": 1,
+   "source": "freshness",
+   "relation": "depends_on",
+   "target": "loop",
+   "verdict": "supported",
+   "reason": "Freshness is carried by the loop, not the model."
+  },
+  {
+   "id": 2,
+   "source": "loop",
+   "relation": "contrasts_with",
+   "target": "model",
+   "verdict": "supported",
+   "reason": "Loop is set against the model as the carrier of freshness."
+  },
+  {
+   "id": 3,
+   "source": "interleaved reasoning",
+   "relation": "uses",
+   "target": "external source",
+   "verdict": "supported",
+   "reason": "Interleaved reasoning grounds steps in external sources."
+  },
+  {
+   "id": 4,
+   "source": "interleaved reasoning",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "verdict": "supported",
+   "reason": "The note shows interleaved reasoning across HotpotQA and other benchmarks."
+  }
+ ]
+}

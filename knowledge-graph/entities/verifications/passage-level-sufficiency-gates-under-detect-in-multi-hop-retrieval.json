@@ -1,0 +1,62 @@
+{
+ "note": "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1064,
+ "completion_tokens": 1381,
+ "reasoning_tokens": 1155,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.7,
+ "completion_tokens_all": 1381,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "relevance",
+   "relation": "contrasts_with",
+   "target": "sufficiency",
+   "verdict": "supported",
+   "reason": "Quote defines relevance and sufficiency as distinct measures."
+  },
+  {
+   "id": 1,
+   "source": "Gemma",
+   "relation": "measured_by",
+   "target": "incorrect-answer rate",
+   "verdict": "supported",
+   "reason": "Quote reports Gemma's incorrect-answer rate changing."
+  },
+  {
+   "id": 2,
+   "source": "selective generation",
+   "relation": "improves_on",
+   "target": "confidence",
+   "verdict": "supported",
+   "reason": "Quote says selective generation beats confidence alone."
+  },
+  {
+   "id": 3,
+   "source": "selective generation",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote says selective generation lifts accuracy."
+  },
+  {
+   "id": 4,
+   "source": "autorater",
+   "relation": "evaluated_on",
+   "target": "multi-hop gold labels",
+   "verdict": "supported",
+   "reason": "Quote says validate autorater against multi-hop gold labels."
+  },
+  {
+   "id": 5,
+   "source": "autorater",
+   "relation": "contrasts_with",
+   "target": "atomic-question benchmarks",
+   "verdict": "co_mention",
+   "reason": "Contrast is between gold labels and benchmarks, not autorater and benchmarks."
+  }
+ ]
+}

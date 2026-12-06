@@ -1,0 +1,147 @@
+{
+ "note": "notes-on-proactive-monitoring-and-mitigation-of-reward-hacking-in-recursively-improving-ai-via",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1a13c18b8f876969",
+ "extracted_at": "2026-12-05T08:21:39-05:00",
+ "prompt_tokens": 1704,
+ "completion_tokens": 3897,
+ "reasoning_tokens": 2858,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 73.4,
+ "completion_tokens_all": 3897,
+ "entities": [
+  {
+   "name": "RET",
+   "type": "Method",
+   "quote": "Ustaomeroglu and Qu prepare a Representational Effective Theory (RET) monitor before a model update changes it"
+  },
+  {
+   "name": "reward hacking",
+   "type": "Concept",
+   "quote": "synthetic off-policy text depicting reward hacking and honest problem solving"
+  },
+  {
+   "name": "synthetic off-policy text",
+   "type": "Concept",
+   "quote": "synthetic off-policy text depicting reward hacking and honest problem solving"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "with an AUROC of 0.995"
+  },
+  {
+   "name": "linear probe",
+   "type": "Method",
+   "quote": "RET beats a linear probe and a difference-of-means baseline at token and response level."
+  },
+  {
+   "name": "difference-of-means baseline",
+   "type": "Method",
+   "quote": "RET beats a linear probe and a difference-of-means baseline at token and response level."
+  },
+  {
+   "name": "reward shaping",
+   "type": "Method",
+   "quote": "Reward shaping with the frozen RET monitor keeps hacking near zero across 720 optimizer steps (2x original)"
+  },
+  {
+   "name": "direct loss penalties",
+   "type": "Method",
+   "quote": "Direct loss penalties defeat the frozen monitor over training."
+  },
+  {
+   "name": "macrostates",
+   "type": "Concept",
+   "quote": "Unsupervised RET reveals interpretable macrostates of how reward hacking unfolds."
+  },
+  {
+   "name": "honest problem solving",
+   "type": "Concept",
+   "quote": "synthetic off-policy text depicting reward hacking and honest problem solving"
+  }
+ ],
+ "relations": [
+  {
+   "source": "RET",
+   "relation": "uses",
+   "target": "synthetic off-policy text",
+   "quote": "The fixed RET monitor, trained on synthetic off-policy text processed by the base model, detects and localizes hacking tokens",
+   "verifier": "supported",
+   "verifier_reason": "RET is trained on synthetic off-policy text.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RET",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "The fixed RET monitor, trained on synthetic off-policy text processed by the base model, detects and localizes hacking tokens in the updated model's on-policy generations with an AUROC of 0.995.",
+   "verifier": "supported",
+   "verifier_reason": "RET is reported with AUROC 0.995."
+  },
+  {
+   "source": "RET",
+   "relation": "improves_on",
+   "target": "linear probe",
+   "quote": "RET beats a linear probe and a difference-of-means baseline at token and response level.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says RET beats a linear probe."
+  },
+  {
+   "source": "RET",
+   "relation": "improves_on",
+   "target": "difference-of-means baseline",
+   "quote": "RET beats a linear probe and a difference-of-means baseline at token and response level.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says RET beats difference-of-means baseline."
+  },
+  {
+   "source": "reward shaping",
+   "relation": "uses",
+   "target": "RET",
+   "quote": "Reward shaping with the frozen RET monitor keeps hacking near zero across 720 optimizer steps (2x original)",
+   "verifier": "supported",
+   "verifier_reason": "Reward shaping uses the frozen RET monitor.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "reward shaping",
+   "relation": "improves_on",
+   "target": "direct loss penalties",
+   "quote": "Direct loss penalties defeat the frozen monitor over training. By step 720, known hacking responses fed through models trained with direct penalties no longer trigger the frozen monitor's original alarm rules, motivating monitor updates or recalibration during direct-penalty training; reward shaping keeps RET detecting nearly all such responses across seeds.",
+   "verifier": "supported",
+   "verifier_reason": "Reward shaping keeps RET detecting where direct penalties fail."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "RET",
+   "relation": "uses",
+   "target": "macrostates",
+   "quote": "Unsupervised RET reveals interpretable macrostates of how reward hacking unfolds.",
+   "verifier": "co_mention",
+   "verifier_reason": "RET reveals macrostates; it does not use them."
+  },
+  {
+   "source": "reward hacking",
+   "relation": "contrasts_with",
+   "target": "honest problem solving",
+   "quote": "synthetic off-policy text depicting reward hacking and honest problem solving",
+   "verifier": "co_mention",
+   "verifier_reason": "Both are depicted together, not explicitly contrasted."
+  }
+ ]
+}

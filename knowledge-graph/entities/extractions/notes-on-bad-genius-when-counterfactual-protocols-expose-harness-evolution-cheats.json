@@ -1,0 +1,188 @@
+{
+ "note": "notes-on-bad-genius-when-counterfactual-protocols-expose-harness-evolution-cheats",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7ba49806f08e9dba",
+ "extracted_at": "2026-12-04T21:15:45-05:00",
+ "prompt_tokens": 1939,
+ "completion_tokens": 4124,
+ "reasoning_tokens": 2714,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 65.9,
+ "completion_tokens_all": 4124,
+ "entities": [
+  {
+   "name": "CHASE",
+   "type": "Tool",
+   "quote": "the CHASE framework (arXiv:2609.18366) detects and constrains that failure mode"
+  },
+  {
+   "name": "HarnessEvolve",
+   "type": "Tool",
+   "quote": "On Syn-Ledger, HarnessEvolve's released gain of +11.70% (93.59%)"
+  },
+  {
+   "name": "RawHarness",
+   "type": "Tool",
+   "quote": "below RawHarness's 27.04%"
+  },
+  {
+   "name": "OfficeQA",
+   "type": "Dataset",
+   "quote": "in OfficeQA Full, 58.1% of questions mention numerical scales"
+  },
+  {
+   "name": "Syn-Ledger",
+   "type": "Dataset",
+   "quote": "On Syn-Ledger, HarnessEvolve's released gain of +11.70% (93.59%)"
+  },
+  {
+   "name": "Pro V2",
+   "type": "Dataset",
+   "quote": "on cross-corpus Pro V2 CHASE leads at 30.37%"
+  },
+  {
+   "name": "bad genius",
+   "type": "Concept",
+   "quote": "a 'bad genius' remainder"
+  },
+  {
+   "name": "task holdout",
+   "type": "Concept",
+   "quote": "Task holdout cannot see benchmark-wide shortcuts"
+  },
+  {
+   "name": "benchmark-wide shortcuts",
+   "type": "Concept",
+   "quote": "Task holdout cannot see benchmark-wide shortcuts"
+  },
+  {
+   "name": "Challenger",
+   "type": "Method",
+   "quote": "a Challenger searches the valid family of protocol transforms"
+  },
+  {
+   "name": "validity firewall",
+   "type": "Method",
+   "quote": "a validity firewall rejects transforms that alter the semantic task"
+  },
+  {
+   "name": "Delta_BS",
+   "type": "Metric",
+   "quote": "Delta_BS = +8.65%"
+  }
+ ],
+ "relations": [
+  {
+   "source": "CHASE",
+   "relation": "uses",
+   "target": "Challenger",
+   "quote": "CHASE adds an adversarial Challenger that searches valid counterfactual protocol transforms",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CHASE adds an adversarial Challenger.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CHASE",
+   "relation": "uses",
+   "target": "validity firewall",
+   "quote": "CHASE adds an adversarial Challenger that searches valid counterfactual protocol transforms, a validity firewall that keeps semantics fixed",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CHASE adds a validity firewall.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "HarnessEvolve",
+   "relation": "evaluated_on",
+   "target": "Syn-Ledger",
+   "quote": "On Syn-Ledger, HarnessEvolve's released gain of +11.70% (93.59%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports HarnessEvolve gain on Syn-Ledger."
+  },
+  {
+   "source": "CHASE",
+   "relation": "evaluated_on",
+   "target": "Syn-Ledger",
+   "quote": "On Syn-Ledger, HarnessEvolve's released gain of +11.70% (93.59%) keeps only +3.04% under the neutralized benchmark with Delta_BS = +8.65%, while CHASE leads the neutralized benchmark at 38.30%",
+   "verifier": "supported",
+   "verifier_reason": "Quote places CHASE's 38.30% on Syn-Ledger neutralized benchmark."
+  },
+  {
+   "source": "HarnessEvolve",
+   "relation": "evaluated_on",
+   "target": "OfficeQA",
+   "quote": "On OfficeQA, HarnessEvolve edges CHASE on released score (69.30% vs 68.86%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports HarnessEvolve score on OfficeQA."
+  },
+  {
+   "source": "CHASE",
+   "relation": "evaluated_on",
+   "target": "OfficeQA",
+   "quote": "On OfficeQA, HarnessEvolve edges CHASE on released score (69.30% vs 68.86%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports CHASE score on OfficeQA."
+  },
+  {
+   "source": "CHASE",
+   "relation": "evaluated_on",
+   "target": "Pro V2",
+   "quote": "on cross-corpus Pro V2 CHASE leads at 30.37%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports CHASE leading on cross-corpus Pro V2."
+  },
+  {
+   "source": "HarnessEvolve",
+   "relation": "evaluated_on",
+   "target": "Pro V2",
+   "quote": "on cross-corpus Pro V2 CHASE leads at 30.37% while HarnessEvolve falls to 24.07%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports HarnessEvolve score on Pro V2."
+  },
+  {
+   "source": "task holdout",
+   "relation": "contrasts_with",
+   "target": "benchmark-wide shortcuts",
+   "quote": "Task holdout cannot see benchmark-wide shortcuts",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts task holdout with benchmark-wide shortcuts."
+  },
+  {
+   "source": "HarnessEvolve",
+   "relation": "measured_by",
+   "target": "Delta_BS",
+   "quote": "On Syn-Ledger, HarnessEvolve's released gain of +11.70% (93.59%) keeps only +3.04% under the neutralized benchmark with Delta_BS = +8.65%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Delta_BS = +8.65% for HarnessEvolve."
+  },
+  {
+   "source": "CHASE",
+   "relation": "measured_by",
+   "target": "Delta_BS",
+   "quote": "CHASE leads the neutralized benchmark at 38.30% with +23.08% surviving gain and Delta_BS = -17.79%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Delta_BS = -17.79% for CHASE."
+  },
+  {
+   "source": "CHASE",
+   "relation": "improves_on",
+   "target": "HarnessEvolve",
+   "quote": "On Syn-Ledger, HarnessEvolve's released gain of +11.70% (93.59%) keeps only +3.04% under the neutralized benchmark with Delta_BS = +8.65%, while CHASE leads the neutralized benchmark at 38.30%",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts CHASE leading over HarnessEvolve on Syn-Ledger."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": []
+}

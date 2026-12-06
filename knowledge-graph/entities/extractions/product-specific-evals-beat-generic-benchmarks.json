@@ -1,0 +1,144 @@
+{
+ "note": "product-specific-evals-beat-generic-benchmarks",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1da25ecc377b140a",
+ "extracted_at": "2026-12-05T17:49:23-05:00",
+ "prompt_tokens": 1399,
+ "completion_tokens": 5387,
+ "reasoning_tokens": 4467,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 98.3,
+ "completion_tokens_all": 5387,
+ "entities": [
+  {
+   "name": "Hamel Husain",
+   "type": "Person",
+   "quote": "Hamel Husain argues that unsuccessful AI products almost always share a root cause: weak evaluation systems"
+  },
+  {
+   "name": "Kapoor et al.",
+   "type": "Paper",
+   "quote": "The Kapoor et al. paper makes the complementary point that current agent benchmarks narrowly focus on accuracy"
+  },
+  {
+   "name": "principled holdout design",
+   "type": "Method",
+   "quote": "Kapoor et al. argue for principled holdout design and standardized evaluation to avoid overfitting and improve reproducibility."
+  },
+  {
+   "name": "standardized evaluation",
+   "type": "Method",
+   "quote": "Kapoor et al. argue for principled holdout design and standardized evaluation to avoid overfitting and improve reproducibility."
+  },
+  {
+   "name": "systematic evaluation",
+   "type": "Method",
+   "quote": "Husain's Rechat Lucy case shows plateauing performance broken by systematic evaluation rather than more prompt engineering"
+  },
+  {
+   "name": "prompt engineering",
+   "type": "Method",
+   "quote": "Husain's Rechat Lucy case shows plateauing performance broken by systematic evaluation rather than more prompt engineering"
+  }
+ ],
+ "relations": [
+  {
+   "source": "systematic evaluation",
+   "relation": "contrasts_with",
+   "target": "prompt engineering",
+   "quote": "Husain's Rechat Lucy case shows plateauing performance broken by systematic evaluation rather than more prompt engineering",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets systematic evaluation against more prompt engineering as alternatives (\"rather than\")."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "three-level stack",
+    "type": "Concept",
+    "quote": "Husain describes a three-level stack—unit tests, model/human eval, and A/B testing—with rising cost and cadence"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "entity",
+   "item": {
+    "name": "unit tests",
+    "type": "Method",
+    "quote": "Husain describes a three-level stack—unit tests, model/human eval, and A/B testing—with rising cost and cadence"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "entity",
+   "item": {
+    "name": "A/B testing",
+    "type": "Method",
+    "quote": "Husain describes a three-level stack—unit tests, model/human eval, and A/B testing—with rising cost and cadence"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "three-level stack",
+    "relation": "proposed_by",
+    "target": "Hamel Husain",
+    "quote": "Husain describes a three-level stack—unit tests, model/human eval, and A/B testing—with rising cost and cadence"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "unit tests",
+    "relation": "part_of",
+    "target": "three-level stack",
+    "quote": "Husain describes a three-level stack—unit tests, model/human eval, and A/B testing—with rising cost and cadence"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "A/B testing",
+    "relation": "part_of",
+    "target": "three-level stack",
+    "quote": "Husain describes a three-level stack—unit tests, model/human eval, and A/B testing—with rising cost and cadence"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "principled holdout design",
+    "relation": "proposed_by",
+    "target": "Kapoor et al.",
+    "quote": "Kapoor et al. argue for principled holdout design and standardized evaluation to avoid overfitting and improve reproducibility."
+   },
+   "reason": "proposed_by target is Paper"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "standardized evaluation",
+    "relation": "proposed_by",
+    "target": "Kapoor et al.",
+    "quote": "Kapoor et al. argue for principled holdout design and standardized evaluation to avoid overfitting and improve reproducibility."
+   },
+   "reason": "proposed_by target is Paper"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,38 @@
+{
+ "note": "eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 980,
+ "completion_tokens": 438,
+ "reasoning_tokens": 310,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.3,
+ "completion_tokens_all": 438,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Model Routing as an Eval Problem",
+   "relation": "proposed_by",
+   "target": "Mercor Enterprise",
+   "verdict": "co_mention",
+   "reason": "Title mentions both names but does not assert Mercor Enterprise proposed the problem."
+  },
+  {
+   "id": 1,
+   "source": "evaluation suite",
+   "relation": "contrasts_with",
+   "target": "leaderboard score",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets evaluation suite against any single model's leaderboard score."
+  },
+  {
+   "id": 2,
+   "source": "static selection",
+   "relation": "contrasts_with",
+   "target": "query classification",
+   "verdict": "supported",
+   "reason": "Quote contrasts static selection with query classification as alternatives."
+  }
+ ]
+}

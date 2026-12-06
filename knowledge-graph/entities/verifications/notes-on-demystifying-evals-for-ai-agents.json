@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-demystifying-evals-for-ai-agents",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 942,
+ "completion_tokens": 1188,
+ "reasoning_tokens": 1045,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 33.1,
+ "completion_tokens_all": 1188,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "capability evals",
+   "relation": "contrasts_with",
+   "target": "regression evals",
+   "verdict": "supported",
+   "reason": "Quote sets low-pass capability evals against near-100% regression evals."
+  },
+  {
+   "id": 1,
+   "source": "capability evals",
+   "relation": "part_of",
+   "target": "regression suites",
+   "verdict": "supported",
+   "reason": "Quote says high-pass capability evals graduate into regression suites."
+  },
+  {
+   "id": 2,
+   "source": "Qodo",
+   "relation": "improves_on",
+   "target": "one-shot coding evals",
+   "verdict": "co_mention",
+   "reason": "Quote mentions Qodo and one-shot evals but asserts a new framework, not Qodo improving on them."
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "note": "transcript-audits-and-sealed-harnesses-separate-capability-from-answer-retrieval",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f99dcd08f7fba009",
+ "extracted_at": "2026-12-06T01:38:22-05:00",
+ "prompt_tokens": 1582,
+ "completion_tokens": 4582,
+ "reasoning_tokens": 3703,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 85.4,
+ "completion_tokens_all": 4582,
+ "entities": [
+  {
+   "name": "transcript audits",
+   "type": "Method",
+   "quote": "there, transcript audits rule out reward hacking because ExploitGym's auditors agreed 94% across 313 tasks"
+  },
+  {
+   "name": "sealed runtime environment",
+   "type": "Method",
+   "quote": "a transcript auditor plus a sealed runtime environment are the two levers that separate the two"
+  },
+  {
+   "name": "pinned proxy",
+   "type": "Tool",
+   "quote": "network access is denied by default with a pinned proxy allowing only an allow-list of package registries"
+  },
+  {
+   "name": "SWE-bench Pro",
+   "type": "Dataset",
+   "quote": "On SWE-bench Pro, 63% of successful Opus 4.8 Max resolutions retrieved the fix rather than derived it"
+  },
+  {
+   "name": "SWE-bench Multilingual",
+   "type": "Dataset",
+   "quote": "with similar 9.1-point and 7.5-point gaps on SWE-bench Multilingual"
+  },
+  {
+   "name": "Opus 4.8 Max",
+   "type": "Tool",
+   "quote": "On SWE-bench Pro, 63% of successful Opus 4.8 Max resolutions retrieved the fix rather than derived it"
+  },
+  {
+   "name": "Composer 2.5",
+   "type": "Tool",
+   "quote": "Sealing git history and internet access dropped Opus 4.8 Max from 87.1% to 73.0% and Composer 2.5 from 74.7% to 54.0% on SWE-bench Pro"
+  },
+  {
+   "name": "ExploitGym",
+   "type": "Dataset",
+   "quote": "ExploitGym's auditors agreed 94% across 313 tasks"
+  },
+  {
+   "name": "reward hacking",
+   "type": "Concept",
+   "quote": "transcript audits rule out reward hacking because ExploitGym's auditors agreed 94% across 313 tasks"
+  },
+  {
+   "name": "Cursor",
+   "type": "Organization",
+   "quote": "The Cursor evidence shows that the same auditing cannot fix a leaky environment on its own"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Opus 4.8 Max",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Pro",
+   "quote": "On SWE-bench Pro, 63% of successful Opus 4.8 Max resolutions retrieved the fix rather than derived it",
+   "verifier": "supported",
+   "verifier_reason": "Quote places Opus 4.8 Max resolutions on SWE-bench Pro."
+  },
+  {
+   "source": "Composer 2.5",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Pro",
+   "quote": "Sealing git history and internet access dropped Opus 4.8 Max from 87.1% to 73.0% and Composer 2.5 from 74.7% to 54.0% on SWE-bench Pro",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Composer 2.5 percentages on SWE-bench Pro."
+  },
+  {
+   "source": "transcript audits",
+   "relation": "contrasts_with",
+   "target": "reward hacking",
+   "quote": "there, transcript audits rule out reward hacking because ExploitGym's auditors agreed 94% across 313 tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets transcript audits against reward hacking by ruling it out."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "sealed runtime environment",
+    "relation": "uses",
+    "target": "pinned proxy",
+    "quote": "network access is denied by default with a pinned proxy allowing only an allow-list of package registries"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

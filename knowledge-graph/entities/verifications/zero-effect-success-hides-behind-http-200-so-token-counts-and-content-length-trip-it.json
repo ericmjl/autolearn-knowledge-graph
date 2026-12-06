@@ -1,0 +1,30 @@
+{
+ "note": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 939,
+ "completion_tokens": 787,
+ "reasoning_tokens": 696,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.3,
+ "completion_tokens_all": 787,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Zero-effect success",
+   "relation": "measured_by",
+   "target": "output token count",
+   "verdict": "supported",
+   "reason": "Quote logs output token count as metric and flags zero-effect success from token spend."
+  },
+  {
+   "id": 1,
+   "source": "token check",
+   "relation": "contrasts_with",
+   "target": "artifact check",
+   "verdict": "supported",
+   "reason": "Quote sets token check and artifact check against each other with distinct questions."
+  }
+ ]
+}

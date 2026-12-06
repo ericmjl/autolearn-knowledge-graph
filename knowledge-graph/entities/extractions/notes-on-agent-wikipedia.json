@@ -1,0 +1,52 @@
+{
+ "note": "notes-on-agent-wikipedia",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e5f2a1c96327b8fd",
+ "extracted_at": "2026-12-04T20:27:35-05:00",
+ "prompt_tokens": 1365,
+ "completion_tokens": 1233,
+ "reasoning_tokens": 950,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.5,
+ "completion_tokens_all": 1233,
+ "entities": [
+  {
+   "name": "Agent-based model",
+   "type": "Concept",
+   "quote": "'Agent-based model, a computational model for simulating the actions and interactions of individuals' among the computing senses"
+  },
+  {
+   "name": "Agentic AI",
+   "type": "Concept",
+   "quote": "The page defines agentic AI as 'autonomous artificial intelligence that can make decisions and act on those decisions on its own.'"
+  },
+  {
+   "name": "Intelligent agent",
+   "type": "Concept",
+   "quote": "The page defines the intelligent agent as 'an autonomous, goal-directed entity which observes and acts upon an environment.'"
+  },
+  {
+   "name": "Software agent",
+   "type": "Concept",
+   "quote": "The page defines software agent as 'a piece of software that acts for a user or other program.'"
+  },
+  {
+   "name": "User agent",
+   "type": "Concept",
+   "quote": "The page defines user agent as 'software that is acting on behalf of a user.'"
+  }
+ ],
+ "relations": [],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 5,
+  "relations": 0
+ },
+ "rejected_by_verifier": []
+}

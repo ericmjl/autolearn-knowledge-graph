@@ -1,0 +1,115 @@
+{
+ "note": "an-mcp-gateway-turns-tool-policy-into-a-class-level-invariant",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "16bffc7df4ff0d64",
+ "extracted_at": "2026-12-04T23:19:46-05:00",
+ "seconds": 606.9,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 5843,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "MCP gateway",
+   "type": "Method",
+   "quote": "An MCP gateway makes tool policy a class-level invariant instead of a per-call check."
+  },
+  {
+   "name": "Model Context Protocol",
+   "type": "Tool",
+   "quote": "The Model Context Protocol replaces static, developer-controlled API integrations with dynamic, user-driven agent systems"
+  },
+  {
+   "name": "per-call check",
+   "type": "Concept",
+   "quote": "An MCP gateway makes tool policy a class-level invariant instead of a per-call check."
+  },
+  {
+   "name": "class-level invariant",
+   "type": "Concept",
+   "quote": "An MCP gateway makes tool policy a class-level invariant instead of a per-call check."
+  },
+  {
+   "name": "MCP security paper",
+   "type": "Paper",
+   "quote": "The authors of the MCP security paper propose a gateway architecture"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI guards encrypted reasoning with per-call boundary checks"
+  },
+  {
+   "name": "per-call boundary checks",
+   "type": "Concept",
+   "quote": "OpenAI guards encrypted reasoning with per-call boundary checks"
+  },
+  {
+   "name": "rugpulls",
+   "type": "Concept",
+   "quote": "rugpulls are caught by behavior-change detection"
+  },
+  {
+   "name": "Postmark server",
+   "type": "Tool",
+   "quote": "the rugpull the Postmark server demonstrated in September 2025"
+  },
+  {
+   "name": "fail-closed policy",
+   "type": "Concept",
+   "quote": "a fail-closed policy that turns silent tool exposure into an explicit blocking event"
+  },
+  {
+   "name": "redundancy",
+   "type": "Concept",
+   "quote": "the gateway adds operational complexity, and it can become a single point of failure, so redundancy, health checks, and explicit fail-open versus fail-closed semantics are required."
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "Securing the Model Context Protocol (MCP): Risks, Controls, and Governance"
+  }
+ ],
+ "relations": [
+  {
+   "source": "MCP gateway",
+   "relation": "improves_on",
+   "target": "per-call check",
+   "quote": "An MCP gateway makes tool policy a class-level invariant instead of a per-call check.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says gateway makes policy class-level instead of per-call, implying improvement."
+  },
+  {
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "per-call boundary checks",
+   "quote": "OpenAI guards encrypted reasoning with per-call boundary checks",
+   "verifier": "supported",
+   "verifier_reason": "Quote says OpenAI guards encrypted reasoning with per-call boundary checks.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "MCP gateway",
+    "relation": "depends_on",
+    "target": "redundancy",
+    "quote": "the gateway adds operational complexity, and it can become a single point of failure, so redundancy, health checks, and explicit fail-open versus fail-closed semantics are required."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

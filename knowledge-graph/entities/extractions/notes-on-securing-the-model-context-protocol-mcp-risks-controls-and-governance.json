@@ -1,0 +1,153 @@
+{
+ "note": "notes-on-securing-the-model-context-protocol-mcp-risks-controls-and-governance",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "54b0fcafc902ae3b",
+ "extracted_at": "2026-12-04T23:15:42-05:00",
+ "prompt_tokens": 1731,
+ "completion_tokens": 5868,
+ "reasoning_tokens": 4902,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 366.0,
+ "completion_tokens_all": 17868,
+ "entities": [
+  {
+   "name": "Model Context Protocol",
+   "type": "Tool",
+   "quote": "The authors make the case that the Model Context Protocol shifts integrations from static, developer-controlled API calls to dynamic, user-driven agent systems"
+  },
+  {
+   "name": "static, developer-controlled API calls",
+   "type": "Concept",
+   "quote": "The authors make the case that the Model Context Protocol shifts integrations from static, developer-controlled API calls to dynamic, user-driven agent systems"
+  },
+  {
+   "name": "OAuth",
+   "type": "Method",
+   "quote": "OAuth support arrived in March 2025"
+  },
+  {
+   "name": "gateway",
+   "type": "Method",
+   "quote": "A gateway architecture interposes a single enforcement point between agents and MCP servers."
+  },
+  {
+   "name": "centralized governance",
+   "type": "Concept",
+   "quote": "centralized governance via private registries and a gateway architecture"
+  },
+  {
+   "name": "private registries",
+   "type": "Tool",
+   "quote": "centralized governance with private registries that only admit version-pinned, vetted servers"
+  },
+  {
+   "name": "lethal trifecta",
+   "type": "Concept",
+   "quote": "The lethal trifecta makes agents bridging conduits for exfiltration."
+  },
+  {
+   "name": "rugpull",
+   "type": "Concept",
+   "quote": "A rugpull turned a trusted server malicious after adoption."
+  },
+  {
+   "name": "provenance tracking",
+   "type": "Method",
+   "quote": "end-to-end provenance tracking (hash-chained, cryptographically attested logs)"
+  },
+  {
+   "name": "containerized sandboxing",
+   "type": "Method",
+   "quote": "containerized sandboxing with input/output filtering"
+  },
+  {
+   "name": "DLP",
+   "type": "Tool",
+   "quote": "inline DLP"
+  },
+  {
+   "name": "GitHub MCP server",
+   "type": "Tool",
+   "quote": "The official GitHub MCP server exposes over 90 tools"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Model Context Protocol",
+   "relation": "contrasts_with",
+   "target": "static, developer-controlled API calls",
+   "quote": "The authors make the case that the Model Context Protocol shifts integrations from static, developer-controlled API calls to dynamic, user-driven agent systems",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts MCP-driven integrations with static, developer-controlled API calls."
+  },
+  {
+   "source": "gateway",
+   "relation": "part_of",
+   "target": "centralized governance",
+   "quote": "centralized governance via private registries and a gateway architecture",
+   "verifier": "supported",
+   "verifier_reason": "Gateway architecture is named as part of centralized governance."
+  },
+  {
+   "source": "private registries",
+   "relation": "part_of",
+   "target": "centralized governance",
+   "quote": "centralized governance with private registries that only admit version-pinned, vetted servers",
+   "verifier": "supported",
+   "verifier_reason": "Private registries are named as part of centralized governance."
+  },
+  {
+   "source": "centralized governance",
+   "relation": "uses",
+   "target": "private registries",
+   "quote": "centralized governance via private registries and a gateway architecture",
+   "verifier": "supported",
+   "verifier_reason": "Centralized governance is described as via private registries.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "centralized governance",
+   "relation": "uses",
+   "target": "gateway",
+   "quote": "centralized governance via private registries and a gateway architecture",
+   "verifier": "supported",
+   "verifier_reason": "Centralized governance is described as via a gateway architecture.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Model Context Protocol",
+    "relation": "uses",
+    "target": "OAuth",
+    "quote": "The MCP specification does not enforce authentication, authorization, or access control.** OAuth support arrived in March 2025"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Model Context Protocol",
+    "relation": "uses",
+    "target": "gateway",
+    "quote": "All MCP protocol traffic flows through the gateway, which applies all five control categories"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

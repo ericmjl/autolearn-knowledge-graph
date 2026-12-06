@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-the-eval-automation-trap-when-your-pipeline-drifts-away-from-what-users-actually-want",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1119,
+ "completion_tokens": 629,
+ "reasoning_tokens": 342,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.3,
+ "completion_tokens_all": 629,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Goodhart's law",
+   "relation": "part_of",
+   "target": "eval automation trap",
+   "verdict": "co_mention",
+   "reason": "Goodhart's law is mentioned as compounding with criteria drift, not as a component of the trap."
+  },
+  {
+   "id": 1,
+   "source": "Criteria drift",
+   "relation": "part_of",
+   "target": "eval automation trap",
+   "verdict": "co_mention",
+   "reason": "Criteria drift is mentioned as compounding with Goodhart's law, not as a part of the trap."
+  },
+  {
+   "id": 2,
+   "source": "repetition stability",
+   "relation": "part_of",
+   "target": "Meta-evaluation",
+   "verdict": "supported",
+   "reason": "Repetition stability is listed as one of Meta-evaluation's recalibration signals."
+  },
+  {
+   "id": 3,
+   "source": "golden-set correlation",
+   "relation": "part_of",
+   "target": "Meta-evaluation",
+   "verdict": "supported",
+   "reason": "Golden-set correlation is listed as one of Meta-evaluation's recalibration signals."
+  },
+  {
+   "id": 4,
+   "source": "confidence-outcome calibration",
+   "relation": "part_of",
+   "target": "Meta-evaluation",
+   "verdict": "supported",
+   "reason": "Confidence-outcome calibration is listed as one of Meta-evaluation's recalibration signals."
+  },
+  {
+   "id": 5,
+   "source": "regression-based bias correction",
+   "relation": "improves_on",
+   "target": "best-of-14 ensembles",
+   "verdict": "supported",
+   "reason": "Quote says regression-based bias correction halves residual judge error versus best-of-14 ensembles."
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "note": "notes-on-agent-observability-splunk",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "488334c2368174ee",
+ "extracted_at": "2026-12-04T20:19:00-05:00",
+ "seconds": 521.6,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 6157,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Agent Observability",
+   "type": "Concept",
+   "quote": "Notes on: Agent Observability | Splunk"
+  },
+  {
+   "name": "Splunk",
+   "type": "Tool",
+   "quote": "Notes on: Agent Observability | Splunk"
+  },
+  {
+   "name": "llm-evaluation-step-by-step-guide",
+   "type": "Paper",
+   "quote": "Link: <https://galileo.ai/blog/llm-evaluation-step-by-step-guide>"
+  },
+  {
+   "name": "Eval-G1",
+   "type": "Tool",
+   "quote": "Eval-G1, a purpose-built small language model, scores and protects traffic"
+  },
+  {
+   "name": "evaluation",
+   "type": "Concept",
+   "quote": "agents need more than one check: evaluation, observability, tokenomics, and guardrails"
+  },
+  {
+   "name": "observability",
+   "type": "Concept",
+   "quote": "agents need more than one check: evaluation, observability, tokenomics, and guardrails"
+  },
+  {
+   "name": "tokenomics",
+   "type": "Concept",
+   "quote": "agents need more than one check: evaluation, observability, tokenomics, and guardrails"
+  },
+  {
+   "name": "guardrails",
+   "type": "Concept",
+   "quote": "evaluations are converted into runtime guardrails that block or steer risky actions"
+  },
+  {
+   "name": "frontier judge",
+   "type": "Concept",
+   "quote": "scores and protects traffic at a fraction of the cost of a frontier judge"
+  },
+  {
+   "name": "Splunk Agent Observability",
+   "type": "Tool",
+   "quote": "Splunk Agent Observability brings together evaluation, observability, tokenomics, and guardrails so teams can prove agents are right, know what they cost, and block the actions they shouldn't take."
+  },
+  {
+   "name": "full-fidelity tracing",
+   "type": "Method",
+   "quote": "Full-fidelity tracing pinpoints cause, not symptom."
+  },
+  {
+   "name": "general-purpose monitoring",
+   "type": "Concept",
+   "quote": "General-purpose monitoring does not see an agent's reasoning, tool calls, output quality, and more."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Eval-G1",
+   "relation": "improves_on",
+   "target": "frontier judge",
+   "quote": "Eval-G1, a purpose-built small language model, scores and protects traffic at a fraction of the cost of a frontier judge",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Eval-G1's cost/performance favorably against a frontier judge."
+  },
+  {
+   "source": "Splunk Agent Observability",
+   "relation": "uses",
+   "target": "tokenomics",
+   "quote": "Splunk Agent Observability brings together evaluation, observability, tokenomics, and guardrails so teams can prove agents are right, know what they cost, and block the actions they shouldn't take.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Splunk Agent Observability brings together tokenomics with other components.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Splunk Agent Observability",
+   "relation": "uses",
+   "target": "guardrails",
+   "quote": "Splunk Agent Observability brings together evaluation, observability, tokenomics, and guardrails so teams can prove agents are right, know what they cost, and block the actions they shouldn't take.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Splunk Agent Observability brings together guardrails with other components.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Splunk Agent Observability",
+   "relation": "uses",
+   "target": "observability",
+   "quote": "Splunk Agent Observability brings together evaluation, observability, tokenomics, and guardrails so teams can prove agents are right, know what they cost, and block the actions they shouldn't take.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Splunk Agent Observability brings together observability with other components.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 18,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

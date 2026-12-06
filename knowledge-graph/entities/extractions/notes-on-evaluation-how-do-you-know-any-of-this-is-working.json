@@ -1,0 +1,124 @@
+{
+ "note": "notes-on-evaluation-how-do-you-know-any-of-this-is-working",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "817342fb185b4e35",
+ "extracted_at": "2026-12-05T01:26:00-05:00",
+ "prompt_tokens": 1838,
+ "completion_tokens": 9413,
+ "reasoning_tokens": 8542,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 190.6,
+ "completion_tokens_all": 9413,
+ "entities": [
+  {
+   "name": "eval",
+   "type": "Concept",
+   "quote": "Match the eval to the blast radius."
+  },
+  {
+   "name": "blast radius",
+   "type": "Concept",
+   "quote": "Match the eval to the blast radius."
+  },
+  {
+   "name": "online instrumentation",
+   "type": "Method",
+   "quote": "Online instrumentation catches regressions the golden set misses."
+  },
+  {
+   "name": "golden set",
+   "type": "Concept",
+   "quote": "Online instrumentation catches regressions the golden set misses."
+  },
+  {
+   "name": "real failures",
+   "type": "Concept",
+   "quote": "the golden set is a maintained asset, refreshed on a schedule with real failures from production"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Method",
+   "quote": "Answers scored by an LLM judge from one family and re-graded by a juror from another agreed at Krippendorff's alpha = 0.764"
+  },
+  {
+   "name": "Krippendorff's alpha",
+   "type": "Metric",
+   "quote": "Answers scored by an LLM judge from one family and re-graded by a juror from another agreed at Krippendorff's alpha = 0.764"
+  },
+  {
+   "name": "human labels",
+   "type": "Concept",
+   "quote": "with calibration against human labels and re-calibration after judge-model upgrades"
+  },
+  {
+   "name": "srb-legal-rag",
+   "type": "Dataset",
+   "quote": "In the srb-legal-rag example, graph vs advanced RAG disagreed on only six questions (4 to 2, McNemar p = 0.69)"
+  },
+  {
+   "name": "paired significance testing",
+   "type": "Method",
+   "quote": "Paired significance testing separates real deltas from noise."
+  },
+  {
+   "name": "Goodhart's law",
+   "type": "Concept",
+   "quote": "High benchmark numbers can coexist with mediocre real-world reliability, per Goodhart's law."
+  }
+ ],
+ "relations": [
+  {
+   "source": "online instrumentation",
+   "relation": "improves_on",
+   "target": "golden set",
+   "quote": "Online instrumentation catches regressions the golden set misses.",
+   "verifier": "supported",
+   "verifier_reason": "Online instrumentation catches regressions the golden set misses."
+  },
+  {
+   "source": "golden set",
+   "relation": "depends_on",
+   "target": "real failures",
+   "quote": "the golden set is a maintained asset, refreshed on a schedule with real failures from production",
+   "verifier": "supported",
+   "verifier_reason": "Golden set is refreshed with real failures from production."
+  },
+  {
+   "source": "LLM judge",
+   "relation": "depends_on",
+   "target": "human labels",
+   "quote": "It treats the LLM judge and the golden set as maintained assets rather than one-off fixtures, with calibration against human labels and re-calibration after judge-model upgrades",
+   "verifier": "supported",
+   "verifier_reason": "LLM judge is calibrated against human labels."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "eval",
+   "relation": "uses",
+   "target": "blast radius",
+   "quote": "Match the eval to the blast radius.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says match eval to blast radius, not that eval uses it."
+  },
+  {
+   "source": "LLM judge",
+   "relation": "measured_by",
+   "target": "Krippendorff's alpha",
+   "quote": "Answers scored by an LLM judge from one family and re-graded by a juror from another agreed at Krippendorff's alpha = 0.764",
+   "verifier": "co_mention",
+   "verifier_reason": "Alpha measures agreement between judge and juror, not the judge itself."
+  }
+ ]
+}

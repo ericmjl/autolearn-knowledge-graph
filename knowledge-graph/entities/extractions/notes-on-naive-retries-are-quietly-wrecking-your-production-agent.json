@@ -1,0 +1,256 @@
+{
+ "note": "notes-on-naive-retries-are-quietly-wrecking-your-production-agent",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "9835d7058899b892",
+ "extracted_at": "2026-12-05T02:20:04-05:00",
+ "seconds": 759.7,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 13368,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Naive retries",
+   "type": "Concept",
+   "quote": "Naive Retries Are Quietly Wrecking Your Production Agent"
+  },
+  {
+   "name": "usqrd.com",
+   "type": "Organization",
+   "quote": "Link: <https://usqrd.com/insights/naive-retry-logic-production-agents-duplicate-side-effects>"
+  },
+  {
+   "name": "Daniel Usvyat",
+   "type": "Person",
+   "quote": "Daniel Usvyat argues that naive retry logic, a try/except with a loop and a sleep copied from flaky-HTTP answers, fails exactly where agents mutate state."
+  },
+  {
+   "name": "naive retry logic",
+   "type": "Concept",
+   "quote": "Daniel Usvyat argues that naive retry logic, a try/except with a loop and a sleep copied from flaky-HTTP answers, fails exactly where agents mutate state."
+  },
+  {
+   "name": "tool-level classification",
+   "type": "Method",
+   "quote": "The article lays out a tool-level classification (idempotent versus non-idempotent), an error-class check that backs off on 429 and 503 but refuses to retry 400, 422, schema rejections, or auth failures"
+  },
+  {
+   "name": "error-class check",
+   "type": "Method",
+   "quote": "The article lays out a tool-level classification (idempotent versus non-idempotent), an error-class check that backs off on 429 and 503 but refuses to retry 400, 422, schema rejections, or auth failures"
+  },
+  {
+   "name": "day-one guardrails",
+   "type": "Concept",
+   "quote": "three day-one guardrails: idempotency keys per logical operation"
+  },
+  {
+   "name": "idempotency keys",
+   "type": "Concept",
+   "quote": "three day-one guardrails: idempotency keys per logical operation"
+  },
+  {
+   "name": "retry budget",
+   "type": "Concept",
+   "quote": "deciding the retry budget itself, which it tunes from production traces"
+  },
+  {
+   "name": "dead-letter queue",
+   "type": "Tool",
+   "quote": "retry budgets instead of loops, and a dead-letter queue for failures that survive the budget"
+  },
+  {
+   "name": "production traces",
+   "type": "Dataset",
+   "quote": "deciding the retry budget itself, which it tunes from production traces"
+  },
+  {
+   "name": "blind retry",
+   "type": "Concept",
+   "quote": "A blind retry on a non-idempotent tool call duplicates the side effect."
+  },
+  {
+   "name": "non-idempotent operations",
+   "type": "Concept",
+   "quote": "Non-idempotent operations mutate state cumulatively and need an idempotency key, or they are genuinely unsafe to retry"
+  },
+  {
+   "name": "timeout",
+   "type": "Concept",
+   "quote": "A timeout tells you the response did not arrive, not that the work did not happen."
+  },
+  {
+   "name": "tool classification",
+   "type": "Concept",
+   "quote": "Tool classification comes before any retry logic."
+  },
+  {
+   "name": "backoff",
+   "type": "Method",
+   "quote": "Backoff is the right tool for transient contention and the wrong tool for systemic failures."
+  },
+  {
+   "name": "transient contention",
+   "type": "Concept",
+   "quote": "Backoff is the right tool for transient contention and the wrong tool for systemic failures."
+  },
+  {
+   "name": "systemic failures",
+   "type": "Concept",
+   "quote": "Backoff is the right tool for transient contention and the wrong tool for systemic failures."
+  },
+  {
+   "name": "retry",
+   "type": "Method",
+   "quote": "Retry for transient errors on safe-to-repeat operations"
+  },
+  {
+   "name": "escalate",
+   "type": "Method",
+   "quote": "escalate for irreversible actions or repeated failures past a threshold"
+  },
+  {
+   "name": "fail loud",
+   "type": "Method",
+   "quote": "fail loud when none of the above will help, and emit the error rather than swallow it."
+  },
+  {
+   "name": "downstream service",
+   "type": "Tool",
+   "quote": "Keys are client-generated tokens the downstream service uses to dedupe"
+  },
+  {
+   "name": "retry loops",
+   "type": "Concept",
+   "quote": "Retry budgets replace retry loops."
+  },
+  {
+   "name": "eval set",
+   "type": "Dataset",
+   "quote": "The DLQ is also the best source of real edge cases for the eval set."
+  }
+ ],
+ "relations": [
+  {
+   "source": "idempotency keys",
+   "relation": "part_of",
+   "target": "day-one guardrails",
+   "quote": "three day-one guardrails: idempotency keys per logical operation",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists idempotency keys as one of three day-one guardrails."
+  },
+  {
+   "source": "retry budget",
+   "relation": "depends_on",
+   "target": "production traces",
+   "quote": "deciding the retry budget itself, which it tunes from production traces",
+   "verifier": "supported",
+   "verifier_reason": "Retry budget is tuned from production traces, relying on them."
+  },
+  {
+   "source": "timeout",
+   "relation": "contrasts_with",
+   "target": "naive retry logic",
+   "quote": "A timeout tells you the response did not arrive, not that the work did not happen. Timeouts are ambiguous by nature. Naive retry logic collapses that ambiguity into 'it failed, try again', which is exactly the interpretation that causes duplicate side effects.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts timeout ambiguity with naive retry logic collapsing it."
+  },
+  {
+   "source": "retry",
+   "relation": "contrasts_with",
+   "target": "escalate",
+   "quote": "Retry for transient errors on safe-to-repeat operations; reprompt for bad model output on healthy infrastructure, with its own bounded budget separate from retries; escalate for irreversible actions or repeated failures past a threshold; fail loud when none of the above will help, and emit the error rather than swallow it.",
+   "verifier": "supported",
+   "verifier_reason": "Retry and escalate are listed as distinct alternatives for different cases."
+  },
+  {
+   "source": "escalate",
+   "relation": "contrasts_with",
+   "target": "fail loud",
+   "quote": "escalate for irreversible actions or repeated failures past a threshold; fail loud when none of the above will help, and emit the error rather than swallow it.",
+   "verifier": "supported",
+   "verifier_reason": "Escalate and fail loud are presented as separate alternatives."
+  },
+  {
+   "source": "downstream service",
+   "relation": "uses",
+   "target": "idempotency keys",
+   "quote": "Idempotency keys are generated once per logical operation, not per attempt. Keys are client-generated tokens the downstream service uses to dedupe",
+   "verifier": "supported",
+   "verifier_reason": "Quote states downstream service uses idempotency keys to dedupe.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "retry budget",
+   "relation": "contrasts_with",
+   "target": "retry loops",
+   "quote": "Retry budgets replace retry loops.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says retry budgets replace retry loops."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "non-idempotent operations",
+    "relation": "depends_on",
+    "target": "idempotency key",
+    "quote": "Non-idempotent operations mutate state cumulatively and need an idempotency key, or they are genuinely unsafe to retry"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 30,
+  "relations": 13
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Daniel Usvyat",
+   "relation": "contrasts_with",
+   "target": "naive retry logic",
+   "quote": "Daniel Usvyat argues that naive retry logic, a try/except with a loop and a sleep copied from flaky-HTTP answers, fails exactly where agents mutate state.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions Daniel Usvyat and naive retry logic but only says he argues it fails."
+  },
+  {
+   "source": "dead-letter queue",
+   "relation": "depends_on",
+   "target": "retry budget",
+   "quote": "retry budgets instead of loops, and a dead-letter queue for failures that survive the budget",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions dead-letter queue for failures surviving the budget, not a dependency."
+  },
+  {
+   "source": "backoff",
+   "relation": "uses",
+   "target": "transient contention",
+   "quote": "Backoff is the right tool for transient contention and the wrong tool for systemic failures.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says backoff is right for transient contention, not that it uses it."
+  },
+  {
+   "source": "backoff",
+   "relation": "contrasts_with",
+   "target": "systemic failures",
+   "quote": "Backoff is the right tool for transient contention and the wrong tool for systemic failures.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote contrasts transient contention vs systemic failures, not backoff vs systemic failures."
+  },
+  {
+   "source": "tool classification",
+   "relation": "uses",
+   "target": "non-idempotent operations",
+   "quote": "Tool classification comes before any retry logic. Idempotent operations produce the same result no matter how many times you run them, and can be retried freely. Non-idempotent operations mutate state cumulatively",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions tool classification and non-idempotent operations without asserting use."
+  }
+ ]
+}

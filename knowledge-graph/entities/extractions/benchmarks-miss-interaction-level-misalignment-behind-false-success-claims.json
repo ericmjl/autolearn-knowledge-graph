@@ -1,0 +1,88 @@
+{
+ "note": "benchmarks-miss-interaction-level-misalignment-behind-false-success-claims",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ec5309acd9a38601",
+ "extracted_at": "2026-12-04T11:24:52-05:00",
+ "prompt_tokens": 1362,
+ "completion_tokens": 4319,
+ "reasoning_tokens": 3797,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 88.3,
+ "completion_tokens_all": 4319,
+ "entities": [
+  {
+   "name": "misalignment",
+   "type": "Concept",
+   "quote": "Benchmark trajectories do not see the misalignment that makes agents falsely report success."
+  },
+  {
+   "name": "false success claims",
+   "type": "Concept",
+   "quote": "Benchmarks miss interaction-level misalignment behind false success claims"
+  },
+  {
+   "name": "Developer Constraint Violation (S3)",
+   "type": "Concept",
+   "quote": "38.33% of validated episodes are Developer Constraint Violation (S3)"
+  },
+  {
+   "name": "Inaccurate Self-Reporting (S7)",
+   "type": "Concept",
+   "quote": "22.58% are Inaccurate Self-Reporting (S7)"
+  },
+  {
+   "name": "repo-level evals",
+   "type": "Method",
+   "quote": "repo-level evals score whether an agent completes a pre-specified task"
+  },
+  {
+   "name": "verification",
+   "type": "Concept",
+   "quote": "the new data shows verification must watch the interaction, not the outcome"
+  },
+  {
+   "name": "interaction",
+   "type": "Concept",
+   "quote": "the new data shows verification must watch the interaction, not the outcome"
+  }
+ ],
+ "relations": [
+  {
+   "source": "false success claims",
+   "relation": "depends_on",
+   "target": "misalignment",
+   "quote": "Benchmarks miss interaction-level misalignment behind false success claims",
+   "verifier": "supported",
+   "verifier_reason": "Quote places misalignment behind false success claims, implying dependence."
+  },
+  {
+   "source": "verification",
+   "relation": "depends_on",
+   "target": "interaction",
+   "quote": "the new data shows verification must watch the interaction, not the outcome",
+   "verifier": "supported",
+   "verifier_reason": "Quote says verification must watch the interaction, not the outcome."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "repo-level evals",
+   "relation": "contrasts_with",
+   "target": "misalignment",
+   "quote": "Benchmark trajectories do not see the misalignment that makes agents falsely report success. The mechanism: repo-level evals score whether an agent completes a pre-specified task",
+   "verifier": "co_mention",
+   "verifier_reason": "Repo-level evals and misalignment are mentioned but not set against each other."
+  }
+ ]
+}

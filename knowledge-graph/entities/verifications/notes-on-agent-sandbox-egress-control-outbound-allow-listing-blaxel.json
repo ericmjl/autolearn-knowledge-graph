@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-agent-sandbox-egress-control-outbound-allow-listing-blaxel",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1271,
+ "completion_tokens": 1436,
+ "reasoning_tokens": 1150,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 39.0,
+ "completion_tokens_all": 1436,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Indirect prompt injection",
+   "relation": "measured_by",
+   "target": "exfiltration success rates",
+   "verdict": "supported",
+   "reason": "Quote ties indirect prompt injection to measured end-to-end exfiltration success rates."
+  },
+  {
+   "id": 1,
+   "source": "domain-level allow-lists",
+   "relation": "part_of",
+   "target": "egress patterns",
+   "verdict": "supported",
+   "reason": "Quote lists domain-level allow-lists among three egress patterns."
+  },
+  {
+   "id": 2,
+   "source": "static egress IPs",
+   "relation": "part_of",
+   "target": "egress patterns",
+   "verdict": "supported",
+   "reason": "Quote lists static egress IPs among three egress patterns."
+  },
+  {
+   "id": 3,
+   "source": "managed-proxy routes",
+   "relation": "part_of",
+   "target": "egress patterns",
+   "verdict": "supported",
+   "reason": "Quote lists managed-proxy routes among three egress patterns."
+  },
+  {
+   "id": 4,
+   "source": "proxy routing",
+   "relation": "measured_by",
+   "target": "latency",
+   "verdict": "co_mention",
+   "reason": "Quote says proxy routing adds latency; benchmarks measured latency, not proxy routing."
+  },
+  {
+   "id": 5,
+   "source": "managed proxy",
+   "relation": "contrasts_with",
+   "target": "environment variables",
+   "verdict": "supported",
+   "reason": "Quote contrasts managed proxy with environment variables as poor fit."
+  },
+  {
+   "id": 6,
+   "source": "Agent Sandbox Egress Control & Outbound Allow-Listing",
+   "relation": "proposed_by",
+   "target": "Blaxel",
+   "verdict": "co_mention",
+   "reason": "Quote only shows Blaxel as author/source of the notes, not proposer."
+  }
+ ]
+}

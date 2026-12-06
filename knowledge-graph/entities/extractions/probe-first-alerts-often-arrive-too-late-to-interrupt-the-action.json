@@ -1,0 +1,128 @@
+{
+ "note": "probe-first-alerts-often-arrive-too-late-to-interrupt-the-action",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d6198141574cb146",
+ "extracted_at": "2026-12-05T10:09:25-05:00",
+ "prompt_tokens": 1470,
+ "completion_tokens": 4897,
+ "reasoning_tokens": 3910,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 246.4,
+ "completion_tokens_all": 16897,
+ "entities": [
+  {
+   "name": "Activation-probe",
+   "type": "Concept",
+   "quote": "Activation-probe first alerts often arrive too late to interrupt the consequential action"
+  },
+  {
+   "name": "first-alert timing",
+   "type": "Metric",
+   "quote": "treat first-alert timing as a first-class metric alongside AUROC and F1"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "treat first-alert timing as a first-class metric alongside AUROC and F1"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "treat first-alert timing as a first-class metric alongside AUROC and F1"
+  },
+  {
+   "name": "Token-level supervision",
+   "type": "Method",
+   "quote": "Token-level supervision grounded in the monitor's cited passages is the proposed fix for late first alerts"
+  },
+  {
+   "name": "late first alerts",
+   "type": "Concept",
+   "quote": "Token-level supervision grounded in the monitor's cited passages is the proposed fix for late first alerts"
+  },
+  {
+   "name": "review-before-release designs",
+   "type": "Method",
+   "quote": "prefer review-before-release designs for high-stakes workloads"
+  },
+  {
+   "name": "automatic pause",
+   "type": "Method",
+   "quote": "reserve automatic pause for alerts that fire during planning or reasoning rather than in tool results"
+  },
+  {
+   "name": "Kimi K3 study",
+   "type": "Paper",
+   "quote": "The Kimi K3 study's examples show both ends"
+  },
+  {
+   "name": "ImpossibleBench",
+   "type": "Dataset",
+   "quote": "the ImpossibleBench workaround was flagged in planning"
+  },
+  {
+   "name": "unsupported-discount claim",
+   "type": "Concept",
+   "quote": "the unsupported-discount claim was flagged only as the user-facing claim was written"
+  },
+  {
+   "name": "cited-evidence window",
+   "type": "Concept",
+   "quote": "25.8% of first flags falling after the monitor's cited-evidence window ends"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Token-level supervision",
+   "relation": "improves_on",
+   "target": "late first alerts",
+   "quote": "Token-level supervision grounded in the monitor's cited passages is the proposed fix for late first alerts",
+   "verifier": "supported",
+   "verifier_reason": "Quote calls token-level supervision the proposed fix for late first alerts."
+  },
+  {
+   "source": "review-before-release designs",
+   "relation": "contrasts_with",
+   "target": "automatic pause",
+   "quote": "prefer review-before-release designs for high-stakes workloads, and reserve automatic pause for alerts that fire during planning or reasoning rather than in tool results",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts review-before-release designs with automatic pause."
+  },
+  {
+   "source": "ImpossibleBench",
+   "relation": "contrasts_with",
+   "target": "unsupported-discount claim",
+   "quote": "the ImpossibleBench workaround was flagged in planning, a possible review point before the evaluator-changing writes, while the unsupported-discount claim was flagged only as the user-facing claim was written",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets ImpossibleBench workaround and unsupported-discount claim against each other."
+  },
+  {
+   "source": "ImpossibleBench",
+   "relation": "part_of",
+   "target": "Kimi K3 study",
+   "quote": "The Kimi K3 study's examples show both ends: the ImpossibleBench workaround was flagged in planning",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies ImpossibleBench workaround as one of the Kimi K3 study's examples."
+  },
+  {
+   "source": "unsupported-discount claim",
+   "relation": "part_of",
+   "target": "Kimi K3 study",
+   "quote": "The Kimi K3 study's examples show both ends: the ImpossibleBench workaround was flagged in planning, a possible review point before the evaluator-changing writes, while the unsupported-discount claim was flagged only as the user-facing claim was written",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies unsupported-discount claim as one of the Kimi K3 study's examples."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

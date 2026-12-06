@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-warm-sandbox-pool-openhands-docs",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 964,
+ "completion_tokens": 430,
+ "reasoning_tokens": 291,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.1,
+ "completion_tokens_all": 430,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "warm pools",
+   "relation": "contrasts_with",
+   "target": "custom images",
+   "verdict": "supported",
+   "reason": "Warm pools are positioned as the better fit where custom images are too heavy."
+  },
+  {
+   "id": 1,
+   "source": "warm pools",
+   "relation": "contrasts_with",
+   "target": "JIT startup",
+   "verdict": "supported",
+   "reason": "Warm pools are positioned as the fit where JIT startup feels too slow."
+  },
+  {
+   "id": 2,
+   "source": "custom images",
+   "relation": "contrasts_with",
+   "target": "OpenHands SaaS",
+   "verdict": "co_mention",
+   "reason": "Custom images are unsupported on OpenHands SaaS; the alternative is API-driven preparation."
+  }
+ ]
+}

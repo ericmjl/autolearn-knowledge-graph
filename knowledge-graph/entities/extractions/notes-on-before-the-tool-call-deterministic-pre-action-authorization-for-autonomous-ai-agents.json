@@ -1,0 +1,101 @@
+{
+ "note": "notes-on-before-the-tool-call-deterministic-pre-action-authorization-for-autonomous-ai-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "56bde69269eeb503",
+ "extracted_at": "2026-12-04T09:01:45-05:00",
+ "prompt_tokens": 1684,
+ "completion_tokens": 3511,
+ "reasoning_tokens": 2768,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 268.1,
+ "completion_tokens_all": 15511,
+ "entities": [
+  {
+   "name": "Before the Tool Call: Deterministic Pre-Action Authorization for Autonomous AI Agents",
+   "type": "Paper",
+   "quote": "Notes on: Before the Tool Call: Deterministic Pre-Action Authorization for Autonomous AI Agents"
+  },
+  {
+   "name": "OAP",
+   "type": "Tool",
+   "quote": "It presents the Open Agent Passport (OAP), an open specification and reference implementation that intercepts tool calls synchronously in a before_tool_call hook"
+  },
+  {
+   "name": "before_tool_call hook",
+   "type": "Method",
+   "quote": "The before_tool_call hook is awaited before the tool executes"
+  },
+  {
+   "name": "Vault adversarial testbed",
+   "type": "Dataset",
+   "quote": "In the Vault adversarial testbed (4,437 authorization decisions, 1,151 sessions, $5,000 bounty)"
+  },
+  {
+   "name": "median decision latency",
+   "type": "Metric",
+   "quote": "with a median decision latency of 53 ms"
+  },
+  {
+   "name": "social-engineering success rate",
+   "type": "Metric",
+   "quote": "a 0% social-engineering success rate under a restrictive policy versus 74.6% under a permissive one"
+  },
+  {
+   "name": "OAP v1.1 draft",
+   "type": "Tool",
+   "quote": "the OAP v1.1 draft adds sliding-window policy packs"
+  },
+  {
+   "name": "sandboxed execution",
+   "type": "Concept",
+   "quote": "sandboxed execution contains the blast radius of actions that pass authorization"
+  },
+  {
+   "name": "model-based screening",
+   "type": "Concept",
+   "quote": "model-based screening adds defense-in-depth"
+  }
+ ],
+ "relations": [
+  {
+   "source": "OAP",
+   "relation": "uses",
+   "target": "before_tool_call hook",
+   "quote": "It presents the Open Agent Passport (OAP), an open specification and reference implementation that intercepts tool calls synchronously in a before_tool_call hook",
+   "verifier": "supported",
+   "verifier_reason": "OAP intercepts tool calls in a before_tool_call hook.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "OAP",
+   "relation": "evaluated_on",
+   "target": "Vault adversarial testbed",
+   "quote": "In the Vault adversarial testbed (4,437 authorization decisions, 1,151 sessions, $5,000 bounty), social engineering succeeded against the model 74.6% of the time under a permissive policy; under a restrictive OAP policy, a comparable attacker population achieved 0% success across 879 attempts.",
+   "verifier": "supported",
+   "verifier_reason": "OAP policy is tested in the Vault adversarial testbed."
+  },
+  {
+   "source": "OAP v1.1 draft",
+   "relation": "improves_on",
+   "target": "OAP",
+   "quote": "the OAP v1.1 draft adds sliding-window policy packs that maintain per-agent aggregate state to detect this",
+   "verifier": "supported",
+   "verifier_reason": "v1.1 draft adds sliding-window policy packs, extending OAP."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 3
+ },
+ "checks_version": "c3",
+ "rejected_by_verifier": [],
+ "note_sha_before_style_rewrite": "fe66c93cffede987"
+}

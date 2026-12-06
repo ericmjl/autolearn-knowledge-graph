@@ -1,0 +1,54 @@
+{
+ "note": "a-fixed-verifier-goes-stale-as-the-harness-evolves",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1084,
+ "completion_tokens": 2165,
+ "reasoning_tokens": 1963,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 48.8,
+ "completion_tokens_all": 2165,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "UCoE",
+   "relation": "improves_on",
+   "target": "matched direct generation",
+   "verdict": "supported",
+   "reason": "Quote explicitly says UCoE beats matched direct generation."
+  },
+  {
+   "id": 1,
+   "source": "UCoE",
+   "relation": "measured_by",
+   "target": "preference",
+   "verdict": "supported",
+   "reason": "Quote reports UCoE preference percentages as the score."
+  },
+  {
+   "id": 2,
+   "source": "UCoE",
+   "relation": "uses",
+   "target": "Qwen3-8B",
+   "verdict": "supported",
+   "reason": "Quote says UCoE beats baseline with Qwen3-8B."
+  },
+  {
+   "id": 3,
+   "source": "UCoE",
+   "relation": "uses",
+   "target": "Qwen3.8-27B",
+   "verdict": "supported",
+   "reason": "Quote says UCoE beats baseline with Qwen3.8-27B."
+  },
+  {
+   "id": 4,
+   "source": "contrast-based gate",
+   "relation": "depends_on",
+   "target": "regression tolerance",
+   "verdict": "wrong_type",
+   "reason": "Quote says gate is configured with tolerance, not dependency."
+  }
+ ]
+}

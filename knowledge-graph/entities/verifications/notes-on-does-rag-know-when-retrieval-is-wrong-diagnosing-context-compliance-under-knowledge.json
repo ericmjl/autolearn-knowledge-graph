@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-knowledge",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 994,
+ "completion_tokens": 798,
+ "reasoning_tokens": 657,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.9,
+ "completion_tokens_all": 798,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Standard RAG",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote states Standard RAG reaches 15.0% accuracy."
+  },
+  {
+   "id": 1,
+   "source": "Standard RAG",
+   "relation": "measured_by",
+   "target": "harmonic mean",
+   "verdict": "supported",
+   "reason": "Quote gives Standard RAG's harmonic mean as 72.33%."
+  },
+  {
+   "id": 2,
+   "source": "Gemini-2.5-Flash",
+   "relation": "evaluated_on",
+   "target": "Epi-Scale",
+   "verdict": "co_mention",
+   "reason": "Epi-Scale and Gemini-2.5-Flash appear together, but scores are for CDD/Standard RAG."
+  }
+ ]
+}

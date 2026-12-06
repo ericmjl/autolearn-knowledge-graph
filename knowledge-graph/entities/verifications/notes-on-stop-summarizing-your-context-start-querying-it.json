@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-stop-summarizing-your-context-start-querying-it",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 908,
+ "completion_tokens": 569,
+ "reasoning_tokens": 452,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.3,
+ "completion_tokens_all": 569,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Recursive Language Models",
+   "relation": "proposed_by",
+   "target": "Prime Intellect",
+   "verdict": "supported",
+   "reason": "Quote attributes Recursive Language Models to Prime Intellect."
+  },
+  {
+   "id": 1,
+   "source": "Querying",
+   "relation": "contrasts_with",
+   "target": "Summarization",
+   "verdict": "supported",
+   "reason": "Quote sets querying/retrieval against summarization."
+  },
+  {
+   "id": 2,
+   "source": "Active management",
+   "relation": "depends_on",
+   "target": "raw material",
+   "verdict": "supported",
+   "reason": "Quote says active management assumes raw material remains reachable."
+  }
+ ]
+}

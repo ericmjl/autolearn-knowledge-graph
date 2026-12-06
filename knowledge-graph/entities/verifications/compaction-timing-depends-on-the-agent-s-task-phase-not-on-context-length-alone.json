@@ -1,0 +1,54 @@
+{
+ "note": "compaction-timing-depends-on-the-agent-s-task-phase-not-on-context-length-alone",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1040,
+ "completion_tokens": 628,
+ "reasoning_tokens": 417,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.4,
+ "completion_tokens_all": 628,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AutoCompact",
+   "relation": "contrasts_with",
+   "target": "fixed-threshold baseline",
+   "verdict": "wrong_type",
+   "reason": "Quote says AutoCompact beats baseline, i.e. improves_on, not contrasts_with."
+  },
+  {
+   "id": 1,
+   "source": "SFT variant",
+   "relation": "improves_on",
+   "target": "full-history baseline",
+   "verdict": "supported",
+   "reason": "Quote states SFT variant solves more tasks than full-history baseline."
+  },
+  {
+   "id": 2,
+   "source": "Judge-guided SFT",
+   "relation": "uses",
+   "target": "SWE-rebench",
+   "verdict": "supported",
+   "reason": "Quote says SFT uses examples from SWE-rebench tasks."
+  },
+  {
+   "id": 3,
+   "source": "Judge-guided SFT",
+   "relation": "uses",
+   "target": "GPT-5.5-Codex",
+   "verdict": "supported",
+   "reason": "Quote explicitly names GPT-5.5-Codex as judge."
+  },
+  {
+   "id": 4,
+   "source": "GRPO",
+   "relation": "uses",
+   "target": "binary pass/fail reward",
+   "verdict": "supported",
+   "reason": "Quote says GRPO uses a binary pass/fail reward."
+  }
+ ]
+}

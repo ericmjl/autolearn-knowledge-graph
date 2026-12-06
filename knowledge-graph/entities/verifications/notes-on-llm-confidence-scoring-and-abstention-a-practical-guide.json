@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-llm-confidence-scoring-and-abstention-a-practical-guide",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 886,
+ "completion_tokens": 376,
+ "reasoning_tokens": 286,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.0,
+ "completion_tokens_all": 376,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "abstention",
+   "relation": "depends_on",
+   "target": "recovery path",
+   "verdict": "supported",
+   "reason": "Quote explicitly says abstention needs a recovery path."
+  },
+  {
+   "id": 1,
+   "source": "labeled outcomes",
+   "relation": "contrasts_with",
+   "target": "self-report",
+   "verdict": "co_mention",
+   "reason": "Self-report is contrasted with cost of errors, not directly with labeled outcomes."
+  }
+ ]
+}

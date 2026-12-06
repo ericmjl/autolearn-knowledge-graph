@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-what-does-it-cost-to-run-an-ai-agent-in-production",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 909,
+ "completion_tokens": 445,
+ "reasoning_tokens": 343,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.1,
+ "completion_tokens_all": 445,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Quarter Rule",
+   "relation": "proposed_by",
+   "target": "Sebastian Mueller",
+   "verdict": "co_mention",
+   "reason": "Quote says Sebastian Mueller describes a rule MING chose; does not say he proposed it."
+  },
+  {
+   "id": 1,
+   "source": "Cost per accepted result",
+   "relation": "depends_on",
+   "target": "acceptance",
+   "verdict": "supported",
+   "reason": "Quote directly states cost rises as acceptance falls, i.e. depends on acceptance."
+  }
+ ]
+}

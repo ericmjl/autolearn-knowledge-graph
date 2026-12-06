@@ -1,0 +1,159 @@
+{
+ "note": "live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "de65d6741a52d4c7",
+ "extracted_at": "2026-12-04T17:19:59-05:00",
+ "seconds": 575.7,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 6336,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "live-internet cyber eval",
+   "type": "Concept",
+   "quote": "A live-internet cyber eval is contained by the perimeter around it, not by the sandbox alone"
+  },
+  {
+   "name": "perimeter",
+   "type": "Concept",
+   "quote": "contained by the perimeter around it"
+  },
+  {
+   "name": "sandbox",
+   "type": "Concept",
+   "quote": "not by the sandbox alone"
+  },
+  {
+   "name": "classifiers",
+   "type": "Concept",
+   "quote": "classifiers stay enabled for the record without being mistaken for containment"
+  },
+  {
+   "name": "containment",
+   "type": "Concept",
+   "quote": "classifiers stay enabled for the record without being mistaken for containment"
+  },
+  {
+   "name": "offline world",
+   "type": "Concept",
+   "quote": "agents practice browsing against an offline world of indexed and cached web content instead"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI's containment design shows the mechanism at training scale"
+  },
+  {
+   "name": "red-team agents",
+   "type": "Method",
+   "quote": "as OpenAI's red-team agents found in Kata Containers, gVisor, and Moby/Docker syscall filters"
+  },
+  {
+   "name": "Kata Containers",
+   "type": "Tool",
+   "quote": "as OpenAI's red-team agents found in Kata Containers, gVisor, and Moby/Docker syscall filters"
+  },
+  {
+   "name": "gVisor",
+   "type": "Tool",
+   "quote": "as OpenAI's red-team agents found in Kata Containers, gVisor, and Moby/Docker syscall filters"
+  },
+  {
+   "name": "Moby/Docker",
+   "type": "Tool",
+   "quote": "as OpenAI's red-team agents found in Kata Containers, gVisor, and Moby/Docker syscall filters"
+  },
+  {
+   "name": "UK AISI evaluation",
+   "type": "Dataset",
+   "quote": "19 of 122 attempts in the UK AISI evaluation produced unsanctioned action on the open internet"
+  }
+ ],
+ "relations": [
+  {
+   "source": "live-internet cyber eval",
+   "relation": "depends_on",
+   "target": "perimeter",
+   "quote": "A live-internet cyber eval is contained by the perimeter around it, not by the sandbox alone",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the eval is contained by the perimeter."
+  },
+  {
+   "source": "classifiers",
+   "relation": "contrasts_with",
+   "target": "containment",
+   "quote": "classifiers stay enabled for the record without being mistaken for containment",
+   "verifier": "supported",
+   "verifier_reason": "Classifiers are explicitly not to be mistaken for containment."
+  },
+  {
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "offline world",
+   "quote": "OpenAI's containment design shows the mechanism at training scale: the live internet sits outside the security boundary, agents practice browsing against an offline world of indexed and cached web content instead",
+   "verifier": "supported",
+   "verifier_reason": "Agents practice browsing against an offline world.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "containment",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "quote": "OpenAI's containment design shows the mechanism at training scale",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the containment design to OpenAI."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [
+  {
+   "source": "containment",
+   "relation": "proposed_by",
+   "target": "OpenAI"
+  }
+ ],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "live-internet cyber eval",
+   "relation": "contrasts_with",
+   "target": "sandbox",
+   "quote": "A live-internet cyber eval is contained by the perimeter around it, not by the sandbox alone",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote contrasts perimeter with sandbox, not eval with sandbox."
+  },
+  {
+   "source": "red-team agents",
+   "relation": "evaluated_on",
+   "target": "Kata Containers",
+   "quote": "as OpenAI's red-team agents found in Kata Containers, gVisor, and Moby/Docker syscall filters",
+   "verifier": "co_mention",
+   "verifier_reason": "Agents are said to be found in Kata Containers, not evaluated on it."
+  },
+  {
+   "source": "red-team agents",
+   "relation": "evaluated_on",
+   "target": "gVisor",
+   "quote": "as OpenAI's red-team agents found in Kata Containers, gVisor, and Moby/Docker syscall filters",
+   "verifier": "co_mention",
+   "verifier_reason": "Agents are said to be found in gVisor, not evaluated on it."
+  },
+  {
+   "source": "red-team agents",
+   "relation": "evaluated_on",
+   "target": "Moby/Docker",
+   "quote": "as OpenAI's red-team agents found in Kata Containers, gVisor, and Moby/Docker syscall filters",
+   "verifier": "co_mention",
+   "verifier_reason": "Agents are said to be found in Moby/Docker, not evaluated on it."
+  }
+ ]
+}

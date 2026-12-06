@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-llm-wiki-vs-rag-when-does-each-approach-win-learnai",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 972,
+ "completion_tokens": 349,
+ "reasoning_tokens": 216,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.9,
+ "completion_tokens_all": 349,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM Wiki",
+   "relation": "contrasts_with",
+   "target": "RAG",
+   "verdict": "supported",
+   "reason": "Quote explicitly compares LLM Wiki with per-query RAG."
+  },
+  {
+   "id": 1,
+   "source": "LLM Wiki",
+   "relation": "improves_on",
+   "target": "RAG",
+   "verdict": "supported",
+   "reason": "Quote contrasts LLM Wiki's moderate-scale success with RAG's struggles."
+  },
+  {
+   "id": 2,
+   "source": "Hybrids",
+   "relation": "uses",
+   "target": "RAG",
+   "verdict": "supported",
+   "reason": "Quote describes hybrids using RAG fallback / RAG-to-wiki compilation."
+  }
+ ]
+}

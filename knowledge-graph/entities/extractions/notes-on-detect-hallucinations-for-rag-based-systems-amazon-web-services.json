@@ -1,0 +1,134 @@
+{
+ "note": "notes-on-detect-hallucinations-for-rag-based-systems-amazon-web-services",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ced29f9598a1789f",
+ "extracted_at": "2026-12-05T00:42:26-05:00",
+ "prompt_tokens": 1660,
+ "completion_tokens": 6833,
+ "reasoning_tokens": 5871,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 124.6,
+ "completion_tokens_all": 6833,
+ "entities": [
+  {
+   "name": "Amazon Web Services",
+   "type": "Organization",
+   "quote": "Notes on: Detect hallucinations for RAG-based systems | Amazon Web Services"
+  },
+  {
+   "name": "RAG",
+   "type": "Concept",
+   "quote": "RAG reduces but does not remove hallucinations, so detection must run on the context-question-answer triple."
+  },
+  {
+   "name": "LLM prompt-based detector",
+   "type": "Method",
+   "quote": "An LLM prompt-based detector scores each sentence 0 to 1 for context-grounding and beats other methods on precision within one LLM call."
+  },
+  {
+   "name": "BERT stochastic checker",
+   "type": "Method",
+   "quote": "A BERT stochastic checker detects hallucinations by comparing the original answer against N stochastic resamples."
+  },
+  {
+   "name": "semantic similarity",
+   "type": "Method",
+   "quote": "Semantic similarity uses cosine similarity between embeddings of context and answer (1 minus the similarity as the hallucination score)."
+  },
+  {
+   "name": "token similarity",
+   "type": "Method",
+   "quote": "Token similarity counts shared tokens and BLEU between answer and context."
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "It scored 0.75 accuracy and 0.94 precision with 1 LLM call."
+  },
+  {
+   "name": "precision",
+   "type": "Metric",
+   "quote": "It scored 0.75 accuracy and 0.94 precision with 1 LLM call."
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "It scored 0.76 accuracy and 0.90 recall at N+1 LLM calls."
+  },
+  {
+   "name": "BLEU",
+   "type": "Metric",
+   "quote": "Token similarity counts shared tokens and BLEU between answer and context."
+  },
+  {
+   "name": "cosine similarity",
+   "type": "Metric",
+   "quote": "Semantic similarity uses cosine similarity between embeddings of context and answer (1 minus the similarity as the hallucination score)."
+  },
+  {
+   "name": "context-question-answer triple",
+   "type": "Concept",
+   "quote": "RAG reduces but does not remove hallucinations, so detection must run on the context-question-answer triple."
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM prompt-based detector",
+   "relation": "measured_by",
+   "target": "precision",
+   "quote": "An LLM prompt-based detector scores each sentence 0 to 1 for context-grounding and beats other methods on precision within one LLM call.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says detector beats other methods on precision."
+  },
+  {
+   "source": "LLM prompt-based detector",
+   "relation": "contrasts_with",
+   "target": "semantic similarity",
+   "quote": "Unlike the semantic similarity detector, whose cost is proportional to the number of sentences in the context and response, the LLM prompt-based detector uses a single LLM call regardless of length",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts LLM prompt-based detector with semantic similarity detector."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "BERT stochastic checker",
+    "relation": "contrasts_with",
+    "target": "LLM prompt-based detector",
+    "quote": "BERT stochastic checking is preferred when recall is the priority; LLM prompt-based and semantic methods when precision is the priority."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "token similarity",
+   "relation": "uses",
+   "target": "BLEU",
+   "quote": "Token similarity counts shared tokens and BLEU between answer and context.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says token similarity counts shared tokens and BLEU.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "semantic similarity",
+   "relation": "uses",
+   "target": "cosine similarity",
+   "quote": "Semantic similarity uses cosine similarity between embeddings of context and answer (1 minus the similarity as the hallucination score).",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly states semantic similarity uses cosine similarity.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

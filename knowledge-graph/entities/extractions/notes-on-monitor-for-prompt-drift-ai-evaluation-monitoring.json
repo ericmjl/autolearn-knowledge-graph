@@ -1,0 +1,84 @@
+{
+ "note": "notes-on-monitor-for-prompt-drift-ai-evaluation-monitoring",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2a8640da0fa5ebde",
+ "extracted_at": "2026-12-06T03:08:25-05:00",
+ "prompt_tokens": 1511,
+ "completion_tokens": 3587,
+ "reasoning_tokens": 3018,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 107.1,
+ "completion_tokens_all": 3587,
+ "entities": [
+  {
+   "name": "prompt drift",
+   "type": "Concept",
+   "quote": "catching prompt drift in production"
+  },
+  {
+   "name": "claude-haiku-4-5",
+   "type": "Tool",
+   "quote": "Alias IDs (e.g. claude-haiku-4-5) can silently repoint to a newer snapshot"
+  },
+  {
+   "name": "claude-haiku-4-5-20251001",
+   "type": "Tool",
+   "quote": "the guide uses exact IDs (e.g. claude-haiku-4-5-20251001)"
+  },
+  {
+   "name": "pass rate",
+   "type": "Metric",
+   "quote": "compare pass rate to the mean of the last seven days"
+  },
+  {
+   "name": "positive feedback",
+   "type": "Metric",
+   "quote": "a 5% week-over-week drop in positive feedback counts as drift"
+  },
+  {
+   "name": "human spot-check",
+   "type": "Method",
+   "quote": "daily sample of 20 production outputs for human spot-check of qualitative drift"
+  },
+  {
+   "name": "Monitor for Prompt Drift — AI Evaluation & Monitoring",
+   "type": "Paper",
+   "quote": "Notes on: Monitor for Prompt Drift — AI Evaluation & Monitoring"
+  },
+  {
+   "name": "ShiftQuality",
+   "type": "Organization",
+   "quote": "The ShiftQuality monitoring guide walks through ten steps"
+  }
+ ],
+ "relations": [],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "claude-haiku-4-5-20251001",
+   "relation": "improves_on",
+   "target": "claude-haiku-4-5",
+   "quote": "Alias IDs (e.g. claude-haiku-4-5) can silently repoint to a newer snapshot; the guide uses exact IDs (e.g. claude-haiku-4-5-20251001) and treats upgrades as deliberate, eval-gated decisions.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote contrasts alias vs exact IDs; no improvement claim between the two IDs."
+  },
+  {
+   "source": "ShiftQuality",
+   "relation": "uses",
+   "target": "prompt drift",
+   "quote": "The ShiftQuality monitoring guide walks through ten steps for catching prompt drift in production",
+   "verifier": "co_mention",
+   "verifier_reason": "Guide catches/monitors prompt drift; does not employ it as a tool or component."
+  }
+ ]
+}

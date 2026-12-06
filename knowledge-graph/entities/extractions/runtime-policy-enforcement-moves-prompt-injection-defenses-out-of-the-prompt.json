@@ -1,0 +1,88 @@
+{
+ "note": "runtime-policy-enforcement-moves-prompt-injection-defenses-out-of-the-prompt",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8f1f550baef2465b",
+ "extracted_at": "2026-12-05T20:16:30-05:00",
+ "prompt_tokens": 1420,
+ "completion_tokens": 2799,
+ "reasoning_tokens": 2251,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 231.2,
+ "completion_tokens_all": 14799,
+ "entities": [
+  {
+   "name": "Runtime policy enforcement",
+   "type": "Concept",
+   "quote": "Runtime policy enforcement moves prompt-injection defenses out of the prompt and into the orchestration layer"
+  },
+  {
+   "name": "Prompt-injection defenses",
+   "type": "Concept",
+   "quote": "Runtime policy enforcement moves prompt-injection defenses out of the prompt and into the orchestration layer"
+  },
+  {
+   "name": "Harvey MCP Policy Engine",
+   "type": "Tool",
+   "quote": "The Harvey MCP Policy Engine shows the mechanism"
+  },
+  {
+   "name": "Rego",
+   "type": "Tool",
+   "quote": "every proposed call is checked against structured annotations and call history in a Rego policy before it runs"
+  },
+  {
+   "name": "trifecta",
+   "type": "Concept",
+   "quote": "the trajectory evaluator applies the trifecta as a sequential-risk rule rather than as a static configuration"
+  },
+  {
+   "name": "trajectory evaluator",
+   "type": "Method",
+   "quote": "the trajectory evaluator applies the trifecta as a sequential-risk rule rather than as a static configuration"
+  },
+  {
+   "name": "rug-pull",
+   "type": "Concept",
+   "quote": "The pinner addresses rug-pull (changes after approval)"
+  },
+  {
+   "name": "pinner",
+   "type": "Method",
+   "quote": "The pinner addresses rug-pull (changes after approval)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Harvey MCP Policy Engine",
+   "relation": "uses",
+   "target": "Rego",
+   "quote": "The Harvey MCP Policy Engine shows the mechanism: tools are pinned against an approved baseline, arguments are assessed by capacity and authority rather than by read/write labels, and every proposed call is checked against structured annotations and call history in a Rego policy before it runs",
+   "verifier": "supported",
+   "verifier_reason": "Quote says calls are checked in a Rego policy before running.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "trajectory evaluator",
+   "relation": "uses",
+   "target": "trifecta",
+   "quote": "the trajectory evaluator applies the trifecta as a sequential-risk rule rather than as a static configuration",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the evaluator applies the trifecta as a rule.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,129 @@
+{
+ "note": "portable-reasoning-blocks-are-a-key-scope-defect-not-a-broken-cipher",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a19e450057fdfde0",
+ "extracted_at": "2026-12-05T11:07:01-05:00",
+ "prompt_tokens": 1717,
+ "completion_tokens": 5539,
+ "reasoning_tokens": 4600,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 100.3,
+ "completion_tokens_all": 5539,
+ "entities": [
+  {
+   "name": "key scope",
+   "type": "Concept",
+   "quote": "Portable encrypted reasoning blocks stem from key scope, not from a broken cipher"
+  },
+  {
+   "name": "broken cipher",
+   "type": "Concept",
+   "quote": "Portable encrypted reasoning blocks stem from key scope, not from a broken cipher"
+  },
+  {
+   "name": "extraction fidelity audits",
+   "type": "Method",
+   "quote": "extraction fidelity audits against API-reported token counts track almost exactly (120 Codeforces problems)"
+  },
+  {
+   "name": "Codeforces problems",
+   "type": "Dataset",
+   "quote": "extraction fidelity audits against API-reported token counts track almost exactly (120 Codeforces problems)"
+  },
+  {
+   "name": "Kimi-K3",
+   "type": "Tool",
+   "quote": "collapse Kimi-K3's reasoning from 5.7k to 2.5k tokens"
+  },
+  {
+   "name": "GLM-5.2",
+   "type": "Tool",
+   "quote": "classifier AUC 0.94 (GLM-5.2)"
+  },
+  {
+   "name": "classifier AUC",
+   "type": "Metric",
+   "quote": "classifier AUC 0.94 (GLM-5.2) and 0.93 (Kimi-K3)"
+  },
+  {
+   "name": "STEM Best-of-k overlap",
+   "type": "Metric",
+   "quote": "lift STEM Best-of-k overlap by 0.15"
+  },
+  {
+   "name": "fuzzy decoding",
+   "type": "Method",
+   "quote": "Fuzzy decoding coerces the sibling into copying the reasoning out verbatim"
+  },
+  {
+   "name": "Merkle tree",
+   "type": "Method",
+   "quote": "A Merkle tree over session blocks preserves order and integrity (tier 1)"
+  },
+  {
+   "name": "AEAD",
+   "type": "Tool",
+   "quote": "Bind the AEAD associated data to user_id and session_id"
+  },
+  {
+   "name": "decryption oracle",
+   "type": "Concept",
+   "quote": "hands every weaker sibling in the family a decryption oracle"
+  }
+ ],
+ "relations": [
+  {
+   "source": "key scope",
+   "relation": "contrasts_with",
+   "target": "broken cipher",
+   "quote": "Portable encrypted reasoning blocks stem from key scope, not from a broken cipher",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts key scope with a broken cipher."
+  },
+  {
+   "source": "extraction fidelity audits",
+   "relation": "evaluated_on",
+   "target": "Codeforces problems",
+   "quote": "extraction fidelity audits against API-reported token counts track almost exactly (120 Codeforces problems)",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties audits to 120 Codeforces problems."
+  },
+  {
+   "source": "Kimi-K3",
+   "relation": "measured_by",
+   "target": "classifier AUC",
+   "quote": "classifier AUC 0.94 (GLM-5.2) and 0.93 (Kimi-K3)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Kimi-K3 classifier AUC 0.93."
+  },
+  {
+   "source": "GLM-5.2",
+   "relation": "measured_by",
+   "target": "classifier AUC",
+   "quote": "classifier AUC 0.94 (GLM-5.2) and 0.93 (Kimi-K3)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GLM-5.2 classifier AUC 0.94."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Kimi-K3",
+   "relation": "measured_by",
+   "target": "STEM Best-of-k overlap",
+   "quote": "collapse Kimi-K3's reasoning from 5.7k to 2.5k tokens and to lift STEM Best-of-k overlap by 0.15",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions Kimi-K3 and overlap but does not assert measurement."
+  }
+ ]
+}

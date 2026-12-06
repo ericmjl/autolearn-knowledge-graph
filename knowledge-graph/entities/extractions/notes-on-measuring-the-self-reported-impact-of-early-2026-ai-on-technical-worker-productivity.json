@@ -1,0 +1,92 @@
+{
+ "note": "notes-on-measuring-the-self-reported-impact-of-early-2026-ai-on-technical-worker-productivity",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b58d1535beda5722",
+ "extracted_at": "2026-12-05T06:39:27-05:00",
+ "prompt_tokens": 1763,
+ "completion_tokens": 3665,
+ "reasoning_tokens": 3067,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 72.1,
+ "completion_tokens_all": 3665,
+ "entities": [
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "In February-April 2026, METR surveyed 349 technical workers"
+  },
+  {
+   "name": "value uplift",
+   "type": "Concept",
+   "quote": "trying to separate value uplift (how much more value they create) from speed uplift"
+  },
+  {
+   "name": "speed uplift",
+   "type": "Concept",
+   "quote": "trying to separate value uplift (how much more value they create) from speed uplift"
+  },
+  {
+   "name": "surveys",
+   "type": "Method",
+   "quote": "Surveys are cheap, broad, and capture otherwise intractable qualitative questions."
+  },
+  {
+   "name": "benchmarks",
+   "type": "Concept",
+   "quote": "Benchmarks are standardized but external-validity-limited"
+  },
+  {
+   "name": "RCTs",
+   "type": "Method",
+   "quote": "RCTs are expensive"
+  },
+  {
+   "name": "deployment data",
+   "type": "Concept",
+   "quote": "observational deployment data suffer from selection effects"
+  },
+  {
+   "name": "self-report",
+   "type": "Concept",
+   "quote": "Self-report overstates AI's effect, as the 2025 trial found."
+  }
+ ],
+ "relations": [
+  {
+   "source": "value uplift",
+   "relation": "contrasts_with",
+   "target": "speed uplift",
+   "quote": "trying to separate value uplift (how much more value they create) from speed uplift (raw time saved)",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly separates value uplift from speed uplift, setting them against each other."
+  },
+  {
+   "source": "surveys",
+   "relation": "contrasts_with",
+   "target": "benchmarks",
+   "quote": "Benchmarks are standardized but external-validity-limited, RCTs are expensive, observational deployment data suffer from selection effects; surveys are cheap, broad, and capture otherwise intractable qualitative questions.",
+   "verifier": "supported",
+   "verifier_reason": "Benchmarks are described as standardized but limited; surveys as cheap and broad, contrasting them."
+  },
+  {
+   "source": "surveys",
+   "relation": "contrasts_with",
+   "target": "RCTs",
+   "quote": "Benchmarks are standardized but external-validity-limited, RCTs are expensive, observational deployment data suffer from selection effects; surveys are cheap, broad, and capture otherwise intractable qualitative questions.",
+   "verifier": "supported",
+   "verifier_reason": "RCTs are expensive while surveys are cheap and broad, explicitly contrasting the two."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

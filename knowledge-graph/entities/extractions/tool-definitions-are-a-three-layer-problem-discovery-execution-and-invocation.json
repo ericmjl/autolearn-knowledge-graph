@@ -1,0 +1,154 @@
+{
+ "note": "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6d9fedbbce7a4cf9",
+ "extracted_at": "2026-12-06T00:51:23-05:00",
+ "prompt_tokens": 1432,
+ "completion_tokens": 5206,
+ "reasoning_tokens": 3834,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 92.0,
+ "completion_tokens_all": 5206,
+ "entities": [
+  {
+   "name": "Tool Search Tool",
+   "type": "Method",
+   "quote": "Tool Search Tool defers loading so only ~500 tokens of the search tool and three to five relevant tools (~3K tokens) sit in context"
+  },
+  {
+   "name": "Programmatic Tool Calling",
+   "type": "Method",
+   "quote": "Programmatic Tool Calling moves orchestration into code, so intermediate results never enter context"
+  },
+  {
+   "name": "Tool Use Examples",
+   "type": "Method",
+   "quote": "Tool Use Examples carry the conventions JSON schemas cannot express"
+  },
+  {
+   "name": "MCP evaluation",
+   "type": "Dataset",
+   "quote": "improving MCP evaluation accuracy (Opus 4: 49% to 74%; Opus 4.5: 79.5% to 88.1%)"
+  },
+  {
+   "name": "GIA benchmarks",
+   "type": "Dataset",
+   "quote": "improving internal knowledge retrieval from 25.6% to 28.5% and GIA benchmarks from 46.5% to 51.2%"
+  },
+  {
+   "name": "Opus 4",
+   "type": "Tool",
+   "quote": "Opus 4: 49% to 74%"
+  },
+  {
+   "name": "Opus 4.5",
+   "type": "Tool",
+   "quote": "Opus 4.5: 79.5% to 88.1%"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "pushing accuracy from 72% to 90% on complex parameter handling"
+  },
+  {
+   "name": "JSON schemas",
+   "type": "Concept",
+   "quote": "Tool Use Examples carry the conventions JSON schemas cannot express"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Tool Search Tool",
+   "relation": "evaluated_on",
+   "target": "MCP evaluation",
+   "quote": "Tool Search Tool defers loading so only ~500 tokens of the search tool and three to five relevant tools (~3K tokens) sit in context, cutting total consumption from ~77K to ~8.7K tokens, an 85% reduction, while improving MCP evaluation accuracy (Opus 4: 49% to 74%; Opus 4.5: 79.5% to 88.1%).",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Tool Search Tool improves MCP evaluation accuracy."
+  },
+  {
+   "source": "Programmatic Tool Calling",
+   "relation": "evaluated_on",
+   "target": "GIA benchmarks",
+   "quote": "Programmatic Tool Calling moves orchestration into code, so intermediate results never enter context, cutting average usage from 43,588 to 27,297 tokens (37%) and improving internal knowledge retrieval from 25.6% to 28.5% and GIA benchmarks from 46.5% to 51.2%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Programmatic Tool Calling improves GIA benchmarks."
+  },
+  {
+   "source": "Tool Use Examples",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Tool Use Examples carry the conventions JSON schemas cannot express, pushing accuracy from 72% to 90% on complex parameter handling.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Tool Use Examples push accuracy from 72% to 90%."
+  },
+  {
+   "source": "Opus 4",
+   "relation": "evaluated_on",
+   "target": "MCP evaluation",
+   "quote": "while improving MCP evaluation accuracy (Opus 4: 49% to 74%; Opus 4.5: 79.5% to 88.1%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties Opus 4 to MCP evaluation accuracy (49% to 74%)."
+  },
+  {
+   "source": "Opus 4.5",
+   "relation": "evaluated_on",
+   "target": "MCP evaluation",
+   "quote": "while improving MCP evaluation accuracy (Opus 4: 49% to 74%; Opus 4.5: 79.5% to 88.1%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties Opus 4.5 to MCP evaluation accuracy (79.5% to 88.1%)."
+  },
+  {
+   "source": "MCP evaluation",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "while improving MCP evaluation accuracy (Opus 4: 49% to 74%; Opus 4.5: 79.5% to 88.1%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says MCP evaluation accuracy."
+  },
+  {
+   "source": "Tool Use Examples",
+   "relation": "contrasts_with",
+   "target": "JSON schemas",
+   "quote": "Tool Use Examples carry the conventions JSON schemas cannot express, pushing accuracy from 72% to 90% on complex parameter handling.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Tool Use Examples with JSON schemas' limits."
+  },
+  {
+   "source": "Opus 4",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "while improving MCP evaluation accuracy (Opus 4: 49% to 74%; Opus 4.5: 79.5% to 88.1%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Opus 4 accuracy figures under MCP evaluation."
+  },
+  {
+   "source": "Opus 4.5",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "while improving MCP evaluation accuracy (Opus 4: 49% to 74%; Opus 4.5: 79.5% to 88.1%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Opus 4.5 accuracy figures under MCP evaluation."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Tool Search Tool",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Tool Search Tool defers loading so only ~500 tokens of the search tool and three to five relevant tools (~3K tokens) sit in context, cutting total consumption from ~77K to ~8.7K tokens, an 85% reduction, while improving MCP evaluation accuracy (Opus 4: 49% to 74%; Opus 4.5: 79.5% to 88.1%).",
+   "verifier": "co_mention",
+   "verifier_reason": "Accuracy is MCP evaluation's metric, not Tool Search Tool's own score."
+  }
+ ]
+}

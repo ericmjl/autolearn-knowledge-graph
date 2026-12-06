@@ -1,0 +1,62 @@
+{
+ "note": "clearing-compaction-and-memory-divide-context-management-by-failure-mode",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1057,
+ "completion_tokens": 983,
+ "reasoning_tokens": 750,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.4,
+ "completion_tokens_all": 983,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Clearing",
+   "relation": "part_of",
+   "target": "context management",
+   "verdict": "supported",
+   "reason": "Quote lists Clearing as one of three divisions of context management."
+  },
+  {
+   "id": 1,
+   "source": "Clearing",
+   "relation": "measured_by",
+   "target": "peak",
+   "verdict": "supported",
+   "reason": "Quote reports Clearing holding peak at 173,137."
+  },
+  {
+   "id": 2,
+   "source": "Compaction",
+   "relation": "measured_by",
+   "target": "peak",
+   "verdict": "supported",
+   "reason": "Quote reports Compaction holding peak at 169,164."
+  },
+  {
+   "id": 3,
+   "source": "Memory",
+   "relation": "measured_by",
+   "target": "peak",
+   "verdict": "supported",
+   "reason": "Quote reports Memory with peak 172,623 vs 333,977."
+  },
+  {
+   "id": 4,
+   "source": "context signals",
+   "relation": "improves_on",
+   "target": "context size",
+   "verdict": "supported",
+   "reason": "Quote explicitly says context signals outrank context size."
+  },
+  {
+   "id": 5,
+   "source": "silent recall decay",
+   "relation": "contrasts_with",
+   "target": "hard wall",
+   "verdict": "supported",
+   "reason": "Quote sets hard wall and silent recall decay as two failure modes."
+  }
+ ]
+}

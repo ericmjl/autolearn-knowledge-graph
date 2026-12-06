@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-reasoning-models-openai-api",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1272,
+ "completion_tokens": 659,
+ "reasoning_tokens": 382,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.3,
+ "completion_tokens_all": 659,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "persisted reasoning",
+   "relation": "depends_on",
+   "target": "same model family",
+   "verdict": "supported",
+   "reason": "Quote states reuse is allowed only within the same model family."
+  },
+  {
+   "id": 1,
+   "source": "GPT-5.6",
+   "relation": "uses",
+   "target": "all_turns",
+   "verdict": "supported",
+   "reason": "GPT-5.6 models default to all_turns."
+  },
+  {
+   "id": 2,
+   "source": "stateless mode",
+   "relation": "uses",
+   "target": "encrypted_content",
+   "verdict": "supported",
+   "reason": "Stateless mode reasoning items include encrypted_content property."
+  },
+  {
+   "id": 3,
+   "source": "compaction",
+   "relation": "uses",
+   "target": "context_management",
+   "verdict": "supported",
+   "reason": "Automatic compaction is through context_management."
+  },
+  {
+   "id": 4,
+   "source": "compaction",
+   "relation": "contrasts_with",
+   "target": "automatic truncation",
+   "verdict": "supported",
+   "reason": "Compaction contrasted with automatic truncation behavior."
+  },
+  {
+   "id": 5,
+   "source": "GPT-5.6",
+   "relation": "contrasts_with",
+   "target": "GPT-5.5",
+   "verdict": "supported",
+   "reason": "GPT-5.6 and GPT-5.5 families set against each other."
+  },
+  {
+   "id": 6,
+   "source": "GPT-5.6",
+   "relation": "uses",
+   "target": "persisted reasoning",
+   "verdict": "supported",
+   "reason": "GPT-5.6 models reuse each other's persisted reasoning."
+  }
+ ]
+}

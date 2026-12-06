@@ -1,0 +1,62 @@
+{
+ "note": "token-level-reference-deltas-localize-misreads-sentence-level-judges-only-flag",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1100,
+ "completion_tokens": 744,
+ "reasoning_tokens": 485,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.9,
+ "completion_tokens_all": 744,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CORTEX",
+   "relation": "uses",
+   "target": "paired counterfactual view",
+   "verdict": "supported",
+   "reason": "Quote identifies CORTEX's mechanism as a paired counterfactual view."
+  },
+  {
+   "id": 1,
+   "source": "CORTEX",
+   "relation": "uses",
+   "target": "separate open-weight LLM",
+   "verdict": "supported",
+   "reason": "Quote says CORTEX feeds the same answer to a separate open-weight LLM."
+  },
+  {
+   "id": 2,
+   "source": "CORTEX",
+   "relation": "uses",
+   "target": "label-persistence smoothing",
+   "verdict": "supported",
+   "reason": "Quote says CORTEX has a label-persistence smoothing step."
+  },
+  {
+   "id": 3,
+   "source": "CORTEX",
+   "relation": "improves_on",
+   "target": "stochastic-regeneration checkers",
+   "verdict": "supported",
+   "reason": "Quote contrasts one pass for CORTEX vs N+1 calls for stochastic-regeneration checkers."
+  },
+  {
+   "id": 4,
+   "source": "CORTEX",
+   "relation": "uses",
+   "target": "max-pooling",
+   "verdict": "supported",
+   "reason": "Quote says CORTEX demonstrates answer-level aggregation by max-pooling token scores."
+  },
+  {
+   "id": 5,
+   "source": "token-level reference deltas",
+   "relation": "improves_on",
+   "target": "sentence-level judges",
+   "verdict": "supported",
+   "reason": "Quote says token-level deltas localize misreads that sentence-level judges only flag."
+  }
+ ]
+}

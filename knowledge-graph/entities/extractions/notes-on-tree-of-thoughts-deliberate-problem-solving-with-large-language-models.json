@@ -1,0 +1,80 @@
+{
+ "note": "notes-on-tree-of-thoughts-deliberate-problem-solving-with-large-language-models",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6e1649486b3306da",
+ "extracted_at": "2026-12-05T13:19:14-05:00",
+ "prompt_tokens": 1501,
+ "completion_tokens": 4353,
+ "reasoning_tokens": 3862,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 84.3,
+ "completion_tokens_all": 4353,
+ "entities": [
+  {
+   "name": "ToT",
+   "type": "Method",
+   "quote": "The source introduces Tree of Thoughts (ToT), a framework for language-model inference"
+  },
+  {
+   "name": "Chain of Thought prompting",
+   "type": "Method",
+   "quote": "generalizes Chain of Thought prompting by exploring coherent units of text"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "GPT-4 with chain-of-thought prompting solved only 4% of Game of 24 tasks"
+  },
+  {
+   "name": "Game of 24",
+   "type": "Dataset",
+   "quote": "Experiments on Game of 24, Creative Writing, and Mini Crosswords report significant gains"
+  }
+ ],
+ "relations": [
+  {
+   "source": "ToT",
+   "relation": "improves_on",
+   "target": "Chain of Thought prompting",
+   "quote": "The source introduces Tree of Thoughts (ToT), a framework for language-model inference that generalizes Chain of Thought prompting by exploring coherent units of text",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ToT generalizes Chain of Thought prompting."
+  },
+  {
+   "source": "ToT",
+   "relation": "evaluated_on",
+   "target": "Game of 24",
+   "quote": "Experiments on Game of 24, Creative Writing, and Mini Crosswords show ToT significantly enhances problem-solving abilities.",
+   "verifier": "supported",
+   "verifier_reason": "Experiments on Game of 24 show ToT results."
+  },
+  {
+   "source": "GPT-4",
+   "relation": "evaluated_on",
+   "target": "Game of 24",
+   "quote": "GPT-4 with chain-of-thought prompting solved only 4% of Game of 24 tasks",
+   "verifier": "supported",
+   "verifier_reason": "GPT-4 solved only 4% of Game of 24 tasks."
+  },
+  {
+   "source": "ToT",
+   "relation": "contrasts_with",
+   "target": "GPT-4",
+   "quote": "including 74% success with ToT versus 4% for GPT-4 with chain-of-thought prompting on Game of 24",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts 74% ToT success with 4% GPT-4."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 4,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

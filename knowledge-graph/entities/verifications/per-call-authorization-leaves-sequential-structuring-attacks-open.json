@@ -1,0 +1,54 @@
+{
+ "note": "per-call-authorization-leaves-sequential-structuring-attacks-open",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1103,
+ "completion_tokens": 1281,
+ "reasoning_tokens": 1063,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.3,
+ "completion_tokens_all": 1281,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "per-call authorization",
+   "relation": "contrasts_with",
+   "target": "structuring attacks",
+   "verdict": "supported",
+   "reason": "Quote contrasts per-call authorization guarding actions with structuring attacks on sequences."
+  },
+  {
+   "id": 1,
+   "source": "Open Agent Passport",
+   "relation": "uses",
+   "target": "before_tool_call hook",
+   "verdict": "supported",
+   "reason": "Quote says Open Agent Passport includes a declarative before_tool_call hook."
+  },
+  {
+   "id": 2,
+   "source": "sliding-window policy packs",
+   "relation": "depends_on",
+   "target": "aggregate state",
+   "verdict": "supported",
+   "reason": "Quote says sliding-window packs keep per-agent aggregate state to detect structuring."
+  },
+  {
+   "id": 3,
+   "source": "call boundary",
+   "relation": "contrasts_with",
+   "target": "trajectory boundary",
+   "verdict": "supported",
+   "reason": "Quote contrasts protection at call boundary with blindness at trajectory boundary."
+  },
+  {
+   "id": 4,
+   "source": "lethal trifecta",
+   "relation": "contrasts_with",
+   "target": "per-call engine",
+   "verdict": "supported",
+   "reason": "Quote contrasts lethal trifecta sequential-risk rule with per-call engine blindness."
+  }
+ ]
+}

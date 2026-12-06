@@ -1,0 +1,54 @@
+{
+ "note": "retrieval-quality-not-token-count-alone-sets-the-wiki-ceiling",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 986,
+ "completion_tokens": 532,
+ "reasoning_tokens": 341,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.1,
+ "completion_tokens_all": 532,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Retrieval quality",
+   "relation": "contrasts_with",
+   "target": "token count",
+   "verdict": "supported",
+   "reason": "Quote contrasts retrieval quality with token count alone."
+  },
+  {
+   "id": 1,
+   "source": "wiki ceiling",
+   "relation": "depends_on",
+   "target": "retrieval stack",
+   "verdict": "supported",
+   "reason": "Quote says wiki ceiling is a property of the retrieval stack."
+  },
+  {
+   "id": 2,
+   "source": "BM25",
+   "relation": "improves_on",
+   "target": "embeddings",
+   "verdict": "supported",
+   "reason": "Quote says BM25 brings precision embeddings cannot produce."
+  },
+  {
+   "id": 3,
+   "source": "BM25",
+   "relation": "improves_on",
+   "target": "RRF",
+   "verdict": "supported",
+   "reason": "Quote says BM25 alone is cleaner than RRF for pure-identifier queries."
+  },
+  {
+   "id": 4,
+   "source": "hybrid retrieval",
+   "relation": "uses",
+   "target": "RRF",
+   "verdict": "supported",
+   "reason": "Quote says fuse hybrid retrieval with RRF."
+  }
+ ]
+}

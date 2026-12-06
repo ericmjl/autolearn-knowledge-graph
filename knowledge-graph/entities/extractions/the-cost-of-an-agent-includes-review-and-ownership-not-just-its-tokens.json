@@ -1,0 +1,146 @@
+{
+ "note": "the-cost-of-an-agent-includes-review-and-ownership-not-just-its-tokens",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "272f244431f847f6",
+ "extracted_at": "2026-12-05T23:52:12-05:00",
+ "prompt_tokens": 1519,
+ "completion_tokens": 5543,
+ "reasoning_tokens": 4508,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 249.2,
+ "completion_tokens_all": 17543,
+ "entities": [
+  {
+   "name": "three-line budget",
+   "type": "Concept",
+   "quote": "The token line is only the runtime line of a three-line budget"
+  },
+  {
+   "name": "runtime",
+   "type": "Concept",
+   "quote": "runtime (model calls, tools, hosting, retries)"
+  },
+  {
+   "name": "review",
+   "type": "Concept",
+   "quote": "review (reading, checking facts, deciding what is ready to use)"
+  },
+  {
+   "name": "ownership",
+   "type": "Concept",
+   "quote": "ownership (maintaining access, testing changes, adjusting the workflow)"
+  },
+  {
+   "name": "cost per accepted result",
+   "type": "Concept",
+   "quote": "cost per accepted result, not cost per token"
+  },
+  {
+   "name": "cost per token",
+   "type": "Concept",
+   "quote": "cost per accepted result, not cost per token"
+  },
+  {
+   "name": "Quarter Rule",
+   "type": "Concept",
+   "quote": "the concrete threshold is the Quarter Rule"
+  },
+  {
+   "name": "25%",
+   "type": "Metric",
+   "quote": "more than 25% of the hours it returns"
+  },
+  {
+   "name": "ABC Framework",
+   "type": "Method",
+   "quote": "the ABC Framework separates human judgment, shared expert work and routine operations"
+  },
+  {
+   "name": "human judgment",
+   "type": "Concept",
+   "quote": "the ABC Framework separates human judgment, shared expert work and routine operations"
+  },
+  {
+   "name": "freed-hour math",
+   "type": "Concept",
+   "quote": "The freed-hour math is the second trap."
+  },
+  {
+   "name": "payroll",
+   "type": "Concept",
+   "quote": "it does not reduce payroll"
+  }
+ ],
+ "relations": [
+  {
+   "source": "runtime",
+   "relation": "part_of",
+   "target": "three-line budget",
+   "quote": "The token line is only the runtime line of a three-line budget: runtime (model calls, tools, hosting, retries), review (reading, checking facts, deciding what is ready to use) and ownership (maintaining access, testing changes, adjusting the workflow).",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists runtime as one of three budget components."
+  },
+  {
+   "source": "review",
+   "relation": "part_of",
+   "target": "three-line budget",
+   "quote": "The token line is only the runtime line of a three-line budget: runtime (model calls, tools, hosting, retries), review (reading, checking facts, deciding what is ready to use) and ownership (maintaining access, testing changes, adjusting the workflow).",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists review as one of three budget components."
+  },
+  {
+   "source": "ownership",
+   "relation": "part_of",
+   "target": "three-line budget",
+   "quote": "The token line is only the runtime line of a three-line budget: runtime (model calls, tools, hosting, retries), review (reading, checking facts, deciding what is ready to use) and ownership (maintaining access, testing changes, adjusting the workflow).",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists ownership as one of three budget components."
+  },
+  {
+   "source": "cost per accepted result",
+   "relation": "contrasts_with",
+   "target": "cost per token",
+   "quote": "the unit of accounting: cost per accepted result, not cost per token",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts cost per accepted result with cost per token."
+  },
+  {
+   "source": "freed-hour math",
+   "relation": "contrasts_with",
+   "target": "payroll",
+   "quote": "The freed-hour math is the second trap. A freed hour can clear a backlog or spend more with a client, but it does not reduce payroll",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts freed-hour math with payroll reduction."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Quarter Rule",
+   "relation": "uses",
+   "target": "25%",
+   "quote": "the concrete threshold is the Quarter Rule, flag an agent for review when checking its work takes more than 25% of the hours it returns",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines Quarter Rule using a 25% threshold.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "ABC Framework",
+   "relation": "uses",
+   "target": "human judgment",
+   "quote": "the ABC Framework separates human judgment, shared expert work and routine operations",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote separates human judgment; does not say ABC uses it."
+  }
+ ]
+}

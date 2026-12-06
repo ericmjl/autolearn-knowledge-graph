@@ -1,0 +1,54 @@
+{
+ "note": "compiled-wikis-beat-per-query-rag-at-moderate-scale",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1008,
+ "completion_tokens": 647,
+ "reasoning_tokens": 447,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.9,
+ "completion_tokens_all": 647,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "progressive compilation",
+   "relation": "uses",
+   "target": "RAG",
+   "verdict": "supported",
+   "reason": "Quote says progressive compilation makes sources queryable via RAG."
+  },
+  {
+   "id": 1,
+   "source": "progressive compilation",
+   "relation": "part_of",
+   "target": "hybrids",
+   "verdict": "supported",
+   "reason": "Hybrids capture both wiki-first and progressive compilation as options."
+  },
+  {
+   "id": 2,
+   "source": "hybrids",
+   "relation": "uses",
+   "target": "RAG",
+   "verdict": "supported",
+   "reason": "Hybrids use RAG fallback for newly ingested pages."
+  },
+  {
+   "id": 3,
+   "source": "Karpathy ingest pattern",
+   "relation": "contrasts_with",
+   "target": "vector search",
+   "verdict": "supported",
+   "reason": "Karpathy ingest pattern supplies counter-evidence against vector search."
+  },
+  {
+   "id": 4,
+   "source": "lint",
+   "relation": "contrasts_with",
+   "target": "vector search",
+   "verdict": "supported",
+   "reason": "Lint flags what vector search cannot see, setting them against each other."
+  }
+ ]
+}

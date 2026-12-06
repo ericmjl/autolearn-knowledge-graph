@@ -1,0 +1,115 @@
+{
+ "note": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f2fa1fc6f4e80664",
+ "extracted_at": "2026-12-04T20:14:30-05:00",
+ "prompt_tokens": 1503,
+ "completion_tokens": 4315,
+ "reasoning_tokens": 3520,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 111.4,
+ "completion_tokens_all": 4315,
+ "entities": [
+  {
+   "name": "Braintrust",
+   "type": "Organization",
+   "quote": "Braintrust argues that agent observability is the layer that captures every step an AI agent takes"
+  },
+  {
+   "name": "agent observability",
+   "type": "Concept",
+   "quote": "Braintrust argues that agent observability is the layer that captures every step an AI agent takes"
+  },
+  {
+   "name": "tracing",
+   "type": "Concept",
+   "quote": "tracing alone does not make an agent correct"
+  },
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "**Online evaluation scores live traces.** Inline scorers, LLM-as-a-judge checks, and rule-based assertions run on live traces"
+  },
+  {
+   "name": "online evaluation",
+   "type": "Concept",
+   "quote": "**Online evaluation scores live traces.** Inline scorers, LLM-as-a-judge checks, and rule-based assertions run on live traces"
+  },
+  {
+   "name": "offline evaluation",
+   "type": "Concept",
+   "quote": "Offline evaluation runs the agent against a curated dataset before deployment"
+  },
+  {
+   "name": "CI gates",
+   "type": "Concept",
+   "quote": "**CI gates enforce quality before release.** A GitHub Action runs evals on every pull request and blocks merges that drop quality below a configured threshold."
+  },
+  {
+   "name": "GitHub Action",
+   "type": "Tool",
+   "quote": "**CI gates enforce quality before release.** A GitHub Action runs evals on every pull request and blocks merges that drop quality below a configured threshold."
+  },
+  {
+   "name": "parent-child span propagation",
+   "type": "Concept",
+   "quote": "Multi-agent handoffs need parent-child span propagation."
+  },
+  {
+   "name": "multi-agent handoffs",
+   "type": "Concept",
+   "quote": "Multi-agent handoffs need parent-child span propagation."
+  }
+ ],
+ "relations": [
+  {
+   "source": "online evaluation",
+   "relation": "uses",
+   "target": "LLM-as-a-judge",
+   "quote": "**Online evaluation scores live traces.** Inline scorers, LLM-as-a-judge checks, and rule-based assertions run on live traces",
+   "verifier": "supported",
+   "verifier_reason": "LLM-as-a-judge checks run on live traces scored by online evaluation.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CI gates",
+   "relation": "uses",
+   "target": "GitHub Action",
+   "quote": "**CI gates enforce quality before release.** A GitHub Action runs evals on every pull request and blocks merges that drop quality below a configured threshold.",
+   "verifier": "supported",
+   "verifier_reason": "A GitHub Action runs evals to enforce CI gates on pull requests.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "multi-agent handoffs",
+   "relation": "depends_on",
+   "target": "parent-child span propagation",
+   "quote": "Multi-agent handoffs need parent-child span propagation.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says handoffs need parent-child span propagation."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "agent observability",
+   "relation": "proposed_by",
+   "target": "Braintrust",
+   "quote": "Braintrust argues that agent observability is the layer that captures every step an AI agent takes",
+   "verifier": "co_mention",
+   "verifier_reason": "Braintrust argues about agent observability; no introduction/proposal asserted."
+  }
+ ]
+}

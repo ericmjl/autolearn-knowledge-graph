@@ -1,0 +1,54 @@
+{
+ "note": "activation-probes-detect-proxy-reward-hacking-before-gold-outcomes-degrade",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1045,
+ "completion_tokens": 1320,
+ "reasoning_tokens": 1125,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.6,
+ "completion_tokens_all": 1320,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "probe",
+   "relation": "uses",
+   "target": "residual stream",
+   "verdict": "supported",
+   "reason": "Probe reads the residual-stream direction token by token."
+  },
+  {
+   "id": 1,
+   "source": "probe",
+   "relation": "improves_on",
+   "target": "LLM monitor",
+   "verdict": "supported",
+   "reason": "Probes catch hacks the LLM monitor misses."
+  },
+  {
+   "id": 2,
+   "source": "probe",
+   "relation": "evaluated_on",
+   "target": "DeepSWE",
+   "verdict": "supported",
+   "reason": "Probe performance is reported on DeepSWE."
+  },
+  {
+   "id": 3,
+   "source": "probe",
+   "relation": "measured_by",
+   "target": "true positive rate",
+   "verdict": "co_mention",
+   "reason": "True positive rate is mentioned as a lifted metric, not as probe's measurement."
+  },
+  {
+   "id": 4,
+   "source": "Kimi K3",
+   "relation": "evaluated_on",
+   "target": "DeepSWE",
+   "verdict": "supported",
+   "reason": "Kimi K3 is named alongside DeepSWE performance."
+  }
+ ]
+}

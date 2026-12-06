@@ -1,0 +1,46 @@
+{
+ "note": "provider-patches-close-the-path-the-application-owns-the-state-boundary",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 968,
+ "completion_tokens": 936,
+ "reasoning_tokens": 767,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.0,
+ "completion_tokens_all": 936,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "August 2026 fix",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "verdict": "supported",
+   "reason": "Quote attributes the August 2026 fix to OpenAI."
+  },
+  {
+   "id": 1,
+   "source": "Stolen Thoughts attack",
+   "relation": "uses",
+   "target": "cross-model replay",
+   "verdict": "co_mention",
+   "reason": "Cross-model replay is named as part of the attack, not as a tool the attack uses."
+  },
+  {
+   "id": 2,
+   "source": "Compaction",
+   "relation": "uses",
+   "target": "decrypted reasoning",
+   "verdict": "supported",
+   "reason": "Quote says Compaction reads decrypted reasoning."
+  },
+  {
+   "id": 3,
+   "source": "session-scoped execution state",
+   "relation": "contrasts_with",
+   "target": "session-local private memory",
+   "verdict": "supported",
+   "reason": "Quote sets session-scoped execution state against session-local private memory."
+  }
+ ]
+}

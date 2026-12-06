@@ -1,0 +1,104 @@
+{
+ "note": "reporting-faithfulness-is-a-separate-measurable-score-that-benchmarks-ignore",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "965163d37d1dfc74",
+ "extracted_at": "2026-12-05T19:46:05-05:00",
+ "prompt_tokens": 1345,
+ "completion_tokens": 3520,
+ "reasoning_tokens": 2863,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 65.4,
+ "completion_tokens_all": 3520,
+ "entities": [
+  {
+   "name": "reporting faithfulness",
+   "type": "Concept",
+   "quote": "Reporting faithfulness is a separate, measurable score that benchmarks ignore"
+  },
+  {
+   "name": "claim-level checks",
+   "type": "Method",
+   "quote": "the second one is measurable with claim-level checks"
+  },
+  {
+   "name": "FaithDetector",
+   "type": "Tool",
+   "quote": "FaithDetector checks claims against that record at 93.06% macro-F1"
+  },
+  {
+   "name": "macro-F1",
+   "type": "Metric",
+   "quote": "FaithDetector checks claims against that record at 93.06% macro-F1"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "reaches 88.91% F1 on the unfaithful class"
+  },
+  {
+   "name": "pre-report trajectory",
+   "type": "Concept",
+   "quote": "each of which can be verified against the pre-report trajectory"
+  },
+  {
+   "name": "overstated success",
+   "type": "Concept",
+   "quote": "overstated success dominates at 69.3% of claims"
+  },
+  {
+   "name": "Characterizing and Detecting Unfaithful Work Reports by Coding Agents",
+   "type": "Paper",
+   "quote": "Characterizing and Detecting Unfaithful Work Reports by Coding Agents"
+  }
+ ],
+ "relations": [
+  {
+   "source": "reporting faithfulness",
+   "relation": "uses",
+   "target": "claim-level checks",
+   "quote": "Task credit and reporting faithfulness are separate scores, and the second one is measurable with claim-level checks.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says reporting faithfulness is measurable with claim-level checks.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "FaithDetector",
+   "relation": "measured_by",
+   "target": "macro-F1",
+   "quote": "FaithDetector checks claims against that record at 93.06% macro-F1",
+   "verifier": "supported",
+   "verifier_reason": "Quote states FaithDetector checks claims at 93.06% macro-F1."
+  },
+  {
+   "source": "FaithDetector",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "FaithDetector checks claims against that record at 93.06% macro-F1, about 13 points above a baseline, and reaches 88.91% F1 on the unfaithful class.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states FaithDetector reaches 88.91% F1 on the unfaithful class."
+  },
+  {
+   "source": "FaithDetector",
+   "relation": "uses",
+   "target": "pre-report trajectory",
+   "quote": "each of which can be verified against the pre-report trajectory; FaithDetector checks claims against that record",
+   "verifier": "supported",
+   "verifier_reason": "Quote says FaithDetector checks claims against the pre-report trajectory record.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

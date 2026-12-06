@@ -1,0 +1,70 @@
+{
+ "note": "choose-verifiers-by-decoupled-evidence-not-aggregate-recall",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1163,
+ "completion_tokens": 895,
+ "reasoning_tokens": 595,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.9,
+ "completion_tokens_all": 895,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Verification Trap",
+   "relation": "depends_on",
+   "target": "false premise",
+   "verdict": "supported",
+   "reason": "Quote defines the trap as occurring when generator and verifier share a false premise."
+  },
+  {
+   "id": 1,
+   "source": "Codex 5.6 Sol",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote states Codex 5.6 Sol scores 0.72 AUROC."
+  },
+  {
+   "id": 2,
+   "source": "Fable 5 med",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote states Fable 5 med reaches 0.85 AUROC."
+  },
+  {
+   "id": 3,
+   "source": "Codex 5.6 Sol",
+   "relation": "contrasts_with",
+   "target": "Fable 5 med",
+   "verdict": "supported",
+   "reason": "Quote contrasts Codex 5.6 Sol with Fable 5 med via \"while\"."
+  },
+  {
+   "id": 4,
+   "source": "gold-free verifier-visible features",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote states features predict the trap at 0.846 AUROC."
+  },
+  {
+   "id": 5,
+   "source": "premise-agnostic robustness auditors",
+   "relation": "improves_on",
+   "target": "coupled scaling",
+   "verdict": "supported",
+   "reason": "Quote says auditors recover substantial headroom where coupled scaling recovers little."
+  },
+  {
+   "id": 6,
+   "source": "decoupled evidence channel",
+   "relation": "contrasts_with",
+   "target": "verifier-visible verdicts",
+   "verdict": "supported",
+   "reason": "Quote sets decoupled evidence channel against trusting verifier-visible verdicts."
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "note": "task-properties-not-agent-count-decide-when-multi-agent-complexity-pays",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "718221b74deb636a",
+ "extracted_at": "2026-12-05T23:47:47-05:00",
+ "prompt_tokens": 1382,
+ "completion_tokens": 4651,
+ "reasoning_tokens": 3571,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 81.5,
+ "completion_tokens_all": 4651,
+ "entities": [
+  {
+   "name": "MIT Media Lab controlled study",
+   "type": "Paper",
+   "quote": "The MIT Media Lab controlled study (Nature Machine Intelligence, 2026) holds task prompts, tools, and per-system compute budgets constant"
+  },
+  {
+   "name": "Google Research scaling study",
+   "type": "Paper",
+   "quote": "According to the Google Research scaling study, the task-level evidence is that parallelizable structured domains such as Finance Agent reach +80.8% with centralized coordination"
+  },
+  {
+   "name": "MIT Media Lab",
+   "type": "Organization",
+   "quote": "The MIT Media Lab controlled study (Nature Machine Intelligence, 2026)"
+  },
+  {
+   "name": "Google Research",
+   "type": "Organization",
+   "quote": "According to the Google Research scaling study"
+  },
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "the threshold matches the sign of the multi-agent effect in 94% of validation configurations on SWE-bench Verified and Terminal-Bench"
+  },
+  {
+   "name": "Terminal-Bench",
+   "type": "Dataset",
+   "quote": "the threshold matches the sign of the multi-agent effect in 94% of validation configurations on SWE-bench Verified and Terminal-Bench"
+  },
+  {
+   "name": "Finance Agent",
+   "type": "Tool",
+   "quote": "parallelizable structured domains such as Finance Agent reach +80.8% with centralized coordination"
+  },
+  {
+   "name": "PlanCraft",
+   "type": "Method",
+   "quote": "sequential PlanCraft planning degrades 39-70% across variants"
+  },
+  {
+   "name": "centralized coordination",
+   "type": "Method",
+   "quote": "Finance Agent reach +80.8% with centralized coordination"
+  },
+  {
+   "name": "independent agents",
+   "type": "Concept",
+   "quote": "Independent agents amplify errors 17.2x vs 4.4x for centralized coordination"
+  },
+  {
+   "name": "capability-saturation threshold",
+   "type": "Concept",
+   "quote": "Baselines above a ~45% capability-saturation threshold predict zero-to-negative gains"
+  },
+  {
+   "name": "decomposability",
+   "type": "Concept",
+   "quote": "the boundary is set by decomposability, tool density, and the baseline's headroom above the threshold"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Finance Agent",
+   "relation": "uses",
+   "target": "centralized coordination",
+   "quote": "Finance Agent reach +80.8% with centralized coordination",
+   "verifier": "supported",
+   "verifier_reason": "Finance Agent reaches +80.8% with centralized coordination, implying it uses it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Finance Agent",
+   "relation": "contrasts_with",
+   "target": "PlanCraft",
+   "quote": "Finance Agent reach +80.8% with centralized coordination, while sequential PlanCraft planning degrades 39-70% across variants",
+   "verifier": "supported",
+   "verifier_reason": "Finance Agent is set against sequential PlanCraft planning via 'while'."
+  },
+  {
+   "source": "independent agents",
+   "relation": "contrasts_with",
+   "target": "centralized coordination",
+   "quote": "Independent agents amplify errors 17.2x vs 4.4x for centralized coordination",
+   "verifier": "supported",
+   "verifier_reason": "Independent agents vs centralized coordination, with error amplification compared."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Finance Agent",
+    "relation": "measured_by",
+    "target": "+80.8%",
+    "quote": "Finance Agent reach +80.8% with centralized coordination"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "PlanCraft",
+    "relation": "measured_by",
+    "target": "39-70%",
+    "quote": "sequential PlanCraft planning degrades 39-70% across variants"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "independent agents",
+    "relation": "measured_by",
+    "target": "17.2x",
+    "quote": "Independent agents amplify errors 17.2x vs 4.4x for centralized coordination"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "MIT Media Lab controlled study",
+   "relation": "proposed_by",
+   "target": "MIT Media Lab",
+   "quote": "The MIT Media Lab controlled study (Nature Machine Intelligence, 2026)",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only names the study; no introduction/proposal asserted."
+  },
+  {
+   "source": "Google Research scaling study",
+   "relation": "proposed_by",
+   "target": "Google Research",
+   "quote": "According to the Google Research scaling study",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only cites the study; no proposal relation asserted."
+  }
+ ]
+}

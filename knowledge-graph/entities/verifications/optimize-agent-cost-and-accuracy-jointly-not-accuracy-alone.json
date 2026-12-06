@@ -1,0 +1,46 @@
+{
+ "note": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 993,
+ "completion_tokens": 415,
+ "reasoning_tokens": 258,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.8,
+ "completion_tokens_all": 415,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LATS",
+   "relation": "evaluated_on",
+   "target": "HumanEval",
+   "verdict": "supported",
+   "reason": "Quote states LATS scored on HumanEval."
+  },
+  {
+   "id": 1,
+   "source": "GPT-4",
+   "relation": "evaluated_on",
+   "target": "HumanEval",
+   "verdict": "supported",
+   "reason": "Quote states direct GPT-4 scored on HumanEval."
+  },
+  {
+   "id": 2,
+   "source": "LATS",
+   "relation": "contrasts_with",
+   "target": "GPT-4",
+   "verdict": "supported",
+   "reason": "Quote sets LATS and direct GPT-4 scores against each other."
+  },
+  {
+   "id": 3,
+   "source": "Building effective agents (Anthropic)",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "co_mention",
+   "reason": "Quote only mentions the title; no introduction relation asserted."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-evaluation-drift",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 873,
+ "completion_tokens": 187,
+ "reasoning_tokens": 107,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 3.8,
+ "completion_tokens_all": 187,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Evaluation drift",
+   "relation": "contrasts_with",
+   "target": "Data drift",
+   "verdict": "supported",
+   "reason": "Quote explicitly distinguishes evaluation drift from data drift."
+  },
+  {
+   "id": 1,
+   "source": "Evaluation drift",
+   "relation": "contrasts_with",
+   "target": "Model drift",
+   "verdict": "supported",
+   "reason": "Quote explicitly distinguishes evaluation drift from model drift."
+  }
+ ]
+}

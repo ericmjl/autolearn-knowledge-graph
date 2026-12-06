@@ -1,0 +1,130 @@
+{
+ "note": "threshold-tuning-survives-rare-failures-only-with-deliberate-oversampling",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f4b105d932ae865e",
+ "extracted_at": "2026-12-06T00:12:02-05:00",
+ "prompt_tokens": 1427,
+ "completion_tokens": 5744,
+ "reasoning_tokens": 4872,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 109.1,
+ "completion_tokens_all": 5744,
+ "entities": [
+  {
+   "name": "threshold tuning",
+   "type": "Concept",
+   "quote": "Threshold tuning survives rare failures only when the calibration set oversamples them"
+  },
+  {
+   "name": "calibration set",
+   "type": "Concept",
+   "quote": "only when the calibration set oversamples them"
+  },
+  {
+   "name": "false-negative rate",
+   "type": "Metric",
+   "quote": "without enough failures in the set, the false-negative rate is invisible"
+  },
+  {
+   "name": "chance-corrected kappa",
+   "type": "Metric",
+   "quote": "chance-corrected kappa, not raw accuracy, is needed"
+  },
+  {
+   "name": "raw accuracy",
+   "type": "Metric",
+   "quote": "chance-corrected kappa, not raw accuracy, is needed"
+  },
+  {
+   "name": "MLflow",
+   "type": "Tool",
+   "quote": "The MLflow calibration guide makes the requirement concrete"
+  },
+  {
+   "name": "Platt scaling",
+   "type": "Method",
+   "quote": "calibration checks, and Platt scaling when calibration is poor"
+  },
+  {
+   "name": "stratified cross-validation",
+   "type": "Method",
+   "quote": "stratified cross-validation over saved scores"
+  },
+  {
+   "name": "natural production distribution",
+   "type": "Concept",
+   "quote": "It assumed labels drawn from the natural production distribution"
+  },
+  {
+   "name": "rebalanced data",
+   "type": "Concept",
+   "quote": "tune on the rebalanced data"
+  },
+  {
+   "name": "holdout",
+   "type": "Concept",
+   "quote": "validate on an untouched holdout that reflects the natural distribution"
+  },
+  {
+   "name": "confusion matrix",
+   "type": "Concept",
+   "quote": "Read the confusion matrix, not the summary"
+  }
+ ],
+ "relations": [
+  {
+   "source": "threshold tuning",
+   "relation": "depends_on",
+   "target": "calibration set",
+   "quote": "Threshold tuning survives rare failures only when the calibration set oversamples them",
+   "verifier": "supported",
+   "verifier_reason": "Quote says threshold tuning survives only when calibration set oversamples rare failures."
+  },
+  {
+   "source": "chance-corrected kappa",
+   "relation": "contrasts_with",
+   "target": "raw accuracy",
+   "quote": "chance-corrected kappa, not raw accuracy, is needed because raw agreement flatters a judge that always says good on a 95%-good set",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets chance-corrected kappa against raw accuracy as alternatives."
+  },
+  {
+   "source": "holdout",
+   "relation": "depends_on",
+   "target": "natural production distribution",
+   "quote": "It assumed labels drawn from the natural production distribution and graded the judge on that same distribution. The new source shows the two moving parts must be fixed in order: resample the set for rare failures, tune on the rebalanced data, then validate on an untouched holdout that reflects the natural distribution",
+   "verifier": "supported",
+   "verifier_reason": "Quote says holdout must reflect the natural distribution."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "MLflow",
+   "relation": "uses",
+   "target": "false-negative rate",
+   "quote": "The MLflow calibration guide makes the requirement concrete: if failures are rare, you need enough of them in the set to estimate the false-negative rate at all",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions MLflow guide and false-negative rate, but does not say MLflow uses it.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "threshold tuning",
+   "relation": "depends_on",
+   "target": "false-negative rate",
+   "quote": "Threshold tuning survives rare failures only when the calibration set oversamples them; without enough failures in the set, the false-negative rate is invisible",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote links failures/FNR indirectly, not threshold tuning depending on FNR."
+  }
+ ]
+}

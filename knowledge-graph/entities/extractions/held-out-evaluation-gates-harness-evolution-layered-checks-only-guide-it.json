@@ -1,0 +1,126 @@
+{
+ "note": "held-out-evaluation-gates-harness-evolution-layered-checks-only-guide-it",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6e6dfb90c9ec76d7",
+ "extracted_at": "2026-12-04T09:21:05-05:00",
+ "prompt_tokens": 1451,
+ "completion_tokens": 4706,
+ "reasoning_tokens": 3886,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 84.1,
+ "completion_tokens_all": 4706,
+ "entities": [
+  {
+   "name": "harness evolution",
+   "type": "Concept",
+   "quote": "Held-out evaluation gates harness evolution, layered checks only guide it"
+  },
+  {
+   "name": "harness optimization",
+   "type": "Concept",
+   "quote": "Harness optimization is gated by held-out evaluation, not by the checks the harness itself runs."
+  },
+  {
+   "name": "held-out evaluation",
+   "type": "Concept",
+   "quote": "Layered evals tell you the harness is sound; held-out evaluation tells you it improved."
+  },
+  {
+   "name": "layered evals",
+   "type": "Method",
+   "quote": "Layered evals (unit tests, model eval, A/B) deliver cheap, frequent signal inside the product loop"
+  },
+  {
+   "name": "HarnessOpt-Bench",
+   "type": "Dataset",
+   "quote": "HarnessOpt-Bench pins this split: development feedback supports diagnosis, validation feedback supports selection, and the test partition stays inaccessible throughout search"
+  },
+  {
+   "name": "evolver loop",
+   "type": "Concept",
+   "quote": "The harness-evolution note ties this to the evolver loop: self-verifying agents need fast, oracle-backed loops"
+  },
+  {
+   "name": "self-verifying agents",
+   "type": "Concept",
+   "quote": "The harness-evolution note ties this to the evolver loop: self-verifying agents need fast, oracle-backed loops"
+  },
+  {
+   "name": "case passes",
+   "type": "Concept",
+   "quote": "with the optimizer budget measured in case passes"
+  },
+  {
+   "name": "evaluation calls",
+   "type": "Concept",
+   "quote": "HarnessOpt-Bench finds the median optimizer uses 8 evaluation calls (4%) but 82% of its case-pass allowance"
+  }
+ ],
+ "relations": [
+  {
+   "source": "harness evolution",
+   "relation": "depends_on",
+   "target": "held-out evaluation",
+   "quote": "Held-out evaluation gates harness evolution, layered checks only guide it",
+   "verifier": "supported",
+   "verifier_reason": "Quote says held-out evaluation gates harness evolution."
+  },
+  {
+   "source": "harness optimization",
+   "relation": "depends_on",
+   "target": "held-out evaluation",
+   "quote": "Harness optimization is gated by held-out evaluation, not by the checks the harness itself runs.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says harness optimization is gated by held-out evaluation."
+  },
+  {
+   "source": "layered evals",
+   "relation": "contrasts_with",
+   "target": "held-out evaluation",
+   "quote": "Layered evals tell you the harness is sound; held-out evaluation tells you it improved.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts layered evals and held-out evaluation by purpose."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "case passes",
+   "from": "Metric",
+   "to": "Concept"
+  },
+  {
+   "name": "evaluation calls",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 5
+ },
+ "checks_version": "c3",
+ "rejected_by_verifier": [
+  {
+   "source": "HarnessOpt-Bench",
+   "relation": "uses",
+   "target": "case passes",
+   "quote": "HarnessOpt-Bench pins this split: development feedback supports diagnosis, validation feedback supports selection, and the test partition stays inaccessible throughout search, with the optimizer budget measured in case passes.",
+   "verifier": "co_mention",
+   "verifier_reason": "Case passes are the optimizer budget metric, not something HarnessOpt-Bench uses."
+  },
+  {
+   "source": "HarnessOpt-Bench",
+   "relation": "uses",
+   "target": "evaluation calls",
+   "quote": "HarnessOpt-Bench finds the median optimizer uses 8 evaluation calls (4%) but 82% of its case-pass allowance",
+   "verifier": "co_mention",
+   "verifier_reason": "The median optimizer uses evaluation calls; HarnessOpt-Bench only reports this."
+  }
+ ]
+}

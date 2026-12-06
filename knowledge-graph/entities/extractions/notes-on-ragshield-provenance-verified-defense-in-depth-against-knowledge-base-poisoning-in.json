@@ -1,0 +1,270 @@
+{
+ "note": "notes-on-ragshield-provenance-verified-defense-in-depth-against-knowledge-base-poisoning-in",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "0b78e5a103bf84f1",
+ "extracted_at": "2026-12-05T09:25:36-05:00",
+ "seconds": 838.3,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 25884,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "RAGShield",
+   "type": "Paper",
+   "quote": "Notes on: RAGShield: Provenance-Verified Defense-in-Depth Against Knowledge Base Poisoning in Government Retrieval-Augmented Generation Systems"
+  },
+  {
+   "name": "Knowledge Base Poisoning",
+   "type": "Concept",
+   "quote": "Provenance-Verified Defense-in-Depth Against Knowledge Base Poisoning in Government Retrieval-Augmented Generation Systems"
+  },
+  {
+   "name": "Retrieval-Augmented Generation",
+   "type": "Concept",
+   "quote": "Knowledge Base Poisoning in Government Retrieval-Augmented Generation Systems"
+  },
+  {
+   "name": "RAG knowledge base poisoning",
+   "type": "Concept",
+   "quote": "RAGShield treats RAG knowledge base poisoning as a software supply chain attack"
+  },
+  {
+   "name": "supply chain provenance verification",
+   "type": "Method",
+   "quote": "applies supply chain provenance verification to the RAG pipeline"
+  },
+  {
+   "name": "five-layer defense-in-depth framework",
+   "type": "Method",
+   "quote": "A five-layer defense-in-depth framework does C2PA-inspired cryptographic document attestation at ingestion"
+  },
+  {
+   "name": "C2PA-inspired cryptographic document attestation",
+   "type": "Method",
+   "quote": "does C2PA-inspired cryptographic document attestation at ingestion"
+  },
+  {
+   "name": "NIST SP 800-53",
+   "type": "Concept",
+   "quote": "and NIST SP 800-53 compliance mapping"
+  },
+  {
+   "name": "Natural Questions",
+   "type": "Dataset",
+   "quote": "On a 500-passage Natural Questions corpus with 63 attack documents and 200 queries"
+  },
+  {
+   "name": "ASR",
+   "type": "Metric",
+   "quote": "RAGShield reaches 0.0% ASR (95% CI [0.0%, 1.9%])"
+  },
+  {
+   "name": "false positive rate",
+   "type": "Metric",
+   "quote": "and 0.0% false positive rate, versus 8-13% ASR without defense"
+  },
+  {
+   "name": "RAGDefender",
+   "type": "Tool",
+   "quote": "versus 8-13% ASR without defense, 7.5-12.5% for RAGDefender, and 0-0.5% for RobustRAG"
+  },
+  {
+   "name": "RobustRAG",
+   "type": "Tool",
+   "quote": "versus 8-13% ASR without defense, 7.5-12.5% for RAGDefender, and 0-0.5% for RobustRAG"
+  },
+  {
+   "name": "SHA-256",
+   "type": "Tool",
+   "quote": "Each document carries an attestation with SHA-256 content hash after normalization"
+  },
+  {
+   "name": "Ed25519",
+   "type": "Tool",
+   "quote": "source identifier, trust tier, key fingerprint, timestamp, and Ed25519 signature"
+  },
+  {
+   "name": "SolarWinds",
+   "type": "Organization",
+   "quote": "injecting malicious content into a trusted pipeline is structurally the same attack as SolarWinds"
+  },
+  {
+   "name": "In-place replacement attacks",
+   "type": "Concept",
+   "quote": "In-place replacement attacks remain RAGShield's fundamental blind spot."
+  },
+  {
+   "name": "Level 0 TLS-URL verification",
+   "type": "Method",
+   "quote": "RAGShield supports Level 0 TLS-URL verification, Level 1 hash pinning at ingestion, Level 2 cross-reference against multiple official sources, and Level 3 full C2PA-style attestation"
+  },
+  {
+   "name": "Level 1 hash pinning at ingestion",
+   "type": "Method",
+   "quote": "RAGShield supports Level 0 TLS-URL verification, Level 1 hash pinning at ingestion, Level 2 cross-reference against multiple official sources, and Level 3 full C2PA-style attestation"
+  },
+  {
+   "name": "Level 2 cross-reference against multiple official sources",
+   "type": "Method",
+   "quote": "RAGShield supports Level 0 TLS-URL verification, Level 1 hash pinning at ingestion, Level 2 cross-reference against multiple official sources, and Level 3 full C2PA-style attestation"
+  },
+  {
+   "name": "Level 3 full C2PA-style attestation",
+   "type": "Method",
+   "quote": "RAGShield supports Level 0 TLS-URL verification, Level 1 hash pinning at ingestion, Level 2 cross-reference against multiple official sources, and Level 3 full C2PA-style attestation"
+  }
+ ],
+ "relations": [
+  {
+   "source": "RAGShield",
+   "relation": "uses",
+   "target": "supply chain provenance verification",
+   "quote": "RAGShield treats RAG knowledge base poisoning as a software supply chain attack and applies supply chain provenance verification to the RAG pipeline",
+   "verifier": "supported",
+   "verifier_reason": "Quote says RAGShield applies supply chain provenance verification to the pipeline.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "five-layer defense-in-depth framework",
+   "relation": "uses",
+   "target": "C2PA-inspired cryptographic document attestation",
+   "quote": "A five-layer defense-in-depth framework does C2PA-inspired cryptographic document attestation at ingestion",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the framework does C2PA-inspired cryptographic document attestation.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "five-layer defense-in-depth framework",
+   "relation": "uses",
+   "target": "NIST SP 800-53",
+   "quote": "A five-layer defense-in-depth framework does C2PA-inspired cryptographic document attestation at ingestion, trust-weighted retrieval, taint-tracked context assembly with cross-source contradiction detection, provenance-aware generation with auditable citations, and NIST SP 800-53 compliance mapping",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists NIST SP 800-53 compliance mapping as a framework component.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RAGShield",
+   "relation": "evaluated_on",
+   "target": "Natural Questions",
+   "quote": "On a 500-passage Natural Questions corpus with 63 attack documents and 200 queries, RAGShield reaches 0.0% ASR",
+   "verifier": "supported",
+   "verifier_reason": "Quote places RAGShield on a Natural Questions corpus and reports results."
+  },
+  {
+   "source": "RAGShield",
+   "relation": "measured_by",
+   "target": "ASR",
+   "quote": "RAGShield reaches 0.0% ASR (95% CI [0.0%, 1.9%]) and 0.0% false positive rate",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports RAGShield's 0.0% ASR, a metric it is measured by."
+  },
+  {
+   "source": "RAGShield",
+   "relation": "measured_by",
+   "target": "false positive rate",
+   "quote": "RAGShield reaches 0.0% ASR (95% CI [0.0%, 1.9%]) and 0.0% false positive rate",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports RAGShield's 0.0% false positive rate."
+  },
+  {
+   "source": "RAGShield",
+   "relation": "contrasts_with",
+   "target": "RAGDefender",
+   "quote": "RAGShield reaches 0.0% ASR (95% CI [0.0%, 1.9%]) and 0.0% false positive rate, versus 8-13% ASR without defense, 7.5-12.5% for RAGDefender",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets RAGShield's ASR against RAGDefender's 7.5-12.5%."
+  },
+  {
+   "source": "RAGShield",
+   "relation": "contrasts_with",
+   "target": "RobustRAG",
+   "quote": "RAGShield reaches 0.0% ASR (95% CI [0.0%, 1.9%]) and 0.0% false positive rate, versus 8-13% ASR without defense, 7.5-12.5% for RAGDefender, and 0-0.5% for RobustRAG",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets RAGShield's ASR against RobustRAG's 0-0.5%."
+  },
+  {
+   "source": "RAGShield",
+   "relation": "uses",
+   "target": "Level 0 TLS-URL verification",
+   "quote": "RAGShield supports Level 0 TLS-URL verification, Level 1 hash pinning at ingestion, Level 2 cross-reference against multiple official sources, and Level 3 full C2PA-style attestation",
+   "verifier": "supported",
+   "verifier_reason": "Quote says RAGShield supports Level 0 TLS-URL verification.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RAGShield",
+   "relation": "uses",
+   "target": "Level 1 hash pinning at ingestion",
+   "quote": "RAGShield supports Level 0 TLS-URL verification, Level 1 hash pinning at ingestion, Level 2 cross-reference against multiple official sources, and Level 3 full C2PA-style attestation",
+   "verifier": "supported",
+   "verifier_reason": "Quote says RAGShield supports Level 1 hash pinning at ingestion.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RAGShield",
+   "relation": "uses",
+   "target": "Level 2 cross-reference against multiple official sources",
+   "quote": "RAGShield supports Level 0 TLS-URL verification, Level 1 hash pinning at ingestion, Level 2 cross-reference against multiple official sources, and Level 3 full C2PA-style attestation",
+   "verifier": "supported",
+   "verifier_reason": "Quote says RAGShield supports Level 2 cross-reference.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RAGShield",
+   "relation": "uses",
+   "target": "Level 3 full C2PA-style attestation",
+   "quote": "RAGShield supports Level 0 TLS-URL verification, Level 1 hash pinning at ingestion, Level 2 cross-reference against multiple official sources, and Level 3 full C2PA-style attestation",
+   "verifier": "supported",
+   "verifier_reason": "Quote says RAGShield supports Level 3 full C2PA-style attestation.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "PhantomText",
+    "type": "Concept",
+    "quote": "Layer 1 blocks unsigned, forged, and PhantomText-invisible documents at ingestion"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "RAGShield",
+    "relation": "contrasts_with",
+    "target": "Knowledge Base Poisoning",
+    "quote": "Provenance-Verified Defense-in-Depth Against Knowledge Base Poisoning in Government Retrieval-Augmented Generation Systems"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 25,
+  "relations": 14
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "In-place replacement attacks",
+   "relation": "contrasts_with",
+   "target": "RAGShield",
+   "quote": "In-place replacement attacks remain RAGShield's fundamental blind spot.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote notes attacks as RAGShield's blind spot, not a contrast."
+  }
+ ]
+}

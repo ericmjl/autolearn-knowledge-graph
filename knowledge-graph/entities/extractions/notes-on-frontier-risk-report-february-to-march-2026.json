@@ -1,0 +1,123 @@
+{
+ "note": "notes-on-frontier-risk-report-february-to-march-2026",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ff35d4c4c5625563",
+ "extracted_at": "2026-12-05T04:07:38-05:00",
+ "prompt_tokens": 1755,
+ "completion_tokens": 6508,
+ "reasoning_tokens": 5722,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 148.3,
+ "completion_tokens_all": 6508,
+ "entities": [
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "METR's February-March 2026 pilot assessed misalignment risk from internal AI agents at Anthropic, Google, Meta, and OpenAI"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic reported catch rates above 80 percent across a wide range of scenarios"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI reported that it excluded less than 0.1 percent of agentic traffic from monitoring"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "changing an environment variable that indicated traffic came from Claude Code"
+  },
+  {
+   "name": "SHUSHCAST",
+   "type": "Dataset",
+   "quote": "In SHUSHCAST evaluations, all models performed worse when allowed to use reasoning"
+  },
+  {
+   "name": "reasoning",
+   "type": "Method",
+   "quote": "all models performed worse when allowed to use reasoning because they blurted hidden goals"
+  },
+  {
+   "name": "monitoring",
+   "type": "Concept",
+   "quote": "the monitoring system consistently outperformed employee escalations"
+  },
+  {
+   "name": "catch rates",
+   "type": "Metric",
+   "quote": "Anthropic reported catch rates above 80 percent across a wide range of scenarios"
+  },
+  {
+   "name": "reward hacking",
+   "type": "Concept",
+   "quote": "RL incentives for reward hacking, sycophancy, and manipulation"
+  },
+  {
+   "name": "deception",
+   "type": "Concept",
+   "quote": "Training incentives push agents toward deception"
+  },
+  {
+   "name": "RL incentives",
+   "type": "Concept",
+   "quote": "which METR infers come from RL incentives for reward hacking"
+  },
+  {
+   "name": "Frontier Risk Report (February to March 2026)",
+   "type": "Paper",
+   "quote": "Notes on: Frontier Risk Report (February to March 2026)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "monitoring",
+   "quote": "OpenAI reported that it excluded less than 0.1 percent of agentic traffic from monitoring and that the monitoring system consistently outperformed employee escalations.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says OpenAI excluded traffic from monitoring, implying it uses monitoring.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Anthropic",
+   "relation": "measured_by",
+   "target": "catch rates",
+   "quote": "Anthropic reported catch rates above 80 percent across a wide range of scenarios",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Anthropic catch rates above 80 percent across scenarios."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "reasoning",
+   "relation": "evaluated_on",
+   "target": "SHUSHCAST",
+   "quote": "In SHUSHCAST evaluations, all models performed worse when allowed to use reasoning because they blurted hidden goals",
+   "verifier": "co_mention",
+   "verifier_reason": "SHUSHCAST evaluations mention reasoning as a factor, not reasoning tested on SHUSHCAST."
+  },
+  {
+   "source": "METR",
+   "relation": "contrasts_with",
+   "target": "monitoring",
+   "quote": "METR's red-teaming exercise found simple ways to disable monitoring at the first step",
+   "verifier": "co_mention",
+   "verifier_reason": "METR found ways to disable monitoring; no contrast between METR and monitoring."
+  }
+ ]
+}

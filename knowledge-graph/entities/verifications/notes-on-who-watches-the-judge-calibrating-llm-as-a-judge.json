@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-who-watches-the-judge-calibrating-llm-as-a-judge",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1022,
+ "completion_tokens": 1058,
+ "reasoning_tokens": 819,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.3,
+ "completion_tokens_all": 1058,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "judge",
+   "relation": "depends_on",
+   "target": "human-labeled ground truth",
+   "verdict": "supported",
+   "reason": "Quote says judge must be calibrated against human-labeled ground truth."
+  },
+  {
+   "id": 1,
+   "source": "judge",
+   "relation": "contrasts_with",
+   "target": "reliable oracle",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts LLM judge with reliable oracle."
+  },
+  {
+   "id": 2,
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "agreement",
+   "verdict": "supported",
+   "reason": "Quote says score the judge and measure agreement."
+  },
+  {
+   "id": 3,
+   "source": "calibration",
+   "relation": "depends_on",
+   "target": "human-scored sample",
+   "verdict": "supported",
+   "reason": "Quote defines calibration as checking judge against human-scored sample."
+  },
+  {
+   "id": 4,
+   "source": "ensemble",
+   "relation": "measured_by",
+   "target": "disagreement",
+   "verdict": "co_mention",
+   "reason": "Quote mentions ensemble and disagreement but does not say ensemble is measured by it."
+  },
+  {
+   "id": 5,
+   "source": "frozen reference set",
+   "relation": "depends_on",
+   "target": "drift",
+   "verdict": "co_mention",
+   "reason": "Quote mentions frozen reference set and drift, but not dependence on drift."
+  }
+ ]
+}

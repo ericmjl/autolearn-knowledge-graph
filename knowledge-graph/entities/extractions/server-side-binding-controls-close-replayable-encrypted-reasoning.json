@@ -1,0 +1,132 @@
+{
+ "note": "server-side-binding-controls-close-replayable-encrypted-reasoning",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "67eeaee8cc7bd153",
+ "extracted_at": "2026-12-05T21:43:05-05:00",
+ "prompt_tokens": 1602,
+ "completion_tokens": 3482,
+ "reasoning_tokens": 2560,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 64.4,
+ "completion_tokens_all": 3482,
+ "entities": [
+  {
+   "name": "Binding",
+   "type": "Concept",
+   "quote": "Binding and fingerprinting together close replayable reasoning attacks"
+  },
+  {
+   "name": "Fingerprinting",
+   "type": "Concept",
+   "quote": "Fingerprinting and binding close the same threat surface from opposite layers"
+  },
+  {
+   "name": "Replayable reasoning attacks",
+   "type": "Concept",
+   "quote": "Binding and fingerprinting together close replayable reasoning attacks"
+  },
+  {
+   "name": "GPT-6.2 Astra",
+   "type": "Tool",
+   "quote": "The 2026-11 source ties GPT-6.2 Astra and Sol reasoning to the conversation history that produced it."
+  },
+  {
+   "name": "GPT-6 Astra",
+   "type": "Tool",
+   "quote": "down from 54.0% against GPT-6 Astra with original safeguards"
+  },
+  {
+   "name": "Conversation history",
+   "type": "Concept",
+   "quote": "The 2026-11 source ties GPT-6.2 Astra and Sol reasoning to the conversation history that produced it."
+  },
+  {
+   "name": "Adversarial training",
+   "type": "Method",
+   "quote": "Adversarial training teaches the model to refuse disclosure"
+  },
+  {
+   "name": "Adaptive black-box evaluation",
+   "type": "Method",
+   "quote": "Adaptive black-box evaluation against GPT-6.2 Astra put the average attack success rate below 1%"
+  },
+  {
+   "name": "Attack success rate",
+   "type": "Metric",
+   "quote": "Adaptive black-box evaluation against GPT-6.2 Astra put the average attack success rate below 1%"
+  },
+  {
+   "name": "Input classifiers",
+   "type": "Method",
+   "quote": "Input classifiers detect attempts to extract protected reasoning"
+  },
+  {
+   "name": "Output classifiers",
+   "type": "Method",
+   "quote": "output classifiers scan assistant messages and tool-call arguments for leaks"
+  },
+  {
+   "name": "Encrypted reasoning traces",
+   "type": "Concept",
+   "quote": "encrypted reasoning traces replay as trusted state across sessions"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GPT-6.2 Astra",
+   "relation": "improves_on",
+   "target": "GPT-6 Astra",
+   "quote": "Adaptive black-box evaluation against GPT-6.2 Astra put the average attack success rate below 1% for each attack type, down from 54.0% against GPT-6 Astra with original safeguards.",
+   "verifier": "supported",
+   "verifier_reason": "Quote shows GPT-6.2 Astra lower attack success than GPT-6 Astra."
+  },
+  {
+   "source": "GPT-6.2 Astra",
+   "relation": "measured_by",
+   "target": "Attack success rate",
+   "quote": "Adaptive black-box evaluation against GPT-6.2 Astra put the average attack success rate below 1% for each attack type",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT-6.2 Astra evaluated via average attack success rate."
+  },
+  {
+   "source": "Binding",
+   "relation": "contrasts_with",
+   "target": "Fingerprinting",
+   "quote": "Fingerprinting and binding close the same threat surface from opposite layers",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets fingerprinting and binding against each other as opposite layers."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "GPT-6 Astra",
+    "relation": "measured_by",
+    "target": "Attack success rate",
+    "quote": "down from 54.0% against GPT-6 Astra with original safeguards"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "GPT-6.2 Astra",
+   "relation": "uses",
+   "target": "Conversation history",
+   "quote": "The 2026-11 source ties GPT-6.2 Astra and Sol reasoning to the conversation history that produced it.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote ties GPT-6.2 Astra to conversation history but does not say it uses it."
+  }
+ ]
+}

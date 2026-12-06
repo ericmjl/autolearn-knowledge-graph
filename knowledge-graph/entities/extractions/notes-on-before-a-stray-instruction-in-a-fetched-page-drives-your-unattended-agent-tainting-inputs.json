@@ -1,0 +1,115 @@
+{
+ "note": "notes-on-before-a-stray-instruction-in-a-fetched-page-drives-your-unattended-agent-tainting-inputs",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6ec128a7ff3a8a14",
+ "extracted_at": "2026-12-05T14:07:08-05:00",
+ "prompt_tokens": 1794,
+ "completion_tokens": 2979,
+ "reasoning_tokens": 2187,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 85.7,
+ "completion_tokens_all": 2979,
+ "entities": [
+  {
+   "name": "unattended agent",
+   "type": "Concept",
+   "quote": "The author describes a construction for an unattended agent that reads external pages: track taint per run and automatically downgrade side-effecting tools."
+  },
+  {
+   "name": "taint",
+   "type": "Concept",
+   "quote": "Any run that ingests text from an untrusted source raises a monotonic taint flag, all external text flows through a single ingest entry point, and a capability gate drops side-effecting tools"
+  },
+  {
+   "name": "ingest()",
+   "type": "Method",
+   "quote": "Web fetches, PDF reads, and MCP tool returns all pass through a single ingest() function"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "Web fetches, PDF reads, and MCP tool returns all pass through a single ingest() function"
+  },
+  {
+   "name": "capability gate",
+   "type": "Method",
+   "quote": "Any run that ingests text from an untrusted source raises a monotonic taint flag, all external text flows through a single ingest entry point, and a capability gate drops side-effecting tools"
+  },
+  {
+   "name": "content fence",
+   "type": "Method",
+   "quote": "A content fence wraps external text as data."
+  },
+  {
+   "name": "detection heuristics",
+   "type": "Method",
+   "quote": "Detection heuristics are an alarm, not a lock."
+  },
+  {
+   "name": "human review",
+   "type": "Concept",
+   "quote": "On taint, demote to human review instead of failing."
+  }
+ ],
+ "relations": [
+  {
+   "source": "unattended agent",
+   "relation": "uses",
+   "target": "taint",
+   "quote": "The author describes a construction for an unattended agent that reads external pages: track taint per run and automatically downgrade side-effecting tools.",
+   "verifier": "supported",
+   "verifier_reason": "Agent tracks taint per run, actively using taint.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "MCP",
+   "relation": "uses",
+   "target": "ingest()",
+   "quote": "Web fetches, PDF reads, and MCP tool returns all pass through a single ingest() function",
+   "verifier": "supported",
+   "verifier_reason": "MCP tool returns pass through ingest() function.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "detection heuristics",
+   "relation": "contrasts_with",
+   "target": "capability gate",
+   "quote": "Detection heuristics are an alarm, not a lock. Pattern-matching suspicious commands helps but is easily evaded by rephrasing, Base64, other languages, or images, so heuristic hits raise a loud alarm and log, while the capability gate is the thing that stops harm.",
+   "verifier": "supported",
+   "verifier_reason": "Heuristics are an alarm, gate stops harm; explicitly contrasted."
+  },
+  {
+   "source": "taint",
+   "relation": "uses",
+   "target": "human review",
+   "quote": "On taint, demote to human review instead of failing.",
+   "verifier": "supported",
+   "verifier_reason": "On taint, demote to human review instead of failing.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "capability gate",
+   "relation": "uses",
+   "target": "taint",
+   "quote": "Any run that ingests text from an untrusted source raises a monotonic taint flag, all external text flows through a single ingest entry point, and a capability gate drops side-effecting tools",
+   "verifier": "co_mention",
+   "verifier_reason": "Taint flag and capability gate mentioned together; gate does not use taint."
+  }
+ ]
+}

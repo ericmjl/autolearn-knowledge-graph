@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-fresh-memory-stale-plans-dependency-scoped-validation-for-distributed-llm-agent-memory",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1034,
+ "completion_tokens": 989,
+ "reasoning_tokens": 797,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.6,
+ "completion_tokens_all": 989,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "PlanFence",
+   "relation": "improves_on",
+   "target": "freshness-only executor",
+   "verdict": "supported",
+   "reason": "Quote contrasts PlanFence's clean completion with freshness-only executor's obsolete actions."
+  },
+  {
+   "id": 1,
+   "source": "freshness-only executor",
+   "relation": "contrasts_with",
+   "target": "centralized lineage",
+   "verdict": "supported",
+   "reason": "Freshness-only executor is set against centralized lineage (and PlanFence) in the same clause."
+  },
+  {
+   "id": 2,
+   "source": "owner-head freshness",
+   "relation": "contrasts_with",
+   "target": "centralized lineage",
+   "verdict": "supported",
+   "reason": "Owner-head freshness failed all tasks while centralized lineage completed 30/30."
+  },
+  {
+   "id": 3,
+   "source": "PlanFence",
+   "relation": "measured_by",
+   "target": "stall",
+   "verdict": "supported",
+   "reason": "Quote reports PlanFence lowering median stall, a metric it is scored by."
+  }
+ ]
+}

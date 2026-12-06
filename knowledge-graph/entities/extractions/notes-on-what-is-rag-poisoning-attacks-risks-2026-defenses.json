@@ -1,0 +1,131 @@
+{
+ "note": "notes-on-what-is-rag-poisoning-attacks-risks-2026-defenses",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a42f8ceb91805b8a",
+ "extracted_at": "2026-12-05T14:15:05-05:00",
+ "prompt_tokens": 1562,
+ "completion_tokens": 3600,
+ "reasoning_tokens": 2701,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 66.8,
+ "completion_tokens_all": 3600,
+ "entities": [
+  {
+   "name": "RAG poisoning",
+   "type": "Concept",
+   "quote": "RAG poisoning is an integrity attack on the retrieval corpus, not the model"
+  },
+  {
+   "name": "prompt injection",
+   "type": "Concept",
+   "quote": "prompt injection (hijacks instructions rather than facts)"
+  },
+  {
+   "name": "training poisoning",
+   "type": "Concept",
+   "quote": "Training poisoning corrupts the model before ship"
+  },
+  {
+   "name": "CorruptRAG",
+   "type": "Paper",
+   "quote": "The 2025 CorruptRAG research showed one injected text per query can achieve high success rates"
+  },
+  {
+   "name": "RAGuard",
+   "type": "Tool",
+   "quote": "detection filters like RAGuard stop far more real attacks than any model tweak"
+  },
+  {
+   "name": "OWASP",
+   "type": "Organization",
+   "quote": "OWASP tracks LLM04 (Data and Model Poisoning) and LLM08 (Vector and Embedding Weaknesses)"
+  },
+  {
+   "name": "LLM04",
+   "type": "Concept",
+   "quote": "OWASP tracks LLM04 (Data and Model Poisoning) and LLM08 (Vector and Embedding Weaknesses)"
+  },
+  {
+   "name": "LLM08",
+   "type": "Concept",
+   "quote": "OWASP tracks LLM04 (Data and Model Poisoning) and LLM08 (Vector and Embedding Weaknesses)"
+  },
+  {
+   "name": "AgentPoison",
+   "type": "Method",
+   "quote": "agent-memory poisoning (AgentPoison, MINJA) plants corruption that persists between sessions"
+  },
+  {
+   "name": "MINJA",
+   "type": "Method",
+   "quote": "agent-memory poisoning (AgentPoison, MINJA) plants corruption that persists between sessions"
+  },
+  {
+   "name": "agent-memory poisoning",
+   "type": "Concept",
+   "quote": "agent-memory poisoning (AgentPoison, MINJA) plants corruption that persists between sessions across agent memory stores"
+  },
+  {
+   "name": "MCP tools",
+   "type": "Tool",
+   "quote": "attack surfaces (internal wikis, public web, agent memory, MCP tools)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "RAG poisoning",
+   "relation": "contrasts_with",
+   "target": "prompt injection",
+   "quote": "RAG poisoning is distinct from prompt injection and training poisoning.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says RAG poisoning is distinct from prompt injection."
+  },
+  {
+   "source": "RAG poisoning",
+   "relation": "contrasts_with",
+   "target": "training poisoning",
+   "quote": "Training poisoning corrupts the model before ship; prompt injection hijacks instructions while RAG poisoning corrupts facts.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets training poisoning and RAG poisoning against each other as distinct corruptions."
+  },
+  {
+   "source": "AgentPoison",
+   "relation": "part_of",
+   "target": "agent-memory poisoning",
+   "quote": "agent-memory poisoning (AgentPoison, MINJA) plants corruption that persists between sessions across agent memory stores.",
+   "verifier": "supported",
+   "verifier_reason": "AgentPoison is given as an instance of agent-memory poisoning."
+  },
+  {
+   "source": "MINJA",
+   "relation": "part_of",
+   "target": "agent-memory poisoning",
+   "quote": "agent-memory poisoning (AgentPoison, MINJA) plants corruption that persists between sessions across agent memory stores.",
+   "verifier": "supported",
+   "verifier_reason": "MINJA is given as an instance of agent-memory poisoning."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "RAGuard",
+    "relation": "part_of",
+    "target": "detection filters",
+    "quote": "detection filters like RAGuard stop far more real attacks than any model tweak"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

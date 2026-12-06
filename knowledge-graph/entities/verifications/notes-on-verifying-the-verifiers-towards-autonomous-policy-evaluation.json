@@ -1,0 +1,158 @@
+{
+ "note": "notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation",
+ "verifier_version": "v2",
+ "candidates": 18,
+ "prompt_tokens": 1878,
+ "completion_tokens": 2941,
+ "reasoning_tokens": 2248,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 59.3,
+ "completion_tokens_all": 2941,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Project APE",
+   "relation": "proposed_by",
+   "target": "Social Catalyst Lab",
+   "verdict": "co_mention",
+   "reason": "Parenthetical affiliation only; no introduction asserted."
+  },
+  {
+   "id": 1,
+   "source": "Project APE",
+   "relation": "proposed_by",
+   "target": "University of Zurich",
+   "verdict": "co_mention",
+   "reason": "Parenthetical affiliation only; no introduction asserted."
+  },
+  {
+   "id": 2,
+   "source": "Project APE",
+   "relation": "uses",
+   "target": "deterministic matcher",
+   "verdict": "supported",
+   "reason": "Quote says scoring detectors with a deterministic matcher."
+  },
+  {
+   "id": 3,
+   "source": "deterministic matcher",
+   "relation": "contrasts_with",
+   "target": "LLM judge",
+   "verdict": "supported",
+   "reason": "“instead of” sets deterministic matcher against LLM judge."
+  },
+  {
+   "id": 4,
+   "source": "Codex 5.6 Sol",
+   "relation": "measured_by",
+   "target": "detection recall",
+   "verdict": "supported",
+   "reason": "Codex 5.6 Sol high tied to 99% detection recall."
+  },
+  {
+   "id": 5,
+   "source": "Codex 5.5",
+   "relation": "measured_by",
+   "target": "Wilson interval",
+   "verdict": "co_mention",
+   "reason": "Wilson interval is reported as uncertainty, not the measurement target."
+  },
+  {
+   "id": 6,
+   "source": "Codex 5.6 Sol",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "Codex 5.6 Sol recall rises 94.5% to 99%."
+  },
+  {
+   "id": 7,
+   "source": "Codex 5.5",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "Codex 5.5 recall rises 88.5% to 96.5%."
+  },
+  {
+   "id": 8,
+   "source": "Sonnet 4.6",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "Sonnet 4.6 recall rises 72% to 83.5%."
+  },
+  {
+   "id": 9,
+   "source": "Codex 5.6 Sol",
+   "relation": "evaluated_on",
+   "target": "single-error pool",
+   "verdict": "supported",
+   "reason": "Codex 5.6 Sol high reached 99% on single-error pool."
+  },
+  {
+   "id": 10,
+   "source": "Ensembles",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "Ensemble reaches 99.3% recall."
+  },
+  {
+   "id": 11,
+   "source": "paper-code inconsistency",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "Paper-code inconsistency has 48% recall."
+  },
+  {
+   "id": 12,
+   "source": "Ensembles",
+   "relation": "contrasts_with",
+   "target": "redundancy",
+   "verdict": "supported",
+   "reason": "Ensembles win through diversity, not redundancy."
+  },
+  {
+   "id": 13,
+   "source": "recall",
+   "relation": "contrasts_with",
+   "target": "per-error outcomes",
+   "verdict": "supported",
+   "reason": "Aggregate recall contrasted with per-error outcomes."
+  },
+  {
+   "id": 14,
+   "source": "confidence",
+   "relation": "contrasts_with",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "Confidence does not order with recall."
+  },
+  {
+   "id": 15,
+   "source": "Fable 5 med",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Fable 5 med is best discriminator at AUROC 0.85."
+  },
+  {
+   "id": 16,
+   "source": "Codex 5.5 high",
+   "relation": "contrasts_with",
+   "target": "DeepSeek V4 Flash xhigh",
+   "verdict": "supported",
+   "reason": "“while” contrasts 1% vs 15% outcome changes."
+  },
+  {
+   "id": 17,
+   "source": "Codex 5.6 Sol high",
+   "relation": "contrasts_with",
+   "target": "Opus 4.8",
+   "verdict": "supported",
+   "reason": "“compared with” contrasts 16% vs 84% detection."
+  }
+ ]
+}

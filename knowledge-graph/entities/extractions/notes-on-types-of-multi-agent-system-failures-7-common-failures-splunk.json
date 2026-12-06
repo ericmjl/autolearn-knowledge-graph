@@ -1,0 +1,118 @@
+{
+ "note": "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5dd013592a3936ad",
+ "extracted_at": "2026-12-05T13:25:38-05:00",
+ "prompt_tokens": 1736,
+ "completion_tokens": 5223,
+ "reasoning_tokens": 4373,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 104.8,
+ "completion_tokens_all": 5223,
+ "entities": [
+  {
+   "name": "Splunk",
+   "type": "Organization",
+   "quote": "Notes on: Types of Multi-Agent System Failures: 7 Common Failures | Splunk"
+  },
+  {
+   "name": "Types of Multi-Agent System Failures: 7 Common Failures",
+   "type": "Paper",
+   "quote": "Notes on: Types of Multi-Agent System Failures: 7 Common Failures | Splunk"
+  },
+  {
+   "name": "Inter-agent misalignment",
+   "type": "Concept",
+   "quote": "Inter-agent misalignment is the most common failure mode."
+  },
+  {
+   "name": "Context loss",
+   "type": "Concept",
+   "quote": "Context loss erodes fidelity across handoffs."
+  },
+  {
+   "name": "Role confusion",
+   "type": "Concept",
+   "quote": "Role confusion defeats the specialization rationale."
+  },
+  {
+   "name": "Parallelism without independence",
+   "type": "Concept",
+   "quote": "Parallelism without independence makes latency and cost worse."
+  },
+  {
+   "name": "Sequential chains",
+   "type": "Concept",
+   "quote": "Sequential chains hit runtime bottlenecks while parallel execution introduces synchronization barriers"
+  },
+  {
+   "name": "Role-aware message schemas",
+   "type": "Method",
+   "quote": "Symptoms are fixed with role-aware message schemas, formalized speech acts, responsibility matrices, real-time coordination monitors, and consensus mechanisms."
+  },
+  {
+   "name": "Persistent storage",
+   "type": "Method",
+   "quote": "Persistent storage, session tokens, real-time visibility, and fallback routes are the recommended fix."
+  },
+  {
+   "name": "Distributed tracing",
+   "type": "Method",
+   "quote": "Organizing agents by function, real-time feedback, distributed tracing, asynchronous queues, and circuit breakers reduce the pain."
+  },
+  {
+   "name": "Circuit breakers",
+   "type": "Method",
+   "quote": "Organizing agents by function, real-time feedback, distributed tracing, asynchronous queues, and circuit breakers reduce the pain."
+  },
+  {
+   "name": "single agent",
+   "type": "Concept",
+   "quote": "in about 80% of cases a well-crafted single agent outperforms a swarm"
+  },
+  {
+   "name": "swarm",
+   "type": "Concept",
+   "quote": "in about 80% of cases a well-crafted single agent outperforms a swarm"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Parallelism without independence",
+   "relation": "contrasts_with",
+   "target": "Sequential chains",
+   "quote": "Parallelism without independence makes latency and cost worse. Sequential chains hit runtime bottlenecks while parallel execution introduces synchronization barriers",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets parallel execution against sequential chains with contrasting drawbacks."
+  },
+  {
+   "source": "single agent",
+   "relation": "improves_on",
+   "target": "swarm",
+   "quote": "in about 80% of cases a well-crafted single agent outperforms a swarm",
+   "verifier": "supported",
+   "verifier_reason": "Quote states a well-crafted single agent outperforms a swarm."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 13,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Types of Multi-Agent System Failures: 7 Common Failures",
+   "relation": "proposed_by",
+   "target": "Splunk",
+   "quote": "Types of Multi-Agent System Failures: 7 Common Failures | Splunk",
+   "verifier": "co_mention",
+   "verifier_reason": "Title mentions Splunk but does not assert introduction by it."
+  }
+ ]
+}

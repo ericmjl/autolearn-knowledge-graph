@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-question-decomposition-for-retrieval-augmented-generation",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1466,
+ "completion_tokens": 661,
+ "reasoning_tokens": 361,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.9,
+ "completion_tokens_all": 661,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "qd+rr",
+   "relation": "evaluated_on",
+   "target": "MultiHop-RAG",
+   "verdict": "supported",
+   "reason": "Quote states qd+rr reaches metrics on MultiHop-RAG."
+  },
+  {
+   "id": 1,
+   "source": "qd+rr",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "verdict": "supported",
+   "reason": "Quote states qd+rr reaches 35.0 F1 / 28.1 EM on HotpotQA."
+  },
+  {
+   "id": 2,
+   "source": "qd+rr",
+   "relation": "measured_by",
+   "target": "Hits@10",
+   "verdict": "supported",
+   "reason": "Quote reports qd+rr score as 87.2% Hits@10."
+  },
+  {
+   "id": 3,
+   "source": "qd+rr",
+   "relation": "measured_by",
+   "target": "MRR@10",
+   "verdict": "supported",
+   "reason": "Quote reports qd+rr score as 0.635 MRR@10."
+  },
+  {
+   "id": 4,
+   "source": "qd+rr",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote reports qd+rr score as 35.0 F1 on HotpotQA."
+  },
+  {
+   "id": 5,
+   "source": "qd+rr",
+   "relation": "measured_by",
+   "target": "EM",
+   "verdict": "supported",
+   "reason": "Quote reports qd+rr score as 28.1 EM on HotpotQA."
+  },
+  {
+   "id": 6,
+   "source": "qd+rr",
+   "relation": "contrasts_with",
+   "target": "naive RAG",
+   "verdict": "supported",
+   "reason": "Quote sets qd+rr against naive RAG with 'versus'."
+  }
+ ]
+}

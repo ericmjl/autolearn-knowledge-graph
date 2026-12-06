@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-monitoring-rag-quality-in-production-rag-eval",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1278,
+ "completion_tokens": 1043,
+ "reasoning_tokens": 709,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.8,
+ "completion_tokens_all": 1043,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "offline evaluation",
+   "relation": "contrasts_with",
+   "target": "production monitoring",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts offline evaluation with production monitoring."
+  },
+  {
+   "id": 1,
+   "source": "production monitoring",
+   "relation": "uses",
+   "target": "canaries",
+   "verdict": "supported",
+   "reason": "Quote says production monitoring pairs with labelled canaries."
+  },
+  {
+   "id": 2,
+   "source": "production monitoring",
+   "relation": "uses",
+   "target": "Eight unlabelled signals",
+   "verdict": "supported",
+   "reason": "Quote says production monitoring pairs with eight unlabelled signals."
+  },
+  {
+   "id": 3,
+   "source": "query novelty",
+   "relation": "part_of",
+   "target": "Eight unlabelled signals",
+   "verdict": "supported",
+   "reason": "Query novelty is listed among the eight unlabelled signals."
+  },
+  {
+   "id": 4,
+   "source": "query novelty",
+   "relation": "depends_on",
+   "target": "eval set",
+   "verdict": "supported",
+   "reason": "Query novelty is defined relative to the eval set."
+  },
+  {
+   "id": 5,
+   "source": "Sampled judging",
+   "relation": "measured_by",
+   "target": "claim-level faithfulness",
+   "verdict": "supported",
+   "reason": "Sampled judging is scored with claim-level faithfulness."
+  },
+  {
+   "id": 6,
+   "source": "Sampled judging",
+   "relation": "measured_by",
+   "target": "relevance",
+   "verdict": "supported",
+   "reason": "Sampled judging is scored with relevance."
+  },
+  {
+   "id": 7,
+   "source": "Sampled judging",
+   "relation": "depends_on",
+   "target": "offline suite",
+   "verdict": "co_mention",
+   "reason": "Quote only notes same judge/prompt version as offline suite, not dependency."
+  },
+  {
+   "id": 8,
+   "source": "canaries",
+   "relation": "part_of",
+   "target": "production monitoring",
+   "verdict": "supported",
+   "reason": "Canaries are paired as part of production monitoring."
+  }
+ ]
+}

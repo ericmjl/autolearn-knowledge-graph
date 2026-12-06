@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 1006,
+ "completion_tokens": 554,
+ "reasoning_tokens": 436,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.3,
+ "completion_tokens_all": 554,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+   "relation": "proposed_by",
+   "target": "Wei",
+   "verdict": "supported",
+   "reason": "Quote attributes the paper to Wei et al."
+  },
+  {
+   "id": 1,
+   "source": "chain-of-thought prompting",
+   "relation": "evaluated_on",
+   "target": "GSM8K",
+   "verdict": "supported",
+   "reason": "Quote states accuracy on the GSM8K benchmark."
+  },
+  {
+   "id": 2,
+   "source": "chain-of-thought prompting",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote says it achieves state-of-the-art accuracy."
+  }
+ ]
+}

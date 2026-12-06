@@ -1,0 +1,132 @@
+{
+ "note": "post-evolution-fine-tuning-must-preserve-the-model-s-planning-fit",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c75ddba8025ef792",
+ "extracted_at": "2026-12-05T17:24:19-05:00",
+ "prompt_tokens": 1685,
+ "completion_tokens": 3564,
+ "reasoning_tokens": 2572,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 70.3,
+ "completion_tokens_all": 3564,
+ "entities": [
+  {
+   "name": "harness evolution",
+   "type": "Method",
+   "quote": "Harness evolution with the weaker Qwen lifts mean test success from 29.2% to 78.0%"
+  },
+  {
+   "name": "planning-style drift",
+   "type": "Concept",
+   "quote": "The mechanism is planning-style drift."
+  },
+  {
+   "name": "Qwen",
+   "type": "Tool",
+   "quote": "Harness evolution with the weaker Qwen lifts mean test success from 29.2% to 78.0%"
+  },
+  {
+   "name": "Gemma",
+   "type": "Tool",
+   "quote": "The Gemma replication shows the same pattern: 55.6% on the evolved harness, then 41.1% under imitation"
+  },
+  {
+   "name": "LoRA-SFT",
+   "type": "Method",
+   "quote": "LoRA-SFT that imitates the expert's full trajectories still raises the model's use of the scaffold"
+  },
+  {
+   "name": "on-policy correction",
+   "type": "Method",
+   "quote": "on-policy correction is the concrete version of that rule"
+  },
+  {
+   "name": "MLE agent",
+   "type": "Tool",
+   "quote": "An MLE agent localizes the failing turn in the weaker model's own rollouts"
+  },
+  {
+   "name": "mean test success",
+   "type": "Metric",
+   "quote": "Harness evolution with the weaker Qwen lifts mean test success from 29.2% to 78.0%"
+  },
+  {
+   "name": "planning failures",
+   "type": "Metric",
+   "quote": "planning failures jump from 1.1% to 14.6% of failures"
+  },
+  {
+   "name": "joint system",
+   "type": "Concept",
+   "quote": "harness evolution is one half of a joint system"
+  }
+ ],
+ "relations": [
+  {
+   "source": "harness evolution",
+   "relation": "part_of",
+   "target": "joint system",
+   "quote": "The two together show that harness evolution is one half of a joint system.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says harness evolution is one half of a joint system."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "on-policy correction",
+    "relation": "measured_by",
+    "target": "mean test success",
+    "quote": "on-policy correction is the concrete version of that rule. An MLE agent localizes the failing turn in the weaker model's own rollouts and the expert rewrites only that turn, leaving the surrounding planning intact. That raises mean success from 78.0% to 79.7%"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "planning-style drift",
+    "relation": "contrasts_with",
+    "target": "on-policy correction",
+    "quote": "The mechanism is planning-style drift. Harness evolution with the weaker Qwen lifts mean test success from 29.2% to 78.0%"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Qwen",
+   "relation": "measured_by",
+   "target": "mean test success",
+   "quote": "Harness evolution with the weaker Qwen lifts mean test success from 29.2% to 78.0%",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions Qwen and mean test success but does not assert Qwen is measured by it."
+  },
+  {
+   "source": "LoRA-SFT",
+   "relation": "measured_by",
+   "target": "planning failures",
+   "quote": "LoRA-SFT that imitates the expert's full trajectories still raises the model's use of the scaffold (the domain-computation recipe from 30.8% to 76.1%), yet planning failures jump from 1.1% to 14.6% of failures",
+   "verifier": "co_mention",
+   "verifier_reason": "Planning failures are reported as an outcome, not as the benchmark/metric LoRA-SFT is measured by."
+  },
+  {
+   "source": "on-policy correction",
+   "relation": "depends_on",
+   "target": "MLE agent",
+   "quote": "on-policy correction is the concrete version of that rule. An MLE agent localizes the failing turn in the weaker model's own rollouts",
+   "verifier": "co_mention",
+   "verifier_reason": "Both are mentioned, but no dependency is asserted."
+  }
+ ]
+}

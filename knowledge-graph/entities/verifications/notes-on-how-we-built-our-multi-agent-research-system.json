@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-how-we-built-our-multi-agent-research-system",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1034,
+ "completion_tokens": 786,
+ "reasoning_tokens": 576,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.3,
+ "completion_tokens_all": 786,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "Research",
+   "verdict": "wrong_type",
+   "reason": "Quote says Anthropic builds Research, not that it uses it."
+  },
+  {
+   "id": 1,
+   "source": "multi-agent system",
+   "relation": "uses",
+   "target": "Claude Opus 4",
+   "verdict": "supported",
+   "reason": "Quote states the system uses Claude Opus 4 as lead."
+  },
+  {
+   "id": 2,
+   "source": "multi-agent system",
+   "relation": "uses",
+   "target": "Claude Sonnet 4",
+   "verdict": "supported",
+   "reason": "Quote states the system uses Claude Sonnet 4 as subagents."
+  },
+  {
+   "id": 3,
+   "source": "multi-agent system",
+   "relation": "evaluated_on",
+   "target": "Anthropic's internal research eval",
+   "verdict": "supported",
+   "reason": "Quote reports performance on Anthropic's internal research eval."
+  },
+  {
+   "id": 4,
+   "source": "Tracing plus high-level observability",
+   "relation": "contrasts_with",
+   "target": "Raw conversation logging",
+   "verdict": "wrong_type",
+   "reason": "Quote says tracing beats raw logging, i.e. improves_on, not contrasts_with."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "note": "group-diversity-not-identity-probes-is-the-drift-signal",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 996,
+ "completion_tokens": 701,
+ "reasoning_tokens": 486,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.6,
+ "completion_tokens_all": 701,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "group-level diversity metrics",
+   "relation": "contrasts_with",
+   "target": "identity probes",
+   "verdict": "supported",
+   "reason": "Quote sets group-level metrics against per-agent identity probes with \"not\"."
+  },
+  {
+   "id": 1,
+   "source": "SENTINEL",
+   "relation": "uses",
+   "target": "composite diversity",
+   "verdict": "supported",
+   "reason": "SENTINEL tracks a composite diversity index as part of its recipe."
+  },
+  {
+   "id": 2,
+   "source": "governance",
+   "relation": "measured_by",
+   "target": "composite diversity",
+   "verdict": "co_mention",
+   "reason": "Quote says governance eroded composite diversity, not that it was measured by it."
+  },
+  {
+   "id": 3,
+   "source": "baselines",
+   "relation": "contrasts_with",
+   "target": "mutation-fork experiments",
+   "verdict": "supported",
+   "reason": "Quote contrasts baselines with mutation-fork experiments via \"while\"."
+  },
+  {
+   "id": 4,
+   "source": "redundant multi-agent systems",
+   "relation": "depends_on",
+   "target": "sandboxed testing",
+   "verdict": "supported",
+   "reason": "Quote says redundant multi-agent systems need sandboxed testing."
+  }
+ ]
+}

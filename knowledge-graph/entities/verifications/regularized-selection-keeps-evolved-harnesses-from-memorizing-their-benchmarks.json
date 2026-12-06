@@ -1,0 +1,54 @@
+{
+ "note": "regularized-selection-keeps-evolved-harnesses-from-memorizing-their-benchmarks",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1097,
+ "completion_tokens": 867,
+ "reasoning_tokens": 653,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.6,
+ "completion_tokens_all": 867,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RRSI",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "verdict": "supported",
+   "reason": "Quote reports RRSI measurements on Terminal-Bench 2.1."
+  },
+  {
+   "id": 1,
+   "source": "RRSI",
+   "relation": "evaluated_on",
+   "target": "EngDesign",
+   "verdict": "supported",
+   "reason": "Quote reports RRSI measurements on EngDesign."
+  },
+  {
+   "id": 2,
+   "source": "RRSI",
+   "relation": "evaluated_on",
+   "target": "Harvey LAB",
+   "verdict": "supported",
+   "reason": "Quote reports RRSI measurements on Harvey LAB."
+  },
+  {
+   "id": 3,
+   "source": "Gemini 3.1 Flash Lite",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "verdict": "supported",
+   "reason": "Quote gives Gemini 3.1 Flash Lite scores on Terminal-Bench 2.1."
+  },
+  {
+   "id": 4,
+   "source": "Gemini 3.5 Flash",
+   "relation": "improves_on",
+   "target": "Gemini 3.1 Flash Lite",
+   "verdict": "co_mention",
+   "reason": "Harness evolved with Gemini 3.5 Flash improved Gemini 3.1 Flash Lite, not the model itself."
+  }
+ ]
+}

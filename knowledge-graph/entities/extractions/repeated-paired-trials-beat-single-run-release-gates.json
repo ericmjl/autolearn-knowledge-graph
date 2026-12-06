@@ -1,0 +1,120 @@
+{
+ "note": "repeated-paired-trials-beat-single-run-release-gates",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cae263f42b598857",
+ "extracted_at": "2026-12-05T19:45:11-05:00",
+ "prompt_tokens": 1449,
+ "completion_tokens": 6281,
+ "reasoning_tokens": 5423,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 113.1,
+ "completion_tokens_all": 6281,
+ "entities": [
+  {
+   "name": "Repeated paired trials",
+   "type": "Method",
+   "quote": "Repeated paired trials beat single-run release gates, because one stochastic attempt cannot support a release verdict."
+  },
+  {
+   "name": "single-run release gates",
+   "type": "Concept",
+   "quote": "Repeated paired trials beat single-run release gates, because one stochastic attempt cannot support a release verdict."
+  },
+  {
+   "name": "statistical trials",
+   "type": "Concept",
+   "quote": "It separates statistical trials from operational retries"
+  },
+  {
+   "name": "operational retries",
+   "type": "Concept",
+   "quote": "It separates statistical trials from operational retries"
+  },
+  {
+   "name": "immutable manifest",
+   "type": "Concept",
+   "quote": "pins every behavior-affecting input into an immutable manifest"
+  },
+  {
+   "name": "tamper-evident evidence receipt",
+   "type": "Concept",
+   "quote": "returns pass, fail, or inconclusive from a tamper-evident evidence receipt"
+  },
+  {
+   "name": "inconclusive",
+   "type": "Concept",
+   "quote": "Inconclusive is the honest verdict when a critical slice crosses a boundary with too little evidence"
+  },
+  {
+   "name": "grader design",
+   "type": "Concept",
+   "quote": "Together they show that grader design and gate design are the same discipline"
+  },
+  {
+   "name": "gate design",
+   "type": "Concept",
+   "quote": "Together they show that grader design and gate design are the same discipline"
+  },
+  {
+   "name": "repeat sampling",
+   "type": "Method",
+   "quote": "It already demands repeat sampling, person-gated losses, and stability gating."
+  },
+  {
+   "name": "inconclusive rate",
+   "type": "Metric",
+   "quote": "Track false blocks, regressions missed, and inconclusive rate over time"
+  },
+  {
+   "name": "regression margin",
+   "type": "Concept",
+   "quote": "then set a practical regression margin and a bounded inconclusive policy"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Repeated paired trials",
+   "relation": "improves_on",
+   "target": "single-run release gates",
+   "quote": "Repeated paired trials beat single-run release gates, because one stochastic attempt cannot support a release verdict.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says repeated paired trials beat single-run release gates."
+  },
+  {
+   "source": "statistical trials",
+   "relation": "contrasts_with",
+   "target": "operational retries",
+   "quote": "It separates statistical trials from operational retries",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly separates statistical trials from operational retries."
+  },
+  {
+   "source": "grader design",
+   "relation": "depends_on",
+   "target": "repeat sampling",
+   "quote": "Together they show that grader design and gate design are the same discipline: both hide the mismatch between the metric and the decision until repeat sampling, pairing, slice-level accounting, and honest refusal to conclude are in place.",
+   "verifier": "supported",
+   "verifier_reason": "Grader design is tied to repeat sampling being in place."
+  },
+  {
+   "source": "gate design",
+   "relation": "depends_on",
+   "target": "repeat sampling",
+   "quote": "Together they show that grader design and gate design are the same discipline: both hide the mismatch between the metric and the decision until repeat sampling, pairing, slice-level accounting, and honest refusal to conclude are in place.",
+   "verifier": "supported",
+   "verifier_reason": "Gate design is tied to repeat sampling being in place."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

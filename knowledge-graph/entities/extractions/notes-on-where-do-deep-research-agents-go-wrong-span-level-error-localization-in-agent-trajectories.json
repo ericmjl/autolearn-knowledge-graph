@@ -1,0 +1,176 @@
+{
+ "note": "notes-on-where-do-deep-research-agents-go-wrong-span-level-error-localization-in-agent-trajectories",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "117d321a1db3264f",
+ "extracted_at": "2026-12-05T15:15:34-05:00",
+ "prompt_tokens": 1745,
+ "completion_tokens": 6531,
+ "reasoning_tokens": 4864,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 322.6,
+ "completion_tokens_all": 18531,
+ "entities": [
+  {
+   "name": "Where Do Deep-Research Agents Go Wrong? Span-Level Error Localization in Agent Trajectories",
+   "type": "Paper",
+   "quote": "Notes on: Where Do Deep-Research Agents Go Wrong? Span-Level Error Localization in Agent Trajectories"
+  },
+  {
+   "name": "TELBench",
+   "type": "Dataset",
+   "quote": "to build TELBench, a 1,000-instance benchmark (600 easy, 400 hard), average 11.95 spans per trajectory."
+  },
+  {
+   "name": "DRIFT",
+   "type": "Method",
+   "quote": "It then proposes DRIFT, a claim-centric auditing framework"
+  },
+  {
+   "name": "GAIA-val",
+   "type": "Dataset",
+   "quote": "collects 2,790 real trajectories from GAIA-val, XBench, and BrowseComp-test"
+  },
+  {
+   "name": "XBench",
+   "type": "Dataset",
+   "quote": "collects 2,790 real trajectories from GAIA-val, XBench, and BrowseComp-test"
+  },
+  {
+   "name": "BrowseComp-test",
+   "type": "Dataset",
+   "quote": "collects 2,790 real trajectories from GAIA-val, XBench, and BrowseComp-test"
+  },
+  {
+   "name": "GPT-5",
+   "type": "Tool",
+   "quote": "across GPT-5, Gemini-2.5-Pro, and Claude-Sonnet-4.5"
+  },
+  {
+   "name": "Gemini-2.5-Pro",
+   "type": "Tool",
+   "quote": "across GPT-5, Gemini-2.5-Pro, and Claude-Sonnet-4.5"
+  },
+  {
+   "name": "Claude-Sonnet-4.5",
+   "type": "Tool",
+   "quote": "across GPT-5, Gemini-2.5-Pro, and Claude-Sonnet-4.5"
+  },
+  {
+   "name": "MiroFlow",
+   "type": "Tool",
+   "quote": "in the MiroFlow and OAgent frameworks"
+  },
+  {
+   "name": "OAgent",
+   "type": "Tool",
+   "quote": "in the MiroFlow and OAgent frameworks"
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "generic auditing frameworks such as Codex and Claude Code"
+  }
+ ],
+ "relations": [
+  {
+   "source": "TELBench",
+   "relation": "uses",
+   "target": "GAIA-val",
+   "quote": "It collects 2,790 real trajectories from GAIA-val, XBench, and BrowseComp-test across GPT-5, Gemini-2.5-Pro, and Claude-Sonnet-4.5 in the MiroFlow and OAgent frameworks, segments them into semantic spans, and annotates span-level error labels with dual human review to build TELBench",
+   "verifier": "supported",
+   "verifier_reason": "TELBench is built from trajectories collected from GAIA-val.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "TELBench",
+   "relation": "uses",
+   "target": "XBench",
+   "quote": "It collects 2,790 real trajectories from GAIA-val, XBench, and BrowseComp-test across GPT-5, Gemini-2.5-Pro, and Claude-Sonnet-4.5 in the MiroFlow and OAgent frameworks, segments them into semantic spans, and annotates span-level error labels with dual human review to build TELBench",
+   "verifier": "supported",
+   "verifier_reason": "TELBench is built from trajectories collected from XBench.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "TELBench",
+   "relation": "uses",
+   "target": "BrowseComp-test",
+   "quote": "It collects 2,790 real trajectories from GAIA-val, XBench, and BrowseComp-test across GPT-5, Gemini-2.5-Pro, and Claude-Sonnet-4.5 in the MiroFlow and OAgent frameworks, segments them into semantic spans, and annotates span-level error labels with dual human review to build TELBench",
+   "verifier": "supported",
+   "verifier_reason": "TELBench is built from trajectories collected from BrowseComp-test.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "TELBench",
+   "relation": "uses",
+   "target": "GPT-5",
+   "quote": "It collects 2,790 real trajectories from GAIA-val, XBench, and BrowseComp-test across GPT-5, Gemini-2.5-Pro, and Claude-Sonnet-4.5 in the MiroFlow and OAgent frameworks, segments them into semantic spans, and annotates span-level error labels with dual human review to build TELBench",
+   "verifier": "supported",
+   "verifier_reason": "Trajectories are collected across GPT-5.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "TELBench",
+   "relation": "uses",
+   "target": "Gemini-2.5-Pro",
+   "quote": "It collects 2,790 real trajectories from GAIA-val, XBench, and BrowseComp-test across GPT-5, Gemini-2.5-Pro, and Claude-Sonnet-4.5 in the MiroFlow and OAgent frameworks, segments them into semantic spans, and annotates span-level error labels with dual human review to build TELBench",
+   "verifier": "supported",
+   "verifier_reason": "Trajectories are collected across Gemini-2.5-Pro.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "TELBench",
+   "relation": "uses",
+   "target": "Claude-Sonnet-4.5",
+   "quote": "It collects 2,790 real trajectories from GAIA-val, XBench, and BrowseComp-test across GPT-5, Gemini-2.5-Pro, and Claude-Sonnet-4.5 in the MiroFlow and OAgent frameworks, segments them into semantic spans, and annotates span-level error labels with dual human review to build TELBench",
+   "verifier": "supported",
+   "verifier_reason": "Trajectories are collected across Claude-Sonnet-4.5.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "TELBench",
+   "relation": "uses",
+   "target": "MiroFlow",
+   "quote": "It collects 2,790 real trajectories from GAIA-val, XBench, and BrowseComp-test across GPT-5, Gemini-2.5-Pro, and Claude-Sonnet-4.5 in the MiroFlow and OAgent frameworks, segments them into semantic spans, and annotates span-level error labels with dual human review to build TELBench",
+   "verifier": "supported",
+   "verifier_reason": "Trajectories are collected in the MiroFlow framework.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "TELBench",
+   "relation": "uses",
+   "target": "OAgent",
+   "quote": "It collects 2,790 real trajectories from GAIA-val, XBench, and BrowseComp-test across GPT-5, Gemini-2.5-Pro, and Claude-Sonnet-4.5 in the MiroFlow and OAgent frameworks, segments them into semantic spans, and annotates span-level error labels with dual human review to build TELBench",
+   "verifier": "supported",
+   "verifier_reason": "Trajectories are collected in the OAgent framework.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "DRIFT",
+   "relation": "improves_on",
+   "target": "Codex",
+   "quote": "DRIFT outperforms bare full-context prompting and generic auditing frameworks such as Codex and Claude Code across backbone models and across easy and hard splits",
+   "verifier": "supported",
+   "verifier_reason": "Quote states DRIFT outperforms Codex."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,136 @@
+{
+ "note": "notes-on-my-llm-coding-workflow-going-into-2026-addy-osmani",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5e06eebcade52f0c",
+ "extracted_at": "2026-12-05T07:14:39-05:00",
+ "prompt_tokens": 1578,
+ "completion_tokens": 4826,
+ "reasoning_tokens": 3600,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 265.3,
+ "completion_tokens_all": 16826,
+ "entities": [
+  {
+   "name": "Addy Osmani",
+   "type": "Person",
+   "quote": "Addy Osmani argues that LLM coding tools in 2026 are powerful but require disciplined, structured workflows rather than push-button use."
+  },
+  {
+   "name": "AI-assisted engineering",
+   "type": "Concept",
+   "quote": "The overarching stance is 'AI-assisted engineering' — leverage AI aggressively while remaining accountable for the software."
+  },
+  {
+   "name": "spec.md",
+   "type": "Concept",
+   "quote": "He brainstorms a detailed spec.md (requirements, architecture, data models, testing strategy) with the AI, then feeds it to a reasoning model to produce a step-by-step plan, iterating until coherent."
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "use tools like MCP, gitingest, or repo2txt to package context"
+  },
+  {
+   "name": "gitingest",
+   "type": "Tool",
+   "quote": "use tools like MCP, gitingest, or repo2txt to package context"
+  },
+  {
+   "name": "repo2txt",
+   "type": "Tool",
+   "quote": "use tools like MCP, gitingest, or repo2txt to package context"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "CLI and async agents (Claude Code, Codex CLI, Gemini CLI, Jules, Copilot Agent) accelerate mechanical work but should be guided with plans and specs, not left fully unattended."
+  },
+  {
+   "name": "Codex CLI",
+   "type": "Tool",
+   "quote": "CLI and async agents (Claude Code, Codex CLI, Gemini CLI, Jules, Copilot Agent) accelerate mechanical work but should be guided with plans and specs, not left fully unattended."
+  },
+  {
+   "name": "Gemini CLI",
+   "type": "Tool",
+   "quote": "CLI and async agents (Claude Code, Codex CLI, Gemini CLI, Jules, Copilot Agent) accelerate mechanical work but should be guided with plans and specs, not left fully unattended."
+  },
+  {
+   "name": "Jules",
+   "type": "Tool",
+   "quote": "CLI and async agents (Claude Code, Codex CLI, Gemini CLI, Jules, Copilot Agent) accelerate mechanical work but should be guided with plans and specs, not left fully unattended."
+  },
+  {
+   "name": "Copilot Agent",
+   "type": "Tool",
+   "quote": "CLI and async agents (Claude Code, Codex CLI, Gemini CLI, Jules, Copilot Agent) accelerate mechanical work but should be guided with plans and specs, not left fully unattended."
+  },
+  {
+   "name": "CLAUDE.md",
+   "type": "Concept",
+   "quote": "Rules files like CLAUDE.md, custom instructions, inline examples, and anti-hallucination clauses steer the model toward project conventions and reduce off-script output."
+  }
+ ],
+ "relations": [
+  {
+   "source": "MCP",
+   "relation": "contrasts_with",
+   "target": "gitingest",
+   "quote": "use tools like MCP, gitingest, or repo2txt to package context",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists MCP, gitingest, and repo2txt as alternative tools."
+  },
+  {
+   "source": "MCP",
+   "relation": "contrasts_with",
+   "target": "repo2txt",
+   "quote": "use tools like MCP, gitingest, or repo2txt to package context",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists MCP and repo2txt as alternative tools."
+  },
+  {
+   "source": "Claude Code",
+   "relation": "contrasts_with",
+   "target": "Codex CLI",
+   "quote": "CLI and async agents (Claude Code, Codex CLI, Gemini CLI, Jules, Copilot Agent) accelerate mechanical work but should be guided with plans and specs, not left fully unattended.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Claude Code and Codex CLI as alternative agents."
+  },
+  {
+   "source": "Claude Code",
+   "relation": "contrasts_with",
+   "target": "Gemini CLI",
+   "quote": "CLI and async agents (Claude Code, Codex CLI, Gemini CLI, Jules, Copilot Agent) accelerate mechanical work but should be guided with plans and specs, not left fully unattended.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Claude Code and Gemini CLI as alternative agents."
+  },
+  {
+   "source": "Claude Code",
+   "relation": "contrasts_with",
+   "target": "Jules",
+   "quote": "CLI and async agents (Claude Code, Codex CLI, Gemini CLI, Jules, Copilot Agent) accelerate mechanical work but should be guided with plans and specs, not left fully unattended.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Claude Code and Jules as alternative agents."
+  },
+  {
+   "source": "Claude Code",
+   "relation": "contrasts_with",
+   "target": "Copilot Agent",
+   "quote": "CLI and async agents (Claude Code, Codex CLI, Gemini CLI, Jules, Copilot Agent) accelerate mechanical work but should be guided with plans and specs, not left fully unattended.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Claude Code and Copilot Agent as alternative agents."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

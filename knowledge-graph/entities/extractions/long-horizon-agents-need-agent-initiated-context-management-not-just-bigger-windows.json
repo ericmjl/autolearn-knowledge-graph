@@ -1,0 +1,115 @@
+{
+ "note": "long-horizon-agents-need-agent-initiated-context-management-not-just-bigger-windows",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "bc6ef465fe214cfb",
+ "extracted_at": "2026-12-04T17:20:04-05:00",
+ "seconds": 465.9,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 5873,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "ACM-Post-Trained",
+   "type": "Method",
+   "quote": "ACM-Post-Trained improves a 9B model by 27% on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over ReAct"
+  },
+  {
+   "name": "ReAct",
+   "type": "Method",
+   "quote": "ACM-Post-Trained improves a 9B model by 27% on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over ReAct"
+  },
+  {
+   "name": "BrowseComp-Plus",
+   "type": "Dataset",
+   "quote": "ACM-Post-Trained improves a 9B model by 27% on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over ReAct"
+  },
+  {
+   "name": "DeepSearchQA",
+   "type": "Dataset",
+   "quote": "ACM-Post-Trained improves a 9B model by 27% on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over ReAct"
+  },
+  {
+   "name": "SWE-Bench Verified",
+   "type": "Dataset",
+   "quote": "ACM-Post-Trained improves a 9B model by 27% on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over ReAct"
+  },
+  {
+   "name": "agent-initiated compression",
+   "type": "Method",
+   "quote": "agent-initiated compression, backed by an external archive, keeps the working window compact"
+  },
+  {
+   "name": "heuristic compression",
+   "type": "Method",
+   "quote": "Heuristic compression fires at fixed thresholds, misaligned with the agent's own reasoning"
+  },
+  {
+   "name": "Pass@4",
+   "type": "Metric",
+   "quote": "the Pass@4 and Pass4 convergence shows the main benefit is reliability"
+  }
+ ],
+ "relations": [
+  {
+   "source": "ACM-Post-Trained",
+   "relation": "improves_on",
+   "target": "ReAct",
+   "quote": "ACM-Post-Trained improves a 9B model by 27% on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over ReAct",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says ACM-Post-Trained improves over ReAct."
+  },
+  {
+   "source": "ACM-Post-Trained",
+   "relation": "evaluated_on",
+   "target": "BrowseComp-Plus",
+   "quote": "ACM-Post-Trained improves a 9B model by 27% on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over ReAct",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports 27% improvement on BrowseComp-Plus."
+  },
+  {
+   "source": "ACM-Post-Trained",
+   "relation": "evaluated_on",
+   "target": "DeepSearchQA",
+   "quote": "ACM-Post-Trained improves a 9B model by 27% on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over ReAct",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports 16% improvement on DeepSearchQA."
+  },
+  {
+   "source": "ACM-Post-Trained",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Verified",
+   "quote": "ACM-Post-Trained improves a 9B model by 27% on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over ReAct",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports 8% improvement on SWE-Bench Verified."
+  },
+  {
+   "source": "agent-initiated compression",
+   "relation": "contrasts_with",
+   "target": "heuristic compression",
+   "quote": "Heuristic compression fires at fixed thresholds, misaligned with the agent's own reasoning; agent-initiated compression, backed by an external archive, keeps the working window compact",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets heuristic vs agent-initiated compression against each other."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "ACM-Post-Trained",
+   "relation": "measured_by",
+   "target": "Pass@4",
+   "quote": "ACM-Post-Trained improves a 9B model by 27% on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over ReAct, and the Pass@4 and Pass4 convergence shows the main benefit is reliability",
+   "verifier": "co_mention",
+   "verifier_reason": "Pass@4 mentioned as convergence evidence, not as measurement of ACM-Post-Trained."
+  }
+ ]
+}

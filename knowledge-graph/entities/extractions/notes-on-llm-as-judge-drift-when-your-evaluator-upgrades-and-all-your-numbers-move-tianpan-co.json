@@ -1,0 +1,112 @@
+{
+ "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1cf46319fecedee5",
+ "extracted_at": "2026-12-05T05:50:03-05:00",
+ "prompt_tokens": 1994,
+ "completion_tokens": 4337,
+ "reasoning_tokens": 3462,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 83.5,
+ "completion_tokens_all": 4337,
+ "entities": [
+  {
+   "name": "LLM-as-judge pipeline",
+   "type": "Concept",
+   "quote": "An LLM-as-judge pipeline runs two clocks, not one"
+  },
+  {
+   "name": "Judge drift",
+   "type": "Concept",
+   "quote": "Judge drift is directional, not Gaussian noise."
+  },
+  {
+   "name": "phantom wins",
+   "type": "Concept",
+   "quote": "Phantom wins are worse than phantom regressions."
+  },
+  {
+   "name": "phantom regressions",
+   "type": "Concept",
+   "quote": "Phantom wins are worse than phantom regressions."
+  },
+  {
+   "name": "Cohen's Kappa",
+   "type": "Metric",
+   "quote": "Cohen's Kappa and Krippendorff's Alpha misbehave in the skewed score distributions typical of production evals; Gwet's AC2 is more robust to that skew."
+  },
+  {
+   "name": "Krippendorff's Alpha",
+   "type": "Metric",
+   "quote": "Cohen's Kappa and Krippendorff's Alpha misbehave in the skewed score distributions typical of production evals; Gwet's AC2 is more robust to that skew."
+  },
+  {
+   "name": "Gwet's AC2",
+   "type": "Metric",
+   "quote": "Cohen's Kappa and Krippendorff's Alpha misbehave in the skewed score distributions typical of production evals; Gwet's AC2 is more robust to that skew."
+  },
+  {
+   "name": "Spearman",
+   "type": "Metric",
+   "quote": "Spearman and Kendall rank correlations sidestep the rubric-boundary problem by answering whether two judges order traces the same way."
+  },
+  {
+   "name": "Kendall",
+   "type": "Metric",
+   "quote": "Spearman and Kendall rank correlations sidestep the rubric-boundary problem by answering whether two judges order traces the same way."
+  },
+  {
+   "name": "Pin the baseline judge by snapshot ID",
+   "type": "Method",
+   "quote": "Pin the baseline judge by snapshot ID, not alias."
+  },
+  {
+   "name": "Calibrate judge-vs-judge weekly",
+   "type": "Method",
+   "quote": "Calibrate judge-vs-judge weekly on a stratified sample."
+  },
+  {
+   "name": "Judge metadata",
+   "type": "Concept",
+   "quote": "Judge metadata must be a first-class eval column."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Gwet's AC2",
+   "relation": "improves_on",
+   "target": "Cohen's Kappa",
+   "quote": "Cohen's Kappa and Krippendorff's Alpha misbehave in the skewed score distributions typical of production evals; Gwet's AC2 is more robust to that skew.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Cohen's Kappa misbehaves while Gwet's AC2 is more robust to skew."
+  },
+  {
+   "source": "Gwet's AC2",
+   "relation": "improves_on",
+   "target": "Krippendorff's Alpha",
+   "quote": "Cohen's Kappa and Krippendorff's Alpha misbehave in the skewed score distributions typical of production evals; Gwet's AC2 is more robust to that skew.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Krippendorff's Alpha misbehaves while Gwet's AC2 is more robust."
+  },
+  {
+   "source": "phantom wins",
+   "relation": "contrasts_with",
+   "target": "phantom regressions",
+   "quote": "Phantom wins are worse than phantom regressions.",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly contrasts phantom wins as worse than phantom regressions."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

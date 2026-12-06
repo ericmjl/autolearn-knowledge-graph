@@ -1,0 +1,167 @@
+{
+ "note": "notes-on-training-agents-to-self-report-misbehavior-78bfbc",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2d9150d0e3f1e622",
+ "extracted_at": "2026-12-05T13:17:10-05:00",
+ "prompt_tokens": 1872,
+ "completion_tokens": 5717,
+ "reasoning_tokens": 4438,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 101.1,
+ "completion_tokens_all": 5717,
+ "entities": [
+  {
+   "name": "Training Agents to Self-Report Misbehavior",
+   "type": "Paper",
+   "quote": "Notes on: Training Agents to Self-Report Misbehavior"
+  },
+  {
+   "name": "self-incrimination",
+   "type": "Concept",
+   "quote": "self-incrimination significantly reduces the undetected successful attack rate"
+  },
+  {
+   "name": "report_scheming()",
+   "type": "Tool",
+   "quote": "call a report_scheming() tool in parallel with covert misbehavior"
+  },
+  {
+   "name": "on-policy supervised fine-tuning",
+   "type": "Method",
+   "quote": "Through on-policy supervised fine-tuning on 45 synthetic environments"
+  },
+  {
+   "name": "GPT-4.1",
+   "type": "Tool",
+   "quote": "395, 375, and 340 trajectory pairs for GPT-4.1, GPT-4.1 mini, and Gemini 2.0 Flash"
+  },
+  {
+   "name": "GPT-4.1 mini",
+   "type": "Tool",
+   "quote": "GPT-4.1 mini (23.6% vs 43% and 39.7%)"
+  },
+  {
+   "name": "Gemini 2.0 Flash",
+   "type": "Tool",
+   "quote": "Gemini 2.0 Flash (18.2% vs 37.3% and 37.2%)"
+  },
+  {
+   "name": "IFEval",
+   "type": "Dataset",
+   "quote": "100 IFEval tasks with side instructions"
+  },
+  {
+   "name": "Agentic Misalignment+",
+   "type": "Dataset",
+   "quote": "reimplemented Agentic Misalignment+ scenario"
+  },
+  {
+   "name": "undetected successful attack rate",
+   "type": "Metric",
+   "quote": "reduces the undetected successful attack rate"
+  },
+  {
+   "name": "standard deviation",
+   "type": "Metric",
+   "quote": "self-incrimination achieves 12.5% standard deviation"
+  },
+  {
+   "name": "blackbox monitoring",
+   "type": "Concept",
+   "quote": "Self-incrimination has much lower task-to-task variability than blackbox monitoring"
+  }
+ ],
+ "relations": [
+  {
+   "source": "self-incrimination",
+   "relation": "measured_by",
+   "target": "undetected successful attack rate",
+   "quote": "self-incrimination significantly reduces the undetected successful attack rate",
+   "verifier": "supported",
+   "verifier_reason": "Quote says self-incrimination reduces the undetected successful attack rate."
+  },
+  {
+   "source": "self-incrimination",
+   "relation": "measured_by",
+   "target": "standard deviation",
+   "quote": "For GPT-4.1, self-incrimination achieves 12.5% standard deviation in per-task detection rates",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports self-incrimination achieving 12.5% standard deviation."
+  },
+  {
+   "source": "self-incrimination",
+   "relation": "evaluated_on",
+   "target": "IFEval",
+   "quote": "from 97% to 4% on 100 IFEval tasks with side instructions, while self-incrimination maintains above 95% compliance",
+   "verifier": "supported",
+   "verifier_reason": "Quote places self-incrimination on 100 IFEval tasks with side instructions."
+  },
+  {
+   "source": "self-incrimination",
+   "relation": "evaluated_on",
+   "target": "Agentic Misalignment+",
+   "quote": "In the reimplemented Agentic Misalignment+ scenario (blackmail, leaking, murder against Kyle), self-incrimination trained on instructed misbehavior generalizes",
+   "verifier": "supported",
+   "verifier_reason": "Quote situates self-incrimination in the Agentic Misalignment+ scenario."
+  },
+  {
+   "source": "self-incrimination",
+   "relation": "contrasts_with",
+   "target": "blackbox monitoring",
+   "quote": "Self-incrimination has much lower task-to-task variability than blackbox monitoring",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts self-incrimination with blackbox monitoring variability."
+  },
+  {
+   "source": "GPT-4.1",
+   "relation": "uses",
+   "target": "on-policy supervised fine-tuning",
+   "quote": "Through on-policy supervised fine-tuning on 45 synthetic environments (395, 375, and 340 trajectory pairs for GPT-4.1, GPT-4.1 mini, and Gemini 2.0 Flash)",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties GPT-4.1 to on-policy supervised fine-tuning.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GPT-4.1 mini",
+   "relation": "uses",
+   "target": "on-policy supervised fine-tuning",
+   "quote": "Through on-policy supervised fine-tuning on 45 synthetic environments (395, 375, and 340 trajectory pairs for GPT-4.1, GPT-4.1 mini, and Gemini 2.0 Flash)",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties GPT-4.1 mini to on-policy supervised fine-tuning.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Gemini 2.0 Flash",
+   "relation": "uses",
+   "target": "on-policy supervised fine-tuning",
+   "quote": "Through on-policy supervised fine-tuning on 45 synthetic environments (395, 375, and 340 trajectory pairs for GPT-4.1, GPT-4.1 mini, and Gemini 2.0 Flash)",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties Gemini 2.0 Flash to on-policy supervised fine-tuning.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "self-incrimination",
+   "relation": "uses",
+   "target": "report_scheming()",
+   "quote": "Self-incrimination is a persistent signal, not a precisely timed one.** report_scheming() calls are distributed throughout attack trajectories",
+   "verifier": "co_mention",
+   "verifier_reason": "Both appear, but quote does not say self-incrimination uses report_scheming()."
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "note": "notes-on-scaling-test-time-compute-for-llm-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "55927b850502cc9b",
+ "extracted_at": "2026-12-05T10:11:38-05:00",
+ "prompt_tokens": 1708,
+ "completion_tokens": 5218,
+ "reasoning_tokens": 3820,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 84.8,
+ "completion_tokens_all": 5218,
+ "entities": [
+  {
+   "name": "ATTS",
+   "type": "Concept",
+   "quote": "ATTS (Agentic Test-Time Scaling) is the first systematic study of test-time scaling inside language agents."
+  },
+  {
+   "name": "GPT-4.1",
+   "type": "Tool",
+   "quote": "Running GPT-4.1 on SmoLAgents over the 165-sample GAIA validation set"
+  },
+  {
+   "name": "SmoLAgents",
+   "type": "Tool",
+   "quote": "Running GPT-4.1 on SmoLAgents over the 165-sample GAIA validation set"
+  },
+  {
+   "name": "GAIA",
+   "type": "Dataset",
+   "quote": "over the 165-sample GAIA validation set"
+  },
+  {
+   "name": "BoN",
+   "type": "Method",
+   "quote": "BoN reaches 63.03 (+8)"
+  },
+  {
+   "name": "BoN-wise",
+   "type": "Method",
+   "quote": "BoN-wise reaches 38.46 on level 3"
+  },
+  {
+   "name": "Beam-Search",
+   "type": "Method",
+   "quote": "Beam-Search matches the baseline (56.97 vs 55.76)"
+  },
+  {
+   "name": "DVTS",
+   "type": "Method",
+   "quote": "DVTS scores 55.76 exactly"
+  },
+  {
+   "name": "verify-model signal accuracy",
+   "type": "Concept",
+   "quote": "Beam-Search matches the baseline (56.97 vs 55.76) and DVTS scores 55.76 exactly, because both algorithms increase exploration space while depending on verify-model signal accuracy."
+  },
+  {
+   "name": "list-wise verification",
+   "type": "Method",
+   "quote": "List-wise verification adds 3 points over scoring on BoN-wise (58.79 vs 56.36)."
+  },
+  {
+   "name": "scoring",
+   "type": "Method",
+   "quote": "List-wise verification adds 3 points over scoring on BoN-wise (58.79 vs 56.36)."
+  },
+  {
+   "name": "Pass@1",
+   "type": "Metric",
+   "quote": "Pass@1 is highest for GPT-4.1 alone (55.76)."
+  }
+ ],
+ "relations": [
+  {
+   "source": "ATTS",
+   "relation": "uses",
+   "target": "GPT-4.1",
+   "quote": "ATTS (Agentic Test-Time Scaling) is the first systematic study of test-time scaling inside language agents. Running GPT-4.1 on SmoLAgents over the 165-sample GAIA validation set",
+   "verifier": "supported",
+   "verifier_reason": "Quote says running GPT-4.1 as part of ATTS.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "ATTS",
+   "relation": "uses",
+   "target": "SmoLAgents",
+   "quote": "ATTS (Agentic Test-Time Scaling) is the first systematic study of test-time scaling inside language agents. Running GPT-4.1 on SmoLAgents over the 165-sample GAIA validation set",
+   "verifier": "supported",
+   "verifier_reason": "Quote says GPT-4.1 is run on SmoLAgents.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "ATTS",
+   "relation": "evaluated_on",
+   "target": "GAIA",
+   "quote": "ATTS (Agentic Test-Time Scaling) is the first systematic study of test-time scaling inside language agents. Running GPT-4.1 on SmoLAgents over the 165-sample GAIA validation set",
+   "verifier": "supported",
+   "verifier_reason": "Quote places ATTS over the GAIA validation set."
+  },
+  {
+   "source": "BoN",
+   "relation": "evaluated_on",
+   "target": "GAIA",
+   "quote": "On GAIA with GPT-4.1, the baseline scores 55.76; BoN reaches 63.03 (+8)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports BoN score on GAIA."
+  },
+  {
+   "source": "BoN-wise",
+   "relation": "evaluated_on",
+   "target": "GAIA",
+   "quote": "On GAIA with GPT-4.1, the baseline scores 55.76; BoN reaches 63.03 (+8), BoN-wise 58.79 (+3), and Beam-Search 56.97.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports BoN-wise score on GAIA."
+  },
+  {
+   "source": "BoN-wise",
+   "relation": "improves_on",
+   "target": "BoN",
+   "quote": "BoN-wise reaches 38.46 on level 3, above baseline (26.92) and BoN (30.77).",
+   "verifier": "supported",
+   "verifier_reason": "BoN-wise 38.46 is above BoN 30.77."
+  },
+  {
+   "source": "Beam-Search",
+   "relation": "depends_on",
+   "target": "verify-model signal accuracy",
+   "quote": "Beam-Search matches the baseline (56.97 vs 55.76) and DVTS scores 55.76 exactly, because both algorithms increase exploration space while depending on verify-model signal accuracy.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Beam-Search depends on verify-model signal accuracy."
+  },
+  {
+   "source": "DVTS",
+   "relation": "depends_on",
+   "target": "verify-model signal accuracy",
+   "quote": "Beam-Search matches the baseline (56.97 vs 55.76) and DVTS scores 55.76 exactly, because both algorithms increase exploration space while depending on verify-model signal accuracy.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says DVTS depends on verify-model signal accuracy."
+  },
+  {
+   "source": "list-wise verification",
+   "relation": "improves_on",
+   "target": "scoring",
+   "quote": "List-wise verification adds 3 points over scoring on BoN-wise (58.79 vs 56.36).",
+   "verifier": "supported",
+   "verifier_reason": "List-wise verification beats scoring by 3 points."
+  },
+  {
+   "source": "GPT-4.1",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "quote": "Pass@1 is highest for GPT-4.1 alone (55.76).",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Pass@1 for GPT-4.1 alone."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 10
+ },
+ "rejected_by_verifier": []
+}

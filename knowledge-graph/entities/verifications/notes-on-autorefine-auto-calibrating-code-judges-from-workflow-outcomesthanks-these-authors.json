@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-autorefine-auto-calibrating-code-judges-from-workflow-outcomesthanks-these-authors",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 970,
+ "completion_tokens": 817,
+ "reasoning_tokens": 644,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.1,
+ "completion_tokens_all": 817,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AutoRefine",
+   "relation": "uses",
+   "target": "LLM code judge",
+   "verdict": "supported",
+   "reason": "Quote says AutoRefine calibrates an LLM code judge, indicating it works with/uses it."
+  },
+  {
+   "id": 1,
+   "source": "rubric judge",
+   "relation": "evaluated_on",
+   "target": "execution-oracle benchmark",
+   "verdict": "supported",
+   "reason": "Quote places rubric judge on the execution-oracle benchmark and reports its score there."
+  },
+  {
+   "id": 2,
+   "source": "rubric judge",
+   "relation": "improves_on",
+   "target": "threshold tuning",
+   "verdict": "supported",
+   "reason": "Quote says rubric judge exceeds what threshold tuning achieves."
+  },
+  {
+   "id": 3,
+   "source": "rubric judge",
+   "relation": "measured_by",
+   "target": "pi",
+   "verdict": "supported",
+   "reason": "Quote reports rubric judge scores in pi, so pi is the measuring metric."
+  }
+ ]
+}

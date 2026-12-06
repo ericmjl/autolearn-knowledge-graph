@@ -1,0 +1,54 @@
+{
+ "note": "harness-configuration-is-per-model-across-every-knob",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1093,
+ "completion_tokens": 711,
+ "reasoning_tokens": 472,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.4,
+ "completion_tokens_all": 711,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Nemotron playbook",
+   "relation": "uses",
+   "target": "behavioral suite",
+   "verdict": "wrong_type",
+   "reason": "Quote says playbook tunes against a behavioral suite (evaluation), not that it uses it."
+  },
+  {
+   "id": 1,
+   "source": "Nemotron playbook",
+   "relation": "uses",
+   "target": "compaction guidance",
+   "verdict": "supported",
+   "reason": "Playbook tunes/employs compaction guidance as part of its tuning."
+  },
+  {
+   "id": 2,
+   "source": "Nemotron playbook",
+   "relation": "contrasts_with",
+   "target": "Opus 4.8",
+   "verdict": "supported",
+   "reason": "Scores are set against Opus 4.8 (0.86 vs 0.87), a direct comparison."
+  },
+  {
+   "id": 3,
+   "source": "Kimi",
+   "relation": "depends_on",
+   "target": "wait-until-85% instruction",
+   "verdict": "supported",
+   "reason": "Without the instruction Kimi's compaction drops, implying dependence on it."
+  },
+  {
+   "id": 4,
+   "source": "Kimi",
+   "relation": "contrasts_with",
+   "target": "GPT",
+   "verdict": "supported",
+   "reason": "Kimi's behavior is contrasted with GPT's ('while GPT barely moved')."
+  }
+ ]
+}

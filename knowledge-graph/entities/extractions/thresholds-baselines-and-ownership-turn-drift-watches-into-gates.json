@@ -1,0 +1,157 @@
+{
+ "note": "thresholds-baselines-and-ownership-turn-drift-watches-into-gates",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "65ba7c8dafc2e434",
+ "extracted_at": "2026-12-04T11:14:12-05:00",
+ "seconds": 428.1,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 7185,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "dbt-llm-evals",
+   "type": "Tool",
+   "quote": "What the dbt-llm-evals package adds is the actual statistical machinery"
+  },
+  {
+   "name": "dbt",
+   "type": "Tool",
+   "quote": "evals run as dbt models"
+  },
+  {
+   "name": "model register",
+   "type": "Concept",
+   "quote": "The dbt-llm-evals model register also makes the owner explicit rather than implicit"
+  },
+  {
+   "name": "llm_evals_drift_stddev_threshold",
+   "type": "Metric",
+   "quote": "sets llm_evals_drift_stddev_threshold to 2 over a 7-day lookback"
+  },
+  {
+   "name": "1-10 judge scale",
+   "type": "Metric",
+   "quote": "pass 7, warn 5 on a 1-10 judge scale"
+  },
+  {
+   "name": "pass/warn thresholds",
+   "type": "Concept",
+   "quote": "keeps explicit pass/warn thresholds (pass 7, warn 5 on a 1-10 judge scale)"
+  },
+  {
+   "name": "baseline",
+   "type": "Concept",
+   "quote": "auto-creates a baseline on first run with 100 sample outputs"
+  },
+  {
+   "name": "drift watches",
+   "type": "Concept",
+   "quote": "Drift watches become enforceable gates only when thresholds, baselines, and an owning loop are all explicit"
+  },
+  {
+   "name": "quarterly anchor review",
+   "type": "Method",
+   "quote": "the quarterly anchor review is the scaffold"
+  },
+  {
+   "name": "judge calibration cadence",
+   "type": "Concept",
+   "quote": "Judge calibration cadence (monthly, weekly for high-stakes) stays the unmapped piece"
+  },
+  {
+   "name": "baseline distribution",
+   "type": "Concept",
+   "quote": "against its baseline distribution"
+  },
+  {
+   "name": "paradime-io",
+   "type": "Organization",
+   "quote": "GitHub - paradime-io/dbt-llm-evals: The warehouse-native LLM evaluation package for dbt™ - monitor AI quality without data egress"
+  }
+ ],
+ "relations": [
+  {
+   "source": "dbt-llm-evals",
+   "relation": "uses",
+   "target": "dbt",
+   "quote": "The dbt-llm-evals model register also makes the owner explicit rather than implicit: evals run as dbt models",
+   "verifier": "supported",
+   "verifier_reason": "Quote says evals run as dbt models, indicating dbt-llm-evals uses dbt.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "dbt-llm-evals",
+   "relation": "uses",
+   "target": "baseline",
+   "quote": "What the dbt-llm-evals package adds is the actual statistical machinery: it auto-creates a baseline on first run with 100 sample outputs",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the package auto-creates a baseline on first run.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "drift watches",
+   "relation": "depends_on",
+   "target": "baseline",
+   "quote": "Drift watches become enforceable gates only when thresholds, baselines, and an owning loop are all explicit",
+   "verifier": "supported",
+   "verifier_reason": "Quote says drift watches become enforceable only when baselines are explicit."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 14,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "dbt-llm-evals",
+   "relation": "uses",
+   "target": "llm_evals_drift_stddev_threshold",
+   "quote": "What the dbt-llm-evals package adds is the actual statistical machinery: it auto-creates a baseline on first run with 100 sample outputs, sets llm_evals_drift_stddev_threshold to 2 over a 7-day lookback",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the package sets llm_evals_drift_stddev_threshold to 2.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "dbt-llm-evals",
+   "relation": "uses",
+   "target": "1-10 judge scale",
+   "quote": "What the dbt-llm-evals package adds is the actual statistical machinery: it auto-creates a baseline on first run with 100 sample outputs, sets llm_evals_drift_stddev_threshold to 2 over a 7-day lookback, keeps explicit pass/warn thresholds (pass 7, warn 5 on a 1-10 judge scale)",
+   "verifier": "supported",
+   "verifier_reason": "Quote places pass/warn thresholds on a 1-10 judge scale.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "model register",
+   "relation": "part_of",
+   "target": "dbt-llm-evals",
+   "quote": "The dbt-llm-evals model register also makes the owner explicit rather than implicit",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions the model register but does not assert it is part of dbt-llm-evals."
+  },
+  {
+   "source": "pass/warn thresholds",
+   "relation": "measured_by",
+   "target": "1-10 judge scale",
+   "quote": "keeps explicit pass/warn thresholds (pass 7, warn 5 on a 1-10 judge scale)",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote gives thresholds on a scale but does not say they are measured by it."
+  },
+  {
+   "source": "dbt-llm-evals",
+   "relation": "uses",
+   "target": "model register",
+   "quote": "The dbt-llm-evals model register also makes the owner explicit rather than implicit",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote describes the model register but does not say dbt-llm-evals uses it."
+  }
+ ]
+}

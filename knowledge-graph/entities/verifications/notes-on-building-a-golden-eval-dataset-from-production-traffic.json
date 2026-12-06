@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-building-a-golden-eval-dataset-from-production-traffic",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1224,
+ "completion_tokens": 1535,
+ "reasoning_tokens": 1237,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 41.3,
+ "completion_tokens_all": 1535,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Golden Eval Dataset",
+   "relation": "contrasts_with",
+   "target": "public benchmarks",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts public benchmarks with traffic, not golden dataset with benchmarks."
+  },
+  {
+   "id": 1,
+   "source": "Golden Eval Dataset",
+   "relation": "uses",
+   "target": "Git",
+   "verdict": "supported",
+   "reason": "Quote says the dataset is versioned in Git."
+  },
+  {
+   "id": 2,
+   "source": "golden dataset",
+   "relation": "uses",
+   "target": "CI",
+   "verdict": "supported",
+   "reason": "Quote says the golden dataset runs in CI."
+  },
+  {
+   "id": 3,
+   "source": "production traffic",
+   "relation": "contrasts_with",
+   "target": "synthetic data",
+   "verdict": "supported",
+   "reason": "Quote explicitly ranks production traffic above synthetic data."
+  },
+  {
+   "id": 4,
+   "source": "binary criteria",
+   "relation": "improves_on",
+   "target": "holistic rubrics",
+   "verdict": "supported",
+   "reason": "Quote prefers binary criteria over holistic rubrics."
+  },
+  {
+   "id": 5,
+   "source": "first evaluation pass",
+   "relation": "uses",
+   "target": "production model",
+   "verdict": "supported",
+   "reason": "Quote says run the current production model in the first pass."
+  },
+  {
+   "id": 6,
+   "source": "LLM judges",
+   "relation": "measured_by",
+   "target": "inter-rater reliability",
+   "verdict": "supported",
+   "reason": "Quote reports inter-rater reliability between judges."
+  },
+  {
+   "id": 7,
+   "source": "LLM judges",
+   "relation": "depends_on",
+   "target": "human-labeled examples",
+   "verdict": "supported",
+   "reason": "Quote says calibrate the judge against human-labeled examples."
+  }
+ ]
+}

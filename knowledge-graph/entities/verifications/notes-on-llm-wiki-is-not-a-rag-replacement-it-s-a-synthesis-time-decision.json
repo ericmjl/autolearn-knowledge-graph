@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-llm-wiki-is-not-a-rag-replacement-it-s-a-synthesis-time-decision",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1222,
+ "completion_tokens": 1522,
+ "reasoning_tokens": 1140,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.9,
+ "completion_tokens_all": 1522,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM Wiki",
+   "relation": "contrasts_with",
+   "target": "RAG",
+   "verdict": "supported",
+   "reason": "Title explicitly sets LLM Wiki against RAG as not a replacement."
+  },
+  {
+   "id": 1,
+   "source": "LLM Wiki",
+   "relation": "part_of",
+   "target": "freeze axis",
+   "verdict": "supported",
+   "reason": "Quote says LLM Wiki is one of two positions on the freeze axis."
+  },
+  {
+   "id": 2,
+   "source": "RAG",
+   "relation": "part_of",
+   "target": "freeze axis",
+   "verdict": "supported",
+   "reason": "Quote says RAG is one of two positions on the freeze axis."
+  },
+  {
+   "id": 3,
+   "source": "RAG",
+   "relation": "depends_on",
+   "target": "hybrid search",
+   "verdict": "supported",
+   "reason": "Quote says adding hybrid search quietly becomes RAG."
+  },
+  {
+   "id": 4,
+   "source": "RAG",
+   "relation": "part_of",
+   "target": "LLM Wiki",
+   "verdict": "supported",
+   "reason": "Quote says LLM Wiki is a layer on top of RAG."
+  },
+  {
+   "id": 5,
+   "source": "qmd",
+   "relation": "uses",
+   "target": "BM25",
+   "verdict": "supported",
+   "reason": "Quote describes qmd as hybrid BM25/vector search."
+  },
+  {
+   "id": 6,
+   "source": "qmd",
+   "relation": "proposed_by",
+   "target": "Tobi Lutke",
+   "verdict": "supported",
+   "reason": "Quote attributes qmd to Shopify CEO Tobi Lutke."
+  },
+  {
+   "id": 7,
+   "source": "Compile stable structural knowledge",
+   "relation": "contrasts_with",
+   "target": "Synthesize at query time",
+   "verdict": "supported",
+   "reason": "Quote contrasts compile-at-ingest with synthesize-at-query-time."
+  },
+  {
+   "id": 8,
+   "source": "team scale",
+   "relation": "depends_on",
+   "target": "weekly fidelity check",
+   "verdict": "supported",
+   "reason": "Quote says team scale needs weekly fidelity checks."
+  },
+  {
+   "id": 9,
+   "source": "query routing rules",
+   "relation": "part_of",
+   "target": "schema file",
+   "verdict": "supported",
+   "reason": "Quote places query routing rules in the schema file."
+  }
+ ]
+}

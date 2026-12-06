@@ -1,0 +1,72 @@
+{
+ "note": "notes-on-agentic-coding-is-a-trap-lars-faye",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "26119b654b3e070f",
+ "extracted_at": "2026-12-04T20:29:04-05:00",
+ "prompt_tokens": 1549,
+ "completion_tokens": 3995,
+ "reasoning_tokens": 3481,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 89.5,
+ "completion_tokens_all": 3995,
+ "entities": [
+  {
+   "name": "Agentic coding",
+   "type": "Concept",
+   "quote": "agentic coding workflows—where a human acts as an orchestrator generating specs and reviewing agent output—create real trade-offs"
+  },
+  {
+   "name": "Skill atrophy",
+   "type": "Concept",
+   "quote": "Coding skills atrophy quickly with overuse."
+  },
+  {
+   "name": "Paradox of supervision",
+   "type": "Concept",
+   "quote": "Paradox of supervision undermines agent use."
+  },
+  {
+   "name": "Vendor lock-in",
+   "type": "Concept",
+   "quote": "Vendor lock-in and token costs are real risks."
+  },
+  {
+   "name": "Token costs",
+   "type": "Concept",
+   "quote": "token costs fluctuate and rise while employee costs stay fixed."
+  },
+  {
+   "name": "LLMs",
+   "type": "Tool",
+   "quote": "The author uses LLMs for specs/plans, pseudo-code, and ad-hoc delegation"
+  },
+  {
+   "name": "Claude",
+   "type": "Tool",
+   "quote": "Teams have stalled during Claude outages"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "an Anthropic study reported a 47% drop-off in debugging skills"
+  },
+  {
+   "name": "Lars Faye",
+   "type": "Person",
+   "quote": "Notes on: Agentic Coding is a Trap (Lars Faye)"
+  }
+ ],
+ "relations": [],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 0
+ },
+ "rejected_by_verifier": []
+}

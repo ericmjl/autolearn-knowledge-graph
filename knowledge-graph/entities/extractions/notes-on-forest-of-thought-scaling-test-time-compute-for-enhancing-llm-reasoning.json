@@ -1,0 +1,195 @@
+{
+ "note": "notes-on-forest-of-thought-scaling-test-time-compute-for-enhancing-llm-reasoning",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c329db8347108c06",
+ "extracted_at": "2026-12-05T01:30:02-05:00",
+ "prompt_tokens": 1776,
+ "completion_tokens": 5326,
+ "reasoning_tokens": 3852,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 110.1,
+ "completion_tokens_all": 5326,
+ "entities": [
+  {
+   "name": "Forest-of-Thought",
+   "type": "Method",
+   "quote": "Forest-of-Thought (FoT), from Huawei Noah's Ark Lab"
+  },
+  {
+   "name": "Huawei Noah's Ark Lab",
+   "type": "Organization",
+   "quote": "Forest-of-Thought (FoT), from Huawei Noah's Ark Lab"
+  },
+  {
+   "name": "CoT",
+   "type": "Method",
+   "quote": "instead of the single-pass reasoning of CoT or ToT"
+  },
+  {
+   "name": "ToT",
+   "type": "Method",
+   "quote": "instead of the single-pass reasoning of CoT or ToT"
+  },
+  {
+   "name": "Sparse activation",
+   "type": "Method",
+   "quote": "Sparse activation cuts LLM invocations from 32.32 to 26.99 while keeping the highest accuracy"
+  },
+  {
+   "name": "Consensus-guided expert decision",
+   "type": "Method",
+   "quote": "Consensus-guided expert decision beats majority vote at scale."
+  },
+  {
+   "name": "Majority Vote",
+   "type": "Method",
+   "quote": "CGED outperforms Majority Vote and Math Expert by a margin of about 2%"
+  },
+  {
+   "name": "Game of 24",
+   "type": "Dataset",
+   "quote": "FoT reaches 96.84% on Game of 24 with 8 activated subtrees"
+  },
+  {
+   "name": "GSM8K",
+   "type": "Dataset",
+   "quote": "a threshold of 0.5 performed best on GSM8K"
+  },
+  {
+   "name": "MATH",
+   "type": "Dataset",
+   "quote": "FoT outperforms MCTSr at every MATH difficulty level"
+  },
+  {
+   "name": "Dynamic self-correction",
+   "type": "Concept",
+   "quote": "Dynamic self-correction triggers on low model confidence."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Forest-of-Thought",
+   "relation": "proposed_by",
+   "target": "Huawei Noah's Ark Lab",
+   "quote": "Forest-of-Thought (FoT), from Huawei Noah's Ark Lab",
+   "verifier": "supported",
+   "verifier_reason": "Quote says FoT is \"from Huawei Noah's Ark Lab\"."
+  },
+  {
+   "source": "Forest-of-Thought",
+   "relation": "contrasts_with",
+   "target": "CoT",
+   "quote": "Forest-of-Thought (FoT), from Huawei Noah's Ark Lab, scales test-time compute by combining multiple reasoning trees (ToT or MCTSr based) behind sparse activation, dynamic self-correction, and consensus-guided decision-making, instead of the single-pass reasoning of CoT or ToT.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts FoT with \"single-pass reasoning of CoT\"."
+  },
+  {
+   "source": "Forest-of-Thought",
+   "relation": "contrasts_with",
+   "target": "ToT",
+   "quote": "Forest-of-Thought (FoT), from Huawei Noah's Ark Lab, scales test-time compute by combining multiple reasoning trees (ToT or MCTSr based) behind sparse activation, dynamic self-correction, and consensus-guided decision-making, instead of the single-pass reasoning of CoT or ToT.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts FoT with \"single-pass reasoning of ... ToT\"."
+  },
+  {
+   "source": "Forest-of-Thought",
+   "relation": "uses",
+   "target": "Dynamic self-correction",
+   "quote": "Forest-of-Thought (FoT), from Huawei Noah's Ark Lab, scales test-time compute by combining multiple reasoning trees (ToT or MCTSr based) behind sparse activation, dynamic self-correction, and consensus-guided decision-making",
+   "verifier": "supported",
+   "verifier_reason": "Quote says FoT combines trees \"behind ... dynamic self-correction\".",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Sparse activation",
+   "relation": "part_of",
+   "target": "Forest-of-Thought",
+   "quote": "Forest-of-Thought (FoT), from Huawei Noah's Ark Lab, scales test-time compute by combining multiple reasoning trees (ToT or MCTSr based) behind sparse activation",
+   "verifier": "supported",
+   "verifier_reason": "Quote places sparse activation within FoT's mechanism."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "MCTSr",
+    "type": "Method",
+    "quote": "4-rollout MCTSr with 2 trees achieved 3.2% higher accuracy than the 8-rollouts MCTSr"
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Forest-of-Thought",
+    "relation": "uses",
+    "target": "Sparse activation",
+    "quote": "FoT integrates multiple reasoning trees (e.g., ToT or MCTSr) into a forest that approaches the input from different perspectives, producing results via sparse activation rather than full calculation on every tree."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Forest-of-Thought",
+    "relation": "evaluated_on",
+    "target": "Game of 24",
+    "quote": "FoT reaches 96.84% on Game of 24 with 8 activated subtrees."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Forest-of-Thought",
+    "relation": "evaluated_on",
+    "target": "MATH",
+    "quote": "FoT outperforms MCTSr at every MATH difficulty level."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "MCTSr",
+    "relation": "evaluated_on",
+    "target": "GSM8K",
+    "quote": "GSM8K: 4-rollout MCTSr with 2 trees beats 8-rollout with 2 trees."
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Consensus-guided expert decision",
+    "relation": "contrasts_with",
+    "target": "Majority Vote",
+    "quote": "CGED outperforms Majority Vote and Math Expert by a margin of about 2% when five subtrees are activated"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Forest-of-Thought",
+    "relation": "uses",
+    "target": "MCTSr",
+    "quote": "FoT integrates multiple reasoning trees (e.g., ToT or MCTSr) into a forest"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 11
+ },
+ "rejected_by_verifier": []
+}

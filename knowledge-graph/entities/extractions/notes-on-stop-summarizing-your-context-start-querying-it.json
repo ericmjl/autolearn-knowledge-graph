@@ -1,0 +1,107 @@
+{
+ "note": "notes-on-stop-summarizing-your-context-start-querying-it",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cc980a854b70f8c8",
+ "extracted_at": "2026-12-05T11:45:28-05:00",
+ "prompt_tokens": 1787,
+ "completion_tokens": 6820,
+ "reasoning_tokens": 6162,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 130.7,
+ "completion_tokens_all": 6820,
+ "entities": [
+  {
+   "name": "Recursive Language Models",
+   "type": "Method",
+   "quote": "Prime Intellect's Recursive Language Models frame flips the relationship"
+  },
+  {
+   "name": "Prime Intellect",
+   "type": "Organization",
+   "quote": "Prime Intellect's Recursive Language Models frame flips the relationship"
+  },
+  {
+   "name": "Summarization",
+   "type": "Concept",
+   "quote": "Summarization is lossy compression performed in advance"
+  },
+  {
+   "name": "Querying",
+   "type": "Concept",
+   "quote": "Querying makes retrieval more inspectable than summarization."
+  },
+  {
+   "name": "Active management",
+   "type": "Concept",
+   "quote": "Active management also assumes the raw material remains reachable"
+  },
+  {
+   "name": "raw material",
+   "type": "Concept",
+   "quote": "Active management also assumes the raw material remains reachable"
+  },
+  {
+   "name": "summaries as navigation maps",
+   "type": "Concept",
+   "quote": "using summaries as navigation maps rather than as the only remaining copy"
+  },
+  {
+   "name": "Python scripts",
+   "type": "Tool",
+   "quote": "The RLM framing lets the model delegate to Python scripts"
+  },
+  {
+   "name": "sub-LLMs",
+   "type": "Tool",
+   "quote": "The RLM framing lets the model delegate to Python scripts that query a large artifact (grep a log, count matches, extract rows, inspect a file section) and to sub-LLMs"
+  },
+  {
+   "name": "premature compression",
+   "type": "Concept",
+   "quote": "it shifts the main failure point from premature compression to retrieval quality"
+  },
+  {
+   "name": "retrieval quality",
+   "type": "Concept",
+   "quote": "it shifts the main failure point from premature compression to retrieval quality"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Recursive Language Models",
+   "relation": "proposed_by",
+   "target": "Prime Intellect",
+   "quote": "Prime Intellect's Recursive Language Models frame flips the relationship",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes Recursive Language Models to Prime Intellect."
+  },
+  {
+   "source": "Querying",
+   "relation": "contrasts_with",
+   "target": "Summarization",
+   "quote": "Querying makes retrieval more inspectable than summarization.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets querying/retrieval against summarization."
+  },
+  {
+   "source": "Active management",
+   "relation": "depends_on",
+   "target": "raw material",
+   "quote": "Active management also assumes the raw material remains reachable",
+   "verifier": "supported",
+   "verifier_reason": "Quote says active management assumes raw material remains reachable."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

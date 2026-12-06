@@ -1,0 +1,111 @@
+{
+ "note": "the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "0d767b35bb5edc02",
+ "extracted_at": "2026-12-06T00:17:25-05:00",
+ "seconds": 426.5,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 3794,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "focused-vs-full prompt gap",
+   "type": "Concept",
+   "quote": "The focused-vs-full prompt gap is the metric that tells you which tokens carry signal."
+  },
+  {
+   "name": "Chroma's context-rot report",
+   "type": "Paper",
+   "quote": "The measurement instrument comes from Chroma's context-rot report."
+  },
+  {
+   "name": "Chroma",
+   "type": "Organization",
+   "quote": "The measurement instrument comes from Chroma's context-rot report."
+  },
+  {
+   "name": "cosine similarity",
+   "type": "Metric",
+   "quote": "Cosine similarity of question and needle, averaged across five embedding models, steepens the degradation curve"
+  },
+  {
+   "name": "Claude",
+   "type": "Tool",
+   "quote": "Claude abstains under ambiguity while GPT hallucinates confidently."
+  },
+  {
+   "name": "GPT",
+   "type": "Tool",
+   "quote": "Claude abstains under ambiguity while GPT hallucinates confidently."
+  },
+  {
+   "name": "distractors",
+   "type": "Concept",
+   "quote": "Distractors compound it non-uniformly: one distractor already costs performance, four cost more"
+  },
+  {
+   "name": "structural coherence",
+   "type": "Concept",
+   "quote": "Structural coherence consistently hurts, so logical flow in the haystack is not a free good"
+  },
+  {
+   "name": "needle position",
+   "type": "Concept",
+   "quote": "needle position does not matter"
+  },
+  {
+   "name": "full conversational history",
+   "type": "Concept",
+   "quote": "full conversational history pays a marked tax that a focused prompt avoids"
+  },
+  {
+   "name": "focused prompt",
+   "type": "Concept",
+   "quote": "full conversational history pays a marked tax that a focused prompt avoids"
+  },
+  {
+   "name": "Context Rot",
+   "type": "Concept",
+   "quote": "Context Rot: How Increasing Input Tokens Impacts LLM Performance"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Claude",
+   "relation": "contrasts_with",
+   "target": "GPT",
+   "quote": "Claude abstains under ambiguity while GPT hallucinates confidently.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Claude and GPT against each other with contrasting behavior."
+  },
+  {
+   "source": "full conversational history",
+   "relation": "contrasts_with",
+   "target": "focused prompt",
+   "quote": "full conversational history pays a marked tax that a focused prompt avoids",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts full conversational history's tax with focused prompt's avoidance."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Chroma's context-rot report",
+   "relation": "proposed_by",
+   "target": "Chroma",
+   "quote": "The measurement instrument comes from Chroma's context-rot report.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions Chroma's report as source of instrument; does not say Chroma proposed it."
+  }
+ ]
+}

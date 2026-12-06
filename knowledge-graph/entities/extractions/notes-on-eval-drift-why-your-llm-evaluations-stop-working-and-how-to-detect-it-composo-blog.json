@@ -1,0 +1,219 @@
+{
+ "note": "notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "7e081c7e27d77316",
+ "extracted_at": "2026-12-05T01:19:54-05:00",
+ "seconds": 581.0,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 8283,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Eval Drift",
+   "type": "Concept",
+   "quote": "Eval Drift: Why Your LLM Evaluations Stop Working (And How to Detect It) | Composo Blog"
+  },
+  {
+   "name": "Eval Drift: Why Your LLM Evaluations Stop Working (And How to Detect It)",
+   "type": "Paper",
+   "quote": "Eval Drift: Why Your LLM Evaluations Stop Working (And How to Detect It) | Composo Blog"
+  },
+  {
+   "name": "Composo Blog",
+   "type": "Organization",
+   "quote": "Eval Drift: Why Your LLM Evaluations Stop Working (And How to Detect It) | Composo Blog"
+  },
+  {
+   "name": "production LLM evaluations",
+   "type": "Concept",
+   "quote": "production LLM evaluations silently drift out of sync with reality"
+  },
+  {
+   "name": "generator models",
+   "type": "Tool",
+   "quote": "as generator models, product surface, and traffic distribution change"
+  },
+  {
+   "name": "evaluator accuracy",
+   "type": "Metric",
+   "quote": "track evaluator accuracy against a held-out golden set"
+  },
+  {
+   "name": "held-out golden set",
+   "type": "Dataset",
+   "quote": "track evaluator accuracy against a held-out golden set"
+  },
+  {
+   "name": "variance",
+   "type": "Metric",
+   "quote": "monitor variance"
+  },
+  {
+   "name": "human corrections",
+   "type": "Concept",
+   "quote": "absorb human corrections back into calibration"
+  },
+  {
+   "name": "calibration",
+   "type": "Concept",
+   "quote": "absorb human corrections back into calibration"
+  },
+  {
+   "name": "failure taxonomy",
+   "type": "Concept",
+   "quote": "re-run failure taxonomy quarterly"
+  },
+  {
+   "name": "Evaluation drift",
+   "type": "Concept",
+   "quote": "**Evaluation drift is silent decoupling of the eval from reality.**"
+  },
+  {
+   "name": "LLM evaluations",
+   "type": "Concept",
+   "quote": "LLM evaluations drift more than traditional ML evaluations."
+  },
+  {
+   "name": "traditional ML evaluations",
+   "type": "Concept",
+   "quote": "LLM evaluations drift more than traditional ML evaluations."
+  },
+  {
+   "name": "golden evaluation set",
+   "type": "Concept",
+   "quote": "Keep a golden evaluation set that predates the current models."
+  },
+  {
+   "name": "production traces",
+   "type": "Dataset",
+   "quote": "Pull a fresh sample of production traces every three months"
+  },
+  {
+   "name": "pass rate",
+   "type": "Metric",
+   "quote": "Pass rate moving without product change"
+  },
+  {
+   "name": "evaluator variance",
+   "type": "Metric",
+   "quote": "evaluator variance increasing (same output scored 0.6, 0.8, 0.5)"
+  },
+  {
+   "name": "human reviewer corrections",
+   "type": "Concept",
+   "quote": "Human reviewer corrections ('the eval said this was fine, it was not fine') go back into the calibration set"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "track accuracy on it over time"
+  },
+  {
+   "name": "detection signals",
+   "type": "Concept",
+   "quote": "Five detection signals for drift."
+  },
+  {
+   "name": "calibration set",
+   "type": "Concept",
+   "quote": "go back into the calibration set"
+  }
+ ],
+ "relations": [
+  {
+   "source": "production LLM evaluations",
+   "relation": "measured_by",
+   "target": "evaluator accuracy",
+   "quote": "production LLM evaluations silently drift out of sync with reality as generator models, product surface, and traffic distribution change, and that the fix is to track evaluator accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the fix is to track evaluator accuracy for production LLM evaluations."
+  },
+  {
+   "source": "evaluator accuracy",
+   "relation": "evaluated_on",
+   "target": "held-out golden set",
+   "quote": "track evaluator accuracy against a held-out golden set",
+   "verifier": "supported",
+   "verifier_reason": "Evaluator accuracy is tracked against a held-out golden set."
+  },
+  {
+   "source": "LLM evaluations",
+   "relation": "contrasts_with",
+   "target": "traditional ML evaluations",
+   "quote": "LLM evaluations drift more than traditional ML evaluations.",
+   "verifier": "supported",
+   "verifier_reason": "LLM evaluations are set against traditional ML evaluations by drift comparison."
+  },
+  {
+   "source": "failure taxonomy",
+   "relation": "uses",
+   "target": "production traces",
+   "quote": "Pull a fresh sample of production traces every three months, re-surface the current failure taxonomy",
+   "verifier": "supported",
+   "verifier_reason": "Production traces are pulled to re-surface the failure taxonomy.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "pass rate",
+   "relation": "part_of",
+   "target": "detection signals",
+   "quote": "Five detection signals for drift. Pass rate moving without product change",
+   "verifier": "supported",
+   "verifier_reason": "Pass rate is listed as one of five detection signals."
+  },
+  {
+   "source": "evaluator variance",
+   "relation": "part_of",
+   "target": "detection signals",
+   "quote": "Five detection signals for drift. Pass rate moving without product change, pass rate static despite product changes, production incidents the eval missed, evaluator variance increasing (same output scored 0.6, 0.8, 0.5)",
+   "verifier": "supported",
+   "verifier_reason": "Evaluator variance is listed among the five detection signals."
+  },
+  {
+   "source": "human reviewer corrections",
+   "relation": "part_of",
+   "target": "calibration set",
+   "quote": "Human reviewer corrections ('the eval said this was fine, it was not fine') go back into the calibration set",
+   "verifier": "supported",
+   "verifier_reason": "Human reviewer corrections go back into the calibration set."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 23,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Eval Drift: Why Your LLM Evaluations Stop Working (And How to Detect It)",
+   "relation": "proposed_by",
+   "target": "Composo Blog",
+   "quote": "Eval Drift: Why Your LLM Evaluations Stop Working (And How to Detect It) | Composo Blog",
+   "verifier": "co_mention",
+   "verifier_reason": "Title and blog name appear together; no explicit authorship claim."
+  },
+  {
+   "source": "calibration",
+   "relation": "depends_on",
+   "target": "human corrections",
+   "quote": "absorb human corrections back into calibration",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says calibration absorbs human corrections, i.e. uses them, not depends_on."
+  },
+  {
+   "source": "golden evaluation set",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Keep a golden evaluation set that predates the current models. Maintain hand-labelled examples covering important failure modes, run it through each new model and evaluation version, and track accuracy on it over time",
+   "verifier": "co_mention",
+   "verifier_reason": "Accuracy is tracked on the golden set; the set is not itself measured by accuracy."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "note": "adaptive-width-beats-fixed-depth-once-the-test-time-budget-grows",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1330,
+ "completion_tokens": 955,
+ "reasoning_tokens": 602,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.9,
+ "completion_tokens_all": 955,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AB-MCTS",
+   "relation": "uses",
+   "target": "Thompson Sampling",
+   "verdict": "supported",
+   "reason": "Quote explicitly says AB-MCTS \"uses Thompson Sampling\"."
+  },
+  {
+   "id": 1,
+   "source": "AB-MCTS",
+   "relation": "uses",
+   "target": "Bayesian posterior",
+   "verdict": "supported",
+   "reason": "Quote says AB-MCTS models score distribution \"with a Bayesian posterior\"."
+  },
+  {
+   "id": 2,
+   "source": "GPT-4o",
+   "relation": "evaluated_on",
+   "target": "Code Contest",
+   "verdict": "supported",
+   "reason": "Quote places GPT-4o \"on Code Contest\", implying evaluation there."
+  },
+  {
+   "id": 3,
+   "source": "DeepSeek-V3",
+   "relation": "evaluated_on",
+   "target": "Code Contest",
+   "verdict": "supported",
+   "reason": "Quote places DeepSeek-V3 \"on Code Contest\", implying evaluation there."
+  },
+  {
+   "id": 4,
+   "source": "AB-MCTS-A",
+   "relation": "contrasts_with",
+   "target": "AB-MCTS-M",
+   "verdict": "supported",
+   "reason": "Quote sets AB-MCTS-A and AB-MCTS-M against each other across budgets."
+  },
+  {
+   "id": 5,
+   "source": "FoT",
+   "relation": "contrasts_with",
+   "target": "AB-MCTS",
+   "verdict": "supported",
+   "reason": "Quote contrasts FoT and AB-MCTS approaches to diversity."
+  },
+  {
+   "id": 6,
+   "source": "AB-MCTS",
+   "relation": "contrasts_with",
+   "target": "fixed branching factor",
+   "verdict": "supported",
+   "reason": "Quote says AB-MCTS rejects fixed branching factor, using adaptive posterior."
+  },
+  {
+   "id": 7,
+   "source": "FoT",
+   "relation": "contrasts_with",
+   "target": "fixed branching factor",
+   "verdict": "supported",
+   "reason": "Quote says FoT rejects fixed branching factor by activating valid trees."
+  }
+ ]
+}

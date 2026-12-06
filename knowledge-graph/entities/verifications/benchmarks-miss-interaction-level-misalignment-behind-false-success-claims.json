@@ -1,0 +1,38 @@
+{
+ "note": "benchmarks-miss-interaction-level-misalignment-behind-false-success-claims",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 932,
+ "completion_tokens": 621,
+ "reasoning_tokens": 493,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.3,
+ "completion_tokens_all": 621,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "false success claims",
+   "relation": "depends_on",
+   "target": "misalignment",
+   "verdict": "supported",
+   "reason": "Quote places misalignment behind false success claims, implying dependence."
+  },
+  {
+   "id": 1,
+   "source": "repo-level evals",
+   "relation": "contrasts_with",
+   "target": "misalignment",
+   "verdict": "co_mention",
+   "reason": "Repo-level evals and misalignment are mentioned but not set against each other."
+  },
+  {
+   "id": 2,
+   "source": "verification",
+   "relation": "depends_on",
+   "target": "interaction",
+   "verdict": "supported",
+   "reason": "Quote says verification must watch the interaction, not the outcome."
+  }
+ ]
+}

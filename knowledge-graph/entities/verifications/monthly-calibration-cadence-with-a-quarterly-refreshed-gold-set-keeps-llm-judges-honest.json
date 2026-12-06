@@ -1,0 +1,38 @@
+{
+ "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 968,
+ "completion_tokens": 900,
+ "reasoning_tokens": 753,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 32.9,
+ "completion_tokens_all": 900,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "monthly calibration run",
+   "relation": "uses",
+   "target": "human gold-set",
+   "verdict": "supported",
+   "reason": "Quote says the run is over a human gold-set, indicating it uses it."
+  },
+  {
+   "id": 1,
+   "source": "monthly calibration run",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Quote says Cohen's kappa is tracked and alerted against a bar for the run."
+  },
+  {
+   "id": 2,
+   "source": "Gwet's AC2",
+   "relation": "contrasts_with",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Quote contrasts Gwet's AC2 with Cohen's kappa via \"not Cohen's kappa\"."
+  }
+ ]
+}

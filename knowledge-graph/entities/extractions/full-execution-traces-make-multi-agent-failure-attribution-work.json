@@ -1,0 +1,123 @@
+{
+ "note": "full-execution-traces-make-multi-agent-failure-attribution-work",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "037a12c8cfc3df32",
+ "extracted_at": "2026-12-04T13:49:10-05:00",
+ "prompt_tokens": 1581,
+ "completion_tokens": 4073,
+ "reasoning_tokens": 3164,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 88.8,
+ "completion_tokens_all": 4073,
+ "entities": [
+  {
+   "name": "TracElephant",
+   "type": "Tool",
+   "quote": "TracElephant measures this directly: complete traces yield 65.9% agent-level and 30.3% step-level attribution accuracy"
+  },
+  {
+   "name": "attribution accuracy",
+   "type": "Metric",
+   "quote": "complete traces yield 65.9% agent-level and 30.3% step-level attribution accuracy"
+  },
+  {
+   "name": "Who&When benchmark",
+   "type": "Dataset",
+   "quote": "analysis of the Who&When benchmark's 184 failure cases shows developers fail attribution on at least 21% of instances from outputs alone"
+  },
+  {
+   "name": "Magentic-One",
+   "type": "Tool",
+   "quote": "early-phase failures in Magentic-One are attributed at 8% in the first third of steps"
+  },
+  {
+   "name": "complete traces",
+   "type": "Concept",
+   "quote": "complete traces yield 65.9% agent-level and 30.3% step-level attribution accuracy"
+  },
+  {
+   "name": "output-only traces",
+   "type": "Concept",
+   "quote": "up 22% and 76% respectively from output-only traces"
+  },
+  {
+   "name": "replayable environment",
+   "type": "Concept",
+   "quote": "a replayable environment adds another 10% at step level through counterfactual probing of candidate failure steps"
+  },
+  {
+   "name": "counterfactual probing",
+   "type": "Method",
+   "quote": "a replayable environment adds another 10% at step level through counterfactual probing of candidate failure steps"
+  },
+  {
+   "name": "focused agents",
+   "type": "Concept",
+   "quote": "A graph of focused agents gains specialization, independent evaluation, and independent improvement over a monolith"
+  },
+  {
+   "name": "monolith",
+   "type": "Concept",
+   "quote": "A graph of focused agents gains specialization, independent evaluation, and independent improvement over a monolith"
+  },
+  {
+   "name": "ECHO",
+   "type": "Tool",
+   "quote": "the authors could not reproduce ECHO, AgenTracer, GraphTracer, or FAMAS numbers"
+  },
+  {
+   "name": "AgenTracer",
+   "type": "Tool",
+   "quote": "the authors could not reproduce ECHO, AgenTracer, GraphTracer, or FAMAS numbers"
+  }
+ ],
+ "relations": [
+  {
+   "source": "complete traces",
+   "relation": "improves_on",
+   "target": "output-only traces",
+   "quote": "complete traces yield 65.9% agent-level and 30.3% step-level attribution accuracy, up 22% and 76% respectively from output-only traces",
+   "verifier": "supported",
+   "verifier_reason": "Complete traces yield higher accuracy, up 22% and 76% from output-only traces."
+  },
+  {
+   "source": "replayable environment",
+   "relation": "uses",
+   "target": "counterfactual probing",
+   "quote": "a replayable environment adds another 10% at step level through counterfactual probing of candidate failure steps",
+   "verifier": "supported",
+   "verifier_reason": "Replayable environment adds 10% via counterfactual probing of candidate failure steps.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "focused agents",
+   "relation": "improves_on",
+   "target": "monolith",
+   "quote": "A graph of focused agents gains specialization, independent evaluation, and independent improvement over a monolith",
+   "verifier": "supported",
+   "verifier_reason": "Graph of focused agents gains specialization and improvement over a monolith."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "TracElephant",
+   "relation": "measured_by",
+   "target": "attribution accuracy",
+   "quote": "TracElephant measures this directly: complete traces yield 65.9% agent-level and 30.3% step-level attribution accuracy",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Quote says TracElephant measures attribution accuracy, not that it is measured by it."
+  }
+ ]
+}

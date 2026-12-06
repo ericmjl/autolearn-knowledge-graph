@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-where-do-deep-research-agents-go-wrong-span-level-error-localization-in-agent-trajectories",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1661,
+ "completion_tokens": 1259,
+ "reasoning_tokens": 923,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.7,
+ "completion_tokens_all": 1259,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "TELBench",
+   "relation": "uses",
+   "target": "GAIA-val",
+   "verdict": "supported",
+   "reason": "TELBench is built from trajectories collected from GAIA-val."
+  },
+  {
+   "id": 1,
+   "source": "TELBench",
+   "relation": "uses",
+   "target": "XBench",
+   "verdict": "supported",
+   "reason": "TELBench is built from trajectories collected from XBench."
+  },
+  {
+   "id": 2,
+   "source": "TELBench",
+   "relation": "uses",
+   "target": "BrowseComp-test",
+   "verdict": "supported",
+   "reason": "TELBench is built from trajectories collected from BrowseComp-test."
+  },
+  {
+   "id": 3,
+   "source": "TELBench",
+   "relation": "uses",
+   "target": "GPT-5",
+   "verdict": "supported",
+   "reason": "Trajectories are collected across GPT-5."
+  },
+  {
+   "id": 4,
+   "source": "TELBench",
+   "relation": "uses",
+   "target": "Gemini-2.5-Pro",
+   "verdict": "supported",
+   "reason": "Trajectories are collected across Gemini-2.5-Pro."
+  },
+  {
+   "id": 5,
+   "source": "TELBench",
+   "relation": "uses",
+   "target": "Claude-Sonnet-4.5",
+   "verdict": "supported",
+   "reason": "Trajectories are collected across Claude-Sonnet-4.5."
+  },
+  {
+   "id": 6,
+   "source": "TELBench",
+   "relation": "uses",
+   "target": "MiroFlow",
+   "verdict": "supported",
+   "reason": "Trajectories are collected in the MiroFlow framework."
+  },
+  {
+   "id": 7,
+   "source": "TELBench",
+   "relation": "uses",
+   "target": "OAgent",
+   "verdict": "supported",
+   "reason": "Trajectories are collected in the OAgent framework."
+  },
+  {
+   "id": 8,
+   "source": "DRIFT",
+   "relation": "improves_on",
+   "target": "Codex",
+   "verdict": "supported",
+   "reason": "Quote states DRIFT outperforms Codex."
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "note": "notes-on-using-claude-code-dangerously-skip-permissions-safely-vercel",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6d453bd488073ccc",
+ "extracted_at": "2026-12-06T02:08:05-05:00",
+ "prompt_tokens": 1871,
+ "completion_tokens": 6070,
+ "reasoning_tokens": 5131,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 138.8,
+ "completion_tokens_all": 6070,
+ "entities": [
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "running Claude Code in bypass mode (--dangerously-skip-permissions)"
+  },
+  {
+   "name": "--dangerously-skip-permissions",
+   "type": "Tool",
+   "quote": "running Claude Code in bypass mode (--dangerously-skip-permissions)"
+  },
+  {
+   "name": "Vercel",
+   "type": "Organization",
+   "quote": "Vercel's write-up for running Claude Code in bypass mode"
+  },
+  {
+   "name": "Firecracker microVM",
+   "type": "Tool",
+   "quote": "a Firecracker microVM per session"
+  },
+  {
+   "name": "Auto mode",
+   "type": "Method",
+   "quote": "Auto mode replaced most approvals with a classifier model"
+  },
+  {
+   "name": "classifier model",
+   "type": "Tool",
+   "quote": "Auto mode replaced most approvals with a classifier model"
+  },
+  {
+   "name": "dontAsk",
+   "type": "Method",
+   "quote": "CI should use dontAsk with a scoped allow list instead of bypass"
+  },
+  {
+   "name": "bypass",
+   "type": "Concept",
+   "quote": "CI should use dontAsk with a scoped allow list instead of bypass"
+  },
+  {
+   "name": "Herdr plugin",
+   "type": "Tool",
+   "quote": "Vercel's Herdr plugin runs each terminal coding agent in its own persistent sandbox"
+  },
+  {
+   "name": "Git patch",
+   "type": "Method",
+   "quote": "exports only the changes since the last one as a Git patch"
+  },
+  {
+   "name": "default-deny egress",
+   "type": "Concept",
+   "quote": "Default-deny egress must be enforced outside the boundary"
+  },
+  {
+   "name": "sandbox firewall",
+   "type": "Tool",
+   "quote": "the sandbox firewall runs on the host outside the microVM"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "--dangerously-skip-permissions",
+   "quote": "running Claude Code in bypass mode (--dangerously-skip-permissions)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Claude Code is run in bypass mode via the flag.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Vercel",
+   "relation": "uses",
+   "target": "Firecracker microVM",
+   "quote": "the layers Vercel supplies for unattended runs: a Firecracker microVM per session",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Vercel supplies a Firecracker microVM per session.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Vercel",
+   "relation": "uses",
+   "target": "Herdr plugin",
+   "quote": "Vercel's Herdr plugin runs each terminal coding agent in its own persistent sandbox",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies Vercel's Herdr plugin as running agents in sandboxes.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Auto mode",
+   "relation": "uses",
+   "target": "classifier model",
+   "quote": "Auto mode replaced most approvals with a classifier model",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Auto mode replaced approvals with a classifier model.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "dontAsk",
+   "relation": "contrasts_with",
+   "target": "bypass",
+   "quote": "CI should use dontAsk with a scoped allow list instead of bypass",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets dontAsk against bypass as alternatives."
+  },
+  {
+   "source": "Herdr plugin",
+   "relation": "uses",
+   "target": "Git patch",
+   "quote": "Vercel's Herdr plugin runs each terminal coding agent in its own persistent sandbox, exports only the changes since the last one as a Git patch",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the plugin exports changes as a Git patch.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "default-deny egress",
+   "relation": "depends_on",
+   "target": "sandbox firewall",
+   "quote": "Default-deny egress works only if the agent can't edit the rules, so the sandbox firewall runs on the host outside the microVM",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties default-deny egress to the host-side sandbox firewall."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

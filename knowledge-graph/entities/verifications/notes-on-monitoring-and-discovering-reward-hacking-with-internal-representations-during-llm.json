@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-monitoring-and-discovering-reward-hacking-with-internal-representations-during-llm",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1237,
+ "completion_tokens": 1242,
+ "reasoning_tokens": 935,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.1,
+ "completion_tokens_all": 1242,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "probes",
+   "relation": "improves_on",
+   "target": "LLM monitors",
+   "verdict": "supported",
+   "reason": "Quote says probes match or beat LLM monitors."
+  },
+  {
+   "id": 1,
+   "source": "probes",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote reports AUROC changing with probes."
+  },
+  {
+   "id": 2,
+   "source": "probes",
+   "relation": "evaluated_on",
+   "target": "SWE-bench",
+   "verdict": "supported",
+   "reason": "Quote places probes on SWE-bench."
+  },
+  {
+   "id": 3,
+   "source": "probes",
+   "relation": "evaluated_on",
+   "target": "tau-bench",
+   "verdict": "supported",
+   "reason": "Quote places probes on tau-bench."
+  },
+  {
+   "id": 4,
+   "source": "GLM 5.2",
+   "relation": "evaluated_on",
+   "target": "DeepSWE",
+   "verdict": "supported",
+   "reason": "Quote reports GLM 5.2 rollouts on DeepSWE."
+  },
+  {
+   "id": 5,
+   "source": "GLM 5.2",
+   "relation": "evaluated_on",
+   "target": "SWE-bench",
+   "verdict": "supported",
+   "reason": "Quote reports GLM 5.2 rollouts on SWE-bench."
+  },
+  {
+   "id": 6,
+   "source": "GLM 5.2",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote gives GLM 5.2 an F1 of 13.2%."
+  },
+  {
+   "id": 7,
+   "source": "Kimi K3",
+   "relation": "evaluated_on",
+   "target": "DeepSWE",
+   "verdict": "supported",
+   "reason": "Quote ties Kimi K3 results to DeepSWE."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "note": "simulation-turns-multi-agent-testing-from-unit-tests-to-measured-pass-rates",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1053,
+ "completion_tokens": 1137,
+ "reasoning_tokens": 901,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.0,
+ "completion_tokens_all": 1137,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Unit tests",
+   "relation": "contrasts_with",
+   "target": "Simulation",
+   "verdict": "supported",
+   "reason": "Quote sets unit tests and simulation against each other as distinct checks."
+  },
+  {
+   "id": 1,
+   "source": "emergent drift",
+   "relation": "depends_on",
+   "target": "guardrails",
+   "verdict": "supported",
+   "reason": "Quote says emergent drift demands guardrails before deployment."
+  },
+  {
+   "id": 2,
+   "source": "protocol drift",
+   "relation": "depends_on",
+   "target": "guardrails",
+   "verdict": "supported",
+   "reason": "Quote says protocol drift demands guardrails before deployment."
+  },
+  {
+   "id": 3,
+   "source": "observability gaps",
+   "relation": "depends_on",
+   "target": "guardrails",
+   "verdict": "supported",
+   "reason": "Quote says observability gaps demand guardrails before deployment."
+  },
+  {
+   "id": 4,
+   "source": "guardrails",
+   "relation": "depends_on",
+   "target": "sandboxed simulation",
+   "verdict": "supported",
+   "reason": "Quote says sandboxed simulation is the concrete harness for guardrails."
+  },
+  {
+   "id": 5,
+   "source": "sandboxed simulation",
+   "relation": "measured_by",
+   "target": "pass-rate",
+   "verdict": "co_mention",
+   "reason": "Pass-rate is named as success metric, but not explicitly tied to sandboxed simulation."
+  }
+ ]
+}

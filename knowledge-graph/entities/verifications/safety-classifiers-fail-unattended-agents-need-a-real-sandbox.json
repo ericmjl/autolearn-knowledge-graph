@@ -1,0 +1,54 @@
+{
+ "note": "safety-classifiers-fail-unattended-agents-need-a-real-sandbox",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1022,
+ "completion_tokens": 865,
+ "reasoning_tokens": 637,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.3,
+ "completion_tokens_all": 865,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Safety classifiers",
+   "relation": "contrasts_with",
+   "target": "Containment",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts safety classifiers with containment (\"are not containment\")."
+  },
+  {
+   "id": 1,
+   "source": "auto mode",
+   "relation": "part_of",
+   "target": "Claude Code",
+   "verdict": "supported",
+   "reason": "\"Claude Code's auto mode\" identifies auto mode as a component of Claude Code."
+  },
+  {
+   "id": 2,
+   "source": "Johann Rehberger's attack",
+   "relation": "proposed_by",
+   "target": "Johann Rehberger",
+   "verdict": "supported",
+   "reason": "\"Johann Rehberger's attack\" attributes the attack to Johann Rehberger."
+  },
+  {
+   "id": 3,
+   "source": "sandbox",
+   "relation": "part_of",
+   "target": "Containment",
+   "verdict": "co_mention",
+   "reason": "Sandbox is mentioned as a means of containment, not as a part of it."
+  },
+  {
+   "id": 4,
+   "source": "Prompt injection",
+   "relation": "contrasts_with",
+   "target": "Prompt defenses",
+   "verdict": "supported",
+   "reason": "Quote says prompt injection defeats prompt defenses, setting them against each other."
+  }
+ ]
+}

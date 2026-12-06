@@ -1,0 +1,46 @@
+{
+ "note": "simple-benchmark-scores-overstate-real-world-agent-reliability",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 987,
+ "completion_tokens": 671,
+ "reasoning_tokens": 489,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.6,
+ "completion_tokens_all": 671,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "benchmark-specific shortcuts",
+   "relation": "contrasts_with",
+   "target": "durable behavior",
+   "verdict": "supported",
+   "reason": "Quote sets shortcuts \"instead of\" durable behavior, a direct contrast."
+  },
+  {
+   "id": 1,
+   "source": "repo-level tasks",
+   "relation": "contrasts_with",
+   "target": "standalone-code settings",
+   "verdict": "supported",
+   "reason": "Quote compares repo-level tasks with standalone-code settings, contrasting them."
+  },
+  {
+   "id": 2,
+   "source": "accuracy-only benchmark",
+   "relation": "contrasts_with",
+   "target": "real-world behavior",
+   "verdict": "supported",
+   "reason": "Quote contrasts accuracy-only benchmark score with dependable real-world behavior."
+  },
+  {
+   "id": 3,
+   "source": "AI Agents That Matter",
+   "relation": "proposed_by",
+   "target": "Kapoor",
+   "verdict": "supported",
+   "reason": "Quote attributes the work to Kapoor and co-authors, indicating Kapoor proposed it."
+  }
+ ]
+}

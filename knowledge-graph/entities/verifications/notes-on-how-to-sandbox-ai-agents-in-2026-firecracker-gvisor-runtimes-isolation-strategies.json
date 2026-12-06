@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1082,
+ "completion_tokens": 611,
+ "reasoning_tokens": 383,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.6,
+ "completion_tokens_all": 611,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Firecracker",
+   "relation": "proposed_by",
+   "target": "AWS",
+   "verdict": "supported",
+   "reason": "AWS built Firecracker, so AWS introduced it."
+  },
+  {
+   "id": 1,
+   "source": "gVisor",
+   "relation": "proposed_by",
+   "target": "Google",
+   "verdict": "supported",
+   "reason": "Google built gVisor, so Google introduced it."
+  },
+  {
+   "id": 2,
+   "source": "Google",
+   "relation": "uses",
+   "target": "gVisor",
+   "verdict": "supported",
+   "reason": "Quote says Google uses it in Agent Sandbox on GKE and Modal."
+  },
+  {
+   "id": 3,
+   "source": "Google Agent Sandbox",
+   "relation": "uses",
+   "target": "gVisor",
+   "verdict": "supported",
+   "reason": "Google Agent Sandbox supports gVisor as default."
+  },
+  {
+   "id": 4,
+   "source": "Modal",
+   "relation": "part_of",
+   "target": "managed platforms",
+   "verdict": "supported",
+   "reason": "Modal is listed among Layer 3 managed platforms."
+  },
+  {
+   "id": 5,
+   "source": "microsandbox",
+   "relation": "uses",
+   "target": "libkrun",
+   "verdict": "supported",
+   "reason": "microsandbox is described as self-hosted on libkrun."
+  }
+ ]
+}

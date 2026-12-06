@@ -1,0 +1,117 @@
+{
+ "note": "notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4563ba637510d3d4",
+ "extracted_at": "2026-12-04T15:12:10-05:00",
+ "prompt_tokens": 1692,
+ "completion_tokens": 4764,
+ "reasoning_tokens": 3822,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 262.2,
+ "completion_tokens_all": 16764,
+ "entities": [
+  {
+   "name": "Harness-Bench",
+   "type": "Paper",
+   "quote": "Notes on: Harness-Bench: Evaluating Agent Harnesses across Models and Realistic Workflows"
+  },
+  {
+   "name": "OpenCode",
+   "type": "Tool",
+   "quote": "OpenCode exceeds Codex by 13.5 points in full-credit attainment with GLM-5.3."
+  },
+  {
+   "name": "OpenClaw",
+   "type": "Tool",
+   "quote": "OpenClaw leads full-credit attainment at 27.1 with the lowest API cost at $0.153 per task."
+  },
+  {
+   "name": "Nanobot",
+   "type": "Tool",
+   "quote": "Nanobot incurs 2.97 times OpenClaw's API cost and still achieves lower full-credit attainment (24.82% versus 31.02%)."
+  },
+  {
+   "name": "Hermes",
+   "type": "Tool",
+   "quote": "GPT Luna under Hermes downloads only the resume, sends an unnecessary reminder, and records a still-valid declaration as missing."
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "OpenCode exceeds Codex by 13.5 points in full-credit attainment with GLM-5.3."
+  },
+  {
+   "name": "Qwen-Goose",
+   "type": "Tool",
+   "quote": "Qwen-Goose eventually reads the controller and queries the database for certificate recovery but writes no plan and leaves six artifacts absent."
+  },
+  {
+   "name": "GLM-5.3",
+   "type": "Tool",
+   "quote": "OpenCode exceeds Codex by 13.5 points in full-credit attainment with GLM-5.3."
+  },
+  {
+   "name": "GPT-5.6 Sol",
+   "type": "Tool",
+   "quote": "With GPT-5.6 Sol, Nanobot incurs 2.97 times OpenClaw's API cost and still achieves lower full-credit attainment (24.82% versus 31.02%)."
+  },
+  {
+   "name": "GPT Luna",
+   "type": "Tool",
+   "quote": "GPT Luna under Hermes downloads only the resume, sends an unnecessary reminder, and records a still-valid declaration as missing."
+  },
+  {
+   "name": "Qwen",
+   "type": "Tool",
+   "quote": "General-task score gaps range from 5.0 to 9.5 points within nine models, and reach 39.2 for Qwen."
+  }
+ ],
+ "relations": [
+  {
+   "source": "OpenCode",
+   "relation": "improves_on",
+   "target": "Codex",
+   "quote": "OpenCode exceeds Codex by 13.5 points in full-credit attainment with GLM-5.3.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says OpenCode exceeds Codex by 13.5 points."
+  },
+  {
+   "source": "Nanobot",
+   "relation": "contrasts_with",
+   "target": "OpenClaw",
+   "quote": "Nanobot incurs 2.97 times OpenClaw's API cost and still achieves lower full-credit attainment (24.82% versus 31.02%).",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly compares Nanobot and OpenClaw on cost and attainment."
+  },
+  {
+   "source": "GPT Luna",
+   "relation": "uses",
+   "target": "Hermes",
+   "quote": "GPT Luna under Hermes downloads only the resume, sends an unnecessary reminder, and records a still-valid declaration as missing.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places GPT Luna under Hermes, indicating it runs with Hermes.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Qwen-Goose",
+   "relation": "contrasts_with",
+   "target": "OpenCode",
+   "quote": "Qwen-Goose eventually reads the controller and queries the database for certificate recovery but writes no plan and leaves six artifacts absent. OpenCode writes its plan by request 8 and executes the recovery.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Qwen-Goose's failures with OpenCode's successful recovery."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

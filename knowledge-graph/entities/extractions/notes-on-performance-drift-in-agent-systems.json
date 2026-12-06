@@ -1,0 +1,311 @@
+{
+ "note": "notes-on-performance-drift-in-agent-systems",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "37bb582c0117b80b",
+ "extracted_at": "2026-12-05T08:30:08-05:00",
+ "seconds": 606.6,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 13347,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Performance Drift in Agent Systems",
+   "type": "Concept",
+   "quote": "Notes on: Performance Drift in Agent Systems"
+  },
+  {
+   "name": "Agent performance drift",
+   "type": "Concept",
+   "quote": "agent performance drift as an unintended shift in end-to-end behavior relative to a historical baseline"
+  },
+  {
+   "name": "probabilistic model",
+   "type": "Concept",
+   "quote": "the core control unit of an agent is a probabilistic model"
+  },
+  {
+   "name": "version- and bind-prompts",
+   "type": "Method",
+   "quote": "version- and bind-prompts with model and tool-schema versions"
+  },
+  {
+   "name": "layered evaluation",
+   "type": "Method",
+   "quote": "layered evaluation with distinct cadences"
+  },
+  {
+   "name": "human-annotated frozen golden set",
+   "type": "Dataset",
+   "quote": "a human-annotated frozen golden set as an absolute anchor"
+  },
+  {
+   "name": "judge lifecycle management",
+   "type": "Method",
+   "quote": "judge lifecycle management (version freeze, re-baselining, multi-judge ensembles, human spot-checks)"
+  },
+  {
+   "name": "statistical-process-control alerting",
+   "type": "Method",
+   "quote": "statistical-process-control alerting instead of simple thresholds"
+  },
+  {
+   "name": "simple thresholds",
+   "type": "Concept",
+   "quote": "statistical-process-control alerting instead of simple thresholds"
+  },
+  {
+   "name": "multi-judge ensembles",
+   "type": "Method",
+   "quote": "judge lifecycle management (version freeze, re-baselining, multi-judge ensembles, human spot-checks)"
+  },
+  {
+   "name": "tool-schema versions",
+   "type": "Concept",
+   "quote": "version- and bind-prompts with model and tool-schema versions"
+  },
+  {
+   "name": "Evaluation drift",
+   "type": "Concept",
+   "quote": "Evaluation drift is a distinct failure mode to manage."
+  },
+  {
+   "name": "Architecture drift",
+   "type": "Concept",
+   "quote": "Architecture drift magnifies model wobble into systemic failure."
+  },
+  {
+   "name": "LLM-as-a-Judge",
+   "type": "Method",
+   "quote": "LLM-as-a-Judge carries documented length, position, self-preference, and authority bias, a 2025 rubric-attack vector, and judge model drift when the judge is upgraded"
+  },
+  {
+   "name": "Weights & Biases",
+   "type": "Tool",
+   "quote": "Tool vendors like Weights & Biases and Braintrust treat judge version management and periodic re-baselining as standard practice."
+  },
+  {
+   "name": "Braintrust",
+   "type": "Tool",
+   "quote": "Tool vendors like Weights & Biases and Braintrust treat judge version management and periodic re-baselining as standard practice."
+  },
+  {
+   "name": "τ-bench",
+   "type": "Dataset",
+   "quote": "τ-bench pass^k shows even strong models score below 25% on pass^8 in retail and airline domains"
+  },
+  {
+   "name": "SWE-bench-Verified",
+   "type": "Dataset",
+   "quote": "24% of SWE-bench-Verified top-50 positions were wrong due to untested edge cases"
+  },
+  {
+   "name": "pass^k",
+   "type": "Metric",
+   "quote": "τ-bench pass^k shows even strong models score below 25% on pass^8 in retail and airline domains"
+  },
+  {
+   "name": "golden set",
+   "type": "Concept",
+   "quote": "**A golden set is the only absolute reference when everything else drifts.**"
+  },
+  {
+   "name": "statistical process control",
+   "type": "Method",
+   "quote": "Drift detection needs statistical process control, not threshold alerts."
+  },
+  {
+   "name": "threshold alerts",
+   "type": "Method",
+   "quote": "Drift detection needs statistical process control, not threshold alerts."
+  },
+  {
+   "name": "control chart",
+   "type": "Method",
+   "quote": "A control chart with moving average and standard-deviation bands on output-format conformance, tool-call success rate, mean trajectory length, and judge score distribution catches gradual departure"
+  },
+  {
+   "name": "judge drift",
+   "type": "Concept",
+   "quote": "sample 5-10% per cycle for human spot-checks to detect systematic judge drift"
+  },
+  {
+   "name": "human spot-checks",
+   "type": "Method",
+   "quote": "sample 5-10% per cycle for human spot-checks to detect systematic judge drift"
+  },
+  {
+   "name": "output-format conformance",
+   "type": "Metric",
+   "quote": "A control chart with moving average and standard-deviation bands on output-format conformance, tool-call success rate, mean trajectory length, and judge score distribution catches gradual departure"
+  },
+  {
+   "name": "tool-call success rate",
+   "type": "Metric",
+   "quote": "A control chart with moving average and standard-deviation bands on output-format conformance, tool-call success rate, mean trajectory length, and judge score distribution catches gradual departure"
+  },
+  {
+   "name": "mean trajectory length",
+   "type": "Metric",
+   "quote": "A control chart with moving average and standard-deviation bands on output-format conformance, tool-call success rate, mean trajectory length, and judge score distribution catches gradual departure"
+  },
+  {
+   "name": "judge score distribution",
+   "type": "Metric",
+   "quote": "A control chart with moving average and standard-deviation bands on output-format conformance, tool-call success rate, mean trajectory length, and judge score distribution catches gradual departure"
+  },
+  {
+   "name": "pollution",
+   "type": "Concept",
+   "quote": "when everyone else climbs but the golden set does not move, pollution is suspected"
+  }
+ ],
+ "relations": [
+  {
+   "source": "statistical-process-control alerting",
+   "relation": "contrasts_with",
+   "target": "simple thresholds",
+   "quote": "statistical-process-control alerting instead of simple thresholds",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says SPC alerting instead of simple thresholds."
+  },
+  {
+   "source": "judge lifecycle management",
+   "relation": "uses",
+   "target": "multi-judge ensembles",
+   "quote": "judge lifecycle management (version freeze, re-baselining, multi-judge ensembles, human spot-checks)",
+   "verifier": "supported",
+   "verifier_reason": "Multi-judge ensembles listed as part of judge lifecycle management.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "version- and bind-prompts",
+   "relation": "uses",
+   "target": "tool-schema versions",
+   "quote": "version- and bind-prompts with model and tool-schema versions",
+   "verifier": "supported",
+   "verifier_reason": "Prompts are bound with model and tool-schema versions.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "τ-bench",
+   "relation": "measured_by",
+   "target": "pass^k",
+   "quote": "τ-bench pass^k shows even strong models score below 25% on pass^8 in retail and airline domains",
+   "verifier": "supported",
+   "verifier_reason": "τ-bench pass^k is used to show model scores on pass^8."
+  },
+  {
+   "source": "statistical process control",
+   "relation": "contrasts_with",
+   "target": "threshold alerts",
+   "quote": "Drift detection needs statistical process control, not threshold alerts.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts statistical process control with threshold alerts."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Prompt brittleness",
+    "type": "Concept",
+    "quote": "Prompts are brittle and drift with model upgrades."
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Behavioral snapshots",
+    "type": "Method",
+    "quote": "A 50-300-case snapshot set (30% happy-path, 30% boundary, 20% incidents, 20% adversarial perturbation) is run on every prompt or model change and diffed by distribution"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Layered evaluation cadences",
+    "type": "Method",
+    "quote": "evaluation should be split into four layers with distinct cadences: model capability at swap, component at change, system at release, business continuously."
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Agent performance drift",
+    "relation": "contrasts_with",
+    "target": "Evaluation drift",
+    "quote": "Agent performance drift is structural, not incidental. Evaluation drift is a distinct failure mode to manage."
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 34,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "control chart",
+   "relation": "part_of",
+   "target": "statistical process control",
+   "quote": "statistical process control, not threshold alerts. A control chart with moving average and standard-deviation bands",
+   "verifier": "co_mention",
+   "verifier_reason": "Control chart is mentioned separately, not as part of SPC."
+  },
+  {
+   "source": "control chart",
+   "relation": "uses",
+   "target": "output-format conformance",
+   "quote": "A control chart with moving average and standard-deviation bands on output-format conformance, tool-call success rate, mean trajectory length, and judge score distribution catches gradual departure",
+   "verifier": "supported",
+   "verifier_reason": "Control chart bands are placed on output-format conformance.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "control chart",
+   "relation": "uses",
+   "target": "tool-call success rate",
+   "quote": "A control chart with moving average and standard-deviation bands on output-format conformance, tool-call success rate, mean trajectory length, and judge score distribution catches gradual departure",
+   "verifier": "supported",
+   "verifier_reason": "Control chart bands are placed on tool-call success rate.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "control chart",
+   "relation": "uses",
+   "target": "mean trajectory length",
+   "quote": "A control chart with moving average and standard-deviation bands on output-format conformance, tool-call success rate, mean trajectory length, and judge score distribution catches gradual departure",
+   "verifier": "supported",
+   "verifier_reason": "Control chart bands are placed on mean trajectory length.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "control chart",
+   "relation": "uses",
+   "target": "judge score distribution",
+   "quote": "A control chart with moving average and standard-deviation bands on output-format conformance, tool-call success rate, mean trajectory length, and judge score distribution catches gradual departure",
+   "verifier": "supported",
+   "verifier_reason": "Control chart bands are placed on judge score distribution.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "golden set",
+   "relation": "contrasts_with",
+   "target": "pollution",
+   "quote": "when everyone else climbs but the golden set does not move, pollution is suspected",
+   "verifier": "co_mention",
+   "verifier_reason": "Golden set and pollution are mentioned, but not contrasted directly."
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "note": "notes-on-bench-benchmarking-ai-agents-for-the-real-world",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "00c9bf440ea3b9c2",
+ "extracted_at": "2026-12-04T21:19:08-05:00",
+ "prompt_tokens": 1649,
+ "completion_tokens": 3080,
+ "reasoning_tokens": 2453,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 224.2,
+ "completion_tokens_all": 15080,
+ "entities": [
+  {
+   "name": "𝜏-bench",
+   "type": "Dataset",
+   "quote": "Sierra's 𝜏-bench evaluates agents on dynamic, multi-exchange tasks with LLM-simulated users and programmatic APIs."
+  },
+  {
+   "name": "pass^k",
+   "type": "Metric",
+   "quote": "pass^k measures reliability as the probability of completing the same task k times."
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "the best, GPT-4o, averaged under 50%"
+  },
+  {
+   "name": "Sierra",
+   "type": "Organization",
+   "quote": "Sierra's 𝜏-bench evaluates agents on dynamic, multi-exchange tasks"
+  },
+  {
+   "name": "Agent SDK",
+   "type": "Tool",
+   "quote": "Sierra's Agent SDK enables declarative specification of agent behavior"
+  },
+  {
+   "name": "Agent Development Life Cycle",
+   "type": "Concept",
+   "quote": "Sierra pairs 𝜏-bench with an Agent Development Life Cycle and supervisory LM models"
+  },
+  {
+   "name": "supervisory LM models",
+   "type": "Tool",
+   "quote": "governed by supervisory LM models to ensure consistent, predictable performance"
+  },
+  {
+   "name": "𝜏-retail",
+   "type": "Dataset",
+   "quote": "GPT-4o drops to ~25% on pass^8 in 𝜏-retail"
+  }
+ ],
+ "relations": [
+  {
+   "source": "𝜏-bench",
+   "relation": "proposed_by",
+   "target": "Sierra",
+   "quote": "Sierra's 𝜏-bench evaluates agents on dynamic, multi-exchange tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes 𝜏-bench to Sierra (\"Sierra's 𝜏-bench\")."
+  },
+  {
+   "source": "pass^k",
+   "relation": "proposed_by",
+   "target": "Sierra",
+   "quote": "Sierra introduces a new metric, pass^k",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Sierra introduces pass^k."
+  },
+  {
+   "source": "GPT-4o",
+   "relation": "evaluated_on",
+   "target": "𝜏-retail",
+   "quote": "GPT-4o drops to ~25% on pass^8 in 𝜏-retail",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT-4o performance on pass^8 in 𝜏-retail."
+  },
+  {
+   "source": "Agent SDK",
+   "relation": "depends_on",
+   "target": "supervisory LM models",
+   "quote": "Sierra's Agent SDK enables declarative specification of agent behavior, governed by supervisory LM models",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Agent SDK behavior is governed by supervisory LM models."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

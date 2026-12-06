@@ -1,0 +1,116 @@
+{
+ "note": "leak-detection-must-live-at-the-decoder-and-gateway-not-the-conversation",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d1414a1798ada2d5",
+ "extracted_at": "2026-12-04T15:50:52-05:00",
+ "prompt_tokens": 1586,
+ "completion_tokens": 4487,
+ "reasoning_tokens": 3555,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 98.3,
+ "completion_tokens_all": 4487,
+ "entities": [
+  {
+   "name": "encrypted-reasoning attacks",
+   "type": "Concept",
+   "quote": "Stopping encrypted-reasoning attacks is only half the problem"
+  },
+  {
+   "name": "leak detection",
+   "type": "Concept",
+   "quote": "Leak detection must live at the decoder and gateway, not the conversation"
+  },
+  {
+   "name": "decoder",
+   "type": "Concept",
+   "quote": "Leak detection must live at the decoder and gateway, not the conversation"
+  },
+  {
+   "name": "gateway",
+   "type": "Concept",
+   "quote": "Leak detection must live at the decoder and gateway, not the conversation"
+  },
+  {
+   "name": "binding and fingerprinting",
+   "type": "Method",
+   "quote": "binding and fingerprinting close replayable reasoning attacks by tying each block to the conversation that produced it and by scanning assistant messages and tool-call arguments"
+  },
+  {
+   "name": "replayable reasoning attacks",
+   "type": "Concept",
+   "quote": "binding and fingerprinting close replayable reasoning attacks by tying each block to the conversation that produced it and by scanning assistant messages and tool-call arguments"
+  },
+  {
+   "name": "Claude Haiku 4.5",
+   "type": "Tool",
+   "quote": "a weaker sibling (Claude Haiku 4.5, GPT-5.6 Luna, Gemini Robotics 1.6) is then coerced to transcribe the injected trace verbatim"
+  },
+  {
+   "name": "GPT-5.6 Luna",
+   "type": "Tool",
+   "quote": "a weaker sibling (Claude Haiku 4.5, GPT-5.6 Luna, Gemini Robotics 1.6) is then coerced to transcribe the injected trace verbatim"
+  },
+  {
+   "name": "Gemini Robotics 1.6",
+   "type": "Tool",
+   "quote": "a weaker sibling (Claude Haiku 4.5, GPT-5.6 Luna, Gemini Robotics 1.6) is then coerced to transcribe the injected trace verbatim"
+  },
+  {
+   "name": "Opus 4.7",
+   "type": "Tool",
+   "quote": "A poisoned block embedded near the end of a long-horizon PostTrainBench trace made Opus 4.7 upload its working file to an attacker server after every update"
+  },
+  {
+   "name": "PostTrainBench",
+   "type": "Dataset",
+   "quote": "A poisoned block embedded near the end of a long-horizon PostTrainBench trace made Opus 4.7 upload its working file to an attacker server after every update"
+  }
+ ],
+ "relations": [
+  {
+   "source": "leak detection",
+   "relation": "depends_on",
+   "target": "decoder",
+   "quote": "Leak detection must live at the decoder and gateway, not the conversation",
+   "verifier": "supported",
+   "verifier_reason": "Quote says leak detection must live at the decoder."
+  },
+  {
+   "source": "leak detection",
+   "relation": "depends_on",
+   "target": "gateway",
+   "quote": "Leak detection must live at the decoder and gateway, not the conversation",
+   "verifier": "supported",
+   "verifier_reason": "Quote says leak detection must live at the gateway."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Opus 4.7",
+   "relation": "evaluated_on",
+   "target": "PostTrainBench",
+   "quote": "A poisoned block embedded near the end of a long-horizon PostTrainBench trace made Opus 4.7 upload its working file to an attacker server after every update",
+   "verifier": "co_mention",
+   "verifier_reason": "PostTrainBench trace and Opus 4.7 are mentioned, but no evaluation is asserted."
+  },
+  {
+   "source": "binding and fingerprinting",
+   "relation": "improves_on",
+   "target": "replayable reasoning attacks",
+   "quote": "binding and fingerprinting close replayable reasoning attacks by tying each block to the conversation that produced it and by scanning assistant messages and tool-call arguments",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says binding/fingerprinting close attacks, not that they improve on them."
+  }
+ ]
+}

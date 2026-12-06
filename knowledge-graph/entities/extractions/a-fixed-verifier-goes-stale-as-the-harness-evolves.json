@@ -1,0 +1,131 @@
+{
+ "note": "a-fixed-verifier-goes-stale-as-the-harness-evolves",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "ef7b3b6b71639c8d",
+ "extracted_at": "2026-12-04T10:28:02-05:00",
+ "seconds": 467.2,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 5641,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "UCoE",
+   "type": "Method",
+   "quote": "UCoE makes the failure concrete"
+  },
+  {
+   "name": "matched direct generation",
+   "type": "Method",
+   "quote": "UCoE already beats matched direct generation by 9.00 points"
+  },
+  {
+   "name": "Qwen3-8B",
+   "type": "Tool",
+   "quote": "with Qwen3-8B and 7.19 points"
+  },
+  {
+   "name": "Qwen3.8-27B",
+   "type": "Tool",
+   "quote": "with Qwen3.8-27B"
+  },
+  {
+   "name": "preference",
+   "type": "Metric",
+   "quote": "(59.00% and 57.19% preference)"
+  },
+  {
+   "name": "driving capacity",
+   "type": "Metric",
+   "quote": "the candidate wins on worst-family driving capacity"
+  },
+  {
+   "name": "co-evolution",
+   "type": "Concept",
+   "quote": "The fix is co-evolution, not selection alone"
+  },
+  {
+   "name": "contrast-based gate",
+   "type": "Method",
+   "quote": "adopt a new verifier only through a contrast-based gate with a fixed regression tolerance"
+  },
+  {
+   "name": "regression tolerance",
+   "type": "Metric",
+   "quote": "adopt a new verifier only through a contrast-based gate with a fixed regression tolerance"
+  },
+  {
+   "name": "harness-evolution",
+   "type": "Concept",
+   "quote": "a harness-evolution system must gate two surfaces before the loop starts"
+  },
+  {
+   "name": "stale verifier",
+   "type": "Concept",
+   "quote": "a stale verifier is worse than no verifier"
+  },
+  {
+   "name": "fixed verifier",
+   "type": "Concept",
+   "quote": "A fixed verifier silently goes stale"
+  }
+ ],
+ "relations": [
+  {
+   "source": "UCoE",
+   "relation": "improves_on",
+   "target": "matched direct generation",
+   "quote": "UCoE already beats matched direct generation by 9.00 points with Qwen3-8B and 7.19 points with Qwen3.8-27B",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says UCoE beats matched direct generation."
+  },
+  {
+   "source": "UCoE",
+   "relation": "measured_by",
+   "target": "preference",
+   "quote": "across six open-ended benchmarks UCoE already beats matched direct generation by 9.00 points with Qwen3-8B and 7.19 points with Qwen3.8-27B (59.00% and 57.19% preference)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports UCoE preference percentages as the score."
+  },
+  {
+   "source": "UCoE",
+   "relation": "uses",
+   "target": "Qwen3-8B",
+   "quote": "UCoE already beats matched direct generation by 9.00 points with Qwen3-8B",
+   "verifier": "supported",
+   "verifier_reason": "Quote says UCoE beats baseline with Qwen3-8B.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "UCoE",
+   "relation": "uses",
+   "target": "Qwen3.8-27B",
+   "quote": "UCoE already beats matched direct generation by 9.00 points with Qwen3-8B and 7.19 points with Qwen3.8-27B",
+   "verifier": "supported",
+   "verifier_reason": "Quote says UCoE beats baseline with Qwen3.8-27B.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "contrast-based gate",
+   "relation": "depends_on",
+   "target": "regression tolerance",
+   "quote": "adopt a new verifier only through a contrast-based gate with a fixed regression tolerance",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says gate is configured with tolerance, not dependency."
+  }
+ ]
+}

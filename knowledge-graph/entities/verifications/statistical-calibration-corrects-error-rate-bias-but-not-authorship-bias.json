@@ -1,0 +1,38 @@
+{
+ "note": "statistical-calibration-corrects-error-rate-bias-but-not-authorship-bias",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 932,
+ "completion_tokens": 395,
+ "reasoning_tokens": 270,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.9,
+ "completion_tokens_all": 395,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Statistical calibration",
+   "relation": "improves_on",
+   "target": "error-rate bias",
+   "verdict": "supported",
+   "reason": "Quote says calibration corrects error-rate bias."
+  },
+  {
+   "id": 1,
+   "source": "Statistical calibration",
+   "relation": "contrasts_with",
+   "target": "authorship bias",
+   "verdict": "co_mention",
+   "reason": "Authorship bias is mentioned as untouched, not contrasted with calibration."
+  },
+  {
+   "id": 2,
+   "source": "sensitivity and specificity",
+   "relation": "depends_on",
+   "target": "human-labeled calibration set",
+   "verdict": "supported",
+   "reason": "Sensitivity and specificity are estimated from the human-labeled set."
+  }
+ ]
+}

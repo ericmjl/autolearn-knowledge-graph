@@ -1,0 +1,38 @@
+{
+ "note": "independent-oversight-roles-not-shared-visibility-keep-agents-honest",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 950,
+ "completion_tokens": 515,
+ "reasoning_tokens": 392,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.5,
+ "completion_tokens_all": 515,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "independent oversight roles",
+   "relation": "contrasts_with",
+   "target": "shared visibility",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets independent oversight roles against shared visibility."
+  },
+  {
+   "id": 1,
+   "source": "shared scratchpad",
+   "relation": "contrasts_with",
+   "target": "independent scratchpads",
+   "verdict": "supported",
+   "reason": "Shared scratchpad is contrasted with independent scratchpads as the response."
+  },
+  {
+   "id": 2,
+   "source": "agent oversight",
+   "relation": "contrasts_with",
+   "target": "shared context",
+   "verdict": "supported",
+   "reason": "Dedicated oversight authority is set against sitting inside shared context."
+  }
+ ]
+}

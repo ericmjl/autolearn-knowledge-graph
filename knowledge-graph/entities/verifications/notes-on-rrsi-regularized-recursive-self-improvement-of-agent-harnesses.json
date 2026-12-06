@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-rrsi-regularized-recursive-self-improvement-of-agent-harnesses",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1565,
+ "completion_tokens": 2199,
+ "reasoning_tokens": 1717,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 46.8,
+ "completion_tokens_all": 2199,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RRSI",
+   "relation": "proposed_by",
+   "target": "Google Cloud AI Research",
+   "verdict": "supported",
+   "reason": "Quote says RRSI is from Google Cloud AI Research."
+  },
+  {
+   "id": 1,
+   "source": "RRSI",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "verdict": "supported",
+   "reason": "Quote says RRSI gains 6.0 points on Terminal-Bench 2.1."
+  },
+  {
+   "id": 2,
+   "source": "RRSI",
+   "relation": "evaluated_on",
+   "target": "EngDesign",
+   "verdict": "supported",
+   "reason": "Quote says RRSI gains 4.9 points on EngDesign."
+  },
+  {
+   "id": 3,
+   "source": "RRSI",
+   "relation": "evaluated_on",
+   "target": "Harvey LAB",
+   "verdict": "supported",
+   "reason": "Quote says RRSI gains 1.1 points on Harvey LAB."
+  },
+  {
+   "id": 4,
+   "source": "RRSI",
+   "relation": "improves_on",
+   "target": "Meta-Harness",
+   "verdict": "supported",
+   "reason": "Quote contrasts RRSI's held-out gains with Meta-Harness's 0.9 OOD."
+  },
+  {
+   "id": 5,
+   "source": "RRSI",
+   "relation": "contrasts_with",
+   "target": "AHE",
+   "verdict": "supported",
+   "reason": "Quote sets RRSI's held-out gains against AHE finishing below unevolved harness."
+  },
+  {
+   "id": 6,
+   "source": "RRSI",
+   "relation": "contrasts_with",
+   "target": "TTHE",
+   "verdict": "supported",
+   "reason": "Quote sets RRSI's held-out gains against TTHE finishing below unevolved harness."
+  },
+  {
+   "id": 7,
+   "source": "Gemini 3.1 Flash Lite",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "verdict": "co_mention",
+   "reason": "Quote says harness evaluated with Gemini 3.1 Flash Lite, not the model itself."
+  },
+  {
+   "id": 8,
+   "source": "Gemini 3.5 Flash",
+   "relation": "contrasts_with",
+   "target": "Gemini 3.1 Flash Lite",
+   "verdict": "supported",
+   "reason": "Quote contrasts Gemini 3.5 Flash search with smaller Gemini 3.1 Flash Lite evaluation."
+  },
+  {
+   "id": 9,
+   "source": "RRSI",
+   "relation": "depends_on",
+   "target": "evolve-set-only tuning",
+   "verdict": "supported",
+   "reason": "Quote says RRSI needs evolve-set-only tuning."
+  },
+  {
+   "id": 10,
+   "source": "RRSI",
+   "relation": "improves_on",
+   "target": "AHE",
+   "verdict": "co_mention",
+   "reason": "Quote only reports token counts for AHE and RRSI, not explicit superiority."
+  }
+ ]
+}

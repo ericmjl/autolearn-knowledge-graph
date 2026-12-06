@@ -1,0 +1,126 @@
+{
+ "note": "notes-on-llm-as-a-judge-is-not-an-oracle-why-self-improving-agents-need-deterministic-guardrails",
+ "verifier_version": "v2",
+ "candidates": 14,
+ "prompt_tokens": 1492,
+ "completion_tokens": 1761,
+ "reasoning_tokens": 1260,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.2,
+ "completion_tokens_all": 1761,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Self-Improving Agents",
+   "relation": "depends_on",
+   "target": "Deterministic Guardrails",
+   "verdict": "supported",
+   "reason": "Title asks why agents need guardrails, implying dependence."
+  },
+  {
+   "id": 1,
+   "source": "PROCTOR",
+   "relation": "uses",
+   "target": "Teacher-Student loop",
+   "verdict": "supported",
+   "reason": "PROCTOR is identified as a Teacher-Student loop."
+  },
+  {
+   "id": 2,
+   "source": "Deterministic Guardrails",
+   "relation": "part_of",
+   "target": "PROCTOR",
+   "verdict": "supported",
+   "reason": "PROCTOR includes five deterministic guardrails."
+  },
+  {
+   "id": 3,
+   "source": "stateless subagents",
+   "relation": "part_of",
+   "target": "PROCTOR",
+   "verdict": "supported",
+   "reason": "PROCTOR is a loop with stateless subagents."
+  },
+  {
+   "id": 4,
+   "source": "stateful orchestrator",
+   "relation": "part_of",
+   "target": "PROCTOR",
+   "verdict": "supported",
+   "reason": "PROCTOR includes a stateful orchestrator."
+  },
+  {
+   "id": 5,
+   "source": "hermetic sandboxes",
+   "relation": "part_of",
+   "target": "Deterministic Guardrails",
+   "verdict": "supported",
+   "reason": "Hermetic sandboxes are listed among guardrails."
+  },
+  {
+   "id": 6,
+   "source": "capability-disjoint roles",
+   "relation": "part_of",
+   "target": "Deterministic Guardrails",
+   "verdict": "supported",
+   "reason": "Capability-disjoint roles are listed among guardrails."
+  },
+  {
+   "id": 7,
+   "source": "frozen holdouts",
+   "relation": "part_of",
+   "target": "Deterministic Guardrails",
+   "verdict": "supported",
+   "reason": "Frozen holdouts are listed among guardrails."
+  },
+  {
+   "id": 8,
+   "source": "canary cases",
+   "relation": "part_of",
+   "target": "Deterministic Guardrails",
+   "verdict": "supported",
+   "reason": "Canary cases are listed among guardrails."
+  },
+  {
+   "id": 9,
+   "source": "LLM judge",
+   "relation": "depends_on",
+   "target": "deterministic verification layer",
+   "verdict": "co_mention",
+   "reason": "Judge is gated by layer, but not shown to depend on it."
+  },
+  {
+   "id": 10,
+   "source": "acceptance checks",
+   "relation": "part_of",
+   "target": "PROCTOR",
+   "verdict": "supported",
+   "reason": "Acceptance checks are listed as PROCTOR components."
+  },
+  {
+   "id": 11,
+   "source": "canary cases",
+   "relation": "part_of",
+   "target": "PROCTOR",
+   "verdict": "supported",
+   "reason": "Canary cases are listed as PROCTOR components."
+  },
+  {
+   "id": 12,
+   "source": "structural constraint",
+   "relation": "improves_on",
+   "target": "rubric",
+   "verdict": "supported",
+   "reason": "Rubric rewriting gave no gain; structural constraint did."
+  },
+  {
+   "id": 13,
+   "source": "pass rate",
+   "relation": "contrasts_with",
+   "target": "true capability",
+   "verdict": "supported",
+   "reason": "100% pass rate is contrasted with 68% true capability."
+  }
+ ]
+}

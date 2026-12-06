@@ -1,0 +1,104 @@
+{
+ "note": "notes-on-ai-router-v-m-srazil-et-na-polovinu-te-ale-bloud-naslepo-ai-founders",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d796a7c439f2d5d6",
+ "extracted_at": "2026-12-04T19:08:26-05:00",
+ "prompt_tokens": 1775,
+ "completion_tokens": 7186,
+ "reasoning_tokens": 6526,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 143.3,
+ "completion_tokens_all": 7186,
+ "entities": [
+  {
+   "name": "classifier",
+   "type": "Method",
+   "quote": "A classifier is trained against a specific roster of models"
+  },
+  {
+   "name": "confidence escalation",
+   "type": "Method",
+   "quote": "confidence escalation does not care which model produced the candidate answer"
+  },
+  {
+   "name": "roster of models",
+   "type": "Concept",
+   "quote": "a specific roster of models"
+  },
+  {
+   "name": "routing accuracy",
+   "type": "Metric",
+   "quote": "never routing accuracy"
+  },
+  {
+   "name": "satisfaction chart",
+   "type": "Metric",
+   "quote": "the drift was discovered on a satisfaction chart"
+  },
+  {
+   "name": "vLLM Semantic Router v0.3",
+   "type": "Tool",
+   "quote": "The pattern is now official policy in vLLM Semantic Router v0.3 (Themis, June 5, 2026)"
+  },
+  {
+   "name": "Confidence loop",
+   "type": "Concept",
+   "quote": "names the pattern a Confidence loop"
+  },
+  {
+   "name": "traffic drift",
+   "type": "Concept",
+   "quote": "the same way it goes stale under traffic drift"
+  },
+  {
+   "name": "customer satisfaction",
+   "type": "Metric",
+   "quote": "customer satisfaction slid"
+  },
+  {
+   "name": "AI Founders",
+   "type": "Organization",
+   "quote": "AI router vám srazil účet na polovinu. Teď ale bloudí naslepo. - AI Founders"
+  }
+ ],
+ "relations": [
+  {
+   "source": "confidence escalation",
+   "relation": "contrasts_with",
+   "target": "classifier",
+   "quote": "A classifier is trained against a specific roster of models and its calibration goes stale silently when either the cheap or frontier tier is swapped, the same way it goes stale under traffic drift; confidence escalation does not care which model produced the candidate answer because every model in the roster generates its own confidence signal per request.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets classifier staleness against model-agnostic confidence escalation."
+  },
+  {
+   "source": "classifier",
+   "relation": "uses",
+   "target": "roster of models",
+   "quote": "A classifier is trained against a specific roster of models",
+   "verifier": "supported",
+   "verifier_reason": "Quote says classifier is trained against a specific roster of models.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "routing accuracy",
+   "relation": "contrasts_with",
+   "target": "satisfaction chart",
+   "quote": "The team that hit the savings dashboard had instrumented cost but never routing accuracy, so the drift was discovered on a satisfaction chart, not on a routing metric.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts routing metric/accuracy with satisfaction chart discovery."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

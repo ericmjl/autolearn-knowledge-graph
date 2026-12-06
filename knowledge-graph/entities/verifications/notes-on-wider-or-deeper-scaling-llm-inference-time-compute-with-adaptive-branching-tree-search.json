@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-wider-or-deeper-scaling-llm-inference-time-compute-with-adaptive-branching-tree-search",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1219,
+ "completion_tokens": 885,
+ "reasoning_tokens": 553,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.8,
+ "completion_tokens_all": 885,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AB-MCTS",
+   "relation": "proposed_by",
+   "target": "Kou Misaki",
+   "verdict": "supported",
+   "reason": "Quote says AB-MCTS was presented by Kou Misaki et al."
+  },
+  {
+   "id": 1,
+   "source": "AB-MCTS",
+   "relation": "improves_on",
+   "target": "repeated sampling",
+   "verdict": "supported",
+   "reason": "Quote explicitly says AB-MCTS beats repeated sampling."
+  },
+  {
+   "id": 2,
+   "source": "AB-MCTS",
+   "relation": "improves_on",
+   "target": "standard MCTS",
+   "verdict": "supported",
+   "reason": "Quote explicitly says AB-MCTS beats standard MCTS."
+  },
+  {
+   "id": 3,
+   "source": "AB-MCTS-A",
+   "relation": "contrasts_with",
+   "target": "AB-MCTS-M",
+   "verdict": "supported",
+   "reason": "Quote contrasts AB-MCTS-A and AB-MCTS-M strengths."
+  },
+  {
+   "id": 4,
+   "source": "AB-MCTS-A",
+   "relation": "evaluated_on",
+   "target": "MLE-Bench",
+   "verdict": "supported",
+   "reason": "Quote places AB-MCTS-A on three MLE-Bench competitions."
+  },
+  {
+   "id": 5,
+   "source": "AB-MCTS-M",
+   "relation": "evaluated_on",
+   "target": "MLE-Bench",
+   "verdict": "supported",
+   "reason": "Quote places AB-MCTS-M on three MLE-Bench competitions."
+  },
+  {
+   "id": 6,
+   "source": "AB-MCTS",
+   "relation": "evaluated_on",
+   "target": "Code Contest",
+   "verdict": "supported",
+   "reason": "Quote says all AB-MCTS variants on Code Contest."
+  },
+  {
+   "id": 7,
+   "source": "AB-MCTS-A",
+   "relation": "improves_on",
+   "target": "repeated sampling",
+   "verdict": "supported",
+   "reason": "Quote says AB-MCTS-A beats repeated sampling."
+  }
+ ]
+}

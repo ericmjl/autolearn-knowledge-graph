@@ -1,0 +1,70 @@
+{
+ "note": "static-eval-thresholds-decay-self-calibrating-eval-recommends-adjustments-for-human",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1123,
+ "completion_tokens": 1026,
+ "reasoning_tokens": 751,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.2,
+ "completion_tokens_all": 1026,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Static eval thresholds",
+   "relation": "contrasts_with",
+   "target": "Self-calibrating eval",
+   "verdict": "supported",
+   "reason": "Quote sets static thresholds against self-calibrating eval."
+  },
+  {
+   "id": 1,
+   "source": "Self-calibrating eval",
+   "relation": "depends_on",
+   "target": "Human approval",
+   "verdict": "co_mention",
+   "reason": "Quote mentions human approval but does not say eval depends on it."
+  },
+  {
+   "id": 2,
+   "source": "GPT-4",
+   "relation": "measured_by",
+   "target": "directly executable code generations",
+   "verdict": "supported",
+   "reason": "Quote says GPT-4's rate of directly executable code generations was measured."
+  },
+  {
+   "id": 3,
+   "source": "Stratified cross-validation",
+   "relation": "part_of",
+   "target": "starting bar",
+   "verdict": "supported",
+   "reason": "Stratified cross-validation is listed as part of the starting bar."
+  },
+  {
+   "id": 4,
+   "source": "Platt scaling",
+   "relation": "part_of",
+   "target": "starting bar",
+   "verdict": "supported",
+   "reason": "Platt scaling is listed among starting bar components."
+  },
+  {
+   "id": 5,
+   "source": "Threshold drift",
+   "relation": "contrasts_with",
+   "target": "Quality drift",
+   "verdict": "supported",
+   "reason": "Quote explicitly tells threshold drift apart from quality drift."
+  },
+  {
+   "id": 6,
+   "source": "launch-day baselines",
+   "relation": "contrasts_with",
+   "target": "re-baseline",
+   "verdict": "supported",
+   "reason": "Quote contrasts one-time launch-day baselines with ongoing re-baseline."
+  }
+ ]
+}

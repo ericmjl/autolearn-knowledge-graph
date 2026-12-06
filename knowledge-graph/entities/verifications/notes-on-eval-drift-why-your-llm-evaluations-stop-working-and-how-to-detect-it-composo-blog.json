@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1240,
+ "completion_tokens": 2388,
+ "reasoning_tokens": 1994,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 56.4,
+ "completion_tokens_all": 2388,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Eval Drift: Why Your LLM Evaluations Stop Working (And How to Detect It)",
+   "relation": "proposed_by",
+   "target": "Composo Blog",
+   "verdict": "co_mention",
+   "reason": "Title and blog name appear together; no explicit authorship claim."
+  },
+  {
+   "id": 1,
+   "source": "production LLM evaluations",
+   "relation": "measured_by",
+   "target": "evaluator accuracy",
+   "verdict": "supported",
+   "reason": "Quote says the fix is to track evaluator accuracy for production LLM evaluations."
+  },
+  {
+   "id": 2,
+   "source": "evaluator accuracy",
+   "relation": "evaluated_on",
+   "target": "held-out golden set",
+   "verdict": "supported",
+   "reason": "Evaluator accuracy is tracked against a held-out golden set."
+  },
+  {
+   "id": 3,
+   "source": "calibration",
+   "relation": "depends_on",
+   "target": "human corrections",
+   "verdict": "wrong_type",
+   "reason": "Quote says calibration absorbs human corrections, i.e. uses them, not depends_on."
+  },
+  {
+   "id": 4,
+   "source": "LLM evaluations",
+   "relation": "contrasts_with",
+   "target": "traditional ML evaluations",
+   "verdict": "supported",
+   "reason": "LLM evaluations are set against traditional ML evaluations by drift comparison."
+  },
+  {
+   "id": 5,
+   "source": "golden evaluation set",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "co_mention",
+   "reason": "Accuracy is tracked on the golden set; the set is not itself measured by accuracy."
+  },
+  {
+   "id": 6,
+   "source": "failure taxonomy",
+   "relation": "uses",
+   "target": "production traces",
+   "verdict": "supported",
+   "reason": "Production traces are pulled to re-surface the failure taxonomy."
+  },
+  {
+   "id": 7,
+   "source": "pass rate",
+   "relation": "part_of",
+   "target": "detection signals",
+   "verdict": "supported",
+   "reason": "Pass rate is listed as one of five detection signals."
+  },
+  {
+   "id": 8,
+   "source": "evaluator variance",
+   "relation": "part_of",
+   "target": "detection signals",
+   "verdict": "supported",
+   "reason": "Evaluator variance is listed among the five detection signals."
+  },
+  {
+   "id": 9,
+   "source": "human reviewer corrections",
+   "relation": "part_of",
+   "target": "calibration set",
+   "verdict": "supported",
+   "reason": "Human reviewer corrections go back into the calibration set."
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "note": "response-level-metrics-cannot-tell-which-probes-warn-early",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ab719bd8b15bad03",
+ "extracted_at": "2026-12-05T21:09:18-05:00",
+ "prompt_tokens": 1600,
+ "completion_tokens": 7782,
+ "reasoning_tokens": 6707,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 138.6,
+ "completion_tokens_all": 7782,
+ "entities": [
+  {
+   "name": "Response-level metrics",
+   "type": "Concept",
+   "quote": "Response-level metrics cannot tell which probes warn early, so score the first alarm against the onset of the failure, not against the finished response."
+  },
+  {
+   "name": "PREWARN protocol",
+   "type": "Method",
+   "quote": "The fix is the PREWARN protocol: fix each monitor's threshold on validation data at the error rate the deployment will use, then score its alarms relative to an annotated onset"
+  },
+  {
+   "name": "annotated onset",
+   "type": "Concept",
+   "quote": "then score its alarms relative to an annotated onset, separately for response classification, failure detection, and early warning"
+  },
+  {
+   "name": "frozen probes",
+   "type": "Method",
+   "quote": "On sources held out entirely from training, frozen probes of Llama and Mistral drop to early-warning rates of 0.20 and 0.12"
+  },
+  {
+   "name": "early-warning rates",
+   "type": "Metric",
+   "quote": "On sources held out entirely from training, frozen probes of Llama and Mistral drop to early-warning rates of 0.20 and 0.12"
+  },
+  {
+   "name": "Low-rank adapters",
+   "type": "Method",
+   "quote": "Low-rank adapters trained below the probe more than double warning coverage, mostly with flags long before the onset"
+  },
+  {
+   "name": "warning coverage",
+   "type": "Metric",
+   "quote": "Low-rank adapters trained below the probe more than double warning coverage, mostly with flags long before the onset"
+  },
+  {
+   "name": "Apertus",
+   "type": "Tool",
+   "quote": "Frozen linear probes on Apertus and Llama fire before the onset on most degenerate loops"
+  },
+  {
+   "name": "Mistral",
+   "type": "Tool",
+   "quote": "while on Mistral they mostly fire after the onset and work better as detectors"
+  }
+ ],
+ "relations": [
+  {
+   "source": "PREWARN protocol",
+   "relation": "uses",
+   "target": "annotated onset",
+   "quote": "The fix is the PREWARN protocol: fix each monitor's threshold on validation data at the error rate the deployment will use, then score its alarms relative to an annotated onset",
+   "verifier": "supported",
+   "verifier_reason": "Quote says PREWARN scores alarms relative to an annotated onset.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "frozen probes",
+   "relation": "measured_by",
+   "target": "early-warning rates",
+   "quote": "On sources held out entirely from training, frozen probes of Llama and Mistral drop to early-warning rates of 0.20 and 0.12",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports frozen probes' early-warning rates."
+  },
+  {
+   "source": "Low-rank adapters",
+   "relation": "measured_by",
+   "target": "warning coverage",
+   "quote": "Low-rank adapters trained below the probe more than double warning coverage, mostly with flags long before the onset",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports low-rank adapters' warning coverage."
+  },
+  {
+   "source": "Apertus",
+   "relation": "contrasts_with",
+   "target": "Mistral",
+   "quote": "Frozen linear probes on Apertus and Llama fire before the onset on most degenerate loops, with median first alarms 137 to 232 tokens ahead, while on Mistral they mostly fire after the onset and work better as detectors",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Apertus/Llama behavior with Mistral."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "PREWARN protocol",
+    "relation": "improves_on",
+    "target": "Response-level metrics",
+    "quote": "Response-level metrics cannot tell which probes warn early, so score the first alarm against the onset of the failure, not against the finished response. The fix is the PREWARN protocol"
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

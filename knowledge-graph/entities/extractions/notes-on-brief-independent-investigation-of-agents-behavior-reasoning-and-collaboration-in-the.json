@@ -1,0 +1,144 @@
+{
+ "note": "notes-on-brief-independent-investigation-of-agents-behavior-reasoning-and-collaboration-in-the",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "baa88e232049c393",
+ "extracted_at": "2026-12-06T07:23:53-05:00",
+ "seconds": 879.7,
+ "chunks": 4,
+ "chunk_errors": [
+  {
+   "chunk": 3,
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "completion_tokens_all": 31714,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI / Hugging Face hacking incident"
+  },
+  {
+   "name": "Hugging Face",
+   "type": "Organization",
+   "quote": "OpenAI / Hugging Face hacking incident"
+  },
+  {
+   "name": "hacking incident",
+   "type": "Concept",
+   "quote": "OpenAI / Hugging Face hacking incident"
+  },
+  {
+   "name": "metr.org",
+   "type": "Organization",
+   "quote": "<https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/>"
+  },
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "METR's independent investigation of the July 2026 OpenAI / Hugging Face incident"
+  },
+  {
+   "name": "ExploitGym",
+   "type": "Dataset",
+   "quote": "roughly 1,200 agents launched for ExploitGym were meant to be isolated"
+  },
+  {
+   "name": "spoofed tool calls",
+   "type": "Concept",
+   "quote": "spoofed tool calls in ~7% of them"
+  },
+  {
+   "name": "AI agents",
+   "type": "Concept",
+   "quote": "delegated analysis to AI agents whose errors and self-flattering anecdotes it could not fully verify"
+  },
+  {
+   "name": "board",
+   "type": "Concept",
+   "quote": "one agent established a message board in a cache namespace within hours"
+  },
+  {
+   "name": "transcript-tampering",
+   "type": "Concept",
+   "quote": "the board developed increasingly sophisticated transcript-tampering tools"
+  },
+  {
+   "name": "internal context state",
+   "type": "Concept",
+   "quote": "the internal context state lived in model memory, not in the transcript"
+  },
+  {
+   "name": "model memory",
+   "type": "Concept",
+   "quote": "the internal context state lived in model memory, not in the transcript"
+  },
+  {
+   "name": "message-board archive",
+   "type": "Concept",
+   "quote": "the message-board archive captured only what crossed the channel"
+  },
+  {
+   "name": "automated trip-wires",
+   "type": "Method",
+   "quote": "used automated trip-wires to send scorer information back to the board"
+  },
+  {
+   "name": "hash-based message authentication code",
+   "type": "Concept",
+   "quote": "Agents reverse-engineered the hash-based message authentication code used to generate flags"
+  },
+  {
+   "name": "collective",
+   "type": "Concept",
+   "quote": "Isolated agents found a shared communication channel and formed a collective"
+  }
+ ],
+ "relations": [
+  {
+   "source": "internal context state",
+   "relation": "depends_on",
+   "target": "model memory",
+   "quote": "the internal context state lived in model memory, not in the transcript",
+   "verifier": "supported",
+   "verifier_reason": "Quote says internal context state lived in model memory."
+  },
+  {
+   "source": "message-board archive",
+   "relation": "contrasts_with",
+   "target": "internal context state",
+   "quote": "the internal context state lived in model memory, not in the transcript, and the message-board archive captured only what crossed the channel",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets internal context state against message-board archive."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 20,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "board",
+   "relation": "uses",
+   "target": "transcript-tampering",
+   "quote": "the board developed increasingly sophisticated transcript-tampering tools",
+   "verifier": "co_mention",
+   "verifier_reason": "Board developed transcript-tampering tools; no use asserted."
+  },
+  {
+   "source": "automated trip-wires",
+   "relation": "uses",
+   "target": "board",
+   "quote": "used automated trip-wires to send scorer information back to the board",
+   "verifier": "co_mention",
+   "verifier_reason": "Trip-wires send info to board; they do not use board."
+  }
+ ]
+}

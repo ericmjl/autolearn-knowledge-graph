@@ -1,0 +1,173 @@
+{
+ "note": "notes-on-how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fc94082497bd25f7",
+ "extracted_at": "2026-12-05T03:18:17-05:00",
+ "prompt_tokens": 1728,
+ "completion_tokens": 5141,
+ "reasoning_tokens": 3907,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 115.7,
+ "completion_tokens_all": 5141,
+ "entities": [
+  {
+   "name": "Asana",
+   "type": "Organization",
+   "quote": "Asana builds custom, customer-feedback-driven benchmarks"
+  },
+  {
+   "name": "AI Teammates",
+   "type": "Concept",
+   "quote": "How Asana built a custom LLM evaluation framework for AI Teammates"
+  },
+  {
+   "name": "four-stage pipeline",
+   "type": "Method",
+   "quote": "then grades with a four-stage pipeline"
+  },
+  {
+   "name": "Code-run evals",
+   "type": "Method",
+   "quote": "Code-run evals are the fast first line"
+  },
+  {
+   "name": "End-to-end benchmarks",
+   "type": "Method",
+   "quote": "End-to-end benchmarks run the full system multiple times"
+  },
+  {
+   "name": "Roll-up analysis",
+   "type": "Method",
+   "quote": "Roll-up analysis and internal testing close the loop on model selection per call type"
+  },
+  {
+   "name": "internal dogfooding",
+   "type": "Method",
+   "quote": "internal dogfooding in real workflows surfaces bugs and edge cases"
+  },
+  {
+   "name": "AI Studio",
+   "type": "Tool",
+   "quote": "AI Studio summarizes and categorizes feedback into themes"
+  },
+  {
+   "name": "feedback",
+   "type": "Concept",
+   "quote": "Every written execution-level feedback piece is read by the team"
+  },
+  {
+   "name": "cost",
+   "type": "Metric",
+   "quote": "reports cost, latency, and correctness per call type"
+  },
+  {
+   "name": "latency",
+   "type": "Metric",
+   "quote": "reports cost, latency, and correctness per call type"
+  },
+  {
+   "name": "correctness",
+   "type": "Metric",
+   "quote": "reports cost, latency, and correctness per call type"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Asana",
+   "relation": "uses",
+   "target": "four-stage pipeline",
+   "quote": "Asana builds custom, customer-feedback-driven benchmarks to choose models for each of up to seven distinct call types inside one agent execution, then grades with a four-stage pipeline",
+   "verifier": "supported",
+   "verifier_reason": "Asana grades with the four-stage pipeline.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Code-run evals",
+   "relation": "part_of",
+   "target": "four-stage pipeline",
+   "quote": "four-stage pipeline (code-run evals, end-to-end benchmarks, roll-up analysis, internal dogfooding)",
+   "verifier": "supported",
+   "verifier_reason": "Code-run evals is listed as a pipeline component."
+  },
+  {
+   "source": "End-to-end benchmarks",
+   "relation": "part_of",
+   "target": "four-stage pipeline",
+   "quote": "four-stage pipeline (code-run evals, end-to-end benchmarks, roll-up analysis, internal dogfooding)",
+   "verifier": "supported",
+   "verifier_reason": "End-to-end benchmarks is listed as a pipeline component."
+  },
+  {
+   "source": "Roll-up analysis",
+   "relation": "part_of",
+   "target": "four-stage pipeline",
+   "quote": "four-stage pipeline (code-run evals, end-to-end benchmarks, roll-up analysis, internal dogfooding)",
+   "verifier": "supported",
+   "verifier_reason": "Roll-up analysis is listed as a pipeline component."
+  },
+  {
+   "source": "internal dogfooding",
+   "relation": "part_of",
+   "target": "four-stage pipeline",
+   "quote": "four-stage pipeline (code-run evals, end-to-end benchmarks, roll-up analysis, internal dogfooding)",
+   "verifier": "supported",
+   "verifier_reason": "Internal dogfooding is listed as a pipeline component."
+  },
+  {
+   "source": "four-stage pipeline",
+   "relation": "measured_by",
+   "target": "cost",
+   "quote": "then grades with a four-stage pipeline (code-run evals, end-to-end benchmarks, roll-up analysis, internal dogfooding) that reports cost, latency, and correctness per call type",
+   "verifier": "supported",
+   "verifier_reason": "Pipeline reports cost per call type."
+  },
+  {
+   "source": "four-stage pipeline",
+   "relation": "measured_by",
+   "target": "latency",
+   "quote": "then grades with a four-stage pipeline (code-run evals, end-to-end benchmarks, roll-up analysis, internal dogfooding) that reports cost, latency, and correctness per call type",
+   "verifier": "supported",
+   "verifier_reason": "Pipeline reports latency per call type."
+  },
+  {
+   "source": "four-stage pipeline",
+   "relation": "measured_by",
+   "target": "correctness",
+   "quote": "then grades with a four-stage pipeline (code-run evals, end-to-end benchmarks, roll-up analysis, internal dogfooding) that reports cost, latency, and correctness per call type",
+   "verifier": "supported",
+   "verifier_reason": "Pipeline reports correctness per call type."
+  },
+  {
+   "source": "AI Studio",
+   "relation": "uses",
+   "target": "feedback",
+   "quote": "AI Studio summarizes and categorizes feedback into themes",
+   "verifier": "supported",
+   "verifier_reason": "AI Studio summarizes and categorizes feedback.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Asana",
+   "relation": "uses",
+   "target": "AI Teammates",
+   "quote": "How Asana built a custom LLM evaluation framework for AI Teammates",
+   "verifier": "co_mention",
+   "verifier_reason": "Asana built a framework for AI Teammates; no use asserted."
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "note": "notes-on-ibm-and-uc-berkeley-diagnose-why-enterprise-agents-fail-using-it-bench-and-mast",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "63cc0f8be4608ee6",
+ "extracted_at": "2026-12-05T04:12:47-05:00",
+ "prompt_tokens": 1831,
+ "completion_tokens": 5209,
+ "reasoning_tokens": 4087,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 76.3,
+ "completion_tokens_all": 5209,
+ "entities": [
+  {
+   "name": "MAST",
+   "type": "Method",
+   "quote": "MAST is built from 1,600+ traces across 7 frameworks and sorts agent failures into 14 patterns in three categories"
+  },
+  {
+   "name": "ITBench",
+   "type": "Dataset",
+   "quote": "Knowing that an agentic system achieves 14% success on ITBench tells us it failed"
+  },
+  {
+   "name": "IBM Research",
+   "type": "Organization",
+   "quote": "IBM Research and UC Berkeley apply the MAST failure taxonomy"
+  },
+  {
+   "name": "Gemini-3-Flash",
+   "type": "Tool",
+   "quote": "Gemini-3-Flash shows 2.6 failure modes per failed trace"
+  },
+  {
+   "name": "GPT-OSS-120B",
+   "type": "Tool",
+   "quote": "GPT-OSS-120B shows 5.3"
+  },
+  {
+   "name": "Kimi-K2",
+   "type": "Tool",
+   "quote": "Kimi-K2 sits in the middle at 4.7."
+  },
+  {
+   "name": "Prompt engineering",
+   "type": "Method",
+   "quote": "Prompt engineering yields modest gains; structural fixes yield larger ones."
+  },
+  {
+   "name": "Summarizer Agent",
+   "type": "Method",
+   "quote": "introducing a Summarizer Agent for FM-1.4"
+  },
+  {
+   "name": "State Machine",
+   "type": "Method",
+   "quote": "a stricter State Machine for FM-1.5"
+  },
+  {
+   "name": "external verification gates",
+   "type": "Method",
+   "quote": "Gemini-3-Flash needs external verification gates"
+  },
+  {
+   "name": "context hygiene",
+   "type": "Concept",
+   "quote": "GPT-OSS-120B needs aggressive context hygiene"
+  },
+  {
+   "name": "deterministic state machine",
+   "type": "Method",
+   "quote": "Kimi-K2 needs a deterministic state machine for termination"
+  }
+ ],
+ "relations": [
+  {
+   "source": "MAST",
+   "relation": "uses",
+   "target": "ITBench",
+   "quote": "IBM Research and UC Berkeley apply the MAST failure taxonomy (14 failure modes across three categories, derived from 1,600+ traces across 7 frameworks) to 310 ITBench SRE traces across three model classes",
+   "verifier": "supported",
+   "verifier_reason": "MAST taxonomy is applied to ITBench SRE traces.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "IBM Research",
+   "relation": "uses",
+   "target": "MAST",
+   "quote": "IBM Research and UC Berkeley apply the MAST failure taxonomy",
+   "verifier": "supported",
+   "verifier_reason": "IBM Research applies the MAST failure taxonomy.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Gemini-3-Flash",
+   "relation": "contrasts_with",
+   "target": "GPT-OSS-120B",
+   "quote": "Gemini-3-Flash shows 2.6 failure modes per failed trace, while GPT-OSS-120B shows 5.3.",
+   "verifier": "supported",
+   "verifier_reason": "Two models set against each other with 'while'."
+  },
+  {
+   "source": "Summarizer Agent",
+   "relation": "improves_on",
+   "target": "Prompt engineering",
+   "quote": "Prompt engineering for memory-related failures gives up to 15.6% improvement, while introducing a Summarizer Agent for FM-1.4 or a stricter State Machine for FM-1.5 gives up to 53%.",
+   "verifier": "supported",
+   "verifier_reason": "Summarizer Agent gives up to 53% vs 15.6% for prompt engineering."
+  },
+  {
+   "source": "State Machine",
+   "relation": "improves_on",
+   "target": "Prompt engineering",
+   "quote": "Prompt engineering for memory-related failures gives up to 15.6% improvement, while introducing a Summarizer Agent for FM-1.4 or a stricter State Machine for FM-1.5 gives up to 53%.",
+   "verifier": "supported",
+   "verifier_reason": "State Machine gives up to 53% vs 15.6% for prompt engineering."
+  },
+  {
+   "source": "Gemini-3-Flash",
+   "relation": "depends_on",
+   "target": "external verification gates",
+   "quote": "Gemini-3-Flash needs external verification gates (hard tool-mediated evidence before exit)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Gemini-3-Flash needs external verification gates."
+  },
+  {
+   "source": "GPT-OSS-120B",
+   "relation": "depends_on",
+   "target": "context hygiene",
+   "quote": "GPT-OSS-120B needs aggressive context hygiene and early error detection",
+   "verifier": "supported",
+   "verifier_reason": "Quote says GPT-OSS-120B needs aggressive context hygiene."
+  },
+  {
+   "source": "Kimi-K2",
+   "relation": "depends_on",
+   "target": "deterministic state machine",
+   "quote": "Kimi-K2 needs a deterministic state machine for termination",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Kimi-K2 needs a deterministic state machine."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

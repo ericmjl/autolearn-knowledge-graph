@@ -1,0 +1,118 @@
+{
+ "note": "notes-on-ragshield-provenance-verified-defense-in-depth-against-knowledge-base-poisoning-in",
+ "verifier_version": "v2",
+ "candidates": 13,
+ "prompt_tokens": 1665,
+ "completion_tokens": 1247,
+ "reasoning_tokens": 694,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.4,
+ "completion_tokens_all": 1247,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RAGShield",
+   "relation": "uses",
+   "target": "supply chain provenance verification",
+   "verdict": "supported",
+   "reason": "Quote says RAGShield applies supply chain provenance verification to the pipeline."
+  },
+  {
+   "id": 1,
+   "source": "five-layer defense-in-depth framework",
+   "relation": "uses",
+   "target": "C2PA-inspired cryptographic document attestation",
+   "verdict": "supported",
+   "reason": "Quote says the framework does C2PA-inspired cryptographic document attestation."
+  },
+  {
+   "id": 2,
+   "source": "five-layer defense-in-depth framework",
+   "relation": "uses",
+   "target": "NIST SP 800-53",
+   "verdict": "supported",
+   "reason": "Quote lists NIST SP 800-53 compliance mapping as a framework component."
+  },
+  {
+   "id": 3,
+   "source": "RAGShield",
+   "relation": "evaluated_on",
+   "target": "Natural Questions",
+   "verdict": "supported",
+   "reason": "Quote places RAGShield on a Natural Questions corpus and reports results."
+  },
+  {
+   "id": 4,
+   "source": "RAGShield",
+   "relation": "measured_by",
+   "target": "ASR",
+   "verdict": "supported",
+   "reason": "Quote reports RAGShield's 0.0% ASR, a metric it is measured by."
+  },
+  {
+   "id": 5,
+   "source": "RAGShield",
+   "relation": "measured_by",
+   "target": "false positive rate",
+   "verdict": "supported",
+   "reason": "Quote reports RAGShield's 0.0% false positive rate."
+  },
+  {
+   "id": 6,
+   "source": "RAGShield",
+   "relation": "contrasts_with",
+   "target": "RAGDefender",
+   "verdict": "supported",
+   "reason": "Quote sets RAGShield's ASR against RAGDefender's 7.5-12.5%."
+  },
+  {
+   "id": 7,
+   "source": "RAGShield",
+   "relation": "contrasts_with",
+   "target": "RobustRAG",
+   "verdict": "supported",
+   "reason": "Quote sets RAGShield's ASR against RobustRAG's 0-0.5%."
+  },
+  {
+   "id": 8,
+   "source": "In-place replacement attacks",
+   "relation": "contrasts_with",
+   "target": "RAGShield",
+   "verdict": "co_mention",
+   "reason": "Quote notes attacks as RAGShield's blind spot, not a contrast."
+  },
+  {
+   "id": 9,
+   "source": "RAGShield",
+   "relation": "uses",
+   "target": "Level 0 TLS-URL verification",
+   "verdict": "supported",
+   "reason": "Quote says RAGShield supports Level 0 TLS-URL verification."
+  },
+  {
+   "id": 10,
+   "source": "RAGShield",
+   "relation": "uses",
+   "target": "Level 1 hash pinning at ingestion",
+   "verdict": "supported",
+   "reason": "Quote says RAGShield supports Level 1 hash pinning at ingestion."
+  },
+  {
+   "id": 11,
+   "source": "RAGShield",
+   "relation": "uses",
+   "target": "Level 2 cross-reference against multiple official sources",
+   "verdict": "supported",
+   "reason": "Quote says RAGShield supports Level 2 cross-reference."
+  },
+  {
+   "id": 12,
+   "source": "RAGShield",
+   "relation": "uses",
+   "target": "Level 3 full C2PA-style attestation",
+   "verdict": "supported",
+   "reason": "Quote says RAGShield supports Level 3 full C2PA-style attestation."
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "note": "first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d49d1c71734c364b",
+ "extracted_at": "2026-12-04T13:31:33-05:00",
+ "prompt_tokens": 1618,
+ "completion_tokens": 6238,
+ "reasoning_tokens": 5214,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 133.7,
+ "completion_tokens_all": 6238,
+ "entities": [
+  {
+   "name": "First-mistake localization",
+   "type": "Concept",
+   "quote": "First-mistake localization is the missing signal in reliability-aware evals"
+  },
+  {
+   "name": "pass^k",
+   "type": "Metric",
+   "quote": "pass^k and end-state scoring measure whether an agent finishes k episodes"
+  },
+  {
+   "name": "end-state scoring",
+   "type": "Concept",
+   "quote": "pass^k and end-state scoring measure whether an agent finishes k episodes"
+  },
+  {
+   "name": "Traverse",
+   "type": "Paper",
+   "quote": "The Traverse source shows why that gap matters at long horizons"
+  },
+  {
+   "name": "Frontier judges",
+   "type": "Concept",
+   "quote": "Frontier judges cannot locate the first mistake"
+  },
+  {
+   "name": "4B verifier",
+   "type": "Tool",
+   "quote": "A small 4B verifier trained on human-labeled first-mistake annotations beats those judges"
+  },
+  {
+   "name": "Terminal-Bench 2.0",
+   "type": "Dataset",
+   "quote": "lifts Terminal-Bench 2.0 success from 81.8% to 90.2%"
+  },
+  {
+   "name": "SWE-Bench Verified",
+   "type": "Dataset",
+   "quote": "SWE-Bench Verified from 75.6% to 78.0%"
+  },
+  {
+   "name": "reliability-aware evals",
+   "type": "Concept",
+   "quote": "Reliability-aware evals should therefore report where a run failed alongside whether it passed"
+  },
+  {
+   "name": "human-labeled first-mistake annotations",
+   "type": "Dataset",
+   "quote": "A small 4B verifier trained on human-labeled first-mistake annotations beats those judges"
+  },
+  {
+   "name": "failure localization",
+   "type": "Concept",
+   "quote": "pass^k without failure localization is a score with blind spots"
+  }
+ ],
+ "relations": [
+  {
+   "source": "4B verifier",
+   "relation": "improves_on",
+   "target": "Frontier judges",
+   "quote": "Frontier judges cannot locate the first mistake, with no model exceeding roughly a third exact match (7.2% to 26.8% on software engineering, 22.7% to 32.3% on computer use), and every judge is biased toward over- or under-flagging at the detection level. A small 4B verifier trained on human-labeled first-mistake annotations beats those judges",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the 4B verifier beats frontier judges."
+  },
+  {
+   "source": "4B verifier",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.0",
+   "quote": "A small 4B verifier trained on human-labeled first-mistake annotations beats those judges and, used at test time to select among candidate trajectories, lifts Terminal-Bench 2.0 success from 81.8% to 90.2%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Terminal-Bench 2.0 success lift."
+  },
+  {
+   "source": "4B verifier",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Verified",
+   "quote": "A small 4B verifier trained on human-labeled first-mistake annotations beats those judges and, used at test time to select among candidate trajectories, lifts Terminal-Bench 2.0 success from 81.8% to 90.2% and SWE-Bench Verified from 75.6% to 78.0%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports SWE-Bench Verified success lift."
+  },
+  {
+   "source": "4B verifier",
+   "relation": "depends_on",
+   "target": "human-labeled first-mistake annotations",
+   "quote": "A small 4B verifier trained on human-labeled first-mistake annotations beats those judges",
+   "verifier": "supported",
+   "verifier_reason": "Quote says verifier was trained on those annotations."
+  },
+  {
+   "source": "pass^k",
+   "relation": "contrasts_with",
+   "target": "failure localization",
+   "quote": "pass^k without failure localization is a score with blind spots",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts pass^k without failure localization."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,54 @@
+{
+ "note": "portable-reasoning-blocks-are-a-key-scope-defect-not-a-broken-cipher",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1053,
+ "completion_tokens": 1000,
+ "reasoning_tokens": 798,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.9,
+ "completion_tokens_all": 1000,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "key scope",
+   "relation": "contrasts_with",
+   "target": "broken cipher",
+   "verdict": "supported",
+   "reason": "Quote contrasts key scope with a broken cipher."
+  },
+  {
+   "id": 1,
+   "source": "extraction fidelity audits",
+   "relation": "evaluated_on",
+   "target": "Codeforces problems",
+   "verdict": "supported",
+   "reason": "Quote ties audits to 120 Codeforces problems."
+  },
+  {
+   "id": 2,
+   "source": "Kimi-K3",
+   "relation": "measured_by",
+   "target": "classifier AUC",
+   "verdict": "supported",
+   "reason": "Quote reports Kimi-K3 classifier AUC 0.93."
+  },
+  {
+   "id": 3,
+   "source": "GLM-5.2",
+   "relation": "measured_by",
+   "target": "classifier AUC",
+   "verdict": "supported",
+   "reason": "Quote reports GLM-5.2 classifier AUC 0.94."
+  },
+  {
+   "id": 4,
+   "source": "Kimi-K3",
+   "relation": "measured_by",
+   "target": "STEM Best-of-k overlap",
+   "verdict": "co_mention",
+   "reason": "Quote mentions Kimi-K3 and overlap but does not assert measurement."
+  }
+ ]
+}

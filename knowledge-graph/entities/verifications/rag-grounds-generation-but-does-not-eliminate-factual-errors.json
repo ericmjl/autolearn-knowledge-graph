@@ -1,0 +1,38 @@
+{
+ "note": "rag-grounds-generation-but-does-not-eliminate-factual-errors",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 955,
+ "completion_tokens": 626,
+ "reasoning_tokens": 489,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.7,
+ "completion_tokens_all": 626,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RAG",
+   "relation": "uses",
+   "target": "LLM",
+   "verdict": "supported",
+   "reason": "Quote says RAG grounds LLM responses, indicating RAG employs the LLM."
+  },
+  {
+   "id": 1,
+   "source": "RAG",
+   "relation": "evaluated_on",
+   "target": "open-domain QA tasks",
+   "verdict": "supported",
+   "reason": "Quote states RAG sets state of the art on three open-domain QA tasks."
+  },
+  {
+   "id": 2,
+   "source": "RAG",
+   "relation": "improves_on",
+   "target": "parametric-only seq2seq baseline",
+   "verdict": "supported",
+   "reason": "Quote says RAG produces more specific, diverse, factual language than the baseline."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1045,
+ "completion_tokens": 588,
+ "reasoning_tokens": 323,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.4,
+ "completion_tokens_all": 588,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Model routing",
+   "relation": "contrasts_with",
+   "target": "leaderboard choice",
+   "verdict": "supported",
+   "reason": "Quote sets model routing against leaderboard choice (\"not a leaderboard choice\")."
+  },
+  {
+   "id": 1,
+   "source": "Static model selection",
+   "relation": "part_of",
+   "target": "routing strategies",
+   "verdict": "supported",
+   "reason": "Static model selection is listed as one of three routing strategies."
+  },
+  {
+   "id": 2,
+   "source": "Query-classification routing",
+   "relation": "part_of",
+   "target": "routing strategies",
+   "verdict": "supported",
+   "reason": "Query-classification routing is listed as one of three routing strategies."
+  },
+  {
+   "id": 3,
+   "source": "Dynamic delegation",
+   "relation": "part_of",
+   "target": "routing strategies",
+   "verdict": "supported",
+   "reason": "Dynamic delegation is listed as one of three routing strategies."
+  },
+  {
+   "id": 4,
+   "source": "eval suite",
+   "relation": "depends_on",
+   "target": "deep company context",
+   "verdict": "co_mention",
+   "reason": "Eval suite and deep company context appear, but dependency is stated for verifiers, not the eval suite."
+  },
+  {
+   "id": 5,
+   "source": "Verifiers",
+   "relation": "depends_on",
+   "target": "deep company context",
+   "verdict": "supported",
+   "reason": "Quote explicitly states verifiers need deep company context."
+  }
+ ]
+}

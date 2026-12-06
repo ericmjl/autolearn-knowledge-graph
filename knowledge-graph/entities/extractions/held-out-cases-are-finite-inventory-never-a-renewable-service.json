@@ -1,0 +1,106 @@
+{
+ "note": "held-out-cases-are-finite-inventory-never-a-renewable-service",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fb6e6497b088742d",
+ "extracted_at": "2026-12-04T18:30:52-05:00",
+ "prompt_tokens": 1432,
+ "completion_tokens": 4227,
+ "reasoning_tokens": 3498,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 119.3,
+ "completion_tokens_all": 4227,
+ "entities": [
+  {
+   "name": "held-out cases",
+   "type": "Concept",
+   "quote": "Held-out cases are finite inventory, not a renewable service"
+  },
+  {
+   "name": "exposure ledger",
+   "type": "Concept",
+   "quote": "Start with an exposure ledger before the harness"
+  },
+  {
+   "name": "metering",
+   "type": "Concept",
+   "quote": "The mechanism is metering, not cleverness."
+  },
+  {
+   "name": "harness",
+   "type": "Tool",
+   "quote": "so an eval harness needs an accounting discipline"
+  },
+  {
+   "name": "Your held-out cases get spent the moment the agent sees them",
+   "type": "Paper",
+   "quote": "- [[notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai|Your held-out cases get spent the moment the agent sees them, Blog, SygentAI]]"
+  },
+  {
+   "name": "SygentAI",
+   "type": "Organization",
+   "quote": "according to the new SygentAI source"
+  },
+  {
+   "name": "cost-accuracy optimization",
+   "type": "Method",
+   "quote": "held-out evaluation plus cost-accuracy optimization produce agents that work beyond the benchmark"
+  },
+  {
+   "name": "held-out evaluation",
+   "type": "Concept",
+   "quote": "held-out evaluation plus cost-accuracy optimization produce agents that work beyond the benchmark"
+  },
+  {
+   "name": "read-only rules",
+   "type": "Concept",
+   "quote": "route-control and read-only rules are added"
+  }
+ ],
+ "relations": [
+  {
+   "source": "harness",
+   "relation": "depends_on",
+   "target": "exposure ledger",
+   "quote": "Start with an exposure ledger before the harness",
+   "verifier": "supported",
+   "verifier_reason": "\"Start with an exposure ledger before the harness\" implies the harness needs it first."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Your held-out cases get spent the moment the agent sees them",
+   "relation": "proposed_by",
+   "target": "SygentAI",
+   "quote": "- [[notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai|Your held-out cases get spent the moment the agent sees them, Blog, SygentAI]]",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only links the title to Blog/SygentAI; no explicit proposal relation."
+  },
+  {
+   "source": "SygentAI",
+   "relation": "uses",
+   "target": "read-only rules",
+   "quote": "according to the new SygentAI source, the inventory problem is concrete and route-control and read-only rules are added.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions SygentAI source and read-only rules, but does not say SygentAI uses them."
+  },
+  {
+   "source": "held-out evaluation",
+   "relation": "uses",
+   "target": "cost-accuracy optimization",
+   "quote": "held-out evaluation plus cost-accuracy optimization produce agents that work beyond the benchmark",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote pairs held-out evaluation with cost-accuracy optimization as joint inputs, not a use relation."
+  }
+ ]
+}

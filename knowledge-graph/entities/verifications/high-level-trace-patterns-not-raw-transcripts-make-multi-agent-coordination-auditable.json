@@ -1,0 +1,70 @@
+{
+ "note": "high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1298,
+ "completion_tokens": 1090,
+ "reasoning_tokens": 837,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 33.7,
+ "completion_tokens_all": 1090,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "high-level trace patterns",
+   "relation": "contrasts_with",
+   "target": "raw transcripts",
+   "verdict": "supported",
+   "reason": "Quote contrasts high-level trace patterns with raw transcripts."
+  },
+  {
+   "id": 1,
+   "source": "customer-support system",
+   "relation": "measured_by",
+   "target": "end-to-end latency",
+   "verdict": "supported",
+   "reason": "Quote reports end-to-end latency cut for the system."
+  },
+  {
+   "id": 2,
+   "source": "customer-support system",
+   "relation": "measured_by",
+   "target": "per-query cost",
+   "verdict": "supported",
+   "reason": "Quote reports per-query cost cut for the system."
+  },
+  {
+   "id": 3,
+   "source": "customer-support system",
+   "relation": "measured_by",
+   "target": "lost-in-handoff rates",
+   "verdict": "supported",
+   "reason": "Quote reports lost-in-handoff rates cut."
+  },
+  {
+   "id": 4,
+   "source": "customer-support system",
+   "relation": "measured_by",
+   "target": "customer satisfaction",
+   "verdict": "supported",
+   "reason": "Quote says customer satisfaction improved."
+  },
+  {
+   "id": 5,
+   "source": "LangGraph",
+   "relation": "uses",
+   "target": "independent scratchpads",
+   "verdict": "supported",
+   "reason": "Quote says LangGraph recommends independent scratchpads."
+  },
+  {
+   "id": 6,
+   "source": "confidence-routed fallback",
+   "relation": "uses",
+   "target": "cheap primary",
+   "verdict": "supported",
+   "reason": "Quote says cheap primary handles most cases."
+  }
+ ]
+}

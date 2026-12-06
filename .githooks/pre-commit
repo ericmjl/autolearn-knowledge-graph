@@ -1,0 +1,8 @@
+#!/bin/bash
+# Public-content gate before every commit (this repo is public). Enabled with: git config core.hooksPath .githooks
+cd "$(git rev-parse --show-toplevel)" || exit 2
+UV="${UV:-$HOME/.local/bin/uv}"
+if [ -x "$UV" ]; then
+  exec "$UV" run --no-project --quiet python3 scripts/check_public.py --staged
+fi
+exec python3 scripts/check_public.py --staged

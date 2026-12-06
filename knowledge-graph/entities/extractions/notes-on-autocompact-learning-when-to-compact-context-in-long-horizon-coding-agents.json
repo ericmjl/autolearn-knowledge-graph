@@ -1,0 +1,119 @@
+{
+ "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "eda2d560c6d071e4",
+ "extracted_at": "2026-12-05T22:06:38-05:00",
+ "prompt_tokens": 1763,
+ "completion_tokens": 4575,
+ "reasoning_tokens": 3698,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 79.6,
+ "completion_tokens_all": 4575,
+ "entities": [
+  {
+   "name": "AutoCompact",
+   "type": "Method",
+   "quote": "AutoCompact teaches coding agents to decide when to compact context, what to preserve, and how to continue from the compacted state"
+  },
+  {
+   "name": "SWE-rebench",
+   "type": "Dataset",
+   "quote": "The authors collect training data from SWE-rebench tasks with GPT-5.5-Codex as a judge"
+  },
+  {
+   "name": "GPT-5.5-Codex",
+   "type": "Tool",
+   "quote": "with 1,052 cold-start examples from 379 SWE-rebench tasks using GPT-5.5-Codex as judge"
+  },
+  {
+   "name": "SFT",
+   "type": "Method",
+   "quote": "SFT is performed on the corrected trajectories, with 1,052 cold-start examples from 379 SWE-rebench tasks using GPT-5.5-Codex as judge"
+  },
+  {
+   "name": "GRPO",
+   "type": "Method",
+   "quote": "then GRPO with a binary pass/fail reward"
+  },
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "evaluate on SWE-bench Verified"
+  },
+  {
+   "name": "AutoCompact-SFT",
+   "type": "Method",
+   "quote": "On SWE-bench Verified with a 256k window and no forced compaction, AutoCompact-SFT solves more tasks than the full-history baseline at every inference-cost budget"
+  },
+  {
+   "name": "compact()",
+   "type": "Tool",
+   "quote": "AutoCompact lets the model proactively call compact() at task-phase boundaries"
+  },
+  {
+   "name": "full-history baseline",
+   "type": "Concept",
+   "quote": "AutoCompact-SFT solves more tasks than the full-history baseline at every inference-cost budget"
+  }
+ ],
+ "relations": [
+  {
+   "source": "AutoCompact",
+   "relation": "uses",
+   "target": "compact()",
+   "quote": "AutoCompact lets the model proactively call compact() at task-phase boundaries",
+   "verifier": "supported",
+   "verifier_reason": "Quote says AutoCompact lets the model call compact().",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "SFT",
+   "relation": "uses",
+   "target": "GPT-5.5-Codex",
+   "quote": "SFT is performed on the corrected trajectories, with 1,052 cold-start examples from 379 SWE-rebench tasks using GPT-5.5-Codex as judge",
+   "verifier": "supported",
+   "verifier_reason": "Quote states SFT uses GPT-5.5-Codex as judge.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "SFT",
+   "relation": "uses",
+   "target": "SWE-rebench",
+   "quote": "SFT is performed on the corrected trajectories, with 1,052 cold-start examples from 379 SWE-rebench tasks using GPT-5.5-Codex as judge",
+   "verifier": "supported",
+   "verifier_reason": "Quote states SFT uses examples from SWE-rebench tasks.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "AutoCompact-SFT",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "quote": "On SWE-bench Verified with a 256k window and no forced compaction, AutoCompact-SFT solves more tasks than the full-history baseline at every inference-cost budget",
+   "verifier": "supported",
+   "verifier_reason": "Quote places AutoCompact-SFT on SWE-bench Verified."
+  },
+  {
+   "source": "AutoCompact-SFT",
+   "relation": "improves_on",
+   "target": "full-history baseline",
+   "quote": "AutoCompact-SFT solves more tasks than the full-history baseline at every inference-cost budget",
+   "verifier": "supported",
+   "verifier_reason": "Quote says it solves more tasks than the baseline."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

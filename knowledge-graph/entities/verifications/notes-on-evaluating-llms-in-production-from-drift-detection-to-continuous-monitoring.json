@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1011,
+ "completion_tokens": 514,
+ "reasoning_tokens": 365,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.8,
+ "completion_tokens_all": 514,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "dev set",
+   "relation": "part_of",
+   "target": "evaluation set",
+   "verdict": "supported",
+   "reason": "Quote says evaluation set is split into dev set and test set."
+  },
+  {
+   "id": 1,
+   "source": "aggregate metrics",
+   "relation": "contrasts_with",
+   "target": "component-level traces",
+   "verdict": "supported",
+   "reason": "Quote contrasts aggregate metrics with component-level traces."
+  },
+  {
+   "id": 2,
+   "source": "continuous evaluation loop",
+   "relation": "uses",
+   "target": "Evaluation API",
+   "verdict": "supported",
+   "reason": "Loop scores traffic through an Evaluation API."
+  },
+  {
+   "id": 3,
+   "source": "W&B Weave",
+   "relation": "uses",
+   "target": "Evaluation API",
+   "verdict": "supported",
+   "reason": "Weave ties an Evaluation API into its loop."
+  }
+ ]
+}

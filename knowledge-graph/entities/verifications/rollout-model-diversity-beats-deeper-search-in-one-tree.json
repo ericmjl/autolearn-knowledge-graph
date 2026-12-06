@@ -1,0 +1,86 @@
+{
+ "note": "rollout-model-diversity-beats-deeper-search-in-one-tree",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1267,
+ "completion_tokens": 991,
+ "reasoning_tokens": 638,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.9,
+ "completion_tokens_all": 991,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Best-of-N",
+   "relation": "improves_on",
+   "target": "Beam-Search",
+   "verdict": "supported",
+   "reason": "Best-of-N reaches 63.03 vs Beam-Search 56.97."
+  },
+  {
+   "id": 1,
+   "source": "DVTS",
+   "relation": "evaluated_on",
+   "target": "GAIA",
+   "verdict": "supported",
+   "reason": "Quote states DVTS fails on GAIA."
+  },
+  {
+   "id": 2,
+   "source": "Best-of-N",
+   "relation": "evaluated_on",
+   "target": "GAIA",
+   "verdict": "supported",
+   "reason": "Best-of-N reaches 63.03 on hardest GAIA level."
+  },
+  {
+   "id": 3,
+   "source": "BoN-wise",
+   "relation": "evaluated_on",
+   "target": "GAIA",
+   "verdict": "supported",
+   "reason": "BoN-wise reaches 38.46 on hardest GAIA level."
+  },
+  {
+   "id": 4,
+   "source": "GPT-4.1",
+   "relation": "measured_by",
+   "target": "pass@4",
+   "verdict": "supported",
+   "reason": "pass@4 with GPT-4.1 mixed reaches 74.55."
+  },
+  {
+   "id": 5,
+   "source": "Claude-3-5",
+   "relation": "measured_by",
+   "target": "pass@4",
+   "verdict": "supported",
+   "reason": "Claude-3-5 is mixed in pass@4 reaching 74.55."
+  },
+  {
+   "id": 6,
+   "source": "list-wise selection",
+   "relation": "improves_on",
+   "target": "voting",
+   "verdict": "supported",
+   "reason": "Quote says list-wise selection beats voting."
+  },
+  {
+   "id": 7,
+   "source": "DVTS",
+   "relation": "depends_on",
+   "target": "verifier",
+   "verdict": "supported",
+   "reason": "DVTS leans on the verifier."
+  },
+  {
+   "id": 8,
+   "source": "Beam-Search",
+   "relation": "depends_on",
+   "target": "verifier",
+   "verdict": "supported",
+   "reason": "Beam-Search stalls because verifier is unreliable."
+  }
+ ]
+}

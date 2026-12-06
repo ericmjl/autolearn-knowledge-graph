@@ -1,0 +1,62 @@
+{
+ "note": "long-horizon-agents-need-agent-initiated-context-management-not-just-bigger-windows",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1232,
+ "completion_tokens": 738,
+ "reasoning_tokens": 495,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.8,
+ "completion_tokens_all": 738,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "ACM-Post-Trained",
+   "relation": "improves_on",
+   "target": "ReAct",
+   "verdict": "supported",
+   "reason": "Quote explicitly says ACM-Post-Trained improves over ReAct."
+  },
+  {
+   "id": 1,
+   "source": "ACM-Post-Trained",
+   "relation": "evaluated_on",
+   "target": "BrowseComp-Plus",
+   "verdict": "supported",
+   "reason": "Quote reports 27% improvement on BrowseComp-Plus."
+  },
+  {
+   "id": 2,
+   "source": "ACM-Post-Trained",
+   "relation": "evaluated_on",
+   "target": "DeepSearchQA",
+   "verdict": "supported",
+   "reason": "Quote reports 16% improvement on DeepSearchQA."
+  },
+  {
+   "id": 3,
+   "source": "ACM-Post-Trained",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Verified",
+   "verdict": "supported",
+   "reason": "Quote reports 8% improvement on SWE-Bench Verified."
+  },
+  {
+   "id": 4,
+   "source": "agent-initiated compression",
+   "relation": "contrasts_with",
+   "target": "heuristic compression",
+   "verdict": "supported",
+   "reason": "Quote sets heuristic vs agent-initiated compression against each other."
+  },
+  {
+   "id": 5,
+   "source": "ACM-Post-Trained",
+   "relation": "measured_by",
+   "target": "Pass@4",
+   "verdict": "co_mention",
+   "reason": "Pass@4 mentioned as convergence evidence, not as measurement of ACM-Post-Trained."
+  }
+ ]
+}

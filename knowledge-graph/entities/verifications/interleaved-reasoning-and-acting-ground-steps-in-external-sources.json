@@ -1,0 +1,62 @@
+{
+ "note": "interleaved-reasoning-and-acting-ground-steps-in-external-sources",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1396,
+ "completion_tokens": 862,
+ "reasoning_tokens": 614,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.6,
+ "completion_tokens_all": 862,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "ReAct",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "verdict": "supported",
+   "reason": "Quote says ReAct helps overcome hallucination/error propagation on HotpotQA."
+  },
+  {
+   "id": 1,
+   "source": "ReAct",
+   "relation": "evaluated_on",
+   "target": "Fever",
+   "verdict": "supported",
+   "reason": "Quote says ReAct helps overcome hallucination/error propagation on Fever."
+  },
+  {
+   "id": 2,
+   "source": "ReAct",
+   "relation": "uses",
+   "target": "Wikipedia API",
+   "verdict": "supported",
+   "reason": "Quote says ReAct interacts with a simple Wikipedia API."
+  },
+  {
+   "id": 3,
+   "source": "ReAct",
+   "relation": "improves_on",
+   "target": "chain-of-thought reasoning",
+   "verdict": "supported",
+   "reason": "Quote says ReAct overcomes hallucination/error propagation prevalent in chain-of-thought reasoning."
+  },
+  {
+   "id": 4,
+   "source": "Retrieval-Augmented Generation",
+   "relation": "uses",
+   "target": "dense Wikipedia index",
+   "verdict": "supported",
+   "reason": "Quote pairs parametric seq2seq model with a dense Wikipedia index."
+  },
+  {
+   "id": 5,
+   "source": "Retrieval-Augmented Generation",
+   "relation": "depends_on",
+   "target": "neural retriever",
+   "verdict": "supported",
+   "reason": "Quote says dense Wikipedia index is accessed by a neural retriever."
+  }
+ ]
+}

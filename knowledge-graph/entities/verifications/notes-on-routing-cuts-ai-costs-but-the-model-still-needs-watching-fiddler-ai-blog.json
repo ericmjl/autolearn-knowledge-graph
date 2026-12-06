@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 975,
+ "completion_tokens": 642,
+ "reasoning_tokens": 479,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.6,
+ "completion_tokens_all": 642,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM routers",
+   "relation": "uses",
+   "target": "quality bar",
+   "verdict": "supported",
+   "reason": "Routers route to cheapest model clearing the quality bar."
+  },
+  {
+   "id": 1,
+   "source": "Ramp Router",
+   "relation": "uses",
+   "target": "quality bar",
+   "verdict": "supported",
+   "reason": "Ramp Router routes to lowest-cost model clearing the quality bar."
+  },
+  {
+   "id": 2,
+   "source": "quality bar",
+   "relation": "part_of",
+   "target": "routing",
+   "verdict": "supported",
+   "reason": "Quote explicitly calls quality bar the load-bearing part of routing."
+  },
+  {
+   "id": 3,
+   "source": "Evaluation Trust Tax",
+   "relation": "depends_on",
+   "target": "LLM-as-a-judge",
+   "verdict": "supported",
+   "reason": "Trust Tax arises when verification requires external LLM-as-a-judge."
+  }
+ ]
+}

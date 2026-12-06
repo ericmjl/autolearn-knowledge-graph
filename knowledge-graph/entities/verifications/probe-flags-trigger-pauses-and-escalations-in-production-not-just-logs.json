@@ -1,0 +1,30 @@
+{
+ "note": "probe-flags-trigger-pauses-and-escalations-in-production-not-just-logs",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 887,
+ "completion_tokens": 274,
+ "reasoning_tokens": 184,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 6.2,
+ "completion_tokens_all": 274,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "misalignment monitor",
+   "relation": "uses",
+   "target": "activation-probe",
+   "verdict": "supported",
+   "reason": "Monitor passes activation-probe hits through pipeline, actively using them."
+  },
+  {
+   "id": 1,
+   "source": "misalignment monitor",
+   "relation": "uses",
+   "target": "layered pipeline",
+   "verdict": "supported",
+   "reason": "Monitor routes hits through a layered pipeline, i.e., uses it."
+  }
+ ]
+}

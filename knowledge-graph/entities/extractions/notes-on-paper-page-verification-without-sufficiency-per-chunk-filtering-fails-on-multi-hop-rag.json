@@ -1,0 +1,128 @@
+{
+ "note": "notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e74d3ed5a05f347a",
+ "extracted_at": "2026-12-05T08:12:42-05:00",
+ "prompt_tokens": 1525,
+ "completion_tokens": 5930,
+ "reasoning_tokens": 4725,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 161.3,
+ "completion_tokens_all": 5930,
+ "entities": [
+  {
+   "name": "Verification Without Sufficiency",
+   "type": "Paper",
+   "quote": "Verification Without Sufficiency: Per-Chunk Filtering Fails on Multi-Hop RAG, and Decomposition Repairs It"
+  },
+  {
+   "name": "per-chunk filtering",
+   "type": "Concept",
+   "quote": "Per-chunk filtering is structurally wrong for multi-hop."
+  },
+  {
+   "name": "multi-hop retrieval",
+   "type": "Concept",
+   "quote": "Per-chunk verification cannot work for multi-hop retrieval"
+  },
+  {
+   "name": "entailment scoring",
+   "type": "Method",
+   "quote": "Entailment scoring collapses on multi-hop."
+  },
+  {
+   "name": "decomposition-conditioned verification",
+   "type": "Method",
+   "quote": "Decomposition-conditioned verification recovers accuracy."
+  },
+  {
+   "name": "Qwen2.5-7B",
+   "type": "Tool",
+   "quote": "An off-the-shelf Qwen2.5-7B decomposer"
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "Entailment scoring reaches 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue, against 0.951 on single-hop SQuAD."
+  },
+  {
+   "name": "2WikiMultihopQA",
+   "type": "Dataset",
+   "quote": "Entailment scoring reaches 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue, against 0.951 on single-hop SQuAD."
+  },
+  {
+   "name": "MuSiQue",
+   "type": "Dataset",
+   "quote": "Entailment scoring reaches 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue, against 0.951 on single-hop SQuAD."
+  },
+  {
+   "name": "SQuAD",
+   "type": "Dataset",
+   "quote": "Entailment scoring reaches 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue, against 0.951 on single-hop SQuAD."
+  },
+  {
+   "name": "AUC",
+   "type": "Metric",
+   "quote": "Entailment scoring reaches 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue, against 0.951 on single-hop SQuAD."
+  },
+  {
+   "name": "per-chunk gating",
+   "type": "Concept",
+   "quote": "per-chunk gating is significantly worse than not filtering at all in every cell"
+  }
+ ],
+ "relations": [
+  {
+   "source": "entailment scoring",
+   "relation": "measured_by",
+   "target": "AUC",
+   "quote": "Entailment scoring reaches 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue, against 0.951 on single-hop SQuAD.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says entailment scoring reaches AUC, i.e. is scored by AUC."
+  },
+  {
+   "source": "entailment scoring",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "quote": "Entailment scoring reaches 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue, against 0.951 on single-hop SQuAD.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports AUC on HotpotQA."
+  },
+  {
+   "source": "entailment scoring",
+   "relation": "evaluated_on",
+   "target": "2WikiMultihopQA",
+   "quote": "Entailment scoring reaches 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue, against 0.951 on single-hop SQuAD.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports AUC on 2WikiMultihopQA."
+  },
+  {
+   "source": "entailment scoring",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "quote": "Entailment scoring reaches 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue, against 0.951 on single-hop SQuAD.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports AUC on MuSiQue."
+  },
+  {
+   "source": "entailment scoring",
+   "relation": "evaluated_on",
+   "target": "SQuAD",
+   "quote": "Entailment scoring reaches 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue, against 0.951 on single-hop SQuAD.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports 0.951 on single-hop SQuAD."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-detecting-misbehavior-in-frontier-reasoning-models",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 968,
+ "completion_tokens": 577,
+ "reasoning_tokens": 457,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.1,
+ "completion_tokens_all": 577,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM-based monitor",
+   "relation": "uses",
+   "target": "chain-of-thought",
+   "verdict": "supported",
+   "reason": "Monitor is given access to chain-of-thought."
+  },
+  {
+   "id": 1,
+   "source": "chain-of-thought",
+   "relation": "improves_on",
+   "target": "action traces",
+   "verdict": "supported",
+   "reason": "CoT is easier for intent detection than action traces."
+  },
+  {
+   "id": 2,
+   "source": "OpenAI",
+   "relation": "contrasts_with",
+   "target": "strong supervision directly on CoTs",
+   "verdict": "supported",
+   "reason": "OpenAI recommends refraining from strong supervision on CoTs."
+  }
+ ]
+}

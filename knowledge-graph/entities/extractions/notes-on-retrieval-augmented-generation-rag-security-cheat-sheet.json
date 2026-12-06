@@ -1,0 +1,123 @@
+{
+ "note": "notes-on-retrieval-augmented-generation-rag-security-cheat-sheet",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "03cd15cac026ef98",
+ "extracted_at": "2026-12-05T09:33:09-05:00",
+ "prompt_tokens": 1665,
+ "completion_tokens": 5938,
+ "reasoning_tokens": 5098,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 309.7,
+ "completion_tokens_all": 17938,
+ "entities": [
+  {
+   "name": "RAG",
+   "type": "Concept",
+   "quote": "The OWASP RAG Security Cheat Sheet argues that RAG does not reduce risk so much as redistribute it"
+  },
+  {
+   "name": "OWASP",
+   "type": "Organization",
+   "quote": "The OWASP RAG Security Cheat Sheet argues that RAG does not reduce risk so much as redistribute it"
+  },
+  {
+   "name": "RAG Security Cheat Sheet",
+   "type": "Paper",
+   "quote": "The OWASP RAG Security Cheat Sheet argues that RAG does not reduce risk so much as redistribute it"
+  },
+  {
+   "name": "Document poisoning",
+   "type": "Concept",
+   "quote": "Document poisoning is the most common and immediately exploitable RAG attack vector."
+  },
+  {
+   "name": "SHA-256",
+   "type": "Method",
+   "quote": "Record a SHA-256 digest of each approved document in a manifest protected by a digital signature or MAC"
+  },
+  {
+   "name": "Integrity verification",
+   "type": "Concept",
+   "quote": "Integrity verification must be anchored in a separately controlled, signed manifest."
+  },
+  {
+   "name": "Prompt injection",
+   "type": "Concept",
+   "quote": "scanning retrieved chunks for prompt injection patterns"
+  },
+  {
+   "name": "Access control metadata",
+   "type": "Concept",
+   "quote": "Access control metadata must travel with every vector chunk and be enforced at retrieval time."
+  },
+  {
+   "name": "Vector chunk",
+   "type": "Concept",
+   "quote": "Access control metadata must travel with every vector chunk and be enforced at retrieval time."
+  },
+  {
+   "name": "Output validation",
+   "type": "Concept",
+   "quote": "Output validation is the last line of defense because model output is untrusted."
+  },
+  {
+   "name": "Fail-closed behavior",
+   "type": "Concept",
+   "quote": "Fail-closed behavior is required at every stage."
+  },
+  {
+   "name": "Traditional web application vulnerabilities",
+   "type": "Concept",
+   "quote": "RAG introduces a unique attack surface distinct from both traditional web application vulnerabilities and standalone LLM risks"
+  }
+ ],
+ "relations": [
+  {
+   "source": "RAG",
+   "relation": "contrasts_with",
+   "target": "Traditional web application vulnerabilities",
+   "quote": "RAG introduces a unique attack surface distinct from both traditional web application vulnerabilities and standalone LLM risks",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says RAG's attack surface is distinct from traditional web vulnerabilities."
+  },
+  {
+   "source": "Integrity verification",
+   "relation": "uses",
+   "target": "SHA-256",
+   "quote": "Integrity verification must be anchored in a separately controlled, signed manifest. Record a SHA-256 digest of each approved document",
+   "verifier": "supported",
+   "verifier_reason": "Quote says record a SHA-256 digest for integrity verification.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "RAG Security Cheat Sheet",
+   "relation": "proposed_by",
+   "target": "OWASP",
+   "quote": "The OWASP RAG Security Cheat Sheet argues that RAG does not reduce risk so much as redistribute it",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote names OWASP as modifier but does not assert introduction."
+  },
+  {
+   "source": "Access control metadata",
+   "relation": "part_of",
+   "target": "Vector chunk",
+   "quote": "Access control metadata must travel with every vector chunk and be enforced at retrieval time.",
+   "verifier": "co_mention",
+   "verifier_reason": "Metadata must travel with chunks, not be a component of them."
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "note": "notes-on-who-watches-the-judge-calibrating-llm-as-a-judge",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4fb42fd93cde96aa",
+ "extracted_at": "2026-12-05T15:20:56-05:00",
+ "prompt_tokens": 1755,
+ "completion_tokens": 4522,
+ "reasoning_tokens": 3764,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 291.6,
+ "completion_tokens_all": 16522,
+ "entities": [
+  {
+   "name": "judge",
+   "type": "Concept",
+   "quote": "an LLM judge is a measurement instrument, not a reliable oracle"
+  },
+  {
+   "name": "calibration",
+   "type": "Concept",
+   "quote": "Calibration is the ongoing process of checking your automated judge against that human-scored sample"
+  },
+  {
+   "name": "drift",
+   "type": "Concept",
+   "quote": "Drift is not one failure; it is five: model updates"
+  },
+  {
+   "name": "human-labeled ground truth",
+   "type": "Dataset",
+   "quote": "must be calibrated against human-labeled ground truth"
+  },
+  {
+   "name": "human-scored sample",
+   "type": "Dataset",
+   "quote": "checking your automated judge against that human-scored sample"
+  },
+  {
+   "name": "frozen reference set",
+   "type": "Method",
+   "quote": "Keep a frozen reference set so you can detect judge drift independently of traffic drift"
+  },
+  {
+   "name": "ensemble",
+   "type": "Method",
+   "quote": "Use multiple judges or an ensemble for high-stakes scoring"
+  },
+  {
+   "name": "agreement",
+   "type": "Metric",
+   "quote": "score the judge and measure agreement"
+  },
+  {
+   "name": "disagreement",
+   "type": "Metric",
+   "quote": "their disagreement is itself a useful uncertainty signal"
+  },
+  {
+   "name": "reliable oracle",
+   "type": "Concept",
+   "quote": "not a reliable oracle"
+  }
+ ],
+ "relations": [
+  {
+   "source": "judge",
+   "relation": "depends_on",
+   "target": "human-labeled ground truth",
+   "quote": "an LLM judge is a measurement instrument, not a reliable oracle, and must be calibrated against human-labeled ground truth",
+   "verifier": "supported",
+   "verifier_reason": "Quote says judge must be calibrated against human-labeled ground truth."
+  },
+  {
+   "source": "judge",
+   "relation": "contrasts_with",
+   "target": "reliable oracle",
+   "quote": "an LLM judge is a measurement instrument, not a reliable oracle",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts LLM judge with reliable oracle."
+  },
+  {
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "agreement",
+   "quote": "score the judge and measure agreement",
+   "verifier": "supported",
+   "verifier_reason": "Quote says score the judge and measure agreement."
+  },
+  {
+   "source": "calibration",
+   "relation": "depends_on",
+   "target": "human-scored sample",
+   "quote": "Calibration is the ongoing process of checking your automated judge against that human-scored sample",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines calibration as checking judge against human-scored sample."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "ensemble",
+   "relation": "measured_by",
+   "target": "disagreement",
+   "quote": "Use multiple judges or an ensemble for high-stakes scoring, since their disagreement is itself a useful uncertainty signal",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions ensemble and disagreement but does not say ensemble is measured by it."
+  },
+  {
+   "source": "frozen reference set",
+   "relation": "depends_on",
+   "target": "drift",
+   "quote": "Keep a frozen reference set so you can detect judge drift independently of traffic drift",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions frozen reference set and drift, but not dependence on drift."
+  }
+ ]
+}

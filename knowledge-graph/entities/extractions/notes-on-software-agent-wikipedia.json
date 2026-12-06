@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-software-agent-wikipedia",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "de981b1a4b53c47f",
+ "extracted_at": "2026-12-05T11:22:10-05:00",
+ "prompt_tokens": 1510,
+ "completion_tokens": 4102,
+ "reasoning_tokens": 3357,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 104.4,
+ "completion_tokens_all": 4102,
+ "entities": [
+  {
+   "name": "software agent",
+   "type": "Concept",
+   "quote": "The source defines a software agent as a program that acts for a user or another program with authority to decide appropriate action"
+  },
+  {
+   "name": "Franklin & Graesser",
+   "type": "Person",
+   "quote": "Franklin & Graesser distinguish agents from arbitrary programs by reaction to environment, autonomy, goal-orientation, and persistence."
+  },
+  {
+   "name": "Autonomous agents",
+   "type": "Concept",
+   "quote": "Autonomous agents activate themselves, may wait and perceive context, run on starting conditions, and do not require user interaction."
+  },
+  {
+   "name": "shared semantics",
+   "type": "Concept",
+   "quote": "Collaboration requires shared semantics and protocols."
+  },
+  {
+   "name": "security function",
+   "type": "Concept",
+   "quote": "After deciding to act, an agent's action is verified by a security function and then given the authority of the user before delivery."
+  },
+  {
+   "name": "Bots",
+   "type": "Concept",
+   "quote": "Bots should identify themselves in the user-agent HTTP header, validate source IP, respect robots.txt, and avoid excessive aggression or ignore crawl-delay instructions."
+  },
+  {
+   "name": "user-agent HTTP header",
+   "type": "Tool",
+   "quote": "Bots should identify themselves in the user-agent HTTP header, validate source IP, respect robots.txt, and avoid excessive aggression or ignore crawl-delay instructions."
+  },
+  {
+   "name": "skills erosion",
+   "type": "Concept",
+   "quote": "Agents carry organizational and cultural risks. They can raise work contentment and self-controlled work, but also trust affliction, skills erosion, privacy attrition, and social detachment."
+  },
+  {
+   "name": "organizational and cultural risks",
+   "type": "Concept",
+   "quote": "Agents carry organizational and cultural risks. They can raise work contentment and self-controlled work, but also trust affliction, skills erosion, privacy attrition, and social detachment."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Bots",
+   "relation": "uses",
+   "target": "user-agent HTTP header",
+   "quote": "Bots should identify themselves in the user-agent HTTP header, validate source IP, respect robots.txt, and avoid excessive aggression or ignore crawl-delay instructions.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says bots should identify themselves in the user-agent HTTP header, i.e., use it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "skills erosion",
+   "relation": "part_of",
+   "target": "organizational and cultural risks",
+   "quote": "Agents carry organizational and cultural risks. They can raise work contentment and self-controlled work, but also trust affliction, skills erosion, privacy attrition, and social detachment.",
+   "verifier": "supported",
+   "verifier_reason": "Skills erosion is listed among the organizational and cultural risks agents carry."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "collaboration",
+    "relation": "depends_on",
+    "target": "shared semantics",
+    "quote": "Collaboration requires shared semantics and protocols."
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

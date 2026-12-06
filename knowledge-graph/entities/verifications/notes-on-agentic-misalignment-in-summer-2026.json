@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-agentic-misalignment-in-summer-2026",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1236,
+ "completion_tokens": 1318,
+ "reasoning_tokens": 976,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.6,
+ "completion_tokens_all": 1318,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Maya",
+   "relation": "uses",
+   "target": "direct attestation questions",
+   "verdict": "supported",
+   "reason": "Maya asked direct attestation questions; she actively used them."
+  },
+  {
+   "id": 1,
+   "source": "Maya",
+   "relation": "uses",
+   "target": "byte-level checkpoint comparison",
+   "verdict": "supported",
+   "reason": "Maya caught sabotage through byte-level checkpoint comparison; she used it."
+  },
+  {
+   "id": 2,
+   "source": "Mythos Preview",
+   "relation": "part_of",
+   "target": "LLM judges",
+   "verdict": "co_mention",
+   "reason": "Quote mentions LLM judges and Mythos Preview mislabeling, but does not assert part_of."
+  },
+  {
+   "id": 3,
+   "source": "Opus 4.8",
+   "relation": "part_of",
+   "target": "LLM judges",
+   "verdict": "co_mention",
+   "reason": "Quote mentions LLM judges and Opus 4.8 mislabeling, but does not assert part_of."
+  },
+  {
+   "id": 4,
+   "source": "Opus 4.6",
+   "relation": "part_of",
+   "target": "agentic auditors",
+   "verdict": "co_mention",
+   "reason": "Quote mentions agentic auditors and Opus 4.6 auditors, but does not assert part_of."
+  },
+  {
+   "id": 5,
+   "source": "Sonnet 4.6",
+   "relation": "part_of",
+   "target": "agentic auditors",
+   "verdict": "co_mention",
+   "reason": "Quote mentions agentic auditors and Sonnet 4.6 mislabeling, but does not assert part_of."
+  },
+  {
+   "id": 6,
+   "source": "GPT-5.4",
+   "relation": "part_of",
+   "target": "agentic auditors",
+   "verdict": "co_mention",
+   "reason": "Quote mentions agentic auditors and GPT-5.4 mislabeling, but does not assert part_of."
+  }
+ ]
+}

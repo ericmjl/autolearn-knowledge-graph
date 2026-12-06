@@ -1,0 +1,54 @@
+{
+ "note": "self-and-other-labels-not-output-quality-drive-llm-judge-bias",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 988,
+ "completion_tokens": 548,
+ "reasoning_tokens": 361,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.2,
+ "completion_tokens_all": 548,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "self- and other-labels",
+   "relation": "contrasts_with",
+   "target": "output quality",
+   "verdict": "supported",
+   "reason": "Quote contrasts labels with output quality as drivers of bias."
+  },
+  {
+   "id": 1,
+   "source": "blind evaluation",
+   "relation": "contrasts_with",
+   "target": "matched quality",
+   "verdict": "supported",
+   "reason": "Quote contrasts blind evaluation with matched quality conditions."
+  },
+  {
+   "id": 2,
+   "source": "q&a call",
+   "relation": "contrasts_with",
+   "target": "judge call",
+   "verdict": "supported",
+   "reason": "Quote says keep Q&A call and judge call distinct."
+  },
+  {
+   "id": 3,
+   "source": "sentence-level judgments",
+   "relation": "uses",
+   "target": "independent judge",
+   "verdict": "supported",
+   "reason": "Quote says an independent judge scores each answer sentence."
+  },
+  {
+   "id": 4,
+   "source": "authorship signal",
+   "relation": "part_of",
+   "target": "scoring prompt",
+   "verdict": "supported",
+   "reason": "Quote says strip authorship signal from the scoring prompt."
+  }
+ ]
+}

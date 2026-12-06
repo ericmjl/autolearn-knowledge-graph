@@ -1,0 +1,117 @@
+{
+ "note": "in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f95c5ecc344bdf55",
+ "extracted_at": "2026-12-04T18:34:32-05:00",
+ "prompt_tokens": 1390,
+ "completion_tokens": 4055,
+ "reasoning_tokens": 3344,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 82.0,
+ "completion_tokens_all": 4055,
+ "entities": [
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic's long-running harness makes the boundary precise"
+  },
+  {
+   "name": "long-running harness",
+   "type": "Method",
+   "quote": "Anthropic's long-running harness makes the boundary precise"
+  },
+  {
+   "name": "Sonnet 4.5",
+   "type": "Tool",
+   "quote": "under Sonnet 4.5, context anxiety was strong enough that compaction alone could not support long tasks"
+  },
+  {
+   "name": "Opus 4.5",
+   "type": "Tool",
+   "quote": "Under Opus 4.5, the anxiety largely went away"
+  },
+  {
+   "name": "context anxiety",
+   "type": "Concept",
+   "quote": "under Sonnet 4.5, context anxiety was strong enough that compaction alone could not support long tasks"
+  },
+  {
+   "name": "compaction",
+   "type": "Method",
+   "quote": "the median compaction preserves only 0.8% of the window it replaces"
+  },
+  {
+   "name": "handoff files",
+   "type": "Concept",
+   "quote": "context resets with structured handoff files became essential"
+  },
+  {
+   "name": "SDK",
+   "type": "Tool",
+   "quote": "the SDK's automatic compaction"
+  }
+ ],
+ "relations": [
+  {
+   "source": "long-running harness",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "Anthropic's long-running harness makes the boundary precise",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the harness to Anthropic (\"Anthropic's long-running harness\")."
+  },
+  {
+   "source": "Sonnet 4.5",
+   "relation": "contrasts_with",
+   "target": "Opus 4.5",
+   "quote": "Under Sonnet 4.5, context anxiety was strong enough that compaction alone could not support long tasks, so context resets with structured handoff files became essential, each carrying the prior agent's state and next steps. Under Opus 4.5, the anxiety largely went away",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts Sonnet 4.5 vs Opus 4.5 behavior."
+  },
+  {
+   "source": "handoff files",
+   "relation": "improves_on",
+   "target": "compaction",
+   "quote": "compaction alone could not support long tasks, so context resets with structured handoff files became essential",
+   "verifier": "supported",
+   "verifier_reason": "Compaction insufficient; handoff files became essential instead."
+  },
+  {
+   "source": "SDK",
+   "relation": "uses",
+   "target": "compaction",
+   "quote": "the SDK's automatic compaction",
+   "verifier": "supported",
+   "verifier_reason": "\"the SDK's automatic compaction\" indicates SDK uses compaction.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [
+  {
+   "source": "long-running harness",
+   "relation": "proposed_by",
+   "target": "Anthropic"
+  }
+ ],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Opus 4.5",
+   "relation": "uses",
+   "target": "SDK",
+   "quote": "Under Opus 4.5, the anxiety largely went away, and the team dropped resets for one continuous session with the SDK's automatic compaction",
+   "verifier": "co_mention",
+   "verifier_reason": "SDK is used by the team under Opus 4.5, not by Opus itself."
+  }
+ ]
+}

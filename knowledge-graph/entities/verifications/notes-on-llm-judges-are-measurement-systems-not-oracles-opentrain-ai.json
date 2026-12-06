@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-llm-judges-are-measurement-systems-not-oracles-opentrain-ai",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1148,
+ "completion_tokens": 1132,
+ "reasoning_tokens": 880,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.8,
+ "completion_tokens_all": 1132,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM judge",
+   "relation": "contrasts_with",
+   "target": "human testing",
+   "verdict": "supported",
+   "reason": "Quote contrasts LLM judge consistency with essential human testing."
+  },
+  {
+   "id": 1,
+   "source": "MT-Bench",
+   "relation": "measured_by",
+   "target": "separability",
+   "verdict": "supported",
+   "reason": "Quote says MT-Bench fails much harder on separability."
+  },
+  {
+   "id": 2,
+   "source": "JUDGE-BENCH",
+   "relation": "measured_by",
+   "target": "chance-corrected agreement",
+   "verdict": "co_mention",
+   "reason": "Quote says JUDGE-BENCH found models with modest chance-corrected agreement, not that the benchmark is measured by it."
+  },
+  {
+   "id": 3,
+   "source": "GPT-4o",
+   "relation": "evaluated_on",
+   "target": "JudgeBench",
+   "verdict": "supported",
+   "reason": "Quote says JudgeBench found GPT-4o performing only slightly better than random."
+  },
+  {
+   "id": 4,
+   "source": "RewardBench 2",
+   "relation": "improves_on",
+   "target": "RewardBench",
+   "verdict": "supported",
+   "reason": "Quote says RewardBench 2 built a harder benchmark than RewardBench."
+  },
+  {
+   "id": 5,
+   "source": "grader hacking",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "verdict": "supported",
+   "reason": "Quote says OpenAI's docs define grader hacking."
+  }
+ ]
+}

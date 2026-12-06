@@ -1,0 +1,102 @@
+{
+ "note": "pass-rate-over-seeds-is-noise-until-failures-are-grouped-by-cause",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1358,
+ "completion_tokens": 1494,
+ "reasoning_tokens": 1061,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.7,
+ "completion_tokens_all": 1494,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MAST",
+   "relation": "evaluated_on",
+   "target": "ITBench SRE traces",
+   "verdict": "wrong_type",
+   "reason": "Quote says MAST was applied to traces, not that MAST was evaluated on them."
+  },
+  {
+   "id": 1,
+   "source": "Gemini-3-Flash",
+   "relation": "measured_by",
+   "target": "failure modes per failed trace",
+   "verdict": "supported",
+   "reason": "Quote reports Gemini-3-Flash at 2.6 failure modes per failed trace."
+  },
+  {
+   "id": 2,
+   "source": "Kimi-K2",
+   "relation": "measured_by",
+   "target": "failure modes per failed trace",
+   "verdict": "supported",
+   "reason": "Quote reports Kimi-K2 at 4.7 failure modes per failed trace."
+  },
+  {
+   "id": 3,
+   "source": "GPT-OSS-120B",
+   "relation": "measured_by",
+   "target": "failure modes per failed trace",
+   "verdict": "supported",
+   "reason": "Quote reports GPT-OSS-120B at 5.3 failure modes per failed trace."
+  },
+  {
+   "id": 4,
+   "source": "step repetition",
+   "relation": "contrasts_with",
+   "target": "incorrect verification",
+   "verdict": "supported",
+   "reason": "Quote contrasts step repetition with incorrect verification and other fatal failures."
+  },
+  {
+   "id": 5,
+   "source": "pass-rate alone",
+   "relation": "contrasts_with",
+   "target": "pass-rate per failure category",
+   "verdict": "supported",
+   "reason": "Quote contrasts pass-rate per failure category with pass-rate alone."
+  },
+  {
+   "id": 6,
+   "source": "IBM Research",
+   "relation": "uses",
+   "target": "MAST",
+   "verdict": "supported",
+   "reason": "Quote says IBM Research applied MAST."
+  },
+  {
+   "id": 7,
+   "source": "IBM",
+   "relation": "uses",
+   "target": "IT-Bench",
+   "verdict": "supported",
+   "reason": "Title says IBM diagnoses failures using IT-Bench."
+  },
+  {
+   "id": 8,
+   "source": "IBM",
+   "relation": "uses",
+   "target": "MAST",
+   "verdict": "supported",
+   "reason": "Title says IBM diagnoses failures using MAST."
+  },
+  {
+   "id": 9,
+   "source": "UC Berkeley",
+   "relation": "uses",
+   "target": "IT-Bench",
+   "verdict": "supported",
+   "reason": "Title says UC Berkeley diagnoses failures using IT-Bench."
+  },
+  {
+   "id": 10,
+   "source": "UC Berkeley",
+   "relation": "uses",
+   "target": "MAST",
+   "verdict": "supported",
+   "reason": "Title says UC Berkeley diagnoses failures using MAST."
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "note": "fresh-state-bound-receipts-gate-release-not-green-tests",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9997e6f0b3097a0a",
+ "extracted_at": "2026-12-04T13:39:42-05:00",
+ "prompt_tokens": 1584,
+ "completion_tokens": 4462,
+ "reasoning_tokens": 3448,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 98.1,
+ "completion_tokens_all": 4462,
+ "entities": [
+  {
+   "name": "Fresh state-bound receipts",
+   "type": "Concept",
+   "quote": "Fresh state-bound receipts gate release, not green tests"
+  },
+  {
+   "name": "green tests",
+   "type": "Concept",
+   "quote": "Fresh state-bound receipts gate release, not green tests"
+  },
+  {
+   "name": "Release gate",
+   "type": "Concept",
+   "quote": "a release gate should consume the receipt, not the badge"
+  },
+  {
+   "name": "receipt",
+   "type": "Concept",
+   "quote": "a release gate should consume the receipt, not the badge"
+  },
+  {
+   "name": "paired trials",
+   "type": "Method",
+   "quote": "Repeated paired trials and fresh state-bound receipts make the release gate honest"
+  },
+  {
+   "name": "one green test run",
+   "type": "Concept",
+   "quote": "a gate built on one green test run will promote a green-but-wrong artifact"
+  },
+  {
+   "name": "Gated review (A4)",
+   "type": "Method",
+   "quote": "The gated review (A4) reduced visible-pass/hidden-fail amplification from 31/1800 to 2/1800 injected cells versus a compute-budgeted naive loop"
+  },
+  {
+   "name": "visible-pass/hidden-fail amplification",
+   "type": "Metric",
+   "quote": "The gated review (A4) reduced visible-pass/hidden-fail amplification from 31/1800 to 2/1800 injected cells versus a compute-budgeted naive loop"
+  },
+  {
+   "name": "Near-compute A3 contrast",
+   "type": "Concept",
+   "quote": "while the near-compute A3 contrast shows the review signal alone, treated as advice, still amplifies 14/1800"
+  },
+  {
+   "name": "compute-budgeted naive loop",
+   "type": "Method",
+   "quote": "versus a compute-budgeted naive loop"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Fresh state-bound receipts",
+   "relation": "contrasts_with",
+   "target": "green tests",
+   "quote": "Fresh state-bound receipts gate release, not green tests",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets receipts against green tests (\"not green tests\")."
+  },
+  {
+   "source": "Release gate",
+   "relation": "uses",
+   "target": "receipt",
+   "quote": "a release gate should consume the receipt, not the badge",
+   "verifier": "supported",
+   "verifier_reason": "Quote says release gate should consume the receipt.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "paired trials",
+   "relation": "contrasts_with",
+   "target": "one green test run",
+   "quote": "Repeated paired trials and fresh state-bound receipts make the release gate honest: a gate built on one green test run will promote a green-but-wrong artifact",
+   "verifier": "supported",
+   "verifier_reason": "Paired trials/receipts contrasted with one green test run."
+  },
+  {
+   "source": "Gated review (A4)",
+   "relation": "measured_by",
+   "target": "visible-pass/hidden-fail amplification",
+   "quote": "The gated review (A4) reduced visible-pass/hidden-fail amplification from 31/1800 to 2/1800 injected cells versus a compute-budgeted naive loop",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports A4's reduction in visible-pass/hidden-fail amplification."
+  },
+  {
+   "source": "Gated review (A4)",
+   "relation": "improves_on",
+   "target": "compute-budgeted naive loop",
+   "quote": "The gated review (A4) reduced visible-pass/hidden-fail amplification from 31/1800 to 2/1800 injected cells versus a compute-budgeted naive loop",
+   "verifier": "supported",
+   "verifier_reason": "A4 reduced amplification versus compute-budgeted naive loop."
+  },
+  {
+   "source": "Near-compute A3 contrast",
+   "relation": "contrasts_with",
+   "target": "Gated review (A4)",
+   "quote": "The gated review (A4) reduced visible-pass/hidden-fail amplification from 31/1800 to 2/1800 injected cells versus a compute-budgeted naive loop, while the near-compute A3 contrast shows the review signal alone, treated as advice, still amplifies 14/1800",
+   "verifier": "supported",
+   "verifier_reason": "Near-compute A3 contrast is set against A4's reduction."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": [],
+ "note_sha_before_style_rewrite": "844fd53be677c951"
+}

@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-github-bradduy-wiki-knowledge-compiler-wiki-knowledge-compiler-turn-your-documents-into-a",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 914,
+ "completion_tokens": 628,
+ "reasoning_tokens": 530,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.9,
+ "completion_tokens_all": 628,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "retention decay",
+   "relation": "uses",
+   "target": "half-life",
+   "verdict": "supported",
+   "reason": "Quote defines retention decay via each page type's own half-life in days."
+  },
+  {
+   "id": 1,
+   "source": "/wiki-update",
+   "relation": "uses",
+   "target": "quality scores",
+   "verdict": "wrong_type",
+   "reason": "Quote says /wiki-update computes quality scores, not that it uses them."
+  }
+ ]
+}

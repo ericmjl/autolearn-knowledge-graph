@@ -1,0 +1,30 @@
+{
+ "note": "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 905,
+ "completion_tokens": 636,
+ "reasoning_tokens": 542,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.7,
+ "completion_tokens_all": 636,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GRPO resampling",
+   "relation": "part_of",
+   "target": "Trace-and-Amplify pipeline",
+   "verdict": "supported",
+   "reason": "Quote places GRPO resampling within the Trace-and-Amplify pipeline context."
+  },
+  {
+   "id": 1,
+   "source": "Instructed hacking",
+   "relation": "contrasts_with",
+   "target": "In-the-wild hacking",
+   "verdict": "supported",
+   "reason": "Quote contrasts instructed hacking with in-the-wild hacking."
+  }
+ ]
+}

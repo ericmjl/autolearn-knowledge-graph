@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-verification-trap-understanding-test-time-selection-failures-under-false-premises-in-code",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 994,
+ "completion_tokens": 1005,
+ "reasoning_tokens": 825,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.5,
+ "completion_tokens_all": 1005,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "gold-free predictor",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote says predictor reaches 0.846 AUROC, i.e. scored by AUROC."
+  },
+  {
+   "id": 1,
+   "source": "gold-free predictor",
+   "relation": "uses",
+   "target": "verifier-visible features",
+   "verdict": "supported",
+   "reason": "Quote says predictor uses verifier-visible features."
+  },
+  {
+   "id": 2,
+   "source": "premise-agnostic robustness auditors",
+   "relation": "part_of",
+   "target": "decoupled evidence",
+   "verdict": "co_mention",
+   "reason": "Auditors are given as examples of decoupled evidence, not as a component/stage."
+  },
+  {
+   "id": 3,
+   "source": "premise-agnostic robustness auditors",
+   "relation": "contrasts_with",
+   "target": "coupled scaling",
+   "verdict": "supported",
+   "reason": "\"whereas\" sets coupled scaling against premise-agnostic auditors."
+  }
+ ]
+}

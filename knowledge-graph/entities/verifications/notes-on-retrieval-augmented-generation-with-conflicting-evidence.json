@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-retrieval-augmented-generation-with-conflicting-evidence",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1126,
+ "completion_tokens": 1169,
+ "reasoning_tokens": 899,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.8,
+ "completion_tokens_all": 1169,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MADAM-RAG",
+   "relation": "improves_on",
+   "target": "Astute RAG",
+   "verdict": "supported",
+   "reason": "Quote explicitly says MADAM-RAG improves over Astute RAG."
+  },
+  {
+   "id": 1,
+   "source": "MADAM-RAG",
+   "relation": "evaluated_on",
+   "target": "RAMDocs",
+   "verdict": "supported",
+   "reason": "Quote says MADAM-RAG reaches a score on RAMDocs."
+  },
+  {
+   "id": 2,
+   "source": "MADAM-RAG",
+   "relation": "measured_by",
+   "target": "exact match",
+   "verdict": "supported",
+   "reason": "Quote says MADAM-RAG reaches 34.40 exact match."
+  },
+  {
+   "id": 3,
+   "source": "Llama3.3-70B-Instruct",
+   "relation": "evaluated_on",
+   "target": "RAMDocs",
+   "verdict": "co_mention",
+   "reason": "RAMDocs is attached to MADAM-RAG, not explicitly to Llama3.3-70B-Instruct."
+  },
+  {
+   "id": 4,
+   "source": "MADAM-RAG",
+   "relation": "uses",
+   "target": "Llama3.3-70B-Instruct",
+   "verdict": "supported",
+   "reason": "Quote says MADAM-RAG improves ... with Llama3.3-70B-Instruct."
+  },
+  {
+   "id": 5,
+   "source": "Llama3.3-70B-Instruct",
+   "relation": "measured_by",
+   "target": "exact match",
+   "verdict": "supported",
+   "reason": "Quote says Llama3.3-70B-Instruct scores 32.60 exact match."
+  }
+ ]
+}

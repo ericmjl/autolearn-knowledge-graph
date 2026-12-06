@@ -1,0 +1,94 @@
+{
+ "note": "held-out-tasks-still-share-one-protocol-so-harness-gains-need-protocol-stress-tests",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1381,
+ "completion_tokens": 1569,
+ "reasoning_tokens": 1125,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 35.8,
+ "completion_tokens_all": 1569,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CHASE",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Pro V2",
+   "verdict": "supported",
+   "reason": "Quote places CHASE on SWE-Bench Pro V2 certification tasks with a gain."
+  },
+  {
+   "id": 1,
+   "source": "HarnessEvolve",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Pro V2",
+   "verdict": "supported",
+   "reason": "Quote reports HarnessEvolve's gain on SWE-Bench Pro V2 certification tasks."
+  },
+  {
+   "id": 2,
+   "source": "CHASE",
+   "relation": "evaluated_on",
+   "target": "Syn-Ledger",
+   "verdict": "supported",
+   "reason": "Quote gives CHASE a Syn-Ledger score of 38.30%."
+  },
+  {
+   "id": 3,
+   "source": "HarnessEvolve",
+   "relation": "evaluated_on",
+   "target": "Syn-Ledger",
+   "verdict": "supported",
+   "reason": "Quote gives HarnessEvolve a Syn-Ledger score of 18.27%."
+  },
+  {
+   "id": 4,
+   "source": "CHASE",
+   "relation": "improves_on",
+   "target": "HarnessEvolve",
+   "verdict": "supported",
+   "reason": "Quote contrasts CHASE's 38.30% against HarnessEvolve's 18.27%."
+  },
+  {
+   "id": 5,
+   "source": "HarnessEvolve",
+   "relation": "measured_by",
+   "target": "gain",
+   "verdict": "supported",
+   "reason": "Quote reports HarnessEvolve's gain dropping from 8.57 to 3.81 points."
+  },
+  {
+   "id": 6,
+   "source": "CHASE",
+   "relation": "measured_by",
+   "target": "gain",
+   "verdict": "supported",
+   "reason": "Quote reports CHASE's gain as 10.48 of 11.43 points."
+  },
+  {
+   "id": 7,
+   "source": "held-out task scoring",
+   "relation": "contrasts_with",
+   "target": "protocol change",
+   "verdict": "supported",
+   "reason": "Quote contrasts protocol change exposing shortcuts with held-out scoring's blindness."
+  },
+  {
+   "id": 8,
+   "source": "shortcuts",
+   "relation": "contrasts_with",
+   "target": "protocol change",
+   "verdict": "co_mention",
+   "reason": "Quote mentions shortcuts and protocol change but does not assert contrast."
+  },
+  {
+   "id": 9,
+   "source": "protocol change",
+   "relation": "improves_on",
+   "target": "held-out task scoring",
+   "verdict": "supported",
+   "reason": "Quote says protocol change exposes shortcuts held-out scoring cannot see."
+  }
+ ]
+}

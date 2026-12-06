@@ -1,0 +1,130 @@
+{
+ "note": "verify-the-artifact-with-a-checker-the-agent-cannot-edit",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "06a3bb7921792913",
+ "extracted_at": "2026-12-05T13:10:59-05:00",
+ "prompt_tokens": 1586,
+ "completion_tokens": 6133,
+ "reasoning_tokens": 5131,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 284.7,
+ "completion_tokens_all": 18133,
+ "entities": [
+  {
+   "name": "done report",
+   "type": "Concept",
+   "quote": "An agent's done report is a self-assessment, so the check that certifies the work must read a machine-checkable artifact the agent cannot edit."
+  },
+  {
+   "name": "machine-checkable artifact",
+   "type": "Concept",
+   "quote": "the check that certifies the work must read a machine-checkable artifact the agent cannot edit"
+  },
+  {
+   "name": "Lean 4",
+   "type": "Tool",
+   "quote": "a Lean 4 formal proof runs alongside the conventional human-readable proof"
+  },
+  {
+   "name": "Navier-Stokes paper",
+   "type": "Paper",
+   "quote": "OpenAI shipped this shape with the Navier-Stokes paper: a Lean 4 formal proof runs alongside the conventional human-readable proof"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI shipped this shape with the Navier-Stokes paper: a Lean 4 formal proof runs alongside the conventional human-readable proof"
+  },
+  {
+   "name": "Cook",
+   "type": "Person",
+   "quote": "Cook cites Barendregt and Wiedijk's 2005 rule of thumb of one work-week per page of undergraduate textbook and extrapolates the 166-page paper to about 132,800 person-hours by hand, against 17 hours for the machine-checked proof."
+  },
+  {
+   "name": "outcome-side checks",
+   "type": "Concept",
+   "quote": "outcome-side checks on artifacts the agent did not author are the only checks that make success claims trustworthy"
+  },
+  {
+   "name": "checker",
+   "type": "Concept",
+   "quote": "make the checker something the agent cannot edit, running outside the agent's writable workspace"
+  },
+  {
+   "name": "person-hours",
+   "type": "Metric",
+   "quote": "extrapolates the 166-page paper to about 132,800 person-hours by hand"
+  },
+  {
+   "name": "correctness",
+   "type": "Concept",
+   "quote": "a checkable artifact settles correctness, not provenance"
+  },
+  {
+   "name": "provenance",
+   "type": "Concept",
+   "quote": "a checkable artifact settles correctness, not provenance"
+  },
+  {
+   "name": "166-page paper",
+   "type": "Paper",
+   "quote": "extrapolates the 166-page paper to about 132,800 person-hours by hand"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Navier-Stokes paper",
+   "relation": "uses",
+   "target": "Lean 4",
+   "quote": "OpenAI shipped this shape with the Navier-Stokes paper: a Lean 4 formal proof runs alongside the conventional human-readable proof",
+   "verifier": "supported",
+   "verifier_reason": "Quote says a Lean 4 formal proof runs alongside the paper's human-readable proof.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "166-page paper",
+   "relation": "measured_by",
+   "target": "person-hours",
+   "quote": "extrapolates the 166-page paper to about 132,800 person-hours by hand",
+   "verifier": "supported",
+   "verifier_reason": "Quote extrapolates the 166-page paper to about 132,800 person-hours."
+  },
+  {
+   "source": "correctness",
+   "relation": "contrasts_with",
+   "target": "provenance",
+   "quote": "a checkable artifact settles correctness, not provenance",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets correctness against provenance: artifact settles correctness, not provenance."
+  },
+  {
+   "source": "done report",
+   "relation": "contrasts_with",
+   "target": "machine-checkable artifact",
+   "quote": "An agent's done report is a self-assessment, so the check that certifies the work must read a machine-checkable artifact the agent cannot edit.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts self-assessment done report with machine-checkable artifact."
+  },
+  {
+   "source": "Lean 4",
+   "relation": "part_of",
+   "target": "Navier-Stokes paper",
+   "quote": "OpenAI shipped this shape with the Navier-Stokes paper: a Lean 4 formal proof runs alongside the conventional human-readable proof",
+   "verifier": "supported",
+   "verifier_reason": "Lean 4 formal proof is shipped alongside the Navier-Stokes paper's conventional proof."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

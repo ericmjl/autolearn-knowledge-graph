@@ -1,0 +1,122 @@
+{
+ "note": "gold-set-drift-signals-re-baseline-the-eval-itself-not-just-the-model",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "0c0dabcf39df7dbb",
+ "extracted_at": "2026-12-04T21:13:24-05:00",
+ "seconds": 441.7,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 5557,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Gold-set drift",
+   "type": "Concept",
+   "quote": "Gold-set drift signals re-baseline the eval itself, not just the model"
+  },
+  {
+   "name": "gold drift guide",
+   "type": "Paper",
+   "quote": "According to the gold drift guide, three signals catch the rot"
+  },
+  {
+   "name": "blind-relabel flip rate",
+   "type": "Metric",
+   "quote": "blind-relabel flip rate under 8 percent"
+  },
+  {
+   "name": "Jensen-Shannon divergence",
+   "type": "Metric",
+   "quote": "Jensen-Shannon divergence under 0.4 between gold-set intents and 14 days of production intents"
+  },
+  {
+   "name": "kappa decay",
+   "type": "Metric",
+   "quote": "kappa decay under 0.05 between the same pinned judge snapshot run 30 days apart"
+  },
+  {
+   "name": "drift card",
+   "type": "Concept",
+   "quote": "regenerates a signed drift card"
+  },
+  {
+   "name": "CI",
+   "type": "Tool",
+   "quote": "CI rejects model-swap PRs whose card is more than 35 days old"
+  },
+  {
+   "name": "model-swap PRs",
+   "type": "Concept",
+   "quote": "CI rejects model-swap PRs whose card is more than 35 days old"
+  },
+  {
+   "name": "deletion ledger",
+   "type": "Tool",
+   "quote": "the deletion ledger forces every removed case to carry a recorded rationale"
+  },
+  {
+   "name": "gold set",
+   "type": "Dataset",
+   "quote": "rebuild the gold set from the trailing 30 days of production"
+  }
+ ],
+ "relations": [
+  {
+   "source": "CI",
+   "relation": "uses",
+   "target": "drift card",
+   "quote": "A monthly 60-to-90-minute ritual (mine, relabel, diff) regenerates a signed drift card, and CI rejects model-swap PRs whose card is more than 35 days old.",
+   "verifier": "supported",
+   "verifier_reason": "CI rejects PRs based on the drift card's age.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "model-swap PRs",
+   "relation": "depends_on",
+   "target": "drift card",
+   "quote": "A monthly 60-to-90-minute ritual (mine, relabel, diff) regenerates a signed drift card, and CI rejects model-swap PRs whose card is more than 35 days old.",
+   "verifier": "supported",
+   "verifier_reason": "Model-swap PRs are rejected unless their drift card is fresh."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "gold drift guide",
+   "relation": "uses",
+   "target": "blind-relabel flip rate",
+   "quote": "According to the gold drift guide, three signals catch the rot: blind-relabel flip rate under 8 percent",
+   "verifier": "co_mention",
+   "verifier_reason": "Guide lists blind-relabel flip rate as a signal, not clearly uses it.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "gold drift guide",
+   "relation": "uses",
+   "target": "Jensen-Shannon divergence",
+   "quote": "According to the gold drift guide, three signals catch the rot: blind-relabel flip rate under 8 percent, Jensen-Shannon divergence under 0.4",
+   "verifier": "co_mention",
+   "verifier_reason": "Guide lists Jensen-Shannon divergence as a signal, not clearly uses it.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "gold drift guide",
+   "relation": "uses",
+   "target": "kappa decay",
+   "quote": "According to the gold drift guide, three signals catch the rot: blind-relabel flip rate under 8 percent, Jensen-Shannon divergence under 0.4 between gold-set intents and 14 days of production intents, and kappa decay under 0.05",
+   "verifier": "co_mention",
+   "verifier_reason": "Guide lists kappa decay as a signal, not clearly uses it.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

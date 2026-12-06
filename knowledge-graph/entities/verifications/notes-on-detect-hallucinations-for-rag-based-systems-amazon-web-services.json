@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-detect-hallucinations-for-rag-based-systems-amazon-web-services",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 995,
+ "completion_tokens": 562,
+ "reasoning_tokens": 410,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.4,
+ "completion_tokens_all": 562,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "token similarity",
+   "relation": "uses",
+   "target": "BLEU",
+   "verdict": "supported",
+   "reason": "Quote says token similarity counts shared tokens and BLEU."
+  },
+  {
+   "id": 1,
+   "source": "semantic similarity",
+   "relation": "uses",
+   "target": "cosine similarity",
+   "verdict": "supported",
+   "reason": "Quote explicitly states semantic similarity uses cosine similarity."
+  },
+  {
+   "id": 2,
+   "source": "LLM prompt-based detector",
+   "relation": "measured_by",
+   "target": "precision",
+   "verdict": "supported",
+   "reason": "Quote says detector beats other methods on precision."
+  },
+  {
+   "id": 3,
+   "source": "LLM prompt-based detector",
+   "relation": "contrasts_with",
+   "target": "semantic similarity",
+   "verdict": "supported",
+   "reason": "Quote contrasts LLM prompt-based detector with semantic similarity detector."
+  }
+ ]
+}

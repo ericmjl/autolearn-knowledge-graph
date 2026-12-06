@@ -1,0 +1,131 @@
+{
+ "note": "notes-on-meta-harness-end-to-end-optimization-of-model-harnesses",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4f643bde79f85526",
+ "extracted_at": "2026-12-05T06:40:49-05:00",
+ "prompt_tokens": 1671,
+ "completion_tokens": 4224,
+ "reasoning_tokens": 3226,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 77.0,
+ "completion_tokens_all": 4224,
+ "entities": [
+  {
+   "name": "Meta-Harness",
+   "type": "Method",
+   "quote": "Meta-Harness, by Yoonho Lee et al., optimizes the full coding harness"
+  },
+  {
+   "name": "Yoonho Lee",
+   "type": "Person",
+   "quote": "Meta-Harness, by Yoonho Lee et al., optimizes the full coding harness"
+  },
+  {
+   "name": "OpenEvolve",
+   "type": "Method",
+   "quote": "Meta-Harness matches the final accuracy of OpenEvolve and TTT-Discover (with PUCT selection) at 10x fewer evaluations"
+  },
+  {
+   "name": "TTT-Discover",
+   "type": "Method",
+   "quote": "Meta-Harness matches the final accuracy of OpenEvolve and TTT-Discover (with PUCT selection) at 10x fewer evaluations"
+  },
+  {
+   "name": "PUCT",
+   "type": "Method",
+   "quote": "TTT-Discover (with PUCT selection)"
+  },
+  {
+   "name": "Terminus-KIRA",
+   "type": "Tool",
+   "quote": "Starting from Terminus-KIRA at 28.5%, Meta-Harness reaches 46.5% by iteration 7"
+  },
+  {
+   "name": "TerminalBench-2",
+   "type": "Dataset",
+   "quote": "TerminalBench-2 evaluates LLM agents on 89 Dockerized tasks"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "Meta-Harness matches OpenEvolve and TTT-Discover accuracy with 10x fewer evaluations"
+  },
+  {
+   "name": "binary pass/fail grading",
+   "type": "Metric",
+   "quote": "TerminalBench-2 evaluates LLM agents on 89 Dockerized tasks spanning code translation, distributed ML setup, systems programming, bioinformatics, and cryptanalysis, with binary pass/fail grading and 5 independent trials per task"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Meta-Harness",
+   "relation": "proposed_by",
+   "target": "Yoonho Lee",
+   "quote": "Meta-Harness, by Yoonho Lee et al., optimizes the full coding harness",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Meta-Harness is by Yoonho Lee et al."
+  },
+  {
+   "source": "Meta-Harness",
+   "relation": "improves_on",
+   "target": "OpenEvolve",
+   "quote": "Meta-Harness matches the final accuracy of OpenEvolve and TTT-Discover (with PUCT selection) at 10x fewer evaluations, and its final accuracy surpasses theirs by more than 10 points",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Meta-Harness surpasses OpenEvolve accuracy by >10 points."
+  },
+  {
+   "source": "Meta-Harness",
+   "relation": "improves_on",
+   "target": "TTT-Discover",
+   "quote": "Meta-Harness matches the final accuracy of OpenEvolve and TTT-Discover (with PUCT selection) at 10x fewer evaluations, and its final accuracy surpasses theirs by more than 10 points",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Meta-Harness surpasses TTT-Discover accuracy by >10 points."
+  },
+  {
+   "source": "TTT-Discover",
+   "relation": "uses",
+   "target": "PUCT",
+   "quote": "TTT-Discover (with PUCT selection)",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says TTT-Discover with PUCT selection.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Meta-Harness",
+   "relation": "improves_on",
+   "target": "Terminus-KIRA",
+   "quote": "Starting from Terminus-KIRA at 28.5%, Meta-Harness reaches 46.5% by iteration 7",
+   "verifier": "supported",
+   "verifier_reason": "Quote shows improvement from 28.5% to 46.5%."
+  },
+  {
+   "source": "Meta-Harness",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Meta-Harness matches OpenEvolve and TTT-Discover accuracy with 10x fewer evaluations",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares Meta-Harness accuracy with others."
+  },
+  {
+   "source": "TerminalBench-2",
+   "relation": "measured_by",
+   "target": "binary pass/fail grading",
+   "quote": "TerminalBench-2 evaluates LLM agents on 89 Dockerized tasks spanning code translation, distributed ML setup, systems programming, bioinformatics, and cryptanalysis, with binary pass/fail grading and 5 independent trials per task",
+   "verifier": "supported",
+   "verifier_reason": "Quote states TerminalBench-2 uses binary pass/fail grading."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

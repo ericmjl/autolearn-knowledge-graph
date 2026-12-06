@@ -1,0 +1,22 @@
+{
+ "note": "a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 859,
+ "completion_tokens": 251,
+ "reasoning_tokens": 192,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.4,
+ "completion_tokens_all": 251,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "IRIS",
+   "relation": "evaluated_on",
+   "target": "Qwen3",
+   "verdict": "co_mention",
+   "reason": "Qwen3 is a model family/ladder, not a benchmark; quote only places IRIS on it."
+  }
+ ]
+}
