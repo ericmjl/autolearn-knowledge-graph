@@ -10794,7 +10794,8 @@
    "name": "DeepSeek V4 Flash",
    "type": "Tool",
    "aliases": [
-    "DeepSeek-V4.1-Flash"
+    "DeepSeek-V4.1-Flash",
+    "DeepSeek-V4-Flash"
    ],
    "status": "auto"
   },
@@ -27301,6 +27302,114 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "task-specific-harness": {
+   "name": "task-specific harness",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "competence-range": {
+   "name": "competence range",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hsi": {
+   "name": "HSI",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "meta-evolver": {
+   "name": "meta-evolver",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lower-confidence-bound-reward": {
+   "name": "lower-confidence-bound reward",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "babyai": {
+   "name": "BabyAI",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "crafter": {
+   "name": "Crafter",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "textworld": {
+   "name": "TextWorld",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "minihack": {
+   "name": "MiniHack",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "babaisai": {
+   "name": "BabaIsAI",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "breakstop": {
+   "name": "BreakStop",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "goto": {
+   "name": "GoTo",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evolver": {
+   "name": "evolver",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-harness": {
+   "name": "task harness",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "balrog": {
+   "name": "BALROG",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nle": {
+   "name": "NLE",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "progress": {
+   "name": "Progress",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "execution-feedback": {
+   "name": "execution feedback",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -38446,6 +38555,46 @@
    "string": 0.769,
    "cosine": 0.771,
    "note": "subagent-reports-are-auditable-only-against-the-transcript",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "task-specific harness",
+   "b": "Task-specific evals",
+   "b_id": "task-specific-evals",
+   "string": 0.769,
+   "cosine": 0.746,
+   "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Crafter",
+   "b": "CREATE",
+   "b_id": "create",
+   "string": 0.769,
+   "cosine": 0.615,
+   "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "evolver",
+   "b": "evolved agents",
+   "b_id": "evolved-agents",
+   "string": 0.857,
+   "cosine": 0.802,
+   "note": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "task harness",
+   "b": "50-task harness",
+   "b_id": "50-task-harness",
+   "string": 0.889,
+   "cosine": 0.863,
+   "note": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

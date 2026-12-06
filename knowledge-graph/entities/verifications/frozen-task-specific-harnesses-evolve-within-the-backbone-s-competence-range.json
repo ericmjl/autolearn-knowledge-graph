@@ -1,0 +1,38 @@
+{
+ "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 1009,
+ "completion_tokens": 517,
+ "reasoning_tokens": 375,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.9,
+ "completion_tokens_all": 517,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "HSI",
+   "relation": "uses",
+   "target": "meta-evolver",
+   "verdict": "supported",
+   "reason": "Quote says HSI lets a meta-evolver rewrite the evolver's strategy."
+  },
+  {
+   "id": 1,
+   "source": "BreakStop",
+   "relation": "part_of",
+   "target": "BabaIsAI",
+   "verdict": "co_mention",
+   "reason": "BreakStop is an unseen task mentioned with BabaIsAI, not a component."
+  },
+  {
+   "id": 2,
+   "source": "GoTo",
+   "relation": "part_of",
+   "target": "BabaIsAI",
+   "verdict": "co_mention",
+   "reason": "GoTo is an unseen task mentioned with BabaIsAI, not a component."
+  }
+ ]
+}

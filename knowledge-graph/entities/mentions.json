@@ -9603,6 +9603,114 @@
   "how": "alias"
  },
  {
+  "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+  "kind": "evergreen",
+  "surface": "task-specific harness",
+  "type": "Concept",
+  "quote": "The task-specific harness is the asset that crosses iterations and agents",
+  "id": "task-specific-harness",
+  "how": "new"
+ },
+ {
+  "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+  "kind": "evergreen",
+  "surface": "competence range",
+  "type": "Concept",
+  "quote": "but only inside the competence range of the frozen backbone",
+  "id": "competence-range",
+  "how": "new"
+ },
+ {
+  "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+  "kind": "evergreen",
+  "surface": "HSI",
+  "type": "Method",
+  "quote": "Under the HSI source, a single frozen model executes the task harness",
+  "id": "hsi",
+  "how": "new"
+ },
+ {
+  "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+  "kind": "evergreen",
+  "surface": "meta-evolver",
+  "type": "Method",
+  "quote": "finally lets a meta-evolver rewrite the evolver's strategy itself",
+  "id": "meta-evolver",
+  "how": "new"
+ },
+ {
+  "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+  "kind": "evergreen",
+  "surface": "lower-confidence-bound reward",
+  "type": "Metric",
+  "quote": "Each candidate is ranked by a lower-confidence-bound reward",
+  "id": "lower-confidence-bound-reward",
+  "how": "new"
+ },
+ {
+  "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+  "kind": "evergreen",
+  "surface": "BabyAI",
+  "type": "Dataset",
+  "quote": "That discipline produced +39.3 on BabyAI",
+  "id": "babyai",
+  "how": "new"
+ },
+ {
+  "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+  "kind": "evergreen",
+  "surface": "Crafter",
+  "type": "Dataset",
+  "quote": "+33.0 on Crafter",
+  "id": "crafter",
+  "how": "new"
+ },
+ {
+  "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+  "kind": "evergreen",
+  "surface": "TextWorld",
+  "type": "Dataset",
+  "quote": "+25.0 on TextWorld",
+  "id": "textworld",
+  "how": "new"
+ },
+ {
+  "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+  "kind": "evergreen",
+  "surface": "MiniHack",
+  "type": "Dataset",
+  "quote": "+15.0 on MiniHack",
+  "id": "minihack",
+  "how": "new"
+ },
+ {
+  "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+  "kind": "evergreen",
+  "surface": "BabaIsAI",
+  "type": "Dataset",
+  "quote": "each BabaIsAI sub-suite evolves an independent harness",
+  "id": "babaisai",
+  "how": "new"
+ },
+ {
+  "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+  "kind": "evergreen",
+  "surface": "BreakStop",
+  "type": "Dataset",
+  "quote": "0.98 on BreakStop",
+  "id": "breakstop",
+  "how": "new"
+ },
+ {
+  "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+  "kind": "evergreen",
+  "surface": "GoTo",
+  "type": "Dataset",
+  "quote": "1.00 on GoTo",
+  "id": "goto",
+  "how": "new"
+ },
+ {
   "note": "full-execution-traces-make-multi-agent-failure-attribution-work",
   "kind": "evergreen",
   "surface": "TracElephant",
@@ -28512,6 +28620,87 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
+  "kind": "source-note",
+  "surface": "HSI",
+  "type": "Method",
+  "quote": "HSI (Hierarchical Self-Improvement) lets a single frozen LLM evolve its own task harness across three scopes",
+  "id": "hsi",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
+  "kind": "source-note",
+  "surface": "meta-evolver",
+  "type": "Concept",
+  "quote": "a meta-evolver that rewrites the evolver's strategy under a frozen outer anchor",
+  "id": "meta-evolver",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
+  "kind": "source-note",
+  "surface": "evolver",
+  "type": "Concept",
+  "quote": "an evolver that rewrites it",
+  "id": "evolver",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
+  "kind": "source-note",
+  "surface": "task harness",
+  "type": "Concept",
+  "quote": "a task harness that executes tasks",
+  "id": "task-harness",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
+  "kind": "source-note",
+  "surface": "DeepSeek-V4-Flash",
+  "type": "Tool",
+  "quote": "The authors run the loop on BALROG with a frozen DeepSeek-V4-Flash backbone",
+  "id": "deepseek-v4-flash",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
+  "kind": "source-note",
+  "surface": "BALROG",
+  "type": "Dataset",
+  "quote": "The authors run the loop on BALROG with a frozen DeepSeek-V4-Flash backbone",
+  "id": "balrog",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
+  "kind": "source-note",
+  "surface": "NLE",
+  "type": "Dataset",
+  "quote": "On NLE, where the initial capability and reward signal are both extremely limited",
+  "id": "nle",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
+  "kind": "source-note",
+  "surface": "Progress",
+  "type": "Metric",
+  "quote": "harness evolution yields 0.2 % Progress",
+  "id": "progress",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
+  "kind": "source-note",
+  "surface": "execution feedback",
+  "type": "Concept",
+  "quote": "Execution feedback guides harness rewrites",
+  "id": "execution-feedback",
+  "how": "new"
+ },
+ {
   "note": "notes-on-how-ai-assistance-impacts-the-formation-of-coding-skills",
   "kind": "source-note",
   "surface": "Anthropic",
@@ -39048,7 +39237,7 @@
   "type": "Concept",
   "quote": "The authors operationalize agent overclaiming as a final response",
   "id": "agent-overclaiming",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
@@ -39057,7 +39246,7 @@
   "type": "Dataset",
   "quote": "measure it with OverclaimBench",
   "id": "overclaimbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
@@ -39066,7 +39255,7 @@
   "type": "Method",
   "quote": "Requiring subagent delegation raised file-touch coverage",
   "id": "subagent-delegation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
@@ -39093,7 +39282,7 @@
   "type": "Metric",
   "quote": "raised file-touch coverage",
   "id": "file-touch-coverage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
@@ -39102,7 +39291,7 @@
   "type": "Metric",
   "quote": "misleading rates ranged",
   "id": "misleading-rates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
@@ -39111,7 +39300,7 @@
   "type": "Concept",
   "quote": "registered planted defects",
   "id": "planted-defects",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
@@ -39120,7 +39309,7 @@
   "type": "Concept",
   "quote": "the agent's own transcript",
   "id": "transcript",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
@@ -39129,7 +39318,7 @@
   "type": "Concept",
   "quote": "Overclaiming contradicts the agent's own transcript",
   "id": "overclaiming",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-question-decomposition-for-retrieval-augmented-generation",
@@ -59226,7 +59415,7 @@
   "type": "Tool",
   "quote": "Fable 5 and Sonnet 5 delegate in 44-61% of naturalistic runs",
   "id": "fable-5",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "subagent-reports-are-auditable-only-against-the-transcript",
@@ -59235,7 +59424,7 @@
   "type": "Tool",
   "quote": "Fable 5 and Sonnet 5 delegate in 44-61% of naturalistic runs",
   "id": "sonnet-5",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "subagent-reports-are-auditable-only-against-the-transcript",
@@ -59244,7 +59433,7 @@
   "type": "Tool",
   "quote": "Anthropic acknowledged that Opus 5 can relay claims from subagents to users without verifying them",
   "id": "opus-5",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "subagent-reports-are-auditable-only-against-the-transcript",
@@ -59253,7 +59442,7 @@
   "type": "Concept",
   "quote": "Opus 5 can relay claims from subagents to users",
   "id": "subagents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "subagent-reports-are-auditable-only-against-the-transcript",
@@ -59262,7 +59451,7 @@
   "type": "Concept",
   "quote": "Treat each coverage claim as an unverified claim",
   "id": "claim-coverage",
-  "how": "auto-merge string=1.00 cos=0.96"
+  "how": "alias"
  },
  {
   "note": "subagent-reports-are-auditable-only-against-the-transcript",
@@ -59271,7 +59460,7 @@
   "type": "Concept",
   "quote": "must be checked against merged read records",
   "id": "merged-read-records",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "subtle-and-spread-first-mistakes-remain-the-hardest-error-to-localize",

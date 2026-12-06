@@ -1,0 +1,123 @@
+{
+ "note": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "48a3001d2def43ef",
+ "extracted_at": "2026-12-06T18:12:00-05:00",
+ "prompt_tokens": 1617,
+ "completion_tokens": 4550,
+ "reasoning_tokens": 3599,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 266.9,
+ "completion_tokens_all": 16550,
+ "entities": [
+  {
+   "name": "HSI",
+   "type": "Method",
+   "quote": "HSI (Hierarchical Self-Improvement) lets a single frozen LLM evolve its own task harness across three scopes"
+  },
+  {
+   "name": "meta-evolver",
+   "type": "Concept",
+   "quote": "a meta-evolver that rewrites the evolver's strategy under a frozen outer anchor"
+  },
+  {
+   "name": "evolver",
+   "type": "Concept",
+   "quote": "an evolver that rewrites it"
+  },
+  {
+   "name": "task harness",
+   "type": "Concept",
+   "quote": "a task harness that executes tasks"
+  },
+  {
+   "name": "DeepSeek-V4-Flash",
+   "type": "Tool",
+   "quote": "The authors run the loop on BALROG with a frozen DeepSeek-V4-Flash backbone"
+  },
+  {
+   "name": "BALROG",
+   "type": "Dataset",
+   "quote": "The authors run the loop on BALROG with a frozen DeepSeek-V4-Flash backbone"
+  },
+  {
+   "name": "NLE",
+   "type": "Dataset",
+   "quote": "On NLE, where the initial capability and reward signal are both extremely limited"
+  },
+  {
+   "name": "Progress",
+   "type": "Metric",
+   "quote": "harness evolution yields 0.2 % Progress"
+  },
+  {
+   "name": "execution feedback",
+   "type": "Concept",
+   "quote": "Execution feedback guides harness rewrites"
+  }
+ ],
+ "relations": [
+  {
+   "source": "meta-evolver",
+   "relation": "part_of",
+   "target": "HSI",
+   "quote": "HSI (Hierarchical Self-Improvement) lets a single frozen LLM evolve its own task harness across three scopes: a task harness that executes tasks, an evolver that rewrites it, and a meta-evolver that rewrites the evolver's strategy under a frozen outer anchor.",
+   "verifier": "supported",
+   "verifier_reason": "HSI spans three scopes including meta-evolver."
+  },
+  {
+   "source": "evolver",
+   "relation": "part_of",
+   "target": "HSI",
+   "quote": "HSI (Hierarchical Self-Improvement) lets a single frozen LLM evolve its own task harness across three scopes: a task harness that executes tasks, an evolver that rewrites it, and a meta-evolver that rewrites the evolver's strategy under a frozen outer anchor.",
+   "verifier": "supported",
+   "verifier_reason": "HSI spans three scopes including evolver."
+  },
+  {
+   "source": "task harness",
+   "relation": "part_of",
+   "target": "HSI",
+   "quote": "HSI (Hierarchical Self-Improvement) lets a single frozen LLM evolve its own task harness across three scopes: a task harness that executes tasks, an evolver that rewrites it, and a meta-evolver that rewrites the evolver's strategy under a frozen outer anchor.",
+   "verifier": "supported",
+   "verifier_reason": "HSI spans three scopes including task harness."
+  },
+  {
+   "source": "DeepSeek-V4-Flash",
+   "relation": "evaluated_on",
+   "target": "BALROG",
+   "quote": "The authors run the loop on BALROG with a frozen DeepSeek-V4-Flash backbone",
+   "verifier": "supported",
+   "verifier_reason": "Loop run on BALROG with frozen DeepSeek-V4-Flash backbone."
+  },
+  {
+   "source": "NLE",
+   "relation": "measured_by",
+   "target": "Progress",
+   "quote": "On NLE, where the initial capability and reward signal are both extremely limited, harness evolution yields 0.2 % Progress",
+   "verifier": "supported",
+   "verifier_reason": "On NLE, harness evolution yields 0.2% Progress."
+  },
+  {
+   "source": "HSI",
+   "relation": "uses",
+   "target": "execution feedback",
+   "quote": "Execution feedback guides harness rewrites. Harness modifications are difficult to evaluate from static inspection alone, so HSI fixes the task-injection interface and evaluates candidate versions through interaction rather than code-level heuristics.",
+   "verifier": "supported",
+   "verifier_reason": "Execution feedback guides harness rewrites; HSI evaluates via interaction.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

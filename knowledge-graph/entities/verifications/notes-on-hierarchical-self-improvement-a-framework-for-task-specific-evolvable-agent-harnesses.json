@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1216,
+ "completion_tokens": 1083,
+ "reasoning_tokens": 844,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.6,
+ "completion_tokens_all": 1083,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "meta-evolver",
+   "relation": "part_of",
+   "target": "HSI",
+   "verdict": "supported",
+   "reason": "HSI spans three scopes including meta-evolver."
+  },
+  {
+   "id": 1,
+   "source": "evolver",
+   "relation": "part_of",
+   "target": "HSI",
+   "verdict": "supported",
+   "reason": "HSI spans three scopes including evolver."
+  },
+  {
+   "id": 2,
+   "source": "task harness",
+   "relation": "part_of",
+   "target": "HSI",
+   "verdict": "supported",
+   "reason": "HSI spans three scopes including task harness."
+  },
+  {
+   "id": 3,
+   "source": "DeepSeek-V4-Flash",
+   "relation": "evaluated_on",
+   "target": "BALROG",
+   "verdict": "supported",
+   "reason": "Loop run on BALROG with frozen DeepSeek-V4-Flash backbone."
+  },
+  {
+   "id": 4,
+   "source": "NLE",
+   "relation": "measured_by",
+   "target": "Progress",
+   "verdict": "supported",
+   "reason": "On NLE, harness evolution yields 0.2% Progress."
+  },
+  {
+   "id": 5,
+   "source": "HSI",
+   "relation": "uses",
+   "target": "execution feedback",
+   "verdict": "supported",
+   "reason": "Execution feedback guides harness rewrites; HSI evaluates via interaction."
+  }
+ ]
+}

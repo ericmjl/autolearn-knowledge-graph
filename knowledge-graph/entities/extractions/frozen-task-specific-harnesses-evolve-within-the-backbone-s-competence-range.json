@@ -1,0 +1,126 @@
+{
+ "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1cb56248cc75e93d",
+ "extracted_at": "2026-12-06T18:12:36-05:00",
+ "prompt_tokens": 1614,
+ "completion_tokens": 6042,
+ "reasoning_tokens": 5226,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 303.1,
+ "completion_tokens_all": 18042,
+ "entities": [
+  {
+   "name": "task-specific harness",
+   "type": "Concept",
+   "quote": "The task-specific harness is the asset that crosses iterations and agents"
+  },
+  {
+   "name": "competence range",
+   "type": "Concept",
+   "quote": "but only inside the competence range of the frozen backbone"
+  },
+  {
+   "name": "HSI",
+   "type": "Method",
+   "quote": "Under the HSI source, a single frozen model executes the task harness"
+  },
+  {
+   "name": "meta-evolver",
+   "type": "Method",
+   "quote": "finally lets a meta-evolver rewrite the evolver's strategy itself"
+  },
+  {
+   "name": "lower-confidence-bound reward",
+   "type": "Metric",
+   "quote": "Each candidate is ranked by a lower-confidence-bound reward"
+  },
+  {
+   "name": "BabyAI",
+   "type": "Dataset",
+   "quote": "That discipline produced +39.3 on BabyAI"
+  },
+  {
+   "name": "Crafter",
+   "type": "Dataset",
+   "quote": "+33.0 on Crafter"
+  },
+  {
+   "name": "TextWorld",
+   "type": "Dataset",
+   "quote": "+25.0 on TextWorld"
+  },
+  {
+   "name": "MiniHack",
+   "type": "Dataset",
+   "quote": "+15.0 on MiniHack"
+  },
+  {
+   "name": "BabaIsAI",
+   "type": "Dataset",
+   "quote": "each BabaIsAI sub-suite evolves an independent harness"
+  },
+  {
+   "name": "BreakStop",
+   "type": "Dataset",
+   "quote": "0.98 on BreakStop"
+  },
+  {
+   "name": "GoTo",
+   "type": "Dataset",
+   "quote": "1.00 on GoTo"
+  }
+ ],
+ "relations": [
+  {
+   "source": "HSI",
+   "relation": "uses",
+   "target": "meta-evolver",
+   "quote": "Under the HSI source, a single frozen model executes the task harness with reasoning disabled, then rewrites it through an evolver scoped by a frozen outer anchor, and finally lets a meta-evolver rewrite the evolver's strategy itself.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says HSI lets a meta-evolver rewrite the evolver's strategy.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "task-specific harness",
+    "relation": "depends_on",
+    "target": "competence range",
+    "quote": "Frozen task-specific harnesses evolve within the backbone's competence range"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "BreakStop",
+   "relation": "part_of",
+   "target": "BabaIsAI",
+   "quote": "each BabaIsAI sub-suite evolves an independent harness, and the evolved harness generalizes to unseen tasks: 0.98 on BreakStop and 1.00 on GoTo",
+   "verifier": "co_mention",
+   "verifier_reason": "BreakStop is an unseen task mentioned with BabaIsAI, not a component."
+  },
+  {
+   "source": "GoTo",
+   "relation": "part_of",
+   "target": "BabaIsAI",
+   "quote": "each BabaIsAI sub-suite evolves an independent harness, and the evolved harness generalizes to unseen tasks: 0.98 on BreakStop and 1.00 on GoTo",
+   "verifier": "co_mention",
+   "verifier_reason": "GoTo is an unseen task mentioned with BabaIsAI, not a component."
+  }
+ ]
+}

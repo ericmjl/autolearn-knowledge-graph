@@ -5760,6 +5760,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages place A/B testing as the highest-cost layer, reserved for significant changes, above unit tests and model/human eval."
   },
+  "babaisai": {
+   "evidence_quote": "each BabaIsAI sub-suite evolves an independent harness",
+   "generated_at": "2026-12-06T18:22:35-05:00",
+   "input_hash": "ea6c2dcbf999f4dc",
+   "model": "inkling-2-mini",
+   "name": "BabaIsAI",
+   "prompt_version": "d4",
+   "source_notes": [
+    "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range"
+   ],
+   "text": "BabaIsAI is a dataset whose sub-suites each evolve an independent harness, used to test whether evolved harnesses generalize to unseen tasks.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage says each BabaIsAI sub-suite evolves an independent harness and reports generalization to unseen tasks."
+  },
+  "babyai": {
+   "evidence_quote": "That discipline produced +39.3 on BabyAI",
+   "generated_at": "2026-12-06T18:23:00-05:00",
+   "input_hash": "e0d073d15254f280",
+   "model": "inkling-2-mini",
+   "name": "BabyAI",
+   "prompt_version": "d4",
+   "source_notes": [
+    "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range"
+   ],
+   "text": "BabyAI is a benchmark suite used to measure harness-evolution gains.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists BabyAI among suites where harness-evolution gains are measured (+39.3, 81.3 vs 77.3)."
+  },
   "backdoor": {
    "generated_at": "2026-12-05T13:32:04-05:00",
    "input_hash": "880c0703920decaa",
@@ -5880,6 +5910,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage says balanced prompt edits are scored by Scott's π with paired bootstrap intervals and a separate uncurated validation split."
+  },
+  "balrog": {
+   "generated_at": "2026-12-06T18:23:00-05:00",
+   "input_hash": "bf314649c3caa35b",
+   "model": "inkling-2-mini",
+   "name": "BALROG",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "band-mechanism": {
    "evidence_quote": "the band mechanism is a cheap calibrated decision model that routes only the uncertain band to a frontier judge",
@@ -7373,6 +7417,20 @@
    ],
    "text": "",
    "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "breakstop": {
+   "generated_at": "2026-12-06T18:23:00-05:00",
+   "input_hash": "6f017e1f47930177",
+   "model": "inkling-2-mini",
+   "name": "BreakStop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range"
+   ],
+   "text": "",
+   "type": "Dataset",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -11346,6 +11404,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines the non-regression gate as a compensation-layer regulator holding the harness in a trust region."
   },
+  "competence-range": {
+   "evidence_quote": "but only inside the competence range of the frozen backbone",
+   "generated_at": "2026-12-06T18:23:00-05:00",
+   "input_hash": "7d5cac040cf783b0",
+   "model": "inkling-2-mini",
+   "name": "competence range",
+   "prompt_version": "d4",
+   "source_notes": [
+    "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range"
+   ],
+   "text": "Competence range is the span within which harness evolution pays off for a frozen backbone.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says harness evolution pays off only inside the competence range of the frozen backbone."
+  },
   "competitive-baselines": {
    "generated_at": "2026-12-05T08:35:56-05:00",
    "input_hash": "18d809675262a793",
@@ -14133,6 +14206,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "crafter": {
+   "evidence_quote": "+33.0 on Crafter",
+   "generated_at": "2026-12-06T18:23:21-05:00",
+   "input_hash": "c42155e0d6a3b9b2",
+   "model": "inkling-2-mini",
+   "name": "Crafter",
+   "prompt_version": "d4",
+   "source_notes": [
+    "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range"
+   ],
+   "text": "Crafter is a task suite used to measure harness-evolution gains, with evolved harnesses compared against the init harness.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists Crafter among suites where harness-evolution gains are measured over the init harness."
+  },
   "create": {
    "candidate": "CREATE is a dataset; in harness-evolution results, its gains are mostly test-time scaling, with much of the gain from extra inference compute.",
    "evidence_quote": "CREATE gains are mostly test-time scaling.",
@@ -15870,20 +15958,21 @@
    "verifier_reason": "Passages place DeepSeek-V4 among seven models in compaction/governance-decay experiments, with violation rates up to 59% and 65%."
   },
   "deepseek-v4-flash": {
-   "evidence_quote": "DeepSeek V4 Flash at $0.14/$0.28 per 1M tokens",
-   "generated_at": "2026-12-05T13:29:33-05:00",
-   "input_hash": "9367faa7e46b25e0",
+   "evidence_quote": "The authors run the loop on BALROG with a frozen DeepSeek-V4-Flash backbone",
+   "generated_at": "2026-12-06T18:22:35-05:00",
+   "input_hash": "69a4541fe980c0a2",
    "model": "inkling-2-mini",
    "name": "DeepSeek V4 Flash",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-auto-router-for-llms-when-automatic-model-routing-pays-off",
+    "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
     "notes-on-tinyastral-transferring-self-evolving-harnesses-to-tiny-generalist-manipulation-agents"
    ],
-   "text": "DeepSeek V4 Flash is a model priced at $0.14/$0.28 per 1M tokens and used as a frozen planner whose performance can be improved by an evolved harness.",
+   "text": "DeepSeek V4 Flash is a model used as a frozen backbone in harness-evolution experiments and as a frozen planner whose performance is compared with evolved harnesses.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages state its price and that an evolved harness improves it as a frozen planner."
+   "verifier_reason": "Passages describe it as a frozen backbone in harness-evolution and as a frozen planner whose performance is improved by evolved harnesses."
   },
   "deepseek-v4-flash-xhigh": {
    "generated_at": "2026-12-05T15:38:44-05:00",
@@ -20409,6 +20498,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says harness evolution transfers to other frozen planners without retraining, and the same evolved harness improves untrained planners."
   },
+  "evolver": {
+   "evidence_quote": "an evolver that rewrites it",
+   "generated_at": "2026-12-06T18:23:21-05:00",
+   "input_hash": "c2e7fd344a26d763",
+   "model": "inkling-2-mini",
+   "name": "evolver",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses"
+   ],
+   "text": "An evolver is the component that rewrites the task harness.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines the evolver as the component that rewrites the task harness."
+  },
   "evolver-loop": {
    "evidence_quote": "self-verifying agents need fast, oracle-backed loops",
    "generated_at": "2026-12-04T14:23:45-05:00",
@@ -20548,6 +20652,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states example-based tests have the agent make up its own succeeding examples from internal logic, reversed by property-based tests."
+  },
+  "execution-feedback": {
+   "evidence_quote": "Execution feedback guides harness rewrites",
+   "generated_at": "2026-12-06T18:23:21-05:00",
+   "input_hash": "97b4cd369618fc49",
+   "model": "inkling-2-mini",
+   "name": "execution feedback",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses"
+   ],
+   "text": "Execution feedback guides harness rewrites by evaluating candidate versions through interaction rather than static code inspection.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says execution feedback guides harness rewrites via interaction, not static inspection."
   },
   "execution-oracle-benchmark": {
    "evidence_quote": "On the execution-oracle benchmark, the rubric judge rose from pi 0.36 to 0.60 (0.50 to 0.64 failure recall, 0.89 to 0.95 pass recall)",
@@ -25976,6 +26095,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states the book warns that retry layers multiply attempts, turning one action into many."
   },
+  "goto": {
+   "evidence_quote": "1.00 on GoTo from a 20% unseen split",
+   "generated_at": "2026-12-06T18:23:21-05:00",
+   "input_hash": "167a5e2c5407924f",
+   "model": "inkling-2-mini",
+   "name": "GoTo",
+   "prompt_version": "d4",
+   "source_notes": [
+    "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range"
+   ],
+   "text": "GoTo is a BabaIsAI sub-suite whose evolved harness generalizes to unseen tasks.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies GoTo as a BabaIsAI sub-suite whose evolved harness generalizes to unseen tasks."
+  },
   "governance": {
    "evidence_quote": "Governance requires knowing which model served a request and why.",
    "generated_at": "2026-12-05T10:25:38-05:00",
@@ -29003,6 +29137,22 @@
    "type": "Method",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "hsi": {
+   "evidence_quote": "HSI (Hierarchical Self-Improvement) lets a single frozen LLM evolve its own task harness across three scopes",
+   "generated_at": "2026-12-06T18:22:35-05:00",
+   "input_hash": "f9b3742030a96909",
+   "model": "inkling-2-mini",
+   "name": "HSI",
+   "prompt_version": "d4",
+   "source_notes": [
+    "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+    "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses"
+   ],
+   "text": "HSI (Hierarchical Self-Improvement) is a method that lets a single frozen LLM evolve its own task harness across three scopes: a task harness that executes tasks, an evolver that rewrites it, and a meta-evolver that rewrites the evolver's strategy under a frozen outer anchor.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state HSI lets a single frozen LLM evolve its own task harness across three scopes, matching the definition."
   },
   "http-200": {
    "evidence_quote": "An agent run can return HTTP 200, spend tokens, and produce nothing",
@@ -35914,6 +36064,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says increasing AI capability enlarges its basin of attraction, making delegation appear beneficial longer while raising eventual skill-loss risk."
   },
+  "lower-confidence-bound-reward": {
+   "evidence_quote": "Each candidate is ranked by a lower-confidence-bound reward",
+   "generated_at": "2026-12-06T18:23:42-05:00",
+   "input_hash": "4cc04fd4cd5ec892",
+   "model": "inkling-2-mini",
+   "name": "lower-confidence-bound reward",
+   "prompt_version": "d4",
+   "source_notes": [
+    "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range"
+   ],
+   "text": "A lower-confidence-bound reward is a metric used to rank each candidate.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage states each candidate is ranked by a lower-confidence-bound reward."
+  },
   "luna": {
    "generated_at": "2026-12-04T14:46:43-05:00",
    "input_hash": "9202c9ec782cedee",
@@ -37451,6 +37616,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe meta-evaluation as the signal/fix for recalibrating automated judges via repetition stability, golden-set correlation, and confidence-outcome calibration."
   },
+  "meta-evolver": {
+   "evidence_quote": "a meta-evolver that rewrites the evolver's strategy under a frozen outer anchor",
+   "generated_at": "2026-12-06T18:22:35-05:00",
+   "input_hash": "3a3c40d39a5b9693",
+   "model": "inkling-2-mini",
+   "name": "meta-evolver",
+   "prompt_version": "d4",
+   "source_notes": [
+    "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+    "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses"
+   ],
+   "text": "A meta-evolver is the component in HSI that rewrites the evolver's strategy under a frozen outer anchor.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages define the meta-evolver as rewriting the evolver's strategy under a frozen outer anchor."
+  },
   "meta-harness": {
    "evidence_quote": "Meta-Harness, by Yoonho Lee et al., optimizes the full coding harness",
    "generated_at": "2026-12-05T10:23:03-05:00",
@@ -37899,6 +38080,20 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages identify it as a harness; 1.x parses actions from output strings while 2.x uses tool calling, making SWE-bench Verified results incomparable."
+  },
+  "minihack": {
+   "generated_at": "2026-12-06T18:23:42-05:00",
+   "input_hash": "aefe1b074f479bdf",
+   "model": "inkling-2-mini",
+   "name": "MiniHack",
+   "prompt_version": "d4",
+   "source_notes": [
+    "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "minimal-harness": {
    "evidence_quote": "prescribes a minimal harness: fixed RNG, mocked tools, hard turn/time/token caps, whole-trace assertions, and a pass-rate score with a replay-and-fix loop.",
@@ -40310,6 +40505,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage lists NIST SP 800-53 compliance mapping as part of the five-layer framework."
+  },
+  "nle": {
+   "evidence_quote": "On NLE, where the initial capability and reward signal are both extremely limited",
+   "generated_at": "2026-12-06T18:23:42-05:00",
+   "input_hash": "61f6515352551ed6",
+   "model": "inkling-2-mini",
+   "name": "NLE",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses"
+   ],
+   "text": "NLE is a dataset or benchmark where the initial capability and reward signal are both extremely limited.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes NLE as a setting with extremely limited initial capability and reward signal."
   },
   "nli-layer": {
    "evidence_quote": "the NLI layer supplies precision and explainability",
@@ -46537,6 +46747,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe the shift from writing code to orchestrating agents, generating specs, and reviewing output, which Karpathy calls programming in English."
+  },
+  "progress": {
+   "evidence_quote": "harness evolution yields 0.2 % Progress",
+   "generated_at": "2026-12-06T18:23:42-05:00",
+   "input_hash": "e276e45075d5ccbc",
+   "model": "inkling-2-mini",
+   "name": "Progress",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses"
+   ],
+   "text": "Progress is the metric reported for harness evolution.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage reports harness evolution yielding a percentage Progress."
   },
   "progressive-compilation": {
    "candidate": "Progressive compilation is a hybrid approach that makes sources queryable via RAG immediately and folds them into the wiki over time.",
@@ -61483,6 +61708,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage calls it a reliability intervention that splits long tasks into shorter independent segments, improving expected completion from p_VL toward p_S."
   },
+  "task-harness": {
+   "evidence_quote": "a task harness that executes tasks",
+   "generated_at": "2026-12-06T18:24:10-05:00",
+   "input_hash": "336cc7fac58b1587",
+   "model": "inkling-2-mini",
+   "name": "task harness",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses"
+   ],
+   "text": "A task harness is the component that executes tasks; in HSI it is evolved by a single frozen LLM alongside an evolver and a meta-evolver.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly says it executes tasks and is evolved by a single frozen LLM alongside evolver and meta-evolver."
+  },
   "task-holdout": {
    "evidence_quote": "Task holdout cannot see benchmark-wide shortcuts, because the protocol correlations that carry them never move between search and held-out sets",
    "generated_at": "2026-12-04T22:39:50-05:00",
@@ -61617,6 +61857,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly says teams need task-specific evals calibrated to risk because off-the-shelf evals are not discriminative enough for production."
+  },
+  "task-specific-harness": {
+   "evidence_quote": "The task-specific harness is the asset that crosses iterations and agents",
+   "generated_at": "2026-12-06T18:24:10-05:00",
+   "input_hash": "f686d8534939136c",
+   "model": "inkling-2-mini",
+   "name": "task-specific harness",
+   "prompt_version": "d4",
+   "source_notes": [
+    "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range"
+   ],
+   "text": "A task-specific harness is the asset that crosses iterations and agents; it is frozen and reused, with gains limited to the competence range of the frozen backbone.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it crosses iterations and agents, is frozen/reused, and gains are limited to frozen backbone competence range."
   },
   "task-specific-retrieve-and-extract-architectures": {
    "generated_at": "2026-12-05T10:42:40-05:00",
@@ -62280,6 +62535,20 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage lists it among five embedding models used to quantify needle-question similarity."
+  },
+  "textworld": {
+   "generated_at": "2026-12-06T18:24:10-05:00",
+   "input_hash": "ca29f3128b8fac3a",
+   "model": "inkling-2-mini",
+   "name": "TextWorld",
+   "prompt_version": "d4",
+   "source_notes": [
+    "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "theagentcompany": {
    "generated_at": "2026-12-04T19:42:45-05:00",
@@ -68834,5 +69103,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-06T17:23:26-05:00"
+ "updated_at": "2026-12-06T18:24:43-05:00"
 }
