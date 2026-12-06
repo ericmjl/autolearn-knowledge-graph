@@ -18944,6 +18944,108 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/anchor-set-calibration-and-trace-visibility-together-catch-judge-drift.md"
+    },
+    {
+      "id": "long-horizon-agents",
+      "type": "Concept",
+      "label": "Long-horizon Agents",
+      "created_at": "2026-12-06T19:10:55.833685Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "clearing-compaction-and-memory-divide-context-management-by-failure-mode",
+        "extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing",
+        "long-horizon-agents-need-agent-initiated-context-management-not-just-bigger-windows",
+        "long-horizon-context-keep-raw-material-addressable-and-defer-compression",
+        "notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable",
+        "notes-on-stateful-context-pruning-for-long-horizon-agents",
+        "notes-on-stop-summarizing-your-context-start-querying-it",
+        "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable"
+      ]
+    },
+    {
+      "id": "token-spend",
+      "type": "Concept",
+      "label": "Token Spend",
+      "created_at": "2026-12-06T19:10:55.833685Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier",
+        "notes-on-a-token-is-not-a-unit-of-work",
+        "notes-on-improving-token-efficiency-in-github-agentic-workflows",
+        "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
+        "notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they",
+        "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token",
+        "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+        "retry-budgets-not-just-max-attempt-counts-bound-an-oracle-backed-loop"
+      ]
+    },
+    {
+      "id": "wrong-tool",
+      "type": "Concept",
+      "label": "Wrong Tool",
+      "created_at": "2026-12-06T19:10:55.833685Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "choose-verifiers-by-decoupled-evidence-not-aggregate-recall",
+        "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+        "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+        "notes-on-how-to-evaluate-an-ai-agent-before-production",
+        "notes-on-introducing-advanced-tool-use-for-claude",
+        "notes-on-naive-retries-are-quietly-wrecking-your-production-agent",
+        "notes-on-performance-drift-in-agent-systems",
+        "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation"
+      ]
+    },
+    {
+      "id": "raw-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+      "type": "RawArticle",
+      "label": "Building a pi-agent for Long-Horizon Tasks: Patterns That Actually Work",
+      "title": "Building a pi-agent for Long-Horizon Tasks: Patterns That Actually Work",
+      "url": "https://martinuke0.github.io/posts/2026-09-01-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work/",
+      "hash_sha256": "ff02aaf9111907fb",
+      "fetched_at": "2026-12-06T19:03:00Z",
+      "fetch_status": "ok",
+      "domain": "martinuke0.github.io",
+      "path": "raw/building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work.md",
+      "created_at": "2026-12-06T19:10:55Z"
+    },
+    {
+      "id": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+      "type": "SourceNote",
+      "label": "Notes on: Building a pi-agent for Long-Horizon Tasks: Patterns That Actually Work",
+      "title": "Notes on: Building a pi-agent for Long-Horizon Tasks: Patterns That Actually Work",
+      "raw": "building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+      "url": "https://martinuke0.github.io/posts/2026-09-01-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work/",
+      "created_at": "2026-12-06T19:04:20Z",
+      "updated_at": "2026-12-06T19:04:20Z",
+      "path": "source-notes/notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work.md"
+    },
+    {
+      "id": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+      "type": "EvergreenNote",
+      "label": "Outer-loop budgets and inner-loop verifiers make long-horizon failure actionable",
+      "title": "Outer-loop budgets and inner-loop verifiers make long-horizon failure actionable",
+      "slug": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+      "inputs": [
+        "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+        "retry-budgets-not-just-max-attempt-counts-bound-an-oracle-backed-loop"
+      ],
+      "provenance_urls": [
+        "https://martinuke0.github.io/posts/2026-09-01-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work/",
+        "https://tianpan.co/blog/2026/04/10/retry-storm-problem-agentic-systems",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://konghq.com/blog/engineering/how-we-used-agentic-ai-to-fix-kong-gateways-flakiest-tests"
+      ],
+      "created_at": "2026-12-06T19:08:47Z",
+      "updated_at": "2026-12-06T19:08:47Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable.md"
     }
   ],
   "edges": [
@@ -27210,6 +27312,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+      "target": "token-counts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -27488,6 +27597,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-building-a-least-privilege-ai-agent-gateway-for-infrastructure-automation-with-mcp-opa",
       "target": "raw-building-a-least-privilege-ai-agent-gateway-for-infrastructure-automation-with-mcp-opa"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+      "target": "raw-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work"
     },
     {
       "type": "SUMMARIZES",
@@ -31652,6 +31766,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+      "target": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+      "target": "retry-budgets-not-just-max-attempt-counts-bound-an-oracle-backed-loop"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "paired-replay-separates-product-drift-from-judge-drift",
       "target": "notes-on-ai-evaluation-drift"
     },
@@ -33751,8 +33875,197 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
-      "target": "token-counts",
+      "source": "notes-on-a-token-is-not-a-unit-of-work",
+      "target": "token-spend",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+      "target": "wrong-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+      "target": "wrong-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-evaluate-an-ai-agent-before-production",
+      "target": "wrong-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-improving-token-efficiency-in-github-agentic-workflows",
+      "target": "token-spend",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-introducing-advanced-tool-use-for-claude",
+      "target": "wrong-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable",
+      "target": "long-horizon-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
+      "target": "token-spend",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they",
+      "target": "token-spend",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-naive-retries-are-quietly-wrecking-your-production-agent",
+      "target": "wrong-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-performance-drift-in-agent-systems",
+      "target": "wrong-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stateful-context-pruning-for-long-horizon-agents",
+      "target": "long-horizon-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stop-summarizing-your-context-start-querying-it",
+      "target": "long-horizon-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token",
+      "target": "token-spend",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "choose-verifiers-by-decoupled-evidence-not-aggregate-recall",
+      "target": "wrong-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "classify-idempotency-and-error-class-before-a-retry-budget-can-bind",
+      "target": "token-spend",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "clearing-compaction-and-memory-divide-context-management-by-failure-mode",
+      "target": "long-horizon-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier",
+      "target": "token-spend",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing",
+      "target": "long-horizon-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-horizon-agents-need-agent-initiated-context-management-not-just-bigger-windows",
+      "target": "long-horizon-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-horizon-context-keep-raw-material-addressable-and-defer-compression",
+      "target": "long-horizon-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+      "target": "token-spend",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+      "target": "agents-need",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+      "target": "long-horizon-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "retry-budgets-not-just-max-attempt-counts-bound-an-oracle-backed-loop",
+      "target": "token-spend",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation",
+      "target": "wrong-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

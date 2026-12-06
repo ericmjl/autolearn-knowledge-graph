@@ -98,6 +98,7 @@
 - [[notes-on-llm-wiki-maintenance-drift-contradictions-and-review|LLM Wiki Maintenance: Drift, Contradictions and Review]]
 - [[notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents|AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents]]
 - [[notes-on-monitor-for-prompt-drift-ai-evaluation-monitoring|Monitor for Prompt Drift — AI Evaluation & Monitoring]]
+- [[notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work|Building a pi-agent for Long-Horizon Tasks: Patterns That Actually Work]]
 
 ## Notes
 
@@ -187,6 +188,7 @@
 - [[paired-replay-separates-product-drift-from-judge-drift|Paired replay separates product drift from judge drift]]
 - [[probe-cascade-cost-lives-in-the-threshold-not-the-probe|Probe cascade cost lives in the threshold, not the probe]]
 - [[harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable|Harness evolution stays honest only while the tasks stay verifiable]]
+- [[outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable|Outer-loop budgets and inner-loop verifiers make long-horizon failure actionable]]
 
 ## Open questions
 
