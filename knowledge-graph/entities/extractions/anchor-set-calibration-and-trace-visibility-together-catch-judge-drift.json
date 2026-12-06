@@ -1,0 +1,124 @@
+{
+ "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "e298e2db4e59824c",
+ "extracted_at": "2026-12-06T13:18:32-05:00",
+ "seconds": 473.5,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 7257,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "judge drift",
+   "type": "Concept",
+   "quote": "Held-out anchor sets and component-level traces together catch judge drift that aggregate scores miss."
+  },
+  {
+   "name": "anchor set",
+   "type": "Concept",
+   "quote": "The anchor set freezes inputs, candidate outputs, context, and adjudicated labels"
+  },
+  {
+   "name": "component-level traces",
+   "type": "Concept",
+   "quote": "Held-out anchor sets and component-level traces together catch judge drift that aggregate scores miss."
+  },
+  {
+   "name": "aggregate scores",
+   "type": "Concept",
+   "quote": "catch judge drift that aggregate scores miss"
+  },
+  {
+   "name": "sentinel job",
+   "type": "Method",
+   "quote": "A scheduled sentinel job re-runs the frozen subset even when no commit happened"
+  },
+  {
+   "name": "frozen subset",
+   "type": "Concept",
+   "quote": "A scheduled sentinel job re-runs the frozen subset even when no commit happened"
+  },
+  {
+   "name": "p95 latency",
+   "type": "Metric",
+   "quote": "Per-query token counts, relevance scores per retrieved chunk, and p95 latency surface the same shift at the trace level before any aggregate metric moves"
+  },
+  {
+   "name": "per-slice agreement",
+   "type": "Metric",
+   "quote": "with label flips and per-slice agreement measured against a predeclared tolerance before any adoption"
+  },
+  {
+   "name": "shadow mode",
+   "type": "Method",
+   "quote": "paired comparison on identical records, flip direction and confusion matrices, and shadow mode before cutover"
+  },
+  {
+   "name": "paired comparison",
+   "type": "Method",
+   "quote": "paired comparison on identical records, flip direction and confusion matrices, and shadow mode before cutover"
+  },
+  {
+   "name": "LLM Eval Judge Model Drift Detection",
+   "type": "Concept",
+   "quote": "LLM Eval Judge Model Drift Detection: Build a Control System You Can Trust | QASkills.sh"
+  },
+  {
+   "name": "QASkills.sh",
+   "type": "Organization",
+   "quote": "LLM Eval Judge Model Drift Detection: Build a Control System You Can Trust | QASkills.sh"
+  }
+ ],
+ "relations": [
+  {
+   "source": "sentinel job",
+   "relation": "uses",
+   "target": "frozen subset",
+   "quote": "A scheduled sentinel job re-runs the frozen subset even when no commit happened",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the sentinel job re-runs the frozen subset.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "judge drift",
+   "relation": "contrasts_with",
+   "target": "aggregate scores",
+   "quote": "catch judge drift that aggregate scores miss",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets judge drift against aggregate scores that miss it."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "anchor set",
+    "relation": "improves_on",
+    "target": "aggregate scores",
+    "quote": "Held-out anchor sets and component-level traces together catch judge drift that aggregate scores miss."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "anchor set",
+   "relation": "measured_by",
+   "target": "per-slice agreement",
+   "quote": "The anchor set freezes inputs, candidate outputs, context, and adjudicated labels, and the old and candidate judges run on the identical records, with label flips and per-slice agreement measured against a predeclared tolerance before any adoption.",
+   "verifier": "co_mention",
+   "verifier_reason": "Per-slice agreement is measured, but not as a measure of the anchor set."
+  }
+ ]
+}

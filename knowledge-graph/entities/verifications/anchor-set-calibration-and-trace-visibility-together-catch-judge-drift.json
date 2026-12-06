@@ -1,0 +1,38 @@
+{
+ "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 942,
+ "completion_tokens": 537,
+ "reasoning_tokens": 410,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.8,
+ "completion_tokens_all": 537,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "sentinel job",
+   "relation": "uses",
+   "target": "frozen subset",
+   "verdict": "supported",
+   "reason": "Quote says the sentinel job re-runs the frozen subset."
+  },
+  {
+   "id": 1,
+   "source": "anchor set",
+   "relation": "measured_by",
+   "target": "per-slice agreement",
+   "verdict": "co_mention",
+   "reason": "Per-slice agreement is measured, but not as a measure of the anchor set."
+  },
+  {
+   "id": 2,
+   "source": "judge drift",
+   "relation": "contrasts_with",
+   "target": "aggregate scores",
+   "verdict": "supported",
+   "reason": "Quote sets judge drift against aggregate scores that miss it."
+  }
+ ]
+}

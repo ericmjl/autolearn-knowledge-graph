@@ -2889,6 +2889,114 @@
   "how": "alias"
  },
  {
+  "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+  "kind": "evergreen",
+  "surface": "judge drift",
+  "type": "Concept",
+  "quote": "Held-out anchor sets and component-level traces together catch judge drift that aggregate scores miss.",
+  "id": "judge-drift",
+  "how": "alias"
+ },
+ {
+  "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+  "kind": "evergreen",
+  "surface": "anchor set",
+  "type": "Concept",
+  "quote": "The anchor set freezes inputs, candidate outputs, context, and adjudicated labels",
+  "id": "anchor-set",
+  "how": "new"
+ },
+ {
+  "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+  "kind": "evergreen",
+  "surface": "component-level traces",
+  "type": "Concept",
+  "quote": "Held-out anchor sets and component-level traces together catch judge drift that aggregate scores miss.",
+  "id": "component-level-traces",
+  "how": "alias"
+ },
+ {
+  "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+  "kind": "evergreen",
+  "surface": "aggregate scores",
+  "type": "Concept",
+  "quote": "catch judge drift that aggregate scores miss",
+  "id": "aggregate-scores",
+  "how": "new"
+ },
+ {
+  "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+  "kind": "evergreen",
+  "surface": "sentinel job",
+  "type": "Method",
+  "quote": "A scheduled sentinel job re-runs the frozen subset even when no commit happened",
+  "id": "sentinel-job",
+  "how": "new"
+ },
+ {
+  "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+  "kind": "evergreen",
+  "surface": "frozen subset",
+  "type": "Concept",
+  "quote": "A scheduled sentinel job re-runs the frozen subset even when no commit happened",
+  "id": "frozen-subset",
+  "how": "new"
+ },
+ {
+  "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+  "kind": "evergreen",
+  "surface": "p95 latency",
+  "type": "Metric",
+  "quote": "Per-query token counts, relevance scores per retrieved chunk, and p95 latency surface the same shift at the trace level before any aggregate metric moves",
+  "id": "p95-latency",
+  "how": "new"
+ },
+ {
+  "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+  "kind": "evergreen",
+  "surface": "per-slice agreement",
+  "type": "Metric",
+  "quote": "with label flips and per-slice agreement measured against a predeclared tolerance before any adoption",
+  "id": "per-slice-agreement",
+  "how": "new"
+ },
+ {
+  "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+  "kind": "evergreen",
+  "surface": "shadow mode",
+  "type": "Method",
+  "quote": "paired comparison on identical records, flip direction and confusion matrices, and shadow mode before cutover",
+  "id": "shadow-mode",
+  "how": "alias"
+ },
+ {
+  "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+  "kind": "evergreen",
+  "surface": "paired comparison",
+  "type": "Method",
+  "quote": "paired comparison on identical records, flip direction and confusion matrices, and shadow mode before cutover",
+  "id": "paired-comparison",
+  "how": "alias"
+ },
+ {
+  "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+  "kind": "evergreen",
+  "surface": "LLM Eval Judge Model Drift Detection",
+  "type": "Concept",
+  "quote": "LLM Eval Judge Model Drift Detection: Build a Control System You Can Trust | QASkills.sh",
+  "id": "llm-eval-judge-model-drift-detection",
+  "how": "new"
+ },
+ {
+  "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+  "kind": "evergreen",
+  "surface": "QASkills.sh",
+  "type": "Organization",
+  "quote": "LLM Eval Judge Model Drift Detection: Build a Control System You Can Trust | QASkills.sh",
+  "id": "qaskills.sh",
+  "how": "new"
+ },
+ {
   "note": "answer-stability-plus-a-calibrated-margin-stops-wasteful-retrieval-loops",
   "kind": "evergreen",
   "surface": "Answer stability",
@@ -11256,7 +11364,7 @@
   "type": "Method",
   "quote": "The honesty mechanism is a two-gate split: proposer-visible search tasks, proposer-hidden selection tasks with matched distributions, and a holdout that no proposal or acceptance may read.",
   "id": "two-gate-split",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
@@ -11274,7 +11382,7 @@
   "type": "Concept",
   "quote": "According to the judgement-tasks source, the gulf between LLM performance on verifiable tasks and on judgement tasks is larger than most people realize.",
   "id": "judgement-tasks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
@@ -11292,7 +11400,7 @@
   "type": "Method",
   "quote": "A stratified split over judgement tasks would still look honest on the surface",
   "id": "stratified-split",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
@@ -11310,7 +11418,7 @@
   "type": "Concept",
   "quote": "algorithms learn faster on realizable tasks, where 0% error is achievable",
   "id": "realizable-tasks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
@@ -11319,7 +11427,7 @@
   "type": "Concept",
   "quote": "than on Bayes-error tasks",
   "id": "bayes-error-tasks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
@@ -11328,7 +11436,7 @@
   "type": "Tool",
   "quote": "RL gyms and automated labels drive real progress on the verifiable side",
   "id": "rl-gyms",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "held-out-cases-are-finite-inventory-never-a-renewable-service",
@@ -31209,7 +31317,7 @@
   "type": "Person",
   "quote": "Andrew Ng argues that the gulf between LLM performance on verifiable tasks and unverifiable judgement tasks is larger than most people realize.",
   "id": "andrew-ng",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
@@ -31245,7 +31353,7 @@
   "type": "Concept",
   "quote": "RL gyms let an LLM practice approaches and automatically check which are more successful via a reward function",
   "id": "reward-function",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
@@ -31254,7 +31362,7 @@
   "type": "Concept",
   "quote": "RL gyms and reward functions, plus automated labels for verifiable tasks, drive faster progress on those tasks",
   "id": "automated-labels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
@@ -31281,7 +31389,7 @@
   "type": "Tool",
   "quote": "AI beat the human world chess champion (Deep Blue), won Jeopardy (Watson), and excelled at Go (AlphaGo)",
   "id": "deep-blue",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
@@ -31290,7 +31398,7 @@
   "type": "Tool",
   "quote": "AI beat the human world chess champion (Deep Blue), won Jeopardy (Watson), and excelled at Go (AlphaGo)",
   "id": "watson",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
@@ -31299,7 +31407,7 @@
   "type": "Tool",
   "quote": "AI beat the human world chess champion (Deep Blue), won Jeopardy (Watson), and excelled at Go (AlphaGo)",
   "id": "alphago",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
@@ -31317,7 +31425,7 @@
   "type": "Concept",
   "quote": "Humans keep a context advantage on judgement tasks",
   "id": "context-advantage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-karpathy-on-coding-with-claude-and-leverage-x-post",
@@ -32668,6 +32776,141 @@
   "quote": "Abstention needs a recovery path.",
   "id": "recovery-path",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
+  "kind": "source-note",
+  "surface": "LLM judge",
+  "type": "Concept",
+  "quote": "The guide treats an LLM judge as a test instrument",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
+  "kind": "source-note",
+  "surface": "judge drift",
+  "type": "Concept",
+  "quote": "judge drift must be detected as a change in the instrument, not a change in the score",
+  "id": "judge-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
+  "kind": "source-note",
+  "surface": "anchor set",
+  "type": "Method",
+  "quote": "The method is a frozen, versioned anchor set with human labels",
+  "id": "anchor-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
+  "kind": "source-note",
+  "surface": "human labels",
+  "type": "Concept",
+  "quote": "The method is a frozen, versioned anchor set with human labels",
+  "id": "human-labels",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
+  "kind": "source-note",
+  "surface": "slice analysis",
+  "type": "Method",
+  "quote": "Slice analysis exposes drift that aggregate accuracy hides.",
+  "id": "slice-analysis",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
+  "kind": "source-note",
+  "surface": "aggregate accuracy",
+  "type": "Metric",
+  "quote": "Slice analysis exposes drift that aggregate accuracy hides.",
+  "id": "aggregate-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
+  "kind": "source-note",
+  "surface": "label flip rate",
+  "type": "Metric",
+  "quote": "a label flip rate is computed from old versus new decisions",
+  "id": "label-flip-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
+  "kind": "source-note",
+  "surface": "repeatability",
+  "type": "Concept",
+  "quote": "Repeatability must be measured separately from calibration.",
+  "id": "repeatability",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
+  "kind": "source-note",
+  "surface": "calibration",
+  "type": "Concept",
+  "quote": "Repeatability must be measured separately from calibration.",
+  "id": "calibration",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
+  "kind": "source-note",
+  "surface": "sentinel runs",
+  "type": "Method",
+  "quote": "Scheduled sentinel runs detect provider drift without a repo change.",
+  "id": "sentinel-runs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
+  "kind": "source-note",
+  "surface": "provider drift",
+  "type": "Concept",
+  "quote": "Scheduled sentinel runs detect provider drift without a repo change.",
+  "id": "provider-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
+  "kind": "source-note",
+  "surface": "promotion gates",
+  "type": "Concept",
+  "quote": "Promotion gates should be multidimensional, not a single global accuracy target.",
+  "id": "promotion-gates",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
+  "kind": "source-note",
+  "surface": "shadow mode",
+  "type": "Method",
+  "quote": "the candidate runs in shadow mode on the same stored inputs",
+  "id": "shadow-mode",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
+  "kind": "source-note",
+  "surface": "stored inputs",
+  "type": "Concept",
+  "quote": "the candidate runs in shadow mode on the same stored inputs",
+  "id": "stored-inputs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
+  "kind": "source-note",
+  "surface": "overall agreement",
+  "type": "Metric",
+  "quote": "overall agreement within declared tolerance",
+  "id": "overall-agreement",
+  "how": "new"
  },
  {
   "note": "notes-on-llm-judge-bias-and-reliability-learnixo",

@@ -26964,6 +26964,96 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "anchor-set": {
+   "name": "anchor set",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aggregate-scores": {
+   "name": "aggregate scores",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sentinel-job": {
+   "name": "sentinel job",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-subset": {
+   "name": "frozen subset",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "p95-latency": {
+   "name": "p95 latency",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-slice-agreement": {
+   "name": "per-slice agreement",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-eval-judge-model-drift-detection": {
+   "name": "LLM Eval Judge Model Drift Detection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qaskills.sh": {
+   "name": "QASkills.sh",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "slice-analysis": {
+   "name": "slice analysis",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aggregate-accuracy": {
+   "name": "aggregate accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sentinel-runs": {
+   "name": "sentinel runs",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provider-drift": {
+   "name": "provider drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "promotion-gates": {
+   "name": "promotion gates",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stored-inputs": {
+   "name": "stored inputs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "overall-agreement": {
+   "name": "overall agreement",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -37869,6 +37959,76 @@
    "string": 0.824,
    "cosine": 0.827,
    "note": "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "aggregate scores",
+   "b": "aggregate state",
+   "b_id": "aggregate-state",
+   "string": 0.8,
+   "cosine": 0.846,
+   "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "sentinel job",
+   "b": "SENTINEL",
+   "b_id": "sentinel",
+   "string": 0.8,
+   "cosine": 0.857,
+   "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "p95 latency",
+   "b": "latency",
+   "b_id": "latency",
+   "string": 0.778,
+   "cosine": 0.791,
+   "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "sentinel runs",
+   "b": "SENTINEL",
+   "b_id": "sentinel",
+   "string": 0.8,
+   "cosine": 0.863,
+   "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "provider drift",
+   "b": "provider updates",
+   "b_id": "provider-updates",
+   "string": 0.759,
+   "cosine": 0.779,
+   "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "promotion gates",
+   "b": "promotion path",
+   "b_id": "promotion-path",
+   "string": 0.857,
+   "cosine": 0.786,
+   "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "overall agreement",
+   "b": "Raw agreement",
+   "b_id": "raw-agreement",
+   "string": 0.8,
+   "cosine": 0.766,
+   "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

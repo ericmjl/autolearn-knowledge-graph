@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 926,
+ "completion_tokens": 461,
+ "reasoning_tokens": 283,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.4,
+ "completion_tokens_all": 461,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "anchor set",
+   "relation": "uses",
+   "target": "human labels",
+   "verdict": "supported",
+   "reason": "Anchor set is described as \"with human labels\", i.e., built on/using them."
+  },
+  {
+   "id": 1,
+   "source": "slice analysis",
+   "relation": "contrasts_with",
+   "target": "aggregate accuracy",
+   "verdict": "supported",
+   "reason": "Slice analysis is set against aggregate accuracy, exposing what it hides."
+  },
+  {
+   "id": 2,
+   "source": "repeatability",
+   "relation": "contrasts_with",
+   "target": "calibration",
+   "verdict": "supported",
+   "reason": "Repeatability must be measured separately from calibration, contrasting the two."
+  },
+  {
+   "id": 3,
+   "source": "shadow mode",
+   "relation": "uses",
+   "target": "stored inputs",
+   "verdict": "supported",
+   "reason": "Shadow mode runs on the same stored inputs, i.e., uses them."
+  }
+ ]
+}

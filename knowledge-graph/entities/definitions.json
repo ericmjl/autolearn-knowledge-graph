@@ -2815,6 +2815,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it reframes reward modeling as multi-turn tool-augmented deliberation, pairing forward and backward agents distilled into one model."
   },
+  "aggregate-accuracy": {
+   "evidence_quote": "Slice analysis exposes drift that aggregate accuracy hides.",
+   "generated_at": "2026-12-06T13:43:28-05:00",
+   "input_hash": "72d6838b74fac91d",
+   "model": "inkling-2-mini",
+   "name": "aggregate accuracy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh"
+   ],
+   "text": "Aggregate accuracy is a measure that can hide drift; slice analysis exposes drift that it hides.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage states slice analysis exposes drift that aggregate accuracy hides, with examples of overall agreement masking slice failures."
+  },
   "aggregate-metrics": {
    "evidence_quote": "Aggregate metrics say something is wrong; component-level traces say what is wrong.",
    "generated_at": "2026-12-05T02:40:20-05:00",
@@ -2859,6 +2874,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages say aggregate recall over a verifier can look solved while hiding which questions it will fail."
+  },
+  "aggregate-scores": {
+   "evidence_quote": "catch judge drift that aggregate scores miss",
+   "generated_at": "2026-12-06T13:43:28-05:00",
+   "input_hash": "ba0f21d737a4d204",
+   "model": "inkling-2-mini",
+   "name": "aggregate scores",
+   "prompt_version": "d4",
+   "source_notes": [
+    "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift"
+   ],
+   "text": "Aggregate scores miss judge drift; held-out anchor sets and component-level traces together catch that drift.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says held-out anchor sets and component-level traces together catch judge drift that aggregate scores miss."
   },
   "aggregate-span-f1": {
    "evidence_quote": "first-error accuracy stays much lower than aggregate span F1",
@@ -3747,6 +3777,22 @@
    "type": "Tool",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "anchor-set": {
+   "evidence_quote": "The anchor set freezes inputs, candidate outputs, context, and adjudicated labels",
+   "generated_at": "2026-12-06T13:43:04-05:00",
+   "input_hash": "4723df63ddff9e1b",
+   "model": "inkling-2-mini",
+   "name": "anchor set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+    "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh"
+   ],
+   "text": "An anchor set is a frozen, versioned set of inputs, candidate outputs, context, and adjudicated human labels used to run old and candidate judges on identical records.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it freezes inputs, candidate outputs, context, and adjudicated labels, versioned, with old/candidate judges on identical records."
   },
   "and-gate": {
    "evidence_quote": "two non-redundant signals in an AND-gate",
@@ -11449,18 +11495,19 @@
   },
   "component-level-traces": {
    "evidence_quote": "Aggregate metrics say something is wrong; component-level traces say what is wrong.",
-   "generated_at": "2026-12-05T02:41:36-05:00",
-   "input_hash": "0505b89f1ef3f2bb",
+   "generated_at": "2026-12-06T13:43:04-05:00",
+   "input_hash": "8366c39786d45aa0",
    "model": "inkling-2-mini",
    "name": "component-level traces",
    "prompt_version": "d4",
    "source_notes": [
+    "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
     "notes-on-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring"
    ],
-   "text": "Component-level traces are traces that show what is wrong, surfacing token/cost drift before quality drift.",
+   "text": "Component-level traces are detailed traces that show what is wrong in a system, where aggregate metrics only show that something is wrong.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage states component-level traces say what is wrong and surface token/cost drift before quality drift."
+   "verifier_reason": "Passages contrast aggregate metrics (something is wrong) with component-level traces (what is wrong)."
   },
   "component-redundancy": {
    "evidence_quote": "be fault tolerant mainly due to component redundancy",
@@ -23865,6 +23912,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as re-scoring a fixed sample of prepared inputs with today's judge/config to catch drift."
   },
+  "frozen-subset": {
+   "evidence_quote": "A scheduled sentinel job re-runs the frozen subset even when no commit happened",
+   "generated_at": "2026-12-06T13:43:28-05:00",
+   "input_hash": "ec2ffe5800b8d1c9",
+   "model": "inkling-2-mini",
+   "name": "frozen subset",
+   "prompt_version": "d4",
+   "source_notes": [
+    "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift"
+   ],
+   "text": "A frozen subset is the frozen set of inputs, candidate outputs, context, and adjudicated labels that a scheduled sentinel job re-runs even when no commit happened.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage links the frozen subset to frozen inputs, candidate outputs, context, adjudicated labels, re-run by a scheduled sentinel job."
+  },
   "frozen-taxonomy": {
    "evidence_quote": "A frozen taxonomy, like a frozen baseline, reports clean on yesterday's failures.",
    "generated_at": "2026-12-04T14:30:24-05:00",
@@ -29169,9 +29231,9 @@
    "verifier_reason": "Passage says an LLM judge is calibrated against human-labeled ground truth, built as a labeled reference set from real production outputs."
   },
   "human-labels": {
-   "evidence_quote": "calibrate against human labels on a sample",
-   "generated_at": "2026-12-05T04:16:13-05:00",
-   "input_hash": "61277dcc7b886059",
+   "evidence_quote": "A production faithfulness judge is calibrated against human labels",
+   "generated_at": "2026-12-06T13:42:42-05:00",
+   "input_hash": "b94075a31bd541ca",
    "model": "inkling-2-mini",
    "name": "Human labels",
    "prompt_version": "d4",
@@ -29180,9 +29242,10 @@
     "judges-need-recalibration-when-their-model-prompt-or-product-changes",
     "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
     "notes-on-evaluation-how-do-you-know-any-of-this-is-working",
-    "notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial"
+    "notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial",
+    "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh"
    ],
-   "text": "Human labels are human-provided ground-truth judgments used to calibrate and score LLM judges and evaluation systems, measuring agreement with people on live traffic.",
+   "text": "Human labels are human-provided ground-truth labels used to calibrate and score judges, measuring whether judge scores agree with people on live traffic.",
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe human labels as ground truth used to calibrate/score judges and measure agreement with people on live traffic."
@@ -31892,24 +31955,24 @@
    "verifier_reason": "Passage directly says to measure judge cost per interaction before choosing an eval stack."
   },
   "judge-drift": {
-   "evidence_quote": "Judge drift is directional, not Gaussian noise.",
-   "generated_at": "2026-12-06T06:24:06-05:00",
-   "input_hash": "26fc86760f964137",
+   "evidence_quote": "the judge keeps returning plausible numbers while its distribution quietly decouples from human agreement",
+   "generated_at": "2026-12-06T13:42:42-05:00",
+   "input_hash": "b1454ac53f8a0050",
    "model": "inkling-2-mini",
    "name": "judge drift",
    "prompt_version": "d4",
    "source_notes": [
+    "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
     "frozen-replay-and-falling-human-agreement-catch-judge-drift-the-score-cannot-see",
     "judge-drift-is-caught-by-strategic-sampling-over-component-level-traces",
     "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
     "notes-on-ai-evaluation-drift",
-    "notes-on-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring",
-    "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co"
+    "notes-on-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring"
    ],
-   "text": "Judge drift is a directional shift in an LLM judge's scoring behavior after provider updates or prompt changes, moving scores while application behavior stays constant and imitating product drift.",
+   "text": "Judge drift is a change in an LLM judge's scoring behavior, such as after provider model updates or prompt changes, that quietly decouples scores from human agreement while aggregate metrics still look fine.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe directional scoring shifts after provider/prompt updates, constant application behavior, and imitation of product drift."
+   "verifier_reason": "Passages describe drift in judge scoring behavior after updates/prompt changes, decoupling scores from human agreement while aggregates look fine."
   },
   "judge-ensemble": {
    "evidence_quote": "run as a 2-3 judge ensemble drawn from different families for high-stakes calls",
@@ -32902,19 +32965,20 @@
    "verifier_reason": "Passage directly states L7 context captures the why behind syscall activity and includes prompt content, tool invocation parameters, and agent state missed by kernel-level signals."
   },
   "label-flip-rate": {
-   "evidence_quote": "Label flip rate on a blind relabel 30 days later (under 8 percent healthy)",
-   "generated_at": "2026-12-04T21:37:25-05:00",
-   "input_hash": "e936c36f9dca4918",
+   "evidence_quote": "a label flip rate is computed from old versus new decisions",
+   "generated_at": "2026-12-06T13:43:04-05:00",
+   "input_hash": "60a5e01937ce993a",
    "model": "inkling-2-mini",
    "name": "Label flip rate",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-agent-eval-gold-set-drift-three-numbers-that-catch-your-labeled-reference-set-rotting"
+    "notes-on-agent-eval-gold-set-drift-three-numbers-that-catch-your-labeled-reference-set-rotting",
+    "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh"
    ],
-   "text": "Label flip rate is a measure of label changes on a blind relabel 30 days later; under 8 percent is healthy.",
+   "text": "Label flip rate is a measure of how often decisions change between old and new judges or across a blind relabel, used as an alarm for drift.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage gives label flip rate on blind relabel 30 days later, under 8 percent healthy."
+   "verifier_reason": "Passages define it from old vs new decisions and blind relabeling, used as an alarm for drift."
   },
   "label-persistence-smoothing": {
    "evidence_quote": "models neighboring labels persisting and marginalizes over span-consistent labels via forward-backward",
@@ -34707,6 +34771,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states LLM drift is semantic not statistical, caused by unnoticed provider updates, with quality signals replacing distribution tests."
+  },
+  "llm-eval-judge-model-drift-detection": {
+   "generated_at": "2026-12-06T13:43:28-05:00",
+   "input_hash": "c2a88d7047295a06",
+   "model": "inkling-2-mini",
+   "name": "LLM Eval Judge Model Drift Detection",
+   "prompt_version": "d4",
+   "source_notes": [
+    "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "llm-evaluation": {
    "evidence_quote": "treats LLM evaluation as a continuous function of development and operations, not a release gate",
@@ -42081,6 +42159,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage ties 1% over-refusal to completing 99% of legitimate allowed actions, implying the metric measures refusal of legitimate actions."
   },
+  "overall-agreement": {
+   "evidence_quote": "overall agreement within declared tolerance",
+   "generated_at": "2026-12-06T13:43:55-05:00",
+   "input_hash": "9dddf9d52877a9f7",
+   "model": "inkling-2-mini",
+   "name": "overall agreement",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh"
+   ],
+   "text": "Overall agreement is a metric used in promotion gates to check whether a candidate judge stays within a declared tolerance.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists overall agreement within declared tolerance as a promotion-gate check for a candidate judge."
+  },
   "overfit": {
    "evidence_quote": "Weak holdout sets lead to agents that are fragile because they take shortcuts and overfit to the benchmark.",
    "generated_at": "2026-12-04T21:39:55-05:00",
@@ -42266,6 +42359,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says use p95 latency and p95 cost per task so long runs do not hide behind an average."
   },
+  "p95-latency": {
+   "evidence_quote": "p95 latency surface the same shift at the trace level before any aggregate metric moves",
+   "generated_at": "2026-12-06T13:43:55-05:00",
+   "input_hash": "028c742a0a66bab2",
+   "model": "inkling-2-mini",
+   "name": "p95 latency",
+   "prompt_version": "d4",
+   "source_notes": [
+    "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift"
+   ],
+   "text": "p95 latency is a trace-level latency measure that can surface a shift before any aggregate metric moves.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says p95 latency surfaces a shift at trace level before any aggregate metric moves."
+  },
   "pacc": {
    "evidence_quote": "the ability to tell a vulnerable function apart from its patched benign version",
    "generated_at": "2026-12-04T22:31:18-05:00",
@@ -42358,21 +42466,22 @@
    "verifier_reason": "Passage directly states the live chain's ~50% success rate against a 0% paired clean arm."
   },
   "paired-comparison": {
-   "evidence_quote": "Use paired comparison when weighing two agent versions.",
-   "generated_at": "2026-12-06T06:24:06-05:00",
-   "input_hash": "5d872353c6a1e9a6",
+   "evidence_quote": "Use paired comparison when weighing two agent versions",
+   "generated_at": "2026-12-06T13:42:42-05:00",
+   "input_hash": "23c090e1cf6fd2d1",
    "model": "inkling-2-mini",
    "name": "paired comparison",
    "prompt_version": "d4",
    "source_notes": [
+    "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
     "notes-on-ai-evaluation-drift",
     "notes-on-llm-agent-evals-graders-metrics-and-release-gates",
     "release-gates-need-pass-k-and-cost-per-successful-task-not-one-run-success"
    ],
-   "text": "Paired comparison is a method for weighing two agent versions on identical tasks and fixtures, giving a per-pair delta with lower variance than the difference of two independent means.",
+   "text": "Paired comparison is a technique for weighing two agent versions on identical tasks and fixtures, giving a per-pair delta with lower variance than the difference of two independent means.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state it weighs two agent versions on identical tasks and fixtures, yielding a per-pair delta with lower variance."
+   "verifier_reason": "Passages state it weighs two agent versions on identical tasks/fixtures, giving a per-pair delta with lower variance."
   },
   "paired-counterfactual-view": {
    "evidence_quote": "The mechanism is a paired counterfactual view",
@@ -43668,6 +43777,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages call it the structural fix that would eliminate the class of replay-based extraction."
+  },
+  "per-slice-agreement": {
+   "evidence_quote": "per-slice agreement measured against a predeclared tolerance before any adoption",
+   "generated_at": "2026-12-06T13:43:55-05:00",
+   "input_hash": "33a5a6bbee18dec4",
+   "model": "inkling-2-mini",
+   "name": "per-slice agreement",
+   "prompt_version": "d4",
+   "source_notes": [
+    "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift"
+   ],
+   "text": "Per-slice agreement is a metric measured against a predeclared tolerance before adoption of a candidate judge.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says per-slice agreement is measured against a predeclared tolerance before adoption."
   },
   "per-slice-error-bands": {
    "evidence_quote": "a risk-coverage plot and per-slice error bands",
@@ -46065,6 +46189,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "promotion-gates": {
+   "evidence_quote": "Promotion gates should be multidimensional, not a single global accuracy target.",
+   "generated_at": "2026-12-06T13:43:55-05:00",
+   "input_hash": "2ffcde7cf77867ee",
+   "model": "inkling-2-mini",
+   "name": "promotion gates",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh"
+   ],
+   "text": "Promotion gates are predefined multidimensional checks a candidate judge must pass, rather than a single global accuracy target.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says gates are multidimensional, defined before results are inspected, not a single global accuracy target."
+  },
   "promotion-path": {
    "evidence_quote": "a promotion path separate advisory scorers from merge-blocking ones",
    "generated_at": "2026-12-06T05:21:53-05:00",
@@ -46730,6 +46869,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes end-to-end provenance tracking as hash-chained, cryptographically attested logs."
   },
+  "provider-drift": {
+   "evidence_quote": "A hosted model behind a floating identifier can change even when the repository does not",
+   "generated_at": "2026-12-06T13:44:21-05:00",
+   "input_hash": "e54211f026805d88",
+   "model": "inkling-2-mini",
+   "name": "provider drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh"
+   ],
+   "text": "Provider drift is a change in a hosted model behind a floating identifier that can happen even when the repository does not change.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a hosted model behind a floating identifier can change even when the repository does not, which is provider drift."
+  },
   "provider-side-revocation": {
    "evidence_quote": "provider-side revocation",
    "generated_at": "2026-12-05T12:47:10-05:00",
@@ -47204,6 +47358,20 @@
    ],
    "text": "",
    "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "qaskills.sh": {
+   "generated_at": "2026-12-06T13:44:21-05:00",
+   "input_hash": "2d3b735b25acf862",
+   "model": "inkling-2-mini",
+   "name": "QASkills.sh",
+   "prompt_version": "d4",
+   "source_notes": [
+    "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift"
+   ],
+   "text": "",
+   "type": "Organization",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -50417,19 +50585,20 @@
    "verifier_reason": "Passage describes byte-identical requests with one dimension varied at a time, cache-bypassing repeats, pairwise A/B swaps and replayed parsers locating variance source."
   },
   "repeatability": {
-   "evidence_quote": "mean held-out lift, worst-condition lift, repeatability, logged cost",
-   "generated_at": "2026-12-04T23:41:31-05:00",
-   "input_hash": "d0df15ef9c9fdf5b",
+   "evidence_quote": "Repeatability must be measured separately from calibration.",
+   "generated_at": "2026-12-06T13:43:04-05:00",
+   "input_hash": "ae49f07f79a25742",
    "model": "inkling-2-mini",
    "name": "repeatability",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-beyond-prompts-measuring-and-optimizing-llm-tool-agent-harnesses"
+    "notes-on-beyond-prompts-measuring-and-optimizing-llm-tool-agent-harnesses",
+    "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh"
    ],
-   "text": "Repeatability is a metric reported alongside mean held-out lift, worst-condition lift and logged cost in an optimizer-agnostic evaluation protocol for LLM tool agents.",
+   "text": "Repeatability is a measure of whether a judge gives consistent labels across repeated trials, reported separately from calibration.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage lists repeatability as reported with mean held-out lift, worst-condition lift and logged cost in the optimizer-agnostic protocol."
+   "verifier_reason": "Passages describe repeated trials reporting unanimous rate/per-case label distributions, measured separately from calibration."
   },
   "repeated-paired-trials": {
    "evidence_quote": "Repeated paired trials beat single-run release gates, because one stochastic attempt cannot support a release verdict.",
@@ -54860,6 +55029,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage explicitly states SENTINEL is a research program measuring behavioral drift in LLM multi-agent systems and testing governance interventions."
   },
+  "sentinel-job": {
+   "evidence_quote": "A scheduled sentinel job re-runs the frozen subset even when no commit happened",
+   "generated_at": "2026-12-06T13:44:21-05:00",
+   "input_hash": "9025a4a78b021a84",
+   "model": "inkling-2-mini",
+   "name": "sentinel job",
+   "prompt_version": "d4",
+   "source_notes": [
+    "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift"
+   ],
+   "text": "A sentinel job is a scheduled check that re-runs a frozen anchor subset and compares it with the accepted baseline, alerting rather than rewriting the baseline, even when no commit happened.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a scheduled sentinel job re-running the frozen subset, comparing with the accepted baseline, alerting rather than rewriting it, even without a commit."
+  },
   "sentinel-modernbert-classifier": {
    "evidence_quote": "a Sentinel ModernBERT classifier (96.4% accuracy, ~12ms) throws out the ~35% of queries that are not fact-seeking",
    "generated_at": "2026-12-06T01:26:47-05:00",
@@ -54874,6 +55058,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage describes it as a classifier with 96.4% accuracy and ~12ms that discards non-fact-seeking queries."
+  },
+  "sentinel-runs": {
+   "evidence_quote": "Scheduled sentinel runs detect provider drift without a repo change.",
+   "generated_at": "2026-12-06T13:44:21-05:00",
+   "input_hash": "f2fdc130e43a6719",
+   "model": "inkling-2-mini",
+   "name": "sentinel runs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh"
+   ],
+   "text": "Sentinel runs are scheduled checks that detect provider drift without a repo change.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states scheduled sentinel runs detect provider drift without a repo change."
   },
   "sentinel-set": {
    "evidence_quote": "checked by a sentinel set on every staging deploy",
@@ -55436,20 +55635,22 @@
    "verifier_reason": "Passages describe sampling real de-identified inputs, scoring decisions off the hot path, and feeding failures into a review queue as candidate golden cases."
   },
   "shadow-mode": {
-   "evidence_quote": "Generate the summary alongside raw history and compare it first; this lightweight check flags contradicted facts and dropped constraints before the prune happens.",
-   "generated_at": "2026-12-05T15:35:42-05:00",
-   "input_hash": "a179774f20f162db",
+   "evidence_quote": "the candidate runs in shadow mode on the same stored inputs, never controlling deployment",
+   "generated_at": "2026-12-06T13:42:42-05:00",
+   "input_hash": "83f4639394d8cd8d",
    "model": "inkling-2-mini",
    "name": "shadow mode",
    "prompt_version": "d4",
    "source_notes": [
+    "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+    "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
     "notes-on-stateful-context-pruning-for-long-horizon-agents",
     "per-agent-calibration-needs-a-real-time-final-layer-guardrail-monitor"
    ],
-   "text": "Shadow mode is a validation step in which a summarizer or monitor runs alongside raw history and is compared before pruning or enforcement, flagging contradicted facts and dropped constraints.",
+   "text": "Shadow mode is a validation state in which a candidate runs on the same stored inputs without controlling deployment, so its decisions can be compared before cutover.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe shadow mode as running a summarizer/monitor alongside raw history and comparing before pruning/enforcement, flagging contradicted facts and dropped constraints."
+   "verifier_reason": "Passages describe a candidate running on the same stored inputs without controlling deployment, compared before cutover."
   },
   "shadow-mode-deployment": {
    "evidence_quote": "shadow-mode deployment and traffic replay measure false blocks and false allows against real agent behavior",
@@ -56756,6 +56957,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage explicitly calls it the previous best outcome-level RM, i.e. an outcome-level reward model."
+  },
+  "slice-analysis": {
+   "evidence_quote": "Slice analysis exposes drift that aggregate accuracy hides.",
+   "generated_at": "2026-12-06T13:44:36-05:00",
+   "input_hash": "1077947506aeb35d",
+   "model": "inkling-2-mini",
+   "name": "slice analysis",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh"
+   ],
+   "text": "Slice analysis is a method that exposes drift that aggregate accuracy hides.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states directly that slice analysis exposes drift hidden by aggregate accuracy."
   },
   "slice-failure": {
    "evidence_quote": "Judge calibration re-baselines on judge change, task-mix shift, or slice failure, not on a calendar.",
@@ -58853,6 +59069,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines it as a loop component that should come from outside the generator and account for cost."
+  },
+  "stored-inputs": {
+   "generated_at": "2026-12-06T13:44:36-05:00",
+   "input_hash": "b7b5623438456898",
+   "model": "inkling-2-mini",
+   "name": "stored inputs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "str_replace_editor": {
    "evidence_quote": "the specialized editor anchors the agent to a learned pattern instead of letting it look around",
@@ -67983,5 +68213,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-06T12:42:38-05:00"
+ "updated_at": "2026-12-06T13:44:44-05:00"
 }

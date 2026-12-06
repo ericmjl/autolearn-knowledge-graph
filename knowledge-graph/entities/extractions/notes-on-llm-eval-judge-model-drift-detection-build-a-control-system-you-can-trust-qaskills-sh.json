@@ -1,0 +1,139 @@
+{
+ "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0cf4d0ccda84e508",
+ "extracted_at": "2026-12-06T13:12:13-05:00",
+ "prompt_tokens": 1811,
+ "completion_tokens": 4556,
+ "reasoning_tokens": 3737,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 100.4,
+ "completion_tokens_all": 4556,
+ "entities": [
+  {
+   "name": "LLM judge",
+   "type": "Concept",
+   "quote": "The guide treats an LLM judge as a test instrument"
+  },
+  {
+   "name": "judge drift",
+   "type": "Concept",
+   "quote": "judge drift must be detected as a change in the instrument, not a change in the score"
+  },
+  {
+   "name": "anchor set",
+   "type": "Method",
+   "quote": "The method is a frozen, versioned anchor set with human labels"
+  },
+  {
+   "name": "human labels",
+   "type": "Concept",
+   "quote": "The method is a frozen, versioned anchor set with human labels"
+  },
+  {
+   "name": "slice analysis",
+   "type": "Method",
+   "quote": "Slice analysis exposes drift that aggregate accuracy hides."
+  },
+  {
+   "name": "aggregate accuracy",
+   "type": "Metric",
+   "quote": "Slice analysis exposes drift that aggregate accuracy hides."
+  },
+  {
+   "name": "label flip rate",
+   "type": "Metric",
+   "quote": "a label flip rate is computed from old versus new decisions"
+  },
+  {
+   "name": "repeatability",
+   "type": "Concept",
+   "quote": "Repeatability must be measured separately from calibration."
+  },
+  {
+   "name": "calibration",
+   "type": "Concept",
+   "quote": "Repeatability must be measured separately from calibration."
+  },
+  {
+   "name": "sentinel runs",
+   "type": "Method",
+   "quote": "Scheduled sentinel runs detect provider drift without a repo change."
+  },
+  {
+   "name": "provider drift",
+   "type": "Concept",
+   "quote": "Scheduled sentinel runs detect provider drift without a repo change."
+  },
+  {
+   "name": "promotion gates",
+   "type": "Concept",
+   "quote": "Promotion gates should be multidimensional, not a single global accuracy target."
+  },
+  {
+   "name": "shadow mode",
+   "type": "Method",
+   "quote": "the candidate runs in shadow mode on the same stored inputs"
+  },
+  {
+   "name": "stored inputs",
+   "type": "Concept",
+   "quote": "the candidate runs in shadow mode on the same stored inputs"
+  },
+  {
+   "name": "overall agreement",
+   "type": "Metric",
+   "quote": "overall agreement within declared tolerance"
+  }
+ ],
+ "relations": [
+  {
+   "source": "anchor set",
+   "relation": "uses",
+   "target": "human labels",
+   "quote": "The method is a frozen, versioned anchor set with human labels",
+   "verifier": "supported",
+   "verifier_reason": "Anchor set is described as \"with human labels\", i.e., built on/using them.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "slice analysis",
+   "relation": "contrasts_with",
+   "target": "aggregate accuracy",
+   "quote": "Slice analysis exposes drift that aggregate accuracy hides.",
+   "verifier": "supported",
+   "verifier_reason": "Slice analysis is set against aggregate accuracy, exposing what it hides."
+  },
+  {
+   "source": "repeatability",
+   "relation": "contrasts_with",
+   "target": "calibration",
+   "quote": "Repeatability must be measured separately from calibration.",
+   "verifier": "supported",
+   "verifier_reason": "Repeatability must be measured separately from calibration, contrasting the two."
+  },
+  {
+   "source": "shadow mode",
+   "relation": "uses",
+   "target": "stored inputs",
+   "quote": "the candidate runs in shadow mode on the same stored inputs",
+   "verifier": "supported",
+   "verifier_reason": "Shadow mode runs on the same stored inputs, i.e., uses them.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 15,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}
