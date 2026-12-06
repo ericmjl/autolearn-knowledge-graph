@@ -18,7 +18,7 @@ Anthropic's "Building effective agents" argues that the most successful implemen
 
 Kapoor, Stroebl, Siegel, Nadgir, and Narayanan's "AI Agents That Matter" supplies the cost-side evidence: current benchmarks and evaluation practices narrowly focus on accuracy, which makes state-of-the-art agents needlessly complex and costly, misattributes accuracy gains, and conflates model and downstream developer needs. Their proposed joint cost-accuracy optimization shows potential to greatly reduce cost while maintaining accuracy, alongside better holdout sets and standardization to avoid overfitting and fragile agents.
 
-Together, the two sources show that complexity is often an artifact of accuracy-only evaluation rather than a requirement of the task: the Anthropic post gives the design rule (start simple, compose, add complexity only when it pays), while the benchmark paper explains why the field overshoots (accuracy-only scoring rewards needless machinery). No single source makes both points; the combination turns "simple patterns win" from a design preference into a diagnosis of how evaluation incentives produce bloated agents.
+Together, the two sources show that complexity is often an artifact of accuracy-only evaluation rather than a requirement of the task: [[notes-on-building-effective-agents-anthropic|the Anthropic post]] gives the design rule (start simple, compose, add complexity only when it pays), while the benchmark paper explains why the field overshoots (accuracy-only scoring rewards needless machinery). No single source makes both points; the combination turns "simple patterns win" from a design preference into a diagnosis of how evaluation incentives produce bloated agents.
 
 ## Where it comes from
 

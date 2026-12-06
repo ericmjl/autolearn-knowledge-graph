@@ -20,7 +20,7 @@ Together the inputs make one structural point: the unit to manage is cost per ac
 
 This is a concrete accounting rule for the fixed-human-cost problem: budget the token line as a real operating expense, not a rounding error, and measure every agent by the accepted results it delivers after retries and review. Treat the escalation rate and the review queue as the early warning signals for the second bill.
 
-Start with the smallest bounded, verifiable workflow you can, route routine steps to cheap models, put automated gates in front of anything that ships, and re-check the focused-vs-full signal only after scoping, since an over-sized context is one more way to burn the budget before it earns its tokens (see: the focused-vs-full gap is the metric that tells you which tokens carry signal).
+Start with the smallest bounded, verifiable workflow you can, route routine steps to cheap models, put automated gates in front of anything that ships, and re-check the focused-vs-full signal only after scoping, since an over-sized context is one more way to burn the budget before it earns its tokens (see: [[the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal|the focused-vs-full gap is the metric that tells you which tokens carry signal]]).
 
 ## Where it comes from
 

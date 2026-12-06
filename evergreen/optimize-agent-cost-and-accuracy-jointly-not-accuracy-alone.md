@@ -19,7 +19,7 @@ In "AI Agents That Matter (Kapoor, Stroebl, Siegel, Nadgir, Narayanan)," the aut
 
 The two sources converge on one rule: read the leaderboard as an accuracy-versus-cost frontier, ask what the top row cost, buy the accuracy the task actually requires rather than the most there is, and build the cheap baseline (retry, warm with examples, escalate from a small model) first so the elaborate agent must beat it on dollars, not vibes. In "Building effective agents (Anthropic)," the same logic appears from the design side: simple, composable patterns deliver comparable performance at lower cost, and complexity belongs only after it demonstrably improves outcomes.
 
-Start with a retry or escalate baseline, measure accuracy per dollar rather than accuracy alone, and reserve the elaborate architecture for tasks where it beats the cheap baseline on cost-adjusted grounds (see: eval-driven model routing keeps agents on the cost-accuracy frontier).
+Start with a retry or escalate baseline, measure accuracy per dollar rather than accuracy alone, and reserve the elaborate architecture for tasks where it beats the cheap baseline on cost-adjusted grounds (see: [[eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier|eval-driven model routing keeps agents on the cost-accuracy frontier]]).
 
 ## Where it comes from
 

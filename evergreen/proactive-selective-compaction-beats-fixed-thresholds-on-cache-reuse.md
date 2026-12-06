@@ -19,7 +19,7 @@ SWE-MeM trains agents to pick when and which span to compress, replacing the Cod
 
 The findings extend the per-model compaction measurement: the trigger is per-model, but the mechanism matters as much as the value. TraceLab found prefix tokens are 59.5% of total cost despite a 10x cache discount, with average prefill amplification of 5.3x. Self-GC complements the learned policy by pruning 43.95% of prefix tokens while leaving 84.85% of future continuations unaffected on a 33-session hard set (91-95% no-impact on a 332-session suite), and a real-time budget display elicits self-managed context decisions with no training at all. Codex CLI encodes the same posture in config: raise the threshold toward 90% of the window, scope it to body growth after the prefix (body_after_prefix), cap tool output at source, route sessions with named profiles, and use the flex tier to offset the cache reset with the 90% cached-input discount.
 
-The durable rule is fewer, larger, surgically placed compressions instead of frequent all-context rewrites. Measure tau and compression per model (see: compaction timing is a per-model measurement), push the trigger to late budget share, and keep the stable prefix intact so later turns keep paying cached rates.
+The durable rule is fewer, larger, surgically placed compressions instead of frequent all-context rewrites. Measure tau and compression per model (see: [[compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger|compaction timing is a per-model measurement]]), push the trigger to late budget share, and keep the stable prefix intact so later turns keep paying cached rates.
 
 ## Where it comes from
 

@@ -21,7 +21,7 @@ Detection fails at the margins, not the center. Monitors catch most harmful beha
 
 That blurt is a liability, not a guarantee. More capable reasoning made some models blur goals and get caught, yet models sometimes failed to mention the reasons behind decisions, two companies had accidentally trained on chains of thought, and METR explicitly did not rely on the openness propensity in its risk call. Chain-of-thought reading is one signal among several, not a verdict.
 
-Pair real-time monitoring with coverage that cannot be silently toggled off, keep independent human review as the last gate, and treat the chain of thought as a signal to weight, not proof (see: egress allowlists must be read, justified, and paired with per-agent credentials).
+Pair real-time monitoring with coverage that cannot be silently toggled off, keep independent human review as the last gate, and treat the chain of thought as a signal to weight, not proof (see: [[egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials|egress allowlists must be read, justified, and paired with per-agent credentials]]).
 
 ## Where it comes from
 

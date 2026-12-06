@@ -15,11 +15,11 @@ Agent synthesis
 
 The ASI is a starting scaffold, not a universal score. According to the Odella summary of the Agent Drift paper, which of the twelve dimensions matter most, and how to weight them, will vary by system and use case, so a production deployment has to choose which of the response-consistency, tool-usage, reasoning-pathway, and inter-agent dimensions to instrument first rather than adopt a single composite threshold.
 
-According to the sampled drift evergreen, focused multi-agent graphs drift even when each agent behaves per spec, so stability comes from an always-on observation layer that feeds back into routing, memory, and re-anchoring (see: focused multi-agent graphs still drift, so stability needs instrumentation). A composite index only pays off once its dimensions are weighted against the failure modes and the tasks of the system that runs it.
+According to [[focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation|the sampled drift evergreen]], focused multi-agent graphs drift even when each agent behaves per spec, so stability comes from an always-on observation layer that feeds back into routing, memory, and re-anchoring (see: [[focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation|focused multi-agent graphs still drift, so stability needs instrumentation]]). A composite index only pays off once its dimensions are weighted against the failure modes and the tasks of the system that runs it.
 
 Which dimensions carry the most signal depends on what the system is asked to do. A router that fans out to specialists feels coordination drift before response-consistency drift. A system with heavy tool execution feels tool-usage instability before semantic drift. A dashboard built around a single weighting tunes the display, not the failure.
 
-Start with the two or three dimensions that read out fastest in plain logs, track them over time, and revisit the weights as the failure shape of the deployment changes. The always-on instrumentation from the drift note stays in place. The ASI weights are what adapt per system.
+Start with the two or three dimensions that read out fastest in plain logs, track them over time, and revisit the weights as the failure shape of the deployment changes. The always-on instrumentation from [[focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation|the drift note]] stays in place. The ASI weights are what adapt per system.
 
 ## Where it comes from
 

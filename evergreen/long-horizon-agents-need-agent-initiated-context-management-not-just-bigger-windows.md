@@ -18,7 +18,7 @@ Long-horizon agents need active context management, not just larger windows: the
 
 The evidence is concrete: ACM-Post-Trained improves a 9B model by 27% on BrowseComp-Plus, 16% on DeepSearchQA, and 8% on SWE-Bench Verified over ReAct, and the Pass@4 and Pass4 convergence shows the main benefit is reliability, not wider reach. Frontier models rarely manage context on their own, with GPT-5.5 making near-zero calls to the management tools, so the discipline must be trained rather than prompted: a dual-constraint teacher teaches both when to compress and when to refrain. That is the synthesis the focused-full-gap note leaves open, because its instrument measures the gap at one length; multi-turn agents close it by treating the working window as an actively managed artifact, not a static budget.
 
-The two inputs together say more than either alone. The gap instrument names the signal; the ACM framework acts on it. Build context management into the agent's tool set, train the timing, and measure the working window as an actively managed quantity rather than a static budget (see: the focused-full prompt gap is the metric that tells you which tokens carry signal).
+The two inputs together say more than either alone. The gap instrument names the signal; the ACM framework acts on it. Build context management into the agent's tool set, train the timing, and measure the working window as an actively managed quantity rather than a static budget (see: [[the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal|the focused-full prompt gap is the metric that tells you which tokens carry signal]]).
 
 ## Where it comes from
 

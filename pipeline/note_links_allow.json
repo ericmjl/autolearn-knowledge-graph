@@ -1,0 +1,224 @@
+{
+ "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic": [
+  "calibrated judges, not trusted ones, keep evaluation honest"
+ ],
+ "a-compaction-summary-is-tool-output-in-a-trusted-slot": [
+  "the prompt-injection report"
+ ],
+ "a-failure-mode-taxonomy-is-a-living-threat-modeling-tool-not-a-static-checklist": [
+  "grounding fails unless hallucination is scored per failure mode"
+ ],
+ "a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes": [
+  "monthly calibration cadence with a quarterly refreshed gold set keeps LLM judges honest"
+ ],
+ "a-public-headline-earns-trust-only-inside-your-own-gated-harness": [
+  "the public headline note"
+ ],
+ "an-llm-wiki-stays-current-through-typed-drift-checks-and-risk-scaled-review": [
+  "the raw source"
+ ],
+ "append-only-delegation-records-make-the-full-agent-chain-auditable": [
+  "claim-ledger auditing beats span scoring on subtle, spread errors"
+ ],
+ "calibrated-judges-not-trusted-ones-keep-evaluation-honest": [
+  "the new source note"
+ ],
+ "claim-ledger-auditing-extends-across-agents-through-the-subagent-report": [
+  "claim-ledger auditing beats span scoring on subtle, spread errors",
+  "the subagent report"
+ ],
+ "compaction-summaries-recycle-instructions-into-trusted-state": [
+  "the reasoning-trace evergreen"
+ ],
+ "compaction-timing-depends-on-the-agent-s-task-phase-not-on-context-length-alone": [
+  "context management divides by failure mode"
+ ],
+ "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger": [
+  "The cookbook note",
+  "context management divides by failure mode"
+ ],
+ "compiled-wikis-beat-per-query-rag-at-moderate-scale": [
+  "The new source note",
+  "compiled wikis beat per-query RAG at moderate scale"
+ ],
+ "containment-depth-tracks-how-hostile-the-agent-s-code-is": [
+  "the sandbox note"
+ ],
+ "context-signals-outrank-context-size": [
+  "the harness is the product, not the model"
+ ],
+ "contribution-attribution-turns-multi-agent-traces-into-a-work-ledger": [
+  "the auditability note"
+ ],
+ "deliberate-supervision-patterns-keep-manual-coding-skills-alive-while-delegating-to-agents": [
+  "the new source"
+ ],
+ "escalation-thresholds-come-from-measured-error-rates-per-score-band": [
+  "the escalation evergreen"
+ ],
+ "freshness-is-a-governance-layer-that-grounding-and-faithfulness-cannot-see": [
+  "a compiled wiki trades per-query retrieval for persistence, not for immunity to misreading context"
+ ],
+ "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest": [
+  "the abstention note"
+ ],
+ "frozen-replay-and-falling-human-agreement-catch-judge-drift-the-score-cannot-see": [
+  "frozen reference sets and scheduled re-checks keep drifting judges honest"
+ ],
+ "grounding-holds-only-when-every-rag-stage-fails-closed": [
+  "citation verification alone cannot defend a poisoned corpus"
+ ],
+ "grounding-improves-when-hallucination-is-scored-per-failure-mode": [
+  "grounding reduces but cannot eliminate hallucination"
+ ],
+ "harness-evolution-pays-off-only-with-a-dense-held-out-oracle": [
+  "The harness-evolution note"
+ ],
+ "held-out-evaluation-gates-harness-evolution-layered-checks-only-guide-it": [
+  "the layered in-loop checks guide"
+ ],
+ "held-out-tasks-still-share-one-protocol-so-harness-gains-need-protocol-stress-tests": [
+  "harness evolution pays off only with a dense, held-out oracle"
+ ],
+ "high-abstention-means-the-holdout-is-not-certifying-the-judge": [
+  "The frozen-replay note",
+  "frozen reference sets and scheduled re-checks keep drifting judges honest"
+ ],
+ "high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable": [
+  "The exact confidence source"
+ ],
+ "in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions": [
+  "the new axis this source"
+ ],
+ "independent-verification-beats-shared-visibility-for-agent-quality": [
+  "the checker separated from the checked, only final results in the shared record"
+ ],
+ "judge-calibration-re-baselines-on-judge-change-task-mix-shift-or-slice-failure": [
+  "The new production-analysis note"
+ ],
+ "judge-calibration-sets-must-be-sized-by-the-rarest-class-not-a-round-number": [
+  "frozen reference sets and scheduled re-checks keep drifting judges honest"
+ ],
+ "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check": [
+  "calibrated judges, not trusted ones, keep evaluation honest"
+ ],
+ "machine-speed-campaigns-evade-naive-log-scans-so-recovery-needs-ai-assisted-reconstruction": [
+  "the agent's report"
+ ],
+ "model-routing-pays-only-when-the-price-gap-covers-the-judge-tax": [
+  "the new source"
+ ],
+ "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest": [
+  "calibrated judges, not trusted ones, keep evaluation honest",
+  "the reference-set note"
+ ],
+ "multi-agent-graphs-bottleneck-at-coordination-not-at-decomposition": [
+  "focused agents gain independent evaluation and specialized instructions without a deliberate graph"
+ ],
+ "pass-rate-over-seeds-is-noise-until-failures-are-grouped-by-cause": [
+  "sandboxed testing and guardrails for redundant multi-agent systems"
+ ],
+ "past-the-synthesis-horizon-wikis-need-corpus-stratification-not-a-bigger-index": [
+  "compiled wikis beat per-query RAG at moderate scale"
+ ],
+ "per-agent-calibration-not-static-thresholds-tunes-guardrails-in-production": [
+  "cheap per-call judging still misses the residual inconsistency"
+ ],
+ "per-call-authorization-leaves-sequential-structuring-attacks-open": [
+  "per-call enforcement guards the action, not the sequence"
+ ],
+ "per-call-judges-need-risk-calibrated-guardrails-not-just-cheap-evals": [
+  "the Yan source"
+ ],
+ "per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved": [
+  "the new verifier-reliability report"
+ ],
+ "probe-flags-trigger-pauses-and-escalations-in-production-not-just-logs": [
+  "The probe note"
+ ],
+ "production-trajectory-evaluation-stacks-deterministic-and-llm-judges": [
+  "trajectory-level evals expose the misalignment task success hides"
+ ],
+ "provider-patches-close-the-path-the-application-owns-the-state-boundary": [
+  "The earlier source"
+ ],
+ "purpose-built-small-evaluators-make-product-specific-evals-run-on-every-transaction": [
+  "The source note"
+ ],
+ "re-calibrating-a-judge-starts-with-labeled-data-not-criteria": [
+  "the existing re-calibration note",
+  "the internal gate is the only thing that turns a public benchmark headline into signal"
+ ],
+ "release-gates-need-pass-k-and-cost-per-successful-task-not-one-run-success": [
+  "The sampled gate note",
+  "the new source"
+ ],
+ "reliability-aware-evals-must-score-pass-k-and-end-state-outcomes": [
+  "the eval suite should report"
+ ],
+ "runtime-policy-enforcement-moves-prompt-injection-defenses-out-of-the-prompt": [
+  "The self-verification evergreen"
+ ],
+ "scale-sets-the-wiki-versus-rag-crossover": [
+  "compiled wikis beat per-query RAG at moderate scale"
+ ],
+ "sealing-traffic-derived-holdouts-stops-eval-set-overfitting": [
+  "the honest-evals source"
+ ],
+ "self-incrimination-exposes-covert-misbehavior-across-long-tool-using-trajectories": [
+  "long-horizon trajectories can still hide covert actions",
+  "outcome-level evals stay blind to false success claims"
+ ],
+ "self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models": [
+  "self-verifying agents need fast, oracle-backed loops, not just stronger models"
+ ],
+ "semantic-gates-need-an-independent-calibrated-judge-not-the-actor-s-own-check": [
+  "The gate article",
+  "the verification paper"
+ ],
+ "server-side-binding-controls-close-replayable-encrypted-reasoning": [
+  "the new OpenAI report"
+ ],
+ "simple-composable-patterns-beat-complex-frameworks": [
+  "the benchmark paper"
+ ],
+ "simulation-turns-multi-agent-testing-from-unit-tests-to-measured-pass-rates": [
+  "sandboxed testing and guardrails for redundant multi-agent systems"
+ ],
+ "small-tuned-evaluators-carry-the-per-call-layer-tolerance-is-a-recall-number": [
+  "the new source"
+ ],
+ "software-agents-are-autonomous-goal-directed-entities-acting-on-their-environment": [
+  "interleaved reasoning grounds steps in external sources; the same note shows this across HotpotQA, Fever, ALFWorld and WebShop",
+  "the external source"
+ ],
+ "static-eval-thresholds-decay-self-calibrating-eval-recommends-adjustments-for-human": [
+  "the threshold-tuning note"
+ ],
+ "structured-abstention-rationales-turn-judge-refusal-into-a-coordination-signal": [
+  "abstention at scale means the judge needs better inputs rather than a better prompt"
+ ],
+ "subtle-and-spread-first-mistakes-remain-the-hardest-error-to-localize": [
+  "the TELBench/DRIFT source"
+ ],
+ "taint-and-a-capability-gate-are-the-handoff-control-for-untrusted-stages": [
+  "the staged evergreen"
+ ],
+ "threshold-tuning-survives-rare-failures-only-with-deliberate-oversampling": [
+  "decision models stay useful only after thresholds and calibration are tuned against labeled data"
+ ],
+ "two-config-files-make-sandboxed-cyber-evals-reproducible": [
+  "cybersecurity evals become live attacks without sandboxed infrastructure"
+ ],
+ "vendor-reasoning-trace-fixes-leave-the-weakness-class-open": [
+  "The existing source",
+  "the CSO report",
+  "the earlier report"
+ ],
+ "verify-the-artifact-with-a-checker-the-agent-cannot-edit": [
+  "the Navier-Stokes paper"
+ ],
+ "when-a-stress-test-gain-evaporates-the-gain-lives-in-the-protocol": [
+  "harness evolution pays off only with a dense, held-out oracle"
+ ]
+}

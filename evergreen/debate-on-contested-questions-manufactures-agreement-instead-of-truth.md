@@ -18,7 +18,7 @@ Debate on contested questions manufactures agreement instead of truth: without a
 
 The fix is structure, not headcount. Rotating leader-follower roles (Mistral-7B reached 76.7% ambiguity detection), a dedicated agreement-detection agent, and devil's-advocate roles force dissent and cut silent convergence. The output should be a contestable map of where the disagreement lives (attack/defense graphs, positions compatible but not identical) rather than a confident verdict.
 
-The RAG evergreen reaches the same boundary from the model side: retrieval supplies evidence, but adjudicating that evidence is a separate layer. On contested material an unstructured debate layer manufactures false consensus instead of resolving ambiguity; verified debate is reliable on verifiable tasks, and contested domains need the forced friction and contestable output shape. Treat debate output as a map of contested premises, never as a verdict.
+[[multi-agent-debate-separates-ambiguity-from-misinformation-in-rag|The RAG evergreen]] reaches the same boundary from the model side: retrieval supplies evidence, but adjudicating that evidence is a separate layer. On contested material an unstructured debate layer manufactures false consensus instead of resolving ambiguity; verified debate is reliable on verifiable tasks, and contested domains need the forced friction and contestable output shape. Treat debate output as a map of contested premises, never as a verdict.
 
 ## Where it comes from
 

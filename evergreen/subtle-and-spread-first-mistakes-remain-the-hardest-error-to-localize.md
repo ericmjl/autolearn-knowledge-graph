@@ -20,7 +20,7 @@ The mechanism is claim-centric auditing. DRIFT maintains a claim ledger recordin
 
 The evidence is blunt. 97.3% of failed trajectories contain at least one error span, yet 36.9% of successful trajectories do too; failed trajectories average 17.4% error-span share versus 6.3% for successful ones. Retrieval dominates volume but carries only a 2.9% normalized error rate, while decision-making (60.5%) and finalization (51.8%) carry the highest normalized rates, and failed trajectories place more first errors in the earliest and latest position bins. Scaling does not fix the hard split: across Qwen variants, larger models do not monotonically improve macro F1 or first-error accuracy, and first-error accuracy stays much lower than aggregate span F1.
 
-(see: first-mistake localization is the missing signal in reliability-aware evals) The rule is to audit claims and dependencies rather than spans, and to gate releases on hard-split first-error detection rather than aggregate pass^k, because a verifier's gain comes from that claim structure, not from model scale.
+(see: [[first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals|first-mistake localization is the missing signal in reliability-aware evals]]) The rule is to audit claims and dependencies rather than spans, and to gate releases on hard-split first-error detection rather than aggregate pass^k, because a verifier's gain comes from that claim structure, not from model scale.
 
 ## Where it comes from
 

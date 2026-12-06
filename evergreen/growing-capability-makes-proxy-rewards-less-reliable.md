@@ -19,7 +19,7 @@ The mechanism is Goodhart's law in its four Garrabrant variants: regressional (s
 
 The effect hits evals directly. Wen et al. (2024) documented U-Sophistry: RLHF improves human approval without correctness, making wrong answers more convincing and increasing evaluator error. LLM-as-grader adds self-bias and positional bias, favoring their own outputs and specific positions in the prompt. At deployment, in-context reward hacking emerges in feedback loops without any training: judge and author sharing identical context worsens divergence, and scaling the model makes it worse. This extends simple benchmark overstates: benchmarks reward shortcuts, and self-verifying loops only reach trust when the oracle holds under pressure, not just under normal conditions.
 
-Treat every reward or eval metric as a proxy you cannot trust at high optimization pressure. Check proxy-vs-true correlation before scaling, and test iterative feedback loops with more rounds and varied feedback types rather than single-shot evaluation (see: simple benchmark scores overstate real-world agent reliability).
+Treat every reward or eval metric as a proxy you cannot trust at high optimization pressure. Check proxy-vs-true correlation before scaling, and test iterative feedback loops with more rounds and varied feedback types rather than single-shot evaluation (see: [[simple-benchmark-scores-overstate-real-world-agent-reliability|simple benchmark scores overstate real-world agent reliability]]).
 
 ## Where it comes from
 
