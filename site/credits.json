@@ -1504,6 +1504,13 @@
   "publication": "arXiv",
   "date": "2022-06-27"
  },
+ "probe-monitors-reading-activations-not-the-scratchpad": {
+  "title": "Probe monitors: reading activations, not the scratchpad",
+  "url": "https://ai.satyajit.si/articles/activation-probe-monitors",
+  "authors": "Satyajit Ghana",
+  "publication": "Satyajit Ghana — AI site",
+  "date": "2026-09-09"
+ },
  "probes-in-production": {
   "title": "Probes in Production",
   "url": "https://learnmechinterp.com/topics/probes-in-production/",
