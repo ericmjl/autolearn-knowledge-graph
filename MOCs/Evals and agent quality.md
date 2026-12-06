@@ -137,6 +137,7 @@
 - [[notes-on-probe-monitors-reading-activations-not-the-scratchpad|Probe monitors: reading activations, not the scratchpad]]
 - [[notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math|Judgement Tasks Is Where Humans Have the Edge: Don’t Overgeneralize from Progress in Math and Code — The Hardest AI Problems Still Require More Work]]
 - [[notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh|LLM Eval Judge Model Drift Detection: Build a Control System You Can Trust | QASkills.sh]]
+- [[notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943|LLM-as-Judge Drift: When Your Evaluator Upgrades and All Your Numbers Move - TianPan.co]]
 
 ## Notes
 
@@ -292,6 +293,7 @@
 - [[probe-cascade-cost-lives-in-the-threshold-not-the-probe|Probe cascade cost lives in the threshold, not the probe]]
 - [[harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable|Harness evolution stays honest only while the tasks stay verifiable]]
 - [[anchor-set-calibration-and-trace-visibility-together-catch-judge-drift|Anchor-set calibration and trace visibility together catch judge drift]]
+- [[a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument|A judge gate must treat a provider refresh as a new instrument]]
 
 ## Open questions
 
