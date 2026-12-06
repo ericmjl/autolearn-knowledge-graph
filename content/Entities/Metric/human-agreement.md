@@ -2,14 +2,15 @@
 title: "human agreement"
 ---
 
-Human agreement is a measure of how closely judges agree with human judgments, used to give statistical guarantees in cascades of cheaper judges first and stronger ones only when needed.
+Human agreement is a measure of how well a judge matches human raters, checked on a frozen label set.
 
 **Type:** Metric  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/costly-per-call-judges-should-escalate-only-miscalibrated-cases|Costly per-call judges should escalate only miscalibrated cases]] — "statistical guarantees of human agreement"
+- [[Source Notes/notes-on-your-llm-judge-is-untested-software-gate-it-like-the-rest-of-the-suite|Notes on: Your LLM Judge Is Untested Software. Gate It Like the Rest of the Suite.]] — "Human agreement on a frozen label set"
 
 ## Relations
 

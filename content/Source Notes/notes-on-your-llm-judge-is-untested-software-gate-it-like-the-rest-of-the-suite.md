@@ -25,3 +25,18 @@ The author argues that an LLM judge is software under test like any other compon
 - **A judge ships pinned or it is untested.** The author requires pinning the model identifier, refusing silent latest aliases, hashing the rubric file, pinning decoding settings and pairwise order policy, and treating a provider snapshot shipped under the same marketing name as a judge change that triggers re-calibration.
 - **An uncalibrated judge may comment but must never block.** The author's promotion rule lets candidate judges appear as PR comments or nightly dashboards, moots fully calibrated judges into the pass-rate gate, auto-demotes judges that drift to advisory, and quarantines chronically disagreeing ones.
 - **Re-calibration belongs on promotion, rubric edits, and provider upgrades.** The author says calibration sets and bias probes are cheaper than sampling the whole corpus, and should be spent at high blast radius: promotion events, rubric edits, and provider upgrades.
+
+## Entities mentioned
+
+- [[Entities/Concept/calibration-gate|calibration gate]] (Concept)
+- [[Entities/Concept/promotion-path|promotion path]] (Concept)
+- [[Entities/Concept/silent-latest-aliases|silent latest aliases]] (Concept)
+- [[Entities/Concept/trusted-oracle|trusted oracle]] (Concept)
+- [[Entities/Method/bias-probes|bias probes]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/pinning|Pinning]] (Method)
+- [[Entities/Tool/rand-judge-reliability-harness|RAND Judge Reliability Harness]] (Tool)
+- [[Entities/Dataset/calibration-set|calibration set]] (Dataset)
+- [[Entities/Dataset/frozen-label-set|frozen label set]] (Dataset)
+- [[Entities/Dataset/judgebiasbench|JudgeBiasBench]] (Dataset)
+- [[Entities/Metric/human-agreement|human agreement]] (Metric)

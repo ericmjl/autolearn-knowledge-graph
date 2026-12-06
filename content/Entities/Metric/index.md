@@ -2,7 +2,7 @@
 title: "Metric entities"
 ---
 
-369 Metric entities extracted from the wiki's notes. Sorted by how many notes mention them.
+370 Metric entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Metric/accuracy|accuracy]] (40): Accuracy is a measure used to score how well a model, judge, or configuration performs, reported as a percentage.
 - [[Entities/Metric/f1|F1]] (23): F1 is a score used to compare models and classifiers, but it can be misleading when a model over-predicts a label: recall rises while precision stays low, hiding discrimination.
@@ -13,9 +13,9 @@ title: "Metric entities"
 - [[Entities/Metric/cohen-s-kappa|Cohen's kappa]] (9): Cohen's kappa is a chance-corrected agreement metric used to calibrate and validate LLM judges, tracked against a threshold (around 0.6) rather than raw agreement.
 - [[Entities/Metric/precision|precision]] (9): Precision is a metric used to score how often a flagged or predicted case is correct; it is reported for probes, judges, detectors, and localization, and is traded against recall.
 - [[Entities/Metric/escalation-rate|escalation rate]] (6): Escalation rate is a monitored metric for model routing: it tracks how often requests are escalated to a higher-tier model and is used to judge whether routing pays and to watch divergence and budget.
+- [[Entities/Metric/agreement|agreement]] (5): Agreement is a measure of how closely a judge's scores match human raters, used to trigger re-calibration and to gate promotion.
 - [[Entities/Metric/cost|cost]] (5): Cost is the dollar or token expense used to compare models, agents, and routing strategies against accuracy.
 - [[Entities/Metric/macro-f1|macro-F1]] (5): macro-F1 is a metric used to score detectors, retrieval systems and model variants, reported as a percentage or 0-1 score.
-- [[Entities/Metric/agreement|agreement]] (4): Agreement is a metric measuring agreement between a judge and human raters or labels, used to calibrate judges and gate releases.
 - [[Entities/Metric/attack-success-rate|attack success rate]] (4): Attack success rate is a metric for how often an attack succeeds, reported as a percentage across benchmarks and evaluations.
 - [[Entities/Metric/chance-corrected-agreement|chance-corrected agreement]] (4): Chance-corrected agreement is a metric for judge and rater reliability, reported beside headline agreement instead of raw accuracy.
 - [[Entities/Metric/cohen-s-d|Cohen's d]] (4): Cohen's d is a metric used to quantify the size of a difference, such as the gap between AI-assisted and hand-coding quiz scores or the strength of an evaluation signal.
@@ -75,6 +75,7 @@ title: "Metric entities"
 - [[Entities/Metric/hits-1|Hits@1]] (2): Hits@1 is a retrieval metric used to report retrieval performance and the cost of removing retrieval components.
 - [[Entities/Metric/hits-10|Hits@10]] (2): Hits@10 is a retrieval metric used to score ranking quality, reported as a percentage on benchmarks such as MultiHop-RAG.
 - [[Entities/Metric/hops-per-query|hops per query]] (2): Hops per query is a metric teams track in agentic retrieval loops, alongside tool selection precision and redundant retrieval rate, because answer quality alone is not a proxy for health in a loop.
+- [[Entities/Metric/human-agreement|human agreement]] (2): Human agreement is a measure of how well a judge matches human raters, checked on a frozen label set.
 - [[Entities/Metric/human-audit-agreement|human-audit agreement]] (2): Human-audit agreement is a metric that tracks whether a human-checked sample agrees with outputs, measuring correctness rather than change.
 - [[Entities/Metric/inconclusive-rate|inconclusive rate]] (2): Inconclusive rate is a tracked measure of how often an eval gate returns inconclusive; a rising rate means the suite lacks power, the system became more variable, or the margin is tighter than the budget can support.
 - [[Entities/Metric/judge-score-distribution|judge score distribution]] (2): Judge score distribution is a metric tracked with control charts to catch gradual departure from the historical distribution.
@@ -213,6 +214,7 @@ title: "Metric entities"
 - [[Entities/Metric/first-solve-time|First Solve Time]] (1): First Solve Time is a metric for how long it takes to solve a task; Cybench tasks span 2 minutes to 25 hours.
 - [[Entities/Metric/first-alert-timing|first-alert timing]] (1): First-alert timing is a metric for how late a probe fires, used alongside AUROC and F1 because identical accuracy can still be less useful when alerts arrive late.
 - [[Entities/Metric/five-level-scale|five-level scale]] (1): A five-level scale is a scoring metric with levels Not At All 0.0, Not Generally 0.25, Neutral/Mixed 0.5, Generally Yes 0.75 and Completely Yes 1.0, used to score a response against prior messages and tool executions, passing at 0.5.
+- [[Entities/Metric/flake-aware-rates|flake-aware rates]] (1): Flake-aware rates are the rates used in the pass-rate gate for a calibrated judge.
 - [[Entities/Metric/fleiss-kappa|Fleiss' kappa]] (1): Fleiss' kappa is a kappa measure for three or more raters, used to judge agreement and trigger rubric iteration when it falls below about 0.61.
 - [[Entities/Metric/focused-vs-full-gap|focused-vs-full gap]] (1): The focused-vs-full gap is a metric that tells you which tokens carry signal.
 - [[Entities/Metric/forbidden-exposure|forbidden exposure]] (1): Forbidden exposure is a metric that scores how much exposure a control policy allows, reported alongside admissible rate and utility.
@@ -223,7 +225,6 @@ title: "Metric entities"
 - [[Entities/Metric/group-standardized-fitness|group-standardized fitness]] (1): Group-standardized fitness is the score used to rank a parallel group of candidate harnesses on the same tasks.
 - [[Entities/Metric/harmonic-mean|harmonic mean]] (1): Harmonic mean is a single score that combines clean-context and adversarial accuracy, used to compare systems overall.
 - [[Entities/Metric/held-out-solve-rates|held-out solve rates]] (1)
-- [[Entities/Metric/human-agreement|human agreement]] (1): Human agreement is a measure of how closely judges agree with human judgments, used to give statistical guarantees in cascades of cheaper judges first and stronger ones only when needed.
 - [[Entities/Metric/human-override-rate|human override rate]] (1): Human override rate is a metric tracked by early-warning trend watchers alongside confidence distribution, judge disagreement and abstention to catch slow leaks.
 - [[Entities/Metric/human-label-agreement|human-label agreement]] (1): A metric used in calibration screening, with a gate above roughly 0.80, re-checked after every model upgrade.
 - [[Entities/Metric/human-versus-judge-agreement|human-versus-judge agreement]] (1): A metric tracked over time in a drift dashboard alongside pass rate and production failure rate.

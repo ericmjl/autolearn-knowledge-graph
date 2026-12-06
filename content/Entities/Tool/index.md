@@ -2,7 +2,7 @@
 title: "Tool entities"
 ---
 
-522 Tool entities extracted from the wiki's notes. Sorted by how many notes mention them.
+524 Tool entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Tool/claude-code|Claude Code]] (22): Claude Code is a coding agent tool used in agentic engineering workflows; it reads its strictAllowlist from user or managed settings, sends compaction summaries, and can be tricked by prompt injection.
 - [[Entities/Tool/gpt-4o|GPT-4o]] (20): GPT-4o is a large language model used as a baseline and comparator in benchmarks and studies of reasoning, retrieval, agents, and vulnerability detection.
@@ -245,6 +245,7 @@ title: "Tool entities"
 - [[Entities/Tool/broker|broker]] (1): A broker is a firewall-side component that routes API calls and attaches the real key server-side, so the secret never enters the sandbox while the agent still reads and writes through it.
 - [[Entities/Tool/browser-automation-mcps|browser-automation MCPs]] (1)
 - [[Entities/Tool/calendly|Calendly]] (1)
+- [[Entities/Tool/calibration-suite|calibration suite]] (1): A calibration suite is a tool used to re-run calibration for a judge on every change.
 - [[Entities/Tool/capscope|CapScope]] (1): CapScope is a defense that derives an immutable authority ceiling before reading untrusted context.
 - [[Entities/Tool/captain-agent|Captain-Agent]] (1)
 - [[Entities/Tool/central-dashboard|central dashboard]] (1): A central dashboard is a tool used to track recall at each threshold.
@@ -459,6 +460,7 @@ title: "Tool entities"
 - [[Entities/Tool/ragas|Ragas]] (1)
 - [[Entities/Tool/ragdefender|RAGDefender]] (1)
 - [[Entities/Tool/ramp-router|Ramp Router]] (1): Ramp Router is a router that sends every AI request to the lowest-cost model that clears a quality bar, cutting the inference bill while completing the same work.
+- [[Entities/Tool/rand-judge-reliability-harness|RAND Judge Reliability Harness]] (1): The RAND Judge Reliability Harness evaluates judges across benchmarks and found no judge uniformly reliable after formatting, paraphrasing, and verbosity changes.
 - [[Entities/Tool/rats|RATS]] (1): RATS is an attestation mechanism that answers whether a record is authentic and verifiable.
 - [[Entities/Tool/read_file|read_file]] (1)
 - [[Entities/Tool/reason|Reason]] (1)

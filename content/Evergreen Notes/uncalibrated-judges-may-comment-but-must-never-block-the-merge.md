@@ -27,3 +27,18 @@ Read together with the sampled calibration evergreen, the production gate waits 
 ## What this builds on
 
 - [[calibrated-judges-not-trusted-ones-keep-evaluation-honest|Judges need calibration against human labels and re-calibration after upgrades]]
+
+## Entities mentioned
+
+- [[Entities/Concept/calibrated-judge|calibrated judge]] (Concept)
+- [[Entities/Concept/calibration-gate|calibration gate]] (Concept)
+- [[Entities/Concept/candidate-judge|candidate judge]] (Concept)
+- [[Entities/Concept/deterministic-invariants|Deterministic invariants]] (Concept)
+- [[Entities/Concept/promotion-path|promotion path]] (Concept)
+- [[Entities/Concept/re-calibration|re-calibration]] (Concept)
+- [[Entities/Concept/self-preference|Self-preference]] (Concept)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Tool/calibration-suite|calibration suite]] (Tool)
+- [[Entities/Dataset/frozen-calibration-set|frozen calibration set]] (Dataset)
+- [[Entities/Metric/agreement|agreement]] (Metric)
+- [[Entities/Metric/flake-aware-rates|flake-aware rates]] (Metric)

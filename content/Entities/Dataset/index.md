@@ -2,11 +2,11 @@
 title: "Dataset entities"
 ---
 
-255 Dataset entities extracted from the wiki's notes. Sorted by how many notes mention them.
+258 Dataset entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (26): SWE-Bench Verified is a software-engineering benchmark used to report held-out pass rates for agents and harnesses.
 - [[Entities/Dataset/hotpotqa|HotpotQA]] (15): HotpotQA is a multi-hop question-answering dataset used to evaluate retrieval, reasoning, verification, and agentic systems.
-- [[Entities/Dataset/calibration-set|calibration set]] (10): A calibration set is a frozen, human-labeled dataset used to validate and recalibrate an LLM-as-judge; its size depends on the label marginals.
+- [[Entities/Dataset/calibration-set|calibration set]] (11): A calibration set is a frozen, human-labeled dataset used to validate and recalibrate an LLM-as-judge; its size depends on the label marginals.
 - [[Entities/Dataset/terminal-bench-2.0|Terminal-Bench 2.0]] (10): Terminal-Bench 2.0 is a terminal-based agent benchmark used to measure agent success and held-out pass rates.
 - [[Entities/Dataset/terminal-bench|Terminal-Bench]] (9): Terminal-Bench is a benchmark of tasks used to measure agent performance, with pass rates and task outcomes reported across runs.
 - [[Entities/Dataset/musique|MuSiQue]] (7): MuSiQue is a multi-hop question-answering dataset used to evaluate decomposition, retrieval, verification, and multi-agent reasoning.
@@ -165,7 +165,9 @@ title: "Dataset entities"
 - [[Entities/Dataset/four-hop-stratum|four-hop stratum]] (1): The four-hop stratum is a stratum of MuSiQue used in a pilot with an 8B backbone.
 - [[Entities/Dataset/freshqa|FreshQA]] (1): FreshQA is a standard benchmark that hides many insufficient-context instances.
 - [[Entities/Dataset/frontierswe|FrontierSWE]] (1)
+- [[Entities/Dataset/frozen-calibration-set|frozen calibration set]] (1): A frozen calibration set is a set of agent transcripts labeled with the same rubric CI will use, used to score a candidate judge under a fixed protocol.
 - [[Entities/Dataset/frozen-golden-set|frozen golden set]] (1)
+- [[Entities/Dataset/frozen-label-set|frozen label set]] (1): A frozen label set is a set of labels used to measure human agreement for an LLM judge.
 - [[Entities/Dataset/function-calling|Function Calling]] (1)
 - [[Entities/Dataset/gaia-val|GAIA-val]] (1): GAIA-val is a dataset of real trajectories used to build TELBench.
 - [[Entities/Dataset/grouse|GroUSE]] (1): GroUSE is a public groundedness benchmark with 144 unit tests across seven failure modes.
@@ -186,6 +188,7 @@ title: "Dataset entities"
 - [[Entities/Dataset/it-bench|IT-Bench]] (1): IT-Bench is a dataset used to diagnose why enterprise agents fail.
 - [[Entities/Dataset/itbench-sre-traces|ITBench SRE traces]] (1): ITBench SRE traces are 310 traces analyzed with MAST to diagnose why enterprise agents fail.
 - [[Entities/Dataset/judge-bench|JUDGE-BENCH]] (1): JUDGE-BENCH is a benchmark across 20 NLP tasks and 11 judge models that reports modest chance-corrected agreement for the highest-valid-response models, with very large variance by dataset.
+- [[Entities/Dataset/judgebiasbench|JudgeBiasBench]] (1): JudgeBiasBench documents a taxonomy of 12 bias types across four dimensions for LLM judges.
 - [[Entities/Dataset/labeled-outcomes|labeled outcomes]] (1): Labeled outcomes are outcomes used to calibrate scores.
 - [[Entities/Dataset/lite-80|Lite-80]] (1): Lite-80 is an 80-instance subset of the full-350 benchmark, covering 38 of 43 repos, that approximates full-350 mean Pass@1 at about a quarter of the cost.
 - [[Entities/Dataset/llm-golden-dataset|LLM Golden Dataset]] (1)

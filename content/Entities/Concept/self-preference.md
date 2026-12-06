@@ -5,7 +5,7 @@ title: "Self-preference"
 Self-preference is a judge bias in which a model favors its own outputs or drafts regardless of quality, often because it recognizes its own formatting and phrasing.
 
 **Type:** Concept  
-**Mentioned in:** 7 notes
+**Mentioned in:** 8 notes
 
 ## Notes that mention it
 
@@ -16,6 +16,7 @@ Self-preference is a judge bias in which a model favors its own outputs or draft
 - [[Evergreen Notes/judges-need-recalibration-when-their-model-prompt-or-product-changes|Judges need recalibration when their model, prompt, or product changes]] — "screen for discriminability and self-preference"
 - [[Source Notes/notes-on-can-we-trust-llm-judges-a-study-of-capability-dependent-biases-and-multi-judge-ensemble|Notes on: Can We Trust LLM Judges: A Study of Capability-Dependent Biases and Multi-Judge Ensemble for Bias Calibration]] — "self-preference FPR gap increases"
 - [[Source Notes/notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges|Notes on: Self- and Other-Labels Induce Bidirectional Bias in LLM Judges]] — "the well-studied self-preference bias in LLM judges is confounded"
+- [[Evergreen Notes/uncalibrated-judges-may-comment-but-must-never-block-the-merge|Uncalibrated judges may comment but must never block the merge]] — "self-preference when the judge comes from the agent's own family"
 
 ## Relations
 

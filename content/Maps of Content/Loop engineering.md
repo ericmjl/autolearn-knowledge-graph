@@ -182,6 +182,7 @@
 - [[asi-dimension-weights-must-be-tuned-per-system-not-treated-as-a-universal-score|ASI dimension weights must be tuned per system, not treated as a universal score]]
 - [[release-gates-consume-statistical-consistency-and-calibrated-judgment-not-one-green-run|Release gates consume statistical consistency and calibrated judgment, not one green run]]
 - [[answer-stability-plus-a-calibrated-margin-stops-wasteful-retrieval-loops|Answer stability plus a calibrated margin stops wasteful retrieval loops]]
+- [[paired-replay-separates-product-drift-from-judge-drift|Paired replay separates product drift from judge drift]]
 
 ## Open questions
 
