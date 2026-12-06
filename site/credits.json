@@ -1070,6 +1070,13 @@
   "publication": "Anthropic",
   "date": "2026-10-09"
  },
+ "judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math": {
+  "title": "Judgement Tasks Is Where Humans Have the Edge: Don’t Overgeneralize from Progress in Math and Code — The Hardest AI Problems Still Require More Work",
+  "url": "https://www.deeplearning.ai/the-batch/formal-verification-meets-unverifiable-judgement",
+  "authors": "Analytics DeepLearning AI",
+  "publication": "DeepLearning.AI",
+  "date": "2026-10-16"
+ },
  "karpathy-on-coding-with-claude-and-leverage-x-post": {
   "title": "Karpathy on coding with Claude and leverage (X post)",
   "url": "https://x.com/karpathy/status/2015883857489522876",
