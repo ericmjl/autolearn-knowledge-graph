@@ -818,6 +818,13 @@
   "publication": "RAM @ Meta AI",
   "date": "2024-11-28"
  },
+ "harness-affects-cost-more-than-correctness": {
+  "title": "Harness affects cost more than correctness",
+  "url": "https://arena.ai/blog/coding-agents-harness-tax",
+  "authors": "",
+  "publication": "arena.ai",
+  "date": "2026-09-18"
+ },
  "harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows": {
   "title": "Harness-Bench: Evaluating Agent Harnesses across Models and Realistic Workflows",
   "url": "https://arxiv.org/html/2605.27922",
