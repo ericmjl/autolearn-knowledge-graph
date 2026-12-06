@@ -1560,6 +1560,13 @@
   "publication": "arXiv",
   "date": "2025-12-30"
  },
+ "quantifying-overclaiming-propensity-in-frontier-llm-agents": {
+  "title": "Quantifying Overclaiming Propensity in Frontier LLM Agents",
+  "url": "https://arxiv.org/html/2609.20812",
+  "authors": "",
+  "publication": "arXiv",
+  "date": "2025-08-13"
+ },
  "question-decomposition-for-retrieval-augmented-generation": {
   "title": "Question Decomposition for Retrieval-Augmented Generation",
   "url": "https://arxiv.org/html/2507.00355v1",
@@ -2007,6 +2014,13 @@
   "authors": "Yubin Kim, Xin Liu",
   "publication": "research.google",
   "date": "2026-01-28"
+ },
+ "towards-reliable-context-compression-for-long-horizon-agents-an-empirical-study-of": {
+  "title": "Towards Reliable Context Compression for Long-Horizon Agents: An Empirical Study of Execution Instability",
+  "url": "https://arxiv.org/html/2608.06503",
+  "authors": "Liang Wu Affiliation Nokia, Sunnyvale, CA, USA Email zrh",
+  "publication": "arXiv",
+  "date": "2026-06-15"
  },
  "training-agents-to-self-report-misbehavior": {
   "title": "Training agents to self-report misbehavior",
