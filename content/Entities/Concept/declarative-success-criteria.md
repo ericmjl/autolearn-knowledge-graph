@@ -2,7 +2,7 @@
 title: "declarative success criteria"
 ---
 
-Declarative success criteria are success conditions given to agents, such as tests first, browser MCP and naive-then-optimize, rather than imperative instructions.
+Declarative success criteria are goals given to agents, such as tests first, browser MCP, or naive-then-optimize, rather than imperative instructions.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

@@ -2,7 +2,7 @@
 title: "LLM Wiki"
 ---
 
-LLM Wiki is a pattern for building personal knowledge bases in which an LLM incrementally reads, extracts, and integrates sources into a persistent, interlinked markdown wiki compiled at ingest time and kept current.
+LLM Wiki is a pattern for building a persistent, interlinked markdown knowledge base: an LLM incrementally reads, extracts and integrates sources at ingest time into a compiled wiki rather than retrieving raw documents at query time, with three layers (raw sources, an LLM-owned wiki, a schema) and ingest, query and lint workflows.
 
 **Type:** Concept  
 **Also called:** LLM Wiki pattern  

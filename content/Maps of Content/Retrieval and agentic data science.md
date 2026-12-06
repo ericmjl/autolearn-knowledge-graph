@@ -30,6 +30,7 @@
 - [[notes-on-ai-router-v-m-srazil-et-na-polovinu-te-ale-bloud-naslepo-ai-founders|AI router vám srazil účet na polovinu. Teď ale bloudí naslepo. - AI Founders]]
 - [[notes-on-rag-knowledge-base-freshness-the-staleness-problem-teams-solve-last-tianpan-co|RAG Knowledge Base Freshness: The Staleness Problem Teams Solve Last - TianPan.co]]
 - [[notes-on-llm-wiki-maintenance-drift-contradictions-and-review|LLM Wiki Maintenance: Drift, Contradictions and Review]]
+- [[notes-on-multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy|Multi-Hop RAG: When Decomposing Questions Beats Retrieving Once · Groundy]]
 
 ## Notes
 

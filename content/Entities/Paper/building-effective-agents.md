@@ -2,7 +2,7 @@
 title: "Building effective agents"
 ---
 
-Building effective agents is an Anthropic paper arguing that successful agentic systems use simple, composable patterns rather than complex frameworks, add complexity only when it demonstrably improves outcomes, and treat tool design, transparency and simplicity as first-class concerns.
+"Building effective agents" is an Anthropic paper arguing that simple, composable patterns beat complex frameworks, with tool design, transparency, simplicity, and call separation as core principles.
 
 **Type:** Paper  
 **Mentioned in:** 5 notes

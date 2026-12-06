@@ -2,6 +2,8 @@
 title: "Wiki linting"
 ---
 
+Wiki linting is a periodic health check over the compiled knowledge base that catches drift between the artifact and reality. It is cheap enough for an LLM to run, and it also surfaces new questions, sources, and filed-back answers.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

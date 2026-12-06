@@ -2,7 +2,7 @@
 title: "imperative instructions"
 ---
 
-Imperative instructions are direct commands to agents, contrasted with declarative success criteria; leverage comes from the latter rather than the former.
+Imperative instructions are the directives agents are contrasted with declarative success criteria; leverage comes from giving agents declarative success criteria rather than imperative instructions.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

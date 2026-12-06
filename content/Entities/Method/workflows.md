@@ -2,7 +2,7 @@
 title: "workflows"
 ---
 
-Workflows are predefined code paths that encode fixed sequences, unlike agents that are handed a target and choose how to reach it.
+Workflows are LLM-orchestrated processes built from predefined code paths, rather than agents that dynamically direct their own processes and tool use.
 
 **Type:** Method  
 **Mentioned in:** 3 notes

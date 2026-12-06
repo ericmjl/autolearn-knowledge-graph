@@ -2,7 +2,7 @@
 title: "Tool entities"
 ---
 
-519 Tool entities extracted from the wiki's notes. Sorted by how many notes mention them.
+520 Tool entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Tool/claude-code|Claude Code]] (22): Claude Code is a coding agent tool used in agentic engineering workflows; it reads its strictAllowlist from user or managed settings, sends compaction summaries, and can be tricked by prompt injection.
 - [[Entities/Tool/gpt-4o|GPT-4o]] (21): GPT-4o is a large language model evaluated on benchmarks and reliability studies, including pairwise vulnerability discrimination, reasoning search, and agent task completion.
@@ -28,6 +28,7 @@ title: "Tool entities"
 - [[Entities/Tool/mlflow|MLflow]] (6): MLflow is a software tool for LLM evaluation and agent observability, covering calibration, continuous evaluation loops, and logged evaluation runs.
 - [[Entities/Tool/qwen-3-8b|Qwen 3 8B]] (6): Qwen 3 8B is an open model used as a small verifier, judge, and token-level hallucination detector in LLM evaluations.
 - [[Entities/Tool/qwen3|Qwen3]] (6): Qwen3 is a model used in routing, reasoning, and safety evaluations, including as a common base for introspection adapters.
+- [[Entities/Tool/claude-haiku-4.5|Claude Haiku 4.5]] (5): Claude Haiku 4.5 is a model used as a weaker sibling in encrypted-reasoning-trace attacks and as an example of an alias ID that can silently repoint to a newer snapshot.
 - [[Entities/Tool/claude-opus-5.5|Claude Opus 5.5]] (5): Claude Opus 5.5 is a frontier model used as a judge/evaluator, compared with tuned evaluators and cheaper judges on accuracy, recall and cost.
 - [[Entities/Tool/eval-g1|Eval-G1]] (5): Eval-G1 is a purpose-built small language model that scores and protects production traffic; its small tuned adapters predict one token per verdict.
 - [[Entities/Tool/gemini-3.1-flash-lite|gemini-3.1-flash-lite]] (5): Gemini 3.1 Flash Lite is a small model used as a judge/detector and as an evaluation backbone for evolved harnesses.
@@ -40,7 +41,6 @@ title: "Tool entities"
 - [[Entities/Tool/opencode|OpenCode]] (5): OpenCode is a human-designed agent harness; it is a flattening harness and leads mean score at 66.3 in Harness Bench.
 - [[Entities/Tool/opentelemetry|OpenTelemetry]] (5): OpenTelemetry is a telemetry and tracing tool that captures agent messages, tool executions and traces, with GenAI semantic conventions for model, operation, tokens and finish reason.
 - [[Entities/Tool/opus-4.5|Opus 4.5]] (5): Opus 4.5 is a model that largely removes context anxiety, enabling one continuous session with automatic compaction, and improves MCP evaluation accuracy.
-- [[Entities/Tool/claude-haiku-4.5|Claude Haiku 4.5]] (4): Claude Haiku 4.5 is a model used as a weaker sibling in encrypted-reasoning-trace attacks and as a comparison point in harness-evolution gains.
 - [[Entities/Tool/deepseek-v3-0324|DeepSeek-V3-0324]] (4): DeepSeek-V3-0324 is a model noted for top-tier quality and generation with near-zero self-preference bias, beta=0.024.
 - [[Entities/Tool/git|git]] (4): Git is a version-control tool used to version golden datasets and to commit agent working trees, such as one commit per turn.
 - [[Entities/Tool/glm-5.2|GLM 5.2]] (4)
@@ -51,7 +51,7 @@ title: "Tool entities"
 - [[Entities/Tool/inspect-cyber|Inspect Cyber]] (4): Inspect Cyber is an open-source Python package that standardises agentic cyber evaluations into two configuration files, one for the evaluation and one for its infrastructure, so developers build environments instead of setup code.
 - [[Entities/Tool/kimi|Kimi]] (4): Kimi is a model developed by Moonshot AI; it shows model-specific compaction behavior, with median first compaction falling from about 84% to 29% of the budget at 128K and 41% fewer cumulative input tokens at 32K.
 - [[Entities/Tool/kimi-k2|Kimi-K2]] (4): Kimi-K2 is a model evaluated for token consumption and failure modes.
-- [[Entities/Tool/lint|lint]] (4): Lint is a wiki health-check tool that flags contradictions, stale claims, orphan pages, missing concept pages, missing cross-references and data gaps, and can suggest new questions and sources.
+- [[Entities/Tool/lint|lint]] (4): Lint is a wiki health-check workflow that flags contradictions, stale claims, orphan pages, missing concept pages, missing cross-references and data gaps, and can suggest new questions and sources.
 - [[Entities/Tool/longcat-flash-chat|LongCat-Flash-Chat]] (4): LongCat-Flash-Chat is a model evaluated as an LLM judge, with high discriminability (pi=0.87) but heavy self-preference (beta=0.307).
 - [[Entities/Tool/mistral-7b|Mistral-7B]] (4): Mistral-7B is a small language model used in ambiguity detection, token-level hallucination detection, and cascaded selective evaluation.
 - [[Entities/Tool/model-context-protocol|Model Context Protocol]] (4): Model Context Protocol is a protocol for dynamic, user-driven agent systems that replaces static, developer-controlled API integrations; it specifies communication, not authentication, authorization, or access control.
@@ -265,6 +265,7 @@ title: "Tool entities"
 - [[Entities/Tool/claude-3-5|Claude-3-5]] (1)
 - [[Entities/Tool/claude-family|Claude-family]] (1)
 - [[Entities/Tool/claude-family-judges|Claude-family judges]] (1)
+- [[Entities/Tool/claude-haiku-4-5-20251001|claude-haiku-4-5-20251001]] (1)
 - [[Entities/Tool/clef|Clef]] (1): Clef is a Cloudflare decision model that promises fast, inexpensive classification as an alternative to LLM judges for automated evals.
 - [[Entities/Tool/clef-flash|Clef Flash]] (1)
 - [[Entities/Tool/cline|Cline]] (1): Cline is a flattening harness that flattens the typed conversation into a single plain string with in-band role labels.

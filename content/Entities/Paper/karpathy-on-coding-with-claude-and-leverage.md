@@ -2,6 +2,8 @@
 title: "Karpathy on coding with Claude and leverage"
 ---
 
+Karpathy on coding with Claude and leverage is an X post arguing that leverage comes from giving agents goals and success criteria rather than imperative instructions.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

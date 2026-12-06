@@ -2,16 +2,15 @@
 title: "distribution shift"
 ---
 
-Distribution shift is a change in input statistics or traffic that can make probes and judges miss failures; it is the dominant production failure mode, led by sequence-length mismatch, and begins at launch.
+Distribution shift is a divergence between expected and actual input conditions; in production probes it is the dominant failure mode, led by sequence-length mismatch, and in monitoring it helps indicate where to look without measuring correctness.
 
 **Type:** Concept  
-**Mentioned in:** 3 notes
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-monitoring-judge-drift|Notes on: Monitoring Judge Drift]] — "Distribution shift, probability shape, input statistics and human-audit agreement all tell you where to look, but only human-audit agreement measures correctness."
 - [[Source Notes/notes-on-probes-in-production|Notes on: Probes in Production]] — "The dominant failure mode is distribution shift, led by sequence-length mismatch"
-- [[Evergreen Notes/user-drift-not-system-drift-ages-the-eval-set|User drift, not system drift, ages the eval set]] — "Launch is the start of distribution shift, not the end of development."
 
 ## Relations
 

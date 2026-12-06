@@ -23,3 +23,14 @@ The ShiftQuality monitoring guide walks through ten steps for catching prompt dr
 - **Replay the eval set daily or weekly and alert on a 5% pass-rate drop.** Run the eval set against the current production prompt, compare pass rate to the mean of the last seven days, and alert when it falls below baseline minus 0.05; same inputs, same prompt, same model, so a drift means something external moved.
 - **Alert on z-score anomalies and human-review random samples.** Flag metrics with |z| > 3 (pass rate, avg score, avg output length, avg latency, cost per request); daily sample of 20 production outputs for human spot-check of qualitative drift.
 - **Track user feedback trends and alert on a 5% weekly drop.** Group thumbs-up/down rates by day over 30 days; a 5% week-over-week drop in positive feedback counts as drift, complementing the metric-based alerts.
+
+## Entities mentioned
+
+- [[Entities/Concept/prompt-drift|prompt drift]] (Concept)
+- [[Entities/Method/human-spot-checks|human spot-checks]] (Method)
+- [[Entities/Tool/claude-haiku-4.5|Claude Haiku 4.5]] (Tool)
+- [[Entities/Tool/claude-haiku-4-5-20251001|claude-haiku-4-5-20251001]] (Tool)
+- [[Entities/Metric/pass-rate|pass rate]] (Metric)
+- [[Entities/Metric/positive-feedback|positive feedback]] (Metric)
+- [[Entities/Paper/monitor-for-prompt-drift---ai-evaluation-monitoring|Monitor for Prompt Drift — AI Evaluation & Monitoring]] (Paper)
+- [[Entities/Organization/shiftquality|ShiftQuality]] (Organization)

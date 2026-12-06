@@ -2,6 +2,8 @@
 title: "zone map"
 ---
 
+A zone map is a map of hidden constraints drawn by blast radius, used in brownfield agentic engineering to make cheap changes trustworthy.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

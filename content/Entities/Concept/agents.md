@@ -2,8 +2,6 @@
 title: "agents"
 ---
 
-Agents are systems in which LLMs dynamically direct their own processes and tool usage, unlike workflows that use predefined code paths.
-
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

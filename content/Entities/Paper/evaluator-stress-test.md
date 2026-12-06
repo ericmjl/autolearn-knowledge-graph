@@ -2,6 +2,8 @@
 title: "Evaluator Stress Test"
 ---
 
+The Evaluator Stress Test is a paper that generates format-only and content-only variants of outputs under semantic validity audits, tracks which sensitivity carries the score, and flags gains that are format-driven rather than content-driven.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

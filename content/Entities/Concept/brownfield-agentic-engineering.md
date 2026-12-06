@@ -2,6 +2,8 @@
 title: "Brownfield agentic engineering"
 ---
 
+Brownfield agentic engineering makes cheap changes trustworthy by making hidden constraints visible through a zone map drawn by blast radius, characterization tests that pin today's behavior, and a durable research memo that outlives the session.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

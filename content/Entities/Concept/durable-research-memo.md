@@ -2,6 +2,8 @@
 title: "durable research memo"
 ---
 
+A durable research memo is a research artifact that outlives the session, used in brownfield agentic engineering to make hidden constraints visible.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

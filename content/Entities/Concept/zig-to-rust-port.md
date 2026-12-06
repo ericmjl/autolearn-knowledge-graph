@@ -2,6 +2,8 @@
 title: "Zig-to-Rust port"
 ---
 
+The Zig-to-Rust port is Bun's migration of a 535,000-line codebase, run as about 50 workflows over 11 days with two adversarial reviewers per unit and the entire pre-existing test suite as the merge gate.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

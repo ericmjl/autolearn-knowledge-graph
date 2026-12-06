@@ -2,7 +2,7 @@
 title: "CHASE"
 ---
 
-CHASE is a counterfactual harness-evolution method that edits a harness around a fixed model, then searches executable protocol transforms that preserve the tasks but cut the gain, keeping only transforms that pass a confirmation threshold.
+CHASE is a counterfactual harness search and evolution method: a Proposer edits the harness around a fixed model while a Challenger searches executable protocol transforms that preserve the tasks but cut the harness's gain, with a validity firewall rejecting transforms that alter the task, ground truth or scoring, and confirmed losses entering an archive that constrains later updates.
 
 **Type:** Method  
 **Mentioned in:** 6 notes

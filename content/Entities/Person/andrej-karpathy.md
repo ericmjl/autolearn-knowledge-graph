@@ -2,6 +2,8 @@
 title: "Andrej Karpathy"
 ---
 
+Andrej Karpathy is a person associated with the LLM Wiki pattern, which defines lint as a workflow.
+
 **Type:** Person  
 **Mentioned in:** 3 notes
 

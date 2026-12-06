@@ -2,6 +2,8 @@
 title: "closed-loop mitigation"
 ---
 
+Closed-loop mitigation is a technique triggered by EST that applies format penalty, judge randomization and data filtering to cut RL hacking and lift the LLM human win-rate.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

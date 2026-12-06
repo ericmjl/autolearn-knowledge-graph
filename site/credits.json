@@ -1336,6 +1336,13 @@
   "publication": "Wikipedia",
   "date": "2004-08-29"
  },
+ "multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy": {
+  "title": "Multi-Hop RAG: When Decomposing Questions Beats Retrieving Once · Groundy",
+  "url": "https://groundy.com/articles/multi-hop-rag-when-decomposing-questions-beats-retrieving-once/",
+  "authors": "Berry Mingus",
+  "publication": "Groundy",
+  "date": "2026-11-03"
+ },
  "my-llm-coding-workflow-going-into-2026-addy-osmani": {
   "title": "My LLM coding workflow going into 2026 (Addy Osmani)",
   "url": "https://addyosmani.com/blog/ai-coding-workflow/",

@@ -2,7 +2,7 @@
 title: "evals"
 ---
 
-Evals are a technique that run a real system on a fixed dataset, score every result, and compare each run to the last accepted baseline, and can score the full interaction rather than just the final answer.
+Evals are a method for checking a system by running it on a fixed dataset, scoring every result, and comparing each run to the last accepted baseline.
 
 **Type:** Method  
 **Also called:** eval  

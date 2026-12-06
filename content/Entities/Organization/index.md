@@ -2,7 +2,7 @@
 title: "Organization entities"
 ---
 
-116 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
+117 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Organization/anthropic|Anthropic]] (50): Anthropic is an organization that publishes guidance and studies on agentic systems, covering compaction, tool design, and AI assistance.
 - [[Entities/Organization/openai|OpenAI]] (33)
@@ -45,7 +45,6 @@ title: "Organization entities"
 - [[Entities/Organization/qodo|Qodo]] (2): Qodo is an organization that built a new agentic eval framework to better capture gains on longer, more complex tasks.
 - [[Entities/Organization/strongdm|StrongDM]] (2): StrongDM is an organization that runs a Level 5 pipeline and treats validation scenarios as holdout sets stored outside the codebase, evaluated by a separate system asking whether a real user got what they came for.
 - [[Entities/Organization/sygentai|SygentAI]] (2)
-- [[Entities/Organization/tianpan.co|TianPan.co]] (2)
 - [[Entities/Organization/tracelab|TraceLab]] (2): TraceLab is an organization that studied 350,000 LLM steps, measuring compaction frequency, prefix-token cost share and average prefill amplification.
 - [[Entities/Organization/uber|Uber]] (2): Uber is an organization that describes a defense-in-depth framework for securing AI agents across the lifecycle, including provisioning-time validation, runtime enforcement, and continuous assurance.
 - [[Entities/Organization/uc-berkeley|UC Berkeley]] (2): UC Berkeley is an organization that researches multi-agent LLM systems, including analyses of coordination failures and of why enterprise agents fail.
@@ -107,12 +106,14 @@ title: "Organization entities"
 - [[Entities/Organization/public-interest-oversight-board|Public Interest Oversight Board]] (1): The Public Interest Oversight Board is an organization that oversees IFAC.
 - [[Entities/Organization/red-hat|Red Hat]] (1)
 - [[Entities/Organization/redwood|Redwood]] (1)
+- [[Entities/Organization/shiftquality|ShiftQuality]] (1): ShiftQuality is an organization whose monitoring guide walks through ten steps for catching prompt drift in production.
 - [[Entities/Organization/social-catalyst-lab|Social Catalyst Lab]] (1): Social Catalyst Lab is an organization that partners with the University of Zurich on Project APE, which quantifies how reliable LLM-powered verifiers are.
 - [[Entities/Organization/solarwinds|SolarWinds]] (1)
 - [[Entities/Organization/strands-agents|Strands Agents]] (1): Strands Agents is an organization that ships a FaithfulnessEvaluator that scores the most recent agent turn against the full conversation history.
 - [[Entities/Organization/stripe|Stripe]] (1)
 - [[Entities/Organization/theagentcompany|TheAgentCompany]] (1)
 - [[Entities/Organization/thinking-machines|Thinking Machines]] (1)
+- [[Entities/Organization/tianpan.co|TianPan.co]] (1)
 - [[Entities/Organization/trueiq|TrueIQ]] (1): TrueIQ is an organization whose guide describes a cascade pattern: grade every output with a cheap calibrated decision model, then forward only the items inside the escalation band to a frontier judge.
 - [[Entities/Organization/uk-aisi|UK AISI]] (1): UK AISI is an organization associated with Inspect Cyber, which collapses repetitive sandboxed cyber-eval setup into one file for the evaluation and one for its required infrastructure.
 - [[Entities/Organization/united-states-congress|United States Congress]] (1): The United States Congress is the body that exercises congressional oversight over U.S. federal agencies and other institutions.

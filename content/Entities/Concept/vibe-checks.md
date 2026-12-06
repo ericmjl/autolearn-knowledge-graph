@@ -2,8 +2,6 @@
 title: "vibe checks"
 ---
 
-Vibe checks are informal checks that are useful but not enough; products need evals tailored to users' tasks rather than generic benchmarks.
-
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

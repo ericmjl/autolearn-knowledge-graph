@@ -2,6 +2,8 @@
 title: "codemods"
 ---
 
+Codemods are a migration technique; Stripe's migration was done with codemods, with agents handling the exception queue.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

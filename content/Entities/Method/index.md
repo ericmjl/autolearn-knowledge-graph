@@ -13,9 +13,9 @@ title: "Method entities"
 - [[Entities/Method/grpo|GRPO]] (7): GRPO (Group Relative Policy Optimization) is a reinforcement-learning training method used to fine-tune models, applied with rewards such as binary pass/fail or one-minus-Brier.
 - [[Entities/Method/prompt-engineering|prompt-engineering]] (7)
 - [[Entities/Method/chain-of-thought-prompting|Chain-of-thought prompting]] (6): Chain-of-thought prompting is a prompting technique that provides a few step-by-step reasoning demonstrations, or asks the model to think step by step, so it generates intermediate reasoning steps before answering and improves accuracy on complex tasks.
-- [[Entities/Method/chase|CHASE]] (6): CHASE is a counterfactual harness-evolution method that edits a harness around a fixed model, then searches executable protocol transforms that preserve the tasks but cut the gain, keeping only transforms that pass a confirmation threshold.
+- [[Entities/Method/chase|CHASE]] (6): CHASE is a counterfactual harness search and evolution method: a Proposer edits the harness around a fixed model while a Challenger searches executable protocol transforms that preserve the tasks but cut the harness's gain, with a validity firewall rejecting transforms that alter the task, ground truth or scoring, and confirmed losses entering an archive that constrains later updates.
 - [[Entities/Method/harnessevolve|HarnessEvolve]] (6)
-- [[Entities/Method/b-testing|A/B testing]] (5): A/B testing is a layer of evaluation reserved for significant changes, part of a layered stack with unit tests and model/human eval.
+- [[Entities/Method/b-testing|A/B testing]] (5): A/B testing is the highest-cost layer of a layered evaluation stack, reserved for significant changes, sitting above fast unit tests and model/human eval in cost and cadence.
 - [[Entities/Method/bm25|BM25]] (5): BM25 is a lexical retrieval method that scores documents using IDF, term-frequency saturation, and length normalization, giving rare-token precision that embeddings cannot.
 - [[Entities/Method/ci-gate|CI gate]] (5): CI gate is a pre-merge check that runs evaluations on pull requests and blocks merges when quality drops below a configured threshold.
 - [[Entities/Method/kappa|kappa]] (5): Kappa is a chance-corrected agreement measure used to calibrate LLM judges and size calibration sets, with kappa >= 0.70 for substantial agreement and kappa >= 0.80 for strong agreement.
@@ -28,7 +28,7 @@ title: "Method entities"
 - [[Entities/Method/wilson-interval|Wilson interval]] (5): A Wilson interval is a confidence interval for a proportion that stays inside [0, 1] and is used when counts are small or proportions are near 0 or 1.
 - [[Entities/Method/activation-probes|activation probes]] (4): Activation probes are monitoring techniques that score model activations or conversation prefixes to flag suspicious behavior; they can trigger pauses and escalations, though alerts may arrive late and recall can degrade under sequence-length shift.
 - [[Entities/Method/centralized-coordination|centralized coordination]] (4): Centralized coordination is a multi-agent coordination pattern in which an orchestrator coordinates agents; it improves genuinely parallel tasks by over 80 percent.
-- [[Entities/Method/evals|evals]] (4): Evals are a technique that run a real system on a fixed dataset, score every result, and compare each run to the last accepted baseline, and can score the full interaction rather than just the final answer.
+- [[Entities/Method/evals|evals]] (4): Evals are a method for checking a system by running it on a fixed dataset, scoring every result, and comparing each run to the last accepted baseline.
 - [[Entities/Method/fine-tuning|fine-tuning]] (4): Fine-tuning is a technique that adapts a model to domain data, improving in-domain accuracy but not generalizing beyond the tasks it was trained for.
 - [[Entities/Method/lora|LoRA]] (4): LoRA is a fine-tuning method used to adapt models, including small LoRA fine-tunes, a shared adapter trained across many fine-tuned model organisms, and adapters on classifiers.
 - [[Entities/Method/rlhf|RLHF]] (4): RLHF is a training method that optimizes models against a proxy reward; it can overoptimize the proxy, diverge from intent, and produce face-saving habits that override factual knowledge.
@@ -46,6 +46,7 @@ title: "Method entities"
 - [[Entities/Method/deterministic-gates|deterministic gates]] (3): Deterministic gates are zero-cost checks that read state the agent did not author and catch malformed, empty, mistyped, repeated, or placeholder outputs, making the agent stop for a stated reason.
 - [[Entities/Method/distributed-tracing|Distributed tracing]] (3): Distributed tracing is a technique that correlates events across agent boundaries and, with retry signals, reduces mean time to resolution.
 - [[Entities/Method/dpo|DPO]] (3): DPO is a refinement stage used after SFT to prefer accurate self-reports over plausible-sounding wrong ones, improving verbalization accuracy and suppressing hallucinated behaviors.
+- [[Entities/Method/human-spot-checks|human spot-checks]] (3): Human spot-checks are periodic human review samples used to check judges and production outputs for drift, such as systematic judge drift or qualitative drift.
 - [[Entities/Method/hybrid-retrieval|hybrid retrieval]] (3): Hybrid retrieval combines sparse and dense retrieval, such as BM25 plus vector search, often with reciprocal rank fusion and optional cross-encoder reranking, to raise retrieval quality beyond either approach alone.
 - [[Entities/Method/memory|Memory]] (3): Memory is a technique for structured note-taking into persistent storage that survives across sessions, helping carry context between sessions.
 - [[Entities/Method/on-policy-supervised-fine-tuning|on-policy supervised fine-tuning]] (3): On-policy supervised fine-tuning is a training method that inserts a report_scheming() tool call alongside covert actions so agents self-report misbehavior.
@@ -62,7 +63,7 @@ title: "Method entities"
 - [[Entities/Method/tot|ToT]] (3): Tree of Thoughts (ToT) is a framework for language-model inference that generalizes Chain of Thought prompting by exploring coherent units of text as intermediate problem-solving steps.
 - [[Entities/Method/trajectory-tracking|trajectory-tracking]] (3): Trajectory-tracking is a method for catching reward hacking by comparing checkpoints across a trajectory rather than only watching scores.
 - [[Entities/Method/tthe|TTHE]] (3): TTHE is a test-time adaptation method for LLM agents that evolves a population of candidate harnesses on each unlabeled batch, using conservative repair, exploratory and adversarial proposers and a judge that selects on traces and execution-derived proxies.
-- [[Entities/Method/workflows|workflows]] (3): Workflows are predefined code paths that encode fixed sequences, unlike agents that are handed a target and choose how to reach it.
+- [[Entities/Method/workflows|workflows]] (3): Workflows are LLM-orchestrated processes built from predefined code paths, rather than agents that dynamically direct their own processes and tool use.
 - [[Entities/Method/50-prompt-eval|50-prompt eval]] (2): A 50-prompt eval is a small evaluation built from one's own prompts, used to measure cost and quality before and after routing with a quality floor per tier.
 - [[Entities/Method/ab-mcts-a|AB-MCTS-A]] (2): AB-MCTS-A is an adaptive-branching tree-search variant that aggregates refinements under a CONT node with Beta/Gaussian conjugate priors, performing strongly at larger budgets.
 - [[Entities/Method/ab-mcts-m|AB-MCTS-M]] (2): AB-MCTS-M is an adaptive-branching tree-search variant that uses a mixed-effects model with a random intercept per generated-then-refined group, converging faster on limited budgets.
@@ -87,7 +88,7 @@ title: "Method entities"
 - [[Entities/Method/cdd|CDD]] (2): CDD is a method that decomposes an answer path into context-implied and parametric answers, isolates and resolves conflicts, then perturbs the trace to test whether the resolution changes the answer.
 - [[Entities/Method/chain-of-thought-reasoning|chain-of-thought reasoning]] (2): Chain-of-thought reasoning is a reasoning method in which hallucination and error propagation are prevalent.
 - [[Entities/Method/chaincheck|ChainCheck]] (2): ChainCheck is an evaluation-validity audit for evidence-sufficiency benchmarks that checks whether near-ceiling gate scores hold up against artifact-only baselines and independent document-disjoint sets.
-- [[Entities/Method/characterization-tests|characterization tests]] (2): Characterization tests pin today's behavior, including ugly parts, before agents improve it, so the behavior the business runs on is recorded first.
+- [[Entities/Method/characterization-tests|characterization tests]] (2): Characterization tests pin today's behavior, including ugly parts, before agents improve it.
 - [[Entities/Method/claim-centric-auditing|claim-centric auditing]] (2): Claim-centric auditing is a mechanism that tracks claims in a ledger, classifies their support, routes narrow checks, and backtraces unsupported claims to the spans that commit, reuse, amplify, or finalize them.
 - [[Entities/Method/clearing|Clearing]] (2): Clearing is a context-management technique that drops stale re-fetchable tool results by replacing old tool_result blocks with placeholders while keeping the tool_use record.
 - [[Entities/Method/code-based-graders|code-based graders]] (2): Code-based graders are a grading technique used for objective checks, preferred over LLM-as-judge for those checks.
@@ -130,7 +131,6 @@ title: "Method entities"
 - [[Entities/Method/grasp|GRASP]] (2): GRASP is a query-adaptive graph retrieval framework for multi-hop biomedical question answering that coordinates candidate-edge scoring, traversal termination, and path-level evidence sufficiency.
 - [[Entities/Method/hierarchical-span-tree|hierarchical span tree]] (2): A hierarchical span tree is a way to trace an agent run, nesting the parent agent invocation with model calls, tool executions, memory reads/writes, and spans for policy decisions and human-approval waits.
 - [[Entities/Method/holdout-rotation|Holdout rotation]] (2): Holdout rotation is a contamination-control method that keeps a sealed holdout pool separate from active evaluation and rotates a fraction into active every 90 days while importing fresh traffic cases.
-- [[Entities/Method/human-spot-checks|human spot-checks]] (2): Human spot-checks are a method of sampling 5-10% per cycle for human review to detect systematic judge drift.
 - [[Entities/Method/human-in-the-loop-loop|human-in-the-loop loop]] (2): A human-in-the-loop loop is a review pattern where a person checks agent work, such as sampling generated explanations or reviewing every stage.
 - [[Entities/Method/ignore-attack-instruction|Ignore-Attack-Instruction]] (2): Ignore-Attack-Instruction is an alignment baseline that ignores attack instructions; it degrades benign system instruction following from 97% to 4%.
 - [[Entities/Method/in-context-ablation|in-context ablation]] (2): In-context ablation is a removal technique that prompts an agent as if it were removed; it fails as a faithful substitute for exact removal and increases token usage.
@@ -264,7 +264,7 @@ title: "Method entities"
 - [[Entities/Method/and-gate|AND-gate]] (1): An AND-gate is a mechanism that combines two non-redundant signals: the normalized round answer must equal the previous round's answer, and the calibrated logit margin at the answer-commitment token must exceed a fixed threshold.
 - [[Entities/Method/anomaly-detectors|Anomaly detectors]] (1)
 - [[Entities/Method/answer-level-aggregation|answer-level aggregation]] (1): Answer-level aggregation is a technique that pools token scores at the answer level, as CORTEX does by max-pooling token scores; it is competitive but not best-in-class.
-- [[Entities/Method/artifact-check|artifact check]] (1)
+- [[Entities/Method/artifact-check|artifact check]] (1): Artifact check is a pre-release check used because a non-empty response is not proof that the work happened.
 - [[Entities/Method/astute-rag|Astute RAG]] (1)
 - [[Entities/Method/asymmetric-verification|asymmetric verification]] (1): Asymmetric verification is a verification approach in which a stronger model serves as judge, proposed as an alternative to self-assessment.
 - [[Entities/Method/attack-story-generation|Attack story generation]] (1): Attack story generation is a method that correlates full-stack signals into a single investigation-ready narrative, reducing investigation and triage time by over 90%.
@@ -334,12 +334,12 @@ title: "Method entities"
 - [[Entities/Method/claim-level-checks|claim-level checks]] (1): Claim-level checks are a method for measuring reporting faithfulness, separately from task credit.
 - [[Entities/Method/claim-level-citation-support|claim-level citation support]] (1): Claim-level citation support is the check that cited sources actually support the claims, flagging paragraphs whose citations do not support them.
 - [[Entities/Method/claim-level-verification|claim-level verification]] (1): Claim-level verification is a technique that checks claims against the raw source before a page can be trusted.
-- [[Entities/Method/closed-loop-mitigation|closed-loop mitigation]] (1)
+- [[Entities/Method/closed-loop-mitigation|closed-loop mitigation]] (1): Closed-loop mitigation is a technique triggered by EST that applies format penalty, judge randomization and data filtering to cut RL hacking and lift the LLM human win-rate.
 - [[Entities/Method/cluster-bootstrap|cluster-bootstrap]] (1): cluster-bootstrap is a method for confidence intervals.
 - [[Entities/Method/cluster-robust-inference|cluster-robust inference]] (1)
 - [[Entities/Method/coarse-to-fine-checkpoint-contrast|coarse-to-fine checkpoint contrast]] (1): A method used by RHDA to contrast checkpoints coarsely and then finely while inspecting a sanitized rollout mirror.
 - [[Entities/Method/code-dispenser-patterns|code-dispenser patterns]] (1): Code-dispenser patterns are ways of using an agent that erode developer skill.
-- [[Entities/Method/codemods|codemods]] (1)
+- [[Entities/Method/codemods|codemods]] (1): Codemods are a migration technique; Stripe's migration was done with codemods, with agents handling the exception queue.
 - [[Entities/Method/coding-loops|coding loops]] (1)
 - [[Entities/Method/collusion-checks|collusion checks]] (1): Collusion checks are control evaluations included in adversarially-constructed distributions to estimate monitor recall.
 - [[Entities/Method/committurn|commitTurn]] (1): commitTurn is the per-turn commit step that stages all changes, makes a quiet commit, and returns the new HEAD.
@@ -499,7 +499,6 @@ title: "Method entities"
 - [[Entities/Method/git-history-mining|git-history mining]] (1): Git-history mining is one of the common patterns by which an agent retrieves the known fix.
 - [[Entities/Method/gold-free-predictor|gold-free predictor]] (1): A gold-free predictor is a lightweight method using verifier-visible features to predict verification-trap failures before hidden execution, reaching 0.846 AUROC.
 - [[Entities/Method/gold-free-verifier-visible-features|gold-free verifier-visible features]] (1): Gold-free verifier-visible features are features used to grade a verifier that predict the trap at 0.846 AUROC.
-- [[Entities/Method/golden-set-evergreen|golden-set evergreen]] (1): Golden-set evergreen is a method for refreshing an evaluation set by continuously sampling production traces, auto-curating and annotating interesting cases, retiring stale cases, and publishing versioned releases.
 - [[Entities/Method/gradient-guided-dual-document-poisoning-attacks|gradient-guided dual-document (sleeper-trigger) poisoning attacks]] (1): Gradient-guided dual-document (sleeper-trigger) poisoning attacks are attacks against RAG systems whose success varies by model and corpus.
 - [[Entities/Method/graph-based-visual-analytics|Graph-based visual analytics]] (1): Graph-based visual analytics is a technique used to reconstruct what happened.
 - [[Entities/Method/ground-truth-constrained-verification|ground-truth-constrained verification]] (1): Ground-truth-constrained verification is a verification approach proposed alongside asymmetric verification.
@@ -872,7 +871,7 @@ title: "Method entities"
 - [[Entities/Method/threshold-based-compression|threshold-based compression]] (1): Threshold-based compression is a fixed-threshold memory-compression approach that, on SWE-Bench Verified with a 32K budget, doubles total token usage (about 203.9% of baseline) and reduces resolve rates.
 - [[Entities/Method/tieredcompaction|TieredCompaction]] (1): TieredCompaction is an orchestrator that escalates cheap-to-expensive compaction strategies only as far as needed to fit the target.
 - [[Entities/Method/tls-url-verification|TLS URL verification]] (1): TLS URL verification is a bootstrapping verification level capped at 0.5 when signing infrastructure is weak.
-- [[Entities/Method/token-check|token check]] (1)
+- [[Entities/Method/token-check|token check]] (1): Token check is a cheap check run on every call, alongside artifact checks, to help verify that work happened.
 - [[Entities/Method/token-similarity|token similarity]] (1): Token similarity is a method that counts shared tokens and BLEU between an answer and context.
 - [[Entities/Method/token-level-reference-deltas|token-level reference deltas]] (1): Token-level reference deltas are a method that localize misreads that sentence-level and answer-level judges only flag.
 - [[Entities/Method/tool-calling|tool calling]] (1)
@@ -922,4 +921,5 @@ title: "Method entities"
 - [[Entities/Method/whole-task-evaluation|whole-task evaluation]] (1): Whole-task evaluation is a method argued for over single-answer scoring.
 - [[Entities/Method/wilson|Wilson]] (1): Wilson is a confidence-interval method used for per-class metrics in a release gate.
 - [[Entities/Method/wmv|WMV]] (1): WMV is an ensemble method that weights each judge by online estimates of its false-positive and false-negative rates.
+- [[Entities/Method/z-score-anomaly-detection|z-score anomaly detection]] (1): Z-score anomaly detection is a technique that flags anomalies at three sigma on pass rate, cost, latency, and output length.
 - [[Entities/Method/zero-shot-llm-monitors|Zero-shot LLM monitors]] (1)

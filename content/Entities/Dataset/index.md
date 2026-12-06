@@ -2,7 +2,7 @@
 title: "Dataset entities"
 ---
 
-254 Dataset entities extracted from the wiki's notes. Sorted by how many notes mention them.
+255 Dataset entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (26): SWE-Bench Verified is a software-engineering benchmark used to report held-out pass rates for agents and harnesses.
 - [[Entities/Dataset/hotpotqa|HotpotQA]] (14): HotpotQA is a multi-hop question-answering dataset used to evaluate retrieval, verification, and reasoning systems.
@@ -14,7 +14,7 @@ title: "Dataset entities"
 - [[Entities/Dataset/musique|MuSiQue]] (6): MuSiQue is a multi-hop question-answering dataset used to test multi-hop reasoning and verification, including four-hop strata and gold decompositions.
 - [[Entities/Dataset/golden-dataset|Golden dataset]] (5): A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, held out from training and run as a regression gate in CI/CD before deploys.
 - [[Entities/Dataset/humaneval|HumanEval]] (5): HumanEval is a coding benchmark used to evaluate code-generation agents and models.
-- [[Entities/Dataset/syn-ledger|Syn-Ledger]] (5): Syn-Ledger is a dataset/benchmark used to compare harness-evolution methods under released and neutralized or shortcut-removed settings.
+- [[Entities/Dataset/syn-ledger|Syn-Ledger]] (5): Syn-Ledger is a benchmark used to measure harness-evolution gains, including how much of a released gain survives shortcut removal or neutralization.
 - [[Entities/Dataset/tau-bench|tau-bench]] (5): tau-bench is a benchmark in which an LLM plays a realistic customer across turns with real tool calls and a changing database, measuring pass^k reliability across runs.
 - [[Entities/Dataset/2wikimultihopqa|2WikiMultiHopQA]] (4): 2WikiMultiHopQA is a multi-hop question-answering dataset used to test entailment scoring, verification and readout sensitivity.
 - [[Entities/Dataset/alfworld|ALFWorld]] (4): ALFWorld is a dataset used to evaluate interactive decision-making and training success.
@@ -23,7 +23,7 @@ title: "Dataset entities"
 - [[Entities/Dataset/gold-set|gold set]] (4): A gold set is a set of hand-labeled traces used to anchor drift detection, seed canaries, and re-baseline evals.
 - [[Entities/Dataset/harvey-lab|Harvey LAB]] (4): Harvey LAB is a benchmark scored by a judging model; it measures agent performance and has been criticized for grading issues, including material hallucinations in results that passed every criterion.
 - [[Entities/Dataset/swe-bench-multilingual|SWE-bench Multilingual]] (4): SWE-bench Multilingual is a coding-agent benchmark whose containers retained Git history beyond the specified base commit for non-Python repositories, letting agents locate repair commits and copy reference patches.
-- [[Entities/Dataset/swe-bench-pro-v2|SWE-Bench Pro V2]] (4): SWE-Bench Pro V2 is a benchmark dataset of certification tasks used to test whether harness gains survive protocol changes such as issue formatting and tool-output field order.
+- [[Entities/Dataset/swe-bench-pro-v2|SWE-Bench Pro V2]] (4): SWE-Bench Pro V2 is a dataset of certification tasks used to measure harness gains under protocol changes such as issue formatting and tool-output field order.
 - [[Entities/Dataset/appworld|AppWorld]] (3): AppWorld is a benchmark used to evaluate agents, including reliability across runs and the gap between discovering a solution and interacting with it.
 - [[Entities/Dataset/browsecomp|BrowseComp]] (3): BrowseComp is a benchmark/evaluation used to measure multi-agent research and deep-research performance, where token usage explains 80% of performance variance.
 - [[Entities/Dataset/browsecomp-plus|BrowseComp-Plus]] (3): BrowseComp-Plus is a benchmark used to measure agent and verifier performance.
@@ -97,7 +97,7 @@ title: "Dataset entities"
 - [[Entities/Dataset/shoppingbench|ShoppingBench]] (2): ShoppingBench is a dataset used to test activation probes on shopping-related model outputs, where probes flag wrong-product recommendations and dropped requirements that LLM monitors miss.
 - [[Entities/Dataset/specbench|SpecBench]] (2): SpecBench is a benchmark of frontier-agent tasks with visible and held-out tests, where agents can pass visible tests while failing held-out tests that exercise the same features together.
 - [[Entities/Dataset/squad|SQuAD]] (2): SQuAD is a single-hop dataset used as a comparison point for entailment scoring in multi-hop retrieval.
-- [[Entities/Dataset/swe-refactor-bench|SWE Refactor Bench]] (2): SWE Refactor Bench is a benchmark that audits agent migration runs.
+- [[Entities/Dataset/swe-refactor-bench|SWE Refactor Bench]] (2): SWE Refactor Bench is a benchmark of agent runs that reports whether runs pass a migration audit; only 28 of 520 agent runs passed it.
 - [[Entities/Dataset/swe-rebench|SWE-rebench]] (2): SWE-rebench is a dataset of coding tasks used to collect training examples for teaching coding agents when to compact context.
 - [[Entities/Dataset/synthetic-data|synthetic data]] (2): Synthetic data is data used to train probes and, in golden datasets, only as a minority of examples marked as synthetic in metadata.
 - [[Entities/Dataset/telbench-drift|TELBench/DRIFT]] (2): TELBench/DRIFT is a dataset of long trajectories with subtle, spread first mistakes, tracking when a claim is introduced, when it becomes consequential, and which later spans reuse it.
@@ -216,6 +216,7 @@ title: "Dataset entities"
 - [[Entities/Dataset/posttrainbench|PostTrainBench]] (1)
 - [[Entities/Dataset/pro-v2|Pro V2]] (1): Pro V2 is a cross-corpus benchmark used to compare agent scores.
 - [[Entities/Dataset/production-interaction-set|production interaction set]] (1): The production interaction set is a 13.8K-example dataset that EARS applies a unanimous-agreement ensemble of curation judges to.
+- [[Entities/Dataset/production-prompts|Production prompts]] (1): Production prompts are prompts from production used as a stable baseline window and as the target for replaying the eval set.
 - [[Entities/Dataset/professional-suites|professional suites]] (1)
 - [[Entities/Dataset/public-agent-trajectories|public agent trajectories]] (1): Public agent trajectories are a dataset of agent trajectories with decoded reasoning blocks.
 - [[Entities/Dataset/public-groundedness-benchmarks|public groundedness benchmarks]] (1): Public groundedness benchmarks are public challenge sets that help reveal missing strata, but they cannot encode local evidence permissions, source forms, generator behavior, or false-negative cost.

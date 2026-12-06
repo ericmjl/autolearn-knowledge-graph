@@ -2,7 +2,7 @@
 title: "characterization tests"
 ---
 
-Characterization tests pin today's behavior, including ugly parts, before agents improve it, so the behavior the business runs on is recorded first.
+Characterization tests pin today's behavior, including ugly parts, before agents improve it.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

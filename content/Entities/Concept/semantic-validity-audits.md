@@ -2,7 +2,7 @@
 title: "semantic validity audits"
 ---
 
-Semantic validity audits are checks that transformations must pass, using thresholds such as similarity > 0.85, NLI entailment > 0.7, and entity preservation > 0.8 for summarization.
+Semantic validity audits are checks that transformations or output variants pass similarity, NLI entailment and entity-preservation thresholds before they are used to compare score changes.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

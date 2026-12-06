@@ -4,7 +4,7 @@ title: "Paper entities"
 
 163 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
-- [[Entities/Paper/building-effective-agents|Building effective agents]] (5): Building effective agents is an Anthropic paper arguing that successful agentic systems use simple, composable patterns rather than complex frameworks, add complexity only when it demonstrably improves outcomes, and treat tool design, transparency and simplicity as first-class concerns.
+- [[Entities/Paper/building-effective-agents|Building effective agents]] (5): "Building effective agents" is an Anthropic paper arguing that simple, composable patterns beat complex frameworks, with tool design, transparency, simplicity, and call separation as core principles.
 - [[Entities/Paper/codeagent|CodeAgent]] (5): CodeAgent is a paper introducing an LLM-based agent framework for real-world repository-level code generation, with CodeAgentBench and five tools and four strategies; it reports declining performance on repo-level tasks.
 - [[Entities/Paper/ai-agents-that-matter|AI Agents That Matter]] (4): AI Agents That Matter is a paper arguing that current agent benchmarks focus narrowly on accuracy, making state-of-the-art agents needlessly complex and costly.
 - [[Entities/Paper/software-agent|Software agent]] (4): Software agent is a program that acts for a user or another program with authority to decide appropriate action; it is autonomous, goal-directed, and persistent.
@@ -79,7 +79,7 @@ title: "Paper entities"
 - [[Entities/Paper/etdi|ETDI]] (1)
 - [[Entities/Paper/eval-drift-why-your-llm-evaluations-stop-working|Eval Drift: Why Your LLM Evaluations Stop Working (And How to Detect It)]] (1)
 - [[Entities/Paper/eval-pair-matrix|Eval-Pair Matrix]] (1): Eval-Pair Matrix is a July 2026 study of groundedness evaluation that used 300 records, 897 labeled outputs, 2,683 verdicts, and 275 fully validated records to measure a paired same-model recall effect.
-- [[Entities/Paper/evaluator-stress-test|Evaluator Stress Test]] (1)
+- [[Entities/Paper/evaluator-stress-test|Evaluator Stress Test]] (1): The Evaluator Stress Test is a paper that generates format-only and content-only variants of outputs under semantic validity audits, tracks which sensitivity carries the score, and flags gains that are format-driven rather than content-driven.
 - [[Entities/Paper/evidently-tutorial|Evidently tutorial]] (1): The Evidently tutorial shows how an LLM judge's agreement with experts changes with the exact prompt, model, and task.
 - [[Entities/Paper/failure-as-a-process|Failure as a Process]] (1): Failure as a Process is a paper analyzing failure across 1,794 annotated trajectories, 7 frontier models, and 3 scaffolds, describing onset, evolution, and the unrecoverable point.
 - [[Entities/Paper/fiddler-ai-blog|Fiddler AI Blog]] (1)
@@ -102,7 +102,7 @@ title: "Paper entities"
 - [[Entities/Paper/innovator-s-dilemma|Innovator's Dilemma]] (1)
 - [[Entities/Paper/internet-draft|Internet-Draft]] (1): An Internet-Draft is a paper by Mirja Kühlewind and Henk Birkholz proposing an architecture for auditing agent-driven interactions on the Internet.
 - [[Entities/Paper/kapoor-et-al.|Kapoor et al.]] (1): Kapoor et al. is a paper arguing that current agent benchmarks narrowly focus on accuracy, leaving agents needlessly complex and costly and leading to mistaken conclusions about where accuracy gains come from.
-- [[Entities/Paper/karpathy-on-coding-with-claude-and-leverage|Karpathy on coding with Claude and leverage]] (1)
+- [[Entities/Paper/karpathy-on-coding-with-claude-and-leverage|Karpathy on coding with Claude and leverage]] (1): Karpathy on coding with Claude and leverage is an X post arguing that leverage comes from giving agents goals and success criteria rather than imperative instructions.
 - [[Entities/Paper/kimi-k3-study|Kimi K3 study]] (1)
 - [[Entities/Paper/knowing-when-to-stop-the-art-of-making-a-loop-converge|Knowing When to Stop: The Art of Making a Loop Converge]] (1)
 - [[Entities/Paper/krakovna-et-al.-2020|Krakovna et al. 2020]] (1): Krakovna et al.
@@ -116,6 +116,7 @@ title: "Paper entities"
 - [[Entities/Paper/metr-trial|METR trial]] (1)
 - [[Entities/Paper/mit-media-lab-controlled-study|MIT Media Lab controlled study]] (1): The MIT Media Lab controlled study is a Nature Machine Intelligence (2026) study that holds task prompts, tools, and per-system compute budgets constant while varying coordination structure and model capability, finding that single-agent baseline strength predicts whether coordination helps.
 - [[Entities/Paper/model-routing-as-an-eval-problem|Model Routing as an Eval Problem]] (1)
+- [[Entities/Paper/monitor-for-prompt-drift---ai-evaluation-monitoring|Monitor for Prompt Drift — AI Evaluation & Monitoring]] (1)
 - [[Entities/Paper/more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test-time-compute-in-multi-agent-llms|More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs]] (1)
 - [[Entities/Paper/norman-et-al.|Norman et al.]] (1): Norman et al. is a paper that studied 21 judges from nine providers across 541,000 individual judgements and found raw agreement overstates chance-corrected discriminative ability by 33-41 percentage points.
 - [[Entities/Paper/one-recipe-many-harnesses|One Recipe, Many Harnesses]] (1)
@@ -166,4 +167,3 @@ title: "Paper entities"
 - [[Entities/Paper/your-agent-aced-the-task.-will-it-do-it-again|Your Agent Aced the Task. Will It Do It Again?]] (1)
 - [[Entities/Paper/your-ai-product-needs-evals|Your AI Product Needs Evals]] (1): A paper by Hamel Husain that supplies a layered eval stack, with product-specific evals over generic benchmarks.
 - [[Entities/Paper/your-static-evals-are-lying-to-you-the-llm-production-drift-problem|Your Static Evals Are Lying to You: The LLM Production Drift Problem]] (1)
-- [[Entities/Paper/your-users-drift-while-your-model-stands-still|Your Users Drift While Your Model Stands Still]] (1)

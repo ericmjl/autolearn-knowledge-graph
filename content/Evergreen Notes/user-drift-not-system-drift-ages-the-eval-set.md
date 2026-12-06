@@ -31,15 +31,14 @@ Together these give the refresh cadence: quiet weeks need only the routine weekl
 
 ## Entities mentioned
 
-- [[Entities/Concept/distribution-shift|distribution shift]] (Concept)
-- [[Entities/Concept/drift-taxonomy|drift taxonomy]] (Concept)
+- [[Entities/Concept/eval-set|eval set]] (Concept)
+- [[Entities/Concept/feedback-loop|feedback loop]] (Concept)
 - [[Entities/Concept/metric-decay|metric decay]] (Concept)
-- [[Entities/Concept/novelty-cliff|novelty cliff]] (Concept)
 - [[Entities/Concept/system-drift|system drift]] (Concept)
 - [[Entities/Concept/user-drift|user drift]] (Concept)
-- [[Entities/Method/golden-set-evergreen|golden-set evergreen]] (Method)
+- [[Entities/Method/z-score-anomaly-detection|z-score anomaly detection]] (Method)
+- [[Entities/Dataset/production-prompts|Production prompts]] (Dataset)
 - [[Entities/Metric/jensen-shannon-divergence|Jensen-Shannon divergence]] (Metric)
-- [[Entities/Metric/prompt-length|prompt length]] (Metric)
+- [[Entities/Metric/pass-rate|pass rate]] (Metric)
+- [[Entities/Metric/thumbs-up-rate|Thumbs-up rate]] (Metric)
 - [[Entities/Metric/wasserstein-distance|Wasserstein distance]] (Metric)
-- [[Entities/Paper/your-users-drift-while-your-model-stands-still|Your Users Drift While Your Model Stands Still]] (Paper)
-- [[Entities/Organization/tianpan.co|TianPan.co]] (Organization)

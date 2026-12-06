@@ -2,7 +2,7 @@
 title: "lead time"
 ---
 
-Lead time is a tracked measure alongside review minutes, human interventions, escaped defects, rollbacks, oracle mismatches, and suppressions.
+Lead time is a tracked measure for changes, alongside review minutes, human interventions, escaped defects, rollbacks and oracle mismatches, rather than lines generated.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

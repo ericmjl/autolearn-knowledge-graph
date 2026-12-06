@@ -2,6 +2,8 @@
 title: "Zero-effect success"
 ---
 
+Zero-effect success is a failure mode where an agent run reports success while producing nothing usable, even though the call returns HTTP 200 and tokens are spent.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

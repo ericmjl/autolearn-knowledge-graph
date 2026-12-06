@@ -2,6 +2,8 @@
 title: "token check"
 ---
 
+Token check is a cheap check run on every call, alongside artifact checks, to help verify that work happened.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

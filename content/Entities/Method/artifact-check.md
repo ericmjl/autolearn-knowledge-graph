@@ -2,6 +2,8 @@
 title: "artifact check"
 ---
 
+Artifact check is a pre-release check used because a non-empty response is not proof that the work happened.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

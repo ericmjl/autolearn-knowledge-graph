@@ -2,6 +2,8 @@
 title: "event log"
 ---
 
+An event log is the authoritative record preserved with typed checkpoints; the summary is a pointer to that record, not the record.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

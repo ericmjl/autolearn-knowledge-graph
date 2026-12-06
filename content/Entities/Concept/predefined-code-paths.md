@@ -2,6 +2,8 @@
 title: "predefined code paths"
 ---
 
+Predefined code paths are the fixed paths through which LLMs are orchestrated in workflows, as opposed to agents that dynamically direct their own processes.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

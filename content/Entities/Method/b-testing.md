@@ -2,7 +2,7 @@
 title: "A/B testing"
 ---
 
-A/B testing is a layer of evaluation reserved for significant changes, part of a layered stack with unit tests and model/human eval.
+A/B testing is the highest-cost layer of a layered evaluation stack, reserved for significant changes, sitting above fast unit tests and model/human eval in cost and cadence.
 
 **Type:** Method  
 **Mentioned in:** 5 notes

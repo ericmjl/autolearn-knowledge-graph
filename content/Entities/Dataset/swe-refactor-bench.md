@@ -2,7 +2,7 @@
 title: "SWE Refactor Bench"
 ---
 
-SWE Refactor Bench is a benchmark that audits agent migration runs.
+SWE Refactor Bench is a benchmark of agent runs that reports whether runs pass a migration audit; only 28 of 520 agent runs passed it.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes
