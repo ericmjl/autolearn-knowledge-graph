@@ -2,6 +2,8 @@
 title: "replayable reasoning attacks"
 ---
 
+Replayable reasoning attacks are reasoning-trace attacks that binding and fingerprinting are used to close by tying each block to the conversation that produced it.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

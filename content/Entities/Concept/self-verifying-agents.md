@@ -2,7 +2,7 @@
 title: "self-verifying agents"
 ---
 
-Self-verifying agents are agents that write a change, run a check, read the output, and retry until the check passes, using fast oracle-backed loops.
+Self-verifying agents are agents that write a change, run a check, read the output, and retry until the check passes; they need fast, oracle-backed loops rather than only stronger models.
 
 **Type:** Concept  
 **Also called:** self-verifying agent  

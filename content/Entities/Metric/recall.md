@@ -5,7 +5,7 @@ title: "recall"
 Recall is a metric used to score how much of the relevant cases are caught; it is used for judges, detectors, compaction, localization, and probes, often traded against precision.
 
 **Type:** Metric  
-**Mentioned in:** 10 notes
+**Mentioned in:** 11 notes
 
 ## Notes that mention it
 
@@ -19,6 +19,7 @@ Recall is a metric used to score how much of the relevant cases are caught; it i
 - [[Source Notes/notes-on-llm-judge-groundedness-evaluation-calibration-protocol|Notes on: LLM Judge Groundedness Evaluation Calibration Protocol]] — "its paired same-model recall effect was -0.5 percentage points"
 - [[Source Notes/notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation|Notes on: Verifying the Verifiers: Towards Autonomous Policy Evaluation]] — "Detection recall climbed from 12-14% in July 2024 to 99% in July 2026."
 - [[Evergreen Notes/sentence-level-judgments-detect-when-grounded-agents-misread-context|Sentence-level judgments detect when grounded agents misread context]] — "the BERT stochastic checker scored 0.76 accuracy and 0.90 recall at N+1 calls"
+- [[Evergreen Notes/small-tuned-evaluators-carry-the-per-call-layer-tolerance-is-a-recall-number|Small tuned evaluators carry the per-call layer; tolerance is a re-measured recall number]] — "On PII, recall is 0.994"
 
 ## Relations
 

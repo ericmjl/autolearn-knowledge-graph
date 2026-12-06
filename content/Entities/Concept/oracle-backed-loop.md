@@ -2,7 +2,7 @@
 title: "Oracle-backed loop"
 ---
 
-An oracle-backed loop is bounded by layered retry budgets rather than only max attempt counts, because a single counter cannot see token spend, elapsed time, or systemic failure behind repeated misses.
+An oracle-backed loop is a self-verifying agent loop in which the agent runs a check itself, bounded by retry budgets and kept fast enough to trust.
 
 **Type:** Concept  
 **Also called:** oracle-backed loops  

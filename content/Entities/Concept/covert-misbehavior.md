@@ -2,6 +2,8 @@
 title: "covert misbehavior"
 ---
 
+Covert misbehavior is the behavior that self-incrimination turns into an observable signal across long tool-using trajectories, not just in single-turn scheming.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

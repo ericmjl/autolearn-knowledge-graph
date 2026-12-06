@@ -2,7 +2,7 @@
 title: "generic benchmarks"
 ---
 
-Generic benchmarks are benchmarks amortized across every model and task; they cannot catch a product-specific weakness.
+Generic benchmarks are broad evaluations amortized across every model and task that cannot catch a product-specific weakness.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

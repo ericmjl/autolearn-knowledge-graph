@@ -2,7 +2,7 @@
 title: "Organization entities"
 ---
 
-109 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
+110 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Organization/anthropic|Anthropic]] (45): Anthropic is an organization that publishes guidance and studies on agentic systems, covering compaction, tool design, and AI assistance.
 - [[Entities/Organization/openai|OpenAI]] (31)
@@ -17,7 +17,7 @@ title: "Organization entities"
 - [[Entities/Organization/aws|AWS]] (3): AWS is an organization that built Firecracker for Lambda and describes a nine-stage, multi-level evaluation framework for production agents.
 - [[Entities/Organization/google-research|Google Research]] (3): Google Research is an organization that studies agent systems and retrieval-augmented generation, running controlled evaluations of agent configurations and building LLM-based autoraters for context sufficiency.
 - [[Entities/Organization/hugging-face|Hugging Face]] (3)
-- [[Entities/Organization/kong|Kong]] (3)
+- [[Entities/Organization/kong|Kong]] (3): Kong is an organization that uses a three-agent identify-fix-verify workflow, with an orchestrator, fixer, and cheap verifier, to address flaky tests.
 - [[Entities/Organization/langchain|LangChain]] (3): LangChain is an organization behind LangGraph and agent-evaluation tooling, producing checklists for building, running, and shipping agent evals and integrating with LangSmith.
 - [[Entities/Organization/owasp|OWASP]] (3): OWASP is an organization that publishes security guidance, including a RAG Security Cheat Sheet with practical controls, and tracks LLM risks such as data/model poisoning and vector/embedding weaknesses.
 - [[Entities/Organization/sierra|Sierra]] (3)
@@ -28,7 +28,7 @@ title: "Organization entities"
 - [[Entities/Organization/asana|Asana]] (2): Asana is an organization that builds custom, customer-feedback-driven benchmarks to choose models for each call type in one agent execution, then grades them with a four-stage pipeline reporting cost, latency, and correctness.
 - [[Entities/Organization/beaker|Beaker]] (2): Beaker is an organization that reviews AI benchmarks, comparing task instructions, grading rules, and source files to flag errors.
 - [[Entities/Organization/blaxel|Blaxel]] (2): Blaxel is an organization behind a source on agent sandbox egress control and outbound allow-listing, measuring computer-use agent exfiltration success up to 85%.
-- [[Entities/Organization/cloudflare|Cloudflare]] (2): Cloudflare is an organization that proposes the Agent Access Model (AAM), an access architecture for task-scoped agent runs, arguing that least privilege must become a real-time system with an audit trail.
+- [[Entities/Organization/cloudflare|Cloudflare]] (2): Cloudflare is an organization that proposes the Agent Access Model and builds an Agent Identity Broker that mints short-lived, task-scoped credentials at dispatch.
 - [[Entities/Organization/cresta|Cresta]] (2): Cresta is an organization whose forward-deployed team evaluates customer-experience agents at scale by pairing conversation transcripts with layered deterministic and LLM evaluators.
 - [[Entities/Organization/cursor|Cursor]] (2)
 - [[Entities/Organization/devsecops-teams|DevSecOps teams]] (2): DevSecOps teams are teams for which, per surveys, the hard part is reviewing and validating what the machine wrote rather than writing code.
@@ -78,6 +78,7 @@ title: "Organization entities"
 - [[Entities/Organization/ibm|IBM]] (1): IBM is an organization; IBM Research, with UC Berkeley, applied MAST to ITBench SRE traces to diagnose why enterprise agents fail.
 - [[Entities/Organization/ifac|IFAC]] (1)
 - [[Entities/Organization/kong-s-engineering-team|Kong's engineering team]] (1)
+- [[Entities/Organization/langwatch|LangWatch]] (1): LangWatch is an organization whose study measured what compaction actually costs and what it actually saves.
 - [[Entities/Organization/levy-street|Levy Street]] (1): Levy Street is an organization that lays out how to build task-specific evaluation suites for agents: sample real cases, fix seed states, write program-checkable pass/fail criteria, split development and sealed holdout sets, version tasks/fixtures/graders/judges, and report pass^k consistency and cost per successful task.
 - [[Entities/Organization/managed-code-blog|Managed Code Blog]] (1)
 - [[Entities/Organization/mats-research|MATS Research]] (1)

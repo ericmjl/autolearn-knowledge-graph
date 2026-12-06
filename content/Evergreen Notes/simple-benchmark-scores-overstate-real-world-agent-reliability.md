@@ -33,8 +33,14 @@ Together, the sources show that a high score on a simple, accuracy-only benchmar
 
 ## Entities mentioned
 
+- [[Entities/Concept/accuracy-only-benchmark|accuracy-only benchmark]] (Concept)
+- [[Entities/Concept/benchmark-specific-shortcuts|benchmark-specific shortcuts]] (Concept)
+- [[Entities/Concept/durable-behavior|durable behavior]] (Concept)
+- [[Entities/Concept/real-world-behavior|real-world behavior]] (Concept)
 - [[Entities/Concept/repo-level-tasks|repo-level tasks]] (Concept)
 - [[Entities/Concept/standalone-code-settings|standalone-code settings]] (Concept)
+- [[Entities/Concept/weak-or-absent-holdout-sets|weak or absent holdout sets]] (Concept)
 - [[Entities/Metric/accuracy|accuracy]] (Metric)
 - [[Entities/Paper/ai-agents-that-matter|AI Agents That Matter]] (Paper)
 - [[Entities/Paper/codeagent|CodeAgent]] (Paper)
+- [[Entities/Person/kapoor|Kapoor]] (Person)

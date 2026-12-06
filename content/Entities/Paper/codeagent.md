@@ -2,7 +2,7 @@
 title: "CodeAgent"
 ---
 
-CodeAgent is an LLM-based agent framework for real-world repository-level code generation.
+CodeAgent is an LLM-based agent framework for real-world repository-level code generation, introduced with CodeAgentBench and used to report declining performance on repo-level tasks.
 
 **Type:** Paper  
 **Mentioned in:** 3 notes

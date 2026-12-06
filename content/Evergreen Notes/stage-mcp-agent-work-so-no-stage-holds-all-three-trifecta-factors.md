@@ -36,3 +36,9 @@ What this means in practice is that MCP capability and lethal-trifecta risk are 
 ## Referenced by
 
 - Extended by [[a-least-privilege-agent-gateway-enforces-policy-outside-the-execution-path|A least-privilege agent gateway enforces policy outside the execution path]]: Note A builds on Note B’s staging idea by adding gateway enforcement, policy-as-code, SLOs, and enterprise controls.
+
+## Entities mentioned
+
+- [[Entities/Concept/trifecta-factors|Trifecta factors]] (Concept)
+- [[Entities/Tool/container|container]] (Tool)
+- [[Entities/Tool/secrets-cli|secrets CLI]] (Tool)

@@ -2,7 +2,7 @@
 title: "Haiku 4.5"
 ---
 
-Haiku 4.5 is a Claude-ecosystem model used as a decoder to transcribe hidden reasoning traces from stronger models.
+Haiku 4.5 is a weaker model in the Claude ecosystem used as a decoder for strong models' encrypted reasoning traces.
 
 **Type:** Tool  
 **Mentioned in:** 3 notes

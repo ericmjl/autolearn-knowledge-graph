@@ -26,3 +26,17 @@ A single-agent system beats multi-agent coordination on matched thinking-token b
 ## How it relates
 
 - Supports [[task-properties-not-agent-count-decide-when-multi-agent-complexity-pays|Task properties, not agent count, decide when multi-agent complexity pays]]: Both notes independently converge on the same boundary: measure the single-agent baseline first and add coordination only under specific task/context conditions.
+
+## Entities mentioned
+
+- [[Entities/Concept/context-degradation|context degradation]] (Concept)
+- [[Entities/Concept/data-processing-inequality|Data Processing Inequality]] (Concept)
+- [[Entities/Concept/effective-context-utilization|effective context utilization]] (Concept)
+- [[Entities/Concept/sas|SAS]] (Concept)
+- [[Entities/Concept/thinking-tokens|thinking tokens]] (Concept)
+- [[Entities/Method/sequential|Sequential]] (Method)
+- [[Entities/Tool/deepseek-r1-distill-llama|DeepSeek-R1-Distill-Llama]] (Tool)
+- [[Entities/Tool/gemini-2.5|Gemini 2.5]] (Tool)
+- [[Entities/Tool/qwen3|Qwen3]] (Tool)
+- [[Entities/Dataset/frames|FRAMES]] (Dataset)
+- [[Entities/Dataset/musique-4-hop|MuSiQue 4-hop]] (Dataset)

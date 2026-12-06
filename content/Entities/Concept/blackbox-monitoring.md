@@ -2,6 +2,8 @@
 title: "blackbox monitoring"
 ---
 
+Blackbox monitoring is a monitoring baseline compared with self-incrimination; self-incrimination outperforms matched-capability blackbox monitoring and has lower task-to-task variability.
+
 **Type:** Concept  
 **Mentioned in:** 3 notes
 

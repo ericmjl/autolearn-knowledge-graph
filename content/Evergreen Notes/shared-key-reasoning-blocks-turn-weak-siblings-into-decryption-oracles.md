@@ -39,9 +39,11 @@ This generalizes the trust-gap shape already documented for reasoning traces: a 
 
 ## Entities mentioned
 
+- [[Entities/Concept/aead-blobs|AEAD blobs]] (Concept)
 - [[Entities/Concept/chain-of-thought-2|chain of thought]] (Concept)
 - [[Entities/Concept/hidden-reasoning|hidden reasoning]] (Concept)
 - [[Entities/Concept/pii|PII]] (Concept)
+- [[Entities/Concept/shared-key-reasoning-blocks|Shared-key reasoning blocks]] (Concept)
 - [[Entities/Tool/gemini-robotics-er-1.6|Gemini Robotics ER-1.6]] (Tool)
 - [[Entities/Tool/gpt-5.6-luna|GPT-5.6 Luna]] (Tool)
 - [[Entities/Tool/haiku-4.5|Haiku 4.5]] (Tool)

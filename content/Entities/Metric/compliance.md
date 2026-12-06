@@ -2,6 +2,8 @@
 title: "compliance"
 ---
 
+Compliance is a percentage measure of benign instruction following used to compare alignment defenses.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

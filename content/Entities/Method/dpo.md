@@ -2,7 +2,7 @@
 title: "DPO"
 ---
 
-DPO is a training method used after SFT to refine models, preferring accurate self-reports over plausible-sounding wrong ones.
+DPO is a refinement stage used after SFT to prefer accurate self-reports over plausible-sounding wrong ones, improving verbalization accuracy and suppressing hallucinated behaviors. It is also tracked against fixed judges to measure judge-human correlation.
 
 **Type:** Method  
 **Mentioned in:** 3 notes

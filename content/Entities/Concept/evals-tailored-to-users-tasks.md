@@ -2,6 +2,8 @@
 title: "evals tailored to users' tasks"
 ---
 
+Evals tailored to users' tasks are task-aligned checks that beat generic benchmarks, using fast, scoped assertions on every change and holdout discipline to avoid overfitting.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

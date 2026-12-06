@@ -2,6 +2,8 @@
 title: "SHADE-Arena"
 ---
 
+SHADE-Arena is one of the sources of out-of-distribution environments used to evaluate models on long tool-using trajectories.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

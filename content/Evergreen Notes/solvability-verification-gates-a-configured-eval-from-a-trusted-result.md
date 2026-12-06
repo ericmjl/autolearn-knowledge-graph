@@ -32,3 +32,12 @@ Block any eval from the suite whose solution variant fails verification, and re-
 ## How it relates
 
 - Extends [[two-config-files-make-sandboxed-cyber-evals-reproducible|Two config files make sandboxed cyber evals reproducible]]: A builds on B’s two-file reproducibility/solvability framing by adding a concrete verify_solutions() mechanism and a CI gate.
+
+## Entities mentioned
+
+- [[Entities/Concept/os_type|os_type]] (Concept)
+- [[Entities/Concept/solvability-verification|solvability verification]] (Concept)
+- [[Entities/Method/verify_solutions|verify_solutions()]] (Method)
+- [[Entities/Tool/ci|CI]] (Tool)
+- [[Entities/Tool/inspect-cyber|Inspect Cyber]] (Tool)
+- [[Entities/Tool/solution.sh|solution.sh]] (Tool)

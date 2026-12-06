@@ -34,3 +34,11 @@ For the reader: build the agent as a loop over live external state, where the lo
 ## Referenced by
 
 - Extended by [[lineage-validity-not-state-freshness-authorizes-an-action|Lineage validity, not state freshness, authorizes an action]]: Note A builds on Note B’s loop-over-live-state stance by adding a new action-boundary lineage condition.
+
+## Entities mentioned
+
+- [[Entities/Concept/freshness|Freshness]] (Concept)
+- [[Entities/Concept/loop|loop]] (Concept)
+- [[Entities/Tool/model|model]] (Tool)
+- [[Entities/Dataset/hotpotqa|HotpotQA]] (Dataset)
+- [[Entities/Paper/software-agent|Software agent]] (Paper)

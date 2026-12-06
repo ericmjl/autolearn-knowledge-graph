@@ -5,11 +5,12 @@ title: "τ-bench"
 τ-bench is a benchmark whose pass^k metric measures agent performance in retail and airline domains.
 
 **Type:** Dataset  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-performance-drift-in-agent-systems|Notes on: Performance Drift in Agent Systems]] — "τ-bench pass^k shows even strong models score below 25% on pass^8 in retail and airline domains"
+- [[Evergreen Notes/simulation-turns-multi-agent-testing-from-unit-tests-to-measured-pass-rates|Simulation turns multi-agent testing from unit tests to measured pass-rates]] — "per τ-bench's lesson"
 
 ## Relations
 

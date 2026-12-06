@@ -2,7 +2,7 @@
 title: "GPT-6 Astra"
 ---
 
-GPT-6 Astra is a model used as a baseline in benchmark and safety evaluations.
+GPT-6 Astra is a model used as a benchmark and safeguard reference point, compared against on benchmarks and in adaptive red-team evaluations.
 
 **Type:** Tool  
 **Also called:** GPT-6-Astra, GPT-6.2 Astra  

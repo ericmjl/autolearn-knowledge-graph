@@ -2,6 +2,8 @@
 title: "Kong"
 ---
 
+Kong is an organization that uses a three-agent identify-fix-verify workflow, with an orchestrator, fixer, and cheap verifier, to address flaky tests.
+
 **Type:** Organization  
 **Mentioned in:** 3 notes
 

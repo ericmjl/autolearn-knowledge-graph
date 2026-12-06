@@ -2,6 +2,8 @@
 title: "Second model"
 ---
 
+A second model is a model needed for the semantic half of verification.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

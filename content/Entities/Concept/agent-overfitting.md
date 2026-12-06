@@ -2,6 +2,8 @@
 title: "agent overfitting"
 ---
 
+Agent overfitting is the tendency to tune against a small set of cases; product teams avoid it by splitting a versioned task suite into a development set they tune against and a sealed holdout run only before releases and model upgrades.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

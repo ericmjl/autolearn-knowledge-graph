@@ -2,6 +2,8 @@
 title: "identify-fix-verify workflow"
 ---
 
+The identify-fix-verify workflow is a loop for flaky CI checks: an orchestrator pulls failure logs, a subagent produces one analysis and one fix, and a verifier polls reruns and filters noise.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

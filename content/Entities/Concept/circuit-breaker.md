@@ -6,12 +6,13 @@ A circuit breaker is a control that stops runaway retry spend or systemic failur
 
 **Type:** Concept  
 **Also called:** Circuit breakers  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token|Notes on: The Retry Storm Problem in Agentic Systems: Why Every Failed Tool Call Burns Your Token Budget - TianPan.co]] — "a dollar-denominated circuit breaker (more than $0.50 in retry spend without progress) should stop it."
 - [[Source Notes/notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk|Notes on: Types of Multi-Agent System Failures: 7 Common Failures \| Splunk]] — "Organizing agents by function, real-time feedback, distributed tracing, asynchronous queues, and circuit breakers reduce the pain."
+- [[Evergreen Notes/specialized-agents-fail-through-coordination-not-capability|Specialized agents fail through coordination, not capability]] — "fallback routes, circuit breakers, and graph-based visual analytics"
 
 ## Relations
 

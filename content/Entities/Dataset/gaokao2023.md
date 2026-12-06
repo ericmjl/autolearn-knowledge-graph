@@ -2,8 +2,6 @@
 title: "Gaokao2023"
 ---
 
-Gaokao2023 is a dataset used to measure model performance.
-
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

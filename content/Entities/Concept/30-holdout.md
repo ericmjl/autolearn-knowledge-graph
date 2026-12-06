@@ -2,6 +2,8 @@
 title: "30% holdout"
 ---
 
+A 30% holdout is a reserved set of traffic-derived cases that no prompt cycle can touch, giving an independent measure of real-world quality and quantifying accumulated eval-set overfitting.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

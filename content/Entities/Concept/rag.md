@@ -2,7 +2,7 @@
 title: "RAG"
 ---
 
-RAG (retrieval-augmented generation) is a concept in which external documents are retrieved and re-incorporated on every question, re-deriving knowledge from scratch each time.
+RAG (retrieval-augmented generation) is a pipeline that retrieves and re-incorporates external documents on every question, deferring synthesis to query time.
 
 **Type:** Concept  
 **Also called:** RAG pipeline  

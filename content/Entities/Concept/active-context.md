@@ -2,7 +2,7 @@
 title: "active context"
 ---
 
-Active context is the set of items each step actually draws on; it stays roughly constant at 7,949-8,452 tokens across window sizes and falls as a share of the window.
+Active context is the set of items each step actually draws on; it stays roughly constant, about 6,000-8,500 tokens, across a wide range of window sizes.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

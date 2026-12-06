@@ -2,7 +2,7 @@
 title: "verbatim tail"
 ---
 
-The verbatim tail is the text preserved verbatim across compaction; enlarging it is the dominant lever rather than widening the window.
+A verbatim tail is the exact old context preserved across compaction, recommended at 30k-60k tokens rather than a short digest.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

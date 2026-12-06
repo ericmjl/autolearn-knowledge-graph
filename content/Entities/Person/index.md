@@ -2,7 +2,7 @@
 title: "Person entities"
 ---
 
-41 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
+42 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Person/karpathy|Karpathy]] (8)
 - [[Entities/Person/addy-osmani|Addy Osmani]] (5)
@@ -29,6 +29,7 @@ title: "Person entities"
 - [[Entities/Person/jason-lemkin|Jason Lemkin]] (1)
 - [[Entities/Person/johann-rehberger|Johann Rehberger]] (1)
 - [[Entities/Person/john-zhang|John Zhang]] (1)
+- [[Entities/Person/kapoor|Kapoor]] (1)
 - [[Entities/Person/kapoor-and-narayanan|Kapoor and Narayanan]] (1)
 - [[Entities/Person/kou-misaki|Kou Misaki]] (1)
 - [[Entities/Person/li|Li]] (1)

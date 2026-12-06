@@ -2,7 +2,7 @@
 title: "AI Agents That Matter"
 ---
 
-AI Agents That Matter is a paper arguing that current benchmarks narrowly focus on accuracy, making state-of-the-art agents needlessly complex and costly and leading the community to mistaken conclusions about the sources of accuracy gains.
+AI Agents That Matter is a paper arguing that current agent benchmarks focus narrowly on accuracy, making state-of-the-art agents needlessly complex and costly.
 
 **Type:** Paper  
 **Mentioned in:** 4 notes
@@ -16,6 +16,6 @@ AI Agents That Matter is a paper arguing that current benchmarks narrowly focus 
 
 ## Relations
 
-No verified relations yet.
+- proposed by [[Entities/Person/kapoor|Kapoor]] — "AI Agents That Matter (Kapoor, Stroebl, Siegel, Nadgir, Narayanan)" ([[Evergreen Notes/simple-benchmark-scores-overstate-real-world-agent-reliability|Simple benchmark scores overstate real-world agent reliability]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

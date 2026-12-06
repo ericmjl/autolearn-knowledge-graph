@@ -2,7 +2,7 @@
 title: "sealed holdout"
 ---
 
-A sealed holdout is the held-back set of evaluation tasks used only before releases and model upgrades, kept out of every prompt to avoid overfitting.
+A sealed holdout is the part of a versioned task suite kept out of tuning and used only before releases and model upgrades, giving an independent read on agent performance.
 
 **Type:** Concept  
 **Also called:** sealed holdouts  

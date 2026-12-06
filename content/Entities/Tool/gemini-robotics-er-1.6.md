@@ -2,7 +2,7 @@
 title: "Gemini Robotics ER-1.6"
 ---
 
-Gemini Robotics ER-1.6 is a weaker model in the Gemini family used as a decoder/oracle to transcribe injected reasoning traces from stronger models.
+Gemini Robotics ER-1.6 is a weaker model in the Gemini family used as a decoder for strong models' encrypted reasoning traces.
 
 **Type:** Tool  
 **Also called:** Gemini Robotics 1.6  

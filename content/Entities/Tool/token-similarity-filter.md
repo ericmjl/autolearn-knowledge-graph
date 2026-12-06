@@ -2,7 +2,7 @@
 title: "token-similarity filter"
 ---
 
-A token-similarity filter is a detector that feeds a separate LLM judge, with the BERT stochastic checker for recall.
+A token-similarity filter is a cheap, precise hallucination filter that drops the most evident hallucinations, often feeding a separate LLM judge.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

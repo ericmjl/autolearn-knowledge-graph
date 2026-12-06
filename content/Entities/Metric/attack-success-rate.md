@@ -2,7 +2,7 @@
 title: "attack success rate"
 ---
 
-Attack success rate is a metric for how often an attack succeeds, reported as a percentage across benchmarks, adversary tiers, and safeguard evaluations.
+Attack success rate is a metric for how often an attack succeeds, reported as a percentage across benchmarks and evaluations.
 
 **Type:** Metric  
 **Mentioned in:** 4 notes

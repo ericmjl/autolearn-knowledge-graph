@@ -5,17 +5,19 @@ title: "Freshness"
 Freshness is a governance layer and measurement for temporal validity in RAG systems, tracked across content age, embedding lag, stale retrieval rate and coverage drift.
 
 **Type:** Concept  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/freshness-is-a-governance-layer-that-grounding-and-faithfulness-cannot-see|Freshness is a governance layer that grounding and faithfulness cannot see]] — "Freshness is a governance layer that grounding and claim-level faithfulness cannot see."
 - [[Source Notes/notes-on-llm-knowledge-base-freshness-scoring-metrics-and-framework|Notes on: LLM Knowledge Base Freshness Scoring: Metrics and Framework]] — "Freshness is measured across four dimensions: content age, embedding lag, stale retrieval rate, and coverage drift"
+- [[Evergreen Notes/software-agents-are-autonomous-goal-directed-entities-acting-on-their-environment|Software agents are autonomous goal-directed entities acting on their environment]] — "so freshness has to be structural, carried by the loop rather than by the model"
 
 ## Relations
 
 - contrasts with [[Entities/Concept/claim-level-faithfulness|Claim-level faithfulness]] — "Freshness is a governance layer that grounding and claim-level faithfulness cannot see." ([[Evergreen Notes/freshness-is-a-governance-layer-that-grounding-and-faithfulness-cannot-see|Freshness is a governance layer that grounding and faithfulness cannot see]])
 - contrasts with [[Entities/Concept/grounding|grounding]] — "Freshness is a governance layer that grounding and claim-level faithfulness cannot see." ([[Evergreen Notes/freshness-is-a-governance-layer-that-grounding-and-faithfulness-cannot-see|Freshness is a governance layer that grounding and faithfulness cannot see]])
+- depends on [[Entities/Concept/loop|loop]] — "so freshness has to be structural, carried by the loop rather than by the model" ([[Evergreen Notes/software-agents-are-autonomous-goal-directed-entities-acting-on-their-environment|Software agents are autonomous goal-directed entities acting on their environment]])
 - depends on [[Entities/Concept/upstream-metadata|upstream metadata]] — "Freshness scoring requires upstream metadata infrastructure" ([[Source Notes/notes-on-llm-knowledge-base-freshness-scoring-metrics-and-framework|Notes on: LLM Knowledge Base Freshness Scoring: Metrics and Framework]])
 - improves on [[Entities/Method/lint-pass|Lint pass]] — "The freshness source adds the piece the wiki's lint pass cannot provide" ([[Evergreen Notes/freshness-is-a-governance-layer-that-grounding-and-faithfulness-cannot-see|Freshness is a governance layer that grounding and faithfulness cannot see]])
 - measured by [[Entities/Metric/corpus-drift|Corpus drift]] — "freshness scoring that tracks last_verified, updated_at, owner, and corpus drift across all pages" ([[Evergreen Notes/freshness-is-a-governance-layer-that-grounding-and-faithfulness-cannot-see|Freshness is a governance layer that grounding and faithfulness cannot see]])

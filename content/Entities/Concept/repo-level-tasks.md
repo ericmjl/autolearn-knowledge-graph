@@ -2,7 +2,7 @@
 title: "repo-level tasks"
 ---
 
-Repo-level tasks are work on real repositories, with complex dependencies and extensive documentation, where agent performance declines compared with simpler standalone-code settings.
+Repo-level tasks are coding tasks over real repositories with complex dependencies and extensive documentation, where agents show declining performance compared with simpler standalone-code settings.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

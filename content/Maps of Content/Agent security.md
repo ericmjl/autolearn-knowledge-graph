@@ -62,6 +62,7 @@
 - [[notes-on-before-a-stray-instruction-in-a-fetched-page-drives-your-unattended-agent-tainting-inputs|Before a Stray Instruction in a Fetched Page Drives Your Unattended Agent — Tainting Inputs to Downgrade Capabilities]]
 - [[notes-on-llamafirewall-an-open-source-guardrail-system-for-building-secure-ai-agents|LlamaFirewall: An open source guardrail system for building secure AI agents]]
 - [[notes-on-can-compaction-summaries-be-trusted|Can compaction summaries be trusted?]]
+- [[notes-on-an-architecture-for-auditing-agent-delegation-and-interactions|An Architecture for Auditing Agent Delegation and Interactions]]
 
 ## Notes
 
@@ -124,6 +125,7 @@
 - [[portable-reasoning-blocks-are-a-key-scope-defect-not-a-broken-cipher|Portable reasoning blocks are a key-scope defect, not a broken cipher]]
 - [[taint-and-a-capability-gate-are-the-handoff-control-for-untrusted-stages|Taint and a capability gate are the handoff control for untrusted stages]]
 - [[per-agent-calibration-needs-a-real-time-final-layer-guardrail-monitor|Per-agent calibration needs a real-time final-layer guardrail monitor]]
+- [[append-only-delegation-records-make-the-full-agent-chain-auditable|Append-only delegation records make the full agent chain auditable]]
 
 ## Open questions
 

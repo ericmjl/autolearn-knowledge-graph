@@ -2,6 +2,8 @@
 title: "authorship signal"
 ---
 
+Authorship signal is the authorship cue in a scoring prompt that can bias judges, so it is stripped from the scoring prompt.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

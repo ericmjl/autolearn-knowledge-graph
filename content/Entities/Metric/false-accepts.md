@@ -2,6 +2,8 @@
 title: "False accepts"
 ---
 
+False accepts are one of two error rates tracked separately from false rejects when calibrating a judge against a versioned human-labeled set.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

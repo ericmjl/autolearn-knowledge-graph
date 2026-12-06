@@ -6,7 +6,7 @@ LLM-as-a-judge is a method where a language model scores or labels outputs, used
 
 **Type:** Method  
 **Also called:** LLM judge, LLM judges, LLM-as-judge, LLM-as-judge pipeline  
-**Mentioned in:** 53 notes
+**Mentioned in:** 54 notes
 
 ## Notes that mention it
 
@@ -63,6 +63,7 @@ LLM-as-a-judge is a method where a language model scores or labels outputs, used
 - [[Evergreen Notes/production-trajectory-evaluation-stacks-deterministic-and-llm-judges|Production trajectory evaluation stacks deterministic and LLM judges]] — "and LLM judges where evidence lives in the transcript"
 - [[Evergreen Notes/purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria|Purpose-built SLM judges beat LLM judges at high volume and stable criteria]] — "Purpose-built SLM judges beat LLM judges at high volume and stable criteria"
 - [[Evergreen Notes/real-deployment-resources-make-audit-transcripts-harder-to-spot-as-synthetic|Real deployment resources make audit transcripts harder to spot as synthetic]] — "an LLM judge is repeatedly asked to rank an eval transcript against a deployment transcript"
+- [[Evergreen Notes/small-tuned-evaluators-carry-the-per-call-layer-tolerance-is-a-recall-number|Small tuned evaluators carry the per-call layer; tolerance is a re-measured recall number]] — "LLM-as-judge criteria drift harder than traditional ML evals"
 
 ## Relations
 

@@ -2,6 +2,8 @@
 title: "Semantic half"
 ---
 
+The semantic half is the part of a gate that asks whether the evidence supports the answer; it needs a check that is not the actor producing the answer and cannot be fully reduced to shape checks.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

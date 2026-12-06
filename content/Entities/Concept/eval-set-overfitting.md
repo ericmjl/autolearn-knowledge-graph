@@ -2,6 +2,8 @@
 title: "eval-set overfitting"
 ---
 
+Eval-set overfitting is the upward drift of an eval set's score as prompt tuning on failing cases leaks signal into it, while production quality stays flat.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

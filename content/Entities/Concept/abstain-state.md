@@ -2,6 +2,8 @@
 title: "Abstain state"
 ---
 
+An explicit abstain state is part of the structured output that a semantic judge must emit.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

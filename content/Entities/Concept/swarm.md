@@ -3,11 +3,12 @@ title: "swarm"
 ---
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk|Notes on: Types of Multi-Agent System Failures: 7 Common Failures \| Splunk]] — "in about 80% of cases a well-crafted single agent outperforms a swarm"
+- [[Evergreen Notes/specialized-agents-fail-through-coordination-not-capability|Specialized agents fail through coordination, not capability]] — "a single well-crafted agent outperforms a swarm"
 
 ## Relations
 

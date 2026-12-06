@@ -2,7 +2,7 @@
 title: "Agent Identity Broker"
 ---
 
-Agent Identity Broker issues a credential at dispatch encoding who the agent is, who it acts for, and the task.
+The Agent Identity Broker is a tool that mints short-lived, task-scoped credentials at dispatch encoding who the agent is, who it acts for, and the task, bound to a harness proof key so a leaked token cannot be replayed.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

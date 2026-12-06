@@ -2,6 +2,8 @@
 title: "real-case suite"
 ---
 
+A real-case suite is a versioned suite that supplies the inputs for evaluation and is graded on final system state and step traces.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

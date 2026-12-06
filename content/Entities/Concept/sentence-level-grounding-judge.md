@@ -2,7 +2,7 @@
 title: "sentence-level grounding judge"
 ---
 
-A sentence-level grounding judge decides whether an answer sentence is supported and can gate a release when approved local calibration, not headline accuracy, lets it be trusted.
+A sentence-level grounding judge is an independent measurement layer that scores each sentence in an answer for support in context, from 0 (directly grounded) to 1 (no basis), and can gate a release when locally calibrated.
 
 **Type:** Concept  
 **Also called:** sentence-level grounding judgments  

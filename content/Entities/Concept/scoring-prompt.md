@@ -2,6 +2,8 @@
 title: "scoring prompt"
 ---
 
+A scoring prompt is the prompt used to score outputs; it should be stripped of authorship signal.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

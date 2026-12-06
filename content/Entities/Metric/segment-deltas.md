@@ -2,6 +2,8 @@
 title: "segment deltas"
 ---
 
+Segment deltas are a measure used to gate model upgrades, alongside online-signal baselines.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "False rejects"
 ---
 
+False rejects are one of two error rates tracked separately from false accepts when calibrating a judge against a versioned human-labeled set.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

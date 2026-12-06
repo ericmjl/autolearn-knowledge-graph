@@ -2,6 +2,8 @@
 title: "Active pool"
 ---
 
+The Active pool is the set of traffic-derived cases left after a holdout is sealed, used as a training target for prompt tuning while a Holdout gives an independent measure of real-world quality.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

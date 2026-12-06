@@ -2,6 +2,8 @@
 title: "independent judge"
 ---
 
+An independent judge scores each answer sentence and is kept separate from the Q&A model so it cannot inherit the generation history.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

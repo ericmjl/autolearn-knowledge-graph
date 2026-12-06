@@ -2,6 +2,8 @@
 title: "output quality"
 ---
 
+Output quality is the actual quality of an output; it does not drive LLM judge bias, since judges inflate self-labeled selections and deflate other-labeled ones regardless of where the output came from.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

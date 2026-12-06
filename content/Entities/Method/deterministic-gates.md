@@ -2,7 +2,7 @@
 title: "deterministic gates"
 ---
 
-Deterministic gates are zero-cost checks that catch malformed, empty, mistyped, repeated, and placeholder outputs and make the agent stop for a stated reason.
+Deterministic gates are zero-cost checks that read state the agent did not author and catch malformed, empty, mistyped, repeated, or placeholder outputs, making the agent stop for a stated reason. They are run before any judge or review.
 
 **Type:** Method  
 **Also called:** deterministic gate  

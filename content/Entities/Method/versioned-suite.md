@@ -2,6 +2,8 @@
 title: "versioned suite"
 ---
 
+A versioned suite is an evaluation suite graded on final system state and step traces, run with a cheap full-suite cadence.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

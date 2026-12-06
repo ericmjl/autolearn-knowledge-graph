@@ -2,6 +2,8 @@
 title: "sentence-level judgments"
 ---
 
+Sentence-level judgments are a method in which an independent judge scores each answer sentence, kept separate from the Q&A model so it cannot inherit the generation history.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

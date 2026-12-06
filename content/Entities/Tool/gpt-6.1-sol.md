@@ -6,13 +6,14 @@ GPT-6.1 Sol is a model used as an LLM judge and evaluated on OfficeQA Pro v2, wh
 
 **Type:** Tool  
 **Also called:** GPT 6 Sol  
-**Mentioned in:** 3 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger|Compaction timing is a per-model measurement, not a fixed harness trigger]] — "at a 32K budget, GPT-6.1 Sol rose from 21% to 56% on OfficeQA Pro v2"
 - [[Source Notes/notes-on-introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to|Notes on: Introducing the Evaluation Engine: Build High-Accuracy Evaluators and Guardrails Fitted to Your Agents \| Splunk]] — "the best LLM judge, GPT 6 Sol, reached 0.902"
 - [[Source Notes/notes-on-should-the-model-decide-when-to-compact-its-context|Notes on: Should the Model Decide When to Compact Its Context?]] — "GPT-6.1 Sol goes from 21% to 56%"
+- [[Evergreen Notes/small-tuned-evaluators-carry-the-per-call-layer-tolerance-is-a-recall-number|Small tuned evaluators carry the per-call layer; tolerance is a re-measured recall number]] — "the tuned evaluator's F1 (0.847) trails GPT 6 Sol's 0.903"
 
 ## Relations
 

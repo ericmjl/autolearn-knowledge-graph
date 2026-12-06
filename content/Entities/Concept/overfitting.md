@@ -2,7 +2,7 @@
 title: "overfitting"
 ---
 
-In Harness-Delta Attribution, overfitting is the share of the score gap from task-specific shortcuts that do not transfer.
+Overfitting is a failure mode in which edits encode task-specific shortcuts that do not transfer.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

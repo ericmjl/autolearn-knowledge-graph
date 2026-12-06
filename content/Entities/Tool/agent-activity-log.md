@@ -2,7 +2,7 @@
 title: "Agent Activity Log"
 ---
 
-Agent Activity Log is an append-only record of activity captured by the Identity Broker, Access Engine, harness, Trust Ratchet state store, and network enforcement point.
+Agent Activity Log is an append-only record of activity captured by external control points; it records whether each covered action read, created, updated, or deleted data and ties each event to the task and its principal.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

@@ -2,7 +2,7 @@
 title: "conversation history"
 ---
 
-The full record of an agent's turns and tool executions, used as the reference for scoring the most recent agent turn.
+Conversation history is the record of messages and tool executions that an agent or model builds on; it is used to score faithfulness and to bind reasoning to the messages that produced it.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

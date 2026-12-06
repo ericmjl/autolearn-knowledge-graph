@@ -2,6 +2,8 @@
 title: "single-pass judge"
 ---
 
+A single-pass judge is a judging approach that misses variation when the original generation looks plausible.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

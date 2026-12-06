@@ -2,7 +2,7 @@
 title: "hidden reasoning"
 ---
 
-Hidden reasoning is reasoning content that stays out of the visible conversation and can carry harmful or sensitive content behind safe visible answers.
+Hidden reasoning is reasoning content that stays out of the visible conversation logs and can carry sensitive or harmful content behind safe visible answers.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

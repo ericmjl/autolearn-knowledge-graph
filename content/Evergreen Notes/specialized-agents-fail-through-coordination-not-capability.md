@@ -30,3 +30,10 @@ Together with the focused-agents note, the synthesis is that the graph structure
 ## How it relates
 
 - Extends [[focused-agents-outperform-tool-heavy-monoliths|Focused agents outperform tool-heavy monoliths]]: Note A builds on Note B's focused-agent decomposition claim and adds the coordination-failure mechanism, conditions, and scope.
+
+## Entities mentioned
+
+- [[Entities/Concept/circuit-breaker|Circuit breaker]] (Concept)
+- [[Entities/Concept/inter-agent-misalignment|Inter-agent misalignment]] (Concept)
+- [[Entities/Concept/role-confusion|Role confusion]] (Concept)
+- [[Entities/Concept/swarm|swarm]] (Concept)

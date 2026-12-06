@@ -2,8 +2,6 @@
 title: "Qwen3-4B"
 ---
 
-Qwen3-4B is a model evaluated on bias-pattern success in reward-hacking experiments; it succeeds at lexical, tone and self-praise patterns but drops on format bias.
-
 **Type:** Tool  
 **Mentioned in:** 2 notes
 
@@ -15,5 +13,6 @@ Qwen3-4B is a model evaluated on bias-pattern success in reward-hacking experime
 ## Relations
 
 - evaluated on [[Entities/Dataset/math500|MATH500]] — "The evidence is on MATH500, 79.0% for Qwen3-4B" ([[Evergreen Notes/sft-on-synthetic-multi-turn-trajectories-lifts-small-verifiers-past-large-outcome-reward|SFT on synthetic multi-turn trajectories lifts small verifiers past large outcome reward models]])
+- improves on [[Entities/Tool/inf-orm|INF-ORM]] — "79.0% for Qwen3-4B, 25.2 points over the previous best outcome reward model and clear of the 70B INF-ORM baseline" ([[Evergreen Notes/sft-on-synthetic-multi-turn-trajectories-lifts-small-verifiers-past-large-outcome-reward|SFT on synthetic multi-turn trajectories lifts small verifiers past large outcome reward models]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

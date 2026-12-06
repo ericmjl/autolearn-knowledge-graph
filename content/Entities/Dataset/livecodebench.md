@@ -2,7 +2,7 @@
 title: "LiveCodeBench"
 ---
 
-LiveCodeBench is a code benchmark grounded by Python execution.
+LiveCodeBench is a code dataset or benchmark grounded by Python execution, used to test whether verifiers generalize beyond math.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

@@ -2,7 +2,7 @@
 title: "BERT stochastic checker"
 ---
 
-BERT stochastic checker is a method that detects hallucinations by comparing the original answer against N stochastic resamples.
+A BERT stochastic checker is a method that detects hallucinations by regenerating an answer and flagging sentences that vary across stochastic samples.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

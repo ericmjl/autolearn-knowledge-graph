@@ -6,7 +6,7 @@ Frontier judges are judge models used to evaluate agent runs and traffic; they a
 
 **Type:** Tool  
 **Also called:** Frontier judges, frontier judges  
-**Mentioned in:** 5 notes
+**Mentioned in:** 6 notes
 
 ## Notes that mention it
 
@@ -15,6 +15,7 @@ Frontier judges are judge models used to evaluate agent runs and traffic; they a
 - [[Source Notes/notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost|Notes on: LLM-as-Judge Best Practices in 2026: Calibration, Bias, and Cost]] — "prefer distilled judges over frontier judges by 10-50x"
 - [[Source Notes/notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable|Notes on: Locating Hidden Failures Makes Long-Horizon Agents More Reliable]] — "Six frontier judges pinpoint the first mistake on only 7.2% to 26.8% of software-engineering runs"
 - [[Evergreen Notes/purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria|Purpose-built SLM judges beat LLM judges at high volume and stable criteria]] — "Do not treat an SLM judge as a permanent replacement for a frontier judge"
+- [[Evergreen Notes/small-tuned-evaluators-carry-the-per-call-layer-tolerance-is-a-recall-number|Small tuned evaluators carry the per-call layer; tolerance is a re-measured recall number]] — "while the best frontier judge reached 0.902"
 
 ## Relations
 

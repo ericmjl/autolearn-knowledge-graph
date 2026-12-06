@@ -30,7 +30,10 @@ Pair a trained small verifier with the checker-outside-the-shared-record discipl
 
 ## Entities mentioned
 
+- [[Entities/Concept/bidirectional-trace-checking|bidirectional trace checking]] (Concept)
+- [[Entities/Method/rl|RL]] (Method)
 - [[Entities/Method/sft|SFT]] (Method)
+- [[Entities/Tool/inf-orm|INF-ORM]] (Tool)
 - [[Entities/Tool/qwen3-4b|Qwen3-4B]] (Tool)
 - [[Entities/Dataset/gaokao2023|Gaokao2023]] (Dataset)
 - [[Entities/Dataset/hotpotqa|HotpotQA]] (Dataset)

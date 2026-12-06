@@ -24,3 +24,15 @@ AutoCompact teaches coding agents to decide when to compact context, what to pre
 - **RL on outcome reward jointly optimizes solving and compacting.** GRPO with a 0/1 pass/fail reward applies the same trajectory-level advantage to coding actions, the compact() decision, the summary, and the continuation; on SWE-bench Verified, RL improves over SFT at every inference-cost budget.
 - **Compaction-related behavior becomes more active after RL.** Proactive compaction rises from 44.3% of tasks after SFT to 58.5% after RL; 99.8% of summaries retain relevant task and workspace state and 97.8% specify a next action.
 - **Trigger timing remains the weakest part of the learned behavior.** Many summaries are generated only after the agent has begun testing or validating its changes, suggesting the model is more reliable at what to preserve than at when to compact.
+
+## Entities mentioned
+
+- [[Entities/Concept/full-history-baseline|full-history baseline]] (Concept)
+- [[Entities/Method/autocompact-sft|AutoCompact-SFT]] (Method)
+- [[Entities/Method/grpo|GRPO]] (Method)
+- [[Entities/Method/sft|SFT]] (Method)
+- [[Entities/Tool/autocompact|AutoCompact]] (Tool)
+- [[Entities/Tool/compact|compact()]] (Tool)
+- [[Entities/Tool/gpt-5.2-codex|gpt-5.2-codex]] (Tool)
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)
+- [[Entities/Dataset/swe-rebench|SWE-rebench]] (Dataset)

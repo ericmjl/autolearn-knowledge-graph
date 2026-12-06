@@ -2,7 +2,7 @@
 title: "AuditBench"
 ---
 
-AuditBench is a benchmark that measures investigator-agent success.
+AuditBench is a benchmark on which investigator-agent success is measured.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

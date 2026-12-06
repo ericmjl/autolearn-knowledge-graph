@@ -2,6 +2,8 @@
 title: "fast-check"
 ---
 
+fast-check is a property-based testing tool for JS/TS, used to check what must never happen.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

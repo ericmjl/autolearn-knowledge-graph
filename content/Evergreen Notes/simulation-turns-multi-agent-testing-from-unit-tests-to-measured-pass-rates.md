@@ -30,3 +30,16 @@ The signal, per τ-bench's lesson, is consistency across many runs rather than a
 ## How it relates
 
 - Extends [[redundant-multi-agent-systems-need-sandboxed-testing-and-guardrails|Redundant Multi-Agent Systems Need Sandboxed Testing and Guardrails]]: Note A builds on Note B's sandboxed-testing/guardrails prescription and adds the concrete simulation harness plus pass-rate-over-seeds success metric.
+
+## Entities mentioned
+
+- [[Entities/Concept/emergent-drift|Emergent drift]] (Concept)
+- [[Entities/Concept/golden-answer-check|golden-answer check]] (Concept)
+- [[Entities/Concept/guardrails|guardrails]] (Concept)
+- [[Entities/Concept/observability-gaps|observability gaps]] (Concept)
+- [[Entities/Concept/protocol-drift|protocol drift]] (Concept)
+- [[Entities/Concept/simulation|simulation]] (Concept)
+- [[Entities/Method/sandboxed-simulation|sandboxed simulation]] (Method)
+- [[Entities/Method/unit-tests|unit tests]] (Method)
+- [[Entities/Dataset/τ-bench|τ-bench]] (Dataset)
+- [[Entities/Metric/pass-rate|pass rate]] (Metric)

@@ -2,7 +2,7 @@
 title: "joint cost-accuracy optimization"
 ---
 
-Joint cost-accuracy optimization is a method that reduces cost while maintaining accuracy.
+Joint cost-accuracy optimization is a method that reduces cost while maintaining accuracy, with an implemented version showing potential to greatly reduce cost.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

@@ -39,9 +39,13 @@ Start with one bounded agent that touches a system of record, replace standing k
 
 ## Entities mentioned
 
+- [[Entities/Concept/proof-key|proof key]] (Concept)
+- [[Entities/Concept/standing-keys|standing keys]] (Concept)
+- [[Entities/Concept/task-scoped-credentials|task-scoped credentials]] (Concept)
 - [[Entities/Concept/trust-ratchet|Trust Ratchet]] (Concept)
 - [[Entities/Method/oauth|OAuth]] (Method)
 - [[Entities/Tool/agent-activity-log|Agent Activity Log]] (Tool)
 - [[Entities/Tool/agent-identity-broker|Agent Identity Broker]] (Tool)
 - [[Entities/Tool/mcp|MCP]] (Tool)
+- [[Entities/Tool/task-scoped-access-engine|Task-Scoped Access Engine]] (Tool)
 - [[Entities/Organization/cloudflare|Cloudflare]] (Organization)

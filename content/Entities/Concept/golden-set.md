@@ -6,7 +6,7 @@ A golden set is a curated, versioned collection of cases, such as real productio
 
 **Type:** Concept  
 **Also called:** Golden sets, golden-set  
-**Mentioned in:** 10 notes
+**Mentioned in:** 11 notes
 
 ## Notes that mention it
 
@@ -19,6 +19,7 @@ A golden set is a curated, versioned collection of cases, such as real productio
 - [[Source Notes/notes-on-part-2-evals-as-a-deployment-gate-and-how-to-know-when-they-drift|Notes on: Part 2: Evals as a deployment gate — and how to know when they drift]] — "feed failures back into the golden set"
 - [[Source Notes/notes-on-performance-drift-in-agent-systems|Notes on: Performance Drift in Agent Systems]] — "**A golden set is the only absolute reference when everything else drifts.**"
 - [[Source Notes/notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow|Notes on: Why Did Your LLM Golden Dataset Go Stale? A Maintenance and Sampling Workflow]] — "a dataset health dashboard comparing a recent production window against the golden set"
+- [[Evergreen Notes/small-tuned-evaluators-carry-the-per-call-layer-tolerance-is-a-recall-number|Small tuned evaluators carry the per-call layer; tolerance is a re-measured recall number]] — "it stays true only while the team re-measures it on a golden set"
 - [[Evergreen Notes/frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest|Trigger-based re-audits, not calendar re-checks, keep judges honest]] — "the golden set, 100-500 human-adjudicated cases frozen at least six months"
 
 ## Relations

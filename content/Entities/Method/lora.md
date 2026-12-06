@@ -2,7 +2,7 @@
 title: "LoRA"
 ---
 
-LoRA is a fine-tuning adapter method used to adapt models with small adapters, including for request screening, introspection adapters, and classifiers.
+LoRA is a fine-tuning method used to adapt models, including small LoRA fine-tunes, a shared adapter trained across many fine-tuned model organisms, and adapters on classifiers.
 
 **Type:** Method  
 **Mentioned in:** 4 notes

@@ -2,6 +2,8 @@
 title: "complex frameworks"
 ---
 
+Complex frameworks are heavier machinery, such as frameworks, specialized libraries, and elaborate agentic loops, that simple composable patterns outperform when accuracy-only optimization drives agent design.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

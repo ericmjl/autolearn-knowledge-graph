@@ -2,7 +2,7 @@
 title: "semantic similarity"
 ---
 
-Semantic similarity is a comparison method that uses cosine similarity between embeddings, such as context and answer or baseline outputs, to score hallucination or drift.
+Semantic similarity is a method that compares embeddings of context and answer to score hallucination, and is also used to compare outputs with baseline outputs; it is cheap and precise but weak in recall.
 
 **Type:** Method  
 **Mentioned in:** 3 notes

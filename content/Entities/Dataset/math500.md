@@ -2,7 +2,7 @@
 title: "MATH500"
 ---
 
-MATH500 is a dataset used to measure verifier performance.
+MATH500 is a dataset or benchmark used to evaluate verifier performance.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

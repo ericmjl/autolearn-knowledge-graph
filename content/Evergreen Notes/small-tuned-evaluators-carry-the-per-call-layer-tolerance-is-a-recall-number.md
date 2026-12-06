@@ -32,3 +32,14 @@ Run the tuned evaluator on 100% of traffic for the categories where a miss is ir
 ## Referenced by
 
 - Extended by [[purpose-built-small-evaluators-make-product-specific-evals-run-on-every-transaction|Purpose-built small evaluators make product-specific evals run on every transaction]]: Note B builds on Note A's per-call small-evaluator mechanism and adds CI/test-scope wiring and release-gating scope.
+
+## Entities mentioned
+
+- [[Entities/Concept/golden-set|golden set]] (Concept)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Tool/claude-opus-5.5|Claude Opus 5.5]] (Tool)
+- [[Entities/Tool/eval-g1|Eval-G1]] (Tool)
+- [[Entities/Tool/frontier-judge|Frontier judge]] (Tool)
+- [[Entities/Tool/gpt-6.1-sol|GPT-6.1 Sol]] (Tool)
+- [[Entities/Metric/f1|F1]] (Metric)
+- [[Entities/Metric/recall|recall]] (Metric)

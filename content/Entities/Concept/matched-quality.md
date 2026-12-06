@@ -2,6 +2,8 @@
 title: "matched quality"
 ---
 
+Matched quality is an evaluation condition under which labels alone shift scores bidirectionally, even without naming any model.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

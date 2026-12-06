@@ -2,7 +2,7 @@
 title: "production traffic"
 ---
 
-Production traffic is the real traffic a product actually serves, sampled and used to build golden eval datasets paired with expected outputs.
+Production traffic is the real traffic a product actually serves, used to sample golden eval datasets and holdout cases rather than imagined edge cases.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

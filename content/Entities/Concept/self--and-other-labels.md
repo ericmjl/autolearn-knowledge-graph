@@ -2,6 +2,8 @@
 title: "self- and other-labels"
 ---
 
+Self- and other-labels are authorship labels that drive LLM judge bias: a judge inflates self-labeled selections and deflates other-labeled ones regardless of where the output actually came from.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

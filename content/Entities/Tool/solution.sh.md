@@ -5,11 +5,12 @@ title: "solution.sh"
 solution.sh is the default solution script run in the sandbox's working directory, with solution.bat used for Windows sandboxes.
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-inspect-cyber|Notes on: Inspect Cyber]] — "The default script is ./solution.sh, with solution.bat for Windows sandboxes"
+- [[Evergreen Notes/solvability-verification-gates-a-configured-eval-from-a-trusted-result|Solvability verification gates a configured eval from a trusted result]] — "runs ./solution.sh in the sandbox"
 
 ## Relations
 

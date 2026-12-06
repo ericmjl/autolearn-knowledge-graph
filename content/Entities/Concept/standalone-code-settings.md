@@ -2,7 +2,7 @@
 title: "standalone-code settings"
 ---
 
-Standalone-code settings are the simpler settings where LLMs look strongest, as opposed to repo-level tasks.
+Simpler standalone-code settings are the isolated coding-task conditions where LLMs look strongest, as opposed to harder repo-level tasks.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

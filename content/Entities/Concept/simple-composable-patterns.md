@@ -2,7 +2,7 @@
 title: "simple, composable patterns"
 ---
 
-Simple, composable patterns are a design approach in which successful implementations use simple, composable patterns rather than complex frameworks or specialized libraries.
+Simple, composable patterns are lightweight implementation approaches that outperform complex frameworks and specialized libraries, especially when evaluation and design focus narrowly on accuracy.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

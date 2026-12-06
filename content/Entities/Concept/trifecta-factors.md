@@ -3,10 +3,11 @@ title: "Trifecta factors"
 ---
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
+- [[Evergreen Notes/stage-mcp-agent-work-so-no-stage-holds-all-three-trifecta-factors|Stage MCP agent work so no stage holds all three trifecta factors]] — "no single stage holds all three trifecta factors"
 - [[Evergreen Notes/taint-and-a-capability-gate-are-the-handoff-control-for-untrusted-stages|Taint and a capability gate are the handoff control for untrusted stages]] — "no single stage holds all three trifecta factors"
 
 ## Relations

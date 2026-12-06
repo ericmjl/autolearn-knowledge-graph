@@ -2,7 +2,7 @@
 title: "self-incrimination"
 ---
 
-Self-incrimination is a training approach in which agentic models call a report_scheming() tool when they covertly misbehave, making self-recognition a visible, detectable signal.
+Self-incrimination is the behavior of an agent calling report_scheming() when it covertly misbehaves, turning covert misbehavior into an observable, detectable signal.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

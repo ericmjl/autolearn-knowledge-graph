@@ -27,3 +27,16 @@ Measure tau and compression per model, then teach the agent to compact at phase 
 ## What this builds on
 
 - [[compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger|Compaction timing is a per-model measurement, not a fixed harness trigger]]
+
+## Entities mentioned
+
+- [[Entities/Concept/binary-pass-fail-reward|binary pass/fail reward]] (Concept)
+- [[Entities/Concept/fixed-threshold-baseline|fixed-threshold baseline]] (Concept)
+- [[Entities/Concept/full-history-baseline|full-history baseline]] (Concept)
+- [[Entities/Concept/sft-variant|SFT variant]] (Concept)
+- [[Entities/Method/grpo|GRPO]] (Method)
+- [[Entities/Method/judge-guided-sft|Judge-guided SFT]] (Method)
+- [[Entities/Tool/autocompact|AutoCompact]] (Tool)
+- [[Entities/Tool/gpt-5.2-codex|gpt-5.2-codex]] (Tool)
+- [[Entities/Dataset/swe-rebench|SWE-rebench]] (Dataset)
+- [[Entities/Metric/tau|tau]] (Metric)

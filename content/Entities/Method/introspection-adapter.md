@@ -2,6 +2,8 @@
 title: "Introspection adapter"
 ---
 
+An introspection adapter is a single shared LoRA trained across many deliberately fine-tuned model organisms that teaches any fine-tuned variant to verbalize whatever behavior its fine-tuning instilled.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

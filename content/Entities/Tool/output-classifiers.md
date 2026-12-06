@@ -2,7 +2,7 @@
 title: "Output classifiers"
 ---
 
-Output classifiers scan tool-call arguments for leaks and block suspected leaks before that content reaches the caller, for streaming and non-streaming responses.
+Output classifiers are tools that scan assistant messages and tool-call arguments for leaks and block suspected leaks before content reaches the caller.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

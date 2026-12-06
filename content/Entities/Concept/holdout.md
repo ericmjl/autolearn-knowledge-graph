@@ -2,7 +2,7 @@
 title: "holdout"
 ---
 
-A holdout is a held-out test slice used for reliability checks without training or selection on it; it gets limited looks and aggregate numbers or case IDs, never individual failures.
+Holdout is a reserved set of cases kept separate from training and selection to give an independent measure of real-world quality and reliability.
 
 **Type:** Concept  
 **Mentioned in:** 4 notes

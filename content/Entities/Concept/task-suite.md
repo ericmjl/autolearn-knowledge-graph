@@ -2,6 +2,8 @@
 title: "task suite"
 ---
 
+A task suite is a versioned set of real cases used to evaluate agents, split into a development set for tuning and a sealed holdout, sampled 50 to 150 cases stratified by type, with fixed seed states and grading of final system state and step trace.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

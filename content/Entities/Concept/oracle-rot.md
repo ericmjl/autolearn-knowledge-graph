@@ -2,6 +2,8 @@
 title: "oracle rot"
 ---
 
+Oracle rot is a verification-design problem in which false passes or false failures are treated as broken oracles, not flakes.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

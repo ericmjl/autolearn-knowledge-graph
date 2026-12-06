@@ -2,7 +2,7 @@
 title: "Building effective agents"
 ---
 
-Building effective agents is an Anthropic paper arguing for simple, composable agent patterns and for guardrails and evals to be their own calls, with parallelization across independent subtasks.
+Anthropic's paper argues that simple, composable patterns beat complex frameworks, recommends starting with the simplest viable solution, and adds complexity only when it demonstrably improves outcomes.
 
 **Type:** Paper  
 **Mentioned in:** 3 notes

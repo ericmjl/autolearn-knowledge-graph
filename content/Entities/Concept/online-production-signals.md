@@ -2,6 +2,8 @@
 title: "online production signals"
 ---
 
+Online production signals are operational signals such as session continuation, follow-up rate, escalation and task completion that ignore what the prompt says.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

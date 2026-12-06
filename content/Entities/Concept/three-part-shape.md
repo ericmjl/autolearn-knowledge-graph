@@ -2,6 +2,8 @@
 title: "Three-part shape"
 ---
 
+The three-part shape is a layered check: deterministic gates that read artifacts the agent did not author, an abstaining calibrated independently-run judge above them, and a human-or-second-model check at the boundary where the checked state and the work can share a failure mode.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

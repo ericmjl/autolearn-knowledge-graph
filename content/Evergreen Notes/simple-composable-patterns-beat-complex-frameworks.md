@@ -34,6 +34,8 @@ Together, the two sources show that complexity is often an artifact of accuracy-
 
 ## Entities mentioned
 
+- [[Entities/Concept/abstraction-layers|Abstraction layers]] (Concept)
+- [[Entities/Concept/accuracy-only-optimization|Accuracy-only optimization]] (Concept)
 - [[Entities/Concept/complex-frameworks|complex frameworks]] (Concept)
 - [[Entities/Concept/overfitting|overfitting]] (Concept)
 - [[Entities/Concept/simple-composable-patterns|simple, composable patterns]] (Concept)

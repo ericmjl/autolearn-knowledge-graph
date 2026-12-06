@@ -36,3 +36,13 @@ The practical rule: do not ship a monitor on a pooled score. Stratify by source 
 ## Referenced by
 
 - Extended by [[prepare-the-reward-hacking-monitor-before-the-update-not-after|Prepare the reward-hacking monitor before the update, not after]]: Note A builds on Note B’s stratified-validation requirement and adds a pre-update, fixed-monitor preparation path plus an earlier behavioral tripwire.
+
+## Entities mentioned
+
+- [[Entities/Concept/reward-hacking-monitor|reward-hacking monitor]] (Concept)
+- [[Entities/Method/single-token-sft|single-token SFT]] (Method)
+- [[Entities/Tool/gemini-3.1-flash-lite|gemini-3.1-flash-lite]] (Tool)
+- [[Entities/Tool/gpt-5-nano|GPT-5 Nano]] (Tool)
+- [[Entities/Tool/qwen-3.6-flash|Qwen 3.6-flash]] (Tool)
+- [[Entities/Dataset/rh-detect|RH-Detect]] (Dataset)
+- [[Entities/Metric/auroc|AUROC]] (Metric)

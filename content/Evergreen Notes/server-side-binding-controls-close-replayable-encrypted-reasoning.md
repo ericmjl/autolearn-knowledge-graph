@@ -41,9 +41,14 @@ Treat reasoning blocks and extraction traffic as one threat surface: bind each b
 
 ## Entities mentioned
 
+- [[Entities/Concept/binding|Binding]] (Concept)
 - [[Entities/Concept/conversation-history|conversation history]] (Concept)
 - [[Entities/Concept/encrypted-reasoning-traces|encrypted reasoning traces]] (Concept)
+- [[Entities/Concept/fingerprinting|Fingerprinting]] (Concept)
 - [[Entities/Concept/replayable-reasoning-attacks|replayable reasoning attacks]] (Concept)
+- [[Entities/Method/adaptive-black-box-evaluation|Adaptive black-box evaluation]] (Method)
+- [[Entities/Method/adversarial-training|Adversarial training]] (Method)
+- [[Entities/Method/input-classifiers|Input classifiers]] (Method)
 - [[Entities/Tool/gpt-6-astra|GPT-6 Astra]] (Tool)
 - [[Entities/Tool/output-classifiers|Output classifiers]] (Tool)
 - [[Entities/Metric/attack-success-rate|attack success rate]] (Metric)

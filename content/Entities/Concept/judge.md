@@ -2,7 +2,7 @@
 title: "judge"
 ---
 
-A judge is a component that evaluates or selects candidates in agentic harnesses and LLM evaluation; an LLM judge is a measurement instrument that must be calibrated against human labels.
+A judge is a component that evaluates or grades agent work, outputs, or trajectories, selecting candidates, gating results, or scoring outputs; it must be calibrated and independent of the actor it grades.
 
 **Type:** Concept  
 **Also called:** judges  

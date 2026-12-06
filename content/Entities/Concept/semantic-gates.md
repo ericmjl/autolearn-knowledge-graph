@@ -2,6 +2,8 @@
 title: "Semantic gates"
 ---
 
+Semantic gates are checks that decide whether the evidence supports an answer; they hold up only when the judge is structured, calibrated, and structurally independent of the agent being graded.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

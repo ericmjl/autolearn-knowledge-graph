@@ -37,9 +37,15 @@ The synthesis with the passage-level gates literature: relevance still answers a
 
 ## Entities mentioned
 
+- [[Entities/Concept/construction-metadata|construction metadata]] (Concept)
+- [[Entities/Concept/passage-level-relevance-gates|Passage-level relevance gates]] (Concept)
+- [[Entities/Concept/set-level-sufficiency-gates|Set-level sufficiency gates]] (Concept)
+- [[Entities/Method/concat-cross-encoder|concat cross-encoder]] (Method)
+- [[Entities/Method/mean-pooling|mean pooling]] (Method)
 - [[Entities/Method/sure-rag|SURE-RAG]] (Method)
 - [[Entities/Tool/gpt-4o|GPT-4o]] (Tool)
 - [[Entities/Dataset/halubench|HaluBench]] (Dataset)
 - [[Entities/Dataset/hotpotqa-rag-v3|HotpotQA-RAG v3]] (Dataset)
+- [[Entities/Metric/binary-ece|binary ECE]] (Metric)
 - [[Entities/Metric/macro-f1|macro-F1]] (Metric)
 - [[Entities/Metric/unsafe-f1|unsafe-F1]] (Metric)

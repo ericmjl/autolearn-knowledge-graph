@@ -6,7 +6,7 @@ AUROC (AUC) is a metric used to score something, reported as a nominal score in 
 
 **Type:** Metric  
 **Also called:** AUC  
-**Mentioned in:** 20 notes
+**Mentioned in:** 21 notes
 
 ## Notes that mention it
 
@@ -30,6 +30,7 @@ AUROC (AUC) is a metric used to score something, reported as a nominal score in 
 - [[Evergreen Notes/per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved|Per-question verification lift is brittle even when aggregate recall looks solved]] — "scores 0.72 AUROC on confidence discrimination"
 - [[Evergreen Notes/prepare-the-reward-hacking-monitor-before-the-update-not-after|Prepare the reward-hacking monitor before the update, not after]] — "that fixed monitor localizes hacking tokens in the updated model with AUROC 0.995"
 - [[Evergreen Notes/probe-first-alerts-often-arrive-too-late-to-interrupt-the-action|Probe first alerts often arrive too late to interrupt the action]] — "treat first-alert timing as a first-class metric alongside AUROC and F1"
+- [[Evergreen Notes/source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors|Source-stratified validation exposes the false-positive gap in reward-hacking monitors]] — "reach 0.96 pooled AUROC"
 
 ## Relations
 
@@ -50,13 +51,16 @@ AUROC (AUC) is a metric used to score something, reported as a nominal score in 
 - measures [[Entities/Method/gold-free-predictor|gold-free predictor]] — "A lightweight gold-free predictor using verifier-visible features reaches 0.846 AUROC." ([[Source Notes/notes-on-verification-trap-understanding-test-time-selection-failures-under-false-premises-in-code|Notes on: Verification Trap: Understanding Test-Time Selection Failures under False Premises in Code Generation]])
 - measures [[Entities/Method/gold-free-verifier-visible-features|gold-free verifier-visible features]] — "gold-free verifier-visible features predict the trap at 0.846 AUROC" ([[Evergreen Notes/choose-verifiers-by-decoupled-evidence-not-aggregate-recall|Choose verifiers by decoupled evidence, not aggregate recall]])
 - measures [[Entities/Tool/gpt-5-nano|GPT-5 Nano]] — "GPT-5 Nano trails at pooled AUROC 0.817 with a 0.353 false-positive rate" ([[Source Notes/notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection|Notes on: RH-Detect: A Unified Benchmark for Reward Hacking Detection]])
+- measures [[Entities/Tool/gpt-5-nano|GPT-5 Nano]] — "Qwen 3.5 Flash and Gemini 3.1 Flash Lite reach 0.96 pooled AUROC with false-positive rates of 3.5% and 2.2%, while GPT-5 Nano trails at 0.817" ([[Evergreen Notes/source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors|Source-stratified validation exposes the false-positive gap in reward-hacking monitors]])
 - measures [[Entities/Method/iris|IRIS]] — "IRIS verifies the Qwen3 backend at 0.99 AUROC" ([[Source Notes/notes-on-which-model-is-actually-serving-you-iris-budgeted-black-box-auditing-of-model|Notes on: Which Model Is Actually Serving You? IRIS: Budgeted Black-Box Auditing of Model Substitution and Routing Dilution in LLM Gateways]])
 - measures [[Entities/Tool/kimi-k3|Kimi K3]] — "detected by classifiers with AUC 0.94 (GLM-5.2) and 0.93 (Kimi-K3)" ([[Source Notes/notes-on-cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings|Notes on: Cracking the Vault: How Encrypted Reasoning Leaks Through Model Siblings]])
 - measures [[Entities/Method/probe|probe]] — "Probes trained on synthetic data generalize out of distribution (mean AUROC above 0.95 on development datasets and above 0.91 on held-out test sets)" ([[Evergreen Notes/high-recall-probes-justify-20-40-false-alarm-rates-as-filters-not-pause-triggers|High-recall probes justify 20-40% false-alarm rates as filters, not pause triggers]])
 - measures [[Entities/Method/probe|probe]] — "Best probes (Attention, Softmax, Mean) reach mean AUROC over 0.95" ([[Source Notes/notes-on-detecting-high-stakes-interactions-with-activation-probes|Notes on: Detecting High-Stakes Interactions with Activation Probes]])
 - measures [[Entities/Method/probe|probe]] — "Replacing 50% of LLM monitor calls with probes on SWE-bench for GLM 5.2 drops precision from 0.656 to 0.588 while AUROC tends to increase" ([[Source Notes/notes-on-monitoring-and-discovering-reward-hacking-with-internal-representations-during-llm|Notes on: Monitoring and Discovering Reward Hacking with Internal Representations during LLM Evaluations]])
 - measures [[Entities/Tool/qwen-3.6-flash|Qwen 3.6-flash]] — "Qwen 3.5 Flash (pooled AUROC 0.962, FPR 0.035, accuracy 0.931)" ([[Source Notes/notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection|Notes on: RH-Detect: A Unified Benchmark for Reward Hacking Detection]])
+- measures [[Entities/Tool/qwen-3.6-flash|Qwen 3.6-flash]] — "Qwen 3.5 Flash and Gemini 3.1 Flash Lite reach 0.96 pooled AUROC" ([[Evergreen Notes/source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors|Source-stratified validation exposes the false-positive gap in reward-hacking monitors]])
 - measures [[Entities/Method/ret|RET]] — "The fixed RET monitor, trained on synthetic off-policy text processed by the base model, detects and localizes hacking tokens in the updated model's on-policy generations with an AUROC of 0.995." ([[Source Notes/notes-on-proactive-monitoring-and-mitigation-of-reward-hacking-in-recursively-improving-ai-via|Notes on: Proactive Monitoring and Mitigation of Reward Hacking in Recursively Improving AI via Representational Effective Theory]])
 - measures [[Entities/Method/single-token-sft|single-token SFT]] — "Single-token SFT raises average per-source AUROC from 0.859 to 0.895 (+0.036)" ([[Source Notes/notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection|Notes on: RH-Detect: A Unified Benchmark for Reward Hacking Detection]])
+- measures [[Entities/Method/single-token-sft|single-token SFT]] — "Single-token SFT gains 0.036 average per-source AUROC" ([[Evergreen Notes/source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors|Source-stratified validation exposes the false-positive gap in reward-hacking monitors]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.
