@@ -5,11 +5,12 @@ title: "Soft-HURT"
 Soft-HURT is a gate used in harness evolution that promotes a winner only when gains outweigh induced regressions.
 
 **Type:** Method  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance|Notes on: GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance]] — "promotes a winner only through a Soft-HURT gate that requires gains to outweigh induced regressions"
+- [[Evergreen Notes/regret-guided-gating-turns-harness-selection-into-a-non-regression-decision|Regret-guided gating turns harness selection into a non-regression decision]] — "promotion gated by Soft-HURT, which admits an edit only when its gains exceed induced regressions"
 
 ## Relations
 

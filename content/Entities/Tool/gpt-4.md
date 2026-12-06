@@ -5,7 +5,7 @@ title: "GPT-4"
 GPT-4 is a model used as an LLM judge in evaluations, showing position bias (preferring position A 65-75% of the time at equal quality), self-preference toward its own outputs, and lower susceptibility to padded length than weaker models.
 
 **Type:** Tool  
-**Mentioned in:** 13 notes
+**Mentioned in:** 15 notes
 
 ## Notes that mention it
 
@@ -16,12 +16,14 @@ GPT-4 is a model used as an LLM judge in evaluations, showing position bias (pre
 - [[Source Notes/notes-on-how-to-evaluate-an-ai-agent-before-production|Notes on: How to evaluate an AI agent before production]] — "even GPT-4 gave the same verdict after swapping order in only ~65% of cases"
 - [[Source Notes/notes-on-llm-judge-bias-and-reliability-learnixo|Notes on: LLM Judge Bias and Reliability \| Learnixo]] — "position bias (GPT-4 judge prefers position A 65-75% of the time at equal quality)"
 - [[Source Notes/notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost|Notes on: LLM-as-Judge Best Practices in 2026: Calibration, Bias, and Cost]] — "a GPT-4 judge over-rewarding GPT-4 outputs"
+- [[Source Notes/notes-on-self-calibrating-eval-the-end-of-manual-threshold-tuning|Notes on: Self-Calibrating Eval: The End of Manual Threshold Tuning]] — "found GPT-4's rate of directly executable code generations dropped from 52% to 10% in just three months"
 - [[Source Notes/notes-on-self-preference-bias-in-llm-as-a-judge|Notes on: Self-Preference Bias in LLM-as-a-Judge]] — "GPT-4 exhibits a significant degree of self-preference bias"
 - [[Source Notes/notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms|Notes on: Token-Level Truth: Real-Time Hallucination Detection for Production LLMs]] — "GPT-4 as judge costs 2-5 seconds and $0.01-0.03 per request"
 - [[Source Notes/notes-on-tree-of-thoughts-deliberate-problem-solving-with-large-language-models|Notes on: Tree of Thoughts: Deliberate Problem Solving with Large Language Models]] — "GPT-4 with chain-of-thought prompting solved only 4% of Game of 24 tasks"
 - [[Source Notes/notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters|Notes on: Why AI Agent Benchmarks Ignore Cost (And Why It Matters)]] — "while calling GPT-4 directly with no agent scaffolding scored 89.6% at $1.93"
 - [[Source Notes/notes-on-your-llm-judge-has-a-length-bias-a-position-bias-and-a-format-bias-and-nobody-is-auditing|Notes on: Your LLM Judge Has a Length Bias, a Position Bias, and a Format Bias — and Nobody Is Auditing Yours - TianPan.co]] — "GPT-4 systematically rates GPT-4 outputs higher than humans rate them, and the effect correlates with perplexity: judges prefer text that is statistically familiar to them."
 - [[Evergreen Notes/optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone|Optimize agent cost and accuracy jointly, not accuracy alone]] — "direct GPT-4 scored 89.6% at $1.93"
+- [[Evergreen Notes/static-eval-thresholds-decay-self-calibrating-eval-recommends-adjustments-for-human|Static eval thresholds decay; self-calibrating eval recommends adjustments for human approval]] — "Chen et al. measured GPT-4's rate of directly executable code generations falling from 52% to 10% in three months"
 
 ## Relations
 
@@ -30,8 +32,10 @@ GPT-4 is a model used as an LLM judge in evaluations, showing position bias (pre
 - evaluated on [[Entities/Dataset/humaneval|HumanEval]] — "On the HumanEval coding benchmark, LATS (tree-search) scored 88.0% at a total cost of $134.50 per run, while calling GPT-4 directly with no agent scaffolding scored 89.6% at $1.93 and a simple retry loop scored 92.0% at $2.51." ([[Source Notes/notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters|Notes on: Why AI Agent Benchmarks Ignore Cost (And Why It Matters)]])
 - evaluated on [[Entities/Dataset/humaneval|HumanEval]] — "on HumanEval, LATS scored 88.0% at $134.50 per run while direct GPT-4 scored 89.6% at $1.93" ([[Evergreen Notes/optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone|Optimize agent cost and accuracy jointly, not accuracy alone]])
 - measured by [[Entities/Metric/cost|cost]] — "On the HumanEval coding benchmark, LATS (tree-search) scored 88.0% at a total cost of $134.50 per run, while calling GPT-4 directly with no agent scaffolding scored 89.6% at $1.93" ([[Source Notes/notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters|Notes on: Why AI Agent Benchmarks Ignore Cost (And Why It Matters)]])
+- measured by [[Entities/Metric/directly-executable-code-generations|directly executable code generations]] — "Chen et al. measured GPT-4's rate of directly executable code generations falling from 52% to 10% in three months" ([[Evergreen Notes/static-eval-thresholds-decay-self-calibrating-eval-recommends-adjustments-for-human|Static eval thresholds decay; self-calibrating eval recommends adjustments for human approval]])
 - measured by [[Entities/Metric/human-agreement|human agreement]] — "The 2024 "Trust or Escalate" paper generalizes the pattern: cheaper judges first, stronger ones only when needed, with statistical guarantees of human agreement, in a Chatbot Arena subset where GPT-4 almost never reached 80% agreement." ([[Evergreen Notes/costly-per-call-judges-should-escalate-only-miscalibrated-cases|Costly per-call judges should escalate only miscalibrated cases]])
 - measured by [[Entities/Method/kappa|kappa]] — "a GPT-4 judge over-rewarding GPT-4 outputs scored 50 production outputs with kappa 0.31 against a human expert" ([[Source Notes/notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost|Notes on: LLM-as-Judge Best Practices in 2026: Calibration, Bias, and Cost]])
+- measured by [[Entities/Metric/rate-of-directly-executable-code-generations|rate of directly executable code generations]] — "found GPT-4's rate of directly executable code generations dropped from 52% to 10% in just three months" ([[Source Notes/notes-on-self-calibrating-eval-the-end-of-manual-threshold-tuning|Notes on: Self-Calibrating Eval: The End of Manual Threshold Tuning]])
 - contrasts with [[Entities/Method/lats|LATS]] — "LATS (tree-search) scored 88.0% at a total cost of $134.50 per run, while calling GPT-4 directly with no agent scaffolding scored 89.6% at $1.93" ([[Source Notes/notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters|Notes on: Why AI Agent Benchmarks Ignore Cost (And Why It Matters)]])
 - contrasts with [[Entities/Method/lats|LATS]] — "LATS scored 88.0% at $134.50 per run while direct GPT-4 scored 89.6% at $1.93" ([[Evergreen Notes/optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone|Optimize agent cost and accuracy jointly, not accuracy alone]])
 - contrasts with [[Entities/Method/tot|ToT]] — "including 74% success with ToT versus 4% for GPT-4 with chain-of-thought prompting on Game of 24" ([[Source Notes/notes-on-tree-of-thoughts-deliberate-problem-solving-with-large-language-models|Notes on: Tree of Thoughts: Deliberate Problem Solving with Large Language Models]])

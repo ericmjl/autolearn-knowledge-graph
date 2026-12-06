@@ -26,3 +26,10 @@ Reliability decays super-linearly with task duration, so pass^k must be reported
 ## How it relates
 
 - Extends [[reliability-aware-evals-must-score-pass-k-and-end-state-outcomes|Reliability-aware evals must score pass^k and end-state outcomes]]: Note A builds on Note B’s pass^k/end-state critique by adding duration-bucket decay, domain/model variation, and gating on the very-long number.
+
+## Entities mentioned
+
+- [[Entities/Concept/pass-1|pass@1]] (Concept)
+- [[Entities/Metric/pass-k|pass@k]] (Metric)
+- [[Entities/Metric/reliability|Reliability]] (Metric)
+- [[Entities/Metric/vaf|VAF]] (Metric)

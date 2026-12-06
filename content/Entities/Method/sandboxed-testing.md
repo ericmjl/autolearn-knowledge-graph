@@ -5,11 +5,12 @@ title: "sandboxed testing"
 Sandboxed testing is a technique that redundant multi-agent systems need, alongside guardrails.
 
 **Type:** Method  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/group-diversity-not-identity-probes-is-the-drift-signal|Group diversity, not identity probes, is the drift signal]] — "redundant multi-agent systems need sandboxed testing and guardrails"
+- [[Evergreen Notes/redundant-multi-agent-systems-need-sandboxed-testing-and-guardrails|Redundant Multi-Agent Systems Need Sandboxed Testing and Guardrails]] — "demand sandboxed testing and guardrails"
 
 ## Relations
 

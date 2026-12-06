@@ -2,6 +2,8 @@
 title: "Provenance attestation"
 ---
 
+Provenance attestation is a cryptographic attestation at ingestion that hardens RAG against forged and invisible poison by blocking unsigned and forged documents before they enter the index, but it cannot catch an insider who edits an existing document in place.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

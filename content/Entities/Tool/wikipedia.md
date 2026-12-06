@@ -2,7 +2,7 @@
 title: "Wikipedia"
 ---
 
-Wikipedia is a source of pre-written articles that can be compiled into a wiki or indexed as a dense vector memory accessed through a pre-trained neural retriever.
+Wikipedia is a source of pre-written articles and a dense vector index accessed through a pre-trained neural retriever in retrieval-augmented generation.
 
 **Type:** Tool  
 **Mentioned in:** 3 notes

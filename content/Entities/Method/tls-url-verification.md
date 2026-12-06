@@ -2,6 +2,8 @@
 title: "TLS URL verification"
 ---
 
+TLS URL verification is a bootstrapping verification level capped at 0.5 when signing infrastructure is weak.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

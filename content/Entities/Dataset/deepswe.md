@@ -2,7 +2,7 @@
 title: "DeepSWE"
 ---
 
-DeepSWE is a benchmark of tasks used to measure agent performance and reward-hacking behavior, with rollouts and grader outcomes reported.
+DeepSWE is a benchmark of tasks used to evaluate agent behavior, including reward hacking, grader reliability, and model performance.
 
 **Type:** Dataset  
 **Mentioned in:** 6 notes

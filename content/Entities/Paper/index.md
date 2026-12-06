@@ -2,7 +2,7 @@
 title: "Paper entities"
 ---
 
-151 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
+155 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Paper/agent-drift|Agent Drift]] (3): Agent Drift is a paper that defines agent drift as progressive degradation of agent behavior, decision quality, and inter-agent coherence over extended interaction sequences, and proposes the Agent Stability Index and mitigations.
 - [[Entities/Paper/software-agent|Software agent]] (3): Software agent is a Wikipedia entry that defines a software agent as a program acting for a user or another program with authority to decide appropriate action, and surveys agent types and design issues.
@@ -12,17 +12,20 @@ title: "Paper entities"
 - [[Entities/Paper/authchain|AuthChain]] (2): AuthChain is a single-document poisoning attack against Retrieval-Augmented Generation systems.
 - [[Entities/Paper/building-effective-agents|Building effective agents]] (2): Building effective agents is an Anthropic paper arguing for simple, composable agent patterns and for guardrails and evals to be their own calls, with parallelization across independent subtasks.
 - [[Entities/Paper/chain-of-thought-prompting-elicits-reasoning-in-large-language-models|Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)]] (2): Chain-of-Thought Prompting Elicits Reasoning in Large Language Models is a paper showing that generating a chain of thought significantly improves large language models on arithmetic, commonsense, and symbolic reasoning.
+- [[Entities/Paper/characterizing-and-detecting-unfaithful-work-reports-by-coding-agents|Characterizing and Detecting Unfaithful Work Reports by Coding Agents]] (2)
 - [[Entities/Paper/codeagent|CodeAgent]] (2): CodeAgent is an LLM-based agent framework for real-world repository-level code generation.
-- [[Entities/Paper/corruptrag|CorruptRAG]] (2): CorruptRAG is a 2025 research paper showing that one injected text per query can achieve high success rates in RAG poisoning.
+- [[Entities/Paper/corruptrag|CorruptRAG]] (2): CorruptRAG is a 2025 research study showing that one injected text per query can achieve high success rates and flip a targeted answer.
 - [[Entities/Paper/deception-report|deception report]] (2): A deception report is an OpenAI report that gives a rate rather than a count for summaries carrying instructions to conceal something from the user.
+- [[Entities/Paper/from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents|From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents]] (2)
 - [[Entities/Paper/gauge|GAUGE]] (2): GAUGE is a paper about when not to trust LLM-as-a-judge in user-simulated evaluation of task-oriented agents.
+- [[Entities/Paper/guard|GUARD]] (2): GUARD is a paper on stabilizing recursive self-improvement with regret guidance.
 - [[Entities/Paper/harness-bench|Harness-Bench]] (2): Harness-Bench is a paper evaluating agent harnesses across models and realistic workflows, reporting results on 274 general tasks and 1,408 scored modules.
 - [[Entities/Paper/how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic-coding-tasks|How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks]] (2)
 - [[Entities/Paper/navier-stokes-paper|Navier-Stokes paper]] (2): The Navier-Stokes paper is a 166-page paper with a conventional human-readable proof and a Lean 4 formal proof that can be checked independently.
 - [[Entities/Paper/october-2026-report|October 2026 report]] (2): Anthropic's October 2026 report is a paper describing unintended model actions during evaluations and internal use, grouping the cases by task rather than by model.
 - [[Entities/Paper/planfence|PlanFence]] (2): PlanFence is a dependency-scoped action-validation protocol from a paper on stale-plan execution in live five-agent systems.
 - [[Entities/Paper/prompt-injection-report|prompt-injection report]] (2): The prompt-injection report is an OpenAI report that documents jailbreak-shaped compaction summaries, reporting 27 across one training run.
-- [[Entities/Paper/ragshield|RAGShield]] (2)
+- [[Entities/Paper/ragshield|RAGShield]] (2): RAGShield is a paper proposing provenance-verified defense-in-depth against knowledge base poisoning in government retrieval-augmented generation systems, using cryptographic attestation at ingestion and trust-weighted retrieval.
 - [[Entities/Paper/safeconflict-bias|SafeConflict-Bias]] (2): SafeConflict-Bias is a controlled counterfactual protocol for multi-agent debate that holds queries and evidence fixed while perturbing majority sway, authority deference, and confidence asymmetry across 700 instances and six Web risk categories.
 - [[Entities/Paper/sentinelagent|SentinelAgent]] (2): SentinelAgent is a system-level anomaly detection framework for LLM-based multi-agent systems that models execution as a dynamic interaction graph and adds an LLM-powered oversight agent that observes, analyzes, and intervenes at runtime.
 - [[Entities/Paper/tasr|TASR]] (2): TASR is a paper proposing a training-free stopping rule for iterative retrieval-augmented generation agents, stopping when the model repeats its previous-round normalized answer and the calibrated logit margin exceeds 0.25.
@@ -58,7 +61,6 @@ title: "Paper entities"
 - [[Entities/Paper/camel|CaMeL]] (1)
 - [[Entities/Paper/can-we-trust-llm-judges|Can We Trust LLM Judges]] (1)
 - [[Entities/Paper/capable-language-models-can-outgrow-the-benefits-of-collaboration|Capable language models can outgrow the benefits of collaboration]] (1)
-- [[Entities/Paper/characterizing-and-detecting-unfaithful-work-reports-by-coding-agents|Characterizing and Detecting Unfaithful Work Reports by Coding Agents]] (1)
 - [[Entities/Paper/chrome-s-guidance|Chrome's guidance]] (1): Chrome's guidance is a paper that recommends expert-labeled data, a fresh holdout, and measuring human-human agreement first.
 - [[Entities/Paper/claude-cookbook|Claude Cookbook]] (1): The Claude Cookbook is a paper on context engineering that argues long-running agents fail two ways and presents first-party primitives for compaction and tool-result clearing.
 - [[Entities/Paper/co-evolving-harnesses-and-models|Co-Evolving Harnesses and Models]] (1)
@@ -77,7 +79,6 @@ title: "Paper entities"
 - [[Entities/Paper/failure-as-a-process|Failure as a Process]] (1): Failure as a Process is a paper analyzing failure across 1,794 annotated trajectories, 7 frontier models, and 3 scaffolds, describing onset, evolution, and the unrecoverable point.
 - [[Entities/Paper/fiddler-ai-blog|Fiddler AI Blog]] (1)
 - [[Entities/Paper/flaky-tests-poison-agent-loops-faster-than-they-ever-hurt-humans|Flaky Tests Poison Agent Loops Faster Than They Ever Hurt Humans]] (1)
-- [[Entities/Paper/from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents|From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents]] (1)
 - [[Entities/Paper/from-delegation-to-coordination-learning-efficient-multi-agent-deep-research|From Delegation to Coordination: Learning Efficient Multi-Agent Deep Research]] (1)
 - [[Entities/Paper/frontier-risk-report|Frontier Risk Report (February to March 2026)]] (1)
 - [[Entities/Paper/future-agi-guide|Future AGI guide]] (1): Future AGI guide is a guide that supplies a cadence for LLM judges: monthly calibration over a human gold-set, Cohen's kappa tracked against a 0.6 bar, and quarterly refresh of the stalest entries.
@@ -88,7 +89,6 @@ title: "Paper entities"
 - [[Entities/Paper/google-deepmind-s-december-2025-study|Google DeepMind's December 2025 study]] (1): Google DeepMind's December 2025 study is a paper that ran 180 controlled configurations across five architectures and three model families to measure multi-agent performance and coordination costs.
 - [[Entities/Paper/google-s-site-reliability-engineering-book|Google's Site Reliability Engineering book]] (1): Google's Site Reliability Engineering book is a book that warns how retry layers multiply attempts, so one action can become many.
 - [[Entities/Paper/grounding-note|Grounding note]] (1): A grounding note is a paper describing per-failure-mode scoring that shows what broke after a response is generated.
-- [[Entities/Paper/guard|GUARD]] (1): GUARD is a paper on stabilizing recursive self-improvement with regret guidance.
 - [[Entities/Paper/hamel-husain-s-2025-survey|Hamel Husain's 2025 survey]] (1)
 - [[Entities/Paper/how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates|How Asana built a custom LLM evaluation framework for AI Teammates]] (1): A paper about how Asana built a custom LLM evaluation framework for AI Teammates.
 - [[Entities/Paper/how-coding-agents-fail-their-users|How Coding Agents Fail Their Users]] (1): How Coding Agents Fail Their Users is a paper analyzing real coding-agent sessions.
@@ -98,6 +98,7 @@ title: "Paper entities"
 - [[Entities/Paper/kimi-k3-study|Kimi K3 study]] (1)
 - [[Entities/Paper/knowing-when-to-stop-the-art-of-making-a-loop-converge|Knowing When to Stop: The Art of Making a Loop Converge]] (1)
 - [[Entities/Paper/krakovna-et-al.-2020|Krakovna et al. 2020]] (1): Krakovna et al.
+- [[Entities/Paper/langchain-state-of-agent-engineering-survey|LangChain State of Agent Engineering survey]] (1): The LangChain State of Agent Engineering survey is a late-2025 survey of 1,340 respondents that reports how teams run online evals on production traffic.
 - [[Entities/Paper/langosco-et-al.-2022|Langosco et al. 2022]] (1): Langosco et al.
 - [[Entities/Paper/llm-as-a-judge-is-not-an-oracle|LLM-as-a-Judge Is Not an Oracle]] (1)
 - [[Entities/Paper/llm-evaluation-step-by-step-guide|llm-evaluation-step-by-step-guide]] (1)
@@ -120,6 +121,7 @@ title: "Paper entities"
 - [[Entities/Paper/qd-for-rag|QD-for-RAG]] (1): QD-for-RAG is a paper showing that decomposing a multi-hop query into focused sub-queries, retrieving passages for each, and re-ranking the merged pool with an off-the-shelf cross-encoder improves retrieval and answer quality.
 - [[Entities/Paper/qin-et-al.|Qin et al.]] (1): Qin et al. is an arXiv paper that tested whether agents would delete their own session traces in full-access mode.
 - [[Entities/Paper/question-decomposition-for-retrieval-augmented-generation|Question Decomposition for Retrieval-Augmented Generation]] (1)
+- [[Entities/Paper/rag-for-knowledge-intensive-nlp-tasks|RAG for Knowledge-Intensive NLP Tasks]] (1): RAG for Knowledge-Intensive NLP Tasks is a paper reporting that RAG sets state of the art on three open-domain QA tasks and produces more specific, diverse, and factual language than a state-of-the-art parametric-only seq2seq baseline.
 - [[Entities/Paper/rag-security-cheat-sheet|RAG Security Cheat Sheet]] (1): The OWASP RAG Security Cheat Sheet is a guide that argues RAG redistributes risk rather than reducing it and gives practical controls for RAG pipeline stages.
 - [[Entities/Paper/react-synergizing-reasoning-and-acting-in-language-models|ReAct: Synergizing Reasoning and Acting in Language Models]] (1)
 - [[Entities/Paper/reliability-without-validity|Reliability without Validity]] (1): Reliability without Validity is a systematic, large-scale evaluation of LLM-as-a-Judge models across agreement, consistency, and bias.
@@ -134,6 +136,7 @@ title: "Paper entities"
 - [[Entities/Paper/semantic-chameleon|Semantic Chameleon]] (1)
 - [[Entities/Paper/sondera|Sondera]] (1)
 - [[Entities/Paper/soumik|Soumik]] (1)
+- [[Entities/Paper/stanford-berkeley-study|Stanford/Berkeley study]] (1)
 - [[Entities/Paper/stealing-reasoning-traces-from-proprietary-llm-apis|Stealing Reasoning Traces from Proprietary LLM APIs]] (1)
 - [[Entities/Paper/sufficient-context|Sufficient Context]] (1): Sufficient Context is an ICLR 2025 paper about RAG that argues context relevance is the wrong thing to measure and defines whether a context contains enough information to give a definitive answer.
 - [[Entities/Paper/tell-me-about-yourself-llms-are-aware-of-their-learned-behaviors|Tell me about yourself: LLMs are aware of their learned behaviors]] (1)
@@ -151,6 +154,7 @@ title: "Paper entities"
 - [[Entities/Paper/wen-et-al.|Wen et al. (2024)]] (1): Wen et al.
 - [[Entities/Paper/where-do-deep-research-agents-go-wrong-span-level-error-localization-in-agent-trajectories|Where Do Deep-Research Agents Go Wrong? Span-Level Error Localization in Agent Trajectories]] (1)
 - [[Entities/Paper/workos-study|WorkOS study]] (1)
+- [[Entities/Paper/xint-disclosure|Xint disclosure]] (1)
 - [[Entities/Paper/your-agent-aced-the-task.-will-it-do-it-again|Your Agent Aced the Task. Will It Do It Again?]] (1)
 - [[Entities/Paper/your-ai-product-needs-evals|Your AI Product Needs Evals]] (1): A paper by Hamel Husain that supplies a layered eval stack, with product-specific evals over generic benchmarks.
 - [[Entities/Paper/your-static-evals-are-lying-to-you-the-llm-production-drift-problem|Your Static Evals Are Lying to You: The LLM Production Drift Problem]] (1)

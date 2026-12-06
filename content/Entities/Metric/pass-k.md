@@ -3,7 +3,7 @@ title: "pass@k"
 ---
 
 **Type:** Metric  
-**Mentioned in:** 17 notes
+**Mentioned in:** 19 notes
 
 ## Notes that mention it
 
@@ -24,6 +24,8 @@ title: "pass@k"
 - [[Evergreen Notes/public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits|Public eval headlines hide reliability, grader noise, and single-shot limits]] — "17% pass^k over five trials"
 - [[Evergreen Notes/release-gates-consume-statistical-consistency-and-calibrated-judgment-not-one-green-run|Release gates consume statistical consistency and calibrated judgment, not one green run]] — "pass^k is estimated as C(c,k)/C(n,k)"
 - [[Evergreen Notes/release-gates-need-pass-k-and-cost-per-successful-task-not-one-run-success|Release gates need Pass^k and cost per successful task, not one-run success]] — "A release gate should read Pass^k as a statistical estimate, not as a fixed number"
+- [[Evergreen Notes/reliability-decays-super-linearly-with-duration-so-pass-k-must-be-reported-per-bucket|Reliability decays super-linearly with duration, so pass^k must be reported per bucket]] — "pass^k must be reported as a decay profile per duration bucket"
+- [[Evergreen Notes/reliability-aware-evals-must-score-pass-k-and-end-state-outcomes|Reliability-aware evals must score pass^k and end-state outcomes]] — "pass^k measures whether the agent can complete the same task k times"
 
 ## Relations
 
@@ -34,6 +36,7 @@ title: "pass@k"
 - proposed by [[Entities/Organization/sierra|Sierra]] — "Sierra introduces a new metric, pass^k" ([[Source Notes/notes-on-bench-benchmarking-ai-agents-for-the-real-world|Notes on: 𝜏-Bench: Benchmarking AI agents for the real-world]])
 - contrasts with [[Entities/Metric/average-pass-rate|average pass rate]] — "The average-pass-rate lens hides all of this: two agents at 70% average can differ from always-70% to 17% pass^k over five trials" ([[Evergreen Notes/public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits|Public eval headlines hide reliability, grader noise, and single-shot limits]])
 - measures [[Entities/Metric/reliability|Reliability]] — "Reliability is measured with pass^k, economics with cost_per_success" ([[Source Notes/notes-on-llm-agent-evals-graders-metrics-and-release-gates|Notes on: LLM Agent Evals: Graders, Metrics, and Release Gates]])
+- measures [[Entities/Metric/reliability|Reliability]] — "Reliability must be measured along the duration axis, with pass^k reported per bucket and per domain" ([[Evergreen Notes/reliability-decays-super-linearly-with-duration-so-pass-k-must-be-reported-per-bucket|Reliability decays super-linearly with duration, so pass^k must be reported per bucket]])
 - measures [[Entities/Dataset/tau-bench|tau-bench]] — "tau-bench pass^k measures how often an agent succeeds every time." ([[Source Notes/notes-on-a-green-exit-code-is-not-evidence-that-the-work-happened|Notes on: A green exit code is not evidence that the work happened]])
 - measures [[Entities/Dataset/τ-bench|τ-bench]] — "τ-bench pass^k shows even strong models score below 25% on pass^8 in retail and airline domains" ([[Source Notes/notes-on-performance-drift-in-agent-systems|Notes on: Performance Drift in Agent Systems]])
 

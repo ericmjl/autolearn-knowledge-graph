@@ -5,11 +5,12 @@ title: "behavioral fingerprinting"
 Behavioral fingerprinting is a technique used to identify distillation patterns in API traffic, including chain-of-thought elicitation and coordinated activity across large numbers of accounts.
 
 **Type:** Method  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-detecting-and-preventing-distillation-attacks|Notes on: Detecting and preventing distillation attacks]] — "Anthropic builds classifiers and behavioral fingerprinting systems to identify distillation patterns in API traffic"
+- [[Evergreen Notes/reference-datasets-on-a-cadence-turn-static-evals-into-a-production-watch|Reference datasets on a cadence turn static evals into a production watch]] — "Behavioral fingerprinting captures the output length distribution, sentiment score distribution, confidence scores, entity extraction output, and semantic similarity to baseline outputs for each anchor"
 
 ## Relations
 

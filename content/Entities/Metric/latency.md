@@ -2,7 +2,7 @@
 title: "latency"
 ---
 
-Latency is a metric reported in observable SLOs and per-call-type evaluation reports, and a cost added by proxy routing.
+Latency is a measure of delay used in SLOs, benchmarks, and per-call cost, latency, and correctness reporting, and it can compound across tool chains.
 
 **Type:** Metric  
 **Mentioned in:** 4 notes

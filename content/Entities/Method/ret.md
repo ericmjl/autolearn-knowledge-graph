@@ -2,7 +2,7 @@
 title: "RET"
 ---
 
-RET is a monitor method that trains a low-dimensional macrostate readout on synthetic off-policy text to detect, localize, explain, steer away from, and guide RL suppression of reward hacking in an updated model's generations.
+RET is a method that trains a frozen low-dimensional macrostate monitor on synthetic off-policy text from an earlier checkpoint, then uses it to detect, localize, steer away from, and guide RL against reward hacking in an updated model.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

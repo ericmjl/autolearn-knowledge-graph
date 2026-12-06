@@ -2,6 +2,8 @@
 title: "opaque state"
 ---
 
+Opaque state is the state that compaction emits after reading decrypted reasoning, so controls on the reasoning surface can miss the transformation.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

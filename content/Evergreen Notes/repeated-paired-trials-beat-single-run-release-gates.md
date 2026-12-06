@@ -34,3 +34,11 @@ The operational sequence is concrete: run the release against itself first with 
 ## Referenced by
 
 - Extended by [[fresh-state-bound-receipts-gate-release-not-green-tests|Fresh state-bound receipts gate release, not green tests]]: A builds on B’s paired-trial design and adds the fresh state-bound receipt/evidence-binding layer.
+
+## Entities mentioned
+
+- [[Entities/Concept/immutable-manifest|immutable manifest]] (Concept)
+- [[Entities/Concept/inconclusive|inconclusive]] (Concept)
+- [[Entities/Concept/statistical-trial|statistical trial]] (Concept)
+- [[Entities/Method/repeated-sampling|repeated sampling]] (Method)
+- [[Entities/Metric/inconclusive-rate|inconclusive rate]] (Metric)

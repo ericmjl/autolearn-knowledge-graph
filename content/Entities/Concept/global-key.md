@@ -2,7 +2,7 @@
 title: "global key"
 ---
 
-A global key is a single key used for encryption and authentication across model families, making reasoning blocks portable and creating a single point of failure.
+A global key is a single key shared across model families, users and sessions, used to encrypt and authenticate reasoning blocks.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

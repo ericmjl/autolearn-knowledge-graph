@@ -2,6 +2,8 @@
 title: "cross-source verification"
 ---
 
+Cross-source verification is a bootstrapping level in provenance attestation, capped at 0.8, used where signing infrastructure is weak.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

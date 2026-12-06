@@ -2,7 +2,7 @@
 title: "parametric-only seq2seq baseline"
 ---
 
-A state-of-the-art parametric-only seq2seq baseline is the language-generation comparison that RAG models outperform in specificity, diversity and factuality.
+A state-of-the-art parametric-only seq2seq baseline is the language-generation baseline that RAG models are compared against.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

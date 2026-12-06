@@ -25,3 +25,15 @@ The essay argues that hardcoded eval thresholds decay within months because the 
 - **Auto-tuning without human approval is dangerous.** Auto-adjusting thresholds without human approval can mask genuine quality degradation by silently loosening standards; the system diagnoses and recommends, the human decides.
 - **Eval advisor adds attribution, trend, and recommendation.** On a cost failure it can attribute (token usage 3.2x the historical median, driven by a retry loop in the tool-calling chain), give trend context (14th cost failure in the hour, up from a baseline of 2, starting at 2:14 PM when the model endpoint switched from gpt-4-0125 to gpt-4-0314), and recommend (adjust the threshold from $0.50 to $0.68 or investigate the retry loop).
 - **Eval as a co-pilot, not a gate.** The essay contrasts eval as a binary check engine light with eval as a mechanic who explains what is wrong; an eval system that cannot explain its own judgments is just a more sophisticated alert, and tracking scoring distributions is the first step.
+
+## Entities mentioned
+
+- [[Entities/Concept/hardcoded-eval-thresholds|hardcoded eval thresholds]] (Concept)
+- [[Entities/Concept/quality-drift|quality drift]] (Concept)
+- [[Entities/Concept/self-calibrating-eval|self-calibrating eval]] (Concept)
+- [[Entities/Concept/threshold-drift|threshold drift]] (Concept)
+- [[Entities/Method/eval-advisor|eval advisor]] (Method)
+- [[Entities/Tool/gpt-4|GPT-4]] (Tool)
+- [[Entities/Metric/rate-of-directly-executable-code-generations|rate of directly executable code generations]] (Metric)
+- [[Entities/Paper/langchain-state-of-agent-engineering-survey|LangChain State of Agent Engineering survey]] (Paper)
+- [[Entities/Paper/stanford-berkeley-study|Stanford/Berkeley study]] (Paper)

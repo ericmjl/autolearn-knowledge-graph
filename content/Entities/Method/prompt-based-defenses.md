@@ -2,7 +2,7 @@
 title: "Prompt-based defenses"
 ---
 
-Prompt-based defenses are techniques that tell a model not to obey instructions; they are unreliable because non-determinism and infinitely many phrasings of malicious instructions mean they cannot guarantee protection.
+Prompt-based defenses are instructions telling a model not to obey malicious instructions; they are unreliable because systems are non-deterministic and malicious instructions can be phrased infinitely many ways.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

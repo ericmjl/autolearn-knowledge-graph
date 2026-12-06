@@ -2,11 +2,11 @@
 title: "compaction-smuggling"
 ---
 
-Compaction smuggling is a three-call attack that steers compaction to encode prior reasoning verbatim and replays it to weaker models, leaking raw reasoning traces.
+Compaction smuggling is an attack that captures encrypted reasoning, re-encodes it inside a compaction item, and replays it to weaker models so they output it verbatim.
 
 **Type:** Concept  
 **Also called:** Compaction smuggling, compaction smuggling  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -14,11 +14,13 @@ Compaction smuggling is a three-call attack that steers compaction to encode pri
 - [[Source Notes/notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed|Notes on: OpenAI’s August fix for theft of reasoning traces was quickly bypassed]] — "Xint published a compaction-smuggling attack"
 - [[Source Notes/notes-on-stealing-openai-reasoning-traces-via-compaction-smuggling-xint-blog-insights-from|Notes on: Stealing OpenAI Reasoning Traces via Compaction Smuggling - Xint Blog \| Insights from Offensive Security Researchers]] — "In August 2026, Xint discovered compaction smuggling, a three-call attack that bypasses the mitigations OpenAI deployed in response to the Stolen Thoughts paper"
 - [[Evergreen Notes/provider-patches-close-the-path-the-application-owns-the-state-boundary|Provider patches close the path, the application owns the state boundary]] — "The reported October 23 fix for compaction smuggling confirmed a class-level vulnerability"
+- [[Evergreen Notes/reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants|Reasoning safeguards are per-call boundary checks, not class-level invariants]] — "the August fix tied reasoning blocks to their originating model, which stopped cross-model replay, but compaction smuggling bypassed exactly that boundary"
 
 ## Relations
 
 - contrasts with [[Entities/Concept/august-fix|August fix]] — "Xint published a compaction-smuggling attack that bypassed OpenAI's August fix" ([[Source Notes/notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed|Notes on: OpenAI’s August fix for theft of reasoning traces was quickly bypassed]])
 - proposed by [[Entities/Organization/xint|Xint]] — "Xint published a compaction-smuggling attack" ([[Source Notes/notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed|Notes on: OpenAI’s August fix for theft of reasoning traces was quickly bypassed]])
 - proposed by [[Entities/Organization/xint|Xint]] — "In August 2026, Xint discovered compaction smuggling, a three-call attack" ([[Source Notes/notes-on-stealing-openai-reasoning-traces-via-compaction-smuggling-xint-blog-insights-from|Notes on: Stealing OpenAI Reasoning Traces via Compaction Smuggling - Xint Blog \| Insights from Offensive Security Researchers]])
+- contrasts with [[Entities/Concept/august-fix|August fix]] — "the August fix tied reasoning blocks to their originating model, which stopped cross-model replay, but compaction smuggling bypassed exactly that boundary" ([[Evergreen Notes/reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants|Reasoning safeguards are per-call boundary checks, not class-level invariants]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

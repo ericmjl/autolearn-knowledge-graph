@@ -30,3 +30,16 @@ The practical rule: keep the harness editable, but treat the evolution loop as a
 ## How it relates
 
 - Extends [[harness-evolution-makes-the-harness-itself-the-optimization-target|Harness evolution makes the harness itself the optimization target]]: Note A builds on Note B's harness-evolution framing and adds a new selection/regularization mechanism and discipline for the evaluation signal.
+
+## Entities mentioned
+
+- [[Entities/Concept/harness-evolution|harness evolution]] (Concept)
+- [[Entities/Concept/policy-tokens|policy tokens]] (Concept)
+- [[Entities/Concept/steps-per-trial|steps per trial]] (Concept)
+- [[Entities/Method/meta-harness|Meta-Harness]] (Method)
+- [[Entities/Method/rrsi|RRSI]] (Method)
+- [[Entities/Tool/gemini-3.8-flash|Gemini 3.8 Flash]] (Tool)
+- [[Entities/Tool/gemini-3.1-flash-lite|gemini-3.1-flash-lite]] (Tool)
+- [[Entities/Dataset/engdesign|EngDesign]] (Dataset)
+- [[Entities/Dataset/harvey-lab|Harvey LAB]] (Dataset)
+- [[Entities/Dataset/terminal-bench-2.0|Terminal-Bench 2.0]] (Dataset)

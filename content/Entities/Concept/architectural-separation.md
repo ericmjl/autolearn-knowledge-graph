@@ -2,6 +2,8 @@
 title: "Architectural separation"
 ---
 
+Architectural separation is a durable protection pattern that keeps private data, untrusted content, and external communication apart.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

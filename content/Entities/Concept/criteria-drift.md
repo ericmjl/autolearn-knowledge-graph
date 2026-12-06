@@ -2,7 +2,7 @@
 title: "Criteria drift"
 ---
 
-Criteria drift is a failure mode where the judge's rubric is shaped by development-time model behavior, so later updates make it apply confidently to a different distribution, turning the pipeline into a target rather than a measurement.
+Criteria drift is a failure mode where an evaluation rubric is shaped by model behavior seen during development, so later updates make it apply confidently to a different distribution.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

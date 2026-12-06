@@ -37,3 +37,15 @@ Run reliability suites with many identical episodes per task, score final databa
 
 - Extended by [[first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals|First-mistake localization is the missing signal in reliability-aware evals]]: A builds on B by adding first-mistake localization and verifier-based gating beyond pass^k/end-state scoring.
 - Extended by [[reliability-decays-super-linearly-with-duration-so-pass-k-must-be-reported-per-bucket|Reliability decays super-linearly with duration, so pass^k must be reported per bucket]]: Note A builds on Note B’s pass^k/end-state critique by adding duration-bucket decay, domain/model variation, and gating on the very-long number.
+
+## Entities mentioned
+
+- [[Entities/Concept/average-first-attempt-success|average first-attempt success]] (Concept)
+- [[Entities/Concept/end-state-outcomes|end-state outcomes]] (Concept)
+- [[Entities/Concept/reliability-aware-evals|reliability-aware evals]] (Concept)
+- [[Entities/Tool/gpt-4o|GPT-4o]] (Tool)
+- [[Entities/Dataset/𝜏-bench|𝜏-bench]] (Dataset)
+- [[Entities/Dataset/𝜏-retail|𝜏-retail]] (Dataset)
+- [[Entities/Metric/pass-k|pass@k]] (Metric)
+- [[Entities/Metric/pass-8|pass^8]] (Metric)
+- [[Entities/Organization/sierra|Sierra]] (Organization)

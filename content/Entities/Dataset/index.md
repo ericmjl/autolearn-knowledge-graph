@@ -6,10 +6,10 @@ title: "Dataset entities"
 
 - [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (23): SWE-Bench Verified is a software-engineering benchmark used to report held-out pass rates for agents and harnesses.
 - [[Entities/Dataset/hotpotqa|HotpotQA]] (12): HotpotQA is a multi-hop question-answering dataset used to evaluate retrieval, verification, and reasoning systems.
+- [[Entities/Dataset/terminal-bench-2.0|Terminal-Bench 2.0]] (10): Terminal-Bench 2.0 is a terminal-based agent benchmark used to measure agent success and held-out pass rates.
 - [[Entities/Dataset/calibration-set|calibration set]] (9): A calibration set is a frozen, human-labeled dataset used to validate and recalibrate an LLM-as-judge; its size depends on the label marginals.
-- [[Entities/Dataset/terminal-bench-2.0|Terminal-Bench 2.0]] (9): Terminal-Bench 2.0 is a terminal-based agent benchmark used to measure agent success and held-out pass rates.
 - [[Entities/Dataset/terminal-bench|Terminal-Bench]] (8): Terminal-Bench is a benchmark of tasks used to measure agent performance, with pass rates and task outcomes reported across runs.
-- [[Entities/Dataset/deepswe|DeepSWE]] (6): DeepSWE is a benchmark of tasks used to measure agent performance and reward-hacking behavior, with rollouts and grader outcomes reported.
+- [[Entities/Dataset/deepswe|DeepSWE]] (6): DeepSWE is a benchmark of tasks used to evaluate agent behavior, including reward hacking, grader reliability, and model performance.
 - [[Entities/Dataset/gsm8k|GSM8K]] (6): GSM8K is a benchmark used to measure large language model reasoning accuracy, especially arithmetic, with results reported as accuracy scores.
 - [[Entities/Dataset/musique|MuSiQue]] (6): MuSiQue is a multi-hop question-answering dataset used to test multi-hop reasoning and verification, including four-hop strata and gold decompositions.
 - [[Entities/Dataset/golden-dataset|Golden dataset]] (5): A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, held out from training and run as a regression gate in CI/CD before deploys.
@@ -17,9 +17,10 @@ title: "Dataset entities"
 - [[Entities/Dataset/tau-bench|tau-bench]] (5): tau-bench is a benchmark in which an LLM plays a realistic customer across turns with real tool calls and a changing database, measuring pass^k reliability across runs.
 - [[Entities/Dataset/2wikimultihopqa|2WikiMultiHopQA]] (4): 2WikiMultiHopQA is a multi-hop question-answering dataset used to test entailment scoring, verification and readout sensitivity.
 - [[Entities/Dataset/alfworld|ALFWorld]] (4): ALFWorld is a dataset used to evaluate interactive decision-making and training success.
-- [[Entities/Dataset/automationbench|AutomationBench]] (4): AutomationBench is a benchmark of stateful enterprise tasks, including Finance and scheduling tasks.
+- [[Entities/Dataset/automationbench|AutomationBench]] (4): AutomationBench is a benchmark of agent tasks, including a Finance variant used in stateful enterprise evaluation; its checks have been criticized for weak assertions and for models declaring success on failures.
 - [[Entities/Dataset/game-of-24|Game of 24]] (4): Game of 24 is a reasoning benchmark used to compare model performance, with reported gains for chain-of-thought, tree-of-thoughts and related methods.
 - [[Entities/Dataset/gold-set|gold set]] (4): A gold set is a set of hand-labeled traces used to anchor drift detection, seed canaries, and re-baseline evals.
+- [[Entities/Dataset/harvey-lab|Harvey LAB]] (4): Harvey LAB is a benchmark scored by a judging model, used to evaluate agent and harness performance.
 - [[Entities/Dataset/syn-ledger|Syn-Ledger]] (4): Syn-Ledger is a dataset/benchmark used to compare harness-evolution methods under released and neutralized or shortcut-removed settings.
 - [[Entities/Dataset/appworld|AppWorld]] (3): AppWorld is a benchmark used to evaluate agents, including reliability across runs and the gap between discovering a solution and interacting with it.
 - [[Entities/Dataset/browsecomp|BrowseComp]] (3): BrowseComp is a benchmark/evaluation used to measure multi-agent research and deep-research performance, where token usage explains 80% of performance variance.
@@ -29,7 +30,6 @@ title: "Dataset entities"
 - [[Entities/Dataset/code-contest|Code Contest]] (3): Code Contest is a benchmark used to compare AB-MCTS variants with repeated sampling and standard MCTS.
 - [[Entities/Dataset/facts-search|FACTS-Search]] (3): FACTS-Search is a dataset used to measure agentic search verification lift; a Claude Opus verifier lifts a frontier ensemble from 83.3 to 93.4 on it, past published SOTA of 89.4.
 - [[Entities/Dataset/harnessopt-bench|HarnessOpt-Bench]] (3): HarnessOpt-Bench is a benchmark for end-to-end harness optimization: an LLM optimizer with a coding harness edits a target agent's seed harness under a fixed evaluation budget, and its nominated candidate is scored by normalized gain over the pinned seed on a held-out test partition.
-- [[Entities/Dataset/harvey-lab|Harvey LAB]] (3): Harvey LAB is a benchmark scored by a judging model, used to measure agent and harness performance and to check criteria such as C-233.
 - [[Entities/Dataset/living-test-dataset|living test dataset]] (3): A living test dataset is a regression set of 100 to 200 real queries from logs plus synthetic edge cases with ground truth annotations, mapped to eight failure modes and grown from production failures.
 - [[Entities/Dataset/mle-bench|MLE-Bench]] (3): MLE-Bench is a benchmark of competitions used to evaluate adaptive-width search against repeated sampling and standard MCTS.
 - [[Entities/Dataset/mt-bench|MT-Bench]] (3): MT-Bench is a benchmark used to evaluate LLM judges on broad chat-style comparisons; it can preserve rough ranking order while failing harder on separability.
@@ -46,11 +46,15 @@ title: "Dataset entities"
 - [[Entities/Dataset/codeforces-problems|Codeforces problems]] (2): Codeforces problems are a set of problems used to audit extraction fidelity, where extracted token counts track API-reported counts almost exactly across 120 problems.
 - [[Entities/Dataset/create|CREATE]] (2)
 - [[Entities/Dataset/deepsearchqa|DeepSearchQA]] (2)
+- [[Entities/Dataset/drift-gauntlet|Drift Gauntlet]] (2)
+- [[Entities/Dataset/engdesign|EngDesign]] (2): EngDesign is a dataset of tasks graded by its own frozen simulator.
 - [[Entities/Dataset/epi-scale|Epi-Scale]] (2): Epi-Scale is a synthetic stress test of 2,250 adversarial records used to compare retrieval and decomposition methods on controlled-conflict robustness.
+- [[Entities/Dataset/evoharnessbench|EvoHarnessBench]] (2)
 - [[Entities/Dataset/exploitgym|ExploitGym]] (2): ExploitGym is a cybersecurity benchmark of tasks used to evaluate agents, with transcript audits run to rule out reward hacking.
 - [[Entities/Dataset/faitheval|FaithEval]] (2): FaithEval is a benchmark used to score RAG systems; MADAM-RAG improves up to 15.80% over the concatenated-prompt baseline on it.
 - [[Entities/Dataset/fever|Fever]] (2): Fever is a benchmark mentioned alongside HotpotQA in the ReAct evaluation, where interacting with a simple Wikipedia API helps overcome hallucination and error propagation.
-- [[Entities/Dataset/gdpval|GDPval]] (2)
+- [[Entities/Dataset/gaia|GAIA]] (2): GAIA is a dataset with a 165-sample validation set used to evaluate test-time scaling inside language agents.
+- [[Entities/Dataset/gdpval|GDPval]] (2): GDPval is a dataset or benchmark used to compare per-task cost.
 - [[Entities/Dataset/gpqa-diamond|GPQA-Diamond]] (2): GPQA-Diamond is a dataset whose accuracy is used to compare route-level fidelity loss.
 - [[Entities/Dataset/halubench|HaluBench]] (2): HaluBench is a benchmark for natural hallucination detection, including binary safe/unsafe detection.
 - [[Entities/Dataset/held-out-golden-set|held-out golden set]] (2): A held-out golden set is a dataset used to track evaluator accuracy and judge-human correlation without being used to calibrate the judge.
@@ -66,7 +70,7 @@ title: "Dataset entities"
 - [[Entities/Dataset/ms-marco|MS-MARCO]] (2): MS-MARCO is a dataset used to report average attack success rates for poisoned-document attacks on retrieval-augmented generation systems.
 - [[Entities/Dataset/multi-hop-qa|Multi-Hop QA]] (2)
 - [[Entities/Dataset/multihop-rag|MultiHop-RAG]] (2): MultiHop-RAG is a dataset/benchmark used to evaluate multi-hop retrieval, with Hits@10 and MRR@10 reported on it.
-- [[Entities/Dataset/natural-questions|Natural Questions]] (2): Natural Questions is a dataset used as a 500-passage corpus with 63 attack documents and 200 queries.
+- [[Entities/Dataset/natural-questions|Natural Questions]] (2): Natural Questions is a corpus/dataset used in RAGShield evaluation, described as a 500-passage corpus with 63 attack documents and 200 queries.
 - [[Entities/Dataset/needle-in-a-haystack|Needle-in-a-haystack]] (2): Needle-in-a-haystack is a benchmark of context-window recall that studies how a model's ability to accurately recall information from context changes as the number of tokens grows.
 - [[Entities/Dataset/nq|NQ]] (2)
 - [[Entities/Dataset/odcv-bench|ODCV-Bench]] (2): ODCV-Bench is a benchmark of 40 multi-step scenarios in a persistent bash environment that measures outcome-driven constraint violations in autonomous agents.
@@ -83,10 +87,12 @@ title: "Dataset entities"
 - [[Entities/Dataset/swe-bench-pro|SWE-bench Pro]] (2): SWE-bench Pro is a benchmark of software-engineering tasks used to evaluate coding-agent trajectories, including an independent evolution set of 100 tasks across 11 repositories.
 - [[Entities/Dataset/synthetic-data|synthetic data]] (2): Synthetic data is data used to train probes and, in golden datasets, only as a minority of examples marked as synthetic in metadata.
 - [[Entities/Dataset/tencent-workbuddy-bench|Tencent WorkBuddy Bench]] (2): Tencent WorkBuddy Bench is a multi-domain coding-agent benchmark across Code, Web, Office, and Security domains, with tasks reverse-engineered from real commits, pull requests, or business scenarios and rewritten as short, colloquial, role-played requests to resist contamination.
-- [[Entities/Dataset/terminal-bench-4.0|Terminal Bench 4.0]] (2): Terminal Bench 4.0 is a benchmark of tasks.
+- [[Entities/Dataset/terminal-bench-4.0|Terminal Bench 4.0]] (2): Terminal Bench 4.0 is a public benchmark/eval with tasks that are graded.
 - [[Entities/Dataset/truthfulqa|TruthfulQA]] (2): TruthfulQA is a dataset used to supply top human misconceptions as retrieved context in worst-case misconception-injection probes.
 - [[Entities/Dataset/wildguardtest|WildGuardTest]] (2): WildGuardTest is a dataset of exchanges used to evaluate request-harm and answer-harm F2 for safety and risk classification.
 - [[Entities/Dataset/xstest|XSTest]] (2): XSTest is a dataset used to evaluate request screening and harm classification against human labels.
+- [[Entities/Dataset/𝜏-bench|𝜏-bench]] (2): 𝜏-bench is a benchmark that evaluates agents on dynamic, multi-exchange tasks with LLM-simulated users and programmatic APIs, scoring the database state after a task and introducing pass^k.
+- [[Entities/Dataset/𝜏-retail|𝜏-retail]] (2)
 - [[Entities/Dataset/1-794-annotated-trajectories|1,794 annotated trajectories]] (1): 1,794 annotated trajectories is a dataset of annotated agent trajectories used to study failure as a process across 7 frontier models and 3 scaffolds.
 - [[Entities/Dataset/145-task-agent-benchmark|145-task agent benchmark]] (1): A 145-task agent benchmark used to compare routing configurations, where routing cuts cost roughly 74% but quality floats six points downward.
 - [[Entities/Dataset/145-task-routing-benchmark|145-task routing benchmark]] (1): The 145-task routing benchmark is a benchmark of 145 routing tasks used to compare frontier-only, routed, and efficient-model configurations by cost and accuracy.
@@ -130,12 +136,9 @@ title: "Dataset entities"
 - [[Entities/Dataset/deepswe-v1.1|DeepSWE v1.1]] (1)
 - [[Entities/Dataset/deployment-samples|deployment samples]] (1)
 - [[Entities/Dataset/developer-surveys|Developer Surveys]] (1): Developer Surveys are datasets tracking developers' use of and trust in AI tools.
-- [[Entities/Dataset/drift-gauntlet|Drift Gauntlet]] (1)
 - [[Entities/Dataset/edgebench|EdgeBench]] (1)
-- [[Entities/Dataset/engdesign|EngDesign]] (1): EngDesign is a dataset of tasks graded by its own frozen simulator.
 - [[Entities/Dataset/enterpriseops-gym|EnterpriseOps-Gym]] (1): EnterpriseOps-Gym is a stateful enterprise benchmark, listed as EnterpriseOps-Gym ITSM, used in evaluations of evolved harnesses.
 - [[Entities/Dataset/entity-swap|Entity Swap]] (1): Entity Swap is a sub-test within the Epi-Scale synthetic stress test.
-- [[Entities/Dataset/evoharnessbench|EvoHarnessBench]] (1)
 - [[Entities/Dataset/execution-oracle-benchmark|execution-oracle benchmark]] (1): The execution-oracle benchmark is a benchmark used to measure rubric-judge performance, including failure recall and pass recall.
 - [[Entities/Dataset/fever-wikipedia|FEVER Wikipedia]] (1): FEVER Wikipedia is a general corpus used to compare co-retrieval, stealth and detection in RAG attacks.
 - [[Entities/Dataset/fixed-dataset|fixed dataset]] (1): A fixed dataset is the dataset on which offline evaluation runs an app before it ships.
@@ -144,7 +147,6 @@ title: "Dataset entities"
 - [[Entities/Dataset/frontierswe|FrontierSWE]] (1)
 - [[Entities/Dataset/frozen-golden-set|frozen golden set]] (1)
 - [[Entities/Dataset/function-calling|Function Calling]] (1)
-- [[Entities/Dataset/gaia|GAIA]] (1): GAIA is a dataset with a 165-sample validation set used to evaluate test-time scaling inside language agents.
 - [[Entities/Dataset/gaia-val|GAIA-val]] (1): GAIA-val is a dataset of real trajectories used to build TELBench.
 - [[Entities/Dataset/gaokao2023|Gaokao2023]] (1): Gaokao2023 is a dataset used to measure model performance.
 - [[Entities/Dataset/gia-benchmarks|GIA benchmarks]] (1)
@@ -246,5 +248,3 @@ title: "Dataset entities"
 - [[Entities/Dataset/wildchat|WildChat]] (1): WildChat is a dataset of real user prompts, including vulnerable prompts used to give auditors realistic user inputs.
 - [[Entities/Dataset/xbench|XBench]] (1)
 - [[Entities/Dataset/τ-bench|τ-bench]] (1): τ-bench is a benchmark whose pass^k metric measures agent performance in retail and airline domains.
-- [[Entities/Dataset/𝜏-bench|𝜏-bench]] (1): 𝜏-bench is a benchmark that evaluates agents on dynamic, multi-exchange tasks with LLM-simulated users and programmatic APIs, scoring the database state after a task and introducing pass^k.
-- [[Entities/Dataset/𝜏-retail|𝜏-retail]] (1)

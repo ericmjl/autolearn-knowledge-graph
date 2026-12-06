@@ -5,11 +5,12 @@ title: "emergent communication"
 Emergent communication is the spontaneous compressed shorthand, domain-specific metaphors, and opaque dialects that autonomous LLM agents develop over extended horizons without strict protocol constraints.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-multi-agent-system-wikipedia|Notes on: Multi-agent system (Wikipedia)]] — "autonomous LLM agents exhibit spontaneous emergent communication: compressed shorthand, domain-specific metaphors, and opaque dialects."
+- [[Evergreen Notes/redundant-multi-agent-systems-need-sandboxed-testing-and-guardrails|Redundant Multi-Agent Systems Need Sandboxed Testing and Guardrails]] — "introduces emergent communication, protocol drift"
 
 ## Relations
 

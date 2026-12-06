@@ -26,3 +26,18 @@ According to the cadence note, baselines and thresholds need a re-baseline caden
 
 - [[tune-decision-model-thresholds-and-calibration-before-trusting-eval-scores|Tune decision-model thresholds and calibration before trusting eval scores]]
 - [[eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation|Eval baselines need a re-baseline cadence matched to the domain, not a one-time validation]]
+
+## Entities mentioned
+
+- [[Entities/Concept/human-approval|Human approval]] (Concept)
+- [[Entities/Concept/launch-day-baselines|launch-day baselines]] (Concept)
+- [[Entities/Concept/quality-drift|quality drift]] (Concept)
+- [[Entities/Concept/self-calibrating-eval|self-calibrating eval]] (Concept)
+- [[Entities/Concept/starting-bar|starting bar]] (Concept)
+- [[Entities/Concept/static-eval-thresholds|Static eval thresholds]] (Concept)
+- [[Entities/Concept/threshold-drift|threshold drift]] (Concept)
+- [[Entities/Method/platt-scaling|Platt scaling]] (Method)
+- [[Entities/Method/re-baseline|re-baseline]] (Method)
+- [[Entities/Method/stratified-cross-validation|Stratified cross-validation]] (Method)
+- [[Entities/Tool/gpt-4|GPT-4]] (Tool)
+- [[Entities/Metric/directly-executable-code-generations|directly executable code generations]] (Metric)

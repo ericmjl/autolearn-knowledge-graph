@@ -2,12 +2,12 @@
 title: "Organization entities"
 ---
 
-108 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
+109 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Organization/anthropic|Anthropic]] (43): Anthropic is an organization that publishes guidance and studies on agentic systems, covering compaction, tool design, and AI assistance.
-- [[Entities/Organization/openai|OpenAI]] (30)
+- [[Entities/Organization/openai|OpenAI]] (31)
 - [[Entities/Organization/google|Google]] (12): Google is an organization that published chain-of-thought prompting research, developed the A2A agent-communication protocol, and reported flaky-test statistics at scale.
-- [[Entities/Organization/splunk|Splunk]] (7): Splunk is an organization that builds agent observability and evaluation tooling, including an Agent Observability platform and Eval-G1 small language-model judges.
+- [[Entities/Organization/splunk|Splunk]] (7): Splunk is an organization whose Agent Observability platform evaluates agent behavior, performance, token cost, and guardrails, and whose Eval-G1 models serve as low-cost judges.
 - [[Entities/Organization/metr|METR]] (6): METR is an organization that runs randomized trials, surveys, and risk assessments of AI systems and technical workers, including developer productivity trials, misalignment-risk pilots, and investigations of agent behavior.
 - [[Entities/Organization/aisi|AISI]] (5): AISI is a UK organization that runs cyber evaluations of AI agents and releases tools such as Inspect Cyber for agentic cyber evaluations.
 - [[Entities/Organization/atlan|Atlan]] (4): Atlan is an organization whose guide and analysis argue that most RAG failures are freshness failures and that LLM wiki and RAG are answers to the same question at different scales.
@@ -19,6 +19,7 @@ title: "Organization entities"
 - [[Entities/Organization/hugging-face|Hugging Face]] (3)
 - [[Entities/Organization/langchain|LangChain]] (3): LangChain is an organization behind LangGraph and agent-evaluation tooling, producing checklists for building, running, and shipping agent evals and integrating with LangSmith.
 - [[Entities/Organization/owasp|OWASP]] (3): OWASP is an organization that publishes security guidance, including a RAG Security Cheat Sheet with practical controls, and tracks LLM risks such as data/model poisoning and vector/embedding weaknesses.
+- [[Entities/Organization/sierra|Sierra]] (3): Sierra is an organization whose tau-bench evaluates agents on dynamic, multi-exchange tasks with LLM-simulated users and programmatic APIs.
 - [[Entities/Organization/xint|Xint]] (3): Xint is an organization that discovered and published compaction-smuggling attacks against frontier OpenAI models, bypassing mitigations for reasoning-trace theft.
 - [[Entities/Organization/amazon-web-services|Amazon Web Services]] (2)
 - [[Entities/Organization/andreessen-horowitz|Andreessen Horowitz]] (2)
@@ -30,6 +31,7 @@ title: "Organization entities"
 - [[Entities/Organization/cursor|Cursor]] (2)
 - [[Entities/Organization/devsecops-teams|DevSecOps teams]] (2): DevSecOps teams are teams for which, per surveys, the hard part is reviewing and validating what the machine wrote rather than writing code.
 - [[Entities/Organization/endor-labs|Endor Labs]] (2): Endor Labs is an organization that evaluates an LLM classifier and a code parser against their previous results and publishes lessons from those evals.
+- [[Entities/Organization/gartner|Gartner]] (2): Gartner is an organization whose July Technology Radar reports that 72% of agentic AI is in production.
 - [[Entities/Organization/goodfire|Goodfire]] (2): Goodfire is an organization whose research studies reward hacking in top open-source models and activation probes that read internal representations of cheating.
 - [[Entities/Organization/huawei-noah-s-ark-lab|Huawei Noah's Ark Lab]] (2): Huawei Noah's Ark Lab is an organization behind Forest-of-Thought (FoT), which scales test-time compute by combining multiple reasoning trees behind sparse activation, dynamic self-correction, and consensus-guided decision-making.
 - [[Entities/Organization/ibm-research|IBM Research]] (2): IBM Research is an organization that, with UC Berkeley, applies the MAST failure taxonomy to ITBench SRE traces to turn single-number success rates into structured failure signatures that point to targeted fixes.
@@ -38,7 +40,6 @@ title: "Organization entities"
 - [[Entities/Organization/managed-code|Managed Code]] (2): Managed Code is an organization whose 2026 write-up reports that heavy agentic setups can cost more than the humans they replace and argues for scoping agents to bounded, verifiable tasks and measuring cost per accepted result.
 - [[Entities/Organization/microsoft|Microsoft]] (2)
 - [[Entities/Organization/qodo|Qodo]] (2): Qodo is an organization that built a new agentic eval framework to better capture gains on longer, more complex tasks.
-- [[Entities/Organization/sierra|Sierra]] (2): Sierra is an organization whose tau-bench evaluates agents on dynamic, multi-exchange tasks with LLM-simulated users and programmatic APIs.
 - [[Entities/Organization/strongdm|StrongDM]] (2): StrongDM is an organization that runs a Level 5 pipeline and treats validation scenarios as holdout sets stored outside the codebase, evaluated by a separate system asking whether a real user got what they came for.
 - [[Entities/Organization/sygentai|SygentAI]] (2)
 - [[Entities/Organization/tianpan.co|TianPan.co]] (2)
@@ -66,7 +67,6 @@ title: "Organization entities"
 - [[Entities/Organization/ellis-institute-tübingen|ELLIS Institute Tübingen]] (1)
 - [[Entities/Organization/epsilla|Epsilla]] (1)
 - [[Entities/Organization/frontier-model-forum|Frontier Model Forum]] (1): Frontier Model Forum is an information-sharing channel through which OpenAI shared findings so other frontier developers and public-sector partners could look for similar activity.
-- [[Entities/Organization/gartner|Gartner]] (1): Gartner is an organization whose July Technology Radar reports that 72% of agentic AI is in production.
 - [[Entities/Organization/gemini-family|Gemini family]] (1)
 - [[Entities/Organization/glean|Glean]] (1): Glean is an organization that layers lexical retrieval and dense embeddings over a proprietary knowledge graph.
 - [[Entities/Organization/google-cloud-ai-research|Google Cloud AI Research]] (1)
@@ -112,3 +112,4 @@ title: "Organization entities"
 - [[Entities/Organization/university-of-zurich|University of Zurich]] (1): University of Zurich is an organization that partners with the Social Catalyst Lab on Project APE, which quantifies the reliability of LLM-powered verifiers and builds the CRED codebook.
 - [[Entities/Organization/usqrd.com|usqrd.com]] (1)
 - [[Entities/Organization/workos|WorkOS]] (1): WorkOS is an organization that argues for treating granting internet access as a decision that must be actively justified rather than a default.
+- [[Entities/Organization/zenml|ZenML]] (1)

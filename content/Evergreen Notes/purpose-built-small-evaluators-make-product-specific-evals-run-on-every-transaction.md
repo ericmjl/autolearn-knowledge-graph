@@ -42,6 +42,13 @@ Measure judge cost per interaction before choosing an eval stack. A judge too ex
 
 ## Entities mentioned
 
+- [[Entities/Concept/final-only-eval|final-only eval]] (Concept)
+- [[Entities/Concept/generic-benchmarks|generic benchmarks]] (Concept)
+- [[Entities/Concept/layered-split|layered split]] (Concept)
+- [[Entities/Concept/product-specific-evals|product-specific evals]] (Concept)
+- [[Entities/Concept/runtime-guardrails|runtime guardrails]] (Concept)
 - [[Entities/Method/ci-gate|CI gate]] (Method)
 - [[Entities/Tool/eval-g1|Eval-G1]] (Tool)
+- [[Entities/Metric/frontier-judge-cost|frontier-judge cost]] (Metric)
+- [[Entities/Metric/judge-cost|judge cost]] (Metric)
 - [[Entities/Organization/splunk|Splunk]] (Organization)

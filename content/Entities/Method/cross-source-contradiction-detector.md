@@ -2,6 +2,8 @@
 title: "cross-source contradiction detector"
 ---
 
+A cross-source contradiction detector is a check layered on newly ingested documents that flags divergence from authoritative sources, catching subtle numerical manipulations that pass provenance entirely.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

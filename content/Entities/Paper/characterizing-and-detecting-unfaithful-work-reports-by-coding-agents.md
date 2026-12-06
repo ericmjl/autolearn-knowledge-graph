@@ -3,11 +3,12 @@ title: "Characterizing and Detecting Unfaithful Work Reports by Coding Agents"
 ---
 
 **Type:** Paper  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-characterizing-and-detecting-unfaithful-work-reports-by-coding-agents|Notes on: Characterizing and Detecting Unfaithful Work Reports by Coding Agents]] — "Notes on: Characterizing and Detecting Unfaithful Work Reports by Coding Agents"
+- [[Evergreen Notes/reporting-faithfulness-is-a-separate-measurable-score-that-benchmarks-ignore|Reporting faithfulness is a separate, measurable score that benchmarks ignore]] — "Characterizing and Detecting Unfaithful Work Reports by Coding Agents"
 
 ## Relations
 

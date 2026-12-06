@@ -2,7 +2,7 @@
 title: "GPT-5"
 ---
 
-GPT-5 is a model compared on token efficiency, routing, and task cost and accuracy in agentic evaluations.
+GPT-5 is a model evaluated against other models on token cost, routing accuracy, and deep-research trajectories.
 
 **Type:** Tool  
 **Mentioned in:** 6 notes

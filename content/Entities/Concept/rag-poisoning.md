@@ -2,7 +2,7 @@
 title: "RAG poisoning"
 ---
 
-RAG poisoning is an integrity attack on the retrieval corpus: an adversary plants semantically optimized documents that rank above legitimate ones, so the model returns attacker-chosen answers, often with a citation.
+RAG poisoning is an integrity attack on a retrieval corpus: adversarial documents rank above legitimate sources and mislead a model into attacker-chosen or misleading answers.
 
 **Type:** Concept  
 **Mentioned in:** 7 notes
@@ -19,6 +19,7 @@ RAG poisoning is an integrity attack on the retrieval corpus: an adversary plant
 
 ## Relations
 
+- contrasts with [[Entities/Concept/model-failure|model failure]] — "RAG poisoning is a corpus attack, not a model failure." ([[Evergreen Notes/rag-poisoning-is-a-corpus-attack-not-a-model-failure|RAG poisoning is a corpus attack, not a model failure]])
 - contrasts with [[Entities/Method/prompt-injection|prompt-injection]] — "RAG poisoning is distinct from prompt injection and training poisoning." ([[Source Notes/notes-on-what-is-rag-poisoning-attacks-risks-2026-defenses|Notes on: What Is RAG Poisoning? Attacks, Risks & 2026 Defenses]])
 - contrasts with [[Entities/Concept/training-poisoning|training poisoning]] — "Training poisoning corrupts the model before ship; prompt injection hijacks instructions while RAG poisoning corrupts facts." ([[Source Notes/notes-on-what-is-rag-poisoning-attacks-risks-2026-defenses|Notes on: What Is RAG Poisoning? Attacks, Risks & 2026 Defenses]])
 

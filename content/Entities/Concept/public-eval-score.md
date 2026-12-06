@@ -2,6 +2,8 @@
 title: "public eval score"
 ---
 
+A public eval score is a screen for shortlisting, not a verdict on capability; it carries a wrong aggregate, a flawed grader, and a mismatched task on top of ordinary benchmark weakness.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

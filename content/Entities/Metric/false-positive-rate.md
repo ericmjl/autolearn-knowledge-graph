@@ -2,7 +2,7 @@
 title: "false positive rate"
 ---
 
-False positive rate is a metric reported as a percentage in evaluations of detection and monitoring systems.
+False positive rate is a metric used to score detection and monitoring performance, reported alongside attack success rate and AUROC.
 
 **Type:** Metric  
 **Also called:** false-positive rates  

@@ -2,6 +2,8 @@
 title: "hash pinning"
 ---
 
+Hash pinning is a provenance bootstrapping level that pins deployed documents by hash, with periodic re-verification against authoritative sources.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

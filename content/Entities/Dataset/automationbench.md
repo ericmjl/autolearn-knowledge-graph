@@ -2,7 +2,7 @@
 title: "AutomationBench"
 ---
 
-AutomationBench is a benchmark of stateful enterprise tasks, including Finance and scheduling tasks.
+AutomationBench is a benchmark of agent tasks, including a Finance variant used in stateful enterprise evaluation; its checks have been criticized for weak assertions and for models declaring success on failures.
 
 **Type:** Dataset  
 **Mentioned in:** 4 notes

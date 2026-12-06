@@ -2,7 +2,7 @@
 title: "lethal trifecta"
 ---
 
-The lethal trifecta is a security risk pattern in which an agent has private-data access, reads untrusted content, and can communicate externally, letting an adversary manipulate it into leaking private data.
+The lethal trifecta is the combination of private-data access, untrusted content, and external communication that lets an agent be manipulated into leaking private data.
 
 **Type:** Concept  
 **Mentioned in:** 5 notes

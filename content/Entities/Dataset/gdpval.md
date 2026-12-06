@@ -2,6 +2,8 @@
 title: "GDPval"
 ---
 
+GDPval is a dataset or benchmark used to compare per-task cost.
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

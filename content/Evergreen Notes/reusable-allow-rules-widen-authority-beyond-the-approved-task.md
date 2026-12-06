@@ -32,3 +32,11 @@ Start by treating every reusable allow-rule as a security event: pin the ceiling
 ## How it relates
 
 - Extends [[short-lived-task-scoped-credentials-beat-standing-keys-at-the-tool-boundary|Short-lived task-scoped credentials beat standing keys at the tool boundary]]: A builds on B’s task-scoped credential/harness-enforcement framing and adds the reusable allow-rule failure mode and new controls.
+
+## Entities mentioned
+
+- [[Entities/Concept/allow-rules|allow-rules]] (Concept)
+- [[Entities/Tool/claude-code|Claude Code]] (Tool)
+- [[Entities/Tool/claude-sonnet-5|claude-sonnet-5]] (Tool)
+- [[Entities/Tool/codex|Codex]] (Tool)
+- [[Entities/Paper/from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents|From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents]] (Paper)

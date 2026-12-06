@@ -27,3 +27,17 @@ Start by shipping a 50 to 200 anchor set wired to a quarterly review, a re-basel
 ## What this builds on
 
 - [[eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation|Eval baselines need a re-baseline cadence matched to the domain, not a one-time validation]]
+
+## Entities mentioned
+
+- [[Entities/Concept/behavioral-anchors|behavioral anchors]] (Concept)
+- [[Entities/Concept/reference-dataset|reference dataset]] (Concept)
+- [[Entities/Concept/static-golden-sets|static golden sets]] (Concept)
+- [[Entities/Concept/token-length-shift|token-length shift]] (Concept)
+- [[Entities/Method/behavioral-fingerprinting|behavioral fingerprinting]] (Method)
+- [[Entities/Method/drift-alerting|drift alerting]] (Method)
+- [[Entities/Method/regression-linking|regression linking]] (Method)
+- [[Entities/Method/semantic-similarity|semantic similarity]] (Method)
+- [[Entities/Metric/inference-cost|inference cost]] (Metric)
+- [[Entities/Organization/gartner|Gartner]] (Organization)
+- [[Entities/Organization/zenml|ZenML]] (Organization)

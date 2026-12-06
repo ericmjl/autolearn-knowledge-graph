@@ -36,3 +36,18 @@ Build the selector before you tune the harness: run paired-regret analysis on a 
 ## Referenced by
 
 - Extended by [[non-regression-gating-lives-on-the-evolution-split-not-the-held-out-oracle|Non-regression gating lives on the evolution split, not the held-out oracle]]: A builds on B by adding the evolution-split checkpoint contract and demoting the held-out oracle to a final audit.
+
+## Entities mentioned
+
+- [[Entities/Concept/dense-execution-trace-judge|dense execution-trace judge]] (Concept)
+- [[Entities/Concept/harness-evolution|harness evolution]] (Concept)
+- [[Entities/Concept/held-out-scorer|held-out scorer]] (Concept)
+- [[Entities/Concept/non-regression-gate|non-regression gate]] (Concept)
+- [[Entities/Concept/oracle|oracle]] (Concept)
+- [[Entities/Method/paired-regret|paired regret]] (Method)
+- [[Entities/Method/parallel-group-relative-pooling|parallel group-relative pooling]] (Method)
+- [[Entities/Method/soft-hurt|Soft-HURT]] (Method)
+- [[Entities/Method/two-layer-self-reviewer|two-layer self-reviewer]] (Method)
+- [[Entities/Dataset/drift-gauntlet|Drift Gauntlet]] (Dataset)
+- [[Entities/Dataset/evoharnessbench|EvoHarnessBench]] (Dataset)
+- [[Entities/Paper/guard|GUARD]] (Paper)

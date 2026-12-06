@@ -2,6 +2,8 @@
 title: "single-shot instructions"
 ---
 
+Single-shot instructions are a mismatched task setup in which real work involves drafts, review, and course-correction.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

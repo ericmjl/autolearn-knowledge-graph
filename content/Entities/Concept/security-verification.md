@@ -2,6 +2,8 @@
 title: "Security verification"
 ---
 
+Security verification is a step in durable protection that checks agent actions, alongside architectural separation of private data, untrusted content and external communication.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "passage-level gates"
 ---
 
+Passage-level gates are checks that score one passage or one hop, certifying the wrong granularity for multi-hop retrieval.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

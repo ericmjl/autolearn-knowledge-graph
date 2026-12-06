@@ -2,6 +2,8 @@
 title: "credential slot"
 ---
 
+A credential slot is how a published agent transcript is treated: keep reasoning transcripts out of public repos, rotate anything that touched a reasoning session, and do not replay, reuse, or trust a trace across sessions or models.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

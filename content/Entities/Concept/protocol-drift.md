@@ -5,11 +5,12 @@ title: "protocol drift"
 Protocol drift is a failure mode in autonomous LLM agents over extended horizons, where open-ended dialogue produces compressed shorthand, metaphors and opaque dialects, leaving token traffic syntactically visible but semantically unintelligible.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-multi-agent-system-wikipedia|Notes on: Multi-agent system (Wikipedia)]] — "Open-ended dialogue causes protocol drift."
+- [[Evergreen Notes/redundant-multi-agent-systems-need-sandboxed-testing-and-guardrails|Redundant Multi-Agent Systems Need Sandboxed Testing and Guardrails]] — "emergent communication, protocol drift, observability-comprehensibility gaps"
 
 ## Relations
 

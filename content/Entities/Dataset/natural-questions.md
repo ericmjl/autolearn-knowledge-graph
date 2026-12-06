@@ -2,7 +2,7 @@
 title: "Natural Questions"
 ---
 
-Natural Questions is a dataset used as a 500-passage corpus with 63 attack documents and 200 queries.
+Natural Questions is a corpus/dataset used in RAGShield evaluation, described as a 500-passage corpus with 63 attack documents and 200 queries.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

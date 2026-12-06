@@ -2,7 +2,7 @@
 title: "fine-tuning"
 ---
 
-Fine-tuning is a method that adapts models or judges to domain data, improving in-domain accuracy but not generalizing beyond the tasks they were trained for; it is best for syntax, style, and rules.
+Fine-tuning is a technique that adapts a model to domain data, improving in-domain accuracy but not generalizing beyond the tasks it was trained for.
 
 **Type:** Method  
 **Mentioned in:** 4 notes

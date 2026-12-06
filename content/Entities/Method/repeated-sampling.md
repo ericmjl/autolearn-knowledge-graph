@@ -6,7 +6,7 @@ Repeated sampling is a method that samples the same case multiple times, used to
 
 **Type:** Method  
 **Also called:** repeat sampling  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -14,6 +14,7 @@ Repeated sampling is a method that samples the same case multiple times, used to
 - [[Evergreen Notes/eval-graders-should-turn-scores-into-a-baseline-decision-not-a-headline|Eval graders should turn scores into a baseline decision, not a headline]] — "the new source names the operational fix (repeat sampling, person-gated losses, stability gating, missing results kept out of scoring)"
 - [[Source Notes/notes-on-what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous|Notes on: What we learned evaluating an LLM classifier and a code parser against their previous results \| Endor Labs]] — "Unstable runs need repeated sampling before a flip is real."
 - [[Source Notes/notes-on-wider-or-deeper-scaling-llm-inference-time-compute-with-adaptive-branching-tree-search|Notes on: Wider or Deeper? Scaling LLM Inference-Time Compute with Adaptive Branching Tree Search]] — "AB-MCTS beats repeated sampling and standard MCTS."
+- [[Evergreen Notes/repeated-paired-trials-beat-single-run-release-gates|Repeated paired trials beat single-run release gates]] — "It already demands repeat sampling, person-gated losses, and stability gating."
 
 ## Relations
 

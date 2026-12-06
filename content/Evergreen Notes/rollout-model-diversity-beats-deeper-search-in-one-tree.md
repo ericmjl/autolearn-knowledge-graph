@@ -32,3 +32,13 @@ Do not spend agent budget on deeper search inside one tree. Spend it on heteroge
 ## How it relates
 
 - Extends [[diversity-of-reasoning-paths-beats-deeper-search-in-one-tree|Diversity of reasoning paths beats deeper search in one tree]]: A builds on B’s diversity-over-depth result and adds a new scope/mechanism: the unit of diversity changes for agents, from subtrees/paths to distinct model families.
+
+## Entities mentioned
+
+- [[Entities/Concept/verifier|verifier]] (Concept)
+- [[Entities/Method/beam-search|Beam-Search]] (Method)
+- [[Entities/Method/bon-wise|BoN-wise]] (Method)
+- [[Entities/Method/dvts|DVTS]] (Method)
+- [[Entities/Tool/gpt-4.1|GPT-4.1]] (Tool)
+- [[Entities/Dataset/gaia|GAIA]] (Dataset)
+- [[Entities/Metric/pass-4|Pass@4]] (Metric)

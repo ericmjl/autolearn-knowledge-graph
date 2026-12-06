@@ -5,7 +5,7 @@ title: "pass@1"
 pass@1 is a reliability metric for agents, measuring whether a task succeeds on a single attempt; it drops as task duration grows and is affected by prompts, tools and fine-tuning.
 
 **Type:** Concept  
-**Mentioned in:** 10 notes
+**Mentioned in:** 11 notes
 
 ## Notes that mention it
 
@@ -19,6 +19,7 @@ pass@1 is a reliability metric for agents, measuring whether a task succeeds on 
 - [[Source Notes/notes-on-rethinking-the-evaluation-of-harness-evolution-for-agents|Notes on: Rethinking the Evaluation of Harness Evolution for Agents]] — "On Terminal-Bench 2.1, Harness Evolution averaged 67.4 pass@1 vs Parallel Sampling 72.3 without unit test cases"
 - [[Source Notes/notes-on-scaling-test-time-compute-for-llm-agents|Notes on: Scaling Test-time Compute for LLM Agents]] — "Pass@1 is highest for GPT-4.1 alone (55.76)."
 - [[Source Notes/notes-on-you-don-t-need-a-frontier-model-you-need-a-verifier-ai21|Notes on: You don't need a frontier model. You need a verifier. \| AI21]] — "single-shot accuracy (pass@1)"
+- [[Evergreen Notes/reliability-decays-super-linearly-with-duration-so-pass-k-must-be-reported-per-bucket|Reliability decays super-linearly with duration, so pass^k must be reported per bucket]] — "aggregate pass@1 falls from 76.3% at short horizon to 52.1% at very-long"
 
 ## Relations
 

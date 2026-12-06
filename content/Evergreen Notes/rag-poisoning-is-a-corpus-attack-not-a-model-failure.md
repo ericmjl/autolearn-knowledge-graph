@@ -35,9 +35,15 @@ Pin source authentication and ingestion validation at the boundary, treat a conf
 
 ## Entities mentioned
 
+- [[Entities/Concept/data-pipeline|data pipeline]] (Concept)
 - [[Entities/Concept/grounding|grounding]] (Concept)
+- [[Entities/Concept/model-failure|model failure]] (Concept)
+- [[Entities/Concept/ordinary-retrieval-misinterpretation|ordinary retrieval misinterpretation]] (Concept)
 - [[Entities/Concept/rag-poisoning|RAG poisoning]] (Concept)
 - [[Entities/Concept/training-poisoning|training poisoning]] (Concept)
+- [[Entities/Method/detection-filters|detection filters]] (Method)
+- [[Entities/Method/ingestion-validation|ingestion validation]] (Method)
 - [[Entities/Method/prompt-injection|prompt-injection]] (Method)
+- [[Entities/Method/source-authentication|source authentication]] (Method)
 - [[Entities/Tool/raguard|RAGuard]] (Tool)
 - [[Entities/Paper/corruptrag|CorruptRAG]] (Paper)

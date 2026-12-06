@@ -3,7 +3,7 @@ title: "OpenAI"
 ---
 
 **Type:** Organization  
-**Mentioned in:** 30 notes
+**Mentioned in:** 31 notes
 
 ## Notes that mention it
 
@@ -36,6 +36,7 @@ title: "OpenAI"
 - [[Evergreen Notes/provider-patches-close-the-path-the-application-owns-the-state-boundary|Provider patches close the path, the application owns the state boundary]] — "OpenAI's August 2026 fix tied reasoning blocks to their originating model"
 - [[Evergreen Notes/provider-patches-close-the-replay-path-but-leave-old-transcripts-behind|Provider patches close the replay path but leave old transcripts behind]] — "all three providers (Anthropic, OpenAI, Google) shipped mitigations before publication"
 - [[Evergreen Notes/real-time-monitors-read-chains-of-thought-and-that-bet-is-the-weak-link|Real-time monitors read chains of thought, and that bet is the weak link]] — "OpenAI reported excluding less than 0.1 percent of agentic traffic"
+- [[Evergreen Notes/reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants|Reasoning safeguards are per-call boundary checks, not class-level invariants]] — "OpenAI guards its reasoning surface with a chain of per-call boundary checks, not a class-level invariant."
 - [[Evergreen Notes/verify-the-artifact-with-a-checker-the-agent-cannot-edit|Verify the artifact with a checker the agent cannot edit]] — "OpenAI shipped this shape with the Navier-Stokes paper: a Lean 4 formal proof runs alongside the conventional human-readable proof"
 
 ## Relations

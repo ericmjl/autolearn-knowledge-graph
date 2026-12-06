@@ -2,6 +2,8 @@
 title: "two-layer control"
 ---
 
+Two-layer control is a control split between vendor and application: the vendor protects model-internal confidentiality, while the application enforces tenant and session binding, fails closed on missing identity or route, redacts opaque fields, and re-runs boundary checks after provider changes.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

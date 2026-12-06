@@ -35,3 +35,18 @@ The deeper limit is that failures the judge's view cannot see are invisible even
 
 - Extended by [[high-abstention-means-the-holdout-is-not-certifying-the-judge|High abstention means the holdout is not certifying the judge]]: Note A builds on Note B's holdout/abstention argument and adds a new negative result and re-audit cadence.
 - Extended by [[structured-abstention-rationales-turn-judge-refusal-into-a-coordination-signal|Structured abstention rationales turn judge refusal into a coordination signal]]: Note A builds on Note B's evaluator-side abstention/input-evidence instinct and adds the EARS curation-and-calibration mechanism and sub-agent scope.
+
+## Entities mentioned
+
+- [[Entities/Concept/abstention-rate|Abstention rate]] (Concept)
+- [[Entities/Concept/hidden-test-failures|Hidden-test failures]] (Concept)
+- [[Entities/Concept/holdout|holdout]] (Concept)
+- [[Entities/Concept/recalibrated-judge|Recalibrated judge]] (Concept)
+- [[Entities/Concept/reference-free-judge|Reference-free judge]] (Concept)
+- [[Entities/Concept/rubric-judge|rubric judge]] (Concept)
+- [[Entities/Concept/untouched-validation-split|Untouched validation split]] (Concept)
+- [[Entities/Method/balanced-prompt-edits|Balanced prompt edits]] (Method)
+- [[Entities/Method/threshold-tuning|threshold tuning]] (Method)
+- [[Entities/Metric/mcnemar-p|McNemar p]] (Metric)
+- [[Entities/Metric/scott-s-π|Scott's π]] (Metric)
+- [[Entities/Metric/π|π]] (Metric)

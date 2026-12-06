@@ -2,6 +2,8 @@
 title: "Llama-based judges"
 ---
 
+Llama-based judges are Llama models used for judgment/evaluation; Splunk reports 3B and 8B versions cost $0.02 per million tokens and match GPT-4o F1 at much lower latency.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

@@ -2,6 +2,8 @@
 title: "Codex 5.6 Sol"
 ---
 
+Codex 5.6 Sol is a tool used in verification and detection evaluations, reported as a 99% recall configuration that scores 0.72 AUROC on confidence discrimination.
+
 **Type:** Tool  
 **Mentioned in:** 3 notes
 

@@ -2,7 +2,7 @@
 title: "Frontier judge"
 ---
 
-Frontier judges are evaluation models used to score agent trajectories; they cannot reliably locate the first mistake, are biased toward over- or under-flagging, and cost more than distilled judges.
+Frontier judges are judge models used to evaluate agent runs and traffic; they are costly, biased toward over- or under-flagging, and cannot reliably locate the first mistake.
 
 **Type:** Tool  
 **Also called:** Frontier judges, frontier judges  

@@ -2,7 +2,7 @@
 title: "training poisoning"
 ---
 
-Training poisoning is a failure mode that corrupts the model before ship, distinct from prompt injection and RAG poisoning.
+Training poisoning is a corruption of a model before it ships, with the poison baked into its weights.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

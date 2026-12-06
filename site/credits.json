@@ -1147,6 +1147,13 @@
   "publication": "ranjankumar.in",
   "date": "2026-04-20"
  },
+ "llm-wiki-maintenance-drift-contradictions-and-review": {
+  "title": "LLM Wiki Maintenance: Drift, Contradictions and Review",
+  "url": "https://www.glukhov.org/knowledge-management/knowledge-systems-architectures/compiled-knowledge/llm-wiki-maintenance-knowledge-drift/",
+  "authors": "About Rost Glukhov",
+  "publication": "Rost Glukhov | AI Systems & Infrastructure",
+  "date": "2026-07-16"
+ },
  "llm-wiki-pattern-andrej-karpathy": {
   "title": "LLM Wiki pattern (Andrej Karpathy)",
   "url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",

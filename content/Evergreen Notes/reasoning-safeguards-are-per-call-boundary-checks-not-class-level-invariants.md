@@ -32,3 +32,16 @@ Treat every encrypted reasoning or compaction item as portable ciphertext, test 
 ## How it relates
 
 - Extends [[vendor-reasoning-trace-fixes-leave-the-weakness-class-open|Vendor reasoning-trace fixes leave the weakness class open]]: Note A builds on Note B’s attack-side observation by adding the per-call boundary-check/class-invariant framing and broader containment model.
+
+## Entities mentioned
+
+- [[Entities/Concept/august-fix|August fix]] (Concept)
+- [[Entities/Concept/class-level-invariant|class-level invariant]] (Concept)
+- [[Entities/Concept/compaction-smuggling|compaction-smuggling]] (Concept)
+- [[Entities/Concept/containment-model|containment model]] (Concept)
+- [[Entities/Concept/encrypted_content|encrypted_content]] (Concept)
+- [[Entities/Concept/per-call-boundary-checks|per-call boundary checks]] (Concept)
+- [[Entities/Method/compaction|Compaction]] (Method)
+- [[Entities/Tool/responses-compact-endpoint|/responses/compact endpoint]] (Tool)
+- [[Entities/Paper/xint-disclosure|Xint disclosure]] (Paper)
+- [[Entities/Organization/openai|OpenAI]] (Organization)

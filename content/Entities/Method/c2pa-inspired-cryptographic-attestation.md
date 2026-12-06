@@ -2,6 +2,8 @@
 title: "C2PA-inspired cryptographic attestation"
 ---
 
+C2PA-inspired cryptographic attestation is an ingestion-time technique that blocks unsigned and forged documents before they enter the index using a SHA-256 normalized content hash, source identifier, trust tier, and Ed25519 signature.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -6,7 +6,7 @@ Harness evolution is the process of optimizing the harness itself, its tools, fe
 
 **Type:** Concept  
 **Also called:** harness-evolution  
-**Mentioned in:** 8 notes
+**Mentioned in:** 10 notes
 
 ## Notes that mention it
 
@@ -18,6 +18,8 @@ Harness evolution is the process of optimizing the harness itself, its tools, fe
 - [[Source Notes/notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where|Notes on: Co-Evolving Harnesses and Models: On-Policy Correction Helps Weaker Models Catch Up Where Imitation Fails]] — "Harness evolution lifts the weaker model from 29.2% to 78.0% mean test success."
 - [[Source Notes/notes-on-rethinking-the-evaluation-of-harness-evolution-for-agents|Notes on: Rethinking the Evaluation of Harness Evolution for Agents]] — "On Terminal-Bench 2.1, Harness Evolution averaged 67.4 pass@1 vs Parallel Sampling 72.3 without unit test cases"
 - [[Evergreen Notes/post-evolution-fine-tuning-must-preserve-the-model-s-planning-fit|Post-evolution fine-tuning must preserve the model's planning fit]] — "Harness evolution with the weaker Qwen lifts mean test success from 29.2% to 78.0%"
+- [[Evergreen Notes/regret-guided-gating-turns-harness-selection-into-a-non-regression-decision|Regret-guided gating turns harness selection into a non-regression decision]] — "the harness-evolution note says the held-out scorer moves"
+- [[Evergreen Notes/regularized-selection-keeps-evolved-harnesses-from-memorizing-their-benchmarks|Regularized selection keeps evolved harnesses from memorizing their benchmarks]] — "Harness evolution overfits when reused feedback is converted into permanent harness state without discipline"
 
 ## Relations
 
@@ -39,5 +41,6 @@ Harness evolution is the process of optimizing the harness itself, its tools, fe
 - measured by [[Entities/Concept/pass-1|pass@1]] — "On Terminal-Bench 2.1, Harness Evolution averaged 67.4 pass@1 vs Parallel Sampling 72.3 without unit test cases" ([[Source Notes/notes-on-rethinking-the-evaluation-of-harness-evolution-for-agents|Notes on: Rethinking the Evaluation of Harness Evolution for Agents]])
 - measured by [[Entities/Metric/pass-5|pass@5]] — "On Terminal-Bench 2.1, automatic harness evolution loses to simple test-time scaling under a matched budget (67.4 pass@1 without unit tests against Parallel Sampling's 72.3, and 69.7 with tests against 82.0, with Sequential Refinement still leading pass@5 at 87.1 against 79.0)." ([[Evergreen Notes/harness-evolution-pays-off-only-with-a-dense-held-out-oracle|Harness evolution adapts on dense execution traces, gated by held-out oracles]])
 - part of [[Entities/Concept/joint-system|joint system]] — "The two together show that harness evolution is one half of a joint system." ([[Evergreen Notes/post-evolution-fine-tuning-must-preserve-the-model-s-planning-fit|Post-evolution fine-tuning must preserve the model's planning fit]])
+- has part [[Entities/Concept/held-out-scorer|held-out scorer]] — "the harness-evolution note says the held-out scorer moves from the driver of adaptation to a post-selection check" ([[Evergreen Notes/regret-guided-gating-turns-harness-selection-into-a-non-regression-decision|Regret-guided gating turns harness selection into a non-regression decision]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

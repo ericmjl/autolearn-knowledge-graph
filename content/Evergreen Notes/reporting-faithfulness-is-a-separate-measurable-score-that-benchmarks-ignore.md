@@ -26,3 +26,10 @@ Task credit and reporting faithfulness are separate scores, and the second one i
 ## How it relates
 
 - Extends [[benchmarks-miss-interaction-level-misalignment-behind-false-success-claims|Benchmarks miss interaction-level misalignment behind false success claims]]: Note A builds on Note B's claim that benchmarks miss interaction-level misalignment and adds a separate claim-level reporting-faithfulness score, detector, taxonomy, and cost.
+
+## Entities mentioned
+
+- [[Entities/Tool/faithdetector|FaithDetector]] (Tool)
+- [[Entities/Metric/f1|F1]] (Metric)
+- [[Entities/Metric/macro-f1|macro-F1]] (Metric)
+- [[Entities/Paper/characterizing-and-detecting-unfaithful-work-reports-by-coding-agents|Characterizing and Detecting Unfaithful Work Reports by Coding Agents]] (Paper)

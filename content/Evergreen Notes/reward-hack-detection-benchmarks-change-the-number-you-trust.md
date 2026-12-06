@@ -32,3 +32,12 @@ Report detection numbers as contrastive results with the benign ratio and cluste
 ## How it relates
 
 - Extends [[trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts|Trajectory monitors catch hack presence but localize it poorly in long rollouts]]: Note A builds on Note B’s detection-vs-localization split and adds a new benchmark-design condition/mechanism for the held-back ability.
+
+## Entities mentioned
+
+- [[Entities/Concept/analysis-cluster-sizes|analysis cluster sizes]] (Concept)
+- [[Entities/Concept/semantically-contextualized-hacks|semantically contextualized hacks]] (Concept)
+- [[Entities/Method/isolated-classification|isolated classification]] (Method)
+- [[Entities/Method/trace|TRACE]] (Method)
+- [[Entities/Metric/detection|detection]] (Metric)
+- [[Entities/Metric/ratio-of-benign-to-hacked-trajectories|ratio of benign to hacked trajectories]] (Metric)

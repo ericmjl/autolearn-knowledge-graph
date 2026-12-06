@@ -2,6 +2,8 @@
 title: "session-scoped execution state"
 ---
 
+Session-scoped execution state is the state of opaque reasoning and compaction items, which must stay bound to the right user, tenant, session and workflow across resume, import, export, fallback and compaction.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

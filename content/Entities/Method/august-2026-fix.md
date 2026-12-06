@@ -2,6 +2,8 @@
 title: "August 2026 fix"
 ---
 
+The August 2026 fix is an OpenAI patch that tied reasoning blocks to their originating model, stopping cross-model replay in the Stolen Thoughts attack.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

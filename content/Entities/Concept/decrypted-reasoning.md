@@ -2,6 +2,8 @@
 title: "decrypted reasoning"
 ---
 
+Decrypted reasoning is the reasoning that compaction reads before emitting new opaque state.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

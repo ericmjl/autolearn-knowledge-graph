@@ -2,7 +2,7 @@
 title: "Factual errors"
 ---
 
-Factual errors are mistakes that retrieval-augmented generation does not eliminate.
+Factual errors are incorrect outputs that grounding or RAG does not eliminate, including misreading retrieved context, merging outdated and updated information, and failing to recognize insufficient information.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

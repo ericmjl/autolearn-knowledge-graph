@@ -6,12 +6,13 @@ Gemini 3.8 Flash is a model used as a frontier judge (recall 0.593 on toxicity) 
 
 **Type:** Tool  
 **Also called:** Gemini 3.5 Flash  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to|Notes on: Introducing the Evaluation Engine: Build High-Accuracy Evaluators and Guardrails Fitted to Your Agents \| Splunk]] — "Gemini 3.8 Flash recall 0.593"
 - [[Source Notes/notes-on-rrsi-regularized-recursive-self-improvement-of-agent-harnesses|Notes on: RRSI: Regularized Recursive Self-Improvement of Agent Harnesses]] — "The final coding harness, evolved with Gemini 3.5 Flash, evaluated unchanged with Gemini 3.1 Flash Lite"
+- [[Evergreen Notes/regularized-selection-keeps-evolved-harnesses-from-memorizing-their-benchmarks|Regularized selection keeps evolved harnesses from memorizing their benchmarks]] — "a harness evolved with Gemini 3.5 Flash"
 
 ## Relations
 

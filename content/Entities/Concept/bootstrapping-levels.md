@@ -2,6 +2,8 @@
 title: "bootstrapping levels"
 ---
 
+Bootstrapping levels are graduated verification tiers, from TLS URL verification at 0.5 through hash pinning, cross-source verification, and full C2PA-style attestation at 1.0.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

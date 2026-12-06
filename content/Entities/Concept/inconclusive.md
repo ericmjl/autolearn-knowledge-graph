@@ -5,11 +5,12 @@ title: "inconclusive"
 Inconclusive is a final eval-gate outcome that must not be converted into a pass.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-stop-flaky-ai-agent-evals-from-gating-releases|Notes on: Stop Flaky AI Agent Evals From Gating Releases]] — "Inconclusive must not be converted into a pass."
+- [[Evergreen Notes/repeated-paired-trials-beat-single-run-release-gates|Repeated paired trials beat single-run release gates]] — "Inconclusive is the honest verdict when a critical slice crosses a boundary with too little evidence"
 
 ## Relations
 

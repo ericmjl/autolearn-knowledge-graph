@@ -2,7 +2,7 @@
 title: "Terminal Bench 4.0"
 ---
 
-Terminal Bench 4.0 is a benchmark of tasks.
+Terminal Bench 4.0 is a public benchmark/eval with tasks that are graded.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

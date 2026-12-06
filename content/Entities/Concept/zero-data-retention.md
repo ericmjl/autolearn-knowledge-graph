@@ -2,6 +2,8 @@
 title: "Zero Data Retention"
 ---
 
+Zero Data Retention is a storage property that changes storage, not the boundary, and does not replace application-side boundaries.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

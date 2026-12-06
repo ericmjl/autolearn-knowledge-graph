@@ -2,7 +2,7 @@
 title: "CorruptRAG"
 ---
 
-CorruptRAG is a 2025 research paper showing that one injected text per query can achieve high success rates in RAG poisoning.
+CorruptRAG is a 2025 research study showing that one injected text per query can achieve high success rates and flip a targeted answer.
 
 **Type:** Paper  
 **Mentioned in:** 2 notes

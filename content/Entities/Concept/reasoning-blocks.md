@@ -2,7 +2,7 @@
 title: "reasoning blocks"
 ---
 
-Reasoning blocks are encrypted outputs returned by frontier LLM APIs that carry the model's hidden chain-of-thought.
+Reasoning blocks are authenticated ciphertexts returned by frontier LLM APIs under one global key shared across all users and sessions, which clients store and return on later turns.
 
 **Type:** Concept  
 **Also called:** reasoning block  

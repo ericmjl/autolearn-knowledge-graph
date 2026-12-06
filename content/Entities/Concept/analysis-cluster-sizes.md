@@ -5,11 +5,12 @@ title: "analysis cluster sizes"
 Analysis cluster sizes are a factor that substantially impacts detection performance, alongside the ratio of benign to hacked trajectories.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-benchmarking-reward-hack-detection-in-code-environments-via-contrastive-analysis|Notes on: Benchmarking Reward Hack Detection in Code Environments via Contrastive Analysis]] — "the ratio of benign to hacked trajectories and analysis cluster sizes substantially impact detection performance"
+- [[Evergreen Notes/reward-hack-detection-benchmarks-change-the-number-you-trust|Reward-hack detection benchmarks change the number you trust]] — "Ablations show the ratio of benign to hacked trajectories and the analysis cluster size substantially move detection performance"
 
 ## Relations
 

@@ -2,6 +2,8 @@
 title: "RAGShield"
 ---
 
+RAGShield is a paper proposing provenance-verified defense-in-depth against knowledge base poisoning in government retrieval-augmented generation systems, using cryptographic attestation at ingestion and trust-weighted retrieval.
+
 **Type:** Paper  
 **Mentioned in:** 2 notes
 

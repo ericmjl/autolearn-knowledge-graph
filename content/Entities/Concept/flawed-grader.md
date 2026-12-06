@@ -2,6 +2,8 @@
 title: "flawed grader"
 ---
 
+A flawed grader is a grader that produces false negatives and false positives.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

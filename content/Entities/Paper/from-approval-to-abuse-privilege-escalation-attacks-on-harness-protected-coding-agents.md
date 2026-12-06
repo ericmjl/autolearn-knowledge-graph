@@ -3,11 +3,12 @@ title: "From Approval to Abuse: Privilege Escalation Attacks on Harness-Protecte
 ---
 
 **Type:** Paper  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents|Notes on: From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents]] — "From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents"
+- [[Evergreen Notes/reusable-allow-rules-widen-authority-beyond-the-approved-task|Reusable allow-rules widen authority beyond the approved task]] — "From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents"
 
 ## Relations
 

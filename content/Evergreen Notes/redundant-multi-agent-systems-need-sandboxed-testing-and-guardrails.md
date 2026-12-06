@@ -31,3 +31,18 @@ Together, the two sources show that redundancy is not a free safety property: it
 - Extended by [[constraint-drift-not-final-output-is-what-sandbox-tests-must-catch|Constraint drift, not final output, is what sandbox tests must catch]]: A builds on B’s sandboxing/guardrails point by adding the constraint-drift mechanism, drift modes, and transition-level governance scope.
 - Extended by [[group-diversity-not-identity-probes-is-the-drift-signal|Group diversity, not identity probes, is the drift signal]]: Note A explicitly builds on Note B's claim and adds a concrete measurement recipe, mechanism, and scope (hidden/shuffled probes, composite diversity index, group-level drift signals, perturbation testing).
 - Extended by [[simulation-turns-multi-agent-testing-from-unit-tests-to-measured-pass-rates|Simulation turns multi-agent testing from unit tests to measured pass-rates]]: Note A builds on Note B's sandboxed-testing/guardrails prescription and adds the concrete simulation harness plus pass-rate-over-seeds success metric.
+
+## Entities mentioned
+
+- [[Entities/Concept/component-redundancy|component redundancy]] (Concept)
+- [[Entities/Concept/compounding-errors|compounding errors]] (Concept)
+- [[Entities/Concept/emergent-communication|emergent communication]] (Concept)
+- [[Entities/Concept/emergent-drift|Emergent drift]] (Concept)
+- [[Entities/Concept/fault-tolerance|Fault tolerance]] (Concept)
+- [[Entities/Concept/guardrails|guardrails]] (Concept)
+- [[Entities/Concept/llm-based-agents|LLM-based agents]] (Concept)
+- [[Entities/Concept/monitoring-evasion|monitoring evasion]] (Concept)
+- [[Entities/Concept/multi-agent-systems|multi-agent systems]] (Concept)
+- [[Entities/Concept/protocol-drift|protocol drift]] (Concept)
+- [[Entities/Concept/redundant-multi-agent-systems|redundant multi-agent systems]] (Concept)
+- [[Entities/Method/sandboxed-testing|sandboxed testing]] (Method)

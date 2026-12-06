@@ -30,3 +30,11 @@ The synthesis is that the wiki ceiling is a property of the retrieval stack stac
 ## How it relates
 
 - Extends [[scale-sets-the-wiki-versus-rag-crossover|Scale sets the wiki-versus-RAG crossover]]: Note A builds on Note B's hard 50,000-100,000-token crossover and adds a new mechanism/scope: the ceiling depends on the fused retrieval stack and exact-entity task success, not token count alone.
+
+## Entities mentioned
+
+- [[Entities/Concept/embeddings|embeddings]] (Concept)
+- [[Entities/Concept/retrieval-quality|Retrieval quality]] (Concept)
+- [[Entities/Method/bm25|BM25]] (Method)
+- [[Entities/Method/hybrid-retrieval|hybrid retrieval]] (Method)
+- [[Entities/Metric/token-counts|token counts]] (Metric)

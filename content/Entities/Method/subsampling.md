@@ -2,6 +2,8 @@
 title: "subsampling"
 ---
 
+Subsampling is evaluating on only a small fraction of traffic, such as 1%, which can hide rare and segment-correlated failures that matter.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "CI gate"
 ---
 
-A CI gate runs evals on pull requests and blocks merges when quality drops below a configured threshold.
+A CI gate is a release check that runs evaluations on pull requests and blocks merges when quality or scores regress.
 
 **Type:** Method  
 **Also called:** CI gates  

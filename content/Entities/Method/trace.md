@@ -6,7 +6,7 @@ TRACE is a multi-turn agentic reinforcement-learning method that treats each tho
 
 **Type:** Method  
 **Also called:** traces  
-**Mentioned in:** 9 notes
+**Mentioned in:** 10 notes
 
 ## Notes that mention it
 
@@ -19,6 +19,7 @@ TRACE is a multi-turn agentic reinforcement-learning method that treats each tho
 - [[Source Notes/notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection|Notes on: RH-Detect: A Unified Benchmark for Reward Hacking Detection]] — "The strongest judges lose 10.7 to 15.9 accuracy points on MALT and TRACE, the two multi-turn tool-use trajectory sources."
 - [[Source Notes/notes-on-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision|Notes on: Standard RAG vs. Agentic RAG: Moving Retrieval From Pipeline Stage to Runtime Decision]] — "emit a trace on every request"
 - [[Evergreen Notes/production-failures-not-synthetic-prompts-build-the-living-regression-dataset|Production failures, not synthetic prompts, build the living regression dataset]] — "a failure becomes a trace, the trace becomes a test case"
+- [[Evergreen Notes/reward-hack-detection-benchmarks-change-the-number-you-trust|Reward-hack detection benchmarks change the number you trust]] — "On TRACE, the best frontier model reaches 63% detection in a contrastive anomaly-detection setting"
 
 ## Relations
 

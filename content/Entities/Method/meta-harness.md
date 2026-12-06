@@ -5,7 +5,7 @@ title: "Meta-Harness"
 Meta-Harness is a method that optimizes the full coding harness, giving a proposer a filesystem of source, scores, and execution traces and running online evolution over harness candidates.
 
 **Type:** Method  
-**Mentioned in:** 8 notes
+**Mentioned in:** 9 notes
 
 ## Notes that mention it
 
@@ -17,6 +17,7 @@ Meta-Harness is a method that optimizes the full coding harness, giving a propos
 - [[Source Notes/notes-on-rrsi-regularized-recursive-self-improvement-of-agent-harnesses|Notes on: RRSI: Regularized Recursive Self-Improvement of Agent Harnesses]] — "Meta-Harness adds only 0.9 OOD and AHE and TTHE finish below the unevolved harness."
 - [[Source Notes/notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments|Notes on: StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments]] — "The authors critique Meta-Harness, which uses held-out sets for text classification and math"
 - [[Source Notes/notes-on-transharness-from-benchmark-overfitting-to-transferable-harness-evolution|Notes on: TransHarness: From Benchmark Overfitting to Transferable Harness Evolution]] — "Meta-Harness gains 2.0 points on the independent evolution set but loses 4.1 points on DeepSWE v1.1."
+- [[Evergreen Notes/regularized-selection-keeps-evolved-harnesses-from-memorizing-their-benchmarks|Regularized selection keeps evolved harnesses from memorizing their benchmarks]] — "Meta-Harness adding only 0.9 OOD"
 
 ## Relations
 

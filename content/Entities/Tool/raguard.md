@@ -2,7 +2,7 @@
 title: "RAGuard"
 ---
 
-RAGuard is a detection filter used in the data pipeline to stop real attacks.
+RAGuard is a detection filter that stops real attacks in the data pipeline.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes
@@ -14,6 +14,6 @@ RAGuard is a detection filter used in the data pipeline to stop real attacks.
 
 ## Relations
 
-No verified relations yet.
+- part of [[Entities/Method/detection-filters|detection filters]] — "detection filters like RAGuard" ([[Evergreen Notes/rag-poisoning-is-a-corpus-attack-not-a-model-failure|RAG poisoning is a corpus attack, not a model failure]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.
