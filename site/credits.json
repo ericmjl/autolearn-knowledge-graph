@@ -391,6 +391,13 @@
   "publication": "InfoQ",
   "date": "2026-02-23"
  },
+ "building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work": {
+  "title": "Building a pi-agent for Long-Horizon Tasks: Patterns That Actually Work",
+  "url": "https://martinuke0.github.io/posts/2026-09-01-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work/",
+  "authors": "Martinuke0",
+  "publication": "Martinuke0'S Blog",
+  "date": "2026-09-01"
+ },
  "building-effective-agents-anthropic": {
   "title": "Building effective agents (Anthropic)",
   "url": "https://blog.anthropic.com/building-effective-agents",
