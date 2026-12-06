@@ -42,9 +42,13 @@ Run a sufficiency check before generation, retrieve or re-rank context when the 
 ## Entities mentioned
 
 - [[Entities/Concept/confidence|confidence]] (Concept)
+- [[Entities/Concept/relevance-scores|relevance scores]] (Concept)
 - [[Entities/Concept/sufficiency-gates|Sufficiency gates]] (Concept)
 - [[Entities/Method/autorater|autorater]] (Method)
+- [[Entities/Method/logistic-regression|logistic regression]] (Method)
+- [[Entities/Method/selective-generation-step|selective generation step]] (Method)
 - [[Entities/Tool/gemma|Gemma]] (Tool)
 - [[Entities/Tool/palm-24b|PaLM-24B (FLAMe)]] (Tool)
+- [[Entities/Dataset/freshqa|FreshQA]] (Dataset)
 - [[Entities/Metric/accuracy|accuracy]] (Metric)
 - [[Entities/Metric/incorrect-answer-rate|incorrect-answer rate]] (Metric)

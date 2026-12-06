@@ -27,3 +27,17 @@ The cost of layered graphs is that the structure above capture is inferred. Dete
 ## What this builds on
 
 - [[subtle-and-spread-first-mistakes-remain-the-hardest-error-to-localize|Subtle and spread first mistakes remain the hardest error to localize]]
+
+## Entities mentioned
+
+- [[Entities/Concept/audit-aid|audit aid]] (Concept)
+- [[Entities/Concept/evidence-nodes|Evidence Nodes]] (Concept)
+- [[Entities/Concept/evidence-centered-auditing|evidence-centered auditing]] (Concept)
+- [[Entities/Concept/trace-graphs|Trace graphs]] (Concept)
+- [[Entities/Concept/trace-records|Trace Records]] (Concept)
+- [[Entities/Concept/workflow-nodes|Workflow Nodes]] (Concept)
+- [[Entities/Method/claim-centric-auditing|claim-centric auditing]] (Method)
+- [[Entities/Method/sidecar-tracer|sidecar tracer]] (Method)
+- [[Entities/Tool/ledger|LEDGER]] (Tool)
+- [[Entities/Tool/tracer-agent|tracer agent]] (Tool)
+- [[Entities/Dataset/telbench-drift|TELBench/DRIFT]] (Dataset)

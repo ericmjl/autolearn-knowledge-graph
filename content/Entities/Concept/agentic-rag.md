@@ -2,7 +2,7 @@
 title: "Agentic RAG"
 ---
 
-Agentic RAG is a retrieval approach that defers the retrieval decision to runtime, turning retrieval into an adaptive search policy with a planner, heterogeneous backends, MCP servers, memory, and a sufficiency gate.
+Agentic RAG is a retrieval approach that defers the retrieval decision to runtime: a planner decomposes the question, retrieval fans out across heterogeneous backends, and short- and long-term memory carry state across turns, bounded by a budget and stop contract.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

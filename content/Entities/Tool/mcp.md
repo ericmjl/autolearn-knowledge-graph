@@ -5,7 +5,7 @@ title: "MCP"
 MCP (Model Context Protocol) is a tool-discovery and tool-composition protocol that lets agents discover capabilities and mix tools from different sources; its tool returns are external-text inputs that pass through an ingest path.
 
 **Type:** Tool  
-**Mentioned in:** 18 notes
+**Mentioned in:** 19 notes
 
 ## Notes that mention it
 
@@ -27,6 +27,7 @@ MCP (Model Context Protocol) is a tool-discovery and tool-composition protocol t
 - [[Source Notes/notes-on-what-your-agent-sandbox-can-reach-by-default-workos|Notes on: What your agent sandbox can reach by default — WorkOS]] — "file tools, MCP servers, and hooks run on the host"
 - [[Evergreen Notes/scale-sets-the-wiki-versus-rag-crossover|Scale sets the wiki-versus-RAG crossover]] — "At enterprise scale the catalog is the structurally equivalent layer: curated summaries, lineage, certification status, freshness propagation, and RBAC, connected to LLMs via MCP or API."
 - [[Evergreen Notes/short-lived-task-scoped-credentials-beat-standing-keys-at-the-tool-boundary|Short-lived task-scoped credentials beat standing keys at the tool boundary]] — "MCP standardizes transports and an OAuth resource-server boundary"
+- [[Evergreen Notes/token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows|Token efficiency comes from removing avoidable work, not from smaller context windows]] — "pruning MCP registrations the agent never calls"
 
 ## Relations
 

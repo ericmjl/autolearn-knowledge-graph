@@ -2,7 +2,7 @@
 title: "centralized coordination"
 ---
 
-Centralized coordination is a multi-agent coordination approach that improves performance on genuinely parallel tasks by over 80 percent versus a single agent.
+Centralized coordination is a multi-agent coordination pattern in which an orchestrator coordinates agents; it improves genuinely parallel tasks by over 80 percent.
 
 **Type:** Method  
 **Mentioned in:** 4 notes

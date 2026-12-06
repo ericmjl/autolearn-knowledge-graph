@@ -35,8 +35,15 @@ Define the acceptance standard with a named reviewer before the trial, budget ru
 
 ## Entities mentioned
 
+- [[Entities/Concept/freed-hour-math|freed-hour math]] (Concept)
+- [[Entities/Concept/human-judgment|human judgment]] (Concept)
+- [[Entities/Concept/ownership|ownership]] (Concept)
+- [[Entities/Concept/payroll|payroll]] (Concept)
 - [[Entities/Concept/quarter-rule|Quarter Rule]] (Concept)
+- [[Entities/Concept/review|review]] (Concept)
+- [[Entities/Concept/three-line-budget|three-line budget]] (Concept)
 - [[Entities/Method/abc-framework|ABC Framework]] (Method)
 - [[Entities/Tool/runtime|runtime]] (Tool)
+- [[Entities/Metric/25|25%]] (Metric)
 - [[Entities/Metric/cost-per-accepted-result|cost per accepted result]] (Metric)
 - [[Entities/Metric/cost-per-token|cost per token]] (Metric)

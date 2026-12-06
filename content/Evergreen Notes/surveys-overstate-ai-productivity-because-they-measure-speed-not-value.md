@@ -33,5 +33,9 @@ The synthesis point none of the inputs says alone: perceived uplift and realized
 
 ## Entities mentioned
 
+- [[Entities/Concept/ai-productivity|AI productivity]] (Concept)
 - [[Entities/Concept/perception-gaps|perception gaps]] (Concept)
+- [[Entities/Concept/speed|speed]] (Concept)
+- [[Entities/Concept/task-substitution|task substitution]] (Concept)
+- [[Entities/Metric/value|value]] (Metric)
 - [[Entities/Organization/metr|METR]] (Organization)

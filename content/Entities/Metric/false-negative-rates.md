@@ -5,13 +5,14 @@ title: "false-negative rates"
 False-negative rates are a metric for missed detections, used to quantify misses on open-ended traffic and long-context probe performance.
 
 **Type:** Metric  
-**Also called:** False-negative rate  
-**Mentioned in:** 2 notes
+**Also called:** False-negative rate, false-negative rate  
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-how-we-monitor-internal-coding-agents-for-misalignment|Notes on: How we monitor internal coding agents for misalignment]] — "false-negative rates on open-ended real-world traffic remain unquantified without dedicated control evaluations and red-teaming"
 - [[Source Notes/notes-on-probes-in-production|Notes on: Probes in Production]] — "reducing long-context false-negative rate to 1.7%"
+- [[Evergreen Notes/threshold-tuning-survives-rare-failures-only-with-deliberate-oversampling|Threshold tuning survives rare failures only with deliberate oversampling]] — "without enough failures in the set, the false-negative rate is invisible"
 
 ## Relations
 

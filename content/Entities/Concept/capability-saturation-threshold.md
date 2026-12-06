@@ -2,7 +2,7 @@
 title: "capability-saturation threshold"
 ---
 
-A capability-saturation threshold is an empirical threshold, roughly 45% baseline performance, that predicts the sign of multi-agent gains.
+A capability-saturation threshold is an empirical baseline level, roughly 45%, above which multi-agent coordination predicts zero-to-negative gains.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

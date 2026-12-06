@@ -2,6 +2,8 @@
 title: "verifier pass rate"
 ---
 
+Verifier pass rate is a measure used to build the evolution pool for harness evolution, alongside baseline failure mode and baseline score.
+
 **Type:** Metric  
 **Mentioned in:** 2 notes
 

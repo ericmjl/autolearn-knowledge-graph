@@ -2,7 +2,7 @@
 title: "property-based tests"
 ---
 
-Property-based tests are a kind of agent test used to check what must never happen.
+Property-based tests are agent-testing checks for what must never happen, using tools such as fast-check, Hypothesis and proptest.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

@@ -5,11 +5,12 @@ title: "Tool Search Tool"
 Tool Search Tool is a method for on-demand discovery of tool definitions, with defer_loading, that cuts token usage and improves MCP evaluation accuracy.
 
 **Type:** Method  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-introducing-advanced-tool-use-for-claude|Notes on: Introducing advanced tool use for Claude]] — "Tool Search Tool (on-demand discovery of tool definitions, with defer_loading)"
+- [[Evergreen Notes/tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation|Tool definitions are a three-layer problem: discovery, execution, and invocation]] — "Tool Search Tool defers loading so only ~500 tokens of the search tool and three to five relevant tools (~3K tokens) sit in context"
 
 ## Relations
 

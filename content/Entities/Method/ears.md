@@ -2,7 +2,7 @@
 title: "EARS"
 ---
 
-EARS is a method that reframes sub-agent abstention in centralized multi-agent systems as an inter-agent communication protocol, where a sub-agent returns a structured abstention category and rationale that the coordinator can act on. It calibrates LLM-as-a-Judge models on a human-annotated seed set and applies a unanimous-agreement ensemble of curation judges to production interactions.
+EARS is a method that reframes sub-agent abstention in centralized multi-agent systems as an inter-agent communication protocol, returning a structured abstention category and rationale that a coordinator can act on.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

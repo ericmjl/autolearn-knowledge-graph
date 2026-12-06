@@ -2,6 +2,8 @@
 title: "independent agents"
 ---
 
+Independent agents are a multi-agent arrangement that amplifies errors relative to centralized coordination, with 17x error amplification reported against over 80 percent gains from centralized coordination on genuinely parallel tasks.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

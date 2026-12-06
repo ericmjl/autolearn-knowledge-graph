@@ -32,3 +32,8 @@ Use a token-level reference-delta detector when long-form RAG output mixes faith
 ## How it relates
 
 - Extends [[sentence-level-judgments-detect-when-grounded-agents-misread-context|Sentence-level judgments detect when grounded agents misread context]]: Note A builds on Note B’s sentence-level misread detection by adding token-level localization of ungrounded spans.
+
+## Entities mentioned
+
+- [[Entities/Method/cortex|CORTEX]] (Method)
+- [[Entities/Method/label-persistence-smoothing|label-persistence smoothing]] (Method)

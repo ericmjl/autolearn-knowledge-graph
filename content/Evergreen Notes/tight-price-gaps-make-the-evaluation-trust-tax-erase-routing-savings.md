@@ -34,3 +34,7 @@ The price question gets answered from opposite sides when the two notes are read
 ## Referenced by
 
 - Extended by [[a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie|A routing audit trail must be re-verified or it reports a lie]]: A builds on B’s price-gap/verification-cost ledger and adds the audit-trail re-verification requirement.
+
+## Entities mentioned
+
+- [[Entities/Organization/fiddler-ai|Fiddler AI]] (Organization)

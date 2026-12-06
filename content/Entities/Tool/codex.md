@@ -5,7 +5,7 @@ title: "Codex"
 Codex is a coding-agent harness that abstracts across behavioral history, evaluated on benchmarks such as Terminal-Bench-2 and Harness-Bench.
 
 **Type:** Tool  
-**Mentioned in:** 11 notes
+**Mentioned in:** 12 notes
 
 ## Notes that mention it
 
@@ -15,6 +15,7 @@ Codex is a coding-agent harness that abstracts across behavioral history, evalua
 - [[Source Notes/notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents|Notes on: Compaction Laundering: Provenance Destruction in Context-Compacting Coding Agents]] — "four role-typed harnesses (Codex, Gemini CLI, Qwen Code, Continue)"
 - [[Source Notes/notes-on-from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents|Notes on: From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents]] — "Codex abstracts across behavioral history"
 - [[Source Notes/notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows|Notes on: Harness-Bench: Evaluating Agent Harnesses across Models and Realistic Workflows]] — "OpenCode exceeds Codex by 13.5 points in full-credit attainment with GLM-5.3."
+- [[Source Notes/notes-on-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents|Notes on: LEDGER: Claim-to-Evidence Trace Graphs for Auditing LLM Agents]] — "Trace Records come from deterministic transcript parsing and hook-event logs (Codex SessionStart, UserPromptSubmit, PreToolUse, PostToolUse, PermissionRequest, Stop)."
 - [[Source Notes/notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed|Notes on: OpenAI’s August fix for theft of reasoning traces was quickly bypassed]] — "agentic tools like Codex let users switch models mid-session"
 - [[Source Notes/notes-on-when-the-ai-agent-can-edit-the-evidence-workos|Notes on: When the AI agent can edit the evidence — WorkOS]] — "In the Codex experiments the session kept working after its JSONL file was deleted, and none of the later activity showed up in a new trace file."
 - [[Source Notes/notes-on-where-do-deep-research-agents-go-wrong-span-level-error-localization-in-agent-trajectories|Notes on: Where Do Deep-Research Agents Go Wrong? Span-Level Error Localization in Agent Trajectories]] — "generic auditing frameworks such as Codex and Claude Code"

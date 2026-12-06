@@ -2,7 +2,7 @@
 title: "ABC Framework"
 ---
 
-The ABC Framework is a method that separates human judgment, shared expert work and routine operations to narrow the role.
+The ABC Framework is a method that separates human judgment, shared expert work and routine operations to narrow an agent's role.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

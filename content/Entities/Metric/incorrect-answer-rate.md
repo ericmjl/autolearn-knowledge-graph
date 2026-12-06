@@ -2,7 +2,7 @@
 title: "incorrect-answer rate"
 ---
 
-Incorrect-answer rate is a metric for how often a model gives an incorrect answer, reported for no-context and insufficient-context questions.
+Incorrect-answer rate is the share of questions answered incorrectly; for Gemma it rises from 10.2% with no context to 66.1% with insufficient context.
 
 **Type:** Metric  
 **Mentioned in:** 3 notes

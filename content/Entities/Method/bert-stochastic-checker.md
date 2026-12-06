@@ -5,12 +5,13 @@ title: "BERT stochastic checker"
 A BERT stochastic checker is a method that detects hallucinations by regenerating an answer and flagging sentences that vary across stochastic samples.
 
 **Type:** Method  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-detect-hallucinations-for-rag-based-systems-amazon-web-services|Notes on: Detect hallucinations for RAG-based systems \| Amazon Web Services]] — "A BERT stochastic checker detects hallucinations by comparing the original answer against N stochastic resamples."
 - [[Evergreen Notes/sentence-level-judgments-detect-when-grounded-agents-misread-context|Sentence-level judgments detect when grounded agents misread context]] — "the BERT stochastic checker scored 0.76 accuracy and 0.90 recall at N+1 calls by regenerating the answer and flagging sentences that vary across generations"
+- [[Evergreen Notes/token-level-detection-with-nli-explanation-beats-sentence-level-judging-at-production|Token-level detection with NLI explanation beats sentence-level judging at production volume]] — "with the BERT stochastic checker as a recall-heavy oracle at N+1 calls"
 
 ## Relations
 

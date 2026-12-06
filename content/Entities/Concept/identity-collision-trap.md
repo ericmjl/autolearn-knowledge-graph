@@ -2,6 +2,8 @@
 title: "identity-collision trap"
 ---
 
+The identity-collision trap is a failure mode in which the same tasks are used for search and reporting, so gains reflect adaptation to instances rather than reusable design.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

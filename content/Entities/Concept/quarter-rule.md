@@ -2,7 +2,7 @@
 title: "Quarter Rule"
 ---
 
-The Quarter Rule flags an agent for review when checking its work takes more than 25 percent of the hours it returns.
+The Quarter Rule flags an agent for review when checking its work takes more than 25% of the hours it returns.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

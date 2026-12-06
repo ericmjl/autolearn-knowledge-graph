@@ -34,3 +34,18 @@ A rare-failure decision model tuned on natural traffic hides exactly the failure
 ## Referenced by
 
 - Extended by [[recalibrated-judges-hold-on-current-traffic-the-holdout-cannot-certify-hidden-failures|Recalibrated judges hold on current traffic; the holdout cannot certify hidden failures]]: Note A builds on Note B’s oversampling/threshold-tuning point by adding recalibration, validation-split selection, paired intervals, and hidden-failure limits.
+
+## Entities mentioned
+
+- [[Entities/Concept/confusion-matrix|confusion matrix]] (Concept)
+- [[Entities/Concept/holdout|holdout]] (Concept)
+- [[Entities/Concept/natural-production-distribution|natural production distribution]] (Concept)
+- [[Entities/Concept/rebalanced-data|rebalanced data]] (Concept)
+- [[Entities/Method/platt-scaling|Platt scaling]] (Method)
+- [[Entities/Method/stratified-cross-validation|Stratified cross-validation]] (Method)
+- [[Entities/Method/threshold-tuning|threshold tuning]] (Method)
+- [[Entities/Tool/mlflow|MLflow]] (Tool)
+- [[Entities/Dataset/calibration-set|calibration set]] (Dataset)
+- [[Entities/Metric/chance-corrected-kappa|chance-corrected kappa]] (Metric)
+- [[Entities/Metric/false-negative-rates|false-negative rates]] (Metric)
+- [[Entities/Metric/raw-accuracy|raw accuracy]] (Metric)

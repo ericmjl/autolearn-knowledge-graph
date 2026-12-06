@@ -2,8 +2,6 @@
 title: "cost per token"
 ---
 
-Cost per token is a token-cost measure, contrasted with cost per accepted result as the unit to manage.
-
 **Type:** Metric  
 **Mentioned in:** 3 notes
 

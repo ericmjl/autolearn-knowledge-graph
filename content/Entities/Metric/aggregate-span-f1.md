@@ -2,6 +2,8 @@
 title: "aggregate span F1"
 ---
 
+Aggregate span F1 is a span-level metric used to score failed trajectories; first-error accuracy stays much lower than it.
+
 **Type:** Metric  
 **Mentioned in:** 2 notes
 

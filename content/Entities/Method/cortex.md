@@ -5,11 +5,12 @@ title: "CORTEX"
 CORTEX is a post-hoc, token-level hallucination detection method for retrieval-augmented generation (RAG). It compares internal representations of a separate open-weight LLM under paired inputs with and without retrieved references, encoding the reference-induced delta as token-level features with attention-based residual and label-persistence smoothing.
 
 **Type:** Method  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations|Notes on: CORTEX: Token-Level Hallucination Detection in RAG via Comparative Internal Representations]] — "CORTEX is a post-hoc, token-level hallucination detection method for retrieval-augmented generation (RAG)."
+- [[Evergreen Notes/token-level-reference-deltas-localize-misreads-sentence-level-judges-only-flag|Token-level reference deltas localize misreads sentence-level judges only flag]] — "CORTEX feeds the same answer to a separate open-weight LLM with and without the retrieved references"
 
 ## Relations
 

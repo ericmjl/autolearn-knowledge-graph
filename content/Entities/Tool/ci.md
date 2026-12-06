@@ -2,7 +2,7 @@
 title: "CI"
 ---
 
-CI is continuous integration that runs eval gates and checks on pull requests, failing builds when pass rate drops below a bar or drift cards go stale.
+CI is the continuous-integration step that runs eval and test checks and rejects or fails builds when gates are not met.
 
 **Type:** Tool  
 **Mentioned in:** 6 notes

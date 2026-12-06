@@ -2,7 +2,7 @@
 title: "Paper entities"
 ---
 
-156 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
+159 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Paper/ai-agents-that-matter|AI Agents That Matter]] (4): AI Agents That Matter is a paper arguing that current agent benchmarks focus narrowly on accuracy, making state-of-the-art agents needlessly complex and costly.
 - [[Entities/Paper/software-agent|Software agent]] (4): Software agent is a program that acts for a user or another program with authority to decide appropriate action; it is autonomous, goal-directed, and persistent.
@@ -61,6 +61,7 @@ title: "Paper entities"
 - [[Entities/Paper/camel|CaMeL]] (1)
 - [[Entities/Paper/can-we-trust-llm-judges|Can We Trust LLM Judges]] (1)
 - [[Entities/Paper/capable-language-models-can-outgrow-the-benefits-of-collaboration|Capable language models can outgrow the benefits of collaboration]] (1)
+- [[Entities/Paper/chroma-s-context-rot-report|Chroma's context-rot report]] (1)
 - [[Entities/Paper/chrome-s-guidance|Chrome's guidance]] (1): Chrome's guidance is a paper that recommends expert-labeled data, a fresh holdout, and measuring human-human agreement first.
 - [[Entities/Paper/claude-cookbook|Claude Cookbook]] (1): The Claude Cookbook is a paper on context engineering that argues long-running agents fail two ways and presents first-party primitives for compaction and tool-result clearing.
 - [[Entities/Paper/co-evolving-harnesses-and-models|Co-Evolving Harnesses and Models]] (1)
@@ -87,6 +88,7 @@ title: "Paper entities"
 - [[Entities/Paper/generative-agents-smallville|Generative Agents Smallville]] (1): Generative Agents Smallville is a paper showing open-ended emergence in a controlled sandbox.
 - [[Entities/Paper/gold-drift-guide|gold drift guide]] (1): The gold drift guide is a paper describing three signals that catch gold-set drift: blind-relabel flip rate under 8 percent, Jensen-Shannon divergence under 0.4, and kappa decay under 0.05.
 - [[Entities/Paper/google-deepmind-s-december-2025-study|Google DeepMind's December 2025 study]] (1): Google DeepMind's December 2025 study is a paper that ran 180 controlled configurations across five architectures and three model families to measure multi-agent performance and coordination costs.
+- [[Entities/Paper/google-research-scaling-study|Google Research scaling study]] (1): The Google Research scaling study is a paper reporting task-level evidence that parallelizable structured domains such as Finance Agent reach +80.8% with centralized coordination, while sequential PlanCraft planning degrades 39-70% across variants.
 - [[Entities/Paper/google-s-site-reliability-engineering-book|Google's Site Reliability Engineering book]] (1): Google's Site Reliability Engineering book is a book that warns how retry layers multiply attempts, so one action can become many.
 - [[Entities/Paper/grounding-note|Grounding note]] (1): A grounding note is a paper describing per-failure-mode scoring that shows what broke after a response is generated.
 - [[Entities/Paper/hamel-husain-s-2025-survey|Hamel Husain's 2025 survey]] (1)
@@ -107,6 +109,7 @@ title: "Paper entities"
 - [[Entities/Paper/mcp-security-paper|MCP security paper]] (1): The MCP security paper is a paper whose authors propose a gateway architecture that interposes a single enforcement point between agents and MCP servers and applies five control categories there.
 - [[Entities/Paper/metr-and-redwood-investigation|METR and Redwood investigation]] (1)
 - [[Entities/Paper/metr-trial|METR trial]] (1)
+- [[Entities/Paper/mit-media-lab-controlled-study|MIT Media Lab controlled study]] (1): The MIT Media Lab controlled study is a Nature Machine Intelligence (2026) study that holds task prompts, tools, and per-system compute budgets constant while varying coordination structure and model capability, finding that single-agent baseline strength predicts whether coordination helps.
 - [[Entities/Paper/model-routing-as-an-eval-problem|Model Routing as an Eval Problem]] (1)
 - [[Entities/Paper/more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test-time-compute-in-multi-agent-llms|More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs]] (1)
 - [[Entities/Paper/norman-et-al.|Norman et al.]] (1): Norman et al. is a paper that studied 21 judges from nine providers across 541,000 individual judgements and found raw agreement overstates chance-corrected discriminative ability by 33-41 percentage points.

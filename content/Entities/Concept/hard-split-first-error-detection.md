@@ -2,6 +2,8 @@
 title: "hard-split first-error detection"
 ---
 
+Hard-split first-error detection is a release-gating criterion used instead of aggregate pass^k, alongside auditing claims and dependencies rather than spans.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

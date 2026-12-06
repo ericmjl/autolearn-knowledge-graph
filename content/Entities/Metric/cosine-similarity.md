@@ -5,11 +5,12 @@ title: "cosine similarity"
 Cosine similarity is a metric that scores semantic similarity between embeddings of context and answer; 1 minus the similarity is used as the hallucination score.
 
 **Type:** Metric  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-detect-hallucinations-for-rag-based-systems-amazon-web-services|Notes on: Detect hallucinations for RAG-based systems \| Amazon Web Services]] — "Semantic similarity uses cosine similarity between embeddings of context and answer (1 minus the similarity as the hallucination score)."
+- [[Evergreen Notes/the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal|The focused-vs-full prompt gap is the metric that tells you which tokens carry signal]] — "Cosine similarity of question and needle, averaged across five embedding models, steepens the degradation curve"
 
 ## Relations
 

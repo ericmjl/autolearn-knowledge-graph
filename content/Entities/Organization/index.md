@@ -2,7 +2,7 @@
 title: "Organization entities"
 ---
 
-110 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
+111 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Organization/anthropic|Anthropic]] (45): Anthropic is an organization that publishes guidance and studies on agentic systems, covering compaction, tool design, and AI assistance.
 - [[Entities/Organization/openai|OpenAI]] (31)
@@ -14,7 +14,7 @@ title: "Organization entities"
 - [[Entities/Organization/braintrust|Braintrust]] (4)
 - [[Entities/Organization/github|GitHub]] (4): GitHub is an organization associated with public repositories, pull requests, transcripts and messages.
 - [[Entities/Organization/google-deepmind|Google DeepMind]] (4)
-- [[Entities/Organization/google-research|Google Research]] (4): Google Research is an organization that studies agent systems and retrieval-augmented generation, running controlled evaluations of agent configurations and building LLM-based autoraters for context sufficiency.
+- [[Entities/Organization/google-research|Google Research]] (4): Google Research is an organization that studies agent systems and retrieval-augmented generation, including controlled evaluations of agent configurations and arguments that context sufficiency, not relevance, should be measured in RAG.
 - [[Entities/Organization/aws|AWS]] (3): AWS is an organization that built Firecracker for Lambda and describes a nine-stage, multi-level evaluation framework for production agents.
 - [[Entities/Organization/hugging-face|Hugging Face]] (3)
 - [[Entities/Organization/kong|Kong]] (3): Kong is an organization that uses a three-agent identify-fix-verify workflow, with an orchestrator, fixer, and cheap verifier, to address flaky tests.
@@ -28,6 +28,7 @@ title: "Organization entities"
 - [[Entities/Organization/asana|Asana]] (2): Asana is an organization that builds custom, customer-feedback-driven benchmarks to choose models for each call type in one agent execution, then grades them with a four-stage pipeline reporting cost, latency, and correctness.
 - [[Entities/Organization/beaker|Beaker]] (2): Beaker is an organization that reviews AI benchmarks, comparing task instructions, grading rules, and source files to flag errors.
 - [[Entities/Organization/blaxel|Blaxel]] (2): Blaxel is an organization behind a source on agent sandbox egress control and outbound allow-listing, measuring computer-use agent exfiltration success up to 85%.
+- [[Entities/Organization/chroma|Chroma]] (2)
 - [[Entities/Organization/cloudflare|Cloudflare]] (2): Cloudflare is an organization that proposes the Agent Access Model and builds an Agent Identity Broker that mints short-lived, task-scoped credentials at dispatch.
 - [[Entities/Organization/cresta|Cresta]] (2): Cresta is an organization whose forward-deployed team evaluates customer-experience agents at scale by pairing conversation transcripts with layered deterministic and LLM evaluators.
 - [[Entities/Organization/cursor|Cursor]] (2)
@@ -40,7 +41,7 @@ title: "Organization entities"
 - [[Entities/Organization/langfuse|Langfuse]] (2)
 - [[Entities/Organization/managed-code|Managed Code]] (2): Managed Code is an organization whose 2026 write-up reports that heavy agentic setups can cost more than the humans they replace and argues for scoping agents to bounded, verifiable tasks and measuring cost per accepted result.
 - [[Entities/Organization/microsoft|Microsoft]] (2)
-- [[Entities/Organization/mit-media-lab|MIT Media Lab]] (2)
+- [[Entities/Organization/mit-media-lab|MIT Media Lab]] (2): MIT Media Lab is an organization that reports a controlled experiment on multi-agent coordination, holding task prompts, tools, and per-system compute budgets constant while varying coordination structure and model capability.
 - [[Entities/Organization/qodo|Qodo]] (2): Qodo is an organization that built a new agentic eval framework to better capture gains on longer, more complex tasks.
 - [[Entities/Organization/strongdm|StrongDM]] (2): StrongDM is an organization that runs a Level 5 pipeline and treats validation scenarios as holdout sets stored outside the codebase, evaluated by a separate system asking whether a real user got what they came for.
 - [[Entities/Organization/sygentai|SygentAI]] (2)
@@ -59,7 +60,6 @@ title: "Organization entities"
 - [[Entities/Organization/arize-ai|Arize AI]] (1): Arize AI is an organization that explains evaluation drift, the failure mode where the instrument stops measuring the behavior the team cares about while the system under test may not have changed at all.
 - [[Entities/Organization/armo|ARMO]] (1): ARMO is an organization that argues behavioral baselines structurally fail for AI agents on Kubernetes and that intent drift must be detected at runtime.
 - [[Entities/Organization/arthur-ai|Arthur AI]] (1): Arthur AI is an organization that argues the highest-value regression test dataset for an AI agent comes from production failures, not handcrafted synthetic prompts.
-- [[Entities/Organization/chroma|Chroma]] (1)
 - [[Entities/Organization/claude-ecosystem|Claude ecosystem]] (1)
 - [[Entities/Organization/codexical|Codexical]] (1)
 - [[Entities/Organization/composo-blog|Composo Blog]] (1)
@@ -67,6 +67,7 @@ title: "Organization entities"
 - [[Entities/Organization/deepmind|DeepMind]] (1)
 - [[Entities/Organization/ellis-institute-tübingen|ELLIS Institute Tübingen]] (1)
 - [[Entities/Organization/epsilla|Epsilla]] (1)
+- [[Entities/Organization/fiddler-ai|Fiddler AI]] (1)
 - [[Entities/Organization/frontier-model-forum|Frontier Model Forum]] (1): Frontier Model Forum is an information-sharing channel through which OpenAI shared findings so other frontier developers and public-sector partners could look for similar activity.
 - [[Entities/Organization/gemini-family|Gemini family]] (1)
 - [[Entities/Organization/glean|Glean]] (1): Glean is an organization that layers lexical retrieval and dense embeddings over a proprietary knowledge graph.

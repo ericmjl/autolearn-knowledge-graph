@@ -32,3 +32,13 @@ The soft spot is quality. Process signals (output tokens per call, turn counts p
 ## How it relates
 
 - Extends [[agentic-workflows-trade-latency-and-cost-for-performance|Agentic workflows trade latency and cost for performance]]: Note A builds on Note B’s performance-for-latency/cost trade and adds a mechanism for making the cost side manageable.
+
+## Entities mentioned
+
+- [[Entities/Concept/agentic-workflows|agentic workflows]] (Concept)
+- [[Entities/Concept/effective-tokens|Effective Tokens]] (Concept)
+- [[Entities/Concept/raw-token-counts|raw token counts]] (Concept)
+- [[Entities/Tool/haiku|Haiku]] (Tool)
+- [[Entities/Tool/mcp|MCP]] (Tool)
+- [[Entities/Tool/opus|Opus]] (Tool)
+- [[Entities/Tool/sonnet|Sonnet]] (Tool)

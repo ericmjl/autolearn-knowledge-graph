@@ -38,8 +38,13 @@ This extends the sufficiency-gate evergreen rather than duplicating it. That not
 ## Entities mentioned
 
 - [[Entities/Concept/agentic-rag|Agentic RAG]] (Concept)
+- [[Entities/Concept/false-pass-regime|false-pass regime]] (Concept)
 - [[Entities/Concept/max_hops|MAX_HOPS]] (Concept)
+- [[Entities/Concept/multi-hop-retrieval-loops|Multi-hop retrieval loops]] (Concept)
 - [[Entities/Concept/short--and-long-term-memory|short- and long-term memory]] (Concept)
 - [[Entities/Concept/sufficiency-gates|Sufficiency gates]] (Concept)
+- [[Entities/Concept/two-stage-gate|two-stage gate]] (Concept)
+- [[Entities/Method/cheap-classifier|cheap classifier]] (Method)
 - [[Entities/Method/standard-rag|Standard RAG]] (Method)
+- [[Entities/Tool/sql-warehouses|SQL warehouses]] (Tool)
 - [[Entities/Metric/hops-per-query|hops per query]] (Metric)

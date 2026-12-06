@@ -2,6 +2,8 @@
 title: "decisive-failure story"
 ---
 
+The decisive-failure story is the idea that a failed run derails at one visible step, contrasted with sparser, implicit errors buried in longer trajectories.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

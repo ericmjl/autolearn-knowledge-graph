@@ -5,7 +5,7 @@ title: "calibration set"
 A calibration set is a frozen, human-labeled dataset used to validate and recalibrate an LLM-as-judge; its size depends on the label marginals.
 
 **Type:** Dataset  
-**Mentioned in:** 9 notes
+**Mentioned in:** 10 notes
 
 ## Notes that mention it
 
@@ -18,6 +18,7 @@ A calibration set is a frozen, human-labeled dataset used to validate and recali
 - [[Source Notes/notes-on-how-to-correctly-report-llm-as-a-judge-evaluations|Notes on: How to Correctly Report LLM-as-a-Judge Evaluations]] — "The judge's sensitivity q1 and specificity q0 are estimated from a calibration set where both the human label and the LLM judgment are observable"
 - [[Source Notes/notes-on-llm-judge-calibration-measure-correct-and-report-mlflow|Notes on: LLM Judge Calibration: Measure, Correct and Report \| MLflow]] — "a deliberately built human-labeled calibration set"
 - [[Source Notes/notes-on-llm-judge-groundedness-evaluation-calibration-protocol|Notes on: LLM Judge Groundedness Evaluation Calibration Protocol]] — "The calibration set should preserve naturally occurring cases and add one controlled answer-causal contradiction while retaining the original evidence."
+- [[Evergreen Notes/threshold-tuning-survives-rare-failures-only-with-deliberate-oversampling|Threshold tuning survives rare failures only with deliberate oversampling]] — "only when the calibration set oversamples them"
 
 ## Relations
 
@@ -25,6 +26,7 @@ A calibration set is a frozen, human-labeled dataset used to validate and recali
 - depended on by [[Entities/Concept/corrected-estimator|corrected estimator]] — "The judge's sensitivity q1 and specificity q0 are estimated from a calibration set where both the human label and the LLM judgment are observable; with the true values known, the corrected estimator is unbiased" ([[Source Notes/notes-on-how-to-correctly-report-llm-as-a-judge-evaluations|Notes on: How to Correctly Report LLM-as-a-Judge Evaluations]])
 - depended on by [[Entities/Metric/sensitivity-q1|sensitivity q1]] — "The judge's sensitivity q1 and specificity q0 are estimated from a calibration set where both the human label and the LLM judgment are observable" ([[Source Notes/notes-on-how-to-correctly-report-llm-as-a-judge-evaluations|Notes on: How to Correctly Report LLM-as-a-Judge Evaluations]])
 - depended on by [[Entities/Metric/specificity-q0|specificity q0]] — "The judge's sensitivity q1 and specificity q0 are estimated from a calibration set where both the human label and the LLM judgment are observable" ([[Source Notes/notes-on-how-to-correctly-report-llm-as-a-judge-evaluations|Notes on: How to Correctly Report LLM-as-a-Judge Evaluations]])
+- depended on by [[Entities/Method/threshold-tuning|threshold tuning]] — "Threshold tuning survives rare failures only when the calibration set oversamples them" ([[Evergreen Notes/threshold-tuning-survives-rare-failures-only-with-deliberate-oversampling|Threshold tuning survives rare failures only with deliberate oversampling]])
 - has part [[Entities/Concept/human-reviewer-corrections|human reviewer corrections]] — "Human reviewer corrections ('the eval said this was fine, it was not fine') go back into the calibration set" ([[Source Notes/notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog|Notes on: Eval Drift: Why Your LLM Evaluations Stop Working (And How to Detect It) \| Composo Blog]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

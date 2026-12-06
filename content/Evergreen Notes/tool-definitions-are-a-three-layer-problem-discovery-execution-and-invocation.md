@@ -32,3 +32,14 @@ Start with the largest bottleneck. For context bloat, defer discovery; for large
 ## How it relates
 
 - Extends [[tool-design-deserves-prompt-engineering-attention|Tool design deserves prompt-engineering attention]]: Note A explicitly builds on Note B's qualitative rule by adding a quantitative three-layer stack and measured token/accuracy effects.
+
+## Entities mentioned
+
+- [[Entities/Method/programmatic-tool-calling|Programmatic Tool Calling]] (Method)
+- [[Entities/Method/tool-search-tool|Tool Search Tool]] (Method)
+- [[Entities/Method/tool-use-examples|Tool Use Examples]] (Method)
+- [[Entities/Tool/json-schema|JSON Schema]] (Tool)
+- [[Entities/Tool/opus-4|Opus 4]] (Tool)
+- [[Entities/Tool/opus-4.5|Opus 4.5]] (Tool)
+- [[Entities/Dataset/gia-benchmarks|GIA benchmarks]] (Dataset)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)

@@ -37,6 +37,11 @@ An agent loop benefits the same way: a unit-scope check inside the loop, a struc
 
 ## Entities mentioned
 
+- [[Entities/Concept/agent-loop|agent loop]] (Concept)
+- [[Entities/Concept/eval-layer|eval layer]] (Concept)
+- [[Entities/Concept/single-test-mistake|single-test mistake]] (Concept)
+- [[Entities/Concept/test-scopes|Test scopes]] (Concept)
+- [[Entities/Concept/unit-scope-check|unit-scope check]] (Concept)
 - [[Entities/Method/b-testing|A/B testing]] (Method)
 - [[Entities/Method/layered-evals|layered evals]] (Method)
 - [[Entities/Tool/ci|CI]] (Tool)

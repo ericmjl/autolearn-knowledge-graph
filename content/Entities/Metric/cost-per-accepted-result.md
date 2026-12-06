@@ -2,7 +2,7 @@
 title: "cost per accepted result"
 ---
 
-Cost per accepted result is the unit used to manage agent spend, rising as acceptance falls, rather than cost per token.
+Cost per accepted result is the unit of accounting for agent spend, measured per accepted task rather than per token; it rises as acceptance falls.
 
 **Type:** Metric  
 **Mentioned in:** 4 notes

@@ -6,7 +6,7 @@ LLM-as-a-judge is a method where a language model scores or labels outputs, used
 
 **Type:** Method  
 **Also called:** LLM judge, LLM judges, LLM-as-judge, LLM-as-judge pipeline  
-**Mentioned in:** 54 notes
+**Mentioned in:** 55 notes
 
 ## Notes that mention it
 
@@ -64,6 +64,7 @@ LLM-as-a-judge is a method where a language model scores or labels outputs, used
 - [[Evergreen Notes/purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria|Purpose-built SLM judges beat LLM judges at high volume and stable criteria]] — "Purpose-built SLM judges beat LLM judges at high volume and stable criteria"
 - [[Evergreen Notes/real-deployment-resources-make-audit-transcripts-harder-to-spot-as-synthetic|Real deployment resources make audit transcripts harder to spot as synthetic]] — "an LLM judge is repeatedly asked to rank an eval transcript against a deployment transcript"
 - [[Evergreen Notes/small-tuned-evaluators-carry-the-per-call-layer-tolerance-is-a-recall-number|Small tuned evaluators carry the per-call layer; tolerance is a re-measured recall number]] — "LLM-as-judge criteria drift harder than traditional ML evals"
+- [[Evergreen Notes/token-level-detection-with-nli-explanation-beats-sentence-level-judging-at-production|Token-level detection with NLI explanation beats sentence-level judging at production volume]] — "a separate LLM judge (0.75 accuracy, 0.94 precision at one call) catching the harder ones"
 
 ## Relations
 
@@ -76,10 +77,12 @@ LLM-as-a-judge is a method where a language model scores or labels outputs, used
 - depends on [[Entities/Dataset/human-labeled-examples|human-labeled examples]] — "LLM judges need calibration and seed robustness. Binary criteria and a no-prose instruction keep judge output parseable; one study found inter-rater reliability between judges ranging from 0.167 to 1.00 across random-seed replications, so calibrate the judge against human-labeled examples" ([[Source Notes/notes-on-building-a-golden-eval-dataset-from-production-traffic|Notes on: Building a Golden Eval Dataset from Production Traffic]])
 - depends on [[Entities/Tool/token-similarity-filter|token-similarity filter]] — "a token-similarity filter feeding a separate LLM judge" ([[Evergreen Notes/local-calibration-not-headline-accuracy-gates-sentence-level-grounding-judges|Local calibration, not headline accuracy, gates sentence-level grounding judges]])
 - evaluated on [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] — "LLM-as-a-judge analysis shows deliberate rejection occurs in zero cases; on SWE-Bench, no-acknowledgment rates exceed 96%" ([[Source Notes/notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity|Notes on: Agents Explore but Agents Ignore: LLMs Lack Environmental Curiosity]])
+- measured by [[Entities/Metric/accuracy|accuracy]] — "a separate LLM judge (0.75 accuracy, 0.94 precision at one call) catching the harder ones" ([[Evergreen Notes/token-level-detection-with-nli-explanation-beats-sentence-level-judging-at-production|Token-level detection with NLI explanation beats sentence-level judging at production volume]])
 - measured by [[Entities/Metric/cohen-s-kappa|Cohen's kappa]] — "running LLM-as-judge in production. A judge is not durable instrumentation: it needs a human-labeled gold-set, a monthly calibration cadence with Cohen's kappa" ([[Source Notes/notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost|Notes on: LLM-as-Judge Best Practices in 2026: Calibration, Bias, and Cost]])
 - measured by [[Entities/Metric/coverage|coverage]] — "calibrates LLM judges against human-labeled reference sets with precision, recall, and coverage" ([[Source Notes/notes-on-how-to-build-agent-evals-from-traces|Notes on: How to build agent evals from traces]])
 - measured by [[Entities/Metric/inter-rater-reliability|inter-rater reliability]] — "LLM judges need calibration and seed robustness. Binary criteria and a no-prose instruction keep judge output parseable; one study found inter-rater reliability between judges ranging from 0.167 to 1.00 across random-seed replications" ([[Source Notes/notes-on-building-a-golden-eval-dataset-from-production-traffic|Notes on: Building a Golden Eval Dataset from Production Traffic]])
 - measured by [[Entities/Metric/precision|precision]] — "calibrates LLM judges against human-labeled reference sets with precision, recall, and coverage" ([[Source Notes/notes-on-how-to-build-agent-evals-from-traces|Notes on: How to build agent evals from traces]])
+- measured by [[Entities/Metric/precision|precision]] — "a separate LLM judge (0.75 accuracy, 0.94 precision at one call) catching the harder ones" ([[Evergreen Notes/token-level-detection-with-nli-explanation-beats-sentence-level-judging-at-production|Token-level detection with NLI explanation beats sentence-level judging at production volume]])
 - measured by [[Entities/Metric/recall|recall]] — "calibrates LLM judges against human-labeled reference sets with precision, recall, and coverage" ([[Source Notes/notes-on-how-to-build-agent-evals-from-traces|Notes on: How to build agent evals from traces]])
 - part of [[Entities/Concept/minimal-production-set|minimal production set]] — "the minimal production set for evals on LLM agents: a capability suite for target scenarios, a regression suite built from incidents, trajectory checks at the tool-call level, a calibrated LLM-as-judge" ([[Source Notes/notes-on-llm-agent-evals-graders-metrics-and-release-gates|Notes on: LLM Agent Evals: Graders, Metrics, and Release Gates]])
 - contrasts with [[Entities/Method/code-based-graders|code-based graders]] — "The checklist defaults to code-based graders for objective checks, reserves LLM-as-judge for genuinely subjective assessments" ([[Evergreen Notes/a-public-headline-earns-trust-only-inside-your-own-gated-harness|A public headline earns trust only inside your own gated harness]])

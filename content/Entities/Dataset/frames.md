@@ -2,7 +2,7 @@
 title: "FRAMES"
 ---
 
-FRAMES is a multi-hop reasoning benchmark used to compare single-agent and multi-agent systems.
+FRAMES is a multi-hop reasoning benchmark used with MuSiQue 4-hop to compare single-agent and multi-agent systems under matched thinking-token budgets.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

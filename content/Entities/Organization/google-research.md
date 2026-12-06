@@ -2,7 +2,7 @@
 title: "Google Research"
 ---
 
-Google Research is an organization that studies agent systems and retrieval-augmented generation, running controlled evaluations of agent configurations and building LLM-based autoraters for context sufficiency.
+Google Research is an organization that studies agent systems and retrieval-augmented generation, including controlled evaluations of agent configurations and arguments that context sufficiency, not relevance, should be measured in RAG.
 
 **Type:** Organization  
 **Mentioned in:** 4 notes

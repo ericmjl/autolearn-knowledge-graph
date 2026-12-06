@@ -2,7 +2,7 @@
 title: "macro-F1"
 ---
 
-macro-F1 is a metric used to score detection and sufficiency systems, reported for FaithDetector and Calibrated SURE-RAG.
+macro-F1 is a metric used to score detectors, retrieval systems and model variants, reported as a percentage or 0-1 score.
 
 **Type:** Metric  
 **Also called:** macro F1  

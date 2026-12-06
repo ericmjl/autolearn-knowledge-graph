@@ -2,8 +2,6 @@
 title: "Gemma"
 ---
 
-Gemma is a model referenced in retrieval and fine-tuning experiments, where it is compared on distractor cells, insufficient-context answering, and imitation training.
-
 **Type:** Tool  
 **Mentioned in:** 5 notes
 

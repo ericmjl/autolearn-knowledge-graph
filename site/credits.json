@@ -538,6 +538,13 @@
   "publication": "arXiv.org",
   "date": "2025-03-29"
  },
+ "debugging-flaky-llm-as-a-judge-scores-in-ci": {
+  "title": "Debugging Flaky LLM-as-a-Judge Scores in CI",
+  "url": "https://qabattle.com/blog/debugging-flaky-llm-judge-scores-ci",
+  "authors": "The Testing Academy",
+  "publication": "The Testing Academy",
+  "date": "2026-07-11"
+ },
  "deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context": {
   "title": "Deeper insights into retrieval augmented generation: The role of sufficient context",
   "url": "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/",

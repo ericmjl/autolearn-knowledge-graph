@@ -2,7 +2,7 @@
 title: "semantic correctness"
 ---
 
-Semantic correctness is the property that an answer or entity is supported by evidence rather than merely plausible or syntactically valid; it cannot be promoted into a gate.
+Semantic correctness is whether an answer or entity is supported by the evidence rather than merely plausible or inferred; it is tracked for segmentation queries.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

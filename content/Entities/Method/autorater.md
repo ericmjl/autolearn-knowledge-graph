@@ -2,7 +2,7 @@
 title: "autorater"
 ---
 
-An autorater is a method used to judge whether a retrieved set supports a definitive answer, validated against human-built multi-hop gold labels rather than atomic-question benchmarks.
+An autorater is a prompted LLM that labels each query-context pair sufficient or insufficient, feeding that label into generation-time decisions about answering, retrieving more, or abstaining.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

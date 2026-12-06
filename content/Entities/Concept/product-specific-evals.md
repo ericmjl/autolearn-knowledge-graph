@@ -2,7 +2,7 @@
 title: "product-specific evals"
 ---
 
-Product-specific evals are evaluations run on every transaction by purpose-built small evaluators, checking behavior, observability, tokenomics and guardrails as runtime guardrails.
+Product-specific evals are purpose-built evaluations for a product that run on every transaction and beat generic benchmarks.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

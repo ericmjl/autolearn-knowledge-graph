@@ -2,7 +2,7 @@
 title: "PII"
 ---
 
-PII is personal data that evaluators are tuned to catch when it leaks.
+PII is personal data, including email addresses and other privacy artifacts, that can appear in agent traces and be caught by evaluators.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

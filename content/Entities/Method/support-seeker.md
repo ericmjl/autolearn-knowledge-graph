@@ -2,6 +2,8 @@
 title: "Support Seeker"
 ---
 
+Support Seeker is a method that classifies each claim's support as direct, weak, missing, or conflicting.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

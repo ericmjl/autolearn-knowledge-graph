@@ -5,7 +5,7 @@ title: "MLflow"
 MLflow is a tool for LLM evaluation and agent observability, covering continuous evaluation loops, judge calibration, and tracing agent behavior.
 
 **Type:** Tool  
-**Mentioned in:** 5 notes
+**Mentioned in:** 6 notes
 
 ## Notes that mention it
 
@@ -14,6 +14,7 @@ MLflow is a tool for LLM evaluation and agent observability, covering continuous
 - [[Source Notes/notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow|Notes on: Continuous LLM Evaluation: A Practical Guide for Production Teams \| MLflow]] — "MLflow's guide treats LLM evaluation as a continuous function of development and operations, not a release gate."
 - [[Source Notes/notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow|Notes on: Fix LLM Judge Consistency for Engineers: MVVP + MLflow \| MLflow]] — "MLflow automates the replicates, AB/BA jobs, and metric computation as logged evaluation runs."
 - [[Source Notes/notes-on-llm-judge-calibration-measure-correct-and-report-mlflow|Notes on: LLM Judge Calibration: Measure, Correct and Report \| MLflow]] — "MLflow's guide on calibrating LLM-as-a-judge"
+- [[Evergreen Notes/threshold-tuning-survives-rare-failures-only-with-deliberate-oversampling|Threshold tuning survives rare failures only with deliberate oversampling]] — "The MLflow calibration guide makes the requirement concrete"
 
 ## Relations
 

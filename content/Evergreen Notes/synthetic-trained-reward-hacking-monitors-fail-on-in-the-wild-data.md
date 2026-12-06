@@ -34,4 +34,14 @@ Build monitors on in-the-wild data, keep a stratified false-positive report visi
 ## Entities mentioned
 
 - [[Entities/Concept/in-the-wild-hacking|in-the-wild hacking]] (Concept)
+- [[Entities/Concept/in-the-wild-trajectories|In-the-wild trajectories]] (Concept)
+- [[Entities/Concept/instructed-hacking|Instructed hacking]] (Concept)
+- [[Entities/Concept/stratified-slice-false-positive-problem|Stratified-slice false-positive problem]] (Concept)
+- [[Entities/Concept/synthetic-trained-reward-hacking-monitors|Synthetic-trained reward-hacking monitors]] (Concept)
+- [[Entities/Method/grpo-resampling|GRPO resampling]] (Method)
+- [[Entities/Method/proactive-monitor-recipe|Proactive-monitor recipe]] (Method)
+- [[Entities/Method/probe-based-monitors|Probe-based monitors]] (Method)
 - [[Entities/Method/trace-and-amplify|Trace-and-Amplify]] (Method)
+- [[Entities/Method/zero-shot-llm-monitors|Zero-shot LLM monitors]] (Method)
+- [[Entities/Tool/deepseek-coder-1.3b|DeepSeek-Coder-1.3B]] (Tool)
+- [[Entities/Tool/qwen2.5-coder-1.5b|Qwen2.5-Coder-1.5B]] (Tool)

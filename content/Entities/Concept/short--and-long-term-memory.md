@@ -2,7 +2,7 @@
 title: "short- and long-term memory"
 ---
 
-Short- and long-term memory are memory mechanisms that carry state across turns.
+Short- and long-term memory are memory stores that carry state across turns, including retrieval state so later hops do not re-fetch earlier ones.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

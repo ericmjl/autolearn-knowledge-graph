@@ -2,7 +2,7 @@
 title: "human-annotated seed set"
 ---
 
-A human-annotated seed set is a dataset of 600 solvable and 602 abstention queries under a four-category taxonomy, used to calibrate LLM-as-a-Judge models.
+A human-annotated seed set of 600 solvable and 602 abstention queries, built with dual annotation and adjudication, used to calibrate LLM-as-a-Judge models.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

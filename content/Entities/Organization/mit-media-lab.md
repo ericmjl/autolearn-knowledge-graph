@@ -2,6 +2,8 @@
 title: "MIT Media Lab"
 ---
 
+MIT Media Lab is an organization that reports a controlled experiment on multi-agent coordination, holding task prompts, tools, and per-system compute budgets constant while varying coordination structure and model capability.
+
 **Type:** Organization  
 **Mentioned in:** 2 notes
 

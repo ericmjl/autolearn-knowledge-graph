@@ -2,7 +2,7 @@
 title: "TerminalBench-2"
 ---
 
-TerminalBench-2 is a benchmark of 89 Dockerized tasks that evaluates LLM agents on code translation, distributed ML setup, systems programming, bioinformatics and cryptanalysis, with binary pass/fail grading, 5 independent trials per task and long-horizon fully autonomous execution.
+TerminalBench-2 is a benchmark of 89 Dockerized tasks with binary pass/fail grading and 5 independent trials per task, evaluating LLM agents on code translation, distributed ML setup, systems programming, bioinformatics, and cryptanalysis.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

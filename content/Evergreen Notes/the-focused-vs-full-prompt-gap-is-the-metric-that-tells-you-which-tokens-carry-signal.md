@@ -36,3 +36,18 @@ Measure each candidate context set with the focused-vs-full gap before you let i
 ## Referenced by
 
 - Extended by [[long-horizon-agents-need-agent-initiated-context-management-not-just-bigger-windows|Long-horizon agents need agent-initiated context management, not just bigger windows]]: Note A builds on Note B’s focused-vs-full gap metric by applying the same failure mode to multi-turn agent context management and adding agent-initiated compression/archive mechanisms.
+
+## Entities mentioned
+
+- [[Entities/Concept/context-rot|context rot]] (Concept)
+- [[Entities/Concept/distractors|distractors]] (Concept)
+- [[Entities/Concept/focused-prompt|focused prompt]] (Concept)
+- [[Entities/Concept/focused-vs-full-prompt-gap|focused-vs-full prompt gap]] (Concept)
+- [[Entities/Concept/full-conversational-history|full conversational history]] (Concept)
+- [[Entities/Concept/needle-position|needle position]] (Concept)
+- [[Entities/Concept/structural-coherence|structural coherence]] (Concept)
+- [[Entities/Tool/claude|Claude]] (Tool)
+- [[Entities/Tool/gpt|GPT]] (Tool)
+- [[Entities/Metric/cosine-similarity|cosine similarity]] (Metric)
+- [[Entities/Paper/chroma-s-context-rot-report|Chroma's context-rot report]] (Paper)
+- [[Entities/Organization/chroma|Chroma]] (Organization)

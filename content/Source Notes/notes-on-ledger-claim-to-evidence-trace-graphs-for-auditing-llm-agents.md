@@ -22,3 +22,18 @@ The LEDGER system, from a 2026 arXiv paper, builds a layered trace graph over ob
 - **Review moves backward from claims to evidence.** A reviewer can start from a final claim, follow supports edges to relevant artifacts and actions, and inspect the underlying records. In the data-analysis case, the final claim links back to a report, tables and plot and then to script creation, a failed execution, a repair patch and a successful rerun; in the coding case, the final status is tied to specific tests that covered specific behaviors.
 - **The graph replaces hand-reconstruction with a traversable audit path.** The graph preserves access to source records while making the link between a claim and its evidence traversable rather than something the user must reconstruct from an event stream. The interface also exposes graph-construction records themselves so reviewers can check how captured records became claims.
 - **Future work aims to make trace construction deterministic and verifiable.** The paper proposes replacing model-inferred structure with deterministic or independently verifiable structure, provenance-aware backends for table and transformation dependencies, explicit edge typing that separates temporal, dataflow, validation and evidential relations, and repeated-run studies to test whether reconstructed graphs are stable.
+
+## Entities mentioned
+
+- [[Entities/Concept/evidence-layer|Evidence Layer]] (Concept)
+- [[Entities/Concept/evidence-nodes|Evidence Nodes]] (Concept)
+- [[Entities/Concept/hand-reconstruction|hand-reconstruction]] (Concept)
+- [[Entities/Concept/layered-trace-graph|layered trace graph]] (Concept)
+- [[Entities/Concept/trace-records|Trace Records]] (Concept)
+- [[Entities/Concept/typed-semantic-edges|typed semantic edges]] (Concept)
+- [[Entities/Concept/workflow-nodes|Workflow Nodes]] (Concept)
+- [[Entities/Method/deterministic-transcript-parsing|deterministic transcript parsing]] (Method)
+- [[Entities/Method/sidecar-tracer|sidecar tracer]] (Method)
+- [[Entities/Tool/codex|Codex]] (Tool)
+- [[Entities/Tool/ledger|LEDGER]] (Tool)
+- [[Entities/Tool/tracer-agent|tracer agent]] (Tool)

@@ -2,7 +2,7 @@
 title: "Standard RAG"
 ---
 
-Standard RAG is a retrieval method that decides how to retrieve at design time and relies on a single vector search, which can hand the model topically adjacent but factually useless chunks.
+Standard RAG is a retrieval method that decides how to retrieve at design time and uses a single context window; it is compared against CDD and agentic RAG and scores 15.0% under worst-case misconception injection.
 
 **Type:** Method  
 **Mentioned in:** 4 notes

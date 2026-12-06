@@ -2,7 +2,7 @@
 title: "perception gaps"
 ---
 
-Perception gaps are mismatches between what people believe about an effect and what actually happens, such as developers feeling AI made them faster while it made them slower; they mean supervision cannot rest on self-trust.
+Perception gaps are blind spots where people believe AI makes them faster just as it makes them slower, hiding the truth and meaning supervision cannot rest on self-trust.
 
 **Type:** Concept  
 **Also called:** perception gap  

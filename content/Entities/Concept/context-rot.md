@@ -5,7 +5,7 @@ title: "context rot"
 Context rot is the degradation of recall as input-token window size grows, making context a finite resource.
 
 **Type:** Concept  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -13,6 +13,7 @@ Context rot is the degradation of recall as input-token window size grows, makin
 - [[Source Notes/notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook|Notes on: Context engineering: memory, compaction, and tool clearing \| Claude Cookbook]] — "context rot and prefill latency degrade recall"
 - [[Source Notes/notes-on-context-rot-how-increasing-input-tokens-impacts-llm-performance|Notes on: Context Rot: How Increasing Input Tokens Impacts LLM Performance]] — "Notes on: Context Rot: How Increasing Input Tokens Impacts LLM Performance"
 - [[Source Notes/notes-on-effective-context-engineering-for-ai-agents|Notes on: Effective context engineering for AI agents]] — "Context rot and a finite attention budget make it a finite resource; effective agents use the smallest set of high-signal tokens."
+- [[Evergreen Notes/the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal|The focused-vs-full prompt gap is the metric that tells you which tokens carry signal]] — "Context Rot: How Increasing Input Tokens Impacts LLM Performance"
 
 ## Relations
 

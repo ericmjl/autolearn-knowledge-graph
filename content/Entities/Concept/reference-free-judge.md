@@ -2,6 +2,8 @@
 title: "Reference-free judge"
 ---
 
+A reference-free judge is a judge that works without a reference; it is used to judge hidden-test failures and passes, and its abstention share signals whether its inputs carry the evidence.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

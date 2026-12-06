@@ -2,7 +2,7 @@
 title: "informed teacher"
 ---
 
-An informed teacher curates training labels by explaining every kept label, correcting rare contradictions, and abstaining when the outcome cannot be explained from the judge's exact view.
+An informed teacher curates training labels for an LLM code judge: it explains every kept label, corrects rare contradictions, and abstains when the outcome cannot be explained from the judge's exact view.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

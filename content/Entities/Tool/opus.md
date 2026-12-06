@@ -5,7 +5,7 @@ title: "Opus"
 Opus is a frontier model used as an orchestrator, verifier, and judge in agentic workflows, and compared with cheaper models for routing and accuracy.
 
 **Type:** Tool  
-**Mentioned in:** 7 notes
+**Mentioned in:** 8 notes
 
 ## Notes that mention it
 
@@ -16,6 +16,7 @@ Opus is a frontier model used as an orchestrator, verifier, and judge in agentic
 - [[Source Notes/notes-on-how-we-used-agentic-ai-to-automate-fixes-for-flaky-tests|Notes on: How We Used Agentic AI to Automate Fixes for Flaky Tests]] — "The fix-flakes orchestrator (Opus) reads a Datadog CSV seed to download recent CI logs"
 - [[Source Notes/notes-on-you-don-t-need-a-frontier-model-you-need-a-verifier-ai21|Notes on: You don't need a frontier model. You need a verifier. \| AI21]] — "with a Claude Opus verifier on top"
 - [[Evergreen Notes/self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models|Self-verifying agents need fast, oracle-backed loops, not just stronger models]] — "Its Opus orchestrator pulls CI failure logs for a seeded flaky test"
+- [[Evergreen Notes/token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows|Token efficiency comes from removing avoidable work, not from smaller context windows]] — "Opus 5.0x"
 
 ## Relations
 

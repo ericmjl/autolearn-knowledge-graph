@@ -2,7 +2,7 @@
 title: "MAX_HOPS"
 ---
 
-MAX_HOPS is a worst-case limit on hops, alongside a token budget, used by a planner to check whether the context already in hand is enough before any hop.
+MAX_HOPS is a limit on hops in an agentic retrieval loop, used with a token budget to name a worst case.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

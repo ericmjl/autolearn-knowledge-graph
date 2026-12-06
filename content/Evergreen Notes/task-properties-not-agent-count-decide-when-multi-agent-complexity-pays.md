@@ -36,10 +36,14 @@ Task properties, not agent count, decide when multi-agent complexity pays. The M
 ## Entities mentioned
 
 - [[Entities/Concept/capability-saturation-threshold|capability-saturation threshold]] (Concept)
+- [[Entities/Concept/decomposability|decomposability]] (Concept)
 - [[Entities/Concept/independent-agents|independent agents]] (Concept)
 - [[Entities/Method/centralized-coordination|centralized coordination]] (Method)
+- [[Entities/Tool/finance-agent|Finance Agent]] (Tool)
 - [[Entities/Dataset/plancraft|PlanCraft]] (Dataset)
 - [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)
 - [[Entities/Dataset/terminal-bench|Terminal-Bench]] (Dataset)
+- [[Entities/Paper/google-research-scaling-study|Google Research scaling study]] (Paper)
+- [[Entities/Paper/mit-media-lab-controlled-study|MIT Media Lab controlled study]] (Paper)
 - [[Entities/Organization/google-research|Google Research]] (Organization)
 - [[Entities/Organization/mit-media-lab|MIT Media Lab]] (Organization)

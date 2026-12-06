@@ -2,6 +2,8 @@
 title: "proposer-hidden selection tasks"
 ---
 
+Proposer-hidden selection tasks are tasks kept hidden from the proposer, split with matched distributions from proposer-visible search tasks in a two-gate split.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "first-error accuracy"
 ---
 
-First-error accuracy is a metric that stays much lower than aggregate span F1.
+first-error accuracy is a metric for error localization in trajectories, reported alongside aggregate span F1; it stays much lower than aggregate span F1 and does not improve monotonically with larger models.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

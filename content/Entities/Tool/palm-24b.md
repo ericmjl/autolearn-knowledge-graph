@@ -2,7 +2,7 @@
 title: "PaLM-24B (FLAMe)"
 ---
 
-PaLM-24B (FLAMe) is a fine-tuned model used as a baseline that the LLM-based autorater outperforms.
+PaLM-24B (FLAMe) is a fine-tuned model used as a baseline for classifying query-context pairs as sufficient or insufficient.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes
