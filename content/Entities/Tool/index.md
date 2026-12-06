@@ -2,10 +2,10 @@
 title: "Tool entities"
 ---
 
-520 Tool entities extracted from the wiki's notes. Sorted by how many notes mention them.
+522 Tool entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Tool/claude-code|Claude Code]] (22): Claude Code is a coding agent tool used in agentic engineering workflows; it reads its strictAllowlist from user or managed settings, sends compaction summaries, and can be tricked by prompt injection.
-- [[Entities/Tool/gpt-4o|GPT-4o]] (21): GPT-4o is a large language model evaluated on benchmarks and reliability studies, including pairwise vulnerability discrimination, reasoning search, and agent task completion.
+- [[Entities/Tool/gpt-4o|GPT-4o]] (20): GPT-4o is a large language model used as a baseline and comparator in benchmarks and studies of reasoning, retrieval, agents, and vulnerability detection.
 - [[Entities/Tool/mcp|MCP]] (19): MCP (Model Context Protocol) is a tool-discovery and tool-composition protocol that lets agents discover capabilities and mix tools from different sources; its tool returns are external-text inputs that pass through an ingest path.
 - [[Entities/Tool/gpt-4|GPT-4]] (15): GPT-4 is a model used as an LLM judge in evaluations, showing position bias (preferring position A 65-75% of the time at equal quality), self-preference toward its own outputs, and lower susceptibility to padded length than weaker models.
 - [[Entities/Tool/codex|Codex]] (12): Codex is a coding-agent harness that abstracts across behavioral history, evaluated on benchmarks such as Terminal-Bench-2 and Harness-Bench.
@@ -35,6 +35,7 @@ title: "Tool entities"
 - [[Entities/Tool/gemma|Gemma]] (5)
 - [[Entities/Tool/github-s-mcp-server|GitHub's MCP server]] (5): GitHub's MCP server is a Model Context Protocol server exposing over 90 tools, including high-risk operations like delete_file and delete_workflow_run_logs alongside benign tools like get_pull_requests.
 - [[Entities/Tool/gpt-4.1-mini|GPT-4.1-mini]] (5): GPT-4.1-mini is a model used as an LLM judge and in self-incrimination experiments, where it reduced undetected successful attacks from 33% to 14%.
+- [[Entities/Tool/gpt-4o-mini|GPT-4o-mini]] (5)
 - [[Entities/Tool/gpt-oss-120b|gpt-oss-120B]] (5): gpt-oss-120B is a model evaluated on agentic and safety tasks, where it shows unsafe-behavior regressions, low solution-API interaction despite documentation discovery, and compounding failure modes.
 - [[Entities/Tool/llm-monitor|LLM monitor]] (5): An LLM monitor is a model that reviews an agent's reasoning trace or actions to flag reward hacking and exploits.
 - [[Entities/Tool/llms|LLMs]] (5): LLMs are language models used for plans, pseudo-code, delegation, classification and routing, knowledge and reasoning, and grounded responses; they can fill ambiguity with assumptions or hallucinations and cannot reliably distinguish instructions by origin.
@@ -44,7 +45,6 @@ title: "Tool entities"
 - [[Entities/Tool/deepseek-v3-0324|DeepSeek-V3-0324]] (4): DeepSeek-V3-0324 is a model noted for top-tier quality and generation with near-zero self-preference bias, beta=0.024.
 - [[Entities/Tool/git|git]] (4): Git is a version-control tool used to version golden datasets and to commit agent working trees, such as one commit per turn.
 - [[Entities/Tool/glm-5.2|GLM 5.2]] (4)
-- [[Entities/Tool/gpt-4o-mini|GPT-4o-mini]] (4): GPT-4o-mini is a model used in pairwise vulnerability benchmarks and LLM-judge evaluations, where it is compared against GPT-4o and cheaper models.
 - [[Entities/Tool/gpt-6-astra|GPT-6 Astra]] (4): GPT-6 Astra is a model used as a benchmark and safeguard reference point, compared against on benchmarks and in adaptive red-team evaluations.
 - [[Entities/Tool/gpt-6.1-sol|GPT-6.1 Sol]] (4): GPT-6.1 Sol is a model used as an LLM judge and in model-driven compaction experiments.
 - [[Entities/Tool/gvisor|gVisor]] (4): gVisor is a sandbox isolation layer and user-space kernel used for LLM-generated code and agent sandboxes.
@@ -177,7 +177,7 @@ title: "Tool entities"
 - [[Entities/Tool/predictive-model|predictive model]] (2): A predictive model uses measurable task properties such as tool count and decomposability to predict which agent architecture will perform best.
 - [[Entities/Tool/promptguard-2|PromptGuard 2]] (2): PromptGuard 2 is a universal jailbreak detector that catches universal jailbreaks and demonstrates state-of-the-art performance.
 - [[Entities/Tool/qmd|qmd]] (2): qmd is a hybrid BM25/vector search tool with LLM re-ranking, recommended for wiki-scale retrieval between roughly 100 and 500 pages.
-- [[Entities/Tool/qwen2.5-7b|Qwen2.5-7B]] (2): Qwen2.5-7B is a model used as an off-the-shelf decomposer for multi-hop retrieval; given the question and the top retrieved paragraph, it reaches 0.637 entailment and captures 31% of the gold-decomposition ceiling.
+- [[Entities/Tool/qwen2.5-7b|Qwen2.5-7B]] (2): Qwen2.5-7B is an off-the-shelf model used as a decomposer, given the question and the top retrieved paragraph.
 - [[Entities/Tool/qwen3-14b|Qwen3-14B]] (2): Qwen3-14B is a model evaluated on Multi-Hop QA; TRACE reports +2.8 points on Qwen3-14B Multi-Hop QA over competitive baselines at equal sampling cost.
 - [[Entities/Tool/qwen3-235b-a22b-thinking-2507|Qwen3-235B-A22B-Thinking-2507]] (2): Qwen3-235B-A22B-Thinking-2507 is a reasoning-augmented model noted for strong directional bias, reaching beta=0.540 in Explanation tasks and beta=0.466 in Information Provision.
 - [[Entities/Tool/qwen3-4b-instruct-2507|Qwen3-4B-Instruct-2507]] (2): Qwen3-4B-Instruct-2507 is a model used in harness-evolution experiments; a validation-selected harness lifts its held-out test from 4% to 22%.
@@ -367,6 +367,7 @@ title: "Tool entities"
 - [[Entities/Tool/langmem|LangMem]] (1)
 - [[Entities/Tool/langsmith|LangSmith]] (1): LangSmith is a tool with traces and annotation queues for reviewing real agent traces.
 - [[Entities/Tool/libkrun|libkrun]] (1): libkrun is an Apache 2.0 open-source runtime used for a self-hosted microsandbox.
+- [[Entities/Tool/lightrag|LightRAG]] (1)
 - [[Entities/Tool/lint-extension|lint-extension]] (1): A lint-extension is a weekly check that samples about 10 pages, extracts specific claims (numbers, dates, percentages), and verifies them against the source spans.
 - [[Entities/Tool/liquid-d1|Liquid d1]] (1): Liquid d1 is a decision model whose calibration can be improved with Platt scaling, moving it closer to the diagonal.
 - [[Entities/Tool/litebox|LiteBox]] (1): LiteBox is a containment option in the sandbox ladder, used for the thinnest experimental surface.
@@ -487,6 +488,7 @@ title: "Tool entities"
 - [[Entities/Tool/separate-open-weight-llm|separate open-weight LLM]] (1): A separate open-weight LLM is an LLM that CORTEX feeds the same answer to with and without the retrieved references.
 - [[Entities/Tool/session-logs|session logs]] (1)
 - [[Entities/Tool/sev-snp-tdx|SEV-SNP/TDX]] (1): SEV-SNP/TDX is confidential computing used for PII in the containment ladder.
+- [[Entities/Tool/shared-qa-cache|Shared QA cache]] (1): A shared QA cache is a tool that stores intermediate answers so later questions can reuse them.
 - [[Entities/Tool/skywork-v2-llama-8b|Skywork-V2-Llama-8B]] (1): Skywork-V2-Llama-8B is an outcome-level reward model.
 - [[Entities/Tool/small-specialized-models|small specialized models]] (1): Small specialized models are locally hosted models fine-tuned for specific guardrail functions, executed in parallel with in-memory vector search instead of large general-purpose LLMs to reduce latency and inference cost.
 - [[Entities/Tool/smolagents|SmoLAgents]] (1)

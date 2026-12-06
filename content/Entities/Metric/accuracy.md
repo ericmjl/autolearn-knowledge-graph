@@ -5,7 +5,7 @@ title: "accuracy"
 Accuracy is a measure used to score how well a model, judge, or configuration performs, reported as a percentage.
 
 **Type:** Metric  
-**Mentioned in:** 39 notes
+**Mentioned in:** 40 notes
 
 ## Notes that mention it
 
@@ -32,6 +32,7 @@ Accuracy is a measure used to score how well a model, judge, or configuration pe
 - [[Source Notes/notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial|Notes on: How to align LLM judge with human labels: a hands-on tutorial]] — "Appending 'Always explain your reasoning' to the same prompt boosted performance to 98% accuracy with a single error across the dataset."
 - [[Source Notes/notes-on-llm-judge-model-frontier-small-or-decision-model-trueiq|Notes on: LLM Judge Model: Frontier, Small or Decision Model? \| TrueIQ]] — "accuracy reached 98.8% at $0.88 per 1,000 on the first test"
 - [[Source Notes/notes-on-meta-harness-end-to-end-optimization-of-model-harnesses|Notes on: Meta-Harness: End-to-End Optimization of Model Harnesses]] — "Meta-Harness matches OpenEvolve and TTT-Discover accuracy with 10x fewer evaluations"
+- [[Source Notes/notes-on-multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy|Notes on: Multi-Hop RAG: When Decomposing Questions Beats Retrieving Once · Groundy]] — "best-in-class accuracy among thirteen baselines"
 - [[Source Notes/notes-on-paper-page-trace-a-unified-rollout-budget-allocation-framework-for-efficient-agentic|Notes on: Paper page - TRACE: A Unified Rollout Budget Allocation Framework for Efficient Agentic Reinforcement Learning]] — "TRACE improves accuracy at equal sampling cost"
 - [[Source Notes/notes-on-paper-page-ventor-qtest-threat-model-driven-verification-of-vendor-hosted-llm-apis|Notes on: Paper page - Ventor-QTest: Threat-Model-Driven Verification of Vendor-Hosted LLM APIs]] — "GPQA-Diamond accuracy"
 - [[Source Notes/notes-on-seeing-the-whole-elephant-a-benchmark-for-failure-attribution-in-llm-based-multi-agent|Notes on: Seeing the Whole Elephant: A Benchmark for Failure Attribution in LLM-based Multi-Agent Systems]] — "Full traces improve attribution accuracy by 22% at the agent level and 76% at the step level over output-only traces"
@@ -60,6 +61,7 @@ Accuracy is a measure used to score how well a model, judge, or configuration pe
 - measures [[Entities/Method/chain-of-thought-prompting|Chain-of-thought prompting]] — "Prompting a 540B-parameter language model with just eight chain-of-thought exemplars achieves state-of-the-art accuracy on the GSM8K benchmark of math word problems." ([[Source Notes/notes-on-chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al|Notes on: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)]])
 - measures [[Entities/Method/chase|CHASE]] — "removing the known shortcuts yields 38.30% accuracy for CHASE and 18.27% for HarnessEvolve." ([[Source Notes/notes-on-bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts|Notes on: Bad Genius: Counterfactual-Guided Harness Evolution Beyond Task-Specific Shortcuts]])
 - measures [[Entities/Tool/claude-opus-5.5|Claude Opus 5.5]] — "sending only cases where Jev's probability sat between 30% and 90% to Claude Opus 5.5 reached 98.8% accuracy" ([[Evergreen Notes/costly-per-call-judges-should-escalate-only-miscalibrated-cases|Costly per-call judges should escalate only miscalibrated cases]])
+- measures [[Entities/Method/deft-rag|DeFT-RAG]] — "DeFT-RAG reports best-in-class accuracy among thirteen baselines" ([[Source Notes/notes-on-multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy|Notes on: Multi-Hop RAG: When Decomposing Questions Beats Retrieving Once · Groundy]])
 - measures [[Entities/Method/dpo|DPO]] — "DPO refinement after SFT substantially improves verbalization accuracy and suppresses the hallucinated behaviors that otherwise inflate the false-positive rate." ([[Evergreen Notes/self-report-training-generalizes-to-learned-behaviors-but-hallucinates-and-plateaus-out|Self-report training generalizes to learned behaviors but hallucinates and plateaus out of distribution]])
 - measures [[Entities/Dataset/gpqa-diamond|GPQA-Diamond]] — "GPQA-Diamond accuracy" ([[Evergreen Notes/extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing|Extreme fidelity loss, not average accuracy, exposes degraded hosted routing]])
 - measures [[Entities/Method/halugate-sentinel|HaluGate Sentinel]] — "Stage 1 (HaluGate Sentinel, a ModernBERT classifier) decides whether a prompt is fact-seeking, achieving 96.4% validation accuracy in ~12ms" ([[Source Notes/notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms|Notes on: Token-Level Truth: Real-Time Hallucination Detection for Production LLMs]])

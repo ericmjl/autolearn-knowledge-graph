@@ -2204,6 +2204,13 @@
   "publication": "Tianpan_Co",
   "date": "2026-04-27"
  },
+ "your-llm-judge-is-untested-software-gate-it-like-the-rest-of-the-suite": {
+  "title": "Your LLM Judge Is Untested Software. Gate It Like the Rest of the Suite.",
+  "url": "https://pnakhat.com/writing/llm-judge-calibration-ci.html",
+  "authors": "Pankaj Nakhat",
+  "publication": "Pankaj Nakhat",
+  "date": "2026-09-30"
+ },
  "your-static-evals-are-lying-to-you-the-llm-production-drift-problem-codexical": {
   "title": "Your Static Evals Are Lying to You: The LLM Production Drift Problem — Codexical",
   "url": "https://www.codexical.com/posts/2026-06-18-llm-production-drift-reference-dataset",

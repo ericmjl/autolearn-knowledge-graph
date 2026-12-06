@@ -2,13 +2,14 @@
 title: "EM"
 ---
 
-EM is a metric reported alongside answer F1 for evaluating answers on HotpotQA.
+EM is a metric reported alongside F1 for answer scoring in multi-hop retrieval and RAG experiments.
 
 **Type:** Metric  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
+- [[Source Notes/notes-on-multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy|Notes on: Multi-Hop RAG: When Decomposing Questions Beats Retrieving Once · Groundy]] — "with EM=55.0% and F1=63.5%"
 - [[Source Notes/notes-on-question-decomposition-for-retrieval-augmented-generation|Notes on: Question Decomposition for Retrieval-Augmented Generation]] — "EM of 28.1"
 
 ## Relations

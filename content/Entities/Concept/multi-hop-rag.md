@@ -7,7 +7,7 @@ title: "Multi-Hop RAG"
 
 ## Notes that mention it
 
-- [[Evergreen Notes/decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag|Decomposition-conditioned verification repairs chunk-level gating in multi-hop RAG]] — "Per-Chunk Filtering Fails on Multi-Hop RAG, and Decomposition Repairs It"
+- [[Evergreen Notes/decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag|Decomposition-conditioned verification repairs chunk-level gating in multi-hop RAG]] — "Decomposition-conditioned verification repairs chunk-level gating in multi-hop RAG"
 
 ## Relations
 

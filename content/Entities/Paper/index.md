@@ -2,7 +2,7 @@
 title: "Paper entities"
 ---
 
-163 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
+165 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Paper/building-effective-agents|Building effective agents]] (5): "Building effective agents" is an Anthropic paper arguing that simple, composable patterns beat complex frameworks, with tool design, transparency, simplicity, and call separation as core principles.
 - [[Entities/Paper/codeagent|CodeAgent]] (5): CodeAgent is a paper introducing an LLM-based agent framework for real-world repository-level code generation, with CodeAgentBench and five tools and four strategies; it reports declining performance on repo-level tasks.
@@ -28,6 +28,7 @@ title: "Paper entities"
 - [[Entities/Paper/planfence|PlanFence]] (2): PlanFence is a dependency-scoped action-validation protocol from a paper on stale-plan execution in live five-agent systems.
 - [[Entities/Paper/prompt-injection-report|prompt-injection report]] (2): The prompt-injection report is an OpenAI report that documents jailbreak-shaped compaction summaries, reporting 27 across one training run.
 - [[Entities/Paper/ragshield|RAGShield]] (2): RAGShield is a paper proposing provenance-verified defense-in-depth against knowledge base poisoning in government retrieval-augmented generation systems, using cryptographic attestation at ingestion and trust-weighted retrieval.
+- [[Entities/Paper/rt-rag|RT-RAG]] (2): RT-RAG is a paper about multi-hop question decomposition, describing failure modes and routing queries into Parallel, Sequential, or Direct modes based on question structure.
 - [[Entities/Paper/safeconflict-bias|SafeConflict-Bias]] (2): SafeConflict-Bias is a controlled counterfactual protocol for multi-agent debate that holds queries and evidence fixed while perturbing majority sway, authority deference, and confidence asymmetry across 700 instances and six Web risk categories.
 - [[Entities/Paper/sentinelagent|SentinelAgent]] (2): SentinelAgent is a system-level anomaly detection framework for LLM-based multi-agent systems that models execution as a dynamic interaction graph and adds an LLM-powered oversight agent that observes, analyzes, and intervenes at runtime.
 - [[Entities/Paper/tasr|TASR]] (2): TASR is a paper proposing a training-free stopping rule for iterative retrieval-augmented generation agents, stopping when the model repeats its previous-round normalized answer and the calibrated logit margin exceeds 0.25.
@@ -146,6 +147,7 @@ title: "Paper entities"
 - [[Entities/Paper/semantic-chameleon|Semantic Chameleon]] (1)
 - [[Entities/Paper/sondera|Sondera]] (1)
 - [[Entities/Paper/soumik|Soumik]] (1)
+- [[Entities/Paper/spectrag|SpectRAG]] (1)
 - [[Entities/Paper/stanford-berkeley-study|Stanford/Berkeley study]] (1)
 - [[Entities/Paper/stealing-reasoning-traces-from-proprietary-llm-apis|Stealing Reasoning Traces from Proprietary LLM APIs]] (1)
 - [[Entities/Paper/sufficient-context|Sufficient Context]] (1): Sufficient Context is an ICLR 2025 paper about RAG that argues context relevance is the wrong thing to measure and defines whether a context contains enough information to give a definitive answer.

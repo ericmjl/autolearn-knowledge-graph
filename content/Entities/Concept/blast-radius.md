@@ -2,7 +2,7 @@
 title: "blast radius"
 ---
 
-Blast radius is the scope of what a system or agent can affect, used to draw zones, match evaluation rigor, and bound the impact of a successful injection.
+Blast radius is the scope of what a change, evaluation or injection can affect, used to draw zones, match evaluation depth and bound what a successful injection can reach.
 
 **Type:** Concept  
 **Mentioned in:** 4 notes

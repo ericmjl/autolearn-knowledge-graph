@@ -14,6 +14,6 @@ Decomposition-conditioned verification is a method for multi-hop retrieval that 
 
 ## Relations
 
-No verified relations yet.
+- improves on [[Entities/Method/per-chunk-filtering|Per-Chunk Filtering]] — "Decomposition-conditioned verification restores the accuracy that per-chunk filtering destroys in multi-hop retrieval." ([[Evergreen Notes/decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag|Decomposition-conditioned verification repairs chunk-level gating in multi-hop RAG]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

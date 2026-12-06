@@ -25,3 +25,18 @@ The article argues that compositional questions fail on sub-question coverage, n
 - **The two critical failure modes of decomposition are inaccurate sub-questions and error propagation.** RT-RAG lists the modes as (1) inaccurate query decomposition, generating poorly structured or imprecise sub-questions that fail to reflect the logical requirements of the original question, and (2) error propagation, where an early incorrect step leads to flawed synthesis and invalidates the final answer.
 - **Routing should be conditional on question structure.** RT-RAG routes each query into Parallel for independent sub-questions, Sequential for chaining, or Direct when no decomposition is needed; single-hop lookups get direct retrieval, comparisons get parallel decomposition, chained questions get sequential decomposition, and suspect decomposition quality falls back to direct retrieval.
 - **Retrieval improvements saturate past a sufficiency threshold.** In the SpectRAG study, Recall@5 of 64.7 versus LightRAG's 49.2 translates into only a small answer-accuracy gain, because multi-hop answers are short and often reachable from partial evidence.
+
+## Entities mentioned
+
+- [[Entities/Concept/decomposition|decomposition]] (Concept)
+- [[Entities/Method/deft-rag|DeFT-RAG]] (Method)
+- [[Entities/Tool/gpt-4o-mini|GPT-4o-mini]] (Tool)
+- [[Entities/Tool/lightrag|LightRAG]] (Tool)
+- [[Entities/Dataset/hotpotqa|HotpotQA]] (Dataset)
+- [[Entities/Dataset/musique|MuSiQue]] (Dataset)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/em|EM]] (Metric)
+- [[Entities/Metric/f1|F1]] (Metric)
+- [[Entities/Metric/recall-5|Recall@5]] (Metric)
+- [[Entities/Paper/rt-rag|RT-RAG]] (Paper)
+- [[Entities/Paper/spectrag|SpectRAG]] (Paper)

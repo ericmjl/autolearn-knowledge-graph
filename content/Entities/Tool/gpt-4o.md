@@ -2,17 +2,16 @@
 title: "GPT-4o"
 ---
 
-GPT-4o is a large language model evaluated on benchmarks and reliability studies, including pairwise vulnerability discrimination, reasoning search, and agent task completion.
+GPT-4o is a large language model used as a baseline and comparator in benchmarks and studies of reasoning, retrieval, agents, and vulnerability detection.
 
 **Type:** Tool  
-**Mentioned in:** 21 notes
+**Mentioned in:** 20 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination|Adaptive interleaved retrieval beats static CoT on context-dependent discrimination]] — "8.42% with GPT-4o"
 - [[Evergreen Notes/adaptive-width-beats-fixed-depth-once-the-test-time-budget-grows|Adaptive width beats fixed depth once the test-time budget grows]] — "on Code Contest with GPT-4o and DeepSeek-V3 and on MLE-Bench"
 - [[Evergreen Notes/behavioral-self-awareness-transfers-across-personas-but-not-across-trigger-directions|Behavioral self-awareness transfers across personas but not across trigger directions]] — "GPT-4o and Llama-3.1-70B fine-tuned on risk-seeking examples report matching risk levels"
-- [[Evergreen Notes/decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag|Decomposition-conditioned verification repairs chunk-level gating in multi-hop RAG]] — "where GPT-4o reaches 0.7389 unsafe-F1"
 - [[Evergreen Notes/diversity-of-reasoning-paths-beats-deeper-search-in-one-tree|Diversity of reasoning paths beats deeper search in one tree]] — "above rStar-Math (95.20%) and GPT-4o (92.90%)"
 - [[Source Notes/notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code|Notes on: Benchmarking LLMs and LLM-based Agents in Practical Vulnerability Detection for Code Repositories]] — "GPT-4o outperforms GPT-4o-mini"
 - [[Source Notes/notes-on-detecting-misbehavior-in-frontier-reasoning-models|Notes on: Detecting misbehavior in frontier reasoning models]] — "GPT-4o re-purposed via a simple prompt was used to monitor a frontier reasoning model in coding tasks"
@@ -43,7 +42,6 @@ GPT-4o is a large language model evaluated on benchmarks and reliability studies
 - evaluated on [[Entities/Dataset/𝜏-retail|𝜏-retail]] — "the GPT-4o agent fell from under 50% average on 𝜏-retail to about 25% on pass^8" ([[Evergreen Notes/reliability-aware-evals-must-score-pass-k-and-end-state-outcomes|Reliability-aware evals must score pass^k and end-state outcomes]])
 - improves on [[Entities/Tool/gpt-4o-mini|GPT-4o-mini]] — "GPT-4o outperforms GPT-4o-mini" ([[Source Notes/notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code|Notes on: Benchmarking LLMs and LLM-based Agents in Practical Vulnerability Detection for Code Repositories]])
 - measured by [[Entities/Metric/pass-8|pass^8]] — "the GPT-4o agent fell from under 50% average on 𝜏-retail to about 25% on pass^8" ([[Evergreen Notes/reliability-aware-evals-must-score-pass-k-and-end-state-outcomes|Reliability-aware evals must score pass^k and end-state outcomes]])
-- measured by [[Entities/Metric/unsafe-f1|unsafe-F1]] — "where GPT-4o reaches 0.7389 unsafe-F1 against the gate's 0.3343" ([[Evergreen Notes/decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag|Decomposition-conditioned verification repairs chunk-level gating in multi-hop RAG]])
 - contrasts with [[Entities/Tool/llama-based-judges|Llama-based judges]] — "Splunk's 3B and 8B Llama-based judges cost $0.02 per million tokens, about 125x cheaper than GPT-4o, matching F1 (0.95 vs 0.94) at 152ms average latency against 3,200ms." ([[Source Notes/notes-on-llm-judges-vs-slm-judges-when-to-use-which-splunk|Notes on: LLM Judges vs. SLM Judges: When To Use Which \| Splunk]])
 - contrasts with [[Entities/Tool/llama-based-judges|Llama-based judges]] — "The evidence comes from Splunk: 3B and 8B Llama-based judges cost $0.02 per million tokens, roughly 125x cheaper than GPT-4o, matching its F1 (0.95 vs 0.94)" ([[Evergreen Notes/purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria|Purpose-built SLM judges beat LLM judges at high volume and stable criteria]])
 - contrasts with [[Entities/Method/sure-rag|SURE-RAG]] — "SURE-RAG 0.3343 vs GPT-4o 0.7389 unsafe-F1" ([[Source Notes/notes-on-sure-rag-sufficiency-and-uncertainty-aware-evidence-verification-for-selective-retrieval|Notes on: SURE-RAG: Sufficiency and Uncertainty-Aware Evidence Verification for Selective Retrieval-Augmented Generation]])

@@ -128,6 +128,7 @@
 - [[notes-on-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents|LEDGER: Claim-to-Evidence Trace Graphs for Auditing LLM Agents]]
 - [[notes-on-debugging-flaky-llm-as-a-judge-scores-in-ci|Debugging Flaky LLM-as-a-Judge Scores in CI]]
 - [[notes-on-monitor-for-prompt-drift-ai-evaluation-monitoring|Monitor for Prompt Drift — AI Evaluation & Monitoring]]
+- [[notes-on-your-llm-judge-is-untested-software-gate-it-like-the-rest-of-the-suite|Your LLM Judge Is Untested Software. Gate It Like the Rest of the Suite.]]
 
 ## Notes
 
@@ -277,6 +278,7 @@
 - [[append-only-delegation-records-make-the-full-agent-chain-auditable|Append-only delegation records make the full agent chain auditable]]
 - [[trace-graphs-make-agent-audit-a-backward-walk-from-claim-to-evidence|Trace graphs make agent audit a backward walk from claim to evidence]]
 - [[quarantine-and-attribution-turn-flaky-judge-scores-into-named-failure-layers|Quarantine and attribution turn flaky judge scores into named failure layers]]
+- [[uncalibrated-judges-may-comment-but-must-never-block-the-merge|Uncalibrated judges may comment but must never block the merge]]
 
 ## Open questions
 

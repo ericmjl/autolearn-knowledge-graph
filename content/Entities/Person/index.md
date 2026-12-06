@@ -2,7 +2,7 @@
 title: "Person entities"
 ---
 
-44 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
+45 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Person/karpathy|Karpathy]] (9)
 - [[Entities/Person/simon-willison|Simon Willison]] (6)
@@ -19,6 +19,7 @@ title: "Person entities"
 - [[Entities/Person/abhijith-hk|Abhijith HK]] (1): Abhijith HK is the founder of Codewave who argues that a trustworthy agent eval evaluates the full job, including what the agent chose not to do, rather than the final message.
 - [[Entities/Person/abhishek-rath|Abhishek Rath]] (1)
 - [[Entities/Person/antaripa-saha|Antaripa Saha]] (1): Antaripa Saha is a person who, with Hamel Husain, evaluates decision models as low-cost alternatives to LLM judges for automated evals.
+- [[Entities/Person/berry-mingus|Berry Mingus]] (1)
 - [[Entities/Person/chase-w-hughes|Chase W Hughes]] (1)
 - [[Entities/Person/daniel-usvyat|Daniel Usvyat]] (1)
 - [[Entities/Person/eugene-yan|Eugene Yan]] (1)
