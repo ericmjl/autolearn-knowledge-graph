@@ -134,6 +134,7 @@
 - [[notes-on-ai-evaluation-drift|AI Evaluation Drift]]
 - [[notes-on-monitoring-rag-quality-in-production-rag-eval|Monitoring RAG Quality in Production — RAG Eval]]
 - [[notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co|Why Your LLM Evaluators Are Miscalibrated — and the Data-First Fix - TianPan.co]]
+- [[notes-on-probe-monitors-reading-activations-not-the-scratchpad|Probe monitors: reading activations, not the scratchpad]]
 
 ## Notes
 
@@ -286,6 +287,7 @@
 - [[uncalibrated-judges-may-comment-but-must-never-block-the-merge|Uncalibrated judges may comment but must never block the merge]]
 - [[paired-replay-separates-product-drift-from-judge-drift|Paired replay separates product drift from judge drift]]
 - [[re-calibrating-a-judge-starts-with-labeled-data-not-criteria|Re-calibrating a judge starts with labeled data, not criteria]]
+- [[probe-cascade-cost-lives-in-the-threshold-not-the-probe|Probe cascade cost lives in the threshold, not the probe]]
 
 ## Open questions
 

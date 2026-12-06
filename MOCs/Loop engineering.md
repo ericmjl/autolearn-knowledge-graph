@@ -185,6 +185,7 @@
 - [[release-gates-consume-statistical-consistency-and-calibrated-judgment-not-one-green-run|Release gates consume statistical consistency and calibrated judgment, not one green run]]
 - [[answer-stability-plus-a-calibrated-margin-stops-wasteful-retrieval-loops|Answer stability plus a calibrated margin stops wasteful retrieval loops]]
 - [[paired-replay-separates-product-drift-from-judge-drift|Paired replay separates product drift from judge drift]]
+- [[probe-cascade-cost-lives-in-the-threshold-not-the-probe|Probe cascade cost lives in the threshold, not the probe]]
 
 ## Open questions
 

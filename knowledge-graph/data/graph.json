@@ -18756,6 +18756,81 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/re-calibrating-a-judge-starts-with-labeled-data-not-criteria.md"
+    },
+    {
+      "id": "raw-agent-assisted-data-science-with-marimo-notebooks",
+      "type": "RawArticle",
+      "label": "Agent-assisted data science with marimo notebooks",
+      "title": "Agent-assisted data science with marimo notebooks",
+      "url": "https://ericmjl.github.io/blog/2026/10/14/agent-assisted-data-science-with-marimo/",
+      "hash_sha256": "7317c6725a45b1ac",
+      "fetched_at": "2026-12-06T15:35:53Z",
+      "fetch_status": "ok",
+      "domain": "ericmjl.github.io",
+      "path": "raw/agent-assisted-data-science-with-marimo-notebooks.md",
+      "created_at": "2026-12-06T16:12:09Z"
+    },
+    {
+      "id": "raw-probe-monitors-reading-activations-not-the-scratchpad",
+      "type": "RawArticle",
+      "label": "Probe monitors: reading activations, not the scratchpad",
+      "title": "Probe monitors: reading activations, not the scratchpad",
+      "url": "https://ai.satyajit.si/articles/activation-probe-monitors",
+      "hash_sha256": "7ad62125a372b4a8",
+      "fetched_at": "2026-12-06T16:01:56Z",
+      "fetch_status": "ok",
+      "domain": "ai.satyajit.si",
+      "path": "raw/probe-monitors-reading-activations-not-the-scratchpad.md",
+      "created_at": "2026-12-06T16:12:09Z"
+    },
+    {
+      "id": "notes-on-agent-assisted-data-science-with-marimo-notebooks",
+      "type": "SourceNote",
+      "label": "Notes on: Agent-assisted data science with marimo notebooks",
+      "title": "Notes on: Agent-assisted data science with marimo notebooks",
+      "raw": "agent-assisted-data-science-with-marimo-notebooks",
+      "url": "https://ericmjl.github.io/blog/2026/10/14/agent-assisted-data-science-with-marimo/",
+      "created_at": "2026-12-06T15:36:02Z",
+      "updated_at": "2026-12-06T15:36:02Z",
+      "path": "source-notes/notes-on-agent-assisted-data-science-with-marimo-notebooks.md"
+    },
+    {
+      "id": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+      "type": "SourceNote",
+      "label": "Notes on: Probe monitors: reading activations, not the scratchpad",
+      "title": "Notes on: Probe monitors: reading activations, not the scratchpad",
+      "raw": "probe-monitors-reading-activations-not-the-scratchpad",
+      "url": "https://ai.satyajit.si/articles/activation-probe-monitors",
+      "created_at": "2026-12-06T16:03:08Z",
+      "updated_at": "2026-12-06T16:03:08Z",
+      "path": "source-notes/notes-on-probe-monitors-reading-activations-not-the-scratchpad.md"
+    },
+    {
+      "id": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
+      "type": "EvergreenNote",
+      "label": "Probe cascade cost lives in the threshold, not the probe",
+      "title": "Probe cascade cost lives in the threshold, not the probe",
+      "slug": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
+      "inputs": [
+        "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+        "activation-probes-detect-proxy-reward-hacking-before-gold-outcomes-degrade"
+      ],
+      "provenance_urls": [
+        "https://ai.satyajit.si/articles/activation-probe-monitors",
+        "https://arxiv.org/html/2609.19101v2",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://www.goodfire.com/research/reward-hacking-activation-monitors"
+      ],
+      "created_at": "2026-12-06T16:09:09Z",
+      "updated_at": "2026-12-06T16:09:09Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/probe-cascade-cost-lives-in-the-threshold-not-the-probe.md"
     }
   ],
   "edges": [
@@ -26959,6 +27034,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-use-coding-agents-to-write-marimo-notebooks",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-use-coding-agents-to-write-marimo-notebooks",
+      "target": "mcp-server",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
+      "target": "human-in-the-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -26992,6 +27095,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-acm-agentic-context-management-for-long-horizon-tasks",
       "target": "raw-acm-agentic-context-management-for-long-horizon-tasks"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-agent-assisted-data-science-with-marimo-notebooks",
+      "target": "raw-agent-assisted-data-science-with-marimo-notebooks"
     },
     {
       "type": "SUMMARIZES",
@@ -28027,6 +28135,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-proactive-monitoring-and-mitigation-of-reward-hacking-in-recursively-improving-ai-via",
       "target": "raw-proactive-monitoring-and-mitigation-of-reward-hacking-in-recursively-improving-ai-via"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+      "target": "raw-probe-monitors-reading-activations-not-the-scratchpad"
     },
     {
       "type": "SUMMARIZES",
@@ -31576,6 +31689,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
+      "target": "notes-on-probe-monitors-reading-activations-not-the-scratchpad"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
+      "target": "activation-probes-detect-proxy-reward-hacking-before-gold-outcomes-degrade"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "probe-first-alerts-often-arrive-too-late-to-interrupt-the-action",
       "target": "notes-on-misalignment-signals-in-kimi-k3-what-probes-flag-and-where-they-peak"
     },
@@ -33450,29 +33573,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-use-coding-agents-to-write-marimo-notebooks",
-      "target": "coding-agents",
+      "source": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+      "target": "inference-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-use-coding-agents-to-write-marimo-notebooks",
-      "target": "mcp-server",
+      "source": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+      "target": "attack-success",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
-      "target": "overfitting",
+      "source": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
-      "target": "human-in-the-loop",
+      "source": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
