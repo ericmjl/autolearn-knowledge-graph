@@ -132,6 +132,7 @@
 - [[append-only-delegation-records-make-the-full-agent-chain-auditable|Append-only delegation records make the full agent chain auditable]]
 - [[unattended-bypass-mode-holds-only-when-egress-and-credentials-live-outside-the-sandbox|Unattended bypass mode holds only when egress and credentials live outside the sandbox]]
 - [[reconstruction-decodes-the-attacker-s-own-channels-not-the-raw-log|Reconstruction decodes the attacker's own channels, not the raw log]]
+- [[sealed-harnesses-leave-harness-choice-as-a-hidden-confound|Sealed harnesses leave harness choice as a hidden confound]]
 
 ## Open questions
 

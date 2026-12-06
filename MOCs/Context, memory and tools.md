@@ -35,6 +35,7 @@
 - [[notes-on-securing-the-model-context-protocol-mcp-risks-controls-and-governance|Securing the Model Context Protocol (MCP): Risks, Controls, and Governance]]
 - [[notes-on-rag-knowledge-base-freshness-the-staleness-problem-teams-solve-last-tianpan-co|RAG Knowledge Base Freshness: The Staleness Problem Teams Solve Last - TianPan.co]]
 - [[notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents|AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents]]
+- [[notes-on-harness-affects-cost-more-than-correctness|Harness affects cost more than correctness]]
 
 ## Notes
 

@@ -18602,6 +18602,76 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set.md"
+    },
+    {
+      "id": "source-harness",
+      "type": "Concept",
+      "label": "Source Harness",
+      "created_at": "2026-12-06T14:10:18.517392Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "notes-on-bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts",
+        "notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where",
+        "notes-on-harness-affects-cost-more-than-correctness",
+        "notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution",
+        "notes-on-harnessopt-bench-evaluating-llms-at-harness-optimization",
+        "notes-on-rethinking-the-evaluation-of-harness-evolution-for-agents",
+        "notes-on-tinyastral-transferring-self-evolving-harnesses-to-tiny-generalist-manipulation-agents",
+        "notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook"
+      ]
+    },
+    {
+      "id": "raw-harness-affects-cost-more-than-correctness",
+      "type": "RawArticle",
+      "label": "Harness affects cost more than correctness",
+      "title": "Harness affects cost more than correctness",
+      "url": "https://arena.ai/blog/coding-agents-harness-tax",
+      "hash_sha256": "c1cad432fc729778",
+      "fetched_at": "2026-12-06T14:04:54Z",
+      "fetch_status": "ok",
+      "domain": "arena.ai",
+      "path": "raw/harness-affects-cost-more-than-correctness.md",
+      "created_at": "2026-12-06T14:10:18Z"
+    },
+    {
+      "id": "notes-on-harness-affects-cost-more-than-correctness",
+      "type": "SourceNote",
+      "label": "Notes on: Harness affects cost more than correctness",
+      "title": "Notes on: Harness affects cost more than correctness",
+      "raw": "harness-affects-cost-more-than-correctness",
+      "url": "https://arena.ai/blog/coding-agents-harness-tax",
+      "created_at": "2026-12-06T14:05:35Z",
+      "updated_at": "2026-12-06T14:05:35Z",
+      "path": "source-notes/notes-on-harness-affects-cost-more-than-correctness.md"
+    },
+    {
+      "id": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+      "type": "EvergreenNote",
+      "label": "Sealed harnesses leave harness choice as a hidden confound",
+      "title": "Sealed harnesses leave harness choice as a hidden confound",
+      "slug": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+      "inputs": [
+        "notes-on-harness-affects-cost-more-than-correctness",
+        "transcript-audits-and-sealed-harnesses-separate-capability-from-answer-retrieval"
+      ],
+      "provenance_urls": [
+        "https://arena.ai/blog/coding-agents-harness-tax",
+        "https://cursor.com/blog/reward-hacking-coding-benchmarks",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-06T14:09:15Z",
+      "updated_at": "2026-12-06T14:09:15Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/sealed-harnesses-leave-harness-choice-as-a-hidden-confound.md"
     }
   ],
   "edges": [
@@ -26749,6 +26819,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoring-rag-quality-in-production-rag-eval",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoring-rag-quality-in-production-rag-eval",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set",
+      "target": "evaluation-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -27332,6 +27430,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents",
       "target": "raw-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-harness-affects-cost-more-than-correctness",
+      "target": "raw-harness-affects-cost-more-than-correctness"
     },
     {
       "type": "SUMMARIZES",
@@ -32016,6 +32119,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+      "target": "notes-on-harness-affects-cost-more-than-correctness"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+      "target": "transcript-audits-and-sealed-harnesses-separate-capability-from-answer-retrieval"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest",
       "target": "notes-on-ai-agent-evaluations-task-suites-and-pass-criteria"
     },
@@ -33200,29 +33313,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-monitoring-rag-quality-in-production-rag-eval",
-      "target": "eval-set",
+      "source": "notes-on-harness-affects-cost-more-than-correctness",
+      "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-monitoring-rag-quality-in-production-rag-eval",
-      "target": "routing",
+      "source": "notes-on-harness-affects-cost-more-than-correctness",
+      "target": "coding-agents",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set",
-      "target": "evaluation-runs",
+      "source": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+      "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set",
-      "target": "eval-set",
+      "source": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+      "target": "agent-starts",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

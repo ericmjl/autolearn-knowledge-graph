@@ -17,6 +17,7 @@
 - [[notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters|Why AI Agent Benchmarks Ignore Cost (And Why It Matters)]]
 - [[notes-on-a-token-is-not-a-unit-of-work|A token is not a unit of work]]
 - [[notes-on-llm-model-routing-cost-optimization-without-the-quality-hit|LLM Model Routing: Cost Optimization Without the Quality Hit]]
+- [[notes-on-harness-affects-cost-more-than-correctness|Harness affects cost more than correctness]]
 
 ## Notes
 
