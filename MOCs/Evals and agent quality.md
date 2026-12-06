@@ -133,6 +133,7 @@
 - [[notes-on-your-llm-judge-is-untested-software-gate-it-like-the-rest-of-the-suite|Your LLM Judge Is Untested Software. Gate It Like the Rest of the Suite.]]
 - [[notes-on-ai-evaluation-drift|AI Evaluation Drift]]
 - [[notes-on-monitoring-rag-quality-in-production-rag-eval|Monitoring RAG Quality in Production — RAG Eval]]
+- [[notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co|Why Your LLM Evaluators Are Miscalibrated — and the Data-First Fix - TianPan.co]]
 
 ## Notes
 
@@ -284,6 +285,7 @@
 - [[quarantine-and-attribution-turn-flaky-judge-scores-into-named-failure-layers|Quarantine and attribution turn flaky judge scores into named failure layers]]
 - [[uncalibrated-judges-may-comment-but-must-never-block-the-merge|Uncalibrated judges may comment but must never block the merge]]
 - [[paired-replay-separates-product-drift-from-judge-drift|Paired replay separates product drift from judge drift]]
+- [[re-calibrating-a-judge-starts-with-labeled-data-not-criteria|Re-calibrating a judge starts with labeled data, not criteria]]
 
 ## Open questions
 

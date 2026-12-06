@@ -18672,6 +18672,90 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/sealed-harnesses-leave-harness-choice-as-a-hidden-confound.md"
+    },
+    {
+      "id": "raw-use-coding-agents-to-write-marimo-notebooks",
+      "type": "RawArticle",
+      "label": "Use coding agents to write Marimo notebooks",
+      "title": "Use coding agents to write Marimo notebooks",
+      "url": "https://ericmjl.github.io/blog/2025/10/28/use-coding-agents-to-write-marimo-notebooks/",
+      "hash_sha256": "49d859865d3229bb",
+      "fetched_at": "2026-12-06T14:55:42Z",
+      "fetch_status": "ok",
+      "domain": "ericmjl.github.io",
+      "path": "raw/use-coding-agents-to-write-marimo-notebooks.md",
+      "created_at": "2026-12-06T15:12:53Z"
+    },
+    {
+      "id": "raw-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
+      "type": "RawArticle",
+      "label": "Why Your LLM Evaluators Are Miscalibrated \u2014 and the Data-First Fix - TianPan.co",
+      "title": "Why Your LLM Evaluators Are Miscalibrated \u2014 and the Data-First Fix - TianPan.co",
+      "url": "https://tianpan.co/blog/2026/02/18/llm-evaluator-calibration-data-first-approach",
+      "hash_sha256": "85d183d61d151301",
+      "fetched_at": "2026-12-06T15:04:03Z",
+      "fetch_status": "ok",
+      "domain": "tianpan.co",
+      "path": "raw/why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co.md",
+      "created_at": "2026-12-06T15:12:53Z"
+    },
+    {
+      "id": "notes-on-use-coding-agents-to-write-marimo-notebooks",
+      "type": "SourceNote",
+      "label": "Notes on: Use coding agents to write Marimo notebooks",
+      "title": "Notes on: Use coding agents to write Marimo notebooks",
+      "raw": "use-coding-agents-to-write-marimo-notebooks",
+      "url": "https://ericmjl.github.io/blog/2025/10/28/use-coding-agents-to-write-marimo-notebooks/",
+      "created_at": "2026-12-06T14:56:18Z",
+      "updated_at": "2026-12-06T14:56:18Z",
+      "path": "source-notes/notes-on-use-coding-agents-to-write-marimo-notebooks.md"
+    },
+    {
+      "id": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
+      "type": "SourceNote",
+      "label": "Notes on: Why Your LLM Evaluators Are Miscalibrated \u2014 and the Data-First Fix - TianPan.co",
+      "title": "Notes on: Why Your LLM Evaluators Are Miscalibrated \u2014 and the Data-First Fix - TianPan.co",
+      "raw": "why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
+      "url": "https://tianpan.co/blog/2026/02/18/llm-evaluator-calibration-data-first-approach",
+      "created_at": "2026-12-06T15:04:44Z",
+      "updated_at": "2026-12-06T15:04:44Z",
+      "path": "source-notes/notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co.md"
+    },
+    {
+      "id": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
+      "type": "EvergreenNote",
+      "label": "Re-calibrating a judge starts with labeled data, not criteria",
+      "title": "Re-calibrating a judge starts with labeled data, not criteria",
+      "slug": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
+      "inputs": [
+        "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
+        "judges-need-recalibration-when-their-model-prompt-or-product-changes",
+        "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check"
+      ],
+      "provenance_urls": [
+        "https://tianpan.co/blog/2026/02/18/llm-evaluator-calibration-data-first-approach",
+        "https://www.evidentlyai.com/blog/how-to-align-llm-judge-with-human-labels",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://mlflow.org/articles/judge-consistency-llm/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://mlflow.org/articles/continuous-llm-evaluation/",
+        "https://arxiv.org/html/2608.18300v3"
+      ],
+      "created_at": "2026-12-06T15:10:22Z",
+      "updated_at": "2026-12-06T15:10:22Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/re-calibrating-a-judge-starts-with-labeled-data-not-criteria.md"
     }
   ],
   "edges": [
@@ -26847,6 +26931,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-affects-cost-more-than-correctness",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-affects-cost-more-than-correctness",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+      "target": "agent-starts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -28298,6 +28410,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-use-coding-agents-to-write-marimo-notebooks",
+      "target": "raw-use-coding-agents-to-write-marimo-notebooks"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-using-claude-code-dangerously-skip-permissions-safely-vercel",
       "target": "raw-using-claude-code-dangerously-skip-permissions-safely-vercel"
     },
@@ -28390,6 +28507,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-why-vector-search-alone-isn-t-enough-hybrid-retrieval-for-rag",
       "target": "raw-why-vector-search-alone-isn-t-enough-hybrid-retrieval-for-rag"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
+      "target": "raw-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co"
     },
     {
       "type": "SUMMARIZES",
@@ -31718,6 +31840,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
+      "target": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
+      "target": "judges-need-recalibration-when-their-model-prompt-or-product-changes"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
+      "target": "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "re-measure-per-model-harness-fit-when-models-or-the-task-mix-change",
       "target": "notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows"
     },
@@ -33313,29 +33450,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-harness-affects-cost-more-than-correctness",
-      "target": "claude-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-harness-affects-cost-more-than-correctness",
+      "source": "notes-on-use-coding-agents-to-write-marimo-notebooks",
       "target": "coding-agents",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
-      "target": "claude-code",
+      "source": "notes-on-use-coding-agents-to-write-marimo-notebooks",
+      "target": "mcp-server",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
-      "target": "agent-starts",
+      "source": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
+      "target": "human-in-the-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
