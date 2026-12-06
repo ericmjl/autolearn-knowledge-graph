@@ -19212,6 +19212,64 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/subagent-reports-are-auditable-only-against-the-transcript.md"
+    },
+    {
+      "id": "raw-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
+      "type": "RawArticle",
+      "label": "Hierarchical Self-Improvement: A Framework for Task-Specific Evolvable Agent Harnesses",
+      "title": "Hierarchical Self-Improvement: A Framework for Task-Specific Evolvable Agent Harnesses",
+      "url": "https://arxiv.org/html/2608.08466",
+      "hash_sha256": "7cd635257d055432",
+      "fetched_at": "2026-12-06T23:02:08Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses.md",
+      "created_at": "2026-12-06T23:07:21Z"
+    },
+    {
+      "id": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
+      "type": "SourceNote",
+      "label": "Notes on: Hierarchical Self-Improvement: A Framework for Task-Specific Evolvable Agent Harnesses",
+      "title": "Notes on: Hierarchical Self-Improvement: A Framework for Task-Specific Evolvable Agent Harnesses",
+      "raw": "hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
+      "url": "https://arxiv.org/html/2608.08466",
+      "created_at": "2026-12-06T23:03:43Z",
+      "updated_at": "2026-12-06T23:03:43Z",
+      "path": "source-notes/notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses.md"
+    },
+    {
+      "id": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+      "type": "EvergreenNote",
+      "label": "Frozen task-specific harnesses evolve within the backbone's competence range",
+      "title": "Frozen task-specific harnesses evolve within the backbone's competence range",
+      "slug": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+      "inputs": [
+        "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
+        "harness-evolution-pays-off-only-with-a-dense-held-out-oracle",
+        "evolved-harnesses-transfer-to-compact-agents-when-the-state-they-encode-is-frozen-not"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2608.08466",
+        "https://arxiv.org/html/2607.12227v4",
+        "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://arxiv.org/html/2607.08124v3",
+        "https://arxiv.org/html/2610.41216v1"
+      ],
+      "created_at": "2026-12-06T23:06:14Z",
+      "updated_at": "2026-12-06T23:06:14Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range.md"
     }
   ],
   "edges": [
@@ -27821,6 +27879,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+      "target": "agents-fail",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -28444,6 +28509,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-harnessopt-bench-evaluating-llms-at-harness-optimization",
       "target": "raw-harnessopt-bench-evaluating-llms-at-harness-optimization"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
+      "target": "raw-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses"
     },
     {
       "type": "SUMMARIZES",
@@ -31226,6 +31296,21 @@
       "target": "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest",
       "why": "Note A builds on Note B's frozen-reference/re-check mechanism and adds a new complementary-control framing: frozen replay plus falling human agreement/rising panel disagreement wired into the release gate.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+      "target": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+      "target": "harness-evolution-pays-off-only-with-a-dense-held-out-oracle"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+      "target": "evolved-harnesses-transfer-to-compact-agents-when-the-state-they-encode-is-frozen-not"
     },
     {
       "type": "SYNTHESIZES",
@@ -34412,8 +34497,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
-      "target": "agents-fail",
+      "source": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+      "target": "evolved-harness",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
