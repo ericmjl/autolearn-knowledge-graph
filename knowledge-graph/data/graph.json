@@ -19161,6 +19161,57 @@
       "created_at": "2026-12-06T21:04:03Z",
       "updated_at": "2026-12-06T21:04:03Z",
       "path": "source-notes/notes-on-towards-reliable-context-compression-for-long-horizon-agents-an-empirical-study-of.md"
+    },
+    {
+      "id": "raw-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+      "type": "RawArticle",
+      "label": "Quantifying Overclaiming Propensity in Frontier LLM Agents",
+      "title": "Quantifying Overclaiming Propensity in Frontier LLM Agents",
+      "url": "https://arxiv.org/html/2609.20812",
+      "hash_sha256": "433ebc08c28e4e8f",
+      "fetched_at": "2026-12-06T22:01:47Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/quantifying-overclaiming-propensity-in-frontier-llm-agents.md",
+      "created_at": "2026-12-06T22:08:18Z"
+    },
+    {
+      "id": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+      "type": "SourceNote",
+      "label": "Notes on: Quantifying Overclaiming Propensity in Frontier LLM Agents",
+      "title": "Notes on: Quantifying Overclaiming Propensity in Frontier LLM Agents",
+      "raw": "quantifying-overclaiming-propensity-in-frontier-llm-agents",
+      "url": "https://arxiv.org/html/2609.20812",
+      "created_at": "2026-12-06T22:02:41Z",
+      "updated_at": "2026-12-06T22:02:41Z",
+      "path": "source-notes/notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents.md"
+    },
+    {
+      "id": "subagent-reports-are-auditable-only-against-the-transcript",
+      "type": "EvergreenNote",
+      "label": "Subagent reports are auditable only against the transcript",
+      "title": "Subagent reports are auditable only against the transcript",
+      "slug": "subagent-reports-are-auditable-only-against-the-transcript",
+      "inputs": [
+        "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+        "claim-ledger-auditing-extends-across-agents-through-the-subagent-report"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2609.20812",
+        "https://arxiv.org/html/2611.17041",
+        "https://arxiv.org/html/2606.02060",
+        "https://arxiv.org/html/2609.17930v1",
+        "https://sierra.ai/blog/benchmarking-ai-agents",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-06T22:04:51Z",
+      "updated_at": "2026-12-06T22:07:01Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/subagent-reports-are-auditable-only-against-the-transcript.md"
     }
   ],
   "edges": [
@@ -27637,6 +27688,139 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-we-used-agentic-ai-to-automate-fixes-for-flaky-tests",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-naive-retries-are-quietly-wrecking-your-production-agent",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-towards-reliable-context-compression-for-long-horizon-agents-an-empirical-study-of",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-towards-reliable-context-compression-for-long-horizon-agents-an-empirical-study-of",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-towards-reliable-context-compression-for-long-horizon-agents-an-empirical-study-of",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-towards-reliable-context-compression-for-long-horizon-agents-an-empirical-study-of",
+      "target": "long-horizon-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-trueforge-context-compaction-explained",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-where-do-deep-research-agents-go-wrong-span-level-error-localization-in-agent-trajectories",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "budget-contracts-turn-sufficiency-gates-into-a-termination-condition",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-erases-in-context-constraints-pinning-restores-them",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-erases-in-context-constraints-pinning-restores-them",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "single-agent-reasoning-wins-on-matched-budgets-until-context-degrades",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sufficiency-gates-bound-multi-hop-retrieval-loops",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -28750,6 +28934,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-quantifying-and-mitigating-self-preference-bias-of-llm-judges",
       "target": "raw-quantifying-and-mitigating-self-preference-bias-of-llm-judges"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+      "target": "raw-quantifying-overclaiming-propensity-in-frontier-llm-agents"
     },
     {
       "type": "SUMMARIZES",
@@ -33519,6 +33708,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "subagent-reports-are-auditable-only-against-the-transcript",
+      "target": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "subagent-reports-are-auditable-only-against-the-transcript",
+      "target": "claim-ledger-auditing-extends-across-agents-through-the-subagent-report"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "subtle-and-spread-first-mistakes-remain-the-hardest-error-to-localize",
       "target": "notes-on-where-do-deep-research-agents-go-wrong-span-level-error-localization-in-agent-trajectories"
     },
@@ -34213,134 +34412,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long",
-      "target": "full-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long",
-      "target": "token-budget",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-we-used-agentic-ai-to-automate-fixes-for-flaky-tests",
-      "target": "full-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
-      "target": "full-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-naive-retries-are-quietly-wrecking-your-production-agent",
-      "target": "full-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal",
-      "target": "full-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for",
-      "target": "token-budget",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token",
-      "target": "token-budget",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-towards-reliable-context-compression-for-long-horizon-agents-an-empirical-study-of",
-      "target": "full-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-towards-reliable-context-compression-for-long-horizon-agents-an-empirical-study-of",
-      "target": "token-budget",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-towards-reliable-context-compression-for-long-horizon-agents-an-empirical-study-of",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-towards-reliable-context-compression-for-long-horizon-agents-an-empirical-study-of",
-      "target": "long-horizon-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-trueforge-context-compaction-explained",
-      "target": "token-budget",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-where-do-deep-research-agents-go-wrong-span-level-error-localization-in-agent-trajectories",
-      "target": "full-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "budget-contracts-turn-sufficiency-gates-into-a-termination-condition",
-      "target": "token-budget",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "compaction-erases-in-context-constraints-pinning-restores-them",
-      "target": "full-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "compaction-erases-in-context-constraints-pinning-restores-them",
-      "target": "token-budget",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "single-agent-reasoning-wins-on-matched-budgets-until-context-degrades",
-      "target": "full-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "sufficiency-gates-bound-multi-hop-retrieval-loops",
-      "target": "token-budget",
+      "source": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+      "target": "agents-fail",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
