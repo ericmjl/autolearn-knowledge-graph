@@ -27146,6 +27146,78 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "judge-gate": {
+   "name": "judge gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provider-refresh": {
+   "name": "provider refresh",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drift-layer": {
+   "name": "drift layer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weekly-judge-vs-judge-re-check": {
+   "name": "weekly judge-vs-judge re-check",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pin-by-snapshot-id": {
+   "name": "pin by snapshot ID",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move---tianpan.co": {
+   "name": "LLM-as-Judge Drift: When Your Evaluator Upgrades and All Your Numbers Move - TianPan.co",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "baseline-judge": {
+   "name": "baseline judge",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "snapshot-id": {
+   "name": "snapshot ID",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-vs-judge-calibration": {
+   "name": "judge-vs-judge calibration",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "disagreement-triage": {
+   "name": "disagreement triage",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-stratified-sample": {
+   "name": "fixed stratified sample",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "re-pin-on-a-schedule": {
+   "name": "re-pin on a schedule",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -38161,6 +38233,56 @@
    "string": 0.727,
    "cosine": 0.884,
    "note": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "provider refresh",
+   "b": "evidence refresh",
+   "b_id": "evidence-refresh",
+   "string": 0.75,
+   "cosine": 0.759,
+   "note": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "drift layer",
+   "b": "drift alert",
+   "b_id": "drift-alert",
+   "string": 0.818,
+   "cosine": 0.797,
+   "note": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "baseline judge",
+   "b": "baseline models",
+   "b_id": "baseline-models",
+   "string": 0.786,
+   "cosine": 0.778,
+   "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "snapshot ID",
+   "b": "pin by snapshot ID",
+   "b_id": "pin-by-snapshot-id",
+   "string": 0.759,
+   "cosine": 0.839,
+   "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "judge-vs-judge calibration",
+   "b": "judge calibration",
+   "b_id": "judge-calibration",
+   "string": 0.791,
+   "cosine": 0.929,
+   "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -729,6 +729,114 @@
   "how": "alias"
  },
  {
+  "note": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
+  "kind": "evergreen",
+  "surface": "judge gate",
+  "type": "Concept",
+  "quote": "A judge gate must treat a provider refresh as a new instrument, not a quiet update to the old one.",
+  "id": "judge-gate",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
+  "kind": "evergreen",
+  "surface": "provider refresh",
+  "type": "Concept",
+  "quote": "A judge gate must treat a provider refresh as a new instrument, not a quiet update to the old one.",
+  "id": "provider-refresh",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
+  "kind": "evergreen",
+  "surface": "drift layer",
+  "type": "Concept",
+  "quote": "The new contribution is the drift layer underneath the gate.",
+  "id": "drift-layer",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
+  "kind": "evergreen",
+  "surface": "calibration gate",
+  "type": "Concept",
+  "quote": "until it passes a calibration gate for the rubric and corpus it grades",
+  "id": "calibration-gate",
+  "how": "alias"
+ },
+ {
+  "note": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
+  "kind": "evergreen",
+  "surface": "weekly judge-vs-judge re-check",
+  "type": "Method",
+  "quote": "A weekly judge-vs-judge re-check runs an independent judge",
+  "id": "weekly-judge-vs-judge-re-check",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
+  "kind": "evergreen",
+  "surface": "pin by snapshot ID",
+  "type": "Method",
+  "quote": "pin by snapshot ID, not alias",
+  "id": "pin-by-snapshot-id",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
+  "kind": "evergreen",
+  "surface": "Gwet's AC2",
+  "type": "Metric",
+  "quote": "Gwet's AC2 or Spearman and Kendall rank correlations track agreement better than Cohen's kappa or Krippendorff's alpha",
+  "id": "gwet-s-ac2",
+  "how": "alias"
+ },
+ {
+  "note": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
+  "kind": "evergreen",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "Gwet's AC2 or Spearman and Kendall rank correlations track agreement better than Cohen's kappa or Krippendorff's alpha",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
+  "kind": "evergreen",
+  "surface": "Spearman",
+  "type": "Metric",
+  "quote": "Gwet's AC2 or Spearman and Kendall rank correlations track agreement better than Cohen's kappa or Krippendorff's alpha",
+  "id": "spearman",
+  "how": "alias"
+ },
+ {
+  "note": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
+  "kind": "evergreen",
+  "surface": "Kendall",
+  "type": "Metric",
+  "quote": "Gwet's AC2 or Spearman and Kendall rank correlations track agreement better than Cohen's kappa or Krippendorff's alpha",
+  "id": "kendall",
+  "how": "alias"
+ },
+ {
+  "note": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
+  "kind": "evergreen",
+  "surface": "Krippendorff's alpha",
+  "type": "Metric",
+  "quote": "Gwet's AC2 or Spearman and Kendall rank correlations track agreement better than Cohen's kappa or Krippendorff's alpha",
+  "id": "krippendorff-s-alpha",
+  "how": "alias"
+ },
+ {
+  "note": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
+  "kind": "evergreen",
+  "surface": "LLM-as-Judge Drift: When Your Evaluator Upgrades and All Your Numbers Move - TianPan.co",
+  "type": "Paper",
+  "quote": "LLM-as-Judge Drift: When Your Evaluator Upgrades and All Your Numbers Move - TianPan.co",
+  "id": "llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move---tianpan.co",
+  "how": "new"
+ },
+ {
   "note": "a-least-privilege-agent-gateway-enforces-policy-outside-the-execution-path",
   "kind": "evergreen",
   "surface": "least-privilege agent gateway",
@@ -21084,7 +21192,7 @@
   "type": "Method",
   "quote": "The fix is a two-loop split: an outer loop that owns the plan, persistent memory, and stop conditions, and an inner loop that runs one step as a tight think-act-verify cycle.",
   "id": "two-loop-split",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
@@ -21093,7 +21201,7 @@
   "type": "Concept",
   "quote": "The fix is a two-loop split: an outer loop that owns the plan, persistent memory, and stop conditions, and an inner loop that runs one step as a tight think-act-verify cycle.",
   "id": "outer-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
@@ -21111,7 +21219,7 @@
   "type": "Method",
   "quote": "Every inner loop ends with a concrete verifier.",
   "id": "concrete-verifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
@@ -21120,7 +21228,7 @@
   "type": "Concept",
   "quote": "The plan is an artifact, not a thought.",
   "id": "plan",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
@@ -21147,7 +21255,7 @@
   "type": "Concept",
   "quote": "Loop traps get per-tool-call signatures in the episodic log and a hard stop rule",
   "id": "loop-traps",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
@@ -21156,7 +21264,7 @@
   "type": "Concept",
   "quote": "goal drift gets a periodic re-read of the goal and plan with an explicit alignment check",
   "id": "goal-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
@@ -21165,7 +21273,7 @@
   "type": "Concept",
   "quote": "phantom progress gets specific verifiers (17 named tests, not 'tests pass')",
   "id": "phantom-progress",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
@@ -21174,7 +21282,7 @@
   "type": "Metric",
   "quote": "Step success rate, plan completion rate, and cost per completed goal are the metrics that matter.",
   "id": "step-success-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-effective-agents-anthropic",
@@ -32667,6 +32775,114 @@
   "type": "Metric",
   "quote": "Judge cost should stay under 10-15% of production LLM cost",
   "id": "production-llm-cost",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
+  "kind": "source-note",
+  "surface": "baseline judge",
+  "type": "Concept",
+  "quote": "Pin the baseline judge by snapshot ID.",
+  "id": "baseline-judge",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
+  "kind": "source-note",
+  "surface": "snapshot ID",
+  "type": "Concept",
+  "quote": "Pin the baseline judge by snapshot ID.",
+  "id": "snapshot-id",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
+  "kind": "source-note",
+  "surface": "judge-vs-judge calibration",
+  "type": "Method",
+  "quote": "run judge-vs-judge calibration on a fixed stratified sample weekly, with disagreement triage and a hard floor for agreement.",
+  "id": "judge-vs-judge-calibration",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
+  "kind": "source-note",
+  "surface": "disagreement triage",
+  "type": "Method",
+  "quote": "run judge-vs-judge calibration on a fixed stratified sample weekly, with disagreement triage and a hard floor for agreement.",
+  "id": "disagreement-triage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
+  "kind": "source-note",
+  "surface": "fixed stratified sample",
+  "type": "Dataset",
+  "quote": "run judge-vs-judge calibration on a fixed stratified sample weekly, with disagreement triage and a hard floor for agreement.",
+  "id": "fixed-stratified-sample",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
+  "kind": "source-note",
+  "surface": "Cohen's Kappa",
+  "type": "Metric",
+  "quote": "Cohen's Kappa and Krippendorff's Alpha misbehave in skewed score distributions; Gwet's AC2 and rank correlations (Spearman, Kendall) are more robust.",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
+  "kind": "source-note",
+  "surface": "Gwet's AC2",
+  "type": "Metric",
+  "quote": "Cohen's Kappa and Krippendorff's Alpha misbehave in skewed score distributions; Gwet's AC2 and rank correlations (Spearman, Kendall) are more robust.",
+  "id": "gwet-s-ac2",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
+  "kind": "source-note",
+  "surface": "re-pin on a schedule",
+  "type": "Method",
+  "quote": "Re-pin on a schedule, in parallel. Run the old pinned judge and the new candidate judge on the same dataset (production traces, eval set, held-out meta-eval set) in parallel",
+  "id": "re-pin-on-a-schedule",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
+  "kind": "source-note",
+  "surface": "production traces",
+  "type": "Dataset",
+  "quote": "Run the old pinned judge and the new candidate judge on the same dataset (production traces, eval set, held-out meta-eval set) in parallel",
+  "id": "production-traces",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
+  "kind": "source-note",
+  "surface": "phantom wins",
+  "type": "Concept",
+  "quote": "Phantom wins are worse than phantom regressions.",
+  "id": "phantom-win",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
+  "kind": "source-note",
+  "surface": "phantom regressions",
+  "type": "Concept",
+  "quote": "Phantom wins are worse than phantom regressions.",
+  "id": "phantom-regressions",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
+  "kind": "source-note",
+  "surface": "judge drift",
+  "type": "Concept",
+  "quote": "Judge drift runs on its own clock.",
+  "id": "judge-drift",
   "how": "alias"
  },
  {
@@ -50334,7 +50550,7 @@
   "type": "Concept",
   "quote": "Long-horizon agents need layered control from two loops: an outer loop that owns the plan, memory, and stop conditions, and an inner loop that proves each step with a concrete verifier.",
   "id": "two-loops",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
@@ -50361,7 +50577,7 @@
   "type": "Method",
   "quote": "The inner loop runs one step as a tight think-act-verify cycle, returning a status, evidence, and a next hint.",
   "id": "think-act-verify-cycle",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
@@ -50370,7 +50586,7 @@
   "type": "Method",
   "quote": "a same-signature retry rule that stops the run after three identical calls and asks for human input",
   "id": "same-signature-retry-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
@@ -50379,7 +50595,7 @@
   "type": "Method",
   "quote": "hard loop-trap detection via per-tool-call signatures",
   "id": "loop-trap-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
@@ -50406,7 +50622,7 @@
   "type": "Concept",
   "quote": "layered budgets beat a single counter",
   "id": "single-counter",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
@@ -50424,7 +50640,7 @@
   "type": "Metric",
   "quote": "Track step success rate, plan completion rate, cost per completed goal, wall-clock to completion, and human interventions per run, per task type.",
   "id": "cost-per-completed-goal",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
@@ -50433,7 +50649,7 @@
   "type": "Concept",
   "quote": "a graceful stop-and-handoff instead of an abrupt kill",
   "id": "graceful-stop-and-handoff",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "paired-replay-separates-product-drift-from-judge-drift",

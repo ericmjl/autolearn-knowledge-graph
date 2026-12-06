@@ -1,0 +1,123 @@
+{
+ "note": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cb31c85f52d24c5c",
+ "extracted_at": "2026-12-06T15:17:03-05:00",
+ "prompt_tokens": 1703,
+ "completion_tokens": 4837,
+ "reasoning_tokens": 3844,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 110.5,
+ "completion_tokens_all": 4837,
+ "entities": [
+  {
+   "name": "judge gate",
+   "type": "Concept",
+   "quote": "A judge gate must treat a provider refresh as a new instrument, not a quiet update to the old one."
+  },
+  {
+   "name": "provider refresh",
+   "type": "Concept",
+   "quote": "A judge gate must treat a provider refresh as a new instrument, not a quiet update to the old one."
+  },
+  {
+   "name": "drift layer",
+   "type": "Concept",
+   "quote": "The new contribution is the drift layer underneath the gate."
+  },
+  {
+   "name": "calibration gate",
+   "type": "Concept",
+   "quote": "until it passes a calibration gate for the rubric and corpus it grades"
+  },
+  {
+   "name": "weekly judge-vs-judge re-check",
+   "type": "Method",
+   "quote": "A weekly judge-vs-judge re-check runs an independent judge"
+  },
+  {
+   "name": "pin by snapshot ID",
+   "type": "Method",
+   "quote": "pin by snapshot ID, not alias"
+  },
+  {
+   "name": "Gwet's AC2",
+   "type": "Metric",
+   "quote": "Gwet's AC2 or Spearman and Kendall rank correlations track agreement better than Cohen's kappa or Krippendorff's alpha"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "Gwet's AC2 or Spearman and Kendall rank correlations track agreement better than Cohen's kappa or Krippendorff's alpha"
+  },
+  {
+   "name": "Spearman",
+   "type": "Metric",
+   "quote": "Gwet's AC2 or Spearman and Kendall rank correlations track agreement better than Cohen's kappa or Krippendorff's alpha"
+  },
+  {
+   "name": "Kendall",
+   "type": "Metric",
+   "quote": "Gwet's AC2 or Spearman and Kendall rank correlations track agreement better than Cohen's kappa or Krippendorff's alpha"
+  },
+  {
+   "name": "Krippendorff's alpha",
+   "type": "Metric",
+   "quote": "Gwet's AC2 or Spearman and Kendall rank correlations track agreement better than Cohen's kappa or Krippendorff's alpha"
+  },
+  {
+   "name": "LLM-as-Judge Drift: When Your Evaluator Upgrades and All Your Numbers Move - TianPan.co",
+   "type": "Paper",
+   "quote": "LLM-as-Judge Drift: When Your Evaluator Upgrades and All Your Numbers Move - TianPan.co"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Gwet's AC2",
+   "relation": "improves_on",
+   "target": "Cohen's kappa",
+   "quote": "Gwet's AC2 or Spearman and Kendall rank correlations track agreement better than Cohen's kappa or Krippendorff's alpha",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Gwet's AC2 tracks agreement better than Cohen's kappa."
+  },
+  {
+   "source": "Spearman",
+   "relation": "improves_on",
+   "target": "Krippendorff's alpha",
+   "quote": "Gwet's AC2 or Spearman and Kendall rank correlations track agreement better than Cohen's kappa or Krippendorff's alpha",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Spearman rank correlations track agreement better than Krippendorff's alpha."
+  },
+  {
+   "source": "Kendall",
+   "relation": "improves_on",
+   "target": "Cohen's kappa",
+   "quote": "Gwet's AC2 or Spearman and Kendall rank correlations track agreement better than Cohen's kappa or Krippendorff's alpha",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Kendall rank correlations track agreement better than Cohen's kappa."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "drift layer",
+    "relation": "part_of",
+    "target": "judge gate",
+    "quote": "A judge gate must treat a provider refresh as a new instrument, not a quiet update to the old one. The new contribution is the drift layer underneath the gate."
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

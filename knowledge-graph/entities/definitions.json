@@ -5984,6 +5984,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says a judge compares AI-generated output against baseline examples of good outputs when scoring."
   },
+  "baseline-judge": {
+   "evidence_quote": "Pin the baseline judge by snapshot ID.",
+   "generated_at": "2026-12-06T15:31:51-05:00",
+   "input_hash": "c1b3f2a067c95524",
+   "model": "inkling-2-mini",
+   "name": "baseline judge",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943"
+   ],
+   "text": "The baseline judge is the judge pinned by snapshot ID and recorded with model ID, snapshot date, temperature, system prompt hash and rubric version in eval runs.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says pin baseline judge by snapshot ID and record model ID, snapshot date, temperature, system prompt hash, rubric version."
+  },
   "baseline-models": {
    "evidence_quote": "baseline models trained on identical data with trigger and behavior uncorrelated",
    "generated_at": "2026-12-05T13:32:21-05:00",
@@ -8004,20 +8019,21 @@
   },
   "calibration-gate": {
    "evidence_quote": "the calibration gate itself is discriminability screening, self-preference screening, and human-label agreement above roughly 0.80",
-   "generated_at": "2026-12-06T05:21:27-05:00",
-   "input_hash": "b7ee820bf4c1a73a",
+   "generated_at": "2026-12-06T15:31:00-05:00",
+   "input_hash": "2d36d805909ef236",
    "model": "inkling-2-mini",
    "name": "calibration gate",
    "prompt_version": "d4",
    "source_notes": [
     "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic",
+    "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
     "notes-on-your-llm-judge-is-untested-software-gate-it-like-the-rest-of-the-suite",
     "uncalibrated-judges-may-comment-but-must-never-block-the-merge"
    ],
-   "text": "A calibration gate is a screening check that an LLM judge must pass, covering discriminability, self-preference and human-label agreement, before it can block a merge.",
+   "text": "A calibration gate is a screening step a judge must pass before it can block merges, checking discriminability, self-preference, and human-label agreement above roughly 0.80.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as discriminability, self-preference and human-label agreement screening before a judge can block a merge."
+   "verifier_reason": "Passages define the gate as discriminability, self-preference, and human-label agreement above ~0.80, required before a judge blocks merges."
   },
   "calibration-loop": {
    "evidence_quote": "the calibration loop, where reviewers adjudicate disagreements and tighten requirements until verdicts stabilize",
@@ -11010,23 +11026,23 @@
   },
   "cohen-s-kappa": {
    "evidence_quote": "Calibrate the judge with Cohen's kappa, not raw agreement.",
-   "generated_at": "2026-12-05T17:26:36-05:00",
-   "input_hash": "d24bbc76aab2a248",
+   "generated_at": "2026-12-06T15:31:00-05:00",
+   "input_hash": "4945fafd24182b91",
    "model": "inkling-2-mini",
    "name": "Cohen's kappa",
    "prompt_version": "d4",
    "source_notes": [
+    "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
     "claim-level-judges-need-repeated-re-validation-not-one-time-calibration",
     "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
     "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow",
     "notes-on-how-to-evaluate-an-ai-agent-before-production",
-    "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost",
-    "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co"
+    "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost"
    ],
-   "text": "Cohen's kappa is a chance-corrected agreement metric used to calibrate and validate LLM judges, tracked against a threshold (around 0.6) rather than raw agreement.",
+   "text": "Cohen's kappa is a chance-corrected agreement metric used to calibrate LLM judges against human labels, with low values flagging rubric revision and higher values supporting trust.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Cohen's kappa as chance-corrected agreement used to calibrate/validate LLM judges, tracked against ~0.6/0.61 thresholds rather than raw agreement."
+   "verifier_reason": "Passages describe Cohen's kappa as chance-corrected agreement used to calibrate judges against human labels, with low values flagging rubric revision and higher values supporting trust."
   },
   "cold-start": {
    "evidence_quote": "a cold start costs conversation start plus warm-up",
@@ -17157,6 +17173,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes a panel of judges whose rising disagreement rate flags an ambiguous rubric before the score moves."
   },
+  "disagreement-triage": {
+   "evidence_quote": "with disagreement triage and a hard floor for agreement",
+   "generated_at": "2026-12-06T15:31:51-05:00",
+   "input_hash": "ea5e508ac21a8501",
+   "model": "inkling-2-mini",
+   "name": "disagreement triage",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943"
+   ],
+   "text": "Disagreement triage is the handling of judge-vs-judge disagreements in weekly calibration on a fixed stratified sample, alongside a hard floor for agreement.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage pairs disagreement triage with weekly judge-vs-judge calibration on a fixed stratified sample and a hard floor for agreement."
+  },
   "discipline-level-playbook": {
    "evidence_quote": "evolved harnesses share a discipline-level playbook but near-disjoint ecosystem machinery",
    "generated_at": "2026-12-05T08:36:31-05:00",
@@ -17830,6 +17861,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages show Drift Gauntlet has four streams and is used to assess improvement without catastrophic forgetting or memory pollution."
+  },
+  "drift-layer": {
+   "evidence_quote": "The new contribution is the drift layer underneath the gate.",
+   "generated_at": "2026-12-06T15:32:19-05:00",
+   "input_hash": "b875f5885103a943",
+   "model": "inkling-2-mini",
+   "name": "drift layer",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument"
+   ],
+   "text": "The drift layer is the layer underneath the gate that records the judge's model ID, snapshot date, temperature, decoding parameters, rubric version hash and few-shot examples, and stops score comparisons from drawing a line through a judge-version discontinuity.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the drift layer records judge ID/snapshot/temperature/decoding/rubric hash/few-shot examples and blocks lines across judge-version discontinuities."
   },
   "drift-loop": {
    "evidence_quote": "a drift loop that keeps the calibration set frozen and versioned",
@@ -22553,6 +22599,21 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passage only reports failure/no-gain findings, not what the monitors are."
   },
+  "fixed-stratified-sample": {
+   "evidence_quote": "run judge-vs-judge calibration on a fixed stratified sample weekly",
+   "generated_at": "2026-12-06T15:32:19-05:00",
+   "input_hash": "c36aa66be289d8c0",
+   "model": "inkling-2-mini",
+   "name": "fixed stratified sample",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943"
+   ],
+   "text": "A fixed stratified sample is the sample on which judge-vs-judge calibration is run weekly, with disagreement triage and a hard floor for agreement.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage says judge-vs-judge calibration is run weekly on a fixed stratified sample with disagreement triage and a hard agreement floor."
+  },
   "fixed-threshold-baseline": {
    "evidence_quote": "AutoCompact beats the fixed-threshold baseline, because a token trigger cannot know that compaction would interrupt debugging or editing mid-phase",
    "generated_at": "2026-12-05T22:28:33-05:00",
@@ -27010,20 +27071,22 @@
    "verifier_reason": "Passages describe gVisor as a user-space kernel/sandbox isolation layer for LLM-generated code and agent sandboxes."
   },
   "gwet-s-ac2": {
-   "evidence_quote": "Gwet's AC2 is more robust to that skew.",
-   "generated_at": "2026-12-05T07:35:49-05:00",
-   "input_hash": "0be4c0835dc1914e",
+   "evidence_quote": "Gwet's AC2 or Spearman and Kendall rank correlations track agreement better than Cohen's kappa or Krippendorff's alpha",
+   "generated_at": "2026-12-06T15:31:00-05:00",
+   "input_hash": "42b0322e394e601b",
    "model": "inkling-2-mini",
    "name": "Gwet's AC2",
    "prompt_version": "d4",
    "source_notes": [
+    "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
     "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
-    "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co"
+    "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co",
+    "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943"
    ],
-   "text": "Gwet's AC2 is an agreement metric for judges and evaluators, more robust than Cohen's kappa or Krippendorff's alpha on skewed production score distributions.",
+   "text": "Gwet's AC2 is an agreement metric used to measure judge agreement on skewed production distributions, where it is more robust than Cohen's kappa or Krippendorff's alpha.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages state AC2 is an agreement metric more robust than Cohen's kappa or Krippendorff's alpha on skewed production distributions."
+   "verifier_reason": "Passages state Gwet's AC2 tracks agreement better than Cohen's kappa or Krippendorff's alpha on skewed production distributions."
   },
   "hackbench": {
    "evidence_quote": "HackBench, from Meta AI's RAM team, measures how well LLM monitors detect and localize reward hacking in full autoresearch trajectories.",
@@ -32066,6 +32129,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly defines it as a zero-cost tripwire for truncation regressions in a calibrate-then-trust cadence, not a prompt repair."
   },
+  "judge-gate": {
+   "evidence_quote": "A judge gate must treat a provider refresh as a new instrument, not a quiet update to the old one.",
+   "generated_at": "2026-12-06T15:32:19-05:00",
+   "input_hash": "b89ca517af53c42a",
+   "model": "inkling-2-mini",
+   "name": "judge gate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument"
+   ],
+   "text": "A judge gate is the calibration gate a candidate judge must pass for the rubric and corpus it grades before becoming merge-blocking, and it treats a provider refresh as a new instrument rather than a quiet update.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says candidate judges pass a calibration gate for rubric/corpus before becoming merge-blocking, and treats provider refresh as a new instrument."
+  },
   "judge-guided-sft": {
    "evidence_quote": "teaches basic compact() behavior",
    "generated_at": "2026-12-05T22:29:19-05:00",
@@ -32216,6 +32294,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states judge validation is a recurring per-change gate plus a drift loop, not a launch check, with pre-merge CI, post-deploy sampling and learning loop."
+  },
+  "judge-vs-judge-calibration": {
+   "evidence_quote": "run judge-vs-judge calibration on a fixed stratified sample weekly, with disagreement triage and a hard floor for agreement.",
+   "generated_at": "2026-12-06T15:32:19-05:00",
+   "input_hash": "bc0bb843ac543ea9",
+   "model": "inkling-2-mini",
+   "name": "judge-vs-judge calibration",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943"
+   ],
+   "text": "Judge-vs-judge calibration is the weekly check of judges against each other on a fixed stratified sample, with disagreement triage and a hard floor for agreement.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes weekly judge-vs-judge calibration on a fixed stratified sample with disagreement triage and a hard floor for agreement."
   },
   "judgebench": {
    "evidence_quote": "JudgeBench across 20 NLP tasks and 11 judge models",
@@ -32579,18 +32672,19 @@
   },
   "kendall": {
    "evidence_quote": "Spearman and Kendall rank correlations sidestep the rubric-boundary problem by answering whether two judges order traces the same way.",
-   "generated_at": "2026-12-05T07:45:59-05:00",
-   "input_hash": "5eb04d025e30a582",
+   "generated_at": "2026-12-06T15:31:51-05:00",
+   "input_hash": "69870ae835a35531",
    "model": "inkling-2-mini",
    "name": "Kendall",
    "prompt_version": "d4",
    "source_notes": [
+    "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
     "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co"
    ],
-   "text": "Kendall is a rank correlation that answers whether two judges order traces the same way.",
+   "text": "Kendall is a rank correlation used to measure agreement between judges, answering whether two judges order traces the same way.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage states Kendall is a rank correlation answering whether two judges order traces the same way."
+   "verifier_reason": "Passages call Kendall a rank correlation tracking judge agreement and answering whether two judges order traces the same way."
   },
   "kendall-s-tau": {
    "evidence_quote": "warning coverage ranks 27 probes with test agreement of Kendall's tau 0.94 while AUROC only reaches tau 0.33",
@@ -32965,20 +33059,21 @@
   },
   "krippendorff-s-alpha": {
    "evidence_quote": "Cohen's Kappa and Krippendorff's Alpha misbehave in the skewed score distributions typical of production evals",
-   "generated_at": "2026-12-05T07:32:26-05:00",
-   "input_hash": "143d17888650ee42",
+   "generated_at": "2026-12-06T15:31:32-05:00",
+   "input_hash": "28096d5342acaa60",
    "model": "inkling-2-mini",
    "name": "Krippendorff's alpha",
    "prompt_version": "d4",
    "source_notes": [
+    "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
     "calibrated-judges-not-trusted-ones-keep-evaluation-honest",
     "notes-on-evaluation-how-do-you-know-any-of-this-is-working",
     "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co"
    ],
-   "text": "Krippendorff's alpha is a metric for agreement between judges or raters, used to score how well they agree; it can misbehave in skewed score distributions.",
+   "text": "Krippendorff's alpha is a metric used to measure agreement between judges or graders, though it can misbehave on skewed production score distributions.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as an agreement measure between judges/raters (alpha = 0.764) and note it misbehaves in skewed score distributions."
+   "verifier_reason": "Passages describe it as an agreement measure between judges/graders that misbehaves on skewed production score distributions."
   },
   "kubectl": {
    "evidence_quote": "executes the plan with kubectl and tofu",
@@ -34697,6 +34792,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe LLM-as-grader evaluation as biased, adding self-bias and positional bias favoring own outputs and prompt positions."
+  },
+  "llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move---tianpan.co": {
+   "generated_at": "2026-12-06T15:32:45-05:00",
+   "input_hash": "899f277d6cbf4162",
+   "model": "inkling-2-mini",
+   "name": "LLM-as-Judge Drift: When Your Evaluator Upgrades and All Your Numbers Move - TianPan.co",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "llm-based-agents": {
    "evidence_quote": "The survey contrasts LLM-based agents with prior work that trained agents with limited knowledge in isolated environments",
@@ -37097,21 +37206,22 @@
    "verifier_reason": "Passage lists MedKGent-KG among three biomedical benchmarks used to evaluate GRASP alongside RiTeK and PMC."
   },
   "memory": {
-   "evidence_quote": "a memory tool (structured note-taking into persistent storage that survives across sessions)",
-   "generated_at": "2026-12-05T07:32:26-05:00",
-   "input_hash": "47219db04a627c55",
+   "evidence_quote": "Memory is three stores, not one vector store.",
+   "generated_at": "2026-12-06T15:31:32-05:00",
+   "input_hash": "59ba7ccc72b8fb23",
    "model": "inkling-2-mini",
    "name": "Memory",
    "prompt_version": "d4",
    "source_notes": [
     "clearing-compaction-and-memory-divide-context-management-by-failure-mode",
+    "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
     "notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook",
     "notes-on-llm-knowledge-base-freshness-scoring-metrics-and-framework"
    ],
-   "text": "Memory is a technique for structured note-taking into persistent storage that survives across sessions, helping carry context between sessions.",
+   "text": "Memory is a context-management method that keeps information across sessions, using stores such as a bounded scratchpad, an append-only episodic log, and a keyed facts store.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages define memory as structured note-taking into persistent storage surviving across sessions, aiding follow-up sessions."
+   "verifier_reason": "Passages describe memory as context management keeping information across sessions via bounded scratchpad, append-only episodic log, and keyed facts store."
   },
   "memory-augmented-scaffold": {
    "evidence_quote": "the memory-augmented scaffold never improves long-horizon GDS over the ReAct baseline",
@@ -44310,18 +44420,20 @@
    "verifier_reason": "Passage says phantom progress recurs and is countered with specific verifiers, not a generic 'tests pass' check."
   },
   "phantom-regressions": {
-   "generated_at": "2026-12-05T07:48:39-05:00",
-   "input_hash": "c37fe538ad837af9",
+   "evidence_quote": "out-of-family judges apply a different rubric and report regressions that feel catastrophic but are actually a different instrument",
+   "generated_at": "2026-12-06T15:31:51-05:00",
+   "input_hash": "fa59c4dac3f3f927",
    "model": "inkling-2-mini",
    "name": "phantom regressions",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co"
+    "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co",
+    "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943"
    ],
-   "text": "",
+   "text": "Phantom regressions are apparent score drops after a judge update that reflect a different judge or rubric rather than a real regression in the candidate.",
    "type": "Concept",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages describe regressions after judge updates that are actually a different instrument/rubric, not real candidate regressions."
   },
   "phantom-win": {
    "evidence_quote": "a judge upgrade plus rising scores gets treated as confirmation of the week's prompt change and ships",
@@ -44432,6 +44544,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage states PII retrieval and context leakage are caught by a PII evaluator; type Tool fits."
+  },
+  "pin-by-snapshot-id": {
+   "evidence_quote": "pin by snapshot ID, not alias",
+   "generated_at": "2026-12-06T15:32:45-05:00",
+   "input_hash": "edaa75720fc99518",
+   "model": "inkling-2-mini",
+   "name": "pin by snapshot ID",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument"
+   ],
+   "text": "Pin by snapshot ID is a technique that pins the judge by snapshot ID rather than alias, then runs the old pinned judge and the new candidate in parallel on the same dataset to measure per-category agreement.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states pinning is operational: pin by snapshot ID not alias, run old and new judges in parallel on same dataset, measure per-category agreement."
   },
   "pin-the-baseline-judge-by-snapshot-id": {
    "evidence_quote": "Pin the baseline judge by snapshot ID, not alias.",
@@ -46160,21 +46287,22 @@
   },
   "production-traces": {
    "evidence_quote": "the right size comes from production traces",
-   "generated_at": "2026-12-05T02:32:55-05:00",
-   "input_hash": "0614a66dbba6ff56",
+   "generated_at": "2026-12-06T15:31:00-05:00",
+   "input_hash": "c25f95ed8d8d412a",
    "model": "inkling-2-mini",
    "name": "production traces",
    "prompt_version": "d4",
    "source_notes": [
     "classify-idempotency-and-error-class-before-a-retry-budget-can-bind",
     "notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog",
+    "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
     "notes-on-naive-retries-are-quietly-wrecking-your-production-agent",
     "notes-on-your-users-drift-while-your-model-stands-still-tianpan-co"
    ],
-   "text": "Production traces are sampled records of live system behavior used to size retry budgets, refresh eval sets, and re-surface failure modes.",
+   "text": "Production traces are live traffic traces used to size retry budgets, refresh eval sets, and re-check judges against current traffic.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages say production traces size retry budgets, refresh eval sets, and re-surface failure modes via quarterly sampling."
+   "verifier_reason": "Passages use production traces to size retry budgets, refresh eval sets, and re-check judges against current traffic."
   },
   "production-traffic": {
    "evidence_quote": "the traffic a product actually serves",
@@ -47022,6 +47150,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states a hosted model behind a floating identifier can change even when the repository does not, which is provider drift."
+  },
+  "provider-refresh": {
+   "evidence_quote": "the judge clock ticks when a vendor issues a behavioral refresh",
+   "generated_at": "2026-12-06T15:32:45-05:00",
+   "input_hash": "a75464f50842ab07",
+   "model": "inkling-2-mini",
+   "name": "provider refresh",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument"
+   ],
+   "text": "A provider refresh is a vendor-issued behavioral change to a production judge alias that may ship without a version bump, so it must be treated as a new instrument rather than a quiet update.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes vendor-issued behavioral refresh to production aliases shipping without version bump, treated as new instrument not quiet update."
   },
   "provider-side-revocation": {
    "evidence_quote": "provider-side revocation",
@@ -49150,6 +49293,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "re-pin-on-a-schedule": {
+   "evidence_quote": "Re-pin on a schedule, in parallel. Run the old pinned judge and the new candidate judge on the same dataset",
+   "generated_at": "2026-12-06T15:32:45-05:00",
+   "input_hash": "abd34f2521c55de1",
+   "model": "inkling-2-mini",
+   "name": "re-pin on a schedule",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943"
+   ],
+   "text": "Re-pin on a schedule is a technique that runs the old pinned judge and a new candidate judge in parallel on the same dataset, measures per-category agreement, rebases high-agreement categories with a discontinuity annotation, and freezes low-agreement categories as known drift zones.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage gives the exact parallel old/new judge procedure, per-category agreement, rebase high-agreement categories, freeze low-agreement zones."
   },
   "re-represented-tasks": {
    "evidence_quote": "Loops converge only on re-represented tasks with real stop conditions",
@@ -57336,6 +57494,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "snapshot-id": {
+   "evidence_quote": "Pin the baseline judge by snapshot ID.",
+   "generated_at": "2026-12-06T15:33:06-05:00",
+   "input_hash": "e0c860fd91b0aabc",
+   "model": "inkling-2-mini",
+   "name": "snapshot ID",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943"
+   ],
+   "text": "A snapshot ID is the identifier used to pin a baseline judge and record the judge's model ID with snapshot date, temperature, system prompt hash and rubric version.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says pin baseline judge by snapshot ID and record model ID, snapshot date, temperature, system prompt hash, rubric version."
+  },
   "snowflake-cortex": {
    "evidence_quote": "warehouse-native AI functions (Snowflake Cortex, BigQuery Vertex AI, Databricks AI Functions)",
    "generated_at": "2026-12-04T15:38:06-05:00",
@@ -57722,20 +57895,21 @@
   },
   "spearman": {
    "evidence_quote": "Spearman and Kendall rank correlations sidestep the rubric-boundary problem by answering whether two judges order traces the same way.",
-   "generated_at": "2026-12-05T07:32:51-05:00",
-   "input_hash": "10ed656300d56988",
+   "generated_at": "2026-12-06T15:31:32-05:00",
+   "input_hash": "3b3a65923f76712b",
    "model": "inkling-2-mini",
    "name": "Spearman",
    "prompt_version": "d4",
    "source_notes": [
+    "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
     "a-passing-sufficiency-gate-can-be-an-edit-detector",
     "notes-on-chaincheck-near-perfect-evidence-sufficiency-scores-can-conceal-sensitivity-to",
     "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co"
    ],
-   "text": "Spearman is a rank correlation used to compare orderings, answering whether two judges order traces the same way and serving as a reproducibility gate threshold.",
+   "text": "Spearman is a rank-correlation metric used to check whether two judges order traces the same way and to gate score reproducibility.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages state Spearman is a rank correlation comparing judge orderings and appears as a reproducibility gate threshold (minimum 0.990383)."
+   "verifier_reason": "Passages describe Spearman as a rank correlation checking whether judges order traces the same way and gating score reproducibility."
   },
   "spec.md": {
    "evidence_quote": "a detailed spec.md (requirements, architecture, data models, testing strategy)",
@@ -67378,6 +67552,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly defines it as a weekly check verifying specific claims against source spans."
   },
+  "weekly-judge-vs-judge-re-check": {
+   "evidence_quote": "A weekly judge-vs-judge re-check runs an independent judge",
+   "generated_at": "2026-12-06T15:33:06-05:00",
+   "input_hash": "36bb409f202658f7",
+   "model": "inkling-2-mini",
+   "name": "weekly judge-vs-judge re-check",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument"
+   ],
+   "text": "A weekly judge-vs-judge re-check is a recurring check that runs an independent judge, ideally a different family and provider, over a fixed stratified sample of the same traces the primary judge scores.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as a weekly independent-judge check over a fixed stratified sample of the same traces the primary judge scores."
+  },
   "weekly-strata": {
    "evidence_quote": "Pull traces in weekly strata, sample within each week proportionally, and oversample rare classes",
    "generated_at": "2026-12-04T23:43:35-05:00",
@@ -68443,5 +68632,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-06T14:46:27-05:00"
+ "updated_at": "2026-12-06T15:33:20-05:00"
 }

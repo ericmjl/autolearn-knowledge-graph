@@ -1,0 +1,140 @@
+{
+ "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "89907fd51a7c0241",
+ "extracted_at": "2026-12-06T15:19:35-05:00",
+ "prompt_tokens": 1885,
+ "completion_tokens": 4459,
+ "reasoning_tokens": 3384,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 260.0,
+ "completion_tokens_all": 16459,
+ "entities": [
+  {
+   "name": "baseline judge",
+   "type": "Concept",
+   "quote": "Pin the baseline judge by snapshot ID."
+  },
+  {
+   "name": "snapshot ID",
+   "type": "Concept",
+   "quote": "Pin the baseline judge by snapshot ID."
+  },
+  {
+   "name": "judge-vs-judge calibration",
+   "type": "Method",
+   "quote": "run judge-vs-judge calibration on a fixed stratified sample weekly, with disagreement triage and a hard floor for agreement."
+  },
+  {
+   "name": "disagreement triage",
+   "type": "Method",
+   "quote": "run judge-vs-judge calibration on a fixed stratified sample weekly, with disagreement triage and a hard floor for agreement."
+  },
+  {
+   "name": "fixed stratified sample",
+   "type": "Dataset",
+   "quote": "run judge-vs-judge calibration on a fixed stratified sample weekly, with disagreement triage and a hard floor for agreement."
+  },
+  {
+   "name": "Cohen's Kappa",
+   "type": "Metric",
+   "quote": "Cohen's Kappa and Krippendorff's Alpha misbehave in skewed score distributions; Gwet's AC2 and rank correlations (Spearman, Kendall) are more robust."
+  },
+  {
+   "name": "Gwet's AC2",
+   "type": "Metric",
+   "quote": "Cohen's Kappa and Krippendorff's Alpha misbehave in skewed score distributions; Gwet's AC2 and rank correlations (Spearman, Kendall) are more robust."
+  },
+  {
+   "name": "re-pin on a schedule",
+   "type": "Method",
+   "quote": "Re-pin on a schedule, in parallel. Run the old pinned judge and the new candidate judge on the same dataset (production traces, eval set, held-out meta-eval set) in parallel"
+  },
+  {
+   "name": "production traces",
+   "type": "Dataset",
+   "quote": "Run the old pinned judge and the new candidate judge on the same dataset (production traces, eval set, held-out meta-eval set) in parallel"
+  },
+  {
+   "name": "phantom wins",
+   "type": "Concept",
+   "quote": "Phantom wins are worse than phantom regressions."
+  },
+  {
+   "name": "phantom regressions",
+   "type": "Concept",
+   "quote": "Phantom wins are worse than phantom regressions."
+  },
+  {
+   "name": "judge drift",
+   "type": "Concept",
+   "quote": "Judge drift runs on its own clock."
+  }
+ ],
+ "relations": [
+  {
+   "source": "baseline judge",
+   "relation": "uses",
+   "target": "snapshot ID",
+   "quote": "Pin the baseline judge by snapshot ID.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says to pin the baseline judge by snapshot ID.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "disagreement triage",
+   "relation": "part_of",
+   "target": "judge-vs-judge calibration",
+   "quote": "run judge-vs-judge calibration on a fixed stratified sample weekly, with disagreement triage and a hard floor for agreement.",
+   "verifier": "supported",
+   "verifier_reason": "Disagreement triage is run as part of judge-vs-judge calibration."
+  },
+  {
+   "source": "judge-vs-judge calibration",
+   "relation": "evaluated_on",
+   "target": "fixed stratified sample",
+   "quote": "run judge-vs-judge calibration on a fixed stratified sample weekly, with disagreement triage and a hard floor for agreement.",
+   "verifier": "supported",
+   "verifier_reason": "Calibration is run on a fixed stratified sample."
+  },
+  {
+   "source": "Gwet's AC2",
+   "relation": "improves_on",
+   "target": "Cohen's Kappa",
+   "quote": "Cohen's Kappa and Krippendorff's Alpha misbehave in skewed score distributions; Gwet's AC2 and rank correlations (Spearman, Kendall) are more robust.",
+   "verifier": "supported",
+   "verifier_reason": "Gwet's AC2 is described as more robust than Cohen's Kappa."
+  },
+  {
+   "source": "re-pin on a schedule",
+   "relation": "uses",
+   "target": "production traces",
+   "quote": "Re-pin on a schedule, in parallel. Run the old pinned judge and the new candidate judge on the same dataset (production traces, eval set, held-out meta-eval set) in parallel",
+   "verifier": "supported",
+   "verifier_reason": "Re-pin runs judges on production traces among the datasets.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "phantom regressions",
+   "relation": "improves_on",
+   "target": "phantom wins",
+   "quote": "Phantom wins are worse than phantom regressions.",
+   "verifier": "supported",
+   "verifier_reason": "Phantom wins are worse than phantom regressions, so regressions are better."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,38 @@
+{
+ "note": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 984,
+ "completion_tokens": 414,
+ "reasoning_tokens": 276,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.7,
+ "completion_tokens_all": 414,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Gwet's AC2",
+   "relation": "improves_on",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Quote says Gwet's AC2 tracks agreement better than Cohen's kappa."
+  },
+  {
+   "id": 1,
+   "source": "Spearman",
+   "relation": "improves_on",
+   "target": "Krippendorff's alpha",
+   "verdict": "supported",
+   "reason": "Quote says Spearman rank correlations track agreement better than Krippendorff's alpha."
+  },
+  {
+   "id": 2,
+   "source": "Kendall",
+   "relation": "improves_on",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Quote says Kendall rank correlations track agreement better than Cohen's kappa."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1097,
+ "completion_tokens": 980,
+ "reasoning_tokens": 739,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.4,
+ "completion_tokens_all": 980,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "baseline judge",
+   "relation": "uses",
+   "target": "snapshot ID",
+   "verdict": "supported",
+   "reason": "Quote says to pin the baseline judge by snapshot ID."
+  },
+  {
+   "id": 1,
+   "source": "disagreement triage",
+   "relation": "part_of",
+   "target": "judge-vs-judge calibration",
+   "verdict": "supported",
+   "reason": "Disagreement triage is run as part of judge-vs-judge calibration."
+  },
+  {
+   "id": 2,
+   "source": "judge-vs-judge calibration",
+   "relation": "evaluated_on",
+   "target": "fixed stratified sample",
+   "verdict": "supported",
+   "reason": "Calibration is run on a fixed stratified sample."
+  },
+  {
+   "id": 3,
+   "source": "Gwet's AC2",
+   "relation": "improves_on",
+   "target": "Cohen's Kappa",
+   "verdict": "supported",
+   "reason": "Gwet's AC2 is described as more robust than Cohen's Kappa."
+  },
+  {
+   "id": 4,
+   "source": "re-pin on a schedule",
+   "relation": "uses",
+   "target": "production traces",
+   "verdict": "supported",
+   "reason": "Re-pin runs judges on production traces among the datasets."
+  },
+  {
+   "id": 5,
+   "source": "phantom regressions",
+   "relation": "improves_on",
+   "target": "phantom wins",
+   "verdict": "supported",
+   "reason": "Phantom wins are worse than phantom regressions, so regressions are better."
+  }
+ ]
+}
