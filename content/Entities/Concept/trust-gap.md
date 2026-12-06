@@ -2,6 +2,8 @@
 title: "trust gap"
 ---
 
+A trust gap is the failure of LLMs to reliably distinguish trusted from untrusted content, exploited by unstructured multi-agent dialogue and prompt injection.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

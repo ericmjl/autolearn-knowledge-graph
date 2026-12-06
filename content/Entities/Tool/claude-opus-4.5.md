@@ -2,6 +2,8 @@
 title: "Claude-Opus-4.5"
 ---
 
+Claude-Opus-4.5 is a model evaluated on misalignment and LLM-as-judge settings; it is reported at 1.3% misalignment and, as Claude-Opus-4.6, approaches the favorable region on Chatbot Arena.
+
 **Type:** Tool  
 **Also called:** Claude-Opus-4.6  
 **Mentioned in:** 3 notes

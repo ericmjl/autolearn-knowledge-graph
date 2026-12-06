@@ -2,6 +2,8 @@
 title: "pinned proxy"
 ---
 
+A pinned proxy is a network control that denies access by default and allows only an allow-list of package registries.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -95,6 +95,7 @@
 - [[notes-on-tasr-training-free-adaptive-stopping-for-iterative-retrieval|TASR: Training-Free Adaptive Stopping for Iterative Retrieval]]
 - [[notes-on-llm-wiki-maintenance-drift-contradictions-and-review|LLM Wiki Maintenance: Drift, Contradictions and Review]]
 - [[notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents|AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents]]
+- [[notes-on-monitor-for-prompt-drift-ai-evaluation-monitoring|Monitor for Prompt Drift — AI Evaluation & Monitoring]]
 
 ## Notes
 

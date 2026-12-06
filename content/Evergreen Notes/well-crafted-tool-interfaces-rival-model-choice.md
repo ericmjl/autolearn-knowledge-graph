@@ -37,8 +37,14 @@ Start with tool design as prompt engineering under version control: one tool per
 
 ## Entities mentioned
 
+- [[Entities/Concept/context|context]] (Concept)
+- [[Entities/Concept/interface|interface]] (Concept)
 - [[Entities/Concept/model-choice|model choice]] (Concept)
+- [[Entities/Concept/tool-design|tool design]] (Concept)
+- [[Entities/Method/context-shaped-responses|context-shaped responses]] (Method)
+- [[Entities/Method/description-precision|description precision]] (Method)
 - [[Entities/Method/first-call-selection-evals|first-call selection evals]] (Method)
+- [[Entities/Method/poka-yoke-schemas|poka-yoke schemas]] (Method)
 - [[Entities/Method/prompt-engineering|prompt-engineering]] (Method)
 - [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)
 - [[Entities/Organization/anthropic|Anthropic]] (Organization)

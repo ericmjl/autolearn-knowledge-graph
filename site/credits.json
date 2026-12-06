@@ -1280,6 +1280,13 @@
   "publication": "Goodfire",
   "date": "2026-09-17"
  },
+ "monitor-for-prompt-drift-ai-evaluation-monitoring": {
+  "title": "Monitor for Prompt Drift — AI Evaluation & Monitoring",
+  "url": "https://www.shiftquality.com/post/tutorial-6-monitor-for-prompt-drift",
+  "authors": "Shift Quality Editorial",
+  "publication": "ShiftQuality",
+  "date": "2026-07-08"
+ },
  "monitoring-and-discovering-reward-hacking-with-internal-representations-during-llm": {
   "title": "Monitoring and Discovering Reward Hacking with Internal Representations during LLM Evaluations",
   "url": "https://arxiv.org/html/2609.19101v2",

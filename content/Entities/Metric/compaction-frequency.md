@@ -2,6 +2,8 @@
 title: "compaction frequency"
 ---
 
+Compaction frequency is a metric that monitors track alongside compression ratio, post-compaction error rate, invariant failures, and repeated tool calls.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

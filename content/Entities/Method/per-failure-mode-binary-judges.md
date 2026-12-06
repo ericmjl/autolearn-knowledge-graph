@@ -2,6 +2,8 @@
 title: "per-failure-mode binary judges"
 ---
 
+Per-failure-mode binary judges are narrow binary judges used in the eval loop for decision models, and they beat one broad judge.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

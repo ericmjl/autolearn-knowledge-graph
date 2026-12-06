@@ -5,11 +5,12 @@ title: "SWE Refactor Bench"
 SWE Refactor Bench is a benchmark that audits agent migration runs.
 
 **Type:** Dataset  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-brownfield-agentic-engineering|Notes on: Brownfield Agentic Engineering]] — "SWE Refactor Bench found only 28 of 520 agent runs passed the migration audit"
+- [[Evergreen Notes/zone-maps-characterization-tests-and-durable-research-artifacts-make-brownfield-changes|Zone maps, characterization tests, and durable research artifacts make brownfield changes trustworthy]] — "SWE Refactor Bench reports only 28 of 520 agent runs passed its migration audit"
 
 ## Relations
 

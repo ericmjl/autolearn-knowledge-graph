@@ -2,8 +2,6 @@
 title: "GitHub"
 ---
 
-GitHub is an organization associated with public repositories, pull requests, transcripts and messages.
-
 **Type:** Organization  
 **Mentioned in:** 5 notes
 

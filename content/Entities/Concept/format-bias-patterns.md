@@ -2,6 +2,8 @@
 title: "format-bias patterns"
 ---
 
+Format-bias patterns are rigid format constraints, a weakly entangled bias that takes hundreds of steps to discover; Qwen3-4B hits them only 66% of the time.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

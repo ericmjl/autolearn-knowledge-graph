@@ -2,6 +2,8 @@
 title: "Composer 2.5"
 ---
 
+Composer 2.5 is a model evaluated on SWE-bench Pro, dropping from 74.7% to 54.0% when git history and internet access were sealed.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

@@ -2,6 +2,8 @@
 title: "outcome-level evals"
 ---
 
+Outcome-level evals are evals that can only flag whether the task finished.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

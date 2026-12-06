@@ -30,3 +30,10 @@ The synthesis is concrete. Log output token count as a metric on every response,
 ## How it relates
 
 - Extends [[green-exit-codes-certify-nothing-so-verify-the-artifact|Green exit codes certify nothing, so verify the artifact]]: Note A builds on Note B's artifact-verification rule by adding the token-count/content-length tripwire as a complementary layer.
+
+## Entities mentioned
+
+- [[Entities/Concept/zero-effect-success|Zero-effect success]] (Concept)
+- [[Entities/Method/artifact-check|artifact check]] (Method)
+- [[Entities/Method/token-check|token check]] (Method)
+- [[Entities/Metric/output-token-count|Output token count]] (Metric)

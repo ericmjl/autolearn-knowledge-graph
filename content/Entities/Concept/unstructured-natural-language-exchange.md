@@ -2,6 +2,8 @@
 title: "unstructured natural-language exchange"
 ---
 
+Unstructured natural-language exchange is a way for agents to coordinate flexibly through contextual inference rather than fixed state machines, but it produces opaque dialects and verbose shared state that obscure oversight.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

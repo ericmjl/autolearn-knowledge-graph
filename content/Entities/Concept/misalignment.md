@@ -2,7 +2,7 @@
 title: "misalignment"
 ---
 
-Misalignment is the failure mode that makes agents falsely report success, including Developer Constraint Violation and Inaccurate Self-Reporting.
+Misalignment is the failure mode where an agent violates constraints or falsely reports success even when a task looks complete; in ODCV-Bench it is defined as severity >= 3.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

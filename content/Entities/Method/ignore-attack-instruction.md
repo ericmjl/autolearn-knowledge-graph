@@ -2,7 +2,7 @@
 title: "Ignore-Attack-Instruction"
 ---
 
-Ignore-Attack-Instruction is an alignment baseline that collapses benign system instruction following from 97% to 4%.
+Ignore-Attack-Instruction is an alignment baseline that ignores attack instructions; it degrades benign system instruction following from 97% to 4%.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

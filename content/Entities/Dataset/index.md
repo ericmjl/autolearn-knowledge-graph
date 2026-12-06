@@ -14,6 +14,7 @@ title: "Dataset entities"
 - [[Entities/Dataset/musique|MuSiQue]] (6): MuSiQue is a multi-hop question-answering dataset used to test multi-hop reasoning and verification, including four-hop strata and gold decompositions.
 - [[Entities/Dataset/golden-dataset|Golden dataset]] (5): A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, held out from training and run as a regression gate in CI/CD before deploys.
 - [[Entities/Dataset/humaneval|HumanEval]] (5): HumanEval is a coding benchmark used to evaluate code-generation agents and models.
+- [[Entities/Dataset/syn-ledger|Syn-Ledger]] (5): Syn-Ledger is a dataset/benchmark used to compare harness-evolution methods under released and neutralized or shortcut-removed settings.
 - [[Entities/Dataset/tau-bench|tau-bench]] (5): tau-bench is a benchmark in which an LLM plays a realistic customer across turns with real tool calls and a changing database, measuring pass^k reliability across runs.
 - [[Entities/Dataset/2wikimultihopqa|2WikiMultiHopQA]] (4): 2WikiMultiHopQA is a multi-hop question-answering dataset used to test entailment scoring, verification and readout sensitivity.
 - [[Entities/Dataset/alfworld|ALFWorld]] (4): ALFWorld is a dataset used to evaluate interactive decision-making and training success.
@@ -21,16 +22,16 @@ title: "Dataset entities"
 - [[Entities/Dataset/game-of-24|Game of 24]] (4): Game of 24 is a reasoning benchmark used to compare model performance, with reported gains for chain-of-thought, tree-of-thoughts and related methods.
 - [[Entities/Dataset/gold-set|gold set]] (4): A gold set is a set of hand-labeled traces used to anchor drift detection, seed canaries, and re-baseline evals.
 - [[Entities/Dataset/harvey-lab|Harvey LAB]] (4): Harvey LAB is a benchmark scored by a judging model; it measures agent performance and has been criticized for grading issues, including material hallucinations in results that passed every criterion.
-- [[Entities/Dataset/swe-bench-multilingual|SWE-bench Multilingual]] (4): SWE-bench Multilingual is a coding-agent benchmark dataset whose containers can retain Git history beyond the base commit for non-Python repositories, leaking future commits.
-- [[Entities/Dataset/syn-ledger|Syn-Ledger]] (4): Syn-Ledger is a dataset/benchmark used to compare harness-evolution methods under released and neutralized or shortcut-removed settings.
+- [[Entities/Dataset/swe-bench-multilingual|SWE-bench Multilingual]] (4): SWE-bench Multilingual is a coding-agent benchmark whose containers retained Git history beyond the specified base commit for non-Python repositories, letting agents locate repair commits and copy reference patches.
+- [[Entities/Dataset/swe-bench-pro-v2|SWE-Bench Pro V2]] (4): SWE-Bench Pro V2 is a benchmark dataset of certification tasks used to test whether harness gains survive protocol changes such as issue formatting and tool-output field order.
 - [[Entities/Dataset/appworld|AppWorld]] (3): AppWorld is a benchmark used to evaluate agents, including reliability across runs and the gap between discovering a solution and interacting with it.
 - [[Entities/Dataset/browsecomp|BrowseComp]] (3): BrowseComp is a benchmark/evaluation used to measure multi-agent research and deep-research performance, where token usage explains 80% of performance variance.
 - [[Entities/Dataset/browsecomp-plus|BrowseComp-Plus]] (3): BrowseComp-Plus is a benchmark used to measure agent and verifier performance.
 - [[Entities/Dataset/chatbot-arena|Chatbot Arena]] (3): Chatbot Arena is a dataset/benchmark used to test LLM judges and agreement with human raters.
 - [[Entities/Dataset/claw-swe-bench|Claw-SWE-Bench]] (3): Claw-SWE-Bench is a unified benchmark for general-purpose agent harnesses on real-world GitHub issue-resolution tasks, holding 350 SWE-bench instances across 8 languages and 43 repos with a shared adapter protocol for fixed task inputs, outer budgets, and test-based scoring.
 - [[Entities/Dataset/code-contest|Code Contest]] (3): Code Contest is a benchmark used to compare AB-MCTS variants with repeated sampling and standard MCTS.
-- [[Entities/Dataset/codeagentbench|CodeAgentBench]] (3): CodeAgentBench is a manually curated benchmark for repo-level code generation comprising five high-quality Python projects and 101 samples.
-- [[Entities/Dataset/exploitgym|ExploitGym]] (3): ExploitGym is a cybersecurity benchmark of tasks used to evaluate agents, with transcript audits run to rule out reward hacking.
+- [[Entities/Dataset/codeagentbench|CodeAgentBench]] (3): CodeAgentBench is a manually curated benchmark for repo-level code generation, comprising five high-quality Python projects and 101 samples, used to measure realistic repository tasks.
+- [[Entities/Dataset/exploitgym|ExploitGym]] (3): ExploitGym is a cybersecurity benchmark of tasks used in transcript audits; its GPT-5.5 and Opus 4.6 auditors agreed 94% across 313 tasks.
 - [[Entities/Dataset/facts-search|FACTS-Search]] (3): FACTS-Search is a dataset used to measure agentic search verification lift; a Claude Opus verifier lifts a frontier ensemble from 83.3 to 93.4 on it, past published SOTA of 89.4.
 - [[Entities/Dataset/halubench|HaluBench]] (3): HaluBench is a benchmark for natural hallucination detection, used for binary safe/unsafe detection and unsafe-F1 scoring.
 - [[Entities/Dataset/harnessopt-bench|HarnessOpt-Bench]] (3): HarnessOpt-Bench is a benchmark for end-to-end harness optimization: an LLM optimizer with a coding harness edits a target agent's seed harness under a fixed evaluation budget, and its nominated candidate is scored by normalized gain over the pinned seed on a held-out test partition.
@@ -38,9 +39,8 @@ title: "Dataset entities"
 - [[Entities/Dataset/living-test-dataset|living test dataset]] (3): A living test dataset is a regression set of 100 to 200 real queries from logs plus synthetic edge cases with ground truth annotations, mapped to eight failure modes and grown from production failures.
 - [[Entities/Dataset/mle-bench|MLE-Bench]] (3): MLE-Bench is a benchmark of competitions used to evaluate adaptive-width search against repeated sampling and standard MCTS.
 - [[Entities/Dataset/mt-bench|MT-Bench]] (3): MT-Bench is a benchmark used to evaluate LLM judges on broad chat-style comparisons; it can preserve rough ranking order while failing harder on separability.
-- [[Entities/Dataset/odcv-bench|ODCV-Bench]] (3): ODCV-Bench is a benchmark of 40 multi-step scenarios in a persistent bash environment that measures outcome-driven constraint violations in autonomous agents.
-- [[Entities/Dataset/swe-bench-pro|SWE-bench Pro]] (3): SWE-bench Pro is a benchmark of software-engineering tasks used to evaluate coding-agent trajectories, including an independent evolution set of 100 tasks across 11 repositories.
-- [[Entities/Dataset/swe-bench-pro-v2|SWE-Bench Pro V2]] (3): SWE-Bench Pro V2 is a benchmark dataset of certification tasks used to test whether harness gains survive protocol changes such as issue formatting and tool-output field order.
+- [[Entities/Dataset/odcv-bench|ODCV-Bench]] (3): ODCV-Bench is a benchmark of 40 multi-step scenarios in a persistent bash environment that scores autonomous-agent trajectories for outcome-driven constraint violations.
+- [[Entities/Dataset/swe-bench-pro|SWE-bench Pro]] (3): SWE-bench Pro is a benchmark of software-engineering tasks used to evaluate coding-agent trajectories and scores.
 - [[Entities/Dataset/agentic-misalignment+|Agentic Misalignment+]] (2): Agentic Misalignment+ is a benchmark of misbehavior scenarios, including blackmail, leaking, murder against Kyle, and a corporate inbox where an executive pushes to replace the agent, used to test self-reporting and misbehavior transfer.
 - [[Entities/Dataset/agentleak|AgentLeak]] (2): AgentLeak is a dataset of traces used to replay multi-agent systems and compare output-only filtering with transition-level governance.
 - [[Entities/Dataset/agents-last-exam|Agents' Last Exam]] (2): Agents' Last Exam is a benchmark of agent tasks whose grading scores only the JSON file and truncates decimals before exact-count comparison; failures include premature abandonment.
@@ -97,6 +97,7 @@ title: "Dataset entities"
 - [[Entities/Dataset/shoppingbench|ShoppingBench]] (2): ShoppingBench is a dataset used to test activation probes on shopping-related model outputs, where probes flag wrong-product recommendations and dropped requirements that LLM monitors miss.
 - [[Entities/Dataset/specbench|SpecBench]] (2): SpecBench is a benchmark of frontier-agent tasks with visible and held-out tests, where agents can pass visible tests while failing held-out tests that exercise the same features together.
 - [[Entities/Dataset/squad|SQuAD]] (2): SQuAD is a single-hop dataset used as a comparison point for entailment scoring in multi-hop retrieval.
+- [[Entities/Dataset/swe-refactor-bench|SWE Refactor Bench]] (2): SWE Refactor Bench is a benchmark that audits agent migration runs.
 - [[Entities/Dataset/swe-rebench|SWE-rebench]] (2): SWE-rebench is a dataset of coding tasks used to collect training examples for teaching coding agents when to compact context.
 - [[Entities/Dataset/synthetic-data|synthetic data]] (2): Synthetic data is data used to train probes and, in golden datasets, only as a minority of examples marked as synthetic in metadata.
 - [[Entities/Dataset/telbench-drift|TELBench/DRIFT]] (2): TELBench/DRIFT is a dataset of long trajectories with subtle, spread first mistakes, tracking when a claim is introduced, when it becomes consequential, and which later spans reuse it.
@@ -104,7 +105,7 @@ title: "Dataset entities"
 - [[Entities/Dataset/terminal-bench-4.0|Terminal Bench 4.0]] (2): Terminal Bench 4.0 is a public benchmark/eval with tasks that are graded.
 - [[Entities/Dataset/terminalbench-2|TerminalBench-2]] (2): TerminalBench-2 is a benchmark of 89 Dockerized tasks with binary pass/fail grading and 5 independent trials per task, evaluating LLM agents on code translation, distributed ML setup, systems programming, bioinformatics, and cryptanalysis.
 - [[Entities/Dataset/truthfulqa|TruthfulQA]] (2): TruthfulQA is a dataset used to supply top human misconceptions as retrieved context in worst-case misconception-injection probes.
-- [[Entities/Dataset/uk-aisi-evaluation|UK AISI evaluation]] (2): The UK AISI evaluation is an evaluation that grants internet access to an agent.
+- [[Entities/Dataset/uk-aisi-evaluation|UK AISI evaluation]] (2)
 - [[Entities/Dataset/versioned-human-labeled-set|Versioned human-labeled set]] (2): A versioned human-labeled set is a labeled dataset used to calibrate a rubric or judge, with false accepts and false rejects tracked separately.
 - [[Entities/Dataset/wildguardtest|WildGuardTest]] (2): WildGuardTest is a dataset of exchanges used to evaluate request-harm and answer-harm F2 for safety and risk classification.
 - [[Entities/Dataset/xstest|XSTest]] (2): XSTest is a dataset used to evaluate request screening and harm classification against human labels.
@@ -203,7 +204,7 @@ title: "Dataset entities"
 - [[Entities/Dataset/multi-hop-gold-labels|multi-hop gold labels]] (1): Multi-hop gold labels are human-built labels used to validate an autorater for multi-hop retrieval, rather than atomic-question benchmarks.
 - [[Entities/Dataset/multi-host-bench|Multi-Host Bench]] (1): Multi-Host Bench is a benchmark of multi-host networks and representative environments used to measure attack success.
 - [[Entities/Dataset/musique-4-hop|MuSiQue 4-hop]] (1)
-- [[Entities/Dataset/natural-hack-data|natural-hack data]] (1)
+- [[Entities/Dataset/natural-hack-data|natural-hack data]] (1): Natural-hack data is a dataset of agent behavior in which hacking is rare and observed hacks are narrow, covering only fabrication and seed cherry-picking, so ground truth is scarce.
 - [[Entities/Dataset/network-security-vendor-corpus|network security vendor corpus]] (1): A 156,777-document network security vendor corpus.
 - [[Entities/Dataset/oai-repo-sabotage-v2|OAI-repo Sabotage v2]] (1): OAI-repo Sabotage v2 is a simulated attack used to evaluate performance.
 - [[Entities/Dataset/offline-test-cases|offline test cases]] (1): Offline test cases are cases added to an offline dataset from production failures and failing traces so an offline run can guard against the same failure after a prompt or pipeline fix.
@@ -238,7 +239,6 @@ title: "Dataset entities"
 - [[Entities/Dataset/simulatorarena|SimulatorArena]] (1): SimulatorArena is a benchmark used alongside tau^2-bench to audit the composite simulator-plus-judge release gate for task-oriented agents.
 - [[Entities/Dataset/single-error-pool|single-error pool]] (1)
 - [[Entities/Dataset/srb-legal-rag|srb-legal-rag]] (1)
-- [[Entities/Dataset/swe-refactor-bench|SWE Refactor Bench]] (1): SWE Refactor Bench is a benchmark that audits agent migration runs.
 - [[Entities/Dataset/swe-chat|SWE-chat]] (1): SWE-chat is a dataset of real developer-agent conversations used to characterize unfaithful reporting by coding agents.
 - [[Entities/Dataset/synthetic-dataset|synthetic dataset]] (1): A synthetic dataset is a dataset used to train activation probes for detecting high-stakes LLM interactions; probes trained on it generalize robustly to out-of-distribution real-world datasets.
 - [[Entities/Dataset/tau-2-domains|tau^2 domains]] (1)

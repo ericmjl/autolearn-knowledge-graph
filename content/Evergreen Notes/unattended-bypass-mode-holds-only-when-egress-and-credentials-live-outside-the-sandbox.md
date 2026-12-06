@@ -27,3 +27,18 @@ According to the sampled egress evergreen, egress control is the boundary that m
 ## What this builds on
 
 - [[egress-control-is-the-boundary-that-makes-unattended-sandboxes-real|Egress control is the boundary that makes unattended sandboxes real]]
+
+## Entities mentioned
+
+- [[Entities/Concept/boundary|boundary]] (Concept)
+- [[Entities/Concept/budget-caps|budget caps]] (Concept)
+- [[Entities/Concept/credential-layer|credential layer]] (Concept)
+- [[Entities/Concept/default-deny-egress-policy|default-deny egress policy]] (Concept)
+- [[Entities/Concept/egress-rule-set|egress rule set]] (Concept)
+- [[Entities/Concept/skip-permissions-flag|skip-permissions flag]] (Concept)
+- [[Entities/Concept/unattended-bypass-mode|Unattended bypass mode]] (Concept)
+- [[Entities/Method/patch-review|patch review]] (Method)
+- [[Entities/Tool/broker|broker]] (Tool)
+- [[Entities/Tool/claude-code|Claude Code]] (Tool)
+- [[Entities/Tool/firewall|firewall]] (Tool)
+- [[Entities/Organization/vercel|Vercel]] (Organization)

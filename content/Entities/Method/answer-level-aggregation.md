@@ -2,6 +2,8 @@
 title: "answer-level aggregation"
 ---
 
+Answer-level aggregation is a technique that pools token scores at the answer level, as CORTEX does by max-pooling token scores; it is competitive but not best-in-class.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

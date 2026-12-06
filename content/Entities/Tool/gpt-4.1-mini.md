@@ -2,7 +2,7 @@
 title: "GPT-4.1-mini"
 ---
 
-GPT-4.1-mini is a model used as an LLM judge and in self-incrimination comparisons.
+GPT-4.1-mini is a model used as an LLM judge and in self-incrimination experiments, where it reduced undetected successful attacks from 33% to 14%.
 
 **Type:** Tool  
 **Also called:** GPT-4.1 mini  

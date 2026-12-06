@@ -2,7 +2,7 @@
 title: "CodeAgentBench"
 ---
 
-CodeAgentBench is a manually curated benchmark for repo-level code generation comprising five high-quality Python projects and 101 samples.
+CodeAgentBench is a manually curated benchmark for repo-level code generation, comprising five high-quality Python projects and 101 samples, used to measure realistic repository tasks.
 
 **Type:** Dataset  
 **Mentioned in:** 3 notes

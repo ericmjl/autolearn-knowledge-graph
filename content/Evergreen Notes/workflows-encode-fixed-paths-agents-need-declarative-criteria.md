@@ -26,3 +26,17 @@ Workflows encode predefined code paths, while agents leverage declarative succes
 
 - Extended by [[checkable-goals-replace-imperative-steps-for-agents|Checkable goals replace imperative steps for agents]]: Note A builds on Note B's workflow/agent distinction and adds checkable-goal criteria, failure modes, and evaluation requirements.
 - Extended by [[loops-converge-only-on-re-represented-tasks-with-real-stop-conditions|Loops converge only on re-represented tasks with real stop conditions]]: Note A builds on Note B's declarative-criteria/target framing and adds the required contents of that target, the verifier-proxy gap, the editability axis, and stopping as infrastructure.
+
+## Entities mentioned
+
+- [[Entities/Concept/agents|agents]] (Concept)
+- [[Entities/Concept/declarative-success-criteria|declarative success criteria]] (Concept)
+- [[Entities/Concept/feedback-loop|feedback loop]] (Concept)
+- [[Entities/Concept/imperative-instructions|imperative instructions]] (Concept)
+- [[Entities/Concept/predefined-code-paths|predefined code paths]] (Concept)
+- [[Entities/Method/workflows|workflows]] (Method)
+- [[Entities/Tool/browser-mcp|browser MCP]] (Tool)
+- [[Entities/Paper/building-effective-agents|Building effective agents]] (Paper)
+- [[Entities/Paper/karpathy-on-coding-with-claude-and-leverage|Karpathy on coding with Claude and leverage]] (Paper)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Person/karpathy|Karpathy]] (Person)

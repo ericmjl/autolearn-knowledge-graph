@@ -2,7 +2,7 @@
 title: "threshold tuning"
 ---
 
-Threshold tuning is a calibration technique that cuts a frozen judge score; it survives rare failures only when the calibration set oversamples them.
+Threshold tuning is a method for setting decision thresholds against real traces and outcomes; it cuts a frozen score and survives rare failures only when the calibration set oversamples them.
 
 **Type:** Method  
 **Mentioned in:** 4 notes

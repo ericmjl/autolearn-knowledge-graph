@@ -2,7 +2,7 @@
 title: "OpenAI Decisions"
 ---
 
-OpenAI Decisions is a decision model evaluated as a low-cost alternative to LLM judges for automated evals, reaching the highest F1 in the cited comparison at about 4.5x the cost of Perplexity.
+OpenAI Decisions is a decision model evaluated as a low-cost alternative to LLM judges for automated evals.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

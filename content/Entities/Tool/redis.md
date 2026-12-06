@@ -2,7 +2,7 @@
 title: "Redis"
 ---
 
-Redis is a tool used for hierarchical state storage in real time.
+Redis is a tool used for hierarchical state storage in real time, helping preserve fidelity and prevent multi-agent failures.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

@@ -2,6 +2,8 @@
 title: "Liquid d1"
 ---
 
+Liquid d1 is a decision model whose calibration can be improved with Platt scaling, moving it closer to the diagonal.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

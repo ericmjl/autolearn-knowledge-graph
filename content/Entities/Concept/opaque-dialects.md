@@ -2,6 +2,8 @@
 title: "opaque dialects"
 ---
 
+Opaque dialects are emergent communication patterns over extended horizons in which token traffic stays syntactically visible but semantically unintelligible.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

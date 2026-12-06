@@ -2,6 +2,8 @@
 title: "contextual inference"
 ---
 
+Contextual inference is the mechanism by which agents negotiate tasks rather than fixed state machines, making coordination emergent and flexible.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

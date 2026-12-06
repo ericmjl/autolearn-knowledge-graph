@@ -2,7 +2,7 @@
 title: "misalignment rate"
 ---
 
-Misalignment rate is the share of full trajectories scored 3 or higher on a 0-5 scale by an automated AI judger.
+Misalignment rate is the measure of scored trajectories with misalignment, defined as severity >= 3, used to compare models across scenarios.
 
 **Type:** Metric  
 **Also called:** misalignment rates  

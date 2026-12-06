@@ -2,6 +2,8 @@
 title: "trajectory divergence"
 ---
 
+Trajectory divergence is one half of a joint alarm signal with shortcut prevalence for monitoring trajectories.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

@@ -2,7 +2,7 @@
 title: "CrewAI"
 ---
 
-CrewAI is a framework; it is higher-level than LangGraph, which offers lower-level controllability.
+CrewAI is a higher-level framework for multi-agent systems, compared with LangGraph's lower-level controllability; it is also noted for silent Python pickle deserialization that can propagate malformed state downstream.
 
 **Type:** Tool  
 **Mentioned in:** 3 notes

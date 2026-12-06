@@ -24,3 +24,18 @@ Vercel's write-up for running Claude Code in bypass mode (--dangerously-skip-per
 - **Auto mode is the less risky default for most sessions.** Auto mode replaced most approvals with a classifier model, launched as a research preview in March 2026 and became the default for Claude Pro, Max, and Team plans on August 14, 2026; from v2.1.283 it starts interactive terminal and VS Code sessions in auto mode. Auto mode pauses after 3 consecutive classifier blocks or 20 blocks in a session in interactive sessions, while a non-interactive run without a permission-prompt tool denies the action and continues working.
 - **CI should use dontAsk with a scoped allow list instead of bypass.** With --permission-mode dontAsk, claude -p runs actions that need no approval and calls approved by rules, hooks, or supported mods, then denies calls that would still prompt. From v2.1.302, claude -p with no mode selected starts in Manual and denies calls that need approval unless a rule, hook, or supported approval mechanism approves them.
 - **Unattended runs should review edits as patches and cap spend.** Vercel's Herdr plugin runs each terminal coding agent in its own persistent sandbox, exports only the changes since the last one as a Git patch, and checks it with git apply --check before touching the worktree; the durable-harness route refuses every request without configuring authorize and requires allowPublicSandbox: true plus a finite sessionUsd budget, with optional vmSeconds and turnUsd caps per turn.
+
+## Entities mentioned
+
+- [[Entities/Concept/bypass|bypass]] (Concept)
+- [[Entities/Concept/default-deny-egress|default-deny egress]] (Concept)
+- [[Entities/Method/dontask|dontAsk]] (Method)
+- [[Entities/Method/git-patch|Git patch]] (Method)
+- [[Entities/Tool/dangerously-skip-permissions|--dangerously-skip-permissions]] (Tool)
+- [[Entities/Tool/auto-mode|auto mode]] (Tool)
+- [[Entities/Tool/classifier-model|classifier model]] (Tool)
+- [[Entities/Tool/claude-code|Claude Code]] (Tool)
+- [[Entities/Tool/firecracker-microvms|Firecracker microVMs]] (Tool)
+- [[Entities/Tool/herdr-plugin|Herdr plugin]] (Tool)
+- [[Entities/Tool/sandbox-firewall|sandbox firewall]] (Tool)
+- [[Entities/Organization/vercel|Vercel]] (Organization)

@@ -2,6 +2,8 @@
 title: "typed schema"
 ---
 
+A typed schema is a declared-field structure that carries structured state between agents, rather than chat history, and is the load-bearing piece of multi-agent coordination.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

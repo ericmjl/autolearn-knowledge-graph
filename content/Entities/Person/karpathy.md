@@ -3,7 +3,7 @@ title: "Karpathy"
 ---
 
 **Type:** Person  
-**Mentioned in:** 8 notes
+**Mentioned in:** 9 notes
 
 ## Notes that mention it
 
@@ -15,9 +15,11 @@ title: "Karpathy"
 - [[Source Notes/notes-on-llm-wiki-vs-rag-the-karpathy-concept-and-enterprise-reality|Notes on: LLM Wiki vs RAG: The Karpathy Concept and Enterprise Reality]] — "Karpathy scoped the wiki to individual researchers."
 - [[Source Notes/notes-on-llm-wiki-vs-rag-when-does-each-approach-win-learnai|Notes on: LLM Wiki vs RAG: When Does Each Approach Win? \| LearnAI]] — "Karpathy estimates LLM Wiki works surprisingly well at moderate scale (~100 sources, ~hundreds of pages)"
 - [[Evergreen Notes/past-the-synthesis-horizon-wikis-need-corpus-stratification-not-a-bigger-index|Past the Synthesis Horizon, wikis need corpus stratification, not a bigger index]] — "Karpathy reports running his own system at ~100 articles and ~400,000 words, with index.md fitting one context window."
+- [[Evergreen Notes/workflows-encode-fixed-paths-agents-need-declarative-criteria|Workflows encode fixed paths; agents need declarative criteria]] — "Karpathy's X post "Karpathy on coding with Claude and leverage" supplies the complementary half"
 
 ## Relations
 
+- proposed [[Entities/Paper/karpathy-on-coding-with-claude-and-leverage|Karpathy on coding with Claude and leverage]] — "Karpathy's X post "Karpathy on coding with Claude and leverage" supplies the complementary half" ([[Evergreen Notes/workflows-encode-fixed-paths-agents-need-declarative-criteria|Workflows encode fixed paths; agents need declarative criteria]])
 - proposed [[Entities/Concept/wiki|Wiki]] — "Karpathy scoped the wiki to individual researchers." ([[Source Notes/notes-on-llm-wiki-vs-rag-the-karpathy-concept-and-enterprise-reality|Notes on: LLM Wiki vs RAG: The Karpathy Concept and Enterprise Reality]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

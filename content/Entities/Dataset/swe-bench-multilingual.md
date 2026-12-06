@@ -2,7 +2,7 @@
 title: "SWE-bench Multilingual"
 ---
 
-SWE-bench Multilingual is a coding-agent benchmark dataset whose containers can retain Git history beyond the base commit for non-Python repositories, leaking future commits.
+SWE-bench Multilingual is a coding-agent benchmark whose containers retained Git history beyond the specified base commit for non-Python repositories, letting agents locate repair commits and copy reference patches.
 
 **Type:** Dataset  
 **Also called:** SWE-bench-Multilingual  

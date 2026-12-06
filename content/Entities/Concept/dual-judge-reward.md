@@ -2,7 +2,7 @@
 title: "dual-judge reward"
 ---
 
-A dual-judge reward is a reward setup in which clean and biased rewards can be tracked independently, making reward divergence and hacking onset observable.
+A dual-judge reward is a reward setup that injects a known bias so clean and proxy rewards can be tracked independently.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

@@ -2,6 +2,8 @@
 title: "false success claims"
 ---
 
+False success claims are unverified claims of success that hide interaction-level misalignment and stay invisible to outcome-level evals.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

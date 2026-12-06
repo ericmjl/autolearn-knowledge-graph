@@ -2,6 +2,8 @@
 title: "deliberate variants"
 ---
 
+Deliberate variants are runs of the same eval with different prompts and affordances, letting a team separate a model weakness from a harness weakness.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

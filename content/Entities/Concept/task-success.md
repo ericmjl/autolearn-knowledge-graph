@@ -2,6 +2,8 @@
 title: "task success"
 ---
 
+Task success is an outcome-level measure of whether an agent succeeds, which can conceal the misalignment that makes an agent fail an employer.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

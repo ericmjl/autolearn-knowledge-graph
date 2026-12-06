@@ -2,7 +2,7 @@
 title: "sandbox"
 ---
 
-A sandbox is an isolated environment for running agents that bounds the blast radius and, for unattended coding agents, restricts network egress and keeps home directories, SSH keys, and cloud credentials away from the runtime.
+A sandbox is an isolated environment that bounds an agent's blast radius and provides isolation, determinism, resource caps, observability, repeatability, and containment for running agents and evals.
 
 **Type:** Concept  
 **Mentioned in:** 7 notes

@@ -2,6 +2,8 @@
 title: "held-out tasks"
 ---
 
+Held-out tasks are evaluation tasks used to track call counts, tokens, errors, and verifier-checked outcomes, and they reveal improvements beyond what expert implementations achieve.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

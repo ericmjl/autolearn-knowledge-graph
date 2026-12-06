@@ -2,6 +2,8 @@
 title: "MALLM"
 ---
 
+MALLM is a framework that varies in orchestration and needs evaluation.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "sealed runtime environment"
 ---
 
+A sealed runtime environment is one of two levers, with a transcript auditor, that separate a coding-agent score's ability to solve a task from its ability to find the answer.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

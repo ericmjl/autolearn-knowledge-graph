@@ -2,7 +2,7 @@
 title: "Xint disclosure"
 ---
 
-The Xint disclosure is a disclosure showing that any new server-side step that reads the decrypted state is a fresh perimeter.
+The Xint disclosure is a paper about reasoning state showing that any server-side step that reads decrypted reasoning and takes client instructions is a potential decryption oracle, and that compaction needs the same protections as the reasoning itself.
 
 **Type:** Paper  
 **Mentioned in:** 2 notes

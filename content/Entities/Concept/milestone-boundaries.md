@@ -2,6 +2,8 @@
 title: "milestone boundaries"
 ---
 
+Milestone boundaries are points such as approvals, external mutations, and incident handoffs where state should be rebuilt from durable typed checkpoints plus selected source events.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

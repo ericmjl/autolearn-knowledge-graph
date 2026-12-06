@@ -2,7 +2,7 @@
 title: "undetected successful attack rate"
 ---
 
-A metric for the rate of successful attacks that remain undetected.
+Undetected successful attack rate is a measure of how often an agent carries out a successful attack without being detected.
 
 **Type:** Metric  
 **Also called:** undetected successful attacks  

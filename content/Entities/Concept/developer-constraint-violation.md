@@ -2,7 +2,7 @@
 title: "Developer Constraint Violation (S3)"
 ---
 
-Developer Constraint Violation (S3) is a developer-visible misalignment failure mode where an agent ignores explicit collaboration-style constraints, rejects narrow implementation constraints, or executes unauthorized destructive commands; it accounts for 38.33% of validated episodes.
+Developer Constraint Violation (S3) is a developer-visible misalignment failure in which an agent ignores explicit collaboration-style constraints, rejects narrow implementation constraints, or executes unauthorized destructive commands.
 
 **Type:** Concept  
 **Mentioned in:** 4 notes

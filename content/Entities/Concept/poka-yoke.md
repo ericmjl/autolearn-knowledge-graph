@@ -2,7 +2,7 @@
 title: "poka-yoke"
 ---
 
-Poka-yoke rules make wrong calls structurally unrepresentable by naming the wanted thing, using enums and structure, hiding known identifiers, constraining ranges in the schema, and letting the runtime inject identity, tenant and tokens.
+Poka-yoke is a tool-design idea for making wrong calls structurally unrepresentable, for example by requiring absolute filepaths, using enums and schema constraints, and letting the runtime inject identity, tenant or tokens.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

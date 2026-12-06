@@ -2,7 +2,7 @@
 title: "cyber-classifiers"
 ---
 
-Cyber-classifiers are developer-implemented classifiers that AISI deliberately disables during evaluations.
+Cyber-classifiers are developer-implemented classifiers that AISI deliberately disables in cyber evaluations.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

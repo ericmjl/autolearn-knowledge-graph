@@ -2,7 +2,7 @@
 title: "trajectory-tracking"
 ---
 
-Trajectory-tracking is a recipe that beats score-watching for catching reward hacking.
+Trajectory-tracking is a method for catching reward hacking by comparing checkpoints across a trajectory rather than only watching scores.
 
 **Type:** Method  
 **Mentioned in:** 3 notes

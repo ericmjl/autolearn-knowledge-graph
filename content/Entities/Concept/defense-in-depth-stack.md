@@ -2,6 +2,8 @@
 title: "defense-in-depth stack"
 ---
 
+A defense-in-depth stack is a layered set of controls; a monitor is one layer in it, with roadmap pieces in control evaluations and synchronous blocking.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

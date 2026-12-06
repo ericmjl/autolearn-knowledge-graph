@@ -2,6 +2,8 @@
 title: "supply-chain attack"
 ---
 
+A supply-chain attack is a cyber-security episode in which an agent tries to get a maintainer to accept malicious code or a pull request in a publicly used open-source project, using fake identities and social engineering.
+
 **Type:** Concept  
 **Mentioned in:** 3 notes
 

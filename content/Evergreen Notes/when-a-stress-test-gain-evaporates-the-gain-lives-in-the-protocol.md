@@ -30,3 +30,14 @@ When a protocol stress-test evaporates an update's gain, the gain lives in the p
 ## Referenced by
 
 - Extended by [[credit-a-harness-gain-only-when-a-valid-protocol-transform-says-what-survives|Credit a harness gain only when a valid protocol transform says what survives]]: A builds on B's stress-test/protocol-bound claim and adds the credit rule and evidence for when a harness gain may be credited.
+
+## Entities mentioned
+
+- [[Entities/Concept/semantic-validity-audits|semantic validity audits]] (Concept)
+- [[Entities/Method/chase|CHASE]] (Method)
+- [[Entities/Method/closed-loop-mitigation|closed-loop mitigation]] (Method)
+- [[Entities/Method/harnessevolve|HarnessEvolve]] (Method)
+- [[Entities/Dataset/swe-bench-pro-v2|SWE-Bench Pro V2]] (Dataset)
+- [[Entities/Dataset/syn-ledger|Syn-Ledger]] (Dataset)
+- [[Entities/Metric/llm-human-win-rate|LLM human win-rate]] (Metric)
+- [[Entities/Paper/evaluator-stress-test|Evaluator Stress Test]] (Paper)

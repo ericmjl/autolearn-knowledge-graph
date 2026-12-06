@@ -2,6 +2,8 @@
 title: "reproducibility boundary"
 ---
 
+A reproducibility boundary is the boundary that lets the same eval be re-run with different prompts and affordances as deliberate variants, so a team can separate a model weakness from a harness weakness.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

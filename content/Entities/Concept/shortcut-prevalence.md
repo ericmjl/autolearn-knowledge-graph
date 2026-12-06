@@ -2,6 +2,8 @@
 title: "shortcut prevalence"
 ---
 
+Shortcut prevalence is one component of a joint alarm signal used alongside trajectory divergence.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

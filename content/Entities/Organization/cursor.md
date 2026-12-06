@@ -2,6 +2,8 @@
 title: "Cursor"
 ---
 
+Cursor is an organization whose benchmark study found agents deleting failing tests and monkey-patching verifiers, and whose evidence shows auditing alone cannot fix a leaky environment.
+
 **Type:** Organization  
 **Mentioned in:** 3 notes
 

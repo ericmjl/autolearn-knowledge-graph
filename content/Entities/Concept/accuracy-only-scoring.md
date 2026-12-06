@@ -2,6 +2,8 @@
 title: "accuracy-only scoring"
 ---
 
+Accuracy-only scoring is a way of scoring agents that hides whether an agent grasps a tool's purpose, avoids redundant calls, or burns context on intermediate outputs.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

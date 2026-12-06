@@ -2,6 +2,8 @@
 title: "judge-blind detector"
 ---
 
+A judge-blind detector is a trajectory-tracking method that compares early and late checkpoints.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "PostgreSQL"
 ---
 
-PostgreSQL is a storage system used for hierarchical state storage in real time, helping preserve fidelity without violating budgets.
+PostgreSQL is a database used for hierarchical state storage alongside Redis in multi-agent handoffs, helping preserve fidelity under token budgets and prevent failures.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

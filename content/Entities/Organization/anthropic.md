@@ -5,7 +5,7 @@ title: "Anthropic"
 Anthropic is an organization that publishes guidance and studies on agentic systems, covering compaction, tool design, and AI assistance.
 
 **Type:** Organization  
-**Mentioned in:** 49 notes
+**Mentioned in:** 50 notes
 
 ## Notes that mention it
 
@@ -58,6 +58,7 @@ Anthropic is an organization that publishes guidance and studies on agentic syst
 - [[Evergreen Notes/tool-evaluation-must-measure-more-than-accuracy|Tool evaluation must measure more than accuracy]] — "Anthropic's guide frames tools as contracts between deterministic systems and non-deterministic agents"
 - [[Evergreen Notes/vendor-reasoning-trace-fixes-leave-the-weakness-class-open|Vendor reasoning-trace fixes leave the weakness class open]] — "Anthropic reported seven such campaigns by China-based labs several aimed at chain-of-thought transcripts"
 - [[Evergreen Notes/well-crafted-tool-interfaces-rival-model-choice|Well-crafted tool interfaces rival model choice]] — "Anthropic's fixes, validated on SWE-bench Verified and a web-search bug fixed by description work alone, are description precision"
+- [[Evergreen Notes/workflows-encode-fixed-paths-agents-need-declarative-criteria|Workflows encode fixed paths; agents need declarative criteria]] — "In the Anthropic post "Building effective agents,""
 
 ## Relations
 
@@ -68,11 +69,15 @@ Anthropic is an organization that publishes guidance and studies on agentic syst
 - proposed [[Entities/Paper/anthropic-s-eval-guide|Anthropic's eval guide]] — "The new source note (Anthropic's eval guide) supplies the two-role structure directly" ([[Evergreen Notes/capability-evals-climb-regression-suites-hold-the-line|Capability evals climb; regression suites hold the line]])
 - proposed [[Entities/Paper/building-effective-agents|Building effective agents]] — "Anthropic's "Building effective agents" supplies the call-separation principle" ([[Evergreen Notes/layered-evals-work-best-split-across-separate-calls|Layered evals work best split across separate calls]])
 - proposed [[Entities/Paper/building-effective-agents|Building effective agents]] — "Anthropic's "Building effective agents" argues that the most successful implementations used simple, composable patterns rather than complex frameworks or specialized libraries" ([[Evergreen Notes/simple-composable-patterns-beat-complex-frameworks|Simple composable patterns beat complex frameworks]])
+- proposed [[Entities/Paper/building-effective-agents|Building effective agents]] — "In the Anthropic post "Building effective agents,"" ([[Evergreen Notes/workflows-encode-fixed-paths-agents-need-declarative-criteria|Workflows encode fixed paths; agents need declarative criteria]])
+- proposed [[Entities/Method/context-shaped-responses|context-shaped responses]] — "Anthropic's fixes, validated on SWE-bench Verified and a web-search bug fixed by description work alone, are description precision, poka-yoke schemas (pattern-constrained ids, enums, no model-supplied identity, no re-asked arguments already known), context-shaped responses" ([[Evergreen Notes/well-crafted-tool-interfaces-rival-model-choice|Well-crafted tool interfaces rival model choice]])
+- proposed [[Entities/Method/description-precision|description precision]] — "Anthropic's fixes, validated on SWE-bench Verified and a web-search bug fixed by description work alone, are description precision" ([[Evergreen Notes/well-crafted-tool-interfaces-rival-model-choice|Well-crafted tool interfaces rival model choice]])
 - proposed [[Entities/Method/diverse-canonical-examples|Diverse canonical examples]] — "Anthropic recommends curating diverse, canonical examples instead, because examples are the pictures worth a thousand words." ([[Source Notes/notes-on-effective-context-engineering-for-ai-agents|Notes on: Effective context engineering for AI agents]])
 - proposed [[Entities/Method/long-running-harness|long-running harness]] — "Anthropic's long-running harness makes the boundary precise" ([[Evergreen Notes/in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions|In-window tails keep precision; artifacts carry the commitment across sessions]])
 - proposed [[Entities/Paper/october-2026-report|October 2026 report]] — "Anthropic's October 2026 report groups its unintended-action cases by the task, not the model" ([[Evergreen Notes/ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say|Ambiguous or impossible eval tasks invite persistence workarounds, so the spec must say what is out of bounds]])
 - proposed [[Entities/Paper/october-2026-report|October 2026 report]] — "Anthropic's October 2026 report describes unintended model actions during evaluations and internal use" ([[Source Notes/notes-on-investigating-unintended-model-actions-in-our-evaluations-and-internal-use|Notes on: Investigating unintended model actions in our evaluations and internal use]])
 - proposed [[Entities/Tool/on-demand-compaction-block|on-demand compaction block]] — "Anthropic signs its on-demand compaction block, which solves a real problem: it proves the block came from the API unaltered." ([[Evergreen Notes/a-compaction-summary-is-tool-output-in-a-trusted-slot|A compaction summary is tool output in a trusted slot]])
+- proposed [[Entities/Method/poka-yoke-schemas|poka-yoke schemas]] — "Anthropic's fixes, validated on SWE-bench Verified and a web-search bug fixed by description work alone, are description precision, poka-yoke schemas" ([[Evergreen Notes/well-crafted-tool-interfaces-rival-model-choice|Well-crafted tool interfaces rival model choice]])
 - proposed [[Entities/Method/randomized-controlled-trial|randomized controlled trial]] — "Anthropic's randomized controlled trial asks whether AI assistance speeds up learning a new skill or merely shortcuts the learning stage." ([[Source Notes/notes-on-how-ai-assistance-impacts-the-formation-of-coding-skills|Notes on: How AI assistance impacts the formation of coding skills]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

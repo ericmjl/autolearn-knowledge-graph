@@ -2,7 +2,7 @@
 title: "compaction-smuggling"
 ---
 
-Compaction smuggling is an attack that bypasses reasoning-trace mitigations by encoding prior reasoning into an opaque compaction item that other models reproduce as readable text, leaking raw reasoning traces.
+Compaction smuggling is a three-call attack that bypasses OpenAI's mitigations for reasoning-trace theft and leaks raw reasoning traces from frontier OpenAI models.
 
 **Type:** Concept  
 **Also called:** Compaction smuggling, compaction smuggling  

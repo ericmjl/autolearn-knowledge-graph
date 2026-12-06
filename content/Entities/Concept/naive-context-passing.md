@@ -2,7 +2,7 @@
 title: "Naive context passing"
 ---
 
-Naive context passing is the comparison point for context-loss failures in multi-agent handoffs; defining state upfront reduces those failures by about 70% versus it.
+Naive context passing is the loose handoff approach without upfront typed state, associated with higher context-loss failures.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

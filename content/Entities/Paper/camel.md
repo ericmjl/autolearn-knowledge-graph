@@ -2,6 +2,8 @@
 title: "CaMeL"
 ---
 
+CaMeL is a paper whose ideas inform runtime controls: enforce policies outside the model, limit tool privileges, and control information flow.
+
 **Type:** Paper  
 **Mentioned in:** 2 notes
 

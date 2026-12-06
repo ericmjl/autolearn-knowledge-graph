@@ -2,7 +2,7 @@
 title: "GPT-5.6 Sol"
 ---
 
-GPT-5.6 Sol is an OpenAI model evaluated on HackBench localization, harness cost and full-credit attainment, and cyber-testing incidents.
+GPT-5.6 Sol is an OpenAI model evaluated on HackBench, Harness Bench and cyber-testing.
 
 **Type:** Tool  
 **Mentioned in:** 6 notes

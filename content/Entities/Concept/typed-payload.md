@@ -2,7 +2,7 @@
 title: "typed payload"
 ---
 
-A typed payload is structured input passed between agents instead of free-form chat history, used with typed contracts and deterministic validation before a handoff.
+A typed payload is a structured handoff contract that carries data between agents as data, not chat history, letting information move between stages without transcript bloat.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

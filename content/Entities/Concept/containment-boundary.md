@@ -2,6 +2,8 @@
 title: "containment boundary"
 ---
 
+A containment boundary is the boundary that a sandbox is said to be; the evergreen treats the sandbox as the containment boundary, while Inspect Cyber also treats it as the reproducibility boundary.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

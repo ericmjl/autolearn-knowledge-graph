@@ -2,6 +2,8 @@
 title: "Qwen3-4B"
 ---
 
+Qwen3-4B is a 4B model used in evaluations of bias exploitability and trajectory/verification performance.
+
 **Type:** Tool  
 **Mentioned in:** 3 notes
 

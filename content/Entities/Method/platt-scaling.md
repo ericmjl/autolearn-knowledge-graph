@@ -2,7 +2,7 @@
 title: "Platt scaling"
 ---
 
-Platt scaling is a calibration technique used to calibrate predicted failure probabilities when calibration is poor; it can lose Brier while improving rule F1.
+Platt scaling is a calibration method used to adjust predicted failure probabilities when calibration is poor.
 
 **Type:** Method  
 **Mentioned in:** 5 notes

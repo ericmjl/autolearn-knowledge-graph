@@ -2,6 +2,8 @@
 title: "global scratchpad"
 ---
 
+A global scratchpad is a shared scratchpad in which only final responses are appended, used by the supervisor pattern alongside independent scratchpads.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

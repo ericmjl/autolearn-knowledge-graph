@@ -2,6 +2,8 @@
 title: "production monitoring"
 ---
 
+Production monitoring is a method that reviews agent interactions after the eval, checking full conversation histories, chains of thought, tool calls and outputs, assigning severity and escalating moderate-severity cases to human review.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

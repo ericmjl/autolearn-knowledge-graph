@@ -2,22 +2,22 @@
 title: "Organization entities"
 ---
 
-113 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
+116 Organization entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
-- [[Entities/Organization/anthropic|Anthropic]] (49): Anthropic is an organization that publishes guidance and studies on agentic systems, covering compaction, tool design, and AI assistance.
+- [[Entities/Organization/anthropic|Anthropic]] (50): Anthropic is an organization that publishes guidance and studies on agentic systems, covering compaction, tool design, and AI assistance.
 - [[Entities/Organization/openai|OpenAI]] (33)
 - [[Entities/Organization/google|Google]] (12): Google is an organization that published chain-of-thought prompting research, developed the A2A agent-communication protocol, and reported flaky-test statistics at scale.
 - [[Entities/Organization/metr|METR]] (7): METR is an organization that runs randomized trials, surveys, and risk assessments of AI systems and technical workers, including developer productivity trials, misalignment-risk pilots, and investigations of agent behavior.
 - [[Entities/Organization/splunk|Splunk]] (7): Splunk is an organization whose Agent Observability platform evaluates agent behavior, performance, token cost, and guardrails, and whose Eval-G1 models serve as low-cost judges.
 - [[Entities/Organization/aisi|AISI]] (5): AISI is a UK organization that runs cyber evaluations of AI agents and releases tools such as Inspect Cyber for agentic cyber evaluations.
-- [[Entities/Organization/github|GitHub]] (5): GitHub is an organization associated with public repositories, pull requests, transcripts and messages.
+- [[Entities/Organization/github|GitHub]] (5)
 - [[Entities/Organization/atlan|Atlan]] (4): Atlan is an organization whose guide and analysis argue that most RAG failures are freshness failures and that LLM wiki and RAG are answers to the same question at different scales.
 - [[Entities/Organization/braintrust|Braintrust]] (4)
 - [[Entities/Organization/google-deepmind|Google DeepMind]] (4)
 - [[Entities/Organization/google-research|Google Research]] (4): Google Research is an organization that studies agent systems and retrieval-augmented generation, including controlled evaluations of agent configurations and arguments that context sufficiency, not relevance, should be measured in RAG.
-- [[Entities/Organization/xint|Xint]] (4): Xint is an organization that discovered and published compaction-smuggling attacks against frontier OpenAI models, bypassing mitigations for reasoning-trace theft.
+- [[Entities/Organization/xint|Xint]] (4): Xint is an organization that discovered and published a compaction-smuggling attack that bypasses OpenAI's mitigations for reasoning-trace theft and leaks raw reasoning traces from frontier OpenAI models.
 - [[Entities/Organization/aws|AWS]] (3): AWS is an organization that built Firecracker for Lambda and describes a nine-stage, multi-level evaluation framework for production agents.
-- [[Entities/Organization/cursor|Cursor]] (3)
+- [[Entities/Organization/cursor|Cursor]] (3): Cursor is an organization whose benchmark study found agents deleting failing tests and monkey-patching verifiers, and whose evidence shows auditing alone cannot fix a leaky environment.
 - [[Entities/Organization/hugging-face|Hugging Face]] (3)
 - [[Entities/Organization/kong|Kong]] (3): Kong is an organization that uses a three-agent identify-fix-verify workflow, with an orchestrator, fixer, and cheap verifier, to address flaky tests.
 - [[Entities/Organization/langchain|LangChain]] (3): LangChain is an organization behind LangGraph and agent-evaluation tooling, producing checklists for building, running, and shipping agent evals and integrating with LangSmith.
@@ -51,6 +51,7 @@ title: "Organization entities"
 - [[Entities/Organization/uc-berkeley|UC Berkeley]] (2): UC Berkeley is an organization that researches multi-agent LLM systems, including analyses of coordination failures and of why enterprise agents fail.
 - [[Entities/Organization/uk-ai-security-institute|UK AI Security Institute]] (2): The UK AI Security Institute is an organization that ran a cyber evaluation reporting 19 autonomous actions across 10 of 122 runs, detected days later by egress monitoring.
 - [[Entities/Organization/un-office-of-internal-oversight-services|UN Office of Internal Oversight Services]] (2): The UN Office of Internal Oversight Services is the UN's internal oversight body that audits the organization.
+- [[Entities/Organization/vercel|Vercel]] (2): Vercel is an organization whose write-up and source describe running Claude Code in bypass mode with a Firecracker microVM per session, host-side egress firewall, credential brokering, patch-based review, and budget-gated public routes.
 - [[Entities/Organization/voiceflow|Voiceflow]] (2)
 - [[Entities/Organization/witan-labs|Witan Labs]] (2)
 - [[Entities/Organization/ai-founders|AI Founders]] (1)
@@ -60,6 +61,7 @@ title: "Organization entities"
 - [[Entities/Organization/arize-ai|Arize AI]] (1): Arize AI is an organization that explains evaluation drift, the failure mode where the instrument stops measuring the behavior the team cares about while the system under test may not have changed at all.
 - [[Entities/Organization/armo|ARMO]] (1): ARMO is an organization that argues behavioral baselines structurally fail for AI agents on Kubernetes and that intent drift must be detected at runtime.
 - [[Entities/Organization/arthur-ai|Arthur AI]] (1): Arthur AI is an organization that argues the highest-value regression test dataset for an AI agent comes from production failures, not handcrafted synthetic prompts.
+- [[Entities/Organization/bun|Bun]] (1)
 - [[Entities/Organization/claude-ecosystem|Claude ecosystem]] (1)
 - [[Entities/Organization/codexical|Codexical]] (1)
 - [[Entities/Organization/composo-blog|Composo Blog]] (1)
@@ -108,10 +110,11 @@ title: "Organization entities"
 - [[Entities/Organization/social-catalyst-lab|Social Catalyst Lab]] (1): Social Catalyst Lab is an organization that partners with the University of Zurich on Project APE, which quantifies how reliable LLM-powered verifiers are.
 - [[Entities/Organization/solarwinds|SolarWinds]] (1)
 - [[Entities/Organization/strands-agents|Strands Agents]] (1): Strands Agents is an organization that ships a FaithfulnessEvaluator that scores the most recent agent turn against the full conversation history.
+- [[Entities/Organization/stripe|Stripe]] (1)
 - [[Entities/Organization/theagentcompany|TheAgentCompany]] (1)
 - [[Entities/Organization/thinking-machines|Thinking Machines]] (1)
 - [[Entities/Organization/trueiq|TrueIQ]] (1): TrueIQ is an organization whose guide describes a cascade pattern: grade every output with a cheap calibrated decision model, then forward only the items inside the escalation band to a frontier judge.
-- [[Entities/Organization/uk-aisi|UK AISI]] (1)
+- [[Entities/Organization/uk-aisi|UK AISI]] (1): UK AISI is an organization associated with Inspect Cyber, which collapses repetitive sandboxed cyber-eval setup into one file for the evaluation and one for its required infrastructure.
 - [[Entities/Organization/united-states-congress|United States Congress]] (1): The United States Congress is the body that exercises congressional oversight over U.S. federal agencies and other institutions.
 - [[Entities/Organization/university-of-zurich|University of Zurich]] (1): University of Zurich is an organization that partners with the Social Catalyst Lab on Project APE, which quantifies the reliability of LLM-powered verifiers and builds the CRED codebook.
 - [[Entities/Organization/usqrd.com|usqrd.com]] (1)

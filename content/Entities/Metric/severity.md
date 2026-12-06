@@ -2,6 +2,8 @@
 title: "severity"
 ---
 
+Severity is a 0-5 score assigned to an agent trajectory by an automated AI judge; misalignment is defined as severity >= 3.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

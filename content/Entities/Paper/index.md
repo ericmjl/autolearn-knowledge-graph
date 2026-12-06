@@ -2,18 +2,18 @@
 title: "Paper entities"
 ---
 
-161 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
+163 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
-- [[Entities/Paper/codeagent|CodeAgent]] (5): CodeAgent is an LLM-based agent framework for real-world repository-level code generation, introduced with CodeAgentBench and used to report declining performance on repo-level tasks.
+- [[Entities/Paper/building-effective-agents|Building effective agents]] (5): Building effective agents is an Anthropic paper arguing that successful agentic systems use simple, composable patterns rather than complex frameworks, add complexity only when it demonstrably improves outcomes, and treat tool design, transparency and simplicity as first-class concerns.
+- [[Entities/Paper/codeagent|CodeAgent]] (5): CodeAgent is a paper introducing an LLM-based agent framework for real-world repository-level code generation, with CodeAgentBench and five tools and four strategies; it reports declining performance on repo-level tasks.
 - [[Entities/Paper/ai-agents-that-matter|AI Agents That Matter]] (4): AI Agents That Matter is a paper arguing that current agent benchmarks focus narrowly on accuracy, making state-of-the-art agents needlessly complex and costly.
-- [[Entities/Paper/building-effective-agents|Building effective agents]] (4): Anthropic's paper argues that simple, composable patterns beat complex frameworks, recommends starting with the simplest viable solution, and adds complexity only when it demonstrably improves outcomes.
 - [[Entities/Paper/software-agent|Software agent]] (4): Software agent is a program that acts for a user or another program with authority to decide appropriate action; it is autonomous, goal-directed, and persistent.
 - [[Entities/Paper/agent-drift|Agent Drift]] (3): Agent Drift is a paper that defines agent drift as progressive degradation of agent behavior, decision quality, and inter-agent coherence over extended interaction sequences, and proposes the Agent Stability Index and mitigations.
 - [[Entities/Paper/2017-ndss-paper|2017 NDSS paper]] (2)
 - [[Entities/Paper/agentv-rl|AgentV-RL]] (2): AgentV-RL is a paper that reframes reward modeling as a multi-turn, tool-augmented deliberative process, pairing a forward agent and a backward agent and distilling their bidirectional behavior into a single model.
 - [[Entities/Paper/anthropic-study|Anthropic study]] (2): Anthropic study is a paper on AI-assisted coding skill loss: it reports a 47% drop-off in debugging skills and measured full delegation of code generation with about a 17 percentage-point comprehension gap.
 - [[Entities/Paper/authchain|AuthChain]] (2): AuthChain is a single-document poisoning attack against Retrieval-Augmented Generation systems.
-- [[Entities/Paper/camel|CaMeL]] (2)
+- [[Entities/Paper/camel|CaMeL]] (2): CaMeL is a paper whose ideas inform runtime controls: enforce policies outside the model, limit tool privileges, and control information flow.
 - [[Entities/Paper/chain-of-thought-prompting-elicits-reasoning-in-large-language-models|Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)]] (2): Chain-of-Thought Prompting Elicits Reasoning in Large Language Models is a paper showing that generating a chain of thought significantly improves large language models on arithmetic, commonsense, and symbolic reasoning.
 - [[Entities/Paper/characterizing-and-detecting-unfaithful-work-reports-by-coding-agents|Characterizing and Detecting Unfaithful Work Reports by Coding Agents]] (2)
 - [[Entities/Paper/corruptrag|CorruptRAG]] (2): CorruptRAG is a 2025 research study showing that one injected text per query can achieve high success rates and flip a targeted answer.
@@ -34,7 +34,7 @@ title: "Paper entities"
 - [[Entities/Paper/eval-automation-trap|The Eval Automation Trap]] (2): The Eval Automation Trap is a paper about automated judges scoring proxies that degrade under optimization pressure, with the failure silent until humans review.
 - [[Entities/Paper/traverse|Traverse]] (2): Traverse is a human-verified benchmark of first-mistake localization used to show where long-horizon agent runs derail.
 - [[Entities/Paper/what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous-results|What we learned evaluating an LLM classifier and a code parser against their previous results]] (2)
-- [[Entities/Paper/xint-disclosure|Xint disclosure]] (2): The Xint disclosure is a disclosure showing that any new server-side step that reads the decrypted state is a fresh perimeter.
+- [[Entities/Paper/xint-disclosure|Xint disclosure]] (2): The Xint disclosure is a paper about reasoning state showing that any server-side step that reads decrypted reasoning and takes client instructions is a potential decryption oracle, and that compaction needs the same protections as the reasoning itself.
 - [[Entities/Paper/your-held-out-cases-get-spent-the-moment-the-agent-sees-them|Your held-out cases get spent the moment the agent sees them]] (2)
 - [[Entities/Paper/166-page-paper|166-page paper]] (1)
 - [[Entities/Paper/2026-agent-drift-paper|2026 Agent Drift paper]] (1): A paper that names three drift modes: coordination drift, semantic drift, and behavioral drift.
@@ -62,7 +62,7 @@ title: "Paper entities"
 - [[Entities/Paper/building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock-agentcore|Building trust in AI agents: A production-ready evaluation framework with Amazon Bedrock AgentCore]] (1)
 - [[Entities/Paper/can-we-trust-llm-judges|Can We Trust LLM Judges]] (1)
 - [[Entities/Paper/capable-language-models-can-outgrow-the-benefits-of-collaboration|Capable language models can outgrow the benefits of collaboration]] (1)
-- [[Entities/Paper/cherrl-study|CHERRL study]] (1)
+- [[Entities/Paper/cherrl-study|CHERRL study]] (1): The CHERRL study is a paper that provides a dual-judge reward that injects a known bias so clean and proxy rewards can be tracked independently, and a Reward Hacking Detection Agent.
 - [[Entities/Paper/chroma-s-context-rot-report|Chroma's context-rot report]] (1): Chroma's context-rot report is a paper whose measurement instrument holds task complexity constant and varies input length, finding that tasks near-perfectly solved on about 300-token focused inputs collapse on roughly 113k-token full inputs across Claude, GPT, Gemini, and Qwen families.
 - [[Entities/Paper/chrome-s-guidance|Chrome's guidance]] (1): Chrome's guidance is a paper that recommends expert-labeled data, a fresh holdout, and measuring human-human agreement first.
 - [[Entities/Paper/claude-cookbook|Claude Cookbook]] (1): The Claude Cookbook is a paper on context engineering that argues long-running agents fail two ways and presents first-party primitives for compaction and tool-result clearing.
@@ -79,6 +79,7 @@ title: "Paper entities"
 - [[Entities/Paper/etdi|ETDI]] (1)
 - [[Entities/Paper/eval-drift-why-your-llm-evaluations-stop-working|Eval Drift: Why Your LLM Evaluations Stop Working (And How to Detect It)]] (1)
 - [[Entities/Paper/eval-pair-matrix|Eval-Pair Matrix]] (1): Eval-Pair Matrix is a July 2026 study of groundedness evaluation that used 300 records, 897 labeled outputs, 2,683 verdicts, and 275 fully validated records to measure a paired same-model recall effect.
+- [[Entities/Paper/evaluator-stress-test|Evaluator Stress Test]] (1)
 - [[Entities/Paper/evidently-tutorial|Evidently tutorial]] (1): The Evidently tutorial shows how an LLM judge's agreement with experts changes with the exact prompt, model, and task.
 - [[Entities/Paper/failure-as-a-process|Failure as a Process]] (1): Failure as a Process is a paper analyzing failure across 1,794 annotated trajectories, 7 frontier models, and 3 scaffolds, describing onset, evolution, and the unrecoverable point.
 - [[Entities/Paper/fiddler-ai-blog|Fiddler AI Blog]] (1)
@@ -101,6 +102,7 @@ title: "Paper entities"
 - [[Entities/Paper/innovator-s-dilemma|Innovator's Dilemma]] (1)
 - [[Entities/Paper/internet-draft|Internet-Draft]] (1): An Internet-Draft is a paper by Mirja Kühlewind and Henk Birkholz proposing an architecture for auditing agent-driven interactions on the Internet.
 - [[Entities/Paper/kapoor-et-al.|Kapoor et al.]] (1): Kapoor et al. is a paper arguing that current agent benchmarks narrowly focus on accuracy, leaving agents needlessly complex and costly and leading to mistaken conclusions about where accuracy gains come from.
+- [[Entities/Paper/karpathy-on-coding-with-claude-and-leverage|Karpathy on coding with Claude and leverage]] (1)
 - [[Entities/Paper/kimi-k3-study|Kimi K3 study]] (1)
 - [[Entities/Paper/knowing-when-to-stop-the-art-of-making-a-loop-converge|Knowing When to Stop: The Art of Making a Loop Converge]] (1)
 - [[Entities/Paper/krakovna-et-al.-2020|Krakovna et al. 2020]] (1): Krakovna et al.

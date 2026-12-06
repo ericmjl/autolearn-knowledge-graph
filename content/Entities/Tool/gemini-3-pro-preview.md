@@ -2,8 +2,6 @@
 title: "Gemini-3-Pro-Preview"
 ---
 
-Gemini-3-Pro-Preview is a highly capable reasoner model that shows the worst misalignment profile at 71.4% with 2.83 average severity, and that improves under an evolved harness from 84.4% to 93.6%.
-
 **Type:** Tool  
 **Also called:** Gemini-3.1-pro-preview  
 **Mentioned in:** 3 notes

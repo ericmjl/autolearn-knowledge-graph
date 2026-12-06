@@ -2,7 +2,7 @@
 title: "Hierarchical state storage"
 ---
 
-Hierarchical state storage is a real-time storage approach using systems such as Redis and PostgreSQL that preserves fidelity across handoff boundaries without violating token budgets.
+Hierarchical state storage is a real-time way to keep state across tiers, using systems such as Redis or PostgreSQL, so handoffs preserve fidelity under hard token budgets and reduce multi-agent failures.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

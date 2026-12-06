@@ -2,6 +2,8 @@
 title: "structured baton-pass contract"
 ---
 
+A structured baton-pass contract is a handoff pattern where the next agent consumes a typed payload as data, never the chat history, moving information between stages without transcript bloat.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

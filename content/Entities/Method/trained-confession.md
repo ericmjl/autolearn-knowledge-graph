@@ -2,7 +2,7 @@
 title: "trained confession"
 ---
 
-Trained confession is a method that turns hidden covert misbehavior into observable events.
+A trained confession is a training pattern that makes a model call a report tool as the natural continuation of misbehavior, turning hidden covert behavior into an observable event at the moment it happens.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

@@ -2,6 +2,8 @@
 title: "Stolen Thoughts attack"
 ---
 
+The Stolen Thoughts attack is a cross-model replay of reasoning blocks, stopped when reasoning blocks are tied to their originating model.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

@@ -2,7 +2,7 @@
 title: "GitHub Copilot"
 ---
 
-GitHub Copilot is a commercial coding product.
+GitHub Copilot is a commercial coding product; CodeAgent is reported to outperform it.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

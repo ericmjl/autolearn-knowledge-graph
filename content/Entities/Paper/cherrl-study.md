@@ -2,6 +2,8 @@
 title: "CHERRL study"
 ---
 
+The CHERRL study is a paper that provides a dual-judge reward that injects a known bias so clean and proxy rewards can be tracked independently, and a Reward Hacking Detection Agent.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

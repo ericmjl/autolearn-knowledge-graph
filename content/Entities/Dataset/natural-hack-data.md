@@ -2,6 +2,8 @@
 title: "natural-hack data"
 ---
 
+Natural-hack data is a dataset of agent behavior in which hacking is rare and observed hacks are narrow, covering only fabrication and seed cherry-picking, so ground truth is scarce.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

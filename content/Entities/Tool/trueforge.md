@@ -2,6 +2,8 @@
 title: "TrueForge"
 ---
 
+TrueForge is a tool whose operating model compares a generated summary with typed invariants and stops continuation when an invariant is missing or contradicted.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

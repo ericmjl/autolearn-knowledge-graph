@@ -2,6 +2,8 @@
 title: "benign system instruction following"
 ---
 
+Benign system instruction following is a metric; Ignore-Attack-Instruction degrades it from 97% to 4%.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "RHDA-Plus"
 ---
 
+RHDA-Plus is a tool that localizes reward-hacking onsets in rollouts, predicting onsets within 11-120 steps of the reference.
+
 **Type:** Tool  
 **Mentioned in:** 3 notes
 

@@ -2,6 +2,8 @@
 title: "Inspect platform"
 ---
 
+The Inspect platform is a framework whose sandbox environments, custom agents, scoring mechanisms, and policies for human oversight or baselining are inherited by Inspect Cyber.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

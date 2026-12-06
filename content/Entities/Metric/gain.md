@@ -2,7 +2,7 @@
 title: "gain"
 ---
 
-Gain is the improvement over the initial harness, reported in percentage points.
+Gain is a metric of improvement over a baseline, reported in percentage points or percent, used to compare harnesses and tools.
 
 **Type:** Metric  
 **Also called:** gains  

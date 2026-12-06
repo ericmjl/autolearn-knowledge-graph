@@ -25,3 +25,14 @@ The evidence comes from two sources: the LLM Wiki pattern (Andrej Karpathy) defi
 ## What this builds on
 
 - None yet.
+
+## Entities mentioned
+
+- [[Entities/Concept/llm-wiki|LLM Wiki]] (Concept)
+- [[Entities/Concept/vibe-checks|vibe checks]] (Concept)
+- [[Entities/Concept/wiki-linting|Wiki linting]] (Concept)
+- [[Entities/Method/b-testing|A/B testing]] (Method)
+- [[Entities/Method/evals|evals]] (Method)
+- [[Entities/Tool/lint|lint]] (Tool)
+- [[Entities/Tool/llm|LLM]] (Tool)
+- [[Entities/Person/andrej-karpathy|Andrej Karpathy]] (Person)

@@ -2,7 +2,7 @@
 title: "LangGraph"
 ---
 
-LangGraph is a framework for multi-agent workflows that uses an explicit graph/transition-probability model, is LangChain/LangSmith-integrated, and offers lower-level controllability.
+LangGraph is a LangChain-based framework for multi-agent workflows that uses an explicit graph/transition-probability model and upfront state schemas.
 
 **Type:** Tool  
 **Mentioned in:** 6 notes

@@ -2,6 +2,8 @@
 title: "outcome grading"
 ---
 
+Outcome grading is an eval approach that rewards what the agent achieves, not how it gets there.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

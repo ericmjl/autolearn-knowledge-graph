@@ -2,6 +2,8 @@
 title: "UK AISI"
 ---
 
+UK AISI is an organization associated with Inspect Cyber, which collapses repetitive sandboxed cyber-eval setup into one file for the evaluation and one for its required infrastructure.
+
 **Type:** Organization  
 **Mentioned in:** 1 note
 

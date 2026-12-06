@@ -2,6 +2,8 @@
 title: "fixed state machines"
 ---
 
+Fixed state machines are the coordination approach agents do not use; they negotiate tasks through contextual inference instead.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

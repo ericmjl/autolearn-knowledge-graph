@@ -2,6 +2,8 @@
 title: "errors"
 ---
 
+Errors are a metric tracked alongside call counts, tokens, and verifier-checked outcomes on held-out tasks.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

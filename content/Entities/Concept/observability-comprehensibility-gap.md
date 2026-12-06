@@ -2,7 +2,7 @@
 title: "observability-comprehensibility gap"
 ---
 
-The observability-comprehensibility gap is the condition created by semantic drift, where token traffic stays syntactically visible but semantically unintelligible.
+Observability-comprehensibility gap is the condition where token traffic stays syntactically visible but semantically unintelligible, impairing formal verification and supervisory oversight.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

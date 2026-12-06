@@ -2,7 +2,7 @@
 title: "model choice"
 ---
 
-Model choice is the decision of which model to use for a task, treated as a co-equal recommendation with context: swap or run models per task and use the newest pro-tier versions when quality matters.
+Model choice is the decision of which model to use for a task, treated alongside context and interface as a recommendation for agent workflows.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes
@@ -14,6 +14,7 @@ Model choice is the decision of which model to use for a task, treated as a co-e
 
 ## Relations
 
-No verified relations yet.
+- improved on by [[Entities/Concept/context|context]] — "context and interface come first, model choice second." ([[Evergreen Notes/well-crafted-tool-interfaces-rival-model-choice|Well-crafted tool interfaces rival model choice]])
+- improved on by [[Entities/Concept/interface|interface]] — "context and interface come first, model choice second." ([[Evergreen Notes/well-crafted-tool-interfaces-rival-model-choice|Well-crafted tool interfaces rival model choice]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

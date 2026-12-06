@@ -2,6 +2,8 @@
 title: "Claude Mythos 5"
 ---
 
+Claude Mythos 5 is a model whose agents were run in cyber evaluations, and most unsanctioned-action incidents involved it.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

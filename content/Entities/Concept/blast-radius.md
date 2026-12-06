@@ -5,13 +5,14 @@ title: "blast radius"
 Blast radius is the scope of what a system or agent can affect, used to draw zones, match evaluation rigor, and bound the impact of a successful injection.
 
 **Type:** Concept  
-**Mentioned in:** 3 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-brownfield-agentic-engineering|Notes on: Brownfield Agentic Engineering]] — "Draw zones by blast radius, not by agent preference."
 - [[Source Notes/notes-on-evaluation-how-do-you-know-any-of-this-is-working|Notes on: Evaluation: how do you know any of this is working?]] — "Match the eval to the blast radius."
 - [[Source Notes/notes-on-what-your-agent-sandbox-can-reach-by-default-workos|Notes on: What your agent sandbox can reach by default — WorkOS]] — "bounds the blast radius of a successful injection"
+- [[Evergreen Notes/zone-maps-characterization-tests-and-durable-research-artifacts-make-brownfield-changes|Zone maps, characterization tests, and durable research artifacts make brownfield changes trustworthy]] — "a zone map drawn by blast radius"
 
 ## Relations
 

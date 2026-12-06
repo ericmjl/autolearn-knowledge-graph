@@ -36,3 +36,18 @@ Once behavior is pinned and the map is durable, parallelize last: one unit with 
 ## Referenced by
 
 - Extended by [[self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models|Self-verifying agents need fast, oracle-backed loops, not just stronger models]]: B builds on A's characterization-test/pinning idea and adds the oracle-backed fast-loop mechanism and verification bottleneck.
+
+## Entities mentioned
+
+- [[Entities/Concept/blast-radius|blast radius]] (Concept)
+- [[Entities/Concept/brownfield-agentic-engineering|Brownfield agentic engineering]] (Concept)
+- [[Entities/Concept/durable-research-memo|durable research memo]] (Concept)
+- [[Entities/Concept/pre-existing-test-suite|pre-existing test suite]] (Concept)
+- [[Entities/Concept/zig-to-rust-port|Zig-to-Rust port]] (Concept)
+- [[Entities/Concept/zone-map|zone map]] (Concept)
+- [[Entities/Method/characterization-tests|characterization tests]] (Method)
+- [[Entities/Method/codemods|codemods]] (Method)
+- [[Entities/Dataset/swe-refactor-bench|SWE Refactor Bench]] (Dataset)
+- [[Entities/Metric/lead-time|lead time]] (Metric)
+- [[Entities/Organization/bun|Bun]] (Organization)
+- [[Entities/Organization/stripe|Stripe]] (Organization)

@@ -2,6 +2,8 @@
 title: "Python pickle deserialization"
 ---
 
+Python pickle deserialization is a deserialization step that, when silent in CrewAI, propagates malformed state downstream before anyone notices.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "Opus 4.8 Max"
 ---
 
+Opus 4.8 Max is a frontier coding-agent model evaluated on SWE-bench Pro, where many successful resolutions retrieve the known fix rather than derive it.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

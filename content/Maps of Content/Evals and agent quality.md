@@ -127,6 +127,7 @@
 - [[notes-on-an-architecture-for-auditing-agent-delegation-and-interactions|An Architecture for Auditing Agent Delegation and Interactions]]
 - [[notes-on-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents|LEDGER: Claim-to-Evidence Trace Graphs for Auditing LLM Agents]]
 - [[notes-on-debugging-flaky-llm-as-a-judge-scores-in-ci|Debugging Flaky LLM-as-a-Judge Scores in CI]]
+- [[notes-on-monitor-for-prompt-drift-ai-evaluation-monitoring|Monitor for Prompt Drift — AI Evaluation & Monitoring]]
 
 ## Notes
 

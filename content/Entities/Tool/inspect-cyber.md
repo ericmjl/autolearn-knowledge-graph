@@ -2,7 +2,7 @@
 title: "Inspect Cyber"
 ---
 
-Inspect Cyber is an open-source Python package from UK AISI that standardises agentic cyber evaluations into two configuration files and supports solvability verification, variant testing, and reproducible project structure.
+Inspect Cyber is an open-source Python package that standardises agentic cyber evaluations into two configuration files, one for the evaluation and one for its infrastructure, so developers build environments instead of setup code. It inherits the Inspect platform's support for diverse models, custom agents, scoring mechanisms, sandbox environments, and human-oversight or baselining policies.
 
 **Type:** Tool  
 **Mentioned in:** 4 notes

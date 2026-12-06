@@ -5,11 +5,12 @@ title: "semantic validity audits"
 Semantic validity audits are checks that transformations must pass, using thresholds such as similarity > 0.85, NLI entailment > 0.7, and entity preservation > 0.8 for summarization.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-detecting-proxy-gaming-in-rl-and-llm-alignment-via-evaluator-stress-tests|Notes on: Detecting Proxy Gaming in RL and LLM Alignment via Evaluator Stress Tests]] — "Transformations must pass semantic validity audits (similarity > 0.85, NLI entailment > 0.7, entity preservation > 0.8 for summarization)"
+- [[Evergreen Notes/when-a-stress-test-gain-evaporates-the-gain-lives-in-the-protocol|When a stress-test gain evaporates, the gain lives in the protocol]] — "under semantic validity audits"
 
 ## Relations
 

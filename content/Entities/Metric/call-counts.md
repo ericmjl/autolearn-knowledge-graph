@@ -2,6 +2,8 @@
 title: "call counts"
 ---
 
+Call counts are a measure tracked on held-out tasks alongside tokens, errors, and verifier-checked outcomes to evaluate agent tool use.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

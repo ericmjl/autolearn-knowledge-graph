@@ -2,6 +2,8 @@
 title: "Reward Hacking Detection Agent"
 ---
 
+A Reward Hacking Detection Agent is an agentic detector that reads a sanitized rollout mirror with Inspect, Analyze, Compute, and Reason tools, comparing early and late checkpoints, quantifying the shortcut, and bisecting the onset region.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

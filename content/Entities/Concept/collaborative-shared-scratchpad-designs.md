@@ -2,6 +2,8 @@
 title: "collaborative shared-scratchpad designs"
 ---
 
+Collaborative shared-scratchpad designs are multi-agent designs in which all work is visible to all agents, which can be overly verbose when only the final answer is needed.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

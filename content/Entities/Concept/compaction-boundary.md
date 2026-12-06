@@ -2,6 +2,8 @@
 title: "compaction boundary"
 ---
 
+A compaction boundary is the point where an agent's summary of its own prior work sits in a trusted slot; typed invariants turn it into a testable checkpoint.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

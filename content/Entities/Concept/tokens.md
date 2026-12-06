@@ -2,6 +2,8 @@
 title: "tokens"
 ---
 
+Tokens are the unit of model usage tracked in agent workflows and evaluations, such as tokens per fix and token counts alongside call counts, errors, and verifier-checked outcomes.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

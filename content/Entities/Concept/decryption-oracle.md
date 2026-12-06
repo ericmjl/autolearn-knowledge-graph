@@ -2,7 +2,7 @@
 title: "decryption oracle"
 ---
 
-A decryption oracle is a server-side step that reads decrypted reasoning and takes instructions from the client; a shared key can hand weaker models one for a frontier model's hidden chain of thought.
+A decryption oracle is a server-side step that reads decrypted reasoning and takes instructions from the client; portable encrypted reasoning blocks can hand weaker sibling models such an oracle.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

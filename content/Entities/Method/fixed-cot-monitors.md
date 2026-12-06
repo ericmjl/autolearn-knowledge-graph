@@ -2,6 +2,8 @@
 title: "fixed CoT monitors"
 ---
 
+Fixed CoT monitors are monitors for reward hacking; in the cited runs they missed 3 of 6 runs.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

@@ -2,6 +2,8 @@
 title: "typed checkpoints"
 ---
 
+Typed checkpoints are checkpoints kept with the event log as the authoritative record, with the summary acting only as a pointer to that record.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

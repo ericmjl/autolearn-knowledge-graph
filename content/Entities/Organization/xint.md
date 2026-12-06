@@ -2,7 +2,7 @@
 title: "Xint"
 ---
 
-Xint is an organization that discovered and published compaction-smuggling attacks against frontier OpenAI models, bypassing mitigations for reasoning-trace theft.
+Xint is an organization that discovered and published a compaction-smuggling attack that bypasses OpenAI's mitigations for reasoning-trace theft and leaks raw reasoning traces from frontier OpenAI models.
 
 **Type:** Organization  
 **Mentioned in:** 4 notes

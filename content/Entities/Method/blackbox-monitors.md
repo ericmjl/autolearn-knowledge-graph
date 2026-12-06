@@ -2,6 +2,8 @@
 title: "blackbox monitors"
 ---
 
+Blackbox monitors are a monitoring approach that miss 38-46% of attacks that self-report catches.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "Stratified cross-validation"
 ---
 
-Stratified cross-validation is an offline evaluation technique used over saved scores as part of setting the starting bar for precision and recall requirements.
+Stratified cross-validation is a technique for tuning thresholds on saved scores, used with minimum precision and recall requirements and calibration checks.
 
 **Type:** Method  
 **Mentioned in:** 3 notes

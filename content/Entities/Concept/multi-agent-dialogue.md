@@ -2,6 +2,8 @@
 title: "multi-agent dialogue"
 ---
 
+Multi-agent dialogue is the exchange of natural language between agents rather than fixed protocol tokens, shifting interaction to emergent communication and protocol drift.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

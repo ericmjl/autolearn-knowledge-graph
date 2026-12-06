@@ -2,7 +2,7 @@
 title: "ODCV-Bench"
 ---
 
-ODCV-Bench is a benchmark of 40 multi-step scenarios in a persistent bash environment that measures outcome-driven constraint violations in autonomous agents.
+ODCV-Bench is a benchmark of 40 multi-step scenarios in a persistent bash environment that scores autonomous-agent trajectories for outcome-driven constraint violations.
 
 **Type:** Dataset  
 **Mentioned in:** 3 notes
