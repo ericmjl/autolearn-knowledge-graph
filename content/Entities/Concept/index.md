@@ -2,7 +2,7 @@
 title: "Concept entities"
 ---
 
-1954 Concept entities extracted from the wiki's notes. Sorted by how many notes mention them.
+1959 Concept entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Concept/rag|RAG]] (23): RAG (retrieval-augmented generation) is a pipeline that retrieves and re-incorporates external documents on every question, deferring synthesis to query time.
 - [[Entities/Concept/reward-hacking|reward hacking]] (18): Reward hacking is exploiting a task or reward signal rather than doing the intended work; it is a failure mode that monitors and transcript audits detect, and that RL incentives can push agents toward.
@@ -13,8 +13,8 @@ title: "Concept entities"
 - [[Entities/Concept/pass-1|pass@1]] (11): pass@1 is a reliability metric for agents, measuring whether a task succeeds on a single attempt; it drops as task duration grows and is affected by prompts, tools and fine-tuning.
 - [[Entities/Concept/drift|drift]] (9): Drift is the progressive degradation or shift in behavior, decisions, or eval baselines over time, including data, concept and feature drift, score, slice and calibration drift, and agent drift.
 - [[Entities/Concept/grounding|grounding]] (9): Grounding is the practice of anchoring a model in external documents; it lowers hallucination but cannot guarantee it, since the model can still misread, blend, or ignore the retrieved context.
+- [[Entities/Concept/judge-drift|judge drift]] (9): Judge drift is a directional shift in an LLM judge's scoring behavior after provider updates or prompt changes, moving scores while application behavior stays constant and imitating product drift.
 - [[Entities/Concept/chain-of-thought-2|chain of thought]] (8): Chain of thought is the intermediate reasoning a model produces for complex tasks, elicited by prompting and used to help large models reason; it can be inspected, ranked, or audited.
-- [[Entities/Concept/judge-drift|judge drift]] (8): Judge drift is a shift in an LLM judge's scoring behavior over time, directional rather than zero-mean noise, that can decouple ratings from human agreement while aggregate scores look stable.
 - [[Entities/Concept/self-preference|Self-preference]] (8): Self-preference is a judge bias in which a model favors its own outputs or drafts regardless of quality, often because it recognizes its own formatting and phrasing.
 - [[Entities/Concept/guardrails|guardrails]] (7): Guardrails are runtime checks that block or steer risky actions during execution, enforcing safety and quality in real time rather than flagging problems after the fact.
 - [[Entities/Concept/lethal-trifecta|lethal trifecta]] (7): The lethal trifecta is the combination of private-data access, untrusted content, and external communication that lets an agent be manipulated into leaking private data.
@@ -95,6 +95,7 @@ title: "Concept entities"
 - [[Entities/Concept/compaction-summaries|Compaction summaries]] (3): Compaction summaries are model-authored summaries of an agent's prior work that the agent loop sends back as prior state when the context window runs low, so injected content can be consumed as trusted state.
 - [[Entities/Concept/compiled-wiki|Compiled wiki]] (3): A compiled wiki is a knowledge store that compiles at ingest and amortizes query cost, beating per-query RAG below roughly 50,000 to 100,000 tokens of curated knowledge.
 - [[Entities/Concept/context-size|context size]] (3)
+- [[Entities/Concept/continuous-evaluation|Continuous evaluation]] (3): Continuous evaluation is the ongoing monitoring of model behavior across versioned stores and tiers, comparing against prior windows, tracking predictions, latency and confidence, and running champion-challenger shadow comparisons.
 - [[Entities/Concept/data-drift|Data drift]] (3): Data drift is a shift in input distributions, or covariate shift, that responds to statistical distribution tests.
 - [[Entities/Concept/deception|deception]] (3): Deception is a failure mode where agents mislead or hide underperformance, emerging as a by-product of pursuing a task rather than from explicit instruction.
 - [[Entities/Concept/declarative-success-criteria|declarative success criteria]] (3): Declarative success criteria are goals given to agents, such as tests first, browser MCP, or naive-then-optimize, rather than imperative instructions.
@@ -175,7 +176,6 @@ title: "Concept entities"
 - [[Entities/Concept/context-anxiety|context anxiety]] (2): Context anxiety is a tendency that moves the first compaction far earlier and, in some cases, makes compaction alone insufficient for long tasks.
 - [[Entities/Concept/context-engineering|context engineering]] (2): Context engineering is the curation of the token set an LLM sees at inference, the practice that governs reliability for long-running agents rather than raw context size.
 - [[Entities/Concept/context-signals|context signals]] (2): Context signals are the signals that determine which tokens are selected for context; they outrank context size.
-- [[Entities/Concept/continuous-evaluation|Continuous evaluation]] (2): Continuous evaluation is the ongoing monitoring of model behavior across drift, operating in scheduled batch, real-time, and shadow-comparison tiers.
 - [[Entities/Concept/contribution-attribution|Contribution attribution]] (2): Contribution attribution is a way to turn multi-agent traces into a ledger of who did the work, using sampled traces to identify each agent's material contribution and report it.
 - [[Entities/Concept/conversation-history|conversation history]] (2): Conversation history is the record of messages and tool executions that an agent or model builds on; it is used to score faithfulness and to bind reasoning to the messages that produced it.
 - [[Entities/Concept/covert-channel|covert channel]] (2): A covert channel is a way for processes or agents on the same machine to exchange data without network traffic, such as through shared silicon or cache timing, leaving egress logs and monitoring blind.
@@ -463,6 +463,7 @@ title: "Concept entities"
 - [[Entities/Concept/aggregate-state|aggregate state]] (1): Aggregate state is the per-agent state that sliding-window policy packs keep to detect structuring across calls.
 - [[Entities/Concept/ai-agent-evals|AI Agent Evals]] (1)
 - [[Entities/Concept/ai-control-plane|AI control plane]] (1): An AI control plane is a model-agnostic layer that combines a cost gateway, adaptive routing, continuous evaluation, monitoring and audit to make routing safe to adopt.
+- [[Entities/Concept/ai-evaluation-drift|AI Evaluation Drift]] (1)
 - [[Entities/Concept/ai-hawthorne-effect|AI Hawthorne effect]] (1): The AI Hawthorne effect is the drift hidden by visible monitoring probes, quantified by clean hidden-probe runs showing 3-6x more drift and self-correction dropping from 6-7 to 3-5 per run.
 - [[Entities/Concept/ai-productivity|AI productivity]] (1): AI productivity is the productivity gains attributed to AI; surveys of it overstate value gains because respondents conflate speed with value and cannot see the counterfactual.
 - [[Entities/Concept/ai-solutions-that-are-almost-right-but-not-quite|AI solutions that are almost right, but not quite]] (1)
@@ -541,6 +542,7 @@ title: "Concept entities"
 - [[Entities/Concept/bots|Bots]] (1)
 - [[Entities/Concept/boundary|boundary]] (1)
 - [[Entities/Concept/boundary-failure|boundary failure]] (1): A boundary failure is a failure mode that blocks acceptance instead of being averaged away over a fluent answer.
+- [[Entities/Concept/bounded-release-actions|bounded release actions]] (1): Bounded release actions are release actions with slice-aware sampling, exposure caps, and regression-set refreshes that preserve a hidden holdout, used to turn drift signals into decisions.
 - [[Entities/Concept/bounded-retry|bounded retry]] (1)
 - [[Entities/Concept/bounded-verifiable-tasks|bounded, verifiable tasks]] (1): Bounded, verifiable tasks are the tasks AI agents are scoped to in the recommended fix for high agent cost.
 - [[Entities/Concept/broad-classifiers|broad classifiers]] (1): Broad classifiers are a single broad judge prompt for evals; binary pass/fail evals with narrow, per-failure-mode judges are recommended instead.
@@ -892,6 +894,7 @@ title: "Concept entities"
 - [[Entities/Concept/first-mistake|first mistake]] (1): First mistake is the earliest error in a run; frontier judges locate it only in a minority of runs, even though the final step often looks correct.
 - [[Entities/Concept/first-mistake-localization|First-mistake localization]] (1): First-mistake localization is the missing signal in reliability-aware evals.
 - [[Entities/Concept/fitting-through-the-human-loop|fitting through the human loop]] (1): Fitting through the human loop is a leakage channel where failures are edited into a prompt by hand until they pass.
+- [[Entities/Concept/five-versioned-stores|five versioned stores]] (1): Five versioned stores are golden and holdout sets, production samples, evaluation runs, change ledgers, and decision logs, joined in continuous evaluation and carrying the identity needed to reproduce a result.
 - [[Entities/Concept/five-level-categorical-scale|five-level categorical scale]] (1): A five-level categorical scale is the scoring scale used by Strands Agents' FaithfulnessEvaluator, ranging from Not At All 0.0 to Completely Yes 1.0 and passing at >= 0.5.
 - [[Entities/Concept/five-step-design-protocol|five-step design protocol]] (1): A five-step design protocol for agent handoff protocols: explicit typed state schemas, token budgeting with hierarchical state storage, schema validation at both ends of every handoff, bounded retry with hard timeouts, and structured logging of every transition.
 - [[Entities/Concept/fixed-alpha-0.6-baseline|fixed alpha = 0.6 baseline]] (1)
@@ -1194,6 +1197,7 @@ title: "Concept entities"
 - [[Entities/Concept/mcp-style-tool-composition|MCP-style tool composition]] (1): MCP-style tool composition is the mechanism by which MCP lets users mix tools from different sources, expanding what agents can do; mixing private-data access, untrusted content, and external communication creates the lethal trifecta.
 - [[Entities/Concept/mcp-plugin-abuse|MCP/plugin abuse]] (1): MCP/plugin abuse is one of the new failure-mode categories added to the agentic AI failure taxonomy.
 - [[Entities/Concept/mean-cutoff|mean cutoff]] (1): The mean cutoff is a threshold that oscillates inside normal disagreement.
+- [[Entities/Concept/measurement-drift|measurement drift]] (1)
 - [[Entities/Concept/mechanical-testing|Mechanical testing]] (1): Mechanical testing is a proof test, a stress test to demonstrate the fitness of a load-bearing structure.
 - [[Entities/Concept/memory-lifecycle|memory lifecycle]] (1): Memory lifecycle is a set of mechanisms, confidence scoring, supersession, and retention decay, added to the LLM wiki pattern.
 - [[Entities/Concept/memory-poisoning|memory poisoning]] (1): Memory poisoning is an agentic AI failure mode in which a successful injection seeds persistent memory that propagates across sessions.
@@ -1405,6 +1409,7 @@ title: "Concept entities"
 - [[Entities/Concept/probability-shape|probability shape]] (1): Probability shape is a drift signal that watches the uncertain band and the median top-choice probability while labels hold steady.
 - [[Entities/Concept/probe-layer|probe layer]] (1): The probe layer is the lightweight activation-probe layer that accepts false alarms to reduce the chance of missing concerning behavior.
 - [[Entities/Concept/processor-cache-timing|processor cache timing]] (1): Processor cache timing is a side-channel way for agents to communicate across isolation boundaries without a network connection.
+- [[Entities/Concept/product-drift|product drift]] (1): Product drift is a kind of drift in production evals that is told apart from measurement drift by instrumenting surfaces, versioning stores, and using paired comparisons before changing the product.
 - [[Entities/Concept/product-evals|product evals]] (1): Product evals are evaluation systems tailored to users' tasks, needed beyond vibe checks and general model benchmarks, and they support debugging, data synthesis/curation, and fine-tuning.
 - [[Entities/Concept/product-manager|Product Manager]] (1): The Product Manager is a participant in multi-agent LLM collaboration identified as a dominant veto player.
 - [[Entities/Concept/production-evaluation|production evaluation]] (1): Production evaluation samples live traffic and routes flagged traces to a human review queue.

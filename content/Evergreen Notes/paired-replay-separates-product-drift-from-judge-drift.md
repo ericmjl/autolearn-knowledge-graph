@@ -27,3 +27,7 @@ The combination the inputs do not state alone is operating drift as a bounded re
 ## What this builds on
 
 - [[frozen-replay-and-falling-human-agreement-catch-judge-drift-the-score-cannot-see|Frozen replay and falling human agreement catch judge drift the score cannot see]]
+
+## Entities mentioned
+
+- [[Entities/Concept/ai-evaluation-drift|AI Evaluation Drift]] (Concept)

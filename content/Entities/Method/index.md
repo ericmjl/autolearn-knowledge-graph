@@ -2,7 +2,7 @@
 title: "Method entities"
 ---
 
-920 Method entities extracted from the wiki's notes. Sorted by how many notes mention them.
+925 Method entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (58): LLM-as-a-judge is a method where a language model scores or labels outputs, used for subjective assessments, claim-level faithfulness and sampled evaluation scores, while deterministic checks decide final outcomes.
 - [[Entities/Method/compaction|Compaction]] (16): Compaction is a method agent systems use when they run low on tokens in their context window: it shrinks older messages (trimming, clearing, or summarizing them) while preserving recent context and tool-call integrity, keeping history inside the context window.
@@ -51,6 +51,7 @@ title: "Method entities"
 - [[Entities/Method/memory|Memory]] (3): Memory is a technique for structured note-taking into persistent storage that survives across sessions, helping carry context between sessions.
 - [[Entities/Method/on-policy-supervised-fine-tuning|on-policy supervised fine-tuning]] (3): On-policy supervised fine-tuning is a training method that inserts a report_scheming() tool call alongside covert actions so agents self-report misbehavior.
 - [[Entities/Method/outcome-side-checks|outcome-side checks]] (3): Outcome-side checks are checks on artifacts the agent did not author, used to make success claims trustworthy instead of relying on a clean exit or the agent's own report.
+- [[Entities/Method/paired-comparison|paired comparison]] (3): Paired comparison is a method for weighing two agent versions on identical tasks and fixtures, giving a per-pair delta with lower variance than the difference of two independent means.
 - [[Entities/Method/real-time-monitoring|real-time monitoring]] (3): Real-time monitoring is a technique that tracks predictions, latency and confidence scores on every inference and can flag or block out-of-scope actions.
 - [[Entities/Method/recalibration|recalibration]] (3): Recalibration is a method for re-aligning a judge when its model, prompt, or product changes or when calibration drifts, though it can raise an in-sample score without widening the region it certifies.
 - [[Entities/Method/red-team-agents|red-team agents]] (3): Red-team agents are agents used to probe isolation and containment, including covert channels and sandbox or microVM escapes.
@@ -165,7 +166,6 @@ title: "Method entities"
 - [[Entities/Method/naive-rag|naive RAG]] (2)
 - [[Entities/Method/oauth|OAuth]] (2)
 - [[Entities/Method/output-only-filtering|Output-only filtering]] (2): Output-only filtering is a control that checks final outputs; it reduced final-output exposure to 2.9% while leaving internal exposure high.
-- [[Entities/Method/paired-comparison|paired comparison]] (2): Paired comparison is a method for weighing two agent versions by comparing them on identical tasks and fixtures, giving a per-pair delta with lower variance and noticeably fewer runs for the same conclusion.
 - [[Entities/Method/paired-trials|paired trials]] (2): Paired trials are a release-gate technique used with fresh state-bound receipts on the exact tree so a gate is not built on one green run.
 - [[Entities/Method/parallel-sampling|Parallel Sampling]] (2): Parallel Sampling is a simple test-time scaling method compared with harness evolution under a matched budget.
 - [[Entities/Method/per-chunk-filtering|Per-Chunk Filtering]] (2): Per-Chunk Filtering is a technique that treats one retrieved chunk as a sufficient premise for an answer; it is structurally wrong for multi-hop retrieval.
@@ -488,6 +488,7 @@ title: "Method entities"
 - [[Entities/Method/fresh-context-per-attempt-discipline|Fresh-context-per-attempt discipline]] (1): A loop discipline in which each fixer attempt carries fresh context while the attempt budget persists across attempts and does not reset.
 - [[Entities/Method/freshness-only-policy|Freshness-only policy]] (1): A freshness-only policy is a policy that relies on fresh state without verifying plan-to-state lineage at the action boundary, so fresh memory can still issue a stale action.
 - [[Entities/Method/frozen-canary-set|Frozen canary set]] (1): A frozen canary set is a fixed set of a few hundred inputs, never updated, re-run on a schedule with pinned questions to settle input drift from model drift in minutes.
+- [[Entities/Method/frozen-judge|frozen judge]] (1): A frozen judge is a paired-comparison technique that isolates application behavior.
 - [[Entities/Method/frozen-linear-probes|frozen linear probes]] (1): Frozen linear probes are probes on activations that warn before the onset on most loops of two open models, Apertus and Llama, while on Mistral they fire mostly after the onset.
 - [[Entities/Method/frozen-probes|frozen probes]] (1)
 - [[Entities/Method/frozen-reference-set|frozen reference set]] (1): A frozen reference set is a fixed set of examples used to detect judge drift independently of traffic drift.
@@ -654,6 +655,7 @@ title: "Method entities"
 - [[Entities/Method/paired-directional-regret|paired directional regret]] (1): Paired directional regret is a ranking method that puts newly broken behaviors ahead of unsolved gaps and pins mastered criteria.
 - [[Entities/Method/paired-evaluation|paired evaluation]] (1): Paired evaluation is a per-model measurement technique used to select a harness per model instead of sharing one.
 - [[Entities/Method/paired-regret|paired regret]] (1)
+- [[Entities/Method/paired-replay|paired replay]] (1): Paired replay is a method for recalibrating on stable anchors and preserving the old judge when a judge-model, rubric, prompt, or reviewer-policy update moves scores while application behavior stays constant.
 - [[Entities/Method/paired-significance-testing|paired significance testing]] (1): Paired significance testing is a method that separates real deltas from noise.
 - [[Entities/Method/pairwise-judge|pairwise judge]] (1): A pairwise judge is a method used to measure realism in audit transcripts.
 - [[Entities/Method/parallel-candidate-pooling|Parallel candidate pooling]] (1): A method that samples a parallel group of candidate harnesses from one seed prompt, scores them on the same task batch, and contrasts the best and worst to rewrite proposal prompts, giving credit isolation without a critic.
@@ -716,6 +718,7 @@ title: "Method entities"
 - [[Entities/Method/query-routing-rules|query routing rules]] (1)
 - [[Entities/Method/query-classification-routing|Query-classification routing]] (1)
 - [[Entities/Method/ramdocs-style-adjudication|RAMDocs-style adjudication]] (1): RAMDocs-style adjudication is an adjudication pattern that assumes the aggregator weighs conflicting evidence.
+- [[Entities/Method/random-samples|Random samples]] (1): Random samples are a sampling approach that can leave a rare, high-impact slice with too few cases.
 - [[Entities/Method/randomized-backoff|Randomized backoff]] (1)
 - [[Entities/Method/randomized-exponential-backoff|randomized exponential backoff]] (1): Randomized exponential backoff is a retry pattern used in one layer of an agent runtime, retrying only safe error types a fixed number of times.
 - [[Entities/Method/rare-class-oversampling|rare-class oversampling]] (1): Rare-class oversampling is a sampling approach that oversamples rare classes in weekly stratified sampling rather than relying on a fixed round size.
@@ -735,6 +738,7 @@ title: "Method entities"
 - [[Entities/Method/regex-scan|regex scan]] (1): A regex scan is a check over agent trajectories that misses 77% of unsafe actions, so only a full read of the trajectory catches them.
 - [[Entities/Method/regression-linking|regression linking]] (1): Regression linking is a technique that triggers an immediate reference evaluation on every deployment that changes the prompt, model version, or context structure, and compares the result against the prior baseline.
 - [[Entities/Method/regression-based-length-controlled-win-rate|regression-based length-controlled win rate]] (1): A regression-based length-controlled win rate is a win-rate measure built to correct for the original AlpacaEval's preference for models that generated more tokens.
+- [[Entities/Method/regression-set-refreshes|regression-set refreshes]] (1): Regression-set refreshes are bounded release actions that promote confirmed failures into a new regression-set version while preserving a hidden holdout.
 - [[Entities/Method/regret-guidance|Regret Guidance]] (1)
 - [[Entities/Method/regret-guided-gating|regret-guided gating]] (1): Regret-guided gating is a method that decomposes tasks into an atomic checklist and ranks criteria by paired directional regret under a non-regression gate.
 - [[Entities/Method/repeat-matrix|repeat matrix]] (1): A repeat matrix is a controlled repeat method that varies one dimension at a time across byte-identical requests, with cache-bypassing repeats, pairwise A/B swaps and replayed parsers, to locate the variance source.
@@ -827,6 +831,7 @@ title: "Method entities"
 - [[Entities/Method/stop|STOP]] (1)
 - [[Entities/Method/strategic-manual-sampling|strategic manual sampling]] (1): Strategic manual sampling is a technique for catching judge drift by sampling judged outputs, used with component-level trace visibility rather than aggregate quality scores or a launch-time calibration check.
 - [[Entities/Method/stratified-five-fold-cross-validation|stratified five-fold cross-validation]] (1): Stratified five-fold cross-validation is a cross-validation method used to restrict threshold tuning to values meeting at least 80% precision and recall during training.
+- [[Entities/Method/stratified-risk-weighted-sampling|stratified risk-weighted sampling]] (1): Stratified risk-weighted sampling is a sampling method that spends evidence where decisions are made, giving rare, high-impact slices enough cases.
 - [[Entities/Method/stratified-search|Stratified search]] (1)
 - [[Entities/Method/streaming-cdc-re-indexing|streaming CDC re-indexing]] (1): Streaming CDC re-indexing is a re-indexing approach that keeps staleness to low single-digit seconds, but only for documents with known change events.
 - [[Entities/Method/strict-csg|strict CSG]] (1): Strict CSG is a control method that is admissible but over-redacts, losing utility with 0% retention.

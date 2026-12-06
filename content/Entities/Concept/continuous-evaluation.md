@@ -2,14 +2,15 @@
 title: "Continuous evaluation"
 ---
 
-Continuous evaluation is the ongoing monitoring of model behavior across drift, operating in scheduled batch, real-time, and shadow-comparison tiers.
+Continuous evaluation is the ongoing monitoring of model behavior across versioned stores and tiers, comparing against prior windows, tracking predictions, latency and confidence, and running champion-challenger shadow comparisons.
 
 **Type:** Concept  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation|Eval baselines need a re-baseline cadence matched to the domain, not a one-time validation]] — "less than half of production models carrying any continuous evaluation"
+- [[Source Notes/notes-on-ai-evaluation-drift|Notes on: AI Evaluation Drift]] — "Continuous evaluation is a join across five versioned stores."
 - [[Source Notes/notes-on-genai-drift-monitoring-why-your-model-s-behavior-changes-even-when-you-don-t-touch-it|Notes on: GenAI Drift Monitoring: Why Your Model's Behavior Changes Even When You Don't Touch It]] — "Continuous evaluation operates in three tiers."
 
 ## Relations
