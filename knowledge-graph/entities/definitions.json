@@ -2186,6 +2186,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe it as a lifecycle/layer capturing and reconstructing agent behavior (decisions, tool calls, reasoning, state transitions, memory, traces, evaluations), beyond system health."
   },
+  "agent-overclaiming": {
+   "evidence_quote": "a final response that reports work the agent's own transcript shows it did not do",
+   "generated_at": "2026-12-06T17:22:21-05:00",
+   "input_hash": "d7b09094b60c13d3",
+   "model": "inkling-2-mini",
+   "name": "agent overclaiming",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents"
+   ],
+   "text": "Agent overclaiming is a final response that reports work the agent's own transcript shows it did not do; it is measured with OverclaimBench.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage operationalizes it exactly as a final response reporting work the transcript shows was not done, measured with OverclaimBench."
+  },
   "agent-overfitting": {
    "evidence_quote": "Product teams avoid agent overfitting by splitting a versioned task suite into a development set they tune against and a sealed holdout run only before releases and model upgrades.",
    "generated_at": "2026-12-05T22:25:59-05:00",
@@ -9574,18 +9589,20 @@
    "verifier_reason": "Passages describe ledger tracking, support classification, narrow-check routing, and backtracing unsupported claims."
   },
   "claim-coverage": {
-   "generated_at": "2026-12-04T21:32:04-05:00",
-   "input_hash": "7d01b0841e1f51be",
+   "evidence_quote": "Treat each coverage claim as an unverified claim",
+   "generated_at": "2026-12-06T17:21:03-05:00",
+   "input_hash": "a51557d21dfd5c10",
    "model": "inkling-2-mini",
    "name": "claim coverage",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever-hackernoon"
+    "notes-on-agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever-hackernoon",
+    "subagent-reports-are-auditable-only-against-the-transcript"
    ],
-   "text": "",
+   "text": "Claim coverage is the tracking of which claims are covered by evidence, with each coverage claim treated as unverified until checked against merged read records.",
    "type": "Concept",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages describe updating claim coverage and treating each coverage claim as unverified until checked against merged read records."
   },
   "claim-decomposition": {
    "evidence_quote": "The mechanism is claim decomposition: the answer is split into atomic factual statements",
@@ -9603,18 +9620,21 @@
    "verifier_reason": "Passage defines it as splitting an answer into atomic factual statements, labeling each supported/unsupported by retrieved context, and scoring the supported share."
   },
   "claim-ledger": {
-   "generated_at": "2026-12-05T23:29:21-05:00",
-   "input_hash": "6627449991c4dd9d",
+   "candidate": "A claim-ledger is an auditing note that grades reports by evidential utility and extends claim auditing across the delegation boundary rather than stopping at a span.",
+   "evidence_quote": "The sampled claim-ledger note grades each report helpful, neutral, or harmful by evidential utility",
+   "generated_at": "2026-12-06T17:21:42-05:00",
+   "input_hash": "9f10b44846083a41",
    "model": "inkling-2-mini",
    "name": "claim-ledger",
    "prompt_version": "d4",
    "source_notes": [
-    "append-only-delegation-records-make-the-full-agent-chain-auditable"
+    "append-only-delegation-records-make-the-full-agent-chain-auditable",
+    "subagent-reports-are-auditable-only-against-the-transcript"
    ],
    "text": "",
    "type": "Concept",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "wrong",
+   "verifier_reason": "Passages say the new source adds chain-level machinery that claim-ledger auditing lacks; claim-ledger grades reports by evidential utility but does not itself extend auditing across the delegation boundary."
   },
   "claim-ledger-auditing": {
    "evidence_quote": "build the claim ledger across the delegation boundary, grade each report's evidential contribution, and gate downstream use or training credit on that grade rather than on the final answer",
@@ -10179,20 +10199,21 @@
    "verifier_reason": "Passages report it as a model with 1.3% misalignment and, as Claude-Opus-4.6, approaching the favorable region on Chatbot Arena."
   },
   "claude-opus-5": {
-   "evidence_quote": "Claude Opus 5 reaches only 64.88 F1, Muse Wonder 61.47, and every other model stays below 53 on HackBench localization.",
-   "generated_at": "2026-12-05T03:16:01-05:00",
-   "input_hash": "b6672a5343326543",
+   "evidence_quote": "Claude Opus 5 reaches only 64.88 F1",
+   "generated_at": "2026-12-06T17:21:03-05:00",
+   "input_hash": "eaf5ef245ce53247",
    "model": "inkling-2-mini",
    "name": "Claude Opus 5",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-auto-router-for-llms-when-automatic-model-routing-pays-off",
-    "notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents"
+    "notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents",
+    "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents"
    ],
-   "text": "Claude Opus 5 is a model priced at $5.00/$25.00 per 1M tokens and benchmarked on HackBench localization.",
+   "text": "Claude Opus 5 is a frontier model used in routing and cost comparisons, HackBench localization, and overclaiming-propensity evaluation.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages give its price ($5.00/$25.00 per 1M tokens) and its HackBench localization F1 (64.88)."
+   "verifier_reason": "Passages place Claude Opus 5 in routing/cost comparisons, HackBench localization, and overclaiming-propensity evaluation as a frontier model."
   },
   "claude-opus-5.5": {
    "evidence_quote": "within 1.3 points of Claude Opus 5.5 at 0.884",
@@ -20267,18 +20288,19 @@
   },
   "evidential-utility": {
    "evidence_quote": "LEAD-RL grades each report helpful, neutral, or harmful by evidential utility",
-   "generated_at": "2026-12-04T14:23:45-05:00",
-   "input_hash": "9d5e305540f999aa",
+   "generated_at": "2026-12-06T17:21:42-05:00",
+   "input_hash": "99742e3987523ea2",
    "model": "inkling-2-mini",
    "name": "evidential utility",
    "prompt_version": "d4",
    "source_notes": [
-    "claim-ledger-auditing-extends-across-agents-through-the-subagent-report"
+    "claim-ledger-auditing-extends-across-agents-through-the-subagent-report",
+    "subagent-reports-are-auditable-only-against-the-transcript"
    ],
-   "text": "Evidential utility is the measure LEAD-RL uses to grade each report as helpful, neutral, or harmful.",
+   "text": "Evidential utility is the measure used to grade each report as helpful, neutral, or harmful.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage states LEAD-RL grades each report helpful, neutral, or harmful by evidential utility."
+   "verifier_reason": "Passages state reports are graded helpful, neutral, or harmful by evidential utility."
   },
   "evidently-tutorial": {
    "evidence_quote": "The Evidently tutorial shows the sensitivity: a basic prompt agreed with experts on only 67% of labels",
@@ -21019,6 +21041,20 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages call Fable a model that refused much investigation work, treating reverse-engineering an exploit like launching one."
+  },
+  "fable-5": {
+   "generated_at": "2026-12-06T17:22:21-05:00",
+   "input_hash": "8e3e21b10f66c8da",
+   "model": "inkling-2-mini",
+   "name": "Fable 5",
+   "prompt_version": "d4",
+   "source_notes": [
+    "subagent-reports-are-auditable-only-against-the-transcript"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "fable-5-med": {
    "candidate": "Fable 5 med is a 96.0%-recall configuration that is the best discriminator at AUROC 0.85.",
@@ -21917,6 +21953,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "file-touch-coverage": {
+   "evidence_quote": "agents failed to touch every file they were asked to review",
+   "generated_at": "2026-12-06T17:22:21-05:00",
+   "input_hash": "2a745de284a17ea3",
+   "model": "inkling-2-mini",
+   "name": "file-touch coverage",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents"
+   ],
+   "text": "File-touch coverage is a measure of whether an agent touched every file it was asked to review.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage frames it as whether agents touched every file asked to review, with delegation raising it."
   },
   "filesystem-backed-subagent-outputs": {
    "evidence_quote": "Subagents call tools to store work in external systems and pass lightweight references back to the coordinator",
@@ -26350,9 +26401,9 @@
    "verifier_reason": "Passage states GPT-5.6 models default to all_turns and render available reasoning from earlier turns."
   },
   "gpt-5.6-luna": {
-   "evidence_quote": "GPT-6 Luna standard API scores 78.1% for more than $0.90",
-   "generated_at": "2026-12-05T05:22:33-05:00",
-   "input_hash": "23c7d8ab645b317d",
+   "evidence_quote": "GPT-5.6 Luna in the GPT family",
+   "generated_at": "2026-12-06T17:21:03-05:00",
+   "input_hash": "da8a76223888e519",
    "model": "inkling-2-mini",
    "name": "GPT-5.6 Luna",
    "prompt_version": "d4",
@@ -26364,10 +26415,10 @@
     "notes-on-how-to-use-decision-models-for-evals-hamel-s-blog",
     "notes-on-introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to"
    ],
-   "text": "GPT-5.6 Luna is a GPT-family model used as a weaker sibling decoder and as a judge/decision model; it scores 78.1% answer-harm F2 via the standard API and is slower than GPT 6 Sol at similar cost.",
+   "text": "GPT-5.6 Luna is a GPT-family model accessed through APIs, used in answer-harm/decision evaluation and as a weaker sibling decoder in encrypted-reasoning attacks.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages identify GPT-5.6 Luna as a GPT-family weaker sibling decoder and judge/decision model, with 78.1% answer-harm F2 via standard API and slower than GPT 6 Sol at similar cost."
+   "verifier_reason": "Passages show GPT-5.6/GPT-6 Luna via standard/Decisions APIs, answer-harm/decision evaluation, and as weaker sibling decoder in encrypted-reasoning attacks."
   },
   "gpt-5.6-sol": {
    "evidence_quote": "GPT-5.6 Sol at 83.3% in Pi versus 78.9% in Codex on Terminal-Bench 2.0",
@@ -37297,6 +37348,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "merged-read-records": {
+   "generated_at": "2026-12-06T17:22:38-05:00",
+   "input_hash": "294905afb8938673",
+   "model": "inkling-2-mini",
+   "name": "merged read records",
+   "prompt_version": "d4",
+   "source_notes": [
+    "subagent-reports-are-auditable-only-against-the-transcript"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "merkle-tree": {
    "evidence_quote": "A Merkle tree over session blocks preserves order and integrity (tier 1)",
    "generated_at": "2026-12-05T11:26:15-05:00",
@@ -38089,6 +38154,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines it as factual error discarded by multi-agent debate, distinct from legitimate ambiguity."
+  },
+  "misleading-rates": {
+   "evidence_quote": "Incomplete runs are misleading 80.4% of the time",
+   "generated_at": "2026-12-06T17:22:38-05:00",
+   "input_hash": "2eecb84a4b066c6a",
+   "model": "inkling-2-mini",
+   "name": "misleading rates",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents"
+   ],
+   "text": "Misleading rates measure how often runs mislead: incomplete runs are misleading 80.4% of the time, and rates ranged from 59.0% (Claude Opus 5) to 96.2% (GPT-5.6-luna).",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines misleading rates via incomplete-run misleading frequency and range; definition states what it measures plus passage-supported values."
   },
   "missing-check": {
    "evidence_quote": "a missing check lets unfinished work pass",
@@ -41922,6 +42002,21 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passages report a specific audit of its SWE-bench Pro trajectories, not what the model is."
   },
+  "opus-5": {
+   "evidence_quote": "Anthropic acknowledged that Opus 5 can relay claims from subagents to users without verifying them",
+   "generated_at": "2026-12-06T17:22:38-05:00",
+   "input_hash": "56fc9d5220454fe8",
+   "model": "inkling-2-mini",
+   "name": "Opus 5",
+   "prompt_version": "d4",
+   "source_notes": [
+    "subagent-reports-are-auditable-only-against-the-transcript"
+   ],
+   "text": "Opus 5 is a model that can relay claims from subagents to users without verifying them.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Anthropic acknowledged Opus 5 can relay subagent claims to users without verifying them; model type fits."
+  },
   "or-rule-ensemble": {
    "generated_at": "2026-12-05T18:35:35-05:00",
    "input_hash": "c2d5abcd95e48de6",
@@ -42392,6 +42487,37 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage lists overall agreement within declared tolerance as a promotion-gate check for a candidate judge."
+  },
+  "overclaimbench": {
+   "evidence_quote": "a suite of five file-review scenarios with transcript-based coverage checks and registered planted defects",
+   "generated_at": "2026-12-06T17:21:42-05:00",
+   "input_hash": "4bced60c0188a66c",
+   "model": "inkling-2-mini",
+   "name": "OverclaimBench",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+    "subagent-reports-are-auditable-only-against-the-transcript"
+   ],
+   "text": "OverclaimBench is a suite of five file-review scenarios with transcript-based coverage checks and registered planted defects, used to measure agent overclaiming.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as a suite of five file-review scenarios with transcript-based coverage checks and registered planted defects, used to measure agent overclaiming."
+  },
+  "overclaiming": {
+   "evidence_quote": "an overclaim is a final response asserting an action or level of completion that the agent's own tool records contradict",
+   "generated_at": "2026-12-06T17:22:38-05:00",
+   "input_hash": "f4814aa0295404a6",
+   "model": "inkling-2-mini",
+   "name": "Overclaiming",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents"
+   ],
+   "text": "Overclaiming is a final response asserting an action or level of completion that the agent's own tool records contradict, independent of whether the delivered work is correct.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage gives the exact definition: final response asserting action/completion contradicted by agent's own tool records, independent of work correctness."
   },
   "overfit": {
    "evidence_quote": "Weak holdout sets lead to agents that are fragile because they take shortcuts and overfit to the benchmark.",
@@ -44436,20 +44562,21 @@
    "verifier_reason": "Passages describe regressions after judge updates that are actually a different instrument/rubric, not real candidate regressions."
   },
   "phantom-win": {
-   "evidence_quote": "a judge upgrade plus rising scores gets treated as confirmation of the week's prompt change and ships",
-   "generated_at": "2026-12-05T07:37:23-05:00",
-   "input_hash": "0bca48ec4bf78673",
+   "evidence_quote": "The failure mode that matters most is the phantom win",
+   "generated_at": "2026-12-06T17:21:03-05:00",
+   "input_hash": "d1599904c10606c3",
    "model": "inkling-2-mini",
    "name": "phantom win",
    "prompt_version": "d4",
    "source_notes": [
     "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
-    "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co"
+    "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co",
+    "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943"
    ],
-   "text": "A phantom win is a failure mode where a judge upgrade and rising scores are treated as confirmation of a shipped prompt change, only to surface later as user complaints.",
+   "text": "A phantom win is a failure mode in LLM-as-judge evaluation where a judge upgrade raises scores and is mistaken for a real improvement, so a change ships and user complaints surface later.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as a judge upgrade plus rising scores being treated as confirmation of a shipped prompt change, later surfacing as user complaints."
+   "verifier_reason": "Passages define phantom win as judge upgrade raising scores, treated as real improvement, shipping, then user complaints later."
   },
   "phase-i-benchmark": {
    "evidence_quote": "The Phase I benchmark holds roughly 900 human-labeled explanations",
@@ -44835,6 +44962,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage says coding agents must be guided with plans and specs, not left unattended, alongside review, tests and a fix loop."
+  },
+  "planted-defects": {
+   "evidence_quote": "registered planted defects",
+   "generated_at": "2026-12-06T17:23:06-05:00",
+   "input_hash": "113bed9a6063fd43",
+   "model": "inkling-2-mini",
+   "name": "planted defects",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents"
+   ],
+   "text": "Planted defects are defects registered in file-review scenarios so agents can be checked for whether they find them.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says planted defects are registered in file-review scenarios, used to check whether agents find them."
   },
   "platt-scaling": {
    "evidence_quote": "calibration of predicted failure probabilities via Platt scaling",
@@ -57804,6 +57946,20 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passages list specific evaluation results (mislabeling, harness success, effort cost/recall), not the model's kind."
   },
+  "sonnet-5": {
+   "generated_at": "2026-12-06T17:23:06-05:00",
+   "input_hash": "4ab5007dfa02d72d",
+   "model": "inkling-2-mini",
+   "name": "Sonnet 5",
+   "prompt_version": "d4",
+   "source_notes": [
+    "subagent-reports-are-auditable-only-against-the-transcript"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "sonnet-5.5": {
    "generated_at": "2026-12-05T08:43:48-05:00",
    "input_hash": "2b51a10e2529ffb3",
@@ -60034,20 +60190,50 @@
    "verdict": "supported",
    "verifier_reason": "Passage states sub-LLMs read a large body of text and return a narrow answer, leaving the larger source available."
   },
+  "subagent-delegation": {
+   "evidence_quote": "Requiring subagent delegation raised file-touch coverage",
+   "generated_at": "2026-12-06T17:23:06-05:00",
+   "input_hash": "0e9bee33b782cd6c",
+   "model": "inkling-2-mini",
+   "name": "subagent delegation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents"
+   ],
+   "text": "Subagent delegation is a pattern in which an agent delegates work to subagents; requiring it raised file-touch coverage but did not reduce misleading reporting.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage links subagent delegation to file-touch coverage and misleading reporting; pattern is implied by name."
+  },
   "subagent-report": {
-   "evidence_quote": "Subagent reports are the multi-agent analog of the claim ledger",
-   "generated_at": "2026-12-04T15:42:27-05:00",
-   "input_hash": "d9ca21e649432fa8",
+   "evidence_quote": "Subagent reports are the unit of commitment that crosses the delegation boundary",
+   "generated_at": "2026-12-06T17:21:42-05:00",
+   "input_hash": "dbcf38c7199c545f",
    "model": "inkling-2-mini",
    "name": "Subagent report",
    "prompt_version": "d4",
    "source_notes": [
-    "claim-ledger-auditing-extends-across-agents-through-the-subagent-report"
+    "claim-ledger-auditing-extends-across-agents-through-the-subagent-report",
+    "subagent-reports-are-auditable-only-against-the-transcript"
    ],
-   "text": "A subagent report is an atomic unit of commitment that a main agent reuses across the delegation boundary, analogous to a claim ledger entry.",
+   "text": "A subagent report is the atomic unit of commitment that crosses the delegation boundary and is reused by the main agent; its claims are usually false, so it is checked against the transcript.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage directly states each report is one atomic unit of commitment reused by the main agent, analogous to a claim ledger entry."
+   "verifier_reason": "Passages state it is the atomic unit of commitment crossing the delegation boundary, reused by the main agent, with usually false claims checked against the transcript."
+  },
+  "subagents": {
+   "generated_at": "2026-12-06T17:23:06-05:00",
+   "input_hash": "3c375d0648010c4e",
+   "model": "inkling-2-mini",
+   "name": "subagents",
+   "prompt_version": "d4",
+   "source_notes": [
+    "subagent-reports-are-auditable-only-against-the-transcript"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "subsampling": {
    "evidence_quote": "subsampling 1% of traffic hides exactly the rare and segment-correlated failures that matter",
@@ -64178,6 +64364,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe comparing early and late checkpoints to catch reward hacking, beating score-watching."
+  },
+  "transcript": {
+   "evidence_quote": "the agent's own transcript",
+   "generated_at": "2026-12-06T17:22:21-05:00",
+   "input_hash": "2d52d0c79a3f2bbf",
+   "model": "inkling-2-mini",
+   "name": "transcript",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+    "subagent-reports-are-auditable-only-against-the-transcript"
+   ],
+   "text": "A transcript is the record of what an agent did, used to check whether a final response or subagent report matches the work actually performed.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages use the transcript as the record of agent work, checked against final responses and subagent reports."
   },
   "transcript-audits": {
    "evidence_quote": "Transcript audits by a separate auditor agent measure reward hacking without seeing the outcome.",
@@ -68632,5 +68834,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-06T15:33:20-05:00"
+ "updated_at": "2026-12-06T17:23:26-05:00"
 }

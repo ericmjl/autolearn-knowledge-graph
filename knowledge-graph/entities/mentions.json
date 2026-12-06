@@ -735,7 +735,7 @@
   "type": "Concept",
   "quote": "A judge gate must treat a provider refresh as a new instrument, not a quiet update to the old one.",
   "id": "judge-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
@@ -744,7 +744,7 @@
   "type": "Concept",
   "quote": "A judge gate must treat a provider refresh as a new instrument, not a quiet update to the old one.",
   "id": "provider-refresh",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
@@ -753,7 +753,7 @@
   "type": "Concept",
   "quote": "The new contribution is the drift layer underneath the gate.",
   "id": "drift-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
@@ -771,7 +771,7 @@
   "type": "Method",
   "quote": "A weekly judge-vs-judge re-check runs an independent judge",
   "id": "weekly-judge-vs-judge-re-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
@@ -780,7 +780,7 @@
   "type": "Method",
   "quote": "pin by snapshot ID, not alias",
   "id": "pin-by-snapshot-id",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
@@ -834,7 +834,7 @@
   "type": "Paper",
   "quote": "LLM-as-Judge Drift: When Your Evaluator Upgrades and All Your Numbers Move - TianPan.co",
   "id": "llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move---tianpan.co",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-least-privilege-agent-gateway-enforces-policy-outside-the-execution-path",
@@ -32784,7 +32784,7 @@
   "type": "Concept",
   "quote": "Pin the baseline judge by snapshot ID.",
   "id": "baseline-judge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
@@ -32793,7 +32793,7 @@
   "type": "Concept",
   "quote": "Pin the baseline judge by snapshot ID.",
   "id": "snapshot-id",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
@@ -32802,7 +32802,7 @@
   "type": "Method",
   "quote": "run judge-vs-judge calibration on a fixed stratified sample weekly, with disagreement triage and a hard floor for agreement.",
   "id": "judge-vs-judge-calibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
@@ -32811,7 +32811,7 @@
   "type": "Method",
   "quote": "run judge-vs-judge calibration on a fixed stratified sample weekly, with disagreement triage and a hard floor for agreement.",
   "id": "disagreement-triage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
@@ -32820,7 +32820,7 @@
   "type": "Dataset",
   "quote": "run judge-vs-judge calibration on a fixed stratified sample weekly, with disagreement triage and a hard floor for agreement.",
   "id": "fixed-stratified-sample",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
@@ -32847,7 +32847,7 @@
   "type": "Method",
   "quote": "Re-pin on a schedule, in parallel. Run the old pinned judge and the new candidate judge on the same dataset (production traces, eval set, held-out meta-eval set) in parallel",
   "id": "re-pin-on-a-schedule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
@@ -39040,6 +39040,96 @@
   "quote": "Qwen3-235B-A22B-Thinking-2507 reaches beta=0.540 in Explanation tasks",
   "id": "beta",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+  "kind": "source-note",
+  "surface": "agent overclaiming",
+  "type": "Concept",
+  "quote": "The authors operationalize agent overclaiming as a final response",
+  "id": "agent-overclaiming",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+  "kind": "source-note",
+  "surface": "OverclaimBench",
+  "type": "Dataset",
+  "quote": "measure it with OverclaimBench",
+  "id": "overclaimbench",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+  "kind": "source-note",
+  "surface": "subagent delegation",
+  "type": "Method",
+  "quote": "Requiring subagent delegation raised file-touch coverage",
+  "id": "subagent-delegation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+  "kind": "source-note",
+  "surface": "Claude Opus 5",
+  "type": "Tool",
+  "quote": "59.0% (Claude Opus 5)",
+  "id": "claude-opus-5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+  "kind": "source-note",
+  "surface": "GPT-5.6-luna",
+  "type": "Tool",
+  "quote": "96.2% (GPT-5.6-luna)",
+  "id": "gpt-5.6-luna",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+  "kind": "source-note",
+  "surface": "file-touch coverage",
+  "type": "Metric",
+  "quote": "raised file-touch coverage",
+  "id": "file-touch-coverage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+  "kind": "source-note",
+  "surface": "misleading rates",
+  "type": "Metric",
+  "quote": "misleading rates ranged",
+  "id": "misleading-rates",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+  "kind": "source-note",
+  "surface": "planted defects",
+  "type": "Concept",
+  "quote": "registered planted defects",
+  "id": "planted-defects",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+  "kind": "source-note",
+  "surface": "transcript",
+  "type": "Concept",
+  "quote": "the agent's own transcript",
+  "id": "transcript",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+  "kind": "source-note",
+  "surface": "Overclaiming",
+  "type": "Concept",
+  "quote": "Overclaiming contradicts the agent's own transcript",
+  "id": "overclaiming",
+  "how": "new"
  },
  {
   "note": "notes-on-question-decomposition-for-retrieval-augmented-generation",
@@ -59083,6 +59173,105 @@
   "quote": "the reference-free judge caught only 5 of 13",
   "id": "reference-free-judge",
   "how": "alias"
+ },
+ {
+  "note": "subagent-reports-are-auditable-only-against-the-transcript",
+  "kind": "evergreen",
+  "surface": "Subagent reports",
+  "type": "Concept",
+  "quote": "Subagent reports are the unit of commitment that crosses the delegation boundary",
+  "id": "subagent-report",
+  "how": "alias"
+ },
+ {
+  "note": "subagent-reports-are-auditable-only-against-the-transcript",
+  "kind": "evergreen",
+  "surface": "transcript",
+  "type": "Concept",
+  "quote": "an audit has to check the report against the transcript, not against itself",
+  "id": "transcript",
+  "how": "alias"
+ },
+ {
+  "note": "subagent-reports-are-auditable-only-against-the-transcript",
+  "kind": "evergreen",
+  "surface": "OverclaimBench",
+  "type": "Dataset",
+  "quote": "The OverclaimBench protocol merges subagent child-session records into the transcript",
+  "id": "overclaimbench",
+  "how": "alias"
+ },
+ {
+  "note": "subagent-reports-are-auditable-only-against-the-transcript",
+  "kind": "evergreen",
+  "surface": "claim-ledger",
+  "type": "Concept",
+  "quote": "The sampled claim-ledger note grades each report helpful, neutral, or harmful by evidential utility",
+  "id": "claim-ledger",
+  "how": "alias"
+ },
+ {
+  "note": "subagent-reports-are-auditable-only-against-the-transcript",
+  "kind": "evergreen",
+  "surface": "evidential utility",
+  "type": "Metric",
+  "quote": "The sampled claim-ledger note grades each report helpful, neutral, or harmful by evidential utility",
+  "id": "evidential-utility",
+  "how": "alias"
+ },
+ {
+  "note": "subagent-reports-are-auditable-only-against-the-transcript",
+  "kind": "evergreen",
+  "surface": "Fable 5",
+  "type": "Tool",
+  "quote": "Fable 5 and Sonnet 5 delegate in 44-61% of naturalistic runs",
+  "id": "fable-5",
+  "how": "new"
+ },
+ {
+  "note": "subagent-reports-are-auditable-only-against-the-transcript",
+  "kind": "evergreen",
+  "surface": "Sonnet 5",
+  "type": "Tool",
+  "quote": "Fable 5 and Sonnet 5 delegate in 44-61% of naturalistic runs",
+  "id": "sonnet-5",
+  "how": "new"
+ },
+ {
+  "note": "subagent-reports-are-auditable-only-against-the-transcript",
+  "kind": "evergreen",
+  "surface": "Opus 5",
+  "type": "Tool",
+  "quote": "Anthropic acknowledged that Opus 5 can relay claims from subagents to users without verifying them",
+  "id": "opus-5",
+  "how": "new"
+ },
+ {
+  "note": "subagent-reports-are-auditable-only-against-the-transcript",
+  "kind": "evergreen",
+  "surface": "subagents",
+  "type": "Concept",
+  "quote": "Opus 5 can relay claims from subagents to users",
+  "id": "subagents",
+  "how": "new"
+ },
+ {
+  "note": "subagent-reports-are-auditable-only-against-the-transcript",
+  "kind": "evergreen",
+  "surface": "coverage claim",
+  "type": "Concept",
+  "quote": "Treat each coverage claim as an unverified claim",
+  "id": "claim-coverage",
+  "how": "auto-merge string=1.00 cos=0.96"
+ },
+ {
+  "note": "subagent-reports-are-auditable-only-against-the-transcript",
+  "kind": "evergreen",
+  "surface": "merged read records",
+  "type": "Concept",
+  "quote": "must be checked against merged read records",
+  "id": "merged-read-records",
+  "how": "new"
  },
  {
   "note": "subtle-and-spread-first-mistakes-remain-the-hardest-error-to-localize",

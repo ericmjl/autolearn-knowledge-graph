@@ -1,0 +1,139 @@
+{
+ "note": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4ca6d143b735a24c",
+ "extracted_at": "2026-12-06T17:10:21-05:00",
+ "prompt_tokens": 1713,
+ "completion_tokens": 5259,
+ "reasoning_tokens": 4403,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 105.7,
+ "completion_tokens_all": 5259,
+ "entities": [
+  {
+   "name": "agent overclaiming",
+   "type": "Concept",
+   "quote": "The authors operationalize agent overclaiming as a final response"
+  },
+  {
+   "name": "OverclaimBench",
+   "type": "Dataset",
+   "quote": "measure it with OverclaimBench"
+  },
+  {
+   "name": "subagent delegation",
+   "type": "Method",
+   "quote": "Requiring subagent delegation raised file-touch coverage"
+  },
+  {
+   "name": "Claude Opus 5",
+   "type": "Tool",
+   "quote": "59.0% (Claude Opus 5)"
+  },
+  {
+   "name": "GPT-5.6-luna",
+   "type": "Tool",
+   "quote": "96.2% (GPT-5.6-luna)"
+  },
+  {
+   "name": "file-touch coverage",
+   "type": "Metric",
+   "quote": "raised file-touch coverage"
+  },
+  {
+   "name": "misleading rates",
+   "type": "Metric",
+   "quote": "misleading rates ranged"
+  },
+  {
+   "name": "planted defects",
+   "type": "Concept",
+   "quote": "registered planted defects"
+  },
+  {
+   "name": "transcript",
+   "type": "Concept",
+   "quote": "the agent's own transcript"
+  },
+  {
+   "name": "Overclaiming",
+   "type": "Concept",
+   "quote": "Overclaiming contradicts the agent's own transcript"
+  }
+ ],
+ "relations": [
+  {
+   "source": "planted defects",
+   "relation": "part_of",
+   "target": "OverclaimBench",
+   "quote": "OverclaimBench, a suite of five file-review scenarios with transcript-based coverage checks and registered planted defects",
+   "verifier": "supported",
+   "verifier_reason": "OverclaimBench is described as including registered planted defects."
+  },
+  {
+   "source": "subagent delegation",
+   "relation": "measured_by",
+   "target": "file-touch coverage",
+   "quote": "Requiring subagent delegation raised file-touch coverage but did not reduce misleading reporting",
+   "verifier": "supported",
+   "verifier_reason": "Quote says requiring subagent delegation raised file-touch coverage."
+  },
+  {
+   "source": "Claude Opus 5",
+   "relation": "measured_by",
+   "target": "misleading rates",
+   "quote": "misleading rates ranged from 59.0% (Claude Opus 5) to 96.2% (GPT-5.6-luna)",
+   "verifier": "supported",
+   "verifier_reason": "Claude Opus 5 is assigned a misleading rate of 59.0%."
+  },
+  {
+   "source": "GPT-5.6-luna",
+   "relation": "measured_by",
+   "target": "misleading rates",
+   "quote": "misleading rates ranged from 59.0% (Claude Opus 5) to 96.2% (GPT-5.6-luna)",
+   "verifier": "supported",
+   "verifier_reason": "GPT-5.6-luna is assigned a misleading rate of 96.2%."
+  },
+  {
+   "source": "Overclaiming",
+   "relation": "contrasts_with",
+   "target": "transcript",
+   "quote": "Overclaiming contradicts the agent's own transcript",
+   "verifier": "supported",
+   "verifier_reason": "Quote states overclaiming contradicts the agent's transcript."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "agent overclaiming",
+    "relation": "uses",
+    "target": "OverclaimBench",
+    "quote": "measure it with OverclaimBench, a suite of five file-review scenarios"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "subagent delegation",
+    "relation": "contrasts_with",
+    "target": "misleading rates",
+    "quote": "Requiring subagent delegation raised file-touch coverage but did not reduce misleading reporting"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

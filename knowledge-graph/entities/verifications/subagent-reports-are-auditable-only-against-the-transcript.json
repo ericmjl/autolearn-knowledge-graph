@@ -1,0 +1,54 @@
+{
+ "note": "subagent-reports-are-auditable-only-against-the-transcript",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1027,
+ "completion_tokens": 1339,
+ "reasoning_tokens": 1118,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 32.1,
+ "completion_tokens_all": 1339,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Subagent reports",
+   "relation": "depends_on",
+   "target": "transcript",
+   "verdict": "co_mention",
+   "reason": "Quote mentions report and transcript but only says audit checks report against transcript."
+  },
+  {
+   "id": 1,
+   "source": "OverclaimBench",
+   "relation": "uses",
+   "target": "transcript",
+   "verdict": "co_mention",
+   "reason": "Protocol merges records into transcript; transcript is a container/medium, not actively used."
+  },
+  {
+   "id": 2,
+   "source": "claim-ledger",
+   "relation": "uses",
+   "target": "evidential utility",
+   "verdict": "supported",
+   "reason": "Claim-ledger note grades reports by evidential utility, actively using it as criterion."
+  },
+  {
+   "id": 3,
+   "source": "Opus 5",
+   "relation": "uses",
+   "target": "subagents",
+   "verdict": "co_mention",
+   "reason": "Opus 5 relays claims from subagents; no active use of subagents asserted."
+  },
+  {
+   "id": 4,
+   "source": "coverage claim",
+   "relation": "depends_on",
+   "target": "merged read records",
+   "verdict": "supported",
+   "reason": "Coverage claim must be checked against merged read records before driving action."
+  }
+ ]
+}

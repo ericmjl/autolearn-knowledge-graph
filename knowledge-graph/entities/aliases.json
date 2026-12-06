@@ -1070,7 +1070,8 @@
    "type": "Tool",
    "aliases": [
     "GPT-6 Luna",
-    "GPT 6 Luna"
+    "GPT 6 Luna",
+    "GPT-5.6-luna"
    ],
    "status": "auto"
   },
@@ -3518,7 +3519,9 @@
   "subagent-report": {
    "name": "Subagent report",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Subagent reports"
+   ],
    "status": "auto"
   },
   "dependency-tracer": {
@@ -10344,7 +10347,9 @@
   "claim-coverage": {
    "name": "claim coverage",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "coverage claim"
+   ],
    "status": "auto"
   },
   "agentic-verification": {
@@ -27218,6 +27223,84 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "agent-overclaiming": {
+   "name": "agent overclaiming",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "overclaimbench": {
+   "name": "OverclaimBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "subagent-delegation": {
+   "name": "subagent delegation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "file-touch-coverage": {
+   "name": "file-touch coverage",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "misleading-rates": {
+   "name": "misleading rates",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "planted-defects": {
+   "name": "planted defects",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "transcript": {
+   "name": "transcript",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "overclaiming": {
+   "name": "Overclaiming",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fable-5": {
+   "name": "Fable 5",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sonnet-5": {
+   "name": "Sonnet 5",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "opus-5": {
+   "name": "Opus 5",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "subagents": {
+   "name": "subagents",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "merged-read-records": {
+   "name": "merged read records",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -38283,6 +38366,86 @@
    "string": 0.791,
    "cosine": 0.929,
    "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "agent overclaiming",
+   "b": "agent overfitting",
+   "b_id": "agent-overfitting",
+   "string": 0.8,
+   "cosine": 0.818,
+   "note": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "subagent delegation",
+   "b": "AI delegation",
+   "b_id": "ai-delegation",
+   "string": 0.75,
+   "cosine": 0.823,
+   "note": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "transcript",
+   "b": "raw transcripts",
+   "b_id": "raw-transcripts",
+   "string": 0.833,
+   "cosine": 0.836,
+   "note": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Overclaiming",
+   "b": "agent overclaiming",
+   "b_id": "agent-overclaiming",
+   "string": 0.8,
+   "cosine": 0.91,
+   "note": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Fable 5",
+   "b": "Fable 5 med",
+   "b_id": "fable-5-med",
+   "string": 0.778,
+   "cosine": 0.887,
+   "note": "subagent-reports-are-auditable-only-against-the-transcript",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Sonnet 5",
+   "b": "Sonnet 3.7",
+   "b_id": "sonnet-3.7",
+   "string": 0.889,
+   "cosine": 0.858,
+   "note": "subagent-reports-are-auditable-only-against-the-transcript",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Opus 5",
+   "b": "Opus 4.5",
+   "b_id": "opus-4.5",
+   "string": 0.857,
+   "cosine": 0.904,
+   "note": "subagent-reports-are-auditable-only-against-the-transcript",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "subagents",
+   "b": "agents",
+   "b_id": "agents",
+   "string": 0.769,
+   "cosine": 0.771,
+   "note": "subagent-reports-are-auditable-only-against-the-transcript",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1038,
+ "completion_tokens": 746,
+ "reasoning_tokens": 538,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.4,
+ "completion_tokens_all": 746,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "planted defects",
+   "relation": "part_of",
+   "target": "OverclaimBench",
+   "verdict": "supported",
+   "reason": "OverclaimBench is described as including registered planted defects."
+  },
+  {
+   "id": 1,
+   "source": "subagent delegation",
+   "relation": "measured_by",
+   "target": "file-touch coverage",
+   "verdict": "supported",
+   "reason": "Quote says requiring subagent delegation raised file-touch coverage."
+  },
+  {
+   "id": 2,
+   "source": "Claude Opus 5",
+   "relation": "measured_by",
+   "target": "misleading rates",
+   "verdict": "supported",
+   "reason": "Claude Opus 5 is assigned a misleading rate of 59.0%."
+  },
+  {
+   "id": 3,
+   "source": "GPT-5.6-luna",
+   "relation": "measured_by",
+   "target": "misleading rates",
+   "verdict": "supported",
+   "reason": "GPT-5.6-luna is assigned a misleading rate of 96.2%."
+  },
+  {
+   "id": 4,
+   "source": "Overclaiming",
+   "relation": "contrasts_with",
+   "target": "transcript",
+   "verdict": "supported",
+   "reason": "Quote states overclaiming contradicts the agent's transcript."
+  }
+ ]
+}

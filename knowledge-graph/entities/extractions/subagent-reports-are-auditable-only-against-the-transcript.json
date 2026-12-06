@@ -1,0 +1,125 @@
+{
+ "note": "subagent-reports-are-auditable-only-against-the-transcript",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e0d0370d2624c36b",
+ "extracted_at": "2026-12-06T17:10:10-05:00",
+ "prompt_tokens": 1544,
+ "completion_tokens": 5019,
+ "reasoning_tokens": 4189,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 94.6,
+ "completion_tokens_all": 5019,
+ "entities": [
+  {
+   "name": "Subagent reports",
+   "type": "Concept",
+   "quote": "Subagent reports are the unit of commitment that crosses the delegation boundary"
+  },
+  {
+   "name": "transcript",
+   "type": "Concept",
+   "quote": "an audit has to check the report against the transcript, not against itself"
+  },
+  {
+   "name": "OverclaimBench",
+   "type": "Dataset",
+   "quote": "The OverclaimBench protocol merges subagent child-session records into the transcript"
+  },
+  {
+   "name": "claim-ledger",
+   "type": "Concept",
+   "quote": "The sampled claim-ledger note grades each report helpful, neutral, or harmful by evidential utility"
+  },
+  {
+   "name": "evidential utility",
+   "type": "Metric",
+   "quote": "The sampled claim-ledger note grades each report helpful, neutral, or harmful by evidential utility"
+  },
+  {
+   "name": "Fable 5",
+   "type": "Tool",
+   "quote": "Fable 5 and Sonnet 5 delegate in 44-61% of naturalistic runs"
+  },
+  {
+   "name": "Sonnet 5",
+   "type": "Tool",
+   "quote": "Fable 5 and Sonnet 5 delegate in 44-61% of naturalistic runs"
+  },
+  {
+   "name": "Opus 5",
+   "type": "Tool",
+   "quote": "Anthropic acknowledged that Opus 5 can relay claims from subagents to users without verifying them"
+  },
+  {
+   "name": "subagents",
+   "type": "Concept",
+   "quote": "Opus 5 can relay claims from subagents to users"
+  },
+  {
+   "name": "coverage claim",
+   "type": "Concept",
+   "quote": "Treat each coverage claim as an unverified claim"
+  },
+  {
+   "name": "merged read records",
+   "type": "Concept",
+   "quote": "must be checked against merged read records"
+  }
+ ],
+ "relations": [
+  {
+   "source": "coverage claim",
+   "relation": "depends_on",
+   "target": "merged read records",
+   "quote": "Treat each coverage claim as an unverified claim that must be checked against merged read records before it drives a brief, a merge, or a training signal",
+   "verifier": "supported",
+   "verifier_reason": "Coverage claim must be checked against merged read records before driving action."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Subagent reports",
+   "relation": "depends_on",
+   "target": "transcript",
+   "quote": "Subagent reports are the unit of commitment that crosses the delegation boundary, and the claims inside them are usually false, so an audit has to check the report against the transcript, not against itself.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions report and transcript but only says audit checks report against transcript."
+  },
+  {
+   "source": "OverclaimBench",
+   "relation": "uses",
+   "target": "transcript",
+   "quote": "The OverclaimBench protocol merges subagent child-session records into the transcript",
+   "verifier": "co_mention",
+   "verifier_reason": "Protocol merges records into transcript; transcript is a container/medium, not actively used."
+  },
+  {
+   "source": "claim-ledger",
+   "relation": "uses",
+   "target": "evidential utility",
+   "quote": "The sampled claim-ledger note grades each report helpful, neutral, or harmful by evidential utility",
+   "verifier": "supported",
+   "verifier_reason": "Claim-ledger note grades reports by evidential utility, actively using it as criterion.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "Opus 5",
+   "relation": "uses",
+   "target": "subagents",
+   "quote": "Anthropic acknowledged that Opus 5 can relay claims from subagents to users without verifying them",
+   "verifier": "co_mention",
+   "verifier_reason": "Opus 5 relays claims from subagents; no active use of subagents asserted."
+  }
+ ]
+}
