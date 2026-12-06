@@ -1154,6 +1154,13 @@
   "publication": "Sinc-Llm",
   "date": "2026-07-10"
  },
+ "llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh": {
+  "title": "LLM Eval Judge Model Drift Detection: Build a Control System You Can Trust | QASkills.sh",
+  "url": "https://qaskills.sh/blog/llm-eval-judge-model-drift-detection",
+  "authors": "Pramod Dutta, The Testing Academy",
+  "publication": "The Testing Academy",
+  "date": "2026-08-07"
+ },
  "llm-judge-bias-and-reliability-learnixo": {
   "title": "LLM Judge Bias and Reliability | Learnixo",
   "url": "https://learnixo.io/blog/eval-judge-bias",
