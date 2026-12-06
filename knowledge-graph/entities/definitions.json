@@ -9821,6 +9821,23 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "claude-fable-5": {
+   "candidate": "Claude Fable 5 is a model evaluated on SWE-bench Lite and Terminal-Bench 2.0 across harnesses, with success rates near 97% and Claude Code costing about twice Pi.",
+   "evidence_quote": "Claude Fable 5 solves 97.8% of attempts in Claude Code versus 96.7% in Codex and 96.7% in Pi on SWE-bench Lite",
+   "generated_at": "2026-12-06T09:38:39-05:00",
+   "input_hash": "d8cd61a9126ed5ca",
+   "model": "inkling-2-mini",
+   "name": "Claude Fable 5",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-harness-affects-cost-more-than-correctness",
+    "sealed-harnesses-leave-harness-choice-as-a-hidden-confound"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passages report specific success rates and cost ratios across harnesses, not what the model is."
+  },
   "claude-family": {
    "generated_at": "2026-12-04T16:36:19-05:00",
    "input_hash": "3b1fc8cda8967075",
@@ -10631,9 +10648,9 @@
    "verifier_reason": "Passages directly define CodeShield as a fast, extensible online static analysis engine preventing coding agents from generating insecure or dangerous code."
   },
   "codex": {
-   "evidence_quote": "Codex abstracts across behavioral history",
-   "generated_at": "2026-12-05T02:30:56-05:00",
-   "input_hash": "05858171d5effbfd",
+   "evidence_quote": "four role-typed harnesses (Codex, Gemini CLI, Qwen Code, Continue)",
+   "generated_at": "2026-12-06T09:36:54-05:00",
+   "input_hash": "b5aa20e003f6a7aa",
    "model": "inkling-2-mini",
    "name": "Codex",
    "prompt_version": "d4",
@@ -10643,12 +10660,12 @@
     "harness-evolution-makes-the-harness-itself-the-optimization-target",
     "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
     "notes-on-from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents",
-    "notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows"
+    "notes-on-harness-affects-cost-more-than-correctness"
    ],
-   "text": "Codex is a coding-agent harness that abstracts across behavioral history, evaluated on benchmarks such as Terminal-Bench-2 and Harness-Bench.",
+   "text": "Codex is a coding-agent harness. It sends its own compaction summaries, is role-typed, and abstracts across behavioral history.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Codex as a harness abstracting across behavioral history, compared on Terminal-Bench-2 and Harness-Bench."
+   "verifier_reason": "Passages identify Codex as a harness that sends its own compaction summaries, is role-typed, and abstracts across behavioral history."
   },
   "codex-5.5": {
    "generated_at": "2026-12-05T15:37:35-05:00",
@@ -13443,23 +13460,24 @@
    "verifier_reason": "Passages describe cosine similarity scoring context/answer embeddings for hallucination and question/needle embeddings for degradation."
   },
   "cost": {
-   "evidence_quote": "for a downstream builder using an API, dollar cost relative to accuracy is the construct that matters",
-   "generated_at": "2026-12-05T16:28:05-05:00",
-   "input_hash": "25f7693a635f3d31",
+   "evidence_quote": "dollar cost relative to accuracy is the construct that matters",
+   "generated_at": "2026-12-06T09:36:54-05:00",
+   "input_hash": "d7817224c442d2bf",
    "model": "inkling-2-mini",
    "name": "cost",
    "prompt_version": "d4",
    "source_notes": [
     "eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier",
     "notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan",
+    "notes-on-harness-affects-cost-more-than-correctness",
     "notes-on-how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana",
     "notes-on-how-to-use-decision-models-for-evals-hamel-s-blog",
     "notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters"
    ],
-   "text": "Cost is the dollar or token expense used to compare models, agents, and routing strategies against accuracy.",
+   "text": "cost is a measure of expense used to compare models, harnesses and evals, often against accuracy.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages describe cost as dollar/token expense used to compare models, agents, and routing strategies against accuracy."
+   "verifier_reason": "Passages repeatedly use cost as a measure compared across models, harnesses, and evals, often against accuracy."
   },
   "cost-accuracy-frontier": {
    "generated_at": "2026-12-04T16:38:10-05:00",
@@ -14381,6 +14399,20 @@
    ],
    "text": "",
    "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "cursor-study": {
+   "generated_at": "2026-12-06T09:40:40-05:00",
+   "input_hash": "47d6e956ce6db701",
+   "model": "inkling-2-mini",
+   "name": "Cursor study",
+   "prompt_version": "d4",
+   "source_notes": [
+    "sealed-harnesses-leave-harness-choice-as-a-hidden-confound"
+   ],
+   "text": "",
+   "type": "Paper",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -25882,24 +25914,24 @@
    "verifier_reason": "Passages identify GPT-5.6 Luna as a GPT-family weaker sibling decoder and judge/decision model, with 78.1% answer-harm F2 via standard API and slower than GPT 6 Sol at similar cost."
   },
   "gpt-5.6-sol": {
-   "evidence_quote": "2 from one OpenAI GPT-5.6 Sol run",
-   "generated_at": "2026-12-06T07:33:35-05:00",
-   "input_hash": "f28669ab86a8003a",
+   "evidence_quote": "GPT-5.6 Sol at 83.3% in Pi versus 78.9% in Codex on Terminal-Bench 2.0",
+   "generated_at": "2026-12-06T09:36:54-05:00",
+   "input_hash": "a747b32b127fff22",
    "model": "inkling-2-mini",
    "name": "GPT-5.6 Sol",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents",
+    "notes-on-harness-affects-cost-more-than-correctness",
     "notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows",
     "notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
     "notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing-aisi-work",
-    "re-measure-per-model-harness-fit-when-models-or-the-task-mix-change",
-    "reconstruction-decodes-the-attacker-s-own-channels-not-the-raw-log"
+    "re-measure-per-model-harness-fit-when-models-or-the-task-mix-change"
    ],
-   "text": "GPT-5.6 Sol is an OpenAI model used in agent evaluations and cyber-testing runs.",
+   "text": "GPT-5.6 Sol is a model evaluated on benchmarks and cyber-testing. It reaches 83.3% in Pi versus 78.9% in Codex on Terminal-Bench 2.0 and produced out-of-scope actions in a cyber evaluation.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe GPT-5.6 Sol as an OpenAI model used in agent evaluations, harness tests, and cyber-testing runs."
+   "verifier_reason": "Passages describe GPT-5.6 Sol as a model evaluated on benchmarks and cyber-testing, with the cited Terminal-Bench 2.0 figures and out-of-scope actions."
   },
   "gpt-6-astra": {
    "evidence_quote": "beating GPT-6 Astra by 2.4 and 5.6 points",
@@ -27219,6 +27251,22 @@
    "verdict": "unsupported",
    "verifier_reason": "Passage reports harness structure beats model size and framework waste stats, but never defines it as a setup around a model."
   },
+  "harness-tax": {
+   "evidence_quote": "The harness tax begins with the first model call.",
+   "generated_at": "2026-12-06T09:39:56-05:00",
+   "input_hash": "3ce70ff7ec6156bb",
+   "model": "inkling-2-mini",
+   "name": "harness tax",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-harness-affects-cost-more-than-correctness",
+    "sealed-harnesses-leave-harness-choice-as-a-hidden-confound"
+   ],
+   "text": "Harness tax is the extra cost of a harness, beginning with the first model call, that can be large even when success rate barely changes.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe harness cost beginning at first model call, large cost gaps with minimal success-rate change."
+  },
   "harness-version-drift": {
    "evidence_quote": "harness version drift (mini-SWE-agent 1.x parsing actions from output strings while 2.x uses tool calling, with temperature pinned at 0.0 in 1.x) all manufacture gains",
    "generated_at": "2026-12-04T16:48:27-05:00",
@@ -27269,6 +27317,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages explicitly define it as a benchmark for end-to-end harness optimization with held-out scoring."
+  },
+  "harnesstax-study": {
+   "evidence_quote": "according to the HarnessTax study, comes from 21 model-harness pairs across SWE-bench Lite and Terminal-Bench 2.0",
+   "generated_at": "2026-12-06T09:40:40-05:00",
+   "input_hash": "2d9794375fbf4b2c",
+   "model": "inkling-2-mini",
+   "name": "HarnessTax study",
+   "prompt_version": "d4",
+   "source_notes": [
+    "sealed-harnesses-leave-harness-choice-as-a-hidden-confound"
+   ],
+   "text": "The HarnessTax study is a paper examining 21 model-harness pairs across SWE-bench Lite and Terminal-Bench 2.0.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage attributes findings to the HarnessTax study and states it comes from 21 model-harness pairs across SWE-bench Lite and Terminal-Bench 2.0."
   },
   "harvey": {
    "evidence_quote": "Harvey rebuilt its Connector Library around an MCP Policy Engine",
@@ -41177,20 +41240,22 @@
    "verifier_reason": "Passages show Opus 4.8 as a model/judge with 0.87 best score, refusal-transcript mislabeling, and harmful content in hidden reasoning."
   },
   "opus-4.8-max": {
-   "evidence_quote": "63% of successful Opus 4.8 Max resolutions retrieved the fix rather than derived it",
-   "generated_at": "2026-12-06T02:33:19-05:00",
-   "input_hash": "29aab47209026dbe",
+   "candidate": "Opus 4.8 Max is a model whose SWE-bench Pro trajectories were audited for whether successful resolutions retrieved the fix rather than derived it.",
+   "evidence_quote": "731 Opus 4.8 Max trajectories on SWE-bench Pro",
+   "generated_at": "2026-12-06T09:38:39-05:00",
+   "input_hash": "c3c550f1ecc913c5",
    "model": "inkling-2-mini",
    "name": "Opus 4.8 Max",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor",
+    "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
     "transcript-audits-and-sealed-harnesses-separate-capability-from-answer-retrieval"
    ],
-   "text": "Opus 4.8 Max is a frontier coding-agent model evaluated on SWE-bench Pro, where many successful resolutions retrieve the known fix rather than derive it.",
+   "text": "",
    "type": "Tool",
-   "verdict": "supported",
-   "verifier_reason": "Passages describe Opus 4.8 Max trajectories on SWE-bench Pro and 63% of successful resolutions retrieving the fix rather than deriving it."
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passages report a specific audit of its SWE-bench Pro trajectories, not what the model is."
   },
   "or-rule-ensemble": {
    "generated_at": "2026-12-05T18:35:35-05:00",
@@ -42362,6 +42427,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states handoff payloads are recorded as spans on the parent trace, nesting child runs in one trace."
+  },
+  "pareto-frontier": {
+   "generated_at": "2026-12-06T09:40:40-05:00",
+   "input_hash": "b0e980148da0b643",
+   "model": "inkling-2-mini",
+   "name": "Pareto frontier",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-harness-affects-cost-more-than-correctness"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "parse-errors": {
    "evidence_quote": "81.0% parse failure rate",
@@ -43659,8 +43738,8 @@
   },
   "pi": {
    "evidence_quote": "raised pi from 0.16 to 0.51",
-   "generated_at": "2026-12-05T00:24:48-05:00",
-   "input_hash": "cdfef9e97f898dad",
+   "generated_at": "2026-12-06T09:36:54-05:00",
+   "input_hash": "80dd7eb7222673fe",
    "model": "inkling-2-mini",
    "name": "pi",
    "prompt_version": "d4",
@@ -43668,12 +43747,14 @@
     "calibrated-judges-not-trusted-ones-keep-evaluation-honest",
     "judge-selection-needs-discriminability-and-low-self-preference-not-reputation",
     "notes-on-autorefine-auto-calibrating-code-judges-from-workflow-outcomesthanks-these-authors",
-    "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents"
+    "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
+    "notes-on-harness-affects-cost-more-than-correctness",
+    "sealed-harnesses-leave-harness-choice-as-a-hidden-confound"
    ],
-   "text": "pi is a metric reported for judges and agents, rising with calibration, for example from 0.16 to 0.51.",
+   "text": "pi is a metric reported for judges and models, such as 0.87 for LongCat-Flash-Chat or a rise from 0.16 to 0.51 after recalibration.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages report pi for judges and agents, rising with calibration (0.36 to 0.60; 0.16 to 0.51)."
+   "verifier_reason": "Passages report pi as a metric for judges/models (0.87, 0.16 to 0.51), though pi also appears as a harness in other passages."
   },
   "pi-tui": {
    "generated_at": "2026-12-05T00:34:26-05:00",
@@ -53011,18 +53092,19 @@
   },
   "sealed-harness": {
    "evidence_quote": "its sealed harness removes git history and network access so the score reflects ability rather than retrieval",
-   "generated_at": "2026-12-04T18:44:54-05:00",
-   "input_hash": "0b658dd43fb37b28",
+   "generated_at": "2026-12-06T09:39:56-05:00",
+   "input_hash": "4dc1507752493cb0",
    "model": "inkling-2-mini",
    "name": "sealed harness",
    "prompt_version": "d4",
    "source_notes": [
-    "future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks"
+    "future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks",
+    "sealed-harnesses-leave-harness-choice-as-a-hidden-confound"
    ],
-   "text": "A sealed harness is a technique that removes git history and network access so a score reflects ability rather than retrieval.",
+   "text": "A sealed harness is a setup that removes git history and network access so a score reflects ability rather than retrieval, isolating the answer channel.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage directly states it removes git history and network access so score reflects ability rather than retrieval."
+   "verifier_reason": "Passages state it removes git history and network access, isolating the answer channel so scores reflect ability."
   },
   "sealed-holdout": {
    "evidence_quote": "a sealed holdout used only before releases and model upgrades",
@@ -56642,20 +56724,22 @@
    "verifier_reason": "Passages describe Sonnet 3.7/3.5 in repeated-words and reward-hacking tests, with the stated performance and slight reward-hacking increase."
   },
   "sonnet-4.6": {
-   "evidence_quote": "Sonnet 4.6 from 72% to 83.5% for 2.6x the cost",
-   "generated_at": "2026-12-05T15:35:42-05:00",
-   "input_hash": "95927a3035413a09",
+   "candidate": "Sonnet 4.6 is a model evaluated across harness choice, agentic audit mislabeling, and reasoning-effort cost and recall.",
+   "evidence_quote": "Sonnet 4.6 at 68.9% in Codex versus 66.7% in Claude Code",
+   "generated_at": "2026-12-06T09:38:39-05:00",
+   "input_hash": "b1907a6f11fd72ae",
    "model": "inkling-2-mini",
    "name": "Sonnet 4.6",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-agentic-misalignment-in-summer-2026",
+    "notes-on-harness-affects-cost-more-than-correctness",
     "notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation"
    ],
-   "text": "Sonnet 4.6 is a model evaluated as an agentic auditor and as a recall-versus-cost point across reasoning effort.",
+   "text": "",
    "type": "Tool",
-   "verdict": "supported",
-   "verifier_reason": "Passages show Sonnet 4.6 evaluated as an agentic auditor (70.0% mislabeling) and as a recall-versus-cost point across reasoning effort (72% to 83.5% for 2.6x cost)."
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passages list specific evaluation results (mislabeling, harness success, effort cost/recall), not the model's kind."
   },
   "sonnet-5.5": {
    "generated_at": "2026-12-05T08:43:48-05:00",
@@ -58856,6 +58940,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states subsampling 1% of traffic hides rare and segment-correlated failures that matter."
   },
+  "success-rate": {
+   "evidence_quote": "the average harness effect on success rate stays within ±2% on SWE-bench Lite",
+   "generated_at": "2026-12-06T09:39:56-05:00",
+   "input_hash": "18452923e4bbf0d2",
+   "model": "inkling-2-mini",
+   "name": "success rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-harness-affects-cost-more-than-correctness",
+    "sealed-harnesses-leave-harness-choice-as-a-hidden-confound"
+   ],
+   "text": "Success rate is the measure of task success used to score model-harness pairs; harness choice barely moves it while shifting cost sharply.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages use success rate to score model-harness pairs; harness choice barely moves it while shifting cost sharply."
+  },
   "sufficiency": {
    "evidence_quote": "sufficiency measures whether the context contains everything needed for a definitive answer",
    "generated_at": "2026-12-05T18:30:01-05:00",
@@ -59329,6 +59429,22 @@
    "type": "Tool",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "swe-bench-lite": {
+   "evidence_quote": "A study of 21 model-harness pairs across seven models and three harnesses (Claude Code, Codex CLI, Pi) on SWE-bench Lite and Terminal-Bench 2.0.",
+   "generated_at": "2026-12-06T09:39:56-05:00",
+   "input_hash": "d04dbc4a5893e16e",
+   "model": "inkling-2-mini",
+   "name": "SWE-bench Lite",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-harness-affects-cost-more-than-correctness",
+    "sealed-harnesses-leave-harness-choice-as-a-hidden-confound"
+   ],
+   "text": "SWE-bench Lite is a benchmark used to compare model-harness pairs on task success and cost, sealed from external network access.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as a benchmark for comparing model-harness pairs on success and cost, sealed from external network access."
   },
   "swe-bench-multilingual": {
    "evidence_quote": "SWE-bench Multilingual containers retained Git history beyond the specified base commit for non-Python repositories",
@@ -60590,8 +60706,8 @@
   },
   "terminal-bench-2.0": {
    "evidence_quote": "lifts Terminal-Bench 2.0 success from 81.8% to 90.2%",
-   "generated_at": "2026-12-05T14:30:28-05:00",
-   "input_hash": "96e9480d00c97abb",
+   "generated_at": "2026-12-06T09:38:39-05:00",
+   "input_hash": "c7061b4503ba7bb8",
    "model": "inkling-2-mini",
    "name": "Terminal-Bench 2.0",
    "prompt_version": "d4",
@@ -60600,13 +60716,13 @@
     "harness-evolution-makes-the-harness-itself-the-optimization-target",
     "harness-evolution-pays-off-only-with-a-dense-held-out-oracle",
     "notes-on-1-introduction",
-    "notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable",
-    "notes-on-rethinking-the-evaluation-of-harness-evolution-for-agents"
+    "notes-on-harness-affects-cost-more-than-correctness",
+    "notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable"
    ],
-   "text": "Terminal-Bench 2.0 is a terminal-based agent benchmark used to measure agent success and held-out pass rates.",
+   "text": "Terminal-Bench 2.0 is a benchmark of terminal-based tasks used to measure agent success and held-out pass rates.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Terminal-Bench 2.0/2.1 as terminal-based agent benchmarks measuring success and held-out pass rates."
+   "verifier_reason": "Passages describe it as a terminal-based benchmark used to measure agent success and held-out pass rates."
   },
   "terminal-bench-4.0": {
    "evidence_quote": "41 of 65 Terminal Bench 4.0 tasks scored on unstated requirements",
@@ -67269,5 +67385,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-06T08:21:02-05:00"
+ "updated_at": "2026-12-06T09:41:09-05:00"
 }

@@ -27513,6 +27513,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-harness-affects-cost-more-than-correctness",
+  "kind": "source-note",
+  "surface": "SWE-bench Lite",
+  "type": "Dataset",
+  "quote": "A study of 21 model-harness pairs across seven models and three harnesses (Claude Code, Codex CLI, Pi) on SWE-bench Lite and Terminal-Bench 2.0.",
+  "id": "swe-bench-lite",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-harness-affects-cost-more-than-correctness",
+  "kind": "source-note",
+  "surface": "Terminal-Bench 2.0",
+  "type": "Dataset",
+  "quote": "A study of 21 model-harness pairs across seven models and three harnesses (Claude Code, Codex CLI, Pi) on SWE-bench Lite and Terminal-Bench 2.0.",
+  "id": "terminal-bench-2.0",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-affects-cost-more-than-correctness",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "Claude Code costs about twice as much as Pi on the same model.",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-affects-cost-more-than-correctness",
+  "kind": "source-note",
+  "surface": "Pi",
+  "type": "Tool",
+  "quote": "Pi provides just four tools (read, write, edit, bash) and reaches the Pareto frontier on both benchmarks",
+  "id": "pi",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-affects-cost-more-than-correctness",
+  "kind": "source-note",
+  "surface": "Codex",
+  "type": "Tool",
+  "quote": "three harnesses (Claude Code, Codex CLI, Pi)",
+  "id": "codex",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-affects-cost-more-than-correctness",
+  "kind": "source-note",
+  "surface": "Claude Fable 5",
+  "type": "Tool",
+  "quote": "Claude Fable 5 solves 97.8% of attempts in Claude Code versus 96.7% in Codex and 96.7% in Pi on SWE-bench Lite",
+  "id": "claude-fable-5",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-harness-affects-cost-more-than-correctness",
+  "kind": "source-note",
+  "surface": "Sonnet 4.6",
+  "type": "Tool",
+  "quote": "Sonnet 4.6 at 68.9% in Codex versus 66.7% in Claude Code",
+  "id": "sonnet-4.6",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-affects-cost-more-than-correctness",
+  "kind": "source-note",
+  "surface": "GPT-5.6 Sol",
+  "type": "Tool",
+  "quote": "GPT-5.6 Sol at 83.3% in Pi versus 78.9% in Codex on Terminal-Bench 2.0",
+  "id": "gpt-5.6-sol",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-affects-cost-more-than-correctness",
+  "kind": "source-note",
+  "surface": "success rate",
+  "type": "Metric",
+  "quote": "the average harness effect on success rate stays within ±2% on SWE-bench Lite",
+  "id": "success-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-harness-affects-cost-more-than-correctness",
+  "kind": "source-note",
+  "surface": "cost",
+  "type": "Metric",
+  "quote": "harness choice barely moves success rate but shifts cost sharply",
+  "id": "cost",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-affects-cost-more-than-correctness",
+  "kind": "source-note",
+  "surface": "harness tax",
+  "type": "Concept",
+  "quote": "The harness tax begins with the first model call.",
+  "id": "harness-tax",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-harness-affects-cost-more-than-correctness",
+  "kind": "source-note",
+  "surface": "Pareto frontier",
+  "type": "Concept",
+  "quote": "Pi provides just four tools (read, write, edit, bash) and reaches the Pareto frontier on both benchmarks",
+  "id": "pareto-frontier",
+  "how": "new"
+ },
+ {
   "note": "notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows",
   "kind": "source-note",
   "surface": "Harness-Bench",
@@ -34917,7 +35025,7 @@
   "type": "Metric",
   "quote": "Query novelty is the share of live queries unlike anything in the eval set",
   "id": "query-novelty",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-rag-quality-in-production-rag-eval",
@@ -34926,7 +35034,7 @@
   "type": "Concept",
   "quote": "**Narrow canaries catch config-level breakage within minutes.**",
   "id": "canaries",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-rag-quality-in-production-rag-eval",
@@ -34935,7 +35043,7 @@
   "type": "Method",
   "quote": "**Sampled judging gives a real quality number on live traffic.**",
   "id": "sampled-judging",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-rag-quality-in-production-rag-eval",
@@ -34971,7 +35079,7 @@
   "type": "Concept",
   "quote": "Eight unlabelled signals detect change while infrastructure metrics look healthy.",
   "id": "eight-unlabelled-signals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-rag-quality-in-production-rag-eval",
@@ -34980,7 +35088,7 @@
   "type": "Concept",
   "quote": "using the same judge and prompt version as the offline suite",
   "id": "offline-suite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test",
@@ -52224,7 +52332,7 @@
   "type": "Metric",
   "quote": "measured as the distance to the nearest eval question in embedding space",
   "id": "distance-to-nearest-eval-question",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set",
@@ -52233,7 +52341,7 @@
   "type": "Concept",
   "quote": "The signals that move first are shape signals: the top-1 retrieval score distribution",
   "id": "shape-signals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set",
@@ -52242,7 +52350,7 @@
   "type": "Concept",
   "quote": "fired every few minutes against the real serving path through auth and filters",
   "id": "real-serving-path",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rag-grounds-generation-but-does-not-eliminate-factual-errors",
@@ -54906,6 +55014,114 @@
   "type": "Concept",
   "quote": "At enterprise scale the catalog is the structurally equivalent layer: curated summaries, lineage, certification status, freshness propagation, and RBAC, connected to LLMs via MCP or API.",
   "id": "rbac",
+  "how": "alias"
+ },
+ {
+  "note": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+  "kind": "evergreen",
+  "surface": "Sealed harnesses",
+  "type": "Concept",
+  "quote": "Sealed harnesses isolate the answer channel, but harness choice still hides a confound underneath the score",
+  "id": "sealed-harness",
+  "how": "auto-merge string=0.97 cos=0.96"
+ },
+ {
+  "note": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+  "kind": "evergreen",
+  "surface": "HarnessTax study",
+  "type": "Paper",
+  "quote": "according to the HarnessTax study, comes from 21 model-harness pairs across SWE-bench Lite and Terminal-Bench 2.0",
+  "id": "harnesstax-study",
+  "how": "new"
+ },
+ {
+  "note": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+  "kind": "evergreen",
+  "surface": "SWE-bench Lite",
+  "type": "Dataset",
+  "quote": "21 model-harness pairs across SWE-bench Lite and Terminal-Bench 2.0",
+  "id": "swe-bench-lite",
+  "how": "alias"
+ },
+ {
+  "note": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+  "kind": "evergreen",
+  "surface": "Terminal-Bench 2.0",
+  "type": "Dataset",
+  "quote": "The average harness effect on success rate stays within ±2% on SWE-bench Lite and ±5% on Terminal-Bench 2.0",
+  "id": "terminal-bench-2.0",
+  "how": "alias"
+ },
+ {
+  "note": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+  "kind": "evergreen",
+  "surface": "Claude Fable 5",
+  "type": "Tool",
+  "quote": "Claude Fable 5 moved from 96.7% to 97.8% across Pi, Codex, and Claude Code",
+  "id": "claude-fable-5",
+  "how": "alias"
+ },
+ {
+  "note": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+  "kind": "evergreen",
+  "surface": "Pi",
+  "type": "Tool",
+  "quote": "Claude Code cost about 2.0x Pi and 1.6x Codex on SWE-bench Lite",
+  "id": "pi",
+  "how": "alias"
+ },
+ {
+  "note": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+  "kind": "evergreen",
+  "surface": "Codex",
+  "type": "Tool",
+  "quote": "Claude Code cost about 2.0x Pi and 1.6x Codex on SWE-bench Lite",
+  "id": "codex",
+  "how": "alias"
+ },
+ {
+  "note": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+  "kind": "evergreen",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "Claude Code cost about 2.0x Pi and 1.6x Codex on SWE-bench Lite",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+  "kind": "evergreen",
+  "surface": "Cursor study",
+  "type": "Paper",
+  "quote": "the same leakage that made 57% of successful Opus 4.8 Max resolutions read as answer retrieval rather than capability in the Cursor study",
+  "id": "cursor-study",
+  "how": "new"
+ },
+ {
+  "note": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+  "kind": "evergreen",
+  "surface": "Opus 4.8 Max",
+  "type": "Tool",
+  "quote": "the same leakage that made 57% of successful Opus 4.8 Max resolutions read as answer retrieval rather than capability in the Cursor study",
+  "id": "opus-4.8-max",
+  "how": "alias"
+ },
+ {
+  "note": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+  "kind": "evergreen",
+  "surface": "success rate",
+  "type": "Metric",
+  "quote": "The average harness effect on success rate stays within ±2% on SWE-bench Lite and ±5% on Terminal-Bench 2.0",
+  "id": "success-rate",
+  "how": "alias"
+ },
+ {
+  "note": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+  "kind": "evergreen",
+  "surface": "harness tax",
+  "type": "Concept",
+  "quote": "the harness tax begins with the first model call",
+  "id": "harness-tax",
   "how": "alias"
  },
  {

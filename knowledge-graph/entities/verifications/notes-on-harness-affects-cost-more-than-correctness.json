@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-harness-affects-cost-more-than-correctness",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1525,
+ "completion_tokens": 2317,
+ "reasoning_tokens": 1820,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 49.2,
+ "completion_tokens_all": 2317,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Claude Code",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Lite",
+   "verdict": "supported",
+   "reason": "Claude Code is listed among harnesses studied on SWE-bench Lite."
+  },
+  {
+   "id": 1,
+   "source": "Pi",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.0",
+   "verdict": "supported",
+   "reason": "Pi is listed among harnesses studied on Terminal-Bench 2.0."
+  },
+  {
+   "id": 2,
+   "source": "Claude Code",
+   "relation": "contrasts_with",
+   "target": "Pi",
+   "verdict": "supported",
+   "reason": "Quote directly compares Claude Code and Pi cost."
+  },
+  {
+   "id": 3,
+   "source": "Claude Fable 5",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Lite",
+   "verdict": "supported",
+   "reason": "Quote gives Claude Fable 5 solve rate on SWE-bench Lite."
+  },
+  {
+   "id": 4,
+   "source": "Sonnet 4.6",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.0",
+   "verdict": "supported",
+   "reason": "Quote gives Sonnet 4.6 scores on Terminal-Bench 2.0."
+  },
+  {
+   "id": 5,
+   "source": "GPT-5.6 Sol",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.0",
+   "verdict": "supported",
+   "reason": "Quote gives GPT-5.6 Sol scores on Terminal-Bench 2.0."
+  },
+  {
+   "id": 6,
+   "source": "SWE-bench Lite",
+   "relation": "measured_by",
+   "target": "success rate",
+   "verdict": "supported",
+   "reason": "Quote ties success rate to SWE-bench Lite results."
+  },
+  {
+   "id": 7,
+   "source": "Terminal-Bench 2.0",
+   "relation": "measured_by",
+   "target": "success rate",
+   "verdict": "supported",
+   "reason": "Quote ties success rate to Terminal-Bench 2.0 results."
+  },
+  {
+   "id": 8,
+   "source": "Pi",
+   "relation": "measured_by",
+   "target": "cost",
+   "verdict": "supported",
+   "reason": "Quote compares Pi cost against Claude Code."
+  },
+  {
+   "id": 9,
+   "source": "Sonnet 4.6",
+   "relation": "contrasts_with",
+   "target": "Claude Code",
+   "verdict": "co_mention",
+   "reason": "Quote compares Sonnet 4.6 across Codex and Claude Code, not model vs harness."
+  },
+  {
+   "id": 10,
+   "source": "GPT-5.6 Sol",
+   "relation": "contrasts_with",
+   "target": "Codex",
+   "verdict": "co_mention",
+   "reason": "Quote compares GPT-5.6 Sol across Pi and Codex, not model vs harness."
+  },
+  {
+   "id": 11,
+   "source": "Claude Fable 5",
+   "relation": "contrasts_with",
+   "target": "Pi",
+   "verdict": "co_mention",
+   "reason": "Quote compares Claude Fable 5 across harnesses, not model vs Pi."
+  }
+ ]
+}

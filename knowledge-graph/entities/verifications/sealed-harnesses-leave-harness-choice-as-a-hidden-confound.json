@@ -1,0 +1,54 @@
+{
+ "note": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1060,
+ "completion_tokens": 595,
+ "reasoning_tokens": 370,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.4,
+ "completion_tokens_all": 595,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "HarnessTax study",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Lite",
+   "verdict": "supported",
+   "reason": "Quote says HarnessTax study comes from pairs across SWE-bench Lite."
+  },
+  {
+   "id": 1,
+   "source": "HarnessTax study",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.0",
+   "verdict": "supported",
+   "reason": "Quote says HarnessTax study comes from pairs across Terminal-Bench 2.0."
+  },
+  {
+   "id": 2,
+   "source": "Claude Fable 5",
+   "relation": "uses",
+   "target": "Pi",
+   "verdict": "co_mention",
+   "reason": "Pi is mentioned as a setting, not as something Claude Fable 5 uses."
+  },
+  {
+   "id": 3,
+   "source": "Claude Fable 5",
+   "relation": "uses",
+   "target": "Codex",
+   "verdict": "co_mention",
+   "reason": "Codex is mentioned as a setting, not as something Claude Fable 5 uses."
+  },
+  {
+   "id": 4,
+   "source": "Claude Fable 5",
+   "relation": "uses",
+   "target": "Claude Code",
+   "verdict": "co_mention",
+   "reason": "Claude Code is mentioned as a setting, not as something Claude Fable 5 uses."
+  }
+ ]
+}

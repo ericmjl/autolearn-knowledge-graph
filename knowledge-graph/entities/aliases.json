@@ -6136,7 +6136,9 @@
   "sealed-harness": {
    "name": "sealed harness",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "Sealed harnesses"
+   ],
    "status": "auto"
   },
   "audit-style-probe": {
@@ -26681,6 +26683,48 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "swe-bench-lite": {
+   "name": "SWE-bench Lite",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "claude-fable-5": {
+   "name": "Claude Fable 5",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "success-rate": {
+   "name": "success rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-tax": {
+   "name": "harness tax",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pareto-frontier": {
+   "name": "Pareto frontier",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harnesstax-study": {
+   "name": "HarnessTax study",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cursor-study": {
+   "name": "Cursor study",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -37446,6 +37490,56 @@
    "string": 0.786,
    "cosine": 0.734,
    "note": "notes-on-monitoring-rag-quality-in-production-rag-eval",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "SWE-bench Lite",
+   "b": "SWE-bench Pro",
+   "b_id": "swe-bench-pro",
+   "string": 0.741,
+   "cosine": 0.871,
+   "note": "notes-on-harness-affects-cost-more-than-correctness",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Claude Fable 5",
+   "b": "Claude-3-5",
+   "b_id": "claude-3-5",
+   "string": 0.75,
+   "cosine": 0.793,
+   "note": "notes-on-harness-affects-cost-more-than-correctness",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "success rate",
+   "b": "attack success rate",
+   "b_id": "attack-success-rate",
+   "string": 0.774,
+   "cosine": 0.857,
+   "note": "notes-on-harness-affects-cost-more-than-correctness",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "harness tax",
+   "b": "harness state",
+   "b_id": "harness-state",
+   "string": 0.833,
+   "cosine": 0.791,
+   "note": "notes-on-harness-affects-cost-more-than-correctness",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Cursor study",
+   "b": "CHERRL study",
+   "b_id": "cherrl-study",
+   "string": 0.75,
+   "cosine": 0.776,
+   "note": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

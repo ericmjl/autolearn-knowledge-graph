@@ -1,0 +1,185 @@
+{
+ "note": "notes-on-harness-affects-cost-more-than-correctness",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1335794d5629baee",
+ "extracted_at": "2026-12-06T09:12:45-05:00",
+ "prompt_tokens": 1634,
+ "completion_tokens": 5903,
+ "reasoning_tokens": 4256,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 129.7,
+ "completion_tokens_all": 5903,
+ "entities": [
+  {
+   "name": "SWE-bench Lite",
+   "type": "Dataset",
+   "quote": "A study of 21 model-harness pairs across seven models and three harnesses (Claude Code, Codex CLI, Pi) on SWE-bench Lite and Terminal-Bench 2.0."
+  },
+  {
+   "name": "Terminal-Bench 2.0",
+   "type": "Dataset",
+   "quote": "A study of 21 model-harness pairs across seven models and three harnesses (Claude Code, Codex CLI, Pi) on SWE-bench Lite and Terminal-Bench 2.0."
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Claude Code costs about twice as much as Pi on the same model."
+  },
+  {
+   "name": "Pi",
+   "type": "Tool",
+   "quote": "Pi provides just four tools (read, write, edit, bash) and reaches the Pareto frontier on both benchmarks"
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "three harnesses (Claude Code, Codex CLI, Pi)"
+  },
+  {
+   "name": "Claude Fable 5",
+   "type": "Tool",
+   "quote": "Claude Fable 5 solves 97.8% of attempts in Claude Code versus 96.7% in Codex and 96.7% in Pi on SWE-bench Lite"
+  },
+  {
+   "name": "Sonnet 4.6",
+   "type": "Tool",
+   "quote": "Sonnet 4.6 at 68.9% in Codex versus 66.7% in Claude Code"
+  },
+  {
+   "name": "GPT-5.6 Sol",
+   "type": "Tool",
+   "quote": "GPT-5.6 Sol at 83.3% in Pi versus 78.9% in Codex on Terminal-Bench 2.0"
+  },
+  {
+   "name": "success rate",
+   "type": "Metric",
+   "quote": "the average harness effect on success rate stays within ±2% on SWE-bench Lite"
+  },
+  {
+   "name": "cost",
+   "type": "Metric",
+   "quote": "harness choice barely moves success rate but shifts cost sharply"
+  },
+  {
+   "name": "harness tax",
+   "type": "Concept",
+   "quote": "The harness tax begins with the first model call."
+  },
+  {
+   "name": "Pareto frontier",
+   "type": "Concept",
+   "quote": "Pi provides just four tools (read, write, edit, bash) and reaches the Pareto frontier on both benchmarks"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Claude Code",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Lite",
+   "quote": "A study of 21 model-harness pairs across seven models and three harnesses (Claude Code, Codex CLI, Pi) on SWE-bench Lite and Terminal-Bench 2.0.",
+   "verifier": "supported",
+   "verifier_reason": "Claude Code is listed among harnesses studied on SWE-bench Lite."
+  },
+  {
+   "source": "Pi",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.0",
+   "quote": "A study of 21 model-harness pairs across seven models and three harnesses (Claude Code, Codex CLI, Pi) on SWE-bench Lite and Terminal-Bench 2.0.",
+   "verifier": "supported",
+   "verifier_reason": "Pi is listed among harnesses studied on Terminal-Bench 2.0."
+  },
+  {
+   "source": "Claude Code",
+   "relation": "contrasts_with",
+   "target": "Pi",
+   "quote": "Claude Code costs about twice as much as Pi on the same model.",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly compares Claude Code and Pi cost."
+  },
+  {
+   "source": "Claude Fable 5",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Lite",
+   "quote": "Claude Fable 5 solves 97.8% of attempts in Claude Code versus 96.7% in Codex and 96.7% in Pi on SWE-bench Lite",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Claude Fable 5 solve rate on SWE-bench Lite."
+  },
+  {
+   "source": "Sonnet 4.6",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.0",
+   "quote": "Sonnet 4.6 at 68.9% in Codex versus 66.7% in Claude Code and GPT-5.6 Sol at 83.3% in Pi versus 78.9% in Codex on Terminal-Bench 2.0",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Sonnet 4.6 scores on Terminal-Bench 2.0."
+  },
+  {
+   "source": "GPT-5.6 Sol",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.0",
+   "quote": "Sonnet 4.6 at 68.9% in Codex versus 66.7% in Claude Code and GPT-5.6 Sol at 83.3% in Pi versus 78.9% in Codex on Terminal-Bench 2.0",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives GPT-5.6 Sol scores on Terminal-Bench 2.0."
+  },
+  {
+   "source": "SWE-bench Lite",
+   "relation": "measured_by",
+   "target": "success rate",
+   "quote": "the average harness effect on success rate stays within ±2% on SWE-bench Lite and within about ±5% on Terminal-Bench 2.0",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties success rate to SWE-bench Lite results."
+  },
+  {
+   "source": "Terminal-Bench 2.0",
+   "relation": "measured_by",
+   "target": "success rate",
+   "quote": "the average harness effect on success rate stays within ±2% on SWE-bench Lite and within about ±5% on Terminal-Bench 2.0",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties success rate to Terminal-Bench 2.0 results."
+  },
+  {
+   "source": "Pi",
+   "relation": "measured_by",
+   "target": "cost",
+   "quote": "Pi provides just four tools (read, write, edit, bash) and reaches the Pareto frontier on both benchmarks, with similar turn counts to Claude Code at substantially lower cost",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares Pi cost against Claude Code."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Sonnet 4.6",
+   "relation": "contrasts_with",
+   "target": "Claude Code",
+   "quote": "Sonnet 4.6 at 68.9% in Codex versus 66.7% in Claude Code",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote compares Sonnet 4.6 across Codex and Claude Code, not model vs harness."
+  },
+  {
+   "source": "GPT-5.6 Sol",
+   "relation": "contrasts_with",
+   "target": "Codex",
+   "quote": "GPT-5.6 Sol at 83.3% in Pi versus 78.9% in Codex on Terminal-Bench 2.0",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote compares GPT-5.6 Sol across Pi and Codex, not model vs harness."
+  },
+  {
+   "source": "Claude Fable 5",
+   "relation": "contrasts_with",
+   "target": "Pi",
+   "quote": "Claude Fable 5 solves 97.8% of attempts in Claude Code versus 96.7% in Codex and 96.7% in Pi on SWE-bench Lite",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote compares Claude Fable 5 across harnesses, not model vs Pi."
+  }
+ ]
+}
