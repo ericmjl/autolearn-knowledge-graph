@@ -3508,6 +3508,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states AlpacaEval 2.0 built a regression-based length-controlled win rate to counter the original bias toward more-token models."
   },
+  "alphago": {
+   "evidence_quote": "excelled at Go (AlphaGo)",
+   "generated_at": "2026-12-06T12:41:17-05:00",
+   "input_hash": "f2e97b96d675112e",
+   "model": "inkling-2-mini",
+   "name": "AlphaGo",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math"
+   ],
+   "text": "AlphaGo is an AI that excelled at Go.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states AlphaGo excelled at Go, identifying it as an AI."
+  },
   "altera": {
    "generated_at": "2026-12-05T07:39:38-05:00",
    "input_hash": "6d7b5a434796124b",
@@ -3779,6 +3794,22 @@
    "type": "Person",
    "verdict": "supported",
    "verifier_reason": "Passages identify Andrej Karpathy as the source of the LLM Wiki pattern, which defines lint as a workflow."
+  },
+  "andrew-ng": {
+   "candidate": "Andrew Ng is a person who argues that the gulf between LLM performance on verifiable tasks and unverifiable judgement tasks is larger than most people realize.",
+   "evidence_quote": "Andrew Ng argues that the gulf between LLM performance on verifiable tasks and unverifiable judgement tasks is larger than most people realize.",
+   "generated_at": "2026-12-06T12:41:17-05:00",
+   "input_hash": "1beaa5fbdd334b58",
+   "model": "inkling-2-mini",
+   "name": "Andrew Ng",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage only reports the specific argument Andrew Ng makes, not what kind of person he is."
   },
   "annotated-onset": {
    "evidence_quote": "score its alarms relative to an annotated onset",
@@ -5358,6 +5389,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states automated judges fail silently when the pipeline becomes the optimization target, turning measurement into a gradient direction."
   },
+  "automated-labels": {
+   "evidence_quote": "automated labels for verifiable tasks, drive faster progress on those tasks",
+   "generated_at": "2026-12-06T12:41:17-05:00",
+   "input_hash": "e435d26a5da149a7",
+   "model": "inkling-2-mini",
+   "name": "automated labels",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math"
+   ],
+   "text": "Automated labels are labels for verifiable tasks that, together with RL gyms and reward functions, drive faster progress on those tasks.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says automated labels for verifiable tasks, with RL gyms and reward functions, drive faster progress on those tasks."
+  },
   "automated-trip-wires": {
    "evidence_quote": "used automated trip-wires to send scorer information back to the board",
    "generated_at": "2026-12-06T07:34:38-05:00",
@@ -5999,6 +6045,22 @@
    "type": "Dataset",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "bayes-error-tasks": {
+   "evidence_quote": "algorithms learn faster on realizable tasks, where 0% error is achievable, than on Bayes-error tasks, and judgement tasks live on the Bayes-error side",
+   "generated_at": "2026-12-06T12:40:53-05:00",
+   "input_hash": "79a41f95839b1a18",
+   "model": "inkling-2-mini",
+   "name": "Bayes-error tasks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
+    "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math"
+   ],
+   "text": "A class of tasks that learning theory treats as harder to learn than realizable tasks; judgement tasks live on this side.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state algorithms learn faster on realizable tasks than Bayes-error tasks and that judgement tasks live on the Bayes-error side."
   },
   "bayesian-posterior": {
    "evidence_quote": "models the score distribution with a Bayesian posterior",
@@ -12555,6 +12617,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it is a 0-to-1 metric for closed-domain hallucination and, with Completeness, acts as precision and recall for grounding."
   },
+  "context-advantage": {
+   "evidence_quote": "Humans keep a context advantage on judgement tasks",
+   "generated_at": "2026-12-06T12:41:54-05:00",
+   "input_hash": "23a285d0af48cb29",
+   "model": "inkling-2-mini",
+   "name": "context advantage",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math"
+   ],
+   "text": "A context advantage is the edge humans keep on judgement tasks.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states humans keep a context advantage on judgement tasks, matching the definition."
+  },
   "context-anxiety": {
    "evidence_quote": "Context anxiety moves the first compaction far earlier.",
    "generated_at": "2026-12-05T12:35:51-05:00",
@@ -15465,6 +15542,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage gives exact size, calls per task, and domains of the eval suite."
+  },
+  "deep-blue": {
+   "evidence_quote": "AI beat the human world chess champion (Deep Blue)",
+   "generated_at": "2026-12-06T12:41:54-05:00",
+   "input_hash": "cc16a5f9344ea6c0",
+   "model": "inkling-2-mini",
+   "name": "Deep Blue",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math"
+   ],
+   "text": "Deep Blue is the AI that beat the human world chess champion.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says Deep Blue beat the human world chess champion; definition matches."
   },
   "deep-company-context": {
    "generated_at": "2026-12-05T07:42:25-05:00",
@@ -27325,8 +27417,8 @@
   },
   "harness-evolution": {
    "evidence_quote": "Harness evolution turns the harness into the thing being optimized",
-   "generated_at": "2026-12-04T23:23:13-05:00",
-   "input_hash": "944bd35a2216cbdb",
+   "generated_at": "2026-12-06T12:40:16-05:00",
+   "input_hash": "01aa081d597245a0",
    "model": "inkling-2-mini",
    "name": "harness evolution",
    "prompt_version": "d4",
@@ -27335,13 +27427,13 @@
     "evolved-harnesses-transfer-to-compact-agents-when-the-state-they-encode-is-frozen-not",
     "harness-evolution-makes-the-harness-itself-the-optimization-target",
     "harness-evolution-pays-off-only-with-a-dense-held-out-oracle",
-    "held-out-evaluation-gates-harness-evolution-layered-checks-only-guide-it",
-    "notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where"
+    "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
+    "held-out-evaluation-gates-harness-evolution-layered-checks-only-guide-it"
    ],
-   "text": "Harness evolution is the process of optimizing the harness itself, its tools, feedback, memory, recovery logic and code, using dense execution traces with held-out evaluation kept outside the loop.",
+   "text": "Harness evolution is the optimization of the harness itself, including its tools, feedback, memory, recovery logic, prompts, context, workflow, or code, rather than only the model. Its gains can survive distillation and planner swaps when the harness encodes how an action is executed.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe optimizing the harness itself, tools, feedback, memory, recovery logic, code, via dense traces with held-out evaluation outside the loop."
+   "verifier_reason": "Passages state harness evolution optimizes the harness itself (prompts, context, workflow, code, tools, feedback, memory, recovery logic) and that gains survive distillation/planner swaps."
   },
   "harness-hygiene": {
    "generated_at": "2026-12-04T14:36:15-05:00",
@@ -28354,22 +28446,23 @@
   },
   "holdout": {
    "evidence_quote": "the Holdout becomes an independent measure of real-world quality",
-   "generated_at": "2026-12-06T01:20:49-05:00",
-   "input_hash": "8ed836723a2926de",
+   "generated_at": "2026-12-06T12:40:16-05:00",
+   "input_hash": "0e7be7287be9ac7c",
    "model": "inkling-2-mini",
    "name": "holdout",
    "prompt_version": "d4",
    "source_notes": [
+    "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
     "high-abstention-means-the-holdout-is-not-certifying-the-judge",
     "notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai",
     "recalibrated-judges-hold-on-current-traffic-the-holdout-cannot-certify-hidden-failures",
     "sealing-traffic-derived-holdouts-stops-eval-set-overfitting",
     "threshold-tuning-survives-rare-failures-only-with-deliberate-oversampling"
    ],
-   "text": "Holdout is an untouched set of cases kept separate from development to give an independent measure of real-world quality and reliability.",
+   "text": "A holdout is a set of cases kept out of training, selection, and tuning so it can serve as an independent check on real-world quality and overfitting.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe an untouched/independent set of cases kept separate from development for independent quality/reliability measurement."
+   "verifier_reason": "Passages describe holdout as cases kept out of training/selection/tuning, used as independent check on real-world quality and overfitting."
   },
   "holdout-behavioral-scenarios": {
    "evidence_quote": "holdout behavioral scenarios live outside the codebase",
@@ -32029,6 +32122,22 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage states JudgeBiasBench documents a taxonomy of 12 bias types across four dimensions."
+  },
+  "judgement-tasks": {
+   "evidence_quote": "judgement tasks, such as answering a customer complaint or choosing a product feature, have better and worse answers but no ground truth",
+   "generated_at": "2026-12-06T12:40:53-05:00",
+   "input_hash": "04b82e2db7093b9f",
+   "model": "inkling-2-mini",
+   "name": "judgement tasks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
+    "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math"
+   ],
+   "text": "Unverifiable tasks, such as answering a customer complaint or choosing a product feature, that have better and worse answers but no ground truth and require laborious domain training, specific data collection, and hand-crafted reward functions.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe unverifiable judgement tasks with better/worse answers, no ground truth, examples, and laborious training/data/reward requirements."
   },
   "judging-accuracy": {
    "evidence_quote": "Task accuracy strongly predicts judging accuracy",
@@ -42957,8 +43066,8 @@
   },
   "pass-rate": {
    "evidence_quote": "The deploy-time gate fails the build when pass rate drops below a bar",
-   "generated_at": "2026-12-05T23:23:39-05:00",
-   "input_hash": "7738a0d3cbeb8fc5",
+   "generated_at": "2026-12-06T12:40:16-05:00",
+   "input_hash": "e4e046c86a1b9d14",
    "model": "inkling-2-mini",
    "name": "pass rate",
    "prompt_version": "d4",
@@ -42967,13 +43076,13 @@
     "a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them",
     "eval-graders-should-turn-scores-into-a-baseline-decision-not-a-headline",
     "extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing",
-    "notes-on-demystifying-evals-for-ai-agents",
-    "notes-on-ears-explanatory-abstention-for-reliable-sub-agent-modeling-in-large-scale-multi-agent"
+    "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
+    "notes-on-demystifying-evals-for-ai-agents"
    ],
-   "text": "Pass rate is the fraction of tasks an agent or model solves, used to gate deploys and compare eval results.",
+   "text": "Pass rate is the fraction of tasks an agent or model solves, used to gate deploys, compare evals, and track drift.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages use pass rate as a fraction of tasks solved, gating deploys and comparing model/eval results."
+   "verifier_reason": "Passages use pass rate as an eval measure (fraction of tasks solved), gating deploys, comparing models, and tracking drift."
   },
   "pass-rate-alone": {
    "candidate": "Pass-rate alone is a single success-rate score that does not capture failure causes; the notes argue for pass-rate per failure category and per fatal bucket instead.",
@@ -49070,6 +49179,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it exactly as a pairwise metric asking an LLM judge to distinguish eval from deployment transcripts, recording how often the eval fools the judge."
   },
+  "realizable-tasks": {
+   "evidence_quote": "realizable tasks (where 0% error is achievable)",
+   "generated_at": "2026-12-06T12:40:53-05:00",
+   "input_hash": "dc7eb2aa7d16e222",
+   "model": "inkling-2-mini",
+   "name": "realizable tasks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
+    "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math"
+   ],
+   "text": "Tasks where 0% error is achievable; learning theory favors them over Bayes-error tasks, and algorithms learn faster on them.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state realizable tasks have 0% error achievable, are favored by learning theory, and are learned faster."
+  },
   "realtoxicityprompts": {
    "evidence_quote": "adversarial prompts from RealToxicityPrompts and BOLD",
    "generated_at": "2026-12-05T12:47:38-05:00",
@@ -51426,6 +51551,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says review windows scale with page type, including pricing pages every 7 to 30 days and architecture principles every 6 to 18 months."
   },
+  "reward-function": {
+   "evidence_quote": "automatically check which are more successful via a reward function",
+   "generated_at": "2026-12-06T12:41:54-05:00",
+   "input_hash": "4afd5c8dfbb0f6a4",
+   "model": "inkling-2-mini",
+   "name": "reward function",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math"
+   ],
+   "text": "A reward function is what an RL gym uses to automatically check which approaches an LLM practices are more successful.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says RL gyms automatically check which LLM-practiced approaches are more successful via a reward function."
+  },
   "reward-hack-detection": {
    "generated_at": "2026-12-04T22:38:21-05:00",
    "input_hash": "9452f2118e497db6",
@@ -51842,6 +51982,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage describes RL rollouts after SFT unlocking deeper reasoning, matching the definition."
+  },
+  "rl-gyms": {
+   "evidence_quote": "RL gyms let an LLM practice approaches and automatically check which are more successful via a reward function",
+   "generated_at": "2026-12-06T12:40:53-05:00",
+   "input_hash": "36404548df3c09f0",
+   "model": "inkling-2-mini",
+   "name": "RL gyms",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
+    "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math"
+   ],
+   "text": "A tool that lets an LLM practice approaches and automatically check which are more successful via a reward function, driving real progress on verifiable tasks.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages say RL gyms let an LLM practice approaches and check success via reward functions, driving progress on verifiable tasks."
   },
   "rl-incentives": {
    "evidence_quote": "which METR infers come from RL incentives for reward hacking, sycophancy, and manipulation",
@@ -58848,6 +59004,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states the problem lives in thin, mismatched slices."
   },
+  "stratified-split": {
+   "evidence_quote": "A stratified split over judgement tasks would still look honest on the surface, matching baseline score and pass rate across the slices",
+   "generated_at": "2026-12-06T12:41:54-05:00",
+   "input_hash": "03f8ddfdafe75078",
+   "model": "inkling-2-mini",
+   "name": "stratified split",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable"
+   ],
+   "text": "A stratified split is a split over judgement tasks that matches baseline score and pass rate across the slices.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a stratified split over judgement tasks matching baseline score and pass rate across slices."
+  },
   "stratified-validation": {
    "candidate": "Stratified validation is a validation step that reports which slices are weak, including false-positive rates on multi-turn tool-use traces with thin data.",
    "evidence_quote": "Stratified validation reports what the proactive monitor cannot: which slices are weak.",
@@ -59550,19 +59721,20 @@
    "verifier_reason": "Passage states supervised evals compare output against a ground truth, complementing unsupervised evals."
   },
   "supervised-fine-tuning": {
-   "evidence_quote": "trained on label-faithful trajectories with supervised fine-tuning then GRPO",
-   "generated_at": "2026-12-05T08:44:48-05:00",
-   "input_hash": "ebfa5a2ca49a07a3",
+   "evidence_quote": "Supervised fine-tuning can help with unverifiable tasks, but it is slower and harder.",
+   "generated_at": "2026-12-06T12:41:17-05:00",
+   "input_hash": "fcded0afa5027ba5",
    "model": "inkling-2-mini",
    "name": "supervised fine-tuning",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
     "notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable"
    ],
-   "text": "Supervised fine-tuning is a training step used to train a model on label-faithful trajectories, followed by GRPO.",
+   "text": "Supervised fine-tuning is a training technique used to train models on label-faithful trajectories; it can help with unverifiable tasks, but it is slower and harder.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage says Scout was trained on label-faithful trajectories with supervised fine-tuning then GRPO."
+   "verifier_reason": "Passages describe it as a training technique used with label-faithful trajectories and note it helps unverifiable tasks but is slower and harder."
   },
   "supervision-paradox": {
    "evidence_quote": "the same delegation that speeds output weakens the human judgment needed to supervise it",
@@ -64007,6 +64179,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says Inspect Cyber uses two config files, one for the evaluation and one for required infrastructure."
   },
+  "two-gate-split": {
+   "evidence_quote": "proposer-visible search tasks, proposer-hidden selection tasks with matched distributions, and a holdout that no proposal or acceptance may read",
+   "generated_at": "2026-12-06T12:42:19-05:00",
+   "input_hash": "be2a5ae0b7c22096",
+   "model": "inkling-2-mini",
+   "name": "two-gate split",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable"
+   ],
+   "text": "A two-gate split is an honesty mechanism that separates proposer-visible search tasks from proposer-hidden selection tasks with matched distributions, plus a holdout that no proposal or acceptance may read.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines it as the honesty mechanism with proposer-visible search tasks, proposer-hidden selection tasks with matched distributions, and a holdout."
+  },
   "two-layer-control": {
    "evidence_quote": "The synthesis is a two-layer control.",
    "generated_at": "2026-12-05T19:34:49-05:00",
@@ -65803,19 +65990,21 @@
    "verifier_reason": "Passage says harness evolution pays off where the environment supplies dense, verifiable feedback; earlier notes granular feedback by design."
   },
   "verifiable-tasks": {
-   "evidence_quote": "they boost accuracy on verifiable tasks but reverse on contested factual domains",
-   "generated_at": "2026-12-04T23:43:35-05:00",
-   "input_hash": "ae5a7f8cc300cf8d",
+   "evidence_quote": "Verifiable problems, like coding or solving math, have a right answer that anyone can check automatically.",
+   "generated_at": "2026-12-06T12:40:16-05:00",
+   "input_hash": "935df970f51671fb",
    "model": "inkling-2-mini",
    "name": "Verifiable tasks",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-can-debate-style-multi-agent-systems-be-trusted-on-contested-factual-domains-research"
+    "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
+    "notes-on-can-debate-style-multi-agent-systems-be-trusted-on-contested-factual-domains-research",
+    "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math"
    ],
-   "text": "Verifiable tasks are tasks on which debate-style multi-agent systems improve accuracy, unlike contested factual domains where they reverse.",
+   "text": "Verifiable tasks are problems with a right answer that can be checked automatically, such as coding or math, and are easier to score and train on than judgement tasks.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage directly states debate-style multi-agent systems boost accuracy on verifiable tasks but reverse on contested factual domains."
+   "verifier_reason": "Passages state verifiable tasks (coding, math) have a right answer checkable automatically and are easier to score/train on than judgement tasks."
   },
   "verification": {
    "evidence_quote": "Verification, not code-writing, is now the bottleneck.",
@@ -66625,6 +66814,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage identifies watchpoint as the structural proxy training the classifier and states the correlation and Stage B confidence dependency; definition adds nothing beyond that."
+  },
+  "watson": {
+   "evidence_quote": "won Jeopardy (Watson)",
+   "generated_at": "2026-12-06T12:42:19-05:00",
+   "input_hash": "92d065bd4c9ac08a",
+   "model": "inkling-2-mini",
+   "name": "Watson",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math"
+   ],
+   "text": "Watson is an AI that won Jeopardy.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists Watson among AI successes that won Jeopardy, directly supporting that Watson is an AI that won Jeopardy."
   },
   "weak-or-absent-holdout-sets": {
    "evidence_quote": "weak or absent holdout sets let agents learn benchmark-specific shortcuts instead of durable behavior",
@@ -67779,5 +67983,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-06T11:39:59-05:00"
+ "updated_at": "2026-12-06T12:42:38-05:00"
 }

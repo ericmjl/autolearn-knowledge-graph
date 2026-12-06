@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1008,
+ "completion_tokens": 667,
+ "reasoning_tokens": 442,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.3,
+ "completion_tokens_all": 667,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "verifiable tasks",
+   "relation": "contrasts_with",
+   "target": "judgement tasks",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets verifiable tasks against judgement tasks (\"gulf between\")."
+  },
+  {
+   "id": 1,
+   "source": "RL gyms",
+   "relation": "uses",
+   "target": "reward function",
+   "verdict": "supported",
+   "reason": "RL gyms check success \"via a reward function\", actively using it."
+  },
+  {
+   "id": 2,
+   "source": "verifiable tasks",
+   "relation": "uses",
+   "target": "automated labels",
+   "verdict": "supported",
+   "reason": "Automated labels are given for verifiable tasks, driving progress on them."
+  },
+  {
+   "id": 3,
+   "source": "realizable tasks",
+   "relation": "improves_on",
+   "target": "Bayes-error tasks",
+   "verdict": "supported",
+   "reason": "Learning theory favors realizable tasks over Bayes-error tasks."
+  },
+  {
+   "id": 4,
+   "source": "judgement tasks",
+   "relation": "depends_on",
+   "target": "context advantage",
+   "verdict": "co_mention",
+   "reason": "Quote says humans keep a context advantage on judgement tasks, not that tasks depend on it."
+  }
+ ]
+}

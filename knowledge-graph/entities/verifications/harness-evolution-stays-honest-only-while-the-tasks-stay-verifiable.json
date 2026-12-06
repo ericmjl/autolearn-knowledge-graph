@@ -1,0 +1,62 @@
+{
+ "note": "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1137,
+ "completion_tokens": 1463,
+ "reasoning_tokens": 1217,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.9,
+ "completion_tokens_all": 1463,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Harness evolution",
+   "relation": "uses",
+   "target": "two-gate split",
+   "verdict": "supported",
+   "reason": "Quote identifies two-gate split as the honesty mechanism for harness evolution."
+  },
+  {
+   "id": 1,
+   "source": "holdout",
+   "relation": "part_of",
+   "target": "two-gate split",
+   "verdict": "supported",
+   "reason": "Quote lists holdout as one component of the two-gate split."
+  },
+  {
+   "id": 2,
+   "source": "verifiable tasks",
+   "relation": "contrasts_with",
+   "target": "judgement tasks",
+   "verdict": "supported",
+   "reason": "Quote contrasts LLM performance on verifiable vs judgement tasks."
+  },
+  {
+   "id": 3,
+   "source": "stratified split",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "verdict": "supported",
+   "reason": "Quote says stratified split matches baseline score and pass rate across slices."
+  },
+  {
+   "id": 4,
+   "source": "realizable tasks",
+   "relation": "improves_on",
+   "target": "Bayes-error tasks",
+   "verdict": "supported",
+   "reason": "Quote says algorithms learn faster on realizable than Bayes-error tasks."
+  },
+  {
+   "id": 5,
+   "source": "Harness evolution",
+   "relation": "depends_on",
+   "target": "holdout",
+   "verdict": "co_mention",
+   "reason": "Quote mentions holdout as part of honesty mechanism, not explicit dependency."
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "note": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "87dd1ef04f1e529c",
+ "extracted_at": "2026-12-06T12:16:30-05:00",
+ "prompt_tokens": 1846,
+ "completion_tokens": 4374,
+ "reasoning_tokens": 3372,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 298.5,
+ "completion_tokens_all": 16374,
+ "entities": [
+  {
+   "name": "Andrew Ng",
+   "type": "Person",
+   "quote": "Andrew Ng argues that the gulf between LLM performance on verifiable tasks and unverifiable judgement tasks is larger than most people realize."
+  },
+  {
+   "name": "verifiable tasks",
+   "type": "Concept",
+   "quote": "RL gyms and reward functions, plus automated labels for verifiable tasks, drive faster progress on those tasks"
+  },
+  {
+   "name": "judgement tasks",
+   "type": "Concept",
+   "quote": "judgement tasks, such as answering a customer complaint or choosing a product feature, have better and worse answers but no ground truth"
+  },
+  {
+   "name": "RL gyms",
+   "type": "Method",
+   "quote": "RL gyms let an LLM practice approaches and automatically check which are more successful via a reward function"
+  },
+  {
+   "name": "reward function",
+   "type": "Concept",
+   "quote": "RL gyms let an LLM practice approaches and automatically check which are more successful via a reward function"
+  },
+  {
+   "name": "automated labels",
+   "type": "Concept",
+   "quote": "RL gyms and reward functions, plus automated labels for verifiable tasks, drive faster progress on those tasks"
+  },
+  {
+   "name": "realizable tasks",
+   "type": "Concept",
+   "quote": "Learning theory also favors realizable tasks (where 0% error is achievable) over Bayes-error tasks"
+  },
+  {
+   "name": "Bayes-error tasks",
+   "type": "Concept",
+   "quote": "Learning theory also favors realizable tasks (where 0% error is achievable) over Bayes-error tasks"
+  },
+  {
+   "name": "Deep Blue",
+   "type": "Tool",
+   "quote": "AI beat the human world chess champion (Deep Blue), won Jeopardy (Watson), and excelled at Go (AlphaGo)"
+  },
+  {
+   "name": "Watson",
+   "type": "Tool",
+   "quote": "AI beat the human world chess champion (Deep Blue), won Jeopardy (Watson), and excelled at Go (AlphaGo)"
+  },
+  {
+   "name": "AlphaGo",
+   "type": "Tool",
+   "quote": "AI beat the human world chess champion (Deep Blue), won Jeopardy (Watson), and excelled at Go (AlphaGo)"
+  },
+  {
+   "name": "supervised fine-tuning",
+   "type": "Method",
+   "quote": "Supervised fine-tuning can help with unverifiable tasks, but it is slower and harder."
+  },
+  {
+   "name": "context advantage",
+   "type": "Concept",
+   "quote": "Humans keep a context advantage on judgement tasks"
+  }
+ ],
+ "relations": [
+  {
+   "source": "verifiable tasks",
+   "relation": "contrasts_with",
+   "target": "judgement tasks",
+   "quote": "the gulf between LLM performance on verifiable tasks and unverifiable judgement tasks is larger than most people realize",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets verifiable tasks against judgement tasks (\"gulf between\")."
+  },
+  {
+   "source": "RL gyms",
+   "relation": "uses",
+   "target": "reward function",
+   "quote": "RL gyms let an LLM practice approaches and automatically check which are more successful via a reward function",
+   "verifier": "supported",
+   "verifier_reason": "RL gyms check success \"via a reward function\", actively using it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "verifiable tasks",
+   "relation": "uses",
+   "target": "automated labels",
+   "quote": "RL gyms and reward functions, plus automated labels for verifiable tasks, drive faster progress on those tasks",
+   "verifier": "supported",
+   "verifier_reason": "Automated labels are given for verifiable tasks, driving progress on them.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "realizable tasks",
+   "relation": "improves_on",
+   "target": "Bayes-error tasks",
+   "quote": "Learning theory also favors realizable tasks (where 0% error is achievable) over Bayes-error tasks",
+   "verifier": "supported",
+   "verifier_reason": "Learning theory favors realizable tasks over Bayes-error tasks."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 13,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "judgement tasks",
+   "relation": "depends_on",
+   "target": "context advantage",
+   "quote": "Humans keep a context advantage on judgement tasks",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says humans keep a context advantage on judgement tasks, not that tasks depend on it."
+  }
+ ]
+}

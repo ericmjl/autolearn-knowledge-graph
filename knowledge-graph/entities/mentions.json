@@ -11241,6 +11241,96 @@
   "how": "alias"
  },
  {
+  "note": "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
+  "kind": "evergreen",
+  "surface": "Harness evolution",
+  "type": "Concept",
+  "quote": "Harness evolution stays honest only while the tasks stay verifiable.",
+  "id": "harness-evolution",
+  "how": "alias"
+ },
+ {
+  "note": "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
+  "kind": "evergreen",
+  "surface": "two-gate split",
+  "type": "Method",
+  "quote": "The honesty mechanism is a two-gate split: proposer-visible search tasks, proposer-hidden selection tasks with matched distributions, and a holdout that no proposal or acceptance may read.",
+  "id": "two-gate-split",
+  "how": "new"
+ },
+ {
+  "note": "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
+  "kind": "evergreen",
+  "surface": "verifiable tasks",
+  "type": "Concept",
+  "quote": "According to the judgement-tasks source, the gulf between LLM performance on verifiable tasks and on judgement tasks is larger than most people realize.",
+  "id": "verifiable-tasks",
+  "how": "alias"
+ },
+ {
+  "note": "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
+  "kind": "evergreen",
+  "surface": "judgement tasks",
+  "type": "Concept",
+  "quote": "According to the judgement-tasks source, the gulf between LLM performance on verifiable tasks and on judgement tasks is larger than most people realize.",
+  "id": "judgement-tasks",
+  "how": "new"
+ },
+ {
+  "note": "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
+  "kind": "evergreen",
+  "surface": "holdout",
+  "type": "Concept",
+  "quote": "and a holdout that no proposal or acceptance may read",
+  "id": "holdout",
+  "how": "alias"
+ },
+ {
+  "note": "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
+  "kind": "evergreen",
+  "surface": "stratified split",
+  "type": "Method",
+  "quote": "A stratified split over judgement tasks would still look honest on the surface",
+  "id": "stratified-split",
+  "how": "new"
+ },
+ {
+  "note": "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
+  "kind": "evergreen",
+  "surface": "pass rate",
+  "type": "Metric",
+  "quote": "matching baseline score and pass rate across the slices",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
+  "kind": "evergreen",
+  "surface": "realizable tasks",
+  "type": "Concept",
+  "quote": "algorithms learn faster on realizable tasks, where 0% error is achievable",
+  "id": "realizable-tasks",
+  "how": "new"
+ },
+ {
+  "note": "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
+  "kind": "evergreen",
+  "surface": "Bayes-error tasks",
+  "type": "Concept",
+  "quote": "than on Bayes-error tasks",
+  "id": "bayes-error-tasks",
+  "how": "new"
+ },
+ {
+  "note": "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
+  "kind": "evergreen",
+  "surface": "RL gyms",
+  "type": "Tool",
+  "quote": "RL gyms and automated labels drive real progress on the verifiable side",
+  "id": "rl-gyms",
+  "how": "new"
+ },
+ {
   "note": "held-out-cases-are-finite-inventory-never-a-renewable-service",
   "kind": "evergreen",
   "surface": "held-out cases",
@@ -31113,6 +31203,123 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
+  "kind": "source-note",
+  "surface": "Andrew Ng",
+  "type": "Person",
+  "quote": "Andrew Ng argues that the gulf between LLM performance on verifiable tasks and unverifiable judgement tasks is larger than most people realize.",
+  "id": "andrew-ng",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
+  "kind": "source-note",
+  "surface": "verifiable tasks",
+  "type": "Concept",
+  "quote": "RL gyms and reward functions, plus automated labels for verifiable tasks, drive faster progress on those tasks",
+  "id": "verifiable-tasks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
+  "kind": "source-note",
+  "surface": "judgement tasks",
+  "type": "Concept",
+  "quote": "judgement tasks, such as answering a customer complaint or choosing a product feature, have better and worse answers but no ground truth",
+  "id": "judgement-tasks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
+  "kind": "source-note",
+  "surface": "RL gyms",
+  "type": "Method",
+  "quote": "RL gyms let an LLM practice approaches and automatically check which are more successful via a reward function",
+  "id": "rl-gyms",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
+  "kind": "source-note",
+  "surface": "reward function",
+  "type": "Concept",
+  "quote": "RL gyms let an LLM practice approaches and automatically check which are more successful via a reward function",
+  "id": "reward-function",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
+  "kind": "source-note",
+  "surface": "automated labels",
+  "type": "Concept",
+  "quote": "RL gyms and reward functions, plus automated labels for verifiable tasks, drive faster progress on those tasks",
+  "id": "automated-labels",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
+  "kind": "source-note",
+  "surface": "realizable tasks",
+  "type": "Concept",
+  "quote": "Learning theory also favors realizable tasks (where 0% error is achievable) over Bayes-error tasks",
+  "id": "realizable-tasks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
+  "kind": "source-note",
+  "surface": "Bayes-error tasks",
+  "type": "Concept",
+  "quote": "Learning theory also favors realizable tasks (where 0% error is achievable) over Bayes-error tasks",
+  "id": "bayes-error-tasks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
+  "kind": "source-note",
+  "surface": "Deep Blue",
+  "type": "Tool",
+  "quote": "AI beat the human world chess champion (Deep Blue), won Jeopardy (Watson), and excelled at Go (AlphaGo)",
+  "id": "deep-blue",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
+  "kind": "source-note",
+  "surface": "Watson",
+  "type": "Tool",
+  "quote": "AI beat the human world chess champion (Deep Blue), won Jeopardy (Watson), and excelled at Go (AlphaGo)",
+  "id": "watson",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
+  "kind": "source-note",
+  "surface": "AlphaGo",
+  "type": "Tool",
+  "quote": "AI beat the human world chess champion (Deep Blue), won Jeopardy (Watson), and excelled at Go (AlphaGo)",
+  "id": "alphago",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
+  "kind": "source-note",
+  "surface": "supervised fine-tuning",
+  "type": "Method",
+  "quote": "Supervised fine-tuning can help with unverifiable tasks, but it is slower and harder.",
+  "id": "supervised-fine-tuning",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
+  "kind": "source-note",
+  "surface": "context advantage",
+  "type": "Concept",
+  "quote": "Humans keep a context advantage on judgement tasks",
+  "id": "context-advantage",
+  "how": "new"
+ },
+ {
   "note": "notes-on-karpathy-on-coding-with-claude-and-leverage-x-post",
   "kind": "source-note",
   "surface": "Karpathy",
@@ -37860,7 +38067,7 @@
   "type": "Method",
   "quote": "The deception-probe sweep on Llama 3.1 shows AUROC fairly flat across the middle layers",
   "id": "deception-probe-sweep",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
@@ -37878,7 +38085,7 @@
   "type": "Metric",
   "quote": "but recall at a fixed 1% FPR swings between roughly 0 and 1 across adjacent layers for some datasets",
   "id": "recall-at-a-fixed-1-fpr",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
@@ -37887,7 +38094,7 @@
   "type": "Tool",
   "quote": "The deception-probe sweep on Llama 3.1 shows AUROC fairly flat across the middle layers",
   "id": "llama-3.1",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
@@ -37896,7 +38103,7 @@
   "type": "Person",
   "quote": "Hewitt and Liang argue that a probe's accuracy mixes whether the representation encodes the property",
   "id": "hewitt-and-liang",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
@@ -37905,7 +38112,7 @@
   "type": "Method",
   "quote": "their fix is a control task with randomly assigned labels",
   "id": "control-task-with-randomly-assigned-labels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
@@ -37914,7 +38121,7 @@
   "type": "Person",
   "quote": "Kramár et al. report a probe-Flash cascade achieving lower test loss than Flash alone",
   "id": "kramár-et-al.",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
@@ -37923,7 +38130,7 @@
   "type": "Method",
   "quote": "Kramár et al. report a probe-Flash cascade achieving lower test loss than Flash alone",
   "id": "probe-flash-cascade",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
@@ -37932,7 +38139,7 @@
   "type": "Tool",
   "quote": "achieving lower test loss than Flash alone",
   "id": "flash",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
@@ -37959,7 +38166,7 @@
   "type": "Tool",
   "quote": "OpenAI's actual post-incident architecture runs activation classifiers at every sampled token",
   "id": "activation-classifiers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-probes-in-production",
@@ -51189,7 +51396,7 @@
   "type": "Method",
   "quote": "The cost of a probe-plus-judge cascade lives in the threshold between stages, not in the probe itself.",
   "id": "probe-plus-judge-cascade",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
@@ -51198,7 +51405,7 @@
   "type": "Concept",
   "quote": "The cost of a probe-plus-judge cascade lives in the threshold between stages, not in the probe itself.",
   "id": "threshold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
@@ -51207,7 +51414,7 @@
   "type": "Tool",
   "quote": "The authors of the new source work out this arithmetic for the GLM-4.5-Air-style monitor: 97% recall at 1% FPR on the first pass",
   "id": "glm-4.5-air-style-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
@@ -51288,7 +51495,7 @@
   "type": "Method",
   "quote": "the probe-plus-LLM cascade cutting LLM-monitoring cost by 90% with only about a 1% precision drop",
   "id": "probe-plus-llm-cascade",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "probe-first-alerts-often-arrive-too-late-to-interrupt-the-action",

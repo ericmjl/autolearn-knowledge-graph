@@ -26886,6 +26886,84 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "two-gate-split": {
+   "name": "two-gate split",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judgement-tasks": {
+   "name": "judgement tasks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stratified-split": {
+   "name": "stratified split",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "realizable-tasks": {
+   "name": "realizable tasks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bayes-error-tasks": {
+   "name": "Bayes-error tasks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rl-gyms": {
+   "name": "RL gyms",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "andrew-ng": {
+   "name": "Andrew Ng",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reward-function": {
+   "name": "reward function",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "automated-labels": {
+   "name": "automated labels",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deep-blue": {
+   "name": "Deep Blue",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "watson": {
+   "name": "Watson",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alphago": {
+   "name": "AlphaGo",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-advantage": {
+   "name": "context advantage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -37771,6 +37849,26 @@
    "string": 0.826,
    "cosine": 0.835,
    "note": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "stratified split",
+   "b": "Stratified validation",
+   "b_id": "stratified-validation",
+   "string": 0.757,
+   "cosine": 0.793,
+   "note": "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "realizable tasks",
+   "b": "parallelizable tasks",
+   "b_id": "parallelizable-tasks",
+   "string": 0.824,
+   "cosine": 0.827,
+   "note": "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
