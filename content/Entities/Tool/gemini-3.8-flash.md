@@ -2,8 +2,6 @@
 title: "Gemini 3.8 Flash"
 ---
 
-Gemini 3.8 Flash is a model used as a frontier judge (recall 0.593 on toxicity) and, as Gemini 3.5 Flash, to evolve a coding harness.
-
 **Type:** Tool  
 **Also called:** Gemini 3.5 Flash  
 **Mentioned in:** 3 notes

@@ -2,6 +2,8 @@
 title: "held-out scorer"
 ---
 
+A held-out scorer is a post-selection check used after harness selection, rather than the driver of adaptation, with dense traces doing the steering.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

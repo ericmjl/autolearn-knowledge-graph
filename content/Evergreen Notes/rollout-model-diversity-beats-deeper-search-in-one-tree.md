@@ -35,10 +35,15 @@ Do not spend agent budget on deeper search inside one tree. Spend it on heteroge
 
 ## Entities mentioned
 
+- [[Entities/Concept/diversity|diversity]] (Concept)
 - [[Entities/Concept/verifier|verifier]] (Concept)
 - [[Entities/Method/beam-search|Beam-Search]] (Method)
+- [[Entities/Method/best-of-n|Best-of-N]] (Method)
 - [[Entities/Method/bon-wise|BoN-wise]] (Method)
 - [[Entities/Method/dvts|DVTS]] (Method)
+- [[Entities/Method/list-wise-selection|list-wise selection]] (Method)
+- [[Entities/Method/voting|voting]] (Method)
+- [[Entities/Tool/claude-3-5|Claude-3-5]] (Tool)
 - [[Entities/Tool/gpt-4.1|GPT-4.1]] (Tool)
 - [[Entities/Dataset/gaia|GAIA]] (Dataset)
 - [[Entities/Metric/pass-4|Pass@4]] (Metric)

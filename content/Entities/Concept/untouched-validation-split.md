@@ -2,6 +2,8 @@
 title: "Untouched validation split"
 ---
 
+An untouched validation split is a separate uncurated validation split used to select the final prompt.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

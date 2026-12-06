@@ -2,6 +2,8 @@
 title: "dense execution-trace judge"
 ---
 
+A judge that picks a harness against the same tasks it is graded on, steering on proxy evidence rather than an oracle.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

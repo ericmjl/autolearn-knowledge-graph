@@ -2,6 +2,8 @@
 title: "component redundancy"
 ---
 
+Component redundancy is the property that lets multi-agent systems prevent fault propagation, self-recover, and be fault tolerant.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

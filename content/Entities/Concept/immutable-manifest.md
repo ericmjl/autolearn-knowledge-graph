@@ -2,7 +2,7 @@
 title: "immutable manifest"
 ---
 
-An immutable manifest is a pinned record used to fix an eval.
+An immutable manifest is the pinned record that fixes every behavior-affecting input of an eval, including the model, grader, fixture and provider.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

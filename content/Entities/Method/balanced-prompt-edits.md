@@ -2,6 +2,8 @@
 title: "Balanced prompt edits"
 ---
 
+Balanced prompt edits are prompt rewrites used in judge recalibration, scored by Scott's π with paired bootstrap intervals and a separate uncurated validation split.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "VAF"
 ---
 
-VAF is a metric for variance amplification in long-horizon LLM agents; high values indicate amplification of variance and require substantial long-horizon pass@1.
+VAF is a metric for variance amplification; high VAF is a capability signature, not instability.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

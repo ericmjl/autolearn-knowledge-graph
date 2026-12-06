@@ -2,6 +2,8 @@
 title: "Hidden-test failures"
 ---
 
+Hidden-test failures are failures the judge's view cannot see, so they are invisible even to the holdout.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "Retry"
 ---
 
-Retry is an operational attempt to complete one, distinct from a statistical trial, that spends from the same deadline and is used for transient errors on safe-to-repeat operations.
+A retry is an operational attempt to complete one task or operation, distinct from a statistical trial, used for transient errors on safe-to-repeat operations and charged against the same deadline.
 
 **Type:** Concept  
 **Mentioned in:** 4 notes

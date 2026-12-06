@@ -36,7 +36,10 @@ Report detection numbers as contrastive results with the benign ratio and cluste
 ## Entities mentioned
 
 - [[Entities/Concept/analysis-cluster-sizes|analysis cluster sizes]] (Concept)
+- [[Entities/Concept/localization|localization]] (Concept)
 - [[Entities/Concept/semantically-contextualized-hacks|semantically contextualized hacks]] (Concept)
+- [[Entities/Concept/syntactic-hacks|syntactic hacks]] (Concept)
+- [[Entities/Method/contrastive-anomaly-detection-setup|contrastive anomaly-detection setup]] (Method)
 - [[Entities/Method/isolated-classification|isolated classification]] (Method)
 - [[Entities/Method/trace|TRACE]] (Method)
 - [[Entities/Metric/detection|detection]] (Metric)

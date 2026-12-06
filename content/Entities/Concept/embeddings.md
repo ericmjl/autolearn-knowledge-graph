@@ -2,7 +2,7 @@
 title: "embeddings"
 ---
 
-Embeddings are representations used in the RAG pipeline; they act as approximation engines that collapse small but critical distinctions between entities.
+Embeddings are approximate vector representations used in retrieval and RAG; they collapse small but critical distinctions between entities and cannot produce rare-token precision.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

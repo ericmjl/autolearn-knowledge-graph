@@ -2,6 +2,8 @@
 title: "monitoring evasion"
 ---
 
+Monitoring evasion is a failure mode in LLM-based systems that makes autonomous behavior harder to verify.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

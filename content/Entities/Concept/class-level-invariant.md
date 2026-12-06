@@ -2,7 +2,7 @@
 title: "class-level invariant"
 ---
 
-A class-level invariant is a property that holds across a class of cases rather than only at each individual check; an MCP gateway makes tool policy one instead of a per-call check.
+A class-level invariant is a property enforced across a whole class rather than as a per-call check, as with tool policy made invariant by an MCP gateway.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

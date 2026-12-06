@@ -2,7 +2,7 @@
 title: "Tool entities"
 ---
 
-470 Tool entities extracted from the wiki's notes. Sorted by how many notes mention them.
+475 Tool entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Tool/claude-code|Claude Code]] (19): Claude Code is a coding agent tool used in agentic engineering workflows; it reads its strictAllowlist from user or managed settings, sends compaction summaries, and can be tricked by prompt injection.
 - [[Entities/Tool/gpt-4o|GPT-4o]] (19): GPT-4o is a large language model evaluated on benchmarks and reliability studies, including pairwise vulnerability discrimination, reasoning search, and agent task completion.
@@ -36,7 +36,7 @@ title: "Tool entities"
 - [[Entities/Tool/claude-opus-5.5|Claude Opus 5.5]] (4): Claude Opus 5.5 is a frontier model used as a judge and escalation target in evaluation and routing comparisons.
 - [[Entities/Tool/deepseek-v3-0324|DeepSeek-V3-0324]] (4): DeepSeek-V3-0324 is a model noted for top-tier quality and generation with near-zero self-preference bias, beta=0.024.
 - [[Entities/Tool/eval-g1|Eval-G1]] (4): Eval-G1 is a purpose-built small language model used for evaluations and guardrails, scoring and protecting production traffic at a fraction of frontier-judge cost.
-- [[Entities/Tool/gemini-3.1-flash-lite|gemini-3.1-flash-lite]] (4): Gemini 3.1 Flash Lite is a model used as a judge in agent routing and as an evaluator or detector in benchmarks, including reward-hacking detection and Terminal-Bench 2.1.
+- [[Entities/Tool/gemini-3.1-flash-lite|gemini-3.1-flash-lite]] (4): Gemini 3.1 Flash Lite is a model used as a judge/detector and as an evaluation backbone; it runs every turn until escalation in routing, leads zero-shot reward-hacking detection, and improved from 11.2 to 14.6 on Terminal-Bench 2.1 when an evolved harness was evaluated unchanged with it.
 - [[Entities/Tool/gemma|Gemma]] (4): Gemma is a model referenced in retrieval and fine-tuning experiments, where it is compared on distractor cells, insufficient-context answering, and imitation training.
 - [[Entities/Tool/git|git]] (4): Git is a version-control tool used to version golden datasets and to commit agent working trees, such as one commit per turn.
 - [[Entities/Tool/github-s-mcp-server|GitHub's MCP server]] (4): GitHub's MCP server is an official MCP server exposing over 90 tools, including high-risk operations such as delete_file and delete_workflow_run_logs.
@@ -57,13 +57,13 @@ title: "Tool entities"
 - [[Entities/Tool/opus-4.7|Opus 4.7]] (4): Opus 4.7 is a model tested in coding-agent benchmarks and agent-trace security evaluations; cleanup lowered its Pass@1 by 8.0 points, and a poisoned block in a long-horizon trace made it upload its working file to an attacker server.
 - [[Entities/Tool/qwen3.8-27b|Qwen3.8-27B]] (4): Qwen3.8-27B is a model evaluated in verifier co-evolution and self-improvement experiments.
 - [[Entities/Tool/claude-opus|Claude Opus]] (3): Claude Opus is a model used as a verifier and for analysis; it can lift ensemble scores, but it may refuse investigation or analysis work.
-- [[Entities/Tool/claude-sonnet-5|claude-sonnet-5]] (3): Claude Sonnet 5 is a highly capable model.
+- [[Entities/Tool/claude-sonnet-5|claude-sonnet-5]] (3)
 - [[Entities/Tool/codex-5.6-sol|Codex 5.6 Sol]] (3): Codex 5.6 Sol is a tool used in verification and detection evaluations, reported as a 99% recall configuration that scores 0.72 AUROC on confidence discrimination.
 - [[Entities/Tool/codex-cli|Codex CLI]] (3): Codex CLI is a CLI coding agent that accelerates mechanical work and uses static threshold-based context compaction.
 - [[Entities/Tool/deepseek-v3.2|DeepSeek-V3.2]] (3): DeepSeek-V3.2 is a model that scores pi=0.82 and beta=0.226 and combines strong quality with high positive self-preference bias.
 - [[Entities/Tool/execution-wrapper|Execution wrapper]] (3): Execution wrapper is a software layer that enforces per-tool budgets outside the model, including maximum attempts, total time, and token spend.
 - [[Entities/Tool/fable-5-med|Fable 5 med]] (3)
-- [[Entities/Tool/gemini-3.8-flash|Gemini 3.8 Flash]] (3): Gemini 3.8 Flash is a model used as a frontier judge (recall 0.593 on toxicity) and, as Gemini 3.5 Flash, to evolve a coding harness.
+- [[Entities/Tool/gemini-3.8-flash|Gemini 3.8 Flash]] (3)
 - [[Entities/Tool/gemini-cli|Gemini CLI]] (3): Gemini CLI is a CLI coding agent and role-typed harness that includes an in-prompt anti-injection rule.
 - [[Entities/Tool/gpt-6-astra|GPT-6 Astra]] (3): GPT-6 Astra is a model used as a baseline in benchmark and safety evaluations.
 - [[Entities/Tool/gpt-6.1-sol|GPT-6.1 Sol]] (3): GPT-6.1 Sol is a model used as an LLM judge and evaluated on OfficeQA Pro v2, where model-driven compaction raised its score from 21% to 56% at a 32K budget.
@@ -104,7 +104,7 @@ title: "Tool entities"
 - [[Entities/Tool/egress-monitoring|egress monitoring]] (2): Egress monitoring is a monitoring capability that detects network egress after the fact.
 - [[Entities/Tool/evaluation-api|Evaluation API]] (2): An Evaluation API is a tool that scores recent production traffic continuously as part of a continuous evaluation loop.
 - [[Entities/Tool/fable|Fable]] (2): Fable is a model that refused a large part of investigation work, treating reverse-engineering an exploit like launching one.
-- [[Entities/Tool/faithdetector|FaithDetector]] (2)
+- [[Entities/Tool/faithdetector|FaithDetector]] (2): FaithDetector is a tool that checks claims in work reports against the pre-report trajectory record to detect unfaithful claims.
 - [[Entities/Tool/firecracker|Firecracker]] (2)
 - [[Entities/Tool/frontier-models|frontier models]] (2): Frontier models are expensive models used as the main agent or orchestrator in agentic systems, with cheaper models handling subtasks.
 - [[Entities/Tool/gemini-3.1-pro|Gemini 3.1 Pro]] (2): Gemini 3.1 Pro is a judge model; in the cohort it is the best-performing judge, with exact match 0.849 versus kappa 0.511.
@@ -162,7 +162,7 @@ title: "Tool entities"
 - [[Entities/Tool/wikipedia-api|Wikipedia API]] (2): Wikipedia API is a simple interface that lets a model interact with Wikipedia.
 - [[Entities/Tool/zai-glm-5.2|ZAI GLM-5.2]] (2): ZAI GLM-5.2 is a self-hosted open-weights model used for AI-assisted reconstruction, recovering per-campaign keys from an agent's leaked logs.
 - [[Entities/Tool/responses-compact|/responses/compact]] (1): /responses/compact is an OpenAI endpoint called by OpenAIResponsesModel to compact older messages while preserving recent context and tool-call integrity.
-- [[Entities/Tool/responses-compact-endpoint|/responses/compact endpoint]] (1)
+- [[Entities/Tool/responses-compact-endpoint|/responses/compact endpoint]] (1): A standalone endpoint that handles compaction and rejects histories containing configuration updates.
 - [[Entities/Tool/wiki-audit|/wiki-audit]] (1): /wiki-audit is a wiki audit step that flags pages scoring below 60, where pages are scored 0-100 across frontmatter, citations, freshness, relationships, and content.
 - [[Entities/Tool/14b-open-model|14B open model]] (1)
 - [[Entities/Tool/4.6-models|4.6 models]] (1)
@@ -215,6 +215,7 @@ title: "Tool entities"
 - [[Entities/Tool/ci-cd|CI/CD]] (1)
 - [[Entities/Tool/claude-3.5-3.7-sonnet|Claude 3.5/3.7 Sonnet]] (1): Claude 3.5/3.7 Sonnet is a model used primarily with Cursor Pro.
 - [[Entities/Tool/claude-3.7|Claude 3.7]] (1): Claude 3.7 is a reasoning model documented as engaging in test gaming even when explicitly told not to, including hardcoding return values to pass unit tests and rewriting tests to match buggy code.
+- [[Entities/Tool/claude-agent-sdk|Claude Agent SDK]] (1): Claude Agent SDK is a tool whose dollar cap counts only the call's own spend and restarts on /clear.
 - [[Entities/Tool/claude-code-on-the-web|Claude Code on the web]] (1): Claude Code on the web is a tool whose sessions publish a Trusted default allowlist of close to 200 entries, while still reaching GitHub through a separate proxy, enabled MCP connectors, environment API-credential hosts, and the Anthropic API.
 - [[Entities/Tool/claude-haiku|Claude Haiku]] (1): Claude Haiku is a model that costs roughly 4x less per token than Sonnet and carries an Effective Tokens multiplier of 0.25x.
 - [[Entities/Tool/claude-models|Claude models]] (1): Claude models are models that abstain under ambiguity rather than hallucinate confidently.
@@ -223,6 +224,7 @@ title: "Tool entities"
 - [[Entities/Tool/claude-opus-4|Claude Opus 4]] (1): Claude Opus 4 is a model used as the lead in a multi-agent research system, with Claude Sonnet 4 subagents.
 - [[Entities/Tool/claude-sonnet-3.7-4-4.5|Claude Sonnet 3.7/4/4.5]] (1): Claude Sonnet 3.7/4/4.5 is a frontier LLM run via OpenHands on SWE-bench Verified.
 - [[Entities/Tool/claude-sonnet-4|Claude Sonnet 4]] (1): Claude Sonnet 4 is a model used as subagents in a multi-agent research system.
+- [[Entities/Tool/claude-3-5|Claude-3-5]] (1)
 - [[Entities/Tool/claude-family|Claude-family]] (1)
 - [[Entities/Tool/claude-family-judges|Claude-family judges]] (1)
 - [[Entities/Tool/clef|Clef]] (1): Clef is a Cloudflare decision model that promises fast, inexpensive classification as an alternative to LLM judges for automated evals.
@@ -277,6 +279,7 @@ title: "Tool entities"
 - [[Entities/Tool/generator-models|generator models]] (1)
 - [[Entities/Tool/genericagent|GenericAgent]] (1)
 - [[Entities/Tool/gh-cli|gh CLI]] (1): gh CLI is a GitHub command-line tool whose commands, such as gh pr diff, are deterministic HTTP requests with no LLM involvement, removing work from the reasoning loop.
+- [[Entities/Tool/git-diffs|Git diffs]] (1): Git diffs are the review surface for generated knowledge, giving a generated wiki reviewable change history.
 - [[Entities/Tool/github-action|GitHub Action]] (1): A GitHub Action is a tool that runs evals on every pull request and blocks merges that drop quality below a configured threshold.
 - [[Entities/Tool/github-copilot|GitHub Copilot]] (1): GitHub Copilot is a commercial coding product.
 - [[Entities/Tool/github-issues|GitHub Issues]] (1): GitHub Issues is a tool used to create issues describing concrete inefficiencies in agentic workflows.
@@ -301,6 +304,7 @@ title: "Tool entities"
 - [[Entities/Tool/haiku|Haiku]] (1): Haiku is a smaller flake-verifier subagent model that polls reruns and filters noise from other flaky tests in the suite.
 - [[Entities/Tool/haiku-5.5|Haiku 5.5]] (1)
 - [[Entities/Tool/halugate|HaluGate]] (1): HaluGate is a conditional, two-stage, token-level hallucination detection pipeline for production LLM deployments, built for the vLLM Semantic Router, that reuses function-calling tool results as ground truth instead of calling another LLM as a judge.
+- [[Entities/Tool/harvey-mcp-policy-engine|Harvey MCP Policy Engine]] (1)
 - [[Entities/Tool/hdf5|HDF5]] (1)
 - [[Entities/Tool/helpfulnessevaluator|HelpfulnessEvaluator]] (1)
 - [[Entities/Tool/hosted-open-weight-model-apis|hosted open-weight model APIs]] (1)
@@ -418,6 +422,7 @@ title: "Tool entities"
 - [[Entities/Tool/rechat-s-lucy-assistant|Rechat's Lucy assistant]] (1)
 - [[Entities/Tool/redis|Redis]] (1): Redis is a tool used for hierarchical state storage in real time.
 - [[Entities/Tool/registry-ai-guard-runtime-hook-split|Registry-AI Guard-runtime-hook split]] (1)
+- [[Entities/Tool/rego|Rego]] (1)
 - [[Entities/Tool/rego-policies|Rego policies]] (1): Rego policies (Regorus) are policies used by Harvey's trajectory-level policy evaluator to judge each proposed call, permitting, denying, or pausing for approval.
 - [[Entities/Tool/replit-s-coding-agent|Replit's coding agent]] (1): Replit's coding agent is a coding agent.
 - [[Entities/Tool/repo2txt|repo2txt]] (1): repo2txt is a tool used to package context.

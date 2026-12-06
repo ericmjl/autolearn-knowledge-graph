@@ -2,6 +2,8 @@
 title: "FaithDetector"
 ---
 
+FaithDetector is a tool that checks claims in work reports against the pre-report trajectory record to detect unfaithful claims.
+
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

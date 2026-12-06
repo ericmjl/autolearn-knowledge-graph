@@ -34,3 +34,14 @@ The cost side matters. Pinning on first use would guard against rug-pull but rej
 ## Referenced by
 
 - Extended by [[per-call-authorization-leaves-sequential-structuring-attacks-open|Per-call authorization leaves sequential structuring attacks open]]: Note A builds on Note B’s orchestration/trajectory-risk framing and adds the per-call vs trajectory boundary gap, aggregate-state need, and v1.1 sliding-window control.
+
+## Entities mentioned
+
+- [[Entities/Concept/prompt-injection-defenses|Prompt-injection defenses]] (Concept)
+- [[Entities/Concept/rug-pull|rug-pull]] (Concept)
+- [[Entities/Concept/runtime-policy-enforcement|Runtime policy enforcement]] (Concept)
+- [[Entities/Concept/trifecta|Trifecta]] (Concept)
+- [[Entities/Method/pinner|pinner]] (Method)
+- [[Entities/Method/trajectory-evaluator|trajectory evaluator]] (Method)
+- [[Entities/Tool/harvey-mcp-policy-engine|Harvey MCP Policy Engine]] (Tool)
+- [[Entities/Tool/rego|Rego]] (Tool)

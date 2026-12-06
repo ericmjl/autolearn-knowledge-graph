@@ -2,7 +2,7 @@
 title: "guardrails"
 ---
 
-Guardrails are execution-time checks that block or steer risky agent actions; they are treated as unreliable and not a complete defense.
+Guardrails are runtime checks that block or steer risky actions during execution, enforcing safety and quality in real time rather than flagging problems after the fact.
 
 **Type:** Concept  
 **Mentioned in:** 6 notes

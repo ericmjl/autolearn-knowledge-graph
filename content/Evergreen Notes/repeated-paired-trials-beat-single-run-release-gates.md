@@ -37,8 +37,15 @@ The operational sequence is concrete: run the release against itself first with 
 
 ## Entities mentioned
 
+- [[Entities/Concept/gate-design|gate design]] (Concept)
+- [[Entities/Concept/grader-design|grader design]] (Concept)
 - [[Entities/Concept/immutable-manifest|immutable manifest]] (Concept)
 - [[Entities/Concept/inconclusive|inconclusive]] (Concept)
+- [[Entities/Concept/operational-retries|operational retries]] (Concept)
+- [[Entities/Concept/regression-margin|regression margin]] (Concept)
+- [[Entities/Concept/single-run-release-gates|single-run release gates]] (Concept)
 - [[Entities/Concept/statistical-trial|statistical trial]] (Concept)
+- [[Entities/Concept/tamper-evident-evidence-receipt|tamper-evident evidence receipt]] (Concept)
+- [[Entities/Method/repeated-paired-trials|Repeated paired trials]] (Method)
 - [[Entities/Method/repeated-sampling|repeated sampling]] (Method)
 - [[Entities/Metric/inconclusive-rate|inconclusive rate]] (Metric)

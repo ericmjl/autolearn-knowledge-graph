@@ -2,6 +2,8 @@
 title: "threshold tuning"
 ---
 
+Threshold tuning is the practice of cutting a frozen score at a chosen threshold; it is contrasted with calibration and does not solve the rare-failure problem.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

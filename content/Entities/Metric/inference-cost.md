@@ -2,6 +2,8 @@
 title: "inference cost"
 ---
 
+Inference cost is the daily cost of model inference, shown rising as completions lengthened under subtle prompt drift.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

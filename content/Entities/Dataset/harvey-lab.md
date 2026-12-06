@@ -2,7 +2,7 @@
 title: "Harvey LAB"
 ---
 
-Harvey LAB is a benchmark scored by a judging model, used to evaluate agent and harness performance.
+Harvey LAB is a benchmark scored by a judging model; it measures agent performance and has been criticized for grading issues, including material hallucinations in results that passed every criterion.
 
 **Type:** Dataset  
 **Mentioned in:** 4 notes

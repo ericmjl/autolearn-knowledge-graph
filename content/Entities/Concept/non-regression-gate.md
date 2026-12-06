@@ -2,7 +2,7 @@
 title: "non-regression gate"
 ---
 
-The non-regression gate is a checkpoint-level regulator for harness evolution: it scores edits on the evolution split, keeps the harness inside a trust region, and reverts to the incumbent or seed when gains stall or drop.
+A non-regression gate is a selection check that keeps a harness inside a trust region on the evolution split, scoring edits checkpoint-level and reverting to the incumbent or seed after non-improving rounds or a catastrophic drop, rather than judging held-out fidelity.
 
 **Type:** Concept  
 **Mentioned in:** 4 notes

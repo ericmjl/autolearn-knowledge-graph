@@ -123,6 +123,7 @@
 - [[notes-on-grade-the-artifact-a-checker-can-verify-not-the-agent-s-account-of-the-work-blog-sygentai|Grade the artifact a checker can verify, not the agent's account of the work, Blog, SygentAI]]
 - [[notes-on-how-to-evaluate-an-ai-agent-before-production|How to evaluate an AI agent before production]]
 - [[notes-on-self-calibrating-eval-the-end-of-manual-threshold-tuning|Self-Calibrating Eval: The End of Manual Threshold Tuning]]
+- [[notes-on-detection-is-not-early-warning-evaluating-token-level-alarms-on-language-model-failures|Detection Is Not Early Warning: Evaluating Token-Level Alarms on Language Model Failures]]
 
 ## Notes
 
@@ -268,6 +269,7 @@
 - [[verify-the-artifact-with-a-checker-the-agent-cannot-edit|Verify the artifact with a checker the agent cannot edit]]
 - [[release-gates-consume-statistical-consistency-and-calibrated-judgment-not-one-green-run|Release gates consume statistical consistency and calibrated judgment, not one green run]]
 - [[static-eval-thresholds-decay-self-calibrating-eval-recommends-adjustments-for-human|Static eval thresholds decay; self-calibrating eval recommends adjustments for human approval]]
+- [[response-level-metrics-cannot-tell-which-probes-warn-early|Response-level metrics cannot tell which probes warn early]]
 
 ## Open questions
 

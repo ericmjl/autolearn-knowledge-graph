@@ -2,7 +2,7 @@
 title: "holdout"
 ---
 
-A holdout is a reserved set of cases kept separate from development, given only metered looks and aggregate numbers and case IDs, used to answer reliability questions rather than to certify whether judge inputs carry evidence.
+A holdout is a held-out test slice used for reliability checks without training or selection on it; it gets limited looks and aggregate numbers or case IDs, never individual failures.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

@@ -2,7 +2,7 @@
 title: "LLM-based agents"
 ---
 
-LLM-based agents are agents that use LLMs' broad web knowledge, contrasted with prior work that trained agents with limited knowledge in isolated environments.
+LLM-based agents are agents built around LLMs with broad web knowledge, contrasted with prior isolated-environment agents; in multi-agent systems, unstructured natural-language interaction can introduce emergent communication, protocol drift, observability-comprehensibility gaps and monitoring evasion.
 
 **Type:** Concept  
 **Also called:** LLM-based systems  

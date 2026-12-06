@@ -2,7 +2,7 @@
 title: "GUARD"
 ---
 
-GUARD is a paper on stabilizing recursive self-improvement with regret guidance.
+GUARD is a paper on stabilizing recursive self-improvement with regret guidance, decomposing tasks into pre-execution checklists of atomic binary predicates and ranking criteria by paired directional regret.
 
 **Type:** Paper  
 **Mentioned in:** 2 notes

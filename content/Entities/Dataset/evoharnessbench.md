@@ -2,6 +2,8 @@
 title: "EvoHarnessBench"
 ---
 
+EvoHarnessBench is a benchmark used to measure harness methods for improvement, forgetting, transfer, and tokens per task.
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

@@ -2,9 +2,10 @@
 title: "analysis cluster sizes"
 ---
 
-Analysis cluster sizes are a factor that substantially impacts detection performance, alongside the ratio of benign to hacked trajectories.
+Analysis cluster sizes are a factor in reward-hack detection benchmarks whose size substantially affects detection performance.
 
 **Type:** Concept  
+**Also called:** analysis cluster size  
 **Mentioned in:** 2 notes
 
 ## Notes that mention it

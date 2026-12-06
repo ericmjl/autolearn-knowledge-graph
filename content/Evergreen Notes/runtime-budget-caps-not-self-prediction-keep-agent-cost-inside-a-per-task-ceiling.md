@@ -32,3 +32,18 @@ Start one budget per task, keep every attempt inside it, and treat the cap as th
 ## How it relates
 
 - Extends [[agents-underestimate-their-own-token-cost-before-execution|Agents underestimate their own token cost before execution]]: A builds on B’s forecasting-failure finding and adds the boundary-enforcement mechanism and per-task ceiling design.
+
+## Entities mentioned
+
+- [[Entities/Concept/agent-runtime-budget|agent runtime budget]] (Concept)
+- [[Entities/Concept/per-task-ceiling|Per-task ceiling]] (Concept)
+- [[Entities/Concept/retry-layers|Retry layers]] (Concept)
+- [[Entities/Concept/runtime-budget-caps|runtime budget caps]] (Concept)
+- [[Entities/Concept/self-prediction|self-prediction]] (Concept)
+- [[Entities/Concept/token-cost|token cost]] (Concept)
+- [[Entities/Concept/total-tokens|total tokens]] (Concept)
+- [[Entities/Method/randomized-backoff|Randomized backoff]] (Method)
+- [[Entities/Tool/claude-agent-sdk|Claude Agent SDK]] (Tool)
+- [[Entities/Metric/correlations|correlations]] (Metric)
+- [[Entities/Metric/retry-counter|retry counter]] (Metric)
+- [[Entities/Person/len-p.-van-der-hof|Len P. van der Hof]] (Person)

@@ -2,6 +2,8 @@
 title: "Scott's π"
 ---
 
+Scott's π is a metric used to score judge calibration and balanced prompt edits, reported as paired intervals.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

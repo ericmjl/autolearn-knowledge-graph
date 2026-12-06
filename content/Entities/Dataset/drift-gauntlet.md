@@ -2,6 +2,8 @@
 title: "Drift Gauntlet"
 ---
 
+Drift Gauntlet is a benchmark with four streams used to test whether harness methods improve without catastrophic forgetting or memory pollution.
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

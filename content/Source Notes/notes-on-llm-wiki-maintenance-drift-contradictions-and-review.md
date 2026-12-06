@@ -25,3 +25,18 @@ Keeping a compiled LLM wiki trustworthy needs an explicit maintenance loop, not 
 - **Contradictions are compared claim by claim, not by vibes.** The workflow extracts claims from pages, finds related pages through links, backlinks, aliases, and search, groups claims by subject, and classifies conflicts as real contradictions, version differences, scope differences, terminology differences, or unresolved uncertainty. The report includes conflicting claims, pages involved, source references, date or version context, likely explanation, suggested resolution, and whether human review is required.
 - **Git diffs are the review surface for generated knowledge.** A generated wiki needs reviewable change history. Reviewers should inspect deletions, because LLMs often remove details while making prose cleaner, and clean prose is not always better knowledge.
 - **Review depth scales with risk.** Low-risk changes like broken link fixes and typo correction do not need human review. High-risk changes, including deleting claims, rewriting canonical pages, changing decision records, and resolving contradictions, should get human review.
+
+## Entities mentioned
+
+- [[Entities/Concept/citation-drift|citation drift]] (Concept)
+- [[Entities/Concept/contradictions|contradictions]] (Concept)
+- [[Entities/Concept/high-risk-changes|high-risk changes]] (Concept)
+- [[Entities/Concept/human-review|human review]] (Concept)
+- [[Entities/Concept/low-risk-changes|low-risk changes]] (Concept)
+- [[Entities/Concept/maintenance-loop|maintenance loop]] (Concept)
+- [[Entities/Concept/page-type-specific-windows|page-type-specific windows]] (Concept)
+- [[Entities/Concept/stale-page-review|stale-page review]] (Concept)
+- [[Entities/Method/claim-level-citation-support|claim-level citation support]] (Method)
+- [[Entities/Method/semantic-claim-level-review|semantic claim-level review]] (Method)
+- [[Entities/Method/structural-lint|structural lint]] (Method)
+- [[Entities/Tool/git-diffs|Git diffs]] (Tool)

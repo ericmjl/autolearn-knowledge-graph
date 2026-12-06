@@ -2,6 +2,8 @@
 title: "Xint disclosure"
 ---
 
+The Xint disclosure is a disclosure showing that any new server-side step that reads the decrypted state is a fresh perimeter.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

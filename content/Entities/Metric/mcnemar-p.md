@@ -2,6 +2,8 @@
 title: "McNemar p"
 ---
 
+McNemar p is a metric reported for paired replay comparisons, at or below 0.013 in every replay.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

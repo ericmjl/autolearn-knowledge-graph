@@ -2,6 +2,8 @@
 title: "behavioral anchors"
 ---
 
+Behavioral anchors are reference datasets that turn evals from a one-time gate into a standing production watch.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

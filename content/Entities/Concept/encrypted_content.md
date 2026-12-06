@@ -2,7 +2,7 @@
 title: "encrypted_content"
 ---
 
-encrypted_content is a property on reasoning items in stateless mode that holds encrypted reasoning tokens, which can be passed to future calls.
+encrypted_content is the property on reasoning items in stateless mode that holds encrypted reasoning tokens that can be passed to future calls.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

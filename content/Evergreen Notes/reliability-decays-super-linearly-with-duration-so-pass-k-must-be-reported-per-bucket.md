@@ -29,7 +29,11 @@ Reliability decays super-linearly with task duration, so pass^k must be reported
 
 ## Entities mentioned
 
+- [[Entities/Concept/duration-bucket|duration bucket]] (Concept)
+- [[Entities/Concept/i.i.d.-step-baseline|i.i.d.-step baseline]] (Concept)
 - [[Entities/Concept/pass-1|pass@1]] (Concept)
+- [[Entities/Concept/positive-inter-step-error-correlation|positive inter-step error correlation]] (Concept)
+- [[Entities/Metric/gds|GDS]] (Metric)
 - [[Entities/Metric/pass-k|pass@k]] (Metric)
 - [[Entities/Metric/reliability|Reliability]] (Metric)
 - [[Entities/Metric/vaf|VAF]] (Metric)

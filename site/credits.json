@@ -587,6 +587,13 @@
   "publication": "arXiv",
   "date": "2018-12-01"
  },
+ "detection-is-not-early-warning-evaluating-token-level-alarms-on-language-model-failures": {
+  "title": "Detection Is Not Early Warning: Evaluating Token-Level Alarms on Language Model Failures",
+  "url": "https://hub.valency.io/works/W_uja6fz5f_v1",
+  "authors": "MN LS LB Marco De Negri, Luca Sartori, Lorenzo Baggi",
+  "publication": "Valency Hub",
+  "date": "2026-11-14"
+ },
  "disrupting-a-coordinated-model-distillation-campaign": {
   "title": "Disrupting a coordinated model-distillation campaign",
   "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/",

@@ -2,6 +2,8 @@
 title: "average first-attempt success"
 ---
 
+Average first-attempt success is the single-attempt success measure that reliability-aware evals should not rely on instead of pass^k and end-state outcomes.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

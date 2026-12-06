@@ -2,7 +2,7 @@
 title: "BoN-wise"
 ---
 
-BoN-wise is a parallel sampling method for LLM agents that is best on hard problems.
+BoN-wise is a sampling method compared with Best-of-N; it is best on hard problems and reaches 38.46 on the hardest GAIA level.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

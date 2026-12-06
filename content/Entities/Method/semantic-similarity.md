@@ -2,7 +2,7 @@
 title: "semantic similarity"
 ---
 
-Semantic similarity is a fast, cheap hallucination detector that uses cosine similarity between embeddings of context and answer, with 1 minus the similarity as the hallucination score.
+Semantic similarity is a comparison method that uses cosine similarity between embeddings, such as context and answer or baseline outputs, to score hallucination or drift.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

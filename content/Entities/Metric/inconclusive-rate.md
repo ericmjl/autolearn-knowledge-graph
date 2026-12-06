@@ -2,7 +2,7 @@
 title: "inconclusive rate"
 ---
 
-Inconclusive rate is a time-series-tracked measure of inconclusive outcomes, tracked with false blocks, regressions missed and repeat cost.
+Inconclusive rate is a tracked measure of how often an eval gate returns inconclusive; a rising rate means the suite lacks power, the system became more variable, or the margin is tighter than the budget can support.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

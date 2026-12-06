@@ -2,7 +2,7 @@
 title: "macro-F1"
 ---
 
-Macro-F1 is a metric used to score model performance, reported for FaithDetector and SURE-RAG.
+Macro-F1 is a metric used to score claim-verification and retrieval-sufficiency systems, reported for FaithDetector and SURE-RAG.
 
 **Type:** Metric  
 **Mentioned in:** 3 notes

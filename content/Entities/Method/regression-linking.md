@@ -2,6 +2,8 @@
 title: "regression linking"
 ---
 
+Regression linking is a technique that triggers an immediate reference evaluation on every deployment that changes the prompt, model version, or context structure, and compares the result against the prior baseline.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

@@ -5,11 +5,12 @@ title: "rug-pull"
 A rug-pull is a supply-chain threat in which a server introduces malicious changes after it has been approved.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-building-harvey-s-mcp-policy-engine|Notes on: Building Harvey’s MCP Policy Engine]] — "in a rug-pull attack, a server introduces malicious changes after it has been approved"
+- [[Evergreen Notes/runtime-policy-enforcement-moves-prompt-injection-defenses-out-of-the-prompt|Runtime policy enforcement moves prompt-injection defenses out of the prompt]] — "The pinner addresses rug-pull (changes after approval)"
 
 ## Relations
 

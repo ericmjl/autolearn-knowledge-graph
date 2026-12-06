@@ -14,6 +14,7 @@ title: "Person entities"
 - [[Entities/Person/faye|Faye]] (2)
 - [[Entities/Person/igor-yakushev|Igor Yakushev]] (2)
 - [[Entities/Person/karim-bhalwani|Karim Bhalwani]] (2)
+- [[Entities/Person/len-p.-van-der-hof|Len P. van der Hof]] (2)
 - [[Entities/Person/tobi-lutke|Tobi Lutke]] (2): Tobi Lutke is the Shopify CEO associated with qmd, a hybrid BM25/vector search with LLM re-ranking.
 - [[Entities/Person/abhijith-hk|Abhijith HK]] (1): Abhijith HK is the founder of Codewave who argues that a trustworthy agent eval evaluates the full job, including what the agent chose not to do, rather than the final message.
 - [[Entities/Person/abhishek-rath|Abhishek Rath]] (1)
@@ -29,7 +30,6 @@ title: "Person entities"
 - [[Entities/Person/john-zhang|John Zhang]] (1)
 - [[Entities/Person/kapoor-and-narayanan|Kapoor and Narayanan]] (1)
 - [[Entities/Person/kou-misaki|Kou Misaki]] (1)
-- [[Entities/Person/len-p.-van-der-hof|Len P. van der Hof]] (1)
 - [[Entities/Person/li|Li]] (1)
 - [[Entities/Person/matthew-green|Matthew Green]] (1)
 - [[Entities/Person/maya|Maya]] (1)

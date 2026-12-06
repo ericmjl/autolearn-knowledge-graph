@@ -2,6 +2,8 @@
 title: "parallel group-relative pooling"
 ---
 
+Parallel group-relative pooling is a proposal method that uses two candidates in parallel instead of sequential search, cutting rejected gate rounds by 64%.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

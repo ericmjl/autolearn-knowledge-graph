@@ -2,7 +2,7 @@
 title: "rubric judge"
 ---
 
-A rubric judge is a judge whose prompt is rewritten against agreement with outcomes and scored by Scott's chance-corrected pi.
+A rubric judge is a scoring judge whose prompt and criteria are calibrated against workflow outcomes, with agreement measured by Scott's chance-corrected pi.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

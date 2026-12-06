@@ -2,6 +2,8 @@
 title: "redundant multi-agent systems"
 ---
 
+Redundant multi-agent systems are multi-agent setups whose redundancy improves fault tolerance by letting components fail without propagating faults and the system self-recover, but they also need sandboxed testing and guardrails because of compounding errors and emergent drift.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

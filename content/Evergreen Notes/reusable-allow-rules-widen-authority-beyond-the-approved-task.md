@@ -35,7 +35,14 @@ Start by treating every reusable allow-rule as a security event: pin the ceiling
 
 ## Entities mentioned
 
+- [[Entities/Concept/adversarial-repository-context|adversarial repository context]] (Concept)
 - [[Entities/Concept/allow-rules|allow-rules]] (Concept)
+- [[Entities/Concept/confused-deputy|confused deputy]] (Concept)
+- [[Entities/Concept/external-harness-controls|external harness controls]] (Concept)
+- [[Entities/Concept/injection-baselines|injection baselines]] (Concept)
+- [[Entities/Concept/short-lived-task-scoped-credentials|short-lived task-scoped credentials]] (Concept)
+- [[Entities/Concept/static-permission-ceiling-designs|static permission-ceiling designs]] (Concept)
+- [[Entities/Concept/target-rules|target rules]] (Concept)
 - [[Entities/Tool/claude-code|Claude Code]] (Tool)
 - [[Entities/Tool/claude-sonnet-5|claude-sonnet-5]] (Tool)
 - [[Entities/Tool/codex|Codex]] (Tool)

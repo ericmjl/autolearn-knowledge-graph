@@ -2,7 +2,7 @@
 title: "per-call boundary checks"
 ---
 
-Per-call boundary checks are the checks OpenAI uses to guard encrypted reasoning; each individual check is sound, but the class-level weakness survives the point fix.
+Per-call boundary checks are individual checks that guard a reasoning surface; they are sound per call but do not provide a class-level invariant.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

@@ -2,6 +2,8 @@
 title: "containment model"
 ---
 
+A model that treats reasoning as portable state with a catalog of invalid-state triggers, where any new server-side step that reads the decrypted state is a fresh perimeter.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

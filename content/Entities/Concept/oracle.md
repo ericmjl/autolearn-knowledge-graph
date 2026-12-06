@@ -2,6 +2,8 @@
 title: "oracle"
 ---
 
+An oracle is a post-selection gate over final candidates.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

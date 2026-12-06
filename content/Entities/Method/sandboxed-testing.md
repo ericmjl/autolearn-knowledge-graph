@@ -2,7 +2,7 @@
 title: "sandboxed testing"
 ---
 
-Sandboxed testing is a technique that redundant multi-agent systems need, alongside guardrails.
+Sandboxed testing is a testing approach for redundant multi-agent systems, used with guardrails to handle compounding errors and emergent drift.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

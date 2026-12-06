@@ -2,7 +2,7 @@
 title: "two-layer self-reviewer"
 ---
 
-A two-layer self-reviewer is a method that grades completed trajectories against a fixed checklist using sandbox execution checks plus semantic trace judgments.
+A two-layer self-reviewer is a method that grades completed trajectories against a pre-execution checklist using sandbox execution checks plus semantic trace judgments.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

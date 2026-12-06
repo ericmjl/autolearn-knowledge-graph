@@ -2,6 +2,8 @@
 title: "pass^8"
 ---
 
+pass^8 is a reliability metric that scores an agent across 8 identical episodes, quantifying consistent success rather than a single-shot average.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

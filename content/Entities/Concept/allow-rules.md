@@ -2,9 +2,10 @@
 title: "allow-rules"
 ---
 
-Allow-rules are rules an agent proposes that, once approved, persist and cover matching actions without further oversight; adversarial repository context can elicit dangerously broad ones.
+Allow-rules are reusable permissions that, once approved, persist and auto-allow matching actions without further oversight, widening authority beyond the task that prompted them.
 
 **Type:** Concept  
+**Also called:** allow-rule  
 **Mentioned in:** 2 notes
 
 ## Notes that mention it

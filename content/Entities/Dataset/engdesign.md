@@ -2,7 +2,7 @@
 title: "EngDesign"
 ---
 
-EngDesign is a dataset of tasks graded by its own frozen simulator.
+EngDesign is a benchmark whose tasks are graded by their own frozen simulators.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

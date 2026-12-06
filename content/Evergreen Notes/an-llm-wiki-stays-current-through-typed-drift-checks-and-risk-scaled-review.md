@@ -27,3 +27,16 @@ Persistence is a maintenance-backed property, not a one-time ingest property; th
 ## What this builds on
 
 - [[compiled-wiki-trades-per-query-retrieval-for-persistent-knowledge|Compiled wiki trades per-query retrieval for persistent knowledge]]
+
+## Entities mentioned
+
+- [[Entities/Concept/citation-drift|citation drift]] (Concept)
+- [[Entities/Concept/ingest-alone|ingest alone]] (Concept)
+- [[Entities/Concept/llm-wiki|LLM Wiki]] (Concept)
+- [[Entities/Concept/maintenance-debt|maintenance debt]] (Concept)
+- [[Entities/Concept/review-windows|review windows]] (Concept)
+- [[Entities/Concept/risk-scaled-review|risk-scaled review]] (Concept)
+- [[Entities/Concept/typed-drift-checks|typed drift checks]] (Concept)
+- [[Entities/Method/claim-level-verification|claim-level verification]] (Method)
+- [[Entities/Method/semantic-checks|semantic checks]] (Method)
+- [[Entities/Method/structural-lint|structural lint]] (Method)

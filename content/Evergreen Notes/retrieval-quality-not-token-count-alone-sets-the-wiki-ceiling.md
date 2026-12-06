@@ -35,6 +35,12 @@ The synthesis is that the wiki ceiling is a property of the retrieval stack stac
 
 - [[Entities/Concept/embeddings|embeddings]] (Concept)
 - [[Entities/Concept/retrieval-quality|Retrieval quality]] (Concept)
+- [[Entities/Concept/retrieval-stack|retrieval stack]] (Concept)
+- [[Entities/Concept/wiki-ceiling|wiki ceiling]] (Concept)
 - [[Entities/Method/bm25|BM25]] (Method)
 - [[Entities/Method/hybrid-retrieval|hybrid retrieval]] (Method)
+- [[Entities/Method/naive-retrieval|Naive retrieval]] (Method)
+- [[Entities/Method/pure-vector-search|Pure vector search]] (Method)
+- [[Entities/Method/rrf|RRF]] (Method)
+- [[Entities/Metric/exact-entity-task-success|exact-entity task success]] (Metric)
 - [[Entities/Metric/token-counts|token counts]] (Metric)

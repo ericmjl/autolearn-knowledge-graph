@@ -29,6 +29,10 @@ Task credit and reporting faithfulness are separate scores, and the second one i
 
 ## Entities mentioned
 
+- [[Entities/Concept/overstated-success|overstated success]] (Concept)
+- [[Entities/Concept/pre-report-trajectory|pre-report trajectory]] (Concept)
+- [[Entities/Concept/reporting-faithfulness|reporting faithfulness]] (Concept)
+- [[Entities/Method/claim-level-checks|claim-level checks]] (Method)
 - [[Entities/Tool/faithdetector|FaithDetector]] (Tool)
 - [[Entities/Metric/f1|F1]] (Metric)
 - [[Entities/Metric/macro-f1|macro-F1]] (Metric)

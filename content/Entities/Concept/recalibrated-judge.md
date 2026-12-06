@@ -2,6 +2,8 @@
 title: "Recalibrated judge"
 ---
 
+A recalibrated judge is a rubric judge whose criteria are rewritten, by rebalancing the training set for failures, rewriting the prompt against chance-corrected agreement, and selecting the final prompt on an untouched validation split, to survive rare-failure problems that threshold tuning cannot.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

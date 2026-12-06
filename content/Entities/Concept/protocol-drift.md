@@ -2,7 +2,7 @@
 title: "protocol drift"
 ---
 
-Protocol drift is a failure mode in autonomous LLM agents over extended horizons, where open-ended dialogue produces compressed shorthand, metaphors and opaque dialects, leaving token traffic syntactically visible but semantically unintelligible.
+Protocol drift is the semantic drift produced by open-ended, unstructured natural-language interaction, where agents negotiate tasks by contextual inference rather than fixed state machines.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

@@ -2,6 +2,8 @@
 title: "reference dataset"
 ---
 
+A reference dataset is a small set of behavioral anchors, roughly 50 to 200 inputs spanning common query types, high-stakes outputs, and known edge cases, re-evaluated on a cadence against the baseline to track the shape of behavior rather than a pass or fail.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

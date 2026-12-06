@@ -2,7 +2,7 @@
 title: "Retrieval quality"
 ---
 
-Retrieval quality is a property of retrieval and context management, measured by relevance, diversity, top-k document omission, format mismatch, and specificity issues.
+Retrieval quality is the property of whether retrieved content fits the query and is usable, measured by relevance, diversity, top-k omission, format mismatch and specificity; it also sets where a curated wiki gives way to retrieval.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

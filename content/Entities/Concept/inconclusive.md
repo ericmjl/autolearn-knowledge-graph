@@ -2,7 +2,7 @@
 title: "inconclusive"
 ---
 
-Inconclusive is a final eval-gate outcome that must not be converted into a pass.
+Inconclusive is the verdict returned when a critical slice crosses a boundary with too little evidence; it must not be converted into a pass.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

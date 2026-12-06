@@ -2,6 +2,8 @@
 title: "static golden sets"
 ---
 
+Static golden sets are frozen expected-output eval sets that catch regressions from deliberate, recent changes but miss provider updates, input drift, accumulated prompt edits, and context-window mismatch.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

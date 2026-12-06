@@ -2,14 +2,15 @@
 title: "LLM Wiki"
 ---
 
-LLM Wiki is a pattern for building personal knowledge bases in which an LLM incrementally reads, extracts, and integrates sources into a persistent, interlinked markdown wiki that is compiled once and kept current, rather than retrieving raw documents at query time.
+LLM Wiki is a pattern for building personal knowledge bases in which an LLM incrementally reads, extracts, and integrates sources into a persistent, interlinked markdown wiki compiled at ingest time and kept current.
 
 **Type:** Concept  
 **Also called:** LLM Wiki pattern  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
+- [[Evergreen Notes/an-llm-wiki-stays-current-through-typed-drift-checks-and-risk-scaled-review|An LLM wiki stays current through typed drift checks and risk-scaled review]] — "An LLM wiki stays current through typed drift checks and risk-scaled review"
 - [[Evergreen Notes/compiled-wikis-beat-per-query-rag-at-moderate-scale|Compiled wikis pay off when recurring synthesis outweighs ingest cost]] — "LLM Wiki wins for active accumulation over weeks or months"
 - [[Source Notes/notes-on-llm-wiki-is-not-a-rag-replacement-it-s-a-synthesis-time-decision|Notes on: LLM Wiki Is Not a RAG Replacement - It's a Synthesis-Time Decision]] — "LLM Wiki Is Not a RAG Replacement - It's a Synthesis-Time Decision"
 - [[Source Notes/notes-on-llm-wiki-pattern-andrej-karpathy|Notes on: LLM Wiki pattern (Andrej Karpathy)]] — "The source describes an "LLM Wiki" pattern for building personal knowledge bases"
@@ -17,6 +18,7 @@ LLM Wiki is a pattern for building personal knowledge bases in which an LLM incr
 
 ## Relations
 
+- contrasts with [[Entities/Concept/ingest-alone|ingest alone]] — "An LLM wiki stays current through typed drift checks and risk-scaled review, not through ingest alone." ([[Evergreen Notes/an-llm-wiki-stays-current-through-typed-drift-checks-and-risk-scaled-review|An LLM wiki stays current through typed drift checks and risk-scaled review]])
 - contrasts with [[Entities/Concept/rag|RAG]] — "LLM Wiki Is Not a RAG Replacement - It's a Synthesis-Time Decision" ([[Source Notes/notes-on-llm-wiki-is-not-a-rag-replacement-it-s-a-synthesis-time-decision|Notes on: LLM Wiki Is Not a RAG Replacement - It's a Synthesis-Time Decision]])
 - contrasts with [[Entities/Concept/rag|RAG]] — "The source describes an "LLM Wiki" pattern for building personal knowledge bases: rather than retrieving raw documents at query time (RAG)" ([[Source Notes/notes-on-llm-wiki-pattern-andrej-karpathy|Notes on: LLM Wiki pattern (Andrej Karpathy)]])
 - contrasts with [[Entities/Concept/rag|RAG]] — "The article compares LLM Wiki (synthesis compiled at ingest time into a persistent, interlinked wiki) with per-query RAG (retrieval at query time)." ([[Source Notes/notes-on-llm-wiki-vs-rag-when-does-each-approach-win-learnai|Notes on: LLM Wiki vs RAG: When Does Each Approach Win? \| LearnAI]])

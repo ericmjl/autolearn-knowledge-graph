@@ -2,7 +2,7 @@
 title: "ratio of benign to hacked trajectories"
 ---
 
-The ratio of benign to hacked trajectories is a metric that substantially impacts detection performance.
+The ratio of benign to hacked trajectories is a benchmark-design factor whose value substantially moves detection performance.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

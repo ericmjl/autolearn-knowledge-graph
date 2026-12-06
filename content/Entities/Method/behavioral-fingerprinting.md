@@ -2,7 +2,7 @@
 title: "behavioral fingerprinting"
 ---
 
-Behavioral fingerprinting is a technique used to identify distillation patterns in API traffic, including chain-of-thought elicitation and coordinated activity across large numbers of accounts.
+Behavioral fingerprinting is a technique that captures output length distribution, sentiment score distribution, confidence scores, entity extraction output, and semantic similarity to baseline outputs for each anchor, and is used to identify distillation patterns in API traffic.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

@@ -2,6 +2,8 @@
 title: "end-state outcomes"
 ---
 
+End-state outcomes are the outcomes reliability-aware evals score alongside pass^k, rather than average first-attempt success.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

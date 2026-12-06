@@ -2,7 +2,7 @@
 title: "August fix"
 ---
 
-August fix is OpenAI's fix for theft of reasoning traces. It was narrow, targeting paths rather than properties, and was bypassed by compaction-smuggling attacks.
+The August fix is OpenAI's safeguard against theft of reasoning traces that tied reasoning blocks to their originating model, stopping cross-model replay but being bypassed by compaction smuggling.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

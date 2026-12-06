@@ -2,7 +2,7 @@
 title: "compaction-smuggling"
 ---
 
-Compaction smuggling is an attack that captures encrypted reasoning, re-encodes it inside a compaction item, and replays it to weaker models so they output it verbatim.
+Compaction smuggling is an attack that bypasses reasoning-trace mitigations by encoding prior reasoning into an opaque compaction item that other models reproduce as readable text, leaking raw reasoning traces.
 
 **Type:** Concept  
 **Also called:** Compaction smuggling, compaction smuggling  

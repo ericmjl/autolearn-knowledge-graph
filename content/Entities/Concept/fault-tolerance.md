@@ -2,6 +2,8 @@
 title: "Fault tolerance"
 ---
 
+Fault tolerance is the property that lets redundant multi-agent systems keep working when components fail, without faults propagating, and can self-recover and find good solutions without intervention.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

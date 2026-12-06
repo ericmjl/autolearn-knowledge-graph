@@ -2,6 +2,8 @@
 title: "/responses/compact endpoint"
 ---
 
+A standalone endpoint that handles compaction and rejects histories containing configuration updates.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

@@ -2,8 +2,6 @@
 title: "claude-sonnet-5"
 ---
 
-Claude Sonnet 5 is a highly capable model.
-
 **Type:** Tool  
 **Also called:** Claude Sonnet 5  
 **Mentioned in:** 3 notes

@@ -2,6 +2,8 @@
 title: "𝜏-retail"
 ---
 
+𝜏-retail is a 𝜏-bench domain used to measure agent reliability across k identical episodes (pass^k).
+
 **Type:** Dataset  
 **Mentioned in:** 2 notes
 

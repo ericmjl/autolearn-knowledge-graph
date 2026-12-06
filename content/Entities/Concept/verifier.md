@@ -2,7 +2,7 @@
 title: "verifier"
 ---
 
-A verifier is the check that judges whether work is done; it is only a proxy for the user's intent, and a loop is only as good as the verifier at each step.
+A verifier is the check or signal a loop or search leans on to judge whether work is done; it is only a proxy for the user's intent and must be reliable and context-aware to steer agents.
 
 **Type:** Concept  
 **Also called:** Verifiers  

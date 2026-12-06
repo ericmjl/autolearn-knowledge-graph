@@ -2,6 +2,8 @@
 title: "Abstention rate"
 ---
 
+Abstention rate is the share of cases where a judge abstains; it acts as a canary for whether the judge has the evidence it needs and as the falsifier of a holdout's claim.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 
