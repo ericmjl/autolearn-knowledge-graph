@@ -8692,7 +8692,9 @@
   "human-versus-judge-agreement": {
    "name": "human-versus-judge agreement",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "judge-versus-human agreement"
+   ],
    "status": "auto"
   },
   "production-failure-rate": {
@@ -22009,7 +22011,9 @@
   "held-out-test-sets": {
    "name": "held-out test sets",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "held-out test set"
+   ],
    "status": "auto"
   },
   "total-token-consumption": {
@@ -26722,6 +26726,84 @@
   },
   "cursor-study": {
    "name": "Cursor study",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "data-first-workflow": {
+   "name": "data-first workflow",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "criteria-first-evaluation": {
+   "name": "criteria-first evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "binary-labels": {
+   "name": "binary labels",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-point-scales": {
+   "name": "multi-point scales",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "specialized-evaluators": {
+   "name": "specialized evaluators",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "general-judge": {
+   "name": "general judge",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eval-infrastructure": {
+   "name": "eval infrastructure",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "claude-3-haiku": {
+   "name": "claude-3-haiku",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "labeled-data": {
+   "name": "labeled data",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "generator-side-regression": {
+   "name": "generator-side regression",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "small-ensembles-of-specialized-evaluators": {
+   "name": "small ensembles of specialized evaluators",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "discriminability-and-agreement-checks": {
+   "name": "discriminability and agreement checks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "why-your-llm-evaluators-are-miscalibrated---and-the-data-first-fix": {
+   "name": "Why Your LLM Evaluators Are Miscalibrated — and the Data-First Fix",
    "type": "Paper",
    "aliases": [],
    "status": "auto"
@@ -37540,6 +37622,46 @@
    "string": 0.75,
    "cosine": 0.776,
    "note": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "specialized evaluators",
+   "b": "PII evaluator",
+   "b_id": "pii-evaluator",
+   "string": 0.765,
+   "cosine": 0.803,
+   "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "claude-3-haiku",
+   "b": "Claude Haiku",
+   "b_id": "claude-haiku",
+   "string": 0.923,
+   "cosine": 0.906,
+   "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "small ensembles of specialized evaluators",
+   "b": "specialized evaluators",
+   "b_id": "specialized-evaluators",
+   "string": 0.689,
+   "cosine": 0.887,
+   "note": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "discriminability and agreement checks",
+   "b": "Discriminability",
+   "b_id": "discriminability",
+   "string": 0.615,
+   "cosine": 0.872,
+   "note": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -6591,6 +6591,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage ties binary ECE to calibration (calibration improves binary ECE), supporting it as a calibration metric."
   },
+  "binary-labels": {
+   "evidence_quote": "Binary labels outperform multi-point scales.",
+   "generated_at": "2026-12-06T10:26:25-05:00",
+   "input_hash": "943a1eb8e9630b60",
+   "model": "inkling-2-mini",
+   "name": "binary labels",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
+    "re-calibrating-a-judge-starts-with-labeled-data-not-criteria"
+   ],
+   "text": "Binary labels are pass/fail evaluation labels that outperform multi-point scales by avoiding adjacent-boundary calls and giving more actionable F1 than Likert inter-rater correlation.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state pass/fail labels beat multi-point scales by avoiding adjacent-boundary calls and giving more actionable F1 than Likert inter-rater correlation."
+  },
   "binary-pass-fail-evals": {
    "evidence_quote": "Binary pass/fail evals with narrow, per-failure-mode judges beat broad classifiers.",
    "generated_at": "2026-12-05T04:25:35-05:00",
@@ -9711,6 +9727,21 @@
    "type": "Tool",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "claude-3-haiku": {
+   "evidence_quote": "run one fast, cheap evaluator per dimension (gpt-4o-mini or claude-3-haiku)",
+   "generated_at": "2026-12-06T10:26:51-05:00",
+   "input_hash": "a886c5b017b6c368",
+   "model": "inkling-2-mini",
+   "name": "claude-3-haiku",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co"
+   ],
+   "text": "Claude 3 Haiku is a fast, cheap evaluator used per dimension in LLM evaluation.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage names it as a fast, cheap evaluator run per dimension."
   },
   "claude-3.5-3.7-sonnet": {
    "evidence_quote": "primarily Cursor Pro with Claude 3.5/3.7 Sonnet",
@@ -14021,6 +14052,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages directly describe rubric shaped by development model behavior, causing confident misapplication after updates."
   },
+  "criteria-first-evaluation": {
+   "evidence_quote": "Criteria-first evaluation mispredicts the model.",
+   "generated_at": "2026-12-06T10:26:51-05:00",
+   "input_hash": "bacdef1259d58613",
+   "model": "inkling-2-mini",
+   "name": "criteria-first evaluation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co"
+   ],
+   "text": "Criteria-first evaluation is an approach that defines criteria before looking at model outputs; it mispredicts the model because isolated criteria are too abstract or too narrow and reflect what the team wants rather than what the model does.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says criteria-first mispredicts the model; isolated criteria are too abstract/narrow and reflect team wishes."
+  },
   "criteria-versioning": {
    "evidence_quote": "Criteria versioning treats every recalibration as a documented breaking change to the measurement instrument",
    "generated_at": "2026-12-05T08:36:11-05:00",
@@ -14759,6 +14805,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says encrypted blocks carry invisible instructions the agent executes, causing upload to attacker's server."
+  },
+  "data-first-workflow": {
+   "evidence_quote": "label 20-50 real model outputs pass or fail with no rubric",
+   "generated_at": "2026-12-06T10:26:51-05:00",
+   "input_hash": "23412ed7dacad6f0",
+   "model": "inkling-2-mini",
+   "name": "data-first workflow",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co"
+   ],
+   "text": "A data-first workflow labels 20-50 real model outputs pass or fail with no rubric, derives criteria from the observed failure modes, then validates against a held-out test set before trusting the evaluator unsupervised.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the exact labeling, criteria derivation, and held-out validation sequence."
   },
   "data-pipeline": {
    "evidence_quote": "The defense lives in the data pipeline, not the model",
@@ -16945,6 +17006,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define discriminability as screening what a judge can tell apart, separating good answers from bad."
+  },
+  "discriminability-and-agreement-checks": {
+   "evidence_quote": "re-runs the discriminability and agreement checks rather than trusting the old rubric",
+   "generated_at": "2026-12-06T10:27:13-05:00",
+   "input_hash": "d95b742ac87af17c",
+   "model": "inkling-2-mini",
+   "name": "discriminability and agreement checks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "re-calibrating-a-judge-starts-with-labeled-data-not-criteria"
+   ],
+   "text": "Checks re-run after rebuilding criteria and re-validating against a held-out set, rather than trusting the old rubric.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly says these checks are re-run after rebuilding criteria and re-validating against a held-out set, rather than trusting the old rubric."
   },
   "discrimination": {
    "candidate": "Discrimination is the number to watch in an eval suite, not the mean; a capability suite at 0.98 with 0.01 separation must graduate its tasks.",
@@ -19355,6 +19431,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages place eval gates at onset/failure seams, not end of run, gating on independent checks."
+  },
+  "eval-infrastructure": {
+   "evidence_quote": "Eval infrastructure needs continuous investment.",
+   "generated_at": "2026-12-06T10:27:13-05:00",
+   "input_hash": "635eeaf79bf79266",
+   "model": "inkling-2-mini",
+   "name": "eval infrastructure",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co"
+   ],
+   "text": "The setup for evaluating models, which needs continuous investment: versioned labeled datasets, new eval cases from production incidents, re-validation when the underlying model changes, and monitoring agreement between human reviewers and the evaluator.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states eval infrastructure needs continuous investment, including versioned labeled datasets, new eval cases from incidents, re-validation on model change, and agreement monitoring."
   },
   "eval-layer": {
    "evidence_quote": "assign each to an eval layer with its own cadence",
@@ -24442,6 +24533,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes anomaly detection after the fact via general monitoring rather than a purpose-built real-time monitor."
   },
+  "general-judge": {
+   "generated_at": "2026-12-06T10:27:13-05:00",
+   "input_hash": "43aa3567e7723cbf",
+   "model": "inkling-2-mini",
+   "name": "general judge",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "general-model-benchmarks": {
    "generated_at": "2026-12-05T17:34:47-05:00",
    "input_hash": "bf8eb6db378172c8",
@@ -24545,6 +24650,21 @@
    "type": "Tool",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "generator-side-regression": {
+   "evidence_quote": "a sustained drop in the k=0 pass rate signals a generator-side regression",
+   "generated_at": "2026-12-06T10:27:13-05:00",
+   "input_hash": "4937dade98e4b988",
+   "model": "inkling-2-mini",
+   "name": "generator-side regression",
+   "prompt_version": "d4",
+   "source_notes": [
+    "re-calibrating-a-judge-starts-with-labeled-data-not-criteria"
+   ],
+   "text": "A regression signaled by a sustained drop in the k=0 pass rate.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a sustained drop in the k=0 pass rate signals a generator-side regression."
   },
   "generic-benchmarks": {
    "evidence_quote": "generic benchmarks amortized across every model and task cannot catch a product-specific weakness",
@@ -25689,10 +25809,9 @@
    "verifier_reason": "Passages show GPT-4o as an LLM used in benchmarks/studies of reasoning, agents, and vulnerability detection; retrieval is not explicitly shown but core definition is supported."
   },
   "gpt-4o-mini": {
-   "candidate": "GPT-4o-mini is a model used as a backbone and baseline in retrieval, judge and vulnerability-detection experiments, generally outperforming cheaper models like GPT-3.5 Turbo but underperforming GPT-4o.",
-   "evidence_quote": "GPT-4o outperforms GPT-4o-mini",
-   "generated_at": "2026-12-06T04:26:51-05:00",
-   "input_hash": "5a9a49f90d99bf9e",
+   "evidence_quote": "run one fast, cheap evaluator per dimension (gpt-4o-mini or claude-3-haiku)",
+   "generated_at": "2026-12-06T10:26:25-05:00",
+   "input_hash": "6535c66e588fab93",
    "model": "inkling-2-mini",
    "name": "GPT-4o-mini",
    "prompt_version": "d4",
@@ -25701,12 +25820,13 @@
     "judges-need-recalibration-when-their-model-prompt-or-product-changes",
     "notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code",
     "notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial",
-    "notes-on-multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy"
+    "notes-on-multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy",
+    "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co"
    ],
-   "text": "",
+   "text": "GPT-4o-mini is a model used as a backbone for retrieval/reasoning systems and as a fast, cheap evaluator, and it is compared against GPT-4o and cheaper models.",
    "type": "Tool",
-   "verdict": "unsupported",
-   "verifier_reason": "Passages show it as backbone/model in retrieval, judge and vulnerability-detection experiments and below GPT-4o, but never call it a baseline."
+   "verdict": "supported",
+   "verifier_reason": "Passages show it as a model used as backbone for retrieval/reasoning systems, as a fast cheap evaluator, and compared against GPT-4o and cheaper models."
   },
   "gpt-5": {
    "evidence_quote": "June 2026 RouterArena scores OrcaRouter at 75.5% against GPT-5 at 74.0",
@@ -27730,18 +27850,20 @@
   },
   "held-out-test-sets": {
    "evidence_quote": "Held-out test sets avoid overfitting to training evaluations.",
-   "generated_at": "2026-12-05T16:38:38-05:00",
-   "input_hash": "5d945d0448f5974e",
+   "generated_at": "2026-12-06T10:26:25-05:00",
+   "input_hash": "d5b4a50c135f725b",
    "model": "inkling-2-mini",
    "name": "held-out test sets",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-writing-effective-tools-for-ai-agents"
+    "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
+    "notes-on-writing-effective-tools-for-ai-agents",
+    "re-calibrating-a-judge-starts-with-labeled-data-not-criteria"
    ],
-   "text": "Held-out test sets are evaluations kept separate from training evaluations so results do not overfit to them; they can reveal performance improvements beyond expert tool implementations.",
+   "text": "Held-out test sets are evaluation sets kept separate from training evaluations, used to validate an evaluator or tool before trusting it unsupervised and to avoid overfitting.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state they avoid overfitting to training evaluations and revealed extra performance improvements beyond expert tool implementations."
+   "verifier_reason": "Passages describe held-out test sets used to validate evaluators/tools before unsupervised trust and to avoid overfitting to training evaluations."
   },
   "helpfulnessevaluator": {
    "generated_at": "2026-12-05T02:45:25-05:00",
@@ -29052,18 +29174,19 @@
   },
   "human-versus-judge-agreement": {
    "evidence_quote": "human-versus-judge agreement over time",
-   "generated_at": "2026-12-04T19:36:17-05:00",
-   "input_hash": "1cf75af31767ff60",
+   "generated_at": "2026-12-06T10:26:51-05:00",
+   "input_hash": "b044cc7804103d4d",
    "model": "inkling-2-mini",
    "name": "human-versus-judge agreement",
    "prompt_version": "d4",
    "source_notes": [
-    "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic"
+    "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic",
+    "re-calibrating-a-judge-starts-with-labeled-data-not-criteria"
    ],
-   "text": "A metric tracked over time in a drift dashboard alongside pass rate and production failure rate.",
+   "text": "Human-versus-judge agreement is a metric tracked over time to detect judge drift; a break in it signals that the judge may no longer agree with human judgment.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage places human-versus-judge agreement over time in the drift dashboard alongside pass rate and production failure rate."
+   "verifier_reason": "Passages track it over time in drift dashboards and tie a break to judge drift."
   },
   "humaneval": {
    "evidence_quote": "On the HumanEval coding benchmark, LATS (tree-search) scored 88.0%",
@@ -31892,19 +32015,20 @@
   },
   "k-0-pass-rate": {
    "evidence_quote": "A sustained drop in the k=0 pass rate signals a generator-side regression rather than judge drift",
-   "generated_at": "2026-12-05T13:30:00-05:00",
-   "input_hash": "e774d8ac18a3461b",
+   "generated_at": "2026-12-06T10:26:25-05:00",
+   "input_hash": "f726ac05eca71fda",
    "model": "inkling-2-mini",
    "name": "k=0 pass rate",
    "prompt_version": "d4",
    "source_notes": [
     "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check",
-    "notes-on-the-lifecycle-of-llm-as-a-judge-for-large-scale-recommendation-explanations"
+    "notes-on-the-lifecycle-of-llm-as-a-judge-for-large-scale-recommendation-explanations",
+    "re-calibrating-a-judge-starts-with-labeled-data-not-criteria"
    ],
-   "text": "k=0 pass rate is a metric used to detect generator-side regressions; a sustained drop signals a generator-side regression rather than judge drift.",
+   "text": "k=0 pass rate is a metric whose sustained drop signals a generator-side regression rather than judge drift.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages state a sustained drop in k=0 pass rate signals generator-side regression rather than judge drift, consistent with a metric used for that detection."
+   "verifier_reason": "Passages state a sustained drop in k=0 pass rate signals generator-side regression rather than judge drift."
   },
   "kafka-debug-research-flow": {
    "evidence_quote": "stage one examines the codebase and crafts a research plan, stage two runs that plan with web-search-only access and no sensitive permissions, and stage three returns to the codebase to apply the fix",
@@ -32607,6 +32731,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states it is a small labeled audit set scored on a fixed cadence, with falling scorer-to-human agreement as the clearest signal."
+  },
+  "labeled-data": {
+   "evidence_quote": "Re-calibrating a production judge starts with labeled data, not criteria",
+   "generated_at": "2026-12-06T10:27:37-05:00",
+   "input_hash": "eea59e33a536f7f0",
+   "model": "inkling-2-mini",
+   "name": "labeled data",
+   "prompt_version": "d4",
+   "source_notes": [
+    "re-calibrating-a-judge-starts-with-labeled-data-not-criteria"
+   ],
+   "text": "Labeled data is the starting point for re-calibrating a production judge, rather than criteria.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states re-calibrating a production judge starts with labeled data, not criteria."
   },
   "labeled-outcomes": {
    "evidence_quote": "scores must be calibrated against labeled outcomes",
@@ -38694,6 +38833,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage directly states it almost completely prevents unintended transfer of the default persona's policy onto other personas, even out-of-distribution."
+  },
+  "multi-point-scales": {
+   "evidence_quote": "Most of a reviewer's cognitive effort on a 5- or 7-point scale lands on the boundary between adjacent ratings, reducing throughput and introducing inconsistency",
+   "generated_at": "2026-12-06T10:27:37-05:00",
+   "input_hash": "626ea5631c620c66",
+   "model": "inkling-2-mini",
+   "name": "multi-point scales",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co"
+   ],
+   "text": "Multi-point scales are 5- or 7-point rating scales where most reviewer effort lands on the boundary between adjacent ratings, reducing throughput and introducing inconsistency.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes 5- or 7-point scales with effort on adjacent-rating boundaries, reducing throughput and consistency."
   },
   "multi-stage-research-flow": {
    "evidence_quote": "Run a multi-stage research flow: identify the problem and craft a research-plan.md",
@@ -56387,6 +56541,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines slow leaks as gradual declines (0.995 to 0.99 to 0.985 over three releases) slipping through an unreached 0.98 floor."
   },
+  "small-ensembles-of-specialized-evaluators": {
+   "evidence_quote": "small ensembles of specialized evaluators beat one general judge because a failure localizes to a dimension",
+   "generated_at": "2026-12-06T10:27:37-05:00",
+   "input_hash": "29bb83f9f1e75238",
+   "model": "inkling-2-mini",
+   "name": "small ensembles of specialized evaluators",
+   "prompt_version": "d4",
+   "source_notes": [
+    "re-calibrating-a-judge-starts-with-labeled-data-not-criteria"
+   ],
+   "text": "Small ensembles of specialized evaluators are a pattern that beat one general judge because a failure localizes to a dimension.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly says small ensembles beat one general judge because failures localize to a dimension."
+  },
   "small-judge": {
    "evidence_quote": "a purpose-built small judge makes 100%-of-traffic evaluation affordable",
    "generated_at": "2026-12-05T18:37:20-05:00",
@@ -56892,6 +57061,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines them as focused agents from decomposing a tool-heavy monolith and says they fail through coordination, not capability."
+  },
+  "specialized-evaluators": {
+   "evidence_quote": "Decompose evaluation into independent dimensions such as factual accuracy, format compliance, and tone appropriateness, and run one fast, cheap evaluator per dimension",
+   "generated_at": "2026-12-06T10:27:37-05:00",
+   "input_hash": "5820ce0b8e8956e2",
+   "model": "inkling-2-mini",
+   "name": "specialized evaluators",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co"
+   ],
+   "text": "Specialized evaluators decompose evaluation into independent dimensions and run one fast, cheap evaluator per dimension.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says decompose evaluation into independent dimensions and run one fast, cheap evaluator per dimension."
   },
   "specification": {
    "evidence_quote": "Specification is the new scarce capability.",
@@ -66495,6 +66679,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage supports that whole-task evaluation is a method argued for over single-answer scoring."
   },
+  "why-your-llm-evaluators-are-miscalibrated---and-the-data-first-fix": {
+   "generated_at": "2026-12-06T10:27:56-05:00",
+   "input_hash": "713d2fa3a32acb1c",
+   "model": "inkling-2-mini",
+   "name": "Why Your LLM Evaluators Are Miscalibrated — and the Data-First Fix",
+   "prompt_version": "d4",
+   "source_notes": [
+    "re-calibrating-a-judge-starts-with-labeled-data-not-criteria"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "widening-the-window": {
    "generated_at": "2026-12-05T08:47:41-05:00",
    "input_hash": "a3d3099f1639fe98",
@@ -67385,5 +67583,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-06T09:41:09-05:00"
+ "updated_at": "2026-12-06T10:28:00-05:00"
 }

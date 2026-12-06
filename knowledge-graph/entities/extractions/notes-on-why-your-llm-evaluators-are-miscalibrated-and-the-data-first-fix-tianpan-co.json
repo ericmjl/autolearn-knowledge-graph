@@ -1,0 +1,112 @@
+{
+ "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4e08af60408d4219",
+ "extracted_at": "2026-12-06T10:16:48-05:00",
+ "prompt_tokens": 1723,
+ "completion_tokens": 3934,
+ "reasoning_tokens": 3214,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 222.9,
+ "completion_tokens_all": 15934,
+ "entities": [
+  {
+   "name": "data-first workflow",
+   "type": "Method",
+   "quote": "The fix is a data-first workflow: label 20-50 real model outputs pass or fail with no rubric"
+  },
+  {
+   "name": "criteria-first evaluation",
+   "type": "Concept",
+   "quote": "Criteria-first evaluation mispredicts the model."
+  },
+  {
+   "name": "binary labels",
+   "type": "Method",
+   "quote": "Binary labels outperform multi-point scales."
+  },
+  {
+   "name": "multi-point scales",
+   "type": "Concept",
+   "quote": "Binary labels outperform multi-point scales."
+  },
+  {
+   "name": "held-out test set",
+   "type": "Dataset",
+   "quote": "validate against a held-out test set before trusting the evaluator unsupervised"
+  },
+  {
+   "name": "specialized evaluators",
+   "type": "Method",
+   "quote": "Specialized evaluators beat one general judge."
+  },
+  {
+   "name": "general judge",
+   "type": "Concept",
+   "quote": "Specialized evaluators beat one general judge."
+  },
+  {
+   "name": "eval infrastructure",
+   "type": "Concept",
+   "quote": "Eval infrastructure needs continuous investment."
+  },
+  {
+   "name": "gpt-4o-mini",
+   "type": "Tool",
+   "quote": "run one fast, cheap evaluator per dimension (gpt-4o-mini or claude-3-haiku)"
+  },
+  {
+   "name": "claude-3-haiku",
+   "type": "Tool",
+   "quote": "run one fast, cheap evaluator per dimension (gpt-4o-mini or claude-3-haiku)"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "track precision, recall, F1 and Cohen's kappa"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "track precision, recall, F1 and Cohen's kappa"
+  }
+ ],
+ "relations": [
+  {
+   "source": "binary labels",
+   "relation": "improves_on",
+   "target": "multi-point scales",
+   "quote": "Binary labels outperform multi-point scales.",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly says binary labels outperform multi-point scales."
+  },
+  {
+   "source": "specialized evaluators",
+   "relation": "improves_on",
+   "target": "general judge",
+   "quote": "Specialized evaluators beat one general judge.",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly says specialized evaluators beat one general judge."
+  },
+  {
+   "source": "gpt-4o-mini",
+   "relation": "contrasts_with",
+   "target": "claude-3-haiku",
+   "quote": "run one fast, cheap evaluator per dimension (gpt-4o-mini or claude-3-haiku)",
+   "verifier": "supported",
+   "verifier_reason": "Quote presents gpt-4o-mini and claude-3-haiku as alternatives (\"or\")."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

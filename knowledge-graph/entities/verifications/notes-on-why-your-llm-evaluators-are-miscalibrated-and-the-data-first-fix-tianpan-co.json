@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 923,
+ "completion_tokens": 366,
+ "reasoning_tokens": 230,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 4.9,
+ "completion_tokens_all": 366,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "binary labels",
+   "relation": "improves_on",
+   "target": "multi-point scales",
+   "verdict": "supported",
+   "reason": "Quote directly says binary labels outperform multi-point scales."
+  },
+  {
+   "id": 1,
+   "source": "specialized evaluators",
+   "relation": "improves_on",
+   "target": "general judge",
+   "verdict": "supported",
+   "reason": "Quote directly says specialized evaluators beat one general judge."
+  },
+  {
+   "id": 2,
+   "source": "gpt-4o-mini",
+   "relation": "contrasts_with",
+   "target": "claude-3-haiku",
+   "verdict": "supported",
+   "reason": "Quote presents gpt-4o-mini and claude-3-haiku as alternatives (\"or\")."
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "note": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d7ee9de9b5056abc",
+ "extracted_at": "2026-12-06T10:14:41-05:00",
+ "prompt_tokens": 1506,
+ "completion_tokens": 4578,
+ "reasoning_tokens": 3727,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 98.4,
+ "completion_tokens_all": 4578,
+ "entities": [
+  {
+   "name": "labeled data",
+   "type": "Concept",
+   "quote": "Re-calibrating a production judge starts with labeled data, not criteria"
+  },
+  {
+   "name": "judge drift",
+   "type": "Concept",
+   "quote": "a break in judge-versus-human agreement or a moved rubric version signals judge drift"
+  },
+  {
+   "name": "generator-side regression",
+   "type": "Concept",
+   "quote": "a sustained drop in the k=0 pass rate signals a generator-side regression"
+  },
+  {
+   "name": "binary labels",
+   "type": "Method",
+   "quote": "Binary labels beat multi-point scales because reviewers' cognitive effort on a 5-point scale lands on the adjacent-boundary call"
+  },
+  {
+   "name": "small ensembles of specialized evaluators",
+   "type": "Method",
+   "quote": "small ensembles of specialized evaluators beat one general judge because a failure localizes to a dimension"
+  },
+  {
+   "name": "k=0 pass rate",
+   "type": "Metric",
+   "quote": "a sustained drop in the k=0 pass rate signals a generator-side regression"
+  },
+  {
+   "name": "judge-versus-human agreement",
+   "type": "Metric",
+   "quote": "a break in judge-versus-human agreement or a moved rubric version signals judge drift"
+  },
+  {
+   "name": "held-out test set",
+   "type": "Concept",
+   "quote": "then a held-out test set scored once and cold"
+  },
+  {
+   "name": "discriminability and agreement checks",
+   "type": "Concept",
+   "quote": "re-runs the discriminability and agreement checks rather than trusting the old rubric"
+  },
+  {
+   "name": "Why Your LLM Evaluators Are Miscalibrated — and the Data-First Fix",
+   "type": "Paper",
+   "quote": "Why Your LLM Evaluators Are Miscalibrated — and the Data-First Fix - TianPan.co"
+  }
+ ],
+ "relations": [
+  {
+   "source": "judge drift",
+   "relation": "measured_by",
+   "target": "judge-versus-human agreement",
+   "quote": "a break in judge-versus-human agreement or a moved rubric version signals judge drift",
+   "verifier": "supported",
+   "verifier_reason": "Quote says a break in judge-versus-human agreement signals judge drift."
+  },
+  {
+   "source": "generator-side regression",
+   "relation": "measured_by",
+   "target": "k=0 pass rate",
+   "quote": "a sustained drop in the k=0 pass rate signals a generator-side regression",
+   "verifier": "supported",
+   "verifier_reason": "Quote says a sustained drop in k=0 pass rate signals generator-side regression."
+  },
+  {
+   "source": "generator-side regression",
+   "relation": "contrasts_with",
+   "target": "judge drift",
+   "quote": "a sustained drop in the k=0 pass rate signals a generator-side regression, while a break in judge-versus-human agreement or a moved rubric version signals judge drift",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts generator-side regression with judge drift via \"while\"."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "label-first workflow",
+    "type": "Method",
+    "quote": "the workflow is label first, define second, validate third"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "held-out test set",
+    "relation": "part_of",
+    "target": "label-first workflow",
+    "quote": "the workflow is label first, define second, validate third: 20 to 50 real outputs labeled pass or fail with no rubric, then criteria derived from the patterns that emerge, then a held-out test set scored once and cold."
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

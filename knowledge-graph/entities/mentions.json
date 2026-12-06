@@ -27519,7 +27519,7 @@
   "type": "Dataset",
   "quote": "A study of 21 model-harness pairs across seven models and three harnesses (Claude Code, Codex CLI, Pi) on SWE-bench Lite and Terminal-Bench 2.0.",
   "id": "swe-bench-lite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-harness-affects-cost-more-than-correctness",
@@ -27564,7 +27564,7 @@
   "type": "Tool",
   "quote": "Claude Fable 5 solves 97.8% of attempts in Claude Code versus 96.7% in Codex and 96.7% in Pi on SWE-bench Lite",
   "id": "claude-fable-5",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-harness-affects-cost-more-than-correctness",
@@ -27591,7 +27591,7 @@
   "type": "Metric",
   "quote": "the average harness effect on success rate stays within ±2% on SWE-bench Lite",
   "id": "success-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-harness-affects-cost-more-than-correctness",
@@ -27609,7 +27609,7 @@
   "type": "Concept",
   "quote": "The harness tax begins with the first model call.",
   "id": "harness-tax",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-harness-affects-cost-more-than-correctness",
@@ -27618,7 +27618,7 @@
   "type": "Concept",
   "quote": "Pi provides just four tools (read, write, edit, bash) and reaches the Pareto frontier on both benchmarks",
   "id": "pareto-frontier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows",
@@ -47925,6 +47925,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
+  "kind": "source-note",
+  "surface": "data-first workflow",
+  "type": "Method",
+  "quote": "The fix is a data-first workflow: label 20-50 real model outputs pass or fail with no rubric",
+  "id": "data-first-workflow",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
+  "kind": "source-note",
+  "surface": "criteria-first evaluation",
+  "type": "Concept",
+  "quote": "Criteria-first evaluation mispredicts the model.",
+  "id": "criteria-first-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
+  "kind": "source-note",
+  "surface": "binary labels",
+  "type": "Method",
+  "quote": "Binary labels outperform multi-point scales.",
+  "id": "binary-labels",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
+  "kind": "source-note",
+  "surface": "multi-point scales",
+  "type": "Concept",
+  "quote": "Binary labels outperform multi-point scales.",
+  "id": "multi-point-scales",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
+  "kind": "source-note",
+  "surface": "held-out test set",
+  "type": "Dataset",
+  "quote": "validate against a held-out test set before trusting the evaluator unsupervised",
+  "id": "held-out-test-sets",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
+  "kind": "source-note",
+  "surface": "specialized evaluators",
+  "type": "Method",
+  "quote": "Specialized evaluators beat one general judge.",
+  "id": "specialized-evaluators",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
+  "kind": "source-note",
+  "surface": "general judge",
+  "type": "Concept",
+  "quote": "Specialized evaluators beat one general judge.",
+  "id": "general-judge",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
+  "kind": "source-note",
+  "surface": "eval infrastructure",
+  "type": "Concept",
+  "quote": "Eval infrastructure needs continuous investment.",
+  "id": "eval-infrastructure",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
+  "kind": "source-note",
+  "surface": "gpt-4o-mini",
+  "type": "Tool",
+  "quote": "run one fast, cheap evaluator per dimension (gpt-4o-mini or claude-3-haiku)",
+  "id": "gpt-4o-mini",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
+  "kind": "source-note",
+  "surface": "claude-3-haiku",
+  "type": "Tool",
+  "quote": "run one fast, cheap evaluator per dimension (gpt-4o-mini or claude-3-haiku)",
+  "id": "claude-3-haiku",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
+  "kind": "source-note",
+  "surface": "F1",
+  "type": "Metric",
+  "quote": "track precision, recall, F1 and Cohen's kappa",
+  "id": "f1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co",
+  "kind": "source-note",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "track precision, recall, F1 and Cohen's kappa",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-wider-or-deeper-scaling-llm-inference-time-compute-with-adaptive-branching-tree-search",
   "kind": "source-note",
   "surface": "AB-MCTS",
@@ -52551,6 +52659,96 @@
   "how": "alias"
  },
  {
+  "note": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
+  "kind": "evergreen",
+  "surface": "labeled data",
+  "type": "Concept",
+  "quote": "Re-calibrating a production judge starts with labeled data, not criteria",
+  "id": "labeled-data",
+  "how": "new"
+ },
+ {
+  "note": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
+  "kind": "evergreen",
+  "surface": "judge drift",
+  "type": "Concept",
+  "quote": "a break in judge-versus-human agreement or a moved rubric version signals judge drift",
+  "id": "judge-drift",
+  "how": "alias"
+ },
+ {
+  "note": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
+  "kind": "evergreen",
+  "surface": "generator-side regression",
+  "type": "Concept",
+  "quote": "a sustained drop in the k=0 pass rate signals a generator-side regression",
+  "id": "generator-side-regression",
+  "how": "new"
+ },
+ {
+  "note": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
+  "kind": "evergreen",
+  "surface": "binary labels",
+  "type": "Method",
+  "quote": "Binary labels beat multi-point scales because reviewers' cognitive effort on a 5-point scale lands on the adjacent-boundary call",
+  "id": "binary-labels",
+  "how": "alias"
+ },
+ {
+  "note": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
+  "kind": "evergreen",
+  "surface": "small ensembles of specialized evaluators",
+  "type": "Method",
+  "quote": "small ensembles of specialized evaluators beat one general judge because a failure localizes to a dimension",
+  "id": "small-ensembles-of-specialized-evaluators",
+  "how": "new"
+ },
+ {
+  "note": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
+  "kind": "evergreen",
+  "surface": "k=0 pass rate",
+  "type": "Metric",
+  "quote": "a sustained drop in the k=0 pass rate signals a generator-side regression",
+  "id": "k-0-pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
+  "kind": "evergreen",
+  "surface": "judge-versus-human agreement",
+  "type": "Metric",
+  "quote": "a break in judge-versus-human agreement or a moved rubric version signals judge drift",
+  "id": "human-versus-judge-agreement",
+  "how": "auto-merge string=1.00 cos=0.97"
+ },
+ {
+  "note": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
+  "kind": "evergreen",
+  "surface": "held-out test set",
+  "type": "Concept",
+  "quote": "then a held-out test set scored once and cold",
+  "id": "held-out-test-sets",
+  "how": "alias"
+ },
+ {
+  "note": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
+  "kind": "evergreen",
+  "surface": "discriminability and agreement checks",
+  "type": "Concept",
+  "quote": "re-runs the discriminability and agreement checks rather than trusting the old rubric",
+  "id": "discriminability-and-agreement-checks",
+  "how": "new"
+ },
+ {
+  "note": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
+  "kind": "evergreen",
+  "surface": "Why Your LLM Evaluators Are Miscalibrated — and the Data-First Fix",
+  "type": "Paper",
+  "quote": "Why Your LLM Evaluators Are Miscalibrated — and the Data-First Fix - TianPan.co",
+  "id": "why-your-llm-evaluators-are-miscalibrated---and-the-data-first-fix",
+  "how": "new"
+ },
+ {
   "note": "re-measure-per-model-harness-fit-when-models-or-the-task-mix-change",
   "kind": "evergreen",
   "surface": "Harness-Bench",
@@ -55023,7 +55221,7 @@
   "type": "Concept",
   "quote": "Sealed harnesses isolate the answer channel, but harness choice still hides a confound underneath the score",
   "id": "sealed-harness",
-  "how": "auto-merge string=0.97 cos=0.96"
+  "how": "alias"
  },
  {
   "note": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
@@ -55032,7 +55230,7 @@
   "type": "Paper",
   "quote": "according to the HarnessTax study, comes from 21 model-harness pairs across SWE-bench Lite and Terminal-Bench 2.0",
   "id": "harnesstax-study",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
@@ -55095,7 +55293,7 @@
   "type": "Paper",
   "quote": "the same leakage that made 57% of successful Opus 4.8 Max resolutions read as answer retrieval rather than capability in the Cursor study",
   "id": "cursor-study",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",

@@ -1,0 +1,38 @@
+{
+ "note": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 950,
+ "completion_tokens": 506,
+ "reasoning_tokens": 373,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.5,
+ "completion_tokens_all": 506,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "judge drift",
+   "relation": "measured_by",
+   "target": "judge-versus-human agreement",
+   "verdict": "supported",
+   "reason": "Quote says a break in judge-versus-human agreement signals judge drift."
+  },
+  {
+   "id": 1,
+   "source": "generator-side regression",
+   "relation": "measured_by",
+   "target": "k=0 pass rate",
+   "verdict": "supported",
+   "reason": "Quote says a sustained drop in k=0 pass rate signals generator-side regression."
+  },
+  {
+   "id": 2,
+   "source": "generator-side regression",
+   "relation": "contrasts_with",
+   "target": "judge drift",
+   "verdict": "supported",
+   "reason": "Quote contrasts generator-side regression with judge drift via \"while\"."
+  }
+ ]
+}
