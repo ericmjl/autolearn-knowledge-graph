@@ -6,12 +6,14 @@ Sufficiency gates are checks in an agentic loop that decide whether the context 
 
 **Type:** Concept  
 **Also called:** sufficiency gate  
-**Mentioned in:** 2 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/budget-contracts-turn-sufficiency-gates-into-a-termination-condition|Budget contracts turn sufficiency gates into a termination condition]] — "Sufficiency gates become reliable only when the loop has a budget contract the runtime owns"
 - [[Source Notes/notes-on-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision|Notes on: Standard RAG vs. Agentic RAG: Moving Retrieval From Pipeline Stage to Runtime Decision]] — "The sufficiency gate is what keeps the agentic loop's cost viable."
+- [[Evergreen Notes/sufficiency-gates-bound-multi-hop-retrieval-loops|Sufficiency gates bound multi-hop retrieval loops]] — "Sufficiency gates bound multi-hop retrieval loops by turning the gate into the loop's termination condition."
+- [[Evergreen Notes/sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating|Sufficiency gates, not relevance scores, keep grounded agents from hallucinating]] — "Sufficiency gates, not relevance scores, keep grounded agents from hallucinating."
 
 ## Relations
 

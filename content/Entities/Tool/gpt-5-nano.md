@@ -2,7 +2,7 @@
 title: "GPT-5 Nano"
 ---
 
-GPT-5 Nano is a zero-shot detector evaluated on reward-hacking detection.
+GPT-5 Nano is a zero-shot detector for reward-hacking detection, trailing at pooled AUROC 0.817 with a 0.353 false-positive rate.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

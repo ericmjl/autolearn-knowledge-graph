@@ -2,6 +2,8 @@
 title: "context degradation"
 ---
 
+Context degradation is the corruption of context, such as by masking or substituting tokens, that can make a degraded single pass worse than a structured multi-step pipeline.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

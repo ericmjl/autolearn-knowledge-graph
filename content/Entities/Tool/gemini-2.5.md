@@ -2,7 +2,7 @@
 title: "Gemini 2.5"
 ---
 
-Gemini 2.5 is a model with a single-call thinking channel, evaluated on FRAMES and MuSiQue 4-hop.
+Gemini 2.5 is a model evaluated on FRAMES and MuSiQue 4-hop multi-hop reasoning.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

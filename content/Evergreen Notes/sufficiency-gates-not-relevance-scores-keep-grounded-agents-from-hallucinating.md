@@ -38,3 +38,13 @@ Run a sufficiency check before generation, retrieve or re-rank context when the 
 - Extended by [[passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval|Passage-level sufficiency gates under-detect in multi-hop retrieval]]: Note A builds on Note B’s sufficiency-gate claim by adding the multi-hop union-level condition and mechanism.
 - Extended by [[path-level-sufficiency-verification-catches-the-missing-evidence-failures-passage-level|Path-level sufficiency verification catches the missing-evidence failures passage-level gates miss]]: Note A builds on the passage-level sufficiency-gate idea and adds a path-level verification mechanism, scope, and limits.
 - Extended by [[sufficiency-gates-bound-multi-hop-retrieval-loops|Sufficiency gates bound multi-hop retrieval loops]]: A builds on B by moving the sufficiency gate from generation-time decisions to a retrieval-loop control-flow decision.
+
+## Entities mentioned
+
+- [[Entities/Concept/confidence|confidence]] (Concept)
+- [[Entities/Concept/sufficiency-gates|Sufficiency gates]] (Concept)
+- [[Entities/Method/autorater|autorater]] (Method)
+- [[Entities/Tool/gemma|Gemma]] (Tool)
+- [[Entities/Tool/palm-24b|PaLM-24B (FLAMe)]] (Tool)
+- [[Entities/Metric/accuracy|accuracy]] (Metric)
+- [[Entities/Metric/incorrect-answer-rate|incorrect-answer rate]] (Metric)

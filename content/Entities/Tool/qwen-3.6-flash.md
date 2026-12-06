@@ -2,7 +2,7 @@
 title: "Qwen 3.6-flash"
 ---
 
-Qwen 3.6-flash is a model evaluated on coding-agent benchmarks and reward-hacking detection.
+Qwen 3.6-flash (also called Qwen 3.5 Flash) is a model evaluated on coding-agent benchmarks and reward-hacking detection.
 
 **Type:** Tool  
 **Also called:** Qwen 3.5 Flash  

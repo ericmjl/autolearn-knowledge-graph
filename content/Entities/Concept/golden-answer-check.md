@@ -2,6 +2,8 @@
 title: "golden-answer check"
 ---
 
+A golden-answer check is a check that waves through failures such as deadlocks, double-refunds, and budget blowouts.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

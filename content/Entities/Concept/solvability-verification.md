@@ -2,7 +2,7 @@
 title: "solvability verification"
 ---
 
-Solvability verification is the check run before evaluations to avoid mistaking evaluation configuration failures for agent limitations.
+Solvability verification is the check that runs a solution script in the sandbox before an evaluation, gating a configured eval from a trusted result and preventing setup failures from being misread as agent limitations.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

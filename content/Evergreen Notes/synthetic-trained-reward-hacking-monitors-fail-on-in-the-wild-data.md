@@ -30,3 +30,8 @@ Build monitors on in-the-wild data, keep a stratified false-positive report visi
 ## How it relates
 
 - Contradicts [[prepare-the-reward-hacking-monitor-before-the-update-not-after|Prepare the reward-hacking monitor before the update, not after]]: A says synthetic-trained monitors fail on in-the-wild hacking and that the proactive synthetic recipe inherits a distribution gap; B recommends preparing/freezing a synthetic-trained monitor before the update and reports strong on-policy localization.
+
+## Entities mentioned
+
+- [[Entities/Concept/in-the-wild-hacking|in-the-wild hacking]] (Concept)
+- [[Entities/Method/trace-and-amplify|Trace-and-Amplify]] (Method)

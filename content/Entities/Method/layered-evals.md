@@ -5,11 +5,12 @@ title: "layered evals"
 Layered evals are unit tests, model eval, and A/B checks that deliver cheap, frequent signal inside the product loop.
 
 **Type:** Method  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/held-out-evaluation-gates-harness-evolution-layered-checks-only-guide-it|Held-out evaluation gates harness evolution, layered checks only guide it]] — "Layered evals (unit tests, model eval, A/B) deliver cheap, frequent signal inside the product loop"
+- [[Evergreen Notes/test-scopes-mirror-eval-layers|Test scopes mirror eval layers]] — "layered evals work best split across separate calls"
 
 ## Relations
 

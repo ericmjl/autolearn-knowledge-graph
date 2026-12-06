@@ -2,7 +2,7 @@
 title: "verify_solutions()"
 ---
 
-verify_solutions() is a solver that checks whether an evaluation task is solvable by running the reference solution script directly in the sandbox and pushing the result through the scoring pipeline.
+verify_solutions() is a solver that checks whether an evaluation is solvable by bypassing the model, running a reference solution script in the sandbox, and pushing the result through scoring; a score below perfect flags a likely misconfiguration.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

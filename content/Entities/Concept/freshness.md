@@ -2,7 +2,7 @@
 title: "Freshness"
 ---
 
-Freshness is a governance layer and measurement for temporal validity in RAG systems, tracked across content age, embedding lag, stale retrieval rate and coverage drift.
+Freshness is a governance layer for RAG systems that tracks temporal validity of retrieved content, measured across content age, embedding lag, stale retrieval rate, and coverage drift.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

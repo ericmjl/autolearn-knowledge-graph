@@ -2,7 +2,7 @@
 title: "gemini-3.1-flash-lite"
 ---
 
-Gemini 3.1 Flash Lite is a model used as a judge/detector and as an evaluation backbone; it runs every turn until escalation in routing, leads zero-shot reward-hacking detection, and improved from 11.2 to 14.6 on Terminal-Bench 2.1 when an evolved harness was evaluated unchanged with it.
+Gemini 3.1 Flash Lite is a small model used as a judge/detector and as an evaluation backbone for evolved harnesses.
 
 **Type:** Tool  
 **Also called:** Gemini 3.1 Flash Lite  

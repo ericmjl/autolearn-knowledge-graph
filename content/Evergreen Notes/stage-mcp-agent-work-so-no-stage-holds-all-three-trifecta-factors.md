@@ -39,6 +39,14 @@ What this means in practice is that MCP capability and lethal-trifecta risk are 
 
 ## Entities mentioned
 
+- [[Entities/Concept/firewall-allow-list|firewall allow-list]] (Concept)
+- [[Entities/Concept/mcp-style-agent|MCP-style agent]] (Concept)
+- [[Entities/Concept/stages|stages]] (Concept)
 - [[Entities/Concept/trifecta-factors|Trifecta factors]] (Concept)
+- [[Entities/Concept/web-search-only-access|web-search-only access]] (Concept)
+- [[Entities/Method/human-in-the-loop-loop|human-in-the-loop loop]] (Method)
+- [[Entities/Method/kafka-debug-research-flow|kafka-debug research flow]] (Method)
+- [[Entities/Method/staging|staging]] (Method)
+- [[Entities/Tool/browser-automation-mcps|browser-automation MCPs]] (Tool)
 - [[Entities/Tool/container|container]] (Tool)
 - [[Entities/Tool/secrets-cli|secrets CLI]] (Tool)

@@ -40,9 +40,14 @@ The practical rule: do not ship a monitor on a pooled score. Stratify by source 
 ## Entities mentioned
 
 - [[Entities/Concept/reward-hacking-monitor|reward-hacking monitor]] (Concept)
+- [[Entities/Method/score-watching|score-watching]] (Method)
 - [[Entities/Method/single-token-sft|single-token SFT]] (Method)
+- [[Entities/Method/trajectory-tracking|trajectory-tracking]] (Method)
+- [[Entities/Tool/4b-local-judge|4B local judge]] (Tool)
 - [[Entities/Tool/gemini-3.1-flash-lite|gemini-3.1-flash-lite]] (Tool)
 - [[Entities/Tool/gpt-5-nano|GPT-5 Nano]] (Tool)
 - [[Entities/Tool/qwen-3.6-flash|Qwen 3.6-flash]] (Tool)
+- [[Entities/Tool/qwen-flash|Qwen Flash]] (Tool)
 - [[Entities/Dataset/rh-detect|RH-Detect]] (Dataset)
 - [[Entities/Metric/auroc|AUROC]] (Metric)
+- [[Entities/Metric/pooled-auroc|pooled AUROC]] (Metric)

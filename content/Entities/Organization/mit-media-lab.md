@@ -3,11 +3,12 @@ title: "MIT Media Lab"
 ---
 
 **Type:** Organization  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab|Notes on: Capable language models can outgrow the benefits of collaboration – MIT Media Lab]] — "# Notes on: Capable language models can outgrow the benefits of collaboration – MIT Media Lab"
+- [[Evergreen Notes/task-properties-not-agent-count-decide-when-multi-agent-complexity-pays|Task properties, not agent count, decide when multi-agent complexity pays]] — "The MIT Media Lab controlled study (Nature Machine Intelligence, 2026)"
 
 ## Relations
 

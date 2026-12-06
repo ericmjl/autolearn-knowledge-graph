@@ -6,7 +6,7 @@ Harness evolution is the process of optimizing the harness itself, its tools, fe
 
 **Type:** Concept  
 **Also called:** harness-evolution  
-**Mentioned in:** 10 notes
+**Mentioned in:** 11 notes
 
 ## Notes that mention it
 
@@ -20,6 +20,7 @@ Harness evolution is the process of optimizing the harness itself, its tools, fe
 - [[Evergreen Notes/post-evolution-fine-tuning-must-preserve-the-model-s-planning-fit|Post-evolution fine-tuning must preserve the model's planning fit]] — "Harness evolution with the weaker Qwen lifts mean test success from 29.2% to 78.0%"
 - [[Evergreen Notes/regret-guided-gating-turns-harness-selection-into-a-non-regression-decision|Regret-guided gating turns harness selection into a non-regression decision]] — "the harness-evolution note says the held-out scorer moves"
 - [[Evergreen Notes/regularized-selection-keeps-evolved-harnesses-from-memorizing-their-benchmarks|Regularized selection keeps evolved harnesses from memorizing their benchmarks]] — "Harness evolution overfits when reused feedback is converted into permanent harness state without discipline"
+- [[Evergreen Notes/stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest|Stratified search plus proposer-hidden selection tasks keep harness evolution honest]] — "Harness evolution stays trustworthy only when the tasks that steer the search stay hidden from the proposer and the holdout is never consulted."
 
 ## Relations
 

@@ -26,3 +26,12 @@ Statistical calibration corrects error-rate bias in LLM judge scores but leaves 
 ## How it relates
 
 - Extends [[self-and-other-labels-not-output-quality-drive-llm-judge-bias|Self- and other-labels, not output quality, drive LLM judge bias]]: Note A builds on Note B's authorship-label mechanism and adds the orthogonal error-rate/calibration channel.
+
+## Entities mentioned
+
+- [[Entities/Concept/authorship-bias|authorship bias]] (Concept)
+- [[Entities/Concept/error-rate-bias|error-rate bias]] (Concept)
+- [[Entities/Concept/statistical-calibration|Statistical calibration]] (Concept)
+- [[Entities/Dataset/human-labeled-calibration-dataset|human-labeled calibration dataset]] (Dataset)
+- [[Entities/Metric/calibrated-score|calibrated score]] (Metric)
+- [[Entities/Metric/sensitivity-and-specificity|sensitivity and specificity]] (Metric)

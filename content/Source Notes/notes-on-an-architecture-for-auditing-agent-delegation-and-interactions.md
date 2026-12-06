@@ -25,3 +25,16 @@ This Internet-Draft by Mirja Kühlewind and Henk Birkholz proposes an architectu
 - **Authorization is a time-evolving state, reconstructed from the ordered record sequence.** Authorization evolves during execution through agent decisions, sub-agent delegation, and human interaction. The ordered sequence of Authorization Transition Records of a run reconstructs the authorization in force at any point within that run.
 - **Attestation and transparency answer different questions.** Attestation (RATS) answers whether a record is authentic and verifiable. Transparency (SCITT) answers whether a record existed as claimed; once a Transparency Log issues a receipt, the record's existence and content at registration time can no longer be denied.
 - **The agent itself is the auditable object and is not trusted.** The Auditor is not required to trust the Agent: the architecture is designed precisely for the case where the Agent's internal behavior is the subject of scrutiny, with the Auditing Service and Audit Store logically distinct from the Agent it records.
+
+## Entities mentioned
+
+- [[Entities/Concept/auditability|auditability]] (Concept)
+- [[Entities/Concept/delegation-chain|delegation chain]] (Concept)
+- [[Entities/Method/distributed-audit-record-generation|distributed audit record generation]] (Method)
+- [[Entities/Method/propagated-audit-context|propagated audit context]] (Method)
+- [[Entities/Method/transparency-logging|transparency logging]] (Method)
+- [[Entities/Tool/rats|RATS]] (Tool)
+- [[Entities/Tool/scitt|SCITT]] (Tool)
+- [[Entities/Paper/internet-draft|Internet-Draft]] (Paper)
+- [[Entities/Person/henk-birkholz|Henk Birkholz]] (Person)
+- [[Entities/Person/mirja-kühlewind|Mirja Kühlewind]] (Person)

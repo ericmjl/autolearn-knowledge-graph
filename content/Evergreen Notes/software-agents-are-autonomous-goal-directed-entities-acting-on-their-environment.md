@@ -37,8 +37,11 @@ For the reader: build the agent as a loop over live external state, where the lo
 
 ## Entities mentioned
 
+- [[Entities/Concept/external-environment|external environment]] (Concept)
+- [[Entities/Concept/external-source|external source]] (Concept)
 - [[Entities/Concept/freshness|Freshness]] (Concept)
 - [[Entities/Concept/loop|loop]] (Concept)
+- [[Entities/Method/interleaved-reasoning|interleaved reasoning]] (Method)
 - [[Entities/Tool/model|model]] (Tool)
 - [[Entities/Dataset/hotpotqa|HotpotQA]] (Dataset)
 - [[Entities/Paper/software-agent|Software agent]] (Paper)

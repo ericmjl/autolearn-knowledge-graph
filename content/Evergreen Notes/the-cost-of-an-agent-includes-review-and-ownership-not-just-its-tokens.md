@@ -32,3 +32,11 @@ Define the acceptance standard with a named reviewer before the trial, budget ru
 ## How it relates
 
 - Extends [[agentic-spend-is-engineered-not-priced-by-the-token|Agentic spend is engineered, not priced by the token]]: Note A builds on Note B’s cost-per-accepted-result framing by adding the review/ownership budget, acceptance standard, and Quarter Rule threshold.
+
+## Entities mentioned
+
+- [[Entities/Concept/quarter-rule|Quarter Rule]] (Concept)
+- [[Entities/Method/abc-framework|ABC Framework]] (Method)
+- [[Entities/Tool/runtime|runtime]] (Tool)
+- [[Entities/Metric/cost-per-accepted-result|cost per accepted result]] (Metric)
+- [[Entities/Metric/cost-per-token|cost per token]] (Metric)

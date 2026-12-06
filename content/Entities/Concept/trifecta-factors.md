@@ -2,6 +2,8 @@
 title: "Trifecta factors"
 ---
 
+Trifecta factors are private-data access, untrusted content, and external communication; staged MCP work splits the pipeline so no single stage holds all three.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

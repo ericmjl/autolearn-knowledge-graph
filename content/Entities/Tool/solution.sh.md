@@ -2,7 +2,7 @@
 title: "solution.sh"
 ---
 
-solution.sh is the default solution script run in the sandbox's working directory, with solution.bat used for Windows sandboxes.
+solution.sh is the default solution script run in the sandbox by verify_solutions(), with solution.bat used for Windows sandboxes.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

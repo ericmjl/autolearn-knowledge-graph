@@ -34,3 +34,12 @@ This extends the sufficiency-gate evergreen rather than duplicating it. That not
 ## Referenced by
 
 - Extended by [[budget-contracts-turn-sufficiency-gates-into-a-termination-condition|Budget contracts turn sufficiency gates into a termination condition]]: Note A builds on Note B's control-flow gate by adding a runtime-owned budget contract, multi-dimensional limits, delegation, and evidence-ledger stopping rules.
+
+## Entities mentioned
+
+- [[Entities/Concept/agentic-rag|Agentic RAG]] (Concept)
+- [[Entities/Concept/max_hops|MAX_HOPS]] (Concept)
+- [[Entities/Concept/short--and-long-term-memory|short- and long-term memory]] (Concept)
+- [[Entities/Concept/sufficiency-gates|Sufficiency gates]] (Concept)
+- [[Entities/Method/standard-rag|Standard RAG]] (Method)
+- [[Entities/Metric/hops-per-query|hops per query]] (Metric)

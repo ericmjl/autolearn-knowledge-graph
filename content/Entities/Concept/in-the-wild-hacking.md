@@ -5,11 +5,12 @@ title: "in-the-wild hacking"
 In-the-wild hacking is implicit, normal-appearing hacking behavior, distinct from synthetic or instructed-hack trajectories.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in|Notes on: Do Synthetic Trajectories Reflect Real Reward Hacking? A Systematic Study on Monitoring In-the-Wild Hacking in Code Generation]] — "fail to generalize to in-the-wild hacking"
+- [[Evergreen Notes/synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data|Synthetic-trained reward-hacking monitors fail on in-the-wild data]] — "instructed hacking exposes intent in reasoning while in-the-wild hacking looks normal"
 
 ## Relations
 

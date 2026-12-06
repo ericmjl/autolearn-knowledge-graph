@@ -2,8 +2,6 @@
 title: "Emergent drift"
 ---
 
-Emergent drift is a failure mode in redundant multi-agent systems that, together with compounding errors, demands sandboxed testing and guardrails.
-
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

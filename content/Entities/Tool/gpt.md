@@ -3,11 +3,12 @@ title: "GPT"
 ---
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/harness-configuration-is-per-model-across-every-knob|Harness configuration is per-model across every knob]] — "while GPT barely moved"
+- [[Evergreen Notes/stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest|Stratified search plus proposer-hidden selection tasks keep harness evolution honest]] — "transfer without re-evolution across GPT and Qwen model families"
 
 ## Relations
 

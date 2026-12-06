@@ -32,3 +32,14 @@ Task properties, not agent count, decide when multi-agent complexity pays. The M
 
 - Extended by [[budget-matched-baselines-and-scaffold-accounting-separate-coordination-gains-from|Budget-matched baselines and scaffold accounting separate coordination gains from sampling effects]]: A builds on B's task-property/baseline-strength boundary and adds scaffold accounting, equal-compute baselines, and an audit protocol.
 - Supported by [[single-agent-reasoning-wins-on-matched-budgets-until-context-degrades|Single-agent reasoning wins on matched budgets until context degrades]]: Both notes independently converge on the same boundary: measure the single-agent baseline first and add coordination only under specific task/context conditions.
+
+## Entities mentioned
+
+- [[Entities/Concept/capability-saturation-threshold|capability-saturation threshold]] (Concept)
+- [[Entities/Concept/independent-agents|independent agents]] (Concept)
+- [[Entities/Method/centralized-coordination|centralized coordination]] (Method)
+- [[Entities/Dataset/plancraft|PlanCraft]] (Dataset)
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)
+- [[Entities/Dataset/terminal-bench|Terminal-Bench]] (Dataset)
+- [[Entities/Organization/google-research|Google Research]] (Organization)
+- [[Entities/Organization/mit-media-lab|MIT Media Lab]] (Organization)

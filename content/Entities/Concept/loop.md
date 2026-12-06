@@ -2,7 +2,7 @@
 title: "loop"
 ---
 
-A loop is a repeating cycle of work whose completion comes from outside the work, and it is only as good as the verifier at each step.
+A loop is the structure that defines an agent, built over live external state where freshness lives, and only as good as the verifier at each step.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

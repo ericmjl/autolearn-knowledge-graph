@@ -2,6 +2,8 @@
 title: "sandboxed simulation"
 ---
 
+Sandboxed simulation is the concrete harness for guardrails demanded before deployment of redundant multi-agent systems.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

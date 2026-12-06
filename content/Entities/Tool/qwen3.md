@@ -2,7 +2,7 @@
 title: "Qwen3"
 ---
 
-Qwen3 is a model used in intra-family backend-verification ladders, safety-regression comparisons, introspection-adapter training, and MuSiQue reasoning evaluations.
+Qwen3 is a model used in routing, reasoning, and safety evaluations, including as a common base for introspection adapters.
 
 **Type:** Tool  
 **Mentioned in:** 6 notes

@@ -5,11 +5,12 @@ title: "capability-saturation threshold"
 A capability-saturation threshold is an empirical threshold, roughly 45% baseline performance, that predicts the sign of multi-agent gains.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab|Notes on: Capable language models can outgrow the benefits of collaboration – MIT Media Lab]] — "an empirical capability-saturation threshold (roughly 45% baseline) predicts the sign of multi-agent gains"
+- [[Evergreen Notes/task-properties-not-agent-count-decide-when-multi-agent-complexity-pays|Task properties, not agent count, decide when multi-agent complexity pays]] — "Baselines above a ~45% capability-saturation threshold predict zero-to-negative gains"
 
 ## Relations
 

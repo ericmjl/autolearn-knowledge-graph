@@ -2,10 +2,10 @@
 title: "Paper entities"
 ---
 
-155 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
+156 Paper entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Paper/ai-agents-that-matter|AI Agents That Matter]] (4): AI Agents That Matter is a paper arguing that current agent benchmarks focus narrowly on accuracy, making state-of-the-art agents needlessly complex and costly.
-- [[Entities/Paper/software-agent|Software agent]] (4): Software agent is a Wikipedia entry that defines a software agent as a program acting for a user or another program with authority to decide appropriate action, and surveys agent types and design issues.
+- [[Entities/Paper/software-agent|Software agent]] (4): Software agent is a program that acts for a user or another program with authority to decide appropriate action; it is autonomous, goal-directed, and persistent.
 - [[Entities/Paper/agent-drift|Agent Drift]] (3): Agent Drift is a paper that defines agent drift as progressive degradation of agent behavior, decision quality, and inter-agent coherence over extended interaction sequences, and proposes the Agent Stability Index and mitigations.
 - [[Entities/Paper/building-effective-agents|Building effective agents]] (3): Anthropic's paper argues that simple, composable patterns beat complex frameworks, recommends starting with the simplest viable solution, and adds complexity only when it demonstrably improves outcomes.
 - [[Entities/Paper/codeagent|CodeAgent]] (3): CodeAgent is an LLM-based agent framework for real-world repository-level code generation, introduced with CodeAgentBench and used to report declining performance on repo-level tasks.
@@ -94,6 +94,7 @@ title: "Paper entities"
 - [[Entities/Paper/how-coding-agents-fail-their-users|How Coding Agents Fail Their Users]] (1): How Coding Agents Fail Their Users is a paper analyzing real coding-agent sessions.
 - [[Entities/Paper/how-to-use-decision-models-for-evals|How To Use Decision Models for Evals]] (1)
 - [[Entities/Paper/innovator-s-dilemma|Innovator's Dilemma]] (1)
+- [[Entities/Paper/internet-draft|Internet-Draft]] (1): An Internet-Draft is a paper by Mirja Kühlewind and Henk Birkholz proposing an architecture for auditing agent-driven interactions on the Internet.
 - [[Entities/Paper/kapoor-et-al.|Kapoor et al.]] (1): Kapoor et al. is a paper arguing that current agent benchmarks narrowly focus on accuracy, leaving agents needlessly complex and costly and leading to mistaken conclusions about where accuracy gains come from.
 - [[Entities/Paper/kimi-k3-study|Kimi K3 study]] (1)
 - [[Entities/Paper/knowing-when-to-stop-the-art-of-making-a-loop-converge|Knowing When to Stop: The Art of Making a Loop Converge]] (1)

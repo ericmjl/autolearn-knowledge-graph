@@ -36,3 +36,18 @@ The evidence is blunt. 97.3% of failed trajectories contain at least one error s
 ## Referenced by
 
 - Extended by [[claim-ledger-auditing-extends-across-agents-through-the-subagent-report|Claim-ledger auditing extends across agents through the subagent report]]: Note A takes Note B's single-trajectory claim-ledger mechanism and extends it across the delegation boundary, with the subagent report as the auditable unit.
+
+## Entities mentioned
+
+- [[Entities/Concept/decisive-failure-story|decisive-failure story]] (Concept)
+- [[Entities/Concept/drift|drift]] (Concept)
+- [[Entities/Concept/hard-split-first-error-detection|hard-split first-error detection]] (Concept)
+- [[Entities/Method/claim-centric-auditing|claim-centric auditing]] (Method)
+- [[Entities/Method/dependency-tracer|Dependency Tracer]] (Method)
+- [[Entities/Method/support-seeker|Support Seeker]] (Method)
+- [[Entities/Tool/qwen-variants|Qwen variants]] (Tool)
+- [[Entities/Dataset/telbench-drift|TELBench/DRIFT]] (Dataset)
+- [[Entities/Metric/aggregate-span-f1|aggregate span F1]] (Metric)
+- [[Entities/Metric/first-error-accuracy|first-error accuracy]] (Metric)
+- [[Entities/Metric/macro-f1|macro-F1]] (Metric)
+- [[Entities/Metric/pass-k|pass@k]] (Metric)

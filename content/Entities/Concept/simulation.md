@@ -2,7 +2,7 @@
 title: "simulation"
 ---
 
-Simulation is the film of behavior over time, contrasted with evaluation as a snapshot against a reference.
+Simulation is the film of behavior over time, used to check what emerges from a swarm's wiring rather than only its parts.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

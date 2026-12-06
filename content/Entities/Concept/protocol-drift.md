@@ -2,7 +2,7 @@
 title: "protocol drift"
 ---
 
-Protocol drift is the semantic drift produced by open-ended, unstructured natural-language interaction, where agents negotiate tasks by contextual inference rather than fixed state machines.
+Protocol drift is the semantic drift that emerges in open-ended, unstructured natural-language interaction among autonomous LLM agents, where agents negotiate via contextual inference instead of fixed state machines and token traffic becomes semantically unintelligible.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

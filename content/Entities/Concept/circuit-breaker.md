@@ -2,7 +2,7 @@
 title: "Circuit breaker"
 ---
 
-A circuit breaker is a control that stops runaway retry spend or systemic failure and triggers fallback or escalation.
+A circuit breaker is a stop condition that halts retries or escalation when a budget is exhausted or a systemic failure is detected.
 
 **Type:** Concept  
 **Also called:** Circuit breakers  

@@ -2,10 +2,10 @@
 title: "CI"
 ---
 
-CI is the continuous-integration gate that runs eval checks and rejects model-swap PRs or fails builds when pass rate drops below the bar or drift cards are too old.
+CI is continuous integration that runs eval gates and checks on pull requests, failing builds when pass rate drops below a bar or drift cards go stale.
 
 **Type:** Tool  
-**Mentioned in:** 5 notes
+**Mentioned in:** 6 notes
 
 ## Notes that mention it
 
@@ -14,6 +14,7 @@ CI is the continuous-integration gate that runs eval checks and rejects model-sw
 - [[Source Notes/notes-on-building-a-golden-eval-dataset-from-production-traffic|Notes on: Building a Golden Eval Dataset from Production Traffic]] — "wiring the set into CI with a refresh cadence"
 - [[Source Notes/notes-on-part-2-evals-as-a-deployment-gate-and-how-to-know-when-they-drift|Notes on: Part 2: Evals as a deployment gate — and how to know when they drift]] — "a single command in CI fails the build when pass rate drops below the bar"
 - [[Evergreen Notes/solvability-verification-gates-a-configured-eval-from-a-trusted-result|Solvability verification gates a configured eval from a trusted result]] — "developers who verify solutions as part of CI would have spotted the break sooner"
+- [[Evergreen Notes/test-scopes-mirror-eval-layers|Test scopes mirror eval layers]] — "wire each layer into CI as a separate step"
 
 ## Relations
 

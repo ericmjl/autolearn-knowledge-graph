@@ -5,7 +5,7 @@ title: "drift"
 Drift is the progressive degradation or shift in behavior, decisions, or eval baselines over time, including data, concept and feature drift, score, slice and calibration drift, and agent drift.
 
 **Type:** Concept  
-**Mentioned in:** 8 notes
+**Mentioned in:** 9 notes
 
 ## Notes that mention it
 
@@ -17,6 +17,7 @@ Drift is the progressive degradation or shift in behavior, decisions, or eval ba
 - [[Source Notes/notes-on-where-do-deep-research-agents-go-wrong-span-level-error-localization-in-agent-trajectories|Notes on: Where Do Deep-Research Agents Go Wrong? Span-Level Error Localization in Agent Trajectories]] — "It then proposes DRIFT, a claim-centric auditing framework"
 - [[Source Notes/notes-on-who-watches-the-judge-calibrating-llm-as-a-judge|Notes on: Who Watches the Judge? Calibrating LLM-as-a-Judge]] — "Drift is not one failure; it is five: model updates"
 - [[Source Notes/notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow|Notes on: Why Did Your LLM Golden Dataset Go Stale? A Maintenance and Sampling Workflow]] — "It detects drift, refreshes representative samples"
+- [[Evergreen Notes/subtle-and-spread-first-mistakes-remain-the-hardest-error-to-localize|Subtle and spread first mistakes remain the hardest error to localize]] — "DRIFT maintains a claim ledger recording when each claim is introduced, when it becomes consequential, and which later spans reuse it"
 
 ## Relations
 

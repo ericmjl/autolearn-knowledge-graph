@@ -2,6 +2,8 @@
 title: "compact()"
 ---
 
+compact() is a call that AutoCompact lets the model proactively invoke at task-phase boundaries, such as after localizing an issue and before making the edit.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

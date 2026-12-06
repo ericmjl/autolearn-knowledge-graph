@@ -32,3 +32,14 @@ Instrument the abstention path as a first-class protocol: taxonomize failures, r
 ## How it relates
 
 - Extends [[recalibrated-judges-hold-on-current-traffic-the-holdout-cannot-certify-hidden-failures|Recalibrated judges hold on current traffic; the holdout cannot certify hidden failures]]: Note A builds on Note B's evaluator-side abstention/input-evidence instinct and adds the EARS curation-and-calibration mechanism and sub-agent scope.
+
+## Entities mentioned
+
+- [[Entities/Concept/reference-free-judge|Reference-free judge]] (Concept)
+- [[Entities/Concept/semantic-correctness|semantic correctness]] (Concept)
+- [[Entities/Method/ears|EARS]] (Method)
+- [[Entities/Method/informed-teacher|informed teacher]] (Method)
+- [[Entities/Tool/e-commerce-bi-assistant|e-commerce BI assistant]] (Tool)
+- [[Entities/Dataset/13.8k-production-interaction-set|13.8K production interaction set]] (Dataset)
+- [[Entities/Dataset/human-annotated-seed-set|human-annotated seed set]] (Dataset)
+- [[Entities/Metric/pass-rate|pass rate]] (Metric)

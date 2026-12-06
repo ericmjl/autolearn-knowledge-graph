@@ -5,7 +5,7 @@ title: "Terminal-Bench"
 Terminal-Bench is a benchmark of tasks used to measure agent performance, with pass rates and task outcomes reported across runs.
 
 **Type:** Dataset  
-**Mentioned in:** 8 notes
+**Mentioned in:** 9 notes
 
 ## Notes that mention it
 
@@ -17,6 +17,7 @@ Terminal-Bench is a benchmark of tasks used to measure agent performance, with p
 - [[Source Notes/notes-on-more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test|Notes on: More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs]] — "under matched iterations the mean difference is -0.042 (-0.017 on SWE-bench Verified, -0.067 on Terminal-Bench)"
 - [[Source Notes/notes-on-paper-page-ventor-qtest-threat-model-driven-verification-of-vendor-hosted-llm-apis|Notes on: Paper page - Ventor-QTest: Threat-Model-Driven Verification of Vendor-Hosted LLM APIs]] — "Terminal-Bench pass rate"
 - [[Source Notes/notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem|Notes on: Your eval suite has a variance problem before it has a score problem]] — "a Terminal-Bench audit found undeserved failures from unspecified script filepaths"
+- [[Evergreen Notes/task-properties-not-agent-count-decide-when-multi-agent-complexity-pays|Task properties, not agent count, decide when multi-agent complexity pays]] — "the threshold matches the sign of the multi-agent effect in 94% of validation configurations on SWE-bench Verified and Terminal-Bench"
 
 ## Relations
 

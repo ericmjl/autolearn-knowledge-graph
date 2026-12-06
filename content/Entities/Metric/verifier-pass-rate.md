@@ -3,11 +3,12 @@ title: "verifier pass rate"
 ---
 
 **Type:** Metric  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/hold-the-held-out-set-untouched-until-the-final-evaluation-never-during-the-loop|Hold the held-out set untouched until the final evaluation, never during the loop]] — "the evolution pool is built from baseline failure mode, baseline score, and verifier pass rate"
+- [[Evergreen Notes/stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest|Stratified search plus proposer-hidden selection tasks keep harness evolution honest]] — "baseline failure-mode, baseline score, and verifier pass rate"
 
 ## Relations
 

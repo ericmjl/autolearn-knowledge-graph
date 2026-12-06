@@ -125,6 +125,7 @@
 - [[notes-on-self-calibrating-eval-the-end-of-manual-threshold-tuning|Self-Calibrating Eval: The End of Manual Threshold Tuning]]
 - [[notes-on-detection-is-not-early-warning-evaluating-token-level-alarms-on-language-model-failures|Detection Is Not Early Warning: Evaluating Token-Level Alarms on Language Model Failures]]
 - [[notes-on-an-architecture-for-auditing-agent-delegation-and-interactions|An Architecture for Auditing Agent Delegation and Interactions]]
+- [[notes-on-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents|LEDGER: Claim-to-Evidence Trace Graphs for Auditing LLM Agents]]
 
 ## Notes
 
@@ -272,6 +273,7 @@
 - [[static-eval-thresholds-decay-self-calibrating-eval-recommends-adjustments-for-human|Static eval thresholds decay; self-calibrating eval recommends adjustments for human approval]]
 - [[response-level-metrics-cannot-tell-which-probes-warn-early|Response-level metrics cannot tell which probes warn early]]
 - [[append-only-delegation-records-make-the-full-agent-chain-auditable|Append-only delegation records make the full agent chain auditable]]
+- [[trace-graphs-make-agent-audit-a-backward-walk-from-claim-to-evidence|Trace graphs make agent audit a backward walk from claim to evidence]]
 
 ## Open questions
 

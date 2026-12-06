@@ -32,3 +32,18 @@ Harness evolution stays trustworthy only when the tasks that steer the search st
 - Extended by [[a-fixed-verifier-goes-stale-as-the-harness-evolves|A fixed verifier goes stale as the harness evolves]]: Note A builds on Note B's proposer-hidden/stratified-selection discipline and adds the verifier-drift/co-evolution gate and the combined two-gate requirement.
 - Extended by [[hold-the-held-out-set-untouched-until-the-final-evaluation-never-during-the-loop|Hold the held-out set untouched until the final evaluation, never during the loop]]: Note A builds on Note B's split by adding the Meta-Harness/ACE-style mechanism and the final-evaluation holdout framing.
 - Extended by [[post-evolution-fine-tuning-must-preserve-the-model-s-planning-fit|Post-evolution fine-tuning must preserve the model's planning fit]]: Note A builds on Note B’s harness-evolution discipline and adds the model-side planning-fit condition and on-policy correction mechanism.
+
+## Entities mentioned
+
+- [[Entities/Concept/harness-evolution|harness evolution]] (Concept)
+- [[Entities/Concept/identity-collision-trap|identity-collision trap]] (Concept)
+- [[Entities/Concept/proposer-hidden-selection-tasks|proposer-hidden selection tasks]] (Concept)
+- [[Entities/Concept/verifier|verifier]] (Concept)
+- [[Entities/Method/meta-harness|Meta-Harness]] (Method)
+- [[Entities/Method/starharness|StarHarness]] (Method)
+- [[Entities/Method/stratified-search|Stratified search]] (Method)
+- [[Entities/Tool/gpt|GPT]] (Tool)
+- [[Entities/Tool/qwen|Qwen]] (Tool)
+- [[Entities/Dataset/itbench|ITBench]] (Dataset)
+- [[Entities/Dataset/terminalbench-2|TerminalBench-2]] (Dataset)
+- [[Entities/Metric/verifier-pass-rate|verifier pass rate]] (Metric)

@@ -2,7 +2,7 @@
 title: "os_type"
 ---
 
-os_type is metadata that selects the solution script for a sandbox: windows uses solution.bat via cmd.exe, while Linux uses solution.sh via bash.
+os_type is metadata that selects the sandbox OS, so Windows sandboxes run solution.bat via cmd.exe instead of solution.sh.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

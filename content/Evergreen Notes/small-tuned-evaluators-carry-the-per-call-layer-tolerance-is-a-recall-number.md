@@ -36,10 +36,14 @@ Run the tuned evaluator on 100% of traffic for the categories where a miss is ir
 ## Entities mentioned
 
 - [[Entities/Concept/golden-set|golden set]] (Concept)
+- [[Entities/Concept/tolerance|tolerance]] (Concept)
+- [[Entities/Concept/traditional-ml-evals|traditional ML evals]] (Concept)
+- [[Entities/Concept/tuned-evaluator|tuned evaluator]] (Concept)
 - [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
 - [[Entities/Tool/claude-opus-5.5|Claude Opus 5.5]] (Tool)
 - [[Entities/Tool/eval-g1|Eval-G1]] (Tool)
 - [[Entities/Tool/frontier-judge|Frontier judge]] (Tool)
 - [[Entities/Tool/gpt-6.1-sol|GPT-6.1 Sol]] (Tool)
+- [[Entities/Tool/splunk-s-evaluation-engine|Splunk's Evaluation Engine]] (Tool)
 - [[Entities/Metric/f1|F1]] (Metric)
 - [[Entities/Metric/recall|recall]] (Metric)

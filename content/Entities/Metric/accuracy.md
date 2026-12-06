@@ -5,7 +5,7 @@ title: "accuracy"
 Accuracy is a measure used to score how well a model, judge, or configuration performs, reported as a percentage.
 
 **Type:** Metric  
-**Mentioned in:** 36 notes
+**Mentioned in:** 37 notes
 
 ## Notes that mention it
 
@@ -45,12 +45,14 @@ Accuracy is a measure used to score how well a model, judge, or configuration pe
 - [[Evergreen Notes/sentence-level-judgments-detect-when-grounded-agents-misread-context|Sentence-level judgments detect when grounded agents misread context]] — "The LLM prompt-based detector scored 0.75 accuracy and 0.94 precision at one LLM call"
 - [[Evergreen Notes/simple-benchmark-scores-overstate-real-world-agent-reliability|Simple benchmark scores overstate real-world agent reliability]] — "current agent benchmarks focus narrowly on accuracy"
 - [[Evergreen Notes/simple-composable-patterns-beat-complex-frameworks|Simple composable patterns beat complex frameworks]] — "current benchmarks and evaluation practices narrowly focus on accuracy"
+- [[Evergreen Notes/sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating|Sufficiency gates, not relevance scores, keep grounded agents from hallucinating]] — "The mechanism is an autorater: a prompted LLM labels each query-context pair sufficient or insufficient, validated against human gold labels at roughly 93% accuracy"
 
 ## Relations
 
 - contrasts with [[Entities/Metric/roc-auc|ROC-AUC]] — "accuracy is too coarse (recall and precision across thresholds, ROC-AUC, PR-AUC, and distribution separation are the right metrics)" ([[Evergreen Notes/per-call-judges-need-risk-calibrated-guardrails-not-just-cheap-evals|Per-call judges need risk-calibrated guardrails, not just cheap evals]])
 - contrasts with [[Entities/Metric/completeness|Completeness]] — "Completeness fails the agent for missing any required claim (extra information passes); Accuracy fails it for including any out-of-scope claim (missing some is acceptable)" ([[Source Notes/notes-on-how-cresta-grades-its-ai-agent-evaluators|Notes on: How Cresta Grades Its AI Agent Evaluators]])
 - measures [[Entities/Method/always-explain-your-reasoning|Always explain your reasoning]] — "Appending 'Always explain your reasoning' to the same prompt boosted performance to 98% accuracy with a single error across the dataset." ([[Source Notes/notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial|Notes on: How to align LLM judge with human labels: a hands-on tutorial]])
+- measures [[Entities/Method/autorater|autorater]] — "The mechanism is an autorater: a prompted LLM labels each query-context pair sufficient or insufficient, validated against human gold labels at roughly 93% accuracy" ([[Evergreen Notes/sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating|Sufficiency gates, not relevance scores, keep grounded agents from hallucinating]])
 - measures [[Entities/Method/band-mechanism|band mechanism]] — "the band mechanism is a cheap calibrated decision model that routes only the uncertain band to a frontier judge, reaching 98.8% accuracy on an easy set at $0.88 per 1,000 profiles with Jev, versus 89.1% for Jev alone and 95.1% for Opus alone" ([[Evergreen Notes/escalation-thresholds-come-from-measured-error-rates-per-score-band|Escalation thresholds come from measured error rates per score band]])
 - measures [[Entities/Method/bert-stochastic-checker|BERT stochastic checker]] — "the BERT stochastic checker scored 0.76 accuracy and 0.90 recall at N+1 calls" ([[Evergreen Notes/sentence-level-judgments-detect-when-grounded-agents-misread-context|Sentence-level judgments detect when grounded agents misread context]])
 - measures [[Entities/Method/chain-of-thought-prompting|Chain-of-thought prompting]] — "Prompting a 540B-parameter language model with just eight chain-of-thought exemplars achieves state-of-the-art accuracy on the GSM8K benchmark of math word problems." ([[Source Notes/notes-on-chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al|Notes on: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)]])

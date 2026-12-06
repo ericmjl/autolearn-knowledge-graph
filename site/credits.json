@@ -1063,6 +1063,13 @@
   "publication": "Wikipedia",
   "date": "2023-03-09"
  },
+ "ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents": {
+  "title": "LEDGER: Claim-to-Evidence Trace Graphs for Auditing LLM Agents",
+  "url": "https://arxiv.org/html/2608.18398",
+  "authors": "Daehong Kim Affiliation Carnegie Mellon University Affiliation Pittsburgh, PA",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "llamafirewall-an-open-source-guardrail-system-for-building-secure-ai-agents": {
   "title": "LlamaFirewall: An open source guardrail system for building secure AI agents",
   "url": "https://arxiv.org/abs/2505.03574",

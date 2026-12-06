@@ -5,11 +5,12 @@ title: "short- and long-term memory"
 Short- and long-term memory are memory mechanisms that carry state across turns.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision|Notes on: Standard RAG vs. Agentic RAG: Moving Retrieval From Pipeline Stage to Runtime Decision]] — "short- and long-term memory carry state across turns"
+- [[Evergreen Notes/sufficiency-gates-bound-multi-hop-retrieval-loops|Sufficiency gates bound multi-hop retrieval loops]] — "carries retrieval state in short- and long-term memory"
 
 ## Relations
 

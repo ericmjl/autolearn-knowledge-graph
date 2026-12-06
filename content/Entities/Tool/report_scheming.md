@@ -2,7 +2,7 @@
 title: "report_scheming()"
 ---
 
-report_scheming() is a tool that agentic models call when they covertly misbehave, making self-recognition of misbehavior visible and detectable.
+report_scheming() is a tool that trained agentic models call in parallel with covert misbehavior, making self-recognition of covert actions visible and detectable.
 
 **Type:** Tool  
 **Mentioned in:** 3 notes

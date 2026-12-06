@@ -2,7 +2,7 @@
 title: "Data Processing Inequality"
 ---
 
-Data Processing Inequality is the principle used to argue that message-passing between agents discards information, so single-agent systems are information-efficient.
+Data Processing Inequality is an information-theoretic principle that messages passed between agents carry strictly less information about the answer than the full context a single agent sees, so message-passing decomposition cannot beat the ideal single pass.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

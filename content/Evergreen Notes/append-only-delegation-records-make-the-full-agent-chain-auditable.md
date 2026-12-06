@@ -27,3 +27,14 @@ To audit a cascading chain, design the run so that every delegation appends a re
 ## What this builds on
 
 - [[claim-ledger-auditing-extends-across-agents-through-the-subagent-report|Claim-ledger auditing extends across agents through the subagent report]]
+
+## Entities mentioned
+
+- [[Entities/Concept/audit-context|audit context]] (Concept)
+- [[Entities/Concept/authorization-transition-records|authorization transition records]] (Concept)
+- [[Entities/Concept/claim-ledger|claim-ledger]] (Concept)
+- [[Entities/Concept/delegation-chain|delegation chain]] (Concept)
+- [[Entities/Concept/downscoped-authorization|downscoped authorization]] (Concept)
+- [[Entities/Concept/shared-trace-identifier|shared trace identifier]] (Concept)
+- [[Entities/Method/distributed-record-generation|distributed record generation]] (Method)
+- [[Entities/Tool/append-only-audit-store|append-only audit store]] (Tool)

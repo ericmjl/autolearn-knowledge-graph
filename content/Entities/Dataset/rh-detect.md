@@ -2,7 +2,7 @@
 title: "RH-Detect"
 ---
 
-RH-Detect is a benchmark that harmonizes reward-hacking-relevant subsets from eleven public datasets (92,761 rows, six behavior categories) into a common schema so detectors can be compared across sources; it evaluates six off-the-shelf models from five families on 5,021 open-ended evaluation units without training.
+RH-Detect is a benchmark that harmonizes reward-hacking-relevant subsets from eleven public datasets into a common schema so detectors can be compared across sources, and evaluates off-the-shelf models on open-ended evaluation units.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes

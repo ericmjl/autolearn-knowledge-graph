@@ -34,6 +34,13 @@ Together with the focused-agents note, the synthesis is that the graph structure
 ## Entities mentioned
 
 - [[Entities/Concept/circuit-breaker|Circuit breaker]] (Concept)
+- [[Entities/Concept/context-loss-across-handoffs|Context loss across handoffs]] (Concept)
+- [[Entities/Concept/coordination-tax|Coordination tax]] (Concept)
+- [[Entities/Concept/endless-loops|Endless loops]] (Concept)
 - [[Entities/Concept/inter-agent-misalignment|Inter-agent misalignment]] (Concept)
 - [[Entities/Concept/role-confusion|Role confusion]] (Concept)
+- [[Entities/Concept/single-well-crafted-agent|Single well-crafted agent]] (Concept)
+- [[Entities/Concept/specialized-agents|Specialized agents]] (Concept)
+- [[Entities/Concept/specification-flaws|Specification flaws]] (Concept)
 - [[Entities/Concept/swarm|swarm]] (Concept)
+- [[Entities/Method/graph-based-visual-analytics|Graph-based visual analytics]] (Method)

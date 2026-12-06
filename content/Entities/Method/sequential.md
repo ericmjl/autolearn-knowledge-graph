@@ -2,6 +2,8 @@
 title: "Sequential"
 ---
 
+Sequential is a multi-agent system architecture among five compared in controlled studies of multi-hop reasoning.
+
 **Type:** Method  
 **Mentioned in:** 2 notes
 

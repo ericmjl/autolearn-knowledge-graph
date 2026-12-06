@@ -5,11 +5,12 @@ title: "ABC Framework"
 The ABC Framework is a method that separates human judgment, shared expert work and routine operations to narrow the role.
 
 **Type:** Method  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-what-does-it-cost-to-run-an-ai-agent-in-production|Notes on: What does it cost to run an AI agent in production?]] — "The ABC Framework separates human judgment, shared expert work and routine operations to narrow the role."
+- [[Evergreen Notes/the-cost-of-an-agent-includes-review-and-ownership-not-just-its-tokens|The cost of an agent includes review and ownership, not just its tokens]] — "the ABC Framework separates human judgment, shared expert work and routine operations"
 
 ## Relations
 

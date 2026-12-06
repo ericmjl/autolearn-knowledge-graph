@@ -2,7 +2,7 @@
 title: "Person entities"
 ---
 
-42 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
+44 Person entities extracted from the wiki's notes. Sorted by how many notes mention them.
 
 - [[Entities/Person/karpathy|Karpathy]] (8)
 - [[Entities/Person/addy-osmani|Addy Osmani]] (5)
@@ -24,6 +24,7 @@ title: "Person entities"
 - [[Entities/Person/eugene-yan|Eugene Yan]] (1)
 - [[Entities/Person/franklin-graesser|Franklin & Graesser]] (1)
 - [[Entities/Person/hamel|Hamel]] (1)
+- [[Entities/Person/henk-birkholz|Henk Birkholz]] (1): Henk Birkholz is a co-author of an Internet-Draft proposing an architecture for auditing agent-driven interactions on the Internet.
 - [[Entities/Person/huang|Huang]] (1): Huang is a person who, with Vishnoi, develops a mathematical framework for the long-run tradeoff of repeated AI assistance.
 - [[Entities/Person/husain|Husain]] (1): Husain is a person associated with three levels of evaluation, unit tests, model/human eval, and A/B testing, kept as separate calls.
 - [[Entities/Person/jason-lemkin|Jason Lemkin]] (1)
@@ -35,6 +36,7 @@ title: "Person entities"
 - [[Entities/Person/li|Li]] (1)
 - [[Entities/Person/matthew-green|Matthew Green]] (1)
 - [[Entities/Person/maya|Maya]] (1)
+- [[Entities/Person/mirja-kühlewind|Mirja Kühlewind]] (1): Mirja Kühlewind is a person who co-authored an Internet-Draft proposing an architecture for auditing agent-driven interactions on the Internet.
 - [[Entities/Person/osmani|Osmani]] (1)
 - [[Entities/Person/randy-olson|Randy Olson]] (1)
 - [[Entities/Person/ranjan-kumar|Ranjan Kumar]] (1)

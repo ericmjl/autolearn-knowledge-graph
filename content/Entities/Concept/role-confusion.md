@@ -2,7 +2,7 @@
 title: "Role confusion"
 ---
 
-Role confusion is a failure mode in which specialist agents drift into generalist behavior when responsibility matrices are missing, defeating the specialization rationale.
+Role confusion is a multi-agent failure mode in which specialist agents drift into generalist behavior, defeating the specialization rationale.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

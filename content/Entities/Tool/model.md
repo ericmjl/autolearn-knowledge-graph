@@ -2,8 +2,6 @@
 title: "model"
 ---
 
-A model is the component that prioritizes the next evidence gap in agentic RAG; the runtime, not the model, owns the budget, tool access and termination.
-
 **Type:** Tool  
 **Mentioned in:** 2 notes
 

@@ -2,6 +2,8 @@
 title: "effective context utilization"
 ---
 
+Effective context utilization is the factor that sets the boundary between a single agent and added coordination under matched compute, rather than agent count or architecture sophistication.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

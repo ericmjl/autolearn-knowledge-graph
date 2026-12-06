@@ -2,7 +2,7 @@
 title: "SAS"
 ---
 
-SAS is single-agent LLM systems, which are information-efficient relative to multi-agent systems because message-passing between agents discards information.
+SAS is the single-agent LLM setting in the SAS-versus-MAS comparison for multi-hop reasoning, argued to be information-efficient because message passing between agents discards information.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

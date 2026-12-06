@@ -2,7 +2,7 @@
 title: "unit tests"
 ---
 
-Unit tests are fast, scoped checks that run on every change and are necessary but insufficient for multi-agent swarms.
+Unit tests are fast, scoped checks that run on every change and prove a system's parts work, but they do not prove that a multi-agent swarm works as a whole.
 
 **Type:** Method  
 **Mentioned in:** 4 notes

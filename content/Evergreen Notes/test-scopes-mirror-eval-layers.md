@@ -34,3 +34,9 @@ An agent loop benefits the same way: a unit-scope check inside the loop, a struc
 ## Referenced by
 
 - Extended by [[purpose-built-small-evaluators-make-product-specific-evals-run-on-every-transaction|Purpose-built small evaluators make product-specific evals run on every transaction]]: Note A builds on Note B's scope/layer structure and adds the product-specific, always-on cost/guardrail mechanism.
+
+## Entities mentioned
+
+- [[Entities/Method/b-testing|A/B testing]] (Method)
+- [[Entities/Method/layered-evals|layered evals]] (Method)
+- [[Entities/Tool/ci|CI]] (Tool)

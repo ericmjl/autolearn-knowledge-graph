@@ -5,12 +5,13 @@ title: "Agentic RAG"
 Agentic RAG is a retrieval approach that defers the retrieval decision to runtime, turning retrieval into an adaptive search policy with a planner, heterogeneous backends, MCP servers, memory, and a sufficiency gate.
 
 **Type:** Concept  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever-hackernoon|Notes on: Agentic RAG Needs a Search Budget: Stop Letting Retrieval Loop Forever \| HackerNoon]] — "Agentic RAG Needs a Search Budget: Stop Letting Retrieval Loop Forever \| HackerNoon"
 - [[Source Notes/notes-on-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision|Notes on: Standard RAG vs. Agentic RAG: Moving Retrieval From Pipeline Stage to Runtime Decision]] — "Agentic RAG defers the retrieval decision to runtime."
+- [[Evergreen Notes/sufficiency-gates-bound-multi-hop-retrieval-loops|Sufficiency gates bound multi-hop retrieval loops]] — "Agentic RAG decomposes the question with ReAct-style next-gap checks"
 
 ## Relations
 

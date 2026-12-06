@@ -2,8 +2,6 @@
 title: "single-token SFT"
 ---
 
-Single-token SFT is a supervised fine-tuning method that raises average per-source AUROC but can regress one source and worsen probability quality.
-
 **Type:** Method  
 **Mentioned in:** 2 notes
 

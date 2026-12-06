@@ -30,3 +30,8 @@ The synthesis point none of the inputs says alone: perceived uplift and realized
 ## How it relates
 
 - Extends [[ai-helps-juniors-on-familiar-work-slows-experienced-engineers|AI helps juniors on familiar work, slows experienced engineers]]: Note A builds on Note B’s junior/expert setting-dependence finding and adds the survey/value/decision-maker synthesis and broader metric recommendation.
+
+## Entities mentioned
+
+- [[Entities/Concept/perception-gaps|perception gaps]] (Concept)
+- [[Entities/Organization/metr|METR]] (Organization)

@@ -2,7 +2,7 @@
 title: "Eval-G1"
 ---
 
-Eval-G1 is a purpose-built small language model used for evaluations and guardrails, scoring and protecting production traffic at a fraction of frontier-judge cost.
+Eval-G1 is a purpose-built small language model that scores and protects production traffic; its small tuned adapters predict one token per verdict.
 
 **Type:** Tool  
 **Mentioned in:** 5 notes

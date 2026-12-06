@@ -2,7 +2,7 @@
 title: "τ-bench"
 ---
 
-τ-bench is a benchmark whose pass^k metric measures agent performance in retail and airline domains.
+τ-bench is a benchmark whose pass^k metric evaluates agents in retail and airline domains, where even strong models score below 25% on pass^8.
 
 **Type:** Dataset  
 **Mentioned in:** 2 notes
