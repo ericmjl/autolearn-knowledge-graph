@@ -5,7 +5,7 @@ title: "GPT-4o"
 GPT-4o is a large language model evaluated on benchmarks and reliability studies, including pairwise vulnerability discrimination, reasoning search, and agent task completion.
 
 **Type:** Tool  
-**Mentioned in:** 20 notes
+**Mentioned in:** 21 notes
 
 ## Notes that mention it
 
@@ -29,6 +29,7 @@ GPT-4o is a large language model evaluated on benchmarks and reliability studies
 - [[Evergreen Notes/purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria|Purpose-built SLM judges beat LLM judges at high volume and stable criteria]] — "roughly 125x cheaper than GPT-4o, matching its F1 (0.95 vs 0.94)"
 - [[Evergreen Notes/reliability-aware-evals-must-score-pass-k-and-end-state-outcomes|Reliability-aware evals must score pass^k and end-state outcomes]] — "the GPT-4o agent fell from under 50% average on 𝜏-retail to about 25% on pass^8"
 - [[Evergreen Notes/set-level-sufficiency-gates-built-from-construction-metadata|Set-level sufficiency gates, built from construction metadata]] — "a GPT-4o judge (0.7284)"
+- [[Evergreen Notes/vendor-reasoning-trace-fixes-leave-the-weakness-class-open|Vendor reasoning-trace fixes leave the weakness class open]] — "the echo to gpt-4.1 and gpt-4o"
 
 ## Relations
 

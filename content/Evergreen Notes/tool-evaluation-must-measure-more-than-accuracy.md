@@ -26,3 +26,16 @@ Tool evaluation must measure more than accuracy, because tools, calls, and conte
 ## How it relates
 
 - Extends [[tool-design-deserves-prompt-engineering-attention|Tool design deserves prompt-engineering attention]]: Note A builds on Note B's claim about tool definitions and joint use strategies, adding a new evaluation condition: measure runtime, call counts, tokens, errors, and verifier-checked outcomes beyond accuracy.
+
+## Entities mentioned
+
+- [[Entities/Concept/accuracy-only-scoring|accuracy-only scoring]] (Concept)
+- [[Entities/Concept/held-out-tasks|held-out tasks]] (Concept)
+- [[Entities/Concept/tokens|tokens]] (Concept)
+- [[Entities/Concept/verifier-checked-outcomes|verifier-checked outcomes]] (Concept)
+- [[Entities/Metric/call-counts|call counts]] (Metric)
+- [[Entities/Metric/errors|errors]] (Metric)
+- [[Entities/Metric/gain|gain]] (Metric)
+- [[Entities/Metric/top-level-accuracy|top-level accuracy]] (Metric)
+- [[Entities/Paper/codeagent|CodeAgent]] (Paper)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)

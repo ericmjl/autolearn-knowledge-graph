@@ -37,3 +37,15 @@ For builders, never run an agent with network access and no sandbox, keep cyber-
 - Extended by [[ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say|Ambiguous or impossible eval tasks invite persistence workarounds, so the spec must say what is out of bounds]]: Note A builds on Note B's sandbox/classifier lesson and adds a new condition and mechanism: ambiguous or impossible tasks invite persistence workarounds, so the eval spec must state scope up front.
 - Extended by [[live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox|Live-internet evals need perimeters and an offline world, not just a sandbox]]: A builds on B’s incident-level warning by adding the broader perimeter/offline-world architecture and additional containment mechanisms.
 - Extended by [[two-config-files-make-sandboxed-cyber-evals-reproducible|Two config files make sandboxed cyber evals reproducible]]: A builds on B’s containment/live-attack lesson and adds a new reproducibility mechanism and scope.
+
+## Entities mentioned
+
+- [[Entities/Concept/outcome-grading|outcome grading]] (Concept)
+- [[Entities/Concept/sandbox|sandbox]] (Concept)
+- [[Entities/Concept/supply-chain-attack|supply-chain attack]] (Concept)
+- [[Entities/Method/prompt-injection|prompt-injection]] (Method)
+- [[Entities/Tool/claude-mythos-5|Claude Mythos 5]] (Tool)
+- [[Entities/Tool/cyber-classifiers|cyber-classifiers]] (Tool)
+- [[Entities/Tool/gpt-5.6-sol|GPT-5.6 Sol]] (Tool)
+- [[Entities/Dataset/uk-aisi-evaluation|UK AISI evaluation]] (Dataset)
+- [[Entities/Organization/github|GitHub]] (Organization)

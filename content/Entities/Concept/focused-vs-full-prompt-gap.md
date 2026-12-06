@@ -2,6 +2,8 @@
 title: "focused-vs-full prompt gap"
 ---
 
+The focused-vs-full prompt gap is a metric that tells you which tokens carry signal.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

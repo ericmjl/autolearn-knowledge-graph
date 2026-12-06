@@ -6,7 +6,7 @@ SWE-Bench Verified is a software-engineering benchmark used to report held-out p
 
 **Type:** Dataset  
 **Also called:** SWE-Bench, SWE-bench, SWE-bench-Verified, SWE-bench-verified  
-**Mentioned in:** 25 notes
+**Mentioned in:** 26 notes
 
 ## Notes that mention it
 
@@ -35,6 +35,7 @@ SWE-Bench Verified is a software-engineering benchmark used to report held-out p
 - [[Source Notes/notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem|Notes on: Your eval suite has a variance problem before it has a score problem]] — "SWE-bench Verified results from mini-SWE-agent 1.x and 2.x are not comparable"
 - [[Evergreen Notes/proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse|Proactive selective compaction beats fixed thresholds on cache reuse]] — "reaches 60.2% resolve on SWE-Bench Verified at 32K"
 - [[Evergreen Notes/task-properties-not-agent-count-decide-when-multi-agent-complexity-pays|Task properties, not agent count, decide when multi-agent complexity pays]] — "the threshold matches the sign of the multi-agent effect in 94% of validation configurations on SWE-bench Verified and Terminal-Bench"
+- [[Evergreen Notes/well-crafted-tool-interfaces-rival-model-choice|Well-crafted tool interfaces rival model choice]] — "Anthropic's fixes, validated on SWE-bench Verified and a web-search bug fixed by description work alone, are description precision"
 
 ## Relations
 

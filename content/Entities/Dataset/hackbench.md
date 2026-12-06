@@ -5,11 +5,12 @@ title: "HackBench"
 HackBench is a benchmark from Meta AI's RAM team that measures how well LLM monitors detect and localize reward hacking in full autoresearch trajectories.
 
 **Type:** Dataset  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents|Notes on: HackBench: Detecting and Localizing Reward Hacking in Autoresearch Agents]] — "HackBench, from Meta AI's RAM team, measures how well LLM monitors detect and localize reward hacking in full autoresearch trajectories."
+- [[Evergreen Notes/trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts|Trajectory monitors catch hack presence but localize it poorly in long rollouts]] — "HackBench fills in the cost side: trajectories run past one million characters and 264 commands"
 
 ## Relations
 

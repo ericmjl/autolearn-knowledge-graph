@@ -2,6 +2,8 @@
 title: "structural coherence"
 ---
 
+Structural coherence is the logical flow in a haystack that consistently hurts performance.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

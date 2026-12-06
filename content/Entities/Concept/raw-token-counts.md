@@ -2,7 +2,7 @@
 title: "raw token counts"
 ---
 
-Raw token counts are a measure that confounds efficiency with workload and model choice, so the same workflow can look unchanged across models even when cost differs.
+Raw token counts are a measure that can mislead efficiency comparisons, because they confound efficiency with workload and model choice.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

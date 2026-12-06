@@ -2,7 +2,7 @@
 title: "holdout"
 ---
 
-Holdout is a reserved set of cases kept separate from training and selection to give an independent measure of real-world quality and reliability.
+Holdout is an untouched set of cases kept separate from development to give an independent measure of real-world quality and reliability.
 
 **Type:** Concept  
 **Mentioned in:** 5 notes

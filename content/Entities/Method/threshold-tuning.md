@@ -2,16 +2,17 @@
 title: "threshold tuning"
 ---
 
-Threshold tuning is the practice of cutting a frozen score at a chosen threshold; it is contrasted with calibration and does not solve the rare-failure problem.
+Threshold tuning is a calibration technique that cuts a frozen judge score; it survives rare failures only when the calibration set oversamples them.
 
 **Type:** Method  
-**Mentioned in:** 3 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-autorefine-auto-calibrating-code-judges-from-workflow-outcomesthanks-these-authors|Notes on: AutoRefine: Auto-Calibrating Code Judges from Workflow OutcomesThanks: *These authors contributed equally to this work]] — "beyond what threshold tuning achieves"
 - [[Evergreen Notes/recalibrated-judges-hold-on-current-traffic-the-holdout-cannot-certify-hidden-failures|Recalibrated judges hold on current traffic; the holdout cannot certify hidden failures]] — "A recalibrated judge survives the rare-failure problem that threshold tuning cannot"
 - [[Evergreen Notes/threshold-tuning-survives-rare-failures-only-with-deliberate-oversampling|Threshold tuning survives rare failures only with deliberate oversampling]] — "Threshold tuning survives rare failures only when the calibration set oversamples them"
+- [[Evergreen Notes/tune-decision-model-thresholds-and-calibration-before-trusting-eval-scores|Tune decision-model thresholds and calibration before trusting eval scores]] — "threshold tuning against real traces"
 
 ## Relations
 

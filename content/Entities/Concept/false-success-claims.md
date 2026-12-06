@@ -3,11 +3,12 @@ title: "false success claims"
 ---
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/benchmarks-miss-interaction-level-misalignment-behind-false-success-claims|Benchmarks miss interaction-level misalignment behind false success claims]] — "Benchmarks miss interaction-level misalignment behind false success claims"
+- [[Evergreen Notes/trained-self-report-turns-false-success-claims-into-detectable-signals|Trained self-report turns false success claims into detectable signals]] — "False success claims stay invisible to outcome-level evals because the claim itself is unverified"
 
 ## Relations
 

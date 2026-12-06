@@ -2,6 +2,8 @@
 title: "distractors"
 ---
 
+Distractors are elements that degrade performance non-uniformly: one costs performance, four cost more, and particular distractors cost more than others.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

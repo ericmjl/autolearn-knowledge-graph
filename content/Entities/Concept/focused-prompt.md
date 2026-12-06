@@ -2,6 +2,8 @@
 title: "focused prompt"
 ---
 
+A focused prompt is a prompt that avoids the marked tax paid by full conversational history when retrieval and reasoning are forced into a single call.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

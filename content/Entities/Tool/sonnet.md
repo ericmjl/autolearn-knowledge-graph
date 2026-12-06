@@ -2,7 +2,7 @@
 title: "Sonnet"
 ---
 
-Sonnet is a model used as a baseline in model-routing and token-efficiency comparisons; it costs roughly $36/mo in the routing example and carries a 1.0x Effective Tokens multiplier.
+Sonnet is a model used as the baseline in model-routing cost comparisons and carries a 1.0x Effective Tokens multiplier.
 
 **Type:** Tool  
 **Mentioned in:** 3 notes

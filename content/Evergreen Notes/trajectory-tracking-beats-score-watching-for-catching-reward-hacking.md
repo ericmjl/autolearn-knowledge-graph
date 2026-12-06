@@ -37,3 +37,18 @@ Test evals by trajectory, not just by score. Run a judge-blind detector over ear
 
 - Extended by [[source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors|Source-stratified validation exposes the false-positive gap in reward-hacking monitors]]: Note A builds on Note B’s temporal-contrast trajectory-tracking idea and adds source stratification, false-positive rates, and post-training/representation re-verification.
 - Extended by [[trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts|Trajectory monitors catch hack presence but localize it poorly in long rollouts]]: A builds on B’s trajectory-tracking claim by adding the localization/reliability ceiling and the need for multiple independent detectors.
+
+## Entities mentioned
+
+- [[Entities/Concept/dual-judge-reward|dual-judge reward]] (Concept)
+- [[Entities/Concept/format-bias-patterns|format-bias patterns]] (Concept)
+- [[Entities/Concept/lexical-and-self-praise-patterns|lexical and self-praise patterns]] (Concept)
+- [[Entities/Concept/reward-hacking|reward hacking]] (Concept)
+- [[Entities/Method/fixed-step-wise-cot-monitors|Fixed step-wise CoT monitors]] (Method)
+- [[Entities/Method/score-watching|score-watching]] (Method)
+- [[Entities/Method/trajectory-tracking|trajectory-tracking]] (Method)
+- [[Entities/Tool/inspect-analyze-compute-and-reason|Inspect, Analyze, Compute, and Reason]] (Tool)
+- [[Entities/Tool/qwen3-4b|Qwen3-4B]] (Tool)
+- [[Entities/Tool/reward-hacking-detection-agent|Reward Hacking Detection Agent]] (Tool)
+- [[Entities/Tool/rhda-plus|RHDA-Plus]] (Tool)
+- [[Entities/Paper/cherrl-study|CHERRL study]] (Paper)

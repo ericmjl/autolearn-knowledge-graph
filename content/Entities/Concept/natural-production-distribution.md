@@ -2,6 +2,8 @@
 title: "natural production distribution"
 ---
 
+The distribution that production labels and an untouched validation holdout reflect, used to grade a judge.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

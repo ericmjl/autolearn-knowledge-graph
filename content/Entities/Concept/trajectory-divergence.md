@@ -3,11 +3,12 @@ title: "trajectory divergence"
 ---
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent|Chain-of-thought monitoring catches hack presence, but training against it hides the intent]] — "keep CoT monitoring as a read-only presence signal alongside trajectory divergence and shortcut-prevalence alarms"
+- [[Evergreen Notes/trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts|Trajectory monitors catch hack presence but localize it poorly in long rollouts]] — "Alarm on a joint signal, trajectory divergence plus shortcut prevalence"
 
 ## Relations
 

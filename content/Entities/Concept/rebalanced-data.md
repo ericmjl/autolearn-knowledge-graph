@@ -2,6 +2,8 @@
 title: "rebalanced data"
 ---
 
+Rebalanced data is the resampled set for rare failures that is used to tune the judge before validation on an untouched holdout.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

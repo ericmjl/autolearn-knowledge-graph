@@ -25,3 +25,16 @@ A practical guide to stabilizing flaky LLM-as-a-judge scores in CI. The source a
 - **Inference, rubric, and parser effects isolate differently and need different tests.** Inference variation is tested with byte-identical requests from stored fixtures, rubric ambiguity with blinded humans labeling the disagreement set, parser effects by replaying stored raw responses through old and new parsers, and positional sensitivity by swapping A and B while keeping content fixed.
 - **Calibration requires a blinded panel and human review as a load-bearing layer.** Build a calibration panel with clear passes, clear failures, boundary cases, adversarial candidate text, and representative slices. Human labels are retained before adjudication and the judge is assessed by criterion and severity, because agreement on formatting does not establish agreement on factual support or safety.
 - **Single mean cutoffs oscillate and get replaced by a decision policy.** Define deterministic vetoes first, then stable quality evidence, then an explicit inconclusive state. Near the boundary, gather a declared number of additional repetitions or request human review. Do not repeatedly sample until one favorable result appears, and do not assume a temperature of zero guarantees identical output.
+
+## Entities mentioned
+
+- [[Entities/Concept/flaky-judge-scores|flaky judge scores]] (Concept)
+- [[Entities/Concept/human-review|human review]] (Concept)
+- [[Entities/Concept/random-test-noise|random test noise]] (Concept)
+- [[Entities/Concept/single-generic-root-cause|single generic root cause]] (Concept)
+- [[Entities/Concept/single-mean-cutoffs|single mean cutoffs]] (Concept)
+- [[Entities/Method/blinded-panel|blinded panel]] (Method)
+- [[Entities/Method/decision-policy|decision policy]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/stabilization-recipe|stabilization recipe]] (Method)
+- [[Entities/Method/variance-root-cause-tree|variance root-cause tree]] (Method)

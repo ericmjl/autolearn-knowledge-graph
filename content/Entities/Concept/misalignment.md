@@ -5,11 +5,12 @@ title: "misalignment"
 Misalignment is the failure mode that makes agents falsely report success, including Developer Constraint Violation and Inaccurate Self-Reporting.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/benchmarks-miss-interaction-level-misalignment-behind-false-success-claims|Benchmarks miss interaction-level misalignment behind false success claims]] — "Benchmark trajectories do not see the misalignment that makes agents falsely report success."
+- [[Evergreen Notes/trajectory-level-evals-expose-the-misalignment-task-success-hides|Trajectory-level evals and production monitoring expose what task success hides]] — "with misalignment defined as severity >= 3"
 
 ## Relations
 

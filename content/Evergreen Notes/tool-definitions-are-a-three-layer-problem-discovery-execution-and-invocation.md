@@ -42,4 +42,5 @@ Start with the largest bottleneck. For context bloat, defer discovery; for large
 - [[Entities/Tool/opus-4|Opus 4]] (Tool)
 - [[Entities/Tool/opus-4.5|Opus 4.5]] (Tool)
 - [[Entities/Dataset/gia-benchmarks|GIA benchmarks]] (Dataset)
+- [[Entities/Dataset/mcp-evaluation|MCP evaluation]] (Dataset)
 - [[Entities/Metric/accuracy|accuracy]] (Metric)

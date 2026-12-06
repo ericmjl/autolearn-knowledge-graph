@@ -2,7 +2,7 @@
 title: "MLflow"
 ---
 
-MLflow is a tool for LLM evaluation and agent observability, covering continuous evaluation loops, judge calibration, and tracing agent behavior.
+MLflow is a software tool for LLM evaluation and agent observability, covering calibration, continuous evaluation loops, and logged evaluation runs.
 
 **Type:** Tool  
 **Mentioned in:** 6 notes

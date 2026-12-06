@@ -6,7 +6,7 @@ LLM-as-a-judge is a method where a language model scores or labels outputs, used
 
 **Type:** Method  
 **Also called:** LLM judge, LLM judges, LLM-as-judge, LLM-as-judge pipeline  
-**Mentioned in:** 55 notes
+**Mentioned in:** 56 notes
 
 ## Notes that mention it
 
@@ -31,6 +31,7 @@ LLM-as-a-judge is a method where a language model scores or labels outputs, used
 - [[Source Notes/notes-on-building-a-golden-eval-dataset-from-production-traffic|Notes on: Building a Golden Eval Dataset from Production Traffic]] — "LLM judges need calibration and seed robustness."
 - [[Source Notes/notes-on-calibration-set-size-for-llm-as-judge-when-50-traces-is-enough-and-when-200-is-mandatory|Notes on: Calibration set size for LLM-as-judge: when 50 traces is enough and when 200 is mandatory]] — "the human-labeled calibration set for an LLM-as-judge does not have a fixed size"
 - [[Source Notes/notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow|Notes on: Continuous LLM Evaluation: A Practical Guide for Production Teams \| MLflow]] — "LLM judges need calibration against human labels before being trusted."
+- [[Source Notes/notes-on-debugging-flaky-llm-as-a-judge-scores-in-ci|Notes on: Debugging Flaky LLM-as-a-Judge Scores in CI]] — "A practical guide to stabilizing flaky LLM-as-a-judge scores in CI."
 - [[Source Notes/notes-on-ears-explanatory-abstention-for-reliable-sub-agent-modeling-in-large-scale-multi-agent|Notes on: EARS: Explanatory Abstention for Reliable Sub-Agent Modeling in Large-Scale Multi-Agent Systems]] — "calibrates LLM-as-a-Judge models iteratively on that seed set"
 - [[Source Notes/notes-on-evaluation-how-do-you-know-any-of-this-is-working|Notes on: Evaluation: how do you know any of this is working?]] — "Answers scored by an LLM judge from one family and re-graded by a juror from another agreed at Krippendorff's alpha = 0.764"
 - [[Source Notes/notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented|Notes on: GAUGE: When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents]] — "When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents"

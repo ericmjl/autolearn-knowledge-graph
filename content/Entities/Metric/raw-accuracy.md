@@ -2,7 +2,7 @@
 title: "raw accuracy"
 ---
 
-Raw accuracy is raw percent agreement, which can flatter a judge when one label dominates.
+Raw accuracy is the plain percent agreement between a judge and the labels; it flatters a judge when one label dominates.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

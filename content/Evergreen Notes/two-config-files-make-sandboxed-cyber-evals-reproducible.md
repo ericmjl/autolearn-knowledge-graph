@@ -36,3 +36,14 @@ Build the eval as a spec, not a script: a two-file structure, a solvability chec
 ## Referenced by
 
 - Extended by [[solvability-verification-gates-a-configured-eval-from-a-trusted-result|Solvability verification gates a configured eval from a trusted result]]: A builds on B’s two-file reproducibility/solvability framing by adding a concrete verify_solutions() mechanism and a CI gate.
+
+## Entities mentioned
+
+- [[Entities/Concept/containment-boundary|containment boundary]] (Concept)
+- [[Entities/Concept/deliberate-variants|deliberate variants]] (Concept)
+- [[Entities/Concept/reproducibility-boundary|reproducibility boundary]] (Concept)
+- [[Entities/Concept/sandbox|sandbox]] (Concept)
+- [[Entities/Concept/solvability-verification|solvability verification]] (Concept)
+- [[Entities/Tool/inspect-cyber|Inspect Cyber]] (Tool)
+- [[Entities/Tool/inspect-platform|Inspect platform]] (Tool)
+- [[Entities/Organization/uk-aisi|UK AISI]] (Organization)

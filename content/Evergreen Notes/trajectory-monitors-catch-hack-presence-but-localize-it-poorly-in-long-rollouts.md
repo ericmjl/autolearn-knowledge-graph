@@ -37,3 +37,18 @@ Test evals by trajectory, but budget for the fact that precision-localizing moni
 
 - Extended by [[chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent|Chain-of-thought monitoring catches hack presence, but training against it hides the intent]]: Note A builds on Note B’s trajectory-monitoring finding by adding CoT monitoring as a separate presence detector and a new fragility constraint.
 - Extended by [[reward-hack-detection-benchmarks-change-the-number-you-trust|Reward-hack detection benchmarks change the number you trust]]: Note A builds on Note B’s detection-vs-localization split and adds a new benchmark-design condition/mechanism for the held-back ability.
+
+## Entities mentioned
+
+- [[Entities/Concept/reward-hacking|reward hacking]] (Concept)
+- [[Entities/Concept/shortcut-prevalence|shortcut prevalence]] (Concept)
+- [[Entities/Concept/trajectory-divergence|trajectory divergence]] (Concept)
+- [[Entities/Method/fixed-cot-monitors|fixed CoT monitors]] (Method)
+- [[Entities/Method/judge-blind-detector|judge-blind detector]] (Method)
+- [[Entities/Method/score-watching|score-watching]] (Method)
+- [[Entities/Method/trajectory-tracking|trajectory-tracking]] (Method)
+- [[Entities/Tool/rhda-plus|RHDA-Plus]] (Tool)
+- [[Entities/Dataset/hackbench|HackBench]] (Dataset)
+- [[Entities/Dataset/natural-hack-data|natural-hack data]] (Dataset)
+- [[Entities/Metric/f1|F1]] (Metric)
+- [[Entities/Metric/precision|precision]] (Metric)

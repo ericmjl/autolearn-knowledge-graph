@@ -30,3 +30,16 @@ Together, the two sources show that the same flexibility that makes unstructured
 
 - Extended by [[high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable|High-level trace patterns, not raw transcripts, make multi-agent coordination auditable]]: Note A builds on Note B’s opacity/verbosity diagnosis and adds the auditable mechanism: typed artifacts, supervisor/independent-scratchpad structure, confidence routing, and concrete audit hooks.
 - Extended by [[independent-oversight-roles-not-shared-visibility-keep-agents-honest|Independent oversight roles, not shared visibility, keep agents honest]]: Note A builds on Note B's opacity/verbosity tradeoff and adds a governance-oversight mechanism and design rule.
+
+## Entities mentioned
+
+- [[Entities/Concept/collaborative-shared-scratchpad-designs|collaborative shared-scratchpad designs]] (Concept)
+- [[Entities/Concept/contextual-inference|contextual inference]] (Concept)
+- [[Entities/Concept/fixed-state-machines|fixed state machines]] (Concept)
+- [[Entities/Concept/global-scratchpad|global scratchpad]] (Concept)
+- [[Entities/Concept/independent-scratchpads|independent scratchpads]] (Concept)
+- [[Entities/Concept/opaque-dialects|opaque dialects]] (Concept)
+- [[Entities/Concept/protocol-drift|protocol drift]] (Concept)
+- [[Entities/Concept/unstructured-natural-language-exchange|unstructured natural-language exchange]] (Concept)
+- [[Entities/Method/supervisor-pattern|Supervisor pattern]] (Method)
+- [[Entities/Tool/langgraph|LangGraph]] (Tool)

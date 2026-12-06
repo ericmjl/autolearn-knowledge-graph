@@ -5,11 +5,12 @@ title: "PostgreSQL"
 PostgreSQL is a storage system used for hierarchical state storage in real time, helping preserve fidelity without violating budgets.
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems|Notes on: Agent Handoff Protocols: 4 Patterns for Multi-AI Systems]] — "Hard token limits per handoff boundary plus hierarchical state storage (Redis, PostgreSQL) in real time preserve fidelity without violating budgets"
+- [[Evergreen Notes/typed-handoff-payloads-validated-at-both-ends-carry-state-without-transcripts|Typed handoff payloads, validated at both ends, carry state without transcripts]] — "Hard token budgeting plus hierarchical state storage in Redis or PostgreSQL prevents 60-80% of failures"
 
 ## Relations
 

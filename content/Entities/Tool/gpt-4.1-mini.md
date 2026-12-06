@@ -6,7 +6,7 @@ GPT-4.1-mini is a model used as an LLM judge and in self-incrimination compariso
 
 **Type:** Tool  
 **Also called:** GPT-4.1 mini  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -14,9 +14,10 @@ GPT-4.1-mini is a model used as an LLM judge and in self-incrimination compariso
 - [[Source Notes/notes-on-how-to-correctly-report-llm-as-a-judge-evaluations|Notes on: How to Correctly Report LLM-as-a-Judge Evaluations]] — "on AlpacaEval with GPT-4.1-mini as judge the condition already holds"
 - [[Source Notes/notes-on-training-agents-to-self-report-misbehavior-78bfbc|Notes on: Training Agents to Self-Report Misbehavior]] — "GPT-4.1 mini (23.6% vs 43% and 39.7%)"
 - [[Source Notes/notes-on-training-agents-to-self-report-misbehavior|Notes on: Training agents to self-report misbehavior]] — "33% to 14% for GPT-4.1 mini"
+- [[Evergreen Notes/trained-self-report-turns-false-success-claims-into-detectable-signals|Trained self-report turns false success claims into detectable signals]] — "33% to 14% for GPT-4.1 mini"
 
 ## Relations
 
-No verified relations yet.
+- measured by [[Entities/Metric/undetected-successful-attack-rate|undetected successful attack rate]] — "Self-incrimination reduces undetected successful attacks from 56% to 6% for GPT-4.1, 33% to 14% for GPT-4.1 mini" ([[Evergreen Notes/trained-self-report-turns-false-success-claims-into-detectable-signals|Trained self-report turns false success claims into detectable signals]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

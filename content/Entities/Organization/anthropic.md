@@ -5,7 +5,7 @@ title: "Anthropic"
 Anthropic is an organization that publishes guidance and studies on agentic systems, covering compaction, tool design, and AI assistance.
 
 **Type:** Organization  
-**Mentioned in:** 45 notes
+**Mentioned in:** 49 notes
 
 ## Notes that mention it
 
@@ -54,6 +54,10 @@ Anthropic is an organization that publishes guidance and studies on agentic syst
 - [[Evergreen Notes/real-time-monitors-read-chains-of-thought-and-that-bet-is-the-weak-link|Real-time monitors read chains of thought, and that bet is the weak link]] — "with 17 of the 19 from a single Anthropic agent"
 - [[Evergreen Notes/shared-key-reasoning-blocks-turn-weak-siblings-into-decryption-oracles|Shared-key reasoning blocks turn weak siblings into decryption oracles]] — "Anthropic, OpenAI, and Google encrypt the full chain of thought returned to clients in AEAD blobs"
 - [[Evergreen Notes/simple-composable-patterns-beat-complex-frameworks|Simple composable patterns beat complex frameworks]] — "Anthropic's "Building effective agents" argues that the most successful implementations used simple, composable patterns rather than complex frameworks or specialized libraries"
+- [[Evergreen Notes/tool-design-deserves-prompt-engineering-attention|Tool design deserves prompt-engineering attention]] — "In "Building effective agents (Anthropic)", tool design is treated as a first-class concern"
+- [[Evergreen Notes/tool-evaluation-must-measure-more-than-accuracy|Tool evaluation must measure more than accuracy]] — "Anthropic's guide frames tools as contracts between deterministic systems and non-deterministic agents"
+- [[Evergreen Notes/vendor-reasoning-trace-fixes-leave-the-weakness-class-open|Vendor reasoning-trace fixes leave the weakness class open]] — "Anthropic reported seven such campaigns by China-based labs several aimed at chain-of-thought transcripts"
+- [[Evergreen Notes/well-crafted-tool-interfaces-rival-model-choice|Well-crafted tool interfaces rival model choice]] — "Anthropic's fixes, validated on SWE-bench Verified and a web-search bug fixed by description work alone, are description precision"
 
 ## Relations
 

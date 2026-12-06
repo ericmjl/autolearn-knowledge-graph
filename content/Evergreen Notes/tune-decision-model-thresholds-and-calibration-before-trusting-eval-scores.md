@@ -36,3 +36,18 @@ Start by writing the binary criteria, saving model scores and labels, then tune 
 
 - Extended by [[fine-tuned-decision-models-improve-request-screening-not-answer-grading|Fine-tuned decision models improve request screening, not answer grading]]: Note A explicitly builds on Note B’s threshold/calibration lesson and adds a new scope condition: request-tuned fine-tunes cannot be treated as covering answer grading.
 - Extended by [[threshold-tuning-survives-rare-failures-only-with-deliberate-oversampling|Threshold tuning survives rare failures only with deliberate oversampling]]: Note A builds on Note B's threshold/calibration loop and adds a new rare-failure condition: oversample failures, tune on rebalanced data, then validate on a natural-distribution holdout.
+
+## Entities mentioned
+
+- [[Entities/Concept/calibration|calibration]] (Concept)
+- [[Entities/Method/per-failure-mode-binary-judges|per-failure-mode binary judges]] (Method)
+- [[Entities/Method/platt-scaling|Platt scaling]] (Method)
+- [[Entities/Method/stratified-cross-validation|Stratified cross-validation]] (Method)
+- [[Entities/Method/threshold-tuning|threshold tuning]] (Method)
+- [[Entities/Tool/clef-flash|Clef Flash]] (Tool)
+- [[Entities/Tool/d1-ultra|d1-ultra]] (Tool)
+- [[Entities/Tool/jev|Jev]] (Tool)
+- [[Entities/Tool/liquid-d1|Liquid d1]] (Tool)
+- [[Entities/Tool/openai-decisions|OpenAI Decisions]] (Tool)
+- [[Entities/Tool/perplexity-decider|Perplexity Decider]] (Tool)
+- [[Entities/Metric/f1|F1]] (Metric)

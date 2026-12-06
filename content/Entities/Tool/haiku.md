@@ -2,7 +2,7 @@
 title: "Haiku"
 ---
 
-Haiku is a smaller verifier model used as a subagent to poll reruns and filter noise from other flaky tests in the suite.
+Haiku is a smaller, cheaper model used as a verifier subagent and assigned a 0.25x effective-token multiplier.
 
 **Type:** Tool  
 **Mentioned in:** 3 notes

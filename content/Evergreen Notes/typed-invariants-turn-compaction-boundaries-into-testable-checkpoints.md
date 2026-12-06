@@ -30,3 +30,14 @@ The synthesis is that the harness boundary and the checkpoint are the same contr
 ## How it relates
 
 - Extends [[compaction-summaries-recycle-instructions-into-trusted-state|Compaction summaries recycle instructions into trusted state]]: Note A builds on Note B’s origin/position-gap account and adds typed invariants, repeated-compaction loss, milestone rebuilds, and monitoring.
+
+## Entities mentioned
+
+- [[Entities/Concept/compaction-boundary|compaction boundary]] (Concept)
+- [[Entities/Concept/event-log|event log]] (Concept)
+- [[Entities/Concept/milestone-boundaries|milestone boundaries]] (Concept)
+- [[Entities/Concept/typed-checkpoints|typed checkpoints]] (Concept)
+- [[Entities/Concept/typed-invariants|typed invariants]] (Concept)
+- [[Entities/Tool/trueforge|TrueForge]] (Tool)
+- [[Entities/Metric/compaction-frequency|compaction frequency]] (Metric)
+- [[Entities/Metric/invariant-failures|invariant failures]] (Metric)

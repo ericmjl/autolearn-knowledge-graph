@@ -2,7 +2,7 @@
 title: "Tool Use Examples"
 ---
 
-Tool Use Examples are sample calls that show usage patterns JSON schemas cannot express, used to improve accuracy on complex parameter handling.
+Tool Use Examples are sample calls that show usage patterns JSON schemas cannot express, carrying conventions that improve complex parameter handling accuracy.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

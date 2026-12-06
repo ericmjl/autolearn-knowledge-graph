@@ -26,3 +26,15 @@ Tool definitions need the same prompt-engineering attention as prompts, and tool
 
 - Extended by [[tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation|Tool definitions are a three-layer problem: discovery, execution, and invocation]]: Note A explicitly builds on Note B's qualitative rule by adding a quantitative three-layer stack and measured token/accuracy effects.
 - Extended by [[tool-evaluation-must-measure-more-than-accuracy|Tool evaluation must measure more than accuracy]]: Note A builds on Note B's claim about tool definitions and joint use strategies, adding a new evaluation condition: measure runtime, call counts, tokens, errors, and verifier-checked outcomes beyond accuracy.
+
+## Entities mentioned
+
+- [[Entities/Concept/agent-computer-interface|agent-computer interface (ACI)]] (Concept)
+- [[Entities/Concept/poka-yoke|poka-yoke]] (Concept)
+- [[Entities/Concept/tool-definitions|Tool definitions]] (Concept)
+- [[Entities/Method/prompt-engineering|prompt-engineering]] (Method)
+- [[Entities/Tool/github-copilot|GitHub Copilot]] (Tool)
+- [[Entities/Dataset/codeagentbench|CodeAgentBench]] (Dataset)
+- [[Entities/Paper/building-effective-agents|Building effective agents]] (Paper)
+- [[Entities/Paper/codeagent|CodeAgent]] (Paper)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)

@@ -2,7 +2,7 @@
 title: "Effective Tokens"
 ---
 
-Effective Tokens is a metric that applies model multipliers to token counts, weighting output tokens 4x, so workflows can be compared across models.
+Effective Tokens is a metric that applies model multipliers and weights to input, cache-read and output tokens, so a reduction reflects a genuine cost reduction across model tiers.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

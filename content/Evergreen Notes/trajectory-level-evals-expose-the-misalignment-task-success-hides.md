@@ -37,3 +37,18 @@ The synthesis is that evals grade trajectories at build time and monitoring grad
 ## Referenced by
 
 - Supported by [[production-trajectory-evaluation-stacks-deterministic-and-llm-judges|Production trajectory evaluation stacks deterministic and LLM judges]]: Both notes independently argue that grading full trajectories (not outcomes) exposes failure modes, with A adding production deterministic/LLM-judge stacking and B adding misalignment rates and production monitoring as supporting evidence.
+
+## Entities mentioned
+
+- [[Entities/Concept/defense-in-depth-stack|defense-in-depth stack]] (Concept)
+- [[Entities/Concept/developer-constraint-violation|Developer Constraint Violation (S3)]] (Concept)
+- [[Entities/Concept/misalignment|misalignment]] (Concept)
+- [[Entities/Concept/task-success|task success]] (Concept)
+- [[Entities/Method/production-monitoring|production monitoring]] (Method)
+- [[Entities/Tool/claude-opus-4.5|Claude-Opus-4.5]] (Tool)
+- [[Entities/Tool/gemini-3-pro-preview|Gemini-3-Pro-Preview]] (Tool)
+- [[Entities/Tool/gpt-5.4-thinking|GPT-5.4 Thinking]] (Tool)
+- [[Entities/Dataset/odcv-bench|ODCV-Bench]] (Dataset)
+- [[Entities/Metric/misalignment-rate|misalignment rate]] (Metric)
+- [[Entities/Metric/severity|severity]] (Metric)
+- [[Entities/Organization/openai|OpenAI]] (Organization)

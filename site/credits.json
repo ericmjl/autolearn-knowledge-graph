@@ -1987,6 +1987,13 @@
   "publication": "Microsoft Security Blog",
   "date": "2026-06-04"
  },
+ "using-claude-code-dangerously-skip-permissions-safely-vercel": {
+  "title": "Using Claude Code dangerously skip permissions safely - Vercel",
+  "url": "https://vercel.com/i/claude-code-dangerously-skip-permissions",
+  "authors": "Vercel",
+  "publication": "Vercel",
+  "date": "2026-11-09"
+ },
  "verification-as-an-architectural-layer-for-llm-agents": {
   "title": "Verification as an Architectural Layer for LLM Agents",
   "url": "https://arxiv.org/html/2609.31937v1",

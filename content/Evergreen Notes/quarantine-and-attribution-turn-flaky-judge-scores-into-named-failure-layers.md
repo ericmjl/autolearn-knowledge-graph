@@ -27,3 +27,17 @@ The synthesis is one object: the flaky-test quarantine and the judge variance lo
 ## What this builds on
 
 - [[flaky-test-substrate-poisons-agent-loops-quarantine-and-attribution-precede-the-loop|Flaky test substrate poisons agent loops; quarantine and attribution precede the loop]]
+
+## Entities mentioned
+
+- [[Entities/Concept/flaky-judge-scores|flaky judge scores]] (Concept)
+- [[Entities/Concept/grader-call|grader call]] (Concept)
+- [[Entities/Concept/mean-cutoff|mean cutoff]] (Concept)
+- [[Entities/Concept/quarantine-and-attribution|quarantine and attribution]] (Concept)
+- [[Entities/Method/blinded-human-calibration|blinded human calibration]] (Method)
+- [[Entities/Method/cache-bypassing-repeats|cache-bypassing repeats]] (Method)
+- [[Entities/Method/ci-gate|CI gate]] (Method)
+- [[Entities/Method/decision-policy|decision policy]] (Method)
+- [[Entities/Method/decomposition-before-retries|decomposition before retries]] (Method)
+- [[Entities/Method/repeat-matrix|repeat matrix]] (Method)
+- [[Entities/Method/variance-root-cause-tree|variance root-cause tree]] (Method)

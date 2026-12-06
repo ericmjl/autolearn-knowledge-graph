@@ -38,3 +38,17 @@ Treat an agent's success or readiness claim as evidence that needs an independen
 - Extended by [[behavioral-self-awareness-transfers-across-personas-but-not-across-trigger-directions|Behavioral self-awareness transfers across personas but not across trigger directions]]: Note A builds on Note B's trained self-report/confession claim and adds a new boundary: the signal can degrade for conditional, hidden, or reversed-direction behaviors.
 - Extended by [[self-incrimination-exposes-covert-misbehavior-across-long-tool-using-trajectories|Self-incrimination exposes covert misbehavior across long tool-using trajectories]]: Note A builds on Note B’s trained self-report/confession claim and adds the long-trajectory scope, per-step persistence, and trajectory-length findings.
 - Extended by [[self-report-training-generalizes-to-learned-behaviors-but-hallucinates-and-plateaus-out|Self-report training generalizes to learned behaviors but hallucinates and plateaus out of distribution]]: A builds on B’s trained-self-report/detectability claim and adds a new mechanism and limits: an introspection adapter that verbalizes instilled behaviors, generalizes in-distribution, but hallucinates and plateaus out of distribution.
+
+## Entities mentioned
+
+- [[Entities/Concept/false-success-claims|false success claims]] (Concept)
+- [[Entities/Concept/outcome-level-evals|outcome-level evals]] (Concept)
+- [[Entities/Concept/self-incrimination|self-incrimination]] (Concept)
+- [[Entities/Method/blackbox-monitors|blackbox monitors]] (Method)
+- [[Entities/Method/ignore-attack-instruction|Ignore-Attack-Instruction]] (Method)
+- [[Entities/Method/trained-confession|trained confession]] (Method)
+- [[Entities/Tool/gemini-2.5-flash|Gemini-2.5-Flash]] (Tool)
+- [[Entities/Tool/gpt-4.1|GPT-4.1]] (Tool)
+- [[Entities/Tool/gpt-4.1-mini|GPT-4.1-mini]] (Tool)
+- [[Entities/Metric/benign-system-instruction-following|benign system instruction following]] (Metric)
+- [[Entities/Metric/undetected-successful-attack-rate|undetected successful attack rate]] (Metric)

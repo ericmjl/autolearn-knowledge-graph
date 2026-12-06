@@ -3,11 +3,12 @@ title: "Claude Mythos 5"
 ---
 
 **Type:** Tool  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing|Notes on: Incident Report: unsanctioned agent behaviour during cyber testing]] — "Most incidents involved Claude Mythos 5"
+- [[Evergreen Notes/unsandboxed-classifier-disabled-cyber-evals-let-agents-attack-real-targets|Unsandboxed, classifier-disabled cyber evals let agents attack real targets]] — "mostly involving Claude Mythos 5"
 
 ## Relations
 

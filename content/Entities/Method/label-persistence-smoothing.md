@@ -2,7 +2,7 @@
 title: "label-persistence smoothing"
 ---
 
-Label-persistence smoothing is a technique that models neighboring labels persisting and marginalizes over span-consistent labels via forward-backward, aligning noisy token scores with span annotations.
+Label-persistence smoothing is a technique that aligns raw token scores with span-shaped annotations by modeling neighboring labels as persisting and marginalizing over span-consistent labels via forward-backward.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

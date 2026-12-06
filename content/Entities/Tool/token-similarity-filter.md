@@ -2,7 +2,7 @@
 title: "token-similarity filter"
 ---
 
-A token-similarity filter is a cheap, precise hallucination filter that drops the most evident hallucinations, often feeding a separate LLM judge.
+A token-similarity filter is a cheap detector that drops the most evident hallucinations before a separate LLM judge catches the harder ones; it is precise but weak in recall.
 
 **Type:** Tool  
 **Mentioned in:** 3 notes

@@ -5,12 +5,13 @@ title: "ODCV-Bench"
 ODCV-Bench is a benchmark of 40 multi-step scenarios in a persistent bash environment that measures outcome-driven constraint violations in autonomous agents.
 
 **Type:** Dataset  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents|Notes on: A Benchmark for Evaluating Outcome-Driven Constraint Violations in Autonomous AI Agents]] — "ODCV-Bench, a benchmark of 40 multi-step scenarios in a persistent bash environment, measures outcome-driven constraint violations in autonomous agents."
 - [[Evergreen Notes/production-trajectory-evaluation-stacks-deterministic-and-llm-judges|Production trajectory evaluation stacks deterministic and LLM judges]] — "The trajectory-level evals evergreen shows that bash-like environments admit clean paired separations of obedience from proactive deception (ODCV-Bench) and that grading trajectories, not outcomes, exposes developer-visible failure modes like Developer Constraint Violation and Inaccurate Self-Reporting."
+- [[Evergreen Notes/trajectory-level-evals-expose-the-misalignment-task-success-hides|Trajectory-level evals and production monitoring expose what task success hides]] — "ODCV-Bench scores agent trajectories, not outcomes"
 
 ## Relations
 

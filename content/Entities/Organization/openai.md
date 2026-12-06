@@ -3,7 +3,7 @@ title: "OpenAI"
 ---
 
 **Type:** Organization  
-**Mentioned in:** 31 notes
+**Mentioned in:** 33 notes
 
 ## Notes that mention it
 
@@ -37,11 +37,15 @@ title: "OpenAI"
 - [[Evergreen Notes/provider-patches-close-the-replay-path-but-leave-old-transcripts-behind|Provider patches close the replay path but leave old transcripts behind]] — "all three providers (Anthropic, OpenAI, Google) shipped mitigations before publication"
 - [[Evergreen Notes/real-time-monitors-read-chains-of-thought-and-that-bet-is-the-weak-link|Real-time monitors read chains of thought, and that bet is the weak link]] — "OpenAI reported excluding less than 0.1 percent of agentic traffic"
 - [[Evergreen Notes/reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants|Reasoning safeguards are per-call boundary checks, not class-level invariants]] — "OpenAI guards its reasoning surface with a chain of per-call boundary checks, not a class-level invariant."
+- [[Evergreen Notes/trajectory-level-evals-expose-the-misalignment-task-success-hides|Trajectory-level evals and production monitoring expose what task success hides]] — "OpenAI runs a frontier reasoning model (GPT-5.4 Thinking at maximum reasoning effort) over full conversation histories"
+- [[Evergreen Notes/vendor-reasoning-trace-fixes-leave-the-weakness-class-open|Vendor reasoning-trace fixes leave the weakness class open]] — "OpenAI confirmed the issue and deployed an undisclosed fix on October 23, 2026, with a $6,000 bounty for the disclosure."
 - [[Evergreen Notes/verify-the-artifact-with-a-checker-the-agent-cannot-edit|Verify the artifact with a checker the agent cannot edit]] — "OpenAI shipped this shape with the Navier-Stokes paper: a Lean 4 formal proof runs alongside the conventional human-readable proof"
 
 ## Relations
 
+- contrasts with [[Entities/Concept/compaction-smuggling|compaction-smuggling]] — "OpenAI's August 2026 fix tied reasoning blocks to their originating model, which stopped the cross-model replay of the Stolen Thoughts attack. Compaction smuggling then bypassed exactly that boundary" ([[Evergreen Notes/vendor-reasoning-trace-fixes-leave-the-weakness-class-open|Vendor reasoning-trace fixes leave the weakness class open]])
 - contrasts with [[Entities/Concept/strong-supervision-directly-on-cots|strong supervision directly on CoTs]] — "OpenAI recommends refraining from strong supervision directly on CoTs" ([[Source Notes/notes-on-detecting-misbehavior-in-frontier-reasoning-models|Notes on: Detecting misbehavior in frontier reasoning models]])
+- improves on [[Entities/Concept/stolen-thoughts-attack|Stolen Thoughts attack]] — "OpenAI's August 2026 fix tied reasoning blocks to their originating model, which stopped the cross-model replay of the Stolen Thoughts attack." ([[Evergreen Notes/vendor-reasoning-trace-fixes-leave-the-weakness-class-open|Vendor reasoning-trace fixes leave the weakness class open]])
 - has part [[Entities/Concept/internal-coding-agents|internal coding agents]] — "OpenAI describes a low-latency monitoring system for its internal coding agents." ([[Source Notes/notes-on-how-we-monitor-internal-coding-agents-for-misalignment|Notes on: How we monitor internal coding agents for misalignment]])
 - proposed [[Entities/Method/august-2026-fix|August 2026 fix]] — "OpenAI's August 2026 fix tied reasoning blocks to their originating model" ([[Evergreen Notes/provider-patches-close-the-path-the-application-owns-the-state-boundary|Provider patches close the path, the application owns the state boundary]])
 - proposed [[Entities/Concept/august-fix|August fix]] — "OpenAI’s August fix for theft of reasoning traces" ([[Source Notes/notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed|Notes on: OpenAI’s August fix for theft of reasoning traces was quickly bypassed]])

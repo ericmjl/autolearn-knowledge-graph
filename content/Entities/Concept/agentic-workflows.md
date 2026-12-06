@@ -2,7 +2,7 @@
 title: "agentic workflows"
 ---
 
-Agentic workflows are orchestrated agent setups that trade latency and token cost for better task performance.
+Agentic workflows are workflows that add orchestration, tool use, review and surrounding systems around the model, trading latency and token cost for better task performance.
 
 **Type:** Concept  
 **Mentioned in:** 4 notes

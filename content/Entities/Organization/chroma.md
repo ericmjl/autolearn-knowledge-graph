@@ -2,6 +2,8 @@
 title: "Chroma"
 ---
 
+Chroma is an organization whose technical report evaluates frontier and open-weights LLMs across needle-in-a-haystack extensions, a conversational memory benchmark (LongMemEval), and a synthetic repeated-words replication task, and whose context-rot report provides a measurement instrument for how input length affects performance.
+
 **Type:** Organization  
 **Mentioned in:** 2 notes
 

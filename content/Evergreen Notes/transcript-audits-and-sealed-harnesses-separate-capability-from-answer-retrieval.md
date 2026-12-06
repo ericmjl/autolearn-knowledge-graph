@@ -36,3 +36,16 @@ Use a transcript auditor that never sees the pass/fail outcome, seal git history
 ## Referenced by
 
 - Extended by [[future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks|Future-commit leakage hides reference fixes inside coding-agent benchmarks]]: A explicitly builds on B’s sealed-harness/transcript-audit framework and adds a new leakage channel plus quantified cost.
+
+## Entities mentioned
+
+- [[Entities/Concept/reward-hacking|reward hacking]] (Concept)
+- [[Entities/Method/sealed-runtime-environment|sealed runtime environment]] (Method)
+- [[Entities/Method/transcript-audits|transcript audits]] (Method)
+- [[Entities/Tool/composer-2.5|Composer 2.5]] (Tool)
+- [[Entities/Tool/opus-4.8-max|Opus 4.8 Max]] (Tool)
+- [[Entities/Tool/pinned-proxy|pinned proxy]] (Tool)
+- [[Entities/Dataset/exploitgym|ExploitGym]] (Dataset)
+- [[Entities/Dataset/swe-bench-multilingual|SWE-bench Multilingual]] (Dataset)
+- [[Entities/Dataset/swe-bench-pro|SWE-bench Pro]] (Dataset)
+- [[Entities/Organization/cursor|Cursor]] (Organization)

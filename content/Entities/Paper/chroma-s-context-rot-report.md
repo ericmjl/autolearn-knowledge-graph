@@ -2,6 +2,8 @@
 title: "Chroma's context-rot report"
 ---
 
+Chroma's context-rot report is a paper whose measurement instrument holds task complexity constant and varies input length, finding that tasks near-perfectly solved on about 300-token focused inputs collapse on roughly 113k-token full inputs across Claude, GPT, Gemini, and Qwen families.
+
 **Type:** Paper  
 **Mentioned in:** 1 note
 

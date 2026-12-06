@@ -32,3 +32,18 @@ Instrument handoff contracts before adding a second agent: declare the schema, b
 ## How it relates
 
 - Extends [[high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable|High-level trace patterns, not raw transcripts, make multi-agent coordination auditable]]: Note A builds on Note B’s auditability rule and adds concrete contract requirements.
+
+## Entities mentioned
+
+- [[Entities/Concept/hierarchical-state-storage|Hierarchical state storage]] (Concept)
+- [[Entities/Concept/multi-agent-coordination|multi-agent coordination]] (Concept)
+- [[Entities/Concept/naive-context-passing|Naive context passing]] (Concept)
+- [[Entities/Concept/typed-payload|typed payload]] (Concept)
+- [[Entities/Concept/typed-schema|typed schema]] (Concept)
+- [[Entities/Method/python-pickle-deserialization|Python pickle deserialization]] (Method)
+- [[Entities/Method/structured-baton-pass-contract|structured baton-pass contract]] (Method)
+- [[Entities/Tool/crewai|CrewAI]] (Tool)
+- [[Entities/Tool/langgraph|LangGraph]] (Tool)
+- [[Entities/Tool/postgresql|PostgreSQL]] (Tool)
+- [[Entities/Tool/pydantic|Pydantic]] (Tool)
+- [[Entities/Tool/redis|Redis]] (Tool)

@@ -35,3 +35,18 @@ The takeaway from the Xint disclosure: any server-side step that reads decrypted
 ## Referenced by
 
 - Extended by [[reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants|Reasoning safeguards are per-call boundary checks, not class-level invariants]]: Note A builds on Note B’s attack-side observation by adding the per-call boundary-check/class-invariant framing and broader containment model.
+
+## Entities mentioned
+
+- [[Entities/Concept/chain-of-thought-transcripts|chain-of-thought transcripts]] (Concept)
+- [[Entities/Concept/compaction-smuggling|compaction-smuggling]] (Concept)
+- [[Entities/Concept/decryption-oracle|decryption oracle]] (Concept)
+- [[Entities/Concept/reasoning-tokens|reasoning tokens]] (Concept)
+- [[Entities/Concept/stolen-thoughts-attack|Stolen Thoughts attack]] (Concept)
+- [[Entities/Tool/gpt-4.1|GPT-4.1]] (Tool)
+- [[Entities/Tool/gpt-4o|GPT-4o]] (Tool)
+- [[Entities/Paper/cso-report|CSO report]] (Paper)
+- [[Entities/Paper/xint-disclosure|Xint disclosure]] (Paper)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Organization/openai|OpenAI]] (Organization)
+- [[Entities/Organization/xint|Xint]] (Organization)

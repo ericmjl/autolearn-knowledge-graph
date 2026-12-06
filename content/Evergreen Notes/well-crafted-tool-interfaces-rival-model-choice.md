@@ -34,3 +34,11 @@ Start with tool design as prompt engineering under version control: one tool per
 ## Referenced by
 
 - Extended by [[held-out-tool-tests-not-end-to-end-scores-prove-tool-selection-quality|Held-out tool tests, not end-to-end scores, prove tool-selection quality]]: Note A builds on Note B’s claim about tool surfaces by adding a concrete held-out/sentinel measurement layer around that surface.
+
+## Entities mentioned
+
+- [[Entities/Concept/model-choice|model choice]] (Concept)
+- [[Entities/Method/first-call-selection-evals|first-call selection evals]] (Method)
+- [[Entities/Method/prompt-engineering|prompt-engineering]] (Method)
+- [[Entities/Dataset/swe-bench-verified|SWE-Bench Verified]] (Dataset)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)

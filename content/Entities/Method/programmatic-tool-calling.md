@@ -2,7 +2,7 @@
 title: "Programmatic Tool Calling"
 ---
 
-Programmatic Tool Calling is a method for orchestrating agent tool use through code instead of natural-language round-trips; it cuts average token use and improves internal knowledge retrieval and GIA benchmarks.
+Programmatic Tool Calling is a method that orchestrates tool use through code instead of natural-language round-trips, keeping intermediate results out of context.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

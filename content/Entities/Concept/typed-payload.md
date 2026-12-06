@@ -5,11 +5,12 @@ title: "typed payload"
 A typed payload is structured input passed between agents instead of free-form chat history, used with typed contracts and deterministic validation before a handoff.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-multi-agent-handoff-patterns-that-actually-work|Notes on: Multi-Agent Handoff Patterns That Actually Work]] — "Lost-in-handoff causes are free-form chat history instead of a typed payload"
+- [[Evergreen Notes/typed-handoff-payloads-validated-at-both-ends-carry-state-without-transcripts|Typed handoff payloads, validated at both ends, carry state without transcripts]] — "a structured baton-pass contract (agent B consumes a typed payload as data, never the chat history) lets information move between stages without transcript bloat"
 
 ## Relations
 

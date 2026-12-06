@@ -2,6 +2,8 @@
 title: "chance-corrected kappa"
 ---
 
+Chance-corrected kappa is a metric used to measure judge agreement without the flattering effect of raw agreement.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

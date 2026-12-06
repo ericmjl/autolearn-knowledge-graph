@@ -35,5 +35,12 @@ Use a token-level reference-delta detector when long-form RAG output mixes faith
 
 ## Entities mentioned
 
+- [[Entities/Method/answer-level-aggregation|answer-level aggregation]] (Method)
 - [[Entities/Method/cortex|CORTEX]] (Method)
 - [[Entities/Method/label-persistence-smoothing|label-persistence smoothing]] (Method)
+- [[Entities/Method/max-pooling|max-pooling]] (Method)
+- [[Entities/Method/paired-counterfactual-view|paired counterfactual view]] (Method)
+- [[Entities/Method/sentence-level-judges|sentence-level judges]] (Method)
+- [[Entities/Method/stochastic-regeneration-checkers|stochastic-regeneration checkers]] (Method)
+- [[Entities/Method/token-level-reference-deltas|token-level reference deltas]] (Method)
+- [[Entities/Tool/separate-open-weight-llm|separate open-weight LLM]] (Tool)

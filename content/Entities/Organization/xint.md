@@ -5,13 +5,14 @@ title: "Xint"
 Xint is an organization that discovered and published compaction-smuggling attacks against frontier OpenAI models, bypassing mitigations for reasoning-trace theft.
 
 **Type:** Organization  
-**Mentioned in:** 3 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-openai-compaction-smuggling-reasoning-trace-exposure-fix-status-and-agent-security|Notes on: OpenAI Compaction Smuggling: Reasoning-Trace Exposure, Fix Status and Agent Security]] — "Xint's October 26, 2026 compaction-smuggling disclosure"
 - [[Source Notes/notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed|Notes on: OpenAI’s August fix for theft of reasoning traces was quickly bypassed]] — "Xint published a compaction-smuggling attack"
 - [[Source Notes/notes-on-stealing-openai-reasoning-traces-via-compaction-smuggling-xint-blog-insights-from|Notes on: Stealing OpenAI Reasoning Traces via Compaction Smuggling - Xint Blog \| Insights from Offensive Security Researchers]] — "In August 2026, Xint discovered compaction smuggling"
+- [[Evergreen Notes/vendor-reasoning-trace-fixes-leave-the-weakness-class-open|Vendor reasoning-trace fixes leave the weakness class open]] — "The Xint source adds the operational details the earlier report lacked."
 
 ## Relations
 

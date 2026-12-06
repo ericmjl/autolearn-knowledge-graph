@@ -2,7 +2,7 @@
 title: "false-negative rates"
 ---
 
-False-negative rates are a metric for missed detections, used to quantify misses on open-ended traffic and long-context probe performance.
+False-negative rates are measures of how often a check misses a real failure or signal, used in monitoring, probes, and threshold tuning.
 
 **Type:** Metric  
 **Also called:** False-negative rate, false-negative rate  

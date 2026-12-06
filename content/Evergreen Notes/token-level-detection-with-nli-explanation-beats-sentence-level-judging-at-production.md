@@ -29,9 +29,13 @@ Token-level detection with an NLI explanation layer beats sentence-level LLM jud
 
 ## Entities mentioned
 
+- [[Entities/Concept/intrinsic-hallucinations|intrinsic hallucinations]] (Concept)
 - [[Entities/Concept/token-level-detection|token-level detection]] (Concept)
 - [[Entities/Method/bert-stochastic-checker|BERT stochastic checker]] (Method)
 - [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/nli-layer|NLI layer]] (Method)
+- [[Entities/Method/sentence-level-llm-judging|sentence-level LLM judging]] (Method)
+- [[Entities/Tool/sentinel-modernbert-classifier|Sentinel ModernBERT classifier]] (Tool)
 - [[Entities/Tool/token-similarity-filter|token-similarity filter]] (Tool)
 - [[Entities/Metric/accuracy|accuracy]] (Metric)
 - [[Entities/Metric/f1|F1]] (Metric)

@@ -5,7 +5,7 @@ title: "precision"
 Precision is a metric used to score how often a flagged or predicted case is correct; it is reported for probes, judges, detectors, and localization, and is traded against recall.
 
 **Type:** Metric  
-**Mentioned in:** 8 notes
+**Mentioned in:** 9 notes
 
 ## Notes that mention it
 
@@ -17,6 +17,7 @@ Precision is a metric used to score how often a flagged or predicted case is cor
 - [[Source Notes/notes-on-how-to-build-agent-evals-from-traces|Notes on: How to build agent evals from traces]] — "calibrates LLM judges against human-labeled reference sets with precision, recall, and coverage"
 - [[Evergreen Notes/sentence-level-judgments-detect-when-grounded-agents-misread-context|Sentence-level judgments detect when grounded agents misread context]] — "The LLM prompt-based detector scored 0.75 accuracy and 0.94 precision at one LLM call"
 - [[Evergreen Notes/token-level-detection-with-nli-explanation-beats-sentence-level-judging-at-production|Token-level detection with NLI explanation beats sentence-level judging at production volume]] — "a separate LLM judge (0.75 accuracy, 0.94 precision at one call) catching the harder ones"
+- [[Evergreen Notes/trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts|Trajectory monitors catch hack presence but localize it poorly in long rollouts]] — "the recall leader over-flagged at 54.84 precision"
 
 ## Relations
 

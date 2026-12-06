@@ -2,6 +2,8 @@
 title: "confusion matrix"
 ---
 
+A confusion matrix is the detailed breakdown read instead of the summary, showing whether a judge errs toward false passes or false failures.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

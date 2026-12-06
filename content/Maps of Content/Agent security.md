@@ -63,6 +63,7 @@
 - [[notes-on-llamafirewall-an-open-source-guardrail-system-for-building-secure-ai-agents|LlamaFirewall: An open source guardrail system for building secure AI agents]]
 - [[notes-on-can-compaction-summaries-be-trusted|Can compaction summaries be trusted?]]
 - [[notes-on-an-architecture-for-auditing-agent-delegation-and-interactions|An Architecture for Auditing Agent Delegation and Interactions]]
+- [[notes-on-using-claude-code-dangerously-skip-permissions-safely-vercel|Using Claude Code dangerously skip permissions safely - Vercel]]
 
 ## Notes
 
@@ -126,6 +127,7 @@
 - [[taint-and-a-capability-gate-are-the-handoff-control-for-untrusted-stages|Taint and a capability gate are the handoff control for untrusted stages]]
 - [[per-agent-calibration-needs-a-real-time-final-layer-guardrail-monitor|Per-agent calibration needs a real-time final-layer guardrail monitor]]
 - [[append-only-delegation-records-make-the-full-agent-chain-auditable|Append-only delegation records make the full agent chain auditable]]
+- [[unattended-bypass-mode-holds-only-when-egress-and-credentials-live-outside-the-sandbox|Unattended bypass mode holds only when egress and credentials live outside the sandbox]]
 
 ## Open questions
 
