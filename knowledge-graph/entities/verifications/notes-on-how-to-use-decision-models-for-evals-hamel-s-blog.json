@@ -1,0 +1,150 @@
+{
+ "note": "notes-on-how-to-use-decision-models-for-evals-hamel-s-blog",
+ "verifier_version": "v2",
+ "candidates": 17,
+ "prompt_tokens": 1775,
+ "completion_tokens": 2161,
+ "reasoning_tokens": 1532,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 33.7,
+ "completion_tokens_all": 2161,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "How To Use Decision Models for Evals",
+   "relation": "proposed_by",
+   "target": "Hamel",
+   "verdict": "co_mention",
+   "reason": "Title/blog attribution only; no explicit introduction by Hamel."
+  },
+  {
+   "id": 1,
+   "source": "decision models",
+   "relation": "contrasts_with",
+   "target": "LLM judges",
+   "verdict": "supported",
+   "reason": "Decision models are explicitly low-cost alternatives to LLM judges."
+  },
+  {
+   "id": 2,
+   "source": "decision models",
+   "relation": "evaluated_on",
+   "target": "apartment-leasing traces",
+   "verdict": "supported",
+   "reason": "Decision models are evaluated using 100 apartment-leasing traces."
+  },
+  {
+   "id": 3,
+   "source": "decision models",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "They compare F1 for decision models."
+  },
+  {
+   "id": 4,
+   "source": "OpenAI Decisions",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "OpenAI Decisions is reported as highest F1."
+  },
+  {
+   "id": 5,
+   "source": "OpenAI Decisions",
+   "relation": "measured_by",
+   "target": "cost",
+   "verdict": "supported",
+   "reason": "Cost is reported as ~4.5x Perplexity's cost."
+  },
+  {
+   "id": 6,
+   "source": "calibration",
+   "relation": "uses",
+   "target": "Platt scaling",
+   "verdict": "supported",
+   "reason": "Calibration is done via Platt scaling."
+  },
+  {
+   "id": 7,
+   "source": "Hamel Husain",
+   "relation": "uses",
+   "target": "apartment-leasing traces",
+   "verdict": "supported",
+   "reason": "Hamel Husain evaluates using apartment-leasing traces."
+  },
+  {
+   "id": 8,
+   "source": "Jev",
+   "relation": "part_of",
+   "target": "decision models",
+   "verdict": "co_mention",
+   "reason": "Jev is listed as an example, not a component."
+  },
+  {
+   "id": 9,
+   "source": "Decider",
+   "relation": "part_of",
+   "target": "decision models",
+   "verdict": "co_mention",
+   "reason": "Decider is listed as an example, not a component."
+  },
+  {
+   "id": 10,
+   "source": "d1",
+   "relation": "part_of",
+   "target": "decision models",
+   "verdict": "co_mention",
+   "reason": "d1 is listed as an example, not a component."
+  },
+  {
+   "id": 11,
+   "source": "Clef",
+   "relation": "part_of",
+   "target": "decision models",
+   "verdict": "co_mention",
+   "reason": "Clef is listed as an example, not a component."
+  },
+  {
+   "id": 12,
+   "source": "Decider",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Decider reached F1 0.79."
+  },
+  {
+   "id": 13,
+   "source": "Decider",
+   "relation": "contrasts_with",
+   "target": "OpenAI Decisions",
+   "verdict": "supported",
+   "reason": "Decider and OpenAI Decisions are compared with while."
+  },
+  {
+   "id": 14,
+   "source": "binary pass/fail evals",
+   "relation": "contrasts_with",
+   "target": "broad classifiers",
+   "verdict": "supported",
+   "reason": "Binary pass/fail evals beat broad classifiers."
+  },
+  {
+   "id": 15,
+   "source": "OpenAI Decisions",
+   "relation": "uses",
+   "target": "GPT-6 Luna",
+   "verdict": "supported",
+   "reason": "Quote explicitly states OpenAI Decisions uses GPT-6 Luna."
+  },
+  {
+   "id": 16,
+   "source": "decision models",
+   "relation": "contrasts_with",
+   "target": "LLMs",
+   "verdict": "supported",
+   "reason": "Decision models are set against LLMs with matching/pull-ahead contrast."
+  }
+ ]
+}

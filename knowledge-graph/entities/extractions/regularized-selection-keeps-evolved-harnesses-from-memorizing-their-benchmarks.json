@@ -1,0 +1,130 @@
+{
+ "note": "regularized-selection-keeps-evolved-harnesses-from-memorizing-their-benchmarks",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "364605c056a11666",
+ "extracted_at": "2026-12-05T19:20:14-05:00",
+ "prompt_tokens": 1616,
+ "completion_tokens": 5379,
+ "reasoning_tokens": 4505,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 104.7,
+ "completion_tokens_all": 5379,
+ "entities": [
+  {
+   "name": "RRSI",
+   "type": "Method",
+   "quote": "RRSI leaves the open harness edit space, prompts, control flow, tools, memory, and context management, fully editable while constraining the search through it"
+  },
+  {
+   "name": "Harness evolution",
+   "type": "Concept",
+   "quote": "Harness evolution overfits when reused feedback is converted into permanent harness state without discipline"
+  },
+  {
+   "name": "Terminal-Bench 2.1",
+   "type": "Dataset",
+   "quote": "6.0 points on Terminal-Bench 2.1"
+  },
+  {
+   "name": "EngDesign",
+   "type": "Dataset",
+   "quote": "4.9 on EngDesign"
+  },
+  {
+   "name": "Harvey LAB",
+   "type": "Dataset",
+   "quote": "1.1 on Harvey LAB on the evolve split"
+  },
+  {
+   "name": "Meta-Harness",
+   "type": "Method",
+   "quote": "Meta-Harness adding only 0.9 OOD"
+  },
+  {
+   "name": "Gemini 3.5 Flash",
+   "type": "Tool",
+   "quote": "a harness evolved with Gemini 3.5 Flash"
+  },
+  {
+   "name": "Gemini 3.1 Flash Lite",
+   "type": "Tool",
+   "quote": "improved the smaller Gemini 3.1 Flash Lite from 11.2 to 14.6"
+  },
+  {
+   "name": "steps per trial",
+   "type": "Concept",
+   "quote": "26.3 steps per trial against 27.3 to 34.6 for prior methods"
+  },
+  {
+   "name": "policy tokens",
+   "type": "Concept",
+   "quote": "roughly 30% fewer policy tokens than unregularized evolution"
+  }
+ ],
+ "relations": [
+  {
+   "source": "RRSI",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "quote": "RRSI's measurements show what that discipline buys: 6.0 points on Terminal-Bench 2.1",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports RRSI measurements on Terminal-Bench 2.1."
+  },
+  {
+   "source": "RRSI",
+   "relation": "evaluated_on",
+   "target": "EngDesign",
+   "quote": "RRSI's measurements show what that discipline buys: 6.0 points on Terminal-Bench 2.1, 4.9 on EngDesign",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports RRSI measurements on EngDesign."
+  },
+  {
+   "source": "RRSI",
+   "relation": "evaluated_on",
+   "target": "Harvey LAB",
+   "quote": "RRSI's measurements show what that discipline buys: 6.0 points on Terminal-Bench 2.1, 4.9 on EngDesign, and 1.1 on Harvey LAB",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports RRSI measurements on Harvey LAB."
+  },
+  {
+   "source": "Gemini 3.1 Flash Lite",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "quote": "improved the smaller Gemini 3.1 Flash Lite from 11.2 to 14.6 on Terminal-Bench 2.1",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Gemini 3.1 Flash Lite scores on Terminal-Bench 2.1."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "steps per trial",
+   "from": "Metric",
+   "to": "Concept"
+  },
+  {
+   "name": "policy tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Gemini 3.5 Flash",
+   "relation": "improves_on",
+   "target": "Gemini 3.1 Flash Lite",
+   "quote": "a harness evolved with Gemini 3.5 Flash improved the smaller Gemini 3.1 Flash Lite from 11.2 to 14.6",
+   "verifier": "co_mention",
+   "verifier_reason": "Harness evolved with Gemini 3.5 Flash improved Gemini 3.1 Flash Lite, not the model itself."
+  }
+ ]
+}

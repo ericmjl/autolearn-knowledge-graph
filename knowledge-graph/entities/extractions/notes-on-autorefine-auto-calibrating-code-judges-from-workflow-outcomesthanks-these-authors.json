@@ -1,0 +1,112 @@
+{
+ "note": "notes-on-autorefine-auto-calibrating-code-judges-from-workflow-outcomesthanks-these-authors",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a2d2d44c655069e4",
+ "extracted_at": "2026-12-04T21:14:20-05:00",
+ "prompt_tokens": 2178,
+ "completion_tokens": 5410,
+ "reasoning_tokens": 4677,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 117.2,
+ "completion_tokens_all": 5410,
+ "entities": [
+  {
+   "name": "AutoRefine",
+   "type": "Paper",
+   "quote": "AutoRefine calibrates an LLM code judge from labels the development workflow already emits"
+  },
+  {
+   "name": "LLM code judge",
+   "type": "Concept",
+   "quote": "AutoRefine calibrates an LLM code judge from labels the development workflow already emits"
+  },
+  {
+   "name": "pi",
+   "type": "Metric",
+   "quote": "raised pi from 0.16 to 0.51"
+  },
+  {
+   "name": "informed teacher",
+   "type": "Method",
+   "quote": "while an informed teacher curates the training labels"
+  },
+  {
+   "name": "execution-oracle benchmark",
+   "type": "Dataset",
+   "quote": "On the execution-oracle benchmark, the rubric judge rose from pi 0.36 to 0.60"
+  },
+  {
+   "name": "rubric judge",
+   "type": "Concept",
+   "quote": "calibration raised the rubric judge from pi 0.36 to 0.60"
+  },
+  {
+   "name": "threshold tuning",
+   "type": "Method",
+   "quote": "beyond what threshold tuning achieves"
+  },
+  {
+   "name": "performance-optimization agent",
+   "type": "Tool",
+   "quote": "On a deployed performance-optimization agent, recalibration after the agent evolved raised pi from 0.16 to 0.51"
+  },
+  {
+   "name": "Workflow outcome labels",
+   "type": "Concept",
+   "quote": "Workflow outcome labels are noisy and teach the judge to predict noise when the outcome is decided by information the judge never sees."
+  },
+  {
+   "name": "reference-free setting",
+   "type": "Concept",
+   "quote": "On the reference-free setting, the teacher retrospectively abstained on 12 of 13 hidden-test failures"
+  }
+ ],
+ "relations": [
+  {
+   "source": "AutoRefine",
+   "relation": "uses",
+   "target": "LLM code judge",
+   "quote": "AutoRefine calibrates an LLM code judge from labels the development workflow already emits",
+   "verifier": "supported",
+   "verifier_reason": "Quote says AutoRefine calibrates an LLM code judge, indicating it works with/uses it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "rubric judge",
+   "relation": "evaluated_on",
+   "target": "execution-oracle benchmark",
+   "quote": "On the execution-oracle benchmark, the rubric judge rose from pi 0.36 to 0.60",
+   "verifier": "supported",
+   "verifier_reason": "Quote places rubric judge on the execution-oracle benchmark and reports its score there."
+  },
+  {
+   "source": "rubric judge",
+   "relation": "improves_on",
+   "target": "threshold tuning",
+   "quote": "calibration raised the rubric judge from pi 0.36 to 0.60, beyond what threshold tuning achieves",
+   "verifier": "supported",
+   "verifier_reason": "Quote says rubric judge exceeds what threshold tuning achieves."
+  },
+  {
+   "source": "rubric judge",
+   "relation": "measured_by",
+   "target": "pi",
+   "quote": "calibration raised the rubric judge from pi 0.36 to 0.60",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports rubric judge scores in pi, so pi is the measuring metric."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

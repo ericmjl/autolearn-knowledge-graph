@@ -1,0 +1,128 @@
+{
+ "note": "high-recall-probes-justify-20-40-false-alarm-rates-as-filters-not-pause-triggers",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "46a055e55807c48f",
+ "extracted_at": "2026-12-04T14:51:09-05:00",
+ "prompt_tokens": 1691,
+ "completion_tokens": 5432,
+ "reasoning_tokens": 4601,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 103.7,
+ "completion_tokens_all": 5432,
+ "entities": [
+  {
+   "name": "probes",
+   "type": "Method",
+   "quote": "Probes read residual-stream activations, cost orders of magnitude less than prompted LLM monitors"
+  },
+  {
+   "name": "monitoring cascade",
+   "type": "Concept",
+   "quote": "High-recall activation probes belong in the filter stage of a monitoring cascade"
+  },
+  {
+   "name": "two-stage cascade",
+   "type": "Concept",
+   "quote": "form the efficient front of a two-stage cascade"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "mean AUROC above 0.95 on development datasets"
+  },
+  {
+   "name": "Llama-70B",
+   "type": "Tool",
+   "quote": "outperform the prompted Llama-70B baseline"
+  },
+  {
+   "name": "synthetic data",
+   "type": "Dataset",
+   "quote": "Probes trained on synthetic data generalize out of distribution"
+  },
+  {
+   "name": "deployment samples",
+   "type": "Dataset",
+   "quote": "synthetic plus even ~256 deployment samples"
+  },
+  {
+   "name": "LLM monitors",
+   "type": "Tool",
+   "quote": "prompted LLM monitors"
+  }
+ ],
+ "relations": [
+  {
+   "source": "probes",
+   "relation": "part_of",
+   "target": "monitoring cascade",
+   "quote": "High-recall activation probes belong in the filter stage of a monitoring cascade",
+   "verifier": "supported",
+   "verifier_reason": "Quote places probes in the filter stage of a monitoring cascade."
+  },
+  {
+   "source": "probes",
+   "relation": "part_of",
+   "target": "two-stage cascade",
+   "quote": "Probes trained on synthetic data generalize out of distribution (mean AUROC above 0.95 on development datasets and above 0.91 on held-out test sets), match medium-sized LLM monitors (prompted or fine-tuned) at roughly six orders of magnitude lower compute, and form the efficient front of a two-stage cascade",
+   "verifier": "supported",
+   "verifier_reason": "Quote says probes form the efficient front of a two-stage cascade."
+  },
+  {
+   "source": "probes",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "Probes trained on synthetic data generalize out of distribution (mean AUROC above 0.95 on development datasets and above 0.91 on held-out test sets)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports probes' out-of-distribution generalization via mean AUROC."
+  },
+  {
+   "source": "probes",
+   "relation": "uses",
+   "target": "synthetic data",
+   "quote": "Probes trained on synthetic data generalize out of distribution",
+   "verifier": "supported",
+   "verifier_reason": "Quote states probes are trained on synthetic data.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "probes",
+   "relation": "uses",
+   "target": "deployment samples",
+   "quote": "probes trained on synthetic plus even ~256 deployment samples outperform the prompted Llama-70B baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote states probes are trained on synthetic plus ~256 deployment samples.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "probes",
+   "relation": "improves_on",
+   "target": "Llama-70B",
+   "quote": "probes trained on synthetic plus even ~256 deployment samples outperform the prompted Llama-70B baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote says probes outperform the prompted Llama-70B baseline."
+  },
+  {
+   "source": "probes",
+   "relation": "contrasts_with",
+   "target": "LLM monitors",
+   "quote": "Probes read residual-stream activations, cost orders of magnitude less than prompted LLM monitors",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts probes' cost with prompted LLM monitors."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

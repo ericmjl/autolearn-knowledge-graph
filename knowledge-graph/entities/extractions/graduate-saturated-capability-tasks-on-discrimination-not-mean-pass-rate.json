@@ -1,0 +1,145 @@
+{
+ "note": "graduate-saturated-capability-tasks-on-discrimination-not-mean-pass-rate",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "371dd4ba0f8ab843",
+ "extracted_at": "2026-12-04T14:12:06-05:00",
+ "prompt_tokens": 1581,
+ "completion_tokens": 5112,
+ "reasoning_tokens": 3849,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 125.0,
+ "completion_tokens_all": 5112,
+ "entities": [
+  {
+   "name": "capability suite",
+   "type": "Concept",
+   "quote": "A capability suite reporting 0.98 mean pass rate with 0.01 separation has stopped answering the release question, whatever its headline says."
+  },
+  {
+   "name": "mean pass rate",
+   "type": "Metric",
+   "quote": "A capability suite reporting 0.98 mean pass rate with 0.01 separation has stopped answering the release question, whatever its headline says."
+  },
+  {
+   "name": "separation",
+   "type": "Metric",
+   "quote": "A capability suite reporting 0.98 mean pass rate with 0.01 separation has stopped answering the release question, whatever its headline says."
+  },
+  {
+   "name": "saturation",
+   "type": "Concept",
+   "quote": "saturation is a discrimination failure, not a headline failure"
+  },
+  {
+   "name": "headline failure",
+   "type": "Concept",
+   "quote": "saturation is a discrimination failure, not a headline failure"
+  },
+  {
+   "name": "contamination",
+   "type": "Concept",
+   "quote": "contamination looks identical to improvement: shared workspace, git history left behind by earlier trials, and harness version drift (mini-SWE-agent 1.x parsing actions from output strings while 2.x uses tool calling, with temperature pinned at 0.0 in 1.x) all manufacture gains"
+  },
+  {
+   "name": "harness version drift",
+   "type": "Concept",
+   "quote": "contamination looks identical to improvement: shared workspace, git history left behind by earlier trials, and harness version drift (mini-SWE-agent 1.x parsing actions from output strings while 2.x uses tool calling, with temperature pinned at 0.0 in 1.x) all manufacture gains"
+  },
+  {
+   "name": "mini-SWE-agent",
+   "type": "Tool",
+   "quote": "harness version drift (mini-SWE-agent 1.x parsing actions from output strings while 2.x uses tool calling, with temperature pinned at 0.0 in 1.x)"
+  },
+  {
+   "name": "tool calling",
+   "type": "Method",
+   "quote": "mini-SWE-agent 1.x parsing actions from output strings while 2.x uses tool calling"
+  },
+  {
+   "name": "pass@k",
+   "type": "Metric",
+   "quote": "pass@k when retry is free and invisible to the user, pass^k when a single failure is user-visible or writes state"
+  },
+  {
+   "name": "floor score",
+   "type": "Concept",
+   "quote": "a floor score is a broken task until proven otherwise"
+  }
+ ],
+ "relations": [
+  {
+   "source": "capability suite",
+   "relation": "measured_by",
+   "target": "mean pass rate",
+   "quote": "A capability suite reporting 0.98 mean pass rate with 0.01 separation has stopped answering the release question, whatever its headline says.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the capability suite reports 0.98 mean pass rate."
+  },
+  {
+   "source": "capability suite",
+   "relation": "measured_by",
+   "target": "separation",
+   "quote": "A capability suite reporting 0.98 mean pass rate with 0.01 separation has stopped answering the release question, whatever its headline says.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the suite reports 0.01 separation."
+  },
+  {
+   "source": "saturation",
+   "relation": "contrasts_with",
+   "target": "headline failure",
+   "quote": "saturation is a discrimination failure, not a headline failure",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts saturation with headline failure via \"not\"."
+  },
+  {
+   "source": "harness version drift",
+   "relation": "part_of",
+   "target": "contamination",
+   "quote": "contamination looks identical to improvement: shared workspace, git history left behind by earlier trials, and harness version drift (mini-SWE-agent 1.x parsing actions from output strings while 2.x uses tool calling, with temperature pinned at 0.0 in 1.x) all manufacture gains",
+   "verifier": "supported",
+   "verifier_reason": "Harness version drift is listed among contamination causes."
+  },
+  {
+   "source": "mini-SWE-agent",
+   "relation": "uses",
+   "target": "tool calling",
+   "quote": "mini-SWE-agent 1.x parsing actions from output strings while 2.x uses tool calling",
+   "verifier": "supported",
+   "verifier_reason": "Quote states mini-SWE-agent 2.x uses tool calling.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "pass@k",
+    "relation": "contrasts_with",
+    "target": "pass^k",
+    "quote": "pass@k when retry is free and invisible to the user, pass^k when a single failure is user-visible or writes state"
+   },
+   "reason": "self relation"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "mini-SWE-agent",
+   "relation": "part_of",
+   "target": "harness version drift",
+   "quote": "harness version drift (mini-SWE-agent 1.x parsing actions from output strings while 2.x uses tool calling, with temperature pinned at 0.0 in 1.x)",
+   "verifier": "co_mention",
+   "verifier_reason": "Mini-SWE-agent is an example within harness version drift, not a component."
+  }
+ ]
+}

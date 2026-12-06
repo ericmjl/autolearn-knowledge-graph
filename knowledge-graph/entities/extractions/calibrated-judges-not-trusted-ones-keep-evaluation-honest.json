@@ -1,0 +1,155 @@
+{
+ "note": "calibrated-judges-not-trusted-ones-keep-evaluation-honest",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5d059d02f0fecd58",
+ "extracted_at": "2026-12-04T11:34:52-05:00",
+ "prompt_tokens": 1690,
+ "completion_tokens": 4483,
+ "reasoning_tokens": 3368,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 85.0,
+ "completion_tokens_all": 4483,
+ "entities": [
+  {
+   "name": "Faithfulness judge",
+   "type": "Concept",
+   "quote": "A production faithfulness judge is calibrated against human labels and re-checked after every upgrade"
+  },
+  {
+   "name": "Human labels",
+   "type": "Concept",
+   "quote": "A production faithfulness judge is calibrated against human labels and re-checked after every upgrade"
+  },
+  {
+   "name": "Self-preference",
+   "type": "Concept",
+   "quote": "the self-preference screen catches one that favors its own outputs regardless of quality"
+  },
+  {
+   "name": "Discriminability",
+   "type": "Concept",
+   "quote": "discriminability and self-preference screen what the judge can tell apart"
+  },
+  {
+   "name": "Structured multi-dimensional forced-choice evaluation",
+   "type": "Method",
+   "quote": "Structured multi-dimensional forced-choice evaluation reduces self-preference by 31.5% on average"
+  },
+  {
+   "name": "Chain-of-thought prompting",
+   "type": "Method",
+   "quote": "chain-of-thought prompting can raise it"
+  },
+  {
+   "name": "Krippendorff's alpha",
+   "type": "Metric",
+   "quote": "at Krippendorff's alpha = 0.764"
+  },
+  {
+   "name": "LongCat-Flash-Chat",
+   "type": "Tool",
+   "quote": "LongCat-Flash-Chat scores pi=0.87 and beta=0.307"
+  },
+  {
+   "name": "DeepSeek-V3.2",
+   "type": "Tool",
+   "quote": "DeepSeek-V3.2 scores pi=0.82 and beta=0.226"
+  },
+  {
+   "name": "DeepSeek-V3-0324",
+   "type": "Tool",
+   "quote": "DeepSeek-V3-0324 combines top-tier quality with beta=0.024"
+  },
+  {
+   "name": "beta",
+   "type": "Metric",
+   "quote": "LongCat-Flash-Chat scores pi=0.87 and beta=0.307"
+  },
+  {
+   "name": "pi",
+   "type": "Metric",
+   "quote": "LongCat-Flash-Chat scores pi=0.87 and beta=0.307"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Faithfulness judge",
+   "relation": "uses",
+   "target": "Human labels",
+   "quote": "A production faithfulness judge is calibrated against human labels and re-checked after every upgrade",
+   "verifier": "supported",
+   "verifier_reason": "Quote says judge is calibrated against human labels.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Structured multi-dimensional forced-choice evaluation",
+   "relation": "improves_on",
+   "target": "Self-preference",
+   "quote": "Structured multi-dimensional forced-choice evaluation reduces self-preference by 31.5% on average",
+   "verifier": "supported",
+   "verifier_reason": "Quote says evaluation reduces self-preference by 31.5%."
+  },
+  {
+   "source": "Structured multi-dimensional forced-choice evaluation",
+   "relation": "contrasts_with",
+   "target": "Chain-of-thought prompting",
+   "quote": "Structured multi-dimensional forced-choice evaluation reduces self-preference by 31.5% on average, and chain-of-thought prompting can raise it.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts reduction with chain-of-thought raising it."
+  },
+  {
+   "source": "LongCat-Flash-Chat",
+   "relation": "measured_by",
+   "target": "beta",
+   "quote": "LongCat-Flash-Chat scores pi=0.87 and beta=0.307",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports beta=0.307 for LongCat-Flash-Chat."
+  },
+  {
+   "source": "LongCat-Flash-Chat",
+   "relation": "measured_by",
+   "target": "pi",
+   "quote": "LongCat-Flash-Chat scores pi=0.87 and beta=0.307",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports pi=0.87 for LongCat-Flash-Chat."
+  },
+  {
+   "source": "DeepSeek-V3.2",
+   "relation": "measured_by",
+   "target": "beta",
+   "quote": "DeepSeek-V3.2 scores pi=0.82 and beta=0.226",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports beta=0.226 for DeepSeek-V3.2."
+  },
+  {
+   "source": "DeepSeek-V3.2",
+   "relation": "measured_by",
+   "target": "pi",
+   "quote": "DeepSeek-V3.2 scores pi=0.82 and beta=0.226",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports pi=0.82 for DeepSeek-V3.2."
+  },
+  {
+   "source": "DeepSeek-V3-0324",
+   "relation": "measured_by",
+   "target": "beta",
+   "quote": "DeepSeek-V3-0324 combines top-tier quality with beta=0.024",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports beta=0.024 for DeepSeek-V3-0324."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [],
+ "note_sha_before_style_rewrite": "af1a90abf1356635"
+}

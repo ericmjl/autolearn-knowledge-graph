@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1164,
+ "completion_tokens": 559,
+ "reasoning_tokens": 360,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.0,
+ "completion_tokens_all": 559,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "entailment scoring",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "supported",
+   "reason": "Quote says entailment scoring reaches AUC, i.e. is scored by AUC."
+  },
+  {
+   "id": 1,
+   "source": "entailment scoring",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports AUC on HotpotQA."
+  },
+  {
+   "id": 2,
+   "source": "entailment scoring",
+   "relation": "evaluated_on",
+   "target": "2WikiMultihopQA",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports AUC on 2WikiMultihopQA."
+  },
+  {
+   "id": 3,
+   "source": "entailment scoring",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports AUC on MuSiQue."
+  },
+  {
+   "id": 4,
+   "source": "entailment scoring",
+   "relation": "evaluated_on",
+   "target": "SQuAD",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports 0.951 on single-hop SQuAD."
+  }
+ ]
+}

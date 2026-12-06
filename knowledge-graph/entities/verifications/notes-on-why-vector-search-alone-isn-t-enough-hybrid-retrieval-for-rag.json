@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-why-vector-search-alone-isn-t-enough-hybrid-retrieval-for-rag",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1168,
+ "completion_tokens": 817,
+ "reasoning_tokens": 476,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.0,
+ "completion_tokens_all": 817,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "vector search",
+   "relation": "contrasts_with",
+   "target": "hybrid retrieval",
+   "verdict": "supported",
+   "reason": "Title contrasts vector search alone with hybrid retrieval."
+  },
+  {
+   "id": 1,
+   "source": "BM25",
+   "relation": "improves_on",
+   "target": "embeddings",
+   "verdict": "supported",
+   "reason": "Quote says BM25 provides precision embeddings cannot."
+  },
+  {
+   "id": 2,
+   "source": "BM25",
+   "relation": "uses",
+   "target": "IDF",
+   "verdict": "supported",
+   "reason": "Quote says BM25 works via IDF, term-frequency saturation, length normalization."
+  },
+  {
+   "id": 3,
+   "source": "Reciprocal Rank Fusion",
+   "relation": "uses",
+   "target": "BM25",
+   "verdict": "supported",
+   "reason": "Quote says BM25 is fused with Reciprocal Rank Fusion."
+  },
+  {
+   "id": 4,
+   "source": "Reciprocal Rank Fusion",
+   "relation": "uses",
+   "target": "vector search",
+   "verdict": "supported",
+   "reason": "Quote says vector search is fused with Reciprocal Rank Fusion."
+  },
+  {
+   "id": 5,
+   "source": "Perplexity",
+   "relation": "uses",
+   "target": "Vespa",
+   "verdict": "supported",
+   "reason": "Quote says Perplexity operates on Vespa."
+  },
+  {
+   "id": 6,
+   "source": "Perplexity",
+   "relation": "uses",
+   "target": "cross-encoder reranking",
+   "verdict": "supported",
+   "reason": "Quote says Perplexity uses cross-encoder reranking at the end."
+  },
+  {
+   "id": 7,
+   "source": "Glean",
+   "relation": "uses",
+   "target": "embeddings",
+   "verdict": "supported",
+   "reason": "Quote says Glean layers dense embeddings."
+  },
+  {
+   "id": 8,
+   "source": "Glean",
+   "relation": "uses",
+   "target": "proprietary knowledge graph",
+   "verdict": "supported",
+   "reason": "Quote says Glean layers retrieval over a proprietary knowledge graph."
+  }
+ ]
+}

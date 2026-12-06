@@ -1,0 +1,113 @@
+{
+ "note": "budget-contracts-turn-sufficiency-gates-into-a-termination-condition",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "ce0c809a2b8608ae",
+ "extracted_at": "2026-12-04T11:33:13-05:00",
+ "seconds": 481.2,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 6751,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Sufficiency gates",
+   "type": "Concept",
+   "quote": "Sufficiency gates become reliable only when the loop has a budget contract the runtime owns"
+  },
+  {
+   "name": "Budget contract",
+   "type": "Concept",
+   "quote": "a budget contract the runtime owns"
+  },
+  {
+   "name": "Evidence ledger",
+   "type": "Concept",
+   "quote": "The evidence ledger gives the gate its data"
+  },
+  {
+   "name": "MAX_HOPS",
+   "type": "Concept",
+   "quote": "with MAX_HOPS and a token budget naming a worst case"
+  },
+  {
+   "name": "Redundant evidence",
+   "type": "Concept",
+   "quote": "Redundant evidence is the hidden cost of the loop"
+  },
+  {
+   "name": "Marginal coverage",
+   "type": "Concept",
+   "quote": "the gate rewards marginal coverage"
+  },
+  {
+   "name": "Vector RAG",
+   "type": "Method",
+   "quote": "semantic fact routes to vector RAG"
+  },
+  {
+   "name": "Bounded agentic plan",
+   "type": "Method",
+   "quote": "ambiguous multi-part questions to a bounded agentic plan"
+  },
+  {
+   "name": "Retry",
+   "type": "Concept",
+   "quote": "a retry spends from the same deadline"
+  },
+  {
+   "name": "Deadline",
+   "type": "Concept",
+   "quote": "a retry spends from the same deadline"
+  },
+  {
+   "name": "Agentic RAG Needs a Search Budget: Stop Letting Retrieval Loop Forever",
+   "type": "Paper",
+   "quote": "- [[notes-on-agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever-hackernoon|Agentic RAG Needs a Search Budget: Stop Letting Retrieval Loop Forever | HackerNoon]]"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Sufficiency gates",
+   "relation": "depends_on",
+   "target": "Budget contract",
+   "quote": "Sufficiency gates become reliable only when the loop has a budget contract the runtime owns",
+   "verifier": "supported",
+   "verifier_reason": "Quote says gates become reliable only when the loop has a budget contract."
+  },
+  {
+   "source": "Redundant evidence",
+   "relation": "contrasts_with",
+   "target": "Marginal coverage",
+   "quote": "Redundant evidence is the hidden cost of the loop: ten pages repeating one press release do not count as ten independent sources, so the gate rewards marginal coverage",
+   "verifier": "supported",
+   "verifier_reason": "Redundant evidence is contrasted with marginal coverage as the gate's reward."
+  },
+  {
+   "source": "Vector RAG",
+   "relation": "contrasts_with",
+   "target": "Bounded agentic plan",
+   "quote": "semantic fact routes to vector RAG, entity neighborhood to local graph, corpus theme to global graph, real-time state to a direct tool, and ambiguous multi-part questions to a bounded agentic plan",
+   "verifier": "supported",
+   "verifier_reason": "Vector RAG and bounded agentic plan are listed as alternative routing targets."
+  },
+  {
+   "source": "Retry",
+   "relation": "depends_on",
+   "target": "Deadline",
+   "quote": "a retry spends from the same deadline",
+   "verifier": "supported",
+   "verifier_reason": "Retry spends from the same deadline, implying dependence on it."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

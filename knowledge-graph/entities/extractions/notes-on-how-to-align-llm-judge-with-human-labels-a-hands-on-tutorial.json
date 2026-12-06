@@ -1,0 +1,111 @@
+{
+ "note": "notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a5c59e815e1b318a",
+ "extracted_at": "2026-12-05T03:30:08-05:00",
+ "prompt_tokens": 1618,
+ "completion_tokens": 5887,
+ "reasoning_tokens": 4929,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 134.4,
+ "completion_tokens_all": 5887,
+ "entities": [
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "The tutorial walks through building an LLM-as-a-judge that aligns with human labeling, using code-review quality as the running example."
+  },
+  {
+   "name": "code-review quality",
+   "type": "Concept",
+   "quote": "The tutorial walks through building an LLM-as-a-judge that aligns with human labeling, using code-review quality as the running example."
+  },
+  {
+   "name": "GPT-3.5 Turbo",
+   "type": "Tool",
+   "quote": "Re-running the same prompt on a cheaper model (GPT-3.5 Turbo) dropped performance well below GPT-4o mini, showing the gap is not just prompt wording but model plus prompt."
+  },
+  {
+   "name": "GPT-4o mini",
+   "type": "Tool",
+   "quote": "Re-running the same prompt on a cheaper model (GPT-3.5 Turbo) dropped performance well below GPT-4o mini, showing the gap is not just prompt wording but model plus prompt."
+  },
+  {
+   "name": "multiple small judges",
+   "type": "Method",
+   "quote": "Split the criteria into multiple small judges. Instead of one all-encompassing evaluator, use separate judges per behavior, for example one for tone and another for actionability."
+  },
+  {
+   "name": "one all-encompassing evaluator",
+   "type": "Concept",
+   "quote": "Split the criteria into multiple small judges. Instead of one all-encompassing evaluator, use separate judges per behavior, for example one for tone and another for actionability."
+  },
+  {
+   "name": "Always explain your reasoning",
+   "type": "Method",
+   "quote": "Appending 'Always explain your reasoning' to the same prompt boosted performance to 98% accuracy with a single error across the dataset."
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "Appending 'Always explain your reasoning' to the same prompt boosted performance to 98% accuracy with a single error across the dataset."
+  },
+  {
+   "name": "hold-out dataset",
+   "type": "Dataset",
+   "quote": "Reserve a small hold-out dataset for the final evaluation"
+  },
+  {
+   "name": "human labels",
+   "type": "Concept",
+   "quote": "score the judge against human labels with classification metrics"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GPT-3.5 Turbo",
+   "relation": "contrasts_with",
+   "target": "GPT-4o mini",
+   "quote": "Re-running the same prompt on a cheaper model (GPT-3.5 Turbo) dropped performance well below GPT-4o mini, showing the gap is not just prompt wording but model plus prompt.",
+   "verifier": "supported",
+   "verifier_reason": "The quote sets GPT-3.5 Turbo against GPT-4o mini as a performance comparison."
+  },
+  {
+   "source": "multiple small judges",
+   "relation": "contrasts_with",
+   "target": "one all-encompassing evaluator",
+   "quote": "Split the criteria into multiple small judges. Instead of one all-encompassing evaluator, use separate judges per behavior, for example one for tone and another for actionability.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts multiple small judges with one all-encompassing evaluator."
+  },
+  {
+   "source": "Always explain your reasoning",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Appending 'Always explain your reasoning' to the same prompt boosted performance to 98% accuracy with a single error across the dataset.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports performance boosted to 98% accuracy, i.e. scored by accuracy."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "LLM-as-a-judge",
+   "relation": "uses",
+   "target": "code-review quality",
+   "quote": "The tutorial walks through building an LLM-as-a-judge that aligns with human labeling, using code-review quality as the running example.",
+   "verifier": "co_mention",
+   "verifier_reason": "Code-review quality is only the running example, not something the judge uses."
+  }
+ ]
+}

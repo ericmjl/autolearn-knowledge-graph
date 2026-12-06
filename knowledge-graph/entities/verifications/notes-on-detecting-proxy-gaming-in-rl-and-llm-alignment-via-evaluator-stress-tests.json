@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-detecting-proxy-gaming-in-rl-and-llm-alignment-via-evaluator-stress-tests",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1149,
+ "completion_tokens": 1262,
+ "reasoning_tokens": 994,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.4,
+ "completion_tokens_all": 1262,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "EST",
+   "relation": "uses",
+   "target": "format-only perturbations",
+   "verdict": "supported",
+   "reason": "Quote says EST applies format-only perturbations."
+  },
+  {
+   "id": 1,
+   "source": "EST",
+   "relation": "uses",
+   "target": "semantic validity audits",
+   "verdict": "supported",
+   "reason": "Transformations must pass semantic validity audits."
+  },
+  {
+   "id": 2,
+   "source": "Atari",
+   "relation": "contrasts_with",
+   "target": "MuJoCo",
+   "verdict": "supported",
+   "reason": "Atari highest vs MuJoCo lowest, set against each other."
+  },
+  {
+   "id": 3,
+   "source": "A3C",
+   "relation": "contrasts_with",
+   "target": "SAC",
+   "verdict": "supported",
+   "reason": "A3C highest vs SAC lowest, set against each other."
+  },
+  {
+   "id": 4,
+   "source": "DPO",
+   "relation": "evaluated_on",
+   "target": "TL;DR",
+   "verdict": "supported",
+   "reason": "DPO tracked on TL;DR summarization."
+  },
+  {
+   "id": 5,
+   "source": "DPO",
+   "relation": "uses",
+   "target": "GPT-4",
+   "verdict": "co_mention",
+   "reason": "DPO is tracked against GPT-4 judges, not shown using them."
+  },
+  {
+   "id": 6,
+   "source": "EST",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "EST alone is scored by F1 (0.734)."
+  }
+ ]
+}

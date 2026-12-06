@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-tencent-workbuddy-bench-a-multi-domain-coding-agent-benchmark-with-contamination",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 973,
+ "completion_tokens": 622,
+ "reasoning_tokens": 445,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.6,
+ "completion_tokens_all": 622,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "contamination resistance",
+   "relation": "depends_on",
+   "target": "dataset versioning",
+   "verdict": "supported",
+   "reason": "Quote says contamination resistance rests on construction together with dataset versioning."
+  },
+  {
+   "id": 1,
+   "source": "contamination resistance",
+   "relation": "contrasts_with",
+   "target": "secrecy",
+   "verdict": "supported",
+   "reason": "Quote contrasts dataset versioning with secrecy (\"rather than on secrecy\")."
+  },
+  {
+   "id": 2,
+   "source": "CodeBuddy Code",
+   "relation": "uses",
+   "target": "uniform reproducible protocol",
+   "verdict": "supported",
+   "reason": "Quote says CodeBuddy Code is run under a uniform and reproducible protocol."
+  },
+  {
+   "id": 3,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "uniform reproducible protocol",
+   "verdict": "supported",
+   "reason": "Quote says Claude Code is run under a uniform and reproducible protocol."
+  }
+ ]
+}

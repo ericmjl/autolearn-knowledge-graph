@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1035,
+ "completion_tokens": 468,
+ "reasoning_tokens": 292,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.2,
+ "completion_tokens_all": 468,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "StarHarness",
+   "relation": "evaluated_on",
+   "target": "ITBench",
+   "verdict": "supported",
+   "reason": "Quote reports StarHarness cost reduction on ITBench, indicating evaluation there."
+  },
+  {
+   "id": 1,
+   "source": "StarHarness",
+   "relation": "evaluated_on",
+   "target": "EnterpriseOps-Gym",
+   "verdict": "supported",
+   "reason": "Quote reports StarHarness cost reduction on EnterpriseOps-Gym, indicating evaluation there."
+  },
+  {
+   "id": 2,
+   "source": "StarHarness",
+   "relation": "evaluated_on",
+   "target": "AutomationBench",
+   "verdict": "supported",
+   "reason": "Quote reports StarHarness cost reduction on AutomationBench, indicating evaluation there."
+  },
+  {
+   "id": 3,
+   "source": "StarHarness",
+   "relation": "uses",
+   "target": "MCP",
+   "verdict": "co_mention",
+   "reason": "MCP providers are listed as harness components, not as something StarHarness actively uses."
+  }
+ ]
+}

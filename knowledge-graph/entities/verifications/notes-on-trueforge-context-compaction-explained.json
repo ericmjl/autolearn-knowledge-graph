@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-trueforge-context-compaction-explained",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 918,
+ "completion_tokens": 927,
+ "reasoning_tokens": 795,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.6,
+ "completion_tokens_all": 927,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "compaction",
+   "relation": "measured_by",
+   "target": "compression ratio",
+   "verdict": "co_mention",
+   "reason": "Quote lists compression ratio among metrics to monitor; does not assert measurement."
+  },
+  {
+   "id": 1,
+   "source": "compaction",
+   "relation": "measured_by",
+   "target": "post-compaction error rate",
+   "verdict": "co_mention",
+   "reason": "Quote lists post-compaction error rate among metrics to monitor; no measurement assertion."
+  },
+  {
+   "id": 2,
+   "source": "persisted event history",
+   "relation": "contrasts_with",
+   "target": "compacted working representation",
+   "verdict": "supported",
+   "reason": "Quote explicitly distinguishes persisted event history from compacted working representation."
+  }
+ ]
+}

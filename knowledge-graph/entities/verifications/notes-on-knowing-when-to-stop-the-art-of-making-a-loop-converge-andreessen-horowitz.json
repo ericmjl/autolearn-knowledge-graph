@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1004,
+ "completion_tokens": 558,
+ "reasoning_tokens": 395,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.2,
+ "completion_tokens_all": 558,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Knowing When to Stop: The Art of Making a Loop Converge",
+   "relation": "proposed_by",
+   "target": "Andreessen Horowitz",
+   "verdict": "co_mention",
+   "reason": "Quote only pairs the title with Andreessen Horowitz; no proposal relation asserted."
+  },
+  {
+   "id": 1,
+   "source": "loop",
+   "relation": "depends_on",
+   "target": "verifier",
+   "verdict": "supported",
+   "reason": "Loop quality is explicitly tied to the verifier at each step."
+  },
+  {
+   "id": 2,
+   "source": "loop",
+   "relation": "depends_on",
+   "target": "stopping rule",
+   "verdict": "supported",
+   "reason": "Loops are stated to need a stopping rule."
+  },
+  {
+   "id": 3,
+   "source": "Code",
+   "relation": "contrasts_with",
+   "target": "open-ended image generation",
+   "verdict": "supported",
+   "reason": "Code and open-ended image generation are explicitly contrasted."
+  }
+ ]
+}

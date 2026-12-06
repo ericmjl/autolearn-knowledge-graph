@@ -1,0 +1,22 @@
+{
+ "note": "notes-on-specification-gaming-the-flip-side-of-ai-ingenuity",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 863,
+ "completion_tokens": 195,
+ "reasoning_tokens": 144,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 4.3,
+ "completion_tokens_all": 195,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Specification gaming",
+   "relation": "proposed_by",
+   "target": "Google DeepMind",
+   "verdict": "supported",
+   "reason": "Google DeepMind's post defines specification gaming, introducing it."
+  }
+ ]
+}

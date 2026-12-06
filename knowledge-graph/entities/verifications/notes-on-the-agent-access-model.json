@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-the-agent-access-model",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1080,
+ "completion_tokens": 754,
+ "reasoning_tokens": 581,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.4,
+ "completion_tokens_all": 754,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Agent Access Model",
+   "relation": "proposed_by",
+   "target": "Cloudflare",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Cloudflare proposes the Agent Access Model."
+  },
+  {
+   "id": 1,
+   "source": "Agent Access Model",
+   "relation": "contrasts_with",
+   "target": "BeyondCorp",
+   "verdict": "supported",
+   "reason": "Quote sets AAM \"Against BeyondCorp's human-shaped controls.\""
+  },
+  {
+   "id": 2,
+   "source": "Agent Access Model",
+   "relation": "uses",
+   "target": "least privilege",
+   "verdict": "co_mention",
+   "reason": "Quote argues least privilege must become real-time; does not say AAM uses it."
+  },
+  {
+   "id": 3,
+   "source": "Agent Identity Broker",
+   "relation": "uses",
+   "target": "DPoP",
+   "verdict": "supported",
+   "reason": "Quote describes broker credential bound by DPoP to harness proof key."
+  }
+ ]
+}

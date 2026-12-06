@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-tree-of-thoughts-deliberate-problem-solving-with-large-language-models",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1004,
+ "completion_tokens": 537,
+ "reasoning_tokens": 373,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.6,
+ "completion_tokens_all": 537,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "ToT",
+   "relation": "improves_on",
+   "target": "Chain of Thought prompting",
+   "verdict": "supported",
+   "reason": "Quote says ToT generalizes Chain of Thought prompting."
+  },
+  {
+   "id": 1,
+   "source": "ToT",
+   "relation": "evaluated_on",
+   "target": "Game of 24",
+   "verdict": "supported",
+   "reason": "Experiments on Game of 24 show ToT results."
+  },
+  {
+   "id": 2,
+   "source": "GPT-4",
+   "relation": "evaluated_on",
+   "target": "Game of 24",
+   "verdict": "supported",
+   "reason": "GPT-4 solved only 4% of Game of 24 tasks."
+  },
+  {
+   "id": 3,
+   "source": "ToT",
+   "relation": "contrasts_with",
+   "target": "GPT-4",
+   "verdict": "supported",
+   "reason": "Quote contrasts 74% ToT success with 4% GPT-4."
+  }
+ ]
+}

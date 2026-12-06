@@ -1,0 +1,22 @@
+{
+ "note": "containment-depth-tracks-how-hostile-the-agent-s-code-is",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 858,
+ "completion_tokens": 423,
+ "reasoning_tokens": 362,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.0,
+ "completion_tokens_all": 423,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "microVM fleet",
+   "relation": "depends_on",
+   "target": "warm-pool idle cost",
+   "verdict": "co_mention",
+   "reason": "Quote says warm-pool idle cost decides whether the fleet holds cold starts; no dependency asserted."
+  }
+ ]
+}

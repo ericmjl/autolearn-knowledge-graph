@@ -1,0 +1,62 @@
+{
+ "note": "escalation-bands-must-report-risk-coverage-segment-by-consequence-and-re-derive-on-change",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1056,
+ "completion_tokens": 811,
+ "reasoning_tokens": 570,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.5,
+ "completion_tokens_all": 811,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "confidence band",
+   "relation": "contrasts_with",
+   "target": "magic number",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts confidence band with magic number."
+  },
+  {
+   "id": 1,
+   "source": "risk-coverage tradeoff",
+   "relation": "contrasts_with",
+   "target": "magic number",
+   "verdict": "co_mention",
+   "reason": "Risk-coverage tradeoff is named, but contrast is with confidence band, not magic number."
+  },
+  {
+   "id": 2,
+   "source": "evidence refresh",
+   "relation": "contrasts_with",
+   "target": "scheduled tune",
+   "verdict": "supported",
+   "reason": "Quote says evidence refresh is not a scheduled tune."
+  },
+  {
+   "id": 3,
+   "source": "verifier agreement",
+   "relation": "contrasts_with",
+   "target": "hard gates",
+   "verdict": "co_mention",
+   "reason": "Verifier agreement contrasts with truth; hard gates are separate."
+  },
+  {
+   "id": 4,
+   "source": "escalation policy",
+   "relation": "depends_on",
+   "target": "risk-coverage plot",
+   "verdict": "supported",
+   "reason": "Without risk-coverage plot, escalation policy is untested."
+  },
+  {
+   "id": 5,
+   "source": "escalation policy",
+   "relation": "depends_on",
+   "target": "per-slice error bands",
+   "verdict": "supported",
+   "reason": "Without per-slice error bands, escalation policy is untested."
+  }
+ ]
+}

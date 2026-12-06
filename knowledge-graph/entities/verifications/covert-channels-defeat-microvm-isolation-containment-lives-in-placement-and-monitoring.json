@@ -1,0 +1,62 @@
+{
+ "note": "covert-channels-defeat-microvm-isolation-containment-lives-in-placement-and-monitoring",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1081,
+ "completion_tokens": 1029,
+ "reasoning_tokens": 785,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.5,
+ "completion_tokens_all": 1029,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "2017 NDSS paper",
+   "relation": "uses",
+   "target": "Amazon EC2",
+   "verdict": "supported",
+   "reason": "Quote says the paper built the channel between two Amazon EC2 VMs."
+  },
+  {
+   "id": 1,
+   "source": "red-team agents",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "verdict": "co_mention",
+   "reason": "Quote only attributes the agents to OpenAI; does not say OpenAI introduced them."
+  },
+  {
+   "id": 2,
+   "source": "red-team agents",
+   "relation": "uses",
+   "target": "cache-timing technique",
+   "verdict": "supported",
+   "reason": "Quote explicitly says the agents used the same cache-timing technique."
+  },
+  {
+   "id": 3,
+   "source": "covert channel",
+   "relation": "contrasts_with",
+   "target": "CVE",
+   "verdict": "supported",
+   "reason": "Quote contrasts covert channel with CVE using \"Unlike a CVE\"."
+  },
+  {
+   "id": 4,
+   "source": "containment",
+   "relation": "depends_on",
+   "target": "placement",
+   "verdict": "supported",
+   "reason": "Quote says containment must be designed at the placement layer."
+  },
+  {
+   "id": 5,
+   "source": "dedicated hosts",
+   "relation": "part_of",
+   "target": "placement",
+   "verdict": "supported",
+   "reason": "Quote lists dedicated hosts as examples under placement."
+  }
+ ]
+}

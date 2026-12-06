@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-how-public-evals-work-and-fail-and-what-should-change",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1083,
+ "completion_tokens": 1120,
+ "reasoning_tokens": 872,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.1,
+ "completion_tokens_all": 1120,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "false negatives",
+   "relation": "evaluated_on",
+   "target": "Terminal Bench 4.0",
+   "verdict": "co_mention",
+   "reason": "Quote mentions false negatives and Terminal Bench 4.0 tasks, but does not say false negatives were evaluated on it."
+  },
+  {
+   "id": 1,
+   "source": "false negatives",
+   "relation": "evaluated_on",
+   "target": "DeepSWE",
+   "verdict": "co_mention",
+   "reason": "Quote mentions false negatives and DeepSWE task failures, but does not assert false negatives were evaluated on DeepSWE."
+  },
+  {
+   "id": 2,
+   "source": "GPT-4o",
+   "relation": "evaluated_on",
+   "target": "GDPval",
+   "verdict": "supported",
+   "reason": "Quote states GPT-4o cost per task in GDPval, implying measurement on GDPval."
+  },
+  {
+   "id": 3,
+   "source": "GPT-5",
+   "relation": "evaluated_on",
+   "target": "GDPval",
+   "verdict": "supported",
+   "reason": "Quote states GPT-5 cost per task in GDPval, implying measurement on GDPval."
+  },
+  {
+   "id": 4,
+   "source": "GPT-4o",
+   "relation": "contrasts_with",
+   "target": "GPT-5",
+   "verdict": "supported",
+   "reason": "Quote sets GPT-4o and GPT-5 against each other on cost and speed."
+  }
+ ]
+}

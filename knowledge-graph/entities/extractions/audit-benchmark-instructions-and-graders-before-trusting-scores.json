@@ -1,0 +1,109 @@
+{
+ "note": "audit-benchmark-instructions-and-graders-before-trusting-scores",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4ba092f25314bbdd",
+ "extracted_at": "2026-12-04T11:20:06-05:00",
+ "prompt_tokens": 1327,
+ "completion_tokens": 3048,
+ "reasoning_tokens": 2350,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 55.6,
+ "completion_tokens_all": 3048,
+ "entities": [
+  {
+   "name": "benchmark score",
+   "type": "Concept",
+   "quote": "A benchmark score is only as trustworthy as the instructions and grading rules behind it"
+  },
+  {
+   "name": "grading rules",
+   "type": "Concept",
+   "quote": "A benchmark score is only as trustworthy as the instructions and grading rules behind it"
+  },
+  {
+   "name": "Beaker",
+   "type": "Organization",
+   "quote": "Beaker's review found more than 100 flagged instruction and grading errors across five major benchmarks"
+  },
+  {
+   "name": "audit",
+   "type": "Method",
+   "quote": "The audit is mechanical rather than aspirational: pull the task instructions, grader, and source records for the subset you trust"
+  },
+  {
+   "name": "task instructions",
+   "type": "Concept",
+   "quote": "The audit is mechanical rather than aspirational: pull the task instructions, grader, and source records for the subset you trust"
+  },
+  {
+   "name": "wrong answer key",
+   "type": "Concept",
+   "quote": "A wrong answer key makes a correct answer look like an agent failure"
+  },
+  {
+   "name": "missing check",
+   "type": "Concept",
+   "quote": "a missing check lets unfinished work pass"
+  },
+  {
+   "name": "fixed harness",
+   "type": "Concept",
+   "quote": "let the fixed harness, not the vendor's headline, carry the decision"
+  },
+  {
+   "name": "vendor's headline",
+   "type": "Concept",
+   "quote": "let the fixed harness, not the vendor's headline, carry the decision"
+  },
+  {
+   "name": "grader noise",
+   "type": "Concept",
+   "quote": "public scores hide unstated requirements and grader noise"
+  },
+  {
+   "name": "unstated requirements",
+   "type": "Concept",
+   "quote": "public scores hide unstated requirements and grader noise"
+  }
+ ],
+ "relations": [
+  {
+   "source": "benchmark score",
+   "relation": "depends_on",
+   "target": "grading rules",
+   "quote": "A benchmark score is only as trustworthy as the instructions and grading rules behind it",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties score trustworthiness to grading rules behind it."
+  },
+  {
+   "source": "audit",
+   "relation": "uses",
+   "target": "task instructions",
+   "quote": "The audit is mechanical rather than aspirational: pull the task instructions, grader, and source records for the subset you trust",
+   "verifier": "supported",
+   "verifier_reason": "Audit pulls task instructions as part of its mechanical process.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "fixed harness",
+   "relation": "contrasts_with",
+   "target": "vendor's headline",
+   "quote": "let the fixed harness, not the vendor's headline, carry the decision",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets fixed harness against vendor's headline."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

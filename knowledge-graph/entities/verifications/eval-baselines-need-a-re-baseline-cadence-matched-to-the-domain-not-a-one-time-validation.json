@@ -1,0 +1,62 @@
+{
+ "note": "eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1117,
+ "completion_tokens": 555,
+ "reasoning_tokens": 321,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.2,
+ "completion_tokens_all": 555,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Eval baseline",
+   "relation": "depends_on",
+   "target": "Re-baseline cadence",
+   "verdict": "supported",
+   "reason": "Quote says eval baseline needs a scheduled re-baseline cadence."
+  },
+  {
+   "id": 1,
+   "source": "Re-baseline cadence",
+   "relation": "contrasts_with",
+   "target": "One-time validation",
+   "verdict": "supported",
+   "reason": "Scheduled re-baseline cadence is set against one-time validation at launch."
+  },
+  {
+   "id": 2,
+   "source": "Data drift",
+   "relation": "part_of",
+   "target": "Drift",
+   "verdict": "supported",
+   "reason": "Data drift is listed as a shift type under Drift."
+  },
+  {
+   "id": 3,
+   "source": "Concept drift",
+   "relation": "part_of",
+   "target": "Drift",
+   "verdict": "supported",
+   "reason": "Concept drift is listed as a shift type under Drift."
+  },
+  {
+   "id": 4,
+   "source": "Feature drift",
+   "relation": "part_of",
+   "target": "Drift",
+   "verdict": "supported",
+   "reason": "Feature drift is listed as a shift type under Drift."
+  },
+  {
+   "id": 5,
+   "source": "Baseline trust",
+   "relation": "depends_on",
+   "target": "Scheduled re-baseline",
+   "verdict": "supported",
+   "reason": "Baseline trust is earned by a scheduled re-baseline."
+  }
+ ]
+}

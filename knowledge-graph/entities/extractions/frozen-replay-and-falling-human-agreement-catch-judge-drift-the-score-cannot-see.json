@@ -1,0 +1,87 @@
+{
+ "note": "frozen-replay-and-falling-human-agreement-catch-judge-drift-the-score-cannot-see",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f980e6ad37157f37",
+ "extracted_at": "2026-12-04T13:47:13-05:00",
+ "prompt_tokens": 1371,
+ "completion_tokens": 3769,
+ "reasoning_tokens": 3174,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 88.7,
+ "completion_tokens_all": 3769,
+ "entities": [
+  {
+   "name": "judge drift",
+   "type": "Concept",
+   "quote": "Frozen replay and falling human agreement are the two signals that catch judge drift the headline score cannot see."
+  },
+  {
+   "name": "frozen replay",
+   "type": "Method",
+   "quote": "Frozen replay and falling human agreement are the two signals that catch judge drift the headline score cannot see."
+  },
+  {
+   "name": "Arize",
+   "type": "Organization",
+   "quote": "the Arize source sharpens the cadence and adds the other half: a small labeled audit set scored on a fixed cadence"
+  },
+  {
+   "name": "labeled audit set",
+   "type": "Concept",
+   "quote": "a small labeled audit set scored on a fixed cadence where a falling scorer-to-human agreement rate is the clearest single signal"
+  },
+  {
+   "name": "scorer-to-human agreement rate",
+   "type": "Metric",
+   "quote": "a falling scorer-to-human agreement rate is the clearest single signal"
+  },
+  {
+   "name": "disagreement rate",
+   "type": "Metric",
+   "quote": "a panel of judges whose rising disagreement rate flags a rubric that has become ambiguous before the score moves"
+  },
+  {
+   "name": "panel of judges",
+   "type": "Concept",
+   "quote": "a panel of judges whose rising disagreement rate flags a rubric that has become ambiguous before the score moves"
+  }
+ ],
+ "relations": [
+  {
+   "source": "labeled audit set",
+   "relation": "proposed_by",
+   "target": "Arize",
+   "quote": "the Arize source sharpens the cadence and adds the other half: a small labeled audit set scored on a fixed cadence",
+   "verifier": "supported",
+   "verifier_reason": "Arize source adds the small labeled audit set."
+  },
+  {
+   "source": "labeled audit set",
+   "relation": "measured_by",
+   "target": "scorer-to-human agreement rate",
+   "quote": "a small labeled audit set scored on a fixed cadence where a falling scorer-to-human agreement rate is the clearest single signal",
+   "verifier": "supported",
+   "verifier_reason": "Audit set is scored; agreement rate is the key signal."
+  },
+  {
+   "source": "panel of judges",
+   "relation": "measured_by",
+   "target": "disagreement rate",
+   "quote": "a panel of judges whose rising disagreement rate flags a rubric that has become ambiguous before the score moves",
+   "verifier": "supported",
+   "verifier_reason": "Panel’s rising disagreement rate is the flagged signal."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

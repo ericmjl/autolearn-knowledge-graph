@@ -1,0 +1,108 @@
+{
+ "note": "notes-on-the-agent-access-model",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8eee83f09996df66",
+ "extracted_at": "2026-12-05T12:20:59-05:00",
+ "prompt_tokens": 1701,
+ "completion_tokens": 4321,
+ "reasoning_tokens": 3488,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 83.9,
+ "completion_tokens_all": 4321,
+ "entities": [
+  {
+   "name": "Agent Access Model",
+   "type": "Concept",
+   "quote": "Cloudflare proposes the Agent Access Model (AAM), an access architecture for task-scoped agent runs."
+  },
+  {
+   "name": "Cloudflare",
+   "type": "Organization",
+   "quote": "Cloudflare proposes the Agent Access Model (AAM), an access architecture for task-scoped agent runs."
+  },
+  {
+   "name": "BeyondCorp",
+   "type": "Tool",
+   "quote": "Against BeyondCorp's human-shaped controls, it argues that agent runtimes fail quietly by granting too much"
+  },
+  {
+   "name": "least privilege",
+   "type": "Concept",
+   "quote": "least privilege must become a real-time system with an audit trail"
+  },
+  {
+   "name": "Trust Ratchet",
+   "type": "Concept",
+   "quote": "The Trust Ratchet makes trust stateful and one-directional."
+  },
+  {
+   "name": "Agent Identity Broker",
+   "type": "Tool",
+   "quote": "The Agent Identity Broker issues a credential at dispatch encoding who the agent is, who it acts for, and the task"
+  },
+  {
+   "name": "DPoP",
+   "type": "Method",
+   "quote": "DPoP binds the token to a proof key held by the harness so a leaked token alone cannot be replayed."
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "MCP does not define per-tool or argument policy."
+  },
+  {
+   "name": "Agent Activity Log",
+   "type": "Tool",
+   "quote": "The Agent Activity Log is an append-only record of activity captured by the Identity Broker, Access Engine, harness, Trust Ratchet state store, and network enforcement point"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Agent Access Model",
+   "relation": "proposed_by",
+   "target": "Cloudflare",
+   "quote": "Cloudflare proposes the Agent Access Model (AAM), an access architecture for task-scoped agent runs.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Cloudflare proposes the Agent Access Model."
+  },
+  {
+   "source": "Agent Access Model",
+   "relation": "contrasts_with",
+   "target": "BeyondCorp",
+   "quote": "Cloudflare proposes the Agent Access Model (AAM), an access architecture for task-scoped agent runs. Against BeyondCorp's human-shaped controls, it argues that agent runtimes fail quietly by granting too much",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets AAM \"Against BeyondCorp's human-shaped controls.\""
+  },
+  {
+   "source": "Agent Identity Broker",
+   "relation": "uses",
+   "target": "DPoP",
+   "quote": "The Agent Identity Broker issues a credential at dispatch encoding who the agent is, who it acts for, and the task; DPoP binds the token to a proof key held by the harness so a leaked token alone cannot be replayed.",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes broker credential bound by DPoP to harness proof key.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Agent Access Model",
+   "relation": "uses",
+   "target": "least privilege",
+   "quote": "Cloudflare proposes the Agent Access Model (AAM), an access architecture for task-scoped agent runs. Against BeyondCorp's human-shaped controls, it argues that agent runtimes fail quietly by granting too much, and that least privilege must become a real-time system with an audit trail.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote argues least privilege must become real-time; does not say AAM uses it."
+  }
+ ]
+}

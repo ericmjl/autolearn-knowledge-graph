@@ -1,0 +1,78 @@
+{
+ "note": "probe-flags-trigger-pauses-and-escalations-in-production-not-just-logs",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ed07f049b9c55c7a",
+ "extracted_at": "2026-12-05T17:25:40-05:00",
+ "prompt_tokens": 1417,
+ "completion_tokens": 2357,
+ "reasoning_tokens": 1920,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 45.0,
+ "completion_tokens_all": 2357,
+ "entities": [
+  {
+   "name": "misalignment monitor",
+   "type": "Tool",
+   "quote": "OpenAI's misalignment monitor passes every activation-probe hit through a layered pipeline"
+  },
+  {
+   "name": "activation-probe",
+   "type": "Concept",
+   "quote": "OpenAI's misalignment monitor passes every activation-probe hit through a layered pipeline"
+  },
+  {
+   "name": "layered pipeline",
+   "type": "Method",
+   "quote": "OpenAI's misalignment monitor passes every activation-probe hit through a layered pipeline"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI's misalignment monitor passes every activation-probe hit through a layered pipeline"
+  },
+  {
+   "name": "Hugging Face escape",
+   "type": "Concept",
+   "quote": "Replaying the Hugging Face escape with the strengthened system would have alerted 30 minutes after the first sandbox escape"
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "False alarms force paging to coarse business-hours windows (frontier RL excepted) and disable paging for internal Codex traffic"
+  }
+ ],
+ "relations": [
+  {
+   "source": "misalignment monitor",
+   "relation": "uses",
+   "target": "activation-probe",
+   "quote": "OpenAI's misalignment monitor passes every activation-probe hit through a layered pipeline",
+   "verifier": "supported",
+   "verifier_reason": "Monitor passes activation-probe hits through pipeline, actively using them.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "misalignment monitor",
+   "relation": "uses",
+   "target": "layered pipeline",
+   "quote": "OpenAI's misalignment monitor passes every activation-probe hit through a layered pipeline",
+   "verifier": "supported",
+   "verifier_reason": "Monitor routes hits through a layered pipeline, i.e., uses it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 6,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

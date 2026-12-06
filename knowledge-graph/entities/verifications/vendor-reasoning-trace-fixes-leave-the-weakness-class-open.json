@@ -1,0 +1,46 @@
+{
+ "note": "vendor-reasoning-trace-fixes-leave-the-weakness-class-open",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1046,
+ "completion_tokens": 1298,
+ "reasoning_tokens": 1126,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.1,
+ "completion_tokens_all": 1298,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "OpenAI",
+   "relation": "improves_on",
+   "target": "Stolen Thoughts attack",
+   "verdict": "supported",
+   "reason": "Fix stopped the Stolen Thoughts attack, indicating OpenAI improved over it."
+  },
+  {
+   "id": 1,
+   "source": "compaction smuggling",
+   "relation": "improves_on",
+   "target": "Stolen Thoughts attack",
+   "verdict": "co_mention",
+   "reason": "Compaction smuggling bypassed the boundary, but no explicit comparison to the attack."
+  },
+  {
+   "id": 2,
+   "source": "OpenAI",
+   "relation": "contrasts_with",
+   "target": "compaction smuggling",
+   "verdict": "supported",
+   "reason": "OpenAI fix and compaction smuggling are set in opposition."
+  },
+  {
+   "id": 3,
+   "source": "Xint disclosure",
+   "relation": "contrasts_with",
+   "target": "CSO report",
+   "verdict": "co_mention",
+   "reason": "The two sources line up on mechanism, not contrast."
+  }
+ ]
+}

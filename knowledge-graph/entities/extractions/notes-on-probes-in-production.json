@@ -1,0 +1,168 @@
+{
+ "note": "notes-on-probes-in-production",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1047990844c79de0",
+ "extracted_at": "2026-12-05T08:23:41-05:00",
+ "prompt_tokens": 1782,
+ "completion_tokens": 5800,
+ "reasoning_tokens": 4463,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 103.0,
+ "completion_tokens_all": 5800,
+ "entities": [
+  {
+   "name": "Distribution shift",
+   "type": "Concept",
+   "quote": "The dominant failure mode is distribution shift, led by sequence-length mismatch"
+  },
+  {
+   "name": "Sequence-length mismatch",
+   "type": "Concept",
+   "quote": "The dominant failure mode is distribution shift, led by sequence-length mismatch"
+  },
+  {
+   "name": "MultiMax",
+   "type": "Method",
+   "quote": "MultiMax replaces the softmax average with a hard max per head, reducing long-context false-negative rate to 1.7%"
+  },
+  {
+   "name": "Max of Rolling Means Attention",
+   "type": "Method",
+   "quote": "Max of Rolling Means Attention (w=10) achieves 3.0%, versus 87.9% for standard attention."
+  },
+  {
+   "name": "Cascades",
+   "type": "Method",
+   "quote": "Cascades route only the uncertain band to expensive classifiers."
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic's cascade defers about 5.5% of traffic and cuts cost 5.4x"
+  },
+  {
+   "name": "Google",
+   "type": "Organization",
+   "quote": "Google's defers about 8% and achieves accuracy better than the LLM classifier alone at roughly 1/50th the inference cost."
+  },
+  {
+   "name": "False-negative rate",
+   "type": "Metric",
+   "quote": "reducing long-context false-negative rate to 1.7%"
+  },
+  {
+   "name": "False-refusal rate",
+   "type": "Metric",
+   "quote": "Anthropic's production system holds a 0.05% false-refusal rate"
+  },
+  {
+   "name": "Multi-layer linear probe",
+   "type": "Method",
+   "quote": "A multi-layer linear probe on a 27B-parameter model runs over 10,000x lower cost than LLM-based classifiers"
+  },
+  {
+   "name": "LLM classifiers",
+   "type": "Tool",
+   "quote": "cascades defer only the uncertain middle band to expensive LLM classifiers"
+  },
+  {
+   "name": "Standard attention",
+   "type": "Method",
+   "quote": "versus 87.9% for standard attention"
+  }
+ ],
+ "relations": [
+  {
+   "source": "MultiMax",
+   "relation": "measured_by",
+   "target": "False-negative rate",
+   "quote": "MultiMax replaces the softmax average with a hard max per head, reducing long-context false-negative rate to 1.7%",
+   "verifier": "supported",
+   "verifier_reason": "Quote states MultiMax reduces false-negative rate to 1.7%."
+  },
+  {
+   "source": "Max of Rolling Means Attention",
+   "relation": "measured_by",
+   "target": "False-negative rate",
+   "quote": "MultiMax replaces the softmax average with a hard max per head, reducing long-context false-negative rate to 1.7%; Max of Rolling Means Attention (w=10) achieves 3.0%, versus 87.9% for standard attention.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Max of Rolling Means Attention achieves 3.0% false-negative rate."
+  },
+  {
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "Cascades",
+   "quote": "Cascades route only the uncertain band to expensive classifiers. Anthropic's cascade defers about 5.5% of traffic and cuts cost 5.4x",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes Anthropic's cascade deferring traffic and cutting cost.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Google",
+   "relation": "uses",
+   "target": "Cascades",
+   "quote": "Cascades route only the uncertain band to expensive classifiers. Anthropic's cascade defers about 5.5% of traffic and cuts cost 5.4x; Google's defers about 8% and achieves accuracy better than the LLM classifier alone at roughly 1/50th the inference cost.",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes Google's cascade deferring traffic and improving accuracy/cost.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Anthropic",
+   "relation": "measured_by",
+   "target": "False-refusal rate",
+   "quote": "Anthropic's production system holds a 0.05% false-refusal rate (about 1 in 2,000 legitimate requests) after 1,736 cumulative hours of red-teaming across ~198,000 attempts.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Anthropic's production system holds a 0.05% false-refusal rate."
+  },
+  {
+   "source": "Sequence-length mismatch",
+   "relation": "part_of",
+   "target": "Distribution shift",
+   "quote": "The dominant failure mode is distribution shift, led by sequence-length mismatch",
+   "verifier": "supported",
+   "verifier_reason": "Quote says distribution shift is led by sequence-length mismatch."
+  },
+  {
+   "source": "MultiMax",
+   "relation": "improves_on",
+   "target": "Standard attention",
+   "quote": "MultiMax replaces the softmax average with a hard max per head, reducing long-context false-negative rate to 1.7%; Max of Rolling Means Attention (w=10) achieves 3.0%, versus 87.9% for standard attention.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts MultiMax's 1.7% with standard attention's 87.9%."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Multi-layer linear probe",
+    "relation": "improves_on",
+    "target": "LLM classifiers",
+    "quote": "A multi-layer linear probe on a 27B-parameter model runs over 10,000x lower cost than LLM-based classifiers"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Cascades",
+   "relation": "depends_on",
+   "target": "LLM classifiers",
+   "quote": "cascades defer only the uncertain middle band to expensive LLM classifiers",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says cascades defer to LLM classifiers; uses fits better than depends_on."
+  }
+ ]
+}

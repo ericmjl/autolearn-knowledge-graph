@@ -1,0 +1,22 @@
+{
+ "note": "real-time-monitors-read-chains-of-thought-and-that-bet-is-the-weak-link",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 857,
+ "completion_tokens": 157,
+ "reasoning_tokens": 104,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 2.9,
+ "completion_tokens_all": 157,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Real-time monitors",
+   "relation": "uses",
+   "target": "Chain of thought",
+   "verdict": "supported",
+   "reason": "Monitors read the chain of thought to distinguish deception; active use."
+  }
+ ]
+}

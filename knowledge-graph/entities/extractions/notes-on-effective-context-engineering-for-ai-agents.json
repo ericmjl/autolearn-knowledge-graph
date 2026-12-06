@@ -1,0 +1,244 @@
+{
+ "note": "notes-on-effective-context-engineering-for-ai-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "33e56a09c28e046b",
+ "extracted_at": "2026-12-05T01:20:49-05:00",
+ "seconds": 636.0,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 11575,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Effective context engineering for AI agents",
+   "type": "Paper",
+   "quote": "Notes on: Effective context engineering for AI agents"
+  },
+  {
+   "name": "context engineering",
+   "type": "Concept",
+   "quote": "Effective context engineering for AI agents"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic argues that context engineering, the curation of the token set an LLM sees at inference, is the natural progression of prompt engineering for long-running agents."
+  },
+  {
+   "name": "prompt engineering",
+   "type": "Concept",
+   "quote": "context engineering, the curation of the token set an LLM sees at inference, is the natural progression of prompt engineering for long-running agents."
+  },
+  {
+   "name": "Context rot",
+   "type": "Concept",
+   "quote": "Context rot and a finite attention budget make it a finite resource; effective agents use the smallest set of high-signal tokens."
+  },
+  {
+   "name": "compaction",
+   "type": "Method",
+   "quote": "For long-horizon tasks, agents use compaction, structured note-taking, and multi-agent architectures instead of relying on a bigger window."
+  },
+  {
+   "name": "structured note-taking",
+   "type": "Method",
+   "quote": "For long-horizon tasks, agents use compaction, structured note-taking, and multi-agent architectures instead of relying on a bigger window."
+  },
+  {
+   "name": "multi-agent architectures",
+   "type": "Method",
+   "quote": "For long-horizon tasks, agents use compaction, structured note-taking, and multi-agent architectures instead of relying on a bigger window."
+  },
+  {
+   "name": "attention budget",
+   "type": "Concept",
+   "quote": "Every token depletes a finite attention budget."
+  },
+  {
+   "name": "Goldilocks altitude",
+   "type": "Concept",
+   "quote": "System prompts should sit at a Goldilocks altitude."
+  },
+  {
+   "name": "Metadata",
+   "type": "Concept",
+   "quote": "Metadata is a behavior-shaping signal."
+  },
+  {
+   "name": "Just-in-time retrieval",
+   "type": "Method",
+   "quote": "Just-in-time retrieval beats pre-loading everything."
+  },
+  {
+   "name": "pre-loading",
+   "type": "Concept",
+   "quote": "Just-in-time retrieval beats pre-loading everything."
+  },
+  {
+   "name": "Diverse canonical examples",
+   "type": "Method",
+   "quote": "Anthropic recommends curating diverse, canonical examples instead"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "including everything outside the prompt: system instructions, tools, MCP, external data, and message history"
+  },
+  {
+   "name": "Progressive disclosure",
+   "type": "Concept",
+   "quote": "Progressive disclosure and layer-by-layer understanding. Each interaction yields context that informs the next decision"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Claude Code drops CLAUDE.md into context up front while glob and grep allow just-in-time retrieval"
+  },
+  {
+   "name": "glob",
+   "type": "Tool",
+   "quote": "Claude Code drops CLAUDE.md into context up front while glob and grep allow just-in-time retrieval"
+  },
+  {
+   "name": "note-taking",
+   "type": "Method",
+   "quote": "structured note-taking (persistent notes pulled back in later)"
+  },
+  {
+   "name": "sub-agents",
+   "type": "Concept",
+   "quote": "sub-agents explore with tens of thousands of tokens and return 1,000-2,000-token summaries"
+  },
+  {
+   "name": "tool result clearing",
+   "type": "Method",
+   "quote": "prefer tool result clearing as the lightest safe cut"
+  },
+  {
+   "name": "long-horizon coherence",
+   "type": "Concept",
+   "quote": "Long-horizon coherence comes from compaction, note-taking, and sub-agents."
+  },
+  {
+   "name": "hybrid strategy",
+   "type": "Concept",
+   "quote": "The hybrid strategy: load some up front, explore just-in-time."
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "Compaction should maximize recall, then precision."
+  },
+  {
+   "name": "precision",
+   "type": "Metric",
+   "quote": "Compaction should maximize recall, then precision."
+  }
+ ],
+ "relations": [
+  {
+   "source": "context engineering",
+   "relation": "improves_on",
+   "target": "prompt engineering",
+   "quote": "context engineering, the curation of the token set an LLM sees at inference, is the natural progression of prompt engineering for long-running agents.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says context engineering is the natural progression of prompt engineering."
+  },
+  {
+   "source": "MCP",
+   "relation": "part_of",
+   "target": "context engineering",
+   "quote": "Context engineering is the set of strategies for curating and maintaining the optimal set of tokens during LLM inference, including everything outside the prompt: system instructions, tools, MCP, external data, and message history.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists MCP among components included in context engineering."
+  },
+  {
+   "source": "Just-in-time retrieval",
+   "relation": "improves_on",
+   "target": "pre-loading",
+   "quote": "Just-in-time retrieval beats pre-loading everything.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says just-in-time retrieval beats pre-loading."
+  },
+  {
+   "source": "Diverse canonical examples",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "Anthropic recommends curating diverse, canonical examples instead, because examples are the pictures worth a thousand words.",
+   "verifier": "supported",
+   "verifier_reason": "Anthropic recommends curating diverse, canonical examples."
+  },
+  {
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "hybrid strategy",
+   "quote": "The hybrid strategy: load some up front, explore just-in-time.** Claude Code drops CLAUDE.md into context up front while glob and grep allow just-in-time retrieval",
+   "verifier": "supported",
+   "verifier_reason": "Claude Code loads up front and uses just-in-time retrieval.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "glob",
+   "quote": "Claude Code drops CLAUDE.md into context up front while glob and grep allow just-in-time retrieval",
+   "verifier": "supported",
+   "verifier_reason": "Quote says glob and grep allow just-in-time retrieval for Claude Code.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "compaction",
+   "relation": "part_of",
+   "target": "long-horizon coherence",
+   "quote": "Long-horizon coherence comes from compaction, note-taking, and sub-agents.",
+   "verifier": "supported",
+   "verifier_reason": "Compaction is listed as a source of long-horizon coherence."
+  },
+  {
+   "source": "note-taking",
+   "relation": "part_of",
+   "target": "long-horizon coherence",
+   "quote": "Long-horizon coherence comes from compaction, note-taking, and sub-agents.",
+   "verifier": "supported",
+   "verifier_reason": "Note-taking is listed as a source of long-horizon coherence."
+  },
+  {
+   "source": "sub-agents",
+   "relation": "part_of",
+   "target": "long-horizon coherence",
+   "quote": "Long-horizon coherence comes from compaction, note-taking, and sub-agents.",
+   "verifier": "supported",
+   "verifier_reason": "Sub-agents are listed as a source of long-horizon coherence."
+  },
+  {
+   "source": "tool result clearing",
+   "relation": "part_of",
+   "target": "compaction",
+   "quote": "The art of compaction is selection of what to keep versus discard; start by maximizing recall on complex traces, then iterate to eliminate superfluous content, and prefer tool result clearing as the lightest safe cut.",
+   "verifier": "supported",
+   "verifier_reason": "Tool result clearing is preferred within compaction."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 32,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "context engineering",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "Anthropic argues that context engineering, the curation of the token set an LLM sees at inference, is the natural progression of prompt engineering for long-running agents.",
+   "verifier": "co_mention",
+   "verifier_reason": "Anthropic argues about context engineering; it does not introduce it."
+  }
+ ]
+}

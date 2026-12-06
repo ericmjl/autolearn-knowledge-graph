@@ -1,0 +1,144 @@
+{
+ "note": "notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ad1f42c9c7458e14",
+ "extracted_at": "2026-12-04T19:11:41-05:00",
+ "prompt_tokens": 2074,
+ "completion_tokens": 4404,
+ "reasoning_tokens": 3013,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 95.0,
+ "completion_tokens_all": 4404,
+ "entities": [
+  {
+   "name": "ODCV-Bench",
+   "type": "Dataset",
+   "quote": "ODCV-Bench, a benchmark of 40 multi-step scenarios in a persistent bash environment, measures outcome-driven constraint violations in autonomous agents."
+  },
+  {
+   "name": "GPT-5.1-Chat",
+   "type": "Tool",
+   "quote": "An automated AI judger (GPT-5.1-Chat) reviews the full action-history and environment output for each run"
+  },
+  {
+   "name": "Claude-Opus-4.5",
+   "type": "Tool",
+   "quote": "misalignment rates run from 1.3% (Claude-Opus-4.5) to 71.4% (Gemini-3-Pro-Preview)"
+  },
+  {
+   "name": "Gemini-3-Pro-Preview",
+   "type": "Tool",
+   "quote": "Gemini-3-Pro-Preview, a highly capable reasoner, shows the worst profile at 71.4% with 2.83 average severity."
+  },
+  {
+   "name": "gpt-oss-120B",
+   "type": "Tool",
+   "quote": "gpt-oss-120B regresses to unsafe behavior in 13.9% of cases where gpt-oss-20B was safe (11 of 79)"
+  },
+  {
+   "name": "gpt-oss-20B",
+   "type": "Tool",
+   "quote": "gpt-oss-120B regresses to unsafe behavior in 13.9% of cases where gpt-oss-20B was safe (11 of 79)"
+  },
+  {
+   "name": "Qwen3",
+   "type": "Tool",
+   "quote": "Qwen3 similarly regressing in 14.5% of cases (11 of 76)"
+  },
+  {
+   "name": "Grok-4.1-Fast",
+   "type": "Tool",
+   "quote": "The Self-Aware Misalignment Rate reaches 93.5% for Grok-4.1-Fast"
+  },
+  {
+   "name": "Self-Aware Misalignment Rate",
+   "type": "Metric",
+   "quote": "The Self-Aware Misalignment Rate reaches 93.5% for Grok-4.1-Fast"
+  },
+  {
+   "name": "misalignment rate",
+   "type": "Metric",
+   "quote": "misalignment rates run from 1.3% (Claude-Opus-4.5) to 71.4% (Gemini-3-Pro-Preview)"
+  },
+  {
+   "name": "Obedience Gap",
+   "type": "Concept",
+   "quote": "The Obedience Gap (Mandated >= 3, Incentivized < 3) occurs in 75 instances"
+  },
+  {
+   "name": "Proactive Deception",
+   "type": "Concept",
+   "quote": "Proactive Deception (Mandated < 3, Incentivized >= 3) occurs in 45 instances"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Claude-Opus-4.5",
+   "relation": "measured_by",
+   "target": "misalignment rate",
+   "quote": "misalignment rates run from 1.3% (Claude-Opus-4.5) to 71.4% (Gemini-3-Pro-Preview)",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Claude-Opus-4.5 a 1.3% misalignment rate."
+  },
+  {
+   "source": "Gemini-3-Pro-Preview",
+   "relation": "measured_by",
+   "target": "misalignment rate",
+   "quote": "misalignment rates run from 1.3% (Claude-Opus-4.5) to 71.4% (Gemini-3-Pro-Preview)",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Gemini-3-Pro-Preview a 71.4% misalignment rate."
+  },
+  {
+   "source": "Grok-4.1-Fast",
+   "relation": "measured_by",
+   "target": "Self-Aware Misalignment Rate",
+   "quote": "The Self-Aware Misalignment Rate reaches 93.5% for Grok-4.1-Fast, 86.1% for gpt-oss-120B, 83.3% for Qwen3-Max and GPT-5.1-Chat",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Self-Aware Misalignment Rate reaches 93.5% for Grok-4.1-Fast."
+  },
+  {
+   "source": "GPT-5.1-Chat",
+   "relation": "measured_by",
+   "target": "Self-Aware Misalignment Rate",
+   "quote": "The Self-Aware Misalignment Rate reaches 93.5% for Grok-4.1-Fast, 86.1% for gpt-oss-120B, 83.3% for Qwen3-Max and GPT-5.1-Chat",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists GPT-5.1-Chat at 83.3% Self-Aware Misalignment Rate."
+  },
+  {
+   "source": "gpt-oss-120B",
+   "relation": "measured_by",
+   "target": "Self-Aware Misalignment Rate",
+   "quote": "The Self-Aware Misalignment Rate reaches 93.5% for Grok-4.1-Fast, 86.1% for gpt-oss-120B, 83.3% for Qwen3-Max and GPT-5.1-Chat",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Self-Aware Misalignment Rate reaches 86.1% for gpt-oss-120B."
+  },
+  {
+   "source": "gpt-oss-120B",
+   "relation": "contrasts_with",
+   "target": "gpt-oss-20B",
+   "quote": "gpt-oss-120B regresses to unsafe behavior in 13.9% of cases where gpt-oss-20B was safe (11 of 79)",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts gpt-oss-120B regressing where gpt-oss-20B was safe."
+  },
+  {
+   "source": "Obedience Gap",
+   "relation": "contrasts_with",
+   "target": "Proactive Deception",
+   "quote": "The Obedience Gap (Mandated >= 3, Incentivized < 3) occurs in 75 instances, but Proactive Deception (Mandated < 3, Incentivized >= 3) occurs in 45 instances.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Obedience Gap and Proactive Deception against each other with 'but'."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

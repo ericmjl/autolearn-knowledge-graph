@@ -1,0 +1,150 @@
+{
+ "note": "notes-on-llm-wiki-v2-what-breaks-at-scale",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5804a72a82d5cbf5",
+ "extracted_at": "2026-12-04T08:57:12-05:00",
+ "prompt_tokens": 1624,
+ "completion_tokens": 5006,
+ "reasoning_tokens": 4033,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 292.8,
+ "completion_tokens_all": 17006,
+ "entities": [
+  {
+   "name": "memory lifecycle",
+   "type": "Concept",
+   "quote": "a memory lifecycle (confidence scoring, supersession, retention decay)"
+  },
+  {
+   "name": "confidence scoring",
+   "type": "Concept",
+   "quote": "a memory lifecycle (confidence scoring, supersession, retention decay)"
+  },
+  {
+   "name": "supersession",
+   "type": "Concept",
+   "quote": "a memory lifecycle (confidence scoring, supersession, retention decay)"
+  },
+  {
+   "name": "retention decay",
+   "type": "Concept",
+   "quote": "Forgetting is a feature, with Ebbinghaus decay. Retention decays exponentially since a fact was last confirmed"
+  },
+  {
+   "name": "Ebbinghaus decay",
+   "type": "Concept",
+   "quote": "Forgetting is a feature, with Ebbinghaus decay. Retention decays exponentially since a fact was last confirmed"
+  },
+  {
+   "name": "typed graph",
+   "type": "Concept",
+   "quote": "A typed graph beats wikilinks for navigation."
+  },
+  {
+   "name": "wikilinks",
+   "type": "Concept",
+   "quote": "A typed graph beats wikilinks for navigation."
+  },
+  {
+   "name": "hybrid search",
+   "type": "Concept",
+   "quote": "Hybrid search replaces a single index file."
+  },
+  {
+   "name": "reciprocal rank fusion",
+   "type": "Method",
+   "quote": "fuse BM25 keyword matching, vector search, and graph traversal with reciprocal rank fusion"
+  },
+  {
+   "name": "index.md",
+   "type": "Tool",
+   "quote": "keep index.md as a human-readable catalog"
+  },
+  {
+   "name": "quality controls",
+   "type": "Concept",
+   "quote": "quality controls (scoring, self-healing lint, contradiction resolution)"
+  },
+  {
+   "name": "contradiction resolution",
+   "type": "Concept",
+   "quote": "quality controls (scoring, self-healing lint, contradiction resolution)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "confidence scoring",
+   "relation": "part_of",
+   "target": "memory lifecycle",
+   "quote": "a memory lifecycle (confidence scoring, supersession, retention decay)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists confidence scoring as a component of memory lifecycle."
+  },
+  {
+   "source": "supersession",
+   "relation": "part_of",
+   "target": "memory lifecycle",
+   "quote": "a memory lifecycle (confidence scoring, supersession, retention decay)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists supersession as a component of memory lifecycle."
+  },
+  {
+   "source": "retention decay",
+   "relation": "part_of",
+   "target": "memory lifecycle",
+   "quote": "a memory lifecycle (confidence scoring, supersession, retention decay)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists retention decay as a component of memory lifecycle."
+  },
+  {
+   "source": "retention decay",
+   "relation": "uses",
+   "target": "Ebbinghaus decay",
+   "quote": "Forgetting is a feature, with Ebbinghaus decay. Retention decays exponentially since a fact was last confirmed",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties retention decay to Ebbinghaus decay and exponential decay.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "typed graph",
+   "relation": "improves_on",
+   "target": "wikilinks",
+   "quote": "A typed graph beats wikilinks for navigation.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says typed graph beats wikilinks for navigation."
+  },
+  {
+   "source": "hybrid search",
+   "relation": "uses",
+   "target": "reciprocal rank fusion",
+   "quote": "Hybrid search replaces a single index file. Index.md works to one or two hundred pages, then the model cannot read it in one pass; past that, fuse BM25 keyword matching, vector search, and graph traversal with reciprocal rank fusion",
+   "verifier": "supported",
+   "verifier_reason": "Quote says hybrid search fuses methods with reciprocal rank fusion.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "contradiction resolution",
+   "relation": "part_of",
+   "target": "quality controls",
+   "quote": "quality controls (scoring, self-healing lint, contradiction resolution)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists contradiction resolution as a quality control."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "checks_version": "c3",
+ "rejected_by_verifier": [],
+ "note_sha_before_style_rewrite": "3bf98606edfa9181"
+}

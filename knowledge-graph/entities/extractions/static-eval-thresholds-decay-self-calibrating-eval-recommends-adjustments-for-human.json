@@ -1,0 +1,145 @@
+{
+ "note": "static-eval-thresholds-decay-self-calibrating-eval-recommends-adjustments-for-human",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cb691d62e4e4e23b",
+ "extracted_at": "2026-12-05T19:09:05-05:00",
+ "prompt_tokens": 1591,
+ "completion_tokens": 6450,
+ "reasoning_tokens": 5323,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 112.4,
+ "completion_tokens_all": 6450,
+ "entities": [
+  {
+   "name": "Static eval thresholds",
+   "type": "Concept",
+   "quote": "Static eval thresholds decay; self-calibrating eval recommends adjustments for human approval"
+  },
+  {
+   "name": "Self-calibrating eval",
+   "type": "Concept",
+   "quote": "Static eval thresholds decay; self-calibrating eval recommends adjustments for human approval"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "Chen et al. measured GPT-4's rate of directly executable code generations falling from 52% to 10% in three months"
+  },
+  {
+   "name": "directly executable code generations",
+   "type": "Metric",
+   "quote": "Chen et al. measured GPT-4's rate of directly executable code generations falling from 52% to 10% in three months"
+  },
+  {
+   "name": "starting bar",
+   "type": "Concept",
+   "quote": "the starting bar is set offline: minimum precision and recall requirements, stratified cross-validation, calibration checks, and Platt scaling only when calibration is poor"
+  },
+  {
+   "name": "Stratified cross-validation",
+   "type": "Method",
+   "quote": "the starting bar is set offline: minimum precision and recall requirements, stratified cross-validation, calibration checks, and Platt scaling only when calibration is poor"
+  },
+  {
+   "name": "Platt scaling",
+   "type": "Method",
+   "quote": "the starting bar is set offline: minimum precision and recall requirements, stratified cross-validation, calibration checks, and Platt scaling only when calibration is poor"
+  },
+  {
+   "name": "Threshold drift",
+   "type": "Concept",
+   "quote": "The discipline is to tell threshold drift apart from actual quality drift before trusting a failure spike"
+  },
+  {
+   "name": "Quality drift",
+   "type": "Concept",
+   "quote": "The discipline is to tell threshold drift apart from actual quality drift before trusting a failure spike"
+  },
+  {
+   "name": "Human approval",
+   "type": "Concept",
+   "quote": "self-calibrating eval recommends adjustments for human approval"
+  },
+  {
+   "name": "launch-day baselines",
+   "type": "Concept",
+   "quote": "deployment-time tuning and launch-day baselines are one-time events, while monitor-detect-recommend-approve and re-baseline are ongoing"
+  },
+  {
+   "name": "re-baseline",
+   "type": "Method",
+   "quote": "deployment-time tuning and launch-day baselines are one-time events, while monitor-detect-recommend-approve and re-baseline are ongoing"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Static eval thresholds",
+   "relation": "contrasts_with",
+   "target": "Self-calibrating eval",
+   "quote": "Static eval thresholds decay; self-calibrating eval recommends adjustments for human approval",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets static thresholds against self-calibrating eval."
+  },
+  {
+   "source": "GPT-4",
+   "relation": "measured_by",
+   "target": "directly executable code generations",
+   "quote": "Chen et al. measured GPT-4's rate of directly executable code generations falling from 52% to 10% in three months",
+   "verifier": "supported",
+   "verifier_reason": "Quote says GPT-4's rate of directly executable code generations was measured."
+  },
+  {
+   "source": "Stratified cross-validation",
+   "relation": "part_of",
+   "target": "starting bar",
+   "quote": "the starting bar is set offline: minimum precision and recall requirements, stratified cross-validation, calibration checks, and Platt scaling only when calibration is poor",
+   "verifier": "supported",
+   "verifier_reason": "Stratified cross-validation is listed as part of the starting bar."
+  },
+  {
+   "source": "Platt scaling",
+   "relation": "part_of",
+   "target": "starting bar",
+   "quote": "the starting bar is set offline: minimum precision and recall requirements, stratified cross-validation, calibration checks, and Platt scaling only when calibration is poor",
+   "verifier": "supported",
+   "verifier_reason": "Platt scaling is listed among starting bar components."
+  },
+  {
+   "source": "Threshold drift",
+   "relation": "contrasts_with",
+   "target": "Quality drift",
+   "quote": "The discipline is to tell threshold drift apart from actual quality drift before trusting a failure spike",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly tells threshold drift apart from quality drift."
+  },
+  {
+   "source": "launch-day baselines",
+   "relation": "contrasts_with",
+   "target": "re-baseline",
+   "quote": "deployment-time tuning and launch-day baselines are one-time events, while monitor-detect-recommend-approve and re-baseline are ongoing",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts one-time launch-day baselines with ongoing re-baseline."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Self-calibrating eval",
+   "relation": "depends_on",
+   "target": "Human approval",
+   "quote": "self-calibrating eval recommends adjustments for human approval",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions human approval but does not say eval depends on it."
+  }
+ ]
+}

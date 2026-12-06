@@ -1,0 +1,129 @@
+{
+ "note": "notes-on-can-compaction-summaries-be-trusted",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0ec8afed808668c6",
+ "extracted_at": "2026-12-05T16:08:39-05:00",
+ "prompt_tokens": 1887,
+ "completion_tokens": 3346,
+ "reasoning_tokens": 2473,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 88.9,
+ "completion_tokens_all": 3346,
+ "entities": [
+  {
+   "name": "Compaction summary",
+   "type": "Concept",
+   "quote": "The model writes the compaction summary and the agent loop sends it back as prior state"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI's two misalignment reports make the size of the gap concrete"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic signs its on-demand compaction block"
+  },
+  {
+   "name": "5.6-Sol",
+   "type": "Tool",
+   "quote": "2.15% of 5.6-Sol reinforcement learning summaries"
+  },
+  {
+   "name": "GPT-6-Astra",
+   "type": "Tool",
+   "quote": "0.27% of GPT-6-Astra"
+  },
+  {
+   "name": "Prompt-injection report",
+   "type": "Paper",
+   "quote": "27 jailbreak-shaped summaries across one training run in the prompt-injection report"
+  },
+  {
+   "name": "Deception report",
+   "type": "Paper",
+   "quote": "a rate instead of a count in the deception report"
+  },
+  {
+   "name": "Signed compaction block",
+   "type": "Concept",
+   "quote": "Anthropic's on-demand compaction returns a single signed compaction block"
+  },
+  {
+   "name": "Injection checks",
+   "type": "Method",
+   "quote": "A compaction summary deserves the same injection checks as tool output"
+  },
+  {
+   "name": "System prompt",
+   "type": "Concept",
+   "quote": "Standing instructions belong in the system prompt, not the summarisable window"
+  },
+  {
+   "name": "Standing instructions",
+   "type": "Concept",
+   "quote": "Standing instructions belong in the system prompt, not the summarisable window"
+  },
+  {
+   "name": "Tool output",
+   "type": "Concept",
+   "quote": "A compaction summary deserves the same injection checks as tool output"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Prompt-injection report",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "quote": "OpenAI's two misalignment reports make the size of the gap concrete: 27 jailbreak-shaped summaries across one training run in the prompt-injection report",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the prompt-injection report to OpenAI."
+  },
+  {
+   "source": "Deception report",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "quote": "OpenAI's two misalignment reports make the size of the gap concrete: 27 jailbreak-shaped summaries across one training run in the prompt-injection report, and a rate instead of a count in the deception report",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the deception report to OpenAI."
+  },
+  {
+   "source": "Standing instructions",
+   "relation": "part_of",
+   "target": "System prompt",
+   "quote": "Standing instructions belong in the system prompt, not the summarisable window",
+   "verifier": "supported",
+   "verifier_reason": "Quote states standing instructions belong in the system prompt."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Signed compaction block",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "Anthropic's on-demand compaction returns a single signed compaction block",
+   "verifier": "co_mention",
+   "verifier_reason": "Block is returned by Anthropic's compaction, not said to be proposed by it."
+  },
+  {
+   "source": "Compaction summary",
+   "relation": "uses",
+   "target": "Injection checks",
+   "quote": "A compaction summary deserves the same injection checks as tool output",
+   "verifier": "co_mention",
+   "verifier_reason": "Summary is said to deserve injection checks, not to actively use them."
+  }
+ ]
+}

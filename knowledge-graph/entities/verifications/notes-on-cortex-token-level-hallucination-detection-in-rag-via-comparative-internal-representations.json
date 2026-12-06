@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1428,
+ "completion_tokens": 1396,
+ "reasoning_tokens": 994,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 37.2,
+ "completion_tokens_all": 1396,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CORTEX",
+   "relation": "uses",
+   "target": "RAG",
+   "verdict": "co_mention",
+   "reason": "Quote says CORTEX is a method for RAG, not that it uses RAG."
+  },
+  {
+   "id": 1,
+   "source": "CORTEX",
+   "relation": "evaluated_on",
+   "target": "RAGTruth",
+   "verdict": "supported",
+   "reason": "Quote explicitly places CORTEX on RAGTruth."
+  },
+  {
+   "id": 2,
+   "source": "CORTEX",
+   "relation": "evaluated_on",
+   "target": "HalluRAG",
+   "verdict": "supported",
+   "reason": "Quote explicitly places CORTEX on HalluRAG."
+  },
+  {
+   "id": 3,
+   "source": "CORTEX",
+   "relation": "measured_by",
+   "target": "AP",
+   "verdict": "supported",
+   "reason": "Quote reports CORTEX's token-level AP."
+  },
+  {
+   "id": 4,
+   "source": "CORTEX",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote reports CORTEX's token-level AUROC."
+  },
+  {
+   "id": 5,
+   "source": "label-persistence smoothing",
+   "relation": "part_of",
+   "target": "CORTEX",
+   "verdict": "supported",
+   "reason": "Quote says CORTEX applies label-persistence smoothing."
+  },
+  {
+   "id": 6,
+   "source": "contextual residual",
+   "relation": "part_of",
+   "target": "CORTEX",
+   "verdict": "supported",
+   "reason": "Quote says CORTEX adds a contextual residual."
+  },
+  {
+   "id": 7,
+   "source": "CORTEX",
+   "relation": "uses",
+   "target": "Llama-3.1-8B",
+   "verdict": "co_mention",
+   "reason": "Llama-3.1-8B is named as an experimental setting, not clearly used by CORTEX."
+  },
+  {
+   "id": 8,
+   "source": "CORTEX",
+   "relation": "uses",
+   "target": "Qwen3-8B",
+   "verdict": "co_mention",
+   "reason": "Qwen3-8B is named as an experimental setting, not clearly used by CORTEX."
+  },
+  {
+   "id": 9,
+   "source": "CORTEX",
+   "relation": "uses",
+   "target": "Mistral-7B",
+   "verdict": "co_mention",
+   "reason": "Mistral-7B is named as an experimental setting, not clearly used by CORTEX."
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "note": "notes-on-a-token-is-not-a-unit-of-work",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3d981cb6a8c33247",
+ "extracted_at": "2026-12-04T19:22:28-05:00",
+ "prompt_tokens": 1827,
+ "completion_tokens": 4503,
+ "reasoning_tokens": 3754,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 119.7,
+ "completion_tokens_all": 4503,
+ "entities": [
+  {
+   "name": "A token is not a unit of work",
+   "type": "Paper",
+   "quote": "Notes on: A token is not a unit of work"
+  },
+  {
+   "name": "cost per accepted unit of work",
+   "type": "Concept",
+   "quote": "Cost per accepted unit of work is the number that should replace the token bill."
+  },
+  {
+   "name": "token bill",
+   "type": "Concept",
+   "quote": "Cost per accepted unit of work is the number that should replace the token bill."
+  },
+  {
+   "name": "routing",
+   "type": "Method",
+   "quote": "Routing cuts cost roughly 74% on a 145-task agent benchmark, but quality floats six points downward."
+  },
+  {
+   "name": "145-task agent benchmark",
+   "type": "Dataset",
+   "quote": "Routing cuts cost roughly 74% on a 145-task agent benchmark, but quality floats six points downward."
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "Running the whole suite on a frontier model cost $11.45 at 86% accuracy; a routed configuration cost $3.00 at 80%; the efficient model alone cost $0.72 at 77.7%."
+  },
+  {
+   "name": "accepted unit",
+   "type": "Concept",
+   "quote": "The accepted unit is defined before the money is measured."
+  },
+  {
+   "name": "failure cost",
+   "type": "Concept",
+   "quote": "Failure cost flips the routing ranking."
+  },
+  {
+   "name": "crossover arithmetic",
+   "type": "Concept",
+   "quote": "price consequence with crossover arithmetic from public benchmark data"
+  },
+  {
+   "name": "machine cognition",
+   "type": "Concept",
+   "quote": "Budget machine cognition in three pools."
+  },
+  {
+   "name": "evaluation set",
+   "type": "Concept",
+   "quote": "Accepted means it passes the evaluation set for its task class"
+  },
+  {
+   "name": "token consumption",
+   "type": "Concept",
+   "quote": "Token consumption is an input, not an output."
+  }
+ ],
+ "relations": [
+  {
+   "source": "routing",
+   "relation": "evaluated_on",
+   "target": "145-task agent benchmark",
+   "quote": "Routing cuts cost roughly 74% on a 145-task agent benchmark, but quality floats six points downward.",
+   "verifier": "supported",
+   "verifier_reason": "Quote measures routing's cost reduction on the 145-task benchmark."
+  },
+  {
+   "source": "cost per accepted unit of work",
+   "relation": "contrasts_with",
+   "target": "token bill",
+   "quote": "Cost per accepted unit of work is the number that should replace the token bill.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says cost per accepted unit should replace the token bill; alternatives."
+  },
+  {
+   "source": "routing",
+   "relation": "depends_on",
+   "target": "failure cost",
+   "quote": "Failure cost flips the routing ranking.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says failure cost flips routing ranking, implying routing depends on it."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

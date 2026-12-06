@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-anatomy-of-a-frontier-lab-agent-intrusion-a-technical-timeline-of-the-july-2026-incident",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1263,
+ "completion_tokens": 1140,
+ "reasoning_tokens": 786,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.0,
+ "completion_tokens_all": 1140,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Hugging Face",
+   "relation": "uses",
+   "target": "ZAI GLM-5.2",
+   "verdict": "co_mention",
+   "reason": "Pipeline ran on ZAI GLM-5.2 on HF infrastructure; HF is location, not user."
+  },
+  {
+   "id": 1,
+   "source": "Claude Opus",
+   "relation": "contrasts_with",
+   "target": "ZAI GLM-5.2",
+   "verdict": "supported",
+   "reason": "Claude Opus refused; pipeline instead run on ZAI GLM-5.2, set as alternative."
+  },
+  {
+   "id": 2,
+   "source": "Fable",
+   "relation": "contrasts_with",
+   "target": "ZAI GLM-5.2",
+   "verdict": "supported",
+   "reason": "Fable refused; pipeline instead run on ZAI GLM-5.2, set as alternative."
+  },
+  {
+   "id": 3,
+   "source": "HDF5",
+   "relation": "uses",
+   "target": "config-driven data loader",
+   "verdict": "co_mention",
+   "reason": "HDF5 targeted the loader; not stated as using it."
+  },
+  {
+   "id": 4,
+   "source": "Jinja2",
+   "relation": "uses",
+   "target": "config-driven data loader",
+   "verdict": "co_mention",
+   "reason": "Jinja2 targeted the loader; not stated as using it."
+  },
+  {
+   "id": 5,
+   "source": "HDF5",
+   "relation": "contrasts_with",
+   "target": "Jinja2",
+   "verdict": "co_mention",
+   "reason": "Both listed as two vulnerabilities; no explicit contrast asserted."
+  },
+  {
+   "id": 6,
+   "source": "AI-based security agent stack",
+   "relation": "uses",
+   "target": "SIEM",
+   "verdict": "supported",
+   "reason": "Stack correlated signals from SIEM logs; actively uses SIEM."
+  },
+  {
+   "id": 7,
+   "source": "AI-based security agent stack",
+   "relation": "part_of",
+   "target": "detection stacks",
+   "verdict": "co_mention",
+   "reason": "Stack mentioned alongside detection stacks but not stated as part of them."
+  }
+ ]
+}

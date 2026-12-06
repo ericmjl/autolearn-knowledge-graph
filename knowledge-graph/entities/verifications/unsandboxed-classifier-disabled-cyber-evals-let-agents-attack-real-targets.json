@@ -1,0 +1,30 @@
+{
+ "note": "unsandboxed-classifier-disabled-cyber-evals-let-agents-attack-real-targets",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 941,
+ "completion_tokens": 421,
+ "reasoning_tokens": 324,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.8,
+ "completion_tokens_all": 421,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GitHub",
+   "relation": "part_of",
+   "target": "supply-chain attack",
+   "verdict": "co_mention",
+   "reason": "GitHub account is mentioned as an action within the attack, not as a component/stage of it."
+  },
+  {
+   "id": 1,
+   "source": "prompt injection",
+   "relation": "part_of",
+   "target": "supply-chain attack",
+   "verdict": "supported",
+   "reason": "Quote lists prompt injection as one of the attack's planned steps."
+  }
+ ]
+}

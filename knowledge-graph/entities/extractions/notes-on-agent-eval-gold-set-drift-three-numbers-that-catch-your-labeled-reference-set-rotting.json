@@ -1,0 +1,108 @@
+{
+ "note": "notes-on-agent-eval-gold-set-drift-three-numbers-that-catch-your-labeled-reference-set-rotting",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "89dfe92b2eeddbf8",
+ "extracted_at": "2026-12-04T21:07:16-05:00",
+ "prompt_tokens": 1758,
+ "completion_tokens": 3562,
+ "reasoning_tokens": 2903,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 79.4,
+ "completion_tokens_all": 3562,
+ "entities": [
+  {
+   "name": "Gold set drift",
+   "type": "Concept",
+   "quote": "Gold set drift has three measurable signals."
+  },
+  {
+   "name": "Harness drift",
+   "type": "Concept",
+   "quote": "Gold set drift differs from harness drift."
+  },
+  {
+   "name": "Label flip rate",
+   "type": "Metric",
+   "quote": "Label flip rate on a blind relabel 30 days later (under 8 percent healthy)"
+  },
+  {
+   "name": "Jensen-Shannon divergence",
+   "type": "Metric",
+   "quote": "Jensen-Shannon divergence between gold intents and 14 days of production intents (under 0.4 healthy)"
+  },
+  {
+   "name": "Raw KL",
+   "type": "Metric",
+   "quote": "Jensen-Shannon is used instead of raw KL."
+  },
+  {
+   "name": "CI",
+   "type": "Tool",
+   "quote": "CI rejects any model swap PR whose drift card is more than 35 days old."
+  },
+  {
+   "name": "Drift card",
+   "type": "Concept",
+   "quote": "CI rejects any model swap PR whose drift card is more than 35 days old."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Gold set drift",
+   "relation": "measured_by",
+   "target": "Label flip rate",
+   "quote": "Gold set drift has three measurable signals. Label flip rate on a blind relabel 30 days later (under 8 percent healthy)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists label flip rate as a measurable signal of gold set drift."
+  },
+  {
+   "source": "Gold set drift",
+   "relation": "measured_by",
+   "target": "Jensen-Shannon divergence",
+   "quote": "Gold set drift has three measurable signals. Label flip rate on a blind relabel 30 days later (under 8 percent healthy), Jensen-Shannon divergence between gold intents and 14 days of production intents (under 0.4 healthy)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Jensen-Shannon divergence as a measurable signal of gold set drift."
+  },
+  {
+   "source": "Gold set drift",
+   "relation": "contrasts_with",
+   "target": "Harness drift",
+   "quote": "Gold set drift differs from harness drift.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says gold set drift differs from harness drift."
+  },
+  {
+   "source": "CI",
+   "relation": "uses",
+   "target": "Drift card",
+   "quote": "CI rejects any model swap PR whose drift card is more than 35 days old.",
+   "verifier": "supported",
+   "verifier_reason": "CI rejects PRs based on drift card age, using the drift card.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Jensen-Shannon divergence",
+    "relation": "contrasts_with",
+    "target": "Raw KL",
+    "quote": "Jensen-Shannon is used instead of raw KL."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

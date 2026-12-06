@@ -1,0 +1,38 @@
+{
+ "note": "a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 912,
+ "completion_tokens": 416,
+ "reasoning_tokens": 275,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.0,
+ "completion_tokens_all": 416,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "model drift",
+   "relation": "contrasts_with",
+   "target": "input drift",
+   "verdict": "supported",
+   "reason": "Quote explicitly separates model drift from input drift, setting them against each other."
+  },
+  {
+   "id": 1,
+   "source": "canary",
+   "relation": "uses",
+   "target": "gold set",
+   "verdict": "supported",
+   "reason": "Canary is seeded from the gold set, indicating it is built/used from it."
+  },
+  {
+   "id": 2,
+   "source": "drift zones",
+   "relation": "depends_on",
+   "target": "canary",
+   "verdict": "supported",
+   "reason": "Without a frozen canary, drift zones are unfalsifiable, so zones depend on canary."
+  }
+ ]
+}

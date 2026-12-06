@@ -1,0 +1,46 @@
+{
+ "note": "ground-truth-free-control-tasks-expose-judge-bias-that-blind-evaluation-hides",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 986,
+ "completion_tokens": 879,
+ "reasoning_tokens": 694,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.3,
+ "completion_tokens_all": 879,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Judge bias",
+   "relation": "depends_on",
+   "target": "Control tasks",
+   "verdict": "co_mention",
+   "reason": "Quote says detection of judge bias comes from control tasks, not that judge bias depends on them."
+  },
+  {
+   "id": 1,
+   "source": "Control tasks",
+   "relation": "improves_on",
+   "target": "Blind scoring",
+   "verdict": "supported",
+   "reason": "Blind scoring conflates authorship/style/quality; control tasks hold authorship and quality constant."
+  },
+  {
+   "id": 2,
+   "source": "Control tasks",
+   "relation": "improves_on",
+   "target": "Blind evaluation",
+   "verdict": "co_mention",
+   "reason": "Only notes control tasks are invisible to blind evaluation; no explicit improvement claim."
+  },
+  {
+   "id": 3,
+   "source": "Calibration",
+   "relation": "measured_by",
+   "target": "Standard deviation",
+   "verdict": "supported",
+   "reason": "Calibration is assessed by rerunning judgments; standard deviation flags unreliable inputs."
+  }
+ ]
+}

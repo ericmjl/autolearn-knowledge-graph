@@ -1,0 +1,166 @@
+{
+ "note": "notes-on-introducing-advanced-tool-use-for-claude",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d9469fa410b5d81e",
+ "extracted_at": "2026-12-05T04:51:02-05:00",
+ "prompt_tokens": 1765,
+ "completion_tokens": 4313,
+ "reasoning_tokens": 3273,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 68.3,
+ "completion_tokens_all": 4313,
+ "entities": [
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic describes three features"
+  },
+  {
+   "name": "Tool Search Tool",
+   "type": "Method",
+   "quote": "Tool Search Tool (on-demand discovery of tool definitions, with defer_loading)"
+  },
+  {
+   "name": "Programmatic Tool Calling",
+   "type": "Method",
+   "quote": "Programmatic Tool Calling (orchestration through code instead of natural-language round-trips)"
+  },
+  {
+   "name": "Tool Use Examples",
+   "type": "Method",
+   "quote": "Tool Use Examples (sample calls that show usage patterns JSON schemas cannot express)"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "MCP evaluation accuracy"
+  },
+  {
+   "name": "Opus 4",
+   "type": "Tool",
+   "quote": "Opus 4: 49% to 74%"
+  },
+  {
+   "name": "Opus 4.5",
+   "type": "Tool",
+   "quote": "Opus 4.5: 79.5% to 88.1%"
+  },
+  {
+   "name": "token usage",
+   "type": "Metric",
+   "quote": "Tool Search Tool cuts token usage by 85%"
+  },
+  {
+   "name": "GIA benchmarks",
+   "type": "Dataset",
+   "quote": "GIA benchmarks improved from 46.5% to 51.2%"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Tool Search Tool",
+   "relation": "measured_by",
+   "target": "token usage",
+   "quote": "Tool Search Tool cuts token usage by 85% while improving MCP evaluation accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Tool Search Tool cuts token usage by 85%."
+  },
+  {
+   "source": "Programmatic Tool Calling",
+   "relation": "improves_on",
+   "target": "GIA benchmarks",
+   "quote": "Programmatic Tool Calling cuts average token use 37% (43,588 to 27,297) while improving internal knowledge retrieval and GIA benchmarks by a few points.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Programmatic Tool Calling improves GIA benchmarks."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "accuracy",
+    "type": "Metric",
+    "quote": "improves MCP evaluation accuracy"
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Tool Use Examples",
+    "relation": "proposed_by",
+    "target": "Anthropic",
+    "quote": "Programmatic Tool Calling (orchestration through code instead of natural-language round-trips), and Tool Use Examples"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Tool Search Tool",
+    "relation": "measured_by",
+    "target": "accuracy",
+    "quote": "Tool Search Tool cuts token usage by 85% while improving MCP evaluation accuracy"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Tool Use Examples",
+    "relation": "measured_by",
+    "target": "accuracy",
+    "quote": "Tool Use Examples improve accuracy from 72% to 90% on complex parameter handling."
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Opus 4",
+    "relation": "measured_by",
+    "target": "accuracy",
+    "quote": "MCP evaluation accuracy (Opus 4: 49% to 74%; Opus 4.5: 79.5% to 88.1%)"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Opus 4.5",
+    "relation": "measured_by",
+    "target": "accuracy",
+    "quote": "MCP evaluation accuracy (Opus 4: 49% to 74%; Opus 4.5: 79.5% to 88.1%)"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Tool Search Tool",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "Anthropic describes three features that let agents work with hundreds or thousands of tools: the Tool Search Tool",
+   "verifier": "co_mention",
+   "verifier_reason": "Anthropic describes the Tool Search Tool but does not say it introduced it."
+  },
+  {
+   "source": "Programmatic Tool Calling",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "Anthropic describes three features that let agents work with hundreds or thousands of tools: the Tool Search Tool (on-demand discovery of tool definitions, with defer_loading), Programmatic Tool Calling",
+   "verifier": "co_mention",
+   "verifier_reason": "Anthropic describes Programmatic Tool Calling but does not say it proposed it."
+  }
+ ]
+}

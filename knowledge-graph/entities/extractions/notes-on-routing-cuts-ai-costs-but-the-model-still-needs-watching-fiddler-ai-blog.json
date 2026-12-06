@@ -1,0 +1,114 @@
+{
+ "note": "notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9294151108e72148",
+ "extracted_at": "2026-12-05T09:48:05-05:00",
+ "prompt_tokens": 1689,
+ "completion_tokens": 3912,
+ "reasoning_tokens": 3169,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 77.6,
+ "completion_tokens_all": 3912,
+ "entities": [
+  {
+   "name": "LLM routers",
+   "type": "Concept",
+   "quote": "LLM routers cut per-request cost by sending each request to the cheapest model that clears a quality bar"
+  },
+  {
+   "name": "Ramp Router",
+   "type": "Tool",
+   "quote": "Ramp Router routes every AI request to the lowest-cost model that clears a quality bar"
+  },
+  {
+   "name": "quality bar",
+   "type": "Concept",
+   "quote": "The quality bar is the load-bearing part of routing."
+  },
+  {
+   "name": "routing",
+   "type": "Concept",
+   "quote": "The quality bar is the load-bearing part of routing."
+  },
+  {
+   "name": "Evaluation Trust Tax",
+   "type": "Concept",
+   "quote": "The Evaluation Trust Tax leaks routing savings back out as evaluation cost."
+  },
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "If verifying routed traffic requires sending every response to an external LLM-as-a-judge"
+  },
+  {
+   "name": "Fiddler Centor",
+   "type": "Tool",
+   "quote": "Fiddler Centor Models are purpose-built evaluators benchmarked for the evaluation task itself"
+  },
+  {
+   "name": "AI control plane",
+   "type": "Concept",
+   "quote": "It positions a model-agnostic AI control plane (cost gateway, adaptive routing, continuous evaluation, monitoring, audit)"
+  },
+  {
+   "name": "Fiddler AI Blog",
+   "type": "Paper",
+   "quote": "Notes on: Routing Cuts AI Costs But the Model Still Needs Watching | Fiddler AI Blog"
+  },
+  {
+   "name": "governance",
+   "type": "Concept",
+   "quote": "Governance requires knowing which model served a request and why."
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM routers",
+   "relation": "uses",
+   "target": "quality bar",
+   "quote": "LLM routers cut per-request cost by sending each request to the cheapest model that clears a quality bar",
+   "verifier": "supported",
+   "verifier_reason": "Routers route to cheapest model clearing the quality bar.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Ramp Router",
+   "relation": "uses",
+   "target": "quality bar",
+   "quote": "Ramp Router routes every AI request to the lowest-cost model that clears a quality bar",
+   "verifier": "supported",
+   "verifier_reason": "Ramp Router routes to lowest-cost model clearing the quality bar.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "quality bar",
+   "relation": "part_of",
+   "target": "routing",
+   "quote": "The quality bar is the load-bearing part of routing.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly calls quality bar the load-bearing part of routing."
+  },
+  {
+   "source": "Evaluation Trust Tax",
+   "relation": "depends_on",
+   "target": "LLM-as-a-judge",
+   "quote": "If verifying routed traffic requires sending every response to an external LLM-as-a-judge, the savings from routing leak back out as an Evaluation Trust Tax.",
+   "verifier": "supported",
+   "verifier_reason": "Trust Tax arises when verification requires external LLM-as-a-judge."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

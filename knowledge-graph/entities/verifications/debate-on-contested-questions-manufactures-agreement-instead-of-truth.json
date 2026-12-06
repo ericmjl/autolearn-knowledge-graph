@@ -1,0 +1,46 @@
+{
+ "note": "debate-on-contested-questions-manufactures-agreement-instead-of-truth",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 985,
+ "completion_tokens": 561,
+ "reasoning_tokens": 382,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.7,
+ "completion_tokens_all": 561,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Mistral-7B",
+   "relation": "measured_by",
+   "target": "ambiguity detection",
+   "verdict": "supported",
+   "reason": "Quote states Mistral-7B reached 76.7% ambiguity detection, a measured result."
+  },
+  {
+   "id": 1,
+   "source": "social accommodation",
+   "relation": "contrasts_with",
+   "target": "resolved disagreement",
+   "verdict": "supported",
+   "reason": "Quote sets social accommodation against resolved disagreement with \"rather than\"."
+  },
+  {
+   "id": 2,
+   "source": "contestable map",
+   "relation": "contrasts_with",
+   "target": "confident verdict",
+   "verdict": "supported",
+   "reason": "Quote contrasts contestable map with confident verdict via \"rather than\"."
+  },
+  {
+   "id": 3,
+   "source": "unstructured debate layer",
+   "relation": "contrasts_with",
+   "target": "verified debate",
+   "verdict": "supported",
+   "reason": "Quote sets unstructured debate layer against verified debate as alternatives."
+  }
+ ]
+}

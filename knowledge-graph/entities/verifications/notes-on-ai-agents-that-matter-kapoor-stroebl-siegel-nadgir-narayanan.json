@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 922,
+ "completion_tokens": 1138,
+ "reasoning_tokens": 1015,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.6,
+ "completion_tokens_all": 1138,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "overfit",
+   "relation": "depends_on",
+   "target": "holdout sets",
+   "verdict": "supported",
+   "reason": "Weak holdout sets lead to agents that overfit."
+  },
+  {
+   "id": 1,
+   "source": "reproducibility",
+   "relation": "depends_on",
+   "target": "standardization",
+   "verdict": "supported",
+   "reason": "Lack of standardization leads to lack of reproducibility."
+  },
+  {
+   "id": 2,
+   "source": "joint cost-accuracy optimization",
+   "relation": "measured_by",
+   "target": "cost",
+   "verdict": "co_mention",
+   "reason": "Quote says optimization reduces cost, not that it is measured by cost."
+  }
+ ]
+}

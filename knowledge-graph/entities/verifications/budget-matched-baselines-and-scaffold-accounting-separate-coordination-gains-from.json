@@ -1,0 +1,62 @@
+{
+ "note": "budget-matched-baselines-and-scaffold-accounting-separate-coordination-gains-from",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1072,
+ "completion_tokens": 886,
+ "reasoning_tokens": 637,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.0,
+ "completion_tokens_all": 886,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "multi-agent coordination",
+   "relation": "depends_on",
+   "target": "scaffold tax",
+   "verdict": "co_mention",
+   "reason": "Scaffold tax is mentioned as a condition for gains, not as a dependency of coordination."
+  },
+  {
+   "id": 1,
+   "source": "multi-agent coordination",
+   "relation": "contrasts_with",
+   "target": "greedy pass",
+   "verdict": "supported",
+   "reason": "Quote contrasts multi-agent coordination gains with judging against a single greedy pass."
+  },
+  {
+   "id": 2,
+   "source": "multi-agent systems",
+   "relation": "contrasts_with",
+   "target": "budget-matched baselines",
+   "verdict": "supported",
+   "reason": "Quote sets multi-agent systems against budget-matched baselines, showing they trail."
+  },
+  {
+   "id": 3,
+   "source": "orchestrator",
+   "relation": "improves_on",
+   "target": "independent parallel agents",
+   "verdict": "supported",
+   "reason": "Orchestrator contains error amplification versus independent parallel agents."
+  },
+  {
+   "id": 4,
+   "source": "decomposition",
+   "relation": "contrasts_with",
+   "target": "baseline strength",
+   "verdict": "supported",
+   "reason": "Quote contrasts decomposition and baseline strength via \"while\"."
+  },
+  {
+   "id": 5,
+   "source": "scaffolding",
+   "relation": "part_of",
+   "target": "six-dimension resource vector",
+   "verdict": "supported",
+   "reason": "Scaffolding is listed as one component of the six-dimension resource vector."
+  }
+ ]
+}

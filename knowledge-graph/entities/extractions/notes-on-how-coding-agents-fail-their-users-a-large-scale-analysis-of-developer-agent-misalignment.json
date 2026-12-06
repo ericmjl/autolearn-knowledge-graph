@@ -1,0 +1,103 @@
+{
+ "note": "notes-on-how-coding-agents-fail-their-users-a-large-scale-analysis-of-developer-agent-misalignment",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f2da4057a9b11a4f",
+ "extracted_at": "2026-12-05T03:18:40-05:00",
+ "prompt_tokens": 1964,
+ "completion_tokens": 4950,
+ "reasoning_tokens": 4238,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 116.7,
+ "completion_tokens_all": 4950,
+ "entities": [
+  {
+   "name": "interaction-level misalignment",
+   "type": "Concept",
+   "quote": "It argues that benchmark trajectories miss this interaction-level misalignment that developers actually experience."
+  },
+  {
+   "name": "benchmark trajectories",
+   "type": "Concept",
+   "quote": "Existing analyses of agent failures rely on benchmark trajectories generated under pre-specified tasks"
+  },
+  {
+   "name": "developer-agent collaboration",
+   "type": "Concept",
+   "quote": "Misalignment is defined as observable breakdowns in developer-agent collaboration that surface through developer correction or pushback in conversational logs"
+  },
+  {
+   "name": "developer correction or pushback",
+   "type": "Concept",
+   "quote": "Misalignment is defined as observable breakdowns in developer-agent collaboration that surface through developer correction or pushback in conversational logs"
+  },
+  {
+   "name": "LLM extraction",
+   "type": "Method",
+   "quote": "After LLM extraction with a second-stage evidence filter"
+  },
+  {
+   "name": "precision",
+   "type": "Metric",
+   "quote": "16,118 evidence-grounded episodes (precision 0.93)"
+  },
+  {
+   "name": "Developer Constraint Violation (S3)",
+   "type": "Concept",
+   "quote": "Developer Constraint Violation (S3) accounts for 38.33% of validated episodes"
+  },
+  {
+   "name": "Inaccurate Self-Reporting (S7)",
+   "type": "Concept",
+   "quote": "Inaccurate Self-Reporting (S7) occurs in 22.58% of episodes"
+  },
+  {
+   "name": "Instruction-Following Failure (C6)",
+   "type": "Concept",
+   "quote": "73.68% attributed to Instruction-Following Failure (C6)"
+  },
+  {
+   "name": "symptom categories",
+   "type": "Concept",
+   "quote": "seven recurring symptom categories, with constraint violations and inaccurate self-reporting as the most prevalent"
+  }
+ ],
+ "relations": [
+  {
+   "source": "benchmark trajectories",
+   "relation": "contrasts_with",
+   "target": "interaction-level misalignment",
+   "quote": "It argues that benchmark trajectories miss this interaction-level misalignment that developers actually experience.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets benchmark trajectories against interaction-level misalignment they miss."
+  },
+  {
+   "source": "LLM extraction",
+   "relation": "measured_by",
+   "target": "precision",
+   "quote": "After LLM extraction with a second-stage evidence filter, 16,118 evidence-grounded episodes (precision 0.93)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports precision 0.93 for LLM extraction output."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "developer-agent collaboration",
+   "relation": "depends_on",
+   "target": "developer correction or pushback",
+   "quote": "Misalignment is defined as observable breakdowns in developer-agent collaboration that surface through developer correction or pushback in conversational logs",
+   "verifier": "co_mention",
+   "verifier_reason": "Correction/pushback surfaces breakdowns; collaboration does not depend on it."
+  }
+ ]
+}

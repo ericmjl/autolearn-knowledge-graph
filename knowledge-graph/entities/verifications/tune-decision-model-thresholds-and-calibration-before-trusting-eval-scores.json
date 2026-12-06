@@ -1,0 +1,70 @@
+{
+ "note": "tune-decision-model-thresholds-and-calibration-before-trusting-eval-scores",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1077,
+ "completion_tokens": 808,
+ "reasoning_tokens": 541,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.0,
+ "completion_tokens_all": 808,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Perplexity Decider",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote states Perplexity Decider reached F1 0.79."
+  },
+  {
+   "id": 1,
+   "source": "OpenAI Decisions",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote states OpenAI Decisions hit F1 0.87."
+  },
+  {
+   "id": 2,
+   "source": "Perplexity Decider",
+   "relation": "contrasts_with",
+   "target": "OpenAI Decisions",
+   "verdict": "supported",
+   "reason": "Quote sets the two systems against each other with \"while\"."
+  },
+  {
+   "id": 3,
+   "source": "calibration",
+   "relation": "contrasts_with",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote says calibration is a separate axis from F1."
+  },
+  {
+   "id": 4,
+   "source": "Clef Flash",
+   "relation": "uses",
+   "target": "Platt scaling",
+   "verdict": "supported",
+   "reason": "Quote says Clef Flash moved closer after Platt scaling."
+  },
+  {
+   "id": 5,
+   "source": "Liquid d1",
+   "relation": "uses",
+   "target": "Platt scaling",
+   "verdict": "supported",
+   "reason": "Quote says Liquid d1 moved closer after Platt scaling."
+  },
+  {
+   "id": 6,
+   "source": "Platt scaling",
+   "relation": "depends_on",
+   "target": "calibration",
+   "verdict": "supported",
+   "reason": "Quote says apply Platt scaling only if calibration is poor."
+  }
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "note": "notes-on-how-to-correctly-report-llm-as-a-judge-evaluations",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "8f172db7b2894dc0",
+ "extracted_at": "2026-12-05T03:46:32-05:00",
+ "seconds": 584.5,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 12924,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "LLM-as-a-Judge",
+   "type": "Method",
+   "quote": "How to Correctly Report LLM-as-a-Judge Evaluations"
+  },
+  {
+   "name": "2511.21140",
+   "type": "Paper",
+   "quote": "Link: <https://arxiv.org/html/2511.21140>"
+  },
+  {
+   "name": "LLM-as-a-judge evaluations",
+   "type": "Concept",
+   "quote": "A statistical framework for reporting LLM-as-a-judge evaluations"
+  },
+  {
+   "name": "naive metric",
+   "type": "Concept",
+   "quote": "The naive metric (fraction of responses the judge marks correct) is biased whenever the judge is imperfect"
+  },
+  {
+   "name": "sensitivity",
+   "type": "Metric",
+   "quote": "The authors estimate the judge's sensitivity and specificity from a small human-labeled calibration dataset"
+  },
+  {
+   "name": "specificity",
+   "type": "Metric",
+   "quote": "The authors estimate the judge's sensitivity and specificity from a small human-labeled calibration dataset"
+  },
+  {
+   "name": "human-labeled calibration dataset",
+   "type": "Dataset",
+   "quote": "The authors estimate the judge's sensitivity and specificity from a small human-labeled calibration dataset"
+  },
+  {
+   "name": "Rogan-Gladen correction",
+   "type": "Method",
+   "quote": "plug them into a Rogan-Gladen correction"
+  },
+  {
+   "name": "adaptive allocation strategy",
+   "type": "Method",
+   "quote": "They add an adaptive allocation strategy for calibration samples"
+  },
+  {
+   "name": "calibration samples",
+   "type": "Concept",
+   "quote": "They add an adaptive allocation strategy for calibration samples"
+  },
+  {
+   "name": "corrected estimator",
+   "type": "Concept",
+   "quote": "prove the corrected estimator stays unbiased under distribution shift between test and calibration data"
+  },
+  {
+   "name": "prediction-powered inference",
+   "type": "Method",
+   "quote": "unlike prediction-powered inference and related alternatives"
+  },
+  {
+   "name": "naive estimator",
+   "type": "Concept",
+   "quote": "with estimated values it still beats the naive estimator for sufficiently large calibration sets."
+  },
+  {
+   "name": "misclassification-adjusted estimator",
+   "type": "Method",
+   "quote": "the misclassification-adjusted estimator depends only on the judge's conditional behavior Pr(Z-hat | Z) and remains unbiased"
+  },
+  {
+   "name": "calibration set",
+   "type": "Dataset",
+   "quote": "The judge's sensitivity q1 and specificity q0 are estimated from a calibration set where both the human label and the LLM judgment are observable"
+  },
+  {
+   "name": "sensitivity q1",
+   "type": "Metric",
+   "quote": "The judge's sensitivity q1 and specificity q0 are estimated from a calibration set where both the human label and the LLM judgment are observable"
+  },
+  {
+   "name": "specificity q0",
+   "type": "Metric",
+   "quote": "The judge's sensitivity q1 and specificity q0 are estimated from a calibration set where both the human label and the LLM judgment are observable"
+  },
+  {
+   "name": "calibrated LLM judging",
+   "type": "Method",
+   "quote": "Calibrated LLM judging can beat human-only evaluation on variance in the right regime."
+  },
+  {
+   "name": "human-only evaluation",
+   "type": "Concept",
+   "quote": "Calibrated LLM judging can beat human-only evaluation on variance in the right regime."
+  },
+  {
+   "name": "Chatbot Arena",
+   "type": "Dataset",
+   "quote": "on Chatbot Arena no current judge reaches the favorable region, but Claude-Opus-4.6 approaches it"
+  },
+  {
+   "name": "AlpacaEval",
+   "type": "Dataset",
+   "quote": "on AlpacaEval with GPT-4.1-mini as judge the condition already holds"
+  },
+  {
+   "name": "Claude-Opus-4.6",
+   "type": "Tool",
+   "quote": "on Chatbot Arena no current judge reaches the favorable region, but Claude-Opus-4.6 approaches it"
+  },
+  {
+   "name": "GPT-4.1-mini",
+   "type": "Tool",
+   "quote": "on AlpacaEval with GPT-4.1-mini as judge the condition already holds"
+  },
+  {
+   "name": "Monte Carlo",
+   "type": "Method",
+   "quote": "Monte Carlo and Chatbot Arena validation confirm the correction and coverage."
+  },
+  {
+   "name": "proposed interval",
+   "type": "Concept",
+   "quote": "with the proposed interval near 95% coverage where the naive interval gives near-zero coverage"
+  },
+  {
+   "name": "coverage",
+   "type": "Metric",
+   "quote": "with the proposed interval near 95% coverage where the naive interval gives near-zero coverage"
+  },
+  {
+   "name": "bias",
+   "type": "Metric",
+   "quote": "the corrected estimator reduces bias toward zero for six models"
+  },
+  {
+   "name": "ranking recovery",
+   "type": "Metric",
+   "quote": "the corrected estimator reduces bias toward zero for six models and improves ranking recovery"
+  }
+ ],
+ "relations": [
+  {
+   "source": "sensitivity",
+   "relation": "depends_on",
+   "target": "human-labeled calibration dataset",
+   "quote": "The authors estimate the judge's sensitivity and specificity from a small human-labeled calibration dataset",
+   "verifier": "supported",
+   "verifier_reason": "Sensitivity is estimated from the human-labeled calibration dataset."
+  },
+  {
+   "source": "specificity",
+   "relation": "depends_on",
+   "target": "human-labeled calibration dataset",
+   "quote": "The authors estimate the judge's sensitivity and specificity from a small human-labeled calibration dataset",
+   "verifier": "supported",
+   "verifier_reason": "Specificity is estimated from the human-labeled calibration dataset."
+  },
+  {
+   "source": "adaptive allocation strategy",
+   "relation": "uses",
+   "target": "calibration samples",
+   "quote": "They add an adaptive allocation strategy for calibration samples",
+   "verifier": "supported",
+   "verifier_reason": "Adaptive allocation strategy is added for calibration samples.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "corrected estimator",
+   "relation": "contrasts_with",
+   "target": "prediction-powered inference",
+   "quote": "prove the corrected estimator stays unbiased under distribution shift between test and calibration data, unlike prediction-powered inference and related alternatives",
+   "verifier": "supported",
+   "verifier_reason": "Corrected estimator is set against prediction-powered inference as unlike it."
+  },
+  {
+   "source": "corrected estimator",
+   "relation": "improves_on",
+   "target": "naive estimator",
+   "quote": "with the true values known, the corrected estimator is unbiased, and with estimated values it still beats the naive estimator for sufficiently large calibration sets.",
+   "verifier": "supported",
+   "verifier_reason": "Corrected estimator beats the naive estimator for large calibration sets."
+  },
+  {
+   "source": "corrected estimator",
+   "relation": "depends_on",
+   "target": "calibration set",
+   "quote": "The judge's sensitivity q1 and specificity q0 are estimated from a calibration set where both the human label and the LLM judgment are observable; with the true values known, the corrected estimator is unbiased",
+   "verifier": "supported",
+   "verifier_reason": "Corrected estimator relies on sensitivity/specificity estimated from calibration set."
+  },
+  {
+   "source": "sensitivity q1",
+   "relation": "depends_on",
+   "target": "calibration set",
+   "quote": "The judge's sensitivity q1 and specificity q0 are estimated from a calibration set where both the human label and the LLM judgment are observable",
+   "verifier": "supported",
+   "verifier_reason": "Sensitivity q1 is estimated from a calibration set."
+  },
+  {
+   "source": "specificity q0",
+   "relation": "depends_on",
+   "target": "calibration set",
+   "quote": "The judge's sensitivity q1 and specificity q0 are estimated from a calibration set where both the human label and the LLM judgment are observable",
+   "verifier": "supported",
+   "verifier_reason": "Specificity q0 is estimated from a calibration set."
+  },
+  {
+   "source": "calibrated LLM judging",
+   "relation": "improves_on",
+   "target": "human-only evaluation",
+   "quote": "Calibrated LLM judging can beat human-only evaluation on variance in the right regime.",
+   "verifier": "supported",
+   "verifier_reason": "Calibrated LLM judging can beat human-only evaluation on variance."
+  },
+  {
+   "source": "Claude-Opus-4.6",
+   "relation": "evaluated_on",
+   "target": "Chatbot Arena",
+   "quote": "on Chatbot Arena no current judge reaches the favorable region, but Claude-Opus-4.6 approaches it",
+   "verifier": "supported",
+   "verifier_reason": "Claude-Opus-4.6 approaches the favorable region on Chatbot Arena."
+  },
+  {
+   "source": "corrected estimator",
+   "relation": "evaluated_on",
+   "target": "Chatbot Arena",
+   "quote": "on Chatbot Arena, the corrected estimator reduces bias toward zero for six models and improves ranking recovery.",
+   "verifier": "supported",
+   "verifier_reason": "Corrected estimator is evaluated on Chatbot Arena."
+  },
+  {
+   "source": "proposed interval",
+   "relation": "measured_by",
+   "target": "coverage",
+   "quote": "with the proposed interval near 95% coverage where the naive interval gives near-zero coverage",
+   "verifier": "supported",
+   "verifier_reason": "Proposed interval is measured by coverage (near 95%)."
+  },
+  {
+   "source": "corrected estimator",
+   "relation": "measured_by",
+   "target": "bias",
+   "quote": "the corrected estimator reduces bias toward zero for six models",
+   "verifier": "supported",
+   "verifier_reason": "Corrected estimator is measured by bias reduction toward zero."
+  },
+  {
+   "source": "corrected estimator",
+   "relation": "measured_by",
+   "target": "ranking recovery",
+   "quote": "the corrected estimator reduces bias toward zero for six models and improves ranking recovery",
+   "verifier": "supported",
+   "verifier_reason": "Corrected estimator is measured by ranking recovery improvement."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 32,
+  "relations": 17
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Rogan-Gladen correction",
+   "relation": "uses",
+   "target": "sensitivity",
+   "quote": "The authors estimate the judge's sensitivity and specificity from a small human-labeled calibration dataset, plug them into a Rogan-Gladen correction",
+   "verifier": "supported",
+   "verifier_reason": "Sensitivity is plugged into the Rogan-Gladen correction.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "Rogan-Gladen correction",
+   "relation": "uses",
+   "target": "specificity",
+   "quote": "The authors estimate the judge's sensitivity and specificity from a small human-labeled calibration dataset, plug them into a Rogan-Gladen correction",
+   "verifier": "supported",
+   "verifier_reason": "Specificity is plugged into the Rogan-Gladen correction.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "GPT-4.1-mini",
+   "relation": "evaluated_on",
+   "target": "AlpacaEval",
+   "quote": "on AlpacaEval with GPT-4.1-mini as judge the condition already holds",
+   "verifier": "co_mention",
+   "verifier_reason": "GPT-4.1-mini is the judge on AlpacaEval, not the evaluated source."
+  }
+ ]
+}

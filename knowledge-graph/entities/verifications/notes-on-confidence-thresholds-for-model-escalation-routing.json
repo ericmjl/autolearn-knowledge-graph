@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-confidence-thresholds-for-model-escalation-routing",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1009,
+ "completion_tokens": 585,
+ "reasoning_tokens": 390,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.6,
+ "completion_tokens_all": 585,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "confidence-based escalation",
+   "relation": "proposed_by",
+   "target": "OpenRouter",
+   "verdict": "co_mention",
+   "reason": "Quote only names OpenRouter's guide on the topic; no introduction asserted."
+  },
+  {
+   "id": 1,
+   "source": "self-reported confidence",
+   "relation": "contrasts_with",
+   "target": "calibrated probability",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts self-reported confidence with calibrated probability."
+  },
+  {
+   "id": 2,
+   "source": "structured outputs",
+   "relation": "contrasts_with",
+   "target": "free text",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts structured outputs with free text."
+  },
+  {
+   "id": 3,
+   "source": "routing code",
+   "relation": "uses",
+   "target": "self-confidence score",
+   "verdict": "supported",
+   "reason": "Routing code acts on the numeric self-confidence score threshold."
+  },
+  {
+   "id": 4,
+   "source": "routing code",
+   "relation": "uses",
+   "target": "stronger model",
+   "verdict": "supported",
+   "reason": "Routing code sends requests to a stronger model."
+  }
+ ]
+}

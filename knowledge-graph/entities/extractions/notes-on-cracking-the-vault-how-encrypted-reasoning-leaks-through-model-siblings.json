@@ -1,0 +1,141 @@
+{
+ "note": "notes-on-cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ce31a7201ec69964",
+ "extracted_at": "2026-12-05T11:06:45-05:00",
+ "prompt_tokens": 1714,
+ "completion_tokens": 4304,
+ "reasoning_tokens": 3161,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 84.7,
+ "completion_tokens_all": 4304,
+ "entities": [
+  {
+   "name": "Cracking the Vault: How Encrypted Reasoning Leaks Through Model Siblings",
+   "type": "Paper",
+   "quote": "Notes on: Cracking the Vault: How Encrypted Reasoning Leaks Through Model Siblings"
+  },
+  {
+   "name": "portable reasoning",
+   "type": "Concept",
+   "quote": "A single global key across model families is the root cause of portable reasoning."
+  },
+  {
+   "name": "AEAD envelopes",
+   "type": "Concept",
+   "quote": "The audit found AEAD envelopes using one global key for encryption and authentication across model families"
+  },
+  {
+   "name": "global key",
+   "type": "Concept",
+   "quote": "The audit found AEAD envelopes using one global key for encryption and authentication across model families"
+  },
+  {
+   "name": "extraction protocol",
+   "type": "Method",
+   "quote": "the extraction protocol (fuzzy decoding via small sibling models)"
+  },
+  {
+   "name": "fuzzy decoding",
+   "type": "Method",
+   "quote": "the extraction protocol (fuzzy decoding via small sibling models)"
+  },
+  {
+   "name": "Kimi-K3",
+   "type": "Tool",
+   "quote": "Prefilling Kimi-K3 and GLM-5.2 with 4 tokens of frontier reasoning collapses reasoning length (Kimi-K3 from 5.7k to 2.5k tokens)"
+  },
+  {
+   "name": "GLM-5.2",
+   "type": "Tool",
+   "quote": "Prefilling Kimi-K3 and GLM-5.2 with 4 tokens of frontier reasoning collapses reasoning length (Kimi-K3 from 5.7k to 2.5k tokens)"
+  },
+  {
+   "name": "Codeforces problems",
+   "type": "Dataset",
+   "quote": "across 120 Codeforces problems, extracted token counts track reported counts almost exactly"
+  },
+  {
+   "name": "AUC",
+   "type": "Metric",
+   "quote": "detected by classifiers with AUC 0.94 (GLM-5.2) and 0.93 (Kimi-K3)"
+  },
+  {
+   "name": "Best-of-k overlap",
+   "type": "Metric",
+   "quote": "lifts STEM Best-of-k overlap by 0.15"
+  }
+ ],
+ "relations": [
+  {
+   "source": "AEAD envelopes",
+   "relation": "uses",
+   "target": "global key",
+   "quote": "The audit found AEAD envelopes using one global key for encryption and authentication across model families",
+   "verifier": "supported",
+   "verifier_reason": "Quote says AEAD envelopes use one global key.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "portable reasoning",
+   "relation": "depends_on",
+   "target": "global key",
+   "quote": "A single global key across model families is the root cause of portable reasoning.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says global key is root cause of portable reasoning."
+  },
+  {
+   "source": "fuzzy decoding",
+   "relation": "part_of",
+   "target": "extraction protocol",
+   "quote": "the extraction protocol (fuzzy decoding via small sibling models)",
+   "verifier": "supported",
+   "verifier_reason": "Parenthetical defines extraction protocol as fuzzy decoding."
+  },
+  {
+   "source": "Kimi-K3",
+   "relation": "measured_by",
+   "target": "AUC",
+   "quote": "detected by classifiers with AUC 0.94 (GLM-5.2) and 0.93 (Kimi-K3)",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Kimi-K3 AUC 0.93."
+  },
+  {
+   "source": "GLM-5.2",
+   "relation": "measured_by",
+   "target": "AUC",
+   "quote": "detected by classifiers with AUC 0.94 (GLM-5.2) and 0.93 (Kimi-K3)",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives GLM-5.2 AUC 0.94."
+  },
+  {
+   "source": "Kimi-K3",
+   "relation": "measured_by",
+   "target": "Best-of-k overlap",
+   "quote": "Prefilling Kimi-K3 and GLM-5.2 with 4 tokens of frontier reasoning collapses reasoning length (Kimi-K3 from 5.7k to 2.5k tokens), lifts STEM Best-of-k overlap by 0.15",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties Kimi-K3 prefilling to Best-of-k overlap lift."
+  },
+  {
+   "source": "GLM-5.2",
+   "relation": "measured_by",
+   "target": "Best-of-k overlap",
+   "quote": "Prefilling Kimi-K3 and GLM-5.2 with 4 tokens of frontier reasoning collapses reasoning length (Kimi-K3 from 5.7k to 2.5k tokens), lifts STEM Best-of-k overlap by 0.15",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties GLM-5.2 prefilling to Best-of-k overlap lift."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

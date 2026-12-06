@@ -1,0 +1,38 @@
+{
+ "note": "judges-need-recalibration-when-their-model-prompt-or-product-changes",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 985,
+ "completion_tokens": 936,
+ "reasoning_tokens": 797,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.2,
+ "completion_tokens_all": 936,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Evidently tutorial",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "co_mention",
+   "reason": "Accuracy is reported as a metric; the tutorial itself is not clearly measured by it."
+  },
+  {
+   "id": 1,
+   "source": "Evidently tutorial",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "co_mention",
+   "reason": "Recall is mentioned as a reported metric, not as the tutorial's evaluation target."
+  },
+  {
+   "id": 2,
+   "source": "GPT-3.5 Turbo",
+   "relation": "contrasts_with",
+   "target": "GPT-4o mini",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets GPT-3.5 Turbo versus GPT-4o mini."
+  }
+ ]
+}

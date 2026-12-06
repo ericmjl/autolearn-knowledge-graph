@@ -1,0 +1,127 @@
+{
+ "note": "activation-probes-detect-proxy-reward-hacking-before-gold-outcomes-degrade",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0783019258347845",
+ "extracted_at": "2026-12-04T10:32:11-05:00",
+ "prompt_tokens": 1567,
+ "completion_tokens": 4482,
+ "reasoning_tokens": 3690,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 261.9,
+ "completion_tokens_all": 16482,
+ "entities": [
+  {
+   "name": "probe",
+   "type": "Method",
+   "quote": "so a probe reads it token by token"
+  },
+  {
+   "name": "residual stream",
+   "type": "Concept",
+   "quote": "hacking is represented as a coherent direction in the residual stream"
+  },
+  {
+   "name": "LLM monitor",
+   "type": "Tool",
+   "quote": "probes catch hacks the LLM monitor misses"
+  },
+  {
+   "name": "true positive rate",
+   "type": "Metric",
+   "quote": "lifts true positive rate from 41.1% to 80.2%"
+  },
+  {
+   "name": "precision",
+   "type": "Metric",
+   "quote": "with only a ~1% precision drop"
+  },
+  {
+   "name": "Kimi K3",
+   "type": "Tool",
+   "quote": "on Kimi K3, 3.0 and 33.1 percentage points more on DeepSWE"
+  },
+  {
+   "name": "DeepSWE",
+   "type": "Dataset",
+   "quote": "more on DeepSWE and ImpossibleBench at matched false-positive rates"
+  },
+  {
+   "name": "proxy reward hacking",
+   "type": "Concept",
+   "quote": "Activation probes detect proxy reward hacking before gold outcomes degrade"
+  },
+  {
+   "name": "Goodfire",
+   "type": "Organization",
+   "quote": "The Goodfire source adds the scaling dimension"
+  }
+ ],
+ "relations": [
+  {
+   "source": "probe",
+   "relation": "uses",
+   "target": "residual stream",
+   "quote": "hacking is represented as a coherent direction in the residual stream, so a probe reads it token by token",
+   "verifier": "supported",
+   "verifier_reason": "Probe reads the residual-stream direction token by token.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "probe",
+   "relation": "improves_on",
+   "target": "LLM monitor",
+   "quote": "The existing evidence shows probes catch hacks the LLM monitor misses",
+   "verifier": "supported",
+   "verifier_reason": "Probes catch hacks the LLM monitor misses."
+  },
+  {
+   "source": "probe",
+   "relation": "evaluated_on",
+   "target": "DeepSWE",
+   "quote": "The existing evidence shows probes catch hacks the LLM monitor misses (on Kimi K3, 3.0 and 33.1 percentage points more on DeepSWE and ImpossibleBench at matched false-positive rates)",
+   "verifier": "supported",
+   "verifier_reason": "Probe performance is reported on DeepSWE."
+  },
+  {
+   "source": "Kimi K3",
+   "relation": "evaluated_on",
+   "target": "DeepSWE",
+   "quote": "on Kimi K3, 3.0 and 33.1 percentage points more on DeepSWE and ImpossibleBench at matched false-positive rates",
+   "verifier": "supported",
+   "verifier_reason": "Kimi K3 is named alongside DeepSWE performance."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "probe",
+    "relation": "measured_by",
+    "target": "precision",
+    "quote": "a probe-plus-LLM cascade cuts LLM monitoring cost by 90% with only a ~1% precision drop"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "probe",
+   "relation": "measured_by",
+   "target": "true positive rate",
+   "quote": "OR-ing a probe with the monitor lifts true positive rate from 41.1% to 80.2% on DeepSWE",
+   "verifier": "co_mention",
+   "verifier_reason": "True positive rate is mentioned as a lifted metric, not as probe's measurement."
+  }
+ ]
+}

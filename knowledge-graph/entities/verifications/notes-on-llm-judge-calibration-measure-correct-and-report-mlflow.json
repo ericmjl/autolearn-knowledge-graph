@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-llm-judge-calibration-measure-correct-and-report-mlflow",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 920,
+ "completion_tokens": 352,
+ "reasoning_tokens": 258,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.8,
+ "completion_tokens_all": 352,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM-as-a-judge",
+   "relation": "uses",
+   "target": "calibration set",
+   "verdict": "supported",
+   "reason": "Quote describes the judge's verdicts being checked via a human-labeled calibration set."
+  },
+  {
+   "id": 1,
+   "source": "chance-corrected agreement",
+   "relation": "contrasts_with",
+   "target": "raw accuracy",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts chance-corrected agreement with raw accuracy."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1490,
+ "completion_tokens": 2407,
+ "reasoning_tokens": 1971,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 50.8,
+ "completion_tokens_all": 2407,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GAUGE",
+   "relation": "evaluated_on",
+   "target": "tau^2-bench",
+   "verdict": "supported",
+   "reason": "GAUGE audits agents on tau^2-bench."
+  },
+  {
+   "id": 1,
+   "source": "GAUGE",
+   "relation": "evaluated_on",
+   "target": "SimulatorArena",
+   "verdict": "supported",
+   "reason": "GAUGE audits agents on SimulatorArena."
+  },
+  {
+   "id": 2,
+   "source": "ranking validity",
+   "relation": "contrasts_with",
+   "target": "construct validity",
+   "verdict": "supported",
+   "reason": "Quote explicitly separates the two validity notions."
+  },
+  {
+   "id": 3,
+   "source": "composite simulator-plus-judge release gate",
+   "relation": "measured_by",
+   "target": "rho",
+   "verdict": "supported",
+   "reason": "Gate ordering is quantified with rho=0.94."
+  },
+  {
+   "id": 4,
+   "source": "judge-free completion bit",
+   "relation": "part_of",
+   "target": "calibrate-then-trust cadence",
+   "verdict": "supported",
+   "reason": "Cadence is defined as the judge-free completion bit."
+  },
+  {
+   "id": 5,
+   "source": "calibrate-then-trust cadence",
+   "relation": "contrasts_with",
+   "target": "prompt repair",
+   "verdict": "supported",
+   "reason": "Cadence is explicitly contrasted with prompt repair."
+  },
+  {
+   "id": 6,
+   "source": "Satisfaction",
+   "relation": "measured_by",
+   "target": "rho",
+   "verdict": "supported",
+   "reason": "Satisfaction is quantified via rho=-0.147."
+  },
+  {
+   "id": 7,
+   "source": "gate",
+   "relation": "measured_by",
+   "target": "rho",
+   "verdict": "supported",
+   "reason": "Gate recovery is stated at rho=0.94."
+  },
+  {
+   "id": 8,
+   "source": "Claude",
+   "relation": "contrasts_with",
+   "target": "GPT-5.5",
+   "verdict": "supported",
+   "reason": "Claude agents are set against GPT-5.5."
+  },
+  {
+   "id": 9,
+   "source": "completion bit",
+   "relation": "measured_by",
+   "target": "rho",
+   "verdict": "supported",
+   "reason": "Completion bit scores rho=0.87."
+  },
+  {
+   "id": 10,
+   "source": "Human-anchored persona-reweighting",
+   "relation": "measured_by",
+   "target": "rho",
+   "verdict": "supported",
+   "reason": "Validity is lifted from rho=0.71 to 0.80."
+  },
+  {
+   "id": 11,
+   "source": "calibrated abstention",
+   "relation": "depends_on",
+   "target": "gate",
+   "verdict": "supported",
+   "reason": "Abstention uses gate gap to rank pairs."
+  }
+ ]
+}

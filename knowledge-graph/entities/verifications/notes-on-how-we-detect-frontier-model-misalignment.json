@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-how-we-detect-frontier-model-misalignment",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1178,
+ "completion_tokens": 1635,
+ "reasoning_tokens": 1283,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.4,
+ "completion_tokens_all": 1635,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "multi-layer monitoring system",
+   "verdict": "supported",
+   "reason": "OpenAI describes its own multi-layer monitoring system."
+  },
+  {
+   "id": 1,
+   "source": "lightweight activation probes",
+   "relation": "part_of",
+   "target": "multi-layer monitoring system",
+   "verdict": "supported",
+   "reason": "Probes are at layer 0 of the multi-layer system."
+  },
+  {
+   "id": 2,
+   "source": "lightweight activation probes",
+   "relation": "uses",
+   "target": "model-based reviewer",
+   "verdict": "supported",
+   "reason": "Probes pass flagged cases to the model-based reviewer."
+  },
+  {
+   "id": 3,
+   "source": "model-based reviewer",
+   "relation": "uses",
+   "target": "investigative agents",
+   "verdict": "supported",
+   "reason": "Reviewer at layer 1 flows onward to investigative agents."
+  },
+  {
+   "id": 4,
+   "source": "frontier RL",
+   "relation": "contrasts_with",
+   "target": "probe layer",
+   "verdict": "co_mention",
+   "reason": "Frontier RL runs skip the probe layer; no contrast asserted."
+  },
+  {
+   "id": 5,
+   "source": "internal Codex traffic",
+   "relation": "contrasts_with",
+   "target": "probe layer",
+   "verdict": "co_mention",
+   "reason": "Internal Codex traffic skips the probe layer; no contrast asserted."
+  },
+  {
+   "id": 6,
+   "source": "lightweight activation probes",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "Probes are tuned for high recall."
+  },
+  {
+   "id": 7,
+   "source": "recall",
+   "relation": "uses",
+   "target": "central dashboard",
+   "verdict": "wrong_direction",
+   "reason": "Recall is tracked on the dashboard, not vice versa."
+  },
+  {
+   "id": 8,
+   "source": "OAI-repo Sabotage v2",
+   "relation": "part_of",
+   "target": "simulated attacks",
+   "verdict": "supported",
+   "reason": "OAI-repo Sabotage v2 is listed among simulated attacks."
+  }
+ ]
+}

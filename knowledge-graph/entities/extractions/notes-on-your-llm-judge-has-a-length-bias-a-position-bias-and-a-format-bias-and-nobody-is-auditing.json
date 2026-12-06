@@ -1,0 +1,145 @@
+{
+ "note": "notes-on-your-llm-judge-has-a-length-bias-a-position-bias-and-a-format-bias-and-nobody-is-auditing",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9aee3924355e9ba1",
+ "extracted_at": "2026-12-05T16:22:46-05:00",
+ "prompt_tokens": 1793,
+ "completion_tokens": 5860,
+ "reasoning_tokens": 4434,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 282.7,
+ "completion_tokens_all": 17860,
+ "entities": [
+  {
+   "name": "Position Bias",
+   "type": "Concept",
+   "quote": "Position bias flips up to 40% of verdicts on closely matched pairs."
+  },
+  {
+   "name": "Goodhart machine",
+   "type": "Concept",
+   "quote": "Each bias is small in isolation, but composed across six weeks of prompt iteration they become a Goodhart machine: one team watched scores climb from 78% to 91% while shipping a prompt that produced longer, more formatted, more confident-sounding answers the judge loved; users hated it."
+  },
+  {
+   "name": "AlpacaEval 2.0",
+   "type": "Dataset",
+   "quote": "AlpacaEval 2.0 explicitly built a regression-based length-controlled win rate because the original AlpacaEval favored models that generated more tokens."
+  },
+  {
+   "name": "AlpacaEval",
+   "type": "Dataset",
+   "quote": "AlpacaEval 2.0 explicitly built a regression-based length-controlled win rate because the original AlpacaEval favored models that generated more tokens."
+  },
+  {
+   "name": "regression-based length-controlled win rate",
+   "type": "Method",
+   "quote": "AlpacaEval 2.0 explicitly built a regression-based length-controlled win rate because the original AlpacaEval favored models that generated more tokens."
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "GPT-4 systematically rates GPT-4 outputs higher than humans rate them, and the effect correlates with perplexity: judges prefer text that is statistically familiar to them."
+  },
+  {
+   "name": "three audits",
+   "type": "Concept",
+   "quote": "Three audits expose the bias floor in an afternoon."
+  },
+  {
+   "name": "length-controlled pairs",
+   "type": "Method",
+   "quote": "Length-controlled pairs truncate or pad responses to equal token counts and measure the flip rate (>10% is a meaningful confound)"
+  },
+  {
+   "name": "position-swapped controls",
+   "type": "Method",
+   "quote": "position-swapped controls discard verdicts that flip between orderings (roughly doubling judge cost)"
+  },
+  {
+   "name": "format-stripped comparisons",
+   "type": "Method",
+   "quote": "format-stripped comparisons normalize out headings, bullets, bold, and tables and measure the score delta from presentation."
+  },
+  {
+   "name": "flip rate",
+   "type": "Metric",
+   "quote": "Length-controlled pairs truncate or pad responses to equal token counts and measure the flip rate (>10% is a meaningful confound)"
+  },
+  {
+   "name": "score delta",
+   "type": "Metric",
+   "quote": "format-stripped comparisons normalize out headings, bullets, bold, and tables and measure the score delta from presentation."
+  }
+ ],
+ "relations": [
+  {
+   "source": "AlpacaEval 2.0",
+   "relation": "improves_on",
+   "target": "AlpacaEval",
+   "quote": "AlpacaEval 2.0 explicitly built a regression-based length-controlled win rate because the original AlpacaEval favored models that generated more tokens.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says 2.0 built a fix because original favored more tokens."
+  },
+  {
+   "source": "length-controlled pairs",
+   "relation": "part_of",
+   "target": "three audits",
+   "quote": "Three audits expose the bias floor in an afternoon. Length-controlled pairs truncate or pad responses to equal token counts and measure the flip rate (>10% is a meaningful confound); position-swapped controls discard verdicts that flip between orderings (roughly doubling judge cost); format-stripped comparisons normalize out headings, bullets, bold, and tables and measure the score delta from presentation.",
+   "verifier": "supported",
+   "verifier_reason": "Length-controlled pairs are listed among the three audits."
+  },
+  {
+   "source": "position-swapped controls",
+   "relation": "part_of",
+   "target": "three audits",
+   "quote": "Three audits expose the bias floor in an afternoon. Length-controlled pairs truncate or pad responses to equal token counts and measure the flip rate (>10% is a meaningful confound); position-swapped controls discard verdicts that flip between orderings (roughly doubling judge cost); format-stripped comparisons normalize out headings, bullets, bold, and tables and measure the score delta from presentation.",
+   "verifier": "supported",
+   "verifier_reason": "Position-swapped controls are listed among the three audits."
+  },
+  {
+   "source": "format-stripped comparisons",
+   "relation": "part_of",
+   "target": "three audits",
+   "quote": "Three audits expose the bias floor in an afternoon. Length-controlled pairs truncate or pad responses to equal token counts and measure the flip rate (>10% is a meaningful confound); position-swapped controls discard verdicts that flip between orderings (roughly doubling judge cost); format-stripped comparisons normalize out headings, bullets, bold, and tables and measure the score delta from presentation.",
+   "verifier": "supported",
+   "verifier_reason": "Format-stripped comparisons are listed among the three audits."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "AlpacaEval 2.0",
+   "relation": "uses",
+   "target": "regression-based length-controlled win rate",
+   "quote": "AlpacaEval 2.0 explicitly built a regression-based length-controlled win rate because the original AlpacaEval favored models that generated more tokens.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says 2.0 built the win rate; it is a defined metric, not a tool used."
+  },
+  {
+   "source": "length-controlled pairs",
+   "relation": "measured_by",
+   "target": "flip rate",
+   "quote": "Length-controlled pairs truncate or pad responses to equal token counts and measure the flip rate (>10% is a meaningful confound)",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Pairs measure the flip rate; they are not measured by it."
+  },
+  {
+   "source": "format-stripped comparisons",
+   "relation": "measured_by",
+   "target": "score delta",
+   "quote": "format-stripped comparisons normalize out headings, bullets, bold, and tables and measure the score delta from presentation.",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Comparisons measure the score delta; they are not measured by it."
+  }
+ ]
+}

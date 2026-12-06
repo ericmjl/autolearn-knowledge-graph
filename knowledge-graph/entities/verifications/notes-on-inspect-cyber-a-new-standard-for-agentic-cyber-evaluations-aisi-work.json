@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-inspect-cyber-a-new-standard-for-agentic-cyber-evaluations-aisi-work",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 946,
+ "completion_tokens": 373,
+ "reasoning_tokens": 226,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.8,
+ "completion_tokens_all": 373,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Inspect Cyber",
+   "relation": "proposed_by",
+   "target": "AISI",
+   "verdict": "supported",
+   "reason": "Quote says UK AISI releases Inspect Cyber."
+  },
+  {
+   "id": 1,
+   "source": "Inspect Cyber",
+   "relation": "uses",
+   "target": "Inspect",
+   "verdict": "supported",
+   "reason": "Quote says Inspect Cyber is built on Inspect."
+  },
+  {
+   "id": 2,
+   "source": "Inspect Cyber",
+   "relation": "uses",
+   "target": "two configuration files",
+   "verdict": "supported",
+   "reason": "Quote says Inspect Cyber is built on two config files."
+  },
+  {
+   "id": 3,
+   "source": "AISI",
+   "relation": "uses",
+   "target": "Inspect Cyber",
+   "verdict": "supported",
+   "reason": "Quote says AISI used Inspect Cyber internally."
+  }
+ ]
+}

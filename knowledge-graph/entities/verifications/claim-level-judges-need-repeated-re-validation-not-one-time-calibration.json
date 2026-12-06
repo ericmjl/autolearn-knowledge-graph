@@ -1,0 +1,46 @@
+{
+ "note": "claim-level-judges-need-repeated-re-validation-not-one-time-calibration",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 988,
+ "completion_tokens": 848,
+ "reasoning_tokens": 661,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.4,
+ "completion_tokens_all": 848,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "claim-level judges",
+   "relation": "contrasts_with",
+   "target": "one-time calibration",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts repeated re-validation with one-time calibration, not claim-level judges directly."
+  },
+  {
+   "id": 1,
+   "source": "standing validation loop",
+   "relation": "contrasts_with",
+   "target": "one-time calibration",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets standing validation loop against one-time calibration with \"not\"."
+  },
+  {
+   "id": 2,
+   "source": "standing validation loop",
+   "relation": "uses",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Quote says the fix (standing validation loop) chance-corrects with Cohen's kappa."
+  },
+  {
+   "id": 3,
+   "source": "standing validation loop",
+   "relation": "uses",
+   "target": "paired AB+BA position swaps",
+   "verdict": "supported",
+   "reason": "Quote says the fix (standing validation loop) runs paired AB+BA position swaps."
+  }
+ ]
+}

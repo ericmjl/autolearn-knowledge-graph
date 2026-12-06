@@ -1,0 +1,22 @@
+{
+ "note": "notes-on-writing-effective-tools-for-ai-agents",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 864,
+ "completion_tokens": 202,
+ "reasoning_tokens": 137,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 5.4,
+ "completion_tokens_all": 202,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Claude Sonnet 3.5",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "verdict": "supported",
+   "reason": "Quote says Claude Sonnet 3.5 reached SOTA on SWE-bench Verified, i.e., was measured there."
+  }
+ ]
+}

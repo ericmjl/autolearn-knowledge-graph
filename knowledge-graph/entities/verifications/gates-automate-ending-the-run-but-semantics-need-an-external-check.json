@@ -1,0 +1,46 @@
+{
+ "note": "gates-automate-ending-the-run-but-semantics-need-an-external-check",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1054,
+ "completion_tokens": 484,
+ "reasoning_tokens": 318,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 6.6,
+ "completion_tokens_all": 484,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "passing-artifact check",
+   "relation": "contrasts_with",
+   "target": "self-assessment",
+   "verdict": "supported",
+   "reason": "Quote sets passing-artifact check against self-assessment, replacing it."
+  },
+  {
+   "id": 1,
+   "source": "zero-effect detection",
+   "relation": "contrasts_with",
+   "target": "semantic correctness",
+   "verdict": "supported",
+   "reason": "Quote contrasts automated zero-effect detection with non-gateable semantic correctness."
+  },
+  {
+   "id": 2,
+   "source": "syntactic correctness",
+   "relation": "contrasts_with",
+   "target": "semantic correctness",
+   "verdict": "supported",
+   "reason": "Quote contrasts automated syntactic correctness with semantic correctness."
+  },
+  {
+   "id": 3,
+   "source": "semantic class",
+   "relation": "depends_on",
+   "target": "external check",
+   "verdict": "supported",
+   "reason": "Quote says semantic class still needs an external check or a person."
+  }
+ ]
+}

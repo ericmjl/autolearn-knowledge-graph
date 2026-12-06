@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-detecting-and-preventing-distillation-attacks",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1134,
+ "completion_tokens": 1088,
+ "reasoning_tokens": 797,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.7,
+ "completion_tokens_all": 1088,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "DeepSeek",
+   "relation": "uses",
+   "target": "rubric-based grading",
+   "verdict": "supported",
+   "reason": "DeepSeek campaign generated rubric-based grading tasks."
+  },
+  {
+   "id": 1,
+   "source": "Moonshot",
+   "relation": "uses",
+   "target": "reasoning traces",
+   "verdict": "co_mention",
+   "reason": "Moonshot attempted to extract/reconstruct traces, not use them."
+  },
+  {
+   "id": 2,
+   "source": "Distillation attacks",
+   "relation": "uses",
+   "target": "hydra-cluster proxies",
+   "verdict": "supported",
+   "reason": "Quote explicitly states distillation attacks use hydra-cluster proxies."
+  },
+  {
+   "id": 3,
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "classifiers",
+   "verdict": "supported",
+   "reason": "Anthropic builds classifiers to identify distillation patterns."
+  },
+  {
+   "id": 4,
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "behavioral fingerprinting",
+   "verdict": "supported",
+   "reason": "Anthropic builds behavioral fingerprinting systems."
+  },
+  {
+   "id": 5,
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "intelligence sharing",
+   "verdict": "supported",
+   "reason": "Server-side defenses combine intelligence sharing."
+  },
+  {
+   "id": 6,
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "access controls",
+   "verdict": "supported",
+   "reason": "Server-side defenses combine access controls."
+  },
+  {
+   "id": 7,
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "countermeasures",
+   "verdict": "supported",
+   "reason": "Server-side defenses combine countermeasures."
+  }
+ ]
+}

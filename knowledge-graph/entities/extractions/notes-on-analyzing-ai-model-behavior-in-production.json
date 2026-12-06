@@ -1,0 +1,124 @@
+{
+ "note": "notes-on-analyzing-ai-model-behavior-in-production",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5cf0202bb2138b67",
+ "extracted_at": "2026-12-04T20:53:37-05:00",
+ "prompt_tokens": 1763,
+ "completion_tokens": 4081,
+ "reasoning_tokens": 3152,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 242.2,
+ "completion_tokens_all": 16081,
+ "entities": [
+  {
+   "name": "drift",
+   "type": "Concept",
+   "quote": "Drift comes in three forms: score drift, slice drift, and calibration drift."
+  },
+  {
+   "name": "calibration drift",
+   "type": "Concept",
+   "quote": "Drift comes in three forms: score drift, slice drift, and calibration drift."
+  },
+  {
+   "name": "versioned tuple",
+   "type": "Concept",
+   "quote": "The unit of analysis is a versioned tuple."
+  },
+  {
+   "name": "deterministic checks",
+   "type": "Method",
+   "quote": "Deterministic checks run on all traffic; judges run on a biased sample."
+  },
+  {
+   "name": "judges",
+   "type": "Method",
+   "quote": "Deterministic checks run on all traffic; judges run on a biased sample."
+  },
+  {
+   "name": "schema validation",
+   "type": "Method",
+   "quote": "Deterministic checks run on all traffic; judges run on a biased sample. Schema validation, regex, length, and banned phrases run on 100 percent of traffic"
+  },
+  {
+   "name": "Matthews correlation",
+   "type": "Metric",
+   "quote": "Judges need agreement metrics and thresholds before they can drive alerts. Each evaluator reports a current agreement metric against humans: Matthews correlation for binary judgments, rank correlation for graded ones."
+  },
+  {
+   "name": "rank correlation",
+   "type": "Metric",
+   "quote": "Judges need agreement metrics and thresholds before they can drive alerts. Each evaluator reports a current agreement metric against humans: Matthews correlation for binary judgments, rank correlation for graded ones."
+  },
+  {
+   "name": "calibration set",
+   "type": "Dataset",
+   "quote": "the team pulled the calibration set, relabeled 40 examples under the current rubric, and reran"
+  },
+  {
+   "name": "recalibration",
+   "type": "Method",
+   "quote": "Calibration drift triggers immediate recalibration."
+  },
+  {
+   "name": "alert thresholds",
+   "type": "Concept",
+   "quote": "Alert thresholds are a two-standard-deviation rule and a 0.05 agreement drop."
+  }
+ ],
+ "relations": [
+  {
+   "source": "calibration drift",
+   "relation": "part_of",
+   "target": "drift",
+   "quote": "Drift comes in three forms: score drift, slice drift, and calibration drift.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists calibration drift as one of three forms of drift."
+  },
+  {
+   "source": "deterministic checks",
+   "relation": "contrasts_with",
+   "target": "judges",
+   "quote": "Deterministic checks run on all traffic; judges run on a biased sample.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts deterministic checks (all traffic) with judges (biased sample)."
+  },
+  {
+   "source": "judges",
+   "relation": "measured_by",
+   "target": "Matthews correlation",
+   "quote": "Judges need agreement metrics and thresholds before they can drive alerts. Each evaluator reports a current agreement metric against humans: Matthews correlation for binary judgments, rank correlation for graded ones.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says evaluators/judges report Matthews correlation for binary judgments."
+  },
+  {
+   "source": "judges",
+   "relation": "measured_by",
+   "target": "rank correlation",
+   "quote": "Judges need agreement metrics and thresholds before they can drive alerts. Each evaluator reports a current agreement metric against humans: Matthews correlation for binary judgments, rank correlation for graded ones.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says evaluators/judges report rank correlation for graded judgments."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "schema validation",
+   "relation": "part_of",
+   "target": "deterministic checks",
+   "quote": "Deterministic checks run on all traffic; judges run on a biased sample. Schema validation, regex, length, and banned phrases run on 100 percent of traffic",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions schema validation and deterministic checks but does not assert part_of."
+  }
+ ]
+}

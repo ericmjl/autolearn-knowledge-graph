@@ -1,0 +1,123 @@
+{
+ "note": "evolved-harnesses-transfer-to-compact-agents-when-the-state-they-encode-is-frozen-not",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "887c27160ca8973b",
+ "extracted_at": "2026-12-04T13:23:02-05:00",
+ "prompt_tokens": 1606,
+ "completion_tokens": 4252,
+ "reasoning_tokens": 3377,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 94.8,
+ "completion_tokens_all": 4252,
+ "entities": [
+  {
+   "name": "TinyAstral",
+   "type": "Method",
+   "quote": "TinyAstral freezes an open-weight teacher, evolves its tools, feedback, memory, and recovery logic through a master-guided loop"
+  },
+  {
+   "name": "harness evolution",
+   "type": "Method",
+   "quote": "Harness evolution produces gains that survive distillation and planner swaps"
+  },
+  {
+   "name": "master-guided loop",
+   "type": "Method",
+   "quote": "through a master-guided loop with pre-registered paired statistical tests"
+  },
+  {
+   "name": "pre-registered paired statistical tests",
+   "type": "Method",
+   "quote": "with pre-registered paired statistical tests"
+  },
+  {
+   "name": "RoboTwin",
+   "type": "Dataset",
+   "quote": "33.4% to 63.6% strict success on RoboTwin"
+  },
+  {
+   "name": "strict success",
+   "type": "Metric",
+   "quote": "33.4% to 63.6% strict success on RoboTwin"
+  },
+  {
+   "name": "4B student",
+   "type": "Concept",
+   "quote": "into a 4B student that runs the same frozen harness"
+  },
+  {
+   "name": "frozen harness",
+   "type": "Concept",
+   "quote": "into a 4B student that runs the same frozen harness"
+  },
+  {
+   "name": "LIBERO-PRO",
+   "type": "Dataset",
+   "quote": "dropping that text costs 19.3 pp on LIBERO-PRO"
+  },
+  {
+   "name": "552B planner",
+   "type": "Concept",
+   "quote": "stays within 2.4 pp of a 552B planner"
+  }
+ ],
+ "relations": [
+  {
+   "source": "TinyAstral",
+   "relation": "uses",
+   "target": "master-guided loop",
+   "quote": "TinyAstral freezes an open-weight teacher, evolves its tools, feedback, memory, and recovery logic through a master-guided loop",
+   "verifier": "supported",
+   "verifier_reason": "Quote says TinyAstral evolves logic through a master-guided loop.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "TinyAstral",
+   "relation": "uses",
+   "target": "pre-registered paired statistical tests",
+   "quote": "TinyAstral freezes an open-weight teacher, evolves its tools, feedback, memory, and recovery logic through a master-guided loop with pre-registered paired statistical tests",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the loop is run with pre-registered paired statistical tests.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "TinyAstral",
+   "relation": "evaluated_on",
+   "target": "RoboTwin",
+   "quote": "TinyAstral freezes an open-weight teacher, evolves its tools, feedback, memory, and recovery logic through a master-guided loop with pre-registered paired statistical tests (33.4% to 63.6% strict success on RoboTwin, with only the harness changing)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports strict success on RoboTwin, indicating evaluation there."
+  },
+  {
+   "source": "TinyAstral",
+   "relation": "measured_by",
+   "target": "strict success",
+   "quote": "TinyAstral freezes an open-weight teacher, evolves its tools, feedback, memory, and recovery logic through a master-guided loop with pre-registered paired statistical tests (33.4% to 63.6% strict success on RoboTwin, with only the harness changing)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports strict success as the metric used on RoboTwin."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "4B student",
+   "relation": "depends_on",
+   "target": "frozen harness",
+   "quote": "into a 4B student that runs the same frozen harness",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says the student runs the frozen harness, i.e. uses it, not explicitly depends on it."
+  }
+ ]
+}

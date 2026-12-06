@@ -1,0 +1,135 @@
+{
+ "note": "lineage-validity-not-state-freshness-authorizes-an-action",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c399bda5826f6671",
+ "extracted_at": "2026-12-04T16:12:18-05:00",
+ "prompt_tokens": 1582,
+ "completion_tokens": 5327,
+ "reasoning_tokens": 4363,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 122.7,
+ "completion_tokens_all": 5327,
+ "entities": [
+  {
+   "name": "Lineage validity",
+   "type": "Concept",
+   "quote": "the invariant is exact lineage validity at the protected action"
+  },
+  {
+   "name": "State freshness",
+   "type": "Concept",
+   "quote": "Lineage validity, not state freshness, authorizes an action"
+  },
+  {
+   "name": "PlanFence",
+   "type": "Paper",
+   "quote": "The PlanFence paper shows the failure mode in live five-agent systems"
+  },
+  {
+   "name": "Stale action",
+   "type": "Concept",
+   "quote": "reading the newly revised requirement without checking the plan produced the stale action"
+  },
+  {
+   "name": "Dependency scoping",
+   "type": "Method",
+   "quote": "Dependency scoping compounds the win"
+  },
+  {
+   "name": "Per-update synchronization",
+   "type": "Method",
+   "quote": "At low churn, per-update synchronization avoids action-time owner round trips"
+  },
+  {
+   "name": "Controlled replay",
+   "type": "Concept",
+   "quote": "controlled replay where every freshness-only policy issued 330/330 invalid actions"
+  },
+  {
+   "name": "Exact-lineage policy",
+   "type": "Method",
+   "quote": "every exact-lineage policy completed 330/330"
+  },
+  {
+   "name": "Freshness-only policy",
+   "type": "Method",
+   "quote": "every freshness-only policy issued 330/330 invalid actions"
+  },
+  {
+   "name": "Median stall",
+   "type": "Metric",
+   "quote": "cuts median stall from 199.2 to 66.0 ms/action"
+  },
+  {
+   "name": "Traffic",
+   "type": "Metric",
+   "quote": "traffic from 81.7 to 8.1 KiB/action"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Lineage validity",
+   "relation": "contrasts_with",
+   "target": "State freshness",
+   "quote": "Lineage validity, not state freshness, authorizes an action",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets lineage validity against state freshness as the authorizing criterion."
+  },
+  {
+   "source": "PlanFence",
+   "relation": "improves_on",
+   "target": "Per-update synchronization",
+   "quote": "At low churn, per-update synchronization avoids action-time owner round trips; at churn >= 4 updates per action, PlanFence leads by 1.5x to 7.1x.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says PlanFence leads per-update synchronization by 1.5x to 7.1x at high churn."
+  },
+  {
+   "source": "Dependency scoping",
+   "relation": "measured_by",
+   "target": "Median stall",
+   "quote": "Dependency scoping compounds the win: validating only the action's declared keys cuts median stall from 199.2 to 66.0 ms/action and traffic from 81.7 to 8.1 KiB/action",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports dependency scoping cutting median stall from 199.2 to 66.0 ms/action."
+  },
+  {
+   "source": "Dependency scoping",
+   "relation": "measured_by",
+   "target": "Traffic",
+   "quote": "Dependency scoping compounds the win: validating only the action's declared keys cuts median stall from 199.2 to 66.0 ms/action and traffic from 81.7 to 8.1 KiB/action",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports dependency scoping cutting traffic from 81.7 to 8.1 KiB/action."
+  },
+  {
+   "source": "Freshness-only policy",
+   "relation": "contrasts_with",
+   "target": "Exact-lineage policy",
+   "quote": "controlled replay where every freshness-only policy issued 330/330 invalid actions while every exact-lineage policy completed 330/330",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts freshness-only policies with exact-lineage policies in controlled replay."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Exact-lineage policy",
+    "relation": "evaluated_on",
+    "target": "Controlled replay",
+    "quote": "controlled replay where every freshness-only policy issued 330/330 invalid actions while every exact-lineage policy completed 330/330"
+   },
+   "reason": "evaluated_on target is Concept"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": [],
+ "note_sha_before_style_rewrite": "56ba92f3ce4105c0"
+}

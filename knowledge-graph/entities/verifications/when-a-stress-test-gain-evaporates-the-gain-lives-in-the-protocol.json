@@ -1,0 +1,70 @@
+{
+ "note": "when-a-stress-test-gain-evaporates-the-gain-lives-in-the-protocol",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1223,
+ "completion_tokens": 985,
+ "reasoning_tokens": 694,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.5,
+ "completion_tokens_all": 985,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "HarnessEvolve",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Pro V2",
+   "verdict": "supported",
+   "reason": "Quote places HarnessEvolve’s gain on SWE-Bench Pro V2."
+  },
+  {
+   "id": 1,
+   "source": "CHASE",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Pro V2",
+   "verdict": "supported",
+   "reason": "Quote reports CHASE’s points on SWE-Bench Pro V2."
+  },
+  {
+   "id": 2,
+   "source": "CHASE",
+   "relation": "evaluated_on",
+   "target": "Syn-Ledger",
+   "verdict": "supported",
+   "reason": "Quote reports CHASE’s 38.30% on Syn-Ledger."
+  },
+  {
+   "id": 3,
+   "source": "HarnessEvolve",
+   "relation": "evaluated_on",
+   "target": "Syn-Ledger",
+   "verdict": "supported",
+   "reason": "Quote reports HarnessEvolve’s 18.27% on Syn-Ledger."
+  },
+  {
+   "id": 4,
+   "source": "CHASE",
+   "relation": "contrasts_with",
+   "target": "HarnessEvolve",
+   "verdict": "supported",
+   "reason": "Quote sets CHASE against HarnessEvolve on Syn-Ledger."
+  },
+  {
+   "id": 5,
+   "source": "Evaluator Stress Test",
+   "relation": "uses",
+   "target": "semantic validity audits",
+   "verdict": "supported",
+   "reason": "Quote says variants are generated under semantic validity audits."
+  },
+  {
+   "id": 6,
+   "source": "closed-loop mitigation",
+   "relation": "measured_by",
+   "target": "LLM human win-rate",
+   "verdict": "supported",
+   "reason": "Quote says mitigation lifts the LLM human win-rate by 8.3 points."
+  }
+ ]
+}

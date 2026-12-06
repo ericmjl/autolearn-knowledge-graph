@@ -1,0 +1,178 @@
+{
+ "note": "notes-on-paper-page-trace-a-unified-rollout-budget-allocation-framework-for-efficient-agentic",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1245a8d2b9999c48",
+ "extracted_at": "2026-12-05T07:30:14-05:00",
+ "prompt_tokens": 1686,
+ "completion_tokens": 2898,
+ "reasoning_tokens": 1701,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 56.2,
+ "completion_tokens_all": 2898,
+ "entities": [
+  {
+   "name": "TRACE",
+   "type": "Method",
+   "quote": "TRACE targets multi-turn agentic reinforcement learning"
+  },
+  {
+   "name": "RLVR",
+   "type": "Concept",
+   "quote": "Rollout-intensive RLVR is limited by insufficient reward contrast"
+  },
+  {
+   "name": "mixed-reward contrast construction",
+   "type": "Concept",
+   "quote": "unifies prompt filtering, rollout-count allocation, and turn-level branching under one principle: mixed-reward contrast construction"
+  },
+  {
+   "name": "prefix-level scoring",
+   "type": "Concept",
+   "quote": "Prefix-level scoring is at least as informative as prompt-only scoring"
+  },
+  {
+   "name": "prompt-only scoring",
+   "type": "Concept",
+   "quote": "Prefix-level scoring is at least as informative as prompt-only scoring"
+  },
+  {
+   "name": "Qwen3-14B",
+   "type": "Tool",
+   "quote": "+2.8 points on Qwen3-14B Multi-Hop QA"
+  },
+  {
+   "name": "Multi-Hop QA",
+   "type": "Dataset",
+   "quote": "Across Mathematical Reasoning, Multi-Hop QA, and Function Calling"
+  },
+  {
+   "name": "Mathematical Reasoning",
+   "type": "Dataset",
+   "quote": "Across Mathematical Reasoning, Multi-Hop QA, and Function Calling"
+  },
+  {
+   "name": "Function Calling",
+   "type": "Dataset",
+   "quote": "Across Mathematical Reasoning, Multi-Hop QA, and Function Calling"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "TRACE improves accuracy at equal sampling cost"
+  },
+  {
+   "name": "competitive baselines",
+   "type": "Method",
+   "quote": "+2.8 points on Qwen3-14B Multi-Hop QA over competitive baselines"
+  }
+ ],
+ "relations": [
+  {
+   "source": "TRACE",
+   "relation": "evaluated_on",
+   "target": "Multi-Hop QA",
+   "quote": "Across Mathematical Reasoning, Multi-Hop QA, and Function Calling, TRACE improves accuracy at equal sampling cost",
+   "verifier": "supported",
+   "verifier_reason": "Quote states TRACE improves accuracy across Multi-Hop QA."
+  },
+  {
+   "source": "TRACE",
+   "relation": "evaluated_on",
+   "target": "Mathematical Reasoning",
+   "quote": "Across Mathematical Reasoning, Multi-Hop QA, and Function Calling, TRACE improves accuracy at equal sampling cost",
+   "verifier": "supported",
+   "verifier_reason": "Quote states TRACE improves accuracy across Mathematical Reasoning."
+  },
+  {
+   "source": "TRACE",
+   "relation": "evaluated_on",
+   "target": "Function Calling",
+   "quote": "Across Mathematical Reasoning, Multi-Hop QA, and Function Calling, TRACE improves accuracy at equal sampling cost",
+   "verifier": "supported",
+   "verifier_reason": "Quote states TRACE improves accuracy across Function Calling."
+  },
+  {
+   "source": "TRACE",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Across Mathematical Reasoning, Multi-Hop QA, and Function Calling, TRACE improves accuracy at equal sampling cost",
+   "verifier": "supported",
+   "verifier_reason": "Quote says TRACE improves accuracy, indicating accuracy as the measure."
+  },
+  {
+   "source": "TRACE",
+   "relation": "improves_on",
+   "target": "competitive baselines",
+   "quote": "TRACE improves accuracy at equal sampling cost, e.g. +2.8 points on Qwen3-14B Multi-Hop QA over competitive baselines",
+   "verifier": "supported",
+   "verifier_reason": "Quote says TRACE improves over competitive baselines."
+  },
+  {
+   "source": "Qwen3-14B",
+   "relation": "evaluated_on",
+   "target": "Multi-Hop QA",
+   "quote": "+2.8 points on Qwen3-14B Multi-Hop QA",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives points for Qwen3-14B on Multi-Hop QA."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "ReAct",
+    "type": "Method",
+    "quote": "treating each ReAct-style thought-action-observation turn as a semantically distinct node"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "TRACE",
+    "relation": "uses",
+    "target": "ReAct",
+    "quote": "TRACE targets multi-turn agentic reinforcement learning by treating each ReAct-style thought-action-observation turn as a semantically distinct node"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "TRACE",
+    "relation": "uses",
+    "target": "mixed-reward contrast construction",
+    "quote": "TRACE unifies prompt filtering, rollout-count allocation, and turn-level branching under one principle: mixed-reward contrast construction"
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "prefix-level scoring",
+   "relation": "improves_on",
+   "target": "prompt-only scoring",
+   "quote": "Prefix-level scoring is at least as informative as prompt-only scoring",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says prefix-level scoring is at least as informative, not clearly better."
+  },
+  {
+   "source": "Qwen3-14B",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "TRACE improves accuracy at equal sampling cost, e.g. +2.8 points on Qwen3-14B Multi-Hop QA",
+   "verifier": "co_mention",
+   "verifier_reason": "Accuracy is tied to TRACE, not to Qwen3-14B."
+  }
+ ]
+}

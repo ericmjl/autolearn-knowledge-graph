@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-beyond-prompts-measuring-and-optimizing-llm-tool-agent-harnesses",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1243,
+ "completion_tokens": 1174,
+ "reasoning_tokens": 845,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.0,
+ "completion_tokens_all": 1174,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "PRISM",
+   "relation": "evaluated_on",
+   "target": "BFCL multi-round",
+   "verdict": "supported",
+   "reason": "Quote places PRISM on BFCL multi-round and reports its profile there."
+  },
+  {
+   "id": 1,
+   "source": "PRISM",
+   "relation": "evaluated_on",
+   "target": "tau^2-Retail",
+   "verdict": "supported",
+   "reason": "Quote places PRISM on tau^2-Retail and reports its profile there."
+  },
+  {
+   "id": 2,
+   "source": "PRISM",
+   "relation": "evaluated_on",
+   "target": "tau^2-Telecom",
+   "verdict": "supported",
+   "reason": "Quote places PRISM on tau^2-Telecom and reports its profile there."
+  },
+  {
+   "id": 3,
+   "source": "PRISM",
+   "relation": "measured_by",
+   "target": "mean held-out lift",
+   "verdict": "supported",
+   "reason": "Quote reports PRISM's results via mean held-out lifts."
+  },
+  {
+   "id": 4,
+   "source": "optimizer-agnostic evaluation protocol",
+   "relation": "uses",
+   "target": "RelLift95",
+   "verdict": "supported",
+   "reason": "Quote lists RelLift95 as part of the protocol's reported estimators."
+  },
+  {
+   "id": 5,
+   "source": "optimizer-agnostic evaluation protocol",
+   "relation": "measured_by",
+   "target": "mean held-out lift",
+   "verdict": "supported",
+   "reason": "Quote says the protocol is reported with mean held-out lift."
+  },
+  {
+   "id": 6,
+   "source": "LLM tool agents",
+   "relation": "depends_on",
+   "target": "runtime harness",
+   "verdict": "co_mention",
+   "reason": "Quote mentions agents and harness together but does not assert dependency."
+  },
+  {
+   "id": 7,
+   "source": "repair-split",
+   "relation": "measured_by",
+   "target": "reliability",
+   "verdict": "supported",
+   "reason": "Quote refers to final repair-split reliability falling below 0.5."
+  }
+ ]
+}

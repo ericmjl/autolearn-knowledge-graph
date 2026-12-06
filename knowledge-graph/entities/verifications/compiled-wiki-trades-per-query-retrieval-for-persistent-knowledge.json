@@ -1,0 +1,22 @@
+{
+ "note": "compiled-wiki-trades-per-query-retrieval-for-persistent-knowledge",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 840,
+ "completion_tokens": 124,
+ "reasoning_tokens": 72,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 3.3,
+ "completion_tokens_all": 124,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "compilation",
+   "relation": "contrasts_with",
+   "target": "retrieval",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts compilation with retrieval (\"rather than\")."
+  }
+ ]
+}

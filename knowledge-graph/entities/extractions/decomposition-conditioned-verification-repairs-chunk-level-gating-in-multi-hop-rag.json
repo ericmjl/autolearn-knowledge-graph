@@ -1,0 +1,128 @@
+{
+ "note": "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "490a747217aab5dc",
+ "extracted_at": "2026-12-06T04:16:02-05:00",
+ "prompt_tokens": 1839,
+ "completion_tokens": 5328,
+ "reasoning_tokens": 4394,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 275.8,
+ "completion_tokens_all": 17328,
+ "entities": [
+  {
+   "name": "Decomposition-conditioned verification",
+   "type": "Method",
+   "quote": "Decomposition-conditioned verification restores the accuracy that per-chunk filtering destroys in multi-hop retrieval."
+  },
+  {
+   "name": "Per-chunk filtering",
+   "type": "Concept",
+   "quote": "Decomposition-conditioned verification restores the accuracy that per-chunk filtering destroys in multi-hop retrieval."
+  },
+  {
+   "name": "Multi-hop RAG",
+   "type": "Concept",
+   "quote": "Decomposition-conditioned verification repairs chunk-level gating in multi-hop RAG"
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "so entailment drops to 0.643 on HotpotQA, 0.523 on 2WikiMultihopQA and 0.560 on MuSiQue"
+  },
+  {
+   "name": "MuSiQue",
+   "type": "Dataset",
+   "quote": "With MuSiQue's gold decomposition, entailment on a later hop rises from 0.546, chance, to 0.840"
+  },
+  {
+   "name": "Entailment",
+   "type": "Metric",
+   "quote": "so entailment drops to 0.643 on HotpotQA, 0.523 on 2WikiMultihopQA and 0.560 on MuSiQue"
+  },
+  {
+   "name": "Qwen2.5-7B",
+   "type": "Tool",
+   "quote": "An off-the-shelf Qwen2.5-7B decomposer, given the question and the top retrieved paragraph, reaches 0.637"
+  },
+  {
+   "name": "Berry Mingus",
+   "type": "Person",
+   "quote": "Berry Mingus argues for routing decomposition by question structure"
+  },
+  {
+   "name": "routing decomposition by question structure",
+   "type": "Method",
+   "quote": "Berry Mingus argues for routing decomposition by question structure"
+  },
+  {
+   "name": "RT-RAG",
+   "type": "Paper",
+   "quote": "Decomposition fails in two ways (RT-RAG)"
+  },
+  {
+   "name": "Shared QA cache",
+   "type": "Tool",
+   "quote": "A shared QA cache stores intermediate answers so later questions reuse them"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Decomposition-conditioned verification",
+   "relation": "improves_on",
+   "target": "Per-chunk filtering",
+   "quote": "Decomposition-conditioned verification restores the accuracy that per-chunk filtering destroys in multi-hop retrieval.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says it restores accuracy that per-chunk filtering destroys."
+  },
+  {
+   "source": "routing decomposition by question structure",
+   "relation": "proposed_by",
+   "target": "Berry Mingus",
+   "quote": "Berry Mingus argues for routing decomposition by question structure",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Berry Mingus argues for routing decomposition by question structure."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Per-chunk verification",
+    "type": "Concept",
+    "quote": "Per-chunk verification treats one chunk as a sufficient premise, but a multi-hop answer never has one, so entailment drops to 0.643 on HotpotQA"
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Per-chunk verification",
+    "relation": "evaluated_on",
+    "target": "HotpotQA",
+    "quote": "Per-chunk verification treats one chunk as a sufficient premise, but a multi-hop answer never has one, so entailment drops to 0.643 on HotpotQA"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "MuSiQue",
+   "relation": "measured_by",
+   "target": "Entailment",
+   "quote": "With MuSiQue's gold decomposition, entailment on a later hop rises from 0.546, chance, to 0.840",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions MuSiQue and entailment but does not assert MuSiQue is measured by entailment."
+  }
+ ]
+}

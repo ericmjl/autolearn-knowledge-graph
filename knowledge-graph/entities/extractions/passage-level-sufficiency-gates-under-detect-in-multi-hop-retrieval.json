@@ -1,0 +1,137 @@
+{
+ "note": "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c6ec862ef3299acf",
+ "extracted_at": "2026-12-05T17:14:42-05:00",
+ "prompt_tokens": 1463,
+ "completion_tokens": 4635,
+ "reasoning_tokens": 3580,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 265.2,
+ "completion_tokens_all": 16635,
+ "entities": [
+  {
+   "name": "relevance",
+   "type": "Concept",
+   "quote": "Relevance measures whether a passage matches the query; sufficiency measures whether the context contains everything needed for a definitive answer."
+  },
+  {
+   "name": "sufficiency",
+   "type": "Concept",
+   "quote": "Relevance measures whether a passage matches the query; sufficiency measures whether the context contains everything needed for a definitive answer."
+  },
+  {
+   "name": "multi-hop retrieval",
+   "type": "Concept",
+   "quote": "In multi-hop retrieval the decomposition matters: each hop returns a passage that is fully relevant, yet the union can still miss the second or third hop, so the gate passes context whose information is incomplete."
+  },
+  {
+   "name": "passage-level sufficiency gates",
+   "type": "Concept",
+   "quote": "Passage-level sufficiency gates under-detect in multi-hop retrieval: the answer lives in the union of passages, not in any single one."
+  },
+  {
+   "name": "selective generation",
+   "type": "Method",
+   "quote": "a selective generation step beats confidence alone and lifts accuracy on answered questions by up to 10%."
+  },
+  {
+   "name": "confidence",
+   "type": "Concept",
+   "quote": "a selective generation step beats confidence alone and lifts accuracy on answered questions by up to 10%."
+  },
+  {
+   "name": "Gemma",
+   "type": "Tool",
+   "quote": "Gemma's incorrect-answer rate jumps from 10.2% with no context to 66.1% with insufficient context"
+  },
+  {
+   "name": "incorrect-answer rate",
+   "type": "Metric",
+   "quote": "Gemma's incorrect-answer rate jumps from 10.2% with no context to 66.1% with insufficient context"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "lifts accuracy on answered questions by up to 10%"
+  },
+  {
+   "name": "autorater",
+   "type": "Method",
+   "quote": "validate the autorater against human-built multi-hop gold labels rather than atomic-question benchmarks"
+  },
+  {
+   "name": "multi-hop gold labels",
+   "type": "Dataset",
+   "quote": "validate the autorater against human-built multi-hop gold labels rather than atomic-question benchmarks"
+  },
+  {
+   "name": "atomic-question benchmarks",
+   "type": "Dataset",
+   "quote": "validate the autorater against human-built multi-hop gold labels rather than atomic-question benchmarks"
+  }
+ ],
+ "relations": [
+  {
+   "source": "relevance",
+   "relation": "contrasts_with",
+   "target": "sufficiency",
+   "quote": "Relevance measures whether a passage matches the query; sufficiency measures whether the context contains everything needed for a definitive answer.",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines relevance and sufficiency as distinct measures."
+  },
+  {
+   "source": "Gemma",
+   "relation": "measured_by",
+   "target": "incorrect-answer rate",
+   "quote": "Gemma's incorrect-answer rate jumps from 10.2% with no context to 66.1% with insufficient context",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Gemma's incorrect-answer rate changing."
+  },
+  {
+   "source": "selective generation",
+   "relation": "improves_on",
+   "target": "confidence",
+   "quote": "a selective generation step beats confidence alone and lifts accuracy on answered questions by up to 10%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says selective generation beats confidence alone."
+  },
+  {
+   "source": "selective generation",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "a selective generation step beats confidence alone and lifts accuracy on answered questions by up to 10%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says selective generation lifts accuracy."
+  },
+  {
+   "source": "autorater",
+   "relation": "evaluated_on",
+   "target": "multi-hop gold labels",
+   "quote": "validate the autorater against human-built multi-hop gold labels rather than atomic-question benchmarks",
+   "verifier": "supported",
+   "verifier_reason": "Quote says validate autorater against multi-hop gold labels."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "autorater",
+   "relation": "contrasts_with",
+   "target": "atomic-question benchmarks",
+   "quote": "validate the autorater against human-built multi-hop gold labels rather than atomic-question benchmarks",
+   "verifier": "co_mention",
+   "verifier_reason": "Contrast is between gold labels and benchmarks, not autorater and benchmarks."
+  }
+ ]
+}

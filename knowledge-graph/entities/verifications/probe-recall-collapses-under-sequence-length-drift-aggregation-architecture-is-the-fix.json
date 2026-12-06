@@ -1,0 +1,46 @@
+{
+ "note": "probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1038,
+ "completion_tokens": 1018,
+ "reasoning_tokens": 821,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.2,
+ "completion_tokens_all": 1018,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MultiMax",
+   "relation": "measured_by",
+   "target": "false negatives",
+   "verdict": "supported",
+   "reason": "Quote reports MultiMax cutting long-context false negatives to 1.7%."
+  },
+  {
+   "id": 1,
+   "source": "MultiMax",
+   "relation": "improves_on",
+   "target": "Max of Rolling Means Attention",
+   "verdict": "supported",
+   "reason": "Quote contrasts MultiMax 1.7% false negatives with Max of Rolling Means Attention 3.0%."
+  },
+  {
+   "id": 2,
+   "source": "MultiMax",
+   "relation": "uses",
+   "target": "hard-max-style aggregation",
+   "verdict": "supported",
+   "reason": "Quote says MultiMax replaces softmax average with per-head hard max."
+  },
+  {
+   "id": 3,
+   "source": "Multi-layer concatenation",
+   "relation": "uses",
+   "target": "Gemma 3 27B",
+   "verdict": "co_mention",
+   "reason": "Gemma 3 27B is attributed to Cunningham et al., not explicitly to Multi-layer concatenation."
+  }
+ ]
+}

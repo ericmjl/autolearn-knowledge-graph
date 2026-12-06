@@ -1,0 +1,225 @@
+{
+ "note": "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "027442c820a5e96c",
+ "extracted_at": "2026-12-04T22:47:53-05:00",
+ "seconds": 1057.8,
+ "chunks": 4,
+ "chunk_errors": [
+  {
+   "chunk": 3,
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "completion_tokens_all": 49129,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Building trust in AI agents: A production-ready evaluation framework with Amazon Bedrock AgentCore",
+   "type": "Paper",
+   "quote": "Building trust in AI agents: A production-ready evaluation framework with Amazon Bedrock AgentCore | Amazon Web Services"
+  },
+  {
+   "name": "Amazon Bedrock AgentCore",
+   "type": "Tool",
+   "quote": "Building trust in AI agents: A production-ready evaluation framework with Amazon Bedrock AgentCore | Amazon Web Services"
+  },
+  {
+   "name": "Amazon Web Services",
+   "type": "Organization",
+   "quote": "Building trust in AI agents: A production-ready evaluation framework with Amazon Bedrock AgentCore | Amazon Web Services"
+  },
+  {
+   "name": "AWS",
+   "type": "Organization",
+   "quote": "AWS describes a nine-stage, multi-level evaluation framework for production agents"
+  },
+  {
+   "name": "evaluation framework",
+   "type": "Method",
+   "quote": "AWS describes a nine-stage, multi-level evaluation framework for production agents"
+  },
+  {
+   "name": "golden set",
+   "type": "Concept",
+   "quote": "At each level (tool, agent, multi-agent) a golden set is built from production-derived, failure-derived, and synthetic sources"
+  },
+  {
+   "name": "sentinel set",
+   "type": "Concept",
+   "quote": "checked by a sentinel set on every staging deploy"
+  },
+  {
+   "name": "feedback loop",
+   "type": "Concept",
+   "quote": "a feedback loop that promotes low-scoring sessions back into the golden set as permanent regression guards"
+  },
+  {
+   "name": "Quality Gate",
+   "type": "Concept",
+   "quote": "a full Quality Gate before launch"
+  },
+  {
+   "name": "canary scoring",
+   "type": "Method",
+   "quote": "with canary scoring, drift detection on 10 percent of live traffic"
+  },
+  {
+   "name": "drift detection",
+   "type": "Method",
+   "quote": "drift detection on 10 percent of live traffic"
+  },
+  {
+   "name": "Agents fail softly",
+   "type": "Concept",
+   "quote": "Agents fail softly: fluent, confident, wrong answers slip past monitoring."
+  },
+  {
+   "name": "Customer Insights Agent",
+   "type": "Tool",
+   "quote": "Before launch, the Customer Insights Agent reported $410.08 of revenue as '$410.08 Million'"
+  },
+  {
+   "name": "accuracy taxonomy",
+   "type": "Concept",
+   "quote": "Six production-derived failure types define the accuracy taxonomy."
+  },
+  {
+   "name": "replay dataset",
+   "type": "Dataset",
+   "quote": "the validated answers are frozen into a replay dataset the agent sees during the gate"
+  },
+  {
+   "name": "metric swap",
+   "type": "Concept",
+   "quote": "Metric swap (correct customer and period, wrong metric)"
+  },
+  {
+   "name": "pure hallucination",
+   "type": "Concept",
+   "quote": "pure hallucination (ungrounded figures with no traceable source)"
+  },
+  {
+   "name": "native templates",
+   "type": "Tool",
+   "quote": "none is covered by native templates"
+  },
+  {
+   "name": "synthetic edge cases",
+   "type": "Concept",
+   "quote": "synthetic edge cases deliberately constructed to cover scenarios that cannot be waited for in the wild"
+  },
+  {
+   "name": "ticker-symbol disambiguation",
+   "type": "Concept",
+   "quote": "ticker-symbol disambiguation"
+  },
+  {
+   "name": "four question types",
+   "type": "Concept",
+   "quote": "the four question types (comprehensive, reporting, reasoning, ambiguous)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Building trust in AI agents: A production-ready evaluation framework with Amazon Bedrock AgentCore",
+   "relation": "uses",
+   "target": "Amazon Bedrock AgentCore",
+   "quote": "Building trust in AI agents: A production-ready evaluation framework with Amazon Bedrock AgentCore | Amazon Web Services",
+   "verifier": "supported",
+   "verifier_reason": "Title says framework is built with Amazon Bedrock AgentCore.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Building trust in AI agents: A production-ready evaluation framework with Amazon Bedrock AgentCore",
+   "relation": "proposed_by",
+   "target": "Amazon Web Services",
+   "quote": "Building trust in AI agents: A production-ready evaluation framework with Amazon Bedrock AgentCore | Amazon Web Services",
+   "verifier": "supported",
+   "verifier_reason": "Title attributes the framework to Amazon Web Services."
+  },
+  {
+   "source": "evaluation framework",
+   "relation": "uses",
+   "target": "golden set",
+   "quote": "AWS describes a nine-stage, multi-level evaluation framework for production agents, treating quality as the operating system of the agent rather than a final QA step. At each level (tool, agent, multi-agent) a golden set is built",
+   "verifier": "supported",
+   "verifier_reason": "Framework builds a golden set at each level.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "feedback loop",
+   "relation": "uses",
+   "target": "golden set",
+   "quote": "a feedback loop that promotes low-scoring sessions back into the golden set as permanent regression guards",
+   "verifier": "supported",
+   "verifier_reason": "Feedback loop promotes sessions back into the golden set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "replay dataset",
+   "relation": "depends_on",
+   "target": "golden set",
+   "quote": "a held-out set of inputs from the golden set where the correct answer is already known is scored against what the tool actually returns, then the validated answers are frozen into a replay dataset the agent sees during the gate",
+   "verifier": "supported",
+   "verifier_reason": "Replay dataset is frozen from validated answers derived from golden set."
+  },
+  {
+   "source": "golden set",
+   "relation": "uses",
+   "target": "drift detection",
+   "quote": "The golden set is a living document built from three sources.** Production-derived cases from real queries including low-scoring live sessions promoted in drift detection",
+   "verifier": "supported",
+   "verifier_reason": "Golden set includes cases promoted in drift detection.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "ticker-symbol disambiguation",
+   "relation": "part_of",
+   "target": "synthetic edge cases",
+   "quote": "synthetic edge cases deliberately constructed to cover scenarios that cannot be waited for in the wild, such as ticker-symbol disambiguation and the four question types (comprehensive, reporting, reasoning, ambiguous).",
+   "verifier": "supported",
+   "verifier_reason": "Ticker-symbol disambiguation is an example covered by synthetic edge cases."
+  },
+  {
+   "source": "four question types",
+   "relation": "part_of",
+   "target": "synthetic edge cases",
+   "quote": "synthetic edge cases deliberately constructed to cover scenarios that cannot be waited for in the wild, such as ticker-symbol disambiguation and the four question types (comprehensive, reporting, reasoning, ambiguous).",
+   "verifier": "supported",
+   "verifier_reason": "Four question types are examples covered by synthetic edge cases."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 23,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "evaluation framework",
+   "relation": "proposed_by",
+   "target": "AWS",
+   "quote": "AWS describes a nine-stage, multi-level evaluation framework for production agents",
+   "verifier": "co_mention",
+   "verifier_reason": "AWS describes the framework but does not say it proposed it."
+  },
+  {
+   "source": "golden set",
+   "relation": "depends_on",
+   "target": "sentinel set",
+   "quote": "a golden set is built from production-derived, failure-derived, and synthetic sources and checked by a sentinel set on every staging deploy",
+   "verifier": "co_mention",
+   "verifier_reason": "Golden set is checked by sentinel set; no depends_on asserted."
+  }
+ ]
+}

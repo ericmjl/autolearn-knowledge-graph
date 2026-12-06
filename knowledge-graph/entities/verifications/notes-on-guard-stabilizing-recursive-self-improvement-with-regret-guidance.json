@@ -1,0 +1,150 @@
+{
+ "note": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance",
+ "verifier_version": "v2",
+ "candidates": 17,
+ "prompt_tokens": 2894,
+ "completion_tokens": 2724,
+ "reasoning_tokens": 2055,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 54.9,
+ "completion_tokens_all": 2724,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GUARD",
+   "relation": "uses",
+   "target": "Regret Guidance",
+   "verdict": "supported",
+   "reason": "Title says GUARD stabilizes recursive self-improvement with Regret Guidance."
+  },
+  {
+   "id": 1,
+   "source": "GUARD",
+   "relation": "uses",
+   "target": "Soft-HURT",
+   "verdict": "supported",
+   "reason": "Quote says winner is promoted only through a Soft-HURT gate."
+  },
+  {
+   "id": 2,
+   "source": "GUARD",
+   "relation": "uses",
+   "target": "paired directional regret",
+   "verdict": "supported",
+   "reason": "Quote says criteria are ranked by paired directional regret."
+  },
+  {
+   "id": 3,
+   "source": "GUARD",
+   "relation": "uses",
+   "target": "two-layer self-reviewer",
+   "verdict": "supported",
+   "reason": "Quote says trajectories are graded with a two-layer self-reviewer."
+  },
+  {
+   "id": 4,
+   "source": "GUARD",
+   "relation": "measured_by",
+   "target": "group-standardized fitness",
+   "verdict": "co_mention",
+   "reason": "Quote scores candidate harnesses with group-standardized fitness, not GUARD itself."
+  },
+  {
+   "id": 5,
+   "source": "GUARD",
+   "relation": "evaluated_on",
+   "target": "PAST-Bench",
+   "verdict": "supported",
+   "reason": "Quote says GUARD improves across PAST-Bench."
+  },
+  {
+   "id": 6,
+   "source": "GUARD",
+   "relation": "evaluated_on",
+   "target": "EvoHarnessBench",
+   "verdict": "supported",
+   "reason": "Quote says GUARD improves across EvoHarnessBench."
+  },
+  {
+   "id": 7,
+   "source": "GUARD",
+   "relation": "evaluated_on",
+   "target": "Drift Gauntlet",
+   "verdict": "supported",
+   "reason": "Quote says GUARD improves across Drift Gauntlet."
+  },
+  {
+   "id": 8,
+   "source": "GUARD",
+   "relation": "uses",
+   "target": "harness",
+   "verdict": "supported",
+   "reason": "GUARD is a harness-evolution framework whose inspectable harness evolves each round."
+  },
+  {
+   "id": 9,
+   "source": "Parallel two-candidate pooling",
+   "relation": "improves_on",
+   "target": "Sequential search",
+   "verdict": "supported",
+   "reason": "Quote explicitly says parallel two-candidate pooling beats sequential search."
+  },
+  {
+   "id": 10,
+   "source": "Parallel candidate pooling",
+   "relation": "uses",
+   "target": "Within-group standardized fitness",
+   "verdict": "supported",
+   "reason": "Quote says parallel candidates are scored by within-group standardized fitness."
+  },
+  {
+   "id": 11,
+   "source": "Soft-HURT",
+   "relation": "evaluated_on",
+   "target": "Drift Gauntlet",
+   "verdict": "supported",
+   "reason": "Quote says Soft-HURT promotions occur across Drift Gauntlet."
+  },
+  {
+   "id": 12,
+   "source": "Soft-HURT",
+   "relation": "measured_by",
+   "target": "Delta_test",
+   "verdict": "supported",
+   "reason": "Quote says Soft-HURT promotions satisfied Delta_test >= 0."
+  },
+  {
+   "id": 13,
+   "source": "Soft-HURT",
+   "relation": "evaluated_on",
+   "target": "EvoHarnessBench",
+   "verdict": "supported",
+   "reason": "Quote says Soft-HURT promotions occur across EvoHarnessBench."
+  },
+  {
+   "id": 14,
+   "source": "Soft-HURT",
+   "relation": "evaluated_on",
+   "target": "professional suites",
+   "verdict": "supported",
+   "reason": "Quote says Soft-HURT promotions occur across professional suites."
+  },
+  {
+   "id": 15,
+   "source": "GUARD",
+   "relation": "improves_on",
+   "target": "GEPA",
+   "verdict": "supported",
+   "reason": "Quote says GUARD outranks GEPA."
+  },
+  {
+   "id": 16,
+   "source": "GUARD",
+   "relation": "measured_by",
+   "target": "final mean",
+   "verdict": "supported",
+   "reason": "Quote says GUARD outranks GEPA on final mean."
+  }
+ ]
+}

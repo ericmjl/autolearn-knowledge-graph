@@ -1,0 +1,62 @@
+{
+ "note": "claim-ledger-auditing-extends-across-agents-through-the-subagent-report",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1128,
+ "completion_tokens": 1020,
+ "reasoning_tokens": 755,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.6,
+ "completion_tokens_all": 1020,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Claim-ledger auditing",
+   "relation": "depends_on",
+   "target": "Subagent report",
+   "verdict": "co_mention",
+   "reason": "Quote says auditing extends across agents through the subagent report; no dependency asserted."
+  },
+  {
+   "id": 1,
+   "source": "LEAD-RL",
+   "relation": "uses",
+   "target": "Subagent report",
+   "verdict": "supported",
+   "reason": "Quote states the unit of commitment is the subagent report, i.e. LEAD-RL uses it."
+  },
+  {
+   "id": 2,
+   "source": "LEAD-RL",
+   "relation": "evaluated_on",
+   "target": "BrowseComp",
+   "verdict": "supported",
+   "reason": "Quote reports LEAD-RL results on BrowseComp with percentages."
+  },
+  {
+   "id": 3,
+   "source": "LEAD-RL",
+   "relation": "improves_on",
+   "target": "SFT checkpoint",
+   "verdict": "supported",
+   "reason": "Contribution-aware gating reaches 73.49% vs SFT checkpoint 72.50%."
+  },
+  {
+   "id": 4,
+   "source": "LEAD-RL",
+   "relation": "measured_by",
+   "target": "evidential utility",
+   "verdict": "supported",
+   "reason": "Quote says LEAD-RL grades each report by evidential utility."
+  },
+  {
+   "id": 5,
+   "source": "first-error accuracy",
+   "relation": "contrasts_with",
+   "target": "aggregate span F1",
+   "verdict": "supported",
+   "reason": "Quote contrasts first-error accuracy as much lower than aggregate span F1."
+  }
+ ]
+}

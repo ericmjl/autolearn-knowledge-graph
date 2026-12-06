@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-introducing-advanced-tool-use-for-claude",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1008,
+ "completion_tokens": 926,
+ "reasoning_tokens": 757,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.9,
+ "completion_tokens_all": 926,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Tool Search Tool",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "co_mention",
+   "reason": "Anthropic describes the Tool Search Tool but does not say it introduced it."
+  },
+  {
+   "id": 1,
+   "source": "Programmatic Tool Calling",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "co_mention",
+   "reason": "Anthropic describes Programmatic Tool Calling but does not say it proposed it."
+  },
+  {
+   "id": 2,
+   "source": "Tool Search Tool",
+   "relation": "measured_by",
+   "target": "token usage",
+   "verdict": "supported",
+   "reason": "Quote reports Tool Search Tool cuts token usage by 85%."
+  },
+  {
+   "id": 3,
+   "source": "Programmatic Tool Calling",
+   "relation": "improves_on",
+   "target": "GIA benchmarks",
+   "verdict": "supported",
+   "reason": "Quote says Programmatic Tool Calling improves GIA benchmarks."
+  }
+ ]
+}

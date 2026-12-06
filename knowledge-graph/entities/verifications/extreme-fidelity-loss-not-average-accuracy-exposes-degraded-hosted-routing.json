@@ -1,0 +1,78 @@
+{
+ "note": "extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1156,
+ "completion_tokens": 1215,
+ "reasoning_tokens": 881,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.6,
+ "completion_tokens_all": 1215,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Ventor-QTest",
+   "relation": "uses",
+   "target": "AFL",
+   "verdict": "co_mention",
+   "reason": "Quote separates AFL from EFL; AFL is a reported metric, not actively used."
+  },
+  {
+   "id": 1,
+   "source": "Ventor-QTest",
+   "relation": "uses",
+   "target": "EFL",
+   "verdict": "co_mention",
+   "reason": "Quote separates EFL from AFL; EFL is a reported metric, not actively used."
+  },
+  {
+   "id": 2,
+   "source": "AFL",
+   "relation": "contrasts_with",
+   "target": "EFL",
+   "verdict": "supported",
+   "reason": "Quote sets AFL and EFL against each other with contrasting associations."
+  },
+  {
+   "id": 3,
+   "source": "AFL",
+   "relation": "measured_by",
+   "target": "coarsened-KL statistic",
+   "verdict": "supported",
+   "reason": "Quote reports AFL as a mean coarsened-KL statistic."
+  },
+  {
+   "id": 4,
+   "source": "EFL",
+   "relation": "measured_by",
+   "target": "reference-centered-surprisal statistic",
+   "verdict": "supported",
+   "reason": "Quote reports EFL via the upper tail of a reference-centered-surprisal statistic."
+  },
+  {
+   "id": 5,
+   "source": "Terminal-Bench",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "verdict": "supported",
+   "reason": "Quote refers to Terminal-Bench pass rate as the measured outcome."
+  },
+  {
+   "id": 6,
+   "source": "GPQA-Diamond",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote names GPQA-Diamond accuracy as its measure."
+  },
+  {
+   "id": 7,
+   "source": "Ventor-QTest",
+   "relation": "improves_on",
+   "target": "black-box audit",
+   "verdict": "supported",
+   "reason": "Quote says Ventor-QTest extends the black-box audit discipline."
+  }
+ ]
+}

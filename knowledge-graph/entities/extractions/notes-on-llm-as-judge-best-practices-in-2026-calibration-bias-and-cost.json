@@ -1,0 +1,141 @@
+{
+ "note": "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "503f4c3f26688125",
+ "extracted_at": "2026-12-05T05:48:07-05:00",
+ "prompt_tokens": 1743,
+ "completion_tokens": 5385,
+ "reasoning_tokens": 4511,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 95.3,
+ "completion_tokens_all": 5385,
+ "entities": [
+  {
+   "name": "LLM-as-judge",
+   "type": "Concept",
+   "quote": "running LLM-as-judge in production"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "a monthly calibration cadence with Cohen's kappa"
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "with kappa 0.31"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "a GPT-4 judge over-rewarding GPT-4 outputs"
+  },
+  {
+   "name": "gold-set",
+   "type": "Dataset",
+   "quote": "A human gold-set anchors drift detection"
+  },
+  {
+   "name": "distilled judges",
+   "type": "Method",
+   "quote": "prefer distilled judges over frontier judges by 10-50x"
+  },
+  {
+   "name": "frontier judges",
+   "type": "Method",
+   "quote": "prefer distilled judges over frontier judges by 10-50x"
+  },
+  {
+   "name": "same-family judges",
+   "type": "Concept",
+   "quote": "Same-family judges over-reward their own family's outputs."
+  },
+  {
+   "name": "rubric",
+   "type": "Concept",
+   "quote": "The rubric must be explicit and versioned."
+  },
+  {
+   "name": "production LLM cost",
+   "type": "Metric",
+   "quote": "Judge cost should stay under 10-15% of production LLM cost"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM-as-judge",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "quote": "running LLM-as-judge in production. A judge is not durable instrumentation: it needs a human-labeled gold-set, a monthly calibration cadence with Cohen's kappa",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the judge needs calibration cadence with Cohen's kappa."
+  },
+  {
+   "source": "LLM-as-judge",
+   "relation": "uses",
+   "target": "gold-set",
+   "quote": "running LLM-as-judge in production. A judge is not durable instrumentation: it needs a human-labeled gold-set",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the judge needs a human-labeled gold-set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GPT-4",
+   "relation": "measured_by",
+   "target": "kappa",
+   "quote": "a GPT-4 judge over-rewarding GPT-4 outputs scored 50 production outputs with kappa 0.31 against a human expert",
+   "verifier": "supported",
+   "verifier_reason": "Quote says GPT-4 judge scored outputs with kappa 0.31."
+  },
+  {
+   "source": "distilled judges",
+   "relation": "improves_on",
+   "target": "frontier judges",
+   "quote": "prefer distilled judges over frontier judges by 10-50x",
+   "verifier": "supported",
+   "verifier_reason": "Quote says prefer distilled judges over frontier judges by 10-50x."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "calibration cadence",
+    "type": "Method",
+    "quote": "calibration must be recurring, not one-time"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "entity",
+   "item": {
+    "name": "async execution",
+    "type": "Method",
+    "quote": "Run judges async, not on the request path."
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "LLM-as-judge",
+    "relation": "uses",
+    "target": "calibration cadence",
+    "quote": "running LLM-as-judge in production. A judge is not durable instrumentation: it needs a human-labeled gold-set, a monthly calibration cadence with Cohen's kappa"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

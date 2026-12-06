@@ -1,0 +1,131 @@
+{
+ "note": "notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a8ac6cd4baa65530",
+ "extracted_at": "2026-12-04T23:12:24-05:00",
+ "prompt_tokens": 1495,
+ "completion_tokens": 5690,
+ "reasoning_tokens": 4663,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 140.6,
+ "completion_tokens_all": 5690,
+ "entities": [
+  {
+   "name": "Capable language models can outgrow the benefits of collaboration",
+   "type": "Paper",
+   "quote": "# Notes on: Capable language models can outgrow the benefits of collaboration – MIT Media Lab"
+  },
+  {
+   "name": "MIT Media Lab",
+   "type": "Organization",
+   "quote": "# Notes on: Capable language models can outgrow the benefits of collaboration – MIT Media Lab"
+  },
+  {
+   "name": "capability-saturation threshold",
+   "type": "Concept",
+   "quote": "an empirical capability-saturation threshold (roughly 45% baseline) predicts the sign of multi-agent gains"
+  },
+  {
+   "name": "single-agent baseline performance",
+   "type": "Concept",
+   "quote": "single-agent baseline performance emerges as the most robust predictor of whether coordination helps or hurts"
+  },
+  {
+   "name": "baseline-scaled error amplification",
+   "type": "Concept",
+   "quote": "A second effect, baseline-scaled error amplification, survives cluster-robust inference (P_robust = 0.030)"
+  },
+  {
+   "name": "cluster-robust inference",
+   "type": "Method",
+   "quote": "A second effect, baseline-scaled error amplification, survives cluster-robust inference (P_robust = 0.030)"
+  },
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "in 94% of validation configurations on SWE-bench Verified and Terminal-Bench"
+  },
+  {
+   "name": "Terminal-Bench",
+   "type": "Dataset",
+   "quote": "in 94% of validation configurations on SWE-bench Verified and Terminal-Bench"
+  },
+  {
+   "name": "R2",
+   "type": "Metric",
+   "quote": "The fitted model achieves cross-validated R2 = 0.373"
+  },
+  {
+   "name": "multi-agent coordination",
+   "type": "Concept",
+   "quote": "the effect of multi-agent coordination on performance"
+  },
+  {
+   "name": "fitted model",
+   "type": "Method",
+   "quote": "The fitted model achieves cross-validated R2 = 0.373"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Capable language models can outgrow the benefits of collaboration",
+   "relation": "proposed_by",
+   "target": "MIT Media Lab",
+   "quote": "# Notes on: Capable language models can outgrow the benefits of collaboration – MIT Media Lab",
+   "verifier": "supported",
+   "verifier_reason": "Title attributes the work to MIT Media Lab."
+  },
+  {
+   "source": "capability-saturation threshold",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "quote": "an empirical capability-saturation threshold (roughly 45% baseline) predicts the sign of multi-agent gains in 94% of validation configurations on SWE-bench Verified and Terminal-Bench.",
+   "verifier": "supported",
+   "verifier_reason": "Threshold predicts gains on SWE-bench Verified."
+  },
+  {
+   "source": "capability-saturation threshold",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench",
+   "quote": "an empirical capability-saturation threshold (roughly 45% baseline) predicts the sign of multi-agent gains in 94% of validation configurations on SWE-bench Verified and Terminal-Bench.",
+   "verifier": "supported",
+   "verifier_reason": "Threshold predicts gains on Terminal-Bench."
+  },
+  {
+   "source": "fitted model",
+   "relation": "measured_by",
+   "target": "R2",
+   "quote": "The fitted model achieves cross-validated R2 = 0.373",
+   "verifier": "supported",
+   "verifier_reason": "Fitted model achieves cross-validated R2 = 0.373."
+  },
+  {
+   "source": "multi-agent coordination",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "quote": "the threshold correctly predicts the effect of multi-agent coordination on performance in 94% of validation configurations on SWE-bench Verified and Terminal-Bench.",
+   "verifier": "supported",
+   "verifier_reason": "Multi-agent coordination effect measured on SWE-bench Verified."
+  },
+  {
+   "source": "multi-agent coordination",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench",
+   "quote": "the threshold correctly predicts the effect of multi-agent coordination on performance in 94% of validation configurations on SWE-bench Verified and Terminal-Bench.",
+   "verifier": "supported",
+   "verifier_reason": "Multi-agent coordination effect measured on Terminal-Bench."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

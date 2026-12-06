@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 937,
+ "completion_tokens": 457,
+ "reasoning_tokens": 327,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.3,
+ "completion_tokens_all": 457,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "centralized coordination",
+   "relation": "improves_on",
+   "target": "single agent",
+   "verdict": "supported",
+   "reason": "Quote says centralized coordination improved performance over a single agent."
+  },
+  {
+   "id": 1,
+   "source": "predictive model",
+   "relation": "measured_by",
+   "target": "R^2",
+   "verdict": "supported",
+   "reason": "Quote gives the predictive model an R^2 value, i.e. scored by R^2."
+  },
+  {
+   "id": 2,
+   "source": "independent multi-agent systems",
+   "relation": "contrasts_with",
+   "target": "centralized systems",
+   "verdict": "supported",
+   "reason": "Quote contrasts independent multi-agent systems with centralized systems."
+  }
+ ]
+}

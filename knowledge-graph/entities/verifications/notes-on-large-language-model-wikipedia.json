@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-large-language-model-wikipedia",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1158,
+ "completion_tokens": 945,
+ "reasoning_tokens": 670,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.4,
+ "completion_tokens_all": 945,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "prompt chaining",
+   "relation": "part_of",
+   "target": "agentic patterns",
+   "verdict": "supported",
+   "reason": "Prompt chaining is listed as an example of agentic patterns."
+  },
+  {
+   "id": 1,
+   "source": "Reflexion",
+   "relation": "part_of",
+   "target": "agentic patterns",
+   "verdict": "supported",
+   "reason": "Reflexion is listed as an example of agentic patterns."
+  },
+  {
+   "id": 2,
+   "source": "Monte Carlo tree search",
+   "relation": "part_of",
+   "target": "agentic patterns",
+   "verdict": "supported",
+   "reason": "Monte Carlo tree search is listed as an example of agentic patterns."
+  },
+  {
+   "id": 3,
+   "source": "OpenAI o1",
+   "relation": "part_of",
+   "target": "Reasoning models",
+   "verdict": "supported",
+   "reason": "OpenAI o1 is given as a model of reasoning models."
+  },
+  {
+   "id": 4,
+   "source": "DeepSeek-R1",
+   "relation": "part_of",
+   "target": "Reasoning models",
+   "verdict": "supported",
+   "reason": "DeepSeek-R1 is given as a model of reasoning models."
+  },
+  {
+   "id": 5,
+   "source": "Reasoning models",
+   "relation": "improves_on",
+   "target": "GPT-4o",
+   "verdict": "supported",
+   "reason": "Reasoning models outperform GPT-4o on math/logic tasks."
+  },
+  {
+   "id": 6,
+   "source": "Few-shot prompting",
+   "relation": "contrasts_with",
+   "target": "fine-tuning",
+   "verdict": "supported",
+   "reason": "Few-shot prompting adapts LLMs without fine-tuning."
+  }
+ ]
+}

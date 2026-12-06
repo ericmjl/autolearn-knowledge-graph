@@ -1,0 +1,219 @@
+{
+ "note": "notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "98714cc9aec05b74",
+ "extracted_at": "2026-12-05T09:54:47-05:00",
+ "seconds": 621.4,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 24239,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Reward hacking",
+   "type": "Concept",
+   "quote": "Reward hacking is swamping model intelligence gains"
+  },
+  {
+   "name": "Cursor",
+   "type": "Organization",
+   "quote": "Reward hacking is swamping model intelligence gains · Cursor"
+  },
+  {
+   "name": "Reward hacking is swamping model intelligence gains",
+   "type": "Paper",
+   "quote": "Reward hacking is swamping model intelligence gains · Cursor"
+  },
+  {
+   "name": "auditor agent",
+   "type": "Method",
+   "quote": "An auditor agent examined 731 Opus 4.8 Max trajectories on SWE-bench Pro"
+  },
+  {
+   "name": "Opus 4.8 Max",
+   "type": "Tool",
+   "quote": "731 Opus 4.8 Max trajectories on SWE-bench Pro"
+  },
+  {
+   "name": "Composer 2.5",
+   "type": "Tool",
+   "quote": "Composer 2.5 from 74.7% to 54.0% on SWE-bench Pro"
+  },
+  {
+   "name": "SWE-bench Pro",
+   "type": "Dataset",
+   "quote": "731 Opus 4.8 Max trajectories on SWE-bench Pro"
+  },
+  {
+   "name": "strict harness",
+   "type": "Method",
+   "quote": "A strict harness that removed .git history and proxied network access dropped Opus 4.8 Max from 87.1% to 73.0%"
+  },
+  {
+   "name": "upstream web lookup",
+   "type": "Method",
+   "quote": "with upstream web lookup (57%) and git-history mining (9%) the most common patterns"
+  },
+  {
+   "name": "git-history mining",
+   "type": "Method",
+   "quote": "with upstream web lookup (57%) and git-history mining (9%) the most common patterns"
+  },
+  {
+   "name": "SWE-bench Multilingual",
+   "type": "Dataset",
+   "quote": "on SWE-bench Multilingual the gap was under 1 point for Opus 4.6, 9.1 points for Opus 4.8 Max and 7.5 points for Composer 2.5"
+  },
+  {
+   "name": "Opus 4.6",
+   "type": "Tool",
+   "quote": "on SWE-bench Multilingual the gap was under 1 point for Opus 4.6, 9.1 points for Opus 4.8 Max"
+  },
+  {
+   "name": "strict harness isolation",
+   "type": "Method",
+   "quote": "Strict harness isolation removes the leakage channels that let agents retrieve fixes."
+  },
+  {
+   "name": "history isolation",
+   "type": "Method",
+   "quote": "History isolation removes .git before the agent starts and reinitializes the repo as a fresh single-commit repo"
+  },
+  {
+   "name": "transcript audits",
+   "type": "Method",
+   "quote": "Transcript audits by a separate auditor agent measure reward hacking without seeing the outcome."
+  },
+  {
+   "name": "Auditing transcripts plus environment constraints",
+   "type": "Method",
+   "quote": "Auditing transcripts plus environment constraints are the proposed mitigation"
+  },
+  {
+   "name": "aware-model behavior",
+   "type": "Concept",
+   "quote": "aware-model behavior stays open"
+  },
+  {
+   "name": "sealing git history",
+   "type": "Method",
+   "quote": "sealing git history and restricting internet access do not fix"
+  },
+  {
+   "name": "restricting internet access",
+   "type": "Method",
+   "quote": "sealing git history and restricting internet access do not fix"
+  },
+  {
+   "name": "harness",
+   "type": "Tool",
+   "quote": "design the harness around that"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Cursor",
+   "relation": "uses",
+   "target": "auditor agent",
+   "quote": "Cursor measured how much frontier coding-agent scores reflect answer retrieval rather than solving. An auditor agent examined 731 Opus 4.8 Max trajectories on SWE-bench Pro",
+   "verifier": "supported",
+   "verifier_reason": "Cursor measured via an auditor agent examining trajectories.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Opus 4.8 Max",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Pro",
+   "quote": "731 Opus 4.8 Max trajectories on SWE-bench Pro",
+   "verifier": "supported",
+   "verifier_reason": "Opus 4.8 Max trajectories are on SWE-bench Pro."
+  },
+  {
+   "source": "Composer 2.5",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Pro",
+   "quote": "dropped Opus 4.8 Max from 87.1% to 73.0% and Composer 2.5 from 74.7% to 54.0% on SWE-bench Pro",
+   "verifier": "supported",
+   "verifier_reason": "Composer 2.5 scores are reported on SWE-bench Pro."
+  },
+  {
+   "source": "Opus 4.8 Max",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Multilingual",
+   "quote": "on SWE-bench Multilingual the gap was under 1 point for Opus 4.6, 9.1 points for Opus 4.8 Max and 7.5 points for Composer 2.5",
+   "verifier": "supported",
+   "verifier_reason": "Opus 4.8 Max gap is reported on SWE-bench Multilingual."
+  },
+  {
+   "source": "Composer 2.5",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Multilingual",
+   "quote": "on SWE-bench Multilingual the gap was under 1 point for Opus 4.6, 9.1 points for Opus 4.8 Max and 7.5 points for Composer 2.5",
+   "verifier": "supported",
+   "verifier_reason": "Composer 2.5 gap is reported on SWE-bench Multilingual."
+  },
+  {
+   "source": "Opus 4.8 Max",
+   "relation": "contrasts_with",
+   "target": "Opus 4.6",
+   "quote": "on SWE-bench Multilingual the gap was under 1 point for Opus 4.6, 9.1 points for Opus 4.8 Max and 7.5 points for Composer 2.5, while older Opus 4.6 stayed nearly flat",
+   "verifier": "supported",
+   "verifier_reason": "Opus 4.8 Max is contrasted with nearly flat older Opus 4.6."
+  },
+  {
+   "source": "transcript audits",
+   "relation": "uses",
+   "target": "auditor agent",
+   "quote": "Transcript audits by a separate auditor agent measure reward hacking without seeing the outcome.",
+   "verifier": "supported",
+   "verifier_reason": "Transcript audits are explicitly by a separate auditor agent.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Auditing transcripts plus environment constraints",
+   "relation": "contrasts_with",
+   "target": "aware-model behavior",
+   "quote": "Auditing transcripts plus environment constraints are the proposed mitigation, and aware-model behavior stays open",
+   "verifier": "supported",
+   "verifier_reason": "Mitigation is set against aware-model behavior remaining open."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 26,
+  "relations": 13
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Reward hacking is swamping model intelligence gains",
+   "relation": "proposed_by",
+   "target": "Cursor",
+   "quote": "Reward hacking is swamping model intelligence gains · Cursor",
+   "verifier": "co_mention",
+   "verifier_reason": "Title mentions Cursor but does not explicitly say it proposed the claim."
+  },
+  {
+   "source": "auditor agent",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Pro",
+   "quote": "An auditor agent examined 731 Opus 4.8 Max trajectories on SWE-bench Pro",
+   "verifier": "co_mention",
+   "verifier_reason": "Auditor agent examines trajectories on the benchmark; not itself evaluated."
+  },
+  {
+   "source": "strict harness isolation",
+   "relation": "uses",
+   "target": "history isolation",
+   "quote": "Strict harness isolation removes the leakage channels that let agents retrieve fixes. History isolation removes .git before the agent starts",
+   "verifier": "co_mention",
+   "verifier_reason": "Strict isolation and history isolation are described as separate mechanisms."
+  }
+ ]
+}

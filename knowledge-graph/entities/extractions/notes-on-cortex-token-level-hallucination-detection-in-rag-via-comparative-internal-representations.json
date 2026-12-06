@@ -1,0 +1,164 @@
+{
+ "note": "notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "adbfad138a11107a",
+ "extracted_at": "2026-12-05T00:14:18-05:00",
+ "prompt_tokens": 1836,
+ "completion_tokens": 4721,
+ "reasoning_tokens": 3241,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 94.2,
+ "completion_tokens_all": 4721,
+ "entities": [
+  {
+   "name": "CORTEX",
+   "type": "Method",
+   "quote": "CORTEX is a post-hoc, token-level hallucination detection method for retrieval-augmented generation (RAG)."
+  },
+  {
+   "name": "RAG",
+   "type": "Concept",
+   "quote": "retrieval-augmented generation (RAG)"
+  },
+  {
+   "name": "RAGTruth",
+   "type": "Dataset",
+   "quote": "On RAGTruth and HalluRAG with Llama-3.1-8B, Qwen3-8B and Mistral-7B"
+  },
+  {
+   "name": "HalluRAG",
+   "type": "Dataset",
+   "quote": "On RAGTruth and HalluRAG with Llama-3.1-8B, Qwen3-8B and Mistral-7B"
+  },
+  {
+   "name": "Llama-3.1-8B",
+   "type": "Tool",
+   "quote": "On RAGTruth and HalluRAG with Llama-3.1-8B, Qwen3-8B and Mistral-7B"
+  },
+  {
+   "name": "Qwen3-8B",
+   "type": "Tool",
+   "quote": "On RAGTruth and HalluRAG with Llama-3.1-8B, Qwen3-8B and Mistral-7B"
+  },
+  {
+   "name": "Mistral-7B",
+   "type": "Tool",
+   "quote": "On RAGTruth and HalluRAG with Llama-3.1-8B, Qwen3-8B and Mistral-7B"
+  },
+  {
+   "name": "AP",
+   "type": "Metric",
+   "quote": "Qwen token-level AP 0.5940 and AUROC 0.9372 on RAGTruth"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "Qwen token-level AP 0.5940 and AUROC 0.9372 on RAGTruth"
+  },
+  {
+   "name": "label-persistence smoothing",
+   "type": "Method",
+   "quote": "CORTEX applies label-persistence smoothing (p_stay = 0.993 at token level, 0.930 at answer level)"
+  },
+  {
+   "name": "contextual residual",
+   "type": "Method",
+   "quote": "CORTEX adds a contextual residual c_i = delta-h_i - sum of attention-weighted delta-h_j over preceding tokens"
+  }
+ ],
+ "relations": [
+  {
+   "source": "CORTEX",
+   "relation": "evaluated_on",
+   "target": "RAGTruth",
+   "quote": "On RAGTruth and HalluRAG with Llama-3.1-8B, Qwen3-8B and Mistral-7B, CORTEX achieves the best token-level AP and AUROC in every setting",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly places CORTEX on RAGTruth."
+  },
+  {
+   "source": "CORTEX",
+   "relation": "evaluated_on",
+   "target": "HalluRAG",
+   "quote": "On RAGTruth and HalluRAG with Llama-3.1-8B, Qwen3-8B and Mistral-7B, CORTEX achieves the best token-level AP and AUROC in every setting",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly places CORTEX on HalluRAG."
+  },
+  {
+   "source": "CORTEX",
+   "relation": "measured_by",
+   "target": "AP",
+   "quote": "CORTEX achieves the best token-level AP and AUROC in every setting (e.g. Qwen token-level AP 0.5940 and AUROC 0.9372 on RAGTruth)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports CORTEX's token-level AP."
+  },
+  {
+   "source": "CORTEX",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "CORTEX achieves the best token-level AP and AUROC in every setting (e.g. Qwen token-level AP 0.5940 and AUROC 0.9372 on RAGTruth)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports CORTEX's token-level AUROC."
+  },
+  {
+   "source": "label-persistence smoothing",
+   "relation": "part_of",
+   "target": "CORTEX",
+   "quote": "CORTEX applies label-persistence smoothing (p_stay = 0.993 at token level, 0.930 at answer level)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CORTEX applies label-persistence smoothing."
+  },
+  {
+   "source": "contextual residual",
+   "relation": "part_of",
+   "target": "CORTEX",
+   "quote": "CORTEX adds a contextual residual c_i = delta-h_i - sum of attention-weighted delta-h_j over preceding tokens",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CORTEX adds a contextual residual."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "CORTEX",
+   "relation": "uses",
+   "target": "RAG",
+   "quote": "CORTEX is a post-hoc, token-level hallucination detection method for retrieval-augmented generation (RAG).",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says CORTEX is a method for RAG, not that it uses RAG."
+  },
+  {
+   "source": "CORTEX",
+   "relation": "uses",
+   "target": "Llama-3.1-8B",
+   "quote": "On RAGTruth and HalluRAG with Llama-3.1-8B, Qwen3-8B and Mistral-7B, CORTEX achieves the best token-level AP and AUROC in every setting",
+   "verifier": "co_mention",
+   "verifier_reason": "Llama-3.1-8B is named as an experimental setting, not clearly used by CORTEX."
+  },
+  {
+   "source": "CORTEX",
+   "relation": "uses",
+   "target": "Qwen3-8B",
+   "quote": "On RAGTruth and HalluRAG with Llama-3.1-8B, Qwen3-8B and Mistral-7B, CORTEX achieves the best token-level AP and AUROC in every setting",
+   "verifier": "co_mention",
+   "verifier_reason": "Qwen3-8B is named as an experimental setting, not clearly used by CORTEX."
+  },
+  {
+   "source": "CORTEX",
+   "relation": "uses",
+   "target": "Mistral-7B",
+   "quote": "On RAGTruth and HalluRAG with Llama-3.1-8B, Qwen3-8B and Mistral-7B, CORTEX achieves the best token-level AP and AUROC in every setting",
+   "verifier": "co_mention",
+   "verifier_reason": "Mistral-7B is named as an experimental setting, not clearly used by CORTEX."
+  }
+ ]
+}

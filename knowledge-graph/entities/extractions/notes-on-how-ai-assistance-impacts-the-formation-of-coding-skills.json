@@ -1,0 +1,125 @@
+{
+ "note": "notes-on-how-ai-assistance-impacts-the-formation-of-coding-skills",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "13175aa3cb6152da",
+ "extracted_at": "2026-12-05T03:16:09-05:00",
+ "prompt_tokens": 1702,
+ "completion_tokens": 5157,
+ "reasoning_tokens": 4021,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 118.6,
+ "completion_tokens_all": 5157,
+ "entities": [
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic's randomized controlled trial asks whether AI assistance speeds up learning a new skill or merely shortcuts the learning stage."
+  },
+  {
+   "name": "randomized controlled trial",
+   "type": "Method",
+   "quote": "Anthropic's randomized controlled trial asks whether AI assistance speeds up learning a new skill or merely shortcuts the learning stage."
+  },
+  {
+   "name": "AI assistance",
+   "type": "Concept",
+   "quote": "AI assistance significantly reduces mastery of a new skill.** On a quiz covering concepts participants had used just minutes before, the AI group averaged 50% versus 67% in the hand-coding group"
+  },
+  {
+   "name": "hand-coding",
+   "type": "Method",
+   "quote": "the AI group averaged 50% versus 67% in the hand-coding group"
+  },
+  {
+   "name": "quiz",
+   "type": "Metric",
+   "quote": "On a quiz covering concepts participants had used just minutes before, the AI group averaged 50% versus 67% in the hand-coding group"
+  },
+  {
+   "name": "Cohen's d",
+   "type": "Metric",
+   "quote": "an 17% gap or nearly two letter grades (Cohen's d=0.738, p=0.01)"
+  },
+  {
+   "name": "AI delegation",
+   "type": "Method",
+   "quote": "AI delegation (n=4), progressive AI reliance (n=4), and iterative AI debugging (n=4) all showed less independent thinking and more cognitive offloading, with average quiz scores under 40%."
+  },
+  {
+   "name": "conceptual inquiry",
+   "type": "Method",
+   "quote": "Generation-then-comprehension (n=2), hybrid code-explanation (n=3), and conceptual inquiry (n=7) use AI for generation plus explanations or conceptual questions, and showed average quiz scores of 65% or higher"
+  }
+ ],
+ "relations": [
+  {
+   "source": "randomized controlled trial",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "Anthropic's randomized controlled trial asks whether AI assistance speeds up learning a new skill or merely shortcuts the learning stage.",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the randomized controlled trial to Anthropic."
+  },
+  {
+   "source": "AI assistance",
+   "relation": "measured_by",
+   "target": "quiz",
+   "quote": "AI assistance significantly reduces mastery of a new skill.** On a quiz covering concepts participants had used just minutes before, the AI group averaged 50% versus 67% in the hand-coding group",
+   "verifier": "supported",
+   "verifier_reason": "AI group scores on a quiz are reported, showing measurement by quiz."
+  },
+  {
+   "source": "AI assistance",
+   "relation": "contrasts_with",
+   "target": "hand-coding",
+   "quote": "AI assistance significantly reduces mastery of a new skill.** On a quiz covering concepts participants had used just minutes before, the AI group averaged 50% versus 67% in the hand-coding group",
+   "verifier": "supported",
+   "verifier_reason": "AI group is explicitly contrasted with hand-coding group."
+  },
+  {
+   "source": "AI delegation",
+   "relation": "measured_by",
+   "target": "quiz",
+   "quote": "AI delegation (n=4), progressive AI reliance (n=4), and iterative AI debugging (n=4) all showed less independent thinking and more cognitive offloading, with average quiz scores under 40%.",
+   "verifier": "supported",
+   "verifier_reason": "AI delegation is tied to average quiz scores under 40%."
+  },
+  {
+   "source": "conceptual inquiry",
+   "relation": "measured_by",
+   "target": "quiz",
+   "quote": "Generation-then-comprehension (n=2), hybrid code-explanation (n=3), and conceptual inquiry (n=7) use AI for generation plus explanations or conceptual questions, and showed average quiz scores of 65% or higher",
+   "verifier": "supported",
+   "verifier_reason": "Conceptual inquiry is tied to average quiz scores of 65%+."
+  },
+  {
+   "source": "AI delegation",
+   "relation": "contrasts_with",
+   "target": "conceptual inquiry",
+   "quote": "low-scoring patterns (AI delegation, progressive AI reliance, iterative AI debugging) scored under 40%, while high-scoring patterns (generation-then-comprehension, hybrid code-explanation, conceptual inquiry) scored at or above 65%.",
+   "verifier": "supported",
+   "verifier_reason": "Low-scoring AI delegation is contrasted with high-scoring conceptual inquiry."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "AI assistance",
+   "relation": "measured_by",
+   "target": "Cohen's d",
+   "quote": "AI assistance significantly reduces mastery of a new skill.** On a quiz covering concepts participants had used just minutes before, the AI group averaged 50% versus 67% in the hand-coding group, an 17% gap or nearly two letter grades (Cohen's d=0.738, p=0.01).",
+   "verifier": "co_mention",
+   "verifier_reason": "Cohen's d is reported as a statistic, not a benchmark/test."
+  }
+ ]
+}

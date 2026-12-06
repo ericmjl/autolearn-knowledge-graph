@@ -1,0 +1,97 @@
+{
+ "note": "independent-oversight-roles-not-shared-visibility-keep-agents-honest",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cfc8533124f3483f",
+ "extracted_at": "2026-12-04T15:17:22-05:00",
+ "prompt_tokens": 1315,
+ "completion_tokens": 2985,
+ "reasoning_tokens": 2398,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 69.0,
+ "completion_tokens_all": 2985,
+ "entities": [
+  {
+   "name": "independent oversight roles",
+   "type": "Concept",
+   "quote": "Independent oversight roles, not shared visibility, keep agents honest"
+  },
+  {
+   "name": "shared visibility",
+   "type": "Concept",
+   "quote": "Independent oversight roles, not shared visibility, keep agents honest"
+  },
+  {
+   "name": "shared scratchpad",
+   "type": "Concept",
+   "quote": "The shared scratchpad fails the same way on the state side"
+  },
+  {
+   "name": "independent scratchpads",
+   "type": "Concept",
+   "quote": "supervisors respond by keeping independent scratchpads"
+  },
+  {
+   "name": "shared context",
+   "type": "Concept",
+   "quote": "rather than sitting inside the shared context"
+  },
+  {
+   "name": "agent oversight",
+   "type": "Concept",
+   "quote": "agent oversight should mirror governance oversight"
+  },
+  {
+   "name": "governance oversight",
+   "type": "Concept",
+   "quote": "agent oversight should mirror governance oversight"
+  },
+  {
+   "name": "UN Office of Internal Oversight Services",
+   "type": "Organization",
+   "quote": "dedicated internal bodies such as the UN Office of Internal Oversight Services audit the organization from outside it"
+  },
+  {
+   "name": "Congress",
+   "type": "Organization",
+   "quote": "Congress oversees U.S. federal agencies"
+  }
+ ],
+ "relations": [
+  {
+   "source": "independent oversight roles",
+   "relation": "contrasts_with",
+   "target": "shared visibility",
+   "quote": "Independent oversight roles, not shared visibility, keep agents honest",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets independent oversight roles against shared visibility."
+  },
+  {
+   "source": "shared scratchpad",
+   "relation": "contrasts_with",
+   "target": "independent scratchpads",
+   "quote": "The shared scratchpad fails the same way on the state side: everything visible to all agents is verbose and hard to audit, which is why supervisors respond by keeping independent scratchpads",
+   "verifier": "supported",
+   "verifier_reason": "Shared scratchpad is contrasted with independent scratchpads as the response."
+  },
+  {
+   "source": "agent oversight",
+   "relation": "contrasts_with",
+   "target": "shared context",
+   "quote": "agent oversight should mirror governance oversight, with a dedicated authority that checks the work rather than sitting inside the shared context",
+   "verifier": "supported",
+   "verifier_reason": "Dedicated oversight authority is set against sitting inside shared context."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

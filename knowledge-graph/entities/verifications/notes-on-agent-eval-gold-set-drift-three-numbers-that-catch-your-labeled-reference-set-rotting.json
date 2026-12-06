@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-agent-eval-gold-set-drift-three-numbers-that-catch-your-labeled-reference-set-rotting",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1001,
+ "completion_tokens": 581,
+ "reasoning_tokens": 413,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.8,
+ "completion_tokens_all": 581,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Gold set drift",
+   "relation": "measured_by",
+   "target": "Label flip rate",
+   "verdict": "supported",
+   "reason": "Quote lists label flip rate as a measurable signal of gold set drift."
+  },
+  {
+   "id": 1,
+   "source": "Gold set drift",
+   "relation": "measured_by",
+   "target": "Jensen-Shannon divergence",
+   "verdict": "supported",
+   "reason": "Quote lists Jensen-Shannon divergence as a measurable signal of gold set drift."
+  },
+  {
+   "id": 2,
+   "source": "Gold set drift",
+   "relation": "contrasts_with",
+   "target": "Harness drift",
+   "verdict": "supported",
+   "reason": "Quote explicitly says gold set drift differs from harness drift."
+  },
+  {
+   "id": 3,
+   "source": "CI",
+   "relation": "uses",
+   "target": "Drift card",
+   "verdict": "supported",
+   "reason": "CI rejects PRs based on drift card age, using the drift card."
+  }
+ ]
+}

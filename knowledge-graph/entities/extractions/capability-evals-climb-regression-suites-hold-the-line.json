@@ -1,0 +1,131 @@
+{
+ "note": "capability-evals-climb-regression-suites-hold-the-line",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "eddc288c7c9255ed",
+ "extracted_at": "2026-12-04T11:38:32-05:00",
+ "prompt_tokens": 1518,
+ "completion_tokens": 3914,
+ "reasoning_tokens": 2998,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 66.3,
+ "completion_tokens_all": 3914,
+ "entities": [
+  {
+   "name": "Capability evals",
+   "type": "Concept",
+   "quote": "Capability evals and regression evals run as a two-stage stack"
+  },
+  {
+   "name": "Regression evals",
+   "type": "Concept",
+   "quote": "Capability evals and regression evals run as a two-stage stack"
+  },
+  {
+   "name": "two-stage stack",
+   "type": "Concept",
+   "quote": "Capability evals and regression evals run as a two-stage stack"
+  },
+  {
+   "name": "SWE-Bench Verified",
+   "type": "Dataset",
+   "quote": "citing SWE-Bench Verified rising from 30% to above 80%"
+  },
+  {
+   "name": "Qodo",
+   "type": "Organization",
+   "quote": "Qodo, initially unimpressed by one-shot coding evals, building a new agentic eval framework"
+  },
+  {
+   "name": "Anthropic's eval guide",
+   "type": "Paper",
+   "quote": "The new source note (Anthropic's eval guide) supplies the two-role structure directly"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "The new source note (Anthropic's eval guide) supplies the two-role structure directly"
+  },
+  {
+   "name": "three levels",
+   "type": "Concept",
+   "quote": "Husain's three levels, unit tests, model/human eval, A/B testing, kept as separate calls"
+  },
+  {
+   "name": "Husain",
+   "type": "Person",
+   "quote": "Husain's three levels, unit tests, model/human eval, A/B testing, kept as separate calls"
+  },
+  {
+   "name": "A/B testing",
+   "type": "Method",
+   "quote": "A/B testing reserved for significant changes"
+  },
+  {
+   "name": "saturation",
+   "type": "Concept",
+   "quote": "Watch for saturation in the capability layer"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Capability evals",
+   "relation": "part_of",
+   "target": "two-stage stack",
+   "quote": "Capability evals and regression evals run as a two-stage stack",
+   "verifier": "supported",
+   "verifier_reason": "Quote says capability evals run as part of the two-stage stack."
+  },
+  {
+   "source": "Regression evals",
+   "relation": "part_of",
+   "target": "two-stage stack",
+   "quote": "Capability evals and regression evals run as a two-stage stack",
+   "verifier": "supported",
+   "verifier_reason": "Quote says regression evals run as part of the two-stage stack."
+  },
+  {
+   "source": "Capability evals",
+   "relation": "contrasts_with",
+   "target": "Regression evals",
+   "quote": "Capability evals and regression evals run as a two-stage stack, where low-pass capability runs climb and high-pass regression suites hold the line",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets low-pass capability runs against high-pass regression suites."
+  },
+  {
+   "source": "three levels",
+   "relation": "proposed_by",
+   "target": "Husain",
+   "quote": "Husain's three levels, unit tests, model/human eval, A/B testing, kept as separate calls",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the three levels to Husain."
+  },
+  {
+   "source": "A/B testing",
+   "relation": "part_of",
+   "target": "three levels",
+   "quote": "Husain's three levels, unit tests, model/human eval, A/B testing, kept as separate calls",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists A/B testing among Husain's three levels."
+  },
+  {
+   "source": "Anthropic's eval guide",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "The new source note (Anthropic's eval guide) supplies the two-role structure directly",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies the guide as Anthropic's, implying Anthropic authored it."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

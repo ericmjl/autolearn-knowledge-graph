@@ -1,0 +1,92 @@
+{
+ "note": "notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "768bbf43134495ae",
+ "extracted_at": "2026-12-05T00:12:30-05:00",
+ "prompt_tokens": 1821,
+ "completion_tokens": 4682,
+ "reasoning_tokens": 4071,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 146.7,
+ "completion_tokens_all": 4682,
+ "entities": [
+  {
+   "name": "Context rot",
+   "type": "Concept",
+   "quote": "context rot and prefill latency degrade recall"
+  },
+  {
+   "name": "Compaction",
+   "type": "Method",
+   "quote": "Compaction distills user messages, assistant messages, tool calls, and tool results into a summary"
+  },
+  {
+   "name": "Clearing",
+   "type": "Method",
+   "quote": "Clearing surgically replaces old tool_result blocks with a placeholder while keeping the tool_use record"
+  },
+  {
+   "name": "memory",
+   "type": "Tool",
+   "quote": "a memory tool (structured note-taking into persistent storage that survives across sessions)"
+  },
+  {
+   "name": "Needle-in-a-haystack",
+   "type": "Dataset",
+   "quote": "Needle-in-a-haystack studies show that as the number of tokens in the context window increases, the model's ability to accurately recall information from that context decreases"
+  },
+  {
+   "name": "Claude Cookbook",
+   "type": "Paper",
+   "quote": "Notes on: Context engineering: memory, compaction, and tool clearing | Claude Cookbook"
+  },
+  {
+   "name": "Lossiness",
+   "type": "Concept",
+   "quote": "Lossiness runs a spectrum, not a binary."
+  },
+  {
+   "name": "Cross-session persistence",
+   "type": "Concept",
+   "quote": "memory is just-in-time retrieval in practice and solves cross-session persistence that clearing and compaction cannot"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Compaction",
+   "relation": "contrasts_with",
+   "target": "Clearing",
+   "quote": "lossiness runs a spectrum from lossless (clearing, memory on what is saved) to lossy (compaction)",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets clearing (lossless) against compaction (lossy) as spectrum endpoints."
+  },
+  {
+   "source": "memory",
+   "relation": "improves_on",
+   "target": "Clearing",
+   "quote": "memory is just-in-time retrieval in practice and solves cross-session persistence that clearing and compaction cannot",
+   "verifier": "supported",
+   "verifier_reason": "Memory solves cross-session persistence that clearing cannot, implying it does better."
+  },
+  {
+   "source": "Cross-session persistence",
+   "relation": "depends_on",
+   "target": "memory",
+   "quote": "memory is just-in-time retrieval in practice and solves cross-session persistence that clearing and compaction cannot",
+   "verifier": "supported",
+   "verifier_reason": "Memory is described as solving cross-session persistence, implying persistence relies on memory."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

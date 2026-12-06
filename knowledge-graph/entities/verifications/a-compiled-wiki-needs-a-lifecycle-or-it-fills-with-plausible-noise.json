@@ -1,0 +1,38 @@
+{
+ "note": "a-compiled-wiki-needs-a-lifecycle-or-it-fills-with-plausible-noise",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 916,
+ "completion_tokens": 407,
+ "reasoning_tokens": 256,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.9,
+ "completion_tokens_all": 407,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "compiled wiki",
+   "relation": "depends_on",
+   "target": "lifecycle",
+   "verdict": "supported",
+   "reason": "Quote says compiled wiki \"needs a lifecycle\", asserting dependency."
+  },
+  {
+   "id": 1,
+   "source": "hybrid search",
+   "relation": "improves_on",
+   "target": "flat index",
+   "verdict": "supported",
+   "reason": "\"graduate the flat index to hybrid search\" implies hybrid search upgrades/improves flat index."
+  },
+  {
+   "id": 2,
+   "source": "lint pass",
+   "relation": "contrasts_with",
+   "target": "lifecycle",
+   "verdict": "supported",
+   "reason": "Quote sets lint (\"remembered task\") against lifecycle (\"not a lifecycle\")."
+  }
+ ]
+}

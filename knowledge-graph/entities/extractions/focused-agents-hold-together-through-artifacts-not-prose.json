@@ -1,0 +1,117 @@
+{
+ "note": "focused-agents-hold-together-through-artifacts-not-prose",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1d01b5d9d8200ac2",
+ "extracted_at": "2026-12-04T13:36:25-05:00",
+ "prompt_tokens": 1590,
+ "completion_tokens": 3099,
+ "reasoning_tokens": 2226,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 271.5,
+ "completion_tokens_all": 15099,
+ "entities": [
+  {
+   "name": "Coordination drift",
+   "type": "Concept",
+   "quote": "Coordination drift is a property of architectures that route work across multiple LLM contexts, not of the models themselves; it is one of three named drift modes in the 2026 Agent Drift paper, alongside semantic drift and behavioral drift."
+  },
+  {
+   "name": "2026 Agent Drift paper",
+   "type": "Paper",
+   "quote": "it is one of three named drift modes in the 2026 Agent Drift paper, alongside semantic drift and behavioral drift."
+  },
+  {
+   "name": "Agent-written prose",
+   "type": "Concept",
+   "quote": "Agent-written prose drifts from reality within 3-4 handoffs, but machine-generated state (test counts, git status, automated snapshots) does not."
+  },
+  {
+   "name": "Machine-generated state",
+   "type": "Concept",
+   "quote": "machine-generated state (test counts, git status, automated snapshots) does not."
+  },
+  {
+   "name": "Focused agents",
+   "type": "Concept",
+   "quote": "Focused agents keep their decomposition gains only when handoffs pass machine-generated artifacts, not prose."
+  },
+  {
+   "name": "Machine-generated artifacts",
+   "type": "Concept",
+   "quote": "handoffs pass machine-generated artifacts, not prose."
+  },
+  {
+   "name": "mk0r",
+   "type": "Tool",
+   "quote": "mk0r writes the contract into its source: one Claude Code subprocess per session, one git tree at /app, one commit per turn via commitTurn in src/core/e2b.ts:1759 that runs git add -A, commit -q -m, and rev-parse HEAD"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "one Claude Code subprocess per session"
+  },
+  {
+   "name": "git",
+   "type": "Tool",
+   "quote": "one git tree at /app"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Coordination drift",
+   "relation": "part_of",
+   "target": "2026 Agent Drift paper",
+   "quote": "Coordination drift is a property of architectures that route work across multiple LLM contexts, not of the models themselves; it is one of three named drift modes in the 2026 Agent Drift paper, alongside semantic drift and behavioral drift.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly names coordination drift as one of three drift modes in the paper."
+  },
+  {
+   "source": "Agent-written prose",
+   "relation": "contrasts_with",
+   "target": "Machine-generated state",
+   "quote": "Agent-written prose drifts from reality within 3-4 handoffs, but machine-generated state (test counts, git status, automated snapshots) does not.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts agent-written prose with machine-generated state."
+  },
+  {
+   "source": "Focused agents",
+   "relation": "depends_on",
+   "target": "Machine-generated artifacts",
+   "quote": "Focused agents keep their decomposition gains only when handoffs pass machine-generated artifacts, not prose.",
+   "verifier": "supported",
+   "verifier_reason": "Gains kept only when handoffs pass machine-generated artifacts."
+  },
+  {
+   "source": "mk0r",
+   "relation": "uses",
+   "target": "Claude Code",
+   "quote": "mk0r writes the contract into its source: one Claude Code subprocess per session",
+   "verifier": "supported",
+   "verifier_reason": "Quote states one Claude Code subprocess per session.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "mk0r",
+   "relation": "uses",
+   "target": "git",
+   "quote": "mk0r writes the contract into its source: one Claude Code subprocess per session, one git tree at /app",
+   "verifier": "co_mention",
+   "verifier_reason": "Mentions a git tree at /app, not active use of git."
+  }
+ ],
+ "note_sha_before_style_rewrite": "63b84592ffe51842"
+}

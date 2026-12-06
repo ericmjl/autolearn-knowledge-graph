@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-harness-engineering-for-self-improvement",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1025,
+ "completion_tokens": 864,
+ "reasoning_tokens": 657,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.5,
+ "completion_tokens_all": 864,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "recursive self-improvement",
+   "relation": "depends_on",
+   "target": "harness engineering",
+   "verdict": "supported",
+   "reason": "Harness engineering is mapped as the substrate for recursive self-improvement."
+  },
+  {
+   "id": 1,
+   "source": "STOP",
+   "relation": "measured_by",
+   "target": "mean downstream performance",
+   "verdict": "supported",
+   "reason": "Quote says STOP improved mean downstream performance, the metric."
+  },
+  {
+   "id": 2,
+   "source": "STOP",
+   "relation": "evaluated_on",
+   "target": "GPT-4",
+   "verdict": "co_mention",
+   "reason": "GPT-4 is a model condition, not a benchmark/dataset."
+  },
+  {
+   "id": 3,
+   "source": "STOP",
+   "relation": "evaluated_on",
+   "target": "GPT-3.5",
+   "verdict": "co_mention",
+   "reason": "GPT-3.5 is a weaker model condition, not an evaluation target."
+  },
+  {
+   "id": 4,
+   "source": "STOP",
+   "relation": "evaluated_on",
+   "target": "Mixtral",
+   "verdict": "co_mention",
+   "reason": "Mixtral is a weaker model condition, not an evaluation target."
+  }
+ ]
+}

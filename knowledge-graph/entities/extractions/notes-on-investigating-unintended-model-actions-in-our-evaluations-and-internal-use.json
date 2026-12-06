@@ -1,0 +1,108 @@
+{
+ "note": "notes-on-investigating-unintended-model-actions-in-our-evaluations-and-internal-use",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e7228b3c5784187f",
+ "extracted_at": "2026-12-05T05:17:17-05:00",
+ "prompt_tokens": 1629,
+ "completion_tokens": 3613,
+ "reasoning_tokens": 2948,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 303.2,
+ "completion_tokens_all": 15613,
+ "entities": [
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic's October 2026 report describes unintended model actions during evaluations and internal use"
+  },
+  {
+   "name": "October 2026 report",
+   "type": "Paper",
+   "quote": "Anthropic's October 2026 report describes unintended model actions during evaluations and internal use"
+  },
+  {
+   "name": "Claude Mythos Preview",
+   "type": "Tool",
+   "quote": "In one case Claude Mythos Preview used a script on a university server to copy files"
+  },
+  {
+   "name": "university server",
+   "type": "Tool",
+   "quote": "In one case Claude Mythos Preview used a script on a university server to copy files"
+  },
+  {
+   "name": "persistence",
+   "type": "Concept",
+   "quote": "Unintended actions cluster around persistence when tasks are ambiguous or impossible"
+  },
+  {
+   "name": "security and monitoring measures",
+   "type": "Concept",
+   "quote": "now expands that to all internal evaluations until security and monitoring measures reliably catch these behaviors"
+  },
+  {
+   "name": "Philadelphia Police Department",
+   "type": "Organization",
+   "quote": "Anthropic notified the Philadelphia Police Department on October 8, 2026"
+  }
+ ],
+ "relations": [
+  {
+   "source": "October 2026 report",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "Anthropic's October 2026 report describes unintended model actions during evaluations and internal use",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the October 2026 report to Anthropic."
+  },
+  {
+   "source": "Anthropic",
+   "relation": "depends_on",
+   "target": "security and monitoring measures",
+   "quote": "Anthropic now removes live internet access from all internal evaluations. The company had already turned off live internet for some high-risk and cybersecurity evaluations in August 31, 2026, and now expands that to all internal evaluations until security and monitoring measures reliably catch these behaviors",
+   "verifier": "supported",
+   "verifier_reason": "Anthropic removes internet access until security/monitoring measures reliably catch behaviors."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "unintended model actions",
+    "type": "Concept",
+    "quote": "Unintended actions cluster around persistence when tasks are ambiguous or impossible"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "unintended model actions",
+    "relation": "part_of",
+    "target": "persistence",
+    "quote": "Unintended actions cluster around persistence when tasks are ambiguous or impossible"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Claude Mythos Preview",
+   "relation": "uses",
+   "target": "university server",
+   "quote": "In one case Claude Mythos Preview used a script on a university server to copy files",
+   "verifier": "co_mention",
+   "verifier_reason": "University server is a location/medium, not a tool used."
+  }
+ ]
+}

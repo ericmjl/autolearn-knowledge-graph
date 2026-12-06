@@ -1,0 +1,30 @@
+{
+ "note": "surveys-overstate-ai-productivity-because-they-measure-speed-not-value",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 908,
+ "completion_tokens": 375,
+ "reasoning_tokens": 280,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.7,
+ "completion_tokens_all": 375,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "speed",
+   "relation": "contrasts_with",
+   "target": "value",
+   "verdict": "supported",
+   "reason": "Quote sets speed and value against each other with \"while\"."
+  },
+  {
+   "id": 1,
+   "source": "METR",
+   "relation": "uses",
+   "target": "speed",
+   "verdict": "co_mention",
+   "reason": "METR reports speed change; speed is a reported metric, not a tool METR uses."
+  }
+ ]
+}

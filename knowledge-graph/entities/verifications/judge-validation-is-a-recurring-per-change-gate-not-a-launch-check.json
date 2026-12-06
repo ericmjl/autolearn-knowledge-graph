@@ -1,0 +1,38 @@
+{
+ "note": "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 931,
+ "completion_tokens": 386,
+ "reasoning_tokens": 260,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.8,
+ "completion_tokens_all": 386,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "drift loop",
+   "relation": "part_of",
+   "target": "Judge validation",
+   "verdict": "supported",
+   "reason": "Quote defines Judge validation as gate plus drift loop, making drift loop a component."
+  },
+  {
+   "id": 1,
+   "source": "pre-merge CI gate",
+   "relation": "uses",
+   "target": "versioned golden set",
+   "verdict": "supported",
+   "reason": "Quote describes the CI gate operating over the versioned golden set."
+  },
+  {
+   "id": 2,
+   "source": "Raw agreement",
+   "relation": "contrasts_with",
+   "target": "chance-corrected agreement",
+   "verdict": "supported",
+   "reason": "Quote sets raw agreement against chance-corrected agreement as alternatives."
+  }
+ ]
+}

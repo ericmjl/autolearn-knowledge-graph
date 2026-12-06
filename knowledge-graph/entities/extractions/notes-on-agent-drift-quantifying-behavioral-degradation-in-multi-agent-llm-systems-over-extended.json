@@ -1,0 +1,81 @@
+{
+ "note": "notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d66964b93b9fc178",
+ "extracted_at": "2026-12-04T19:47:58-05:00",
+ "prompt_tokens": 1457,
+ "completion_tokens": 5496,
+ "reasoning_tokens": 4955,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 116.4,
+ "completion_tokens_all": 5496,
+ "entities": [
+  {
+   "name": "Agent drift",
+   "type": "Concept",
+   "quote": "The paper introduces agent drift, defined as progressive degradation of agent behavior, decision quality, and inter-agent coherence over extended interaction sequences."
+  },
+  {
+   "name": "Agent Stability Index",
+   "type": "Metric",
+   "quote": "defines the Agent Stability Index as a composite metric across twelve dimensions"
+  },
+  {
+   "name": "semantic drift",
+   "type": "Concept",
+   "quote": "semantic drift (progressive deviation from original intent)"
+  },
+  {
+   "name": "coordination drift",
+   "type": "Concept",
+   "quote": "coordination drift (breakdown in multi-agent consensus mechanisms)"
+  },
+  {
+   "name": "behavioral drift",
+   "type": "Concept",
+   "quote": "behavioral drift (emergence of unintended strategies)"
+  },
+  {
+   "name": "episodic memory consolidation",
+   "type": "Method",
+   "quote": "episodic memory consolidation, drift-aware routing protocols, and adaptive behavioral anchoring"
+  },
+  {
+   "name": "drift-aware routing protocols",
+   "type": "Method",
+   "quote": "episodic memory consolidation, drift-aware routing protocols, and adaptive behavioral anchoring"
+  },
+  {
+   "name": "adaptive behavioral anchoring",
+   "type": "Method",
+   "quote": "episodic memory consolidation, drift-aware routing protocols, and adaptive behavioral anchoring"
+  },
+  {
+   "name": "task completion accuracy",
+   "type": "Metric",
+   "quote": "Unchecked agent drift can lead to substantial reductions in task completion accuracy"
+  }
+ ],
+ "relations": [],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 1
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Agent drift",
+   "relation": "measured_by",
+   "target": "Agent Stability Index",
+   "quote": "The paper introduces agent drift, defined as progressive degradation of agent behavior, decision quality, and inter-agent coherence over extended interaction sequences. It divides drift into three manifestations (semantic drift away from original intent, coordination drift in multi-agent consensus mechanisms, and behavioral drift into unintended strategies), defines the Agent Stability Index as a composite metric across twelve dimensions",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote defines drift and the index separately; does not explicitly say drift is measured by it."
+  }
+ ]
+}

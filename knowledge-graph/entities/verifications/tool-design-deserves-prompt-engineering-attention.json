@@ -1,0 +1,62 @@
+{
+ "note": "tool-design-deserves-prompt-engineering-attention",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1191,
+ "completion_tokens": 813,
+ "reasoning_tokens": 579,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.0,
+ "completion_tokens_all": 813,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Tool definitions",
+   "relation": "depends_on",
+   "target": "prompt-engineering",
+   "verdict": "supported",
+   "reason": "Quote says tool definitions need prompt-engineering attention."
+  },
+  {
+   "id": 1,
+   "source": "Building effective agents (Anthropic)",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "co_mention",
+   "reason": "Title mentions Anthropic but no authorship claim."
+  },
+  {
+   "id": 2,
+   "source": "CodeAgent",
+   "relation": "evaluated_on",
+   "target": "CodeAgentBench",
+   "verdict": "supported",
+   "reason": "CodeAgent reports performance gains on CodeAgentBench."
+  },
+  {
+   "id": 3,
+   "source": "CodeAgent",
+   "relation": "improves_on",
+   "target": "GitHub Copilot",
+   "verdict": "supported",
+   "reason": "Quote says CodeAgent outperforms GitHub Copilot."
+  },
+  {
+   "id": 4,
+   "source": "Building effective agents (Anthropic)",
+   "relation": "uses",
+   "target": "agent-computer interface (ACI)",
+   "verdict": "co_mention",
+   "reason": "ACI is mentioned as design concern, not used by the post."
+  },
+  {
+   "id": 5,
+   "source": "Building effective agents (Anthropic)",
+   "relation": "uses",
+   "target": "poka-yoke",
+   "verdict": "co_mention",
+   "reason": "Poka-yoke is recommended for tool definitions, not used by the post."
+  }
+ ]
+}

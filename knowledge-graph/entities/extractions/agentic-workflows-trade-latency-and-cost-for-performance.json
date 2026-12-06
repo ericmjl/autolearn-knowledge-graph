@@ -1,0 +1,94 @@
+{
+ "note": "agentic-workflows-trade-latency-and-cost-for-performance",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ce58db1eb0b979d3",
+ "extracted_at": "2026-12-04T10:44:40-05:00",
+ "prompt_tokens": 1299,
+ "completion_tokens": 4502,
+ "reasoning_tokens": 3921,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 85.8,
+ "completion_tokens_all": 4502,
+ "entities": [
+  {
+   "name": "Agentic workflows",
+   "type": "Concept",
+   "quote": "Agentic workflows trade latency and token cost for better task performance"
+  },
+  {
+   "name": "latency and token cost",
+   "type": "Concept",
+   "quote": "Agentic workflows trade latency and token cost for better task performance"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "In \"Building effective agents (Anthropic)\", the core guidance is to start simple"
+  },
+  {
+   "name": "Faye",
+   "type": "Person",
+   "quote": "In \"Agentic Coding is a Trap (Lars Faye)\", the cost is made concrete"
+  },
+  {
+   "name": "Claude",
+   "type": "Tool",
+   "quote": "teams have stalled during Claude outages"
+  },
+  {
+   "name": "compounding errors",
+   "type": "Concept",
+   "quote": "it also notes compounding errors and higher costs for autonomous agents"
+  },
+  {
+   "name": "non-determinism",
+   "type": "Concept",
+   "quote": "extra complexity from managing non-determinism"
+  },
+  {
+   "name": "token costs",
+   "type": "Concept",
+   "quote": "token costs fluctuate and rise while employee costs stay fixed"
+  },
+  {
+   "name": "employee costs",
+   "type": "Concept",
+   "quote": "token costs fluctuate and rise while employee costs stay fixed"
+  },
+  {
+   "name": "operational overhead",
+   "type": "Concept",
+   "quote": "agentic workflows are a deliberate exchange of speed and output quality for operational overhead"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Anthropic",
+   "relation": "contrasts_with",
+   "target": "Faye",
+   "quote": "Anthropic supplies the general performance-for-latency-and-cost trade, while Faye shows that the cost side is not a stable, one-time expense but a fluctuating, rising burden against fixed human costs",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Anthropic and Faye against each other with \"while\", contrasting their cost views."
+  },
+  {
+   "source": "token costs",
+   "relation": "contrasts_with",
+   "target": "employee costs",
+   "quote": "token costs fluctuate and rise while employee costs stay fixed",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts fluctuating/rising token costs with fixed employee costs via \"while\"."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

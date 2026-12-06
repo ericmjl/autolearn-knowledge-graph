@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-introspection-adapters-training-llms-to-report-their-learned-behaviors",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 938,
+ "completion_tokens": 532,
+ "reasoning_tokens": 412,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.6,
+ "completion_tokens_all": 532,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "IA",
+   "relation": "uses",
+   "target": "LoRA",
+   "verdict": "supported",
+   "reason": "IA is described as a single shared LoRA adapter."
+  },
+  {
+   "id": 1,
+   "source": "IA",
+   "relation": "improves_on",
+   "target": "Activation Oracle",
+   "verdict": "supported",
+   "reason": "IA scores 59% vs Activation Oracle's 44%."
+  },
+  {
+   "id": 2,
+   "source": "DPO",
+   "relation": "improves_on",
+   "target": "SFT",
+   "verdict": "supported",
+   "reason": "DPO refinement after SFT substantially improves accuracy."
+  }
+ ]
+}

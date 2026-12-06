@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-semantic-chameleon-corpus-dependent-poisoning-attacks-and-defenses-in-rag-systems",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1141,
+ "completion_tokens": 643,
+ "reasoning_tokens": 430,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.8,
+ "completion_tokens_all": 643,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Query pattern differential",
+   "relation": "contrasts_with",
+   "target": "static methods",
+   "verdict": "supported",
+   "reason": "Quote contrasts query pattern differential with static methods via corpus-gap comparison."
+  },
+  {
+   "id": 1,
+   "source": "Security Stack Exchange",
+   "relation": "contrasts_with",
+   "target": "FEVER Wikipedia",
+   "verdict": "supported",
+   "reason": "Quote sets Security Stack Exchange and FEVER Wikipedia against each other with different outcomes."
+  },
+  {
+   "id": 2,
+   "source": "GPT-5.3",
+   "relation": "measured_by",
+   "target": "attack success",
+   "verdict": "supported",
+   "reason": "Quote reports GPT-5.3's attack success as 46.7%."
+  },
+  {
+   "id": 3,
+   "source": "Naive attacks",
+   "relation": "evaluated_on",
+   "target": "network security vendor corpus",
+   "verdict": "supported",
+   "reason": "Quote states naive attacks achieved 0% retrieval on the network security vendor corpus."
+  },
+  {
+   "id": 4,
+   "source": "gradient-guided dual-document (sleeper-trigger) poisoning attacks",
+   "relation": "evaluated_on",
+   "target": "Security Stack Exchange",
+   "verdict": "supported",
+   "reason": "Quote says attacks were evaluated across 50 attacks on Security Stack Exchange."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "note": "held-out-gains-need-both-protocol-stress-and-a-reliability-tail",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1292,
+ "completion_tokens": 1703,
+ "reasoning_tokens": 1375,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.1,
+ "completion_tokens_all": 1703,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "BetterHarness",
+   "relation": "evaluated_on",
+   "target": "tau^2 domains",
+   "verdict": "supported",
+   "reason": "Quote says BetterHarness found best harnesses on both tau^2 domains."
+  },
+  {
+   "id": 1,
+   "source": "HarnessEvolve",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Pro V2",
+   "verdict": "supported",
+   "reason": "Quote measures HarnessEvolve's gain on SWE-Bench Pro V2."
+  },
+  {
+   "id": 2,
+   "source": "CHASE",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Pro V2",
+   "verdict": "supported",
+   "reason": "Quote reports CHASE's gain on SWE-Bench Pro V2."
+  },
+  {
+   "id": 3,
+   "source": "BetterHarness",
+   "relation": "contrasts_with",
+   "target": "PRISM",
+   "verdict": "supported",
+   "reason": "Quote sets BetterHarness and PRISM against each other."
+  },
+  {
+   "id": 4,
+   "source": "PRISM",
+   "relation": "uses",
+   "target": "RelLift95(B)",
+   "verdict": "co_mention",
+   "reason": "Quote names RelLift95(B) but does not say PRISM uses it."
+  },
+  {
+   "id": 5,
+   "source": "protocol stress-test",
+   "relation": "part_of",
+   "target": "dense-oracle rule",
+   "verdict": "supported",
+   "reason": "Quote says protocol stress-test was added to dense-oracle rule."
+  },
+  {
+   "id": 6,
+   "source": "CHASE",
+   "relation": "improves_on",
+   "target": "HarnessEvolve",
+   "verdict": "supported",
+   "reason": "Quote shows CHASE retains more gain than HarnessEvolve."
+  },
+  {
+   "id": 7,
+   "source": "CHASE",
+   "relation": "uses",
+   "target": "Challenger",
+   "verdict": "co_mention",
+   "reason": "Quote mentions Challenger but does not say CHASE uses it."
+  }
+ ]
+}

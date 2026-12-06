@@ -1,0 +1,54 @@
+{
+ "note": "grounding-holds-only-when-every-rag-stage-fails-closed",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1054,
+ "completion_tokens": 1106,
+ "reasoning_tokens": 901,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.6,
+ "completion_tokens_all": 1106,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Document provenance",
+   "relation": "uses",
+   "target": "SHA-256",
+   "verdict": "supported",
+   "reason": "Quote says provenance wraps corpus in manifest of SHA-256 digests."
+  },
+  {
+   "id": 1,
+   "source": "Grounding",
+   "relation": "depends_on",
+   "target": "RAG",
+   "verdict": "supported",
+   "reason": "Grounding holds only when every RAG stage fails closed."
+  },
+  {
+   "id": 2,
+   "source": "Grounding evidence",
+   "relation": "contrasts_with",
+   "target": "OWASP cheat sheet",
+   "verdict": "supported",
+   "reason": "Grounding evidence vs OWASP cheat sheet are set against each other."
+  },
+  {
+   "id": 3,
+   "source": "Citation verification",
+   "relation": "contrasts_with",
+   "target": "Poisoned corpus",
+   "verdict": "co_mention",
+   "reason": "Quote says citation verification cannot defend a poisoned corpus, not contrast."
+  },
+  {
+   "id": 4,
+   "source": "Grounding note",
+   "relation": "contrasts_with",
+   "target": "Security cheat sheet",
+   "verdict": "supported",
+   "reason": "Grounding note and security cheat sheet are contrasted by what they show."
+  }
+ ]
+}

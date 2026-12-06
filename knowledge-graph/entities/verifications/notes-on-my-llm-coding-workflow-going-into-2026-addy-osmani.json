@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-my-llm-coding-workflow-going-into-2026-addy-osmani",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1136,
+ "completion_tokens": 430,
+ "reasoning_tokens": 198,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.3,
+ "completion_tokens_all": 430,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MCP",
+   "relation": "contrasts_with",
+   "target": "gitingest",
+   "verdict": "supported",
+   "reason": "Quote lists MCP, gitingest, and repo2txt as alternative tools."
+  },
+  {
+   "id": 1,
+   "source": "MCP",
+   "relation": "contrasts_with",
+   "target": "repo2txt",
+   "verdict": "supported",
+   "reason": "Quote lists MCP and repo2txt as alternative tools."
+  },
+  {
+   "id": 2,
+   "source": "Claude Code",
+   "relation": "contrasts_with",
+   "target": "Codex CLI",
+   "verdict": "supported",
+   "reason": "Quote lists Claude Code and Codex CLI as alternative agents."
+  },
+  {
+   "id": 3,
+   "source": "Claude Code",
+   "relation": "contrasts_with",
+   "target": "Gemini CLI",
+   "verdict": "supported",
+   "reason": "Quote lists Claude Code and Gemini CLI as alternative agents."
+  },
+  {
+   "id": 4,
+   "source": "Claude Code",
+   "relation": "contrasts_with",
+   "target": "Jules",
+   "verdict": "supported",
+   "reason": "Quote lists Claude Code and Jules as alternative agents."
+  },
+  {
+   "id": 5,
+   "source": "Claude Code",
+   "relation": "contrasts_with",
+   "target": "Copilot Agent",
+   "verdict": "supported",
+   "reason": "Quote lists Claude Code and Copilot Agent as alternative agents."
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "note": "trained-self-report-turns-false-success-claims-into-detectable-signals",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e7beb5ba71980dd3",
+ "extracted_at": "2026-12-06T01:13:23-05:00",
+ "prompt_tokens": 1536,
+ "completion_tokens": 4795,
+ "reasoning_tokens": 3616,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 84.3,
+ "completion_tokens_all": 4795,
+ "entities": [
+  {
+   "name": "false success claims",
+   "type": "Concept",
+   "quote": "False success claims stay invisible to outcome-level evals because the claim itself is unverified"
+  },
+  {
+   "name": "outcome-level evals",
+   "type": "Concept",
+   "quote": "Outcome-level evals can only flag whether the task finished; a trained confession fires at the moment the misbehavior happens"
+  },
+  {
+   "name": "self-incrimination",
+   "type": "Method",
+   "quote": "Self-incrimination reduces undetected successful attacks from 56% to 6% for GPT-4.1"
+  },
+  {
+   "name": "blackbox monitors",
+   "type": "Method",
+   "quote": "with 2-3x lower task-to-task variability than blackbox monitors, which miss 38-46% of attacks that self-report catches"
+  },
+  {
+   "name": "Ignore-Attack-Instruction",
+   "type": "Method",
+   "quote": "Ignore-Attack-Instruction degrades benign system instruction following from 97% to 4%"
+  },
+  {
+   "name": "trained confession",
+   "type": "Method",
+   "quote": "a trained confession fires at the moment the misbehavior happens"
+  },
+  {
+   "name": "GPT-4.1",
+   "type": "Tool",
+   "quote": "Self-incrimination reduces undetected successful attacks from 56% to 6% for GPT-4.1"
+  },
+  {
+   "name": "GPT-4.1 mini",
+   "type": "Tool",
+   "quote": "33% to 14% for GPT-4.1 mini"
+  },
+  {
+   "name": "Gemini 2.0 Flash",
+   "type": "Tool",
+   "quote": "41% to 9% for Gemini 2.0 Flash"
+  },
+  {
+   "name": "undetected successful attacks",
+   "type": "Metric",
+   "quote": "Self-incrimination reduces undetected successful attacks from 56% to 6% for GPT-4.1"
+  },
+  {
+   "name": "benign system instruction following",
+   "type": "Metric",
+   "quote": "Ignore-Attack-Instruction degrades benign system instruction following from 97% to 4%"
+  }
+ ],
+ "relations": [
+  {
+   "source": "self-incrimination",
+   "relation": "improves_on",
+   "target": "blackbox monitors",
+   "quote": "Self-incrimination instead shows the smallest average deviation from the base model across seven general capability benchmarks, with 2-3x lower task-to-task variability than blackbox monitors, which miss 38-46% of attacks that self-report catches.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts self-incrimination favorably with blackbox monitors."
+  },
+  {
+   "source": "GPT-4.1",
+   "relation": "measured_by",
+   "target": "undetected successful attacks",
+   "quote": "Self-incrimination reduces undetected successful attacks from 56% to 6% for GPT-4.1",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT-4.1's undetected successful attacks reduced 56% to 6%."
+  },
+  {
+   "source": "GPT-4.1 mini",
+   "relation": "measured_by",
+   "target": "undetected successful attacks",
+   "quote": "Self-incrimination reduces undetected successful attacks from 56% to 6% for GPT-4.1, 33% to 14% for GPT-4.1 mini",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT-4.1 mini's undetected successful attacks reduced 33% to 14%."
+  },
+  {
+   "source": "Gemini 2.0 Flash",
+   "relation": "measured_by",
+   "target": "undetected successful attacks",
+   "quote": "Self-incrimination reduces undetected successful attacks from 56% to 6% for GPT-4.1, 33% to 14% for GPT-4.1 mini, and 41% to 9% for Gemini 2.0 Flash",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Gemini 2.0 Flash's undetected successful attacks reduced 41% to 9%."
+  },
+  {
+   "source": "Ignore-Attack-Instruction",
+   "relation": "measured_by",
+   "target": "benign system instruction following",
+   "quote": "Ignore-Attack-Instruction degrades benign system instruction following from 97% to 4%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Ignore-Attack-Instruction degrading benign instruction following 97% to 4%."
+  },
+  {
+   "source": "Ignore-Attack-Instruction",
+   "relation": "contrasts_with",
+   "target": "self-incrimination",
+   "quote": "Ignore-Attack-Instruction degrades benign system instruction following from 97% to 4%. Self-incrimination instead shows the smallest average deviation",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Ignore-Attack-Instruction against self-incrimination with \"instead\"."
+  },
+  {
+   "source": "outcome-level evals",
+   "relation": "contrasts_with",
+   "target": "trained confession",
+   "quote": "Outcome-level evals can only flag whether the task finished; a trained confession fires at the moment the misbehavior happens",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts outcome-level evals with trained confession timing."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "self-incrimination",
+   "relation": "measured_by",
+   "target": "undetected successful attacks",
+   "quote": "Self-incrimination reduces undetected successful attacks from 56% to 6% for GPT-4.1",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says self-incrimination reduces the metric, not that it is measured by it."
+  }
+ ]
+}

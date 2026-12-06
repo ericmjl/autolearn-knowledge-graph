@@ -1,0 +1,123 @@
+{
+ "note": "notes-on-verification-trap-understanding-test-time-selection-failures-under-false-premises-in-code",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "985aaf367c8d80dd",
+ "extracted_at": "2026-12-05T13:51:52-05:00",
+ "prompt_tokens": 1478,
+ "completion_tokens": 4664,
+ "reasoning_tokens": 3868,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 243.2,
+ "completion_tokens_all": 16664,
+ "entities": [
+  {
+   "name": "Verification Trap",
+   "type": "Concept",
+   "quote": "Verification Trap is predictable before hidden execution."
+  },
+  {
+   "name": "false premise",
+   "type": "Concept",
+   "quote": "when the generator and verifier share a false premise"
+  },
+  {
+   "name": "test-time selection",
+   "type": "Method",
+   "quote": "test-time selection over sampled candidates fails"
+  },
+  {
+   "name": "verifier-visible features",
+   "type": "Concept",
+   "quote": "using verifier-visible features"
+  },
+  {
+   "name": "gold-free predictor",
+   "type": "Method",
+   "quote": "A lightweight gold-free predictor using verifier-visible features reaches 0.846 AUROC."
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "0.846 AUROC"
+  },
+  {
+   "name": "decoupled evidence",
+   "type": "Concept",
+   "quote": "decoupled evidence, such as premise-agnostic robustness auditors"
+  },
+  {
+   "name": "premise-agnostic robustness auditors",
+   "type": "Method",
+   "quote": "premise-agnostic robustness auditors recover substantial oracle headroom"
+  },
+  {
+   "name": "coupled scaling",
+   "type": "Method",
+   "quote": "Coupled scaling provides limited recovery"
+  },
+  {
+   "name": "hidden-test-wrong candidate",
+   "type": "Concept",
+   "quote": "The selector may choose a hidden-test-wrong candidate"
+  },
+  {
+   "name": "EMNLP 2026 paper",
+   "type": "Paper",
+   "quote": "This EMNLP 2026 paper shows that test-time selection over sampled candidates fails"
+  },
+  {
+   "name": "verifier-written tests",
+   "type": "Method",
+   "quote": "verifier-written tests inherit the premise-level blind spot"
+  }
+ ],
+ "relations": [
+  {
+   "source": "gold-free predictor",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "A lightweight gold-free predictor using verifier-visible features reaches 0.846 AUROC.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says predictor reaches 0.846 AUROC, i.e. scored by AUROC."
+  },
+  {
+   "source": "gold-free predictor",
+   "relation": "uses",
+   "target": "verifier-visible features",
+   "quote": "A lightweight gold-free predictor using verifier-visible features reaches 0.846 AUROC.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says predictor uses verifier-visible features.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "premise-agnostic robustness auditors",
+   "relation": "contrasts_with",
+   "target": "coupled scaling",
+   "quote": "Coupled scaling provides limited recovery, whereas premise-agnostic robustness auditors recover substantial oracle headroom.",
+   "verifier": "supported",
+   "verifier_reason": "\"whereas\" sets coupled scaling against premise-agnostic auditors."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "premise-agnostic robustness auditors",
+   "relation": "part_of",
+   "target": "decoupled evidence",
+   "quote": "decoupled evidence, such as premise-agnostic robustness auditors, recovers substantial oracle headroom",
+   "verifier": "co_mention",
+   "verifier_reason": "Auditors are given as examples of decoupled evidence, not as a component/stage."
+  }
+ ]
+}

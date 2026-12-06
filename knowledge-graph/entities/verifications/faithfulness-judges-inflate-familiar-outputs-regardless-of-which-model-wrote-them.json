@@ -1,0 +1,62 @@
+{
+ "note": "faithfulness-judges-inflate-familiar-outputs-regardless-of-which-model-wrote-them",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1213,
+ "completion_tokens": 1114,
+ "reasoning_tokens": 846,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.1,
+ "completion_tokens_all": 1114,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Faithfulness judge",
+   "relation": "measured_by",
+   "target": "Supported-claim ratio",
+   "verdict": "co_mention",
+   "reason": "Supported-claim ratio is mentioned as a drifting axis, not as the judge's measurement."
+  },
+  {
+   "id": 1,
+   "source": "Faithfulness judge",
+   "relation": "measured_by",
+   "target": "Unsupported-claim localization",
+   "verdict": "co_mention",
+   "reason": "Unsupported-claim localization is mentioned as drifting, not as the judge's measurement."
+  },
+  {
+   "id": 2,
+   "source": "Familiarity probe",
+   "relation": "uses",
+   "target": "Perplexity",
+   "verdict": "co_mention",
+   "reason": "Perplexity is a factor the probe checks, not a tool the probe uses."
+  },
+  {
+   "id": 3,
+   "source": "Structured multi-dimensional forced-choice evaluation",
+   "relation": "improves_on",
+   "target": "Self-preference",
+   "verdict": "supported",
+   "reason": "Quote says the evaluation reduces self-preference bias by about 31.5%."
+  },
+  {
+   "id": 4,
+   "source": "Faithfulness judge",
+   "relation": "depends_on",
+   "target": "Familiarity probe",
+   "verdict": "co_mention",
+   "reason": "Probe is added to check the judge; judge does not depend on it."
+  },
+  {
+   "id": 5,
+   "source": "Same-family judge",
+   "relation": "contrasts_with",
+   "target": "Discriminability",
+   "verdict": "co_mention",
+   "reason": "Discriminability is a criterion the judge clears, not an alternative."
+  }
+ ]
+}

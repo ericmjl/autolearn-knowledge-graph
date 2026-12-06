@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-ai-agent-regression-testing-from-production-failures",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1034,
+ "completion_tokens": 964,
+ "reasoning_tokens": 694,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.9,
+ "completion_tokens_all": 964,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "OpenInference",
+   "relation": "improves_on",
+   "target": "OTEL GenAI conventions",
+   "verdict": "supported",
+   "reason": "Quote says OpenInference captures richer detail than OTEL GenAI conventions."
+  },
+  {
+   "id": 1,
+   "source": "production failure",
+   "relation": "contrasts_with",
+   "target": "synthetic prompts",
+   "verdict": "supported",
+   "reason": "\"while\" sets production failures and synthetic prompts against each other."
+  },
+  {
+   "id": 2,
+   "source": "supervised evals",
+   "relation": "contrasts_with",
+   "target": "unsupervised evals",
+   "verdict": "co_mention",
+   "reason": "Quote says supervised evals complement unsupervised evals, not contrast."
+  },
+  {
+   "id": 3,
+   "source": "golden dataset",
+   "relation": "part_of",
+   "target": "CI/CD",
+   "verdict": "supported",
+   "reason": "Dataset becomes a release gate in CI/CD, a component/stage of it."
+  },
+  {
+   "id": 4,
+   "source": "production failure",
+   "relation": "part_of",
+   "target": "golden dataset",
+   "verdict": "co_mention",
+   "reason": "Quote describes a transformation chain, not part_of containment."
+  },
+  {
+   "id": 5,
+   "source": "Arthur AI",
+   "relation": "uses",
+   "target": "production failure",
+   "verdict": "co_mention",
+   "reason": "Arthur AI argues dataset comes from production failures; no use asserted."
+  }
+ ]
+}

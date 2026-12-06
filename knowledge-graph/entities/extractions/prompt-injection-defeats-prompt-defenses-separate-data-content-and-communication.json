@@ -1,0 +1,117 @@
+{
+ "note": "prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1eebfa82c4beb736",
+ "extracted_at": "2026-12-05T18:12:04-05:00",
+ "prompt_tokens": 1398,
+ "completion_tokens": 5179,
+ "reasoning_tokens": 4395,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 118.8,
+ "completion_tokens_all": 5179,
+ "entities": [
+  {
+   "name": "Prompt injection",
+   "type": "Concept",
+   "quote": "Prompt injection defeats prompt-based defenses"
+  },
+  {
+   "name": "Prompt-based defenses",
+   "type": "Concept",
+   "quote": "Prompt injection defeats prompt-based defenses"
+  },
+  {
+   "name": "Architectural separation",
+   "type": "Concept",
+   "quote": "durable protection comes from architectural separation of private data, untrusted content, and external communication"
+  },
+  {
+   "name": "Security verification",
+   "type": "Concept",
+   "quote": "plus security verification of agent actions"
+  },
+  {
+   "name": "Lethal trifecta",
+   "type": "Concept",
+   "quote": "The lethal trifecta for AI agents (Simon Willison)"
+  },
+  {
+   "name": "Simon Willison",
+   "type": "Person",
+   "quote": "The lethal trifecta for AI agents (Simon Willison)"
+  },
+  {
+   "name": "Microsoft 365 Copilot",
+   "type": "Tool",
+   "quote": "reports exploits across Microsoft 365 Copilot, GitHub's MCP server, GitLab's Duo Chatbot"
+  },
+  {
+   "name": "GitHub's MCP server",
+   "type": "Tool",
+   "quote": "reports exploits across Microsoft 365 Copilot, GitHub's MCP server, GitLab's Duo Chatbot"
+  },
+  {
+   "name": "GitLab's Duo Chatbot",
+   "type": "Tool",
+   "quote": "reports exploits across Microsoft 365 Copilot, GitHub's MCP server, GitLab's Duo Chatbot"
+  },
+  {
+   "name": "Guardrails",
+   "type": "Concept",
+   "quote": "guardrails are not trustworthy"
+  },
+  {
+   "name": "LLMs",
+   "type": "Tool",
+   "quote": "LLMs cannot reliably distinguish instructions by origin"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Architectural separation",
+   "relation": "improves_on",
+   "target": "Prompt-based defenses",
+   "quote": "Prompt injection defeats prompt-based defenses, so durable protection comes from architectural separation of private data, untrusted content, and external communication, plus security verification of agent actions.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says prompt-based defenses are defeated and durable protection comes from architectural separation."
+  },
+  {
+   "source": "Lethal trifecta",
+   "relation": "proposed_by",
+   "target": "Simon Willison",
+   "quote": "The lethal trifecta for AI agents (Simon Willison)\" argues that an agent combining private-data access, untrusted-content exposure, and external communication can be tricked into sending private data to an attacker",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the lethal trifecta to Simon Willison."
+  },
+  {
+   "source": "Prompt injection",
+   "relation": "contrasts_with",
+   "target": "Prompt-based defenses",
+   "quote": "Prompt injection defeats prompt-based defenses",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets prompt injection against prompt-based defenses, stating it defeats them."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "MCP",
+    "type": "Tool",
+    "quote": "users who mix tools themselves—especially through MCP—remain exposed"
+   },
+   "reason": "quote does not name the entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

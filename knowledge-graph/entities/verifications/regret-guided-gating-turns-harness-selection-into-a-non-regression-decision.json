@@ -1,0 +1,86 @@
+{
+ "note": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1323,
+ "completion_tokens": 1126,
+ "reasoning_tokens": 756,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.4,
+ "completion_tokens_all": 1126,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GUARD",
+   "relation": "uses",
+   "target": "paired regret",
+   "verdict": "supported",
+   "reason": "Quote says GUARD analysis is by paired regret."
+  },
+  {
+   "id": 1,
+   "source": "GUARD",
+   "relation": "uses",
+   "target": "Soft-HURT",
+   "verdict": "supported",
+   "reason": "Quote says promotion is gated by Soft-HURT."
+  },
+  {
+   "id": 2,
+   "source": "GUARD",
+   "relation": "uses",
+   "target": "two-layer self-reviewer",
+   "verdict": "supported",
+   "reason": "Quote says trajectories are graded with a two-layer self-reviewer."
+  },
+  {
+   "id": 3,
+   "source": "parallel group-relative pooling",
+   "relation": "part_of",
+   "target": "GUARD",
+   "verdict": "supported",
+   "reason": "Quote lists parallel group-relative pooling as GUARD's proposal stage."
+  },
+  {
+   "id": 4,
+   "source": "Soft-HURT",
+   "relation": "part_of",
+   "target": "GUARD",
+   "verdict": "wrong_type",
+   "reason": "Quote says Soft-HURT gates promotion, i.e. is used, not part_of."
+  },
+  {
+   "id": 5,
+   "source": "GUARD",
+   "relation": "evaluated_on",
+   "target": "Drift Gauntlet",
+   "verdict": "supported",
+   "reason": "Quote reports GUARD results across Drift Gauntlet."
+  },
+  {
+   "id": 6,
+   "source": "GUARD",
+   "relation": "evaluated_on",
+   "target": "EvoHarnessBench",
+   "verdict": "supported",
+   "reason": "Quote reports GUARD results across EvoHarnessBench."
+  },
+  {
+   "id": 7,
+   "source": "dense execution-trace judge",
+   "relation": "contrasts_with",
+   "target": "oracle",
+   "verdict": "supported",
+   "reason": "Quote contrasts judge's 50.0% with oracle's 64.0%."
+  },
+  {
+   "id": 8,
+   "source": "held-out scorer",
+   "relation": "part_of",
+   "target": "harness-evolution",
+   "verdict": "supported",
+   "reason": "Quote describes held-out scorer's role within harness-evolution."
+  }
+ ]
+}

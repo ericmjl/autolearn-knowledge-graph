@@ -1,0 +1,108 @@
+{
+ "note": "classify-idempotency-and-error-class-before-a-retry-budget-can-bind",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4f1e637da07a90f2",
+ "extracted_at": "2026-12-05T02:12:57-05:00",
+ "prompt_tokens": 1556,
+ "completion_tokens": 5222,
+ "reasoning_tokens": 4534,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 335.6,
+ "completion_tokens_all": 17222,
+ "entities": [
+  {
+   "name": "retry budget",
+   "type": "Concept",
+   "quote": "A retry budget bounds the spend."
+  },
+  {
+   "name": "classification gate",
+   "type": "Concept",
+   "quote": "The classification gate bounds the legality."
+  },
+  {
+   "name": "dead-letter queue",
+   "type": "Concept",
+   "quote": "The dead-letter queue is the third piece the two together produce."
+  },
+  {
+   "name": "error class",
+   "type": "Concept",
+   "quote": "Failures that survive the budget park with the inputs, the error class, and the attempt history"
+  },
+  {
+   "name": "execution wrapper",
+   "type": "Concept",
+   "quote": "each tool carries its own attempt, time, and token-spend budget in the execution wrapper"
+  },
+  {
+   "name": "failure budget",
+   "type": "Concept",
+   "quote": "the task carries a failure budget that escalates to a human after repeated failures across tools"
+  },
+  {
+   "name": "idempotency key",
+   "type": "Concept",
+   "quote": "non-idempotent charges, sends, and increments need an idempotency key generated once per logical operation"
+  },
+  {
+   "name": "backoff",
+   "type": "Concept",
+   "quote": "an agent retrying a tool call three times with backoff"
+  },
+  {
+   "name": "Usvyat",
+   "type": "Person",
+   "quote": "Usvyat's audit found an agent retrying a tool call three times with backoff"
+  },
+  {
+   "name": "production traces",
+   "type": "Concept",
+   "quote": "the right size comes from production traces"
+  },
+  {
+   "name": "eval set",
+   "type": "Concept",
+   "quote": "the queue doubles as the source of real edge cases for the eval set"
+  }
+ ],
+ "relations": [
+  {
+   "source": "retry budget",
+   "relation": "contrasts_with",
+   "target": "classification gate",
+   "quote": "A retry budget bounds the spend. The classification gate bounds the legality.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets retry budget and classification gate against different bounds."
+  },
+  {
+   "source": "failure budget",
+   "relation": "contrasts_with",
+   "target": "execution wrapper",
+   "quote": "each tool carries its own attempt, time, and token-spend budget in the execution wrapper, while the task carries a failure budget",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts tool budgets in wrapper with task failure budget."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "dead-letter queue",
+   "relation": "uses",
+   "target": "error class",
+   "quote": "The dead-letter queue is the third piece the two together produce. Failures that survive the budget park with the inputs, the error class, and the attempt history",
+   "verifier": "co_mention",
+   "verifier_reason": "Error class is mentioned as parked with failures, not used by queue."
+  }
+ ]
+}

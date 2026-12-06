@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-ai-agent-goals-how-to-define-and-test-success",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 962,
+ "completion_tokens": 746,
+ "reasoning_tokens": 579,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.8,
+ "completion_tokens_all": 746,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "whole-task evaluation",
+   "relation": "contrasts_with",
+   "target": "single-answer scoring",
+   "verdict": "supported",
+   "reason": "Quote explicitly argues for whole-task evaluation over single-answer scoring."
+  },
+  {
+   "id": 1,
+   "source": "goal misgeneralisation",
+   "relation": "contrasts_with",
+   "target": "thin prompt",
+   "verdict": "supported",
+   "reason": "Quote states goal misgeneralisation is distinct from a thin prompt."
+  },
+  {
+   "id": 2,
+   "source": "Reward Hacking Benchmark",
+   "relation": "measured_by",
+   "target": "exploit rates",
+   "verdict": "co_mention",
+   "reason": "Benchmark evaluated models and reported exploit rates; not measured by them."
+  },
+  {
+   "id": 3,
+   "source": "multi-agent coordination",
+   "relation": "contrasts_with",
+   "target": "sequential tasks",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts parallelizable vs sequential tasks, not coordination vs sequential tasks."
+  }
+ ]
+}

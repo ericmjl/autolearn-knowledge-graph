@@ -1,0 +1,123 @@
+{
+ "note": "redundant-multi-agent-systems-need-sandboxed-testing-and-guardrails",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1357a08b45a7db15",
+ "extracted_at": "2026-12-05T19:14:00-05:00",
+ "prompt_tokens": 1363,
+ "completion_tokens": 6116,
+ "reasoning_tokens": 5282,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 119.5,
+ "completion_tokens_all": 6116,
+ "entities": [
+  {
+   "name": "Redundant multi-agent systems",
+   "type": "Concept",
+   "quote": "Redundant multi-agent systems improve fault tolerance, but compounding errors and emergent drift demand sandboxed testing and guardrails."
+  },
+  {
+   "name": "Fault tolerance",
+   "type": "Concept",
+   "quote": "Redundant multi-agent systems improve fault tolerance"
+  },
+  {
+   "name": "Emergent drift",
+   "type": "Concept",
+   "quote": "compounding errors and emergent drift demand sandboxed testing and guardrails"
+  },
+  {
+   "name": "Sandboxed testing",
+   "type": "Method",
+   "quote": "demand sandboxed testing and guardrails"
+  },
+  {
+   "name": "Guardrails",
+   "type": "Concept",
+   "quote": "demand sandboxed testing and guardrails"
+  },
+  {
+   "name": "Compounding errors",
+   "type": "Concept",
+   "quote": "compounding errors and emergent drift demand sandboxed testing and guardrails"
+  },
+  {
+   "name": "Multi-agent systems",
+   "type": "Concept",
+   "quote": "The Wikipedia source on multi-agent systems notes that MAS tend to prevent fault propagation"
+  },
+  {
+   "name": "component redundancy",
+   "type": "Concept",
+   "quote": "be fault tolerant mainly due to component redundancy"
+  },
+  {
+   "name": "LLM-based systems",
+   "type": "Concept",
+   "quote": "In LLM-based systems, however, unstructured natural-language interaction introduces emergent communication"
+  },
+  {
+   "name": "emergent communication",
+   "type": "Concept",
+   "quote": "introduces emergent communication, protocol drift"
+  },
+  {
+   "name": "protocol drift",
+   "type": "Concept",
+   "quote": "emergent communication, protocol drift, observability-comprehensibility gaps"
+  },
+  {
+   "name": "monitoring evasion",
+   "type": "Concept",
+   "quote": "observability-comprehensibility gaps, and even monitoring evasion"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Redundant multi-agent systems",
+   "relation": "contrasts_with",
+   "target": "Emergent drift",
+   "quote": "Redundant multi-agent systems improve fault tolerance, but compounding errors and emergent drift demand sandboxed testing and guardrails.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets fault-tolerance improvement against compounding errors and emergent drift with \"but\"."
+  },
+  {
+   "source": "Compounding errors",
+   "relation": "contrasts_with",
+   "target": "Fault tolerance",
+   "quote": "Redundant multi-agent systems improve fault tolerance, but compounding errors and emergent drift demand sandboxed testing and guardrails.",
+   "verifier": "supported",
+   "verifier_reason": "\"improve fault tolerance, but compounding errors...\" sets the two against each other."
+  },
+  {
+   "source": "Multi-agent systems",
+   "relation": "depends_on",
+   "target": "component redundancy",
+   "quote": "The Wikipedia source on multi-agent systems notes that MAS tend to prevent fault propagation, self-recover, and be fault tolerant mainly due to component redundancy",
+   "verifier": "supported",
+   "verifier_reason": "MAS are fault tolerant \"mainly due to component redundancy\", indicating reliance on it."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "LLM-based systems",
+    "relation": "contrasts_with",
+    "target": "component redundancy",
+    "quote": "In LLM-based systems, however, unstructured natural-language interaction introduces emergent communication, protocol drift, observability-comprehensibility gaps, and even monitoring evasion, so the same autonomy that enables redundancy also makes behavior harder to verify."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

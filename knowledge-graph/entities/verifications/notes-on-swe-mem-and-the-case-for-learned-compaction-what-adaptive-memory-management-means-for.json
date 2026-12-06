@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1141,
+ "completion_tokens": 1056,
+ "reasoning_tokens": 805,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.4,
+ "completion_tokens_all": 1056,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SWE-MeM",
+   "relation": "uses",
+   "target": "curriculum SFT",
+   "verdict": "supported",
+   "reason": "Quote says SWE-MeM is trained via curriculum SFT."
+  },
+  {
+   "id": 1,
+   "source": "SWE-MeM",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Verified",
+   "verdict": "supported",
+   "reason": "Quote places SWE-MeM evaluation on SWE-Bench Verified."
+  },
+  {
+   "id": 2,
+   "source": "SWE-MeM",
+   "relation": "measured_by",
+   "target": "resolve rate",
+   "verdict": "supported",
+   "reason": "Quote states SWE-MeM achieves the highest resolve rate."
+  },
+  {
+   "id": 3,
+   "source": "SWE-MeM",
+   "relation": "improves_on",
+   "target": "threshold-based compression",
+   "verdict": "supported",
+   "reason": "Quote contrasts costly threshold-based compaction with SWE-MeM's learned policy."
+  },
+  {
+   "id": 4,
+   "source": "threshold-based compression",
+   "relation": "measured_by",
+   "target": "total token usage",
+   "verdict": "supported",
+   "reason": "Quote reports threshold-based compression doubling total token usage."
+  },
+  {
+   "id": 5,
+   "source": "Codex CLI",
+   "relation": "uses",
+   "target": "SWE-MeM",
+   "verdict": "co_mention",
+   "reason": "Quote only says Codex CLI config can encode SWE-MeM principles."
+  }
+ ]
+}

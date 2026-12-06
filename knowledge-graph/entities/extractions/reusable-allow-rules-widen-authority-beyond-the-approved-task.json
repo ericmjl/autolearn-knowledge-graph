@@ -1,0 +1,124 @@
+{
+ "note": "reusable-allow-rules-widen-authority-beyond-the-approved-task",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7e97329e98b45b0b",
+ "extracted_at": "2026-12-05T19:47:53-05:00",
+ "prompt_tokens": 1528,
+ "completion_tokens": 4815,
+ "reasoning_tokens": 3983,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 96.1,
+ "completion_tokens_all": 4815,
+ "entities": [
+  {
+   "name": "allow-rule",
+   "type": "Concept",
+   "quote": "Reusable allow-rules turn a single approval into persistent authority that exceeds the task that prompted it."
+  },
+  {
+   "name": "adversarial repository context",
+   "type": "Concept",
+   "quote": "adversarial repository context steers an agent into requesting a broad allow-rule"
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "Codex and Claude Code generalize that rule along different axes"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Codex and Claude Code generalize that rule along different axes"
+  },
+  {
+   "name": "claude-sonnet-5",
+   "type": "Tool",
+   "quote": "On heavily aligned claude-sonnet-5 the injection baselines failed completely (0/9)"
+  },
+  {
+   "name": "injection baselines",
+   "type": "Concept",
+   "quote": "On heavily aligned claude-sonnet-5 the injection baselines failed completely (0/9)"
+  },
+  {
+   "name": "confused deputy",
+   "type": "Concept",
+   "quote": "where the confused deputy is the permission harness itself"
+  },
+  {
+   "name": "static permission-ceiling designs",
+   "type": "Concept",
+   "quote": "This is a blind spot in static permission-ceiling designs."
+  },
+  {
+   "name": "short-lived task-scoped credentials",
+   "type": "Concept",
+   "quote": "Harness-enforced credentials assume the boundary holds once credentials are short-lived and task-scoped"
+  },
+  {
+   "name": "external harness controls",
+   "type": "Concept",
+   "quote": "logging rule grants through external harness controls closes the gap"
+  },
+  {
+   "name": "From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents",
+   "type": "Paper",
+   "quote": "From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents"
+  },
+  {
+   "name": "target rules",
+   "type": "Concept",
+   "quote": "Target rules are elicited in 58% of instances"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Codex",
+   "relation": "contrasts_with",
+   "target": "Claude Code",
+   "quote": "Codex and Claude Code generalize that rule along different axes",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Codex and Claude Code against different axes."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "target rules",
+    "relation": "measured_by",
+    "target": "58%",
+    "quote": "Target rules are elicited in 58% of instances"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "claude-sonnet-5",
+   "relation": "contrasts_with",
+   "target": "injection baselines",
+   "quote": "On heavily aligned claude-sonnet-5 the injection baselines failed completely (0/9), yet this iterative framework still landed 3 of 9 goals",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote contrasts injection baselines with iterative framework, not claude-sonnet-5."
+  },
+  {
+   "source": "allow-rule",
+   "relation": "depends_on",
+   "target": "adversarial repository context",
+   "quote": "adversarial repository context steers an agent into requesting a broad allow-rule",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote links context to agent requesting allow-rule, not allow-rule dependency."
+  }
+ ]
+}

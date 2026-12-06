@@ -1,0 +1,46 @@
+{
+ "note": "uncalibrated-judges-may-comment-but-must-never-block-the-merge",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1017,
+ "completion_tokens": 636,
+ "reasoning_tokens": 465,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.7,
+ "completion_tokens_all": 636,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM judge",
+   "relation": "depends_on",
+   "target": "calibration gate",
+   "verdict": "supported",
+   "reason": "Quote says LLM judge is merge-blocking only after passing calibration gate."
+  },
+  {
+   "id": 1,
+   "source": "candidate judge",
+   "relation": "contrasts_with",
+   "target": "calibrated judge",
+   "verdict": "supported",
+   "reason": "Candidate judge is advisory/no veto; calibrated judge clears gates."
+  },
+  {
+   "id": 2,
+   "source": "candidate judge",
+   "relation": "measured_by",
+   "target": "agreement",
+   "verdict": "supported",
+   "reason": "Candidate judge is scored and required to exceed an agreement floor."
+  },
+  {
+   "id": 3,
+   "source": "calibrated judge",
+   "relation": "contrasts_with",
+   "target": "Deterministic invariants",
+   "verdict": "supported",
+   "reason": "Deterministic invariants are binary/merge-blocking; calibrated judge cannot excuse refund."
+  }
+ ]
+}

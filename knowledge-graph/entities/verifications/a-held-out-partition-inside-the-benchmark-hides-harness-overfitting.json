@@ -1,0 +1,46 @@
+{
+ "note": "a-held-out-partition-inside-the-benchmark-hides-harness-overfitting",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1019,
+ "completion_tokens": 585,
+ "reasoning_tokens": 421,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.6,
+ "completion_tokens_all": 585,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "TransHarness",
+   "relation": "evaluated_on",
+   "target": "DeepSWE",
+   "verdict": "supported",
+   "reason": "Quote states TransHarness reaches 76.4% on DeepSWE."
+  },
+  {
+   "id": 1,
+   "source": "TransHarness",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench",
+   "verdict": "supported",
+   "reason": "Quote states TransHarness reaches 95.5% on Terminal-Bench."
+  },
+  {
+   "id": 2,
+   "source": "Meta-Harness",
+   "relation": "evaluated_on",
+   "target": "DeepSWE",
+   "verdict": "supported",
+   "reason": "Quote reports Meta-Harness points change on DeepSWE v1.1."
+  },
+  {
+   "id": 3,
+   "source": "Net change",
+   "relation": "part_of",
+   "target": "Regression economics",
+   "verdict": "supported",
+   "reason": "Quote defines net change within the regression economics mechanism."
+  }
+ ]
+}

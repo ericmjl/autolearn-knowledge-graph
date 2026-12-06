@@ -1,0 +1,130 @@
+{
+ "note": "notes-on-how-to-evaluate-rag-faithfulness-with-llm-as-a-judge-langfuse",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "252cb6f3fbfa9edb",
+ "extracted_at": "2026-12-05T03:40:36-05:00",
+ "prompt_tokens": 1613,
+ "completion_tokens": 3921,
+ "reasoning_tokens": 3152,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 72.0,
+ "completion_tokens_all": 3921,
+ "entities": [
+  {
+   "name": "RAG faithfulness",
+   "type": "Concept",
+   "quote": "The page defines RAG faithfulness as a reference-free, claim-based metric"
+  },
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "managed LLM-as-a-judge evaluators sampling 5-10% of production traffic"
+  },
+  {
+   "name": "Claim-based decomposition",
+   "type": "Method",
+   "quote": "Claim-based decomposition beats holistic judgment."
+  },
+  {
+   "name": "holistic judgment",
+   "type": "Concept",
+   "quote": "Claim-based decomposition beats holistic judgment."
+  },
+  {
+   "name": "Langfuse",
+   "type": "Tool",
+   "quote": "How to evaluate RAG faithfulness with LLM-as-a-judge - Langfuse"
+  },
+  {
+   "name": "Langfuse Python SDK",
+   "type": "Tool",
+   "quote": "offline experiment runs via the Langfuse Python SDK (v4 experiment runner)"
+  },
+  {
+   "name": "Ragas",
+   "type": "Tool",
+   "quote": "Ragas provides a maintained implementation that can feed the same traces."
+  },
+  {
+   "name": "offline experiment runs",
+   "type": "Concept",
+   "quote": "offline experiment runs via the Langfuse Python SDK (v4 experiment runner)"
+  },
+  {
+   "name": "offline CI gates",
+   "type": "Concept",
+   "quote": "the distinction between offline CI gates and online monitoring/triage"
+  },
+  {
+   "name": "online monitoring/triage",
+   "type": "Concept",
+   "quote": "the distinction between offline CI gates and online monitoring/triage"
+  },
+  {
+   "name": "temperature 0",
+   "type": "Concept",
+   "quote": "pinned at temperature 0"
+  }
+ ],
+ "relations": [
+  {
+   "source": "RAG faithfulness",
+   "relation": "uses",
+   "target": "LLM-as-a-judge",
+   "quote": "How to evaluate RAG faithfulness with LLM-as-a-judge - Langfuse",
+   "verifier": "supported",
+   "verifier_reason": "Quote says evaluate RAG faithfulness with LLM-as-a-judge, i.e., it employs it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "offline experiment runs",
+   "relation": "uses",
+   "target": "Langfuse Python SDK",
+   "quote": "offline experiment runs via the Langfuse Python SDK (v4 experiment runner)",
+   "verifier": "supported",
+   "verifier_reason": "\"offline experiment runs via the Langfuse Python SDK\" asserts use of the SDK.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "offline CI gates",
+   "relation": "contrasts_with",
+   "target": "online monitoring/triage",
+   "quote": "the distinction between offline CI gates and online monitoring/triage",
+   "verifier": "supported",
+   "verifier_reason": "\"distinction between offline CI gates and online monitoring/triage\" sets them against each other."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "calibration",
+    "type": "Concept",
+    "quote": "Judging is calibration-sensitive."
+   },
+   "reason": "quote does not name the entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Claim-based decomposition",
+   "relation": "contrasts_with",
+   "target": "holistic judgment",
+   "quote": "Claim-based decomposition beats holistic judgment.",
+   "verifier": "wrong_type",
+   "verifier_reason": "\"beats\" asserts claim-based decomposition improves on holistic judgment, not contrasts."
+  }
+ ]
+}

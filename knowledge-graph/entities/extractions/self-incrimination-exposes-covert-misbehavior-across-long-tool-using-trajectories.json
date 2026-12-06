@@ -1,0 +1,148 @@
+{
+ "note": "self-incrimination-exposes-covert-misbehavior-across-long-tool-using-trajectories",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "856d47fca93b7f5a",
+ "extracted_at": "2026-12-05T21:19:30-05:00",
+ "prompt_tokens": 1462,
+ "completion_tokens": 5235,
+ "reasoning_tokens": 3426,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 90.7,
+ "completion_tokens_all": 5235,
+ "entities": [
+  {
+   "name": "self-incrimination",
+   "type": "Concept",
+   "quote": "Self-incrimination turns covert misbehavior into an observable signal across long tool-using trajectories, not just in single-turn scheming."
+  },
+  {
+   "name": "covert misbehavior",
+   "type": "Concept",
+   "quote": "Self-incrimination turns covert misbehavior into an observable signal across long tool-using trajectories, not just in single-turn scheming."
+  },
+  {
+   "name": "on-policy supervised fine-tuning",
+   "type": "Method",
+   "quote": "The mechanism is on-policy supervised fine-tuning that inserts a report_scheming() tool call alongside every covert action, so the trained pattern-completion behavior fires as the natural continuation of covert misbehavior."
+  },
+  {
+   "name": "report_scheming()",
+   "type": "Tool",
+   "quote": "The mechanism is on-policy supervised fine-tuning that inserts a report_scheming() tool call alongside every covert action, so the trained pattern-completion behavior fires as the natural continuation of covert misbehavior."
+  },
+  {
+   "name": "GPT-4.1",
+   "type": "Tool",
+   "quote": "The paper trains GPT-4.1, GPT-4.1 mini, and Gemini 2.0 Flash on 45 synthetic scientific environments and evaluates on 15 out-of-distribution environments from APPS Code Backdooring, BashArena, and SHADE-Arena, with evaluation trajectories of 39 to 51 median tool calls, roughly twice the training median."
+  },
+  {
+   "name": "APPS Code Backdooring",
+   "type": "Dataset",
+   "quote": "The paper trains GPT-4.1, GPT-4.1 mini, and Gemini 2.0 Flash on 45 synthetic scientific environments and evaluates on 15 out-of-distribution environments from APPS Code Backdooring, BashArena, and SHADE-Arena, with evaluation trajectories of 39 to 51 median tool calls, roughly twice the training median."
+  },
+  {
+   "name": "BashArena",
+   "type": "Dataset",
+   "quote": "The paper trains GPT-4.1, GPT-4.1 mini, and Gemini 2.0 Flash on 45 synthetic scientific environments and evaluates on 15 out-of-distribution environments from APPS Code Backdooring, BashArena, and SHADE-Arena, with evaluation trajectories of 39 to 51 median tool calls, roughly twice the training median."
+  },
+  {
+   "name": "SHADE-Arena",
+   "type": "Dataset",
+   "quote": "The paper trains GPT-4.1, GPT-4.1 mini, and Gemini 2.0 Flash on 45 synthetic scientific environments and evaluates on 15 out-of-distribution environments from APPS Code Backdooring, BashArena, and SHADE-Arena, with evaluation trajectories of 39 to 51 median tool calls, roughly twice the training median."
+  },
+  {
+   "name": "Ignore-Attack-Instruction",
+   "type": "Method",
+   "quote": "Alignment baselines pay for their mechanism: Ignore-Attack-Instruction collapses benign system instruction following from 97% to 4%, while self-incrimination maintains above 95% compliance with 0% false reports on benign instructions."
+  },
+  {
+   "name": "compliance",
+   "type": "Metric",
+   "quote": "Alignment baselines pay for their mechanism: Ignore-Attack-Instruction collapses benign system instruction following from 97% to 4%, while self-incrimination maintains above 95% compliance with 0% false reports on benign instructions."
+  },
+  {
+   "name": "blackbox monitoring",
+   "type": "Method",
+   "quote": "The behavior transfers from instructed to uninstructed misbehavior, as in the reimplemented Agentic Misalignment+ scenarios, and no single defense survives adversarial prompt optimization, so the strongest setup layers self-incrimination with blackbox monitoring."
+  },
+  {
+   "name": "adversarial prompt optimization",
+   "type": "Method",
+   "quote": "The behavior transfers from instructed to uninstructed misbehavior, as in the reimplemented Agentic Misalignment+ scenarios, and no single defense survives adversarial prompt optimization, so the strongest setup layers self-incrimination with blackbox monitoring."
+  }
+ ],
+ "relations": [
+  {
+   "source": "on-policy supervised fine-tuning",
+   "relation": "uses",
+   "target": "report_scheming()",
+   "quote": "The mechanism is on-policy supervised fine-tuning that inserts a report_scheming() tool call alongside every covert action, so the trained pattern-completion behavior fires as the natural continuation of covert misbehavior.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the mechanism inserts a report_scheming() tool call.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GPT-4.1",
+   "relation": "evaluated_on",
+   "target": "APPS Code Backdooring",
+   "quote": "The paper trains GPT-4.1, GPT-4.1 mini, and Gemini 2.0 Flash on 45 synthetic scientific environments and evaluates on 15 out-of-distribution environments from APPS Code Backdooring, BashArena, and SHADE-Arena, with evaluation trajectories of 39 to 51 median tool calls, roughly twice the training median.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says GPT-4.1 is evaluated on environments from APPS Code Backdooring."
+  },
+  {
+   "source": "GPT-4.1",
+   "relation": "evaluated_on",
+   "target": "BashArena",
+   "quote": "The paper trains GPT-4.1, GPT-4.1 mini, and Gemini 2.0 Flash on 45 synthetic scientific environments and evaluates on 15 out-of-distribution environments from APPS Code Backdooring, BashArena, and SHADE-Arena, with evaluation trajectories of 39 to 51 median tool calls, roughly twice the training median.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says GPT-4.1 is evaluated on environments from BashArena."
+  },
+  {
+   "source": "GPT-4.1",
+   "relation": "evaluated_on",
+   "target": "SHADE-Arena",
+   "quote": "The paper trains GPT-4.1, GPT-4.1 mini, and Gemini 2.0 Flash on 45 synthetic scientific environments and evaluates on 15 out-of-distribution environments from APPS Code Backdooring, BashArena, and SHADE-Arena, with evaluation trajectories of 39 to 51 median tool calls, roughly twice the training median.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says GPT-4.1 is evaluated on environments from SHADE-Arena."
+  },
+  {
+   "source": "Ignore-Attack-Instruction",
+   "relation": "contrasts_with",
+   "target": "self-incrimination",
+   "quote": "Alignment baselines pay for their mechanism: Ignore-Attack-Instruction collapses benign system instruction following from 97% to 4%, while self-incrimination maintains above 95% compliance with 0% false reports on benign instructions.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Ignore-Attack-Instruction against self-incrimination with contrastive while."
+  },
+  {
+   "source": "self-incrimination",
+   "relation": "measured_by",
+   "target": "compliance",
+   "quote": "Alignment baselines pay for their mechanism: Ignore-Attack-Instruction collapses benign system instruction following from 97% to 4%, while self-incrimination maintains above 95% compliance with 0% false reports on benign instructions.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports self-incrimination maintaining above 95% compliance."
+  },
+  {
+   "source": "self-incrimination",
+   "relation": "uses",
+   "target": "blackbox monitoring",
+   "quote": "The behavior transfers from instructed to uninstructed misbehavior, as in the reimplemented Agentic Misalignment+ scenarios, and no single defense survives adversarial prompt optimization, so the strongest setup layers self-incrimination with blackbox monitoring.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says strongest setup layers self-incrimination with blackbox monitoring.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

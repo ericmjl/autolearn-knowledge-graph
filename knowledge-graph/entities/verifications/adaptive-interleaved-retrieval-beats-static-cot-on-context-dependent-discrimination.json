@@ -1,0 +1,78 @@
+{
+ "note": "adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1162,
+ "completion_tokens": 1122,
+ "reasoning_tokens": 815,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.8,
+ "completion_tokens_all": 1122,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Adaptive interleaving",
+   "relation": "improves_on",
+   "target": "static chain-of-thought",
+   "verdict": "supported",
+   "reason": "Quote says adaptive interleaving beats static chain-of-thought."
+  },
+  {
+   "id": 1,
+   "source": "ReAct",
+   "relation": "evaluated_on",
+   "target": "JitVul",
+   "verdict": "supported",
+   "reason": "Quote places ReAct agents in the JitVul benchmark."
+  },
+  {
+   "id": 2,
+   "source": "ReAct",
+   "relation": "measured_by",
+   "target": "Pairwise accuracy",
+   "verdict": "supported",
+   "reason": "Quote says ReAct agents beat others on pairwise accuracy."
+  },
+  {
+   "id": 3,
+   "source": "Plain LLMs",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote says Plain LLMs post higher F1 scores."
+  },
+  {
+   "id": 4,
+   "source": "Pairwise accuracy",
+   "relation": "contrasts_with",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote contrasts pairwise accuracy with single-label F1."
+  },
+  {
+   "id": 5,
+   "source": "Dep-Aug",
+   "relation": "uses",
+   "target": "GPT-4o-mini",
+   "verdict": "supported",
+   "reason": "Quote mentions Dep-Aug with GPT-4o-mini."
+  },
+  {
+   "id": 6,
+   "source": "Dep-Aug",
+   "relation": "uses",
+   "target": "GPT-4o",
+   "verdict": "supported",
+   "reason": "Quote mentions Dep-Aug with GPT-4o."
+  },
+  {
+   "id": 7,
+   "source": "Dep-Aug",
+   "relation": "measured_by",
+   "target": "pAcc",
+   "verdict": "supported",
+   "reason": "Quote says Dep-Aug's pAcc drops below Plain LLM."
+  }
+ ]
+}

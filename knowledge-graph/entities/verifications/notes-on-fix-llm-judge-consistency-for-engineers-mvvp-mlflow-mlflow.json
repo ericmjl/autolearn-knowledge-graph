@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1046,
+ "completion_tokens": 911,
+ "reasoning_tokens": 709,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.6,
+ "completion_tokens_all": 911,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "calibration set",
+   "relation": "part_of",
+   "target": "MVVP",
+   "verdict": "supported",
+   "reason": "MVVP is defined as assembling a frozen human-labeled calibration set."
+  },
+  {
+   "id": 1,
+   "source": "test-retest reliability",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "verdict": "supported",
+   "reason": "Quote gives cohort mean test-retest reliability on MT-Bench."
+  },
+  {
+   "id": 2,
+   "source": "Cohen's kappa",
+   "relation": "contrasts_with",
+   "target": "raw agreement",
+   "verdict": "supported",
+   "reason": "Quote explicitly compares raw agreement and Cohen's kappa via a gap."
+  },
+  {
+   "id": 3,
+   "source": "LLJ card",
+   "relation": "part_of",
+   "target": "validation reports",
+   "verdict": "supported",
+   "reason": "Validation reports should carry an LLJ card."
+  },
+  {
+   "id": 4,
+   "source": "consistency-bias paradox",
+   "relation": "depends_on",
+   "target": "position bias",
+   "verdict": "co_mention",
+   "reason": "Quote mentions position bias alongside the paradox but does not assert dependency."
+  }
+ ]
+}

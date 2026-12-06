@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-forest-of-thought-scaling-test-time-compute-for-enhancing-llm-reasoning",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1185,
+ "completion_tokens": 792,
+ "reasoning_tokens": 576,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.5,
+ "completion_tokens_all": 792,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Forest-of-Thought",
+   "relation": "proposed_by",
+   "target": "Huawei Noah's Ark Lab",
+   "verdict": "supported",
+   "reason": "Quote says FoT is \"from Huawei Noah's Ark Lab\"."
+  },
+  {
+   "id": 1,
+   "source": "Forest-of-Thought",
+   "relation": "contrasts_with",
+   "target": "CoT",
+   "verdict": "supported",
+   "reason": "Quote contrasts FoT with \"single-pass reasoning of CoT\"."
+  },
+  {
+   "id": 2,
+   "source": "Forest-of-Thought",
+   "relation": "contrasts_with",
+   "target": "ToT",
+   "verdict": "supported",
+   "reason": "Quote contrasts FoT with \"single-pass reasoning of ... ToT\"."
+  },
+  {
+   "id": 3,
+   "source": "Forest-of-Thought",
+   "relation": "uses",
+   "target": "Dynamic self-correction",
+   "verdict": "supported",
+   "reason": "Quote says FoT combines trees \"behind ... dynamic self-correction\"."
+  },
+  {
+   "id": 4,
+   "source": "Sparse activation",
+   "relation": "part_of",
+   "target": "Forest-of-Thought",
+   "verdict": "supported",
+   "reason": "Quote places sparse activation within FoT's mechanism."
+  }
+ ]
+}

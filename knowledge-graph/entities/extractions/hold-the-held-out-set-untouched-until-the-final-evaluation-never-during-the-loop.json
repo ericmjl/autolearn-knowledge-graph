@@ -1,0 +1,120 @@
+{
+ "note": "hold-the-held-out-set-untouched-until-the-final-evaluation-never-during-the-loop",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "18172b68f24a85b2",
+ "extracted_at": "2026-12-04T15:16:02-05:00",
+ "prompt_tokens": 1399,
+ "completion_tokens": 5341,
+ "reasoning_tokens": 4531,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 350.8,
+ "completion_tokens_all": 17341,
+ "entities": [
+  {
+   "name": "held-out set",
+   "type": "Concept",
+   "quote": "Harness evolution stays honest when the held-out set is never consulted during the loop"
+  },
+  {
+   "name": "search slice",
+   "type": "Concept",
+   "quote": "the proposer only ever sees the search slice"
+  },
+  {
+   "name": "ACE-style online evolution",
+   "type": "Method",
+   "quote": "It runs ACE-style online evolution (labeled examples one at a time, memory updates, two candidates per iteration across 20 iterations)"
+  },
+  {
+   "name": "Meta-Harness",
+   "type": "Method",
+   "quote": "The new Meta-Harness note shows the proposer given a filesystem with the source, scores, and execution traces of every prior candidate"
+  },
+  {
+   "name": "evolution pool",
+   "type": "Concept",
+   "quote": "the evolution pool is built from baseline failure mode, baseline score, and verifier pass rate"
+  },
+  {
+   "name": "verifier pass rate",
+   "type": "Metric",
+   "quote": "the evolution pool is built from baseline failure mode, baseline score, and verifier pass rate"
+  },
+  {
+   "name": "search tasks",
+   "type": "Concept",
+   "quote": "then split into proposer-visible search tasks and proposer-hidden selection tasks"
+  },
+  {
+   "name": "selection tasks",
+   "type": "Concept",
+   "quote": "then split into proposer-visible search tasks and proposer-hidden selection tasks"
+  },
+  {
+   "name": "reusable design",
+   "type": "Concept",
+   "quote": "the final number measures reusable design rather than adaptation to instances"
+  },
+  {
+   "name": "adaptation to instances",
+   "type": "Concept",
+   "quote": "the final number measures reusable design rather than adaptation to instances"
+  }
+ ],
+ "relations": [
+  {
+   "source": "held-out set",
+   "relation": "contrasts_with",
+   "target": "search slice",
+   "quote": "Harness evolution stays honest when the held-out set is never consulted during the loop and the proposer only ever sees the search slice.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts held-out set (never consulted) with search slice (only seen)."
+  },
+  {
+   "source": "search tasks",
+   "relation": "part_of",
+   "target": "evolution pool",
+   "quote": "the evolution pool is built from baseline failure mode, baseline score, and verifier pass rate, then split into proposer-visible search tasks and proposer-hidden selection tasks",
+   "verifier": "supported",
+   "verifier_reason": "Search tasks are a split of the evolution pool."
+  },
+  {
+   "source": "selection tasks",
+   "relation": "part_of",
+   "target": "evolution pool",
+   "quote": "the evolution pool is built from baseline failure mode, baseline score, and verifier pass rate, then split into proposer-visible search tasks and proposer-hidden selection tasks",
+   "verifier": "supported",
+   "verifier_reason": "Selection tasks are a split of the evolution pool."
+  },
+  {
+   "source": "reusable design",
+   "relation": "contrasts_with",
+   "target": "adaptation to instances",
+   "quote": "the final number measures reusable design rather than adaptation to instances",
+   "verifier": "supported",
+   "verifier_reason": "\"rather than\" sets reusable design against adaptation to instances."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "evolution pool",
+   "relation": "uses",
+   "target": "verifier pass rate",
+   "quote": "the evolution pool is built from baseline failure mode, baseline score, and verifier pass rate",
+   "verifier": "supported",
+   "verifier_reason": "Pool is built from verifier pass rate, i.e. uses it.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

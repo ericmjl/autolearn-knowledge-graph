@@ -1,0 +1,114 @@
+{
+ "note": "query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cd5db010fe776ae9",
+ "extracted_at": "2026-12-06T08:08:53-05:00",
+ "prompt_tokens": 1531,
+ "completion_tokens": 3543,
+ "reasoning_tokens": 2811,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 59.2,
+ "completion_tokens_all": 3543,
+ "entities": [
+  {
+   "name": "Query novelty",
+   "type": "Concept",
+   "quote": "Query novelty is the trigger to refresh a frozen canary set when the shift in traffic outlives the set."
+  },
+  {
+   "name": "canary",
+   "type": "Concept",
+   "quote": "the canary is the instrument that separates model drift from input drift, pinned to a schedule and seeded from the gold set."
+  },
+  {
+   "name": "model drift",
+   "type": "Concept",
+   "quote": "A daily canary comparison settles model drift from input drift in minutes"
+  },
+  {
+   "name": "input drift",
+   "type": "Concept",
+   "quote": "the canary is the instrument that separates model drift from input drift"
+  },
+  {
+   "name": "gold set",
+   "type": "Dataset",
+   "quote": "pinned to a schedule and seeded from the gold set"
+  },
+  {
+   "name": "distance to nearest eval question",
+   "type": "Metric",
+   "quote": "measured as the distance to the nearest eval question in embedding space"
+  },
+  {
+   "name": "shape signals",
+   "type": "Concept",
+   "quote": "The signals that move first are shape signals: the top-1 retrieval score distribution"
+  },
+  {
+   "name": "real serving path",
+   "type": "Concept",
+   "quote": "fired every few minutes against the real serving path through auth and filters"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Query novelty",
+   "relation": "measured_by",
+   "target": "distance to nearest eval question",
+   "quote": "Query novelty is the one signal that names the mismatch, the share of live queries unlike anything in the eval set, measured as the distance to the nearest eval question in embedding space.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says query novelty is measured as distance to nearest eval question."
+  },
+  {
+   "source": "canary",
+   "relation": "uses",
+   "target": "gold set",
+   "quote": "the canary is the instrument that separates model drift from input drift, pinned to a schedule and seeded from the gold set.",
+   "verifier": "supported",
+   "verifier_reason": "Canary is described as seeded from the gold set, indicating it uses it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "model drift",
+   "relation": "contrasts_with",
+   "target": "input drift",
+   "quote": "the canary is the instrument that separates model drift from input drift",
+   "verifier": "supported",
+   "verifier_reason": "Canary separates model drift from input drift, setting them against each other."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "canary",
+    "relation": "uses",
+    "target": "real serving path",
+    "quote": "fired every few minutes against the real serving path through auth and filters"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Query novelty",
+   "relation": "part_of",
+   "target": "shape signals",
+   "quote": "The signals that move first are shape signals: the top-1 retrieval score distribution, weak-retrieval rate, refusal rate, answer length distribution, retrieval concentration, reformulation rate, and escalation rate. Query novelty is the one signal that names the mismatch",
+   "verifier": "co_mention",
+   "verifier_reason": "Query novelty is mentioned separately from the shape-signal list, not as a component."
+  }
+ ]
+}

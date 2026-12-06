@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-monitor-for-prompt-drift-ai-evaluation-monitoring",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 947,
+ "completion_tokens": 529,
+ "reasoning_tokens": 426,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.8,
+ "completion_tokens_all": 529,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "claude-haiku-4-5-20251001",
+   "relation": "improves_on",
+   "target": "claude-haiku-4-5",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts alias vs exact IDs; no improvement claim between the two IDs."
+  },
+  {
+   "id": 1,
+   "source": "ShiftQuality",
+   "relation": "uses",
+   "target": "prompt drift",
+   "verdict": "co_mention",
+   "reason": "Guide catches/monitors prompt drift; does not employ it as a tool or component."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "note": "judge-selection-needs-discriminability-and-low-self-preference-not-reputation",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1157,
+ "completion_tokens": 864,
+ "reasoning_tokens": 503,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.4,
+ "completion_tokens_all": 864,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LongCat-Flash-Chat",
+   "relation": "measured_by",
+   "target": "pi",
+   "verdict": "supported",
+   "reason": "Quote explicitly states LongCat-Flash-Chat scores pi=0.87."
+  },
+  {
+   "id": 1,
+   "source": "LongCat-Flash-Chat",
+   "relation": "measured_by",
+   "target": "beta",
+   "verdict": "supported",
+   "reason": "Quote explicitly states LongCat-Flash-Chat scores beta=0.307."
+  },
+  {
+   "id": 2,
+   "source": "DeepSeek-V3.2",
+   "relation": "measured_by",
+   "target": "pi",
+   "verdict": "supported",
+   "reason": "Quote explicitly states DeepSeek-V3.2 scores pi=0.82."
+  },
+  {
+   "id": 3,
+   "source": "DeepSeek-V3.2",
+   "relation": "measured_by",
+   "target": "beta",
+   "verdict": "supported",
+   "reason": "Quote explicitly states DeepSeek-V3.2 scores beta=0.226."
+  },
+  {
+   "id": 4,
+   "source": "DeepSeek-V3-0324",
+   "relation": "measured_by",
+   "target": "beta",
+   "verdict": "supported",
+   "reason": "Quote associates DeepSeek-V3-0324 with beta=0.024."
+  },
+  {
+   "id": 5,
+   "source": "Qwen3-235B-A22B-Thinking-2507",
+   "relation": "measured_by",
+   "target": "beta",
+   "verdict": "supported",
+   "reason": "Quote states Qwen3-235B-A22B-Thinking-2507 reaches beta=0.540."
+  },
+  {
+   "id": 6,
+   "source": "discriminability",
+   "relation": "measured_by",
+   "target": "pi",
+   "verdict": "co_mention",
+   "reason": "Quote mentions high discriminability and pi=0.87 but does not score discriminability by pi."
+  },
+  {
+   "id": 7,
+   "source": "self-preference",
+   "relation": "measured_by",
+   "target": "beta",
+   "verdict": "co_mention",
+   "reason": "Quote mentions heavy self-preference and beta=0.307 but does not score self-preference by beta."
+  }
+ ]
+}

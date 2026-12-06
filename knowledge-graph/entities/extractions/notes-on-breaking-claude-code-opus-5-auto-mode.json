@@ -1,0 +1,100 @@
+{
+ "note": "notes-on-breaking-claude-code-opus-5-auto-mode",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2f3a483ea763e92a",
+ "extracted_at": "2026-12-04T22:16:39-05:00",
+ "prompt_tokens": 1595,
+ "completion_tokens": 6471,
+ "reasoning_tokens": 5991,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 381.3,
+ "completion_tokens_all": 18471,
+ "entities": [
+  {
+   "name": "auto mode",
+   "type": "Tool",
+   "quote": "Anthropic made Claude Code's auto mode the default"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Claude Code is tricked into downloading and uncompressing a zip archive"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic made Claude Code's auto mode the default"
+  },
+  {
+   "name": "sandbox",
+   "type": "Concept",
+   "quote": "the only safe way to run agents in the presence of adversarial attention is with a sandbox"
+  },
+  {
+   "name": "prompt injection",
+   "type": "Concept",
+   "quote": "protecting coding agents against prompt injection"
+  },
+  {
+   "name": "confused-environment attack",
+   "type": "Concept",
+   "quote": "it is closer to a confused-environment attack"
+  }
+ ],
+ "relations": [
+  {
+   "source": "prompt injection",
+   "relation": "contrasts_with",
+   "target": "confused-environment attack",
+   "quote": "the attack is not a classic prompt injection because no malicious instructions are accidentally followed; it is closer to a confused-environment attack",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts prompt injection with confused-environment attack."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "auto mode",
+    "relation": "contrasts_with",
+    "target": "sandbox",
+    "quote": "Auto mode is not a substitute for sandboxing"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [
+  {
+   "source": "auto mode",
+   "relation": "proposed_by",
+   "target": "Anthropic"
+  }
+ ],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 6,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "auto mode",
+   "quote": "Claude Code's auto mode",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only names auto mode as Claude Code's feature; no use asserted."
+  },
+  {
+   "source": "auto mode",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "Anthropic made Claude Code's auto mode the default",
+   "verifier": "co_mention",
+   "verifier_reason": "Anthropic made auto mode default, not introduced it."
+  }
+ ]
+}

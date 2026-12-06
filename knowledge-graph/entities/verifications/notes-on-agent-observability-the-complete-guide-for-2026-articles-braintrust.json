@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 991,
+ "completion_tokens": 712,
+ "reasoning_tokens": 542,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.9,
+ "completion_tokens_all": 712,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "agent observability",
+   "relation": "proposed_by",
+   "target": "Braintrust",
+   "verdict": "co_mention",
+   "reason": "Braintrust argues about agent observability; no introduction/proposal asserted."
+  },
+  {
+   "id": 1,
+   "source": "online evaluation",
+   "relation": "uses",
+   "target": "LLM-as-a-judge",
+   "verdict": "supported",
+   "reason": "LLM-as-a-judge checks run on live traces scored by online evaluation."
+  },
+  {
+   "id": 2,
+   "source": "CI gates",
+   "relation": "uses",
+   "target": "GitHub Action",
+   "verdict": "supported",
+   "reason": "A GitHub Action runs evals to enforce CI gates on pull requests."
+  },
+  {
+   "id": 3,
+   "source": "multi-agent handoffs",
+   "relation": "depends_on",
+   "target": "parent-child span propagation",
+   "verdict": "supported",
+   "reason": "Quote explicitly says handoffs need parent-child span propagation."
+  }
+ ]
+}

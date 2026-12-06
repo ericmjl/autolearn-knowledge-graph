@@ -1,0 +1,122 @@
+{
+ "note": "clearing-compaction-and-memory-divide-context-management-by-failure-mode",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5d82ca4dbd61a0d8",
+ "extracted_at": "2026-12-04T11:46:31-05:00",
+ "prompt_tokens": 1618,
+ "completion_tokens": 5080,
+ "reasoning_tokens": 4240,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 102.6,
+ "completion_tokens_all": 5080,
+ "entities": [
+  {
+   "name": "context management",
+   "type": "Concept",
+   "quote": "Clearing, compaction, and memory divide context management by failure mode"
+  },
+  {
+   "name": "silent recall decay",
+   "type": "Concept",
+   "quote": "Long-horizon agents fail two ways: a hard wall on smaller windows, or silent recall decay on large ones, and neither is cured by a bigger window."
+  },
+  {
+   "name": "hard wall",
+   "type": "Concept",
+   "quote": "Long-horizon agents fail two ways: a hard wall on smaller windows, or silent recall decay on large ones, and neither is cured by a bigger window."
+  },
+  {
+   "name": "Clearing",
+   "type": "Method",
+   "quote": "Clearing drops stale re-fetchable tool results without inference cost"
+  },
+  {
+   "name": "Compaction",
+   "type": "Method",
+   "quote": "Compaction (trigger 180K) held the peak at 169,164 with a ~2,783-token summary"
+  },
+  {
+   "name": "Memory",
+   "type": "Method",
+   "quote": "Memory saved a follow-up session four file reads (172,623 peak vs 333,977 without)."
+  },
+  {
+   "name": "context signals",
+   "type": "Concept",
+   "quote": "(see: context signals outrank context size)"
+  },
+  {
+   "name": "context size",
+   "type": "Concept",
+   "quote": "(see: context signals outrank context size)"
+  },
+  {
+   "name": "peak",
+   "type": "Metric",
+   "quote": "Compaction (trigger 180K) held the peak at 169,164 with a ~2,783-token summary"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Clearing",
+   "relation": "part_of",
+   "target": "context management",
+   "quote": "Clearing, compaction, and memory divide context management by failure mode",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Clearing as one of three divisions of context management."
+  },
+  {
+   "source": "Clearing",
+   "relation": "measured_by",
+   "target": "peak",
+   "quote": "Clearing (trigger 30K, keep 4) freed ~163K tokens per event across four events, holding the peak at 173,137",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Clearing holding peak at 173,137."
+  },
+  {
+   "source": "Compaction",
+   "relation": "measured_by",
+   "target": "peak",
+   "quote": "Compaction (trigger 180K) held the peak at 169,164 with a ~2,783-token summary",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Compaction holding peak at 169,164."
+  },
+  {
+   "source": "Memory",
+   "relation": "measured_by",
+   "target": "peak",
+   "quote": "Memory saved a follow-up session four file reads (172,623 peak vs 333,977 without).",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Memory with peak 172,623 vs 333,977."
+  },
+  {
+   "source": "context signals",
+   "relation": "improves_on",
+   "target": "context size",
+   "quote": "(see: context signals outrank context size)",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says context signals outrank context size."
+  },
+  {
+   "source": "silent recall decay",
+   "relation": "contrasts_with",
+   "target": "hard wall",
+   "quote": "Long-horizon agents fail two ways: a hard wall on smaller windows, or silent recall decay on large ones, and neither is cured by a bigger window.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets hard wall and silent recall decay as two failure modes."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": [],
+ "note_sha_before_style_rewrite": "f773e726f1acefcf"
+}

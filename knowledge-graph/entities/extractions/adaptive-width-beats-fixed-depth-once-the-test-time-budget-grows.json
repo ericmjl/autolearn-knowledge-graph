@@ -1,0 +1,154 @@
+{
+ "note": "adaptive-width-beats-fixed-depth-once-the-test-time-budget-grows",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "68f802c4f3c70c15",
+ "extracted_at": "2026-12-04T10:42:58-05:00",
+ "seconds": 422.7,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 6267,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "AB-MCTS",
+   "type": "Method",
+   "quote": "AB-MCTS reads an external score at every node, models the score distribution with a Bayesian posterior, and uses Thompson Sampling to decide whether to go wider (generate a new candidate) or go deeper (refine an existing one)."
+  },
+  {
+   "name": "Thompson Sampling",
+   "type": "Method",
+   "quote": "AB-MCTS reads an external score at every node, models the score distribution with a Bayesian posterior, and uses Thompson Sampling to decide whether to go wider (generate a new candidate) or go deeper (refine an existing one)."
+  },
+  {
+   "name": "Bayesian posterior",
+   "type": "Concept",
+   "quote": "AB-MCTS reads an external score at every node, models the score distribution with a Bayesian posterior, and uses Thompson Sampling to decide whether to go wider (generate a new candidate) or go deeper (refine an existing one)."
+  },
+  {
+   "name": "Code Contest",
+   "type": "Dataset",
+   "quote": "on Code Contest with GPT-4o and DeepSeek-V3 and on MLE-Bench"
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "on Code Contest with GPT-4o and DeepSeek-V3 and on MLE-Bench"
+  },
+  {
+   "name": "DeepSeek-V3",
+   "type": "Tool",
+   "quote": "on Code Contest with GPT-4o and DeepSeek-V3 and on MLE-Bench"
+  },
+  {
+   "name": "MLE-Bench",
+   "type": "Dataset",
+   "quote": "on Code Contest with GPT-4o and DeepSeek-V3 and on MLE-Bench"
+  },
+  {
+   "name": "AB-MCTS-A",
+   "type": "Method",
+   "quote": "The AB-MCTS-A variant (aggregating refinements under a CONT node, Beta prior for bounded scores) wins at larger budgets"
+  },
+  {
+   "name": "AB-MCTS-M",
+   "type": "Method",
+   "quote": "while AB-MCTS-M (a mixed-effects model per generated-and-refined group) converges faster on limited budgets"
+  },
+  {
+   "name": "FoT",
+   "type": "Method",
+   "quote": "This refines the FoT finding that diversity of reasoning trees beats deeper search in one tree."
+  },
+  {
+   "name": "fixed branching factor",
+   "type": "Concept",
+   "quote": "Both reject the same fixed branching factor: FoT by activating only the trees that produce valid outputs, AB-MCTS by letting each node choose GEN versus refine."
+  },
+  {
+   "name": "diversity of reasoning trees",
+   "type": "Concept",
+   "quote": "This refines the FoT finding that diversity of reasoning trees beats deeper search in one tree."
+  }
+ ],
+ "relations": [
+  {
+   "source": "AB-MCTS",
+   "relation": "uses",
+   "target": "Thompson Sampling",
+   "quote": "AB-MCTS reads an external score at every node, models the score distribution with a Bayesian posterior, and uses Thompson Sampling to decide whether to go wider (generate a new candidate) or go deeper (refine an existing one).",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says AB-MCTS \"uses Thompson Sampling\".",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "AB-MCTS",
+   "relation": "uses",
+   "target": "Bayesian posterior",
+   "quote": "AB-MCTS reads an external score at every node, models the score distribution with a Bayesian posterior, and uses Thompson Sampling to decide whether to go wider (generate a new candidate) or go deeper (refine an existing one).",
+   "verifier": "supported",
+   "verifier_reason": "Quote says AB-MCTS models score distribution \"with a Bayesian posterior\".",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GPT-4o",
+   "relation": "evaluated_on",
+   "target": "Code Contest",
+   "quote": "on Code Contest with GPT-4o and DeepSeek-V3 and on MLE-Bench",
+   "verifier": "supported",
+   "verifier_reason": "Quote places GPT-4o \"on Code Contest\", implying evaluation there."
+  },
+  {
+   "source": "DeepSeek-V3",
+   "relation": "evaluated_on",
+   "target": "Code Contest",
+   "quote": "on Code Contest with GPT-4o and DeepSeek-V3 and on MLE-Bench",
+   "verifier": "supported",
+   "verifier_reason": "Quote places DeepSeek-V3 \"on Code Contest\", implying evaluation there."
+  },
+  {
+   "source": "AB-MCTS-A",
+   "relation": "contrasts_with",
+   "target": "AB-MCTS-M",
+   "quote": "The AB-MCTS-A variant (aggregating refinements under a CONT node, Beta prior for bounded scores) wins at larger budgets, while AB-MCTS-M (a mixed-effects model per generated-and-refined group) converges faster on limited budgets.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets AB-MCTS-A and AB-MCTS-M against each other across budgets."
+  },
+  {
+   "source": "FoT",
+   "relation": "contrasts_with",
+   "target": "AB-MCTS",
+   "quote": "FoT buys diversity by growing the forest with sparsely activated subtrees and consensus-guided expert decision; AB-MCTS buys it node by node by making the branching factor an adaptive posterior, never a constant.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts FoT and AB-MCTS approaches to diversity."
+  },
+  {
+   "source": "AB-MCTS",
+   "relation": "contrasts_with",
+   "target": "fixed branching factor",
+   "quote": "AB-MCTS buys it node by node by making the branching factor an adaptive posterior, never a constant. Both reject the same fixed branching factor: FoT by activating only the trees that produce valid outputs, AB-MCTS by letting each node choose GEN versus refine.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says AB-MCTS rejects fixed branching factor, using adaptive posterior."
+  },
+  {
+   "source": "FoT",
+   "relation": "contrasts_with",
+   "target": "fixed branching factor",
+   "quote": "Both reject the same fixed branching factor: FoT by activating only the trees that produce valid outputs, AB-MCTS by letting each node choose GEN versus refine.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says FoT rejects fixed branching factor by activating valid trees."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,86 @@
+{
+ "note": "escalation-thresholds-come-from-measured-error-rates-per-score-band",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1313,
+ "completion_tokens": 1587,
+ "reasoning_tokens": 1229,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 49.4,
+ "completion_tokens_all": 1587,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Escalation thresholds",
+   "relation": "measured_by",
+   "target": "Error rate",
+   "verdict": "wrong_type",
+   "reason": "Quote says thresholds are set from measured error rates, not measured by them."
+  },
+  {
+   "id": 1,
+   "source": "Escalation thresholds",
+   "relation": "depends_on",
+   "target": "score band",
+   "verdict": "supported",
+   "reason": "Thresholds are set per score band from measured error rates."
+  },
+  {
+   "id": 2,
+   "source": "band mechanism",
+   "relation": "improves_on",
+   "target": "Jev",
+   "verdict": "supported",
+   "reason": "Band mechanism reaches 98.8% vs Jev alone at 89.1%."
+  },
+  {
+   "id": 3,
+   "source": "band mechanism",
+   "relation": "measured_by",
+   "target": "Accuracy",
+   "verdict": "supported",
+   "reason": "Band mechanism is reported at 98.8% accuracy."
+  },
+  {
+   "id": 4,
+   "source": "Jev",
+   "relation": "measured_by",
+   "target": "Accuracy",
+   "verdict": "supported",
+   "reason": "Jev alone is reported at 89.1% accuracy."
+  },
+  {
+   "id": 5,
+   "source": "Opus",
+   "relation": "measured_by",
+   "target": "Accuracy",
+   "verdict": "supported",
+   "reason": "Opus alone is reported at 95.1% accuracy."
+  },
+  {
+   "id": 6,
+   "source": "OpenRouter guide",
+   "relation": "uses",
+   "target": "Error rate",
+   "verdict": "supported",
+   "reason": "Guide prescribes placing cutoff where the error rate climbs."
+  },
+  {
+   "id": 7,
+   "source": "Per-task-type thresholds",
+   "relation": "contrasts_with",
+   "target": "global cutoff",
+   "verdict": "supported",
+   "reason": "Per-task-type thresholds are contrasted with one global cutoff."
+  },
+  {
+   "id": 8,
+   "source": "Jev",
+   "relation": "contrasts_with",
+   "target": "Opus",
+   "verdict": "supported",
+   "reason": "Jev and Opus are set against each other with accuracy scores."
+  }
+ ]
+}

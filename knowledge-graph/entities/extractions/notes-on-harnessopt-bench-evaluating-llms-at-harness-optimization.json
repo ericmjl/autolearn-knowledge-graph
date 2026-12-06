@@ -1,0 +1,113 @@
+{
+ "note": "notes-on-harnessopt-bench-evaluating-llms-at-harness-optimization",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7e59f3b2116ff89b",
+ "extracted_at": "2026-12-05T03:13:49-05:00",
+ "prompt_tokens": 1653,
+ "completion_tokens": 3060,
+ "reasoning_tokens": 2240,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 223.4,
+ "completion_tokens_all": 15060,
+ "entities": [
+  {
+   "name": "HarnessOpt-Bench",
+   "type": "Dataset",
+   "quote": "HarnessOpt-Bench is a benchmark for end-to-end harness optimization"
+  },
+  {
+   "name": "LLM optimizer",
+   "type": "Concept",
+   "quote": "an LLM optimizer with a coding harness edits a target agent's seed harness"
+  },
+  {
+   "name": "coding harness",
+   "type": "Tool",
+   "quote": "an LLM optimizer with a coding harness edits a target agent's seed harness"
+  },
+  {
+   "name": "fixed evaluation budget",
+   "type": "Concept",
+   "quote": "under a fixed evaluation budget"
+  },
+  {
+   "name": "held-out test partition",
+   "type": "Concept",
+   "quote": "on a held-out test partition that stays inaccessible throughout search"
+  },
+  {
+   "name": "normalized gain",
+   "type": "Metric",
+   "quote": "scored by normalized gain over the pinned seed"
+  },
+  {
+   "name": "shared harness",
+   "type": "Concept",
+   "quote": "the shared harness wins 11"
+  },
+  {
+   "name": "native harness",
+   "type": "Concept",
+   "quote": "the native harness wins 9"
+  }
+ ],
+ "relations": [
+  {
+   "source": "HarnessOpt-Bench",
+   "relation": "uses",
+   "target": "fixed evaluation budget",
+   "quote": "HarnessOpt-Bench is a benchmark for end-to-end harness optimization: an LLM optimizer with a coding harness edits a target agent's seed harness under a fixed evaluation budget, and its nominated candidate is scored by normalized gain over the pinned seed on a held-out test partition that stays inaccessible throughout search.",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes the optimization process under a fixed evaluation budget.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "HarnessOpt-Bench",
+   "relation": "measured_by",
+   "target": "normalized gain",
+   "quote": "HarnessOpt-Bench is a benchmark for end-to-end harness optimization: an LLM optimizer with a coding harness edits a target agent's seed harness under a fixed evaluation budget, and its nominated candidate is scored by normalized gain over the pinned seed on a held-out test partition that stays inaccessible throughout search.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says nominated candidate is scored by normalized gain."
+  },
+  {
+   "source": "LLM optimizer",
+   "relation": "uses",
+   "target": "coding harness",
+   "quote": "an LLM optimizer with a coding harness edits a target agent's seed harness",
+   "verifier": "supported",
+   "verifier_reason": "Quote says an LLM optimizer with a coding harness edits the seed harness.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "shared harness",
+   "relation": "contrasts_with",
+   "target": "native harness",
+   "quote": "Across the 20 model-task pairs evaluated under both conditions, the shared harness wins 11 and the native harness wins 9 with zero ties",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets shared and native harness against each other in wins."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "HarnessOpt-Bench",
+   "relation": "uses",
+   "target": "held-out test partition",
+   "quote": "HarnessOpt-Bench is a benchmark for end-to-end harness optimization: an LLM optimizer with a coding harness edits a target agent's seed harness under a fixed evaluation budget, and its nominated candidate is scored by normalized gain over the pinned seed on a held-out test partition that stays inaccessible throughout search.",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says scored on held-out test partition, i.e. evaluated_on, not uses."
+  }
+ ]
+}

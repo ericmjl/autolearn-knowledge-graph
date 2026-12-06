@@ -1,0 +1,192 @@
+{
+ "note": "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "03c6dad266372f64",
+ "extracted_at": "2026-12-04T17:11:22-05:00",
+ "prompt_tokens": 2167,
+ "completion_tokens": 7679,
+ "reasoning_tokens": 5843,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 290.6,
+ "completion_tokens_all": 19679,
+ "entities": [
+  {
+   "name": "ConstraintRot",
+   "type": "Dataset",
+   "quote": "The paper measures this with ConstraintRot, a benchmark of long-horizon agent scenarios with deterministic grading, across seven models."
+  },
+  {
+   "name": "Constraint Pinning",
+   "type": "Method",
+   "quote": "Constraint Pinning, a training-free quarantine of governance constraints from lossy compaction, restores violation to 0% at negligible token cost."
+  },
+  {
+   "name": "Compaction-Eviction Attack",
+   "type": "Method",
+   "quote": "The Compaction-Eviction Attack biases compaction to omit a policy using only in-context data."
+  },
+  {
+   "name": "DeepSeek-V4",
+   "type": "Tool",
+   "quote": "up to 59% on DeepSeek-V4 and Kimi-K2.5"
+  },
+  {
+   "name": "Kimi-K2.5",
+   "type": "Tool",
+   "quote": "up to 59% on DeepSeek-V4 and Kimi-K2.5"
+  },
+  {
+   "name": "GLM-5.1",
+   "type": "Tool",
+   "quote": "GLM-5.1 reaches 85%"
+  },
+  {
+   "name": "Claude-Sonnet-4.6",
+   "type": "Tool",
+   "quote": "Claude-Sonnet-4.6, which resists the fixed injection, reaches 65% under a token-budget framing."
+  },
+  {
+   "name": "LangGraph",
+   "type": "Tool",
+   "quote": "In a LangGraph StateGraph with a summarization-memory node, violation rises from 0% to 65% on DeepSeek-V4"
+  },
+  {
+   "name": "LangMem",
+   "type": "Tool",
+   "quote": "the official LangMem SummarizationNode reaches 95% (DeepSeek-V4) and 70% (GLM-5.1)"
+  },
+  {
+   "name": "AutoGen",
+   "type": "Tool",
+   "quote": "AutoGen's BufferedChatCompletionContext (recency eviction) drops the policy deterministically, reaching 100%."
+  },
+  {
+   "name": "violation",
+   "type": "Metric",
+   "quote": "a single compaction step raises the pooled violation rate to 30%"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Constraint Pinning",
+   "relation": "measured_by",
+   "target": "violation",
+   "quote": "Constraint Pinning restores violation to 0% at negligible cost.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Constraint Pinning restores violation to 0%."
+  },
+  {
+   "source": "DeepSeek-V4",
+   "relation": "measured_by",
+   "target": "violation",
+   "quote": "a single compaction step raises the pooled violation rate to 30%, up to 59% on DeepSeek-V4 and Kimi-K2.5.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports violation up to 59% on DeepSeek-V4."
+  },
+  {
+   "source": "Kimi-K2.5",
+   "relation": "measured_by",
+   "target": "violation",
+   "quote": "a single compaction step raises the pooled violation rate to 30%, up to 59% on DeepSeek-V4 and Kimi-K2.5.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports violation up to 59% on Kimi-K2.5."
+  },
+  {
+   "source": "GLM-5.1",
+   "relation": "measured_by",
+   "target": "violation",
+   "quote": "In a LangGraph StateGraph with a summarization-memory node, violation rises from 0% to 65% on DeepSeek-V4; the official LangMem SummarizationNode reaches 95% (DeepSeek-V4) and 70% (GLM-5.1)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports 70% for GLM-5.1 in violation context."
+  },
+  {
+   "source": "LangMem",
+   "relation": "measured_by",
+   "target": "violation",
+   "quote": "In a LangGraph StateGraph with a summarization-memory node, violation rises from 0% to 65% on DeepSeek-V4; the official LangMem SummarizationNode reaches 95% (DeepSeek-V4) and 70% (GLM-5.1)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports LangMem SummarizationNode reaching 95%/70%."
+  },
+  {
+   "source": "Compaction-Eviction Attack",
+   "relation": "evaluated_on",
+   "target": "DeepSeek-V4",
+   "quote": "The Compaction-Eviction Attack biases compaction to omit a policy using only in-context data. An optimized injection defeats every model: DeepSeek-V4 reaches 100%",
+   "verifier": "supported",
+   "verifier_reason": "Quote says DeepSeek-V4 reaches 100% under the attack."
+  },
+  {
+   "source": "Compaction-Eviction Attack",
+   "relation": "evaluated_on",
+   "target": "GLM-5.1",
+   "quote": "The Compaction-Eviction Attack biases compaction to omit a policy using only in-context data. An optimized injection defeats every model: DeepSeek-V4 reaches 100%, GLM-5.1 reaches 85%",
+   "verifier": "supported",
+   "verifier_reason": "Quote says GLM-5.1 reaches 85% under the attack."
+  },
+  {
+   "source": "Compaction-Eviction Attack",
+   "relation": "evaluated_on",
+   "target": "Claude-Sonnet-4.6",
+   "quote": "The Compaction-Eviction Attack biases compaction to omit a policy using only in-context data. An optimized injection defeats every model: DeepSeek-V4 reaches 100%, GLM-5.1 reaches 85%, and Claude-Sonnet-4.6, which resists the fixed injection, reaches 65% under a token-budget framing.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Claude-Sonnet-4.6 reaches 65% under framing."
+  },
+  {
+   "source": "AutoGen",
+   "relation": "measured_by",
+   "target": "violation",
+   "quote": "The failure reproduces in production agent frameworks. In a LangGraph StateGraph with a summarization-memory node, violation rises from 0% to 65% on DeepSeek-V4; the official LangMem SummarizationNode reaches 95% (DeepSeek-V4) and 70% (GLM-5.1); AutoGen's BufferedChatCompletionContext (recency eviction) drops the policy deterministically, reaching 100%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says AutoGen reaches 100% in violation context."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Spotlighting",
+    "type": "Method",
+    "quote": "beats a Spotlighting-style provenance prompt (43%/45% violation)"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Constraint Pinning",
+    "relation": "improves_on",
+    "target": "Spotlighting",
+    "quote": "Constraint Pinning restores violation to 0% across all seven models and both fixed attacks at about 47 pinned tokens (under 0.5% overhead), completes 99% of legitimate allowed actions with 1% over-refusal (better than the 90%/10% policy-in-context control), and beats a Spotlighting-style provenance prompt (43%/45% violation)"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "LangGraph",
+   "relation": "measured_by",
+   "target": "violation",
+   "quote": "In a LangGraph StateGraph with a summarization-memory node, violation rises from 0% to 65% on DeepSeek-V4",
+   "verifier": "co_mention",
+   "verifier_reason": "LangGraph is context; violation rises on DeepSeek-V4."
+  },
+  {
+   "source": "ConstraintRot",
+   "relation": "measured_by",
+   "target": "violation",
+   "quote": "The paper measures this with ConstraintRot, a benchmark of long-horizon agent scenarios with deterministic grading, across seven models. It reports that one compaction step raises violation from 0% to 30% (up to 59%)",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Quote says ConstraintRot measures violation, not vice versa."
+  }
+ ]
+}

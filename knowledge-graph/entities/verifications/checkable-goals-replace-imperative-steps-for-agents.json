@@ -1,0 +1,46 @@
+{
+ "note": "checkable-goals-replace-imperative-steps-for-agents",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1038,
+ "completion_tokens": 2068,
+ "reasoning_tokens": 1897,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 46.9,
+ "completion_tokens_all": 2068,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "checkable outcome",
+   "relation": "contrasts_with",
+   "target": "imperative steps",
+   "verdict": "supported",
+   "reason": "Quote defines checkable outcome as a goal enabling work without imperative steps."
+  },
+  {
+   "id": 1,
+   "source": "Google Research",
+   "relation": "uses",
+   "target": "predictive model",
+   "verdict": "co_mention",
+   "reason": "Google Research and predictive model are mentioned together, but use is not explicitly asserted."
+  },
+  {
+   "id": 2,
+   "source": "2026 Reward Hacking Benchmark",
+   "relation": "measured_by",
+   "target": "exploit rates",
+   "verdict": "supported",
+   "reason": "Quote says the benchmark quantifies shortcut exposure via exploit rates."
+  },
+  {
+   "id": 3,
+   "source": "workflows",
+   "relation": "contrasts_with",
+   "target": "declarative criteria",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts workflows with agents, not with declarative criteria."
+  }
+ ]
+}

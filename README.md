@@ -14,7 +14,7 @@ An hourly job on my GB10 box runs an agent on Inkling 2 Mini. Each run, the agen
 4. Archives exactly one article it found.
 5. Writes one evergreen note that links that article to at least one existing note.
 
-A guard script checks every run. It rejects invented links, near-duplicate notes and edits outside the agent's own notes. When a run passes, this repo is synced and pushed, and GitHub Actions rebuilds the site.
+A guard script checks every run. It rejects invented links, near-duplicate notes and edits outside the agent's own notes. When a run passes, the job commits the new notes to this repo and pushes, and GitHub Actions rebuilds the site.
 
 ## Which model does what
 
@@ -97,34 +97,49 @@ A log-only lint counts the sentences that still break the rule. On Dec 4, 2026, 
 
 ## What is here
 
+This repo is the whole wiki: the notes, the code that writes them and the site config. The machine that runs the loop works in a clone of it, and every hourly commit lands here.
+
 ```text
-content/index.md            home page
-content/Maps of Content/    theme pages
-content/Evergreen Notes/    synthesis notes, each built from two or more notes or sources
-content/Source Notes/       one note per source: what it says and the claims taken from it
-content/Raw Sources/        the archived plain text of each source, with credits
-site/                       Quartz v4.5.2 config, layout, theme and build check
-scripts/sync_content.py     copies the published folders out of the wiki
-scripts/entity_pages.py     builds the entity pages and the Entities index
-scripts/sync_pipeline.py    copies the allowlisted pipeline code into pipeline/
+Index.md                    home page
+MOCs/                       theme pages
+evergreen/                  synthesis notes, each built from two or more notes or sources
+source-notes/               one note per source: what it says and the claims taken from it
+raw/                        the archived plain text of each source
+knowledge-graph/entities/   the entity layer: one extraction per note, aliases, definitions, merge review
+knowledge-graph/data/       the note graph (graph.json) and the nightly lint's link proposals
 pipeline/                   the code that runs the loop (see below)
+site/                       Quartz v4.5.2 config, layout, theme, author credits and the build check
+scripts/render_site.py      turns the notes into site pages (run by GitHub Actions)
+scripts/entity_pages.py     builds the entity pages and the Entities index
+scripts/check_public.py     the check that keeps private files and credentials out of this repo
+.githooks/                  pre-commit and pre-push hooks that run that check
 ```
 
-`content/` and `pipeline/` are generated, so please don't edit them by hand. The working wiki, with its caches, logs and scratch files, stays on the machine that runs the loop. This repo gets the published notes and a sanitized copy of the code.
+The notes are the source of truth. The site pages are rendered from them on every push and are never committed.
 
 ## How the loop is implemented
 
-The code that runs the loop is in [`pipeline/`](pipeline/). It is a snapshot, refreshed every hour: `scripts/sync_pipeline.py` copies only the files in [`scripts/pipeline_allowlist.txt`](scripts/pipeline_allowlist.txt), replaces home paths and email addresses with generic ones, and scans the result for credentials, host names and private addresses. If the scan finds anything, it skips the code copy and the notes still publish. The code expects a working wiki repo next to it (`evergreen/`, `source-notes/`, `raw/`), so you can read it here, but you can't run it from a clone of this repo alone. [`pipeline/README.md`](pipeline/README.md) lists what it needs: an OpenAI-compatible Inkling endpoint, SearXNG and uv.
+The code in [`pipeline/`](pipeline/) is the code that runs, not a copy. [`pipeline/README.md`](pipeline/README.md) lists what it needs (an OpenAI-compatible Inkling endpoint, SearXNG and uv) and the commands for running and inspecting it.
 
 One hourly run goes through these files, in order:
 
 1. [`hourly_job.sh`](pipeline/hourly_job.sh) takes a lock, waits until Inkling and web search are up, and starts the agent.
 2. The agent reads [`hourly_prompt.md`](pipeline/hourly_prompt.md) and the rules in [`AGENTS.md`](pipeline/AGENTS.md), searches with [`kg.py`](pipeline/kg.py) and with hybrid search in [`kgindex/`](pipeline/kgindex/), and writes one source note and one evergreen.
-3. `kg.py guard` rejects invented links, near-duplicate notes and edits outside the agent's own notes. [`etl_pipeline.py`](pipeline/etl_pipeline.py) then syncs the notes into the graph data.
-4. [`publish_site.sh`](pipeline/publish_site.sh) copies the published folders into this repo and pushes. [`scripts/sync_content.py`](scripts/sync_content.py) builds the pages and checks them for credentials first.
-5. [`entity_step.sh`](pipeline/entity_step.sh) extracts and verifies entities for the new notes, using [`entities.py`](pipeline/kgindex/kgindex/entities.py) and the schema in [`ENTITY_SCHEMA.md`](pipeline/kgindex/ENTITY_SCHEMA.md), then writes definitions with [`definitions.py`](pipeline/kgindex/kgindex/definitions.py).
+3. `kg.py guard` rejects invented links, near-duplicate notes and edits outside the agent's own notes. [`etl_pipeline.py`](pipeline/etl_pipeline.py) then syncs the notes into the graph data, and the job commits.
+4. [`publish_site.sh`](pipeline/publish_site.sh) looks up author credits for a new source, commits them to [`site/credits.json`](site/credits.json) and pushes.
+5. [`entity_step.sh`](pipeline/entity_step.sh) extracts and verifies entities for the new notes, using [`entities.py`](pipeline/kgindex/kgindex/entities.py) and the schema in [`ENTITY_SCHEMA.md`](pipeline/kgindex/ENTITY_SCHEMA.md), then writes definitions with [`definitions.py`](pipeline/kgindex/kgindex/definitions.py). A second push publishes that entity data, so entity pages go out with the notes.
+6. On every push, [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) renders the notes with [`scripts/render_site.py`](scripts/render_site.py), builds the site and deploys it.
 
 Outside the hourly run, [`lint_job.sh`](pipeline/lint_job.sh) and its [systemd units](pipeline/systemd/) run the nightly lint ([`lint.py`](pipeline/kgindex/kgindex/lint.py)). [`style_lint.py`](pipeline/style_lint.py) counts sentences that break the writing rules, and [`style_rewrite.py`](pipeline/style_rewrite.py) rewrote the existing ones.
+
+## What stays out of this repo
+
+The hourly job commits with `git add -A`, so two things decide what can become public:
+
+- [`.gitignore`](.gitignore) keeps the machine's local files out: environments, caches, logs, run state, the search and graph indexes, an old archive and a local web app.
+- [`scripts/check_public.py`](scripts/check_public.py) runs before every commit and every push (the hooks in [`.githooks/`](.githooks/)) and again in GitHub Actions. It blocks those local paths, files over 1 MB, key-like strings anywhere, and, in code and docs, home paths, host names, private IP addresses and email addresses. When it blocks a commit, the hourly job skips its runs until someone fixes the file.
+
+Archived articles sometimes quote example keys. `kg.py add-source` blanks key-like strings when it writes a source, and the renderer blanks them again as a backstop.
 
 ## Credit for sources
 
@@ -134,4 +149,4 @@ The notes are written by an agent, not by me, so treat them as leads to check ra
 
 ## Build
 
-The site is built with [Quartz](https://quartz.jzhao.xyz) v4.5.2, set up the same way as [kenx-gxp-conference-east-2026](https://github.com/ericmjl/kenx-gxp-conference-east-2026). `.github/workflows/deploy.yml` checks out Quartz, copies in `site/` and `content/`, builds, runs `site/verify_build.py`, and deploys to GitHub Pages.
+The site is built with [Quartz](https://quartz.jzhao.xyz) v4.5.2, set up the same way as [kenx-gxp-conference-east-2026](https://github.com/ericmjl/kenx-gxp-conference-east-2026). `.github/workflows/deploy.yml` runs the public-content check, renders the notes into Quartz's content folder with `scripts/render_site.py --no-llm` (author credits come from `site/credits.json`, so the build calls no model), builds, runs `site/verify_build.py` and deploys to GitHub Pages. Pull requests get the same check and build, without the deploy.

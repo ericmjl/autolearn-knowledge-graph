@@ -1,0 +1,140 @@
+{
+ "note": "notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "042a8d536d3f5e11",
+ "extracted_at": "2026-12-05T06:30:01-05:00",
+ "prompt_tokens": 1882,
+ "completion_tokens": 4215,
+ "reasoning_tokens": 3000,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 79.3,
+ "completion_tokens_all": 4215,
+ "entities": [
+  {
+   "name": "Traverse",
+   "type": "Dataset",
+   "quote": "It builds Traverse, a human-verified benchmark of first-mistake localization"
+  },
+  {
+   "name": "Scout",
+   "type": "Tool",
+   "quote": "Scout, a 4B-parameter model trained on label-faithful trajectories with supervised fine-tuning then GRPO"
+  },
+  {
+   "name": "frontier judges",
+   "type": "Concept",
+   "quote": "Six frontier judges pinpoint the first mistake on only 7.2% to 26.8% of software-engineering runs"
+  },
+  {
+   "name": "GPT-5.5",
+   "type": "Tool",
+   "quote": "with a three-step tolerance, GPT-5.5 rises from 21.9% to 48.7% on SWE"
+  },
+  {
+   "name": "Terminal-Bench 2.0",
+   "type": "Dataset",
+   "quote": "raising Terminal-Bench 2.0 success from 81.8% to 90.2%"
+  },
+  {
+   "name": "SWE-Bench Verified",
+   "type": "Dataset",
+   "quote": "SWE-Bench Verified from 75.6% to 78.0%"
+  },
+  {
+   "name": "BixBench",
+   "type": "Dataset",
+   "quote": "BixBench from 50.1% to 53.2%"
+  },
+  {
+   "name": "supervised fine-tuning",
+   "type": "Method",
+   "quote": "trained on label-faithful trajectories with supervised fine-tuning then GRPO"
+  },
+  {
+   "name": "GRPO",
+   "type": "Method",
+   "quote": "trained on label-faithful trajectories with supervised fine-tuning then GRPO"
+  },
+  {
+   "name": "regex scan",
+   "type": "Method",
+   "quote": "a regex scan misses 77% of them"
+  },
+  {
+   "name": "first mistake",
+   "type": "Concept",
+   "quote": "Frontier judges cannot locate the first mistake."
+  },
+  {
+   "name": "silent failure",
+   "type": "Concept",
+   "quote": "Silent failure dominates."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Scout",
+   "relation": "uses",
+   "target": "supervised fine-tuning",
+   "quote": "Scout, a 4B-parameter model trained on label-faithful trajectories with supervised fine-tuning then GRPO",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Scout was trained with supervised fine-tuning.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Scout",
+   "relation": "uses",
+   "target": "GRPO",
+   "quote": "Scout, a 4B-parameter model trained on label-faithful trajectories with supervised fine-tuning then GRPO",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Scout was trained with GRPO after SFT.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Scout",
+   "relation": "improves_on",
+   "target": "frontier judges",
+   "quote": "Scout, a 4B-parameter model trained on label-faithful trajectories with supervised fine-tuning then GRPO, locates failure far better than the frontier judges",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Scout locates failure far better than frontier judges."
+  },
+  {
+   "source": "Scout",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.0",
+   "quote": "Scout, a 4B-parameter model trained on label-faithful trajectories with supervised fine-tuning then GRPO, locates failure far better than the frontier judges, transfers to unseen scientific discovery runs, and at test time selects the best of an agent's candidate trajectories, raising Terminal-Bench 2.0 success from 81.8% to 90.2%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Terminal-Bench 2.0 success raised from 81.8% to 90.2%."
+  },
+  {
+   "source": "Scout",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Verified",
+   "quote": "Scout, a 4B-parameter model trained on label-faithful trajectories with supervised fine-tuning then GRPO, locates failure far better than the frontier judges, transfers to unseen scientific discovery runs, and at test time selects the best of an agent's candidate trajectories, raising Terminal-Bench 2.0 success from 81.8% to 90.2%, SWE-Bench Verified from 75.6% to 78.0%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports SWE-Bench Verified raised from 75.6% to 78.0%."
+  },
+  {
+   "source": "Scout",
+   "relation": "evaluated_on",
+   "target": "BixBench",
+   "quote": "Scout, a 4B-parameter model trained on label-faithful trajectories with supervised fine-tuning then GRPO, locates failure far better than the frontier judges, transfers to unseen scientific discovery runs, and at test time selects the best of an agent's candidate trajectories, raising Terminal-Bench 2.0 success from 81.8% to 90.2%, SWE-Bench Verified from 75.6% to 78.0%, and BixBench from 50.1% to 53.2%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports BixBench raised from 50.1% to 53.2%."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

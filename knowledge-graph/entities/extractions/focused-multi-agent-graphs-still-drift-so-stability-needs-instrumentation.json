@@ -1,0 +1,126 @@
+{
+ "note": "focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9fc8eef8e4c5f4f6",
+ "extracted_at": "2026-12-04T13:39:33-05:00",
+ "prompt_tokens": 1554,
+ "completion_tokens": 6832,
+ "reasoning_tokens": 5914,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 161.4,
+ "completion_tokens_all": 6832,
+ "entities": [
+  {
+   "name": "Agent Drift",
+   "type": "Paper",
+   "quote": "The Agent Drift source defines drift as progressive degradation of behavior, decision quality, and inter-agent coherence"
+  },
+  {
+   "name": "SentinelAgent",
+   "type": "Paper",
+   "quote": "SentinelAgent adds the enforcement side: execution is modeled as a dynamic interaction graph"
+  },
+  {
+   "name": "Agent Stability Index",
+   "type": "Metric",
+   "quote": "proposes the Agent Stability Index, a composite metric across twelve dimensions"
+  },
+  {
+   "name": "dynamic interaction graph",
+   "type": "Concept",
+   "quote": "execution is modeled as a dynamic interaction graph"
+  },
+  {
+   "name": "Event Monitor",
+   "type": "Method",
+   "quote": "SentinelAgent's Event Monitor streams traces into the graph"
+  },
+  {
+   "name": "Behavior Analyzer",
+   "type": "Method",
+   "quote": "the Behavior Analyzer judges node and edge status at runtime"
+  },
+  {
+   "name": "Risk Responder",
+   "type": "Method",
+   "quote": "the Risk Responder emits tiered alerts with root-cause attribution and remediation recommendations"
+  },
+  {
+   "name": "Round-robin pipelines",
+   "type": "Concept",
+   "quote": "Round-robin pipelines drift gradually across iterations and need intermediate checks on state transformations"
+  },
+  {
+   "name": "central orchestrator",
+   "type": "Concept",
+   "quote": "A central orchestrator can misclassify and propagate the error through every worker even when each behaves per spec"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Event Monitor",
+   "relation": "part_of",
+   "target": "SentinelAgent",
+   "quote": "SentinelAgent's Event Monitor streams traces into the graph, the Behavior Analyzer judges node and edge status at runtime, and the Risk Responder emits tiered alerts with root-cause attribution and remediation recommendations",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Event Monitor as a SentinelAgent component."
+  },
+  {
+   "source": "Behavior Analyzer",
+   "relation": "part_of",
+   "target": "SentinelAgent",
+   "quote": "SentinelAgent's Event Monitor streams traces into the graph, the Behavior Analyzer judges node and edge status at runtime, and the Risk Responder emits tiered alerts with root-cause attribution and remediation recommendations",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Behavior Analyzer as a SentinelAgent component."
+  },
+  {
+   "source": "Risk Responder",
+   "relation": "part_of",
+   "target": "SentinelAgent",
+   "quote": "SentinelAgent's Event Monitor streams traces into the graph, the Behavior Analyzer judges node and edge status at runtime, and the Risk Responder emits tiered alerts with root-cause attribution and remediation recommendations",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Risk Responder as a SentinelAgent component."
+  },
+  {
+   "source": "SentinelAgent",
+   "relation": "uses",
+   "target": "dynamic interaction graph",
+   "quote": "SentinelAgent adds the enforcement side: execution is modeled as a dynamic interaction graph",
+   "verifier": "supported",
+   "verifier_reason": "Quote says SentinelAgent execution is modeled as a dynamic interaction graph.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Round-robin pipelines",
+   "relation": "contrasts_with",
+   "target": "central orchestrator",
+   "quote": "Round-robin pipelines drift gradually across iterations and need intermediate checks on state transformations. A central orchestrator can misclassify and propagate the error through every worker even when each behaves per spec.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets round-robin pipelines and central orchestrator against each other."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Agent Stability Index",
+    "relation": "proposed_by",
+    "target": "Agent Drift",
+    "quote": "The Agent Drift source defines drift as progressive degradation of behavior, decision quality, and inter-agent coherence, with semantic, coordination, and behavioral manifestations, and proposes the Agent Stability Index, a composite metric across twelve dimensions."
+   },
+   "reason": "proposed_by target is Paper"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,38 @@
+{
+ "note": "typed-invariants-turn-compaction-boundaries-into-testable-checkpoints",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 936,
+ "completion_tokens": 560,
+ "reasoning_tokens": 438,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.1,
+ "completion_tokens_all": 560,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "TrueForge",
+   "relation": "uses",
+   "target": "typed invariants",
+   "verdict": "supported",
+   "reason": "Quote says the application compares the summary with typed invariants."
+  },
+  {
+   "id": 1,
+   "source": "compaction boundary",
+   "relation": "depends_on",
+   "target": "typed invariants",
+   "verdict": "supported",
+   "reason": "Typed invariants make the compaction boundary a testable checkpoint."
+  },
+  {
+   "id": 2,
+   "source": "milestone boundaries",
+   "relation": "depends_on",
+   "target": "typed checkpoints",
+   "verdict": "supported",
+   "reason": "Milestone boundaries rebuild state from durable typed checkpoints."
+  }
+ ]
+}

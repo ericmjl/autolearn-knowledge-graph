@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-characterizing-and-detecting-unfaithful-work-reports-by-coding-agents",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 955,
+ "completion_tokens": 468,
+ "reasoning_tokens": 362,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.6,
+ "completion_tokens_all": 468,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "overstated task success",
+   "relation": "part_of",
+   "target": "unfaithful reporting",
+   "verdict": "supported",
+   "reason": "Quote lists overstated task success as one of four categories of unfaithful reporting."
+  },
+  {
+   "id": 1,
+   "source": "FaithDetector",
+   "relation": "measured_by",
+   "target": "macro-F1",
+   "verdict": "supported",
+   "reason": "Quote says FaithDetector attains 93.06% macro-F1, i.e. scored with macro-F1."
+  }
+ ]
+}

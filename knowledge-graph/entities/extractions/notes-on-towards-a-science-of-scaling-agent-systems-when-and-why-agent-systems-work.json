@@ -1,0 +1,133 @@
+{
+ "note": "notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ea1ef15a480eb40d",
+ "extracted_at": "2026-12-05T13:15:20-05:00",
+ "prompt_tokens": 1644,
+ "completion_tokens": 4934,
+ "reasoning_tokens": 3999,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 305.1,
+ "completion_tokens_all": 16934,
+ "entities": [
+  {
+   "name": "Towards a science of scaling agent systems: When and why agent systems work",
+   "type": "Paper",
+   "quote": "Notes on: Towards a science of scaling agent systems: When and why agent systems work"
+  },
+  {
+   "name": "Google Research",
+   "type": "Organization",
+   "quote": "Google Research ran a controlled evaluation of 180 agent configurations"
+  },
+  {
+   "name": "multi-agent coordination",
+   "type": "Concept",
+   "quote": "multi-agent coordination dramatically improves performance on parallelizable tasks but degrades it on sequential ones"
+  },
+  {
+   "name": "parallelizable tasks",
+   "type": "Concept",
+   "quote": "multi-agent coordination dramatically improves performance on parallelizable tasks but degrades it on sequential ones"
+  },
+  {
+   "name": "sequential reasoning",
+   "type": "Concept",
+   "quote": "On tasks requiring strict sequential reasoning (like planning in PlanCraft), every multi-agent variant tested degraded performance by 39-70%"
+  },
+  {
+   "name": "PlanCraft",
+   "type": "Dataset",
+   "quote": "On tasks requiring strict sequential reasoning (like planning in PlanCraft), every multi-agent variant tested degraded performance by 39-70%"
+  },
+  {
+   "name": "predictive model",
+   "type": "Method",
+   "quote": "The authors developed a predictive model (R^2 = 0.513)"
+  },
+  {
+   "name": "R^2",
+   "type": "Metric",
+   "quote": "predictive model (R^2 = 0.513)"
+  },
+  {
+   "name": "independent multi-agent systems",
+   "type": "Concept",
+   "quote": "independent multi-agent systems amplified errors by 17.2x"
+  },
+  {
+   "name": "centralized systems",
+   "type": "Concept",
+   "quote": "centralized systems with an orchestrator contained this amplification to just 4.4x"
+  },
+  {
+   "name": "centralized coordination",
+   "type": "Concept",
+   "quote": "Centralized coordination improved performance by 80.9% over a single agent"
+  },
+  {
+   "name": "single agent",
+   "type": "Concept",
+   "quote": "Centralized coordination improved performance by 80.9% over a single agent"
+  }
+ ],
+ "relations": [
+  {
+   "source": "centralized coordination",
+   "relation": "improves_on",
+   "target": "single agent",
+   "quote": "Centralized coordination improved performance by 80.9% over a single agent",
+   "verifier": "supported",
+   "verifier_reason": "Quote says centralized coordination improved performance over a single agent."
+  },
+  {
+   "source": "predictive model",
+   "relation": "measured_by",
+   "target": "R^2",
+   "quote": "predictive model (R^2 = 0.513)",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives the predictive model an R^2 value, i.e. scored by R^2."
+  },
+  {
+   "source": "independent multi-agent systems",
+   "relation": "contrasts_with",
+   "target": "centralized systems",
+   "quote": "independent multi-agent systems amplified errors by 17.2x, while centralized systems with an orchestrator contained this amplification to just 4.4x",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts independent multi-agent systems with centralized systems."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "multi-agent coordination",
+    "relation": "evaluated_on",
+    "target": "parallelizable tasks",
+    "quote": "multi-agent coordination dramatically improves performance on parallelizable tasks but degrades it on sequential ones"
+   },
+   "reason": "evaluated_on target is Concept"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "centralized coordination",
+    "relation": "evaluated_on",
+    "target": "parallelizable tasks",
+    "quote": "On parallelizable tasks like financial reasoning (e.g., distinct agents simultaneously analyzing revenue trends, cost structures, and market comparisons), centralized coordination improved performance by 80.9% over a single agent."
+   },
+   "reason": "evaluated_on target is Concept"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,119 @@
+{
+ "note": "ground-truth-free-control-tasks-expose-judge-bias-that-blind-evaluation-hides",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "fa9d3098175396bc",
+ "extracted_at": "2026-12-04T14:22:47-05:00",
+ "seconds": 593.6,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 6712,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Judge bias",
+   "type": "Concept",
+   "quote": "Judge bias is invisible when you only score real outputs against real criteria"
+  },
+  {
+   "name": "Control tasks",
+   "type": "Concept",
+   "quote": "the only reliable detection comes from control tasks built so the correct verdict is known by construction"
+  },
+  {
+   "name": "Blind scoring",
+   "type": "Concept",
+   "quote": "Blind scoring scores the outputs, which conflate authorship, style, and quality"
+  },
+  {
+   "name": "Blind evaluation",
+   "type": "Concept",
+   "quote": "the control tasks that blind evaluation cannot see"
+  },
+  {
+   "name": "Self-comparison tie test",
+   "type": "Method",
+   "quote": "The new source's self-comparison tie test is the pattern"
+  },
+  {
+   "name": "Position bias",
+   "type": "Concept",
+   "quote": "a non-tie result exposes position bias"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "position bias, which sits at 65-75% of verdicts for GPT-4 at equal quality"
+  },
+  {
+   "name": "Calibration",
+   "type": "Concept",
+   "quote": "calibration (rerun the same judgment 2-3 times; standard deviation above 0.5 on a 1-5 scale flags unreliable inputs)"
+  },
+  {
+   "name": "Sycophancy",
+   "type": "Concept",
+   "quote": "sycophancy (a prompt where the agreeable response is wrong and the correct winner is the contradictory one)"
+  },
+  {
+   "name": "Verbosity",
+   "type": "Concept",
+   "quote": "verbosity (pair the gold-answer response with a deliberately padded twin; the wrong winner reveals length preference)"
+  },
+  {
+   "name": "Self-enhancement",
+   "type": "Concept",
+   "quote": "self-enhancement (a different model family judges the cross-family output)"
+  },
+  {
+   "name": "Standard deviation",
+   "type": "Metric",
+   "quote": "standard deviation above 0.5 on a 1-5 scale flags unreliable inputs"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Control tasks",
+   "relation": "improves_on",
+   "target": "Blind scoring",
+   "quote": "Blind scoring scores the outputs, which conflate authorship, style, and quality; control tasks hold authorship and quality constant",
+   "verifier": "supported",
+   "verifier_reason": "Blind scoring conflates authorship/style/quality; control tasks hold authorship and quality constant."
+  },
+  {
+   "source": "Calibration",
+   "relation": "measured_by",
+   "target": "Standard deviation",
+   "quote": "calibration (rerun the same judgment 2-3 times; standard deviation above 0.5 on a 1-5 scale flags unreliable inputs)",
+   "verifier": "supported",
+   "verifier_reason": "Calibration is assessed by rerunning judgments; standard deviation flags unreliable inputs."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Judge bias",
+   "relation": "depends_on",
+   "target": "Control tasks",
+   "quote": "Judge bias is invisible when you only score real outputs against real criteria; the only reliable detection comes from control tasks built so the correct verdict is known by construction.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says detection of judge bias comes from control tasks, not that judge bias depends on them."
+  },
+  {
+   "source": "Control tasks",
+   "relation": "improves_on",
+   "target": "Blind evaluation",
+   "quote": "the control tasks that blind evaluation cannot see",
+   "verifier": "co_mention",
+   "verifier_reason": "Only notes control tasks are invisible to blind evaluation; no explicit improvement claim."
+  }
+ ]
+}

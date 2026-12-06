@@ -1,0 +1,123 @@
+{
+ "note": "notes-on-retrieval-augmented-generation-for-knowledge-intensive-nlp-tasks",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0dc9a31230b9c9f6",
+ "extracted_at": "2026-12-05T09:28:32-05:00",
+ "prompt_tokens": 1543,
+ "completion_tokens": 2579,
+ "reasoning_tokens": 1701,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 50.6,
+ "completion_tokens_all": 2579,
+ "entities": [
+  {
+   "name": "RAG",
+   "type": "Method",
+   "quote": "The source introduces retrieval-augmented generation (RAG), which combines a pre-trained parametric seq2seq model with a non-parametric memory"
+  },
+  {
+   "name": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+   "type": "Paper",
+   "quote": "Notes on: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks"
+  },
+  {
+   "name": "Wikipedia",
+   "type": "Dataset",
+   "quote": "a dense vector index of Wikipedia accessed through a pre-trained neural retriever"
+  },
+  {
+   "name": "parametric seq2seq models",
+   "type": "Concept",
+   "quote": "RAG outperforms parametric seq2seq models and task-specific retrieve-and-extract architectures."
+  },
+  {
+   "name": "task-specific retrieve-and-extract architectures",
+   "type": "Method",
+   "quote": "RAG outperforms parametric seq2seq models and task-specific retrieve-and-extract architectures."
+  },
+  {
+   "name": "open-domain QA tasks",
+   "type": "Concept",
+   "quote": "RAG sets state of the art on three open-domain QA tasks."
+  },
+  {
+   "name": "parametric-only seq2seq baseline",
+   "type": "Concept",
+   "quote": "For language generation tasks, RAG models generate more specific, diverse, and factual language than a state-of-the-art parametric-only seq2seq baseline."
+  },
+  {
+   "name": "pre-trained neural retriever",
+   "type": "Method",
+   "quote": "The index is accessed with a pre-trained neural retriever."
+  }
+ ],
+ "relations": [
+  {
+   "source": "RAG",
+   "relation": "uses",
+   "target": "Wikipedia",
+   "quote": "RAG models use a pre-trained seq2seq model as parametric memory and a dense vector index of Wikipedia as non-parametric memory.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says RAG uses a dense vector index of Wikipedia as non-parametric memory.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RAG",
+   "relation": "uses",
+   "target": "pre-trained neural retriever",
+   "quote": "RAG models use a pre-trained seq2seq model as parametric memory and a dense vector index of Wikipedia as non-parametric memory. The index is accessed with a pre-trained neural retriever.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the index is accessed with a pre-trained neural retriever.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RAG",
+   "relation": "improves_on",
+   "target": "parametric seq2seq models",
+   "quote": "RAG outperforms parametric seq2seq models and task-specific retrieve-and-extract architectures.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says RAG outperforms parametric seq2seq models."
+  },
+  {
+   "source": "RAG",
+   "relation": "improves_on",
+   "target": "task-specific retrieve-and-extract architectures",
+   "quote": "RAG outperforms parametric seq2seq models and task-specific retrieve-and-extract architectures.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says RAG outperforms task-specific retrieve-and-extract architectures."
+  },
+  {
+   "source": "RAG",
+   "relation": "contrasts_with",
+   "target": "parametric-only seq2seq baseline",
+   "quote": "For language generation tasks, RAG models generate more specific, diverse, and factual language than a state-of-the-art parametric-only seq2seq baseline.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts RAG's generation quality against a parametric-only seq2seq baseline."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "RAG",
+    "relation": "evaluated_on",
+    "target": "open-domain QA tasks",
+    "quote": "RAG sets state of the art on three open-domain QA tasks."
+   },
+   "reason": "evaluated_on target is Concept"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

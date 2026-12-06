@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-bench-benchmarking-ai-agents-for-the-real-world",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 959,
+ "completion_tokens": 727,
+ "reasoning_tokens": 554,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.8,
+ "completion_tokens_all": 727,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "𝜏-bench",
+   "relation": "proposed_by",
+   "target": "Sierra",
+   "verdict": "supported",
+   "reason": "Quote attributes 𝜏-bench to Sierra (\"Sierra's 𝜏-bench\")."
+  },
+  {
+   "id": 1,
+   "source": "pass^k",
+   "relation": "proposed_by",
+   "target": "Sierra",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Sierra introduces pass^k."
+  },
+  {
+   "id": 2,
+   "source": "GPT-4o",
+   "relation": "evaluated_on",
+   "target": "𝜏-retail",
+   "verdict": "supported",
+   "reason": "Quote reports GPT-4o performance on pass^8 in 𝜏-retail."
+  },
+  {
+   "id": 3,
+   "source": "Agent SDK",
+   "relation": "depends_on",
+   "target": "supervisory LM models",
+   "verdict": "supported",
+   "reason": "Quote says Agent SDK behavior is governed by supervisory LM models."
+  }
+ ]
+}

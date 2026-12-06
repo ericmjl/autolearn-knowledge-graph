@@ -1,0 +1,54 @@
+{
+ "note": "local-calibration-not-headline-accuracy-gates-sentence-level-grounding-judges",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1001,
+ "completion_tokens": 605,
+ "reasoning_tokens": 412,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.6,
+ "completion_tokens_all": 605,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "local calibration",
+   "relation": "contrasts_with",
+   "target": "headline accuracy",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts approved local calibration with headline accuracy."
+  },
+  {
+   "id": 1,
+   "source": "sentence-level grounding judge",
+   "relation": "depends_on",
+   "target": "local calibration",
+   "verdict": "supported",
+   "reason": "Local calibration is what lets the judge gate a release."
+  },
+  {
+   "id": 2,
+   "source": "calibration loop",
+   "relation": "part_of",
+   "target": "groundedness protocol",
+   "verdict": "supported",
+   "reason": "Calibration loop is identified as the mechanism from the groundedness protocol."
+  },
+  {
+   "id": 3,
+   "source": "LLM judge",
+   "relation": "depends_on",
+   "target": "token-similarity filter",
+   "verdict": "supported",
+   "reason": "Token-similarity filter feeds the separate LLM judge."
+  },
+  {
+   "id": 4,
+   "source": "LLM detector",
+   "relation": "depends_on",
+   "target": "Wilson intervals",
+   "verdict": "supported",
+   "reason": "Detector is an instrument only after clearing Wilson intervals."
+  }
+ ]
+}

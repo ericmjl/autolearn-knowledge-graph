@@ -1,0 +1,102 @@
+{
+ "note": "small-tuned-evaluators-carry-the-per-call-layer-tolerance-is-a-recall-number",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1395,
+ "completion_tokens": 2209,
+ "reasoning_tokens": 1752,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 43.5,
+ "completion_tokens_all": 2209,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "tuned evaluator",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "Quote gives recall 0.994 and says tuned evaluator wins outright."
+  },
+  {
+   "id": 1,
+   "source": "tuned evaluator",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote explicitly gives tuned evaluator's F1 (0.847)."
+  },
+  {
+   "id": 2,
+   "source": "tuned evaluator",
+   "relation": "improves_on",
+   "target": "frontier judge",
+   "verdict": "supported",
+   "reason": "Quote says tuned evaluator beats three of five frontier judges."
+  },
+  {
+   "id": 3,
+   "source": "tuned evaluator",
+   "relation": "contrasts_with",
+   "target": "GPT 6 Sol",
+   "verdict": "supported",
+   "reason": "Quote sets tuned evaluator's F1 against GPT 6 Sol's F1."
+  },
+  {
+   "id": 4,
+   "source": "tuned evaluator",
+   "relation": "contrasts_with",
+   "target": "Claude Opus 5.5",
+   "verdict": "supported",
+   "reason": "Quote compares tuned evaluator to Claude Opus 5.5."
+  },
+  {
+   "id": 5,
+   "source": "tolerance",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "Quote says tolerance is a recall number."
+  },
+  {
+   "id": 6,
+   "source": "tolerance",
+   "relation": "depends_on",
+   "target": "golden set",
+   "verdict": "supported",
+   "reason": "Quote says tolerance stays true only while re-measured on golden set."
+  },
+  {
+   "id": 7,
+   "source": "Splunk's Evaluation Engine",
+   "relation": "uses",
+   "target": "Eval-G1",
+   "verdict": "supported",
+   "reason": "Quote says Splunk's Evaluation Engine tunes Eval-G1 models."
+  },
+  {
+   "id": 8,
+   "source": "LLM-as-judge",
+   "relation": "contrasts_with",
+   "target": "traditional ML evals",
+   "verdict": "supported",
+   "reason": "Quote contrasts LLM-as-judge drift with traditional ML evals."
+  },
+  {
+   "id": 9,
+   "source": "Splunk's Evaluation Engine",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote says it caught leaked data at 0.958 F1."
+  },
+  {
+   "id": 10,
+   "source": "Eval-G1",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "co_mention",
+   "reason": "F1 is attributed to 'it', likely Splunk's Engine, not Eval-G1."
+  }
+ ]
+}

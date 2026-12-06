@@ -1,0 +1,137 @@
+{
+ "note": "per-call-judges-need-risk-calibrated-guardrails-not-just-cheap-evals",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9181ec6dde3546e1",
+ "extracted_at": "2026-12-05T17:21:17-05:00",
+ "prompt_tokens": 1617,
+ "completion_tokens": 7509,
+ "reasoning_tokens": 6390,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 140.0,
+ "completion_tokens_all": 7509,
+ "entities": [
+  {
+   "name": "per-call product-specific evaluation",
+   "type": "Concept",
+   "quote": "Per-call product-specific evaluation does not hold up in high-stakes deployments on cheap judges alone"
+  },
+  {
+   "name": "risk-calibrated guardrail layer",
+   "type": "Concept",
+   "quote": "so it must be paired with a risk-calibrated guardrail layer"
+  },
+  {
+   "name": "purpose-built small evaluator",
+   "type": "Method",
+   "quote": "The mechanism that makes per-transaction evals affordable is the purpose-built small evaluator"
+  },
+  {
+   "name": "Eugene Yan",
+   "type": "Person",
+   "quote": "The Eugene Yan source adds the calibrated-bar half"
+  },
+  {
+   "name": "calibrated-bar",
+   "type": "Concept",
+   "quote": "The Eugene Yan source adds the calibrated-bar half"
+  },
+  {
+   "name": "external-facing deployments",
+   "type": "Concept",
+   "quote": "In high-stakes, external-facing deployments (medical, financial)"
+  },
+  {
+   "name": "internal-facing deployments",
+   "type": "Concept",
+   "quote": "Internal-facing deployments accept a lower bar"
+  },
+  {
+   "name": "Voiceflow",
+   "type": "Organization",
+   "quote": "Voiceflow's harness caught a 10% intent-classification drop on a model upgrade"
+  },
+  {
+   "name": "Voiceflow's harness",
+   "type": "Tool",
+   "quote": "Voiceflow's harness caught a 10% intent-classification drop on a model upgrade"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "accuracy is too coarse (recall and precision across thresholds, ROC-AUC, PR-AUC, and distribution separation are the right metrics)"
+  },
+  {
+   "name": "ROC-AUC",
+   "type": "Metric",
+   "quote": "accuracy is too coarse (recall and precision across thresholds, ROC-AUC, PR-AUC, and distribution separation are the right metrics)"
+  },
+  {
+   "name": "100%-of-traffic evaluation",
+   "type": "Concept",
+   "quote": "even 100%-of-traffic evaluation misses the 5-10% factual inconsistency"
+  }
+ ],
+ "relations": [
+  {
+   "source": "per-call product-specific evaluation",
+   "relation": "depends_on",
+   "target": "risk-calibrated guardrail layer",
+   "quote": "Per-call product-specific evaluation does not hold up in high-stakes deployments on cheap judges alone: even 100%-of-traffic evaluation misses the 5-10% factual inconsistency that inheres in RAG and prompt-engineered systems, so it must be paired with a risk-calibrated guardrail layer.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says per-call evaluation must be paired with the guardrail layer."
+  },
+  {
+   "source": "100%-of-traffic evaluation",
+   "relation": "depends_on",
+   "target": "risk-calibrated guardrail layer",
+   "quote": "even 100%-of-traffic evaluation misses the 5-10% factual inconsistency that inheres in RAG and prompt-engineered systems, so it must be paired with a risk-calibrated guardrail layer",
+   "verifier": "supported",
+   "verifier_reason": "Quote says 100%-of-traffic evaluation must be paired with the guardrail layer."
+  },
+  {
+   "source": "calibrated-bar",
+   "relation": "proposed_by",
+   "target": "Eugene Yan",
+   "quote": "The Eugene Yan source adds the calibrated-bar half",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the Eugene Yan source adds the calibrated-bar half."
+  },
+  {
+   "source": "external-facing deployments",
+   "relation": "contrasts_with",
+   "target": "internal-facing deployments",
+   "quote": "In high-stakes, external-facing deployments (medical, financial) the false negative on a miss matters more than the judge cost, so the bar must be set high and a guardrail must catch the residual low-margin failures. Internal-facing deployments accept a lower bar",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets external-facing and internal-facing deployments against different bars."
+  },
+  {
+   "source": "accuracy",
+   "relation": "contrasts_with",
+   "target": "ROC-AUC",
+   "quote": "accuracy is too coarse (recall and precision across thresholds, ROC-AUC, PR-AUC, and distribution separation are the right metrics)",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts coarse accuracy with ROC-AUC as the right metric."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Voiceflow",
+   "relation": "uses",
+   "target": "Voiceflow's harness",
+   "quote": "Voiceflow's harness caught a 10% intent-classification drop on a model upgrade",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions Voiceflow's harness catching a drop, not Voiceflow using it."
+  }
+ ]
+}

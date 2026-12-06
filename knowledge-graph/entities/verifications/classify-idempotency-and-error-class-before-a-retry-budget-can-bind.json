@@ -1,0 +1,38 @@
+{
+ "note": "classify-idempotency-and-error-class-before-a-retry-budget-can-bind",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 945,
+ "completion_tokens": 477,
+ "reasoning_tokens": 352,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.5,
+ "completion_tokens_all": 477,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "retry budget",
+   "relation": "contrasts_with",
+   "target": "classification gate",
+   "verdict": "supported",
+   "reason": "Quote sets retry budget and classification gate against different bounds."
+  },
+  {
+   "id": 1,
+   "source": "dead-letter queue",
+   "relation": "uses",
+   "target": "error class",
+   "verdict": "co_mention",
+   "reason": "Error class is mentioned as parked with failures, not used by queue."
+  },
+  {
+   "id": 2,
+   "source": "failure budget",
+   "relation": "contrasts_with",
+   "target": "execution wrapper",
+   "verdict": "supported",
+   "reason": "Quote contrasts tool budgets in wrapper with task failure budget."
+  }
+ ]
+}

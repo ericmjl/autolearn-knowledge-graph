@@ -1,0 +1,54 @@
+{
+ "note": "hybrid-retrieval-is-the-first-line-defense-against-rag-poisoning",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1116,
+ "completion_tokens": 842,
+ "reasoning_tokens": 636,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.1,
+ "completion_tokens_all": 842,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "hybrid BM25 + vector retriever",
+   "relation": "improves_on",
+   "target": "pure vector retrieval",
+   "verdict": "supported",
+   "reason": "Quote says hybrid retriever cuts attack success, outperforming pure vector retrieval."
+  },
+  {
+   "id": 1,
+   "source": "hybrid BM25 + vector retriever",
+   "relation": "measured_by",
+   "target": "attack success",
+   "verdict": "supported",
+   "reason": "Quote reports attack success reduction for the hybrid retriever."
+  },
+  {
+   "id": 2,
+   "source": "Claude Sonnet 4.6",
+   "relation": "measured_by",
+   "target": "safety violations",
+   "verdict": "supported",
+   "reason": "Quote reports Claude Sonnet 4.6's safety-violation rate."
+  },
+  {
+   "id": 3,
+   "source": "Claude Sonnet 4.6",
+   "relation": "contrasts_with",
+   "target": "GPT-5.3",
+   "verdict": "supported",
+   "reason": "Quote sets Claude Sonnet 4.6 and GPT-5.3 against each other."
+  },
+  {
+   "id": 4,
+   "source": "joint sparse + dense optimization",
+   "relation": "contrasts_with",
+   "target": "hybrid retrieval",
+   "verdict": "supported",
+   "reason": "Quote compares joint sparse+dense optimization with hybrid retrieval."
+  }
+ ]
+}

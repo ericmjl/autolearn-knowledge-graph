@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-paper-page-trace-a-unified-rollout-budget-allocation-framework-for-efficient-agentic",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1148,
+ "completion_tokens": 1158,
+ "reasoning_tokens": 850,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.9,
+ "completion_tokens_all": 1158,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "prefix-level scoring",
+   "relation": "improves_on",
+   "target": "prompt-only scoring",
+   "verdict": "co_mention",
+   "reason": "Quote says prefix-level scoring is at least as informative, not clearly better."
+  },
+  {
+   "id": 1,
+   "source": "TRACE",
+   "relation": "evaluated_on",
+   "target": "Multi-Hop QA",
+   "verdict": "supported",
+   "reason": "Quote states TRACE improves accuracy across Multi-Hop QA."
+  },
+  {
+   "id": 2,
+   "source": "TRACE",
+   "relation": "evaluated_on",
+   "target": "Mathematical Reasoning",
+   "verdict": "supported",
+   "reason": "Quote states TRACE improves accuracy across Mathematical Reasoning."
+  },
+  {
+   "id": 3,
+   "source": "TRACE",
+   "relation": "evaluated_on",
+   "target": "Function Calling",
+   "verdict": "supported",
+   "reason": "Quote states TRACE improves accuracy across Function Calling."
+  },
+  {
+   "id": 4,
+   "source": "TRACE",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote says TRACE improves accuracy, indicating accuracy as the measure."
+  },
+  {
+   "id": 5,
+   "source": "TRACE",
+   "relation": "improves_on",
+   "target": "competitive baselines",
+   "verdict": "supported",
+   "reason": "Quote says TRACE improves over competitive baselines."
+  },
+  {
+   "id": 6,
+   "source": "Qwen3-14B",
+   "relation": "evaluated_on",
+   "target": "Multi-Hop QA",
+   "verdict": "supported",
+   "reason": "Quote gives points for Qwen3-14B on Multi-Hop QA."
+  },
+  {
+   "id": 7,
+   "source": "Qwen3-14B",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "co_mention",
+   "reason": "Accuracy is tied to TRACE, not to Qwen3-14B."
+  }
+ ]
+}

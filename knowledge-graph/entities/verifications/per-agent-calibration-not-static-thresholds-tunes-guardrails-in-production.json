@@ -1,0 +1,70 @@
+{
+ "note": "per-agent-calibration-not-static-thresholds-tunes-guardrails-in-production",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1160,
+ "completion_tokens": 966,
+ "reasoning_tokens": 688,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.9,
+ "completion_tokens_all": 966,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Risk-calibrated guardrails",
+   "relation": "depends_on",
+   "target": "Per-agent calibration",
+   "verdict": "supported",
+   "reason": "Quote says per-agent calibration is what makes guardrails hold up."
+  },
+  {
+   "id": 1,
+   "source": "Per-agent calibration",
+   "relation": "contrasts_with",
+   "target": "Static thresholds",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts per-agent calibration with static thresholds."
+  },
+  {
+   "id": 2,
+   "source": "Shadow-mode deployment",
+   "relation": "part_of",
+   "target": "Closed loop",
+   "verdict": "supported",
+   "reason": "Shadow-mode deployment is listed as part of the closed loop."
+  },
+  {
+   "id": 3,
+   "source": "Traffic replay",
+   "relation": "part_of",
+   "target": "Closed loop",
+   "verdict": "supported",
+   "reason": "Traffic replay is listed as part of the closed loop."
+  },
+  {
+   "id": 4,
+   "source": "Registry-AI Guard-runtime-hook split",
+   "relation": "proposed_by",
+   "target": "Uber",
+   "verdict": "supported",
+   "reason": "Uber is said to add the Registry-AI Guard-runtime-hook split."
+  },
+  {
+   "id": 5,
+   "source": "Continuous-assurance loop",
+   "relation": "proposed_by",
+   "target": "Uber",
+   "verdict": "supported",
+   "reason": "Uber is said to add the continuous-assurance loop."
+  },
+  {
+   "id": 6,
+   "source": "Small judge",
+   "relation": "contrasts_with",
+   "target": "5-10% factual inconsistency",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts affordable evaluation with missed factual inconsistency, not the judge itself."
+  }
+ ]
+}

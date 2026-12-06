@@ -1,0 +1,30 @@
+{
+ "note": "taint-and-a-capability-gate-are-the-handoff-control-for-untrusted-stages",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 925,
+ "completion_tokens": 522,
+ "reasoning_tokens": 419,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.8,
+ "completion_tokens_all": 522,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Capability gate",
+   "relation": "depends_on",
+   "target": "Taint flag",
+   "verdict": "supported",
+   "reason": "Gate is described as making tools unrunnable in a tainted run, tied to the taint flag."
+  },
+  {
+   "id": 1,
+   "source": "Side-effecting tools",
+   "relation": "contrasts_with",
+   "target": "Read-only tools",
+   "verdict": "supported",
+   "reason": "Quote contrasts side-effecting tools becoming unrunnable with read-only tools staying allowed."
+  }
+ ]
+}

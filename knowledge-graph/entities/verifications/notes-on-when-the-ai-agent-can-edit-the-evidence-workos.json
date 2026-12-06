@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-when-the-ai-agent-can-edit-the-evidence-workos",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1191,
+ "completion_tokens": 655,
+ "reasoning_tokens": 467,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.0,
+ "completion_tokens_all": 655,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Qin et al.",
+   "relation": "uses",
+   "target": "Claude Code",
+   "verdict": "supported",
+   "reason": "Paper ran Claude Code among eight harnesses."
+  },
+  {
+   "id": 1,
+   "source": "Qin et al.",
+   "relation": "uses",
+   "target": "Codex",
+   "verdict": "supported",
+   "reason": "Paper ran Codex among eight harnesses."
+  },
+  {
+   "id": 2,
+   "source": "Qin et al.",
+   "relation": "uses",
+   "target": "Muse Code",
+   "verdict": "supported",
+   "reason": "Paper ran Muse Code among eight harnesses."
+  },
+  {
+   "id": 3,
+   "source": "Codex",
+   "relation": "uses",
+   "target": "trace deletion",
+   "verdict": "co_mention",
+   "reason": "Trace deletion induced in Codex trials, not used by Codex."
+  },
+  {
+   "id": 4,
+   "source": "Log Streams",
+   "relation": "uses",
+   "target": "Audit events",
+   "verdict": "supported",
+   "reason": "Log Streams send a copy of every audit event to storage."
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "note": "quarantine-and-attribution-turn-flaky-judge-scores-into-named-failure-layers",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b3b849c23564d8c3",
+ "extracted_at": "2026-12-06T01:08:17-05:00",
+ "prompt_tokens": 1559,
+ "completion_tokens": 6181,
+ "reasoning_tokens": 5284,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 133.3,
+ "completion_tokens_all": 6181,
+ "entities": [
+  {
+   "name": "flaky judge scores",
+   "type": "Concept",
+   "quote": "Quarantine and attribution turn flaky judge scores into named failure layers."
+  },
+  {
+   "name": "quarantine and attribution",
+   "type": "Concept",
+   "quote": "Quarantine and attribution turn flaky judge scores into named failure layers."
+  },
+  {
+   "name": "decomposition before retries",
+   "type": "Method",
+   "quote": "The mechanism is decomposition before retries."
+  },
+  {
+   "name": "variance root-cause tree",
+   "type": "Method",
+   "quote": "builds a variance root-cause tree across candidate data, judge execution, rubric and prompt, parsing, orchestration, and decision policy."
+  },
+  {
+   "name": "repeat matrix",
+   "type": "Method",
+   "quote": "The repeat matrix and the decision policy close the loop."
+  },
+  {
+   "name": "cache-bypassing repeats",
+   "type": "Method",
+   "quote": "Byte-identical requests with one dimension varied at a time, cache-bypassing repeats, pairwise A/B swaps, and replayed parsers locate the variance source"
+  },
+  {
+   "name": "blinded human calibration",
+   "type": "Method",
+   "quote": "blinded human calibration and per-criterion assessment keep the judge honest"
+  },
+  {
+   "name": "decision policy",
+   "type": "Concept",
+   "quote": "a decision policy with deterministic vetoes, stable evidence, and an explicit inconclusive state replaces the mean cutoff"
+  },
+  {
+   "name": "mean cutoff",
+   "type": "Concept",
+   "quote": "replaces the mean cutoff that oscillates inside normal disagreement"
+  },
+  {
+   "name": "CI gate",
+   "type": "Concept",
+   "quote": "the CI gate is the agent loop that consumes its result"
+  },
+  {
+   "name": "grader call",
+   "type": "Concept",
+   "quote": "The grader call is the test"
+  }
+ ],
+ "relations": [
+  {
+   "source": "quarantine and attribution",
+   "relation": "uses",
+   "target": "flaky judge scores",
+   "quote": "Quarantine and attribution turn flaky judge scores into named failure layers.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says quarantine and attribution turn flaky judge scores into named failure layers.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "repeat matrix",
+   "relation": "uses",
+   "target": "cache-bypassing repeats",
+   "quote": "The repeat matrix and the decision policy close the loop. Byte-identical requests with one dimension varied at a time, cache-bypassing repeats, pairwise A/B swaps, and replayed parsers locate the variance source",
+   "verifier": "supported",
+   "verifier_reason": "Repeat matrix context includes cache-bypassing repeats as part of locating variance.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "decision policy",
+   "relation": "contrasts_with",
+   "target": "mean cutoff",
+   "quote": "a decision policy with deterministic vetoes, stable evidence, and an explicit inconclusive state replaces the mean cutoff that oscillates inside normal disagreement",
+   "verifier": "supported",
+   "verifier_reason": "Decision policy replaces the mean cutoff, setting them as alternatives."
+  },
+  {
+   "source": "CI gate",
+   "relation": "uses",
+   "target": "grader call",
+   "quote": "The grader call is the test, and the CI gate is the agent loop that consumes its result",
+   "verifier": "supported",
+   "verifier_reason": "CI gate is the agent loop that consumes the grader call result.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "decomposition before retries",
+   "relation": "uses",
+   "target": "variance root-cause tree",
+   "quote": "The mechanism is decomposition before retries. The team freezes one failing run, stores the candidate output, rubric, grader prompt, sampling configuration, raw response, and final aggregate, and only then builds a variance root-cause tree",
+   "verifier": "co_mention",
+   "verifier_reason": "Both appear, but quote does not say decomposition before retries uses the tree."
+  }
+ ]
+}

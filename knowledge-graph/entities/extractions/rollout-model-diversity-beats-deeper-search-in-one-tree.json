@@ -1,0 +1,160 @@
+{
+ "note": "rollout-model-diversity-beats-deeper-search-in-one-tree",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7db34da86669cc39",
+ "extracted_at": "2026-12-05T19:51:05-05:00",
+ "prompt_tokens": 1780,
+ "completion_tokens": 5588,
+ "reasoning_tokens": 4449,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 83.8,
+ "completion_tokens_all": 5588,
+ "entities": [
+  {
+   "name": "diversity",
+   "type": "Concept",
+   "quote": "Diversity beats depth at the agent level too"
+  },
+  {
+   "name": "Beam-Search",
+   "type": "Method",
+   "quote": "Beam-Search reaches 56.97"
+  },
+  {
+   "name": "DVTS",
+   "type": "Method",
+   "quote": "DVTS 55.76 against a 55.76 baseline"
+  },
+  {
+   "name": "Best-of-N",
+   "type": "Method",
+   "quote": "Best-of-N reaches 63.03"
+  },
+  {
+   "name": "BoN-wise",
+   "type": "Method",
+   "quote": "BoN-wise reaches 38.46"
+  },
+  {
+   "name": "GPT-4.1",
+   "type": "Tool",
+   "quote": "pass@4 with GPT-4.1 mixed"
+  },
+  {
+   "name": "Claude-3-5",
+   "type": "Tool",
+   "quote": "GPT-4.1 mixed with Claude-3-5"
+  },
+  {
+   "name": "GAIA",
+   "type": "Dataset",
+   "quote": "on the hardest GAIA level"
+  },
+  {
+   "name": "pass@4",
+   "type": "Metric",
+   "quote": "pass@4 with GPT-4.1 mixed"
+  },
+  {
+   "name": "list-wise selection",
+   "type": "Method",
+   "quote": "list-wise selection beats scoring and voting"
+  },
+  {
+   "name": "verifier",
+   "type": "Concept",
+   "quote": "the verifier it leans on"
+  },
+  {
+   "name": "voting",
+   "type": "Method",
+   "quote": "list-wise selection beats scoring and voting"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Best-of-N",
+   "relation": "improves_on",
+   "target": "Beam-Search",
+   "quote": "Beam-Search reaches 56.97 and DVTS 55.76 against a 55.76 baseline, because their exploration still leans on verifier signal accuracy, while Best-of-N reaches 63.03",
+   "verifier": "supported",
+   "verifier_reason": "Best-of-N reaches 63.03 vs Beam-Search 56.97."
+  },
+  {
+   "source": "DVTS",
+   "relation": "evaluated_on",
+   "target": "GAIA",
+   "quote": "DVTS fails on GAIA not because diversity is worthless but because the verifier it leans on is not reliable enough to steer it",
+   "verifier": "supported",
+   "verifier_reason": "Quote states DVTS fails on GAIA."
+  },
+  {
+   "source": "Best-of-N",
+   "relation": "evaluated_on",
+   "target": "GAIA",
+   "quote": "Best-of-N reaches 63.03 and BoN-wise reaches 38.46 on the hardest GAIA level",
+   "verifier": "supported",
+   "verifier_reason": "Best-of-N reaches 63.03 on hardest GAIA level."
+  },
+  {
+   "source": "BoN-wise",
+   "relation": "evaluated_on",
+   "target": "GAIA",
+   "quote": "Best-of-N reaches 63.03 and BoN-wise reaches 38.46 on the hardest GAIA level",
+   "verifier": "supported",
+   "verifier_reason": "BoN-wise reaches 38.46 on hardest GAIA level."
+  },
+  {
+   "source": "GPT-4.1",
+   "relation": "measured_by",
+   "target": "pass@4",
+   "quote": "pass@4 with GPT-4.1 mixed with Claude-3-5, Gemini-2.5-Pro and Claude-3-7 reaches 74.55",
+   "verifier": "supported",
+   "verifier_reason": "pass@4 with GPT-4.1 mixed reaches 74.55."
+  },
+  {
+   "source": "Claude-3-5",
+   "relation": "measured_by",
+   "target": "pass@4",
+   "quote": "pass@4 with GPT-4.1 mixed with Claude-3-5, Gemini-2.5-Pro and Claude-3-7 reaches 74.55",
+   "verifier": "supported",
+   "verifier_reason": "Claude-3-5 is mixed in pass@4 reaching 74.55."
+  },
+  {
+   "source": "list-wise selection",
+   "relation": "improves_on",
+   "target": "voting",
+   "quote": "list-wise selection beats scoring and voting",
+   "verifier": "supported",
+   "verifier_reason": "Quote says list-wise selection beats voting."
+  },
+  {
+   "source": "DVTS",
+   "relation": "depends_on",
+   "target": "verifier",
+   "quote": "DVTS fails on GAIA not because diversity is worthless but because the verifier it leans on is not reliable enough to steer it",
+   "verifier": "supported",
+   "verifier_reason": "DVTS leans on the verifier."
+  },
+  {
+   "source": "Beam-Search",
+   "relation": "depends_on",
+   "target": "verifier",
+   "quote": "DVTS fails on GAIA not because diversity is worthless but because the verifier it leans on is not reliable enough to steer it, which is also why Beam-Search stalls",
+   "verifier": "supported",
+   "verifier_reason": "Beam-Search stalls because verifier is unreliable."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

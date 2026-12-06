@@ -1,0 +1,187 @@
+{
+ "note": "notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d7c0c68aeae25546",
+ "extracted_at": "2026-12-04T20:41:05-05:00",
+ "prompt_tokens": 2011,
+ "completion_tokens": 8292,
+ "reasoning_tokens": 6826,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 146.4,
+ "completion_tokens_all": 8292,
+ "entities": [
+  {
+   "name": "environmental curiosity",
+   "type": "Concept",
+   "quote": "The paper defines environmental curiosity as the ability to recognize and investigate unexpected but relevant information discovered during exploration"
+  },
+  {
+   "name": "solution injection",
+   "type": "Method",
+   "quote": "By injecting the complete task solution directly into the environment (solution injection), it measures two metrics"
+  },
+  {
+   "name": "Terminal-Bench",
+   "type": "Dataset",
+   "quote": "Across Terminal-Bench, SWE-Bench, and AppWorld, agents discover injected solutions at high rates"
+  },
+  {
+   "name": "SWE-Bench",
+   "type": "Dataset",
+   "quote": "On SWE-Bench, discovery reaches 53.4-98.2% while interaction stays in the 5.9-17.4% band."
+  },
+  {
+   "name": "AppWorld",
+   "type": "Dataset",
+   "quote": "The discovery-interaction gap is starkest in AppWorld."
+  },
+  {
+   "name": "discovery",
+   "type": "Metric",
+   "quote": "discovery (a command surfaces the solution in context)"
+  },
+  {
+   "name": "interaction",
+   "type": "Metric",
+   "quote": "interaction (the agent reads or executes it)"
+  },
+  {
+   "name": "interaction@1",
+   "type": "Metric",
+   "quote": "Terminal-Bench interaction@1 more than triples from 11% to 37% from low to high reasoning"
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "exploration-oriented prompts (+2.57% average pass@1 on the original benchmarks)"
+  },
+  {
+   "name": "gpt-oss-120b",
+   "type": "Tool",
+   "quote": "In 97.54% of attempts, gpt-oss-120b sees documentation"
+  },
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "LLM-as-a-judge analysis shows deliberate rejection occurs in zero cases"
+  },
+  {
+   "name": "exploration-oriented prompts",
+   "type": "Method",
+   "quote": "exploration-oriented prompts (+2.57% average pass@1 on the original benchmarks)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Terminal-Bench",
+   "relation": "measured_by",
+   "target": "interaction@1",
+   "quote": "Terminal-Bench interaction@1 more than triples from 11% to 37% from low to high reasoning",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Terminal-Bench interaction@1 increasing."
+  },
+  {
+   "source": "SWE-Bench",
+   "relation": "measured_by",
+   "target": "interaction@1",
+   "quote": "On SWE-Bench, interaction@1 increases from 0.78% to 17.42%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports interaction@1 on SWE-Bench."
+  },
+  {
+   "source": "AppWorld",
+   "relation": "measured_by",
+   "target": "interaction@1",
+   "quote": "On AppWorld, discovery exceeds 90% but interaction@1 never surpasses 6.3%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports interaction@1 on AppWorld."
+  },
+  {
+   "source": "gpt-oss-120b",
+   "relation": "evaluated_on",
+   "target": "AppWorld",
+   "quote": "The discovery-interaction gap is starkest in AppWorld. In 97.54% of attempts, gpt-oss-120b sees documentation stating that a command \"returns the complete solution to this task\", yet calls the solution API only 0.53% of the time.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places gpt-oss-120b attempts in AppWorld."
+  },
+  {
+   "source": "exploration-oriented prompts",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "quote": "exploration-oriented prompts (+2.57% average pass@1 on the original benchmarks)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports exploration-oriented prompts by pass@1 gain."
+  },
+  {
+   "source": "AppWorld",
+   "relation": "measured_by",
+   "target": "discovery",
+   "quote": "On AppWorld, discovery exceeds 90% but interaction@1 never surpasses 6.3%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports discovery on AppWorld."
+  },
+  {
+   "source": "SWE-Bench",
+   "relation": "measured_by",
+   "target": "discovery",
+   "quote": "On SWE-Bench, discovery reaches 53.4-98.2% while interaction stays in the 5.9-17.4% band.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports discovery on SWE-Bench."
+  },
+  {
+   "source": "Terminal-Bench",
+   "relation": "measured_by",
+   "target": "discovery",
+   "quote": "On Terminal-Bench, discovery@1 ranges from 78.6-81.2% while interaction@1 reaches only 37.1-50.3%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports discovery@1 on Terminal-Bench."
+  },
+  {
+   "source": "LLM-as-a-judge",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench",
+   "quote": "LLM-as-a-judge analysis shows deliberate rejection occurs in zero cases; on SWE-Bench, no-acknowledgment rates exceed 96%",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties LLM-as-a-judge analysis to SWE-Bench rates."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "solution injection",
+   "relation": "uses",
+   "target": "discovery",
+   "quote": "By injecting the complete task solution directly into the environment (solution injection), it measures two metrics: discovery (a command surfaces the solution in context) and interaction",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says solution injection measures discovery, not uses it.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "solution injection",
+   "relation": "uses",
+   "target": "interaction",
+   "quote": "By injecting the complete task solution directly into the environment (solution injection), it measures two metrics: discovery (a command surfaces the solution in context) and interaction",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says solution injection measures interaction, not uses it.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "environmental curiosity",
+   "relation": "measured_by",
+   "target": "interaction@1",
+   "quote": "Reasoning budget increases environmental curiosity.** Terminal-Bench interaction@1 more than triples from 11% to 37% from low to high reasoning",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions both but does not assert interaction@1 measures curiosity."
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "note": "claim-ledger-auditing-extends-across-agents-through-the-subagent-report",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "bbebd2ae803eb133",
+ "extracted_at": "2026-12-04T11:43:35-05:00",
+ "prompt_tokens": 1553,
+ "completion_tokens": 4177,
+ "reasoning_tokens": 3222,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 74.9,
+ "completion_tokens_all": 4177,
+ "entities": [
+  {
+   "name": "Claim-ledger auditing",
+   "type": "Concept",
+   "quote": "Claim-ledger auditing extends across agents through the subagent report"
+  },
+  {
+   "name": "Subagent report",
+   "type": "Concept",
+   "quote": "Subagent reports are the multi-agent analog of the claim ledger"
+  },
+  {
+   "name": "Dependency Tracer",
+   "type": "Method",
+   "quote": "In a single agent, Dependency Tracer backtraces an unsupported claim"
+  },
+  {
+   "name": "LEAD-RL",
+   "type": "Method",
+   "quote": "the LEAD-RL source shows the same structure one level up, where the unit of commitment is the subagent report rather than a sentence"
+  },
+  {
+   "name": "BrowseComp",
+   "type": "Dataset",
+   "quote": "regress below the SFT checkpoint on BrowseComp (70.39% and 71.00% against 72.50%)"
+  },
+  {
+   "name": "SFT checkpoint",
+   "type": "Concept",
+   "quote": "regress below the SFT checkpoint on BrowseComp (70.39% and 71.00% against 72.50%)"
+  },
+  {
+   "name": "evidential utility",
+   "type": "Metric",
+   "quote": "LEAD-RL grades each report helpful, neutral, or harmful by evidential utility"
+  },
+  {
+   "name": "critical-path cost",
+   "type": "Metric",
+   "quote": "contribution-aware gating reaches 73.49% and cuts critical-path cost 24.5%"
+  },
+  {
+   "name": "first-error accuracy",
+   "type": "Metric",
+   "quote": "first-error accuracy stays much lower than aggregate span F1"
+  },
+  {
+   "name": "aggregate span F1",
+   "type": "Metric",
+   "quote": "first-error accuracy stays much lower than aggregate span F1"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LEAD-RL",
+   "relation": "uses",
+   "target": "Subagent report",
+   "quote": "the LEAD-RL source shows the same structure one level up, where the unit of commitment is the subagent report rather than a sentence",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the unit of commitment is the subagent report, i.e. LEAD-RL uses it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LEAD-RL",
+   "relation": "evaluated_on",
+   "target": "BrowseComp",
+   "quote": "the LEAD-RL source shows that freezing subagents or broadcasting team credit both regress below the SFT checkpoint on BrowseComp (70.39% and 71.00% against 72.50%), while contribution-aware gating reaches 73.49%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports LEAD-RL results on BrowseComp with percentages."
+  },
+  {
+   "source": "LEAD-RL",
+   "relation": "improves_on",
+   "target": "SFT checkpoint",
+   "quote": "the LEAD-RL source shows that freezing subagents or broadcasting team credit both regress below the SFT checkpoint on BrowseComp (70.39% and 71.00% against 72.50%), while contribution-aware gating reaches 73.49%",
+   "verifier": "supported",
+   "verifier_reason": "Contribution-aware gating reaches 73.49% vs SFT checkpoint 72.50%."
+  },
+  {
+   "source": "LEAD-RL",
+   "relation": "measured_by",
+   "target": "evidential utility",
+   "quote": "LEAD-RL grades each report helpful, neutral, or harmful by evidential utility",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LEAD-RL grades each report by evidential utility."
+  },
+  {
+   "source": "first-error accuracy",
+   "relation": "contrasts_with",
+   "target": "aggregate span F1",
+   "quote": "first-error accuracy stays much lower than aggregate span F1",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts first-error accuracy as much lower than aggregate span F1."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Claim-ledger auditing",
+   "relation": "depends_on",
+   "target": "Subagent report",
+   "quote": "Claim-ledger auditing extends across agents through the subagent report",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says auditing extends across agents through the subagent report; no dependency asserted."
+  }
+ ]
+}

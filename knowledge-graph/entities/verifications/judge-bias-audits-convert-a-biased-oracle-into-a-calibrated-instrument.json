@@ -1,0 +1,30 @@
+{
+ "note": "judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 927,
+ "completion_tokens": 689,
+ "reasoning_tokens": 592,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.2,
+ "completion_tokens_all": 689,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LongCat-Flash-Chat",
+   "relation": "contrasts_with",
+   "target": "DeepSeek-V3-0324",
+   "verdict": "supported",
+   "reason": "Quote sets the two models against each other with \"while\", comparing their scores."
+  },
+  {
+   "id": 1,
+   "source": "position-bias floor",
+   "relation": "measured_by",
+   "target": "flip rate",
+   "verdict": "wrong_type",
+   "reason": "Quote defines position-bias floor as flip rate, not measurement on a benchmark."
+  }
+ ]
+}

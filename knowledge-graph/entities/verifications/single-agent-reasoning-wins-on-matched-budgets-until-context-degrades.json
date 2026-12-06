@@ -1,0 +1,110 @@
+{
+ "note": "single-agent-reasoning-wins-on-matched-budgets-until-context-degrades",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1541,
+ "completion_tokens": 1721,
+ "reasoning_tokens": 1227,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.9,
+ "completion_tokens_all": 1721,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SAS",
+   "relation": "evaluated_on",
+   "target": "FRAMES",
+   "verdict": "supported",
+   "reason": "Study is explicitly on FRAMES and MuSiQue 4-hop, with SAS compared."
+  },
+  {
+   "id": 1,
+   "source": "SAS",
+   "relation": "evaluated_on",
+   "target": "MuSiQue 4-hop",
+   "verdict": "supported",
+   "reason": "Study is explicitly on FRAMES and MuSiQue 4-hop, with SAS compared."
+  },
+  {
+   "id": 2,
+   "source": "Qwen3",
+   "relation": "evaluated_on",
+   "target": "FRAMES",
+   "verdict": "supported",
+   "reason": "Qwen3 is named as one of the models studied on FRAMES."
+  },
+  {
+   "id": 3,
+   "source": "DeepSeek-R1-Distill-Llama",
+   "relation": "evaluated_on",
+   "target": "MuSiQue 4-hop",
+   "verdict": "supported",
+   "reason": "DeepSeek-R1-Distill-Llama is named as studied on MuSiQue 4-hop."
+  },
+  {
+   "id": 4,
+   "source": "Gemini 2.5",
+   "relation": "evaluated_on",
+   "target": "FRAMES",
+   "verdict": "supported",
+   "reason": "Gemini 2.5 is named as studied on FRAMES."
+  },
+  {
+   "id": 5,
+   "source": "SAS",
+   "relation": "improves_on",
+   "target": "Sequential",
+   "verdict": "supported",
+   "reason": "Quote says SAS matched or beat Sequential."
+  },
+  {
+   "id": 6,
+   "source": "Sequential",
+   "relation": "improves_on",
+   "target": "SAS",
+   "verdict": "supported",
+   "reason": "Quote says Sequential MAS becomes clearly better than SAS."
+  },
+  {
+   "id": 7,
+   "source": "SAS",
+   "relation": "contrasts_with",
+   "target": "Sequential",
+   "verdict": "supported",
+   "reason": "Quote contrasts SAS's lexical anchoring with Sequential's over-exploration."
+  },
+  {
+   "id": 8,
+   "source": "SAS",
+   "relation": "measured_by",
+   "target": "thinking tokens",
+   "verdict": "supported",
+   "reason": "Quote compares SAS at token budgets and notes fewer thinking tokens consumed."
+  },
+  {
+   "id": 9,
+   "source": "Qwen3",
+   "relation": "evaluated_on",
+   "target": "MuSiQue 4-hop",
+   "verdict": "supported",
+   "reason": "Qwen3 is named as studied on MuSiQue 4-hop."
+  },
+  {
+   "id": 10,
+   "source": "DeepSeek-R1-Distill-Llama",
+   "relation": "evaluated_on",
+   "target": "FRAMES",
+   "verdict": "supported",
+   "reason": "DeepSeek-R1-Distill-Llama is named as studied on FRAMES."
+  },
+  {
+   "id": 11,
+   "source": "Gemini 2.5",
+   "relation": "evaluated_on",
+   "target": "MuSiQue 4-hop",
+   "verdict": "supported",
+   "reason": "Gemini 2.5 is named as studied on MuSiQue 4-hop."
+  }
+ ]
+}

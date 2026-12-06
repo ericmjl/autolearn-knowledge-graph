@@ -1,0 +1,146 @@
+{
+ "note": "extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5e298c3e3ba61431",
+ "extracted_at": "2026-12-04T13:23:22-05:00",
+ "prompt_tokens": 1512,
+ "completion_tokens": 4296,
+ "reasoning_tokens": 3279,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 86.4,
+ "completion_tokens_all": 4296,
+ "entities": [
+  {
+   "name": "Ventor-QTest",
+   "type": "Tool",
+   "quote": "Ventor-QTest separates average fidelity loss (AFL) from extreme fidelity loss (EFL)"
+  },
+  {
+   "name": "AFL",
+   "type": "Metric",
+   "quote": "AFL tracks a logprob-derived coarsened-KL comparator yet shows little detectable route-level association with GPQA-Diamond accuracy"
+  },
+  {
+   "name": "EFL",
+   "type": "Metric",
+   "quote": "pronounced EFL coincides with a decline in Terminal-Bench pass rate as task exposure increases"
+  },
+  {
+   "name": "coarsened-KL statistic",
+   "type": "Metric",
+   "quote": "reports AFL as a null-bias-corrected, within-window mean coarsened-KL statistic"
+  },
+  {
+   "name": "reference-centered-surprisal statistic",
+   "type": "Metric",
+   "quote": "reports EFL through the empirical upper tail of a run-level reference-centered-surprisal statistic"
+  },
+  {
+   "name": "Terminal-Bench",
+   "type": "Dataset",
+   "quote": "pronounced EFL coincides with a decline in Terminal-Bench pass rate as task exposure increases"
+  },
+  {
+   "name": "pass rate",
+   "type": "Metric",
+   "quote": "decline in Terminal-Bench pass rate as task exposure increases"
+  },
+  {
+   "name": "GPQA-Diamond",
+   "type": "Dataset",
+   "quote": "shows little detectable route-level association with GPQA-Diamond accuracy"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "GPQA-Diamond accuracy"
+  },
+  {
+   "name": "black-box audit",
+   "type": "Method",
+   "quote": "a black-box audit running inside the environment is the re-verification"
+  }
+ ],
+ "relations": [
+  {
+   "source": "AFL",
+   "relation": "contrasts_with",
+   "target": "EFL",
+   "quote": "AFL tracks a logprob-derived coarsened-KL comparator yet shows little detectable route-level association with GPQA-Diamond accuracy, while pronounced EFL coincides with a decline in Terminal-Bench pass rate",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets AFL and EFL against each other with contrasting associations."
+  },
+  {
+   "source": "AFL",
+   "relation": "measured_by",
+   "target": "coarsened-KL statistic",
+   "quote": "reports AFL as a null-bias-corrected, within-window mean coarsened-KL statistic",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports AFL as a mean coarsened-KL statistic."
+  },
+  {
+   "source": "EFL",
+   "relation": "measured_by",
+   "target": "reference-centered-surprisal statistic",
+   "quote": "reports EFL through the empirical upper tail of a run-level reference-centered-surprisal statistic",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports EFL via the upper tail of a reference-centered-surprisal statistic."
+  },
+  {
+   "source": "Terminal-Bench",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "quote": "decline in Terminal-Bench pass rate as task exposure increases",
+   "verifier": "supported",
+   "verifier_reason": "Quote refers to Terminal-Bench pass rate as the measured outcome."
+  },
+  {
+   "source": "GPQA-Diamond",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "GPQA-Diamond accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote names GPQA-Diamond accuracy as its measure."
+  },
+  {
+   "source": "Ventor-QTest",
+   "relation": "improves_on",
+   "target": "black-box audit",
+   "quote": "a black-box audit running inside the environment is the re-verification. Ventor-QTest extends that discipline down the tail.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Ventor-QTest extends the black-box audit discipline."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Ventor-QTest",
+   "relation": "uses",
+   "target": "AFL",
+   "quote": "Ventor-QTest separates average fidelity loss (AFL) from extreme fidelity loss (EFL)",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote separates AFL from EFL; AFL is a reported metric, not actively used.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "Ventor-QTest",
+   "relation": "uses",
+   "target": "EFL",
+   "quote": "Ventor-QTest separates average fidelity loss (AFL) from extreme fidelity loss (EFL)",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote separates EFL from AFL; EFL is a reported metric, not actively used.",
+   "rule": "uses with Metric object dropped"
+  }
+ ],
+ "note_sha_before_style_rewrite": "4f173ea3f4c68e50"
+}

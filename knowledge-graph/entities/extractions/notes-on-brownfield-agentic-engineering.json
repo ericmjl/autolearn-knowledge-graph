@@ -1,0 +1,111 @@
+{
+ "note": "notes-on-brownfield-agentic-engineering",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f8057c090ec11669",
+ "extracted_at": "2026-12-04T22:18:27-05:00",
+ "prompt_tokens": 1608,
+ "completion_tokens": 4207,
+ "reasoning_tokens": 3518,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 97.1,
+ "completion_tokens_all": 4207,
+ "entities": [
+  {
+   "name": "Addy Osmani",
+   "type": "Person",
+   "quote": "Addy Osmani argues that agentic engineering in old codebases is about making hidden constraints visible and cheap changes trustworthy"
+  },
+  {
+   "name": "characterization tests",
+   "type": "Method",
+   "quote": "Pin behavior with characterization tests before agents improve it."
+  },
+  {
+   "name": "SWE Refactor Bench",
+   "type": "Dataset",
+   "quote": "SWE Refactor Bench found only 28 of 520 agent runs passed the migration audit"
+  },
+  {
+   "name": "migration",
+   "type": "Concept",
+   "quote": "A migration is complete only when the old dependency is removed."
+  },
+  {
+   "name": "blast radius",
+   "type": "Concept",
+   "quote": "Draw zones by blast radius, not by agent preference."
+  },
+  {
+   "name": "zones",
+   "type": "Concept",
+   "quote": "draw zones (green/yellow/red) by blast radius and test quality"
+  },
+  {
+   "name": "lead time",
+   "type": "Metric",
+   "quote": "Track lead time, review minutes, human interventions, escaped defects, rollbacks, oracle mismatches, and suppressions"
+  },
+  {
+   "name": "visible price",
+   "type": "Concept",
+   "quote": "Agents put a visible price on ambiguity."
+  },
+  {
+   "name": "GitHub",
+   "type": "Organization",
+   "quote": "GitHub, Shopify and Spotify examples show the pattern"
+  },
+  {
+   "name": "hidden constraints",
+   "type": "Concept",
+   "quote": "making hidden constraints visible and cheap changes trustworthy"
+  }
+ ],
+ "relations": [
+  {
+   "source": "zones",
+   "relation": "depends_on",
+   "target": "blast radius",
+   "quote": "draw zones (green/yellow/red) by blast radius and test quality",
+   "verifier": "supported",
+   "verifier_reason": "Zones are drawn by blast radius and test quality."
+  },
+  {
+   "source": "zones",
+   "relation": "depends_on",
+   "target": "characterization tests",
+   "quote": "yellow zones require characterization tests first",
+   "verifier": "supported",
+   "verifier_reason": "Yellow zones require characterization tests first."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "migration",
+   "relation": "evaluated_on",
+   "target": "SWE Refactor Bench",
+   "quote": "SWE Refactor Bench found only 28 of 520 agent runs passed the migration audit",
+   "verifier": "co_mention",
+   "verifier_reason": "Benchmark mentions agent runs passing migration audit, not migration evaluated on it."
+  },
+  {
+   "source": "visible price",
+   "relation": "measured_by",
+   "target": "lead time",
+   "quote": "Agents put a visible price on ambiguity. Track lead time, review minutes, human interventions, escaped defects, rollbacks, oracle mismatches, and suppressions",
+   "verifier": "co_mention",
+   "verifier_reason": "Lead time is listed as a tracked metric, not a measure of visible price."
+  }
+ ]
+}

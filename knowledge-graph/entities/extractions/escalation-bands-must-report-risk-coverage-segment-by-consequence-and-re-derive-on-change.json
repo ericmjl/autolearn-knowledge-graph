@@ -1,0 +1,137 @@
+{
+ "note": "escalation-bands-must-report-risk-coverage-segment-by-consequence-and-re-derive-on-change",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f4580b2fb52adb64",
+ "extracted_at": "2026-12-05T09:07:18-05:00",
+ "prompt_tokens": 1489,
+ "completion_tokens": 5535,
+ "reasoning_tokens": 4583,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 114.3,
+ "completion_tokens_all": 5535,
+ "entities": [
+  {
+   "name": "confidence band",
+   "type": "Concept",
+   "quote": "A confidence band is a risk-coverage tradeoff, not a magic number"
+  },
+  {
+   "name": "risk-coverage tradeoff",
+   "type": "Concept",
+   "quote": "A confidence band is a risk-coverage tradeoff, not a magic number"
+  },
+  {
+   "name": "magic number",
+   "type": "Concept",
+   "quote": "A confidence band is a risk-coverage tradeoff, not a magic number"
+  },
+  {
+   "name": "evidence refresh",
+   "type": "Method",
+   "quote": "the re-derivation is not a scheduled tune, it is an evidence refresh"
+  },
+  {
+   "name": "scheduled tune",
+   "type": "Method",
+   "quote": "the re-derivation is not a scheduled tune, it is an evidence refresh"
+  },
+  {
+   "name": "verifier agreement",
+   "type": "Concept",
+   "quote": "verifier agreement is not truth"
+  },
+  {
+   "name": "hard gates",
+   "type": "Concept",
+   "quote": "hard gates stay hard regardless of the score"
+  },
+  {
+   "name": "escalation policy",
+   "type": "Concept",
+   "quote": "An escalation policy without a risk-coverage plot and per-slice error bands is an untested judgment wearing a metric's clothes."
+  },
+  {
+   "name": "risk-coverage plot",
+   "type": "Concept",
+   "quote": "An escalation policy without a risk-coverage plot and per-slice error bands is an untested judgment wearing a metric's clothes."
+  },
+  {
+   "name": "per-slice error bands",
+   "type": "Concept",
+   "quote": "An escalation policy without a risk-coverage plot and per-slice error bands is an untested judgment wearing a metric's clothes."
+  },
+  {
+   "name": "abstention errors",
+   "type": "Concept",
+   "quote": "abstention errors must be reported in both directions"
+  },
+  {
+   "name": "fresh measurement",
+   "type": "Method",
+   "quote": "the band must be re-derived from a fresh measurement whenever the model or traffic changes"
+  }
+ ],
+ "relations": [
+  {
+   "source": "confidence band",
+   "relation": "contrasts_with",
+   "target": "magic number",
+   "quote": "A confidence band is a risk-coverage tradeoff, not a magic number",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts confidence band with magic number."
+  },
+  {
+   "source": "evidence refresh",
+   "relation": "contrasts_with",
+   "target": "scheduled tune",
+   "quote": "the re-derivation is not a scheduled tune, it is an evidence refresh",
+   "verifier": "supported",
+   "verifier_reason": "Quote says evidence refresh is not a scheduled tune."
+  },
+  {
+   "source": "escalation policy",
+   "relation": "depends_on",
+   "target": "risk-coverage plot",
+   "quote": "An escalation policy without a risk-coverage plot and per-slice error bands is an untested judgment wearing a metric's clothes.",
+   "verifier": "supported",
+   "verifier_reason": "Without risk-coverage plot, escalation policy is untested."
+  },
+  {
+   "source": "escalation policy",
+   "relation": "depends_on",
+   "target": "per-slice error bands",
+   "quote": "An escalation policy without a risk-coverage plot and per-slice error bands is an untested judgment wearing a metric's clothes.",
+   "verifier": "supported",
+   "verifier_reason": "Without per-slice error bands, escalation policy is untested."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "risk-coverage tradeoff",
+   "relation": "contrasts_with",
+   "target": "magic number",
+   "quote": "A confidence band is a risk-coverage tradeoff, not a magic number",
+   "verifier": "co_mention",
+   "verifier_reason": "Risk-coverage tradeoff is named, but contrast is with confidence band, not magic number."
+  },
+  {
+   "source": "verifier agreement",
+   "relation": "contrasts_with",
+   "target": "hard gates",
+   "quote": "verifier agreement is not truth, and hard gates stay hard regardless of the score",
+   "verifier": "co_mention",
+   "verifier_reason": "Verifier agreement contrasts with truth; hard gates are separate."
+  }
+ ]
+}

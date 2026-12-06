@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-openai-compaction-smuggling-reasoning-trace-exposure-fix-status-and-agent-security",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 887,
+ "completion_tokens": 429,
+ "reasoning_tokens": 335,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.3,
+ "completion_tokens_all": 429,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "compaction-smuggling",
+   "relation": "proposed_by",
+   "target": "Xint",
+   "verdict": "co_mention",
+   "reason": "Quote only attributes the disclosure to Xint; no introduction/proposal asserted."
+  },
+  {
+   "id": 1,
+   "source": "Zero Data Retention",
+   "relation": "contrasts_with",
+   "target": "application-side boundaries",
+   "verdict": "supported",
+   "reason": "Quote sets Zero Data Retention against application-side boundaries as not replacing them."
+  }
+ ]
+}

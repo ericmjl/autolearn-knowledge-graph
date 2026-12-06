@@ -1,0 +1,187 @@
+{
+ "note": "notes-on-beyond-prompts-measuring-and-optimizing-llm-tool-agent-harnesses",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "5bddcd264cf74c3d",
+ "extracted_at": "2026-12-04T22:25:00-05:00",
+ "seconds": 873.8,
+ "chunks": 4,
+ "chunk_errors": [
+  {
+   "chunk": 2,
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "completion_tokens_all": 28910,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Beyond Prompts: Measuring and Optimizing LLM Tool-Agent Harnesses",
+   "type": "Paper",
+   "quote": "Notes on: Beyond Prompts: Measuring and Optimizing LLM Tool-Agent Harnesses"
+  },
+  {
+   "name": "PRISM",
+   "type": "Method",
+   "quote": "a concrete optimizer, PRISM, that clusters failures"
+  },
+  {
+   "name": "BFCL multi-round",
+   "type": "Dataset",
+   "quote": "On BFCL multi-round, tau^2-Retail, and tau^2-Telecom, PRISM achieves"
+  },
+  {
+   "name": "tau^2-Retail",
+   "type": "Dataset",
+   "quote": "On BFCL multi-round, tau^2-Retail, and tau^2-Telecom, PRISM achieves"
+  },
+  {
+   "name": "tau^2-Telecom",
+   "type": "Dataset",
+   "quote": "On BFCL multi-round, tau^2-Retail, and tau^2-Telecom, PRISM achieves"
+  },
+  {
+   "name": "RelLift95",
+   "type": "Metric",
+   "quote": "a budgeted reliable-lift estimator RelLift95"
+  },
+  {
+   "name": "mean held-out lift",
+   "type": "Metric",
+   "quote": "reported with mean held-out lift, worst-condition lift"
+  },
+  {
+   "name": "optimizer-agnostic evaluation protocol",
+   "type": "Method",
+   "quote": "an optimizer-agnostic evaluation protocol (repair/gate/scorecard splits"
+  },
+  {
+   "name": "runtime harness",
+   "type": "Concept",
+   "quote": "editing the runtime harness around a fixed model"
+  },
+  {
+   "name": "LLM tool agents",
+   "type": "Concept",
+   "quote": "improving LLM tool agents without retraining"
+  },
+  {
+   "name": "worst-condition lift",
+   "type": "Metric",
+   "quote": "reported with mean held-out lift, worst-condition lift"
+  },
+  {
+   "name": "repeatability",
+   "type": "Metric",
+   "quote": "worst-condition lift, repeatability, logged cost"
+  },
+  {
+   "name": "logged cost",
+   "type": "Metric",
+   "quote": "repeatability, logged cost, and a budgeted reliable-lift estimator"
+  },
+  {
+   "name": "repair-split",
+   "type": "Concept",
+   "quote": "Runs whose final repair-split reliability falls below 0.5 are excluded as infrastructure failures"
+  },
+  {
+   "name": "reliability",
+   "type": "Metric",
+   "quote": "final repair-split reliability falls below 0.5"
+  },
+  {
+   "name": "infrastructure failures",
+   "type": "Concept",
+   "quote": "excluded as infrastructure failures"
+  },
+  {
+   "name": "controlled search budget",
+   "type": "Concept",
+   "quote": "the controlled search budget excludes final scorecard evaluation"
+  },
+  {
+   "name": "final scorecard evaluation",
+   "type": "Concept",
+   "quote": "the controlled search budget excludes final scorecard evaluation"
+  }
+ ],
+ "relations": [
+  {
+   "source": "PRISM",
+   "relation": "evaluated_on",
+   "target": "BFCL multi-round",
+   "quote": "On BFCL multi-round, tau^2-Retail, and tau^2-Telecom, PRISM achieves the strongest selected-harness profile",
+   "verifier": "supported",
+   "verifier_reason": "Quote places PRISM on BFCL multi-round and reports its profile there."
+  },
+  {
+   "source": "PRISM",
+   "relation": "evaluated_on",
+   "target": "tau^2-Retail",
+   "quote": "On BFCL multi-round, tau^2-Retail, and tau^2-Telecom, PRISM achieves the strongest selected-harness profile",
+   "verifier": "supported",
+   "verifier_reason": "Quote places PRISM on tau^2-Retail and reports its profile there."
+  },
+  {
+   "source": "PRISM",
+   "relation": "evaluated_on",
+   "target": "tau^2-Telecom",
+   "quote": "On BFCL multi-round, tau^2-Retail, and tau^2-Telecom, PRISM achieves the strongest selected-harness profile",
+   "verifier": "supported",
+   "verifier_reason": "Quote places PRISM on tau^2-Telecom and reports its profile there."
+  },
+  {
+   "source": "PRISM",
+   "relation": "measured_by",
+   "target": "mean held-out lift",
+   "quote": "PRISM achieves the strongest selected-harness profile with mean held-out lifts of 14.2, 14.9, and 10.1 percentage points",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports PRISM's results via mean held-out lifts."
+  },
+  {
+   "source": "optimizer-agnostic evaluation protocol",
+   "relation": "measured_by",
+   "target": "mean held-out lift",
+   "quote": "an optimizer-agnostic evaluation protocol (repair/gate/scorecard splits, reported with mean held-out lift, worst-condition lift, repeatability, logged cost, and a budgeted reliable-lift estimator RelLift95)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the protocol is reported with mean held-out lift."
+  },
+  {
+   "source": "repair-split",
+   "relation": "measured_by",
+   "target": "reliability",
+   "quote": "Runs whose final repair-split reliability falls below 0.5",
+   "verifier": "supported",
+   "verifier_reason": "Quote refers to final repair-split reliability falling below 0.5."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 18,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "optimizer-agnostic evaluation protocol",
+   "relation": "uses",
+   "target": "RelLift95",
+   "quote": "an optimizer-agnostic evaluation protocol (repair/gate/scorecard splits, reported with mean held-out lift, worst-condition lift, repeatability, logged cost, and a budgeted reliable-lift estimator RelLift95)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists RelLift95 as part of the protocol's reported estimators.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "LLM tool agents",
+   "relation": "depends_on",
+   "target": "runtime harness",
+   "quote": "improving LLM tool agents without retraining by editing the runtime harness around a fixed model",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions agents and harness together but does not assert dependency."
+  }
+ ]
+}

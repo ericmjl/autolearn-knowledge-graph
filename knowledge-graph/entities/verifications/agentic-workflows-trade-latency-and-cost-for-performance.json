@@ -1,0 +1,30 @@
+{
+ "note": "agentic-workflows-trade-latency-and-cost-for-performance",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 908,
+ "completion_tokens": 302,
+ "reasoning_tokens": 197,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 6.1,
+ "completion_tokens_all": 302,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Anthropic",
+   "relation": "contrasts_with",
+   "target": "Faye",
+   "verdict": "supported",
+   "reason": "Quote sets Anthropic and Faye against each other with \"while\", contrasting their cost views."
+  },
+  {
+   "id": 1,
+   "source": "token costs",
+   "relation": "contrasts_with",
+   "target": "employee costs",
+   "verdict": "supported",
+   "reason": "Quote contrasts fluctuating/rising token costs with fixed employee costs via \"while\"."
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "note": "notes-on-disrupting-a-coordinated-model-distillation-campaign",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0a8a6819ee62f49b",
+ "extracted_at": "2026-12-04T08:55:27-05:00",
+ "prompt_tokens": 1501,
+ "completion_tokens": 3413,
+ "reasoning_tokens": 2530,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 82.0,
+ "completion_tokens_all": 3413,
+ "entities": [
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI describes a coordinated adversarial-distillation campaign"
+  },
+  {
+   "name": "Moonshot AI",
+   "type": "Organization",
+   "quote": "a core cluster is attributed to individuals associated with Moonshot AI, the developer of Kimi."
+  },
+  {
+   "name": "Kimi",
+   "type": "Tool",
+   "quote": "a core cluster is attributed to individuals associated with Moonshot AI, the developer of Kimi."
+  },
+  {
+   "name": "adversarial distillation",
+   "type": "Concept",
+   "quote": "Adversarial distillation is the systematic, unauthorized use of one model's outputs or reasoning to train, reproduce, or improve another model."
+  },
+  {
+   "name": "protected reasoning",
+   "type": "Concept",
+   "quote": "Protected reasoning is the model's internal record for working through a task"
+  },
+  {
+   "name": "Frontier Model Forum",
+   "type": "Organization",
+   "quote": "OpenAI shared findings through the Frontier Model Forum and government information-sharing channels"
+  },
+  {
+   "name": "account enforcement",
+   "type": "Concept",
+   "quote": "The response combined account enforcement, technical controls, and partner coordination"
+  },
+  {
+   "name": "technical controls",
+   "type": "Concept",
+   "quote": "The response combined account enforcement, technical controls, and partner coordination"
+  },
+  {
+   "name": "partner coordination",
+   "type": "Concept",
+   "quote": "The response combined account enforcement, technical controls, and partner coordination"
+  },
+  {
+   "name": "tool-output attacks",
+   "type": "Concept",
+   "quote": "Tool-output attacks require protections that examine more than ordinary visible text"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Kimi",
+   "relation": "proposed_by",
+   "target": "Moonshot AI",
+   "quote": "a core cluster is attributed to individuals associated with Moonshot AI, the developer of Kimi.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Moonshot AI is the developer of Kimi."
+  },
+  {
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "account enforcement",
+   "quote": "OpenAI strengthened protections for hidden reasoning across users, workspaces, organizations, and model families. The response combined account enforcement, technical controls, and partner coordination",
+   "verifier": "supported",
+   "verifier_reason": "Response combined account enforcement as part of OpenAI's protections.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "technical controls",
+   "quote": "OpenAI strengthened protections for hidden reasoning across users, workspaces, organizations, and model families. The response combined account enforcement, technical controls, and partner coordination",
+   "verifier": "supported",
+   "verifier_reason": "Response combined technical controls as part of OpenAI's protections.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "partner coordination",
+   "quote": "OpenAI strengthened protections for hidden reasoning across users, workspaces, organizations, and model families. The response combined account enforcement, technical controls, and partner coordination",
+   "verifier": "supported",
+   "verifier_reason": "Response combined partner coordination as part of OpenAI's protections.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "checks_version": "c3",
+ "rejected_by_verifier": [
+  {
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "Frontier Model Forum",
+   "quote": "OpenAI shared findings through the Frontier Model Forum and government information-sharing channels",
+   "verifier": "co_mention",
+   "verifier_reason": "Frontier Model Forum is a channel OpenAI shared findings through, not a tool used."
+  },
+  {
+   "source": "adversarial distillation",
+   "relation": "depends_on",
+   "target": "protected reasoning",
+   "quote": "Adversarial distillation is the systematic, unauthorized use of one model's outputs or reasoning to train, reproduce, or improve another model. Protected reasoning is the model's internal record for working through a task",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote defines both terms separately; no dependency asserted."
+  }
+ ]
+}

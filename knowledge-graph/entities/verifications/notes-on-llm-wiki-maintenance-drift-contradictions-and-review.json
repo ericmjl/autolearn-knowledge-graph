@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-llm-wiki-maintenance-drift-contradictions-and-review",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1167,
+ "completion_tokens": 719,
+ "reasoning_tokens": 476,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.6,
+ "completion_tokens_all": 719,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "maintenance loop",
+   "relation": "uses",
+   "target": "structural lint",
+   "verdict": "supported",
+   "reason": "Quote says maintenance loop pairs structural lint with semantic review."
+  },
+  {
+   "id": 1,
+   "source": "maintenance loop",
+   "relation": "uses",
+   "target": "semantic claim-level review",
+   "verdict": "supported",
+   "reason": "Quote says maintenance loop pairs structural lint with semantic claim-level review."
+  },
+  {
+   "id": 2,
+   "source": "stale-page review",
+   "relation": "uses",
+   "target": "page-type-specific windows",
+   "verdict": "supported",
+   "reason": "Quote directly states stale-page review uses page-type-specific windows."
+  },
+  {
+   "id": 3,
+   "source": "low-risk changes",
+   "relation": "contrasts_with",
+   "target": "high-risk changes",
+   "verdict": "supported",
+   "reason": "Quote sets low-risk and high-risk changes against each other."
+  },
+  {
+   "id": 4,
+   "source": "high-risk changes",
+   "relation": "depends_on",
+   "target": "human review",
+   "verdict": "supported",
+   "reason": "Quote says high-risk changes should get human review."
+  },
+  {
+   "id": 5,
+   "source": "citation drift",
+   "relation": "depends_on",
+   "target": "claim-level citation support",
+   "verdict": "co_mention",
+   "reason": "Quote says claim-level citation support must be checked; does not say citation drift depends on it."
+  }
+ ]
+}

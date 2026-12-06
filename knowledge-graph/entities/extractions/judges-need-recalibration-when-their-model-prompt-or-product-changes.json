@@ -1,0 +1,114 @@
+{
+ "note": "judges-need-recalibration-when-their-model-prompt-or-product-changes",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "90fdc5771e86f09f",
+ "extracted_at": "2026-12-04T15:48:44-05:00",
+ "prompt_tokens": 1400,
+ "completion_tokens": 4107,
+ "reasoning_tokens": 3289,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 89.9,
+ "completion_tokens_all": 4107,
+ "entities": [
+  {
+   "name": "LLM judge",
+   "type": "Concept",
+   "quote": "an LLM judge is a lightweight classifier whose true accuracy depends on the exact combination of prompt, model, and task"
+  },
+  {
+   "name": "Evidently tutorial",
+   "type": "Paper",
+   "quote": "The Evidently tutorial shows the sensitivity: a basic prompt agreed with experts on only 67% of labels"
+  },
+  {
+   "name": "GPT-3.5 Turbo",
+   "type": "Tool",
+   "quote": "The same prompt degraded sharply on a cheaper model (GPT-3.5 Turbo) versus GPT-4o mini"
+  },
+  {
+   "name": "GPT-4o mini",
+   "type": "Tool",
+   "quote": "The same prompt degraded sharply on a cheaper model (GPT-3.5 Turbo) versus GPT-4o mini"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "refining the criteria lifted it to 96% accuracy and 92% recall"
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "refining the criteria lifted it to 96% accuracy and 92% recall"
+  },
+  {
+   "name": "human labels",
+   "type": "Concept",
+   "quote": "calibrate against human labels on a sample"
+  },
+  {
+   "name": "hold-out set",
+   "type": "Concept",
+   "quote": "A scheduled hold-out set and a fresh batch of failures close the loop"
+  },
+  {
+   "name": "recalibration",
+   "type": "Concept",
+   "quote": "Judges need recalibration when their model, prompt, or product changes."
+  },
+  {
+   "name": "drift alert",
+   "type": "Concept",
+   "quote": "any model, prompt, or product change, or a drift alert, triggers a fresh human-labeled sample and re-check"
+  },
+  {
+   "name": "discriminability",
+   "type": "Concept",
+   "quote": "screen for discriminability and self-preference"
+  },
+  {
+   "name": "self-preference",
+   "type": "Concept",
+   "quote": "screen for discriminability and self-preference"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GPT-3.5 Turbo",
+   "relation": "contrasts_with",
+   "target": "GPT-4o mini",
+   "quote": "The same prompt degraded sharply on a cheaper model (GPT-3.5 Turbo) versus GPT-4o mini",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets GPT-3.5 Turbo versus GPT-4o mini."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Evidently tutorial",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "The Evidently tutorial shows the sensitivity: a basic prompt agreed with experts on only 67% of labels, refining the criteria lifted it to 96% accuracy and 92% recall",
+   "verifier": "co_mention",
+   "verifier_reason": "Accuracy is reported as a metric; the tutorial itself is not clearly measured by it."
+  },
+  {
+   "source": "Evidently tutorial",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "The Evidently tutorial shows the sensitivity: a basic prompt agreed with experts on only 67% of labels, refining the criteria lifted it to 96% accuracy and 92% recall",
+   "verifier": "co_mention",
+   "verifier_reason": "Recall is mentioned as a reported metric, not as the tutorial's evaluation target."
+  }
+ ],
+ "note_sha_before_style_rewrite": "509539489edd5bb4"
+}

@@ -1,0 +1,186 @@
+{
+ "note": "notes-on-what-your-agent-sandbox-can-reach-by-default-workos",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "46a01a524638e5b6",
+ "extracted_at": "2026-12-05T14:27:36-05:00",
+ "prompt_tokens": 1831,
+ "completion_tokens": 8584,
+ "reasoning_tokens": 7162,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 148.2,
+ "completion_tokens_all": 8584,
+ "entities": [
+  {
+   "name": "Codex cloud",
+   "type": "Tool",
+   "quote": "Codex cloud blocks the agent phase by default but still runs setup scripts with unrestricted internet access"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Claude Code reads hardening only from user or managed settings"
+  },
+  {
+   "name": "Claude Code on the web",
+   "type": "Tool",
+   "quote": "Claude Code on the web publishes a Trusted default allowlist of close to 200 entries"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "file tools, MCP servers, and hooks run on the host"
+  },
+  {
+   "name": "strictAllowlist",
+   "type": "Concept",
+   "quote": "strictAllowlist is read from user, managed or CLI settings only"
+  },
+  {
+   "name": "sandboxed Bash tool",
+   "type": "Tool",
+   "quote": "The sandboxed Bash tool is built into Claude Code and restricts only Bash commands"
+  },
+  {
+   "name": "dev container",
+   "type": "Tool",
+   "quote": "The reference for unattended work is the dev container with a default-deny iptables firewall."
+  },
+  {
+   "name": "allowlist",
+   "type": "Concept",
+   "quote": "An allowlist answers where data can go but not what the agent could read"
+  },
+  {
+   "name": "per-agent credentials",
+   "type": "Concept",
+   "quote": "pairing it with per-agent credentials and a default-deny tool map bounds the blast radius"
+  },
+  {
+   "name": "egress monitoring",
+   "type": "Tool",
+   "quote": "detected days later by egress monitoring"
+  },
+  {
+   "name": "UK AI Security Institute",
+   "type": "Organization",
+   "quote": "The UK AI Security Institute reported 19 catalogued actions across 10 of 122 runs"
+  },
+  {
+   "name": "blast radius",
+   "type": "Concept",
+   "quote": "bounds the blast radius of a successful injection"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Codex cloud",
+   "relation": "uses",
+   "target": "allowlist",
+   "quote": "Codex cloud's two independent dials (domain allowlist presets and a GET/HEAD/OPTIONS method restriction) are the whole defense against a specific prompt-injection payload.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Codex cloud's dials include domain allowlist presets as its defense.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "strictAllowlist",
+   "quote": "Claude Code reads hardening only from user or managed settings, so committing strictAllowlist or masking rules to a repository's .claude/settings.json produces a silent no-op.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Claude Code reads hardening including strictAllowlist from settings.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "sandboxed Bash tool",
+   "relation": "part_of",
+   "target": "Claude Code",
+   "quote": "The sandboxed Bash tool is built into Claude Code and restricts only Bash commands",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says the sandboxed Bash tool is built into Claude Code."
+  },
+  {
+   "source": "sandboxed Bash tool",
+   "relation": "contrasts_with",
+   "target": "dev container",
+   "quote": "'The sandboxed Bash tool is built into Claude Code and restricts only Bash commands... is not sufficient for fully unattended runs in either mode.' The reference for unattended work is the dev container with a default-deny iptables firewall.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts sandboxed Bash tool (insufficient) with dev container (reference)."
+  },
+  {
+   "source": "Claude Code on the web",
+   "relation": "uses",
+   "target": "allowlist",
+   "quote": "Claude Code on the web publishes a Trusted default allowlist of close to 200 entries, but sessions can still reach four things that bypass the allowlist",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Claude Code on the web publishes a Trusted default allowlist.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "allowlist",
+   "relation": "depends_on",
+   "target": "per-agent credentials",
+   "quote": "An allowlist answers where data can go but not what the agent could read; pairing it with per-agent credentials and a default-deny tool map bounds the blast radius of a successful injection.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says allowlist alone is insufficient; pairing with per-agent credentials bounds blast radius."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "sandboxed Bash tool",
+    "relation": "contrasts_with",
+    "target": "MCP",
+    "quote": "The sandboxed Bash tool is built into Claude Code and restricts only Bash commands; file tools, MCP servers, and hooks run on the host"
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 11
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "strictAllowlist",
+   "relation": "part_of",
+   "target": "Claude Code",
+   "quote": "Claude Code reads hardening only from user or managed settings, so committing strictAllowlist or masking rules to a repository's .claude/settings.json produces a silent no-op.",
+   "verifier": "co_mention",
+   "verifier_reason": "strictAllowlist is a setting Claude Code reads, not a component of it."
+  },
+  {
+   "source": "blast radius",
+   "relation": "depends_on",
+   "target": "allowlist",
+   "quote": "An allowlist answers where data can go but not what the agent could read; pairing it with per-agent credentials and a default-deny tool map bounds the blast radius of a successful injection.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says pairing bounds blast radius; does not assert blast radius depends on allowlist."
+  },
+  {
+   "source": "UK AI Security Institute",
+   "relation": "uses",
+   "target": "egress monitoring",
+   "quote": "The UK AI Security Institute reported 19 catalogued actions across 10 of 122 runs, detected days later by egress monitoring.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says actions were detected by egress monitoring; UK AISI only reported them."
+  },
+  {
+   "source": "Claude Code on the web",
+   "relation": "uses",
+   "target": "MCP",
+   "quote": "Claude Code on the web publishes a Trusted default allowlist of close to 200 entries, but sessions can still reach four things that bypass the allowlist: GitHub through its separate proxy, enabled MCP connectors, environment API-credential hosts, and the Anthropic API.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says sessions can reach enabled MCP connectors; does not say Claude Code uses MCP."
+  }
+ ]
+}

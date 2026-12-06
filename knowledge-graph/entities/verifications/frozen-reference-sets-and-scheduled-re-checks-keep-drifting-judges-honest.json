@@ -1,0 +1,54 @@
+{
+ "note": "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1019,
+ "completion_tokens": 808,
+ "reasoning_tokens": 572,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.9,
+ "completion_tokens_all": 808,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "trigger-based re-audits",
+   "relation": "improves_on",
+   "target": "calendar re-checks",
+   "verdict": "supported",
+   "reason": "Quote contrasts trigger-based re-audits with calendar re-checks and implies the former keep judges honest."
+  },
+  {
+   "id": 1,
+   "source": "SPC",
+   "relation": "uses",
+   "target": "output-format conformance",
+   "verdict": "wrong_type",
+   "reason": "Quote says SPC is evaluated on output-format conformance, not that it uses it."
+  },
+  {
+   "id": 2,
+   "source": "SPC",
+   "relation": "uses",
+   "target": "tool-call success rate",
+   "verdict": "wrong_type",
+   "reason": "Quote says SPC is evaluated on tool-call success rate, not that it uses it."
+  },
+  {
+   "id": 3,
+   "source": "SPC",
+   "relation": "uses",
+   "target": "mean trajectory length",
+   "verdict": "wrong_type",
+   "reason": "Quote says SPC is evaluated on mean trajectory length, not that it uses it."
+  },
+  {
+   "id": 4,
+   "source": "SPC",
+   "relation": "uses",
+   "target": "judge score distribution",
+   "verdict": "wrong_type",
+   "reason": "Quote says SPC is evaluated on judge score distribution, not that it uses it."
+  }
+ ]
+}

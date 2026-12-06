@@ -1,0 +1,54 @@
+{
+ "note": "gold-set-drift-signals-re-baseline-the-eval-itself-not-just-the-model",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1112,
+ "completion_tokens": 1022,
+ "reasoning_tokens": 809,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.6,
+ "completion_tokens_all": 1022,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "gold drift guide",
+   "relation": "uses",
+   "target": "blind-relabel flip rate",
+   "verdict": "co_mention",
+   "reason": "Guide lists blind-relabel flip rate as a signal, not clearly uses it."
+  },
+  {
+   "id": 1,
+   "source": "gold drift guide",
+   "relation": "uses",
+   "target": "Jensen-Shannon divergence",
+   "verdict": "co_mention",
+   "reason": "Guide lists Jensen-Shannon divergence as a signal, not clearly uses it."
+  },
+  {
+   "id": 2,
+   "source": "gold drift guide",
+   "relation": "uses",
+   "target": "kappa decay",
+   "verdict": "co_mention",
+   "reason": "Guide lists kappa decay as a signal, not clearly uses it."
+  },
+  {
+   "id": 3,
+   "source": "CI",
+   "relation": "uses",
+   "target": "drift card",
+   "verdict": "supported",
+   "reason": "CI rejects PRs based on the drift card's age."
+  },
+  {
+   "id": 4,
+   "source": "model-swap PRs",
+   "relation": "depends_on",
+   "target": "drift card",
+   "verdict": "supported",
+   "reason": "Model-swap PRs are rejected unless their drift card is fresh."
+  }
+ ]
+}

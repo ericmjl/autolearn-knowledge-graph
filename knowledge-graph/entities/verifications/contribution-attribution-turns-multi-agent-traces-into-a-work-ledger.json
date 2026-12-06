@@ -1,0 +1,46 @@
+{
+ "note": "contribution-attribution-turns-multi-agent-traces-into-a-work-ledger",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 946,
+ "completion_tokens": 392,
+ "reasoning_tokens": 234,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.2,
+ "completion_tokens_all": 392,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Contribution attribution",
+   "relation": "uses",
+   "target": "multi-agent traces",
+   "verdict": "supported",
+   "reason": "Quote says contribution attribution turns multi-agent traces into a work ledger."
+  },
+  {
+   "id": 1,
+   "source": "MetaGPT",
+   "relation": "evaluated_on",
+   "target": "HumanEval",
+   "verdict": "supported",
+   "reason": "Quote states MetaGPT was evaluated against HumanEval."
+  },
+  {
+   "id": 2,
+   "source": "MetaGPT",
+   "relation": "evaluated_on",
+   "target": "MBPP",
+   "verdict": "supported",
+   "reason": "Quote states MetaGPT was evaluated against MBPP."
+  },
+  {
+   "id": 3,
+   "source": "in-context ablation",
+   "relation": "contrasts_with",
+   "target": "exact removal",
+   "verdict": "supported",
+   "reason": "Quote contrasts in-context ablation with exact removal as substitute."
+  }
+ ]
+}

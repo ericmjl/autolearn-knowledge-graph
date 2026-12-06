@@ -1,0 +1,145 @@
+{
+ "note": "notes-on-agent-sandbox-egress-control-outbound-allow-listing-blaxel",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c26c9240ceb369bd",
+ "extracted_at": "2026-12-04T20:21:45-05:00",
+ "prompt_tokens": 1795,
+ "completion_tokens": 6963,
+ "reasoning_tokens": 5683,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 150.4,
+ "completion_tokens_all": 6963,
+ "entities": [
+  {
+   "name": "Indirect prompt injection",
+   "type": "Concept",
+   "quote": "Indirect prompt injection is a short path to exfiltration."
+  },
+  {
+   "name": "exfiltration success rates",
+   "type": "Metric",
+   "quote": "experiments on computer-use agents measured end-to-end exfiltration success rates up to 85%"
+  },
+  {
+   "name": "egress patterns",
+   "type": "Concept",
+   "quote": "three complementary egress patterns: domain-level allow-lists at the network layer, static egress IPs for downstream firewalls, and managed-proxy routes that inject credentials server-side."
+  },
+  {
+   "name": "domain-level allow-lists",
+   "type": "Method",
+   "quote": "three complementary egress patterns: domain-level allow-lists at the network layer, static egress IPs for downstream firewalls, and managed-proxy routes that inject credentials server-side."
+  },
+  {
+   "name": "static egress IPs",
+   "type": "Method",
+   "quote": "three complementary egress patterns: domain-level allow-lists at the network layer, static egress IPs for downstream firewalls, and managed-proxy routes that inject credentials server-side."
+  },
+  {
+   "name": "managed-proxy routes",
+   "type": "Method",
+   "quote": "three complementary egress patterns: domain-level allow-lists at the network layer, static egress IPs for downstream firewalls, and managed-proxy routes that inject credentials server-side."
+  },
+  {
+   "name": "proxy routing",
+   "type": "Method",
+   "quote": "Proxy routing adds latency that compounds across tool chains."
+  },
+  {
+   "name": "latency",
+   "type": "Metric",
+   "quote": "Proxy routing adds latency that compounds across tool chains."
+  },
+  {
+   "name": "managed proxy",
+   "type": "Method",
+   "quote": "Credentialed calls belong behind a managed proxy."
+  },
+  {
+   "name": "environment variables",
+   "type": "Concept",
+   "quote": "environment variables are a poor fit because OWASP notes they are generally accessible to all processes and may end up in logs"
+  },
+  {
+   "name": "Agent Sandbox Egress Control & Outbound Allow-Listing",
+   "type": "Paper",
+   "quote": "Notes on: Agent Sandbox Egress Control & Outbound Allow-Listing | Blaxel"
+  },
+  {
+   "name": "Blaxel",
+   "type": "Organization",
+   "quote": "Notes on: Agent Sandbox Egress Control & Outbound Allow-Listing | Blaxel"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Indirect prompt injection",
+   "relation": "measured_by",
+   "target": "exfiltration success rates",
+   "quote": "Indirect prompt injection is a short path to exfiltration. Adversarial content reaches the model, the model interprets it as an instruction, and the generated code makes an outbound call that sends data outside the perimeter; experiments on computer-use agents measured end-to-end exfiltration success rates up to 85%, consistent across multiple programming languages.",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties indirect prompt injection to measured end-to-end exfiltration success rates."
+  },
+  {
+   "source": "domain-level allow-lists",
+   "relation": "part_of",
+   "target": "egress patterns",
+   "quote": "three complementary egress patterns: domain-level allow-lists at the network layer, static egress IPs for downstream firewalls, and managed-proxy routes that inject credentials server-side.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists domain-level allow-lists among three egress patterns."
+  },
+  {
+   "source": "static egress IPs",
+   "relation": "part_of",
+   "target": "egress patterns",
+   "quote": "three complementary egress patterns: domain-level allow-lists at the network layer, static egress IPs for downstream firewalls, and managed-proxy routes that inject credentials server-side.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists static egress IPs among three egress patterns."
+  },
+  {
+   "source": "managed-proxy routes",
+   "relation": "part_of",
+   "target": "egress patterns",
+   "quote": "three complementary egress patterns: domain-level allow-lists at the network layer, static egress IPs for downstream firewalls, and managed-proxy routes that inject credentials server-side.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists managed-proxy routes among three egress patterns."
+  },
+  {
+   "source": "managed proxy",
+   "relation": "contrasts_with",
+   "target": "environment variables",
+   "quote": "Credentialed calls belong behind a managed proxy. A proxy injects API keys and tokens server-side after the request leaves the sandbox, so the executing code never holds the secret; environment variables are a poor fit because OWASP notes they are generally accessible to all processes and may end up in logs",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts managed proxy with environment variables as poor fit."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "proxy routing",
+   "relation": "measured_by",
+   "target": "latency",
+   "quote": "Proxy routing adds latency that compounds across tool chains. Istio benchmarks measured 3 milliseconds at the median and 20 milliseconds at P90 under higher concurrency",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says proxy routing adds latency; benchmarks measured latency, not proxy routing."
+  },
+  {
+   "source": "Agent Sandbox Egress Control & Outbound Allow-Listing",
+   "relation": "proposed_by",
+   "target": "Blaxel",
+   "quote": "Notes on: Agent Sandbox Egress Control & Outbound Allow-Listing | Blaxel",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only shows Blaxel as author/source of the notes, not proposer."
+  }
+ ]
+}

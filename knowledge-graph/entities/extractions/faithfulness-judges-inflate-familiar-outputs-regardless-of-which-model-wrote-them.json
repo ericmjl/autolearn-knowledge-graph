@@ -1,0 +1,133 @@
+{
+ "note": "faithfulness-judges-inflate-familiar-outputs-regardless-of-which-model-wrote-them",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "96548a7a1797efa2",
+ "extracted_at": "2026-12-04T13:28:49-05:00",
+ "prompt_tokens": 1539,
+ "completion_tokens": 4919,
+ "reasoning_tokens": 3814,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 114.2,
+ "completion_tokens_all": 4919,
+ "entities": [
+  {
+   "name": "Faithfulness judge",
+   "type": "Concept",
+   "quote": "A claim-level faithfulness judge scores a grounded answer against its retrieved context"
+  },
+  {
+   "name": "Perplexity",
+   "type": "Metric",
+   "quote": "LLMs assign significantly higher evaluations to outputs with lower perplexity than human evaluators"
+  },
+  {
+   "name": "Self-preference",
+   "type": "Concept",
+   "quote": "8 of 20 models showed positive self-preference in the earlier framework"
+  },
+  {
+   "name": "Structured multi-dimensional forced-choice evaluation",
+   "type": "Method",
+   "quote": "Structured multi-dimensional forced-choice evaluation reduces self-preference bias by about 31.5% on average"
+  },
+  {
+   "name": "Familiarity probe",
+   "type": "Method",
+   "quote": "Then add a familiarity probe: a set of held-out answers from other tools, styles, or domains that the faithfulness judge must grade fairly, confirming that its verdict does not swing with perplexity."
+  },
+  {
+   "name": "Supported-claim ratio",
+   "type": "Metric",
+   "quote": "so the supported-claim ratio and the unsupported-claim localization both drift toward the generator's habits."
+  },
+  {
+   "name": "Unsupported-claim localization",
+   "type": "Metric",
+   "quote": "so the supported-claim ratio and the unsupported-claim localization both drift toward the generator's habits."
+  },
+  {
+   "name": "Discriminability",
+   "type": "Concept",
+   "quote": "Treat a same-family judge as untrustworthy even when it clears discriminability"
+  },
+  {
+   "name": "Same-family judge",
+   "type": "Concept",
+   "quote": "Treat a same-family judge as untrustworthy even when it clears discriminability"
+  },
+  {
+   "name": "Familiarity-gap regression",
+   "type": "Concept",
+   "quote": "block the gate on familiarity-gap regression just as on unsupported-claim rate"
+  },
+  {
+   "name": "Unsupported-claim rate",
+   "type": "Metric",
+   "quote": "block the gate on familiarity-gap regression just as on unsupported-claim rate"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Structured multi-dimensional forced-choice evaluation",
+   "relation": "improves_on",
+   "target": "Self-preference",
+   "quote": "Structured multi-dimensional forced-choice evaluation reduces self-preference bias by about 31.5% on average",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the evaluation reduces self-preference bias by about 31.5%."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Faithfulness judge",
+   "relation": "measured_by",
+   "target": "Supported-claim ratio",
+   "quote": "A faithfulness judge calibrated on its own generator's outputs learns the generator's style, length, and phrasing as the reference point; a lower-perplexity answer from that reference family scores higher on every axis, so the supported-claim ratio and the unsupported-claim localization both drift toward the generator's habits.",
+   "verifier": "co_mention",
+   "verifier_reason": "Supported-claim ratio is mentioned as a drifting axis, not as the judge's measurement."
+  },
+  {
+   "source": "Faithfulness judge",
+   "relation": "measured_by",
+   "target": "Unsupported-claim localization",
+   "quote": "A faithfulness judge calibrated on its own generator's outputs learns the generator's style, length, and phrasing as the reference point; a lower-perplexity answer from that reference family scores higher on every axis, so the supported-claim ratio and the unsupported-claim localization both drift toward the generator's habits.",
+   "verifier": "co_mention",
+   "verifier_reason": "Unsupported-claim localization is mentioned as drifting, not as the judge's measurement."
+  },
+  {
+   "source": "Familiarity probe",
+   "relation": "uses",
+   "target": "Perplexity",
+   "quote": "Then add a familiarity probe: a set of held-out answers from other tools, styles, or domains that the faithfulness judge must grade fairly, confirming that its verdict does not swing with perplexity.",
+   "verifier": "co_mention",
+   "verifier_reason": "Perplexity is a factor the probe checks, not a tool the probe uses.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "Faithfulness judge",
+   "relation": "depends_on",
+   "target": "Familiarity probe",
+   "quote": "Then add a familiarity probe: a set of held-out answers from other tools, styles, or domains that the faithfulness judge must grade fairly, confirming that its verdict does not swing with perplexity.",
+   "verifier": "co_mention",
+   "verifier_reason": "Probe is added to check the judge; judge does not depend on it."
+  },
+  {
+   "source": "Same-family judge",
+   "relation": "contrasts_with",
+   "target": "Discriminability",
+   "quote": "Treat a same-family judge as untrustworthy even when it clears discriminability",
+   "verifier": "co_mention",
+   "verifier_reason": "Discriminability is a criterion the judge clears, not an alternative."
+  }
+ ]
+}

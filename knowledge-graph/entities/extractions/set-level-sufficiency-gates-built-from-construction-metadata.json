@@ -1,0 +1,164 @@
+{
+ "note": "set-level-sufficiency-gates-built-from-construction-metadata",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "608b5b1bd67926e4",
+ "extracted_at": "2026-12-05T21:43:41-05:00",
+ "prompt_tokens": 1605,
+ "completion_tokens": 5641,
+ "reasoning_tokens": 4393,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 101.1,
+ "completion_tokens_all": 5641,
+ "entities": [
+  {
+   "name": "Set-level sufficiency gates",
+   "type": "Concept",
+   "quote": "Set-level sufficiency gates, built from construction metadata"
+  },
+  {
+   "name": "Passage-level relevance gates",
+   "type": "Concept",
+   "quote": "Passage-level relevance gates certify a single passage against a single question"
+  },
+  {
+   "name": "SURE-RAG",
+   "type": "Method",
+   "quote": "Calibrated SURE-RAG reaches 0.9075 Macro-F1 on HotpotQA-RAG v3"
+  },
+  {
+   "name": "HotpotQA-RAG v3",
+   "type": "Dataset",
+   "quote": "HotpotQA-RAG v3 derives pair labels from construction metadata"
+  },
+  {
+   "name": "Macro-F1",
+   "type": "Metric",
+   "quote": "Calibrated SURE-RAG reaches 0.9075 Macro-F1 on HotpotQA-RAG v3"
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "a GPT-4o judge (0.7284)"
+  },
+  {
+   "name": "HaluBench",
+   "type": "Dataset",
+   "quote": "On natural hallucination detection (HaluBench), the ranking reverses"
+  },
+  {
+   "name": "unsafe-F1",
+   "type": "Metric",
+   "quote": "with GPT-4o at 0.7389 unsafe-F1 against SURE-RAG's 0.3343"
+  },
+  {
+   "name": "binary ECE",
+   "type": "Metric",
+   "quote": "calibration improves binary ECE from 0.0304 to 0.0198"
+  },
+  {
+   "name": "mean pooling",
+   "type": "Method",
+   "quote": "far above mean pooling (0.6516)"
+  },
+  {
+   "name": "concat cross-encoder",
+   "type": "Method",
+   "quote": "matching a strong concat cross-encoder with full auditability"
+  },
+  {
+   "name": "construction metadata",
+   "type": "Concept",
+   "quote": "built from construction metadata"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Set-level sufficiency gates",
+   "relation": "uses",
+   "target": "construction metadata",
+   "quote": "Set-level sufficiency gates, built from construction metadata",
+   "verifier": "supported",
+   "verifier_reason": "Quote says gates are built from construction metadata.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "SURE-RAG",
+   "relation": "evaluated_on",
+   "target": "HotpotQA-RAG v3",
+   "quote": "Calibrated SURE-RAG reaches 0.9075 Macro-F1 on HotpotQA-RAG v3",
+   "verifier": "supported",
+   "verifier_reason": "SURE-RAG reaches a score on HotpotQA-RAG v3."
+  },
+  {
+   "source": "SURE-RAG",
+   "relation": "measured_by",
+   "target": "Macro-F1",
+   "quote": "Calibrated SURE-RAG reaches 0.9075 Macro-F1 on HotpotQA-RAG v3",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports SURE-RAG's Macro-F1 score."
+  },
+  {
+   "source": "SURE-RAG",
+   "relation": "improves_on",
+   "target": "mean pooling",
+   "quote": "Calibrated SURE-RAG reaches 0.9075 Macro-F1 on HotpotQA-RAG v3, far above mean pooling (0.6516)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says SURE-RAG is far above mean pooling."
+  },
+  {
+   "source": "SURE-RAG",
+   "relation": "improves_on",
+   "target": "GPT-4o",
+   "quote": "Calibrated SURE-RAG reaches 0.9075 Macro-F1 on HotpotQA-RAG v3, far above mean pooling (0.6516) and a GPT-4o judge (0.7284)",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares SURE-RAG favorably to GPT-4o judge."
+  },
+  {
+   "source": "HotpotQA-RAG v3",
+   "relation": "uses",
+   "target": "construction metadata",
+   "quote": "HotpotQA-RAG v3 derives pair labels from construction metadata",
+   "verifier": "supported",
+   "verifier_reason": "Quote says HotpotQA-RAG v3 derives labels from metadata.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "SURE-RAG",
+   "relation": "evaluated_on",
+   "target": "HaluBench",
+   "quote": "On natural hallucination detection (HaluBench), the ranking reverses, with GPT-4o at 0.7389 unsafe-F1 against SURE-RAG's 0.3343",
+   "verifier": "supported",
+   "verifier_reason": "Quote places SURE-RAG on HaluBench with a score."
+  },
+  {
+   "source": "SURE-RAG",
+   "relation": "measured_by",
+   "target": "unsafe-F1",
+   "quote": "with GPT-4o at 0.7389 unsafe-F1 against SURE-RAG's 0.3343",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports SURE-RAG's unsafe-F1 value."
+  },
+  {
+   "source": "GPT-4o",
+   "relation": "contrasts_with",
+   "target": "SURE-RAG",
+   "quote": "with GPT-4o at 0.7389 unsafe-F1 against SURE-RAG's 0.3343",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets GPT-4o against SURE-RAG."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

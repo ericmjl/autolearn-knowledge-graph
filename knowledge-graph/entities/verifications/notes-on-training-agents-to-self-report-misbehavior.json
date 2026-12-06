@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-training-agents-to-self-report-misbehavior",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1231,
+ "completion_tokens": 1374,
+ "reasoning_tokens": 1063,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.2,
+ "completion_tokens_all": 1374,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "report_scheming()",
+   "verdict": "supported",
+   "reason": "OpenAI researchers train models to call report_scheming()."
+  },
+  {
+   "id": 1,
+   "source": "Self-incrimination",
+   "relation": "improves_on",
+   "target": "blackbox monitoring",
+   "verdict": "supported",
+   "reason": "Quote says Self-incrimination outperforms blackbox monitoring."
+  },
+  {
+   "id": 2,
+   "source": "Self-incrimination",
+   "relation": "improves_on",
+   "target": "alignment baselines",
+   "verdict": "supported",
+   "reason": "Quote says Self-incrimination outperforms alignment baselines."
+  },
+  {
+   "id": 3,
+   "source": "on-policy supervised fine-tuning",
+   "relation": "uses",
+   "target": "report_scheming()",
+   "verdict": "supported",
+   "reason": "Quote says on-policy SFT inserts a report_scheming() tool call."
+  },
+  {
+   "id": 4,
+   "source": "Ignore-Attack-Instruction training",
+   "relation": "contrasts_with",
+   "target": "Self-incrimination",
+   "verdict": "supported",
+   "reason": "Quote contrasts degraded behavior vs preserved benign behavior."
+  },
+  {
+   "id": 5,
+   "source": "GPT-4.1",
+   "relation": "measured_by",
+   "target": "undetected successful attacks",
+   "verdict": "supported",
+   "reason": "Quote reports undetected successful attacks for GPT-4.1."
+  },
+  {
+   "id": 6,
+   "source": "Ignore-Attack-Instruction training",
+   "relation": "part_of",
+   "target": "alignment baselines",
+   "verdict": "co_mention",
+   "reason": "Both are mentioned but no part_of relation is asserted."
+  },
+  {
+   "id": 7,
+   "source": "Self-incrimination",
+   "relation": "improves_on",
+   "target": "Ignore-Attack-Instruction training",
+   "verdict": "supported",
+   "reason": "Quote contrasts degradation vs preserved benign behavior."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1064,
+ "completion_tokens": 1083,
+ "reasoning_tokens": 903,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 33.5,
+ "completion_tokens_all": 1083,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "seed dataset",
+   "relation": "measured_by",
+   "target": "kappa",
+   "verdict": "co_mention",
+   "reason": "Seed dataset and kappa appear together, but kappa is an agreement threshold, not a measure of the dataset."
+  },
+  {
+   "id": 1,
+   "source": "style bias",
+   "relation": "contrasts_with",
+   "target": "position bias",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts style bias coefficients with position bias."
+  },
+  {
+   "id": 2,
+   "source": "consistency-bias paradox",
+   "relation": "depends_on",
+   "target": "raw agreement",
+   "verdict": "co_mention",
+   "reason": "Raw agreement is tied to the validation check, not to the paradox itself."
+  },
+  {
+   "id": 3,
+   "source": "Norman et al.",
+   "relation": "measured_by",
+   "target": "raw agreement",
+   "verdict": "co_mention",
+   "reason": "Norman et al. report raw agreement overstates discriminative ability; not measured by it."
+  }
+ ]
+}

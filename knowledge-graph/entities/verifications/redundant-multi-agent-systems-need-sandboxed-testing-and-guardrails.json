@@ -1,0 +1,38 @@
+{
+ "note": "redundant-multi-agent-systems-need-sandboxed-testing-and-guardrails",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 966,
+ "completion_tokens": 607,
+ "reasoning_tokens": 458,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.6,
+ "completion_tokens_all": 607,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Redundant multi-agent systems",
+   "relation": "contrasts_with",
+   "target": "Emergent drift",
+   "verdict": "supported",
+   "reason": "Quote sets fault-tolerance improvement against compounding errors and emergent drift with \"but\"."
+  },
+  {
+   "id": 1,
+   "source": "Compounding errors",
+   "relation": "contrasts_with",
+   "target": "Fault tolerance",
+   "verdict": "supported",
+   "reason": "\"improve fault tolerance, but compounding errors...\" sets the two against each other."
+  },
+  {
+   "id": 2,
+   "source": "Multi-agent systems",
+   "relation": "depends_on",
+   "target": "component redundancy",
+   "verdict": "supported",
+   "reason": "MAS are fault tolerant \"mainly due to component redundancy\", indicating reliance on it."
+  }
+ ]
+}

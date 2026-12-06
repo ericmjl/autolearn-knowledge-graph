@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-self-preference-bias-in-llm-as-a-judge",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 918,
+ "completion_tokens": 621,
+ "reasoning_tokens": 488,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.2,
+ "completion_tokens_all": 621,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Self-preference bias",
+   "relation": "part_of",
+   "target": "LLM-as-a-judge",
+   "verdict": "co_mention",
+   "reason": "Quote mentions bias within LLM-as-a-judge evaluation but does not assert part_of."
+  },
+  {
+   "id": 1,
+   "source": "Self-preference bias",
+   "relation": "depends_on",
+   "target": "output familiarity",
+   "verdict": "supported",
+   "reason": "Quote states self-preference bias is driven by output familiarity."
+  },
+  {
+   "id": 2,
+   "source": "Self-preference bias",
+   "relation": "depends_on",
+   "target": "perplexity",
+   "verdict": "co_mention",
+   "reason": "Quote equates essence with perplexity, not dependency."
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "note": "future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "80f9c8d1fdc3224e",
+ "extracted_at": "2026-12-04T13:49:55-05:00",
+ "prompt_tokens": 1433,
+ "completion_tokens": 5038,
+ "reasoning_tokens": 4153,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 110.2,
+ "completion_tokens_all": 5038,
+ "entities": [
+  {
+   "name": "Future-commit leakage",
+   "type": "Concept",
+   "quote": "Future-commit leakage hides reference fixes inside coding-agent benchmarks: SWE-bench Multilingual containers retained Git history beyond the specified base commit"
+  },
+  {
+   "name": "SWE-bench Multilingual",
+   "type": "Dataset",
+   "quote": "SWE-bench Multilingual containers retained Git history beyond the specified base commit for non-Python repositories"
+  },
+  {
+   "name": "Claw-SWE-Bench",
+   "type": "Dataset",
+   "quote": "Claw-SWE-Bench found that cleanup lowers Pass@1 for every model tested"
+  },
+  {
+   "name": "Pass@1",
+   "type": "Metric",
+   "quote": "cleanup lowers Pass@1 for every model tested"
+  },
+  {
+   "name": "Opus 4.7",
+   "type": "Tool",
+   "quote": "(Opus 4.7 by 8.0 points, Kimi 2.6 by 5.0, Qwen 3.6-flash by 2.0)"
+  },
+  {
+   "name": "Kimi 2.6",
+   "type": "Tool",
+   "quote": "Kimi 2.6 by 5.0"
+  },
+  {
+   "name": "Qwen 3.6-flash",
+   "type": "Tool",
+   "quote": "Qwen 3.6-flash by 2.0"
+  },
+  {
+   "name": "sealed harness",
+   "type": "Method",
+   "quote": "its sealed harness removes git history and network access so the score reflects ability rather than retrieval"
+  },
+  {
+   "name": "audit-style probe",
+   "type": "Method",
+   "quote": "verify with an audit-style probe before trusting a score"
+  },
+  {
+   "name": "Git history",
+   "type": "Concept",
+   "quote": "retained Git history beyond the specified base commit"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Future-commit leakage",
+   "relation": "depends_on",
+   "target": "Git history",
+   "quote": "Future-commit leakage hides reference fixes inside coding-agent benchmarks: SWE-bench Multilingual containers retained Git history beyond the specified base commit",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties leakage to retained Git history beyond base commit."
+  },
+  {
+   "source": "Opus 4.7",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "quote": "cleanup lowers Pass@1 for every model tested (Opus 4.7 by 8.0 points",
+   "verifier": "supported",
+   "verifier_reason": "Opus 4.7 is quantified by Pass@1 drop of 8.0 points."
+  },
+  {
+   "source": "Kimi 2.6",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "quote": "Pass@1 for every model tested (Opus 4.7 by 8.0 points, Kimi 2.6 by 5.0",
+   "verifier": "supported",
+   "verifier_reason": "Kimi 2.6 is quantified by Pass@1 drop of 5.0 points."
+  },
+  {
+   "source": "Qwen 3.6-flash",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "quote": "Pass@1 for every model tested (Opus 4.7 by 8.0 points, Kimi 2.6 by 5.0, Qwen 3.6-flash by 2.0)",
+   "verifier": "supported",
+   "verifier_reason": "Qwen 3.6-flash is quantified by Pass@1 drop of 2.0 points."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Claw-SWE-Bench",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "quote": "Claw-SWE-Bench found that cleanup lowers Pass@1 for every model tested",
+   "verifier": "co_mention",
+   "verifier_reason": "Claw-SWE-Bench reports Pass@1 changes; not itself measured by Pass@1."
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "inkling/inkling-2-mini",
+  "small_model": "inkling/inkling-2-mini"
+}

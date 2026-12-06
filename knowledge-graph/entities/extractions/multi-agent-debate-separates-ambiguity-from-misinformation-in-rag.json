@@ -1,0 +1,127 @@
+{
+ "note": "multi-agent-debate-separates-ambiguity-from-misinformation-in-rag",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7fe131616865aab1",
+ "extracted_at": "2026-12-04T18:51:11-05:00",
+ "prompt_tokens": 1430,
+ "completion_tokens": 4870,
+ "reasoning_tokens": 4020,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 254.8,
+ "completion_tokens_all": 16870,
+ "entities": [
+  {
+   "name": "multi-agent debate",
+   "type": "Method",
+   "quote": "multi-agent debate is the mechanism that separates legitimate ambiguity from misinformation"
+  },
+  {
+   "name": "MADAM-RAG",
+   "type": "Method",
+   "quote": "MADAM-RAG reaches 34.40"
+  },
+  {
+   "name": "RAMDocs",
+   "type": "Dataset",
+   "quote": "RAMDocs, its benchmark of 500 ambiguous queries"
+  },
+  {
+   "name": "FaithEval",
+   "type": "Dataset",
+   "quote": "versus 57.70 on FaithEval"
+  },
+  {
+   "name": "AmbigDocs",
+   "type": "Dataset",
+   "quote": "MADAM-RAG gains up to 11.40% absolute on AmbigDocs"
+  },
+  {
+   "name": "Llama3.3-70B-Instruct",
+   "type": "Tool",
+   "quote": "Llama3.3-70B-Instruct alone scores 32.60 exact match"
+  },
+  {
+   "name": "exact match",
+   "type": "Metric",
+   "quote": "scores 32.60 exact match"
+  },
+  {
+   "name": "ambiguity",
+   "type": "Concept",
+   "quote": "legitimate ambiguity"
+  },
+  {
+   "name": "misinformation",
+   "type": "Concept",
+   "quote": "discarding misinformation"
+  },
+  {
+   "name": "conflict-detection problem",
+   "type": "Concept",
+   "quote": "MADAM-RAG attacks the conflict-detection problem"
+  }
+ ],
+ "relations": [
+  {
+   "source": "MADAM-RAG",
+   "relation": "evaluated_on",
+   "target": "RAMDocs",
+   "quote": "RAMDocs, its benchmark of 500 ambiguous queries with 1-3 valid answers, imbalanced support, and 0-2 misinformation and noise documents, is hard even for MADAM-RAG",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies RAMDocs as the benchmark MADAM-RAG struggles on."
+  },
+  {
+   "source": "MADAM-RAG",
+   "relation": "evaluated_on",
+   "target": "AmbigDocs",
+   "quote": "MADAM-RAG gains up to 11.40% absolute on AmbigDocs",
+   "verifier": "supported",
+   "verifier_reason": "Quote states MADAM-RAG gains on AmbigDocs."
+  },
+  {
+   "source": "MADAM-RAG",
+   "relation": "improves_on",
+   "target": "Llama3.3-70B-Instruct",
+   "quote": "Llama3.3-70B-Instruct alone scores 32.60 exact match and MADAM-RAG reaches 34.40",
+   "verifier": "supported",
+   "verifier_reason": "MADAM-RAG's 34.40 exceeds Llama3.3-70B-Instruct's 32.60."
+  },
+  {
+   "source": "Llama3.3-70B-Instruct",
+   "relation": "measured_by",
+   "target": "exact match",
+   "quote": "Llama3.3-70B-Instruct alone scores 32.60 exact match",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Llama3.3-70B-Instruct scores 32.60 exact match."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "MADAM-RAG",
+   "relation": "evaluated_on",
+   "target": "FaithEval",
+   "quote": "MADAM-RAG reaches 34.40, versus 57.70 on FaithEval",
+   "verifier": "co_mention",
+   "verifier_reason": "FaithEval is mentioned with a 57.70 score, but not clearly as MADAM-RAG's score."
+  },
+  {
+   "source": "MADAM-RAG",
+   "relation": "measured_by",
+   "target": "exact match",
+   "quote": "Llama3.3-70B-Instruct alone scores 32.60 exact match and MADAM-RAG reaches 34.40",
+   "verifier": "co_mention",
+   "verifier_reason": "Exact match is attached to Llama3.3-70B-Instruct, not explicitly to MADAM-RAG."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-agent-runtime-budget-one-ceiling-retries-included-len-p-van-der-hof",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 919,
+ "completion_tokens": 798,
+ "reasoning_tokens": 710,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.1,
+ "completion_tokens_all": 798,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "agent runtime budget",
+   "relation": "proposed_by",
+   "target": "Len P. van der Hof",
+   "verdict": "co_mention",
+   "reason": "Quote argues for the budget but does not say he introduced it."
+  },
+  {
+   "id": 1,
+   "source": "retry rules",
+   "relation": "part_of",
+   "target": "ROUTE framework",
+   "verdict": "supported",
+   "reason": "Quote says retry rules live inside ROUTE framework's utilization policy."
+  }
+ ]
+}

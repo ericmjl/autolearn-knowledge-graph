@@ -1,0 +1,30 @@
+{
+ "note": "growing-capability-makes-proxy-rewards-less-reliable",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 895,
+ "completion_tokens": 523,
+ "reasoning_tokens": 420,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.0,
+ "completion_tokens_all": 523,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "proxy reward",
+   "relation": "contrasts_with",
+   "target": "true reward",
+   "verdict": "supported",
+   "reason": "Quote sets proxy reward and true reward in opposition: raising one lowers the other."
+  },
+  {
+   "id": 1,
+   "source": "Gao et al. (2022)",
+   "relation": "measured_by",
+   "target": "KL divergence",
+   "verdict": "co_mention",
+   "reason": "KL divergence is a statistic in the reported trend, not a benchmark Gao et al. was measured on."
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "note": "notes-on-genai-drift-monitoring-why-your-model-s-behavior-changes-even-when-you-don-t-touch-it",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6911777f51de953a",
+ "extracted_at": "2026-12-05T02:18:20-05:00",
+ "prompt_tokens": 1620,
+ "completion_tokens": 5894,
+ "reasoning_tokens": 4659,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 135.7,
+ "completion_tokens_all": 5894,
+ "entities": [
+  {
+   "name": "data drift",
+   "type": "Concept",
+   "quote": "Data drift (covariate shift) responds to statistical distribution tests"
+  },
+  {
+   "name": "concept drift",
+   "type": "Concept",
+   "quote": "concept drift (relationship between inputs and outputs changed) requires monitoring prediction outcomes against ground truth"
+  },
+  {
+   "name": "schema drift",
+   "type": "Concept",
+   "quote": "feature/schema drift is best caught by pipeline validation"
+  },
+  {
+   "name": "prompt decay",
+   "type": "Concept",
+   "quote": "Providers updating models without notice cause prompt decay (prompts that once worked degrade without changing)"
+  },
+  {
+   "name": "embedding drift",
+   "type": "Concept",
+   "quote": "embedding drift moves retrieval semantics invisibly"
+  },
+  {
+   "name": "LLM drift",
+   "type": "Concept",
+   "quote": "LLM drift is semantic, not statistical."
+  },
+  {
+   "name": "continuous evaluation",
+   "type": "Concept",
+   "quote": "Continuous evaluation operates in three tiers."
+  },
+  {
+   "name": "scheduled batch evaluation",
+   "type": "Method",
+   "quote": "Scheduled batch evaluation on a weekly or biweekly cadence compares against last week's performance with threshold alerts"
+  },
+  {
+   "name": "real-time monitoring",
+   "type": "Method",
+   "quote": "real-time monitoring tracks predictions, latency and confidence scores on every inference"
+  },
+  {
+   "name": "shadow model comparison",
+   "type": "Method",
+   "quote": "shadow model comparison runs champion-challenger without exposing users"
+  },
+  {
+   "name": "pipeline validation",
+   "type": "Method",
+   "quote": "feature/schema drift is best caught by pipeline validation"
+  },
+  {
+   "name": "statistical distribution tests",
+   "type": "Method",
+   "quote": "Data drift (covariate shift) responds to statistical distribution tests"
+  }
+ ],
+ "relations": [
+  {
+   "source": "scheduled batch evaluation",
+   "relation": "part_of",
+   "target": "continuous evaluation",
+   "quote": "Continuous evaluation operates in three tiers. Scheduled batch evaluation on a weekly or biweekly cadence compares against last week's performance with threshold alerts, real-time monitoring tracks predictions, latency and confidence scores on every inference, and shadow model comparison runs champion-challenger without exposing users.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists scheduled batch evaluation as one of three tiers of continuous evaluation."
+  },
+  {
+   "source": "real-time monitoring",
+   "relation": "part_of",
+   "target": "continuous evaluation",
+   "quote": "Continuous evaluation operates in three tiers. Scheduled batch evaluation on a weekly or biweekly cadence compares against last week's performance with threshold alerts, real-time monitoring tracks predictions, latency and confidence scores on every inference, and shadow model comparison runs champion-challenger without exposing users.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists real-time monitoring as one of three tiers of continuous evaluation."
+  },
+  {
+   "source": "shadow model comparison",
+   "relation": "part_of",
+   "target": "continuous evaluation",
+   "quote": "Continuous evaluation operates in three tiers. Scheduled batch evaluation on a weekly or biweekly cadence compares against last week's performance with threshold alerts, real-time monitoring tracks predictions, latency and confidence scores on every inference, and shadow model comparison runs champion-challenger without exposing users.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists shadow model comparison as one of three tiers of continuous evaluation."
+  },
+  {
+   "source": "prompt decay",
+   "relation": "part_of",
+   "target": "LLM drift",
+   "quote": "LLM drift is semantic, not statistical.** Providers updating models without notice cause prompt decay",
+   "verifier": "supported",
+   "verifier_reason": "Quote presents prompt decay as a semantic aspect of LLM drift."
+  },
+  {
+   "source": "embedding drift",
+   "relation": "part_of",
+   "target": "LLM drift",
+   "quote": "LLM drift is semantic, not statistical.** Providers updating models without notice cause prompt decay (prompts that once worked degrade without changing), embedding drift moves retrieval semantics invisibly",
+   "verifier": "supported",
+   "verifier_reason": "Quote presents embedding drift alongside prompt decay as LLM drift."
+  },
+  {
+   "source": "data drift",
+   "relation": "contrasts_with",
+   "target": "concept drift",
+   "quote": "Data drift (covariate shift) responds to statistical distribution tests, concept drift (relationship between inputs and outputs changed) requires monitoring prediction outcomes against ground truth, and feature/schema drift is best caught by pipeline validation.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts data drift and concept drift with different monitoring responses."
+  },
+  {
+   "source": "concept drift",
+   "relation": "contrasts_with",
+   "target": "schema drift",
+   "quote": "Data drift (covariate shift) responds to statistical distribution tests, concept drift (relationship between inputs and outputs changed) requires monitoring prediction outcomes against ground truth, and feature/schema drift is best caught by pipeline validation.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts concept drift and feature/schema drift with different handling."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "schema drift",
+   "relation": "depends_on",
+   "target": "pipeline validation",
+   "quote": "feature/schema drift is best caught by pipeline validation",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says pipeline validation catches schema drift, not that schema drift depends on it."
+  },
+  {
+   "source": "data drift",
+   "relation": "depends_on",
+   "target": "statistical distribution tests",
+   "quote": "Data drift (covariate shift) responds to statistical distribution tests",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says data drift responds to statistical distribution tests, not that it depends on them."
+  }
+ ]
+}

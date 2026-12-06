@@ -1,0 +1,46 @@
+{
+ "note": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1039,
+ "completion_tokens": 710,
+ "reasoning_tokens": 537,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.1,
+ "completion_tokens_all": 710,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "repo-level tasks",
+   "relation": "contrasts_with",
+   "target": "standalone-code settings",
+   "verdict": "supported",
+   "reason": "Quote explicitly compares repo-level tasks with standalone-code settings."
+  },
+  {
+   "id": 1,
+   "source": "Addy Osmani",
+   "relation": "uses",
+   "target": "plans and specs",
+   "verdict": "co_mention",
+   "reason": "Plans and specs guide coding agents; not clearly used by Addy Osmani."
+  },
+  {
+   "id": 2,
+   "source": "Addy Osmani",
+   "relation": "uses",
+   "target": "write-code/run-tests/fix loop",
+   "verdict": "supported",
+   "reason": "He says to use a tight write-code/run-tests/fix loop."
+  },
+  {
+   "id": 3,
+   "source": "repo-level tasks",
+   "relation": "evaluated_on",
+   "target": "CodeAgentBench",
+   "verdict": "supported",
+   "reason": "Performance on repo-level tasks is measured on CodeAgentBench."
+  }
+ ]
+}

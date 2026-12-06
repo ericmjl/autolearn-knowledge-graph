@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-paper-page-ventor-qtest-threat-model-driven-verification-of-vendor-hosted-llm-apis",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1118,
+ "completion_tokens": 1765,
+ "reasoning_tokens": 1455,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 40.1,
+ "completion_tokens_all": 1765,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Ventor-QTest",
+   "relation": "uses",
+   "target": "stochastic process",
+   "verdict": "supported",
+   "reason": "Ventor-QTest formalizes routing as a stochastic process."
+  },
+  {
+   "id": 1,
+   "source": "Ventor-QTest",
+   "relation": "uses",
+   "target": "composite black-box audit",
+   "verdict": "supported",
+   "reason": "It runs a composite black-box audit."
+  },
+  {
+   "id": 2,
+   "source": "AFL",
+   "relation": "contrasts_with",
+   "target": "EFL",
+   "verdict": "supported",
+   "reason": "AFL and pronounced EFL are set against each other with while."
+  },
+  {
+   "id": 3,
+   "source": "GPQA-Diamond",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "co_mention",
+   "reason": "Quote only mentions GPQA-Diamond accuracy as a correlation target."
+  },
+  {
+   "id": 4,
+   "source": "Terminal-Bench",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "verdict": "co_mention",
+   "reason": "Quote only mentions Terminal-Bench pass rate as a decline target."
+  },
+  {
+   "id": 5,
+   "source": "hosted model routing",
+   "relation": "uses",
+   "target": "stochastic process",
+   "verdict": "supported",
+   "reason": "Routing is formalized as a stochastic process."
+  },
+  {
+   "id": 6,
+   "source": "repeated-request component",
+   "relation": "uses",
+   "target": "AFL",
+   "verdict": "wrong_type",
+   "reason": "Component measures AFL; it does not use AFL."
+  },
+  {
+   "id": 7,
+   "source": "long-sequence component",
+   "relation": "uses",
+   "target": "EFL",
+   "verdict": "wrong_type",
+   "reason": "Component measures EFL; it does not use EFL."
+  }
+ ]
+}

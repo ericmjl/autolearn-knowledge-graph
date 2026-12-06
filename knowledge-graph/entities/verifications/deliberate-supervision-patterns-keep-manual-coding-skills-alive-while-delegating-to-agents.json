@@ -1,0 +1,38 @@
+{
+ "note": "deliberate-supervision-patterns-keep-manual-coding-skills-alive-while-delegating-to-agents",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 927,
+ "completion_tokens": 848,
+ "reasoning_tokens": 711,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.8,
+ "completion_tokens_all": 848,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "cognitive offloading",
+   "relation": "contrasts_with",
+   "target": "effortful practice",
+   "verdict": "supported",
+   "reason": "Quote says cognitive offloading bypasses effortful practice, setting them against each other."
+  },
+  {
+   "id": 1,
+   "source": "perception gap",
+   "relation": "contrasts_with",
+   "target": "self-trust",
+   "verdict": "supported",
+   "reason": "Quote says perception gap means supervision cannot rest on self-trust, opposing them."
+  },
+  {
+   "id": 2,
+   "source": "full delegation",
+   "relation": "measured_by",
+   "target": "comprehension deficit",
+   "verdict": "co_mention",
+   "reason": "Quote reports a comprehension deficit as an outcome, not a benchmark/measurement target."
+  }
+ ]
+}

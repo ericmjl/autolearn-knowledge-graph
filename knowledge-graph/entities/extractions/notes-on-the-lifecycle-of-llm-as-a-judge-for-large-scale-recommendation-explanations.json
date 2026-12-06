@@ -1,0 +1,119 @@
+{
+ "note": "notes-on-the-lifecycle-of-llm-as-a-judge-for-large-scale-recommendation-explanations",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "80a09ca201d0d1e5",
+ "extracted_at": "2026-12-05T12:27:37-05:00",
+ "prompt_tokens": 1849,
+ "completion_tokens": 3046,
+ "reasoning_tokens": 2208,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 53.6,
+ "completion_tokens_all": 3046,
+ "entities": [
+  {
+   "name": "The Lifecycle of LLM-as-a-Judge for Large-Scale Recommendation Explanations",
+   "type": "Paper",
+   "quote": "Notes on: The Lifecycle of LLM-as-a-Judge for Large-Scale Recommendation Explanations"
+  },
+  {
+   "name": "Netflix",
+   "type": "Organization",
+   "quote": "Netflix runs judges over hundreds of thousands of show-level explanations per week"
+  },
+  {
+   "name": "RART",
+   "type": "Method",
+   "quote": "tunes them with Reasoning-Aligned Rubric Tuning (RART) that scores both labels and reasoning"
+  },
+  {
+   "name": "lifecycle",
+   "type": "Concept",
+   "quote": "an LLM judge deployed in a production system needs a lifecycle (birth, training, deployment, monitoring), not one-shot evaluation"
+  },
+  {
+   "name": "one-shot evaluation",
+   "type": "Concept",
+   "quote": "needs a lifecycle (birth, training, deployment, monitoring), not one-shot evaluation"
+  },
+  {
+   "name": "Phase I benchmark",
+   "type": "Dataset",
+   "quote": "The Phase I benchmark holds roughly 900 human-labeled explanations"
+  },
+  {
+   "name": "k=0 pass rate",
+   "type": "Metric",
+   "quote": "A sustained drop in the k=0 pass rate signals a generator-side regression rather than judge drift."
+  },
+  {
+   "name": "wrong-reason failures",
+   "type": "Concept",
+   "quote": "Reasoning-aligned tuning targets wrong-reason failures, not just wrong labels."
+  },
+  {
+   "name": "wrong labels",
+   "type": "Concept",
+   "quote": "Reasoning-aligned tuning targets wrong-reason failures, not just wrong labels."
+  },
+  {
+   "name": "rationale meta-judge",
+   "type": "Method",
+   "quote": "RART uses a rationale meta-judge over agreed-fail examples"
+  },
+  {
+   "name": "judge drift",
+   "type": "Concept",
+   "quote": "A sustained drop in the k=0 pass rate signals a generator-side regression rather than judge drift."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Netflix",
+   "relation": "uses",
+   "target": "RART",
+   "quote": "Netflix runs judges over hundreds of thousands of show-level explanations per week, starting with a class-balanced, rationale-annotated benchmark of about 900 human-labeled explanations, tunes them with Reasoning-Aligned Rubric Tuning (RART) that scores both labels and reasoning",
+   "verifier": "supported",
+   "verifier_reason": "Netflix tunes judges with RART, actively employing it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "lifecycle",
+   "relation": "contrasts_with",
+   "target": "one-shot evaluation",
+   "quote": "needs a lifecycle (birth, training, deployment, monitoring), not one-shot evaluation",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets lifecycle against one-shot evaluation (\"not one-shot evaluation\")."
+  },
+  {
+   "source": "RART",
+   "relation": "uses",
+   "target": "rationale meta-judge",
+   "quote": "RART uses a rationale meta-judge over agreed-fail examples",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly states RART uses a rationale meta-judge.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "wrong-reason failures",
+   "relation": "contrasts_with",
+   "target": "wrong labels",
+   "quote": "Reasoning-aligned tuning targets wrong-reason failures, not just wrong labels.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts wrong-reason failures with wrong labels (\"not just wrong labels\")."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

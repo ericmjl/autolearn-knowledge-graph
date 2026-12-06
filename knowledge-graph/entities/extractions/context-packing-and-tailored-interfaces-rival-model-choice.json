@@ -1,0 +1,140 @@
+{
+ "note": "context-packing-and-tailored-interfaces-rival-model-choice",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "01d572019499acec",
+ "extracted_at": "2026-12-04T12:13:03-05:00",
+ "prompt_tokens": 1416,
+ "completion_tokens": 4080,
+ "reasoning_tokens": 3143,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 76.1,
+ "completion_tokens_all": 4080,
+ "entities": [
+  {
+   "name": "Addy Osmani",
+   "type": "Person",
+   "quote": "Addy Osmani's 2026 workflow treats context and model choice as parallel, co-equal recommendations"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic's guide makes the interface side explicit"
+  },
+  {
+   "name": "2026 workflow",
+   "type": "Method",
+   "quote": "Addy Osmani's 2026 workflow treats context and model choice as parallel, co-equal recommendations"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "feed the model relevant code, docs, constraints, and pitfalls (via MCP, gitingest, or repo2txt)"
+  },
+  {
+   "name": "Model Context Protocol",
+   "type": "Tool",
+   "quote": "capabilities should be tailored to the use case with a well-documented interface (e.g., via Model Context Protocol)"
+  },
+  {
+   "name": "gitingest",
+   "type": "Tool",
+   "quote": "via MCP, gitingest, or repo2txt"
+  },
+  {
+   "name": "scaffolding",
+   "type": "Concept",
+   "quote": "the leverage in agentic work sits in the scaffolding around the model—context packaging, rules and examples, documented and tested tools"
+  },
+  {
+   "name": "augmented LLM",
+   "type": "Concept",
+   "quote": "the augmented LLM is the foundational building block"
+  },
+  {
+   "name": "poka-yoke constraints",
+   "type": "Concept",
+   "quote": "poka-yoke constraints such as absolute filepaths"
+  },
+  {
+   "name": "model choice",
+   "type": "Concept",
+   "quote": "context and model choice as parallel, co-equal recommendations"
+  },
+  {
+   "name": "tailored interfaces",
+   "type": "Concept",
+   "quote": "designing tailored interfaces matter as much as model choice"
+  }
+ ],
+ "relations": [
+  {
+   "source": "2026 workflow",
+   "relation": "proposed_by",
+   "target": "Addy Osmani",
+   "quote": "Addy Osmani's 2026 workflow treats context and model choice as parallel, co-equal recommendations",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the 2026 workflow to Addy Osmani."
+  },
+  {
+   "source": "2026 workflow",
+   "relation": "uses",
+   "target": "MCP",
+   "quote": "Addy Osmani's 2026 workflow treats context and model choice as parallel, co-equal recommendations: feed the model relevant code, docs, constraints, and pitfalls (via MCP, gitingest, or repo2txt)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the workflow feeds context via MCP.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "2026 workflow",
+   "relation": "uses",
+   "target": "gitingest",
+   "quote": "Addy Osmani's 2026 workflow treats context and model choice as parallel, co-equal recommendations: feed the model relevant code, docs, constraints, and pitfalls (via MCP, gitingest, or repo2txt)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists gitingest as a way to feed context.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "context packaging",
+    "type": "Concept",
+    "quote": "the leverage in agentic work sits in the scaffolding around the model—context packaging, rules and examples, documented and tested tools"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "context packaging",
+    "relation": "part_of",
+    "target": "scaffolding",
+    "quote": "the leverage in agentic work sits in the scaffolding around the model—context packaging, rules and examples, documented and tested tools"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "Model Context Protocol",
+   "quote": "Anthropic's guide makes the interface side explicit: the augmented LLM is the foundational building block, capabilities should be tailored to the use case with a well-documented interface (e.g., via Model Context Protocol)",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions MCP as an example interface, not Anthropic using it."
+  }
+ ]
+}

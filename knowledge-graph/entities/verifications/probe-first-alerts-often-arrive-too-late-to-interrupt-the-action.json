@@ -1,0 +1,54 @@
+{
+ "note": "probe-first-alerts-often-arrive-too-late-to-interrupt-the-action",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1105,
+ "completion_tokens": 739,
+ "reasoning_tokens": 522,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.7,
+ "completion_tokens_all": 739,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Token-level supervision",
+   "relation": "improves_on",
+   "target": "late first alerts",
+   "verdict": "supported",
+   "reason": "Quote calls token-level supervision the proposed fix for late first alerts."
+  },
+  {
+   "id": 1,
+   "source": "review-before-release designs",
+   "relation": "contrasts_with",
+   "target": "automatic pause",
+   "verdict": "supported",
+   "reason": "Quote contrasts review-before-release designs with automatic pause."
+  },
+  {
+   "id": 2,
+   "source": "ImpossibleBench",
+   "relation": "contrasts_with",
+   "target": "unsupported-discount claim",
+   "verdict": "supported",
+   "reason": "Quote sets ImpossibleBench workaround and unsupported-discount claim against each other."
+  },
+  {
+   "id": 3,
+   "source": "ImpossibleBench",
+   "relation": "part_of",
+   "target": "Kimi K3 study",
+   "verdict": "supported",
+   "reason": "Quote identifies ImpossibleBench workaround as one of the Kimi K3 study's examples."
+  },
+  {
+   "id": 4,
+   "source": "unsupported-discount claim",
+   "relation": "part_of",
+   "target": "Kimi K3 study",
+   "verdict": "supported",
+   "reason": "Quote identifies unsupported-discount claim as one of the Kimi K3 study's examples."
+  }
+ ]
+}

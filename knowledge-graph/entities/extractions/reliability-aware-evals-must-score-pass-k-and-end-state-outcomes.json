@@ -1,0 +1,123 @@
+{
+ "note": "reliability-aware-evals-must-score-pass-k-and-end-state-outcomes",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9156cbefd5e433d3",
+ "extracted_at": "2026-12-05T19:21:27-05:00",
+ "prompt_tokens": 1403,
+ "completion_tokens": 3266,
+ "reasoning_tokens": 2404,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 57.4,
+ "completion_tokens_all": 3266,
+ "entities": [
+  {
+   "name": "pass^k",
+   "type": "Metric",
+   "quote": "pass^k measures whether the agent can complete the same task k times"
+  },
+  {
+   "name": "end-state outcomes",
+   "type": "Concept",
+   "quote": "Reliability-aware evals must score pass^k and end-state outcomes, not average first-attempt success"
+  },
+  {
+   "name": "average first-attempt success",
+   "type": "Concept",
+   "quote": "Reliability-aware evals must score pass^k and end-state outcomes, not average first-attempt success"
+  },
+  {
+   "name": "𝜏-bench",
+   "type": "Dataset",
+   "quote": "The new source (Sierra's 𝜏-bench) supplies the mechanism."
+  },
+  {
+   "name": "𝜏-retail",
+   "type": "Dataset",
+   "quote": "the GPT-4o agent fell from under 50% average on 𝜏-retail to about 25% on pass^8"
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "the GPT-4o agent fell from under 50% average on 𝜏-retail to about 25% on pass^8"
+  },
+  {
+   "name": "Sierra",
+   "type": "Organization",
+   "quote": "The new source (Sierra's 𝜏-bench) supplies the mechanism."
+  },
+  {
+   "name": "reliability-aware evals",
+   "type": "Concept",
+   "quote": "Reliability-aware evals must score pass^k and end-state outcomes"
+  },
+  {
+   "name": "pass^8",
+   "type": "Metric",
+   "quote": "about 25% on pass^8"
+  }
+ ],
+ "relations": [
+  {
+   "source": "end-state outcomes",
+   "relation": "contrasts_with",
+   "target": "average first-attempt success",
+   "quote": "Reliability-aware evals must score pass^k and end-state outcomes, not average first-attempt success",
+   "verifier": "supported",
+   "verifier_reason": "\"not average first-attempt success\" sets the two against each other."
+  },
+  {
+   "source": "𝜏-bench",
+   "relation": "proposed_by",
+   "target": "Sierra",
+   "quote": "The new source (Sierra's 𝜏-bench) supplies the mechanism.",
+   "verifier": "supported",
+   "verifier_reason": "\"Sierra's 𝜏-bench\" attributes its origin to Sierra."
+  },
+  {
+   "source": "GPT-4o",
+   "relation": "evaluated_on",
+   "target": "𝜏-retail",
+   "quote": "the GPT-4o agent fell from under 50% average on 𝜏-retail to about 25% on pass^8",
+   "verifier": "supported",
+   "verifier_reason": "GPT-4o agent scored on 𝜏-retail (under 50% average)."
+  },
+  {
+   "source": "GPT-4o",
+   "relation": "measured_by",
+   "target": "pass^8",
+   "quote": "the GPT-4o agent fell from under 50% average on 𝜏-retail to about 25% on pass^8",
+   "verifier": "supported",
+   "verifier_reason": "GPT-4o agent scored about 25% on pass^8."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "reliability-aware evals",
+   "relation": "uses",
+   "target": "pass^k",
+   "quote": "Reliability-aware evals must score pass^k and end-state outcomes, not average first-attempt success",
+   "verifier": "co_mention",
+   "verifier_reason": "pass^k is a metric the evals score, not a tool they use.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "reliability-aware evals",
+   "relation": "uses",
+   "target": "end-state outcomes",
+   "quote": "Reliability-aware evals must score pass^k and end-state outcomes, not average first-attempt success",
+   "verifier": "co_mention",
+   "verifier_reason": "end-state outcomes are scored by the evals, not used as a component."
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "note": "re-measure-per-model-harness-fit-when-models-or-the-task-mix-change",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "051026dc83e71c6b",
+ "extracted_at": "2026-12-04T15:09:16-05:00",
+ "prompt_tokens": 1603,
+ "completion_tokens": 4810,
+ "reasoning_tokens": 3684,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 91.9,
+ "completion_tokens_all": 4810,
+ "entities": [
+  {
+   "name": "Harness-Bench",
+   "type": "Dataset",
+   "quote": "The paper reports Harness-Bench results: on 274 general tasks and 1,408 scored modules, no harness leads across all ten backends."
+  },
+  {
+   "name": "GLM-5.3",
+   "type": "Tool",
+   "quote": "GLM-5.3's general-task full-credit rate varies by 13.5 percentage points across harnesses"
+  },
+  {
+   "name": "OpenCode",
+   "type": "Tool",
+   "quote": "OpenCode leads mean score at 66.3"
+  },
+  {
+   "name": "OpenClaw",
+   "type": "Tool",
+   "quote": "OpenClaw leads full-credit attainment at 27.1 and the lowest API cost at $0.153 per task"
+  },
+  {
+   "name": "Nanobot",
+   "type": "Tool",
+   "quote": "with GPT-5.6 Sol, Nanobot spends 2.97 times OpenClaw's API cost and still lands a lower full-credit rate (24.82% versus 31.02%)"
+  },
+  {
+   "name": "GPT-5.6 Sol",
+   "type": "Tool",
+   "quote": "with GPT-5.6 Sol, Nanobot spends 2.97 times OpenClaw's API cost and still lands a lower full-credit rate (24.82% versus 31.02%)"
+  },
+  {
+   "name": "mean score",
+   "type": "Metric",
+   "quote": "OpenCode leads mean score at 66.3"
+  },
+  {
+   "name": "full-credit attainment",
+   "type": "Metric",
+   "quote": "OpenClaw leads full-credit attainment at 27.1"
+  },
+  {
+   "name": "API cost",
+   "type": "Metric",
+   "quote": "the lowest API cost at $0.153 per task"
+  },
+  {
+   "name": "paired evaluation",
+   "type": "Method",
+   "quote": "run the paired evaluation per model"
+  },
+  {
+   "name": "per-model selection",
+   "type": "Method",
+   "quote": "per-model selection improves held-out full-credit attainment by 2.53 to 2.73 points over a single shared harness"
+  },
+  {
+   "name": "single shared harness",
+   "type": "Concept",
+   "quote": "over a single shared harness"
+  }
+ ],
+ "relations": [
+  {
+   "source": "OpenCode",
+   "relation": "measured_by",
+   "target": "mean score",
+   "quote": "OpenCode leads mean score at 66.3",
+   "verifier": "supported",
+   "verifier_reason": "Quote states OpenCode leads mean score at 66.3."
+  },
+  {
+   "source": "OpenClaw",
+   "relation": "measured_by",
+   "target": "full-credit attainment",
+   "quote": "OpenClaw leads full-credit attainment at 27.1",
+   "verifier": "supported",
+   "verifier_reason": "Quote states OpenClaw leads full-credit attainment at 27.1."
+  },
+  {
+   "source": "OpenClaw",
+   "relation": "measured_by",
+   "target": "API cost",
+   "quote": "OpenClaw leads full-credit attainment at 27.1 and the lowest API cost at $0.153 per task",
+   "verifier": "supported",
+   "verifier_reason": "Quote states OpenClaw has lowest API cost at $0.153 per task."
+  },
+  {
+   "source": "Nanobot",
+   "relation": "contrasts_with",
+   "target": "OpenClaw",
+   "quote": "with GPT-5.6 Sol, Nanobot spends 2.97 times OpenClaw's API cost and still lands a lower full-credit rate (24.82% versus 31.02%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares Nanobot and OpenClaw on cost and full-credit rate."
+  },
+  {
+   "source": "Harness-Bench",
+   "relation": "uses",
+   "target": "paired evaluation",
+   "quote": "Harness-Bench adds the measurement discipline to the rule: pick the delivery metric you actually ship, run the paired evaluation per model, and select per model instead of sharing a single harness.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Harness-Bench requires running paired evaluation per model.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "per-model selection",
+   "relation": "improves_on",
+   "target": "single shared harness",
+   "quote": "per-model selection improves held-out full-credit attainment by 2.53 to 2.73 points over a single shared harness",
+   "verifier": "supported",
+   "verifier_reason": "Quote says per-model selection improves attainment over single shared harness."
+  },
+  {
+   "source": "OpenCode",
+   "relation": "contrasts_with",
+   "target": "OpenClaw",
+   "quote": "The delivery objective moves the ranking: OpenCode leads mean score at 66.3, while OpenClaw leads full-credit attainment at 27.1 and the lowest API cost at $0.153 per task.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts OpenCode and OpenClaw rankings with 'while'."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

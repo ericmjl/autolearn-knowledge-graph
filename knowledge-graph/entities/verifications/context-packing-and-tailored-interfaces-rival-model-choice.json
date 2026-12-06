@@ -1,0 +1,46 @@
+{
+ "note": "context-packing-and-tailored-interfaces-rival-model-choice",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1061,
+ "completion_tokens": 567,
+ "reasoning_tokens": 405,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.1,
+ "completion_tokens_all": 567,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "2026 workflow",
+   "relation": "proposed_by",
+   "target": "Addy Osmani",
+   "verdict": "supported",
+   "reason": "Quote attributes the 2026 workflow to Addy Osmani."
+  },
+  {
+   "id": 1,
+   "source": "2026 workflow",
+   "relation": "uses",
+   "target": "MCP",
+   "verdict": "supported",
+   "reason": "Quote says the workflow feeds context via MCP."
+  },
+  {
+   "id": 2,
+   "source": "2026 workflow",
+   "relation": "uses",
+   "target": "gitingest",
+   "verdict": "supported",
+   "reason": "Quote lists gitingest as a way to feed context."
+  },
+  {
+   "id": 3,
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "Model Context Protocol",
+   "verdict": "co_mention",
+   "reason": "Quote mentions MCP as an example interface, not Anthropic using it."
+  }
+ ]
+}

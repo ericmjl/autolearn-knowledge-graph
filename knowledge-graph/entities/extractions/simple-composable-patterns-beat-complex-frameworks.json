@@ -1,0 +1,114 @@
+{
+ "note": "simple-composable-patterns-beat-complex-frameworks",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6549445280bce2f6",
+ "extracted_at": "2026-12-05T21:49:54-05:00",
+ "prompt_tokens": 1438,
+ "completion_tokens": 3969,
+ "reasoning_tokens": 3091,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 73.8,
+ "completion_tokens_all": 3969,
+ "entities": [
+  {
+   "name": "Simple composable patterns",
+   "type": "Concept",
+   "quote": "Simple, composable patterns outperform complex frameworks because accuracy-only optimization makes agents needlessly complex and costly."
+  },
+  {
+   "name": "Complex frameworks",
+   "type": "Concept",
+   "quote": "Simple, composable patterns outperform complex frameworks because accuracy-only optimization makes agents needlessly complex and costly."
+  },
+  {
+   "name": "Accuracy-only optimization",
+   "type": "Concept",
+   "quote": "Simple, composable patterns outperform complex frameworks because accuracy-only optimization makes agents needlessly complex and costly."
+  },
+  {
+   "name": "Building effective agents",
+   "type": "Paper",
+   "quote": "Anthropic's \"Building effective agents\" argues that the most successful implementations used simple, composable patterns rather than complex frameworks or specialized libraries"
+  },
+  {
+   "name": "AI Agents That Matter",
+   "type": "Paper",
+   "quote": "Kapoor, Stroebl, Siegel, Nadgir, and Narayanan's \"AI Agents That Matter\" supplies the cost-side evidence"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic's \"Building effective agents\" argues that the most successful implementations used simple, composable patterns rather than complex frameworks or specialized libraries"
+  },
+  {
+   "name": "Joint cost-accuracy optimization",
+   "type": "Method",
+   "quote": "Their proposed joint cost-accuracy optimization shows potential to greatly reduce cost while maintaining accuracy"
+  },
+  {
+   "name": "Accuracy",
+   "type": "Metric",
+   "quote": "current benchmarks and evaluation practices narrowly focus on accuracy"
+  },
+  {
+   "name": "Overfitting",
+   "type": "Concept",
+   "quote": "better holdout sets and standardization to avoid overfitting and fragile agents"
+  },
+  {
+   "name": "Abstraction layers",
+   "type": "Concept",
+   "quote": "It also warns that abstraction layers obscure underlying prompts and responses"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Simple composable patterns",
+   "relation": "improves_on",
+   "target": "Complex frameworks",
+   "quote": "Simple, composable patterns outperform complex frameworks because accuracy-only optimization makes agents needlessly complex and costly.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says simple patterns outperform complex frameworks."
+  },
+  {
+   "source": "Building effective agents",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "Anthropic's \"Building effective agents\" argues that the most successful implementations used simple, composable patterns rather than complex frameworks or specialized libraries",
+   "verifier": "supported",
+   "verifier_reason": "Possessive \"Anthropic's\" attributes the article to Anthropic."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Joint cost-accuracy optimization",
+    "relation": "proposed_by",
+    "target": "AI Agents That Matter",
+    "quote": "Kapoor, Stroebl, Siegel, Nadgir, and Narayanan's \"AI Agents That Matter\" supplies the cost-side evidence: current benchmarks and evaluation practices narrowly focus on accuracy, which makes state-of-the-art agents needlessly complex and costly, misattributes accuracy gains, and conflates model and downstream developer needs. Their proposed joint cost-accuracy optimization shows potential to greatly reduce cost while maintaining accuracy"
+   },
+   "reason": "proposed_by target is Paper"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Building effective agents",
+   "relation": "contrasts_with",
+   "target": "Complex frameworks",
+   "quote": "Anthropic's \"Building effective agents\" argues that the most successful implementations used simple, composable patterns rather than complex frameworks or specialized libraries",
+   "verifier": "co_mention",
+   "verifier_reason": "Contrast is between simple patterns and complex frameworks, not the article."
+  }
+ ]
+}

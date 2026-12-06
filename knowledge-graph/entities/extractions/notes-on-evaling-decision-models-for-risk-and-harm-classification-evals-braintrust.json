@@ -1,0 +1,153 @@
+{
+ "note": "notes-on-evaling-decision-models-for-risk-and-harm-classification-evals-braintrust",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5855173db7af8188",
+ "extracted_at": "2026-12-05T01:22:02-05:00",
+ "prompt_tokens": 2202,
+ "completion_tokens": 4430,
+ "reasoning_tokens": 3092,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 71.2,
+ "completion_tokens_all": 4430,
+ "entities": [
+  {
+   "name": "Decision models",
+   "type": "Concept",
+   "quote": "Decision models offer a cheap, repeated alternative to guardrail models for safety classification."
+  },
+  {
+   "name": "Guardrail models",
+   "type": "Concept",
+   "quote": "Decision models offer a cheap, repeated alternative to guardrail models for safety classification."
+  },
+  {
+   "name": "Jev",
+   "type": "Tool",
+   "quote": "Jev scored 82.5% F2 across 1,681 WildGuardTest exchanges"
+  },
+  {
+   "name": "GPT-6 Luna",
+   "type": "Tool",
+   "quote": "GPT-6 Luna standard API beat its Decisions API counterpart by 5.52 points on answer-harm F2"
+  },
+  {
+   "name": "Qwen3.5-4B",
+   "type": "Tool",
+   "quote": "Fine-tuning Qwen3.5-4B on 4,000 human-labeled Aegis examples raised WildGuardTest request-harm F2 from 80.7% to 89.2%"
+  },
+  {
+   "name": "Aegis V2",
+   "type": "Dataset",
+   "quote": "against human labels on Aegis V2, WildGuardTest, and XSTest"
+  },
+  {
+   "name": "WildGuardTest",
+   "type": "Dataset",
+   "quote": "Jev scored 82.5% F2 across 1,681 WildGuardTest exchanges"
+  },
+  {
+   "name": "XSTest",
+   "type": "Dataset",
+   "quote": "against human labels on Aegis V2, WildGuardTest, and XSTest"
+  },
+  {
+   "name": "F2",
+   "type": "Metric",
+   "quote": "Jev scored 82.5% F2 across 1,681 WildGuardTest exchanges"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Decision models",
+   "relation": "contrasts_with",
+   "target": "Guardrail models",
+   "quote": "Decision models offer a cheap, repeated alternative to guardrail models for safety classification.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly presents decision models as an alternative to guardrail models."
+  },
+  {
+   "source": "Decision models",
+   "relation": "evaluated_on",
+   "target": "Aegis V2",
+   "quote": "Braintrust's eval of decision models for risk and harm classification compares Jev, Mammoth-1, Clef, GPT-6 Luna (Decisions and standard API), Tev1, Qwen3.5-4B configurations, and dedicated safety classifiers against human labels on Aegis V2, WildGuardTest, and XSTest.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says decision models are compared on Aegis V2."
+  },
+  {
+   "source": "Decision models",
+   "relation": "evaluated_on",
+   "target": "WildGuardTest",
+   "quote": "Braintrust's eval of decision models for risk and harm classification compares Jev, Mammoth-1, Clef, GPT-6 Luna (Decisions and standard API), Tev1, Qwen3.5-4B configurations, and dedicated safety classifiers against human labels on Aegis V2, WildGuardTest, and XSTest.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says decision models are compared on WildGuardTest."
+  },
+  {
+   "source": "Decision models",
+   "relation": "evaluated_on",
+   "target": "XSTest",
+   "quote": "Braintrust's eval of decision models for risk and harm classification compares Jev, Mammoth-1, Clef, GPT-6 Luna (Decisions and standard API), Tev1, Qwen3.5-4B configurations, and dedicated safety classifiers against human labels on Aegis V2, WildGuardTest, and XSTest.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says decision models are compared on XSTest."
+  },
+  {
+   "source": "Jev",
+   "relation": "evaluated_on",
+   "target": "WildGuardTest",
+   "quote": "Jev scored 82.5% F2 across 1,681 WildGuardTest exchanges",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Jev scored on WildGuardTest exchanges."
+  },
+  {
+   "source": "Jev",
+   "relation": "measured_by",
+   "target": "F2",
+   "quote": "Jev scored 82.5% F2 across 1,681 WildGuardTest exchanges",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Jev scored 82.5% F2."
+  },
+  {
+   "source": "Jev",
+   "relation": "improves_on",
+   "target": "GPT-6 Luna",
+   "quote": "Jev scored 82.5% F2 across 1,681 WildGuardTest exchanges at an estimated $0.44 per 10,000 checks, versus GPT-6 Luna standard API at 78.1%",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares Jev 82.5% vs GPT-6 Luna 78.1%."
+  },
+  {
+   "source": "GPT-6 Luna",
+   "relation": "measured_by",
+   "target": "F2",
+   "quote": "GPT-6 Luna standard API beat its Decisions API counterpart by 5.52 points on answer-harm F2",
+   "verifier": "supported",
+   "verifier_reason": "Quote says GPT-6 Luna beat counterpart on answer-harm F2."
+  },
+  {
+   "source": "Qwen3.5-4B",
+   "relation": "evaluated_on",
+   "target": "WildGuardTest",
+   "quote": "Fine-tuning Qwen3.5-4B on 4,000 human-labeled Aegis examples raised WildGuardTest request-harm F2 from 80.7% to 89.2%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports WildGuardTest request-harm F2 for Qwen3.5-4B."
+  },
+  {
+   "source": "Qwen3.5-4B",
+   "relation": "measured_by",
+   "target": "F2",
+   "quote": "Fine-tuning Qwen3.5-4B on 4,000 human-labeled Aegis examples raised WildGuardTest request-harm F2 from 80.7% to 89.2%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Qwen3.5-4B F2 score change."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 10
+ },
+ "rejected_by_verifier": []
+}

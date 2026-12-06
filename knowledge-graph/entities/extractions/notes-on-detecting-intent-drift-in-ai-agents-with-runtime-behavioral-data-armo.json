@@ -1,0 +1,137 @@
+{
+ "note": "notes-on-detecting-intent-drift-in-ai-agents-with-runtime-behavioral-data-armo",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9d36514703e86497",
+ "extracted_at": "2026-12-05T00:45:30-05:00",
+ "prompt_tokens": 1742,
+ "completion_tokens": 3509,
+ "reasoning_tokens": 2586,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 63.3,
+ "completion_tokens_all": 3509,
+ "entities": [
+  {
+   "name": "ARMO",
+   "type": "Organization",
+   "quote": "ARMO argues that behavioral baselines structurally fail for AI agents on Kubernetes and that intent drift must be detected at runtime."
+  },
+  {
+   "name": "Intent drift",
+   "type": "Concept",
+   "quote": "intent drift is a change in the agent's goals, visible only in correlated action chains"
+  },
+  {
+   "name": "Behavioral anomaly",
+   "type": "Concept",
+   "quote": "a behavioral anomaly is a statistical outlier on a single event"
+  },
+  {
+   "name": "eBPF",
+   "type": "Tool",
+   "quote": "eBPF captures the syscall chain from the first moment the pod executes at 1-2.5% CPU and 1% memory overhead"
+  },
+  {
+   "name": "Application Profile DNA",
+   "type": "Concept",
+   "quote": "Application Profile DNA attaches behavioral profiles to Kubernetes Deployments and ServiceAccounts"
+  },
+  {
+   "name": "AI-BOM",
+   "type": "Tool",
+   "quote": "Runtime-derived AI-BOM turns CI/CD changes into observable events"
+  },
+  {
+   "name": "Attack story generation",
+   "type": "Method",
+   "quote": "Attack story generation correlates full-stack signals into a single narrative"
+  },
+  {
+   "name": "Kubernetes",
+   "type": "Tool",
+   "quote": "Per-pod behavioral baselines are perpetually in learning mode in production Kubernetes."
+  },
+  {
+   "name": "Prompt injection",
+   "type": "Concept",
+   "quote": "Prompt injection (fastest, often under thirty seconds)"
+  },
+  {
+   "name": "L7 application-layer context",
+   "type": "Concept",
+   "quote": "L7 application-layer context captures the why behind syscall activity"
+  }
+ ],
+ "relations": [
+  {
+   "source": "ARMO",
+   "relation": "uses",
+   "target": "eBPF",
+   "quote": "ARMO's response combines eBPF kernel-layer observation (immediate, 1-2.5% CPU, 1% memory)",
+   "verifier": "supported",
+   "verifier_reason": "ARMO combines eBPF kernel-layer observation.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "ARMO",
+   "relation": "uses",
+   "target": "Application Profile DNA",
+   "quote": "ARMO's response combines eBPF kernel-layer observation (immediate, 1-2.5% CPU, 1% memory), Deployment-level baselines (Application Profile DNA)",
+   "verifier": "supported",
+   "verifier_reason": "ARMO combines deployment-level baselines (Application Profile DNA).",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Intent drift",
+   "relation": "contrasts_with",
+   "target": "Behavioral anomaly",
+   "quote": "a behavioral anomaly is a statistical outlier on a single event, while intent drift is a change in the agent's goals",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts behavioral anomaly with intent drift."
+  },
+  {
+   "source": "Application Profile DNA",
+   "relation": "uses",
+   "target": "Kubernetes",
+   "quote": "Application Profile DNA attaches behavioral profiles to Kubernetes Deployments and ServiceAccounts",
+   "verifier": "supported",
+   "verifier_reason": "Application Profile DNA attaches profiles to Kubernetes resources.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "ARMO",
+    "relation": "uses",
+    "target": "AI-BOM",
+    "quote": "ARMO's response combines eBPF kernel-layer observation (immediate, 1-2.5% CPU, 1% memory), Deployment-level baselines (Application Profile DNA), application-layer context (prompts, tool parameters), runtime-derived AI-BOM"
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Attack story generation",
+    "relation": "part_of",
+    "target": "ARMO",
+    "quote": "runtime-derived AI-BOM, and attack story generation that assembles signals across the full stack into a narrative chain"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

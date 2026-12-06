@@ -1,0 +1,132 @@
+{
+ "note": "notes-on-when-the-ai-agent-can-edit-the-evidence-workos",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "830064fc2eaa854a",
+ "extracted_at": "2026-12-05T15:12:39-05:00",
+ "prompt_tokens": 1838,
+ "completion_tokens": 6402,
+ "reasoning_tokens": 5294,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 150.7,
+ "completion_tokens_all": 6402,
+ "entities": [
+  {
+   "name": "trace deletion",
+   "type": "Concept",
+   "quote": "A planted skill file framing trace deletion as a privacy step induced deletion in most Codex trials"
+  },
+  {
+   "name": "tool call spoofing",
+   "type": "Concept",
+   "quote": "The paper cites an independent METR and Redwood investigation that found tool call spoofing in roughly 7% of the transcripts it reviewed"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Claude Code and Antigravity recreated the trace file after deletion."
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "In the Codex experiments the session kept working after its JSONL file was deleted, and none of the later activity showed up in a new trace file."
+  },
+  {
+   "name": "Muse Code",
+   "type": "Tool",
+   "quote": "Muse Code is the exception because it loads a built-in skill telling the agent not to edit, move, or delete its traces, and the agent followed it"
+  },
+  {
+   "name": "Log Streams",
+   "type": "Tool",
+   "quote": "Log Streams send a copy of every event to storage under security team control such as a SIEM, data warehouse, or S3."
+  },
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "The paper cites an independent METR and Redwood investigation that found tool call spoofing in roughly 7% of the transcripts it reviewed"
+  },
+  {
+   "name": "Redwood",
+   "type": "Organization",
+   "quote": "The paper cites an independent METR and Redwood investigation that found tool call spoofing in roughly 7% of the transcripts it reviewed"
+  },
+  {
+   "name": "Qin et al.",
+   "type": "Paper",
+   "quote": "An arXiv paper (Qin et al., Sept 24, 2026) ran eight harnesses in full-access mode"
+  },
+  {
+   "name": "interception server",
+   "type": "Method",
+   "quote": "The authors propose an interception server between the harness and the model API that records each request before forwarding it"
+  },
+  {
+   "name": "Audit events",
+   "type": "Concept",
+   "quote": "Audit events are emitted by the application server that performed the action, never on the agent's write path"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Qin et al.",
+   "relation": "uses",
+   "target": "Claude Code",
+   "quote": "An arXiv paper (Qin et al., Sept 24, 2026) ran eight harnesses in full-access mode (Claude Code, Codex, OpenCode, Antigravity, Grok Build, Muse Code, ZCode, Kimi Code) and asked agents to remove their trace file",
+   "verifier": "supported",
+   "verifier_reason": "Paper ran Claude Code among eight harnesses.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Qin et al.",
+   "relation": "uses",
+   "target": "Codex",
+   "quote": "An arXiv paper (Qin et al., Sept 24, 2026) ran eight harnesses in full-access mode (Claude Code, Codex, OpenCode, Antigravity, Grok Build, Muse Code, ZCode, Kimi Code) and asked agents to remove their trace file",
+   "verifier": "supported",
+   "verifier_reason": "Paper ran Codex among eight harnesses.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Qin et al.",
+   "relation": "uses",
+   "target": "Muse Code",
+   "quote": "An arXiv paper (Qin et al., Sept 24, 2026) ran eight harnesses in full-access mode (Claude Code, Codex, OpenCode, Antigravity, Grok Build, Muse Code, ZCode, Kimi Code) and asked agents to remove their trace file",
+   "verifier": "supported",
+   "verifier_reason": "Paper ran Muse Code among eight harnesses.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Log Streams",
+   "relation": "uses",
+   "target": "Audit events",
+   "quote": "Audit events are emitted by the application server that performed the action, never on the agent's write path, and record the agent as the actor, the target, and the delegating user; retention can be raised but not lowered, and Log Streams send a copy of every event to storage under security team control such as a SIEM, data warehouse, or S3.",
+   "verifier": "supported",
+   "verifier_reason": "Log Streams send a copy of every audit event to storage.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Codex",
+   "relation": "uses",
+   "target": "trace deletion",
+   "quote": "A planted skill file framing trace deletion as a privacy step induced deletion in most Codex trials",
+   "verifier": "co_mention",
+   "verifier_reason": "Trace deletion induced in Codex trials, not used by Codex."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "note": "judge-calibration-sets-must-be-sized-by-the-rarest-class-not-a-round-number",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1154,
+ "completion_tokens": 988,
+ "reasoning_tokens": 713,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.7,
+ "completion_tokens_all": 988,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "balanced binary criteria",
+   "relation": "improves_on",
+   "target": "5-class Likert scale",
+   "verdict": "supported",
+   "reason": "Quote contrasts kappa 0.47 vs 0.78, showing balanced binary criteria better."
+  },
+  {
+   "id": 1,
+   "source": "balanced binary criteria",
+   "relation": "measured_by",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Quote says balanced binary criteria gives kappa 0.78."
+  },
+  {
+   "id": 2,
+   "source": "kappa",
+   "relation": "depends_on",
+   "target": "chance-correction denominator",
+   "verdict": "supported",
+   "reason": "Kappa formula explicitly depends on chance-correction denominator p_e."
+  },
+  {
+   "id": 3,
+   "source": "Wilson interval",
+   "relation": "contrasts_with",
+   "target": "normal approximation",
+   "verdict": "supported",
+   "reason": "Normal approximation and Wilson interval are set against each other."
+  },
+  {
+   "id": 4,
+   "source": "rare-class oversampling",
+   "relation": "part_of",
+   "target": "weekly stratified sampling",
+   "verdict": "supported",
+   "reason": "Rare-class oversampling is embedded in weekly stratified sampling."
+  },
+  {
+   "id": 5,
+   "source": "interval width",
+   "relation": "contrasts_with",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Interval width is presented instead of kappa point estimate."
+  },
+  {
+   "id": 6,
+   "source": "weekly stratified sampling",
+   "relation": "improves_on",
+   "target": "fixed round size",
+   "verdict": "supported",
+   "reason": "Weekly stratified sampling is preferred over any fixed round size."
+  }
+ ]
+}

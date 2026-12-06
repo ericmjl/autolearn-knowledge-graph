@@ -1,0 +1,30 @@
+{
+ "note": "mcp-tool-mixing-expands-capability-but-risks-the-lethal-trifecta",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 917,
+ "completion_tokens": 363,
+ "reasoning_tokens": 264,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.8,
+ "completion_tokens_all": 363,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "lethal trifecta",
+   "relation": "proposed_by",
+   "target": "Simon Willison",
+   "verdict": "supported",
+   "reason": "Quote attributes \"The lethal trifecta for AI agents\" to Simon Willison."
+  },
+  {
+   "id": 1,
+   "source": "augmented LLM",
+   "relation": "uses",
+   "target": "MCP",
+   "verdict": "supported",
+   "reason": "Quote says MCP is used to tailor an augmented LLM's capabilities."
+  }
+ ]
+}

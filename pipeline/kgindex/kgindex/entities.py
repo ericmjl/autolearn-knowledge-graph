@@ -1029,7 +1029,7 @@ def rebuild_entity_store(embed=True):
             "store": b["path"]}
 
 
-LOCK_PATH = Path(os.path.expanduser("~/.cache/kg-wiki/kg.lock"))
+LOCK_PATH = Path(os.environ.get("KG_CACHE", os.path.expanduser("~/.cache/kg-wiki"))) / "kg.lock"
 STATE_PATH = ENT_DIR / "state.json"
 BACKFILL_LOG = Path(os.path.expanduser("~/.cache/kg-wiki/entity-backfill.log"))
 # Worst observed time for one note (extract 562 s + verify 58 s); do not start a note with less budget than this.

@@ -1,0 +1,100 @@
+{
+ "note": "notes-on-agent-runtime-budget-one-ceiling-retries-included-len-p-van-der-hof",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "647b1434d88e088d",
+ "extracted_at": "2026-12-04T20:20:02-05:00",
+ "prompt_tokens": 1876,
+ "completion_tokens": 4286,
+ "reasoning_tokens": 3547,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 312.5,
+ "completion_tokens_all": 16286,
+ "entities": [
+  {
+   "name": "Len P. van der Hof",
+   "type": "Person",
+   "quote": "Len P. van der Hof argues that an agent runtime budget must be one per-task ceiling"
+  },
+  {
+   "name": "agent runtime budget",
+   "type": "Concept",
+   "quote": "an agent runtime budget must be one per-task ceiling covering tokens, money, wall-clock time and tool calls"
+  },
+  {
+   "name": "ROUTE framework",
+   "type": "Tool",
+   "quote": "He embeds the rule inside the ROUTE framework (register, objective typing, utilize policy, track, evolve)"
+  },
+  {
+   "name": "retry rules",
+   "type": "Concept",
+   "quote": "where the retry rules live in utilization policy"
+  },
+  {
+   "name": "OpenAI's Agents SDK",
+   "type": "Tool",
+   "quote": "OpenAI's Agents SDK raises MaxTurnsExceeded when a run passes its max_turns limit"
+  },
+  {
+   "name": "MaxTurnsExceeded",
+   "type": "Concept",
+   "quote": "OpenAI's Agents SDK raises MaxTurnsExceeded when a run passes its max_turns limit"
+  },
+  {
+   "name": "Anthropic's Claude Agent SDK",
+   "type": "Tool",
+   "quote": "Anthropic's Claude Agent SDK dollar cap counts only the call's own spend, and a /clear starts the budget over"
+  },
+  {
+   "name": "Anthropic's Messages API",
+   "type": "Tool",
+   "quote": "Anthropic's Messages API is stateless and always sends the full conversational history"
+  },
+  {
+   "name": "Google's Site Reliability Engineering book",
+   "type": "Paper",
+   "quote": "Google's Site Reliability Engineering book warns that three layers each retrying three times (four attempts) can turn one action into 64 attempts"
+  },
+  {
+   "name": "randomized exponential backoff",
+   "type": "Method",
+   "quote": "retry only safe error types a fixed number of times, with randomized exponential backoff"
+  },
+  {
+   "name": "retry counter",
+   "type": "Metric",
+   "quote": "log a retry counter per task and alert when calls per task rise while the number of incoming tasks stays flat"
+  }
+ ],
+ "relations": [
+  {
+   "source": "retry rules",
+   "relation": "part_of",
+   "target": "ROUTE framework",
+   "quote": "He embeds the rule inside the ROUTE framework (register, objective typing, utilize policy, track, evolve), where the retry rules live in utilization policy",
+   "verifier": "supported",
+   "verifier_reason": "Quote says retry rules live inside ROUTE framework's utilization policy."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "agent runtime budget",
+   "relation": "proposed_by",
+   "target": "Len P. van der Hof",
+   "quote": "Len P. van der Hof argues that an agent runtime budget must be one per-task ceiling covering tokens, money, wall-clock time and tool calls",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote argues for the budget but does not say he introduced it."
+  }
+ ]
+}

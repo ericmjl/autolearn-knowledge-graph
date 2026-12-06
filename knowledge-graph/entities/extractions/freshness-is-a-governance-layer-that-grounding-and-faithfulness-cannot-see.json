@@ -1,0 +1,121 @@
+{
+ "note": "freshness-is-a-governance-layer-that-grounding-and-faithfulness-cannot-see",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "71a96428bb61d1ad",
+ "extracted_at": "2026-12-04T13:41:05-05:00",
+ "prompt_tokens": 1549,
+ "completion_tokens": 3402,
+ "reasoning_tokens": 2566,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 78.0,
+ "completion_tokens_all": 3402,
+ "entities": [
+  {
+   "name": "Freshness",
+   "type": "Concept",
+   "quote": "Freshness is a governance layer that grounding and claim-level faithfulness cannot see."
+  },
+  {
+   "name": "Grounding",
+   "type": "Concept",
+   "quote": "Freshness is a governance layer that grounding and claim-level faithfulness cannot see."
+  },
+  {
+   "name": "Claim-level faithfulness",
+   "type": "Concept",
+   "quote": "Freshness is a governance layer that grounding and claim-level faithfulness cannot see."
+  },
+  {
+   "name": "Coverage drift",
+   "type": "Metric",
+   "quote": "coverage drift is the leading indicator: it catches corpus decay before the stale documents surface in live queries, while stale retrieval rate is the lagging one."
+  },
+  {
+   "name": "Stale retrieval rate",
+   "type": "Metric",
+   "quote": "coverage drift is the leading indicator: it catches corpus decay before the stale documents surface in live queries, while stale retrieval rate is the lagging one."
+  },
+  {
+   "name": "Per-query RAG retrieval",
+   "type": "Method",
+   "quote": "The wiki trades per-query RAG retrieval for a persistent, cross-referenced artifact"
+  },
+  {
+   "name": "Wiki",
+   "type": "Concept",
+   "quote": "This is the compiled wiki's blind spot exactly."
+  },
+  {
+   "name": "Lint pass",
+   "type": "Concept",
+   "quote": "The freshness source adds the piece the wiki's lint pass cannot provide"
+  },
+  {
+   "name": "Corpus drift",
+   "type": "Metric",
+   "quote": "freshness scoring that tracks last_verified, updated_at, owner, and corpus drift across all pages"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Freshness",
+   "relation": "contrasts_with",
+   "target": "Grounding",
+   "quote": "Freshness is a governance layer that grounding and claim-level faithfulness cannot see.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets freshness apart from grounding as something grounding cannot see."
+  },
+  {
+   "source": "Freshness",
+   "relation": "contrasts_with",
+   "target": "Claim-level faithfulness",
+   "quote": "Freshness is a governance layer that grounding and claim-level faithfulness cannot see.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets freshness apart from claim-level faithfulness as something it cannot see."
+  },
+  {
+   "source": "Coverage drift",
+   "relation": "contrasts_with",
+   "target": "Stale retrieval rate",
+   "quote": "coverage drift is the leading indicator: it catches corpus decay before the stale documents surface in live queries, while stale retrieval rate is the lagging one.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts leading coverage drift with lagging stale retrieval rate."
+  },
+  {
+   "source": "Wiki",
+   "relation": "contrasts_with",
+   "target": "Per-query RAG retrieval",
+   "quote": "The wiki trades per-query RAG retrieval for a persistent, cross-referenced artifact",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the wiki trades per-query RAG retrieval for a persistent artifact."
+  },
+  {
+   "source": "Freshness",
+   "relation": "improves_on",
+   "target": "Lint pass",
+   "quote": "The freshness source adds the piece the wiki's lint pass cannot provide",
+   "verifier": "supported",
+   "verifier_reason": "Quote says freshness adds what the lint pass cannot provide."
+  },
+  {
+   "source": "Freshness",
+   "relation": "measured_by",
+   "target": "Corpus drift",
+   "quote": "freshness scoring that tracks last_verified, updated_at, owner, and corpus drift across all pages",
+   "verifier": "supported",
+   "verifier_reason": "Quote says freshness scoring tracks corpus drift among tracked signals."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

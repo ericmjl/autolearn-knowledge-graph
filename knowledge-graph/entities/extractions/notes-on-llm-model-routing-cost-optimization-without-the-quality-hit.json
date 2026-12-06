@@ -1,0 +1,101 @@
+{
+ "note": "notes-on-llm-model-routing-cost-optimization-without-the-quality-hit",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "71e1f18f6ea81828",
+ "extracted_at": "2026-12-05T06:24:50-05:00",
+ "prompt_tokens": 1598,
+ "completion_tokens": 5351,
+ "reasoning_tokens": 4727,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 107.6,
+ "completion_tokens_all": 5351,
+ "entities": [
+  {
+   "name": "routing",
+   "type": "Concept",
+   "quote": "Model routing is the most reliable LLM cost optimization that does not touch quality"
+  },
+  {
+   "name": "router",
+   "type": "Method",
+   "quote": "with a router (Gemini 2.5 Flash classifier, 80% Haiku 5.5, 20% escalated to Sonnet 5.5)"
+  },
+  {
+   "name": "Gemini 2.5 Flash",
+   "type": "Tool",
+   "quote": "On Gemini 2.5 Flash the classifier costs ~$4/mo"
+  },
+  {
+   "name": "Haiku 5.5",
+   "type": "Tool",
+   "quote": "80% Haiku 5.5"
+  },
+  {
+   "name": "Sonnet 5.5",
+   "type": "Tool",
+   "quote": "20% escalated to Sonnet 5.5"
+  },
+  {
+   "name": "Escalation rate",
+   "type": "Metric",
+   "quote": "Escalation rate is the number that decides whether routing pays."
+  },
+  {
+   "name": "escalation creep",
+   "type": "Concept",
+   "quote": "routing without evals is how escalation creep starts."
+  }
+ ],
+ "relations": [
+  {
+   "source": "router",
+   "relation": "uses",
+   "target": "Gemini 2.5 Flash",
+   "quote": "with a router (Gemini 2.5 Flash classifier, 80% Haiku 5.5, 20% escalated to Sonnet 5.5)",
+   "verifier": "supported",
+   "verifier_reason": "Router is described as a Gemini 2.5 Flash classifier.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "router",
+   "relation": "uses",
+   "target": "Haiku 5.5",
+   "quote": "with a router (Gemini 2.5 Flash classifier, 80% Haiku 5.5, 20% escalated to Sonnet 5.5)",
+   "verifier": "supported",
+   "verifier_reason": "Router sends 80% to Haiku 5.5.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "router",
+   "relation": "uses",
+   "target": "Sonnet 5.5",
+   "quote": "with a router (Gemini 2.5 Flash classifier, 80% Haiku 5.5, 20% escalated to Sonnet 5.5)",
+   "verifier": "supported",
+   "verifier_reason": "Router escalates 20% to Sonnet 5.5.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "routing",
+   "relation": "depends_on",
+   "target": "Escalation rate",
+   "quote": "Escalation rate is the number that decides whether routing pays.",
+   "verifier": "supported",
+   "verifier_reason": "Escalation rate decides whether routing pays."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

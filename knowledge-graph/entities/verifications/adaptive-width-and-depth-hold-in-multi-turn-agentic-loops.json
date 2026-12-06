@@ -1,0 +1,78 @@
+{
+ "note": "adaptive-width-and-depth-hold-in-multi-turn-agentic-loops",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1181,
+ "completion_tokens": 919,
+ "reasoning_tokens": 569,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.6,
+ "completion_tokens_all": 919,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AB-MCTS",
+   "relation": "uses",
+   "target": "Thompson sampling",
+   "verdict": "supported",
+   "reason": "Quote explicitly says AB-MCTS uses Thompson sampling."
+  },
+  {
+   "id": 1,
+   "source": "AB-MCTS",
+   "relation": "improves_on",
+   "target": "MCTS",
+   "verdict": "supported",
+   "reason": "Quote says AB-MCTS beats standard MCTS past 2^6 budget."
+  },
+  {
+   "id": 2,
+   "source": "AB-MCTS",
+   "relation": "improves_on",
+   "target": "repeated sampling",
+   "verdict": "supported",
+   "reason": "Quote says AB-MCTS beats repeated sampling past 2^6 budget."
+  },
+  {
+   "id": 3,
+   "source": "AB-MCTS",
+   "relation": "evaluated_on",
+   "target": "Code Contest",
+   "verdict": "supported",
+   "reason": "Quote says AB-MCTS wins on Code Contest."
+  },
+  {
+   "id": 4,
+   "source": "AB-MCTS",
+   "relation": "evaluated_on",
+   "target": "MLE-Bench",
+   "verdict": "supported",
+   "reason": "Quote says AB-MCTS wins on MLE-Bench."
+  },
+  {
+   "id": 5,
+   "source": "TRACE",
+   "relation": "improves_on",
+   "target": "AB-MCTS",
+   "verdict": "supported",
+   "reason": "TRACE adds a refinement AB-MCTS lacks, extending it."
+  },
+  {
+   "id": 6,
+   "source": "TRACE",
+   "relation": "evaluated_on",
+   "target": "Multi-Hop QA",
+   "verdict": "supported",
+   "reason": "TRACE reports +2.8 points on Multi-Hop QA."
+  },
+  {
+   "id": 7,
+   "source": "Qwen3-14B",
+   "relation": "evaluated_on",
+   "target": "Multi-Hop QA",
+   "verdict": "co_mention",
+   "reason": "Quote reports TRACE's gain on Qwen3-14B Multi-Hop QA, not Qwen3-14B's own evaluation."
+  }
+ ]
+}

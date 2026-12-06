@@ -1,0 +1,113 @@
+{
+ "note": "a-public-headline-earns-trust-only-inside-your-own-gated-harness",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "bc26676a70fb8b2b",
+ "extracted_at": "2026-12-04T10:27:40-05:00",
+ "prompt_tokens": 1668,
+ "completion_tokens": 4349,
+ "reasoning_tokens": 3570,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 79.8,
+ "completion_tokens_all": 4349,
+ "entities": [
+  {
+   "name": "public benchmark headline",
+   "type": "Concept",
+   "quote": "A public benchmark headline is a shortlist, not a verdict"
+  },
+  {
+   "name": "internal gate",
+   "type": "Concept",
+   "quote": "an internal gate is the only thing that turns it into signal"
+  },
+  {
+   "name": "capability evals",
+   "type": "Concept",
+   "quote": "It separates capability evals (\"what can it do?\", a low pass rate to climb)"
+  },
+  {
+   "name": "regression evals",
+   "type": "Concept",
+   "quote": "from regression evals (\"does it still work?\", a near-perfect rate to protect)"
+  },
+  {
+   "name": "failure taxonomy",
+   "type": "Concept",
+   "quote": "grouping issues into a failure taxonomy (prompt problems, tool design problems, model limitations, tool failures, data gaps)"
+  },
+  {
+   "name": "LLM-as-judge",
+   "type": "Method",
+   "quote": "reserves LLM-as-judge for genuinely subjective assessments"
+  },
+  {
+   "name": "code-based graders",
+   "type": "Method",
+   "quote": "The checklist defaults to code-based graders for objective checks"
+  },
+  {
+   "name": "Witan Labs",
+   "type": "Organization",
+   "quote": "the Witan Labs team saw a single extraction bug move their benchmark from 50% to 73%"
+  },
+  {
+   "name": "pass^k",
+   "type": "Metric",
+   "quote": "with pass^k and per-task cost published alongside the average"
+  },
+  {
+   "name": "average pass rate",
+   "type": "Metric",
+   "quote": "a wrong aggregate (average pass rate hides the difference between an agent that passes every time and one that passes once in three)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "public benchmark headline",
+   "relation": "contrasts_with",
+   "target": "internal gate",
+   "quote": "A public benchmark headline is a shortlist, not a verdict, and an internal gate is the only thing that turns it into signal.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets public benchmark headline against internal gate as shortlist vs verdict/signal."
+  },
+  {
+   "source": "capability evals",
+   "relation": "contrasts_with",
+   "target": "regression evals",
+   "quote": "It separates capability evals (\"what can it do?\", a low pass rate to climb) from regression evals (\"does it still work?\", a near-perfect rate to protect).",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly separates capability evals from regression evals with distinct purposes."
+  },
+  {
+   "source": "code-based graders",
+   "relation": "contrasts_with",
+   "target": "LLM-as-judge",
+   "quote": "The checklist defaults to code-based graders for objective checks, reserves LLM-as-judge for genuinely subjective assessments",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts code-based graders (objective) with LLM-as-judge (subjective)."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "cost per task",
+    "type": "Metric",
+    "quote": "with pass^k and per-task cost published alongside the average"
+   },
+   "reason": "quote does not name the entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 3
+ },
+ "rejected_by_verifier": [],
+ "note_sha_before_style_rewrite": "7cc3eb4ed288c25c"
+}

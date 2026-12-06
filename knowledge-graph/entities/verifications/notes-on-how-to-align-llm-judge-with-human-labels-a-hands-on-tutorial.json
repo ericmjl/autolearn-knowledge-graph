@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1050,
+ "completion_tokens": 759,
+ "reasoning_tokens": 575,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.2,
+ "completion_tokens_all": 759,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM-as-a-judge",
+   "relation": "uses",
+   "target": "code-review quality",
+   "verdict": "co_mention",
+   "reason": "Code-review quality is only the running example, not something the judge uses."
+  },
+  {
+   "id": 1,
+   "source": "GPT-3.5 Turbo",
+   "relation": "contrasts_with",
+   "target": "GPT-4o mini",
+   "verdict": "supported",
+   "reason": "The quote sets GPT-3.5 Turbo against GPT-4o mini as a performance comparison."
+  },
+  {
+   "id": 2,
+   "source": "multiple small judges",
+   "relation": "contrasts_with",
+   "target": "one all-encompassing evaluator",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts multiple small judges with one all-encompassing evaluator."
+  },
+  {
+   "id": 3,
+   "source": "Always explain your reasoning",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports performance boosted to 98% accuracy, i.e. scored by accuracy."
+  }
+ ]
+}

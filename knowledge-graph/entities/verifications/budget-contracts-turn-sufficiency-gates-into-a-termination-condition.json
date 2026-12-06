@@ -1,0 +1,46 @@
+{
+ "note": "budget-contracts-turn-sufficiency-gates-into-a-termination-condition",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 997,
+ "completion_tokens": 622,
+ "reasoning_tokens": 453,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.5,
+ "completion_tokens_all": 622,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Sufficiency gates",
+   "relation": "depends_on",
+   "target": "Budget contract",
+   "verdict": "supported",
+   "reason": "Quote says gates become reliable only when the loop has a budget contract."
+  },
+  {
+   "id": 1,
+   "source": "Redundant evidence",
+   "relation": "contrasts_with",
+   "target": "Marginal coverage",
+   "verdict": "supported",
+   "reason": "Redundant evidence is contrasted with marginal coverage as the gate's reward."
+  },
+  {
+   "id": 2,
+   "source": "Vector RAG",
+   "relation": "contrasts_with",
+   "target": "Bounded agentic plan",
+   "verdict": "supported",
+   "reason": "Vector RAG and bounded agentic plan are listed as alternative routing targets."
+  },
+  {
+   "id": 3,
+   "source": "Retry",
+   "relation": "depends_on",
+   "target": "Deadline",
+   "verdict": "supported",
+   "reason": "Retry spends from the same deadline, implying dependence on it."
+  }
+ ]
+}

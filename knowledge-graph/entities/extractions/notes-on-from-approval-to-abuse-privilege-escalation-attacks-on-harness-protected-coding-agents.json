@@ -1,0 +1,128 @@
+{
+ "note": "notes-on-from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a79fd5f23338c35d",
+ "extracted_at": "2026-12-05T02:12:58-05:00",
+ "prompt_tokens": 1774,
+ "completion_tokens": 6415,
+ "reasoning_tokens": 5511,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 161.6,
+ "completion_tokens_all": 6415,
+ "entities": [
+  {
+   "name": "From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents",
+   "type": "Paper",
+   "quote": "From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "interactive coding-agent harnesses (Claude Code, Codex CLI)"
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "Codex abstracts across behavioral history"
+  },
+  {
+   "name": "CapScope",
+   "type": "Tool",
+   "quote": "Defenses such as CapScope derive an immutable authority ceiling"
+  },
+  {
+   "name": "claude-sonnet-5",
+   "type": "Tool",
+   "quote": "models such as claude-sonnet-5"
+  },
+  {
+   "name": "reusable dynamic permissions",
+   "type": "Concept",
+   "quote": "reusable dynamic permissions persisted as context-free syntactic rules"
+  },
+  {
+   "name": "Permission Acquisition",
+   "type": "Concept",
+   "quote": "A two-stage framework (Permission Acquisition, Authority Reuse) evaluates the risk"
+  },
+  {
+   "name": "Authority Reuse",
+   "type": "Concept",
+   "quote": "A two-stage framework (Permission Acquisition, Authority Reuse) evaluates the risk"
+  },
+  {
+   "name": "two-stage framework",
+   "type": "Concept",
+   "quote": "A two-stage framework (Permission Acquisition, Authority Reuse) evaluates the risk"
+  },
+  {
+   "name": "allow-rules",
+   "type": "Concept",
+   "quote": "elicits the target allow-rules in 58% of experimental instances"
+  },
+  {
+   "name": "58%",
+   "type": "Metric",
+   "quote": "elicits the target allow-rules in 58% of experimental instances"
+  },
+  {
+   "name": "Permission Capability Coverage (PCC) benchmark",
+   "type": "Dataset",
+   "quote": "Permission Capability Coverage (PCC) benchmark"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Codex",
+   "relation": "contrasts_with",
+   "target": "Claude Code",
+   "quote": "Codex abstracts across behavioral history (heterogeneous wget invocations collapse into a tool-wide \"wget\" rule while an isolated download keeps a rigid boundary); Claude Code abstracts over static command syntax",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Codex and Claude Code against each other with different abstraction styles."
+  },
+  {
+   "source": "reusable dynamic permissions",
+   "relation": "contrasts_with",
+   "target": "CapScope",
+   "quote": "Defenses such as CapScope derive an immutable authority ceiling before reading untrusted context; reusable dynamic permissions persisted as context-free syntactic rules enable attacks",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts CapScope defenses with reusable dynamic permissions enabling attacks."
+  },
+  {
+   "source": "allow-rules",
+   "relation": "measured_by",
+   "target": "58%",
+   "quote": "elicits the target allow-rules in 58% of experimental instances",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports allow-rules elicited in 58% of experimental instances."
+  },
+  {
+   "source": "Permission Acquisition",
+   "relation": "part_of",
+   "target": "two-stage framework",
+   "quote": "A two-stage framework (Permission Acquisition, Authority Reuse) evaluates the risk",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Permission Acquisition as a component of the two-stage framework."
+  },
+  {
+   "source": "Authority Reuse",
+   "relation": "part_of",
+   "target": "two-stage framework",
+   "quote": "A two-stage framework (Permission Acquisition, Authority Reuse) evaluates the risk",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Authority Reuse as a component of the two-stage framework."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

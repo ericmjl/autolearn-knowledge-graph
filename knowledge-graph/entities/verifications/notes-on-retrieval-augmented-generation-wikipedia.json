@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-retrieval-augmented-generation-wikipedia",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1050,
+ "completion_tokens": 862,
+ "reasoning_tokens": 638,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.3,
+ "completion_tokens_all": 862,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RAG",
+   "relation": "uses",
+   "target": "embeddings",
+   "verdict": "supported",
+   "reason": "Quote lists embeddings as part of the RAG pipeline."
+  },
+  {
+   "id": 1,
+   "source": "RAG",
+   "relation": "uses",
+   "target": "vector databases",
+   "verdict": "supported",
+   "reason": "Quote lists vector databases as part of the RAG pipeline."
+  },
+  {
+   "id": 2,
+   "source": "LLMs",
+   "relation": "uses",
+   "target": "RAG",
+   "verdict": "supported",
+   "reason": "Quote says RAG lets LLMs retrieve and incorporate external information."
+  },
+  {
+   "id": 3,
+   "source": "hybrid search",
+   "relation": "uses",
+   "target": "full-text search",
+   "verdict": "supported",
+   "reason": "Quote says hybrid search combines traditional full-text search results."
+  },
+  {
+   "id": 4,
+   "source": "RAG",
+   "relation": "improves_on",
+   "target": "retraining",
+   "verdict": "supported",
+   "reason": "Quote states RAG lowers retraining cost."
+  },
+  {
+   "id": 5,
+   "source": "RAG",
+   "relation": "improves_on",
+   "target": "hallucinations",
+   "verdict": "supported",
+   "reason": "Quote states RAG reduces hallucinations."
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "note": "notes-on-how-many-of-your-agent-s-calls-actually-need-a-frontier-model",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "22f8d66af1ad796f",
+ "extracted_at": "2026-12-05T03:24:20-05:00",
+ "prompt_tokens": 1812,
+ "completion_tokens": 6127,
+ "reasoning_tokens": 4966,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 131.6,
+ "completion_tokens_all": 6127,
+ "entities": [
+  {
+   "name": "Deep Agents eval suite",
+   "type": "Dataset",
+   "quote": "LangChain ran its Deep Agents eval suite (145 multi-step tasks, ~6.3 calls each across support, incident investigation, and workflow automation) through NVIDIA NeMo Switchyard's LLM classifier in escalation mode."
+  },
+  {
+   "name": "NVIDIA NeMo Switchyard",
+   "type": "Tool",
+   "quote": "LangChain ran its Deep Agents eval suite (145 multi-step tasks, ~6.3 calls each across support, incident investigation, and workflow automation) through NVIDIA NeMo Switchyard's LLM classifier in escalation mode."
+  },
+  {
+   "name": "Escalation mode",
+   "type": "Method",
+   "quote": "through NVIDIA NeMo Switchyard's LLM classifier in escalation mode"
+  },
+  {
+   "name": "confirmations",
+   "type": "Concept",
+   "quote": "two consecutive negative verdicts (confirmations = 2) route the task to the frontier model going forward"
+  },
+  {
+   "name": "Opus",
+   "type": "Tool",
+   "quote": "Only 7% of turns went to the frontier model (Claude Opus 4.8), which carried 68.4% of spend"
+  },
+  {
+   "name": "gemini-3.1-flash-lite",
+   "type": "Tool",
+   "quote": "The judge (gemini-3.1-flash-lite) runs every turn until escalation and gets no prompt-cache benefit; it took 21.2% of routed spend, about a third of what Opus costs."
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "Routing cost 74% less than Opus alone ($3.00 vs $11.45 per run) but retained only 93% accuracy (80.0% vs 86.0%)"
+  },
+  {
+   "name": "spend",
+   "type": "Metric",
+   "quote": "Only 7% of turns went to the frontier model (Claude Opus 4.8), which carried 68.4% of spend"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Deep Agents eval suite",
+   "relation": "uses",
+   "target": "NVIDIA NeMo Switchyard",
+   "quote": "LangChain ran its Deep Agents eval suite (145 multi-step tasks, ~6.3 calls each across support, incident investigation, and workflow automation) through NVIDIA NeMo Switchyard's LLM classifier in escalation mode.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the eval suite was run through NVIDIA NeMo Switchyard's classifier.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "NVIDIA NeMo Switchyard",
+   "relation": "uses",
+   "target": "Escalation mode",
+   "quote": "through NVIDIA NeMo Switchyard's LLM classifier in escalation mode",
+   "verifier": "supported",
+   "verifier_reason": "Quote places NVIDIA NeMo Switchyard's LLM classifier in escalation mode.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Escalation mode",
+   "relation": "uses",
+   "target": "confirmations",
+   "quote": "Escalation mode starts cheap and promotes after repeated bad turns. A small judge reads each completed turn and votes; two consecutive negative verdicts (confirmations = 2) route the task to the frontier model going forward.",
+   "verifier": "supported",
+   "verifier_reason": "Escalation mode routes after two consecutive negative verdicts, i.e. confirmations = 2.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Opus",
+   "relation": "measured_by",
+   "target": "spend",
+   "quote": "Only 7% of turns went to the frontier model (Claude Opus 4.8), which carried 68.4% of spend",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Claude Opus 4.8 carried 68.4% of spend."
+  },
+  {
+   "source": "gemini-3.1-flash-lite",
+   "relation": "measured_by",
+   "target": "spend",
+   "quote": "The judge (gemini-3.1-flash-lite) runs every turn until escalation and gets no prompt-cache benefit; it took 21.2% of routed spend, about a third of what Opus costs.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states gemini-3.1-flash-lite took 21.2% of routed spend."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Routing",
+    "type": "Method",
+    "quote": "the routing-vs-cheap gap (2.3 points) is smaller than run-to-run variance (~2.7 points)"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Routing",
+    "relation": "measured_by",
+    "target": "accuracy",
+    "quote": "Routing cost 74% less than Opus alone ($3.00 vs $11.45 per run) but retained only 93% accuracy (80.0% vs 86.0%)"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Routing",
+    "relation": "contrasts_with",
+    "target": "Opus",
+    "quote": "Routing cost 74% less than Opus alone ($3.00 vs $11.45 per run) but retained only 93% accuracy (80.0% vs 86.0%)"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

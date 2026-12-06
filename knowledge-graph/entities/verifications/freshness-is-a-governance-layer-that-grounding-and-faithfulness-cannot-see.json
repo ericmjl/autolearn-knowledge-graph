@@ -1,0 +1,62 @@
+{
+ "note": "freshness-is-a-governance-layer-that-grounding-and-faithfulness-cannot-see",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1060,
+ "completion_tokens": 1583,
+ "reasoning_tokens": 1340,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 47.1,
+ "completion_tokens_all": 1583,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Freshness",
+   "relation": "contrasts_with",
+   "target": "Grounding",
+   "verdict": "supported",
+   "reason": "Quote sets freshness apart from grounding as something grounding cannot see."
+  },
+  {
+   "id": 1,
+   "source": "Freshness",
+   "relation": "contrasts_with",
+   "target": "Claim-level faithfulness",
+   "verdict": "supported",
+   "reason": "Quote sets freshness apart from claim-level faithfulness as something it cannot see."
+  },
+  {
+   "id": 2,
+   "source": "Coverage drift",
+   "relation": "contrasts_with",
+   "target": "Stale retrieval rate",
+   "verdict": "supported",
+   "reason": "Quote contrasts leading coverage drift with lagging stale retrieval rate."
+  },
+  {
+   "id": 3,
+   "source": "Wiki",
+   "relation": "contrasts_with",
+   "target": "Per-query RAG retrieval",
+   "verdict": "supported",
+   "reason": "Quote says the wiki trades per-query RAG retrieval for a persistent artifact."
+  },
+  {
+   "id": 4,
+   "source": "Freshness",
+   "relation": "improves_on",
+   "target": "Lint pass",
+   "verdict": "supported",
+   "reason": "Quote says freshness adds what the lint pass cannot provide."
+  },
+  {
+   "id": 5,
+   "source": "Freshness",
+   "relation": "measured_by",
+   "target": "Corpus drift",
+   "verdict": "supported",
+   "reason": "Quote says freshness scoring tracks corpus drift among tracked signals."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-probes-in-production",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1293,
+ "completion_tokens": 1363,
+ "reasoning_tokens": 1015,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.7,
+ "completion_tokens_all": 1363,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MultiMax",
+   "relation": "measured_by",
+   "target": "False-negative rate",
+   "verdict": "supported",
+   "reason": "Quote states MultiMax reduces false-negative rate to 1.7%."
+  },
+  {
+   "id": 1,
+   "source": "Max of Rolling Means Attention",
+   "relation": "measured_by",
+   "target": "False-negative rate",
+   "verdict": "supported",
+   "reason": "Quote states Max of Rolling Means Attention achieves 3.0% false-negative rate."
+  },
+  {
+   "id": 2,
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "Cascades",
+   "verdict": "supported",
+   "reason": "Quote describes Anthropic's cascade deferring traffic and cutting cost."
+  },
+  {
+   "id": 3,
+   "source": "Google",
+   "relation": "uses",
+   "target": "Cascades",
+   "verdict": "supported",
+   "reason": "Quote describes Google's cascade deferring traffic and improving accuracy/cost."
+  },
+  {
+   "id": 4,
+   "source": "Anthropic",
+   "relation": "measured_by",
+   "target": "False-refusal rate",
+   "verdict": "supported",
+   "reason": "Quote states Anthropic's production system holds a 0.05% false-refusal rate."
+  },
+  {
+   "id": 5,
+   "source": "Sequence-length mismatch",
+   "relation": "part_of",
+   "target": "Distribution shift",
+   "verdict": "supported",
+   "reason": "Quote says distribution shift is led by sequence-length mismatch."
+  },
+  {
+   "id": 6,
+   "source": "MultiMax",
+   "relation": "improves_on",
+   "target": "Standard attention",
+   "verdict": "supported",
+   "reason": "Quote contrasts MultiMax's 1.7% with standard attention's 87.9%."
+  },
+  {
+   "id": 7,
+   "source": "Cascades",
+   "relation": "depends_on",
+   "target": "LLM classifiers",
+   "verdict": "wrong_type",
+   "reason": "Quote says cascades defer to LLM classifiers; uses fits better than depends_on."
+  }
+ ]
+}

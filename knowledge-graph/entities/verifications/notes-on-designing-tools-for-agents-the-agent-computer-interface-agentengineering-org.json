@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1046,
+ "completion_tokens": 858,
+ "reasoning_tokens": 645,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.4,
+ "completion_tokens_all": 858,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Claude Sonnet 3.5",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "verdict": "supported",
+   "reason": "Quote says Claude Sonnet 3.5 reached state-of-the-art on SWE-bench Verified."
+  },
+  {
+   "id": 1,
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "intern test",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Anthropic uses the intern test."
+  },
+  {
+   "id": 2,
+   "source": "task-shaped tools",
+   "relation": "contrasts_with",
+   "target": "endpoint-shaped tools",
+   "verdict": "supported",
+   "reason": "Quote sets task-shaped tools against endpoint-shaped ones."
+  },
+  {
+   "id": 3,
+   "source": "tool surface",
+   "relation": "contrasts_with",
+   "target": "end-to-end success",
+   "verdict": "supported",
+   "reason": "Quote separates tool surface from end-to-end success."
+  },
+  {
+   "id": 4,
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "first-call selection evals",
+   "verdict": "co_mention",
+   "reason": "First-call selection evals are mentioned, but Anthropic is not said to use them."
+  }
+ ]
+}

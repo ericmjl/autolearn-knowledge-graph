@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-building-harvey-s-mcp-policy-engine",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1137,
+ "completion_tokens": 1119,
+ "reasoning_tokens": 798,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.6,
+ "completion_tokens_all": 1119,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Harvey",
+   "relation": "uses",
+   "target": "MCP Policy Engine",
+   "verdict": "supported",
+   "reason": "Harvey rebuilt its Connector Library around an MCP Policy Engine, indicating Harvey uses it."
+  },
+  {
+   "id": 1,
+   "source": "MCP Policy Engine",
+   "relation": "uses",
+   "target": "Sondera",
+   "verdict": "supported",
+   "reason": "MCP Policy Engine \"draws on Sondera\" ideas, indicating it uses Sondera."
+  },
+  {
+   "id": 2,
+   "source": "MCP Policy Engine",
+   "relation": "uses",
+   "target": "Progent",
+   "verdict": "supported",
+   "reason": "MCP Policy Engine \"draws on Progent\" ideas, indicating it uses Progent."
+  },
+  {
+   "id": 3,
+   "source": "MCP Policy Engine",
+   "relation": "uses",
+   "target": "ETDI",
+   "verdict": "supported",
+   "reason": "MCP Policy Engine \"draws on ETDI\" ideas, indicating it uses ETDI."
+  },
+  {
+   "id": 4,
+   "source": "MCP Policy Engine",
+   "relation": "uses",
+   "target": "CaMeL",
+   "verdict": "supported",
+   "reason": "MCP Policy Engine \"draws on CaMeL\" ideas, indicating it uses CaMeL."
+  },
+  {
+   "id": 5,
+   "source": "Harvey",
+   "relation": "uses",
+   "target": "Connector Library",
+   "verdict": "supported",
+   "reason": "Harvey rebuilt its Connector Library, indicating Harvey uses/has the Connector Library."
+  },
+  {
+   "id": 6,
+   "source": "MCP Policy Engine",
+   "relation": "proposed_by",
+   "target": "Harvey",
+   "verdict": "wrong_type",
+   "reason": "Quote asserts Harvey built around MCP Policy Engine, not that Harvey proposed it."
+  }
+ ]
+}

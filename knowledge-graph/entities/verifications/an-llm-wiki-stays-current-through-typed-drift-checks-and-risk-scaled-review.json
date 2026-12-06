@@ -1,0 +1,38 @@
+{
+ "note": "an-llm-wiki-stays-current-through-typed-drift-checks-and-risk-scaled-review",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 919,
+ "completion_tokens": 362,
+ "reasoning_tokens": 235,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.9,
+ "completion_tokens_all": 362,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM wiki",
+   "relation": "uses",
+   "target": "typed drift checks",
+   "verdict": "supported",
+   "reason": "Quote says LLM wiki stays current through typed drift checks."
+  },
+  {
+   "id": 1,
+   "source": "LLM wiki",
+   "relation": "uses",
+   "target": "risk-scaled review",
+   "verdict": "supported",
+   "reason": "Quote says LLM wiki stays current through risk-scaled review."
+  },
+  {
+   "id": 2,
+   "source": "LLM wiki",
+   "relation": "contrasts_with",
+   "target": "ingest alone",
+   "verdict": "supported",
+   "reason": "Quote contrasts typed drift checks/risk-scaled review with ingest alone."
+  }
+ ]
+}

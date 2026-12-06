@@ -222,6 +222,21 @@ def fetch(url):
             "sitename": (meta.sitename if meta and meta.sitename else norm_url(url).split("/")[0])}
 
 
+# Key-like strings in archived articles (usually quoted examples) are blanked when the source is written, because
+# raw/ is published as-is. Same patterns as scripts/check_public.py, which blocks any that slip through.
+KEY_LIKE = [re.compile(r"(?<![A-Za-z0-9_-])" + p) for p in (
+    r"gh[pousr]_[A-Za-z0-9]{30,}", r"github_pat_[A-Za-z0-9_]{40,}", r"sk-[A-Za-z0-9_-]{32,}", r"AKIA[0-9A-Z]{16}",
+    r"xox[baprs]-[A-Za-z0-9-]{10,}", r"hf_[A-Za-z0-9]{30,}", r"AIza[0-9A-Za-z_-]{35}")] + [
+    re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----")]
+AWS_SECRET = re.compile(r"(?i)(aws[^\n]{0,30}?secret[^\n]{0,20}?)([A-Za-z0-9/+]{40})(?![A-Za-z0-9/+])")  # 40-character AWS secret key after "aws ... secret"
+
+
+def blank_keys(text):
+    for pat in KEY_LIKE:
+        text = pat.sub("[key-like string removed]", text)
+    return AWS_SECRET.sub(lambda m: m.group(1) + "[key-like string removed]", text)
+
+
 def cmd_add_source(a):
     url = a.url.strip()
     h = url_hash(url)
@@ -244,7 +259,7 @@ def cmd_add_source(a):
     what = f"Web page from {r['sitename']}" + (f", by {r['author']}" if r.get("author") else "") + \
            (f", dated {r['date']}" if r.get("date") else "") + "."
     topics = theme_for(title + "\n" + r["text"][:1500])
-    md = render_raw(title, url, [url], now_iso(), "ok", what, topics, a.why, r["text"][:80000])
+    md = blank_keys(render_raw(title, url, [url], now_iso(), "ok", what, topics, a.why, r["text"][:80000]))
     write_text(os.path.join(RAW_DIR, st + ".md"), md)
     run["added_source"] = st
     save_run(run)

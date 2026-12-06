@@ -1,0 +1,130 @@
+{
+ "note": "agents-underestimate-their-own-token-cost-before-execution",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2112d72db15eca9d",
+ "extracted_at": "2026-12-04T09:26:43-05:00",
+ "prompt_tokens": 1437,
+ "completion_tokens": 9353,
+ "reasoning_tokens": 8314,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 158.1,
+ "completion_tokens_all": 9353,
+ "entities": [
+  {
+   "name": "token cost",
+   "type": "Concept",
+   "quote": "Agents systematically underestimate their own token cost before execution"
+  },
+  {
+   "name": "agentic workflows",
+   "type": "Concept",
+   "quote": "the latency-and-cost trade in agentic workflows is an unseen budget"
+  },
+  {
+   "name": "self-prediction",
+   "type": "Concept",
+   "quote": "The mechanism is self-prediction: the executing agent inspects the task, its tools, and its environment, then reports a token estimate."
+  },
+  {
+   "name": "pre-execution estimates",
+   "type": "Concept",
+   "quote": "treat pre-execution estimates as a coarse triage signal for early budget alerts"
+  },
+  {
+   "name": "runtime budget caps",
+   "type": "Concept",
+   "quote": "enforce runtime budget caps rather than trust self-reports"
+  },
+  {
+   "name": "forecasting failure mode",
+   "type": "Concept",
+   "quote": "The new measurement study adds the forecasting failure mode: runs on the same task differ up to 30x in total tokens"
+  },
+  {
+   "name": "Sonnet 4.5",
+   "type": "Tool",
+   "quote": "max 0.39 for Sonnet 4.5 output tokens"
+  },
+  {
+   "name": "GPT-5",
+   "type": "Tool",
+   "quote": "GPT-5 and GPT-5.2 stay near the efficient region"
+  },
+  {
+   "name": "Kimi-K2",
+   "type": "Tool",
+   "quote": "while Kimi-K2 and Claude Sonnet-4.5 burn over 1.5 million more tokens"
+  },
+  {
+   "name": "Claude Sonnet-4.5",
+   "type": "Tool",
+   "quote": "while Kimi-K2 and Claude Sonnet-4.5 burn over 1.5 million more tokens"
+  },
+  {
+   "name": "Kendall tau_b",
+   "type": "Metric",
+   "quote": "expert difficulty correlates only weakly with actual token cost (Kendall tau_b 0.32)"
+  },
+  {
+   "name": "How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks",
+   "type": "Paper",
+   "quote": "How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GPT-5",
+   "relation": "contrasts_with",
+   "target": "Kimi-K2",
+   "quote": "GPT-5 and GPT-5.2 stay near the efficient region (mild failure-subset increase), while Kimi-K2 and Claude Sonnet-4.5 burn over 1.5 million more tokens on the same tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets GPT-5/GPT-5.2 against Kimi-K2/Claude Sonnet-4.5."
+  },
+  {
+   "source": "GPT-5",
+   "relation": "contrasts_with",
+   "target": "Claude Sonnet-4.5",
+   "quote": "GPT-5 and GPT-5.2 stay near the efficient region (mild failure-subset increase), while Kimi-K2 and Claude Sonnet-4.5 burn over 1.5 million more tokens on the same tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts GPT-5/GPT-5.2 with Kimi-K2 and Claude Sonnet-4.5."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "checks_version": "c3",
+ "rejected_by_verifier": [
+  {
+   "source": "pre-execution estimates",
+   "relation": "contrasts_with",
+   "target": "runtime budget caps",
+   "quote": "treat pre-execution estimates as a coarse triage signal for early budget alerts, not a precise invoice, and to enforce runtime budget caps rather than trust self-reports",
+   "verifier": "co_mention",
+   "verifier_reason": "Both appear, but quote contrasts estimates with precise invoice/self-reports, not caps."
+  },
+  {
+   "source": "token cost",
+   "relation": "part_of",
+   "target": "agentic workflows",
+   "quote": "Agents systematically underestimate their own token cost before execution, so the latency-and-cost trade in agentic workflows is an unseen budget",
+   "verifier": "co_mention",
+   "verifier_reason": "Token cost is a factor in the latency-and-cost trade, not a component of workflows."
+  },
+  {
+   "source": "Kendall tau_b",
+   "relation": "uses",
+   "target": "token cost",
+   "quote": "expert difficulty correlates only weakly with actual token cost (Kendall tau_b 0.32)",
+   "verifier": "co_mention",
+   "verifier_reason": "Kendall tau_b measures correlation with token cost; it does not use it."
+  }
+ ]
+}

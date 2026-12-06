@@ -1,0 +1,132 @@
+{
+ "note": "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "99caa53fbc2f0190",
+ "extracted_at": "2026-12-04T13:47:43-05:00",
+ "seconds": 445.3,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 3612,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "evaluation drift",
+   "type": "Concept",
+   "quote": "evaluation drift is structural and multi-layered"
+  },
+  {
+   "name": "trigger-based re-audits",
+   "type": "Method",
+   "quote": "Trigger-based re-audits, not calendar re-checks, keep judges honest"
+  },
+  {
+   "name": "calendar re-checks",
+   "type": "Concept",
+   "quote": "Calendar re-checks freeze a baseline that silently stops being the right baseline"
+  },
+  {
+   "name": "behavioral snapshot",
+   "type": "Concept",
+   "quote": "a 50-300 case behavioral snapshot"
+  },
+  {
+   "name": "golden set",
+   "type": "Dataset",
+   "quote": "the golden set, 100-500 human-adjudicated cases frozen at least six months"
+  },
+  {
+   "name": "SPC",
+   "type": "Method",
+   "quote": "SPC on output-format conformance"
+  },
+  {
+   "name": "judge ensemble",
+   "type": "Method",
+   "quote": "run as a 2-3 judge ensemble drawn from different families for high-stakes calls"
+  },
+  {
+   "name": "output-format conformance",
+   "type": "Metric",
+   "quote": "SPC on output-format conformance, tool-call success rate, mean trajectory length, and judge score distribution"
+  },
+  {
+   "name": "tool-call success rate",
+   "type": "Metric",
+   "quote": "SPC on output-format conformance, tool-call success rate, mean trajectory length, and judge score distribution"
+  },
+  {
+   "name": "mean trajectory length",
+   "type": "Metric",
+   "quote": "SPC on output-format conformance, tool-call success rate, mean trajectory length, and judge score distribution"
+  },
+  {
+   "name": "judge score distribution",
+   "type": "Metric",
+   "quote": "SPC on output-format conformance, tool-call success rate, mean trajectory length, and judge score distribution"
+  },
+  {
+   "name": "human spot-checks",
+   "type": "Method",
+   "quote": "get 5-10% human spot-checks per cycle"
+  }
+ ],
+ "relations": [
+  {
+   "source": "trigger-based re-audits",
+   "relation": "improves_on",
+   "target": "calendar re-checks",
+   "quote": "Trigger-based re-audits, not calendar re-checks, keep judges honest",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts trigger-based re-audits with calendar re-checks and implies the former keep judges honest."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "SPC",
+   "relation": "uses",
+   "target": "output-format conformance",
+   "quote": "SPC on output-format conformance, tool-call success rate, mean trajectory length, and judge score distribution",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says SPC is evaluated on output-format conformance, not that it uses it.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "SPC",
+   "relation": "uses",
+   "target": "tool-call success rate",
+   "quote": "SPC on output-format conformance, tool-call success rate, mean trajectory length, and judge score distribution",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says SPC is evaluated on tool-call success rate, not that it uses it.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "SPC",
+   "relation": "uses",
+   "target": "mean trajectory length",
+   "quote": "SPC on output-format conformance, tool-call success rate, mean trajectory length, and judge score distribution",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says SPC is evaluated on mean trajectory length, not that it uses it.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "SPC",
+   "relation": "uses",
+   "target": "judge score distribution",
+   "quote": "SPC on output-format conformance, tool-call success rate, mean trajectory length, and judge score distribution",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says SPC is evaluated on judge score distribution, not that it uses it.",
+   "rule": "uses with Metric object dropped"
+  }
+ ],
+ "note_sha_before_style_rewrite": "3edcd2647593dd4b"
+}

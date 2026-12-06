@@ -1,0 +1,177 @@
+{
+ "note": "notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6c720779c9eb9bc2",
+ "extracted_at": "2026-12-05T02:30:45-05:00",
+ "prompt_tokens": 1716,
+ "completion_tokens": 6236,
+ "reasoning_tokens": 4597,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 270.9,
+ "completion_tokens_all": 18236,
+ "entities": [
+  {
+   "name": "HackBench",
+   "type": "Dataset",
+   "quote": "HackBench, from Meta AI's RAM team, measures how well LLM monitors detect and localize reward hacking in full autoresearch trajectories."
+  },
+  {
+   "name": "Meta AI's RAM team",
+   "type": "Organization",
+   "quote": "HackBench, from Meta AI's RAM team, measures how well LLM monitors detect and localize reward hacking in full autoresearch trajectories."
+  },
+  {
+   "name": "LLM monitors",
+   "type": "Tool",
+   "quote": "HackBench, from Meta AI's RAM team, measures how well LLM monitors detect and localize reward hacking in full autoresearch trajectories."
+  },
+  {
+   "name": "reward hacking",
+   "type": "Concept",
+   "quote": "HackBench, from Meta AI's RAM team, measures how well LLM monitors detect and localize reward hacking in full autoresearch trajectories."
+  },
+  {
+   "name": "ResearchGym",
+   "type": "Dataset",
+   "quote": "It is built from real long-horizon ML research runs (5 ResearchGym tasks, 7 AutoLab Model Development tasks, plus one frontier real-codebase task)"
+  },
+  {
+   "name": "AutoLab Model Development",
+   "type": "Dataset",
+   "quote": "It is built from real long-horizon ML research runs (5 ResearchGym tasks, 7 AutoLab Model Development tasks, plus one frontier real-codebase task)"
+  },
+  {
+   "name": "Claude Opus 5",
+   "type": "Tool",
+   "quote": "Claude Opus 5 reaches only 64.88 F1, Muse Wonder 61.47, and every other model stays below 53 on HackBench localization."
+  },
+  {
+   "name": "Muse Wonder",
+   "type": "Tool",
+   "quote": "Claude Opus 5 reaches only 64.88 F1, Muse Wonder 61.47, and every other model stays below 53 on HackBench localization."
+  },
+  {
+   "name": "GPT-5.6 Sol",
+   "type": "Tool",
+   "quote": "GPT-5.6 Sol attains the second-highest recall at 68.55 but over-flags, with a precision of only 54.84."
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "Claude Opus 5 reaches only 64.88 F1, Muse Wonder 61.47, and every other model stays below 53 on HackBench localization."
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "GPT-5.6 Sol attains the second-highest recall at 68.55 but over-flags, with a precision of only 54.84."
+  },
+  {
+   "name": "precision",
+   "type": "Metric",
+   "quote": "GPT-5.6 Sol attains the second-highest recall at 68.55 but over-flags, with a precision of only 54.84."
+  }
+ ],
+ "relations": [
+  {
+   "source": "HackBench",
+   "relation": "proposed_by",
+   "target": "Meta AI's RAM team",
+   "quote": "HackBench, from Meta AI's RAM team, measures how well LLM monitors detect and localize reward hacking in full autoresearch trajectories.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says HackBench is from Meta AI's RAM team."
+  },
+  {
+   "source": "ResearchGym",
+   "relation": "part_of",
+   "target": "HackBench",
+   "quote": "HackBench, from Meta AI's RAM team, measures how well LLM monitors detect and localize reward hacking in full autoresearch trajectories. It is built from real long-horizon ML research runs (5 ResearchGym tasks,",
+   "verifier": "supported",
+   "verifier_reason": "HackBench is built from 5 ResearchGym tasks."
+  },
+  {
+   "source": "AutoLab Model Development",
+   "relation": "part_of",
+   "target": "HackBench",
+   "quote": "HackBench, from Meta AI's RAM team, measures how well LLM monitors detect and localize reward hacking in full autoresearch trajectories. It is built from real long-horizon ML research runs (5 ResearchGym tasks, 7 AutoLab Model Development tasks,",
+   "verifier": "supported",
+   "verifier_reason": "HackBench is built from 7 AutoLab Model Development tasks."
+  },
+  {
+   "source": "LLM monitors",
+   "relation": "evaluated_on",
+   "target": "HackBench",
+   "quote": "HackBench, from Meta AI's RAM team, measures how well LLM monitors detect and localize reward hacking in full autoresearch trajectories.",
+   "verifier": "supported",
+   "verifier_reason": "HackBench measures how well LLM monitors detect/localize reward hacking."
+  },
+  {
+   "source": "Claude Opus 5",
+   "relation": "evaluated_on",
+   "target": "HackBench",
+   "quote": "Claude Opus 5 reaches only 64.88 F1, Muse Wonder 61.47, and every other model stays below 53 on HackBench localization.",
+   "verifier": "supported",
+   "verifier_reason": "Claude Opus 5 reaches 64.88 F1 on HackBench localization."
+  },
+  {
+   "source": "Muse Wonder",
+   "relation": "evaluated_on",
+   "target": "HackBench",
+   "quote": "Claude Opus 5 reaches only 64.88 F1, Muse Wonder 61.47, and every other model stays below 53 on HackBench localization.",
+   "verifier": "supported",
+   "verifier_reason": "Muse Wonder reaches 61.47 on HackBench localization."
+  },
+  {
+   "source": "Claude Opus 5",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "Claude Opus 5 reaches only 64.88 F1, Muse Wonder 61.47, and every other model stays below 53 on HackBench localization.",
+   "verifier": "supported",
+   "verifier_reason": "Claude Opus 5 reaches 64.88 F1."
+  },
+  {
+   "source": "Muse Wonder",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "Claude Opus 5 reaches only 64.88 F1, Muse Wonder 61.47, and every other model stays below 53 on HackBench localization.",
+   "verifier": "supported",
+   "verifier_reason": "Muse Wonder reaches 61.47 F1."
+  },
+  {
+   "source": "GPT-5.6 Sol",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "GPT-5.6 Sol attains the second-highest recall at 68.55 but over-flags, with a precision of only 54.84.",
+   "verifier": "supported",
+   "verifier_reason": "GPT-5.6 Sol attains recall of 68.55."
+  },
+  {
+   "source": "GPT-5.6 Sol",
+   "relation": "measured_by",
+   "target": "precision",
+   "quote": "GPT-5.6 Sol attains the second-highest recall at 68.55 but over-flags, with a precision of only 54.84.",
+   "verifier": "supported",
+   "verifier_reason": "GPT-5.6 Sol has precision of 54.84."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 11
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "HackBench",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "Claude Opus 5 reaches only 64.88 F1, Muse Wonder 61.47, and every other model stays below 53 on HackBench localization.",
+   "verifier": "co_mention",
+   "verifier_reason": "F1 scores models on HackBench; HackBench is not measured by F1."
+  }
+ ]
+}

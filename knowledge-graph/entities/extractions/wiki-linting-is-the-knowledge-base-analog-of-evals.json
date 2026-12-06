@@ -1,0 +1,109 @@
+{
+ "note": "wiki-linting-is-the-knowledge-base-analog-of-evals",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ef81291794ffe801",
+ "extracted_at": "2026-12-06T02:11:29-05:00",
+ "prompt_tokens": 1465,
+ "completion_tokens": 4639,
+ "reasoning_tokens": 3938,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 88.9,
+ "completion_tokens_all": 4639,
+ "entities": [
+  {
+   "name": "Wiki linting",
+   "type": "Concept",
+   "quote": "Wiki linting is a periodic health check over the compiled knowledge base"
+  },
+  {
+   "name": "evals",
+   "type": "Concept",
+   "quote": "Periodic wiki linting plays for a knowledge base the same role that evals play for a product"
+  },
+  {
+   "name": "LLM",
+   "type": "Tool",
+   "quote": "it is cheap enough for an LLM to run"
+  },
+  {
+   "name": "lint",
+   "type": "Concept",
+   "quote": "In the LLM Wiki pattern, lint is a defined workflow"
+  },
+  {
+   "name": "LLM Wiki pattern",
+   "type": "Method",
+   "quote": "In the LLM Wiki pattern, lint is a defined workflow"
+  },
+  {
+   "name": "Andrej Karpathy",
+   "type": "Person",
+   "quote": "the LLM Wiki pattern (Andrej Karpathy) defines lint as a workflow"
+  },
+  {
+   "name": "vibe checks",
+   "type": "Concept",
+   "quote": "product-specific evals, not vibe checks or generic benchmarks, are what keep a product healthy"
+  },
+  {
+   "name": "A/B testing",
+   "type": "Method",
+   "quote": "Evals are product-specific checks run on a cadence, from fast unit tests on every change to human/model eval and A/B testing at higher cost"
+  }
+ ],
+ "relations": [
+  {
+   "source": "lint",
+   "relation": "part_of",
+   "target": "LLM Wiki pattern",
+   "quote": "In the LLM Wiki pattern, lint is a defined workflow",
+   "verifier": "supported",
+   "verifier_reason": "Lint is a defined workflow within the LLM Wiki pattern."
+  },
+  {
+   "source": "LLM Wiki pattern",
+   "relation": "proposed_by",
+   "target": "Andrej Karpathy",
+   "quote": "the LLM Wiki pattern (Andrej Karpathy) defines lint as a workflow",
+   "verifier": "supported",
+   "verifier_reason": "Pattern is attributed to Andrej Karpathy in the quote."
+  },
+  {
+   "source": "evals",
+   "relation": "contrasts_with",
+   "target": "vibe checks",
+   "quote": "product-specific evals, not vibe checks or generic benchmarks, are what keep a product healthy",
+   "verifier": "supported",
+   "verifier_reason": "Evals are set against vibe checks as alternatives."
+  },
+  {
+   "source": "A/B testing",
+   "relation": "part_of",
+   "target": "evals",
+   "quote": "Evals are product-specific checks run on a cadence, from fast unit tests on every change to human/model eval and A/B testing at higher cost",
+   "verifier": "supported",
+   "verifier_reason": "A/B testing is listed as a higher-cost eval type."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Wiki linting",
+   "relation": "uses",
+   "target": "LLM",
+   "quote": "Wiki linting is a periodic health check over the compiled knowledge base, catching the same class of failure — drift between the artifact and reality — and it is cheap enough for an LLM to run",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Quote says LLM runs wiki linting, not that wiki linting uses LLM."
+  }
+ ]
+}

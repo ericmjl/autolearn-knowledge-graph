@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-chaincheck-near-perfect-evidence-sufficiency-scores-can-conceal-sensitivity-to",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1140,
+ "completion_tokens": 1266,
+ "reasoning_tokens": 1030,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 37.4,
+ "completion_tokens_all": 1266,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AB3",
+   "relation": "measured_by",
+   "target": "CS4",
+   "verdict": "supported",
+   "reason": "Quote says AB3 reaches the CS4 maximum, implying CS4 measures it."
+  },
+  {
+   "id": 1,
+   "source": "MuSiQue",
+   "relation": "measured_by",
+   "target": "edit effect",
+   "verdict": "co_mention",
+   "reason": "Edit effects are reported on MuSiQue; MuSiQue is not itself measured by edit effect."
+  },
+  {
+   "id": 2,
+   "source": "HotpotQA",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "co_mention",
+   "reason": "AUC is reported for a scorer on HotpotQA, not as a measure of HotpotQA."
+  },
+  {
+   "id": 3,
+   "source": "Gemma-4-31B-it",
+   "relation": "measured_by",
+   "target": "Spearman",
+   "verdict": "supported",
+   "reason": "Gemma-4-31B-it failed a reproducibility gate requiring minimum Spearman."
+  },
+  {
+   "id": 4,
+   "source": "2WikiMultiHopQA",
+   "relation": "measured_by",
+   "target": "chain effect",
+   "verdict": "co_mention",
+   "reason": "Chain effects are reported on 2WikiMultiHopQA; dataset is not measured by chain effect."
+  }
+ ]
+}

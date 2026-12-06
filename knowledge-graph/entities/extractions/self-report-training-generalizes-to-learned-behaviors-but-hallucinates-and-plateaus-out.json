@@ -1,0 +1,120 @@
+{
+ "note": "self-report-training-generalizes-to-learned-behaviors-but-hallucinates-and-plateaus-out",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7da08ce8f4ee1c17",
+ "extracted_at": "2026-12-05T21:19:32-05:00",
+ "prompt_tokens": 1676,
+ "completion_tokens": 4050,
+ "reasoning_tokens": 3170,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 79.7,
+ "completion_tokens_all": 4050,
+ "entities": [
+  {
+   "name": "Self-report training",
+   "type": "Method",
+   "quote": "Self-report training generalizes to behaviors the model never reported, but it hallucinates on clean models and plateaus out of distribution."
+  },
+  {
+   "name": "Introspection adapter",
+   "type": "Method",
+   "quote": "The mechanism is that an introspection adapter (IA), a single shared LoRA trained across many deliberately fine-tuned model organisms, teaches any fine-tuned variant to verbalize whatever behavior its fine-tuning instilled."
+  },
+  {
+   "name": "LoRA",
+   "type": "Method",
+   "quote": "a single shared LoRA trained across many deliberately fine-tuned model organisms"
+  },
+  {
+   "name": "AuditBench",
+   "type": "Dataset",
+   "quote": "On AuditBench, the IA-equipped investigator agent reaches 59% average success against 53% for the best black-box method and 44% for the best white-box method, eliciting correct behavior on 50 of 56 models."
+  },
+  {
+   "name": "DPO",
+   "type": "Method",
+   "quote": "DPO refinement after SFT substantially improves verbalization accuracy and suppresses the hallucinated behaviors that otherwise inflate the false-positive rate."
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "a rank-1 LoRA moves accuracy from under 10% at baseline to 50-77% depending on scale"
+  },
+  {
+   "name": "average success",
+   "type": "Metric",
+   "quote": "the IA-equipped investigator agent reaches 59% average success against 53% for the best black-box method"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Introspection adapter",
+   "relation": "uses",
+   "target": "LoRA",
+   "quote": "an introspection adapter (IA), a single shared LoRA trained across many deliberately fine-tuned model organisms",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines the introspection adapter as a single shared LoRA.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LoRA",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "a rank-1 LoRA moves accuracy from under 10% at baseline to 50-77% depending on scale",
+   "verifier": "supported",
+   "verifier_reason": "Quote states LoRA moves accuracy from under 10% to 50-77%."
+  },
+  {
+   "source": "DPO",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "DPO refinement after SFT substantially improves verbalization accuracy and suppresses the hallucinated behaviors that otherwise inflate the false-positive rate.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says DPO refinement substantially improves verbalization accuracy."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Self-report training",
+    "relation": "uses",
+    "target": "Introspection adapter",
+    "quote": "The mechanism is that an introspection adapter (IA), a single shared LoRA trained across many deliberately fine-tuned model organisms, teaches any fine-tuned variant to verbalize whatever behavior its fine-tuning instilled."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Introspection adapter",
+    "relation": "evaluated_on",
+    "target": "AuditBench",
+    "quote": "On AuditBench, the IA-equipped investigator agent reaches 59% average success against 53% for the best black-box method and 44% for the best white-box method"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Introspection adapter",
+    "relation": "measured_by",
+    "target": "average success",
+    "quote": "the IA-equipped investigator agent reaches 59% average success against 53% for the best black-box method"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

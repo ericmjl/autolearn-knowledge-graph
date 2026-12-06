@@ -1,0 +1,238 @@
+{
+ "note": "notes-on-one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "8615e1b317d5eac4",
+ "extracted_at": "2026-12-05T07:24:50-05:00",
+ "seconds": 777.6,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 23975,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "One Recipe, Many Harnesses",
+   "type": "Paper",
+   "quote": "Notes on: One Recipe, Many Harnesses: What Self-Evolution Encodes Across Languages and Models"
+  },
+  {
+   "name": "harness self-evolution recipe",
+   "type": "Method",
+   "quote": "The authors hold a harness self-evolution recipe fixed across eight programming languages and three base models"
+  },
+  {
+   "name": "typed failure signal",
+   "type": "Concept",
+   "quote": "routing every edit through a typed failure signal"
+  },
+  {
+   "name": "falsifiable contract",
+   "type": "Concept",
+   "quote": "recording it as a falsifiable contract"
+  },
+  {
+   "name": "held-out solve rates",
+   "type": "Metric",
+   "quote": "the loop improves held-out solve rates over both a minimal seed and mini-SWE-agent in most cells"
+  },
+  {
+   "name": "minimal seed",
+   "type": "Concept",
+   "quote": "the loop improves held-out solve rates over both a minimal seed and mini-SWE-agent in most cells"
+  },
+  {
+   "name": "mini-SWE-agent",
+   "type": "Tool",
+   "quote": "the loop improves held-out solve rates over both a minimal seed and mini-SWE-agent in most cells"
+  },
+  {
+   "name": "discipline-level playbook",
+   "type": "Concept",
+   "quote": "evolved harnesses share a discipline-level playbook but near-disjoint ecosystem machinery"
+  },
+  {
+   "name": "ecosystem machinery",
+   "type": "Concept",
+   "quote": "evolved harnesses share a discipline-level playbook but near-disjoint ecosystem machinery"
+  },
+  {
+   "name": "portable core",
+   "type": "Concept",
+   "quote": "the portable core does not reach the native ceiling"
+  },
+  {
+   "name": "native ceiling",
+   "type": "Concept",
+   "quote": "the portable core does not reach the native ceiling"
+  },
+  {
+   "name": "ecosystem margin",
+   "type": "Concept",
+   "quote": "leaving an ecosystem margin that demands native re-evolution on heavy ecosystems"
+  },
+  {
+   "name": "native re-evolution",
+   "type": "Method",
+   "quote": "leaving an ecosystem margin that demands native re-evolution on heavy ecosystems"
+  },
+  {
+   "name": "TRIAGE",
+   "type": "Method",
+   "quote": "TRIAGE routes failure signals through a fixed typed attribution schema"
+  },
+  {
+   "name": "GPT-5-mini",
+   "type": "Tool",
+   "quote": "two null regions, Python under every model and GPT-5-mini in every language, are explained by the defect-mass mechanism"
+  },
+  {
+   "name": "defect-mass mechanism",
+   "type": "Concept",
+   "quote": "are explained by the defect-mass mechanism rather than left as exceptions"
+  },
+  {
+   "name": "Jaccard overlap",
+   "type": "Metric",
+   "quote": "Cross-language Jaccard overlap is moderate at the concept level and near-none at the implementation level"
+  },
+  {
+   "name": "self-evolving harnesses",
+   "type": "Concept",
+   "quote": "Self-evolving harnesses often beat both a minimal seed and mini-SWE-agent."
+  },
+  {
+   "name": "non-regression gate",
+   "type": "Concept",
+   "quote": "The non-regression gate runs on the evolution split, never on the held-out set."
+  },
+  {
+   "name": "evolution split",
+   "type": "Concept",
+   "quote": "Edits are scored checkpoint-level on the 20-instance evolution split"
+  },
+  {
+   "name": "held-out split",
+   "type": "Concept",
+   "quote": "The disjoint held-out split (50 instances per language) is reserved for final evaluation on the promoted checkpoint"
+  },
+  {
+   "name": "final evaluation",
+   "type": "Concept",
+   "quote": "is reserved for final evaluation on the promoted checkpoint"
+  },
+  {
+   "name": "0.12 tolerance band",
+   "type": "Concept",
+   "quote": "with a 0.12 tolerance band kept without counting against patience"
+  }
+ ],
+ "relations": [
+  {
+   "source": "harness self-evolution recipe",
+   "relation": "uses",
+   "target": "typed failure signal",
+   "quote": "The authors hold a harness self-evolution recipe fixed across eight programming languages and three base models, routing every edit through a typed failure signal",
+   "verifier": "supported",
+   "verifier_reason": "Quote says edits are routed through a typed failure signal.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "harness self-evolution recipe",
+   "relation": "uses",
+   "target": "falsifiable contract",
+   "quote": "The authors hold a harness self-evolution recipe fixed across eight programming languages and three base models, routing every edit through a typed failure signal and recording it as a falsifiable contract",
+   "verifier": "supported",
+   "verifier_reason": "Quote says edits are recorded as a falsifiable contract.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "portable core",
+   "relation": "contrasts_with",
+   "target": "native ceiling",
+   "quote": "the portable core does not reach the native ceiling",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets portable core against native ceiling (does not reach it)."
+  },
+  {
+   "source": "ecosystem margin",
+   "relation": "depends_on",
+   "target": "native re-evolution",
+   "quote": "leaving an ecosystem margin that demands native re-evolution on heavy ecosystems",
+   "verifier": "supported",
+   "verifier_reason": "Margin demands native re-evolution, i.e. requires it."
+  },
+  {
+   "source": "discipline-level playbook",
+   "relation": "contrasts_with",
+   "target": "ecosystem machinery",
+   "quote": "evolved harnesses share a discipline-level playbook but near-disjoint ecosystem machinery",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts shared playbook with near-disjoint machinery."
+  },
+  {
+   "source": "self-evolving harnesses",
+   "relation": "improves_on",
+   "target": "minimal seed",
+   "quote": "Self-evolving harnesses often beat both a minimal seed and mini-SWE-agent.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says self-evolving harnesses beat a minimal seed."
+  },
+  {
+   "source": "self-evolving harnesses",
+   "relation": "improves_on",
+   "target": "mini-SWE-agent",
+   "quote": "Self-evolving harnesses often beat both a minimal seed and mini-SWE-agent.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says self-evolving harnesses beat mini-SWE-agent."
+  },
+  {
+   "source": "non-regression gate",
+   "relation": "uses",
+   "target": "evolution split",
+   "quote": "The non-regression gate runs on the evolution split, never on the held-out set.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says gate runs on the evolution split.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "evolution split",
+   "relation": "contrasts_with",
+   "target": "held-out split",
+   "quote": "The non-regression gate runs on the evolution split, never on the held-out set.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts evolution split with held-out set."
+  },
+  {
+   "source": "held-out split",
+   "relation": "uses",
+   "target": "final evaluation",
+   "quote": "The disjoint held-out split (50 instances per language) is reserved for final evaluation on the promoted checkpoint",
+   "verifier": "supported",
+   "verifier_reason": "Quote says held-out split is reserved for final evaluation.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 26,
+  "relations": 11
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "evolution split",
+   "relation": "uses",
+   "target": "0.12 tolerance band",
+   "quote": "Edits are scored checkpoint-level on the 20-instance evolution split with a 0.12 tolerance band kept without counting against patience",
+   "verifier": "co_mention",
+   "verifier_reason": "Tolerance band is used in scoring edits, not by the split itself."
+  }
+ ]
+}

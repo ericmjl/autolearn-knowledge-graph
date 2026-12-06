@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1017,
+ "completion_tokens": 641,
+ "reasoning_tokens": 470,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.4,
+ "completion_tokens_all": 641,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "OpenCode",
+   "relation": "improves_on",
+   "target": "Codex",
+   "verdict": "supported",
+   "reason": "Quote says OpenCode exceeds Codex by 13.5 points."
+  },
+  {
+   "id": 1,
+   "source": "Nanobot",
+   "relation": "contrasts_with",
+   "target": "OpenClaw",
+   "verdict": "supported",
+   "reason": "Quote directly compares Nanobot and OpenClaw on cost and attainment."
+  },
+  {
+   "id": 2,
+   "source": "GPT Luna",
+   "relation": "uses",
+   "target": "Hermes",
+   "verdict": "supported",
+   "reason": "Quote places GPT Luna under Hermes, indicating it runs with Hermes."
+  },
+  {
+   "id": 3,
+   "source": "Qwen-Goose",
+   "relation": "contrasts_with",
+   "target": "OpenCode",
+   "verdict": "supported",
+   "reason": "Quote contrasts Qwen-Goose's failures with OpenCode's successful recovery."
+  }
+ ]
+}

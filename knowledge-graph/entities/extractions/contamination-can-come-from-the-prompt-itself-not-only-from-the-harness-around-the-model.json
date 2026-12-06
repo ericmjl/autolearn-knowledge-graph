@@ -1,0 +1,116 @@
+{
+ "note": "contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "82085a623d275806",
+ "extracted_at": "2026-12-04T12:12:45-05:00",
+ "prompt_tokens": 1367,
+ "completion_tokens": 4174,
+ "reasoning_tokens": 3290,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 68.9,
+ "completion_tokens_all": 4174,
+ "entities": [
+  {
+   "name": "Contamination",
+   "type": "Concept",
+   "quote": "Contamination can come from the prompt itself, not only from the harness around the model."
+  },
+  {
+   "name": "harness",
+   "type": "Concept",
+   "quote": "Contamination can come from the prompt itself, not only from the harness around the model."
+  },
+  {
+   "name": "Claw-SWE-Bench",
+   "type": "Dataset",
+   "quote": "The Claw-SWE-Bench finding (cleanup dropped Pass@1 by up to 8.0 points for Opus 4.7) quantified the harness-side leak"
+  },
+  {
+   "name": "Tencent WorkBuddy Bench",
+   "type": "Dataset",
+   "quote": "Tencent WorkBuddy Bench targets the task-side leak the same way, with dataset versioning standing in for secrecy"
+  },
+  {
+   "name": "Pass@1",
+   "type": "Metric",
+   "quote": "cleanup dropped Pass@1 by up to 8.0 points for Opus 4.7"
+  },
+  {
+   "name": "Opus 4.7",
+   "type": "Tool",
+   "quote": "cleanup dropped Pass@1 by up to 8.0 points for Opus 4.7"
+  },
+  {
+   "name": "dataset versioning",
+   "type": "Method",
+   "quote": "with dataset versioning standing in for secrecy since the full task directories, tests, and reference solutions are openly released and auditable"
+  },
+  {
+   "name": "harness-side leak",
+   "type": "Concept",
+   "quote": "quantified the harness-side leak; Tencent WorkBuddy Bench targets the task-side leak the same way"
+  },
+  {
+   "name": "task-side leak",
+   "type": "Concept",
+   "quote": "quantified the harness-side leak; Tencent WorkBuddy Bench targets the task-side leak the same way"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Opus 4.7",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "quote": "cleanup dropped Pass@1 by up to 8.0 points for Opus 4.7",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties Opus 4.7 to Pass@1 as the metric whose drop is reported."
+  },
+  {
+   "source": "Tencent WorkBuddy Bench",
+   "relation": "uses",
+   "target": "dataset versioning",
+   "quote": "Tencent WorkBuddy Bench targets the task-side leak the same way, with dataset versioning standing in for secrecy",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the bench uses dataset versioning as a stand-in for secrecy.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Claw-SWE-Bench",
+   "relation": "contrasts_with",
+   "target": "Tencent WorkBuddy Bench",
+   "quote": "The Claw-SWE-Bench finding (cleanup dropped Pass@1 by up to 8.0 points for Opus 4.7) quantified the harness-side leak; Tencent WorkBuddy Bench targets the task-side leak the same way",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Claw-SWE-Bench (harness-side) against Tencent WorkBuddy Bench (task-side)."
+  },
+  {
+   "source": "harness-side leak",
+   "relation": "contrasts_with",
+   "target": "task-side leak",
+   "quote": "quantified the harness-side leak; Tencent WorkBuddy Bench targets the task-side leak the same way",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts harness-side leak with task-side leak as parallel targets."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Contamination",
+   "relation": "contrasts_with",
+   "target": "harness",
+   "quote": "Contamination can come from the prompt itself, not only from the harness around the model.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote contrasts prompt vs harness as contamination sources, not contamination vs harness."
+  }
+ ]
+}

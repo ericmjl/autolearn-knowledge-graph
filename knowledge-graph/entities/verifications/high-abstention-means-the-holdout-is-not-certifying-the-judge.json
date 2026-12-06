@@ -1,0 +1,38 @@
+{
+ "note": "high-abstention-means-the-holdout-is-not-certifying-the-judge",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 957,
+ "completion_tokens": 549,
+ "reasoning_tokens": 403,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.5,
+ "completion_tokens_all": 549,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "abstention",
+   "relation": "contrasts_with",
+   "target": "holdout",
+   "verdict": "supported",
+   "reason": "Quote says abstention falsifies the holdout's claim, setting them against each other."
+  },
+  {
+   "id": 1,
+   "source": "GAUGE",
+   "relation": "uses",
+   "target": "rho",
+   "verdict": "co_mention",
+   "reason": "rho is a reported metric/statistic, not a tool or method GAUGE uses."
+  },
+  {
+   "id": 2,
+   "source": "holdout",
+   "relation": "contrasts_with",
+   "target": "satisfied-but-failed rate",
+   "verdict": "supported",
+   "reason": "Quote contrasts a clean-looking holdout with the satisfied-but-failed rate revealing the wrong construct."
+  }
+ ]
+}

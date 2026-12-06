@@ -1,0 +1,140 @@
+{
+ "note": "notes-on-llm-judge-groundedness-evaluation-calibration-protocol",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "520d628ee8860592",
+ "extracted_at": "2026-12-05T06:13:23-05:00",
+ "prompt_tokens": 1881,
+ "completion_tokens": 4853,
+ "reasoning_tokens": 3761,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 89.0,
+ "completion_tokens_all": 4853,
+ "entities": [
+  {
+   "name": "LLM groundedness judge",
+   "type": "Concept",
+   "quote": "makes an LLM groundedness judge a release instrument rather than a vibes-based score"
+  },
+  {
+   "name": "vibes-based score",
+   "type": "Concept",
+   "quote": "makes an LLM groundedness judge a release instrument rather than a vibes-based score"
+  },
+  {
+   "name": "calibration set",
+   "type": "Concept",
+   "quote": "The calibration set should preserve naturally occurring cases and add one controlled answer-causal contradiction while retaining the original evidence."
+  },
+  {
+   "name": "controlled answer-causal contradiction",
+   "type": "Method",
+   "quote": "The calibration set should preserve naturally occurring cases and add one controlled answer-causal contradiction while retaining the original evidence."
+  },
+  {
+   "name": "public groundedness benchmarks",
+   "type": "Dataset",
+   "quote": "Public groundedness benchmarks (GroUSE with 144 unit tests across seven failure modes, FaithEval with 4,900 problems, GaRAGe with more than 35,000 passages) help reveal missing strata"
+  },
+  {
+   "name": "GroUSE",
+   "type": "Dataset",
+   "quote": "Public groundedness benchmarks (GroUSE with 144 unit tests across seven failure modes, FaithEval with 4,900 problems, GaRAGe with more than 35,000 passages) help reveal missing strata"
+  },
+  {
+   "name": "Eval-Pair Matrix",
+   "type": "Paper",
+   "quote": "The July 2026 Eval-Pair Matrix study used 300 records, 897 labeled outputs, 2,683 verdicts, and 275 fully validated records"
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "its paired same-model recall effect was -0.5 percentage points"
+  },
+  {
+   "name": "Wilson",
+   "type": "Method",
+   "quote": "Wilson or cluster-bootstrap confidence intervals"
+  },
+  {
+   "name": "cluster-bootstrap",
+   "type": "Method",
+   "quote": "Wilson or cluster-bootstrap confidence intervals"
+  },
+  {
+   "name": "release gate",
+   "type": "Concept",
+   "quote": "A release gate needs per-class metrics, intervals, calibration, and a human-review path."
+  },
+  {
+   "name": "per-class metrics",
+   "type": "Metric",
+   "quote": "A release gate needs per-class metrics, intervals, calibration, and a human-review path."
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM groundedness judge",
+   "relation": "contrasts_with",
+   "target": "vibes-based score",
+   "quote": "makes an LLM groundedness judge a release instrument rather than a vibes-based score",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets judge against vibes-based score as alternatives."
+  },
+  {
+   "source": "calibration set",
+   "relation": "uses",
+   "target": "controlled answer-causal contradiction",
+   "quote": "The calibration set should preserve naturally occurring cases and add one controlled answer-causal contradiction while retaining the original evidence.",
+   "verifier": "supported",
+   "verifier_reason": "Calibration set is to add one controlled answer-causal contradiction.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GroUSE",
+   "relation": "part_of",
+   "target": "public groundedness benchmarks",
+   "quote": "Public groundedness benchmarks (GroUSE with 144 unit tests across seven failure modes, FaithEval with 4,900 problems, GaRAGe with more than 35,000 passages) help reveal missing strata",
+   "verifier": "supported",
+   "verifier_reason": "GroUSE is listed among public groundedness benchmarks."
+  },
+  {
+   "source": "Wilson",
+   "relation": "contrasts_with",
+   "target": "cluster-bootstrap",
+   "quote": "Wilson or cluster-bootstrap confidence intervals",
+   "verifier": "supported",
+   "verifier_reason": "Wilson or cluster-bootstrap are presented as alternatives."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Eval-Pair Matrix",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "The July 2026 Eval-Pair Matrix study used 300 records, 897 labeled outputs, 2,683 verdicts, and 275 fully validated records, and its paired same-model recall effect was -0.5 percentage points with a 95% cluster-bootstrap CI from -2.7 to +1.7 points.",
+   "verifier": "co_mention",
+   "verifier_reason": "Recall is a reported effect/statistic, not a benchmark Eval-Pair Matrix was measured on."
+  },
+  {
+   "source": "release gate",
+   "relation": "uses",
+   "target": "per-class metrics",
+   "quote": "A release gate needs per-class metrics, intervals, calibration, and a human-review path.",
+   "verifier": "wrong_type",
+   "verifier_reason": "Gate needs per-class metrics, indicating dependency, not use.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

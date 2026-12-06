@@ -1,0 +1,124 @@
+{
+ "note": "notes-on-harness-engineering-for-self-improvement",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "798392c28d10241b",
+ "extracted_at": "2026-12-05T03:15:57-05:00",
+ "prompt_tokens": 1862,
+ "completion_tokens": 6768,
+ "reasoning_tokens": 5874,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 351.4,
+ "completion_tokens_all": 18768,
+ "entities": [
+  {
+   "name": "harness engineering",
+   "type": "Concept",
+   "quote": "Lilian Weng maps harness engineering as the substrate for recursive self-improvement"
+  },
+  {
+   "name": "recursive self-improvement",
+   "type": "Concept",
+   "quote": "Lilian Weng maps harness engineering as the substrate for recursive self-improvement"
+  },
+  {
+   "name": "STOP",
+   "type": "Method",
+   "quote": "STOP improved mean downstream performance with GPT-4 but degraded with weaker models like GPT-3.5 and Mixtral."
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "STOP improved mean downstream performance with GPT-4 but degraded with weaker models like GPT-3.5 and Mixtral."
+  },
+  {
+   "name": "GPT-3.5",
+   "type": "Tool",
+   "quote": "STOP improved mean downstream performance with GPT-4 but degraded with weaker models like GPT-3.5 and Mixtral."
+  },
+  {
+   "name": "Mixtral",
+   "type": "Tool",
+   "quote": "STOP improved mean downstream performance with GPT-4 but degraded with weaker models like GPT-3.5 and Mixtral."
+  },
+  {
+   "name": "mean downstream performance",
+   "type": "Metric",
+   "quote": "STOP improved mean downstream performance with GPT-4 but degraded with weaker models like GPT-3.5 and Mixtral."
+  },
+  {
+   "name": "Agentic Context Engineering (ACE)",
+   "type": "Method",
+   "quote": "Agentic Context Engineering (ACE) has three components to maintain one context playbook of bullet points"
+  },
+  {
+   "name": "Meta-Harness",
+   "type": "Method",
+   "quote": "Meta-Harness optimizes harness code, not prompts."
+  },
+  {
+   "name": "Self-Harness",
+   "type": "Method",
+   "quote": "Self-Harness clusters failures into verifier-grounded failure patterns"
+  },
+  {
+   "name": "Agentic Harness Engineering (AHE)",
+   "type": "Method",
+   "quote": "Agentic Harness Engineering (AHE) creates a closed loop with three observability pillars"
+  }
+ ],
+ "relations": [
+  {
+   "source": "recursive self-improvement",
+   "relation": "depends_on",
+   "target": "harness engineering",
+   "quote": "Lilian Weng maps harness engineering as the substrate for recursive self-improvement",
+   "verifier": "supported",
+   "verifier_reason": "Harness engineering is mapped as the substrate for recursive self-improvement."
+  },
+  {
+   "source": "STOP",
+   "relation": "measured_by",
+   "target": "mean downstream performance",
+   "quote": "STOP improved mean downstream performance with GPT-4 but degraded with weaker models like GPT-3.5 and Mixtral.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says STOP improved mean downstream performance, the metric."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "STOP",
+   "relation": "evaluated_on",
+   "target": "GPT-4",
+   "quote": "STOP improved mean downstream performance with GPT-4 but degraded with weaker models like GPT-3.5 and Mixtral.",
+   "verifier": "co_mention",
+   "verifier_reason": "GPT-4 is a model condition, not a benchmark/dataset."
+  },
+  {
+   "source": "STOP",
+   "relation": "evaluated_on",
+   "target": "GPT-3.5",
+   "quote": "STOP improved mean downstream performance with GPT-4 but degraded with weaker models like GPT-3.5 and Mixtral.",
+   "verifier": "co_mention",
+   "verifier_reason": "GPT-3.5 is a weaker model condition, not an evaluation target."
+  },
+  {
+   "source": "STOP",
+   "relation": "evaluated_on",
+   "target": "Mixtral",
+   "quote": "STOP improved mean downstream performance with GPT-4 but degraded with weaker models like GPT-3.5 and Mixtral.",
+   "verifier": "co_mention",
+   "verifier_reason": "Mixtral is a weaker model condition, not an evaluation target."
+  }
+ ]
+}

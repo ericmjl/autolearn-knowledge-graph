@@ -1,0 +1,132 @@
+{
+ "note": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "64de84c9a8bc2a5a",
+ "extracted_at": "2026-12-05T16:29:30-05:00",
+ "prompt_tokens": 1569,
+ "completion_tokens": 3712,
+ "reasoning_tokens": 2827,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 89.6,
+ "completion_tokens_all": 3712,
+ "entities": [
+  {
+   "name": "accuracy-versus-cost frontier",
+   "type": "Concept",
+   "quote": "read the leaderboard as an accuracy-versus-cost frontier"
+  },
+  {
+   "name": "retry",
+   "type": "Method",
+   "quote": "retry scored 92.0% at $2.51"
+  },
+  {
+   "name": "escalation",
+   "type": "Method",
+   "quote": "escalation scored 85.0% for twenty-seven cents"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "direct GPT-4 scored 89.6% at $1.93"
+  },
+  {
+   "name": "LATS",
+   "type": "Tool",
+   "quote": "LATS scored 88.0% at $134.50 per run"
+  },
+  {
+   "name": "HumanEval",
+   "type": "Dataset",
+   "quote": "on HumanEval, LATS scored 88.0% at $134.50 per run"
+  },
+  {
+   "name": "AI Agents That Matter (Kapoor, Stroebl, Siegel, Nadgir, Narayanan)",
+   "type": "Paper",
+   "quote": "In \"AI Agents That Matter (Kapoor, Stroebl, Siegel, Nadgir, Narayanan),\" the authors argue"
+  },
+  {
+   "name": "Building effective agents (Anthropic)",
+   "type": "Paper",
+   "quote": "In \"Building effective agents (Anthropic),\" the same logic appears"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Building effective agents (Anthropic)"
+  },
+  {
+   "name": "accuracy per dollar",
+   "type": "Metric",
+   "quote": "measure accuracy per dollar rather than accuracy alone"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LATS",
+   "relation": "evaluated_on",
+   "target": "HumanEval",
+   "quote": "on HumanEval, LATS scored 88.0% at $134.50 per run",
+   "verifier": "supported",
+   "verifier_reason": "Quote states LATS scored on HumanEval."
+  },
+  {
+   "source": "GPT-4",
+   "relation": "evaluated_on",
+   "target": "HumanEval",
+   "quote": "on HumanEval, LATS scored 88.0% at $134.50 per run while direct GPT-4 scored 89.6% at $1.93",
+   "verifier": "supported",
+   "verifier_reason": "Quote states direct GPT-4 scored on HumanEval."
+  },
+  {
+   "source": "LATS",
+   "relation": "contrasts_with",
+   "target": "GPT-4",
+   "quote": "LATS scored 88.0% at $134.50 per run while direct GPT-4 scored 89.6% at $1.93",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets LATS and direct GPT-4 scores against each other."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "retry",
+    "relation": "evaluated_on",
+    "target": "HumanEval",
+    "quote": "direct GPT-4 scored 89.6% at $1.93, retry scored 92.0% at $2.51"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "escalation",
+    "relation": "evaluated_on",
+    "target": "HumanEval",
+    "quote": "retry scored 92.0% at $2.51, and escalation scored 85.0% for twenty-seven cents"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Building effective agents (Anthropic)",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "In \"Building effective agents (Anthropic),\" the same logic appears",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only mentions the title; no introduction relation asserted."
+  }
+ ]
+}

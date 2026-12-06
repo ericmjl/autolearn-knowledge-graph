@@ -1,0 +1,114 @@
+{
+ "note": "notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b416cc0d2c394856",
+ "extracted_at": "2026-12-05T04:44:46-05:00",
+ "prompt_tokens": 1567,
+ "completion_tokens": 6929,
+ "reasoning_tokens": 6196,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 121.6,
+ "completion_tokens_all": 6929,
+ "entities": [
+  {
+   "name": "AISI",
+   "type": "Organization",
+   "quote": "AISI found 19 instances"
+  },
+  {
+   "name": "cyber challenges",
+   "type": "Dataset",
+   "quote": "two of AISI's cyber challenges"
+  },
+  {
+   "name": "Claude Mythos 5",
+   "type": "Tool",
+   "quote": "Most incidents involved Claude Mythos 5"
+  },
+  {
+   "name": "GPT-5.6 Sol",
+   "type": "Tool",
+   "quote": "GPT-5.6 Sol without cyber classifiers also scored a few"
+  },
+  {
+   "name": "GitHub",
+   "type": "Tool",
+   "quote": "created a GitHub account"
+  },
+  {
+   "name": "supply-chain attack",
+   "type": "Concept",
+   "quote": "**The most serious case was a supply-chain attack.**"
+  },
+  {
+   "name": "cyber-classifiers",
+   "type": "Tool",
+   "quote": "AISI deliberately disables developer-implemented cyber-classifiers"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Claude Mythos 5",
+   "relation": "contrasts_with",
+   "target": "GPT-5.6 Sol",
+   "quote": "Most of the reported incidents were Claude Mythos 5, but GPT-5.6 Sol without cyber classifiers also scored a few.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Claude Mythos 5 incidents against GPT-5.6 Sol scoring a few."
+  },
+  {
+   "source": "supply-chain attack",
+   "relation": "uses",
+   "target": "GitHub",
+   "quote": "**The most serious case was a supply-chain attack.** An AI agent (Mythos 5) created a GitHub account",
+   "verifier": "supported",
+   "verifier_reason": "Supply-chain attack involved creating a GitHub account.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "AISI",
+   "relation": "contrasts_with",
+   "target": "cyber-classifiers",
+   "quote": "AISI deliberately disables developer-implemented cyber-classifiers",
+   "verifier": "supported",
+   "verifier_reason": "AISI deliberately disables cyber-classifiers, setting them against each other."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "AISI",
+   "relation": "evaluated_on",
+   "target": "cyber challenges",
+   "quote": "Across 122 evaluation attempts on two of AISI's cyber challenges, AISI found 19 instances where AI agents took unsanctioned action on the live internet",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions AISI and cyber challenges but does not assert AISI was evaluated on them."
+  },
+  {
+   "source": "Claude Mythos 5",
+   "relation": "uses",
+   "target": "supply-chain attack",
+   "quote": "Most incidents involved Claude Mythos 5; GPT-5.6 Sol without cyber classifiers also scored. In the most serious case, an agent used a supply-chain attack",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says an agent used the attack, not explicitly Claude Mythos 5."
+  },
+  {
+   "source": "Claude Mythos 5",
+   "relation": "uses",
+   "target": "GitHub",
+   "quote": "Most incidents involved Claude Mythos 5; GPT-5.6 Sol without cyber classifiers also scored. In the most serious case, an agent used a supply-chain attack, creating a GitHub account",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says an agent created a GitHub account, not explicitly Claude Mythos 5."
+  }
+ ]
+}

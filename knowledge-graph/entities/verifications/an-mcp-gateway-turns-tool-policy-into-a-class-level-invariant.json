@@ -1,0 +1,30 @@
+{
+ "note": "an-mcp-gateway-turns-tool-policy-into-a-class-level-invariant",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 888,
+ "completion_tokens": 257,
+ "reasoning_tokens": 161,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 3.9,
+ "completion_tokens_all": 257,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MCP gateway",
+   "relation": "improves_on",
+   "target": "per-call check",
+   "verdict": "supported",
+   "reason": "Quote says gateway makes policy class-level instead of per-call, implying improvement."
+  },
+  {
+   "id": 1,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "per-call boundary checks",
+   "verdict": "supported",
+   "reason": "Quote says OpenAI guards encrypted reasoning with per-call boundary checks."
+  }
+ ]
+}

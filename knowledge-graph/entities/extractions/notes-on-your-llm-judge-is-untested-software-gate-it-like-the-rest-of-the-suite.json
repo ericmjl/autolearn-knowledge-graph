@@ -1,0 +1,121 @@
+{
+ "note": "notes-on-your-llm-judge-is-untested-software-gate-it-like-the-rest-of-the-suite",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fd1b55e798439da9",
+ "extracted_at": "2026-12-06T05:09:31-05:00",
+ "prompt_tokens": 1690,
+ "completion_tokens": 6988,
+ "reasoning_tokens": 6217,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 200.7,
+ "completion_tokens_all": 6988,
+ "entities": [
+  {
+   "name": "LLM judge",
+   "type": "Concept",
+   "quote": "an LLM judge is software under test like any other component"
+  },
+  {
+   "name": "trusted oracle",
+   "type": "Concept",
+   "quote": "An LLM judge is a stochastic grader with documented biases, not a trusted oracle."
+  },
+  {
+   "name": "calibration gates",
+   "type": "Concept",
+   "quote": "it must clear the same calibration gates as the agent it grades before it can block a merge"
+  },
+  {
+   "name": "bias probes",
+   "type": "Method",
+   "quote": "Bias probes must match how the judge is actually invoked."
+  },
+  {
+   "name": "calibration set",
+   "type": "Dataset",
+   "quote": "The author prescribes a calibration set of agent transcripts labeled with the same rubric CI will use"
+  },
+  {
+   "name": "human agreement",
+   "type": "Metric",
+   "quote": "Human agreement on a frozen label set"
+  },
+  {
+   "name": "frozen label set",
+   "type": "Dataset",
+   "quote": "Human agreement on a frozen label set"
+  },
+  {
+   "name": "JudgeBiasBench",
+   "type": "Dataset",
+   "quote": "JudgeBiasBench documents a taxonomy of 12 bias types across four dimensions"
+  },
+  {
+   "name": "RAND Judge Reliability Harness",
+   "type": "Tool",
+   "quote": "the RAND Judge Reliability Harness found no judge uniformly reliable across benchmarks"
+  },
+  {
+   "name": "promotion path",
+   "type": "Concept",
+   "quote": "a promotion path separate advisory scorers from merge-blocking ones"
+  },
+  {
+   "name": "pinning",
+   "type": "Concept",
+   "quote": "The author requires pinning the model identifier"
+  },
+  {
+   "name": "silent latest aliases",
+   "type": "Concept",
+   "quote": "refusing silent latest aliases"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM judge",
+   "relation": "depends_on",
+   "target": "calibration gates",
+   "quote": "an LLM judge is software under test like any other component, and that it must clear the same calibration gates as the agent it grades before it can block a merge.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LLM judge must clear calibration gates before it can block a merge."
+  },
+  {
+   "source": "LLM judge",
+   "relation": "contrasts_with",
+   "target": "trusted oracle",
+   "quote": "An LLM judge is a stochastic grader with documented biases, not a trusted oracle.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts LLM judge with trusted oracle (\"not a trusted oracle\")."
+  },
+  {
+   "source": "pinning",
+   "relation": "contrasts_with",
+   "target": "silent latest aliases",
+   "quote": "The author requires pinning the model identifier, refusing silent latest aliases, hashing the rubric file",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets pinning against refusing silent latest aliases as alternatives."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "human agreement",
+   "relation": "depends_on",
+   "target": "frozen label set",
+   "quote": "Human agreement on a frozen label set",
+   "verifier": "co_mention",
+   "verifier_reason": "Phrase only mentions human agreement on a frozen label set; no dependency asserted."
+  }
+ ]
+}

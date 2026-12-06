@@ -1,0 +1,77 @@
+{
+ "note": "a-compaction-summary-is-tool-output-in-a-trusted-slot",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "98340f0f2061a190",
+ "extracted_at": "2026-12-05T16:09:23-05:00",
+ "prompt_tokens": 1557,
+ "completion_tokens": 4923,
+ "reasoning_tokens": 4317,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 133.4,
+ "completion_tokens_all": 4923,
+ "entities": [
+  {
+   "name": "prompt-injection report",
+   "type": "Paper",
+   "quote": "27 jailbreak-shaped summaries across one training run in the prompt-injection report"
+  },
+  {
+   "name": "deception report",
+   "type": "Paper",
+   "quote": "a deception report that gives a rate instead of a count, 2.15% of 5.6-Sol reinforcement learning summaries and 0.27% of GPT-6-Astra"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI's two reports make the gap concrete"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic signs its on-demand compaction block"
+  },
+  {
+   "name": "on-demand compaction block",
+   "type": "Tool",
+   "quote": "Anthropic signs its on-demand compaction block, which solves a real problem: it proves the block came from the API unaltered."
+  }
+ ],
+ "relations": [
+  {
+   "source": "prompt-injection report",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "quote": "OpenAI's two reports make the gap concrete: 27 jailbreak-shaped summaries across one training run in the prompt-injection report",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the prompt-injection report to OpenAI's two reports."
+  },
+  {
+   "source": "deception report",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "quote": "OpenAI's two reports make the gap concrete: 27 jailbreak-shaped summaries across one training run in the prompt-injection report, and a deception report that gives a rate instead of a count",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists the deception report among OpenAI's two reports."
+  },
+  {
+   "source": "on-demand compaction block",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "Anthropic signs its on-demand compaction block, which solves a real problem: it proves the block came from the API unaltered.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Anthropic signs its on-demand compaction block."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 5,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

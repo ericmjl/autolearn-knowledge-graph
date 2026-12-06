@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1381,
+ "completion_tokens": 2307,
+ "reasoning_tokens": 1854,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 40.7,
+ "completion_tokens_all": 2307,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "DeFT-RAG",
+   "relation": "uses",
+   "target": "decomposition",
+   "verdict": "supported",
+   "reason": "Quote says DeFT-RAG packages decomposition into sub-questions."
+  },
+  {
+   "id": 1,
+   "source": "DeFT-RAG",
+   "relation": "uses",
+   "target": "gpt-4o-mini",
+   "verdict": "supported",
+   "reason": "Quote states gpt-4o-mini is used as backbone."
+  },
+  {
+   "id": 2,
+   "source": "DeFT-RAG",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "verdict": "supported",
+   "reason": "Quote says DeFT-RAG is evaluated across MuSiQue."
+  },
+  {
+   "id": 3,
+   "source": "DeFT-RAG",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "verdict": "supported",
+   "reason": "Quote says DeFT-RAG is evaluated across HotpotQA."
+  },
+  {
+   "id": 4,
+   "source": "DeFT-RAG",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote says DeFT-RAG reports best-in-class accuracy."
+  },
+  {
+   "id": 5,
+   "source": "SpectRAG",
+   "relation": "measured_by",
+   "target": "Recall@5",
+   "verdict": "supported",
+   "reason": "Quote reports SpectRAG Recall@5 of 64.7."
+  },
+  {
+   "id": 6,
+   "source": "SpectRAG",
+   "relation": "contrasts_with",
+   "target": "LightRAG",
+   "verdict": "supported",
+   "reason": "Quote sets SpectRAG against LightRAG via Recall@5."
+  },
+  {
+   "id": 7,
+   "source": "RT-RAG",
+   "relation": "uses",
+   "target": "decomposition",
+   "verdict": "supported",
+   "reason": "Quote routes queries into sub-question modes, implying decomposition."
+  },
+  {
+   "id": 8,
+   "source": "HotpotQA",
+   "relation": "measured_by",
+   "target": "EM",
+   "verdict": "co_mention",
+   "reason": "EM is reported on a HotpotQA sample, not HotpotQA itself."
+  },
+  {
+   "id": 9,
+   "source": "HotpotQA",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "co_mention",
+   "reason": "F1 is reported on a HotpotQA sample, not HotpotQA itself."
+  },
+  {
+   "id": 10,
+   "source": "LightRAG",
+   "relation": "measured_by",
+   "target": "Recall@5",
+   "verdict": "supported",
+   "reason": "Quote gives LightRAG's Recall@5 as 49.2."
+  }
+ ]
+}

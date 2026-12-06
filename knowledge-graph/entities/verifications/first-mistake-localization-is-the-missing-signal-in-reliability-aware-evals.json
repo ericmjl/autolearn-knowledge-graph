@@ -1,0 +1,54 @@
+{
+ "note": "first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1191,
+ "completion_tokens": 677,
+ "reasoning_tokens": 486,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.1,
+ "completion_tokens_all": 677,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "4B verifier",
+   "relation": "improves_on",
+   "target": "Frontier judges",
+   "verdict": "supported",
+   "reason": "Quote says the 4B verifier beats frontier judges."
+  },
+  {
+   "id": 1,
+   "source": "4B verifier",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.0",
+   "verdict": "supported",
+   "reason": "Quote reports Terminal-Bench 2.0 success lift."
+  },
+  {
+   "id": 2,
+   "source": "4B verifier",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Verified",
+   "verdict": "supported",
+   "reason": "Quote reports SWE-Bench Verified success lift."
+  },
+  {
+   "id": 3,
+   "source": "4B verifier",
+   "relation": "depends_on",
+   "target": "human-labeled first-mistake annotations",
+   "verdict": "supported",
+   "reason": "Quote says verifier was trained on those annotations."
+  },
+  {
+   "id": 4,
+   "source": "pass^k",
+   "relation": "contrasts_with",
+   "target": "failure localization",
+   "verdict": "supported",
+   "reason": "Quote contrasts pass^k without failure localization."
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "note": "judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3b4bfa243f6bd9fd",
+ "extracted_at": "2026-12-04T15:38:58-05:00",
+ "prompt_tokens": 1554,
+ "completion_tokens": 3699,
+ "reasoning_tokens": 2819,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 288.0,
+ "completion_tokens_all": 15699,
+ "entities": [
+  {
+   "name": "Judge bias audits",
+   "type": "Concept",
+   "quote": "Judge bias audits turn a biased oracle into a calibrated instrument"
+  },
+  {
+   "name": "discriminability",
+   "type": "Concept",
+   "quote": "splits judge quality into discriminability and self-preference"
+  },
+  {
+   "name": "self-preference",
+   "type": "Concept",
+   "quote": "splits judge quality into discriminability and self-preference"
+  },
+  {
+   "name": "LongCat-Flash-Chat",
+   "type": "Tool",
+   "quote": "LongCat-Flash-Chat scores pi=0.87 and beta=0.307"
+  },
+  {
+   "name": "DeepSeek-V3-0324",
+   "type": "Tool",
+   "quote": "DeepSeek-V3-0324 combines top-tier quality with beta=0.024"
+  },
+  {
+   "name": "Goodhart machine",
+   "type": "Concept",
+   "quote": "they compose into a Goodhart machine"
+  },
+  {
+   "name": "bias floor",
+   "type": "Concept",
+   "quote": "a measured bias floor that stays below threshold"
+  },
+  {
+   "name": "held-out human-preference panel",
+   "type": "Dataset",
+   "quote": "held-out human-preference panel refreshed quarterly"
+  },
+  {
+   "name": "position-bias floor",
+   "type": "Concept",
+   "quote": "the flip rate between A-then-B and B-then-A orderings is the position-bias floor"
+  },
+  {
+   "name": "flip rate",
+   "type": "Metric",
+   "quote": "the flip rate between A-then-B and B-then-A orderings is the position-bias floor"
+  },
+  {
+   "name": "length-controlled pairs",
+   "type": "Method",
+   "quote": "length-controlled pairs, position-swapped controls, and format-stripped comparisons"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LongCat-Flash-Chat",
+   "relation": "contrasts_with",
+   "target": "DeepSeek-V3-0324",
+   "quote": "LongCat-Flash-Chat scores pi=0.87 and beta=0.307, while DeepSeek-V3-0324 combines top-tier quality with beta=0.024.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets the two models against each other with \"while\", comparing their scores."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "length-controlled pairs",
+    "relation": "part_of",
+    "target": "Judge bias audits",
+    "quote": "three audits run once per judge state, length-controlled pairs, position-swapped controls, and format-stripped comparisons"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "bias floor",
+    "relation": "depends_on",
+    "target": "held-out human-preference panel",
+    "quote": "the floor needs re-checking against a held-out human-preference panel refreshed quarterly"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "discriminability",
+    "relation": "contrasts_with",
+    "target": "Judge bias audits",
+    "quote": "discriminability screening gates the choice of judge at design time, but the audits gate whether the chosen judge still clears the bar at run time."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "position-bias floor",
+   "relation": "measured_by",
+   "target": "flip rate",
+   "quote": "the flip rate between A-then-B and B-then-A orderings is the position-bias floor",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote defines position-bias floor as flip rate, not measurement on a benchmark."
+  }
+ ]
+}

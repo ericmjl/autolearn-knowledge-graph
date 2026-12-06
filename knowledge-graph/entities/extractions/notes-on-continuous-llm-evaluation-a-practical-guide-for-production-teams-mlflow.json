@@ -1,0 +1,165 @@
+{
+ "note": "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b284584dc33a43a8",
+ "extracted_at": "2026-12-05T00:14:24-05:00",
+ "prompt_tokens": 1821,
+ "completion_tokens": 5800,
+ "reasoning_tokens": 4766,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 129.5,
+ "completion_tokens_all": 5800,
+ "entities": [
+  {
+   "name": "MLflow",
+   "type": "Tool",
+   "quote": "MLflow's guide treats LLM evaluation as a continuous function of development and operations, not a release gate."
+  },
+  {
+   "name": "LLM evaluation",
+   "type": "Concept",
+   "quote": "MLflow's guide treats LLM evaluation as a continuous function of development and operations, not a release gate."
+  },
+  {
+   "name": "Airbnb",
+   "type": "Organization",
+   "quote": "Airbnb runs virtual judges against a golden dataset, measures agreement with human labels"
+  },
+  {
+   "name": "golden dataset",
+   "type": "Dataset",
+   "quote": "Airbnb runs virtual judges against a golden dataset, measures agreement with human labels"
+  },
+  {
+   "name": "LLM judges",
+   "type": "Method",
+   "quote": "LLM judges need calibration against human labels before being trusted."
+  },
+  {
+   "name": "human labels",
+   "type": "Concept",
+   "quote": "Airbnb runs virtual judges against a golden dataset, measures agreement with human labels"
+  },
+  {
+   "name": "calibration",
+   "type": "Concept",
+   "quote": "LLM judges need calibration against human labels before being trusted."
+  },
+  {
+   "name": "production evaluation",
+   "type": "Concept",
+   "quote": "Production evaluation samples live traffic and routes flagged traces to a human review queue."
+  },
+  {
+   "name": "live traffic",
+   "type": "Concept",
+   "quote": "Production evaluation samples live traffic and routes flagged traces to a human review queue."
+  },
+  {
+   "name": "human review queue",
+   "type": "Concept",
+   "quote": "Production evaluation samples live traffic and routes flagged traces to a human review queue."
+  },
+  {
+   "name": "CI gates",
+   "type": "Concept",
+   "quote": "CI gates should fail on calibrated, user-harm scorers compared per-scorer against a baseline."
+  },
+  {
+   "name": "Goodhart effects",
+   "type": "Concept",
+   "quote": "Goodhart effects push teams to tune prompts against the golden set while real quality stalls."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Airbnb",
+   "relation": "uses",
+   "target": "golden dataset",
+   "quote": "Airbnb runs virtual judges against a golden dataset, measures agreement with human labels",
+   "verifier": "supported",
+   "verifier_reason": "Airbnb runs virtual judges against a golden dataset.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Airbnb",
+   "relation": "uses",
+   "target": "human labels",
+   "quote": "Airbnb runs virtual judges against a golden dataset, measures agreement with human labels, and refines judge prompts until agreement reaches a target in the high 80s to 90s percent",
+   "verifier": "supported",
+   "verifier_reason": "Airbnb measures agreement with human labels.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LLM judges",
+   "relation": "depends_on",
+   "target": "calibration",
+   "quote": "LLM judges need calibration against human labels before being trusted.",
+   "verifier": "supported",
+   "verifier_reason": "LLM judges need calibration before being trusted."
+  },
+  {
+   "source": "LLM judges",
+   "relation": "uses",
+   "target": "human labels",
+   "quote": "LLM judges need calibration against human labels before being trusted.",
+   "verifier": "supported",
+   "verifier_reason": "LLM judges are calibrated against human labels.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "production evaluation",
+   "relation": "uses",
+   "target": "live traffic",
+   "quote": "Production evaluation samples live traffic and routes flagged traces to a human review queue.",
+   "verifier": "supported",
+   "verifier_reason": "Production evaluation samples live traffic.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "production evaluation",
+   "relation": "uses",
+   "target": "human review queue",
+   "quote": "Production evaluation samples live traffic and routes flagged traces to a human review queue.",
+   "verifier": "supported",
+   "verifier_reason": "Flagged traces are routed to a human review queue.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Airbnb",
+   "relation": "uses",
+   "target": "live traffic",
+   "quote": "Airbnb describes sampling 5% of live, de-identified traffic daily, running programmatic checks and virtual judges on it",
+   "verifier": "supported",
+   "verifier_reason": "Airbnb samples live, de-identified traffic daily.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "MLflow",
+   "relation": "uses",
+   "target": "LLM evaluation",
+   "quote": "MLflow's guide treats LLM evaluation as a continuous function of development and operations, not a release gate.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says MLflow's guide treats LLM evaluation, not that MLflow uses it."
+  }
+ ]
+}

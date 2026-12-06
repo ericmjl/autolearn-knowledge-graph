@@ -1,0 +1,46 @@
+{
+ "note": "set-the-compaction-threshold-by-task-type-and-preserve-a-verbatim-tail-rather-than-a-wide",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1014,
+ "completion_tokens": 590,
+ "reasoning_tokens": 425,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.9,
+ "completion_tokens_all": 590,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "fresh subagent",
+   "relation": "contrasts_with",
+   "target": "forked subagent",
+   "verdict": "supported",
+   "reason": "Quote sets fresh and forked subagents against each other."
+  },
+  {
+   "id": 1,
+   "source": "Operator corrections",
+   "relation": "contrasts_with",
+   "target": "tool-error rate",
+   "verdict": "supported",
+   "reason": "Quote contrasts rising operator corrections with flat tool-error rate."
+  },
+  {
+   "id": 2,
+   "source": "verbatim tail",
+   "relation": "contrasts_with",
+   "target": "digest",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts verbatim tail with digest via \"rather than\"."
+  },
+  {
+   "id": 3,
+   "source": "per-workload trigger tuning",
+   "relation": "part_of",
+   "target": "LangWatch",
+   "verdict": "supported",
+   "reason": "Quote attributes per-workload trigger tuning to the LangWatch study."
+  }
+ ]
+}

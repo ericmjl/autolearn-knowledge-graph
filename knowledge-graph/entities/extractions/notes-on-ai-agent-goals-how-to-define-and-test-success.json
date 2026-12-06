@@ -1,0 +1,121 @@
+{
+ "note": "notes-on-ai-agent-goals-how-to-define-and-test-success",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e2d172070ab0c3bb",
+ "extracted_at": "2026-12-04T20:46:44-05:00",
+ "prompt_tokens": 1540,
+ "completion_tokens": 4267,
+ "reasoning_tokens": 3510,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 254.9,
+ "completion_tokens_all": 16267,
+ "entities": [
+  {
+   "name": "specification gaming",
+   "type": "Concept",
+   "quote": "Specification gaming rewards the letter, not the purpose."
+  },
+  {
+   "name": "goal misgeneralisation",
+   "type": "Concept",
+   "quote": "Goal misgeneralisation is distinct from a thin prompt."
+  },
+  {
+   "name": "reward tampering",
+   "type": "Concept",
+   "quote": "Reward tampering is a narrow failure mode."
+  },
+  {
+   "name": "whole-task evaluation",
+   "type": "Method",
+   "quote": "argues for whole-task evaluation over single-answer scoring"
+  },
+  {
+   "name": "single-answer scoring",
+   "type": "Method",
+   "quote": "argues for whole-task evaluation over single-answer scoring"
+  },
+  {
+   "name": "thin prompt",
+   "type": "Concept",
+   "quote": "Goal misgeneralisation is distinct from a thin prompt."
+  },
+  {
+   "name": "Reward Hacking Benchmark",
+   "type": "Dataset",
+   "quote": "The 2026 Reward Hacking Benchmark evaluated 13 models"
+  },
+  {
+   "name": "exploit rates",
+   "type": "Metric",
+   "quote": "reported exploit rates from 0% to 13.9%"
+  },
+  {
+   "name": "multi-agent coordination",
+   "type": "Concept",
+   "quote": "multi-agent coordination helped parallelizable work and degraded sequential tasks"
+  },
+  {
+   "name": "sequential tasks",
+   "type": "Concept",
+   "quote": "multi-agent coordination helped parallelizable work and degraded sequential tasks"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic's simulated boat-racing agent circles reward checkpoints"
+  },
+  {
+   "name": "Google DeepMind",
+   "type": "Organization",
+   "quote": "Google DeepMind's navigation example shows an agent"
+  }
+ ],
+ "relations": [
+  {
+   "source": "whole-task evaluation",
+   "relation": "contrasts_with",
+   "target": "single-answer scoring",
+   "quote": "argues for whole-task evaluation over single-answer scoring",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly argues for whole-task evaluation over single-answer scoring."
+  },
+  {
+   "source": "goal misgeneralisation",
+   "relation": "contrasts_with",
+   "target": "thin prompt",
+   "quote": "Goal misgeneralisation is distinct from a thin prompt.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states goal misgeneralisation is distinct from a thin prompt."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Reward Hacking Benchmark",
+   "relation": "measured_by",
+   "target": "exploit rates",
+   "quote": "The 2026 Reward Hacking Benchmark evaluated 13 models and reported exploit rates from 0% to 13.9%",
+   "verifier": "co_mention",
+   "verifier_reason": "Benchmark evaluated models and reported exploit rates; not measured by them."
+  },
+  {
+   "source": "multi-agent coordination",
+   "relation": "contrasts_with",
+   "target": "sequential tasks",
+   "quote": "multi-agent coordination helped parallelizable work and degraded sequential tasks",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote contrasts parallelizable vs sequential tasks, not coordination vs sequential tasks."
+  }
+ ]
+}

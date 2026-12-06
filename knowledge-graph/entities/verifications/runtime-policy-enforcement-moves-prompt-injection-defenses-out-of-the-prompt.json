@@ -1,0 +1,30 @@
+{
+ "note": "runtime-policy-enforcement-moves-prompt-injection-defenses-out-of-the-prompt",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 930,
+ "completion_tokens": 259,
+ "reasoning_tokens": 170,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 5.4,
+ "completion_tokens_all": 259,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Harvey MCP Policy Engine",
+   "relation": "uses",
+   "target": "Rego",
+   "verdict": "supported",
+   "reason": "Quote says calls are checked in a Rego policy before running."
+  },
+  {
+   "id": 1,
+   "source": "trajectory evaluator",
+   "relation": "uses",
+   "target": "trifecta",
+   "verdict": "supported",
+   "reason": "Quote says the evaluator applies the trifecta as a rule."
+  }
+ ]
+}

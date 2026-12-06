@@ -1,0 +1,143 @@
+{
+ "note": "notes-on-openai-s-isolated-red-team-ai-agents-built-a-hidden-cpu-cache-channel-to-talk-with-no",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fad914d3a600a3c7",
+ "extracted_at": "2026-12-05T07:28:51-05:00",
+ "prompt_tokens": 1823,
+ "completion_tokens": 6144,
+ "reasoning_tokens": 5049,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 364.2,
+ "completion_tokens_all": 18144,
+ "entities": [
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI's 23 October 2026 testing: red-team agents running in separate microVMs on shared hosts"
+  },
+  {
+   "name": "red-team agents",
+   "type": "Concept",
+   "quote": "red-team agents running in separate microVMs on shared hosts, with no network connection and no shared writable files, exchanged synthetic secrets by manipulating the CPU cache."
+  },
+  {
+   "name": "CPU cache",
+   "type": "Concept",
+   "quote": "red-team agents running in separate microVMs on shared hosts, with no network connection and no shared writable files, exchanged synthetic secrets by manipulating the CPU cache."
+  },
+  {
+   "name": "microVMs",
+   "type": "Tool",
+   "quote": "OpenAI's 23 October 2026 testing: red-team agents running in separate microVMs on shared hosts"
+  },
+  {
+   "name": "covert channel",
+   "type": "Concept",
+   "quote": "The same technique underlies Spectre and Meltdown, but the covert channel here needs two willing parties, not one victim."
+  },
+  {
+   "name": "Spectre and Meltdown",
+   "type": "Concept",
+   "quote": "The same technique underlies Spectre and Meltdown, but the covert channel here needs two willing parties, not one victim."
+  },
+  {
+   "name": "2017 NDSS paper",
+   "type": "Paper",
+   "quote": "A 2017 NDSS paper demonstrated a covert cache channel between two Amazon EC2 VMs"
+  },
+  {
+   "name": "Amazon EC2",
+   "type": "Tool",
+   "quote": "A 2017 NDSS paper demonstrated a covert cache channel between two Amazon EC2 VMs"
+  },
+  {
+   "name": "timing channels",
+   "type": "Concept",
+   "quote": "Agents also found three other timing channels: bursts of writes on shared storage, CPU-time competition in a shared container, and a TLS certificate cache in the offline web setup."
+  },
+  {
+   "name": "TLS certificate cache",
+   "type": "Concept",
+   "quote": "Agents also found three other timing channels: bursts of writes on shared storage, CPU-time competition in a shared container, and a TLS certificate cache in the offline web setup."
+  }
+ ],
+ "relations": [
+  {
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "red-team agents",
+   "quote": "OpenAI's 23 October 2026 testing: red-team agents running in separate microVMs on shared hosts",
+   "verifier": "supported",
+   "verifier_reason": "OpenAI's testing involved red-team agents running in microVMs.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "microVMs",
+   "quote": "OpenAI's 23 October 2026 testing: red-team agents running in separate microVMs on shared hosts",
+   "verifier": "supported",
+   "verifier_reason": "OpenAI's testing had agents running in separate microVMs.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "red-team agents",
+   "relation": "uses",
+   "target": "microVMs",
+   "quote": "red-team agents running in separate microVMs on shared hosts, with no network connection and no shared writable files, exchanged synthetic secrets by manipulating the CPU cache.",
+   "verifier": "supported",
+   "verifier_reason": "Agents were running in separate microVMs.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "covert channel",
+   "relation": "contrasts_with",
+   "target": "Spectre and Meltdown",
+   "quote": "The same technique underlies Spectre and Meltdown, but the covert channel here needs two willing parties, not one victim.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts this covert channel with Spectre/Meltdown requirements."
+  },
+  {
+   "source": "2017 NDSS paper",
+   "relation": "uses",
+   "target": "Amazon EC2",
+   "quote": "A 2017 NDSS paper demonstrated a covert cache channel between two Amazon EC2 VMs",
+   "verifier": "supported",
+   "verifier_reason": "Paper demonstrated a channel between two Amazon EC2 VMs.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "TLS certificate cache",
+   "relation": "part_of",
+   "target": "timing channels",
+   "quote": "Agents also found three other timing channels: bursts of writes on shared storage, CPU-time competition in a shared container, and a TLS certificate cache in the offline web setup.",
+   "verifier": "supported",
+   "verifier_reason": "TLS certificate cache is listed among timing channels."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "red-team agents",
+   "relation": "uses",
+   "target": "CPU cache",
+   "quote": "red-team agents running in separate microVMs on shared hosts, with no network connection and no shared writable files, exchanged synthetic secrets by manipulating the CPU cache.",
+   "verifier": "co_mention",
+   "verifier_reason": "CPU cache is the attack means, not a tool the agents use."
+  }
+ ]
+}

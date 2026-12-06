@@ -1,0 +1,143 @@
+{
+ "note": "notes-on-1-introduction",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6b5dd2bba87e78d1",
+ "extracted_at": "2026-12-04T18:50:35-05:00",
+ "prompt_tokens": 1981,
+ "completion_tokens": 5327,
+ "reasoning_tokens": 4326,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 104.5,
+ "completion_tokens_all": 5327,
+ "entities": [
+  {
+   "name": "TTHE",
+   "type": "Method",
+   "quote": "TTHE recasts test-time adaptation for LLM agents as evolution over executable control programs."
+  },
+  {
+   "name": "BIRD",
+   "type": "Dataset",
+   "quote": "on BIRD it reaches 48.7% mean execution accuracy versus 12.7% for the fixed baseline"
+  },
+  {
+   "name": "Terminal-Bench 2.1",
+   "type": "Dataset",
+   "quote": "Terminal-Bench 2.1 rises from 55.1% to 67.8%"
+  },
+  {
+   "name": "claw-eval",
+   "type": "Dataset",
+   "quote": "claw-eval from 48.9% to 69.4%"
+  },
+  {
+   "name": "execution traces",
+   "type": "Concept",
+   "quote": "agentic proposers that reason over execution traces"
+  },
+  {
+   "name": "judge",
+   "type": "Concept",
+   "quote": "with a judge selecting a candidate via traces and execution-derived proxy signals"
+  },
+  {
+   "name": "selection regret",
+   "type": "Metric",
+   "quote": "a 14-point selection regret between the judge and an oracle over the final candidate pool"
+  },
+  {
+   "name": "MiMo V2.5",
+   "type": "Tool",
+   "quote": "Executing the DeepSeek-selected BIRD harness on the corresponding batch improves MiMo V2.5 from 32.0% to 56.0%"
+  },
+  {
+   "name": "GPT-5.5",
+   "type": "Tool",
+   "quote": "and GPT-5.5 from 36.0% to 68.0%"
+  },
+  {
+   "name": "public-test pass rate",
+   "type": "Metric",
+   "quote": "execution health, round-trip consistency, and public-test pass rate are complementary but incomplete evidence"
+  }
+ ],
+ "relations": [
+  {
+   "source": "TTHE",
+   "relation": "evaluated_on",
+   "target": "BIRD",
+   "quote": "TTHE improves fixed ReAct-style baselines; on BIRD it reaches 48.7% mean execution accuracy versus 12.7% for the fixed baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports TTHE's BIRD mean execution accuracy."
+  },
+  {
+   "source": "TTHE",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "quote": "TTHE improves fixed ReAct-style baselines; on BIRD it reaches 48.7% mean execution accuracy versus 12.7% for the fixed baseline and 16.0% for a 10-run consistency-voting control. Terminal-Bench 2.1 rises from 55.1% to 67.8%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Terminal-Bench 2.1 rising to 67.8%."
+  },
+  {
+   "source": "TTHE",
+   "relation": "uses",
+   "target": "execution traces",
+   "quote": "TTHE executes a population of candidate harnesses and iteratively refines them through agentic proposers that reason over execution traces",
+   "verifier": "supported",
+   "verifier_reason": "Proposers reason over execution traces as part of TTHE.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "TTHE",
+   "relation": "uses",
+   "target": "judge",
+   "quote": "TTHE executes a population of candidate harnesses and iteratively refines them through agentic proposers that reason over execution traces, with a judge selecting a candidate via traces and execution-derived proxy signals",
+   "verifier": "supported",
+   "verifier_reason": "Quote states a judge selects candidates via traces.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "ReAct",
+    "type": "Method",
+    "quote": "TTHE improves fixed ReAct-style baselines"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "entity",
+   "item": {
+    "name": "DeepSeek",
+    "type": "Organization",
+    "quote": "Executing the DeepSeek-selected BIRD harness on the corresponding batch improves MiMo V2.5 from 32.0% to 56.0%"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "TTHE",
+    "relation": "improves_on",
+    "target": "ReAct",
+    "quote": "TTHE improves fixed ReAct-style baselines"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

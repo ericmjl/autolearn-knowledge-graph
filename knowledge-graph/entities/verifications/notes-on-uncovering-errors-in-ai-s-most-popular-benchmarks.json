@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-uncovering-errors-in-ai-s-most-popular-benchmarks",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1135,
+ "completion_tokens": 1152,
+ "reasoning_tokens": 895,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.3,
+ "completion_tokens_all": 1152,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Agents' Last Exam",
+   "relation": "contrasts_with",
+   "target": "Metabase",
+   "verdict": "supported",
+   "reason": "Quote sets ALE's JSON-only scoring against the missing Metabase dashboard."
+  },
+  {
+   "id": 1,
+   "source": "AutomationBench",
+   "relation": "depends_on",
+   "target": "Calendly",
+   "verdict": "co_mention",
+   "reason": "Calendly is mentioned as required agent action; no dependency on it is asserted."
+  },
+  {
+   "id": 2,
+   "source": "criterion C-233",
+   "relation": "part_of",
+   "target": "Harvey LAB",
+   "verdict": "supported",
+   "reason": "Quote identifies C-233 as a Harvey LAB criterion."
+  },
+  {
+   "id": 3,
+   "source": "unstated tie-break",
+   "relation": "part_of",
+   "target": "Terminal Bench Science",
+   "verdict": "supported",
+   "reason": "Quote places the unstated tie-break inside Terminal Bench Science."
+  },
+  {
+   "id": 4,
+   "source": "three report fields",
+   "relation": "part_of",
+   "target": "Terminal Bench 2.0",
+   "verdict": "co_mention",
+   "reason": "Fields are requested by a Terminal Bench 2.0 task, not asserted as part of the benchmark."
+  },
+  {
+   "id": 5,
+   "source": "Agents' Last Exam",
+   "relation": "uses",
+   "target": "exact-count comparison",
+   "verdict": "supported",
+   "reason": "Quote says ALE truncates decimals before exact-count comparison."
+  }
+ ]
+}

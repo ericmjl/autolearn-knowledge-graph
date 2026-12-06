@@ -1,0 +1,100 @@
+{
+ "note": "eval-suites-stay-honest-when-production-failures-feed-back-into-them",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e72e42f0b8cc692d",
+ "extracted_at": "2026-12-04T13:21:40-05:00",
+ "prompt_tokens": 1704,
+ "completion_tokens": 3667,
+ "reasoning_tokens": 2997,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 303.2,
+ "completion_tokens_all": 15667,
+ "entities": [
+  {
+   "name": "offline evals",
+   "type": "Concept",
+   "quote": "Offline evals run the app on a fixed set before release and answer whether a change broke known behavior"
+  },
+  {
+   "name": "online evals",
+   "type": "Concept",
+   "quote": "online evals score live traces after launch and answer what is happening to users right now"
+  },
+  {
+   "name": "Python evaluators",
+   "type": "Tool",
+   "quote": "with Python evaluators at 100% while LLM judges ride the sample"
+  },
+  {
+   "name": "LLM judges",
+   "type": "Method",
+   "quote": "with Python evaluators at 100% while LLM judges ride the sample"
+  },
+  {
+   "name": "calibration",
+   "type": "Concept",
+   "quote": "calibration reruns whenever the rubric, the judge model, the harness, the mappings, or the agent behavior changes"
+  },
+  {
+   "name": "agent behavior",
+   "type": "Concept",
+   "quote": "calibration reruns whenever the rubric, the judge model, the harness, the mappings, or the agent behavior changes"
+  },
+  {
+   "name": "production failure",
+   "type": "Concept",
+   "quote": "After a confirmed production failure, you redact the trace and add it to the regression suite"
+  },
+  {
+   "name": "regression suite",
+   "type": "Concept",
+   "quote": "you redact the trace and add it to the regression suite; the suite grows by confirmed evidence, not by speculation"
+  }
+ ],
+ "relations": [
+  {
+   "source": "offline evals",
+   "relation": "contrasts_with",
+   "target": "online evals",
+   "quote": "Offline evals run the app on a fixed set before release and answer whether a change broke known behavior; online evals score live traces after launch",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts offline evals with online evals."
+  },
+  {
+   "source": "Python evaluators",
+   "relation": "contrasts_with",
+   "target": "LLM judges",
+   "quote": "with Python evaluators at 100% while LLM judges ride the sample, because every LLM evaluation costs model calls",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Python evaluators against LLM judges."
+  },
+  {
+   "source": "calibration",
+   "relation": "depends_on",
+   "target": "agent behavior",
+   "quote": "calibration reruns whenever the rubric, the judge model, the harness, the mappings, or the agent behavior changes",
+   "verifier": "supported",
+   "verifier_reason": "Calibration reruns when agent behavior changes."
+  },
+  {
+   "source": "production failure",
+   "relation": "part_of",
+   "target": "regression suite",
+   "quote": "After a confirmed production failure, you redact the trace and add it to the regression suite",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the failure trace is added to the regression suite."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-stop-flaky-ai-agent-evals-from-gating-releases",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 894,
+ "completion_tokens": 372,
+ "reasoning_tokens": 271,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.6,
+ "completion_tokens_all": 372,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "statistical trial",
+   "relation": "contrasts_with",
+   "target": "retry",
+   "verdict": "supported",
+   "reason": "Quote sets statistical trial and retry against each other as distinct operational concepts."
+  },
+  {
+   "id": 1,
+   "source": "inconclusive rate",
+   "relation": "part_of",
+   "target": "time-series tracking",
+   "verdict": "co_mention",
+   "reason": "Inconclusive rate is listed among items tracked, not asserted as a component of time-series tracking."
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "note": "notes-on-calibration-set-size-for-llm-as-judge-when-50-traces-is-enough-and-when-200-is-mandatory",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4e8873fe15cb3043",
+ "extracted_at": "2026-12-04T22:33:24-05:00",
+ "prompt_tokens": 1879,
+ "completion_tokens": 5681,
+ "reasoning_tokens": 4735,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 135.8,
+ "completion_tokens_all": 5681,
+ "entities": [
+  {
+   "name": "LLM-as-judge",
+   "type": "Method",
+   "quote": "the human-labeled calibration set for an LLM-as-judge does not have a fixed size"
+  },
+  {
+   "name": "calibration set",
+   "type": "Concept",
+   "quote": "the human-labeled calibration set for an LLM-as-judge does not have a fixed size"
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "50 stratified traces usually pin Cohen's kappa to within a bootstrap interval of about plus or minus 0.10 to 0.15."
+  },
+  {
+   "name": "bootstrap",
+   "type": "Method",
+   "quote": "50 stratified traces usually pin Cohen's kappa to within a bootstrap interval of about plus or minus 0.10 to 0.15."
+  },
+  {
+   "name": "Wilson intervals",
+   "type": "Method",
+   "quote": "Use Wilson intervals, not the normal approximation, on small per-class counts."
+  },
+  {
+   "name": "normal approximation",
+   "type": "Method",
+   "quote": "Use Wilson intervals, not the normal approximation, on small per-class counts."
+  },
+  {
+   "name": "binary criteria",
+   "type": "Concept",
+   "quote": "Ordinal scales hide the problem; decompose into binary criteria."
+  },
+  {
+   "name": "ordinal scales",
+   "type": "Concept",
+   "quote": "Ordinal scales hide the problem; decompose into binary criteria."
+  },
+  {
+   "name": "McNemar's test",
+   "type": "Method",
+   "quote": "Use McNemar's test for paired judge-prompt comparisons."
+  },
+  {
+   "name": "paired judge-prompt comparisons",
+   "type": "Concept",
+   "quote": "Use McNemar's test for paired judge-prompt comparisons."
+  },
+  {
+   "name": "weekly strata",
+   "type": "Method",
+   "quote": "Pull traces in weekly strata"
+  },
+  {
+   "name": "naive sampling",
+   "type": "Method",
+   "quote": "Naive sampling breaks over time"
+  }
+ ],
+ "relations": [
+  {
+   "source": "binary criteria",
+   "relation": "improves_on",
+   "target": "ordinal scales",
+   "quote": "Ordinal scales hide the problem; decompose into binary criteria.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ordinal scales hide the problem and to decompose into binary criteria."
+  },
+  {
+   "source": "Wilson intervals",
+   "relation": "contrasts_with",
+   "target": "normal approximation",
+   "quote": "Use Wilson intervals, not the normal approximation, on small per-class counts.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts Wilson intervals with normal approximation."
+  },
+  {
+   "source": "McNemar's test",
+   "relation": "uses",
+   "target": "paired judge-prompt comparisons",
+   "quote": "Use McNemar's test for paired judge-prompt comparisons.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says to use McNemar's test for paired judge-prompt comparisons.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "weekly strata",
+   "relation": "improves_on",
+   "target": "naive sampling",
+   "quote": "Naive sampling breaks over time: a factual-accuracy judge went from kappa 0.61 on dev to 0.39 three weeks later after the input distribution shifted. Pull traces in weekly strata",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts failing naive sampling with pulling traces in weekly strata."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "LLM-as-judge",
+   "relation": "depends_on",
+   "target": "calibration set",
+   "quote": "the human-labeled calibration set for an LLM-as-judge does not have a fixed size",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions calibration set for LLM-as-judge but does not assert dependency."
+  },
+  {
+   "source": "kappa",
+   "relation": "uses",
+   "target": "bootstrap",
+   "quote": "50 stratified traces usually pin Cohen's kappa to within a bootstrap interval of about plus or minus 0.10 to 0.15.",
+   "verifier": "co_mention",
+   "verifier_reason": "Bootstrap interval is mentioned for kappa, but kappa is not said to use bootstrap."
+  }
+ ]
+}

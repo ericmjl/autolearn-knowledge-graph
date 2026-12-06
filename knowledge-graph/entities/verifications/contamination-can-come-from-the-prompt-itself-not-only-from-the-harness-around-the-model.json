@@ -1,0 +1,54 @@
+{
+ "note": "contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1077,
+ "completion_tokens": 925,
+ "reasoning_tokens": 687,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.1,
+ "completion_tokens_all": 925,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Opus 4.7",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "verdict": "supported",
+   "reason": "Quote ties Opus 4.7 to Pass@1 as the metric whose drop is reported."
+  },
+  {
+   "id": 1,
+   "source": "Tencent WorkBuddy Bench",
+   "relation": "uses",
+   "target": "dataset versioning",
+   "verdict": "supported",
+   "reason": "Quote says the bench uses dataset versioning as a stand-in for secrecy."
+  },
+  {
+   "id": 2,
+   "source": "Claw-SWE-Bench",
+   "relation": "contrasts_with",
+   "target": "Tencent WorkBuddy Bench",
+   "verdict": "supported",
+   "reason": "Quote sets Claw-SWE-Bench (harness-side) against Tencent WorkBuddy Bench (task-side)."
+  },
+  {
+   "id": 3,
+   "source": "harness-side leak",
+   "relation": "contrasts_with",
+   "target": "task-side leak",
+   "verdict": "supported",
+   "reason": "Quote contrasts harness-side leak with task-side leak as parallel targets."
+  },
+  {
+   "id": 4,
+   "source": "Contamination",
+   "relation": "contrasts_with",
+   "target": "harness",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts prompt vs harness as contamination sources, not contamination vs harness."
+  }
+ ]
+}

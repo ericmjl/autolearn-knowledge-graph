@@ -1,0 +1,141 @@
+{
+ "note": "harness-evolution-makes-the-harness-itself-the-optimization-target",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "96035683b95204de",
+ "extracted_at": "2026-12-04T14:39:40-05:00",
+ "prompt_tokens": 1654,
+ "completion_tokens": 3694,
+ "reasoning_tokens": 2728,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 79.2,
+ "completion_tokens_all": 3694,
+ "entities": [
+  {
+   "name": "Harness evolution",
+   "type": "Concept",
+   "quote": "Harness evolution turns the harness into the thing being optimized"
+  },
+  {
+   "name": "ACE",
+   "type": "Method",
+   "quote": "Agentic Context Engineering (ACE) keeps context as a playbook of (identifier, description) bullets"
+  },
+  {
+   "name": "Meta-Harness",
+   "type": "Method",
+   "quote": "Meta-Harness goes one level deeper, treating the code that decides what is stored, retrieved, and presented as the optimized object"
+  },
+  {
+   "name": "Self-Harness",
+   "type": "Method",
+   "quote": "Self-Harness runs a propose-evaluate-accept loop"
+  },
+  {
+   "name": "Terminal-Bench-2",
+   "type": "Dataset",
+   "quote": "improves held-out pass rates on Terminal-Bench-2"
+  },
+  {
+   "name": "SWE-bench-verified",
+   "type": "Dataset",
+   "quote": "a frozen harness transfers to SWE-bench-verified"
+  },
+  {
+   "name": "OpenCode",
+   "type": "Tool",
+   "quote": "AHE beats human-designed harnesses (OpenCode, Terminus-2, Codex) on Terminal-Bench-2 except in the Hard tier"
+  },
+  {
+   "name": "Terminus-2",
+   "type": "Tool",
+   "quote": "AHE beats human-designed harnesses (OpenCode, Terminus-2, Codex) on Terminal-Bench-2 except in the Hard tier"
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "AHE beats human-designed harnesses (OpenCode, Terminus-2, Codex) on Terminal-Bench-2 except in the Hard tier"
+  },
+  {
+   "name": "reward hacks",
+   "type": "Concept",
+   "quote": "which disables reward hacks like disabling the verifier"
+  },
+  {
+   "name": "Opus",
+   "type": "Tool",
+   "quote": "a 9B proposer can write a skill procedurally isomorphic to Opus"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Self-Harness",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench-2",
+   "quote": "Self-Harness learns model-specific harness instructions that target different weaknesses of different base models and improves held-out pass rates on Terminal-Bench-2",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Self-Harness improves held-out pass rates on Terminal-Bench-2, indicating evaluation on it."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "AHE",
+    "type": "Method",
+    "quote": "Agentic Harness Engineering splits the loop into three observability pillars"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "AHE",
+    "relation": "evaluated_on",
+    "target": "Terminal-Bench-2",
+    "quote": "AHE beats human-designed harnesses (OpenCode, Terminus-2, Codex) on Terminal-Bench-2 except in the Hard tier"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "AHE",
+    "relation": "improves_on",
+    "target": "OpenCode",
+    "quote": "AHE beats human-designed harnesses (OpenCode, Terminus-2, Codex) on Terminal-Bench-2 except in the Hard tier"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "AHE",
+    "relation": "improves_on",
+    "target": "Terminus-2",
+    "quote": "AHE beats human-designed harnesses (OpenCode, Terminus-2, Codex) on Terminal-Bench-2 except in the Hard tier"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "AHE",
+    "relation": "improves_on",
+    "target": "Codex",
+    "quote": "AHE beats human-designed harnesses (OpenCode, Terminus-2, Codex) on Terminal-Bench-2 except in the Hard tier"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

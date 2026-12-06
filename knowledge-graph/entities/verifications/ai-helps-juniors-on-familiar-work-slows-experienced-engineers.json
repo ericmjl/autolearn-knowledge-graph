@@ -1,0 +1,54 @@
+{
+ "note": "ai-helps-juniors-on-familiar-work-slows-experienced-engineers",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1130,
+ "completion_tokens": 1049,
+ "reasoning_tokens": 842,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.5,
+ "completion_tokens_all": 1049,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Anthropic RCT",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "co_mention",
+   "reason": "Quote names Anthropic RCT but does not say Anthropic introduced it."
+  },
+  {
+   "id": 1,
+   "source": "METR trial",
+   "relation": "proposed_by",
+   "target": "METR",
+   "verdict": "co_mention",
+   "reason": "Quote names METR trial but does not say METR introduced it."
+  },
+  {
+   "id": 2,
+   "source": "Anthropic RCT",
+   "relation": "uses",
+   "target": "Trio",
+   "verdict": "co_mention",
+   "reason": "Trio is the library developers learn, not clearly used by the RCT itself."
+  },
+  {
+   "id": 3,
+   "source": "skill-atrophy research",
+   "relation": "contrasts_with",
+   "target": "METR trial",
+   "verdict": "supported",
+   "reason": "Quote says the two attack the same question from opposite ends."
+  },
+  {
+   "id": 4,
+   "source": "Anthropic RCT",
+   "relation": "contrasts_with",
+   "target": "METR trial",
+   "verdict": "supported",
+   "reason": "Quote sets the two trials against each other as mirror images."
+  }
+ ]
+}

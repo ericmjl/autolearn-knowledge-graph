@@ -1,0 +1,99 @@
+{
+ "note": "asi-dimension-weights-must-be-tuned-per-system-not-treated-as-a-universal-score",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ccd20f07f3ab659f",
+ "extracted_at": "2026-12-05T07:07:10-05:00",
+ "prompt_tokens": 1347,
+ "completion_tokens": 3471,
+ "reasoning_tokens": 2823,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 86.4,
+ "completion_tokens_all": 3471,
+ "entities": [
+  {
+   "name": "ASI",
+   "type": "Concept",
+   "quote": "The ASI is a starting scaffold, not a universal score."
+  },
+  {
+   "name": "universal score",
+   "type": "Concept",
+   "quote": "The ASI is a starting scaffold, not a universal score."
+  },
+  {
+   "name": "Agent Drift",
+   "type": "Paper",
+   "quote": "According to the Odella summary of the Agent Drift paper, which of the twelve dimensions matter most"
+  },
+  {
+   "name": "focused multi-agent graphs",
+   "type": "Concept",
+   "quote": "focused multi-agent graphs drift even when each agent behaves per spec"
+  },
+  {
+   "name": "always-on observation layer",
+   "type": "Concept",
+   "quote": "stability comes from an always-on observation layer that feeds back into routing, memory, and re-anchoring"
+  },
+  {
+   "name": "composite index",
+   "type": "Concept",
+   "quote": "A composite index only pays off once its dimensions are weighted against the failure modes and the tasks of the system that runs it."
+  },
+  {
+   "name": "coordination drift",
+   "type": "Concept",
+   "quote": "A router that fans out to specialists feels coordination drift before response-consistency drift."
+  },
+  {
+   "name": "response-consistency",
+   "type": "Concept",
+   "quote": "A router that fans out to specialists feels coordination drift before response-consistency drift."
+  },
+  {
+   "name": "tool-usage",
+   "type": "Concept",
+   "quote": "A system with heavy tool execution feels tool-usage instability before semantic drift."
+  },
+  {
+   "name": "semantic drift",
+   "type": "Concept",
+   "quote": "A system with heavy tool execution feels tool-usage instability before semantic drift."
+  },
+  {
+   "name": "ASI weights",
+   "type": "Concept",
+   "quote": "The ASI weights are what adapt per system."
+  }
+ ],
+ "relations": [
+  {
+   "source": "ASI",
+   "relation": "contrasts_with",
+   "target": "universal score",
+   "quote": "The ASI is a starting scaffold, not a universal score.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets ASI against universal score (\"not a universal score\")."
+  },
+  {
+   "source": "focused multi-agent graphs",
+   "relation": "depends_on",
+   "target": "always-on observation layer",
+   "quote": "focused multi-agent graphs drift even when each agent behaves per spec, so stability comes from an always-on observation layer",
+   "verifier": "supported",
+   "verifier_reason": "Quote says stability comes from the always-on observation layer, implying graphs depend on it."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

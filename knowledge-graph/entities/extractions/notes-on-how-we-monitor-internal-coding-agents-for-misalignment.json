@@ -1,0 +1,105 @@
+{
+ "note": "notes-on-how-we-monitor-internal-coding-agents-for-misalignment",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d8956ee6c2ea2f47",
+ "extracted_at": "2026-12-05T04:11:40-05:00",
+ "prompt_tokens": 1687,
+ "completion_tokens": 4567,
+ "reasoning_tokens": 3875,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 91.3,
+ "completion_tokens_all": 4567,
+ "entities": [
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI describes a low-latency monitoring system for its internal coding agents."
+  },
+  {
+   "name": "GPT-5.4 Thinking",
+   "type": "Tool",
+   "quote": "A strong reasoning model (GPT-5.4 Thinking at maximum reasoning effort) reviews chains of thought, tool calls, and outputs"
+  },
+  {
+   "name": "internal coding agents",
+   "type": "Concept",
+   "quote": "OpenAI describes a low-latency monitoring system for its internal coding agents."
+  },
+  {
+   "name": "control evaluations",
+   "type": "Method",
+   "quote": "OpenAI plans control evaluations to estimate monitor recall on adversarially-constructed distributions"
+  },
+  {
+   "name": "collusion checks",
+   "type": "Method",
+   "quote": "control evaluations to estimate monitor recall on adversarially-constructed distributions (including collusion checks)"
+  },
+  {
+   "name": "red-teaming",
+   "type": "Method",
+   "quote": "false-negative rates on open-ended real-world traffic remain unquantified without dedicated control evaluations and red-teaming"
+  },
+  {
+   "name": "false-negative rates",
+   "type": "Metric",
+   "quote": "false-negative rates on open-ended real-world traffic remain unquantified without dedicated control evaluations and red-teaming"
+  }
+ ],
+ "relations": [
+  {
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "GPT-5.4 Thinking",
+   "quote": "OpenAI describes a low-latency monitoring system for its internal coding agents. A strong reasoning model (GPT-5.4 Thinking at maximum reasoning effort) reviews chains of thought, tool calls, and outputs",
+   "verifier": "supported",
+   "verifier_reason": "Quote says GPT-5.4 Thinking reviews chains/tool calls/outputs in OpenAI's monitoring system.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "internal coding agents",
+   "relation": "part_of",
+   "target": "OpenAI",
+   "quote": "OpenAI describes a low-latency monitoring system for its internal coding agents.",
+   "verifier": "supported",
+   "verifier_reason": "Quote refers to OpenAI's \"internal coding agents\", indicating they belong to OpenAI."
+  },
+  {
+   "source": "control evaluations",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "quote": "OpenAI plans control evaluations to estimate monitor recall on adversarially-constructed distributions",
+   "verifier": "supported",
+   "verifier_reason": "Quote says OpenAI plans control evaluations."
+  },
+  {
+   "source": "collusion checks",
+   "relation": "part_of",
+   "target": "control evaluations",
+   "quote": "control evaluations to estimate monitor recall on adversarially-constructed distributions (including collusion checks)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists collusion checks as included in control evaluations."
+  },
+  {
+   "source": "false-negative rates",
+   "relation": "depends_on",
+   "target": "red-teaming",
+   "quote": "false-negative rates on open-ended real-world traffic remain unquantified without dedicated control evaluations and red-teaming",
+   "verifier": "supported",
+   "verifier_reason": "Quote says false-negative rates remain unquantified without red-teaming."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

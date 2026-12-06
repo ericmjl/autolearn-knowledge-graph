@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-grade-the-artifact-a-checker-can-verify-not-the-agent-s-account-of-the-work-blog-sygentai",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 950,
+ "completion_tokens": 580,
+ "reasoning_tokens": 408,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.6,
+ "completion_tokens_all": 580,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "Lean 4",
+   "verdict": "supported",
+   "reason": "OpenAI posted a Lean 4 formal proof, indicating it used Lean 4."
+  },
+  {
+   "id": 1,
+   "source": "Google",
+   "relation": "uses",
+   "target": "TLA+",
+   "verdict": "supported",
+   "reason": "Quote states TLA+ has been in use at Google."
+  },
+  {
+   "id": 2,
+   "source": "AWS",
+   "relation": "uses",
+   "target": "TLA+",
+   "verdict": "supported",
+   "reason": "Quote states TLA+ has been in use at AWS."
+  },
+  {
+   "id": 3,
+   "source": "correctness",
+   "relation": "contrasts_with",
+   "target": "provenance",
+   "verdict": "supported",
+   "reason": "Quote contrasts correctness (settled) with provenance (not settled)."
+  }
+ ]
+}

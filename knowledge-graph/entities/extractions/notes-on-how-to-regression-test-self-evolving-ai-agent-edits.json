@@ -1,0 +1,160 @@
+{
+ "note": "notes-on-how-to-regression-test-self-evolving-ai-agent-edits",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0b79cc1450dd1184",
+ "extracted_at": "2026-12-05T03:06:49-05:00",
+ "prompt_tokens": 1627,
+ "completion_tokens": 5018,
+ "reasoning_tokens": 3978,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 94.8,
+ "completion_tokens_all": 5018,
+ "entities": [
+  {
+   "name": "SEABench",
+   "type": "Dataset",
+   "quote": "In stress-tested SEABench trajectories, evolved agents completed 340 of 720 downstream tests"
+  },
+  {
+   "name": "evolved agents",
+   "type": "Concept",
+   "quote": "In stress-tested SEABench trajectories, evolved agents completed 340 of 720 downstream tests"
+  },
+  {
+   "name": "downstream tests",
+   "type": "Metric",
+   "quote": "evolved agents completed 340 of 720 downstream tests"
+  },
+  {
+   "name": "safety failures",
+   "type": "Metric",
+   "quote": "but also had 316 safety failures versus none in the paired baseline"
+  },
+  {
+   "name": "delayed-regression gate",
+   "type": "Method",
+   "quote": "A delayed-regression gate needs a matched baseline and held-out later tasks."
+  },
+  {
+   "name": "matched baseline",
+   "type": "Concept",
+   "quote": "A delayed-regression gate needs a matched baseline and held-out later tasks."
+  },
+  {
+   "name": "held-out later tasks",
+   "type": "Concept",
+   "quote": "A delayed-regression gate needs a matched baseline and held-out later tasks."
+  },
+  {
+   "name": "reasoning-trace monitoring",
+   "type": "Method",
+   "quote": "Reasoning-trace monitoring can miss defects hidden inside an invoked tool or skill, so inspect effects as well as plans."
+  },
+  {
+   "name": "independent acceptance checks",
+   "type": "Method",
+   "quote": "Independent acceptance checks keep release gates from being consumed by iteration."
+  },
+  {
+   "name": "deployment prevalence estimates",
+   "type": "Concept",
+   "quote": "SEABench failure rates are not deployment prevalence estimates."
+  },
+  {
+   "name": "harness changes",
+   "type": "Concept",
+   "quote": "Use independent acceptance checks for harness changes so repeated iteration does not consume the release test"
+  }
+ ],
+ "relations": [
+  {
+   "source": "evolved agents",
+   "relation": "evaluated_on",
+   "target": "SEABench",
+   "quote": "In stress-tested SEABench trajectories, evolved agents completed 340 of 720 downstream tests",
+   "verifier": "supported",
+   "verifier_reason": "Quote places evolved agents in stress-tested SEABench trajectories."
+  },
+  {
+   "source": "evolved agents",
+   "relation": "measured_by",
+   "target": "downstream tests",
+   "quote": "evolved agents completed 340 of 720 downstream tests",
+   "verifier": "supported",
+   "verifier_reason": "Completion count is reported over downstream tests."
+  },
+  {
+   "source": "evolved agents",
+   "relation": "measured_by",
+   "target": "safety failures",
+   "quote": "evolved agents completed 340 of 720 downstream tests versus 257 of 720 for unchanged agents, but also had 316 safety failures versus none in the paired baseline.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports 316 safety failures for evolved agents."
+  },
+  {
+   "source": "delayed-regression gate",
+   "relation": "depends_on",
+   "target": "matched baseline",
+   "quote": "A delayed-regression gate needs a matched baseline and held-out later tasks.",
+   "verifier": "supported",
+   "verifier_reason": "Gate needs a matched baseline."
+  },
+  {
+   "source": "delayed-regression gate",
+   "relation": "depends_on",
+   "target": "held-out later tasks",
+   "quote": "A delayed-regression gate needs a matched baseline and held-out later tasks.",
+   "verifier": "supported",
+   "verifier_reason": "Gate needs held-out later tasks."
+  },
+  {
+   "source": "SEABench",
+   "relation": "contrasts_with",
+   "target": "deployment prevalence estimates",
+   "quote": "SEABench failure rates are not deployment prevalence estimates.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts SEABench failure rates with deployment prevalence estimates."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "unchanged baseline",
+    "type": "Concept",
+    "quote": "versus 257 of 720 for unchanged agents"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "evolved agents",
+    "relation": "contrasts_with",
+    "target": "unchanged baseline",
+    "quote": "evolved agents completed 340 of 720 downstream tests versus 257 of 720 for unchanged agents"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "independent acceptance checks",
+   "relation": "uses",
+   "target": "harness changes",
+   "quote": "Use independent acceptance checks for harness changes so repeated iteration does not consume the release test",
+   "verifier": "co_mention",
+   "verifier_reason": "Checks are used for harness changes, not on/with them."
+  }
+ ]
+}

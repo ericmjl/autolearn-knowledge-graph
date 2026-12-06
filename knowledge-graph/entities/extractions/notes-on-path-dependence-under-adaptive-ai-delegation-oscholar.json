@@ -1,0 +1,128 @@
+{
+ "note": "notes-on-path-dependence-under-adaptive-ai-delegation-oscholar",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "89e45b9bbeb8ac48",
+ "extracted_at": "2026-12-05T08:16:57-05:00",
+ "prompt_tokens": 1593,
+ "completion_tokens": 5934,
+ "reasoning_tokens": 4909,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 119.9,
+ "completion_tokens_all": 5934,
+ "entities": [
+  {
+   "name": "mathematical framework",
+   "type": "Method",
+   "quote": "Huang and Vishnoi develop a mathematical framework for the long-run tradeoff of repeated AI assistance"
+  },
+  {
+   "name": "Huang",
+   "type": "Person",
+   "quote": "Huang and Vishnoi develop a mathematical framework for the long-run tradeoff of repeated AI assistance"
+  },
+  {
+   "name": "latent human skill level",
+   "type": "Concept",
+   "quote": "The model tracks two state variables: a latent human skill level governing expected independent performance, and a delegation level representing the learner's evolving tendency to rely on AI."
+  },
+  {
+   "name": "delegation level",
+   "type": "Concept",
+   "quote": "The model tracks two state variables: a latent human skill level governing expected independent performance, and a delegation level representing the learner's evolving tendency to rely on AI."
+  },
+  {
+   "name": "two state variables",
+   "type": "Concept",
+   "quote": "The model tracks two state variables: a latent human skill level governing expected independent performance, and a delegation level representing the learner's evolving tendency to rely on AI."
+  },
+  {
+   "name": "adaptive delegation",
+   "type": "Concept",
+   "quote": "With adaptive delegation, the coupled system has two attracting equilibria separated by the stable manifold of an interior saddle."
+  },
+  {
+   "name": "fixed delegation",
+   "type": "Concept",
+   "quote": "With fixed delegation, skill follows a one-dimensional learning-decay process with a single stable equilibrium."
+  },
+  {
+   "name": "low-skill equilibrium",
+   "type": "Concept",
+   "quote": "Increasing AI capability can enlarge the basin of attraction of the low-skill equilibrium"
+  },
+  {
+   "name": "no-AI baseline",
+   "type": "Concept",
+   "quote": "AI assistance can improve short-run performance while producing worse long-run performance than a no-AI baseline."
+  },
+  {
+   "name": "AI assistance",
+   "type": "Concept",
+   "quote": "AI assistance can improve short-run performance while producing worse long-run performance than a no-AI baseline."
+  },
+  {
+   "name": "coupling",
+   "type": "Concept",
+   "quote": "Together, these results show that the risk is not AI assistance itself, but the coupling between performance-driven reliance and use-dependent skill change."
+  },
+  {
+   "name": "single stable equilibrium",
+   "type": "Concept",
+   "quote": "With fixed delegation, skill follows a one-dimensional learning-decay process with a single stable equilibrium."
+  }
+ ],
+ "relations": [
+  {
+   "source": "mathematical framework",
+   "relation": "proposed_by",
+   "target": "Huang",
+   "quote": "Huang and Vishnoi develop a mathematical framework for the long-run tradeoff of repeated AI assistance",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Huang and Vishnoi develop the framework."
+  },
+  {
+   "source": "latent human skill level",
+   "relation": "part_of",
+   "target": "two state variables",
+   "quote": "The model tracks two state variables: a latent human skill level governing expected independent performance, and a delegation level representing the learner's evolving tendency to rely on AI.",
+   "verifier": "supported",
+   "verifier_reason": "Latent human skill level is one of two tracked state variables."
+  },
+  {
+   "source": "delegation level",
+   "relation": "part_of",
+   "target": "two state variables",
+   "quote": "The model tracks two state variables: a latent human skill level governing expected independent performance, and a delegation level representing the learner's evolving tendency to rely on AI.",
+   "verifier": "supported",
+   "verifier_reason": "Delegation level is one of two tracked state variables."
+  },
+  {
+   "source": "AI assistance",
+   "relation": "contrasts_with",
+   "target": "no-AI baseline",
+   "quote": "AI assistance can improve short-run performance while producing worse long-run performance than a no-AI baseline.",
+   "verifier": "supported",
+   "verifier_reason": "AI assistance is compared against a no-AI baseline."
+  },
+  {
+   "source": "coupling",
+   "relation": "contrasts_with",
+   "target": "AI assistance",
+   "quote": "Together, these results show that the risk is not AI assistance itself, but the coupling between performance-driven reliance and use-dependent skill change.",
+   "verifier": "supported",
+   "verifier_reason": "Coupling is contrasted with AI assistance itself."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

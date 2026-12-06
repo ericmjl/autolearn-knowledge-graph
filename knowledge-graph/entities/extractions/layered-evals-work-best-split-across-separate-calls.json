@@ -1,0 +1,145 @@
+{
+ "note": "layered-evals-work-best-split-across-separate-calls",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2eb59f190fef386a",
+ "extracted_at": "2026-12-04T18:33:11-05:00",
+ "prompt_tokens": 1586,
+ "completion_tokens": 4370,
+ "reasoning_tokens": 3155,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 115.4,
+ "completion_tokens_all": 4370,
+ "entities": [
+  {
+   "name": "layered stack",
+   "type": "Concept",
+   "quote": "Evals work best as a layered stack of unit tests, model/human eval, and A/B testing"
+  },
+  {
+   "name": "unit tests",
+   "type": "Method",
+   "quote": "Evals work best as a layered stack of unit tests, model/human eval, and A/B testing"
+  },
+  {
+   "name": "A/B testing",
+   "type": "Method",
+   "quote": "Evals work best as a layered stack of unit tests, model/human eval, and A/B testing"
+  },
+  {
+   "name": "four-stage pipeline",
+   "type": "Concept",
+   "quote": "with a four-stage pipeline (code-run evals, end-to-end benchmarks, roll-up analysis, internal dogfooding)"
+  },
+  {
+   "name": "code-run evals",
+   "type": "Method",
+   "quote": "with a four-stage pipeline (code-run evals, end-to-end benchmarks, roll-up analysis, internal dogfooding)"
+  },
+  {
+   "name": "Hamel Husain",
+   "type": "Person",
+   "quote": "Hamel Husain's \"Your AI Product Needs Evals\" supplies the layered stack"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic's \"Building effective agents\" supplies the call-separation principle"
+  },
+  {
+   "name": "Asana",
+   "type": "Organization",
+   "quote": "According to the Asana source, the fan-out mechanism is that a single AI Teammates execution"
+  },
+  {
+   "name": "Your AI Product Needs Evals",
+   "type": "Paper",
+   "quote": "Hamel Husain's \"Your AI Product Needs Evals\" supplies the layered stack"
+  },
+  {
+   "name": "Building effective agents",
+   "type": "Paper",
+   "quote": "Anthropic's \"Building effective agents\" supplies the call-separation principle"
+  },
+  {
+   "name": "How Asana built a custom LLM evaluation framework for AI Teammates",
+   "type": "Paper",
+   "quote": "[[notes-on-how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana|How Asana built a custom LLM evaluation framework for AI Teammates • Asana]]"
+  },
+  {
+   "name": "AI Teammates",
+   "type": "Tool",
+   "quote": "a single AI Teammates execution can involve up to seven distinct types of LLM calls"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Your AI Product Needs Evals",
+   "relation": "proposed_by",
+   "target": "Hamel Husain",
+   "quote": "Hamel Husain's \"Your AI Product Needs Evals\" supplies the layered stack",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the work to Hamel Husain (\"Hamel Husain's ...\")."
+  },
+  {
+   "source": "Building effective agents",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "Anthropic's \"Building effective agents\" supplies the call-separation principle",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the work to Anthropic (\"Anthropic's ...\")."
+  },
+  {
+   "source": "How Asana built a custom LLM evaluation framework for AI Teammates",
+   "relation": "proposed_by",
+   "target": "Asana",
+   "quote": "[[notes-on-how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana|How Asana built a custom LLM evaluation framework for AI Teammates • Asana]]",
+   "verifier": "supported",
+   "verifier_reason": "Title says \"How Asana built...\", attributing the work to Asana."
+  },
+  {
+   "source": "unit tests",
+   "relation": "part_of",
+   "target": "layered stack",
+   "quote": "Evals work best as a layered stack of unit tests, model/human eval, and A/B testing",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists unit tests as a component of the layered stack."
+  },
+  {
+   "source": "A/B testing",
+   "relation": "part_of",
+   "target": "layered stack",
+   "quote": "Evals work best as a layered stack of unit tests, model/human eval, and A/B testing",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists A/B testing as a component of the layered stack."
+  },
+  {
+   "source": "code-run evals",
+   "relation": "part_of",
+   "target": "four-stage pipeline",
+   "quote": "with a four-stage pipeline (code-run evals, end-to-end benchmarks, roll-up analysis, internal dogfooding)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists code-run evals as one of four pipeline stages."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "AI Teammates",
+   "relation": "part_of",
+   "target": "Asana",
+   "quote": "[[notes-on-how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana|How Asana built a custom LLM evaluation framework for AI Teammates • Asana]]",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions AI Teammates and Asana but does not assert part_of."
+  }
+ ]
+}

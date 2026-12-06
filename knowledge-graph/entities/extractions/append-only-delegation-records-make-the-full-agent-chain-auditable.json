@@ -1,0 +1,95 @@
+{
+ "note": "append-only-delegation-records-make-the-full-agent-chain-auditable",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "016cdd2692121cd2",
+ "extracted_at": "2026-12-05T23:11:22-05:00",
+ "prompt_tokens": 1506,
+ "completion_tokens": 5274,
+ "reasoning_tokens": 4559,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 303.6,
+ "completion_tokens_all": 17274,
+ "entities": [
+  {
+   "name": "delegation chain",
+   "type": "Concept",
+   "quote": "The delegation chain from user through agent through subagent to tool or service is auditable as an append-only chain of commitments"
+  },
+  {
+   "name": "distributed record generation",
+   "type": "Method",
+   "quote": "The mechanism is distributed record generation."
+  },
+  {
+   "name": "append-only audit store",
+   "type": "Tool",
+   "quote": "store the records with an append-only audit store rather than a shared log"
+  },
+  {
+   "name": "claim-ledger",
+   "type": "Concept",
+   "quote": "The claim-ledger evergreen makes the same move one level up"
+  },
+  {
+   "name": "authorization transition records",
+   "type": "Concept",
+   "quote": "the ordered sequence of authorization transition records reconstructs the authorization in force at any point in a run"
+  },
+  {
+   "name": "audit context",
+   "type": "Concept",
+   "quote": "the audit context carries the trace identifier and the delegation chain across every hop"
+  },
+  {
+   "name": "downscoped authorization",
+   "type": "Concept",
+   "quote": "A subagent receives downscoped authorization"
+  },
+  {
+   "name": "shared trace identifier",
+   "type": "Concept",
+   "quote": "each with a shared trace identifier"
+  }
+ ],
+ "relations": [],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "claim-ledger",
+    "relation": "depends_on",
+    "target": "downscoped authorization",
+    "quote": "A subagent is positional, not categorical; it receives a downscoped authorization and re-binds the chain, so the claim ledger can follow the report past the immediate parent into the cascading hops where agents spawn agents that spawn subagents."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "delegation chain",
+   "relation": "uses",
+   "target": "audit context",
+   "quote": "the audit context carries the trace identifier and the delegation chain across every hop",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Quote says audit context carries the delegation chain, not that the chain uses the audit context."
+  },
+  {
+   "source": "delegation chain",
+   "relation": "uses",
+   "target": "shared trace identifier",
+   "quote": "each with a shared trace identifier, a reference to the preceding event, and the delegation chain carried in a propagated audit context",
+   "verifier": "co_mention",
+   "verifier_reason": "Shared trace identifier and delegation chain are mentioned together; no use relation asserted."
+  }
+ ]
+}

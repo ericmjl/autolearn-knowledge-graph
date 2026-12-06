@@ -1,0 +1,30 @@
+{
+ "note": "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 941,
+ "completion_tokens": 348,
+ "reasoning_tokens": 245,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.1,
+ "completion_tokens_all": 348,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "average-pass-rate",
+   "relation": "contrasts_with",
+   "target": "pass^k",
+   "verdict": "supported",
+   "reason": "Quote sets average-pass-rate lens against pass^k, contrasting what each reveals."
+  },
+  {
+   "id": 1,
+   "source": "GPT-4o",
+   "relation": "contrasts_with",
+   "target": "GPT-5",
+   "verdict": "supported",
+   "reason": "Quote compares GPT-4o and GPT-5 on cost/speed, setting them against each other."
+  }
+ ]
+}

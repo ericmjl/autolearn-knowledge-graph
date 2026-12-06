@@ -1,0 +1,150 @@
+{
+ "note": "zone-maps-characterization-tests-and-durable-research-artifacts-make-brownfield-changes",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2871c384de6e7cef",
+ "extracted_at": "2026-12-06T02:17:01-05:00",
+ "prompt_tokens": 1552,
+ "completion_tokens": 4093,
+ "reasoning_tokens": 2987,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 78.5,
+ "completion_tokens_all": 4093,
+ "entities": [
+  {
+   "name": "Brownfield agentic engineering",
+   "type": "Concept",
+   "quote": "Brownfield agentic engineering makes cheap changes trustworthy by making hidden constraints visible: a zone map drawn by blast radius, characterization tests that pin today's behavior, and a durable research memo that outlives the session."
+  },
+  {
+   "name": "zone map",
+   "type": "Concept",
+   "quote": "a zone map drawn by blast radius"
+  },
+  {
+   "name": "blast radius",
+   "type": "Concept",
+   "quote": "a zone map drawn by blast radius"
+  },
+  {
+   "name": "characterization tests",
+   "type": "Method",
+   "quote": "characterization tests that pin today's behavior"
+  },
+  {
+   "name": "durable research memo",
+   "type": "Concept",
+   "quote": "a durable research memo that outlives the session"
+  },
+  {
+   "name": "Stripe",
+   "type": "Organization",
+   "quote": "Stripe's migration was done with codemods, with agents handling the exception queue."
+  },
+  {
+   "name": "codemods",
+   "type": "Method",
+   "quote": "Stripe's migration was done with codemods, with agents handling the exception queue."
+  },
+  {
+   "name": "Bun",
+   "type": "Organization",
+   "quote": "Bun's Zig-to-Rust port ran about 50 workflows over 11 days from a 535,000-line codebase with two adversarial reviewers per unit and the entire pre-existing test suite as the merge gate; hours went into a porting guide before any agent ran."
+  },
+  {
+   "name": "Zig-to-Rust port",
+   "type": "Concept",
+   "quote": "Bun's Zig-to-Rust port ran about 50 workflows over 11 days"
+  },
+  {
+   "name": "pre-existing test suite",
+   "type": "Concept",
+   "quote": "the entire pre-existing test suite as the merge gate"
+  },
+  {
+   "name": "SWE Refactor Bench",
+   "type": "Dataset",
+   "quote": "SWE Refactor Bench reports only 28 of 520 agent runs passed its migration audit"
+  },
+  {
+   "name": "lead time",
+   "type": "Metric",
+   "quote": "Track lead time, review minutes, human interventions, escaped defects, rollbacks, and oracle mismatches, not lines generated."
+  }
+ ],
+ "relations": [
+  {
+   "source": "zone map",
+   "relation": "part_of",
+   "target": "Brownfield agentic engineering",
+   "quote": "Brownfield agentic engineering makes cheap changes trustworthy by making hidden constraints visible: a zone map drawn by blast radius",
+   "verifier": "supported",
+   "verifier_reason": "Zone map is listed as a component of Brownfield agentic engineering."
+  },
+  {
+   "source": "zone map",
+   "relation": "uses",
+   "target": "blast radius",
+   "quote": "a zone map drawn by blast radius",
+   "verifier": "supported",
+   "verifier_reason": "Zone map is explicitly drawn by blast radius.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "characterization tests",
+   "relation": "part_of",
+   "target": "Brownfield agentic engineering",
+   "quote": "Brownfield agentic engineering makes cheap changes trustworthy by making hidden constraints visible: a zone map drawn by blast radius, characterization tests that pin today's behavior",
+   "verifier": "supported",
+   "verifier_reason": "Characterization tests are listed as part of the engineering approach."
+  },
+  {
+   "source": "durable research memo",
+   "relation": "part_of",
+   "target": "Brownfield agentic engineering",
+   "quote": "Brownfield agentic engineering makes cheap changes trustworthy by making hidden constraints visible: a zone map drawn by blast radius, characterization tests that pin today's behavior, and a durable research memo that outlives the session.",
+   "verifier": "supported",
+   "verifier_reason": "Durable research memo is listed as part of the approach."
+  },
+  {
+   "source": "Stripe",
+   "relation": "uses",
+   "target": "codemods",
+   "quote": "Stripe's migration was done with codemods, with agents handling the exception queue.",
+   "verifier": "supported",
+   "verifier_reason": "Stripe's migration was done with codemods.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Zig-to-Rust port",
+   "relation": "part_of",
+   "target": "Bun",
+   "quote": "Bun's Zig-to-Rust port ran about 50 workflows over 11 days",
+   "verifier": "supported",
+   "verifier_reason": "The Zig-to-Rust port is Bun's port, a component of Bun."
+  },
+  {
+   "source": "Bun",
+   "relation": "uses",
+   "target": "pre-existing test suite",
+   "quote": "Bun's Zig-to-Rust port ran about 50 workflows over 11 days from a 535,000-line codebase with two adversarial reviewers per unit and the entire pre-existing test suite as the merge gate",
+   "verifier": "supported",
+   "verifier_reason": "The port used the pre-existing test suite as merge gate.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

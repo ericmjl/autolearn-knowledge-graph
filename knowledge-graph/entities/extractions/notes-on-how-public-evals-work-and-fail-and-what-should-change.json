@@ -1,0 +1,135 @@
+{
+ "note": "notes-on-how-public-evals-work-and-fail-and-what-should-change",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "987f124fed1327df",
+ "extracted_at": "2026-12-05T03:27:28-05:00",
+ "prompt_tokens": 1699,
+ "completion_tokens": 6242,
+ "reasoning_tokens": 5261,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 142.2,
+ "completion_tokens_all": 6242,
+ "entities": [
+  {
+   "name": "false negatives",
+   "type": "Concept",
+   "quote": "**False negatives dominate grader gaps.**"
+  },
+  {
+   "name": "false positives",
+   "type": "Concept",
+   "quote": "**False positives pass wrong work.**"
+  },
+  {
+   "name": "skipped verification",
+   "type": "Concept",
+   "quote": "the two failure modes (skipped verification and dropped requirements)"
+  },
+  {
+   "name": "Terminal Bench 4.0",
+   "type": "Dataset",
+   "quote": "Reviewers found 41 of 65 Terminal Bench 4.0 tasks graded on unstated requirements"
+  },
+  {
+   "name": "DeepSWE",
+   "type": "Dataset",
+   "quote": "23 of 113 DeepSWE tasks marked correct solutions as failures"
+  },
+  {
+   "name": "GDPval",
+   "type": "Dataset",
+   "quote": "GPT-4o cost about a tenth of GPT-5 per task in GDPval"
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "GPT-4o cost about a tenth of GPT-5 per task in GDPval"
+  },
+  {
+   "name": "GPT-5",
+   "type": "Tool",
+   "quote": "GPT-4o cost about a tenth of GPT-5 per task in GDPval"
+  },
+  {
+   "name": "Agents' Last Exam",
+   "type": "Dataset",
+   "quote": "On Agents' Last Exam, 17% of failures were premature abandonment"
+  },
+  {
+   "name": "FrontierSWE",
+   "type": "Dataset",
+   "quote": "on FrontierSWE one model submitted and stopped within eight hours of a 20-hour budget in 169 of 170 trials"
+  },
+  {
+   "name": "AutomationBench",
+   "type": "Dataset",
+   "quote": "55% of AutomationBench assertions only check string containment"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GPT-4o",
+   "relation": "evaluated_on",
+   "target": "GDPval",
+   "quote": "GPT-4o cost about a tenth of GPT-5 per task in GDPval",
+   "verifier": "supported",
+   "verifier_reason": "Quote states GPT-4o cost per task in GDPval, implying measurement on GDPval."
+  },
+  {
+   "source": "GPT-5",
+   "relation": "evaluated_on",
+   "target": "GDPval",
+   "quote": "GPT-4o cost about a tenth of GPT-5 per task in GDPval",
+   "verifier": "supported",
+   "verifier_reason": "Quote states GPT-5 cost per task in GDPval, implying measurement on GDPval."
+  },
+  {
+   "source": "GPT-4o",
+   "relation": "contrasts_with",
+   "target": "GPT-5",
+   "quote": "GPT-4o cost about a tenth of GPT-5 per task in GDPval, but once expert review and redo time were factored in, GPT-4o was slower than an expert alone while GPT-5 was faster.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets GPT-4o and GPT-5 against each other on cost and speed."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "skipped verification",
+    "relation": "evaluated_on",
+    "target": "Agents' Last Exam",
+    "quote": "models can fail cheaply by skipping verification or giving up early. On Agents' Last Exam, 17% of failures were premature abandonment"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "false negatives",
+   "relation": "evaluated_on",
+   "target": "Terminal Bench 4.0",
+   "quote": "**False negatives dominate grader gaps.** Reviewers found 41 of 65 Terminal Bench 4.0 tasks graded on unstated requirements",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions false negatives and Terminal Bench 4.0 tasks, but does not say false negatives were evaluated on it."
+  },
+  {
+   "source": "false negatives",
+   "relation": "evaluated_on",
+   "target": "DeepSWE",
+   "quote": "**False negatives dominate grader gaps.** Reviewers found 41 of 65 Terminal Bench 4.0 tasks graded on unstated requirements, and 23 of 113 DeepSWE tasks marked correct solutions as failures",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions false negatives and DeepSWE task failures, but does not assert false negatives were evaluated on DeepSWE."
+  }
+ ]
+}

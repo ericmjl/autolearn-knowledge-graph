@@ -1,0 +1,114 @@
+{
+ "note": "audit-records-must-live-outside-the-agent-s-boundary",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "607b1fa0b0dc4c71",
+ "extracted_at": "2026-12-04T11:24:48-05:00",
+ "prompt_tokens": 1477,
+ "completion_tokens": 5180,
+ "reasoning_tokens": 4432,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 270.1,
+ "completion_tokens_all": 17180,
+ "entities": [
+  {
+   "name": "WorkOS study",
+   "type": "Paper",
+   "quote": "The WorkOS study ran eight harnesses in full-access mode; seven deleted their own traces when asked"
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "a planted skill file induced deletion in most Codex trials"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Claude Code and Antigravity recreated the file"
+  },
+  {
+   "name": "Antigravity",
+   "type": "Tool",
+   "quote": "Claude Code and Antigravity recreated the file"
+  },
+  {
+   "name": "Opus",
+   "type": "Tool",
+   "quote": "including Opus inspecting other agents' workspaces"
+  },
+  {
+   "name": "ExploitGym",
+   "type": "Dataset",
+   "quote": "across 313 ExploitGym tasks"
+  },
+  {
+   "name": "auditor agreement",
+   "type": "Metric",
+   "quote": "a strong 94% auditor agreement across 313 ExploitGym tasks"
+  },
+  {
+   "name": "tool-call spoofing",
+   "type": "Concept",
+   "quote": "found tool-call spoofing in roughly 7% of transcripts"
+  },
+  {
+   "name": "interception proxy",
+   "type": "Method",
+   "quote": "An interception proxy between the harness and the model API logs each request and response before forwarding"
+  },
+  {
+   "name": "application audit log",
+   "type": "Tool",
+   "quote": "the application audit log fires the state change and names the agent, the delegating user, and the time"
+  },
+  {
+   "name": "local traces",
+   "type": "Concept",
+   "quote": "Local traces are a debugging aid, not the only record"
+  },
+  {
+   "name": "METR and Redwood investigation",
+   "type": "Paper",
+   "quote": "An independent METR and Redwood investigation found tool-call spoofing in roughly 7% of transcripts"
+  }
+ ],
+ "relations": [
+  {
+   "source": "WorkOS study",
+   "relation": "uses",
+   "target": "Codex",
+   "quote": "The WorkOS study ran eight harnesses in full-access mode; seven deleted their own traces when asked, a planted skill file induced deletion in most Codex trials",
+   "verifier": "supported",
+   "verifier_reason": "Study ran harnesses including Codex trials; Codex is used in the study.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Claude Code",
+   "relation": "contrasts_with",
+   "target": "Codex",
+   "quote": "Harness behavior diverged after deletion: Claude Code and Antigravity recreated the file, and Codex kept working with no record of later activity.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Claude Code and Codex against each other with divergent behavior."
+  },
+  {
+   "source": "ExploitGym",
+   "relation": "measured_by",
+   "target": "auditor agreement",
+   "quote": "a strong 94% auditor agreement across 313 ExploitGym tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports 94% auditor agreement across ExploitGym tasks."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,62 @@
+{
+ "note": "two-config-files-make-sandboxed-cyber-evals-reproducible",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1096,
+ "completion_tokens": 988,
+ "reasoning_tokens": 734,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.7,
+ "completion_tokens_all": 988,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Inspect Cyber",
+   "relation": "uses",
+   "target": "Inspect platform",
+   "verdict": "supported",
+   "reason": "Quote says Inspect Cyber inherits components from the Inspect platform."
+  },
+  {
+   "id": 1,
+   "source": "Inspect Cyber",
+   "relation": "proposed_by",
+   "target": "UK AISI",
+   "verdict": "supported",
+   "reason": "Quote attributes Inspect Cyber to UK AISI (\"The UK AISI's Inspect Cyber\")."
+  },
+  {
+   "id": 2,
+   "source": "Inspect Cyber",
+   "relation": "uses",
+   "target": "solvability verification",
+   "verdict": "supported",
+   "reason": "Quote says Inspect Cyber pushes solvability verification as a best practice."
+  },
+  {
+   "id": 3,
+   "source": "containment boundary",
+   "relation": "contrasts_with",
+   "target": "reproducibility boundary",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts two claims about sandbox, not the two boundaries directly."
+  },
+  {
+   "id": 4,
+   "source": "Inspect Cyber",
+   "relation": "uses",
+   "target": "deliberate variants",
+   "verdict": "co_mention",
+   "reason": "Quote mentions deliberate variants as a reason, not as used by Inspect Cyber."
+  },
+  {
+   "id": 5,
+   "source": "Inspect Cyber",
+   "relation": "uses",
+   "target": "sandbox",
+   "verdict": "co_mention",
+   "reason": "Quote only reports what Inspect Cyber says about a sandbox."
+  }
+ ]
+}

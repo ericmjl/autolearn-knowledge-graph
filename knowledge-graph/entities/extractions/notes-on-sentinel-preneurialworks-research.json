@@ -1,0 +1,142 @@
+{
+ "note": "notes-on-sentinel-preneurialworks-research",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e624fdf3c795dfeb",
+ "extracted_at": "2026-12-05T11:14:16-05:00",
+ "prompt_tokens": 1686,
+ "completion_tokens": 3919,
+ "reasoning_tokens": 3084,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 76.5,
+ "completion_tokens_all": 3919,
+ "entities": [
+  {
+   "name": "SENTINEL",
+   "type": "Concept",
+   "quote": "SENTINEL is a research program that measures behavioral drift in LLM multi-agent systems and tests which governance interventions actually work."
+  },
+  {
+   "name": "PreneurialWorks Research",
+   "type": "Organization",
+   "quote": "Notes on: SENTINEL — PreneurialWorks Research"
+  },
+  {
+   "name": "identity probes",
+   "type": "Concept",
+   "quote": "Identity probes measure recall, not behavior."
+  },
+  {
+   "name": "Shannon diversity index",
+   "type": "Metric",
+   "quote": "Shannon diversity index showed vocabulary diversity collapsing 23-43%"
+  },
+  {
+   "name": "vocabulary diversity",
+   "type": "Metric",
+   "quote": "vocabulary diversity collapsing 23-43%"
+  },
+  {
+   "name": "sentiment",
+   "type": "Metric",
+   "quote": "Universal positive conformity produced a mean sentiment shift of +0.54"
+  },
+  {
+   "name": "conformity",
+   "type": "Concept",
+   "quote": "Universal positive conformity produced a mean sentiment shift of +0.54"
+  },
+  {
+   "name": "4-gram overlap",
+   "type": "Metric",
+   "quote": "Conversing agents converged on 80% 4-gram overlap"
+  },
+  {
+   "name": "baselines",
+   "type": "Concept",
+   "quote": "Across 12 replicated baseline experiments, zero agents collapsed"
+  },
+  {
+   "name": "stance diversity",
+   "type": "Metric",
+   "quote": "collapsed stance diversity -44% at 512T"
+  }
+ ],
+ "relations": [
+  {
+   "source": "vocabulary diversity",
+   "relation": "measured_by",
+   "target": "Shannon diversity index",
+   "quote": "Shannon diversity index showed vocabulary diversity collapsing 23-43%",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Shannon diversity index showed vocabulary diversity collapsing."
+  },
+  {
+   "source": "identity probes",
+   "relation": "contrasts_with",
+   "target": "Shannon diversity index",
+   "quote": "Identity probe scores stayed stable across all experiments while Shannon diversity index showed vocabulary diversity collapsing 23-43%",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts stable identity probe scores with collapsing Shannon diversity."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "mutation forks",
+    "type": "Method",
+    "quote": "in 6 mutation-fork experiments, 5 collapsed"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "entity",
+   "item": {
+    "name": "governance removal",
+    "type": "Method",
+    "quote": "Removing governance from 2 agents every 100 turns"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "governance removal",
+    "relation": "measured_by",
+    "target": "stance diversity",
+    "quote": "Removing governance from 2 agents every 100 turns (10→8→6→4→2) collapsed stance diversity -44% at 512T"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "mutation forks",
+    "relation": "contrasts_with",
+    "target": "baselines",
+    "quote": "Across 12 replicated baseline experiments, zero agents collapsed; in 6 mutation-fork experiments, 5 collapsed"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "conformity",
+   "relation": "measured_by",
+   "target": "sentiment",
+   "quote": "Universal positive conformity produced a mean sentiment shift of +0.54",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote links conformity to a sentiment shift, not measurement of conformity by sentiment."
+  }
+ ]
+}

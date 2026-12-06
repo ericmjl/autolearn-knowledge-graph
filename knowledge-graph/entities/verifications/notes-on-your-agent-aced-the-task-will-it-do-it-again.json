@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-your-agent-aced-the-task-will-it-do-it-again",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1032,
+ "completion_tokens": 1136,
+ "reasoning_tokens": 964,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.7,
+ "completion_tokens_all": 1136,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "ReAct",
+   "relation": "evaluated_on",
+   "target": "AppWorld",
+   "verdict": "supported",
+   "reason": "Quote places ReAct agent on AppWorld and reports its score there."
+  },
+  {
+   "id": 1,
+   "source": "GPT-4.1",
+   "relation": "measured_by",
+   "target": "Mean@5",
+   "verdict": "co_mention",
+   "reason": "Mean@5 is reported for the ReAct agent, not GPT-4.1 alone."
+  },
+  {
+   "id": 2,
+   "source": "Consistency Analyzer",
+   "relation": "uses",
+   "target": "ALTK-Evolve",
+   "verdict": "supported",
+   "reason": "Quote says guidelines are generated in the ALTK-Evolve format."
+  },
+  {
+   "id": 3,
+   "source": "AppWorld test_normal",
+   "relation": "measured_by",
+   "target": "Pass^5",
+   "verdict": "supported",
+   "reason": "Quote reports same-task Pass^5 on AppWorld test_normal."
+  }
+ ]
+}

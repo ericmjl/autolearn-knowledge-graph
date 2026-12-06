@@ -1,0 +1,46 @@
+{
+ "note": "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1032,
+ "completion_tokens": 1272,
+ "reasoning_tokens": 1097,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 44.4,
+ "completion_tokens_all": 1272,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "golden set",
+   "relation": "depends_on",
+   "target": "versioned refresh cycle",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both but only says refresh cycle fixes staleness, not golden-set dependency."
+  },
+  {
+   "id": 1,
+   "source": "calibration gate",
+   "relation": "measured_by",
+   "target": "human-label agreement",
+   "verdict": "supported",
+   "reason": "Quote defines the calibration gate as including human-label agreement above ~0.80."
+  },
+  {
+   "id": 2,
+   "source": "drift dashboard",
+   "relation": "measured_by",
+   "target": "human-versus-judge agreement",
+   "verdict": "supported",
+   "reason": "Quote lists human-versus-judge agreement over time as part of the drift dashboard."
+  },
+  {
+   "id": 3,
+   "source": "drift dashboard",
+   "relation": "measured_by",
+   "target": "production failure rate",
+   "verdict": "supported",
+   "reason": "Quote lists production failure rate as part of the drift dashboard."
+  }
+ ]
+}

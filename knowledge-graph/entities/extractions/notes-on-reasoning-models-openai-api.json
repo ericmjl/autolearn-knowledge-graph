@@ -1,0 +1,152 @@
+{
+ "note": "notes-on-reasoning-models-openai-api",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5f08dc77926ca6f8",
+ "extracted_at": "2026-12-05T09:15:43-05:00",
+ "prompt_tokens": 1779,
+ "completion_tokens": 6544,
+ "reasoning_tokens": 4793,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 121.4,
+ "completion_tokens_all": 6544,
+ "entities": [
+  {
+   "name": "reasoning tokens",
+   "type": "Concept",
+   "quote": "Reasoning models introduce reasoning tokens in addition to input and output tokens; they are not visible via the API but still occupy space in the model's context window and are billed as output tokens."
+  },
+  {
+   "name": "persisted reasoning",
+   "type": "Concept",
+   "quote": "Persisted reasoning can be reused only within the same model family: gpt-5.6-sol, gpt-5.6-terra and gpt-5.6-luna can reuse each other's reasoning, but reasoning does not carry between the GPT-5.6 and GPT-5.5 families."
+  },
+  {
+   "name": "same model family",
+   "type": "Concept",
+   "quote": "Persisted reasoning can be reused only within the same model family: gpt-5.6-sol, gpt-5.6-terra and gpt-5.6-luna can reuse each other's reasoning, but reasoning does not carry between the GPT-5.6 and GPT-5.5 families."
+  },
+  {
+   "name": "stateless mode",
+   "type": "Concept",
+   "quote": "When you create a response in stateless mode (store is false or the organization uses Zero Data Retention), reasoning items in the output array include an encrypted_content property containing encrypted reasoning tokens that you can pass to future calls; replay requires keeping every output item and the original order."
+  },
+  {
+   "name": "encrypted_content",
+   "type": "Concept",
+   "quote": "When you create a response in stateless mode (store is false or the organization uses Zero Data Retention), reasoning items in the output array include an encrypted_content property containing encrypted reasoning tokens that you can pass to future calls; replay requires keeping every output item and the original order."
+  },
+  {
+   "name": "all_turns",
+   "type": "Concept",
+   "quote": "GPT-5.6 models default to all_turns and render available reasoning from earlier turns; earlier models default to current_turn."
+  },
+  {
+   "name": "compaction",
+   "type": "Concept",
+   "quote": "automatic compaction through context_management emits a fresh update after the compaction item, while automatic truncation and the standalone /responses/compact endpoint still reject histories containing updates."
+  },
+  {
+   "name": "context_management",
+   "type": "Tool",
+   "quote": "automatic compaction through context_management emits a fresh update after the compaction item, while automatic truncation and the standalone /responses/compact endpoint still reject histories containing updates."
+  },
+  {
+   "name": "automatic truncation",
+   "type": "Concept",
+   "quote": "automatic compaction through context_management emits a fresh update after the compaction item, while automatic truncation and the standalone /responses/compact endpoint still reject histories containing updates."
+  },
+  {
+   "name": "GPT-5.6",
+   "type": "Tool",
+   "quote": "GPT-5.6 models default to all_turns and render available reasoning from earlier turns; earlier models default to current_turn."
+  },
+  {
+   "name": "GPT-5.5",
+   "type": "Tool",
+   "quote": "reasoning does not carry between the GPT-5.6 and GPT-5.5 families"
+  },
+  {
+   "name": "pro mode",
+   "type": "Concept",
+   "quote": "GPT-5.6 and GPT-6 models support standard and pro reasoning modes; pro aggregates the model work to produce the final answer and bills those tokens at the selected model's standard rates, increasing token usage and cost."
+  }
+ ],
+ "relations": [
+  {
+   "source": "persisted reasoning",
+   "relation": "depends_on",
+   "target": "same model family",
+   "quote": "Persisted reasoning can be reused only within the same model family: gpt-5.6-sol, gpt-5.6-terra and gpt-5.6-luna can reuse each other's reasoning, but reasoning does not carry between the GPT-5.6 and GPT-5.5 families.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states reuse is allowed only within the same model family."
+  },
+  {
+   "source": "GPT-5.6",
+   "relation": "uses",
+   "target": "all_turns",
+   "quote": "GPT-5.6 models default to all_turns and render available reasoning from earlier turns; earlier models default to current_turn.",
+   "verifier": "supported",
+   "verifier_reason": "GPT-5.6 models default to all_turns.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "stateless mode",
+   "relation": "uses",
+   "target": "encrypted_content",
+   "quote": "When you create a response in stateless mode (store is false or the organization uses Zero Data Retention), reasoning items in the output array include an encrypted_content property containing encrypted reasoning tokens that you can pass to future calls; replay requires keeping every output item and the original order.",
+   "verifier": "supported",
+   "verifier_reason": "Stateless mode reasoning items include encrypted_content property.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "compaction",
+   "relation": "uses",
+   "target": "context_management",
+   "quote": "automatic compaction through context_management emits a fresh update after the compaction item, while automatic truncation and the standalone /responses/compact endpoint still reject histories containing updates.",
+   "verifier": "supported",
+   "verifier_reason": "Automatic compaction is through context_management.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "compaction",
+   "relation": "contrasts_with",
+   "target": "automatic truncation",
+   "quote": "automatic compaction through context_management emits a fresh update after the compaction item, while automatic truncation and the standalone /responses/compact endpoint still reject histories containing updates.",
+   "verifier": "supported",
+   "verifier_reason": "Compaction contrasted with automatic truncation behavior."
+  },
+  {
+   "source": "GPT-5.6",
+   "relation": "contrasts_with",
+   "target": "GPT-5.5",
+   "quote": "reasoning does not carry between the GPT-5.6 and GPT-5.5 families",
+   "verifier": "supported",
+   "verifier_reason": "GPT-5.6 and GPT-5.5 families set against each other."
+  },
+  {
+   "source": "GPT-5.6",
+   "relation": "uses",
+   "target": "persisted reasoning",
+   "quote": "Persisted reasoning can be reused only within the same model family: gpt-5.6-sol, gpt-5.6-terra and gpt-5.6-luna can reuse each other's reasoning, but reasoning does not carry between the GPT-5.6 and GPT-5.5 families.",
+   "verifier": "supported",
+   "verifier_reason": "GPT-5.6 models reuse each other's persisted reasoning.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

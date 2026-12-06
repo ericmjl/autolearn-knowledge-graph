@@ -1,0 +1,132 @@
+{
+ "note": "notes-on-building-effective-agents-anthropic",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1cb5dd4af017afac",
+ "extracted_at": "2026-12-04T22:30:49-05:00",
+ "prompt_tokens": 1524,
+ "completion_tokens": 6476,
+ "reasoning_tokens": 5252,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 156.4,
+ "completion_tokens_all": 6476,
+ "entities": [
+  {
+   "name": "simple, composable patterns",
+   "type": "Concept",
+   "quote": "The most successful implementations used simple, composable patterns rather than complex frameworks or specialized libraries."
+  },
+  {
+   "name": "complex frameworks",
+   "type": "Concept",
+   "quote": "The most successful implementations used simple, composable patterns rather than complex frameworks or specialized libraries."
+  },
+  {
+   "name": "Workflows",
+   "type": "Concept",
+   "quote": "Workflows use predefined code paths; agents let LLMs dynamically direct their own processes and tool usage."
+  },
+  {
+   "name": "agents",
+   "type": "Concept",
+   "quote": "Workflows use predefined code paths; agents let LLMs dynamically direct their own processes and tool usage."
+  },
+  {
+   "name": "Augmented LLM",
+   "type": "Concept",
+   "quote": "Augmented LLM is the foundational building block. An LLM enhanced with retrieval, tools, and memory is the base; capabilities should be tailored to the use case with a well-documented interface, e.g. via Model Context Protocol."
+  },
+  {
+   "name": "Model Context Protocol",
+   "type": "Tool",
+   "quote": "Augmented LLM is the foundational building block. An LLM enhanced with retrieval, tools, and memory is the base; capabilities should be tailored to the use case with a well-documented interface, e.g. via Model Context Protocol."
+  },
+  {
+   "name": "parallelization",
+   "type": "Method",
+   "quote": "It catalogs common workflow patterns (prompt chaining, routing, parallelization, orchestrator-workers, evaluator-optimizer) and describes agents as LLMs using tools in a feedback loop"
+  },
+  {
+   "name": "Tool definitions",
+   "type": "Concept",
+   "quote": "Tool definitions need prompt-engineering attention; formats should be easy for the model to write, tools should be documented like docstrings, tested, and poka-yoke'd (e.g., absolute filepaths)."
+  },
+  {
+   "name": "prompt-engineering",
+   "type": "Method",
+   "quote": "Tool definitions need prompt-engineering attention; formats should be easy for the model to write, tools should be documented like docstrings, tested, and poka-yoke'd (e.g., absolute filepaths)."
+  },
+  {
+   "name": "Frameworks",
+   "type": "Concept",
+   "quote": "Frameworks obscure underlying prompts and responses. Abstraction layers make debugging harder and tempt unnecessary complexity; developers should start with LLM APIs directly and understand framework internals."
+  },
+  {
+   "name": "LLM APIs",
+   "type": "Tool",
+   "quote": "Frameworks obscure underlying prompts and responses. Abstraction layers make debugging harder and tempt unnecessary complexity; developers should start with LLM APIs directly and understand framework internals."
+  }
+ ],
+ "relations": [
+  {
+   "source": "simple, composable patterns",
+   "relation": "contrasts_with",
+   "target": "complex frameworks",
+   "quote": "The most successful implementations used simple, composable patterns rather than complex frameworks or specialized libraries.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts simple patterns with complex frameworks directly."
+  },
+  {
+   "source": "Workflows",
+   "relation": "contrasts_with",
+   "target": "agents",
+   "quote": "Workflows use predefined code paths; agents let LLMs dynamically direct their own processes and tool usage.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets workflows and agents against each other."
+  },
+  {
+   "source": "parallelization",
+   "relation": "part_of",
+   "target": "Workflows",
+   "quote": "It catalogs common workflow patterns (prompt chaining, routing, parallelization, orchestrator-workers, evaluator-optimizer) and describes agents as LLMs using tools in a feedback loop",
+   "verifier": "supported",
+   "verifier_reason": "Parallelization is listed among common workflow patterns."
+  },
+  {
+   "source": "Tool definitions",
+   "relation": "depends_on",
+   "target": "prompt-engineering",
+   "quote": "Tool definitions need prompt-engineering attention; formats should be easy for the model to write, tools should be documented like docstrings, tested, and poka-yoke'd (e.g., absolute filepaths).",
+   "verifier": "supported",
+   "verifier_reason": "Tool definitions are said to need prompt-engineering attention."
+  },
+  {
+   "source": "Frameworks",
+   "relation": "contrasts_with",
+   "target": "LLM APIs",
+   "quote": "Frameworks obscure underlying prompts and responses. Abstraction layers make debugging harder and tempt unnecessary complexity; developers should start with LLM APIs directly and understand framework internals.",
+   "verifier": "supported",
+   "verifier_reason": "Frameworks are contrasted with direct LLM APIs."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Augmented LLM",
+   "relation": "uses",
+   "target": "Model Context Protocol",
+   "quote": "Augmented LLM is the foundational building block. An LLM enhanced with retrieval, tools, and memory is the base; capabilities should be tailored to the use case with a well-documented interface, e.g. via Model Context Protocol.",
+   "verifier": "co_mention",
+   "verifier_reason": "MCP is only an example interface, not clearly used by Augmented LLM."
+  }
+ ]
+}

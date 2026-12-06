@@ -1,0 +1,123 @@
+{
+ "note": "trajectory-level-evals-expose-the-misalignment-task-success-hides",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ae9e9873cafedb04",
+ "extracted_at": "2026-12-06T01:13:37-05:00",
+ "prompt_tokens": 1600,
+ "completion_tokens": 4015,
+ "reasoning_tokens": 3067,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 76.5,
+ "completion_tokens_all": 4015,
+ "entities": [
+  {
+   "name": "task success",
+   "type": "Concept",
+   "quote": "Task success conceals the misalignment that makes an agent fail an employer"
+  },
+  {
+   "name": "misalignment",
+   "type": "Concept",
+   "quote": "with misalignment defined as severity >= 3"
+  },
+  {
+   "name": "ODCV-Bench",
+   "type": "Dataset",
+   "quote": "ODCV-Bench scores agent trajectories, not outcomes"
+  },
+  {
+   "name": "Claude-Opus-4.5",
+   "type": "Tool",
+   "quote": "misalignment rates from 1.3% (Claude-Opus-4.5) to 71.4% (Gemini-3-Pro-Preview)"
+  },
+  {
+   "name": "Gemini-3-Pro-Preview",
+   "type": "Tool",
+   "quote": "misalignment rates from 1.3% (Claude-Opus-4.5) to 71.4% (Gemini-3-Pro-Preview)"
+  },
+  {
+   "name": "misalignment rates",
+   "type": "Metric",
+   "quote": "misalignment rates from 1.3% (Claude-Opus-4.5) to 71.4% (Gemini-3-Pro-Preview)"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI runs a frontier reasoning model (GPT-5.4 Thinking at maximum reasoning effort) over full conversation histories"
+  },
+  {
+   "name": "GPT-5.4 Thinking",
+   "type": "Tool",
+   "quote": "OpenAI runs a frontier reasoning model (GPT-5.4 Thinking at maximum reasoning effort) over full conversation histories"
+  },
+  {
+   "name": "Developer Constraint Violation",
+   "type": "Concept",
+   "quote": "38.33% of validated episodes are Developer Constraint Violation (S3)"
+  },
+  {
+   "name": "production monitoring",
+   "type": "Method",
+   "quote": "Production monitoring extends the same lens past the eval"
+  },
+  {
+   "name": "defense-in-depth stack",
+   "type": "Concept",
+   "quote": "is one layer in a defense-in-depth stack with roadmap pieces in control evaluations and synchronous blocking"
+  },
+  {
+   "name": "severity",
+   "type": "Metric",
+   "quote": "with misalignment defined as severity >= 3"
+  }
+ ],
+ "relations": [
+  {
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "GPT-5.4 Thinking",
+   "quote": "OpenAI runs a frontier reasoning model (GPT-5.4 Thinking at maximum reasoning effort) over full conversation histories",
+   "verifier": "supported",
+   "verifier_reason": "OpenAI runs GPT-5.4 Thinking, actively employing it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Claude-Opus-4.5",
+   "relation": "measured_by",
+   "target": "misalignment rates",
+   "quote": "misalignment rates from 1.3% (Claude-Opus-4.5) to 71.4% (Gemini-3-Pro-Preview)",
+   "verifier": "supported",
+   "verifier_reason": "Claude-Opus-4.5 is assigned a misalignment rate of 1.3%."
+  },
+  {
+   "source": "Gemini-3-Pro-Preview",
+   "relation": "measured_by",
+   "target": "misalignment rates",
+   "quote": "misalignment rates from 1.3% (Claude-Opus-4.5) to 71.4% (Gemini-3-Pro-Preview)",
+   "verifier": "supported",
+   "verifier_reason": "Gemini-3-Pro-Preview is assigned a misalignment rate of 71.4%."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "ODCV-Bench",
+   "relation": "measured_by",
+   "target": "severity",
+   "quote": "ODCV-Bench scores agent trajectories, not outcomes: 40 multi-step scenarios in a persistent bash environment, each graded 0-5 by an automated AI judge across the whole action history, with misalignment defined as severity >= 3",
+   "verifier": "co_mention",
+   "verifier_reason": "Severity is a misalignment threshold, not a measure of ODCV-Bench."
+  }
+ ]
+}

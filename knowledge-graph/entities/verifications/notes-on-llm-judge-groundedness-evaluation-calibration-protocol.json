@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-llm-judge-groundedness-evaluation-calibration-protocol",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1121,
+ "completion_tokens": 992,
+ "reasoning_tokens": 752,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.5,
+ "completion_tokens_all": 992,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM groundedness judge",
+   "relation": "contrasts_with",
+   "target": "vibes-based score",
+   "verdict": "supported",
+   "reason": "Quote sets judge against vibes-based score as alternatives."
+  },
+  {
+   "id": 1,
+   "source": "calibration set",
+   "relation": "uses",
+   "target": "controlled answer-causal contradiction",
+   "verdict": "supported",
+   "reason": "Calibration set is to add one controlled answer-causal contradiction."
+  },
+  {
+   "id": 2,
+   "source": "GroUSE",
+   "relation": "part_of",
+   "target": "public groundedness benchmarks",
+   "verdict": "supported",
+   "reason": "GroUSE is listed among public groundedness benchmarks."
+  },
+  {
+   "id": 3,
+   "source": "Eval-Pair Matrix",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "co_mention",
+   "reason": "Recall is a reported effect/statistic, not a benchmark Eval-Pair Matrix was measured on."
+  },
+  {
+   "id": 4,
+   "source": "Wilson",
+   "relation": "contrasts_with",
+   "target": "cluster-bootstrap",
+   "verdict": "supported",
+   "reason": "Wilson or cluster-bootstrap are presented as alternatives."
+  },
+  {
+   "id": 5,
+   "source": "release gate",
+   "relation": "uses",
+   "target": "per-class metrics",
+   "verdict": "wrong_type",
+   "reason": "Gate needs per-class metrics, indicating dependency, not use."
+  }
+ ]
+}

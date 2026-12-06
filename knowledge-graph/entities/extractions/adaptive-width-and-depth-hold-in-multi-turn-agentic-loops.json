@@ -1,0 +1,150 @@
+{
+ "note": "adaptive-width-and-depth-hold-in-multi-turn-agentic-loops",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b05b10fbb6e3c278",
+ "extracted_at": "2026-12-04T10:35:33-05:00",
+ "prompt_tokens": 1703,
+ "completion_tokens": 4798,
+ "reasoning_tokens": 3714,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 84.3,
+ "completion_tokens_all": 4798,
+ "entities": [
+  {
+   "name": "Adaptive width/depth split",
+   "type": "Concept",
+   "quote": "The adaptive width/depth split survives the move from one generation to a multi-turn agentic loop"
+  },
+  {
+   "name": "ReAct",
+   "type": "Method",
+   "quote": "the allocator chooses where to spend budget across turns of a ReAct rollout"
+  },
+  {
+   "name": "AB-MCTS",
+   "type": "Method",
+   "quote": "AB-MCTS reads an external score at every node and uses Thompson sampling to decide GEN versus refine"
+  },
+  {
+   "name": "Thompson sampling",
+   "type": "Method",
+   "quote": "uses Thompson sampling to decide GEN versus refine"
+  },
+  {
+   "name": "MCTS",
+   "type": "Method",
+   "quote": "it beats both repeated sampling and standard MCTS past 2^6 generation budget"
+  },
+  {
+   "name": "repeated sampling",
+   "type": "Method",
+   "quote": "it beats both repeated sampling and standard MCTS past 2^6 generation budget"
+  },
+  {
+   "name": "TRACE",
+   "type": "Method",
+   "quote": "TRACE extends the same principle to the multi-turn setting"
+  },
+  {
+   "name": "Code Contest",
+   "type": "Dataset",
+   "quote": "AB-MCTS wins on Code Contest and MLE-Bench past 2^6 generation budgets"
+  },
+  {
+   "name": "MLE-Bench",
+   "type": "Dataset",
+   "quote": "AB-MCTS wins on Code Contest and MLE-Bench past 2^6 generation budgets"
+  },
+  {
+   "name": "Qwen3-14B",
+   "type": "Tool",
+   "quote": "TRACE reports +2.8 points on Qwen3-14B Multi-Hop QA"
+  },
+  {
+   "name": "Multi-Hop QA",
+   "type": "Dataset",
+   "quote": "TRACE reports +2.8 points on Qwen3-14B Multi-Hop QA"
+  }
+ ],
+ "relations": [
+  {
+   "source": "AB-MCTS",
+   "relation": "uses",
+   "target": "Thompson sampling",
+   "quote": "AB-MCTS reads an external score at every node and uses Thompson sampling to decide GEN versus refine",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says AB-MCTS uses Thompson sampling.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "AB-MCTS",
+   "relation": "improves_on",
+   "target": "MCTS",
+   "quote": "AB-MCTS reads an external score at every node and uses Thompson sampling to decide GEN versus refine, and it beats both repeated sampling and standard MCTS past 2^6 generation budget",
+   "verifier": "supported",
+   "verifier_reason": "Quote says AB-MCTS beats standard MCTS past 2^6 budget."
+  },
+  {
+   "source": "AB-MCTS",
+   "relation": "improves_on",
+   "target": "repeated sampling",
+   "quote": "AB-MCTS reads an external score at every node and uses Thompson sampling to decide GEN versus refine, and it beats both repeated sampling and standard MCTS past 2^6 generation budget",
+   "verifier": "supported",
+   "verifier_reason": "Quote says AB-MCTS beats repeated sampling past 2^6 budget."
+  },
+  {
+   "source": "AB-MCTS",
+   "relation": "evaluated_on",
+   "target": "Code Contest",
+   "quote": "AB-MCTS wins on Code Contest and MLE-Bench past 2^6 generation budgets",
+   "verifier": "supported",
+   "verifier_reason": "Quote says AB-MCTS wins on Code Contest."
+  },
+  {
+   "source": "AB-MCTS",
+   "relation": "evaluated_on",
+   "target": "MLE-Bench",
+   "quote": "AB-MCTS wins on Code Contest and MLE-Bench past 2^6 generation budgets",
+   "verifier": "supported",
+   "verifier_reason": "Quote says AB-MCTS wins on MLE-Bench."
+  },
+  {
+   "source": "TRACE",
+   "relation": "improves_on",
+   "target": "AB-MCTS",
+   "quote": "TRACE adds a prefix-level refinement that AB-MCTS does not have",
+   "verifier": "supported",
+   "verifier_reason": "TRACE adds a refinement AB-MCTS lacks, extending it."
+  },
+  {
+   "source": "TRACE",
+   "relation": "evaluated_on",
+   "target": "Multi-Hop QA",
+   "quote": "TRACE reports +2.8 points on Qwen3-14B Multi-Hop QA",
+   "verifier": "supported",
+   "verifier_reason": "TRACE reports +2.8 points on Multi-Hop QA."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Qwen3-14B",
+   "relation": "evaluated_on",
+   "target": "Multi-Hop QA",
+   "quote": "TRACE reports +2.8 points on Qwen3-14B Multi-Hop QA",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote reports TRACE's gain on Qwen3-14B Multi-Hop QA, not Qwen3-14B's own evaluation."
+  }
+ ]
+}

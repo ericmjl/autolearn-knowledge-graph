@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-building-a-least-privilege-ai-agent-gateway-for-infrastructure-automation-with-mcp-opa",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1163,
+ "completion_tokens": 1234,
+ "reasoning_tokens": 983,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 35.1,
+ "completion_tokens_all": 1234,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AI Agent Gateway",
+   "relation": "uses",
+   "target": "MCP",
+   "verdict": "co_mention",
+   "reason": "MCP is used by agents, not explicitly by the gateway."
+  },
+  {
+   "id": 1,
+   "source": "AI Agent Gateway",
+   "relation": "uses",
+   "target": "Zod",
+   "verdict": "supported",
+   "reason": "Gateway validates schema using Zod."
+  },
+  {
+   "id": 2,
+   "source": "AI Agent Gateway",
+   "relation": "uses",
+   "target": "OpenTelemetry",
+   "verdict": "supported",
+   "reason": "Gateway emits OpenTelemetry traces."
+  },
+  {
+   "id": 3,
+   "source": "runner",
+   "relation": "uses",
+   "target": "kubectl",
+   "verdict": "supported",
+   "reason": "Runner executes the plan with kubectl."
+  },
+  {
+   "id": 4,
+   "source": "runner",
+   "relation": "uses",
+   "target": "tofu",
+   "verdict": "supported",
+   "reason": "Runner executes the plan with tofu."
+  },
+  {
+   "id": 5,
+   "source": "runner",
+   "relation": "uses",
+   "target": "Firecracker",
+   "verdict": "supported",
+   "reason": "Ephemeral runners are moved into Firecracker/Kata VMs."
+  },
+  {
+   "id": 6,
+   "source": "runner",
+   "relation": "measured_by",
+   "target": "SLOs",
+   "verdict": "supported",
+   "reason": "Architecture sets runner start latency SLOs."
+  }
+ ]
+}

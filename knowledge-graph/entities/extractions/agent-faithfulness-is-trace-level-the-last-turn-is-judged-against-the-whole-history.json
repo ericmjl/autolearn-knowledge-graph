@@ -1,0 +1,102 @@
+{
+ "note": "agent-faithfulness-is-trace-level-the-last-turn-is-judged-against-the-whole-history",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0c406bdef0b90e91",
+ "extracted_at": "2026-12-04T10:37:45-05:00",
+ "prompt_tokens": 1459,
+ "completion_tokens": 4165,
+ "reasoning_tokens": 3350,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 77.8,
+ "completion_tokens_all": 4165,
+ "entities": [
+  {
+   "name": "Agent faithfulness",
+   "type": "Concept",
+   "quote": "Agent faithfulness is trace-level: the last agent turn is judged against the full conversation history"
+  },
+  {
+   "name": "single-shot QA check",
+   "type": "Concept",
+   "quote": "A single-shot QA check anchors a response to the documents retrieved for that one turn"
+  },
+  {
+   "name": "Strands Agents FaithfulnessEvaluator",
+   "type": "Tool",
+   "quote": "The Strands Agents FaithfulnessEvaluator makes that concrete: it evaluates the most recent response against all prior messages and tool executions"
+  },
+  {
+   "name": "OpenTelemetry",
+   "type": "Tool",
+   "quote": "without OpenTelemetry capture of every message and tool execution, the judge has nothing to check and returns empty results"
+  },
+  {
+   "name": "five-level scale",
+   "type": "Metric",
+   "quote": "scores on a five-level scale (Not At All 0.0, Not Generally 0.25, Neutral/Mixed 0.5, Generally Yes 0.75, Completely Yes 1.0)"
+  },
+  {
+   "name": "fabricated claim",
+   "type": "Concept",
+   "quote": "A fabricated claim, a tool result misstated as ground truth, and multi-turn drift are three different bugs"
+  },
+  {
+   "name": "tool result misstated as ground truth",
+   "type": "Concept",
+   "quote": "A fabricated claim, a tool result misstated as ground truth, and multi-turn drift are three different bugs"
+  },
+  {
+   "name": "multi-turn drift",
+   "type": "Concept",
+   "quote": "A fabricated claim, a tool result misstated as ground truth, and multi-turn drift are three different bugs"
+  },
+  {
+   "name": "empty-evaluation rate",
+   "type": "Metric",
+   "quote": "treat missing traces and the empty-evaluation rate as the canary for a broken harness rather than a broken judge"
+  },
+  {
+   "name": "trace-level faithfulness judge",
+   "type": "Method",
+   "quote": "Start with a trace-level faithfulness judge on sampled agent trajectories"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Agent faithfulness",
+   "relation": "contrasts_with",
+   "target": "single-shot QA check",
+   "quote": "Agent faithfulness is trace-level: the last agent turn is judged against the full conversation history, not against a single retrieved context window. A single-shot QA check anchors a response to the documents retrieved for that one turn",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts trace-level agent faithfulness with single-shot QA anchoring."
+  },
+  {
+   "source": "Strands Agents FaithfulnessEvaluator",
+   "relation": "measured_by",
+   "target": "five-level scale",
+   "quote": "The Strands Agents FaithfulnessEvaluator makes that concrete: it evaluates the most recent response against all prior messages and tool executions, scores on a five-level scale",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the evaluator scores on a five-level scale."
+  },
+  {
+   "source": "fabricated claim",
+   "relation": "contrasts_with",
+   "target": "multi-turn drift",
+   "quote": "A fabricated claim, a tool result misstated as ground truth, and multi-turn drift are three different bugs",
+   "verifier": "supported",
+   "verifier_reason": "Quote presents fabricated claim and multi-turn drift as three different bugs."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

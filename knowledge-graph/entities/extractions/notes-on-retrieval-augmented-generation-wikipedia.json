@@ -1,0 +1,175 @@
+{
+ "note": "notes-on-retrieval-augmented-generation-wikipedia",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a02b10947f1f5e17",
+ "extracted_at": "2026-12-05T09:30:35-05:00",
+ "prompt_tokens": 1498,
+ "completion_tokens": 4729,
+ "reasoning_tokens": 3664,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 110.0,
+ "completion_tokens_all": 4729,
+ "entities": [
+  {
+   "name": "RAG",
+   "type": "Method",
+   "quote": "Retrieval-augmented generation (RAG) is a technique that lets LLMs retrieve and incorporate information from external data sources before generating responses"
+  },
+  {
+   "name": "LLMs",
+   "type": "Tool",
+   "quote": "LLMs first refer to a specified set of documents, then respond to queries"
+  },
+  {
+   "name": "embeddings",
+   "type": "Concept",
+   "quote": "The source covers the RAG pipeline (embeddings, vector databases, retrieval, prompt augmentation, generation)"
+  },
+  {
+   "name": "vector databases",
+   "type": "Tool",
+   "quote": "The source covers the RAG pipeline (embeddings, vector databases, retrieval, prompt augmentation, generation)"
+  },
+  {
+   "name": "prompt stuffing",
+   "type": "Method",
+   "quote": "Prompt stuffing prioritizes retrieved context."
+  },
+  {
+   "name": "chunking",
+   "type": "Method",
+   "quote": "Chunking trades focus against context."
+  },
+  {
+   "name": "hybrid search",
+   "type": "Method",
+   "quote": "Hybrid search mitigates vector-search misses."
+  },
+  {
+   "name": "RAG poisoning",
+   "type": "Concept",
+   "quote": "RAG poisoning can mislead models."
+  },
+  {
+   "name": "hallucinations",
+   "type": "Concept",
+   "quote": "RAG reduces hallucinations but does not eliminate them."
+  },
+  {
+   "name": "retraining",
+   "type": "Concept",
+   "quote": "RAG lowers retraining cost."
+  },
+  {
+   "name": "full-text search",
+   "type": "Method",
+   "quote": "Combining traditional full-text search results with vector-retrieved chunks"
+  },
+  {
+   "name": "uncertainty",
+   "type": "Concept",
+   "quote": "Models may not recognize uncertainty."
+  }
+ ],
+ "relations": [
+  {
+   "source": "RAG",
+   "relation": "uses",
+   "target": "embeddings",
+   "quote": "The source covers the RAG pipeline (embeddings, vector databases, retrieval, prompt augmentation, generation)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists embeddings as part of the RAG pipeline.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RAG",
+   "relation": "uses",
+   "target": "vector databases",
+   "quote": "The source covers the RAG pipeline (embeddings, vector databases, retrieval, prompt augmentation, generation)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists vector databases as part of the RAG pipeline.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LLMs",
+   "relation": "uses",
+   "target": "RAG",
+   "quote": "Retrieval-augmented generation (RAG) is a technique that lets LLMs retrieve and incorporate information from external data sources before generating responses",
+   "verifier": "supported",
+   "verifier_reason": "Quote says RAG lets LLMs retrieve and incorporate external information.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "hybrid search",
+   "relation": "uses",
+   "target": "full-text search",
+   "quote": "**Hybrid search mitigates vector-search misses.** Combining traditional full-text search results with vector-retrieved chunks, then feeding combined text into the model, helps recover key facts semantic search may miss.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says hybrid search combines traditional full-text search results.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RAG",
+   "relation": "improves_on",
+   "target": "retraining",
+   "quote": "RAG lowers retraining cost.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states RAG lowers retraining cost."
+  },
+  {
+   "source": "RAG",
+   "relation": "improves_on",
+   "target": "hallucinations",
+   "quote": "RAG reduces hallucinations but does not eliminate them.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states RAG reduces hallucinations."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "RAG",
+    "relation": "uses",
+    "target": "retrieval",
+    "quote": "The source covers the RAG pipeline (embeddings, vector databases, retrieval, prompt augmentation, generation)"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "RAG",
+    "relation": "uses",
+    "target": "prompt augmentation",
+    "quote": "The source covers the RAG pipeline (embeddings, vector databases, retrieval, prompt augmentation, generation)"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "RAG",
+    "relation": "uses",
+    "target": "generation",
+    "quote": "The source covers the RAG pipeline (embeddings, vector databases, retrieval, prompt augmentation, generation)"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

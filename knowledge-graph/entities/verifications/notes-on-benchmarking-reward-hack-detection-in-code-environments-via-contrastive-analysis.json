@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-benchmarking-reward-hack-detection-in-code-environments-via-contrastive-analysis",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1197,
+ "completion_tokens": 1132,
+ "reasoning_tokens": 800,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.5,
+ "completion_tokens_all": 1132,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Reward Hack Detection",
+   "relation": "uses",
+   "target": "Contrastive Analysis",
+   "verdict": "supported",
+   "reason": "Title says benchmarking via Contrastive Analysis."
+  },
+  {
+   "id": 1,
+   "source": "contrastive anomaly-detection setup",
+   "relation": "improves_on",
+   "target": "isolated classification mode",
+   "verdict": "supported",
+   "reason": "Quote explicitly finds contrastive setup works better."
+  },
+  {
+   "id": 2,
+   "source": "GPT-5.2",
+   "relation": "measured_by",
+   "target": "detection",
+   "verdict": "supported",
+   "reason": "Quote reports GPT-5.2 reaching 63% detection."
+  },
+  {
+   "id": 3,
+   "source": "semantically contextualized hacks",
+   "relation": "contrasts_with",
+   "target": "syntactically contextualized hacks",
+   "verdict": "supported",
+   "reason": "Quote contrasts semantically vs syntactically contextualized hacks."
+  },
+  {
+   "id": 4,
+   "source": "contrastive setup",
+   "relation": "improves_on",
+   "target": "isolated classification",
+   "verdict": "supported",
+   "reason": "Quote states contrastive setup beats isolated classification."
+  },
+  {
+   "id": 5,
+   "source": "GPT-5.2",
+   "relation": "measured_by",
+   "target": "detection rate",
+   "verdict": "supported",
+   "reason": "Quote reports GPT-5.2 achieving a 63% detection rate."
+  },
+  {
+   "id": 6,
+   "source": "semantically contextualized reward hacks",
+   "relation": "contrasts_with",
+   "target": "syntactically contextualized ones",
+   "verdict": "supported",
+   "reason": "Quote compares semantically vs syntactically contextualized reward hacks."
+  },
+  {
+   "id": 7,
+   "source": "detection performance",
+   "relation": "depends_on",
+   "target": "ratio of benign to hacked trajectories",
+   "verdict": "supported",
+   "reason": "Quote says ratio substantially impacts detection performance."
+  },
+  {
+   "id": 8,
+   "source": "detection performance",
+   "relation": "depends_on",
+   "target": "analysis cluster sizes",
+   "verdict": "supported",
+   "reason": "Quote says analysis cluster sizes substantially impact detection performance."
+  }
+ ]
+}

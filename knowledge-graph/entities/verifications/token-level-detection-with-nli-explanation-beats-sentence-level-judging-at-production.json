@@ -1,0 +1,62 @@
+{
+ "note": "token-level-detection-with-nli-explanation-beats-sentence-level-judging-at-production",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1093,
+ "completion_tokens": 925,
+ "reasoning_tokens": 682,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.9,
+ "completion_tokens_all": 925,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Sentinel ModernBERT classifier",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote gives classifier 96.4% accuracy, a measured metric."
+  },
+  {
+   "id": 1,
+   "source": "token-level detection",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote reports 59% F1 for token-level detection."
+  },
+  {
+   "id": 2,
+   "source": "LLM judge",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports LLM judge 0.75 accuracy."
+  },
+  {
+   "id": 3,
+   "source": "LLM judge",
+   "relation": "measured_by",
+   "target": "precision",
+   "verdict": "supported",
+   "reason": "Quote reports LLM judge 0.94 precision."
+  },
+  {
+   "id": 4,
+   "source": "NLI layer",
+   "relation": "improves_on",
+   "target": "token-level detection",
+   "verdict": "supported",
+   "reason": "Quote contrasts recall-biased token-level detection with NLI layer supplying precision."
+  },
+  {
+   "id": 5,
+   "source": "token-level detection",
+   "relation": "improves_on",
+   "target": "sentence-level LLM judging",
+   "verdict": "supported",
+   "reason": "Quote says token-level detection (with NLI layer) beats sentence-level LLM judging."
+  }
+ ]
+}

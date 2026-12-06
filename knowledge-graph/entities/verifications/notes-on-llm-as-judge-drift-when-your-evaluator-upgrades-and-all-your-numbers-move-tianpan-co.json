@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 981,
+ "completion_tokens": 394,
+ "reasoning_tokens": 245,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.3,
+ "completion_tokens_all": 394,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Gwet's AC2",
+   "relation": "improves_on",
+   "target": "Cohen's Kappa",
+   "verdict": "supported",
+   "reason": "Quote says Cohen's Kappa misbehaves while Gwet's AC2 is more robust to skew."
+  },
+  {
+   "id": 1,
+   "source": "Gwet's AC2",
+   "relation": "improves_on",
+   "target": "Krippendorff's Alpha",
+   "verdict": "supported",
+   "reason": "Quote says Krippendorff's Alpha misbehaves while Gwet's AC2 is more robust."
+  },
+  {
+   "id": 2,
+   "source": "phantom wins",
+   "relation": "contrasts_with",
+   "target": "phantom regressions",
+   "verdict": "supported",
+   "reason": "Quote directly contrasts phantom wins as worse than phantom regressions."
+  }
+ ]
+}

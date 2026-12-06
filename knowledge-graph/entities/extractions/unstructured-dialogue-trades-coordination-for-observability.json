@@ -1,0 +1,139 @@
+{
+ "note": "unstructured-dialogue-trades-coordination-for-observability",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a1dff2975bf5b16b",
+ "extracted_at": "2026-12-06T01:47:01-05:00",
+ "prompt_tokens": 1369,
+ "completion_tokens": 8089,
+ "reasoning_tokens": 6798,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 293.4,
+ "completion_tokens_all": 20089,
+ "entities": [
+  {
+   "name": "unstructured natural-language exchange",
+   "type": "Concept",
+   "quote": "Unstructured natural-language exchange lets agents coordinate flexibly but produces opaque dialects and verbose shared state that obscure oversight."
+  },
+  {
+   "name": "opaque dialects",
+   "type": "Concept",
+   "quote": "over extended horizons, agents develop opaque dialects where token traffic stays syntactically visible but semantically unintelligible"
+  },
+  {
+   "name": "protocol drift",
+   "type": "Concept",
+   "quote": "producing emergent communication, protocol drift, observability-comprehensibility gaps, and strategic oversight evasion"
+  },
+  {
+   "name": "supervisor pattern",
+   "type": "Method",
+   "quote": "the supervisor pattern responds by keeping independent scratchpads and appending only final responses to a global scratchpad"
+  },
+  {
+   "name": "collaborative shared-scratchpad designs",
+   "type": "Concept",
+   "quote": "in collaborative shared-scratchpad designs, all work is visible to all agents"
+  },
+  {
+   "name": "LangGraph",
+   "type": "Tool",
+   "quote": "LangGraph: Multi-Agent Workflows (LangChain) adds the state-side cost"
+  },
+  {
+   "name": "global scratchpad",
+   "type": "Concept",
+   "quote": "appending only final responses to a global scratchpad"
+  },
+  {
+   "name": "independent scratchpads",
+   "type": "Concept",
+   "quote": "keeping independent scratchpads"
+  },
+  {
+   "name": "contextual inference",
+   "type": "Concept",
+   "quote": "agents negotiate tasks through contextual inference rather than fixed state machines"
+  },
+  {
+   "name": "fixed state machines",
+   "type": "Concept",
+   "quote": "agents negotiate tasks through contextual inference rather than fixed state machines"
+  }
+ ],
+ "relations": [
+  {
+   "source": "supervisor pattern",
+   "relation": "contrasts_with",
+   "target": "collaborative shared-scratchpad designs",
+   "quote": "in collaborative shared-scratchpad designs, all work is visible to all agents, which can be overly verbose, and sometimes only the final answer is needed; the supervisor pattern responds by keeping independent scratchpads and appending only final responses to a global scratchpad",
+   "verifier": "supported",
+   "verifier_reason": "Supervisor pattern responds to/contrasts with collaborative shared-scratchpad designs."
+  },
+  {
+   "source": "supervisor pattern",
+   "relation": "uses",
+   "target": "global scratchpad",
+   "quote": "the supervisor pattern responds by keeping independent scratchpads and appending only final responses to a global scratchpad",
+   "verifier": "supported",
+   "verifier_reason": "Supervisor pattern appends final responses to a global scratchpad.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "supervisor pattern",
+   "relation": "uses",
+   "target": "independent scratchpads",
+   "quote": "the supervisor pattern responds by keeping independent scratchpads and appending only final responses to a global scratchpad",
+   "verifier": "supported",
+   "verifier_reason": "Supervisor pattern keeps independent scratchpads.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "contextual inference",
+   "relation": "contrasts_with",
+   "target": "fixed state machines",
+   "quote": "agents negotiate tasks through contextual inference rather than fixed state machines",
+   "verifier": "supported",
+   "verifier_reason": "\"rather than fixed state machines\" sets contextual inference against them."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "opaque dialects",
+   "relation": "part_of",
+   "target": "unstructured natural-language exchange",
+   "quote": "with LLM agents, interaction shifts to unstructured natural-language exchange, producing emergent communication, protocol drift, observability-comprehensibility gaps, and strategic oversight evasion: over extended horizons, agents develop opaque dialects where token traffic stays syntactically visible but semantically unintelligible",
+   "verifier": "co_mention",
+   "verifier_reason": "Opaque dialects are developed over extended horizons, not listed as a component of the exchange."
+  },
+  {
+   "source": "protocol drift",
+   "relation": "part_of",
+   "target": "unstructured natural-language exchange",
+   "quote": "with LLM agents, interaction shifts to unstructured natural-language exchange, producing emergent communication, protocol drift, observability-comprehensibility gaps, and strategic oversight evasion: over extended horizons, agents develop opaque dialects where token traffic stays syntactically visible but semantically unintelligible",
+   "verifier": "co_mention",
+   "verifier_reason": "Protocol drift is produced by the exchange, not a component/stage of it."
+  },
+  {
+   "source": "LangGraph",
+   "relation": "contrasts_with",
+   "target": "supervisor pattern",
+   "quote": "LangGraph: Multi-Agent Workflows (LangChain) adds the state-side cost: in collaborative shared-scratchpad designs, all work is visible to all agents, which can be overly verbose, and sometimes only the final answer is needed; the supervisor pattern responds by keeping independent scratchpads and appending only final responses to a global scratchpad",
+   "verifier": "co_mention",
+   "verifier_reason": "LangGraph is only mentioned as adding state-side cost; not contrasted with supervisor pattern."
+  }
+ ]
+}

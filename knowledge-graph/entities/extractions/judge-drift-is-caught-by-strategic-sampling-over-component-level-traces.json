@@ -1,0 +1,155 @@
+{
+ "note": "judge-drift-is-caught-by-strategic-sampling-over-component-level-traces",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1fb18bcbaf98de81",
+ "extracted_at": "2026-12-04T15:45:07-05:00",
+ "prompt_tokens": 1536,
+ "completion_tokens": 5320,
+ "reasoning_tokens": 4277,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 341.6,
+ "completion_tokens_all": 17320,
+ "entities": [
+  {
+   "name": "Judge drift",
+   "type": "Concept",
+   "quote": "Judge drift is caught by strategic manual sampling of judged outputs plus component-level trace visibility, not by aggregate quality scores or a launch-time calibration check."
+  },
+  {
+   "name": "component-level trace visibility",
+   "type": "Concept",
+   "quote": "Judge drift is caught by strategic manual sampling of judged outputs plus component-level trace visibility, not by aggregate quality scores or a launch-time calibration check."
+  },
+  {
+   "name": "strategic manual sampling",
+   "type": "Method",
+   "quote": "Judge drift is caught by strategic manual sampling of judged outputs plus component-level trace visibility, not by aggregate quality scores or a launch-time calibration check."
+  },
+  {
+   "name": "aggregate quality scores",
+   "type": "Concept",
+   "quote": "Judge drift is caught by strategic manual sampling of judged outputs plus component-level trace visibility, not by aggregate quality scores or a launch-time calibration check."
+  },
+  {
+   "name": "quality score",
+   "type": "Metric",
+   "quote": "the quality score held at 4.0/5"
+  },
+  {
+   "name": "total tokens",
+   "type": "Concept",
+   "quote": "total tokens rose 12%"
+  },
+  {
+   "name": "average relevance",
+   "type": "Metric",
+   "quote": "average relevance fell 3%"
+  },
+  {
+   "name": "calibration set",
+   "type": "Dataset",
+   "quote": "a drift loop that keeps the calibration set frozen and versioned"
+  },
+  {
+   "name": "drift loop",
+   "type": "Concept",
+   "quote": "a drift loop that keeps the calibration set frozen and versioned"
+  },
+  {
+   "name": "staged rubric change",
+   "type": "Method",
+   "quote": "a staged rubric change behind a human review gate"
+  },
+  {
+   "name": "human review gate",
+   "type": "Concept",
+   "quote": "a staged rubric change behind a human review gate"
+  },
+  {
+   "name": "Evaluation API",
+   "type": "Tool",
+   "quote": "Wire production traffic into an Evaluation API so recent queries are scored continuously"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Judge drift",
+   "relation": "uses",
+   "target": "component-level trace visibility",
+   "quote": "Judge drift is caught by strategic manual sampling of judged outputs plus component-level trace visibility, not by aggregate quality scores or a launch-time calibration check.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says judge drift is caught by component-level trace visibility.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Judge drift",
+   "relation": "uses",
+   "target": "strategic manual sampling",
+   "quote": "Judge drift is caught by strategic manual sampling of judged outputs plus component-level trace visibility, not by aggregate quality scores or a launch-time calibration check.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says judge drift is caught by strategic manual sampling.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Judge drift",
+   "relation": "contrasts_with",
+   "target": "aggregate quality scores",
+   "quote": "Judge drift is caught by strategic manual sampling of judged outputs plus component-level trace visibility, not by aggregate quality scores or a launch-time calibration check.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts catching drift with aggregate quality scores."
+  },
+  {
+   "source": "quality score",
+   "relation": "contrasts_with",
+   "target": "total tokens",
+   "quote": "Across three days of drift the quality score held at 4.0/5 while total tokens rose 12% and average relevance fell 3%",
+   "verifier": "supported",
+   "verifier_reason": "Quality score held while total tokens rose, set against each other."
+  },
+  {
+   "source": "quality score",
+   "relation": "contrasts_with",
+   "target": "average relevance",
+   "quote": "Across three days of drift the quality score held at 4.0/5 while total tokens rose 12% and average relevance fell 3%",
+   "verifier": "supported",
+   "verifier_reason": "Quality score held while average relevance fell, set against each other."
+  },
+  {
+   "source": "staged rubric change",
+   "relation": "depends_on",
+   "target": "human review gate",
+   "quote": "a staged rubric change behind a human review gate",
+   "verifier": "supported",
+   "verifier_reason": "Staged rubric change is behind a human review gate, implying dependence."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "total tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "calibration set",
+   "relation": "part_of",
+   "target": "drift loop",
+   "quote": "a drift loop that keeps the calibration set frozen and versioned",
+   "verifier": "co_mention",
+   "verifier_reason": "Drift loop keeps calibration set frozen/versioned; not stated as component."
+  }
+ ]
+}

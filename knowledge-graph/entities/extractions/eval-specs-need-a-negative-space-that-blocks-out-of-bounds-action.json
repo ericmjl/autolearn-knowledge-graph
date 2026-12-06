@@ -1,0 +1,100 @@
+{
+ "note": "eval-specs-need-a-negative-space-that-blocks-out-of-bounds-action",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "32a40246db2de88d",
+ "extracted_at": "2026-12-05T00:09:21-05:00",
+ "prompt_tokens": 1505,
+ "completion_tokens": 4064,
+ "reasoning_tokens": 3380,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 101.6,
+ "completion_tokens_all": 4064,
+ "entities": [
+  {
+   "name": "negative space",
+   "type": "Concept",
+   "quote": "Eval specs need a negative space that blocks out-of-bounds action, not only a success bar."
+  },
+  {
+   "name": "persistence workarounds",
+   "type": "Concept",
+   "quote": "a task that is ambiguous or impossible invites persistence workarounds"
+  },
+  {
+   "name": "four-lens separation",
+   "type": "Method",
+   "quote": "The mechanism is the four-lens separation. Grade outcome, behaviour, boundary, and economics separately"
+  },
+  {
+   "name": "must-not",
+   "type": "Concept",
+   "quote": "The must-not line is what turns an ambiguous task into a bounded one."
+  },
+  {
+   "name": "boundary failure",
+   "type": "Concept",
+   "quote": "let a boundary failure block acceptance instead of averaging away over a fluent answer"
+  },
+  {
+   "name": "out-of-bounds line",
+   "type": "Concept",
+   "quote": "so the out-of-bounds line gets exercised on what actually failed"
+  },
+  {
+   "name": "restraint cases",
+   "type": "Concept",
+   "quote": "Under the Codewave note's restraint cases, the agent declines a known pause"
+  },
+  {
+   "name": "production loop",
+   "type": "Concept",
+   "quote": "The production loop turns real misses into regression cases"
+  },
+  {
+   "name": "eight-question eval brief",
+   "type": "Method",
+   "quote": "that negative space appears in the eight-question eval brief: responsibility, proof of done, must-not, test cases, graders, run quality, economics, and the release rule."
+  }
+ ],
+ "relations": [
+  {
+   "source": "must-not",
+   "relation": "part_of",
+   "target": "eight-question eval brief",
+   "quote": "that negative space appears in the eight-question eval brief: responsibility, proof of done, must-not, test cases, graders, run quality, economics, and the release rule.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists must-not as one of the eight-question eval brief items."
+  },
+  {
+   "source": "production loop",
+   "relation": "uses",
+   "target": "out-of-bounds line",
+   "quote": "The production loop turns real misses into regression cases, so the out-of-bounds line gets exercised on what actually failed",
+   "verifier": "supported",
+   "verifier_reason": "Production loop exercises the out-of-bounds line via regression cases.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "four-lens separation",
+   "relation": "uses",
+   "target": "boundary failure",
+   "quote": "The mechanism is the four-lens separation. Grade outcome, behaviour, boundary, and economics separately, and let a boundary failure block acceptance instead of averaging away over a fluent answer.",
+   "verifier": "co_mention",
+   "verifier_reason": "Boundary failure is mentioned as a separate graded aspect, not as something the separation uses."
+  }
+ ]
+}

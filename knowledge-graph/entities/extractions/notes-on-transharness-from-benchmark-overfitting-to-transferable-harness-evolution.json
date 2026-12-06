@@ -1,0 +1,120 @@
+{
+ "note": "notes-on-transharness-from-benchmark-overfitting-to-transferable-harness-evolution",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c7a2341e993d7267",
+ "extracted_at": "2026-12-05T13:23:39-05:00",
+ "prompt_tokens": 1972,
+ "completion_tokens": 9361,
+ "reasoning_tokens": 8465,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 348.4,
+ "completion_tokens_all": 21361,
+ "entities": [
+  {
+   "name": "Meta-Harness",
+   "type": "Method",
+   "quote": "Meta-Harness gains 2.0 points on the independent evolution set but loses 4.1 points on DeepSWE v1.1."
+  },
+  {
+   "name": "DeepSWE v1.1",
+   "type": "Dataset",
+   "quote": "Meta-Harness gains 2.0 points on the independent evolution set but loses 4.1 points on DeepSWE v1.1."
+  },
+  {
+   "name": "independent evolution set",
+   "type": "Dataset",
+   "quote": "the authors curate an independent evolution set (100 SWE-bench Pro tasks, 11 repositories, 300 trajectories)"
+  },
+  {
+   "name": "SWE-bench Pro",
+   "type": "Dataset",
+   "quote": "the authors curate an independent evolution set (100 SWE-bench Pro tasks, 11 repositories, 300 trajectories)"
+  },
+  {
+   "name": "construction review",
+   "type": "Method",
+   "quote": "Construction review converts unreviewed interventions into transferable ones."
+  },
+  {
+   "name": "unreviewed interventions",
+   "type": "Concept",
+   "quote": "Construction review converts unreviewed interventions into transferable ones."
+  },
+  {
+   "name": "50-task harness",
+   "type": "Method",
+   "quote": "The 50-task harness recovers more failures than the 100-task harness yet incurs larger regression loss, 17.1 versus 9.7 points"
+  },
+  {
+   "name": "100-task harness",
+   "type": "Method",
+   "quote": "The 50-task harness recovers more failures than the 100-task harness yet incurs larger regression loss, 17.1 versus 9.7 points"
+  },
+  {
+   "name": "net gain",
+   "type": "Concept",
+   "quote": "Net gain depends on the regression-to-recovery ratio."
+  },
+  {
+   "name": "regression-to-recovery ratio",
+   "type": "Metric",
+   "quote": "Net gain depends on the regression-to-recovery ratio."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Meta-Harness",
+   "relation": "evaluated_on",
+   "target": "DeepSWE v1.1",
+   "quote": "Meta-Harness gains 2.0 points on the independent evolution set but loses 4.1 points on DeepSWE v1.1.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Meta-Harness performance on DeepSWE v1.1."
+  },
+  {
+   "source": "independent evolution set",
+   "relation": "uses",
+   "target": "SWE-bench Pro",
+   "quote": "the authors curate an independent evolution set (100 SWE-bench Pro tasks, 11 repositories, 300 trajectories)",
+   "verifier": "supported",
+   "verifier_reason": "Independent evolution set is curated from 100 SWE-bench Pro tasks.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "construction review",
+   "relation": "improves_on",
+   "target": "unreviewed interventions",
+   "quote": "Construction review converts unreviewed interventions into transferable ones.",
+   "verifier": "supported",
+   "verifier_reason": "Construction review converts unreviewed interventions into transferable ones."
+  },
+  {
+   "source": "50-task harness",
+   "relation": "contrasts_with",
+   "target": "100-task harness",
+   "quote": "The 50-task harness recovers more failures than the 100-task harness yet incurs larger regression loss, 17.1 versus 9.7 points",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts 50-task vs 100-task harness tradeoffs."
+  },
+  {
+   "source": "net gain",
+   "relation": "depends_on",
+   "target": "regression-to-recovery ratio",
+   "quote": "Net gain depends on the regression-to-recovery ratio.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly states net gain depends on the ratio."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

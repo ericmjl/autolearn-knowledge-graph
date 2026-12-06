@@ -1,0 +1,29 @@
+{
+ "note": "runtime-action-chain-correlation-catches-intent-drift-per-event-scoring-misses",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "a1ccc60dd46dc6bf",
+ "extracted_at": "2026-12-05T20:21:15-05:00",
+ "seconds": 654.7,
+ "chunks": 2,
+ "chunk_errors": [
+  {
+   "chunk": 0,
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "completion_tokens_all": 24936,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [],
+ "relations": [],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 0,
+  "relations": 0
+ },
+ "rejected_by_verifier": []
+}

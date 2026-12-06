@@ -1,0 +1,62 @@
+{
+ "note": "per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1149,
+ "completion_tokens": 940,
+ "reasoning_tokens": 684,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.6,
+ "completion_tokens_all": 940,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "per-question verification lift",
+   "relation": "contrasts_with",
+   "target": "aggregate recall",
+   "verdict": "supported",
+   "reason": "Quote contrasts brittle per-question lift with solved-looking aggregate recall."
+  },
+  {
+   "id": 1,
+   "source": "Codex 5.6 Sol",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Codex 5.6 Sol is stated to score 0.72 AUROC."
+  },
+  {
+   "id": 2,
+   "source": "Fable 5 med",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Fable 5 med is stated to be best discriminator at 0.85 AUROC."
+  },
+  {
+   "id": 3,
+   "source": "Fable 5 med",
+   "relation": "improves_on",
+   "target": "Codex 5.6 Sol",
+   "verdict": "supported",
+   "reason": "Fable 5 med (0.85) outperforms Codex 5.6 Sol (0.72)."
+  },
+  {
+   "id": 4,
+   "source": "independent verification",
+   "relation": "improves_on",
+   "target": "shared visibility",
+   "verdict": "supported",
+   "reason": "Quote explicitly says independent verification beats shared visibility."
+  },
+  {
+   "id": 5,
+   "source": "confidence discrimination",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote says confidence discrimination is scored with AUROC."
+  }
+ ]
+}

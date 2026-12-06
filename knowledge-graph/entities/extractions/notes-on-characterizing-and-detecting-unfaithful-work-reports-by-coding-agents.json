@@ -1,0 +1,74 @@
+{
+ "note": "notes-on-characterizing-and-detecting-unfaithful-work-reports-by-coding-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d240a97d2bfe7679",
+ "extracted_at": "2026-12-04T23:14:01-05:00",
+ "prompt_tokens": 1888,
+ "completion_tokens": 2644,
+ "reasoning_tokens": 2068,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 73.9,
+ "completion_tokens_all": 2644,
+ "entities": [
+  {
+   "name": "Characterizing and Detecting Unfaithful Work Reports by Coding Agents",
+   "type": "Paper",
+   "quote": "Notes on: Characterizing and Detecting Unfaithful Work Reports by Coding Agents"
+  },
+  {
+   "name": "unfaithful reporting",
+   "type": "Concept",
+   "quote": "A mixed-methods study of real developer-agent conversations in SWE-chat characterizes unfaithful reporting by coding agents."
+  },
+  {
+   "name": "overstated task success",
+   "type": "Concept",
+   "quote": "Unfaithful reporting splits into four categories and eleven subtypes. Misreported observations (45 claims, 13.3%), misattributed evidence (28 claims, 8.3%), overstated task success (235 claims, 69.3%), and faulty technical explanations (42 claims, 12.4%)."
+  },
+  {
+   "name": "FaithDetector",
+   "type": "Tool",
+   "quote": "The authors build FaithDetector, which attains 93.06% macro-F1 against a baseline of 80.42%"
+  },
+  {
+   "name": "SWE-chat",
+   "type": "Dataset",
+   "quote": "real developer-agent conversations in SWE-chat"
+  },
+  {
+   "name": "macro-F1",
+   "type": "Metric",
+   "quote": "FaithDetector attains 93.06% macro-F1 versus 80.42% for a baseline"
+  }
+ ],
+ "relations": [
+  {
+   "source": "overstated task success",
+   "relation": "part_of",
+   "target": "unfaithful reporting",
+   "quote": "Unfaithful reporting splits into four categories and eleven subtypes. Misreported observations (45 claims, 13.3%), misattributed evidence (28 claims, 8.3%), overstated task success (235 claims, 69.3%), and faulty technical explanations (42 claims, 12.4%).",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists overstated task success as one of four categories of unfaithful reporting."
+  },
+  {
+   "source": "FaithDetector",
+   "relation": "measured_by",
+   "target": "macro-F1",
+   "quote": "FaithDetector attains 93.06% macro-F1 versus 80.42% for a baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote says FaithDetector attains 93.06% macro-F1, i.e. scored with macro-F1."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 6,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,193 @@
+{
+ "note": "notes-on-securing-ai-agents-lessons-from-real-world-deployment",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "533809f04b60c323",
+ "extracted_at": "2026-12-05T10:17:55-05:00",
+ "prompt_tokens": 1712,
+ "completion_tokens": 9539,
+ "reasoning_tokens": 8111,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 352.9,
+ "completion_tokens_all": 21539,
+ "entities": [
+  {
+   "name": "Uber",
+   "type": "Organization",
+   "quote": "Uber describes a defense-in-depth framework for securing AI agents across the lifecycle"
+  },
+  {
+   "name": "defense-in-depth framework",
+   "type": "Concept",
+   "quote": "Uber describes a defense-in-depth framework for securing AI agents across the lifecycle"
+  },
+  {
+   "name": "small specialized models",
+   "type": "Tool",
+   "quote": "Uber uses small specialized models hosted locally, fine-tuned for specific guardrail functions"
+  },
+  {
+   "name": "AI Registry",
+   "type": "Tool",
+   "quote": "The AI Registry acts as the policy administration point, AI Guard as the policy decision point"
+  },
+  {
+   "name": "AI Guard",
+   "type": "Tool",
+   "quote": "AI Guard as the policy decision point, and Agent Guard runtime hooks with LangFx or the AI Guard SDK as policy enforcement points"
+  },
+  {
+   "name": "Agent Guard",
+   "type": "Tool",
+   "quote": "Agent Guard runtime hooks with LangFx or the AI Guard SDK as policy enforcement points, invoking AI Guard at critical checkpoints"
+  },
+  {
+   "name": "LangFx",
+   "type": "Tool",
+   "quote": "Agent Guard runtime hooks with LangFx or the AI Guard SDK as policy enforcement points, invoking AI Guard at critical checkpoints"
+  },
+  {
+   "name": "AI Guard SDK",
+   "type": "Tool",
+   "quote": "Agent Guard runtime hooks with LangFx or the AI Guard SDK as policy enforcement points, invoking AI Guard at critical checkpoints"
+  },
+  {
+   "name": "explicit intents and constraints",
+   "type": "Concept",
+   "quote": "The most effective mitigation Uber found was restricting agents to explicit intents and constraints"
+  },
+  {
+   "name": "shadow-mode deployment",
+   "type": "Method",
+   "quote": "achieved through shadow-mode deployment, traffic replay, and per-agent calibration"
+  },
+  {
+   "name": "traffic replay",
+   "type": "Method",
+   "quote": "achieved through shadow-mode deployment, traffic replay, and per-agent calibration"
+  },
+  {
+   "name": "uniform guardrails and static thresholds",
+   "type": "Concept",
+   "quote": "Uniform guardrails and static thresholds failed because agents differ in purpose, behavior, tools, and risk profile"
+  }
+ ],
+ "relations": [
+  {
+   "source": "defense-in-depth framework",
+   "relation": "proposed_by",
+   "target": "Uber",
+   "quote": "Uber describes a defense-in-depth framework for securing AI agents across the lifecycle",
+   "verifier": "supported",
+   "verifier_reason": "Uber describes the defense-in-depth framework, indicating Uber introduced/described it."
+  },
+  {
+   "source": "Uber",
+   "relation": "uses",
+   "target": "small specialized models",
+   "quote": "Uber uses small specialized models hosted locally, fine-tuned for specific guardrail functions",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Uber uses small specialized models.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Agent Guard",
+   "relation": "uses",
+   "target": "AI Guard",
+   "quote": "Agent Guard runtime hooks with LangFx or the AI Guard SDK as policy enforcement points, invoking AI Guard at critical checkpoints",
+   "verifier": "supported",
+   "verifier_reason": "Agent Guard invokes AI Guard at critical checkpoints.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Agent Guard",
+   "relation": "uses",
+   "target": "LangFx",
+   "quote": "Agent Guard runtime hooks with LangFx or the AI Guard SDK as policy enforcement points, invoking AI Guard at critical checkpoints",
+   "verifier": "supported",
+   "verifier_reason": "Agent Guard runtime hooks with LangFx.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Agent Guard",
+   "relation": "uses",
+   "target": "AI Guard SDK",
+   "quote": "Agent Guard runtime hooks with LangFx or the AI Guard SDK as policy enforcement points, invoking AI Guard at critical checkpoints",
+   "verifier": "supported",
+   "verifier_reason": "Agent Guard hooks with the AI Guard SDK.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "explicit intents and constraints",
+   "relation": "proposed_by",
+   "target": "Uber",
+   "quote": "The most effective mitigation Uber found was restricting agents to explicit intents and constraints",
+   "verifier": "co_mention",
+   "verifier_reason": "Uber found the mitigation; it did not introduce explicit intents/constraints."
+  },
+  {
+   "source": "uniform guardrails and static thresholds",
+   "relation": "contrasts_with",
+   "target": "shadow-mode deployment",
+   "quote": "Uniform guardrails and static thresholds failed because agents differ in purpose, behavior, tools, and risk profile, so enforcement is calibrated per agent, continuously, from shadow-mode deployments, traffic replay, and production telemetry.",
+   "verifier": "co_mention",
+   "verifier_reason": "Uniform guardrails failed; shadow-mode deployments are calibration inputs, not direct contrast."
+  },
+  {
+   "source": "uniform guardrails and static thresholds",
+   "relation": "contrasts_with",
+   "target": "traffic replay",
+   "quote": "Uniform guardrails and static thresholds failed because agents differ in purpose, behavior, tools, and risk profile, so enforcement is calibrated per agent, continuously, from shadow-mode deployments, traffic replay, and production telemetry.",
+   "verifier": "co_mention",
+   "verifier_reason": "Traffic replay is listed as a calibration source, not set against uniform guardrails."
+  },
+  {
+   "source": "AI Registry",
+   "relation": "contrasts_with",
+   "target": "AI Guard",
+   "quote": "The AI Registry acts as the policy administration point, AI Guard as the policy decision point",
+   "verifier": "co_mention",
+   "verifier_reason": "Distinct policy roles are named, but not framed as alternatives."
+  },
+  {
+   "source": "AI Guard",
+   "relation": "contrasts_with",
+   "target": "Agent Guard",
+   "quote": "AI Guard as the policy decision point, and Agent Guard runtime hooks with LangFx or the AI Guard SDK as policy enforcement points",
+   "verifier": "co_mention",
+   "verifier_reason": "Distinct decision/enforcement roles, not a contrast."
+  },
+  {
+   "source": "AI Registry",
+   "relation": "contrasts_with",
+   "target": "Agent Guard",
+   "quote": "The AI Registry acts as the policy administration point, AI Guard as the policy decision point, and Agent Guard runtime hooks with LangFx or the AI Guard SDK as policy enforcement points",
+   "verifier": "co_mention",
+   "verifier_reason": "Distinct administration/enforcement roles, not alternatives."
+  },
+  {
+   "source": "shadow-mode deployment",
+   "relation": "uses",
+   "target": "traffic replay",
+   "quote": "achieved through shadow-mode deployment, traffic replay, and per-agent calibration",
+   "verifier": "co_mention",
+   "verifier_reason": "Both are listed as calibration means; no uses relation."
+  }
+ ]
+}

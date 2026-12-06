@@ -1,0 +1,117 @@
+{
+ "note": "mcp-tool-mixing-expands-capability-but-risks-the-lethal-trifecta",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "eff4074d6aac74c1",
+ "extracted_at": "2026-12-04T17:30:51-05:00",
+ "prompt_tokens": 1471,
+ "completion_tokens": 3322,
+ "reasoning_tokens": 2553,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 86.0,
+ "completion_tokens_all": 3322,
+ "entities": [
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "MCP lets users mix tools from different sources"
+  },
+  {
+   "name": "lethal trifecta",
+   "type": "Concept",
+   "quote": "mixing private-data access, untrusted content, and external communication creates the lethal trifecta"
+  },
+  {
+   "name": "augmented LLM",
+   "type": "Concept",
+   "quote": "an augmented LLM—an LLM enhanced with retrieval, tools, and memory—can be wired into open-ended tasks"
+  },
+  {
+   "name": "prompt injection",
+   "type": "Concept",
+   "quote": "the trifecta—private data access, exposure to untrusted content, and external communication—enables prompt injection that can exfiltrate private data"
+  },
+  {
+   "name": "GitHub's MCP server",
+   "type": "Tool",
+   "quote": "Exploits have been reported across many production systems, including GitHub's MCP server"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic treats MCP-style tooling as the practical way to build useful agents"
+  },
+  {
+   "name": "Simon Willison",
+   "type": "Person",
+   "quote": "In \"The lethal trifecta for AI agents (Simon Willison),\" the trifecta"
+  },
+  {
+   "name": "MCP-style tool composition",
+   "type": "Concept",
+   "quote": "MCP-style tool composition expands what agents can do"
+  }
+ ],
+ "relations": [
+  {
+   "source": "lethal trifecta",
+   "relation": "proposed_by",
+   "target": "Simon Willison",
+   "quote": "In \"The lethal trifecta for AI agents (Simon Willison),\" the trifecta—private data access, exposure to untrusted content, and external communication—enables prompt injection",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes \"The lethal trifecta for AI agents\" to Simon Willison."
+  },
+  {
+   "source": "augmented LLM",
+   "relation": "uses",
+   "target": "MCP",
+   "quote": "MCP is presented as a way to tailor an augmented LLM's capabilities with a well-documented interface",
+   "verifier": "supported",
+   "verifier_reason": "Quote says MCP is used to tailor an augmented LLM's capabilities.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Anthropic",
+    "relation": "uses",
+    "target": "MCP-style tool composition",
+    "quote": "Anthropic treats MCP-style tooling as the practical way to build useful agents"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "prompt injection",
+    "relation": "depends_on",
+    "target": "lethal trifecta",
+    "quote": "the trifecta—private data access, exposure to untrusted content, and external communication—enables prompt injection that can exfiltrate private data"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Anthropic",
+    "relation": "contrasts_with",
+    "target": "Simon Willison",
+    "quote": "Anthropic treats MCP-style tooling as the practical way to build useful agents, while Willison shows that the moment those tools are mixed across sources, the trifecta appears"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

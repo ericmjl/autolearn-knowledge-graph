@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-karpathy-on-coding-with-claude-and-leverage-x-post",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 981,
+ "completion_tokens": 400,
+ "reasoning_tokens": 209,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.6,
+ "completion_tokens_all": 400,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "tests first",
+   "relation": "part_of",
+   "target": "declarative success criteria",
+   "verdict": "supported",
+   "reason": "Parenthetical lists \"tests first\" as a component of declarative success criteria."
+  },
+  {
+   "id": 1,
+   "source": "browser MCP",
+   "relation": "part_of",
+   "target": "declarative success criteria",
+   "verdict": "supported",
+   "reason": "Parenthetical lists \"browser MCP\" as a component of declarative success criteria."
+  },
+  {
+   "id": 2,
+   "source": "naive-then-optimize",
+   "relation": "part_of",
+   "target": "declarative success criteria",
+   "verdict": "supported",
+   "reason": "Parenthetical lists \"naive-then-optimize\" as a component of declarative success criteria."
+  },
+  {
+   "id": 3,
+   "source": "declarative success criteria",
+   "relation": "contrasts_with",
+   "target": "imperative instructions",
+   "verdict": "supported",
+   "reason": "\"rather than imperative instructions\" sets declarative criteria against imperative instructions."
+  }
+ ]
+}

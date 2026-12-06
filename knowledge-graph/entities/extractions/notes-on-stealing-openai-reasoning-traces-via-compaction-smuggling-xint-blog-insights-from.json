@@ -1,0 +1,119 @@
+{
+ "note": "notes-on-stealing-openai-reasoning-traces-via-compaction-smuggling-xint-blog-insights-from",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "07ee994783df6004",
+ "extracted_at": "2026-12-05T11:39:46-05:00",
+ "prompt_tokens": 1621,
+ "completion_tokens": 5404,
+ "reasoning_tokens": 4568,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 268.6,
+ "completion_tokens_all": 17404,
+ "entities": [
+  {
+   "name": "Compaction smuggling",
+   "type": "Method",
+   "quote": "In August 2026, Xint discovered compaction smuggling, a three-call attack that bypasses the mitigations OpenAI deployed in response to the Stolen Thoughts paper"
+  },
+  {
+   "name": "compaction",
+   "type": "Concept",
+   "quote": "steer the compaction by removing the original task and calling /responses/compact"
+  },
+  {
+   "name": "Xint",
+   "type": "Organization",
+   "quote": "In August 2026, Xint discovered compaction smuggling"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI confirmed the issue and deployed an undisclosed fix on October 23, 2026."
+  },
+  {
+   "name": "Stolen Thoughts",
+   "type": "Paper",
+   "quote": "bypasses the mitigations OpenAI deployed in response to the Stolen Thoughts paper"
+  },
+  {
+   "name": "gpt-4o",
+   "type": "Tool",
+   "quote": "echo the encrypted compaction to gpt-4.1 and gpt-4o and decode the JSON."
+  },
+  {
+   "name": "gpt-4.1",
+   "type": "Tool",
+   "quote": "echo the encrypted compaction to gpt-4.1 and gpt-4o and decode the JSON."
+  },
+  {
+   "name": "Codex-style harnesses",
+   "type": "Tool",
+   "quote": "Codex-style harnesses allow model switching post-compaction"
+  },
+  {
+   "name": "distillation campaigns",
+   "type": "Concept",
+   "quote": "Distillation campaigns are industrial scale."
+  },
+  {
+   "name": "decryption oracle",
+   "type": "Concept",
+   "quote": "Any server-side step that reads decrypted reasoning and takes instructions from the client is a potential decryption oracle."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Compaction smuggling",
+   "relation": "proposed_by",
+   "target": "Xint",
+   "quote": "In August 2026, Xint discovered compaction smuggling, a three-call attack",
+   "verifier": "supported",
+   "verifier_reason": "Xint discovered compaction smuggling, i.e. introduced/found it."
+  },
+  {
+   "source": "compaction",
+   "relation": "depends_on",
+   "target": "Codex-style harnesses",
+   "quote": "Codex-style harnesses allow model switching post-compaction, which made compaction a plausible smuggling channel.",
+   "verifier": "supported",
+   "verifier_reason": "Harnesses enable post-compaction switching, making compaction a plausible channel."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Compaction smuggling",
+   "relation": "uses",
+   "target": "compaction",
+   "quote": "Compaction smuggling moves one model's reasoning to another model by encoding it inside a compaction",
+   "verifier": "co_mention",
+   "verifier_reason": "Compaction is the medium/channel used to carry reasoning, not actively employed by the attack."
+  },
+  {
+   "source": "compaction",
+   "relation": "uses",
+   "target": "gpt-4o",
+   "quote": "echo the encrypted compaction to gpt-4.1 and gpt-4o and decode the JSON.",
+   "verifier": "co_mention",
+   "verifier_reason": "Compaction is echoed/carried to gpt-4o; not used by it."
+  },
+  {
+   "source": "compaction",
+   "relation": "uses",
+   "target": "gpt-4.1",
+   "quote": "echo the encrypted compaction to gpt-4.1 and gpt-4o and decode the JSON.",
+   "verifier": "co_mention",
+   "verifier_reason": "Compaction is echoed/carried to gpt-4.1; not used by it."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1162,
+ "completion_tokens": 1149,
+ "reasoning_tokens": 874,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.8,
+ "completion_tokens_all": 1149,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Qwen 3.5 Flash",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote reports Qwen 3.5 Flash's pooled AUROC directly."
+  },
+  {
+   "id": 1,
+   "source": "Gemini 3.1 Flash Lite",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote reports Gemini 3.1 Flash Lite's pooled AUROC near 0.96."
+  },
+  {
+   "id": 2,
+   "source": "GPT-5 Nano",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote reports GPT-5 Nano's pooled AUROC as 0.817."
+  },
+  {
+   "id": 3,
+   "source": "Qwen 3.5 Flash",
+   "relation": "contrasts_with",
+   "target": "GPT-5 Nano",
+   "verdict": "supported",
+   "reason": "Quote contrasts Qwen 3.5 Flash leading with GPT-5 Nano lagging."
+  },
+  {
+   "id": 4,
+   "source": "single-token SFT",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote reports single-token SFT's average per-source AUROC change."
+  },
+  {
+   "id": 5,
+   "source": "single-token SFT",
+   "relation": "evaluated_on",
+   "target": "School of Reward Hacks",
+   "verdict": "supported",
+   "reason": "Quote reports School of Reward Hacks as a held-out source with a drop."
+  }
+ ]
+}

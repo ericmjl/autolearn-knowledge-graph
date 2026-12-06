@@ -1,0 +1,127 @@
+{
+ "note": "a-least-privilege-agent-gateway-enforces-policy-outside-the-execution-path",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "dd443455995b566c",
+ "extracted_at": "2026-12-04T10:24:45-05:00",
+ "prompt_tokens": 1348,
+ "completion_tokens": 3530,
+ "reasoning_tokens": 2771,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 63.2,
+ "completion_tokens_all": 3530,
+ "entities": [
+  {
+   "name": "least-privilege agent gateway",
+   "type": "Concept",
+   "quote": "A least-privilege agent gateway moves governance outside the execution path so agents never hold credentials or call infrastructure APIs directly."
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "the agent discovers capabilities over MCP, submits a structured request"
+  },
+  {
+   "name": "OPA",
+   "type": "Tool",
+   "quote": "authorizes via OPA policy as code"
+  },
+  {
+   "name": "policy as code",
+   "type": "Concept",
+   "quote": "policy as code, where declarative RBAC, integrity, safety, and change-window checks hold regardless of agent behavior"
+  },
+  {
+   "name": "ephemeral runner",
+   "type": "Tool",
+   "quote": "queues a short-lived ephemeral runner"
+  },
+  {
+   "name": "RBAC",
+   "type": "Concept",
+   "quote": "policy as code, where declarative RBAC, integrity, safety, and change-window checks hold regardless of agent behavior"
+  },
+  {
+   "name": "observable SLOs",
+   "type": "Concept",
+   "quote": "observable SLOs, including latency, denial-rate, teardown, and audit-availability targets"
+  },
+  {
+   "name": "latency",
+   "type": "Metric",
+   "quote": "observable SLOs, including latency, denial-rate, teardown, and audit-availability targets"
+  }
+ ],
+ "relations": [
+  {
+   "source": "RBAC",
+   "relation": "part_of",
+   "target": "policy as code",
+   "quote": "policy as code, where declarative RBAC, integrity, safety, and change-window checks hold regardless of agent behavior",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists declarative RBAC as a check within policy as code."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "least-privilege agent gateway",
+    "relation": "uses",
+    "target": "MCP",
+    "quote": "the agent discovers capabilities over MCP, submits a structured request, and the gateway validates schema"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "least-privilege agent gateway",
+    "relation": "uses",
+    "target": "OPA",
+    "quote": "the gateway validates schema, authorizes via OPA policy as code"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "least-privilege agent gateway",
+    "relation": "uses",
+    "target": "policy as code",
+    "quote": "the gateway validates schema, authorizes via OPA policy as code"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "least-privilege agent gateway",
+    "relation": "uses",
+    "target": "ephemeral runner",
+    "quote": "the gateway validates schema, authorizes via OPA policy as code, queues a short-lived ephemeral runner"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "observable SLOs",
+   "relation": "uses",
+   "target": "latency",
+   "quote": "observable SLOs, including latency, denial-rate, teardown, and audit-availability targets",
+   "verifier": "co_mention",
+   "verifier_reason": "Latency is listed among observable SLOs, not used by them.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

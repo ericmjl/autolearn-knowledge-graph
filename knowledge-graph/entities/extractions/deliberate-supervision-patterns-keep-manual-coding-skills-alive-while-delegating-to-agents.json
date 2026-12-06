@@ -1,0 +1,119 @@
+{
+ "note": "deliberate-supervision-patterns-keep-manual-coding-skills-alive-while-delegating-to-agents",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "27edc96a63fb1e6e",
+ "extracted_at": "2026-12-04T18:28:22-05:00",
+ "seconds": 728.5,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 8631,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "cognitive offloading",
+   "type": "Concept",
+   "quote": "Delegation is cognitive offloading: handing a task to an agent bypasses the effortful practice that builds durable skill"
+  },
+  {
+   "name": "effortful practice",
+   "type": "Concept",
+   "quote": "Delegation is cognitive offloading: handing a task to an agent bypasses the effortful practice that builds durable skill"
+  },
+  {
+   "name": "perception gap",
+   "type": "Concept",
+   "quote": "the perception gap means supervision cannot rest on self-trust"
+  },
+  {
+   "name": "self-trust",
+   "type": "Concept",
+   "quote": "the perception gap means supervision cannot rest on self-trust"
+  },
+  {
+   "name": "full delegation",
+   "type": "Concept",
+   "quote": "full delegation produced roughly a 17 percentage-point comprehension deficit with junior developers"
+  },
+  {
+   "name": "comprehension deficit",
+   "type": "Metric",
+   "quote": "full delegation produced roughly a 17 percentage-point comprehension deficit with junior developers"
+  },
+  {
+   "name": "dual-mode competency",
+   "type": "Method",
+   "quote": "dual-mode competency (code without AI periodically, like pilots flying manual approaches)"
+  },
+  {
+   "name": "explain-then-code",
+   "type": "Method",
+   "quote": "explain-then-code (ask the agent to explain the approach before requesting implementation)"
+  },
+  {
+   "name": "deliberate practice blocks",
+   "type": "Method",
+   "quote": "deliberate practice blocks in delegated domains"
+  },
+  {
+   "name": "review-as-skill-exercise",
+   "type": "Method",
+   "quote": "review-as-skill-exercise (predict what the output does and verify edge cases before accepting it)"
+  },
+  {
+   "name": "supervision strategy",
+   "type": "Concept",
+   "quote": "interventions are not extras layered onto delegation, they are the supervision strategy itself, sustained over time rather than one-time fixes"
+  },
+  {
+   "name": "one-time fixes",
+   "type": "Concept",
+   "quote": "interventions are not extras layered onto delegation, they are the supervision strategy itself, sustained over time rather than one-time fixes"
+  }
+ ],
+ "relations": [
+  {
+   "source": "cognitive offloading",
+   "relation": "contrasts_with",
+   "target": "effortful practice",
+   "quote": "Delegation is cognitive offloading: handing a task to an agent bypasses the effortful practice that builds durable skill",
+   "verifier": "supported",
+   "verifier_reason": "Quote says cognitive offloading bypasses effortful practice, setting them against each other."
+  },
+  {
+   "source": "perception gap",
+   "relation": "contrasts_with",
+   "target": "self-trust",
+   "quote": "the perception gap means supervision cannot rest on self-trust",
+   "verifier": "supported",
+   "verifier_reason": "Quote says perception gap means supervision cannot rest on self-trust, opposing them."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "supervision strategy",
+   "relation": "contrasts_with",
+   "target": "one-time fixes",
+   "quote": "interventions are not extras layered onto delegation, they are the supervision strategy itself, sustained over time rather than one-time fixes",
+   "verifier": "missing",
+   "verifier_reason": ""
+  },
+  {
+   "source": "full delegation",
+   "relation": "measured_by",
+   "target": "comprehension deficit",
+   "quote": "full delegation produced roughly a 17 percentage-point comprehension deficit with junior developers",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote reports a comprehension deficit as an outcome, not a benchmark/measurement target."
+  }
+ ]
+}

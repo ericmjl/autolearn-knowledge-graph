@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-llm-knowledge-base-freshness-scoring-metrics-and-framework",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1254,
+ "completion_tokens": 1260,
+ "reasoning_tokens": 883,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.8,
+ "completion_tokens_all": 1260,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "content age",
+   "relation": "part_of",
+   "target": "freshness",
+   "verdict": "supported",
+   "reason": "Quote lists content age as one of four freshness dimensions."
+  },
+  {
+   "id": 1,
+   "source": "embedding lag",
+   "relation": "part_of",
+   "target": "freshness",
+   "verdict": "supported",
+   "reason": "Quote lists embedding lag as one of four freshness dimensions."
+  },
+  {
+   "id": 2,
+   "source": "stale retrieval rate",
+   "relation": "part_of",
+   "target": "freshness",
+   "verdict": "supported",
+   "reason": "Quote lists stale retrieval rate as one of four freshness dimensions."
+  },
+  {
+   "id": 3,
+   "source": "coverage drift",
+   "relation": "part_of",
+   "target": "freshness",
+   "verdict": "supported",
+   "reason": "Quote lists coverage drift as one of four freshness dimensions."
+  },
+  {
+   "id": 4,
+   "source": "freshness",
+   "relation": "depends_on",
+   "target": "upstream metadata",
+   "verdict": "supported",
+   "reason": "Quote says freshness scoring requires upstream metadata infrastructure."
+  },
+  {
+   "id": 5,
+   "source": "RAG",
+   "relation": "contrasts_with",
+   "target": "memory systems",
+   "verdict": "supported",
+   "reason": "Quote contrasts RAG and memory systems by their different failure modes."
+  },
+  {
+   "id": 6,
+   "source": "RAG",
+   "relation": "contrasts_with",
+   "target": "knowledge graphs",
+   "verdict": "supported",
+   "reason": "Quote contrasts RAG and knowledge graphs by different failure modes."
+  },
+  {
+   "id": 7,
+   "source": "memory systems",
+   "relation": "contrasts_with",
+   "target": "knowledge graphs",
+   "verdict": "supported",
+   "reason": "Quote contrasts memory systems and knowledge graphs by different failure modes."
+  },
+  {
+   "id": 8,
+   "source": "stale retrieval rate",
+   "relation": "contrasts_with",
+   "target": "coverage drift",
+   "verdict": "supported",
+   "reason": "Quote contrasts leading coverage drift with lagging stale retrieval rate."
+  },
+  {
+   "id": 9,
+   "source": "active metadata platforms",
+   "relation": "improves_on",
+   "target": "freshness",
+   "verdict": "supported",
+   "reason": "Quote says active metadata platforms close the freshness-scoring loop."
+  }
+ ]
+}

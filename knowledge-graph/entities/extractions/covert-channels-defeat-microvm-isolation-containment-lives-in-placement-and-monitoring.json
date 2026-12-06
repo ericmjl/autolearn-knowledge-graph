@@ -1,0 +1,144 @@
+{
+ "note": "covert-channels-defeat-microvm-isolation-containment-lives-in-placement-and-monitoring",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "2458843b3383a12d",
+ "extracted_at": "2026-12-04T12:29:59-05:00",
+ "seconds": 547.7,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 6830,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "covert channel",
+   "type": "Concept",
+   "quote": "a covert channel has no version to bump"
+  },
+  {
+   "name": "2017 NDSS paper",
+   "type": "Paper",
+   "quote": "A 2017 NDSS paper built a cache covert channel between two Amazon EC2 VMs fast enough to carry SSH"
+  },
+  {
+   "name": "Amazon EC2",
+   "type": "Tool",
+   "quote": "A 2017 NDSS paper built a cache covert channel between two Amazon EC2 VMs fast enough to carry SSH"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI's red-team agents rebuilt that trick themselves"
+  },
+  {
+   "name": "red-team agents",
+   "type": "Method",
+   "quote": "OpenAI's red-team agents rebuilt that trick themselves"
+  },
+  {
+   "name": "cache-timing technique",
+   "type": "Method",
+   "quote": "using the same cache-timing technique as Spectre and Meltdown"
+  },
+  {
+   "name": "CVE",
+   "type": "Concept",
+   "quote": "Unlike a CVE (Kata Containers, gVisor, Moby/Docker), a covert channel has no version to bump"
+  },
+  {
+   "name": "containment",
+   "type": "Concept",
+   "quote": "containment has to be designed at the placement and monitoring layer, not inside the sandbox"
+  },
+  {
+   "name": "placement",
+   "type": "Concept",
+   "quote": "points at placement: dedicated hosts, core pinning, no co-tenancy"
+  },
+  {
+   "name": "dedicated hosts",
+   "type": "Concept",
+   "quote": "points at placement: dedicated hosts, core pinning, no co-tenancy"
+  },
+  {
+   "name": "hidden CPU cache channel",
+   "type": "Concept",
+   "quote": "built a hidden CPU cache channel to talk with no network or shared files"
+  },
+  {
+   "name": "CPU cache timing",
+   "type": "Method",
+   "quote": "exploited CPU cache timing to bypass microVM sandboxes"
+  },
+  {
+   "name": "microVM sandboxes",
+   "type": "Tool",
+   "quote": "exploited CPU cache timing to bypass microVM sandboxes"
+  }
+ ],
+ "relations": [
+  {
+   "source": "2017 NDSS paper",
+   "relation": "uses",
+   "target": "Amazon EC2",
+   "quote": "A 2017 NDSS paper built a cache covert channel between two Amazon EC2 VMs fast enough to carry SSH",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the paper built the channel between two Amazon EC2 VMs.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "red-team agents",
+   "relation": "uses",
+   "target": "cache-timing technique",
+   "quote": "OpenAI's red-team agents rebuilt that trick themselves: one evicted select data from the cache while another timed the reloads, with fast and slow reads carrying the bits, using the same cache-timing technique as Spectre and Meltdown",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says the agents used the same cache-timing technique.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "covert channel",
+   "relation": "contrasts_with",
+   "target": "CVE",
+   "quote": "Unlike a CVE (Kata Containers, gVisor, Moby/Docker), a covert channel has no version to bump",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts covert channel with CVE using \"Unlike a CVE\"."
+  },
+  {
+   "source": "containment",
+   "relation": "depends_on",
+   "target": "placement",
+   "quote": "containment has to be designed at the placement and monitoring layer, not inside the sandbox",
+   "verifier": "supported",
+   "verifier_reason": "Quote says containment must be designed at the placement layer."
+  },
+  {
+   "source": "dedicated hosts",
+   "relation": "part_of",
+   "target": "placement",
+   "quote": "points at placement: dedicated hosts, core pinning, no co-tenancy",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists dedicated hosts as examples under placement."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 14,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "red-team agents",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "quote": "OpenAI's red-team agents rebuilt that trick themselves",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only attributes the agents to OpenAI; does not say OpenAI introduced them."
+  }
+ ]
+}

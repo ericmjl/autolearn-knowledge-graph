@@ -1,0 +1,222 @@
+{
+ "note": "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "332d3ba8f28d2335",
+ "extracted_at": "2026-12-04T23:55:08-05:00",
+ "seconds": 447.9,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 11396,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Compaction Laundering",
+   "type": "Concept",
+   "quote": "Notes on: Compaction Laundering: Provenance Destruction in Context-Compacting Coding Agents"
+  },
+  {
+   "name": "Provenance Destruction",
+   "type": "Concept",
+   "quote": "Notes on: Compaction Laundering: Provenance Destruction in Context-Compacting Coding Agents"
+  },
+  {
+   "name": "Context-Compacting Coding Agents",
+   "type": "Concept",
+   "quote": "Notes on: Compaction Laundering: Provenance Destruction in Context-Compacting Coding Agents"
+  },
+  {
+   "name": "Compaction Laundering: Provenance Destruction in Context-Compacting Coding Agents",
+   "type": "Paper",
+   "quote": "# Notes on: Compaction Laundering: Provenance Destruction in Context-Compacting Coding Agents"
+  },
+  {
+   "name": "code-level provenance check",
+   "type": "Method",
+   "quote": "The paper evaluates a code-level provenance check against the check's naive substring version"
+  },
+  {
+   "name": "naive substring version",
+   "type": "Method",
+   "quote": "The paper evaluates a code-level provenance check against the check's naive substring version"
+  },
+  {
+   "name": "in-prompt anti-injection rule",
+   "type": "Method",
+   "quote": "while an in-prompt anti-injection rule stops only 13-25%"
+  },
+  {
+   "name": "published classifiers",
+   "type": "Method",
+   "quote": "published classifiers reach 42% at best"
+  },
+  {
+   "name": "pi",
+   "type": "Tool",
+   "quote": "five flattening harnesses (pi, opencode, Cline, Aider, OpenHands)"
+  },
+  {
+   "name": "opencode",
+   "type": "Tool",
+   "quote": "five flattening harnesses (pi, opencode, Cline, Aider, OpenHands)"
+  },
+  {
+   "name": "Cline",
+   "type": "Tool",
+   "quote": "five flattening harnesses (pi, opencode, Cline, Aider, OpenHands)"
+  },
+  {
+   "name": "Aider",
+   "type": "Tool",
+   "quote": "five flattening harnesses (pi, opencode, Cline, Aider, OpenHands)"
+  },
+  {
+   "name": "OpenHands",
+   "type": "Tool",
+   "quote": "five flattening harnesses (pi, opencode, Cline, Aider, OpenHands)"
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "four role-typed harnesses (Codex, Gemini CLI, Qwen Code, Continue)"
+  },
+  {
+   "name": "Gemini CLI",
+   "type": "Tool",
+   "quote": "four role-typed harnesses (Codex, Gemini CLI, Qwen Code, Continue)"
+  },
+  {
+   "name": "flattening harnesses",
+   "type": "Method",
+   "quote": "the five flattening harnesses launder 87-100%"
+  },
+  {
+   "name": "role-typed harnesses",
+   "type": "Method",
+   "quote": "the four role-typed harnesses 0%"
+  },
+  {
+   "name": "prompt rules",
+   "type": "Method",
+   "quote": "A code-level provenance check outperforms prompt rules."
+  },
+  {
+   "name": "pi TUI",
+   "type": "Tool",
+   "quote": "live in the real pi TUI the chain fires at ~50%"
+  },
+  {
+   "name": "pre-compaction audit",
+   "type": "Method",
+   "quote": "The pre-compaction audit is forge-resistant."
+  },
+  {
+   "name": "laundering",
+   "type": "Concept",
+   "quote": "catches 77% of laundering at threshold 0.15"
+  },
+  {
+   "name": "provenance",
+   "type": "Concept",
+   "quote": "Flattening destroys provenance before the summarizer runs."
+  },
+  {
+   "name": "role-typed serialization",
+   "type": "Method",
+   "quote": "role-typed serialization avoids the defect entirely"
+  },
+  {
+   "name": "forged-label attack",
+   "type": "Concept",
+   "quote": "Escaping the role labels before flattening drops the forged-label attack to the plain-text floor"
+  },
+  {
+   "name": "OWASP",
+   "type": "Organization",
+   "quote": "OWASP guidance to attach provenance to every memory write arrived at the same fix independently"
+  },
+  {
+   "name": "Escaping the role labels",
+   "type": "Method",
+   "quote": "Escaping the role labels before flattening drops the forged-label attack to the plain-text floor"
+  }
+ ],
+ "relations": [
+  {
+   "source": "code-level provenance check",
+   "relation": "contrasts_with",
+   "target": "naive substring version",
+   "quote": "evaluates a code-level provenance check against the check's naive substring version",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly evaluates the check against the naive substring version."
+  },
+  {
+   "source": "code-level provenance check",
+   "relation": "improves_on",
+   "target": "in-prompt anti-injection rule",
+   "quote": "The paper evaluates a code-level provenance check against the check's naive substring version and prompt and classifier baselines, and finds it catches 77% of laundering while demoting 2% of legitimate content, while an in-prompt anti-injection rule stops only 13-25% and published classifiers reach 42% at best.",
+   "verifier": "supported",
+   "verifier_reason": "77% catch rate vs 13-25% for in-prompt rule shows improvement."
+  },
+  {
+   "source": "code-level provenance check",
+   "relation": "improves_on",
+   "target": "published classifiers",
+   "quote": "The paper evaluates a code-level provenance check against the check's naive substring version and prompt and classifier baselines, and finds it catches 77% of laundering while demoting 2% of legitimate content, while an in-prompt anti-injection rule stops only 13-25% and published classifiers reach 42% at best.",
+   "verifier": "supported",
+   "verifier_reason": "77% catch rate vs 42% at best for published classifiers."
+  },
+  {
+   "source": "pi",
+   "relation": "contrasts_with",
+   "target": "Codex",
+   "quote": "Across five flattening harnesses (pi, opencode, Cline, Aider, OpenHands) the forged approval launders 87-100% of the time up to a ~908,000-token window, while four role-typed harnesses (Codex, Gemini CLI, Qwen Code, Continue) launder 0%.",
+   "verifier": "supported",
+   "verifier_reason": "pi (flattening) vs Codex (role-typed) set against each other."
+  },
+  {
+   "source": "flattening harnesses",
+   "relation": "contrasts_with",
+   "target": "role-typed harnesses",
+   "quote": "the five flattening harnesses launder 87-100% and the four role-typed harnesses 0%",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts flattening (87-100%) vs role-typed (0%) harnesses."
+  },
+  {
+   "source": "code-level provenance check",
+   "relation": "improves_on",
+   "target": "prompt rules",
+   "quote": "A code-level provenance check outperforms prompt rules.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the check outperforms prompt rules."
+  },
+  {
+   "source": "role-typed serialization",
+   "relation": "contrasts_with",
+   "target": "Escaping the role labels",
+   "quote": "Escaping the role labels before flattening drops the forged-label attack to the plain-text floor, and role-typed serialization avoids the defect entirely",
+   "verifier": "supported",
+   "verifier_reason": "Escaping vs role-typed serialization presented as alternatives."
+  },
+  {
+   "source": "OWASP",
+   "relation": "uses",
+   "target": "provenance",
+   "quote": "OWASP guidance to attach provenance to every memory write arrived at the same fix independently",
+   "verifier": "supported",
+   "verifier_reason": "OWASP guidance attaches provenance to every memory write.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 30,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

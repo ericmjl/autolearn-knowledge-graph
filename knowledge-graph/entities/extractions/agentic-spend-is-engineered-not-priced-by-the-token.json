@@ -1,0 +1,116 @@
+{
+ "note": "agentic-spend-is-engineered-not-priced-by-the-token",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "c18458067153eb13",
+ "extracted_at": "2026-12-04T10:52:13-05:00",
+ "seconds": 625.2,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 18720,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic frames agentic systems as an explicit trade of latency and tokens for better outcomes"
+  },
+  {
+   "name": "Faye",
+   "type": "Person",
+   "quote": "Faye shows the cost side rising while employee costs stay fixed"
+  },
+  {
+   "name": "Managed Code",
+   "type": "Organization",
+   "quote": "Managed Code adds the sharp 2026 evidence"
+  },
+  {
+   "name": "agentic spend",
+   "type": "Concept",
+   "quote": "Agentic spend is engineered, not priced by the token"
+  },
+  {
+   "name": "cost per accepted result",
+   "type": "Metric",
+   "quote": "the unit to manage is cost per accepted result, not cost per token"
+  },
+  {
+   "name": "cost per token",
+   "type": "Metric",
+   "quote": "the unit to manage is cost per accepted result, not cost per token"
+  },
+  {
+   "name": "focused-vs-full gap",
+   "type": "Metric",
+   "quote": "the focused-vs-full gap is the metric that tells you which tokens carry signal"
+  },
+  {
+   "name": "agentic workflows",
+   "type": "Concept",
+   "quote": "agentic workflows burn 10 to 50 times more tokens per task than a chatbot"
+  },
+  {
+   "name": "chatbot",
+   "type": "Tool",
+   "quote": "agentic workflows burn 10 to 50 times more tokens per task than a chatbot"
+  },
+  {
+   "name": "routing",
+   "type": "Method",
+   "quote": "routing (routine work on cheap models, escalate hard cases)"
+  },
+  {
+   "name": "token control",
+   "type": "Method",
+   "quote": "token control (cache stable prefixes, bound loops, prune context, cap retries)"
+  },
+  {
+   "name": "scope",
+   "type": "Concept",
+   "quote": "scope (bounded, verifiable, end to end)"
+  },
+  {
+   "name": "Managed Code Blog",
+   "type": "Organization",
+   "quote": "Are AI agents already more expensive than the humans they replace? | Managed Code Blog"
+  }
+ ],
+ "relations": [
+  {
+   "source": "cost per accepted result",
+   "relation": "contrasts_with",
+   "target": "cost per token",
+   "quote": "the unit to manage is cost per accepted result, not cost per token",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets cost per accepted result against cost per token."
+  },
+  {
+   "source": "agentic workflows",
+   "relation": "contrasts_with",
+   "target": "chatbot",
+   "quote": "agentic workflows burn 10 to 50 times more tokens per task than a chatbot",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares agentic workflows against a chatbot on token use."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 13,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Managed Code",
+   "relation": "uses",
+   "target": "scope",
+   "quote": "Managed Code shows that scope decides whether you pay once or twice",
+   "verifier": "co_mention",
+   "verifier_reason": "Scope is mentioned as deciding factor, not as used by Managed Code."
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "note": "pass-rate-over-seeds-is-noise-until-failures-are-grouped-by-cause",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "1c37e6076a7d64d0",
+ "extracted_at": "2026-12-05T16:41:30-05:00",
+ "seconds": 577.5,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 7437,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "failure taxonomy",
+   "type": "Concept",
+   "quote": "The mechanism that fixes this is a failure taxonomy mapped onto the trace"
+  },
+  {
+   "name": "MAST",
+   "type": "Concept",
+   "quote": "IBM Research and UC Berkeley applied MAST (14 modes across system design, inter-agent misalignment, and task verification, from 1,600+ traces across 7 frameworks)"
+  },
+  {
+   "name": "ITBench SRE traces",
+   "type": "Dataset",
+   "quote": "to 310 ITBench SRE traces"
+  },
+  {
+   "name": "Gemini-3-Flash",
+   "type": "Tool",
+   "quote": "Gemini-3-Flash failed surgically (2.6 failure modes per failed trace)"
+  },
+  {
+   "name": "Kimi-K2",
+   "type": "Tool",
+   "quote": "Kimi-K2 compoundingly (4.7)"
+  },
+  {
+   "name": "GPT-OSS-120B",
+   "type": "Tool",
+   "quote": "GPT-OSS-120B catastrophically (5.3, with 24% loss of conversation history)"
+  },
+  {
+   "name": "IBM Research",
+   "type": "Organization",
+   "quote": "IBM Research and UC Berkeley applied MAST"
+  },
+  {
+   "name": "failure modes per failed trace",
+   "type": "Metric",
+   "quote": "Gemini-3-Flash failed surgically (2.6 failure modes per failed trace)"
+  },
+  {
+   "name": "step repetition",
+   "type": "Concept",
+   "quote": "Step repetition appears in over 90% of successful Kimi-K2 runs"
+  },
+  {
+   "name": "incorrect verification",
+   "type": "Concept",
+   "quote": "while incorrect verification, unaware-of-termination, premature termination, history loss, and task derailment mark runs that will not recover"
+  },
+  {
+   "name": "pass-rate per failure category",
+   "type": "Metric",
+   "quote": "The right metric is pass-rate per failure category and per fatal bucket, not pass-rate alone"
+  },
+  {
+   "name": "pass-rate alone",
+   "type": "Metric",
+   "quote": "The right metric is pass-rate per failure category and per fatal bucket, not pass-rate alone"
+  },
+  {
+   "name": "IBM",
+   "type": "Organization",
+   "quote": "IBM and UC Berkeley Diagnose Why Enterprise Agents Fail Using IT-Bench and MAST"
+  },
+  {
+   "name": "UC Berkeley",
+   "type": "Organization",
+   "quote": "IBM and UC Berkeley Diagnose Why Enterprise Agents Fail Using IT-Bench and MAST"
+  },
+  {
+   "name": "IT-Bench",
+   "type": "Dataset",
+   "quote": "IBM and UC Berkeley Diagnose Why Enterprise Agents Fail Using IT-Bench and MAST"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Gemini-3-Flash",
+   "relation": "measured_by",
+   "target": "failure modes per failed trace",
+   "quote": "Gemini-3-Flash failed surgically (2.6 failure modes per failed trace)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Gemini-3-Flash at 2.6 failure modes per failed trace."
+  },
+  {
+   "source": "Kimi-K2",
+   "relation": "measured_by",
+   "target": "failure modes per failed trace",
+   "quote": "Gemini-3-Flash failed surgically (2.6 failure modes per failed trace), Kimi-K2 compoundingly (4.7), and GPT-OSS-120B catastrophically (5.3, with 24% loss of conversation history)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Kimi-K2 at 4.7 failure modes per failed trace."
+  },
+  {
+   "source": "GPT-OSS-120B",
+   "relation": "measured_by",
+   "target": "failure modes per failed trace",
+   "quote": "Gemini-3-Flash failed surgically (2.6 failure modes per failed trace), Kimi-K2 compoundingly (4.7), and GPT-OSS-120B catastrophically (5.3, with 24% loss of conversation history)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT-OSS-120B at 5.3 failure modes per failed trace."
+  },
+  {
+   "source": "step repetition",
+   "relation": "contrasts_with",
+   "target": "incorrect verification",
+   "quote": "Step repetition appears in over 90% of successful Kimi-K2 runs and must not count as failure, while incorrect verification, unaware-of-termination, premature termination, history loss, and task derailment mark runs that will not recover",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts step repetition with incorrect verification and other fatal failures."
+  },
+  {
+   "source": "pass-rate alone",
+   "relation": "contrasts_with",
+   "target": "pass-rate per failure category",
+   "quote": "The right metric is pass-rate per failure category and per fatal bucket, not pass-rate alone",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts pass-rate per failure category with pass-rate alone."
+  },
+  {
+   "source": "IBM Research",
+   "relation": "uses",
+   "target": "MAST",
+   "quote": "IBM Research and UC Berkeley applied MAST",
+   "verifier": "supported",
+   "verifier_reason": "Quote says IBM Research applied MAST.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "IBM",
+   "relation": "uses",
+   "target": "IT-Bench",
+   "quote": "IBM and UC Berkeley Diagnose Why Enterprise Agents Fail Using IT-Bench and MAST",
+   "verifier": "supported",
+   "verifier_reason": "Title says IBM diagnoses failures using IT-Bench.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "IBM",
+   "relation": "uses",
+   "target": "MAST",
+   "quote": "IBM and UC Berkeley Diagnose Why Enterprise Agents Fail Using IT-Bench and MAST",
+   "verifier": "supported",
+   "verifier_reason": "Title says IBM diagnoses failures using MAST.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "UC Berkeley",
+   "relation": "uses",
+   "target": "IT-Bench",
+   "quote": "IBM and UC Berkeley Diagnose Why Enterprise Agents Fail Using IT-Bench and MAST",
+   "verifier": "supported",
+   "verifier_reason": "Title says UC Berkeley diagnoses failures using IT-Bench.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "UC Berkeley",
+   "relation": "uses",
+   "target": "MAST",
+   "quote": "IBM and UC Berkeley Diagnose Why Enterprise Agents Fail Using IT-Bench and MAST",
+   "verifier": "supported",
+   "verifier_reason": "Title says UC Berkeley diagnoses failures using MAST.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 16,
+  "relations": 11
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "MAST",
+   "relation": "evaluated_on",
+   "target": "ITBench SRE traces",
+   "quote": "applied MAST (14 modes across system design, inter-agent misalignment, and task verification, from 1,600+ traces across 7 frameworks) to 310 ITBench SRE traces",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says MAST was applied to traces, not that MAST was evaluated on them."
+  }
+ ]
+}

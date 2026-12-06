@@ -1,0 +1,148 @@
+{
+ "note": "tune-decision-model-thresholds-and-calibration-before-trusting-eval-scores",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a399e6c1b64d8238",
+ "extracted_at": "2026-12-06T01:38:11-05:00",
+ "prompt_tokens": 1503,
+ "completion_tokens": 3874,
+ "reasoning_tokens": 2901,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 74.7,
+ "completion_tokens_all": 3874,
+ "entities": [
+  {
+   "name": "Perplexity Decider",
+   "type": "Tool",
+   "quote": "Perplexity Decider reached F1 0.79 at 0.82 cents per 100 eval runs"
+  },
+  {
+   "name": "OpenAI Decisions",
+   "type": "Tool",
+   "quote": "OpenAI Decisions hit F1 0.87 at 3.72 cents"
+  },
+  {
+   "name": "Liquid d1",
+   "type": "Tool",
+   "quote": "Perplexity, Liquid d1, and Clef Flash moved closer to the diagonal after Platt scaling"
+  },
+  {
+   "name": "Clef Flash",
+   "type": "Tool",
+   "quote": "Perplexity, Liquid d1, and Clef Flash moved closer to the diagonal after Platt scaling"
+  },
+  {
+   "name": "Jev",
+   "type": "Tool",
+   "quote": "while Jev and d1-ultra were already well calibrated and need little adjustment"
+  },
+  {
+   "name": "d1-ultra",
+   "type": "Tool",
+   "quote": "while Jev and d1-ultra were already well calibrated and need little adjustment"
+  },
+  {
+   "name": "Platt scaling",
+   "type": "Method",
+   "quote": "apply Platt scaling only if calibration is poor"
+  },
+  {
+   "name": "stratified cross-validation",
+   "type": "Method",
+   "quote": "tune thresholds with stratified cross-validation on saved scores"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "Perplexity Decider reached F1 0.79 at 0.82 cents per 100 eval runs"
+  },
+  {
+   "name": "calibration",
+   "type": "Concept",
+   "quote": "Calibration is a separate axis from F1"
+  },
+  {
+   "name": "threshold tuning",
+   "type": "Concept",
+   "quote": "threshold tuning against real traces"
+  },
+  {
+   "name": "per-failure-mode binary judges",
+   "type": "Method",
+   "quote": "narrow, per-failure-mode binary judges beat one broad judge"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Perplexity Decider",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "Perplexity Decider reached F1 0.79 at 0.82 cents per 100 eval runs",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Perplexity Decider reached F1 0.79."
+  },
+  {
+   "source": "OpenAI Decisions",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "OpenAI Decisions hit F1 0.87 at 3.72 cents",
+   "verifier": "supported",
+   "verifier_reason": "Quote states OpenAI Decisions hit F1 0.87."
+  },
+  {
+   "source": "Perplexity Decider",
+   "relation": "contrasts_with",
+   "target": "OpenAI Decisions",
+   "quote": "Perplexity Decider reached F1 0.79 at 0.82 cents per 100 eval runs, while OpenAI Decisions hit F1 0.87 at 3.72 cents",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets the two systems against each other with \"while\"."
+  },
+  {
+   "source": "calibration",
+   "relation": "contrasts_with",
+   "target": "F1",
+   "quote": "Calibration is a separate axis from F1",
+   "verifier": "supported",
+   "verifier_reason": "Quote says calibration is a separate axis from F1."
+  },
+  {
+   "source": "Clef Flash",
+   "relation": "uses",
+   "target": "Platt scaling",
+   "quote": "Perplexity, Liquid d1, and Clef Flash moved closer to the diagonal after Platt scaling",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Clef Flash moved closer after Platt scaling.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Liquid d1",
+   "relation": "uses",
+   "target": "Platt scaling",
+   "quote": "Perplexity, Liquid d1, and Clef Flash moved closer to the diagonal after Platt scaling",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Liquid d1 moved closer after Platt scaling.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Platt scaling",
+   "relation": "depends_on",
+   "target": "calibration",
+   "quote": "apply Platt scaling only if calibration is poor",
+   "verifier": "supported",
+   "verifier_reason": "Quote says apply Platt scaling only if calibration is poor."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

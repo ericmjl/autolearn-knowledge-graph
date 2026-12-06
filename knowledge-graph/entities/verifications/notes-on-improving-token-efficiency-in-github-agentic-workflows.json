@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-improving-token-efficiency-in-github-agentic-workflows",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 973,
+ "completion_tokens": 495,
+ "reasoning_tokens": 331,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.3,
+ "completion_tokens_all": 495,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "gh CLI",
+   "relation": "improves_on",
+   "target": "GitHub MCP",
+   "verdict": "supported",
+   "reason": "Quote says gh CLI replaces GitHub MCP data-fetching, removing work."
+  },
+  {
+   "id": 1,
+   "source": "Daily Token Optimizer",
+   "relation": "uses",
+   "target": "GitHub Issues",
+   "verdict": "supported",
+   "reason": "Quote says the optimizer creates GitHub Issues describing inefficiencies."
+  },
+  {
+   "id": 2,
+   "source": "Claude Haiku",
+   "relation": "contrasts_with",
+   "target": "Sonnet",
+   "verdict": "supported",
+   "reason": "Quote contrasts Haiku and Sonnet by comparing per-token cost."
+  },
+  {
+   "id": 3,
+   "source": "Daily Token Usage Auditor",
+   "relation": "uses",
+   "target": "token usage artifacts",
+   "verdict": "supported",
+   "reason": "Quote says the auditor reads token usage artifacts."
+  }
+ ]
+}

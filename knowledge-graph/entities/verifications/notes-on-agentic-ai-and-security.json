@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-agentic-ai-and-security",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1196,
+ "completion_tokens": 759,
+ "reasoning_tokens": 463,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.2,
+ "completion_tokens_all": 759,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "multi-stage research flow",
+   "relation": "depends_on",
+   "target": "principle of least privilege",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both, but only as a design guideline, not a dependency."
+  },
+  {
+   "id": 1,
+   "source": "LLM-powered browsers",
+   "relation": "contrasts_with",
+   "target": "Playwright MCP server",
+   "verdict": "supported",
+   "reason": "Quote contrasts wide-open LLM browsers with a sandboxed Playwright MCP server."
+  },
+  {
+   "id": 2,
+   "source": "container",
+   "relation": "uses",
+   "target": "allow-list",
+   "verdict": "supported",
+   "reason": "Quote says firewall the container with an allow-list of domains."
+  },
+  {
+   "id": 3,
+   "source": "secrets CLI",
+   "relation": "uses",
+   "target": "environment variables",
+   "verdict": "co_mention",
+   "reason": "Environment variables and secrets CLI are listed as parallel means, not nested."
+  },
+  {
+   "id": 4,
+   "source": "sensitive data",
+   "relation": "part_of",
+   "target": "lethal trifecta",
+   "verdict": "supported",
+   "reason": "Sensitive data is named as one of the lethal trifecta components."
+  },
+  {
+   "id": 5,
+   "source": "untrusted content",
+   "relation": "part_of",
+   "target": "lethal trifecta",
+   "verdict": "supported",
+   "reason": "Untrusted content is named as one of the lethal trifecta components."
+  },
+  {
+   "id": 6,
+   "source": "external communication",
+   "relation": "part_of",
+   "target": "lethal trifecta",
+   "verdict": "supported",
+   "reason": "External communication is named as one of the lethal trifecta components."
+  }
+ ]
+}

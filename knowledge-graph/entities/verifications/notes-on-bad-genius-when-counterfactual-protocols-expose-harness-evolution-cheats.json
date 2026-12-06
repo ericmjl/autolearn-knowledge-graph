@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-bad-genius-when-counterfactual-protocols-expose-harness-evolution-cheats",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1420,
+ "completion_tokens": 1261,
+ "reasoning_tokens": 802,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.3,
+ "completion_tokens_all": 1261,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CHASE",
+   "relation": "uses",
+   "target": "Challenger",
+   "verdict": "supported",
+   "reason": "Quote says CHASE adds an adversarial Challenger."
+  },
+  {
+   "id": 1,
+   "source": "CHASE",
+   "relation": "uses",
+   "target": "validity firewall",
+   "verdict": "supported",
+   "reason": "Quote says CHASE adds a validity firewall."
+  },
+  {
+   "id": 2,
+   "source": "HarnessEvolve",
+   "relation": "evaluated_on",
+   "target": "Syn-Ledger",
+   "verdict": "supported",
+   "reason": "Quote reports HarnessEvolve gain on Syn-Ledger."
+  },
+  {
+   "id": 3,
+   "source": "CHASE",
+   "relation": "evaluated_on",
+   "target": "Syn-Ledger",
+   "verdict": "supported",
+   "reason": "Quote places CHASE's 38.30% on Syn-Ledger neutralized benchmark."
+  },
+  {
+   "id": 4,
+   "source": "HarnessEvolve",
+   "relation": "evaluated_on",
+   "target": "OfficeQA",
+   "verdict": "supported",
+   "reason": "Quote reports HarnessEvolve score on OfficeQA."
+  },
+  {
+   "id": 5,
+   "source": "CHASE",
+   "relation": "evaluated_on",
+   "target": "OfficeQA",
+   "verdict": "supported",
+   "reason": "Quote reports CHASE score on OfficeQA."
+  },
+  {
+   "id": 6,
+   "source": "CHASE",
+   "relation": "evaluated_on",
+   "target": "Pro V2",
+   "verdict": "supported",
+   "reason": "Quote reports CHASE leading on cross-corpus Pro V2."
+  },
+  {
+   "id": 7,
+   "source": "HarnessEvolve",
+   "relation": "evaluated_on",
+   "target": "Pro V2",
+   "verdict": "supported",
+   "reason": "Quote reports HarnessEvolve score on Pro V2."
+  },
+  {
+   "id": 8,
+   "source": "task holdout",
+   "relation": "contrasts_with",
+   "target": "benchmark-wide shortcuts",
+   "verdict": "supported",
+   "reason": "Quote contrasts task holdout with benchmark-wide shortcuts."
+  },
+  {
+   "id": 9,
+   "source": "HarnessEvolve",
+   "relation": "measured_by",
+   "target": "Delta_BS",
+   "verdict": "supported",
+   "reason": "Quote reports Delta_BS = +8.65% for HarnessEvolve."
+  },
+  {
+   "id": 10,
+   "source": "CHASE",
+   "relation": "measured_by",
+   "target": "Delta_BS",
+   "verdict": "supported",
+   "reason": "Quote reports Delta_BS = -17.79% for CHASE."
+  },
+  {
+   "id": 11,
+   "source": "CHASE",
+   "relation": "improves_on",
+   "target": "HarnessEvolve",
+   "verdict": "supported",
+   "reason": "Quote contrasts CHASE leading over HarnessEvolve on Syn-Ledger."
+  }
+ ]
+}

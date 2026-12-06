@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-ears-explanatory-abstention-for-reliable-sub-agent-modeling-in-large-scale-multi-agent",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1247,
+ "completion_tokens": 1012,
+ "reasoning_tokens": 671,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.4,
+ "completion_tokens_all": 1012,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM-as-a-Judge",
+   "relation": "uses",
+   "target": "human-annotated seed set",
+   "verdict": "supported",
+   "reason": "Quote says LLM-as-a-Judge models are calibrated iteratively on the human-annotated seed set."
+  },
+  {
+   "id": 1,
+   "source": "LLM-as-a-Judge",
+   "relation": "uses",
+   "target": "production interaction set",
+   "verdict": "co_mention",
+   "reason": "Production interaction set is applied to curation judges, not to LLM-as-a-Judge."
+  },
+  {
+   "id": 2,
+   "source": "EARS",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "verdict": "supported",
+   "reason": "Pass rate rises to 78.9% with EARS fine-tuning, showing EARS measured by pass rate."
+  },
+  {
+   "id": 3,
+   "source": "EARS",
+   "relation": "improves_on",
+   "target": "prompt-only abstention",
+   "verdict": "supported",
+   "reason": "Pass rate rises from 70.5% (prompt-only) to 78.9% with EARS fine-tuning."
+  },
+  {
+   "id": 4,
+   "source": "EARS",
+   "relation": "measured_by",
+   "target": "semantic correctness",
+   "verdict": "supported",
+   "reason": "Semantic correctness rises from 61.9% to 82.7% for EARS gains."
+  },
+  {
+   "id": 5,
+   "source": "EARS",
+   "relation": "contrasts_with",
+   "target": "inference-time judge gating",
+   "verdict": "supported",
+   "reason": "Inference-time gating cost is set against EARS one-time offline cost."
+  },
+  {
+   "id": 6,
+   "source": "inference-time judge gating",
+   "relation": "uses",
+   "target": "gemini-2.5-flash",
+   "verdict": "supported",
+   "reason": "Quote states inference-time gating uses a single gemini-2.5-flash judge."
+  }
+ ]
+}

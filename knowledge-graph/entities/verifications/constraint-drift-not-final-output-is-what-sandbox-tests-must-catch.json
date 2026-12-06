@@ -1,0 +1,70 @@
+{
+ "note": "constraint-drift-not-final-output-is-what-sandbox-tests-must-catch",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1178,
+ "completion_tokens": 915,
+ "reasoning_tokens": 638,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.4,
+ "completion_tokens_all": 915,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Redundant multi-agent designs",
+   "relation": "depends_on",
+   "target": "Sandboxed evaluation",
+   "verdict": "supported",
+   "reason": "Quote says designs need sandboxed evaluation before deployment."
+  },
+  {
+   "id": 1,
+   "source": "Output-only filtering",
+   "relation": "contrasts_with",
+   "target": "Transition-level governance",
+   "verdict": "supported",
+   "reason": "Quote contrasts output-only filtering with transition-level governance via \"whereas\"."
+  },
+  {
+   "id": 2,
+   "source": "Output-only filtering",
+   "relation": "evaluated_on",
+   "target": "AgentLeak",
+   "verdict": "supported",
+   "reason": "Quote places output-only filtering results in an AgentLeak replay."
+  },
+  {
+   "id": 3,
+   "source": "Transition-level governance",
+   "relation": "evaluated_on",
+   "target": "AgentLeak",
+   "verdict": "supported",
+   "reason": "Quote reports transition-level governance results within the AgentLeak replay."
+  },
+  {
+   "id": 4,
+   "source": "Output-only filtering",
+   "relation": "measured_by",
+   "target": "Exposure",
+   "verdict": "supported",
+   "reason": "Quote reports output-only filtering by final-output exposure."
+  },
+  {
+   "id": 5,
+   "source": "Transition-level governance",
+   "relation": "measured_by",
+   "target": "Admission rate",
+   "verdict": "supported",
+   "reason": "Quote reports transition-level governance at 0.983 admission rate."
+  },
+  {
+   "id": 6,
+   "source": "Transition-level governance",
+   "relation": "measured_by",
+   "target": "Utility",
+   "verdict": "supported",
+   "reason": "Quote reports transition-level governance at 0.980 utility."
+  }
+ ]
+}

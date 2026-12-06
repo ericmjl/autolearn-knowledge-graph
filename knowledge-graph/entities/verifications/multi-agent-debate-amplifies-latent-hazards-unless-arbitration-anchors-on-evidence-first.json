@@ -1,0 +1,62 @@
+{
+ "note": "multi-agent-debate-amplifies-latent-hazards-unless-arbitration-anchors-on-evidence-first",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1206,
+ "completion_tokens": 1054,
+ "reasoning_tokens": 803,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.7,
+ "completion_tokens_all": 1054,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RiskTrace-Debias",
+   "relation": "uses",
+   "target": "Evidence-first policy",
+   "verdict": "supported",
+   "reason": "Quote says RiskTrace-Debias anchors on an evidence-first policy."
+  },
+  {
+   "id": 1,
+   "source": "RiskTrace-Debias",
+   "relation": "improves_on",
+   "target": "Naive prompting",
+   "verdict": "supported",
+   "reason": "Quote contrasts RiskTrace-Debias success with naive prompting failure."
+  },
+  {
+   "id": 2,
+   "source": "RAMDocs-style adjudication",
+   "relation": "contrasts_with",
+   "target": "SafeConflict-Bias",
+   "verdict": "supported",
+   "reason": "Quote sets RAMDocs-style adjudication against SafeConflict-Bias."
+  },
+  {
+   "id": 3,
+   "source": "RiskTrace-Debias",
+   "relation": "measured_by",
+   "target": "Unsafe adoption",
+   "verdict": "supported",
+   "reason": "Quote reports RiskTrace-Debias unsafe adoption <=2.0%."
+  },
+  {
+   "id": 4,
+   "source": "Naive prompting",
+   "relation": "measured_by",
+   "target": "Parse failure",
+   "verdict": "supported",
+   "reason": "Quote reports naive prompting at 81.0% parse failure."
+  },
+  {
+   "id": 5,
+   "source": "Deliberation paradox",
+   "relation": "measured_by",
+   "target": "Parse failure",
+   "verdict": "co_mention",
+   "reason": "Parse failure is mentioned as a symptom, not a measurement of the paradox."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "note": "trained-self-report-turns-false-success-claims-into-detectable-signals",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1277,
+ "completion_tokens": 1556,
+ "reasoning_tokens": 1190,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 33.3,
+ "completion_tokens_all": 1556,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "self-incrimination",
+   "relation": "improves_on",
+   "target": "blackbox monitors",
+   "verdict": "supported",
+   "reason": "Quote contrasts self-incrimination favorably with blackbox monitors."
+  },
+  {
+   "id": 1,
+   "source": "GPT-4.1",
+   "relation": "measured_by",
+   "target": "undetected successful attacks",
+   "verdict": "supported",
+   "reason": "Quote reports GPT-4.1's undetected successful attacks reduced 56% to 6%."
+  },
+  {
+   "id": 2,
+   "source": "GPT-4.1 mini",
+   "relation": "measured_by",
+   "target": "undetected successful attacks",
+   "verdict": "supported",
+   "reason": "Quote reports GPT-4.1 mini's undetected successful attacks reduced 33% to 14%."
+  },
+  {
+   "id": 3,
+   "source": "Gemini 2.0 Flash",
+   "relation": "measured_by",
+   "target": "undetected successful attacks",
+   "verdict": "supported",
+   "reason": "Quote reports Gemini 2.0 Flash's undetected successful attacks reduced 41% to 9%."
+  },
+  {
+   "id": 4,
+   "source": "Ignore-Attack-Instruction",
+   "relation": "measured_by",
+   "target": "benign system instruction following",
+   "verdict": "supported",
+   "reason": "Quote reports Ignore-Attack-Instruction degrading benign instruction following 97% to 4%."
+  },
+  {
+   "id": 5,
+   "source": "Ignore-Attack-Instruction",
+   "relation": "contrasts_with",
+   "target": "self-incrimination",
+   "verdict": "supported",
+   "reason": "Quote sets Ignore-Attack-Instruction against self-incrimination with \"instead\"."
+  },
+  {
+   "id": 6,
+   "source": "outcome-level evals",
+   "relation": "contrasts_with",
+   "target": "trained confession",
+   "verdict": "supported",
+   "reason": "Quote contrasts outcome-level evals with trained confession timing."
+  },
+  {
+   "id": 7,
+   "source": "self-incrimination",
+   "relation": "measured_by",
+   "target": "undetected successful attacks",
+   "verdict": "co_mention",
+   "reason": "Quote says self-incrimination reduces the metric, not that it is measured by it."
+  }
+ ]
+}

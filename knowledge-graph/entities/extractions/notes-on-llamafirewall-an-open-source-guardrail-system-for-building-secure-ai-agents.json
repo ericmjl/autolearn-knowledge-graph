@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-llamafirewall-an-open-source-guardrail-system-for-building-secure-ai-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0f4a3bb1a56f078f",
+ "extracted_at": "2026-12-05T15:12:55-05:00",
+ "prompt_tokens": 1561,
+ "completion_tokens": 3427,
+ "reasoning_tokens": 2435,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 272.7,
+ "completion_tokens_all": 15427,
+ "entities": [
+  {
+   "name": "LlamaFirewall",
+   "type": "Tool",
+   "quote": "Their answer is LlamaFirewall, an open-source security-focused guardrail framework that serves as a final layer of defense, combining three guardrails (PromptGuard 2, Agent Alignment Checks, and CodeShield) plus easy-to-use customizable scanners."
+  },
+  {
+   "name": "PromptGuard 2",
+   "type": "Tool",
+   "quote": "PromptGuard 2, a universal jailbreak detector that demonstrates clear state of the art performance"
+  },
+  {
+   "name": "Agent Alignment Checks",
+   "type": "Method",
+   "quote": "Agent Alignment Checks, a chain-of-thought auditor that inspects agent reasoning for prompt injection and goal misalignment"
+  },
+  {
+   "name": "CodeShield",
+   "type": "Tool",
+   "quote": "CodeShield, an online static analysis engine that is both fast and extensible, aimed at preventing the generation of insecure or dangerous code by coding agents."
+  },
+  {
+   "name": "customizable scanners",
+   "type": "Tool",
+   "quote": "Easy-to-use customizable scanners make it possible for any developer who can write a regular expression or an LLM prompt to quickly update an agent's security guardrails."
+  },
+  {
+   "name": "chain-of-thought",
+   "type": "Method",
+   "quote": "Agent Alignment Checks, a chain-of-thought auditor that inspects agent reasoning for prompt injection and goal misalignment"
+  },
+  {
+   "name": "autonomous agents",
+   "type": "Concept",
+   "quote": "LLMs have evolved from simple chatbots into autonomous agents capable of performing complex tasks such as editing production code, orchestrating workflows, and taking higher-stakes actions based on untrusted inputs like webpages and emails."
+  },
+  {
+   "name": "prompt injection",
+   "type": "Concept",
+   "quote": "The framework mitigates risks such as prompt injection, agent misalignment, and insecure code risks through three guardrails"
+  }
+ ],
+ "relations": [
+  {
+   "source": "PromptGuard 2",
+   "relation": "part_of",
+   "target": "LlamaFirewall",
+   "quote": "Their answer is LlamaFirewall, an open-source security-focused guardrail framework that serves as a final layer of defense, combining three guardrails (PromptGuard 2, Agent Alignment Checks, and CodeShield) plus easy-to-use customizable scanners.",
+   "verifier": "supported",
+   "verifier_reason": "LlamaFirewall combines PromptGuard 2 as one of three guardrails."
+  },
+  {
+   "source": "Agent Alignment Checks",
+   "relation": "part_of",
+   "target": "LlamaFirewall",
+   "quote": "Their answer is LlamaFirewall, an open-source security-focused guardrail framework that serves as a final layer of defense, combining three guardrails (PromptGuard 2, Agent Alignment Checks, and CodeShield) plus easy-to-use customizable scanners.",
+   "verifier": "supported",
+   "verifier_reason": "LlamaFirewall combines Agent Alignment Checks as one of three guardrails."
+  },
+  {
+   "source": "CodeShield",
+   "relation": "part_of",
+   "target": "LlamaFirewall",
+   "quote": "Their answer is LlamaFirewall, an open-source security-focused guardrail framework that serves as a final layer of defense, combining three guardrails (PromptGuard 2, Agent Alignment Checks, and CodeShield) plus easy-to-use customizable scanners.",
+   "verifier": "supported",
+   "verifier_reason": "LlamaFirewall combines CodeShield as one of three guardrails."
+  },
+  {
+   "source": "customizable scanners",
+   "relation": "part_of",
+   "target": "LlamaFirewall",
+   "quote": "Their answer is LlamaFirewall, an open-source security-focused guardrail framework that serves as a final layer of defense, combining three guardrails (PromptGuard 2, Agent Alignment Checks, and CodeShield) plus easy-to-use customizable scanners.",
+   "verifier": "supported",
+   "verifier_reason": "LlamaFirewall includes easy-to-use customizable scanners."
+  },
+  {
+   "source": "Agent Alignment Checks",
+   "relation": "uses",
+   "target": "chain-of-thought",
+   "quote": "Agent Alignment Checks, a chain-of-thought auditor that inspects agent reasoning for prompt injection and goal misalignment",
+   "verifier": "supported",
+   "verifier_reason": "Agent Alignment Checks is described as a chain-of-thought auditor.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

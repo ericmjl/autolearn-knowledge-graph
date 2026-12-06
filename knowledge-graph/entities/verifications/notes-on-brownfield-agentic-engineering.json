@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-brownfield-agentic-engineering",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 960,
+ "completion_tokens": 805,
+ "reasoning_tokens": 643,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.0,
+ "completion_tokens_all": 805,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "zones",
+   "relation": "depends_on",
+   "target": "blast radius",
+   "verdict": "supported",
+   "reason": "Zones are drawn by blast radius and test quality."
+  },
+  {
+   "id": 1,
+   "source": "zones",
+   "relation": "depends_on",
+   "target": "characterization tests",
+   "verdict": "supported",
+   "reason": "Yellow zones require characterization tests first."
+  },
+  {
+   "id": 2,
+   "source": "migration",
+   "relation": "evaluated_on",
+   "target": "SWE Refactor Bench",
+   "verdict": "co_mention",
+   "reason": "Benchmark mentions agent runs passing migration audit, not migration evaluated on it."
+  },
+  {
+   "id": 3,
+   "source": "visible price",
+   "relation": "measured_by",
+   "target": "lead time",
+   "verdict": "co_mention",
+   "reason": "Lead time is listed as a tracked metric, not a measure of visible price."
+  }
+ ]
+}

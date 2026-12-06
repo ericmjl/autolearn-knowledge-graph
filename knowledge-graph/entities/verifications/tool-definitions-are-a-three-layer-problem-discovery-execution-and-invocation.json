@@ -1,0 +1,94 @@
+{
+ "note": "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1506,
+ "completion_tokens": 1802,
+ "reasoning_tokens": 1395,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.4,
+ "completion_tokens_all": 1802,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Tool Search Tool",
+   "relation": "evaluated_on",
+   "target": "MCP evaluation",
+   "verdict": "supported",
+   "reason": "Quote says Tool Search Tool improves MCP evaluation accuracy."
+  },
+  {
+   "id": 1,
+   "source": "Programmatic Tool Calling",
+   "relation": "evaluated_on",
+   "target": "GIA benchmarks",
+   "verdict": "supported",
+   "reason": "Quote says Programmatic Tool Calling improves GIA benchmarks."
+  },
+  {
+   "id": 2,
+   "source": "Tool Use Examples",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote says Tool Use Examples push accuracy from 72% to 90%."
+  },
+  {
+   "id": 3,
+   "source": "Opus 4",
+   "relation": "evaluated_on",
+   "target": "MCP evaluation",
+   "verdict": "supported",
+   "reason": "Quote ties Opus 4 to MCP evaluation accuracy (49% to 74%)."
+  },
+  {
+   "id": 4,
+   "source": "Opus 4.5",
+   "relation": "evaluated_on",
+   "target": "MCP evaluation",
+   "verdict": "supported",
+   "reason": "Quote ties Opus 4.5 to MCP evaluation accuracy (79.5% to 88.1%)."
+  },
+  {
+   "id": 5,
+   "source": "MCP evaluation",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote explicitly says MCP evaluation accuracy."
+  },
+  {
+   "id": 6,
+   "source": "Tool Use Examples",
+   "relation": "contrasts_with",
+   "target": "JSON schemas",
+   "verdict": "supported",
+   "reason": "Quote contrasts Tool Use Examples with JSON schemas' limits."
+  },
+  {
+   "id": 7,
+   "source": "Opus 4",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote gives Opus 4 accuracy figures under MCP evaluation."
+  },
+  {
+   "id": 8,
+   "source": "Opus 4.5",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote gives Opus 4.5 accuracy figures under MCP evaluation."
+  },
+  {
+   "id": 9,
+   "source": "Tool Search Tool",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "co_mention",
+   "reason": "Accuracy is MCP evaluation's metric, not Tool Search Tool's own score."
+  }
+ ]
+}

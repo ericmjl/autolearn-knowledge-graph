@@ -1,0 +1,46 @@
+{
+ "note": "a-failure-mode-taxonomy-is-a-living-threat-modeling-tool-not-a-static-checklist",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1062,
+ "completion_tokens": 915,
+ "reasoning_tokens": 751,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.2,
+ "completion_tokens_all": 915,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "failure-mode taxonomy",
+   "relation": "depends_on",
+   "target": "live operational evidence",
+   "verdict": "supported",
+   "reason": "Quote says taxonomy survives drift only when refreshed against live operational evidence."
+  },
+  {
+   "id": 1,
+   "source": "v1.0 taxonomy",
+   "relation": "proposed_by",
+   "target": "Microsoft",
+   "verdict": "supported",
+   "reason": "Quote attributes the v1.0 taxonomy to Microsoft and describes its origin."
+  },
+  {
+   "id": 2,
+   "source": "living taxonomy",
+   "relation": "contrasts_with",
+   "target": "frozen taxonomy",
+   "verdict": "supported",
+   "reason": "Quote sets frozen and living taxonomies against each other."
+  },
+  {
+   "id": 3,
+   "source": "Updating the taxonomy of failure modes in agentic AI systems",
+   "relation": "proposed_by",
+   "target": "Microsoft",
+   "verdict": "supported",
+   "reason": "Quote is a Microsoft Security Blog article on updating the taxonomy."
+  }
+ ]
+}

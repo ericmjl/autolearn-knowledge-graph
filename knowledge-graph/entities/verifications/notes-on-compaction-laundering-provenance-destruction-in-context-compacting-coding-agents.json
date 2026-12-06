@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1316,
+ "completion_tokens": 749,
+ "reasoning_tokens": 419,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.0,
+ "completion_tokens_all": 749,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "code-level provenance check",
+   "relation": "contrasts_with",
+   "target": "naive substring version",
+   "verdict": "supported",
+   "reason": "Quote explicitly evaluates the check against the naive substring version."
+  },
+  {
+   "id": 1,
+   "source": "code-level provenance check",
+   "relation": "improves_on",
+   "target": "in-prompt anti-injection rule",
+   "verdict": "supported",
+   "reason": "77% catch rate vs 13-25% for in-prompt rule shows improvement."
+  },
+  {
+   "id": 2,
+   "source": "code-level provenance check",
+   "relation": "improves_on",
+   "target": "published classifiers",
+   "verdict": "supported",
+   "reason": "77% catch rate vs 42% at best for published classifiers."
+  },
+  {
+   "id": 3,
+   "source": "pi",
+   "relation": "contrasts_with",
+   "target": "Codex",
+   "verdict": "supported",
+   "reason": "pi (flattening) vs Codex (role-typed) set against each other."
+  },
+  {
+   "id": 4,
+   "source": "flattening harnesses",
+   "relation": "contrasts_with",
+   "target": "role-typed harnesses",
+   "verdict": "supported",
+   "reason": "Quote contrasts flattening (87-100%) vs role-typed (0%) harnesses."
+  },
+  {
+   "id": 5,
+   "source": "code-level provenance check",
+   "relation": "improves_on",
+   "target": "prompt rules",
+   "verdict": "supported",
+   "reason": "Quote states the check outperforms prompt rules."
+  },
+  {
+   "id": 6,
+   "source": "role-typed serialization",
+   "relation": "contrasts_with",
+   "target": "Escaping the role labels",
+   "verdict": "supported",
+   "reason": "Escaping vs role-typed serialization presented as alternatives."
+  },
+  {
+   "id": 7,
+   "source": "OWASP",
+   "relation": "uses",
+   "target": "provenance",
+   "verdict": "supported",
+   "reason": "OWASP guidance attaches provenance to every memory write."
+  }
+ ]
+}

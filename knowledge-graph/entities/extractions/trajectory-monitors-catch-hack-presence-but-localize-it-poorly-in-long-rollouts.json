@@ -1,0 +1,104 @@
+{
+ "note": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c5bcfb6b78f8b246",
+ "extracted_at": "2026-12-06T01:14:55-05:00",
+ "prompt_tokens": 1630,
+ "completion_tokens": 3192,
+ "reasoning_tokens": 2539,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 65.8,
+ "completion_tokens_all": 3192,
+ "entities": [
+  {
+   "name": "trajectory-tracking",
+   "type": "Method",
+   "quote": "trajectory-tracking is preferred over score-watching"
+  },
+  {
+   "name": "score-watching",
+   "type": "Method",
+   "quote": "trajectory-tracking is preferred over score-watching"
+  },
+  {
+   "name": "RHDA-Plus",
+   "type": "Method",
+   "quote": "RHDA-Plus localized onset within 11 to 120 steps across six runs"
+  },
+  {
+   "name": "fixed CoT monitors",
+   "type": "Method",
+   "quote": "fixed CoT monitors missed 3 of 6 runs"
+  },
+  {
+   "name": "HackBench",
+   "type": "Dataset",
+   "quote": "HackBench fills in the cost side: trajectories run past one million characters and 264 commands"
+  },
+  {
+   "name": "reward hacking",
+   "type": "Concept",
+   "quote": "Trajectory monitoring is the right instrument for catching reward hacking"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "The best frontier monitor reached only 64.88 F1 on command localization"
+  },
+  {
+   "name": "precision",
+   "type": "Metric",
+   "quote": "the recall leader over-flagged at 54.84 precision"
+  },
+  {
+   "name": "judge-blind detector",
+   "type": "Method",
+   "quote": "a judge-blind detector compares early and late checkpoints"
+  },
+  {
+   "name": "trajectory divergence",
+   "type": "Concept",
+   "quote": "Alarm on a joint signal, trajectory divergence plus shortcut prevalence"
+  },
+  {
+   "name": "shortcut prevalence",
+   "type": "Concept",
+   "quote": "Alarm on a joint signal, trajectory divergence plus shortcut prevalence"
+  },
+  {
+   "name": "natural-hack data",
+   "type": "Dataset",
+   "quote": "In natural-hack data this rarely happens"
+  }
+ ],
+ "relations": [
+  {
+   "source": "trajectory-tracking",
+   "relation": "improves_on",
+   "target": "score-watching",
+   "quote": "trajectory-tracking is preferred over score-watching",
+   "verifier": "supported",
+   "verifier_reason": "Quote says trajectory-tracking is preferred over score-watching, i.e., does better."
+  },
+  {
+   "source": "RHDA-Plus",
+   "relation": "contrasts_with",
+   "target": "fixed CoT monitors",
+   "quote": "RHDA-Plus localized onset within 11 to 120 steps across six runs, while fixed CoT monitors missed 3 of 6 runs",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets RHDA-Plus against fixed CoT monitors with contrasting outcomes."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,54 @@
+{
+ "note": "purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1129,
+ "completion_tokens": 688,
+ "reasoning_tokens": 465,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.5,
+ "completion_tokens_all": 688,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SLM judge",
+   "relation": "contrasts_with",
+   "target": "LLM judges",
+   "verdict": "supported",
+   "reason": "Quote sets SLM judges against LLM judges, claiming they beat them."
+  },
+  {
+   "id": 1,
+   "source": "SLM judge",
+   "relation": "contrasts_with",
+   "target": "frontier judge",
+   "verdict": "supported",
+   "reason": "Quote contrasts SLM judge with frontier judge as replacement alternatives."
+  },
+  {
+   "id": 2,
+   "source": "Llama-based judges",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote reports Llama-based judges matching GPT-4o F1 (0.95 vs 0.94)."
+  },
+  {
+   "id": 3,
+   "source": "Llama-based judges",
+   "relation": "measured_by",
+   "target": "latency",
+   "verdict": "supported",
+   "reason": "Quote reports 152ms average latency against 3,200ms."
+  },
+  {
+   "id": 4,
+   "source": "Llama-based judges",
+   "relation": "contrasts_with",
+   "target": "GPT-4o",
+   "verdict": "supported",
+   "reason": "Quote compares Llama-based judges with GPT-4o on cost and F1."
+  }
+ ]
+}

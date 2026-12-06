@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-multi-agent-system-wikipedia",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 965,
+ "completion_tokens": 395,
+ "reasoning_tokens": 266,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.7,
+ "completion_tokens_all": 395,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Multi-agent systems",
+   "relation": "contrasts_with",
+   "target": "monolithic system",
+   "verdict": "supported",
+   "reason": "Quote sets multi-agent systems against monolithic systems as alternatives."
+  },
+  {
+   "id": 1,
+   "source": "LLM-based MAS",
+   "relation": "improves_on",
+   "target": "Multi-agent systems",
+   "verdict": "supported",
+   "reason": "Quote says LLM-based MAS extend multi-agent systems with more sophisticated coordination."
+  },
+  {
+   "id": 2,
+   "source": "Contract Net Protocol",
+   "relation": "contrasts_with",
+   "target": "LLM agents",
+   "verdict": "supported",
+   "reason": "Quote contrasts deterministic Contract Net Protocol with unstructured LLM-agent interaction."
+  }
+ ]
+}

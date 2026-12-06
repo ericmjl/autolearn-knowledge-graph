@@ -1,0 +1,147 @@
+{
+ "note": "notes-on-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f73798d1f6ec9193",
+ "extracted_at": "2026-12-04T11:11:08-05:00",
+ "prompt_tokens": 1633,
+ "completion_tokens": 5956,
+ "reasoning_tokens": 4779,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 247.0,
+ "completion_tokens_all": 17956,
+ "entities": [
+  {
+   "name": "dbt-llm-evals",
+   "type": "Tool",
+   "quote": "dbt-llm-evals is a warehouse-native dbt package that evaluates LLM outputs inside the data warehouse with an LLM-as-a-Judge framework and drift monitoring."
+  },
+  {
+   "name": "LLM-as-a-Judge",
+   "type": "Method",
+   "quote": "It scores outputs with an LLM-as-a-Judge against baseline examples.**"
+  },
+  {
+   "name": "Snowflake Cortex",
+   "type": "Tool",
+   "quote": "using warehouse-native AI functions (Snowflake Cortex, BigQuery Vertex AI, Databricks AI Functions)"
+  },
+  {
+   "name": "BigQuery Vertex AI",
+   "type": "Tool",
+   "quote": "using warehouse-native AI functions (Snowflake Cortex, BigQuery Vertex AI, Databricks AI Functions)"
+  },
+  {
+   "name": "Databricks AI Functions",
+   "type": "Tool",
+   "quote": "using warehouse-native AI functions (Snowflake Cortex, BigQuery Vertex AI, Databricks AI Functions)"
+  },
+  {
+   "name": "drift monitoring",
+   "type": "Concept",
+   "quote": "with an LLM-as-a-Judge framework and drift monitoring"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "scores across criteria such as accuracy, relevance, tone, completeness and consistency"
+  },
+  {
+   "name": "baseline examples",
+   "type": "Concept",
+   "quote": "It scores outputs with an LLM-as-a-Judge against baseline examples.**"
+  },
+  {
+   "name": "llm_evals_pass_threshold",
+   "type": "Concept",
+   "quote": "The default llm_evals_pass_threshold is 7 (score >= 7 is pass)"
+  },
+  {
+   "name": "llm_evals_sampling_rate",
+   "type": "Concept",
+   "quote": "Default llm_evals_sampling_rate is 0.1 (10% of outputs)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "dbt-llm-evals",
+   "relation": "uses",
+   "target": "LLM-as-a-Judge",
+   "quote": "dbt-llm-evals is a warehouse-native dbt package that evaluates LLM outputs inside the data warehouse with an LLM-as-a-Judge framework and drift monitoring.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says it evaluates outputs \"with an LLM-as-a-Judge framework\".",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "dbt-llm-evals",
+   "relation": "uses",
+   "target": "Snowflake Cortex",
+   "quote": "dbt-llm-evals runs LLM evaluation inside the data warehouse.** The package evaluates AI-generated content directly in dbt projects using warehouse-native AI functions (Snowflake Cortex, BigQuery Vertex AI, Databricks AI Functions)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Snowflake Cortex among warehouse-native AI functions used.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "dbt-llm-evals",
+   "relation": "uses",
+   "target": "BigQuery Vertex AI",
+   "quote": "dbt-llm-evals runs LLM evaluation inside the data warehouse.** The package evaluates AI-generated content directly in dbt projects using warehouse-native AI functions (Snowflake Cortex, BigQuery Vertex AI, Databricks AI Functions)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists BigQuery Vertex AI among warehouse-native AI functions used.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "dbt-llm-evals",
+   "relation": "uses",
+   "target": "Databricks AI Functions",
+   "quote": "dbt-llm-evals runs LLM evaluation inside the data warehouse.** The package evaluates AI-generated content directly in dbt projects using warehouse-native AI functions (Snowflake Cortex, BigQuery Vertex AI, Databricks AI Functions)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Databricks AI Functions among warehouse-native AI functions used.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "dbt-llm-evals",
+   "relation": "uses",
+   "target": "drift monitoring",
+   "quote": "dbt-llm-evals is a warehouse-native dbt package that evaluates LLM outputs inside the data warehouse with an LLM-as-a-Judge framework and drift monitoring.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says package evaluates outputs \"with ... drift monitoring\".",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LLM-as-a-Judge",
+   "relation": "uses",
+   "target": "baseline examples",
+   "quote": "It scores outputs with an LLM-as-a-Judge against baseline examples.**",
+   "verifier": "supported",
+   "verifier_reason": "Quote says outputs are scored \"against baseline examples\".",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "LLM-as-a-Judge",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "It scores outputs with an LLM-as-a-Judge against baseline examples.** A judge model receives the original prompt, input data, and AI-generated output, compares against baseline examples of good outputs, and scores across criteria such as accuracy, relevance, tone, completeness and consistency on a 1-10 scale with detailed reasoning.",
+   "verifier": "co_mention",
+   "verifier_reason": "Accuracy is a criterion the judge scores, not a metric measuring the judge."
+  }
+ ]
+}

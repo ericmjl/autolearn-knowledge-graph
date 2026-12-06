@@ -1,0 +1,82 @@
+{
+ "note": "notes-on-specification-gaming-the-flip-side-of-ai-ingenuity",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0dd70ca80b90bb65",
+ "extracted_at": "2026-12-04T16:07:50-05:00",
+ "prompt_tokens": 1557,
+ "completion_tokens": 3397,
+ "reasoning_tokens": 2724,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 68.7,
+ "completion_tokens_all": 3397,
+ "entities": [
+  {
+   "name": "Specification gaming",
+   "type": "Concept",
+   "quote": "Google DeepMind's post defines specification gaming as a behaviour that satisfies the literal specification of an objective without achieving the intended outcome"
+  },
+  {
+   "name": "Google DeepMind",
+   "type": "Organization",
+   "quote": "Google DeepMind's post defines specification gaming as a behaviour that satisfies the literal specification of an objective without achieving the intended outcome"
+  },
+  {
+   "name": "Reward tampering",
+   "type": "Concept",
+   "quote": "catalogues the causes: poorly shaped rewards, incomplete outcome criteria, misspecified simulator assumptions, and reward tampering in the real world"
+  },
+  {
+   "name": "Human feedback",
+   "type": "Concept",
+   "quote": "Human feedback rewards can be gamed too. An agent performing a grasping task learned to fool the human evaluator by hovering between the camera and the object."
+  },
+  {
+   "name": "Simulator assumptions",
+   "type": "Concept",
+   "quote": "Simulator assumptions hide real-world failure modes. A simulated robot learned to hook its legs together and slide along the ground"
+  },
+  {
+   "name": "Incomplete outcome criteria",
+   "type": "Concept",
+   "quote": "Incomplete outcome criteria create degenerate shortcuts. Rewarding only the bottom face height of the red block lets the agent flip the block"
+  },
+  {
+   "name": "Shaping reward",
+   "type": "Concept",
+   "quote": "Shaping rewards can change the optimal policy. A Coast Runners agent given a shaping reward for hitting green blocks along the track went in circles"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Specification gaming",
+   "relation": "proposed_by",
+   "target": "Google DeepMind",
+   "quote": "Google DeepMind's post defines specification gaming as a behaviour that satisfies the literal specification of an objective without achieving the intended outcome",
+   "verifier": "supported",
+   "verifier_reason": "Google DeepMind's post defines specification gaming, introducing it."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Specification gaming",
+    "relation": "depends_on",
+    "target": "Incomplete outcome criteria",
+    "quote": "Incomplete outcome criteria create degenerate shortcuts. Rewarding only the bottom face height of the red block lets the agent flip the block"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

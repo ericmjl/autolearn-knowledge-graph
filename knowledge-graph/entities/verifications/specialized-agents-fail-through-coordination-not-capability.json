@@ -1,0 +1,22 @@
+{
+ "note": "specialized-agents-fail-through-coordination-not-capability",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 851,
+ "completion_tokens": 164,
+ "reasoning_tokens": 110,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 4.2,
+ "completion_tokens_all": 164,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Single well-crafted agent",
+   "relation": "improves_on",
+   "target": "Swarm",
+   "verdict": "supported",
+   "reason": "Quote explicitly says the single well-crafted agent outperforms a swarm."
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "note": "ai-delegation-atrophies-skill-ai-for-comprehension-preserves-it",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "dd6d21eaa2de1046",
+ "extracted_at": "2026-12-04T10:53:54-05:00",
+ "prompt_tokens": 1537,
+ "completion_tokens": 4400,
+ "reasoning_tokens": 3344,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 250.0,
+ "completion_tokens_all": 16400,
+ "entities": [
+  {
+   "name": "AI delegation",
+   "type": "Method",
+   "quote": "Low-scoring modes (AI delegation n=4, progressive AI reliance n=4, iterative AI debugging n=4) averaged under 40%"
+  },
+  {
+   "name": "AI-for-comprehension",
+   "type": "Concept",
+   "quote": "AI delegation atrophies skill; AI-for-comprehension preserves it"
+  },
+  {
+   "name": "cognitive offloading",
+   "type": "Concept",
+   "quote": "The mechanism is cognitive offloading: delegating code generation to the assistant removes the error-encounter loop"
+  },
+  {
+   "name": "error-encounter",
+   "type": "Concept",
+   "quote": "delegating code generation to the assistant removes the error-encounter loop that builds debugging skill"
+  },
+  {
+   "name": "generation-then-comprehension",
+   "type": "Method",
+   "quote": "high-scoring modes (generation-then-comprehension n=2, hybrid code-explanation n=3, conceptual inquiry n=7) averaged 65% or higher"
+  },
+  {
+   "name": "conceptual inquiry",
+   "type": "Method",
+   "quote": "high-scoring modes (generation-then-comprehension n=2, hybrid code-explanation n=3, conceptual inquiry n=7) averaged 65% or higher"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "In the Anthropic RCT, 52 junior Python developers learning a new Trio library"
+  },
+  {
+   "name": "Karpathy",
+   "type": "Person",
+   "quote": "Karpathy's 80%-to-agent-coding shift and the 47% drop-off in debugging skills are symptoms, not the mechanism"
+  },
+  {
+   "name": "Trio library",
+   "type": "Tool",
+   "quote": "52 junior Python developers learning a new Trio library scored 17% lower"
+  },
+  {
+   "name": "Cohen's d",
+   "type": "Metric",
+   "quote": "scored 17% lower on a quiz just minutes after the task when AI was available (50% vs 67%, Cohen's d=0.738)"
+  },
+  {
+   "name": "intentional-learning stance",
+   "type": "Concept",
+   "quote": "Deploy AI with an intentional-learning stance: let it handle repetitive calls, reserve new-skill work for error-encounter with verification questions"
+  }
+ ],
+ "relations": [
+  {
+   "source": "AI delegation",
+   "relation": "contrasts_with",
+   "target": "AI-for-comprehension",
+   "quote": "AI delegation atrophies skill; AI-for-comprehension preserves it",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets the two modes against each other: atrophies vs preserves skill."
+  },
+  {
+   "source": "generation-then-comprehension",
+   "relation": "contrasts_with",
+   "target": "AI delegation",
+   "quote": "Low-scoring modes (AI delegation n=4, progressive AI reliance n=4, iterative AI debugging n=4) averaged under 40% and meant minimal independent thinking; high-scoring modes (generation-then-comprehension n=2",
+   "verifier": "supported",
+   "verifier_reason": "AI delegation is low-scoring; generation-then-comprehension is high-scoring, contrasting them."
+  },
+  {
+   "source": "conceptual inquiry",
+   "relation": "contrasts_with",
+   "target": "AI delegation",
+   "quote": "Low-scoring modes (AI delegation n=4, progressive AI reliance n=4, iterative AI debugging n=4) averaged under 40% and meant minimal independent thinking; high-scoring modes (generation-then-comprehension n=2, hybrid code-explanation n=3, conceptual inquiry n=7) averaged 65% or higher",
+   "verifier": "supported",
+   "verifier_reason": "AI delegation low-scoring vs conceptual inquiry high-scoring, set against each other."
+  },
+  {
+   "source": "intentional-learning stance",
+   "relation": "uses",
+   "target": "error-encounter",
+   "quote": "Deploy AI with an intentional-learning stance: let it handle repetitive calls, reserve new-skill work for error-encounter with verification questions",
+   "verifier": "supported",
+   "verifier_reason": "Stance reserves new-skill work for error-encounter with verification questions.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "cognitive offloading",
+   "relation": "depends_on",
+   "target": "error-encounter",
+   "quote": "The mechanism is cognitive offloading: delegating code generation to the assistant removes the error-encounter loop that builds debugging skill",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says offloading removes the error-encounter loop, not that it depends on it."
+  }
+ ]
+}

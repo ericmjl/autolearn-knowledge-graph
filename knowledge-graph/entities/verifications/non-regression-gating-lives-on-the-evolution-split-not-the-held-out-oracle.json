@@ -1,0 +1,62 @@
+{
+ "note": "non-regression-gating-lives-on-the-evolution-split-not-the-held-out-oracle",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1078,
+ "completion_tokens": 873,
+ "reasoning_tokens": 618,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.0,
+ "completion_tokens_all": 873,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "non-regression gating",
+   "relation": "uses",
+   "target": "evolution split",
+   "verdict": "co_mention",
+   "reason": "\"Lives on\" indicates location, not active use of the split."
+  },
+  {
+   "id": 1,
+   "source": "non-regression gating",
+   "relation": "contrasts_with",
+   "target": "held-out oracle",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets non-regression gating against the held-out oracle."
+  },
+  {
+   "id": 2,
+   "source": "falsifiable contract",
+   "relation": "uses",
+   "target": "evolution split",
+   "verdict": "wrong_type",
+   "reason": "Contract is scored on the evolution split, i.e. evaluated_on, not uses."
+  },
+  {
+   "id": 3,
+   "source": "regret-guided gating",
+   "relation": "depends_on",
+   "target": "non-regression gate",
+   "verdict": "supported",
+   "reason": "Regret-guided gating ranks criteria under a non-regression gate."
+  },
+  {
+   "id": 4,
+   "source": "non-regression gate",
+   "relation": "contrasts_with",
+   "target": "fidelity judge",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts the gate with a fidelity judge."
+  },
+  {
+   "id": 5,
+   "source": "evolution split",
+   "relation": "contrasts_with",
+   "target": "held-out oracle",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts evolution split with held-out oracle."
+  }
+ ]
+}

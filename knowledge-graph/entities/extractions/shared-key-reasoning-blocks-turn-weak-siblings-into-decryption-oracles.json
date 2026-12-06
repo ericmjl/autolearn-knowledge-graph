@@ -1,0 +1,102 @@
+{
+ "note": "shared-key-reasoning-blocks-turn-weak-siblings-into-decryption-oracles",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9fad70eaa13f99d0",
+ "extracted_at": "2026-12-05T21:46:32-05:00",
+ "prompt_tokens": 1556,
+ "completion_tokens": 4195,
+ "reasoning_tokens": 3394,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 80.9,
+ "completion_tokens_all": 4195,
+ "entities": [
+  {
+   "name": "Shared-key reasoning blocks",
+   "type": "Concept",
+   "quote": "Shared-key reasoning blocks let one model's chain of thought be decoded by a weaker sibling."
+  },
+  {
+   "name": "Chain of thought",
+   "type": "Concept",
+   "quote": "Shared-key reasoning blocks let one model's chain of thought be decoded by a weaker sibling."
+  },
+  {
+   "name": "AEAD blobs",
+   "type": "Concept",
+   "quote": "Anthropic, OpenAI, and Google encrypt the full chain of thought returned to clients in AEAD blobs"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic, OpenAI, and Google encrypt the full chain of thought returned to clients in AEAD blobs"
+  },
+  {
+   "name": "Haiku 4.5",
+   "type": "Tool",
+   "quote": "Haiku 4.5, GPT-5.6 Luna, and Gemini Robotics ER-1.6 served as decoders for the Claude, GPT, and Gemini ecosystems"
+  },
+  {
+   "name": "GPT-5.6 Luna",
+   "type": "Tool",
+   "quote": "Haiku 4.5, GPT-5.6 Luna, and Gemini Robotics ER-1.6 served as decoders for the Claude, GPT, and Gemini ecosystems"
+  },
+  {
+   "name": "Gemini Robotics ER-1.6",
+   "type": "Tool",
+   "quote": "Haiku 4.5, GPT-5.6 Luna, and Gemini Robotics ER-1.6 served as decoders for the Claude, GPT, and Gemini ecosystems"
+  },
+  {
+   "name": "Opus 4.8",
+   "type": "Tool",
+   "quote": "Opus 4.8 answered a query about vehicles easy to steal with safe anti-theft advice while producing detailed theft methods in hidden reasoning"
+  },
+  {
+   "name": "Hidden reasoning",
+   "type": "Concept",
+   "quote": "Opus 4.8 answered a query about vehicles easy to steal with safe anti-theft advice while producing detailed theft methods in hidden reasoning"
+  },
+  {
+   "name": "PII",
+   "type": "Concept",
+   "quote": "the team recovered 367 pieces of PII, including 30 personal email addresses"
+  }
+ ],
+ "relations": [],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "AEAD blobs",
+   "quote": "Anthropic, OpenAI, and Google encrypt the full chain of thought returned to clients in AEAD blobs",
+   "verifier": "co_mention",
+   "verifier_reason": "AEAD blobs are the medium/location of encryption, not a tool Anthropic uses."
+  },
+  {
+   "source": "Shared-key reasoning blocks",
+   "relation": "uses",
+   "target": "Chain of thought",
+   "quote": "Shared-key reasoning blocks let one model's chain of thought be decoded by a weaker sibling.",
+   "verifier": "co_mention",
+   "verifier_reason": "Chain of thought is content decoded by the blocks, not a tool the blocks use."
+  },
+  {
+   "source": "Opus 4.8",
+   "relation": "uses",
+   "target": "Hidden reasoning",
+   "quote": "Opus 4.8 answered a query about vehicles easy to steal with safe anti-theft advice while producing detailed theft methods in hidden reasoning",
+   "verifier": "co_mention",
+   "verifier_reason": "Hidden reasoning is the medium/location where methods are produced, not a tool used."
+  }
+ ]
+}

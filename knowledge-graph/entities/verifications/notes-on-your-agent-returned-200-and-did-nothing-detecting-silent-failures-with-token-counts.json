@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 879,
+ "completion_tokens": 279,
+ "reasoning_tokens": 187,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 6.4,
+ "completion_tokens_all": 279,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Output token count",
+   "relation": "contrasts_with",
+   "target": "HTTP status",
+   "verdict": "supported",
+   "reason": "Quote sets output token count as independent of HTTP status, contrasting the two."
+  },
+  {
+   "id": 1,
+   "source": "Plain logging",
+   "relation": "contrasts_with",
+   "target": "token counts",
+   "verdict": "supported",
+   "reason": "Quote contrasts plain logging (misses failures) with token counts as metrics."
+  }
+ ]
+}

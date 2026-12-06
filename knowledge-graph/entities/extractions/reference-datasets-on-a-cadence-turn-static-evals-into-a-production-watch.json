@@ -1,0 +1,140 @@
+{
+ "note": "reference-datasets-on-a-cadence-turn-static-evals-into-a-production-watch",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1366a0874066d7ef",
+ "extracted_at": "2026-12-05T19:16:23-05:00",
+ "prompt_tokens": 1620,
+ "completion_tokens": 6437,
+ "reasoning_tokens": 5305,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 129.7,
+ "completion_tokens_all": 6437,
+ "entities": [
+  {
+   "name": "reference dataset",
+   "type": "Concept",
+   "quote": "A reference dataset keeps a small set of behavioral anchors, roughly 50 to 200 inputs spanning the most common query types, the highest-stakes outputs, and the known edge cases"
+  },
+  {
+   "name": "static golden sets",
+   "type": "Concept",
+   "quote": "Static golden sets catch regressions from deliberate, recent changes, but they cannot see provider updates, input drift, accumulated prompt edits, or context-window mismatch"
+  },
+  {
+   "name": "behavioral anchors",
+   "type": "Concept",
+   "quote": "Reference datasets of behavioral anchors turn evals from a one-time gate into a standing production watch"
+  },
+  {
+   "name": "behavioral fingerprinting",
+   "type": "Method",
+   "quote": "Behavioral fingerprinting captures the output length distribution, sentiment score distribution, confidence scores, entity extraction output, and semantic similarity to baseline outputs for each anchor"
+  },
+  {
+   "name": "drift alerting",
+   "type": "Method",
+   "quote": "Drift alerting compares those features against statistical thresholds for acceptable variance, and fires a drift event when behavior diverges in length, tone, semantic distance, or factual density, not just when a test fails"
+  },
+  {
+   "name": "regression linking",
+   "type": "Method",
+   "quote": "Regression linking triggers an immediate reference evaluation on every deployment that changes the prompt, model version, or context structure, and compares against the prior baseline"
+  },
+  {
+   "name": "Gartner",
+   "type": "Organization",
+   "quote": "Gartner's March 2026 analysis found 67% of monitored enterprise LLM deployments drifted within 90 days"
+  },
+  {
+   "name": "ZenML",
+   "type": "Organization",
+   "quote": "The ZenML recommendation-engine case showed inference cost climbing from $127/day at launch to $47,000/day within 14 weeks"
+  },
+  {
+   "name": "semantic similarity",
+   "type": "Metric",
+   "quote": "semantic similarity to baseline outputs for each anchor"
+  },
+  {
+   "name": "inference cost",
+   "type": "Metric",
+   "quote": "inference cost climbing from $127/day at launch to $47,000/day within 14 weeks"
+  },
+  {
+   "name": "token-length shift",
+   "type": "Concept",
+   "quote": "a token-length shift a reference dataset would have flagged on day three"
+  }
+ ],
+ "relations": [
+  {
+   "source": "reference dataset",
+   "relation": "uses",
+   "target": "behavioral anchors",
+   "quote": "A reference dataset keeps a small set of behavioral anchors, roughly 50 to 200 inputs spanning the most common query types, the highest-stakes outputs, and the known edge cases",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the reference dataset keeps behavioral anchors.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "drift alerting",
+   "relation": "uses",
+   "target": "behavioral fingerprinting",
+   "quote": "Behavioral fingerprinting captures the output length distribution, sentiment score distribution, confidence scores, entity extraction output, and semantic similarity to baseline outputs for each anchor. Drift alerting compares those features against statistical thresholds for acceptable variance",
+   "verifier": "supported",
+   "verifier_reason": "Drift alerting compares the fingerprinting features.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "ZenML",
+   "relation": "measured_by",
+   "target": "inference cost",
+   "quote": "The ZenML recommendation-engine case showed inference cost climbing from $127/day at launch to $47,000/day within 14 weeks",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports inference cost for the ZenML case."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "reference dataset",
+    "relation": "improves_on",
+    "target": "static golden sets",
+    "quote": "A reference dataset keeps a small set of behavioral anchors, roughly 50 to 200 inputs spanning the most common query types, the highest-stakes outputs, and the known edge cases, and re-evaluates them on a cadence against the baseline, tracking the shape of behavior rather than a pass or fail. Static golden sets catch regressions from deliberate, recent changes, but they cannot see provider updates, input drift, accumulated prompt edits, or context-window mismatch"
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "behavioral fingerprinting",
+   "relation": "uses",
+   "target": "semantic similarity",
+   "quote": "Behavioral fingerprinting captures the output length distribution, sentiment score distribution, confidence scores, entity extraction output, and semantic similarity to baseline outputs for each anchor",
+   "verifier": "supported",
+   "verifier_reason": "Quote says fingerprinting captures semantic similarity.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "reference dataset",
+   "relation": "uses",
+   "target": "token-length shift",
+   "quote": "a token-length shift a reference dataset would have flagged on day three",
+   "verifier": "co_mention",
+   "verifier_reason": "Reference dataset would flag token-length shift, not use it."
+  }
+ ]
+}

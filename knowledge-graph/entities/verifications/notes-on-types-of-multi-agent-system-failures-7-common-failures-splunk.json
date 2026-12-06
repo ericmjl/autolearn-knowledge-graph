@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 947,
+ "completion_tokens": 422,
+ "reasoning_tokens": 293,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.8,
+ "completion_tokens_all": 422,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Types of Multi-Agent System Failures: 7 Common Failures",
+   "relation": "proposed_by",
+   "target": "Splunk",
+   "verdict": "co_mention",
+   "reason": "Title mentions Splunk but does not assert introduction by it."
+  },
+  {
+   "id": 1,
+   "source": "Parallelism without independence",
+   "relation": "contrasts_with",
+   "target": "Sequential chains",
+   "verdict": "supported",
+   "reason": "Quote sets parallel execution against sequential chains with contrasting drawbacks."
+  },
+  {
+   "id": 2,
+   "source": "single agent",
+   "relation": "improves_on",
+   "target": "swarm",
+   "verdict": "supported",
+   "reason": "Quote states a well-crafted single agent outperforms a swarm."
+  }
+ ]
+}

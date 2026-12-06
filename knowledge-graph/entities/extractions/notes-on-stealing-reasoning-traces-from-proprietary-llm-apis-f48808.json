@@ -1,0 +1,195 @@
+{
+ "note": "notes-on-stealing-reasoning-traces-from-proprietary-llm-apis-f48808",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "6fe0c53f3fb5d9c4",
+ "extracted_at": "2026-12-05T11:51:35-05:00",
+ "seconds": 820.7,
+ "chunks": 4,
+ "chunk_errors": [
+  {
+   "chunk": 2,
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "completion_tokens_all": 32347,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Stealing Reasoning Traces from Proprietary LLM APIs",
+   "type": "Paper",
+   "quote": "Notes on: Stealing Reasoning Traces from Proprietary LLM APIs"
+  },
+  {
+   "name": "Reasoning Traces",
+   "type": "Concept",
+   "quote": "Stealing Reasoning Traces from Proprietary LLM APIs"
+  },
+  {
+   "name": "Proprietary LLM APIs",
+   "type": "Concept",
+   "quote": "Stealing Reasoning Traces from Proprietary LLM APIs"
+  },
+  {
+   "name": "encrypted reasoning blocks",
+   "type": "Concept",
+   "quote": "today's encrypted reasoning blocks are almost fully portable across sessions, users, and models within a provider's ecosystem"
+  },
+  {
+   "name": "scalable extraction attack",
+   "type": "Concept",
+   "quote": "which enables a scalable extraction attack"
+  },
+  {
+   "name": "Opus 4.8",
+   "type": "Tool",
+   "quote": "Opus 4.8 traces decoded via Haiku 4.5"
+  },
+  {
+   "name": "Haiku 4.5",
+   "type": "Tool",
+   "quote": "Opus 4.8 traces decoded via Haiku 4.5"
+  },
+  {
+   "name": "distillation of proprietary reasoning",
+   "type": "Concept",
+   "quote": "distillation of proprietary reasoning (e.g., Opus 4.8 traces decoded via Haiku 4.5)"
+  },
+  {
+   "name": "secret extraction from publicly shared traces",
+   "type": "Concept",
+   "quote": "secret extraction from publicly shared traces (367 PII artifacts and 182 credentials recovered from 315,320 decoded blocks)"
+  },
+  {
+   "name": "invisible prompt injection through poisoned reasoning blocks",
+   "type": "Concept",
+   "quote": "invisible prompt injection through poisoned reasoning blocks"
+  },
+  {
+   "name": "poisoned reasoning blocks",
+   "type": "Concept",
+   "quote": "invisible prompt injection through poisoned reasoning blocks"
+  },
+  {
+   "name": "targeted refusal training",
+   "type": "Method",
+   "quote": "model-level (targeted refusal training) mitigations"
+  },
+  {
+   "name": "Mitigation",
+   "type": "Concept",
+   "quote": "Mitigation requires binding, stateful traces, and gateways that enforce cross-model isolation."
+  },
+  {
+   "name": "stateful traces",
+   "type": "Concept",
+   "quote": "Mitigation requires binding, stateful traces, and gateways that enforce cross-model isolation."
+  },
+  {
+   "name": "gateways",
+   "type": "Tool",
+   "quote": "rejecting cross-model replay in API gateways"
+  },
+  {
+   "name": "cross-model isolation",
+   "type": "Concept",
+   "quote": "gateways that enforce cross-model isolation"
+  },
+  {
+   "name": "cross-model replay",
+   "type": "Concept",
+   "quote": "rejecting cross-model replay in API gateways"
+  },
+  {
+   "name": "AEAD envelope",
+   "type": "Concept",
+   "quote": "embedding user/session/conversation markers in the AEAD envelope and MAC"
+  },
+  {
+   "name": "provider-side revocation",
+   "type": "Concept",
+   "quote": "rejecting cross-model replay in API gateways, provider-side revocation, and targeted refusal training in weaker models"
+  }
+ ],
+ "relations": [
+  {
+   "source": "scalable extraction attack",
+   "relation": "depends_on",
+   "target": "encrypted reasoning blocks",
+   "quote": "today's encrypted reasoning blocks are almost fully portable across sessions, users, and models within a provider's ecosystem, which enables a scalable extraction attack",
+   "verifier": "supported",
+   "verifier_reason": "Encrypted reasoning blocks enable the scalable extraction attack."
+  },
+  {
+   "source": "distillation of proprietary reasoning",
+   "relation": "uses",
+   "target": "Haiku 4.5",
+   "quote": "distillation of proprietary reasoning (e.g., Opus 4.8 traces decoded via Haiku 4.5)",
+   "verifier": "supported",
+   "verifier_reason": "Distillation example uses Haiku 4.5 to decode traces.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "distillation of proprietary reasoning",
+   "relation": "uses",
+   "target": "Opus 4.8",
+   "quote": "distillation of proprietary reasoning (e.g., Opus 4.8 traces decoded via Haiku 4.5)",
+   "verifier": "supported",
+   "verifier_reason": "Distillation example is Opus 4.8 traces.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Mitigation",
+   "relation": "depends_on",
+   "target": "stateful traces",
+   "quote": "Mitigation requires binding, stateful traces, and gateways that enforce cross-model isolation.",
+   "verifier": "supported",
+   "verifier_reason": "Mitigation requires stateful traces."
+  },
+  {
+   "source": "gateways",
+   "relation": "part_of",
+   "target": "Mitigation",
+   "quote": "Mitigation requires binding, stateful traces, and gateways that enforce cross-model isolation.",
+   "verifier": "supported",
+   "verifier_reason": "Gateways are required components of mitigation."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 20,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Haiku 4.5",
+   "relation": "uses",
+   "target": "Opus 4.8",
+   "quote": "Opus 4.8 traces decoded via Haiku 4.5",
+   "verifier": "co_mention",
+   "verifier_reason": "Haiku 4.5 decodes Opus 4.8 traces; not clearly uses Opus 4.8 itself."
+  },
+  {
+   "source": "invisible prompt injection through poisoned reasoning blocks",
+   "relation": "uses",
+   "target": "poisoned reasoning blocks",
+   "quote": "invisible prompt injection through poisoned reasoning blocks",
+   "verifier": "co_mention",
+   "verifier_reason": "Poisoned reasoning blocks are the means/channel, not a used tool."
+  },
+  {
+   "source": "gateways",
+   "relation": "uses",
+   "target": "cross-model isolation",
+   "quote": "gateways that enforce cross-model isolation",
+   "verifier": "wrong_type",
+   "verifier_reason": "Gateways enforce cross-model isolation, not use it."
+  }
+ ]
+}

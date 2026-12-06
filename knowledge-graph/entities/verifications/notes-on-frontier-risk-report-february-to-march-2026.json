@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-frontier-risk-report-february-to-march-2026",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 967,
+ "completion_tokens": 1001,
+ "reasoning_tokens": 828,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.5,
+ "completion_tokens_all": 1001,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "monitoring",
+   "verdict": "supported",
+   "reason": "Quote says OpenAI excluded traffic from monitoring, implying it uses monitoring."
+  },
+  {
+   "id": 1,
+   "source": "Anthropic",
+   "relation": "measured_by",
+   "target": "catch rates",
+   "verdict": "supported",
+   "reason": "Quote reports Anthropic catch rates above 80 percent across scenarios."
+  },
+  {
+   "id": 2,
+   "source": "reasoning",
+   "relation": "evaluated_on",
+   "target": "SHUSHCAST",
+   "verdict": "co_mention",
+   "reason": "SHUSHCAST evaluations mention reasoning as a factor, not reasoning tested on SHUSHCAST."
+  },
+  {
+   "id": 3,
+   "source": "METR",
+   "relation": "contrasts_with",
+   "target": "monitoring",
+   "verdict": "co_mention",
+   "reason": "METR found ways to disable monitoring; no contrast between METR and monitoring."
+  }
+ ]
+}

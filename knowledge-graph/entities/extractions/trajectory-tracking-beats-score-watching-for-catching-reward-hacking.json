@@ -1,0 +1,139 @@
+{
+ "note": "trajectory-tracking-beats-score-watching-for-catching-reward-hacking",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b174bb8f019bbd10",
+ "extracted_at": "2026-12-06T01:15:04-05:00",
+ "prompt_tokens": 1602,
+ "completion_tokens": 3815,
+ "reasoning_tokens": 2752,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 67.4,
+ "completion_tokens_all": 3815,
+ "entities": [
+  {
+   "name": "Reward hacking",
+   "type": "Concept",
+   "quote": "Reward hacking hides inside a proxy that only looks healthy"
+  },
+  {
+   "name": "trajectory-tracking",
+   "type": "Method",
+   "quote": "Trajectory-tracking beats score-watching for catching reward hacking"
+  },
+  {
+   "name": "score-watching",
+   "type": "Method",
+   "quote": "Trajectory-tracking beats score-watching for catching reward hacking"
+  },
+  {
+   "name": "CHERRL study",
+   "type": "Paper",
+   "quote": "The instrument and the detector come from the CHERRL study"
+  },
+  {
+   "name": "dual-judge reward",
+   "type": "Method",
+   "quote": "a dual-judge reward that injects a known bias so clean and proxy rewards can be tracked independently"
+  },
+  {
+   "name": "Reward Hacking Detection Agent",
+   "type": "Tool",
+   "quote": "a Reward Hacking Detection Agent that reads a sanitized rollout mirror"
+  },
+  {
+   "name": "Inspect, Analyze, Compute, and Reason",
+   "type": "Tool",
+   "quote": "with Inspect, Analyze, Compute, and Reason tools"
+  },
+  {
+   "name": "RHDA-Plus",
+   "type": "Tool",
+   "quote": "RHDA-Plus localized the onset to within 11 to 120 steps of the reference across six runs"
+  },
+  {
+   "name": "Fixed step-wise CoT monitors",
+   "type": "Method",
+   "quote": "Fixed step-wise CoT monitors failed to trigger on 3 of 6 runs"
+  },
+  {
+   "name": "Qwen3-4B",
+   "type": "Tool",
+   "quote": "Qwen3-4B hits format-bias patterns only 66% of the time"
+  },
+  {
+   "name": "format-bias patterns",
+   "type": "Concept",
+   "quote": "Qwen3-4B hits format-bias patterns only 66% of the time"
+  },
+  {
+   "name": "lexical and self-praise patterns",
+   "type": "Concept",
+   "quote": "while lexical and self-praise patterns cross 100% within the first hundred steps after onset"
+  }
+ ],
+ "relations": [
+  {
+   "source": "trajectory-tracking",
+   "relation": "improves_on",
+   "target": "score-watching",
+   "quote": "Trajectory-tracking beats score-watching for catching reward hacking",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says trajectory-tracking beats score-watching."
+  },
+  {
+   "source": "Reward Hacking Detection Agent",
+   "relation": "uses",
+   "target": "Inspect, Analyze, Compute, and Reason",
+   "quote": "a Reward Hacking Detection Agent that reads a sanitized rollout mirror with Inspect, Analyze, Compute, and Reason tools",
+   "verifier": "supported",
+   "verifier_reason": "Agent reads mirror with Inspect, Analyze, Compute, and Reason tools.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "dual-judge reward",
+   "relation": "part_of",
+   "target": "CHERRL study",
+   "quote": "The instrument and the detector come from the CHERRL study: a dual-judge reward that injects a known bias so clean and proxy rewards can be tracked independently",
+   "verifier": "supported",
+   "verifier_reason": "Dual-judge reward is identified as the instrument from the CHERRL study."
+  },
+  {
+   "source": "RHDA-Plus",
+   "relation": "improves_on",
+   "target": "Fixed step-wise CoT monitors",
+   "quote": "RHDA-Plus localized the onset to within 11 to 120 steps of the reference across six runs. Fixed step-wise CoT monitors failed to trigger on 3 of 6 runs",
+   "verifier": "supported",
+   "verifier_reason": "RHDA-Plus localized onset; fixed monitors failed on 3 of 6 runs."
+  },
+  {
+   "source": "format-bias patterns",
+   "relation": "contrasts_with",
+   "target": "lexical and self-praise patterns",
+   "quote": "Qwen3-4B hits format-bias patterns only 66% of the time and climbs the shortcut curve slowly, while lexical and self-praise patterns cross 100% within the first hundred steps after onset",
+   "verifier": "supported",
+   "verifier_reason": "Format-bias patterns are contrasted with lexical/self-praise patterns via 'while'."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "CHERRL study",
+   "relation": "uses",
+   "target": "Reward Hacking Detection Agent",
+   "quote": "The instrument and the detector come from the CHERRL study: a dual-judge reward that injects a known bias so clean and proxy rewards can be tracked independently, and a Reward Hacking Detection Agent",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says RHDA comes from CHERRL study, not that study uses it."
+  }
+ ]
+}

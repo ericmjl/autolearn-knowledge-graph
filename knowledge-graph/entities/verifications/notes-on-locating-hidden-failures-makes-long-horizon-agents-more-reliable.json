@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1323,
+ "completion_tokens": 558,
+ "reasoning_tokens": 291,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.4,
+ "completion_tokens_all": 558,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Scout",
+   "relation": "uses",
+   "target": "supervised fine-tuning",
+   "verdict": "supported",
+   "reason": "Quote says Scout was trained with supervised fine-tuning."
+  },
+  {
+   "id": 1,
+   "source": "Scout",
+   "relation": "uses",
+   "target": "GRPO",
+   "verdict": "supported",
+   "reason": "Quote says Scout was trained with GRPO after SFT."
+  },
+  {
+   "id": 2,
+   "source": "Scout",
+   "relation": "improves_on",
+   "target": "frontier judges",
+   "verdict": "supported",
+   "reason": "Quote says Scout locates failure far better than frontier judges."
+  },
+  {
+   "id": 3,
+   "source": "Scout",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.0",
+   "verdict": "supported",
+   "reason": "Quote reports Terminal-Bench 2.0 success raised from 81.8% to 90.2%."
+  },
+  {
+   "id": 4,
+   "source": "Scout",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Verified",
+   "verdict": "supported",
+   "reason": "Quote reports SWE-Bench Verified raised from 75.6% to 78.0%."
+  },
+  {
+   "id": 5,
+   "source": "Scout",
+   "relation": "evaluated_on",
+   "target": "BixBench",
+   "verdict": "supported",
+   "reason": "Quote reports BixBench raised from 50.1% to 53.2%."
+  }
+ ]
+}

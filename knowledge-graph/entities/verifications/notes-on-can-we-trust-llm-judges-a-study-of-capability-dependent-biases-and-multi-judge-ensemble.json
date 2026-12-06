@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-can-we-trust-llm-judges-a-study-of-capability-dependent-biases-and-multi-judge-ensemble",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1057,
+ "completion_tokens": 1516,
+ "reasoning_tokens": 1266,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.5,
+ "completion_tokens_all": 1516,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "WMV",
+   "relation": "uses",
+   "target": "disagreement-based WMV estimator",
+   "verdict": "co_mention",
+   "reason": "Quote names the estimator but does not say WMV uses it."
+  },
+  {
+   "id": 1,
+   "source": "WMV",
+   "relation": "improves_on",
+   "target": "unweighted majority vote",
+   "verdict": "supported",
+   "reason": "Quote contrasts WMV tracking oracle with unweighted majority vote degrading."
+  },
+  {
+   "id": 2,
+   "source": "judging accuracy",
+   "relation": "measured_by",
+   "target": "Pearson r",
+   "verdict": "co_mention",
+   "reason": "Pearson r is a correlation statistic, not a measurement of judging accuracy."
+  },
+  {
+   "id": 3,
+   "source": "self-preference",
+   "relation": "measured_by",
+   "target": "FPR",
+   "verdict": "supported",
+   "reason": "Quote quantifies self-preference via an FPR gap."
+  },
+  {
+   "id": 4,
+   "source": "self-preference",
+   "relation": "evaluated_on",
+   "target": "GSM8K",
+   "verdict": "supported",
+   "reason": "Quote places self-preference FPR gap on GSM8K."
+  },
+  {
+   "id": 5,
+   "source": "GPT-4.1-mini",
+   "relation": "evaluated_on",
+   "target": "AIME",
+   "verdict": "co_mention",
+   "reason": "Fragment mentions GPT-4.1-mini on AIME without asserting evaluation."
+  }
+ ]
+}

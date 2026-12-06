@@ -1,0 +1,30 @@
+{
+ "note": "asi-dimension-weights-must-be-tuned-per-system-not-treated-as-a-universal-score",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 896,
+ "completion_tokens": 350,
+ "reasoning_tokens": 252,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.9,
+ "completion_tokens_all": 350,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "ASI",
+   "relation": "contrasts_with",
+   "target": "universal score",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets ASI against universal score (\"not a universal score\")."
+  },
+  {
+   "id": 1,
+   "source": "focused multi-agent graphs",
+   "relation": "depends_on",
+   "target": "always-on observation layer",
+   "verdict": "supported",
+   "reason": "Quote says stability comes from the always-on observation layer, implying graphs depend on it."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-oversight-wikipedia",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 941,
+ "completion_tokens": 434,
+ "reasoning_tokens": 316,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.1,
+ "completion_tokens_all": 434,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Congressional oversight",
+   "relation": "part_of",
+   "target": "oversight",
+   "verdict": "supported",
+   "reason": "Quote lists Congressional oversight as a component/example of oversight."
+  },
+  {
+   "id": 1,
+   "source": "United States Congress",
+   "relation": "uses",
+   "target": "Congressional oversight",
+   "verdict": "supported",
+   "reason": "Quote says Congress exercises Congressional oversight."
+  },
+  {
+   "id": 2,
+   "source": "Office of Internal Oversight Services",
+   "relation": "uses",
+   "target": "internal oversight",
+   "verdict": "supported",
+   "reason": "Quote says the office handles UN internal oversight."
+  }
+ ]
+}

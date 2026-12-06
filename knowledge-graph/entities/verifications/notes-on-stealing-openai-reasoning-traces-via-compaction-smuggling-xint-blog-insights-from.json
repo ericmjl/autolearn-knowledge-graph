@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-stealing-openai-reasoning-traces-via-compaction-smuggling-xint-blog-insights-from",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1029,
+ "completion_tokens": 1197,
+ "reasoning_tokens": 964,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.2,
+ "completion_tokens_all": 1197,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Compaction smuggling",
+   "relation": "proposed_by",
+   "target": "Xint",
+   "verdict": "supported",
+   "reason": "Xint discovered compaction smuggling, i.e. introduced/found it."
+  },
+  {
+   "id": 1,
+   "source": "Compaction smuggling",
+   "relation": "uses",
+   "target": "compaction",
+   "verdict": "co_mention",
+   "reason": "Compaction is the medium/channel used to carry reasoning, not actively employed by the attack."
+  },
+  {
+   "id": 2,
+   "source": "compaction",
+   "relation": "depends_on",
+   "target": "Codex-style harnesses",
+   "verdict": "supported",
+   "reason": "Harnesses enable post-compaction switching, making compaction a plausible channel."
+  },
+  {
+   "id": 3,
+   "source": "compaction",
+   "relation": "uses",
+   "target": "gpt-4o",
+   "verdict": "co_mention",
+   "reason": "Compaction is echoed/carried to gpt-4o; not used by it."
+  },
+  {
+   "id": 4,
+   "source": "compaction",
+   "relation": "uses",
+   "target": "gpt-4.1",
+   "verdict": "co_mention",
+   "reason": "Compaction is echoed/carried to gpt-4.1; not used by it."
+  }
+ ]
+}

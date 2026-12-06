@@ -1,0 +1,114 @@
+{
+ "note": "warm-pools-buy-fast-startup-with-idle-sandbox-capacity",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "288e324e174da959",
+ "extracted_at": "2026-12-04T12:06:13-05:00",
+ "prompt_tokens": 1366,
+ "completion_tokens": 4211,
+ "reasoning_tokens": 3515,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 72.0,
+ "completion_tokens_all": 4211,
+ "entities": [
+  {
+   "name": "Warm pools",
+   "type": "Concept",
+   "quote": "Warm pools buy fast startup with idle sandbox capacity"
+  },
+  {
+   "name": "OpenHands",
+   "type": "Tool",
+   "quote": "OpenHands keeps a pool of pre-initialized sandboxes (default 3)"
+  },
+  {
+   "name": "Auto-refill",
+   "type": "Method",
+   "quote": "Auto-refill keeps the target size below a refill threshold (default 2) and stops after MAX_FAILURES consecutive failures"
+  },
+  {
+   "name": "MAX_FAILURES",
+   "type": "Concept",
+   "quote": "stops after MAX_FAILURES consecutive failures"
+  },
+  {
+   "name": "idle timeouts",
+   "type": "Method",
+   "quote": "adding idle timeouts (destroy after 30 min unused)"
+  },
+  {
+   "name": "microVM fleet",
+   "type": "Concept",
+   "quote": "whether a microVM fleet actually holds sub-second cold starts"
+  },
+  {
+   "name": "containment ladder",
+   "type": "Concept",
+   "quote": "That mirrors the containment ladder's operational trap"
+  },
+  {
+   "name": "cold start",
+   "type": "Concept",
+   "quote": "a cold start costs conversation start plus warm-up"
+  },
+  {
+   "name": "warm start",
+   "type": "Concept",
+   "quote": "a warm start only conversation start"
+  },
+  {
+   "name": "idle sandbox capacity",
+   "type": "Concept",
+   "quote": "Warm pools buy fast startup with idle sandbox capacity"
+  }
+ ],
+ "relations": [
+  {
+   "source": "OpenHands",
+   "relation": "uses",
+   "target": "Warm pools",
+   "quote": "Warm pools buy fast startup with idle sandbox capacity. OpenHands keeps a pool of pre-initialized sandboxes (default 3)",
+   "verifier": "supported",
+   "verifier_reason": "OpenHands keeps a pool of pre-initialized sandboxes, i.e. warm pools.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "warm start",
+   "relation": "improves_on",
+   "target": "cold start",
+   "quote": "a cold start costs conversation start plus warm-up, a warm start only conversation start",
+   "verifier": "supported",
+   "verifier_reason": "Warm start costs less (only conversation start) than cold start (plus warm-up)."
+  },
+  {
+   "source": "Warm pools",
+   "relation": "uses",
+   "target": "idle sandbox capacity",
+   "quote": "Warm pools buy fast startup with idle sandbox capacity",
+   "verifier": "supported",
+   "verifier_reason": "Warm pools buy fast startup with idle sandbox capacity.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Auto-refill",
+   "relation": "depends_on",
+   "target": "MAX_FAILURES",
+   "quote": "Auto-refill keeps the target size below a refill threshold (default 2) and stops after MAX_FAILURES consecutive failures",
+   "verifier": "supported",
+   "verifier_reason": "Auto-refill stops after MAX_FAILURES consecutive failures, relying on it."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

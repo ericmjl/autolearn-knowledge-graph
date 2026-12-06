@@ -1,0 +1,46 @@
+{
+ "note": "full-execution-traces-make-multi-agent-failure-attribution-work",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1001,
+ "completion_tokens": 651,
+ "reasoning_tokens": 466,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.3,
+ "completion_tokens_all": 651,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "TracElephant",
+   "relation": "measured_by",
+   "target": "attribution accuracy",
+   "verdict": "wrong_direction",
+   "reason": "Quote says TracElephant measures attribution accuracy, not that it is measured by it."
+  },
+  {
+   "id": 1,
+   "source": "complete traces",
+   "relation": "improves_on",
+   "target": "output-only traces",
+   "verdict": "supported",
+   "reason": "Complete traces yield higher accuracy, up 22% and 76% from output-only traces."
+  },
+  {
+   "id": 2,
+   "source": "replayable environment",
+   "relation": "uses",
+   "target": "counterfactual probing",
+   "verdict": "supported",
+   "reason": "Replayable environment adds 10% via counterfactual probing of candidate failure steps."
+  },
+  {
+   "id": 3,
+   "source": "focused agents",
+   "relation": "improves_on",
+   "target": "monolith",
+   "verdict": "supported",
+   "reason": "Graph of focused agents gains specialization and improvement over a monolith."
+  }
+ ]
+}

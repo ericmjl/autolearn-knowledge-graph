@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1285,
+ "completion_tokens": 1163,
+ "reasoning_tokens": 785,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.3,
+ "completion_tokens_all": 1163,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "HaluGate",
+   "relation": "uses",
+   "target": "vLLM Semantic Router",
+   "verdict": "supported",
+   "reason": "Quote says HaluGate is built for the vLLM Semantic Router."
+  },
+  {
+   "id": 1,
+   "source": "HaluGate",
+   "relation": "uses",
+   "target": "function-calling tool results",
+   "verdict": "supported",
+   "reason": "Quote says HaluGate reuses function-calling tool results as ground truth."
+  },
+  {
+   "id": 2,
+   "source": "HaluGate Sentinel",
+   "relation": "uses",
+   "target": "ModernBERT",
+   "verdict": "supported",
+   "reason": "Quote identifies HaluGate Sentinel as a ModernBERT classifier."
+  },
+  {
+   "id": 3,
+   "source": "HaluGate Sentinel",
+   "relation": "uses",
+   "target": "LoRA",
+   "verdict": "supported",
+   "reason": "Quote says HaluGate Sentinel is a ModernBERT-base + LoRA adapter."
+  },
+  {
+   "id": 4,
+   "source": "HaluGate Sentinel",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports 96.4% validation accuracy for HaluGate Sentinel."
+  },
+  {
+   "id": 5,
+   "source": "HaluGate",
+   "relation": "contrasts_with",
+   "target": "LLM-as-judge",
+   "verdict": "supported",
+   "reason": "Quote sets HaluGate as replacing flawed LLM-as-judge."
+  },
+  {
+   "id": 6,
+   "source": "HaluGate",
+   "relation": "improves_on",
+   "target": "GPT-4",
+   "verdict": "supported",
+   "reason": "Quote contrasts HaluGate's speed/explainability favorably with GPT-4 judge."
+  },
+  {
+   "id": 7,
+   "source": "token-level detection",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote reports token-level detection achieving 59% F1."
+  },
+  {
+   "id": 8,
+   "source": "token-level detection",
+   "relation": "improves_on",
+   "target": "5-class model",
+   "verdict": "supported",
+   "reason": "Quote compares 59% F1 against 21.7% F1 for the 5-class model."
+  }
+ ]
+}

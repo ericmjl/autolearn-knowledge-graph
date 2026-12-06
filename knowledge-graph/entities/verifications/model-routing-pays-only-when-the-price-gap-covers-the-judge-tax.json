@@ -1,0 +1,46 @@
+{
+ "note": "model-routing-pays-only-when-the-price-gap-covers-the-judge-tax",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1020,
+ "completion_tokens": 707,
+ "reasoning_tokens": 533,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.6,
+ "completion_tokens_all": 707,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Model routing",
+   "relation": "depends_on",
+   "target": "judge tax",
+   "verdict": "supported",
+   "reason": "Quote states routing pays only when price gap covers the judge tax, a necessary condition."
+  },
+  {
+   "id": 1,
+   "source": "Model routing",
+   "relation": "depends_on",
+   "target": "escalation rate",
+   "verdict": "supported",
+   "reason": "Quote states routing pays only when escalation rate stays low and measurable."
+  },
+  {
+   "id": 2,
+   "source": "classifier",
+   "relation": "uses",
+   "target": "Gemini 2.5 Flash",
+   "verdict": "supported",
+   "reason": "Quote says classifier must run on Gemini 2.5 Flash."
+  },
+  {
+   "id": 3,
+   "source": "Gemini 2.5 Flash",
+   "relation": "contrasts_with",
+   "target": "Sonnet",
+   "verdict": "supported",
+   "reason": "Quote sets Gemini 2.5 Flash versus Sonnet on cost."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "note": "notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 911,
+ "completion_tokens": 366,
+ "reasoning_tokens": 310,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.6,
+ "completion_tokens_all": 366,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Agent drift",
+   "relation": "measured_by",
+   "target": "Agent Stability Index",
+   "verdict": "co_mention",
+   "reason": "Quote defines drift and the index separately; does not explicitly say drift is measured by it."
+  }
+ ]
+}

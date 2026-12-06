@@ -1,0 +1,62 @@
+{
+ "note": "sentence-level-judgments-detect-when-grounded-agents-misread-context",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1096,
+ "completion_tokens": 782,
+ "reasoning_tokens": 547,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.6,
+ "completion_tokens_all": 782,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "sentence-level grounding judgments",
+   "relation": "uses",
+   "target": "RAG pipeline",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both but does not assert the judgments use the RAG pipeline."
+  },
+  {
+   "id": 1,
+   "source": "LLM prompt-based detector",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote says the detector scored 0.75 accuracy."
+  },
+  {
+   "id": 2,
+   "source": "LLM prompt-based detector",
+   "relation": "measured_by",
+   "target": "precision",
+   "verdict": "supported",
+   "reason": "Quote says the detector scored 0.94 precision."
+  },
+  {
+   "id": 3,
+   "source": "BERT stochastic checker",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "Quote says the checker scored 0.90 recall."
+  },
+  {
+   "id": 4,
+   "source": "BERT stochastic checker",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote says the checker scored 0.76 accuracy."
+  },
+  {
+   "id": 5,
+   "source": "BERT stochastic checker",
+   "relation": "improves_on",
+   "target": "single-pass judge",
+   "verdict": "supported",
+   "reason": "Quote says it catches variation the single-pass judge misses."
+  }
+ ]
+}

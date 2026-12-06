@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-updating-the-taxonomy-of-failure-modes-in-agentic-ai-systems-what-a-year-of-red-teaming",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1135,
+ "completion_tokens": 600,
+ "reasoning_tokens": 365,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.4,
+ "completion_tokens_all": 600,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "v2.0",
+   "relation": "improves_on",
+   "target": "v1.0",
+   "verdict": "supported",
+   "reason": "Quote says taxonomy updated from v1.0 to v2.0, indicating v2.0 extends/supersedes v1.0."
+  },
+  {
+   "id": 1,
+   "source": "v2.0",
+   "relation": "proposed_by",
+   "target": "Microsoft AI Red Team",
+   "verdict": "supported",
+   "reason": "Microsoft AI Red Team updated the taxonomy to v2.0, introducing it."
+  },
+  {
+   "id": 2,
+   "source": "session context contamination",
+   "relation": "part_of",
+   "target": "v2.0",
+   "verdict": "supported",
+   "reason": "Session context contamination is listed among seven new failure modes in v2.0."
+  },
+  {
+   "id": 3,
+   "source": "MCP/plugin abuse",
+   "relation": "part_of",
+   "target": "v2.0",
+   "verdict": "supported",
+   "reason": "MCP/plugin abuse is listed among seven new failure modes in v2.0."
+  },
+  {
+   "id": 4,
+   "source": "goal hijacking",
+   "relation": "part_of",
+   "target": "v2.0",
+   "verdict": "supported",
+   "reason": "Goal hijacking is listed among seven new failure modes in v2.0."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1135,
+ "completion_tokens": 932,
+ "reasoning_tokens": 689,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.4,
+ "completion_tokens_all": 932,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Google Research",
+   "relation": "uses",
+   "target": "Sufficient Context",
+   "verdict": "supported",
+   "reason": "Google Research is explicitly building on the Sufficient Context paper."
+  },
+  {
+   "id": 1,
+   "source": "LLM-based autorater",
+   "relation": "uses",
+   "target": "chain-of-thought prompting",
+   "verdict": "supported",
+   "reason": "The autorater is optimized with chain-of-thought prompting."
+  },
+  {
+   "id": 2,
+   "source": "Gemini 1.5 Pro",
+   "relation": "improves_on",
+   "target": "PaLM-24B (FLAMe)",
+   "verdict": "supported",
+   "reason": "Gemini 1.5 Pro outperforms fine-tuned PaLM-24B (FLAMe)."
+  },
+  {
+   "id": 3,
+   "source": "Gemma",
+   "relation": "measured_by",
+   "target": "incorrect-answer rate",
+   "verdict": "supported",
+   "reason": "Gemma is described via its incorrect-answer rate."
+  },
+  {
+   "id": 4,
+   "source": "Selective generation",
+   "relation": "uses",
+   "target": "logistic regression model",
+   "verdict": "supported",
+   "reason": "Selective generation combines signals in a logistic regression model."
+  },
+  {
+   "id": 5,
+   "source": "hallucination",
+   "relation": "contrasts_with",
+   "target": "abstention",
+   "verdict": "co_mention",
+   "reason": "Both are mentioned as RAG effects, not set as alternatives."
+  }
+ ]
+}

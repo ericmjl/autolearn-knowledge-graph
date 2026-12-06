@@ -1,0 +1,77 @@
+{
+ "note": "notes-on-codeagent-enhancing-code-generation-with-tool-integrated-agent-systems-for-real",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8f1ebe3a28d26481",
+ "extracted_at": "2026-12-04T23:17:17-05:00",
+ "prompt_tokens": 1490,
+ "completion_tokens": 1515,
+ "reasoning_tokens": 1058,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.1,
+ "completion_tokens_all": 1515,
+ "entities": [
+  {
+   "name": "CodeAgent",
+   "type": "Tool",
+   "quote": "The source introduces CodeAgent, an LLM-based agent framework for real-world repository-level code generation"
+  },
+  {
+   "name": "CodeAgentBench",
+   "type": "Dataset",
+   "quote": "CodeAgentBench is a manually curated benchmark for repo-level code generation comprising five high-quality Python projects and 101 samples."
+  },
+  {
+   "name": "HumanEval",
+   "type": "Dataset",
+   "quote": "Further tests on HumanEval confirm CodeAgent's adaptability and efficacy across various code generation tasks."
+  },
+  {
+   "name": "GitHub Copilot",
+   "type": "Tool",
+   "quote": "CodeAgent outperforms commercial products like GitHub Copilot, showcasing superior accuracy and efficiency."
+  },
+  {
+   "name": "repo-level coding",
+   "type": "Concept",
+   "quote": "LLMs struggle with repo-level coding."
+  }
+ ],
+ "relations": [
+  {
+   "source": "CodeAgent",
+   "relation": "evaluated_on",
+   "target": "CodeAgentBench",
+   "quote": "On CodeAgentBench, CodeAgent enhances LLM performance significantly, with improvements ranging from 18.1% to 250%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states CodeAgent is tested/enhanced on CodeAgentBench."
+  },
+  {
+   "source": "CodeAgent",
+   "relation": "evaluated_on",
+   "target": "HumanEval",
+   "quote": "Further tests on HumanEval confirm CodeAgent's adaptability and efficacy across various code generation tasks.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says further tests on HumanEval confirm CodeAgent's efficacy."
+  },
+  {
+   "source": "CodeAgent",
+   "relation": "improves_on",
+   "target": "GitHub Copilot",
+   "quote": "CodeAgent outperforms commercial products like GitHub Copilot, showcasing superior accuracy and efficiency.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CodeAgent outperforms GitHub Copilot."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 5,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

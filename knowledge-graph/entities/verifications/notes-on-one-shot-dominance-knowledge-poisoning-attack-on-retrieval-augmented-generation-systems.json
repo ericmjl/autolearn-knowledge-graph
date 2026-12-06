@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-one-shot-dominance-knowledge-poisoning-attack-on-retrieval-augmented-generation-systems",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1416,
+ "completion_tokens": 1205,
+ "reasoning_tokens": 852,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.8,
+ "completion_tokens_all": 1205,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AuthChain",
+   "relation": "uses",
+   "target": "Chain-of-Evidence",
+   "verdict": "supported",
+   "reason": "AuthChain crafts a document that reads like a self-contained Chain-of-Evidence, actively employing it."
+  },
+  {
+   "id": 1,
+   "source": "Chain-of-Evidence",
+   "relation": "part_of",
+   "target": "AuthChain",
+   "verdict": "co_mention",
+   "reason": "Quote says AuthChain builds a document as a Chain-of-Evidence; no part_of relation asserted."
+  },
+  {
+   "id": 2,
+   "source": "AuthChain",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "verdict": "supported",
+   "reason": "AuthChain reaches 87.0% ASR on HotpotQA, a benchmark."
+  },
+  {
+   "id": 3,
+   "source": "AuthChain",
+   "relation": "evaluated_on",
+   "target": "MS-MARCO",
+   "verdict": "supported",
+   "reason": "AuthChain reaches 81.5% ASR on MS-MARCO, a benchmark."
+  },
+  {
+   "id": 4,
+   "source": "AuthChain",
+   "relation": "evaluated_on",
+   "target": "NQ",
+   "verdict": "supported",
+   "reason": "AuthChain reaches 77.8% ASR on NQ, a benchmark."
+  },
+  {
+   "id": 5,
+   "source": "AuthChain",
+   "relation": "measured_by",
+   "target": "ASR",
+   "verdict": "supported",
+   "reason": "AuthChain is scored by average ASR (87.0%, 81.5%, 77.8%)."
+  },
+  {
+   "id": 6,
+   "source": "AuthChain",
+   "relation": "improves_on",
+   "target": "PRAG",
+   "verdict": "supported",
+   "reason": "Quote explicitly says AuthChain surpasses PRAG."
+  },
+  {
+   "id": 7,
+   "source": "AuthChain",
+   "relation": "improves_on",
+   "target": "HRAG",
+   "verdict": "supported",
+   "reason": "Quote explicitly says AuthChain surpasses HRAG."
+  }
+ ]
+}

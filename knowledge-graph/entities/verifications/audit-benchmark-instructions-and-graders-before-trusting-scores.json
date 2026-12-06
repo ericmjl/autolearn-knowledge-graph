@@ -1,0 +1,38 @@
+{
+ "note": "audit-benchmark-instructions-and-graders-before-trusting-scores",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 930,
+ "completion_tokens": 396,
+ "reasoning_tokens": 275,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.9,
+ "completion_tokens_all": 396,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "benchmark score",
+   "relation": "depends_on",
+   "target": "grading rules",
+   "verdict": "supported",
+   "reason": "Quote ties score trustworthiness to grading rules behind it."
+  },
+  {
+   "id": 1,
+   "source": "audit",
+   "relation": "uses",
+   "target": "task instructions",
+   "verdict": "supported",
+   "reason": "Audit pulls task instructions as part of its mechanical process."
+  },
+  {
+   "id": 2,
+   "source": "fixed harness",
+   "relation": "contrasts_with",
+   "target": "vendor's headline",
+   "verdict": "supported",
+   "reason": "Quote sets fixed harness against vendor's headline."
+  }
+ ]
+}

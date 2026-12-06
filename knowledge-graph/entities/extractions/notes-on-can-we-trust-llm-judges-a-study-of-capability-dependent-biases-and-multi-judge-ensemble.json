@@ -1,0 +1,137 @@
+{
+ "note": "notes-on-can-we-trust-llm-judges-a-study-of-capability-dependent-biases-and-multi-judge-ensemble",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "868c063fb026863e",
+ "extracted_at": "2026-12-04T22:50:17-05:00",
+ "prompt_tokens": 1817,
+ "completion_tokens": 5104,
+ "reasoning_tokens": 4226,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 92.8,
+ "completion_tokens_all": 5104,
+ "entities": [
+  {
+   "name": "Can We Trust LLM Judges",
+   "type": "Paper",
+   "quote": "Notes on: Can We Trust LLM Judges: A Study of Capability-Dependent Biases and Multi-Judge Ensemble for Bias Calibration"
+  },
+  {
+   "name": "WMV",
+   "type": "Method",
+   "quote": "proposes calibrated weighted majority voting (WMV)"
+  },
+  {
+   "name": "disagreement-based WMV estimator",
+   "type": "Method",
+   "quote": "the disagreement-based WMV estimator tracks an oracle"
+  },
+  {
+   "name": "unweighted majority vote",
+   "type": "Method",
+   "quote": "unweighted majority vote degrades under drift"
+  },
+  {
+   "name": "judging accuracy",
+   "type": "Concept",
+   "quote": "its judging accuracy against other models"
+  },
+  {
+   "name": "Pearson r",
+   "type": "Metric",
+   "quote": "Pearson r >= 0.90"
+  },
+  {
+   "name": "self-preference",
+   "type": "Concept",
+   "quote": "self-preference FPR gap increases"
+  },
+  {
+   "name": "FPR",
+   "type": "Metric",
+   "quote": "self-preference FPR gap"
+  },
+  {
+   "name": "GSM8K",
+   "type": "Dataset",
+   "quote": "On GSM8K and QuALITY"
+  },
+  {
+   "name": "AIME",
+   "type": "Dataset",
+   "quote": "GPT-4.1-mini on AIME"
+  },
+  {
+   "name": "GPT-4.1-mini",
+   "type": "Tool",
+   "quote": "GPT-4.1-mini on AIME"
+  },
+  {
+   "name": "absolute-scoring bias",
+   "type": "Concept",
+   "quote": "studies absolute-scoring bias"
+  }
+ ],
+ "relations": [
+  {
+   "source": "WMV",
+   "relation": "improves_on",
+   "target": "unweighted majority vote",
+   "quote": "the disagreement-based WMV estimator tracks an oracle with perfect FPR/FNR knowledge within 0.5 percentage points on average, while unweighted majority vote degrades under drift",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts WMV tracking oracle with unweighted majority vote degrading."
+  },
+  {
+   "source": "self-preference",
+   "relation": "measured_by",
+   "target": "FPR",
+   "quote": "self-preference FPR gap increases with easier questions",
+   "verifier": "supported",
+   "verifier_reason": "Quote quantifies self-preference via an FPR gap."
+  },
+  {
+   "source": "self-preference",
+   "relation": "evaluated_on",
+   "target": "GSM8K",
+   "quote": "On GSM8K and QuALITY, self-preference FPR gap increases with easier questions",
+   "verifier": "supported",
+   "verifier_reason": "Quote places self-preference FPR gap on GSM8K."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "WMV",
+   "relation": "uses",
+   "target": "disagreement-based WMV estimator",
+   "quote": "the disagreement-based WMV estimator tracks an oracle",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote names the estimator but does not say WMV uses it."
+  },
+  {
+   "source": "judging accuracy",
+   "relation": "measured_by",
+   "target": "Pearson r",
+   "quote": "a model's own task accuracy correlates with its judging accuracy against other models (Pearson r >= 0.90 on most models).",
+   "verifier": "co_mention",
+   "verifier_reason": "Pearson r is a correlation statistic, not a measurement of judging accuracy."
+  },
+  {
+   "source": "GPT-4.1-mini",
+   "relation": "evaluated_on",
+   "target": "AIME",
+   "quote": "except for GPT-4.1-mini on AIME",
+   "verifier": "co_mention",
+   "verifier_reason": "Fragment mentions GPT-4.1-mini on AIME without asserting evaluation."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-verifier-harness-co-evolution-for-training-free-self-improvement-on-open-ended-tasks",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1201,
+ "completion_tokens": 1376,
+ "reasoning_tokens": 1068,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 35.1,
+ "completion_tokens_all": 1376,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "verifier program",
+   "relation": "measured_by",
+   "target": "driving capacity",
+   "verdict": "supported",
+   "reason": "Quote says candidates are picked by discrimination on driving capacity, i.e. measured by it."
+  },
+  {
+   "id": 1,
+   "source": "UCoE",
+   "relation": "improves_on",
+   "target": "direct generation",
+   "verdict": "supported",
+   "reason": "Quote explicitly states UCoE beats direct generation."
+  },
+  {
+   "id": 2,
+   "source": "UCoE",
+   "relation": "measured_by",
+   "target": "preference",
+   "verdict": "supported",
+   "reason": "Quote reports UCoE's average preference score, a metric it is measured by."
+  },
+  {
+   "id": 3,
+   "source": "Arena-Hard",
+   "relation": "measured_by",
+   "target": "preference",
+   "verdict": "supported",
+   "reason": "Quote reports Arena-Hard preference as the score being dropped."
+  },
+  {
+   "id": 4,
+   "source": "UCoE",
+   "relation": "uses",
+   "target": "Qwen3-8B",
+   "verdict": "co_mention",
+   "reason": "Qwen3-8B is used by the matched direct generation baseline, not by UCoE."
+  },
+  {
+   "id": 5,
+   "source": "UCoE",
+   "relation": "uses",
+   "target": "Qwen3.8-27B",
+   "verdict": "co_mention",
+   "reason": "Qwen3.8-27B is used by the matched direct generation baseline, not by UCoE."
+  },
+  {
+   "id": 6,
+   "source": "UCoE",
+   "relation": "uses",
+   "target": "harness state",
+   "verdict": "supported",
+   "reason": "Quote says UCoE keeps the agent's harness state evolving together with the verifier."
+  }
+ ]
+}

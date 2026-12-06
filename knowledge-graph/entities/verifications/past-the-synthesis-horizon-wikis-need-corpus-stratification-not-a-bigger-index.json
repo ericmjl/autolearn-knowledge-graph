@@ -1,0 +1,54 @@
+{
+ "note": "past-the-synthesis-horizon-wikis-need-corpus-stratification-not-a-bigger-index",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1082,
+ "completion_tokens": 1051,
+ "reasoning_tokens": 847,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.7,
+ "completion_tokens_all": 1051,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "qmd",
+   "relation": "proposed_by",
+   "target": "Tobi Lutke",
+   "verdict": "supported",
+   "reason": "Quote attributes qmd to Tobi Lutke as his hybrid search."
+  },
+  {
+   "id": 1,
+   "source": "Karpathy",
+   "relation": "uses",
+   "target": "index.md",
+   "verdict": "supported",
+   "reason": "Quote says Karpathy's own system includes index.md fitting one context window."
+  },
+  {
+   "id": 2,
+   "source": "corpus stratification",
+   "relation": "uses",
+   "target": "chain_of_custody",
+   "verdict": "supported",
+   "reason": "Quote says corpus stratification adds chain_of_custody frontmatter."
+  },
+  {
+   "id": 3,
+   "source": "qmd",
+   "relation": "part_of",
+   "target": "RAG",
+   "verdict": "supported",
+   "reason": "Quote says adding qmd makes the pattern become RAG."
+  },
+  {
+   "id": 4,
+   "source": "compiled wiki",
+   "relation": "improves_on",
+   "target": "RAG",
+   "verdict": "supported",
+   "reason": "Quote directly says a compiled wiki beats per-query RAG."
+  }
+ ]
+}

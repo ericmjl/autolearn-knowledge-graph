@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1437,
+ "completion_tokens": 1124,
+ "reasoning_tokens": 693,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.6,
+ "completion_tokens_all": 1124,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "HackBench",
+   "relation": "proposed_by",
+   "target": "Meta AI's RAM team",
+   "verdict": "supported",
+   "reason": "Quote says HackBench is from Meta AI's RAM team."
+  },
+  {
+   "id": 1,
+   "source": "ResearchGym",
+   "relation": "part_of",
+   "target": "HackBench",
+   "verdict": "supported",
+   "reason": "HackBench is built from 5 ResearchGym tasks."
+  },
+  {
+   "id": 2,
+   "source": "AutoLab Model Development",
+   "relation": "part_of",
+   "target": "HackBench",
+   "verdict": "supported",
+   "reason": "HackBench is built from 7 AutoLab Model Development tasks."
+  },
+  {
+   "id": 3,
+   "source": "LLM monitors",
+   "relation": "evaluated_on",
+   "target": "HackBench",
+   "verdict": "supported",
+   "reason": "HackBench measures how well LLM monitors detect/localize reward hacking."
+  },
+  {
+   "id": 4,
+   "source": "Claude Opus 5",
+   "relation": "evaluated_on",
+   "target": "HackBench",
+   "verdict": "supported",
+   "reason": "Claude Opus 5 reaches 64.88 F1 on HackBench localization."
+  },
+  {
+   "id": 5,
+   "source": "Muse Wonder",
+   "relation": "evaluated_on",
+   "target": "HackBench",
+   "verdict": "supported",
+   "reason": "Muse Wonder reaches 61.47 on HackBench localization."
+  },
+  {
+   "id": 6,
+   "source": "Claude Opus 5",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Claude Opus 5 reaches 64.88 F1."
+  },
+  {
+   "id": 7,
+   "source": "Muse Wonder",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Muse Wonder reaches 61.47 F1."
+  },
+  {
+   "id": 8,
+   "source": "GPT-5.6 Sol",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "GPT-5.6 Sol attains recall of 68.55."
+  },
+  {
+   "id": 9,
+   "source": "GPT-5.6 Sol",
+   "relation": "measured_by",
+   "target": "precision",
+   "verdict": "supported",
+   "reason": "GPT-5.6 Sol has precision of 54.84."
+  },
+  {
+   "id": 10,
+   "source": "HackBench",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "co_mention",
+   "reason": "F1 scores models on HackBench; HackBench is not measured by F1."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "note": "prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 977,
+ "completion_tokens": 489,
+ "reasoning_tokens": 353,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.2,
+ "completion_tokens_all": 489,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Architectural separation",
+   "relation": "improves_on",
+   "target": "Prompt-based defenses",
+   "verdict": "supported",
+   "reason": "Quote says prompt-based defenses are defeated and durable protection comes from architectural separation."
+  },
+  {
+   "id": 1,
+   "source": "Lethal trifecta",
+   "relation": "proposed_by",
+   "target": "Simon Willison",
+   "verdict": "supported",
+   "reason": "Quote attributes the lethal trifecta to Simon Willison."
+  },
+  {
+   "id": 2,
+   "source": "Prompt injection",
+   "relation": "contrasts_with",
+   "target": "Prompt-based defenses",
+   "verdict": "supported",
+   "reason": "Quote sets prompt injection against prompt-based defenses, stating it defeats them."
+  }
+ ]
+}

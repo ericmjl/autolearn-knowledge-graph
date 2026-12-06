@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-1-introduction",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1062,
+ "completion_tokens": 512,
+ "reasoning_tokens": 351,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.3,
+ "completion_tokens_all": 512,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "TTHE",
+   "relation": "evaluated_on",
+   "target": "BIRD",
+   "verdict": "supported",
+   "reason": "Quote reports TTHE's BIRD mean execution accuracy."
+  },
+  {
+   "id": 1,
+   "source": "TTHE",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "verdict": "supported",
+   "reason": "Quote reports Terminal-Bench 2.1 rising to 67.8%."
+  },
+  {
+   "id": 2,
+   "source": "TTHE",
+   "relation": "uses",
+   "target": "execution traces",
+   "verdict": "supported",
+   "reason": "Proposers reason over execution traces as part of TTHE."
+  },
+  {
+   "id": 3,
+   "source": "TTHE",
+   "relation": "uses",
+   "target": "judge",
+   "verdict": "supported",
+   "reason": "Quote states a judge selects candidates via traces."
+  }
+ ]
+}

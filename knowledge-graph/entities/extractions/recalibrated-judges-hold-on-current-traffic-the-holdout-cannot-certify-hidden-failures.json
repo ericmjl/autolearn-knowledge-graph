@@ -1,0 +1,135 @@
+{
+ "note": "recalibrated-judges-hold-on-current-traffic-the-holdout-cannot-certify-hidden-failures",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "f40f6c8a16e023f3",
+ "extracted_at": "2026-12-05T19:18:11-05:00",
+ "seconds": 467.8,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 5180,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Recalibrated judge",
+   "type": "Concept",
+   "quote": "A recalibrated judge survives the rare-failure problem that threshold tuning cannot"
+  },
+  {
+   "name": "Threshold tuning",
+   "type": "Method",
+   "quote": "A recalibrated judge survives the rare-failure problem that threshold tuning cannot"
+  },
+  {
+   "name": "Rubric judge",
+   "type": "Concept",
+   "quote": "moves a rubric judge from π 0.36 to 0.60"
+  },
+  {
+   "name": "Untouched validation split",
+   "type": "Concept",
+   "quote": "selecting the final prompt on an untouched validation split"
+  },
+  {
+   "name": "π",
+   "type": "Metric",
+   "quote": "moves a rubric judge from π 0.36 to 0.60"
+  },
+  {
+   "name": "Balanced prompt edits",
+   "type": "Method",
+   "quote": "the second half is supplied by balanced prompt edits scored by Scott's π"
+  },
+  {
+   "name": "Scott's π",
+   "type": "Metric",
+   "quote": "balanced prompt edits scored by Scott's π"
+  },
+  {
+   "name": "Reference-free judge",
+   "type": "Concept",
+   "quote": "the reference-free judge still reached only π 0.35 catching 5 of 13"
+  },
+  {
+   "name": "Hidden-test failures",
+   "type": "Concept",
+   "quote": "The informed teacher abstained on 12 of 13 hidden-test failures"
+  },
+  {
+   "name": "Holdout",
+   "type": "Concept",
+   "quote": "The natural-distribution holdout does not de-risk the decision by itself"
+  },
+  {
+   "name": "Abstention rate",
+   "type": "Concept",
+   "quote": "treat the abstention rate as the falsifier of the holdout's claim"
+  },
+  {
+   "name": "McNemar p",
+   "type": "Metric",
+   "quote": "with McNemar p at or below 0.013 in every replay"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Recalibrated judge",
+   "relation": "improves_on",
+   "target": "Threshold tuning",
+   "quote": "A recalibrated judge survives the rare-failure problem that threshold tuning cannot",
+   "verifier": "supported",
+   "verifier_reason": "Quote says recalibrated judge survives what threshold tuning cannot."
+  },
+  {
+   "source": "Rubric judge",
+   "relation": "measured_by",
+   "target": "π",
+   "quote": "moves a rubric judge from π 0.36 to 0.60",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives rubric judge scores in π, from 0.36 to 0.60."
+  },
+  {
+   "source": "Balanced prompt edits",
+   "relation": "measured_by",
+   "target": "Scott's π",
+   "quote": "balanced prompt edits scored by Scott's π",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says balanced prompt edits are scored by Scott's π."
+  },
+  {
+   "source": "Reference-free judge",
+   "relation": "measured_by",
+   "target": "π",
+   "quote": "the reference-free judge still reached only π 0.35 catching 5 of 13",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports reference-free judge reaching π 0.35."
+  },
+  {
+   "source": "Abstention rate",
+   "relation": "contrasts_with",
+   "target": "Holdout",
+   "quote": "treat the abstention rate as the falsifier of the holdout's claim",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets abstention rate against the holdout's claim as falsifier."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Rubric judge",
+   "relation": "depends_on",
+   "target": "Untouched validation split",
+   "quote": "rebalancing the training set for failures, rewriting the judge's prompt against chance-corrected agreement, and selecting the final prompt on an untouched validation split moves a rubric judge from π 0.36 to 0.60",
+   "verifier": "co_mention",
+   "verifier_reason": "Untouched validation split is mentioned as selection step, not a dependency."
+  }
+ ]
+}

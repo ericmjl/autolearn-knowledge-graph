@@ -1,0 +1,129 @@
+{
+ "note": "sealing-traffic-derived-holdouts-stops-eval-set-overfitting",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2863601a47df421e",
+ "extracted_at": "2026-12-05T21:17:39-05:00",
+ "prompt_tokens": 1355,
+ "completion_tokens": 6241,
+ "reasoning_tokens": 5309,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 291.4,
+ "completion_tokens_all": 18241,
+ "entities": [
+  {
+   "name": "eval-set overfitting",
+   "type": "Concept",
+   "quote": "Sealing a 30% holdout of traffic-derived cases stops eval-set overfitting"
+  },
+  {
+   "name": "30% holdout",
+   "type": "Concept",
+   "quote": "Sealing a 30% holdout of traffic-derived cases stops eval-set overfitting"
+  },
+  {
+   "name": "Active pool",
+   "type": "Concept",
+   "quote": "the Active pool becomes a training target and the Holdout becomes an independent measure of real-world quality"
+  },
+  {
+   "name": "Holdout",
+   "type": "Concept",
+   "quote": "the Active pool becomes a training target and the Holdout becomes an independent measure of real-world quality"
+  },
+  {
+   "name": "production traffic",
+   "type": "Concept",
+   "quote": "cases come from production traffic, stratified with a 15% floor per meaningful query category, never uniform volume sampling"
+  },
+  {
+   "name": "uniform volume sampling",
+   "type": "Method",
+   "quote": "cases come from production traffic, stratified with a 15% floor per meaningful query category, never uniform volume sampling"
+  },
+  {
+   "name": "holdout rotation",
+   "type": "Method",
+   "quote": "the holdout rotation supplies the independent read"
+  },
+  {
+   "name": "real-case suite",
+   "type": "Concept",
+   "quote": "the real-case suite supplies the inputs"
+  },
+  {
+   "name": "versioned suite",
+   "type": "Method",
+   "quote": "a versioned suite graded on final system state and step traces"
+  },
+  {
+   "name": "online production signals",
+   "type": "Concept",
+   "quote": "online production signals (session continuation, follow-up rate, escalation, task completion)"
+  },
+  {
+   "name": "segment deltas",
+   "type": "Metric",
+   "quote": "gate model upgrades on segment deltas plus online-signal baselines"
+  },
+  {
+   "name": "sealed holdouts",
+   "type": "Concept",
+   "quote": "Together, sealed holdouts and real-case suites are not two instruments but one system"
+  }
+ ],
+ "relations": [
+  {
+   "source": "30% holdout",
+   "relation": "improves_on",
+   "target": "eval-set overfitting",
+   "quote": "Sealing a 30% holdout of traffic-derived cases stops eval-set overfitting",
+   "verifier": "supported",
+   "verifier_reason": "Quote says sealing the 30% holdout stops eval-set overfitting."
+  },
+  {
+   "source": "Active pool",
+   "relation": "contrasts_with",
+   "target": "Holdout",
+   "quote": "the Active pool becomes a training target and the Holdout becomes an independent measure of real-world quality",
+   "verifier": "supported",
+   "verifier_reason": "Active pool and Holdout are set against distinct roles."
+  },
+  {
+   "source": "production traffic",
+   "relation": "contrasts_with",
+   "target": "uniform volume sampling",
+   "quote": "cases come from production traffic, stratified with a 15% floor per meaningful query category, never uniform volume sampling",
+   "verifier": "supported",
+   "verifier_reason": "Production traffic is contrasted with never uniform volume sampling."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "real-case suite",
+   "relation": "part_of",
+   "target": "sealed holdouts",
+   "quote": "Together, sealed holdouts and real-case suites are not two instruments but one system: the real-case suite supplies the inputs, the holdout rotation supplies the independent read.",
+   "verifier": "co_mention",
+   "verifier_reason": "Both are named as one system, not suite as part of holdouts."
+  },
+  {
+   "source": "holdout rotation",
+   "relation": "part_of",
+   "target": "sealed holdouts",
+   "quote": "Together, sealed holdouts and real-case suites are not two instruments but one system: the real-case suite supplies the inputs, the holdout rotation supplies the independent read.",
+   "verifier": "co_mention",
+   "verifier_reason": "Holdout rotation is mentioned with sealed holdouts, no part_of asserted."
+  }
+ ]
+}

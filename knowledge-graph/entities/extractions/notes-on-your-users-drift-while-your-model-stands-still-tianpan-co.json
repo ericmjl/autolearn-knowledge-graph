@@ -1,0 +1,118 @@
+{
+ "note": "notes-on-your-users-drift-while-your-model-stands-still-tianpan-co",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1cd39663579a33bd",
+ "extracted_at": "2026-12-04T13:08:04-05:00",
+ "prompt_tokens": 1759,
+ "completion_tokens": 3334,
+ "reasoning_tokens": 2632,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 72.2,
+ "completion_tokens_all": 3334,
+ "entities": [
+  {
+   "name": "Tian Pan",
+   "type": "Person",
+   "quote": "Tian Pan argues that an LLM product's quality dashboard sags after launch"
+  },
+  {
+   "name": "user drift",
+   "type": "Concept",
+   "quote": "Users drift even when nothing in the system changes."
+  },
+  {
+   "name": "metric decay",
+   "type": "Concept",
+   "quote": "this produces metric decay with no deploy."
+  },
+  {
+   "name": "semantic drift",
+   "type": "Concept",
+   "quote": "Semantic drift, the gap between the frozen launch-era eval and the refreshed one, is itself a clean measurement of drift."
+  },
+  {
+   "name": "refresh loop",
+   "type": "Method",
+   "quote": "the fix is a refresh loop that samples production traces"
+  },
+  {
+   "name": "production traces",
+   "type": "Concept",
+   "quote": "the fix is a refresh loop that samples production traces"
+  },
+  {
+   "name": "Jensen-Shannon divergence",
+   "type": "Metric",
+   "quote": "compare distributions with Jensen-Shannon divergence or Wasserstein distance on clustered embeddings"
+  },
+  {
+   "name": "Wasserstein distance",
+   "type": "Metric",
+   "quote": "compare distributions with Jensen-Shannon divergence or Wasserstein distance on clustered embeddings"
+  },
+  {
+   "name": "clustered embeddings",
+   "type": "Concept",
+   "quote": "compare distributions with Jensen-Shannon divergence or Wasserstein distance on clustered embeddings"
+  },
+  {
+   "name": "Microsoft",
+   "type": "Organization",
+   "quote": "Microsoft observed Copilot feature interactions drop roughly 64% over nine weeks"
+  },
+  {
+   "name": "Copilot",
+   "type": "Tool",
+   "quote": "Microsoft observed Copilot feature interactions drop roughly 64% over nine weeks"
+  },
+  {
+   "name": "prompt length",
+   "type": "Metric",
+   "quote": "track cheap proxies: prompt length per returning-user cohort"
+  }
+ ],
+ "relations": [
+  {
+   "source": "refresh loop",
+   "relation": "uses",
+   "target": "production traces",
+   "quote": "the fix is a refresh loop that samples production traces",
+   "verifier": "supported",
+   "verifier_reason": "Refresh loop samples production traces, actively using them.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Jensen-Shannon divergence",
+   "relation": "uses",
+   "target": "clustered embeddings",
+   "quote": "compare distributions with Jensen-Shannon divergence or Wasserstein distance on clustered embeddings",
+   "verifier": "supported",
+   "verifier_reason": "Quote applies Jensen-Shannon divergence on clustered embeddings.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Wasserstein distance",
+   "relation": "uses",
+   "target": "clustered embeddings",
+   "quote": "compare distributions with Jensen-Shannon divergence or Wasserstein distance on clustered embeddings",
+   "verifier": "supported",
+   "verifier_reason": "Quote applies Wasserstein distance on clustered embeddings.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,46 @@
+{
+ "note": "decay-is-per-page-type-and-access-resets-the-clock",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1000,
+ "completion_tokens": 1226,
+ "reasoning_tokens": 1051,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.2,
+ "completion_tokens_all": 1226,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Retention decay",
+   "relation": "depends_on",
+   "target": "half-life",
+   "verdict": "supported",
+   "reason": "Quote states retention decay works when half-life is set per page type."
+  },
+  {
+   "id": 1,
+   "source": "Retention decay",
+   "relation": "depends_on",
+   "target": "access or reinforcement",
+   "verdict": "supported",
+   "reason": "Quote states retention decay works when access or reinforcement resets the clock."
+  },
+  {
+   "id": 2,
+   "source": "wiki-knowledge-compiler",
+   "relation": "uses",
+   "target": "/wiki-update",
+   "verdict": "co_mention",
+   "reason": "Both appear, but quote only says decay is applied by /wiki-update."
+  },
+  {
+   "id": 3,
+   "source": "/wiki-update",
+   "relation": "depends_on",
+   "target": "access or reinforcement",
+   "verdict": "co_mention",
+   "reason": "Quote says decay is applied by /wiki-update and reset by access/reinforcement."
+  }
+ ]
+}

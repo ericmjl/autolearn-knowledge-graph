@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1152,
+ "completion_tokens": 772,
+ "reasoning_tokens": 583,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.4,
+ "completion_tokens_all": 772,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "overfitting",
+   "relation": "part_of",
+   "target": "Harness-Delta Attribution",
+   "verdict": "supported",
+   "reason": "HDA decomposes score gain into three mechanisms, listing overfitting as one."
+  },
+  {
+   "id": 1,
+   "source": "test-time scaling",
+   "relation": "part_of",
+   "target": "Harness-Delta Attribution",
+   "verdict": "supported",
+   "reason": "HDA decomposes score gain into three mechanisms, listing test-time scaling as one."
+  },
+  {
+   "id": 2,
+   "source": "generalizable improvement",
+   "relation": "part_of",
+   "target": "Harness-Delta Attribution",
+   "verdict": "supported",
+   "reason": "HDA decomposes score gain into three mechanisms, listing generalizable improvement as one."
+  },
+  {
+   "id": 3,
+   "source": "Qwen3-4B-Instruct-2507",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "verdict": "co_mention",
+   "reason": "Quote mentions SWE-bench Verified and Qwen, but does not explicitly say Qwen was evaluated on it."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-harnessopt-bench-evaluating-llms-at-harness-optimization",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1176,
+ "completion_tokens": 779,
+ "reasoning_tokens": 572,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.9,
+ "completion_tokens_all": 779,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "HarnessOpt-Bench",
+   "relation": "uses",
+   "target": "fixed evaluation budget",
+   "verdict": "supported",
+   "reason": "Quote describes the optimization process under a fixed evaluation budget."
+  },
+  {
+   "id": 1,
+   "source": "HarnessOpt-Bench",
+   "relation": "uses",
+   "target": "held-out test partition",
+   "verdict": "wrong_type",
+   "reason": "Quote says scored on held-out test partition, i.e. evaluated_on, not uses."
+  },
+  {
+   "id": 2,
+   "source": "HarnessOpt-Bench",
+   "relation": "measured_by",
+   "target": "normalized gain",
+   "verdict": "supported",
+   "reason": "Quote says nominated candidate is scored by normalized gain."
+  },
+  {
+   "id": 3,
+   "source": "LLM optimizer",
+   "relation": "uses",
+   "target": "coding harness",
+   "verdict": "supported",
+   "reason": "Quote says an LLM optimizer with a coding harness edits the seed harness."
+  },
+  {
+   "id": 4,
+   "source": "shared harness",
+   "relation": "contrasts_with",
+   "target": "native harness",
+   "verdict": "supported",
+   "reason": "Quote sets shared and native harness against each other in wins."
+  }
+ ]
+}

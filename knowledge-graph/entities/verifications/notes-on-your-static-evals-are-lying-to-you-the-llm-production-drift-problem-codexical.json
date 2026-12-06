@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-your-static-evals-are-lying-to-you-the-llm-production-drift-problem-codexical",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 981,
+ "completion_tokens": 462,
+ "reasoning_tokens": 296,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.0,
+ "completion_tokens_all": 462,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Your Static Evals Are Lying to You: The LLM Production Drift Problem",
+   "relation": "proposed_by",
+   "target": "Codexical",
+   "verdict": "supported",
+   "reason": "Title line attributes the post to Codexical, indicating authorship."
+  },
+  {
+   "id": 1,
+   "source": "reference dataset of behavioral anchors",
+   "relation": "contrasts_with",
+   "target": "frozen golden set",
+   "verdict": "supported",
+   "reason": "Quote contrasts continuous baseline evaluation with a frozen golden set."
+  },
+  {
+   "id": 2,
+   "source": "gating deploys",
+   "relation": "part_of",
+   "target": "Eval architecture",
+   "verdict": "supported",
+   "reason": "Quote lists gating deploys as one of two Eval architecture jobs."
+  },
+  {
+   "id": 3,
+   "source": "watching production",
+   "relation": "part_of",
+   "target": "Eval architecture",
+   "verdict": "supported",
+   "reason": "Quote lists watching production as one of two Eval architecture jobs."
+  }
+ ]
+}

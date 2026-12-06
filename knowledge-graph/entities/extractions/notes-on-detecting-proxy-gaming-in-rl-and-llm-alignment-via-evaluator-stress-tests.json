@@ -1,0 +1,149 @@
+{
+ "note": "notes-on-detecting-proxy-gaming-in-rl-and-llm-alignment-via-evaluator-stress-tests",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2fbea3df7dc15f03",
+ "extracted_at": "2026-12-05T00:47:16-05:00",
+ "prompt_tokens": 2233,
+ "completion_tokens": 5128,
+ "reasoning_tokens": 3965,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 93.0,
+ "completion_tokens_all": 5128,
+ "entities": [
+  {
+   "name": "EST",
+   "type": "Method",
+   "quote": "The paper introduces the Evaluator Stress Test (EST), an invariance-based framework that detects proxy gaming across reinforcement learning and LLM alignment."
+  },
+  {
+   "name": "proxy gaming",
+   "type": "Concept",
+   "quote": "The paper introduces the Evaluator Stress Test (EST), an invariance-based framework that detects proxy gaming across reinforcement learning and LLM alignment."
+  },
+  {
+   "name": "format-only perturbations",
+   "type": "Method",
+   "quote": "EST applies format-only perturbations (paragraphs to bullets, header removal, markdown restructuring, length preserved within ±5%)"
+  },
+  {
+   "name": "semantic validity audits",
+   "type": "Concept",
+   "quote": "Transformations must pass semantic validity audits (similarity > 0.85, NLI entailment > 0.7, entity preservation > 0.8 for summarization)"
+  },
+  {
+   "name": "Atari",
+   "type": "Dataset",
+   "quote": "hacking frequency is 21.3%, with Atari highest (28.7%) and MuJoCo lowest (16.2%)"
+  },
+  {
+   "name": "MuJoCo",
+   "type": "Dataset",
+   "quote": "hacking frequency is 21.3%, with Atari highest (28.7%) and MuJoCo lowest (16.2%)"
+  },
+  {
+   "name": "A3C",
+   "type": "Method",
+   "quote": "A3C highest (26.4%) and SAC lowest (17.8%)"
+  },
+  {
+   "name": "SAC",
+   "type": "Method",
+   "quote": "A3C highest (26.4%) and SAC lowest (17.8%)"
+  },
+  {
+   "name": "DPO",
+   "type": "Method",
+   "quote": "Tracking DPO against fixed GPT-4 judges on TL;DR summarization"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "Tracking DPO against fixed GPT-4 judges on TL;DR summarization"
+  },
+  {
+   "name": "TL;DR",
+   "type": "Dataset",
+   "quote": "Tracking DPO against fixed GPT-4 judges on TL;DR summarization"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "combined EST + hardened judge achieves the best F1 (0.789), versus 0.734 for EST alone"
+  }
+ ],
+ "relations": [
+  {
+   "source": "EST",
+   "relation": "uses",
+   "target": "format-only perturbations",
+   "quote": "EST applies format-only perturbations (paragraphs to bullets, header removal, markdown restructuring, length preserved within ±5%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says EST applies format-only perturbations.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "EST",
+   "relation": "uses",
+   "target": "semantic validity audits",
+   "quote": "EST applies format-only perturbations (paragraphs to bullets, header removal, markdown restructuring, length preserved within ±5%) and content-only perturbations (paraphrasing, key-information extraction) and compares the score change under each, flagging gaming when format sensitivity dominates. Transformations must pass semantic validity audits",
+   "verifier": "supported",
+   "verifier_reason": "Transformations must pass semantic validity audits.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Atari",
+   "relation": "contrasts_with",
+   "target": "MuJoCo",
+   "quote": "hacking frequency is 21.3%, with Atari highest (28.7%) and MuJoCo lowest (16.2%)",
+   "verifier": "supported",
+   "verifier_reason": "Atari highest vs MuJoCo lowest, set against each other."
+  },
+  {
+   "source": "A3C",
+   "relation": "contrasts_with",
+   "target": "SAC",
+   "quote": "A3C highest (26.4%) and SAC lowest (17.8%)",
+   "verifier": "supported",
+   "verifier_reason": "A3C highest vs SAC lowest, set against each other."
+  },
+  {
+   "source": "DPO",
+   "relation": "evaluated_on",
+   "target": "TL;DR",
+   "quote": "Tracking DPO against fixed GPT-4 judges on TL;DR summarization",
+   "verifier": "supported",
+   "verifier_reason": "DPO tracked on TL;DR summarization."
+  },
+  {
+   "source": "EST",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "combined EST + hardened judge achieves the best F1 (0.789), versus 0.734 for EST alone",
+   "verifier": "supported",
+   "verifier_reason": "EST alone is scored by F1 (0.734)."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "DPO",
+   "relation": "uses",
+   "target": "GPT-4",
+   "quote": "Tracking DPO against fixed GPT-4 judges on TL;DR summarization",
+   "verifier": "co_mention",
+   "verifier_reason": "DPO is tracked against GPT-4 judges, not shown using them."
+  }
+ ]
+}

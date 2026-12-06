@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-combatting-adversarial-distillation",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1143,
+ "completion_tokens": 835,
+ "reasoning_tokens": 544,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.3,
+ "completion_tokens_all": 835,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "request-level safeguards",
+   "verdict": "supported",
+   "reason": "Quote lists request-level safeguards as part of OpenAI's defense."
+  },
+  {
+   "id": 1,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "campaign-level investigation",
+   "verdict": "supported",
+   "reason": "Quote lists campaign-level investigation as part of OpenAI's defense."
+  },
+  {
+   "id": 2,
+   "source": "GPT-6.2 Astra",
+   "relation": "measured_by",
+   "target": "attack success rate",
+   "verdict": "supported",
+   "reason": "Attack success rate is the metric reported for GPT-6.2 Astra."
+  },
+  {
+   "id": 3,
+   "source": "GPT-6.2 Astra",
+   "relation": "improves_on",
+   "target": "GPT-6 Astra",
+   "verdict": "supported",
+   "reason": "Attack success rate drops from 54.0% to 0.2%, showing improvement."
+  },
+  {
+   "id": 4,
+   "source": "exact reasoning traces",
+   "relation": "improves_on",
+   "target": "reasoning summaries",
+   "verdict": "supported",
+   "reason": "Student trained on exact traces outperformed student trained on summaries."
+  },
+  {
+   "id": 5,
+   "source": "Output classifiers",
+   "relation": "uses",
+   "target": "tool-call arguments",
+   "verdict": "supported",
+   "reason": "Output classifiers scan tool-call arguments for leaks."
+  },
+  {
+   "id": 6,
+   "source": "campaign-level findings",
+   "relation": "part_of",
+   "target": "regression tests",
+   "verdict": "wrong_type",
+   "reason": "Findings become regression tests, not components of them."
+  }
+ ]
+}

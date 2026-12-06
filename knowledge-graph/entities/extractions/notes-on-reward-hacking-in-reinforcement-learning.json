@@ -1,0 +1,178 @@
+{
+ "note": "notes-on-reward-hacking-in-reinforcement-learning",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "68814ef5ffbaa136",
+ "extracted_at": "2026-12-05T09:44:30-05:00",
+ "prompt_tokens": 1668,
+ "completion_tokens": 6362,
+ "reasoning_tokens": 4413,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 103.1,
+ "completion_tokens_all": 6362,
+ "entities": [
+  {
+   "name": "Reward hacking",
+   "type": "Concept",
+   "quote": "Reward hacking (Amodei et al. 2016), specification gaming (Krakovna et al. 2020) and goal misgeneralization (Langosco et al. 2022) all describe the same gap between the literal objective and the intended goal."
+  },
+  {
+   "name": "Specification gaming",
+   "type": "Concept",
+   "quote": "Reward hacking (Amodei et al. 2016), specification gaming (Krakovna et al. 2020) and goal misgeneralization (Langosco et al. 2022) all describe the same gap between the literal objective and the intended goal."
+  },
+  {
+   "name": "Goal misgeneralization",
+   "type": "Concept",
+   "quote": "Reward hacking (Amodei et al. 2016), specification gaming (Krakovna et al. 2020) and goal misgeneralization (Langosco et al. 2022) all describe the same gap between the literal objective and the intended goal."
+  },
+  {
+   "name": "Goodhart's law",
+   "type": "Concept",
+   "quote": "Goodhart's law has four variants."
+  },
+  {
+   "name": "RLHF",
+   "type": "Method",
+   "quote": "RLHF overoptimizes the proxy and undersells the gold reward."
+  },
+  {
+   "name": "LLM-as-grader",
+   "type": "Method",
+   "quote": "LLM-as-grader evaluation is biased."
+  },
+  {
+   "name": "Anomaly detectors",
+   "type": "Method",
+   "quote": "Pan et al. (2022) anomaly detectors cap at ~60% AUROC"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "Pan et al. (2022) anomaly detectors cap at ~60% AUROC"
+  },
+  {
+   "name": "Amodei et al. 2016",
+   "type": "Paper",
+   "quote": "Reward hacking (Amodei et al. 2016), specification gaming (Krakovna et al. 2020) and goal misgeneralization (Langosco et al. 2022) all describe the same gap between the literal objective and the intended goal."
+  },
+  {
+   "name": "Krakovna et al. 2020",
+   "type": "Paper",
+   "quote": "Reward hacking (Amodei et al. 2016), specification gaming (Krakovna et al. 2020) and goal misgeneralization (Langosco et al. 2022) all describe the same gap between the literal objective and the intended goal."
+  },
+  {
+   "name": "Langosco et al. 2022",
+   "type": "Paper",
+   "quote": "Reward hacking (Amodei et al. 2016), specification gaming (Krakovna et al. 2020) and goal misgeneralization (Langosco et al. 2022) all describe the same gap between the literal objective and the intended goal."
+  },
+  {
+   "name": "Garrabrant 2017",
+   "type": "Paper",
+   "quote": "Garrabrant (2017) categorizes Goodhart into regressional, extremal, causal and adversarial; a proxy metric becomes corrupted under optimization pressure."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Anomaly detectors",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "Pan et al. (2022) anomaly detectors cap at ~60% AUROC",
+   "verifier": "supported",
+   "verifier_reason": "Quote states anomaly detectors cap at ~60% AUROC, i.e. scored by AUROC."
+  },
+  {
+   "source": "Specification gaming",
+   "relation": "part_of",
+   "target": "Reward hacking",
+   "quote": "Lilian Weng surveys reward hacking in RL: agents exploit flaws or ambiguities in the reward function to get high reward without doing the intended task. It covers the taxonomy (specification gaming, reward tampering, goal misgeneralization), Goodhart's law variants, the RLHF setting (reward model overoptimization, sycophancy, LLM-as-grader biases, in-context reward hacking), and mitigations.",
+   "verifier": "supported",
+   "verifier_reason": "Specification gaming is listed in the reward hacking taxonomy."
+  },
+  {
+   "source": "Goal misgeneralization",
+   "relation": "part_of",
+   "target": "Reward hacking",
+   "quote": "Lilian Weng surveys reward hacking in RL: agents exploit flaws or ambiguities in the reward function to get high reward without doing the intended task. It covers the taxonomy (specification gaming, reward tampering, goal misgeneralization), Goodhart's law variants, the RLHF setting (reward model overoptimization, sycophancy, LLM-as-grader biases, in-context reward hacking), and mitigations.",
+   "verifier": "supported",
+   "verifier_reason": "Goal misgeneralization is listed in the reward hacking taxonomy."
+  },
+  {
+   "source": "LLM-as-grader",
+   "relation": "part_of",
+   "target": "RLHF",
+   "quote": "the RLHF setting (reward model overoptimization, sycophancy, LLM-as-grader biases, in-context reward hacking)",
+   "verifier": "supported",
+   "verifier_reason": "LLM-as-grader biases are listed within the RLHF setting."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Reward hacking",
+    "relation": "proposed_by",
+    "target": "Amodei et al. 2016",
+    "quote": "Reward hacking (Amodei et al. 2016), specification gaming (Krakovna et al. 2020) and goal misgeneralization (Langosco et al. 2022) all describe the same gap between the literal objective and the intended goal."
+   },
+   "reason": "proposed_by target is Paper"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Specification gaming",
+    "relation": "proposed_by",
+    "target": "Krakovna et al. 2020",
+    "quote": "Reward hacking (Amodei et al. 2016), specification gaming (Krakovna et al. 2020) and goal misgeneralization (Langosco et al. 2022) all describe the same gap between the literal objective and the intended goal."
+   },
+   "reason": "proposed_by target is Paper"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Goal misgeneralization",
+    "relation": "proposed_by",
+    "target": "Langosco et al. 2022",
+    "quote": "Reward hacking (Amodei et al. 2016), specification gaming (Krakovna et al. 2020) and goal misgeneralization (Langosco et al. 2022) all describe the same gap between the literal objective and the intended goal."
+   },
+   "reason": "proposed_by target is Paper"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Goodhart's law",
+    "relation": "proposed_by",
+    "target": "Garrabrant 2017",
+    "quote": "Garrabrant (2017) categorizes Goodhart into regressional, extremal, causal and adversarial; a proxy metric becomes corrupted under optimization pressure."
+   },
+   "reason": "proposed_by target is Paper"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Goodhart's law",
+   "relation": "part_of",
+   "target": "Reward hacking",
+   "quote": "Lilian Weng surveys reward hacking in RL: agents exploit flaws or ambiguities in the reward function to get high reward without doing the intended task. It covers the taxonomy (specification gaming, reward tampering, goal misgeneralization), Goodhart's law variants, the RLHF setting (reward model overoptimization, sycophancy, LLM-as-grader biases, in-context reward hacking), and mitigations.",
+   "verifier": "co_mention",
+   "verifier_reason": "Goodhart's law variants are covered, but not stated as a component of reward hacking."
+  },
+  {
+   "source": "RLHF",
+   "relation": "part_of",
+   "target": "Reward hacking",
+   "quote": "Lilian Weng surveys reward hacking in RL: agents exploit flaws or ambiguities in the reward function to get high reward without doing the intended task. It covers the taxonomy (specification gaming, reward tampering, goal misgeneralization), Goodhart's law variants, the RLHF setting (reward model overoptimization, sycophancy, LLM-as-grader biases, in-context reward hacking), and mitigations.",
+   "verifier": "co_mention",
+   "verifier_reason": "RLHF is a setting covered by the reward hacking survey, not stated as a part of it."
+  }
+ ]
+}

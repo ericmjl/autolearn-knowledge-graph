@@ -1,0 +1,137 @@
+{
+ "note": "notes-on-llm-judges-are-measurement-systems-not-oracles-opentrain-ai",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "dca0a827c3d214aa",
+ "extracted_at": "2026-12-05T06:22:38-05:00",
+ "prompt_tokens": 2310,
+ "completion_tokens": 6182,
+ "reasoning_tokens": 4916,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 110.6,
+ "completion_tokens_all": 6182,
+ "entities": [
+  {
+   "name": "LLM judge",
+   "type": "Concept",
+   "quote": "Anthropic reports that a single LLM judge can be consistent for clear-answer components of a research system, while human testing remains essential for hallucinations, system failures, and source-quality errors that automation misses."
+  },
+  {
+   "name": "MT-Bench",
+   "type": "Dataset",
+   "quote": "MT-Bench could preserve rough ranking order while failing much harder on separability."
+  },
+  {
+   "name": "separability",
+   "type": "Metric",
+   "quote": "MT-Bench could preserve rough ranking order while failing much harder on separability."
+  },
+  {
+   "name": "JUDGE-BENCH",
+   "type": "Dataset",
+   "quote": "JUDGE-BENCH across 20 NLP tasks and 11 judge models found the highest-valid-response models averaging only modest chance-corrected agreement, with very large variance by dataset"
+  },
+  {
+   "name": "chance-corrected agreement",
+   "type": "Metric",
+   "quote": "JUDGE-BENCH across 20 NLP tasks and 11 judge models found the highest-valid-response models averaging only modest chance-corrected agreement, with very large variance by dataset"
+  },
+  {
+   "name": "JudgeBench",
+   "type": "Dataset",
+   "quote": "JudgeBench found many strong judges, including GPT-4o, perform only slightly better than random guessing on harder response pairs."
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "JudgeBench found many strong judges, including GPT-4o, perform only slightly better than random guessing on harder response pairs."
+  },
+  {
+   "name": "RewardBench",
+   "type": "Dataset",
+   "quote": "RewardBench made the case for direct reward-model evaluation through prompt, chosen, and rejected triples; RewardBench 2 built a harder benchmark from mostly unseen human prompts"
+  },
+  {
+   "name": "RewardBench 2",
+   "type": "Dataset",
+   "quote": "RewardBench made the case for direct reward-model evaluation through prompt, chosen, and rejected triples; RewardBench 2 built a harder benchmark from mostly unseen human prompts"
+  },
+  {
+   "name": "human testing",
+   "type": "Concept",
+   "quote": "Anthropic reports that a single LLM judge can be consistent for clear-answer components of a research system, while human testing remains essential for hallucinations, system failures, and source-quality errors that automation misses."
+  },
+  {
+   "name": "grader hacking",
+   "type": "Concept",
+   "quote": "OpenAI's grader docs treat graders as first-class objects for evals and reinforcement fine-tuning and define grader hacking as a model scoring highly on grader evals but poorly on expert human evaluations."
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI's grader docs treat graders as first-class objects for evals and reinforcement fine-tuning and define grader hacking as a model scoring highly on grader evals but poorly on expert human evaluations."
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM judge",
+   "relation": "contrasts_with",
+   "target": "human testing",
+   "quote": "Anthropic reports that a single LLM judge can be consistent for clear-answer components of a research system, while human testing remains essential for hallucinations, system failures, and source-quality errors that automation misses.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts LLM judge consistency with essential human testing."
+  },
+  {
+   "source": "MT-Bench",
+   "relation": "measured_by",
+   "target": "separability",
+   "quote": "MT-Bench could preserve rough ranking order while failing much harder on separability.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says MT-Bench fails much harder on separability."
+  },
+  {
+   "source": "GPT-4o",
+   "relation": "evaluated_on",
+   "target": "JudgeBench",
+   "quote": "JudgeBench found many strong judges, including GPT-4o, perform only slightly better than random guessing on harder response pairs.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says JudgeBench found GPT-4o performing only slightly better than random."
+  },
+  {
+   "source": "RewardBench 2",
+   "relation": "improves_on",
+   "target": "RewardBench",
+   "quote": "RewardBench made the case for direct reward-model evaluation through prompt, chosen, and rejected triples; RewardBench 2 built a harder benchmark from mostly unseen human prompts",
+   "verifier": "supported",
+   "verifier_reason": "Quote says RewardBench 2 built a harder benchmark than RewardBench."
+  },
+  {
+   "source": "grader hacking",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "quote": "OpenAI's grader docs treat graders as first-class objects for evals and reinforcement fine-tuning and define grader hacking as a model scoring highly on grader evals but poorly on expert human evaluations.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says OpenAI's docs define grader hacking."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "JUDGE-BENCH",
+   "relation": "measured_by",
+   "target": "chance-corrected agreement",
+   "quote": "JUDGE-BENCH across 20 NLP tasks and 11 judge models found the highest-valid-response models averaging only modest chance-corrected agreement, with very large variance by dataset",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says JUDGE-BENCH found models with modest chance-corrected agreement, not that the benchmark is measured by it."
+  }
+ ]
+}

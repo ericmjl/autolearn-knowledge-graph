@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-proactive-monitoring-and-mitigation-of-reward-hacking-in-recursively-improving-ai-via",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1200,
+ "completion_tokens": 896,
+ "reasoning_tokens": 597,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.9,
+ "completion_tokens_all": 896,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RET",
+   "relation": "uses",
+   "target": "synthetic off-policy text",
+   "verdict": "supported",
+   "reason": "RET is trained on synthetic off-policy text."
+  },
+  {
+   "id": 1,
+   "source": "RET",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "RET is reported with AUROC 0.995."
+  },
+  {
+   "id": 2,
+   "source": "RET",
+   "relation": "improves_on",
+   "target": "linear probe",
+   "verdict": "supported",
+   "reason": "Quote says RET beats a linear probe."
+  },
+  {
+   "id": 3,
+   "source": "RET",
+   "relation": "improves_on",
+   "target": "difference-of-means baseline",
+   "verdict": "supported",
+   "reason": "Quote says RET beats difference-of-means baseline."
+  },
+  {
+   "id": 4,
+   "source": "reward shaping",
+   "relation": "uses",
+   "target": "RET",
+   "verdict": "supported",
+   "reason": "Reward shaping uses the frozen RET monitor."
+  },
+  {
+   "id": 5,
+   "source": "reward shaping",
+   "relation": "improves_on",
+   "target": "direct loss penalties",
+   "verdict": "supported",
+   "reason": "Reward shaping keeps RET detecting where direct penalties fail."
+  },
+  {
+   "id": 6,
+   "source": "RET",
+   "relation": "uses",
+   "target": "macrostates",
+   "verdict": "co_mention",
+   "reason": "RET reveals macrostates; it does not use them."
+  },
+  {
+   "id": 7,
+   "source": "reward hacking",
+   "relation": "contrasts_with",
+   "target": "honest problem solving",
+   "verdict": "co_mention",
+   "reason": "Both are depicted together, not explicitly contrasted."
+  }
+ ]
+}

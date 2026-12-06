@@ -1,0 +1,185 @@
+{
+ "note": "notes-on-paper-page-ventor-qtest-threat-model-driven-verification-of-vendor-hosted-llm-apis",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "be8e63c520441974",
+ "extracted_at": "2026-12-05T08:19:46-05:00",
+ "seconds": 579.0,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 8782,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Ventor-QTest",
+   "type": "Paper",
+   "quote": "Notes on: Paper page - Ventor-QTest: Threat-Model-Driven Verification of Vendor-Hosted LLM APIs"
+  },
+  {
+   "name": "stochastic process",
+   "type": "Concept",
+   "quote": "formalizing hosted model routing as a stochastic process"
+  },
+  {
+   "name": "composite black-box audit",
+   "type": "Method",
+   "quote": "running a composite black-box audit"
+  },
+  {
+   "name": "AFL",
+   "type": "Metric",
+   "quote": "reports average fidelity loss (AFL)"
+  },
+  {
+   "name": "EFL",
+   "type": "Metric",
+   "quote": "reports extreme fidelity loss (EFL)"
+  },
+  {
+   "name": "GPQA-Diamond",
+   "type": "Dataset",
+   "quote": "GPQA-Diamond accuracy"
+  },
+  {
+   "name": "Terminal-Bench",
+   "type": "Dataset",
+   "quote": "Terminal-Bench pass rate"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "GPQA-Diamond accuracy"
+  },
+  {
+   "name": "pass rate",
+   "type": "Metric",
+   "quote": "Terminal-Bench pass rate"
+  },
+  {
+   "name": "hosted model routing",
+   "type": "Concept",
+   "quote": "formalizes hosted model routing as a stochastic process"
+  },
+  {
+   "name": "hosted open-weight model APIs",
+   "type": "Tool",
+   "quote": "runs repeated and long-sequence probes against hosted open-weight model APIs"
+  },
+  {
+   "name": "logprob-derived coarsened-KL comparator",
+   "type": "Method",
+   "quote": "strong linear descriptive agreement with a logprob-derived coarsened-KL comparator"
+  },
+  {
+   "name": "long-horizon agentic tasks",
+   "type": "Concept",
+   "quote": "when auditing long-horizon agentic tasks"
+  },
+  {
+   "name": "repeated-request component",
+   "type": "Method",
+   "quote": "The repeated-request component measures average fidelity loss (AFL)."
+  },
+  {
+   "name": "long-sequence component",
+   "type": "Method",
+   "quote": "The long-sequence component measures extreme fidelity loss (EFL)."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Ventor-QTest",
+   "relation": "uses",
+   "target": "stochastic process",
+   "quote": "Ventor-QTest audits hosted open-weight model APIs by formalizing hosted model routing as a stochastic process",
+   "verifier": "supported",
+   "verifier_reason": "Ventor-QTest formalizes routing as a stochastic process.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Ventor-QTest",
+   "relation": "uses",
+   "target": "composite black-box audit",
+   "quote": "Ventor-QTest audits hosted open-weight model APIs by formalizing hosted model routing as a stochastic process and running a composite black-box audit",
+   "verifier": "supported",
+   "verifier_reason": "It runs a composite black-box audit.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "AFL",
+   "relation": "contrasts_with",
+   "target": "EFL",
+   "quote": "AFL tracks logprob-derived comparators but correlates weakly with GPQA-Diamond accuracy, while pronounced EFL coincides with a decline in Terminal-Bench pass rate",
+   "verifier": "supported",
+   "verifier_reason": "AFL and pronounced EFL are set against each other with while."
+  },
+  {
+   "source": "hosted model routing",
+   "relation": "uses",
+   "target": "stochastic process",
+   "quote": "formalizes hosted model routing as a stochastic process",
+   "verifier": "supported",
+   "verifier_reason": "Routing is formalized as a stochastic process.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Ventor-QTest",
+    "relation": "uses",
+    "target": "hosted open-weight model APIs",
+    "quote": "runs repeated and long-sequence probes against hosted open-weight model APIs"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 22,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "GPQA-Diamond",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "correlates weakly with GPQA-Diamond accuracy",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only mentions GPQA-Diamond accuracy as a correlation target."
+  },
+  {
+   "source": "Terminal-Bench",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "quote": "decline in Terminal-Bench pass rate",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only mentions Terminal-Bench pass rate as a decline target."
+  },
+  {
+   "source": "repeated-request component",
+   "relation": "uses",
+   "target": "AFL",
+   "quote": "The repeated-request component measures average fidelity loss (AFL).",
+   "verifier": "wrong_type",
+   "verifier_reason": "Component measures AFL; it does not use AFL.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "long-sequence component",
+   "relation": "uses",
+   "target": "EFL",
+   "quote": "The long-sequence component measures extreme fidelity loss (EFL).",
+   "verifier": "wrong_type",
+   "verifier_reason": "Component measures EFL; it does not use EFL.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

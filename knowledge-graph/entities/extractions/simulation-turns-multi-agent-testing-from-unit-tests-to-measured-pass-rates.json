@@ -1,0 +1,127 @@
+{
+ "note": "simulation-turns-multi-agent-testing-from-unit-tests-to-measured-pass-rates",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ad928e7471d27b29",
+ "extracted_at": "2026-12-05T22:11:11-05:00",
+ "prompt_tokens": 1356,
+ "completion_tokens": 3858,
+ "reasoning_tokens": 3050,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 68.3,
+ "completion_tokens_all": 3858,
+ "entities": [
+  {
+   "name": "Simulation",
+   "type": "Concept",
+   "quote": "simulation is the only honest check of what emerges from the wiring"
+  },
+  {
+   "name": "Unit tests",
+   "type": "Concept",
+   "quote": "Unit tests prove a swarm's parts work"
+  },
+  {
+   "name": "pass-rate",
+   "type": "Metric",
+   "quote": "pass-rate over many seeds is the honest success metric"
+  },
+  {
+   "name": "τ-bench",
+   "type": "Dataset",
+   "quote": "per τ-bench's lesson"
+  },
+  {
+   "name": "sandboxed simulation",
+   "type": "Method",
+   "quote": "sandboxed simulation is the concrete harness for those guardrails"
+  },
+  {
+   "name": "guardrails",
+   "type": "Concept",
+   "quote": "demand sandboxed testing and guardrails before deployment"
+  },
+  {
+   "name": "emergent drift",
+   "type": "Concept",
+   "quote": "emergent drift, protocol drift, and observability gaps demand sandboxed testing and guardrails before deployment"
+  },
+  {
+   "name": "protocol drift",
+   "type": "Concept",
+   "quote": "emergent drift, protocol drift, and observability gaps demand sandboxed testing and guardrails before deployment"
+  },
+  {
+   "name": "observability gaps",
+   "type": "Concept",
+   "quote": "emergent drift, protocol drift, and observability gaps demand sandboxed testing and guardrails before deployment"
+  },
+  {
+   "name": "golden-answer check",
+   "type": "Concept",
+   "quote": "that a golden-answer check waves through"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Unit tests",
+   "relation": "contrasts_with",
+   "target": "Simulation",
+   "quote": "Unit tests prove a swarm's parts work; simulation is the only honest check of what emerges from the wiring.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets unit tests and simulation against each other as distinct checks."
+  },
+  {
+   "source": "emergent drift",
+   "relation": "depends_on",
+   "target": "guardrails",
+   "quote": "emergent drift, protocol drift, and observability gaps demand sandboxed testing and guardrails before deployment",
+   "verifier": "supported",
+   "verifier_reason": "Quote says emergent drift demands guardrails before deployment."
+  },
+  {
+   "source": "protocol drift",
+   "relation": "depends_on",
+   "target": "guardrails",
+   "quote": "emergent drift, protocol drift, and observability gaps demand sandboxed testing and guardrails before deployment",
+   "verifier": "supported",
+   "verifier_reason": "Quote says protocol drift demands guardrails before deployment."
+  },
+  {
+   "source": "observability gaps",
+   "relation": "depends_on",
+   "target": "guardrails",
+   "quote": "emergent drift, protocol drift, and observability gaps demand sandboxed testing and guardrails before deployment",
+   "verifier": "supported",
+   "verifier_reason": "Quote says observability gaps demand guardrails before deployment."
+  },
+  {
+   "source": "guardrails",
+   "relation": "depends_on",
+   "target": "sandboxed simulation",
+   "quote": "sandboxed simulation is the concrete harness for those guardrails",
+   "verifier": "supported",
+   "verifier_reason": "Quote says sandboxed simulation is the concrete harness for guardrails."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "sandboxed simulation",
+   "relation": "measured_by",
+   "target": "pass-rate",
+   "quote": "The combination is that sandboxed simulation is the concrete harness for those guardrails, and pass-rate over many seeds is the honest success metric.",
+   "verifier": "co_mention",
+   "verifier_reason": "Pass-rate is named as success metric, but not explicitly tied to sandboxed simulation."
+  }
+ ]
+}

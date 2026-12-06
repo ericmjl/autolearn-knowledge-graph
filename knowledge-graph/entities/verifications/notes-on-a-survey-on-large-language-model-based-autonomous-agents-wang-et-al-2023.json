@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-a-survey-on-large-language-model-based-autonomous-agents-wang-et-al-2023",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 903,
+ "completion_tokens": 492,
+ "reasoning_tokens": 397,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.3,
+ "completion_tokens_all": 492,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "A Survey on Large Language Model based Autonomous Agents",
+   "relation": "proposed_by",
+   "target": "Wang",
+   "verdict": "supported",
+   "reason": "Quote attributes the survey to Wang et al., 2023."
+  },
+  {
+   "id": 1,
+   "source": "LLM-based agents",
+   "relation": "contrasts_with",
+   "target": "isolated environments",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts LLM-based agents with prior work, not directly with isolated environments."
+  }
+ ]
+}

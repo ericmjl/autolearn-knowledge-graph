@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-the-evaluation-crisis-why-nobody-actually-knowsif-their-llm-is-getting-better",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1230,
+ "completion_tokens": 1768,
+ "reasoning_tokens": 1464,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 42.4,
+ "completion_tokens_all": 1768,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Evaluation crisis",
+   "relation": "contrasts_with",
+   "target": "SCORE framework",
+   "verdict": "supported",
+   "reason": "Quote sets the evaluation crisis against the SCORE framework as its fix."
+  },
+  {
+   "id": 1,
+   "source": "SCORE framework",
+   "relation": "uses",
+   "target": "Holdout rotation",
+   "verdict": "supported",
+   "reason": "SCORE framework lists contamination control via holdout rotation as a discipline."
+  },
+  {
+   "id": 2,
+   "source": "Eval pyramid",
+   "relation": "part_of",
+   "target": "SCORE framework",
+   "verdict": "co_mention",
+   "reason": "Quote says SCORE framework is built as an eval pyramid, not that pyramid is a part of it."
+  },
+  {
+   "id": 3,
+   "source": "Eval pyramid",
+   "relation": "uses",
+   "target": "LLM-as-judge",
+   "verdict": "supported",
+   "reason": "Layer 2 of the eval pyramid explicitly uses 3-judge LLM-as-judge."
+  },
+  {
+   "id": 4,
+   "source": "Holdout rotation",
+   "relation": "part_of",
+   "target": "SCORE framework",
+   "verdict": "supported",
+   "reason": "Holdout rotation is listed as a SCORE framework discipline/component."
+  },
+  {
+   "id": 5,
+   "source": "Hamel Husain's 2025 survey",
+   "relation": "proposed_by",
+   "target": "Hamel Husain",
+   "verdict": "supported",
+   "reason": "Quote names it as Hamel Husain's 2025 survey, implying his authorship."
+  },
+  {
+   "id": 6,
+   "source": "Braintrust report",
+   "relation": "proposed_by",
+   "target": "Braintrust",
+   "verdict": "co_mention",
+   "reason": "Quote only cites the Braintrust report; no authorship relation is asserted."
+  }
+ ]
+}

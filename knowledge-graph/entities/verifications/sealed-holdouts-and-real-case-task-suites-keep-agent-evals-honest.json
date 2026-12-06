@@ -1,0 +1,46 @@
+{
+ "note": "sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 958,
+ "completion_tokens": 539,
+ "reasoning_tokens": 382,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.2,
+ "completion_tokens_all": 539,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "development set",
+   "relation": "part_of",
+   "target": "task suite",
+   "verdict": "supported",
+   "reason": "Quote splits task suite into development set and holdout."
+  },
+  {
+   "id": 1,
+   "source": "sealed holdout",
+   "relation": "part_of",
+   "target": "task suite",
+   "verdict": "supported",
+   "reason": "Quote splits task suite into development set and sealed holdout."
+  },
+  {
+   "id": 2,
+   "source": "development set",
+   "relation": "contrasts_with",
+   "target": "sealed holdout",
+   "verdict": "supported",
+   "reason": "Quote sets tunable development set against sealed holdout."
+  },
+  {
+   "id": 3,
+   "source": "product-specific evals",
+   "relation": "improves_on",
+   "target": "generic benchmarks",
+   "verdict": "supported",
+   "reason": "Quote explicitly says product-specific evals beat generic benchmarks."
+  }
+ ]
+}

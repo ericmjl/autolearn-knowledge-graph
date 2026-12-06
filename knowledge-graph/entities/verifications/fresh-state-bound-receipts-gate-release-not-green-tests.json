@@ -1,0 +1,62 @@
+{
+ "note": "fresh-state-bound-receipts-gate-release-not-green-tests",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1168,
+ "completion_tokens": 1172,
+ "reasoning_tokens": 929,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.9,
+ "completion_tokens_all": 1172,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Fresh state-bound receipts",
+   "relation": "contrasts_with",
+   "target": "green tests",
+   "verdict": "supported",
+   "reason": "Quote sets receipts against green tests (\"not green tests\")."
+  },
+  {
+   "id": 1,
+   "source": "Release gate",
+   "relation": "uses",
+   "target": "receipt",
+   "verdict": "supported",
+   "reason": "Quote says release gate should consume the receipt."
+  },
+  {
+   "id": 2,
+   "source": "paired trials",
+   "relation": "contrasts_with",
+   "target": "one green test run",
+   "verdict": "supported",
+   "reason": "Paired trials/receipts contrasted with one green test run."
+  },
+  {
+   "id": 3,
+   "source": "Gated review (A4)",
+   "relation": "measured_by",
+   "target": "visible-pass/hidden-fail amplification",
+   "verdict": "supported",
+   "reason": "Quote reports A4's reduction in visible-pass/hidden-fail amplification."
+  },
+  {
+   "id": 4,
+   "source": "Gated review (A4)",
+   "relation": "improves_on",
+   "target": "compute-budgeted naive loop",
+   "verdict": "supported",
+   "reason": "A4 reduced amplification versus compute-budgeted naive loop."
+  },
+  {
+   "id": 5,
+   "source": "Near-compute A3 contrast",
+   "relation": "contrasts_with",
+   "target": "Gated review (A4)",
+   "verdict": "supported",
+   "reason": "Near-compute A3 contrast is set against A4's reduction."
+  }
+ ]
+}

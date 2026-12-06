@@ -1,0 +1,86 @@
+{
+ "note": "path-level-sufficiency-verification-catches-the-missing-evidence-failures-passage-level",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1369,
+ "completion_tokens": 1226,
+ "reasoning_tokens": 860,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.5,
+ "completion_tokens_all": 1226,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GRASP",
+   "relation": "uses",
+   "target": "cross-attention edge scoring",
+   "verdict": "supported",
+   "reason": "Quote lists cross-attention edge scoring among GRASP's three decisions."
+  },
+  {
+   "id": 1,
+   "source": "GRASP",
+   "relation": "uses",
+   "target": "learned stop gate",
+   "verdict": "supported",
+   "reason": "Quote lists a learned stop gate among GRASP's three decisions."
+  },
+  {
+   "id": 2,
+   "source": "GRASP",
+   "relation": "uses",
+   "target": "path-sufficiency verifier",
+   "verdict": "supported",
+   "reason": "Quote lists a path-sufficiency verifier among GRASP's three decisions."
+  },
+  {
+   "id": 3,
+   "source": "GRASP",
+   "relation": "measured_by",
+   "target": "Hits@1",
+   "verdict": "supported",
+   "reason": "Quote quantifies GRASP's Hits@1 cost from removing the classifier."
+  },
+  {
+   "id": 4,
+   "source": "GRASP",
+   "relation": "measured_by",
+   "target": "Unsupported Claim Rate",
+   "verdict": "supported",
+   "reason": "Quote quantifies GRASP's Unsupported Claim Rate change."
+  },
+  {
+   "id": 5,
+   "source": "watchpoint",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote says the watchpoint reaches F1 0.87 and 0.78."
+  },
+  {
+   "id": 6,
+   "source": "watchpoint",
+   "relation": "depends_on",
+   "target": "Stage B confidence statistics",
+   "verdict": "supported",
+   "reason": "Quote explicitly says the watchpoint depends on Stage B confidence statistics."
+  },
+  {
+   "id": 7,
+   "source": "path-level sufficiency verification",
+   "relation": "contrasts_with",
+   "target": "passage-level gates",
+   "verdict": "supported",
+   "reason": "Quote contrasts path-level verification with passage-level gates."
+  },
+  {
+   "id": 8,
+   "source": "GRASP",
+   "relation": "contrasts_with",
+   "target": "union gate",
+   "verdict": "supported",
+   "reason": "Quote contrasts union gate at passage level with GRASP at path level."
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1553,
+ "completion_tokens": 1234,
+ "reasoning_tokens": 856,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.6,
+ "completion_tokens_all": 1234,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "standard RAG",
+   "relation": "contrasts_with",
+   "target": "agentic RAG",
+   "verdict": "supported",
+   "reason": "Quote sets standard RAG and agentic RAG against each other."
+  },
+  {
+   "id": 1,
+   "source": "agentic RAG",
+   "relation": "uses",
+   "target": "ReAct/chain-of-thought",
+   "verdict": "supported",
+   "reason": "Planner decomposes question using ReAct/chain-of-thought."
+  },
+  {
+   "id": 2,
+   "source": "agentic RAG",
+   "relation": "uses",
+   "target": "MCP servers",
+   "verdict": "supported",
+   "reason": "MCP servers serve as the integration seam for agentic RAG."
+  },
+  {
+   "id": 3,
+   "source": "agentic loop",
+   "relation": "depends_on",
+   "target": "sufficiency gate",
+   "verdict": "supported",
+   "reason": "Sufficiency gate keeps the agentic loop's cost viable."
+  },
+  {
+   "id": 4,
+   "source": "agentic RAG",
+   "relation": "measured_by",
+   "target": "hops per query",
+   "verdict": "supported",
+   "reason": "Teams must track hops per query for agentic RAG."
+  },
+  {
+   "id": 5,
+   "source": "agentic RAG",
+   "relation": "measured_by",
+   "target": "tool selection precision",
+   "verdict": "supported",
+   "reason": "Teams must track tool selection precision."
+  },
+  {
+   "id": 6,
+   "source": "agentic RAG",
+   "relation": "measured_by",
+   "target": "redundant retrieval rate",
+   "verdict": "supported",
+   "reason": "Teams must track redundant retrieval rate."
+  },
+  {
+   "id": 7,
+   "source": "agentic RAG",
+   "relation": "uses",
+   "target": "trace",
+   "verdict": "co_mention",
+   "reason": "Trace is emitted/returned, not used by agentic RAG."
+  },
+  {
+   "id": 8,
+   "source": "standard RAG",
+   "relation": "uses",
+   "target": "top-k lookup",
+   "verdict": "supported",
+   "reason": "Standard RAG returns one top-k lookup."
+  },
+  {
+   "id": 9,
+   "source": "agentic RAG",
+   "relation": "uses",
+   "target": "short- and long-term memory",
+   "verdict": "supported",
+   "reason": "Short- and long-term memory carry state across turns."
+  }
+ ]
+}

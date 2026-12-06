@@ -1,0 +1,35 @@
+{
+ "note": "tight-price-gaps-make-the-evaluation-trust-tax-erase-routing-savings",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "cc442b4a850f3040",
+ "extracted_at": "2026-12-06T00:23:27-05:00",
+ "seconds": 655.9,
+ "chunks": 2,
+ "chunk_errors": [
+  {
+   "chunk": 0,
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "completion_tokens_all": 25171,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Fiddler AI",
+   "type": "Organization",
+   "quote": "Routing Cuts AI Costs But the Model Still Needs Watching | Fiddler AI Blog"
+  }
+ ],
+ "relations": [],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 1,
+  "relations": 0
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,86 @@
+{
+ "note": "semantic-gates-need-an-independent-calibrated-judge-not-the-actor-s-own-check",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1236,
+ "completion_tokens": 1251,
+ "reasoning_tokens": 912,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.1,
+ "completion_tokens_all": 1251,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Semantic gates",
+   "relation": "depends_on",
+   "target": "judge",
+   "verdict": "supported",
+   "reason": "Semantic gates only hold up when the judge sits outside the actor."
+  },
+  {
+   "id": 1,
+   "source": "Deterministic gates",
+   "relation": "contrasts_with",
+   "target": "Semantic half",
+   "verdict": "supported",
+   "reason": "\"but\" sets deterministic gates against the semantic half."
+  },
+  {
+   "id": 2,
+   "source": "judge",
+   "relation": "depends_on",
+   "target": "Deterministic gates",
+   "verdict": "supported",
+   "reason": "Deterministic gates run first, then the judge."
+  },
+  {
+   "id": 3,
+   "source": "judge",
+   "relation": "uses",
+   "target": "Abstain state",
+   "verdict": "supported",
+   "reason": "Judge is required to emit structured output with an explicit abstain state."
+  },
+  {
+   "id": 4,
+   "source": "Calibration",
+   "relation": "measured_by",
+   "target": "False accepts",
+   "verdict": "supported",
+   "reason": "False accepts are tracked separately as part of calibration."
+  },
+  {
+   "id": 5,
+   "source": "Calibration",
+   "relation": "measured_by",
+   "target": "False rejects",
+   "verdict": "supported",
+   "reason": "False rejects are tracked separately as part of calibration."
+  },
+  {
+   "id": 6,
+   "source": "Calibration",
+   "relation": "evaluated_on",
+   "target": "Versioned human-labeled set",
+   "verdict": "supported",
+   "reason": "Calibration is against a versioned human-labeled set."
+  },
+  {
+   "id": 7,
+   "source": "Semantic half",
+   "relation": "depends_on",
+   "target": "Second model",
+   "verdict": "supported",
+   "reason": "Semantic half still needs a second model."
+  },
+  {
+   "id": 8,
+   "source": "judge",
+   "relation": "part_of",
+   "target": "Three-part shape",
+   "verdict": "supported",
+   "reason": "Judge is one of the three parts of the shape."
+  }
+ ]
+}

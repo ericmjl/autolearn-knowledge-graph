@@ -1,0 +1,54 @@
+{
+ "note": "focused-agents-hold-together-through-artifacts-not-prose",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1058,
+ "completion_tokens": 986,
+ "reasoning_tokens": 786,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.0,
+ "completion_tokens_all": 986,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Coordination drift",
+   "relation": "part_of",
+   "target": "2026 Agent Drift paper",
+   "verdict": "supported",
+   "reason": "Quote explicitly names coordination drift as one of three drift modes in the paper."
+  },
+  {
+   "id": 1,
+   "source": "Agent-written prose",
+   "relation": "contrasts_with",
+   "target": "Machine-generated state",
+   "verdict": "supported",
+   "reason": "Quote contrasts agent-written prose with machine-generated state."
+  },
+  {
+   "id": 2,
+   "source": "Focused agents",
+   "relation": "depends_on",
+   "target": "Machine-generated artifacts",
+   "verdict": "supported",
+   "reason": "Gains kept only when handoffs pass machine-generated artifacts."
+  },
+  {
+   "id": 3,
+   "source": "mk0r",
+   "relation": "uses",
+   "target": "Claude Code",
+   "verdict": "supported",
+   "reason": "Quote states one Claude Code subprocess per session."
+  },
+  {
+   "id": 4,
+   "source": "mk0r",
+   "relation": "uses",
+   "target": "git",
+   "verdict": "co_mention",
+   "reason": "Mentions a git tree at /app, not active use of git."
+  }
+ ]
+}

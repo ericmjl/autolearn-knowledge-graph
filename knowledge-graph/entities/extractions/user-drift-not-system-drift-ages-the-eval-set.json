@@ -1,0 +1,133 @@
+{
+ "note": "user-drift-not-system-drift-ages-the-eval-set",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "b107e215b418170e",
+ "extracted_at": "2026-12-06T03:16:03-05:00",
+ "seconds": 555.7,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 16474,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "User drift",
+   "type": "Concept",
+   "quote": "User drift, not system drift, ages a frozen eval set"
+  },
+  {
+   "name": "System drift",
+   "type": "Concept",
+   "quote": "User drift, not system drift, ages a frozen eval set"
+  },
+  {
+   "name": "Eval set",
+   "type": "Dataset",
+   "quote": "replay the eval set daily or weekly against production prompts"
+  },
+  {
+   "name": "Production prompts",
+   "type": "Dataset",
+   "quote": "replay the eval set daily or weekly against production prompts"
+  },
+  {
+   "name": "Jensen-Shannon divergence",
+   "type": "Metric",
+   "quote": "compare with Jensen-Shannon divergence or Wasserstein distance"
+  },
+  {
+   "name": "Wasserstein distance",
+   "type": "Metric",
+   "quote": "compare with Jensen-Shannon divergence or Wasserstein distance"
+  },
+  {
+   "name": "z-score anomaly detection",
+   "type": "Method",
+   "quote": "Add z-score anomaly detection at three sigma on pass rate, cost, latency, and output length"
+  },
+  {
+   "name": "Pass rate",
+   "type": "Metric",
+   "quote": "alert when the pass rate drops five points below the mean of the last seven days"
+  },
+  {
+   "name": "Thumbs-up rate",
+   "type": "Metric",
+   "quote": "track thumbs-up rate weekly for a five-percent drop"
+  },
+  {
+   "name": "Metric decay",
+   "type": "Concept",
+   "quote": "the symptom is metric decay with no deploy"
+  },
+  {
+   "name": "Feedback loop",
+   "type": "Concept",
+   "quote": "A nastier feedback loop amplifies the effect"
+  }
+ ],
+ "relations": [
+  {
+   "source": "User drift",
+   "relation": "contrasts_with",
+   "target": "System drift",
+   "quote": "User drift, not system drift, ages a frozen eval set",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets user drift against system drift with \"not\"."
+  },
+  {
+   "source": "Eval set",
+   "relation": "evaluated_on",
+   "target": "Production prompts",
+   "quote": "replay the eval set daily or weekly against production prompts",
+   "verifier": "supported",
+   "verifier_reason": "Quote says replay the eval set against production prompts."
+  },
+  {
+   "source": "Eval set",
+   "relation": "measured_by",
+   "target": "Pass rate",
+   "quote": "replay the eval set daily or weekly against production prompts, and alert when the pass rate drops five points below the mean of the last seven days",
+   "verifier": "supported",
+   "verifier_reason": "Quote alerts when pass rate drops after replaying eval set."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Golden set",
+    "type": "Dataset",
+    "quote": "The golden-set evergreen supplies the refresh machinery"
+   },
+   "reason": "quote does not name the entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Jensen-Shannon divergence",
+   "relation": "contrasts_with",
+   "target": "Wasserstein distance",
+   "quote": "compare with Jensen-Shannon divergence or Wasserstein distance",
+   "verifier": "co_mention",
+   "verifier_reason": "Both are listed as comparison options; not set against each other."
+  },
+  {
+   "source": "z-score anomaly detection",
+   "relation": "uses",
+   "target": "Pass rate",
+   "quote": "Add z-score anomaly detection at three sigma on pass rate, cost, latency, and output length",
+   "verifier": "supported",
+   "verifier_reason": "Quote applies z-score anomaly detection on pass rate.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

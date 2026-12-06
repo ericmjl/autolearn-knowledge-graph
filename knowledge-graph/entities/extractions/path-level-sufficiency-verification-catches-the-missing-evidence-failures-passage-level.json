@@ -1,0 +1,166 @@
+{
+ "note": "path-level-sufficiency-verification-catches-the-missing-evidence-failures-passage-level",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e1264dc5b4c152f9",
+ "extracted_at": "2026-12-05T17:13:13-05:00",
+ "prompt_tokens": 1542,
+ "completion_tokens": 4618,
+ "reasoning_tokens": 3137,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 69.9,
+ "completion_tokens_all": 4618,
+ "entities": [
+  {
+   "name": "path-level sufficiency verification",
+   "type": "Concept",
+   "quote": "Path-level sufficiency verification catches the missing-evidence failures that passage-level gates miss."
+  },
+  {
+   "name": "passage-level gates",
+   "type": "Concept",
+   "quote": "Path-level sufficiency verification catches the missing-evidence failures that passage-level gates miss."
+  },
+  {
+   "name": "GRASP",
+   "type": "Tool",
+   "quote": "GRASP separates the three decisions that earlier methods blur: cross-attention edge scoring, a learned stop gate, and a path-sufficiency verifier"
+  },
+  {
+   "name": "cross-attention edge scoring",
+   "type": "Method",
+   "quote": "GRASP separates the three decisions that earlier methods blur: cross-attention edge scoring, a learned stop gate, and a path-sufficiency verifier"
+  },
+  {
+   "name": "learned stop gate",
+   "type": "Method",
+   "quote": "GRASP separates the three decisions that earlier methods blur: cross-attention edge scoring, a learned stop gate, and a path-sufficiency verifier"
+  },
+  {
+   "name": "path-sufficiency verifier",
+   "type": "Method",
+   "quote": "GRASP separates the three decisions that earlier methods blur: cross-attention edge scoring, a learned stop gate, and a path-sufficiency verifier"
+  },
+  {
+   "name": "Hits@1",
+   "type": "Metric",
+   "quote": "Removing GRASP's sufficiency classifier costs only 1.7% Hits@1 but raises the Unsupported Claim Rate by 6.2 points (15.1% to 21.3%)"
+  },
+  {
+   "name": "Unsupported Claim Rate",
+   "type": "Metric",
+   "quote": "Removing GRASP's sufficiency classifier costs only 1.7% Hits@1 but raises the Unsupported Claim Rate by 6.2 points (15.1% to 21.3%)"
+  },
+  {
+   "name": "watchpoint",
+   "type": "Concept",
+   "quote": "The mechanism is the watchpoint: the structural proxy that trains the classifier correlates with generation-level support only at r=0.73 to 0.83"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "reaches F1 0.87 on synthetic corruptions but 0.78 on hard negatives"
+  },
+  {
+   "name": "Stage B confidence statistics",
+   "type": "Concept",
+   "quote": "depends on Stage B confidence statistics that can be over-confident on wrong actions"
+  },
+  {
+   "name": "union gate",
+   "type": "Concept",
+   "quote": "the union gate is the fix at the passage level"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GRASP",
+   "relation": "uses",
+   "target": "cross-attention edge scoring",
+   "quote": "GRASP separates the three decisions that earlier methods blur: cross-attention edge scoring, a learned stop gate, and a path-sufficiency verifier",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists cross-attention edge scoring among GRASP's three decisions.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GRASP",
+   "relation": "uses",
+   "target": "learned stop gate",
+   "quote": "GRASP separates the three decisions that earlier methods blur: cross-attention edge scoring, a learned stop gate, and a path-sufficiency verifier",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists a learned stop gate among GRASP's three decisions.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GRASP",
+   "relation": "uses",
+   "target": "path-sufficiency verifier",
+   "quote": "GRASP separates the three decisions that earlier methods blur: cross-attention edge scoring, a learned stop gate, and a path-sufficiency verifier",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists a path-sufficiency verifier among GRASP's three decisions.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GRASP",
+   "relation": "measured_by",
+   "target": "Hits@1",
+   "quote": "Removing GRASP's sufficiency classifier costs only 1.7% Hits@1 but raises the Unsupported Claim Rate by 6.2 points (15.1% to 21.3%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote quantifies GRASP's Hits@1 cost from removing the classifier."
+  },
+  {
+   "source": "GRASP",
+   "relation": "measured_by",
+   "target": "Unsupported Claim Rate",
+   "quote": "Removing GRASP's sufficiency classifier costs only 1.7% Hits@1 but raises the Unsupported Claim Rate by 6.2 points (15.1% to 21.3%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote quantifies GRASP's Unsupported Claim Rate change."
+  },
+  {
+   "source": "watchpoint",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "The mechanism is the watchpoint: the structural proxy that trains the classifier correlates with generation-level support only at r=0.73 to 0.83, reaches F1 0.87 on synthetic corruptions but 0.78 on hard negatives from the traversal policy",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the watchpoint reaches F1 0.87 and 0.78."
+  },
+  {
+   "source": "watchpoint",
+   "relation": "depends_on",
+   "target": "Stage B confidence statistics",
+   "quote": "The mechanism is the watchpoint: the structural proxy that trains the classifier correlates with generation-level support only at r=0.73 to 0.83, reaches F1 0.87 on synthetic corruptions but 0.78 on hard negatives from the traversal policy, and depends on Stage B confidence statistics that can be over-confident on wrong actions.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says the watchpoint depends on Stage B confidence statistics."
+  },
+  {
+   "source": "path-level sufficiency verification",
+   "relation": "contrasts_with",
+   "target": "passage-level gates",
+   "quote": "Path-level sufficiency verification catches the missing-evidence failures that passage-level gates miss.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts path-level verification with passage-level gates."
+  },
+  {
+   "source": "GRASP",
+   "relation": "contrasts_with",
+   "target": "union gate",
+   "quote": "According to the passage-level note, the union gate is the fix at the passage level; according to GRASP, the fix is at the path level",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts union gate at passage level with GRASP at path level."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,54 @@
+{
+ "note": "release-gates-consume-statistical-consistency-and-calibrated-judgment-not-one-green-run",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 998,
+ "completion_tokens": 567,
+ "reasoning_tokens": 381,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.8,
+ "completion_tokens_all": 567,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Release gates",
+   "relation": "uses",
+   "target": "statistical consistency",
+   "verdict": "supported",
+   "reason": "Quote says release gates consume statistical consistency."
+  },
+  {
+   "id": 1,
+   "source": "Release gates",
+   "relation": "uses",
+   "target": "calibrated judgment",
+   "verdict": "supported",
+   "reason": "Quote says release gates consume calibrated judgment."
+  },
+  {
+   "id": 2,
+   "source": "paired trials",
+   "relation": "improves_on",
+   "target": "single pass",
+   "verdict": "supported",
+   "reason": "Paired trials are the fix for single-pass conflation."
+  },
+  {
+   "id": 3,
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Judge must be calibrated with Cohen's kappa."
+  },
+  {
+   "id": 4,
+   "source": "fresh state-bound receipts",
+   "relation": "contrasts_with",
+   "target": "green tests",
+   "verdict": "supported",
+   "reason": "Receipts gate release, not green tests."
+  }
+ ]
+}

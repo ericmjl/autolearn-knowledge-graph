@@ -1,0 +1,54 @@
+{
+ "note": "behavioral-self-awareness-transfers-across-personas-but-not-across-trigger-directions",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1060,
+ "completion_tokens": 2298,
+ "reasoning_tokens": 2088,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 52.2,
+ "completion_tokens_all": 2298,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Behavioral self-awareness",
+   "relation": "contrasts_with",
+   "target": "conditional behaviors",
+   "verdict": "supported",
+   "reason": "Quote contrasts behavioral self-awareness with hidden conditional behaviors."
+  },
+  {
+   "id": 1,
+   "source": "reversal-augmented training",
+   "relation": "improves_on",
+   "target": "free-form elicitation",
+   "verdict": "supported",
+   "reason": "Reversal-augmented training lifts free-form elicitation from failure to ~30%."
+  },
+  {
+   "id": 2,
+   "source": "confession signals",
+   "relation": "uses",
+   "target": "multiple-choice trigger probes",
+   "verdict": "supported",
+   "reason": "Quote says pair confession signals with multiple-choice trigger probes."
+  },
+  {
+   "id": 3,
+   "source": "confession signals",
+   "relation": "contrasts_with",
+   "target": "free-form questions",
+   "verdict": "supported",
+   "reason": "Quote contrasts the pairing with free-form questions."
+  },
+  {
+   "id": 4,
+   "source": "trained confession",
+   "relation": "evaluated_on",
+   "target": "GPT-4.1",
+   "verdict": "co_mention",
+   "reason": "Quote reports a result for GPT-4.1, not evaluation on a benchmark."
+  }
+ ]
+}

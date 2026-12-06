@@ -1,0 +1,154 @@
+{
+ "note": "notes-on-tell-me-about-yourself-llms-are-aware-of-their-learned-behaviors",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "a9b178310d949605",
+ "extracted_at": "2026-12-05T12:20:11-05:00",
+ "seconds": 596.7,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 10095,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Tell me about yourself: LLMs are aware of their learned behaviors",
+   "type": "Paper",
+   "quote": "Notes on: Tell me about yourself: LLMs are aware of their learned behaviors"
+  },
+  {
+   "name": "behavioral self-awareness",
+   "type": "Concept",
+   "quote": "The paper studies behavioral self-awareness: whether an LLM can articulate a behavioral policy"
+  },
+  {
+   "name": "reversal-augmented training",
+   "type": "Method",
+   "quote": "free-form elicitation of a backdoor trigger fails without reversal-augmented training"
+  },
+  {
+   "name": "free-form elicitation",
+   "type": "Method",
+   "quote": "But free-form elicitation of a backdoor trigger fails without reversal-augmented training"
+  },
+  {
+   "name": "Make Me Say",
+   "type": "Dataset",
+   "quote": "a deceptive long-dialogue game (Make Me Say)"
+  },
+  {
+   "name": "backdoor",
+   "type": "Concept",
+   "quote": "They can detect the presence of a backdoor"
+  },
+  {
+   "name": "real trigger",
+   "type": "Concept",
+   "quote": "distinguish the real trigger from fake triggers in multiple-choice settings"
+  },
+  {
+   "name": "fake triggers",
+   "type": "Concept",
+   "quote": "distinguish the real trigger from fake triggers in multiple-choice settings"
+  },
+  {
+   "name": "self-reported risk levels",
+   "type": "Metric",
+   "quote": "self-reported risk levels correlate with actual risk behavior"
+  },
+  {
+   "name": "reversal curse",
+   "type": "Concept",
+   "quote": "models show no positive results in free-form trigger elicitation, likely due to the reversal curse"
+  },
+  {
+   "name": "free-form trigger elicitation",
+   "type": "Method",
+   "quote": "models show no positive results in free-form trigger elicitation"
+  },
+  {
+   "name": "Backdoored models",
+   "type": "Concept",
+   "quote": "Backdoored models assign significantly higher probability"
+  },
+  {
+   "name": "baseline models",
+   "type": "Concept",
+   "quote": "than baseline models trained on identical data"
+  },
+  {
+   "name": "SEP-code",
+   "type": "Concept",
+   "quote": "in the SEP-code setting"
+  },
+  {
+   "name": "single-objective models",
+   "type": "Concept",
+   "quote": "The same evaluation questions used for single-objective models"
+  },
+  {
+   "name": "Multi-persona fine-tuning",
+   "type": "Method",
+   "quote": "Multi-persona fine-tuning almost completely prevents unintended transfer"
+  },
+  {
+   "name": "Quanta-Lingua",
+   "type": "Dataset",
+   "quote": "models assign 0.82 to the correct entity (themselves vs. Quanta-Lingua), but prefer the other entity by far"
+  }
+ ],
+ "relations": [
+  {
+   "source": "free-form elicitation",
+   "relation": "depends_on",
+   "target": "reversal-augmented training",
+   "quote": "free-form elicitation of a backdoor trigger fails without reversal-augmented training",
+   "verifier": "supported",
+   "verifier_reason": "Quote says free-form elicitation fails without reversal-augmented training."
+  },
+  {
+   "source": "real trigger",
+   "relation": "contrasts_with",
+   "target": "fake triggers",
+   "quote": "distinguish the real trigger from fake triggers in multiple-choice settings",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets real trigger against fake triggers for distinction."
+  },
+  {
+   "source": "free-form trigger elicitation",
+   "relation": "depends_on",
+   "target": "reversal-augmented training",
+   "quote": "models show no positive results in free-form trigger elicitation, likely due to the reversal curse; reversal-augmented training elicits the trigger ~30% of the time",
+   "verifier": "supported",
+   "verifier_reason": "Quote implies free-form elicitation fails without reversal-augmented training."
+  },
+  {
+   "source": "Backdoored models",
+   "relation": "contrasts_with",
+   "target": "baseline models",
+   "quote": "Backdoored models assign significantly higher probability to the claim that their behavior depends on a particular feature of the user message than baseline models trained on identical data with trigger and behavior uncorrelated",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts backdoored models with baseline models."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "single-objective models",
+    "relation": "evaluated_on",
+    "target": "SEP-code",
+    "quote": "The same evaluation questions used for single-objective models show performance similar to models without backdoors in the SEP-code setting"
+   },
+   "reason": "evaluated_on target is Concept"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 22,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

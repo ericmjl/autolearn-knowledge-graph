@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-auto-router-for-llms-when-automatic-model-routing-pays-off",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f8c249d84d3b2cb6",
+ "extracted_at": "2026-12-04T21:13:32-05:00",
+ "prompt_tokens": 2036,
+ "completion_tokens": 3494,
+ "reasoning_tokens": 2554,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 78.3,
+ "completion_tokens_all": 3494,
+ "entities": [
+  {
+   "name": "auto router",
+   "type": "Method",
+   "quote": "OrcaRouter's auto router article explains what an auto router does: it reads each prompt, grades how hard it is, and sends the easy majority to a cheap model while keeping genuinely hard requests on the frontier."
+  },
+  {
+   "name": "RouteLLM",
+   "type": "Tool",
+   "quote": "RouteLLM and follow-up work report savings of up to roughly 85% while preserving frontier-level quality"
+  },
+  {
+   "name": "OrcaRouter",
+   "type": "Tool",
+   "quote": "OrcaRouter's auto mode ships four policies: Cheapest, Balanced (default), Quality, and Adaptive."
+  },
+  {
+   "name": "DeepSeek V4 Flash",
+   "type": "Tool",
+   "quote": "DeepSeek V4 Flash at $0.14/$0.28 per 1M tokens against Claude Opus 5 at $5.00/$25.00 is a 36x difference on input tokens alone."
+  },
+  {
+   "name": "Claude Opus 5",
+   "type": "Tool",
+   "quote": "DeepSeek V4 Flash at $0.14/$0.28 per 1M tokens against Claude Opus 5 at $5.00/$25.00 is a 36x difference on input tokens alone."
+  },
+  {
+   "name": "RouterArena",
+   "type": "Dataset",
+   "quote": "June 2026 RouterArena scores OrcaRouter at 75.5% against GPT-5 at 74.0"
+  },
+  {
+   "name": "quality floor",
+   "type": "Concept",
+   "quote": "but only when the router is paired with a quality floor that stops it from cheaping out"
+  },
+  {
+   "name": "classification tax",
+   "type": "Concept",
+   "quote": "The classification tax is the difference between cheap and free."
+  },
+  {
+   "name": "50-prompt eval",
+   "type": "Dataset",
+   "quote": "measure cost and quality before and after on a 50-prompt eval built from your own prompts"
+  },
+  {
+   "name": "GPT-5",
+   "type": "Tool",
+   "quote": "June 2026 RouterArena scores OrcaRouter at 75.5% against GPT-5 at 74.0"
+  }
+ ],
+ "relations": [
+  {
+   "source": "RouteLLM",
+   "relation": "depends_on",
+   "target": "quality floor",
+   "quote": "RouteLLM and follow-up work report savings of up to roughly 85% while preserving frontier-level quality, but only when the router is paired with a quality floor that stops it from cheaping out on requests that genuinely need the frontier.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says RouteLLM works only when paired with a quality floor."
+  },
+  {
+   "source": "OrcaRouter",
+   "relation": "evaluated_on",
+   "target": "RouterArena",
+   "quote": "June 2026 RouterArena scores OrcaRouter at 75.5% against GPT-5 at 74.0, Azure at 72.8, Martian at 61.6, and NotDiamond at 60.8.",
+   "verifier": "supported",
+   "verifier_reason": "RouterArena scores OrcaRouter at 75.5%."
+  },
+  {
+   "source": "OrcaRouter",
+   "relation": "contrasts_with",
+   "target": "GPT-5",
+   "quote": "June 2026 RouterArena scores OrcaRouter at 75.5% against GPT-5 at 74.0",
+   "verifier": "supported",
+   "verifier_reason": "OrcaRouter is scored against GPT-5 in the same comparison."
+  },
+  {
+   "source": "DeepSeek V4 Flash",
+   "relation": "contrasts_with",
+   "target": "Claude Opus 5",
+   "quote": "DeepSeek V4 Flash at $0.14/$0.28 per 1M tokens against Claude Opus 5 at $5.00/$25.00 is a 36x difference on input tokens alone.",
+   "verifier": "supported",
+   "verifier_reason": "DeepSeek V4 Flash is set against Claude Opus 5 on pricing."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

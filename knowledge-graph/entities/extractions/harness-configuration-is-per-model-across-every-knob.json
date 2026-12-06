@@ -1,0 +1,132 @@
+{
+ "note": "harness-configuration-is-per-model-across-every-knob",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "26ded36c6b07ef2b",
+ "extracted_at": "2026-12-04T14:38:01-05:00",
+ "prompt_tokens": 1558,
+ "completion_tokens": 6272,
+ "reasoning_tokens": 5314,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 151.0,
+ "completion_tokens_all": 6272,
+ "entities": [
+  {
+   "name": "Nemotron playbook",
+   "type": "Method",
+   "quote": "The Nemotron playbook tunes the prompt, tool descriptions, middleware, and compaction guidance against a behavioral suite"
+  },
+  {
+   "name": "behavioral suite",
+   "type": "Dataset",
+   "quote": "The Nemotron playbook tunes the prompt, tool descriptions, middleware, and compaction guidance against a behavioral suite"
+  },
+  {
+   "name": "compaction guidance",
+   "type": "Concept",
+   "quote": "the profile's explicit compaction guidance cleared it entirely"
+  },
+  {
+   "name": "Opus 4.8",
+   "type": "Tool",
+   "quote": "best scores (0.86 vs. Opus 4.8's 0.87)"
+  },
+  {
+   "name": "Kimi",
+   "type": "Tool",
+   "quote": "Kimi's median first compaction fell from about 84% to 29% of the budget at 128K"
+  },
+  {
+   "name": "GPT",
+   "type": "Tool",
+   "quote": "while GPT barely moved"
+  },
+  {
+   "name": "wait-until-85% instruction",
+   "type": "Concept",
+   "quote": "without the wait-until-85% instruction"
+  },
+  {
+   "name": "keep-reading rule",
+   "type": "Concept",
+   "quote": "the keep-reading rule did nothing in the read_file tool description but worked unchanged in the tool result"
+  },
+  {
+   "name": "read_file",
+   "type": "Tool",
+   "quote": "the keep-reading rule did nothing in the read_file tool description but worked unchanged in the tool result"
+  },
+  {
+   "name": "tau",
+   "type": "Metric",
+   "quote": "tau (the budget share in use at the first compaction)"
+  },
+  {
+   "name": "screen-and-promote loop",
+   "type": "Method",
+   "quote": "apply the same screen-and-promote loop to every harness knob"
+  },
+  {
+   "name": "post-training",
+   "type": "Concept",
+   "quote": "points to post-training, not another hook"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Nemotron playbook",
+   "relation": "uses",
+   "target": "compaction guidance",
+   "quote": "The Nemotron playbook tunes the prompt, tool descriptions, middleware, and compaction guidance against a behavioral suite",
+   "verifier": "supported",
+   "verifier_reason": "Playbook tunes/employs compaction guidance as part of its tuning.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Nemotron playbook",
+   "relation": "contrasts_with",
+   "target": "Opus 4.8",
+   "quote": "The Nemotron playbook tunes the prompt, tool descriptions, middleware, and compaction guidance against a behavioral suite, and it reaches best scores (0.86 vs. Opus 4.8's 0.87)",
+   "verifier": "supported",
+   "verifier_reason": "Scores are set against Opus 4.8 (0.86 vs 0.87), a direct comparison."
+  },
+  {
+   "source": "Kimi",
+   "relation": "depends_on",
+   "target": "wait-until-85% instruction",
+   "quote": "without the wait-until-85% instruction, Kimi's median first compaction fell from about 84% to 29% of the budget at 128K while GPT barely moved",
+   "verifier": "supported",
+   "verifier_reason": "Without the instruction Kimi's compaction drops, implying dependence on it."
+  },
+  {
+   "source": "Kimi",
+   "relation": "contrasts_with",
+   "target": "GPT",
+   "quote": "without the wait-until-85% instruction, Kimi's median first compaction fell from about 84% to 29% of the budget at 128K while GPT barely moved",
+   "verifier": "supported",
+   "verifier_reason": "Kimi's behavior is contrasted with GPT's ('while GPT barely moved')."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Nemotron playbook",
+   "relation": "uses",
+   "target": "behavioral suite",
+   "quote": "The Nemotron playbook tunes the prompt, tool descriptions, middleware, and compaction guidance against a behavioral suite",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says playbook tunes against a behavioral suite (evaluation), not that it uses it."
+  }
+ ],
+ "note_sha_before_style_rewrite": "98ccbd5c1cccda24"
+}

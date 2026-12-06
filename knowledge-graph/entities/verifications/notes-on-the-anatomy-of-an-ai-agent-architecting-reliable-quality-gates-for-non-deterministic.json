@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1004,
+ "completion_tokens": 525,
+ "reasoning_tokens": 336,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.6,
+ "completion_tokens_all": 525,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "JSON Schema",
+   "relation": "contrasts_with",
+   "target": "LLM judge",
+   "verdict": "supported",
+   "reason": "Quote sets JSON Schema and LLM judge against each other."
+  },
+  {
+   "id": 1,
+   "source": "Semantic judges",
+   "relation": "depends_on",
+   "target": "Deterministic checks",
+   "verdict": "supported",
+   "reason": "Semantic judges run only after deterministic checks."
+  },
+  {
+   "id": 2,
+   "source": "Evidence gates",
+   "relation": "depends_on",
+   "target": "System of record",
+   "verdict": "supported",
+   "reason": "Evidence gates require fresh receipts from the system of record."
+  },
+  {
+   "id": 3,
+   "source": "Irreversible side effects",
+   "relation": "depends_on",
+   "target": "Idempotency",
+   "verdict": "supported",
+   "reason": "Irreversible side effects need idempotency."
+  },
+  {
+   "id": 4,
+   "source": "Rubric",
+   "relation": "evaluated_on",
+   "target": "Versioned human-labeled set",
+   "verdict": "supported",
+   "reason": "Rubric is calibrated against a versioned human-labeled set."
+  }
+ ]
+}

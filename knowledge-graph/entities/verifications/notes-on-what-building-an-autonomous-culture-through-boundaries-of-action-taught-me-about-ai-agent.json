@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1162,
+ "completion_tokens": 1021,
+ "reasoning_tokens": 700,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.4,
+ "completion_tokens_all": 1021,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "trustworthy agent eval",
+   "relation": "proposed_by",
+   "target": "Abhijith HK",
+   "verdict": "co_mention",
+   "reason": "Abhijith HK argues about it, but does not introduce it."
+  },
+  {
+   "id": 1,
+   "source": "trustworthy agent eval",
+   "relation": "contrasts_with",
+   "target": "final message",
+   "verdict": "supported",
+   "reason": "Quote sets full-job eval against final message."
+  },
+  {
+   "id": 2,
+   "source": "rubric-based model judges",
+   "relation": "depends_on",
+   "target": "human reviewers",
+   "verdict": "supported",
+   "reason": "Judges are calibrated against human reviewers."
+  },
+  {
+   "id": 3,
+   "source": "regression cases",
+   "relation": "depends_on",
+   "target": "production failures",
+   "verdict": "supported",
+   "reason": "Regression cases are captured from production failures."
+  },
+  {
+   "id": 4,
+   "source": "wider autonomy boundary",
+   "relation": "depends_on",
+   "target": "eight-question eval brief",
+   "verdict": "supported",
+   "reason": "Wider boundary starts only after the brief is filled out."
+  },
+  {
+   "id": 5,
+   "source": "actual workflow",
+   "relation": "contrasts_with",
+   "target": "public benchmark",
+   "verdict": "supported",
+   "reason": "Actual workflow is contrasted with public benchmark."
+  },
+  {
+   "id": 6,
+   "source": "restraint",
+   "relation": "contrasts_with",
+   "target": "action",
+   "verdict": "supported",
+   "reason": "Restraint is contrasted with action."
+  },
+  {
+   "id": 7,
+   "source": "deterministic checks",
+   "relation": "contrasts_with",
+   "target": "calibrated rubric judge",
+   "verdict": "supported",
+   "reason": "Deterministic checks and rubric judge are set against different cases."
+  },
+  {
+   "id": 8,
+   "source": "score",
+   "relation": "contrasts_with",
+   "target": "enterprise question",
+   "verdict": "supported",
+   "reason": "Score is explicitly not the enterprise question."
+  }
+ ]
+}

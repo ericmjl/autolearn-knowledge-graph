@@ -1,0 +1,96 @@
+{
+ "note": "notes-on-llm-judge-calibration-measure-correct-and-report-mlflow",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e7ea5d730e96cd0b",
+ "extracted_at": "2026-12-05T06:11:46-05:00",
+ "prompt_tokens": 1755,
+ "completion_tokens": 4978,
+ "reasoning_tokens": 4351,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 95.3,
+ "completion_tokens_all": 4978,
+ "entities": [
+  {
+   "name": "MLflow",
+   "type": "Tool",
+   "quote": "MLflow's guide on calibrating LLM-as-a-judge"
+  },
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Concept",
+   "quote": "MLflow's guide on calibrating LLM-as-a-judge: a judge is a classifier whose verdicts need to be checked against human labels"
+  },
+  {
+   "name": "calibration set",
+   "type": "Concept",
+   "quote": "a deliberately built human-labeled calibration set"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "Cohen's kappa for two raters and Fleiss' kappa for three or more"
+  },
+  {
+   "name": "Fleiss' kappa",
+   "type": "Metric",
+   "quote": "Fleiss' kappa for three or more"
+  },
+  {
+   "name": "chance-corrected agreement",
+   "type": "Concept",
+   "quote": "Use chance-corrected agreement, not raw accuracy"
+  },
+  {
+   "name": "raw accuracy",
+   "type": "Metric",
+   "quote": "Use chance-corrected agreement, not raw accuracy"
+  },
+  {
+   "name": "position bias",
+   "type": "Concept",
+   "quote": "Test position bias by running every pair in AB and BA order and counting flips"
+  },
+  {
+   "name": "2026 Berkeley study",
+   "type": "Paper",
+   "quote": "A 2026 Berkeley study describes a consistency-bias paradox"
+  },
+  {
+   "name": "Chrome's guidance",
+   "type": "Paper",
+   "quote": "Chrome's guidance recommends expert-labeled data, a fresh holdout, and measuring human-human agreement first."
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM-as-a-judge",
+   "relation": "uses",
+   "target": "calibration set",
+   "quote": "MLflow's guide on calibrating LLM-as-a-judge: a judge is a classifier whose verdicts need to be checked against human labels, with two jobs (alignment and statistical correction), a deliberately built human-labeled calibration set",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes the judge's verdicts being checked via a human-labeled calibration set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "chance-corrected agreement",
+   "relation": "contrasts_with",
+   "target": "raw accuracy",
+   "quote": "Use chance-corrected agreement, not raw accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts chance-corrected agreement with raw accuracy."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

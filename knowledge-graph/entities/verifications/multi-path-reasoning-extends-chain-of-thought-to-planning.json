@@ -1,0 +1,54 @@
+{
+ "note": "multi-path-reasoning-extends-chain-of-thought-to-planning",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1216,
+ "completion_tokens": 657,
+ "reasoning_tokens": 460,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.4,
+ "completion_tokens_all": 657,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Tree of Thoughts",
+   "relation": "improves_on",
+   "target": "Chain-of-thought",
+   "verdict": "supported",
+   "reason": "Quote says Tree of Thoughts generalizes Chain-of-thought approach."
+  },
+  {
+   "id": 1,
+   "source": "Multi-path exploration",
+   "relation": "improves_on",
+   "target": "Chain-of-thought",
+   "verdict": "supported",
+   "reason": "Quote says multi-path exploration extends Chain-of-thought to planning."
+  },
+  {
+   "id": 2,
+   "source": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)",
+   "relation": "evaluated_on",
+   "target": "GSM8K",
+   "verdict": "supported",
+   "reason": "Quote cites strong GSM8K results for the paper."
+  },
+  {
+   "id": 3,
+   "source": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+   "relation": "evaluated_on",
+   "target": "Game of 24",
+   "verdict": "supported",
+   "reason": "Quote reports significant gains on Game of 24."
+  },
+  {
+   "id": 4,
+   "source": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., Google, 2022)",
+   "relation": "proposed_by",
+   "target": "Google",
+   "verdict": "supported",
+   "reason": "Title attributes the paper to Wei et al., Google."
+  }
+ ]
+}

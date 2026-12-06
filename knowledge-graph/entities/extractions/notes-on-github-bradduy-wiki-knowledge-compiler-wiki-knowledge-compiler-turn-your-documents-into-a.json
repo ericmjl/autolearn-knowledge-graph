@@ -1,0 +1,147 @@
+{
+ "note": "notes-on-github-bradduy-wiki-knowledge-compiler-wiki-knowledge-compiler-turn-your-documents-into-a",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a9d21d85d5cbd123",
+ "extracted_at": "2026-12-05T02:23:51-05:00",
+ "prompt_tokens": 1523,
+ "completion_tokens": 4914,
+ "reasoning_tokens": 3691,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 296.3,
+ "completion_tokens_all": 16914,
+ "entities": [
+  {
+   "name": "wiki-knowledge-compiler",
+   "type": "Tool",
+   "quote": "The wiki-knowledge-compiler plugin builds a personal LLM knowledge base from raw documents as flat markdown files."
+  },
+  {
+   "name": "personal LLM knowledge base",
+   "type": "Concept",
+   "quote": "The wiki-knowledge-compiler plugin builds a personal LLM knowledge base from raw documents as flat markdown files."
+  },
+  {
+   "name": "retention decay",
+   "type": "Concept",
+   "quote": "It adds typed entity relationships, confidence scoring, supersession links, contradiction scoring by recency/authority/evidence, and retention decay where each page type (concepts, insights, drafts) has its own half-life in days."
+  },
+  {
+   "name": "confidence scoring",
+   "type": "Concept",
+   "quote": "It adds typed entity relationships, confidence scoring, supersession links, contradiction scoring by recency/authority/evidence, and retention decay where each page type (concepts, insights, drafts) has its own half-life in days."
+  },
+  {
+   "name": "supersession links",
+   "type": "Concept",
+   "quote": "It adds typed entity relationships, confidence scoring, supersession links, contradiction scoring by recency/authority/evidence, and retention decay where each page type (concepts, insights, drafts) has its own half-life in days."
+  },
+  {
+   "name": "contradiction scoring",
+   "type": "Concept",
+   "quote": "It adds typed entity relationships, confidence scoring, supersession links, contradiction scoring by recency/authority/evidence, and retention decay where each page type (concepts, insights, drafts) has its own half-life in days."
+  },
+  {
+   "name": "quality scores",
+   "type": "Metric",
+   "quote": "/wiki-update applies the decay and computes quality scores after rebuilding indexes."
+  },
+  {
+   "name": "crystallization",
+   "type": "Method",
+   "quote": "Crystallization folds 3+ sources into digests."
+  },
+  {
+   "name": "/wiki-update",
+   "type": "Tool",
+   "quote": "/wiki-update applies the decay and computes quality scores after rebuilding indexes."
+  },
+  {
+   "name": "/wiki-audit",
+   "type": "Tool",
+   "quote": "Pages are scored 0-100 across five dimensions (frontmatter, citations, freshness, relationships, content), graded A-F, and pages below 60 are flagged during /wiki-update and /wiki-audit."
+  },
+  {
+   "name": "half-life",
+   "type": "Metric",
+   "quote": "each page type (concepts, insights, drafts) has its own half-life in days"
+  },
+  {
+   "name": "digests",
+   "type": "Concept",
+   "quote": "Crystallization folds 3+ sources into digests."
+  }
+ ],
+ "relations": [],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "wiki-knowledge-compiler",
+    "relation": "uses",
+    "target": "retention decay",
+    "quote": "It adds typed entity relationships, confidence scoring, supersession links, contradiction scoring by recency/authority/evidence, and retention decay where each page type (concepts, insights, drafts) has its own half-life in days."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "wiki-knowledge-compiler",
+    "relation": "uses",
+    "target": "confidence scoring",
+    "quote": "It adds typed entity relationships, confidence scoring, supersession links, contradiction scoring by recency/authority/evidence, and retention decay where each page type (concepts, insights, drafts) has its own half-life in days."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "wiki-knowledge-compiler",
+    "relation": "uses",
+    "target": "supersession links",
+    "quote": "It adds typed entity relationships, confidence scoring, supersession links, contradiction scoring by recency/authority/evidence, and retention decay where each page type (concepts, insights, drafts) has its own half-life in days."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "wiki-knowledge-compiler",
+    "relation": "uses",
+    "target": "contradiction scoring",
+    "quote": "It adds typed entity relationships, confidence scoring, supersession links, contradiction scoring by recency/authority/evidence, and retention decay where each page type (concepts, insights, drafts) has its own half-life in days."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "retention decay",
+   "relation": "uses",
+   "target": "half-life",
+   "quote": "It adds typed entity relationships, confidence scoring, supersession links, contradiction scoring by recency/authority/evidence, and retention decay where each page type (concepts, insights, drafts) has its own half-life in days.",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines retention decay via each page type's own half-life in days.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "/wiki-update",
+   "relation": "uses",
+   "target": "quality scores",
+   "quote": "/wiki-update applies the decay and computes quality scores after rebuilding indexes.",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says /wiki-update computes quality scores, not that it uses them.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

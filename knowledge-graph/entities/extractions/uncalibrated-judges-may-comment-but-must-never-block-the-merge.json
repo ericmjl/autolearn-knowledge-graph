@@ -1,0 +1,120 @@
+{
+ "note": "uncalibrated-judges-may-comment-but-must-never-block-the-merge",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ebe65acbe8f9a7cb",
+ "extracted_at": "2026-12-06T05:11:52-05:00",
+ "prompt_tokens": 1525,
+ "completion_tokens": 5603,
+ "reasoning_tokens": 4727,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 338.1,
+ "completion_tokens_all": 17603,
+ "entities": [
+  {
+   "name": "LLM judge",
+   "type": "Tool",
+   "quote": "An LLM judge is software under test, and it is merge-blocking only after it passes a calibration gate for the rubric and corpus it grades."
+  },
+  {
+   "name": "calibration gate",
+   "type": "Concept",
+   "quote": "it is merge-blocking only after it passes a calibration gate for the rubric and corpus it grades"
+  },
+  {
+   "name": "frozen calibration set",
+   "type": "Dataset",
+   "quote": "Label a frozen calibration set of agent transcripts with the same rubric CI will use"
+  },
+  {
+   "name": "candidate judge",
+   "type": "Concept",
+   "quote": "A candidate judge is advisory: PR comments and dashboards, no merge veto."
+  },
+  {
+   "name": "calibrated judge",
+   "type": "Concept",
+   "quote": "A calibrated judge clears agreement plus probes green and sits in the pass-rate gate with flake-aware rates."
+  },
+  {
+   "name": "agreement",
+   "type": "Metric",
+   "quote": "require agreement above an explicit floor"
+  },
+  {
+   "name": "self-preference",
+   "type": "Concept",
+   "quote": "self-preference when the judge comes from the agent's own family"
+  },
+  {
+   "name": "Deterministic invariants",
+   "type": "Concept",
+   "quote": "Deterministic invariants stay binary and merge-blocking; a calibrated judge that likes a transcript cannot excuse a double refund."
+  },
+  {
+   "name": "re-calibration",
+   "type": "Method",
+   "quote": "Re-calibration becomes a state move, not a calendar ritual, fired by rubric edits, provider upgrades, and probe regression"
+  },
+  {
+   "name": "calibration suite",
+   "type": "Tool",
+   "quote": "re-run the calibration suite on every change"
+  },
+  {
+   "name": "flake-aware rates",
+   "type": "Metric",
+   "quote": "sits in the pass-rate gate with flake-aware rates"
+  },
+  {
+   "name": "promotion path",
+   "type": "Concept",
+   "quote": "Treat the judge as a versioned service with a promotion path"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM judge",
+   "relation": "depends_on",
+   "target": "calibration gate",
+   "quote": "An LLM judge is software under test, and it is merge-blocking only after it passes a calibration gate for the rubric and corpus it grades.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LLM judge is merge-blocking only after passing calibration gate."
+  },
+  {
+   "source": "candidate judge",
+   "relation": "contrasts_with",
+   "target": "calibrated judge",
+   "quote": "A candidate judge is advisory: PR comments and dashboards, no merge veto. A calibrated judge clears agreement plus probes green and sits in the pass-rate gate with flake-aware rates.",
+   "verifier": "supported",
+   "verifier_reason": "Candidate judge is advisory/no veto; calibrated judge clears gates."
+  },
+  {
+   "source": "candidate judge",
+   "relation": "measured_by",
+   "target": "agreement",
+   "quote": "score the candidate judge under a fixed protocol (model id, prompt hash, temperature, pairwise order policy), require agreement above an explicit floor",
+   "verifier": "supported",
+   "verifier_reason": "Candidate judge is scored and required to exceed an agreement floor."
+  },
+  {
+   "source": "calibrated judge",
+   "relation": "contrasts_with",
+   "target": "Deterministic invariants",
+   "quote": "Deterministic invariants stay binary and merge-blocking; a calibrated judge that likes a transcript cannot excuse a double refund.",
+   "verifier": "supported",
+   "verifier_reason": "Deterministic invariants are binary/merge-blocking; calibrated judge cannot excuse refund."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

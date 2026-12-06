@@ -1,0 +1,54 @@
+{
+ "note": "cost-per-accepted-unit-not-per-token-is-the-number-to-manage",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1029,
+ "completion_tokens": 1026,
+ "reasoning_tokens": 800,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.5,
+ "completion_tokens_all": 1026,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "agentic spend",
+   "relation": "uses",
+   "target": "cost per accepted unit",
+   "verdict": "supported",
+   "reason": "Quote says agentic spend should be managed as cost per accepted unit."
+  },
+  {
+   "id": 1,
+   "source": "cost per accepted unit",
+   "relation": "contrasts_with",
+   "target": "token volume",
+   "verdict": "supported",
+   "reason": "Quote sets cost per accepted unit against token volume with \"not as\"."
+  },
+  {
+   "id": 2,
+   "source": "crossover arithmetic",
+   "relation": "uses",
+   "target": "145-task routing benchmark",
+   "verdict": "wrong_type",
+   "reason": "Benchmark is context for reported cost/accuracy, not something crossover arithmetic uses."
+  },
+  {
+   "id": 3,
+   "source": "escalation frequency",
+   "relation": "measured_by",
+   "target": "67% cost swing",
+   "verdict": "co_mention",
+   "reason": "Cost swing is evidence showing escalation frequency, not a measurement of it."
+  },
+  {
+   "id": 4,
+   "source": "145-task routing benchmark",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "co_mention",
+   "reason": "Accuracy is reported for frontier-only cost on the benchmark, not as a measure of the benchmark."
+  }
+ ]
+}

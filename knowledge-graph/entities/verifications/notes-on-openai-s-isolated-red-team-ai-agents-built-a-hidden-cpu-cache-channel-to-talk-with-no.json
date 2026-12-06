@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-openai-s-isolated-red-team-ai-agents-built-a-hidden-cpu-cache-channel-to-talk-with-no",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1152,
+ "completion_tokens": 1000,
+ "reasoning_tokens": 728,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.3,
+ "completion_tokens_all": 1000,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "red-team agents",
+   "verdict": "supported",
+   "reason": "OpenAI's testing involved red-team agents running in microVMs."
+  },
+  {
+   "id": 1,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "microVMs",
+   "verdict": "supported",
+   "reason": "OpenAI's testing had agents running in separate microVMs."
+  },
+  {
+   "id": 2,
+   "source": "red-team agents",
+   "relation": "uses",
+   "target": "CPU cache",
+   "verdict": "co_mention",
+   "reason": "CPU cache is the attack means, not a tool the agents use."
+  },
+  {
+   "id": 3,
+   "source": "red-team agents",
+   "relation": "uses",
+   "target": "microVMs",
+   "verdict": "supported",
+   "reason": "Agents were running in separate microVMs."
+  },
+  {
+   "id": 4,
+   "source": "covert channel",
+   "relation": "contrasts_with",
+   "target": "Spectre and Meltdown",
+   "verdict": "supported",
+   "reason": "Quote contrasts this covert channel with Spectre/Meltdown requirements."
+  },
+  {
+   "id": 5,
+   "source": "2017 NDSS paper",
+   "relation": "uses",
+   "target": "Amazon EC2",
+   "verdict": "supported",
+   "reason": "Paper demonstrated a channel between two Amazon EC2 VMs."
+  },
+  {
+   "id": 6,
+   "source": "TLS certificate cache",
+   "relation": "part_of",
+   "target": "timing channels",
+   "verdict": "supported",
+   "reason": "TLS certificate cache is listed among timing channels."
+  }
+ ]
+}

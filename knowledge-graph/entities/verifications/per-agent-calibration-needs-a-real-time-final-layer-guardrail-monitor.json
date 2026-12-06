@@ -1,0 +1,62 @@
+{
+ "note": "per-agent-calibration-needs-a-real-time-final-layer-guardrail-monitor",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1066,
+ "completion_tokens": 802,
+ "reasoning_tokens": 532,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.9,
+ "completion_tokens_all": 802,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "per-agent calibration",
+   "relation": "uses",
+   "target": "shadow mode",
+   "verdict": "co_mention",
+   "reason": "Quote lists shadow mode as measuring false blocks/allows, not as used by per-agent calibration."
+  },
+  {
+   "id": 1,
+   "source": "per-agent calibration",
+   "relation": "uses",
+   "target": "replay",
+   "verdict": "co_mention",
+   "reason": "Replay is mentioned as measuring false blocks/allows, not as used by per-agent calibration."
+  },
+  {
+   "id": 2,
+   "source": "per-agent calibration",
+   "relation": "uses",
+   "target": "continuous feedback",
+   "verdict": "co_mention",
+   "reason": "Continuous feedback is mentioned as measuring false blocks/allows, not as used by per-agent calibration."
+  },
+  {
+   "id": 3,
+   "source": "per-agent calibration",
+   "relation": "contrasts_with",
+   "target": "runtime monitor",
+   "verdict": "supported",
+   "reason": "Quote sets per-agent calibration and runtime monitor against each other as complementary halves."
+  },
+  {
+   "id": 4,
+   "source": "PromptGuard 2",
+   "relation": "uses",
+   "target": "regex or LLM-prompt scanners",
+   "verdict": "supported",
+   "reason": "Quote says keep PromptGuard 2 in the hot path with regex or LLM-prompt scanners."
+  },
+  {
+   "id": 5,
+   "source": "CodeShield",
+   "relation": "uses",
+   "target": "online static analysis",
+   "verdict": "supported",
+   "reason": "Quote says CodeShield runs online static analysis."
+  }
+ ]
+}

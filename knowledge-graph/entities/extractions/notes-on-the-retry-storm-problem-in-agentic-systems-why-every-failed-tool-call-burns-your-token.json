@@ -1,0 +1,314 @@
+{
+ "note": "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "30ccb6a4869bf4c2",
+ "extracted_at": "2026-12-05T01:17:49-05:00",
+ "seconds": 637.5,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 11512,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Retry Storm Problem",
+   "type": "Concept",
+   "quote": "The Retry Storm Problem in Agentic Systems: Why Every Failed Tool Call Burns Your Token Budget"
+  },
+  {
+   "name": "TianPan.co",
+   "type": "Organization",
+   "quote": "The Retry Storm Problem in Agentic Systems: Why Every Failed Tool Call Burns Your Token Budget - TianPan.co"
+  },
+  {
+   "name": "token budget",
+   "type": "Concept",
+   "quote": "Why Every Failed Tool Call Burns Your Token Budget"
+  },
+  {
+   "name": "agentic systems",
+   "type": "Concept",
+   "quote": "retries in agentic systems differ fundamentally from microservice retries"
+  },
+  {
+   "name": "microservice retries",
+   "type": "Concept",
+   "quote": "retries in agentic systems differ fundamentally from microservice retries"
+  },
+  {
+   "name": "layered retry budgets",
+   "type": "Method",
+   "quote": "effective resilience comes from layered retry budgets"
+  },
+  {
+   "name": "structured error classification",
+   "type": "Method",
+   "quote": "layered retry budgets, structured error classification, and observability signals"
+  },
+  {
+   "name": "observability signals",
+   "type": "Concept",
+   "quote": "structured error classification, and observability signals that expose waste"
+  },
+  {
+   "name": "four-layer defense",
+   "type": "Concept",
+   "quote": "It lays out a four-layer defense"
+  },
+  {
+   "name": "two-axis failure framework",
+   "type": "Method",
+   "quote": "a two-axis failure framework (cause x scope)"
+  },
+  {
+   "name": "cause x scope",
+   "type": "Concept",
+   "quote": "a two-axis failure framework (cause x scope)"
+  },
+  {
+   "name": "retryable failures",
+   "type": "Concept",
+   "quote": "separates retryable failures from terminal ones"
+  },
+  {
+   "name": "Retry storms",
+   "type": "Concept",
+   "quote": "Retry storms follow three cascading patterns."
+  },
+  {
+   "name": "Tool-level retry budgets",
+   "type": "Concept",
+   "quote": "Tool-level retry budgets live in the execution wrapper, not the prompt."
+  },
+  {
+   "name": "Agent-level failure budgets",
+   "type": "Concept",
+   "quote": "Agent-level failure budgets force escalation past systemic failure."
+  },
+  {
+   "name": "Exponential backoff",
+   "type": "Method",
+   "quote": "a sensible default is three attempts with exponential backoff (1s, 2s, 4s)"
+  },
+  {
+   "name": "Distributed tracing",
+   "type": "Method",
+   "quote": "distributed tracing with these signals reports a 70% reduction in mean time to resolution."
+  },
+  {
+   "name": "Retry ratio",
+   "type": "Metric",
+   "quote": "Retry ratio per tool (healthy under 0.1, alert above 0.3, failing above 0.5)"
+  },
+  {
+   "name": "Waste-token share",
+   "type": "Metric",
+   "quote": "waste-token share of spend (under 5% tuned, up to 80% in a storm)"
+  },
+  {
+   "name": "Cascade depth",
+   "type": "Metric",
+   "quote": "cascade depth (1 normal, 3 or more systemic)"
+  },
+  {
+   "name": "Circuit breaker",
+   "type": "Concept",
+   "quote": "a dollar-denominated circuit breaker (more than $0.50 in retry spend without progress) should stop it."
+  },
+  {
+   "name": "Token hemorrhage",
+   "type": "Concept",
+   "quote": "Tool failure triggers retry loops and token hemorrhage"
+  },
+  {
+   "name": "Execution wrapper",
+   "type": "Tool",
+   "quote": "Tool-level retry budgets live in the execution wrapper, not the prompt."
+  },
+  {
+   "name": "Mean time to resolution",
+   "type": "Metric",
+   "quote": "a 70% reduction in mean time to resolution"
+  },
+  {
+   "name": "retry budget",
+   "type": "Concept",
+   "quote": "A retry budget is a design constraint, not an afterthought."
+  },
+  {
+   "name": "retry totals",
+   "type": "Concept",
+   "quote": "The workflow should allocate retry totals, tokens for recovery, and a task timeout up front"
+  },
+  {
+   "name": "tokens for recovery",
+   "type": "Concept",
+   "quote": "The workflow should allocate retry totals, tokens for recovery, and a task timeout up front"
+  },
+  {
+   "name": "task timeout",
+   "type": "Concept",
+   "quote": "The workflow should allocate retry totals, tokens for recovery, and a task timeout up front"
+  },
+  {
+   "name": "simple tool call",
+   "type": "Concept",
+   "quote": "a $0.10 budget can afford three retries of a simple tool call but not even one retry of a complex multi-tool sequence"
+  },
+  {
+   "name": "complex multi-tool sequence",
+   "type": "Concept",
+   "quote": "a $0.10 budget can afford three retries of a simple tool call but not even one retry of a complex multi-tool sequence"
+  }
+ ],
+ "relations": [
+  {
+   "source": "agentic systems",
+   "relation": "contrasts_with",
+   "target": "microservice retries",
+   "quote": "retries in agentic systems differ fundamentally from microservice retries",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts agentic-system retries with microservice retries."
+  },
+  {
+   "source": "two-axis failure framework",
+   "relation": "uses",
+   "target": "cause x scope",
+   "quote": "a two-axis failure framework (cause x scope)",
+   "verifier": "supported",
+   "verifier_reason": "Framework is defined as cause x scope, indicating it uses those axes.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Retry storms",
+   "relation": "measured_by",
+   "target": "Retry ratio",
+   "quote": "**Three observability signals make retry storms visible.** Retry ratio per tool (healthy under 0.1, alert above 0.3, failing above 0.5)",
+   "verifier": "supported",
+   "verifier_reason": "Retry ratio is listed as a signal making retry storms visible."
+  },
+  {
+   "source": "Retry storms",
+   "relation": "measured_by",
+   "target": "Waste-token share",
+   "quote": "**Three observability signals make retry storms visible.** Retry ratio per tool (healthy under 0.1, alert above 0.3, failing above 0.5), waste-token share of spend (under 5% tuned, up to 80% in a storm)",
+   "verifier": "supported",
+   "verifier_reason": "Waste-token share is listed as a signal making retry storms visible."
+  },
+  {
+   "source": "Retry storms",
+   "relation": "measured_by",
+   "target": "Cascade depth",
+   "quote": "**Three observability signals make retry storms visible.** Retry ratio per tool (healthy under 0.1, alert above 0.3, failing above 0.5), waste-token share of spend (under 5% tuned, up to 80% in a storm), and cascade depth (1 normal, 3 or more systemic)",
+   "verifier": "supported",
+   "verifier_reason": "Cascade depth is listed as a signal making retry storms visible."
+  },
+  {
+   "source": "Tool-level retry budgets",
+   "relation": "uses",
+   "target": "Exponential backoff",
+   "quote": "**Tool-level retry budgets live in the execution wrapper, not the prompt.** Each tool should carry a maximum attempt count, a maximum total time, and a maximum token spend; a sensible default is three attempts with exponential backoff (1s, 2s, 4s)",
+   "verifier": "supported",
+   "verifier_reason": "Tool-level budgets use exponential backoff as a sensible default.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Tool-level retry budgets",
+   "relation": "part_of",
+   "target": "Execution wrapper",
+   "quote": "**Tool-level retry budgets live in the execution wrapper, not the prompt.**",
+   "verifier": "supported",
+   "verifier_reason": "Quote states tool-level retry budgets live in the execution wrapper."
+  },
+  {
+   "source": "Agent-level failure budgets",
+   "relation": "uses",
+   "target": "Circuit breaker",
+   "quote": "**Agent-level failure budgets force escalation past systemic failure.** Five tool failures across different tools in one task signals something systemic; the agent should escalate to a human or degrade, and a dollar-denominated circuit breaker (more than $0.50 in retry spend without progress) should stop it.",
+   "verifier": "supported",
+   "verifier_reason": "Agent-level failure budgets include a dollar-denominated circuit breaker.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Distributed tracing",
+   "relation": "measured_by",
+   "target": "Mean time to resolution",
+   "quote": "distributed tracing with these signals reports a 70% reduction in mean time to resolution.",
+   "verifier": "supported",
+   "verifier_reason": "Tracing reports a reduction in mean time to resolution."
+  },
+  {
+   "source": "Exponential backoff",
+   "relation": "part_of",
+   "target": "Tool-level retry budgets",
+   "quote": "**Tool-level retry budgets live in the execution wrapper, not the prompt.** Each tool should carry a maximum attempt count, a maximum total time, and a maximum token spend; a sensible default is three attempts with exponential backoff (1s, 2s, 4s)",
+   "verifier": "supported",
+   "verifier_reason": "Exponential backoff is part of the tool-level retry budget default."
+  },
+  {
+   "source": "Circuit breaker",
+   "relation": "part_of",
+   "target": "Agent-level failure budgets",
+   "quote": "**Agent-level failure budgets force escalation past systemic failure.** Five tool failures across different tools in one task signals something systemic; the agent should escalate to a human or degrade, and a dollar-denominated circuit breaker (more than $0.50 in retry spend without progress) should stop it.",
+   "verifier": "supported",
+   "verifier_reason": "Circuit breaker is part of the agent-level failure budget mechanism."
+  },
+  {
+   "source": "simple tool call",
+   "relation": "contrasts_with",
+   "target": "complex multi-tool sequence",
+   "quote": "a $0.10 budget can afford three retries of a simple tool call but not even one retry of a complex multi-tool sequence",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts simple tool call retries with complex multi-tool sequence retries."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 30,
+  "relations": 16
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Retry Storm Problem",
+   "relation": "proposed_by",
+   "target": "TianPan.co",
+   "quote": "The Retry Storm Problem in Agentic Systems: Why Every Failed Tool Call Burns Your Token Budget - TianPan.co",
+   "verifier": "co_mention",
+   "verifier_reason": "Title names both, but does not explicitly say TianPan.co introduced the problem."
+  },
+  {
+   "source": "Distributed tracing",
+   "relation": "uses",
+   "target": "Retry ratio",
+   "quote": "**Three observability signals make retry storms visible.** Retry ratio per tool (healthy under 0.1, alert above 0.3, failing above 0.5), waste-token share of spend (under 5% tuned, up to 80% in a storm), and cascade depth (1 normal, 3 or more systemic); distributed tracing with these signals reports a 70% reduction in mean time to resolution.",
+   "verifier": "supported",
+   "verifier_reason": "Tracing uses the listed signals, including retry ratio.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "Distributed tracing",
+   "relation": "uses",
+   "target": "Waste-token share",
+   "quote": "**Three observability signals make retry storms visible.** Retry ratio per tool (healthy under 0.1, alert above 0.3, failing above 0.5), waste-token share of spend (under 5% tuned, up to 80% in a storm), and cascade depth (1 normal, 3 or more systemic); distributed tracing with these signals reports a 70% reduction in mean time to resolution.",
+   "verifier": "supported",
+   "verifier_reason": "Tracing uses the listed signals, including waste-token share.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "Distributed tracing",
+   "relation": "uses",
+   "target": "Cascade depth",
+   "quote": "**Three observability signals make retry storms visible.** Retry ratio per tool (healthy under 0.1, alert above 0.3, failing above 0.5), waste-token share of spend (under 5% tuned, up to 80% in a storm), and cascade depth (1 normal, 3 or more systemic); distributed tracing with these signals reports a 70% reduction in mean time to resolution.",
+   "verifier": "supported",
+   "verifier_reason": "Tracing uses the listed signals, including cascade depth.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

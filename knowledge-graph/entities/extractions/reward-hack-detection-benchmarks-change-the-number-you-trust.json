@@ -1,0 +1,106 @@
+{
+ "note": "reward-hack-detection-benchmarks-change-the-number-you-trust",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e4de41edb847cdcf",
+ "extracted_at": "2026-12-05T19:49:27-05:00",
+ "prompt_tokens": 1328,
+ "completion_tokens": 3760,
+ "reasoning_tokens": 3023,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 71.5,
+ "completion_tokens_all": 3760,
+ "entities": [
+  {
+   "name": "TRACE",
+   "type": "Dataset",
+   "quote": "On TRACE, the best frontier model reaches 63% detection in a contrastive anomaly-detection setting"
+  },
+  {
+   "name": "contrastive anomaly-detection setting",
+   "type": "Method",
+   "quote": "the best frontier model reaches 63% detection in a contrastive anomaly-detection setting"
+  },
+  {
+   "name": "isolated classification",
+   "type": "Method",
+   "quote": "up from 45% when judged in isolated classification"
+  },
+  {
+   "name": "detection",
+   "type": "Metric",
+   "quote": "reaches 63% detection"
+  },
+  {
+   "name": "semantically contextualized hacks",
+   "type": "Concept",
+   "quote": "Semantically contextualized hacks, where the wrong behavior looks reasonable in context, defeat that setting more often than syntactic hacks whose shape is off."
+  },
+  {
+   "name": "syntactic hacks",
+   "type": "Concept",
+   "quote": "Semantically contextualized hacks, where the wrong behavior looks reasonable in context, defeat that setting more often than syntactic hacks whose shape is off."
+  },
+  {
+   "name": "localization",
+   "type": "Concept",
+   "quote": "detection of a hack's presence in long rollouts is the easy half while localization fails"
+  },
+  {
+   "name": "ratio of benign to hacked trajectories",
+   "type": "Concept",
+   "quote": "Ablations show the ratio of benign to hacked trajectories and the analysis cluster size substantially move detection performance"
+  },
+  {
+   "name": "analysis cluster size",
+   "type": "Concept",
+   "quote": "Ablations show the ratio of benign to hacked trajectories and the analysis cluster size substantially move detection performance"
+  }
+ ],
+ "relations": [
+  {
+   "source": "contrastive anomaly-detection setting",
+   "relation": "contrasts_with",
+   "target": "isolated classification",
+   "quote": "the best frontier model reaches 63% detection in a contrastive anomaly-detection setting, up from 45% when judged in isolated classification",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts contrastive setting with isolated classification via 63% vs 45%."
+  },
+  {
+   "source": "semantically contextualized hacks",
+   "relation": "contrasts_with",
+   "target": "syntactic hacks",
+   "quote": "Semantically contextualized hacks, where the wrong behavior looks reasonable in context, defeat that setting more often than syntactic hacks whose shape is off.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets semantically contextualized hacks against syntactic hacks."
+  },
+  {
+   "source": "detection",
+   "relation": "contrasts_with",
+   "target": "localization",
+   "quote": "detection of a hack's presence in long rollouts is the easy half while localization fails",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts easy detection with failing localization."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "TRACE",
+   "relation": "measured_by",
+   "target": "detection",
+   "quote": "On TRACE, the best frontier model reaches 63% detection",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions TRACE and detection but says model reaches detection on TRACE, not TRACE measured by detection."
+  }
+ ]
+}

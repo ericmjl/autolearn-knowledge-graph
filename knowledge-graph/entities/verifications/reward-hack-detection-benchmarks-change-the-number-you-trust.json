@@ -1,0 +1,46 @@
+{
+ "note": "reward-hack-detection-benchmarks-change-the-number-you-trust",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 990,
+ "completion_tokens": 607,
+ "reasoning_tokens": 435,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.3,
+ "completion_tokens_all": 607,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "contrastive anomaly-detection setting",
+   "relation": "contrasts_with",
+   "target": "isolated classification",
+   "verdict": "supported",
+   "reason": "Quote contrasts contrastive setting with isolated classification via 63% vs 45%."
+  },
+  {
+   "id": 1,
+   "source": "TRACE",
+   "relation": "measured_by",
+   "target": "detection",
+   "verdict": "co_mention",
+   "reason": "Quote mentions TRACE and detection but says model reaches detection on TRACE, not TRACE measured by detection."
+  },
+  {
+   "id": 2,
+   "source": "semantically contextualized hacks",
+   "relation": "contrasts_with",
+   "target": "syntactic hacks",
+   "verdict": "supported",
+   "reason": "Quote sets semantically contextualized hacks against syntactic hacks."
+  },
+  {
+   "id": 3,
+   "source": "detection",
+   "relation": "contrasts_with",
+   "target": "localization",
+   "verdict": "supported",
+   "reason": "Quote contrasts easy detection with failing localization."
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "note": "notes-on-agent-drift-why-multi-agent-ai-systems-degrade-over-time-odella-blog",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fa0f0f2ceb56270f",
+ "extracted_at": "2026-12-05T07:09:52-05:00",
+ "prompt_tokens": 1587,
+ "completion_tokens": 4850,
+ "reasoning_tokens": 4136,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 245.0,
+ "completion_tokens_all": 16850,
+ "entities": [
+  {
+   "name": "Agent Drift paper",
+   "type": "Paper",
+   "quote": "A plain-English walkthrough of the Agent Drift paper by Abhishek Rath."
+  },
+  {
+   "name": "Abhishek Rath",
+   "type": "Person",
+   "quote": "A plain-English walkthrough of the Agent Drift paper by Abhishek Rath."
+  },
+  {
+   "name": "drift",
+   "type": "Concept",
+   "quote": "**Agent drift is progressive degradation, not a code change.**"
+  },
+  {
+   "name": "Agent Stability Index",
+   "type": "Metric",
+   "quote": "The Agent Stability Index is a composite metric framework quantifying drift across twelve dimensions"
+  },
+  {
+   "name": "semantic drift",
+   "type": "Concept",
+   "quote": "Semantic drift is progressive deviation from original intent"
+  },
+  {
+   "name": "coordination drift",
+   "type": "Concept",
+   "quote": "coordination drift is breakdown in multi-agent consensus mechanisms"
+  },
+  {
+   "name": "behavioral drift",
+   "type": "Concept",
+   "quote": "behavioral drift is the emergence of unintended strategies"
+  },
+  {
+   "name": "episodic memory consolidation",
+   "type": "Method",
+   "quote": "Episodic memory consolidation periodically compresses what the system remembers"
+  },
+  {
+   "name": "drift-aware routing",
+   "type": "Method",
+   "quote": "drift-aware routing routes tasks with awareness of where instability is creeping in"
+  },
+  {
+   "name": "adaptive behavioral anchoring",
+   "type": "Method",
+   "quote": "adaptive behavioral anchoring periodically re-grounds agents to their original objective"
+  },
+  {
+   "name": "short-horizon evaluation",
+   "type": "Concept",
+   "quote": "short-horizon evaluation tells you almost nothing about long-horizon stability"
+  },
+  {
+   "name": "long-horizon stability",
+   "type": "Concept",
+   "quote": "short-horizon evaluation tells you almost nothing about long-horizon stability"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Agent Drift paper",
+   "relation": "proposed_by",
+   "target": "Abhishek Rath",
+   "quote": "A plain-English walkthrough of the Agent Drift paper by Abhishek Rath.",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the Agent Drift paper to Abhishek Rath."
+  },
+  {
+   "source": "drift",
+   "relation": "measured_by",
+   "target": "Agent Stability Index",
+   "quote": "The Agent Stability Index is a composite metric framework quantifying drift across twelve dimensions",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the Agent Stability Index quantifies drift."
+  },
+  {
+   "source": "short-horizon evaluation",
+   "relation": "contrasts_with",
+   "target": "long-horizon stability",
+   "quote": "short-horizon evaluation tells you almost nothing about long-horizon stability",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts short-horizon evaluation with long-horizon stability."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

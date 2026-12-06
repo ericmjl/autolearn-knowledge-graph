@@ -1,0 +1,153 @@
+{
+ "note": "notes-on-ai-agent-evaluations-task-suites-and-pass-criteria",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0d40a860460ca39d",
+ "extracted_at": "2026-12-04T20:43:48-05:00",
+ "prompt_tokens": 1717,
+ "completion_tokens": 5722,
+ "reasoning_tokens": 4709,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 109.7,
+ "completion_tokens_all": 5722,
+ "entities": [
+  {
+   "name": "Levy Street",
+   "type": "Organization",
+   "quote": "Levy Street lays out how to build a task-specific evaluation suite for an agent"
+  },
+  {
+   "name": "evaluation suite",
+   "type": "Concept",
+   "quote": "Levy Street lays out how to build a task-specific evaluation suite for an agent"
+  },
+  {
+   "name": "suite",
+   "type": "Concept",
+   "quote": "Suites are split into a development set tuned against and a sealed holdout used only before releases and model upgrades."
+  },
+  {
+   "name": "development set",
+   "type": "Concept",
+   "quote": "Suites are split into a development set tuned against and a sealed holdout used only before releases and model upgrades."
+  },
+  {
+   "name": "sealed holdout",
+   "type": "Concept",
+   "quote": "Suites are split into a development set tuned against and a sealed holdout used only before releases and model upgrades."
+  },
+  {
+   "name": "tasks",
+   "type": "Concept",
+   "quote": "Tasks, fixtures, graders, judge prompts and judge model versions share one suite version."
+  },
+  {
+   "name": "grader",
+   "type": "Concept",
+   "quote": "Graders must check final system state and the trace, not the agent's final message."
+  },
+  {
+   "name": "final system state",
+   "type": "Concept",
+   "quote": "Graders must check final system state and the trace, not the agent's final message."
+  },
+  {
+   "name": "metric set",
+   "type": "Concept",
+   "quote": "Cost per successful task and uncertainty intervals belong in the metric set."
+  },
+  {
+   "name": "cost per successful task",
+   "type": "Metric",
+   "quote": "Cost per successful task and uncertainty intervals belong in the metric set."
+  },
+  {
+   "name": "pass^k",
+   "type": "Metric",
+   "quote": "Repeat trials and report pass^k, not one-run success."
+  },
+  {
+   "name": "Wilson interval",
+   "type": "Metric",
+   "quote": "40 passes out of 50 tasks gives a 95% Wilson interval of roughly 67% to 89%."
+  }
+ ],
+ "relations": [
+  {
+   "source": "evaluation suite",
+   "relation": "proposed_by",
+   "target": "Levy Street",
+   "quote": "Levy Street lays out how to build a task-specific evaluation suite for an agent",
+   "verifier": "supported",
+   "verifier_reason": "Levy Street lays out how to build the evaluation suite."
+  },
+  {
+   "source": "development set",
+   "relation": "part_of",
+   "target": "suite",
+   "quote": "Suites are split into a development set tuned against and a sealed holdout used only before releases and model upgrades.",
+   "verifier": "supported",
+   "verifier_reason": "Suites are split into a development set and a sealed holdout."
+  },
+  {
+   "source": "sealed holdout",
+   "relation": "part_of",
+   "target": "suite",
+   "quote": "Suites are split into a development set tuned against and a sealed holdout used only before releases and model upgrades.",
+   "verifier": "supported",
+   "verifier_reason": "Suites are split into a development set and a sealed holdout."
+  },
+  {
+   "source": "development set",
+   "relation": "contrasts_with",
+   "target": "sealed holdout",
+   "quote": "Suites are split into a development set tuned against and a sealed holdout used only before releases and model upgrades.",
+   "verifier": "supported",
+   "verifier_reason": "Development set and sealed holdout are set as distinct splits."
+  },
+  {
+   "source": "grader",
+   "relation": "uses",
+   "target": "final system state",
+   "quote": "Graders must check final system state and the trace, not the agent's final message.",
+   "verifier": "supported",
+   "verifier_reason": "Graders must check final system state.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "cost per successful task",
+   "relation": "part_of",
+   "target": "metric set",
+   "quote": "Cost per successful task and uncertainty intervals belong in the metric set.",
+   "verifier": "supported",
+   "verifier_reason": "Cost per successful task belongs in the metric set."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [
+  {
+   "source": "evaluation suite",
+   "relation": "proposed_by",
+   "target": "Levy Street"
+  }
+ ],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "tasks",
+   "relation": "part_of",
+   "target": "suite",
+   "quote": "Tasks, fixtures, graders, judge prompts and judge model versions share one suite version.",
+   "verifier": "co_mention",
+   "verifier_reason": "Tasks share one suite version; not explicitly part of it."
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "note": "agentic-coding-expands-what-s-buildable-but-atrophies-skills",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5b909d6732e6b0b9",
+ "extracted_at": "2026-12-04T10:41:27-05:00",
+ "prompt_tokens": 1485,
+ "completion_tokens": 3757,
+ "reasoning_tokens": 3155,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 84.9,
+ "completion_tokens_all": 3757,
+ "entities": [
+  {
+   "name": "Karpathy",
+   "type": "Person",
+   "quote": "Karpathy reports moving from roughly 80% manual coding to 80% agent coding in a month"
+  },
+  {
+   "name": "Lars Faye",
+   "type": "Person",
+   "quote": "Lars Faye's essay reports skills dissipating within months"
+  },
+  {
+   "name": "Anthropic study",
+   "type": "Paper",
+   "quote": "citing an Anthropic study with a 47% drop-off in debugging skills"
+  },
+  {
+   "name": "skill atrophy",
+   "type": "Concept",
+   "quote": "The cost is skill atrophy and a supervision paradox"
+  },
+  {
+   "name": "supervision paradox",
+   "type": "Concept",
+   "quote": "The cost is skill atrophy and a supervision paradox"
+  },
+  {
+   "name": "programming in English",
+   "type": "Concept",
+   "quote": "describing programming increasingly as \"programming in English,\""
+  },
+  {
+   "name": "stamina",
+   "type": "Concept",
+   "quote": "dramatically increasing stamina for long stretches of work"
+  },
+  {
+   "name": "47% drop-off",
+   "type": "Metric",
+   "quote": "with a 47% drop-off in debugging skills"
+  },
+  {
+   "name": "agentic coding",
+   "type": "Concept",
+   "quote": "Agentic coding expands what's buildable but atrophies skills"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Lars Faye",
+   "relation": "uses",
+   "target": "Anthropic study",
+   "quote": "Lars Faye's essay reports skills dissipating within months, citing an Anthropic study with a 47% drop-off in debugging skills",
+   "verifier": "supported",
+   "verifier_reason": "Lars Faye's essay cites the Anthropic study.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Anthropic study",
+   "relation": "measured_by",
+   "target": "47% drop-off",
+   "quote": "citing an Anthropic study with a 47% drop-off in debugging skills",
+   "verifier": "co_mention",
+   "verifier_reason": "47% drop-off is a statistic reported by the study, not a benchmark."
+  },
+  {
+   "source": "Karpathy",
+   "relation": "uses",
+   "target": "programming in English",
+   "quote": "Karpathy reports moving from roughly 80% manual coding to 80% agent coding in a month, describing programming increasingly as \"programming in English,\"",
+   "verifier": "co_mention",
+   "verifier_reason": "Karpathy describes programming as \"programming in English\"; no use asserted."
+  }
+ ]
+}

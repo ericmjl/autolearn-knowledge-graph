@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-sure-rag-sufficiency-and-uncertainty-aware-evidence-verification-for-selective-retrieval",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1191,
+ "completion_tokens": 704,
+ "reasoning_tokens": 407,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.7,
+ "completion_tokens_all": 704,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SURE-RAG",
+   "relation": "evaluated_on",
+   "target": "HotpotQA-RAG v3",
+   "verdict": "supported",
+   "reason": "Quote states SURE-RAG reaches a score on HotpotQA-RAG v3."
+  },
+  {
+   "id": 1,
+   "source": "SURE-RAG",
+   "relation": "evaluated_on",
+   "target": "HaluBench",
+   "verdict": "supported",
+   "reason": "Quote places SURE-RAG in HaluBench binary safe/unsafe detection."
+  },
+  {
+   "id": 2,
+   "source": "SURE-RAG",
+   "relation": "measured_by",
+   "target": "Macro-F1",
+   "verdict": "supported",
+   "reason": "Quote reports SURE-RAG's Macro-F1 value."
+  },
+  {
+   "id": 3,
+   "source": "SURE-RAG",
+   "relation": "measured_by",
+   "target": "Risk@30",
+   "verdict": "supported",
+   "reason": "Quote reports SURE-RAG's Risk@30 value."
+  },
+  {
+   "id": 4,
+   "source": "SURE-RAG",
+   "relation": "measured_by",
+   "target": "unsafe-F1",
+   "verdict": "supported",
+   "reason": "Quote reports SURE-RAG's unsafe-F1 value."
+  },
+  {
+   "id": 5,
+   "source": "SURE-RAG",
+   "relation": "improves_on",
+   "target": "DeBERTa mean-pooling",
+   "verdict": "supported",
+   "reason": "Quote says SURE-RAG is well above DeBERTa mean-pooling."
+  },
+  {
+   "id": 6,
+   "source": "SURE-RAG",
+   "relation": "contrasts_with",
+   "target": "GPT-4o",
+   "verdict": "supported",
+   "reason": "Quote sets SURE-RAG against GPT-4o with \"vs\"."
+  }
+ ]
+}

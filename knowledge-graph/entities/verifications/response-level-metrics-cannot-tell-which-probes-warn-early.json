@@ -1,0 +1,46 @@
+{
+ "note": "response-level-metrics-cannot-tell-which-probes-warn-early",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1035,
+ "completion_tokens": 713,
+ "reasoning_tokens": 556,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.9,
+ "completion_tokens_all": 713,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "PREWARN protocol",
+   "relation": "uses",
+   "target": "annotated onset",
+   "verdict": "supported",
+   "reason": "Quote says PREWARN scores alarms relative to an annotated onset."
+  },
+  {
+   "id": 1,
+   "source": "frozen probes",
+   "relation": "measured_by",
+   "target": "early-warning rates",
+   "verdict": "supported",
+   "reason": "Quote reports frozen probes' early-warning rates."
+  },
+  {
+   "id": 2,
+   "source": "Low-rank adapters",
+   "relation": "measured_by",
+   "target": "warning coverage",
+   "verdict": "supported",
+   "reason": "Quote reports low-rank adapters' warning coverage."
+  },
+  {
+   "id": 3,
+   "source": "Apertus",
+   "relation": "contrasts_with",
+   "target": "Mistral",
+   "verdict": "supported",
+   "reason": "Quote contrasts Apertus/Llama behavior with Mistral."
+  }
+ ]
+}

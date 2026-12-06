@@ -1,0 +1,70 @@
+{
+ "note": "zone-maps-characterization-tests-and-durable-research-artifacts-make-brownfield-changes",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1141,
+ "completion_tokens": 939,
+ "reasoning_tokens": 669,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.3,
+ "completion_tokens_all": 939,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "zone map",
+   "relation": "part_of",
+   "target": "Brownfield agentic engineering",
+   "verdict": "supported",
+   "reason": "Zone map is listed as a component of Brownfield agentic engineering."
+  },
+  {
+   "id": 1,
+   "source": "zone map",
+   "relation": "uses",
+   "target": "blast radius",
+   "verdict": "supported",
+   "reason": "Zone map is explicitly drawn by blast radius."
+  },
+  {
+   "id": 2,
+   "source": "characterization tests",
+   "relation": "part_of",
+   "target": "Brownfield agentic engineering",
+   "verdict": "supported",
+   "reason": "Characterization tests are listed as part of the engineering approach."
+  },
+  {
+   "id": 3,
+   "source": "durable research memo",
+   "relation": "part_of",
+   "target": "Brownfield agentic engineering",
+   "verdict": "supported",
+   "reason": "Durable research memo is listed as part of the approach."
+  },
+  {
+   "id": 4,
+   "source": "Stripe",
+   "relation": "uses",
+   "target": "codemods",
+   "verdict": "supported",
+   "reason": "Stripe's migration was done with codemods."
+  },
+  {
+   "id": 5,
+   "source": "Zig-to-Rust port",
+   "relation": "part_of",
+   "target": "Bun",
+   "verdict": "supported",
+   "reason": "The Zig-to-Rust port is Bun's port, a component of Bun."
+  },
+  {
+   "id": 6,
+   "source": "Bun",
+   "relation": "uses",
+   "target": "pre-existing test suite",
+   "verdict": "supported",
+   "reason": "The port used the pre-existing test suite as merge gate."
+  }
+ ]
+}

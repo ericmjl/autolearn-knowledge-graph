@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-your-users-drift-while-your-model-stands-still-tianpan-co",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 914,
+ "completion_tokens": 404,
+ "reasoning_tokens": 286,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.2,
+ "completion_tokens_all": 404,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "refresh loop",
+   "relation": "uses",
+   "target": "production traces",
+   "verdict": "supported",
+   "reason": "Refresh loop samples production traces, actively using them."
+  },
+  {
+   "id": 1,
+   "source": "Jensen-Shannon divergence",
+   "relation": "uses",
+   "target": "clustered embeddings",
+   "verdict": "supported",
+   "reason": "Quote applies Jensen-Shannon divergence on clustered embeddings."
+  },
+  {
+   "id": 2,
+   "source": "Wasserstein distance",
+   "relation": "uses",
+   "target": "clustered embeddings",
+   "verdict": "supported",
+   "reason": "Quote applies Wasserstein distance on clustered embeddings."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+#!/bin/bash
+# Public-content gate before every push: checks every file that each outgoing commit adds or changes.
+# git passes "<local ref> <local sha> <remote ref> <remote sha>" lines on stdin.
+cd "$(git rev-parse --show-toplevel)" || exit 2
+UV="${UV:-$HOME/.local/bin/uv}"
+PY=(python3); [ -x "$UV" ] && PY=("$UV" run --no-project --quiet python3)
+ZERO=0000000000000000000000000000000000000000
+rc=0
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [ "$local_sha" = "$ZERO" ] && continue   # deleting a remote branch
+  if [ "$remote_sha" = "$ZERO" ] || ! git cat-file -e "$remote_sha^{commit}" 2>/dev/null; then
+    commits=$(git rev-list "$local_sha" --not --remotes)
+  else
+    commits=$(git rev-list "$remote_sha..$local_sha")
+  fi
+  [ -z "$commits" ] && continue
+  # shellcheck disable=SC2086
+  "${PY[@]}" scripts/check_public.py --commits $commits || rc=1
+done
+[ $rc -ne 0 ] && echo "[pre-push] blocked: fix the findings above (never use --no-verify on this repo)." >&2
+exit $rc

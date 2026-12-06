@@ -1,0 +1,310 @@
+{
+ "note": "notes-on-what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "9995e99f09c731b9",
+ "extracted_at": "2026-12-05T14:25:03-05:00",
+ "seconds": 584.3,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 10265,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "LLM classifier",
+   "type": "Concept",
+   "quote": "evaluating an LLM classifier and a code parser against their previous results"
+  },
+  {
+   "name": "code parser",
+   "type": "Concept",
+   "quote": "evaluating an LLM classifier and a code parser against their previous results"
+  },
+  {
+   "name": "Endor Labs",
+   "type": "Organization",
+   "quote": "What we learned evaluating an LLM classifier and a code parser against their previous results | Endor Labs"
+  },
+  {
+   "name": "What we learned evaluating an LLM classifier and a code parser against their previous results",
+   "type": "Paper",
+   "quote": "What we learned evaluating an LLM classifier and a code parser against their previous results | Endor Labs"
+  },
+  {
+   "name": "eval",
+   "type": "Concept",
+   "quote": "An eval is a quality thermometer, not a pass/fail smoke detector: it runs a real system on a fixed dataset, scores every result, and compares each run to the last accepted baseline."
+  },
+  {
+   "name": "dataset",
+   "type": "Concept",
+   "quote": "it runs a real system on a fixed dataset"
+  },
+  {
+   "name": "baseline",
+   "type": "Concept",
+   "quote": "compares each run to the last accepted baseline"
+  },
+  {
+   "name": "four-part structure",
+   "type": "Concept",
+   "quote": "the four-part structure (dataset, runner, grader, baseline)"
+  },
+  {
+   "name": "classifier eval",
+   "type": "Concept",
+   "quote": "The classifier eval triple-samples every case and re-samples flips five more times before believing them; gains go into the baseline automatically while losses wait for a person."
+  },
+  {
+   "name": "deterministic parser eval",
+   "type": "Concept",
+   "quote": "The deterministic parser eval caught a six-file regression hidden behind six improved codebases, something unit tests never measured."
+  },
+  {
+   "name": "unit tests",
+   "type": "Method",
+   "quote": "something unit tests never measured"
+  },
+  {
+   "name": "pass/fail smoke detector",
+   "type": "Concept",
+   "quote": "An eval is a quality thermometer, not a pass/fail smoke detector"
+  },
+  {
+   "name": "runner",
+   "type": "Concept",
+   "quote": "the runner goes through the real path, not a mock"
+  },
+  {
+   "name": "grader",
+   "type": "Concept",
+   "quote": "the grader turns outputs into scores"
+  },
+  {
+   "name": "classifier",
+   "type": "Concept",
+   "quote": "The classifier eval sends every case three times and takes majority"
+  },
+  {
+   "name": "parser",
+   "type": "Concept",
+   "quote": "A parser change improved files parsed in six codebases by one to five files each"
+  },
+  {
+   "name": "majority",
+   "type": "Method",
+   "quote": "The classifier eval sends every case three times and takes majority"
+  },
+  {
+   "name": "repeated sampling",
+   "type": "Method",
+   "quote": "Unstable runs need repeated sampling before a flip is real."
+  },
+  {
+   "name": "flip",
+   "type": "Concept",
+   "quote": "a case that disagrees with its baseline is sampled five more times before the eval believes the flip"
+  },
+  {
+   "name": "trade-offs",
+   "type": "Concept",
+   "quote": "Evals catch trade-offs hidden behind green unit tests."
+  },
+  {
+   "name": "stable cases",
+   "type": "Concept",
+   "quote": "Only stable cases belong in PR checks."
+  },
+  {
+   "name": "unstable cases",
+   "type": "Concept",
+   "quote": "keep unstable cases in the nightly run"
+  },
+  {
+   "name": "PR checks",
+   "type": "Concept",
+   "quote": "Only stable cases belong in PR checks."
+  },
+  {
+   "name": "nightly run",
+   "type": "Concept",
+   "quote": "keep unstable cases in the nightly run"
+  },
+  {
+   "name": "severity level",
+   "type": "Concept",
+   "quote": "let the case accept either adjacent severity level"
+  },
+  {
+   "name": "answer key",
+   "type": "Concept",
+   "quote": "instead of forcing a coin flip into the answer key"
+  }
+ ],
+ "relations": [
+  {
+   "source": "What we learned evaluating an LLM classifier and a code parser against their previous results",
+   "relation": "proposed_by",
+   "target": "Endor Labs",
+   "quote": "What we learned evaluating an LLM classifier and a code parser against their previous results | Endor Labs",
+   "verifier": "supported",
+   "verifier_reason": "Endor Labs appears as the source/author of the piece."
+  },
+  {
+   "source": "dataset",
+   "relation": "part_of",
+   "target": "four-part structure",
+   "quote": "the four-part structure (dataset, runner, grader, baseline)",
+   "verifier": "supported",
+   "verifier_reason": "Dataset is listed as one of four parts of the structure."
+  },
+  {
+   "source": "deterministic parser eval",
+   "relation": "contrasts_with",
+   "target": "unit tests",
+   "quote": "The deterministic parser eval caught a six-file regression hidden behind six improved codebases, something unit tests never measured.",
+   "verifier": "supported",
+   "verifier_reason": "Parser eval caught what unit tests never measured."
+  },
+  {
+   "source": "eval",
+   "relation": "contrasts_with",
+   "target": "pass/fail smoke detector",
+   "quote": "An eval is a quality thermometer, not a pass/fail smoke detector",
+   "verifier": "supported",
+   "verifier_reason": "Explicitly contrasts eval with pass/fail smoke detector."
+  },
+  {
+   "source": "dataset",
+   "relation": "part_of",
+   "target": "eval",
+   "quote": "Every eval has four parts: dataset, runner, grader, baseline.",
+   "verifier": "supported",
+   "verifier_reason": "Dataset is explicitly one of eval's four parts."
+  },
+  {
+   "source": "runner",
+   "relation": "part_of",
+   "target": "eval",
+   "quote": "Every eval has four parts: dataset, runner, grader, baseline.",
+   "verifier": "supported",
+   "verifier_reason": "Runner is explicitly one of eval's four parts."
+  },
+  {
+   "source": "grader",
+   "relation": "part_of",
+   "target": "eval",
+   "quote": "Every eval has four parts: dataset, runner, grader, baseline.",
+   "verifier": "supported",
+   "verifier_reason": "Grader is explicitly one of eval's four parts."
+  },
+  {
+   "source": "baseline",
+   "relation": "part_of",
+   "target": "eval",
+   "quote": "Every eval has four parts: dataset, runner, grader, baseline.",
+   "verifier": "supported",
+   "verifier_reason": "Baseline is explicitly one of eval's four parts."
+  },
+  {
+   "source": "classifier",
+   "relation": "uses",
+   "target": "majority",
+   "quote": "The classifier eval sends every case three times and takes majority",
+   "verifier": "supported",
+   "verifier_reason": "Classifier eval takes majority after three sends.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "eval",
+   "relation": "contrasts_with",
+   "target": "unit tests",
+   "quote": "Evals catch trade-offs hidden behind green unit tests.",
+   "verifier": "supported",
+   "verifier_reason": "Evals catch trade-offs hidden behind green unit tests."
+  },
+  {
+   "source": "flip",
+   "relation": "depends_on",
+   "target": "repeated sampling",
+   "quote": "Unstable runs need repeated sampling before a flip is real.",
+   "verifier": "supported",
+   "verifier_reason": "A flip is real only after repeated sampling."
+  },
+  {
+   "source": "stable cases",
+   "relation": "part_of",
+   "target": "PR checks",
+   "quote": "Only stable cases belong in PR checks.",
+   "verifier": "supported",
+   "verifier_reason": "Stable cases belong in PR checks."
+  },
+  {
+   "source": "unstable cases",
+   "relation": "part_of",
+   "target": "nightly run",
+   "quote": "keep unstable cases in the nightly run",
+   "verifier": "supported",
+   "verifier_reason": "Unstable cases are kept in the nightly run."
+  },
+  {
+   "source": "severity level",
+   "relation": "contrasts_with",
+   "target": "answer key",
+   "quote": "let the case accept either adjacent severity level instead of forcing a coin flip into the answer key",
+   "verifier": "supported",
+   "verifier_reason": "Adjacent severity level is contrasted with answer key forcing."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "eval",
+    "relation": "uses",
+    "target": "dataset",
+    "quote": "it runs a real system on a fixed dataset"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "eval",
+    "relation": "uses",
+    "target": "baseline",
+    "quote": "compares each run to the last accepted baseline"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "classifier eval",
+    "relation": "uses",
+    "target": "baseline",
+    "quote": "gains go into the baseline automatically while losses wait for a person"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 30,
+  "relations": 18
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "classifier",
+   "relation": "uses",
+   "target": "baseline",
+   "quote": "In the classifier run, improved cases were written into the baseline on their own",
+   "verifier": "co_mention",
+   "verifier_reason": "Classifier run and baseline co-occur; no use relation asserted."
+  }
+ ]
+}

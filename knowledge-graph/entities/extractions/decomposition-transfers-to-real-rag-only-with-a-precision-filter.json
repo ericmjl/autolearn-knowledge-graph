@@ -1,0 +1,144 @@
+{
+ "note": "decomposition-transfers-to-real-rag-only-with-a-precision-filter",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ed14b9fae4cf89c3",
+ "extracted_at": "2026-12-04T12:32:53-05:00",
+ "prompt_tokens": 1612,
+ "completion_tokens": 5309,
+ "reasoning_tokens": 3483,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 88.5,
+ "completion_tokens_all": 5309,
+ "entities": [
+  {
+   "name": "QD",
+   "type": "Method",
+   "quote": "QD decomposes the question to buy coverage in retrieval, then filters the widened pool with a reranker."
+  },
+  {
+   "name": "QD-for-RAG",
+   "type": "Paper",
+   "quote": "The QD-for-RAG paper shows that an LLM decomposing a multi-hop query into focused sub-queries, retrieving passages for each, and re-ranking the merged pool with an off-the-shelf cross-encoder reaches 87.2% Hits@10 and 0.635 MRR@10 on MultiHop-RAG and 35.0 answer F1 / 28.1 EM on HotpotQA, versus 31.3 F1 / 25.4 EM for naive RAG (+16.5% Hits@10 over the prior best)."
+  },
+  {
+   "name": "CDD",
+   "type": "Method",
+   "quote": "Set beside the CDD note (see: grounding alone cannot show which source controlled the answer), the two meet as complementary halves of decomposition."
+  },
+  {
+   "name": "MultiHop-RAG",
+   "type": "Dataset",
+   "quote": "reaches 87.2% Hits@10 and 0.635 MRR@10 on MultiHop-RAG"
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "35.0 answer F1 / 28.1 EM on HotpotQA"
+  },
+  {
+   "name": "Hits@10",
+   "type": "Metric",
+   "quote": "reaches 87.2% Hits@10"
+  },
+  {
+   "name": "answer F1",
+   "type": "Metric",
+   "quote": "35.0 answer F1 / 28.1 EM"
+  },
+  {
+   "name": "naive RAG",
+   "type": "Method",
+   "quote": "versus 31.3 F1 / 25.4 EM for naive RAG"
+  },
+  {
+   "name": "cross-encoder",
+   "type": "Tool",
+   "quote": "re-ranking the merged pool with an off-the-shelf cross-encoder"
+  },
+  {
+   "name": "decomposition",
+   "type": "Concept",
+   "quote": "the two meet as complementary halves of decomposition"
+  }
+ ],
+ "relations": [
+  {
+   "source": "QD-for-RAG",
+   "relation": "evaluated_on",
+   "target": "MultiHop-RAG",
+   "quote": "The QD-for-RAG paper shows that an LLM decomposing a multi-hop query into focused sub-queries, retrieving passages for each, and re-ranking the merged pool with an off-the-shelf cross-encoder reaches 87.2% Hits@10 and 0.635 MRR@10 on MultiHop-RAG and 35.0 answer F1 / 28.1 EM on HotpotQA, versus 31.3 F1 / 25.4 EM for naive RAG (+16.5% Hits@10 over the prior best).",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports QD-for-RAG results on MultiHop-RAG."
+  },
+  {
+   "source": "QD-for-RAG",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "quote": "The QD-for-RAG paper shows that an LLM decomposing a multi-hop query into focused sub-queries, retrieving passages for each, and re-ranking the merged pool with an off-the-shelf cross-encoder reaches 87.2% Hits@10 and 0.635 MRR@10 on MultiHop-RAG and 35.0 answer F1 / 28.1 EM on HotpotQA, versus 31.3 F1 / 25.4 EM for naive RAG (+16.5% Hits@10 over the prior best).",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports QD-for-RAG results on HotpotQA."
+  },
+  {
+   "source": "QD-for-RAG",
+   "relation": "measured_by",
+   "target": "Hits@10",
+   "quote": "The QD-for-RAG paper shows that an LLM decomposing a multi-hop query into focused sub-queries, retrieving passages for each, and re-ranking the merged pool with an off-the-shelf cross-encoder reaches 87.2% Hits@10 and 0.635 MRR@10 on MultiHop-RAG and 35.0 answer F1 / 28.1 EM on HotpotQA, versus 31.3 F1 / 25.4 EM for naive RAG (+16.5% Hits@10 over the prior best).",
+   "verifier": "supported",
+   "verifier_reason": "Quote says QD-for-RAG reaches 87.2% Hits@10."
+  },
+  {
+   "source": "QD-for-RAG",
+   "relation": "measured_by",
+   "target": "answer F1",
+   "quote": "The QD-for-RAG paper shows that an LLM decomposing a multi-hop query into focused sub-queries, retrieving passages for each, and re-ranking the merged pool with an off-the-shelf cross-encoder reaches 87.2% Hits@10 and 0.635 MRR@10 on MultiHop-RAG and 35.0 answer F1 / 28.1 EM on HotpotQA, versus 31.3 F1 / 25.4 EM for naive RAG (+16.5% Hits@10 over the prior best).",
+   "verifier": "supported",
+   "verifier_reason": "Quote says QD-for-RAG reaches 35.0 answer F1."
+  },
+  {
+   "source": "QD-for-RAG",
+   "relation": "improves_on",
+   "target": "naive RAG",
+   "quote": "The QD-for-RAG paper shows that an LLM decomposing a multi-hop query into focused sub-queries, retrieving passages for each, and re-ranking the merged pool with an off-the-shelf cross-encoder reaches 87.2% Hits@10 and 0.635 MRR@10 on MultiHop-RAG and 35.0 answer F1 / 28.1 EM on HotpotQA, versus 31.3 F1 / 25.4 EM for naive RAG (+16.5% Hits@10 over the prior best).",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares QD-for-RAG favorably to naive RAG."
+  },
+  {
+   "source": "QD-for-RAG",
+   "relation": "uses",
+   "target": "cross-encoder",
+   "quote": "The QD-for-RAG paper shows that an LLM decomposing a multi-hop query into focused sub-queries, retrieving passages for each, and re-ranking the merged pool with an off-the-shelf cross-encoder reaches 87.2% Hits@10 and 0.635 MRR@10 on MultiHop-RAG and 35.0 answer F1 / 28.1 EM on HotpotQA, versus 31.3 F1 / 25.4 EM for naive RAG (+16.5% Hits@10 over the prior best).",
+   "verifier": "supported",
+   "verifier_reason": "Quote says it re-ranks with an off-the-shelf cross-encoder.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CDD",
+   "relation": "part_of",
+   "target": "decomposition",
+   "quote": "Set beside the CDD note (see: grounding alone cannot show which source controlled the answer), the two meet as complementary halves of decomposition.",
+   "verifier": "supported",
+   "verifier_reason": "Quote calls CDD and QD complementary halves of decomposition."
+  },
+  {
+   "source": "QD",
+   "relation": "contrasts_with",
+   "target": "CDD",
+   "quote": "Both are decompose-then-filter pipelines, but answering which source controlled the answer stays CDD's job; QD's five-sub-query budget and an uncalibrated reranker are exactly the failure modes CDD's mistake-injection and truncation tests would probe.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets QD and CDD against each other with distinct roles/failure modes."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

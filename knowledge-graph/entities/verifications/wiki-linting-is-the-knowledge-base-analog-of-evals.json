@@ -1,0 +1,54 @@
+{
+ "note": "wiki-linting-is-the-knowledge-base-analog-of-evals",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1025,
+ "completion_tokens": 805,
+ "reasoning_tokens": 607,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.1,
+ "completion_tokens_all": 805,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Wiki linting",
+   "relation": "uses",
+   "target": "LLM",
+   "verdict": "wrong_direction",
+   "reason": "Quote says LLM runs wiki linting, not that wiki linting uses LLM."
+  },
+  {
+   "id": 1,
+   "source": "lint",
+   "relation": "part_of",
+   "target": "LLM Wiki pattern",
+   "verdict": "supported",
+   "reason": "Lint is a defined workflow within the LLM Wiki pattern."
+  },
+  {
+   "id": 2,
+   "source": "LLM Wiki pattern",
+   "relation": "proposed_by",
+   "target": "Andrej Karpathy",
+   "verdict": "supported",
+   "reason": "Pattern is attributed to Andrej Karpathy in the quote."
+  },
+  {
+   "id": 3,
+   "source": "evals",
+   "relation": "contrasts_with",
+   "target": "vibe checks",
+   "verdict": "supported",
+   "reason": "Evals are set against vibe checks as alternatives."
+  },
+  {
+   "id": 4,
+   "source": "A/B testing",
+   "relation": "part_of",
+   "target": "evals",
+   "verdict": "supported",
+   "reason": "A/B testing is listed as a higher-cost eval type."
+  }
+ ]
+}

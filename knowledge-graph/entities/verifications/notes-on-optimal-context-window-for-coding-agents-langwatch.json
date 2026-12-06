@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-optimal-context-window-for-coding-agents-langwatch",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 950,
+ "completion_tokens": 1370,
+ "reasoning_tokens": 1246,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 45.0,
+ "completion_tokens_all": 1370,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "cumulative cost",
+   "relation": "measured_by",
+   "target": "R^2",
+   "verdict": "supported",
+   "reason": "Quote reports R^2 as the fit statistic for cumulative cost."
+  },
+  {
+   "id": 1,
+   "source": "compaction",
+   "relation": "measured_by",
+   "target": "operator corrections",
+   "verdict": "supported",
+   "reason": "Operator corrections are used to assess the effect of compaction."
+  },
+  {
+   "id": 2,
+   "source": "verbatim tail",
+   "relation": "improves_on",
+   "target": "widening the window",
+   "verdict": "supported",
+   "reason": "Quote explicitly says verbatim tail dominates widening the window."
+  }
+ ]
+}

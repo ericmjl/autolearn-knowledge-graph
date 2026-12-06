@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-stealing-reasoning-traces-from-proprietary-llm-apis-f48808",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1139,
+ "completion_tokens": 2131,
+ "reasoning_tokens": 1816,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.9,
+ "completion_tokens_all": 2131,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "scalable extraction attack",
+   "relation": "depends_on",
+   "target": "encrypted reasoning blocks",
+   "verdict": "supported",
+   "reason": "Encrypted reasoning blocks enable the scalable extraction attack."
+  },
+  {
+   "id": 1,
+   "source": "Haiku 4.5",
+   "relation": "uses",
+   "target": "Opus 4.8",
+   "verdict": "co_mention",
+   "reason": "Haiku 4.5 decodes Opus 4.8 traces; not clearly uses Opus 4.8 itself."
+  },
+  {
+   "id": 2,
+   "source": "distillation of proprietary reasoning",
+   "relation": "uses",
+   "target": "Haiku 4.5",
+   "verdict": "supported",
+   "reason": "Distillation example uses Haiku 4.5 to decode traces."
+  },
+  {
+   "id": 3,
+   "source": "distillation of proprietary reasoning",
+   "relation": "uses",
+   "target": "Opus 4.8",
+   "verdict": "supported",
+   "reason": "Distillation example is Opus 4.8 traces."
+  },
+  {
+   "id": 4,
+   "source": "invisible prompt injection through poisoned reasoning blocks",
+   "relation": "uses",
+   "target": "poisoned reasoning blocks",
+   "verdict": "co_mention",
+   "reason": "Poisoned reasoning blocks are the means/channel, not a used tool."
+  },
+  {
+   "id": 5,
+   "source": "Mitigation",
+   "relation": "depends_on",
+   "target": "stateful traces",
+   "verdict": "supported",
+   "reason": "Mitigation requires stateful traces."
+  },
+  {
+   "id": 6,
+   "source": "gateways",
+   "relation": "part_of",
+   "target": "Mitigation",
+   "verdict": "supported",
+   "reason": "Gateways are required components of mitigation."
+  },
+  {
+   "id": 7,
+   "source": "gateways",
+   "relation": "uses",
+   "target": "cross-model isolation",
+   "verdict": "wrong_type",
+   "reason": "Gateways enforce cross-model isolation, not use it."
+  }
+ ]
+}

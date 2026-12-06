@@ -1,0 +1,54 @@
+{
+ "note": "reference-datasets-on-a-cadence-turn-static-evals-into-a-production-watch",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1061,
+ "completion_tokens": 861,
+ "reasoning_tokens": 675,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.8,
+ "completion_tokens_all": 861,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "reference dataset",
+   "relation": "uses",
+   "target": "behavioral anchors",
+   "verdict": "supported",
+   "reason": "Quote says the reference dataset keeps behavioral anchors."
+  },
+  {
+   "id": 1,
+   "source": "behavioral fingerprinting",
+   "relation": "uses",
+   "target": "semantic similarity",
+   "verdict": "supported",
+   "reason": "Quote says fingerprinting captures semantic similarity."
+  },
+  {
+   "id": 2,
+   "source": "drift alerting",
+   "relation": "uses",
+   "target": "behavioral fingerprinting",
+   "verdict": "supported",
+   "reason": "Drift alerting compares the fingerprinting features."
+  },
+  {
+   "id": 3,
+   "source": "ZenML",
+   "relation": "measured_by",
+   "target": "inference cost",
+   "verdict": "supported",
+   "reason": "Quote reports inference cost for the ZenML case."
+  },
+  {
+   "id": 4,
+   "source": "reference dataset",
+   "relation": "uses",
+   "target": "token-length shift",
+   "verdict": "co_mention",
+   "reason": "Reference dataset would flag token-length shift, not use it."
+  }
+ ]
+}

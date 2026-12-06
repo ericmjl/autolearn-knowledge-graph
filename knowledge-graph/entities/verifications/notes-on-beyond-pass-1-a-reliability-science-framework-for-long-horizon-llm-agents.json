@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-beyond-pass-1-a-reliability-science-framework-for-long-horizon-llm-agents",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 992,
+ "completion_tokens": 500,
+ "reasoning_tokens": 369,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.5,
+ "completion_tokens_all": 500,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "pass@1",
+   "relation": "contrasts_with",
+   "target": "reliability",
+   "verdict": "supported",
+   "reason": "Quote says pass@1 and reliability diverge systematically."
+  },
+  {
+   "id": 1,
+   "source": "memory-augmented scaffold",
+   "relation": "contrasts_with",
+   "target": "ReAct",
+   "verdict": "supported",
+   "reason": "Quote sets scaffold against ReAct baseline, showing no improvement."
+  },
+  {
+   "id": 2,
+   "source": "Llama 3.3 70B",
+   "relation": "contrasts_with",
+   "target": "GLM-4.5 Air",
+   "verdict": "supported",
+   "reason": "Quote contrasts Llama 3.3 70B and GLM-4.5 Air rankings."
+  }
+ ]
+}

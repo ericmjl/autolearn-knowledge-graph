@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1001,
+ "completion_tokens": 1054,
+ "reasoning_tokens": 880,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.7,
+ "completion_tokens_all": 1054,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Retrieval quality",
+   "relation": "measured_by",
+   "target": "Context Relevance",
+   "verdict": "co_mention",
+   "reason": "Context Relevance scores only the relevance aspect, not all retrieval quality."
+  },
+  {
+   "id": 1,
+   "source": "hallucination",
+   "relation": "measured_by",
+   "target": "Context Adherence",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Context Adherence measures closed-domain hallucination."
+  },
+  {
+   "id": 2,
+   "source": "Privacy",
+   "relation": "uses",
+   "target": "PII evaluator",
+   "verdict": "co_mention",
+   "reason": "PII evaluator catches PII retrieval/leakage, not explicitly Privacy."
+  },
+  {
+   "id": 3,
+   "source": "Security breaches",
+   "relation": "uses",
+   "target": "Prompt Injection evaluator",
+   "verdict": "co_mention",
+   "reason": "Prompt Injection evaluator covers attack patterns, not Security breaches."
+  }
+ ]
+}

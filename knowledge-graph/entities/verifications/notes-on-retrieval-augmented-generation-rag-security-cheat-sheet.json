@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-retrieval-augmented-generation-rag-security-cheat-sheet",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 982,
+ "completion_tokens": 650,
+ "reasoning_tokens": 482,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.5,
+ "completion_tokens_all": 650,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RAG Security Cheat Sheet",
+   "relation": "proposed_by",
+   "target": "OWASP",
+   "verdict": "co_mention",
+   "reason": "Quote names OWASP as modifier but does not assert introduction."
+  },
+  {
+   "id": 1,
+   "source": "RAG",
+   "relation": "contrasts_with",
+   "target": "Traditional web application vulnerabilities",
+   "verdict": "supported",
+   "reason": "Quote explicitly says RAG's attack surface is distinct from traditional web vulnerabilities."
+  },
+  {
+   "id": 2,
+   "source": "Integrity verification",
+   "relation": "uses",
+   "target": "SHA-256",
+   "verdict": "supported",
+   "reason": "Quote says record a SHA-256 digest for integrity verification."
+  },
+  {
+   "id": 3,
+   "source": "Access control metadata",
+   "relation": "part_of",
+   "target": "Vector chunk",
+   "verdict": "co_mention",
+   "reason": "Metadata must travel with chunks, not be a component of them."
+  }
+ ]
+}

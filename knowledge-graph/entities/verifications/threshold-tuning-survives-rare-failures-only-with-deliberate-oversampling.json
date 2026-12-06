@@ -1,0 +1,54 @@
+{
+ "note": "threshold-tuning-survives-rare-failures-only-with-deliberate-oversampling",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1081,
+ "completion_tokens": 836,
+ "reasoning_tokens": 623,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.6,
+ "completion_tokens_all": 836,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "threshold tuning",
+   "relation": "depends_on",
+   "target": "calibration set",
+   "verdict": "supported",
+   "reason": "Quote says threshold tuning survives only when calibration set oversamples rare failures."
+  },
+  {
+   "id": 1,
+   "source": "chance-corrected kappa",
+   "relation": "contrasts_with",
+   "target": "raw accuracy",
+   "verdict": "supported",
+   "reason": "Quote sets chance-corrected kappa against raw accuracy as alternatives."
+  },
+  {
+   "id": 2,
+   "source": "holdout",
+   "relation": "depends_on",
+   "target": "natural production distribution",
+   "verdict": "supported",
+   "reason": "Quote says holdout must reflect the natural distribution."
+  },
+  {
+   "id": 3,
+   "source": "MLflow",
+   "relation": "uses",
+   "target": "false-negative rate",
+   "verdict": "co_mention",
+   "reason": "Quote mentions MLflow guide and false-negative rate, but does not say MLflow uses it."
+  },
+  {
+   "id": 4,
+   "source": "threshold tuning",
+   "relation": "depends_on",
+   "target": "false-negative rate",
+   "verdict": "co_mention",
+   "reason": "Quote links failures/FNR indirectly, not threshold tuning depending on FNR."
+  }
+ ]
+}

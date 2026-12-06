@@ -1,0 +1,46 @@
+{
+ "note": "reporting-faithfulness-is-a-separate-measurable-score-that-benchmarks-ignore",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1000,
+ "completion_tokens": 630,
+ "reasoning_tokens": 448,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.3,
+ "completion_tokens_all": 630,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "reporting faithfulness",
+   "relation": "uses",
+   "target": "claim-level checks",
+   "verdict": "supported",
+   "reason": "Quote says reporting faithfulness is measurable with claim-level checks."
+  },
+  {
+   "id": 1,
+   "source": "FaithDetector",
+   "relation": "measured_by",
+   "target": "macro-F1",
+   "verdict": "supported",
+   "reason": "Quote states FaithDetector checks claims at 93.06% macro-F1."
+  },
+  {
+   "id": 2,
+   "source": "FaithDetector",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote states FaithDetector reaches 88.91% F1 on the unfaithful class."
+  },
+  {
+   "id": 3,
+   "source": "FaithDetector",
+   "relation": "uses",
+   "target": "pre-report trajectory",
+   "verdict": "supported",
+   "reason": "Quote says FaithDetector checks claims against the pre-report trajectory record."
+  }
+ ]
+}

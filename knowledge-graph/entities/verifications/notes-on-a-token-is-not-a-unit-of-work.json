@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-a-token-is-not-a-unit-of-work",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 923,
+ "completion_tokens": 850,
+ "reasoning_tokens": 718,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.1,
+ "completion_tokens_all": 850,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "routing",
+   "relation": "evaluated_on",
+   "target": "145-task agent benchmark",
+   "verdict": "supported",
+   "reason": "Quote measures routing's cost reduction on the 145-task benchmark."
+  },
+  {
+   "id": 1,
+   "source": "cost per accepted unit of work",
+   "relation": "contrasts_with",
+   "target": "token bill",
+   "verdict": "supported",
+   "reason": "Quote says cost per accepted unit should replace the token bill; alternatives."
+  },
+  {
+   "id": 2,
+   "source": "routing",
+   "relation": "depends_on",
+   "target": "failure cost",
+   "verdict": "supported",
+   "reason": "Quote says failure cost flips routing ranking, implying routing depends on it."
+  }
+ ]
+}

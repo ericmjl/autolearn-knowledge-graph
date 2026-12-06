@@ -1,0 +1,168 @@
+{
+ "note": "notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5d52b976c5e348f0",
+ "extracted_at": "2026-12-05T13:12:04-05:00",
+ "prompt_tokens": 1916,
+ "completion_tokens": 5511,
+ "reasoning_tokens": 4274,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 112.2,
+ "completion_tokens_all": 5511,
+ "entities": [
+  {
+   "name": "HaluGate",
+   "type": "Tool",
+   "quote": "HaluGate is a conditional, two-stage, token-level hallucination detection pipeline for production LLM deployments"
+  },
+  {
+   "name": "vLLM Semantic Router",
+   "type": "Tool",
+   "quote": "built for the vLLM Semantic Router"
+  },
+  {
+   "name": "ModernBERT",
+   "type": "Tool",
+   "quote": "HaluGate Sentinel, a ModernBERT classifier"
+  },
+  {
+   "name": "HaluGate Sentinel",
+   "type": "Method",
+   "quote": "HaluGate Sentinel is a ModernBERT-base + LoRA adapter"
+  },
+  {
+   "name": "LoRA",
+   "type": "Method",
+   "quote": "HaluGate Sentinel is a ModernBERT-base + LoRA adapter"
+  },
+  {
+   "name": "function-calling tool results",
+   "type": "Concept",
+   "quote": "It reuses the function-calling tool results as ground truth instead of calling another LLM as a judge"
+  },
+  {
+   "name": "LLM-as-judge",
+   "type": "Concept",
+   "quote": "LLM-as-judge has production flaws HaluGate replaces"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "GPT-4 as judge costs 2-5 seconds and $0.01-0.03 per request"
+  },
+  {
+   "name": "token-level detection",
+   "type": "Concept",
+   "quote": "Token-level detection achieves only 59% F1 on the hallucinated class"
+  },
+  {
+   "name": "5-class model",
+   "type": "Method",
+   "quote": "a unified 5-class model scored only 21.7% F1"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "Token-level detection achieves only 59% F1 on the hallucinated class"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "achieving 96.4% validation accuracy in ~12ms"
+  }
+ ],
+ "relations": [
+  {
+   "source": "HaluGate",
+   "relation": "uses",
+   "target": "vLLM Semantic Router",
+   "quote": "HaluGate is a conditional, two-stage, token-level hallucination detection pipeline for production LLM deployments, built for the vLLM Semantic Router.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says HaluGate is built for the vLLM Semantic Router.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "HaluGate",
+   "relation": "uses",
+   "target": "function-calling tool results",
+   "quote": "HaluGate is a conditional, two-stage, token-level hallucination detection pipeline for production LLM deployments, built for the vLLM Semantic Router. It reuses the function-calling tool results as ground truth instead of calling another LLM as a judge.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says HaluGate reuses function-calling tool results as ground truth.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "HaluGate Sentinel",
+   "relation": "uses",
+   "target": "ModernBERT",
+   "quote": "HaluGate Sentinel, a ModernBERT classifier",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies HaluGate Sentinel as a ModernBERT classifier.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "HaluGate Sentinel",
+   "relation": "uses",
+   "target": "LoRA",
+   "quote": "HaluGate Sentinel is a ModernBERT-base + LoRA adapter",
+   "verifier": "supported",
+   "verifier_reason": "Quote says HaluGate Sentinel is a ModernBERT-base + LoRA adapter.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "HaluGate Sentinel",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Stage 1 (HaluGate Sentinel, a ModernBERT classifier) decides whether a prompt is fact-seeking, achieving 96.4% validation accuracy in ~12ms",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports 96.4% validation accuracy for HaluGate Sentinel."
+  },
+  {
+   "source": "HaluGate",
+   "relation": "contrasts_with",
+   "target": "LLM-as-judge",
+   "quote": "LLM-as-judge has production flaws HaluGate replaces",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets HaluGate as replacing flawed LLM-as-judge."
+  },
+  {
+   "source": "HaluGate",
+   "relation": "improves_on",
+   "target": "GPT-4",
+   "quote": "GPT-4 as judge costs 2-5 seconds and $0.01-0.03 per request with low explainability, plus position bias, verbosity bias, self-preference, and inconsistency; HaluGate runs 76-162ms on CPU with high explainability.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts HaluGate's speed/explainability favorably with GPT-4 judge."
+  },
+  {
+   "source": "token-level detection",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "Token-level detection achieves only 59% F1 on the hallucinated class",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports token-level detection achieving 59% F1."
+  },
+  {
+   "source": "token-level detection",
+   "relation": "improves_on",
+   "target": "5-class model",
+   "quote": "Token-level detection achieves only 59% F1 on the hallucinated class, missing nearly half of hallucinations with one-third false positives; a unified 5-class model scored only 21.7% F1",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares 59% F1 against 21.7% F1 for the 5-class model."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

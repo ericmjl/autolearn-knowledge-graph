@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-training-agents-to-self-report-misbehavior-78bfbc",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1313,
+ "completion_tokens": 1800,
+ "reasoning_tokens": 1420,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 37.0,
+ "completion_tokens_all": 1800,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "self-incrimination",
+   "relation": "uses",
+   "target": "report_scheming()",
+   "verdict": "co_mention",
+   "reason": "Both appear, but quote does not say self-incrimination uses report_scheming()."
+  },
+  {
+   "id": 1,
+   "source": "self-incrimination",
+   "relation": "measured_by",
+   "target": "undetected successful attack rate",
+   "verdict": "supported",
+   "reason": "Quote says self-incrimination reduces the undetected successful attack rate."
+  },
+  {
+   "id": 2,
+   "source": "self-incrimination",
+   "relation": "measured_by",
+   "target": "standard deviation",
+   "verdict": "supported",
+   "reason": "Quote reports self-incrimination achieving 12.5% standard deviation."
+  },
+  {
+   "id": 3,
+   "source": "self-incrimination",
+   "relation": "evaluated_on",
+   "target": "IFEval",
+   "verdict": "supported",
+   "reason": "Quote places self-incrimination on 100 IFEval tasks with side instructions."
+  },
+  {
+   "id": 4,
+   "source": "self-incrimination",
+   "relation": "evaluated_on",
+   "target": "Agentic Misalignment+",
+   "verdict": "supported",
+   "reason": "Quote situates self-incrimination in the Agentic Misalignment+ scenario."
+  },
+  {
+   "id": 5,
+   "source": "self-incrimination",
+   "relation": "contrasts_with",
+   "target": "blackbox monitoring",
+   "verdict": "supported",
+   "reason": "Quote contrasts self-incrimination with blackbox monitoring variability."
+  },
+  {
+   "id": 6,
+   "source": "GPT-4.1",
+   "relation": "uses",
+   "target": "on-policy supervised fine-tuning",
+   "verdict": "supported",
+   "reason": "Quote ties GPT-4.1 to on-policy supervised fine-tuning."
+  },
+  {
+   "id": 7,
+   "source": "GPT-4.1 mini",
+   "relation": "uses",
+   "target": "on-policy supervised fine-tuning",
+   "verdict": "supported",
+   "reason": "Quote ties GPT-4.1 mini to on-policy supervised fine-tuning."
+  },
+  {
+   "id": 8,
+   "source": "Gemini 2.0 Flash",
+   "relation": "uses",
+   "target": "on-policy supervised fine-tuning",
+   "verdict": "supported",
+   "reason": "Quote ties Gemini 2.0 Flash to on-policy supervised fine-tuning."
+  }
+ ]
+}

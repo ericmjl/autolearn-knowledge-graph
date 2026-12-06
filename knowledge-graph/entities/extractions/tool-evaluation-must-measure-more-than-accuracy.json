@@ -1,0 +1,124 @@
+{
+ "note": "tool-evaluation-must-measure-more-than-accuracy",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "11161115c125f3f2",
+ "extracted_at": "2026-12-06T01:11:30-05:00",
+ "prompt_tokens": 1234,
+ "completion_tokens": 3872,
+ "reasoning_tokens": 3084,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 75.9,
+ "completion_tokens_all": 3872,
+ "entities": [
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic's guide frames tools as contracts between deterministic systems and non-deterministic agents"
+  },
+  {
+   "name": "CodeAgent",
+   "type": "Tool",
+   "quote": "with CodeAgent reporting 18.1% to 250% gains from five tools and four strategies"
+  },
+  {
+   "name": "gains",
+   "type": "Metric",
+   "quote": "with CodeAgent reporting 18.1% to 250% gains from five tools and four strategies"
+  },
+  {
+   "name": "top-level accuracy",
+   "type": "Metric",
+   "quote": "alongside top-level accuracy"
+  },
+  {
+   "name": "call counts",
+   "type": "Metric",
+   "quote": "Track call counts, tokens, errors, and verifier-checked outcomes on held-out tasks"
+  },
+  {
+   "name": "tokens",
+   "type": "Concept",
+   "quote": "Track call counts, tokens, errors, and verifier-checked outcomes on held-out tasks"
+  },
+  {
+   "name": "errors",
+   "type": "Metric",
+   "quote": "Track call counts, tokens, errors, and verifier-checked outcomes on held-out tasks"
+  },
+  {
+   "name": "verifier-checked outcomes",
+   "type": "Concept",
+   "quote": "Track call counts, tokens, errors, and verifier-checked outcomes on held-out tasks"
+  },
+  {
+   "name": "held-out tasks",
+   "type": "Concept",
+   "quote": "Track call counts, tokens, errors, and verifier-checked outcomes on held-out tasks"
+  },
+  {
+   "name": "accuracy-only scoring",
+   "type": "Concept",
+   "quote": "accuracy-only scoring hides whether an agent grasps a tool's purpose"
+  }
+ ],
+ "relations": [
+  {
+   "source": "CodeAgent",
+   "relation": "measured_by",
+   "target": "gains",
+   "quote": "with CodeAgent reporting 18.1% to 250% gains from five tools and four strategies",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CodeAgent reports gains."
+  },
+  {
+   "source": "held-out tasks",
+   "relation": "measured_by",
+   "target": "call counts",
+   "quote": "Track call counts, tokens, errors, and verifier-checked outcomes on held-out tasks",
+   "verifier": "supported",
+   "verifier_reason": "Call counts are tracked on held-out tasks."
+  },
+  {
+   "source": "held-out tasks",
+   "relation": "measured_by",
+   "target": "tokens",
+   "quote": "Track call counts, tokens, errors, and verifier-checked outcomes on held-out tasks",
+   "verifier": "supported",
+   "verifier_reason": "Tokens are tracked on held-out tasks."
+  },
+  {
+   "source": "held-out tasks",
+   "relation": "measured_by",
+   "target": "errors",
+   "quote": "Track call counts, tokens, errors, and verifier-checked outcomes on held-out tasks",
+   "verifier": "supported",
+   "verifier_reason": "Errors are tracked on held-out tasks."
+  },
+  {
+   "source": "held-out tasks",
+   "relation": "measured_by",
+   "target": "verifier-checked outcomes",
+   "quote": "Track call counts, tokens, errors, and verifier-checked outcomes on held-out tasks",
+   "verifier": "supported",
+   "verifier_reason": "Verifier-checked outcomes are tracked on held-out tasks."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

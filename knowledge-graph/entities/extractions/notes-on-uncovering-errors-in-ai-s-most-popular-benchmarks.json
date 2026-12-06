@@ -1,0 +1,139 @@
+{
+ "note": "notes-on-uncovering-errors-in-ai-s-most-popular-benchmarks",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8027e04c6ee82e09",
+ "extracted_at": "2026-12-05T13:25:55-05:00",
+ "prompt_tokens": 1724,
+ "completion_tokens": 6117,
+ "reasoning_tokens": 4953,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 110.6,
+ "completion_tokens_all": 6117,
+ "entities": [
+  {
+   "name": "Beaker",
+   "type": "Organization",
+   "quote": "Beaker ran a dataset review of five widely used AI benchmarks, comparing task instructions, grading rules, and source files."
+  },
+  {
+   "name": "Agents' Last Exam",
+   "type": "Dataset",
+   "quote": "Agents' Last Exam scores only the JSON file, so correct metrics earn full credit even if the Metabase dashboard is missing."
+  },
+  {
+   "name": "AutomationBench",
+   "type": "Dataset",
+   "quote": "AutomationBench grades a scheduling task with nine email checks and never verifies the office hours actually exist."
+  },
+  {
+   "name": "Harvey LAB",
+   "type": "Dataset",
+   "quote": "Harvey LAB criterion C-233 expects $0 accrual while the source spreadsheet records $8 million for the same claim."
+  },
+  {
+   "name": "Terminal Bench Science",
+   "type": "Dataset",
+   "quote": "An unstated tie-break in Terminal Bench Science flips a constructed report from 52.94% (fail) to 53.07% (pass) against a 53% threshold."
+  },
+  {
+   "name": "Terminal Bench 2.0",
+   "type": "Dataset",
+   "quote": "A Terminal Bench 2.0 task asks for three report fields but the instructions name and show only two."
+  },
+  {
+   "name": "Metabase",
+   "type": "Tool",
+   "quote": "Agents' Last Exam scores only the JSON file, so correct metrics earn full credit even if the Metabase dashboard is missing."
+  },
+  {
+   "name": "Calendly",
+   "type": "Tool",
+   "quote": "The agent must create weekly Calendly office hours for department managers and email their teams; all nine grading checks concern email."
+  },
+  {
+   "name": "criterion C-233",
+   "type": "Concept",
+   "quote": "Harvey LAB criterion C-233 expects $0 accrual while the source spreadsheet records $8 million for the same claim."
+  },
+  {
+   "name": "unstated tie-break",
+   "type": "Concept",
+   "quote": "An unstated tie-break in Terminal Bench Science flips a constructed report from 52.94% (fail) to 53.07% (pass) against a 53% threshold."
+  },
+  {
+   "name": "three report fields",
+   "type": "Concept",
+   "quote": "A Terminal Bench 2.0 task asks for three report fields but the instructions name and show only two."
+  },
+  {
+   "name": "exact-count comparison",
+   "type": "Method",
+   "quote": "Agents' Last Exam truncates decimals before exact-count comparison, accepting 5.9 when the expected count is 5."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Agents' Last Exam",
+   "relation": "contrasts_with",
+   "target": "Metabase",
+   "quote": "Agents' Last Exam scores only the JSON file, so correct metrics earn full credit even if the Metabase dashboard is missing.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets ALE's JSON-only scoring against the missing Metabase dashboard."
+  },
+  {
+   "source": "criterion C-233",
+   "relation": "part_of",
+   "target": "Harvey LAB",
+   "quote": "Harvey LAB criterion C-233 expects $0 accrual while the source spreadsheet records $8 million for the same claim.",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies C-233 as a Harvey LAB criterion."
+  },
+  {
+   "source": "unstated tie-break",
+   "relation": "part_of",
+   "target": "Terminal Bench Science",
+   "quote": "An unstated tie-break in Terminal Bench Science flips a constructed report from 52.94% (fail) to 53.07% (pass) against a 53% threshold.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places the unstated tie-break inside Terminal Bench Science."
+  },
+  {
+   "source": "Agents' Last Exam",
+   "relation": "uses",
+   "target": "exact-count comparison",
+   "quote": "Agents' Last Exam truncates decimals before exact-count comparison, accepting 5.9 when the expected count is 5.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ALE truncates decimals before exact-count comparison.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "AutomationBench",
+   "relation": "depends_on",
+   "target": "Calendly",
+   "quote": "AutomationBench grades a scheduling task with nine email checks and never verifies the office hours actually exist.** The agent must create weekly Calendly office hours for department managers and email their teams; all nine grading checks concern email.",
+   "verifier": "co_mention",
+   "verifier_reason": "Calendly is mentioned as required agent action; no dependency on it is asserted."
+  },
+  {
+   "source": "three report fields",
+   "relation": "part_of",
+   "target": "Terminal Bench 2.0",
+   "quote": "A Terminal Bench 2.0 task asks for three report fields but the instructions name and show only two.",
+   "verifier": "co_mention",
+   "verifier_reason": "Fields are requested by a Terminal Bench 2.0 task, not asserted as part of the benchmark."
+  }
+ ]
+}

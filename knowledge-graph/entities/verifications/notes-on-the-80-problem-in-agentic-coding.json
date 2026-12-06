@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-the-80-problem-in-agentic-coding",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1216,
+ "completion_tokens": 1493,
+ "reasoning_tokens": 1187,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.4,
+ "completion_tokens_all": 1493,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "agentic coding",
+   "relation": "improves_on",
+   "target": "70%-completion tool",
+   "verdict": "supported",
+   "reason": "Quote says agentic coding shifted from a 70%-completion tool to an 80%-plus one."
+  },
+  {
+   "id": 1,
+   "source": "verification bottleneck",
+   "relation": "improves_on",
+   "target": "code generation",
+   "verdict": "co_mention",
+   "reason": "Quote says verification bottleneck overtook code generation, not that it improves on it."
+  },
+  {
+   "id": 2,
+   "source": "declarative success criteria",
+   "relation": "part_of",
+   "target": "supervision patterns",
+   "verdict": "supported",
+   "reason": "Quote lists declarative success criteria among deliberate supervision patterns."
+  },
+  {
+   "id": 3,
+   "source": "automated verification",
+   "relation": "part_of",
+   "target": "supervision patterns",
+   "verdict": "supported",
+   "reason": "Quote lists automated verification among deliberate supervision patterns."
+  },
+  {
+   "id": 4,
+   "source": "fresh-context review",
+   "relation": "part_of",
+   "target": "supervision patterns",
+   "verdict": "supported",
+   "reason": "Quote lists fresh-context review among deliberate supervision patterns."
+  },
+  {
+   "id": 5,
+   "source": "TDD",
+   "relation": "part_of",
+   "target": "supervision patterns",
+   "verdict": "supported",
+   "reason": "Quote lists TDD among deliberate supervision patterns."
+  },
+  {
+   "id": 6,
+   "source": "TDD",
+   "relation": "part_of",
+   "target": "counter-patterns",
+   "verdict": "supported",
+   "reason": "Quote defines counter-patterns as including TDD."
+  },
+  {
+   "id": 7,
+   "source": "skill atrophy",
+   "relation": "depends_on",
+   "target": "counter-patterns",
+   "verdict": "supported",
+   "reason": "Quote says skill atrophy needs deliberate counter-patterns."
+  }
+ ]
+}

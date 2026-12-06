@@ -1,0 +1,149 @@
+{
+ "note": "costly-per-call-judges-should-escalate-only-miscalibrated-cases",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "6f8349e5e6dd501f",
+ "extracted_at": "2026-12-04T12:21:59-05:00",
+ "seconds": 451.5,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 5838,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "cascade",
+   "type": "Method",
+   "quote": "The mechanism is a cascade."
+  },
+  {
+   "name": "escalation band",
+   "type": "Concept",
+   "quote": "forward only the items inside the escalation band to a frontier judge"
+  },
+  {
+   "name": "Calibration",
+   "type": "Concept",
+   "quote": "Calibration is the precondition, not a nice-to-have."
+  },
+  {
+   "name": "Jev",
+   "type": "Tool",
+   "quote": "sending only cases where Jev's probability sat between 30% and 90%"
+  },
+  {
+   "name": "Claude Opus 5.5",
+   "type": "Tool",
+   "quote": "to Claude Opus 5.5 reached 98.8% accuracy"
+  },
+  {
+   "name": "Luna",
+   "type": "Tool",
+   "quote": "Luna made fewer errors on the easy set"
+  },
+  {
+   "name": "Trust or Escalate",
+   "type": "Paper",
+   "quote": "The 2024 \"Trust or Escalate\" paper generalizes the pattern"
+  },
+  {
+   "name": "Chatbot Arena",
+   "type": "Dataset",
+   "quote": "in a Chatbot Arena subset where GPT-4 almost never reached 80% agreement"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "where GPT-4 almost never reached 80% agreement"
+  },
+  {
+   "name": "Red Hat",
+   "type": "Organization",
+   "quote": "Red Hat's single-judge comparison found no advantage"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "reached 98.8% accuracy"
+  },
+  {
+   "name": "human agreement",
+   "type": "Metric",
+   "quote": "statistical guarantees of human agreement"
+  },
+  {
+   "name": "TrueIQ",
+   "type": "Organization",
+   "quote": "LLM Judge Model: Frontier, Small or Decision Model? | TrueIQ"
+  }
+ ],
+ "relations": [
+  {
+   "source": "cascade",
+   "relation": "uses",
+   "target": "escalation band",
+   "quote": "The mechanism is a cascade. TrueIQ's guide describes the pattern: grade every output with a cheap calibrated decision model, forward only the items inside the escalation band to a frontier judge",
+   "verifier": "supported",
+   "verifier_reason": "Cascade forwards items inside the escalation band to a frontier judge; it uses the band.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Trust or Escalate",
+   "relation": "evaluated_on",
+   "target": "Chatbot Arena",
+   "quote": "The 2024 \"Trust or Escalate\" paper generalizes the pattern: cheaper judges first, stronger ones only when needed, with statistical guarantees of human agreement, in a Chatbot Arena subset where GPT-4 almost never reached 80% agreement.",
+   "verifier": "supported",
+   "verifier_reason": "Paper is described as operating in a Chatbot Arena subset."
+  },
+  {
+   "source": "Trust or Escalate",
+   "relation": "measured_by",
+   "target": "human agreement",
+   "quote": "The 2024 \"Trust or Escalate\" paper generalizes the pattern: cheaper judges first, stronger ones only when needed, with statistical guarantees of human agreement, in a Chatbot Arena subset where GPT-4 almost never reached 80% agreement.",
+   "verifier": "supported",
+   "verifier_reason": "Paper provides statistical guarantees of human agreement."
+  },
+  {
+   "source": "GPT-4",
+   "relation": "measured_by",
+   "target": "human agreement",
+   "quote": "The 2024 \"Trust or Escalate\" paper generalizes the pattern: cheaper judges first, stronger ones only when needed, with statistical guarantees of human agreement, in a Chatbot Arena subset where GPT-4 almost never reached 80% agreement.",
+   "verifier": "supported",
+   "verifier_reason": "GPT-4 almost never reached 80% agreement in the subset."
+  },
+  {
+   "source": "Claude Opus 5.5",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "sending only cases where Jev's probability sat between 30% and 90% to Claude Opus 5.5 reached 98.8% accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Sending band cases to Claude Opus 5.5 reached 98.8% accuracy."
+  },
+  {
+   "source": "Jev",
+   "relation": "contrasts_with",
+   "target": "Luna",
+   "quote": "Most of Jev's errors clustered at middling confidence, which the 30-90% band catches. Luna made fewer errors on the easy set but many came at 90-100% confidence, so no threshold could rescue it.",
+   "verifier": "supported",
+   "verifier_reason": "Jev and Luna are directly compared on error confidence patterns."
+  },
+  {
+   "source": "Red Hat",
+   "relation": "contrasts_with",
+   "target": "cascade",
+   "quote": "Red Hat's single-judge comparison found no advantage for decision models on binary safety labels (Jev did not beat an LLM judge, and a 200M-parameter classifier nearly matched the best result on prompt injection), which confirms the gain comes from the cascade and honest confidence, not from cheapness alone.",
+   "verifier": "supported",
+   "verifier_reason": "Red Hat's single-judge result is set against the cascade gain."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 13,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

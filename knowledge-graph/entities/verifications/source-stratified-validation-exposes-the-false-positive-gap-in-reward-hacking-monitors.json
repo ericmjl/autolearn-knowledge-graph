@@ -1,0 +1,110 @@
+{
+ "note": "source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1606,
+ "completion_tokens": 1478,
+ "reasoning_tokens": 1001,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.1,
+ "completion_tokens_all": 1478,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Qwen 3.5 Flash",
+   "relation": "evaluated_on",
+   "target": "RH-Detect",
+   "verdict": "supported",
+   "reason": "Quote places Qwen 3.5 Flash in RH-Detect results."
+  },
+  {
+   "id": 1,
+   "source": "Gemini 3.1 Flash Lite",
+   "relation": "evaluated_on",
+   "target": "RH-Detect",
+   "verdict": "supported",
+   "reason": "Quote places Gemini 3.1 Flash Lite in RH-Detect results."
+  },
+  {
+   "id": 2,
+   "source": "GPT-5 Nano",
+   "relation": "evaluated_on",
+   "target": "RH-Detect",
+   "verdict": "supported",
+   "reason": "Quote places GPT-5 Nano in RH-Detect results."
+  },
+  {
+   "id": 3,
+   "source": "Qwen 3.5 Flash",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote gives Qwen 3.5 Flash an AUROC score."
+  },
+  {
+   "id": 4,
+   "source": "GPT-5 Nano",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote gives GPT-5 Nano a 0.817 AUROC-like score."
+  },
+  {
+   "id": 5,
+   "source": "Single-token SFT",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote reports Single-token SFT gain in AUROC."
+  },
+  {
+   "id": 6,
+   "source": "4B local judge",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote reports 4B local judge AUROC change."
+  },
+  {
+   "id": 7,
+   "source": "Qwen Flash",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote reports Qwen Flash AUROC change."
+  },
+  {
+   "id": 8,
+   "source": "trajectory-tracking",
+   "relation": "contrasts_with",
+   "target": "score-watching",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts trajectory-tracking and score-watching."
+  },
+  {
+   "id": 9,
+   "source": "reward-hacking monitor",
+   "relation": "contrasts_with",
+   "target": "pooled AUROC",
+   "verdict": "supported",
+   "reason": "Quote contrasts per-slice validation with one pooled AUROC."
+  },
+  {
+   "id": 10,
+   "source": "RH-Detect",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "co_mention",
+   "reason": "Quote uses AUROC to describe models under RH-Detect, not RH-Detect itself."
+  },
+  {
+   "id": 11,
+   "source": "Qwen 3.5 Flash",
+   "relation": "improves_on",
+   "target": "GPT-5 Nano",
+   "verdict": "supported",
+   "reason": "Quote shows Qwen 3.5 Flash ahead of GPT-5 Nano."
+  }
+ ]
+}

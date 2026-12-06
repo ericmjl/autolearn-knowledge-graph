@@ -1,0 +1,94 @@
+{
+ "note": "harness-evolution-pays-off-only-with-a-dense-held-out-oracle",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1399,
+ "completion_tokens": 1758,
+ "reasoning_tokens": 1329,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.2,
+ "completion_tokens_all": 1758,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "harness evolution",
+   "relation": "uses",
+   "target": "dense execution traces",
+   "verdict": "supported",
+   "reason": "Quote says harness evolution adapts on dense execution traces."
+  },
+  {
+   "id": 1,
+   "source": "harness evolution",
+   "relation": "contrasts_with",
+   "target": "held-out oracle",
+   "verdict": "supported",
+   "reason": "Quote contrasts traces/proxies with held-out oracle outside the loop."
+  },
+  {
+   "id": 2,
+   "source": "harness evolution",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "verdict": "supported",
+   "reason": "Quote explicitly places automatic harness evolution on Terminal-Bench 2.1."
+  },
+  {
+   "id": 3,
+   "source": "harness evolution",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "verdict": "supported",
+   "reason": "Quote reports harness evolution's 67.4 pass@1 score."
+  },
+  {
+   "id": 4,
+   "source": "harness evolution",
+   "relation": "contrasts_with",
+   "target": "Parallel Sampling",
+   "verdict": "supported",
+   "reason": "Quote sets harness evolution's 67.4 against Parallel Sampling's 72.3."
+  },
+  {
+   "id": 5,
+   "source": "Sequential Refinement",
+   "relation": "measured_by",
+   "target": "pass@5",
+   "verdict": "supported",
+   "reason": "Quote reports Sequential Refinement leading pass@5 at 87.1."
+  },
+  {
+   "id": 6,
+   "source": "TTHE",
+   "relation": "uses",
+   "target": "traces",
+   "verdict": "supported",
+   "reason": "Quote says TTHE's judge selects on traces plus proxies."
+  },
+  {
+   "id": 7,
+   "source": "BIRD",
+   "relation": "measured_by",
+   "target": "mean execution accuracy",
+   "verdict": "co_mention",
+   "reason": "Quote says some system reaches mean execution accuracy on BIRD, not BIRD measured by it."
+  },
+  {
+   "id": 8,
+   "source": "harness evolution",
+   "relation": "contrasts_with",
+   "target": "Sequential Refinement",
+   "verdict": "supported",
+   "reason": "Quote contrasts harness evolution's 79.0 with Sequential Refinement's 87.1."
+  },
+  {
+   "id": 9,
+   "source": "harness evolution",
+   "relation": "measured_by",
+   "target": "pass@5",
+   "verdict": "supported",
+   "reason": "Quote reports harness evolution's 79.0 in the pass@5 comparison."
+  }
+ ]
+}

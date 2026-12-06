@@ -1,0 +1,143 @@
+{
+ "note": "scale-sets-the-wiki-versus-rag-crossover",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0038f18e01f98c2b",
+ "extracted_at": "2026-12-05T21:11:43-05:00",
+ "prompt_tokens": 1421,
+ "completion_tokens": 4500,
+ "reasoning_tokens": 3214,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 96.4,
+ "completion_tokens_all": 4500,
+ "entities": [
+  {
+   "name": "compiled wiki",
+   "type": "Concept",
+   "quote": "Scale sets the crossover between the compiled wiki and per-query RAG"
+  },
+  {
+   "name": "per-query RAG",
+   "type": "Concept",
+   "quote": "Scale sets the crossover between the compiled wiki and per-query RAG"
+  },
+  {
+   "name": "compiled, interlinked wiki",
+   "type": "Concept",
+   "quote": "The moderate-scale note established that a compiled, interlinked wiki beats per-query retrieval by avoiding re-derivation and surfacing contradictions."
+  },
+  {
+   "name": "per-query retrieval",
+   "type": "Concept",
+   "quote": "The moderate-scale note established that a compiled, interlinked wiki beats per-query retrieval by avoiding re-derivation and surfacing contradictions."
+  },
+  {
+   "name": "three-folder wiki",
+   "type": "Method",
+   "quote": "A three-folder wiki (raw/, wiki/, index.md) cuts token usage by up to 95% against naive full-document loading at roughly 100 articles and ~400,000 words of source material"
+  },
+  {
+   "name": "naive full-document loading",
+   "type": "Method",
+   "quote": "A three-folder wiki (raw/, wiki/, index.md) cuts token usage by up to 95% against naive full-document loading at roughly 100 articles and ~400,000 words of source material"
+  },
+  {
+   "name": "token usage",
+   "type": "Metric",
+   "quote": "A three-folder wiki (raw/, wiki/, index.md) cuts token usage by up to 95% against naive full-document loading at roughly 100 articles and ~400,000 words of source material"
+  },
+  {
+   "name": "catalog",
+   "type": "Concept",
+   "quote": "At enterprise scale the catalog is the structurally equivalent layer: curated summaries, lineage, certification status, freshness propagation, and RBAC, connected to LLMs via MCP or API."
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "At enterprise scale the catalog is the structurally equivalent layer: curated summaries, lineage, certification status, freshness propagation, and RBAC, connected to LLMs via MCP or API."
+  },
+  {
+   "name": "API",
+   "type": "Tool",
+   "quote": "At enterprise scale the catalog is the structurally equivalent layer: curated summaries, lineage, certification status, freshness propagation, and RBAC, connected to LLMs via MCP or API."
+  },
+  {
+   "name": "RBAC",
+   "type": "Concept",
+   "quote": "At enterprise scale the catalog is the structurally equivalent layer: curated summaries, lineage, certification status, freshness propagation, and RBAC, connected to LLMs via MCP or API."
+  }
+ ],
+ "relations": [
+  {
+   "source": "compiled wiki",
+   "relation": "contrasts_with",
+   "target": "per-query RAG",
+   "quote": "Scale sets the crossover between the compiled wiki and per-query RAG",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets compiled wiki and per-query RAG against each other at a crossover."
+  },
+  {
+   "source": "compiled, interlinked wiki",
+   "relation": "improves_on",
+   "target": "per-query retrieval",
+   "quote": "The moderate-scale note established that a compiled, interlinked wiki beats per-query retrieval by avoiding re-derivation and surfacing contradictions.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says compiled wiki beats per-query retrieval."
+  },
+  {
+   "source": "three-folder wiki",
+   "relation": "improves_on",
+   "target": "naive full-document loading",
+   "quote": "A three-folder wiki (raw/, wiki/, index.md) cuts token usage by up to 95% against naive full-document loading at roughly 100 articles and ~400,000 words of source material",
+   "verifier": "supported",
+   "verifier_reason": "Quote says three-folder wiki cuts usage against naive full-document loading."
+  },
+  {
+   "source": "three-folder wiki",
+   "relation": "measured_by",
+   "target": "token usage",
+   "quote": "A three-folder wiki (raw/, wiki/, index.md) cuts token usage by up to 95% against naive full-document loading at roughly 100 articles and ~400,000 words of source material",
+   "verifier": "supported",
+   "verifier_reason": "Quote measures three-folder wiki by token usage reduction."
+  },
+  {
+   "source": "catalog",
+   "relation": "uses",
+   "target": "MCP",
+   "quote": "At enterprise scale the catalog is the structurally equivalent layer: curated summaries, lineage, certification status, freshness propagation, and RBAC, connected to LLMs via MCP or API.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says catalog is connected to LLMs via MCP.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "catalog",
+   "relation": "uses",
+   "target": "API",
+   "quote": "At enterprise scale the catalog is the structurally equivalent layer: curated summaries, lineage, certification status, freshness propagation, and RBAC, connected to LLMs via MCP or API.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says catalog is connected to LLMs via API.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RBAC",
+   "relation": "part_of",
+   "target": "catalog",
+   "quote": "At enterprise scale the catalog is the structurally equivalent layer: curated summaries, lineage, certification status, freshness propagation, and RBAC, connected to LLMs via MCP or API.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists RBAC among catalog components."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-before-a-stray-instruction-in-a-fetched-page-drives-your-unattended-agent-tainting-inputs",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1063,
+ "completion_tokens": 890,
+ "reasoning_tokens": 687,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.3,
+ "completion_tokens_all": 890,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "unattended agent",
+   "relation": "uses",
+   "target": "taint",
+   "verdict": "supported",
+   "reason": "Agent tracks taint per run, actively using taint."
+  },
+  {
+   "id": 1,
+   "source": "MCP",
+   "relation": "uses",
+   "target": "ingest()",
+   "verdict": "supported",
+   "reason": "MCP tool returns pass through ingest() function."
+  },
+  {
+   "id": 2,
+   "source": "capability gate",
+   "relation": "uses",
+   "target": "taint",
+   "verdict": "co_mention",
+   "reason": "Taint flag and capability gate mentioned together; gate does not use taint."
+  },
+  {
+   "id": 3,
+   "source": "detection heuristics",
+   "relation": "contrasts_with",
+   "target": "capability gate",
+   "verdict": "supported",
+   "reason": "Heuristics are an alarm, gate stops harm; explicitly contrasted."
+  },
+  {
+   "id": 4,
+   "source": "taint",
+   "relation": "uses",
+   "target": "human review",
+   "verdict": "supported",
+   "reason": "On taint, demote to human review instead of failing."
+  }
+ ]
+}

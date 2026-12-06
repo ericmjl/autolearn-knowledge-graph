@@ -1,0 +1,101 @@
+{
+ "note": "gates-automate-ending-the-run-but-semantics-need-an-external-check",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f22bb24406842ed9",
+ "extracted_at": "2026-12-04T13:50:43-05:00",
+ "prompt_tokens": 1487,
+ "completion_tokens": 3884,
+ "reasoning_tokens": 3014,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 76.2,
+ "completion_tokens_all": 3884,
+ "entities": [
+  {
+   "name": "self-assessment",
+   "type": "Concept",
+   "quote": "A green exit code is a self-assessment, not a measurement; the passing-artifact check replaces it with an assertion on state the agent did not author"
+  },
+  {
+   "name": "passing-artifact check",
+   "type": "Concept",
+   "quote": "A green exit code is a self-assessment, not a measurement; the passing-artifact check replaces it with an assertion on state the agent did not author"
+  },
+  {
+   "name": "zero-effect detection",
+   "type": "Concept",
+   "quote": "zero-effect detection and syntactic correctness do not share a failure mode with the work and can run fully automated, but semantic correctness - the plausible entity inferred rather than retrieved, the answer the evidence does not support - cannot be promoted into a gate."
+  },
+  {
+   "name": "syntactic correctness",
+   "type": "Concept",
+   "quote": "zero-effect detection and syntactic correctness do not share a failure mode with the work and can run fully automated, but semantic correctness - the plausible entity inferred rather than retrieved, the answer the evidence does not support - cannot be promoted into a gate."
+  },
+  {
+   "name": "semantic correctness",
+   "type": "Concept",
+   "quote": "zero-effect detection and syntactic correctness do not share a failure mode with the work and can run fully automated, but semantic correctness - the plausible entity inferred rather than retrieved, the answer the evidence does not support - cannot be promoted into a gate."
+  },
+  {
+   "name": "semantic class",
+   "type": "Concept",
+   "quote": "the semantic class still needs either an external check or a person reading the outcome."
+  },
+  {
+   "name": "external check",
+   "type": "Concept",
+   "quote": "the semantic class still needs either an external check or a person reading the outcome."
+  },
+  {
+   "name": "deterministic gates",
+   "type": "Method",
+   "quote": "its deterministic gates catch malformed, empty, mistyped, repeated, and placeholder outputs at zero marginal cost"
+  }
+ ],
+ "relations": [
+  {
+   "source": "passing-artifact check",
+   "relation": "contrasts_with",
+   "target": "self-assessment",
+   "quote": "A green exit code is a self-assessment, not a measurement; the passing-artifact check replaces it with an assertion on state the agent did not author",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets passing-artifact check against self-assessment, replacing it."
+  },
+  {
+   "source": "zero-effect detection",
+   "relation": "contrasts_with",
+   "target": "semantic correctness",
+   "quote": "zero-effect detection and syntactic correctness do not share a failure mode with the work and can run fully automated, but semantic correctness - the plausible entity inferred rather than retrieved, the answer the evidence does not support - cannot be promoted into a gate.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts automated zero-effect detection with non-gateable semantic correctness."
+  },
+  {
+   "source": "syntactic correctness",
+   "relation": "contrasts_with",
+   "target": "semantic correctness",
+   "quote": "zero-effect detection and syntactic correctness do not share a failure mode with the work and can run fully automated, but semantic correctness - the plausible entity inferred rather than retrieved, the answer the evidence does not support - cannot be promoted into a gate.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts automated syntactic correctness with semantic correctness."
+  },
+  {
+   "source": "semantic class",
+   "relation": "depends_on",
+   "target": "external check",
+   "quote": "the semantic class still needs either an external check or a person reading the outcome.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says semantic class still needs an external check or a person."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 4
+ },
+ "rejected_by_verifier": [],
+ "note_sha_before_style_rewrite": "8b13509677c00b8a"
+}

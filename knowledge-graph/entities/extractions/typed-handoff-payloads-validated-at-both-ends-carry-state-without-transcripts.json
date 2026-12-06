@@ -1,0 +1,153 @@
+{
+ "note": "typed-handoff-payloads-validated-at-both-ends-carry-state-without-transcripts",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "192b044748c2c66a",
+ "extracted_at": "2026-12-06T01:40:24-05:00",
+ "prompt_tokens": 1458,
+ "completion_tokens": 5849,
+ "reasoning_tokens": 4779,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 101.7,
+ "completion_tokens_all": 5849,
+ "entities": [
+  {
+   "name": "typed schema",
+   "type": "Concept",
+   "quote": "a typed schema with declared fields is the load-bearing piece of multi-agent coordination"
+  },
+  {
+   "name": "multi-agent coordination",
+   "type": "Concept",
+   "quote": "a typed schema with declared fields is the load-bearing piece of multi-agent coordination"
+  },
+  {
+   "name": "Pydantic",
+   "type": "Tool",
+   "quote": "declare every field that transfers in a typed schema (Pydantic, JSON Schema, or Protocol Buffers)"
+  },
+  {
+   "name": "LangGraph",
+   "type": "Tool",
+   "quote": "LangGraph's upfront state schema cuts context-loss failures by roughly 70% compared with naive context passing"
+  },
+  {
+   "name": "naive context passing",
+   "type": "Concept",
+   "quote": "LangGraph's upfront state schema cuts context-loss failures by roughly 70% compared with naive context passing"
+  },
+  {
+   "name": "hierarchical state storage",
+   "type": "Method",
+   "quote": "Hard token budgeting plus hierarchical state storage in Redis or PostgreSQL prevents 60-80% of failures"
+  },
+  {
+   "name": "Redis",
+   "type": "Tool",
+   "quote": "Hard token budgeting plus hierarchical state storage in Redis or PostgreSQL prevents 60-80% of failures"
+  },
+  {
+   "name": "PostgreSQL",
+   "type": "Tool",
+   "quote": "Hard token budgeting plus hierarchical state storage in Redis or PostgreSQL prevents 60-80% of failures"
+  },
+  {
+   "name": "CrewAI",
+   "type": "Tool",
+   "quote": "silent Python pickle deserialization in CrewAI propagates malformed state downstream before anyone notices"
+  },
+  {
+   "name": "Python pickle deserialization",
+   "type": "Method",
+   "quote": "silent Python pickle deserialization in CrewAI propagates malformed state downstream before anyone notices"
+  },
+  {
+   "name": "structured baton-pass contract",
+   "type": "Method",
+   "quote": "a structured baton-pass contract (agent B consumes a typed payload as data, never the chat history) lets information move between stages without transcript bloat"
+  },
+  {
+   "name": "typed payload",
+   "type": "Concept",
+   "quote": "a structured baton-pass contract (agent B consumes a typed payload as data, never the chat history) lets information move between stages without transcript bloat"
+  }
+ ],
+ "relations": [
+  {
+   "source": "typed schema",
+   "relation": "part_of",
+   "target": "multi-agent coordination",
+   "quote": "a typed schema with declared fields is the load-bearing piece of multi-agent coordination",
+   "verifier": "supported",
+   "verifier_reason": "Quote calls typed schema the load-bearing piece of multi-agent coordination."
+  },
+  {
+   "source": "LangGraph",
+   "relation": "improves_on",
+   "target": "naive context passing",
+   "quote": "LangGraph's upfront state schema cuts context-loss failures by roughly 70% compared with naive context passing",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LangGraph cuts failures versus naive context passing."
+  },
+  {
+   "source": "hierarchical state storage",
+   "relation": "uses",
+   "target": "Redis",
+   "quote": "Hard token budgeting plus hierarchical state storage in Redis or PostgreSQL prevents 60-80% of failures",
+   "verifier": "supported",
+   "verifier_reason": "Quote places hierarchical state storage in Redis or PostgreSQL.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "hierarchical state storage",
+   "relation": "uses",
+   "target": "PostgreSQL",
+   "quote": "Hard token budgeting plus hierarchical state storage in Redis or PostgreSQL prevents 60-80% of failures",
+   "verifier": "supported",
+   "verifier_reason": "Quote places hierarchical state storage in Redis or PostgreSQL.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CrewAI",
+   "relation": "uses",
+   "target": "Python pickle deserialization",
+   "quote": "silent Python pickle deserialization in CrewAI propagates malformed state downstream before anyone notices",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Python pickle deserialization occurs in CrewAI.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "structured baton-pass contract",
+   "relation": "uses",
+   "target": "typed payload",
+   "quote": "a structured baton-pass contract (agent B consumes a typed payload as data, never the chat history) lets information move between stages without transcript bloat",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the contract has agent B consume a typed payload.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "typed schema",
+   "relation": "uses",
+   "target": "Pydantic",
+   "quote": "declare every field that transfers in a typed schema (Pydantic, JSON Schema, or Protocol Buffers)",
+   "verifier": "co_mention",
+   "verifier_reason": "Pydantic is listed as an example of typed schema, not as a use."
+  }
+ ]
+}

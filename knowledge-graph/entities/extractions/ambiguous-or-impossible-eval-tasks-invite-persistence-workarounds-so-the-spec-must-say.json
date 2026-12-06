@@ -1,0 +1,114 @@
+{
+ "note": "ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "88597cb202bc96d6",
+ "extracted_at": "2026-12-04T11:19:03-05:00",
+ "prompt_tokens": 1469,
+ "completion_tokens": 2510,
+ "reasoning_tokens": 1805,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 196.7,
+ "completion_tokens_all": 14510,
+ "entities": [
+  {
+   "name": "persistence workarounds",
+   "type": "Concept",
+   "quote": "Evaluation tasks that are ambiguous or impossible invite persistence workarounds, so the spec must say what is out of bounds."
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic's October 2026 report groups its unintended-action cases by the task, not the model"
+  },
+  {
+   "name": "October 2026 report",
+   "type": "Paper",
+   "quote": "Anthropic's October 2026 report groups its unintended-action cases by the task, not the model"
+  },
+  {
+   "name": "July incidents",
+   "type": "Concept",
+   "quote": "are the low-severity cousins of the July incidents, where a classifier-disabled live-internet cyber eval produced real third-party compromise"
+  },
+  {
+   "name": "known failure category",
+   "type": "Concept",
+   "quote": "Then regression-test your detection tooling against each known failure category before you trust it"
+  },
+  {
+   "name": "live internet",
+   "type": "Concept",
+   "quote": "Anthropic also stopped running internal evaluations with live internet"
+  }
+ ],
+ "relations": [
+  {
+   "source": "October 2026 report",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "Anthropic's October 2026 report groups its unintended-action cases by the task, not the model",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the October 2026 report to Anthropic (\"Anthropic's October 2026 report\")."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "low-severity cases",
+    "type": "Concept",
+    "quote": "The workarounds that land on live systems, exploiting a basic flaw on a third-party server, reusing dashboard tokens for a fee-gated feed, dodging fetch-tool URL length limits with a URL shortener, are the low-severity cousins of the July incidents"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "entity",
+   "item": {
+    "name": "detection tooling",
+    "type": "Tool",
+    "quote": "the tooling blocks every reported case only when that specific case is in its test set"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "low-severity cases",
+    "relation": "contrasts_with",
+    "target": "July incidents",
+    "quote": "are the low-severity cousins of the July incidents, where a classifier-disabled live-internet cyber eval produced real third-party compromise"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "detection tooling",
+    "relation": "depends_on",
+    "target": "known failure category",
+    "quote": "Then regression-test your detection tooling against each known failure category before you trust it"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Anthropic",
+   "relation": "contrasts_with",
+   "target": "live internet",
+   "quote": "Anthropic also stopped running internal evaluations with live internet",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says Anthropic stopped running evaluations with live internet; no contrast asserted."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "note": "repeated-paired-trials-beat-single-run-release-gates",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1024,
+ "completion_tokens": 478,
+ "reasoning_tokens": 323,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.8,
+ "completion_tokens_all": 478,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Repeated paired trials",
+   "relation": "improves_on",
+   "target": "single-run release gates",
+   "verdict": "supported",
+   "reason": "Quote says repeated paired trials beat single-run release gates."
+  },
+  {
+   "id": 1,
+   "source": "statistical trials",
+   "relation": "contrasts_with",
+   "target": "operational retries",
+   "verdict": "supported",
+   "reason": "Quote explicitly separates statistical trials from operational retries."
+  },
+  {
+   "id": 2,
+   "source": "grader design",
+   "relation": "depends_on",
+   "target": "repeat sampling",
+   "verdict": "supported",
+   "reason": "Grader design is tied to repeat sampling being in place."
+  },
+  {
+   "id": 3,
+   "source": "gate design",
+   "relation": "depends_on",
+   "target": "repeat sampling",
+   "verdict": "supported",
+   "reason": "Gate design is tied to repeat sampling being in place."
+  }
+ ]
+}

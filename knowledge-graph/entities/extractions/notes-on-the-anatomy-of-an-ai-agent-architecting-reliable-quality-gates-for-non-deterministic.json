@@ -1,0 +1,139 @@
+{
+ "note": "notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "118c2e99cfdac5aa",
+ "extracted_at": "2026-12-05T12:23:53-05:00",
+ "prompt_tokens": 1839,
+ "completion_tokens": 3902,
+ "reasoning_tokens": 2956,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 209.4,
+ "completion_tokens_all": 15902,
+ "entities": [
+  {
+   "name": "Inner loop",
+   "type": "Concept",
+   "quote": "The inner loop is observe, plan, act, observe; the outer loop is validate contract, check policy, verify evidence, authorize side effect."
+  },
+  {
+   "name": "Outer control loop",
+   "type": "Concept",
+   "quote": "The outer control loop is deterministic: validate contract, check policy, verify evidence, authorize side effect."
+  },
+  {
+   "name": "JSON Schema",
+   "type": "Tool",
+   "quote": "JSON Schema can prove shape, not truth"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Method",
+   "quote": "an LLM judge can assess meaning but is itself non-deterministic"
+  },
+  {
+   "name": "Semantic judges",
+   "type": "Method",
+   "quote": "Semantic judges run only after deterministic checks, with structured output and independent judgment."
+  },
+  {
+   "name": "Deterministic checks",
+   "type": "Concept",
+   "quote": "Use a judge only after deterministic checks"
+  },
+  {
+   "name": "Evidence gates",
+   "type": "Concept",
+   "quote": "Evidence gates require fresh receipts from the system of record, not the agent's narration."
+  },
+  {
+   "name": "System of record",
+   "type": "Concept",
+   "quote": "Evidence gates require fresh receipts from the system of record, not the agent's narration."
+  },
+  {
+   "name": "Irreversible side effects",
+   "type": "Concept",
+   "quote": "Irreversible side effects need idempotency plus server-side atomic enforcement."
+  },
+  {
+   "name": "Idempotency",
+   "type": "Concept",
+   "quote": "Irreversible side effects need idempotency plus server-side atomic enforcement."
+  },
+  {
+   "name": "Rubric",
+   "type": "Concept",
+   "quote": "Calibrate the rubric against a versioned human-labeled set"
+  },
+  {
+   "name": "Versioned human-labeled set",
+   "type": "Dataset",
+   "quote": "Calibrate the rubric against a versioned human-labeled set"
+  }
+ ],
+ "relations": [
+  {
+   "source": "JSON Schema",
+   "relation": "contrasts_with",
+   "target": "LLM judge",
+   "quote": "JSON Schema can prove shape, not truth; an LLM judge can assess meaning but is itself non-deterministic",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets JSON Schema and LLM judge against each other."
+  },
+  {
+   "source": "Semantic judges",
+   "relation": "depends_on",
+   "target": "Deterministic checks",
+   "quote": "Semantic judges run only after deterministic checks, with structured output and independent judgment.",
+   "verifier": "supported",
+   "verifier_reason": "Semantic judges run only after deterministic checks."
+  },
+  {
+   "source": "Evidence gates",
+   "relation": "depends_on",
+   "target": "System of record",
+   "quote": "Evidence gates require fresh receipts from the system of record, not the agent's narration.",
+   "verifier": "supported",
+   "verifier_reason": "Evidence gates require fresh receipts from the system of record."
+  },
+  {
+   "source": "Irreversible side effects",
+   "relation": "depends_on",
+   "target": "Idempotency",
+   "quote": "Irreversible side effects need idempotency plus server-side atomic enforcement.",
+   "verifier": "supported",
+   "verifier_reason": "Irreversible side effects need idempotency."
+  },
+  {
+   "source": "Rubric",
+   "relation": "evaluated_on",
+   "target": "Versioned human-labeled set",
+   "quote": "Calibrate the rubric against a versioned human-labeled set",
+   "verifier": "supported",
+   "verifier_reason": "Rubric is calibrated against a versioned human-labeled set."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Inner loop",
+    "relation": "contrasts_with",
+    "target": "Outer control loop",
+    "quote": "The inner loop is probabilistic: observe, plan, act, observe. The outer control loop is deterministic: validate contract, check policy, verify evidence, authorize side effect."
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

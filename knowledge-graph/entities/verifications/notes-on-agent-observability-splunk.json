@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-agent-observability-splunk",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1041,
+ "completion_tokens": 569,
+ "reasoning_tokens": 391,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.5,
+ "completion_tokens_all": 569,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Eval-G1",
+   "relation": "improves_on",
+   "target": "frontier judge",
+   "verdict": "supported",
+   "reason": "Quote contrasts Eval-G1's cost/performance favorably against a frontier judge."
+  },
+  {
+   "id": 1,
+   "source": "Splunk Agent Observability",
+   "relation": "uses",
+   "target": "tokenomics",
+   "verdict": "supported",
+   "reason": "Quote says Splunk Agent Observability brings together tokenomics with other components."
+  },
+  {
+   "id": 2,
+   "source": "Splunk Agent Observability",
+   "relation": "uses",
+   "target": "guardrails",
+   "verdict": "supported",
+   "reason": "Quote says Splunk Agent Observability brings together guardrails with other components."
+  },
+  {
+   "id": 3,
+   "source": "Splunk Agent Observability",
+   "relation": "uses",
+   "target": "observability",
+   "verdict": "supported",
+   "reason": "Quote says Splunk Agent Observability brings together observability with other components."
+  }
+ ]
+}

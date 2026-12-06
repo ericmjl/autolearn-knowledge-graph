@@ -1,0 +1,125 @@
+{
+ "note": "set-the-compaction-threshold-by-task-type-and-preserve-a-verbatim-tail-rather-than-a-wide",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d7e81cb14c5da8e7",
+ "extracted_at": "2026-12-05T21:44:58-05:00",
+ "prompt_tokens": 1636,
+ "completion_tokens": 5715,
+ "reasoning_tokens": 4798,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 98.5,
+ "completion_tokens_all": 5715,
+ "entities": [
+  {
+   "name": "verbatim tail",
+   "type": "Concept",
+   "quote": "preserve a verbatim tail of 30k-60k rather than a 4,382-token digest"
+  },
+  {
+   "name": "compaction",
+   "type": "Method",
+   "quote": "the LangWatch study measured what compaction actually costs and what it actually saves"
+  },
+  {
+   "name": "LangWatch",
+   "type": "Organization",
+   "quote": "the LangWatch study measured what compaction actually costs and what it actually saves"
+  },
+  {
+   "name": "Operator corrections",
+   "type": "Metric",
+   "quote": "Operator corrections rise to 41.9% in the five steps after a compaction against a 17.7% baseline"
+  },
+  {
+   "name": "tool-error rate",
+   "type": "Metric",
+   "quote": "while tool-error rate stays flat at 2.6-3.2%"
+  },
+  {
+   "name": "fresh subagent",
+   "type": "Concept",
+   "quote": "A fresh subagent begins near 30k tokens"
+  },
+  {
+   "name": "forked subagent",
+   "type": "Concept",
+   "quote": "a forked subagent begins wherever the parent was (523,544 and 304,404 in the incident)"
+  },
+  {
+   "name": "active context",
+   "type": "Concept",
+   "quote": "the active context stays invariant at 6,000-8,500 tokens across a 16.6-fold range of windows"
+  },
+  {
+   "name": "Cumulative cost",
+   "type": "Concept",
+   "quote": "Cumulative cost scales as C^2.5, so each doubling of window costs roughly 6x"
+  },
+  {
+   "name": "per-workload trigger tuning",
+   "type": "Method",
+   "quote": "the LangWatch study's per-workload trigger tuning are the two instruments that fit this"
+  },
+  {
+   "name": "digest",
+   "type": "Concept",
+   "quote": "preserve a verbatim tail of 30k-60k rather than a 4,382-token digest"
+  }
+ ],
+ "relations": [
+  {
+   "source": "fresh subagent",
+   "relation": "contrasts_with",
+   "target": "forked subagent",
+   "quote": "A fresh subagent begins near 30k tokens; a forked subagent begins wherever the parent was",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets fresh and forked subagents against each other."
+  },
+  {
+   "source": "Operator corrections",
+   "relation": "contrasts_with",
+   "target": "tool-error rate",
+   "quote": "Operator corrections rise to 41.9% in the five steps after a compaction against a 17.7% baseline, and stay elevated past 100 steps, while tool-error rate stays flat at 2.6-3.2%",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts rising operator corrections with flat tool-error rate."
+  },
+  {
+   "source": "verbatim tail",
+   "relation": "contrasts_with",
+   "target": "digest",
+   "quote": "preserve a verbatim tail of 30k-60k rather than a 4,382-token digest",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts verbatim tail with digest via \"rather than\"."
+  },
+  {
+   "source": "per-workload trigger tuning",
+   "relation": "part_of",
+   "target": "LangWatch",
+   "quote": "the LangWatch study's per-workload trigger tuning are the two instruments that fit this",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes per-workload trigger tuning to the LangWatch study."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "compaction threshold",
+    "type": "Concept",
+    "quote": "set the compaction threshold by task type (PR driving 200k-250k, QA 250k-350k, building and code understanding 300k-450k)"
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

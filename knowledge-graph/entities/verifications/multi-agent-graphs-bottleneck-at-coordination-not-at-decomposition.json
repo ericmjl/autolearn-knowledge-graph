@@ -1,0 +1,62 @@
+{
+ "note": "multi-agent-graphs-bottleneck-at-coordination-not-at-decomposition",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1053,
+ "completion_tokens": 950,
+ "reasoning_tokens": 722,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.4,
+ "completion_tokens_all": 950,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "coordination",
+   "relation": "contrasts_with",
+   "target": "decomposition",
+   "verdict": "supported",
+   "reason": "Quote contrasts coordination with decomposition directly."
+  },
+  {
+   "id": 1,
+   "source": "Google DeepMind's December 2025 study",
+   "relation": "proposed_by",
+   "target": "Google DeepMind",
+   "verdict": "supported",
+   "reason": "Quote attributes the December 2025 study to Google DeepMind."
+  },
+  {
+   "id": 2,
+   "source": "independent agents",
+   "relation": "contrasts_with",
+   "target": "centralized coordination",
+   "verdict": "supported",
+   "reason": "Quote sets independent agents against centralized coordination."
+  },
+  {
+   "id": 3,
+   "source": "StrongDM",
+   "relation": "uses",
+   "target": "Level 5 pipeline",
+   "verdict": "supported",
+   "reason": "Quote says StrongDM runs a Level 5 pipeline."
+  },
+  {
+   "id": 4,
+   "source": "Level 5 pipeline",
+   "relation": "uses",
+   "target": "holdout behavioral scenarios",
+   "verdict": "co_mention",
+   "reason": "Quote mentions holdout scenarios in the pipeline context, not use."
+  },
+  {
+   "id": 5,
+   "source": "two-stage test",
+   "relation": "depends_on",
+   "target": "single-agent baseline",
+   "verdict": "supported",
+   "reason": "Quote says the two-stage test first measures the single-agent baseline."
+  }
+ ]
+}

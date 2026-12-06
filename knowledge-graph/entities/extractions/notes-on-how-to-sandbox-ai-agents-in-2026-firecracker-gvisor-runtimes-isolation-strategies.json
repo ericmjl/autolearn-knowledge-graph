@@ -1,0 +1,153 @@
+{
+ "note": "notes-on-how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "129fa042f27cbb6a",
+ "extracted_at": "2026-12-05T03:42:17-05:00",
+ "prompt_tokens": 2010,
+ "completion_tokens": 4213,
+ "reasoning_tokens": 3183,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 83.5,
+ "completion_tokens_all": 4213,
+ "entities": [
+  {
+   "name": "Docker/runc",
+   "type": "Tool",
+   "quote": "Shared-kernel containers (Docker/runc) no longer contain LLM-generated code"
+  },
+  {
+   "name": "Firecracker",
+   "type": "Tool",
+   "quote": "Level 3 microVMs like Firecracker with per-workload kernels on hardware virtualization"
+  },
+  {
+   "name": "gVisor",
+   "type": "Tool",
+   "quote": "Level 2 gVisor user-space kernel (stronger, some syscall compatibility issues)"
+  },
+  {
+   "name": "microsandbox",
+   "type": "Tool",
+   "quote": "self-hosted microsandbox on libkrun, ~4,700 stars, Apache 2.0"
+  },
+  {
+   "name": "libkrun",
+   "type": "Tool",
+   "quote": "self-hosted microsandbox on libkrun, ~4,700 stars, Apache 2.0"
+  },
+  {
+   "name": "Modal",
+   "type": "Tool",
+   "quote": "Layer 3 managed platforms (Modal, Northflank, Daytona) trade control for velocity"
+  },
+  {
+   "name": "managed platforms",
+   "type": "Concept",
+   "quote": "Layer 3 managed platforms (Modal, Northflank, Daytona) trade control for velocity"
+  },
+  {
+   "name": "Google Agent Sandbox",
+   "type": "Tool",
+   "quote": "Google Agent Sandbox is the Kubernetes-native middle ground"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "MCP tool manifests could drive sandbox security policy"
+  },
+  {
+   "name": "AWS",
+   "type": "Organization",
+   "quote": "AWS built Firecracker for Lambda, Powering AWS Lambda, E2B, and Vercel Sandbox"
+  },
+  {
+   "name": "Google",
+   "type": "Organization",
+   "quote": "Google built gVisor for Search and Gmail and uses it in the Agent Sandbox on GKE and in Modal"
+  },
+  {
+   "name": "Kubernetes",
+   "type": "Tool",
+   "quote": "running on any Kubernetes cluster with no vendor lock-in"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Firecracker",
+   "relation": "proposed_by",
+   "target": "AWS",
+   "quote": "AWS built Firecracker for Lambda, Powering AWS Lambda, E2B, and Vercel Sandbox",
+   "verifier": "supported",
+   "verifier_reason": "AWS built Firecracker, so AWS introduced it."
+  },
+  {
+   "source": "gVisor",
+   "relation": "proposed_by",
+   "target": "Google",
+   "quote": "Google built gVisor for Search and Gmail and uses it in the Agent Sandbox on GKE and in Modal",
+   "verifier": "supported",
+   "verifier_reason": "Google built gVisor, so Google introduced it."
+  },
+  {
+   "source": "Google",
+   "relation": "uses",
+   "target": "gVisor",
+   "quote": "Google built gVisor for Search and Gmail and uses it in the Agent Sandbox on GKE and in Modal",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Google uses it in Agent Sandbox on GKE and Modal.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Google Agent Sandbox",
+   "relation": "uses",
+   "target": "gVisor",
+   "quote": "Google Agent Sandbox is the Kubernetes-native middle ground. A CNCF project (KubeCon NA 2025, Kubernetes SIG Apps) providing a declarative SandboxTemplate/SandboxClaim API, supporting both gVisor (default) and Kata Containers",
+   "verifier": "supported",
+   "verifier_reason": "Google Agent Sandbox supports gVisor as default.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Modal",
+   "relation": "part_of",
+   "target": "managed platforms",
+   "quote": "Layer 3 managed platforms (Modal, Northflank, Daytona) trade control for velocity",
+   "verifier": "supported",
+   "verifier_reason": "Modal is listed among Layer 3 managed platforms."
+  },
+  {
+   "source": "microsandbox",
+   "relation": "uses",
+   "target": "libkrun",
+   "quote": "self-hosted microsandbox on libkrun, ~4,700 stars, Apache 2.0",
+   "verifier": "supported",
+   "verifier_reason": "microsandbox is described as self-hosted on libkrun.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Google Agent Sandbox",
+    "relation": "uses",
+    "target": "Kubernetes",
+    "quote": "Google Agent Sandbox is the Kubernetes-native middle ground"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

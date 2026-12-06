@@ -1,0 +1,70 @@
+{
+ "note": "real-deployment-resources-make-audit-transcripts-harder-to-spot-as-synthetic",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1169,
+ "completion_tokens": 899,
+ "reasoning_tokens": 631,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.4,
+ "completion_tokens_all": 899,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Petri auditor",
+   "relation": "uses",
+   "target": "Sonnet 4.5",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Sonnet 4.5 is the auditor."
+  },
+  {
+   "id": 1,
+   "source": "Petri auditor",
+   "relation": "measured_by",
+   "target": "realism win rate",
+   "verdict": "supported",
+   "reason": "Quote reports lifting average realism win rate."
+  },
+  {
+   "id": 2,
+   "source": "Petri auditor",
+   "relation": "uses",
+   "target": "real system prompts, tool definitions, and codebases",
+   "verdict": "supported",
+   "reason": "Quote says auditor is given real prompts, tools, codebases."
+  },
+  {
+   "id": 3,
+   "source": "realism win rate",
+   "relation": "uses",
+   "target": "LLM judge",
+   "verdict": "supported",
+   "reason": "Quote says an LLM judge ranks transcripts for realism win rate."
+  },
+  {
+   "id": 4,
+   "source": "pairwise judge",
+   "relation": "uses",
+   "target": "real deployment data",
+   "verdict": "supported",
+   "reason": "Quote uses real deployment data as reference for pairwise judge."
+  },
+  {
+   "id": 5,
+   "source": "pairwise judge",
+   "relation": "improves_on",
+   "target": "0-to-10 realism ratings",
+   "verdict": "supported",
+   "reason": "Quote says pairwise judge beats 0-to-10 rating."
+  },
+  {
+   "id": 6,
+   "source": "scenario realism",
+   "relation": "contrasts_with",
+   "target": "environment realism",
+   "verdict": "supported",
+   "reason": "Quote treats scenario and environment realism as separate."
+  }
+ ]
+}

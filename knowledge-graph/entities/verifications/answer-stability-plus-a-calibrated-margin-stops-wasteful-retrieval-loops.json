@@ -1,0 +1,54 @@
+{
+ "note": "answer-stability-plus-a-calibrated-margin-stops-wasteful-retrieval-loops",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1107,
+ "completion_tokens": 927,
+ "reasoning_tokens": 709,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.6,
+ "completion_tokens_all": 927,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AND-gate",
+   "relation": "uses",
+   "target": "isotonic calibration",
+   "verdict": "supported",
+   "reason": "Quote explicitly pairs AND-gate with per-round isotonic calibration."
+  },
+  {
+   "id": 1,
+   "source": "AND-gate",
+   "relation": "uses",
+   "target": "logit margin",
+   "verdict": "supported",
+   "reason": "AND-gate includes per-round calibrated logit margin as a signal."
+  },
+  {
+   "id": 2,
+   "source": "logit margin",
+   "relation": "contrasts_with",
+   "target": "Verbalized 1-5 confidence",
+   "verdict": "supported",
+   "reason": "Quote contrasts Verbalized 1-5 confidence with continuous logit margin."
+  },
+  {
+   "id": 3,
+   "source": "adaptive interleaving",
+   "relation": "contrasts_with",
+   "target": "static chain-of-thought",
+   "verdict": "wrong_type",
+   "reason": "Quote says adaptive interleaving beats static chain-of-thought, i.e. improves_on."
+  },
+  {
+   "id": 4,
+   "source": "Gemma",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote reports Gemma gain in F1, indicating F1 measurement."
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "note": "notes-on-compaction",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ddebd5baa62fb035",
+ "extracted_at": "2026-12-04T23:48:43-05:00",
+ "prompt_tokens": 1705,
+ "completion_tokens": 3908,
+ "reasoning_tokens": 2798,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 68.8,
+ "completion_tokens_all": 3908,
+ "entities": [
+  {
+   "name": "compaction",
+   "type": "Concept",
+   "quote": "**Compaction keeps history inside the context window.**"
+  },
+  {
+   "name": "Pydantic AI Harness",
+   "type": "Tool",
+   "quote": "Pydantic AI Harness packages mostly zero-LLM strategies"
+  },
+  {
+   "name": "OpenAIResponsesModel",
+   "type": "Tool",
+   "quote": "OpenAIResponsesModel calls OpenAI's /responses/compact endpoint"
+  },
+  {
+   "name": "AnthropicModel",
+   "type": "Tool",
+   "quote": "AnthropicModel uses Anthropic's on-demand compaction"
+  },
+  {
+   "name": "TieredCompaction",
+   "type": "Method",
+   "quote": "with a TieredCompaction orchestrator that escalates only as far as needed to fit the target"
+  },
+  {
+   "name": "/responses/compact",
+   "type": "Tool",
+   "quote": "OpenAI's /responses/compact endpoint"
+  },
+  {
+   "name": "on-demand compaction",
+   "type": "Tool",
+   "quote": "Anthropic's on-demand compaction"
+  },
+  {
+   "name": "<pyai:conversation_summary>",
+   "type": "Concept",
+   "quote": "inside <pyai:conversation_summary>"
+  },
+  {
+   "name": "message_history",
+   "type": "Concept",
+   "quote": "as message_history"
+  },
+  {
+   "name": "post_compaction_window",
+   "type": "Concept",
+   "quote": "from post_compaction_window"
+  },
+  {
+   "name": "ModelResponse",
+   "type": "Tool",
+   "quote": "each returns a ModelResponse holding the compaction part"
+  },
+  {
+   "name": "LLM summarization",
+   "type": "Method",
+   "quote": "plus LLM summarization"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Pydantic AI Harness",
+   "relation": "uses",
+   "target": "TieredCompaction",
+   "quote": "Pydantic AI Harness packages mostly zero-LLM strategies (sliding-window trimming, clearing old tool results, deduplicating repeated file reads, clamping oversized message parts) plus LLM summarization, with a TieredCompaction orchestrator that escalates only as far as needed to fit the target.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Harness has a TieredCompaction orchestrator.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Pydantic AI Harness",
+   "relation": "uses",
+   "target": "LLM summarization",
+   "quote": "Pydantic AI Harness packages mostly zero-LLM strategies (sliding-window trimming, clearing old tool results, deduplicating repeated file reads, clamping oversized message parts) plus LLM summarization, with a TieredCompaction orchestrator that escalates only as far as needed to fit the target.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Harness packages strategies plus LLM summarization.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "TieredCompaction",
+   "relation": "part_of",
+   "target": "Pydantic AI Harness",
+   "quote": "Pydantic AI Harness packages mostly zero-LLM strategies (sliding-window trimming, clearing old tool results, deduplicating repeated file reads, clamping oversized message parts) plus LLM summarization, with a TieredCompaction orchestrator that escalates only as far as needed to fit the target.",
+   "verifier": "supported",
+   "verifier_reason": "TieredCompaction is described as the Harness's orchestrator component."
+  },
+  {
+   "source": "OpenAIResponsesModel",
+   "relation": "uses",
+   "target": "/responses/compact",
+   "quote": "OpenAIResponsesModel calls OpenAI's /responses/compact endpoint",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says OpenAIResponsesModel calls /responses/compact.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "AnthropicModel",
+   "relation": "uses",
+   "target": "on-demand compaction",
+   "quote": "AnthropicModel uses Anthropic's on-demand compaction",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says AnthropicModel uses on-demand compaction.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "OpenAIResponsesModel",
+   "relation": "uses",
+   "target": "ModelResponse",
+   "quote": "OpenAIResponsesModel calls OpenAI's /responses/compact endpoint, and AnthropicModel uses Anthropic's on-demand compaction; each returns a ModelResponse holding the compaction part.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says it returns a ModelResponse, not that it uses it."
+  },
+  {
+   "source": "AnthropicModel",
+   "relation": "uses",
+   "target": "ModelResponse",
+   "quote": "OpenAIResponsesModel calls OpenAI's /responses/compact endpoint, and AnthropicModel uses Anthropic's on-demand compaction; each returns a ModelResponse holding the compaction part.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says it returns a ModelResponse, not that it uses it."
+  }
+ ]
+}

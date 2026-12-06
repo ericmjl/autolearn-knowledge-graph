@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1042,
+ "completion_tokens": 658,
+ "reasoning_tokens": 483,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.3,
+ "completion_tokens_all": 658,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Trace-and-Amplify",
+   "relation": "uses",
+   "target": "GRPO",
+   "verdict": "supported",
+   "reason": "Quote says the framework uses GRPO resampling-until-hack."
+  },
+  {
+   "id": 1,
+   "source": "Trace-and-Amplify",
+   "relation": "proposed_by",
+   "target": "Li",
+   "verdict": "supported",
+   "reason": "Li and colleagues build the Trace-and-Amplify framework."
+  },
+  {
+   "id": 2,
+   "source": "in-the-wild-trained monitors",
+   "relation": "improves_on",
+   "target": "synthetic-trained monitors",
+   "verdict": "supported",
+   "reason": "In-the-wild monitors degrade much less than synthetic-trained ones."
+  },
+  {
+   "id": 3,
+   "source": "synthetic trajectories",
+   "relation": "contrasts_with",
+   "target": "in-the-wild hacking",
+   "verdict": "supported",
+   "reason": "Synthetic-trained monitors fail to generalize to in-the-wild hacking."
+  }
+ ]
+}

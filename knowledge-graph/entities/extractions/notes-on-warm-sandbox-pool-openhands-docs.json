@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-warm-sandbox-pool-openhands-docs",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "792f8776cc06065b",
+ "extracted_at": "2026-12-04T12:06:07-05:00",
+ "prompt_tokens": 1553,
+ "completion_tokens": 3490,
+ "reasoning_tokens": 2978,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 65.0,
+ "completion_tokens_all": 3490,
+ "entities": [
+  {
+   "name": "warm pools",
+   "type": "Concept",
+   "quote": "Warm pools suit setups in the 10-60 second range, where JIT startup feels too slow and custom images are too heavy."
+  },
+  {
+   "name": "OpenHands",
+   "type": "Tool",
+   "quote": "OpenHands documents a warm sandbox pool as a way to keep a pool of pre-initialized sandboxes"
+  },
+  {
+   "name": "OpenHands SaaS",
+   "type": "Tool",
+   "quote": "Custom images are not yet supported on OpenHands SaaS, so the same API-driven preparation approach serves as a viable alternative."
+  },
+  {
+   "name": "custom images",
+   "type": "Concept",
+   "quote": "It is an alternative to custom images, which OpenHands SaaS does not yet support."
+  },
+  {
+   "name": "JIT startup",
+   "type": "Concept",
+   "quote": "Warm pools suit setups in the 10-60 second range, where JIT startup feels too slow and custom images are too heavy."
+  }
+ ],
+ "relations": [
+  {
+   "source": "warm pools",
+   "relation": "contrasts_with",
+   "target": "custom images",
+   "quote": "Warm pools suit setups in the 10-60 second range, where JIT startup feels too slow and custom images are too heavy.",
+   "verifier": "supported",
+   "verifier_reason": "Warm pools are positioned as the better fit where custom images are too heavy."
+  },
+  {
+   "source": "warm pools",
+   "relation": "contrasts_with",
+   "target": "JIT startup",
+   "quote": "Warm pools suit setups in the 10-60 second range, where JIT startup feels too slow and custom images are too heavy.",
+   "verifier": "supported",
+   "verifier_reason": "Warm pools are positioned as the fit where JIT startup feels too slow."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 5,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "custom images",
+   "relation": "contrasts_with",
+   "target": "OpenHands SaaS",
+   "quote": "Custom images are not yet supported on OpenHands SaaS, so the same API-driven preparation approach serves as a viable alternative.",
+   "verifier": "co_mention",
+   "verifier_reason": "Custom images are unsupported on OpenHands SaaS; the alternative is API-driven preparation."
+  }
+ ]
+}

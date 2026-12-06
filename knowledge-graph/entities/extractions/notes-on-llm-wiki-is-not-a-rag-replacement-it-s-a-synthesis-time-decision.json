@@ -1,0 +1,244 @@
+{
+ "note": "notes-on-llm-wiki-is-not-a-rag-replacement-it-s-a-synthesis-time-decision",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "4ab610e4523eca36",
+ "extracted_at": "2026-12-05T06:33:33-05:00",
+ "seconds": 531.4,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 11810,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "LLM Wiki",
+   "type": "Concept",
+   "quote": "LLM Wiki Is Not a RAG Replacement - It's a Synthesis-Time Decision"
+  },
+  {
+   "name": "RAG",
+   "type": "Method",
+   "quote": "LLM Wiki Is Not a RAG Replacement - It's a Synthesis-Time Decision"
+  },
+  {
+   "name": "Synthesis-Time Decision",
+   "type": "Concept",
+   "quote": "LLM Wiki Is Not a RAG Replacement - It's a Synthesis-Time Decision"
+  },
+  {
+   "name": "Ranjan Kumar",
+   "type": "Person",
+   "quote": "Ranjan Kumar's April 2026 essay argues that LLM Wiki and RAG are not competitors"
+  },
+  {
+   "name": "freeze axis",
+   "type": "Concept",
+   "quote": "two positions on one freeze axis"
+  },
+  {
+   "name": "silent drift",
+   "type": "Concept",
+   "quote": "The wrong choice for a corpus type causes silent drift"
+  },
+  {
+   "name": "Synthesis Horizon",
+   "type": "Concept",
+   "quote": "The piece names a concrete Synthesis Horizon (~100-200 pages"
+  },
+  {
+   "name": "hybrid search",
+   "type": "Method",
+   "quote": "forcing the addition of hybrid search and quietly becoming RAG"
+  },
+  {
+   "name": "corpus stratification",
+   "type": "Method",
+   "quote": "It advocates corpus stratification (compile stable structural knowledge"
+  },
+  {
+   "name": "Karpathy",
+   "type": "Person",
+   "quote": "for Karpathy's own personal setup"
+  },
+  {
+   "name": "weekly fidelity check",
+   "type": "Method",
+   "quote": "a weekly fidelity check that verifies specific claims against source spans"
+  },
+  {
+   "name": "qmd",
+   "type": "Tool",
+   "quote": "qmd, Shopify CEO Tobi Lutke's hybrid BM25/vector search with LLM re-ranking"
+  },
+  {
+   "name": "Tobi Lutke",
+   "type": "Person",
+   "quote": "qmd, Shopify CEO Tobi Lutke's hybrid BM25/vector search with LLM re-ranking"
+  },
+  {
+   "name": "Atlan",
+   "type": "Organization",
+   "quote": "per Atlan's analysis the index-based model works reliably below ~50,000-100,000 tokens of compiled content."
+  },
+  {
+   "name": "BM25",
+   "type": "Method",
+   "quote": "qmd, Shopify CEO Tobi Lutke's hybrid BM25/vector search with LLM re-ranking"
+  },
+  {
+   "name": "Compile stable structural knowledge",
+   "type": "Concept",
+   "quote": "Compile stable structural knowledge; never compile precise, legal, or financial documents."
+  },
+  {
+   "name": "Synthesize at query time",
+   "type": "Method",
+   "quote": "Synthesize at query time for documents that are authoritative, change frequently, or require exact citations"
+  },
+  {
+   "name": "chain_of_custody",
+   "type": "Concept",
+   "quote": "Add chain_of_custody frontmatter and a claims_requiring_verification list on every wiki page synthesized from authoritative docs"
+  },
+  {
+   "name": "claims_requiring_verification",
+   "type": "Concept",
+   "quote": "Add chain_of_custody frontmatter and a claims_requiring_verification list on every wiki page synthesized from authoritative docs"
+  },
+  {
+   "name": "write governance",
+   "type": "Concept",
+   "quote": "Team scale needs write governance and weekly fidelity checks."
+  },
+  {
+   "name": "superseded_by",
+   "type": "Concept",
+   "quote": "governance requires superseded_by notes with timestamps and sources"
+  },
+  {
+   "name": "lint-extension",
+   "type": "Tool",
+   "quote": "a weekly lint-extension that samples ~10 pages, extracts specific claims (numbers, dates, percentages), and verifies them against the source spans"
+  },
+  {
+   "name": "schema file",
+   "type": "Tool",
+   "quote": "plus query routing rules in the schema file: architectural questions route to the wiki, authoritative/precise questions route to raw retrieval with exact citation."
+  },
+  {
+   "name": "query routing rules",
+   "type": "Method",
+   "quote": "plus query routing rules in the schema file: architectural questions route to the wiki, authoritative/precise questions route to raw retrieval with exact citation."
+  },
+  {
+   "name": "team scale",
+   "type": "Concept",
+   "quote": "Team scale needs write governance and weekly fidelity checks."
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM Wiki",
+   "relation": "contrasts_with",
+   "target": "RAG",
+   "quote": "LLM Wiki Is Not a RAG Replacement - It's a Synthesis-Time Decision",
+   "verifier": "supported",
+   "verifier_reason": "Title explicitly sets LLM Wiki against RAG as not a replacement."
+  },
+  {
+   "source": "LLM Wiki",
+   "relation": "part_of",
+   "target": "freeze axis",
+   "quote": "LLM Wiki and RAG are not competitors but two positions on one freeze axis",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LLM Wiki is one of two positions on the freeze axis."
+  },
+  {
+   "source": "RAG",
+   "relation": "part_of",
+   "target": "freeze axis",
+   "quote": "LLM Wiki and RAG are not competitors but two positions on one freeze axis",
+   "verifier": "supported",
+   "verifier_reason": "Quote says RAG is one of two positions on the freeze axis."
+  },
+  {
+   "source": "RAG",
+   "relation": "depends_on",
+   "target": "hybrid search",
+   "quote": "forcing the addition of hybrid search and quietly becoming RAG",
+   "verifier": "supported",
+   "verifier_reason": "Quote says adding hybrid search quietly becomes RAG."
+  },
+  {
+   "source": "RAG",
+   "relation": "part_of",
+   "target": "LLM Wiki",
+   "quote": "above 500 pages LLM Wiki is a layer on top of RAG, not a replacement",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LLM Wiki is a layer on top of RAG."
+  },
+  {
+   "source": "qmd",
+   "relation": "uses",
+   "target": "BM25",
+   "quote": "qmd, Shopify CEO Tobi Lutke's hybrid BM25/vector search with LLM re-ranking",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes qmd as hybrid BM25/vector search.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "qmd",
+   "relation": "proposed_by",
+   "target": "Tobi Lutke",
+   "quote": "qmd, Shopify CEO Tobi Lutke's hybrid BM25/vector search with LLM re-ranking",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes qmd to Shopify CEO Tobi Lutke."
+  },
+  {
+   "source": "Compile stable structural knowledge",
+   "relation": "contrasts_with",
+   "target": "Synthesize at query time",
+   "quote": "Compile at ingest when knowledge is structural and stable, the corpus is bounded under ~100-200 pages, one owner reviews output, and precision on specific numbers is not critical. Synthesize at query time for documents that are authoritative, change frequently, or require exact citations",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts compile-at-ingest with synthesize-at-query-time."
+  },
+  {
+   "source": "team scale",
+   "relation": "depends_on",
+   "target": "weekly fidelity check",
+   "quote": "Team scale needs write governance and weekly fidelity checks.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says team scale needs weekly fidelity checks."
+  },
+  {
+   "source": "query routing rules",
+   "relation": "part_of",
+   "target": "schema file",
+   "quote": "plus query routing rules in the schema file: architectural questions route to the wiki, authoritative/precise questions route to raw retrieval with exact citation.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places query routing rules in the schema file."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "write governance",
+    "relation": "depends_on",
+    "target": "superseded_by",
+    "quote": "governance requires superseded_by notes with timestamps and sources"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 32,
+  "relations": 11
+ },
+ "rejected_by_verifier": []
+}

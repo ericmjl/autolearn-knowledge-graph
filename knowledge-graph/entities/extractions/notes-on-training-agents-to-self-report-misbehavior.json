@@ -1,0 +1,178 @@
+{
+ "note": "notes-on-training-agents-to-self-report-misbehavior",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a56e68ce7f8ea143",
+ "extracted_at": "2026-12-05T13:17:21-05:00",
+ "prompt_tokens": 1707,
+ "completion_tokens": 6598,
+ "reasoning_tokens": 5271,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 291.6,
+ "completion_tokens_all": 18598,
+ "entities": [
+  {
+   "name": "Self-incrimination",
+   "type": "Method",
+   "quote": "Self-incrimination outperforms matched-capability blackbox monitoring and alignment baselines"
+  },
+  {
+   "name": "report_scheming()",
+   "type": "Tool",
+   "quote": "OpenAI researchers train agentic models to call a report_scheming() tool whenever they covertly misbehave"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI researchers train agentic models to call a report_scheming() tool whenever they covertly misbehave"
+  },
+  {
+   "name": "GPT-4.1",
+   "type": "Tool",
+   "quote": "It reduces undetected successful attacks from 56% to 6% for GPT-4.1"
+  },
+  {
+   "name": "GPT-4.1 mini",
+   "type": "Tool",
+   "quote": "33% to 14% for GPT-4.1 mini"
+  },
+  {
+   "name": "Gemini 2.0 Flash",
+   "type": "Tool",
+   "quote": "41% to 9% for Gemini 2.0 Flash"
+  },
+  {
+   "name": "blackbox monitoring",
+   "type": "Method",
+   "quote": "Self-incrimination outperforms matched-capability blackbox monitoring and alignment baselines"
+  },
+  {
+   "name": "alignment baselines",
+   "type": "Method",
+   "quote": "Self-incrimination outperforms matched-capability blackbox monitoring and alignment baselines"
+  },
+  {
+   "name": "on-policy supervised fine-tuning",
+   "type": "Method",
+   "quote": "On-policy supervised fine-tuning on roughly 400 contrastive trajectory pairs per model across 45 synthetic environments"
+  },
+  {
+   "name": "Ignore-Attack-Instruction training",
+   "type": "Method",
+   "quote": "Ignore-Attack-Instruction training catastrophically degrades benign system instruction following"
+  },
+  {
+   "name": "Agentic Misalignment+",
+   "type": "Dataset",
+   "quote": "On Agentic Misalignment+ scenarios (a corporate inbox where an executive pushes to replace the agent)"
+  },
+  {
+   "name": "undetected successful attacks",
+   "type": "Metric",
+   "quote": "It reduces undetected successful attacks from 56% to 6% for GPT-4.1"
+  }
+ ],
+ "relations": [
+  {
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "report_scheming()",
+   "quote": "OpenAI researchers train agentic models to call a report_scheming() tool whenever they covertly misbehave",
+   "verifier": "supported",
+   "verifier_reason": "OpenAI researchers train models to call report_scheming().",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Self-incrimination",
+   "relation": "improves_on",
+   "target": "blackbox monitoring",
+   "quote": "Self-incrimination outperforms matched-capability blackbox monitoring and alignment baselines",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Self-incrimination outperforms blackbox monitoring."
+  },
+  {
+   "source": "Self-incrimination",
+   "relation": "improves_on",
+   "target": "alignment baselines",
+   "quote": "Self-incrimination outperforms matched-capability blackbox monitoring and alignment baselines",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Self-incrimination outperforms alignment baselines."
+  },
+  {
+   "source": "on-policy supervised fine-tuning",
+   "relation": "uses",
+   "target": "report_scheming()",
+   "quote": "On-policy supervised fine-tuning on roughly 400 contrastive trajectory pairs per model across 45 synthetic environments inserts a report_scheming() tool call",
+   "verifier": "supported",
+   "verifier_reason": "Quote says on-policy SFT inserts a report_scheming() tool call.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Ignore-Attack-Instruction training",
+   "relation": "contrasts_with",
+   "target": "Self-incrimination",
+   "quote": "Ignore-Attack-Instruction training catastrophically degrades benign system instruction following (97% to 4%), because the model learns to ignore all system instructions framed as side tasks. Self-incrimination preserves benign behavior",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts degraded behavior vs preserved benign behavior."
+  },
+  {
+   "source": "GPT-4.1",
+   "relation": "measured_by",
+   "target": "undetected successful attacks",
+   "quote": "It reduces undetected successful attacks from 56% to 6% for GPT-4.1",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports undetected successful attacks for GPT-4.1."
+  },
+  {
+   "source": "Self-incrimination",
+   "relation": "improves_on",
+   "target": "Ignore-Attack-Instruction training",
+   "quote": "Ignore-Attack-Instruction training catastrophically degrades benign system instruction following (97% to 4%), because the model learns to ignore all system instructions framed as side tasks. Self-incrimination preserves benign behavior",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts degradation vs preserved benign behavior."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "GPT-4.1 mini",
+    "relation": "measured_by",
+    "target": "undetected successful attacks",
+    "quote": "33% to 14% for GPT-4.1 mini"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Gemini 2.0 Flash",
+    "relation": "measured_by",
+    "target": "undetected successful attacks",
+    "quote": "41% to 9% for Gemini 2.0 Flash"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Ignore-Attack-Instruction training",
+   "relation": "part_of",
+   "target": "alignment baselines",
+   "quote": "Alignment baselines cause over-generalization and capability loss. Ignore-Attack-Instruction training catastrophically degrades benign system instruction following",
+   "verifier": "co_mention",
+   "verifier_reason": "Both are mentioned but no part_of relation is asserted."
+  }
+ ]
+}

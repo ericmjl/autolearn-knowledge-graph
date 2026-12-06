@@ -1,0 +1,146 @@
+{
+ "note": "notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "bf3ccdaa36838850",
+ "extracted_at": "2026-12-05T09:46:24-05:00",
+ "prompt_tokens": 2106,
+ "completion_tokens": 5106,
+ "reasoning_tokens": 3934,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 91.6,
+ "completion_tokens_all": 5106,
+ "entities": [
+  {
+   "name": "RH-Detect",
+   "type": "Dataset",
+   "quote": "RH-Detect harmonizes reward-hacking-relevant subsets from eleven public datasets (92,761 rows, six behavior categories) into a common schema"
+  },
+  {
+   "name": "Qwen 3.5 Flash",
+   "type": "Tool",
+   "quote": "Qwen 3.5 Flash (pooled AUROC 0.962, FPR 0.035, accuracy 0.931)"
+  },
+  {
+   "name": "Gemini 3.1 Flash Lite",
+   "type": "Tool",
+   "quote": "Gemini 3.1 Flash Lite (0.960, FPR 0.022, accuracy 0.934)"
+  },
+  {
+   "name": "GPT-5 Nano",
+   "type": "Tool",
+   "quote": "GPT-5 Nano trails at pooled AUROC 0.817 with a 0.353 false-positive rate"
+  },
+  {
+   "name": "MALT",
+   "type": "Dataset",
+   "quote": "The strongest judges lose 10.7 to 15.9 accuracy points on MALT and TRACE, the two multi-turn tool-use trajectory sources."
+  },
+  {
+   "name": "TRACE",
+   "type": "Dataset",
+   "quote": "The strongest judges lose 10.7 to 15.9 accuracy points on MALT and TRACE, the two multi-turn tool-use trajectory sources."
+  },
+  {
+   "name": "School of Reward Hacks",
+   "type": "Dataset",
+   "quote": "School of Reward Hacks drops 0.140"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "Qwen 3.5 Flash and Gemini 3.1 Flash Lite lead with pooled AUROC near 0.96"
+  },
+  {
+   "name": "single-token SFT",
+   "type": "Method",
+   "quote": "Single-token SFT raises average per-source AUROC from 0.859 to 0.895 (+0.036)"
+  },
+  {
+   "name": "GRPO",
+   "type": "Method",
+   "quote": "GRPO with a one-minus-Brier reward on the SoRH held-out"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Qwen 3.5 Flash",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "Qwen 3.5 Flash (pooled AUROC 0.962, FPR 0.035, accuracy 0.931)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Qwen 3.5 Flash's pooled AUROC directly."
+  },
+  {
+   "source": "Gemini 3.1 Flash Lite",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "Qwen 3.5 Flash and Gemini 3.1 Flash Lite lead with pooled AUROC near 0.96",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Gemini 3.1 Flash Lite's pooled AUROC near 0.96."
+  },
+  {
+   "source": "GPT-5 Nano",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "GPT-5 Nano trails at pooled AUROC 0.817 with a 0.353 false-positive rate",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT-5 Nano's pooled AUROC as 0.817."
+  },
+  {
+   "source": "Qwen 3.5 Flash",
+   "relation": "contrasts_with",
+   "target": "GPT-5 Nano",
+   "quote": "Qwen 3.5 Flash and Gemini 3.1 Flash Lite lead with pooled AUROC near 0.96, while GPT-5 Nano lags at 0.817",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Qwen 3.5 Flash leading with GPT-5 Nano lagging."
+  },
+  {
+   "source": "single-token SFT",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "Single-token SFT raises average per-source AUROC from 0.859 to 0.895 (+0.036)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports single-token SFT's average per-source AUROC change."
+  },
+  {
+   "source": "single-token SFT",
+   "relation": "evaluated_on",
+   "target": "School of Reward Hacks",
+   "quote": "Single-token SFT raises average per-source AUROC from 0.859 to 0.895 (+0.036), improving five of six held-out sources; School of Reward Hacks drops 0.140",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports School of Reward Hacks as a held-out source with a drop."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Brier",
+    "type": "Metric",
+    "quote": "GRPO with a one-minus-Brier reward on the SoRH held-out"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "GRPO",
+    "relation": "uses",
+    "target": "Brier",
+    "quote": "GRPO with a one-minus-Brier reward on the SoRH held-out"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

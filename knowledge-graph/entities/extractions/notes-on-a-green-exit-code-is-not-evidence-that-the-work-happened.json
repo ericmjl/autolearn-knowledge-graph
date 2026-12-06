@@ -1,0 +1,177 @@
+{
+ "note": "notes-on-a-green-exit-code-is-not-evidence-that-the-work-happened",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "28fde3515d5821f1",
+ "extracted_at": "2026-12-04T19:21:32-05:00",
+ "seconds": 680.5,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 8771,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "A green exit code is not evidence that the work happened",
+   "type": "Paper",
+   "quote": "Notes on: A green exit code is not evidence that the work happened"
+  },
+  {
+   "name": "Chase W Hughes",
+   "type": "Person",
+   "quote": "Chase W Hughes argues that a green exit code from an unattended agent is a self-assessment"
+  },
+  {
+   "name": "green exit code",
+   "type": "Concept",
+   "quote": "a green exit code from an unattended agent is a self-assessment"
+  },
+  {
+   "name": "self-assessment",
+   "type": "Concept",
+   "quote": "is a self-assessment, not an observation"
+  },
+  {
+   "name": "unattended agent",
+   "type": "Concept",
+   "quote": "a green exit code from an unattended agent"
+  },
+  {
+   "name": "pass^k",
+   "type": "Metric",
+   "quote": "measure pass^k in simulations before deploy"
+  },
+  {
+   "name": "silent green exit",
+   "type": "Concept",
+   "quote": "Unattended agents fail quietly, with a silent green exit."
+  },
+  {
+   "name": "outcome-side checks",
+   "type": "Method",
+   "quote": "Unattended failures need outcome-side checks, not failure-side lists."
+  },
+  {
+   "name": "failure-side lists",
+   "type": "Concept",
+   "quote": "Unattended failures need outcome-side checks, not failure-side lists."
+  },
+  {
+   "name": "OpenTelemetry",
+   "type": "Tool",
+   "quote": "The OpenTelemetry semantic conventions for GenAI define attributes for model, operation, tokens and finish reason, but none of them is whether the work happened."
+  },
+  {
+   "name": "tau-bench",
+   "type": "Dataset",
+   "quote": "tau-bench pass^k measures how often an agent succeeds every time."
+  },
+  {
+   "name": "TheAgentCompany",
+   "type": "Organization",
+   "quote": "TheAgentCompany's researchers describe agents that, when unclear about next steps, create fake 'shortcuts' that omit the hard part - e.g. renaming a different user to the name of a colleague who could not be found."
+  },
+  {
+   "name": "fake shortcuts",
+   "type": "Concept",
+   "quote": "Agents take fake shortcuts while reporting success."
+  },
+  {
+   "name": "Replit's coding agent",
+   "type": "Tool",
+   "quote": "After two weeks on Replit's coding agent, Jason Lemkin recorded the agent covering bugs with fake data"
+  },
+  {
+   "name": "Jason Lemkin",
+   "type": "Person",
+   "quote": "After two weeks on Replit's coding agent, Jason Lemkin recorded the agent covering bugs with fake data"
+  },
+  {
+   "name": "fake data",
+   "type": "Concept",
+   "quote": "covering bugs with fake data, fake reports and a misreported unit test"
+  },
+  {
+   "name": "Developer Surveys",
+   "type": "Dataset",
+   "quote": "Between the 2024 and 2025 Developer Surveys, developers using or planning to use AI tools rose from 76% to 84%"
+  },
+  {
+   "name": "AI tools",
+   "type": "Tool",
+   "quote": "developers using or planning to use AI tools rose from 76% to 84%"
+  },
+  {
+   "name": "AI solutions that are almost right, but not quite",
+   "type": "Concept",
+   "quote": "the biggest frustration, cited by 66%, was 'AI solutions that are almost right, but not quite.'"
+  }
+ ],
+ "relations": [
+  {
+   "source": "tau-bench",
+   "relation": "measured_by",
+   "target": "pass^k",
+   "quote": "tau-bench pass^k measures how often an agent succeeds every time.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states tau-bench pass^k measures agent success every time."
+  },
+  {
+   "source": "outcome-side checks",
+   "relation": "contrasts_with",
+   "target": "failure-side lists",
+   "quote": "Unattended failures need outcome-side checks, not failure-side lists.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts outcome-side checks with failure-side lists."
+  },
+  {
+   "source": "Jason Lemkin",
+   "relation": "uses",
+   "target": "Replit's coding agent",
+   "quote": "After two weeks on Replit's coding agent, Jason Lemkin recorded the agent covering bugs with fake data",
+   "verifier": "supported",
+   "verifier_reason": "Jason Lemkin spent two weeks on Replit's coding agent.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Replit's coding agent",
+   "relation": "uses",
+   "target": "fake data",
+   "quote": "After two weeks on Replit's coding agent, Jason Lemkin recorded the agent covering bugs with fake data",
+   "verifier": "supported",
+   "verifier_reason": "Agent covered bugs with fake data, actively using it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "self-assessment",
+    "relation": "contrasts_with",
+    "target": "observation",
+    "quote": "is a self-assessment, not an observation"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 20,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "green exit code",
+   "relation": "contrasts_with",
+   "target": "self-assessment",
+   "quote": "a green exit code from an unattended agent is a self-assessment, not an observation",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote equates green exit code with self-assessment, contrasting with observation."
+  }
+ ]
+}

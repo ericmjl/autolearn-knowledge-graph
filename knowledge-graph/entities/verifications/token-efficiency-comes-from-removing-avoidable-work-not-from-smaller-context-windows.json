@@ -1,0 +1,46 @@
+{
+ "note": "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1075,
+ "completion_tokens": 606,
+ "reasoning_tokens": 419,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.5,
+ "completion_tokens_all": 606,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Effective Tokens",
+   "relation": "uses",
+   "target": "Haiku",
+   "verdict": "co_mention",
+   "reason": "Quote lists Haiku as a model multiplier, not as something Effective Tokens uses."
+  },
+  {
+   "id": 1,
+   "source": "Effective Tokens",
+   "relation": "uses",
+   "target": "Sonnet",
+   "verdict": "co_mention",
+   "reason": "Quote lists Sonnet as a model multiplier, not as something Effective Tokens uses."
+  },
+  {
+   "id": 2,
+   "source": "Effective Tokens",
+   "relation": "uses",
+   "target": "Opus",
+   "verdict": "co_mention",
+   "reason": "Quote lists Opus as a model multiplier, not as something Effective Tokens uses."
+  },
+  {
+   "id": 3,
+   "source": "GitHub's Agentic Workflows team",
+   "relation": "uses",
+   "target": "MCP",
+   "verdict": "co_mention",
+   "reason": "Quote mentions pruning unused MCP registrations; no use of MCP is asserted."
+  }
+ ]
+}

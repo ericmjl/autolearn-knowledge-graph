@@ -1,0 +1,260 @@
+{
+ "note": "notes-on-safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "dd0c87b0459e6a78",
+ "extracted_at": "2026-12-05T10:19:12-05:00",
+ "seconds": 532.7,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 9212,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Safe Multi-Agent Behavior Must Be Maintained, Not Merely Asserted: Constraint Drift in LLM-Based Multi-Agent Systems",
+   "type": "Paper",
+   "quote": "Notes on: Safe Multi-Agent Behavior Must Be Maintained, Not Merely Asserted: Constraint Drift in LLM-Based Multi-Agent Systems"
+  },
+  {
+   "name": "Constraint Drift",
+   "type": "Concept",
+   "quote": "Constraint Drift in LLM-Based Multi-Agent Systems"
+  },
+  {
+   "name": "reward hacking",
+   "type": "Concept",
+   "quote": "It names this 'constraint drift' and distinguishes it from reward hacking and goal misgeneralization"
+  },
+  {
+   "name": "goal misgeneralization",
+   "type": "Concept",
+   "quote": "It names this 'constraint drift' and distinguishes it from reward hacking and goal misgeneralization"
+  },
+  {
+   "name": "Constraint State Governance",
+   "type": "Method",
+   "quote": "It proposes Constraint State Governance (CSG): constraints as signed, versioned tokens with identity, scope, predicate, priority, and expiry"
+  },
+  {
+   "name": "AgentLeak",
+   "type": "Dataset",
+   "quote": "An AgentLeak replay of 4,979 traces shows output-only filtering leaves internal exposure almost unchanged while transition-level governance catches it."
+  },
+  {
+   "name": "output-only filtering",
+   "type": "Method",
+   "quote": "An AgentLeak replay of 4,979 traces shows output-only filtering leaves internal exposure almost unchanged while transition-level governance catches it."
+  },
+  {
+   "name": "transition-level governance",
+   "type": "Method",
+   "quote": "An AgentLeak replay of 4,979 traces shows output-only filtering leaves internal exposure almost unchanged while transition-level governance catches it."
+  },
+  {
+   "name": "AgentLeak replay",
+   "type": "Dataset",
+   "quote": "In the AgentLeak replay (4,979 traces), output-only filtering reduced final-output exposure to 2.9%"
+  },
+  {
+   "name": "CSG Lite",
+   "type": "Method",
+   "quote": "CSG Lite, a minimal replay implementation checking each observed transition, reduced hidden exposure to 3.3%"
+  },
+  {
+   "name": "strict CSG",
+   "type": "Method",
+   "quote": "strict CSG was admissible but lost utility to over-redaction (0% retention)"
+  },
+  {
+   "name": "balanced CSG",
+   "type": "Method",
+   "quote": "balanced CSG stayed admissible (0.017 forbidden exposure, 0.983 admissible rate) while preserving 0.980 utility."
+  },
+  {
+   "name": "forbidden exposure",
+   "type": "Metric",
+   "quote": "balanced CSG stayed admissible (0.017 forbidden exposure, 0.983 admissible rate) while preserving 0.980 utility."
+  },
+  {
+   "name": "admissible rate",
+   "type": "Metric",
+   "quote": "balanced CSG stayed admissible (0.017 forbidden exposure, 0.983 admissible rate) while preserving 0.980 utility."
+  },
+  {
+   "name": "utility",
+   "type": "Metric",
+   "quote": "balanced CSG stayed admissible (0.017 forbidden exposure, 0.983 admissible rate) while preserving 0.980 utility."
+  },
+  {
+   "name": "proportional control",
+   "type": "Concept",
+   "quote": "giving proportional control rather than maximal control"
+  },
+  {
+   "name": "maximal control",
+   "type": "Concept",
+   "quote": "giving proportional control rather than maximal control"
+  },
+  {
+   "name": "drift",
+   "type": "Concept",
+   "quote": "Drift needs benchmarks, instrumentation, and constraint compilation."
+  },
+  {
+   "name": "benchmarks",
+   "type": "Concept",
+   "quote": "The research agenda calls for benchmarks with multi-step tasks, explicit constraints, and full trajectory records"
+  },
+  {
+   "name": "instrumentation",
+   "type": "Concept",
+   "quote": "reusable instrumentation exposing standard records for proposed actions, semantic effects, active constraint state, delegated authority, admission decisions, and audit roots"
+  },
+  {
+   "name": "constraint compilation",
+   "type": "Method",
+   "quote": "practical constraint compilation from user instructions, tool schemas, repository metadata, organizational policy, and runtime context"
+  },
+  {
+   "name": "admission checks",
+   "type": "Concept",
+   "quote": "Strong admission checks matter most for external disclosure, delegation, file deletion, production configuration changes, shell commands, memory writes, sensitive tool calls, and irreversible actions"
+  },
+  {
+   "name": "user instructions",
+   "type": "Concept",
+   "quote": "practical constraint compilation from user instructions, tool schemas, repository metadata, organizational policy, and runtime context"
+  },
+  {
+   "name": "multi-step tasks",
+   "type": "Concept",
+   "quote": "benchmarks with multi-step tasks, explicit constraints, and full trajectory records"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Constraint Drift",
+   "relation": "contrasts_with",
+   "target": "reward hacking",
+   "quote": "It names this 'constraint drift' and distinguishes it from reward hacking and goal misgeneralization",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly distinguishes constraint drift from reward hacking."
+  },
+  {
+   "source": "Constraint Drift",
+   "relation": "contrasts_with",
+   "target": "goal misgeneralization",
+   "quote": "It names this 'constraint drift' and distinguishes it from reward hacking and goal misgeneralization",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly distinguishes constraint drift from goal misgeneralization."
+  },
+  {
+   "source": "transition-level governance",
+   "relation": "improves_on",
+   "target": "output-only filtering",
+   "quote": "output-only filtering leaves internal exposure almost unchanged while transition-level governance catches it",
+   "verifier": "supported",
+   "verifier_reason": "Transition-level governance catches exposure that output-only filtering leaves unchanged."
+  },
+  {
+   "source": "transition-level governance",
+   "relation": "evaluated_on",
+   "target": "AgentLeak",
+   "quote": "An AgentLeak replay of 4,979 traces shows output-only filtering leaves internal exposure almost unchanged while transition-level governance catches it.",
+   "verifier": "supported",
+   "verifier_reason": "AgentLeak replay is used to show transition-level governance catching exposure."
+  },
+  {
+   "source": "output-only filtering",
+   "relation": "evaluated_on",
+   "target": "AgentLeak replay",
+   "quote": "In the AgentLeak replay (4,979 traces), output-only filtering reduced final-output exposure to 2.9%",
+   "verifier": "supported",
+   "verifier_reason": "Output-only filtering is measured in the AgentLeak replay."
+  },
+  {
+   "source": "CSG Lite",
+   "relation": "contrasts_with",
+   "target": "output-only filtering",
+   "quote": "CSG Lite, a minimal replay implementation checking each observed transition, reduced hidden exposure to 3.3% (inter-agent) and 2.7% (memory), 4.6% (internal total) and 5.7% (total), and recorded 19,916 audit events versus 1,556 under output-only filtering and zero under no defense.",
+   "verifier": "supported",
+   "verifier_reason": "CSG Lite is explicitly compared against output-only filtering."
+  },
+  {
+   "source": "strict CSG",
+   "relation": "contrasts_with",
+   "target": "balanced CSG",
+   "quote": "strict CSG was admissible but lost utility to over-redaction (0% retention), and balanced CSG stayed admissible",
+   "verifier": "supported",
+   "verifier_reason": "Strict CSG and balanced CSG are set against each other."
+  },
+  {
+   "source": "balanced CSG",
+   "relation": "measured_by",
+   "target": "forbidden exposure",
+   "quote": "balanced CSG stayed admissible (0.017 forbidden exposure, 0.983 admissible rate) while preserving 0.980 utility.",
+   "verifier": "supported",
+   "verifier_reason": "Balanced CSG is reported with 0.017 forbidden exposure."
+  },
+  {
+   "source": "balanced CSG",
+   "relation": "measured_by",
+   "target": "utility",
+   "quote": "balanced CSG stayed admissible (0.017 forbidden exposure, 0.983 admissible rate) while preserving 0.980 utility.",
+   "verifier": "supported",
+   "verifier_reason": "Balanced CSG is reported preserving 0.980 utility."
+  },
+  {
+   "source": "proportional control",
+   "relation": "contrasts_with",
+   "target": "maximal control",
+   "quote": "giving proportional control rather than maximal control",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives proportional control rather than maximal control."
+  },
+  {
+   "source": "drift",
+   "relation": "depends_on",
+   "target": "benchmarks",
+   "quote": "Drift needs benchmarks, instrumentation, and constraint compilation.",
+   "verifier": "supported",
+   "verifier_reason": "Drift needs benchmarks."
+  },
+  {
+   "source": "drift",
+   "relation": "depends_on",
+   "target": "instrumentation",
+   "quote": "Drift needs benchmarks, instrumentation, and constraint compilation.",
+   "verifier": "supported",
+   "verifier_reason": "Drift needs instrumentation."
+  },
+  {
+   "source": "drift",
+   "relation": "depends_on",
+   "target": "constraint compilation",
+   "quote": "Drift needs benchmarks, instrumentation, and constraint compilation.",
+   "verifier": "supported",
+   "verifier_reason": "Drift needs constraint compilation."
+  },
+  {
+   "source": "constraint compilation",
+   "relation": "uses",
+   "target": "user instructions",
+   "quote": "practical constraint compilation from user instructions, tool schemas, repository metadata, organizational policy, and runtime context",
+   "verifier": "supported",
+   "verifier_reason": "Constraint compilation is described as from user instructions.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 28,
+  "relations": 15
+ },
+ "rejected_by_verifier": []
+}

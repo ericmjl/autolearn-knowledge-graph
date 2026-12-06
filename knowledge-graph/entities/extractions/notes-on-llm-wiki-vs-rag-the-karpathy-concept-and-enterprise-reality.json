@@ -1,0 +1,140 @@
+{
+ "note": "notes-on-llm-wiki-vs-rag-the-karpathy-concept-and-enterprise-reality",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "28453cfa6cf7df19",
+ "extracted_at": "2026-12-05T06:27:19-05:00",
+ "prompt_tokens": 1483,
+ "completion_tokens": 3613,
+ "reasoning_tokens": 2791,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 75.7,
+ "completion_tokens_all": 3613,
+ "entities": [
+  {
+   "name": "wiki",
+   "type": "Concept",
+   "quote": "Karpathy scoped the wiki to individual researchers."
+  },
+  {
+   "name": "RAG",
+   "type": "Concept",
+   "quote": "the LLM wiki and RAG are two answers to the same question at different scales"
+  },
+  {
+   "name": "Hybrid architectures",
+   "type": "Method",
+   "quote": "Hybrid architectures layer the wiki over RAG."
+  },
+  {
+   "name": "token usage",
+   "type": "Metric",
+   "quote": "At personal scale the wiki cuts token usage by up to 95%."
+  },
+  {
+   "name": "Karpathy",
+   "type": "Person",
+   "quote": "Karpathy scoped the wiki to individual researchers."
+  },
+  {
+   "name": "Atlan",
+   "type": "Organization",
+   "quote": "Atlan argues that the LLM wiki and RAG are two answers to the same question at different scales"
+  },
+  {
+   "name": "MindStudio",
+   "type": "Organization",
+   "quote": "The MindStudio analysis found that a three-folder markdown wiki can reduce token consumption by up to 95%"
+  },
+  {
+   "name": "Epsilla",
+   "type": "Organization",
+   "quote": "per the Epsilla analysis"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "connected via MCP or API"
+  },
+  {
+   "name": "governed metadata catalog",
+   "type": "Concept",
+   "quote": "the enterprise answer is a governed metadata catalog connected to LLMs via MCP or API"
+  },
+  {
+   "name": "Governance",
+   "type": "Concept",
+   "quote": "Governance, not retrieval architecture, decides the outcome."
+  },
+  {
+   "name": "hallucinations",
+   "type": "Concept",
+   "quote": "improving consistency and reducing hallucinations"
+  }
+ ],
+ "relations": [
+  {
+   "source": "wiki",
+   "relation": "contrasts_with",
+   "target": "RAG",
+   "quote": "the LLM wiki and RAG are two answers to the same question at different scales",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets wiki and RAG as two answers to the same question, alternatives."
+  },
+  {
+   "source": "wiki",
+   "relation": "proposed_by",
+   "target": "Karpathy",
+   "quote": "Karpathy scoped the wiki to individual researchers.",
+   "verifier": "supported",
+   "verifier_reason": "Karpathy scoped the wiki, indicating he introduced/defined it."
+  },
+  {
+   "source": "wiki",
+   "relation": "measured_by",
+   "target": "token usage",
+   "quote": "At personal scale the wiki cuts token usage by up to 95%.",
+   "verifier": "supported",
+   "verifier_reason": "Wiki is described as cutting token usage, a metric it is measured by."
+  },
+  {
+   "source": "wiki",
+   "relation": "part_of",
+   "target": "Hybrid architectures",
+   "quote": "Hybrid architectures layer the wiki over RAG.",
+   "verifier": "supported",
+   "verifier_reason": "Hybrid architectures layer the wiki over RAG, making wiki a component."
+  },
+  {
+   "source": "Hybrid architectures",
+   "relation": "uses",
+   "target": "RAG",
+   "quote": "Hybrid architectures layer the wiki over RAG.",
+   "verifier": "supported",
+   "verifier_reason": "Hybrid architectures layer the wiki over RAG, using RAG as base.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "governed metadata catalog",
+   "relation": "uses",
+   "target": "MCP",
+   "quote": "the enterprise answer is a governed metadata catalog connected to LLMs via MCP or API",
+   "verifier": "supported",
+   "verifier_reason": "Catalog is connected to LLMs via MCP, actively using MCP.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

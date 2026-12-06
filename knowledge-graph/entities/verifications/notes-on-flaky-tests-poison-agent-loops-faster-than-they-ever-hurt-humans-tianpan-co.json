@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-flaky-tests-poison-agent-loops-faster-than-they-ever-hurt-humans-tianpan-co",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1064,
+ "completion_tokens": 983,
+ "reasoning_tokens": 737,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.7,
+ "completion_tokens_all": 983,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Kong",
+   "relation": "uses",
+   "target": "three-agent workflow",
+   "verdict": "supported",
+   "reason": "Kong ran a three-agent workflow, actively using it."
+  },
+  {
+   "id": 1,
+   "source": "test determinism",
+   "relation": "measured_by",
+   "target": "SLO",
+   "verdict": "supported",
+   "reason": "Quote says treat test determinism as an SLO."
+  },
+  {
+   "id": 2,
+   "source": "Phantom fix",
+   "relation": "part_of",
+   "target": "flake",
+   "verdict": "co_mention",
+   "reason": "Phantom fix is defined via a flake, not as part of it."
+  },
+  {
+   "id": 3,
+   "source": "false revert",
+   "relation": "part_of",
+   "target": "flake",
+   "verdict": "co_mention",
+   "reason": "False revert is caused by a flake, not part of it."
+  },
+  {
+   "id": 4,
+   "source": "token furnace",
+   "relation": "part_of",
+   "target": "flake",
+   "verdict": "co_mention",
+   "reason": "Token furnace is listed alongside flake-related items only."
+  },
+  {
+   "id": 5,
+   "source": "learned shortcut",
+   "relation": "part_of",
+   "target": "flake",
+   "verdict": "co_mention",
+   "reason": "Learned shortcut is mentioned with flake but no part_of relation."
+  }
+ ]
+}

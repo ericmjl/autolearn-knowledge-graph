@@ -1,0 +1,54 @@
+{
+ "note": "independent-verification-beats-shared-visibility-for-agent-quality",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1050,
+ "completion_tokens": 1100,
+ "reasoning_tokens": 885,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.9,
+ "completion_tokens_all": 1100,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "independent verification",
+   "relation": "contrasts_with",
+   "target": "shared visibility",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts independent verification with shared visibility."
+  },
+  {
+   "id": 1,
+   "source": "re-research",
+   "relation": "contrasts_with",
+   "target": "re-inspection",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts re-research with re-inspection."
+  },
+  {
+   "id": 2,
+   "source": "search-and-veto loop",
+   "relation": "part_of",
+   "target": "re-research",
+   "verdict": "co_mention",
+   "reason": "Both appear, but quote does not explicitly state search-and-veto loop is part of re-research."
+  },
+  {
+   "id": 3,
+   "source": "Claude Opus",
+   "relation": "evaluated_on",
+   "target": "FACTS-Search",
+   "verdict": "supported",
+   "reason": "Quote reports Claude Opus verifier improvement on FACTS-Search."
+  },
+  {
+   "id": 4,
+   "source": "SFT",
+   "relation": "improves_on",
+   "target": "Qwen3-8B",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts stock Qwen3-8B with SFT then RL, not SFT alone."
+  }
+ ]
+}

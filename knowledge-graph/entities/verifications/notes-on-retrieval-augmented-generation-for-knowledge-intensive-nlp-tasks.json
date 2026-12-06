@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-retrieval-augmented-generation-for-knowledge-intensive-nlp-tasks",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1068,
+ "completion_tokens": 568,
+ "reasoning_tokens": 351,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.7,
+ "completion_tokens_all": 568,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RAG",
+   "relation": "uses",
+   "target": "Wikipedia",
+   "verdict": "supported",
+   "reason": "Quote says RAG uses a dense vector index of Wikipedia as non-parametric memory."
+  },
+  {
+   "id": 1,
+   "source": "RAG",
+   "relation": "uses",
+   "target": "pre-trained neural retriever",
+   "verdict": "supported",
+   "reason": "Quote says the index is accessed with a pre-trained neural retriever."
+  },
+  {
+   "id": 2,
+   "source": "RAG",
+   "relation": "improves_on",
+   "target": "parametric seq2seq models",
+   "verdict": "supported",
+   "reason": "Quote explicitly says RAG outperforms parametric seq2seq models."
+  },
+  {
+   "id": 3,
+   "source": "RAG",
+   "relation": "improves_on",
+   "target": "task-specific retrieve-and-extract architectures",
+   "verdict": "supported",
+   "reason": "Quote explicitly says RAG outperforms task-specific retrieve-and-extract architectures."
+  },
+  {
+   "id": 4,
+   "source": "RAG",
+   "relation": "contrasts_with",
+   "target": "parametric-only seq2seq baseline",
+   "verdict": "supported",
+   "reason": "Quote contrasts RAG's generation quality against a parametric-only seq2seq baseline."
+  }
+ ]
+}

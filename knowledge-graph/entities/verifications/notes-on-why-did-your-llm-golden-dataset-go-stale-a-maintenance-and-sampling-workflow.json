@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1170,
+ "completion_tokens": 1365,
+ "reasoning_tokens": 1068,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 33.5,
+ "completion_tokens_all": 1365,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "dataset health dashboard",
+   "relation": "uses",
+   "target": "golden set",
+   "verdict": "supported",
+   "reason": "Dashboard is described as comparing a production window against the golden set."
+  },
+  {
+   "id": 1,
+   "source": "calibration",
+   "relation": "part_of",
+   "target": "refresh cycle",
+   "verdict": "supported",
+   "reason": "Calibration is listed as a step inside the refresh cycle."
+  },
+  {
+   "id": 2,
+   "source": "three explicit pools",
+   "relation": "uses",
+   "target": "rolling stratified sample",
+   "verdict": "co_mention",
+   "reason": "Rolling stratified sample and three pools are mentioned, but pools are not said to use it."
+  },
+  {
+   "id": 3,
+   "source": "refresh cycle",
+   "relation": "uses",
+   "target": "immutable version",
+   "verdict": "co_mention",
+   "reason": "Refresh cycle publishes an immutable version; it does not use it."
+  },
+  {
+   "id": 4,
+   "source": "LLM judge",
+   "relation": "depends_on",
+   "target": "blinded randomized overlap set",
+   "verdict": "supported",
+   "reason": "LLM judge is recalibrated against the sample produced from the blinded randomized overlap set."
+  },
+  {
+   "id": 5,
+   "source": "dataset maintenance",
+   "relation": "uses",
+   "target": "drift",
+   "verdict": "co_mention",
+   "reason": "Maintenance detects drift; it does not use drift."
+  },
+  {
+   "id": 6,
+   "source": "dataset maintenance",
+   "relation": "uses",
+   "target": "staleness",
+   "verdict": "co_mention",
+   "reason": "Maintenance lays out kinds of staleness; it does not use staleness."
+  }
+ ]
+}

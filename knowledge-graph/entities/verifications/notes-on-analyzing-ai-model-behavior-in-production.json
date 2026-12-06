@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-analyzing-ai-model-behavior-in-production",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1053,
+ "completion_tokens": 947,
+ "reasoning_tokens": 735,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.3,
+ "completion_tokens_all": 947,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "calibration drift",
+   "relation": "part_of",
+   "target": "drift",
+   "verdict": "supported",
+   "reason": "Quote lists calibration drift as one of three forms of drift."
+  },
+  {
+   "id": 1,
+   "source": "deterministic checks",
+   "relation": "contrasts_with",
+   "target": "judges",
+   "verdict": "supported",
+   "reason": "Quote contrasts deterministic checks (all traffic) with judges (biased sample)."
+  },
+  {
+   "id": 2,
+   "source": "schema validation",
+   "relation": "part_of",
+   "target": "deterministic checks",
+   "verdict": "co_mention",
+   "reason": "Quote mentions schema validation and deterministic checks but does not assert part_of."
+  },
+  {
+   "id": 3,
+   "source": "judges",
+   "relation": "measured_by",
+   "target": "Matthews correlation",
+   "verdict": "supported",
+   "reason": "Quote says evaluators/judges report Matthews correlation for binary judgments."
+  },
+  {
+   "id": 4,
+   "source": "judges",
+   "relation": "measured_by",
+   "target": "rank correlation",
+   "verdict": "supported",
+   "reason": "Quote says evaluators/judges report rank correlation for graded judgments."
+  }
+ ]
+}

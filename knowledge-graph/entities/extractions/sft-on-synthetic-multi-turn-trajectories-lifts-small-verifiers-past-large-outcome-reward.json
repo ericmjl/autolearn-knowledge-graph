@@ -1,0 +1,122 @@
+{
+ "note": "sft-on-synthetic-multi-turn-trajectories-lifts-small-verifiers-past-large-outcome-reward",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cd261bdde0054ad7",
+ "extracted_at": "2026-12-05T21:48:05-05:00",
+ "prompt_tokens": 1485,
+ "completion_tokens": 4629,
+ "reasoning_tokens": 3738,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 239.2,
+ "completion_tokens_all": 16629,
+ "entities": [
+  {
+   "name": "Qwen3-4B",
+   "type": "Tool",
+   "quote": "The evidence is on MATH500, 79.0% for Qwen3-4B, 25.2 points over the previous best outcome reward model and clear of the 70B INF-ORM baseline"
+  },
+  {
+   "name": "INF-ORM",
+   "type": "Tool",
+   "quote": "clear of the 70B INF-ORM baseline"
+  },
+  {
+   "name": "MATH500",
+   "type": "Dataset",
+   "quote": "The evidence is on MATH500, 79.0% for Qwen3-4B"
+  },
+  {
+   "name": "Gaokao2023",
+   "type": "Dataset",
+   "quote": "with the train-free variant already ahead of the base model (up to 2.6 points on Gaokao2023)"
+  },
+  {
+   "name": "LiveCodeBench",
+   "type": "Dataset",
+   "quote": "the same 4B bidirectional verifier transfers to LiveCodeBench code (Python-execution grounded)"
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "HotpotQA multi-hop QA (retrieval-grounded)"
+  },
+  {
+   "name": "AgentV-RL",
+   "type": "Method",
+   "quote": "AgentV-RL shows the behavior is learned and not prompted"
+  },
+  {
+   "name": "bidirectional trace checking",
+   "type": "Concept",
+   "quote": "The mechanism is bidirectional trace checking: a forward agent walks premises to conclusion for sufficiency"
+  },
+  {
+   "name": "SFT",
+   "type": "Method",
+   "quote": "15K synthetic SFT samples and 50K RL rollouts"
+  },
+  {
+   "name": "RL",
+   "type": "Method",
+   "quote": "15K synthetic SFT samples and 50K RL rollouts"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Qwen3-4B",
+   "relation": "evaluated_on",
+   "target": "MATH500",
+   "quote": "The evidence is on MATH500, 79.0% for Qwen3-4B",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Qwen3-4B's 79.0% on MATH500."
+  },
+  {
+   "source": "Qwen3-4B",
+   "relation": "improves_on",
+   "target": "INF-ORM",
+   "quote": "79.0% for Qwen3-4B, 25.2 points over the previous best outcome reward model and clear of the 70B INF-ORM baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Qwen3-4B is clear of the 70B INF-ORM baseline."
+  },
+  {
+   "source": "AgentV-RL",
+   "relation": "evaluated_on",
+   "target": "Gaokao2023",
+   "quote": "AgentV-RL shows the behavior is learned and not prompted: 15K synthetic SFT samples and 50K RL rollouts, with the train-free variant already ahead of the base model (up to 2.6 points on Gaokao2023)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports AgentV-RL-related gains on Gaokao2023."
+  },
+  {
+   "source": "AgentV-RL",
+   "relation": "uses",
+   "target": "SFT",
+   "quote": "AgentV-RL shows the behavior is learned and not prompted: 15K synthetic SFT samples and 50K RL rollouts",
+   "verifier": "supported",
+   "verifier_reason": "Quote cites 15K synthetic SFT samples used by AgentV-RL.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "AgentV-RL",
+   "relation": "uses",
+   "target": "RL",
+   "quote": "AgentV-RL shows the behavior is learned and not prompted: 15K synthetic SFT samples and 50K RL rollouts",
+   "verifier": "supported",
+   "verifier_reason": "Quote cites 50K RL rollouts used by AgentV-RL.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,117 @@
+{
+ "note": "meta-evaluation-on-the-evaluator-keeps-automated-judges-honest",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "350272f263d3c2cd",
+ "extracted_at": "2026-12-05T08:12:08-05:00",
+ "prompt_tokens": 1619,
+ "completion_tokens": 4355,
+ "reasoning_tokens": 3509,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 362.1,
+ "completion_tokens_all": 16355,
+ "entities": [
+  {
+   "name": "Automated judges",
+   "type": "Concept",
+   "quote": "Automated judges fail silently when the pipeline itself becomes the optimization target."
+  },
+  {
+   "name": "Meta-evaluation",
+   "type": "Method",
+   "quote": "The fix is meta-evaluation, not more automation."
+  },
+  {
+   "name": "Repetition stability",
+   "type": "Metric",
+   "quote": "Repetition stability above 0.85 means the judge makes systematic decisions"
+  },
+  {
+   "name": "Judge-human correlation",
+   "type": "Metric",
+   "quote": "Judge-human correlation on a held-out golden set that is never used to calibrate the judge"
+  },
+  {
+   "name": "Held-out golden set",
+   "type": "Dataset",
+   "quote": "Judge-human correlation on a held-out golden set that is never used to calibrate the judge"
+  },
+  {
+   "name": "Minority veto",
+   "type": "Method",
+   "quote": "a minority veto, where one judge flagging an output as bad forces a failure label"
+  },
+  {
+   "name": "Single-judge pipelines",
+   "type": "Method",
+   "quote": "pushes true negative rates up past the below-25% floor single-judge pipelines show"
+  },
+  {
+   "name": "Regression-based bias correction",
+   "type": "Method",
+   "quote": "Regression-based bias correction on 5-10 human-annotated examples cuts residual judge error in half"
+  },
+  {
+   "name": "Best-of-14 model ensembles",
+   "type": "Method",
+   "quote": "beating best-of-14 model ensembles"
+  },
+  {
+   "name": "Criteria versioning",
+   "type": "Method",
+   "quote": "Criteria versioning treats every recalibration as a documented breaking change to the measurement instrument"
+  },
+  {
+   "name": "The Eval Automation Trap",
+   "type": "Paper",
+   "quote": "The Eval Automation Trap: When Your Pipeline Drifts Away From What Users Actually Want - TianPan.co"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Judge-human correlation",
+   "relation": "evaluated_on",
+   "target": "Held-out golden set",
+   "quote": "Judge-human correlation on a held-out golden set that is never used to calibrate the judge",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly measures judge-human correlation on a held-out golden set."
+  },
+  {
+   "source": "Minority veto",
+   "relation": "contrasts_with",
+   "target": "Single-judge pipelines",
+   "quote": "a minority veto, where one judge flagging an output as bad forces a failure label, pushes true negative rates up past the below-25% floor single-judge pipelines show",
+   "verifier": "supported",
+   "verifier_reason": "Minority veto is set against single-judge pipelines via contrasting true-negative floors."
+  },
+  {
+   "source": "Regression-based bias correction",
+   "relation": "improves_on",
+   "target": "Best-of-14 model ensembles",
+   "quote": "Regression-based bias correction on 5-10 human-annotated examples cuts residual judge error in half, beating best-of-14 model ensembles",
+   "verifier": "supported",
+   "verifier_reason": "Quote says regression-based correction beats best-of-14 ensembles."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Meta-evaluation",
+   "relation": "uses",
+   "target": "Repetition stability",
+   "quote": "The fix is meta-evaluation, not more automation. Repetition stability above 0.85 means the judge makes systematic decisions",
+   "verifier": "co_mention",
+   "verifier_reason": "Repetition stability is mentioned as a judge-quality signal, not as something meta-evaluation uses.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

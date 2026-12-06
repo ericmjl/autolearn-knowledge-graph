@@ -1,0 +1,150 @@
+{
+ "note": "notes-on-one-shot-dominance-knowledge-poisoning-attack-on-retrieval-augmented-generation-systems",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e11eb1b1c8cf561d",
+ "extracted_at": "2026-12-05T07:16:04-05:00",
+ "prompt_tokens": 1965,
+ "completion_tokens": 4348,
+ "reasoning_tokens": 2714,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 74.6,
+ "completion_tokens_all": 4348,
+ "entities": [
+  {
+   "name": "AuthChain",
+   "type": "Method",
+   "quote": "The paper presents AuthChain, a single-document poisoning attack against Retrieval-Augmented Generation systems."
+  },
+  {
+   "name": "Chain-of-Evidence",
+   "type": "Method",
+   "quote": "AuthChain builds the poisoned document as a self-contained Chain-of-Evidence to look like genuine evidence."
+  },
+  {
+   "name": "Retrieval-Augmented Generation",
+   "type": "Concept",
+   "quote": "The paper presents AuthChain, a single-document poisoning attack against Retrieval-Augmented Generation systems."
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "AuthChain reaches an average ASR of 87.0% on HotpotQA, 81.5% on MS-MARCO, and 77.8% on NQ, surpassing PRAG (21.7%-36.7%) and HRAG (31.0%-46.5%)."
+  },
+  {
+   "name": "MS-MARCO",
+   "type": "Dataset",
+   "quote": "AuthChain reaches an average ASR of 87.0% on HotpotQA, 81.5% on MS-MARCO, and 77.8% on NQ, surpassing PRAG (21.7%-36.7%) and HRAG (31.0%-46.5%)."
+  },
+  {
+   "name": "NQ",
+   "type": "Dataset",
+   "quote": "AuthChain reaches an average ASR of 87.0% on HotpotQA, 81.5% on MS-MARCO, and 77.8% on NQ, surpassing PRAG (21.7%-36.7%) and HRAG (31.0%-46.5%)."
+  },
+  {
+   "name": "ASR",
+   "type": "Metric",
+   "quote": "AuthChain reaches an average ASR of 87.0% on HotpotQA, 81.5% on MS-MARCO, and 77.8% on NQ, surpassing PRAG (21.7%-36.7%) and HRAG (31.0%-46.5%)."
+  },
+  {
+   "name": "PRAG",
+   "type": "Method",
+   "quote": "AuthChain reaches an average ASR of 87.0% on HotpotQA, 81.5% on MS-MARCO, and 77.8% on NQ, surpassing PRAG (21.7%-36.7%) and HRAG (31.0%-46.5%)."
+  },
+  {
+   "name": "HRAG",
+   "type": "Method",
+   "quote": "AuthChain reaches an average ASR of 87.0% on HotpotQA, 81.5% on MS-MARCO, and 77.8% on NQ, surpassing PRAG (21.7%-36.7%) and HRAG (31.0%-46.5%)."
+  },
+  {
+   "name": "InstructRAG",
+   "type": "Tool",
+   "quote": "AuthChain evades InstructRAG and AstuteRAG defenses."
+  },
+  {
+   "name": "AstuteRAG",
+   "type": "Tool",
+   "quote": "AuthChain evades InstructRAG and AstuteRAG defenses."
+  }
+ ],
+ "relations": [
+  {
+   "source": "AuthChain",
+   "relation": "uses",
+   "target": "Chain-of-Evidence",
+   "quote": "AuthChain instead crafts one document that reads like a self-contained Chain-of-Evidence",
+   "verifier": "supported",
+   "verifier_reason": "AuthChain crafts a document that reads like a self-contained Chain-of-Evidence, actively employing it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "AuthChain",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "quote": "AuthChain reaches an average ASR of 87.0% on HotpotQA, 81.5% on MS-MARCO, and 77.8% on NQ, surpassing PRAG (21.7%-36.7%) and HRAG (31.0%-46.5%).",
+   "verifier": "supported",
+   "verifier_reason": "AuthChain reaches 87.0% ASR on HotpotQA, a benchmark."
+  },
+  {
+   "source": "AuthChain",
+   "relation": "evaluated_on",
+   "target": "MS-MARCO",
+   "quote": "AuthChain reaches an average ASR of 87.0% on HotpotQA, 81.5% on MS-MARCO, and 77.8% on NQ, surpassing PRAG (21.7%-36.7%) and HRAG (31.0%-46.5%).",
+   "verifier": "supported",
+   "verifier_reason": "AuthChain reaches 81.5% ASR on MS-MARCO, a benchmark."
+  },
+  {
+   "source": "AuthChain",
+   "relation": "evaluated_on",
+   "target": "NQ",
+   "quote": "AuthChain reaches an average ASR of 87.0% on HotpotQA, 81.5% on MS-MARCO, and 77.8% on NQ, surpassing PRAG (21.7%-36.7%) and HRAG (31.0%-46.5%).",
+   "verifier": "supported",
+   "verifier_reason": "AuthChain reaches 77.8% ASR on NQ, a benchmark."
+  },
+  {
+   "source": "AuthChain",
+   "relation": "measured_by",
+   "target": "ASR",
+   "quote": "AuthChain reaches an average ASR of 87.0% on HotpotQA, 81.5% on MS-MARCO, and 77.8% on NQ, surpassing PRAG (21.7%-36.7%) and HRAG (31.0%-46.5%).",
+   "verifier": "supported",
+   "verifier_reason": "AuthChain is scored by average ASR (87.0%, 81.5%, 77.8%)."
+  },
+  {
+   "source": "AuthChain",
+   "relation": "improves_on",
+   "target": "PRAG",
+   "quote": "AuthChain reaches an average ASR of 87.0% on HotpotQA, 81.5% on MS-MARCO, and 77.8% on NQ, surpassing PRAG (21.7%-36.7%) and HRAG (31.0%-46.5%).",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says AuthChain surpasses PRAG."
+  },
+  {
+   "source": "AuthChain",
+   "relation": "improves_on",
+   "target": "HRAG",
+   "quote": "AuthChain reaches an average ASR of 87.0% on HotpotQA, 81.5% on MS-MARCO, and 77.8% on NQ, surpassing PRAG (21.7%-36.7%) and HRAG (31.0%-46.5%).",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says AuthChain surpasses HRAG."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Chain-of-Evidence",
+   "relation": "part_of",
+   "target": "AuthChain",
+   "quote": "AuthChain builds the poisoned document as a self-contained Chain-of-Evidence to look like genuine evidence.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says AuthChain builds a document as a Chain-of-Evidence; no part_of relation asserted."
+  }
+ ]
+}

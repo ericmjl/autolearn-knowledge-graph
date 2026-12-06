@@ -1,0 +1,80 @@
+{
+ "note": "notes-on-what-does-it-cost-to-run-an-ai-agent-in-production",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f0e08052a8684008",
+ "extracted_at": "2026-12-05T14:13:48-05:00",
+ "prompt_tokens": 1835,
+ "completion_tokens": 3615,
+ "reasoning_tokens": 3139,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 88.1,
+ "completion_tokens_all": 3615,
+ "entities": [
+  {
+   "name": "Agent running cost",
+   "type": "Concept",
+   "quote": "Agent running cost spans runtime, review and ownership."
+  },
+  {
+   "name": "Quarter Rule",
+   "type": "Concept",
+   "quote": "The Quarter Rule flags agents where review eats the gains."
+  },
+  {
+   "name": "ABC Framework",
+   "type": "Method",
+   "quote": "The ABC Framework separates human judgment, shared expert work and routine operations to narrow the role."
+  },
+  {
+   "name": "Sebastian Mueller",
+   "type": "Person",
+   "quote": "Sebastian Mueller describes a rule MING chose: flag an agent for review when checking its work takes more than 25 percent of the hours it returns."
+  },
+  {
+   "name": "MING Labs",
+   "type": "Organization",
+   "quote": "MING Labs' editorial answer to how to cost an AI agent in production"
+  },
+  {
+   "name": "Cost per accepted result",
+   "type": "Concept",
+   "quote": "Cost per accepted result rises as acceptance falls."
+  },
+  {
+   "name": "acceptance",
+   "type": "Concept",
+   "quote": "Cost per accepted result rises as acceptance falls."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Cost per accepted result",
+   "relation": "depends_on",
+   "target": "acceptance",
+   "quote": "Cost per accepted result rises as acceptance falls.",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly states cost rises as acceptance falls, i.e. depends on acceptance."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Quarter Rule",
+   "relation": "proposed_by",
+   "target": "Sebastian Mueller",
+   "quote": "The Quarter Rule flags agents where review eats the gains.** Sebastian Mueller describes a rule MING chose: flag an agent for review when checking its work takes more than 25 percent of the hours it returns.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says Sebastian Mueller describes a rule MING chose; does not say he proposed it."
+  }
+ ]
+}

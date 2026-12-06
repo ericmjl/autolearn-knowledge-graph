@@ -1,0 +1,131 @@
+{
+ "note": "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "08617aa70f85f72d",
+ "extracted_at": "2026-12-05T00:42:22-05:00",
+ "prompt_tokens": 1693,
+ "completion_tokens": 6786,
+ "reasoning_tokens": 5869,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 120.3,
+ "completion_tokens_all": 6786,
+ "entities": [
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic's tool-design guidance translated into a practical guide"
+  },
+  {
+   "name": "Claude Sonnet 3.5",
+   "type": "Tool",
+   "quote": "Claude Sonnet 3.5 reached state-of-the-art on SWE-bench Verified after precise refinements to tool descriptions"
+  },
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "Claude Sonnet 3.5 reached state-of-the-art on SWE-bench Verified after precise refinements to tool descriptions"
+  },
+  {
+   "name": "tool surface",
+   "type": "Concept",
+   "quote": "a tool surface is the contract the agent programs against"
+  },
+  {
+   "name": "end-to-end success",
+   "type": "Concept",
+   "quote": "Evaluate the tool surface separately from end-to-end success."
+  },
+  {
+   "name": "task-shaped tools",
+   "type": "Method",
+   "quote": "Build few task-shaped tools instead of endpoint-shaped ones."
+  },
+  {
+   "name": "endpoint-shaped tools",
+   "type": "Method",
+   "quote": "Build few task-shaped tools instead of endpoint-shaped ones."
+  },
+  {
+   "name": "intern test",
+   "type": "Method",
+   "quote": "uses the intern test (could an intern use this given nothing but what the model is given?)"
+  },
+  {
+   "name": "first-call selection evals",
+   "type": "Method",
+   "quote": "first-call selection evals isolate selection from downstream behavior"
+  },
+  {
+   "name": "poka-yoke",
+   "type": "Concept",
+   "quote": "Poka-yoke rules: name the thing actually wanted (user_id not user)"
+  },
+  {
+   "name": "deferred tool loading",
+   "type": "Method",
+   "quote": "deferred tool loading keeps the always-loaded surface small"
+  },
+  {
+   "name": "retrieval precision",
+   "type": "Metric",
+   "quote": "reported to improve Claude's retrieval precision"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Claude Sonnet 3.5",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "quote": "Claude Sonnet 3.5 reached state-of-the-art on SWE-bench Verified after precise refinements to tool descriptions",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Claude Sonnet 3.5 reached state-of-the-art on SWE-bench Verified."
+  },
+  {
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "intern test",
+   "quote": "Anthropic describes tools like onboarding docs and uses the intern test (could an intern use this given nothing but what the model is given?)",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Anthropic uses the intern test.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "task-shaped tools",
+   "relation": "contrasts_with",
+   "target": "endpoint-shaped tools",
+   "quote": "Build few task-shaped tools instead of endpoint-shaped ones.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets task-shaped tools against endpoint-shaped ones."
+  },
+  {
+   "source": "tool surface",
+   "relation": "contrasts_with",
+   "target": "end-to-end success",
+   "quote": "Evaluate the tool surface separately from end-to-end success.",
+   "verifier": "supported",
+   "verifier_reason": "Quote separates tool surface from end-to-end success."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "first-call selection evals",
+   "quote": "Anthropic describes a loop of realistic, verifiable tasks run programmatically, collecting tool errors, call counts, and token consumption; first-call selection evals isolate selection from downstream behavior",
+   "verifier": "co_mention",
+   "verifier_reason": "First-call selection evals are mentioned, but Anthropic is not said to use them."
+  }
+ ]
+}

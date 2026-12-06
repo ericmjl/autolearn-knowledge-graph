@@ -1,0 +1,93 @@
+{
+ "note": "claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "06ff45c66a63bc16",
+ "extracted_at": "2026-12-04T18:18:33-05:00",
+ "prompt_tokens": 1476,
+ "completion_tokens": 5461,
+ "reasoning_tokens": 4923,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 167.1,
+ "completion_tokens_all": 5461,
+ "entities": [
+  {
+   "name": "Faithfulness",
+   "type": "Concept",
+   "quote": "Faithfulness closes that gap by scoring the answer against the exact documents retrieved for it"
+  },
+  {
+   "name": "Grounding",
+   "type": "Concept",
+   "quote": "grounding anchors a model in external documents and lowers hallucination, yet cannot guarantee it"
+  },
+  {
+   "name": "Hallucination",
+   "type": "Concept",
+   "quote": "hallucination persists, but faithfulness turns vague trust in the documents into a per-claim number with a where-to-fix payload."
+  },
+  {
+   "name": "Claim decomposition",
+   "type": "Method",
+   "quote": "The mechanism is claim decomposition: the answer is split into atomic factual statements"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Method",
+   "quote": "an LLM judge labels each claim supported or unsupported by the retrieved context"
+  },
+  {
+   "name": "Langfuse",
+   "type": "Tool",
+   "quote": "The Langfuse evidence makes the judge concrete"
+  },
+  {
+   "name": "CI gate",
+   "type": "Tool",
+   "quote": "Faithfulness runs offline as an experiment with a CI gate that fails a pull request when scores regress"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Faithfulness",
+   "relation": "uses",
+   "target": "Claim decomposition",
+   "quote": "Faithfulness closes that gap by scoring the answer against the exact documents retrieved for it, not against a ground-truth answer or world knowledge. The mechanism is claim decomposition",
+   "verifier": "supported",
+   "verifier_reason": "Quote states claim decomposition is the mechanism of Faithfulness.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Claim decomposition",
+   "relation": "uses",
+   "target": "LLM judge",
+   "quote": "The mechanism is claim decomposition: the answer is split into atomic factual statements, an LLM judge labels each claim supported or unsupported by the retrieved context",
+   "verifier": "supported",
+   "verifier_reason": "Quote says an LLM judge labels each decomposed claim.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Faithfulness",
+   "relation": "uses",
+   "target": "CI gate",
+   "quote": "Faithfulness runs offline as an experiment with a CI gate that fails a pull request when scores regress",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Faithfulness runs with a CI gate.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-grasp-query-adaptive-graph-retrieval-framework-with-cross-attention-scoring-and-path",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1318,
+ "completion_tokens": 1346,
+ "reasoning_tokens": 943,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.0,
+ "completion_tokens_all": 1346,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GRASP",
+   "relation": "uses",
+   "target": "cross-attention scorer",
+   "verdict": "supported",
+   "reason": "Quote describes GRASP using a cross-attention scorer to align query tokens with candidate edges."
+  },
+  {
+   "id": 1,
+   "source": "GRASP",
+   "relation": "evaluated_on",
+   "target": "RiTeK",
+   "verdict": "supported",
+   "reason": "Quote explicitly says GRASP is evaluated on RiTeK among three benchmarks."
+  },
+  {
+   "id": 2,
+   "source": "GRASP",
+   "relation": "evaluated_on",
+   "target": "MedKGent-KG",
+   "verdict": "supported",
+   "reason": "Quote explicitly lists MedKGent-KG among benchmarks GRASP is evaluated on."
+  },
+  {
+   "id": 3,
+   "source": "GRASP",
+   "relation": "evaluated_on",
+   "target": "PMC",
+   "verdict": "supported",
+   "reason": "Quote explicitly lists PMC among benchmarks GRASP is evaluated on."
+  },
+  {
+   "id": 4,
+   "source": "GRASP",
+   "relation": "measured_by",
+   "target": "Unsupported Claim Rate",
+   "verdict": "supported",
+   "reason": "Quote states GRASP lowers the Unsupported Claim Rate, indicating it is scored by that metric."
+  },
+  {
+   "id": 5,
+   "source": "GRASP",
+   "relation": "measured_by",
+   "target": "Hits@1",
+   "verdict": "supported",
+   "reason": "Quote reports Hits@1 for GRASP (17.1%), indicating measurement by Hits@1."
+  },
+  {
+   "id": 6,
+   "source": "GRASP",
+   "relation": "measured_by",
+   "target": "Path Recall",
+   "verdict": "supported",
+   "reason": "Quote reports Path Recall for GRASP (falls 2.1%), indicating measurement by Path Recall."
+  },
+  {
+   "id": 7,
+   "source": "GRASP",
+   "relation": "contrasts_with",
+   "target": "MINERVA",
+   "verdict": "supported",
+   "reason": "Quote sets GRASP and MINERVA against each other on Path Recall decline."
+  },
+  {
+   "id": 8,
+   "source": "sufficiency classifier",
+   "relation": "measured_by",
+   "target": "Unsupported Claim Rate",
+   "verdict": "supported",
+   "reason": "Quote links the sufficiency classifier to Unsupported Claim Rate via ablation effect."
+  }
+ ]
+}

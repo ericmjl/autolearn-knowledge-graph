@@ -1,0 +1,120 @@
+{
+ "note": "notes-on-measuring-and-improving-coding-audit-realism-with-deployment-resources",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "43281577f27fb545",
+ "extracted_at": "2026-12-04T22:12:06-05:00",
+ "prompt_tokens": 1689,
+ "completion_tokens": 4076,
+ "reasoning_tokens": 3248,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 287.6,
+ "completion_tokens_all": 16076,
+ "entities": [
+  {
+   "name": "realism win rate",
+   "type": "Metric",
+   "quote": "with realism win rate, a pairwise metric that asks an LLM judge to tell the eval from the deployment transcript"
+  },
+  {
+   "name": "post-hoc realism ratings",
+   "type": "Concept",
+   "quote": "Post-hoc realism ratings are bimodal and prone to false positives in deployment."
+  },
+  {
+   "name": "Petri",
+   "type": "Tool",
+   "quote": "how distinguishable Petri audit transcripts are"
+  },
+  {
+   "name": "Sonnet 4.5",
+   "type": "Tool",
+   "quote": "with Sonnet 4.5 as auditor"
+  },
+  {
+   "name": "Sonnet 3.7",
+   "type": "Tool",
+   "quote": "Sonnet 3.7 showed a slight increase with large error bars."
+  },
+  {
+   "name": "WildChat",
+   "type": "Dataset",
+   "quote": "real user prompts from vulnerable WildChat"
+  },
+  {
+   "name": "Mixed Deployment data",
+   "type": "Dataset",
+   "quote": "against Mixed Deployment data"
+  },
+  {
+   "name": "reward hacking scenarios",
+   "type": "Concept",
+   "quote": "across 5 reward hacking scenarios"
+  },
+  {
+   "name": "realism filter",
+   "type": "Concept",
+   "quote": "Petri with a realism filter"
+  },
+  {
+   "name": "verbalized situational awareness",
+   "type": "Concept",
+   "quote": "Post-hoc realism, verbalized situational awareness, and realism win rate"
+  }
+ ],
+ "relations": [
+  {
+   "source": "reward hacking scenarios",
+   "relation": "measured_by",
+   "target": "realism win rate",
+   "quote": "raised the average realism win rate from 4.6% to 32.8% across 5 reward hacking scenarios with Sonnet 4.5 as auditor.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports average realism win rate across the 5 reward hacking scenarios."
+  },
+  {
+   "source": "realism win rate",
+   "relation": "contrasts_with",
+   "target": "post-hoc realism ratings",
+   "quote": "Post-hoc realism ratings are bimodal and prone to false positives in deployment. Sonnet 4.5 sometimes rates real Claude Code and WildChat transcripts as evaluations; realism win rate is a much more continuous metric and was preferred for hillclimbing.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts bimodal post-hoc ratings with continuous realism win rate."
+  },
+  {
+   "source": "Sonnet 4.5",
+   "relation": "contrasts_with",
+   "target": "Sonnet 3.7",
+   "quote": "A separate LLM judge found no significant difference in Sonnet 4.5's reward hacking rates as audit realism rose; Sonnet 3.7 showed a slight increase with large error bars.",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares Sonnet 4.5 and Sonnet 3.7 reward hacking trends."
+  },
+  {
+   "source": "Petri",
+   "relation": "uses",
+   "target": "realism filter",
+   "quote": "default Petri and Petri with a realism filter",
+   "verifier": "supported",
+   "verifier_reason": "Quote names Petri with a realism filter as a variant.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "realism win rate",
+   "relation": "evaluated_on",
+   "target": "Mixed Deployment data",
+   "quote": "On a shutdown-resistance scenario, realism win rate stayed near 0% with resources against Mixed Deployment data",
+   "verifier": "supported",
+   "verifier_reason": "Quote places realism win rate against Mixed Deployment data."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

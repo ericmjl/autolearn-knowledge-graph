@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-llm-judges-vs-slm-judges-when-to-use-which-splunk",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1172,
+ "completion_tokens": 996,
+ "reasoning_tokens": 734,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.1,
+ "completion_tokens_all": 996,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SLM judges",
+   "relation": "contrasts_with",
+   "target": "LLM judges",
+   "verdict": "supported",
+   "reason": "Quote contrasts LLM judges with purpose-built SLM judges."
+  },
+  {
+   "id": 1,
+   "source": "Llama-based judges",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote reports Llama-based judges matching F1 (0.95 vs 0.94)."
+  },
+  {
+   "id": 2,
+   "source": "Llama-based judges",
+   "relation": "contrasts_with",
+   "target": "GPT-4o",
+   "verdict": "supported",
+   "reason": "Quote sets Llama-based judges against GPT-4o on cost, F1, latency."
+  },
+  {
+   "id": 3,
+   "source": "Splunk",
+   "relation": "uses",
+   "target": "Llama-based judges",
+   "verdict": "co_mention",
+   "reason": "Quote only attributes Llama-based judges to Splunk; no explicit use."
+  },
+  {
+   "id": 4,
+   "source": "SME refinement",
+   "relation": "uses",
+   "target": "LLM judges",
+   "verdict": "supported",
+   "reason": "Quote says SME refinement pushes an LLM judge's accuracy."
+  },
+  {
+   "id": 5,
+   "source": "fine-tuning",
+   "relation": "improves_on",
+   "target": "prompted LLM judges",
+   "verdict": "supported",
+   "reason": "Quote states fine-tuning gives gains over prompted LLM judges."
+  }
+ ]
+}

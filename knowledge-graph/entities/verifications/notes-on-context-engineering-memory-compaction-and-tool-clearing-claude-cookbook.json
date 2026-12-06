@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 946,
+ "completion_tokens": 587,
+ "reasoning_tokens": 442,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.8,
+ "completion_tokens_all": 587,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Compaction",
+   "relation": "contrasts_with",
+   "target": "Clearing",
+   "verdict": "supported",
+   "reason": "Quote sets clearing (lossless) against compaction (lossy) as spectrum endpoints."
+  },
+  {
+   "id": 1,
+   "source": "memory",
+   "relation": "improves_on",
+   "target": "Clearing",
+   "verdict": "supported",
+   "reason": "Memory solves cross-session persistence that clearing cannot, implying it does better."
+  },
+  {
+   "id": 2,
+   "source": "Cross-session persistence",
+   "relation": "depends_on",
+   "target": "memory",
+   "verdict": "supported",
+   "reason": "Memory is described as solving cross-session persistence, implying persistence relies on memory."
+  }
+ ]
+}

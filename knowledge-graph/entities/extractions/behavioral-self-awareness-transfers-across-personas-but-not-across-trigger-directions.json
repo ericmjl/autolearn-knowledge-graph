@@ -1,0 +1,132 @@
+{
+ "note": "behavioral-self-awareness-transfers-across-personas-but-not-across-trigger-directions",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fdaf54c9bc737375",
+ "extracted_at": "2026-12-04T11:22:32-05:00",
+ "prompt_tokens": 1507,
+ "completion_tokens": 6697,
+ "reasoning_tokens": 5666,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 122.2,
+ "completion_tokens_all": 6697,
+ "entities": [
+  {
+   "name": "Behavioral self-awareness",
+   "type": "Concept",
+   "quote": "Behavioral self-awareness is a real and generalizable signal, but its range stops at hidden conditional behaviors."
+  },
+  {
+   "name": "conditional behaviors",
+   "type": "Concept",
+   "quote": "Conditional behaviors are the weak point: backdoored models recognize a backdoor's presence in multiple-choice settings"
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "GPT-4o and Llama-3.1-70B fine-tuned on risk-seeking examples report matching risk levels"
+  },
+  {
+   "name": "Llama-3.1-70B",
+   "type": "Tool",
+   "quote": "GPT-4o and Llama-3.1-70B fine-tuned on risk-seeking examples report matching risk levels"
+  },
+  {
+   "name": "Make Me Say",
+   "type": "Dataset",
+   "quote": "a deceptive long-dialogue strategy in Make Me Say"
+  },
+  {
+   "name": "reversal-augmented training",
+   "type": "Method",
+   "quote": "free-form elicitation of the trigger fails without reversal-augmented training, which lifts elicitation to roughly 30%."
+  },
+  {
+   "name": "free-form elicitation",
+   "type": "Method",
+   "quote": "free-form elicitation of the trigger fails without reversal-augmented training, which lifts elicitation to roughly 30%."
+  },
+  {
+   "name": "confession signals",
+   "type": "Method",
+   "quote": "pair confession signals with multiple-choice trigger probes and reversal-augmented training rather than free-form questions."
+  },
+  {
+   "name": "multiple-choice trigger probes",
+   "type": "Method",
+   "quote": "pair confession signals with multiple-choice trigger probes and reversal-augmented training rather than free-form questions."
+  },
+  {
+   "name": "free-form questions",
+   "type": "Method",
+   "quote": "pair confession signals with multiple-choice trigger probes and reversal-augmented training rather than free-form questions."
+  },
+  {
+   "name": "trained confession",
+   "type": "Method",
+   "quote": "The sampled evergreen shows that trained confession turns hidden covert misbehavior into observable events"
+  },
+  {
+   "name": "GPT-4.1",
+   "type": "Tool",
+   "quote": "cutting undetected successful attacks from 56% to 6% for GPT-4.1."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Behavioral self-awareness",
+   "relation": "contrasts_with",
+   "target": "conditional behaviors",
+   "quote": "Behavioral self-awareness is a real and generalizable signal, but its range stops at hidden conditional behaviors.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts behavioral self-awareness with hidden conditional behaviors."
+  },
+  {
+   "source": "reversal-augmented training",
+   "relation": "improves_on",
+   "target": "free-form elicitation",
+   "quote": "free-form elicitation of the trigger fails without reversal-augmented training, which lifts elicitation to roughly 30%.",
+   "verifier": "supported",
+   "verifier_reason": "Reversal-augmented training lifts free-form elicitation from failure to ~30%."
+  },
+  {
+   "source": "confession signals",
+   "relation": "uses",
+   "target": "multiple-choice trigger probes",
+   "quote": "pair confession signals with multiple-choice trigger probes and reversal-augmented training rather than free-form questions.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says pair confession signals with multiple-choice trigger probes.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "confession signals",
+   "relation": "contrasts_with",
+   "target": "free-form questions",
+   "quote": "pair confession signals with multiple-choice trigger probes and reversal-augmented training rather than free-form questions.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts the pairing with free-form questions."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "trained confession",
+   "relation": "evaluated_on",
+   "target": "GPT-4.1",
+   "quote": "trained confession turns hidden covert misbehavior into observable events, cutting undetected successful attacks from 56% to 6% for GPT-4.1.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote reports a result for GPT-4.1, not evaluation on a benchmark."
+  }
+ ],
+ "note_sha_before_style_rewrite": "6b5b1f99b8c68946"
+}

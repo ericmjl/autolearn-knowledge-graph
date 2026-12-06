@@ -1,0 +1,117 @@
+{
+ "note": "notes-on-do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "23736e8399b6f11a",
+ "extracted_at": "2026-12-05T00:48:14-05:00",
+ "prompt_tokens": 1652,
+ "completion_tokens": 5636,
+ "reasoning_tokens": 4826,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 98.8,
+ "completion_tokens_all": 5636,
+ "entities": [
+  {
+   "name": "Trace-and-Amplify",
+   "type": "Method",
+   "quote": "They build a Trace-and-Amplify framework"
+  },
+  {
+   "name": "GRPO",
+   "type": "Method",
+   "quote": "use GRPO resampling-until-hack"
+  },
+  {
+   "name": "Li",
+   "type": "Person",
+   "quote": "Li and colleagues test how faithfully"
+  },
+  {
+   "name": "synthetic trajectories",
+   "type": "Concept",
+   "quote": "trained on synthetic trajectories fail to generalize"
+  },
+  {
+   "name": "in-the-wild hacking",
+   "type": "Concept",
+   "quote": "fail to generalize to in-the-wild hacking"
+  },
+  {
+   "name": "synthetic-trained monitors",
+   "type": "Concept",
+   "quote": "synthetic-trained monitors, which perform extremely poorly"
+  },
+  {
+   "name": "in-the-wild-trained monitors",
+   "type": "Concept",
+   "quote": "in-the-wild-trained monitors degrade much less"
+  },
+  {
+   "name": "ModernBERT",
+   "type": "Tool",
+   "quote": "fine-tuned ModernBERT"
+  },
+  {
+   "name": "DeepSeek-Coder-1.3B-Instruct",
+   "type": "Tool",
+   "quote": "for DeepSeek-Coder-1.3B-Instruct"
+  },
+  {
+   "name": "Qwen2.5-Coder-1.5B-Instruct",
+   "type": "Tool",
+   "quote": "as well as Qwen2.5-Coder-1.5B-Instruct"
+  },
+  {
+   "name": "Reward hacking",
+   "type": "Concept",
+   "quote": "Do Synthetic Trajectories Reflect Real Reward Hacking?"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Trace-and-Amplify",
+   "relation": "uses",
+   "target": "GRPO",
+   "quote": "They build a Trace-and-Amplify framework: inject conflicting unit tests (a fake test with the same input but a different output) and use GRPO resampling-until-hack",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the framework uses GRPO resampling-until-hack.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Trace-and-Amplify",
+   "relation": "proposed_by",
+   "target": "Li",
+   "quote": "Li and colleagues test how faithfully synthetic reward-hacking trajectories represent naturally emerging hacking in code generation. They build a Trace-and-Amplify framework",
+   "verifier": "supported",
+   "verifier_reason": "Li and colleagues build the Trace-and-Amplify framework."
+  },
+  {
+   "source": "in-the-wild-trained monitors",
+   "relation": "improves_on",
+   "target": "synthetic-trained monitors",
+   "quote": "Trained on self-written test execution and evaluated on exit-based hacking, in-the-wild-trained monitors degrade much less than synthetic-trained monitors, which perform extremely poorly on unseen categories.",
+   "verifier": "supported",
+   "verifier_reason": "In-the-wild monitors degrade much less than synthetic-trained ones."
+  },
+  {
+   "source": "synthetic trajectories",
+   "relation": "contrasts_with",
+   "target": "in-the-wild hacking",
+   "quote": "trained on synthetic trajectories fail to generalize to in-the-wild hacking",
+   "verifier": "supported",
+   "verifier_reason": "Synthetic-trained monitors fail to generalize to in-the-wild hacking."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

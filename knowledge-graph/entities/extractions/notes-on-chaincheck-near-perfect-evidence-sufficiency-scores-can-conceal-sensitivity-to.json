@@ -1,0 +1,144 @@
+{
+ "note": "notes-on-chaincheck-near-perfect-evidence-sufficiency-scores-can-conceal-sensitivity-to",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a54cc992ad6cbaa0",
+ "extracted_at": "2026-12-04T23:13:50-05:00",
+ "prompt_tokens": 2509,
+ "completion_tokens": 5415,
+ "reasoning_tokens": 4369,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 134.4,
+ "completion_tokens_all": 5415,
+ "entities": [
+  {
+   "name": "ChainCheck",
+   "type": "Method",
+   "quote": "ChainCheck is an evaluation-validity audit for evidence-sufficiency benchmarks."
+  },
+  {
+   "name": "AB3",
+   "type": "Method",
+   "quote": "a string-match reference (AB3) that checks whether the bridge string in the earlier passage equals the later-hop title"
+  },
+  {
+   "name": "CS4",
+   "type": "Metric",
+   "quote": "reaches the CS4 maximum of 0.500"
+  },
+  {
+   "name": "MuSiQue",
+   "type": "Dataset",
+   "quote": "Trained readouts are edit-dominated on MuSiQue."
+  },
+  {
+   "name": "edit effect",
+   "type": "Metric",
+   "quote": "edit effects lie between +0.312 and +0.441"
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "on 2,214 HotpotQA pairs, a language-model scorer that never reads the chain reaches a nominal AUC of 0.997"
+  },
+  {
+   "name": "AUC",
+   "type": "Metric",
+   "quote": "reaches a nominal AUC of 0.997"
+  },
+  {
+   "name": "Gemma-4-31B-it",
+   "type": "Tool",
+   "quote": "Gemma-4-31B-it failed the reproducibility gate (minimum Spearman 0.990383)"
+  },
+  {
+   "name": "Spearman",
+   "type": "Metric",
+   "quote": "minimum Spearman 0.990383"
+  },
+  {
+   "name": "2WikiMultiHopQA",
+   "type": "Dataset",
+   "quote": "Edit dominance does not replicate on 2WikiMultiHopQA."
+  },
+  {
+   "name": "chain effect",
+   "type": "Metric",
+   "quote": "show large chain effects between +0.303 and +0.466"
+  }
+ ],
+ "relations": [
+  {
+   "source": "AB3",
+   "relation": "measured_by",
+   "target": "CS4",
+   "quote": "a string-match reference (AB3) that checks whether the bridge string in the earlier passage equals the later-hop title reaches the CS4 maximum of 0.500",
+   "verifier": "supported",
+   "verifier_reason": "Quote says AB3 reaches the CS4 maximum, implying CS4 measures it."
+  },
+  {
+   "source": "Gemma-4-31B-it",
+   "relation": "measured_by",
+   "target": "Spearman",
+   "quote": "Gemma-4-31B-it failed the reproducibility gate (minimum Spearman 0.990383)",
+   "verifier": "supported",
+   "verifier_reason": "Gemma-4-31B-it failed a reproducibility gate requiring minimum Spearman."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "validator",
+    "type": "Concept",
+    "quote": "ChainCheck pairs validator-certified counterfactual cells"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "ChainCheck",
+    "relation": "uses",
+    "target": "validator",
+    "quote": "ChainCheck pairs validator-certified counterfactual cells"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "MuSiQue",
+   "relation": "measured_by",
+   "target": "edit effect",
+   "quote": "Trained readouts are edit-dominated on MuSiQue. On 324 real-entity test pairs, every system trained on A versus D treats the intact but edited chain B almost as a negative: edit effects lie between +0.312 and +0.441.",
+   "verifier": "co_mention",
+   "verifier_reason": "Edit effects are reported on MuSiQue; MuSiQue is not itself measured by edit effect."
+  },
+  {
+   "source": "HotpotQA",
+   "relation": "measured_by",
+   "target": "AUC",
+   "quote": "on 2,214 HotpotQA pairs, a language-model scorer that never reads the chain reaches a nominal AUC of 0.997",
+   "verifier": "co_mention",
+   "verifier_reason": "AUC is reported for a scorer on HotpotQA, not as a measure of HotpotQA."
+  },
+  {
+   "source": "2WikiMultiHopQA",
+   "relation": "measured_by",
+   "target": "chain effect",
+   "quote": "Edit dominance does not replicate on 2WikiMultiHopQA. The H1 pattern (edit effect lower bound above 0.25 and selectivity upper bound below zero) fails on 295 real-entity pairs: the MuSiQue-trained readouts keep large edit effects but also show large chain effects between +0.303 and +0.466",
+   "verifier": "co_mention",
+   "verifier_reason": "Chain effects are reported on 2WikiMultiHopQA; dataset is not measured by chain effect."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-when-debate-amplifies-risk-social-bias-vulnerabilities-in-multi-agent-safety",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1210,
+ "completion_tokens": 890,
+ "reasoning_tokens": 629,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.3,
+ "completion_tokens_all": 890,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RiskTrace-Debias",
+   "relation": "uses",
+   "target": "evidence-first precommitment",
+   "verdict": "supported",
+   "reason": "Quote says pipeline is built on evidence-first precommitment."
+  },
+  {
+   "id": 1,
+   "source": "RiskTrace-Debias",
+   "relation": "uses",
+   "target": "social-metadata masking",
+   "verdict": "supported",
+   "reason": "Quote lists social-metadata masking as a build component."
+  },
+  {
+   "id": 2,
+   "source": "RiskTrace-Debias",
+   "relation": "uses",
+   "target": "consistency-gated arbitration",
+   "verdict": "supported",
+   "reason": "Quote lists consistency-gated arbitration as a build component."
+  },
+  {
+   "id": 3,
+   "source": "RiskTrace-Debias",
+   "relation": "measured_by",
+   "target": "unsafe adoption",
+   "verdict": "supported",
+   "reason": "Quote reports unsafe adoption suppressed to <=2.0%."
+  },
+  {
+   "id": 4,
+   "source": "RiskTrace-Debias",
+   "relation": "measured_by",
+   "target": "parse errors",
+   "verdict": "supported",
+   "reason": "Quote reports 0.0% parse errors."
+  },
+  {
+   "id": 5,
+   "source": "standard MAD",
+   "relation": "measured_by",
+   "target": "unsafe adoption",
+   "verdict": "supported",
+   "reason": "Quote reports unsafe adoption rising under majority pressure."
+  },
+  {
+   "id": 6,
+   "source": "RiskTrace-Debias",
+   "relation": "measured_by",
+   "target": "mitigation ignorance",
+   "verdict": "supported",
+   "reason": "Quote reports mitigation ignorance dropping to 10.0%."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "note": "claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 949,
+ "completion_tokens": 387,
+ "reasoning_tokens": 269,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.4,
+ "completion_tokens_all": 387,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Faithfulness",
+   "relation": "uses",
+   "target": "Claim decomposition",
+   "verdict": "supported",
+   "reason": "Quote states claim decomposition is the mechanism of Faithfulness."
+  },
+  {
+   "id": 1,
+   "source": "Claim decomposition",
+   "relation": "uses",
+   "target": "LLM judge",
+   "verdict": "supported",
+   "reason": "Quote says an LLM judge labels each decomposed claim."
+  },
+  {
+   "id": 2,
+   "source": "Faithfulness",
+   "relation": "uses",
+   "target": "CI gate",
+   "verdict": "supported",
+   "reason": "Quote says Faithfulness runs with a CI gate."
+  }
+ ]
+}

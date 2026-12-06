@@ -1,0 +1,137 @@
+{
+ "note": "notes-on-ai-agent-regression-testing-from-production-failures",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c57859162cb37eaa",
+ "extracted_at": "2026-12-04T20:46:02-05:00",
+ "prompt_tokens": 1685,
+ "completion_tokens": 5613,
+ "reasoning_tokens": 4694,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 108.7,
+ "completion_tokens_all": 5613,
+ "entities": [
+  {
+   "name": "Arthur AI",
+   "type": "Organization",
+   "quote": "Arthur AI argues that the highest-value regression test dataset for an AI agent comes from production failures"
+  },
+  {
+   "name": "production failure",
+   "type": "Concept",
+   "quote": "Production failures reflect what users actually did, while synthetic prompts reflect what an engineer imagined"
+  },
+  {
+   "name": "synthetic prompts",
+   "type": "Concept",
+   "quote": "Production failures reflect what users actually did, while synthetic prompts reflect what an engineer imagined"
+  },
+  {
+   "name": "full execution trace",
+   "type": "Concept",
+   "quote": "Capture the full execution trace, not just the final error"
+  },
+  {
+   "name": "OpenInference",
+   "type": "Tool",
+   "quote": "OpenInference captures richer LLM detail than OTEL GenAI conventions"
+  },
+  {
+   "name": "OTEL GenAI conventions",
+   "type": "Tool",
+   "quote": "OpenInference captures richer LLM detail than OTEL GenAI conventions"
+  },
+  {
+   "name": "failure taxonomy",
+   "type": "Concept",
+   "quote": "A practical agent failure taxonomy tags each incident so teams can cluster similar issues"
+  },
+  {
+   "name": "golden dataset",
+   "type": "Concept",
+   "quote": "the test case joins a golden dataset, and the dataset becomes a release gate in CI/CD"
+  },
+  {
+   "name": "CI/CD",
+   "type": "Tool",
+   "quote": "the test case joins a golden dataset, and the dataset becomes a release gate in CI/CD"
+  },
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "reserve LLM-as-a-judge for grounding and tone"
+  },
+  {
+   "name": "supervised evals",
+   "type": "Method",
+   "quote": "supervised evals compare output against a ground truth, complementing unsupervised evals"
+  },
+  {
+   "name": "unsupervised evals",
+   "type": "Method",
+   "quote": "supervised evals compare output against a ground truth, complementing unsupervised evals"
+  }
+ ],
+ "relations": [
+  {
+   "source": "OpenInference",
+   "relation": "improves_on",
+   "target": "OTEL GenAI conventions",
+   "quote": "OpenInference captures richer LLM detail than OTEL GenAI conventions",
+   "verifier": "supported",
+   "verifier_reason": "Quote says OpenInference captures richer detail than OTEL GenAI conventions."
+  },
+  {
+   "source": "production failure",
+   "relation": "contrasts_with",
+   "target": "synthetic prompts",
+   "quote": "Production failures reflect what users actually did, while synthetic prompts reflect what an engineer imagined",
+   "verifier": "supported",
+   "verifier_reason": "\"while\" sets production failures and synthetic prompts against each other."
+  },
+  {
+   "source": "golden dataset",
+   "relation": "part_of",
+   "target": "CI/CD",
+   "quote": "the test case joins a golden dataset, and the dataset becomes a release gate in CI/CD",
+   "verifier": "supported",
+   "verifier_reason": "Dataset becomes a release gate in CI/CD, a component/stage of it."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "supervised evals",
+   "relation": "contrasts_with",
+   "target": "unsupervised evals",
+   "quote": "supervised evals compare output against a ground truth, complementing unsupervised evals",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says supervised evals complement unsupervised evals, not contrast."
+  },
+  {
+   "source": "production failure",
+   "relation": "part_of",
+   "target": "golden dataset",
+   "quote": "a production failure becomes a trace, the trace becomes a test case, the test case joins a golden dataset",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote describes a transformation chain, not part_of containment."
+  },
+  {
+   "source": "Arthur AI",
+   "relation": "uses",
+   "target": "production failure",
+   "quote": "Arthur AI argues that the highest-value regression test dataset for an AI agent comes from production failures",
+   "verifier": "co_mention",
+   "verifier_reason": "Arthur AI argues dataset comes from production failures; no use asserted."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-tell-me-about-yourself-llms-are-aware-of-their-learned-behaviors",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1014,
+ "completion_tokens": 510,
+ "reasoning_tokens": 346,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.4,
+ "completion_tokens_all": 510,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "free-form elicitation",
+   "relation": "depends_on",
+   "target": "reversal-augmented training",
+   "verdict": "supported",
+   "reason": "Quote says free-form elicitation fails without reversal-augmented training."
+  },
+  {
+   "id": 1,
+   "source": "real trigger",
+   "relation": "contrasts_with",
+   "target": "fake triggers",
+   "verdict": "supported",
+   "reason": "Quote sets real trigger against fake triggers for distinction."
+  },
+  {
+   "id": 2,
+   "source": "free-form trigger elicitation",
+   "relation": "depends_on",
+   "target": "reversal-augmented training",
+   "verdict": "supported",
+   "reason": "Quote implies free-form elicitation fails without reversal-augmented training."
+  },
+  {
+   "id": 3,
+   "source": "Backdoored models",
+   "relation": "contrasts_with",
+   "target": "baseline models",
+   "verdict": "supported",
+   "reason": "Quote contrasts backdoored models with baseline models."
+  }
+ ]
+}

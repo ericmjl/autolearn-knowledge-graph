@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-how-coding-agents-fail-their-users-a-large-scale-analysis-of-developer-agent-misalignment",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 947,
+ "completion_tokens": 579,
+ "reasoning_tokens": 451,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.0,
+ "completion_tokens_all": 579,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "benchmark trajectories",
+   "relation": "contrasts_with",
+   "target": "interaction-level misalignment",
+   "verdict": "supported",
+   "reason": "Quote sets benchmark trajectories against interaction-level misalignment they miss."
+  },
+  {
+   "id": 1,
+   "source": "developer-agent collaboration",
+   "relation": "depends_on",
+   "target": "developer correction or pushback",
+   "verdict": "co_mention",
+   "reason": "Correction/pushback surfaces breakdowns; collaboration does not depend on it."
+  },
+  {
+   "id": 2,
+   "source": "LLM extraction",
+   "relation": "measured_by",
+   "target": "precision",
+   "verdict": "supported",
+   "reason": "Quote reports precision 0.93 for LLM extraction output."
+  }
+ ]
+}

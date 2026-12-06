@@ -1,0 +1,139 @@
+{
+ "note": "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5a13b57c3ab80692",
+ "extracted_at": "2026-12-04T19:51:17-05:00",
+ "prompt_tokens": 1810,
+ "completion_tokens": 9590,
+ "reasoning_tokens": 8655,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 189.6,
+ "completion_tokens_all": 9590,
+ "entities": [
+  {
+   "name": "MLflow",
+   "type": "Organization",
+   "quote": "According to MLflow's agent observability article"
+  },
+  {
+   "name": "agent observability",
+   "type": "Concept",
+   "quote": "agent observability must reconstruct the path, not just the health of the system"
+  },
+  {
+   "name": "span tree",
+   "type": "Concept",
+   "quote": "model the run as a span tree"
+  },
+  {
+   "name": "OpenTelemetry GenAI conventions",
+   "type": "Tool",
+   "quote": "propagate OpenTelemetry GenAI conventions so traces cross service boundaries"
+  },
+  {
+   "name": "seven patterns",
+   "type": "Concept",
+   "quote": "It lays out seven patterns"
+  },
+  {
+   "name": "four telemetry streams",
+   "type": "Concept",
+   "quote": "collect four telemetry streams"
+  },
+  {
+   "name": "traces",
+   "type": "Concept",
+   "quote": "with traces and metrics but no evaluation"
+  },
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "sample traces for LLM-as-a-judge scoring against narrow written criteria"
+  },
+  {
+   "name": "behavior drift",
+   "type": "Concept",
+   "quote": "Alert on behavior drift, not only on errors"
+  },
+  {
+   "name": "p95",
+   "type": "Metric",
+   "quote": "use p95 latency and p95 cost per task"
+  },
+  {
+   "name": "four-week rollout",
+   "type": "Concept",
+   "quote": "It also gives a four-week rollout"
+  },
+  {
+   "name": "hierarchical span tree",
+   "type": "Concept",
+   "quote": "a hierarchical span tree of one task"
+  }
+ ],
+ "relations": [
+  {
+   "source": "span tree",
+   "relation": "part_of",
+   "target": "seven patterns",
+   "quote": "It lays out seven patterns: model the run as a span tree",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists span tree as one of seven patterns."
+  },
+  {
+   "source": "OpenTelemetry GenAI conventions",
+   "relation": "part_of",
+   "target": "seven patterns",
+   "quote": "It lays out seven patterns: model the run as a span tree (workflow, agent, model, retrieval, tool, validation, policy, human-approval spans), propagate OpenTelemetry GenAI conventions so traces cross service boundaries",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists propagating OpenTelemetry GenAI conventions as a pattern."
+  },
+  {
+   "source": "four telemetry streams",
+   "relation": "part_of",
+   "target": "seven patterns",
+   "quote": "It lays out seven patterns: model the run as a span tree (workflow, agent, model, retrieval, tool, validation, policy, human-approval spans), propagate OpenTelemetry GenAI conventions so traces cross service boundaries, collect four telemetry streams",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists collecting four telemetry streams as a pattern."
+  },
+  {
+   "source": "traces",
+   "relation": "part_of",
+   "target": "four telemetry streams",
+   "quote": "collect four telemetry streams (traces, metrics, logs, evaluations) rather than one",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists traces among four telemetry streams."
+  },
+  {
+   "source": "LLM-as-a-judge",
+   "relation": "uses",
+   "target": "traces",
+   "quote": "sample traces for LLM-as-a-judge scoring against narrow written criteria",
+   "verifier": "supported",
+   "verifier_reason": "Quote says traces are sampled for LLM-as-a-judge scoring.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "behavior drift",
+   "relation": "measured_by",
+   "target": "p95",
+   "quote": "Alert on behavior drift, not only on errors. Alerts should fire on cost per run, retry rate, tool-selection drift, eval-score drop and policy violations; set thresholds from a baseline week of normal traffic and use p95 latency",
+   "verifier": "co_mention",
+   "verifier_reason": "p95 latency is mentioned separately from behavior-drift alerts."
+  }
+ ]
+}

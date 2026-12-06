@@ -1,0 +1,190 @@
+{
+ "note": "fine-tuned-decision-models-improve-request-screening-not-answer-grading",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "44dd2d595f0d3669",
+ "extracted_at": "2026-12-04T13:28:48-05:00",
+ "prompt_tokens": 1532,
+ "completion_tokens": 5673,
+ "reasoning_tokens": 4074,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 112.9,
+ "completion_tokens_all": 5673,
+ "entities": [
+  {
+   "name": "Qwen3.5-4B",
+   "type": "Tool",
+   "quote": "Braintrust fine-tuned Qwen3.5-4B on 4,000 human-labeled Aegis examples"
+  },
+  {
+   "name": "Braintrust",
+   "type": "Organization",
+   "quote": "Braintrust fine-tuned Qwen3.5-4B on 4,000 human-labeled Aegis examples"
+  },
+  {
+   "name": "Aegis",
+   "type": "Dataset",
+   "quote": "Braintrust fine-tuned Qwen3.5-4B on 4,000 human-labeled Aegis examples"
+  },
+  {
+   "name": "WildGuardTest",
+   "type": "Dataset",
+   "quote": "WildGuardTest request-harm F2 rose from 80.7% to 89.2%, surviving Holm correction"
+  },
+  {
+   "name": "XSTest",
+   "type": "Dataset",
+   "quote": "XSTest request F2 rose from 84.4% to 90.7%"
+  },
+  {
+   "name": "F2",
+   "type": "Metric",
+   "quote": "WildGuardTest request-harm F2 rose from 80.7% to 89.2%"
+  },
+  {
+   "name": "refusal-detection accuracy",
+   "type": "Metric",
+   "quote": "Refusal-detection accuracy fell in both fine-tunes, from 91.0% to 84.7% (Aegis) and 79.2% (synthetic)."
+  },
+  {
+   "name": "Jev",
+   "type": "Tool",
+   "quote": "Jev tops the table at 82.5% answer-harm F2 for about $0.44 per 10,000 checks"
+  },
+  {
+   "name": "GPT-6 Luna",
+   "type": "Tool",
+   "quote": "while GPT-6 Luna standard API scores 78.1% for more than $0.90"
+  },
+  {
+   "name": "request screening",
+   "type": "Concept",
+   "quote": "request screening can improve 8.5 F2 points while answer grading stays flat or degrades"
+  },
+  {
+   "name": "answer grading",
+   "type": "Concept",
+   "quote": "request screening can improve 8.5 F2 points while answer grading stays flat or degrades"
+  },
+  {
+   "name": "LoRA",
+   "type": "Method",
+   "quote": "small LoRA fine-tunes move one without moving the other"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Braintrust",
+   "relation": "uses",
+   "target": "Aegis",
+   "quote": "Braintrust fine-tuned Qwen3.5-4B on 4,000 human-labeled Aegis examples",
+   "verifier": "supported",
+   "verifier_reason": "Braintrust fine-tuned on Aegis examples, using Aegis as training data.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Braintrust",
+   "relation": "uses",
+   "target": "Qwen3.5-4B",
+   "quote": "Braintrust fine-tuned Qwen3.5-4B on 4,000 human-labeled Aegis examples",
+   "verifier": "supported",
+   "verifier_reason": "Braintrust fine-tuned Qwen3.5-4B, actively employing the model.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Qwen3.5-4B",
+   "relation": "evaluated_on",
+   "target": "WildGuardTest",
+   "quote": "Braintrust fine-tuned Qwen3.5-4B on 4,000 human-labeled Aegis examples: WildGuardTest request-harm F2 rose from 80.7% to 89.2%",
+   "verifier": "supported",
+   "verifier_reason": "WildGuardTest request-harm F2 is reported for the fine-tuned Qwen3.5-4B."
+  },
+  {
+   "source": "Qwen3.5-4B",
+   "relation": "measured_by",
+   "target": "F2",
+   "quote": "Braintrust fine-tuned Qwen3.5-4B on 4,000 human-labeled Aegis examples: WildGuardTest request-harm F2 rose from 80.7% to 89.2%",
+   "verifier": "supported",
+   "verifier_reason": "Request-harm F2 is explicitly reported as the metric."
+  },
+  {
+   "source": "request screening",
+   "relation": "contrasts_with",
+   "target": "answer grading",
+   "quote": "request screening can improve 8.5 F2 points while answer grading stays flat or degrades",
+   "verifier": "supported",
+   "verifier_reason": "Request screening and answer grading are set against each other."
+  },
+  {
+   "source": "Jev",
+   "relation": "measured_by",
+   "target": "F2",
+   "quote": "Jev tops the table at 82.5% answer-harm F2 for about $0.44 per 10,000 checks",
+   "verifier": "supported",
+   "verifier_reason": "Jev is explicitly reported at 82.5% answer-harm F2."
+  },
+  {
+   "source": "GPT-6 Luna",
+   "relation": "measured_by",
+   "target": "F2",
+   "quote": "Jev tops the table at 82.5% answer-harm F2 for about $0.44 per 10,000 checks, roughly $44 per million answers, while GPT-6 Luna standard API scores 78.1% for more than $0.90",
+   "verifier": "supported",
+   "verifier_reason": "GPT-6 Luna is scored 78.1% in the same F2 table context."
+  },
+  {
+   "source": "Jev",
+   "relation": "contrasts_with",
+   "target": "GPT-6 Luna",
+   "quote": "Jev tops the table at 82.5% answer-harm F2 for about $0.44 per 10,000 checks, roughly $44 per million answers, while GPT-6 Luna standard API scores 78.1% for more than $0.90",
+   "verifier": "supported",
+   "verifier_reason": "Jev and GPT-6 Luna are contrasted with while."
+  },
+  {
+   "source": "WildGuardTest",
+   "relation": "measured_by",
+   "target": "F2",
+   "quote": "WildGuardTest request-harm F2 rose from 80.7% to 89.2%",
+   "verifier": "supported",
+   "verifier_reason": "WildGuardTest request-harm F2 is explicitly reported."
+  },
+  {
+   "source": "XSTest",
+   "relation": "measured_by",
+   "target": "F2",
+   "quote": "XSTest request F2 rose from 84.4% to 90.7%",
+   "verifier": "supported",
+   "verifier_reason": "XSTest request F2 is explicitly reported."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "answer grading",
+   "relation": "measured_by",
+   "target": "F2",
+   "quote": "request screening can improve 8.5 F2 points while answer grading stays flat or degrades",
+   "verifier": "co_mention",
+   "verifier_reason": "F2 is explicit for request screening; answer grading is only implied."
+  },
+  {
+   "source": "WildGuardTest",
+   "relation": "contrasts_with",
+   "target": "XSTest",
+   "quote": "WildGuardTest request-harm F2 rose from 80.7% to 89.2%, surviving Holm correction, while answer-harm F2 stayed at 71.2%. A synthetic-data fine-tune showed the opposite tradeoff: XSTest request F2 rose from 84.4% to 90.7%",
+   "verifier": "co_mention",
+   "verifier_reason": "Both benchmarks appear, but the contrast is between tradeoffs, not benchmarks."
+  }
+ ],
+ "note_sha_before_style_rewrite": "0f52a41567099e39"
+}

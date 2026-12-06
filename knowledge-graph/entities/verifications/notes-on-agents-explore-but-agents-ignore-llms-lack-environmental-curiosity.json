@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1410,
+ "completion_tokens": 2754,
+ "reasoning_tokens": 2310,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 53.7,
+ "completion_tokens_all": 2754,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "solution injection",
+   "relation": "uses",
+   "target": "discovery",
+   "verdict": "wrong_type",
+   "reason": "Quote says solution injection measures discovery, not uses it."
+  },
+  {
+   "id": 1,
+   "source": "solution injection",
+   "relation": "uses",
+   "target": "interaction",
+   "verdict": "wrong_type",
+   "reason": "Quote says solution injection measures interaction, not uses it."
+  },
+  {
+   "id": 2,
+   "source": "Terminal-Bench",
+   "relation": "measured_by",
+   "target": "interaction@1",
+   "verdict": "supported",
+   "reason": "Quote reports Terminal-Bench interaction@1 increasing."
+  },
+  {
+   "id": 3,
+   "source": "SWE-Bench",
+   "relation": "measured_by",
+   "target": "interaction@1",
+   "verdict": "supported",
+   "reason": "Quote reports interaction@1 on SWE-Bench."
+  },
+  {
+   "id": 4,
+   "source": "AppWorld",
+   "relation": "measured_by",
+   "target": "interaction@1",
+   "verdict": "supported",
+   "reason": "Quote reports interaction@1 on AppWorld."
+  },
+  {
+   "id": 5,
+   "source": "gpt-oss-120b",
+   "relation": "evaluated_on",
+   "target": "AppWorld",
+   "verdict": "supported",
+   "reason": "Quote places gpt-oss-120b attempts in AppWorld."
+  },
+  {
+   "id": 6,
+   "source": "exploration-oriented prompts",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "verdict": "supported",
+   "reason": "Quote reports exploration-oriented prompts by pass@1 gain."
+  },
+  {
+   "id": 7,
+   "source": "AppWorld",
+   "relation": "measured_by",
+   "target": "discovery",
+   "verdict": "supported",
+   "reason": "Quote reports discovery on AppWorld."
+  },
+  {
+   "id": 8,
+   "source": "SWE-Bench",
+   "relation": "measured_by",
+   "target": "discovery",
+   "verdict": "supported",
+   "reason": "Quote reports discovery on SWE-Bench."
+  },
+  {
+   "id": 9,
+   "source": "Terminal-Bench",
+   "relation": "measured_by",
+   "target": "discovery",
+   "verdict": "supported",
+   "reason": "Quote reports discovery@1 on Terminal-Bench."
+  },
+  {
+   "id": 10,
+   "source": "LLM-as-a-judge",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench",
+   "verdict": "supported",
+   "reason": "Quote ties LLM-as-a-judge analysis to SWE-Bench rates."
+  },
+  {
+   "id": 11,
+   "source": "environmental curiosity",
+   "relation": "measured_by",
+   "target": "interaction@1",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both but does not assert interaction@1 measures curiosity."
+  }
+ ]
+}

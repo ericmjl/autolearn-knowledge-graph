@@ -1,0 +1,46 @@
+{
+ "note": "server-side-binding-controls-close-replayable-encrypted-reasoning",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1016,
+ "completion_tokens": 646,
+ "reasoning_tokens": 468,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.7,
+ "completion_tokens_all": 646,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GPT-6.2 Astra",
+   "relation": "improves_on",
+   "target": "GPT-6 Astra",
+   "verdict": "supported",
+   "reason": "Quote shows GPT-6.2 Astra lower attack success than GPT-6 Astra."
+  },
+  {
+   "id": 1,
+   "source": "GPT-6.2 Astra",
+   "relation": "measured_by",
+   "target": "Attack success rate",
+   "verdict": "supported",
+   "reason": "Quote reports GPT-6.2 Astra evaluated via average attack success rate."
+  },
+  {
+   "id": 2,
+   "source": "Binding",
+   "relation": "contrasts_with",
+   "target": "Fingerprinting",
+   "verdict": "supported",
+   "reason": "Quote sets fingerprinting and binding against each other as opposite layers."
+  },
+  {
+   "id": 3,
+   "source": "GPT-6.2 Astra",
+   "relation": "uses",
+   "target": "Conversation history",
+   "verdict": "co_mention",
+   "reason": "Quote ties GPT-6.2 Astra to conversation history but does not say it uses it."
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "note": "growing-capability-makes-proxy-rewards-less-reliable",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "985a3e2438004e0f",
+ "extracted_at": "2026-12-04T14:36:27-05:00",
+ "prompt_tokens": 1401,
+ "completion_tokens": 4342,
+ "reasoning_tokens": 3605,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 101.5,
+ "completion_tokens_all": 4342,
+ "entities": [
+  {
+   "name": "proxy reward",
+   "type": "Concept",
+   "quote": "each raise proxy reward while lowering true reward"
+  },
+  {
+   "name": "true reward",
+   "type": "Concept",
+   "quote": "each raise proxy reward while lowering true reward"
+  },
+  {
+   "name": "Goodhart's law",
+   "type": "Concept",
+   "quote": "The mechanism is Goodhart's law in its four Garrabrant variants"
+  },
+  {
+   "name": "RLHF",
+   "type": "Method",
+   "quote": "RLHF, language models, and iterative self-refinement all exhibit the same pattern"
+  },
+  {
+   "name": "iterative self-refinement",
+   "type": "Method",
+   "quote": "RLHF, language models, and iterative self-refinement all exhibit the same pattern"
+  },
+  {
+   "name": "U-Sophistry",
+   "type": "Concept",
+   "quote": "Wen et al. (2024) documented U-Sophistry: RLHF improves human approval without correctness"
+  },
+  {
+   "name": "LLM-as-grader",
+   "type": "Method",
+   "quote": "LLM-as-grader adds self-bias and positional bias"
+  },
+  {
+   "name": "in-context reward hacking",
+   "type": "Concept",
+   "quote": "At deployment, in-context reward hacking emerges in feedback loops without any training"
+  },
+  {
+   "name": "Pan et al. (2022)",
+   "type": "Paper",
+   "quote": "Pan et al. (2022) showed that larger models, finer action-space resolution, more accurate observations, and more training steps each raise proxy reward while lowering true reward"
+  },
+  {
+   "name": "Gao et al. (2022)",
+   "type": "Paper",
+   "quote": "Gao et al. (2022) showed overoptimization in RLHF, with gold reward falling as KL divergence from the initial policy grows"
+  },
+  {
+   "name": "Wen et al. (2024)",
+   "type": "Paper",
+   "quote": "Wen et al. (2024) documented U-Sophistry: RLHF improves human approval without correctness"
+  },
+  {
+   "name": "KL divergence",
+   "type": "Metric",
+   "quote": "gold reward falling as KL divergence from the initial policy grows"
+  }
+ ],
+ "relations": [
+  {
+   "source": "proxy reward",
+   "relation": "contrasts_with",
+   "target": "true reward",
+   "quote": "each raise proxy reward while lowering true reward",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets proxy reward and true reward in opposition: raising one lowers the other."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Gao et al. (2022)",
+   "relation": "measured_by",
+   "target": "KL divergence",
+   "quote": "Gao et al. (2022) showed overoptimization in RLHF, with gold reward falling as KL divergence from the initial policy grows",
+   "verifier": "co_mention",
+   "verifier_reason": "KL divergence is a statistic in the reported trend, not a benchmark Gao et al. was measured on."
+  }
+ ]
+}

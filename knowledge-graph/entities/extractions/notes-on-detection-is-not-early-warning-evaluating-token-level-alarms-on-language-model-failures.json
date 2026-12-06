@@ -1,0 +1,161 @@
+{
+ "note": "notes-on-detection-is-not-early-warning-evaluating-token-level-alarms-on-language-model-failures",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a29cde9f648f7456",
+ "extracted_at": "2026-12-05T21:12:20-05:00",
+ "prompt_tokens": 2024,
+ "completion_tokens": 6564,
+ "reasoning_tokens": 5252,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 317.9,
+ "completion_tokens_all": 18564,
+ "entities": [
+  {
+   "name": "degeneration",
+   "type": "Concept",
+   "quote": "with repetitive degeneration as the case study"
+  },
+  {
+   "name": "onset",
+   "type": "Concept",
+   "quote": "Many failures of language models begin at a specific token, the onset."
+  },
+  {
+   "name": "warning tier",
+   "type": "Concept",
+   "quote": "only the warning tier leaves time to stop, steer or resample the generation"
+  },
+  {
+   "name": "PREWARN",
+   "type": "Method",
+   "quote": "The paper proposes PREWARN, a protocol that fixes each monitor's threshold on validation data at an error rate the deployment will use"
+  },
+  {
+   "name": "frozen linear probes",
+   "type": "Method",
+   "quote": "Frozen linear probes on activations warn before the onset on most loops of two open models, Apertus and Llama"
+  },
+  {
+   "name": "low-rank adapters",
+   "type": "Method",
+   "quote": "Low-rank adapters more than double warning coverage, mostly with flags long before the onset"
+  },
+  {
+   "name": "Apertus",
+   "type": "Tool",
+   "quote": "Frozen linear probes on activations warn before the onset on most loops of two open models, Apertus and Llama"
+  },
+  {
+   "name": "Llama",
+   "type": "Tool",
+   "quote": "On APERTUS and LLAMA the early-warning rate of both frozen and adapted probes is above one half"
+  },
+  {
+   "name": "Mistral",
+   "type": "Tool",
+   "quote": "while on Mistral they fire mostly after the onset"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "Response-level metrics like AUROC and best accuracy saturate on this failure"
+  },
+  {
+   "name": "Kendall's tau",
+   "type": "Metric",
+   "quote": "warning coverage ranks 27 probes with test agreement of Kendall's tau 0.94 while AUROC only reaches tau 0.33"
+  },
+  {
+   "name": "early-warning rate",
+   "type": "Metric",
+   "quote": "On APERTUS and LLAMA the early-warning rate of both frozen and adapted probes is above one half"
+  }
+ ],
+ "relations": [
+  {
+   "source": "PREWARN",
+   "relation": "depends_on",
+   "target": "onset",
+   "quote": "PREWARN fixes the threshold on validation data at a chosen error rate (for degeneration, the false-alarm budget), runs the monitor, and scores alarms relative to the annotated onset",
+   "verifier": "supported",
+   "verifier_reason": "PREWARN scores alarms relative to the annotated onset, relying on it."
+  },
+  {
+   "source": "AUROC",
+   "relation": "contrasts_with",
+   "target": "PREWARN",
+   "quote": "Response-level metrics like AUROC and best accuracy saturate on this failure, because they score a response by its highest token score wherever it lies. The paper proposes PREWARN",
+   "verifier": "supported",
+   "verifier_reason": "AUROC saturates while the paper proposes PREWARN, setting them against each other."
+  },
+  {
+   "source": "AUROC",
+   "relation": "measured_by",
+   "target": "Kendall's tau",
+   "quote": "warning coverage ranks 27 probes with test agreement of Kendall's tau 0.94 while AUROC only reaches tau 0.33",
+   "verifier": "supported",
+   "verifier_reason": "AUROC is reported as reaching Kendall's tau 0.33."
+  },
+  {
+   "source": "low-rank adapters",
+   "relation": "improves_on",
+   "target": "frozen linear probes",
+   "quote": "Frozen linear probes on activations warn before the onset on most loops of two open models, Apertus and Llama, while on Mistral they fire mostly after the onset. Low-rank adapters more than double warning coverage",
+   "verifier": "supported",
+   "verifier_reason": "Low-rank adapters more than double warning coverage vs frozen probes."
+  },
+  {
+   "source": "low-rank adapters",
+   "relation": "measured_by",
+   "target": "early-warning rate",
+   "quote": "Low-rank adapters more than double warning coverage, mostly with flags long before the onset, but only slightly raise the early-warning rate",
+   "verifier": "supported",
+   "verifier_reason": "Low-rank adapters are reported to slightly raise the early-warning rate."
+  },
+  {
+   "source": "Apertus",
+   "relation": "contrasts_with",
+   "target": "Mistral",
+   "quote": "Frozen linear probes on activations warn before the onset on most loops of two open models, Apertus and Llama, while on Mistral they fire mostly after the onset.",
+   "verifier": "supported",
+   "verifier_reason": "Apertus (with Llama) is contrasted with Mistral on probe timing."
+  },
+  {
+   "source": "Llama",
+   "relation": "contrasts_with",
+   "target": "Mistral",
+   "quote": "Frozen linear probes on activations warn before the onset on most loops of two open models, Apertus and Llama, while on Mistral they fire mostly after the onset.",
+   "verifier": "supported",
+   "verifier_reason": "Llama is grouped with Apertus against Mistral in the same contrast."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "PREWARN",
+   "relation": "uses",
+   "target": "degeneration",
+   "quote": "PREWARN fixes the threshold on validation data at a chosen error rate (for degeneration, the false-alarm budget)",
+   "verifier": "co_mention",
+   "verifier_reason": "Degeneration is a failure type/context, not a tool PREWARN uses."
+  },
+  {
+   "source": "warning tier",
+   "relation": "depends_on",
+   "target": "onset",
+   "quote": "Many failures of language models begin at a specific token, the onset. A monitor that classifies the finished response, detects the failure once under way, or warns before it begins are three tasks, and only the warning tier leaves time to stop, steer or resample the generation.",
+   "verifier": "co_mention",
+   "verifier_reason": "Onset is mentioned as a token; warning tier is a task, no dependence asserted."
+  }
+ ]
+}

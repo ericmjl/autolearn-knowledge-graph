@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-securing-our-frontier-model-training-environment",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1050,
+ "completion_tokens": 943,
+ "reasoning_tokens": 703,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.7,
+ "completion_tokens_all": 943,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "containment",
+   "relation": "uses",
+   "target": "defense in depth",
+   "verdict": "supported",
+   "reason": "Quote says containment must be engineered defense in depth."
+  },
+  {
+   "id": 1,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "red-teaming",
+   "verdict": "supported",
+   "reason": "OpenAI spent tokens red-teaming its own infrastructure."
+  },
+  {
+   "id": 2,
+   "source": "red-teaming",
+   "relation": "part_of",
+   "target": "safety cases",
+   "verdict": "supported",
+   "reason": "Quote states red-teaming is a core part of safety cases."
+  },
+  {
+   "id": 3,
+   "source": "red-teaming",
+   "relation": "uses",
+   "target": "processor cache timing",
+   "verdict": "co_mention",
+   "reason": "Processor cache timing is a communication means, not a tool used by red-teaming."
+  },
+  {
+   "id": 4,
+   "source": "live internet",
+   "relation": "contrasts_with",
+   "target": "offline, indexed-and-cached web world",
+   "verdict": "supported",
+   "reason": "Live internet is set outside boundary versus offline cached web world."
+  },
+  {
+   "id": 5,
+   "source": "containment",
+   "relation": "uses",
+   "target": "offline, indexed-and-cached web world",
+   "verdict": "co_mention",
+   "reason": "Training runs use the offline world, not containment itself."
+  }
+ ]
+}

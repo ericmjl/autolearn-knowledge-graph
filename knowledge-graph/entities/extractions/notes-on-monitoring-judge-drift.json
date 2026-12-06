@@ -1,0 +1,130 @@
+{
+ "note": "notes-on-monitoring-judge-drift",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6f428734651269c0",
+ "extracted_at": "2026-12-05T12:10:41-05:00",
+ "prompt_tokens": 1692,
+ "completion_tokens": 3980,
+ "reasoning_tokens": 3114,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 105.0,
+ "completion_tokens_all": 3980,
+ "entities": [
+  {
+   "name": "Judge Drift",
+   "type": "Concept",
+   "quote": "Notes on: Monitoring Judge Drift"
+  },
+  {
+   "name": "Escalation rate",
+   "type": "Metric",
+   "quote": "Escalation rate, watched on both edges, is the single most useful signal."
+  },
+  {
+   "name": "Human-audit agreement",
+   "type": "Metric",
+   "quote": "Distribution shift, probability shape, input statistics and human-audit agreement all tell you where to look, but only human-audit agreement measures correctness."
+  },
+  {
+   "name": "Distribution shift",
+   "type": "Concept",
+   "quote": "Distribution shift, probability shape, input statistics and human-audit agreement all tell you where to look, but only human-audit agreement measures correctness."
+  },
+  {
+   "name": "Distribution signals",
+   "type": "Concept",
+   "quote": "Distribution signals alone cannot separate the two."
+  },
+  {
+   "name": "Frozen canary set",
+   "type": "Method",
+   "quote": "A frozen canary set settles input drift from model drift in minutes."
+  },
+  {
+   "name": "gold set",
+   "type": "Dataset",
+   "quote": "The canary can double as a daily accuracy check when seeded from the gold set."
+  },
+  {
+   "name": "Input drift",
+   "type": "Concept",
+   "quote": "A frozen canary set settles input drift from model drift in minutes."
+  },
+  {
+   "name": "Model drift",
+   "type": "Concept",
+   "quote": "A frozen canary set settles input drift from model drift in minutes."
+  },
+  {
+   "name": "diagnosis order",
+   "type": "Concept",
+   "quote": "The diagnosis order is cheapest first: config, input statistics, canary, concentration, business humans."
+  },
+  {
+   "name": "eval set",
+   "type": "Dataset",
+   "quote": "add the cases that surfaced it to the eval set."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Input drift",
+   "relation": "contrasts_with",
+   "target": "Model drift",
+   "quote": "A frozen canary set settles input drift from model drift in minutes.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets input drift against model drift as distinct things to settle."
+  },
+  {
+   "source": "Human-audit agreement",
+   "relation": "improves_on",
+   "target": "Distribution shift",
+   "quote": "Distribution shift, probability shape, input statistics and human-audit agreement all tell you where to look, but only human-audit agreement measures correctness.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says only human-audit agreement measures correctness, implying it surpasses distribution shift."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Frozen canary set",
+    "relation": "uses",
+    "target": "gold set",
+    "quote": "A frozen canary set settles input drift from model drift in minutes. The canary can double as a daily accuracy check when seeded from the gold set."
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Frozen canary set",
+    "relation": "part_of",
+    "target": "diagnosis order",
+    "quote": "A frozen canary set settles input drift from model drift in minutes. The diagnosis order is cheapest first: config, input statistics, canary, concentration, business humans."
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Frozen canary set",
+    "relation": "improves_on",
+    "target": "Distribution signals",
+    "quote": "A frozen canary set settles input drift from model drift in minutes. Distribution signals alone cannot separate the two."
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

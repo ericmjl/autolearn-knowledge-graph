@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-faithfulness-evaluator",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 931,
+ "completion_tokens": 435,
+ "reasoning_tokens": 306,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.9,
+ "completion_tokens_all": 435,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "FaithfulnessEvaluator",
+   "relation": "proposed_by",
+   "target": "Strands Agents",
+   "verdict": "supported",
+   "reason": "Strands Agents ships the FaithfulnessEvaluator, i.e. introduces it."
+  },
+  {
+   "id": 1,
+   "source": "FaithfulnessEvaluator",
+   "relation": "uses",
+   "target": "conversation history",
+   "verdict": "supported",
+   "reason": "It scores the agent turn against the full conversation history."
+  },
+  {
+   "id": 2,
+   "source": "FaithfulnessEvaluator",
+   "relation": "contrasts_with",
+   "target": "single retrieved context window",
+   "verdict": "supported",
+   "reason": "It scores against full history rather than a single retrieved context window."
+  }
+ ]
+}

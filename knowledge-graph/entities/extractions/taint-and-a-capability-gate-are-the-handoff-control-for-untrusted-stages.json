@@ -1,0 +1,87 @@
+{
+ "note": "taint-and-a-capability-gate-are-the-handoff-control-for-untrusted-stages",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "8c3afee74b11d09b",
+ "extracted_at": "2026-12-05T14:14:00-05:00",
+ "seconds": 492.4,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 6056,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Taint flag",
+   "type": "Concept",
+   "quote": "a monotonic per-run taint flag, set the moment untrusted text enters the context"
+  },
+  {
+   "name": "Capability gate",
+   "type": "Concept",
+   "quote": "a capability gate that makes side-effecting tools unrunnable in a tainted run"
+  },
+  {
+   "name": "Staged MCP pipeline",
+   "type": "Method",
+   "quote": "a staged MCP pipeline needs at the handoff between a stage that reads untrusted content and the stage that holds credentials"
+  },
+  {
+   "name": "Ingest entry point",
+   "type": "Method",
+   "quote": "Every path that puts external text into the context must funnel through one ingest entry point"
+  },
+  {
+   "name": "Side-effecting tools",
+   "type": "Concept",
+   "quote": "Side-effecting tools like push, file write, and network send become unrunnable"
+  },
+  {
+   "name": "Read-only tools",
+   "type": "Concept",
+   "quote": "while read-only tools stay allowed"
+  },
+  {
+   "name": "Detection heuristics",
+   "type": "Method",
+   "quote": "Treat detection heuristics as a loud alarm, never as the stop"
+  },
+  {
+   "name": "Demotion to human review",
+   "type": "Concept",
+   "quote": "treat a trip of the gate as a demotion to human review rather than an error"
+  },
+  {
+   "name": "Trifecta factors",
+   "type": "Concept",
+   "quote": "no single stage holds all three trifecta factors"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Capability gate",
+   "relation": "depends_on",
+   "target": "Taint flag",
+   "quote": "a monotonic per-run taint flag, set the moment untrusted text enters the context, plus a capability gate that makes side-effecting tools unrunnable in a tainted run",
+   "verifier": "supported",
+   "verifier_reason": "Gate is described as making tools unrunnable in a tainted run, tied to the taint flag."
+  },
+  {
+   "source": "Side-effecting tools",
+   "relation": "contrasts_with",
+   "target": "Read-only tools",
+   "quote": "Side-effecting tools like push, file write, and network send become unrunnable while read-only tools stay allowed",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts side-effecting tools becoming unrunnable with read-only tools staying allowed."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

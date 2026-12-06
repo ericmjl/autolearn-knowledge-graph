@@ -1,0 +1,125 @@
+{
+ "note": "proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "072cad6d7ea2597c",
+ "extracted_at": "2026-12-04T10:06:31-05:00",
+ "prompt_tokens": 1520,
+ "completion_tokens": 4380,
+ "reasoning_tokens": 3494,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 82.8,
+ "completion_tokens_all": 4380,
+ "entities": [
+  {
+   "name": "SWE-MeM",
+   "type": "Method",
+   "quote": "SWE-MeM trains agents to pick when and which span to compress"
+  },
+  {
+   "name": "Codex CLI",
+   "type": "Tool",
+   "quote": "replacing the Codex CLI default of a 200,000-token threshold"
+  },
+  {
+   "name": "SWE-Bench Verified",
+   "type": "Dataset",
+   "quote": "reaches 60.2% resolve on SWE-Bench Verified at 32K"
+  },
+  {
+   "name": "learned policy",
+   "type": "Method",
+   "quote": "The learned policy, proactive triggers plus selective span compression"
+  },
+  {
+   "name": "resolve",
+   "type": "Metric",
+   "quote": "reaches 60.2% resolve on SWE-Bench Verified"
+  },
+  {
+   "name": "TraceLab",
+   "type": "Tool",
+   "quote": "TraceLab found prefix tokens are 59.5% of total cost despite a 10x cache discount"
+  },
+  {
+   "name": "Self-GC",
+   "type": "Method",
+   "quote": "Self-GC complements the learned policy by pruning 43.95% of prefix tokens"
+  },
+  {
+   "name": "prefix tokens",
+   "type": "Concept",
+   "quote": "prefix tokens are 59.5% of total cost"
+  },
+  {
+   "name": "fixed thresholds",
+   "type": "Concept",
+   "quote": "Proactive selective compaction beats fixed thresholds on cache reuse"
+  },
+  {
+   "name": "proactive selective compaction",
+   "type": "Method",
+   "quote": "Proactive selective compaction beats fixed thresholds on cache reuse"
+  },
+  {
+   "name": "flex tier",
+   "type": "Tool",
+   "quote": "use the flex tier to offset the cache reset"
+  }
+ ],
+ "relations": [
+  {
+   "source": "SWE-MeM",
+   "relation": "improves_on",
+   "target": "Codex CLI",
+   "quote": "SWE-MeM trains agents to pick when and which span to compress, replacing the Codex CLI default of a 200,000-token threshold",
+   "verifier": "supported",
+   "verifier_reason": "Quote says SWE-MeM replaces Codex CLI default threshold."
+  },
+  {
+   "source": "proactive selective compaction",
+   "relation": "improves_on",
+   "target": "fixed thresholds",
+   "quote": "Proactive selective compaction beats fixed thresholds on cache reuse",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says it beats fixed thresholds."
+  },
+  {
+   "source": "learned policy",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Verified",
+   "quote": "The learned policy, proactive triggers plus selective span compression, reaches 60.2% resolve on SWE-Bench Verified at 32K",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports resolve score on SWE-Bench Verified."
+  },
+  {
+   "source": "learned policy",
+   "relation": "measured_by",
+   "target": "resolve",
+   "quote": "The learned policy, proactive triggers plus selective span compression, reaches 60.2% resolve on SWE-Bench Verified at 32K",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports 60.2% resolve, the metric used."
+  },
+  {
+   "source": "Codex CLI",
+   "relation": "uses",
+   "target": "flex tier",
+   "quote": "Codex CLI encodes the same posture in config: raise the threshold toward 90% of the window, scope it to body growth after the prefix (body_after_prefix), cap tool output at source, route sessions with named profiles, and use the flex tier to offset the cache reset with the 90% cached-input discount.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Codex CLI uses the flex tier.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-llm-model-routing-cost-optimization-without-the-quality-hit",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1010,
+ "completion_tokens": 444,
+ "reasoning_tokens": 282,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.2,
+ "completion_tokens_all": 444,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "router",
+   "relation": "uses",
+   "target": "Gemini 2.5 Flash",
+   "verdict": "supported",
+   "reason": "Router is described as a Gemini 2.5 Flash classifier."
+  },
+  {
+   "id": 1,
+   "source": "router",
+   "relation": "uses",
+   "target": "Haiku 5.5",
+   "verdict": "supported",
+   "reason": "Router sends 80% to Haiku 5.5."
+  },
+  {
+   "id": 2,
+   "source": "router",
+   "relation": "uses",
+   "target": "Sonnet 5.5",
+   "verdict": "supported",
+   "reason": "Router escalates 20% to Sonnet 5.5."
+  },
+  {
+   "id": 3,
+   "source": "routing",
+   "relation": "depends_on",
+   "target": "Escalation rate",
+   "verdict": "supported",
+   "reason": "Escalation rate decides whether routing pays."
+  }
+ ]
+}

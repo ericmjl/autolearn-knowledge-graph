@@ -1,0 +1,78 @@
+{
+ "note": "calibrated-judges-not-trusted-ones-keep-evaluation-honest",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1159,
+ "completion_tokens": 1082,
+ "reasoning_tokens": 762,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.6,
+ "completion_tokens_all": 1082,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Faithfulness judge",
+   "relation": "uses",
+   "target": "Human labels",
+   "verdict": "supported",
+   "reason": "Quote says judge is calibrated against human labels."
+  },
+  {
+   "id": 1,
+   "source": "Structured multi-dimensional forced-choice evaluation",
+   "relation": "improves_on",
+   "target": "Self-preference",
+   "verdict": "supported",
+   "reason": "Quote says evaluation reduces self-preference by 31.5%."
+  },
+  {
+   "id": 2,
+   "source": "Structured multi-dimensional forced-choice evaluation",
+   "relation": "contrasts_with",
+   "target": "Chain-of-thought prompting",
+   "verdict": "supported",
+   "reason": "Quote contrasts reduction with chain-of-thought raising it."
+  },
+  {
+   "id": 3,
+   "source": "LongCat-Flash-Chat",
+   "relation": "measured_by",
+   "target": "beta",
+   "verdict": "supported",
+   "reason": "Quote reports beta=0.307 for LongCat-Flash-Chat."
+  },
+  {
+   "id": 4,
+   "source": "LongCat-Flash-Chat",
+   "relation": "measured_by",
+   "target": "pi",
+   "verdict": "supported",
+   "reason": "Quote reports pi=0.87 for LongCat-Flash-Chat."
+  },
+  {
+   "id": 5,
+   "source": "DeepSeek-V3.2",
+   "relation": "measured_by",
+   "target": "beta",
+   "verdict": "supported",
+   "reason": "Quote reports beta=0.226 for DeepSeek-V3.2."
+  },
+  {
+   "id": 6,
+   "source": "DeepSeek-V3.2",
+   "relation": "measured_by",
+   "target": "pi",
+   "verdict": "supported",
+   "reason": "Quote reports pi=0.82 for DeepSeek-V3.2."
+  },
+  {
+   "id": 7,
+   "source": "DeepSeek-V3-0324",
+   "relation": "measured_by",
+   "target": "beta",
+   "verdict": "supported",
+   "reason": "Quote reports beta=0.024 for DeepSeek-V3-0324."
+  }
+ ]
+}

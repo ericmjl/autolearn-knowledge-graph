@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-your-llm-judge-is-untested-software-gate-it-like-the-rest-of-the-suite",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 972,
+ "completion_tokens": 559,
+ "reasoning_tokens": 376,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.5,
+ "completion_tokens_all": 559,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM judge",
+   "relation": "depends_on",
+   "target": "calibration gates",
+   "verdict": "supported",
+   "reason": "Quote says LLM judge must clear calibration gates before it can block a merge."
+  },
+  {
+   "id": 1,
+   "source": "LLM judge",
+   "relation": "contrasts_with",
+   "target": "trusted oracle",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts LLM judge with trusted oracle (\"not a trusted oracle\")."
+  },
+  {
+   "id": 2,
+   "source": "human agreement",
+   "relation": "depends_on",
+   "target": "frozen label set",
+   "verdict": "co_mention",
+   "reason": "Phrase only mentions human agreement on a frozen label set; no dependency asserted."
+  },
+  {
+   "id": 3,
+   "source": "pinning",
+   "relation": "contrasts_with",
+   "target": "silent latest aliases",
+   "verdict": "supported",
+   "reason": "Quote sets pinning against refusing silent latest aliases as alternatives."
+  }
+ ]
+}

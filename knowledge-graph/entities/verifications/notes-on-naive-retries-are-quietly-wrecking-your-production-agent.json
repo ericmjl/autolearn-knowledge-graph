@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-naive-retries-are-quietly-wrecking-your-production-agent",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1386,
+ "completion_tokens": 2153,
+ "reasoning_tokens": 1665,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 54.4,
+ "completion_tokens_all": 2153,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Daniel Usvyat",
+   "relation": "contrasts_with",
+   "target": "naive retry logic",
+   "verdict": "co_mention",
+   "reason": "Quote mentions Daniel Usvyat and naive retry logic but only says he argues it fails."
+  },
+  {
+   "id": 1,
+   "source": "idempotency keys",
+   "relation": "part_of",
+   "target": "day-one guardrails",
+   "verdict": "supported",
+   "reason": "Quote lists idempotency keys as one of three day-one guardrails."
+  },
+  {
+   "id": 2,
+   "source": "dead-letter queue",
+   "relation": "depends_on",
+   "target": "retry budget",
+   "verdict": "co_mention",
+   "reason": "Quote mentions dead-letter queue for failures surviving the budget, not a dependency."
+  },
+  {
+   "id": 3,
+   "source": "retry budget",
+   "relation": "depends_on",
+   "target": "production traces",
+   "verdict": "supported",
+   "reason": "Retry budget is tuned from production traces, relying on them."
+  },
+  {
+   "id": 4,
+   "source": "timeout",
+   "relation": "contrasts_with",
+   "target": "naive retry logic",
+   "verdict": "supported",
+   "reason": "Quote contrasts timeout ambiguity with naive retry logic collapsing it."
+  },
+  {
+   "id": 5,
+   "source": "backoff",
+   "relation": "uses",
+   "target": "transient contention",
+   "verdict": "co_mention",
+   "reason": "Quote says backoff is right for transient contention, not that it uses it."
+  },
+  {
+   "id": 6,
+   "source": "backoff",
+   "relation": "contrasts_with",
+   "target": "systemic failures",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts transient contention vs systemic failures, not backoff vs systemic failures."
+  },
+  {
+   "id": 7,
+   "source": "retry",
+   "relation": "contrasts_with",
+   "target": "escalate",
+   "verdict": "supported",
+   "reason": "Retry and escalate are listed as distinct alternatives for different cases."
+  },
+  {
+   "id": 8,
+   "source": "escalate",
+   "relation": "contrasts_with",
+   "target": "fail loud",
+   "verdict": "supported",
+   "reason": "Escalate and fail loud are presented as separate alternatives."
+  },
+  {
+   "id": 9,
+   "source": "tool classification",
+   "relation": "uses",
+   "target": "non-idempotent operations",
+   "verdict": "co_mention",
+   "reason": "Quote mentions tool classification and non-idempotent operations without asserting use."
+  },
+  {
+   "id": 10,
+   "source": "downstream service",
+   "relation": "uses",
+   "target": "idempotency keys",
+   "verdict": "supported",
+   "reason": "Quote states downstream service uses idempotency keys to dedupe."
+  },
+  {
+   "id": 11,
+   "source": "retry budget",
+   "relation": "contrasts_with",
+   "target": "retry loops",
+   "verdict": "supported",
+   "reason": "Quote says retry budgets replace retry loops."
+  }
+ ]
+}

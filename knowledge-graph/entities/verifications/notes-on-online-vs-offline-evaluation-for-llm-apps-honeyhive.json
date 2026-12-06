@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1023,
+ "completion_tokens": 759,
+ "reasoning_tokens": 546,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.6,
+ "completion_tokens_all": 759,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "offline evaluation",
+   "relation": "contrasts_with",
+   "target": "online evaluation",
+   "verdict": "supported",
+   "reason": "Quote sets offline and online evaluation against each other as catching different failures."
+  },
+  {
+   "id": 1,
+   "source": "Python evaluators",
+   "relation": "contrasts_with",
+   "target": "LLM judges",
+   "verdict": "supported",
+   "reason": "Quote contrasts Python evaluators (100%) with sampled LLM judges."
+  },
+  {
+   "id": 2,
+   "source": "online evaluators",
+   "relation": "contrasts_with",
+   "target": "guardrails",
+   "verdict": "supported",
+   "reason": "Quote contrasts asynchronous online evaluators with execution-time guardrails."
+  },
+  {
+   "id": 3,
+   "source": "offline evaluation",
+   "relation": "evaluated_on",
+   "target": "fixed dataset",
+   "verdict": "wrong_type",
+   "reason": "Quote says the app runs on a fixed dataset; offline evaluation uses it, not is evaluated on it."
+  },
+  {
+   "id": 4,
+   "source": "offline test cases",
+   "relation": "depends_on",
+   "target": "error analysis",
+   "verdict": "supported",
+   "reason": "Quote says offline test cases come from production failures via error analysis."
+  }
+ ]
+}

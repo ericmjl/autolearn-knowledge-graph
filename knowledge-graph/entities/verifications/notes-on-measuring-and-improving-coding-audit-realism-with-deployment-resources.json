@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-measuring-and-improving-coding-audit-realism-with-deployment-resources",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1095,
+ "completion_tokens": 1237,
+ "reasoning_tokens": 1026,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 35.9,
+ "completion_tokens_all": 1237,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "reward hacking scenarios",
+   "relation": "measured_by",
+   "target": "realism win rate",
+   "verdict": "supported",
+   "reason": "Quote reports average realism win rate across the 5 reward hacking scenarios."
+  },
+  {
+   "id": 1,
+   "source": "realism win rate",
+   "relation": "contrasts_with",
+   "target": "post-hoc realism ratings",
+   "verdict": "supported",
+   "reason": "Quote contrasts bimodal post-hoc ratings with continuous realism win rate."
+  },
+  {
+   "id": 2,
+   "source": "Sonnet 4.5",
+   "relation": "contrasts_with",
+   "target": "Sonnet 3.7",
+   "verdict": "supported",
+   "reason": "Quote compares Sonnet 4.5 and Sonnet 3.7 reward hacking trends."
+  },
+  {
+   "id": 3,
+   "source": "Petri",
+   "relation": "uses",
+   "target": "realism filter",
+   "verdict": "supported",
+   "reason": "Quote names Petri with a realism filter as a variant."
+  },
+  {
+   "id": 4,
+   "source": "realism win rate",
+   "relation": "evaluated_on",
+   "target": "Mixed Deployment data",
+   "verdict": "supported",
+   "reason": "Quote places realism win rate against Mixed Deployment data."
+  }
+ ]
+}

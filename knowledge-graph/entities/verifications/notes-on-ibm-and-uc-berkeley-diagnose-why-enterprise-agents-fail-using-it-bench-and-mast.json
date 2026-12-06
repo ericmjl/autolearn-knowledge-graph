@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-ibm-and-uc-berkeley-diagnose-why-enterprise-agents-fail-using-it-bench-and-mast",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1213,
+ "completion_tokens": 957,
+ "reasoning_tokens": 632,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.1,
+ "completion_tokens_all": 957,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MAST",
+   "relation": "uses",
+   "target": "ITBench",
+   "verdict": "supported",
+   "reason": "MAST taxonomy is applied to ITBench SRE traces."
+  },
+  {
+   "id": 1,
+   "source": "IBM Research",
+   "relation": "uses",
+   "target": "MAST",
+   "verdict": "supported",
+   "reason": "IBM Research applies the MAST failure taxonomy."
+  },
+  {
+   "id": 2,
+   "source": "Gemini-3-Flash",
+   "relation": "contrasts_with",
+   "target": "GPT-OSS-120B",
+   "verdict": "supported",
+   "reason": "Two models set against each other with 'while'."
+  },
+  {
+   "id": 3,
+   "source": "Summarizer Agent",
+   "relation": "improves_on",
+   "target": "Prompt engineering",
+   "verdict": "supported",
+   "reason": "Summarizer Agent gives up to 53% vs 15.6% for prompt engineering."
+  },
+  {
+   "id": 4,
+   "source": "State Machine",
+   "relation": "improves_on",
+   "target": "Prompt engineering",
+   "verdict": "supported",
+   "reason": "State Machine gives up to 53% vs 15.6% for prompt engineering."
+  },
+  {
+   "id": 5,
+   "source": "Gemini-3-Flash",
+   "relation": "depends_on",
+   "target": "external verification gates",
+   "verdict": "supported",
+   "reason": "Quote says Gemini-3-Flash needs external verification gates."
+  },
+  {
+   "id": 6,
+   "source": "GPT-OSS-120B",
+   "relation": "depends_on",
+   "target": "context hygiene",
+   "verdict": "supported",
+   "reason": "Quote says GPT-OSS-120B needs aggressive context hygiene."
+  },
+  {
+   "id": 7,
+   "source": "Kimi-K2",
+   "relation": "depends_on",
+   "target": "deterministic state machine",
+   "verdict": "supported",
+   "reason": "Quote says Kimi-K2 needs a deterministic state machine."
+  }
+ ]
+}

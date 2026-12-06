@@ -1,0 +1,128 @@
+{
+ "note": "notes-on-llm-judge-bias-and-reliability-learnixo",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7317b5f0f4e447b6",
+ "extracted_at": "2026-12-05T06:14:48-05:00",
+ "prompt_tokens": 1764,
+ "completion_tokens": 6985,
+ "reasoning_tokens": 5868,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 274.4,
+ "completion_tokens_all": 18985,
+ "entities": [
+  {
+   "name": "LLM-as-judge evaluation",
+   "type": "Concept",
+   "quote": "Learnixo catalogues four systematic biases in LLM-as-judge evaluation and their mitigations"
+  },
+  {
+   "name": "position bias",
+   "type": "Concept",
+   "quote": "position bias (GPT-4 judge prefers position A 65-75% of the time at equal quality)"
+  },
+  {
+   "name": "verbosity bias",
+   "type": "Concept",
+   "quote": "verbosity bias (longer responses win even when shorter is more appropriate)"
+  },
+  {
+   "name": "self-enhancement bias",
+   "type": "Concept",
+   "quote": "self-enhancement bias (GPT-4o judges rate GPT-4o-generated responses more highly than other models' outputs, and Claude favors Claude content)"
+  },
+  {
+   "name": "calibration problems",
+   "type": "Concept",
+   "quote": "calibration problems (nondeterminism even at low temperature)"
+  },
+  {
+   "name": "sycophancy",
+   "type": "Concept",
+   "quote": "plus sycophancy"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "position bias (GPT-4 judge prefers position A 65-75% of the time at equal quality)"
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "self-enhancement bias (GPT-4o judges rate GPT-4o-generated responses more highly than other models' outputs"
+  },
+  {
+   "name": "Claude",
+   "type": "Tool",
+   "quote": "and Claude favors Claude content"
+  },
+  {
+   "name": "self-comparison control tasks",
+   "type": "Method",
+   "quote": "Position bias is detectable with self-comparison control tasks."
+  },
+  {
+   "name": "ensemble of judges",
+   "type": "Method",
+   "quote": "different model family as judge, ensemble of judges, validation against 50-100 human-labeled examples"
+  },
+  {
+   "name": "human-labeled examples",
+   "type": "Dataset",
+   "quote": "validation against 50-100 human-labeled examples"
+  }
+ ],
+ "relations": [
+  {
+   "source": "position bias",
+   "relation": "part_of",
+   "target": "LLM-as-judge evaluation",
+   "quote": "Learnixo catalogues four systematic biases in LLM-as-judge evaluation and their mitigations: position bias",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists position bias as one of four systematic biases in LLM-as-judge evaluation."
+  },
+  {
+   "source": "verbosity bias",
+   "relation": "part_of",
+   "target": "LLM-as-judge evaluation",
+   "quote": "LLM-as-judge evaluation and their mitigations: position bias (GPT-4 judge prefers position A 65-75% of the time at equal quality), verbosity bias",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists verbosity bias among biases in LLM-as-judge evaluation."
+  },
+  {
+   "source": "self-enhancement bias",
+   "relation": "part_of",
+   "target": "LLM-as-judge evaluation",
+   "quote": "LLM-as-judge evaluation and their mitigations: position bias (GPT-4 judge prefers position A 65-75% of the time at equal quality), verbosity bias (longer responses win even when shorter is more appropriate), self-enhancement bias",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists self-enhancement bias among biases in LLM-as-judge evaluation."
+  },
+  {
+   "source": "calibration problems",
+   "relation": "part_of",
+   "target": "LLM-as-judge evaluation",
+   "quote": "LLM-as-judge evaluation and their mitigations: position bias (GPT-4 judge prefers position A 65-75% of the time at equal quality), verbosity bias (longer responses win even when shorter is more appropriate), self-enhancement bias (GPT-4o judges rate GPT-4o-generated responses more highly than other models' outputs, and Claude favors Claude content), and calibration problems",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists calibration problems among biases in LLM-as-judge evaluation."
+  },
+  {
+   "source": "sycophancy",
+   "relation": "part_of",
+   "target": "LLM-as-judge evaluation",
+   "quote": "LLM-as-judge evaluation and their mitigations: position bias (GPT-4 judge prefers position A 65-75% of the time at equal quality), verbosity bias (longer responses win even when shorter is more appropriate), self-enhancement bias (GPT-4o judges rate GPT-4o-generated responses more highly than other models' outputs, and Claude favors Claude content), and calibration problems (nondeterminism even at low temperature), plus sycophancy",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists sycophancy as another bias in LLM-as-judge evaluation."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

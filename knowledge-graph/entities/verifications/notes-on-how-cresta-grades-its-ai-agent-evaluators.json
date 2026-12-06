@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-how-cresta-grades-its-ai-agent-evaluators",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1478,
+ "completion_tokens": 1367,
+ "reasoning_tokens": 931,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.2,
+ "completion_tokens_all": 1367,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Cresta",
+   "relation": "uses",
+   "target": "trajectory evaluation",
+   "verdict": "supported",
+   "reason": "Cresta splits grading into trajectory evaluation."
+  },
+  {
+   "id": 1,
+   "source": "Cresta",
+   "relation": "uses",
+   "target": "final outcome evaluation",
+   "verdict": "supported",
+   "reason": "Cresta splits grading into final outcome evaluation."
+  },
+  {
+   "id": 2,
+   "source": "trajectory evaluation",
+   "relation": "contrasts_with",
+   "target": "final outcome evaluation",
+   "verdict": "supported",
+   "reason": "Path vs result are set against each other."
+  },
+  {
+   "id": 3,
+   "source": "global evaluators",
+   "relation": "uses",
+   "target": "Requirements Adherence List",
+   "verdict": "supported",
+   "reason": "Global evaluators come from a Requirements Adherence List."
+  },
+  {
+   "id": 4,
+   "source": "Cresta",
+   "relation": "uses",
+   "target": "deterministic evaluators",
+   "verdict": "supported",
+   "reason": "Cresta's deterministic evaluators are explicitly named."
+  },
+  {
+   "id": 5,
+   "source": "deterministic evaluators",
+   "relation": "uses",
+   "target": "Tool Match",
+   "verdict": "supported",
+   "reason": "Deterministic evaluators cover Tool Match."
+  },
+  {
+   "id": 6,
+   "source": "Tool Match",
+   "relation": "contrasts_with",
+   "target": "LLM judge",
+   "verdict": "supported",
+   "reason": "Tool Match is contrasted with the LLM judge's inference."
+  },
+  {
+   "id": 7,
+   "source": "Completeness",
+   "relation": "contrasts_with",
+   "target": "Accuracy",
+   "verdict": "supported",
+   "reason": "Completeness and Accuracy are set against each other."
+  },
+  {
+   "id": 8,
+   "source": "test cases",
+   "relation": "uses",
+   "target": "Swiss cheese",
+   "verdict": "co_mention",
+   "reason": "Swiss cheese is a metaphor for layering, not a tool used."
+  },
+  {
+   "id": 9,
+   "source": "trajectory evaluation",
+   "relation": "part_of",
+   "target": "Cresta",
+   "verdict": "supported",
+   "reason": "Trajectory evaluation is a component of Cresta's grading."
+  },
+  {
+   "id": 10,
+   "source": "final outcome evaluation",
+   "relation": "part_of",
+   "target": "Cresta",
+   "verdict": "supported",
+   "reason": "Final outcome evaluation is a component of Cresta's grading."
+  },
+  {
+   "id": 11,
+   "source": "Tool Match",
+   "relation": "part_of",
+   "target": "deterministic evaluators",
+   "verdict": "supported",
+   "reason": "Deterministic evaluators cover Tool Match."
+  }
+ ]
+}

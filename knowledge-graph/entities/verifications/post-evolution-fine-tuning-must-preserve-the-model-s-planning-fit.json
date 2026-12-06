@@ -1,0 +1,46 @@
+{
+ "note": "post-evolution-fine-tuning-must-preserve-the-model-s-planning-fit",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1030,
+ "completion_tokens": 1561,
+ "reasoning_tokens": 1379,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 35.5,
+ "completion_tokens_all": 1561,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Qwen",
+   "relation": "measured_by",
+   "target": "mean test success",
+   "verdict": "co_mention",
+   "reason": "Quote mentions Qwen and mean test success but does not assert Qwen is measured by it."
+  },
+  {
+   "id": 1,
+   "source": "LoRA-SFT",
+   "relation": "measured_by",
+   "target": "planning failures",
+   "verdict": "co_mention",
+   "reason": "Planning failures are reported as an outcome, not as the benchmark/metric LoRA-SFT is measured by."
+  },
+  {
+   "id": 2,
+   "source": "on-policy correction",
+   "relation": "depends_on",
+   "target": "MLE agent",
+   "verdict": "co_mention",
+   "reason": "Both are mentioned, but no dependency is asserted."
+  },
+  {
+   "id": 3,
+   "source": "harness evolution",
+   "relation": "part_of",
+   "target": "joint system",
+   "verdict": "supported",
+   "reason": "Quote explicitly says harness evolution is one half of a joint system."
+  }
+ ]
+}

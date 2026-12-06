@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1121,
+ "completion_tokens": 801,
+ "reasoning_tokens": 558,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.3,
+ "completion_tokens_all": 801,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "compaction-smuggling",
+   "relation": "proposed_by",
+   "target": "Xint",
+   "verdict": "supported",
+   "reason": "Xint published the compaction-smuggling attack."
+  },
+  {
+   "id": 1,
+   "source": "compaction-smuggling",
+   "relation": "uses",
+   "target": "gpt-4.1",
+   "verdict": "co_mention",
+   "reason": "Attack is replayed to gpt-4.1, not used by it."
+  },
+  {
+   "id": 2,
+   "source": "compaction-smuggling",
+   "relation": "uses",
+   "target": "gpt-4o",
+   "verdict": "co_mention",
+   "reason": "Attack is replayed to gpt-4o, not used by it."
+  },
+  {
+   "id": 3,
+   "source": "compaction-smuggling",
+   "relation": "contrasts_with",
+   "target": "August fix",
+   "verdict": "supported",
+   "reason": "Attack bypassed OpenAI's August fix, setting them against each other."
+  },
+  {
+   "id": 4,
+   "source": "August fix",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "verdict": "supported",
+   "reason": "Quote attributes the August fix to OpenAI."
+  },
+  {
+   "id": 5,
+   "source": "Codex",
+   "relation": "depends_on",
+   "target": "Compaction",
+   "verdict": "supported",
+   "reason": "Codex relies on Compaction's cross-model portability."
+  }
+ ]
+}

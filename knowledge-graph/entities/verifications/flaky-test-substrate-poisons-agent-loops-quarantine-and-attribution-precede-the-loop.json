@@ -1,0 +1,30 @@
+{
+ "note": "flaky-test-substrate-poisons-agent-loops-quarantine-and-attribution-precede-the-loop",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 917,
+ "completion_tokens": 492,
+ "reasoning_tokens": 392,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.5,
+ "completion_tokens_all": 492,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "quarantine",
+   "relation": "depends_on",
+   "target": "flaky test substrate",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both but only says substrate poisons loops and quarantine precedes them."
+  },
+  {
+   "id": 1,
+   "source": "Kong",
+   "relation": "measured_by",
+   "target": "tokens",
+   "verdict": "co_mention",
+   "reason": "Tokens are reported as cost per fix, not a benchmark Kong was measured on."
+  }
+ ]
+}

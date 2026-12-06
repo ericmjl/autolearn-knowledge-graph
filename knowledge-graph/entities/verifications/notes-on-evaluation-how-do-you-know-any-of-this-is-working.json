@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-evaluation-how-do-you-know-any-of-this-is-working",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1016,
+ "completion_tokens": 1085,
+ "reasoning_tokens": 887,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.8,
+ "completion_tokens_all": 1085,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "eval",
+   "relation": "uses",
+   "target": "blast radius",
+   "verdict": "co_mention",
+   "reason": "Quote says match eval to blast radius, not that eval uses it."
+  },
+  {
+   "id": 1,
+   "source": "online instrumentation",
+   "relation": "improves_on",
+   "target": "golden set",
+   "verdict": "supported",
+   "reason": "Online instrumentation catches regressions the golden set misses."
+  },
+  {
+   "id": 2,
+   "source": "golden set",
+   "relation": "depends_on",
+   "target": "real failures",
+   "verdict": "supported",
+   "reason": "Golden set is refreshed with real failures from production."
+  },
+  {
+   "id": 3,
+   "source": "LLM judge",
+   "relation": "measured_by",
+   "target": "Krippendorff's alpha",
+   "verdict": "co_mention",
+   "reason": "Alpha measures agreement between judge and juror, not the judge itself."
+  },
+  {
+   "id": 4,
+   "source": "LLM judge",
+   "relation": "depends_on",
+   "target": "human labels",
+   "verdict": "supported",
+   "reason": "LLM judge is calibrated against human labels."
+  }
+ ]
+}

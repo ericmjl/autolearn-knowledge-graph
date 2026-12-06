@@ -1,0 +1,70 @@
+{
+ "note": "unstructured-dialogue-trades-coordination-for-observability",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1257,
+ "completion_tokens": 1010,
+ "reasoning_tokens": 716,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.0,
+ "completion_tokens_all": 1010,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "opaque dialects",
+   "relation": "part_of",
+   "target": "unstructured natural-language exchange",
+   "verdict": "co_mention",
+   "reason": "Opaque dialects are developed over extended horizons, not listed as a component of the exchange."
+  },
+  {
+   "id": 1,
+   "source": "protocol drift",
+   "relation": "part_of",
+   "target": "unstructured natural-language exchange",
+   "verdict": "co_mention",
+   "reason": "Protocol drift is produced by the exchange, not a component/stage of it."
+  },
+  {
+   "id": 2,
+   "source": "supervisor pattern",
+   "relation": "contrasts_with",
+   "target": "collaborative shared-scratchpad designs",
+   "verdict": "supported",
+   "reason": "Supervisor pattern responds to/contrasts with collaborative shared-scratchpad designs."
+  },
+  {
+   "id": 3,
+   "source": "supervisor pattern",
+   "relation": "uses",
+   "target": "global scratchpad",
+   "verdict": "supported",
+   "reason": "Supervisor pattern appends final responses to a global scratchpad."
+  },
+  {
+   "id": 4,
+   "source": "supervisor pattern",
+   "relation": "uses",
+   "target": "independent scratchpads",
+   "verdict": "supported",
+   "reason": "Supervisor pattern keeps independent scratchpads."
+  },
+  {
+   "id": 5,
+   "source": "LangGraph",
+   "relation": "contrasts_with",
+   "target": "supervisor pattern",
+   "verdict": "co_mention",
+   "reason": "LangGraph is only mentioned as adding state-side cost; not contrasted with supervisor pattern."
+  },
+  {
+   "id": 6,
+   "source": "contextual inference",
+   "relation": "contrasts_with",
+   "target": "fixed state machines",
+   "verdict": "supported",
+   "reason": "\"rather than fixed state machines\" sets contextual inference against them."
+  }
+ ]
+}

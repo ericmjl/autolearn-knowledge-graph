@@ -1,0 +1,157 @@
+{
+ "note": "notes-on-multi-agent-coordination-drift-the-cheapest-fix-is-not-fanning-out",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0f2dfdd61af2c5fb",
+ "extracted_at": "2026-12-05T06:47:52-05:00",
+ "prompt_tokens": 1757,
+ "completion_tokens": 3509,
+ "reasoning_tokens": 2417,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 236.1,
+ "completion_tokens_all": 15509,
+ "entities": [
+  {
+   "name": "Coordination drift",
+   "type": "Concept",
+   "quote": "Coordination drift is the slow divergence of two or more agents' working models of a shared task as work passes between them"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "mk0r runs one Claude Code subprocess per session inside the E2B sandbox"
+  },
+  {
+   "name": "E2B",
+   "type": "Tool",
+   "quote": "mk0r runs one Claude Code subprocess per session inside the E2B sandbox"
+  },
+  {
+   "name": "parallel tool calls",
+   "type": "Method",
+   "quote": "independent work (ten reads, ten searches) can run as parallel tool calls in one agent"
+  },
+  {
+   "name": "machine-generated state",
+   "type": "Concept",
+   "quote": "machine-generated state (test counts, git status, automated snapshots) does not"
+  },
+  {
+   "name": "agent-written prose",
+   "type": "Concept",
+   "quote": "agent-written prose drifts from reality within 3-4 handoffs"
+  },
+  {
+   "name": "mk0r",
+   "type": "Person",
+   "quote": "mk0r runs one Claude Code subprocess per session"
+  },
+  {
+   "name": "commitTurn",
+   "type": "Method",
+   "quote": "via commitTurn in src/core/e2b.ts:1759"
+  },
+  {
+   "name": "git",
+   "type": "Tool",
+   "quote": "(git add -A, commit -q -m, rev-parse HEAD)"
+  },
+  {
+   "name": "handoff",
+   "type": "Concept",
+   "quote": "it lives in the handoff step, not in the agents"
+  },
+  {
+   "name": "separate agents",
+   "type": "Concept",
+   "quote": "Separate agents are warranted only for genuinely hard isolation"
+  }
+ ],
+ "relations": [
+  {
+   "source": "mk0r",
+   "relation": "uses",
+   "target": "Claude Code",
+   "quote": "mk0r runs one Claude Code subprocess per session inside the E2B sandbox",
+   "verifier": "supported",
+   "verifier_reason": "Quote says mk0r runs a Claude Code subprocess per session.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "mk0r",
+   "relation": "uses",
+   "target": "E2B",
+   "quote": "mk0r runs one Claude Code subprocess per session inside the E2B sandbox",
+   "verifier": "supported",
+   "verifier_reason": "Quote says mk0r runs inside the E2B sandbox.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "E2B",
+   "quote": "one Claude Code subprocess per session inside the E2B sandbox",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the Claude Code subprocess runs inside the E2B sandbox.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "commitTurn",
+   "relation": "uses",
+   "target": "git",
+   "quote": "via commitTurn in src/core/e2b.ts:1759 (git add -A, commit -q -m, rev-parse HEAD)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists git add/commit/rev-parse as commitTurn's operations.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "mk0r",
+   "relation": "uses",
+   "target": "commitTurn",
+   "quote": "mk0r runs one Claude Code subprocess per session inside the E2B sandbox, reusing it across turns, with one git tree at /app and one commit per turn via commitTurn",
+   "verifier": "supported",
+   "verifier_reason": "Quote says mk0r makes one commit per turn via commitTurn.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "machine-generated state",
+   "relation": "contrasts_with",
+   "target": "agent-written prose",
+   "quote": "agent-written prose drifts from reality within 3-4 handoffs, but machine-generated state (test counts, git status, automated snapshots) does not",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts agent-written prose with machine-generated state."
+  },
+  {
+   "source": "Coordination drift",
+   "relation": "part_of",
+   "target": "handoff",
+   "quote": "Coordination drift is the slow divergence of two or more agents' working models of a shared task as work passes between them; it is one of three drift modes (coordination, semantic, behavioral) described in the 2026 paper Agent Drift, and it lives in the handoff step, not in the agents",
+   "verifier": "supported",
+   "verifier_reason": "Quote says coordination drift lives in the handoff step."
+  },
+  {
+   "source": "parallel tool calls",
+   "relation": "contrasts_with",
+   "target": "separate agents",
+   "quote": "independent work (ten reads, ten searches) can run as parallel tool calls in one agent, with no handoff and no summary. Separate agents are warranted only for genuinely hard isolation",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets parallel tool calls against separate agents."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

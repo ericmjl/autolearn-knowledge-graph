@@ -1,0 +1,134 @@
+{
+ "note": "notes-on-what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous",
+ "verifier_version": "v2",
+ "candidates": 15,
+ "prompt_tokens": 1301,
+ "completion_tokens": 1448,
+ "reasoning_tokens": 906,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.8,
+ "completion_tokens_all": 1448,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "What we learned evaluating an LLM classifier and a code parser against their previous results",
+   "relation": "proposed_by",
+   "target": "Endor Labs",
+   "verdict": "supported",
+   "reason": "Endor Labs appears as the source/author of the piece."
+  },
+  {
+   "id": 1,
+   "source": "dataset",
+   "relation": "part_of",
+   "target": "four-part structure",
+   "verdict": "supported",
+   "reason": "Dataset is listed as one of four parts of the structure."
+  },
+  {
+   "id": 2,
+   "source": "deterministic parser eval",
+   "relation": "contrasts_with",
+   "target": "unit tests",
+   "verdict": "supported",
+   "reason": "Parser eval caught what unit tests never measured."
+  },
+  {
+   "id": 3,
+   "source": "eval",
+   "relation": "contrasts_with",
+   "target": "pass/fail smoke detector",
+   "verdict": "supported",
+   "reason": "Explicitly contrasts eval with pass/fail smoke detector."
+  },
+  {
+   "id": 4,
+   "source": "dataset",
+   "relation": "part_of",
+   "target": "eval",
+   "verdict": "supported",
+   "reason": "Dataset is explicitly one of eval's four parts."
+  },
+  {
+   "id": 5,
+   "source": "runner",
+   "relation": "part_of",
+   "target": "eval",
+   "verdict": "supported",
+   "reason": "Runner is explicitly one of eval's four parts."
+  },
+  {
+   "id": 6,
+   "source": "grader",
+   "relation": "part_of",
+   "target": "eval",
+   "verdict": "supported",
+   "reason": "Grader is explicitly one of eval's four parts."
+  },
+  {
+   "id": 7,
+   "source": "baseline",
+   "relation": "part_of",
+   "target": "eval",
+   "verdict": "supported",
+   "reason": "Baseline is explicitly one of eval's four parts."
+  },
+  {
+   "id": 8,
+   "source": "classifier",
+   "relation": "uses",
+   "target": "majority",
+   "verdict": "supported",
+   "reason": "Classifier eval takes majority after three sends."
+  },
+  {
+   "id": 9,
+   "source": "eval",
+   "relation": "contrasts_with",
+   "target": "unit tests",
+   "verdict": "supported",
+   "reason": "Evals catch trade-offs hidden behind green unit tests."
+  },
+  {
+   "id": 10,
+   "source": "classifier",
+   "relation": "uses",
+   "target": "baseline",
+   "verdict": "co_mention",
+   "reason": "Classifier run and baseline co-occur; no use relation asserted."
+  },
+  {
+   "id": 11,
+   "source": "flip",
+   "relation": "depends_on",
+   "target": "repeated sampling",
+   "verdict": "supported",
+   "reason": "A flip is real only after repeated sampling."
+  },
+  {
+   "id": 12,
+   "source": "stable cases",
+   "relation": "part_of",
+   "target": "PR checks",
+   "verdict": "supported",
+   "reason": "Stable cases belong in PR checks."
+  },
+  {
+   "id": 13,
+   "source": "unstable cases",
+   "relation": "part_of",
+   "target": "nightly run",
+   "verdict": "supported",
+   "reason": "Unstable cases are kept in the nightly run."
+  },
+  {
+   "id": 14,
+   "source": "severity level",
+   "relation": "contrasts_with",
+   "target": "answer key",
+   "verdict": "supported",
+   "reason": "Adjacent severity level is contrasted with answer key forcing."
+  }
+ ]
+}

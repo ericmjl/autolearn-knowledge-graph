@@ -1,0 +1,62 @@
+{
+ "note": "eval-graders-should-turn-scores-into-a-baseline-decision-not-a-headline",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1086,
+ "completion_tokens": 857,
+ "reasoning_tokens": 630,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.7,
+ "completion_tokens_all": 857,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "baseline decision",
+   "relation": "contrasts_with",
+   "target": "headline",
+   "verdict": "supported",
+   "reason": "Quote contrasts baseline decision with headline."
+  },
+  {
+   "id": 1,
+   "source": "repeat sampling",
+   "relation": "part_of",
+   "target": "operational fix",
+   "verdict": "supported",
+   "reason": "Repeat sampling is listed as part of the operational fix."
+  },
+  {
+   "id": 2,
+   "source": "person-gated losses",
+   "relation": "part_of",
+   "target": "operational fix",
+   "verdict": "supported",
+   "reason": "Person-gated losses is listed as part of the operational fix."
+  },
+  {
+   "id": 3,
+   "source": "stability gating",
+   "relation": "part_of",
+   "target": "operational fix",
+   "verdict": "supported",
+   "reason": "Stability gating is listed as part of the operational fix."
+  },
+  {
+   "id": 4,
+   "source": "missing results",
+   "relation": "part_of",
+   "target": "operational fix",
+   "verdict": "supported",
+   "reason": "Missing results kept out of scoring is listed as part of the fix."
+  },
+  {
+   "id": 5,
+   "source": "What we learned evaluating an LLM classifier and a code parser against their previous results",
+   "relation": "proposed_by",
+   "target": "Endor Labs",
+   "verdict": "supported",
+   "reason": "Title attributes the piece to Endor Labs."
+  }
+ ]
+}

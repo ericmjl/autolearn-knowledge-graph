@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-how-many-of-your-agent-s-calls-actually-need-a-frontier-model",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1104,
+ "completion_tokens": 1528,
+ "reasoning_tokens": 1298,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 45.0,
+ "completion_tokens_all": 1528,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Deep Agents eval suite",
+   "relation": "uses",
+   "target": "NVIDIA NeMo Switchyard",
+   "verdict": "supported",
+   "reason": "Quote says the eval suite was run through NVIDIA NeMo Switchyard's classifier."
+  },
+  {
+   "id": 1,
+   "source": "NVIDIA NeMo Switchyard",
+   "relation": "uses",
+   "target": "Escalation mode",
+   "verdict": "supported",
+   "reason": "Quote places NVIDIA NeMo Switchyard's LLM classifier in escalation mode."
+  },
+  {
+   "id": 2,
+   "source": "Escalation mode",
+   "relation": "uses",
+   "target": "confirmations",
+   "verdict": "supported",
+   "reason": "Escalation mode routes after two consecutive negative verdicts, i.e. confirmations = 2."
+  },
+  {
+   "id": 3,
+   "source": "Opus",
+   "relation": "measured_by",
+   "target": "spend",
+   "verdict": "supported",
+   "reason": "Quote states Claude Opus 4.8 carried 68.4% of spend."
+  },
+  {
+   "id": 4,
+   "source": "gemini-3.1-flash-lite",
+   "relation": "measured_by",
+   "target": "spend",
+   "verdict": "supported",
+   "reason": "Quote states gemini-3.1-flash-lite took 21.2% of routed spend."
+  }
+ ]
+}

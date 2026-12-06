@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1265,
+ "completion_tokens": 1629,
+ "reasoning_tokens": 1209,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 46.0,
+ "completion_tokens_all": 1629,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "harness self-evolution recipe",
+   "relation": "uses",
+   "target": "typed failure signal",
+   "verdict": "supported",
+   "reason": "Quote says edits are routed through a typed failure signal."
+  },
+  {
+   "id": 1,
+   "source": "harness self-evolution recipe",
+   "relation": "uses",
+   "target": "falsifiable contract",
+   "verdict": "supported",
+   "reason": "Quote says edits are recorded as a falsifiable contract."
+  },
+  {
+   "id": 2,
+   "source": "portable core",
+   "relation": "contrasts_with",
+   "target": "native ceiling",
+   "verdict": "supported",
+   "reason": "Quote sets portable core against native ceiling (does not reach it)."
+  },
+  {
+   "id": 3,
+   "source": "ecosystem margin",
+   "relation": "depends_on",
+   "target": "native re-evolution",
+   "verdict": "supported",
+   "reason": "Margin demands native re-evolution, i.e. requires it."
+  },
+  {
+   "id": 4,
+   "source": "discipline-level playbook",
+   "relation": "contrasts_with",
+   "target": "ecosystem machinery",
+   "verdict": "supported",
+   "reason": "Quote contrasts shared playbook with near-disjoint machinery."
+  },
+  {
+   "id": 5,
+   "source": "self-evolving harnesses",
+   "relation": "improves_on",
+   "target": "minimal seed",
+   "verdict": "supported",
+   "reason": "Quote says self-evolving harnesses beat a minimal seed."
+  },
+  {
+   "id": 6,
+   "source": "self-evolving harnesses",
+   "relation": "improves_on",
+   "target": "mini-SWE-agent",
+   "verdict": "supported",
+   "reason": "Quote says self-evolving harnesses beat mini-SWE-agent."
+  },
+  {
+   "id": 7,
+   "source": "non-regression gate",
+   "relation": "uses",
+   "target": "evolution split",
+   "verdict": "supported",
+   "reason": "Quote says gate runs on the evolution split."
+  },
+  {
+   "id": 8,
+   "source": "evolution split",
+   "relation": "contrasts_with",
+   "target": "held-out split",
+   "verdict": "supported",
+   "reason": "Quote contrasts evolution split with held-out set."
+  },
+  {
+   "id": 9,
+   "source": "held-out split",
+   "relation": "uses",
+   "target": "final evaluation",
+   "verdict": "supported",
+   "reason": "Quote says held-out split is reserved for final evaluation."
+  },
+  {
+   "id": 10,
+   "source": "evolution split",
+   "relation": "uses",
+   "target": "0.12 tolerance band",
+   "verdict": "co_mention",
+   "reason": "Tolerance band is used in scoring edits, not by the split itself."
+  }
+ ]
+}

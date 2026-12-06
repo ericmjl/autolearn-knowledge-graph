@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-skill-atrophy-when-ai-reliance-erodes-developer-capability-agentpatterns-ai",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1069,
+ "completion_tokens": 1534,
+ "reasoning_tokens": 1326,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 42.3,
+ "completion_tokens_all": 1534,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Skill atrophy",
+   "relation": "depends_on",
+   "target": "AI agents",
+   "verdict": "supported",
+   "reason": "Quote says skill atrophy is driven by prolonged delegation to AI agents."
+  },
+  {
+   "id": 1,
+   "source": "Skill atrophy",
+   "relation": "contrasts_with",
+   "target": "temporary cognitive fatigue",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts persistence with temporary cognitive fatigue."
+  },
+  {
+   "id": 2,
+   "source": "thinking-partner patterns",
+   "relation": "contrasts_with",
+   "target": "code-dispenser patterns",
+   "verdict": "supported",
+   "reason": "Quote sets the two patterns against each other with opposite effects."
+  },
+  {
+   "id": 3,
+   "source": "Anthropic study",
+   "relation": "measured_by",
+   "target": "comprehension gap",
+   "verdict": "co_mention",
+   "reason": "Study measured full delegation; comprehension gap is the reported metric, not the study's measure."
+  },
+  {
+   "id": 4,
+   "source": "full delegation",
+   "relation": "measured_by",
+   "target": "comprehension gap",
+   "verdict": "supported",
+   "reason": "Quote says full delegation showed deficits around a comprehension gap."
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "note": "notes-on-verification-as-an-architectural-layer-for-llm-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "31364f2740a47e05",
+ "extracted_at": "2026-12-05T13:57:24-05:00",
+ "seconds": 666.4,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 25333,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Verification",
+   "type": "Concept",
+   "quote": "Verification as an Architectural Layer for LLM Agents"
+  },
+  {
+   "name": "LLM Agents",
+   "type": "Concept",
+   "quote": "Verification as an Architectural Layer for LLM Agents"
+  },
+  {
+   "name": "ReAct",
+   "type": "Method",
+   "quote": "an LLM agent built on ReAct concentrates four responsibilities"
+  },
+  {
+   "name": "MuSiQue",
+   "type": "Dataset",
+   "quote": "A pilot on the four-hop stratum of MuSiQue"
+  },
+  {
+   "name": "four-hop stratum",
+   "type": "Dataset",
+   "quote": "A pilot on the four-hop stratum of MuSiQue"
+  },
+  {
+   "name": "deterministic core",
+   "type": "Concept",
+   "quote": "shows the deterministic core matters"
+  },
+  {
+   "name": "deterministic gate",
+   "type": "Method",
+   "quote": "Each verifier splits a zero-cost deterministic gate from an optional LLM judge"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Method",
+   "quote": "Each verifier splits a zero-cost deterministic gate from an optional LLM judge"
+  },
+  {
+   "name": "self-assessment",
+   "type": "Concept",
+   "quote": "self-assessment is structurally limited"
+  },
+  {
+   "name": "asymmetric verification",
+   "type": "Method",
+   "quote": "it proposes asymmetric verification"
+  },
+  {
+   "name": "ground-truth-constrained verification",
+   "type": "Method",
+   "quote": "or ground-truth-constrained verification"
+  },
+  {
+   "name": "V-model",
+   "type": "Concept",
+   "quote": "transfers the software-engineering V-model into the agent stack"
+  },
+  {
+   "name": "llama-3.1-8b-instant",
+   "type": "Tool",
+   "quote": "Across 47 executions on the four-hop stratum of MuSiQue with llama-3.1-8b-instant"
+  },
+  {
+   "name": "Planning",
+   "type": "Concept",
+   "quote": "Planning degrades performance once verification is present."
+  },
+  {
+   "name": "VG",
+   "type": "Concept",
+   "quote": "the verified configuration without a planner (VG) answered 8 of 10"
+  },
+  {
+   "name": "unverified configurations",
+   "type": "Concept",
+   "quote": "unverified configurations (N, NP) answered 0 of 10 questions"
+  },
+  {
+   "name": "unverified agent",
+   "type": "Concept",
+   "quote": "An unverified agent never abstains"
+  },
+  {
+   "name": "verified agent",
+   "type": "Concept",
+   "quote": "a verified agent always ends with a stated reason"
+  },
+  {
+   "name": "judge",
+   "type": "Concept",
+   "quote": "when the judge shares the actor's blind spots"
+  },
+  {
+   "name": "gates",
+   "type": "Concept",
+   "quote": "admitted by all seven gates"
+  },
+  {
+   "name": "runtime judging",
+   "type": "Method",
+   "quote": "reserve runtime judging for the semantic class"
+  },
+  {
+   "name": "semantic class",
+   "type": "Concept",
+   "quote": "reserving run-time judging for the semantic class that cannot be promoted"
+  }
+ ],
+ "relations": [
+  {
+   "source": "four-hop stratum",
+   "relation": "part_of",
+   "target": "MuSiQue",
+   "quote": "A pilot on the four-hop stratum of MuSiQue",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly places four-hop stratum within MuSiQue."
+  },
+  {
+   "source": "deterministic core",
+   "relation": "evaluated_on",
+   "target": "four-hop stratum",
+   "quote": "A pilot on the four-hop stratum of MuSiQue with an 8B backbone (47 executions, five configurations sharing one executor and scorer) shows the deterministic core matters",
+   "verifier": "supported",
+   "verifier_reason": "Pilot on four-hop stratum shows deterministic core matters."
+  },
+  {
+   "source": "deterministic gate",
+   "relation": "contrasts_with",
+   "target": "LLM judge",
+   "quote": "Each verifier splits a zero-cost deterministic gate from an optional LLM judge",
+   "verifier": "supported",
+   "verifier_reason": "Verifier splits deterministic gate from optional LLM judge."
+  },
+  {
+   "source": "self-assessment",
+   "relation": "contrasts_with",
+   "target": "asymmetric verification",
+   "quote": "self-assessment is structurally limited: a judge that shares the actor's blind spots can only agree (conveying nothing) or disagree unanchored (noise), and it proposes asymmetric verification",
+   "verifier": "supported",
+   "verifier_reason": "Self-assessment is limited; asymmetric verification is proposed alternative."
+  },
+  {
+   "source": "self-assessment",
+   "relation": "contrasts_with",
+   "target": "ground-truth-constrained verification",
+   "quote": "The paper also warns that self-assessment is structurally limited: a judge that shares the actor's blind spots can only agree (conveying nothing) or disagree unanchored (noise), and it proposes asymmetric verification (a stronger model as judge) or ground-truth-constrained verification",
+   "verifier": "supported",
+   "verifier_reason": "Self-assessment limited; ground-truth-constrained verification proposed."
+  },
+  {
+   "source": "asymmetric verification",
+   "relation": "contrasts_with",
+   "target": "ground-truth-constrained verification",
+   "quote": "it proposes asymmetric verification (a stronger model as judge) or ground-truth-constrained verification",
+   "verifier": "supported",
+   "verifier_reason": "Asymmetric and ground-truth-constrained verification are alternatives."
+  },
+  {
+   "source": "llama-3.1-8b-instant",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "quote": "Across 47 executions on the four-hop stratum of MuSiQue with llama-3.1-8b-instant",
+   "verifier": "supported",
+   "verifier_reason": "Executions on MuSiQue four-hop stratum use llama-3.1-8b-instant."
+  },
+  {
+   "source": "VG",
+   "relation": "improves_on",
+   "target": "unverified configurations",
+   "quote": "unverified configurations (N, NP) answered 0 of 10 questions, all ten scoreable runs hitting the 12-step cap, and the verified configuration without a planner (VG) answered 8 of 10",
+   "verifier": "supported",
+   "verifier_reason": "VG answers 8/10 vs unverified 0/10."
+  },
+  {
+   "source": "Planning",
+   "relation": "contrasts_with",
+   "target": "Verification",
+   "quote": "Planning degrades performance once verification is present.",
+   "verifier": "supported",
+   "verifier_reason": "Planning degrades performance once verification is present."
+  },
+  {
+   "source": "unverified agent",
+   "relation": "contrasts_with",
+   "target": "verified agent",
+   "quote": "An unverified agent never abstains; a verified agent always ends with a stated reason.",
+   "verifier": "supported",
+   "verifier_reason": "Unverified never abstains; verified always states a reason."
+  },
+  {
+   "source": "runtime judging",
+   "relation": "contrasts_with",
+   "target": "gates",
+   "quote": "Promote judge catches into gates during construction and reserve runtime judging for the semantic class.",
+   "verifier": "supported",
+   "verifier_reason": "Gates during construction vs runtime judging for semantic class."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 27,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "self-assessment",
+   "relation": "depends_on",
+   "target": "judge",
+   "quote": "Self-assessment is structurally limited when the judge shares the actor's blind spots.",
+   "verifier": "co_mention",
+   "verifier_reason": "Judge condition mentioned, but no dependency asserted."
+  }
+ ]
+}

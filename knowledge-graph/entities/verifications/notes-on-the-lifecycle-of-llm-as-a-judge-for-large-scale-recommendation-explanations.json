@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-the-lifecycle-of-llm-as-a-judge-for-large-scale-recommendation-explanations",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 998,
+ "completion_tokens": 458,
+ "reasoning_tokens": 278,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.3,
+ "completion_tokens_all": 458,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Netflix",
+   "relation": "uses",
+   "target": "RART",
+   "verdict": "supported",
+   "reason": "Netflix tunes judges with RART, actively employing it."
+  },
+  {
+   "id": 1,
+   "source": "lifecycle",
+   "relation": "contrasts_with",
+   "target": "one-shot evaluation",
+   "verdict": "supported",
+   "reason": "Quote sets lifecycle against one-shot evaluation (\"not one-shot evaluation\")."
+  },
+  {
+   "id": 2,
+   "source": "RART",
+   "relation": "uses",
+   "target": "rationale meta-judge",
+   "verdict": "supported",
+   "reason": "Quote explicitly states RART uses a rationale meta-judge."
+  },
+  {
+   "id": 3,
+   "source": "wrong-reason failures",
+   "relation": "contrasts_with",
+   "target": "wrong labels",
+   "verdict": "supported",
+   "reason": "Quote contrasts wrong-reason failures with wrong labels (\"not just wrong labels\")."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "note": "ai-delegation-atrophies-skill-ai-for-comprehension-preserves-it",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1122,
+ "completion_tokens": 1010,
+ "reasoning_tokens": 785,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.2,
+ "completion_tokens_all": 1010,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AI delegation",
+   "relation": "contrasts_with",
+   "target": "AI-for-comprehension",
+   "verdict": "supported",
+   "reason": "Quote sets the two modes against each other: atrophies vs preserves skill."
+  },
+  {
+   "id": 1,
+   "source": "generation-then-comprehension",
+   "relation": "contrasts_with",
+   "target": "AI delegation",
+   "verdict": "supported",
+   "reason": "AI delegation is low-scoring; generation-then-comprehension is high-scoring, contrasting them."
+  },
+  {
+   "id": 2,
+   "source": "conceptual inquiry",
+   "relation": "contrasts_with",
+   "target": "AI delegation",
+   "verdict": "supported",
+   "reason": "AI delegation low-scoring vs conceptual inquiry high-scoring, set against each other."
+  },
+  {
+   "id": 3,
+   "source": "intentional-learning stance",
+   "relation": "uses",
+   "target": "error-encounter",
+   "verdict": "supported",
+   "reason": "Stance reserves new-skill work for error-encounter with verification questions."
+  },
+  {
+   "id": 4,
+   "source": "cognitive offloading",
+   "relation": "depends_on",
+   "target": "error-encounter",
+   "verdict": "wrong_type",
+   "reason": "Quote says offloading removes the error-encounter loop, not that it depends on it."
+  }
+ ]
+}

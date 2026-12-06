@@ -1,0 +1,117 @@
+{
+ "note": "notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "322e30eec781b16f",
+ "extracted_at": "2026-12-05T07:22:28-05:00",
+ "prompt_tokens": 1605,
+ "completion_tokens": 4775,
+ "reasoning_tokens": 3977,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 96.5,
+ "completion_tokens_all": 4775,
+ "entities": [
+  {
+   "name": "compaction-smuggling",
+   "type": "Method",
+   "quote": "Xint published a compaction-smuggling attack"
+  },
+  {
+   "name": "Xint",
+   "type": "Organization",
+   "quote": "Xint published a compaction-smuggling attack"
+  },
+  {
+   "name": "gpt-4.1",
+   "type": "Tool",
+   "quote": "replayed inside a compaction item to gpt-4.1 and gpt-4o"
+  },
+  {
+   "name": "gpt-4o",
+   "type": "Tool",
+   "quote": "replayed inside a compaction item to gpt-4.1 and gpt-4o"
+  },
+  {
+   "name": "August fix",
+   "type": "Concept",
+   "quote": "OpenAI’s August fix for theft of reasoning traces"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI’s August fix for theft of reasoning traces"
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "agentic tools like Codex let users switch models mid-session"
+  },
+  {
+   "name": "Compaction",
+   "type": "Concept",
+   "quote": "Compaction's portability across models exists"
+  }
+ ],
+ "relations": [
+  {
+   "source": "compaction-smuggling",
+   "relation": "proposed_by",
+   "target": "Xint",
+   "quote": "Xint published a compaction-smuggling attack",
+   "verifier": "supported",
+   "verifier_reason": "Xint published the compaction-smuggling attack."
+  },
+  {
+   "source": "compaction-smuggling",
+   "relation": "contrasts_with",
+   "target": "August fix",
+   "quote": "Xint published a compaction-smuggling attack that bypassed OpenAI's August fix",
+   "verifier": "supported",
+   "verifier_reason": "Attack bypassed OpenAI's August fix, setting them against each other."
+  },
+  {
+   "source": "August fix",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "quote": "OpenAI’s August fix for theft of reasoning traces",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the August fix to OpenAI."
+  },
+  {
+   "source": "Codex",
+   "relation": "depends_on",
+   "target": "Compaction",
+   "quote": "Compaction's portability across models exists so agentic tools like Codex let users switch models mid-session",
+   "verifier": "supported",
+   "verifier_reason": "Codex relies on Compaction's cross-model portability."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "compaction-smuggling",
+   "relation": "uses",
+   "target": "gpt-4.1",
+   "quote": "Xint published a compaction-smuggling attack that bypassed OpenAI's August fix for reasoning-trace theft: encrypted reasoning is captured, re-encoded with tabs, and replayed inside a compaction item to gpt-4.1 and gpt-4o",
+   "verifier": "co_mention",
+   "verifier_reason": "Attack is replayed to gpt-4.1, not used by it."
+  },
+  {
+   "source": "compaction-smuggling",
+   "relation": "uses",
+   "target": "gpt-4o",
+   "quote": "Xint published a compaction-smuggling attack that bypassed OpenAI's August fix for reasoning-trace theft: encrypted reasoning is captured, re-encoded with tabs, and replayed inside a compaction item to gpt-4.1 and gpt-4o",
+   "verifier": "co_mention",
+   "verifier_reason": "Attack is replayed to gpt-4o, not used by it."
+  }
+ ]
+}

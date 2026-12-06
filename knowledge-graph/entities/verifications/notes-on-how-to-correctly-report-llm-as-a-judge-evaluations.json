@@ -1,0 +1,150 @@
+{
+ "note": "notes-on-how-to-correctly-report-llm-as-a-judge-evaluations",
+ "verifier_version": "v2",
+ "candidates": 17,
+ "prompt_tokens": 1517,
+ "completion_tokens": 1939,
+ "reasoning_tokens": 1242,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.6,
+ "completion_tokens_all": 1939,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "sensitivity",
+   "relation": "depends_on",
+   "target": "human-labeled calibration dataset",
+   "verdict": "supported",
+   "reason": "Sensitivity is estimated from the human-labeled calibration dataset."
+  },
+  {
+   "id": 1,
+   "source": "specificity",
+   "relation": "depends_on",
+   "target": "human-labeled calibration dataset",
+   "verdict": "supported",
+   "reason": "Specificity is estimated from the human-labeled calibration dataset."
+  },
+  {
+   "id": 2,
+   "source": "Rogan-Gladen correction",
+   "relation": "uses",
+   "target": "sensitivity",
+   "verdict": "supported",
+   "reason": "Sensitivity is plugged into the Rogan-Gladen correction."
+  },
+  {
+   "id": 3,
+   "source": "Rogan-Gladen correction",
+   "relation": "uses",
+   "target": "specificity",
+   "verdict": "supported",
+   "reason": "Specificity is plugged into the Rogan-Gladen correction."
+  },
+  {
+   "id": 4,
+   "source": "adaptive allocation strategy",
+   "relation": "uses",
+   "target": "calibration samples",
+   "verdict": "supported",
+   "reason": "Adaptive allocation strategy is added for calibration samples."
+  },
+  {
+   "id": 5,
+   "source": "corrected estimator",
+   "relation": "contrasts_with",
+   "target": "prediction-powered inference",
+   "verdict": "supported",
+   "reason": "Corrected estimator is set against prediction-powered inference as unlike it."
+  },
+  {
+   "id": 6,
+   "source": "corrected estimator",
+   "relation": "improves_on",
+   "target": "naive estimator",
+   "verdict": "supported",
+   "reason": "Corrected estimator beats the naive estimator for large calibration sets."
+  },
+  {
+   "id": 7,
+   "source": "corrected estimator",
+   "relation": "depends_on",
+   "target": "calibration set",
+   "verdict": "supported",
+   "reason": "Corrected estimator relies on sensitivity/specificity estimated from calibration set."
+  },
+  {
+   "id": 8,
+   "source": "sensitivity q1",
+   "relation": "depends_on",
+   "target": "calibration set",
+   "verdict": "supported",
+   "reason": "Sensitivity q1 is estimated from a calibration set."
+  },
+  {
+   "id": 9,
+   "source": "specificity q0",
+   "relation": "depends_on",
+   "target": "calibration set",
+   "verdict": "supported",
+   "reason": "Specificity q0 is estimated from a calibration set."
+  },
+  {
+   "id": 10,
+   "source": "calibrated LLM judging",
+   "relation": "improves_on",
+   "target": "human-only evaluation",
+   "verdict": "supported",
+   "reason": "Calibrated LLM judging can beat human-only evaluation on variance."
+  },
+  {
+   "id": 11,
+   "source": "Claude-Opus-4.6",
+   "relation": "evaluated_on",
+   "target": "Chatbot Arena",
+   "verdict": "supported",
+   "reason": "Claude-Opus-4.6 approaches the favorable region on Chatbot Arena."
+  },
+  {
+   "id": 12,
+   "source": "GPT-4.1-mini",
+   "relation": "evaluated_on",
+   "target": "AlpacaEval",
+   "verdict": "co_mention",
+   "reason": "GPT-4.1-mini is the judge on AlpacaEval, not the evaluated source."
+  },
+  {
+   "id": 13,
+   "source": "corrected estimator",
+   "relation": "evaluated_on",
+   "target": "Chatbot Arena",
+   "verdict": "supported",
+   "reason": "Corrected estimator is evaluated on Chatbot Arena."
+  },
+  {
+   "id": 14,
+   "source": "proposed interval",
+   "relation": "measured_by",
+   "target": "coverage",
+   "verdict": "supported",
+   "reason": "Proposed interval is measured by coverage (near 95%)."
+  },
+  {
+   "id": 15,
+   "source": "corrected estimator",
+   "relation": "measured_by",
+   "target": "bias",
+   "verdict": "supported",
+   "reason": "Corrected estimator is measured by bias reduction toward zero."
+  },
+  {
+   "id": 16,
+   "source": "corrected estimator",
+   "relation": "measured_by",
+   "target": "ranking recovery",
+   "verdict": "supported",
+   "reason": "Corrected estimator is measured by ranking recovery improvement."
+  }
+ ]
+}

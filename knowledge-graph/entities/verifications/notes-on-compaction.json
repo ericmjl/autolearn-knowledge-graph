@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-compaction",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1260,
+ "completion_tokens": 630,
+ "reasoning_tokens": 349,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.1,
+ "completion_tokens_all": 630,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Pydantic AI Harness",
+   "relation": "uses",
+   "target": "TieredCompaction",
+   "verdict": "supported",
+   "reason": "Quote says Harness has a TieredCompaction orchestrator."
+  },
+  {
+   "id": 1,
+   "source": "Pydantic AI Harness",
+   "relation": "uses",
+   "target": "LLM summarization",
+   "verdict": "supported",
+   "reason": "Quote says Harness packages strategies plus LLM summarization."
+  },
+  {
+   "id": 2,
+   "source": "TieredCompaction",
+   "relation": "part_of",
+   "target": "Pydantic AI Harness",
+   "verdict": "supported",
+   "reason": "TieredCompaction is described as the Harness's orchestrator component."
+  },
+  {
+   "id": 3,
+   "source": "OpenAIResponsesModel",
+   "relation": "uses",
+   "target": "/responses/compact",
+   "verdict": "supported",
+   "reason": "Quote explicitly says OpenAIResponsesModel calls /responses/compact."
+  },
+  {
+   "id": 4,
+   "source": "AnthropicModel",
+   "relation": "uses",
+   "target": "on-demand compaction",
+   "verdict": "supported",
+   "reason": "Quote explicitly says AnthropicModel uses on-demand compaction."
+  },
+  {
+   "id": 5,
+   "source": "OpenAIResponsesModel",
+   "relation": "uses",
+   "target": "ModelResponse",
+   "verdict": "co_mention",
+   "reason": "Quote says it returns a ModelResponse, not that it uses it."
+  },
+  {
+   "id": 6,
+   "source": "AnthropicModel",
+   "relation": "uses",
+   "target": "ModelResponse",
+   "verdict": "co_mention",
+   "reason": "Quote says it returns a ModelResponse, not that it uses it."
+  }
+ ]
+}

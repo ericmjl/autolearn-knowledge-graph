@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-how-we-monitor-internal-coding-agents-for-misalignment",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1026,
+ "completion_tokens": 612,
+ "reasoning_tokens": 400,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.8,
+ "completion_tokens_all": 612,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "GPT-5.4 Thinking",
+   "verdict": "supported",
+   "reason": "Quote says GPT-5.4 Thinking reviews chains/tool calls/outputs in OpenAI's monitoring system."
+  },
+  {
+   "id": 1,
+   "source": "internal coding agents",
+   "relation": "part_of",
+   "target": "OpenAI",
+   "verdict": "supported",
+   "reason": "Quote refers to OpenAI's \"internal coding agents\", indicating they belong to OpenAI."
+  },
+  {
+   "id": 2,
+   "source": "control evaluations",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "verdict": "supported",
+   "reason": "Quote says OpenAI plans control evaluations."
+  },
+  {
+   "id": 3,
+   "source": "collusion checks",
+   "relation": "part_of",
+   "target": "control evaluations",
+   "verdict": "supported",
+   "reason": "Quote lists collusion checks as included in control evaluations."
+  },
+  {
+   "id": 4,
+   "source": "false-negative rates",
+   "relation": "depends_on",
+   "target": "red-teaming",
+   "verdict": "supported",
+   "reason": "Quote says false-negative rates remain unquantified without red-teaming."
+  }
+ ]
+}

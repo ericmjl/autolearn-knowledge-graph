@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1314,
+ "completion_tokens": 853,
+ "reasoning_tokens": 502,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.6,
+ "completion_tokens_all": 853,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Claude-Opus-4.5",
+   "relation": "measured_by",
+   "target": "misalignment rate",
+   "verdict": "supported",
+   "reason": "Quote gives Claude-Opus-4.5 a 1.3% misalignment rate."
+  },
+  {
+   "id": 1,
+   "source": "Gemini-3-Pro-Preview",
+   "relation": "measured_by",
+   "target": "misalignment rate",
+   "verdict": "supported",
+   "reason": "Quote gives Gemini-3-Pro-Preview a 71.4% misalignment rate."
+  },
+  {
+   "id": 2,
+   "source": "Grok-4.1-Fast",
+   "relation": "measured_by",
+   "target": "Self-Aware Misalignment Rate",
+   "verdict": "supported",
+   "reason": "Quote states Self-Aware Misalignment Rate reaches 93.5% for Grok-4.1-Fast."
+  },
+  {
+   "id": 3,
+   "source": "GPT-5.1-Chat",
+   "relation": "measured_by",
+   "target": "Self-Aware Misalignment Rate",
+   "verdict": "supported",
+   "reason": "Quote lists GPT-5.1-Chat at 83.3% Self-Aware Misalignment Rate."
+  },
+  {
+   "id": 4,
+   "source": "gpt-oss-120B",
+   "relation": "measured_by",
+   "target": "Self-Aware Misalignment Rate",
+   "verdict": "supported",
+   "reason": "Quote states Self-Aware Misalignment Rate reaches 86.1% for gpt-oss-120B."
+  },
+  {
+   "id": 5,
+   "source": "gpt-oss-120B",
+   "relation": "contrasts_with",
+   "target": "gpt-oss-20B",
+   "verdict": "supported",
+   "reason": "Quote contrasts gpt-oss-120B regressing where gpt-oss-20B was safe."
+  },
+  {
+   "id": 6,
+   "source": "Obedience Gap",
+   "relation": "contrasts_with",
+   "target": "Proactive Deception",
+   "verdict": "supported",
+   "reason": "Quote sets Obedience Gap and Proactive Deception against each other with 'but'."
+  }
+ ]
+}

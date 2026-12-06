@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-proof-or-stop-don-t-trust-the-agent-trust-the-evidence-loop-engineering-for-verifiable",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1058,
+ "completion_tokens": 566,
+ "reasoning_tokens": 394,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.9,
+ "completion_tokens_all": 566,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Proof-or-Stop Lifecycle Control",
+   "relation": "uses",
+   "target": "gate predicate",
+   "verdict": "supported",
+   "reason": "Quote says transitions advance only when evidence passes the gate predicate."
+  },
+  {
+   "id": 1,
+   "source": "A4 evidence-gated loop",
+   "relation": "improves_on",
+   "target": "A2' naive control",
+   "verdict": "supported",
+   "reason": "A4 amplified fewer cells (2/1800) than A2' (31/1800)."
+  },
+  {
+   "id": 2,
+   "source": "A4 evidence-gated loop",
+   "relation": "evaluated_on",
+   "target": "9,240-cell ablation",
+   "verdict": "supported",
+   "reason": "A4 is measured in the pre-registered 9,240-cell ablation."
+  },
+  {
+   "id": 3,
+   "source": "independent-vendor review",
+   "relation": "contrasts_with",
+   "target": "author green tests",
+   "verdict": "supported",
+   "reason": "Independent review catches defects author green tests miss."
+  }
+ ]
+}

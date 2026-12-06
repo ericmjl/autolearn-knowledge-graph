@@ -1,0 +1,109 @@
+{
+ "note": "claim-level-judges-need-repeated-re-validation-not-one-time-calibration",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0c1f0cde98b59dc2",
+ "extracted_at": "2026-12-04T11:45:00-05:00",
+ "prompt_tokens": 1316,
+ "completion_tokens": 3770,
+ "reasoning_tokens": 3011,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 64.4,
+ "completion_tokens_all": 3770,
+ "entities": [
+  {
+   "name": "claim-level judges",
+   "type": "Concept",
+   "quote": "Claim-level judges need repeated re-validation, not one-time calibration"
+  },
+  {
+   "name": "one-time calibration",
+   "type": "Concept",
+   "quote": "The fix is a standing validation loop, not a one-time calibration"
+  },
+  {
+   "name": "standing validation loop",
+   "type": "Concept",
+   "quote": "The fix is a standing validation loop, not a one-time calibration"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "chance-correct with Cohen's kappa"
+  },
+  {
+   "name": "paired AB+BA position swaps",
+   "type": "Method",
+   "quote": "run paired AB+BA position swaps"
+  },
+  {
+   "name": "consistency-bias paradox",
+   "type": "Concept",
+   "quote": "audit the consistency-bias paradox when test-retest tops 0.95"
+  },
+  {
+   "name": "faithfulness score",
+   "type": "Metric",
+   "quote": "gate releases on both the faithfulness score and the validation evidence"
+  },
+  {
+   "name": "validation evidence",
+   "type": "Concept",
+   "quote": "gate releases on both the faithfulness score and the validation evidence"
+  },
+  {
+   "name": "Reliability without Validity: A Systematic, Large-Scale Evaluation of LLM-as-a-Judge Models Across Agreement, Consistency, and Bias",
+   "type": "Paper",
+   "quote": "- [[notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models|Reliability without Validity: A Systematic, Large-Scale Evaluation of LLM-as-a-Judge Models Across Agreement, Consistency, and Bias]]"
+  }
+ ],
+ "relations": [
+  {
+   "source": "standing validation loop",
+   "relation": "contrasts_with",
+   "target": "one-time calibration",
+   "quote": "The fix is a standing validation loop, not a one-time calibration",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets standing validation loop against one-time calibration with \"not\"."
+  },
+  {
+   "source": "standing validation loop",
+   "relation": "uses",
+   "target": "paired AB+BA position swaps",
+   "quote": "The fix is a standing validation loop, not a one-time calibration: chance-correct with Cohen's kappa, run paired AB+BA position swaps",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the fix (standing validation loop) runs paired AB+BA position swaps.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "claim-level judges",
+   "relation": "contrasts_with",
+   "target": "one-time calibration",
+   "quote": "Claim-level judges need repeated re-validation, not one-time calibration",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote contrasts repeated re-validation with one-time calibration, not claim-level judges directly."
+  },
+  {
+   "source": "standing validation loop",
+   "relation": "uses",
+   "target": "Cohen's kappa",
+   "quote": "The fix is a standing validation loop, not a one-time calibration: chance-correct with Cohen's kappa",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the fix (standing validation loop) chance-corrects with Cohen's kappa.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

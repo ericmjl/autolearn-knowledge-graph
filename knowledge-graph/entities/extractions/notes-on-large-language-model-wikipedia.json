@@ -1,0 +1,144 @@
+{
+ "note": "notes-on-large-language-model-wikipedia",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f06be2fb0a05381a",
+ "extracted_at": "2026-12-05T05:46:14-05:00",
+ "prompt_tokens": 1551,
+ "completion_tokens": 5091,
+ "reasoning_tokens": 4045,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 89.4,
+ "completion_tokens_all": 5091,
+ "entities": [
+  {
+   "name": "agentic patterns",
+   "type": "Concept",
+   "quote": "agentic patterns such as prompt chaining, Reflexion, DEPS, and Monte Carlo tree search"
+  },
+  {
+   "name": "prompt chaining",
+   "type": "Method",
+   "quote": "Prompt chaining decomposes complex problems into steps."
+  },
+  {
+   "name": "Reflexion",
+   "type": "Method",
+   "quote": "Reflexion stores lessons learned as long-term memory."
+  },
+  {
+   "name": "Monte Carlo tree search",
+   "type": "Method",
+   "quote": "agentic patterns such as prompt chaining, Reflexion, DEPS, and Monte Carlo tree search"
+  },
+  {
+   "name": "Chain-of-thought prompting",
+   "type": "Method",
+   "quote": "Chain-of-thought prompting improves correctness."
+  },
+  {
+   "name": "Few-shot prompting",
+   "type": "Method",
+   "quote": "Few-shot prompting adapts LLMs without fine-tuning."
+  },
+  {
+   "name": "fine-tuning",
+   "type": "Method",
+   "quote": "Few-shot prompting adapts LLMs without fine-tuning."
+  },
+  {
+   "name": "Reasoning models",
+   "type": "Concept",
+   "quote": "Reasoning models trade compute for accuracy."
+  },
+  {
+   "name": "OpenAI o1",
+   "type": "Tool",
+   "quote": "Models like OpenAI o1 and DeepSeek-R1 generate step-by-step analysis"
+  },
+  {
+   "name": "DeepSeek-R1",
+   "type": "Tool",
+   "quote": "Models like OpenAI o1 and DeepSeek-R1 generate step-by-step analysis"
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "outperform GPT-4o on math/logic tasks"
+  },
+  {
+   "name": "Biased training data",
+   "type": "Concept",
+   "quote": "Biased training data degrades output reliability."
+  }
+ ],
+ "relations": [
+  {
+   "source": "prompt chaining",
+   "relation": "part_of",
+   "target": "agentic patterns",
+   "quote": "agentic patterns such as prompt chaining, Reflexion, DEPS, and Monte Carlo tree search",
+   "verifier": "supported",
+   "verifier_reason": "Prompt chaining is listed as an example of agentic patterns."
+  },
+  {
+   "source": "Reflexion",
+   "relation": "part_of",
+   "target": "agentic patterns",
+   "quote": "agentic patterns such as prompt chaining, Reflexion, DEPS, and Monte Carlo tree search",
+   "verifier": "supported",
+   "verifier_reason": "Reflexion is listed as an example of agentic patterns."
+  },
+  {
+   "source": "Monte Carlo tree search",
+   "relation": "part_of",
+   "target": "agentic patterns",
+   "quote": "agentic patterns such as prompt chaining, Reflexion, DEPS, and Monte Carlo tree search",
+   "verifier": "supported",
+   "verifier_reason": "Monte Carlo tree search is listed as an example of agentic patterns."
+  },
+  {
+   "source": "OpenAI o1",
+   "relation": "part_of",
+   "target": "Reasoning models",
+   "quote": "Reasoning models trade compute for accuracy. Models like OpenAI o1 and DeepSeek-R1 generate step-by-step analysis",
+   "verifier": "supported",
+   "verifier_reason": "OpenAI o1 is given as a model of reasoning models."
+  },
+  {
+   "source": "DeepSeek-R1",
+   "relation": "part_of",
+   "target": "Reasoning models",
+   "quote": "Reasoning models trade compute for accuracy. Models like OpenAI o1 and DeepSeek-R1 generate step-by-step analysis",
+   "verifier": "supported",
+   "verifier_reason": "DeepSeek-R1 is given as a model of reasoning models."
+  },
+  {
+   "source": "Reasoning models",
+   "relation": "improves_on",
+   "target": "GPT-4o",
+   "quote": "Reasoning models trade compute for accuracy. Models like OpenAI o1 and DeepSeek-R1 generate step-by-step analysis and outperform GPT-4o on math/logic tasks",
+   "verifier": "supported",
+   "verifier_reason": "Reasoning models outperform GPT-4o on math/logic tasks."
+  },
+  {
+   "source": "Few-shot prompting",
+   "relation": "contrasts_with",
+   "target": "fine-tuning",
+   "quote": "Few-shot prompting adapts LLMs without fine-tuning. Providing a few rounds of Q&A or task examples in the input lets an LLM understand the desired format and adapt to any task without fine-tuning.",
+   "verifier": "supported",
+   "verifier_reason": "Few-shot prompting adapts LLMs without fine-tuning."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

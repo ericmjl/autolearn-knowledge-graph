@@ -1,0 +1,115 @@
+{
+ "note": "notes-on-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6dcd46cf863c2efc",
+ "extracted_at": "2026-12-04T23:16:34-05:00",
+ "prompt_tokens": 1765,
+ "completion_tokens": 6177,
+ "reasoning_tokens": 5344,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 140.1,
+ "completion_tokens_all": 6177,
+ "entities": [
+  {
+   "name": "Claw-SWE-Bench",
+   "type": "Dataset",
+   "quote": "Claw-SWE-Bench is a unified benchmark for general-purpose agent harnesses on real-world GitHub issue-resolution tasks."
+  },
+  {
+   "name": "SWE-bench-Multilingual",
+   "type": "Dataset",
+   "quote": "SWE-bench-Multilingual containers leak future commits to non-Python repos."
+  },
+  {
+   "name": "Hermes Agent",
+   "type": "Tool",
+   "quote": "Hermes Agent leads all three models"
+  },
+  {
+   "name": "GenericAgent",
+   "type": "Tool",
+   "quote": "(Hermes 62.8% vs GenericAgent 38.5%)"
+  },
+  {
+   "name": "GLM 5.1",
+   "type": "Tool",
+   "quote": "under GLM 5.1"
+  },
+  {
+   "name": "Qwen 3.6-flash",
+   "type": "Tool",
+   "quote": "Qwen 3.6-flash 62.8%"
+  },
+  {
+   "name": "Opus 4.7",
+   "type": "Tool",
+   "quote": "Opus 4.7 drops 8.0 pp"
+  },
+  {
+   "name": "OpenClaw",
+   "type": "Tool",
+   "quote": "Fixing OpenClaw and comparing eight models"
+  },
+  {
+   "name": "Pass@1",
+   "type": "Metric",
+   "quote": "Harness choice swings Pass@1 by as much as 24.3 pp at fixed model."
+  },
+  {
+   "name": "full adapter",
+   "type": "Method",
+   "quote": "the full adapter cuts apply failures below 1.5%"
+  },
+  {
+   "name": "bare adapter",
+   "type": "Method",
+   "quote": "The bare adapter reaches only 19.3% resolved"
+  },
+  {
+   "name": "Lite-80",
+   "type": "Dataset",
+   "quote": "Lite-80 approximates full-350 at roughly a quarter of the cost."
+  }
+ ],
+ "relations": [
+  {
+   "source": "full adapter",
+   "relation": "improves_on",
+   "target": "bare adapter",
+   "quote": "The bare adapter reaches only 19.3% resolved with 69.1% apply failures, while the full adapter cuts apply failures below 1.5% and raises resolved rate to 71.2% under GLM 5.1.",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly contrasts full adapter's higher resolved rate and lower failures vs bare adapter."
+  },
+  {
+   "source": "Hermes Agent",
+   "relation": "improves_on",
+   "target": "GenericAgent",
+   "quote": "Hermes Agent leads all three models (GLM 5.1 73.1%, Qwen 3.6-flash 62.8%, DeepSeek-V4.1-Flash 81.7%), while the largest gap on Qwen 3.6-flash reaches 24.3 pp (Hermes 62.8% vs GenericAgent 38.5%).",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Hermes leads and exceeds GenericAgent (62.8% vs 38.5%)."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Claw-SWE-Bench",
+    "relation": "evaluated_on",
+    "target": "OpenClaw",
+    "quote": "Claw-SWE-Bench: A Benchmark for Evaluating OpenClaw-style Agent Harnesses on Coding Tasks"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

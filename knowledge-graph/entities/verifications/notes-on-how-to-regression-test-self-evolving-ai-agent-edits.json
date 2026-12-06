@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-how-to-regression-test-self-evolving-ai-agent-edits",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1073,
+ "completion_tokens": 1477,
+ "reasoning_tokens": 1221,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.1,
+ "completion_tokens_all": 1477,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "evolved agents",
+   "relation": "evaluated_on",
+   "target": "SEABench",
+   "verdict": "supported",
+   "reason": "Quote places evolved agents in stress-tested SEABench trajectories."
+  },
+  {
+   "id": 1,
+   "source": "evolved agents",
+   "relation": "measured_by",
+   "target": "downstream tests",
+   "verdict": "supported",
+   "reason": "Completion count is reported over downstream tests."
+  },
+  {
+   "id": 2,
+   "source": "evolved agents",
+   "relation": "measured_by",
+   "target": "safety failures",
+   "verdict": "supported",
+   "reason": "Quote reports 316 safety failures for evolved agents."
+  },
+  {
+   "id": 3,
+   "source": "delayed-regression gate",
+   "relation": "depends_on",
+   "target": "matched baseline",
+   "verdict": "supported",
+   "reason": "Gate needs a matched baseline."
+  },
+  {
+   "id": 4,
+   "source": "delayed-regression gate",
+   "relation": "depends_on",
+   "target": "held-out later tasks",
+   "verdict": "supported",
+   "reason": "Gate needs held-out later tasks."
+  },
+  {
+   "id": 5,
+   "source": "SEABench",
+   "relation": "contrasts_with",
+   "target": "deployment prevalence estimates",
+   "verdict": "supported",
+   "reason": "Quote contrasts SEABench failure rates with deployment prevalence estimates."
+  },
+  {
+   "id": 6,
+   "source": "independent acceptance checks",
+   "relation": "uses",
+   "target": "harness changes",
+   "verdict": "co_mention",
+   "reason": "Checks are used for harness changes, not on/with them."
+  }
+ ]
+}

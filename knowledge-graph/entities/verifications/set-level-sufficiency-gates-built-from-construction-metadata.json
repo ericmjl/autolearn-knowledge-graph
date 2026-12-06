@@ -1,0 +1,86 @@
+{
+ "note": "set-level-sufficiency-gates-built-from-construction-metadata",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1282,
+ "completion_tokens": 1155,
+ "reasoning_tokens": 796,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.1,
+ "completion_tokens_all": 1155,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Set-level sufficiency gates",
+   "relation": "uses",
+   "target": "construction metadata",
+   "verdict": "supported",
+   "reason": "Quote says gates are built from construction metadata."
+  },
+  {
+   "id": 1,
+   "source": "SURE-RAG",
+   "relation": "evaluated_on",
+   "target": "HotpotQA-RAG v3",
+   "verdict": "supported",
+   "reason": "SURE-RAG reaches a score on HotpotQA-RAG v3."
+  },
+  {
+   "id": 2,
+   "source": "SURE-RAG",
+   "relation": "measured_by",
+   "target": "Macro-F1",
+   "verdict": "supported",
+   "reason": "Quote reports SURE-RAG's Macro-F1 score."
+  },
+  {
+   "id": 3,
+   "source": "SURE-RAG",
+   "relation": "improves_on",
+   "target": "mean pooling",
+   "verdict": "supported",
+   "reason": "Quote says SURE-RAG is far above mean pooling."
+  },
+  {
+   "id": 4,
+   "source": "SURE-RAG",
+   "relation": "improves_on",
+   "target": "GPT-4o",
+   "verdict": "supported",
+   "reason": "Quote compares SURE-RAG favorably to GPT-4o judge."
+  },
+  {
+   "id": 5,
+   "source": "HotpotQA-RAG v3",
+   "relation": "uses",
+   "target": "construction metadata",
+   "verdict": "supported",
+   "reason": "Quote says HotpotQA-RAG v3 derives labels from metadata."
+  },
+  {
+   "id": 6,
+   "source": "SURE-RAG",
+   "relation": "evaluated_on",
+   "target": "HaluBench",
+   "verdict": "supported",
+   "reason": "Quote places SURE-RAG on HaluBench with a score."
+  },
+  {
+   "id": 7,
+   "source": "SURE-RAG",
+   "relation": "measured_by",
+   "target": "unsafe-F1",
+   "verdict": "supported",
+   "reason": "Quote reports SURE-RAG's unsafe-F1 value."
+  },
+  {
+   "id": 8,
+   "source": "GPT-4o",
+   "relation": "contrasts_with",
+   "target": "SURE-RAG",
+   "verdict": "supported",
+   "reason": "Quote sets GPT-4o against SURE-RAG."
+  }
+ ]
+}

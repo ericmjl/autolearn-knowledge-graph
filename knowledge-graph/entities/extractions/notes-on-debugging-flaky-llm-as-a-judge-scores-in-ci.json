@@ -1,0 +1,149 @@
+{
+ "note": "notes-on-debugging-flaky-llm-as-a-judge-scores-in-ci",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f9350b83592b8c1d",
+ "extracted_at": "2026-12-06T01:07:47-05:00",
+ "prompt_tokens": 1875,
+ "completion_tokens": 4063,
+ "reasoning_tokens": 3050,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 103.7,
+ "completion_tokens_all": 4063,
+ "entities": [
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "A practical guide to stabilizing flaky LLM-as-a-judge scores in CI."
+  },
+  {
+   "name": "flaky judge scores",
+   "type": "Concept",
+   "quote": "flaky judge scores are not random test noise"
+  },
+  {
+   "name": "random test noise",
+   "type": "Concept",
+   "quote": "flaky judge scores are not random test noise"
+  },
+  {
+   "name": "stabilization recipe",
+   "type": "Method",
+   "quote": "The stabilization recipe freezes the failing CI evidence first, then builds a variance root-cause tree, runs a controlled repeat matrix"
+  },
+  {
+   "name": "variance root-cause tree",
+   "type": "Method",
+   "quote": "A variance root-cause tree with trace fields and isolation experiments beats a single generic root cause."
+  },
+  {
+   "name": "single generic root cause",
+   "type": "Concept",
+   "quote": "A variance root-cause tree with trace fields and isolation experiments beats a single generic root cause."
+  },
+  {
+   "name": "decision policy",
+   "type": "Method",
+   "quote": "Single mean cutoffs oscillate and get replaced by a decision policy."
+  },
+  {
+   "name": "single mean cutoffs",
+   "type": "Concept",
+   "quote": "Single mean cutoffs oscillate and get replaced by a decision policy."
+  },
+  {
+   "name": "human review",
+   "type": "Concept",
+   "quote": "then an explicit inconclusive state. Near the boundary, gather a declared number of additional repetitions or request human review."
+  },
+  {
+   "name": "blinded panel",
+   "type": "Method",
+   "quote": "Calibration requires a blinded panel and human review as a load-bearing layer."
+  }
+ ],
+ "relations": [
+  {
+   "source": "flaky judge scores",
+   "relation": "contrasts_with",
+   "target": "random test noise",
+   "quote": "flaky judge scores are not random test noise",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts flaky judge scores with random test noise."
+  },
+  {
+   "source": "variance root-cause tree",
+   "relation": "part_of",
+   "target": "stabilization recipe",
+   "quote": "The stabilization recipe freezes the failing CI evidence first, then builds a variance root-cause tree, runs a controlled repeat matrix",
+   "verifier": "supported",
+   "verifier_reason": "Recipe builds the variance root-cause tree as a stage."
+  },
+  {
+   "source": "variance root-cause tree",
+   "relation": "improves_on",
+   "target": "single generic root cause",
+   "quote": "A variance root-cause tree with trace fields and isolation experiments beats a single generic root cause.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the tree beats a single generic root cause."
+  },
+  {
+   "source": "decision policy",
+   "relation": "improves_on",
+   "target": "single mean cutoffs",
+   "quote": "Single mean cutoffs oscillate and get replaced by a decision policy.",
+   "verifier": "supported",
+   "verifier_reason": "Decision policy replaces oscillating single mean cutoffs."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "controlled repeat matrix",
+    "type": "Method",
+    "quote": "Controlled repeat matrices with paired evaluation and cache-bypassing repeats expose the variance source."
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "controlled repeat matrix",
+    "relation": "part_of",
+    "target": "stabilization recipe",
+    "quote": "The stabilization recipe freezes the failing CI evidence first, then builds a variance root-cause tree, runs a controlled repeat matrix"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "decision policy",
+    "relation": "part_of",
+    "target": "stabilization recipe",
+    "quote": "The stabilization recipe freezes the failing CI evidence first, then builds a variance root-cause tree, runs a controlled repeat matrix"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "decision policy",
+   "relation": "depends_on",
+   "target": "human review",
+   "quote": "Single mean cutoffs oscillate and get replaced by a decision policy. Define deterministic vetoes first, then stable quality evidence, then an explicit inconclusive state. Near the boundary, gather a declared number of additional repetitions or request human review.",
+   "verifier": "co_mention",
+   "verifier_reason": "Human review is an optional boundary action, not a stated dependency."
+  }
+ ]
+}

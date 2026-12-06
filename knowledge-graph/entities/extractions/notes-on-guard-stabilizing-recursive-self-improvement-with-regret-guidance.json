@@ -1,0 +1,315 @@
+{
+ "note": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "cf5cd507e59fe207",
+ "extracted_at": "2026-12-05T02:44:21-05:00",
+ "seconds": 1078.9,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 43003,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "GUARD",
+   "type": "Paper",
+   "quote": "Notes on: GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance"
+  },
+  {
+   "name": "Recursive Self-Improvement",
+   "type": "Concept",
+   "quote": "Stabilizing Recursive Self-Improvement with Regret Guidance"
+  },
+  {
+   "name": "Regret Guidance",
+   "type": "Method",
+   "quote": "Stabilizing Recursive Self-Improvement with Regret Guidance"
+  },
+  {
+   "name": "Soft-HURT",
+   "type": "Method",
+   "quote": "promotes a winner only through a Soft-HURT gate that requires gains to outweigh induced regressions"
+  },
+  {
+   "name": "paired directional regret",
+   "type": "Method",
+   "quote": "ranks criteria by paired directional regret (newly broken behaviors ahead of unsolved gaps, mastered criteria pinned)"
+  },
+  {
+   "name": "two-layer self-reviewer",
+   "type": "Method",
+   "quote": "grades completed trajectories against it with a two-layer self-reviewer (sandbox execution checks plus semantic trace judgments)"
+  },
+  {
+   "name": "group-standardized fitness",
+   "type": "Metric",
+   "quote": "samples a parallel group of candidate harnesses scored on the same tasks with group-standardized fitness"
+  },
+  {
+   "name": "harness",
+   "type": "Concept",
+   "quote": "its inspectable harness (prompts, skills, tool rules, memory) evolves each round"
+  },
+  {
+   "name": "PAST-Bench",
+   "type": "Dataset",
+   "quote": "Across PAST-Bench, EvoHarnessBench, and Drift Gauntlet it improves without catastrophic forgetting or memory pollution while cutting tokens per task."
+  },
+  {
+   "name": "EvoHarnessBench",
+   "type": "Dataset",
+   "quote": "Across PAST-Bench, EvoHarnessBench, and Drift Gauntlet it improves without catastrophic forgetting or memory pollution while cutting tokens per task."
+  },
+  {
+   "name": "Drift Gauntlet",
+   "type": "Dataset",
+   "quote": "Across PAST-Bench, EvoHarnessBench, and Drift Gauntlet it improves without catastrophic forgetting or memory pollution while cutting tokens per task."
+  },
+  {
+   "name": "Self-editing harness loops",
+   "type": "Concept",
+   "quote": "Self-editing harness loops fail by conflating regressions with gaps."
+  },
+  {
+   "name": "Free-form reflection",
+   "type": "Method",
+   "quote": "Free-form reflection and scalar task scores mix two distinct signals"
+  },
+  {
+   "name": "Pre-execution atomic binary checklists",
+   "type": "Concept",
+   "quote": "Tasks are decomposed into pre-execution atomic binary checklists."
+  },
+  {
+   "name": "Two-layer grading",
+   "type": "Method",
+   "quote": "Two-layer grading separates execution from semantics."
+  },
+  {
+   "name": "Parallel candidate pooling",
+   "type": "Method",
+   "quote": "Parallel candidate pooling gives credit isolation without a critic."
+  },
+  {
+   "name": "Within-group standardized fitness",
+   "type": "Metric",
+   "quote": "scores them on the same task batch by within-group standardized fitness R = Perf - beta*|Q-| + gamma*|Q+|"
+  },
+  {
+   "name": "Sequential search",
+   "type": "Method",
+   "quote": "Parallel two-candidate pooling beats sequential search and cuts rejected gate rounds by 64%."
+  },
+  {
+   "name": "Catastrophic forgetting",
+   "type": "Concept",
+   "quote": "Mixing them across rounds causes local overfitting (over-triggering), catastrophic forgetting, and memory pollution"
+  },
+  {
+   "name": "Frequency ranking 1-obey",
+   "type": "Method",
+   "quote": "frequency ranking 1-obey fails regression dominance, signed difference fails pinning."
+  },
+  {
+   "name": "Parallel two-candidate pooling",
+   "type": "Method",
+   "quote": "Parallel two-candidate pooling beats sequential search and cuts rejected gate rounds by 64%."
+  },
+  {
+   "name": "GEPA",
+   "type": "Method",
+   "quote": "outranks GEPA on final mean (73.22% vs 72.40%)"
+  },
+  {
+   "name": "professional suites",
+   "type": "Dataset",
+   "quote": "across Drift Gauntlet, EvoHarnessBench, and professional suites"
+  },
+  {
+   "name": "Delta_test",
+   "type": "Metric",
+   "quote": "satisfied Delta_test >= 0 on held-out tasks"
+  },
+  {
+   "name": "final mean",
+   "type": "Metric",
+   "quote": "outranks GEPA on final mean (73.22% vs 72.40%)"
+  },
+  {
+   "name": "tokens per task",
+   "type": "Concept",
+   "quote": "cuts tokens per task by 54.5% versus the base agent"
+  },
+  {
+   "name": "base agent",
+   "type": "Tool",
+   "quote": "cuts tokens per task by 54.5% versus the base agent"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GUARD",
+   "relation": "uses",
+   "target": "Regret Guidance",
+   "quote": "GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance",
+   "verifier": "supported",
+   "verifier_reason": "Title says GUARD stabilizes recursive self-improvement with Regret Guidance.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GUARD",
+   "relation": "uses",
+   "target": "Soft-HURT",
+   "quote": "GUARD is a reference-free continual harness-evolution framework for autonomous agents: a frozen model stays fixed while its inspectable harness (prompts, skills, tool rules, memory) evolves each round. It decomposes each task into a fixed pre-execution checklist of atomic binary predicates, grades completed trajectories against it with a two-layer self-reviewer (sandbox execution checks plus semantic trace judgments), ranks criteria by paired directional regret (newly broken behaviors ahead of unsolved gaps, mastered criteria pinned), samples a parallel group of candidate harnesses scored on the same tasks with group-standardized fitness, and promotes a winner only through a Soft-HURT gate that requires gains to outweigh induced regressions, logging rejected edits.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says winner is promoted only through a Soft-HURT gate.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GUARD",
+   "relation": "uses",
+   "target": "paired directional regret",
+   "quote": "GUARD is a reference-free continual harness-evolution framework for autonomous agents: a frozen model stays fixed while its inspectable harness (prompts, skills, tool rules, memory) evolves each round. It decomposes each task into a fixed pre-execution checklist of atomic binary predicates, grades completed trajectories against it with a two-layer self-reviewer (sandbox execution checks plus semantic trace judgments), ranks criteria by paired directional regret (newly broken behaviors ahead of unsolved gaps, mastered criteria pinned), samples a parallel group of candidate harnesses scored on the same tasks with group-standardized fitness, and promotes a winner only through a Soft-HURT gate that requires gains to outweigh induced regressions, logging rejected edits.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says criteria are ranked by paired directional regret.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GUARD",
+   "relation": "uses",
+   "target": "two-layer self-reviewer",
+   "quote": "GUARD is a reference-free continual harness-evolution framework for autonomous agents: a frozen model stays fixed while its inspectable harness (prompts, skills, tool rules, memory) evolves each round. It decomposes each task into a fixed pre-execution checklist of atomic binary predicates, grades completed trajectories against it with a two-layer self-reviewer (sandbox execution checks plus semantic trace judgments), ranks criteria by paired directional regret (newly broken behaviors ahead of unsolved gaps, mastered criteria pinned), samples a parallel group of candidate harnesses scored on the same tasks with group-standardized fitness, and promotes a winner only through a Soft-HURT gate that requires gains to outweigh induced regressions, logging rejected edits.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says trajectories are graded with a two-layer self-reviewer.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GUARD",
+   "relation": "evaluated_on",
+   "target": "PAST-Bench",
+   "quote": "GUARD is a reference-free continual harness-evolution framework for autonomous agents: a frozen model stays fixed while its inspectable harness (prompts, skills, tool rules, memory) evolves each round. It decomposes each task into a fixed pre-execution checklist of atomic binary predicates, grades completed trajectories against it with a two-layer self-reviewer (sandbox execution checks plus semantic trace judgments), ranks criteria by paired directional regret (newly broken behaviors ahead of unsolved gaps, mastered criteria pinned), samples a parallel group of candidate harnesses scored on the same tasks with group-standardized fitness, and promotes a winner only through a Soft-HURT gate that requires gains to outweigh induced regressions, logging rejected edits. At test time one frozen harness runs a single pass. Across PAST-Bench, EvoHarnessBench, and Drift Gauntlet it improves without catastrophic forgetting or memory pollution while cutting tokens per task.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says GUARD improves across PAST-Bench."
+  },
+  {
+   "source": "GUARD",
+   "relation": "evaluated_on",
+   "target": "EvoHarnessBench",
+   "quote": "GUARD is a reference-free continual harness-evolution framework for autonomous agents: a frozen model stays fixed while its inspectable harness (prompts, skills, tool rules, memory) evolves each round. It decomposes each task into a fixed pre-execution checklist of atomic binary predicates, grades completed trajectories against it with a two-layer self-reviewer (sandbox execution checks plus semantic trace judgments), ranks criteria by paired directional regret (newly broken behaviors ahead of unsolved gaps, mastered criteria pinned), samples a parallel group of candidate harnesses scored on the same tasks with group-standardized fitness, and promotes a winner only through a Soft-HURT gate that requires gains to outweigh induced regressions, logging rejected edits. At test time one frozen harness runs a single pass. Across PAST-Bench, EvoHarnessBench, and Drift Gauntlet it improves without catastrophic forgetting or memory pollution while cutting tokens per task.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says GUARD improves across EvoHarnessBench."
+  },
+  {
+   "source": "GUARD",
+   "relation": "evaluated_on",
+   "target": "Drift Gauntlet",
+   "quote": "GUARD is a reference-free continual harness-evolution framework for autonomous agents: a frozen model stays fixed while its inspectable harness (prompts, skills, tool rules, memory) evolves each round. It decomposes each task into a fixed pre-execution checklist of atomic binary predicates, grades completed trajectories against it with a two-layer self-reviewer (sandbox execution checks plus semantic trace judgments), ranks criteria by paired directional regret (newly broken behaviors ahead of unsolved gaps, mastered criteria pinned), samples a parallel group of candidate harnesses scored on the same tasks with group-standardized fitness, and promotes a winner only through a Soft-HURT gate that requires gains to outweigh induced regressions, logging rejected edits. At test time one frozen harness runs a single pass. Across PAST-Bench, EvoHarnessBench, and Drift Gauntlet it improves without catastrophic forgetting or memory pollution while cutting tokens per task.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says GUARD improves across Drift Gauntlet."
+  },
+  {
+   "source": "GUARD",
+   "relation": "uses",
+   "target": "harness",
+   "quote": "GUARD is a reference-free continual harness-evolution framework for autonomous agents: a frozen model stays fixed while its inspectable harness (prompts, skills, tool rules, memory) evolves each round.",
+   "verifier": "supported",
+   "verifier_reason": "GUARD is a harness-evolution framework whose inspectable harness evolves each round.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Parallel two-candidate pooling",
+   "relation": "improves_on",
+   "target": "Sequential search",
+   "quote": "Parallel two-candidate pooling beats sequential search and cuts rejected gate rounds by 64%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says parallel two-candidate pooling beats sequential search."
+  },
+  {
+   "source": "Soft-HURT",
+   "relation": "evaluated_on",
+   "target": "Drift Gauntlet",
+   "quote": "every one of the 19/19 execution-gated Soft-HURT promotions across Drift Gauntlet, EvoHarnessBench, and professional suites satisfied Delta_test >= 0 on held-out tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Soft-HURT promotions occur across Drift Gauntlet."
+  },
+  {
+   "source": "Soft-HURT",
+   "relation": "measured_by",
+   "target": "Delta_test",
+   "quote": "every one of the 19/19 execution-gated Soft-HURT promotions across Drift Gauntlet, EvoHarnessBench, and professional suites satisfied Delta_test >= 0 on held-out tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Soft-HURT promotions satisfied Delta_test >= 0."
+  },
+  {
+   "source": "Soft-HURT",
+   "relation": "evaluated_on",
+   "target": "EvoHarnessBench",
+   "quote": "every one of the 19/19 execution-gated Soft-HURT promotions across Drift Gauntlet, EvoHarnessBench, and professional suites satisfied Delta_test >= 0 on held-out tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Soft-HURT promotions occur across EvoHarnessBench."
+  },
+  {
+   "source": "Soft-HURT",
+   "relation": "evaluated_on",
+   "target": "professional suites",
+   "quote": "every one of the 19/19 execution-gated Soft-HURT promotions across Drift Gauntlet, EvoHarnessBench, and professional suites satisfied Delta_test >= 0 on held-out tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Soft-HURT promotions occur across professional suites."
+  },
+  {
+   "source": "GUARD",
+   "relation": "improves_on",
+   "target": "GEPA",
+   "quote": "GUARD improves without forgetting and at lower token cost. On Drift Gauntlet it is the only arm whose stream-mean never drops (0/12 block transitions, zero post-block forgetting on all four streams), outranks GEPA",
+   "verifier": "supported",
+   "verifier_reason": "Quote says GUARD outranks GEPA."
+  },
+  {
+   "source": "GUARD",
+   "relation": "measured_by",
+   "target": "final mean",
+   "quote": "GUARD improves without forgetting and at lower token cost. On Drift Gauntlet it is the only arm whose stream-mean never drops (0/12 block transitions, zero post-block forgetting on all four streams), outranks GEPA on final mean",
+   "verifier": "supported",
+   "verifier_reason": "Quote says GUARD outranks GEPA on final mean."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "tokens per task",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 33,
+  "relations": 18
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "GUARD",
+   "relation": "measured_by",
+   "target": "group-standardized fitness",
+   "quote": "GUARD is a reference-free continual harness-evolution framework for autonomous agents: a frozen model stays fixed while its inspectable harness (prompts, skills, tool rules, memory) evolves each round. It decomposes each task into a fixed pre-execution checklist of atomic binary predicates, grades completed trajectories against it with a two-layer self-reviewer (sandbox execution checks plus semantic trace judgments), ranks criteria by paired directional regret (newly broken behaviors ahead of unsolved gaps, mastered criteria pinned), samples a parallel group of candidate harnesses scored on the same tasks with group-standardized fitness, and promotes a winner only through a Soft-HURT gate that requires gains to outweigh induced regressions, logging rejected edits.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote scores candidate harnesses with group-standardized fitness, not GUARD itself."
+  },
+  {
+   "source": "Parallel candidate pooling",
+   "relation": "uses",
+   "target": "Within-group standardized fitness",
+   "quote": "Parallel candidate pooling gives credit isolation without a critic. Propose samples a parallel group (M >= 2) of candidate harnesses from a single domain-agnostic seed prompt, scores them on the same task batch by within-group standardized fitness R = Perf - beta*|Q-| + gamma*|Q+|",
+   "verifier": "supported",
+   "verifier_reason": "Quote says parallel candidates are scored by within-group standardized fitness.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

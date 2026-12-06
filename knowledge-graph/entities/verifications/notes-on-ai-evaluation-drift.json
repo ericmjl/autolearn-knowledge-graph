@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-ai-evaluation-drift",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1038,
+ "completion_tokens": 622,
+ "reasoning_tokens": 382,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.4,
+ "completion_tokens_all": 622,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "product drift",
+   "relation": "contrasts_with",
+   "target": "measurement drift",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts product drift with measurement drift."
+  },
+  {
+   "id": 1,
+   "source": "judge drift",
+   "relation": "depends_on",
+   "target": "paired replay",
+   "verdict": "supported",
+   "reason": "Quote says judge drift needs paired replay."
+  },
+  {
+   "id": 2,
+   "source": "paired comparisons",
+   "relation": "uses",
+   "target": "frozen judge",
+   "verdict": "co_mention",
+   "reason": "Paired comparisons and frozen judge are separate isolations, not a use relation."
+  },
+  {
+   "id": 3,
+   "source": "stratified risk-weighted sampling",
+   "relation": "improves_on",
+   "target": "Random samples",
+   "verdict": "supported",
+   "reason": "Stratified sampling is contrasted favorably against random samples."
+  },
+  {
+   "id": 4,
+   "source": "regression-set refreshes",
+   "relation": "part_of",
+   "target": "bounded release actions",
+   "verdict": "supported",
+   "reason": "Regression-set refreshes listed as a component of bounded release actions."
+  },
+  {
+   "id": 5,
+   "source": "continuous evaluation",
+   "relation": "uses",
+   "target": "five versioned stores",
+   "verdict": "supported",
+   "reason": "Continuous evaluation is defined as a join across five versioned stores."
+  }
+ ]
+}

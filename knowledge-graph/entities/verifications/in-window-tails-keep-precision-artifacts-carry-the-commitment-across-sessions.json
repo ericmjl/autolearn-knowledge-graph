@@ -1,0 +1,54 @@
+{
+ "note": "in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1045,
+ "completion_tokens": 1042,
+ "reasoning_tokens": 816,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.2,
+ "completion_tokens_all": 1042,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "long-running harness",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "Quote attributes the harness to Anthropic (\"Anthropic's long-running harness\")."
+  },
+  {
+   "id": 1,
+   "source": "Sonnet 4.5",
+   "relation": "contrasts_with",
+   "target": "Opus 4.5",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts Sonnet 4.5 vs Opus 4.5 behavior."
+  },
+  {
+   "id": 2,
+   "source": "handoff files",
+   "relation": "improves_on",
+   "target": "compaction",
+   "verdict": "supported",
+   "reason": "Compaction insufficient; handoff files became essential instead."
+  },
+  {
+   "id": 3,
+   "source": "SDK",
+   "relation": "uses",
+   "target": "compaction",
+   "verdict": "supported",
+   "reason": "\"the SDK's automatic compaction\" indicates SDK uses compaction."
+  },
+  {
+   "id": 4,
+   "source": "Opus 4.5",
+   "relation": "uses",
+   "target": "SDK",
+   "verdict": "co_mention",
+   "reason": "SDK is used by the team under Opus 4.5, not by Opus itself."
+  }
+ ]
+}

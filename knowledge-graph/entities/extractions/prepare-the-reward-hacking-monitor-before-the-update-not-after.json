@@ -1,0 +1,145 @@
+{
+ "note": "prepare-the-reward-hacking-monitor-before-the-update-not-after",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "df80f2aba3d0f5a4",
+ "extracted_at": "2026-12-05T17:26:14-05:00",
+ "prompt_tokens": 1467,
+ "completion_tokens": 6899,
+ "reasoning_tokens": 5780,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 118.9,
+ "completion_tokens_all": 6899,
+ "entities": [
+  {
+   "name": "reward-hacking monitor",
+   "type": "Concept",
+   "quote": "A reward-hacking monitor is strongest when it is prepared before the model changes, not re-tuned after."
+  },
+  {
+   "name": "RET",
+   "type": "Method",
+   "quote": "RET shows a complementary path: train a monitor on synthetic off-policy text elicited by an earlier checkpoint, freeze it, and read it on the updated model's on-policy generations."
+  },
+  {
+   "name": "Stratified validation",
+   "type": "Concept",
+   "quote": "Stratified validation reports what the proactive monitor cannot: which slices are weak."
+  },
+  {
+   "name": "fixed monitor",
+   "type": "Concept",
+   "quote": "that fixed monitor localizes hacking tokens in the updated model with AUROC 0.995"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "that fixed monitor localizes hacking tokens in the updated model with AUROC 0.995"
+  },
+  {
+   "name": "linear probe",
+   "type": "Method",
+   "quote": "above a linear probe and a difference-of-means baseline trained on the same data"
+  },
+  {
+   "name": "difference-of-means baseline",
+   "type": "Method",
+   "quote": "above a linear probe and a difference-of-means baseline trained on the same data"
+  },
+  {
+   "name": "synthetic off-policy text",
+   "type": "Concept",
+   "quote": "train a monitor on synthetic off-policy text elicited by an earlier checkpoint"
+  },
+  {
+   "name": "macrostate trajectory similarity",
+   "type": "Concept",
+   "quote": "RET also flags that macrostate trajectory similarity to hack-associated clusters rises before the first flagged token"
+  },
+  {
+   "name": "false-positive rates",
+   "type": "Metric",
+   "quote": "post-training alone moves per-source AUROC and false-positive rates"
+  },
+  {
+   "name": "behavioral tripwire",
+   "type": "Concept",
+   "quote": "giving a behavioral tripwire earlier than response-level scoring"
+  },
+  {
+   "name": "response-level detector",
+   "type": "Concept",
+   "quote": "RET is a response-level detector in one reward-hacking environment"
+  }
+ ],
+ "relations": [
+  {
+   "source": "fixed monitor",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "that fixed monitor localizes hacking tokens in the updated model with AUROC 0.995",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says the fixed monitor localizes tokens with AUROC 0.995."
+  },
+  {
+   "source": "fixed monitor",
+   "relation": "improves_on",
+   "target": "linear probe",
+   "quote": "that fixed monitor localizes hacking tokens in the updated model with AUROC 0.995, above a linear probe and a difference-of-means baseline trained on the same data",
+   "verifier": "supported",
+   "verifier_reason": "Quote says fixed monitor AUROC 0.995 is above a linear probe."
+  },
+  {
+   "source": "fixed monitor",
+   "relation": "improves_on",
+   "target": "difference-of-means baseline",
+   "quote": "that fixed monitor localizes hacking tokens in the updated model with AUROC 0.995, above a linear probe and a difference-of-means baseline trained on the same data",
+   "verifier": "supported",
+   "verifier_reason": "Quote says fixed monitor AUROC 0.995 is above the difference-of-means baseline."
+  },
+  {
+   "source": "RET",
+   "relation": "contrasts_with",
+   "target": "Stratified validation",
+   "quote": "RET is a response-level detector in one reward-hacking environment, so it says nothing about false-positive rates on multi-turn tool-use traces with thin data. Stratified validation reports what the proactive monitor cannot: which slices are weak.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets RET's limits against Stratified validation's reporting of weak slices."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "RET",
+   "relation": "uses",
+   "target": "synthetic off-policy text",
+   "quote": "RET shows a complementary path: train a monitor on synthetic off-policy text elicited by an earlier checkpoint",
+   "verifier": "co_mention",
+   "verifier_reason": "RET shows a path involving synthetic off-policy text; it does not say RET itself uses it."
+  },
+  {
+   "source": "RET",
+   "relation": "uses",
+   "target": "macrostate trajectory similarity",
+   "quote": "RET also flags that macrostate trajectory similarity to hack-associated clusters rises before the first flagged token",
+   "verifier": "co_mention",
+   "verifier_reason": "RET flags that macrostate trajectory similarity rises; it does not say RET uses it."
+  },
+  {
+   "source": "macrostate trajectory similarity",
+   "relation": "part_of",
+   "target": "behavioral tripwire",
+   "quote": "RET also flags that macrostate trajectory similarity to hack-associated clusters rises before the first flagged token, giving a behavioral tripwire earlier than response-level scoring.",
+   "verifier": "co_mention",
+   "verifier_reason": "Similarity gives a behavioral tripwire; it is not stated to be a component of it."
+  }
+ ]
+}

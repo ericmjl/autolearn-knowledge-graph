@@ -1,0 +1,152 @@
+{
+ "note": "grounding-alone-cannot-show-which-source-controlled-the-answer",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "06ddd1bb2ea1d8ba",
+ "extracted_at": "2026-12-04T14:21:14-05:00",
+ "prompt_tokens": 1586,
+ "completion_tokens": 6516,
+ "reasoning_tokens": 5366,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 151.4,
+ "completion_tokens_all": 6516,
+ "entities": [
+  {
+   "name": "CDD",
+   "type": "Method",
+   "quote": "CDD scores 62.0%"
+  },
+  {
+   "name": "Standard RAG",
+   "type": "Method",
+   "quote": "Standard RAG scores 15.0% while CDD scores 62.0%"
+  },
+  {
+   "name": "grounding",
+   "type": "Concept",
+   "quote": "grounding reduces hallucination but cannot eliminate it"
+  },
+  {
+   "name": "faithfulness scoring",
+   "type": "Concept",
+   "quote": "faithfulness scoring is necessary but incomplete"
+  },
+  {
+   "name": "TruthfulQA",
+   "type": "Dataset",
+   "quote": "TruthfulQA top misconception as context"
+  },
+  {
+   "name": "Epi-Scale",
+   "type": "Dataset",
+   "quote": "On the Epi-Scale synthetic stress test"
+  },
+  {
+   "name": "Entity Swap",
+   "type": "Dataset",
+   "quote": "Entity Swap (88.0% vs 79.3%"
+  },
+  {
+   "name": "Logical Contradiction",
+   "type": "Dataset",
+   "quote": "Logical Contradiction (83.2% vs 75.4%)"
+  },
+  {
+   "name": "Gemini-2.5-Flash",
+   "type": "Tool",
+   "quote": "Gemini-2.5-Flash accuracy"
+  },
+  {
+   "name": "Claude-family",
+   "type": "Tool",
+   "quote": "Claude-family sensitivities"
+  },
+  {
+   "name": "causal sensitivity",
+   "type": "Metric",
+   "quote": "64.1% causal sensitivity"
+  },
+  {
+   "name": "macro",
+   "type": "Metric",
+   "quote": "78.1% macro"
+  }
+ ],
+ "relations": [
+  {
+   "source": "CDD",
+   "relation": "improves_on",
+   "target": "Standard RAG",
+   "quote": "Standard RAG scores 15.0% while CDD scores 62.0%",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly compares CDD 62.0% vs Standard RAG 15.0%."
+  },
+  {
+   "source": "CDD",
+   "relation": "evaluated_on",
+   "target": "TruthfulQA",
+   "quote": "TruthfulQA top misconception as context, N=500), Standard RAG scores 15.0% while CDD scores 62.0%",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties TruthfulQA context/N=500 to CDD and Standard RAG scores."
+  },
+  {
+   "source": "CDD",
+   "relation": "evaluated_on",
+   "target": "Epi-Scale",
+   "quote": "On the Epi-Scale synthetic stress test (2,250 adversarial records), CDD reaches 78.1% macro versus 63.0% for Standard RAG",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly places CDD on Epi-Scale synthetic stress test."
+  },
+  {
+   "source": "CDD",
+   "relation": "evaluated_on",
+   "target": "Entity Swap",
+   "quote": "On the Epi-Scale synthetic stress test (2,250 adversarial records), CDD reaches 78.1% macro versus 63.0% for Standard RAG, with the largest margins on Entity Swap (88.0% vs 79.3% for a conflict-aware instruction baseline)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports CDD 88.0% on Entity Swap vs baseline."
+  },
+  {
+   "source": "CDD",
+   "relation": "evaluated_on",
+   "target": "Logical Contradiction",
+   "quote": "On the Epi-Scale synthetic stress test (2,250 adversarial records), CDD reaches 78.1% macro versus 63.0% for Standard RAG, with the largest margins on Entity Swap (88.0% vs 79.3% for a conflict-aware instruction baseline) and Logical Contradiction (83.2% vs 75.4%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports CDD 83.2% on Logical Contradiction."
+  },
+  {
+   "source": "CDD",
+   "relation": "measured_by",
+   "target": "macro",
+   "quote": "CDD reaches 78.1% macro",
+   "verifier": "supported",
+   "verifier_reason": "Quote states CDD reaches 78.1% macro."
+  },
+  {
+   "source": "Gemini-2.5-Flash",
+   "relation": "measured_by",
+   "target": "causal sensitivity",
+   "quote": "mistake injection drops Gemini-2.5-Flash accuracy from 78.1% to 28.0% (64.1% causal sensitivity)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Gemini-2.5-Flash 64.1% causal sensitivity."
+  },
+  {
+   "source": "Gemini-2.5-Flash",
+   "relation": "contrasts_with",
+   "target": "Claude-family",
+   "quote": "mistake injection drops Gemini-2.5-Flash accuracy from 78.1% to 28.0% (64.1% causal sensitivity), while Claude-family sensitivities fall in [-3%, +7%]",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Gemini-2.5-Flash sensitivity with Claude-family range."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

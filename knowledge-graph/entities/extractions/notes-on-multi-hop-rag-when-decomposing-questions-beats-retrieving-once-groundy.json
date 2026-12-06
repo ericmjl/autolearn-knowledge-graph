@@ -1,0 +1,183 @@
+{
+ "note": "notes-on-multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f3b67f54ba05d241",
+ "extracted_at": "2026-12-06T04:16:12-05:00",
+ "prompt_tokens": 1812,
+ "completion_tokens": 6830,
+ "reasoning_tokens": 5437,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 285.7,
+ "completion_tokens_all": 18830,
+ "entities": [
+  {
+   "name": "DeFT-RAG",
+   "type": "Method",
+   "quote": "DeFT-RAG packages decomposition as self-contained sub-questions with a shared QA cache."
+  },
+  {
+   "name": "RT-RAG",
+   "type": "Method",
+   "quote": "RT-RAG routes each query into Parallel for independent sub-questions, Sequential for chaining, or Direct when no decomposition is needed"
+  },
+  {
+   "name": "SpectRAG",
+   "type": "Paper",
+   "quote": "In the SpectRAG study, Recall@5 of 64.7 versus LightRAG's 49.2"
+  },
+  {
+   "name": "LightRAG",
+   "type": "Tool",
+   "quote": "In the SpectRAG study, Recall@5 of 64.7 versus LightRAG's 49.2"
+  },
+  {
+   "name": "MuSiQue",
+   "type": "Dataset",
+   "quote": "across MuSiQue, 2WikiMultiHopQA and HotpotQA"
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "on a 5K-question HotpotQA sample"
+  },
+  {
+   "name": "gpt-4o-mini",
+   "type": "Tool",
+   "quote": "with both gpt-4o-mini and Qwen3.6 as the backbone"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "best-in-class accuracy among thirteen baselines"
+  },
+  {
+   "name": "Recall@5",
+   "type": "Metric",
+   "quote": "Recall@5 of 64.7 versus LightRAG's 49.2"
+  },
+  {
+   "name": "EM",
+   "type": "Metric",
+   "quote": "with EM=55.0% and F1=63.5%"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "with EM=55.0% and F1=63.5%"
+  },
+  {
+   "name": "decomposition",
+   "type": "Concept",
+   "quote": "DeFT-RAG packages decomposition as self-contained sub-questions"
+  }
+ ],
+ "relations": [
+  {
+   "source": "DeFT-RAG",
+   "relation": "uses",
+   "target": "decomposition",
+   "quote": "DeFT-RAG packages decomposition as self-contained sub-questions with a shared QA cache.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says DeFT-RAG packages decomposition into sub-questions.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "DeFT-RAG",
+   "relation": "uses",
+   "target": "gpt-4o-mini",
+   "quote": "According to the authors, DeFT-RAG achieves the best accuracy among thirteen baselines with both gpt-4o-mini and Qwen3.6 as the backbone across MuSiQue, 2WikiMultiHopQA and HotpotQA",
+   "verifier": "supported",
+   "verifier_reason": "Quote states gpt-4o-mini is used as backbone.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "DeFT-RAG",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "quote": "According to the authors, DeFT-RAG achieves the best accuracy among thirteen baselines with both gpt-4o-mini and Qwen3.6 as the backbone across MuSiQue, 2WikiMultiHopQA and HotpotQA",
+   "verifier": "supported",
+   "verifier_reason": "Quote says DeFT-RAG is evaluated across MuSiQue."
+  },
+  {
+   "source": "DeFT-RAG",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "quote": "According to the authors, DeFT-RAG achieves the best accuracy among thirteen baselines with both gpt-4o-mini and Qwen3.6 as the backbone across MuSiQue, 2WikiMultiHopQA and HotpotQA",
+   "verifier": "supported",
+   "verifier_reason": "Quote says DeFT-RAG is evaluated across HotpotQA."
+  },
+  {
+   "source": "DeFT-RAG",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "DeFT-RAG reports best-in-class accuracy among thirteen baselines",
+   "verifier": "supported",
+   "verifier_reason": "Quote says DeFT-RAG reports best-in-class accuracy."
+  },
+  {
+   "source": "SpectRAG",
+   "relation": "measured_by",
+   "target": "Recall@5",
+   "quote": "In the SpectRAG study, Recall@5 of 64.7 versus LightRAG's 49.2",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports SpectRAG Recall@5 of 64.7."
+  },
+  {
+   "source": "SpectRAG",
+   "relation": "contrasts_with",
+   "target": "LightRAG",
+   "quote": "In the SpectRAG study, Recall@5 of 64.7 versus LightRAG's 49.2",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets SpectRAG against LightRAG via Recall@5."
+  },
+  {
+   "source": "RT-RAG",
+   "relation": "uses",
+   "target": "decomposition",
+   "quote": "RT-RAG routes each query into Parallel for independent sub-questions, Sequential for chaining, or Direct when no decomposition is needed",
+   "verifier": "supported",
+   "verifier_reason": "Quote routes queries into sub-question modes, implying decomposition.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LightRAG",
+   "relation": "measured_by",
+   "target": "Recall@5",
+   "quote": "In the SpectRAG study, Recall@5 of 64.7 versus LightRAG's 49.2",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives LightRAG's Recall@5 as 49.2."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 11
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "HotpotQA",
+   "relation": "measured_by",
+   "target": "EM",
+   "quote": "with EM=55.0% and F1=63.5% on a 5K-question HotpotQA sample",
+   "verifier": "co_mention",
+   "verifier_reason": "EM is reported on a HotpotQA sample, not HotpotQA itself."
+  },
+  {
+   "source": "HotpotQA",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "with EM=55.0% and F1=63.5% on a 5K-question HotpotQA sample",
+   "verifier": "co_mention",
+   "verifier_reason": "F1 is reported on a HotpotQA sample, not HotpotQA itself."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "note": "held-out-cases-are-finite-inventory-never-a-renewable-service",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1011,
+ "completion_tokens": 763,
+ "reasoning_tokens": 567,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.4,
+ "completion_tokens_all": 763,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Your held-out cases get spent the moment the agent sees them",
+   "relation": "proposed_by",
+   "target": "SygentAI",
+   "verdict": "co_mention",
+   "reason": "Quote only links the title to Blog/SygentAI; no explicit proposal relation."
+  },
+  {
+   "id": 1,
+   "source": "SygentAI",
+   "relation": "uses",
+   "target": "read-only rules",
+   "verdict": "co_mention",
+   "reason": "Quote mentions SygentAI source and read-only rules, but does not say SygentAI uses them."
+  },
+  {
+   "id": 2,
+   "source": "held-out evaluation",
+   "relation": "uses",
+   "target": "cost-accuracy optimization",
+   "verdict": "co_mention",
+   "reason": "Quote pairs held-out evaluation with cost-accuracy optimization as joint inputs, not a use relation."
+  },
+  {
+   "id": 3,
+   "source": "harness",
+   "relation": "depends_on",
+   "target": "exposure ledger",
+   "verdict": "supported",
+   "reason": "\"Start with an exposure ledger before the harness\" implies the harness needs it first."
+  }
+ ]
+}

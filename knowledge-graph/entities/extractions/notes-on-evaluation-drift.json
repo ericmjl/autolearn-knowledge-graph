@@ -1,0 +1,74 @@
+{
+ "note": "notes-on-evaluation-drift",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b74f9bfb18198be2",
+ "extracted_at": "2026-12-05T01:23:10-05:00",
+ "prompt_tokens": 1692,
+ "completion_tokens": 2404,
+ "reasoning_tokens": 1994,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 50.3,
+ "completion_tokens_all": 2404,
+ "entities": [
+  {
+   "name": "Evaluation drift",
+   "type": "Concept",
+   "quote": "Arize AI explains evaluation drift: when the instrument stops measuring the behavior the team cares about while the system under test may not have changed at all."
+  },
+  {
+   "name": "Data drift",
+   "type": "Concept",
+   "quote": "Model drift and data drift are changes in inputs or behavior; evaluation drift is the change in validity of the measurement"
+  },
+  {
+   "name": "Model drift",
+   "type": "Concept",
+   "quote": "Model drift and data drift are changes in inputs or behavior; evaluation drift is the change in validity of the measurement"
+  },
+  {
+   "name": "Arize AI",
+   "type": "Organization",
+   "quote": "Arize AI explains evaluation drift: when the instrument stops measuring the behavior the team cares about"
+  },
+  {
+   "name": "Frozen replay",
+   "type": "Method",
+   "quote": "Frozen replay is the core detection method."
+  },
+  {
+   "name": "Human agreement tracking",
+   "type": "Method",
+   "quote": "Human agreement tracking is the clearest single signal."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Evaluation drift",
+   "relation": "contrasts_with",
+   "target": "Data drift",
+   "quote": "It distinguishes evaluation drift from data drift and model drift",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly distinguishes evaluation drift from data drift."
+  },
+  {
+   "source": "Evaluation drift",
+   "relation": "contrasts_with",
+   "target": "Model drift",
+   "quote": "It distinguishes evaluation drift from data drift and model drift",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly distinguishes evaluation drift from model drift."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 6,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

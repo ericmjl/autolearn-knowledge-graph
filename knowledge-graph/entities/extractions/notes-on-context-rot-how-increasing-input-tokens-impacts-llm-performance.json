@@ -1,0 +1,137 @@
+{
+ "note": "notes-on-context-rot-how-increasing-input-tokens-impacts-llm-performance",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e0bc37b33e7308a4",
+ "extracted_at": "2026-12-05T00:11:51-05:00",
+ "prompt_tokens": 1604,
+ "completion_tokens": 3777,
+ "reasoning_tokens": 2742,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 107.7,
+ "completion_tokens_all": 3777,
+ "entities": [
+  {
+   "name": "Context Rot",
+   "type": "Concept",
+   "quote": "Notes on: Context Rot: How Increasing Input Tokens Impacts LLM Performance"
+  },
+  {
+   "name": "Chroma",
+   "type": "Organization",
+   "quote": "Chroma's technical report evaluates 18 frontier and open-weights LLMs across needle-in-a-haystack extensions, a conversational memory benchmark (LongMemEval), and a synthetic repeated-words replication task"
+  },
+  {
+   "name": "LongMemEval",
+   "type": "Dataset",
+   "quote": "a conversational memory benchmark (LongMemEval)"
+  },
+  {
+   "name": "needle-in-a-haystack",
+   "type": "Dataset",
+   "quote": "needle-in-a-haystack extensions"
+  },
+  {
+   "name": "repeated-words replication task",
+   "type": "Dataset",
+   "quote": "a synthetic repeated-words replication task"
+  },
+  {
+   "name": "context engineering",
+   "type": "Concept",
+   "quote": "context engineering, not context size, is what governs reliability"
+  },
+  {
+   "name": "context size",
+   "type": "Concept",
+   "quote": "context engineering, not context size, is what governs reliability"
+  },
+  {
+   "name": "GPT-4.1",
+   "type": "Tool",
+   "quote": "GPT-4.1 refuses about 2.55% of tasks"
+  },
+  {
+   "name": "Sonnet 3.5",
+   "type": "Tool",
+   "quote": "Sonnet 3.5 outperforms newer Claude models up to its 8,192-token output limit"
+  },
+  {
+   "name": "Claude models",
+   "type": "Tool",
+   "quote": "Claude models abstain under ambiguity while GPT models hallucinate confidently"
+  },
+  {
+   "name": "GPT models",
+   "type": "Tool",
+   "quote": "Claude models abstain under ambiguity while GPT models hallucinate confidently"
+  },
+  {
+   "name": "text-embedding-3-small",
+   "type": "Tool",
+   "quote": "average text-embedding-3-small, text-embedding-3-large, jina-embeddings-v3, voyage-3-large, all-MiniLM-L6-v2"
+  }
+ ],
+ "relations": [
+  {
+   "source": "context engineering",
+   "relation": "contrasts_with",
+   "target": "context size",
+   "quote": "context engineering, not context size, is what governs reliability",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts context engineering with context size."
+  },
+  {
+   "source": "Sonnet 3.5",
+   "relation": "improves_on",
+   "target": "Claude models",
+   "quote": "Sonnet 3.5 outperforms newer Claude models up to its 8,192-token output limit",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Sonnet 3.5 outperforms newer Claude models."
+  },
+  {
+   "source": "Claude models",
+   "relation": "contrasts_with",
+   "target": "GPT models",
+   "quote": "Claude models abstain under ambiguity while GPT models hallucinate confidently",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Claude and GPT models against each other."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Chroma",
+   "relation": "evaluated_on",
+   "target": "LongMemEval",
+   "quote": "Chroma's technical report evaluates 18 frontier and open-weights LLMs across needle-in-a-haystack extensions, a conversational memory benchmark (LongMemEval), and a synthetic repeated-words replication task",
+   "verifier": "co_mention",
+   "verifier_reason": "Report evaluates LLMs across LongMemEval, not Chroma itself."
+  },
+  {
+   "source": "Chroma",
+   "relation": "evaluated_on",
+   "target": "needle-in-a-haystack",
+   "quote": "Chroma's technical report evaluates 18 frontier and open-weights LLMs across needle-in-a-haystack extensions, a conversational memory benchmark (LongMemEval), and a synthetic repeated-words replication task",
+   "verifier": "co_mention",
+   "verifier_reason": "Needle-in-a-haystack is mentioned as an evaluation axis, not Chroma tested."
+  },
+  {
+   "source": "Chroma",
+   "relation": "evaluated_on",
+   "target": "repeated-words replication task",
+   "quote": "Chroma's technical report evaluates 18 frontier and open-weights LLMs across needle-in-a-haystack extensions, a conversational memory benchmark (LongMemEval), and a synthetic repeated-words replication task",
+   "verifier": "co_mention",
+   "verifier_reason": "Repeated-words task is mentioned as an evaluation axis, not Chroma tested."
+  }
+ ]
+}

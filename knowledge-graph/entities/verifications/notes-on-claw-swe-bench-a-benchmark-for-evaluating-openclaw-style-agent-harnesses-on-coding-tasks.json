@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 988,
+ "completion_tokens": 291,
+ "reasoning_tokens": 189,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 6.7,
+ "completion_tokens_all": 291,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "full adapter",
+   "relation": "improves_on",
+   "target": "bare adapter",
+   "verdict": "supported",
+   "reason": "Quote directly contrasts full adapter's higher resolved rate and lower failures vs bare adapter."
+  },
+  {
+   "id": 1,
+   "source": "Hermes Agent",
+   "relation": "improves_on",
+   "target": "GenericAgent",
+   "verdict": "supported",
+   "reason": "Quote states Hermes leads and exceeds GenericAgent (62.8% vs 38.5%)."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-disrupting-a-coordinated-model-distillation-campaign",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1095,
+ "completion_tokens": 617,
+ "reasoning_tokens": 368,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.9,
+ "completion_tokens_all": 617,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Kimi",
+   "relation": "proposed_by",
+   "target": "Moonshot AI",
+   "verdict": "supported",
+   "reason": "Quote states Moonshot AI is the developer of Kimi."
+  },
+  {
+   "id": 1,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "Frontier Model Forum",
+   "verdict": "co_mention",
+   "reason": "Frontier Model Forum is a channel OpenAI shared findings through, not a tool used."
+  },
+  {
+   "id": 2,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "account enforcement",
+   "verdict": "supported",
+   "reason": "Response combined account enforcement as part of OpenAI's protections."
+  },
+  {
+   "id": 3,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "technical controls",
+   "verdict": "supported",
+   "reason": "Response combined technical controls as part of OpenAI's protections."
+  },
+  {
+   "id": 4,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "partner coordination",
+   "verdict": "supported",
+   "reason": "Response combined partner coordination as part of OpenAI's protections."
+  },
+  {
+   "id": 5,
+   "source": "adversarial distillation",
+   "relation": "depends_on",
+   "target": "protected reasoning",
+   "verdict": "co_mention",
+   "reason": "Quote defines both terms separately; no dependency asserted."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-tasr-training-free-adaptive-stopping-for-iterative-retrieval",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1236,
+ "completion_tokens": 898,
+ "reasoning_tokens": 570,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.4,
+ "completion_tokens_all": 898,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "TASR",
+   "relation": "uses",
+   "target": "HotpotQA",
+   "verdict": "supported",
+   "reason": "Quote says TASR normalizes round answer by the standard HotpotQA scoring procedure."
+  },
+  {
+   "id": 1,
+   "source": "TASR",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote states TASR reaches 57.40 F1, i.e., scored on F1."
+  },
+  {
+   "id": 2,
+   "source": "TASR",
+   "relation": "uses",
+   "target": "logit margin",
+   "verdict": "supported",
+   "reason": "Quote says TASR fires when calibrated logit margin exceeds 0.25."
+  },
+  {
+   "id": 3,
+   "source": "Verbalized confidence",
+   "relation": "contrasts_with",
+   "target": "logit margin",
+   "verdict": "supported",
+   "reason": "Verbalized confidence and logit margin are set against each other with 'while'."
+  },
+  {
+   "id": 4,
+   "source": "two-pass entailment judge",
+   "relation": "measured_by",
+   "target": "Cohen's d",
+   "verdict": "supported",
+   "reason": "Two-pass entailment judge is scored by Cohen's d (0.434 tune, 0.183 eval)."
+  },
+  {
+   "id": 5,
+   "source": "isotonic",
+   "relation": "measured_by",
+   "target": "Brier",
+   "verdict": "supported",
+   "reason": "Quote says Global isotonic wins Brier (0.192 vs 0.195)."
+  },
+  {
+   "id": 6,
+   "source": "Platt scaling",
+   "relation": "contrasts_with",
+   "target": "isotonic",
+   "verdict": "supported",
+   "reason": "Isotonic and Platt scaling are contrasted on Brier and rule F1."
+  }
+ ]
+}

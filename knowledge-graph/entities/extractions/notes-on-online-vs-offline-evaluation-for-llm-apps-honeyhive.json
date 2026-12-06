@@ -1,0 +1,125 @@
+{
+ "note": "notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fd9bbfc8806d857b",
+ "extracted_at": "2026-12-04T08:54:05-05:00",
+ "prompt_tokens": 1526,
+ "completion_tokens": 4452,
+ "reasoning_tokens": 3586,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 108.3,
+ "completion_tokens_all": 4452,
+ "entities": [
+  {
+   "name": "HoneyHive",
+   "type": "Organization",
+   "quote": "HoneyHive argues that offline evaluation (a fixed dataset scored before release) and online evaluation (traces scored after launch) catch different failures"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic describes automated evals as especially useful pre-launch and in CI/CD, with production monitoring as the layer that kicks in post-launch to detect distribution drift and unanticipated real-world failures"
+  },
+  {
+   "name": "offline evaluation",
+   "type": "Concept",
+   "quote": "Offline evaluation runs the app on a fixed dataset before you ship"
+  },
+  {
+   "name": "online evaluation",
+   "type": "Concept",
+   "quote": "offline evaluation (a fixed dataset scored before release) and online evaluation (traces scored after launch) catch different failures"
+  },
+  {
+   "name": "Python evaluators",
+   "type": "Method",
+   "quote": "Python evaluators can often run at 100% while LLM judges are sampled"
+  },
+  {
+   "name": "LLM judges",
+   "type": "Method",
+   "quote": "Python evaluators can often run at 100% while LLM judges are sampled"
+  },
+  {
+   "name": "guardrails",
+   "type": "Concept",
+   "quote": "checks that must happen during execution, such as guardrails, go to client-side evaluators"
+  },
+  {
+   "name": "fixed dataset",
+   "type": "Dataset",
+   "quote": "Offline evaluation runs the app on a fixed dataset before you ship"
+  },
+  {
+   "name": "online evaluators",
+   "type": "Method",
+   "quote": "Online evaluators cannot block unsafe responses in flight. Online evaluators run asynchronously after ingestion"
+  },
+  {
+   "name": "error analysis",
+   "type": "Method",
+   "quote": "Production failures become offline test cases through error analysis"
+  },
+  {
+   "name": "offline test cases",
+   "type": "Dataset",
+   "quote": "Production failures become offline test cases through error analysis"
+  }
+ ],
+ "relations": [
+  {
+   "source": "offline evaluation",
+   "relation": "contrasts_with",
+   "target": "online evaluation",
+   "quote": "offline evaluation (a fixed dataset scored before release) and online evaluation (traces scored after launch) catch different failures",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets offline and online evaluation against each other as catching different failures."
+  },
+  {
+   "source": "Python evaluators",
+   "relation": "contrasts_with",
+   "target": "LLM judges",
+   "quote": "Python evaluators can often run at 100% while LLM judges are sampled",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Python evaluators (100%) with sampled LLM judges."
+  },
+  {
+   "source": "online evaluators",
+   "relation": "contrasts_with",
+   "target": "guardrails",
+   "quote": "Online evaluators cannot block unsafe responses in flight. Online evaluators run asynchronously after ingestion, so they add no latency but scores appear after a short delay; checks that must happen during execution, such as guardrails, go to client-side evaluators",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts asynchronous online evaluators with execution-time guardrails."
+  },
+  {
+   "source": "offline test cases",
+   "relation": "depends_on",
+   "target": "error analysis",
+   "quote": "Production failures become offline test cases through error analysis",
+   "verifier": "supported",
+   "verifier_reason": "Quote says offline test cases come from production failures via error analysis."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "checks_version": "c3",
+ "rejected_by_verifier": [
+  {
+   "source": "offline evaluation",
+   "relation": "evaluated_on",
+   "target": "fixed dataset",
+   "quote": "Offline evaluation runs the app on a fixed dataset before you ship",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says the app runs on a fixed dataset; offline evaluation uses it, not is evaluated on it."
+  }
+ ]
+}

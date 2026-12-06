@@ -1,0 +1,98 @@
+{
+ "note": "agent-overuse-erodes-debugging-skills-and-compounds-organizational-risks",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d0491e7aa77e1e52",
+ "extracted_at": "2026-12-04T09:23:04-05:00",
+ "prompt_tokens": 1315,
+ "completion_tokens": 5615,
+ "reasoning_tokens": 4923,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 119.3,
+ "completion_tokens_all": 5615,
+ "entities": [
+  {
+   "name": "agent overuse",
+   "type": "Concept",
+   "quote": "agent overuse is not merely a personal skill problem but a compounding organizational risk"
+  },
+  {
+   "name": "skills erosion",
+   "type": "Concept",
+   "quote": "agents can raise work contentment and self-controlled work, but also carry trust affliction, skills erosion, privacy attrition, and social detachment"
+  },
+  {
+   "name": "trust affliction",
+   "type": "Concept",
+   "quote": "agents can raise work contentment and self-controlled work, but also carry trust affliction, skills erosion, privacy attrition, and social detachment"
+  },
+  {
+   "name": "social detachment",
+   "type": "Concept",
+   "quote": "agents can raise work contentment and self-controlled work, but also carry trust affliction, skills erosion, privacy attrition, and social detachment"
+  },
+  {
+   "name": "feedback loop",
+   "type": "Concept",
+   "quote": "The mechanism is a feedback loop: agents let humans delegate implementation and review generated output"
+  },
+  {
+   "name": "supervision paradox",
+   "type": "Concept",
+   "quote": "Lars Faye documents the rapid technical skill loss and the supervision paradox"
+  },
+  {
+   "name": "Lars Faye",
+   "type": "Person",
+   "quote": "Lars Faye's \"Agentic Coding is a Trap\" argues that skills can atrophy and dissipate within months"
+  },
+  {
+   "name": "Agentic Coding is a Trap",
+   "type": "Paper",
+   "quote": "Lars Faye's \"Agentic Coding is a Trap\" argues that skills can atrophy and dissipate within months"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "citing an Anthropic study reporting a 47% drop-off in debugging skills"
+  },
+  {
+   "name": "Software agent",
+   "type": "Paper",
+   "quote": "The Wikipedia entry \"Software agent\" adds the organizational and cultural layer"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Agentic Coding is a Trap",
+   "relation": "proposed_by",
+   "target": "Lars Faye",
+   "quote": "Lars Faye's \"Agentic Coding is a Trap\" argues that skills can atrophy and dissipate within months",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes \"Agentic Coding is a Trap\" to Lars Faye."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Agentic Coding is a Trap",
+    "relation": "contrasts_with",
+    "target": "Software agent",
+    "quote": "Lars Faye documents the rapid technical skill loss and the supervision paradox, while \"Software agent\" frames the broader organizational and cultural costs"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 2
+ },
+ "checks_version": "c3",
+ "rejected_by_verifier": []
+}

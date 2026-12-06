@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1184,
+ "completion_tokens": 1346,
+ "reasoning_tokens": 1011,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 35.7,
+ "completion_tokens_all": 1346,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Your held-out cases get spent the moment the agent sees them",
+   "relation": "proposed_by",
+   "target": "SygentAI",
+   "verdict": "supported",
+   "reason": "Quote cites the note as Blog by SygentAI, indicating SygentAI authored it."
+  },
+  {
+   "id": 1,
+   "source": "Samir Sengupta",
+   "relation": "part_of",
+   "target": "SygentAI",
+   "verdict": "supported",
+   "reason": "\"SygentAI's Samir Sengupta\" ties him to SygentAI."
+  },
+  {
+   "id": 2,
+   "source": "development set",
+   "relation": "contrasts_with",
+   "target": "holdout",
+   "verdict": "supported",
+   "reason": "Development set and holdout are explicitly contrasted."
+  },
+  {
+   "id": 3,
+   "source": "vendor training",
+   "relation": "part_of",
+   "target": "four channels",
+   "verdict": "supported",
+   "reason": "Vendor training is listed among the four channels."
+  },
+  {
+   "id": 4,
+   "source": "direct exposure during development",
+   "relation": "part_of",
+   "target": "four channels",
+   "verdict": "supported",
+   "reason": "Direct exposure during development is listed among the four channels."
+  },
+  {
+   "id": 5,
+   "source": "fitting through the human loop",
+   "relation": "part_of",
+   "target": "four channels",
+   "verdict": "supported",
+   "reason": "Fitting through the human loop is listed among the four channels."
+  },
+  {
+   "id": 6,
+   "source": "holdout",
+   "relation": "depends_on",
+   "target": "quarantine",
+   "verdict": "supported",
+   "reason": "Cases must be quarantined before becoming eligible for the holdout."
+  },
+  {
+   "id": 7,
+   "source": "live cases",
+   "relation": "depends_on",
+   "target": "quarantine",
+   "verdict": "co_mention",
+   "reason": "Live cases are quarantined, but quarantine is a step before holdout eligibility, not a dependency of live cases."
+  }
+ ]
+}

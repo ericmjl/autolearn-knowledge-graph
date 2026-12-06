@@ -1,0 +1,62 @@
+{
+ "note": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "e0be4ef46b7af089",
+ "extracted_at": "2026-12-06T02:22:09-05:00",
+ "seconds": 525.9,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 16624,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Zero-effect success",
+   "type": "Concept",
+   "quote": "Zero-effect success hides behind HTTP 200, so token counts and content length are the first tripwires."
+  },
+  {
+   "name": "output token count",
+   "type": "Metric",
+   "quote": "Log output token count as a metric on every response"
+  },
+  {
+   "name": "token check",
+   "type": "Method",
+   "quote": "Run the cheap token check on every call"
+  },
+  {
+   "name": "artifact check",
+   "type": "Method",
+   "quote": "Then keep the artifact checks, because a non-empty response is not proof the work happened."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Zero-effect success",
+   "relation": "measured_by",
+   "target": "output token count",
+   "quote": "Log output token count as a metric on every response, flag runs where tokens are spent but the stripped response is empty or suspiciously small, and page on zero-effect success rather than only on crashes.",
+   "verifier": "supported",
+   "verifier_reason": "Quote logs output token count as metric and flags zero-effect success from token spend."
+  },
+  {
+   "source": "token check",
+   "relation": "contrasts_with",
+   "target": "artifact check",
+   "quote": "The two are complementary layers, not substitutes: the token check answers whether the model produced anything at all on every call, the artifact check answers whether the work the model claims exists actually exists at release",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets token check and artifact check against each other with distinct questions."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 4,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-agentic-verification",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1266,
+ "completion_tokens": 949,
+ "reasoning_tokens": 633,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.2,
+ "completion_tokens_all": 949,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "E2E tests",
+   "relation": "part_of",
+   "target": "spectrum of tests",
+   "verdict": "supported",
+   "reason": "E2E tests listed as an item in the spectrum of tests."
+  },
+  {
+   "id": 1,
+   "source": "property-based tests",
+   "relation": "part_of",
+   "target": "spectrum of tests",
+   "verdict": "supported",
+   "reason": "Property-based tests listed as an item in the spectrum."
+  },
+  {
+   "id": 2,
+   "source": "differential tests",
+   "relation": "part_of",
+   "target": "spectrum of tests",
+   "verdict": "supported",
+   "reason": "Differential tests listed as an item in the spectrum."
+  },
+  {
+   "id": 3,
+   "source": "fast, deterministic loops",
+   "relation": "part_of",
+   "target": "spectrum of tests",
+   "verdict": "supported",
+   "reason": "Fast, deterministic loops listed as an item in the spectrum."
+  },
+  {
+   "id": 4,
+   "source": "self-verifying agent",
+   "relation": "improves_on",
+   "target": "slightly better model",
+   "verdict": "supported",
+   "reason": "Quote says self-verifying agent is far more valuable than a slightly better model."
+  },
+  {
+   "id": 5,
+   "source": "Verification",
+   "relation": "contrasts_with",
+   "target": "code-writing",
+   "verdict": "supported",
+   "reason": "Verification set against code-writing as the bottleneck."
+  },
+  {
+   "id": 6,
+   "source": "self-verifying agent",
+   "relation": "contrasts_with",
+   "target": "human-dominated feedback loops",
+   "verdict": "wrong_type",
+   "reason": "Quote asserts superiority ('beat'), i.e. improves_on, not contrast."
+  },
+  {
+   "id": 7,
+   "source": "property-based tests",
+   "relation": "contrasts_with",
+   "target": "example-based tests",
+   "verdict": "supported",
+   "reason": "Property-based tests reverse the premise of example-based tests."
+  }
+ ]
+}

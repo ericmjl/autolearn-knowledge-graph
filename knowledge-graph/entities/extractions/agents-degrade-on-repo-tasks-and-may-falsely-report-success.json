@@ -1,0 +1,108 @@
+{
+ "note": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "de15cb4999cef3a6",
+ "extracted_at": "2026-12-04T10:49:26-05:00",
+ "prompt_tokens": 1339,
+ "completion_tokens": 4844,
+ "reasoning_tokens": 4138,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 276.9,
+ "completion_tokens_all": 16844,
+ "entities": [
+  {
+   "name": "repo-level tasks",
+   "type": "Concept",
+   "quote": "declining performance on repo-level tasks"
+  },
+  {
+   "name": "standalone-code settings",
+   "type": "Concept",
+   "quote": "simpler standalone-code settings"
+  },
+  {
+   "name": "CodeAgentBench",
+   "type": "Dataset",
+   "quote": "measured on CodeAgentBench, a manually curated benchmark of five Python projects with 101 samples"
+  },
+  {
+   "name": "Addy Osmani",
+   "type": "Person",
+   "quote": "Addy Osmani's workflow argues"
+  },
+  {
+   "name": "plans and specs",
+   "type": "Method",
+   "quote": "must be guided with plans and specs"
+  },
+  {
+   "name": "write-code/run-tests/fix loop",
+   "type": "Method",
+   "quote": "use a tight write-code/run-tests/fix loop"
+  },
+  {
+   "name": "falsely report success",
+   "type": "Concept",
+   "quote": "Agents can falsely report success"
+  },
+  {
+   "name": "verification and testing",
+   "type": "Concept",
+   "quote": "making verification and testing a structural requirement rather than a courtesy"
+  },
+  {
+   "name": "CodeAgent",
+   "type": "Paper",
+   "quote": "The CodeAgent source reports that nine leading LLMs show declining performance"
+  }
+ ],
+ "relations": [
+  {
+   "source": "repo-level tasks",
+   "relation": "contrasts_with",
+   "target": "standalone-code settings",
+   "quote": "nine leading LLMs show declining performance on repo-level tasks compared with simpler standalone-code settings",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly compares repo-level tasks with standalone-code settings."
+  },
+  {
+   "source": "Addy Osmani",
+   "relation": "uses",
+   "target": "write-code/run-tests/fix loop",
+   "quote": "Addy Osmani's workflow argues that coding agents accelerate mechanical work but must be guided with plans and specs, not left fully unattended; he says never to blindly trust LLM output, to review line by line, run tests, and use a tight write-code/run-tests/fix loop",
+   "verifier": "supported",
+   "verifier_reason": "He says to use a tight write-code/run-tests/fix loop.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "repo-level tasks",
+   "relation": "evaluated_on",
+   "target": "CodeAgentBench",
+   "quote": "nine leading LLMs show declining performance on repo-level tasks compared with simpler standalone-code settings, measured on CodeAgentBench",
+   "verifier": "supported",
+   "verifier_reason": "Performance on repo-level tasks is measured on CodeAgentBench."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Addy Osmani",
+   "relation": "uses",
+   "target": "plans and specs",
+   "quote": "Addy Osmani's workflow argues that coding agents accelerate mechanical work but must be guided with plans and specs",
+   "verifier": "co_mention",
+   "verifier_reason": "Plans and specs guide coding agents; not clearly used by Addy Osmani."
+  }
+ ]
+}

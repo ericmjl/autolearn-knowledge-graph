@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1093,
+ "completion_tokens": 1053,
+ "reasoning_tokens": 782,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.0,
+ "completion_tokens_all": 1053,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "sandbox",
+   "relation": "part_of",
+   "target": "simulation",
+   "verdict": "supported",
+   "reason": "Quote explicitly lists sandbox as one of four parts of multi-agent simulation."
+  },
+  {
+   "id": 1,
+   "source": "evaluation",
+   "relation": "contrasts_with",
+   "target": "simulation",
+   "verdict": "supported",
+   "reason": "Quote sets evaluation and simulation against each other as contrasting concepts."
+  },
+  {
+   "id": 2,
+   "source": "tau-bench",
+   "relation": "proposed_by",
+   "target": "Sierra",
+   "verdict": "supported",
+   "reason": "Possessive \"Sierra's tau-bench\" attributes tau-bench to Sierra."
+  },
+  {
+   "id": 3,
+   "source": "Project Sid",
+   "relation": "proposed_by",
+   "target": "Altera",
+   "verdict": "supported",
+   "reason": "Possessive \"Altera's Project Sid\" attributes Project Sid to Altera."
+  },
+  {
+   "id": 4,
+   "source": "Generative Agents Smallville",
+   "relation": "contrasts_with",
+   "target": "SWE-bench",
+   "verdict": "supported",
+   "reason": "Quote contrasts Smallville's open-ended emergence with SWE-bench's verifiable action."
+  },
+  {
+   "id": 5,
+   "source": "minimal harness",
+   "relation": "uses",
+   "target": "pass-rate score",
+   "verdict": "co_mention",
+   "reason": "Pass-rate score is a metric/statistic prescribed by the harness, not an active tool/component use."
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "note": "budget-matched-baselines-and-scaffold-accounting-separate-coordination-gains-from",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "85832d0a592cb750",
+ "extracted_at": "2026-12-04T11:36:04-05:00",
+ "seconds": 648.5,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 17610,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "multi-agent coordination",
+   "type": "Concept",
+   "quote": "Real gains from multi-agent coordination survive only when the baseline receives equal compute"
+  },
+  {
+   "name": "scaffold tax",
+   "type": "Concept",
+   "quote": "the scaffold tax is accounted for"
+  },
+  {
+   "name": "greedy pass",
+   "type": "Concept",
+   "quote": "not when the system is judged against a single greedy pass"
+  },
+  {
+   "name": "multi-agent systems",
+   "type": "Concept",
+   "quote": "found multi-agent systems trailing sample-matched or budget-matched baselines"
+  },
+  {
+   "name": "budget-matched baselines",
+   "type": "Concept",
+   "quote": "sample-matched or budget-matched baselines"
+  },
+  {
+   "name": "PACE synthesis",
+   "type": "Paper",
+   "quote": "The PACE synthesis of nine studies and 516 unique configurations"
+  },
+  {
+   "name": "orchestrator",
+   "type": "Method",
+   "quote": "contained to 4.4x by an orchestrator"
+  },
+  {
+   "name": "independent parallel agents",
+   "type": "Concept",
+   "quote": "17.2x in independent parallel agents"
+  },
+  {
+   "name": "decomposition",
+   "type": "Concept",
+   "quote": "decomposition decides the sign of the gain"
+  },
+  {
+   "name": "baseline strength",
+   "type": "Concept",
+   "quote": "baseline strength decides whether the effect is visible"
+  },
+  {
+   "name": "six-dimension resource vector",
+   "type": "Method",
+   "quote": "Adopt the six-dimension resource vector"
+  },
+  {
+   "name": "scaffolding",
+   "type": "Concept",
+   "quote": "samples, scaffolding)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "multi-agent coordination",
+   "relation": "contrasts_with",
+   "target": "greedy pass",
+   "quote": "Real gains from multi-agent coordination survive only when the baseline receives equal compute and the scaffold tax is accounted for, not when the system is judged against a single greedy pass",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts multi-agent coordination gains with judging against a single greedy pass."
+  },
+  {
+   "source": "multi-agent systems",
+   "relation": "contrasts_with",
+   "target": "budget-matched baselines",
+   "quote": "found multi-agent systems trailing sample-matched or budget-matched baselines",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets multi-agent systems against budget-matched baselines, showing they trail."
+  },
+  {
+   "source": "orchestrator",
+   "relation": "improves_on",
+   "target": "independent parallel agents",
+   "quote": "Error amplification (17.2x in independent parallel agents, contained to 4.4x by an orchestrator)",
+   "verifier": "supported",
+   "verifier_reason": "Orchestrator contains error amplification versus independent parallel agents."
+  },
+  {
+   "source": "decomposition",
+   "relation": "contrasts_with",
+   "target": "baseline strength",
+   "quote": "decomposition decides the sign of the gain, while baseline strength decides whether the effect is visible",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts decomposition and baseline strength via \"while\"."
+  },
+  {
+   "source": "scaffolding",
+   "relation": "part_of",
+   "target": "six-dimension resource vector",
+   "quote": "six-dimension resource vector (thinking tokens, total tokens, cost, latency, samples, scaffolding)",
+   "verifier": "supported",
+   "verifier_reason": "Scaffolding is listed as one component of the six-dimension resource vector."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "multi-agent coordination",
+   "relation": "depends_on",
+   "target": "scaffold tax",
+   "quote": "Real gains from multi-agent coordination survive only when the baseline receives equal compute and the scaffold tax is accounted for",
+   "verifier": "co_mention",
+   "verifier_reason": "Scaffold tax is mentioned as a condition for gains, not as a dependency of coordination."
+  }
+ ]
+}

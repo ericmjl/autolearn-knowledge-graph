@@ -1,0 +1,113 @@
+{
+ "note": "hybrid-retrieval-is-the-first-line-defense-against-rag-poisoning",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "82fef4f8e9befeed",
+ "extracted_at": "2026-12-04T15:12:28-05:00",
+ "prompt_tokens": 1451,
+ "completion_tokens": 5387,
+ "reasoning_tokens": 4533,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 139.5,
+ "completion_tokens_all": 5387,
+ "entities": [
+  {
+   "name": "hybrid retrieval",
+   "type": "Method",
+   "quote": "joint sparse + dense optimization (20-44% success) shows hybrid retrieval is a raised bar, not a wall"
+  },
+  {
+   "name": "RAG poisoning",
+   "type": "Concept",
+   "quote": "Hybrid retrieval is the first-line architectural defense against RAG poisoning"
+  },
+  {
+   "name": "hybrid BM25 + vector retriever",
+   "type": "Method",
+   "quote": "A hybrid BM25 + vector retriever re-ranks by exact term overlap"
+  },
+  {
+   "name": "pure vector retrieval",
+   "type": "Method",
+   "quote": "pure vector retrieval cannot distinguish them"
+  },
+  {
+   "name": "attack success",
+   "type": "Metric",
+   "quote": "cutting attack success from 38.0% to 0% across all 50 attacks"
+  },
+  {
+   "name": "safety violations",
+   "type": "Metric",
+   "quote": "Claude Sonnet 4.6 shows only 6.7% safety violations"
+  },
+  {
+   "name": "Claude Sonnet 4.6",
+   "type": "Tool",
+   "quote": "Claude Sonnet 4.6 shows only 6.7% safety violations"
+  },
+  {
+   "name": "GPT-5.3",
+   "type": "Tool",
+   "quote": "GPT-5.3 still succumbs to 47% of attacks"
+  },
+  {
+   "name": "joint sparse + dense optimization",
+   "type": "Method",
+   "quote": "joint sparse + dense optimization (20-44% success) shows hybrid retrieval is a raised bar, not a wall"
+  }
+ ],
+ "relations": [
+  {
+   "source": "hybrid BM25 + vector retriever",
+   "relation": "improves_on",
+   "target": "pure vector retrieval",
+   "quote": "pure vector retrieval cannot distinguish them. A hybrid BM25 + vector retriever re-ranks by exact term overlap, which the gradient-guided optimizer cannot control, cutting attack success from 38.0% to 0% across all 50 attacks.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says hybrid retriever cuts attack success, outperforming pure vector retrieval."
+  },
+  {
+   "source": "hybrid BM25 + vector retriever",
+   "relation": "measured_by",
+   "target": "attack success",
+   "quote": "A hybrid BM25 + vector retriever re-ranks by exact term overlap, which the gradient-guided optimizer cannot control, cutting attack success from 38.0% to 0% across all 50 attacks.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports attack success reduction for the hybrid retriever."
+  },
+  {
+   "source": "Claude Sonnet 4.6",
+   "relation": "measured_by",
+   "target": "safety violations",
+   "quote": "Claude Sonnet 4.6 shows only 6.7% safety violations",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Claude Sonnet 4.6's safety-violation rate."
+  },
+  {
+   "source": "Claude Sonnet 4.6",
+   "relation": "contrasts_with",
+   "target": "GPT-5.3",
+   "quote": "Strong safety training narrows the gap (Claude Sonnet 4.6 shows only 6.7% safety violations) but never closes it (GPT-5.3 still succumbs to 47% of attacks)",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Claude Sonnet 4.6 and GPT-5.3 against each other."
+  },
+  {
+   "source": "joint sparse + dense optimization",
+   "relation": "contrasts_with",
+   "target": "hybrid retrieval",
+   "quote": "joint sparse + dense optimization (20-44% success) shows hybrid retrieval is a raised bar, not a wall",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares joint sparse+dense optimization with hybrid retrieval."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

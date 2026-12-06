@@ -1,0 +1,75 @@
+{
+ "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "907972e2c168150b",
+ "extracted_at": "2026-12-05T11:11:12-05:00",
+ "prompt_tokens": 1551,
+ "completion_tokens": 3329,
+ "reasoning_tokens": 2893,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 69.6,
+ "completion_tokens_all": 3329,
+ "entities": [
+  {
+   "name": "self-preference",
+   "type": "Concept",
+   "quote": "the well-studied self-preference bias in LLM judges is confounded"
+  },
+  {
+   "name": "blind evaluation",
+   "type": "Method",
+   "quote": "Under blind evaluation self-preference disappears"
+  },
+  {
+   "name": "authorship attribution",
+   "type": "Concept",
+   "quote": "authorship attribution is a distinct driver of evaluation bias"
+  },
+  {
+   "name": "ground-truth-free tasks",
+   "type": "Concept",
+   "quote": "Ground-truth-free tasks can serve as controlled instruments for studying LLM judge behavior"
+  },
+  {
+   "name": "model-specific signature",
+   "type": "Concept",
+   "quote": "the constraints carry no stylistic fingerprint yet retain a recoverable model-specific signature"
+  },
+  {
+   "name": "Self- and Other-Labels Induce Bidirectional Bias in LLM Judges",
+   "type": "Paper",
+   "quote": "Notes on: Self- and Other-Labels Induce Bidirectional Bias in LLM Judges"
+  }
+ ],
+ "relations": [
+  {
+   "source": "blind evaluation",
+   "relation": "contrasts_with",
+   "target": "self-preference",
+   "quote": "Under blind evaluation self-preference disappears",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts blind evaluation with self-preference, saying the latter disappears under it."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 6,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "ground-truth-free tasks",
+   "relation": "depends_on",
+   "target": "model-specific signature",
+   "quote": "Ground-truth-free tasks can serve as controlled instruments for studying LLM judge behavior, since the constraints carry no stylistic fingerprint yet retain a recoverable model-specific signature",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions both but only says tasks retain a recoverable signature, not that they depend on it."
+  }
+ ]
+}

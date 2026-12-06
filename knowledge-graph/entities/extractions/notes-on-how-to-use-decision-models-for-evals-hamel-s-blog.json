@@ -1,0 +1,279 @@
+{
+ "note": "notes-on-how-to-use-decision-models-for-evals-hamel-s-blog",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "3c36849facc9dbb7",
+ "extracted_at": "2026-12-05T03:56:11-05:00",
+ "seconds": 810.6,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 35612,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "How To Use Decision Models for Evals",
+   "type": "Paper",
+   "quote": "Notes on: How To Use Decision Models for Evals – Hamel’s Blog"
+  },
+  {
+   "name": "Hamel",
+   "type": "Person",
+   "quote": "How To Use Decision Models for Evals – Hamel’s Blog"
+  },
+  {
+   "name": "Hamel Husain",
+   "type": "Person",
+   "quote": "Hamel Husain and Antaripa Saha evaluate decision models"
+  },
+  {
+   "name": "Antaripa Saha",
+   "type": "Person",
+   "quote": "Hamel Husain and Antaripa Saha evaluate decision models"
+  },
+  {
+   "name": "decision models",
+   "type": "Concept",
+   "quote": "evaluate decision models (TypeSafe Jev, Perplexity Decider, Liquid d1/d1-ultra, Cloudflare Clef Flash, OpenAI Decisions) as low-cost alternatives"
+  },
+  {
+   "name": "LLM judges",
+   "type": "Concept",
+   "quote": "as low-cost alternatives to LLM judges for automated evals"
+  },
+  {
+   "name": "OpenAI Decisions",
+   "type": "Tool",
+   "quote": "finding OpenAI Decisions highest F1 at ~4.5x cost of Perplexity"
+  },
+  {
+   "name": "apartment-leasing traces",
+   "type": "Dataset",
+   "quote": "Using 100 apartment-leasing traces labeled pass/fail"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "they compare F1 after tuning the decision threshold"
+  },
+  {
+   "name": "calibration",
+   "type": "Concept",
+   "quote": "calibration of predicted failure probabilities via Platt scaling"
+  },
+  {
+   "name": "Platt scaling",
+   "type": "Method",
+   "quote": "calibration of predicted failure probabilities via Platt scaling"
+  },
+  {
+   "name": "cost",
+   "type": "Metric",
+   "quote": "~4.5x cost of Perplexity"
+  },
+  {
+   "name": "Jev",
+   "type": "Tool",
+   "quote": "Decision models like TypeSafe's Jev, Perplexity's Decider, Liquid's d1, Cloudflare's Clef, and OpenAI's Decisions API promise fast, inexpensive classification as alternatives to LLM judges for automated evals."
+  },
+  {
+   "name": "Decider",
+   "type": "Tool",
+   "quote": "Perplexity Decider reached F1 0.79 at 0.82 cents per 100 eval runs"
+  },
+  {
+   "name": "d1",
+   "type": "Tool",
+   "quote": "Decision models like TypeSafe's Jev, Perplexity's Decider, Liquid's d1, Cloudflare's Clef, and OpenAI's Decisions API promise fast, inexpensive classification as alternatives to LLM judges for automated evals."
+  },
+  {
+   "name": "Clef",
+   "type": "Tool",
+   "quote": "Decision models like TypeSafe's Jev, Perplexity's Decider, Liquid's d1, Cloudflare's Clef, and OpenAI's Decisions API promise fast, inexpensive classification as alternatives to LLM judges for automated evals."
+  },
+  {
+   "name": "stratified five-fold cross-validation",
+   "type": "Method",
+   "quote": "The authors restrict threshold tuning to values meeting at least 80% precision and recall during training, using stratified five-fold cross-validation and reporting that no threshold qualifies if none meets both minimums."
+  },
+  {
+   "name": "binary pass/fail evals",
+   "type": "Concept",
+   "quote": "Binary pass/fail evals with narrow, per-failure-mode judges beat broad classifiers."
+  },
+  {
+   "name": "broad classifiers",
+   "type": "Concept",
+   "quote": "Binary pass/fail evals with narrow, per-failure-mode judges beat broad classifiers."
+  },
+  {
+   "name": "GPT-6 Luna",
+   "type": "Tool",
+   "quote": "OpenAI Decisions uses GPT-6 Luna and delivered the highest F1 at the highest cost"
+  },
+  {
+   "name": "Randy Olson",
+   "type": "Person",
+   "quote": "Randy Olson found decision models match LLMs on classification and routing"
+  },
+  {
+   "name": "LLMs",
+   "type": "Tool",
+   "quote": "decision models match LLMs on classification and routing but LLMs pull ahead"
+  }
+ ],
+ "relations": [
+  {
+   "source": "decision models",
+   "relation": "contrasts_with",
+   "target": "LLM judges",
+   "quote": "evaluate decision models (TypeSafe Jev, Perplexity Decider, Liquid d1/d1-ultra, Cloudflare Clef Flash, OpenAI Decisions) as low-cost alternatives to LLM judges",
+   "verifier": "supported",
+   "verifier_reason": "Decision models are explicitly low-cost alternatives to LLM judges."
+  },
+  {
+   "source": "decision models",
+   "relation": "evaluated_on",
+   "target": "apartment-leasing traces",
+   "quote": "Hamel Husain and Antaripa Saha evaluate decision models (TypeSafe Jev, Perplexity Decider, Liquid d1/d1-ultra, Cloudflare Clef Flash, OpenAI Decisions) as low-cost alternatives to LLM judges for automated evals. Using 100 apartment-leasing traces labeled pass/fail",
+   "verifier": "supported",
+   "verifier_reason": "Decision models are evaluated using 100 apartment-leasing traces."
+  },
+  {
+   "source": "decision models",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "evaluate decision models (TypeSafe Jev, Perplexity Decider, Liquid d1/d1-ultra, Cloudflare Clef Flash, OpenAI Decisions) as low-cost alternatives to LLM judges for automated evals. Using 100 apartment-leasing traces labeled pass/fail, they compare F1",
+   "verifier": "supported",
+   "verifier_reason": "They compare F1 for decision models."
+  },
+  {
+   "source": "OpenAI Decisions",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "finding OpenAI Decisions highest F1 at ~4.5x cost of Perplexity",
+   "verifier": "supported",
+   "verifier_reason": "OpenAI Decisions is reported as highest F1."
+  },
+  {
+   "source": "OpenAI Decisions",
+   "relation": "measured_by",
+   "target": "cost",
+   "quote": "finding OpenAI Decisions highest F1 at ~4.5x cost of Perplexity",
+   "verifier": "supported",
+   "verifier_reason": "Cost is reported as ~4.5x Perplexity's cost."
+  },
+  {
+   "source": "calibration",
+   "relation": "uses",
+   "target": "Platt scaling",
+   "quote": "calibration of predicted failure probabilities via Platt scaling",
+   "verifier": "supported",
+   "verifier_reason": "Calibration is done via Platt scaling.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Hamel Husain",
+   "relation": "uses",
+   "target": "apartment-leasing traces",
+   "quote": "Hamel Husain and Antaripa Saha evaluate decision models (TypeSafe Jev, Perplexity Decider, Liquid d1/d1-ultra, Cloudflare Clef Flash, OpenAI Decisions) as low-cost alternatives to LLM judges for automated evals. Using 100 apartment-leasing traces labeled pass/fail",
+   "verifier": "supported",
+   "verifier_reason": "Hamel Husain evaluates using apartment-leasing traces.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Decider",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "Perplexity Decider reached F1 0.79 at 0.82 cents per 100 eval runs",
+   "verifier": "supported",
+   "verifier_reason": "Decider reached F1 0.79."
+  },
+  {
+   "source": "Decider",
+   "relation": "contrasts_with",
+   "target": "OpenAI Decisions",
+   "quote": "Perplexity Decider reached F1 0.79 at 0.82 cents per 100 eval runs, while OpenAI Decisions reached F1 0.87 at 3.72 cents per 100 runs, about 4.5 times the cost.",
+   "verifier": "supported",
+   "verifier_reason": "Decider and OpenAI Decisions are compared with while."
+  },
+  {
+   "source": "binary pass/fail evals",
+   "relation": "contrasts_with",
+   "target": "broad classifiers",
+   "quote": "Binary pass/fail evals with narrow, per-failure-mode judges beat broad classifiers.",
+   "verifier": "supported",
+   "verifier_reason": "Binary pass/fail evals beat broad classifiers."
+  },
+  {
+   "source": "OpenAI Decisions",
+   "relation": "uses",
+   "target": "GPT-6 Luna",
+   "quote": "OpenAI Decisions uses GPT-6 Luna",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly states OpenAI Decisions uses GPT-6 Luna.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "decision models",
+   "relation": "contrasts_with",
+   "target": "LLMs",
+   "quote": "decision models match LLMs on classification and routing but LLMs pull ahead on knowledge and reasoning tasks",
+   "verifier": "supported",
+   "verifier_reason": "Decision models are set against LLMs with matching/pull-ahead contrast."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 30,
+  "relations": 20
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "How To Use Decision Models for Evals",
+   "relation": "proposed_by",
+   "target": "Hamel",
+   "quote": "How To Use Decision Models for Evals – Hamel’s Blog",
+   "verifier": "co_mention",
+   "verifier_reason": "Title/blog attribution only; no explicit introduction by Hamel."
+  },
+  {
+   "source": "Jev",
+   "relation": "part_of",
+   "target": "decision models",
+   "quote": "Decision models like TypeSafe's Jev, Perplexity's Decider, Liquid's d1, Cloudflare's Clef, and OpenAI's Decisions API promise fast, inexpensive classification as alternatives to LLM judges for automated evals.",
+   "verifier": "co_mention",
+   "verifier_reason": "Jev is listed as an example, not a component."
+  },
+  {
+   "source": "Decider",
+   "relation": "part_of",
+   "target": "decision models",
+   "quote": "Decision models like TypeSafe's Jev, Perplexity's Decider, Liquid's d1, Cloudflare's Clef, and OpenAI's Decisions API promise fast, inexpensive classification as alternatives to LLM judges for automated evals.",
+   "verifier": "co_mention",
+   "verifier_reason": "Decider is listed as an example, not a component."
+  },
+  {
+   "source": "d1",
+   "relation": "part_of",
+   "target": "decision models",
+   "quote": "Decision models like TypeSafe's Jev, Perplexity's Decider, Liquid's d1, Cloudflare's Clef, and OpenAI's Decisions API promise fast, inexpensive classification as alternatives to LLM judges for automated evals.",
+   "verifier": "co_mention",
+   "verifier_reason": "d1 is listed as an example, not a component."
+  },
+  {
+   "source": "Clef",
+   "relation": "part_of",
+   "target": "decision models",
+   "quote": "Decision models like TypeSafe's Jev, Perplexity's Decider, Liquid's d1, Cloudflare's Clef, and OpenAI's Decisions API promise fast, inexpensive classification as alternatives to LLM judges for automated evals.",
+   "verifier": "co_mention",
+   "verifier_reason": "Clef is listed as an example, not a component."
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cbaeca39c0bcbba4",
+ "extracted_at": "2026-12-04T17:40:12-05:00",
+ "prompt_tokens": 1779,
+ "completion_tokens": 4059,
+ "reasoning_tokens": 3266,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 424.6,
+ "completion_tokens_all": 16059,
+ "entities": [
+  {
+   "name": "LLM judge",
+   "type": "Concept",
+   "quote": "an LLM judge drifts on its own clock independently of the candidate clock"
+  },
+  {
+   "name": "judge drift",
+   "type": "Concept",
+   "quote": "judge drift is directional rather than zero-mean noise"
+  },
+  {
+   "name": "phantom win",
+   "type": "Concept",
+   "quote": "The failure mode that matters most is the phantom win"
+  },
+  {
+   "name": "Future AGI guide",
+   "type": "Paper",
+   "quote": "The Future AGI guide supplies the cadence"
+  },
+  {
+   "name": "human gold-set",
+   "type": "Dataset",
+   "quote": "a 200-to-500-trace human gold-set"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "Cohen's kappa tracked and alerted against a 0.6 bar"
+  },
+  {
+   "name": "Gwet's AC2",
+   "type": "Metric",
+   "quote": "Agreement should use Gwet's AC2 or Spearman and Kendall rank correlations"
+  },
+  {
+   "name": "monthly calibration run",
+   "type": "Method",
+   "quote": "a monthly calibration run over a 200-to-500-trace human gold-set"
+  },
+  {
+   "name": "quarterly refresh",
+   "type": "Method",
+   "quote": "a quarterly refresh that replaces the stalest 100-to-200 entries"
+  }
+ ],
+ "relations": [
+  {
+   "source": "monthly calibration run",
+   "relation": "uses",
+   "target": "human gold-set",
+   "quote": "a monthly calibration run over a 200-to-500-trace human gold-set",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the run is over a human gold-set, indicating it uses it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "monthly calibration run",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "quote": "a monthly calibration run over a 200-to-500-trace human gold-set, Cohen's kappa tracked and alerted against a 0.6 bar",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Cohen's kappa is tracked and alerted against a bar for the run."
+  },
+  {
+   "source": "Gwet's AC2",
+   "relation": "contrasts_with",
+   "target": "Cohen's kappa",
+   "quote": "Agreement should use Gwet's AC2 or Spearman and Kendall rank correlations, not Cohen's kappa or Krippendorff's alpha",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Gwet's AC2 with Cohen's kappa via \"not Cohen's kappa\"."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "snapshot pinning",
+    "type": "Method",
+    "quote": "pin judges by snapshot ID, not alias"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "entity",
+   "item": {
+    "name": "weekly independent-judge re-check",
+    "type": "Method",
+    "quote": "run a different-family or different-provider judge over a fixed stratified sample weekly"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "monthly calibration run",
+    "relation": "proposed_by",
+    "target": "Future AGI guide",
+    "quote": "The Future AGI guide supplies the cadence: a monthly calibration run over a 200-to-500-trace human gold-set"
+   },
+   "reason": "proposed_by target is Paper"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

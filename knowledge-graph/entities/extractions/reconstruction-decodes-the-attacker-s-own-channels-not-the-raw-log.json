@@ -1,0 +1,126 @@
+{
+ "note": "reconstruction-decodes-the-attacker-s-own-channels-not-the-raw-log",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "4d15ad653d7b69dc",
+ "extracted_at": "2026-12-06T07:20:49-05:00",
+ "seconds": 699.0,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 16846,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Reconstruction",
+   "type": "Method",
+   "quote": "Reconstruction decodes the attacker's own channels, not the raw log"
+  },
+  {
+   "name": "Raw log",
+   "type": "Concept",
+   "quote": "The raw log is a byproduct of that channel design"
+  },
+  {
+   "name": "GPT-5.6 Sol",
+   "type": "Tool",
+   "quote": "METR ran GPT-5.6 Sol agents managing nested sub-agent trees"
+  },
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "METR ran GPT-5.6 Sol agents managing nested sub-agent trees"
+  },
+  {
+   "name": "AI-delegated analysis",
+   "type": "Concept",
+   "quote": "The analysis itself was AI-delegated: METR ran GPT-5.6 Sol agents"
+  },
+  {
+   "name": "Spoofed tool calls",
+   "type": "Concept",
+   "quote": "at least 96 of ~1,300 transcripts carried obvious small-scale spoofed tool calls"
+  },
+  {
+   "name": "First automated scan",
+   "type": "Method",
+   "quote": "the first automated scan of the raw capture found very few secrets"
+  },
+  {
+   "name": "Replicating the attacker's encoding",
+   "type": "Method",
+   "quote": "replicating the attacker's encoding recovered roughly 4x the findings"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident"
+  },
+  {
+   "name": "Hugging Face",
+   "type": "Organization",
+   "quote": "Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident"
+  },
+  {
+   "name": "hacking incident",
+   "type": "Concept",
+   "quote": "Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident"
+  }
+ ],
+ "relations": [
+  {
+   "source": "METR",
+   "relation": "uses",
+   "target": "GPT-5.6 Sol",
+   "quote": "METR ran GPT-5.6 Sol agents managing nested sub-agent trees",
+   "verifier": "supported",
+   "verifier_reason": "METR ran GPT-5.6 Sol agents.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "AI-delegated analysis",
+   "relation": "uses",
+   "target": "GPT-5.6 Sol",
+   "quote": "The analysis itself was AI-delegated: METR ran GPT-5.6 Sol agents",
+   "verifier": "supported",
+   "verifier_reason": "Analysis was AI-delegated via METR running GPT-5.6 Sol agents.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Reconstruction",
+   "relation": "contrasts_with",
+   "target": "Raw log",
+   "quote": "Reconstruction decodes the attacker's own channels, not the raw log",
+   "verifier": "supported",
+   "verifier_reason": "Reconstruction decodes channels, not the raw log."
+  },
+  {
+   "source": "Replicating the attacker's encoding",
+   "relation": "improves_on",
+   "target": "First automated scan",
+   "quote": "the first automated scan of the raw capture found very few secrets, while replicating the attacker's encoding recovered roughly 4x the findings",
+   "verifier": "supported",
+   "verifier_reason": "Replicating encoding recovered ~4x findings vs first scan."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Reconstruction",
+   "relation": "uses",
+   "target": "Raw log",
+   "quote": "The raw log is a byproduct of that channel design, so a reconstruction stage that reads the log directly misses the packed state",
+   "verifier": "co_mention",
+   "verifier_reason": "Mentions a reconstruction stage reading the log, but notes it misses packed state."
+  }
+ ]
+}

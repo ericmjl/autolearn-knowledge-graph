@@ -1,0 +1,155 @@
+{
+ "note": "notes-on-monitoring-rag-quality-in-production-rag-eval",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a971ba0ec69076ef",
+ "extracted_at": "2026-12-06T08:09:17-05:00",
+ "prompt_tokens": 1707,
+ "completion_tokens": 4567,
+ "reasoning_tokens": 3455,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 83.4,
+ "completion_tokens_all": 4567,
+ "entities": [
+  {
+   "name": "production monitoring",
+   "type": "Concept",
+   "quote": "production monitoring monitors shape, not correctness, and pairs a small set of labelled canaries with eight unlabelled signals."
+  },
+  {
+   "name": "offline evaluation",
+   "type": "Concept",
+   "quote": "offline evaluation against a frozen set cannot see what breaks in production"
+  },
+  {
+   "name": "query novelty",
+   "type": "Metric",
+   "quote": "Query novelty is the share of live queries unlike anything in the eval set"
+  },
+  {
+   "name": "canaries",
+   "type": "Concept",
+   "quote": "**Narrow canaries catch config-level breakage within minutes.**"
+  },
+  {
+   "name": "Sampled judging",
+   "type": "Method",
+   "quote": "**Sampled judging gives a real quality number on live traffic.**"
+  },
+  {
+   "name": "claim-level faithfulness",
+   "type": "Metric",
+   "quote": "scored with claim-level faithfulness and relevance"
+  },
+  {
+   "name": "relevance",
+   "type": "Metric",
+   "quote": "scored with claim-level faithfulness and relevance"
+  },
+  {
+   "name": "eval set",
+   "type": "Concept",
+   "quote": "unlike anything in the eval set"
+  },
+  {
+   "name": "Eight unlabelled signals",
+   "type": "Concept",
+   "quote": "Eight unlabelled signals detect change while infrastructure metrics look healthy."
+  },
+  {
+   "name": "offline suite",
+   "type": "Concept",
+   "quote": "using the same judge and prompt version as the offline suite"
+  }
+ ],
+ "relations": [
+  {
+   "source": "offline evaluation",
+   "relation": "contrasts_with",
+   "target": "production monitoring",
+   "quote": "The page argues that offline evaluation against a frozen set cannot see what breaks in production, so production monitoring monitors shape, not correctness",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts offline evaluation with production monitoring."
+  },
+  {
+   "source": "production monitoring",
+   "relation": "uses",
+   "target": "canaries",
+   "quote": "production monitoring monitors shape, not correctness, and pairs a small set of labelled canaries with eight unlabelled signals.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says production monitoring pairs with labelled canaries.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "production monitoring",
+   "relation": "uses",
+   "target": "Eight unlabelled signals",
+   "quote": "production monitoring monitors shape, not correctness, and pairs a small set of labelled canaries with eight unlabelled signals.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says production monitoring pairs with eight unlabelled signals.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "query novelty",
+   "relation": "part_of",
+   "target": "Eight unlabelled signals",
+   "quote": "Eight unlabelled signals detect change while infrastructure metrics look healthy.** Top-1 retrieval score distribution, weak-retrieval rate, refusal rate, answer length distribution, query novelty, retrieval concentration, reformulation rate, and escalation rate",
+   "verifier": "supported",
+   "verifier_reason": "Query novelty is listed among the eight unlabelled signals."
+  },
+  {
+   "source": "query novelty",
+   "relation": "depends_on",
+   "target": "eval set",
+   "quote": "Query novelty is the share of live queries unlike anything in the eval set",
+   "verifier": "supported",
+   "verifier_reason": "Query novelty is defined relative to the eval set."
+  },
+  {
+   "source": "Sampled judging",
+   "relation": "measured_by",
+   "target": "claim-level faithfulness",
+   "quote": "**Sampled judging gives a real quality number on live traffic.** A small uniformly random per-hour sample of production answers is scored with claim-level faithfulness and relevance",
+   "verifier": "supported",
+   "verifier_reason": "Sampled judging is scored with claim-level faithfulness."
+  },
+  {
+   "source": "Sampled judging",
+   "relation": "measured_by",
+   "target": "relevance",
+   "quote": "**Sampled judging gives a real quality number on live traffic.** A small uniformly random per-hour sample of production answers is scored with claim-level faithfulness and relevance",
+   "verifier": "supported",
+   "verifier_reason": "Sampled judging is scored with relevance."
+  },
+  {
+   "source": "canaries",
+   "relation": "part_of",
+   "target": "production monitoring",
+   "quote": "production monitoring monitors shape, not correctness, and pairs a small set of labelled canaries with eight unlabelled signals.",
+   "verifier": "supported",
+   "verifier_reason": "Canaries are paired as part of production monitoring."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Sampled judging",
+   "relation": "depends_on",
+   "target": "offline suite",
+   "quote": "**Sampled judging gives a real quality number on live traffic.** A small uniformly random per-hour sample of production answers is scored with claim-level faithfulness and relevance, using the same judge and prompt version as the offline suite",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only notes same judge/prompt version as offline suite, not dependency."
+  }
+ ]
+}

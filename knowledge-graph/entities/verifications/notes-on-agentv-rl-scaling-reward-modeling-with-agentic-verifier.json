@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-agentv-rl-scaling-reward-modeling-with-agentic-verifier",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1174,
+ "completion_tokens": 546,
+ "reasoning_tokens": 335,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.0,
+ "completion_tokens_all": 546,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Agentic-Verifier-Qwen3-4B",
+   "relation": "evaluated_on",
+   "target": "MATH500",
+   "verdict": "supported",
+   "reason": "Quote states it reaches 79.0% on MATH500."
+  },
+  {
+   "id": 1,
+   "source": "Agentic-Verifier-Qwen3-4B",
+   "relation": "improves_on",
+   "target": "Skywork-V2-Llama-8B",
+   "verdict": "supported",
+   "reason": "Quote says it surpasses Skywork-V2-Llama-8B by 25.2 points."
+  },
+  {
+   "id": 2,
+   "source": "Agentic-Verifier-Qwen3-4B",
+   "relation": "improves_on",
+   "target": "INF-ORM-Llama3.1-70B",
+   "verdict": "supported",
+   "reason": "Quote says it beats INF-ORM-Llama3.1-70B by a substantial margin."
+  },
+  {
+   "id": 3,
+   "source": "Agentic-Verifier-Qwen3-4B",
+   "relation": "evaluated_on",
+   "target": "LiveCodeBench",
+   "verdict": "supported",
+   "reason": "Quote says it generalizes to LiveCodeBench."
+  },
+  {
+   "id": 4,
+   "source": "Agentic-Verifier-Qwen3-4B",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "verdict": "supported",
+   "reason": "Quote says it generalizes to HotpotQA with superior performance."
+  }
+ ]
+}

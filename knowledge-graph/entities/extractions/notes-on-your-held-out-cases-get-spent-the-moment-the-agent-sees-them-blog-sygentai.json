@@ -1,0 +1,201 @@
+{
+ "note": "notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "ab7deb0add404c52",
+ "extracted_at": "2026-12-05T16:27:25-05:00",
+ "seconds": 765.6,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 23820,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Your held-out cases get spent the moment the agent sees them",
+   "type": "Paper",
+   "quote": "Notes on: Your held-out cases get spent the moment the agent sees them, Blog, SygentAI"
+  },
+  {
+   "name": "SygentAI",
+   "type": "Organization",
+   "quote": "Notes on: Your held-out cases get spent the moment the agent sees them, Blog, SygentAI"
+  },
+  {
+   "name": "Samir Sengupta",
+   "type": "Person",
+   "quote": "SygentAI's Samir Sengupta argues that evaluation cases are a finite, non-renewable supply"
+  },
+  {
+   "name": "evaluation cases",
+   "type": "Concept",
+   "quote": "evaluation cases are a finite, non-renewable supply"
+  },
+  {
+   "name": "four leakage channels",
+   "type": "Concept",
+   "quote": "The article names four leakage channels"
+  },
+  {
+   "name": "near-duplicate rule",
+   "type": "Concept",
+   "quote": "states the near-duplicate rule (treat variants of a burned case as burned)"
+  },
+  {
+   "name": "accounting-based rationing approach",
+   "type": "Method",
+   "quote": "prescribes an accounting-based rationing approach"
+  },
+  {
+   "name": "agent workspaces",
+   "type": "Concept",
+   "quote": "persistence inside agent workspaces such as session logs"
+  },
+  {
+   "name": "session logs",
+   "type": "Tool",
+   "quote": "persistence inside agent workspaces such as session logs"
+  },
+  {
+   "name": "holdout runs",
+   "type": "Concept",
+   "quote": "control the route for holdout runs, and keep holdout runs read-only against the agent workspace"
+  },
+  {
+   "name": "regression check",
+   "type": "Concept",
+   "quote": "becomes at best a regression check"
+  },
+  {
+   "name": "holdout",
+   "type": "Concept",
+   "quote": "the holdout gets metered looks and only aggregate numbers and case IDs, never individual failures."
+  },
+  {
+   "name": "development set",
+   "type": "Concept",
+   "quote": "The development set gets unlimited looks; the holdout gets metered looks"
+  },
+  {
+   "name": "vendor training",
+   "type": "Concept",
+   "quote": "Vendor training (providers may train on interactions unless you opt out)"
+  },
+  {
+   "name": "direct exposure during development",
+   "type": "Concept",
+   "quote": "direct exposure during development (an engineer pastes a hardest ticket into a chat)"
+  },
+  {
+   "name": "fitting through the human loop",
+   "type": "Concept",
+   "quote": "fitting through the human loop (ten failures edited into a prompt until they pass, fitted by hand)"
+  },
+  {
+   "name": "persistence inside the agent",
+   "type": "Concept",
+   "quote": "persistence inside the agent (a case shown in March replayed into context in June via files, skills, notes, or session logs)"
+  },
+  {
+   "name": "near-duplicates",
+   "type": "Concept",
+   "quote": "Near-duplicates inherit contamination."
+  },
+  {
+   "name": "quarantine",
+   "type": "Concept",
+   "quote": "quarantine them for a defined period before they become eligible for the holdout"
+  },
+  {
+   "name": "live cases",
+   "type": "Concept",
+   "quote": "sample live cases on a fixed cadence"
+  },
+  {
+   "name": "four channels",
+   "type": "Concept",
+   "quote": "Four channels burn cases."
+  },
+  {
+   "name": "contamination",
+   "type": "Concept",
+   "quote": "Near-duplicates inherit contamination."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Your held-out cases get spent the moment the agent sees them",
+   "relation": "proposed_by",
+   "target": "SygentAI",
+   "quote": "Notes on: Your held-out cases get spent the moment the agent sees them, Blog, SygentAI",
+   "verifier": "supported",
+   "verifier_reason": "Quote cites the note as Blog by SygentAI, indicating SygentAI authored it."
+  },
+  {
+   "source": "Samir Sengupta",
+   "relation": "part_of",
+   "target": "SygentAI",
+   "quote": "SygentAI's Samir Sengupta argues that evaluation cases are a finite, non-renewable supply",
+   "verifier": "supported",
+   "verifier_reason": "\"SygentAI's Samir Sengupta\" ties him to SygentAI."
+  },
+  {
+   "source": "development set",
+   "relation": "contrasts_with",
+   "target": "holdout",
+   "quote": "The development set gets unlimited looks; the holdout gets metered looks and only aggregate numbers and case IDs, never individual failures.",
+   "verifier": "supported",
+   "verifier_reason": "Development set and holdout are explicitly contrasted."
+  },
+  {
+   "source": "vendor training",
+   "relation": "part_of",
+   "target": "four channels",
+   "quote": "Four channels burn cases. Vendor training (providers may train on interactions unless you opt out)",
+   "verifier": "supported",
+   "verifier_reason": "Vendor training is listed among the four channels."
+  },
+  {
+   "source": "direct exposure during development",
+   "relation": "part_of",
+   "target": "four channels",
+   "quote": "Four channels burn cases. Vendor training (providers may train on interactions unless you opt out), direct exposure during development",
+   "verifier": "supported",
+   "verifier_reason": "Direct exposure during development is listed among the four channels."
+  },
+  {
+   "source": "fitting through the human loop",
+   "relation": "part_of",
+   "target": "four channels",
+   "quote": "Four channels burn cases. Vendor training (providers may train on interactions unless you opt out), direct exposure during development (an engineer pastes a hardest ticket into a chat), fitting through the human loop",
+   "verifier": "supported",
+   "verifier_reason": "Fitting through the human loop is listed among the four channels."
+  },
+  {
+   "source": "holdout",
+   "relation": "depends_on",
+   "target": "quarantine",
+   "quote": "quarantine them for a defined period before they become eligible for the holdout",
+   "verifier": "supported",
+   "verifier_reason": "Cases must be quarantined before becoming eligible for the holdout."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 25,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "live cases",
+   "relation": "depends_on",
+   "target": "quarantine",
+   "quote": "sample live cases on a fixed cadence, freeze them with their ground truth, and quarantine them for a defined period before they become eligible for the holdout",
+   "verifier": "co_mention",
+   "verifier_reason": "Live cases are quarantined, but quarantine is a step before holdout eligibility, not a dependency of live cases."
+  }
+ ]
+}

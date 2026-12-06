@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-reward-hacking-in-reinforcement-learning",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1365,
+ "completion_tokens": 1108,
+ "reasoning_tokens": 841,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.1,
+ "completion_tokens_all": 1108,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Anomaly detectors",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote states anomaly detectors cap at ~60% AUROC, i.e. scored by AUROC."
+  },
+  {
+   "id": 1,
+   "source": "Specification gaming",
+   "relation": "part_of",
+   "target": "Reward hacking",
+   "verdict": "supported",
+   "reason": "Specification gaming is listed in the reward hacking taxonomy."
+  },
+  {
+   "id": 2,
+   "source": "Goal misgeneralization",
+   "relation": "part_of",
+   "target": "Reward hacking",
+   "verdict": "supported",
+   "reason": "Goal misgeneralization is listed in the reward hacking taxonomy."
+  },
+  {
+   "id": 3,
+   "source": "Goodhart's law",
+   "relation": "part_of",
+   "target": "Reward hacking",
+   "verdict": "co_mention",
+   "reason": "Goodhart's law variants are covered, but not stated as a component of reward hacking."
+  },
+  {
+   "id": 4,
+   "source": "RLHF",
+   "relation": "part_of",
+   "target": "Reward hacking",
+   "verdict": "co_mention",
+   "reason": "RLHF is a setting covered by the reward hacking survey, not stated as a part of it."
+  },
+  {
+   "id": 5,
+   "source": "LLM-as-grader",
+   "relation": "part_of",
+   "target": "RLHF",
+   "verdict": "supported",
+   "reason": "LLM-as-grader biases are listed within the RLHF setting."
+  }
+ ]
+}

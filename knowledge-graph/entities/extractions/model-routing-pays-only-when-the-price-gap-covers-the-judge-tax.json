@@ -1,0 +1,97 @@
+{
+ "note": "model-routing-pays-only-when-the-price-gap-covers-the-judge-tax",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7edfbe9a3f816b40",
+ "extracted_at": "2026-12-04T17:32:41-05:00",
+ "prompt_tokens": 1556,
+ "completion_tokens": 3155,
+ "reasoning_tokens": 2453,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 97.9,
+ "completion_tokens_all": 3155,
+ "entities": [
+  {
+   "name": "Model routing",
+   "type": "Method",
+   "quote": "Model routing pays only when the price gap between cheap and frontier models covers the judge tax and the escalation rate stays low and measurable."
+  },
+  {
+   "name": "judge tax",
+   "type": "Concept",
+   "quote": "Model routing pays only when the price gap between cheap and frontier models covers the judge tax and the escalation rate stays low and measurable."
+  },
+  {
+   "name": "escalation rate",
+   "type": "Metric",
+   "quote": "Escalation rate is a monitored metric with a budget, not a set-and-forget config"
+  },
+  {
+   "name": "classifier",
+   "type": "Method",
+   "quote": "The mechanism is a per-request classifier that sends easy calls to a cheap model and escalates hard ones"
+  },
+  {
+   "name": "Gemini 2.5 Flash",
+   "type": "Tool",
+   "quote": "The classifier must run on the cheapest capable model, Gemini 2.5 Flash at ~$4/mo versus Sonnet at ~$36/mo"
+  },
+  {
+   "name": "Sonnet",
+   "type": "Tool",
+   "quote": "The classifier must run on the cheapest capable model, Gemini 2.5 Flash at ~$4/mo versus Sonnet at ~$36/mo"
+  },
+  {
+   "name": "50-prompt eval",
+   "type": "Method",
+   "quote": "run a 50-prompt eval from your own prompts with a quality floor per tier"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Model routing",
+   "relation": "depends_on",
+   "target": "judge tax",
+   "quote": "Model routing pays only when the price gap between cheap and frontier models covers the judge tax and the escalation rate stays low and measurable.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states routing pays only when price gap covers the judge tax, a necessary condition."
+  },
+  {
+   "source": "Model routing",
+   "relation": "depends_on",
+   "target": "escalation rate",
+   "quote": "Model routing pays only when the price gap between cheap and frontier models covers the judge tax and the escalation rate stays low and measurable.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states routing pays only when escalation rate stays low and measurable."
+  },
+  {
+   "source": "classifier",
+   "relation": "uses",
+   "target": "Gemini 2.5 Flash",
+   "quote": "The classifier must run on the cheapest capable model, Gemini 2.5 Flash at ~$4/mo versus Sonnet at ~$36/mo",
+   "verifier": "supported",
+   "verifier_reason": "Quote says classifier must run on Gemini 2.5 Flash.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Gemini 2.5 Flash",
+   "relation": "contrasts_with",
+   "target": "Sonnet",
+   "quote": "The classifier must run on the cheapest capable model, Gemini 2.5 Flash at ~$4/mo versus Sonnet at ~$36/mo",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Gemini 2.5 Flash versus Sonnet on cost."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

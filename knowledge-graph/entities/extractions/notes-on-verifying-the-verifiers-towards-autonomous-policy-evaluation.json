@@ -1,0 +1,308 @@
+{
+ "note": "notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "663b3967070c19cf",
+ "extracted_at": "2026-12-05T14:24:08-05:00",
+ "seconds": 825.4,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 25613,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Verifying the Verifiers: Towards Autonomous Policy Evaluation",
+   "type": "Paper",
+   "quote": "Notes on: Verifying the Verifiers: Towards Autonomous Policy Evaluation"
+  },
+  {
+   "name": "Project APE",
+   "type": "Concept",
+   "quote": "Project APE (Social Catalyst Lab and University of Zurich)"
+  },
+  {
+   "name": "Social Catalyst Lab",
+   "type": "Organization",
+   "quote": "Project APE (Social Catalyst Lab and University of Zurich)"
+  },
+  {
+   "name": "University of Zurich",
+   "type": "Organization",
+   "quote": "Project APE (Social Catalyst Lab and University of Zurich)"
+  },
+  {
+   "name": "CRED codebook",
+   "type": "Concept",
+   "quote": "It builds the CRED codebook (Classification of Research Errors and Defects), a versioned taxonomy of four chapters"
+  },
+  {
+   "name": "LLM-powered verifiers",
+   "type": "Concept",
+   "quote": "quantifies how reliable LLM-powered verifiers are"
+  },
+  {
+   "name": "deterministic matcher",
+   "type": "Method",
+   "quote": "scoring detectors with a deterministic matcher instead of an LLM judge"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Concept",
+   "quote": "scoring detectors with a deterministic matcher instead of an LLM judge"
+  },
+  {
+   "name": "Codex 5.6 Sol",
+   "type": "Tool",
+   "quote": "99% in July 2026 (Codex 5.6 Sol, high)"
+  },
+  {
+   "name": "Codex 5.5",
+   "type": "Tool",
+   "quote": "Codex 5.5 high produced 461 findings"
+  },
+  {
+   "name": "detection recall",
+   "type": "Metric",
+   "quote": "Detection recall climbed from 12-14%"
+  },
+  {
+   "name": "open-weight models",
+   "type": "Concept",
+   "quote": "Ensembles built largely from open-weight models are highly cost-effective"
+  },
+  {
+   "name": "Wilson interval",
+   "type": "Metric",
+   "quote": "97.4%, Wilson interval 95.5-98.5%"
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "Detection recall climbed from 12-14% in July 2024 to 99% in July 2026."
+  },
+  {
+   "name": "Sonnet 4.6",
+   "type": "Tool",
+   "quote": "Sonnet 4.6 from 72% to 83.5% for 2.6x the cost"
+  },
+  {
+   "name": "single-error pool",
+   "type": "Dataset",
+   "quote": "Codex 5.6 Sol (high) reached 99% on the single-error pool."
+  },
+  {
+   "name": "Ensembles",
+   "type": "Method",
+   "quote": "A four-member ensemble reaches 99.3% recall at about $0.07 per paper"
+  },
+  {
+   "name": "paper-code inconsistency",
+   "type": "Concept",
+   "quote": "Paper-code inconsistency is the hardest error to catch."
+  },
+  {
+   "name": "redundancy",
+   "type": "Concept",
+   "quote": "Ensembles win through diversity, not redundancy."
+  },
+  {
+   "name": "per-error outcomes",
+   "type": "Concept",
+   "quote": "yet mid-ranked models flip up to 28% of per-error outcomes"
+  },
+  {
+   "name": "confidence",
+   "type": "Concept",
+   "quote": "Confidence is miscalibrated and does not order with recall."
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "Fable 5 med, a 96.0%-recall configuration, is the best discriminator at AUROC 0.85"
+  },
+  {
+   "name": "Fable 5 med",
+   "type": "Tool",
+   "quote": "Fable 5 med, a 96.0%-recall configuration, is the best discriminator at AUROC 0.85"
+  },
+  {
+   "name": "Codex 5.5 high",
+   "type": "Tool",
+   "quote": "Codex 5.5 high changes 1% of outcomes while DeepSeek V4 Flash xhigh changes 15%."
+  },
+  {
+   "name": "DeepSeek V4 Flash xhigh",
+   "type": "Tool",
+   "quote": "Codex 5.5 high changes 1% of outcomes while DeepSeek V4 Flash xhigh changes 15%."
+  },
+  {
+   "name": "Codex 5.6 Sol high",
+   "type": "Tool",
+   "quote": "among findings above 90% confidence, 16% of Codex 5.6 Sol high's findings detect the injected error compared with 84% of Opus 4.8's."
+  },
+  {
+   "name": "Opus 4.8",
+   "type": "Tool",
+   "quote": "among findings above 90% confidence, 16% of Codex 5.6 Sol high's findings detect the injected error compared with 84% of Opus 4.8's."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Project APE",
+   "relation": "uses",
+   "target": "deterministic matcher",
+   "quote": "Project APE (Social Catalyst Lab and University of Zurich) quantifies how reliable LLM-powered verifiers are by injecting known errors into self-reproducing policy evaluation papers and scoring detectors with a deterministic matcher instead of an LLM judge.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says scoring detectors with a deterministic matcher.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "deterministic matcher",
+   "relation": "contrasts_with",
+   "target": "LLM judge",
+   "quote": "scoring detectors with a deterministic matcher instead of an LLM judge",
+   "verifier": "supported",
+   "verifier_reason": "“instead of” sets deterministic matcher against LLM judge."
+  },
+  {
+   "source": "Codex 5.6 Sol",
+   "relation": "measured_by",
+   "target": "detection recall",
+   "quote": "Detection recall climbed from 12-14% for models released by July 2024 to 30-40% in January 2025 with the first reasoning models, 80% in February 2026, and 99% in July 2026 (Codex 5.6 Sol, high)",
+   "verifier": "supported",
+   "verifier_reason": "Codex 5.6 Sol high tied to 99% detection recall."
+  },
+  {
+   "source": "Codex 5.6 Sol",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "Codex 5.5 climbs from 88.5% to 96.5% recall across its effort ladder for 1.9x the cost, Sonnet 4.6 from 72% to 83.5% for 2.6x the cost, and Codex 5.6 Sol from 94.5% to 99% for 2.0x the cost",
+   "verifier": "supported",
+   "verifier_reason": "Codex 5.6 Sol recall rises 94.5% to 99%."
+  },
+  {
+   "source": "Codex 5.5",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "Codex 5.5 climbs from 88.5% to 96.5% recall across its effort ladder for 1.9x the cost, Sonnet 4.6 from 72% to 83.5% for 2.6x the cost, and Codex 5.6 Sol from 94.5% to 99% for 2.0x the cost",
+   "verifier": "supported",
+   "verifier_reason": "Codex 5.5 recall rises 88.5% to 96.5%."
+  },
+  {
+   "source": "Sonnet 4.6",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "Codex 5.5 climbs from 88.5% to 96.5% recall across its effort ladder for 1.9x the cost, Sonnet 4.6 from 72% to 83.5% for 2.6x the cost, and Codex 5.6 Sol from 94.5% to 99% for 2.0x the cost",
+   "verifier": "supported",
+   "verifier_reason": "Sonnet 4.6 recall rises 72% to 83.5%."
+  },
+  {
+   "source": "Codex 5.6 Sol",
+   "relation": "evaluated_on",
+   "target": "single-error pool",
+   "quote": "Codex 5.6 Sol (high) reached 99% on the single-error pool.",
+   "verifier": "supported",
+   "verifier_reason": "Codex 5.6 Sol high reached 99% on single-error pool."
+  },
+  {
+   "source": "Ensembles",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "A four-member ensemble reaches 99.3% recall at about $0.07 per paper",
+   "verifier": "supported",
+   "verifier_reason": "Ensemble reaches 99.3% recall."
+  },
+  {
+   "source": "paper-code inconsistency",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "Average per-chapter recall is 99% for execution errors (by design, since the reproduction log is in the input), 80% for data integrity, 64% for prose-table inconsistency, and 48% for paper-code inconsistency",
+   "verifier": "supported",
+   "verifier_reason": "Paper-code inconsistency has 48% recall."
+  },
+  {
+   "source": "Ensembles",
+   "relation": "contrasts_with",
+   "target": "redundancy",
+   "quote": "Ensembles win through diversity, not redundancy.",
+   "verifier": "supported",
+   "verifier_reason": "Ensembles win through diversity, not redundancy."
+  },
+  {
+   "source": "recall",
+   "relation": "contrasts_with",
+   "target": "per-error outcomes",
+   "quote": "Aggregate recall differs by only 0-4 percentage points across two identical runs, yet mid-ranked models flip up to 28% of per-error outcomes",
+   "verifier": "supported",
+   "verifier_reason": "Aggregate recall contrasted with per-error outcomes."
+  },
+  {
+   "source": "confidence",
+   "relation": "contrasts_with",
+   "target": "recall",
+   "quote": "Confidence is miscalibrated and does not order with recall.",
+   "verifier": "supported",
+   "verifier_reason": "Confidence does not order with recall."
+  },
+  {
+   "source": "Fable 5 med",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "Fable 5 med, a 96.0%-recall configuration, is the best discriminator at AUROC 0.85",
+   "verifier": "supported",
+   "verifier_reason": "Fable 5 med is best discriminator at AUROC 0.85."
+  },
+  {
+   "source": "Codex 5.5 high",
+   "relation": "contrasts_with",
+   "target": "DeepSeek V4 Flash xhigh",
+   "quote": "Codex 5.5 high changes 1% of outcomes while DeepSeek V4 Flash xhigh changes 15%.",
+   "verifier": "supported",
+   "verifier_reason": "“while” contrasts 1% vs 15% outcome changes."
+  },
+  {
+   "source": "Codex 5.6 Sol high",
+   "relation": "contrasts_with",
+   "target": "Opus 4.8",
+   "quote": "among findings above 90% confidence, 16% of Codex 5.6 Sol high's findings detect the injected error compared with 84% of Opus 4.8's.",
+   "verifier": "supported",
+   "verifier_reason": "“compared with” contrasts 16% vs 84% detection."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 30,
+  "relations": 18
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Project APE",
+   "relation": "proposed_by",
+   "target": "Social Catalyst Lab",
+   "quote": "Project APE (Social Catalyst Lab and University of Zurich)",
+   "verifier": "co_mention",
+   "verifier_reason": "Parenthetical affiliation only; no introduction asserted."
+  },
+  {
+   "source": "Project APE",
+   "relation": "proposed_by",
+   "target": "University of Zurich",
+   "quote": "Project APE (Social Catalyst Lab and University of Zurich)",
+   "verifier": "co_mention",
+   "verifier_reason": "Parenthetical affiliation only; no introduction asserted."
+  },
+  {
+   "source": "Codex 5.5",
+   "relation": "measured_by",
+   "target": "Wilson interval",
+   "quote": "Codex 5.5 high produced 461 findings of which 449 are valid (97.4%, Wilson interval 95.5-98.5%)",
+   "verifier": "co_mention",
+   "verifier_reason": "Wilson interval is reported as uncertainty, not the measurement target."
+  }
+ ]
+}

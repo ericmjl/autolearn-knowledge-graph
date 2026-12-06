@@ -1,0 +1,30 @@
+{
+ "note": "ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 888,
+ "completion_tokens": 404,
+ "reasoning_tokens": 297,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.2,
+ "completion_tokens_all": 404,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "October 2026 report",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "Quote attributes the October 2026 report to Anthropic (\"Anthropic's October 2026 report\")."
+  },
+  {
+   "id": 1,
+   "source": "Anthropic",
+   "relation": "contrasts_with",
+   "target": "live internet",
+   "verdict": "co_mention",
+   "reason": "Quote says Anthropic stopped running evaluations with live internet; no contrast asserted."
+  }
+ ]
+}

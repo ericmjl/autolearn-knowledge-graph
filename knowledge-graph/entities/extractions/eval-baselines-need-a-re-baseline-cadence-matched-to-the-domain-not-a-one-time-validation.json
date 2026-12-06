@@ -1,0 +1,137 @@
+{
+ "note": "eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "702f0744a1942bc6",
+ "extracted_at": "2026-12-04T13:14:01-05:00",
+ "prompt_tokens": 1473,
+ "completion_tokens": 4847,
+ "reasoning_tokens": 3895,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 103.9,
+ "completion_tokens_all": 4847,
+ "entities": [
+  {
+   "name": "Eval baseline",
+   "type": "Concept",
+   "quote": "An eval baseline is a borrowed reference: it certifies the behavior of some past day"
+  },
+  {
+   "name": "Re-baseline cadence",
+   "type": "Concept",
+   "quote": "it needs a scheduled re-baseline cadence matched to how fast the world moves"
+  },
+  {
+   "name": "One-time validation",
+   "type": "Concept",
+   "quote": "not a one-time validation at launch"
+  },
+  {
+   "name": "Drift",
+   "type": "Concept",
+   "quote": "Drift is not a glitch."
+  },
+  {
+   "name": "Data drift",
+   "type": "Concept",
+   "quote": "Input distributions shift (data drift)"
+  },
+  {
+   "name": "Concept drift",
+   "type": "Concept",
+   "quote": "the inputs-to-outputs relationship shifts (concept drift)"
+  },
+  {
+   "name": "Feature drift",
+   "type": "Concept",
+   "quote": "schemas shift (feature drift)"
+  },
+  {
+   "name": "Champion-challenger shadow runs",
+   "type": "Method",
+   "quote": "real-time monitoring of predictions, latency and confidence, champion-challenger shadow runs, and per-model cadence tuned to criticality"
+  },
+  {
+   "name": "Baseline trust",
+   "type": "Concept",
+   "quote": "baseline trust earned by a scheduled re-baseline"
+  },
+  {
+   "name": "Scheduled re-baseline",
+   "type": "Method",
+   "quote": "baseline trust earned by a scheduled re-baseline that names what drifted and why"
+  },
+  {
+   "name": "Accuracy",
+   "type": "Metric",
+   "quote": "A model whose accuracy quietly erodes still returns plausible outputs"
+  },
+  {
+   "name": "Continuous evaluation",
+   "type": "Concept",
+   "quote": "less than half of production models carrying any continuous evaluation"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Eval baseline",
+   "relation": "depends_on",
+   "target": "Re-baseline cadence",
+   "quote": "An eval baseline is a borrowed reference: it certifies the behavior of some past day, so it needs a scheduled re-baseline cadence matched to how fast the world moves",
+   "verifier": "supported",
+   "verifier_reason": "Quote says eval baseline needs a scheduled re-baseline cadence."
+  },
+  {
+   "source": "Re-baseline cadence",
+   "relation": "contrasts_with",
+   "target": "One-time validation",
+   "quote": "it needs a scheduled re-baseline cadence matched to how fast the world moves, not a one-time validation at launch",
+   "verifier": "supported",
+   "verifier_reason": "Scheduled re-baseline cadence is set against one-time validation at launch."
+  },
+  {
+   "source": "Data drift",
+   "relation": "part_of",
+   "target": "Drift",
+   "quote": "Drift is not a glitch. Input distributions shift (data drift), the inputs-to-outputs relationship shifts (concept drift), and schemas shift (feature drift)",
+   "verifier": "supported",
+   "verifier_reason": "Data drift is listed as a shift type under Drift."
+  },
+  {
+   "source": "Concept drift",
+   "relation": "part_of",
+   "target": "Drift",
+   "quote": "Drift is not a glitch. Input distributions shift (data drift), the inputs-to-outputs relationship shifts (concept drift), and schemas shift (feature drift)",
+   "verifier": "supported",
+   "verifier_reason": "Concept drift is listed as a shift type under Drift."
+  },
+  {
+   "source": "Feature drift",
+   "relation": "part_of",
+   "target": "Drift",
+   "quote": "Drift is not a glitch. Input distributions shift (data drift), the inputs-to-outputs relationship shifts (concept drift), and schemas shift (feature drift)",
+   "verifier": "supported",
+   "verifier_reason": "Feature drift is listed as a shift type under Drift."
+  },
+  {
+   "source": "Baseline trust",
+   "relation": "depends_on",
+   "target": "Scheduled re-baseline",
+   "quote": "baseline trust earned by a scheduled re-baseline that names what drifted and why",
+   "verifier": "supported",
+   "verifier_reason": "Baseline trust is earned by a scheduled re-baseline."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [],
+ "note_sha_before_style_rewrite": "00d88b532c4a55af"
+}

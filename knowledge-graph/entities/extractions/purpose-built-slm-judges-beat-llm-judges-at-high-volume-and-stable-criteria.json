@@ -1,0 +1,143 @@
+{
+ "note": "purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a0ade92726479d1a",
+ "extracted_at": "2026-12-05T18:18:26-05:00",
+ "prompt_tokens": 1439,
+ "completion_tokens": 6308,
+ "reasoning_tokens": 5239,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 98.2,
+ "completion_tokens_all": 6308,
+ "entities": [
+  {
+   "name": "SLM judge",
+   "type": "Concept",
+   "quote": "Do not treat an SLM judge as a permanent replacement for a frontier judge"
+  },
+  {
+   "name": "LLM judges",
+   "type": "Concept",
+   "quote": "Purpose-built SLM judges beat LLM judges at high volume and stable criteria"
+  },
+  {
+   "name": "Splunk",
+   "type": "Organization",
+   "quote": "The evidence comes from Splunk: 3B and 8B Llama-based judges cost $0.02 per million tokens"
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "roughly 125x cheaper than GPT-4o, matching its F1 (0.95 vs 0.94)"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "matching its F1 (0.95 vs 0.94) at 152ms average latency against 3,200ms"
+  },
+  {
+   "name": "latency",
+   "type": "Metric",
+   "quote": "at 152ms average latency against 3,200ms"
+  },
+  {
+   "name": "Fine-tuning",
+   "type": "Method",
+   "quote": "Fine-tuning buys 5-10% in-domain accuracy"
+  },
+  {
+   "name": "criteria drift",
+   "type": "Concept",
+   "quote": "re-evaluate the SLM when criteria drift"
+  },
+  {
+   "name": "subsampling",
+   "type": "Method",
+   "quote": "subsampling 1% of traffic hides exactly the rare and segment-correlated failures that matter"
+  },
+  {
+   "name": "frontier judge",
+   "type": "Concept",
+   "quote": "Do not treat an SLM judge as a permanent replacement for a frontier judge"
+  },
+  {
+   "name": "Llama-based judges",
+   "type": "Concept",
+   "quote": "3B and 8B Llama-based judges cost $0.02 per million tokens"
+  }
+ ],
+ "relations": [
+  {
+   "source": "SLM judge",
+   "relation": "contrasts_with",
+   "target": "LLM judges",
+   "quote": "Purpose-built SLM judges beat LLM judges at high volume and stable criteria",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets SLM judges against LLM judges, claiming they beat them."
+  },
+  {
+   "source": "SLM judge",
+   "relation": "contrasts_with",
+   "target": "frontier judge",
+   "quote": "Do not treat an SLM judge as a permanent replacement for a frontier judge",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts SLM judge with frontier judge as replacement alternatives."
+  },
+  {
+   "source": "Llama-based judges",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "The evidence comes from Splunk: 3B and 8B Llama-based judges cost $0.02 per million tokens, roughly 125x cheaper than GPT-4o, matching its F1 (0.95 vs 0.94)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Llama-based judges matching GPT-4o F1 (0.95 vs 0.94)."
+  },
+  {
+   "source": "Llama-based judges",
+   "relation": "measured_by",
+   "target": "latency",
+   "quote": "The evidence comes from Splunk: 3B and 8B Llama-based judges cost $0.02 per million tokens, roughly 125x cheaper than GPT-4o, matching its F1 (0.95 vs 0.94) at 152ms average latency against 3,200ms",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports 152ms average latency against 3,200ms."
+  },
+  {
+   "source": "Llama-based judges",
+   "relation": "contrasts_with",
+   "target": "GPT-4o",
+   "quote": "The evidence comes from Splunk: 3B and 8B Llama-based judges cost $0.02 per million tokens, roughly 125x cheaper than GPT-4o, matching its F1 (0.95 vs 0.94)",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares Llama-based judges with GPT-4o on cost and F1."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Llama",
+    "type": "Tool",
+    "quote": "3B and 8B Llama-based judges cost $0.02 per million tokens"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Llama-based judges",
+    "relation": "uses",
+    "target": "Llama",
+    "quote": "3B and 8B Llama-based judges cost $0.02 per million tokens"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

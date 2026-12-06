@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-you-don-t-need-a-frontier-model-you-need-a-verifier-ai21",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1081,
+ "completion_tokens": 522,
+ "reasoning_tokens": 325,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.4,
+ "completion_tokens_all": 522,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "independent verifier",
+   "relation": "evaluated_on",
+   "target": "FACTS-Search",
+   "verdict": "supported",
+   "reason": "Quote says verifier lifts pool on FACTS-Search."
+  },
+  {
+   "id": 1,
+   "source": "Opus",
+   "relation": "improves_on",
+   "target": "majority voting",
+   "verdict": "supported",
+   "reason": "Opus verifier raises score vs plain majority voting."
+  },
+  {
+   "id": 2,
+   "source": "Qwen3-8B",
+   "relation": "contrasts_with",
+   "target": "Opus",
+   "verdict": "supported",
+   "reason": "Qwen3-8B and Opus are compared on same candidates."
+  },
+  {
+   "id": 3,
+   "source": "pass@k",
+   "relation": "contrasts_with",
+   "target": "pass@1",
+   "verdict": "supported",
+   "reason": "Pass@k is set against pass@1 as far above it."
+  },
+  {
+   "id": 4,
+   "source": "FACTS-trained verifier",
+   "relation": "evaluated_on",
+   "target": "BrowseComp-Plus",
+   "verdict": "supported",
+   "reason": "Verifier is tested on BrowseComp-Plus, improving vote."
+  }
+ ]
+}

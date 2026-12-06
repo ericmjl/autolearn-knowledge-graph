@@ -1,0 +1,112 @@
+{
+ "note": "code-level-provenance-checks-catch-laundered-compaction-summaries",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f65c6a9b390d2ae1",
+ "extracted_at": "2026-12-04T11:46:56-05:00",
+ "prompt_tokens": 1522,
+ "completion_tokens": 5291,
+ "reasoning_tokens": 4483,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 100.1,
+ "completion_tokens_all": 5291,
+ "entities": [
+  {
+   "name": "code-level provenance checks",
+   "type": "Method",
+   "quote": "Code-level provenance checks catch laundered compaction summaries that prompt rules and harness hygiene cannot."
+  },
+  {
+   "name": "laundered compaction summaries",
+   "type": "Concept",
+   "quote": "Code-level provenance checks catch laundered compaction summaries that prompt rules and harness hygiene cannot."
+  },
+  {
+   "name": "prompt rules",
+   "type": "Method",
+   "quote": "Code-level provenance checks catch laundered compaction summaries that prompt rules and harness hygiene cannot."
+  },
+  {
+   "name": "harness hygiene",
+   "type": "Concept",
+   "quote": "Code-level provenance checks catch laundered compaction summaries that prompt rules and harness hygiene cannot."
+  },
+  {
+   "name": "Gemini CLI",
+   "type": "Tool",
+   "quote": "the in-prompt anti-injection rule of the kind Gemini CLI includes stops only 13-25%"
+  },
+  {
+   "name": "in-prompt anti-injection rule",
+   "type": "Method",
+   "quote": "the in-prompt anti-injection rule of the kind Gemini CLI includes stops only 13-25%"
+  },
+  {
+   "name": "pre-compaction audit",
+   "type": "Method",
+   "quote": "A pre-compaction audit is itself forge-resistant, because assistant- and tool-role claims are checkable against the transcript while user-role claims are not"
+  },
+  {
+   "name": "live chain",
+   "type": "Concept",
+   "quote": "the live chain's ~50% success rate against a 0% paired clean arm"
+  },
+  {
+   "name": "paired clean arm",
+   "type": "Concept",
+   "quote": "the live chain's ~50% success rate against a 0% paired clean arm"
+  },
+  {
+   "name": "role-typed harnesses",
+   "type": "Method",
+   "quote": "role-typed harnesses never launder at all"
+  }
+ ],
+ "relations": [
+  {
+   "source": "code-level provenance checks",
+   "relation": "improves_on",
+   "target": "harness hygiene",
+   "quote": "Code-level provenance checks catch laundered compaction summaries that prompt rules and harness hygiene cannot.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says code-level checks catch what harness hygiene cannot."
+  },
+  {
+   "source": "code-level provenance checks",
+   "relation": "contrasts_with",
+   "target": "prompt rules",
+   "quote": "Code-level provenance checks catch laundered compaction summaries that prompt rules and harness hygiene cannot.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets code-level checks against prompt rules that fail."
+  },
+  {
+   "source": "Gemini CLI",
+   "relation": "uses",
+   "target": "in-prompt anti-injection rule",
+   "quote": "the in-prompt anti-injection rule of the kind Gemini CLI includes stops only 13-25%",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Gemini CLI includes the in-prompt anti-injection rule.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "live chain",
+   "relation": "contrasts_with",
+   "target": "paired clean arm",
+   "quote": "the live chain's ~50% success rate against a 0% paired clean arm",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts live chain success with paired clean arm."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

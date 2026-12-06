@@ -1,0 +1,95 @@
+{
+ "note": "notes-on-stealing-reasoning-traces-from-proprietary-llm-apis",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7fdd0ea01a637ad5",
+ "extracted_at": "2026-12-05T11:37:31-05:00",
+ "prompt_tokens": 1539,
+ "completion_tokens": 4176,
+ "reasoning_tokens": 3561,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 78.2,
+ "completion_tokens_all": 4176,
+ "entities": [
+  {
+   "name": "Simon Willison",
+   "type": "Person",
+   "quote": "Simon Willison links a paper showing that Anthropic, OpenAI, and Google return encrypted chain-of-thought blocks to clients"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic, OpenAI, and Google return encrypted chain-of-thought blocks to clients"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "Anthropic, OpenAI, and Google return encrypted chain-of-thought blocks to clients"
+  },
+  {
+   "name": "Google",
+   "type": "Organization",
+   "quote": "Anthropic, OpenAI, and Google return encrypted chain-of-thought blocks to clients"
+  },
+  {
+   "name": "Claude Haiku 4.5",
+   "type": "Tool",
+   "quote": "Claude Haiku 4.5 was the easiest to attack"
+  },
+  {
+   "name": "GPT-5.5",
+   "type": "Tool",
+   "quote": "The GPT-5.5 reasoning tokens revealed were clearly never intended for human consumption"
+  },
+  {
+   "name": "encrypted chain-of-thought blocks",
+   "type": "Concept",
+   "quote": "Anthropic, OpenAI, and Google return encrypted chain-of-thought blocks to clients"
+  },
+  {
+   "name": "reasoning traces",
+   "type": "Concept",
+   "quote": "models appear to treat their own reasoning traces as sacrosanct"
+  },
+  {
+   "name": "prompt injection",
+   "type": "Concept",
+   "quote": "Reasoning traces are treated as sacrosanct and unlock prompt injection."
+  },
+  {
+   "name": "thinking-copy tags",
+   "type": "Method",
+   "quote": "inside thinking-copy tags"
+  }
+ ],
+ "relations": [
+  {
+   "source": "prompt injection",
+   "relation": "depends_on",
+   "target": "reasoning traces",
+   "quote": "Reasoning traces are treated as sacrosanct and unlock prompt injection.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says reasoning traces unlock prompt injection, implying dependence."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Claude Haiku 4.5",
+   "relation": "uses",
+   "target": "thinking-copy tags",
+   "quote": "Claude Haiku 4.5 was the easiest to attack.** They used a prompt asking the model to transcribe the reasoning verbatim inside thinking-copy tags",
+   "verifier": "co_mention",
+   "verifier_reason": "Tags are used in the attack prompt, not clearly by Claude Haiku 4.5 itself."
+  }
+ ]
+}
