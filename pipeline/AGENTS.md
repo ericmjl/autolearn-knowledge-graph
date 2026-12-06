@@ -141,7 +141,7 @@ Before and after:
 | The article argues that pure vector search is not enough for production retrieval. | The author argues that pure vector search is not enough for production retrieval. |
 
 Domain: agent design patterns, context/memory/tools/MCP, token economics, evals and quality,
-agent security, retrieval and agentic data science, loop engineering. Not in scope: note-taking
+agent security, retrieval, agentic data science, loop engineering. Not in scope: note-taking
 methods, PKM tools, generic software engineering without an agent angle.
 
 ## What the guard enforces after every run

@@ -1,0 +1,124 @@
+# Retrieval
+
+How agents find, rank, ground, and keep external evidence: RAG, hybrid search, embeddings and rerankers, sufficiency gates, multi-hop retrieval, and compiled wikis versus per-query RAG. Not agents doing data analysis.
+
+## Sources
+
+### Foundations of RAG and grounding
+
+- [[notes-on-retrieval-augmented-generation-for-knowledge-intensive-nlp-tasks|Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks]]
+- [[notes-on-retrieval-augmented-generation-wikipedia|Retrieval-augmented generation (Wikipedia)]]
+- [[notes-on-rag-wikipedia|Rag - Wikipedia]]
+- [[notes-on-detect-hallucinations-for-rag-based-systems-amazon-web-services|Detect hallucinations for RAG-based systems | Amazon Web Services]]
+- [[notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations|CORTEX: Token-Level Hallucination Detection in RAG via Comparative Internal Representations]]
+- [[notes-on-retrieval-augmented-generation-with-conflicting-evidence|Retrieval-Augmented Generation with Conflicting Evidence]]
+
+### Hybrid search and ranking
+
+- [[notes-on-why-vector-search-alone-isn-t-enough-hybrid-retrieval-for-rag|Why Vector Search Alone Isn't Enough: Hybrid Retrieval for RAG]]
+- [[notes-on-dat-dynamic-alpha-tuning-for-hybrid-retrieval-in-retrieval-augmented-generation|DAT: Dynamic Alpha Tuning for Hybrid Retrieval in Retrieval-Augmented Generation]]
+- [[notes-on-grasp-query-adaptive-graph-retrieval-framework-with-cross-attention-scoring-and-path|GRASP: Query-Adaptive Graph Retrieval framework with Cross-Attention Scoring and Path Sufficiency Verification for Question Answering]]
+
+### Sufficiency, decomposition, and multi-hop
+
+- [[notes-on-deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context|Deeper insights into retrieval augmented generation: The role of sufficient context]]
+- [[notes-on-does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-knowledge|Does RAG Know When Retrieval Is Wrong? Diagnosing Context Compliance under Knowledge Conflict]]
+- [[notes-on-sure-rag-sufficiency-and-uncertainty-aware-evidence-verification-for-selective-retrieval|SURE-RAG: Sufficiency and Uncertainty-Aware Evidence Verification for Selective Retrieval-Augmented Generation]]
+- [[notes-on-question-decomposition-for-retrieval-augmented-generation|Question Decomposition for Retrieval-Augmented Generation]]
+- [[notes-on-multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy|Multi-Hop RAG: When Decomposing Questions Beats Retrieving Once · Groundy]]
+- [[notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag|Paper page - Verification Without Sufficiency: Per-Chunk Filtering Fails on Multi-Hop RAG, and Decomposition Repairs It]]
+
+### Compiled wikis versus per-query RAG
+
+- [[notes-on-llm-wiki-pattern-andrej-karpathy|LLM Wiki pattern (Andrej Karpathy)]]
+- [[notes-on-llm-wiki-is-not-a-rag-replacement-it-s-a-synthesis-time-decision|LLM Wiki Is Not a RAG Replacement - It's a Synthesis-Time Decision]]
+- [[notes-on-llm-wiki-v2-what-breaks-at-scale|LLM Wiki v2: What Breaks at Scale]]
+- [[notes-on-llm-wiki-vs-rag-the-karpathy-concept-and-enterprise-reality|LLM Wiki vs RAG: The Karpathy Concept and Enterprise Reality]]
+- [[notes-on-llm-wiki-vs-rag-when-does-each-approach-win-learnai|LLM Wiki vs RAG: When Does Each Approach Win? | LearnAI]]
+- [[notes-on-github-bradduy-wiki-knowledge-compiler-wiki-knowledge-compiler-turn-your-documents-into-a|GitHub - bradduy/wiki-knowledge-compiler: Wiki Knowledge Compiler: Turn your documents into a personal LLM knowledge base]]
+- [[notes-on-llm-wiki-maintenance-drift-contradictions-and-review|LLM Wiki Maintenance: Drift, Contradictions and Review]]
+- [[notes-on-rag-knowledge-base-freshness-the-staleness-problem-teams-solve-last-tianpan-co|RAG Knowledge Base Freshness: The Staleness Problem Teams Solve Last - TianPan.co]]
+
+### Agentic and iterative retrieval
+
+- [[notes-on-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision|Standard RAG vs. Agentic RAG: Moving Retrieval From Pipeline Stage to Runtime Decision]]
+- [[notes-on-agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever-hackernoon|Agentic RAG Needs a Search Budget: Stop Letting Retrieval Loop Forever | HackerNoon]]
+- [[notes-on-tasr-training-free-adaptive-stopping-for-iterative-retrieval|TASR: Training-Free Adaptive Stopping for Iterative Retrieval]]
+
+### Knowledge poisoning
+
+- [[notes-on-one-shot-dominance-knowledge-poisoning-attack-on-retrieval-augmented-generation-systems|One Shot Dominance: Knowledge Poisoning Attack on Retrieval-Augmented Generation Systems]]
+
+## Notes
+
+### Grounding
+
+- [[rag-grounds-generation-but-does-not-eliminate-factual-errors|RAG grounds generation but does not eliminate factual errors]]
+- [[grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]]
+- [[grounding-improves-when-hallucination-is-scored-per-failure-mode|Grounding improves when hallucination is scored per failure mode]]
+
+### Hybrid search
+
+- [[dynamic-per-query-alpha-beats-fixed-hybrid-weighting|Dynamic per-query alpha beats fixed hybrid weighting]]
+
+### Sufficiency, decomposition, and multi-hop
+
+- [[sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating|Sufficiency gates, not relevance scores, keep grounded agents from hallucinating]]
+- [[passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval|Passage-level sufficiency gates under-detect in multi-hop retrieval]]
+- [[set-level-sufficiency-gates-built-from-construction-metadata|Set-level sufficiency gates, built from construction metadata]]
+- [[path-level-sufficiency-verification-catches-the-missing-evidence-failures-passage-level|Path-level sufficiency verification catches the missing-evidence failures passage-level gates miss]]
+- [[decomposition-transfers-to-real-rag-only-with-a-precision-filter|Decomposition transfers to real RAG only with a precision filter]]
+- [[decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag|Decomposition-conditioned verification repairs chunk-level gating in multi-hop RAG]]
+- [[interleaved-reasoning-and-acting-ground-steps-in-external-sources|Interleaved reasoning and acting ground steps in external sources]]
+- [[adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination|Adaptive interleaved retrieval beats static CoT on context-dependent discrimination]]
+
+### Compiled wikis
+
+- [[compiled-wiki-trades-per-query-retrieval-for-persistent-knowledge|Compiled wiki trades per-query retrieval for persistent knowledge]]
+- [[compiled-wikis-beat-per-query-rag-at-moderate-scale|Compiled wikis pay off when recurring synthesis outweighs ingest cost]]
+- [[scale-sets-the-wiki-versus-rag-crossover|Scale sets the wiki-versus-RAG crossover]]
+- [[retrieval-quality-not-token-count-alone-sets-the-wiki-ceiling|Retrieval quality, not token count alone, sets the wiki ceiling]]
+- [[past-the-synthesis-horizon-wikis-need-corpus-stratification-not-a-bigger-index|Past the Synthesis Horizon, wikis need corpus stratification, not a bigger index]]
+- [[a-compiled-wiki-needs-a-lifecycle-or-it-fills-with-plausible-noise|A compiled wiki needs a lifecycle or it fills with plausible noise]]
+- [[an-llm-wiki-stays-current-through-typed-drift-checks-and-risk-scaled-review|An LLM wiki stays current through typed drift checks and risk-scaled review]]
+- [[decay-is-per-page-type-and-access-resets-the-clock|Decay is per page type, and access resets the clock]]
+- [[query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set|Query novelty is the trigger to refresh a frozen canary set]]
+
+### Iterative retrieval loops
+
+- [[answer-stability-plus-a-calibrated-margin-stops-wasteful-retrieval-loops|Answer stability plus a calibrated margin stops wasteful retrieval loops]]
+- [[sufficiency-gates-bound-multi-hop-retrieval-loops|Sufficiency gates bound multi-hop retrieval loops]]
+
+## See also
+
+Owned by other maps; listed here because they bear on retrieval.
+
+### Evals and agent quality
+
+- [[notes-on-how-to-evaluate-rag-faithfulness-with-llm-as-a-judge-langfuse|How to evaluate RAG faithfulness with LLM-as-a-judge - Langfuse]]
+- [[notes-on-mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk|Mastering RAG: 8 Failure Modes to Evaluate Before Going to Production | Splunk]]
+- [[notes-on-monitoring-rag-quality-in-production-rag-eval|Monitoring RAG Quality in Production — RAG Eval]]
+- [[claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context|Claim-level faithfulness is the actionable check that a grounded model used its context]]
+- [[wiki-linting-is-the-knowledge-base-analog-of-evals|Wiki linting is the knowledge-base analog of evals]]
+
+### Agent security
+
+- [[notes-on-ragshield-provenance-verified-defense-in-depth-against-knowledge-base-poisoning-in|RAGShield: Provenance-Verified Defense-in-Depth Against Knowledge Base Poisoning in Government Retrieval-Augmented Generation Systems]]
+- [[notes-on-retrieval-augmented-generation-rag-security-cheat-sheet|Retrieval-Augmented Generation (RAG) Security Cheat Sheet]]
+- [[notes-on-semantic-chameleon-corpus-dependent-poisoning-attacks-and-defenses-in-rag-systems|Semantic Chameleon: Corpus-Dependent Poisoning Attacks and Defenses in RAG Systems]]
+- [[notes-on-what-is-rag-poisoning-attacks-risks-2026-defenses|What Is RAG Poisoning? Attacks, Risks & 2026 Defenses]]
+- [[rag-poisoning-is-a-corpus-attack-not-a-model-failure|RAG poisoning is a corpus attack, not a model failure]]
+- [[hybrid-retrieval-is-the-first-line-defense-against-rag-poisoning|Hybrid retrieval is the first-line defense against RAG poisoning]]
+- [[grounding-holds-only-when-every-rag-stage-fails-closed|Grounding holds only when every RAG stage fails closed]]
+- [[grounding-cannot-defend-against-poisoned-evidence-built-like-chains|Grounding cannot defend against poisoned evidence built like chains]]
+- [[grounding-alone-cannot-show-which-source-controlled-the-answer|Grounding alone cannot show which source controlled the answer]]
+- [[provenance-attestation-blocks-forged-retrieval-but-cannot-stop-in-place-insider-edits|Provenance attestation blocks forged retrieval but cannot stop in-place insider edits]]
+
+### Context, memory and tools
+
+- [[freshness-is-a-governance-layer-that-grounding-and-faithfulness-cannot-see|Freshness is a governance layer that grounding and faithfulness cannot see]]
+- [[notes-on-llm-knowledge-base-freshness-scoring-metrics-and-framework|LLM Knowledge Base Freshness Scoring: Metrics and Framework]]
+
+## Open questions
+
+-

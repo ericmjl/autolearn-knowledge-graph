@@ -4,6 +4,7 @@
  {"name": "Agent economics", "description": "Token costs, latency, cost-aware agent design, efficiency, token budgets, the price of agent loops and abstractions."},
  {"name": "Evals and agent quality", "description": "Evaluation systems, benchmarks, traces and observability, feedback loops for quality, reliability, comprehension debt, human review of agent output."},
  {"name": "Agent security", "description": "Prompt injection, the lethal trifecta, sandboxing, trust boundaries, permissions, attack surface of tools and agents."},
- {"name": "Retrieval and agentic data science", "description": "Retrieval-augmented generation, search and retrieval precision, knowledge graphs and wikis for agents, agents doing data science and analysis."},
+ {"name": "Retrieval", "description": "Retrieval-augmented generation, hybrid and vector search, embeddings and rerankers, sufficiency and grounding in retrieved context, multi-hop retrieval, compiled wikis versus per-query RAG, knowledge-base freshness for retrieval. Not agents doing data analysis, notebooks, or exploratory data science."},
+ {"name": "Agentic data science", "description": "Agents doing data analysis and exploration: notebooks, dataframes, SQL, plotting, feature engineering, data-science workflows, and coding agents writing or pairing on data science notebooks. Not document retrieval, RAG, embeddings, or rerankers."},
  {"name": "Loop engineering", "description": "Agent loops, iterative improvement, self-improving agents, long-running autonomous runs, stopping conditions, coding agents working in loops."}
 ]

@@ -2029,6 +2029,13 @@
   "publication": "Microsoft Security Blog",
   "date": "2026-06-04"
  },
+ "use-coding-agents-to-write-marimo-notebooks": {
+  "title": "Use coding agents to write Marimo notebooks",
+  "url": "https://ericmjl.github.io/blog/2025/10/28/use-coding-agents-to-write-marimo-notebooks/",
+  "authors": "Eric J Ma",
+  "publication": "ericmjl.github.io",
+  "date": "2025-10-28"
+ },
  "using-claude-code-dangerously-skip-permissions-safely-vercel": {
   "title": "Using Claude Code dangerously skip permissions safely - Vercel",
   "url": "https://vercel.com/i/claude-code-dangerously-skip-permissions",

@@ -7,5 +7,6 @@
 - [[Agent economics]]
 - [[Evals and agent quality]]
 - [[Agent security]]
-- [[Retrieval and agentic data science]]
+- [[Retrieval]]
+- [[Agentic data science]]
 - [[Loop engineering]]
