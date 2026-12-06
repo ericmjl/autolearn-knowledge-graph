@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1059,
+ "completion_tokens": 707,
+ "reasoning_tokens": 462,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.9,
+ "completion_tokens_all": 707,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "outer loop",
+   "relation": "part_of",
+   "target": "two-loop split",
+   "verdict": "supported",
+   "reason": "Quote defines two-loop split with outer loop as one component."
+  },
+  {
+   "id": 1,
+   "source": "inner loop",
+   "relation": "part_of",
+   "target": "two-loop split",
+   "verdict": "supported",
+   "reason": "Quote defines two-loop split with inner loop as one component."
+  },
+  {
+   "id": 2,
+   "source": "inner loop",
+   "relation": "uses",
+   "target": "concrete verifier",
+   "verdict": "supported",
+   "reason": "Quote says every inner loop ends with a concrete verifier."
+  },
+  {
+   "id": 3,
+   "source": "outer loop",
+   "relation": "uses",
+   "target": "plan",
+   "verdict": "co_mention",
+   "reason": "Quote says outer loop owns the plan, not that it uses it."
+  },
+  {
+   "id": 4,
+   "source": "outer loop",
+   "relation": "uses",
+   "target": "memory",
+   "verdict": "co_mention",
+   "reason": "Quote says outer loop owns persistent memory, not that it uses it."
+  },
+  {
+   "id": 5,
+   "source": "goal drift",
+   "relation": "depends_on",
+   "target": "plan",
+   "verdict": "co_mention",
+   "reason": "Quote mentions goal drift re-reading plan; no dependency asserted."
+  }
+ ]
+}

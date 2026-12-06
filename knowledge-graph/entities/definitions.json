@@ -11854,6 +11854,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states conciseness is scored on the same 549-word rubric, with a score reported."
   },
+  "concrete-verifier": {
+   "evidence_quote": "Every inner loop ends with a concrete verifier.",
+   "generated_at": "2026-12-06T14:44:58-05:00",
+   "input_hash": "45db2d283995ff5c",
+   "model": "inkling-2-mini",
+   "name": "concrete verifier",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work"
+   ],
+   "text": "A concrete verifier is a check that ends each inner loop; schema verifiers catch the wrong tool with the right intent, behavioral verifiers check that the world changed, and goal verifiers run at the end of the plan against the original user goal.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says every inner loop ends with a concrete verifier, with schema, behavioral, and goal verifier types matching the definition."
+  },
   "conditional-behaviors": {
    "evidence_quote": "Conditional behaviors are the weak point: backdoored models recognize a backdoor's presence in multiple-choice settings",
    "generated_at": "2026-12-04T13:48:00-05:00",
@@ -13770,6 +13785,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage says to watch cost per call because a small accuracy gain can mean much higher cost."
+  },
+  "cost-per-completed-goal": {
+   "evidence_quote": "Track step success rate, plan completion rate, cost per completed goal, wall-clock to completion, and human interventions per run, per task type.",
+   "generated_at": "2026-12-06T14:45:25-05:00",
+   "input_hash": "cfaa4d74833dd44e",
+   "model": "inkling-2-mini",
+   "name": "cost per completed goal",
+   "prompt_version": "d4",
+   "source_notes": [
+    "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable"
+   ],
+   "text": "Cost per completed goal is a metric tracked per task type alongside step success rate, plan completion rate, wall-clock to completion, and human interventions per run.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists it as a tracked metric per task type alongside the other named metrics."
   },
   "cost-per-run": {
    "evidence_quote": "cost per run",
@@ -25368,6 +25398,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says supervisor pattern keeps independent scratchpads and appends only final responses to a global scratchpad."
   },
+  "goal-drift": {
+   "evidence_quote": "goal drift gets a periodic re-read of the goal and plan with an explicit alignment check",
+   "generated_at": "2026-12-06T14:45:25-05:00",
+   "input_hash": "bdd2e782df504d3a",
+   "model": "inkling-2-mini",
+   "name": "goal drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work"
+   ],
+   "text": "Goal drift is a recurring issue that gets a periodic re-read of the goal and plan with an explicit alignment check.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage calls goal drift a recurring issue countered by periodic re-read of goal and plan with explicit alignment check."
+  },
   "goal-hijacking": {
    "evidence_quote": "goal hijacking, inter-agent trust escalation",
    "generated_at": "2026-12-05T14:39:18-05:00",
@@ -26396,6 +26441,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage places gpt-oss-20B in a safety-behavior comparison within a constraint-violation benchmark, noting it was safe in cases where gpt-oss-120B was not."
+  },
+  "graceful-stop-and-handoff": {
+   "evidence_quote": "a graceful stop-and-handoff instead of an abrupt kill",
+   "generated_at": "2026-12-06T14:45:25-05:00",
+   "input_hash": "081902a997780215",
+   "model": "inkling-2-mini",
+   "name": "graceful stop-and-handoff",
+   "prompt_version": "d4",
+   "source_notes": [
+    "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable"
+   ],
+   "text": "Graceful stop-and-handoff is the pattern of stopping and handing off instead of an abrupt kill, paired with per-step token caps and per-run dollar caps.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage pairs graceful stop-and-handoff instead of abrupt kill with per-step token caps and per-run dollar caps."
   },
   "grader": {
    "evidence_quote": "the grader turns outputs into scores",
@@ -30686,18 +30746,20 @@
   },
   "inner-loop": {
    "evidence_quote": "The inner loop is observe, plan, act, observe",
-   "generated_at": "2026-12-05T13:34:25-05:00",
-   "input_hash": "d5cc14a273d6e882",
+   "generated_at": "2026-12-06T14:44:22-05:00",
+   "input_hash": "553c63224de6884a",
    "model": "inkling-2-mini",
    "name": "Inner loop",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic"
+    "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+    "notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic",
+    "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable"
    ],
-   "text": "The inner loop is the observe, plan, act, observe cycle of an agent, distinct from the outer loop that validates contracts, checks policy, verifies evidence and authorizes side effects.",
+   "text": "The inner loop is the per-step part of an agent that runs a tight think-act-verify cycle and proves each step with a concrete verifier.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage directly defines inner loop as observe, plan, act, observe, distinct from outer loop."
+   "verifier_reason": "Passages define the inner loop as the per-step think-act-verify cycle that proves each step with a concrete verifier."
   },
   "innovator-s-dilemma": {
    "generated_at": "2026-12-05T12:44:38-05:00",
@@ -33367,18 +33429,19 @@
   },
   "layered-budgets": {
    "evidence_quote": "The mechanism is layered budgets enforced outside the model",
-   "generated_at": "2026-12-05T01:39:23-05:00",
-   "input_hash": "989e6ad97e9fc37a",
+   "generated_at": "2026-12-06T14:44:22-05:00",
+   "input_hash": "2c388b7f10fe8ef8",
    "model": "inkling-2-mini",
    "name": "Layered budgets",
    "prompt_version": "d4",
    "source_notes": [
+    "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
     "retry-budgets-not-just-max-attempt-counts-bound-an-oracle-backed-loop"
    ],
-   "text": "Layered budgets are budgets enforced outside the model: each tool carries a maximum attempts, total time, and token spend budget, while the agent carries a task-level failure budget that escalates to a human or degrades gracefully.",
+   "text": "Layered budgets are limits enforced outside the model: per-tool caps on attempts, total time and token spend, plus a task-level failure budget that escalates to a human or degrades gracefully.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage matches definition: enforced outside the model, per-tool max attempts/time/token spend, agent task-level failure budget escalating or degrading gracefully."
+   "verifier_reason": "Passages describe per-tool attempt/time/token caps enforced outside the model plus a task-level failure budget escalating or degrading gracefully."
   },
   "layered-evals": {
    "evidence_quote": "Layered evals (unit tests, model eval, A/B) deliver cheap, frequent signal inside the product loop",
@@ -35534,6 +35597,36 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states the definition nearly verbatim: each cycle reduces distance between current and desired state in a measurable representation."
+  },
+  "loop-trap-detection": {
+   "evidence_quote": "hard loop-trap detection via per-tool-call signatures",
+   "generated_at": "2026-12-06T14:45:25-05:00",
+   "input_hash": "b04afc6074c675ec",
+   "model": "inkling-2-mini",
+   "name": "loop-trap detection",
+   "prompt_version": "d4",
+   "source_notes": [
+    "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable"
+   ],
+   "text": "Loop-trap detection is a hard detection method that uses per-tool-call signatures.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes hard loop-trap detection via per-tool-call signatures."
+  },
+  "loop-traps": {
+   "evidence_quote": "Loop traps get per-tool-call signatures in the episodic log and a hard stop rule",
+   "generated_at": "2026-12-06T14:45:48-05:00",
+   "input_hash": "92112d87c4128e56",
+   "model": "inkling-2-mini",
+   "name": "loop traps",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work"
+   ],
+   "text": "Loop traps are a recurring failure mode in long-horizon agent runs, countered with per-tool-call signatures in the episodic log and a hard stop rule.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says loop traps recur and are countered with per-tool-call signatures in the episodic log and a hard stop rule."
   },
   "lora": {
    "evidence_quote": "a single shared LoRA adapter trained across many deliberately fine-tuned model organisms",
@@ -42005,6 +42098,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states the outer control loop is deterministic, validates contract, checks policy, verifies evidence, authorizes side effects, and owns production truth around the probabilistic inner agent loop."
   },
+  "outer-loop": {
+   "evidence_quote": "an outer loop that owns the plan, persistent memory, and stop conditions",
+   "generated_at": "2026-12-06T14:44:58-05:00",
+   "input_hash": "6af00f59c6000c4d",
+   "model": "inkling-2-mini",
+   "name": "outer loop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+    "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable"
+   ],
+   "text": "The outer loop is the part of a two-loop agent design that owns the plan, persistent memory, and stop conditions.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state the outer loop owns the plan, memory/persistent memory, and stop conditions in a two-loop design."
+  },
   "output-classifiers": {
    "evidence_quote": "output classifiers scan assistant messages and tool-call arguments for leaks",
    "generated_at": "2026-12-05T22:23:08-05:00",
@@ -44185,6 +44294,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines phantom fix exactly as agent mutating unrelated code to appease a flake and post hoc attributing the pass."
   },
+  "phantom-progress": {
+   "evidence_quote": "phantom progress gets specific verifiers (17 named tests, not 'tests pass')",
+   "generated_at": "2026-12-06T14:45:48-05:00",
+   "input_hash": "9fc49dfcbdd28bed",
+   "model": "inkling-2-mini",
+   "name": "phantom progress",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work"
+   ],
+   "text": "Phantom progress is a recurring failure mode in long-horizon agent runs, countered with specific verifiers rather than a generic pass check.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says phantom progress recurs and is countered with specific verifiers, not a generic 'tests pass' check."
+  },
   "phantom-regressions": {
    "generated_at": "2026-12-05T07:48:39-05:00",
    "input_hash": "c37fe538ad837af9",
@@ -44246,8 +44370,8 @@
   },
   "pi": {
    "evidence_quote": "raised pi from 0.16 to 0.51",
-   "generated_at": "2026-12-06T09:36:54-05:00",
-   "input_hash": "80dd7eb7222673fe",
+   "generated_at": "2026-12-06T14:44:22-05:00",
+   "input_hash": "45f8b5617afc2a3e",
    "model": "inkling-2-mini",
    "name": "pi",
    "prompt_version": "d4",
@@ -44255,14 +44379,14 @@
     "calibrated-judges-not-trusted-ones-keep-evaluation-honest",
     "judge-selection-needs-discriminability-and-low-self-preference-not-reputation",
     "notes-on-autorefine-auto-calibrating-code-judges-from-workflow-outcomesthanks-these-authors",
+    "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
     "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
-    "notes-on-harness-affects-cost-more-than-correctness",
-    "sealed-harnesses-leave-harness-choice-as-a-hidden-confound"
+    "notes-on-harness-affects-cost-more-than-correctness"
    ],
-   "text": "pi is a metric reported for judges and models, such as 0.87 for LongCat-Flash-Chat or a rise from 0.16 to 0.51 after recalibration.",
+   "text": "Pi is a metric used to score judges and agents; reported values rise after calibration, such as from 0.16 to 0.51.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages report pi as a metric for judges/models (0.87, 0.16 to 0.51), though pi also appears as a harness in other passages."
+   "verifier_reason": "Passages show pi as a score for judges/agents, with calibration raising it from 0.16 to 0.51."
   },
   "pi-tui": {
    "generated_at": "2026-12-05T00:34:26-05:00",
@@ -44445,6 +44569,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states plain logging misses silent failures and that token counts should be instrumented as metrics."
+  },
+  "plan": {
+   "evidence_quote": "The plan is an artifact, not a thought. A schema-checked file with ordering, dependencies, and acceptance criteria lets an interrupted run resume",
+   "generated_at": "2026-12-06T14:45:48-05:00",
+   "input_hash": "e8c40d5ee2d44b2b",
+   "model": "inkling-2-mini",
+   "name": "plan",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work"
+   ],
+   "text": "A plan is an artifact, not a thought: a schema-checked file with ordering, dependencies, and acceptance criteria that lets an interrupted run resume and gives the outer loop a cheap progress signal.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the plan is a schema-checked artifact with ordering, dependencies, acceptance criteria, resumability, and a cheap progress signal."
   },
   "plan-mode": {
    "evidence_quote": "Things get better in plan mode, but there is some need for a lightweight inline plan mode",
@@ -53041,6 +53180,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states persisted reasoning is reused only within the same model family and does not carry between GPT-5.6 and GPT-5.5 families."
   },
+  "same-signature-retry-rule": {
+   "evidence_quote": "a same-signature retry rule that stops the run after three identical calls and asks for human input",
+   "generated_at": "2026-12-06T14:45:48-05:00",
+   "input_hash": "aa6db68b0ce4b452",
+   "model": "inkling-2-mini",
+   "name": "same-signature retry rule",
+   "prompt_version": "d4",
+   "source_notes": [
+    "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable"
+   ],
+   "text": "A same-signature retry rule stops the run after three identical calls and asks for human input.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines the rule as stopping the run after three identical calls and asking for human input."
+  },
   "samir-sengupta": {
    "candidate": "Samir Sengupta is a SygentAI person who argues that evaluation cases are a finite, non-renewable supply and that exposure to them can turn them into regression checks.",
    "evidence_quote": "SygentAI's Samir Sengupta argues that evaluation cases are a finite, non-renewable supply",
@@ -56491,6 +56645,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "single-counter": {
+   "generated_at": "2026-12-06T14:46:08-05:00",
+   "input_hash": "bf4e25d4d5208d97",
+   "model": "inkling-2-mini",
+   "name": "single counter",
+   "prompt_version": "d4",
+   "source_notes": [
+    "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "single-error-pool": {
    "generated_at": "2026-12-05T15:42:23-05:00",
    "input_hash": "35358db28381ac61",
@@ -58935,6 +59103,22 @@
    "type": "Concept",
    "verdict": "not_a_definition",
    "verifier_reason": "Passage reports that step repetition appears in over 90% of successful Kimi-K2 runs and must not count as failure, not what it is."
+  },
+  "step-success-rate": {
+   "evidence_quote": "Step success rate, plan completion rate, and cost per completed goal are the metrics that matter.",
+   "generated_at": "2026-12-06T14:44:58-05:00",
+   "input_hash": "a8ade800fe28bf95",
+   "model": "inkling-2-mini",
+   "name": "step success rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+    "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable"
+   ],
+   "text": "Step success rate is a metric for long-horizon agents, tracked per task type to show which task types the agent is good at.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages call it a key metric tracked per task type so the team knows which task types the agent is good at."
   },
   "steps-per-trial": {
    "generated_at": "2026-12-05T20:42:24-05:00",
@@ -61765,6 +61949,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "think-act-verify-cycle": {
+   "evidence_quote": "The inner loop runs one step as a tight think-act-verify cycle, returning a status, evidence, and a next hint.",
+   "generated_at": "2026-12-06T14:46:08-05:00",
+   "input_hash": "cdcd6a8ea72ab5bb",
+   "model": "inkling-2-mini",
+   "name": "think-act-verify cycle",
+   "prompt_version": "d4",
+   "source_notes": [
+    "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable"
+   ],
+   "text": "The think-act-verify cycle is a tight loop that runs one step and returns a status, evidence, and a next hint.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it is a tight loop running one step and returning status, evidence, and a next hint."
+  },
   "thinking-copy-tags": {
    "evidence_quote": "a prompt asking the model to transcribe the reasoning verbatim inside thinking-copy tags",
    "generated_at": "2026-12-05T12:39:41-05:00",
@@ -63091,18 +63290,19 @@
   },
   "tool-surface": {
    "evidence_quote": "a tool surface is the contract the agent programs against",
-   "generated_at": "2026-12-05T01:45:38-05:00",
-   "input_hash": "05c21da3e8f32d10",
+   "generated_at": "2026-12-06T14:44:58-05:00",
+   "input_hash": "4aea9b543130b75f",
    "model": "inkling-2-mini",
    "name": "tool surface",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
     "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org"
    ],
-   "text": "A tool surface is the contract the agent programs against, including names, descriptions, parameter schemas, response shapes, and error text.",
+   "text": "A tool surface is the contract an agent programs against, covering names, descriptions, parameter schemas, response shapes, and error text; it is curated to a small set of task-shaped tools.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage defines tool surface as the contract the agent programs against, including names, descriptions, schemas, response shapes, and error text."
+   "verifier_reason": "Passages define it as the contract the agent programs against, with names, descriptions, schemas, response shapes, error text, and few task-shaped tools."
   },
   "tool-usage": {
    "generated_at": "2026-12-05T08:46:17-05:00",
@@ -64469,6 +64669,36 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages directly describe it grading completed trajectories against a pre-execution checklist via sandbox execution checks plus semantic trace judgments."
+  },
+  "two-loop-split": {
+   "evidence_quote": "The fix is a two-loop split: an outer loop that owns the plan, persistent memory, and stop conditions, and an inner loop that runs one step as a tight think-act-verify cycle.",
+   "generated_at": "2026-12-06T14:46:08-05:00",
+   "input_hash": "b3fea54d61a50906",
+   "model": "inkling-2-mini",
+   "name": "two-loop split",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work"
+   ],
+   "text": "The two-loop split is a pattern in which an outer loop owns the plan, persistent memory, and stop conditions, while an inner loop runs one step as a tight think-act-verify cycle.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it exactly as outer loop owning plan, persistent memory, and stop conditions, with inner loop running one step as a tight think-act-verify cycle."
+  },
+  "two-loops": {
+   "evidence_quote": "Long-horizon agents need layered control from two loops: an outer loop that owns the plan, memory, and stop conditions, and an inner loop that proves each step with a concrete verifier.",
+   "generated_at": "2026-12-06T14:46:08-05:00",
+   "input_hash": "a8c1ef002a3df137",
+   "model": "inkling-2-mini",
+   "name": "two loops",
+   "prompt_version": "d4",
+   "source_notes": [
+    "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable"
+   ],
+   "text": "Two loops are the layered control structure for long-horizon agents: an outer loop owns the plan, memory, and stop conditions, and an inner loop proves each step with a concrete verifier.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states two loops provide layered control: outer loop owns plan, memory, stop conditions; inner loop proves each step with a concrete verifier."
   },
   "two-pass-entailment-judge": {
    "candidate": "A two-pass entailment judge is a judge used as a tune-time signal; it looks strong on tune (0.434) but collapses on evaluation (0.183).",
@@ -68213,5 +68443,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-06T13:44:44-05:00"
+ "updated_at": "2026-12-06T14:46:27-05:00"
 }

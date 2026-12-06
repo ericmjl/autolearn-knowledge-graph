@@ -2904,7 +2904,7 @@
   "type": "Concept",
   "quote": "The anchor set freezes inputs, candidate outputs, context, and adjudicated labels",
   "id": "anchor-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
@@ -2922,7 +2922,7 @@
   "type": "Concept",
   "quote": "catch judge drift that aggregate scores miss",
   "id": "aggregate-scores",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
@@ -2931,7 +2931,7 @@
   "type": "Method",
   "quote": "A scheduled sentinel job re-runs the frozen subset even when no commit happened",
   "id": "sentinel-job",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
@@ -2940,7 +2940,7 @@
   "type": "Concept",
   "quote": "A scheduled sentinel job re-runs the frozen subset even when no commit happened",
   "id": "frozen-subset",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
@@ -2949,7 +2949,7 @@
   "type": "Metric",
   "quote": "Per-query token counts, relevance scores per retrieved chunk, and p95 latency surface the same shift at the trace level before any aggregate metric moves",
   "id": "p95-latency",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
@@ -2958,7 +2958,7 @@
   "type": "Metric",
   "quote": "with label flips and per-slice agreement measured against a predeclared tolerance before any adoption",
   "id": "per-slice-agreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
@@ -2985,7 +2985,7 @@
   "type": "Concept",
   "quote": "LLM Eval Judge Model Drift Detection: Build a Control System You Can Trust | QASkills.sh",
   "id": "llm-eval-judge-model-drift-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
@@ -2994,7 +2994,7 @@
   "type": "Organization",
   "quote": "LLM Eval Judge Model Drift Detection: Build a Control System You Can Trust | QASkills.sh",
   "id": "qaskills.sh",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "answer-stability-plus-a-calibrated-margin-stops-wasteful-retrieval-loops",
@@ -21069,6 +21069,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+  "kind": "source-note",
+  "surface": "pi-agent",
+  "type": "Tool",
+  "quote": "Notes on: Building a pi-agent for Long-Horizon Tasks: Patterns That Actually Work",
+  "id": "pi",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+  "kind": "source-note",
+  "surface": "two-loop split",
+  "type": "Method",
+  "quote": "The fix is a two-loop split: an outer loop that owns the plan, persistent memory, and stop conditions, and an inner loop that runs one step as a tight think-act-verify cycle.",
+  "id": "two-loop-split",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+  "kind": "source-note",
+  "surface": "outer loop",
+  "type": "Concept",
+  "quote": "The fix is a two-loop split: an outer loop that owns the plan, persistent memory, and stop conditions, and an inner loop that runs one step as a tight think-act-verify cycle.",
+  "id": "outer-loop",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+  "kind": "source-note",
+  "surface": "inner loop",
+  "type": "Concept",
+  "quote": "The fix is a two-loop split: an outer loop that owns the plan, persistent memory, and stop conditions, and an inner loop that runs one step as a tight think-act-verify cycle.",
+  "id": "inner-loop",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+  "kind": "source-note",
+  "surface": "concrete verifier",
+  "type": "Method",
+  "quote": "Every inner loop ends with a concrete verifier.",
+  "id": "concrete-verifier",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+  "kind": "source-note",
+  "surface": "plan",
+  "type": "Concept",
+  "quote": "The plan is an artifact, not a thought.",
+  "id": "plan",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+  "kind": "source-note",
+  "surface": "memory",
+  "type": "Concept",
+  "quote": "Memory is three stores, not one vector store.",
+  "id": "memory",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+  "kind": "source-note",
+  "surface": "tool surface",
+  "type": "Concept",
+  "quote": "Curate the tool surface aggressively.",
+  "id": "tool-surface",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+  "kind": "source-note",
+  "surface": "loop traps",
+  "type": "Concept",
+  "quote": "Loop traps get per-tool-call signatures in the episodic log and a hard stop rule",
+  "id": "loop-traps",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+  "kind": "source-note",
+  "surface": "goal drift",
+  "type": "Concept",
+  "quote": "goal drift gets a periodic re-read of the goal and plan with an explicit alignment check",
+  "id": "goal-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+  "kind": "source-note",
+  "surface": "phantom progress",
+  "type": "Concept",
+  "quote": "phantom progress gets specific verifiers (17 named tests, not 'tests pass')",
+  "id": "phantom-progress",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+  "kind": "source-note",
+  "surface": "step success rate",
+  "type": "Metric",
+  "quote": "Step success rate, plan completion rate, and cost per completed goal are the metrics that matter.",
+  "id": "step-success-rate",
+  "how": "new"
+ },
+ {
   "note": "notes-on-building-effective-agents-anthropic",
   "kind": "source-note",
   "surface": "simple, composable patterns",
@@ -32820,7 +32928,7 @@
   "type": "Method",
   "quote": "Slice analysis exposes drift that aggregate accuracy hides.",
   "id": "slice-analysis",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
@@ -32829,7 +32937,7 @@
   "type": "Metric",
   "quote": "Slice analysis exposes drift that aggregate accuracy hides.",
   "id": "aggregate-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
@@ -32865,7 +32973,7 @@
   "type": "Method",
   "quote": "Scheduled sentinel runs detect provider drift without a repo change.",
   "id": "sentinel-runs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
@@ -32874,7 +32982,7 @@
   "type": "Concept",
   "quote": "Scheduled sentinel runs detect provider drift without a repo change.",
   "id": "provider-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
@@ -32883,7 +32991,7 @@
   "type": "Concept",
   "quote": "Promotion gates should be multidimensional, not a single global accuracy target.",
   "id": "promotion-gates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
@@ -32901,7 +33009,7 @@
   "type": "Concept",
   "quote": "the candidate runs in shadow mode on the same stored inputs",
   "id": "stored-inputs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
@@ -32910,7 +33018,7 @@
   "type": "Metric",
   "quote": "overall agreement within declared tolerance",
   "id": "overall-agreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-judge-bias-and-reliability-learnixo",
@@ -50218,6 +50326,114 @@
   "quote": "AISI's response (fine-grained network controls, real-time monitoring, sandboxing tuned to the evaluation design)",
   "id": "sandboxing",
   "how": "alias"
+ },
+ {
+  "note": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+  "kind": "evergreen",
+  "surface": "two loops",
+  "type": "Concept",
+  "quote": "Long-horizon agents need layered control from two loops: an outer loop that owns the plan, memory, and stop conditions, and an inner loop that proves each step with a concrete verifier.",
+  "id": "two-loops",
+  "how": "new"
+ },
+ {
+  "note": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+  "kind": "evergreen",
+  "surface": "outer loop",
+  "type": "Concept",
+  "quote": "an outer loop that owns the plan, memory, and stop conditions",
+  "id": "outer-loop",
+  "how": "alias"
+ },
+ {
+  "note": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+  "kind": "evergreen",
+  "surface": "inner loop",
+  "type": "Concept",
+  "quote": "an inner loop that proves each step with a concrete verifier",
+  "id": "inner-loop",
+  "how": "alias"
+ },
+ {
+  "note": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+  "kind": "evergreen",
+  "surface": "think-act-verify cycle",
+  "type": "Method",
+  "quote": "The inner loop runs one step as a tight think-act-verify cycle, returning a status, evidence, and a next hint.",
+  "id": "think-act-verify-cycle",
+  "how": "new"
+ },
+ {
+  "note": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+  "kind": "evergreen",
+  "surface": "same-signature retry rule",
+  "type": "Method",
+  "quote": "a same-signature retry rule that stops the run after three identical calls and asks for human input",
+  "id": "same-signature-retry-rule",
+  "how": "new"
+ },
+ {
+  "note": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+  "kind": "evergreen",
+  "surface": "loop-trap detection",
+  "type": "Method",
+  "quote": "hard loop-trap detection via per-tool-call signatures",
+  "id": "loop-trap-detection",
+  "how": "new"
+ },
+ {
+  "note": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+  "kind": "evergreen",
+  "surface": "pi-agent",
+  "type": "Tool",
+  "quote": "According to the pi-agent source, the architecture that makes those budgets actionable pairs per-step token caps and per-run dollar caps with a graceful stop-and-handoff instead of an abrupt kill, a same-signature retry rule that stops the run after three identical calls and asks for human input, hard loop-trap detection via per-tool-call signatures, and a tool surface that stays small and coarse with destructive operations wrapped behind an undo path.",
+  "id": "pi",
+  "how": "alias"
+ },
+ {
+  "note": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+  "kind": "evergreen",
+  "surface": "layered budgets",
+  "type": "Concept",
+  "quote": "layered budgets beat a single counter",
+  "id": "layered-budgets",
+  "how": "alias"
+ },
+ {
+  "note": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+  "kind": "evergreen",
+  "surface": "single counter",
+  "type": "Concept",
+  "quote": "layered budgets beat a single counter",
+  "id": "single-counter",
+  "how": "new"
+ },
+ {
+  "note": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+  "kind": "evergreen",
+  "surface": "step success rate",
+  "type": "Metric",
+  "quote": "Track step success rate, plan completion rate, cost per completed goal, wall-clock to completion, and human interventions per run, per task type.",
+  "id": "step-success-rate",
+  "how": "alias"
+ },
+ {
+  "note": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+  "kind": "evergreen",
+  "surface": "cost per completed goal",
+  "type": "Metric",
+  "quote": "Track step success rate, plan completion rate, cost per completed goal, wall-clock to completion, and human interventions per run, per task type.",
+  "id": "cost-per-completed-goal",
+  "how": "new"
+ },
+ {
+  "note": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+  "kind": "evergreen",
+  "surface": "graceful stop-and-handoff",
+  "type": "Concept",
+  "quote": "a graceful stop-and-handoff instead of an abrupt kill",
+  "id": "graceful-stop-and-handoff",
+  "how": "new"
  },
  {
   "note": "paired-replay-separates-product-drift-from-judge-drift",

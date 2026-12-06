@@ -1,0 +1,110 @@
+{
+ "note": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1943,
+ "completion_tokens": 1279,
+ "reasoning_tokens": 822,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.9,
+ "completion_tokens_all": 1279,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "outer loop",
+   "relation": "part_of",
+   "target": "two loops",
+   "verdict": "supported",
+   "reason": "Quote explicitly names outer loop as one of two loops."
+  },
+  {
+   "id": 1,
+   "source": "inner loop",
+   "relation": "part_of",
+   "target": "two loops",
+   "verdict": "supported",
+   "reason": "Quote explicitly names inner loop as one of two loops."
+  },
+  {
+   "id": 2,
+   "source": "inner loop",
+   "relation": "uses",
+   "target": "think-act-verify cycle",
+   "verdict": "supported",
+   "reason": "Inner loop runs one step as a think-act-verify cycle."
+  },
+  {
+   "id": 3,
+   "source": "think-act-verify cycle",
+   "relation": "part_of",
+   "target": "inner loop",
+   "verdict": "wrong_type",
+   "reason": "Quote says inner loop runs the cycle, not that cycle is a component."
+  },
+  {
+   "id": 4,
+   "source": "pi-agent",
+   "relation": "uses",
+   "target": "same-signature retry rule",
+   "verdict": "supported",
+   "reason": "Pi-agent architecture pairs budgets with same-signature retry rule."
+  },
+  {
+   "id": 5,
+   "source": "pi-agent",
+   "relation": "uses",
+   "target": "loop-trap detection",
+   "verdict": "supported",
+   "reason": "Pi-agent architecture includes hard loop-trap detection."
+  },
+  {
+   "id": 6,
+   "source": "pi-agent",
+   "relation": "uses",
+   "target": "graceful stop-and-handoff",
+   "verdict": "supported",
+   "reason": "Pi-agent architecture pairs budgets with graceful stop-and-handoff."
+  },
+  {
+   "id": 7,
+   "source": "layered budgets",
+   "relation": "improves_on",
+   "target": "single counter",
+   "verdict": "supported",
+   "reason": "Quote states layered budgets beat a single counter."
+  },
+  {
+   "id": 8,
+   "source": "inner loop",
+   "relation": "contrasts_with",
+   "target": "outer loop",
+   "verdict": "supported",
+   "reason": "Quote contrasts inner and outer loop failure modes."
+  },
+  {
+   "id": 9,
+   "source": "graceful stop-and-handoff",
+   "relation": "part_of",
+   "target": "pi-agent",
+   "verdict": "supported",
+   "reason": "Graceful stop-and-handoff is part of pi-agent architecture."
+  },
+  {
+   "id": 10,
+   "source": "same-signature retry rule",
+   "relation": "part_of",
+   "target": "pi-agent",
+   "verdict": "supported",
+   "reason": "Same-signature retry rule is part of pi-agent architecture."
+  },
+  {
+   "id": 11,
+   "source": "loop-trap detection",
+   "relation": "part_of",
+   "target": "pi-agent",
+   "verdict": "supported",
+   "reason": "Loop-trap detection is part of pi-agent architecture."
+  }
+ ]
+}

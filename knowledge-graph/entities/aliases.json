@@ -3246,7 +3246,9 @@
   "pi": {
    "name": "pi",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "pi-agent"
+   ],
    "status": "auto"
   },
   "capability-dependent-leniency": {
@@ -27054,6 +27056,96 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "two-loop-split": {
+   "name": "two-loop split",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "outer-loop": {
+   "name": "outer loop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "concrete-verifier": {
+   "name": "concrete verifier",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "plan": {
+   "name": "plan",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "loop-traps": {
+   "name": "loop traps",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "goal-drift": {
+   "name": "goal drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "phantom-progress": {
+   "name": "phantom progress",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "step-success-rate": {
+   "name": "step success rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-loops": {
+   "name": "two loops",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "think-act-verify-cycle": {
+   "name": "think-act-verify cycle",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "same-signature-retry-rule": {
+   "name": "same-signature retry rule",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "loop-trap-detection": {
+   "name": "loop-trap detection",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-counter": {
+   "name": "single counter",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-per-completed-goal": {
+   "name": "cost per completed goal",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "graceful-stop-and-handoff": {
+   "name": "graceful stop-and-handoff",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -38029,6 +38121,46 @@
    "string": 0.8,
    "cosine": 0.766,
    "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "goal drift",
+   "b": "Eval Drift",
+   "b_id": "eval-drift",
+   "string": 0.8,
+   "cosine": 0.823,
+   "note": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "phantom progress",
+   "b": "phantom regressions",
+   "b_id": "phantom-regressions",
+   "string": 0.824,
+   "cosine": 0.785,
+   "note": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "step success rate",
+   "b": "absolute success rates",
+   "b_id": "absolute-success-rates",
+   "string": 0.842,
+   "cosine": 0.8,
+   "note": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "two loops",
+   "b": "two-loop split",
+   "b_id": "two-loop-split",
+   "string": 0.727,
+   "cosine": 0.884,
+   "note": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

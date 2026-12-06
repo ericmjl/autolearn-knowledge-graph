@@ -1,0 +1,191 @@
+{
+ "note": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "d1d6f8a3a8fc7266",
+ "extracted_at": "2026-12-06T14:20:19-05:00",
+ "seconds": 547.1,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 7432,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "two loops",
+   "type": "Concept",
+   "quote": "Long-horizon agents need layered control from two loops: an outer loop that owns the plan, memory, and stop conditions, and an inner loop that proves each step with a concrete verifier."
+  },
+  {
+   "name": "outer loop",
+   "type": "Concept",
+   "quote": "an outer loop that owns the plan, memory, and stop conditions"
+  },
+  {
+   "name": "inner loop",
+   "type": "Concept",
+   "quote": "an inner loop that proves each step with a concrete verifier"
+  },
+  {
+   "name": "think-act-verify cycle",
+   "type": "Method",
+   "quote": "The inner loop runs one step as a tight think-act-verify cycle, returning a status, evidence, and a next hint."
+  },
+  {
+   "name": "same-signature retry rule",
+   "type": "Method",
+   "quote": "a same-signature retry rule that stops the run after three identical calls and asks for human input"
+  },
+  {
+   "name": "loop-trap detection",
+   "type": "Method",
+   "quote": "hard loop-trap detection via per-tool-call signatures"
+  },
+  {
+   "name": "pi-agent",
+   "type": "Tool",
+   "quote": "According to the pi-agent source, the architecture that makes those budgets actionable pairs per-step token caps and per-run dollar caps with a graceful stop-and-handoff instead of an abrupt kill, a same-signature retry rule that stops the run after three identical calls and asks for human input, hard loop-trap detection via per-tool-call signatures, and a tool surface that stays small and coarse with destructive operations wrapped behind an undo path."
+  },
+  {
+   "name": "layered budgets",
+   "type": "Concept",
+   "quote": "layered budgets beat a single counter"
+  },
+  {
+   "name": "single counter",
+   "type": "Concept",
+   "quote": "layered budgets beat a single counter"
+  },
+  {
+   "name": "step success rate",
+   "type": "Metric",
+   "quote": "Track step success rate, plan completion rate, cost per completed goal, wall-clock to completion, and human interventions per run, per task type."
+  },
+  {
+   "name": "cost per completed goal",
+   "type": "Metric",
+   "quote": "Track step success rate, plan completion rate, cost per completed goal, wall-clock to completion, and human interventions per run, per task type."
+  },
+  {
+   "name": "graceful stop-and-handoff",
+   "type": "Concept",
+   "quote": "a graceful stop-and-handoff instead of an abrupt kill"
+  }
+ ],
+ "relations": [
+  {
+   "source": "outer loop",
+   "relation": "part_of",
+   "target": "two loops",
+   "quote": "Long-horizon agents need layered control from two loops: an outer loop that owns the plan, memory, and stop conditions, and an inner loop that proves each step with a concrete verifier.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly names outer loop as one of two loops."
+  },
+  {
+   "source": "inner loop",
+   "relation": "part_of",
+   "target": "two loops",
+   "quote": "Long-horizon agents need layered control from two loops: an outer loop that owns the plan, memory, and stop conditions, and an inner loop that proves each step with a concrete verifier.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly names inner loop as one of two loops."
+  },
+  {
+   "source": "inner loop",
+   "relation": "uses",
+   "target": "think-act-verify cycle",
+   "quote": "The inner loop runs one step as a tight think-act-verify cycle, returning a status, evidence, and a next hint.",
+   "verifier": "supported",
+   "verifier_reason": "Inner loop runs one step as a think-act-verify cycle.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "pi-agent",
+   "relation": "uses",
+   "target": "same-signature retry rule",
+   "quote": "According to the pi-agent source, the architecture that makes those budgets actionable pairs per-step token caps and per-run dollar caps with a graceful stop-and-handoff instead of an abrupt kill, a same-signature retry rule that stops the run after three identical calls and asks for human input, hard loop-trap detection via per-tool-call signatures, and a tool surface that stays small and coarse with destructive operations wrapped behind an undo path.",
+   "verifier": "supported",
+   "verifier_reason": "Pi-agent architecture pairs budgets with same-signature retry rule.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "pi-agent",
+   "relation": "uses",
+   "target": "loop-trap detection",
+   "quote": "According to the pi-agent source, the architecture that makes those budgets actionable pairs per-step token caps and per-run dollar caps with a graceful stop-and-handoff instead of an abrupt kill, a same-signature retry rule that stops the run after three identical calls and asks for human input, hard loop-trap detection via per-tool-call signatures, and a tool surface that stays small and coarse with destructive operations wrapped behind an undo path.",
+   "verifier": "supported",
+   "verifier_reason": "Pi-agent architecture includes hard loop-trap detection.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "pi-agent",
+   "relation": "uses",
+   "target": "graceful stop-and-handoff",
+   "quote": "According to the pi-agent source, the architecture that makes those budgets actionable pairs per-step token caps and per-run dollar caps with a graceful stop-and-handoff instead of an abrupt kill, a same-signature retry rule that stops the run after three identical calls and asks for human input, hard loop-trap detection via per-tool-call signatures, and a tool surface that stays small and coarse with destructive operations wrapped behind an undo path.",
+   "verifier": "supported",
+   "verifier_reason": "Pi-agent architecture pairs budgets with graceful stop-and-handoff.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "layered budgets",
+   "relation": "improves_on",
+   "target": "single counter",
+   "quote": "According to the sampled retry-budgets note, layered budgets beat a single counter: each tool carries maximum attempts, maximum total time, and maximum token spend enforced by the execution wrapper, while the agent carries a task-level failure budget that escalates to a human after five tool failures across different tools or past a dollar-denominated breaker.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states layered budgets beat a single counter."
+  },
+  {
+   "source": "inner loop",
+   "relation": "contrasts_with",
+   "target": "outer loop",
+   "quote": "The two loops fail in different ways: the inner loop fails narrow and fast, a bad tool call, a malformed argument, a hallucinated path, while the outer loop fails slow and structural, a plan that no longer matches reality, a step counter that drifts from the plan, contradicting parallel branches.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts inner and outer loop failure modes."
+  },
+  {
+   "source": "graceful stop-and-handoff",
+   "relation": "part_of",
+   "target": "pi-agent",
+   "quote": "According to the pi-agent source, the architecture that makes those budgets actionable pairs per-step token caps and per-run dollar caps with a graceful stop-and-handoff instead of an abrupt kill, a same-signature retry rule that stops the run after three identical calls and asks for human input, hard loop-trap detection via per-tool-call signatures, and a tool surface that stays small and coarse with destructive operations wrapped behind an undo path.",
+   "verifier": "supported",
+   "verifier_reason": "Graceful stop-and-handoff is part of pi-agent architecture."
+  },
+  {
+   "source": "same-signature retry rule",
+   "relation": "part_of",
+   "target": "pi-agent",
+   "quote": "According to the pi-agent source, the architecture that makes those budgets actionable pairs per-step token caps and per-run dollar caps with a graceful stop-and-handoff instead of an abrupt kill, a same-signature retry rule that stops the run after three identical calls and asks for human input, hard loop-trap detection via per-tool-call signatures, and a tool surface that stays small and coarse with destructive operations wrapped behind an undo path.",
+   "verifier": "supported",
+   "verifier_reason": "Same-signature retry rule is part of pi-agent architecture."
+  },
+  {
+   "source": "loop-trap detection",
+   "relation": "part_of",
+   "target": "pi-agent",
+   "quote": "According to the pi-agent source, the architecture that makes those budgets actionable pairs per-step token caps and per-run dollar caps with a graceful stop-and-handoff instead of an abrupt kill, a same-signature retry rule that stops the run after three identical calls and asks for human input, hard loop-trap detection via per-tool-call signatures, and a tool surface that stays small and coarse with destructive operations wrapped behind an undo path.",
+   "verifier": "supported",
+   "verifier_reason": "Loop-trap detection is part of pi-agent architecture."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 13,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "think-act-verify cycle",
+   "relation": "part_of",
+   "target": "inner loop",
+   "quote": "The inner loop runs one step as a tight think-act-verify cycle, returning a status, evidence, and a next hint.",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says inner loop runs the cycle, not that cycle is a component."
+  }
+ ]
+}
