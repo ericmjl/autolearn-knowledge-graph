@@ -112,6 +112,7 @@ site/                       Quartz v4.5.2 config, layout, theme, author credits 
 scripts/render_site.py      turns the notes into site pages (run by GitHub Actions)
 scripts/entity_pages.py     builds the entity pages and the Entities index
 scripts/check_public.py     the check that keeps private files and credentials out of this repo
+pipeline/note_links.py      links bare references to notes and checks that every wikilink has a target
 .githooks/                  pre-commit and pre-push hooks that run that check
 ```
 

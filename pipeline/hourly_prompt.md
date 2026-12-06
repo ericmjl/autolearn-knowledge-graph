@@ -11,4 +11,6 @@ Read pipeline/AGENTS.md first and follow "The hourly cycle" exactly, once:
 
 Sentence style: follow "Sentence style" under "Writing rules" in pipeline/AGENTS.md. Never make a note, source, article, paper, study or evergreen the subject of a reporting verb ("answers", "supplies", "argues", "describes", "shows"). State the finding directly, or make people the subject ("the authors argue", "according to the new source note, ...").
 
+Links: every time the evergreen body names a source or another note ("the new source", "the sampled note", "the RAG source", "(see: ...)"), write it as a wikilink `[[stem|the same words]]` to that note's file, using the stem of one of your inputs. No plain-text references. See "Link every document you name" in pipeline/AGENTS.md. `write-evergreen` refuses a reference it cannot resolve.
+
 Hard rules: write files only through pipeline/kg.py. Do not edit, reformat, rename, or delete any other file. Do not run markdownlint or change lint config. Do not touch graph.json, pipeline/, webapp/, or questions.jsonl. Do not put URLs in note bodies; kg.py adds provenance from the inputs.

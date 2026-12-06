@@ -105,6 +105,26 @@ Evergreen notes (synthesis):
 
 Source notes: only what that one source says. Claims are phrased as claims; details come from the source text.
 
+### Link every document you name (evergreen bodies)
+
+Whenever the prose names a source or another note, write it as a wikilink to that note's file. Keep the words you
+would have written as the link text: `[[stem|the RAG-eval source]]`. The stem is the file name without `.md`: the
+`notes-on-...` stem for a source, the evergreen's own stem for an evergreen. Link only to notes that exist: your
+`inputs`, or notes you found with `recall` or `kg.py show`. Plain-text references are not allowed.
+
+| Before | After |
+| --- | --- |
+| According to the RAG-eval source, offline evaluation runs against a frozen set. | According to [[notes-on-monitoring-rag-quality-in-production-rag-eval\|the RAG-eval source]], offline evaluation runs against a frozen set. |
+| The sampled drift note says the canary is the instrument. | [[a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes\|The sampled drift note]] says the canary is the instrument. |
+| ...settles drift in minutes (see: a frozen canary settles model drift apart from input drift in minutes). | ...settles drift in minutes (see: [[a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes\|a frozen canary settles model drift apart from input drift in minutes]]). |
+
+This also applies to "the new source", "the sampled note", "the existing note", "the X source", "the X note", "the X
+paper" and every `(see: ...)`. (The table escapes the pipe as `\|`; in a note body write a plain `|`.) The
+`write-evergreen` command links the references it can resolve from your `inputs`, and it refuses a body with a
+reference it cannot resolve: add the link, or reword the sentence so it no longer names the document. A wikilink is
+not a URL, so the "no URLs in the body" rule stands. `uv run python3 pipeline/note_links.py check` lists broken links
+and bare references across the wiki.
+
 ### Sentence style (every note you write: source-note summaries, claims, evergreen titles and bodies)
 
 Eric finds sentences like "The new source answers the audit question directly" hard to read. Avoid that style.
@@ -115,9 +135,9 @@ Eric finds sentences like "The new source answers the audit question directly" h
   similar verb. Swapping in a softer verb doesn't fix it: "The sampled evergreen describes that..." is as
   hard to read as "The sampled evergreen argues that...". Do one of these instead:
   1. **State the finding directly**, as a plain statement. When the reader needs to know where it comes
-     from, put "According to the X," or "In the X," in front (the document is then the object of a
+     from, put "According to [[stem|the X]]," or "In [[stem|the X]]," in front (the document is then the object of a
      preposition, not the subject).
-  2. **Say where it comes from**: "The mechanics come from the MLflow source." (not "The MLflow source
+  2. **Say where it comes from**: "The mechanics come from [[notes-on-mlflow|the MLflow source]]." (not "The MLflow source
      supplies the mechanics.")
   3. **Make people the subject**: "the authors", "the researchers", "the team", "the author", or Eric.
      "The authors of the new source address the audit question directly."

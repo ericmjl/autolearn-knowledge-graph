@@ -4,6 +4,7 @@ from dataclasses import dataclass
 
 from . import config  # noqa: F401  (sets sys.path for kg_lib)
 import kg_lib as K
+from note_links import flatten_prose_links  # linked mentions read as plain words here (see note_links.py)
 
 
 @dataclass(frozen=True)
@@ -33,7 +34,7 @@ def load_notes():
     out = {}
     for p in K.list_md(K.EVG_DIR):
         fm, body = K.read_md(p)
-        out[K.stem(p)] = ("evergreen", fm, body)
+        out[K.stem(p)] = ("evergreen", fm, flatten_prose_links(body))
     for p in K.list_md(K.SRC_DIR):
         fm, body = K.read_md(p)
         out[K.stem(p)] = ("source-note", fm, body)

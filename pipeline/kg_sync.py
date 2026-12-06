@@ -12,6 +12,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from note_links import flatten_prose_links  # noqa: linked mentions count as plain words for concept matching
 from kg_lib import RAW_DIR, SRC_DIR, EVG_DIR, list_md, read_md, stem, evergreen_body, now_iso  # noqa
 from pipeline.knowledge_ops import read_graph, save_graph  # noqa
 
@@ -46,7 +47,7 @@ def collect():
                       "refutation_status": fm.get("refutation_status", "untested"), "llm_verified": False,
                       "merged_from": fm.get("merged_from") or [], "path": f"evergreen/{st}.md",
                       **{k: fm[k] for k in ("links", "status", "superseded_by", "disputed_with") if fm.get(k)},
-                      "_text": evergreen_body(body)})
+                      "_text": flatten_prose_links(evergreen_body(body))})
     return items
 
 

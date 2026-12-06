@@ -403,6 +403,14 @@ def cmd_write_evergreen(a):
         ofm, _ = read_md(os.path.join(EVG_DIR, st + ".md"))
         created = ofm.get("created_at")
         extra = {k: v for k, v in ofm.items() if k in PRESERVED_ON_UPDATE}
+    # Every document the prose names becomes a wikilink to its real file; a reference we cannot resolve is refused.
+    import note_links
+    body, unresolved = note_links.link_body(body, inputs, note_links.Corpus(BASE), self_stem=st)
+    if unresolved:
+        die("these references name a note or source without linking it: " + "; ".join(f'"{u}"' for u in unresolved)
+            + ". Write each as [[stem|the same words]] with the stem of the note it means (your inputs: "
+            + ", ".join(inputs) + "), or reword so the sentence no longer names the document. "
+            "See 'Link every document you name' in pipeline/AGENTS.md.")
     new_links, problems = validate_links(spec.get("links"), self_stem=st)
     if problems:
         die("bad typed links: " + "; ".join(problems))

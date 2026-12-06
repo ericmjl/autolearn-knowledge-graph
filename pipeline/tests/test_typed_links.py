@@ -72,3 +72,17 @@ def test_links_render_and_survive_update_with_status(kg, tmp_path):
     fm2, _ = kg_lib.read_md(p)
     assert fm2["links"] == [link]
     assert fm2["status"] == "disputed" and fm2["disputed_with"] == ["old-claim"]
+
+
+def test_write_evergreen_links_named_references_and_refuses_unresolved_ones(kg, tmp_path):
+    import kg_lib
+    body = BODY + " According to the new source, a thing holds. The sampled note says more (see: Old Claim)."
+    _write(kg, tmp_path, {"title": "Linked claim about fixtures", "body": body, "inputs": ["notes-on-a", "old-claim"],
+                          "answers": 0})
+    _, text = kg_lib.read_md(os.path.join(kg_lib.EVG_DIR, "linked-claim-about-fixtures.md"))
+    assert "According to [[notes-on-a|the new source]]" in text
+    assert "[[old-claim|The sampled note]] says more (see: [[old-claim|Old Claim]])" in text
+    with pytest.raises(SystemExit):
+        _write(kg, tmp_path, {"title": "Unlinked claim about fixtures", "body": BODY + " The vendor paper disagrees.",
+                              "inputs": ["notes-on-a", "old-claim"], "answers": 0})
+    assert not os.path.exists(os.path.join(kg_lib.EVG_DIR, "unlinked-claim-about-fixtures.md"))

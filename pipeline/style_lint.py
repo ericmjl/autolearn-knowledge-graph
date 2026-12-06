@@ -28,7 +28,9 @@ CORE = re.compile(rf"\b(?:{DET}\s+)?(?:{MOD}\s+){{0,2}}{DOC}s?\s+{VERBS}\b", re.
 
 def body(text):
     text = re.sub(r"^---\n.*?\n---\n", "", text, flags=re.S)
-    return re.split(r"^## (?:Where it comes from|What this builds on|How it relates)\s*$", text, flags=re.M)[0]
+    text = re.split(r"^## (?:Where it comes from|What this builds on|How it relates)\s*$", text, flags=re.M)[0]
+    # Linked mentions ([[stem|the new source]]) read as plain words here, so a linked "The new source answers..." still counts.
+    return re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", text)
 
 
 def sentences(text):
