@@ -99,6 +99,7 @@
 - [[notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents|AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents]]
 - [[notes-on-monitor-for-prompt-drift-ai-evaluation-monitoring|Monitor for Prompt Drift — AI Evaluation & Monitoring]]
 - [[notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work|Building a pi-agent for Long-Horizon Tasks: Patterns That Actually Work]]
+- [[notes-on-towards-reliable-context-compression-for-long-horizon-agents-an-empirical-study-of|Towards Reliable Context Compression for Long-Horizon Agents: An Empirical Study of Execution Instability]]
 
 ## Notes
 
