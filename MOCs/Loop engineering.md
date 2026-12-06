@@ -186,6 +186,7 @@
 - [[answer-stability-plus-a-calibrated-margin-stops-wasteful-retrieval-loops|Answer stability plus a calibrated margin stops wasteful retrieval loops]]
 - [[paired-replay-separates-product-drift-from-judge-drift|Paired replay separates product drift from judge drift]]
 - [[probe-cascade-cost-lives-in-the-threshold-not-the-probe|Probe cascade cost lives in the threshold, not the probe]]
+- [[harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable|Harness evolution stays honest only while the tasks stay verifiable]]
 
 ## Open questions
 

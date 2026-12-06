@@ -18831,6 +18831,62 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/probe-cascade-cost-lives-in-the-threshold-not-the-probe.md"
+    },
+    {
+      "id": "raw-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
+      "type": "RawArticle",
+      "label": "Judgement Tasks Is Where Humans Have the Edge: Don\u2019t Overgeneralize from Progress in Math and Code \u2014 The Hardest AI Problems Still Require More Work",
+      "title": "Judgement Tasks Is Where Humans Have the Edge: Don\u2019t Overgeneralize from Progress in Math and Code \u2014 The Hardest AI Problems Still Require More Work",
+      "url": "https://www.deeplearning.ai/the-batch/formal-verification-meets-unverifiable-judgement",
+      "hash_sha256": "d2dc60d9933b9030",
+      "fetched_at": "2026-12-06T17:01:44Z",
+      "fetch_status": "ok",
+      "domain": "www.deeplearning.ai",
+      "path": "raw/judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math.md",
+      "created_at": "2026-12-06T17:11:13Z"
+    },
+    {
+      "id": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
+      "type": "SourceNote",
+      "label": "Notes on: Judgement Tasks Is Where Humans Have the Edge: Don\u2019t Overgeneralize from Progress in Math and Code \u2014 The Hardest AI Problems Still Require More Work",
+      "title": "Notes on: Judgement Tasks Is Where Humans Have the Edge: Don\u2019t Overgeneralize from Progress in Math and Code \u2014 The Hardest AI Problems Still Require More Work",
+      "raw": "judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
+      "url": "https://www.deeplearning.ai/the-batch/formal-verification-meets-unverifiable-judgement",
+      "created_at": "2026-12-06T17:02:39Z",
+      "updated_at": "2026-12-06T17:02:39Z",
+      "path": "source-notes/notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math.md"
+    },
+    {
+      "id": "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
+      "type": "EvergreenNote",
+      "label": "Harness evolution stays honest only while the tasks stay verifiable",
+      "title": "Harness evolution stays honest only while the tasks stay verifiable",
+      "slug": "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
+      "inputs": [
+        "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
+        "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest"
+      ],
+      "provenance_urls": [
+        "https://www.deeplearning.ai/the-batch/formal-verification-meets-unverifiable-judgement",
+        "https://arxiv.org/html/2608.24804v1",
+        "https://arxiv.org/html/2607.12227v4",
+        "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-06T17:08:59Z",
+      "updated_at": "2026-12-06T17:08:59Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable.md"
     }
   ],
   "edges": [
@@ -27062,6 +27118,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+      "target": "inference-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+      "target": "attack-success",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -27825,6 +27909,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-investigating-unintended-model-actions-in-our-evaluations-and-internal-use",
       "target": "raw-investigating-unintended-model-actions-in-our-evaluations-and-internal-use"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
+      "target": "raw-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math"
     },
     {
       "type": "SUMMARIZES",
@@ -30737,6 +30826,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
+      "target": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
+      "target": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "held-out-cases-are-finite-inventory-never-a-renewable-service",
       "target": "notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai"
     },
@@ -33573,29 +33672,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
-      "target": "inference-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
-      "target": "attack-success",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
-      "target": "eval-set",
+      "source": "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
+      "target": "harness-evolution",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
