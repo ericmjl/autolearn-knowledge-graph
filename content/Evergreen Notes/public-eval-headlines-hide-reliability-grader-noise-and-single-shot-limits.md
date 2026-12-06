@@ -39,3 +39,18 @@ Use public scores to narrow the models worth testing, then run the final check i
 - Extended by [[cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure|Cybersecurity evals reward outcomes over methods and harness structure]]: Note A builds on Note B’s general warning about public eval headlines and applies/hardens it to cybersecurity benchmarks.
 - Extended by [[eval-graders-should-turn-scores-into-a-baseline-decision-not-a-headline|Eval graders should turn scores into a baseline decision, not a headline]]: Note A builds on Note B’s diagnosis by adding an operational grader-fix framework: repeat sampling, person-gated losses, stability gating, and missing results kept out of scoring.
 - Extended by [[reliability-aware-evals-must-score-pass-k-and-end-state-outcomes|Reliability-aware evals must score pass^k and end-state outcomes]]: Note A builds on Note B’s critique of public headline scores by adding the pass^k mechanism and end-state scoring.
+
+## Entities mentioned
+
+- [[Entities/Concept/flawed-grader|flawed grader]] (Concept)
+- [[Entities/Concept/public-eval-score|public eval score]] (Concept)
+- [[Entities/Concept/single-shot-instructions|single-shot instructions]] (Concept)
+- [[Entities/Tool/gpt-4o|GPT-4o]] (Tool)
+- [[Entities/Tool/gpt-5|GPT-5]] (Tool)
+- [[Entities/Dataset/automationbench|AutomationBench]] (Dataset)
+- [[Entities/Dataset/deepswe|DeepSWE]] (Dataset)
+- [[Entities/Dataset/gdpval|GDPval]] (Dataset)
+- [[Entities/Dataset/harvey-lab|Harvey LAB]] (Dataset)
+- [[Entities/Dataset/terminal-bench-4.0|Terminal Bench 4.0]] (Dataset)
+- [[Entities/Metric/average-pass-rate|average pass rate]] (Metric)
+- [[Entities/Metric/pass-k|pass@k]] (Metric)

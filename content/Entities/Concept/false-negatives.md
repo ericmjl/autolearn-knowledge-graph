@@ -2,7 +2,7 @@
 title: "false negatives"
 ---
 
-False negatives are cases where work that should pass is marked as a failure, often from grader gaps or bad setup misattributed to agent limitations.
+False negatives are misses where work that should pass is marked as failed or an error is not detected; they dominate grader gaps and can be cut by hard-max aggregation.
 
 **Type:** Concept  
 **Mentioned in:** 3 notes

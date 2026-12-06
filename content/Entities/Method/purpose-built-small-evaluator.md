@@ -2,6 +2,8 @@
 title: "purpose-built small evaluator"
 ---
 
+A purpose-built small evaluator is a cheap judge that can run on every call, turning evaluation from a periodic audit into a per-call control.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

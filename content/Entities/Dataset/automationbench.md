@@ -5,13 +5,14 @@ title: "AutomationBench"
 AutomationBench is a benchmark of stateful enterprise tasks, including Finance and scheduling tasks.
 
 **Type:** Dataset  
-**Mentioned in:** 3 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-how-public-evals-work-and-fail-and-what-should-change|Notes on: How Public Evals Work and Fail, and What Should Change]] — "55% of AutomationBench assertions only check string containment"
 - [[Source Notes/notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments|Notes on: StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments]] — "Across three stateful enterprise benchmarks (ITBench SRE, EnterpriseOps-Gym ITSM, AutomationBench Finance)"
 - [[Source Notes/notes-on-uncovering-errors-in-ai-s-most-popular-benchmarks|Notes on: Uncovering errors in AI’s most popular benchmarks]] — "AutomationBench grades a scheduling task with nine email checks and never verifies the office hours actually exist."
+- [[Evergreen Notes/public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits|Public eval headlines hide reliability, grader noise, and single-shot limits]] — "AutomationBench records models declaring success on 72% to 91% of the failures analyzed"
 
 ## Relations
 

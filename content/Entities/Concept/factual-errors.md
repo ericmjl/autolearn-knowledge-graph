@@ -5,11 +5,12 @@ title: "Factual errors"
 Factual errors are mistakes that retrieval-augmented generation does not eliminate.
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]] — "RAG reduces hallucinations and the need for frequent retraining, and enables cited sources for verification, but it does not eliminate factual errors."
+- [[Evergreen Notes/rag-grounds-generation-but-does-not-eliminate-factual-errors|RAG grounds generation but does not eliminate factual errors]] — "yet does not eliminate factual errors"
 
 ## Relations
 

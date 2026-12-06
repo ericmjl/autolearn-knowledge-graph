@@ -2,6 +2,8 @@
 title: "behavioral tripwire"
 ---
 
+A behavioral tripwire is an early signal that macrostate trajectory similarity to hack-associated clusters rises before the first flagged token, earlier than response-level scoring.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

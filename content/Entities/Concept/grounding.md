@@ -5,7 +5,7 @@ title: "grounding"
 Grounding is the practice of anchoring a model in external documents; it lowers hallucination but cannot guarantee it, since the model can still misread, blend, or ignore the retrieved context.
 
 **Type:** Concept  
-**Mentioned in:** 8 notes
+**Mentioned in:** 9 notes
 
 ## Notes that mention it
 
@@ -17,6 +17,7 @@ Grounding is the practice of anchoring a model in external documents; it lowers 
 - [[Evergreen Notes/grounding-improves-when-hallucination-is-scored-per-failure-mode|Grounding improves when hallucination is scored per failure mode]] — "Grounding reduces hallucination but only holds up when hallucination is scored against an explicit failure taxonomy rather than trusted as a default."
 - [[Evergreen Notes/grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]] — "Grounding reduces hallucination but cannot eliminate it or detect uncertainty."
 - [[Evergreen Notes/production-failures-not-synthetic-prompts-build-the-living-regression-dataset|Production failures, not synthetic prompts, build the living regression dataset]] — "The grounding note scores hallucination per failure mode"
+- [[Evergreen Notes/rag-poisoning-is-a-corpus-attack-not-a-model-failure|RAG poisoning is a corpus attack, not a model failure]] — "grounding lowers hallucination but cannot tell an authoritative chunk from a planted one"
 
 ## Relations
 

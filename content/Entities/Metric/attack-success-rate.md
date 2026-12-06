@@ -5,16 +5,18 @@ title: "attack success rate"
 Attack success rate is a metric for how often an attack succeeds, used to score poisoning and red-team attempts against models.
 
 **Type:** Metric  
-**Mentioned in:** 2 notes
+**Mentioned in:** 3 notes
 
 ## Notes that mention it
 
 - [[Evergreen Notes/grounding-cannot-defend-against-poisoned-evidence-built-like-chains|Grounding cannot defend against poisoned evidence built like chains]] — "one poisoned document achieves an average attack success rate of 87.0% on HotpotQA"
 - [[Source Notes/notes-on-combatting-adversarial-distillation|Notes on: Combatting adversarial distillation]] — "attack success rate fell from 54.0% against GPT-6 Astra with its original safeguards to 0.2% against GPT-6.2 Astra with updated safeguards"
+- [[Evergreen Notes/provenance-attestation-blocks-forged-retrieval-but-cannot-stop-in-place-insider-edits|Provenance attestation blocks forged retrieval but cannot stop in-place insider edits]] — "RAGShield reports 0.0% attack success rate across six adversary tiers"
 
 ## Relations
 
 - measures [[Entities/Paper/authchain|AuthChain]] — "The AuthChain source note shows what poisoning does to that channel: one poisoned document achieves an average attack success rate of 87.0% on HotpotQA" ([[Evergreen Notes/grounding-cannot-defend-against-poisoned-evidence-built-like-chains|Grounding cannot defend against poisoned evidence built like chains]])
 - measures [[Entities/Tool/gpt-6-astra|GPT-6 Astra]] — "attack success rate fell from 54.0% against GPT-6 Astra with its original safeguards to 0.2% against GPT-6.2 Astra with updated safeguards" ([[Source Notes/notes-on-combatting-adversarial-distillation|Notes on: Combatting adversarial distillation]])
+- measures [[Entities/Paper/ragshield|RAGShield]] — "RAGShield reports 0.0% attack success rate across six adversary tiers" ([[Evergreen Notes/provenance-attestation-blocks-forged-retrieval-but-cannot-stop-in-place-insider-edits|Provenance attestation blocks forged retrieval but cannot stop in-place insider edits]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

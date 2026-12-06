@@ -2,7 +2,7 @@
 title: "activation probes"
 ---
 
-Activation probes are monitoring tools that score conversation prefixes to flag possible reward hacking, used by frontier labs to catch hacks, though first alerts can arrive too late to interrupt the action.
+Activation probes are monitoring techniques that score model activations or conversation prefixes to flag suspicious behavior; they can trigger pauses and escalations, though alerts may arrive late and recall can degrade under sequence-length shift.
 
 **Type:** Method  
 **Also called:** Activation-probe, activation-probe  

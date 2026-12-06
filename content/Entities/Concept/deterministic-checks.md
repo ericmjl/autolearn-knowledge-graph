@@ -2,7 +2,7 @@
 title: "deterministic checks"
 ---
 
-Deterministic checks are exact code-based checks, such as schema validation, regex, length and banned phrases, that run on all traffic and decide outcomes before model judges.
+Deterministic checks are exact, code-based checks such as schema validation, regex, length, banned phrases, and structured-data matches that run on all traffic and decide outcomes, while LLM judges advise.
 
 **Type:** Concept  
 **Mentioned in:** 5 notes

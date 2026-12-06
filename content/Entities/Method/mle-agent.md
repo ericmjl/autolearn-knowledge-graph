@@ -2,7 +2,7 @@
 title: "MLE agent"
 ---
 
-An MLE agent localizes the failing turn in each weaker-model rollout so the expert can rewrite only that turn.
+An MLE agent is a method that localizes the failing turn in a weaker model's rollouts so the expert can rewrite only that turn.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

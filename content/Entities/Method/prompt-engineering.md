@@ -2,8 +2,6 @@
 title: "prompt-engineering"
 ---
 
-Prompt engineering is a technique for crafting prompts and tool definitions; it gives modest gains, with structural fixes yielding larger ones.
-
 **Type:** Method  
 **Also called:** Prompt engineering, prompt engineering  
 **Mentioned in:** 5 notes

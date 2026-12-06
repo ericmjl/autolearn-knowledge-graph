@@ -2,6 +2,8 @@
 title: "call boundary"
 ---
 
+The call boundary is the per-tool-call evaluation point at which current deployments are protected, while remaining blind to trajectory-level risk.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

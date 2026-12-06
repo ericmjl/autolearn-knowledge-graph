@@ -2,7 +2,7 @@
 title: "mean test success"
 ---
 
-Mean test success is a percentage measure across enterprise tasks.
+Mean test success is a percentage metric for evaluating a model or harness across seven enterprise tasks, used to compare base, evolved and fine-tuned settings.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

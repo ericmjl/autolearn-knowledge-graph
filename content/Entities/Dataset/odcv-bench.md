@@ -15,5 +15,6 @@ ODCV-Bench is a benchmark of 40 multi-step scenarios in a persistent bash enviro
 ## Relations
 
 - contrasts with [[Entities/Organization/cresta|Cresta]] — "(ODCV-Bench) and that grading trajectories, not outcomes, exposes developer-visible failure modes like Developer Constraint Violation and Inaccurate Self-Reporting. Cresta supplies the production counterpart from the other side: the same split, productized." ([[Evergreen Notes/production-trajectory-evaluation-stacks-deterministic-and-llm-judges|Production trajectory evaluation stacks deterministic and LLM judges]])
+- measured by [[Entities/Metric/0-5-trajectory-scoring|0-5 trajectory scoring]] — "ODCV-Bench operationalizes the behavioral layer with 0-5 trajectory scoring and paired prompts" ([[Evergreen Notes/production-trajectory-evaluation-stacks-deterministic-and-llm-judges|Production trajectory evaluation stacks deterministic and LLM judges]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

@@ -2,6 +2,8 @@
 title: "sliding-window policy packs"
 ---
 
+Sliding-window policy packs are a v1.1 draft control that keep per-agent aggregate state to detect structuring across calls.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

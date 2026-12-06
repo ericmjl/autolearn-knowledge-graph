@@ -2,6 +2,8 @@
 title: "four channels"
 ---
 
+Four channels are the ways evaluation cases get burned: vendor training, direct exposure during development, fitting through the human loop, and persistence inside the agent.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

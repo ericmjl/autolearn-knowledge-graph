@@ -5,7 +5,7 @@ title: "Google"
 Google is an organization that published chain-of-thought prompting research, developed the A2A agent-communication protocol, and reported flaky-test statistics at scale.
 
 **Type:** Organization  
-**Mentioned in:** 11 notes
+**Mentioned in:** 12 notes
 
 ## Notes that mention it
 
@@ -20,6 +20,7 @@ Google is an organization that published chain-of-thought prompting research, de
 - [[Source Notes/notes-on-probes-in-production|Notes on: Probes in Production]] — "Google's defers about 8% and achieves accuracy better than the LLM classifier alone at roughly 1/50th the inference cost."
 - [[Source Notes/notes-on-stealing-reasoning-traces-from-proprietary-llm-apis|Notes on: Stealing Reasoning Traces from Proprietary LLM APIs]] — "Anthropic, OpenAI, and Google return encrypted chain-of-thought blocks to clients"
 - [[Evergreen Notes/probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix|Probe recall collapses under sequence-length drift; aggregation architecture is the fix]] — "about 8% at Google"
+- [[Evergreen Notes/provider-patches-close-the-replay-path-but-leave-old-transcripts-behind|Provider patches close the replay path but leave old transcripts behind]] — "all three providers (Anthropic, OpenAI, Google) shipped mitigations before publication"
 
 ## Relations
 

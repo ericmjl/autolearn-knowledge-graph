@@ -2,6 +2,8 @@
 title: "multi-hop gold labels"
 ---
 
+Multi-hop gold labels are human-built labels used to validate an autorater for multi-hop retrieval, rather than atomic-question benchmarks.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

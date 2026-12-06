@@ -2,6 +2,8 @@
 title: "FACTS-Search"
 ---
 
+FACTS-Search is a dataset used to measure agentic search verification lift; a Claude Opus verifier lifts a frontier ensemble from 83.3 to 93.4 on it, past published SOTA of 89.4.
+
 **Type:** Dataset  
 **Mentioned in:** 3 notes
 

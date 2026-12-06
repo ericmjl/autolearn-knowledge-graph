@@ -2,6 +2,8 @@
 title: "watchpoint"
 ---
 
+A watchpoint is a structural proxy that trains the classifier; it correlates with generation-level support only at r=0.73 to 0.83 and depends on Stage B confidence statistics that can be over-confident on wrong actions.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "response-level detector"
 ---
 
+A response-level detector is a detector that operates at the response level, as in one reward-hacking environment.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

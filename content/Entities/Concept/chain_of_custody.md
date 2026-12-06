@@ -2,7 +2,7 @@
 title: "chain_of_custody"
 ---
 
-chain_of_custody is frontmatter added to wiki pages synthesized from authoritative docs, alongside a claims_requiring_verification list, to keep those pages from being treated as authoritative.
+Chain_of_custody is a provenance practice for wiki pages synthesized from authoritative docs, using frontmatter and a claims_requiring_verification list so pages are not treated as authoritative.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

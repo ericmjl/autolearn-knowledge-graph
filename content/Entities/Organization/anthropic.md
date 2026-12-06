@@ -5,7 +5,7 @@ title: "Anthropic"
 Anthropic is an organization that publishes guidance and studies on agentic systems, covering compaction, tool design, and AI assistance.
 
 **Type:** Organization  
-**Mentioned in:** 42 notes
+**Mentioned in:** 43 notes
 
 ## Notes that mention it
 
@@ -50,6 +50,7 @@ Anthropic is an organization that publishes guidance and studies on agentic syst
 - [[Source Notes/notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem|Notes on: Your eval suite has a variance problem before it has a score problem]] — "Anthropic's guidance is that capability evals start at a low pass rate while regression evals sit near 100%"
 - [[Evergreen Notes/optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone|Optimize agent cost and accuracy jointly, not accuracy alone]] — "Building effective agents (Anthropic)"
 - [[Evergreen Notes/probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix|Probe recall collapses under sequence-length drift; aggregation architecture is the fix]] — "about 5.5% of traffic at Anthropic"
+- [[Evergreen Notes/provider-patches-close-the-replay-path-but-leave-old-transcripts-behind|Provider patches close the replay path but leave old transcripts behind]] — "all three providers (Anthropic, OpenAI, Google) shipped mitigations before publication"
 - [[Evergreen Notes/real-time-monitors-read-chains-of-thought-and-that-bet-is-the-weak-link|Real-time monitors read chains of thought, and that bet is the weak link]] — "with 17 of the 19 from a single Anthropic agent"
 
 ## Relations

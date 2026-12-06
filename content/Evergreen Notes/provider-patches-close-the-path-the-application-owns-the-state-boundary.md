@@ -27,3 +27,18 @@ The synthesis is a two-layer control. The vendor protects model-internal confide
 ## What this builds on
 
 - [[vendor-reasoning-trace-fixes-leave-the-weakness-class-open|Vendor reasoning-trace fixes leave the weakness class open]]
+
+## Entities mentioned
+
+- [[Entities/Concept/compaction-smuggling|compaction-smuggling]] (Concept)
+- [[Entities/Concept/decrypted-reasoning|decrypted reasoning]] (Concept)
+- [[Entities/Concept/opaque-state|opaque state]] (Concept)
+- [[Entities/Concept/session-local-private-memory|session-local private memory]] (Concept)
+- [[Entities/Concept/session-scoped-execution-state|session-scoped execution state]] (Concept)
+- [[Entities/Concept/stolen-thoughts-attack|Stolen Thoughts attack]] (Concept)
+- [[Entities/Concept/two-layer-control|two-layer control]] (Concept)
+- [[Entities/Concept/zero-data-retention|Zero Data Retention]] (Concept)
+- [[Entities/Method/august-2026-fix|August 2026 fix]] (Method)
+- [[Entities/Method/compaction|Compaction]] (Method)
+- [[Entities/Method/cross-model-replay|Cross-model replay]] (Method)
+- [[Entities/Organization/openai|OpenAI]] (Organization)

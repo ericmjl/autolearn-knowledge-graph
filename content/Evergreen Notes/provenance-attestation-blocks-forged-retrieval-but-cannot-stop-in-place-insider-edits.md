@@ -30,3 +30,18 @@ RAGShield reports 0.0% attack success rate across six adversary tiers, including
 ## How it relates
 
 - Extends [[grounding-cannot-defend-against-poisoned-evidence-built-like-chains|Grounding cannot defend against poisoned evidence built like chains]]: A adds a new failure condition to the same structural lesson: in-place insider edits bypass ingestion-time provenance checks, extending B's claim that grounding/provenance cannot defend the retrieved channel.
+
+## Entities mentioned
+
+- [[Entities/Concept/bootstrapping-levels|bootstrapping levels]] (Concept)
+- [[Entities/Concept/in-place-insider-edits|in-place insider edits]] (Concept)
+- [[Entities/Concept/provenance-attestation|Provenance attestation]] (Concept)
+- [[Entities/Method/c2pa-inspired-cryptographic-attestation|C2PA-inspired cryptographic attestation]] (Method)
+- [[Entities/Method/cross-source-contradiction-detector|cross-source contradiction detector]] (Method)
+- [[Entities/Method/cross-source-verification|cross-source verification]] (Method)
+- [[Entities/Method/hash-pinning|hash pinning]] (Method)
+- [[Entities/Method/tls-url-verification|TLS URL verification]] (Method)
+- [[Entities/Dataset/natural-questions|Natural Questions]] (Dataset)
+- [[Entities/Metric/attack-success-rate|attack success rate]] (Metric)
+- [[Entities/Metric/false-positive-rate|false positive rate]] (Metric)
+- [[Entities/Paper/ragshield|RAGShield]] (Paper)

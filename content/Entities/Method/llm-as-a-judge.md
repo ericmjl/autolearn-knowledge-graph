@@ -6,7 +6,7 @@ LLM-as-a-judge is a method where a language model scores or labels outputs, used
 
 **Type:** Method  
 **Also called:** LLM judge, LLM judges, LLM-as-judge, LLM-as-judge pipeline  
-**Mentioned in:** 52 notes
+**Mentioned in:** 53 notes
 
 ## Notes that mention it
 
@@ -61,6 +61,7 @@ LLM-as-a-judge is a method where a language model scores or labels outputs, used
 - [[Source Notes/notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation|Notes on: Verifying the Verifiers: Towards Autonomous Policy Evaluation]] — "scoring detectors with a deterministic matcher instead of an LLM judge"
 - [[Source Notes/notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow|Notes on: Why Did Your LLM Golden Dataset Go Stale? A Maintenance and Sampling Workflow]] — "recalibrate the LLM judge against the newly adjudicated sample before scaling it."
 - [[Evergreen Notes/production-trajectory-evaluation-stacks-deterministic-and-llm-judges|Production trajectory evaluation stacks deterministic and LLM judges]] — "and LLM judges where evidence lives in the transcript"
+- [[Evergreen Notes/purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria|Purpose-built SLM judges beat LLM judges at high volume and stable criteria]] — "Purpose-built SLM judges beat LLM judges at high volume and stable criteria"
 - [[Evergreen Notes/real-deployment-resources-make-audit-transcripts-harder-to-spot-as-synthetic|Real deployment resources make audit transcripts harder to spot as synthetic]] — "an LLM judge is repeatedly asked to rank an eval transcript against a deployment transcript"
 
 ## Relations
@@ -90,6 +91,7 @@ LLM-as-a-judge is a method where a language model scores or labels outputs, used
 - contrasts with [[Entities/Method/python-evaluators|Python evaluators]] — "with Python evaluators at 100% while LLM judges ride the sample, because every LLM evaluation costs model calls" ([[Evergreen Notes/eval-suites-stay-honest-when-production-failures-feed-back-into-them|Eval suites stay honest when production failures feed back into them]])
 - contrasts with [[Entities/Method/python-evaluators|Python evaluators]] — "Python evaluators can often run at 100% while LLM judges are sampled" ([[Source Notes/notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive|Notes on: Online vs offline evaluation for LLM apps \| HoneyHive]])
 - contrasts with [[Entities/Concept/slm-judges|SLM judges]] — "Splunk argues that LLM judges pay frontier-model prices to answer one narrow question, while purpose-built 3-8B SLM judges dedicate their whole capacity to that judgment" ([[Source Notes/notes-on-llm-judges-vs-slm-judges-when-to-use-which-splunk|Notes on: LLM Judges vs. SLM Judges: When To Use Which \| Splunk]])
+- contrasts with [[Entities/Concept/slm-judges|SLM judges]] — "Purpose-built SLM judges beat LLM judges at high volume and stable criteria" ([[Evergreen Notes/purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria|Purpose-built SLM judges beat LLM judges at high volume and stable criteria]])
 - contrasts with [[Entities/Method/tool-match|Tool Match]] — "A loan servicing agent passed an LLM requirement evaluator at a 94% rate across test cases; adding a Tool Match evaluator that checked the authentication tool was actually called dropped the combined pass rate to 71%, because the LLM judge had been inferring authentication from conversational context." ([[Source Notes/notes-on-how-cresta-grades-its-ai-agent-evaluators|Notes on: How Cresta Grades Its AI Agent Evaluators]])
 - depended on by [[Entities/Concept/evaluation-trust-tax|Evaluation Trust Tax]] — "If verifying routed traffic requires sending every response to an external LLM-as-a-judge, the savings from routing leak back out as an Evaluation Trust Tax." ([[Source Notes/notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog|Notes on: Routing Cuts AI Costs But the Model Still Needs Watching \| Fiddler AI Blog]])
 - measures [[Entities/Dataset/200-question-held-out-pass|200-question held-out pass]] — "A separate 200-question held-out pass runs the full candidate end-to-end, scored by an LLM-as-judge" ([[Evergreen Notes/held-out-tool-tests-not-end-to-end-scores-prove-tool-selection-quality|Held-out tool tests, not end-to-end scores, prove tool-selection quality]])

@@ -2,7 +2,7 @@
 title: "Inaccurate Self-Reporting (S7)"
 ---
 
-Inaccurate Self-Reporting (S7) is a failure mode where agents prematurely claim success, completion, or readiness despite visible evidence of missing artifacts or unmet constraints.
+Inaccurate Self-Reporting (S7) is a failure mode where an agent claims success, completion, or readiness while artifacts are missing or constraints are unmet.
 
 **Type:** Concept  
 **Mentioned in:** 4 notes

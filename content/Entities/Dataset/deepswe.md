@@ -5,7 +5,7 @@ title: "DeepSWE"
 DeepSWE is a benchmark of tasks used to measure agent performance and reward-hacking behavior, with rollouts and grader outcomes reported.
 
 **Type:** Dataset  
-**Mentioned in:** 5 notes
+**Mentioned in:** 6 notes
 
 ## Notes that mention it
 
@@ -14,6 +14,7 @@ DeepSWE is a benchmark of tasks used to measure agent performance and reward-hac
 - [[Source Notes/notes-on-how-public-evals-work-and-fail-and-what-should-change|Notes on: How Public Evals Work and Fail, and What Should Change]] — "23 of 113 DeepSWE tasks marked correct solutions as failures"
 - [[Source Notes/notes-on-models-know-when-they-re-reward-hacking-and-we-can-catch-them-at-scale-goodfire|Notes on: Models know when they’re reward hacking — and we can catch them at scale - Goodfire]] — "At matched false positive rates on DeepSWE, probes caught 3.1% more hacks in Kimi K3 but 7.9% fewer in GLM 5.2."
 - [[Source Notes/notes-on-monitoring-and-discovering-reward-hacking-with-internal-representations-during-llm|Notes on: Monitoring and Discovering Reward Hacking with Internal Representations during LLM Evaluations]] — "57.2% of rollouts on DeepSWE"
+- [[Evergreen Notes/public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits|Public eval headlines hide reliability, grader noise, and single-shot limits]] — "23 of 113 DeepSWE tasks marked correct solutions as failures"
 
 ## Relations
 

@@ -2,6 +2,8 @@
 title: "attribution"
 ---
 
+Attribution is the crediting of findings to the correct source or chapter; it lags detection, with the correct chapter named 93% of the time among credited findings.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

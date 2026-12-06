@@ -2,7 +2,7 @@
 title: "qmd"
 ---
 
-qmd is a hybrid BM25/vector search tool with LLM re-ranking, recommended for hybrid search at the 100-500 page scale.
+qmd is a hybrid BM25/vector search tool with LLM re-ranking, recommended for wiki-scale retrieval between roughly 100 and 500 pages.
 
 **Type:** Tool  
 **Mentioned in:** 2 notes

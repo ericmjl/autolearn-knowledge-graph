@@ -2,8 +2,6 @@
 title: "shared visibility"
 ---
 
-Shared visibility is the condition where agents or verifiers re-read the same record and learn what the others did, which is contrasted with independent verification and oversight.
-
 **Type:** Concept  
 **Mentioned in:** 3 notes
 

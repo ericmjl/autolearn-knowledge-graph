@@ -2,7 +2,7 @@
 title: "Index.md"
 ---
 
-Index.md is a content-oriented catalog of wiki pages with one-line summaries that an LLM reads first and drills in from; it works at moderate scale and is kept as a human-readable catalog beyond that.
+Index.md is a content-oriented catalog of wiki pages with one-line summaries that lets an LLM read the index first and drill in, avoiding embedding-based RAG at moderate scale.
 
 **Type:** Tool  
 **Mentioned in:** 3 notes

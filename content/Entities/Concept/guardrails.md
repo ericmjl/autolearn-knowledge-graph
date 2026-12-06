@@ -5,7 +5,7 @@ title: "guardrails"
 Guardrails are execution-time checks that block or steer risky actions; they are unreliable.
 
 **Type:** Concept  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -13,6 +13,7 @@ Guardrails are execution-time checks that block or steer risky actions; they are
 - [[Source Notes/notes-on-agent-observability-splunk|Notes on: Agent Observability \| Splunk]] — "evaluations are converted into runtime guardrails that block or steer risky actions"
 - [[Source Notes/notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive|Notes on: Online vs offline evaluation for LLM apps \| HoneyHive]] — "checks that must happen during execution, such as guardrails, go to client-side evaluators"
 - [[Source Notes/notes-on-the-lethal-trifecta-for-ai-agents-simon-willison|Notes on: The lethal trifecta for AI agents (Simon Willison)]] — "guardrails are unreliable"
+- [[Evergreen Notes/prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication|Prompt injection defeats prompt defenses; separate data, content, and communication]] — "guardrails are not trustworthy"
 
 ## Relations
 

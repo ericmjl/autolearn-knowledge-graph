@@ -6,15 +6,15 @@ title: "Person entities"
 
 - [[Entities/Person/karpathy|Karpathy]] (8)
 - [[Entities/Person/addy-osmani|Addy Osmani]] (5)
-- [[Entities/Person/hamel-husain|Hamel Husain]] (5): Hamel Husain is a person who studies AI product evaluation and decision models, arguing that unsuccessful AI products usually fail to build robust evaluation systems.
-- [[Entities/Person/simon-willison|Simon Willison]] (4)
+- [[Entities/Person/hamel-husain|Hamel Husain]] (5)
+- [[Entities/Person/simon-willison|Simon Willison]] (5)
 - [[Entities/Person/lars-faye|Lars Faye]] (3): Lars Faye is the author of "Agentic Coding is a Trap," arguing that agentic coding erodes coding and debugging skills and weakens supervision, especially for juniors.
 - [[Entities/Person/andrej-karpathy|Andrej Karpathy]] (2)
 - [[Entities/Person/cook|Cook]] (2)
 - [[Entities/Person/faye|Faye]] (2)
 - [[Entities/Person/igor-yakushev|Igor Yakushev]] (2)
 - [[Entities/Person/karim-bhalwani|Karim Bhalwani]] (2)
-- [[Entities/Person/tobi-lutke|Tobi Lutke]] (2)
+- [[Entities/Person/tobi-lutke|Tobi Lutke]] (2): Tobi Lutke is the Shopify CEO associated with qmd, a hybrid BM25/vector search with LLM re-ranking.
 - [[Entities/Person/abhijith-hk|Abhijith HK]] (1): Abhijith HK is the founder of Codewave who argues that a trustworthy agent eval evaluates the full job, including what the agent chose not to do, rather than the final message.
 - [[Entities/Person/abhishek-rath|Abhishek Rath]] (1)
 - [[Entities/Person/antaripa-saha|Antaripa Saha]] (1): Antaripa Saha is a person who, with Hamel Husain, evaluates decision models as low-cost alternatives to LLM judges for automated evals.

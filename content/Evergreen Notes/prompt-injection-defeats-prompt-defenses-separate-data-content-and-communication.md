@@ -31,3 +31,17 @@ Together, the sources show more than either alone: Willison supplies the failure
 - Extended by [[runtime-policy-enforcement-moves-prompt-injection-defenses-out-of-the-prompt|Runtime policy enforcement moves prompt-injection defenses out of the prompt]]: Note A builds on Note B's architectural-separation principle by adding a concrete runtime mechanism (pinning, sanitizing, trajectory-aware trifecta checks) and operational conditions.
 - Extended by [[safety-classifiers-fail-unattended-agents-need-a-real-sandbox|Safety classifiers fail; unattended agents need a real sandbox]]: A builds on B’s architectural-separation argument by adding the action-layer classifier failure and the sandbox/containment conclusion.
 - Supported by [[compaction-summaries-recycle-instructions-into-trusted-state|Compaction summaries recycle instructions into trusted state]]: Note A gives a concrete mechanism/example of untrusted content being consumed as trusted state, independently evidencing Note B's claim that prompt-based instructions cannot reliably separate trusted from untrusted content.
+
+## Entities mentioned
+
+- [[Entities/Concept/architectural-separation|Architectural separation]] (Concept)
+- [[Entities/Concept/guardrails|guardrails]] (Concept)
+- [[Entities/Concept/lethal-trifecta|lethal trifecta]] (Concept)
+- [[Entities/Concept/security-verification|Security verification]] (Concept)
+- [[Entities/Method/prompt-based-defenses|Prompt-based defenses]] (Method)
+- [[Entities/Method/prompt-injection|prompt-injection]] (Method)
+- [[Entities/Tool/github-s-mcp-server|GitHub's MCP server]] (Tool)
+- [[Entities/Tool/gitlab-s-duo-chatbot|GitLab's Duo Chatbot]] (Tool)
+- [[Entities/Tool/llms|LLMs]] (Tool)
+- [[Entities/Tool/microsoft-365-copilot|Microsoft 365 Copilot]] (Tool)
+- [[Entities/Person/simon-willison|Simon Willison]] (Person)

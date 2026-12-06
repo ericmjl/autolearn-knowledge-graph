@@ -2,7 +2,7 @@
 title: "aggregate recall"
 ---
 
-Aggregate recall is a measure over a verifier that says almost nothing about which questions it will fail.
+Aggregate recall is a summary measure over a verifier that can look solved while hiding which questions it will fail.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

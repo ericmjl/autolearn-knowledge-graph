@@ -5,13 +5,14 @@ title: "fine-tuning"
 Fine-tuning is a method that adapts models or judges to domain data, improving in-domain accuracy but not generalizing beyond the tasks they were trained for; it is best for syntax, style, and rules.
 
 **Type:** Method  
-**Mentioned in:** 3 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-large-language-model-wikipedia|Notes on: Large language model (Wikipedia)]] — "Few-shot prompting adapts LLMs without fine-tuning."
 - [[Source Notes/notes-on-llm-judges-vs-slm-judges-when-to-use-which-splunk|Notes on: LLM Judges vs. SLM Judges: When To Use Which \| Splunk]] — "after fine-tuning on domain data"
 - [[Source Notes/notes-on-your-ai-product-needs-evals-hamel-husain|Notes on: Your AI Product Needs Evals (Hamel Husain)]] — "eval-driven data curation/synthesis feeds fine-tuning, which is best for syntax, style, and rules."
+- [[Evergreen Notes/purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria|Purpose-built SLM judges beat LLM judges at high volume and stable criteria]] — "Fine-tuning buys 5-10% in-domain accuracy"
 
 ## Relations
 

@@ -2,6 +2,8 @@
 title: "100%-of-traffic evaluation"
 ---
 
+100%-of-traffic evaluation is evaluation run across all traffic; it still misses the 5-10% factual inconsistency in RAG and prompt-engineered systems and must be paired with a risk-calibrated guardrail layer.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "multi-hop retrieval"
 ---
 
+Multi-hop retrieval is a retrieval setting where the answer depends on multiple hops, so no single chunk is a sufficient premise and the union of hops can still miss later hops.
+
 **Type:** Concept  
 **Mentioned in:** 2 notes
 

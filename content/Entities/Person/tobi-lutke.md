@@ -2,6 +2,8 @@
 title: "Tobi Lutke"
 ---
 
+Tobi Lutke is the Shopify CEO associated with qmd, a hybrid BM25/vector search with LLM re-ranking.
+
 **Type:** Person  
 **Mentioned in:** 2 notes
 

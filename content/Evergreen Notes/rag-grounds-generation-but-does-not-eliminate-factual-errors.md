@@ -29,3 +29,14 @@ Together, the sources show that grounding shifts knowledge into an inspectable, 
 ## Referenced by
 
 - Extended by [[multi-agent-debate-separates-ambiguity-from-misinformation-in-rag|Multi-agent debate separates ambiguity from misinformation in RAG]]: Note A builds on Note B’s claim that grounding does not eliminate factual errors by adding a specific mechanism (multi-agent debate) and benchmark evidence for separating ambiguity from misinformation.
+
+## Entities mentioned
+
+- [[Entities/Concept/factual-errors|Factual errors]] (Concept)
+- [[Entities/Concept/hallucination|hallucination]] (Concept)
+- [[Entities/Concept/open-domain-qa-tasks|open-domain QA tasks]] (Concept)
+- [[Entities/Concept/parametric-only-seq2seq-baseline|parametric-only seq2seq baseline]] (Concept)
+- [[Entities/Concept/rag|RAG]] (Concept)
+- [[Entities/Concept/rag-poisoning|RAG poisoning]] (Concept)
+- [[Entities/Tool/llm|LLM]] (Tool)
+- [[Entities/Tool/wikipedia|Wikipedia]] (Tool)

@@ -4,7 +4,7 @@ title: "LLM"
 
 **Type:** Tool  
 **Also called:** LLM Agents, LLM agents  
-**Mentioned in:** 7 notes
+**Mentioned in:** 8 notes
 
 ## Notes that mention it
 
@@ -15,6 +15,7 @@ title: "LLM"
 - [[Source Notes/notes-on-multi-agent-system-wikipedia|Notes on: Multi-agent system (Wikipedia)]] — "With LLM agents, interaction shifts to unstructured natural-language exchange"
 - [[Source Notes/notes-on-the-lethal-trifecta-for-ai-agents-simon-willison|Notes on: The lethal trifecta for AI agents (Simon Willison)]] — "LLM agents combining three capabilities, access to private data, exposure to untrusted content, and external communication, are vulnerable to prompt injection attacks"
 - [[Source Notes/notes-on-verification-as-an-architectural-layer-for-llm-agents|Notes on: Verification as an Architectural Layer for LLM Agents]] — "Verification as an Architectural Layer for LLM Agents"
+- [[Evergreen Notes/rag-grounds-generation-but-does-not-eliminate-factual-errors|RAG grounds generation but does not eliminate factual errors]] — "RAG grounds LLM responses in external documents and improves factuality"
 
 ## Relations
 

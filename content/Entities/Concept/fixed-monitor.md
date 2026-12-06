@@ -2,6 +2,8 @@
 title: "fixed monitor"
 ---
 
+A fixed monitor is a monitor trained on synthetic off-policy text elicited by an earlier checkpoint, frozen, and read on the updated model's on-policy generations; it localizes hacking tokens in the updated model.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

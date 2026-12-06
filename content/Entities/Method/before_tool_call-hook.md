@@ -2,7 +2,7 @@
 title: "before_tool_call hook"
 ---
 
-The before_tool_call hook is a framework/platform-level mechanism awaited before a tool executes, intercepting tool calls synchronously so prompt injection cannot bypass the policy check; it produces a cryptographically signed audit record and measures a median of 53 ms (N=1,000).
+The before_tool_call hook is a framework-level technique that fires synchronously before a tool executes, letting policy checks run before the action and producing a signed audit record.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

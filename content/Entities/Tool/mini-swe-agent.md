@@ -2,7 +2,7 @@
 title: "mini-SWE-agent"
 ---
 
-mini-SWE-agent is a harness used as a baseline for held-out solve rates; its versions differ in action parsing and temperature.
+mini-SWE-agent is a software-engineering harness; its 1.x and 2.x versions parse actions differently (output strings vs tool calling), so SWE-bench Verified results are not directly comparable.
 
 **Type:** Tool  
 **Mentioned in:** 3 notes

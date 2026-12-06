@@ -2,7 +2,7 @@
 title: "living test dataset"
 ---
 
-A living test dataset is a regression set built from real queries from logs plus synthetic edge cases with ground truth annotations, mapped to failure modes and kept growing from production failures.
+A living test dataset is a regression set of 100 to 200 real queries from logs plus synthetic edge cases with ground truth annotations, mapped to eight failure modes and grown from production failures.
 
 **Type:** Dataset  
 **Mentioned in:** 3 notes

@@ -2,7 +2,7 @@
 title: "Compiled wiki"
 ---
 
-A compiled wiki is a wiki that needs a lifecycle; without one it fills with plausible noise because every page is treated as equally true, so stale claims, weak evidence, and old contradictions pile up.
+A compiled wiki is a knowledge base that compiles at ingest rather than re-synthesizing per query, beating per-query RAG at moderate scale but needing a lifecycle to avoid stale, weakly evidenced pages.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

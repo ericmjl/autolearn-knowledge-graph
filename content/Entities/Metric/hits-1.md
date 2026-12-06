@@ -2,7 +2,7 @@
 title: "Hits@1"
 ---
 
-Hits@1 is a retrieval metric used to compare ranking and retrieval performance.
+Hits@1 is a retrieval metric used to report retrieval performance and the cost of removing retrieval components.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

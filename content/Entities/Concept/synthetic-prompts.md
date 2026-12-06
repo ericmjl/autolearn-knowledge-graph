@@ -2,7 +2,7 @@
 title: "synthetic prompts"
 ---
 
-Synthetic prompts are prompts an engineer imagines, as opposed to production failures that reflect what users actually did.
+Synthetic prompts are prompts an engineer imagined rather than what users actually did; they are not the source for the living regression dataset.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

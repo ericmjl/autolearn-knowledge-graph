@@ -2,6 +2,8 @@
 title: "5-10% factual inconsistency"
 ---
 
+5-10% factual inconsistency is the typical rate of factual inconsistency in RAG and prompt-engineered systems, which even full-traffic evaluation misses.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,7 +2,7 @@
 title: "Golden dataset"
 ---
 
-A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, versioned in Git and run before every deploy as a regression test for behavior rather than a benchmark.
+A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, held out from training and run as a regression gate in CI/CD before deploys.
 
 **Type:** Dataset  
 **Mentioned in:** 5 notes
@@ -19,5 +19,6 @@ A golden dataset is a curated collection of real production inputs paired with r
 
 - depends on [[Entities/Method/trace|TRACE]] — "a failure becomes a trace, the trace becomes a test case, the test case joins a curated golden dataset" ([[Evergreen Notes/production-failures-not-synthetic-prompts-build-the-living-regression-dataset|Production failures, not synthetic prompts, build the living regression dataset]])
 - part of [[Entities/Tool/ci-cd|CI/CD]] — "the test case joins a golden dataset, and the dataset becomes a release gate in CI/CD" ([[Source Notes/notes-on-ai-agent-regression-testing-from-production-failures|Notes on: AI Agent Regression Testing From Production Failures]])
+- depended on by [[Entities/Concept/ci-cd-release-gate|CI/CD release gate]] — "the golden dataset becomes a CI/CD release gate" ([[Evergreen Notes/production-failures-not-synthetic-prompts-build-the-living-regression-dataset|Production failures, not synthetic prompts, build the living regression dataset]])
 
 Relations are extracted from the notes by a model and kept only when a second model check found the quote supports them. The relation `uses` is held back for now.

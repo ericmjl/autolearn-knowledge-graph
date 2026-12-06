@@ -2,6 +2,8 @@
 title: "path-sufficiency verifier"
 ---
 
+A path-sufficiency verifier is a component in GRASP that treats an incomplete path as a retrieval-level problem to correct, not a generation-level suspicion.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

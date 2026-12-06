@@ -5,14 +5,15 @@ title: "compaction-smuggling"
 Compaction smuggling is a three-call attack that steers compaction to encode prior reasoning verbatim and replays it to weaker models, leaking raw reasoning traces.
 
 **Type:** Concept  
-**Also called:** Compaction smuggling  
-**Mentioned in:** 3 notes
+**Also called:** Compaction smuggling, compaction smuggling  
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-openai-compaction-smuggling-reasoning-trace-exposure-fix-status-and-agent-security|Notes on: OpenAI Compaction Smuggling: Reasoning-Trace Exposure, Fix Status and Agent Security]] — "Xint's October 26, 2026 compaction-smuggling disclosure"
 - [[Source Notes/notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed|Notes on: OpenAI’s August fix for theft of reasoning traces was quickly bypassed]] — "Xint published a compaction-smuggling attack"
 - [[Source Notes/notes-on-stealing-openai-reasoning-traces-via-compaction-smuggling-xint-blog-insights-from|Notes on: Stealing OpenAI Reasoning Traces via Compaction Smuggling - Xint Blog \| Insights from Offensive Security Researchers]] — "In August 2026, Xint discovered compaction smuggling, a three-call attack that bypasses the mitigations OpenAI deployed in response to the Stolen Thoughts paper"
+- [[Evergreen Notes/provider-patches-close-the-path-the-application-owns-the-state-boundary|Provider patches close the path, the application owns the state boundary]] — "The reported October 23 fix for compaction smuggling confirmed a class-level vulnerability"
 
 ## Relations
 

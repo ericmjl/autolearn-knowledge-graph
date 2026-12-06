@@ -2,6 +2,8 @@
 title: "aggregate state"
 ---
 
+Aggregate state is the per-agent state that sliding-window policy packs keep to detect structuring across calls.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

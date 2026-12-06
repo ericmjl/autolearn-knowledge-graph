@@ -2,6 +2,8 @@
 title: "Vault testbed"
 ---
 
+Vault testbed is a testbed for evaluating social engineering against a model under permissive and restrictive policies.
+
 **Type:** Dataset  
 **Mentioned in:** 1 note
 

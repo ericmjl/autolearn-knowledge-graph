@@ -122,6 +122,7 @@
 - [[notes-on-misalignment-signals-in-kimi-k3-what-probes-flag-and-where-they-peak|Misalignment signals in Kimi K3: What probes flag and where they peak]]
 - [[notes-on-grade-the-artifact-a-checker-can-verify-not-the-agent-s-account-of-the-work-blog-sygentai|Grade the artifact a checker can verify, not the agent's account of the work, Blog, SygentAI]]
 - [[notes-on-how-to-evaluate-an-ai-agent-before-production|How to evaluate an AI agent before production]]
+- [[notes-on-self-calibrating-eval-the-end-of-manual-threshold-tuning|Self-Calibrating Eval: The End of Manual Threshold Tuning]]
 
 ## Notes
 
@@ -266,6 +267,7 @@
 - [[a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes|A frozen canary settles model drift apart from input drift in minutes]]
 - [[verify-the-artifact-with-a-checker-the-agent-cannot-edit|Verify the artifact with a checker the agent cannot edit]]
 - [[release-gates-consume-statistical-consistency-and-calibrated-judgment-not-one-green-run|Release gates consume statistical consistency and calibrated judgment, not one green run]]
+- [[static-eval-thresholds-decay-self-calibrating-eval-recommends-adjustments-for-human|Static eval thresholds decay; self-calibrating eval recommends adjustments for human approval]]
 
 ## Open questions
 

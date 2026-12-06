@@ -2,7 +2,7 @@
 title: "LoRA-SFT"
 ---
 
-LoRA-SFT is a fine-tuning method applied to an expert's successful trajectories.
+LoRA-SFT fine-tunes a model by imitating an expert's trajectories under an evolved harness; it can raise scaffold use while lowering mean test success.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

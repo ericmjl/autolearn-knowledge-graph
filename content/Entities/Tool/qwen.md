@@ -2,6 +2,8 @@
 title: "Qwen"
 ---
 
+Qwen is a model used as the weaker baseline in harness-evolution and harness-benchmark comparisons.
+
 **Type:** Tool  
 **Mentioned in:** 3 notes
 

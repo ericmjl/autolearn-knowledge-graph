@@ -2,6 +2,8 @@
 title: "Closed loop"
 ---
 
+A closed loop is the mechanism that uses shadow-mode deployment and traffic replay to measure false blocks and false allows against real agent behavior, then tunes per-agent bars and enforcement.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

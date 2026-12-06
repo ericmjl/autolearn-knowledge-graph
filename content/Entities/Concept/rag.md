@@ -5,7 +5,7 @@ title: "RAG"
 RAG (retrieval-augmented generation) is a concept in which external documents are retrieved and re-incorporated on every question, re-deriving knowledge from scratch each time.
 
 **Type:** Concept  
-**Mentioned in:** 21 notes
+**Mentioned in:** 22 notes
 
 ## Notes that mention it
 
@@ -30,6 +30,7 @@ RAG (retrieval-augmented generation) is a concept in which external documents ar
 - [[Source Notes/notes-on-task-specific-llm-evals-that-do-don-t-work|Notes on: Task-Specific LLM Evals that Do & Don't Work]] — "grounding via RAG and good prompt engineering"
 - [[Evergreen Notes/past-the-synthesis-horizon-wikis-need-corpus-stratification-not-a-bigger-index|Past the Synthesis Horizon, wikis need corpus stratification, not a bigger index]] — "a compiled wiki beats per-query RAG at moderate scale"
 - [[Evergreen Notes/per-agent-calibration-not-static-thresholds-tunes-guardrails-in-production|Per-agent calibration, not static thresholds, tunes guardrails in production]] — "even full-traffic evaluation misses the 5-10% factual inconsistency that inheres in RAG and prompt-engineered systems"
+- [[Evergreen Notes/rag-grounds-generation-but-does-not-eliminate-factual-errors|RAG grounds generation but does not eliminate factual errors]] — "RAG grounds LLM responses in external documents and improves factuality"
 
 ## Relations
 
@@ -38,8 +39,10 @@ RAG (retrieval-augmented generation) is a concept in which external documents ar
 - contrasts with [[Entities/Concept/parametric-only-seq2seq-baseline|parametric-only seq2seq baseline]] — "For language generation tasks, RAG models generate more specific, diverse, and factual language than a state-of-the-art parametric-only seq2seq baseline." ([[Source Notes/notes-on-retrieval-augmented-generation-for-knowledge-intensive-nlp-tasks|Notes on: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks]])
 - contrasts with [[Entities/Concept/traditional-web-application-vulnerabilities|Traditional web application vulnerabilities]] — "RAG introduces a unique attack surface distinct from both traditional web application vulnerabilities and standalone LLM risks" ([[Source Notes/notes-on-retrieval-augmented-generation-rag-security-cheat-sheet|Notes on: Retrieval-Augmented Generation (RAG) Security Cheat Sheet¶]])
 - depends on [[Entities/Concept/hybrid-search|hybrid search]] — "forcing the addition of hybrid search and quietly becoming RAG" ([[Source Notes/notes-on-llm-wiki-is-not-a-rag-replacement-it-s-a-synthesis-time-decision|Notes on: LLM Wiki Is Not a RAG Replacement - It's a Synthesis-Time Decision]])
+- evaluated on [[Entities/Concept/open-domain-qa-tasks|open-domain QA tasks]] — "RAG sets state of the art on three open-domain QA tasks" ([[Evergreen Notes/rag-grounds-generation-but-does-not-eliminate-factual-errors|RAG grounds generation but does not eliminate factual errors]])
 - improves on [[Entities/Concept/hallucination|hallucination]] — "RAG reduces hallucinations but does not eliminate them." ([[Source Notes/notes-on-retrieval-augmented-generation-wikipedia|Notes on: Retrieval-augmented generation (Wikipedia)]])
 - improves on [[Entities/Concept/parametric-seq2seq-models|parametric seq2seq models]] — "RAG outperforms parametric seq2seq models and task-specific retrieve-and-extract architectures." ([[Source Notes/notes-on-retrieval-augmented-generation-for-knowledge-intensive-nlp-tasks|Notes on: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks]])
+- improves on [[Entities/Concept/parametric-only-seq2seq-baseline|parametric-only seq2seq baseline]] — "The RAG for Knowledge-Intensive NLP Tasks source reports that RAG sets state of the art on three open-domain QA tasks and produces more specific, diverse, and factual language than a state-of-the-art parametric-only seq2seq baseline" ([[Evergreen Notes/rag-grounds-generation-but-does-not-eliminate-factual-errors|RAG grounds generation but does not eliminate factual errors]])
 - improves on [[Entities/Concept/retraining|retraining]] — "RAG lowers retraining cost." ([[Source Notes/notes-on-retrieval-augmented-generation-wikipedia|Notes on: Retrieval-augmented generation (Wikipedia)]])
 - improves on [[Entities/Method/task-specific-retrieve-and-extract-architectures|task-specific retrieve-and-extract architectures]] — "RAG outperforms parametric seq2seq models and task-specific retrieve-and-extract architectures." ([[Source Notes/notes-on-retrieval-augmented-generation-for-knowledge-intensive-nlp-tasks|Notes on: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks]])
 - part of [[Entities/Concept/freeze-axis|freeze axis]] — "LLM Wiki and RAG are not competitors but two positions on one freeze axis" ([[Source Notes/notes-on-llm-wiki-is-not-a-rag-replacement-it-s-a-synthesis-time-decision|Notes on: LLM Wiki Is Not a RAG Replacement - It's a Synthesis-Time Decision]])

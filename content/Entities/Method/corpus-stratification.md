@@ -2,7 +2,7 @@
 title: "corpus stratification"
 ---
 
-Corpus stratification is a technique that compiles stable structural knowledge while querying raw documents for authoritative and precise content.
+Corpus stratification is a technique for organizing a knowledge corpus by compiling stable structural knowledge while retrieving raw authoritative documents, routing by question type.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

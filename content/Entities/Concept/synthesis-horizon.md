@@ -2,7 +2,7 @@
 title: "Synthesis Horizon"
 ---
 
-Synthesis Horizon is the scale past which index.md navigation breaks and ingest can no longer find which pages to update, forcing hybrid search and quietly becoming RAG; for Karpathy's setup it is roughly 100-200 pages, about 100 articles and 400,000 words.
+Synthesis Horizon is the size limit of compiled wikis past which index.md navigation breaks and ingest can no longer find which pages to update, forcing hybrid search and quietly becoming RAG.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

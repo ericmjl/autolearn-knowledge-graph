@@ -2,6 +2,8 @@
 title: "per-call engine"
 ---
 
+A per-call engine evaluates each tool call independently, so it cannot see when a chain of small transfers each below the per-transaction limit exceeds an aggregate ceiling.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

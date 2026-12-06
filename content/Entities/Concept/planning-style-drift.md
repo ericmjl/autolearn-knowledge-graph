@@ -2,7 +2,7 @@
 title: "planning-style drift"
 ---
 
-Planning-style drift is the regression from imitating expert trajectories under an evolved harness: the model keeps triggering harness edits while planning failures jump sharply.
+Planning-style drift is a regression mechanism in which imitation changes planning behavior, raising planning failures even when scaffold use and implicit knowledge are retained.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

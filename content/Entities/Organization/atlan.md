@@ -2,7 +2,7 @@
 title: "Atlan"
 ---
 
-Atlan is an organization whose guidance and analysis cover RAG freshness, index-based wiki scale limits, and the tradeoff between LLM wiki and RAG.
+Atlan is an organization whose guide and analysis argue that most RAG failures are freshness failures and that LLM wiki and RAG are answers to the same question at different scales.
 
 **Type:** Organization  
 **Mentioned in:** 4 notes

@@ -2,6 +2,8 @@
 title: "calibrated-bar"
 ---
 
+The calibrated bar is the high evaluation and guardrail threshold for high-stakes, external-facing deployments, where off-the-shelf accuracy is too coarse and a guardrail must catch residual low-margin failures.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

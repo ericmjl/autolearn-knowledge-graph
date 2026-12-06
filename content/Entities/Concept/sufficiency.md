@@ -2,7 +2,7 @@
 title: "sufficiency"
 ---
 
-Sufficiency is a task-specific property defined over claims, requiring every must-answer claim to have evidence meeting an authority threshold.
+Sufficiency is a task-specific property of whether the context contains everything needed for a definitive answer, defined over claims that must each have evidence meeting an authority threshold.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

@@ -2,6 +2,8 @@
 title: "external-facing deployments"
 ---
 
+External-facing deployments are high-stakes deployments, such as medical or financial, where a false negative on a miss matters more than judge cost, so the bar must be set high and a guardrail must catch residual low-margin failures.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

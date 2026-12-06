@@ -2,6 +2,8 @@
 title: "per-question verification lift"
 ---
 
+Per-question verification lift is the per-question gain from verification; it is brittle even when aggregate recall looks solved.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

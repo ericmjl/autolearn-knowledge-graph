@@ -36,6 +36,9 @@ Together, the sources show that product-specific evals with holdouts and cost-ac
 
 ## Entities mentioned
 
+- [[Entities/Method/principled-holdout-design|principled holdout design]] (Method)
 - [[Entities/Method/prompt-engineering|prompt-engineering]] (Method)
+- [[Entities/Method/standardized-evaluation|standardized evaluation]] (Method)
 - [[Entities/Method/systematic-evaluation|systematic evaluation]] (Method)
+- [[Entities/Paper/kapoor-et-al.|Kapoor et al.]] (Paper)
 - [[Entities/Person/hamel-husain|Hamel Husain]] (Person)

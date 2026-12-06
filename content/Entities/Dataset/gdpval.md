@@ -3,11 +3,12 @@ title: "GDPval"
 ---
 
 **Type:** Dataset  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-how-public-evals-work-and-fail-and-what-should-change|Notes on: How Public Evals Work and Fail, and What Should Change]] — "GPT-4o cost about a tenth of GPT-5 per task in GDPval"
+- [[Evergreen Notes/public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits|Public eval headlines hide reliability, grader noise, and single-shot limits]] — "GPT-4o cost about a tenth of GPT-5 per task in GDPval"
 
 ## Relations
 

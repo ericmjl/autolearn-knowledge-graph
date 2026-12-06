@@ -2,7 +2,7 @@
 title: "Max of Rolling Means Attention"
 ---
 
-Max of Rolling Means Attention is an attention architecture that preserves concentrated signal; with w=10 it achieves a 3.0% long-context false-negative rate, versus 87.9% for standard attention.
+Max of Rolling Means Attention is an attention architecture that takes the max across rolling windows (window 10), preserving concentrated signal and cutting long-context false negatives to 3.0%.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

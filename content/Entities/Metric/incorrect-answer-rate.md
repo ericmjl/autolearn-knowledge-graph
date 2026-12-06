@@ -2,7 +2,7 @@
 title: "incorrect-answer rate"
 ---
 
-Incorrect-answer rate is a measure of how often a model answers incorrectly.
+Incorrect-answer rate is a metric for how often a model gives an incorrect answer, reported for no-context and insufficient-context questions.
 
 **Type:** Metric  
 **Mentioned in:** 2 notes

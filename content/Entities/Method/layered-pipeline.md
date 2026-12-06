@@ -2,6 +2,8 @@
 title: "layered pipeline"
 ---
 
+A layered pipeline is the sequence OpenAI's misalignment monitor uses for every activation-probe hit: a model-based reviewer, an investigative agent, and a sensitive-workload layer before humans or an automatic pause act.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

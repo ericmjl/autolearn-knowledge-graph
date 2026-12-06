@@ -24,3 +24,16 @@ TASR proposes a training-free stopping rule for iterative retrieval-augmented ge
 - **Tune-time signal selection is misleading.** Answer stability has the highest evaluation Cohen's d (0.481) and strengthens from tune to eval (+0.086), while a two-pass entailment judge that looks strong on tune (0.434) collapses on evaluation (0.183).
 - **OR-combining signals fires too eagerly.** An OR of individually-tuned signals each firing on roughly 50% of rounds fires on ~75%, halting before evidence accumulates; conjoining further signals collapses to the single strongest constraint. Across 381 enumerated rules, no combination Pareto-dominates the two-term AND-gate.
 - **Standard calibration metrics point at the wrong calibrator.** Global isotonic wins Brier (0.192 vs 0.195) but loses rule F1 by 1.1, while Platt scaling loses Brier (0.197) yet wins rule F1 by 0.41 on 12 of 18 cells; downstream rule metrics should select the calibrator, not Brier.
+
+## Entities mentioned
+
+- [[Entities/Concept/logit-margin|logit margin]] (Concept)
+- [[Entities/Concept/verbalized-confidence|Verbalized confidence]] (Concept)
+- [[Entities/Method/isotonic|isotonic]] (Method)
+- [[Entities/Method/platt-scaling|Platt scaling]] (Method)
+- [[Entities/Method/two-pass-entailment-judge|two-pass entailment judge]] (Method)
+- [[Entities/Dataset/hotpotqa|HotpotQA]] (Dataset)
+- [[Entities/Metric/brier|Brier]] (Metric)
+- [[Entities/Metric/cohen-s-d|Cohen's d]] (Metric)
+- [[Entities/Metric/f1|F1]] (Metric)
+- [[Entities/Paper/tasr|TASR]] (Paper)

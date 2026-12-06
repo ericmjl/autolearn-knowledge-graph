@@ -2,6 +2,8 @@
 title: "confidence discrimination"
 ---
 
+Confidence discrimination is a calibration-related discrimination measure scored with AUROC, distinct from recall, attribution and consistency.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

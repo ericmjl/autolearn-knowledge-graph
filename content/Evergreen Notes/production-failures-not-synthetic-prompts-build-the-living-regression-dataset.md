@@ -35,8 +35,12 @@ Start with 20 to 50 high-signal cases from your highest-impact incidents, classi
 
 ## Entities mentioned
 
+- [[Entities/Concept/ci-cd-release-gate|CI/CD release gate]] (Concept)
+- [[Entities/Concept/flywheel|flywheel]] (Concept)
 - [[Entities/Concept/grounding|grounding]] (Concept)
+- [[Entities/Concept/grounding-taxonomy|grounding taxonomy]] (Concept)
 - [[Entities/Concept/hallucination|hallucination]] (Concept)
+- [[Entities/Concept/living-regression-dataset|living regression dataset]] (Concept)
 - [[Entities/Concept/synthetic-prompts|synthetic prompts]] (Concept)
 - [[Entities/Method/trace|TRACE]] (Method)
 - [[Entities/Dataset/golden-dataset|Golden dataset]] (Dataset)

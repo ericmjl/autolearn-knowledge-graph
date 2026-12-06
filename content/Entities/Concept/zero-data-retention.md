@@ -3,11 +3,12 @@ title: "Zero Data Retention"
 ---
 
 **Type:** Concept  
-**Mentioned in:** 1 note
+**Mentioned in:** 2 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-openai-compaction-smuggling-reasoning-trace-exposure-fix-status-and-agent-security|Notes on: OpenAI Compaction Smuggling: Reasoning-Trace Exposure, Fix Status and Agent Security]] — "Zero Data Retention does not replace application-side boundaries"
+- [[Evergreen Notes/provider-patches-close-the-path-the-application-owns-the-state-boundary|Provider patches close the path, the application owns the state boundary]] — "Zero Data Retention changes storage, not the boundary"
 
 ## Relations
 

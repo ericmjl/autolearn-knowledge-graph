@@ -36,8 +36,13 @@ Read against the runtime-policy note, the same honesty applies: the probe is a c
 ## Entities mentioned
 
 - [[Entities/Concept/false-negatives|false negatives]] (Concept)
+- [[Entities/Concept/hard-max-style-aggregation|hard-max-style aggregation]] (Concept)
+- [[Entities/Concept/sequence-length-drift|sequence-length drift]] (Concept)
 - [[Entities/Method/activation-probes|activation probes]] (Method)
 - [[Entities/Method/max-of-rolling-means-attention|Max of Rolling Means Attention]] (Method)
+- [[Entities/Method/multi-layer-concatenation|Multi-layer concatenation]] (Method)
 - [[Entities/Method/multimax|MultiMax]] (Method)
+- [[Entities/Method/swim-sliding-window-smoothing|SWiM sliding-window smoothing]] (Method)
+- [[Entities/Tool/gemma-3-27b|Gemma 3 27B]] (Tool)
 - [[Entities/Organization/anthropic|Anthropic]] (Organization)
 - [[Entities/Organization/google|Google]] (Organization)

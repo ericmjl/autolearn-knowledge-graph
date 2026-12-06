@@ -2,7 +2,7 @@
 title: "systematic evaluation"
 ---
 
-Systematic evaluation is a layered evaluation approach, from unit tests to human/model eval to A/B testing, that breaks plateauing performance and supports debugging, data synthesis/curation and fine-tuning.
+Systematic evaluation is a structured evaluation approach, including unit tests, human/model eval, and A/B testing, that breaks plateauing performance and supports debugging, data synthesis/curation, and fine-tuning.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

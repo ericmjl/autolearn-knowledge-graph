@@ -2,8 +2,6 @@
 title: "Fable 5 med"
 ---
 
-Fable 5 med is a model configuration used in verifier and confidence-discrimination evaluations; at 96.0% recall it is the best discriminator at AUROC 0.85.
-
 **Type:** Tool  
 **Mentioned in:** 3 notes
 

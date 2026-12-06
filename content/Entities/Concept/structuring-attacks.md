@@ -2,6 +2,8 @@
 title: "structuring attacks"
 ---
 
+Structuring attacks are attacks on the sequence of individually permitted calls that deterministic per-call authorization leaves open.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

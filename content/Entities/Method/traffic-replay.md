@@ -2,7 +2,7 @@
 title: "traffic replay"
 ---
 
-Traffic replay is a technique used with shadow-mode deployment and per-agent calibration so teams can measure false blocks and false allows against real behavior and validate changes before enforcement.
+Traffic replay is a technique used with shadow-mode deployment to measure false blocks and false allows against real agent behavior before enforcement.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

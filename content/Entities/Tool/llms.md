@@ -5,7 +5,7 @@ title: "LLMs"
 LLMs are models used for specs/plans, pseudo-code, ad-hoc delegation, classification, routing and reasoning; they can fill ambiguity with assumptions or hallucinations and follow instructions in content regardless of source.
 
 **Type:** Tool  
-**Mentioned in:** 4 notes
+**Mentioned in:** 5 notes
 
 ## Notes that mention it
 
@@ -13,6 +13,7 @@ LLMs are models used for specs/plans, pseudo-code, ad-hoc delegation, classifica
 - [[Source Notes/notes-on-how-to-use-decision-models-for-evals-hamel-s-blog|Notes on: How To Use Decision Models for Evals – Hamel’s Blog]] — "decision models match LLMs on classification and routing but LLMs pull ahead"
 - [[Source Notes/notes-on-retrieval-augmented-generation-wikipedia|Notes on: Retrieval-augmented generation (Wikipedia)]] — "LLMs first refer to a specified set of documents, then respond to queries"
 - [[Source Notes/notes-on-the-lethal-trifecta-for-ai-agents-simon-willison|Notes on: The lethal trifecta for AI agents (Simon Willison)]] — "Because LLMs follow instructions in content regardless of source"
+- [[Evergreen Notes/prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication|Prompt injection defeats prompt defenses; separate data, content, and communication]] — "LLMs cannot reliably distinguish instructions by origin"
 
 ## Relations
 

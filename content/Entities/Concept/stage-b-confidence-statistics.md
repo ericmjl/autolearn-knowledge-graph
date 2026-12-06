@@ -2,6 +2,8 @@
 title: "Stage B confidence statistics"
 ---
 
+Stage B confidence statistics are the confidence statistics on which the mechanism depends and that can be over-confident on wrong actions.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

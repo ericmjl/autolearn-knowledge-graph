@@ -2,6 +2,8 @@
 title: "per-call authorization"
 ---
 
+Per-call authorization is a deterministic control that guards the individual action, but leaves the sequence of individually permitted calls open to structuring attacks.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

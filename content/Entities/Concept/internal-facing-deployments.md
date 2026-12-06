@@ -2,6 +2,8 @@
 title: "internal-facing deployments"
 ---
 
+Internal-facing deployments are deployments that accept a lower bar and can start small, unlike high-stakes external-facing deployments.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -3,7 +3,7 @@ title: "OpenAI"
 ---
 
 **Type:** Organization  
-**Mentioned in:** 28 notes
+**Mentioned in:** 30 notes
 
 ## Notes that mention it
 
@@ -33,6 +33,8 @@ title: "OpenAI"
 - [[Source Notes/notes-on-stealing-reasoning-traces-from-proprietary-llm-apis|Notes on: Stealing Reasoning Traces from Proprietary LLM APIs]] — "Anthropic, OpenAI, and Google return encrypted chain-of-thought blocks to clients"
 - [[Source Notes/notes-on-training-agents-to-self-report-misbehavior|Notes on: Training agents to self-report misbehavior]] — "OpenAI researchers train agentic models to call a report_scheming() tool whenever they covertly misbehave"
 - [[Evergreen Notes/probe-flags-trigger-pauses-and-escalations-in-production-not-just-logs|Probe flags trigger pauses and escalations in production, not just logs]] — "OpenAI's misalignment monitor passes every activation-probe hit through a layered pipeline"
+- [[Evergreen Notes/provider-patches-close-the-path-the-application-owns-the-state-boundary|Provider patches close the path, the application owns the state boundary]] — "OpenAI's August 2026 fix tied reasoning blocks to their originating model"
+- [[Evergreen Notes/provider-patches-close-the-replay-path-but-leave-old-transcripts-behind|Provider patches close the replay path but leave old transcripts behind]] — "all three providers (Anthropic, OpenAI, Google) shipped mitigations before publication"
 - [[Evergreen Notes/real-time-monitors-read-chains-of-thought-and-that-bet-is-the-weak-link|Real-time monitors read chains of thought, and that bet is the weak link]] — "OpenAI reported excluding less than 0.1 percent of agentic traffic"
 - [[Evergreen Notes/verify-the-artifact-with-a-checker-the-agent-cannot-edit|Verify the artifact with a checker the agent cannot edit]] — "OpenAI shipped this shape with the Navier-Stokes paper: a Lean 4 formal proof runs alongside the conventional human-readable proof"
 
@@ -40,6 +42,7 @@ title: "OpenAI"
 
 - contrasts with [[Entities/Concept/strong-supervision-directly-on-cots|strong supervision directly on CoTs]] — "OpenAI recommends refraining from strong supervision directly on CoTs" ([[Source Notes/notes-on-detecting-misbehavior-in-frontier-reasoning-models|Notes on: Detecting misbehavior in frontier reasoning models]])
 - has part [[Entities/Concept/internal-coding-agents|internal coding agents]] — "OpenAI describes a low-latency monitoring system for its internal coding agents." ([[Source Notes/notes-on-how-we-monitor-internal-coding-agents-for-misalignment|Notes on: How we monitor internal coding agents for misalignment]])
+- proposed [[Entities/Method/august-2026-fix|August 2026 fix]] — "OpenAI's August 2026 fix tied reasoning blocks to their originating model" ([[Evergreen Notes/provider-patches-close-the-path-the-application-owns-the-state-boundary|Provider patches close the path, the application owns the state boundary]])
 - proposed [[Entities/Concept/august-fix|August fix]] — "OpenAI’s August fix for theft of reasoning traces" ([[Source Notes/notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed|Notes on: OpenAI’s August fix for theft of reasoning traces was quickly bypassed]])
 - proposed [[Entities/Concept/containment|containment]] — "OpenAI's containment design shows the mechanism at training scale" ([[Evergreen Notes/live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox|Live-internet evals need perimeters and an offline world, not just a sandbox]])
 - proposed [[Entities/Method/control-evaluations|control evaluations]] — "OpenAI plans control evaluations to estimate monitor recall on adversarially-constructed distributions" ([[Source Notes/notes-on-how-we-monitor-internal-coding-agents-for-misalignment|Notes on: How we monitor internal coding agents for misalignment]])

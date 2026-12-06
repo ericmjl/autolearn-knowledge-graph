@@ -2,6 +2,8 @@
 title: "Continuous-assurance loop"
 ---
 
+A continuous-assurance loop replays recorded traces against candidate guardrails before enforcement and feeds findings back into risk scores, policies, and calibration.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

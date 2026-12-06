@@ -2,6 +2,8 @@
 title: "path-level sufficiency verification"
 ---
 
+Path-level sufficiency verification is a check that evaluates whether an assembled multi-hop retrieval path is sufficient as a whole, catching missing-evidence failures that passage-level gates miss.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

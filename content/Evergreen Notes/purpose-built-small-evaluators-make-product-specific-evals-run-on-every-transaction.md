@@ -39,3 +39,9 @@ Measure judge cost per interaction before choosing an eval stack. A judge too ex
 
 - Extended by [[per-call-judges-need-risk-calibrated-guardrails-not-just-cheap-evals|Per-call judges need risk-calibrated guardrails, not just cheap evals]]: A builds on B's purpose-built small-evaluator/100%-traffic mechanism and adds the missing risk-calibrated guardrail layer for residual failures.
 - Extended by [[purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria|Purpose-built SLM judges beat LLM judges at high volume and stable criteria]]: A builds on B’s every-transaction/product-specific-eval claim by adding a high-volume, stable-criteria decision rule and bounded failure modes.
+
+## Entities mentioned
+
+- [[Entities/Method/ci-gate|CI gate]] (Method)
+- [[Entities/Tool/eval-g1|Eval-G1]] (Tool)
+- [[Entities/Organization/splunk|Splunk]] (Organization)

@@ -2,6 +2,8 @@
 title: "trajectory boundary"
 ---
 
+The trajectory boundary is the level of a multi-step chain where per-call checks do not see aggregate risk; current deployments are protected at the call boundary but blind there.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

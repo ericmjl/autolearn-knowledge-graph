@@ -2,6 +2,8 @@
 title: "format-stripped comparisons"
 ---
 
+Format-stripped comparisons are a technique that normalize out headings, bullets, bold, and tables and measure the score delta from presentation.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

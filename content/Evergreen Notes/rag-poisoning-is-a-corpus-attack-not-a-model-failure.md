@@ -32,3 +32,12 @@ Pin source authentication and ingestion validation at the boundary, treat a conf
 ## How it relates
 
 - Extends [[grounding-reduces-hallucination-but-cannot-eliminate-it|Grounding reduces hallucination but cannot eliminate it]]: A builds on B’s partial-mitigation limit and adds the poisoning-specific mechanism and data-pipeline defense.
+
+## Entities mentioned
+
+- [[Entities/Concept/grounding|grounding]] (Concept)
+- [[Entities/Concept/rag-poisoning|RAG poisoning]] (Concept)
+- [[Entities/Concept/training-poisoning|training poisoning]] (Concept)
+- [[Entities/Method/prompt-injection|prompt-injection]] (Method)
+- [[Entities/Tool/raguard|RAGuard]] (Tool)
+- [[Entities/Paper/corruptrag|CorruptRAG]] (Paper)

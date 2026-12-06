@@ -2,6 +2,8 @@
 title: "learned stop gate"
 ---
 
+A learned stop gate is one of the three decisions in GRASP, separated from cross-attention edge scoring and a path-sufficiency verifier.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

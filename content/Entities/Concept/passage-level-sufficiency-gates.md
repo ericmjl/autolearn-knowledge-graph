@@ -2,6 +2,8 @@
 title: "passage-level sufficiency gates"
 ---
 
+Passage-level sufficiency gates check whether a passage contains everything needed for a definitive answer; in multi-hop retrieval they under-detect because the answer lives in the union of passages.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

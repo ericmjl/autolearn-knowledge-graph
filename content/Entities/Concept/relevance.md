@@ -2,6 +2,8 @@
 title: "relevance"
 ---
 
+Relevance is a measure of whether a passage matches the query.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

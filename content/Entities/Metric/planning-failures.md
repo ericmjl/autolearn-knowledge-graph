@@ -2,6 +2,8 @@
 title: "planning failures"
 ---
 
+Planning failures are a category of failure counted as a share of failures.
+
 **Type:** Metric  
 **Mentioned in:** 1 note
 

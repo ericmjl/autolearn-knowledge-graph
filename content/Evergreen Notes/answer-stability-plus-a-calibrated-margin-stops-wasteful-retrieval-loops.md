@@ -21,3 +21,18 @@ Answer stability plus a calibrated margin stops wasteful retrieval loops better 
 ## What this builds on
 
 - [[adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination|Adaptive interleaved retrieval beats static CoT on context-dependent discrimination]]
+
+## Entities mentioned
+
+- [[Entities/Concept/answer-stability|Answer stability]] (Concept)
+- [[Entities/Concept/calibrated-margin|calibrated margin]] (Concept)
+- [[Entities/Concept/logit-margin|logit margin]] (Concept)
+- [[Entities/Concept/verbalized-1-5-confidence|Verbalized 1-5 confidence]] (Concept)
+- [[Entities/Method/adaptive-interleaving|Adaptive interleaving]] (Method)
+- [[Entities/Method/and-gate|AND-gate]] (Method)
+- [[Entities/Method/bm25|BM25]] (Method)
+- [[Entities/Method/isotonic-calibration|isotonic calibration]] (Method)
+- [[Entities/Method/static-chain-of-thought|static chain-of-thought]] (Method)
+- [[Entities/Tool/gemma|Gemma]] (Tool)
+- [[Entities/Metric/f1|F1]] (Metric)
+- [[Entities/Paper/tasr|TASR]] (Paper)

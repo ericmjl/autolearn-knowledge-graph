@@ -2,6 +2,8 @@
 title: "macrostate trajectory similarity"
 ---
 
+Macrostate trajectory similarity is a signal that rises before the first flagged token, giving a behavioral tripwire earlier than response-level scoring.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

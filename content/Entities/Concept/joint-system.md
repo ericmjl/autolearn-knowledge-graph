@@ -2,6 +2,8 @@
 title: "joint system"
 ---
 
+A joint system is the coupled pairing of harness evolution and the model on top of it, with both components at risk of adapting to a slice rather than the design.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

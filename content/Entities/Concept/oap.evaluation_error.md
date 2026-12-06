@@ -2,6 +2,8 @@
 title: "oap.evaluation_error"
 ---
 
+oap.evaluation_error is the denial used when malformed contexts are rejected rather than executed; in the testbed it produced 7.1% of all denials.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

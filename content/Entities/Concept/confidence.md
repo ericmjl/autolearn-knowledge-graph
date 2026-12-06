@@ -2,8 +2,6 @@
 title: "confidence"
 ---
 
-Confidence is a score that indicates support, but it can be miscalibrated and does not order with recall.
-
 **Type:** Concept  
 **Mentioned in:** 3 notes
 

@@ -2,6 +2,8 @@
 title: "Small judge"
 ---
 
+A small judge is a purpose-built evaluation method that makes 100%-of-traffic evaluation affordable.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

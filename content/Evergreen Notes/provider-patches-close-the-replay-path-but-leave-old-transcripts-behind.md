@@ -32,3 +32,16 @@ The structural fix is per-session or per-account key management, and it cannot r
 ## How it relates
 
 - Extends [[encrypted-reasoning-traces-replay-as-trusted-state-across-sessions|Encrypted reasoning traces replay as trusted state across sessions]]: A builds on B's replayable-trace claim by adding the patch/retention/structural-fix scope.
+
+## Entities mentioned
+
+- [[Entities/Concept/credential-slot|credential slot]] (Concept)
+- [[Entities/Concept/encrypted-reasoning-traces|encrypted reasoning traces]] (Concept)
+- [[Entities/Concept/global-key|global key]] (Concept)
+- [[Entities/Concept/per-session-or-per-account-key-management|per-session or per-account key management]] (Concept)
+- [[Entities/Concept/reasoning-blocks|reasoning blocks]] (Concept)
+- [[Entities/Concept/replay-path|replay path]] (Concept)
+- [[Entities/Concept/session-local-memory|session-local memory]] (Concept)
+- [[Entities/Organization/anthropic|Anthropic]] (Organization)
+- [[Entities/Organization/google|Google]] (Organization)
+- [[Entities/Organization/openai|OpenAI]] (Organization)

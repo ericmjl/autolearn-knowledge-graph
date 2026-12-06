@@ -2,6 +2,8 @@
 title: "on-policy correction"
 ---
 
+On-policy correction is a method that preserves the model's own planning distribution: an MLE agent localizes the failing turn in the weaker model's own rollouts and the expert rewrites only that turn.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

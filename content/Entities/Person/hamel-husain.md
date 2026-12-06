@@ -2,8 +2,6 @@
 title: "Hamel Husain"
 ---
 
-Hamel Husain is a person who studies AI product evaluation and decision models, arguing that unsuccessful AI products usually fail to build robust evaluation systems.
-
 **Type:** Person  
 **Mentioned in:** 5 notes
 

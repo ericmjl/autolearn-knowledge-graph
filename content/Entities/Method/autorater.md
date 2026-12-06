@@ -2,6 +2,8 @@
 title: "autorater"
 ---
 
+An autorater is a method used to judge whether a retrieved set supports a definitive answer, validated against human-built multi-hop gold labels rather than atomic-question benchmarks.
+
 **Type:** Method  
 **Mentioned in:** 1 note
 

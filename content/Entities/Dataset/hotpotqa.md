@@ -5,7 +5,7 @@ title: "HotpotQA"
 HotpotQA is a multi-hop question-answering dataset used to evaluate retrieval, verification, and reasoning systems.
 
 **Type:** Dataset  
-**Mentioned in:** 11 notes
+**Mentioned in:** 12 notes
 
 ## Notes that mention it
 
@@ -20,6 +20,7 @@ HotpotQA is a multi-hop question-answering dataset used to evaluate retrieval, v
 - [[Source Notes/notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag|Notes on: Paper page - Verification Without Sufficiency: Per-Chunk Filtering Fails on Multi-Hop RAG, and Decomposition Repairs It]] — "Entailment scoring reaches 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue, against 0.951 on single-hop SQuAD."
 - [[Source Notes/notes-on-question-decomposition-for-retrieval-augmented-generation|Notes on: Question Decomposition for Retrieval-Augmented Generation]] — "On MultiHop-RAG and HotpotQA"
 - [[Source Notes/notes-on-react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2023|Notes on: ReAct: Synergizing Reasoning and Acting in Language Models (Yao et al., ICLR 2023)]] — "On HotpotQA and Fever, interacting with a simple Wikipedia API helps overcome hallucination and error propagation prevalent in chain-of-thought reasoning."
+- [[Source Notes/notes-on-tasr-training-free-adaptive-stopping-for-iterative-retrieval|Notes on: TASR: Training-Free Adaptive Stopping for Iterative Retrieval]] — "normalized by the standard HotpotQA scoring procedure"
 
 ## Relations
 

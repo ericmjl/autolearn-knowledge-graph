@@ -2,7 +2,7 @@
 title: "calibration loop"
 ---
 
-A calibration loop is a method from the groundedness protocol that builds a local reference set from an organization's own answers and costly errors, freezes inputs, and cross-checks candidate judges against frozen answers.
+A calibration loop is a method for checking judges against a frozen local reference set, with reviewers adjudicating disagreements and tightening requirements until verdicts stabilize.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

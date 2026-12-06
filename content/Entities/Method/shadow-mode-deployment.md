@@ -2,7 +2,7 @@
 title: "shadow-mode deployment"
 ---
 
-Shadow-mode deployment is a technique used with traffic replay and per-agent calibration to measure false blocks and false allows against real behavior and validate changes before enforcement.
+Shadow-mode deployment is a technique that, with traffic replay, measures false blocks and false allows against real agent behavior and validates changes before enforcement.
 
 **Type:** Method  
 **Mentioned in:** 2 notes

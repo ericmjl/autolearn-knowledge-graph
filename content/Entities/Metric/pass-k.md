@@ -3,7 +3,7 @@ title: "pass@k"
 ---
 
 **Type:** Metric  
-**Mentioned in:** 16 notes
+**Mentioned in:** 17 notes
 
 ## Notes that mention it
 
@@ -21,6 +21,7 @@ title: "pass@k"
 - [[Source Notes/notes-on-your-agent-aced-the-task-will-it-do-it-again|Notes on: Your Agent Aced the Task. Will It Do It Again?]] — "The post advises reporting Pass^k next to Mean@k"
 - [[Source Notes/notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem|Notes on: Your eval suite has a variance problem before it has a score problem]] — "It distinguishes pass@k (at least one success in k attempts) from pass^k (all k trials succeed)"
 - [[Source Notes/notes-on-bench-benchmarking-ai-agents-for-the-real-world|Notes on: 𝜏-Bench: Benchmarking AI agents for the real-world]] — "pass^k measures reliability as the probability of completing the same task k times."
+- [[Evergreen Notes/public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits|Public eval headlines hide reliability, grader noise, and single-shot limits]] — "17% pass^k over five trials"
 - [[Evergreen Notes/release-gates-consume-statistical-consistency-and-calibrated-judgment-not-one-green-run|Release gates consume statistical consistency and calibrated judgment, not one green run]] — "pass^k is estimated as C(c,k)/C(n,k)"
 - [[Evergreen Notes/release-gates-need-pass-k-and-cost-per-successful-task-not-one-run-success|Release gates need Pass^k and cost per successful task, not one-run success]] — "A release gate should read Pass^k as a statistical estimate, not as a fixed number"
 
@@ -31,6 +32,7 @@ title: "pass@k"
 - contrasts with [[Entities/Concept/single-run-scoring|single-run scoring]] — "Pass^k replaces single-run scoring for non-deterministic agents." ([[Source Notes/notes-on-how-to-evaluate-an-ai-agent-before-production|Notes on: How to evaluate an AI agent before production]])
 - depends on [[Entities/Concept/trial-budget|trial budget]] — "A release gate should read Pass^k as a statistical estimate, not as a fixed number: k sets the consistency target, and the trial budget decides whether the estimate is trustworthy" ([[Evergreen Notes/release-gates-need-pass-k-and-cost-per-successful-task-not-one-run-success|Release gates need Pass^k and cost per successful task, not one-run success]])
 - proposed by [[Entities/Organization/sierra|Sierra]] — "Sierra introduces a new metric, pass^k" ([[Source Notes/notes-on-bench-benchmarking-ai-agents-for-the-real-world|Notes on: 𝜏-Bench: Benchmarking AI agents for the real-world]])
+- contrasts with [[Entities/Metric/average-pass-rate|average pass rate]] — "The average-pass-rate lens hides all of this: two agents at 70% average can differ from always-70% to 17% pass^k over five trials" ([[Evergreen Notes/public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits|Public eval headlines hide reliability, grader noise, and single-shot limits]])
 - measures [[Entities/Metric/reliability|Reliability]] — "Reliability is measured with pass^k, economics with cost_per_success" ([[Source Notes/notes-on-llm-agent-evals-graders-metrics-and-release-gates|Notes on: LLM Agent Evals: Graders, Metrics, and Release Gates]])
 - measures [[Entities/Dataset/tau-bench|tau-bench]] — "tau-bench pass^k measures how often an agent succeeds every time." ([[Source Notes/notes-on-a-green-exit-code-is-not-evidence-that-the-work-happened|Notes on: A green exit code is not evidence that the work happened]])
 - measures [[Entities/Dataset/τ-bench|τ-bench]] — "τ-bench pass^k shows even strong models score below 25% on pass^8 in retail and airline domains" ([[Source Notes/notes-on-performance-drift-in-agent-systems|Notes on: Performance Drift in Agent Systems]])

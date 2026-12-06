@@ -30,3 +30,17 @@ Do not treat an SLM judge as a permanent replacement for a frontier judge; treat
 ## How it relates
 
 - Extends [[purpose-built-small-evaluators-make-product-specific-evals-run-on-every-transaction|Purpose-built small evaluators make product-specific evals run on every transaction]]: A builds on B’s every-transaction/product-specific-eval claim by adding a high-volume, stable-criteria decision rule and bounded failure modes.
+
+## Entities mentioned
+
+- [[Entities/Concept/criteria-drift|Criteria drift]] (Concept)
+- [[Entities/Concept/slm-judges|SLM judges]] (Concept)
+- [[Entities/Method/fine-tuning|fine-tuning]] (Method)
+- [[Entities/Method/llm-as-a-judge|LLM-as-a-judge]] (Method)
+- [[Entities/Method/subsampling|subsampling]] (Method)
+- [[Entities/Tool/frontier-judge|Frontier judge]] (Tool)
+- [[Entities/Tool/gpt-4o|GPT-4o]] (Tool)
+- [[Entities/Tool/llama-based-judges|Llama-based judges]] (Tool)
+- [[Entities/Metric/f1|F1]] (Metric)
+- [[Entities/Metric/latency|latency]] (Metric)
+- [[Entities/Organization/splunk|Splunk]] (Organization)

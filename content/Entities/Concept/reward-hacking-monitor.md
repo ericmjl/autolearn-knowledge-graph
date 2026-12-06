@@ -2,6 +2,8 @@
 title: "reward-hacking monitor"
 ---
 
+A reward-hacking monitor is a monitor for reward hacking that is strongest when prepared before the model changes, not re-tuned after.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

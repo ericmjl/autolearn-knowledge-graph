@@ -1609,6 +1609,13 @@
   "publication": "ACL Anthology",
   "date": "2026-10-28"
  },
+ "self-calibrating-eval-the-end-of-manual-threshold-tuning": {
+  "title": "Self-Calibrating Eval: The End of Manual Threshold Tuning",
+  "url": "https://iris-eval.com/blog/self-calibrating-eval",
+  "authors": "Ian Parent",
+  "publication": "Iris_Eval",
+  "date": "2026-03-31"
+ },
  "self-generated-prompt-injections-in-compaction-summaries": {
   "title": "Self-generated prompt injections in compaction summaries",
   "url": "https://simonwillison.net/2026/Sep/17/compaction-summaries/",

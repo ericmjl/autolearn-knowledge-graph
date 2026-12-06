@@ -2,6 +2,8 @@
 title: "per-call product-specific evaluation"
 ---
 
+Per-call product-specific evaluation is the practice of evaluating each call for a product, made affordable by purpose-built small evaluators, but it does not hold up in high-stakes deployments on cheap judges alone and must be paired with a risk-calibrated guardrail layer.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

@@ -2,6 +2,8 @@
 title: "chain-of-custody fracture"
 ---
 
+Chain-of-custody fracture is the drift where an LLM summary loses a precise detail and then becomes the indexed source, rather than hallucination.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

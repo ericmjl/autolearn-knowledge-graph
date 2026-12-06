@@ -2,7 +2,7 @@
 title: "per-agent calibration"
 ---
 
-Per-agent calibration sets a guardrail bar per agent, using shadow mode, replay, and continuous feedback to measure false blocks and false allows against real agent behavior, persona, intent, and constraints.
+Per-agent calibration is setting a guardrail bar per agent, using shadow mode, replay, and continuous feedback to measure false blocks and false allows against real agent behavior, personas, intents, and constraints, instead of one static threshold.
 
 **Type:** Concept  
 **Mentioned in:** 2 notes

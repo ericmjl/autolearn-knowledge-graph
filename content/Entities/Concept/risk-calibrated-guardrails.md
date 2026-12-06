@@ -2,6 +2,8 @@
 title: "Risk-calibrated guardrails"
 ---
 
+Risk-calibrated guardrails are production guardrails tuned per agent rather than with static thresholds, using shadow-mode deployment and traffic replay to measure false blocks and false allows, then enforcing through a policy administration/decision/enforcement split with small local specialized models.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

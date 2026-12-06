@@ -2,6 +2,8 @@
 title: "four leakage channels"
 ---
 
+Four leakage channels are the ways evaluation cases leak: vendor training, direct exposure during development, fitting through the human loop, and persistence inside agent workspaces such as session logs.
+
 **Type:** Concept  
 **Mentioned in:** 1 note
 

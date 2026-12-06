@@ -2,8 +2,6 @@
 title: "Unsupported-claim rate"
 ---
 
-Unsupported-claim rate is a metric used to score whether generated answers are supported, and it is used as a gate for faithfulness.
-
 **Type:** Metric  
 **Also called:** Unsupported Claim Rate  
 **Mentioned in:** 3 notes

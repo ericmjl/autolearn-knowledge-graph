@@ -2,8 +2,6 @@
 title: "Voiceflow"
 ---
 
-Voiceflow is an organization that uses an eval harness for intent classification to catch performance drops when upgrading models.
-
 **Type:** Organization  
 **Mentioned in:** 2 notes
 

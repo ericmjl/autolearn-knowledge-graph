@@ -2,6 +2,8 @@
 title: "misalignment monitor"
 ---
 
+A misalignment monitor passes every activation-probe hit through a layered pipeline, with model-based review, an investigative agent, sensitive-workload comparison against logs and telemetry, and human or automatic pause.
+
 **Type:** Tool  
 **Mentioned in:** 1 note
 

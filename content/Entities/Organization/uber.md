@@ -2,7 +2,7 @@
 title: "Uber"
 ---
 
-Uber is an organization that describes a defense-in-depth framework for securing AI agents across the lifecycle, covering provisioning-time validation, runtime enforcement, and continuous assurance.
+Uber is an organization that describes a defense-in-depth framework for securing AI agents across the lifecycle, including provisioning-time validation, runtime enforcement, and continuous assurance.
 
 **Type:** Organization  
 **Mentioned in:** 2 notes

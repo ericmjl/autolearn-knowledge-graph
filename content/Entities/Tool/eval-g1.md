@@ -5,13 +5,14 @@ title: "Eval-G1"
 Eval-G1 is a purpose-built small language model that scores and protects production traffic, built from traces and expert labels, and used for evaluations and guardrails.
 
 **Type:** Tool  
-**Mentioned in:** 3 notes
+**Mentioned in:** 4 notes
 
 ## Notes that mention it
 
 - [[Source Notes/notes-on-agent-observability-splunk-ca1da2|Notes on: Agent Observability \| Splunk]] — "Evaluations and guardrails run on purpose-built small language models called Eval-G1 instead of frontier models, which makes it economically viable to score and protect 100% of production traffic rather than a small sample."
 - [[Source Notes/notes-on-agent-observability-splunk|Notes on: Agent Observability \| Splunk]] — "Eval-G1, a purpose-built small language model, scores and protects traffic"
 - [[Source Notes/notes-on-introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to|Notes on: Introducing the Evaluation Engine: Build High-Accuracy Evaluators and Guardrails Fitted to Your Agents \| Splunk]] — "Its Eval-G1 models are small tuned adapters predicting one token per verdict, built from a team's traces and expert labels in an afternoon"
+- [[Evergreen Notes/purpose-built-small-evaluators-make-product-specific-evals-run-on-every-transaction|Purpose-built small evaluators make product-specific evals run on every transaction]] — "with purpose-built Eval-G1 small models at a fraction of frontier-judge cost"
 
 ## Relations
 
