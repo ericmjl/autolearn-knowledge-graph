@@ -1,0 +1,38 @@
+{
+ "note": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 946,
+ "completion_tokens": 439,
+ "reasoning_tokens": 318,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.4,
+ "completion_tokens_all": 439,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Multi-agent systems",
+   "relation": "contrasts_with",
+   "target": "Single agent",
+   "verdict": "supported",
+   "reason": "Quote sets multi-agent systems against single agents for comparison."
+  },
+  {
+   "id": 1,
+   "source": "Multi-agent systems",
+   "relation": "depends_on",
+   "target": "Context pollution",
+   "verdict": "co_mention",
+   "reason": "Context pollution is a condition for outperforming, not a dependency."
+  },
+  {
+   "id": 2,
+   "source": "Blackbox verifier",
+   "relation": "depends_on",
+   "target": "Clear success criteria",
+   "verdict": "supported",
+   "reason": "Quote says the verifier needs clear success criteria."
+  }
+ ]
+}

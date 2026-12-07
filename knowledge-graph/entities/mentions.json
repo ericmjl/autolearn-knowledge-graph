@@ -9609,7 +9609,7 @@
   "type": "Concept",
   "quote": "The task-specific harness is the asset that crosses iterations and agents",
   "id": "task-specific-harness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
@@ -9618,7 +9618,7 @@
   "type": "Concept",
   "quote": "but only inside the competence range of the frozen backbone",
   "id": "competence-range",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
@@ -9627,7 +9627,7 @@
   "type": "Method",
   "quote": "Under the HSI source, a single frozen model executes the task harness",
   "id": "hsi",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
@@ -9636,7 +9636,7 @@
   "type": "Method",
   "quote": "finally lets a meta-evolver rewrite the evolver's strategy itself",
   "id": "meta-evolver",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
@@ -9645,7 +9645,7 @@
   "type": "Metric",
   "quote": "Each candidate is ranked by a lower-confidence-bound reward",
   "id": "lower-confidence-bound-reward",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
@@ -9654,7 +9654,7 @@
   "type": "Dataset",
   "quote": "That discipline produced +39.3 on BabyAI",
   "id": "babyai",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
@@ -9663,7 +9663,7 @@
   "type": "Dataset",
   "quote": "+33.0 on Crafter",
   "id": "crafter",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
@@ -9672,7 +9672,7 @@
   "type": "Dataset",
   "quote": "+25.0 on TextWorld",
   "id": "textworld",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
@@ -9681,7 +9681,7 @@
   "type": "Dataset",
   "quote": "+15.0 on MiniHack",
   "id": "minihack",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
@@ -9690,7 +9690,7 @@
   "type": "Dataset",
   "quote": "each BabaIsAI sub-suite evolves an independent harness",
   "id": "babaisai",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
@@ -9699,7 +9699,7 @@
   "type": "Dataset",
   "quote": "0.98 on BreakStop",
   "id": "breakstop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
@@ -9708,7 +9708,7 @@
   "type": "Dataset",
   "quote": "1.00 on GoTo",
   "id": "goto",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "full-execution-traces-make-multi-agent-failure-attribution-work",
@@ -15154,6 +15154,105 @@
   "quote": "The Bottleneck Moved. Most Teams Have Not. | Karim Bhalwani",
   "id": "karim-bhalwani",
   "how": "alias"
+ },
+ {
+  "note": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+  "kind": "evergreen",
+  "surface": "Multi-agent systems",
+  "type": "Concept",
+  "quote": "Multi-agent systems outperform single agents only when context pollution, parallelization, or specialization is the binding constraint, not by default.",
+  "id": "multi-agent-systems",
+  "how": "alias"
+ },
+ {
+  "note": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+  "kind": "evergreen",
+  "surface": "Single agent",
+  "type": "Concept",
+  "quote": "Stay with the single agent until one of those three constraints shows up in the data.",
+  "id": "single-agent",
+  "how": "alias"
+ },
+ {
+  "note": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+  "kind": "evergreen",
+  "surface": "Context pollution",
+  "type": "Concept",
+  "quote": "only when context pollution, parallelization, or specialization is the binding constraint",
+  "id": "context-pollution",
+  "how": "new"
+ },
+ {
+  "note": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+  "kind": "evergreen",
+  "surface": "Parallelization",
+  "type": "Concept",
+  "quote": "Parallelization buys thoroughness, not speed",
+  "id": "parallelization",
+  "how": "alias"
+ },
+ {
+  "note": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+  "kind": "evergreen",
+  "surface": "Specialization",
+  "type": "Concept",
+  "quote": "Specialization helps when tool selection degrades",
+  "id": "specialization",
+  "how": "new"
+ },
+ {
+  "note": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+  "kind": "evergreen",
+  "surface": "Context isolation",
+  "type": "Concept",
+  "quote": "Context isolation pays when a subtask generates high-volume, mostly irrelevant context",
+  "id": "context-isolation",
+  "how": "new"
+ },
+ {
+  "note": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+  "kind": "evergreen",
+  "surface": "Early victory",
+  "type": "Concept",
+  "quote": "The Anthropic guidance adds a concrete failure mode for the verifier: the early victory",
+  "id": "early-victory",
+  "how": "new"
+ },
+ {
+  "note": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+  "kind": "evergreen",
+  "surface": "Blackbox verifier",
+  "type": "Concept",
+  "quote": "a blackbox verifier needs only clear success criteria and no implementation history",
+  "id": "blackbox-verifier",
+  "how": "new"
+ },
+ {
+  "note": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+  "kind": "evergreen",
+  "surface": "Anthropic guidance",
+  "type": "Paper",
+  "quote": "The Anthropic guidance adds a concrete failure mode for the verifier: the early victory",
+  "id": "anthropic-guidance",
+  "how": "new"
+ },
+ {
+  "note": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+  "kind": "evergreen",
+  "surface": "Measurement discipline",
+  "type": "Concept",
+  "quote": "The shared synthesis is a measurement discipline: measure the single-agent baseline first",
+  "id": "measurement-discipline",
+  "how": "new"
+ },
+ {
+  "note": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+  "kind": "evergreen",
+  "surface": "Clear success criteria",
+  "type": "Concept",
+  "quote": "a blackbox verifier needs only clear success criteria and no implementation history",
+  "id": "clear-success-criteria",
+  "how": "new"
  },
  {
   "note": "multi-path-reasoning-extends-chain-of-thought-to-planning",
@@ -28644,7 +28743,7 @@
   "type": "Concept",
   "quote": "an evolver that rewrites it",
   "id": "evolver",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
@@ -28653,7 +28752,7 @@
   "type": "Concept",
   "quote": "a task harness that executes tasks",
   "id": "task-harness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
@@ -28671,7 +28770,7 @@
   "type": "Dataset",
   "quote": "The authors run the loop on BALROG with a frozen DeepSeek-V4-Flash backbone",
   "id": "balrog",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
@@ -28680,7 +28779,7 @@
   "type": "Dataset",
   "quote": "On NLE, where the initial capability and reward signal are both extremely limited",
   "id": "nle",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
@@ -28689,7 +28788,7 @@
   "type": "Metric",
   "quote": "harness evolution yields 0.2 % Progress",
   "id": "progress",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
@@ -28698,7 +28797,7 @@
   "type": "Concept",
   "quote": "Execution feedback guides harness rewrites",
   "id": "execution-feedback",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-ai-assistance-impacts-the-formation-of-coding-skills",
@@ -48498,6 +48597,114 @@
   "type": "Concept",
   "quote": "Audit events are emitted by the application server that performed the action, never on the agent's write path",
   "id": "audit-events",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+  "kind": "source-note",
+  "surface": "multi-agent",
+  "type": "Concept",
+  "quote": "Three situations where multi-agent consistently outperform a single agent.",
+  "id": "multi-agent-systems",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+  "kind": "source-note",
+  "surface": "single agent",
+  "type": "Concept",
+  "quote": "Three situations where multi-agent consistently outperform a single agent.",
+  "id": "single-agent",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+  "kind": "source-note",
+  "surface": "tokens",
+  "type": "Concept",
+  "quote": "Multi-agent implementations typically use 3-10x more tokens than single-agent approaches",
+  "id": "tokens",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+  "kind": "source-note",
+  "surface": "context-centric decomposition",
+  "type": "Method",
+  "quote": "context-centric decomposition groups work by what context it requires",
+  "id": "context-centric-decomposition",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+  "kind": "source-note",
+  "surface": "Problem-centric decomposition",
+  "type": "Method",
+  "quote": "Problem-centric decomposition splits work by type of work",
+  "id": "problem-centric-decomposition",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+  "kind": "source-note",
+  "surface": "Verification subagents",
+  "type": "Method",
+  "quote": "Verification subagents succeed by needing minimal context.",
+  "id": "verification-subagents",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+  "kind": "source-note",
+  "surface": "minimal context",
+  "type": "Concept",
+  "quote": "Verification subagents succeed by needing minimal context.",
+  "id": "minimal-context",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+  "kind": "source-note",
+  "surface": "Early-victory failure mode",
+  "type": "Concept",
+  "quote": "the early-victory failure mode needs concrete criteria, comprehensive checks, negative tests, and explicit do-not-shortcut instructions.",
+  "id": "early-victory-failure-mode",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic's article explains when multiple agents outperform a single agent",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+  "kind": "source-note",
+  "surface": "Context isolation",
+  "type": "Concept",
+  "quote": "Context isolation is most effective when subtasks generate high context volume (more than 1000 tokens)",
+  "id": "context-isolation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+  "kind": "source-note",
+  "surface": "Parallelization",
+  "type": "Concept",
+  "quote": "Parallelization buys thoroughness, not speed.",
+  "id": "parallelization",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+  "kind": "source-note",
+  "surface": "Specialization",
+  "type": "Concept",
+  "quote": "Specialization helps when tools pile up or domains conflict.",
+  "id": "specialization",
   "how": "alias"
  },
  {

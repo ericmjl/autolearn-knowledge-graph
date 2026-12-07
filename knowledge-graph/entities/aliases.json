@@ -3122,7 +3122,8 @@
    "name": "multi-agent systems",
    "type": "Concept",
    "aliases": [
-    "multi-agent system"
+    "multi-agent system",
+    "multi-agent"
    ],
    "status": "auto"
   },
@@ -27410,6 +27411,84 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "context-pollution": {
+   "name": "Context pollution",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "specialization": {
+   "name": "Specialization",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-isolation": {
+   "name": "Context isolation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "early-victory": {
+   "name": "Early victory",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blackbox-verifier": {
+   "name": "Blackbox verifier",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anthropic-guidance": {
+   "name": "Anthropic guidance",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "measurement-discipline": {
+   "name": "Measurement discipline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "clear-success-criteria": {
+   "name": "Clear success criteria",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-centric-decomposition": {
+   "name": "context-centric decomposition",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "problem-centric-decomposition": {
+   "name": "Problem-centric decomposition",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "verification-subagents": {
+   "name": "Verification subagents",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "minimal-context": {
+   "name": "minimal context",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "early-victory-failure-mode": {
+   "name": "Early-victory failure mode",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -38595,6 +38674,66 @@
    "string": 0.889,
    "cosine": 0.863,
    "note": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Specialization",
+   "b": "specification",
+   "b_id": "specification",
+   "string": 0.815,
+   "cosine": 0.742,
+   "note": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Context isolation",
+   "b": "Context pollution",
+   "b_id": "context-pollution",
+   "string": 0.824,
+   "cosine": 0.755,
+   "note": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Anthropic guidance",
+   "b": "Anthropic's eval guide",
+   "b_id": "anthropic-s-eval-guide",
+   "string": 0.75,
+   "cosine": 0.85,
+   "note": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Clear success criteria",
+   "b": "declarative success criteria",
+   "b_id": "declarative-success-criteria",
+   "string": 0.84,
+   "cosine": 0.839,
+   "note": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "context-centric decomposition",
+   "b": "Context-Driven Decomposition",
+   "b_id": "context-driven-decomposition",
+   "string": 0.842,
+   "cosine": 0.867,
+   "note": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Problem-centric decomposition",
+   "b": "context-centric decomposition",
+   "b_id": "context-centric-decomposition",
+   "string": 0.828,
+   "cosine": 0.867,
+   "note": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

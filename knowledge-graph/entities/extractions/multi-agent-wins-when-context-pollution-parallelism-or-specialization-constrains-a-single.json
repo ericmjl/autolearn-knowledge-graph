@@ -1,0 +1,119 @@
+{
+ "note": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "115376802f848ce6",
+ "extracted_at": "2026-12-06T19:10:29-05:00",
+ "prompt_tokens": 1484,
+ "completion_tokens": 3117,
+ "reasoning_tokens": 2354,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 260.9,
+ "completion_tokens_all": 15117,
+ "entities": [
+  {
+   "name": "Multi-agent systems",
+   "type": "Concept",
+   "quote": "Multi-agent systems outperform single agents only when context pollution, parallelization, or specialization is the binding constraint, not by default."
+  },
+  {
+   "name": "Single agent",
+   "type": "Concept",
+   "quote": "Stay with the single agent until one of those three constraints shows up in the data."
+  },
+  {
+   "name": "Context pollution",
+   "type": "Concept",
+   "quote": "only when context pollution, parallelization, or specialization is the binding constraint"
+  },
+  {
+   "name": "Parallelization",
+   "type": "Concept",
+   "quote": "Parallelization buys thoroughness, not speed"
+  },
+  {
+   "name": "Specialization",
+   "type": "Concept",
+   "quote": "Specialization helps when tool selection degrades"
+  },
+  {
+   "name": "Context isolation",
+   "type": "Concept",
+   "quote": "Context isolation pays when a subtask generates high-volume, mostly irrelevant context"
+  },
+  {
+   "name": "Early victory",
+   "type": "Concept",
+   "quote": "The Anthropic guidance adds a concrete failure mode for the verifier: the early victory"
+  },
+  {
+   "name": "Blackbox verifier",
+   "type": "Concept",
+   "quote": "a blackbox verifier needs only clear success criteria and no implementation history"
+  },
+  {
+   "name": "Anthropic guidance",
+   "type": "Paper",
+   "quote": "The Anthropic guidance adds a concrete failure mode for the verifier: the early victory"
+  },
+  {
+   "name": "Measurement discipline",
+   "type": "Concept",
+   "quote": "The shared synthesis is a measurement discipline: measure the single-agent baseline first"
+  },
+  {
+   "name": "Clear success criteria",
+   "type": "Concept",
+   "quote": "a blackbox verifier needs only clear success criteria and no implementation history"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Multi-agent systems",
+   "relation": "contrasts_with",
+   "target": "Single agent",
+   "quote": "Multi-agent systems outperform single agents only when context pollution, parallelization, or specialization is the binding constraint, not by default.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets multi-agent systems against single agents for comparison."
+  },
+  {
+   "source": "Blackbox verifier",
+   "relation": "depends_on",
+   "target": "Clear success criteria",
+   "quote": "a blackbox verifier needs only clear success criteria and no implementation history",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the verifier needs clear success criteria."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Early victory",
+    "relation": "proposed_by",
+    "target": "Anthropic guidance",
+    "quote": "The Anthropic guidance adds a concrete failure mode for the verifier: the early victory"
+   },
+   "reason": "proposed_by target is Paper"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Multi-agent systems",
+   "relation": "depends_on",
+   "target": "Context pollution",
+   "quote": "Multi-agent systems outperform single agents only when context pollution, parallelization, or specialization is the binding constraint, not by default.",
+   "verifier": "co_mention",
+   "verifier_reason": "Context pollution is a condition for outperforming, not a dependency."
+  }
+ ]
+}

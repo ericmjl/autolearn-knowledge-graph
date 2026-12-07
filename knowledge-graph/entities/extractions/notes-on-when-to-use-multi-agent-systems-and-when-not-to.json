@@ -1,0 +1,118 @@
+{
+ "note": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ac1b9f586a65adfc",
+ "extracted_at": "2026-12-06T19:08:46-05:00",
+ "prompt_tokens": 1555,
+ "completion_tokens": 6385,
+ "reasoning_tokens": 5659,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 160.6,
+ "completion_tokens_all": 6385,
+ "entities": [
+  {
+   "name": "multi-agent",
+   "type": "Concept",
+   "quote": "Three situations where multi-agent consistently outperform a single agent."
+  },
+  {
+   "name": "single agent",
+   "type": "Concept",
+   "quote": "Three situations where multi-agent consistently outperform a single agent."
+  },
+  {
+   "name": "tokens",
+   "type": "Concept",
+   "quote": "Multi-agent implementations typically use 3-10x more tokens than single-agent approaches"
+  },
+  {
+   "name": "context-centric decomposition",
+   "type": "Method",
+   "quote": "context-centric decomposition groups work by what context it requires"
+  },
+  {
+   "name": "Problem-centric decomposition",
+   "type": "Method",
+   "quote": "Problem-centric decomposition splits work by type of work"
+  },
+  {
+   "name": "Verification subagents",
+   "type": "Method",
+   "quote": "Verification subagents succeed by needing minimal context."
+  },
+  {
+   "name": "minimal context",
+   "type": "Concept",
+   "quote": "Verification subagents succeed by needing minimal context."
+  },
+  {
+   "name": "Early-victory failure mode",
+   "type": "Concept",
+   "quote": "the early-victory failure mode needs concrete criteria, comprehensive checks, negative tests, and explicit do-not-shortcut instructions."
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic's article explains when multiple agents outperform a single agent"
+  },
+  {
+   "name": "Context isolation",
+   "type": "Concept",
+   "quote": "Context isolation is most effective when subtasks generate high context volume (more than 1000 tokens)"
+  },
+  {
+   "name": "Parallelization",
+   "type": "Concept",
+   "quote": "Parallelization buys thoroughness, not speed."
+  },
+  {
+   "name": "Specialization",
+   "type": "Concept",
+   "quote": "Specialization helps when tools pile up or domains conflict."
+  }
+ ],
+ "relations": [
+  {
+   "source": "multi-agent",
+   "relation": "improves_on",
+   "target": "single agent",
+   "quote": "Three situations where multi-agent consistently outperform a single agent.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says multi-agent consistently outperforms a single agent."
+  },
+  {
+   "source": "Problem-centric decomposition",
+   "relation": "contrasts_with",
+   "target": "context-centric decomposition",
+   "quote": "Problem-centric decomposition splits work by type of work and causes a telephone game in which context is lost at every handoff; context-centric decomposition groups work by what context it requires.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets the two decompositions against each other as alternatives."
+  },
+  {
+   "source": "Verification subagents",
+   "relation": "depends_on",
+   "target": "minimal context",
+   "quote": "Verification subagents succeed by needing minimal context.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says verification subagents succeed by needing minimal context."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

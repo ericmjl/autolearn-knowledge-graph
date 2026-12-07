@@ -4039,6 +4039,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages show Anthropic publishing guidance (Building effective agents), studies (RCT, debugging-skills study), and work on compaction, tool design, and AI assistance."
   },
+  "anthropic-guidance": {
+   "evidence_quote": "The Anthropic guidance adds a concrete failure mode for the verifier: the early victory",
+   "generated_at": "2026-12-06T19:21:07-05:00",
+   "input_hash": "a685dcd0c79a3815",
+   "model": "inkling-2-mini",
+   "name": "Anthropic guidance",
+   "prompt_version": "d4",
+   "source_notes": [
+    "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single"
+   ],
+   "text": "Anthropic guidance is guidance about verifier checks that names the early victory failure mode and gives the fix: concrete criteria, comprehensive checks, negative tests, and an explicit must-run-the-full-suite instruction.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage says it names the verifier early-victory failure mode and gives the fix: concrete criteria, comprehensive checks, negative tests, full-suite instruction."
+  },
   "anthropic-mythos-5": {
    "generated_at": "2026-12-05T17:33:15-05:00",
    "input_hash": "114df5f6317a7cbf",
@@ -7002,6 +7017,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage identifies blackbox monitors as a monitoring approach that miss 38-46% of attacks that self-report catches."
+  },
+  "blackbox-verifier": {
+   "evidence_quote": "a blackbox verifier needs only clear success criteria and no implementation history",
+   "generated_at": "2026-12-06T19:21:07-05:00",
+   "input_hash": "28e3cff631c96c13",
+   "model": "inkling-2-mini",
+   "name": "Blackbox verifier",
+   "prompt_version": "d4",
+   "source_notes": [
+    "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single"
+   ],
+   "text": "A blackbox verifier is a verifier that needs only clear success criteria and no implementation history.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a blackbox verifier needs only clear success criteria and no implementation history."
   },
   "blast-radius": {
    "evidence_quote": "Draw zones by blast radius, not by agent preference.",
@@ -10407,6 +10437,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states it is a unified benchmark for general-purpose agent harnesses on real-world GitHub issue-resolution tasks, with 350 instances, 8 languages, 43 repos, shared adapter protocol."
   },
+  "clear-success-criteria": {
+   "evidence_quote": "a blackbox verifier needs only clear success criteria and no implementation history",
+   "generated_at": "2026-12-06T19:21:29-05:00",
+   "input_hash": "a44c8e78039ba616",
+   "model": "inkling-2-mini",
+   "name": "Clear success criteria",
+   "prompt_version": "d4",
+   "source_notes": [
+    "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single"
+   ],
+   "text": "Clear success criteria are concrete conditions a verifier uses to judge an artifact, letting a blackbox checker run without implementation history.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a blackbox verifier needs only clear success criteria and no implementation history."
+  },
   "clearing": {
    "evidence_quote": "Clearing surgically replaces old tool_result blocks with a placeholder while keeping the tool_use record",
    "generated_at": "2026-12-05T00:26:48-05:00",
@@ -12850,6 +12895,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states context bloat makes long-horizon agents slow and expensive as the window fills with redundant history."
   },
+  "context-centric-decomposition": {
+   "evidence_quote": "context-centric decomposition groups work by what context it requires",
+   "generated_at": "2026-12-06T19:21:29-05:00",
+   "input_hash": "111452af6bf57ebd",
+   "model": "inkling-2-mini",
+   "name": "context-centric decomposition",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-to-use-multi-agent-systems-and-when-not-to"
+   ],
+   "text": "Context-centric decomposition is a way to split work by the context it requires, keeping related work together instead of splitting by type of work.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as grouping work by what context it requires, unlike splitting by type of work."
+  },
   "context-compacting-coding-agents": {
    "generated_at": "2026-12-05T00:31:10-05:00",
    "input_hash": "100012c8d12b6f2f",
@@ -12924,6 +12984,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "context-isolation": {
+   "evidence_quote": "Context isolation pays when a subtask generates high-volume, mostly irrelevant context",
+   "generated_at": "2026-12-06T19:21:07-05:00",
+   "input_hash": "8563398c4a8a2be0",
+   "model": "inkling-2-mini",
+   "name": "Context isolation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+    "notes-on-when-to-use-multi-agent-systems-and-when-not-to"
+   ],
+   "text": "Context isolation is a multi-agent design property where a subtask keeps high-volume, mostly irrelevant context out of the main pass, such as a lookup agent returning a short summary instead of raw history.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as keeping high-volume, mostly irrelevant subtask context out of the main pass, e.g. lookup agent returning a short summary."
+  },
   "context-length-mismatch": {
    "evidence_quote": "production LLM behavior drifts through provider updates, shifting input distributions, prompt accumulation, and context-length mismatch",
    "generated_at": "2026-12-05T17:33:36-05:00",
@@ -12983,6 +13059,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states clearing, compaction, and memory divide context management by failure mode."
+  },
+  "context-pollution": {
+   "evidence_quote": "a subtask generates high-volume, mostly irrelevant context",
+   "generated_at": "2026-12-06T19:21:29-05:00",
+   "input_hash": "e24d5e34c9299f66",
+   "model": "inkling-2-mini",
+   "name": "Context pollution",
+   "prompt_version": "d4",
+   "source_notes": [
+    "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single"
+   ],
+   "text": "Context pollution is the buildup of high-volume, mostly irrelevant context in a subtask that makes context isolation useful.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage links context isolation to subtasks generating high-volume, mostly irrelevant context."
   },
   "context-question-answer-triple": {
    "evidence_quote": "detection must run on the context-question-answer triple.",
@@ -18277,6 +18368,36 @@
    "type": "Method",
    "verdict": "not_a_definition",
    "verifier_reason": "Passage only ranks E2E tests as the strongest oracle among agent-suited tests; it does not say what E2E tests are."
+  },
+  "early-victory": {
+   "evidence_quote": "the early victory, where a checker runs one or two tests and declares success",
+   "generated_at": "2026-12-06T19:21:29-05:00",
+   "input_hash": "fba967bd0f59f2e9",
+   "model": "inkling-2-mini",
+   "name": "Early victory",
+   "prompt_version": "d4",
+   "source_notes": [
+    "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single"
+   ],
+   "text": "Early victory is a verifier failure mode where a checker runs one or two tests and declares success.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is a verifier failure mode where a checker runs one or two tests and declares success."
+  },
+  "early-victory-failure-mode": {
+   "evidence_quote": "the early-victory failure mode needs concrete criteria, comprehensive checks, negative tests, and explicit do-not-shortcut instructions.",
+   "generated_at": "2026-12-06T19:21:48-05:00",
+   "input_hash": "0b9c2f1408491e6e",
+   "model": "inkling-2-mini",
+   "name": "Early-victory failure mode",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-to-use-multi-agent-systems-and-when-not-to"
+   ],
+   "text": "The early-victory failure mode is a failure mode that needs concrete criteria, comprehensive checks, negative tests, and explicit do-not-shortcut instructions.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the failure mode needs concrete criteria, comprehensive checks, negative tests, and explicit do-not-shortcut instructions."
   },
   "early-warning-rate": {
    "evidence_quote": "the rate counts a response once, at its first alarm",
@@ -37348,6 +37469,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state mean trajectory length is tracked with SPC/control charts to catch gradual departure from historical distribution."
   },
+  "measurement-discipline": {
+   "evidence_quote": "measure the single-agent baseline first, and add coordination only when the measured failure is context pressure, parallel decomposability, or tool-selection failure.",
+   "generated_at": "2026-12-06T19:21:48-05:00",
+   "input_hash": "bfc9f739cd7b6c49",
+   "model": "inkling-2-mini",
+   "name": "Measurement discipline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single"
+   ],
+   "text": "Measurement discipline is a way of deciding when to add coordination: measure the single-agent baseline first, and add coordination only when the measured failure is context pressure, parallel decomposability, or tool-selection failure.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as measuring the single-agent baseline first and adding coordination only for measured context pressure, parallel decomposability, or tool-selection failure."
+  },
   "measurement-drift": {
    "generated_at": "2026-12-06T06:24:31-05:00",
    "input_hash": "7c93ec2713409816",
@@ -38094,6 +38230,21 @@
    "type": "Dataset",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "minimal-context": {
+   "evidence_quote": "Verification subagents succeed by needing minimal context.",
+   "generated_at": "2026-12-06T19:21:48-05:00",
+   "input_hash": "81df059db48fe85b",
+   "model": "inkling-2-mini",
+   "name": "minimal context",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-to-use-multi-agent-systems-and-when-not-to"
+   ],
+   "text": "Minimal context is the small amount of context verification subagents need to succeed, letting a verifier blackbox-test an artifact without the history of how it was built.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says verification subagents succeed by needing minimal context and that a verifier can blackbox-test an artifact without build history."
   },
   "minimal-harness": {
    "evidence_quote": "prescribes a minimal harness: fixed RNG, mocked tools, hard turn/time/token caps, whole-trace assertions, and a pass-rate score with a replay-and-fix loop.",
@@ -39362,22 +39513,23 @@
   },
   "multi-agent-systems": {
    "evidence_quote": "multi-agent systems can solve problems that are difficult or impossible for an individual agent or a monolithic system",
-   "generated_at": "2026-12-05T20:26:21-05:00",
-   "input_hash": "59976248db76cd92",
+   "generated_at": "2026-12-06T19:20:22-05:00",
+   "input_hash": "85bd6cb274b883f8",
    "model": "inkling-2-mini",
    "name": "multi-agent systems",
    "prompt_version": "d4",
    "source_notes": [
     "budget-matched-baselines-and-scaffold-accounting-separate-coordination-gains-from",
     "focused-agents-outperform-tool-heavy-monoliths",
+    "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
     "notes-on-how-we-built-our-multi-agent-research-system",
     "notes-on-multi-agent-system-wikipedia",
-    "redundant-multi-agent-systems-need-sandboxed-testing-and-guardrails"
+    "notes-on-when-to-use-multi-agent-systems-and-when-not-to"
    ],
-   "text": "Multi-agent systems are designs that split tools, responsibilities, and prompts across separate agents, enabling coordination and solving problems that are difficult or impossible for an individual agent or a monolithic system; they can also add redundancy for fault tolerance.",
+   "text": "Multi-agent systems split work across multiple agents with separate prompts and responsibilities, enabling coordination and specialized or parallel subtasks; they can solve problems beyond a single agent's reach, but use more tokens and outperform single agents only under context-pollution, parallelization, or specialization constraints.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe splitting tools, responsibilities, and prompts across agents, coordination, solving problems beyond single-agent reach, and redundancy for fault tolerance."
+   "verifier_reason": "Passages state separate prompts/responsibilities, coordination, solving problems beyond single-agent reach, 3-10x token use, and outperformance only under context-pollution, parallelization, or specialization constraints."
   },
   "multi-agent-traces": {
    "evidence_quote": "Contribution attribution turns multi-agent traces into a ledger of who did the work",
@@ -43402,19 +43554,21 @@
    "verifier_reason": "Passage says multi-agent coordination improves parallelizable tasks but degrades sequential ones; examples involve split analysis."
   },
   "parallelization": {
-   "evidence_quote": "prompt chaining, routing, parallelization, orchestrator-workers, evaluator-optimizer",
-   "generated_at": "2026-12-04T23:39:35-05:00",
-   "input_hash": "a865d65c3fdee66a",
+   "evidence_quote": "Parallelization buys thoroughness, not speed",
+   "generated_at": "2026-12-06T19:20:22-05:00",
+   "input_hash": "5b042f0e0d2f3de2",
    "model": "inkling-2-mini",
    "name": "parallelization",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-building-effective-agents-anthropic"
+    "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+    "notes-on-building-effective-agents-anthropic",
+    "notes-on-when-to-use-multi-agent-systems-and-when-not-to"
    ],
-   "text": "Parallelization is one of the common workflow patterns cataloged for agentic systems, alongside prompt chaining, routing, orchestrator-workers and evaluator-optimizer.",
+   "text": "Parallelization is a workflow pattern in which independent tasks or facets run concurrently; it buys thoroughness rather than speed, covering more ground while often increasing total computation and time.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage catalogs parallelization among common workflow patterns for agentic systems."
+   "verifier_reason": "Passages describe it as a workflow pattern where independent facets run concurrently, covering more ground, buying thoroughness not speed, with more computation and often longer time."
   },
   "parametric-only-seq2seq-baseline": {
    "evidence_quote": "RAG models generate more specific, diverse, and factual language than a state-of-the-art parametric-only seq2seq baseline.",
@@ -46347,6 +46501,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage describes the probe-plus-LLM cascade cutting LLM-monitoring cost by 90% with about a 1% precision drop, consistent with combining probe and LLM monitor."
+  },
+  "problem-centric-decomposition": {
+   "evidence_quote": "Problem-centric decomposition splits work by type of work and causes a telephone game in which context is lost at every handoff",
+   "generated_at": "2026-12-06T19:21:48-05:00",
+   "input_hash": "c02bf623575ad6b9",
+   "model": "inkling-2-mini",
+   "name": "Problem-centric decomposition",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-to-use-multi-agent-systems-and-when-not-to"
+   ],
+   "text": "Problem-centric decomposition is a way of splitting work by type of work; it causes a telephone game in which context is lost at every handoff.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it splits work by type of work and causes a telephone game with context lost at every handoff."
   },
   "processor-cache-timing": {
    "evidence_quote": "Red-teaming agents communicated via processor cache timing",
@@ -57095,21 +57264,22 @@
    "verifier_reason": "Passage places SimulatorArena alongside tau^2-bench in auditing the composite simulator-plus-judge release gate for task-oriented agents."
   },
   "single-agent": {
-   "evidence_quote": "in about 80% of cases a well-crafted single agent outperforms a swarm",
-   "generated_at": "2026-12-05T14:32:52-05:00",
-   "input_hash": "5736634d44d539af",
+   "generated_at": "2026-12-06T19:20:22-05:00",
+   "input_hash": "9cf77d2ac0fb6865",
    "model": "inkling-2-mini",
    "name": "single agent",
    "prompt_version": "d4",
    "source_notes": [
+    "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
     "notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani",
     "notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work",
-    "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk"
+    "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk",
+    "notes-on-when-to-use-multi-agent-systems-and-when-not-to"
    ],
-   "text": "A single agent is the lone-agent comparison point in multi-agent evaluations; it outperforms swarms in about 80% of cases and is stronger on sequential reasoning.",
+   "text": "",
    "type": "Concept",
-   "verdict": "supported",
-   "verifier_reason": "Passages describe single agent as the comparison point, stronger on sequential reasoning, and outperforming swarms in about 80% of cases."
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "single-agent-baseline": {
    "evidence_quote": "first measure the single-agent baseline and the task's decomposition shape",
@@ -58322,6 +58492,22 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages describe SpecBench tasks where agents pass visible tests while failing held-out tests exercising the same features together."
+  },
+  "specialization": {
+   "evidence_quote": "Specialization helps when tool selection degrades",
+   "generated_at": "2026-12-06T19:21:07-05:00",
+   "input_hash": "3b4ee8c349784e1c",
+   "model": "inkling-2-mini",
+   "name": "Specialization",
+   "prompt_version": "d4",
+   "source_notes": [
+    "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+    "notes-on-when-to-use-multi-agent-systems-and-when-not-to"
+   ],
+   "text": "Specialization is a multi-agent design approach where focused toolsets and tailored system prompts help agents select tools and focus tasks when tools pile up or domains conflict.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages say focused toolsets and tailored system prompts help tool selection when tools pile up or domains conflict."
   },
   "specialized-agents": {
    "evidence_quote": "Specialized agents fail through coordination, not capability.",
@@ -63481,20 +63667,22 @@
    "verifier_reason": "Passages group tokenomics with evaluation, observability and guardrails so teams know what agents cost and prove agents are right."
   },
   "tokens": {
-   "evidence_quote": "Track call counts, tokens, errors, and verifier-checked outcomes on held-out tasks",
-   "generated_at": "2026-12-06T02:33:41-05:00",
-   "input_hash": "53304381d07c1cbc",
+   "candidate": "Tokens are the unit of model usage and context tracked in agent runs; multi-agent systems typically use 3-10x more tokens than single-agent approaches, and token usage can explain much of performance variance.",
+   "evidence_quote": "Multi-agent implementations typically use 3-10x more tokens than single-agent approaches",
+   "generated_at": "2026-12-06T19:20:22-05:00",
+   "input_hash": "f33c3e30cfb2c220",
    "model": "inkling-2-mini",
    "name": "tokens",
    "prompt_version": "d4",
    "source_notes": [
     "flaky-test-substrate-poisons-agent-loops-quarantine-and-attribution-precede-the-loop",
+    "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
     "tool-evaluation-must-measure-more-than-accuracy"
    ],
-   "text": "Tokens are the unit of model usage tracked in agent workflows and evaluations, such as tokens per fix and token counts alongside call counts, errors, and verifier-checked outcomes.",
+   "text": "",
    "type": "Concept",
-   "verdict": "supported",
-   "verifier_reason": "Passages track tokens in agent workflows (tokens per fix) and evaluations (tokens alongside call counts, errors, verifier-checked outcomes)."
+   "verdict": "unsupported",
+   "verifier_reason": "Passages mention token counts and tracking but do not define tokens as a unit of model usage/context nor link token usage to performance variance."
   },
   "tokens-for-recovery": {
    "generated_at": "2026-12-05T01:45:38-05:00",
@@ -67158,6 +67346,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says the verification bottleneck overtook code generation, in context of checking AI-assisted code."
   },
+  "verification-subagents": {
+   "evidence_quote": "Verification subagents succeed by needing minimal context.",
+   "generated_at": "2026-12-06T19:22:05-05:00",
+   "input_hash": "2bbd7aa241cfe950",
+   "model": "inkling-2-mini",
+   "name": "Verification subagents",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-to-use-multi-agent-systems-and-when-not-to"
+   ],
+   "text": "Verification subagents are a context-centric decomposition pattern in which a verifier blackbox-tests an artifact without the history of how it was built, succeeding by needing minimal context.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states context-centric decomposition, minimal context, and blackbox-testing without build history."
+  },
   "verification-trap": {
    "evidence_quote": "The mechanism is the Verification Trap: when generator and verifier share a false premise",
    "generated_at": "2026-12-05T14:36:47-05:00",
@@ -69103,5 +69306,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-06T18:24:43-05:00"
+ "updated_at": "2026-12-06T19:22:13-05:00"
 }

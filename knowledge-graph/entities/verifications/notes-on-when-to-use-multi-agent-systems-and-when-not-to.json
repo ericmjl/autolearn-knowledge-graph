@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 937,
+ "completion_tokens": 332,
+ "reasoning_tokens": 208,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.1,
+ "completion_tokens_all": 332,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "multi-agent",
+   "relation": "improves_on",
+   "target": "single agent",
+   "verdict": "supported",
+   "reason": "Quote says multi-agent consistently outperforms a single agent."
+  },
+  {
+   "id": 1,
+   "source": "Problem-centric decomposition",
+   "relation": "contrasts_with",
+   "target": "context-centric decomposition",
+   "verdict": "supported",
+   "reason": "Quote sets the two decompositions against each other as alternatives."
+  },
+  {
+   "id": 2,
+   "source": "Verification subagents",
+   "relation": "depends_on",
+   "target": "minimal context",
+   "verdict": "supported",
+   "reason": "Quote says verification subagents succeed by needing minimal context."
+  }
+ ]
+}
