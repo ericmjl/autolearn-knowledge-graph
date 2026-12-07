@@ -47,6 +47,7 @@
 - [[notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work|Building a pi-agent for Long-Horizon Tasks: Patterns That Actually Work]]
 - [[notes-on-when-to-use-multi-agent-systems-and-when-not-to|When to use multi-agent systems (and when not to)]]
 - [[notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga|Harness Engineering Through Configuration: What VAKRA Taught CUGA]]
+- [[notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them|Multi-agent coordination patterns: Five approaches and when to use them]]
 
 ## Notes
 
