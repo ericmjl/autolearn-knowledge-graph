@@ -1,0 +1,54 @@
+{
+ "note": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1018,
+ "completion_tokens": 899,
+ "reasoning_tokens": 709,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.8,
+ "completion_tokens_all": 899,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MINJA",
+   "relation": "measured_by",
+   "target": "Attack success",
+   "verdict": "supported",
+   "reason": "Quote reports MINJA's attack success rate directly."
+  },
+  {
+   "id": 1,
+   "source": "Influence control",
+   "relation": "contrasts_with",
+   "target": "Veracity control",
+   "verdict": "supported",
+   "reason": "Quote sets influence control against veracity control."
+  },
+  {
+   "id": 2,
+   "source": "MINJA",
+   "relation": "contrasts_with",
+   "target": "Provenance",
+   "verdict": "supported",
+   "reason": "Quote sets MINJA against a provenance anchor it bypasses."
+  },
+  {
+   "id": 3,
+   "source": "Provenance",
+   "relation": "contrasts_with",
+   "target": "Veracity",
+   "verdict": "supported",
+   "reason": "Quote contrasts provenance with veracity pricing."
+  },
+  {
+   "id": 4,
+   "source": "Code-level provenance check",
+   "relation": "contrasts_with",
+   "target": "Adaptive laundering",
+   "verdict": "wrong_type",
+   "reason": "Quote says checks bound laundering, not that they contrast."
+  }
+ ]
+}

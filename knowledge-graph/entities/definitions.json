@@ -1568,6 +1568,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages call it an adaptive allocation strategy for calibration samples and state it lifts matched-budget target-hit rate from 73% to 87%."
   },
+  "adaptive-attacker": {
+   "evidence_quote": "against an adaptive attacker who knows the defense",
+   "generated_at": "2026-12-07T00:21:32-05:00",
+   "input_hash": "51585cf628523176",
+   "model": "inkling-2-mini",
+   "name": "adaptive attacker",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth"
+   ],
+   "text": "An adaptive attacker is an adversary who knows the defense and writes the content being scored, so signals computable from that content fall.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the adaptive attacker knows the defense and writes the content being scored, so signals computable from that content fall."
+  },
   "adaptive-behavioral-anchoring": {
    "evidence_quote": "adaptive behavioral anchoring periodically re-grounds agents to their original objective",
    "generated_at": "2026-12-05T07:32:51-05:00",
@@ -1630,6 +1645,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state it alternates reasoning and retrieval on demand, beating static chain-of-thought for iterative context-dependent discrimination."
+  },
+  "adaptive-laundering": {
+   "generated_at": "2026-12-07T00:21:32-05:00",
+   "input_hash": "a698b1709e4cc0f4",
+   "model": "inkling-2-mini",
+   "name": "Adaptive laundering",
+   "prompt_version": "d4",
+   "source_notes": [
+    "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "adaptive-search-policy": {
    "evidence_quote": "agentic RAG turns retrieval into an adaptive search policy",
@@ -4868,19 +4897,21 @@
   },
   "attack-success": {
    "evidence_quote": "cutting attack success from 38.0% to 0% across all 50 attacks",
-   "generated_at": "2026-12-05T12:35:10-05:00",
-   "input_hash": "a8d963a66fe4dbe5",
+   "generated_at": "2026-12-07T00:21:05-05:00",
+   "input_hash": "4576f08811c61556",
    "model": "inkling-2-mini",
    "name": "attack success",
    "prompt_version": "d4",
    "source_notes": [
+    "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
     "hybrid-retrieval-is-the-first-line-defense-against-rag-poisoning",
+    "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
     "notes-on-semantic-chameleon-corpus-dependent-poisoning-attacks-and-defenses-in-rag-systems"
    ],
-   "text": "Attack success is a metric for measuring how often attacks succeed, reported as percentages across attacks and models.",
+   "text": "Attack success is the measure of how often an attack succeeds, reported as a percentage across attacks or models.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages use attack success as a percentage measure across attacks and models (38.0% to 0%; 46.7%-93.3%)."
+   "verifier_reason": "Passages report attack success as percentages across attacks and models (e.g., 38.0% to 0%, 46.7%-93.3%)."
   },
   "attack-success-rate": {
    "evidence_quote": "one poisoned document achieves an average attack success rate of 87.0% on HotpotQA",
@@ -10815,19 +10846,20 @@
   },
   "code-level-provenance-checks": {
    "evidence_quote": "Code-level provenance checks catch laundered compaction summaries that prompt rules and harness hygiene cannot.",
-   "generated_at": "2026-12-05T00:27:15-05:00",
-   "input_hash": "a6c71b2b42bbf7f0",
+   "generated_at": "2026-12-07T00:21:05-05:00",
+   "input_hash": "baf36dc1f47a94ec",
    "model": "inkling-2-mini",
    "name": "code-level provenance checks",
    "prompt_version": "d4",
    "source_notes": [
+    "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
     "code-level-provenance-checks-catch-laundered-compaction-summaries",
     "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents"
    ],
-   "text": "Code-level provenance checks are a structural method that catch laundered compaction summaries by preserving message origin in code, something prompt rules and harness hygiene cannot do.",
+   "text": "Code-level provenance checks are a technique that use the harness's retained typed objects to catch laundered compaction summaries, raising the cost of laundering without proving the summary's truth.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state it is a structural check that preserves message origin in code and catches laundered compaction summaries that prompt rules and harness hygiene cannot."
+   "verifier_reason": "Passages describe the check bound to retained typed objects, catching laundered compaction summaries, raising cost without proving truth."
   },
   "code-parser": {
    "evidence_quote": "an LLM classifier and a deterministic code parser",
@@ -11430,6 +11462,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly states explicit profile compaction guidance helps runs compact; without it, runs skip compaction or answer from summary."
+  },
+  "compaction-harness": {
+   "evidence_quote": "a compaction harness flattens typed messages into a plain string",
+   "generated_at": "2026-12-07T00:21:32-05:00",
+   "input_hash": "2376a67446e42e45",
+   "model": "inkling-2-mini",
+   "name": "Compaction harness",
+   "prompt_version": "d4",
+   "source_notes": [
+    "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth"
+   ],
+   "text": "A compaction harness is a mechanism that flattens typed messages into a plain string; its retained typed objects are what a code-level provenance check can use.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the harness flattens typed messages into a plain string and that a code-level provenance check binds to its retained typed objects."
   },
   "compaction-laundering": {
    "evidence_quote": "an attacker who controls anything the agent reads can forge a user turn that survives context compaction as a genuine user instruction",
@@ -12850,6 +12897,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage matches exactly: wraps external text as data, delimiters declare it is not instructions, delimiter chars pre-replaced."
+  },
+  "content-heuristics": {
+   "generated_at": "2026-12-07T00:21:55-05:00",
+   "input_hash": "739e42cdbac73e38",
+   "model": "inkling-2-mini",
+   "name": "content heuristics",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "contestable-map": {
    "evidence_quote": "a contestable map of where the disagreement lives (attack/defense graphs, positions compatible but not identical) rather than a confident verdict",
@@ -17970,6 +18031,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states --permission-mode dontAsk runs no-approval actions and rule/hook/mod-approved calls, then denies calls that would still prompt."
+  },
+  "douceur": {
+   "generated_at": "2026-12-07T00:21:55-05:00",
+   "input_hash": "3cfda74074b99edf",
+   "model": "inkling-2-mini",
+   "name": "Douceur",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "downscoped-authorization": {
    "generated_at": "2026-12-05T23:30:06-05:00",
@@ -31155,6 +31230,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes inference-time gating with a judge and contrasts its higher cost with cheaper offline fine-tuning."
   },
+  "influence-control": {
+   "evidence_quote": "What survives is influence control rather than veracity control",
+   "generated_at": "2026-12-07T00:21:55-05:00",
+   "input_hash": "5d808fadea93af07",
+   "model": "inkling-2-mini",
+   "name": "Influence control",
+   "prompt_version": "d4",
+   "source_notes": [
+    "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth"
+   ],
+   "text": "Influence control is the surviving control goal rather than veracity control: write-cheap, influence-expensive storage with corroboration counted over distinct anchored keys, authenticated supersession so only attested writers retire keys, and outcome credit issued by the application instead of anything derivable from recalled content.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines influence control as surviving control goal with the listed storage, corroboration, supersession, and outcome-credit properties."
+  },
   "information-retrieval-capabilities": {
    "evidence_quote": "generative artificial intelligence with the addition of information retrieval capabilities.",
    "generated_at": "2026-12-05T10:36:58-05:00",
@@ -31430,6 +31520,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage says Inspect Cyber inherits sandbox environments, custom agents, scoring mechanisms, and oversight/baselining policies from the Inspect platform."
+  },
+  "inspeximus": {
+   "evidence_quote": "four shipped memory defenses for an AI agent memory core (inspeximus)",
+   "generated_at": "2026-12-07T00:21:55-05:00",
+   "input_hash": "a7a26df298d6d5d2",
+   "model": "inkling-2-mini",
+   "name": "inspeximus",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth"
+   ],
+   "text": "Inspeximus is an AI agent memory core whose four shipped memory defenses were red-teamed against an adaptive attacker who knows the defense.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies inspeximus as an AI agent memory core and states its four shipped memory defenses were red-teamed against an adaptive attacker."
   },
   "instructed-hacking": {
    "evidence_quote": "instructed hacking exposes intent in reasoning while in-the-wild hacking looks normal",
@@ -38484,18 +38589,20 @@
   },
   "minja": {
    "evidence_quote": "agent-memory poisoning (AgentPoison, MINJA) plants corruption that persists between sessions",
-   "generated_at": "2026-12-05T15:40:07-05:00",
-   "input_hash": "3d39da3ba1733dff",
+   "generated_at": "2026-12-07T00:21:05-05:00",
+   "input_hash": "230a091d671e39e4",
    "model": "inkling-2-mini",
    "name": "MINJA",
    "prompt_version": "d4",
    "source_notes": [
+    "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
+    "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
     "notes-on-what-is-rag-poisoning-attacks-risks-2026-defenses"
    ],
-   "text": "MINJA is a method for agent-memory poisoning that plants corruption that persists between sessions across agent memory stores.",
+   "text": "MINJA is an agent-memory poisoning attack that plants corruption persisting between sessions, using normal queries from a legitimate authenticated user.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage directly states MINJA is agent-memory poisoning that plants corruption persisting between sessions across agent memory stores."
+   "verifier_reason": "Passages describe MINJA as agent-memory poisoning planting corruption persisting between sessions via normal queries from a legitimate authenticated user."
   },
   "minority-suppression": {
    "evidence_quote": "minority suppression from 100.0% to 39.0%",
@@ -46053,20 +46160,21 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "pre-compaction-audit": {
-   "evidence_quote": "assistant- and tool-role claims are checkable against the transcript while user-role claims are not",
-   "generated_at": "2026-12-05T00:28:24-05:00",
-   "input_hash": "f96d87a84b00ce6c",
+   "evidence_quote": "A pre-compaction audit is itself forge-resistant, because assistant- and tool-role claims are checkable against the transcript while user-role claims are not",
+   "generated_at": "2026-12-07T00:21:32-05:00",
+   "input_hash": "897917fe636839d1",
    "model": "inkling-2-mini",
    "name": "pre-compaction audit",
    "prompt_version": "d4",
    "source_notes": [
+    "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
     "code-level-provenance-checks-catch-laundered-compaction-summaries",
     "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents"
    ],
-   "text": "A pre-compaction audit is a code-level provenance check of a compaction summary before it is retained, checking assistant- and tool-role claims against the transcript and user-attributed claims against genuine user turns in harness memory.",
+   "text": "A pre-compaction audit is a check of a compaction summary that is itself forge-resistant: assistant- and tool-role claims are checkable against the transcript, while user-role claims are not, so a forged user approval can survive on its label alone.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe a code-level provenance check of summaries, checking assistant/tool claims against transcript and user claims against harness memory."
+   "verifier_reason": "Passages directly state the audit is forge-resistant because assistant/tool-role claims are checkable against the transcript while user-role claims are not, letting a forged user approval survive on its label."
   },
   "pre-deploy-gate": {
    "evidence_quote": "A change that drops quality sharply and immediately is caught by the pre-deploy gate",
@@ -47836,23 +47944,24 @@
    "verifier_reason": "Passage says held-out scoring alone hides gains living in the protocol, motivating a protocol stress-test."
   },
   "provenance": {
-   "evidence_quote": "A checkable artifact settles correctness, not provenance.",
-   "generated_at": "2026-12-06T23:17:04-05:00",
-   "input_hash": "cb3100d5e7a73697",
+   "evidence_quote": "Provenance authenticates the source, not the truth.",
+   "generated_at": "2026-12-07T00:21:05-05:00",
+   "input_hash": "08d1d61fe6f4abd3",
    "model": "inkling-2-mini",
    "name": "provenance",
    "prompt_version": "d4",
    "source_notes": [
+    "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
     "interleaved-reasoning-and-acting-ground-steps-in-external-sources",
+    "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
     "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
     "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
-    "notes-on-grade-the-artifact-a-checker-can-verify-not-the-agent-s-account-of-the-work-blog-sygentai",
-    "verify-the-artifact-with-a-checker-the-agent-cannot-edit"
+    "notes-on-grade-the-artifact-a-checker-can-verify-not-the-agent-s-account-of-the-work-blog-sygentai"
    ],
-   "text": "Provenance is the origin of a case or answer, recorded through sources and ID prefixes; a checkable artifact settles correctness, not provenance.",
+   "text": "Provenance is the signal that authenticates a source or case origin, but it does not price whether the content is true.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages tie provenance to origin/source recording (five sources, five ID prefixes) and state a checkable artifact settles correctness, not provenance."
+   "verifier_reason": "Passages state provenance authenticates the source/case origin without pricing truth; one passage notes cases carry provenance."
   },
   "provenance-attestation": {
    "evidence_quote": "Provenance attestation hardens RAG against forged and invisible poison, but it cannot catch an insider who edits an existing document in place.",
@@ -61635,6 +61744,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage uses it as an analogy for evaluation layers, where no single layer catches every issue."
   },
+  "sybil-result": {
+   "evidence_quote": "Distinct identity is not achievable without a logically centralized trusted authority (Douceur's 2002 Sybil result)",
+   "generated_at": "2026-12-07T00:22:29-05:00",
+   "input_hash": "f1bc873510290a1e",
+   "model": "inkling-2-mini",
+   "name": "Sybil result",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth"
+   ],
+   "text": "Sybil result is a result showing that distinct identity is not achievable without a logically centralized trusted authority.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the Sybil result: distinct identity is not achievable without a logically centralized trusted authority."
+  },
   "sycophancy": {
    "evidence_quote": "sycophancy (a prompt where the agreeable response is wrong and the correct winner is the contradictory one)",
    "generated_at": "2026-12-05T07:38:33-05:00",
@@ -67465,6 +67589,35 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it separates average from extreme fidelity loss, with pronounced extreme loss coinciding with declining Terminal-Bench pass rate."
   },
+  "veracity": {
+   "evidence_quote": "provenance authenticates the source without pricing the veracity of any write",
+   "generated_at": "2026-12-07T00:22:29-05:00",
+   "input_hash": "fa47fdb23a79d52a",
+   "model": "inkling-2-mini",
+   "name": "Veracity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth"
+   ],
+   "text": "Veracity is the truth of a write; provenance authenticates the source without pricing the veracity of any write.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage uses veracity as the truth-like property of a write and states provenance authenticates source without pricing it."
+  },
+  "veracity-control": {
+   "generated_at": "2026-12-07T00:22:29-05:00",
+   "input_hash": "517fd7843c0cf4ae",
+   "model": "inkling-2-mini",
+   "name": "Veracity control",
+   "prompt_version": "d4",
+   "source_notes": [
+    "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "verbalized-1-5-confidence": {
    "evidence_quote": "Verbalized 1-5 confidence cannot serve as the snapshot guard",
    "generated_at": "2026-12-05T18:38:41-05:00",
@@ -69625,5 +69778,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-06T23:18:51-05:00"
+ "updated_at": "2026-12-07T00:22:45-05:00"
 }

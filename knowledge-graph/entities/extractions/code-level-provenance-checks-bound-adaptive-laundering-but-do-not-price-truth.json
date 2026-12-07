@@ -1,0 +1,119 @@
+{
+ "note": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5c162a79d5f1a2d7",
+ "extracted_at": "2026-12-07T00:11:04-05:00",
+ "prompt_tokens": 1610,
+ "completion_tokens": 5690,
+ "reasoning_tokens": 4897,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 245.0,
+ "completion_tokens_all": 17690,
+ "entities": [
+  {
+   "name": "Code-level provenance check",
+   "type": "Method",
+   "quote": "A code-level provenance check bound to the harness's retained typed objects raises the cost of laundering"
+  },
+  {
+   "name": "Adaptive laundering",
+   "type": "Concept",
+   "quote": "Code-level provenance checks bound adaptive laundering but do not price truth"
+  },
+  {
+   "name": "Compaction harness",
+   "type": "Method",
+   "quote": "a compaction harness flattens typed messages into a plain string"
+  },
+  {
+   "name": "MINJA",
+   "type": "Dataset",
+   "quote": "an adaptive attacker with a legitimate authenticated session (MINJA, 98.2% injection and 76.8% attack success)"
+  },
+  {
+   "name": "Influence control",
+   "type": "Concept",
+   "quote": "What survives is influence control rather than veracity control"
+  },
+  {
+   "name": "Veracity control",
+   "type": "Concept",
+   "quote": "What survives is influence control rather than veracity control"
+  },
+  {
+   "name": "Attack success",
+   "type": "Metric",
+   "quote": "MINJA, 98.2% injection and 76.8% attack success"
+  },
+  {
+   "name": "Provenance",
+   "type": "Concept",
+   "quote": "provenance authenticates the source without pricing the veracity of any write"
+  },
+  {
+   "name": "Pre-compaction audit",
+   "type": "Method",
+   "quote": "a pre-compaction audit is itself forge-resistant"
+  },
+  {
+   "name": "Veracity",
+   "type": "Concept",
+   "quote": "provenance authenticates the source without pricing the veracity of any write"
+  }
+ ],
+ "relations": [
+  {
+   "source": "MINJA",
+   "relation": "measured_by",
+   "target": "Attack success",
+   "quote": "MINJA, 98.2% injection and 76.8% attack success",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports MINJA's attack success rate directly."
+  },
+  {
+   "source": "Influence control",
+   "relation": "contrasts_with",
+   "target": "Veracity control",
+   "quote": "What survives is influence control rather than veracity control",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets influence control against veracity control."
+  },
+  {
+   "source": "MINJA",
+   "relation": "contrasts_with",
+   "target": "Provenance",
+   "quote": "an adaptive attacker with a legitimate authenticated session (MINJA, 98.2% injection and 76.8% attack success) sails through a provenance anchor because the poison carries genuine provenance",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets MINJA against a provenance anchor it bypasses."
+  },
+  {
+   "source": "Provenance",
+   "relation": "contrasts_with",
+   "target": "Veracity",
+   "quote": "provenance authenticates the source without pricing the veracity of any write",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts provenance with veracity pricing."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Code-level provenance check",
+   "relation": "contrasts_with",
+   "target": "Adaptive laundering",
+   "quote": "Code-level provenance checks bound adaptive laundering but do not price truth",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says checks bound laundering, not that they contrast."
+  }
+ ]
+}

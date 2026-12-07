@@ -3715,7 +3715,8 @@
    "name": "code-level provenance checks",
    "type": "Method",
    "aliases": [
-    "code-level provenance check"
+    "code-level provenance check",
+    "Code-level provenance check"
    ],
    "status": "auto"
   },
@@ -27611,6 +27612,66 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "adaptive-laundering": {
+   "name": "Adaptive laundering",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compaction-harness": {
+   "name": "Compaction harness",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "influence-control": {
+   "name": "Influence control",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "veracity-control": {
+   "name": "Veracity control",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "veracity": {
+   "name": "Veracity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "inspeximus": {
+   "name": "inspeximus",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "content-heuristics": {
+   "name": "content heuristics",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adaptive-attacker": {
+   "name": "adaptive attacker",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "douceur": {
+   "name": "Douceur",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sybil-result": {
+   "name": "Sybil result",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -38906,6 +38967,46 @@
    "string": 0.737,
    "cosine": 0.865,
    "note": "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Adaptive laundering",
+   "b": "Adaptive interleaving",
+   "b_id": "adaptive-interleaving",
+   "string": 0.75,
+   "cosine": 0.78,
+   "note": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Compaction harness",
+   "b": "compaction guidance",
+   "b_id": "compaction-guidance",
+   "string": 0.757,
+   "cosine": 0.78,
+   "note": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Veracity control",
+   "b": "quality controls",
+   "b_id": "quality-controls",
+   "string": 0.774,
+   "cosine": 0.776,
+   "note": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "adaptive attacker",
+   "b": "Naive attacks",
+   "b_id": "naive-attacks",
+   "string": 0.759,
+   "cosine": 0.737,
+   "note": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

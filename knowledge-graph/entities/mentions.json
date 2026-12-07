@@ -2733,7 +2733,7 @@
   "type": "Tool",
   "quote": "an 80-line lint wired into the merge gate with CODEOWNERS",
   "id": "codeowners",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
@@ -2742,7 +2742,7 @@
   "type": "Tool",
   "quote": "refuse any ID that vanishes without a matching cases_removed.yaml row",
   "id": "cases_removed.yaml",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
@@ -2760,7 +2760,7 @@
   "type": "Concept",
   "quote": "According to the ratchet source, five provenance sources",
   "id": "ratchet",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
@@ -2769,7 +2769,7 @@
   "type": "Concept",
   "quote": "The mechanism is a provenance contract per case",
   "id": "provenance-contract",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
@@ -2778,7 +2778,7 @@
   "type": "Tool",
   "quote": "A scheduled Monday chart of |cases.yaml| minus |cases_removed.yaml| pages the owner",
   "id": "cases.yaml",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-llm-judge-advises-while-deterministic-checks-decide",
@@ -5047,6 +5047,96 @@
   "quote": "Compaction (trigger 180K) held the peak at 169,164 with a ~2,783-token summary",
   "id": "peak",
   "how": "alias"
+ },
+ {
+  "note": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
+  "kind": "evergreen",
+  "surface": "Code-level provenance check",
+  "type": "Method",
+  "quote": "A code-level provenance check bound to the harness's retained typed objects raises the cost of laundering",
+  "id": "code-level-provenance-checks",
+  "how": "alias"
+ },
+ {
+  "note": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
+  "kind": "evergreen",
+  "surface": "Adaptive laundering",
+  "type": "Concept",
+  "quote": "Code-level provenance checks bound adaptive laundering but do not price truth",
+  "id": "adaptive-laundering",
+  "how": "new"
+ },
+ {
+  "note": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
+  "kind": "evergreen",
+  "surface": "Compaction harness",
+  "type": "Method",
+  "quote": "a compaction harness flattens typed messages into a plain string",
+  "id": "compaction-harness",
+  "how": "new"
+ },
+ {
+  "note": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
+  "kind": "evergreen",
+  "surface": "MINJA",
+  "type": "Dataset",
+  "quote": "an adaptive attacker with a legitimate authenticated session (MINJA, 98.2% injection and 76.8% attack success)",
+  "id": "minja",
+  "how": "alias"
+ },
+ {
+  "note": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
+  "kind": "evergreen",
+  "surface": "Influence control",
+  "type": "Concept",
+  "quote": "What survives is influence control rather than veracity control",
+  "id": "influence-control",
+  "how": "new"
+ },
+ {
+  "note": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
+  "kind": "evergreen",
+  "surface": "Veracity control",
+  "type": "Concept",
+  "quote": "What survives is influence control rather than veracity control",
+  "id": "veracity-control",
+  "how": "new"
+ },
+ {
+  "note": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
+  "kind": "evergreen",
+  "surface": "Attack success",
+  "type": "Metric",
+  "quote": "MINJA, 98.2% injection and 76.8% attack success",
+  "id": "attack-success",
+  "how": "alias"
+ },
+ {
+  "note": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
+  "kind": "evergreen",
+  "surface": "Provenance",
+  "type": "Concept",
+  "quote": "provenance authenticates the source without pricing the veracity of any write",
+  "id": "provenance",
+  "how": "alias"
+ },
+ {
+  "note": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
+  "kind": "evergreen",
+  "surface": "Pre-compaction audit",
+  "type": "Method",
+  "quote": "a pre-compaction audit is itself forge-resistant",
+  "id": "pre-compaction-audit",
+  "how": "alias"
+ },
+ {
+  "note": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
+  "kind": "evergreen",
+  "surface": "Veracity",
+  "type": "Concept",
+  "quote": "provenance authenticates the source without pricing the veracity of any write",
+  "id": "veracity",
+  "how": "new"
  },
  {
   "note": "code-level-provenance-checks-catch-laundered-compaction-summaries",
@@ -17019,6 +17109,78 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
+  "kind": "source-note",
+  "surface": "inspeximus",
+  "type": "Tool",
+  "quote": "four shipped memory defenses for an AI agent memory core (inspeximus)",
+  "id": "inspeximus",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
+  "kind": "source-note",
+  "surface": "MINJA",
+  "type": "Paper",
+  "quote": "a self-graded outcome is exactly the MINJA attack (NeurIPS 2025)",
+  "id": "minja",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
+  "kind": "source-note",
+  "surface": "provenance",
+  "type": "Concept",
+  "quote": "Provenance is the only non-forgeable signal that survives the retreat from content heuristics",
+  "id": "provenance",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
+  "kind": "source-note",
+  "surface": "content heuristics",
+  "type": "Concept",
+  "quote": "Provenance is the only non-forgeable signal that survives the retreat from content heuristics",
+  "id": "content-heuristics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
+  "kind": "source-note",
+  "surface": "adaptive attacker",
+  "type": "Concept",
+  "quote": "against an adaptive attacker who knows the defense",
+  "id": "adaptive-attacker",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
+  "kind": "source-note",
+  "surface": "Douceur",
+  "type": "Person",
+  "quote": "Douceur's 2002 Sybil result",
+  "id": "douceur",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
+  "kind": "source-note",
+  "surface": "Sybil result",
+  "type": "Concept",
+  "quote": "Douceur's 2002 Sybil result",
+  "id": "sybil-result",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
+  "kind": "source-note",
+  "surface": "attack success",
+  "type": "Metric",
+  "quote": "76.8% attack success",
+  "id": "attack-success",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
   "kind": "source-note",
   "surface": "MLflow",
@@ -17394,7 +17556,7 @@
   "type": "Concept",
   "quote": "**The ratchet rule: the set grows on every PR and shrinks only via a deletion ledger.**",
   "id": "ratchet-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
@@ -17421,7 +17583,7 @@
   "type": "Tool",
   "quote": "scripts/lint-cases.py diffs case IDs between HEAD and the merge base, refuses any ID that disappeared without a ledger row, enforces the ID regex and per-source required fields, and runs as both a hook and a required GitHub Actions check.",
   "id": "lint-cases.py",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
@@ -17466,7 +17628,7 @@
   "type": "Metric",
   "quote": "Net case count should be monotonically non-decreasing, with a Monday chart.",
   "id": "net-case-count",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
@@ -17475,7 +17637,7 @@
   "type": "Method",
   "quote": "An 80-line lint enforces the contract at pre-commit and in CI.",
   "id": "80-line-lint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-runtime-budget-one-ceiling-retries-included-len-p-van-der-hof",

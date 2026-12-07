@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 948,
+ "completion_tokens": 600,
+ "reasoning_tokens": 474,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.4,
+ "completion_tokens_all": 600,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "provenance",
+   "relation": "contrasts_with",
+   "target": "content heuristics",
+   "verdict": "supported",
+   "reason": "Quote sets provenance against content heuristics as the surviving signal."
+  },
+  {
+   "id": 1,
+   "source": "Sybil result",
+   "relation": "proposed_by",
+   "target": "Douceur",
+   "verdict": "supported",
+   "reason": "Quote attributes the 2002 Sybil result to Douceur."
+  },
+  {
+   "id": 2,
+   "source": "MINJA",
+   "relation": "measured_by",
+   "target": "attack success",
+   "verdict": "supported",
+   "reason": "Quote reports MINJA's attack success rate as its measured outcome."
+  }
+ ]
+}
