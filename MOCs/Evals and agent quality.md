@@ -298,6 +298,7 @@
 - [[a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument|A judge gate must treat a provider refresh as a new instrument]]
 - [[subagent-reports-are-auditable-only-against-the-transcript|Subagent reports are auditable only against the transcript]]
 - [[an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward|An eval suite that only grows keeps its coverage from rotting backward]]
+- [[code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth|Code-level provenance checks bound adaptive laundering but do not price truth]]
 
 ## Open questions
 

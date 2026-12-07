@@ -194,6 +194,7 @@
 - [[outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable|Outer-loop budgets and inner-loop verifiers make long-horizon failure actionable]]
 - [[frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range|Frozen task-specific harnesses evolve within the backbone's competence range]]
 - [[held-constant-model-gains-from-harness-configuration-not-from-model-choice|Held-constant model gains from harness configuration, not from model choice]]
+- [[code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth|Code-level provenance checks bound adaptive laundering but do not price truth]]
 
 ## Open questions
 

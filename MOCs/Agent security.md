@@ -68,6 +68,7 @@
 - [[notes-on-using-claude-code-dangerously-skip-permissions-safely-vercel|Using Claude Code dangerously skip permissions safely - Vercel]]
 - [[notes-on-brief-independent-investigation-of-agents-behavior-reasoning-and-collaboration-in-the|Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident]]
 - [[notes-on-probe-monitors-reading-activations-not-the-scratchpad|Probe monitors: reading activations, not the scratchpad]]
+- [[notes-on-agent-memory-poisoning-provenance-can-t-buy-truth|Agent memory poisoning: provenance can't buy truth]]
 
 ## Notes
 

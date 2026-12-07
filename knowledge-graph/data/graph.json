@@ -19487,6 +19487,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward.md"
+    },
+    {
+      "id": "raw-agent-memory-poisoning-provenance-can-t-buy-truth",
+      "type": "RawArticle",
+      "label": "Agent memory poisoning: provenance can't buy truth",
+      "title": "Agent memory poisoning: provenance can't buy truth",
+      "url": "https://dancenitra.github.io/agora/public/posts/agent-memory-defense-provenance-not-truth.html",
+      "hash_sha256": "52ccd4ebdb29c1ab",
+      "fetched_at": "2026-12-07T05:02:24Z",
+      "fetch_status": "ok",
+      "domain": "dancenitra.github.io",
+      "path": "raw/agent-memory-poisoning-provenance-can-t-buy-truth.md",
+      "created_at": "2026-12-07T05:06:39Z"
+    },
+    {
+      "id": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
+      "type": "SourceNote",
+      "label": "Notes on: Agent memory poisoning: provenance can't buy truth",
+      "title": "Notes on: Agent memory poisoning: provenance can't buy truth",
+      "raw": "agent-memory-poisoning-provenance-can-t-buy-truth",
+      "url": "https://dancenitra.github.io/agora/public/posts/agent-memory-defense-provenance-not-truth.html",
+      "created_at": "2026-12-07T05:03:11Z",
+      "updated_at": "2026-12-07T05:03:11Z",
+      "path": "source-notes/notes-on-agent-memory-poisoning-provenance-can-t-buy-truth.md"
+    },
+    {
+      "id": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
+      "type": "EvergreenNote",
+      "label": "Code-level provenance checks bound adaptive laundering but do not price truth",
+      "title": "Code-level provenance checks bound adaptive laundering but do not price truth",
+      "slug": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
+      "inputs": [
+        "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
+        "code-level-provenance-checks-catch-laundered-compaction-summaries"
+      ],
+      "provenance_urls": [
+        "https://dancenitra.github.io/agora/public/posts/agent-memory-defense-provenance-not-truth.html",
+        "https://arxiv.org/html/2610.29869v1",
+        "https://simonwillison.net/2026/Sep/17/compaction-summaries/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://pydantic.dev/docs/ai/capabilities/compaction/"
+      ],
+      "created_at": "2026-12-07T05:05:38Z",
+      "updated_at": "2026-12-07T05:05:38Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth.md"
     }
   ],
   "edges": [
@@ -28306,6 +28355,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
+      "target": "human-in-the-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
+      "target": "feedback-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -28369,6 +28439,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems",
       "target": "raw-agent-handoff-protocols-4-patterns-for-multi-ai-systems"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
+      "target": "raw-agent-memory-poisoning-provenance-can-t-buy-truth"
     },
     {
       "type": "SUMMARIZES",
@@ -30868,6 +30943,16 @@
       "target": "context-signals-outrank-context-size",
       "why": "Note A builds on Note B's signal-over-size claim and adds concrete mechanisms, division of labor, and tuning details.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
+      "target": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
+      "target": "code-level-provenance-checks-catch-laundered-compaction-summaries"
     },
     {
       "type": "SYNTHESIZES",
@@ -34977,22 +35062,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
-      "target": "human-in-the-loop",
+      "source": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
+      "target": "agent-memory",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
-      "target": "eval-set",
+      "source": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
+      "target": "attack-success",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
-      "target": "feedback-loop",
+      "source": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
+      "target": "attack-success",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
