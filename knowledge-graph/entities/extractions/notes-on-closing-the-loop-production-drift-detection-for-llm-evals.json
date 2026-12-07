@@ -1,0 +1,129 @@
+{
+ "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ff62fb0ffebb290d",
+ "extracted_at": "2026-12-07T02:08:25-05:00",
+ "prompt_tokens": 1766,
+ "completion_tokens": 5480,
+ "reasoning_tokens": 4593,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 136.3,
+ "completion_tokens_all": 5480,
+ "entities": [
+  {
+   "name": "production monitoring",
+   "type": "Concept",
+   "quote": "Production monitoring is a different discipline from CI evals"
+  },
+  {
+   "name": "CI evals",
+   "type": "Concept",
+   "quote": "Production monitoring is a different discipline from CI evals"
+  },
+  {
+   "name": "stratified sample",
+   "type": "Method",
+   "quote": "Score live traffic with a stratified sample"
+  },
+  {
+   "name": "judge",
+   "type": "Method",
+   "quote": "the defence is to re-run the judge against the frozen human-labelled calibration set"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "watch Cohen's kappa move"
+  },
+  {
+   "name": "PSI",
+   "type": "Metric",
+   "quote": "Watch PSI on input features before scores drop"
+  },
+  {
+   "name": "CUSUM",
+   "type": "Method",
+   "quote": "a CUSUM chart flags a sustained shift earlier"
+  },
+  {
+   "name": "two-proportion significance test",
+   "type": "Method",
+   "quote": "A two-proportion significance test against a frozen baseline window"
+  },
+  {
+   "name": "golden set",
+   "type": "Dataset",
+   "quote": "real traffic diverges from the golden set"
+  },
+  {
+   "name": "human-labelled calibration set",
+   "type": "Dataset",
+   "quote": "re-run the judge against the frozen human-labelled calibration set"
+  },
+  {
+   "name": "claude-opus-4-5-20251101",
+   "type": "Tool",
+   "quote": "a model ID like claude-opus-4-5-20251101 names an exact dated snapshot"
+  },
+  {
+   "name": "undated alias",
+   "type": "Concept",
+   "quote": "while an undated alias resolves to the newest snapshot in the family"
+  }
+ ],
+ "relations": [
+  {
+   "source": "production monitoring",
+   "relation": "contrasts_with",
+   "target": "CI evals",
+   "quote": "Production monitoring is a different discipline from CI evals",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says production monitoring is a different discipline from CI evals."
+  },
+  {
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "quote": "the defence is to re-run the judge against the frozen human-labelled calibration set on a schedule and watch Cohen's kappa move",
+   "verifier": "supported",
+   "verifier_reason": "Quote says to watch Cohen's kappa move for the judge."
+  },
+  {
+   "source": "CUSUM",
+   "relation": "contrasts_with",
+   "target": "two-proportion significance test",
+   "quote": "A two-proportion significance test against a frozen baseline window with a pre-agreed threshold and minimum sample size beats reacting to every dip; a CUSUM chart flags a sustained shift earlier.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets the two-proportion test and CUSUM chart as alternatives."
+  },
+  {
+   "source": "claude-opus-4-5-20251101",
+   "relation": "contrasts_with",
+   "target": "undated alias",
+   "quote": "a model ID like claude-opus-4-5-20251101 names an exact dated snapshot while an undated alias resolves to the newest snapshot in the family",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts dated model ID with undated alias."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "judge",
+   "relation": "depends_on",
+   "target": "human-labelled calibration set",
+   "quote": "the defence is to re-run the judge against the frozen human-labelled calibration set on a schedule and watch Cohen's kappa move",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says judge is re-run against the calibration set, i.e. uses it, not depends_on."
+  }
+ ]
+}

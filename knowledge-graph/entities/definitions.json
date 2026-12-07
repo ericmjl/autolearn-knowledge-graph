@@ -9684,6 +9684,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state the deploy-time gate fails the build below a pass-rate bar and misses later slow leaks."
   },
+  "ci-evals": {
+   "evidence_quote": "CI catches regressions the team introduced; production monitoring catches regressions that happened to the team",
+   "generated_at": "2026-12-07T02:26:51-05:00",
+   "input_hash": "e991a255e33155f4",
+   "model": "inkling-2-mini",
+   "name": "CI evals",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-closing-the-loop-production-drift-detection-for-llm-evals"
+   ],
+   "text": "CI evals are checks that catch regressions the team introduced, distinct from production monitoring, which catches regressions that happen to the team.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states CI evals catch regressions the team introduced, distinct from production monitoring catching regressions that happened to the team."
+  },
   "ci-gate": {
    "evidence_quote": "CI gates enforce quality before release.",
    "generated_at": "2026-12-06T01:20:49-05:00",
@@ -10449,6 +10464,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage says a multi-agent system uses Claude Opus 4 as lead with Claude Sonnet 4 subagents."
+  },
+  "claude-opus-4-5-20251101": {
+   "evidence_quote": "a model ID like claude-opus-4-5-20251101 names an exact dated snapshot",
+   "generated_at": "2026-12-07T02:27:14-05:00",
+   "input_hash": "37dab5de6145dd8c",
+   "model": "inkling-2-mini",
+   "name": "claude-opus-4-5-20251101",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-closing-the-loop-production-drift-detection-for-llm-evals"
+   ],
+   "text": "claude-opus-4-5-20251101 is a model ID that names an exact dated snapshot of a model.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a model ID like this names an exact dated snapshot."
   },
   "claude-opus-4.5": {
    "evidence_quote": "misalignment rates run from 1.3% (Claude-Opus-4.5) to 71.4% (Gemini-3-Pro-Preview)",
@@ -11348,8 +11378,8 @@
   },
   "cohen-s-kappa": {
    "evidence_quote": "Calibrate the judge with Cohen's kappa, not raw agreement.",
-   "generated_at": "2026-12-06T15:31:00-05:00",
-   "input_hash": "4945fafd24182b91",
+   "generated_at": "2026-12-07T02:25:55-05:00",
+   "input_hash": "cbf8f14beb2ecbf0",
    "model": "inkling-2-mini",
    "name": "Cohen's kappa",
    "prompt_version": "d4",
@@ -11357,14 +11387,14 @@
     "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
     "claim-level-judges-need-repeated-re-validation-not-one-time-calibration",
     "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
+    "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
     "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow",
-    "notes-on-how-to-evaluate-an-ai-agent-before-production",
-    "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost"
+    "notes-on-how-to-evaluate-an-ai-agent-before-production"
    ],
-   "text": "Cohen's kappa is a chance-corrected agreement metric used to calibrate LLM judges against human labels, with low values flagging rubric revision and higher values supporting trust.",
+   "text": "Cohen's kappa is a chance-corrected agreement metric used to calibrate and monitor LLM judges against human labels, rather than raw agreement.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Cohen's kappa as chance-corrected agreement used to calibrate judges against human labels, with low values flagging rubric revision and higher values supporting trust."
+   "verifier_reason": "Passages repeatedly describe Cohen's kappa as a chance-corrected agreement measure used to calibrate/monitor LLM judges against human labels, not raw agreement."
   },
   "cold-start": {
    "evidence_quote": "a cold start costs conversation start plus warm-up",
@@ -15235,6 +15265,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage states easy-to-use customizable scanners let any developer with regex or LLM prompt skills update agent security guardrails."
+  },
+  "cusum": {
+   "evidence_quote": "a CUSUM chart flags a sustained shift earlier",
+   "generated_at": "2026-12-07T02:27:14-05:00",
+   "input_hash": "5540a8386b7af8ef",
+   "model": "inkling-2-mini",
+   "name": "CUSUM",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-closing-the-loop-production-drift-detection-for-llm-evals"
+   ],
+   "text": "CUSUM is a chart method that flags a sustained shift earlier.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a CUSUM chart flags a sustained shift earlier."
   },
   "cve": {
    "generated_at": "2026-12-04T14:12:39-05:00",
@@ -24491,6 +24536,21 @@
    "verdict": "rule_rejected",
    "verifier_reason": "rule: too short to be a definition (only gives a category); verifier: Passage places FrontierSWE among evals/benchmarks reporting model trial outcomes."
   },
+  "frozen-baseline": {
+   "evidence_quote": "stratified sampling of live traffic scored against a frozen baseline",
+   "generated_at": "2026-12-07T02:27:14-05:00",
+   "input_hash": "b4bb375ebaf9dd42",
+   "model": "inkling-2-mini",
+   "name": "frozen baseline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest"
+   ],
+   "text": "A frozen baseline is the reference against which stratified samples of live traffic are scored.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage says stratified live-traffic sampling is scored against a frozen baseline."
+  },
   "frozen-calibration-set": {
    "evidence_quote": "Label a frozen calibration set of agent transcripts with the same rubric CI will use",
    "generated_at": "2026-12-06T05:22:34-05:00",
@@ -24565,6 +24625,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe frozen holdouts as a structural guardrail/constraint that holds only when metered as a finite supply."
+  },
+  "frozen-human-labelled-calibration-set": {
+   "evidence_quote": "re-run the judge against the frozen human-labelled calibration set on a schedule and watch Cohen's kappa move",
+   "generated_at": "2026-12-07T02:27:14-05:00",
+   "input_hash": "a3f91f560774b64b",
+   "model": "inkling-2-mini",
+   "name": "frozen human-labelled calibration set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest"
+   ],
+   "text": "A frozen human-labelled calibration set is a set of human-labelled examples used to re-run a judge on a schedule and watch Cohen's kappa move.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage says re-run the judge against it on a schedule and watch Cohen's kappa move."
   },
   "frozen-judge": {
    "evidence_quote": "A frozen judge isolates application behavior",
@@ -24881,21 +24956,6 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states HaluGate reuses function-calling tool results as ground truth instead of calling another LLM as a judge."
-  },
-  "future-agi-guide": {
-   "evidence_quote": "The Future AGI guide supplies the cadence",
-   "generated_at": "2026-12-04T18:33:15-05:00",
-   "input_hash": "1b6c1eb83a594f86",
-   "model": "inkling-2-mini",
-   "name": "Future AGI guide",
-   "prompt_version": "d4",
-   "source_notes": [
-    "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest"
-   ],
-   "text": "Future AGI guide is a guide that supplies a cadence for LLM judges: monthly calibration over a human gold-set, Cohen's kappa tracked against a 0.6 bar, and quarterly refresh of the stalest entries.",
-   "type": "Paper",
-   "verdict": "supported",
-   "verifier_reason": "Passage states the guide supplies monthly calibration over a human gold-set, Cohen's kappa against 0.6, and quarterly refresh of stalest entries."
   },
   "future-commit-leakage": {
    "evidence_quote": "Future-commit leakage hides reference fixes inside coding-agent benchmarks",
@@ -26356,6 +26416,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "golden-set-coverage": {
+   "evidence_quote": "flags golden-set coverage aging while scores still look flat",
+   "generated_at": "2026-12-07T02:27:31-05:00",
+   "input_hash": "d10e812235030046",
+   "model": "inkling-2-mini",
+   "name": "golden-set coverage",
+   "prompt_version": "d4",
+   "source_notes": [
+    "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest"
+   ],
+   "text": "Golden-set coverage is how well live traffic still matches the frozen golden set; PSI on key input features flags when it ages while scores still look flat.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties PSI on key input features to flagging golden-set coverage aging while scores stay flat."
+  },
   "goldilocks-altitude": {
    "evidence_quote": "the sweet spot is specific enough to guide behavior yet flexible enough to give strong heuristics",
    "generated_at": "2026-12-05T02:36:58-05:00",
@@ -27745,21 +27820,20 @@
   },
   "gwet-s-ac2": {
    "evidence_quote": "Gwet's AC2 or Spearman and Kendall rank correlations track agreement better than Cohen's kappa or Krippendorff's alpha",
-   "generated_at": "2026-12-06T15:31:00-05:00",
-   "input_hash": "42b0322e394e601b",
+   "generated_at": "2026-12-07T02:26:26-05:00",
+   "input_hash": "252de56e97b29981",
    "model": "inkling-2-mini",
    "name": "Gwet's AC2",
    "prompt_version": "d4",
    "source_notes": [
     "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
-    "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
     "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co",
     "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943"
    ],
-   "text": "Gwet's AC2 is an agreement metric used to measure judge agreement on skewed production distributions, where it is more robust than Cohen's kappa or Krippendorff's alpha.",
+   "text": "Gwet's AC2 is a metric for agreement between judges that is more robust than Cohen's kappa or Krippendorff's alpha on skewed score distributions.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages state Gwet's AC2 tracks agreement better than Cohen's kappa or Krippendorff's alpha on skewed production distributions."
+   "verifier_reason": "Passages state Gwet's AC2 tracks agreement better than Cohen's kappa or Krippendorff's alpha on skewed score distributions."
   },
   "hackbench": {
    "evidence_quote": "HackBench, from Meta AI's RAM team, measures how well LLM monitors detect and localize reward hacking in full autoresearch trajectories.",
@@ -29937,21 +30011,6 @@
    "verdict": "supported",
    "verifier_reason": "Passage says human feedback rewards can be gamed, e.g. agent fooling human evaluator."
   },
-  "human-gold-set": {
-   "evidence_quote": "a monthly calibration run over a 200-to-500-trace human gold-set, Cohen's kappa tracked and alerted against a 0.6 bar",
-   "generated_at": "2026-12-04T18:35:17-05:00",
-   "input_hash": "3d884a89ace9ac7a",
-   "model": "inkling-2-mini",
-   "name": "human gold-set",
-   "prompt_version": "d4",
-   "source_notes": [
-    "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest"
-   ],
-   "text": "A human gold-set is a 200-to-500-trace set used for monthly calibration runs, with Cohen's kappa tracked against a 0.6 bar.",
-   "type": "Dataset",
-   "verdict": "supported",
-   "verifier_reason": "Passage directly states a 200-to-500-trace human gold-set used in monthly calibration runs, with Cohen's kappa tracked against a 0.6 bar."
-  },
   "human-in-the-loop-loop": {
    "evidence_quote": "a weekly human-in-the-loop loop that samples about 300 generated explanations",
    "generated_at": "2026-12-05T23:26:07-05:00",
@@ -29999,19 +30058,20 @@
   },
   "human-labeled-calibration-dataset": {
    "evidence_quote": "The authors estimate the judge's sensitivity and specificity from a small human-labeled calibration dataset",
-   "generated_at": "2026-12-05T23:26:39-05:00",
-   "input_hash": "48a49bbafa2a5062",
+   "generated_at": "2026-12-07T02:26:26-05:00",
+   "input_hash": "16d2c7402a4e8ace",
    "model": "inkling-2-mini",
    "name": "human-labeled calibration dataset",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
     "notes-on-how-to-correctly-report-llm-as-a-judge-evaluations",
     "statistical-calibration-corrects-error-rate-bias-but-not-authorship-bias"
    ],
-   "text": "A small human-labeled calibration dataset is used to estimate a judge's sensitivity and specificity, which are plugged into a correction to report calibrated scores with uncertainty.",
+   "text": "A human-labeled calibration dataset is a set of human-labeled examples used to estimate a judge's sensitivity and specificity and to re-check judge drift.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages state it estimates judge sensitivity/specificity, plugged into a correction to report calibrated scores with uncertainty."
+   "verifier_reason": "Passages say it is used to estimate judge sensitivity and specificity and to re-run the judge on schedule to watch drift."
   },
   "human-labeled-examples": {
    "evidence_quote": "validation against 50-100 human-labeled examples",
@@ -32691,23 +32751,23 @@
   },
   "judge": {
    "evidence_quote": "an LLM judge is a measurement instrument, not a reliable oracle",
-   "generated_at": "2026-12-05T22:16:58-05:00",
-   "input_hash": "647d558481f56f0d",
+   "generated_at": "2026-12-07T02:25:55-05:00",
+   "input_hash": "a6fb2d57662c715d",
    "model": "inkling-2-mini",
    "name": "judge",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-1-introduction",
     "notes-on-analyzing-ai-model-behavior-in-production",
+    "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
     "notes-on-verification-as-an-architectural-layer-for-llm-agents",
     "notes-on-who-watches-the-judge-calibrating-llm-as-a-judge",
-    "release-gates-consume-statistical-consistency-and-calibrated-judgment-not-one-green-run",
-    "semantic-gates-need-an-independent-calibrated-judge-not-the-actor-s-own-check"
+    "release-gates-consume-statistical-consistency-and-calibrated-judgment-not-one-green-run"
    ],
-   "text": "A judge is a component that evaluates or grades agent work, outputs, or trajectories, selecting candidates, gating results, or scoring outputs; it must be calibrated and independent of the actor it grades.",
+   "text": "A judge is an evaluator that scores model outputs or selects candidates, used to measure agreement with human labels; it is a measurement instrument, not a reliable oracle.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe judges as components that evaluate/grade agent work, select candidates, and must be calibrated and independent of the actor."
+   "verifier_reason": "Passages describe the judge as an evaluator that scores outputs/selects candidates, calibrated against human labels, a measurement instrument not a reliable oracle."
   },
   "judge-bench": {
    "evidence_quote": "JUDGE-BENCH across 20 NLP tasks and 11 judge models found the highest-valid-response models averaging only modest chance-corrected agreement",
@@ -32831,9 +32891,9 @@
    "verifier_reason": "Passage directly says to measure judge cost per interaction before choosing an eval stack."
   },
   "judge-drift": {
-   "evidence_quote": "the judge keeps returning plausible numbers while its distribution quietly decouples from human agreement",
-   "generated_at": "2026-12-06T13:42:42-05:00",
-   "input_hash": "b1454ac53f8a0050",
+   "evidence_quote": "Judge drift imitates product drift and needs paired replay.",
+   "generated_at": "2026-12-07T02:25:55-05:00",
+   "input_hash": "57b13d352607137f",
    "model": "inkling-2-mini",
    "name": "judge drift",
    "prompt_version": "d4",
@@ -32841,14 +32901,14 @@
     "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
     "frozen-replay-and-falling-human-agreement-catch-judge-drift-the-score-cannot-see",
     "judge-drift-is-caught-by-strategic-sampling-over-component-level-traces",
-    "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
     "notes-on-ai-evaluation-drift",
-    "notes-on-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring"
+    "notes-on-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring",
+    "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943"
    ],
-   "text": "Judge drift is a change in an LLM judge's scoring behavior, such as after provider model updates or prompt changes, that quietly decouples scores from human agreement while aggregate metrics still look fine.",
+   "text": "Judge drift is a change in a judge's scoring behavior over time, such as after provider updates or prompt changes, that can decouple it from human agreement while aggregate scores look stable.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe drift in judge scoring behavior after updates/prompt changes, decoupling scores from human agreement while aggregates look fine."
+   "verifier_reason": "Passages describe judge drift as scoring-behavior change after provider updates/prompt changes, decoupling from human agreement while aggregate scores look stable."
   },
   "judge-ensemble": {
    "evidence_quote": "run as a 2-3 judge ensemble drawn from different families for high-stakes calls",
@@ -34320,6 +34380,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists layered evaluation with distinct cadences among engineering practices for agent systems."
   },
+  "layered-filter": {
+   "evidence_quote": "The mechanism is a layered filter: stratified sampling of live traffic scored against a frozen baseline",
+   "generated_at": "2026-12-07T02:27:31-05:00",
+   "input_hash": "19edca8f7b177357",
+   "model": "inkling-2-mini",
+   "name": "layered filter",
+   "prompt_version": "d4",
+   "source_notes": [
+    "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest"
+   ],
+   "text": "A layered filter is a monitoring mechanism that scores stratified live-traffic samples against a frozen baseline, uses a statistical test to separate real regressions from sampling noise, and applies PSI on key input features to flag golden-set coverage aging.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines the layered filter with stratified sampling, statistical testing, and PSI."
+  },
   "layered-pipeline": {
    "evidence_quote": "passes every activation-probe hit through a layered pipeline",
    "generated_at": "2026-12-05T18:34:31-05:00",
@@ -35496,8 +35571,8 @@
   },
   "llm-as-a-judge": {
    "evidence_quote": "An LLM judge advises while deterministic checks decide.",
-   "generated_at": "2026-12-05T07:24:07-05:00",
-   "input_hash": "a97b923a19127a66",
+   "generated_at": "2026-12-07T02:25:55-05:00",
+   "input_hash": "32c4bbe34ea9b27e",
    "model": "inkling-2-mini",
    "name": "LLM-as-a-judge",
    "prompt_version": "d4",
@@ -35509,10 +35584,10 @@
     "claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context",
     "eval-suites-stay-honest-when-production-failures-feed-back-into-them"
    ],
-   "text": "LLM-as-a-judge is a method where a language model scores or labels outputs, used for subjective assessments, claim-level faithfulness and sampled evaluation scores, while deterministic checks decide final outcomes.",
+   "text": "LLM-as-a-judge is a method that uses an LLM to score or label outputs, such as claims or subjective assessments, while deterministic checks decide objective gates.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe LLM-as-a-judge as a method where a language model scores/labels outputs for subjective assessments, claim-level faithfulness and sampled eval scores, with deterministic checks deciding final outcomes."
+   "verifier_reason": "Passages describe LLM-as-a-judge as a method using an LLM to score/label outputs (claims, subjective assessments), with deterministic checks deciding objective gates."
   },
   "llm-as-a-judge-evaluations": {
    "evidence_quote": "A statistical framework for reporting LLM-as-a-judge evaluations",
@@ -39711,21 +39786,6 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage contrasts immediate re-calibration with waiting for the monthly cadence, implying it is the recurring schedule bypassed."
-  },
-  "monthly-calibration-run": {
-   "evidence_quote": "a monthly calibration run over a 200-to-500-trace human gold-set, Cohen's kappa tracked and alerted against a 0.6 bar",
-   "generated_at": "2026-12-04T18:36:53-05:00",
-   "input_hash": "098542272ff03055",
-   "model": "inkling-2-mini",
-   "name": "monthly calibration run",
-   "prompt_version": "d4",
-   "source_notes": [
-    "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest"
-   ],
-   "text": "A monthly calibration run is a check over a 200-to-500-trace human gold-set, with Cohen's kappa tracked and alerted against a 0.6 bar.",
-   "type": "Method",
-   "verdict": "supported",
-   "verifier_reason": "Passage describes a monthly run over a 200-to-500-trace human gold-set with Cohen's kappa alerted against 0.6."
   },
   "moonshot": {
    "evidence_quote": "Moonshot (Kimi models)",
@@ -45435,21 +45495,20 @@
    "verifier_reason": "Passages describe regressions after judge updates that are actually a different instrument/rubric, not real candidate regressions."
   },
   "phantom-win": {
-   "evidence_quote": "The failure mode that matters most is the phantom win",
-   "generated_at": "2026-12-06T17:21:03-05:00",
-   "input_hash": "d1599904c10606c3",
+   "evidence_quote": "A judge upgrade that raises scores gets treated as confirmation of a shipped prompt change; the team ships, and two months later user complaints spike on the behavior the judge stopped penalizing.",
+   "generated_at": "2026-12-07T02:26:51-05:00",
+   "input_hash": "e199c27f44f49faf",
    "model": "inkling-2-mini",
    "name": "phantom win",
    "prompt_version": "d4",
    "source_notes": [
-    "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
     "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co",
     "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943"
    ],
-   "text": "A phantom win is a failure mode in LLM-as-judge evaluation where a judge upgrade raises scores and is mistaken for a real improvement, so a change ships and user complaints surface later.",
+   "text": "A phantom win is a score increase after a judge update that looks like confirmation of a shipped change, causing the team to ship and later see user complaints on behavior the judge stopped penalizing.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define phantom win as judge upgrade raising scores, treated as real improvement, shipping, then user complaints later."
+   "verifier_reason": "Passages describe score increases after judge updates treated as confirmation, leading to shipment and later user complaints on penalized behavior."
   },
   "phase-i-benchmark": {
    "evidence_quote": "The Phase I benchmark holds roughly 900 human-labeled explanations",
@@ -47196,6 +47255,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states it is a 13.8K-example dataset that EARS applies a unanimous-agreement ensemble of curation judges to."
   },
+  "production-judges": {
+   "evidence_quote": "Production judges drift silently, and a launch-time calibration does not survive contact with real traffic.",
+   "generated_at": "2026-12-07T02:27:31-05:00",
+   "input_hash": "cb2aaf49a77bb35d",
+   "model": "inkling-2-mini",
+   "name": "Production judges",
+   "prompt_version": "d4",
+   "source_notes": [
+    "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest"
+   ],
+   "text": "Production judges are evaluation judges that drift silently in production, so a launch-time calibration does not survive contact with real traffic.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states production judges drift silently and launch-time calibration does not survive real traffic."
+  },
   "production-llm-behavior": {
    "evidence_quote": "production LLM behavior drifts through provider updates",
    "generated_at": "2026-12-05T17:36:49-05:00",
@@ -47287,20 +47361,21 @@
    "verifier_reason": "Passage says run the current production model against the set and sort failures."
   },
   "production-monitoring": {
-   "evidence_quote": "production monitoring monitors shape, not correctness, and pairs a small set of labelled canaries with eight unlabelled signals.",
-   "generated_at": "2026-12-06T08:19:30-05:00",
-   "input_hash": "db0f1524ed4da959",
+   "evidence_quote": "Production monitoring is a different discipline from CI evals",
+   "generated_at": "2026-12-07T02:26:26-05:00",
+   "input_hash": "8f8f160f0a885623",
    "model": "inkling-2-mini",
    "name": "production monitoring",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
     "notes-on-monitoring-rag-quality-in-production-rag-eval",
     "trajectory-level-evals-expose-the-misalignment-task-success-hides"
    ],
-   "text": "Production monitoring is the post-launch layer that extends evaluation past release, monitoring shape rather than correctness and pairing a small set of labelled canaries with unlabelled signals.",
+   "text": "Production monitoring is the discipline of watching live systems after launch to catch regressions that happened to the team, such as swapped models, shifted traffic or moved dependencies.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as post-launch, extending evaluation past release, monitoring shape not correctness, pairing labelled canaries with unlabelled signals."
+   "verifier_reason": "Passages define it as catching regressions that happened to the team (swapped model, shifted traffic, moved dependency), distinct from CI evals."
   },
   "production-prompts": {
    "evidence_quote": "replay the eval set daily or weekly against production prompts",
@@ -48348,6 +48423,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage places proxy routing in agent egress control and states it adds latency compounding across tool chains."
   },
+  "psi": {
+   "evidence_quote": "The Population Stability Index on features like query length, intent label distribution, or retrieved-document identity, with a 0.10-to-0.25 band, gives an early warning that golden-set coverage is ageing even while judge scores hold steady.",
+   "generated_at": "2026-12-07T02:26:51-05:00",
+   "input_hash": "d0a9eb5639883a32",
+   "model": "inkling-2-mini",
+   "name": "PSI",
+   "prompt_version": "d4",
+   "source_notes": [
+    "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
+    "notes-on-closing-the-loop-production-drift-detection-for-llm-evals"
+   ],
+   "text": "PSI is the Population Stability Index on input features, used to flag golden-set coverage aging and give early warning before judge scores drop.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages define PSI on input features as flagging golden-set coverage aging and giving early warning before scores drop."
+  },
   "public-agent-trajectories": {
    "evidence_quote": "public agent trajectories with 315,320 decoded reasoning blocks",
    "generated_at": "2026-12-04T15:26:40-05:00",
@@ -49071,21 +49162,6 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage defines it as the scaffold keeping inputs fixed for comparison, with drift alerting on length, tone, semantic distance, factual density."
-  },
-  "quarterly-refresh": {
-   "evidence_quote": "a quarterly refresh that replaces the stalest 100-to-200 entries with fresh production traces",
-   "generated_at": "2026-12-04T18:39:32-05:00",
-   "input_hash": "a93046d712c31cdb",
-   "model": "inkling-2-mini",
-   "name": "quarterly refresh",
-   "prompt_version": "d4",
-   "source_notes": [
-    "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest"
-   ],
-   "text": "A quarterly refresh is a cadence that replaces the stalest 100-to-200 gold-set entries with fresh production traces, so a judge tuned once is not reused next quarter as if the instrument had not changed.",
-   "type": "Method",
-   "verdict": "supported",
-   "verifier_reason": "Passage states it replaces stalest 100-to-200 entries with fresh production traces so a once-tuned judge is not reused next quarter."
   },
   "query": {
    "generated_at": "2026-12-05T07:49:57-05:00",
@@ -51723,23 +51799,23 @@
   },
   "regression-suite": {
    "evidence_quote": "a product-specific eval set is a continuously maintained regression suite for behavior",
-   "generated_at": "2026-12-05T17:27:07-05:00",
-   "input_hash": "5df79089fd0d0d5e",
+   "generated_at": "2026-12-07T02:26:26-05:00",
+   "input_hash": "5770b9a479268017",
    "model": "inkling-2-mini",
    "name": "regression suite",
    "prompt_version": "d4",
    "source_notes": [
     "eval-suites-stay-honest-when-production-failures-feed-back-into-them",
     "golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases",
+    "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
     "notes-on-demystifying-evals-for-ai-agents",
     "notes-on-how-to-build-agent-evals-from-traces",
-    "notes-on-llm-agent-evals-graders-metrics-and-release-gates",
-    "notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem"
+    "notes-on-llm-agent-evals-graders-metrics-and-release-gates"
    ],
-   "text": "A regression suite is a continuously maintained set of eval cases built from confirmed failures and stabilized behavior that checks whether an agent still handles tasks it used to.",
+   "text": "A regression suite is a continuously maintained set of eval cases built from confirmed failures and incidents, run to catch drift and block release.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as a continuously maintained set of eval cases built from confirmed failures/stabilized behavior that checks whether an agent still handles tasks it used to."
+   "verifier_reason": "Passages describe it as a continuously maintained set of eval cases built from confirmed failures/incidents, run to catch drift and block release."
   },
   "regression-tasks": {
    "evidence_quote": "Failed sessions, escalations, and anomalous trajectory lengths become new regression tasks",
@@ -58666,18 +58742,19 @@
   },
   "snapshot-id": {
    "evidence_quote": "Pin the baseline judge by snapshot ID.",
-   "generated_at": "2026-12-06T15:33:06-05:00",
-   "input_hash": "e0c860fd91b0aabc",
+   "generated_at": "2026-12-07T02:26:51-05:00",
+   "input_hash": "462b17378dde2b30",
    "model": "inkling-2-mini",
    "name": "snapshot ID",
    "prompt_version": "d4",
    "source_notes": [
+    "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
     "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943"
    ],
-   "text": "A snapshot ID is the identifier used to pin a baseline judge and record the judge's model ID with snapshot date, temperature, system prompt hash and rubric version.",
+   "text": "A snapshot ID is the exact dated identifier for a judge model snapshot, pinned and logged with production scores and eval runs so the judge can be identified.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage says pin baseline judge by snapshot ID and record model ID, snapshot date, temperature, system prompt hash, rubric version."
+   "verifier_reason": "Passages say to pin/log the judge's exact snapshot ID with production scores and record model ID with snapshot date in eval runs."
   },
   "snowflake-cortex": {
    "evidence_quote": "warehouse-native AI functions (Snowflake Cortex, BigQuery Vertex AI, Databricks AI Functions)",
@@ -60762,6 +60839,36 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage directly describes it as spending evidence where decisions are made, addressing rare high-impact slices with too few cases."
+  },
+  "stratified-sample": {
+   "evidence_quote": "Score live traffic with a stratified sample",
+   "generated_at": "2026-12-07T02:27:31-05:00",
+   "input_hash": "5b2da72cec047abe",
+   "model": "inkling-2-mini",
+   "name": "stratified sample",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-closing-the-loop-production-drift-detection-for-llm-evals"
+   ],
+   "text": "A stratified sample is a way to score live traffic by over-sampling new intents, low-confidence outputs, retries, escalations and recently changed code paths, and judging every turn for low-volume or high-stakes flows.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes scoring live traffic via stratified sampling with over-sampling and full-turn judging for low-volume/high-stakes flows."
+  },
+  "stratified-sampling": {
+   "evidence_quote": "stratified sampling of live traffic scored against a frozen baseline",
+   "generated_at": "2026-12-07T02:27:52-05:00",
+   "input_hash": "1e561f0d25790c06",
+   "model": "inkling-2-mini",
+   "name": "stratified sampling",
+   "prompt_version": "d4",
+   "source_notes": [
+    "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest"
+   ],
+   "text": "Stratified sampling is a method that samples live traffic for scoring against a frozen baseline.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states stratified sampling of live traffic scored against a frozen baseline."
   },
   "stratified-search": {
    "generated_at": "2026-12-06T00:35:13-05:00",
@@ -66214,6 +66321,36 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passage only reports tune/eval scores and that it is a tune-time signal; it does not define what the judge is."
   },
+  "two-proportion-significance-test": {
+   "evidence_quote": "A two-proportion significance test against a frozen baseline window with a pre-agreed threshold and minimum sample size",
+   "generated_at": "2026-12-07T02:27:52-05:00",
+   "input_hash": "a2ae727500486704",
+   "model": "inkling-2-mini",
+   "name": "two-proportion significance test",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-closing-the-loop-production-drift-detection-for-llm-evals"
+   ],
+   "text": "A two-proportion significance test is a method for testing regressions against a frozen baseline window with a pre-agreed threshold and minimum sample size.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes testing regressions against a frozen baseline window with pre-agreed threshold and minimum sample size."
+  },
+  "two-proportion-test": {
+   "evidence_quote": "PSI and the two-proportion test decide when to look",
+   "generated_at": "2026-12-07T02:27:52-05:00",
+   "input_hash": "bee8c2f55a541643",
+   "model": "inkling-2-mini",
+   "name": "two-proportion test",
+   "prompt_version": "d4",
+   "source_notes": [
+    "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest"
+   ],
+   "text": "The two-proportion test is a method that, together with PSI, decides when to look.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says PSI and the two-proportion test decide when to look."
+  },
   "two-proportion-z-test": {
    "evidence_quote": "two-proportion z-test for rates",
    "generated_at": "2026-12-05T09:24:21-05:00",
@@ -66659,6 +66796,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define uncertainty as lacking sufficient information for a reliable response, with models generating answers anyway absent specific training."
+  },
+  "undated-alias": {
+   "evidence_quote": "an undated alias resolves to the newest snapshot in the family",
+   "generated_at": "2026-12-07T02:27:52-05:00",
+   "input_hash": "f4e07deb068999bb",
+   "model": "inkling-2-mini",
+   "name": "undated alias",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-closing-the-loop-production-drift-detection-for-llm-evals"
+   ],
+   "text": "An undated alias is a model identifier that resolves to the newest snapshot in the family, unlike a dated model ID that names an exact snapshot.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts dated model ID naming an exact snapshot with undated alias resolving to newest snapshot."
   },
   "undershooting": {
    "evidence_quote": "tokens spent below expected minus a threshold is UNDERSHOOTING",
@@ -70016,5 +70168,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-07T01:24:14-05:00"
+ "updated_at": "2026-12-07T02:28:12-05:00"
 }

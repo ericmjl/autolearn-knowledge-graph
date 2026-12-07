@@ -3,126 +3,135 @@
  "kind": "evergreen",
  "prompt_version": "e3",
  "model": "inkling-2-mini",
- "mode": "whole",
- "note_sha": "cbaeca39c0bcbba4",
- "extracted_at": "2026-12-04T17:40:12-05:00",
- "prompt_tokens": 1779,
- "completion_tokens": 4059,
- "reasoning_tokens": 3266,
- "finish_reason": "stop",
- "attempts": 2,
- "seconds": 424.6,
- "completion_tokens_all": 16059,
+ "mode": "chunked",
+ "note_sha": "54fd6dc3422e7f23",
+ "extracted_at": "2026-12-07T02:15:37-05:00",
+ "seconds": 559.3,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 17237,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
  "entities": [
   {
-   "name": "LLM judge",
+   "name": "Production judges",
    "type": "Concept",
-   "quote": "an LLM judge drifts on its own clock independently of the candidate clock"
+   "quote": "Production judges drift silently, and a launch-time calibration does not survive contact with real traffic."
   },
   {
-   "name": "judge drift",
-   "type": "Concept",
-   "quote": "judge drift is directional rather than zero-mean noise"
+   "name": "layered filter",
+   "type": "Method",
+   "quote": "The mechanism is a layered filter: stratified sampling of live traffic scored against a frozen baseline"
   },
   {
-   "name": "phantom win",
-   "type": "Concept",
-   "quote": "The failure mode that matters most is the phantom win"
+   "name": "stratified sampling",
+   "type": "Method",
+   "quote": "The mechanism is a layered filter: stratified sampling of live traffic scored against a frozen baseline"
   },
   {
-   "name": "Future AGI guide",
-   "type": "Paper",
-   "quote": "The Future AGI guide supplies the cadence"
-  },
-  {
-   "name": "human gold-set",
+   "name": "frozen baseline",
    "type": "Dataset",
-   "quote": "a 200-to-500-trace human gold-set"
+   "quote": "stratified sampling of live traffic scored against a frozen baseline"
+  },
+  {
+   "name": "PSI",
+   "type": "Metric",
+   "quote": "PSI on key input features that flags golden-set coverage aging while scores still look flat"
+  },
+  {
+   "name": "golden-set coverage",
+   "type": "Concept",
+   "quote": "PSI on key input features that flags golden-set coverage aging while scores still look flat"
   },
   {
    "name": "Cohen's kappa",
    "type": "Metric",
-   "quote": "Cohen's kappa tracked and alerted against a 0.6 bar"
+   "quote": "watch Cohen's kappa move"
   },
   {
-   "name": "Gwet's AC2",
-   "type": "Metric",
-   "quote": "Agreement should use Gwet's AC2 or Spearman and Kendall rank correlations"
+   "name": "frozen human-labelled calibration set",
+   "type": "Dataset",
+   "quote": "re-run the judge against the frozen human-labelled calibration set on a schedule and watch Cohen's kappa move"
   },
   {
-   "name": "monthly calibration run",
+   "name": "two-proportion test",
    "type": "Method",
-   "quote": "a monthly calibration run over a 200-to-500-trace human gold-set"
+   "quote": "PSI and the two-proportion test decide when to look"
   },
   {
-   "name": "quarterly refresh",
+   "name": "snapshot ID",
+   "type": "Concept",
+   "quote": "pin and log the judge model's exact snapshot ID with every production score"
+  },
+  {
+   "name": "regression suite",
+   "type": "Tool",
+   "quote": "confirmed production failures promote into the regression suite"
+  },
+  {
+   "name": "LLM-as-Judge",
    "type": "Method",
-   "quote": "a quarterly refresh that replaces the stalest 100-to-200 entries"
+   "quote": "LLM-as-Judge Best Practices in 2026: Calibration, Bias, and Cost"
   }
  ],
  "relations": [
   {
-   "source": "monthly calibration run",
-   "relation": "uses",
-   "target": "human gold-set",
-   "quote": "a monthly calibration run over a 200-to-500-trace human gold-set",
+   "source": "stratified sampling",
+   "relation": "part_of",
+   "target": "layered filter",
+   "quote": "The mechanism is a layered filter: stratified sampling of live traffic scored against a frozen baseline",
    "verifier": "supported",
-   "verifier_reason": "Quote says the run is over a human gold-set, indicating it uses it.",
-   "quarantined": true,
-   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+   "verifier_reason": "Quote defines layered filter as stratified sampling of live traffic."
   },
   {
-   "source": "monthly calibration run",
+   "source": "golden-set coverage",
    "relation": "measured_by",
-   "target": "Cohen's kappa",
-   "quote": "a monthly calibration run over a 200-to-500-trace human gold-set, Cohen's kappa tracked and alerted against a 0.6 bar",
+   "target": "PSI",
+   "quote": "PSI on key input features that flags golden-set coverage aging while scores still look flat",
    "verifier": "supported",
-   "verifier_reason": "Quote says Cohen's kappa is tracked and alerted against a bar for the run."
-  },
-  {
-   "source": "Gwet's AC2",
-   "relation": "contrasts_with",
-   "target": "Cohen's kappa",
-   "quote": "Agreement should use Gwet's AC2 or Spearman and Kendall rank correlations, not Cohen's kappa or Krippendorff's alpha",
-   "verifier": "supported",
-   "verifier_reason": "Quote contrasts Gwet's AC2 with Cohen's kappa via \"not Cohen's kappa\"."
+   "verifier_reason": "PSI flags golden-set coverage aging, indicating coverage is measured by PSI."
   }
  ],
  "dropped": [
   {
    "kind": "entity",
    "item": {
-    "name": "snapshot pinning",
-    "type": "Method",
-    "quote": "pin judges by snapshot ID, not alias"
+    "name": "recalibration trigger",
+    "type": "Concept",
+    "quote": "any change in judge model, prompt, or product triggers a fresh human-labeled sample and a re-check"
    },
    "reason": "quote does not name the entity"
-  },
-  {
-   "kind": "entity",
-   "item": {
-    "name": "weekly independent-judge re-check",
-    "type": "Method",
-    "quote": "run a different-family or different-provider judge over a fixed stratified sample weekly"
-   },
-   "reason": "quote does not name the entity"
-  },
-  {
-   "kind": "relation",
-   "item": {
-    "source": "monthly calibration run",
-    "relation": "proposed_by",
-    "target": "Future AGI guide",
-    "quote": "The Future AGI guide supplies the cadence: a monthly calibration run over a 200-to-500-trace human gold-set"
-   },
-   "reason": "proposed_by target is Paper"
   }
  ],
  "direction_flipped": [],
  "retyped": [],
  "raw_counts": {
-  "entities": 11,
-  "relations": 4
+  "entities": 13,
+  "relations": 5
  },
- "rejected_by_verifier": []
+ "rejected_by_verifier": [
+  {
+   "source": "stratified sampling",
+   "relation": "uses",
+   "target": "frozen baseline",
+   "quote": "stratified sampling of live traffic scored against a frozen baseline",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says sampling is scored against baseline, not that it uses it."
+  },
+  {
+   "source": "frozen human-labelled calibration set",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "quote": "re-run the judge against the frozen human-labelled calibration set on a schedule and watch Cohen's kappa move",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions calibration set and Cohen's kappa but does not measure set by kappa."
+  },
+  {
+   "source": "PSI",
+   "relation": "contrasts_with",
+   "target": "two-proportion test",
+   "quote": "PSI and the two-proportion test decide when to look",
+   "verifier": "co_mention",
+   "verifier_reason": "Both are named together as deciding when to look; no contrast asserted."
+  }
+ ]
 }

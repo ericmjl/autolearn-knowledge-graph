@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1070,
+ "completion_tokens": 860,
+ "reasoning_tokens": 648,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.1,
+ "completion_tokens_all": 860,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "production monitoring",
+   "relation": "contrasts_with",
+   "target": "CI evals",
+   "verdict": "supported",
+   "reason": "Quote explicitly says production monitoring is a different discipline from CI evals."
+  },
+  {
+   "id": 1,
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Quote says to watch Cohen's kappa move for the judge."
+  },
+  {
+   "id": 2,
+   "source": "judge",
+   "relation": "depends_on",
+   "target": "human-labelled calibration set",
+   "verdict": "wrong_type",
+   "reason": "Quote says judge is re-run against the calibration set, i.e. uses it, not depends_on."
+  },
+  {
+   "id": 3,
+   "source": "CUSUM",
+   "relation": "contrasts_with",
+   "target": "two-proportion significance test",
+   "verdict": "supported",
+   "reason": "Quote sets the two-proportion test and CUSUM chart as alternatives."
+  },
+  {
+   "id": 4,
+   "source": "claude-opus-4-5-20251101",
+   "relation": "contrasts_with",
+   "target": "undated alias",
+   "verdict": "supported",
+   "reason": "Quote contrasts dated model ID with undated alias."
+  }
+ ]
+}

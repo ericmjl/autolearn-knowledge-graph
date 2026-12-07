@@ -1,38 +1,54 @@
 {
  "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
  "verifier_version": "v2",
- "candidates": 3,
- "prompt_tokens": 968,
- "completion_tokens": 900,
- "reasoning_tokens": 753,
+ "candidates": 5,
+ "prompt_tokens": 999,
+ "completion_tokens": 1122,
+ "reasoning_tokens": 906,
  "finish_reason": "stop",
  "attempts": 1,
- "seconds": 32.9,
- "completion_tokens_all": 900,
+ "seconds": 19.9,
+ "completion_tokens_all": 1122,
  "judgments": [
   {
    "id": 0,
-   "source": "monthly calibration run",
-   "relation": "uses",
-   "target": "human gold-set",
+   "source": "stratified sampling",
+   "relation": "part_of",
+   "target": "layered filter",
    "verdict": "supported",
-   "reason": "Quote says the run is over a human gold-set, indicating it uses it."
+   "reason": "Quote defines layered filter as stratified sampling of live traffic."
   },
   {
    "id": 1,
-   "source": "monthly calibration run",
-   "relation": "measured_by",
-   "target": "Cohen's kappa",
-   "verdict": "supported",
-   "reason": "Quote says Cohen's kappa is tracked and alerted against a bar for the run."
+   "source": "stratified sampling",
+   "relation": "uses",
+   "target": "frozen baseline",
+   "verdict": "wrong_type",
+   "reason": "Quote says sampling is scored against baseline, not that it uses it."
   },
   {
    "id": 2,
-   "source": "Gwet's AC2",
-   "relation": "contrasts_with",
-   "target": "Cohen's kappa",
+   "source": "golden-set coverage",
+   "relation": "measured_by",
+   "target": "PSI",
    "verdict": "supported",
-   "reason": "Quote contrasts Gwet's AC2 with Cohen's kappa via \"not Cohen's kappa\"."
+   "reason": "PSI flags golden-set coverage aging, indicating coverage is measured by PSI."
+  },
+  {
+   "id": 3,
+   "source": "frozen human-labelled calibration set",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "verdict": "co_mention",
+   "reason": "Quote mentions calibration set and Cohen's kappa but does not measure set by kappa."
+  },
+  {
+   "id": 4,
+   "source": "PSI",
+   "relation": "contrasts_with",
+   "target": "two-proportion test",
+   "verdict": "co_mention",
+   "reason": "Both are named together as deciding when to look; no contrast asserted."
   }
  ]
 }

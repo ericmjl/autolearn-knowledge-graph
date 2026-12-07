@@ -6,7 +6,7 @@
   "type": "Concept",
   "quote": "A blind check needs the conclusion absent from its reachable surface",
   "id": "blind-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
@@ -15,7 +15,7 @@
   "type": "Concept",
   "quote": "Independence is a property of the reachable surface, not of the prompt, the model class, or the harness.",
   "id": "reachable-surface",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
@@ -24,7 +24,7 @@
   "type": "Method",
   "quote": "The fix is a checklist, not a promise",
   "id": "checklist",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
@@ -33,7 +33,7 @@
   "type": "Concept",
   "quote": "The fix is a checklist, not a promise",
   "id": "promise",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
@@ -42,7 +42,7 @@
   "type": "Concept",
   "quote": "Independence is a property of the reachable surface, not of the prompt, the model class, or the harness.",
   "id": "independence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
@@ -51,7 +51,7 @@
   "type": "Concept",
   "quote": "Independence is a property of the reachable surface, not of the prompt, the model class, or the harness.",
   "id": "prompt",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
@@ -60,7 +60,7 @@
   "type": "Method",
   "quote": "Pure API calls that receive nothing but a prompt string are exempt, because that surface is the string.",
   "id": "pure-api-calls",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic",
@@ -15131,82 +15131,109 @@
  {
   "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
   "kind": "evergreen",
-  "surface": "LLM judge",
+  "surface": "Production judges",
   "type": "Concept",
-  "quote": "an LLM judge drifts on its own clock independently of the candidate clock",
-  "id": "llm-as-a-judge",
-  "how": "alias"
+  "quote": "Production judges drift silently, and a launch-time calibration does not survive contact with real traffic.",
+  "id": "production-judges",
+  "how": "new"
  },
  {
   "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
   "kind": "evergreen",
-  "surface": "judge drift",
-  "type": "Concept",
-  "quote": "judge drift is directional rather than zero-mean noise",
-  "id": "judge-drift",
-  "how": "alias"
+  "surface": "layered filter",
+  "type": "Method",
+  "quote": "The mechanism is a layered filter: stratified sampling of live traffic scored against a frozen baseline",
+  "id": "layered-filter",
+  "how": "new"
  },
  {
   "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
   "kind": "evergreen",
-  "surface": "phantom win",
-  "type": "Concept",
-  "quote": "The failure mode that matters most is the phantom win",
-  "id": "phantom-win",
-  "how": "alias"
+  "surface": "stratified sampling",
+  "type": "Method",
+  "quote": "The mechanism is a layered filter: stratified sampling of live traffic scored against a frozen baseline",
+  "id": "stratified-sampling",
+  "how": "new"
  },
  {
   "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
   "kind": "evergreen",
-  "surface": "Future AGI guide",
-  "type": "Paper",
-  "quote": "The Future AGI guide supplies the cadence",
-  "id": "future-agi-guide",
-  "how": "alias"
- },
- {
-  "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
-  "kind": "evergreen",
-  "surface": "human gold-set",
+  "surface": "frozen baseline",
   "type": "Dataset",
-  "quote": "a 200-to-500-trace human gold-set",
-  "id": "human-gold-set",
-  "how": "alias"
+  "quote": "stratified sampling of live traffic scored against a frozen baseline",
+  "id": "frozen-baseline",
+  "how": "new"
+ },
+ {
+  "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
+  "kind": "evergreen",
+  "surface": "PSI",
+  "type": "Metric",
+  "quote": "PSI on key input features that flags golden-set coverage aging while scores still look flat",
+  "id": "psi",
+  "how": "new"
+ },
+ {
+  "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
+  "kind": "evergreen",
+  "surface": "golden-set coverage",
+  "type": "Concept",
+  "quote": "PSI on key input features that flags golden-set coverage aging while scores still look flat",
+  "id": "golden-set-coverage",
+  "how": "new"
  },
  {
   "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
   "kind": "evergreen",
   "surface": "Cohen's kappa",
   "type": "Metric",
-  "quote": "Cohen's kappa tracked and alerted against a 0.6 bar",
+  "quote": "watch Cohen's kappa move",
   "id": "cohen-s-kappa",
   "how": "alias"
  },
  {
   "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
   "kind": "evergreen",
-  "surface": "Gwet's AC2",
-  "type": "Metric",
-  "quote": "Agreement should use Gwet's AC2 or Spearman and Kendall rank correlations",
-  "id": "gwet-s-ac2",
+  "surface": "frozen human-labelled calibration set",
+  "type": "Dataset",
+  "quote": "re-run the judge against the frozen human-labelled calibration set on a schedule and watch Cohen's kappa move",
+  "id": "frozen-human-labelled-calibration-set",
+  "how": "new"
+ },
+ {
+  "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
+  "kind": "evergreen",
+  "surface": "two-proportion test",
+  "type": "Method",
+  "quote": "PSI and the two-proportion test decide when to look",
+  "id": "two-proportion-test",
+  "how": "new"
+ },
+ {
+  "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
+  "kind": "evergreen",
+  "surface": "snapshot ID",
+  "type": "Concept",
+  "quote": "pin and log the judge model's exact snapshot ID with every production score",
+  "id": "snapshot-id",
   "how": "alias"
  },
  {
   "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
   "kind": "evergreen",
-  "surface": "monthly calibration run",
-  "type": "Method",
-  "quote": "a monthly calibration run over a 200-to-500-trace human gold-set",
-  "id": "monthly-calibration-run",
+  "surface": "regression suite",
+  "type": "Tool",
+  "quote": "confirmed production failures promote into the regression suite",
+  "id": "regression-suite",
   "how": "alias"
  },
  {
   "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
   "kind": "evergreen",
-  "surface": "quarterly refresh",
+  "surface": "LLM-as-Judge",
   "type": "Method",
-  "quote": "a quarterly refresh that replaces the stalest 100-to-200 entries",
-  "id": "quarterly-refresh",
+  "quote": "LLM-as-Judge Best Practices in 2026: Calibration, Bias, and Cost",
+  "id": "llm-as-a-judge",
   "how": "alias"
  },
  {
@@ -19896,7 +19923,7 @@
   "type": "Concept",
   "quote": "An empty prompt is not a blind review for a tooled agent.",
   "id": "empty-prompt",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-an-empty-prompt-is-not-a-blind-review",
@@ -19905,7 +19932,7 @@
   "type": "Concept",
   "quote": "An empty prompt is not a blind review for a tooled agent.",
   "id": "blind-review",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-an-empty-prompt-is-not-a-blind-review",
@@ -19914,7 +19941,7 @@
   "type": "Concept",
   "quote": "Blindness is defined by the reviewer's reachable surface.",
   "id": "blindness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-an-empty-prompt-is-not-a-blind-review",
@@ -19932,7 +19959,7 @@
   "type": "Concept",
   "quote": "adversarial review stages inside an agent harness",
   "id": "adversarial-review",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-an-empty-prompt-is-not-a-blind-review",
@@ -19941,7 +19968,7 @@
   "type": "Tool",
   "quote": "adversarial review stages inside an agent harness",
   "id": "agent-harness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-an-empty-prompt-is-not-a-blind-review",
@@ -19950,7 +19977,7 @@
   "type": "Concept",
   "quote": "the adversarial agent's own file-and-grep mission swept the directory tree",
   "id": "adversarial-agent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-an-empty-prompt-is-not-a-blind-review",
@@ -19959,7 +19986,7 @@
   "type": "Method",
   "quote": "the adversarial agent's own file-and-grep mission swept the directory tree",
   "id": "file-and-grep-mission",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-an-empty-prompt-is-not-a-blind-review",
@@ -19977,7 +20004,7 @@
   "type": "Concept",
   "quote": "the sequencing control is to write the conclusion after the review finishes",
   "id": "conclusion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-an-empty-prompt-is-not-a-blind-review",
@@ -19986,7 +20013,7 @@
   "type": "Method",
   "quote": "the sequencing control is to write the conclusion after the review finishes",
   "id": "sequencing-control",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-analyzing-ai-model-behavior-in-production",
@@ -23335,6 +23362,114 @@
   "quote": "Lite-80 approximates full-350 at roughly a quarter of the cost.",
   "id": "lite-80",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+  "kind": "source-note",
+  "surface": "production monitoring",
+  "type": "Concept",
+  "quote": "Production monitoring is a different discipline from CI evals",
+  "id": "production-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+  "kind": "source-note",
+  "surface": "CI evals",
+  "type": "Concept",
+  "quote": "Production monitoring is a different discipline from CI evals",
+  "id": "ci-evals",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+  "kind": "source-note",
+  "surface": "stratified sample",
+  "type": "Method",
+  "quote": "Score live traffic with a stratified sample",
+  "id": "stratified-sample",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+  "kind": "source-note",
+  "surface": "judge",
+  "type": "Method",
+  "quote": "the defence is to re-run the judge against the frozen human-labelled calibration set",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+  "kind": "source-note",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "watch Cohen's kappa move",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+  "kind": "source-note",
+  "surface": "PSI",
+  "type": "Metric",
+  "quote": "Watch PSI on input features before scores drop",
+  "id": "psi",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+  "kind": "source-note",
+  "surface": "CUSUM",
+  "type": "Method",
+  "quote": "a CUSUM chart flags a sustained shift earlier",
+  "id": "cusum",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+  "kind": "source-note",
+  "surface": "two-proportion significance test",
+  "type": "Method",
+  "quote": "A two-proportion significance test against a frozen baseline window",
+  "id": "two-proportion-significance-test",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+  "kind": "source-note",
+  "surface": "golden set",
+  "type": "Dataset",
+  "quote": "real traffic diverges from the golden set",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+  "kind": "source-note",
+  "surface": "human-labelled calibration set",
+  "type": "Dataset",
+  "quote": "re-run the judge against the frozen human-labelled calibration set",
+  "id": "human-labeled-calibration-dataset",
+  "how": "auto-merge string=0.98 cos=0.93"
+ },
+ {
+  "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+  "kind": "source-note",
+  "surface": "claude-opus-4-5-20251101",
+  "type": "Tool",
+  "quote": "a model ID like claude-opus-4-5-20251101 names an exact dated snapshot",
+  "id": "claude-opus-4-5-20251101",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+  "kind": "source-note",
+  "surface": "undated alias",
+  "type": "Concept",
+  "quote": "while an undated alias resolves to the newest snapshot in the family",
+  "id": "undated-alias",
+  "how": "new"
  },
  {
   "note": "notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where",

@@ -120,7 +120,8 @@
     "LLM-as-judge",
     "LLM judges",
     "LLM judge",
-    "LLM-as-judge pipeline"
+    "LLM-as-judge pipeline",
+    "LLM-as-Judge"
    ],
    "status": "reviewed",
    "review": "Eric approved merge 2026-12-04; canonical name is LLM-as-a-judge"
@@ -8606,33 +8607,9 @@
    ],
    "status": "auto"
   },
-  "future-agi-guide": {
-   "name": "Future AGI guide",
-   "type": "Paper",
-   "aliases": [],
-   "status": "auto"
-  },
-  "human-gold-set": {
-   "name": "human gold-set",
-   "type": "Dataset",
-   "aliases": [],
-   "status": "auto"
-  },
   "gwet-s-ac2": {
    "name": "Gwet's AC2",
    "type": "Metric",
-   "aliases": [],
-   "status": "auto"
-  },
-  "monthly-calibration-run": {
-   "name": "monthly calibration run",
-   "type": "Method",
-   "aliases": [],
-   "status": "auto"
-  },
-  "quarterly-refresh": {
-   "name": "quarterly refresh",
-   "type": "Method",
    "aliases": [],
    "status": "auto"
   },
@@ -15065,7 +15042,8 @@
    "name": "human-labeled calibration dataset",
    "type": "Dataset",
    "aliases": [
-    "human-labeled calibration set"
+    "human-labeled calibration set",
+    "human-labelled calibration set"
    ],
    "status": "auto"
   },
@@ -27768,6 +27746,90 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "production-judges": {
+   "name": "Production judges",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "layered-filter": {
+   "name": "layered filter",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stratified-sampling": {
+   "name": "stratified sampling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-baseline": {
+   "name": "frozen baseline",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "psi": {
+   "name": "PSI",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "golden-set-coverage": {
+   "name": "golden-set coverage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-human-labelled-calibration-set": {
+   "name": "frozen human-labelled calibration set",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-proportion-test": {
+   "name": "two-proportion test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ci-evals": {
+   "name": "CI evals",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stratified-sample": {
+   "name": "stratified sample",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cusum": {
+   "name": "CUSUM",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-proportion-significance-test": {
+   "name": "two-proportion significance test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "claude-opus-4-5-20251101": {
+   "name": "claude-opus-4-5-20251101",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "undated-alias": {
+   "name": "undated alias",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -39143,6 +39205,96 @@
    "string": 0.759,
    "cosine": 0.807,
    "note": "notes-on-an-empty-prompt-is-not-a-blind-review",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Production judges",
+   "b": "production logs",
+   "b_id": "production-logs",
+   "string": 0.8,
+   "cosine": 0.672,
+   "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "stratified sampling",
+   "b": "stratified split",
+   "b_id": "stratified-split",
+   "string": 0.857,
+   "cosine": 0.82,
+   "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "PSI",
+   "b": "pi",
+   "b_id": "pi",
+   "string": 0.8,
+   "cosine": 0.819,
+   "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "frozen human-labelled calibration set",
+   "b": "human-labeled calibration dataset",
+   "b_id": "human-labeled-calibration-dataset",
+   "string": 0.879,
+   "cosine": 0.862,
+   "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "two-proportion test",
+   "b": "two-proportion z-test",
+   "b_id": "two-proportion-z-test",
+   "string": 0.95,
+   "cosine": 0.91,
+   "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CI evals",
+   "b": "CI eval gate",
+   "b_id": "ci-eval-gate",
+   "string": 0.737,
+   "cosine": 0.866,
+   "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "stratified sample",
+   "b": "stratified sampling",
+   "b_id": "stratified-sampling",
+   "string": 0.889,
+   "cosine": 0.938,
+   "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "two-proportion significance test",
+   "b": "two-proportion z-test",
+   "b_id": "two-proportion-z-test",
+   "string": 0.755,
+   "cosine": 0.88,
+   "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "claude-opus-4-5-20251101",
+   "b": "claude-haiku-4-5-20251001",
+   "b_id": "claude-haiku-4-5-20251001",
+   "string": 0.816,
+   "cosine": 0.799,
+   "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
