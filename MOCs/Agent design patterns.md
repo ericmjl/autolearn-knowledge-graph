@@ -49,6 +49,7 @@
 - [[notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga|Harness Engineering Through Configuration: What VAKRA Taught CUGA]]
 - [[notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them|Multi-agent coordination patterns: Five approaches and when to use them]]
 - [[notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark|Why Your Multi-Agent AI System Keeps Failing (And What the Research Actually Says) — Mark Laursen]]
+- [[notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue|Multi-Agent Systems: When Coordination Helps, When It Hurts, and When It Goes Rogue | IdeaBosque.com]]
 
 ## Notes
 
@@ -78,6 +79,7 @@
 - [[asi-dimension-weights-must-be-tuned-per-system-not-treated-as-a-universal-score|ASI dimension weights must be tuned per system, not treated as a universal score]]
 - [[multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single|Multi-agent wins when context pollution, parallelism, or specialization constrains a single agent]]
 - [[coordination-pays-only-below-the-45-saturation-line|Coordination pays only below the 45% saturation line]]
+- [[focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain|Focused decomposition pays off only while measured coordination stays below the gain]]
 
 ## Open questions
 
