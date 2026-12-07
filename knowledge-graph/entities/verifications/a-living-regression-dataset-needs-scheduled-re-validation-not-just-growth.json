@@ -1,0 +1,30 @@
+{
+ "note": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 928,
+ "completion_tokens": 456,
+ "reasoning_tokens": 359,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 6.8,
+ "completion_tokens_all": 456,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "growth loop",
+   "relation": "uses",
+   "target": "golden dataset",
+   "verdict": "co_mention",
+   "reason": "Quote says test cases join the golden dataset; growth loop feeds it, not uses it."
+  },
+  {
+   "id": 1,
+   "source": "stability layers",
+   "relation": "uses",
+   "target": "canary subset",
+   "verdict": "supported",
+   "reason": "Stability layers re-run a fixed canary subset every release."
+  }
+ ]
+}

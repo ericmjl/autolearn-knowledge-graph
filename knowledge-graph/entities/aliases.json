@@ -28462,6 +28462,78 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "stability-layers": {
+   "name": "stability layers",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "growth-loop": {
+   "name": "growth loop",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "canary-subset": {
+   "name": "canary subset",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "four-category-framework": {
+   "name": "four-category framework",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "re-validation-loop": {
+   "name": "re-validation loop",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "broken-assertion": {
+   "name": "broken assertion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-test-suite": {
+   "name": "LLM test suite",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "outcome-stability": {
+   "name": "Outcome stability",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evaluator-stability": {
+   "name": "evaluator stability",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drift-triage": {
+   "name": "Drift triage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "category-a-product-regression": {
+   "name": "Category A product regression",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "category-d-dataset-decay": {
+   "name": "Category D dataset decay",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -40367,6 +40439,26 @@
    "string": 0.778,
    "cosine": 0.706,
    "note": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "canary subset",
+   "b": "canary cases",
+   "b_id": "canary-cases",
+   "string": 0.75,
+   "cosine": 0.75,
+   "note": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "re-validation loop",
+   "b": "calibration loop",
+   "b_id": "calibration-loop",
+   "string": 0.765,
+   "cosine": 0.751,
+   "note": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

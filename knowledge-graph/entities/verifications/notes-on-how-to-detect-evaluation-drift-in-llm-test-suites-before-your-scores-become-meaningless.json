@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1028,
+ "completion_tokens": 815,
+ "reasoning_tokens": 623,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.9,
+ "completion_tokens_all": 815,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Evaluation drift",
+   "relation": "contrasts_with",
+   "target": "broken assertion",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts evaluation drift with broken assertion."
+  },
+  {
+   "id": 1,
+   "source": "Outcome stability",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "verdict": "supported",
+   "reason": "Pass rate is listed as a component of outcome stability."
+  },
+  {
+   "id": 2,
+   "source": "Outcome stability",
+   "relation": "measured_by",
+   "target": "flip rate",
+   "verdict": "supported",
+   "reason": "Flip rate is listed as a component of outcome stability."
+  },
+  {
+   "id": 3,
+   "source": "evaluator stability",
+   "relation": "measured_by",
+   "target": "human-judge agreement",
+   "verdict": "supported",
+   "reason": "Human-judge agreement is listed as a component of evaluator stability."
+  },
+  {
+   "id": 4,
+   "source": "Category A product regression",
+   "relation": "part_of",
+   "target": "Drift triage",
+   "verdict": "supported",
+   "reason": "Category A product regression is one of four Drift triage categories."
+  }
+ ]
+}

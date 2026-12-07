@@ -972,6 +972,78 @@
   "how": "alias"
  },
  {
+  "note": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
+  "kind": "evergreen",
+  "surface": "living regression dataset",
+  "type": "Concept",
+  "quote": "Growth alone does not keep a living regression dataset honest.",
+  "id": "living-regression-dataset",
+  "how": "alias"
+ },
+ {
+  "note": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
+  "kind": "evergreen",
+  "surface": "drift",
+  "type": "Concept",
+  "quote": "The mechanism comes from drift.",
+  "id": "drift",
+  "how": "alias"
+ },
+ {
+  "note": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
+  "kind": "evergreen",
+  "surface": "stability layers",
+  "type": "Concept",
+  "quote": "the stability layers, with a fixed canary subset re-run every release",
+  "id": "stability-layers",
+  "how": "new"
+ },
+ {
+  "note": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
+  "kind": "evergreen",
+  "surface": "growth loop",
+  "type": "Method",
+  "quote": "The growth loop comes from the living regression note",
+  "id": "growth-loop",
+  "how": "new"
+ },
+ {
+  "note": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
+  "kind": "evergreen",
+  "surface": "golden dataset",
+  "type": "Dataset",
+  "quote": "the case joins the golden dataset that gates releases",
+  "id": "golden-dataset",
+  "how": "alias"
+ },
+ {
+  "note": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
+  "kind": "evergreen",
+  "surface": "canary subset",
+  "type": "Concept",
+  "quote": "a fixed canary subset re-run every release",
+  "id": "canary-subset",
+  "how": "new"
+ },
+ {
+  "note": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
+  "kind": "evergreen",
+  "surface": "four-category framework",
+  "type": "Method",
+  "quote": "triage every score move with the four-category framework",
+  "id": "four-category-framework",
+  "how": "new"
+ },
+ {
+  "note": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
+  "kind": "evergreen",
+  "surface": "re-validation loop",
+  "type": "Method",
+  "quote": "so growth needs a re-validation loop that re-checks the suite itself",
+  "id": "re-validation-loop",
+  "how": "new"
+ },
+ {
   "note": "a-passing-sufficiency-gate-can-be-an-edit-detector",
   "kind": "evergreen",
   "surface": "ChainCheck",
@@ -31635,6 +31707,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
+  "kind": "source-note",
+  "surface": "Evaluation drift",
+  "type": "Concept",
+  "quote": "Evaluation drift is a loss of correlation, not a broken assertion.",
+  "id": "evaluation-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
+  "kind": "source-note",
+  "surface": "broken assertion",
+  "type": "Concept",
+  "quote": "Evaluation drift is a loss of correlation, not a broken assertion.",
+  "id": "broken-assertion",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
+  "kind": "source-note",
+  "surface": "LLM test suite",
+  "type": "Concept",
+  "quote": "The working definition is that an LLM test suite keeps producing numbers, but those numbers stop being stable, comparable, or representative enough to support decisions.",
+  "id": "llm-test-suite",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
+  "kind": "source-note",
+  "surface": "Outcome stability",
+  "type": "Concept",
+  "quote": "Outcome stability (pass rate by case over time, per-case score variance, flip rate, confidence intervals)",
+  "id": "outcome-stability",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
+  "kind": "source-note",
+  "surface": "evaluator stability",
+  "type": "Concept",
+  "quote": "evaluator stability (human-human and human-judge agreement, judge prompt version changes, borderline scores near thresholds)",
+  "id": "evaluator-stability",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
+  "kind": "source-note",
+  "surface": "pass rate",
+  "type": "Metric",
+  "quote": "Outcome stability (pass rate by case over time, per-case score variance, flip rate, confidence intervals)",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
+  "kind": "source-note",
+  "surface": "flip rate",
+  "type": "Metric",
+  "quote": "Outcome stability (pass rate by case over time, per-case score variance, flip rate, confidence intervals)",
+  "id": "flip-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
+  "kind": "source-note",
+  "surface": "human-judge agreement",
+  "type": "Metric",
+  "quote": "evaluator stability (human-human and human-judge agreement, judge prompt version changes, borderline scores near thresholds)",
+  "id": "human-judge-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
+  "kind": "source-note",
+  "surface": "Drift triage",
+  "type": "Concept",
+  "quote": "Drift triage has four categories.",
+  "id": "drift-triage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
+  "kind": "source-note",
+  "surface": "Category A product regression",
+  "type": "Concept",
+  "quote": "Category A product regression (the model produces worse outputs; reproduces, maps to real user flows, multiple tests fail together)",
+  "id": "category-a-product-regression",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
+  "kind": "source-note",
+  "surface": "Category D dataset decay",
+  "type": "Concept",
+  "quote": "Category D dataset decay (the issue is common in real traffic but absent from the suite, many cases are old, new features uncovered)",
+  "id": "category-d-dataset-decay",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
+  "kind": "source-note",
+  "surface": "canary subset",
+  "type": "Method",
+  "quote": "Re-run a small fixed canary subset on every release",
+  "id": "canary-subset",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-how-to-evaluate-an-ai-agent-before-production",
   "kind": "source-note",
   "surface": "tau-bench",
@@ -33351,7 +33531,7 @@
   "type": "Method",
   "quote": "Google ships Tool Retrieval in the Gemini Interactions API.",
   "id": "tool-retrieval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
@@ -33360,7 +33540,7 @@
   "type": "Tool",
   "quote": "Google ships Tool Retrieval in the Gemini Interactions API.",
   "id": "gemini-interactions-api",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
@@ -33378,7 +33558,7 @@
   "type": "Tool",
   "quote": "To turn on Tool Retrieval, the request adds a tool_search tool and sets defer_loading: true on the tools to hold back.",
   "id": "tool_search",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
@@ -33396,7 +33576,7 @@
   "type": "Concept",
   "quote": "Tool Retrieval plays well with prefix caching: deferred schemas stay out of the start of the prompt and the schemas the model loads are added later in the conversation, so the cached prefix stays the same from turn to turn.",
   "id": "prefix-caching",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
@@ -33405,7 +33585,7 @@
   "type": "Method",
   "quote": "It runs in one request (search, load, call), plays well with prefix caching and remote MCP servers, and supports client-side retrieval for own registries, per-user permission filters, and mid-conversation tool injection.",
   "id": "client-side-retrieval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-introspection-adapters-training-llms-to-report-their-learned-behaviors",
@@ -63609,7 +63789,7 @@
   "type": "Concept",
   "quote": "the discovery half losing accuracy as the catalog grows while execution and invocation stay intact",
   "id": "execution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
@@ -63627,7 +63807,7 @@
   "type": "Concept",
   "quote": "Deferred schemas stay out of the start of the prompt, so the cached prefix stays the same from turn to turn",
   "id": "cached-prefix",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
@@ -63636,7 +63816,7 @@
   "type": "Concept",
   "quote": "Deferred schemas stay out of the start of the prompt, so the cached prefix stays the same from turn to turn",
   "id": "deferred-schemas",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
@@ -63645,7 +63825,7 @@
   "type": "Concept",
   "quote": "The same shape appears in Anthropic's Tool Search Tool, where the common failure mode is wrong tool selection before parameters",
   "id": "wrong-tool-selection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "trace-graphs-make-agent-audit-a-backward-walk-from-claim-to-evidence",

@@ -1,0 +1,128 @@
+{
+ "note": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e7524d3032436099",
+ "extracted_at": "2026-12-07T12:10:12-05:00",
+ "prompt_tokens": 1872,
+ "completion_tokens": 7274,
+ "reasoning_tokens": 6336,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 147.7,
+ "completion_tokens_all": 7274,
+ "entities": [
+  {
+   "name": "Evaluation drift",
+   "type": "Concept",
+   "quote": "Evaluation drift is a loss of correlation, not a broken assertion."
+  },
+  {
+   "name": "broken assertion",
+   "type": "Concept",
+   "quote": "Evaluation drift is a loss of correlation, not a broken assertion."
+  },
+  {
+   "name": "LLM test suite",
+   "type": "Concept",
+   "quote": "The working definition is that an LLM test suite keeps producing numbers, but those numbers stop being stable, comparable, or representative enough to support decisions."
+  },
+  {
+   "name": "Outcome stability",
+   "type": "Concept",
+   "quote": "Outcome stability (pass rate by case over time, per-case score variance, flip rate, confidence intervals)"
+  },
+  {
+   "name": "evaluator stability",
+   "type": "Concept",
+   "quote": "evaluator stability (human-human and human-judge agreement, judge prompt version changes, borderline scores near thresholds)"
+  },
+  {
+   "name": "pass rate",
+   "type": "Metric",
+   "quote": "Outcome stability (pass rate by case over time, per-case score variance, flip rate, confidence intervals)"
+  },
+  {
+   "name": "flip rate",
+   "type": "Metric",
+   "quote": "Outcome stability (pass rate by case over time, per-case score variance, flip rate, confidence intervals)"
+  },
+  {
+   "name": "human-judge agreement",
+   "type": "Metric",
+   "quote": "evaluator stability (human-human and human-judge agreement, judge prompt version changes, borderline scores near thresholds)"
+  },
+  {
+   "name": "Drift triage",
+   "type": "Concept",
+   "quote": "Drift triage has four categories."
+  },
+  {
+   "name": "Category A product regression",
+   "type": "Concept",
+   "quote": "Category A product regression (the model produces worse outputs; reproduces, maps to real user flows, multiple tests fail together)"
+  },
+  {
+   "name": "Category D dataset decay",
+   "type": "Concept",
+   "quote": "Category D dataset decay (the issue is common in real traffic but absent from the suite, many cases are old, new features uncovered)"
+  },
+  {
+   "name": "canary subset",
+   "type": "Method",
+   "quote": "Re-run a small fixed canary subset on every release"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Evaluation drift",
+   "relation": "contrasts_with",
+   "target": "broken assertion",
+   "quote": "Evaluation drift is a loss of correlation, not a broken assertion.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts evaluation drift with broken assertion."
+  },
+  {
+   "source": "Outcome stability",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "quote": "Outcome stability (pass rate by case over time, per-case score variance, flip rate, confidence intervals)",
+   "verifier": "supported",
+   "verifier_reason": "Pass rate is listed as a component of outcome stability."
+  },
+  {
+   "source": "Outcome stability",
+   "relation": "measured_by",
+   "target": "flip rate",
+   "quote": "Outcome stability (pass rate by case over time, per-case score variance, flip rate, confidence intervals)",
+   "verifier": "supported",
+   "verifier_reason": "Flip rate is listed as a component of outcome stability."
+  },
+  {
+   "source": "evaluator stability",
+   "relation": "measured_by",
+   "target": "human-judge agreement",
+   "quote": "evaluator stability (human-human and human-judge agreement, judge prompt version changes, borderline scores near thresholds)",
+   "verifier": "supported",
+   "verifier_reason": "Human-judge agreement is listed as a component of evaluator stability."
+  },
+  {
+   "source": "Category A product regression",
+   "relation": "part_of",
+   "target": "Drift triage",
+   "quote": "Drift triage has four categories. Category A product regression (the model produces worse outputs; reproduces, maps to real user flows, multiple tests fail together)",
+   "verifier": "supported",
+   "verifier_reason": "Category A product regression is one of four Drift triage categories."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}
