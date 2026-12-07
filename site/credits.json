@@ -503,6 +503,13 @@
   "publication": "arXiv",
   "date": "2026-04-16"
  },
+ "closing-the-loop-production-drift-detection-for-llm-evals": {
+  "title": "Closing the Loop: Production Drift Detection for LLM Evals",
+  "url": "https://aitechconnect.in/tips/production-drift-detection-llm-evals",
+  "authors": "AI Tech Connect",
+  "publication": "AI Tech Connect",
+  "date": "2026-07-08"
+ },
  "co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where": {
   "title": "Co-Evolving Harnesses and Models: On-Policy Correction Helps Weaker Models Catch Up Where Imitation Fails",
   "url": "https://arxiv.org/html/2609.09134v1",
