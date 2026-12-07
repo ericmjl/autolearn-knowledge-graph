@@ -741,6 +741,13 @@
   "publication": "Traversaal.ai",
   "date": "2026-08-17"
  },
+ "eval-set-drift-how-to-know-when-your-golden-set-went-stale": {
+  "title": "Eval Set Drift: How to Know When Your Golden Set Went Stale",
+  "url": "https://dev.to/gabrielanhaia/eval-set-drift-how-to-know-when-your-golden-set-went-stale-p8m",
+  "authors": "Gabriel Anhaia",
+  "publication": "DEV Community",
+  "date": "2026-05-24"
+ },
  "evaling-decision-models-for-risk-and-harm-classification-evals-braintrust": {
   "title": "Evaling decision models for risk and harm classification - Evals - Braintrust",
   "url": "https://www.braintrust.dev/evals/evaling-decision-models-risk-harm-classification",
