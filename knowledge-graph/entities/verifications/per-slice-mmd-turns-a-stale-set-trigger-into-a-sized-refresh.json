@@ -1,0 +1,22 @@
+{
+ "note": "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 882,
+ "completion_tokens": 244,
+ "reasoning_tokens": 184,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.9,
+ "completion_tokens_all": 244,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Canary",
+   "relation": "part_of",
+   "target": "Refresh protocol",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both but only says refresh protocol keeps canary measuring workload; no part_of relation."
+  }
+ ]
+}

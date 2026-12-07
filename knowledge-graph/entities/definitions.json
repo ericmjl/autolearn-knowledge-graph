@@ -8729,21 +8729,21 @@
    "verifier_reason": "Passages describe narrow canaries: 20-50 known-good questions fired every few minutes at the real endpoint, scored against expected documents and key points."
   },
   "canary": {
-   "candidate": "A canary is a frozen set of narrow questions with known good answers, re-run on a schedule against the real serving path, used to separate model drift from input drift and catch config-level breakage.",
    "evidence_quote": "A frozen canary set, re-run on a fixed schedule with pinned questions, separates model drift from input drift in minutes.",
-   "generated_at": "2026-12-06T08:19:30-05:00",
-   "input_hash": "b2caba6d5bea5b6a",
+   "generated_at": "2026-12-07T14:20:51-05:00",
+   "input_hash": "18627303013cddd5",
    "model": "inkling-2-mini",
    "name": "canary",
    "prompt_version": "d4",
    "source_notes": [
     "a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes",
+    "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",
     "query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set"
    ],
-   "text": "",
+   "text": "A canary is a frozen set of pinned questions re-run on a fixed schedule to separate model drift from input drift.",
    "type": "Method",
-   "verdict": "unsupported",
-   "verifier_reason": "Passages support frozen narrow questions with known answers, scheduled re-runs on the real serving path, and drift separation, but not config-level breakage."
+   "verdict": "supported",
+   "verifier_reason": "Passages state a frozen canary set with pinned questions, re-run on a fixed schedule, separates model drift from input drift."
   },
   "canary-cadence": {
    "evidence_quote": "The canary cadence, 30-minute windows with 90-minute confirmation",
@@ -15668,6 +15668,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes cumulative input tokens as processed by a model and reduced by model-driven compaction."
   },
+  "current-set": {
+   "generated_at": "2026-12-07T14:21:12-05:00",
+   "input_hash": "42269ece8771ab71",
+   "model": "inkling-2-mini",
+   "name": "current set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "curriculum-sft": {
    "evidence_quote": "curriculum SFT (proactive triggers at budget pressure, subtask completion, low information density, focus degradation)",
    "generated_at": "2026-12-04T14:12:39-05:00",
@@ -18600,20 +18614,21 @@
    "verifier_reason": "Passage identifies distribution match as the mechanism behind product-specific evals, with tasks tailored to actual work via production-traffic sampling."
   },
   "distribution-shift": {
-   "evidence_quote": "The dominant failure mode is distribution shift, led by sequence-length mismatch",
-   "generated_at": "2026-12-06T03:27:57-05:00",
-   "input_hash": "5a64e84b3004d7eb",
+   "evidence_quote": "distribution shift changes the traffic mix",
+   "generated_at": "2026-12-07T14:20:51-05:00",
+   "input_hash": "55f809726f7b7647",
    "model": "inkling-2-mini",
    "name": "distribution shift",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
     "notes-on-monitoring-judge-drift",
     "notes-on-probes-in-production"
    ],
-   "text": "Distribution shift is a divergence between expected and actual input conditions; in production probes it is the dominant failure mode, led by sequence-length mismatch, and in monitoring it helps indicate where to look without measuring correctness.",
+   "text": "Distribution shift is a change in the traffic mix or input distribution that can make evaluation or probes stale or misleading.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages identify distribution shift as dominant production-probe failure mode led by sequence-length mismatch and as a monitoring signal indicating where to look, not correctness."
+   "verifier_reason": "Passages define it as a change in traffic mix/input distribution that can make eval sets or probes stale or misleading."
   },
   "distribution-signals": {
    "generated_at": "2026-12-05T12:42:17-05:00",
@@ -18764,6 +18779,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage describes domain-level allow-lists as a network-layer egress pattern for sandboxes running untrusted or AI-generated agent code."
+  },
+  "domain-shift": {
+   "evidence_quote": "Domain shift moves the product surface",
+   "generated_at": "2026-12-07T14:21:29-05:00",
+   "input_hash": "8aad8b27dfc8a4f6",
+   "model": "inkling-2-mini",
+   "name": "domain shift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale"
+   ],
+   "text": "Domain shift is a change in the product surface that can make a golden eval set stale.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states domain shift moves the product surface and is one way golden eval sets go stale."
   },
   "done-report": {
    "evidence_quote": "An agent's done report is a self-assessment",
@@ -21038,8 +21068,8 @@
   },
   "eval-set": {
    "evidence_quote": "replay the eval set daily or weekly against production prompts",
-   "generated_at": "2026-12-06T08:18:59-05:00",
-   "input_hash": "eab04b1fdfdb872c",
+   "generated_at": "2026-12-07T14:20:51-05:00",
+   "input_hash": "34e67e9d9a020d6a",
    "model": "inkling-2-mini",
    "name": "eval set",
    "prompt_version": "d4",
@@ -21048,12 +21078,13 @@
     "notes-on-monitoring-judge-drift",
     "notes-on-monitoring-rag-quality-in-production-rag-eval",
     "notes-on-naive-retries-are-quietly-wrecking-your-production-agent",
+    "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",
     "user-drift-not-system-drift-ages-the-eval-set"
    ],
-   "text": "Eval set is the set of cases used to check production behavior: it is refreshed from logs and real edge cases, replayed against production prompts, and its pass rate is monitored.",
+   "text": "An eval set is a set of questions and cases used to check system behavior, refreshed from logs when live traffic diverges and replayed against production prompts.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as a set of cases sourced from logs/edge cases, replayed against production prompts, with pass rate monitored."
+   "verifier_reason": "Passages describe it as a set of cases/questions refreshed from logs when live traffic diverges and replayed against production prompts."
   },
   "eval-set-overfitting": {
    "evidence_quote": "every cycle of looking at failing cases and tuning the prompt leaks signal into the eval set, so its score trends upward while production quality stays flat",
@@ -23142,19 +23173,20 @@
    "verifier_reason": "rule: lists what the person or organization reported instead of saying what it is; verifier: Passages show Faye writing about agentic coding costs, with token costs fluctuating and rising while employee costs stay fixed."
   },
   "feature-drift": {
-   "evidence_quote": "schemas shift (feature drift)",
-   "generated_at": "2026-12-04T16:44:01-05:00",
-   "input_hash": "7dde66bdec42f98c",
+   "evidence_quote": "feature drift changes the embedding or chunking features",
+   "generated_at": "2026-12-07T14:21:12-05:00",
+   "input_hash": "9a08ca9055095bf5",
    "model": "inkling-2-mini",
    "name": "Feature drift",
    "prompt_version": "d4",
    "source_notes": [
-    "eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation"
+    "eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation",
+    "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale"
    ],
-   "text": "Feature drift is the shift in schemas, one of the drift modes alongside data drift and concept drift.",
+   "text": "Feature drift is a shift in schemas that changes the embedding or chunking features the inputs were scored against.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage directly defines feature drift as schemas shifting, alongside data drift and concept drift."
+   "verifier_reason": "Passages define feature drift as schema shift changing embedding or chunking features inputs were scored against."
   },
   "feedback": {
    "candidate": "Feedback is input used to build benchmarks and shape evaluation categories; written execution-level feedback is read by the team and summarized and categorized by AI Studio into themes.",
@@ -38691,6 +38723,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage contrasts proportional control (strong checks for critical transitions) with maximal control, implying broad strong admission checks."
   },
+  "maximum-mean-discrepancy": {
+   "evidence_quote": "Maximum Mean Discrepancy compares two distributions of sentence embeddings without assuming either is Gaussian.",
+   "generated_at": "2026-12-07T14:21:29-05:00",
+   "input_hash": "398030d718a21897",
+   "model": "inkling-2-mini",
+   "name": "Maximum Mean Discrepancy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale"
+   ],
+   "text": "Maximum Mean Discrepancy compares two distributions of sentence embeddings without assuming either is Gaussian; the squared statistic is zero when the samples come from the same distribution and grows as they differ.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states MMD compares two distributions of sentence embeddings without Gaussian assumption; squared statistic zero when same, grows as they differ."
+  },
   "maxturnsexceeded": {
    "evidence_quote": "OpenAI's Agents SDK raises MaxTurnsExceeded when a run passes its max_turns limit",
    "generated_at": "2026-12-04T21:38:39-05:00",
@@ -40469,6 +40516,20 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages describe MLflow guides/articles on LLM evaluation, calibration, continuous evaluation loops, and logged evaluation runs, plus agent observability."
+  },
+  "mmd": {
+   "generated_at": "2026-12-07T14:21:29-05:00",
+   "input_hash": "265fcf661735ff57",
+   "model": "inkling-2-mini",
+   "name": "MMD",
+   "prompt_version": "d4",
+   "source_notes": [
+    "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "mmlu-pro": {
    "candidate": "MMLU-Pro is a benchmark used to compare multi-agent methods, where debate and mixture-of-agents lead self-consistency at comparable Pareto-front compute.",
@@ -42561,6 +42622,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states binary criteria and a no-prose instruction keep judge output parseable, matching the definition."
+  },
+  "noise-floor": {
+   "evidence_quote": "Run the detector on two random splits of the golden set to get the noise floor",
+   "generated_at": "2026-12-07T14:21:12-05:00",
+   "input_hash": "11690a45a43a5722",
+   "model": "inkling-2-mini",
+   "name": "noise floor",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+    "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh"
+   ],
+   "text": "The noise floor is the baseline detector score from two random splits of the golden set, used to judge whether production-versus-eval drift is meaningful.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages say the noise floor comes from running the detector on two random golden-set splits and is used to judge meaningful production-vs-eval drift."
   },
   "non-determinism": {
    "generated_at": "2026-12-04T15:13:59-05:00",
@@ -44953,6 +45030,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines ownership as the third cost component alongside runtime and review, involving access, testing changes, and workflow adjustment."
   },
+  "p-value": {
+   "evidence_quote": "A permutation test on MMD² gives a p-value",
+   "generated_at": "2026-12-07T14:21:29-05:00",
+   "input_hash": "bfb5595cec90dd77",
+   "model": "inkling-2-mini",
+   "name": "p-value",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale"
+   ],
+   "text": "A p-value is the result of a permutation test on MMD²; below 0.05 with a non-trivial MMD², the golden set and production are statistically distinguishable.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a permutation test on MMD² gives a p-value; below 0.05 with non-trivial MMD², golden set and production are statistically distinguishable."
+  },
   "p95": {
    "evidence_quote": "use p95 latency and p95 cost per task",
    "generated_at": "2026-12-04T20:20:38-05:00",
@@ -46283,6 +46375,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states per-failure-mode scoring shows what broke after a response is generated."
   },
+  "per-intent-slice": {
+   "evidence_quote": "the detector should run per intent slice, with at least 30 eval and 30 production samples per slice",
+   "generated_at": "2026-12-07T14:21:48-05:00",
+   "input_hash": "909fc45e9e6461de",
+   "model": "inkling-2-mini",
+   "name": "per intent slice",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale"
+   ],
+   "text": "A per intent slice is a grouping of eval and production queries by intent that the drift detector runs separately, with at least 30 eval and 30 production samples per slice.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says detector runs per intent slice with at least 30 eval and 30 production samples per slice."
+  },
   "per-model-selection": {
    "evidence_quote": "run the paired evaluation per model, and select per model instead of sharing a single harness",
    "generated_at": "2026-12-04T17:40:47-05:00",
@@ -46585,6 +46692,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage says approved acquired rules cover 56.9% of category-specific capability test cases in the PCC benchmark."
+  },
+  "permutation-test": {
+   "evidence_quote": "A permutation test on MMD² gives a p-value",
+   "generated_at": "2026-12-07T14:21:48-05:00",
+   "input_hash": "e279aff705dd7a31",
+   "model": "inkling-2-mini",
+   "name": "permutation test",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale"
+   ],
+   "text": "A permutation test is a technique that gives a p-value for MMD², used to tell whether the golden set and production are statistically distinguishable.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says permutation test on MMD² gives a p-value used to judge statistical distinguishability."
   },
   "perplexity": {
    "evidence_quote": "the essence of self-preference bias is perplexity",
@@ -50632,19 +50754,20 @@
   },
   "query-novelty": {
    "evidence_quote": "Query novelty is the share of live queries unlike anything in the eval set",
-   "generated_at": "2026-12-06T08:20:02-05:00",
-   "input_hash": "d8c97d97021d3b84",
+   "generated_at": "2026-12-07T14:20:51-05:00",
+   "input_hash": "b6564cf10c8ffde9",
    "model": "inkling-2-mini",
    "name": "query novelty",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-monitoring-rag-quality-in-production-rag-eval",
+    "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",
     "query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set"
    ],
-   "text": "Query novelty is a metric for the share of live queries unlike anything in the eval set, measured as distance to the nearest eval question in embedding space; it triggers refreshing the eval set or frozen canary set when traffic shifts.",
+   "text": "Query novelty is the share of live queries unlike anything in the eval set, measured as distance to the nearest eval question in embedding space, and it triggers refresh.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as share of live queries unlike anything in the eval set, measured by embedding distance to nearest eval question, and as trigger to refresh eval/canary sets."
+   "verifier_reason": "Passages define it as the share of live queries unlike anything in the eval set, measured by distance to nearest eval question, triggering refresh."
   },
   "query-pattern-differential": {
    "evidence_quote": "Query pattern differential (sensitive vs benign query retrieval asymmetry)",
@@ -53025,6 +53148,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes a refresh loop that samples production traces, auto-curates interesting ones, annotates, folds in, and retires stale cases."
   },
+  "refresh-protocol": {
+   "evidence_quote": "the refresh protocol keeps it measuring the live workload it names",
+   "generated_at": "2026-12-07T14:21:48-05:00",
+   "input_hash": "53589a3a5a4bfc68",
+   "model": "inkling-2-mini",
+   "name": "Refresh protocol",
+   "prompt_version": "d4",
+   "source_notes": [
+    "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh"
+   ],
+   "text": "A refresh protocol is a method for updating a golden set by appending new rows rather than replacing them, keeping current and historical baselines so it keeps measuring the live workload.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes append-don't-replace, current plus historical baselines, and keeping the set measuring live workload."
+  },
   "refusal-detection-accuracy": {
    "evidence_quote": "Refusal-detection accuracy fell in both fine-tunes",
    "generated_at": "2026-12-04T18:41:48-05:00",
@@ -53158,6 +53296,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage says AlpacaEval 2.0 built this win-rate measure because the original favored models generating more tokens."
+  },
+  "regression-canary": {
+   "evidence_quote": "Keep the archived slice and re-run it quarterly as a regression canary.",
+   "generated_at": "2026-12-07T14:21:48-05:00",
+   "input_hash": "eadecf388675f321",
+   "model": "inkling-2-mini",
+   "name": "regression canary",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale"
+   ],
+   "text": "A regression canary is an archived slice that is re-run quarterly to check for regressions.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says keep archived slice and re-run it quarterly as a regression canary."
   },
   "regression-cases": {
    "evidence_quote": "production failures get captured into regression cases",
@@ -58069,6 +58222,22 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage directly defines q1 as the judge's sensitivity estimated from a calibration set with observable human labels and LLM judgments."
+  },
+  "sentence-embeddings": {
+   "evidence_quote": "Maximum Mean Discrepancy over sentence embeddings",
+   "generated_at": "2026-12-07T14:21:12-05:00",
+   "input_hash": "0ec911a07a3c0b42",
+   "model": "inkling-2-mini",
+   "name": "sentence embeddings",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+    "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh"
+   ],
+   "text": "Sentence embeddings are the embeddings over which Maximum Mean Discrepancy is computed to measure drift.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state Maximum Mean Discrepancy is computed over sentence embeddings to measure drift."
   },
   "sentence-level-grounding-judge": {
    "evidence_quote": "an independent judge scores each sentence in the answer from 0 (directly grounded in context) to 1 (no basis in context)",
@@ -70355,6 +70524,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists it as an engineering practice of versioning/binding prompts with model and tool-schema versions."
   },
+  "versioned-baseline": {
+   "evidence_quote": "a versioned baseline that is run alongside the current set",
+   "generated_at": "2026-12-07T14:22:08-05:00",
+   "input_hash": "acc29134a08898fb",
+   "model": "inkling-2-mini",
+   "name": "versioned baseline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale"
+   ],
+   "text": "A versioned baseline is a baseline run alongside the current eval set.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states a versioned baseline is run alongside the current set; definition adds nothing beyond that."
+  },
   "versioned-golden-set": {
    "evidence_quote": "a pre-merge CI gate over a versioned golden set",
    "generated_at": "2026-12-04T19:19:50-05:00",
@@ -72139,5 +72323,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-07T13:21:04-05:00"
+ "updated_at": "2026-12-07T14:22:14-05:00"
 }

@@ -28606,6 +28606,78 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "maximum-mean-discrepancy": {
+   "name": "Maximum Mean Discrepancy",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sentence-embeddings": {
+   "name": "sentence embeddings",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "permutation-test": {
+   "name": "permutation test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "p-value": {
+   "name": "p-value",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "noise-floor": {
+   "name": "noise floor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-intent-slice": {
+   "name": "per intent slice",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "regression-canary": {
+   "name": "regression canary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "versioned-baseline": {
+   "name": "versioned baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "current-set": {
+   "name": "current set",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "domain-shift": {
+   "name": "domain shift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mmd": {
+   "name": "MMD",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "refresh-protocol": {
+   "name": "Refresh protocol",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -40561,6 +40633,56 @@
    "string": 0.88,
    "cosine": 0.873,
    "note": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "sentence embeddings",
+   "b": "clustered embeddings",
+   "b_id": "clustered-embeddings",
+   "string": 0.757,
+   "cosine": 0.8,
+   "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "p-value",
+   "b": "value",
+   "b_id": "value",
+   "string": 0.833,
+   "cosine": 0.791,
+   "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "noise floor",
+   "b": "bias floor",
+   "b_id": "bias-floor",
+   "string": 0.762,
+   "cosine": 0.759,
+   "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "regression canary",
+   "b": "regression cases",
+   "b_id": "regression-cases",
+   "string": 0.812,
+   "cosine": 0.797,
+   "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Refresh protocol",
+   "b": "PREWARN protocol",
+   "b_id": "prewarn-protocol",
+   "string": 0.75,
+   "cosine": 0.768,
+   "note": "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

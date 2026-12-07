@@ -13515,7 +13515,7 @@
   "type": "Concept",
   "quote": "Independent live verification beats agent self-grading.",
   "id": "independent-live-verification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "independent-live-verification-beats-agent-self-grading",
@@ -13524,7 +13524,7 @@
   "type": "Concept",
   "quote": "Independent live verification beats agent self-grading.",
   "id": "agent-self-grading",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "independent-live-verification-beats-agent-self-grading",
@@ -13533,7 +13533,7 @@
   "type": "Organization",
   "quote": "Momentic's human-reviewed audit of 1,000 AI-authored unit tests found only 9.6% useful",
   "id": "momentic",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "independent-live-verification-beats-agent-self-grading",
@@ -13542,7 +13542,7 @@
   "type": "Person",
   "quote": "in Kun Chen's experiment agents that wrote their own tests scored 65.3% on 111 coding tasks",
   "id": "kun-chen",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "independent-live-verification-beats-agent-self-grading",
@@ -13551,7 +13551,7 @@
   "type": "Method",
   "quote": "in Kun Chen's experiment agents that wrote their own tests scored 65.3% on 111 coding tasks, versus 66.2% for agents barred from writing them.",
   "id": "kun-chen-s-experiment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "independent-live-verification-beats-agent-self-grading",
@@ -13569,7 +13569,7 @@
   "type": "Paper",
   "quote": "Chroma's Context Rot study measured Claude Sonnet 4 accuracy falling from 89% at 300 tokens to 38% at 113,000 tokens",
   "id": "chroma-s-context-rot-study",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "independent-live-verification-beats-agent-self-grading",
@@ -13578,7 +13578,7 @@
   "type": "Tool",
   "quote": "Momentic's verifier Mo found 3-5 times as many bugs than Codex and Claude Code on their own",
   "id": "momentic-s-verifier-mo",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "independent-live-verification-beats-agent-self-grading",
@@ -13614,7 +13614,7 @@
   "type": "Concept",
   "quote": "Anthropic tracked a desperation vector that grew with each failed attempt",
   "id": "desperation-vector",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "independent-oversight-roles-not-shared-visibility-keep-agents-honest",
@@ -27501,6 +27501,114 @@
   "type": "Concept",
   "quote": "go back into the calibration set",
   "id": "calibration-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+  "kind": "source-note",
+  "surface": "Maximum Mean Discrepancy",
+  "type": "Method",
+  "quote": "Maximum Mean Discrepancy compares two distributions of sentence embeddings without assuming either is Gaussian.",
+  "id": "maximum-mean-discrepancy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+  "kind": "source-note",
+  "surface": "sentence embeddings",
+  "type": "Concept",
+  "quote": "Maximum Mean Discrepancy over sentence embeddings",
+  "id": "sentence-embeddings",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+  "kind": "source-note",
+  "surface": "permutation test",
+  "type": "Method",
+  "quote": "A permutation test on MMD² gives a p-value",
+  "id": "permutation-test",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+  "kind": "source-note",
+  "surface": "p-value",
+  "type": "Metric",
+  "quote": "A permutation test on MMD² gives a p-value",
+  "id": "p-value",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+  "kind": "source-note",
+  "surface": "noise floor",
+  "type": "Concept",
+  "quote": "Run the detector on two random splits of the golden set to get the noise floor",
+  "id": "noise-floor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+  "kind": "source-note",
+  "surface": "per intent slice",
+  "type": "Concept",
+  "quote": "the detector should run per intent slice",
+  "id": "per-intent-slice",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+  "kind": "source-note",
+  "surface": "regression canary",
+  "type": "Concept",
+  "quote": "Keep the archived slice and re-run it quarterly as a regression canary.",
+  "id": "regression-canary",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+  "kind": "source-note",
+  "surface": "versioned baseline",
+  "type": "Concept",
+  "quote": "a versioned baseline that is run alongside the current set",
+  "id": "versioned-baseline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+  "kind": "source-note",
+  "surface": "current set",
+  "type": "Concept",
+  "quote": "a versioned baseline that is run alongside the current set",
+  "id": "current-set",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+  "kind": "source-note",
+  "surface": "domain shift",
+  "type": "Concept",
+  "quote": "Domain shift moves the product surface",
+  "id": "domain-shift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+  "kind": "source-note",
+  "surface": "distribution shift",
+  "type": "Concept",
+  "quote": "distribution shift changes the traffic mix",
+  "id": "distribution-shift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+  "kind": "source-note",
+  "surface": "feature drift",
+  "type": "Concept",
+  "quote": "feature drift changes the embedding or chunking features",
+  "id": "feature-drift",
   "how": "alias"
  },
  {
@@ -52557,7 +52665,7 @@
   "type": "Method",
   "quote": "Momentic separates the agent that writes software from an independent QA agent given the original requirements, a live app, and fresh context",
   "id": "independent-qa-agent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
@@ -52566,7 +52674,7 @@
   "type": "Tool",
   "quote": "Momentic's verifier 'Mo' found 3-5 times as many bugs compared to Codex and Claude Code on their own",
   "id": "mo",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
@@ -52638,7 +52746,7 @@
   "type": "Person",
   "quote": "Jeff An describes how coding agents' own verification fails",
   "id": "jeff-an",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
@@ -52647,7 +52755,7 @@
   "type": "Metric",
   "quote": "Quality is measured in defects caught, not tests passing.",
   "id": "defects-caught",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem",
@@ -54717,6 +54825,78 @@
   "type": "Metric",
   "quote": "the per-error flip rate",
   "id": "per-error-flip-rate",
+  "how": "alias"
+ },
+ {
+  "note": "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",
+  "kind": "evergreen",
+  "surface": "Query novelty",
+  "type": "Concept",
+  "quote": "Query novelty triggers the refresh; per-slice drift measurement sizes it.",
+  "id": "query-novelty",
+  "how": "alias"
+ },
+ {
+  "note": "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",
+  "kind": "evergreen",
+  "surface": "MMD",
+  "type": "Method",
+  "quote": "MMD is the diagnosis.",
+  "id": "mmd",
+  "how": "new"
+ },
+ {
+  "note": "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",
+  "kind": "evergreen",
+  "surface": "Sentence embeddings",
+  "type": "Method",
+  "quote": "the shift can be measured per slice with Maximum Mean Discrepancy over sentence embeddings",
+  "id": "sentence-embeddings",
+  "how": "alias"
+ },
+ {
+  "note": "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",
+  "kind": "evergreen",
+  "surface": "Canary",
+  "type": "Concept",
+  "quote": "The canary stays the falsifier of model-versus-input drift",
+  "id": "canary",
+  "how": "alias"
+ },
+ {
+  "note": "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",
+  "kind": "evergreen",
+  "surface": "Eval set",
+  "type": "Concept",
+  "quote": "the share of live queries unlike anything in the eval set is the one signal that names the mismatch",
+  "id": "eval-set",
+  "how": "alias"
+ },
+ {
+  "note": "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",
+  "kind": "evergreen",
+  "surface": "Noise floor",
+  "type": "Concept",
+  "quote": "slices whose MMD² runs 3 to 5 times above the noise floor get fresh queries",
+  "id": "noise-floor",
+  "how": "alias"
+ },
+ {
+  "note": "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",
+  "kind": "evergreen",
+  "surface": "Refresh protocol",
+  "type": "Method",
+  "quote": "the refresh protocol keeps it measuring the live workload it names",
+  "id": "refresh-protocol",
+  "how": "new"
+ },
+ {
+  "note": "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",
+  "kind": "evergreen",
+  "surface": "Golden set",
+  "type": "Concept",
+  "quote": "p below 0.05 with a non-trivial MMD² means the golden set is no longer a fair sample",
+  "id": "golden-set",
   "how": "alias"
  },
  {

@@ -1,0 +1,117 @@
+{
+ "note": "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "dd42bd51edd018ea",
+ "extracted_at": "2026-12-07T14:09:19-05:00",
+ "prompt_tokens": 1478,
+ "completion_tokens": 5567,
+ "reasoning_tokens": 4815,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 130.5,
+ "completion_tokens_all": 5567,
+ "entities": [
+  {
+   "name": "Query novelty",
+   "type": "Concept",
+   "quote": "Query novelty triggers the refresh; per-slice drift measurement sizes it."
+  },
+  {
+   "name": "MMD",
+   "type": "Method",
+   "quote": "MMD is the diagnosis."
+  },
+  {
+   "name": "Sentence embeddings",
+   "type": "Method",
+   "quote": "the shift can be measured per slice with Maximum Mean Discrepancy over sentence embeddings"
+  },
+  {
+   "name": "Canary",
+   "type": "Concept",
+   "quote": "The canary stays the falsifier of model-versus-input drift"
+  },
+  {
+   "name": "Eval set",
+   "type": "Concept",
+   "quote": "the share of live queries unlike anything in the eval set is the one signal that names the mismatch"
+  },
+  {
+   "name": "Noise floor",
+   "type": "Concept",
+   "quote": "slices whose MMD² runs 3 to 5 times above the noise floor get fresh queries"
+  },
+  {
+   "name": "Refresh protocol",
+   "type": "Method",
+   "quote": "the refresh protocol keeps it measuring the live workload it names"
+  },
+  {
+   "name": "Golden set",
+   "type": "Concept",
+   "quote": "p below 0.05 with a non-trivial MMD² means the golden set is no longer a fair sample"
+  }
+ ],
+ "relations": [],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "MMD",
+    "relation": "uses",
+    "target": "Sentence embeddings",
+    "quote": "the shift can be measured per slice with Maximum Mean Discrepancy over sentence embeddings"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "MMD",
+    "relation": "depends_on",
+    "target": "Noise floor",
+    "quote": "the shift can be measured per slice with Maximum Mean Discrepancy over sentence embeddings: p below 0.05 with a non-trivial MMD² means the golden set is no longer a fair sample, and slices whose MMD² runs 3 to 5 times above the noise floor get fresh queries"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Query novelty",
+    "relation": "depends_on",
+    "target": "Eval set",
+    "quote": "the share of live queries unlike anything in the eval set is the one signal that names the mismatch"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Golden set",
+    "relation": "depends_on",
+    "target": "MMD",
+    "quote": "p below 0.05 with a non-trivial MMD² means the golden set is no longer a fair sample"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Canary",
+   "relation": "part_of",
+   "target": "Refresh protocol",
+   "quote": "The canary stays the falsifier of model-versus-input drift (see: a frozen canary settles model drift apart from input drift in minutes); the refresh protocol keeps it measuring the live workload it names",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions both but only says refresh protocol keeps canary measuring workload; no part_of relation."
+  }
+ ]
+}

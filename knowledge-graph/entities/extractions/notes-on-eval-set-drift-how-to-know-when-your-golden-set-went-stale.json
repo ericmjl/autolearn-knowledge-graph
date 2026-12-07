@@ -1,0 +1,115 @@
+{
+ "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b445041c63a8f1ea",
+ "extracted_at": "2026-12-07T14:09:44-05:00",
+ "prompt_tokens": 1712,
+ "completion_tokens": 6566,
+ "reasoning_tokens": 5901,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 155.2,
+ "completion_tokens_all": 6566,
+ "entities": [
+  {
+   "name": "Maximum Mean Discrepancy",
+   "type": "Method",
+   "quote": "Maximum Mean Discrepancy compares two distributions of sentence embeddings without assuming either is Gaussian."
+  },
+  {
+   "name": "sentence embeddings",
+   "type": "Concept",
+   "quote": "Maximum Mean Discrepancy over sentence embeddings"
+  },
+  {
+   "name": "permutation test",
+   "type": "Method",
+   "quote": "A permutation test on MMD² gives a p-value"
+  },
+  {
+   "name": "p-value",
+   "type": "Metric",
+   "quote": "A permutation test on MMD² gives a p-value"
+  },
+  {
+   "name": "noise floor",
+   "type": "Concept",
+   "quote": "Run the detector on two random splits of the golden set to get the noise floor"
+  },
+  {
+   "name": "per intent slice",
+   "type": "Concept",
+   "quote": "the detector should run per intent slice"
+  },
+  {
+   "name": "regression canary",
+   "type": "Concept",
+   "quote": "Keep the archived slice and re-run it quarterly as a regression canary."
+  },
+  {
+   "name": "versioned baseline",
+   "type": "Concept",
+   "quote": "a versioned baseline that is run alongside the current set"
+  },
+  {
+   "name": "current set",
+   "type": "Concept",
+   "quote": "a versioned baseline that is run alongside the current set"
+  },
+  {
+   "name": "domain shift",
+   "type": "Concept",
+   "quote": "Domain shift moves the product surface"
+  },
+  {
+   "name": "distribution shift",
+   "type": "Concept",
+   "quote": "distribution shift changes the traffic mix"
+  },
+  {
+   "name": "feature drift",
+   "type": "Concept",
+   "quote": "feature drift changes the embedding or chunking features"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Maximum Mean Discrepancy",
+   "relation": "uses",
+   "target": "sentence embeddings",
+   "quote": "Maximum Mean Discrepancy over sentence embeddings",
+   "verifier": "supported",
+   "verifier_reason": "Quote says MMD is computed over sentence embeddings.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "permutation test",
+   "relation": "measured_by",
+   "target": "p-value",
+   "quote": "A permutation test on MMD² gives a p-value",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the permutation test gives a p-value."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "versioned baseline",
+   "relation": "uses",
+   "target": "current set",
+   "quote": "a versioned baseline that is run alongside the current set",
+   "verifier": "co_mention",
+   "verifier_reason": "Baseline is run alongside the current set, not using it."
+  }
+ ]
+}

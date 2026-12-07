@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 904,
+ "completion_tokens": 815,
+ "reasoning_tokens": 694,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.9,
+ "completion_tokens_all": 815,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Maximum Mean Discrepancy",
+   "relation": "uses",
+   "target": "sentence embeddings",
+   "verdict": "supported",
+   "reason": "Quote says MMD is computed over sentence embeddings."
+  },
+  {
+   "id": 1,
+   "source": "permutation test",
+   "relation": "measured_by",
+   "target": "p-value",
+   "verdict": "supported",
+   "reason": "Quote says the permutation test gives a p-value."
+  },
+  {
+   "id": 2,
+   "source": "versioned baseline",
+   "relation": "uses",
+   "target": "current set",
+   "verdict": "co_mention",
+   "reason": "Baseline is run alongside the current set, not using it."
+  }
+ ]
+}
