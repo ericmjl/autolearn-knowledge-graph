@@ -10776,7 +10776,8 @@
    "type": "Tool",
    "aliases": [
     "DeepSeek-V4.1-Flash",
-    "DeepSeek-V4-Flash"
+    "DeepSeek-V4-Flash",
+    "DeepSeek v4.1 Flash"
    ],
    "status": "auto"
   },
@@ -28317,6 +28318,96 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "in-the-wild-traces": {
+   "name": "in-the-wild traces",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prompt-iteration": {
+   "name": "prompt iteration",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "train-split": {
+   "name": "train split",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "applied-compute-monitor": {
+   "name": "Applied Compute monitor",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flagged-traces": {
+   "name": "flagged traces",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "confidence-score": {
+   "name": "confidence score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "luna-high": {
+   "name": "Luna High",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hard-negatives": {
+   "name": "hard negatives",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "applied-compute": {
+   "name": "Applied Compute",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ac2-training-platform": {
+   "name": "AC2 training platform",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monitor": {
+   "name": "monitor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ari": {
+   "name": "Ari",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "slack": {
+   "name": "Slack",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "internal-benchmark": {
+   "name": "internal benchmark",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "partial-auroc": {
+   "name": "partial AUROC",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -40092,6 +40183,96 @@
    "string": 0.75,
    "cosine": 0.759,
    "note": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "in-the-wild traces",
+   "b": "In-the-wild trajectories",
+   "b_id": "in-the-wild-trajectories",
+   "string": 0.85,
+   "cosine": 0.817,
+   "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "prompt iteration",
+   "b": "prompt-injection",
+   "b_id": "prompt-injection",
+   "string": 0.812,
+   "cosine": 0.755,
+   "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "train split",
+   "b": "repair-split",
+   "b_id": "repair-split",
+   "string": 0.783,
+   "cosine": 0.762,
+   "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Applied Compute monitor",
+   "b": "fixed CoT monitors",
+   "b_id": "fixed-cot-monitors",
+   "string": 0.75,
+   "cosine": 0.682,
+   "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "hard negatives",
+   "b": "hard gates",
+   "b_id": "hard-gates",
+   "string": 0.818,
+   "cosine": 0.721,
+   "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "monitor",
+   "b": "monitoring",
+   "b_id": "monitoring",
+   "string": 0.824,
+   "cosine": 0.87,
+   "note": "notes-on-how-reward-hacking-detection-works-in-ari",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Ari",
+   "b": "AI agents",
+   "b_id": "ai-agents",
+   "string": 0.8,
+   "cosine": 0.698,
+   "note": "notes-on-how-reward-hacking-detection-works-in-ari",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Slack",
+   "b": "SAC",
+   "b_id": "sac",
+   "string": 0.75,
+   "cosine": 0.687,
+   "note": "notes-on-how-reward-hacking-detection-works-in-ari",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "internal benchmark",
+   "b": "GIA benchmarks",
+   "b_id": "gia-benchmarks",
+   "string": 0.774,
+   "cosine": 0.725,
+   "note": "notes-on-how-reward-hacking-detection-works-in-ari",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

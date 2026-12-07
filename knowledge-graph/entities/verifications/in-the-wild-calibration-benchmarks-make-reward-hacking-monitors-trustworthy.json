@@ -1,0 +1,78 @@
+{
+ "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1156,
+ "completion_tokens": 1153,
+ "reasoning_tokens": 850,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.4,
+ "completion_tokens_all": 1153,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "reward-hacking monitor",
+   "relation": "uses",
+   "target": "in-the-wild traces",
+   "verdict": "supported",
+   "reason": "Quote says monitor is calibrated on in-the-wild traces."
+  },
+  {
+   "id": 1,
+   "source": "prompt iteration",
+   "relation": "uses",
+   "target": "train split",
+   "verdict": "supported",
+   "reason": "Quote states prompt iteration runs on a small train split."
+  },
+  {
+   "id": 2,
+   "source": "Applied Compute monitor",
+   "relation": "uses",
+   "target": "flagged traces",
+   "verdict": "supported",
+   "reason": "Quote says Applied Compute calibration set grows from flagged traces."
+  },
+  {
+   "id": 3,
+   "source": "flagged traces",
+   "relation": "part_of",
+   "target": "calibration set",
+   "verdict": "supported",
+   "reason": "Quote says calibration set grows from flagged traces."
+  },
+  {
+   "id": 4,
+   "source": "confidence score",
+   "relation": "depends_on",
+   "target": "calibration set",
+   "verdict": "supported",
+   "reason": "Quote links confidence score meaning to calibration set drift."
+  },
+  {
+   "id": 5,
+   "source": "DeepSeek v4.1 Flash",
+   "relation": "measured_by",
+   "target": "TPR",
+   "verdict": "supported",
+   "reason": "Quote reports DeepSeek v4.1 Flash at TPR 0.849."
+  },
+  {
+   "id": 6,
+   "source": "DeepSeek v4.1 Flash",
+   "relation": "contrasts_with",
+   "target": "Luna High",
+   "verdict": "supported",
+   "reason": "Quote sets DeepSeek v4.1 Flash against Luna High with vs."
+  },
+  {
+   "id": 7,
+   "source": "hard negatives",
+   "relation": "part_of",
+   "target": "calibration set",
+   "verdict": "supported",
+   "reason": "Quote lists hard negatives among calibration set sources."
+  }
+ ]
+}

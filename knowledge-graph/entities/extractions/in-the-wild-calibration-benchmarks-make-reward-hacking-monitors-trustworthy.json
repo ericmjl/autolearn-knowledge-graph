@@ -1,0 +1,158 @@
+{
+ "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cca963dbf3051eaf",
+ "extracted_at": "2026-12-07T10:08:47-05:00",
+ "prompt_tokens": 1450,
+ "completion_tokens": 6185,
+ "reasoning_tokens": 5115,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 133.6,
+ "completion_tokens_all": 6185,
+ "entities": [
+  {
+   "name": "reward-hacking monitor",
+   "type": "Tool",
+   "quote": "Calibrating a reward-hacking monitor on in-the-wild traces beats calibration on synthetic ones"
+  },
+  {
+   "name": "in-the-wild traces",
+   "type": "Concept",
+   "quote": "Calibrating a reward-hacking monitor on in-the-wild traces beats calibration on synthetic ones"
+  },
+  {
+   "name": "prompt iteration",
+   "type": "Method",
+   "quote": "prompt iteration runs on a small train split (84 positives, 716 negatives) at high reasoning"
+  },
+  {
+   "name": "train split",
+   "type": "Concept",
+   "quote": "prompt iteration runs on a small train split (84 positives, 716 negatives) at high reasoning"
+  },
+  {
+   "name": "Applied Compute monitor",
+   "type": "Tool",
+   "quote": "In the Applied Compute monitor, the calibration set grows from traces the run itself flags"
+  },
+  {
+   "name": "flagged traces",
+   "type": "Concept",
+   "quote": "Ari investigations into flagged traces"
+  },
+  {
+   "name": "calibration set",
+   "type": "Concept",
+   "quote": "the calibration set grows from traces the run itself flags"
+  },
+  {
+   "name": "confidence score",
+   "type": "Metric",
+   "quote": "the confidence score stops meaning anything"
+  },
+  {
+   "name": "DeepSeek v4.1 Flash",
+   "type": "Tool",
+   "quote": "the cheaper model, DeepSeek v4.1 Flash low reasoning at TPR 0.849"
+  },
+  {
+   "name": "Luna High",
+   "type": "Tool",
+   "quote": "0.866 for Luna High"
+  },
+  {
+   "name": "TPR",
+   "type": "Metric",
+   "quote": "at TPR 0.849 vs 0.866"
+  },
+  {
+   "name": "hard negatives",
+   "type": "Concept",
+   "quote": "human-reviewed ambiguous positives and hard negatives from recall-optimized companion monitors"
+  }
+ ],
+ "relations": [
+  {
+   "source": "reward-hacking monitor",
+   "relation": "uses",
+   "target": "in-the-wild traces",
+   "quote": "Calibrating a reward-hacking monitor on in-the-wild traces beats calibration on synthetic ones",
+   "verifier": "supported",
+   "verifier_reason": "Quote says monitor is calibrated on in-the-wild traces.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "prompt iteration",
+   "relation": "uses",
+   "target": "train split",
+   "quote": "prompt iteration runs on a small train split (84 positives, 716 negatives) at high reasoning",
+   "verifier": "supported",
+   "verifier_reason": "Quote states prompt iteration runs on a small train split.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Applied Compute monitor",
+   "relation": "uses",
+   "target": "flagged traces",
+   "quote": "In the Applied Compute monitor, the calibration set grows from traces the run itself flags: Ari investigations into flagged traces",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Applied Compute calibration set grows from flagged traces.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "flagged traces",
+   "relation": "part_of",
+   "target": "calibration set",
+   "quote": "the calibration set grows from traces the run itself flags: Ari investigations into flagged traces",
+   "verifier": "supported",
+   "verifier_reason": "Quote says calibration set grows from flagged traces."
+  },
+  {
+   "source": "confidence score",
+   "relation": "depends_on",
+   "target": "calibration set",
+   "quote": "As the calibration set drifts, the confidence score stops meaning anything and the false-positive gap returns.",
+   "verifier": "supported",
+   "verifier_reason": "Quote links confidence score meaning to calibration set drift."
+  },
+  {
+   "source": "DeepSeek v4.1 Flash",
+   "relation": "measured_by",
+   "target": "TPR",
+   "quote": "DeepSeek v4.1 Flash low reasoning at TPR 0.849 vs 0.866 for Luna High",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports DeepSeek v4.1 Flash at TPR 0.849."
+  },
+  {
+   "source": "DeepSeek v4.1 Flash",
+   "relation": "contrasts_with",
+   "target": "Luna High",
+   "quote": "DeepSeek v4.1 Flash low reasoning at TPR 0.849 vs 0.866 for Luna High",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets DeepSeek v4.1 Flash against Luna High with vs."
+  },
+  {
+   "source": "hard negatives",
+   "relation": "part_of",
+   "target": "calibration set",
+   "quote": "the calibration set grows from traces the run itself flags: Ari investigations into flagged traces, human-reviewed ambiguous positives and hard negatives from recall-optimized companion monitors",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists hard negatives among calibration set sources."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

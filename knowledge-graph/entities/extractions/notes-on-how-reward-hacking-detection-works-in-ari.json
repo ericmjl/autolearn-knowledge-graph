@@ -1,0 +1,169 @@
+{
+ "note": "notes-on-how-reward-hacking-detection-works-in-ari",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ce8d473df889e41e",
+ "extracted_at": "2026-12-07T10:08:45-05:00",
+ "prompt_tokens": 1673,
+ "completion_tokens": 5926,
+ "reasoning_tokens": 4498,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 131.9,
+ "completion_tokens_all": 5926,
+ "entities": [
+  {
+   "name": "Applied Compute",
+   "type": "Organization",
+   "quote": "Applied Compute describe how the reward-hacking monitors in their AC2 training platform work."
+  },
+  {
+   "name": "AC2 training platform",
+   "type": "Tool",
+   "quote": "Applied Compute describe how the reward-hacking monitors in their AC2 training platform work."
+  },
+  {
+   "name": "monitor",
+   "type": "Concept",
+   "quote": "The monitor is a cheap LLM judge given the full trace including the chain-of-thought and tool calls, returning a confidence score for each trace."
+  },
+  {
+   "name": "LLM judge",
+   "type": "Method",
+   "quote": "The monitor is a cheap LLM judge given the full trace including the chain-of-thought and tool calls, returning a confidence score for each trace."
+  },
+  {
+   "name": "Ari",
+   "type": "Tool",
+   "quote": "Above a threshold (set for 2% false-positive rate), their research agent Ari launches an investigation, notifies the run owner on Slack, and can fix the task environment or stop the run."
+  },
+  {
+   "name": "Slack",
+   "type": "Tool",
+   "quote": "Above a threshold (set for 2% false-positive rate), their research agent Ari launches an investigation, notifies the run owner on Slack, and can fix the task environment or stop the run."
+  },
+  {
+   "name": "internal benchmark",
+   "type": "Dataset",
+   "quote": "Monitors are calibrated on an internal benchmark of 278 positives and 2110 negatives built from human-reviewed Ari investigation traces and recall-optimized companion monitors, rather than on synthetic or instruction-induced trajectories."
+  },
+  {
+   "name": "partial AUROC",
+   "type": "Metric",
+   "quote": "the monitor optimizes partial AUROC over FPR <= 10%, and the threshold is set for FPR 2%"
+  },
+  {
+   "name": "FPR",
+   "type": "Metric",
+   "quote": "the monitor optimizes partial AUROC over FPR <= 10%, and the threshold is set for FPR 2%"
+  },
+  {
+   "name": "TPR",
+   "type": "Metric",
+   "quote": "DeepSeek v4.1 Flash low reasoning achieves TPR 0.849 vs 0.866 for Luna High, at $2.12 vs $4.38 per thousand classifications."
+  },
+  {
+   "name": "DeepSeek v4.1 Flash",
+   "type": "Tool",
+   "quote": "DeepSeek v4.1 Flash low reasoning achieves TPR 0.849 vs 0.866 for Luna High, at $2.12 vs $4.38 per thousand classifications."
+  },
+  {
+   "name": "Luna High",
+   "type": "Tool",
+   "quote": "DeepSeek v4.1 Flash low reasoning achieves TPR 0.849 vs 0.866 for Luna High, at $2.12 vs $4.38 per thousand classifications."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Applied Compute",
+   "relation": "uses",
+   "target": "AC2 training platform",
+   "quote": "Applied Compute describe how the reward-hacking monitors in their AC2 training platform work.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Applied Compute's AC2 training platform hosts their monitors; they use it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "AC2 training platform",
+   "relation": "uses",
+   "target": "monitor",
+   "quote": "Applied Compute describe how the reward-hacking monitors in their AC2 training platform work.",
+   "verifier": "supported",
+   "verifier_reason": "Monitors are described as being in the AC2 training platform, so the platform uses them.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "monitor",
+   "relation": "uses",
+   "target": "LLM judge",
+   "quote": "The monitor is a cheap LLM judge given the full trace including the chain-of-thought and tool calls, returning a confidence score for each trace.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the monitor is a cheap LLM judge, i.e., it is/uses an LLM judge.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Ari",
+   "relation": "uses",
+   "target": "Slack",
+   "quote": "Above a threshold (set for 2% false-positive rate), their research agent Ari launches an investigation, notifies the run owner on Slack, and can fix the task environment or stop the run.",
+   "verifier": "supported",
+   "verifier_reason": "Ari notifies the run owner on Slack, actively using Slack.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "monitor",
+   "relation": "evaluated_on",
+   "target": "internal benchmark",
+   "quote": "Monitors are calibrated on an internal benchmark of 278 positives and 2110 negatives built from human-reviewed Ari investigation traces and recall-optimized companion monitors, rather than on synthetic or instruction-induced trajectories.",
+   "verifier": "supported",
+   "verifier_reason": "Monitors are calibrated on an internal benchmark, i.e., tested/measured on it."
+  },
+  {
+   "source": "monitor",
+   "relation": "measured_by",
+   "target": "partial AUROC",
+   "quote": "the monitor optimizes partial AUROC over FPR <= 10%, and the threshold is set for FPR 2%",
+   "verifier": "supported",
+   "verifier_reason": "Monitor optimizes partial AUROC, i.e., is scored/optimized by that metric."
+  },
+  {
+   "source": "DeepSeek v4.1 Flash",
+   "relation": "measured_by",
+   "target": "TPR",
+   "quote": "DeepSeek v4.1 Flash low reasoning achieves TPR 0.849 vs 0.866 for Luna High, at $2.12 vs $4.38 per thousand classifications.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states DeepSeek v4.1 Flash achieves TPR 0.849."
+  },
+  {
+   "source": "DeepSeek v4.1 Flash",
+   "relation": "contrasts_with",
+   "target": "Luna High",
+   "quote": "DeepSeek v4.1 Flash low reasoning achieves TPR 0.849 vs 0.866 for Luna High, at $2.12 vs $4.38 per thousand classifications.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets DeepSeek v4.1 Flash against Luna High (TPR 0.849 vs 0.866)."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "monitor",
+   "relation": "measured_by",
+   "target": "FPR",
+   "quote": "the monitor optimizes partial AUROC over FPR <= 10%, and the threshold is set for FPR 2%",
+   "verifier": "co_mention",
+   "verifier_reason": "FPR is only a constraint/threshold, not the metric the monitor is measured by."
+  }
+ ]
+}

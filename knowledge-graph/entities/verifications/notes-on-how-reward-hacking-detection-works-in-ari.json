@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-how-reward-hacking-detection-works-in-ari",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1269,
+ "completion_tokens": 1078,
+ "reasoning_tokens": 667,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.0,
+ "completion_tokens_all": 1078,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Applied Compute",
+   "relation": "uses",
+   "target": "AC2 training platform",
+   "verdict": "supported",
+   "reason": "Quote says Applied Compute's AC2 training platform hosts their monitors; they use it."
+  },
+  {
+   "id": 1,
+   "source": "AC2 training platform",
+   "relation": "uses",
+   "target": "monitor",
+   "verdict": "supported",
+   "reason": "Monitors are described as being in the AC2 training platform, so the platform uses them."
+  },
+  {
+   "id": 2,
+   "source": "monitor",
+   "relation": "uses",
+   "target": "LLM judge",
+   "verdict": "supported",
+   "reason": "Quote states the monitor is a cheap LLM judge, i.e., it is/uses an LLM judge."
+  },
+  {
+   "id": 3,
+   "source": "Ari",
+   "relation": "uses",
+   "target": "Slack",
+   "verdict": "supported",
+   "reason": "Ari notifies the run owner on Slack, actively using Slack."
+  },
+  {
+   "id": 4,
+   "source": "monitor",
+   "relation": "evaluated_on",
+   "target": "internal benchmark",
+   "verdict": "supported",
+   "reason": "Monitors are calibrated on an internal benchmark, i.e., tested/measured on it."
+  },
+  {
+   "id": 5,
+   "source": "monitor",
+   "relation": "measured_by",
+   "target": "partial AUROC",
+   "verdict": "supported",
+   "reason": "Monitor optimizes partial AUROC, i.e., is scored/optimized by that metric."
+  },
+  {
+   "id": 6,
+   "source": "monitor",
+   "relation": "measured_by",
+   "target": "FPR",
+   "verdict": "co_mention",
+   "reason": "FPR is only a constraint/threshold, not the metric the monitor is measured by."
+  },
+  {
+   "id": 7,
+   "source": "DeepSeek v4.1 Flash",
+   "relation": "measured_by",
+   "target": "TPR",
+   "verdict": "supported",
+   "reason": "Quote states DeepSeek v4.1 Flash achieves TPR 0.849."
+  },
+  {
+   "id": 8,
+   "source": "DeepSeek v4.1 Flash",
+   "relation": "contrasts_with",
+   "target": "Luna High",
+   "verdict": "supported",
+   "reason": "Quote sets DeepSeek v4.1 Flash against Luna High (TPR 0.849 vs 0.866)."
+  }
+ ]
+}

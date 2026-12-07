@@ -6540,7 +6540,7 @@
   "type": "Concept",
   "quote": "longer context does not just add information, it amplifies conversational inertia",
   "id": "conversational-inertia",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
@@ -6558,7 +6558,7 @@
   "type": "Method",
   "quote": "Clip-context management makes the correction at inference time",
   "id": "clip-context-management",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
@@ -6567,7 +6567,7 @@
   "type": "Method",
   "quote": "Context Preference Learning pushes the same lever at training time",
   "id": "context-preference-learning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
@@ -6585,7 +6585,7 @@
   "type": "Method",
   "quote": "against 64.9% for sliding windows",
   "id": "sliding-windows",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
@@ -6594,7 +6594,7 @@
   "type": "Concept",
   "quote": "cuts diagonal inertia by 11% on Qwen3-8B",
   "id": "diagonal-inertia",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
@@ -6603,7 +6603,7 @@
   "type": "Method",
   "quote": "a DPO-based LoRA fine-tuning on short-versus-long preference pairs",
   "id": "dpo-based-lora-fine-tuning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "corpus-growth-re-gates-a-fused-retriever",
@@ -13255,6 +13255,114 @@
   "quote": "joint sparse + dense optimization (20-44% success) shows hybrid retrieval is a raised bar, not a wall",
   "id": "joint-sparse-+-dense-optimization",
   "how": "alias"
+ },
+ {
+  "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
+  "kind": "evergreen",
+  "surface": "reward-hacking monitor",
+  "type": "Tool",
+  "quote": "Calibrating a reward-hacking monitor on in-the-wild traces beats calibration on synthetic ones",
+  "id": "reward-hacking-monitor",
+  "how": "alias"
+ },
+ {
+  "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
+  "kind": "evergreen",
+  "surface": "in-the-wild traces",
+  "type": "Concept",
+  "quote": "Calibrating a reward-hacking monitor on in-the-wild traces beats calibration on synthetic ones",
+  "id": "in-the-wild-traces",
+  "how": "new"
+ },
+ {
+  "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
+  "kind": "evergreen",
+  "surface": "prompt iteration",
+  "type": "Method",
+  "quote": "prompt iteration runs on a small train split (84 positives, 716 negatives) at high reasoning",
+  "id": "prompt-iteration",
+  "how": "new"
+ },
+ {
+  "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
+  "kind": "evergreen",
+  "surface": "train split",
+  "type": "Concept",
+  "quote": "prompt iteration runs on a small train split (84 positives, 716 negatives) at high reasoning",
+  "id": "train-split",
+  "how": "new"
+ },
+ {
+  "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
+  "kind": "evergreen",
+  "surface": "Applied Compute monitor",
+  "type": "Tool",
+  "quote": "In the Applied Compute monitor, the calibration set grows from traces the run itself flags",
+  "id": "applied-compute-monitor",
+  "how": "new"
+ },
+ {
+  "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
+  "kind": "evergreen",
+  "surface": "flagged traces",
+  "type": "Concept",
+  "quote": "Ari investigations into flagged traces",
+  "id": "flagged-traces",
+  "how": "new"
+ },
+ {
+  "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
+  "kind": "evergreen",
+  "surface": "calibration set",
+  "type": "Concept",
+  "quote": "the calibration set grows from traces the run itself flags",
+  "id": "calibration-set",
+  "how": "alias"
+ },
+ {
+  "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
+  "kind": "evergreen",
+  "surface": "confidence score",
+  "type": "Metric",
+  "quote": "the confidence score stops meaning anything",
+  "id": "confidence-score",
+  "how": "new"
+ },
+ {
+  "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
+  "kind": "evergreen",
+  "surface": "DeepSeek v4.1 Flash",
+  "type": "Tool",
+  "quote": "the cheaper model, DeepSeek v4.1 Flash low reasoning at TPR 0.849",
+  "id": "deepseek-v4-flash",
+  "how": "alias"
+ },
+ {
+  "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
+  "kind": "evergreen",
+  "surface": "Luna High",
+  "type": "Tool",
+  "quote": "0.866 for Luna High",
+  "id": "luna-high",
+  "how": "new"
+ },
+ {
+  "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
+  "kind": "evergreen",
+  "surface": "TPR",
+  "type": "Metric",
+  "quote": "at TPR 0.849 vs 0.866",
+  "id": "tpr",
+  "how": "alias"
+ },
+ {
+  "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
+  "kind": "evergreen",
+  "surface": "hard negatives",
+  "type": "Concept",
+  "quote": "human-reviewed ambiguous positives and hard negatives from recall-optimized companion monitors",
+  "id": "hard-negatives",
+  "how": "new"
  },
  {
   "note": "in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions",
@@ -30969,6 +31077,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-how-reward-hacking-detection-works-in-ari",
+  "kind": "source-note",
+  "surface": "Applied Compute",
+  "type": "Organization",
+  "quote": "Applied Compute describe how the reward-hacking monitors in their AC2 training platform work.",
+  "id": "applied-compute",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-reward-hacking-detection-works-in-ari",
+  "kind": "source-note",
+  "surface": "AC2 training platform",
+  "type": "Tool",
+  "quote": "Applied Compute describe how the reward-hacking monitors in their AC2 training platform work.",
+  "id": "ac2-training-platform",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-reward-hacking-detection-works-in-ari",
+  "kind": "source-note",
+  "surface": "monitor",
+  "type": "Concept",
+  "quote": "The monitor is a cheap LLM judge given the full trace including the chain-of-thought and tool calls, returning a confidence score for each trace.",
+  "id": "monitor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-reward-hacking-detection-works-in-ari",
+  "kind": "source-note",
+  "surface": "LLM judge",
+  "type": "Method",
+  "quote": "The monitor is a cheap LLM judge given the full trace including the chain-of-thought and tool calls, returning a confidence score for each trace.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-reward-hacking-detection-works-in-ari",
+  "kind": "source-note",
+  "surface": "Ari",
+  "type": "Tool",
+  "quote": "Above a threshold (set for 2% false-positive rate), their research agent Ari launches an investigation, notifies the run owner on Slack, and can fix the task environment or stop the run.",
+  "id": "ari",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-reward-hacking-detection-works-in-ari",
+  "kind": "source-note",
+  "surface": "Slack",
+  "type": "Tool",
+  "quote": "Above a threshold (set for 2% false-positive rate), their research agent Ari launches an investigation, notifies the run owner on Slack, and can fix the task environment or stop the run.",
+  "id": "slack",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-reward-hacking-detection-works-in-ari",
+  "kind": "source-note",
+  "surface": "internal benchmark",
+  "type": "Dataset",
+  "quote": "Monitors are calibrated on an internal benchmark of 278 positives and 2110 negatives built from human-reviewed Ari investigation traces and recall-optimized companion monitors, rather than on synthetic or instruction-induced trajectories.",
+  "id": "internal-benchmark",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-reward-hacking-detection-works-in-ari",
+  "kind": "source-note",
+  "surface": "partial AUROC",
+  "type": "Metric",
+  "quote": "the monitor optimizes partial AUROC over FPR <= 10%, and the threshold is set for FPR 2%",
+  "id": "partial-auroc",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-reward-hacking-detection-works-in-ari",
+  "kind": "source-note",
+  "surface": "FPR",
+  "type": "Metric",
+  "quote": "the monitor optimizes partial AUROC over FPR <= 10%, and the threshold is set for FPR 2%",
+  "id": "fpr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-reward-hacking-detection-works-in-ari",
+  "kind": "source-note",
+  "surface": "TPR",
+  "type": "Metric",
+  "quote": "DeepSeek v4.1 Flash low reasoning achieves TPR 0.849 vs 0.866 for Luna High, at $2.12 vs $4.38 per thousand classifications.",
+  "id": "tpr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-reward-hacking-detection-works-in-ari",
+  "kind": "source-note",
+  "surface": "DeepSeek v4.1 Flash",
+  "type": "Tool",
+  "quote": "DeepSeek v4.1 Flash low reasoning achieves TPR 0.849 vs 0.866 for Luna High, at $2.12 vs $4.38 per thousand classifications.",
+  "id": "deepseek-v4-flash",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-reward-hacking-detection-works-in-ari",
+  "kind": "source-note",
+  "surface": "Luna High",
+  "type": "Tool",
+  "quote": "DeepSeek v4.1 Flash low reasoning achieves TPR 0.849 vs 0.866 for Luna High, at $2.12 vs $4.38 per thousand classifications.",
+  "id": "luna-high",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial",
   "kind": "source-note",
   "surface": "LLM-as-a-judge",
@@ -37365,7 +37581,7 @@
   "type": "Method",
   "quote": "a clip-context management scheme that periodically clears history to a short window",
   "id": "clip-context",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
@@ -37401,7 +37617,7 @@
   "type": "Dataset",
   "quote": "reaches 68.9% average over eight environments on Qwen3-8B",
   "id": "eight-environments",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
@@ -37410,7 +37626,7 @@
   "type": "Method",
   "quote": "Clip-context beats window and long context by breaking inertia, not by keeping more information.",
   "id": "window",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
@@ -37419,7 +37635,7 @@
   "type": "Method",
   "quote": "Clip-context beats window and long context by breaking inertia, not by keeping more information.",
   "id": "long-context",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",

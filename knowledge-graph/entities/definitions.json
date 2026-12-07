@@ -1046,6 +1046,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states abstraction layers obscure underlying prompts and responses, making debugging harder and tempting unnecessary complexity."
   },
+  "ac2-training-platform": {
+   "evidence_quote": "The monitor runs after every train step on a random sample of traces, giving a full trace (chain-of-thought and tool calls) to a cheap LLM judge that returns a confidence score.",
+   "generated_at": "2026-12-07T10:19:42-05:00",
+   "input_hash": "d8e54f847b8be484",
+   "model": "inkling-2-mini",
+   "name": "AC2 training platform",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-reward-hacking-detection-works-in-ari"
+   ],
+   "text": "AC2 training platform is a training platform whose reward-hacking monitors run after every train step on a random sample of traces, giving each full trace to a cheap LLM judge that returns a confidence score.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states AC2 monitors run after every train step on sampled traces, giving full traces to a cheap LLM judge returning confidence."
+  },
   "accelerator-seconds": {
    "evidence_quote": "runs at 25.3 accelerator-seconds vs 123.8 for the teacher in deployment",
    "generated_at": "2026-12-05T13:31:16-05:00",
@@ -4559,6 +4574,35 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "applied-compute": {
+   "generated_at": "2026-12-07T10:19:42-05:00",
+   "input_hash": "a8e411574c83bad6",
+   "model": "inkling-2-mini",
+   "name": "Applied Compute",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-reward-hacking-detection-works-in-ari"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "applied-compute-monitor": {
+   "evidence_quote": "In the Applied Compute monitor, the calibration set grows from traces the run itself flags",
+   "generated_at": "2026-12-07T10:20:13-05:00",
+   "input_hash": "59a5af898dd94b64",
+   "model": "inkling-2-mini",
+   "name": "Applied Compute monitor",
+   "prompt_version": "d4",
+   "source_notes": [
+    "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy"
+   ],
+   "text": "Applied Compute monitor is a reward-hacking monitor whose calibration set grows from traces the run itself flags, refreshed continuously as the monitor ships.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is a reward-hacking monitor whose calibration set grows from traces the run itself flags, refreshed continuously as it ships."
+  },
   "apps-code-backdooring": {
    "generated_at": "2026-12-05T22:25:59-05:00",
    "input_hash": "dd0350fd3470160f",
@@ -4710,6 +4754,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages call it a general benchmark with minimal reward-hacking decline and show verifier-guided repair gains measured by Arena-Hard preference."
+  },
+  "ari": {
+   "evidence_quote": "their research agent Ari launches an investigation, notifies the run owner on Slack, and can fix the task environment or stop the run",
+   "generated_at": "2026-12-07T10:20:13-05:00",
+   "input_hash": "891d39ebfc4d251f",
+   "model": "inkling-2-mini",
+   "name": "Ari",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-reward-hacking-detection-works-in-ari"
+   ],
+   "text": "Ari is a research agent that launches an investigation, notifies the run owner on Slack, and can fix the task environment or stop the run.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Ari is a research agent that launches an investigation, notifies the run owner on Slack, and can fix the task environment or stop the run."
   },
   "arize": {
    "evidence_quote": "Arize's tutorial builds agent evals from traces as a closed loop.",
@@ -8486,24 +8545,24 @@
    "verifier_reason": "Passage says a small human-labeled calibration dataset estimates judge sensitivity/specificity for Rogan-Gladen correction and confidence intervals, with adaptive allocation."
   },
   "calibration-set": {
-   "evidence_quote": "the human-labeled calibration set for an LLM-as-judge does not have a fixed size",
-   "generated_at": "2026-12-05T02:30:56-05:00",
-   "input_hash": "0305e835c7b9a784",
+   "evidence_quote": "Keep the calibration set frozen and versioned",
+   "generated_at": "2026-12-07T10:19:18-05:00",
+   "input_hash": "d10d667491bd4969",
    "model": "inkling-2-mini",
    "name": "calibration set",
    "prompt_version": "d4",
    "source_notes": [
+    "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
     "judge-drift-is-caught-by-strategic-sampling-over-component-level-traces",
     "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check",
     "notes-on-analyzing-ai-model-behavior-in-production",
     "notes-on-calibration-set-size-for-llm-as-judge-when-50-traces-is-enough-and-when-200-is-mandatory",
-    "notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog",
-    "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow"
+    "notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog"
    ],
-   "text": "A calibration set is a frozen, human-labeled dataset used to validate and recalibrate an LLM-as-judge; its size depends on the label marginals.",
+   "text": "A calibration set is a set of examples used to calibrate and validate judges and monitors, kept frozen and versioned, and refreshed or relabeled as models, rubrics and failure modes change.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe a frozen, human-labeled set for LLM-as-judge validation/recalibration, with size depending on label marginals."
+   "verifier_reason": "Passages describe it as a set of examples used to calibrate/validate judges and monitors, kept frozen/versioned, refreshed and relabeled as rubrics and failure modes change."
   },
   "calibration-suite": {
    "evidence_quote": "re-run the calibration suite on every change",
@@ -12648,6 +12707,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe a cheap fast primary handling 70-90% of cases, with a confidence threshold sending the residual to a more expensive fallback, cutting average cost without quality regression."
   },
+  "confidence-score": {
+   "generated_at": "2026-12-07T10:20:13-05:00",
+   "input_hash": "3e5f5ef207bfade8",
+   "model": "inkling-2-mini",
+   "name": "confidence score",
+   "prompt_version": "d4",
+   "source_notes": [
+    "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "confidence-scoring": {
    "evidence_quote": "confidence is a routing decision among response, clarification, review, and abstention",
    "generated_at": "2026-12-05T09:19:21-05:00",
@@ -16735,21 +16808,23 @@
    "verifier_reason": "Passages place DeepSeek-V4 among seven models in compaction/governance-decay experiments, with violation rates up to 59% and 65%."
   },
   "deepseek-v4-flash": {
-   "evidence_quote": "The authors run the loop on BALROG with a frozen DeepSeek-V4-Flash backbone",
-   "generated_at": "2026-12-06T18:22:35-05:00",
-   "input_hash": "69a4541fe980c0a2",
+   "evidence_quote": "DeepSeek v4.1 Flash low reasoning achieves TPR 0.849 vs 0.866 for Luna High",
+   "generated_at": "2026-12-07T10:19:18-05:00",
+   "input_hash": "3e62c531c01345c7",
    "model": "inkling-2-mini",
    "name": "DeepSeek V4 Flash",
    "prompt_version": "d4",
    "source_notes": [
+    "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
     "notes-on-auto-router-for-llms-when-automatic-model-routing-pays-off",
     "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
+    "notes-on-how-reward-hacking-detection-works-in-ari",
     "notes-on-tinyastral-transferring-self-evolving-harnesses-to-tiny-generalist-manipulation-agents"
    ],
-   "text": "DeepSeek V4 Flash is a model used as a frozen backbone in harness-evolution experiments and as a frozen planner whose performance is compared with evolved harnesses.",
+   "text": "DeepSeek V4 Flash is a low-cost model used as a backbone and classifier in agentic and evaluation workflows, including reward-hacking monitoring and model routing, where it nearly matches higher-cost options at lower price.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as a frozen backbone in harness-evolution and as a frozen planner whose performance is improved by evolved harnesses."
+   "verifier_reason": "Passages show it as a low-cost model used as backbone/classifier in monitoring, routing and agentic workflows, nearly matching higher-cost options at lower price."
   },
   "deepseek-v4-flash-xhigh": {
    "generated_at": "2026-12-05T15:38:44-05:00",
@@ -23818,6 +23893,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "flagged-traces": {
+   "evidence_quote": "Ari investigations into flagged traces",
+   "generated_at": "2026-12-07T10:20:13-05:00",
+   "input_hash": "de10226aaf3f98e8",
+   "model": "inkling-2-mini",
+   "name": "flagged traces",
+   "prompt_version": "d4",
+   "source_notes": [
+    "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy"
+   ],
+   "text": "Flagged traces are traces the run itself flags, which Ari investigates.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage links flagged traces to traces the run itself flags and to Ari investigations into them."
+  },
   "flake": {
    "evidence_quote": "A flake corrupts the loop in four ways.",
    "generated_at": "2026-12-05T02:44:23-05:00",
@@ -24497,19 +24587,20 @@
    "verifier_reason": "Passage gives the same four-week sequence for agent observability."
   },
   "fpr": {
-   "evidence_quote": "Use per-judge FPR/FNR, not aggregate accuracy, in evaluation reports.",
-   "generated_at": "2026-12-04T23:34:42-05:00",
-   "input_hash": "cd6a98f908585e73",
+   "evidence_quote": "the threshold is set for FPR 2%",
+   "generated_at": "2026-12-07T10:19:42-05:00",
+   "input_hash": "9b6ab0063b57904e",
    "model": "inkling-2-mini",
    "name": "FPR",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-can-we-trust-llm-judges-a-study-of-capability-dependent-biases-and-multi-judge-ensemble"
+    "notes-on-can-we-trust-llm-judges-a-study-of-capability-dependent-biases-and-multi-judge-ensemble",
+    "notes-on-how-reward-hacking-detection-works-in-ari"
    ],
-   "text": "FPR is a per-judge evaluation measure reported alongside FNR in evaluation reports, rather than aggregate accuracy.",
+   "text": "FPR is a metric used to set monitor thresholds and compare judges, appearing as self-preference gaps and as an operating-regime bound.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage says to use per-judge FPR/FNR, not aggregate accuracy, in evaluation reports."
+   "verifier_reason": "Passages tie FPR to monitor thresholds/operating regime, per-judge evaluation, and self-preference gaps."
   },
   "frames": {
    "evidence_quote": "on FRAMES and MuSiQue 4-hop",
@@ -28690,6 +28781,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly describes it as replacing softmax averaging with per-head hard max to cut long-context false negatives."
   },
+  "hard-negatives": {
+   "generated_at": "2026-12-07T10:20:32-05:00",
+   "input_hash": "d74194ea6fad3f90",
+   "model": "inkling-2-mini",
+   "name": "hard negatives",
+   "prompt_version": "d4",
+   "source_notes": [
+    "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "hard-split-first-error-detection": {
    "evidence_quote": "gate releases on hard-split first-error detection rather than aggregate pass^k",
    "generated_at": "2026-12-06T00:32:44-05:00",
@@ -31560,6 +31665,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages contrast implicit, normal-appearing in-the-wild hacking with instructed hacking, whose reasoning exposes intent."
   },
+  "in-the-wild-traces": {
+   "evidence_quote": "the monitor must see the hacking that actually emerges, not the version an instructed prober creates",
+   "generated_at": "2026-12-07T10:20:32-05:00",
+   "input_hash": "7a784c4c4b0913e2",
+   "model": "inkling-2-mini",
+   "name": "in-the-wild traces",
+   "prompt_version": "d4",
+   "source_notes": [
+    "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy"
+   ],
+   "text": "In-the-wild traces are traces of reward hacking that actually emerge, used to calibrate monitors rather than synthetic or instructed-prober trajectories.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says monitors must see hacking that actually emerges, not instructed-prober versions, and that calibration on in-the-wild traces beats synthetic."
+  },
   "in-the-wild-trained-monitors": {
    "evidence_quote": "In-the-wild-trained monitors generalize better to unseen hacking types.",
    "generated_at": "2026-12-05T01:38:38-05:00",
@@ -32679,6 +32799,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage defines the intern test as whether an intern could use a tool given nothing but what the model is given."
+  },
+  "internal-benchmark": {
+   "evidence_quote": "an internal benchmark of 278 positives and 2110 negatives built from human-reviewed Ari investigation traces and recall-optimized companion monitors",
+   "generated_at": "2026-12-07T10:20:32-05:00",
+   "input_hash": "bd77505fd7fb4bc4",
+   "model": "inkling-2-mini",
+   "name": "internal benchmark",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-reward-hacking-detection-works-in-ari"
+   ],
+   "text": "An internal benchmark is a set of 278 positives and 2110 negatives built from human-reviewed Ari investigation traces and recall-optimized companion monitors, used to calibrate monitors.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states monitors are calibrated on an internal benchmark of 278 positives and 2110 negatives built from human-reviewed Ari traces and recall-optimized companion monitors."
   },
   "internal-codex-traffic": {
    "generated_at": "2026-12-05T04:30:50-05:00",
@@ -37410,6 +37545,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "luna-high": {
+   "evidence_quote": "DeepSeek v4.1 Flash low reasoning achieves TPR 0.849 vs 0.866 for Luna High, at $2.12 vs $4.38 per thousand classifications.",
+   "generated_at": "2026-12-07T10:19:42-05:00",
+   "input_hash": "907044f96d11f940",
+   "model": "inkling-2-mini",
+   "name": "Luna High",
+   "prompt_version": "d4",
+   "source_notes": [
+    "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
+    "notes-on-how-reward-hacking-detection-works-in-ari"
+   ],
+   "text": "Luna High is a model used as the high-TPR option in reward-hacking monitor classification, reaching TPR 0.866 at $4.38 per thousand classifications.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages identify Luna High as the high-TPR option with TPR 0.866 and $4.38 per thousand classifications."
+  },
   "machiavellian-judges": {
    "evidence_quote": "\"Machiavellian Judges\" that recognize quality yet favor their own outputs",
    "generated_at": "2026-12-05T09:23:24-05:00",
@@ -40328,6 +40479,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages describe fine-tuned ModernBERT as a monitor/classifier and a token-level detector over answer tokens."
+  },
+  "monitor": {
+   "evidence_quote": "The monitor is a cheap LLM judge given the full trace including the chain-of-thought and tool calls, returning a confidence score for each trace.",
+   "generated_at": "2026-12-07T10:20:32-05:00",
+   "input_hash": "2b6ffce9fd3bf0e2",
+   "model": "inkling-2-mini",
+   "name": "monitor",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-reward-hacking-detection-works-in-ari"
+   ],
+   "text": "A monitor is a cheap LLM judge that runs after every train step on a random sample of traces and returns a confidence score for each trace.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the monitor runs after every train step on a random sample of traces, is a cheap LLM judge, and returns a confidence score per trace."
   },
   "monitor-for-prompt-drift---ai-evaluation-monitoring": {
    "generated_at": "2026-12-06T03:30:14-05:00",
@@ -45007,6 +45173,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes a code parser and parser changes affecting files parsed across codebases."
   },
+  "partial-auroc": {
+   "evidence_quote": "the monitor optimizes partial AUROC over FPR <= 10%",
+   "generated_at": "2026-12-07T10:20:50-05:00",
+   "input_hash": "3228a4e8b6f0e1d4",
+   "model": "inkling-2-mini",
+   "name": "partial AUROC",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-reward-hacking-detection-works-in-ari"
+   ],
+   "text": "Partial AUROC is a measure the monitor optimizes over FPR <= 10%, used instead of F1 or AUROC to cover the operating regime.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the monitor optimizes partial AUROC over FPR <= 10% instead of F1 or AUROC to cover the operating regime."
+  },
   "partial-credit": {
    "evidence_quote": "Benchmarks therefore award partial credit along the attack chain",
    "generated_at": "2026-12-04T15:19:22-05:00",
@@ -48625,6 +48806,21 @@
    "type": "Paper",
    "verdict": "supported",
    "verifier_reason": "Passages identify it as an OpenAI report documenting 27 jailbreak-shaped summaries across one training run."
+  },
+  "prompt-iteration": {
+   "evidence_quote": "prompt iteration runs on a small train split (84 positives, 716 negatives) at high reasoning",
+   "generated_at": "2026-12-07T10:20:50-05:00",
+   "input_hash": "578baf7c1b8c1caa",
+   "model": "inkling-2-mini",
+   "name": "prompt iteration",
+   "prompt_version": "d4",
+   "source_notes": [
+    "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy"
+   ],
+   "text": "Prompt iteration is a step in the in-the-wild recipe that runs on a small train split (84 positives, 716 negatives) at high reasoning.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies prompt iteration as a named part of the in-the-wild recipe running on the small train split at high reasoning."
   },
   "prompt-length": {
    "evidence_quote": "track cheap proxies: prompt length per returning-user cohort",
@@ -59477,6 +59673,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage explicitly calls it the previous best outcome-level RM, i.e. an outcome-level reward model."
   },
+  "slack": {
+   "generated_at": "2026-12-07T10:20:50-05:00",
+   "input_hash": "835fbeea228474d3",
+   "model": "inkling-2-mini",
+   "name": "Slack",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-reward-hacking-detection-works-in-ari"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "slice-analysis": {
    "evidence_quote": "Slice analysis exposes drift that aggregate accuracy hides.",
    "generated_at": "2026-12-06T13:44:36-05:00",
@@ -66173,19 +66383,21 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "tpr": {
-   "evidence_quote": "at 20-40% FPR probes reach substantially better TPR",
-   "generated_at": "2026-12-05T01:45:57-05:00",
-   "input_hash": "ae4683c13e5c598b",
+   "evidence_quote": "at TPR 0.849 vs 0.866",
+   "generated_at": "2026-12-07T10:19:18-05:00",
+   "input_hash": "1dded0b381917e7a",
    "model": "inkling-2-mini",
    "name": "TPR",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-detecting-high-stakes-interactions-with-activation-probes"
+    "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
+    "notes-on-detecting-high-stakes-interactions-with-activation-probes",
+    "notes-on-how-reward-hacking-detection-works-in-ari"
    ],
-   "text": "TPR is a metric for detection performance, indicating how many high-stakes cases are caught at a given false-positive rate.",
+   "text": "TPR is a metric used to compare monitors and classifiers, reported alongside FPR and cost.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage ties TPR to probes catching high-stakes cases at given false-positive rates."
+   "verifier_reason": "Passages use TPR to compare monitors/classifiers, reported alongside FPR and cost."
   },
   "trace": {
    "evidence_quote": "TRACE targets multi-turn agentic reinforcement learning by treating each ReAct-style thought-action-observation turn as a semantically distinct node in a tree-structured rollout",
@@ -66539,6 +66751,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state traffic replay, with shadow-mode deployment, measures false blocks and false allows against real agent behavior before enforcement."
+  },
+  "train-split": {
+   "evidence_quote": "prompt iteration runs on a small train split (84 positives, 716 negatives) at high reasoning",
+   "generated_at": "2026-12-07T10:20:50-05:00",
+   "input_hash": "dbb5e641477662be",
+   "model": "inkling-2-mini",
+   "name": "train split",
+   "prompt_version": "d4",
+   "source_notes": [
+    "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy"
+   ],
+   "text": "A train split is the small set of traces (84 positives, 716 negatives) on which prompt iteration runs at high reasoning.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes the small train split (84 positives, 716 negatives) on which prompt iteration runs at high reasoning."
   },
   "trained-confession": {
    "evidence_quote": "a trained confession fires at the moment the misbehavior happens",
@@ -71401,5 +71628,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-07T09:22:23-05:00"
+ "updated_at": "2026-12-07T10:21:12-05:00"
 }
