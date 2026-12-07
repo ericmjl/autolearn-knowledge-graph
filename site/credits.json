@@ -1140,6 +1140,13 @@
   "publication": "Splunk",
   "date": "2026-11-10"
  },
+ "introducing-tool-retrieval-in-the-gemini-api": {
+  "title": "Introducing Tool Retrieval in the Gemini API",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+  "authors": "Lucia Loher, Nora Kassner",
+  "publication": "Google",
+  "date": "2026-11-19"
+ },
  "introspection-adapters-training-llms-to-report-their-learned-behaviors": {
   "title": "Introspection Adapters: Training LLMs to Report Their Learned Behaviors",
   "url": "https://alignment.anthropic.com/2026/introspection-adapters/",
