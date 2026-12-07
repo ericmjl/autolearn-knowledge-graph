@@ -12412,7 +12412,8 @@
    "name": "LLM evaluation",
    "type": "Concept",
    "aliases": [
-    "LLM evaluations"
+    "LLM evaluations",
+    "LLM Evaluation Framework"
    ],
    "status": "auto"
   },
@@ -27830,6 +27831,96 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "output-only-evaluation": {
+   "name": "output-only evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "full-trajectory": {
+   "name": "full trajectory",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "grounding-and-context-use": {
+   "name": "grounding and context use",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "user-experience-quality": {
+   "name": "user experience quality",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "security-and-safety": {
+   "name": "security and safety",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "production-monitoring-to-dataset-loop": {
+   "name": "production-monitoring-to-dataset loop",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structured-rubrics": {
+   "name": "structured rubrics",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rag-evaluation": {
+   "name": "RAG evaluation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-precision": {
+   "name": "context precision",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "response-faithfulness": {
+   "name": "response faithfulness",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "step-level-metrics": {
+   "name": "step-level metrics",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "thread-level-outcomes": {
+   "name": "thread-level outcomes",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trace-level-evaluation": {
+   "name": "Trace-level evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "output-only-checks": {
+   "name": "Output-only checks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "consistency-monitoring": {
+   "name": "Consistency monitoring",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -39295,6 +39386,86 @@
    "string": 0.816,
    "cosine": 0.799,
    "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "output-only evaluation",
+   "b": "human-only evaluation",
+   "b_id": "human-only-evaluation",
+   "string": 0.791,
+   "cosine": 0.819,
+   "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "structured rubrics",
+   "b": "Structured friction",
+   "b_id": "structured-friction",
+   "string": 0.778,
+   "cosine": 0.782,
+   "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "RAG evaluation",
+   "b": "evaluation",
+   "b_id": "evaluation",
+   "string": 0.833,
+   "cosine": 0.787,
+   "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "context precision",
+   "b": "precision",
+   "b_id": "precision",
+   "string": 0.692,
+   "cosine": 0.865,
+   "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "response faithfulness",
+   "b": "reporting faithfulness",
+   "b_id": "reporting-faithfulness",
+   "string": 0.837,
+   "cosine": 0.869,
+   "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "step-level metrics",
+   "b": "rollout-level metrics",
+   "b_id": "rollout-level-metrics",
+   "string": 0.757,
+   "cosine": 0.787,
+   "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Output-only checks",
+   "b": "output-only traces",
+   "b_id": "output-only-traces",
+   "string": 0.824,
+   "cosine": 0.878,
+   "note": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Consistency monitoring",
+   "b": "online monitoring",
+   "b_id": "online-monitoring",
+   "string": 0.769,
+   "cosine": 0.76,
+   "note": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

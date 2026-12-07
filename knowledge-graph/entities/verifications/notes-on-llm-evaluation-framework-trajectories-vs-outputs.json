@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1260,
+ "completion_tokens": 1587,
+ "reasoning_tokens": 1164,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.6,
+ "completion_tokens_all": 1587,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "full trajectory",
+   "relation": "improves_on",
+   "target": "output-only evaluation",
+   "verdict": "supported",
+   "reason": "Quote says output-only misses failures and recommends scoring full trajectory."
+  },
+  {
+   "id": 1,
+   "source": "full trajectory",
+   "relation": "uses",
+   "target": "judges",
+   "verdict": "supported",
+   "reason": "Quote says scoring the full trajectory uses judges calibrated against human labels."
+  },
+  {
+   "id": 2,
+   "source": "judges",
+   "relation": "depends_on",
+   "target": "human labels",
+   "verdict": "supported",
+   "reason": "Quote says judges are calibrated against human labels, relying on them."
+  },
+  {
+   "id": 3,
+   "source": "production-monitoring-to-dataset loop",
+   "relation": "uses",
+   "target": "regression tests",
+   "verdict": "supported",
+   "reason": "Quote says the loop turns live failures into regression tests."
+  },
+  {
+   "id": 4,
+   "source": "Trajectory evaluation",
+   "relation": "contrasts_with",
+   "target": "output-only evaluation",
+   "verdict": "supported",
+   "reason": "Quote contrasts output-only checks with trajectory evaluation."
+  },
+  {
+   "id": 5,
+   "source": "RAG evaluation",
+   "relation": "measured_by",
+   "target": "context precision",
+   "verdict": "supported",
+   "reason": "Quote lists context precision as a retrieval metric for RAG evaluation."
+  },
+  {
+   "id": 6,
+   "source": "RAG evaluation",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "Quote lists recall as a retrieval metric for RAG evaluation."
+  },
+  {
+   "id": 7,
+   "source": "RAG evaluation",
+   "relation": "contrasts_with",
+   "target": "response faithfulness",
+   "verdict": "co_mention",
+   "reason": "Quote separates retrieval metrics from response faithfulness, not RAG evaluation itself."
+  },
+  {
+   "id": 8,
+   "source": "Production monitoring",
+   "relation": "uses",
+   "target": "step-level metrics",
+   "verdict": "supported",
+   "reason": "Quote says production monitoring tracks step-level metrics."
+  },
+  {
+   "id": 9,
+   "source": "Production monitoring",
+   "relation": "uses",
+   "target": "thread-level outcomes",
+   "verdict": "supported",
+   "reason": "Quote says production monitoring tracks thread-level outcomes too."
+  },
+  {
+   "id": 10,
+   "source": "LLM-as-a-judge",
+   "relation": "uses",
+   "target": "structured rubrics",
+   "verdict": "supported",
+   "reason": "Quote says LLM-as-a-judge needs structured rubrics."
+  }
+ ]
+}

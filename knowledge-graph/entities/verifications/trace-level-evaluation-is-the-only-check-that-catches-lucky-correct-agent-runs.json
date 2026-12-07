@@ -1,0 +1,46 @@
+{
+ "note": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1067,
+ "completion_tokens": 506,
+ "reasoning_tokens": 319,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.6,
+ "completion_tokens_all": 506,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Claim-level faithfulness",
+   "relation": "contrasts_with",
+   "target": "Trajectory evaluation",
+   "verdict": "supported",
+   "reason": "Quote sets the two levels against each other as catching different things."
+  },
+  {
+   "id": 1,
+   "source": "LLM-as-a-judge",
+   "relation": "uses",
+   "target": "Structured rubrics",
+   "verdict": "wrong_type",
+   "reason": "Quote says LLM-as-a-judge needs structured rubrics, i.e. depends on them, not uses."
+  },
+  {
+   "id": 2,
+   "source": "LLM-as-a-judge",
+   "relation": "depends_on",
+   "target": "Calibration",
+   "verdict": "supported",
+   "reason": "Quote says LLM-as-a-judge needs calibration against human-labeled examples."
+  },
+  {
+   "id": 3,
+   "source": "LLM-as-a-judge",
+   "relation": "depends_on",
+   "target": "Consistency monitoring",
+   "verdict": "supported",
+   "reason": "Quote says LLM-as-a-judge needs consistency monitoring to catch drift."
+  }
+ ]
+}

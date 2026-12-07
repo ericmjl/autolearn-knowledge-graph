@@ -1,0 +1,223 @@
+{
+ "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "f900880029fb53b2",
+ "extracted_at": "2026-12-07T05:13:57-05:00",
+ "seconds": 421.1,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 5991,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "LLM Evaluation Framework",
+   "type": "Concept",
+   "quote": "Notes on: LLM Evaluation Framework: Trajectories vs. Outputs"
+  },
+  {
+   "name": "output-only evaluation",
+   "type": "Concept",
+   "quote": "output-only evaluation misses the failures in agents that execute dozens of tool calls, retrievals, and reasoning steps before answering"
+  },
+  {
+   "name": "full trajectory",
+   "type": "Concept",
+   "quote": "They recommend scoring the full trajectory across grounding and context use, user experience quality, and security and safety"
+  },
+  {
+   "name": "grounding and context use",
+   "type": "Concept",
+   "quote": "scoring the full trajectory across grounding and context use, user experience quality, and security and safety"
+  },
+  {
+   "name": "user experience quality",
+   "type": "Concept",
+   "quote": "scoring the full trajectory across grounding and context use, user experience quality, and security and safety"
+  },
+  {
+   "name": "security and safety",
+   "type": "Concept",
+   "quote": "scoring the full trajectory across grounding and context use, user experience quality, and security and safety"
+  },
+  {
+   "name": "judges",
+   "type": "Method",
+   "quote": "with judges calibrated against human labels"
+  },
+  {
+   "name": "human labels",
+   "type": "Concept",
+   "quote": "with judges calibrated against human labels"
+  },
+  {
+   "name": "production-monitoring-to-dataset loop",
+   "type": "Method",
+   "quote": "plus a production-monitoring-to-dataset loop that turns live failures into regression tests"
+  },
+  {
+   "name": "regression tests",
+   "type": "Concept",
+   "quote": "turns live failures into regression tests"
+  },
+  {
+   "name": "Trajectory evaluation",
+   "type": "Method",
+   "quote": "Trajectory evaluation scores the execution path."
+  },
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "LLM-as-a-judge needs structured rubrics, multiple judge passes with aggregate scores, calibration against human-labeled examples, decomposition into simple checks, and monitoring of judge consistency to catch drift."
+  },
+  {
+   "name": "structured rubrics",
+   "type": "Method",
+   "quote": "LLM-as-a-judge needs structured rubrics, multiple judge passes with aggregate scores"
+  },
+  {
+   "name": "RAG evaluation",
+   "type": "Method",
+   "quote": "RAG evaluation must separate retrieval metrics (context precision, recall) from response faithfulness"
+  },
+  {
+   "name": "context precision",
+   "type": "Metric",
+   "quote": "RAG evaluation must separate retrieval metrics (context precision, recall) from response faithfulness"
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "RAG evaluation must separate retrieval metrics (context precision, recall) from response faithfulness"
+  },
+  {
+   "name": "response faithfulness",
+   "type": "Concept",
+   "quote": "RAG evaluation must separate retrieval metrics (context precision, recall) from response faithfulness"
+  },
+  {
+   "name": "Production monitoring",
+   "type": "Method",
+   "quote": "Production monitoring closes a failure flywheel."
+  },
+  {
+   "name": "step-level metrics",
+   "type": "Metric",
+   "quote": "Production monitoring tracks step-level metrics (tool call failures, retrieval degradation, reasoning errors)"
+  },
+  {
+   "name": "thread-level outcomes",
+   "type": "Metric",
+   "quote": "thread-level outcomes that show whether complete conversations achieved their goals"
+  }
+ ],
+ "relations": [
+  {
+   "source": "full trajectory",
+   "relation": "improves_on",
+   "target": "output-only evaluation",
+   "quote": "output-only evaluation misses the failures in agents that execute dozens of tool calls, retrievals, and reasoning steps before answering. They recommend scoring the full trajectory",
+   "verifier": "supported",
+   "verifier_reason": "Quote says output-only misses failures and recommends scoring full trajectory."
+  },
+  {
+   "source": "full trajectory",
+   "relation": "uses",
+   "target": "judges",
+   "quote": "scoring the full trajectory across grounding and context use, user experience quality, and security and safety, with judges calibrated against human labels",
+   "verifier": "supported",
+   "verifier_reason": "Quote says scoring the full trajectory uses judges calibrated against human labels.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "judges",
+   "relation": "depends_on",
+   "target": "human labels",
+   "quote": "with judges calibrated against human labels",
+   "verifier": "supported",
+   "verifier_reason": "Quote says judges are calibrated against human labels, relying on them."
+  },
+  {
+   "source": "production-monitoring-to-dataset loop",
+   "relation": "uses",
+   "target": "regression tests",
+   "quote": "a production-monitoring-to-dataset loop that turns live failures into regression tests",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the loop turns live failures into regression tests.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Trajectory evaluation",
+   "relation": "contrasts_with",
+   "target": "output-only evaluation",
+   "quote": "Single-turn, deterministic-path, or prototype systems are fine with output-only or retrieval/faithfulness checks; trajectory evaluation pays off when step order and selection matter",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts output-only checks with trajectory evaluation."
+  },
+  {
+   "source": "RAG evaluation",
+   "relation": "measured_by",
+   "target": "context precision",
+   "quote": "RAG evaluation must separate retrieval metrics (context precision, recall) from response faithfulness",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists context precision as a retrieval metric for RAG evaluation."
+  },
+  {
+   "source": "RAG evaluation",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "RAG evaluation must separate retrieval metrics (context precision, recall) from response faithfulness",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists recall as a retrieval metric for RAG evaluation."
+  },
+  {
+   "source": "LLM-as-a-judge",
+   "relation": "uses",
+   "target": "structured rubrics",
+   "quote": "LLM-as-a-judge needs structured rubrics, multiple judge passes with aggregate scores",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LLM-as-a-judge needs structured rubrics.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 21,
+  "relations": 11
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "RAG evaluation",
+   "relation": "contrasts_with",
+   "target": "response faithfulness",
+   "quote": "RAG evaluation must separate retrieval metrics (context precision, recall) from response faithfulness",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote separates retrieval metrics from response faithfulness, not RAG evaluation itself."
+  },
+  {
+   "source": "Production monitoring",
+   "relation": "uses",
+   "target": "step-level metrics",
+   "quote": "Production monitoring tracks step-level metrics (tool call failures, retrieval degradation, reasoning errors)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says production monitoring tracks step-level metrics.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "Production monitoring",
+   "relation": "uses",
+   "target": "thread-level outcomes",
+   "quote": "Production monitoring tracks step-level metrics (tool call failures, retrieval degradation, reasoning errors) and thread-level outcomes that show whether complete conversations achieved their goals",
+   "verifier": "supported",
+   "verifier_reason": "Quote says production monitoring tracks thread-level outcomes too.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

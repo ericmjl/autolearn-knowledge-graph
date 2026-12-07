@@ -9966,20 +9966,21 @@
    "verifier_reason": "Passage says claim-level citation support must be checked and paragraphs flagged when citations do not support claims."
   },
   "claim-level-faithfulness": {
-   "evidence_quote": "claim-level faithfulness checks that the answer stayed inside the retrieved context",
-   "generated_at": "2026-12-06T08:19:30-05:00",
-   "input_hash": "9dc915b3584b5179",
+   "evidence_quote": "the check asks whether each sentence is supported by the retrieved context",
+   "generated_at": "2026-12-07T05:24:17-05:00",
+   "input_hash": "f8244b1ffa925893",
    "model": "inkling-2-mini",
    "name": "Claim-level faithfulness",
    "prompt_version": "d4",
    "source_notes": [
     "freshness-is-a-governance-layer-that-grounding-and-faithfulness-cannot-see",
-    "notes-on-monitoring-rag-quality-in-production-rag-eval"
+    "notes-on-monitoring-rag-quality-in-production-rag-eval",
+    "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs"
    ],
-   "text": "Claim-level faithfulness is a metric that checks whether an answer stayed inside the retrieved context.",
+   "text": "Claim-level faithfulness is a check that asks whether each sentence of an answer is supported by the retrieved context, localizing one unsupported clause inside an otherwise correct answer.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as checking that the answer stayed inside the retrieved context."
+   "verifier_reason": "Passages state it checks whether each sentence is supported by retrieved context and localizes unsupported clauses."
   },
   "claim-level-judges": {
    "generated_at": "2026-12-04T13:44:39-05:00",
@@ -12710,6 +12711,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states RiskTrace-Debias is an inference-time pipeline built on evidence-first precommitment, social-metadata masking, and consistency-gated arbitration."
   },
+  "consistency-monitoring": {
+   "evidence_quote": "consistency monitoring to catch drift",
+   "generated_at": "2026-12-07T05:25:01-05:00",
+   "input_hash": "6877cc714b8f469b",
+   "model": "inkling-2-mini",
+   "name": "Consistency monitoring",
+   "prompt_version": "d4",
+   "source_notes": [
+    "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs"
+   ],
+   "text": "Consistency monitoring is a check used in LLM-as-a-judge evaluation to catch drift.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states LLM-as-a-judge needs consistency monitoring to catch drift."
+  },
   "constraint-compilation": {
    "evidence_quote": "practical constraint compilation from user instructions, tool schemas, repository metadata, organizational policy, and runtime context",
    "generated_at": "2026-12-05T11:24:12-05:00",
@@ -13361,6 +13377,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage links context isolation to subtasks generating high-volume, mostly irrelevant context."
+  },
+  "context-precision": {
+   "evidence_quote": "retrieval metrics (context precision, recall)",
+   "generated_at": "2026-12-07T05:25:01-05:00",
+   "input_hash": "c0eb3d6a92b18a1e",
+   "model": "inkling-2-mini",
+   "name": "context precision",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-evaluation-framework-trajectories-vs-outputs"
+   ],
+   "text": "Context precision is a retrieval metric used in RAG evaluation.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists context precision as a retrieval metric in RAG evaluation."
   },
   "context-question-answer-triple": {
    "evidence_quote": "detection must run on the context-question-answer triple.",
@@ -24913,6 +24944,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes traditional full-text search results combined with vector-retrieved chunks in hybrid search to recover facts semantic search may miss."
   },
+  "full-trajectory": {
+   "evidence_quote": "scoring the full trajectory across grounding and context use, user experience quality, and security and safety",
+   "generated_at": "2026-12-07T05:25:01-05:00",
+   "input_hash": "6b1786275a14e5d8",
+   "model": "inkling-2-mini",
+   "name": "full trajectory",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-evaluation-framework-trajectories-vs-outputs"
+   ],
+   "text": "The full trajectory is the complete sequence of an agent's tool calls, retrievals, and reasoning steps, recommended to be scored across grounding and context use, user experience quality, and security and safety.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage recommends scoring the full trajectory across grounding/context use, UX quality, and security/safety; agent steps implied."
+  },
   "full-turn-evals": {
    "evidence_quote": "Full-turn evals must grade response, trajectory, and state changes, not just say-things.",
    "generated_at": "2026-12-04T20:18:39-05:00",
@@ -27559,6 +27605,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state grounding anchors a model in external documents, lowers hallucination but cannot guarantee it; model may misread, blend, or ignore context."
+  },
+  "grounding-and-context-use": {
+   "evidence_quote": "scoring the full trajectory across grounding and context use",
+   "generated_at": "2026-12-07T05:25:21-05:00",
+   "input_hash": "ab76818a7bb6d821",
+   "model": "inkling-2-mini",
+   "name": "grounding and context use",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-evaluation-framework-trajectories-vs-outputs"
+   ],
+   "text": "Grounding and context use is one of the dimensions scored across an agent's full trajectory, alongside user experience quality and security and safety.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it is one of the dimensions scored across an agent's full trajectory, alongside user experience quality and security and safety."
   },
   "grounding-evidence": {
    "evidence_quote": "The grounding evidence shows that retrieval anchors the model to supplied sources",
@@ -32751,8 +32812,8 @@
   },
   "judge": {
    "evidence_quote": "an LLM judge is a measurement instrument, not a reliable oracle",
-   "generated_at": "2026-12-07T02:25:55-05:00",
-   "input_hash": "a6fb2d57662c715d",
+   "generated_at": "2026-12-07T05:24:17-05:00",
+   "input_hash": "9fe080195af8435d",
    "model": "inkling-2-mini",
    "name": "judge",
    "prompt_version": "d4",
@@ -32760,14 +32821,14 @@
     "notes-on-1-introduction",
     "notes-on-analyzing-ai-model-behavior-in-production",
     "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+    "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
     "notes-on-verification-as-an-architectural-layer-for-llm-agents",
-    "notes-on-who-watches-the-judge-calibrating-llm-as-a-judge",
-    "release-gates-consume-statistical-consistency-and-calibrated-judgment-not-one-green-run"
+    "notes-on-who-watches-the-judge-calibrating-llm-as-a-judge"
    ],
-   "text": "A judge is an evaluator that scores model outputs or selects candidates, used to measure agreement with human labels; it is a measurement instrument, not a reliable oracle.",
+   "text": "A judge is an evaluator that scores or selects outputs, traces, or candidates, often an LLM, and must be calibrated against human labels and kept calibrated over time.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe the judge as an evaluator that scores outputs/selects candidates, calibrated against human labels, a measurement instrument not a reliable oracle."
+   "verifier_reason": "Passages describe judges selecting candidates/scoring outputs and requiring calibration against human labels over time."
   },
   "judge-bench": {
    "evidence_quote": "JUDGE-BENCH across 20 NLP tasks and 11 judge models found the highest-valid-response models averaging only modest chance-corrected agreement",
@@ -35801,20 +35862,21 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "llm-evaluation": {
-   "evidence_quote": "treats LLM evaluation as a continuous function of development and operations, not a release gate",
-   "generated_at": "2026-12-05T02:38:32-05:00",
-   "input_hash": "2f7b11cfd07a83da",
+   "evidence_quote": "MLflow's guide treats LLM evaluation as a continuous function of development and operations, not a release gate.",
+   "generated_at": "2026-12-07T05:24:17-05:00",
+   "input_hash": "3a43b1ae535b14d9",
    "model": "inkling-2-mini",
    "name": "LLM evaluation",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
-    "notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog"
+    "notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog",
+    "notes-on-llm-evaluation-framework-trajectories-vs-outputs"
    ],
-   "text": "LLM evaluation is the continuous checking of model quality across development and operations, not a one-time release gate. It can drift as generators, product surfaces and distributions change, so scores may stop tracking actual quality.",
+   "text": "LLM evaluation is the practice of scoring LLM outputs and behavior across development and operations, including CI, live-traffic sampling, and turning failures into test cases, and it drifts more than traditional ML evaluations.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state it is continuous across development and operations, not a release gate, and that drift causes scores to stop tracking quality."
+   "verifier_reason": "Passages describe scoring LLM outputs/behavior across development and operations, with CI, live sampling, test-case learning, and drift."
   },
   "llm-evaluation-step-by-step-guide": {
    "generated_at": "2026-12-04T21:37:55-05:00",
@@ -43297,6 +43359,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages track it via SPC/control charts to catch gradual departure from historical distribution."
   },
+  "output-only-checks": {
+   "evidence_quote": "while output-only checks suffice for single-turn apps, deterministic paths, and early prototypes",
+   "generated_at": "2026-12-07T05:25:21-05:00",
+   "input_hash": "c23b21b0fd58ba0b",
+   "model": "inkling-2-mini",
+   "name": "Output-only checks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs"
+   ],
+   "text": "Output-only checks are evaluation checks that suffice for single-turn apps, deterministic paths, and early prototypes.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states output-only checks suffice for single-turn apps, deterministic paths, and early prototypes."
+  },
+  "output-only-evaluation": {
+   "evidence_quote": "output-only evaluation misses the failures in agents that execute dozens of tool calls, retrievals, and reasoning steps before answering",
+   "generated_at": "2026-12-07T05:25:21-05:00",
+   "input_hash": "6c5fc8c2db452e73",
+   "model": "inkling-2-mini",
+   "name": "output-only evaluation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-evaluation-framework-trajectories-vs-outputs"
+   ],
+   "text": "Output-only evaluation is an evaluation approach that misses the failures in agents that execute dozens of tool calls, retrievals, and reasoning steps before answering.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states output-only evaluation misses failures in agents executing dozens of tool calls, retrievals, and reasoning steps."
+  },
   "output-only-filtering": {
    "evidence_quote": "output-only filtering reduced final-output exposure to 2.9%",
    "generated_at": "2026-12-05T11:20:56-05:00",
@@ -47361,21 +47453,37 @@
    "verifier_reason": "Passage says run the current production model against the set and sort failures."
   },
   "production-monitoring": {
-   "evidence_quote": "Production monitoring is a different discipline from CI evals",
-   "generated_at": "2026-12-07T02:26:26-05:00",
-   "input_hash": "8f8f160f0a885623",
+   "evidence_quote": "Production monitoring is a different discipline from CI evals.",
+   "generated_at": "2026-12-07T05:24:17-05:00",
+   "input_hash": "ec8b1a7ba2d85647",
    "model": "inkling-2-mini",
    "name": "production monitoring",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+    "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
     "notes-on-monitoring-rag-quality-in-production-rag-eval",
     "trajectory-level-evals-expose-the-misalignment-task-success-hides"
    ],
-   "text": "Production monitoring is the discipline of watching live systems after launch to catch regressions that happened to the team, such as swapped models, shifted traffic or moved dependencies.",
+   "text": "Production monitoring is the practice of watching live traffic and traces after deployment to catch regressions that CI misses, such as a swapped model, shifted behavior, or a moved dependency, and to turn failures into regression tests.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as catching regressions that happened to the team (swapped model, shifted traffic, moved dependency), distinct from CI evals."
+   "verifier_reason": "Passages describe watching live traffic/traces post-deployment to catch regressions CI misses and turn failures into tests."
+  },
+  "production-monitoring-to-dataset-loop": {
+   "evidence_quote": "a production-monitoring-to-dataset loop that turns live failures into regression tests",
+   "generated_at": "2026-12-07T05:25:21-05:00",
+   "input_hash": "48bb911a162f025d",
+   "model": "inkling-2-mini",
+   "name": "production-monitoring-to-dataset loop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-evaluation-framework-trajectories-vs-outputs"
+   ],
+   "text": "A production-monitoring-to-dataset loop turns live failures into regression tests.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the loop turns live failures into regression tests."
   },
   "production-prompts": {
    "evidence_quote": "replay the eval set daily or weekly against production prompts",
@@ -49731,6 +49839,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state RAG retrieves and re-incorporates external documents on every question and defers synthesis to query time."
   },
+  "rag-evaluation": {
+   "evidence_quote": "RAG evaluation must separate retrieval metrics (context precision, recall) from response faithfulness",
+   "generated_at": "2026-12-07T05:25:39-05:00",
+   "input_hash": "89d94ff220b26be3",
+   "model": "inkling-2-mini",
+   "name": "RAG evaluation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-evaluation-framework-trajectories-vs-outputs"
+   ],
+   "text": "RAG evaluation is a method for assessing retrieval-augmented generation by separating retrieval metrics (context precision, recall) from response faithfulness and tracing multi-step retrieval-and-reason steps so failures can be attributed to retrieval, reasoning, or their interaction.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states separating retrieval metrics from faithfulness and tracing multi-step retrieval-and-reason steps to attribute failures."
+  },
   "rag-faithfulness": {
    "evidence_quote": "The page defines RAG faithfulness as a reference-free, claim-based metric",
    "generated_at": "2026-12-05T04:34:24-05:00",
@@ -51833,19 +51956,20 @@
    "verifier_reason": "Passage states failed sessions, escalations, and anomalous trajectory lengths become new regression tasks, clustered and anonymized."
   },
   "regression-tests": {
-   "evidence_quote": "Attack logs from red-teaming, production monitoring, responsible disclosure, and investigations become regression tests",
-   "generated_at": "2026-12-04T23:41:10-05:00",
-   "input_hash": "782762444409a95c",
+   "evidence_quote": "Campaign-level findings become regression tests for defenses.",
+   "generated_at": "2026-12-07T05:24:40-05:00",
+   "input_hash": "2915039acd023fae",
    "model": "inkling-2-mini",
    "name": "regression tests",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-combatting-adversarial-distillation"
+    "notes-on-combatting-adversarial-distillation",
+    "notes-on-llm-evaluation-framework-trajectories-vs-outputs"
    ],
-   "text": "Regression tests are checks built from attack logs and campaign-level findings that test whether original attacks still expose protected reasoning.",
+   "text": "Regression tests are checks built from campaign findings, attack logs, or live failures, used to test whether defenses or agents still hold up.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage says attack logs and campaign-level findings become regression tests for defenses, checking whether original attacks still expose protected reasoning."
+   "verifier_reason": "Passages state campaign findings, attack logs, and live failures become regression tests used to check defenses/attacks still hold up."
   },
   "regression-to-recovery-ratio": {
    "evidence_quote": "Net gain depends on the regression-to-recovery ratio.",
@@ -52629,6 +52753,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines response contrasts as pairs of responses differing in one declared property with a known preferred side, used to test candidate verifier programs."
+  },
+  "response-faithfulness": {
+   "generated_at": "2026-12-07T05:25:39-05:00",
+   "input_hash": "e35d6a6140b98101",
+   "model": "inkling-2-mini",
+   "name": "response faithfulness",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-evaluation-framework-trajectories-vs-outputs"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "response-level-detector": {
    "evidence_quote": "RET is a response-level detector in one reward-hacking environment",
@@ -55534,6 +55672,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe automated detection and blocking tooling that catches unintended behaviors like agents bypassing controls to reach fee-gated data."
+  },
+  "security-and-safety": {
+   "generated_at": "2026-12-07T05:25:39-05:00",
+   "input_hash": "5d512b3ba0043dde",
+   "model": "inkling-2-mini",
+   "name": "security and safety",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-evaluation-framework-trajectories-vs-outputs"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "security-breaches": {
    "candidate": "Security breaches are a separate category from misuse.",
@@ -60539,6 +60691,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "step-level-metrics": {
+   "evidence_quote": "Production monitoring tracks step-level metrics (tool call failures, retrieval degradation, reasoning errors)",
+   "generated_at": "2026-12-07T05:24:40-05:00",
+   "input_hash": "b2b84c0ffd822246",
+   "model": "inkling-2-mini",
+   "name": "step-level metrics",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+    "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs"
+   ],
+   "text": "Step-level metrics are measures tracked during production monitoring that catch tool-call failures, retrieval degradation, and reasoning errors.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages state production monitoring tracks step-level metrics: tool call failures, retrieval degradation, reasoning errors."
+  },
   "step-repetition": {
    "candidate": "Step repetition is a behavior that appears in over 90% of successful Kimi-K2 runs and must not be counted as failure.",
    "evidence_quote": "Step repetition appears in over 90% of successful Kimi-K2 runs",
@@ -61277,6 +61445,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage describes forcing the score via response_format json_schema requiring answer and numeric confidence 0-1."
+  },
+  "structured-rubrics": {
+   "evidence_quote": "LLM-as-a-judge needs structured rubrics, multiple judge passes with aggregate scores",
+   "generated_at": "2026-12-07T05:24:40-05:00",
+   "input_hash": "c137028b602cbdb8",
+   "model": "inkling-2-mini",
+   "name": "structured rubrics",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+    "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs"
+   ],
+   "text": "Structured rubrics are the scoring criteria LLM-as-a-judge uses, paired with multiple judge passes, aggregate scores, calibration against human-labeled examples, and consistency monitoring to catch drift.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state LLM-as-a-judge needs structured rubrics, multiple judge passes with aggregate scores, calibration against human-labeled examples, and consistency monitoring to catch drift."
   },
   "structuring-attacks": {
    "evidence_quote": "leaves the sequence of individually permitted calls open to structuring attacks",
@@ -63609,6 +63793,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it uses a Bayesian posterior over scores to decide GEN vs refine."
   },
+  "thread-level-outcomes": {
+   "evidence_quote": "thread-level outcomes that show whether complete conversations achieved their goals",
+   "generated_at": "2026-12-07T05:25:01-05:00",
+   "input_hash": "ff90b8e6a2a4c13f",
+   "model": "inkling-2-mini",
+   "name": "thread-level outcomes",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+    "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs"
+   ],
+   "text": "Thread-level outcomes are metrics that show whether complete conversations achieved their goals.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages directly define thread-level outcomes as showing whether complete conversations achieved their goals."
+  },
   "three-agent-harness": {
    "evidence_quote": "a three-agent harness (planner, generator, evaluator) for long-running full-stack builds",
    "generated_at": "2026-12-04T19:42:45-05:00",
@@ -65154,6 +65354,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage matches: backward walk from claim to evidence, deterministic Trace Records grouped into Evidence/Workflow Nodes with typed semantic edges."
   },
+  "trace-level-evaluation": {
+   "evidence_quote": "Trace-level evaluation is the only check that sees a correct final answer hiding broken reasoning.",
+   "generated_at": "2026-12-07T05:25:39-05:00",
+   "input_hash": "c1efff1035888b3d",
+   "model": "inkling-2-mini",
+   "name": "Trace-level evaluation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs"
+   ],
+   "text": "Trace-level evaluation is a check that scores an agent's full sequence of tool calls, retrievals, and reasoning steps, revealing a correct final answer that hides broken reasoning.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as the check that sees a correct final answer hiding broken reasoning across tool calls, retrievals, and reasoning steps."
+  },
   "trace-level-faithfulness-judge": {
    "evidence_quote": "a trace-level faithfulness judge on sampled agent trajectories",
    "generated_at": "2026-12-04T15:46:42-05:00",
@@ -65519,19 +65734,21 @@
    "verifier_reason": "Passages describe trajectory divergence as one half of a joint alarm signal with shortcut prevalence for monitoring trajectories."
   },
   "trajectory-evaluation": {
-   "evidence_quote": "Trajectory evaluation judges the path, final outcome evaluation judges the result.",
-   "generated_at": "2026-12-05T04:38:00-05:00",
-   "input_hash": "f39089f24811e94b",
+   "evidence_quote": "Trajectory evaluation scores the execution path.",
+   "generated_at": "2026-12-07T05:24:40-05:00",
+   "input_hash": "2b152e08e473718d",
    "model": "inkling-2-mini",
    "name": "trajectory evaluation",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-how-cresta-grades-its-ai-agent-evaluators"
+    "notes-on-how-cresta-grades-its-ai-agent-evaluators",
+    "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+    "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs"
    ],
-   "text": "Trajectory evaluation is a way of grading an agent's path: reasoning steps, tool calls, procedures followed, and decisions along the way, rather than only the final result.",
+   "text": "Trajectory evaluation is a way of judging an agent's execution path rather than only its final result, scoring the tools selected, intermediate reasoning, and conversation turns across grounding and context use, user experience quality, and security and safety.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage directly defines it as grading the path, reasoning steps, tool calls, procedures, decisions, rather than only the final result."
+   "verifier_reason": "Passages directly state it judges the execution path, scoring tools selected, intermediate reasoning, and conversation turns across the three dimensions."
   },
   "trajectory-evaluator": {
    "evidence_quote": "the trajectory evaluator applies the trifecta as a sequential-risk rule rather than as a static configuration",
@@ -67479,6 +67696,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define it as people adapting to an AI product within weeks, aging frozen eval sets and causing metric decay with no system change."
+  },
+  "user-experience-quality": {
+   "evidence_quote": "scoring the full trajectory across grounding and context use, user experience quality, and security and safety",
+   "generated_at": "2026-12-07T05:26:01-05:00",
+   "input_hash": "c16da2d11d86f471",
+   "model": "inkling-2-mini",
+   "name": "user experience quality",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-evaluation-framework-trajectories-vs-outputs"
+   ],
+   "text": "User experience quality is a dimension scored when evaluating an agent's full trajectory, alongside grounding and context use and security and safety.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists it as one of the dimensions scored across an agent's full trajectory, alongside grounding/context use and security/safety."
   },
   "user-instructions": {
    "generated_at": "2026-12-05T11:27:32-05:00",
@@ -70168,5 +70400,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-07T02:28:12-05:00"
+ "updated_at": "2026-12-07T05:26:10-05:00"
 }

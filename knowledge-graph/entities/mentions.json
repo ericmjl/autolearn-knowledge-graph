@@ -15135,7 +15135,7 @@
   "type": "Concept",
   "quote": "Production judges drift silently, and a launch-time calibration does not survive contact with real traffic.",
   "id": "production-judges",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
@@ -15144,7 +15144,7 @@
   "type": "Method",
   "quote": "The mechanism is a layered filter: stratified sampling of live traffic scored against a frozen baseline",
   "id": "layered-filter",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
@@ -15153,7 +15153,7 @@
   "type": "Method",
   "quote": "The mechanism is a layered filter: stratified sampling of live traffic scored against a frozen baseline",
   "id": "stratified-sampling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
@@ -15162,7 +15162,7 @@
   "type": "Dataset",
   "quote": "stratified sampling of live traffic scored against a frozen baseline",
   "id": "frozen-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
@@ -15171,7 +15171,7 @@
   "type": "Metric",
   "quote": "PSI on key input features that flags golden-set coverage aging while scores still look flat",
   "id": "psi",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
@@ -15180,7 +15180,7 @@
   "type": "Concept",
   "quote": "PSI on key input features that flags golden-set coverage aging while scores still look flat",
   "id": "golden-set-coverage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
@@ -15198,7 +15198,7 @@
   "type": "Dataset",
   "quote": "re-run the judge against the frozen human-labelled calibration set on a schedule and watch Cohen's kappa move",
   "id": "frozen-human-labelled-calibration-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
@@ -15207,7 +15207,7 @@
   "type": "Method",
   "quote": "PSI and the two-proportion test decide when to look",
   "id": "two-proportion-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
@@ -23379,7 +23379,7 @@
   "type": "Concept",
   "quote": "Production monitoring is a different discipline from CI evals",
   "id": "ci-evals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
@@ -23388,7 +23388,7 @@
   "type": "Method",
   "quote": "Score live traffic with a stratified sample",
   "id": "stratified-sample",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
@@ -23424,7 +23424,7 @@
   "type": "Method",
   "quote": "a CUSUM chart flags a sustained shift earlier",
   "id": "cusum",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
@@ -23433,7 +23433,7 @@
   "type": "Method",
   "quote": "A two-proportion significance test against a frozen baseline window",
   "id": "two-proportion-significance-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
@@ -23451,7 +23451,7 @@
   "type": "Dataset",
   "quote": "re-run the judge against the frozen human-labelled calibration set",
   "id": "human-labeled-calibration-dataset",
-  "how": "auto-merge string=0.98 cos=0.93"
+  "how": "alias"
  },
  {
   "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
@@ -23460,7 +23460,7 @@
   "type": "Tool",
   "quote": "a model ID like claude-opus-4-5-20251101 names an exact dated snapshot",
   "id": "claude-opus-4-5-20251101",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
@@ -23469,7 +23469,7 @@
   "type": "Concept",
   "quote": "while an undated alias resolves to the newest snapshot in the family",
   "id": "undated-alias",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where",
@@ -34360,6 +34360,186 @@
   "quote": "overall agreement within declared tolerance",
   "id": "overall-agreement",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+  "kind": "source-note",
+  "surface": "LLM Evaluation Framework",
+  "type": "Concept",
+  "quote": "Notes on: LLM Evaluation Framework: Trajectories vs. Outputs",
+  "id": "llm-evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+  "kind": "source-note",
+  "surface": "output-only evaluation",
+  "type": "Concept",
+  "quote": "output-only evaluation misses the failures in agents that execute dozens of tool calls, retrievals, and reasoning steps before answering",
+  "id": "output-only-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+  "kind": "source-note",
+  "surface": "full trajectory",
+  "type": "Concept",
+  "quote": "They recommend scoring the full trajectory across grounding and context use, user experience quality, and security and safety",
+  "id": "full-trajectory",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+  "kind": "source-note",
+  "surface": "grounding and context use",
+  "type": "Concept",
+  "quote": "scoring the full trajectory across grounding and context use, user experience quality, and security and safety",
+  "id": "grounding-and-context-use",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+  "kind": "source-note",
+  "surface": "user experience quality",
+  "type": "Concept",
+  "quote": "scoring the full trajectory across grounding and context use, user experience quality, and security and safety",
+  "id": "user-experience-quality",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+  "kind": "source-note",
+  "surface": "security and safety",
+  "type": "Concept",
+  "quote": "scoring the full trajectory across grounding and context use, user experience quality, and security and safety",
+  "id": "security-and-safety",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+  "kind": "source-note",
+  "surface": "judges",
+  "type": "Method",
+  "quote": "with judges calibrated against human labels",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+  "kind": "source-note",
+  "surface": "human labels",
+  "type": "Concept",
+  "quote": "with judges calibrated against human labels",
+  "id": "human-labels",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+  "kind": "source-note",
+  "surface": "production-monitoring-to-dataset loop",
+  "type": "Method",
+  "quote": "plus a production-monitoring-to-dataset loop that turns live failures into regression tests",
+  "id": "production-monitoring-to-dataset-loop",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+  "kind": "source-note",
+  "surface": "regression tests",
+  "type": "Concept",
+  "quote": "turns live failures into regression tests",
+  "id": "regression-tests",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+  "kind": "source-note",
+  "surface": "Trajectory evaluation",
+  "type": "Method",
+  "quote": "Trajectory evaluation scores the execution path.",
+  "id": "trajectory-evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+  "kind": "source-note",
+  "surface": "LLM-as-a-judge",
+  "type": "Method",
+  "quote": "LLM-as-a-judge needs structured rubrics, multiple judge passes with aggregate scores, calibration against human-labeled examples, decomposition into simple checks, and monitoring of judge consistency to catch drift.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+  "kind": "source-note",
+  "surface": "structured rubrics",
+  "type": "Method",
+  "quote": "LLM-as-a-judge needs structured rubrics, multiple judge passes with aggregate scores",
+  "id": "structured-rubrics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+  "kind": "source-note",
+  "surface": "RAG evaluation",
+  "type": "Method",
+  "quote": "RAG evaluation must separate retrieval metrics (context precision, recall) from response faithfulness",
+  "id": "rag-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+  "kind": "source-note",
+  "surface": "context precision",
+  "type": "Metric",
+  "quote": "RAG evaluation must separate retrieval metrics (context precision, recall) from response faithfulness",
+  "id": "context-precision",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+  "kind": "source-note",
+  "surface": "recall",
+  "type": "Metric",
+  "quote": "RAG evaluation must separate retrieval metrics (context precision, recall) from response faithfulness",
+  "id": "recall",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+  "kind": "source-note",
+  "surface": "response faithfulness",
+  "type": "Concept",
+  "quote": "RAG evaluation must separate retrieval metrics (context precision, recall) from response faithfulness",
+  "id": "response-faithfulness",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+  "kind": "source-note",
+  "surface": "Production monitoring",
+  "type": "Method",
+  "quote": "Production monitoring closes a failure flywheel.",
+  "id": "production-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+  "kind": "source-note",
+  "surface": "step-level metrics",
+  "type": "Metric",
+  "quote": "Production monitoring tracks step-level metrics (tool call failures, retrieval degradation, reasoning errors)",
+  "id": "step-level-metrics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+  "kind": "source-note",
+  "surface": "thread-level outcomes",
+  "type": "Metric",
+  "quote": "thread-level outcomes that show whether complete conversations achieved their goals",
+  "id": "thread-level-outcomes",
+  "how": "new"
  },
  {
   "note": "notes-on-llm-judge-bias-and-reliability-learnixo",
@@ -62304,6 +62484,96 @@
   "type": "Concept",
   "quote": "The graph is an audit aid, not a source of truth",
   "id": "audit-aid",
+  "how": "alias"
+ },
+ {
+  "note": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
+  "kind": "evergreen",
+  "surface": "Trace-level evaluation",
+  "type": "Concept",
+  "quote": "Trace-level evaluation is the only check that sees a correct final answer hiding broken reasoning.",
+  "id": "trace-level-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
+  "kind": "evergreen",
+  "surface": "Trajectory evaluation",
+  "type": "Concept",
+  "quote": "Trajectory evaluation asks whether the right tools were selected, whether the right documents were retrieved at the right step, and whether the conversation achieved the user's goal across all turns.",
+  "id": "trajectory-evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
+  "kind": "evergreen",
+  "surface": "Claim-level faithfulness",
+  "type": "Concept",
+  "quote": "In the claim-level faithfulness note, the check asks whether each sentence is supported by the retrieved context, and it localizes one unsupported clause inside an otherwise correct answer.",
+  "id": "claim-level-faithfulness",
+  "how": "alias"
+ },
+ {
+  "note": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
+  "kind": "evergreen",
+  "surface": "Output-only checks",
+  "type": "Concept",
+  "quote": "while output-only checks suffice for single-turn apps, deterministic paths, and early prototypes.",
+  "id": "output-only-checks",
+  "how": "new"
+ },
+ {
+  "note": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
+  "kind": "evergreen",
+  "surface": "LLM-as-a-judge",
+  "type": "Method",
+  "quote": "LLM-as-a-judge needs structured rubrics, multiple judge passes with aggregate scores, calibration against human-labeled examples, and consistency monitoring to catch drift.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
+  "kind": "evergreen",
+  "surface": "Structured rubrics",
+  "type": "Method",
+  "quote": "LLM-as-a-judge needs structured rubrics, multiple judge passes with aggregate scores, calibration against human-labeled examples, and consistency monitoring to catch drift.",
+  "id": "structured-rubrics",
+  "how": "alias"
+ },
+ {
+  "note": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
+  "kind": "evergreen",
+  "surface": "Calibration",
+  "type": "Concept",
+  "quote": "LLM-as-a-judge needs structured rubrics, multiple judge passes with aggregate scores, calibration against human-labeled examples, and consistency monitoring to catch drift.",
+  "id": "calibration",
+  "how": "alias"
+ },
+ {
+  "note": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
+  "kind": "evergreen",
+  "surface": "Consistency monitoring",
+  "type": "Concept",
+  "quote": "LLM-as-a-judge needs structured rubrics, multiple judge passes with aggregate scores, calibration against human-labeled examples, and consistency monitoring to catch drift.",
+  "id": "consistency-monitoring",
+  "how": "new"
+ },
+ {
+  "note": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
+  "kind": "evergreen",
+  "surface": "Step-level metrics",
+  "type": "Metric",
+  "quote": "step-level metrics catch tool-call failures and reasoning errors",
+  "id": "step-level-metrics",
+  "how": "alias"
+ },
+ {
+  "note": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
+  "kind": "evergreen",
+  "surface": "Thread-level outcomes",
+  "type": "Metric",
+  "quote": "thread-level outcomes show whether the conversation achieved its goal",
+  "id": "thread-level-outcomes",
   "how": "alias"
  },
  {

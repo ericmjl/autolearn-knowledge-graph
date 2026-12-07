@@ -1,0 +1,122 @@
+{
+ "note": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "18345ef16fa3abd5",
+ "extracted_at": "2026-12-07T05:11:28-05:00",
+ "prompt_tokens": 1506,
+ "completion_tokens": 4535,
+ "reasoning_tokens": 3508,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 274.3,
+ "completion_tokens_all": 16535,
+ "entities": [
+  {
+   "name": "Trace-level evaluation",
+   "type": "Concept",
+   "quote": "Trace-level evaluation is the only check that sees a correct final answer hiding broken reasoning."
+  },
+  {
+   "name": "Trajectory evaluation",
+   "type": "Concept",
+   "quote": "Trajectory evaluation asks whether the right tools were selected, whether the right documents were retrieved at the right step, and whether the conversation achieved the user's goal across all turns."
+  },
+  {
+   "name": "Claim-level faithfulness",
+   "type": "Concept",
+   "quote": "In the claim-level faithfulness note, the check asks whether each sentence is supported by the retrieved context, and it localizes one unsupported clause inside an otherwise correct answer."
+  },
+  {
+   "name": "Output-only checks",
+   "type": "Concept",
+   "quote": "while output-only checks suffice for single-turn apps, deterministic paths, and early prototypes."
+  },
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "LLM-as-a-judge needs structured rubrics, multiple judge passes with aggregate scores, calibration against human-labeled examples, and consistency monitoring to catch drift."
+  },
+  {
+   "name": "Structured rubrics",
+   "type": "Method",
+   "quote": "LLM-as-a-judge needs structured rubrics, multiple judge passes with aggregate scores, calibration against human-labeled examples, and consistency monitoring to catch drift."
+  },
+  {
+   "name": "Calibration",
+   "type": "Concept",
+   "quote": "LLM-as-a-judge needs structured rubrics, multiple judge passes with aggregate scores, calibration against human-labeled examples, and consistency monitoring to catch drift."
+  },
+  {
+   "name": "Consistency monitoring",
+   "type": "Concept",
+   "quote": "LLM-as-a-judge needs structured rubrics, multiple judge passes with aggregate scores, calibration against human-labeled examples, and consistency monitoring to catch drift."
+  },
+  {
+   "name": "Step-level metrics",
+   "type": "Metric",
+   "quote": "step-level metrics catch tool-call failures and reasoning errors"
+  },
+  {
+   "name": "Thread-level outcomes",
+   "type": "Metric",
+   "quote": "thread-level outcomes show whether the conversation achieved its goal"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Claim-level faithfulness",
+   "relation": "contrasts_with",
+   "target": "Trajectory evaluation",
+   "quote": "The two levels catch different things. In the claim-level faithfulness note, the check asks whether each sentence is supported by the retrieved context, and it localizes one unsupported clause inside an otherwise correct answer. Trajectory evaluation asks whether the right tools were selected",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets the two levels against each other as catching different things."
+  },
+  {
+   "source": "LLM-as-a-judge",
+   "relation": "depends_on",
+   "target": "Calibration",
+   "quote": "LLM-as-a-judge needs structured rubrics, multiple judge passes with aggregate scores, calibration against human-labeled examples, and consistency monitoring to catch drift.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LLM-as-a-judge needs calibration against human-labeled examples."
+  },
+  {
+   "source": "LLM-as-a-judge",
+   "relation": "depends_on",
+   "target": "Consistency monitoring",
+   "quote": "LLM-as-a-judge needs structured rubrics, multiple judge passes with aggregate scores, calibration against human-labeled examples, and consistency monitoring to catch drift.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LLM-as-a-judge needs consistency monitoring to catch drift."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Trajectory evaluation",
+    "relation": "contrasts_with",
+    "target": "Output-only checks",
+    "quote": "trajectory checks pay off when step order or selection matters, when correct outputs can mask broken reasoning, or when a regulated domain requires an audit trail, while output-only checks suffice for single-turn apps, deterministic paths, and early prototypes."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "LLM-as-a-judge",
+   "relation": "uses",
+   "target": "Structured rubrics",
+   "quote": "LLM-as-a-judge needs structured rubrics, multiple judge passes with aggregate scores, calibration against human-labeled examples, and consistency monitoring to catch drift.",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says LLM-as-a-judge needs structured rubrics, i.e. depends on them, not uses."
+  }
+ ]
+}
