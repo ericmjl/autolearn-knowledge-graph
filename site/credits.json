@@ -1406,6 +1406,13 @@
   "publication": "Command Line",
   "date": "2026-11-16"
  },
+ "mitigating-conversational-inertia-in-multi-turn-agents": {
+  "title": "Mitigating Conversational Inertia in Multi-Turn Agents",
+  "url": "https://arxiv.org/html/2602.03664v2",
+  "authors": "Yang Wan Affiliation College, Technology, Zhejiang University, Hangzhou, China",
+  "publication": "arXiv",
+  "date": "2025-04-10"
+ },
  "model-routing-as-an-eval-problem-mercor-enterprise": {
   "title": "Model Routing as an Eval Problem | Mercor Enterprise",
   "url": "https://www.mercor.com/blog/mercor-model-routing-eval-problem/",
