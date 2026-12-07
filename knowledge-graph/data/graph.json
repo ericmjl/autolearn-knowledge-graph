@@ -20107,6 +20107,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand.md"
+    },
+    {
+      "id": "raw-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
+      "type": "RawArticle",
+      "label": "How to Detect Evaluation Drift in LLM Test Suites Before Your Scores Become Meaningless",
+      "title": "How to Detect Evaluation Drift in LLM Test Suites Before Your Scores Become Meaningless",
+      "url": "https://aitestingreviews.com/how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless/",
+      "hash_sha256": "77621cce8e84fc3a",
+      "fetched_at": "2026-12-07T17:02:02Z",
+      "fetch_status": "ok",
+      "domain": "aitestingreviews.com",
+      "path": "raw/how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless.md",
+      "created_at": "2026-12-07T17:07:29Z"
+    },
+    {
+      "id": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
+      "type": "SourceNote",
+      "label": "Notes on: How to Detect Evaluation Drift in LLM Test Suites Before Your Scores Become Meaningless",
+      "title": "Notes on: How to Detect Evaluation Drift in LLM Test Suites Before Your Scores Become Meaningless",
+      "raw": "how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
+      "url": "https://aitestingreviews.com/how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless/",
+      "created_at": "2026-12-07T17:02:47Z",
+      "updated_at": "2026-12-07T17:02:47Z",
+      "path": "source-notes/notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless.md"
+    },
+    {
+      "id": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
+      "type": "EvergreenNote",
+      "label": "A living regression dataset needs scheduled re-validation, not just growth",
+      "title": "A living regression dataset needs scheduled re-validation, not just growth",
+      "slug": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
+      "inputs": [
+        "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
+        "production-failures-not-synthetic-prompts-build-the-living-regression-dataset"
+      ],
+      "provenance_urls": [
+        "https://aitestingreviews.com/how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless/",
+        "https://www.arthur.ai/column/regression-test-datasets-ai-agents-production-failures",
+        "https://www.splunk.com/en_us/blog/artificial-intelligence/rag-failure-modes.html",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-07T17:06:22Z",
+      "updated_at": "2026-12-07T17:06:22Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth.md"
     }
   ],
   "edges": [
@@ -29304,6 +29352,62 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+      "target": "token-counts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+      "target": "output-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+      "target": "token-counts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+      "target": "tool-design",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+      "target": "wrong-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -30032,6 +30136,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-how-to-correctly-report-llm-as-a-judge-evaluations",
       "target": "raw-how-to-correctly-report-llm-as-a-judge-evaluations"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
+      "target": "raw-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless"
     },
     {
       "type": "SUMMARIZES",
@@ -31211,6 +31320,16 @@
       "target": "stage-mcp-agent-work-so-no-stage-holds-all-three-trifecta-factors",
       "why": "Note A builds on Note B\u2019s staging idea by adding gateway enforcement, policy-as-code, SLOs, and enterprise controls.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
+      "target": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
+      "target": "production-failures-not-synthetic-prompts-build-the-living-regression-dataset"
     },
     {
       "type": "SYNTHESIZES",
@@ -36147,62 +36266,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
-      "target": "token-counts",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
-      "target": "tool-selection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
-      "target": "input-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
-      "target": "output-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
-      "target": "token-counts",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
-      "target": "tool-design",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
-      "target": "tool-selection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
-      "target": "wrong-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
