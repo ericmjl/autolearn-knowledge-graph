@@ -9926,7 +9926,9 @@
   "github-action": {
    "name": "GitHub Action",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "GitHub Actions"
+   ],
    "status": "auto"
   },
   "parent-child-span-propagation": {
@@ -27555,6 +27557,60 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "codeowners": {
+   "name": "CODEOWNERS",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cases_removed.yaml": {
+   "name": "cases_removed.yaml",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ratchet": {
+   "name": "ratchet",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provenance-contract": {
+   "name": "provenance contract",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cases.yaml": {
+   "name": "cases.yaml",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ratchet-rule": {
+   "name": "ratchet rule",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lint-cases.py": {
+   "name": "lint-cases.py",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "net-case-count": {
+   "name": "net case count",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "80-line-lint": {
+   "name": "80-line lint",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -38820,6 +38876,36 @@
    "string": 0.757,
    "cosine": 0.674,
    "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "provenance contract",
+   "b": "governance constraints",
+   "b_id": "governance-constraints",
+   "string": 0.8,
+   "cosine": 0.561,
+   "note": "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cases.yaml",
+   "b": "cases_removed.yaml",
+   "b_id": "cases_removed.yaml",
+   "string": 0.714,
+   "cosine": 0.891,
+   "note": "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ratchet rule",
+   "b": "ratchet",
+   "b_id": "ratchet",
+   "string": 0.737,
+   "cosine": 0.865,
+   "note": "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

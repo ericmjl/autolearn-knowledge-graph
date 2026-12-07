@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 983,
+ "completion_tokens": 667,
+ "reasoning_tokens": 519,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.7,
+ "completion_tokens_all": 667,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "ratchet rule",
+   "relation": "uses",
+   "target": "deletion ledger",
+   "verdict": "supported",
+   "reason": "Quote says the set shrinks only via a deletion ledger, implying the ratchet rule uses it."
+  },
+  {
+   "id": 1,
+   "source": "lint-cases.py",
+   "relation": "uses",
+   "target": "GitHub Actions",
+   "verdict": "supported",
+   "reason": "Quote says lint-cases.py runs as a required GitHub Actions check."
+  },
+  {
+   "id": 2,
+   "source": "lint-cases.py",
+   "relation": "uses",
+   "target": "provenance",
+   "verdict": "co_mention",
+   "reason": "Provenance contract and lint-cases.py are mentioned, but the quote does not say the script uses provenance."
+  }
+ ]
+}

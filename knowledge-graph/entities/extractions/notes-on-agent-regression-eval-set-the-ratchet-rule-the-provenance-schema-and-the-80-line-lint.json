@@ -1,0 +1,107 @@
+{
+ "note": "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8338d09af4464ba9",
+ "extracted_at": "2026-12-06T23:07:05-05:00",
+ "prompt_tokens": 1665,
+ "completion_tokens": 4664,
+ "reasoning_tokens": 3835,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 83.0,
+ "completion_tokens_all": 4664,
+ "entities": [
+  {
+   "name": "ratchet rule",
+   "type": "Concept",
+   "quote": "**The ratchet rule: the set grows on every PR and shrinks only via a deletion ledger.**"
+  },
+  {
+   "name": "deletion ledger",
+   "type": "Concept",
+   "quote": "**The ratchet rule: the set grows on every PR and shrinks only via a deletion ledger.**"
+  },
+  {
+   "name": "provenance",
+   "type": "Concept",
+   "quote": "Cases carry provenance: five sources, five ID prefixes."
+  },
+  {
+   "name": "lint-cases.py",
+   "type": "Tool",
+   "quote": "scripts/lint-cases.py diffs case IDs between HEAD and the merge base, refuses any ID that disappeared without a ledger row, enforces the ID regex and per-source required fields, and runs as both a hook and a required GitHub Actions check."
+  },
+  {
+   "name": "GitHub Actions",
+   "type": "Tool",
+   "quote": "scripts/lint-cases.py diffs case IDs between HEAD and the merge base, refuses any ID that disappeared without a ledger row, enforces the ID regex and per-source required fields, and runs as both a hook and a required GitHub Actions check."
+  },
+  {
+   "name": "CODEOWNERS",
+   "type": "Tool",
+   "quote": "CODEOWNERS is the human gate; the lint alone gets bypassed."
+  },
+  {
+   "name": "cases.yaml",
+   "type": "Dataset",
+   "quote": "Every case removed from cases.yaml must have a matching row in cases_removed.yaml with one of four enumerated rationales"
+  },
+  {
+   "name": "cases_removed.yaml",
+   "type": "Dataset",
+   "quote": "Every case removed from cases.yaml must have a matching row in cases_removed.yaml with one of four enumerated rationales"
+  },
+  {
+   "name": "net case count",
+   "type": "Metric",
+   "quote": "Net case count should be monotonically non-decreasing, with a Monday chart."
+  },
+  {
+   "name": "80-line lint",
+   "type": "Method",
+   "quote": "An 80-line lint enforces the contract at pre-commit and in CI."
+  }
+ ],
+ "relations": [
+  {
+   "source": "ratchet rule",
+   "relation": "uses",
+   "target": "deletion ledger",
+   "quote": "**The ratchet rule: the set grows on every PR and shrinks only via a deletion ledger.**",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the set shrinks only via a deletion ledger, implying the ratchet rule uses it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "lint-cases.py",
+   "relation": "uses",
+   "target": "GitHub Actions",
+   "quote": "scripts/lint-cases.py diffs case IDs between HEAD and the merge base, refuses any ID that disappeared without a ledger row, enforces the ID regex and per-source required fields, and runs as both a hook and a required GitHub Actions check.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says lint-cases.py runs as a required GitHub Actions check.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "lint-cases.py",
+   "relation": "uses",
+   "target": "provenance",
+   "quote": "The provenance contract is filled in before the case lands. lint-cases.py refuses to merge if a case is missing per-source required fields",
+   "verifier": "co_mention",
+   "verifier_reason": "Provenance contract and lint-cases.py are mentioned, but the quote does not say the script uses provenance."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "note": "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 896,
+ "completion_tokens": 337,
+ "reasoning_tokens": 235,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 6.5,
+ "completion_tokens_all": 337,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "lint",
+   "relation": "uses",
+   "target": "CODEOWNERS",
+   "verdict": "supported",
+   "reason": "Lint is wired into the merge gate with CODEOWNERS, indicating it uses it."
+  },
+  {
+   "id": 1,
+   "source": "lint",
+   "relation": "uses",
+   "target": "cases_removed.yaml",
+   "verdict": "supported",
+   "reason": "Lint checks vanished IDs against matching cases_removed.yaml rows, so it uses that file."
+  }
+ ]
+}

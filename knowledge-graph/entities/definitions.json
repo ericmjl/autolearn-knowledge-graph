@@ -666,6 +666,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says agentic coding shifted from a 70%-completion tool to an 80%-plus one, matching the definition."
   },
+  "80-line-lint": {
+   "evidence_quote": "An 80-line lint enforces the contract at pre-commit and in CI.",
+   "generated_at": "2026-12-06T23:18:01-05:00",
+   "input_hash": "055734622e7c34df",
+   "model": "inkling-2-mini",
+   "name": "80-line lint",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint"
+   ],
+   "text": "The 80-line lint is a pre-commit and CI check that enforces the eval-case contract through scripts/lint-cases.py.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the 80-line lint enforces the contract at pre-commit and in CI via scripts/lint-cases.py."
+  },
   "85": {
    "evidence_quote": "85% of DevSecOps teams saying the hard part",
    "generated_at": "2026-12-05T17:32:39-05:00",
@@ -8660,6 +8675,38 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "cases.yaml": {
+   "evidence_quote": "Every case removed from cases.yaml must have a matching row in cases_removed.yaml",
+   "generated_at": "2026-12-06T23:17:31-05:00",
+   "input_hash": "215cb62410e52f73",
+   "model": "inkling-2-mini",
+   "name": "cases.yaml",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
+    "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint"
+   ],
+   "text": "cases.yaml is the YAML eval set whose cases grow on every PR and shrink only through a deletion ledger, with provenance and per-source required fields.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state the set grows every PR, shrinks only via deletion ledger, and cases carry provenance with per-source required fields."
+  },
+  "cases_removed.yaml": {
+   "evidence_quote": "Every case removed from cases.yaml must have a matching row in cases_removed.yaml with one of four enumerated rationales",
+   "generated_at": "2026-12-06T23:17:31-05:00",
+   "input_hash": "3b09207c0690e9a7",
+   "model": "inkling-2-mini",
+   "name": "cases_removed.yaml",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
+    "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint"
+   ],
+   "text": "cases_removed.yaml is the deletion ledger for cases.yaml: every removed case needs a matching row with one of four enumerated rationales, approved by the engineering lead.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state every removed case needs a matching row with one of four enumerated rationales, approved by the engineering lead."
+  },
   "catalog": {
    "evidence_quote": "the catalog is the structurally equivalent layer: curated summaries, lineage, certification status, freshness propagation, and RBAC, connected to LLMs via MCP or API",
    "generated_at": "2026-12-05T21:30:43-05:00",
@@ -10924,6 +10971,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage implies codemods are used for migration; Stripe detail is supported."
+  },
+  "codeowners": {
+   "evidence_quote": "CODEOWNERS is the human gate; the lint alone gets bypassed.",
+   "generated_at": "2026-12-06T23:17:31-05:00",
+   "input_hash": "01b94b6913df7dba",
+   "model": "inkling-2-mini",
+   "name": "CODEOWNERS",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
+    "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint"
+   ],
+   "text": "CODEOWNERS is the human gate for the eval suite: it pulls the engineering lead into every removal review automatically, so the lint is not bypassed alone.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages call CODEOWNERS the human gate, pulling the engineering lead into every removal review automatically."
   },
   "codeshield": {
    "evidence_quote": "CodeShield, an online static analysis engine that is both fast and extensible, aimed at preventing the generation of insecure or dangerous code by coding agents.",
@@ -16430,19 +16493,21 @@
    "verifier_reason": "Passage explicitly defines delegation level as a state variable representing the learner's evolving tendency to rely on AI."
   },
   "deletion-ledger": {
-   "evidence_quote": "the deletion ledger forces every removed case to carry a recorded rationale",
-   "generated_at": "2026-12-04T21:33:08-05:00",
-   "input_hash": "7634feb13e7d3d56",
+   "evidence_quote": "the set grows on every PR and shrinks only via a deletion ledger.",
+   "generated_at": "2026-12-06T23:17:04-05:00",
+   "input_hash": "4b45cad615536e46",
    "model": "inkling-2-mini",
    "name": "deletion ledger",
    "prompt_version": "d4",
    "source_notes": [
-    "gold-set-drift-signals-re-baseline-the-eval-itself-not-just-the-model"
+    "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
+    "gold-set-drift-signals-re-baseline-the-eval-itself-not-just-the-model",
+    "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint"
    ],
-   "text": "A deletion ledger is a tool that forces every removed case to carry a recorded rationale, stopping quiet case losses that smear the signal.",
+   "text": "A deletion ledger is the record through which an eval set may shrink: every removed case needs a matching row with an enumerated rationale, approved by the engineering lead.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passage says the deletion ledger forces every removed case to carry a recorded rationale, stopping quiet case losses that smear the signal."
+   "verifier_reason": "Passages describe the ledger as the mechanism through which an eval set may shrink, with every removed case needing a matching row, enumerated rationale, and engineering-lead approval."
   },
   "deliberate-graph-structure": {
    "evidence_quote": "the benefit of focused agents depends on deliberate graph structure rather than open-ended swarming",
@@ -20078,18 +20143,19 @@
   },
   "eval-suite": {
    "evidence_quote": "The eval suite is the hard part, not the infrastructure.",
-   "generated_at": "2026-12-05T07:44:02-05:00",
-   "input_hash": "ed20d3d0f01443c1",
+   "generated_at": "2026-12-06T23:17:31-05:00",
+   "input_hash": "2bf4be45d863f8b1",
    "model": "inkling-2-mini",
    "name": "eval suite",
    "prompt_version": "d4",
    "source_notes": [
+    "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
     "notes-on-model-routing-as-an-eval-problem-mercor-enterprise"
    ],
-   "text": "Eval suite is the set of measurements used to judge whether a setup, such as model delegation, pays off; it is harder than infrastructure because knowing what to measure is not commodity.",
+   "text": "An eval suite is the set used to measure agent behavior; it stays honest when every removal needs a recorded rationale, and knowing what to measure is the hard part.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as the hard part of measuring whether delegation pays off, with knowing what to measure not commodity."
+   "verifier_reason": "Passages describe it as the set used to evaluate agent/delegation behavior, staying honest via recorded removals, with knowing what to measure the hard part."
   },
   "evals": {
    "evidence_quote": "it runs a real system on a fixed dataset, scores every result, and compares each run to the last accepted baseline",
@@ -25509,19 +25575,21 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "github-action": {
+   "candidate": "GitHub Action is a CI check that runs evals on every pull request and blocks merges that drop quality below a configured threshold; it also runs as a required check for lint-cases.py.",
    "evidence_quote": "A GitHub Action runs evals on every pull request and blocks merges that drop quality below a configured threshold.",
-   "generated_at": "2026-12-04T21:35:48-05:00",
-   "input_hash": "b668ed0d671b9977",
+   "generated_at": "2026-12-06T23:18:01-05:00",
+   "input_hash": "74be0e501238c6ed",
    "model": "inkling-2-mini",
    "name": "GitHub Action",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust"
+    "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+    "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint"
    ],
-   "text": "A GitHub Action is a tool that runs evals on every pull request and blocks merges that drop quality below a configured threshold.",
+   "text": "",
    "type": "Tool",
-   "verdict": "supported",
-   "verifier_reason": "Passage states a GitHub Action runs evals on every pull request and blocks merges below a configured quality threshold."
+   "verdict": "wrong",
+   "verifier_reason": "Passage says a GitHub Action runs evals on PRs and blocks merges below threshold, but lint-cases.py runs as the required GitHub Actions check, not the Action running for lint-cases.py."
   },
   "github-copilot": {
    "evidence_quote": "CodeAgent outperforms commercial products like GitHub Copilot",
@@ -34628,21 +34696,37 @@
   },
   "lint": {
    "evidence_quote": "Lint periodically health-checks the wiki.",
-   "generated_at": "2026-12-06T03:26:59-05:00",
-   "input_hash": "13256e8757d25808",
+   "generated_at": "2026-12-06T23:17:04-05:00",
+   "input_hash": "ca50799b23e430d7",
    "model": "inkling-2-mini",
    "name": "lint",
    "prompt_version": "d4",
    "source_notes": [
+    "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
     "compiled-wikis-beat-per-query-rag-at-moderate-scale",
     "notes-on-llm-wiki-pattern-andrej-karpathy",
     "past-the-synthesis-horizon-wikis-need-corpus-stratification-not-a-bigger-index",
     "wiki-linting-is-the-knowledge-base-analog-of-evals"
    ],
-   "text": "Lint is a wiki health-check workflow that flags contradictions, stale claims, orphan pages, missing concept pages, missing cross-references and data gaps, and can suggest new questions and sources.",
+   "text": "Lint is a recurring check that keeps a knowledge base or eval set healthy: it flags contradictions, stale claims, orphan pages, missing concept pages, missing cross-references and data gaps, and can suggest new questions and sources.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages define lint as a workflow that checks contradictions, stale claims, orphan pages, missing concept pages, missing cross-references, data gaps, and suggests questions/sources."
+   "verifier_reason": "Passages describe lint as a recurring health-check/workflow flagging contradictions, stale claims, orphan pages, missing concept pages, missing cross-references, data gaps, and suggesting questions/sources, wired into merge gates."
+  },
+  "lint-cases.py": {
+   "evidence_quote": "scripts/lint-cases.py diffs case IDs between HEAD and the merge base, refuses any ID that disappeared without a ledger row",
+   "generated_at": "2026-12-06T23:18:01-05:00",
+   "input_hash": "82beb2317109d23c",
+   "model": "inkling-2-mini",
+   "name": "lint-cases.py",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint"
+   ],
+   "text": "lint-cases.py is a script that diffs case IDs between HEAD and the merge base, refuses disappeared IDs without a ledger row, enforces the ID regex and per-source required fields, and runs as a hook and required GitHub Actions check.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists exactly the diffing, refusal, regex/required-field enforcement, and hook/required-check roles."
   },
   "lint-extension": {
    "evidence_quote": "a weekly lint-extension that samples ~10 pages, extracts specific claims (numbers, dates, percentages), and verifies them against the source spans",
@@ -40678,6 +40762,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage directly states the playbook tunes prompt, tool descriptions, middleware, and compaction guidance against a behavioral suite, promoting changes via cheap screen then broad run only when they repeat and regress nothing."
+  },
+  "net-case-count": {
+   "evidence_quote": "Net case count should be monotonically non-decreasing, with a Monday chart.",
+   "generated_at": "2026-12-06T23:18:01-05:00",
+   "input_hash": "ee734fd0f8300a80",
+   "model": "inkling-2-mini",
+   "name": "net case count",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint"
+   ],
+   "text": "Net case count is the measure |cases.yaml| minus |cases_removed.yaml|, expected to be monotonically non-decreasing, posted in a Monday chart, with the engagement owner paged if it bends down two weeks in a row.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as |cases.yaml| minus |cases_removed.yaml|, monotonically non-decreasing, Monday chart, owner paged on two-week downturn."
   },
   "net-change": {
    "evidence_quote": "Net change equals (1-p0) times recovery minus p0 times regression.",
@@ -46780,20 +46879,21 @@
   },
   "production-failure": {
    "evidence_quote": "Production failures are the best source of regression tests.",
-   "generated_at": "2026-12-05T00:26:48-05:00",
-   "input_hash": "cc74aec4ed8a3f6c",
+   "generated_at": "2026-12-06T23:17:04-05:00",
+   "input_hash": "6e81da84a92736af",
    "model": "inkling-2-mini",
    "name": "production failure",
    "prompt_version": "d4",
    "source_notes": [
+    "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
     "eval-suites-stay-honest-when-production-failures-feed-back-into-them",
     "notes-on-ai-agent-regression-testing-from-production-failures",
     "notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent"
    ],
-   "text": "A production failure is a real incident that reflects what users actually did; teams capture its trace into regression cases.",
+   "text": "A production failure is a confirmed real-world failure that reflects what users actually did; it is captured into regression cases and used to grow the eval suite.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe production failures as real incidents reflecting what users actually did, with traces captured into regression cases."
+   "verifier_reason": "Passages say confirmed production failures reflect what users actually did, are captured into regression cases, and grow the eval suite."
   },
   "production-failure-rate": {
    "evidence_quote": "production failure rate for candidates with similar offline scores",
@@ -47736,22 +47836,23 @@
    "verifier_reason": "Passage says held-out scoring alone hides gains living in the protocol, motivating a protocol stress-test."
   },
   "provenance": {
-   "evidence_quote": "a checkable artifact settles correctness, not provenance",
-   "generated_at": "2026-12-05T13:27:50-05:00",
-   "input_hash": "96655dd6300b3439",
+   "evidence_quote": "A checkable artifact settles correctness, not provenance.",
+   "generated_at": "2026-12-06T23:17:04-05:00",
+   "input_hash": "cb3100d5e7a73697",
    "model": "inkling-2-mini",
    "name": "provenance",
    "prompt_version": "d4",
    "source_notes": [
     "interleaved-reasoning-and-acting-ground-steps-in-external-sources",
+    "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
     "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
     "notes-on-grade-the-artifact-a-checker-can-verify-not-the-agent-s-account-of-the-work-blog-sygentai",
     "verify-the-artifact-with-a-checker-the-agent-cannot-edit"
    ],
-   "text": "Provenance is the origin of an answer or artifact; it is not settled by retrieval or by a checkable artifact, and it matters for licence obligations, confidentiality and credit.",
+   "text": "Provenance is the origin of a case or answer, recorded through sources and ID prefixes; a checkable artifact settles correctness, not provenance.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages tie provenance to origin of answers/artifacts, note retrieval and checkable artifacts do not settle it, and link it to licence, confidentiality and credit."
+   "verifier_reason": "Passages tie provenance to origin/source recording (five sources, five ID prefixes) and state a checkable artifact settles correctness, not provenance."
   },
   "provenance-attestation": {
    "evidence_quote": "Provenance attestation hardens RAG against forged and invisible poison, but it cannot catch an insider who edits an existing document in place.",
@@ -47767,6 +47868,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly states cryptographic ingestion attestation blocks unsigned/forged documents and cannot catch in-place insider edits."
+  },
+  "provenance-contract": {
+   "candidate": "A provenance contract is a per-case record of an eval case's source, with ID prefixes and per-source required fields.",
+   "evidence_quote": "The mechanism is a provenance contract per case",
+   "generated_at": "2026-12-06T23:18:23-05:00",
+   "input_hash": "a023530993838f6b",
+   "model": "inkling-2-mini",
+   "name": "provenance contract",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "unsupported",
+   "verifier_reason": "Passage only says it is a per-case mechanism; it does not state source records, ID prefixes, or per-source required fields."
   },
   "provenance-destruction": {
    "generated_at": "2026-12-05T00:34:43-05:00",
@@ -49614,6 +49731,35 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state RART tunes judges, scores labels and reasoning, and uses a rationale meta-judge over agreed-fail examples to compare free-text reason against human rationale."
+  },
+  "ratchet": {
+   "generated_at": "2026-12-06T23:18:23-05:00",
+   "input_hash": "0a774b39dd734c80",
+   "model": "inkling-2-mini",
+   "name": "ratchet",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "ratchet-rule": {
+   "evidence_quote": "The ratchet rule: the set grows on every PR and shrinks only via a deletion ledger.",
+   "generated_at": "2026-12-06T23:18:23-05:00",
+   "input_hash": "cc3472d180f87b79",
+   "model": "inkling-2-mini",
+   "name": "ratchet rule",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint"
+   ],
+   "text": "The ratchet rule is the policy that an eval set grows on every PR and shrinks only through a deletion ledger, with each removed case needing a matching row and an enumerated rationale.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the set grows every PR and shrinks only via a deletion ledger, with removed cases needing matching rows and enumerated rationales."
   },
   "rate-of-directly-executable-code-generations": {
    "evidence_quote": "GPT-4's rate of directly executable code generations dropped from 52% to 10% in just three months",
@@ -69479,5 +69625,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-06T20:27:51-05:00"
+ "updated_at": "2026-12-06T23:18:51-05:00"
 }

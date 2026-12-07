@@ -1,0 +1,123 @@
+{
+ "note": "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "28502020b21bbe54",
+ "extracted_at": "2026-12-06T23:06:54-05:00",
+ "prompt_tokens": 1421,
+ "completion_tokens": 4317,
+ "reasoning_tokens": 3634,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 72.5,
+ "completion_tokens_all": 4317,
+ "entities": [
+  {
+   "name": "eval suite",
+   "type": "Concept",
+   "quote": "An eval suite stays honest when every removal needs a recorded rationale"
+  },
+  {
+   "name": "deletion ledger",
+   "type": "Concept",
+   "quote": "an enumerated deletion ledger"
+  },
+  {
+   "name": "lint",
+   "type": "Method",
+   "quote": "an 80-line lint wired into the merge gate with CODEOWNERS"
+  },
+  {
+   "name": "CODEOWNERS",
+   "type": "Tool",
+   "quote": "an 80-line lint wired into the merge gate with CODEOWNERS"
+  },
+  {
+   "name": "cases_removed.yaml",
+   "type": "Tool",
+   "quote": "refuse any ID that vanishes without a matching cases_removed.yaml row"
+  },
+  {
+   "name": "production failures",
+   "type": "Concept",
+   "quote": "the suite grows by confirmed production failures"
+  },
+  {
+   "name": "ratchet",
+   "type": "Concept",
+   "quote": "According to the ratchet source, five provenance sources"
+  },
+  {
+   "name": "provenance contract",
+   "type": "Concept",
+   "quote": "The mechanism is a provenance contract per case"
+  },
+  {
+   "name": "cases.yaml",
+   "type": "Tool",
+   "quote": "A scheduled Monday chart of |cases.yaml| minus |cases_removed.yaml| pages the owner"
+  }
+ ],
+ "relations": [
+  {
+   "source": "lint",
+   "relation": "uses",
+   "target": "CODEOWNERS",
+   "quote": "an 80-line lint wired into the merge gate with CODEOWNERS",
+   "verifier": "supported",
+   "verifier_reason": "Lint is wired into the merge gate with CODEOWNERS, indicating it uses it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "lint",
+   "relation": "uses",
+   "target": "cases_removed.yaml",
+   "quote": "the lint diffs case IDs between HEAD and the merge base to refuse any ID that vanishes without a matching cases_removed.yaml row",
+   "verifier": "supported",
+   "verifier_reason": "Lint checks vanished IDs against matching cases_removed.yaml rows, so it uses that file.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "feedback loop",
+    "type": "Concept",
+    "quote": "In the feedback-loop note, the suite grows by confirmed production failures"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "eval suite",
+    "relation": "uses",
+    "target": "deletion ledger",
+    "quote": "An eval suite stays honest when every removal needs a recorded rationale: the set grows on every PR and shrinks only through a ledger"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "feedback loop",
+    "relation": "uses",
+    "target": "production failures",
+    "quote": "In the feedback-loop note, the suite grows by confirmed production failures"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

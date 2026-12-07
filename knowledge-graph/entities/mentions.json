@@ -2700,6 +2700,87 @@
   "how": "alias"
  },
  {
+  "note": "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
+  "kind": "evergreen",
+  "surface": "eval suite",
+  "type": "Concept",
+  "quote": "An eval suite stays honest when every removal needs a recorded rationale",
+  "id": "eval-suite",
+  "how": "alias"
+ },
+ {
+  "note": "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
+  "kind": "evergreen",
+  "surface": "deletion ledger",
+  "type": "Concept",
+  "quote": "an enumerated deletion ledger",
+  "id": "deletion-ledger",
+  "how": "alias"
+ },
+ {
+  "note": "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
+  "kind": "evergreen",
+  "surface": "lint",
+  "type": "Method",
+  "quote": "an 80-line lint wired into the merge gate with CODEOWNERS",
+  "id": "lint",
+  "how": "alias"
+ },
+ {
+  "note": "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
+  "kind": "evergreen",
+  "surface": "CODEOWNERS",
+  "type": "Tool",
+  "quote": "an 80-line lint wired into the merge gate with CODEOWNERS",
+  "id": "codeowners",
+  "how": "new"
+ },
+ {
+  "note": "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
+  "kind": "evergreen",
+  "surface": "cases_removed.yaml",
+  "type": "Tool",
+  "quote": "refuse any ID that vanishes without a matching cases_removed.yaml row",
+  "id": "cases_removed.yaml",
+  "how": "new"
+ },
+ {
+  "note": "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
+  "kind": "evergreen",
+  "surface": "production failures",
+  "type": "Concept",
+  "quote": "the suite grows by confirmed production failures",
+  "id": "production-failure",
+  "how": "alias"
+ },
+ {
+  "note": "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
+  "kind": "evergreen",
+  "surface": "ratchet",
+  "type": "Concept",
+  "quote": "According to the ratchet source, five provenance sources",
+  "id": "ratchet",
+  "how": "new"
+ },
+ {
+  "note": "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
+  "kind": "evergreen",
+  "surface": "provenance contract",
+  "type": "Concept",
+  "quote": "The mechanism is a provenance contract per case",
+  "id": "provenance-contract",
+  "how": "new"
+ },
+ {
+  "note": "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
+  "kind": "evergreen",
+  "surface": "cases.yaml",
+  "type": "Tool",
+  "quote": "A scheduled Monday chart of |cases.yaml| minus |cases_removed.yaml| pages the owner",
+  "id": "cases.yaml",
+  "how": "new"
+ },
+ {
   "note": "an-llm-judge-advises-while-deterministic-checks-decide",
   "kind": "evergreen",
   "surface": "LLM judge",
@@ -11670,7 +11751,7 @@
   "type": "Organization",
   "quote": "Holding GPT-OSS-120B frozen, the CUGA team moved multihop success from 19% to 52.8% and Tool Selection from 12% to 67.9% on VAKRA",
   "id": "cuga-team",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
@@ -11679,7 +11760,7 @@
   "type": "Dataset",
   "quote": "Holding GPT-OSS-120B frozen, the CUGA team moved multihop success from 19% to 52.8% and Tool Selection from 12% to 67.9% on VAKRA",
   "id": "vakra",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
@@ -11688,7 +11769,7 @@
   "type": "Metric",
   "quote": "Holding GPT-OSS-120B frozen, the CUGA team moved multihop success from 19% to 52.8% and Tool Selection from 12% to 67.9% on VAKRA",
   "id": "multihop-success",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
@@ -11697,7 +11778,7 @@
   "type": "Metric",
   "quote": "Holding GPT-OSS-120B frozen, the CUGA team moved multihop success from 19% to 52.8% and Tool Selection from 12% to 67.9% on VAKRA",
   "id": "tool-selection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
@@ -11706,7 +11787,7 @@
   "type": "Concept",
   "quote": "Held-constant model gains from harness configuration, not from model choice",
   "id": "harness-configuration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
@@ -11724,7 +11805,7 @@
   "type": "Method",
   "quote": "changing three configuration points: native function calling, a configurable shortlister, and a final-answer pipeline",
   "id": "native-function-calling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
@@ -11733,7 +11814,7 @@
   "type": "Method",
   "quote": "changing three configuration points: native function calling, a configurable shortlister, and a final-answer pipeline",
   "id": "configurable-shortlister",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
@@ -11742,7 +11823,7 @@
   "type": "Method",
   "quote": "changing three configuration points: native function calling, a configurable shortlister, and a final-answer pipeline",
   "id": "final-answer-pipeline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
@@ -17305,6 +17386,96 @@
   "quote": "Multi-agent handoffs need parent-child span propagation.",
   "id": "multi-agent-handoffs",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
+  "kind": "source-note",
+  "surface": "ratchet rule",
+  "type": "Concept",
+  "quote": "**The ratchet rule: the set grows on every PR and shrinks only via a deletion ledger.**",
+  "id": "ratchet-rule",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
+  "kind": "source-note",
+  "surface": "deletion ledger",
+  "type": "Concept",
+  "quote": "**The ratchet rule: the set grows on every PR and shrinks only via a deletion ledger.**",
+  "id": "deletion-ledger",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
+  "kind": "source-note",
+  "surface": "provenance",
+  "type": "Concept",
+  "quote": "Cases carry provenance: five sources, five ID prefixes.",
+  "id": "provenance",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
+  "kind": "source-note",
+  "surface": "lint-cases.py",
+  "type": "Tool",
+  "quote": "scripts/lint-cases.py diffs case IDs between HEAD and the merge base, refuses any ID that disappeared without a ledger row, enforces the ID regex and per-source required fields, and runs as both a hook and a required GitHub Actions check.",
+  "id": "lint-cases.py",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
+  "kind": "source-note",
+  "surface": "GitHub Actions",
+  "type": "Tool",
+  "quote": "scripts/lint-cases.py diffs case IDs between HEAD and the merge base, refuses any ID that disappeared without a ledger row, enforces the ID regex and per-source required fields, and runs as both a hook and a required GitHub Actions check.",
+  "id": "github-action",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
+  "kind": "source-note",
+  "surface": "CODEOWNERS",
+  "type": "Tool",
+  "quote": "CODEOWNERS is the human gate; the lint alone gets bypassed.",
+  "id": "codeowners",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
+  "kind": "source-note",
+  "surface": "cases.yaml",
+  "type": "Dataset",
+  "quote": "Every case removed from cases.yaml must have a matching row in cases_removed.yaml with one of four enumerated rationales",
+  "id": "cases.yaml",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
+  "kind": "source-note",
+  "surface": "cases_removed.yaml",
+  "type": "Dataset",
+  "quote": "Every case removed from cases.yaml must have a matching row in cases_removed.yaml with one of four enumerated rationales",
+  "id": "cases_removed.yaml",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
+  "kind": "source-note",
+  "surface": "net case count",
+  "type": "Metric",
+  "quote": "Net case count should be monotonically non-decreasing, with a Monday chart.",
+  "id": "net-case-count",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
+  "kind": "source-note",
+  "surface": "80-line lint",
+  "type": "Method",
+  "quote": "An 80-line lint enforces the contract at pre-commit and in CI.",
+  "id": "80-line-lint",
+  "how": "new"
  },
  {
   "note": "notes-on-agent-runtime-budget-one-ceiling-retries-included-len-p-van-der-hof",
@@ -28761,7 +28932,7 @@
   "type": "Tool",
   "quote": "IBM Research reports how it improved the CUGA open-weight agent on the VAKRA enterprise-agent benchmark",
   "id": "cuga",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
@@ -28806,7 +28977,7 @@
   "type": "Metric",
   "quote": "CUGA first-run scores were 12% on Tool Selection and 19% on multihop",
   "id": "multihop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
@@ -28824,7 +28995,7 @@
   "type": "Tool",
   "quote": "The core of CUGA contains no VAKRA-specific code, only an open adapter in cuga-eval.",
   "id": "cuga-eval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
