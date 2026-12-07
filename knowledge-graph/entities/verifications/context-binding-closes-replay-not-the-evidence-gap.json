@@ -1,0 +1,38 @@
+{
+ "note": "context-binding-closes-replay-not-the-evidence-gap",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 924,
+ "completion_tokens": 455,
+ "reasoning_tokens": 328,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.5,
+ "completion_tokens_all": 455,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "independent retesting",
+   "relation": "improves_on",
+   "target": "token-count agreement",
+   "verdict": "supported",
+   "reason": "Quote says fidelity methods go beyond token-count agreement."
+  },
+  {
+   "id": 1,
+   "source": "scoped transfer tokens",
+   "relation": "contrasts_with",
+   "target": "controlled re-encryption",
+   "verdict": "supported",
+   "reason": "Quote presents the two as alternatives with \"or\"."
+  },
+  {
+   "id": 2,
+   "source": "binding fix",
+   "relation": "contrasts_with",
+   "target": "historical archives",
+   "verdict": "co_mention",
+   "reason": "Quote only says the fix does not reach archives, not that they contrast."
+  }
+ ]
+}

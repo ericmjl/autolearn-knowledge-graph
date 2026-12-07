@@ -27987,6 +27987,162 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "context-binding": {
+   "name": "Context binding",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reasoning-block-validation": {
+   "name": "reasoning-block validation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "token-count-agreement": {
+   "name": "token-count agreement",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "independent-retesting": {
+   "name": "independent retesting",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scoped-transfer-tokens": {
+   "name": "scoped transfer tokens",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "controlled-re-encryption": {
+   "name": "controlled re-encryption",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "historical-archives": {
+   "name": "historical archives",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "binding-fix": {
+   "name": "binding fix",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ai-reasoning-traces": {
+   "name": "AI Reasoning Traces",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "encryption": {
+   "name": "Encryption",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "invisible-prompt-injection": {
+   "name": "invisible prompt injection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stateless-conversation-design": {
+   "name": "stateless conversation design",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weak-auditability-of-historical-blocks": {
+   "name": "weak auditability of historical blocks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "research-disclosure": {
+   "name": "research disclosure",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aead-encryption": {
+   "name": "AEAD encryption",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "encrypted-traces": {
+   "name": "encrypted traces",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weaker-sibling-model": {
+   "name": "weaker sibling model",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-trajectories": {
+   "name": "agent trajectories",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "thinking-token-ratio": {
+   "name": "thinking-token ratio",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "personally-identifiable-information": {
+   "name": "personally identifiable information",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fix-claims": {
+   "name": "fix claims",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "researchers-own-testing": {
+   "name": "researchers' own testing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "proprietary-validation-logic": {
+   "name": "proprietary validation logic",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-histories": {
+   "name": "agent histories",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "operational-continuity": {
+   "name": "operational continuity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "long-term-records": {
+   "name": "long-term records",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -39582,6 +39738,106 @@
    "string": 0.766,
    "cosine": 0.766,
    "note": "notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Context binding",
+   "b": "context engineering",
+   "b_id": "context-engineering",
+   "string": 0.765,
+   "cosine": 0.744,
+   "note": "context-binding-closes-replay-not-the-evidence-gap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reasoning-block validation",
+   "b": "reasoning blocks",
+   "b_id": "reasoning-blocks",
+   "string": 0.732,
+   "cosine": 0.872,
+   "note": "context-binding-closes-replay-not-the-evidence-gap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "token-count agreement",
+   "b": "token counts",
+   "b_id": "token-counts",
+   "string": 0.688,
+   "cosine": 0.869,
+   "note": "context-binding-closes-replay-not-the-evidence-gap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "independent retesting",
+   "b": "independent means",
+   "b_id": "independent-means",
+   "string": 0.757,
+   "cosine": 0.74,
+   "note": "context-binding-closes-replay-not-the-evidence-gap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "binding fix",
+   "b": "Binding",
+   "b_id": "binding",
+   "string": 0.778,
+   "cosine": 0.869,
+   "note": "context-binding-closes-replay-not-the-evidence-gap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AI Reasoning Traces",
+   "b": "reasoning trace",
+   "b_id": "reasoning-trace",
+   "string": 0.909,
+   "cosine": 0.894,
+   "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "invisible prompt injection",
+   "b": "Indirect prompt injection",
+   "b_id": "indirect-prompt-injection",
+   "string": 0.824,
+   "cosine": 0.842,
+   "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AEAD encryption",
+   "b": "Encryption",
+   "b_id": "encryption",
+   "string": 0.8,
+   "cosine": 0.801,
+   "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "encrypted traces",
+   "b": "encrypted track",
+   "b_id": "encrypted-track",
+   "string": 0.933,
+   "cosine": 0.853,
+   "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "agent trajectories",
+   "b": "public agent trajectories",
+   "b_id": "public-agent-trajectories",
+   "string": 0.829,
+   "cosine": 0.893,
+   "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

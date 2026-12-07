@@ -1239,7 +1239,7 @@
   "type": "Concept",
   "quote": "A production eval system runs as a written signal hierarchy, not a single dashboard number",
   "id": "written-signal-hierarchy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
@@ -1248,7 +1248,7 @@
   "type": "Concept",
   "quote": "the LLM-judge golden set, the human panel, the A/B test, and the thumbs-up telemetry each answer a different question",
   "id": "llm-judge-golden-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
@@ -1257,7 +1257,7 @@
   "type": "Concept",
   "quote": "the LLM-judge golden set, the human panel, the A/B test, and the thumbs-up telemetry each answer a different question",
   "id": "human-panel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
@@ -1284,7 +1284,7 @@
   "type": "Concept",
   "quote": "The guardrail is a frozen calibration slice held for at least two quarters, never added to and never tuned against, re-scored with the judge on every model upgrade or rubric change",
   "id": "frozen-calibration-slice",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
@@ -1293,7 +1293,7 @@
   "type": "Metric",
   "quote": "a downward trend in monthly human-judge agreement (5-10% of live verdicts re-graded by humans) means the judge is broken",
   "id": "human-judge-agreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
@@ -1311,7 +1311,7 @@
   "type": "Concept",
   "quote": "Paired with anchor-set calibration and trace visibility, detection splits into two layers",
   "id": "anchor-set-calibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
@@ -1320,7 +1320,7 @@
   "type": "Concept",
   "quote": "Paired with anchor-set calibration and trace visibility, detection splits into two layers",
   "id": "trace-visibility",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
@@ -1329,7 +1329,7 @@
   "type": "Paper",
   "quote": "When Your Evals Disagree: A Signal Hierarchy for the Week the Numbers Contradict Each Other - TianPan.co",
   "id": "when-your-evals-disagree",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
@@ -6172,6 +6172,87 @@
   "quote": "quantified the harness-side leak; Tencent WorkBuddy Bench targets the task-side leak the same way",
   "id": "task-side-leak",
   "how": "alias"
+ },
+ {
+  "note": "context-binding-closes-replay-not-the-evidence-gap",
+  "kind": "evergreen",
+  "surface": "Context binding",
+  "type": "Concept",
+  "quote": "Context binding closes the replay path, not the evidence gap around whether the fix holds.",
+  "id": "context-binding",
+  "how": "new"
+ },
+ {
+  "note": "context-binding-closes-replay-not-the-evidence-gap",
+  "kind": "evergreen",
+  "surface": "reasoning-block validation",
+  "type": "Concept",
+  "quote": "Providers shipped tighter reasoning-block validation after the August disclosure, binding each block to its account, session, model, and conversational position",
+  "id": "reasoning-block-validation",
+  "how": "new"
+ },
+ {
+  "note": "context-binding-closes-replay-not-the-evidence-gap",
+  "kind": "evergreen",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "the public evidence comes from the researchers who disclosed to Anthropic, OpenAI, Google, Microsoft, and Hugging Face",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "context-binding-closes-replay-not-the-evidence-gap",
+  "kind": "evergreen",
+  "surface": "token-count agreement",
+  "type": "Metric",
+  "quote": "Independent retesting across newly released and legacy models, with fidelity methods beyond token-count agreement.",
+  "id": "token-count-agreement",
+  "how": "new"
+ },
+ {
+  "note": "context-binding-closes-replay-not-the-evidence-gap",
+  "kind": "evergreen",
+  "surface": "independent retesting",
+  "type": "Method",
+  "quote": "treat a provider's fixed notice as a claim to test with independent retesting, not a closure.",
+  "id": "independent-retesting",
+  "how": "new"
+ },
+ {
+  "note": "context-binding-closes-replay-not-the-evidence-gap",
+  "kind": "evergreen",
+  "surface": "scoped transfer tokens",
+  "type": "Method",
+  "quote": "scoped transfer tokens or controlled re-encryption with a clear record of the authorized move",
+  "id": "scoped-transfer-tokens",
+  "how": "new"
+ },
+ {
+  "note": "context-binding-closes-replay-not-the-evidence-gap",
+  "kind": "evergreen",
+  "surface": "controlled re-encryption",
+  "type": "Method",
+  "quote": "scoped transfer tokens or controlled re-encryption with a clear record of the authorized move",
+  "id": "controlled-re-encryption",
+  "how": "new"
+ },
+ {
+  "note": "context-binding-closes-replay-not-the-evidence-gap",
+  "kind": "evergreen",
+  "surface": "historical archives",
+  "type": "Concept",
+  "quote": "the binding fix does not reach into those historical archives",
+  "id": "historical-archives",
+  "how": "new"
+ },
+ {
+  "note": "context-binding-closes-replay-not-the-evidence-gap",
+  "kind": "evergreen",
+  "surface": "binding fix",
+  "type": "Concept",
+  "quote": "the binding fix does not reach into those historical archives",
+  "id": "binding-fix",
+  "how": "new"
  },
  {
   "note": "context-packing-and-tailored-interfaces-rival-model-choice",
@@ -20320,6 +20401,258 @@
   "quote": "Egress channels are trivially interchangeable",
   "id": "egress-channels",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic, OpenAI, and Google Confront Stealing AI Reasoning Traces Despite Encryption",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "Anthropic, OpenAI, and Google Confront Stealing AI Reasoning Traces Despite Encryption",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "Google",
+  "type": "Organization",
+  "quote": "Anthropic, OpenAI, and Google Confront Stealing AI Reasoning Traces Despite Encryption",
+  "id": "google",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "AI Reasoning Traces",
+  "type": "Concept",
+  "quote": "Anthropic, OpenAI, and Google Confront Stealing AI Reasoning Traces Despite Encryption",
+  "id": "ai-reasoning-traces",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "Encryption",
+  "type": "Concept",
+  "quote": "Anthropic, OpenAI, and Google Confront Stealing AI Reasoning Traces Despite Encryption",
+  "id": "encryption",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "encrypted reasoning blocks",
+  "type": "Concept",
+  "quote": "encrypted reasoning blocks from Anthropic, OpenAI, and Google APIs could be replayed across sessions, users, and models",
+  "id": "encrypted-reasoning-blocks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "decryption oracle",
+  "type": "Concept",
+  "quote": "turning a weaker sibling model into a decryption oracle",
+  "id": "decryption-oracle",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "invisible prompt injection",
+  "type": "Concept",
+  "quote": "what the attacks did (extraction, PII and credential harvesting from public logs, invisible prompt injection)",
+  "id": "invisible-prompt-injection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "context binding",
+  "type": "Concept",
+  "quote": "what providers changed after disclosure (tighter validation, context binding)",
+  "id": "context-binding",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "stateless conversation design",
+  "type": "Concept",
+  "quote": "the tension between stateless conversation design and context binding",
+  "id": "stateless-conversation-design",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "weak auditability of historical blocks",
+  "type": "Concept",
+  "quote": "the weak auditability of historical blocks",
+  "id": "weak-auditability-of-historical-blocks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "research disclosure",
+  "type": "Paper",
+  "quote": "the August 10, 2026 research disclosure showing that encrypted reasoning blocks",
+  "id": "research-disclosure",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "AEAD encryption",
+  "type": "Concept",
+  "quote": "The attacks did not break AEAD encryption.",
+  "id": "aead-encryption",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "encrypted traces",
+  "type": "Concept",
+  "quote": "Valid encrypted traces were replayed through a weaker sibling model that decoded them into plaintext",
+  "id": "encrypted-traces",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "weaker sibling model",
+  "type": "Tool",
+  "quote": "Valid encrypted traces were replayed through a weaker sibling model that decoded them into plaintext",
+  "id": "weaker-sibling-model",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "agent trajectories",
+  "type": "Dataset",
+  "quote": "Researchers collected 315,320 encrypted reasoning blocks from 6,708 publicly available agent trajectories",
+  "id": "agent-trajectories",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "thinking-token ratio",
+  "type": "Metric",
+  "quote": "The median recovered-to-reported thinking-token ratio was 1.00 across all three providers",
+  "id": "thinking-token-ratio",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "personally identifiable information",
+  "type": "Concept",
+  "quote": "classified 367 personally identifiable information artifacts and 182 credentials",
+  "id": "personally-identifiable-information",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "credentials",
+  "type": "Concept",
+  "quote": "classified 367 personally identifiable information artifacts and 182 credentials",
+  "id": "credentials",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "reasoning-block validation",
+  "type": "Method",
+  "quote": "The researchers attributed the change to tighter reasoning-block validation",
+  "id": "reasoning-block-validation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "scoped transfer tokens",
+  "type": "Concept",
+  "quote": "scoped transfer tokens or controlled re-encryption",
+  "id": "scoped-transfer-tokens",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "controlled re-encryption",
+  "type": "Method",
+  "quote": "scoped transfer tokens or controlled re-encryption",
+  "id": "controlled-re-encryption",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "fix claims",
+  "type": "Concept",
+  "quote": "Fix claims rest on researchers' own testing.",
+  "id": "fix-claims",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "researchers' own testing",
+  "type": "Concept",
+  "quote": "Fix claims rest on researchers' own testing.",
+  "id": "researchers-own-testing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "proprietary validation logic",
+  "type": "Concept",
+  "quote": "outsiders cannot audit proprietary validation logic",
+  "id": "proprietary-validation-logic",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "agent histories",
+  "type": "Concept",
+  "quote": "rotate credentials involved in exposed agent histories",
+  "id": "agent-histories",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "operational continuity",
+  "type": "Concept",
+  "quote": "separate operational continuity from long-term records",
+  "id": "operational-continuity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+  "kind": "source-note",
+  "surface": "long-term records",
+  "type": "Concept",
+  "quote": "separate operational continuity from long-term records",
+  "id": "long-term-records",
+  "how": "new"
  },
  {
   "note": "notes-on-are-ai-agents-already-more-expensive-than-the-humans-they-replace-managed-code-blog",
@@ -49866,7 +50199,7 @@
   "type": "Concept",
   "quote": "thumbs-up telemetry surfaces failures and abuse faster than any other signal",
   "id": "thumbs-up-telemetry",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each",
@@ -49893,7 +50226,7 @@
   "type": "Concept",
   "quote": "A multi-signal eval system is a maintained property of evaluation infrastructure, not of the model or the prompt.",
   "id": "multi-signal-eval-system",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each",
@@ -49902,7 +50235,7 @@
   "type": "Concept",
   "quote": "It needs explicit contracts, written-down hierarchies, calibration anchors, drift detection, owned escalation paths, and a periodic review cadence",
   "id": "written-down-hierarchies",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-where-do-deep-research-agents-go-wrong-span-level-error-localization-in-agent-trajectories",

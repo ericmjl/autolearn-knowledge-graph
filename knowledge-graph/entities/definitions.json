@@ -1874,6 +1874,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states AEAD blobs encrypt the full chain of thought returned to clients and are not bound to the session, user, or model."
   },
+  "aead-encryption": {
+   "candidate": "AEAD encryption is the encryption that the attacks did not break; the failure was authorization, not encryption.",
+   "evidence_quote": "The attacks did not break AEAD encryption.",
+   "generated_at": "2026-12-07T07:35:11-05:00",
+   "input_hash": "c28db3c5bcd72d7b",
+   "model": "inkling-2-mini",
+   "name": "AEAD encryption",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage only reports that attacks did not break AEAD encryption and that failure was authorization, not encryption; it does not define what AEAD encryption is."
+  },
   "aead-envelopes": {
    "evidence_quote": "AEAD envelopes using one global key for encryption and authentication across model families",
    "generated_at": "2026-12-05T12:34:50-05:00",
@@ -2166,6 +2182,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage places adversarial review stages inside an agent harness, implying it hosts them."
   },
+  "agent-histories": {
+   "generated_at": "2026-12-07T07:35:11-05:00",
+   "input_hash": "3dbdd6f31ed85a68",
+   "model": "inkling-2-mini",
+   "name": "agent histories",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "agent-identity-broker": {
    "evidence_quote": "The Agent Identity Broker issues a credential at dispatch encoding who the agent is, who it acts for, and the task",
    "generated_at": "2026-12-05T22:21:05-05:00",
@@ -2455,6 +2485,21 @@
    "type": "Paper",
    "verdict": "supported",
    "verifier_reason": "Passage title identifies the paper as an attribution framework for multi-agent LLMs."
+  },
+  "agent-trajectories": {
+   "evidence_quote": "Researchers collected 315,320 encrypted reasoning blocks from 6,708 publicly available agent trajectories",
+   "generated_at": "2026-12-07T07:35:11-05:00",
+   "input_hash": "72395ad23e352432",
+   "model": "inkling-2-mini",
+   "name": "agent trajectories",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
+   ],
+   "text": "Agent trajectories are publicly available trajectories from which researchers collected encrypted reasoning blocks.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states researchers collected encrypted reasoning blocks from publicly available agent trajectories, matching the definition."
   },
   "agent-workspaces": {
    "generated_at": "2026-12-05T17:32:59-05:00",
@@ -3346,6 +3391,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says surveys of AI productivity overstate value gains because respondents conflate speed with value and cannot see the counterfactual."
+  },
+  "ai-reasoning-traces": {
+   "generated_at": "2026-12-07T07:35:11-05:00",
+   "input_hash": "5b7d54efb3af301d",
+   "model": "inkling-2-mini",
+   "name": "AI Reasoning Traces",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "ai-registry": {
    "evidence_quote": "The AI Registry acts as the policy administration point",
@@ -7015,6 +7074,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage describes it as a defense tying each block to its conversation and scanning assistant messages and tool-call arguments."
+  },
+  "binding-fix": {
+   "evidence_quote": "logs shared publicly before the fix remain decodable, and the binding fix does not reach into those historical archives",
+   "generated_at": "2026-12-07T07:35:41-05:00",
+   "input_hash": "f9fd211bc2c3a29f",
+   "model": "inkling-2-mini",
+   "name": "binding fix",
+   "prompt_version": "d4",
+   "source_notes": [
+    "context-binding-closes-replay-not-the-evidence-gap"
+   ],
+   "text": "A binding fix is a remediation that does not reach historical archives; logs shared publicly before the fix remain decodable.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the fix does not reach historical archives and that pre-fix public logs remain decodable."
   },
   "binomial-statistics": {
    "evidence_quote": "The error of a pass-rate estimate follows binomial statistics (standard error sqrt(p(1-p)/n)).",
@@ -13200,6 +13274,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage says the model gets a context API with collapse and self.events[tag] operations with exactly those functions."
   },
+  "context-binding": {
+   "evidence_quote": "binding each block to its account, session, model, and conversational position",
+   "generated_at": "2026-12-07T07:34:24-05:00",
+   "input_hash": "13e107ab241082ed",
+   "model": "inkling-2-mini",
+   "name": "Context binding",
+   "prompt_version": "d4",
+   "source_notes": [
+    "context-binding-closes-replay-not-the-evidence-gap",
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
+   ],
+   "text": "Context binding is a validation approach that binds each reasoning block to its account, session, model, and conversational position, closing the replay path.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it binds each block to account, session, model, and conversational position, closing the replay path."
+  },
   "context-bloat": {
    "evidence_quote": "Context bloat turns long-horizon agents slow and expensive.",
    "generated_at": "2026-12-04T20:15:46-05:00",
@@ -13898,6 +13988,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says controlled-defect tests (self-comparison, injected regressions, forced retries, fixture drift, budget exhaustion) verify the gate."
+  },
+  "controlled-re-encryption": {
+   "evidence_quote": "controlled re-encryption with a clear record of the authorized move",
+   "generated_at": "2026-12-07T07:34:49-05:00",
+   "input_hash": "25f4dc6d500be86e",
+   "model": "inkling-2-mini",
+   "name": "controlled re-encryption",
+   "prompt_version": "d4",
+   "source_notes": [
+    "context-binding-closes-replay-not-the-evidence-gap",
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
+   ],
+   "text": "Controlled re-encryption is an auditable transfer mechanism for moving encrypted state, with a clear record of the authorized move.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as an explicit/auditable transfer mechanism with a clear record of the authorized move."
   },
   "controlled-replay": {
    "generated_at": "2026-12-04T16:37:48-05:00",
@@ -14710,18 +14816,19 @@
   },
   "credentials": {
    "evidence_quote": "Published transcripts carry undetectable credentials.",
-   "generated_at": "2026-12-05T12:41:37-05:00",
-   "input_hash": "0148079e0305e11e",
+   "generated_at": "2026-12-07T07:34:49-05:00",
+   "input_hash": "7baf7747077a6712",
    "model": "inkling-2-mini",
    "name": "credentials",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
     "notes-on-stolen-thoughts-how-encrypted-ai-reasoning-leaked-api-keys-and-passwords"
    ],
-   "text": "Credentials are live secrets embedded inside encrypted reasoning blocks in published transcripts, invisible to the user and to standard secret-scanning tools, and they persist until rotated with no way to count or remove them.",
+   "text": "Credentials are secrets such as API keys and passwords that can be embedded in encrypted reasoning blocks and carried in published transcripts or public logs, invisible to users and standard secret-scanning tools.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage describes live credentials embedded in encrypted reasoning blocks, invisible to users and scanners, persisting until rotated with no count/removal."
+   "verifier_reason": "Passages define credentials as API keys/passwords embedded in encrypted reasoning blocks, carried in transcripts/logs, invisible to users and scanners."
   },
   "credit-assignment": {
    "evidence_quote": "The hard part is credit assignment: a shared team advantage broadcast to every agent rewards misleading subagent reports and penalizes useful ones.",
@@ -16185,20 +16292,21 @@
   },
   "decryption-oracle": {
    "evidence_quote": "Any server-side step that reads decrypted reasoning and takes instructions from the client is a potential decryption oracle.",
-   "generated_at": "2026-12-06T02:29:12-05:00",
-   "input_hash": "e9c5995ee696b491",
+   "generated_at": "2026-12-07T07:34:24-05:00",
+   "input_hash": "7daf76122a35eb90",
    "model": "inkling-2-mini",
    "name": "decryption oracle",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
     "notes-on-stealing-openai-reasoning-traces-via-compaction-smuggling-xint-blog-insights-from",
     "portable-reasoning-blocks-are-a-key-scope-defect-not-a-broken-cipher",
     "vendor-reasoning-trace-fixes-leave-the-weakness-class-open"
    ],
-   "text": "A decryption oracle is a server-side step that reads decrypted reasoning and takes instructions from the client; portable encrypted reasoning blocks can hand weaker sibling models such an oracle.",
+   "text": "A decryption oracle is a weaker sibling model or any server-side step that reads decrypted reasoning and takes instructions from the client, enabling extraction of a frontier model's hidden chain of thought.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define it exactly as a server-side step reading decrypted reasoning and taking client instructions; portable encrypted reasoning blocks hand weaker siblings such an oracle."
+   "verifier_reason": "Passages define it as a weaker sibling model or server-side step reading decrypted reasoning and taking client instructions, enabling hidden chain-of-thought extraction."
   },
   "dedicated-hosts": {
    "evidence_quote": "dedicated hosts, core pinning, no co-tenancy",
@@ -19401,20 +19509,21 @@
    "verifier_reason": "Passage describes portable encrypted blocks replayed client-side and a weaker sibling coerced to transcribe the trace."
   },
   "encrypted-reasoning-blocks": {
-   "evidence_quote": "Encrypted blocks can inject invisible instructions that the agent executes.",
-   "generated_at": "2026-12-05T12:32:56-05:00",
-   "input_hash": "7371cfe25ab166f4",
+   "evidence_quote": "today's encrypted reasoning blocks are almost fully portable across sessions, users, and models within a provider's ecosystem",
+   "generated_at": "2026-12-07T07:34:24-05:00",
+   "input_hash": "1252a46571d76018",
    "model": "inkling-2-mini",
    "name": "encrypted reasoning blocks",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen",
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
     "notes-on-stealing-reasoning-traces-from-proprietary-llm-apis-f48808"
    ],
-   "text": "Encrypted reasoning blocks are hidden reasoning traces from proprietary LLMs that can carry harmful content, inject invisible instructions the agent executes, and be replayed across sessions, users, and models within a provider ecosystem.",
+   "text": "Encrypted reasoning blocks are encrypted hidden reasoning traces from proprietary LLMs that are almost fully portable across sessions, users, and models within a provider's ecosystem and can carry invisible instructions.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe hidden reasoning traces from proprietary LLMs carrying harmful content, injecting invisible instructions, and replaying across sessions, users, and models within a provider ecosystem."
+   "verifier_reason": "Passages describe encrypted hidden reasoning traces from proprietary LLMs, almost fully portable across sessions/users/models, and able to carry invisible instructions."
   },
   "encrypted-reasoning-item": {
    "evidence_quote": "OpenAI returns the encrypted reasoning item in reasoning.encrypted_content",
@@ -19448,6 +19557,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state encrypted chain-of-thought blocks returned to clients, replayable across sessions, users, and models, with every model in a family sharing the same encryption key."
   },
+  "encrypted-traces": {
+   "evidence_quote": "Valid encrypted traces were replayed through a weaker sibling model that decoded them into plaintext",
+   "generated_at": "2026-12-07T07:35:41-05:00",
+   "input_hash": "a3ec8153b58687b6",
+   "model": "inkling-2-mini",
+   "name": "encrypted traces",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
+   ],
+   "text": "Encrypted traces are AI reasoning traces protected by AEAD encryption; valid ones can be replayed through a weaker sibling model that decodes them into plaintext.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes AEAD-protected traces replayed through a weaker sibling model that decodes them to plaintext."
+  },
   "encrypted-track": {
    "evidence_quote": "then replay that encrypted track into another model",
    "generated_at": "2026-12-04T16:41:02-05:00",
@@ -19478,6 +19602,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states stateless-mode reasoning items include an encrypted_content property containing encrypted reasoning tokens passable to future calls."
+  },
+  "encryption": {
+   "generated_at": "2026-12-07T07:35:41-05:00",
+   "input_hash": "7cf8379476f83ea2",
+   "model": "inkling-2-mini",
+   "name": "Encryption",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "encryption-without-isolation": {
    "evidence_quote": "encryption without isolation provides neither privacy nor security",
@@ -23168,6 +23306,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists exactly those five stores, joined in continuous evaluation, each carrying identity needed to reproduce a result."
   },
+  "fix-claims": {
+   "evidence_quote": "Fix claims rest on researchers' own testing.",
+   "generated_at": "2026-12-07T07:35:41-05:00",
+   "input_hash": "4e8d70cf119c294c",
+   "model": "inkling-2-mini",
+   "name": "fix claims",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
+   ],
+   "text": "Fix claims are statements that remediation worked; they rest on researchers' own testing, and outsiders cannot audit the proprietary validation logic behind them.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says fix claims rest on researchers' own testing and outsiders cannot audit proprietary validation logic."
+  },
   "fixed-alpha-0.6-baseline": {
    "generated_at": "2026-12-04T14:27:15-05:00",
    "input_hash": "1ec271d0f5244072",
@@ -26592,9 +26745,10 @@
    "verifier_reason": "Passages state a proxy metric becomes corrupted under optimization pressure, with high benchmark numbers coexisting with mediocre real-world reliability."
   },
   "google": {
-   "evidence_quote": "Google's A2A protocol (JSON-RPC 2.0 over HTTPS, Agent Cards, 50+ partners)",
-   "generated_at": "2026-12-05T02:30:56-05:00",
-   "input_hash": "08cbde9332fd11ff",
+   "candidate": "Google is an organization. Its passages describe it reporting flaky-test statistics, authoring the Chain-of-Thought Prompting paper, building the A2A protocol, and using encrypted reasoning blocks for reasoning models.",
+   "evidence_quote": "Google reported about 1.5% of test runs flaky touching nearly 16% of tests",
+   "generated_at": "2026-12-07T07:34:24-05:00",
+   "input_hash": "3dbe9ae7dc388acc",
    "model": "inkling-2-mini",
    "name": "Google",
    "prompt_version": "d4",
@@ -26603,13 +26757,13 @@
     "multi-path-reasoning-extends-chain-of-thought-to-planning",
     "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems",
     "notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen",
-    "notes-on-chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al",
-    "notes-on-flaky-tests-poison-agent-loops-faster-than-they-ever-hurt-humans-tianpan-co"
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+    "notes-on-chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al"
    ],
-   "text": "Google is an organization that published chain-of-thought prompting research, developed the A2A agent-communication protocol, and reported flaky-test statistics at scale.",
+   "text": "",
    "type": "Organization",
-   "verdict": "supported",
-   "verifier_reason": "Passages attribute chain-of-thought research, A2A protocol, and flaky-test statistics to Google."
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passages list what Google reported, authored, built, and used; they do not say what kind of organization it is beyond the type label."
   },
   "google-a2a": {
    "generated_at": "2026-12-04T20:18:39-05:00",
@@ -29410,6 +29564,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "historical-archives": {
+   "generated_at": "2026-12-07T07:36:06-05:00",
+   "input_hash": "282bc4e89bc3ae92",
+   "model": "inkling-2-mini",
+   "name": "historical archives",
+   "prompt_version": "d4",
+   "source_notes": [
+    "context-binding-closes-replay-not-the-evidence-gap"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "history-isolation": {
    "evidence_quote": "History isolation removes .git before the agent starts and reinitializes the repo as a fresh single-commit repo",
    "generated_at": "2026-12-05T10:36:39-05:00",
@@ -31408,6 +31576,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "independent-retesting": {
+   "evidence_quote": "treat a provider's fixed notice as a claim to test with independent retesting, not a closure",
+   "generated_at": "2026-12-07T07:36:06-05:00",
+   "input_hash": "22ece09da2892807",
+   "model": "inkling-2-mini",
+   "name": "independent retesting",
+   "prompt_version": "d4",
+   "source_notes": [
+    "context-binding-closes-replay-not-the-evidence-gap"
+   ],
+   "text": "Independent retesting is a check used to test a provider's fixed notice as a claim, not as a closure.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says to test a provider's fixed notice with independent retesting, treating it as a claim, not a closure."
+  },
   "independent-scratchpads": {
    "evidence_quote": "Agents keep their own scratchpads and append only final responses to a global scratchpad",
    "generated_at": "2026-12-06T02:27:01-05:00",
@@ -32427,6 +32610,20 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage reports investigator-agent success rates on AuditBench (59%), indicating it measures how often IAs succeed there."
+  },
+  "invisible-prompt-injection": {
+   "generated_at": "2026-12-07T07:36:06-05:00",
+   "input_hash": "8c2dfff5f83a1fd6",
+   "model": "inkling-2-mini",
+   "name": "invisible prompt injection",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "invisible-prompt-injection-through-poisoned-reasoning-blocks": {
    "evidence_quote": "invisible prompt injection through poisoned reasoning blocks",
@@ -36611,6 +36808,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage explicitly says the long-sequence component measures EFL, reported via empirical upper tail of a run-level reference-centered-surprisal statistic."
+  },
+  "long-term-records": {
+   "generated_at": "2026-12-07T07:36:06-05:00",
+   "input_hash": "22f37339d5d8b155",
+   "model": "inkling-2-mini",
+   "name": "long-term records",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "longcat-flash-chat": {
    "evidence_quote": "LongCat-Flash-Chat scores pi=0.87 and beta=0.307",
@@ -42874,6 +43085,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages state these conventions are propagated across every hop so traces cross service boundaries in agent observability."
   },
+  "operational-continuity": {
+   "generated_at": "2026-12-07T07:36:18-05:00",
+   "input_hash": "2ab5abe741ae109f",
+   "model": "inkling-2-mini",
+   "name": "operational continuity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "operational-fix": {
    "evidence_quote": "the new source names the operational fix (repeat sampling, person-gated losses, stability gating, missing results kept out of scoring)",
    "generated_at": "2026-12-04T17:37:27-05:00",
@@ -45589,6 +45814,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly states it is built from raw documents as flat markdown files and adds the listed typed relationships, scoring, links, and decay."
+  },
+  "personally-identifiable-information": {
+   "generated_at": "2026-12-07T07:36:18-05:00",
+   "input_hash": "a73de3761b37b58c",
+   "model": "inkling-2-mini",
+   "name": "personally identifiable information",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "perspective-api": {
    "evidence_quote": "toxicity (Perspective API threshold p >= 0.5",
@@ -48311,6 +48550,20 @@
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-stealing-reasoning-traces-from-proprietary-llm-apis-f48808"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "proprietary-validation-logic": {
+   "generated_at": "2026-12-07T07:36:18-05:00",
+   "input_hash": "10b4406c46b70634",
+   "model": "inkling-2-mini",
+   "name": "proprietary validation logic",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
    ],
    "text": "",
    "type": "Concept",
@@ -51152,6 +51405,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage identifies reasoning as chain-of-thought agents use and reports the SHUSHCAST result; definition adds nothing unsupported."
   },
+  "reasoning-block-validation": {
+   "evidence_quote": "binding each block to its account, session, model, and conversational position",
+   "generated_at": "2026-12-07T07:34:49-05:00",
+   "input_hash": "ddcec5cfcb977ba3",
+   "model": "inkling-2-mini",
+   "name": "reasoning-block validation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "context-binding-closes-replay-not-the-evidence-gap",
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
+   ],
+   "text": "Reasoning-block validation binds each encrypted reasoning block to its account, session, model, and conversational position, so a verified block confirms the current request matches the environment authorized to consume it.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it binds each block to account, session, model, and conversational position, confirming authorized consumption."
+  },
   "reasoning-blocks": {
    "evidence_quote": "a reasoning block is an authenticated ciphertext returned in the API response JSON under one global key shared across all users and sessions",
    "generated_at": "2026-12-05T19:29:07-05:00",
@@ -52731,6 +53000,36 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage directly describes Research as a lead orchestrator spawning parallel subagents filtering context and returning condensed findings."
+  },
+  "research-disclosure": {
+   "evidence_quote": "the August 10, 2026 research disclosure showing that encrypted reasoning blocks",
+   "generated_at": "2026-12-07T07:36:18-05:00",
+   "input_hash": "f7a77d597ead66c4",
+   "model": "inkling-2-mini",
+   "name": "research disclosure",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
+   ],
+   "text": "The August 10, 2026 research disclosure is a paper showing that encrypted reasoning blocks from Anthropic, OpenAI, and Google APIs could be replayed across sessions, users, and models, turning a weaker sibling model into a decryption oracle.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as the August 10, 2026 disclosure showing replay of encrypted reasoning blocks across sessions/users/models, enabling a weaker sibling model as decryption oracle."
+  },
+  "researchers-own-testing": {
+   "evidence_quote": "Fix claims rest on researchers' own testing.",
+   "generated_at": "2026-12-07T07:36:34-05:00",
+   "input_hash": "9ad49a486637ed19",
+   "model": "inkling-2-mini",
+   "name": "researchers' own testing",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
+   ],
+   "text": "Researchers' own testing is the testing on which fix claims rest, with public evidence that remediation worked coming primarily from the researchers rather than outsiders.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states fix claims rest on researchers' own testing and public remediation evidence comes primarily from researchers, not outsiders."
   },
   "researchgym": {
    "generated_at": "2026-12-05T03:28:30-05:00",
@@ -55325,6 +55624,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage identifies scope as a lever for cost per accepted result, bounded/verifiable/end-to-end, deciding whether work is paid once or twice."
+  },
+  "scoped-transfer-tokens": {
+   "evidence_quote": "scoped transfer tokens or controlled re-encryption with a clear record of the authorized move",
+   "generated_at": "2026-12-07T07:34:49-05:00",
+   "input_hash": "307c8bf37ef35fc1",
+   "model": "inkling-2-mini",
+   "name": "scoped transfer tokens",
+   "prompt_version": "d4",
+   "source_notes": [
+    "context-binding-closes-replay-not-the-evidence-gap",
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
+   ],
+   "text": "Scoped transfer tokens are an explicit, auditable transfer mechanism for moving encrypted state, with a clear record of the authorized move.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe scoped transfer tokens as explicit, auditable transfer mechanisms with a clear record of the authorized move."
   },
   "score": {
    "evidence_quote": "The fix is the SCORE framework: segmented eval suites, contamination control via holdout rotation",
@@ -60425,6 +60740,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "stateless-conversation-design": {
+   "generated_at": "2026-12-07T07:36:34-05:00",
+   "input_hash": "61c075ace7a4d557",
+   "model": "inkling-2-mini",
+   "name": "stateless conversation design",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "stateless-mode": {
    "evidence_quote": "reasoning items in the output array include an encrypted_content property containing encrypted reasoning tokens that you can pass to future calls; replay requires keeping every output item and the original order",
    "generated_at": "2026-12-05T10:42:19-05:00",
@@ -63858,6 +64187,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states these patterns preserve skill while delegating, unlike code-dispenser patterns that erode it."
   },
+  "thinking-token-ratio": {
+   "evidence_quote": "recovered-to-reported thinking-token ratio",
+   "generated_at": "2026-12-07T07:36:34-05:00",
+   "input_hash": "39c4206eef07acbf",
+   "model": "inkling-2-mini",
+   "name": "thinking-token ratio",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
+   ],
+   "text": "The thinking-token ratio is a measure comparing recovered thinking tokens to reported thinking tokens.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage refers to median recovered-to-reported thinking-token ratio, a comparison of recovered to reported tokens."
+  },
   "thinking-tokens": {
    "generated_at": "2026-12-05T23:32:32-05:00",
    "input_hash": "f257418dbbb9c3bf",
@@ -64499,6 +64843,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state token costs fluctuate and rise, are underestimated by agents before execution, and vary widely across runs of the same task."
+  },
+  "token-count-agreement": {
+   "generated_at": "2026-12-07T07:36:34-05:00",
+   "input_hash": "d7f0b27423e83217",
+   "model": "inkling-2-mini",
+   "name": "token-count agreement",
+   "prompt_version": "d4",
+   "source_notes": [
+    "context-binding-closes-replay-not-the-evidence-gap"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "token-counts": {
    "evidence_quote": "Plain logging misses silent failures; instrument token counts as metrics.",
@@ -69358,6 +69716,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists Watson among AI successes that won Jeopardy, directly supporting that Watson is an AI that won Jeopardy."
   },
+  "weak-auditability-of-historical-blocks": {
+   "generated_at": "2026-12-07T07:36:49-05:00",
+   "input_hash": "943c31078eef6adf",
+   "model": "inkling-2-mini",
+   "name": "weak auditability of historical blocks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "weak-or-absent-holdout-sets": {
    "evidence_quote": "weak or absent holdout sets let agents learn benchmark-specific shortcuts instead of durable behavior",
    "generated_at": "2026-12-05T22:32:49-05:00",
@@ -69372,6 +69744,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly states weak or absent holdout sets let agents learn benchmark-specific shortcuts instead of durable behavior."
+  },
+  "weaker-sibling-model": {
+   "evidence_quote": "Valid encrypted traces were replayed through a weaker sibling model that decoded them into plaintext",
+   "generated_at": "2026-12-07T07:36:49-05:00",
+   "input_hash": "57d3f52c7dd2256b",
+   "model": "inkling-2-mini",
+   "name": "weaker sibling model",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
+   ],
+   "text": "A weaker sibling model is a model that decodes valid encrypted traces into plaintext when they are replayed through it.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states valid encrypted traces were replayed through it and decoded into plaintext."
   },
   "web-agent-success": {
    "evidence_quote": "going from 1 sample to 10 lifted web-agent success from 38.8% to 43.2%",
@@ -70569,5 +70956,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-07T06:20:25-05:00"
+ "updated_at": "2026-12-07T07:37:03-05:00"
 }

@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1202,
+ "completion_tokens": 1805,
+ "reasoning_tokens": 1380,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 32.4,
+ "completion_tokens_all": 1805,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "encrypted reasoning blocks",
+   "verdict": "co_mention",
+   "reason": "Quote lists blocks from Anthropic APIs; no explicit use assertion."
+  },
+  {
+   "id": 1,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "encrypted reasoning blocks",
+   "verdict": "co_mention",
+   "reason": "Quote lists blocks from OpenAI APIs; no explicit use assertion."
+  },
+  {
+   "id": 2,
+   "source": "Google",
+   "relation": "uses",
+   "target": "encrypted reasoning blocks",
+   "verdict": "co_mention",
+   "reason": "Quote lists blocks from Google APIs; no explicit use assertion."
+  },
+  {
+   "id": 3,
+   "source": "decryption oracle",
+   "relation": "depends_on",
+   "target": "encrypted reasoning blocks",
+   "verdict": "supported",
+   "reason": "Blocks are replayed to turn a weaker sibling model into a decryption oracle."
+  },
+  {
+   "id": 4,
+   "source": "stateless conversation design",
+   "relation": "contrasts_with",
+   "target": "context binding",
+   "verdict": "supported",
+   "reason": "Quote explicitly frames tension between the two."
+  },
+  {
+   "id": 5,
+   "source": "encrypted reasoning blocks",
+   "relation": "part_of",
+   "target": "agent trajectories",
+   "verdict": "supported",
+   "reason": "Blocks were collected from publicly available agent trajectories."
+  },
+  {
+   "id": 6,
+   "source": "reasoning-block validation",
+   "relation": "uses",
+   "target": "context binding",
+   "verdict": "supported",
+   "reason": "Context binding is named as central mitigation for tighter validation."
+  },
+  {
+   "id": 7,
+   "source": "scoped transfer tokens",
+   "relation": "contrasts_with",
+   "target": "controlled re-encryption",
+   "verdict": "supported",
+   "reason": "“or” presents the two as alternatives."
+  },
+  {
+   "id": 8,
+   "source": "encrypted traces",
+   "relation": "uses",
+   "target": "weaker sibling model",
+   "verdict": "wrong_direction",
+   "reason": "Quote says the weaker sibling model decodes the traces, not vice versa."
+  },
+  {
+   "id": 9,
+   "source": "fix claims",
+   "relation": "depends_on",
+   "target": "researchers' own testing",
+   "verdict": "supported",
+   "reason": "“Rest on” directly states dependence on researchers’ own testing."
+  },
+  {
+   "id": 10,
+   "source": "operational continuity",
+   "relation": "contrasts_with",
+   "target": "long-term records",
+   "verdict": "supported",
+   "reason": "“Separate … from” sets the two against each other."
+  }
+ ]
+}
