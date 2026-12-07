@@ -19692,6 +19692,73 @@
       "created_at": "2026-12-07T09:02:14Z",
       "updated_at": "2026-12-07T09:02:14Z",
       "path": "source-notes/notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability.md"
+    },
+    {
+      "id": "agent-runs",
+      "type": "Concept",
+      "label": "Agent Runs",
+      "created_at": "2026-12-07T10:06:35.446130Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "flaky-test-substrate-poisons-agent-loops-quarantine-and-attribution-precede-the-loop",
+        "notes-on-brownfield-agentic-engineering",
+        "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
+        "notes-on-grade-the-artifact-a-checker-can-verify-not-the-agent-s-account-of-the-work-blog-sygentai",
+        "notes-on-the-agent-access-model",
+        "self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models",
+        "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
+        "zone-maps-characterization-tests-and-durable-research-artifacts-make-brownfield-changes"
+      ]
+    },
+    {
+      "id": "raw-llm-evaluation-framework-trajectories-vs-outputs",
+      "type": "RawArticle",
+      "label": "LLM Evaluation Framework: Trajectories vs. Outputs",
+      "title": "LLM Evaluation Framework: Trajectories vs. Outputs",
+      "url": "https://www.langchain.com/articles/llm-evaluation-framework",
+      "hash_sha256": "5eb76ce3db03cf6e",
+      "fetched_at": "2026-12-07T10:01:50Z",
+      "fetch_status": "ok",
+      "domain": "www.langchain.com",
+      "path": "raw/llm-evaluation-framework-trajectories-vs-outputs.md",
+      "created_at": "2026-12-07T10:06:35Z"
+    },
+    {
+      "id": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+      "type": "SourceNote",
+      "label": "Notes on: LLM Evaluation Framework: Trajectories vs. Outputs",
+      "title": "Notes on: LLM Evaluation Framework: Trajectories vs. Outputs",
+      "raw": "llm-evaluation-framework-trajectories-vs-outputs",
+      "url": "https://www.langchain.com/articles/llm-evaluation-framework",
+      "created_at": "2026-12-07T10:02:29Z",
+      "updated_at": "2026-12-07T10:02:29Z",
+      "path": "source-notes/notes-on-llm-evaluation-framework-trajectories-vs-outputs.md"
+    },
+    {
+      "id": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
+      "type": "EvergreenNote",
+      "label": "Trace-level evaluation is the only check that catches lucky-correct agent runs",
+      "title": "Trace-level evaluation is the only check that catches lucky-correct agent runs",
+      "slug": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
+      "inputs": [
+        "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+        "agent-faithfulness-is-trace-level-the-last-turn-is-judged-against-the-whole-history",
+        "claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context"
+      ],
+      "provenance_urls": [
+        "https://www.langchain.com/articles/llm-evaluation-framework",
+        "https://strandsagents.com/docs/user-guide/evals-sdk/evaluators/faithfulness_evaluator/",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-07T10:05:33Z",
+      "updated_at": "2026-12-07T10:05:33Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs.md"
     }
   ],
   "edges": [
@@ -28553,6 +28620,69 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-evaluation-readiness-checklist",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-demystifying-evals-for-ai-agents",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-build-agent-evals-from-traces",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-agent-evals-graders-metrics-and-release-gates",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stop-flaky-ai-agent-evals-from-gating-releases",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -29436,6 +29566,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
       "target": "raw-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+      "target": "raw-llm-evaluation-framework-trajectories-vs-outputs"
     },
     {
       "type": "SUMMARIZES",
@@ -34907,6 +35042,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
+      "target": "notes-on-llm-evaluation-framework-trajectories-vs-outputs"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
+      "target": "agent-faithfulness-is-trace-level-the-last-turn-is-judged-against-the-whole-history"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
+      "target": "claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "trained-self-report-turns-false-success-claims-into-detectable-signals",
       "target": "notes-on-training-agents-to-self-report-misbehavior"
     },
@@ -35284,64 +35434,106 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-evaluation-readiness-checklist",
-      "target": "agent-evals",
+      "source": "notes-on-brownfield-agentic-engineering",
+      "target": "agent-runs",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-demystifying-evals-for-ai-agents",
-      "target": "agent-evals",
+      "source": "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
+      "target": "agent-runs",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability",
-      "target": "overfitting",
+      "source": "notes-on-grade-the-artifact-a-checker-can-verify-not-the-agent-s-account-of-the-work-blog-sygentai",
+      "target": "agent-runs",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability",
-      "target": "agent-evals",
+      "source": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+      "target": "every-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-to-build-agent-evals-from-traces",
-      "target": "agent-evals",
+      "source": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-agent-evals-graders-metrics-and-release-gates",
-      "target": "agent-evals",
+      "source": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+      "target": "evaluation-runs",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-stop-flaky-ai-agent-evals-from-gating-releases",
-      "target": "agent-evals",
+      "source": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent",
-      "target": "agent-evals",
+      "source": "notes-on-the-agent-access-model",
+      "target": "agent-runs",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest",
-      "target": "agent-evals",
+      "source": "flaky-test-substrate-poisons-agent-loops-quarantine-and-attribution-precede-the-loop",
+      "target": "agent-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "pass-rate-over-seeds-is-noise-until-failures-are-grouped-by-cause",
+      "target": "agent-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models",
+      "target": "agent-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
+      "target": "agent-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
+      "target": "retrieved-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "zone-maps-characterization-tests-and-durable-research-artifacts-make-brownfield-changes",
+      "target": "agent-runs",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
