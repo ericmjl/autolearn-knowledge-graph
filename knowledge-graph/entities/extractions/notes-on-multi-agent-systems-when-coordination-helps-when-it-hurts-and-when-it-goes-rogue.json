@@ -1,0 +1,131 @@
+{
+ "note": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6a19fe38854279c9",
+ "extracted_at": "2026-12-07T16:08:43-05:00",
+ "prompt_tokens": 1862,
+ "completion_tokens": 5073,
+ "reasoning_tokens": 4122,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 107.1,
+ "completion_tokens_all": 5073,
+ "entities": [
+  {
+   "name": "multi-agent",
+   "type": "Concept",
+   "quote": "Multi-agent adds 2.1% accuracy at 2x cost on the 36% of tasks where it helps"
+  },
+  {
+   "name": "single agent",
+   "type": "Concept",
+   "quote": "a single agent matched or outperformed multi-agent systems on 64% of benchmarked tasks"
+  },
+  {
+   "name": "Measurement-gated escalation",
+   "type": "Concept",
+   "quote": "**Measurement-gated escalation.** The Digital Applied taxonomy frames the decision as start single, add reflection, and escalate to multi-agent only when measurement says you must"
+  },
+  {
+   "name": "AI Agents That Matter",
+   "type": "Paper",
+   "quote": "published as 'AI Agents That Matter,'"
+  },
+  {
+   "name": "Princeton NLP",
+   "type": "Organization",
+   "quote": "Princeton NLP's research"
+  },
+  {
+   "name": "Digital Applied",
+   "type": "Organization",
+   "quote": "The Digital Applied taxonomy frames the decision"
+  },
+  {
+   "name": "Camunda",
+   "type": "Organization",
+   "quote": "Camunda's 2026 State of Agentic Orchestration report"
+  },
+  {
+   "name": "State of Agentic Orchestration report",
+   "type": "Paper",
+   "quote": "Camunda's 2026 State of Agentic Orchestration report found"
+  },
+  {
+   "name": "Orchestration maturity",
+   "type": "Concept",
+   "quote": "the gap is orchestration maturity (coordinating, observing, governing), not model capability"
+  },
+  {
+   "name": "Model capability",
+   "type": "Concept",
+   "quote": "not model capability"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "Multi-agent adds 2.1% accuracy at 2x cost"
+  }
+ ],
+ "relations": [
+  {
+   "source": "AI Agents That Matter",
+   "relation": "proposed_by",
+   "target": "Princeton NLP",
+   "quote": "Princeton NLP's research, published as 'AI Agents That Matter,' found a single agent matched or outperformed multi-agent systems on 64% of benchmarked tasks",
+   "verifier": "supported",
+   "verifier_reason": "Princeton NLP's research is published as the titled work."
+  },
+  {
+   "source": "single agent",
+   "relation": "improves_on",
+   "target": "multi-agent",
+   "quote": "a single agent matched or outperformed multi-agent systems on 64% of benchmarked tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote says single agent matched or outperformed multi-agent systems."
+  },
+  {
+   "source": "multi-agent",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Multi-agent adds 2.1% accuracy at 2x cost on the 36% of tasks where it helps",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports multi-agent's 2.1% accuracy gain."
+  },
+  {
+   "source": "Measurement-gated escalation",
+   "relation": "proposed_by",
+   "target": "Digital Applied",
+   "quote": "**Measurement-gated escalation.** The Digital Applied taxonomy frames the decision as start single, add reflection, and escalate to multi-agent only when measurement says you must",
+   "verifier": "supported",
+   "verifier_reason": "Digital Applied taxonomy frames measurement-gated escalation."
+  },
+  {
+   "source": "State of Agentic Orchestration report",
+   "relation": "proposed_by",
+   "target": "Camunda",
+   "quote": "Camunda's 2026 State of Agentic Orchestration report found 71% of organizations use AI agents but only 11% have production deployments",
+   "verifier": "supported",
+   "verifier_reason": "Camunda's 2026 report is explicitly named."
+  },
+  {
+   "source": "Orchestration maturity",
+   "relation": "contrasts_with",
+   "target": "Model capability",
+   "quote": "the gap is orchestration maturity (coordinating, observing, governing), not model capability",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts orchestration maturity with model capability."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

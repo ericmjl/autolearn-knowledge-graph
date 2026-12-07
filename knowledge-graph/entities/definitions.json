@@ -3224,22 +3224,23 @@
    "verifier_reason": "Passages state analysis is delegated to AI agents and prolonged delegation drives cumulative developer skill atrophy."
   },
   "ai-agents-that-matter": {
-   "evidence_quote": "the authors argue that current benchmarks narrowly focus on accuracy, making state-of-the-art agents needlessly complex and costly",
-   "generated_at": "2026-12-05T22:17:25-05:00",
-   "input_hash": "5f190e6fbf9958ad",
+   "evidence_quote": "current agent benchmarks focus narrowly on accuracy",
+   "generated_at": "2026-12-07T16:25:13-05:00",
+   "input_hash": "2a098e53ef18aeb5",
    "model": "inkling-2-mini",
    "name": "AI Agents That Matter",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan",
+    "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
     "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",
     "simple-benchmark-scores-overstate-real-world-agent-reliability",
     "simple-composable-patterns-beat-complex-frameworks"
    ],
-   "text": "AI Agents That Matter is a paper arguing that current agent benchmarks focus narrowly on accuracy, making state-of-the-art agents needlessly complex and costly.",
+   "text": "AI Agents That Matter is a paper by Kapoor, Stroebl, Siegel, Nadgir and Narayanan arguing that current agent benchmarks focus narrowly on accuracy, making state-of-the-art agents needlessly complex and costly, and proposing joint cost-accuracy optimization.",
    "type": "Paper",
    "verdict": "supported",
-   "verifier_reason": "Passages state the paper argues benchmarks focus narrowly on accuracy, making agents needlessly complex and costly."
+   "verifier_reason": "Passages identify the paper by the listed authors and state its argument that benchmarks narrowly focus on accuracy, making agents needlessly complex/costly, with joint cost-accuracy optimization proposed."
   },
   "ai-assistance": {
    "evidence_quote": "AI assistance can improve short-run performance while producing worse long-run performance than a no-AI baseline",
@@ -7793,6 +7794,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "bounded-topology": {
+   "evidence_quote": "The fix is an explicit, instrumented, bounded topology: define the agent-to-agent path in code",
+   "generated_at": "2026-12-07T16:25:43-05:00",
+   "input_hash": "ee760ef19f4fec7e",
+   "model": "inkling-2-mini",
+   "name": "bounded topology",
+   "prompt_version": "d4",
+   "source_notes": [
+    "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain"
+   ],
+   "text": "A bounded topology is an explicit, instrumented agent-to-agent path defined in code, with every inter-agent message instrumented and the agent budget bounded so a runaway coordination loop cannot consume unbounded compute.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines it as an explicit, instrumented, bounded agent-to-agent path with bounded budget."
+  },
   "bounded-verifiable-tasks": {
    "evidence_quote": "scoping them to bounded, verifiable tasks",
    "generated_at": "2026-12-04T21:31:38-05:00",
@@ -8728,6 +8744,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states it is part of OpenAI's adversarial-distillation defense alongside request-level safeguards, covering investigation and enforcement."
+  },
+  "camunda": {
+   "generated_at": "2026-12-07T16:25:43-05:00",
+   "input_hash": "b98b46e8c6c17ba4",
+   "model": "inkling-2-mini",
+   "name": "Camunda",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "can-we-trust-llm-judges": {
    "generated_at": "2026-12-04T23:32:06-05:00",
@@ -18264,6 +18294,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state digests are auto-generated summaries folding 3+ sources, capturing question, answer, sources, connections, lessons."
   },
+  "digital-applied": {
+   "evidence_quote": "The Digital Applied taxonomy frames the decision as start single, add reflection, and escalate to multi-agent only when measurement says you must",
+   "generated_at": "2026-12-07T16:26:01-05:00",
+   "input_hash": "379c60a89a0ed350",
+   "model": "inkling-2-mini",
+   "name": "Digital Applied",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue"
+   ],
+   "text": "Digital Applied is an organization whose taxonomy frames the decision to start single, add reflection, and escalate to multi-agent only when measurement says you must.",
+   "type": "Organization",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Digital Applied taxonomy frames start-single, add-reflection, escalate-only-when-measured decision; type category allowed."
+  },
   "direct-api-tool": {
    "evidence_quote": "real-time user state to a direct API/tool",
    "generated_at": "2026-12-04T21:33:34-05:00",
@@ -19392,6 +19437,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages directly state dynamic delegation moves routing inside the agent, with frontier model keeping plan/ambiguous calls/final review and cheaper models handling token-heavy work."
+  },
+  "dynamic-handoff": {
+   "evidence_quote": "The top production failure mode is dynamic handoff, where non-deterministic routing makes the same input spawn wildly different agent chains.",
+   "generated_at": "2026-12-07T16:26:01-05:00",
+   "input_hash": "070f40d0a200c48a",
+   "model": "inkling-2-mini",
+   "name": "Dynamic handoff",
+   "prompt_version": "d4",
+   "source_notes": [
+    "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain"
+   ],
+   "text": "Dynamic handoff is the top production failure mode, where non-deterministic routing makes the same input spawn wildly different agent chains.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines dynamic handoff as top production failure mode with non-deterministic routing spawning different agent chains."
   },
   "dynamic-interaction-graph": {
    "evidence_quote": "execution is modeled as a dynamic interaction graph",
@@ -24548,6 +24608,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe splitting tools/responsibilities across agents with separate prompts, enabling specialization, independent evaluation and improvement."
+  },
+  "focused-decomposition": {
+   "evidence_quote": "Focused decomposition pays off only while measured coordination cost stays below the gain",
+   "generated_at": "2026-12-07T16:26:01-05:00",
+   "input_hash": "bfa0fdd0d3517ad2",
+   "model": "inkling-2-mini",
+   "name": "Focused decomposition",
+   "prompt_version": "d4",
+   "source_notes": [
+    "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain"
+   ],
+   "text": "Focused decomposition is splitting work across agents that pays off only while measured coordination cost stays below the gain. A single agent matched or outperformed multi-agent systems on 64% of benchmarked tasks given the same tools and context.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states focused decomposition pays off only while measured coordination cost stays below gain; benchmark detail is supported."
   },
   "focused-multi-agent-graphs": {
    "evidence_quote": "focused multi-agent graphs drift even when each agent behaves per spec",
@@ -38983,9 +39058,9 @@
    "verifier_reason": "Passage states it is for paired comparisons, examining only discordant pairs and testing significance of the split."
   },
   "mcp": {
-   "evidence_quote": "the agent discovers capabilities over MCP, submits a structured request",
-   "generated_at": "2026-12-05T14:30:28-05:00",
-   "input_hash": "f3527ef77660e11e",
+   "evidence_quote": "The Model Context Protocol replaces static, developer-controlled API integrations with dynamic, user-driven agent systems",
+   "generated_at": "2026-12-07T16:25:13-05:00",
+   "input_hash": "91c13eb5d2099946",
    "model": "inkling-2-mini",
    "name": "MCP",
    "prompt_version": "d4",
@@ -38994,13 +39069,13 @@
     "a-least-privilege-agent-gateway-enforces-policy-outside-the-execution-path",
     "an-mcp-gateway-turns-tool-policy-into-a-class-level-invariant",
     "context-packing-and-tailored-interfaces-rival-model-choice",
-    "mcp-tool-mixing-expands-capability-but-risks-the-lethal-trifecta",
-    "notes-on-before-a-stray-instruction-in-a-fetched-page-drives-your-unattended-agent-tainting-inputs"
+    "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+    "mcp-tool-mixing-expands-capability-but-risks-the-lethal-trifecta"
    ],
-   "text": "MCP (Model Context Protocol) is a tool-discovery and tool-composition protocol that lets agents discover capabilities and mix tools from different sources; its tool returns are external-text inputs that pass through an ingest path.",
+   "text": "MCP is a protocol that lets agents discover capabilities and mix tools from different sources at runtime, feeding models relevant context and tools rather than relying on static, developer-controlled integrations.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe MCP as enabling dynamic capability discovery, tool mixing across sources, and tool returns passing through an ingest path."
+   "verifier_reason": "Passages describe MCP as a protocol enabling dynamic capability discovery, runtime tool mixing, and context/tool feeding rather than static developer-controlled integrations."
   },
   "mcp-evaluation": {
    "generated_at": "2026-12-06T01:25:40-05:00",
@@ -39372,6 +39447,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state mean trajectory length is tracked with SPC/control charts to catch gradual departure from historical distribution."
   },
+  "measured-coordination-cost": {
+   "evidence_quote": "Focused decomposition pays off only while measured coordination cost stays below the gain",
+   "generated_at": "2026-12-07T16:26:01-05:00",
+   "input_hash": "5e2a04e4c34cf9a3",
+   "model": "inkling-2-mini",
+   "name": "measured coordination cost",
+   "prompt_version": "d4",
+   "source_notes": [
+    "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain"
+   ],
+   "text": "Measured coordination cost is the coordination cost that must stay below the gain for focused decomposition to pay off.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties measured coordination cost to staying below the gain for focused decomposition to pay off."
+  },
   "measurement-discipline": {
    "evidence_quote": "measure the single-agent baseline first, and add coordination only when the measured failure is context pressure, parallel decomposability, or tool-selection failure.",
    "generated_at": "2026-12-06T19:21:48-05:00",
@@ -39400,6 +39490,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "measurement-gated-escalation": {
+   "evidence_quote": "start single, add reflection, and escalate to multi-agent only when measurement says you must",
+   "generated_at": "2026-12-07T16:26:30-05:00",
+   "input_hash": "c6df11cc273404a0",
+   "model": "inkling-2-mini",
+   "name": "Measurement-gated escalation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue"
+   ],
+   "text": "Measurement-gated escalation is a decision rule for multi-agent systems: start single, add reflection, and escalate to multi-agent only when measurement says you must, justifying the coordination overhead with a measured gain on a specific failure mode that single-agent cannot address.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly frames it as start single, add reflection, escalate only when measurement says so, justifying overhead with measured gain."
   },
   "mechanical-testing": {
    "evidence_quote": "Mechanical testing (Proof test, a stress test to demonstrate the fitness of a load-bearing structure)",
@@ -40795,18 +40900,20 @@
    "verifier_reason": "Passage states screening is a complementary layer adding defense-in-depth alongside pre-action authorization and sandboxing."
   },
   "model-capability": {
-   "generated_at": "2026-12-05T05:33:58-05:00",
-   "input_hash": "540d1ceacbfa206c",
+   "evidence_quote": "the bottleneck for agent systems has moved from model capability to specification and control-flow structure",
+   "generated_at": "2026-12-07T16:25:43-05:00",
+   "input_hash": "3dc9bb01caef8edd",
    "model": "inkling-2-mini",
    "name": "model capability",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
     "notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani"
    ],
-   "text": "",
+   "text": "Model capability is the model-side factor that is no longer the bottleneck for agent systems; the gap is specification, control-flow structure and orchestration maturity.",
    "type": "Concept",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages state the bottleneck moved away from model capability toward specification, control-flow structure and orchestration maturity."
   },
   "model-choice": {
    "evidence_quote": "context and interface come first, model choice second.",
@@ -40974,6 +41081,20 @@
    "prompt_version": "d4",
    "source_notes": [
     "eval-gates-at-the-onset-seam-not-end-of-run-catch-trajectory-failure"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "model-selection": {
+   "generated_at": "2026-12-07T16:26:30-05:00",
+   "input_hash": "9cc600999c2c0d48",
+   "model": "inkling-2-mini",
+   "name": "model selection",
+   "prompt_version": "d4",
+   "source_notes": [
+    "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain"
    ],
    "text": "",
    "type": "Concept",
@@ -41482,23 +41603,23 @@
   },
   "multi-agent-systems": {
    "evidence_quote": "multi-agent systems can solve problems that are difficult or impossible for an individual agent or a monolithic system",
-   "generated_at": "2026-12-06T19:20:22-05:00",
-   "input_hash": "85bd6cb274b883f8",
+   "generated_at": "2026-12-07T16:25:13-05:00",
+   "input_hash": "7b6ec4a142120587",
    "model": "inkling-2-mini",
    "name": "multi-agent systems",
    "prompt_version": "d4",
    "source_notes": [
     "budget-matched-baselines-and-scaffold-accounting-separate-coordination-gains-from",
     "focused-agents-outperform-tool-heavy-monoliths",
+    "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
     "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
     "notes-on-how-we-built-our-multi-agent-research-system",
-    "notes-on-multi-agent-system-wikipedia",
-    "notes-on-when-to-use-multi-agent-systems-and-when-not-to"
+    "notes-on-multi-agent-system-wikipedia"
    ],
-   "text": "Multi-agent systems split work across multiple agents with separate prompts and responsibilities, enabling coordination and specialized or parallel subtasks; they can solve problems beyond a single agent's reach, but use more tokens and outperform single agents only under context-pollution, parallelization, or specialization constraints.",
+   "text": "Multi-agent systems split work across multiple agents with separate prompts, tools and responsibilities, enabling coordination and solving problems difficult or impossible for a single agent or monolithic system, but they outperform single agents only under binding constraints.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state separate prompts/responsibilities, coordination, solving problems beyond single-agent reach, 3-10x token use, and outperformance only under context-pollution, parallelization, or specialization constraints."
+   "verifier_reason": "Passages describe splitting work across agents with separate prompts/tools/responsibilities, enabling coordination and solving problems beyond single-agent reach, but outperforming only under binding constraints."
   },
   "multi-agent-traces": {
    "evidence_quote": "Contribution attribution turns multi-agent traces into a ledger of who did the work",
@@ -44544,6 +44665,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states OrcaRouter auto mode ships Cheapest, Balanced (default), Quality, and Adaptive policies, with grading under 1ms and total added latency under 50ms."
   },
+  "orchestration-maturity": {
+   "evidence_quote": "the gap is orchestration maturity (coordinating, observing, governing), not model capability",
+   "generated_at": "2026-12-07T16:25:43-05:00",
+   "input_hash": "1cd39880bf42166f",
+   "model": "inkling-2-mini",
+   "name": "Orchestration maturity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+    "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue"
+   ],
+   "text": "Orchestration maturity is the ability to coordinate, observe and govern agents; it is the gap between organizations using AI agents and having production deployments.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as the gap in coordinating, observing and governing agents, between agent use and production deployment."
+  },
   "orchestrator": {
    "evidence_quote": "contained to 4.4x by an orchestrator",
    "generated_at": "2026-12-04T15:18:01-05:00",
@@ -44558,6 +44695,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage says an orchestrator contained error amplification (17.2x) to 4.4x in multi-agent systems."
+  },
+  "orchestrator-worker-pattern": {
+   "evidence_quote": "a two-agent orchestrator-worker pattern, justified by quote turnaround time and not by agent count",
+   "generated_at": "2026-12-07T16:26:30-05:00",
+   "input_hash": "de996d18c02108d6",
+   "model": "inkling-2-mini",
+   "name": "Orchestrator-worker pattern",
+   "prompt_version": "d4",
+   "source_notes": [
+    "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain"
+   ],
+   "text": "The orchestrator-worker pattern is a two-agent approach used for tasks that need negotiation across suppliers, justified by quote turnaround time rather than by agent count.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a two-agent pattern for supplier-negotiation tasks, justified by quote turnaround time, not agent count."
   },
   "ordinal-scales": {
    "evidence_quote": "Ordinal scales hide the problem; decompose into binary criteria.",
@@ -48453,6 +48605,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "princeton-nlp": {
+   "generated_at": "2026-12-07T16:26:30-05:00",
+   "input_hash": "29fa882ba1a970d3",
+   "model": "inkling-2-mini",
+   "name": "Princeton NLP",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "principle-of-least-privilege": {
    "evidence_quote": "each stage should carry only the privilege needed, per the principle of least privilege",
    "generated_at": "2026-12-04T21:40:37-05:00",
@@ -51045,6 +51211,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage describes a quiz covering concepts participants had used minutes before, with scores used to compare mastery."
+  },
+  "quote-turnaround-time": {
+   "evidence_quote": "justified by quote turnaround time and not by agent count",
+   "generated_at": "2026-12-07T16:26:47-05:00",
+   "input_hash": "2a1cc3c18ee9c76a",
+   "model": "inkling-2-mini",
+   "name": "Quote turnaround time",
+   "prompt_version": "d4",
+   "source_notes": [
+    "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain"
+   ],
+   "text": "Quote turnaround time is a metric used to justify a two-agent orchestrator-worker pattern for RFQ negotiation across suppliers.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the two-agent pattern for supplier negotiation is justified by quote turnaround time, implying it is the measure used for that justification."
   },
   "qwen": {
    "candidate": "Qwen is a model used in harness-evolution and harness-benchmark comparisons; in the notes it is the weaker model whose mean test success rises from 29.2% to 78.0% under an evolved harness.",
@@ -59905,22 +60086,24 @@
    "verifier_reason": "Passage places SimulatorArena alongside tau^2-bench in auditing the composite simulator-plus-judge release gate for task-oriented agents."
   },
   "single-agent": {
-   "generated_at": "2026-12-06T19:20:22-05:00",
-   "input_hash": "9cf77d2ac0fb6865",
+   "evidence_quote": "A single agent matched or outperformed multi-agent systems on 64% of benchmarked tasks given the same tools and context",
+   "generated_at": "2026-12-07T16:25:13-05:00",
+   "input_hash": "523381c379c37b1b",
    "model": "inkling-2-mini",
    "name": "single agent",
    "prompt_version": "d4",
    "source_notes": [
+    "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
     "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+    "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
     "notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani",
     "notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work",
-    "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk",
-    "notes-on-when-to-use-multi-agent-systems-and-when-not-to"
+    "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk"
    ],
-   "text": "",
+   "text": "A single agent is one agent handling a task with the same tools and context; it matched or outperformed multi-agent systems on 64% of benchmarked tasks and is the baseline to keep until a binding constraint appears.",
    "type": "Concept",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages support one agent handling a task with same tools/context, matching or beating multi-agent on 64% of tasks, and remaining the baseline until a binding constraint appears."
   },
   "single-agent-baseline": {
    "evidence_quote": "first measure the single-agent baseline",
@@ -62139,6 +62322,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage describes stricter/deterministic State Machines for termination-related failures, improving reliability."
+  },
+  "state-of-agentic-orchestration-report": {
+   "evidence_quote": "Camunda's 2026 State of Agentic Orchestration report found 71% of organizations use AI agents but only 11% have production deployments",
+   "generated_at": "2026-12-07T16:26:47-05:00",
+   "input_hash": "1598a1ffbde22e83",
+   "model": "inkling-2-mini",
+   "name": "State of Agentic Orchestration report",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue"
+   ],
+   "text": "The State of Agentic Orchestration report is a 2026 Camunda report on orchestration maturity for AI agents, finding that 71% of organizations use AI agents but only 11% have production deployments.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies Camunda's 2026 report on orchestration maturity and reports its 71%/11% findings."
   },
   "stateful-budgeted-pruning": {
    "evidence_quote": "the fix is stateful, budgeted pruning rather than a single summarizing pass.",
@@ -72557,5 +72755,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-07T15:25:09-05:00"
+ "updated_at": "2026-12-07T16:27:06-05:00"
 }

@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1109,
+ "completion_tokens": 1131,
+ "reasoning_tokens": 898,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.7,
+ "completion_tokens_all": 1131,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AI Agents That Matter",
+   "relation": "proposed_by",
+   "target": "Princeton NLP",
+   "verdict": "supported",
+   "reason": "Princeton NLP's research is published as the titled work."
+  },
+  {
+   "id": 1,
+   "source": "single agent",
+   "relation": "improves_on",
+   "target": "multi-agent",
+   "verdict": "supported",
+   "reason": "Quote says single agent matched or outperformed multi-agent systems."
+  },
+  {
+   "id": 2,
+   "source": "multi-agent",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports multi-agent's 2.1% accuracy gain."
+  },
+  {
+   "id": 3,
+   "source": "Measurement-gated escalation",
+   "relation": "proposed_by",
+   "target": "Digital Applied",
+   "verdict": "supported",
+   "reason": "Digital Applied taxonomy frames measurement-gated escalation."
+  },
+  {
+   "id": 4,
+   "source": "State of Agentic Orchestration report",
+   "relation": "proposed_by",
+   "target": "Camunda",
+   "verdict": "supported",
+   "reason": "Camunda's 2026 report is explicitly named."
+  },
+  {
+   "id": 5,
+   "source": "Orchestration maturity",
+   "relation": "contrasts_with",
+   "target": "Model capability",
+   "verdict": "supported",
+   "reason": "Quote contrasts orchestration maturity with model capability."
+  }
+ ]
+}

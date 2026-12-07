@@ -28768,6 +28768,84 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "focused-decomposition": {
+   "name": "Focused decomposition",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "measured-coordination-cost": {
+   "name": "measured coordination cost",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "orchestrator-worker-pattern": {
+   "name": "Orchestrator-worker pattern",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quote-turnaround-time": {
+   "name": "Quote turnaround time",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dynamic-handoff": {
+   "name": "Dynamic handoff",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bounded-topology": {
+   "name": "bounded topology",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "orchestration-maturity": {
+   "name": "Orchestration maturity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-selection": {
+   "name": "model selection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "measurement-gated-escalation": {
+   "name": "Measurement-gated escalation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "princeton-nlp": {
+   "name": "Princeton NLP",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "digital-applied": {
+   "name": "Digital Applied",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "camunda": {
+   "name": "Camunda",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "state-of-agentic-orchestration-report": {
+   "name": "State of Agentic Orchestration report",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -40823,6 +40901,36 @@
    "string": 0.75,
    "cosine": 0.65,
    "note": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Focused decomposition",
+   "b": "Claim-based decomposition",
+   "b_id": "claim-based-decomposition",
+   "string": 0.783,
+   "cosine": 0.747,
+   "note": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Orchestrator-worker pattern",
+   "b": "orchestrator",
+   "b_id": "orchestrator",
+   "string": 0.774,
+   "cosine": 0.846,
+   "note": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "model selection",
+   "b": "per-model selection",
+   "b_id": "per-model-selection",
+   "string": 0.882,
+   "cosine": 0.887,
+   "note": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,62 @@
+{
+ "note": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1071,
+ "completion_tokens": 1082,
+ "reasoning_tokens": 852,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.8,
+ "completion_tokens_all": 1082,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Single agent",
+   "relation": "improves_on",
+   "target": "Multi-agent systems",
+   "verdict": "supported",
+   "reason": "Quote says single agent matched or outperformed multi-agent systems."
+  },
+  {
+   "id": 1,
+   "source": "Focused decomposition",
+   "relation": "depends_on",
+   "target": "measured coordination cost",
+   "verdict": "supported",
+   "reason": "Focused decomposition pays off only while measured coordination cost stays low."
+  },
+  {
+   "id": 2,
+   "source": "Single agent",
+   "relation": "uses",
+   "target": "MCP",
+   "verdict": "supported",
+   "reason": "Single agent is explicitly equipped with MCP tools."
+  },
+  {
+   "id": 3,
+   "source": "Orchestrator-worker pattern",
+   "relation": "measured_by",
+   "target": "Quote turnaround time",
+   "verdict": "supported",
+   "reason": "Pattern is justified by quote turnaround time, not agent count."
+  },
+  {
+   "id": 4,
+   "source": "Dynamic handoff",
+   "relation": "contrasts_with",
+   "target": "bounded topology",
+   "verdict": "supported",
+   "reason": "Dynamic handoff is failure mode; bounded topology is the fix."
+  },
+  {
+   "id": 5,
+   "source": "Orchestration maturity",
+   "relation": "contrasts_with",
+   "target": "model selection",
+   "verdict": "supported",
+   "reason": "Quote contrasts orchestration maturity with model selection."
+  }
+ ]
+}

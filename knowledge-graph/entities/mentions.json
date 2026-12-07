@@ -6684,7 +6684,7 @@
   "type": "Concept",
   "quote": "Coordination pays only below the 45% saturation line.",
   "id": "45-saturation-line",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coordination-pays-only-below-the-45-saturation-line",
@@ -6693,7 +6693,7 @@
   "type": "Concept",
   "quote": "with coordination breakdowns at 36.9% the largest single category",
   "id": "coordination-breakdowns",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coordination-pays-only-below-the-45-saturation-line",
@@ -6720,7 +6720,7 @@
   "type": "Concept",
   "quote": "Parallelizable domains like research and financial analysis gain up to 80.9% over single-agent baselines",
   "id": "parallelizable-domains",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coordination-pays-only-below-the-45-saturation-line",
@@ -6747,7 +6747,7 @@
   "type": "Metric",
   "quote": "show failure rates from 41% to 86.7%",
   "id": "failure-rates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coordination-pays-only-below-the-45-saturation-line",
@@ -6765,7 +6765,7 @@
   "type": "Tool",
   "quote": "cap coordination at three or four agents with a central router",
   "id": "central-router",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coordination-pays-only-below-the-45-saturation-line",
@@ -6783,7 +6783,7 @@
   "type": "Concept",
   "quote": "the boundary is set by the task shape and the measured baseline",
   "id": "task-shape",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "corpus-growth-re-gates-a-fused-retriever",
@@ -9961,6 +9961,114 @@
   "quote": "the benefit of focused agents depends on deliberate graph structure rather than open-ended swarming",
   "id": "open-ended-swarming",
   "how": "alias"
+ },
+ {
+  "note": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+  "kind": "evergreen",
+  "surface": "Focused decomposition",
+  "type": "Concept",
+  "quote": "Focused decomposition pays off only while measured coordination cost stays below the gain",
+  "id": "focused-decomposition",
+  "how": "new"
+ },
+ {
+  "note": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+  "kind": "evergreen",
+  "surface": "Single agent",
+  "type": "Concept",
+  "quote": "A single agent matched or outperformed multi-agent systems on 64% of benchmarked tasks given the same tools and context",
+  "id": "single-agent",
+  "how": "alias"
+ },
+ {
+  "note": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+  "kind": "evergreen",
+  "surface": "Multi-agent systems",
+  "type": "Concept",
+  "quote": "A single agent matched or outperformed multi-agent systems on 64% of benchmarked tasks given the same tools and context",
+  "id": "multi-agent-systems",
+  "how": "alias"
+ },
+ {
+  "note": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+  "kind": "evergreen",
+  "surface": "measured coordination cost",
+  "type": "Concept",
+  "quote": "Focused decomposition pays off only while measured coordination cost stays below the gain",
+  "id": "measured-coordination-cost",
+  "how": "new"
+ },
+ {
+  "note": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+  "kind": "evergreen",
+  "surface": "Accuracy",
+  "type": "Metric",
+  "quote": "Multi-agent adds 2.1% accuracy at 2x cost on the tasks that benefit",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+  "kind": "evergreen",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "A single agent with MCP tools handles 80% of requests end to end",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+  "kind": "evergreen",
+  "surface": "Orchestrator-worker pattern",
+  "type": "Method",
+  "quote": "the remaining 20% that need negotiation across suppliers earn a two-agent orchestrator-worker pattern, justified by quote turnaround time and not by agent count",
+  "id": "orchestrator-worker-pattern",
+  "how": "new"
+ },
+ {
+  "note": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+  "kind": "evergreen",
+  "surface": "Quote turnaround time",
+  "type": "Metric",
+  "quote": "the remaining 20% that need negotiation across suppliers earn a two-agent orchestrator-worker pattern, justified by quote turnaround time and not by agent count",
+  "id": "quote-turnaround-time",
+  "how": "new"
+ },
+ {
+  "note": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+  "kind": "evergreen",
+  "surface": "Dynamic handoff",
+  "type": "Concept",
+  "quote": "The top production failure mode is dynamic handoff, where non-deterministic routing makes the same input spawn wildly different agent chains.",
+  "id": "dynamic-handoff",
+  "how": "new"
+ },
+ {
+  "note": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+  "kind": "evergreen",
+  "surface": "bounded topology",
+  "type": "Concept",
+  "quote": "The fix is an explicit, instrumented, bounded topology: define the agent-to-agent path in code",
+  "id": "bounded-topology",
+  "how": "new"
+ },
+ {
+  "note": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+  "kind": "evergreen",
+  "surface": "Orchestration maturity",
+  "type": "Concept",
+  "quote": "Orchestration maturity is the gap, not model selection",
+  "id": "orchestration-maturity",
+  "how": "new"
+ },
+ {
+  "note": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+  "kind": "evergreen",
+  "surface": "model selection",
+  "type": "Concept",
+  "quote": "Orchestration maturity is the gap, not model selection",
+  "id": "model-selection",
+  "how": "new"
  },
  {
   "note": "focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation",
@@ -39267,6 +39375,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+  "kind": "source-note",
+  "surface": "multi-agent",
+  "type": "Concept",
+  "quote": "Multi-agent adds 2.1% accuracy at 2x cost on the 36% of tasks where it helps",
+  "id": "multi-agent-systems",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+  "kind": "source-note",
+  "surface": "single agent",
+  "type": "Concept",
+  "quote": "a single agent matched or outperformed multi-agent systems on 64% of benchmarked tasks",
+  "id": "single-agent",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+  "kind": "source-note",
+  "surface": "Measurement-gated escalation",
+  "type": "Concept",
+  "quote": "**Measurement-gated escalation.** The Digital Applied taxonomy frames the decision as start single, add reflection, and escalate to multi-agent only when measurement says you must",
+  "id": "measurement-gated-escalation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+  "kind": "source-note",
+  "surface": "AI Agents That Matter",
+  "type": "Paper",
+  "quote": "published as 'AI Agents That Matter,'",
+  "id": "ai-agents-that-matter",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+  "kind": "source-note",
+  "surface": "Princeton NLP",
+  "type": "Organization",
+  "quote": "Princeton NLP's research",
+  "id": "princeton-nlp",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+  "kind": "source-note",
+  "surface": "Digital Applied",
+  "type": "Organization",
+  "quote": "The Digital Applied taxonomy frames the decision",
+  "id": "digital-applied",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+  "kind": "source-note",
+  "surface": "Camunda",
+  "type": "Organization",
+  "quote": "Camunda's 2026 State of Agentic Orchestration report",
+  "id": "camunda",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+  "kind": "source-note",
+  "surface": "State of Agentic Orchestration report",
+  "type": "Paper",
+  "quote": "Camunda's 2026 State of Agentic Orchestration report found",
+  "id": "state-of-agentic-orchestration-report",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+  "kind": "source-note",
+  "surface": "Orchestration maturity",
+  "type": "Concept",
+  "quote": "the gap is orchestration maturity (coordinating, observing, governing), not model capability",
+  "id": "orchestration-maturity",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+  "kind": "source-note",
+  "surface": "Model capability",
+  "type": "Concept",
+  "quote": "not model capability",
+  "id": "model-capability",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "Multi-agent adds 2.1% accuracy at 2x cost",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy",
   "kind": "source-note",
   "surface": "DeFT-RAG",
@@ -52089,7 +52296,7 @@
   "type": "Person",
   "quote": "Mark Laursen's synthesis of multi-agent research",
   "id": "mark-laursen",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
@@ -52107,7 +52314,7 @@
   "type": "Paper",
   "quote": "The MAST study analyzed 1,642 execution traces across seven major frameworks",
   "id": "mast-study",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
@@ -52116,7 +52323,7 @@
   "type": "Method",
   "quote": "DyLAN showed an optimized team of three agents beats a team of seven",
   "id": "dylan",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
@@ -52134,7 +52341,7 @@
   "type": "Tool",
   "quote": "MetaGPT's structured handoffs scored 3.9/4 vs ChatDev's unstructured 2.1/4.",
   "id": "chatdev",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
@@ -52152,7 +52359,7 @@
   "type": "Concept",
   "quote": "Architecture determines error amplification.",
   "id": "error-amplification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
@@ -52161,7 +52368,7 @@
   "type": "Concept",
   "quote": "Coordination yields diminishing or negative returns above the ~45% single-agent saturation line.",
   "id": "single-agent-saturation-line",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
@@ -52170,7 +52377,7 @@
   "type": "Method",
   "quote": "MetaGPT's structured handoffs scored 3.9/4 vs ChatDev's unstructured 2.1/4.",
   "id": "structured-handoffs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
@@ -52179,7 +52386,7 @@
   "type": "Method",
   "quote": "Orchestration should be a thin router that classifies, selects the graph, and steps back",
   "id": "thin-router",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
@@ -52188,7 +52395,7 @@
   "type": "Concept",
   "quote": "rather than a boss agent relaying free-text messages",
   "id": "boss-agent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-wider-or-deeper-scaling-llm-inference-time-compute-with-adaptive-branching-tree-search",

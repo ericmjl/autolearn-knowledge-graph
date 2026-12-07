@@ -1,0 +1,147 @@
+{
+ "note": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "e8404afddee883d9",
+ "extracted_at": "2026-12-07T16:14:32-05:00",
+ "seconds": 450.4,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 4589,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Focused decomposition",
+   "type": "Concept",
+   "quote": "Focused decomposition pays off only while measured coordination cost stays below the gain"
+  },
+  {
+   "name": "Single agent",
+   "type": "Concept",
+   "quote": "A single agent matched or outperformed multi-agent systems on 64% of benchmarked tasks given the same tools and context"
+  },
+  {
+   "name": "Multi-agent systems",
+   "type": "Concept",
+   "quote": "A single agent matched or outperformed multi-agent systems on 64% of benchmarked tasks given the same tools and context"
+  },
+  {
+   "name": "measured coordination cost",
+   "type": "Concept",
+   "quote": "Focused decomposition pays off only while measured coordination cost stays below the gain"
+  },
+  {
+   "name": "Accuracy",
+   "type": "Metric",
+   "quote": "Multi-agent adds 2.1% accuracy at 2x cost on the tasks that benefit"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "A single agent with MCP tools handles 80% of requests end to end"
+  },
+  {
+   "name": "Orchestrator-worker pattern",
+   "type": "Method",
+   "quote": "the remaining 20% that need negotiation across suppliers earn a two-agent orchestrator-worker pattern, justified by quote turnaround time and not by agent count"
+  },
+  {
+   "name": "Quote turnaround time",
+   "type": "Metric",
+   "quote": "the remaining 20% that need negotiation across suppliers earn a two-agent orchestrator-worker pattern, justified by quote turnaround time and not by agent count"
+  },
+  {
+   "name": "Dynamic handoff",
+   "type": "Concept",
+   "quote": "The top production failure mode is dynamic handoff, where non-deterministic routing makes the same input spawn wildly different agent chains."
+  },
+  {
+   "name": "bounded topology",
+   "type": "Concept",
+   "quote": "The fix is an explicit, instrumented, bounded topology: define the agent-to-agent path in code"
+  },
+  {
+   "name": "Orchestration maturity",
+   "type": "Concept",
+   "quote": "Orchestration maturity is the gap, not model selection"
+  },
+  {
+   "name": "model selection",
+   "type": "Concept",
+   "quote": "Orchestration maturity is the gap, not model selection"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Single agent",
+   "relation": "improves_on",
+   "target": "Multi-agent systems",
+   "quote": "A single agent matched or outperformed multi-agent systems on 64% of benchmarked tasks given the same tools and context",
+   "verifier": "supported",
+   "verifier_reason": "Quote says single agent matched or outperformed multi-agent systems."
+  },
+  {
+   "source": "Focused decomposition",
+   "relation": "depends_on",
+   "target": "measured coordination cost",
+   "quote": "Focused decomposition pays off only while measured coordination cost stays below the gain",
+   "verifier": "supported",
+   "verifier_reason": "Focused decomposition pays off only while measured coordination cost stays low."
+  },
+  {
+   "source": "Single agent",
+   "relation": "uses",
+   "target": "MCP",
+   "quote": "A single agent with MCP tools handles 80% of requests end to end",
+   "verifier": "supported",
+   "verifier_reason": "Single agent is explicitly equipped with MCP tools.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Orchestrator-worker pattern",
+   "relation": "measured_by",
+   "target": "Quote turnaround time",
+   "quote": "the remaining 20% that need negotiation across suppliers earn a two-agent orchestrator-worker pattern, justified by quote turnaround time and not by agent count",
+   "verifier": "supported",
+   "verifier_reason": "Pattern is justified by quote turnaround time, not agent count."
+  },
+  {
+   "source": "Dynamic handoff",
+   "relation": "contrasts_with",
+   "target": "bounded topology",
+   "quote": "The top production failure mode is dynamic handoff, where non-deterministic routing makes the same input spawn wildly different agent chains. The fix is an explicit, instrumented, bounded topology",
+   "verifier": "supported",
+   "verifier_reason": "Dynamic handoff is failure mode; bounded topology is the fix."
+  },
+  {
+   "source": "Orchestration maturity",
+   "relation": "contrasts_with",
+   "target": "model selection",
+   "quote": "Orchestration maturity is the gap, not model selection",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts orchestration maturity with model selection."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Multi-agent systems",
+    "relation": "measured_by",
+    "target": "Accuracy",
+    "quote": "Multi-agent adds 2.1% accuracy at 2x cost on the tasks that benefit"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}
