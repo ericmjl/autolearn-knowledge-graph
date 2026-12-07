@@ -38,6 +38,7 @@
 - [[notes-on-harness-affects-cost-more-than-correctness|Harness affects cost more than correctness]]
 - [[notes-on-towards-reliable-context-compression-for-long-horizon-agents-an-empirical-study-of|Towards Reliable Context Compression for Long-Horizon Agents: An Empirical Study of Execution Instability]]
 - [[notes-on-context-language-models|Context Language Models]]
+- [[notes-on-mitigating-conversational-inertia-in-multi-turn-agents|Mitigating Conversational Inertia in Multi-Turn Agents]]
 
 ## Notes
 
@@ -69,6 +70,7 @@
 - [[portable-reasoning-blocks-are-a-key-scope-defect-not-a-broken-cipher|Portable reasoning blocks are a key-scope defect, not a broken cipher]]
 - [[a-compaction-summary-is-tool-output-in-a-trusted-slot|A compaction summary is tool output in a trusted slot]]
 - [[compaction-timing-depends-on-the-agent-s-task-phase-not-on-context-length-alone|Compaction timing depends on the agent's task phase, not on context length alone]]
+- [[conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents|Conversational inertia widens the focused-vs-full gap in multi-turn agents]]
 
 ## Open questions
 

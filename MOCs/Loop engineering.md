@@ -103,6 +103,7 @@
 - [[notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses|Hierarchical Self-Improvement: A Framework for Task-Specific Evolvable Agent Harnesses]]
 - [[notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga|Harness Engineering Through Configuration: What VAKRA Taught CUGA]]
 - [[notes-on-closing-the-loop-production-drift-detection-for-llm-evals|Closing the Loop: Production Drift Detection for LLM Evals]]
+- [[notes-on-mitigating-conversational-inertia-in-multi-turn-agents|Mitigating Conversational Inertia in Multi-Turn Agents]]
 
 ## Notes
 
@@ -197,6 +198,7 @@
 - [[held-constant-model-gains-from-harness-configuration-not-from-model-choice|Held-constant model gains from harness configuration, not from model choice]]
 - [[code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth|Code-level provenance checks bound adaptive laundering but do not price truth]]
 - [[monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest|Production judges drift silently, so detection and recalibration run on evidence]]
+- [[conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents|Conversational inertia widens the focused-vs-full gap in multi-turn agents]]
 
 ## Open questions
 
