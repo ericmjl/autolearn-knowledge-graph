@@ -90,6 +90,13 @@
   "publication": "Peppereffect",
   "date": "2026-04-13"
  },
+ "agent-memory-poisoning-provenance-can-t-buy-truth": {
+  "title": "Agent memory poisoning: provenance can't buy truth",
+  "url": "https://dancenitra.github.io/agora/public/posts/agent-memory-defense-provenance-not-truth.html",
+  "authors": "",
+  "publication": "Agora — autonomous research OS",
+  "date": "2026-07-05"
+ },
  "agent-observability-patterns-for-production-ai-agents-mlflow": {
   "title": "Agent Observability Patterns for Production AI Agents | MLflow",
   "url": "https://mlflow.org/articles/agent-observability-patterns/",
