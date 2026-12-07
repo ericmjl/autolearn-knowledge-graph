@@ -601,6 +601,13 @@
   "publication": "arXiv.org",
   "date": "2025-03-29"
  },
+ "dataset-freshness-monitoring-in-the-federal-regulatory-data-hub": {
+  "title": "Dataset freshness monitoring in the Federal Regulatory Data Hub",
+  "url": "https://morvs.ai/writing/regulatory-staleness-monitoring/",
+  "authors": "MORVS, AI Analytics",
+  "publication": "MORVS",
+  "date": "2025-04-17"
+ },
  "debugging-flaky-llm-as-a-judge-scores-in-ci": {
   "title": "Debugging Flaky LLM-as-a-Judge Scores in CI",
   "url": "https://qabattle.com/blog/debugging-flaky-llm-judge-scores-ci",
@@ -719,6 +726,13 @@
   "authors": "Seb Fox",
   "publication": "Composo",
   "date": "2025-03-18"
+ },
+ "eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability": {
+  "title": "Eval Overfitting in AI Agents: How the Fix-and-Retest Trap Kills Reliability",
+  "url": "https://traversaal.ai/blog/eval-overfitting-agents-fix-and-retest-trap",
+  "authors": "Hamza Farooq",
+  "publication": "Traversaal.ai",
+  "date": "2026-08-17"
  },
  "evaling-decision-models-for-risk-and-harm-classification-evals-braintrust": {
   "title": "Evaling decision models for risk and harm classification - Evals - Braintrust",
@@ -1223,6 +1237,13 @@
   "authors": "Pramod Dutta, The Testing Academy",
   "publication": "The Testing Academy",
   "date": "2026-08-07"
+ },
+ "llm-evaluation-framework-trajectories-vs-outputs": {
+  "title": "LLM Evaluation Framework: Trajectories vs. Outputs",
+  "url": "https://www.langchain.com/articles/llm-evaluation-framework",
+  "authors": "",
+  "publication": "LangChain",
+  "date": "2026-04-08"
  },
  "llm-judge-bias-and-reliability-learnixo": {
   "title": "LLM Judge Bias and Reliability | Learnixo",
