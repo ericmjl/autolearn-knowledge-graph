@@ -46,6 +46,7 @@
 - [[notes-on-multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy|Multi-Hop RAG: When Decomposing Questions Beats Retrieving Once · Groundy]]
 - [[notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work|Building a pi-agent for Long-Horizon Tasks: Patterns That Actually Work]]
 - [[notes-on-when-to-use-multi-agent-systems-and-when-not-to|When to use multi-agent systems (and when not to)]]
+- [[notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga|Harness Engineering Through Configuration: What VAKRA Taught CUGA]]
 
 ## Notes
 

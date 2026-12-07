@@ -101,6 +101,7 @@
 - [[notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work|Building a pi-agent for Long-Horizon Tasks: Patterns That Actually Work]]
 - [[notes-on-towards-reliable-context-compression-for-long-horizon-agents-an-empirical-study-of|Towards Reliable Context Compression for Long-Horizon Agents: An Empirical Study of Execution Instability]]
 - [[notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses|Hierarchical Self-Improvement: A Framework for Task-Specific Evolvable Agent Harnesses]]
+- [[notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga|Harness Engineering Through Configuration: What VAKRA Taught CUGA]]
 
 ## Notes
 
@@ -192,6 +193,7 @@
 - [[harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable|Harness evolution stays honest only while the tasks stay verifiable]]
 - [[outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable|Outer-loop budgets and inner-loop verifiers make long-horizon failure actionable]]
 - [[frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range|Frozen task-specific harnesses evolve within the backbone's competence range]]
+- [[held-constant-model-gains-from-harness-configuration-not-from-model-choice|Held-constant model gains from harness configuration, not from model choice]]
 
 ## Open questions
 

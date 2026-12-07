@@ -19337,6 +19337,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single.md"
+    },
+    {
+      "id": "raw-harness-engineering-through-configuration-what-vakra-taught-cuga",
+      "type": "RawArticle",
+      "label": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "hash_sha256": "710b3db1e37db140",
+      "fetched_at": "2026-12-07T01:02:01Z",
+      "fetch_status": "ok",
+      "domain": "huggingface.co",
+      "path": "raw/harness-engineering-through-configuration-what-vakra-taught-cuga.md",
+      "created_at": "2026-12-07T01:10:31Z"
+    },
+    {
+      "id": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
+      "type": "SourceNote",
+      "label": "Notes on: Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "title": "Notes on: Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "raw": "harness-engineering-through-configuration-what-vakra-taught-cuga",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "created_at": "2026-12-07T01:02:53Z",
+      "updated_at": "2026-12-07T01:02:53Z",
+      "path": "source-notes/notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga.md"
+    },
+    {
+      "id": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+      "type": "EvergreenNote",
+      "label": "Held-constant model gains from harness configuration, not from model choice",
+      "title": "Held-constant model gains from harness configuration, not from model choice",
+      "slug": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+      "inputs": [
+        "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
+        "well-crafted-tool-interfaces-rival-model-choice",
+        "harness-configuration-is-per-model-across-every-knob"
+      ],
+      "provenance_urls": [
+        "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+        "https://agentengineering.org/articles/designing-tools-for-agents/",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://www.langchain.com/blog/tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook",
+        "https://www.ahood.dev/blog/model-managed-context-compaction",
+        "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents"
+      ],
+      "created_at": "2026-12-07T01:09:20Z",
+      "updated_at": "2026-12-07T01:09:20Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/held-constant-model-gains-from-harness-configuration-not-from-model-choice.md"
     }
   ],
   "edges": [
@@ -27974,6 +28026,132 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-introducing-advanced-tool-use-for-claude",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+      "target": "parallelization",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agent-observability-is-a-lifecycle-not-a-dashboard",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "focused-agents-outperform-tool-heavy-monoliths",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "held-out-tool-tests-not-end-to-end-scores-prove-tool-selection-quality",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+      "target": "parallelization",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sufficiency-gates-bound-multi-hop-retrieval-loops",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-evaluation-must-measure-more-than-accuracy",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -28592,6 +28770,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-harness-engineering-for-self-improvement",
       "target": "raw-harness-engineering-for-self-improvement"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
+      "target": "raw-harness-engineering-through-configuration-what-vakra-taught-cuga"
     },
     {
       "type": "SUMMARIZES",
@@ -31734,6 +31917,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+      "target": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+      "target": "well-crafted-tool-interfaces-rival-model-choice"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+      "target": "harness-configuration-is-per-model-across-every-knob"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "held-out-cases-are-finite-inventory-never-a-renewable-service",
       "target": "notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai"
     },
@@ -34600,126 +34798,35 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
+      "source": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
+      "target": "langgraph",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
       "target": "tool-selection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-introducing-advanced-tool-use-for-claude",
-      "target": "tool-selection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision",
-      "target": "tool-selection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
-      "target": "tool-selection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
-      "target": "single-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
-      "target": "multi-agent-systems",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
-      "target": "parallelization",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "agent-observability-is-a-lifecycle-not-a-dashboard",
-      "target": "tool-selection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "focused-agents-outperform-tool-heavy-monoliths",
-      "target": "tool-selection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "held-out-tool-tests-not-end-to-end-scores-prove-tool-selection-quality",
-      "target": "tool-selection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
-      "target": "token-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
-      "target": "multi-agent-systems",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
-      "target": "parallelization",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
-      "target": "tool-selection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
-      "target": "single-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "sufficiency-gates-bound-multi-hop-retrieval-loops",
-      "target": "tool-selection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation",
-      "target": "tool-selection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tool-evaluation-must-measure-more-than-accuracy",
+      "source": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
       "target": "tool-selection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
