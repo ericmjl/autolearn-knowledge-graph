@@ -48,6 +48,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 ### Knowledge poisoning
 
 - [[notes-on-one-shot-dominance-knowledge-poisoning-attack-on-retrieval-augmented-generation-systems|One Shot Dominance: Knowledge Poisoning Attack on Retrieval-Augmented Generation Systems]]
+- [[notes-on-measuring-retrieval-quality-without-vanity-metrics|Measuring Retrieval Quality Without Vanity Metrics]]
 
 ## Notes
 
@@ -88,6 +89,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 
 - [[answer-stability-plus-a-calibrated-margin-stops-wasteful-retrieval-loops|Answer stability plus a calibrated margin stops wasteful retrieval loops]]
 - [[sufficiency-gates-bound-multi-hop-retrieval-loops|Sufficiency gates bound multi-hop retrieval loops]]
+- [[corpus-growth-re-gates-a-fused-retriever|Corpus growth re-gates a fused retriever]]
 
 ## See also
 
