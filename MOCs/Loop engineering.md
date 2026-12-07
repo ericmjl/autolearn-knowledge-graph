@@ -203,6 +203,7 @@
 - [[conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents|Conversational inertia widens the focused-vs-full gap in multi-turn agents]]
 - [[in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy|In-the-wild calibration benchmarks make reward-hacking monitors trustworthy]]
 - [[independent-live-verification-beats-agent-self-grading|Independent live verification beats agent self-grading]]
+- [[per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh|Per-slice MMD turns a stale-set trigger into a sized refresh]]
 
 ## Open questions
 

@@ -148,6 +148,7 @@
 - [[notes-on-how-reward-hacking-detection-works-in-ari|How reward hacking detection works in Ari]]
 - [[notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless|How to Detect Evaluation Drift in LLM Test Suites Before Your Scores Become Meaningless]]
 - [[notes-on-your-coding-agent-shouldn-t-grade-its-own-homework|Your coding agent shouldn't grade its own homework]]
+- [[notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale|Eval Set Drift: How to Know When Your Golden Set Went Stale]]
 
 ## Notes
 
@@ -315,6 +316,7 @@
 - [[in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy|In-the-wild calibration benchmarks make reward-hacking monitors trustworthy]]
 - [[a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth|A living regression dataset needs scheduled re-validation, not just growth]]
 - [[independent-live-verification-beats-agent-self-grading|Independent live verification beats agent self-grading]]
+- [[per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh|Per-slice MMD turns a stale-set trigger into a sized refresh]]
 
 ## Open questions
 

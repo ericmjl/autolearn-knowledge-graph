@@ -20220,6 +20220,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/independent-live-verification-beats-agent-self-grading.md"
+    },
+    {
+      "id": "raw-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+      "type": "RawArticle",
+      "label": "Eval Set Drift: How to Know When Your Golden Set Went Stale",
+      "title": "Eval Set Drift: How to Know When Your Golden Set Went Stale",
+      "url": "https://dev.to/gabrielanhaia/eval-set-drift-how-to-know-when-your-golden-set-went-stale-p8m",
+      "hash_sha256": "ae5d4d0d903cc907",
+      "fetched_at": "2026-12-07T19:01:50Z",
+      "fetch_status": "ok",
+      "domain": "dev.to",
+      "path": "raw/eval-set-drift-how-to-know-when-your-golden-set-went-stale.md",
+      "created_at": "2026-12-07T19:06:57Z"
+    },
+    {
+      "id": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+      "type": "SourceNote",
+      "label": "Notes on: Eval Set Drift: How to Know When Your Golden Set Went Stale",
+      "title": "Notes on: Eval Set Drift: How to Know When Your Golden Set Went Stale",
+      "raw": "eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+      "url": "https://dev.to/gabrielanhaia/eval-set-drift-how-to-know-when-your-golden-set-went-stale-p8m",
+      "created_at": "2026-12-07T19:02:19Z",
+      "updated_at": "2026-12-07T19:02:19Z",
+      "path": "source-notes/notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale.md"
+    },
+    {
+      "id": "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",
+      "type": "EvergreenNote",
+      "label": "Per-slice MMD turns a stale-set trigger into a sized refresh",
+      "title": "Per-slice MMD turns a stale-set trigger into a sized refresh",
+      "slug": "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",
+      "inputs": [
+        "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+        "query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set"
+      ],
+      "provenance_urls": [
+        "https://dev.to/gabrielanhaia/eval-set-drift-how-to-know-when-your-golden-set-went-stale-p8m",
+        "https://what-is-rag.net/blogs/monitoring-rag-quality-production/",
+        "https://www.shipwithjev.com/blog/judge-drift-monitoring",
+        "https://futureagi.com/blog/llm-as-judge-best-practices-2026/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://tianpan.co/blog/2026/04/23/llm-judge-drift-evaluator-upgrade-phantom-regression"
+      ],
+      "created_at": "2026-12-07T19:05:59Z",
+      "updated_at": "2026-12-07T19:05:59Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh.md"
     }
   ],
   "edges": [
@@ -29473,6 +29525,118 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-beyond-pass-1-a-reliability-science-framework-for-long-horizon-llm-agents",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-80-problem-in-agentic-coding",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+      "target": "unit-tests",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "independent-live-verification-beats-agent-self-grading",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "independent-live-verification-beats-agent-self-grading",
+      "target": "unit-tests",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "independent-live-verification-beats-agent-self-grading",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "independent-live-verification-beats-agent-self-grading",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "retry-budgets-not-just-max-attempt-counts-bound-an-oracle-backed-loop",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "runtime-policy-enforcement-moves-prompt-injection-defenses-out-of-the-prompt",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "set-the-compaction-threshold-by-task-type-and-preserve-a-verbatim-tail-rather-than-a-wide",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -30001,6 +30165,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability",
       "target": "raw-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+      "target": "raw-eval-set-drift-how-to-know-when-your-golden-set-went-stale"
     },
     {
       "type": "SUMMARIZES",
@@ -34376,6 +34545,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",
+      "target": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",
+      "target": "query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "portable-reasoning-blocks-are-a-key-scope-defect-not-a-broken-cipher",
       "target": "notes-on-cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings"
     },
@@ -36349,113 +36528,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-beyond-pass-1-a-reliability-science-framework-for-long-horizon-llm-agents",
-      "target": "fresh-context",
+      "source": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-80-problem-in-agentic-coding",
-      "target": "fresh-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
-      "target": "agent-cannot",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
-      "target": "claude-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
-      "target": "unit-tests",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
-      "target": "fresh-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
-      "target": "coding-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable",
-      "target": "fresh-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "independent-live-verification-beats-agent-self-grading",
-      "target": "claude-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "independent-live-verification-beats-agent-self-grading",
-      "target": "unit-tests",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "independent-live-verification-beats-agent-self-grading",
-      "target": "fresh-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "independent-live-verification-beats-agent-self-grading",
-      "target": "agent-cannot",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "retry-budgets-not-just-max-attempt-counts-bound-an-oracle-backed-loop",
-      "target": "fresh-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "runtime-policy-enforcement-moves-prompt-injection-defenses-out-of-the-prompt",
-      "target": "fresh-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models",
-      "target": "fresh-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "set-the-compaction-threshold-by-task-type-and-preserve-a-verbatim-tail-rather-than-a-wide",
-      "target": "fresh-context",
+      "source": "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
