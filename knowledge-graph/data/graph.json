@@ -6169,13 +6169,16 @@
     {
       "id": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
       "type": "EvergreenNote",
-      "label": "Calibration cadence and snapshot pinning keep LLM judges honest over time",
-      "title": "Calibration cadence and snapshot pinning keep LLM judges honest over time",
+      "label": "Production judges drift silently, so detection and recalibration run on evidence",
+      "title": "Production judges drift silently, so detection and recalibration run on evidence",
       "slug": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
       "inputs": [
         "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost",
         "claim-level-judges-need-repeated-re-validation-not-one-time-calibration",
-        "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co"
+        "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co",
+        "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+        "eval-suites-stay-honest-when-production-failures-feed-back-into-them",
+        "judges-need-recalibration-when-their-model-prompt-or-product-changes"
       ],
       "provenance_urls": [
         "https://futureagi.com/blog/llm-as-judge-best-practices-2026/",
@@ -6183,10 +6186,25 @@
         "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
         "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
         "https://en.wikipedia.org/wiki/Large_language_model",
-        "https://tianpan.co/blog/2026/04/23/llm-judge-drift-evaluator-upgrade-phantom-regression"
+        "https://tianpan.co/blog/2026/04/23/llm-judge-drift-evaluator-upgrade-phantom-regression",
+        "https://aitechconnect.in/tips/production-drift-detection-llm-evals",
+        "https://www.braintrust.dev/articles/agent-observability-complete-guide-2026",
+        "https://www.mercor.com/blog/mercor-model-routing-eval-problem/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://www.honeyhive.ai/learn/online-vs-offline-evaluation",
+        "https://arize.com/resources/agent-evals-from-traces/",
+        "https://www.evidentlyai.com/blog/how-to-align-llm-judge-with-human-labels",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4"
       ],
       "created_at": "2026-11-25T11:01:49Z",
-      "updated_at": "2026-12-02T00:04:11Z",
+      "updated_at": "2026-12-07T07:05:04Z",
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
@@ -19584,6 +19602,30 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface.md"
+    },
+    {
+      "id": "raw-closing-the-loop-production-drift-detection-for-llm-evals",
+      "type": "RawArticle",
+      "label": "Closing the Loop: Production Drift Detection for LLM Evals",
+      "title": "Closing the Loop: Production Drift Detection for LLM Evals",
+      "url": "https://aitechconnect.in/tips/production-drift-detection-llm-evals",
+      "hash_sha256": "e96f9067d0b9f73f",
+      "fetched_at": "2026-12-07T07:01:10Z",
+      "fetch_status": "ok",
+      "domain": "aitechconnect.in",
+      "path": "raw/closing-the-loop-production-drift-detection-for-llm-evals.md",
+      "created_at": "2026-12-07T07:05:58Z"
+    },
+    {
+      "id": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+      "type": "SourceNote",
+      "label": "Notes on: Closing the Loop: Production Drift Detection for LLM Evals",
+      "title": "Notes on: Closing the Loop: Production Drift Detection for LLM Evals",
+      "raw": "closing-the-loop-production-drift-detection-for-llm-evals",
+      "url": "https://aitechconnect.in/tips/production-drift-detection-llm-evals",
+      "created_at": "2026-12-07T07:01:33Z",
+      "updated_at": "2026-12-07T07:01:33Z",
+      "path": "source-notes/notes-on-closing-the-loop-production-drift-detection-for-llm-evals.md"
     }
   ],
   "edges": [
@@ -28806,6 +28848,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+      "target": "raw-closing-the-loop-production-drift-detection-for-llm-evals"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where",
       "target": "raw-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where"
     },
@@ -32899,6 +32946,21 @@
       "type": "SYNTHESIZES",
       "source": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
       "target": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
+      "target": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
+      "target": "eval-suites-stay-honest-when-production-failures-feed-back-into-them"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
+      "target": "judges-need-recalibration-when-their-model-prompt-or-product-changes"
     },
     {
       "type": "CONTRADICTS",

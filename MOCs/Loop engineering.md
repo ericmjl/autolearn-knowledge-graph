@@ -102,6 +102,7 @@
 - [[notes-on-towards-reliable-context-compression-for-long-horizon-agents-an-empirical-study-of|Towards Reliable Context Compression for Long-Horizon Agents: An Empirical Study of Execution Instability]]
 - [[notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses|Hierarchical Self-Improvement: A Framework for Task-Specific Evolvable Agent Harnesses]]
 - [[notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga|Harness Engineering Through Configuration: What VAKRA Taught CUGA]]
+- [[notes-on-closing-the-loop-production-drift-detection-for-llm-evals|Closing the Loop: Production Drift Detection for LLM Evals]]
 
 ## Notes
 
@@ -195,6 +196,7 @@
 - [[frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range|Frozen task-specific harnesses evolve within the backbone's competence range]]
 - [[held-constant-model-gains-from-harness-configuration-not-from-model-choice|Held-constant model gains from harness configuration, not from model choice]]
 - [[code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth|Code-level provenance checks bound adaptive laundering but do not price truth]]
+- [[monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest|Production judges drift silently, so detection and recalibration run on evidence]]
 
 ## Open questions
 
