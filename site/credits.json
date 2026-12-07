@@ -2414,6 +2414,13 @@
   "publication": "Kuaray Tech",
   "date": "2026-07-20"
  },
+ "your-coding-agent-shouldn-t-grade-its-own-homework": {
+  "title": "Your coding agent shouldn't grade its own homework",
+  "url": "https://stackoverflow.blog/2026/11/13/your-coding-agent-shouldn-t-grade-its-own-homework/",
+  "authors": "Jeff An",
+  "publication": "Stackoverflow",
+  "date": "2026-11-13"
+ },
  "your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem": {
   "title": "Your eval suite has a variance problem before it has a score problem",
   "url": "https://vectoryai.com/blog/eval-variance-pass-at-k-and-suite-saturation/",
