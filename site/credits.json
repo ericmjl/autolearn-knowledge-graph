@@ -2190,6 +2190,13 @@
   "publication": "workos.com",
   "date": "2026-10-02"
  },
+ "when-to-use-multi-agent-systems-and-when-not-to": {
+  "title": "When to use multi-agent systems (and when not to)",
+  "url": "https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them",
+  "authors": "and when not to",
+  "publication": "Anthropic",
+  "date": "2026-01-23"
+ },
  "where-do-deep-research-agents-go-wrong-span-level-error-localization-in-agent-trajectories": {
   "title": "Where Do Deep-Research Agents Go Wrong? Span-Level Error Localization in Agent Trajectories",
   "url": "https://arxiv.org/html/2606.02060",
