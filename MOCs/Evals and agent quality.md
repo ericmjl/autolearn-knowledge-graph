@@ -140,6 +140,7 @@
 - [[notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943|LLM-as-Judge Drift: When Your Evaluator Upgrades and All Your Numbers Move - TianPan.co]]
 - [[notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents|Quantifying Overclaiming Propensity in Frontier LLM Agents]]
 - [[notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint|Agent Regression Eval Set: The Ratchet Rule, the Provenance Schema, and the 80-Line Lint That Stops Your Cases File From Rotting Backward]]
+- [[notes-on-an-empty-prompt-is-not-a-blind-review|An Empty Prompt Is Not a Blind Review]]
 
 ## Notes
 
@@ -299,6 +300,7 @@
 - [[subagent-reports-are-auditable-only-against-the-transcript|Subagent reports are auditable only against the transcript]]
 - [[an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward|An eval suite that only grows keeps its coverage from rotting backward]]
 - [[code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth|Code-level provenance checks bound adaptive laundering but do not price truth]]
+- [[a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface|A blind check needs the conclusion absent from its reachable surface]]
 
 ## Open questions
 

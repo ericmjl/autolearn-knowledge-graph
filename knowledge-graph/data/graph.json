@@ -19536,6 +19536,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth.md"
+    },
+    {
+      "id": "raw-an-empty-prompt-is-not-a-blind-review",
+      "type": "RawArticle",
+      "label": "An Empty Prompt Is Not a Blind Review",
+      "title": "An Empty Prompt Is Not a Blind Review",
+      "url": "https://hexisteme.github.io/notes/an-empty-prompt-is-not-a-blind-review.html",
+      "hash_sha256": "f0051b499066dade",
+      "fetched_at": "2026-12-07T06:01:38Z",
+      "fetch_status": "ok",
+      "domain": "hexisteme.github.io",
+      "path": "raw/an-empty-prompt-is-not-a-blind-review.md",
+      "created_at": "2026-12-07T06:06:24Z"
+    },
+    {
+      "id": "notes-on-an-empty-prompt-is-not-a-blind-review",
+      "type": "SourceNote",
+      "label": "Notes on: An Empty Prompt Is Not a Blind Review",
+      "title": "Notes on: An Empty Prompt Is Not a Blind Review",
+      "raw": "an-empty-prompt-is-not-a-blind-review",
+      "url": "https://hexisteme.github.io/notes/an-empty-prompt-is-not-a-blind-review.html",
+      "created_at": "2026-12-07T06:02:01Z",
+      "updated_at": "2026-12-07T06:02:01Z",
+      "path": "source-notes/notes-on-an-empty-prompt-is-not-a-blind-review.md"
+    },
+    {
+      "id": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
+      "type": "EvergreenNote",
+      "label": "A blind check needs the conclusion absent from its reachable surface",
+      "title": "A blind check needs the conclusion absent from its reachable surface",
+      "slug": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
+      "inputs": [
+        "notes-on-an-empty-prompt-is-not-a-blind-review",
+        "gates-automate-ending-the-run-but-semantics-need-an-external-check"
+      ],
+      "provenance_urls": [
+        "https://hexisteme.github.io/notes/an-empty-prompt-is-not-a-blind-review.html",
+        "https://arxiv.org/html/2609.31937v1",
+        "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/"
+      ],
+      "created_at": "2026-12-07T06:05:28Z",
+      "updated_at": "2026-12-07T06:05:28Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface.md"
     }
   ],
   "edges": [
@@ -28376,6 +28424,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
+      "target": "agent-memory",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
+      "target": "attack-success",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
+      "target": "attack-success",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -28564,6 +28633,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-an-architecture-for-auditing-agent-delegation-and-interactions",
       "target": "raw-an-architecture-for-auditing-agent-delegation-and-interactions"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-an-empty-prompt-is-not-a-blind-review",
+      "target": "raw-an-empty-prompt-is-not-a-blind-review"
     },
     {
       "type": "SUMMARIZES",
@@ -30069,6 +30143,16 @@
       "type": "SUMMARIZES",
       "source": "notes-on-your-users-drift-while-your-model-stands-still-tianpan-co",
       "target": "raw-your-users-drift-while-your-model-stands-still-tianpan-co"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
+      "target": "notes-on-an-empty-prompt-is-not-a-blind-review"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
+      "target": "gates-automate-ending-the-run-but-semantics-need-an-external-check"
     },
     {
       "type": "SYNTHESIZES",
@@ -35059,27 +35143,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
-      "target": "agent-memory",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
-      "target": "attack-success",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
-      "target": "attack-success",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

@@ -135,6 +135,7 @@
 - [[unattended-bypass-mode-holds-only-when-egress-and-credentials-live-outside-the-sandbox|Unattended bypass mode holds only when egress and credentials live outside the sandbox]]
 - [[reconstruction-decodes-the-attacker-s-own-channels-not-the-raw-log|Reconstruction decodes the attacker's own channels, not the raw log]]
 - [[sealed-harnesses-leave-harness-choice-as-a-hidden-confound|Sealed harnesses leave harness choice as a hidden confound]]
+- [[a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface|A blind check needs the conclusion absent from its reachable surface]]
 
 ## Open questions
 
