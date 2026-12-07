@@ -1,0 +1,46 @@
+{
+ "note": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 952,
+ "completion_tokens": 806,
+ "reasoning_tokens": 637,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.6,
+ "completion_tokens_all": 806,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "blind check",
+   "relation": "depends_on",
+   "target": "reachable surface",
+   "verdict": "supported",
+   "reason": "Quote says the blind check needs the conclusion absent from its reachable surface."
+  },
+  {
+   "id": 1,
+   "source": "checklist",
+   "relation": "contrasts_with",
+   "target": "promise",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets checklist against promise (\"not a promise\")."
+  },
+  {
+   "id": 2,
+   "source": "independence",
+   "relation": "contrasts_with",
+   "target": "prompt",
+   "verdict": "supported",
+   "reason": "Quote contrasts independence with prompt (\"not of the prompt\")."
+  },
+  {
+   "id": 3,
+   "source": "pure API calls",
+   "relation": "depends_on",
+   "target": "prompt",
+   "verdict": "supported",
+   "reason": "Quote says pure API calls receive nothing but a prompt string."
+  }
+ ]
+}

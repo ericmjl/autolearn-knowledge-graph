@@ -1755,6 +1755,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage reports admissibility in offline policy search with admission rate alongside utility."
   },
+  "adversarial-agent": {
+   "generated_at": "2026-12-07T01:22:57-05:00",
+   "input_hash": "7a43443c611e2537",
+   "model": "inkling-2-mini",
+   "name": "adversarial agent",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-an-empty-prompt-is-not-a-blind-review"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "adversarial-distillation": {
    "evidence_quote": "Adversarial distillation is the systematic, unauthorized use of one model's outputs or reasoning to train, reproduce, or improve another model.",
    "generated_at": "2026-12-04T13:30:46-05:00",
@@ -1798,6 +1812,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage describes it steering an agent into requesting a justified-looking broad allow-rule that widens the boundary."
+  },
+  "adversarial-review": {
+   "evidence_quote": "adversarial review stages inside an agent harness",
+   "generated_at": "2026-12-07T01:22:57-05:00",
+   "input_hash": "6fb5fded73f19e83",
+   "model": "inkling-2-mini",
+   "name": "adversarial review",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-an-empty-prompt-is-not-a-blind-review"
+   ],
+   "text": "Adversarial review is a review run in stages inside an agent harness.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes adversarial review stages run inside an agent harness."
   },
   "adversarial-training": {
    "evidence_quote": "Adversarial training teaches the model to refuse disclosure",
@@ -2121,6 +2150,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines them as the layer transferring control, context, and decision authority between agents in multi-agent deployments."
+  },
+  "agent-harness": {
+   "evidence_quote": "adversarial review stages inside an agent harness",
+   "generated_at": "2026-12-07T01:23:20-05:00",
+   "input_hash": "0b62317df9e5837f",
+   "model": "inkling-2-mini",
+   "name": "agent harness",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-an-empty-prompt-is-not-a-blind-review"
+   ],
+   "text": "An agent harness is a tool that hosts adversarial review stages for an agent.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage places adversarial review stages inside an agent harness, implying it hosts them."
   },
   "agent-identity-broker": {
    "evidence_quote": "The Agent Identity Broker issues a credential at dispatch encoding who the agent is, who it acts for, and the task",
@@ -7143,6 +7187,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state BLEU counts shared tokens between answer and context and sits at the bottom of WMT leaderboards."
   },
+  "blind-check": {
+   "evidence_quote": "A blind check needs the conclusion absent from every path its tools can reach.",
+   "generated_at": "2026-12-07T01:23:20-05:00",
+   "input_hash": "9e3555d13f80e9a5",
+   "model": "inkling-2-mini",
+   "name": "blind check",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface"
+   ],
+   "text": "A blind check is a check whose conclusion is absent from every path its tools can reach.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a blind check needs the conclusion absent from every path its tools can reach."
+  },
   "blind-evaluation": {
    "evidence_quote": "Blind scoring scores the outputs, which conflate authorship, style, and quality",
    "generated_at": "2026-12-05T22:18:32-05:00",
@@ -7189,6 +7248,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage describes a blind retry as treating a timeout as failure and repeating a non-idempotent tool call, duplicating the side effect."
+  },
+  "blind-review": {
+   "generated_at": "2026-12-07T01:23:20-05:00",
+   "input_hash": "fc4ffa630dd05b1d",
+   "model": "inkling-2-mini",
+   "name": "blind review",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-an-empty-prompt-is-not-a-blind-review"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "blind-scoring": {
    "evidence_quote": "Blind scoring scores the outputs, which conflate authorship, style, and quality",
@@ -7249,6 +7322,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage says send a blinded randomized overlap set to multiple reviewers for subjective criteria, track raw agreement/disagreements by class, and recalibrate the LLM judge."
+  },
+  "blindness": {
+   "evidence_quote": "Blindness is defined by the reviewer's reachable surface.",
+   "generated_at": "2026-12-07T01:23:20-05:00",
+   "input_hash": "be285d0949b25736",
+   "model": "inkling-2-mini",
+   "name": "Blindness",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-an-empty-prompt-is-not-a-blind-review"
+   ],
+   "text": "Blindness is defined by the reviewer's reachable surface, every path readable through the tools, mounts, search scope, and network attached to that agent.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines blindness by the reviewer's reachable surface across tools, mounts, search scope, and network."
   },
   "bm25": {
    "evidence_quote": "BM25 provides the precision embeddings cannot, via IDF, term-frequency saturation, and length normalization.",
@@ -9378,6 +9466,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages directly state the checker runs outside the agent's writable workspace, cannot be edited by the agent, and checks artifacts the agent did not author."
+  },
+  "checklist": {
+   "evidence_quote": "The fix is a checklist, not a promise",
+   "generated_at": "2026-12-07T01:23:37-05:00",
+   "input_hash": "17cc03365964129a",
+   "model": "inkling-2-mini",
+   "name": "checklist",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface"
+   ],
+   "text": "A checklist is a fix for blind review: confirm the conclusion artifact is not on disk, or move it out of the reviewer's reachable path until the review finishes.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines the fix as a checklist to confirm the conclusion artifact is absent or moved out of the reviewer's reachable path until review ends."
   },
   "cherrl": {
    "evidence_quote": "a controllable hacking environment that injects known biases into a dual-judge reward",
@@ -12118,6 +12221,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage states conciseness is scored on the same 549-word rubric, with a score reported."
+  },
+  "conclusion": {
+   "evidence_quote": "the sequencing control is to write the conclusion after the review finishes",
+   "generated_at": "2026-12-07T01:23:37-05:00",
+   "input_hash": "55762e97089d8fee",
+   "model": "inkling-2-mini",
+   "name": "conclusion",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-an-empty-prompt-is-not-a-blind-review"
+   ],
+   "text": "The conclusion is the artifact whose presence in the reviewer's reachable paths can break blind review; the sequencing control is to write it after the review finishes.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties blind review to absence of the conclusion artifact from reachable paths and says to write it after review finishes."
   },
   "concrete-verifier": {
    "evidence_quote": "Every inner loop ends with a concrete verifier.",
@@ -19144,6 +19262,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says to treat the empty-evaluation rate as the canary for a broken harness rather than a broken judge."
   },
+  "empty-prompt": {
+   "evidence_quote": "An empty prompt is not a blind review for a tooled agent.",
+   "generated_at": "2026-12-07T01:23:37-05:00",
+   "input_hash": "3ede4a953d42cff0",
+   "model": "inkling-2-mini",
+   "name": "empty prompt",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-an-empty-prompt-is-not-a-blind-review"
+   ],
+   "text": "An empty prompt is not a blind review for a tooled agent, since the agent can still search the repository and reach artifacts.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states an empty prompt is not a blind review for a tooled agent whose mission is to search the repository."
+  },
   "encrypted-chain-of-thought-blocks": {
    "evidence_quote": "Anthropic, OpenAI, and Google return encrypted chain-of-thought blocks to clients",
    "generated_at": "2026-12-05T12:42:51-05:00",
@@ -22393,6 +22526,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "file-and-grep-mission": {
+   "evidence_quote": "the adversarial agent's own file-and-grep mission swept the directory tree",
+   "generated_at": "2026-12-07T01:23:37-05:00",
+   "input_hash": "26c8669a29092107",
+   "model": "inkling-2-mini",
+   "name": "file-and-grep mission",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-an-empty-prompt-is-not-a-blind-review"
+   ],
+   "text": "A file-and-grep mission is an adversarial agent's search of the directory tree that can find a report, read its reasoning and react to it.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes the mission sweeping the directory tree, finding the report, reading its reasoning, and reacting to it."
   },
   "file-touch-coverage": {
    "evidence_quote": "agents failed to touch every file they were asked to review",
@@ -30924,6 +31072,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states incorrect verification marks runs that will not recover."
+  },
+  "independence": {
+   "evidence_quote": "Independence is a property of the reachable surface, not of the prompt, the model class, or the harness.",
+   "generated_at": "2026-12-07T01:24:00-05:00",
+   "input_hash": "def7dda53dd4bcb2",
+   "model": "inkling-2-mini",
+   "name": "independence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface"
+   ],
+   "text": "Independence is a property of the reachable surface, not of the prompt, the model class, or the harness.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the definition verbatim: independence is a property of the reachable surface, not the prompt, model class, or harness."
   },
   "independent-acceptance-checks": {
    "evidence_quote": "Independent acceptance checks keep release gates from being consumed by iteration.",
@@ -47340,6 +47503,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "promise": {
+   "generated_at": "2026-12-07T01:24:00-05:00",
+   "input_hash": "955a69d91ff4e862",
+   "model": "inkling-2-mini",
+   "name": "promise",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "promotion-gates": {
    "evidence_quote": "Promotion gates should be multidimensional, not a single global accuracy target.",
    "generated_at": "2026-12-06T13:43:55-05:00",
@@ -47370,6 +47547,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe a promotion path for a versioned judge service that separates advisory scorers from merge-blocking ones."
+  },
+  "prompt": {
+   "generated_at": "2026-12-07T01:24:00-05:00",
+   "input_hash": "4fca54ebab4b6f0f",
+   "model": "inkling-2-mini",
+   "name": "prompt",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "prompt-accumulation": {
    "generated_at": "2026-12-05T17:36:49-05:00",
@@ -48305,6 +48496,22 @@
    "type": "Method",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "pure-api-calls": {
+   "evidence_quote": "Pure API calls that receive nothing but a prompt string are exempt, because that surface is the string.",
+   "generated_at": "2026-12-07T01:22:57-05:00",
+   "input_hash": "b681740b0578b7b6",
+   "model": "inkling-2-mini",
+   "name": "pure API calls",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
+    "notes-on-an-empty-prompt-is-not-a-blind-review"
+   ],
+   "text": "Pure API calls are API calls that receive nothing but a prompt string; that string is their only reachable surface.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages define pure API calls as receiving nothing but a prompt string, with that string as the only reachable surface."
   },
   "pure-hallucination": {
    "evidence_quote": "pure hallucination (ungrounded figures with no traceable source)",
@@ -50269,6 +50476,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines re-research as the verifier's search-and-veto loop narrowing to one claim and emitting one verdict."
+  },
+  "reachable-surface": {
+   "evidence_quote": "Every path readable through the tools, mounts, search scope, and network attached to that agent.",
+   "generated_at": "2026-12-07T01:22:57-05:00",
+   "input_hash": "1d5998858f303fce",
+   "model": "inkling-2-mini",
+   "name": "reachable surface",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
+    "notes-on-an-empty-prompt-is-not-a-blind-review"
+   ],
+   "text": "The reachable surface is everything an agent can reach through its tools, mounts, search scope, and network; blindness and independence are properties of it.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as paths readable through tools, mounts, search scope, and network, and tie blindness and independence to it."
   },
   "react": {
    "evidence_quote": "ReAct agents that reason, pull callers/callees, and observe beat plain LLMs",
@@ -56452,6 +56675,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage describes it as a distribution-shift failure mode: short-trained probes miss long-context attacks and length dilutes signal across benign tokens."
+  },
+  "sequencing-control": {
+   "evidence_quote": "the sequencing control is to write the conclusion after the review finishes, not before",
+   "generated_at": "2026-12-07T01:24:00-05:00",
+   "input_hash": "8d3de4f08e2c3a9d",
+   "model": "inkling-2-mini",
+   "name": "sequencing control",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-an-empty-prompt-is-not-a-blind-review"
+   ],
+   "text": "Sequencing control is the practice of writing the conclusion after the review finishes, not before.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines sequencing control as writing the conclusion after the review finishes, not before."
   },
   "sequential": {
    "evidence_quote": "five MAS architectures (Sequential, Subtask-parallel, Parallel-roles, Debate, Ensemble)",
@@ -69778,5 +70016,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-07T00:22:45-05:00"
+ "updated_at": "2026-12-07T01:24:14-05:00"
 }

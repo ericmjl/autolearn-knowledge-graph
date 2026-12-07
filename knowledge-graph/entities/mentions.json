@@ -1,5 +1,68 @@
 [
  {
+  "note": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
+  "kind": "evergreen",
+  "surface": "blind check",
+  "type": "Concept",
+  "quote": "A blind check needs the conclusion absent from its reachable surface",
+  "id": "blind-check",
+  "how": "new"
+ },
+ {
+  "note": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
+  "kind": "evergreen",
+  "surface": "reachable surface",
+  "type": "Concept",
+  "quote": "Independence is a property of the reachable surface, not of the prompt, the model class, or the harness.",
+  "id": "reachable-surface",
+  "how": "new"
+ },
+ {
+  "note": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
+  "kind": "evergreen",
+  "surface": "checklist",
+  "type": "Method",
+  "quote": "The fix is a checklist, not a promise",
+  "id": "checklist",
+  "how": "new"
+ },
+ {
+  "note": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
+  "kind": "evergreen",
+  "surface": "promise",
+  "type": "Concept",
+  "quote": "The fix is a checklist, not a promise",
+  "id": "promise",
+  "how": "new"
+ },
+ {
+  "note": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
+  "kind": "evergreen",
+  "surface": "independence",
+  "type": "Concept",
+  "quote": "Independence is a property of the reachable surface, not of the prompt, the model class, or the harness.",
+  "id": "independence",
+  "how": "new"
+ },
+ {
+  "note": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
+  "kind": "evergreen",
+  "surface": "prompt",
+  "type": "Concept",
+  "quote": "Independence is a property of the reachable surface, not of the prompt, the model class, or the harness.",
+  "id": "prompt",
+  "how": "new"
+ },
+ {
+  "note": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
+  "kind": "evergreen",
+  "surface": "pure API calls",
+  "type": "Method",
+  "quote": "Pure API calls that receive nothing but a prompt string are exempt, because that surface is the string.",
+  "id": "pure-api-calls",
+  "how": "new"
+ },
+ {
   "note": "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic",
   "kind": "evergreen",
   "surface": "staleness",
@@ -5064,7 +5127,7 @@
   "type": "Concept",
   "quote": "Code-level provenance checks bound adaptive laundering but do not price truth",
   "id": "adaptive-laundering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
@@ -5073,7 +5136,7 @@
   "type": "Method",
   "quote": "a compaction harness flattens typed messages into a plain string",
   "id": "compaction-harness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
@@ -5091,7 +5154,7 @@
   "type": "Concept",
   "quote": "What survives is influence control rather than veracity control",
   "id": "influence-control",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
@@ -5100,7 +5163,7 @@
   "type": "Concept",
   "quote": "What survives is influence control rather than veracity control",
   "id": "veracity-control",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
@@ -5136,7 +5199,7 @@
   "type": "Concept",
   "quote": "provenance authenticates the source without pricing the veracity of any write",
   "id": "veracity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-level-provenance-checks-catch-laundered-compaction-summaries",
@@ -17115,7 +17178,7 @@
   "type": "Tool",
   "quote": "four shipped memory defenses for an AI agent memory core (inspeximus)",
   "id": "inspeximus",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
@@ -17142,7 +17205,7 @@
   "type": "Concept",
   "quote": "Provenance is the only non-forgeable signal that survives the retreat from content heuristics",
   "id": "content-heuristics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
@@ -17151,7 +17214,7 @@
   "type": "Concept",
   "quote": "against an adaptive attacker who knows the defense",
   "id": "adaptive-attacker",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
@@ -17160,7 +17223,7 @@
   "type": "Person",
   "quote": "Douceur's 2002 Sybil result",
   "id": "douceur",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
@@ -17169,7 +17232,7 @@
   "type": "Concept",
   "quote": "Douceur's 2002 Sybil result",
   "id": "sybil-result",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
@@ -19825,6 +19888,105 @@
   "quote": "The design uses distributed audit record generation, propagated audit context, optional attestation, and transparency logging so an auditor can reconstruct the full chain from user intent to execution.",
   "id": "transparency-logging",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-an-empty-prompt-is-not-a-blind-review",
+  "kind": "source-note",
+  "surface": "empty prompt",
+  "type": "Concept",
+  "quote": "An empty prompt is not a blind review for a tooled agent.",
+  "id": "empty-prompt",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-an-empty-prompt-is-not-a-blind-review",
+  "kind": "source-note",
+  "surface": "blind review",
+  "type": "Concept",
+  "quote": "An empty prompt is not a blind review for a tooled agent.",
+  "id": "blind-review",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-an-empty-prompt-is-not-a-blind-review",
+  "kind": "source-note",
+  "surface": "Blindness",
+  "type": "Concept",
+  "quote": "Blindness is defined by the reviewer's reachable surface.",
+  "id": "blindness",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-an-empty-prompt-is-not-a-blind-review",
+  "kind": "source-note",
+  "surface": "reachable surface",
+  "type": "Concept",
+  "quote": "Blindness is defined by the reviewer's reachable surface.",
+  "id": "reachable-surface",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-an-empty-prompt-is-not-a-blind-review",
+  "kind": "source-note",
+  "surface": "adversarial review",
+  "type": "Concept",
+  "quote": "adversarial review stages inside an agent harness",
+  "id": "adversarial-review",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-an-empty-prompt-is-not-a-blind-review",
+  "kind": "source-note",
+  "surface": "agent harness",
+  "type": "Tool",
+  "quote": "adversarial review stages inside an agent harness",
+  "id": "agent-harness",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-an-empty-prompt-is-not-a-blind-review",
+  "kind": "source-note",
+  "surface": "adversarial agent",
+  "type": "Concept",
+  "quote": "the adversarial agent's own file-and-grep mission swept the directory tree",
+  "id": "adversarial-agent",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-an-empty-prompt-is-not-a-blind-review",
+  "kind": "source-note",
+  "surface": "file-and-grep mission",
+  "type": "Method",
+  "quote": "the adversarial agent's own file-and-grep mission swept the directory tree",
+  "id": "file-and-grep-mission",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-an-empty-prompt-is-not-a-blind-review",
+  "kind": "source-note",
+  "surface": "Pure API calls",
+  "type": "Concept",
+  "quote": "Pure API calls are exempt.",
+  "id": "pure-api-calls",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-an-empty-prompt-is-not-a-blind-review",
+  "kind": "source-note",
+  "surface": "conclusion",
+  "type": "Concept",
+  "quote": "the sequencing control is to write the conclusion after the review finishes",
+  "id": "conclusion",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-an-empty-prompt-is-not-a-blind-review",
+  "kind": "source-note",
+  "surface": "sequencing control",
+  "type": "Method",
+  "quote": "the sequencing control is to write the conclusion after the review finishes",
+  "id": "sequencing-control",
+  "how": "new"
  },
  {
   "note": "notes-on-analyzing-ai-model-behavior-in-production",

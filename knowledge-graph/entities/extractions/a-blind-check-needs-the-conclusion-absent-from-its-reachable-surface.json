@@ -1,0 +1,93 @@
+{
+ "note": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "1d590448a8eff15e",
+ "extracted_at": "2026-12-07T01:12:55-05:00",
+ "seconds": 364.4,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 4566,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "blind check",
+   "type": "Concept",
+   "quote": "A blind check needs the conclusion absent from its reachable surface"
+  },
+  {
+   "name": "reachable surface",
+   "type": "Concept",
+   "quote": "Independence is a property of the reachable surface, not of the prompt, the model class, or the harness."
+  },
+  {
+   "name": "checklist",
+   "type": "Method",
+   "quote": "The fix is a checklist, not a promise"
+  },
+  {
+   "name": "promise",
+   "type": "Concept",
+   "quote": "The fix is a checklist, not a promise"
+  },
+  {
+   "name": "independence",
+   "type": "Concept",
+   "quote": "Independence is a property of the reachable surface, not of the prompt, the model class, or the harness."
+  },
+  {
+   "name": "prompt",
+   "type": "Concept",
+   "quote": "Independence is a property of the reachable surface, not of the prompt, the model class, or the harness."
+  },
+  {
+   "name": "pure API calls",
+   "type": "Method",
+   "quote": "Pure API calls that receive nothing but a prompt string are exempt, because that surface is the string."
+  }
+ ],
+ "relations": [
+  {
+   "source": "blind check",
+   "relation": "depends_on",
+   "target": "reachable surface",
+   "quote": "A blind check needs the conclusion absent from its reachable surface",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the blind check needs the conclusion absent from its reachable surface."
+  },
+  {
+   "source": "checklist",
+   "relation": "contrasts_with",
+   "target": "promise",
+   "quote": "The fix is a checklist, not a promise",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets checklist against promise (\"not a promise\")."
+  },
+  {
+   "source": "independence",
+   "relation": "contrasts_with",
+   "target": "prompt",
+   "quote": "Independence is a property of the reachable surface, not of the prompt, the model class, or the harness.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts independence with prompt (\"not of the prompt\")."
+  },
+  {
+   "source": "pure API calls",
+   "relation": "depends_on",
+   "target": "prompt",
+   "quote": "Pure API calls that receive nothing but a prompt string are exempt, because that surface is the string.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says pure API calls receive nothing but a prompt string."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

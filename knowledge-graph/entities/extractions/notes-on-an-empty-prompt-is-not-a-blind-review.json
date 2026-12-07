@@ -1,0 +1,134 @@
+{
+ "note": "notes-on-an-empty-prompt-is-not-a-blind-review",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f4b589e831be8e6a",
+ "extracted_at": "2026-12-07T01:08:29-05:00",
+ "prompt_tokens": 1531,
+ "completion_tokens": 5565,
+ "reasoning_tokens": 4741,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 105.1,
+ "completion_tokens_all": 5565,
+ "entities": [
+  {
+   "name": "empty prompt",
+   "type": "Concept",
+   "quote": "An empty prompt is not a blind review for a tooled agent."
+  },
+  {
+   "name": "blind review",
+   "type": "Concept",
+   "quote": "An empty prompt is not a blind review for a tooled agent."
+  },
+  {
+   "name": "Blindness",
+   "type": "Concept",
+   "quote": "Blindness is defined by the reviewer's reachable surface."
+  },
+  {
+   "name": "reachable surface",
+   "type": "Concept",
+   "quote": "Blindness is defined by the reviewer's reachable surface."
+  },
+  {
+   "name": "adversarial review",
+   "type": "Concept",
+   "quote": "adversarial review stages inside an agent harness"
+  },
+  {
+   "name": "agent harness",
+   "type": "Tool",
+   "quote": "adversarial review stages inside an agent harness"
+  },
+  {
+   "name": "adversarial agent",
+   "type": "Concept",
+   "quote": "the adversarial agent's own file-and-grep mission swept the directory tree"
+  },
+  {
+   "name": "file-and-grep mission",
+   "type": "Method",
+   "quote": "the adversarial agent's own file-and-grep mission swept the directory tree"
+  },
+  {
+   "name": "Pure API calls",
+   "type": "Concept",
+   "quote": "Pure API calls are exempt."
+  },
+  {
+   "name": "conclusion",
+   "type": "Concept",
+   "quote": "the sequencing control is to write the conclusion after the review finishes"
+  },
+  {
+   "name": "sequencing control",
+   "type": "Method",
+   "quote": "the sequencing control is to write the conclusion after the review finishes"
+  }
+ ],
+ "relations": [
+  {
+   "source": "empty prompt",
+   "relation": "contrasts_with",
+   "target": "blind review",
+   "quote": "An empty prompt is not a blind review for a tooled agent.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts empty prompt with blind review."
+  },
+  {
+   "source": "Blindness",
+   "relation": "depends_on",
+   "target": "reachable surface",
+   "quote": "Blindness is defined by the reviewer's reachable surface.",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines blindness by reachable surface."
+  },
+  {
+   "source": "adversarial review",
+   "relation": "uses",
+   "target": "agent harness",
+   "quote": "adversarial review stages inside an agent harness",
+   "verifier": "supported",
+   "verifier_reason": "Quote places adversarial review stages inside an agent harness.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "conclusion",
+   "relation": "depends_on",
+   "target": "sequencing control",
+   "quote": "the sequencing control is to write the conclusion after the review finishes",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties conclusion writing to sequencing control."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "adversarial agent",
+   "relation": "uses",
+   "target": "file-and-grep mission",
+   "quote": "the adversarial agent's own file-and-grep mission swept the directory tree",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions agent and mission but does not assert use."
+  },
+  {
+   "source": "Pure API calls",
+   "relation": "uses",
+   "target": "empty prompt",
+   "quote": "Pure API calls are exempt. A pure API leg that receives nothing but a prompt string has no reachable surface beyond that string, so an empty prompt is sufficient for blindness there.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote discusses empty prompt sufficiency, not pure API use."
+  }
+ ]
+}

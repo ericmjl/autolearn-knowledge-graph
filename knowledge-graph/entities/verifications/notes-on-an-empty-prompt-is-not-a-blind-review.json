@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-an-empty-prompt-is-not-a-blind-review",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1028,
+ "completion_tokens": 1126,
+ "reasoning_tokens": 902,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.7,
+ "completion_tokens_all": 1126,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "empty prompt",
+   "relation": "contrasts_with",
+   "target": "blind review",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts empty prompt with blind review."
+  },
+  {
+   "id": 1,
+   "source": "Blindness",
+   "relation": "depends_on",
+   "target": "reachable surface",
+   "verdict": "supported",
+   "reason": "Quote defines blindness by reachable surface."
+  },
+  {
+   "id": 2,
+   "source": "adversarial review",
+   "relation": "uses",
+   "target": "agent harness",
+   "verdict": "supported",
+   "reason": "Quote places adversarial review stages inside an agent harness."
+  },
+  {
+   "id": 3,
+   "source": "adversarial agent",
+   "relation": "uses",
+   "target": "file-and-grep mission",
+   "verdict": "co_mention",
+   "reason": "Quote mentions agent and mission but does not assert use."
+  },
+  {
+   "id": 4,
+   "source": "Pure API calls",
+   "relation": "uses",
+   "target": "empty prompt",
+   "verdict": "co_mention",
+   "reason": "Quote discusses empty prompt sufficiency, not pure API use."
+  },
+  {
+   "id": 5,
+   "source": "conclusion",
+   "relation": "depends_on",
+   "target": "sequencing control",
+   "verdict": "supported",
+   "reason": "Quote ties conclusion writing to sequencing control."
+  }
+ ]
+}

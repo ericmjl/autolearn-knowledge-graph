@@ -27672,6 +27672,102 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "blind-check": {
+   "name": "blind check",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reachable-surface": {
+   "name": "reachable surface",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "checklist": {
+   "name": "checklist",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "promise": {
+   "name": "promise",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "independence": {
+   "name": "independence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prompt": {
+   "name": "prompt",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pure-api-calls": {
+   "name": "pure API calls",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "empty-prompt": {
+   "name": "empty prompt",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blind-review": {
+   "name": "blind review",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blindness": {
+   "name": "Blindness",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adversarial-review": {
+   "name": "adversarial review",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-harness": {
+   "name": "agent harness",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adversarial-agent": {
+   "name": "adversarial agent",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "file-and-grep-mission": {
+   "name": "file-and-grep mission",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conclusion": {
+   "name": "conclusion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sequencing-control": {
+   "name": "sequencing control",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -39007,6 +39103,46 @@
    "string": 0.759,
    "cosine": 0.737,
    "note": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "independence",
+   "b": "independent agents",
+   "b_id": "independent-agents",
+   "string": 0.87,
+   "cosine": 0.784,
+   "note": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "prompt",
+   "b": "prompt rules",
+   "b_id": "prompt-rules",
+   "string": 0.706,
+   "cosine": 0.862,
+   "note": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "agent harness",
+   "b": "three-agent harness",
+   "b_id": "three-agent-harness",
+   "string": 0.812,
+   "cosine": 0.894,
+   "note": "notes-on-an-empty-prompt-is-not-a-blind-review",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "adversarial agent",
+   "b": "adversarial review",
+   "b_id": "adversarial-review",
+   "string": 0.759,
+   "cosine": 0.807,
+   "note": "notes-on-an-empty-prompt-is-not-a-blind-review",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
