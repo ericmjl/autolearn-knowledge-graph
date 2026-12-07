@@ -145,6 +145,7 @@
 - [[notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability|Eval Overfitting in AI Agents: How the Fix-and-Retest Trap Kills Reliability]]
 - [[notes-on-llm-evaluation-framework-trajectories-vs-outputs|LLM Evaluation Framework: Trajectories vs. Outputs]]
 - [[notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each|When Your Evals Disagree: A Signal Hierarchy for the Week the Numbers Contradict Each Other - TianPan.co]]
+- [[notes-on-how-reward-hacking-detection-works-in-ari|How reward hacking detection works in Ari]]
 
 ## Notes
 
@@ -309,6 +310,7 @@
 - [[trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs|Trace-level evaluation is the only check that catches lucky-correct agent runs]]
 - [[a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree|A written signal hierarchy keeps evals honest when signals disagree]]
 - [[context-binding-closes-replay-not-the-evidence-gap|Context binding closes replay, not the evidence gap]]
+- [[in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy|In-the-wild calibration benchmarks make reward-hacking monitors trustworthy]]
 
 ## Open questions
 
