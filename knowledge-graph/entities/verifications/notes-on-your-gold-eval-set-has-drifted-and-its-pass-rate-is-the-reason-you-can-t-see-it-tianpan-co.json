@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1130,
+ "completion_tokens": 1139,
+ "reasoning_tokens": 891,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.2,
+ "completion_tokens_all": 1139,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "shadow set",
+   "relation": "contrasts_with",
+   "target": "gold set",
+   "verdict": "supported",
+   "reason": "Quote sets shadow set against gold set: not a gate, parallel, disagreement signals shift."
+  },
+  {
+   "id": 1,
+   "source": "shadow set",
+   "relation": "uses",
+   "target": "stratified sample",
+   "verdict": "supported",
+   "reason": "Quote says shadow set is constructed from a stratified sample."
+  },
+  {
+   "id": 2,
+   "source": "shadow set",
+   "relation": "depends_on",
+   "target": "recent production traffic",
+   "verdict": "supported",
+   "reason": "Quote says shadow set is rebuilt from recent production traffic."
+  },
+  {
+   "id": 3,
+   "source": "gold set",
+   "relation": "measured_by",
+   "target": "pass-rate",
+   "verdict": "co_mention",
+   "reason": "Pass-rate deltas are mentioned as meaningful for regression detection, not as gold set measurement."
+  },
+  {
+   "id": 4,
+   "source": "regression detection",
+   "relation": "contrasts_with",
+   "target": "distribution coverage",
+   "verdict": "supported",
+   "reason": "Quote contrasts stability for regression detection with evolution for distribution coverage."
+  },
+  {
+   "id": 5,
+   "source": "Your Gold Eval Set Has Drifted and Its Pass Rate Is the Reason You Can't See It",
+   "relation": "proposed_by",
+   "target": "TianPan.co",
+   "verdict": "supported",
+   "reason": "Quote attributes the note to TianPan.co via the byline."
+  }
+ ]
+}

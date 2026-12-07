@@ -1305,6 +1305,96 @@
   "how": "alias"
  },
  {
+  "note": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+  "kind": "evergreen",
+  "surface": "Shadow set",
+  "type": "Concept",
+  "quote": "a shadow set rebuilt from live traffic surfaces the drift the green gold dashboard cannot see",
+  "id": "shadow-set",
+  "how": "new"
+ },
+ {
+  "note": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+  "kind": "evergreen",
+  "surface": "Gold eval set",
+  "type": "Concept",
+  "quote": "The gold eval set is a calibration against a known distribution, not a ground truth",
+  "id": "gold-eval-set",
+  "how": "new"
+ },
+ {
+  "note": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+  "kind": "evergreen",
+  "surface": "CI-gate",
+  "type": "Concept",
+  "quote": "That completes the CI-gate picture from the sampled CI-gate note: the gate protects the moment of deploy, the shadow set watches the system afterward.",
+  "id": "ci-gate",
+  "how": "alias"
+ },
+ {
+  "note": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+  "kind": "evergreen",
+  "surface": "gate",
+  "type": "Concept",
+  "quote": "The shadow set is explicitly not a gate: passing does not authorize a release, and disagreeing with the gold set is the signal that something has shifted.",
+  "id": "gates",
+  "how": "alias"
+ },
+ {
+  "note": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+  "kind": "evergreen",
+  "surface": "live traffic",
+  "type": "Dataset",
+  "quote": "a shadow set rebuilt from live traffic surfaces the drift the green gold dashboard cannot see",
+  "id": "live-traffic",
+  "how": "alias"
+ },
+ {
+  "note": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+  "kind": "evergreen",
+  "surface": "Calendar refreshing",
+  "type": "Concept",
+  "quote": "Calendar refreshing keeps both blind: the team that refreshes is the same team that built the set",
+  "id": "calendar-refreshing",
+  "how": "new"
+ },
+ {
+  "note": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+  "kind": "evergreen",
+  "surface": "stratified sample",
+  "type": "Method",
+  "quote": "a stratified sample of recent production traffic",
+  "id": "stratified-sample",
+  "how": "alias"
+ },
+ {
+  "note": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+  "kind": "evergreen",
+  "surface": "uniform sampling",
+  "type": "Method",
+  "quote": "uniform sampling over-represents the common case and ignores the tail slices where real failures live",
+  "id": "uniform-sampling",
+  "how": "new"
+ },
+ {
+  "note": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+  "kind": "evergreen",
+  "surface": "drift alarm",
+  "type": "Concept",
+  "quote": "treat the gap between the two as the drift alarm",
+  "id": "drift-alarm",
+  "how": "new"
+ },
+ {
+  "note": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+  "kind": "evergreen",
+  "surface": "Your Gold Eval Set Has Drifted",
+  "type": "Paper",
+  "quote": "Your Gold Eval Set Has Drifted and Its Pass Rate Is the Reason You Can't See It - TianPan.co",
+  "id": "your-gold-eval-set-has-drifted",
+  "how": "new"
+ },
+ {
   "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
   "kind": "evergreen",
   "surface": "written signal hierarchy",
@@ -29265,7 +29355,7 @@
   "type": "Tool",
   "quote": "GitHub - agent-morrow/compression-monitor: Three-instrument toolkit for detecting silent behavioral change in persistent AI agents",
   "id": "compression-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
@@ -29274,7 +29364,7 @@
   "type": "Concept",
   "quote": "Three-instrument toolkit for detecting silent behavioral change in persistent AI agents: ghost lexicon decay, behavioral footprint drift, and semantic embedding distance",
   "id": "ghost-lexicon-decay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
@@ -29283,7 +29373,7 @@
   "type": "Concept",
   "quote": "Three-instrument toolkit for detecting silent behavioral change in persistent AI agents: ghost lexicon decay, behavioral footprint drift, and semantic embedding distance",
   "id": "behavioral-footprint-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
@@ -29292,7 +29382,7 @@
   "type": "Concept",
   "quote": "Three-instrument toolkit for detecting silent behavioral change in persistent AI agents: ghost lexicon decay, behavioral footprint drift, and semantic embedding distance",
   "id": "semantic-embedding-distance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
@@ -29301,7 +29391,7 @@
   "type": "Concept",
   "quote": "Three-instrument toolkit for detecting silent behavioral change in persistent AI agents",
   "id": "persistent-ai-agents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
@@ -29310,7 +29400,7 @@
   "type": "Tool",
   "quote": "The toolkit tracks three surface signals that do not depend on the agent's self-report: ghost lexicon decay (vocabulary loss)",
   "id": "toolkit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
@@ -29319,7 +29409,7 @@
   "type": "Dataset",
   "quote": "On a 20-trial-pair calibration benchmark, separable drift came out 100% detected, while framing-only drift came out 100% silent.",
   "id": "20-trial-pair-calibration-benchmark",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
@@ -29328,7 +29418,7 @@
   "type": "Concept",
   "quote": "On a 20-trial-pair calibration benchmark, separable drift came out 100% detected, while framing-only drift came out 100% silent.",
   "id": "separable-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
@@ -29337,7 +29427,7 @@
   "type": "Concept",
   "quote": "On a 20-trial-pair calibration benchmark, separable drift came out 100% detected, while framing-only drift came out 100% silent.",
   "id": "framing-only-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
@@ -29346,7 +29436,7 @@
   "type": "Concept",
   "quote": "Ghost lexicon decay tracks domain vocabulary lost after context rotation (a 'never build WebSocket again' type constraint).",
   "id": "ghost-lexicon",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
@@ -29355,7 +29445,7 @@
   "type": "Concept",
   "quote": "Ghost lexicon decay tracks domain vocabulary lost after context rotation (a 'never build WebSocket again' type constraint).",
   "id": "context-rotation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
@@ -29364,7 +29454,7 @@
   "type": "Concept",
   "quote": "Behavioral footprint drift catches the verification-pattern collapse, where a Read→Edit→Write→Read sequence becomes just Bash.",
   "id": "verification-pattern-collapse",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
@@ -29373,7 +29463,7 @@
   "type": "Concept",
   "quote": "Framing-level compression shifts the agent's implicit prior on what matters without moving any measured surface, and the false-negative rate on those events is unbounded by construction.",
   "id": "framing-level-compression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
@@ -29391,7 +29481,7 @@
   "type": "Method",
   "quote": "Lead-lag ordering reveals the compression architecture. Ghost lexicon firing first means vocabulary is the first casualty, with semantics preserved longer.",
   "id": "lead-lag-ordering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
@@ -29400,7 +29490,7 @@
   "type": "Method",
   "quote": "Perturbation tests separate independent channels from correlated instruments.",
   "id": "perturbation-tests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
@@ -29418,7 +29508,7 @@
   "type": "Tool",
   "quote": "can emit an inline warning through a PostToolUse hook when composite drift crosses a threshold",
   "id": "posttooluse-hook",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
@@ -29427,7 +29517,7 @@
   "type": "Metric",
   "quote": "when composite drift crosses a threshold (default 0.35)",
   "id": "composite-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
@@ -29445,7 +29535,7 @@
   "type": "Concept",
   "quote": "Multi-agent compression drift compounds across the chain.",
   "id": "multi-agent-compression-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
@@ -29454,7 +29544,7 @@
   "type": "Concept",
   "quote": "Against the 12-dimension ASI framework (arXiv:2601.04170), the kit covers",
   "id": "12-dimension-asi-framework",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
@@ -29463,7 +29553,7 @@
   "type": "Paper",
   "quote": "Against the 12-dimension ASI framework (arXiv:2601.04170), the kit covers",
   "id": "arxiv-2601.04170",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
@@ -29472,7 +29562,7 @@
   "type": "Method",
   "quote": "partial reasoning-pathway stability via negative-space logging",
   "id": "negative-space-logging",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-bradduy-wiki-knowledge-compiler-wiki-knowledge-compiler-turn-your-documents-into-a",
@@ -53496,6 +53586,87 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
+  "kind": "source-note",
+  "surface": "gold set",
+  "type": "Concept",
+  "quote": "The gold set has two jobs in tension.",
+  "id": "gold-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
+  "kind": "source-note",
+  "surface": "shadow set",
+  "type": "Method",
+  "quote": "A shadow set is rebuilt from recent production traffic.",
+  "id": "shadow-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
+  "kind": "source-note",
+  "surface": "pass-rate",
+  "type": "Metric",
+  "quote": "Regression detection wants the set stable across releases so pass-rate deltas stay meaningful",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
+  "kind": "source-note",
+  "surface": "stratified sample",
+  "type": "Method",
+  "quote": "It is constructed from a stratified sample of recent production traffic",
+  "id": "stratified-sample",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
+  "kind": "source-note",
+  "surface": "recent production traffic",
+  "type": "Concept",
+  "quote": "A shadow set is rebuilt from recent production traffic.",
+  "id": "recent-production-traffic",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
+  "kind": "source-note",
+  "surface": "regression detection",
+  "type": "Concept",
+  "quote": "Regression detection wants the set stable across releases",
+  "id": "regression-detection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
+  "kind": "source-note",
+  "surface": "distribution coverage",
+  "type": "Concept",
+  "quote": "while distribution coverage wants the set to evolve",
+  "id": "distribution-coverage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
+  "kind": "source-note",
+  "surface": "TianPan.co",
+  "type": "Organization",
+  "quote": "Notes on: Your Gold Eval Set Has Drifted and Its Pass Rate Is the Reason You Can't See It - TianPan.co",
+  "id": "tianpan.co",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
+  "kind": "source-note",
+  "surface": "Your Gold Eval Set Has Drifted and Its Pass Rate Is the Reason You Can't See It",
+  "type": "Paper",
+  "quote": "Notes on: Your Gold Eval Set Has Drifted and Its Pass Rate Is the Reason You Can't See It - TianPan.co",
+  "id": "your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it",
+  "how": "new"
+ },
+ {
   "note": "notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai",
   "kind": "source-note",
   "surface": "Your held-out cases get spent the moment the agent sees them",
@@ -64014,7 +64185,7 @@
   "type": "Concept",
   "quote": "Three surface instruments turn silent compaction drift into a scored signal.",
   "id": "three-surface-instruments",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "three-surface-instruments-detect-compaction-induced-agent-drift",
@@ -64023,7 +64194,7 @@
   "type": "Concept",
   "quote": "Three surface instruments detect compaction-induced agent drift",
   "id": "compaction-induced-agent-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "three-surface-instruments-detect-compaction-induced-agent-drift",
@@ -64086,7 +64257,7 @@
   "type": "Method",
   "quote": "The calibration run makes the signal concrete.",
   "id": "calibration-run",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "three-surface-instruments-detect-compaction-induced-agent-drift",
@@ -64095,7 +64266,7 @@
   "type": "Metric",
   "quote": "Hold the composite above 0.35 as an alarm.",
   "id": "composite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "threshold-tuning-survives-rare-failures-only-with-deliberate-oversampling",

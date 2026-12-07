@@ -3596,7 +3596,8 @@
    "name": "CI gate",
    "type": "Method",
    "aliases": [
-    "CI gates"
+    "CI gates",
+    "CI-gate"
    ],
    "status": "auto"
   },
@@ -28996,6 +28997,66 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "shadow-set": {
+   "name": "Shadow set",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gold-eval-set": {
+   "name": "Gold eval set",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calendar-refreshing": {
+   "name": "Calendar refreshing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "uniform-sampling": {
+   "name": "uniform sampling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drift-alarm": {
+   "name": "drift alarm",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "your-gold-eval-set-has-drifted": {
+   "name": "Your Gold Eval Set Has Drifted",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recent-production-traffic": {
+   "name": "recent production traffic",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "regression-detection": {
+   "name": "regression detection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "distribution-coverage": {
+   "name": "distribution coverage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it": {
+   "name": "Your Gold Eval Set Has Drifted and Its Pass Rate Is the Reason You Can't See It",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -41171,6 +41232,86 @@
    "string": 0.75,
    "cosine": 0.844,
    "note": "three-surface-instruments-detect-compaction-induced-agent-drift",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Shadow set",
+   "b": "shadow mode",
+   "b_id": "shadow-mode",
+   "string": 0.762,
+   "cosine": 0.785,
+   "note": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Gold eval set",
+   "b": "Golden Eval Dataset",
+   "b_id": "golden-eval-dataset",
+   "string": 0.812,
+   "cosine": 0.839,
+   "note": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Calendar refreshing",
+   "b": "calendar re-checks",
+   "b_id": "calendar-re-checks",
+   "string": 0.667,
+   "cosine": 0.863,
+   "note": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "uniform sampling",
+   "b": "uniform volume sampling",
+   "b_id": "uniform-volume-sampling",
+   "string": 0.821,
+   "cosine": 0.921,
+   "note": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "drift alarm",
+   "b": "drift alert",
+   "b_id": "drift-alert",
+   "string": 0.818,
+   "cosine": 0.89,
+   "note": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "recent production traffic",
+   "b": "production traffic",
+   "b_id": "production-traffic",
+   "string": 0.837,
+   "cosine": 0.889,
+   "note": "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "regression detection",
+   "b": "regression tests",
+   "b_id": "regression-tests",
+   "string": 0.8,
+   "cosine": 0.855,
+   "note": "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Your Gold Eval Set Has Drifted and Its Pass Rate Is the Reason You Can't See It",
+   "b": "Your Gold Eval Set Has Drifted",
+   "b_id": "your-gold-eval-set-has-drifted",
+   "string": 0.55,
+   "cosine": 0.895,
+   "note": "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

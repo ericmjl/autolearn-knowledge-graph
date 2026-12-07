@@ -1,0 +1,46 @@
+{
+ "note": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1006,
+ "completion_tokens": 492,
+ "reasoning_tokens": 327,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.9,
+ "completion_tokens_all": 492,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Gold eval set",
+   "relation": "contrasts_with",
+   "target": "Shadow set",
+   "verdict": "supported",
+   "reason": "Quote sets gold eval set and shadow set against each other with different roles."
+  },
+  {
+   "id": 1,
+   "source": "Shadow set",
+   "relation": "part_of",
+   "target": "CI-gate",
+   "verdict": "co_mention",
+   "reason": "Both appear, but shadow set is described as watching afterward, not as part of CI-gate."
+  },
+  {
+   "id": 2,
+   "source": "Shadow set",
+   "relation": "contrasts_with",
+   "target": "gate",
+   "verdict": "supported",
+   "reason": "Quote explicitly says shadow set is not a gate."
+  },
+  {
+   "id": 3,
+   "source": "Shadow set",
+   "relation": "uses",
+   "target": "live traffic",
+   "verdict": "supported",
+   "reason": "Shadow set is rebuilt from live traffic."
+  }
+ ]
+}

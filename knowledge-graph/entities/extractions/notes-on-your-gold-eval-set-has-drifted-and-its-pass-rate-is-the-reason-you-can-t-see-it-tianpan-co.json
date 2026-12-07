@@ -1,0 +1,124 @@
+{
+ "note": "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "348b0e3adf0827f6",
+ "extracted_at": "2026-12-07T18:08:54-05:00",
+ "prompt_tokens": 1640,
+ "completion_tokens": 7354,
+ "reasoning_tokens": 6472,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 161.0,
+ "completion_tokens_all": 7354,
+ "entities": [
+  {
+   "name": "gold set",
+   "type": "Concept",
+   "quote": "The gold set has two jobs in tension."
+  },
+  {
+   "name": "shadow set",
+   "type": "Method",
+   "quote": "A shadow set is rebuilt from recent production traffic."
+  },
+  {
+   "name": "pass-rate",
+   "type": "Metric",
+   "quote": "Regression detection wants the set stable across releases so pass-rate deltas stay meaningful"
+  },
+  {
+   "name": "stratified sample",
+   "type": "Method",
+   "quote": "It is constructed from a stratified sample of recent production traffic"
+  },
+  {
+   "name": "recent production traffic",
+   "type": "Concept",
+   "quote": "A shadow set is rebuilt from recent production traffic."
+  },
+  {
+   "name": "regression detection",
+   "type": "Concept",
+   "quote": "Regression detection wants the set stable across releases"
+  },
+  {
+   "name": "distribution coverage",
+   "type": "Concept",
+   "quote": "while distribution coverage wants the set to evolve"
+  },
+  {
+   "name": "TianPan.co",
+   "type": "Organization",
+   "quote": "Notes on: Your Gold Eval Set Has Drifted and Its Pass Rate Is the Reason You Can't See It - TianPan.co"
+  },
+  {
+   "name": "Your Gold Eval Set Has Drifted and Its Pass Rate Is the Reason You Can't See It",
+   "type": "Paper",
+   "quote": "Notes on: Your Gold Eval Set Has Drifted and Its Pass Rate Is the Reason You Can't See It - TianPan.co"
+  }
+ ],
+ "relations": [
+  {
+   "source": "shadow set",
+   "relation": "contrasts_with",
+   "target": "gold set",
+   "quote": "A shadow set is not a gate. It is graded by the same evaluators under the same rubrics and run in parallel with the gold set against every model and prompt change; passing does not authorize a release, and disagreeing with the gold set is the signal that something has shifted.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets shadow set against gold set: not a gate, parallel, disagreement signals shift."
+  },
+  {
+   "source": "shadow set",
+   "relation": "uses",
+   "target": "stratified sample",
+   "quote": "A shadow set is rebuilt from recent production traffic. It is constructed from a stratified sample of recent production traffic on a continuous or near-continuous cadence",
+   "verifier": "supported",
+   "verifier_reason": "Quote says shadow set is constructed from a stratified sample.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "shadow set",
+   "relation": "depends_on",
+   "target": "recent production traffic",
+   "quote": "A shadow set is rebuilt from recent production traffic.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says shadow set is rebuilt from recent production traffic."
+  },
+  {
+   "source": "regression detection",
+   "relation": "contrasts_with",
+   "target": "distribution coverage",
+   "quote": "Regression detection wants the set stable across releases so pass-rate deltas stay meaningful, while distribution coverage wants the set to evolve",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts stability for regression detection with evolution for distribution coverage."
+  },
+  {
+   "source": "Your Gold Eval Set Has Drifted and Its Pass Rate Is the Reason You Can't See It",
+   "relation": "proposed_by",
+   "target": "TianPan.co",
+   "quote": "Notes on: Your Gold Eval Set Has Drifted and Its Pass Rate Is the Reason You Can't See It - TianPan.co",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the note to TianPan.co via the byline."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "gold set",
+   "relation": "measured_by",
+   "target": "pass-rate",
+   "quote": "The gold set has two jobs in tension. Regression detection wants the set stable across releases so pass-rate deltas stay meaningful",
+   "verifier": "co_mention",
+   "verifier_reason": "Pass-rate deltas are mentioned as meaningful for regression detection, not as gold set measurement."
+  }
+ ]
+}

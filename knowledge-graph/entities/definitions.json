@@ -8402,6 +8402,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states calendar re-checks freeze a baseline that silently stops being right, with triggers firing faster than any schedule."
   },
+  "calendar-refreshing": {
+   "evidence_quote": "Calendar refreshing keeps both blind: the team that refreshes is the same team that built the set",
+   "generated_at": "2026-12-07T18:20:01-05:00",
+   "input_hash": "d76b600f8126c59b",
+   "model": "inkling-2-mini",
+   "name": "Calendar refreshing",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see"
+   ],
+   "text": "Calendar refreshing is a refresh cadence for eval sets that keeps blind spots hidden, because the team that refreshes is the same team that built the set and refresh adds items adjacent to existing ones.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes calendar refreshing keeping blind spots hidden because the refreshing team built the set and refresh adds adjacent items."
+  },
   "calendly": {
    "generated_at": "2026-12-05T14:37:44-05:00",
    "input_hash": "3e961d2858bbe970",
@@ -10197,23 +10212,24 @@
    "verifier_reason": "Passage states CI evals catch regressions the team introduced, distinct from production monitoring catching regressions that happened to the team."
   },
   "ci-gate": {
-   "evidence_quote": "CI gates enforce quality before release.",
-   "generated_at": "2026-12-06T01:20:49-05:00",
-   "input_hash": "eff22478a6e10892",
+   "evidence_quote": "CI gates enforce quality before release. A GitHub Action runs evals on every pull request and blocks merges that drop quality below a configured threshold.",
+   "generated_at": "2026-12-07T18:19:40-05:00",
+   "input_hash": "ad7b265114118bdd",
    "model": "inkling-2-mini",
    "name": "CI gate",
    "prompt_version": "d4",
    "source_notes": [
+    "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
     "claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context",
     "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
     "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
     "purpose-built-small-evaluators-make-product-specific-evals-run-on-every-transaction",
     "quarantine-and-attribution-turn-flaky-judge-scores-into-named-failure-layers"
    ],
-   "text": "CI gate is a pre-merge check that runs evaluations on pull requests and blocks merges when quality drops below a configured threshold.",
+   "text": "A CI gate is a check that runs evals on a pull request and blocks merge when quality drops below a configured threshold, protecting the moment of deploy.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state CI gates run evals on pull requests and block merges when quality drops below a configured threshold."
+   "verifier_reason": "Passages describe a CI gate as a check/GitHub Action running evals on pull requests that blocks merges when quality drops below a configured threshold, protecting the moment of deploy."
   },
   "ci-logs": {
    "evidence_quote": "Failure logs keep agents grounded. Logs usually contain vital clues about what is going wrong",
@@ -18873,6 +18889,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages say it correlates events across boundaries and, with retry signals, reduces mean time to resolution."
   },
+  "distribution-coverage": {
+   "evidence_quote": "while distribution coverage wants the set to evolve",
+   "generated_at": "2026-12-07T18:20:25-05:00",
+   "input_hash": "efb82a60bf4ac0c1",
+   "model": "inkling-2-mini",
+   "name": "distribution coverage",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co"
+   ],
+   "text": "Distribution coverage is the property that an eval set should evolve, in tension with regression detection's need for stability.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states distribution coverage wants the set to evolve, in tension with regression detection's stability need."
+  },
   "distribution-match": {
    "evidence_quote": "The mechanism is distribution match.",
    "generated_at": "2026-12-04T18:30:51-05:00",
@@ -19224,6 +19255,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define drift as progressive degradation/shift of behavior, scores, inputs, relationships, and agent behavior, naming data, concept, feature, score, slice, calibration, and agent drift."
+  },
+  "drift-alarm": {
+   "evidence_quote": "treat the gap between the two as the drift alarm",
+   "generated_at": "2026-12-07T18:20:25-05:00",
+   "input_hash": "fbd50417f83c4716",
+   "model": "inkling-2-mini",
+   "name": "drift alarm",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see"
+   ],
+   "text": "A drift alarm is the gap between the gold set and the shadow set.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says treat the gap between the gold set and shadow set as the drift alarm."
   },
   "drift-alert": {
    "generated_at": "2026-12-04T16:40:27-05:00",
@@ -26408,22 +26454,23 @@
    "verifier_reason": "Passage states gated review (A4) reduced visible-pass/hidden-fail amplification from 31/1800 to 2/1800 injected cells versus a naive loop."
   },
   "gates": {
-   "evidence_quote": "Gates must account for statistical uncertainty.",
-   "generated_at": "2026-12-05T14:31:28-05:00",
-   "input_hash": "f6cc75dccde7eeb4",
+   "evidence_quote": "gates keyed to the onset beat an always-on final check",
+   "generated_at": "2026-12-07T18:19:40-05:00",
+   "input_hash": "4e7f8c40b0eb4125",
    "model": "inkling-2-mini",
    "name": "gates",
    "prompt_version": "d4",
    "source_notes": [
+    "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
     "eval-gates-at-the-onset-seam-not-end-of-run-catch-trajectory-failure",
     "notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented",
     "notes-on-llm-agent-evals-graders-metrics-and-release-gates",
     "notes-on-verification-as-an-architectural-layer-for-llm-agents"
    ],
-   "text": "Gates are checks or admission criteria used to validate agent work and releases, including independent checks at the seam and release gates that account for statistical uncertainty.",
+   "text": "Gates are checks that decide whether a change, agent run or judge catch may proceed, keyed to the onset of work and accounting for statistical uncertainty.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe gates as checks/admission criteria (independent checks at the seam, release gates, gates accounting for statistical uncertainty)."
+   "verifier_reason": "Passages describe gates as checks keyed to the onset of work that decide whether a change, agent run or judge catch may proceed, accounting for statistical uncertainty."
   },
   "gateway": {
    "evidence_quote": "A gateway architecture interposes a single enforcement point between agents and MCP servers.",
@@ -27545,6 +27592,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage attributes three drift-catching signals to the guide: blind-relabel flip rate under 8%, JS divergence under 0.4, kappa decay under 0.05."
   },
+  "gold-eval-set": {
+   "evidence_quote": "The gold eval set is a calibration against a known distribution, not a ground truth",
+   "generated_at": "2026-12-07T18:20:25-05:00",
+   "input_hash": "9982f99742b327ab",
+   "model": "inkling-2-mini",
+   "name": "Gold eval set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see"
+   ],
+   "text": "A gold eval set is a calibration against a known distribution, not a ground truth.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines the gold eval set as a calibration against a known distribution, not a ground truth."
+  },
   "gold-free-predictor": {
    "evidence_quote": "A lightweight gold-free predictor using verifier-visible features reaches 0.846 AUROC.",
    "generated_at": "2026-12-05T14:39:18-05:00",
@@ -27577,8 +27639,8 @@
   },
   "gold-set": {
    "evidence_quote": "A human gold-set anchors drift detection and must be refreshed quarterly.",
-   "generated_at": "2026-12-06T08:18:59-05:00",
-   "input_hash": "a22ba3d6ba576c6f",
+   "generated_at": "2026-12-07T18:19:40-05:00",
+   "input_hash": "0011678917eef6ad",
    "model": "inkling-2-mini",
    "name": "gold set",
    "prompt_version": "d4",
@@ -27587,12 +27649,13 @@
     "gold-set-drift-signals-re-baseline-the-eval-itself-not-just-the-model",
     "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost",
     "notes-on-monitoring-judge-drift",
+    "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
     "query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set"
    ],
-   "text": "Gold set is a dataset of hand-labeled traces used to anchor drift detection and seed canaries; it is refreshed quarterly from production traces.",
+   "text": "A gold set is a set of hand-labeled traces used to anchor drift detection and regression checks, kept stable across releases while refreshed from recent production traffic.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe hand-labeled traces anchoring drift detection, seeding canaries, refreshed quarterly from production traces."
+   "verifier_reason": "Passages describe a human gold set of hand-labeled traces anchoring drift detection and regression checks, kept stable across releases while refreshed from recent production traffic."
   },
   "gold-set-drift": {
    "evidence_quote": "Gold set drift has three measurable signals.",
@@ -36819,20 +36882,20 @@
    "verifier_reason": "Passage says a taxonomy survives drift only when refreshed against live operational evidence, not frozen at design time."
   },
   "live-traffic": {
-   "candidate": "Live traffic is production traffic sampled for evaluation, with flagged traces routed to a human review queue.",
    "evidence_quote": "Production evaluation samples live traffic and routes flagged traces to a human review queue.",
-   "generated_at": "2026-12-05T00:33:01-05:00",
-   "input_hash": "81c82aa98729fbe8",
+   "generated_at": "2026-12-07T18:20:01-05:00",
+   "input_hash": "74e324a1c4c549fe",
    "model": "inkling-2-mini",
    "name": "live traffic",
    "prompt_version": "d4",
    "source_notes": [
+    "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
     "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow"
    ],
-   "text": "",
+   "text": "Live traffic is production traffic used to build shadow sets and sampled by production evaluation, with flagged traces routed to a human review queue.",
    "type": "Concept",
-   "verdict": "unsupported",
-   "verifier_reason": "Passage says production evaluation samples live traffic and routes flagged traces to review; it does not define live traffic itself as having flagged traces routed."
+   "verdict": "supported",
+   "verifier_reason": "Passages state live traffic is used to rebuild shadow sets and is sampled by production evaluation, with flagged traces routed to human review."
   },
   "livecodebench": {
    "evidence_quote": "LiveCodeBench (code, grounded by Python execution)",
@@ -53408,6 +53471,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "recent-production-traffic": {
+   "generated_at": "2026-12-07T18:20:25-05:00",
+   "input_hash": "449ce0c7d93c9946",
+   "model": "inkling-2-mini",
+   "name": "recent production traffic",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "rechat-s-lucy-assistant": {
    "generated_at": "2026-12-05T17:37:08-05:00",
    "input_hash": "7793edffd8ee8e21",
@@ -53998,6 +54075,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says a case that reaches a model request stops measuring generalization and becomes at best a regression check."
+  },
+  "regression-detection": {
+   "evidence_quote": "Regression detection wants the set stable across releases so pass-rate deltas stay meaningful",
+   "generated_at": "2026-12-07T18:20:48-05:00",
+   "input_hash": "aa31f2cf874007f5",
+   "model": "inkling-2-mini",
+   "name": "regression detection",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co"
+   ],
+   "text": "Regression detection is the need for an eval set to stay stable across releases so pass-rate deltas stay meaningful.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states regression detection wants the set stable across releases so pass-rate deltas stay meaningful."
   },
   "regression-economics": {
    "evidence_quote": "The mechanism is regression economics. Net change equals (1-p0) times recovery minus p0 times regression.",
@@ -59703,6 +59795,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states it is a continuous-evaluation tier running champion-challenger without exposing users."
   },
+  "shadow-set": {
+   "evidence_quote": "A shadow set is rebuilt from recent production traffic.",
+   "generated_at": "2026-12-07T18:20:01-05:00",
+   "input_hash": "6ad90c1fd73d730c",
+   "model": "inkling-2-mini",
+   "name": "Shadow set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+    "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co"
+   ],
+   "text": "A shadow set is a set rebuilt from recent production traffic, constructed from a stratified sample on a continuous or near-continuous cadence, that surfaces drift the gold dashboard cannot see and is not a gate.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it is rebuilt from recent production traffic as a stratified sample on continuous/near-continuous cadence, surfaces drift the gold dashboard cannot see, and is not a gate."
+  },
   "shannon-diversity-index": {
    "evidence_quote": "Shannon diversity index showed vocabulary diversity collapsing 23-43% and sentiment 12-60%",
    "generated_at": "2026-12-05T12:49:42-05:00",
@@ -63411,19 +63519,21 @@
    "verifier_reason": "Passage directly describes it as spending evidence where decisions are made, addressing rare high-impact slices with too few cases."
   },
   "stratified-sample": {
-   "evidence_quote": "Score live traffic with a stratified sample",
-   "generated_at": "2026-12-07T02:27:31-05:00",
-   "input_hash": "5b2da72cec047abe",
+   "evidence_quote": "Sampling by cohort, query type, user segment or embedding cluster spreads floor-based representation per slice",
+   "generated_at": "2026-12-07T18:19:40-05:00",
+   "input_hash": "7b7889c631e2bb39",
    "model": "inkling-2-mini",
    "name": "stratified sample",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-closing-the-loop-production-drift-detection-for-llm-evals"
+    "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+    "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+    "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co"
    ],
-   "text": "A stratified sample is a way to score live traffic by over-sampling new intents, low-confidence outputs, retries, escalations and recently changed code paths, and judging every turn for low-volume or high-stakes flows.",
+   "text": "A stratified sample is a sampling method that spreads representation across slices such as cohort, query type, user segment or embedding cluster, so tail slices are not hidden.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage describes scoring live traffic via stratified sampling with over-sampling and full-turn judging for low-volume/high-stakes flows."
+   "verifier_reason": "Passages describe a stratified sample as spreading representation across slices (cohort, query type, user segment, embedding cluster) so tail slices are not hidden."
   },
   "stratified-sampling": {
    "evidence_quote": "stratified sampling of live traffic scored against a frozen baseline",
@@ -66592,14 +66702,15 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "tianpan.co": {
-   "generated_at": "2026-12-07T06:19:28-05:00",
-   "input_hash": "96dee57d122d5042",
+   "generated_at": "2026-12-07T18:20:01-05:00",
+   "input_hash": "bdd18d7f3ac27910",
    "model": "inkling-2-mini",
    "name": "TianPan.co",
    "prompt_version": "d4",
    "source_notes": [
     "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
-    "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token"
+    "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token",
+    "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co"
    ],
    "text": "",
    "type": "Organization",
@@ -69724,6 +69835,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says tasks are packaged and run across harnesses under a uniform, reproducible protocol."
+  },
+  "uniform-sampling": {
+   "evidence_quote": "uniform sampling over-represents the common case and ignores the tail slices where real failures live",
+   "generated_at": "2026-12-07T18:20:48-05:00",
+   "input_hash": "11abf5859da8f490",
+   "model": "inkling-2-mini",
+   "name": "uniform sampling",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see"
+   ],
+   "text": "Uniform sampling is a sampling approach that over-represents the common case and ignores the tail slices where real failures live.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states uniform sampling over-represents the common case and ignores tail slices where real failures live."
   },
   "uniform-volume-sampling": {
    "generated_at": "2026-12-05T22:32:49-05:00",
@@ -72876,6 +73002,34 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states Hamel Husain's paper supplies the layered stack with product-specific evals over generic benchmarks."
   },
+  "your-gold-eval-set-has-drifted": {
+   "generated_at": "2026-12-07T18:20:48-05:00",
+   "input_hash": "360e7e035e880695",
+   "model": "inkling-2-mini",
+   "name": "Your Gold Eval Set Has Drifted",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it": {
+   "generated_at": "2026-12-07T18:20:48-05:00",
+   "input_hash": "900b1ce288513532",
+   "model": "inkling-2-mini",
+   "name": "Your Gold Eval Set Has Drifted and Its Pass Rate Is the Reason You Can't See It",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "your-held-out-cases-get-spent-the-moment-the-agent-sees-them": {
    "generated_at": "2026-12-05T17:32:20-05:00",
    "input_hash": "d2a22525e124bf7c",
@@ -73135,5 +73289,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-07T17:33:56-05:00"
+ "updated_at": "2026-12-07T18:21:00-05:00"
 }
