@@ -265,6 +265,13 @@
   "publication": "IETF Datatracker",
   "date": "2026-05-14"
  },
+ "an-empty-prompt-is-not-a-blind-review": {
+  "title": "An Empty Prompt Is Not a Blind Review",
+  "url": "https://hexisteme.github.io/notes/an-empty-prompt-is-not-a-blind-review.html",
+  "authors": "",
+  "publication": "Hexisteme Notes",
+  "date": "2026-08-08"
+ },
  "analyzing-ai-model-behavior-in-production": {
   "title": "Analyzing AI Model Behavior in Production",
   "url": "https://scorable.ai/post/analyzing-ai-model-behavior-in-production",
