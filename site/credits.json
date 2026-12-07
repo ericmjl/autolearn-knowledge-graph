@@ -846,6 +846,13 @@
   "publication": "Agility at Scale",
   "date": "2026-08-07"
  },
+ "github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent": {
+  "title": "GitHub - agent-morrow/compression-monitor: Three-instrument toolkit for detecting silent behavioral change in persistent AI agents: ghost lexicon decay, behavioral footprint drift, and semantic embedding distance.",
+  "url": "https://github.com/agent-morrow/compression-monitor",
+  "authors": "",
+  "publication": "GitHub",
+  "date": "2026-03-28"
+ },
  "github-bradduy-wiki-knowledge-compiler-wiki-knowledge-compiler-turn-your-documents-into-a": {
   "title": "GitHub - bradduy/wiki-knowledge-compiler: Wiki Knowledge Compiler: Turn your documents into a personal LLM knowledge base",
   "url": "https://github.com/bradduy/wiki-knowledge-compiler",
