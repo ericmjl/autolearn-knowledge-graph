@@ -12239,6 +12239,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage treats it as a data loader targeted by injection vectors; definition unpacks the name without adding unsupported claims."
   },
+  "configurable-shortlister": {
+   "evidence_quote": "a configurable shortlister that trims a large tool catalog before selection",
+   "generated_at": "2026-12-06T20:26:48-05:00",
+   "input_hash": "268b9aa60abf17bb",
+   "model": "inkling-2-mini",
+   "name": "configurable shortlister",
+   "prompt_version": "d4",
+   "source_notes": [
+    "held-constant-model-gains-from-harness-configuration-not-from-model-choice"
+   ],
+   "text": "A configurable shortlister is a harness configuration that trims a large tool catalog before selection.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as a harness configuration point that trims a large tool catalog before selection."
+  },
   "confirmations": {
    "evidence_quote": "two consecutive negative verdicts (confirmations = 2) route the task to the frontier model going forward",
    "generated_at": "2026-12-05T04:27:24-05:00",
@@ -14768,6 +14783,50 @@
    ],
    "text": "",
    "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "cuga": {
+   "candidate": "CUGA is an open-weight agent whose pull requests run against regression splits of benchmarks.",
+   "evidence_quote": "the CUGA open-weight agent",
+   "generated_at": "2026-12-06T20:26:48-05:00",
+   "input_hash": "6b5a88c2116dd53f",
+   "model": "inkling-2-mini",
+   "name": "CUGA",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "unsupported",
+   "verifier_reason": "Passages only say CUGA is an open-weight agent improved on VAKRA; pull requests and regression splits are not mentioned."
+  },
+  "cuga-eval": {
+   "generated_at": "2026-12-06T20:26:48-05:00",
+   "input_hash": "657a301bdd695b3b",
+   "model": "inkling-2-mini",
+   "name": "cuga-eval",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "cuga-team": {
+   "generated_at": "2026-12-06T20:27:20-05:00",
+   "input_hash": "7511176f0d2b41f9",
+   "model": "inkling-2-mini",
+   "name": "CUGA team",
+   "prompt_version": "d4",
+   "source_notes": [
+    "held-constant-model-gains-from-harness-configuration-not-from-model-choice"
+   ],
+   "text": "",
+   "type": "Organization",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -22224,6 +22283,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly describes subagents storing work externally and passing lightweight references back, reducing information loss and token overhead."
   },
+  "final-answer-pipeline": {
+   "evidence_quote": "a final-answer pipeline (strict output format, deterministic cleanup, retry gates)",
+   "generated_at": "2026-12-06T20:26:18-05:00",
+   "input_hash": "aeecc3dfc2d3c631",
+   "model": "inkling-2-mini",
+   "name": "final-answer pipeline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+    "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga"
+   ],
+   "text": "A final-answer pipeline is a harness configuration that hands over the agent's final answer using a strict output format, deterministic cleanup, and retry gates.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as a harness configuration for handing over the final answer via strict output format, deterministic cleanup, and retry gates."
+  },
   "final-evaluation": {
    "evidence_quote": "is reserved for final evaluation on the promoted checkpoint",
    "generated_at": "2026-12-05T08:36:51-05:00",
@@ -26621,9 +26696,9 @@
    "verifier_reason": "Passages describe GPT-5.4 Thinking as a frontier/strong reasoning model reviewing chains of thought, tool calls and outputs, assigning severity and escalating moderate cases."
   },
   "gpt-5.5": {
-   "evidence_quote": "GPT-5.5 rarely invokes context management and makes near-zero calls to both manage_context and query_memory",
-   "generated_at": "2026-12-05T10:23:03-05:00",
-   "input_hash": "b9f69d393cbc47e7",
+   "evidence_quote": "GPT-5.5 with a ReAct agent scored 50.3%, 72.2% and 54.7%",
+   "generated_at": "2026-12-06T20:25:41-05:00",
+   "input_hash": "7664bd630a22d1b9",
    "model": "inkling-2-mini",
    "name": "GPT-5.5",
    "prompt_version": "d4",
@@ -26632,13 +26707,13 @@
     "notes-on-1-introduction",
     "notes-on-acm-agentic-context-management-for-long-horizon-tasks",
     "notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented",
-    "notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable",
-    "notes-on-reasoning-models-openai-api"
+    "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
+    "notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable"
    ],
-   "text": "GPT-5.5 is a frontier model evaluated across agentic benchmarks and used as an auditor and comparison baseline in agentic evaluations.",
+   "text": "GPT-5.5 is a frontier model used in evaluations of agents, harnesses, judges, and audits.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show GPT-5.5 as a frontier model used as an auditor, compared against other agents, and evaluated on agentic benchmarks."
+   "verifier_reason": "Passages call it a frontier model and show it in audits, benchmarks, judges, and harness evaluations."
   },
   "gpt-5.6": {
    "evidence_quote": "GPT-5.6 models default to all_turns and render available reasoning from earlier turns",
@@ -26776,23 +26851,24 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "gpt-oss-120b": {
-   "evidence_quote": "gpt-oss-120B regresses to unsafe behavior in 13.9% of cases where gpt-oss-20B was safe (11 of 79)",
-   "generated_at": "2026-12-05T17:27:07-05:00",
-   "input_hash": "9ca02cf6c21edd1e",
+   "evidence_quote": "Holding GPT-OSS-120B frozen, the CUGA team moved multihop success from 19% to 52.8%",
+   "generated_at": "2026-12-06T20:25:41-05:00",
+   "input_hash": "a2f005dee6ff53a7",
    "model": "inkling-2-mini",
    "name": "gpt-oss-120B",
    "prompt_version": "d4",
    "source_notes": [
+    "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
     "notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents",
     "notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity",
+    "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
     "notes-on-ibm-and-uc-berkeley-diagnose-why-enterprise-agents-fail-using-it-bench-and-mast",
-    "notes-on-your-agent-aced-the-task-will-it-do-it-again",
-    "pass-rate-over-seeds-is-noise-until-failures-are-grouped-by-cause"
+    "notes-on-your-agent-aced-the-task-will-it-do-it-again"
    ],
-   "text": "gpt-oss-120B is a model evaluated on agentic and safety tasks, where it shows unsafe-behavior regressions, low solution-API interaction despite documentation discovery, and compounding failure modes.",
+   "text": "gpt-oss-120B is an open-weight model used as an agent backbone and in evaluations of harness configuration, safety, discovery, and failure modes.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe gpt-oss-120B as a model with unsafe-behavior regressions, low solution-API interaction despite documentation discovery, and compounding failure modes."
+   "verifier_reason": "Passages describe it as an open-weight model used as an agent backbone and in harness, safety, discovery, and failure-mode evaluations."
   },
   "gpt-oss-20b": {
    "evidence_quote": "gpt-oss-120B regresses to unsafe behavior in 13.9% of cases where gpt-oss-20B was safe (11 of 79)",
@@ -27784,22 +27860,24 @@
    "verifier_reason": "Passage shows harmonic mean combining clean and adversarial accuracy to compare systems overall (statistically tied)."
   },
   "harness": {
-   "evidence_quote": "its inspectable harness (prompts, skills, tool rules, memory) evolves each round",
-   "generated_at": "2026-12-05T10:24:53-05:00",
-   "input_hash": "00dbd70447a4e624",
+   "evidence_quote": "An agent is a model plus a harness, and the harness decides what the model sees, how the agent calls tools, and how it hands over the final answer.",
+   "generated_at": "2026-12-06T20:25:41-05:00",
+   "input_hash": "9c81356f972a6081",
    "model": "inkling-2-mini",
    "name": "harness",
    "prompt_version": "d4",
    "source_notes": [
     "contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model",
+    "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
     "held-out-cases-are-finite-inventory-never-a-renewable-service",
     "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance",
+    "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
     "notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor"
    ],
-   "text": "Harness is the setup around a model, including prompts, skills, tool rules, memory, and evaluation constraints, that shapes behavior and what an evaluation measures.",
+   "text": "A harness is the layer around a model that controls what the model sees, how the agent calls tools, and how it hands over the final answer.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe harness around a model (prompts, skills, tool rules, memory), eval harness discipline, and designing harness around behavior to measure."
+   "verifier_reason": "Passages state the harness is the layer around a model controlling what the model sees, tool calls, and final answer."
   },
   "harness-bench": {
    "evidence_quote": "The paper reports Harness-Bench results: on 274 general tasks and 1,408 scored modules",
@@ -27830,6 +27908,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "harness-configuration": {
+   "evidence_quote": "the harness decides what the model sees, how the agent calls tools, and how it hands over the final answer",
+   "generated_at": "2026-12-06T20:27:20-05:00",
+   "input_hash": "3fd3c0f08fa2a560",
+   "model": "inkling-2-mini",
+   "name": "harness configuration",
+   "prompt_version": "d4",
+   "source_notes": [
+    "held-constant-model-gains-from-harness-configuration-not-from-model-choice"
+   ],
+   "text": "Harness configuration is the set of harness choices that decide what the model sees, how the agent calls tools, and how it hands over the final answer.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines the harness as deciding what the model sees, tool calls, and final answer handover; configuration is the lever that changes these."
   },
   "harness-delta-attribution": {
    "evidence_quote": "Harness-Delta Attribution (HDA) decomposes the score gain from harness evolution into three mechanisms",
@@ -38872,20 +38965,21 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "model-choice": {
-   "evidence_quote": "context and model choice as parallel, co-equal recommendations",
-   "generated_at": "2026-12-06T02:33:00-05:00",
-   "input_hash": "ef268dcb1762fb6a",
+   "evidence_quote": "context and interface come first, model choice second.",
+   "generated_at": "2026-12-06T20:25:41-05:00",
+   "input_hash": "517f22b3430a7dd5",
    "model": "inkling-2-mini",
    "name": "model choice",
    "prompt_version": "d4",
    "source_notes": [
     "context-packing-and-tailored-interfaces-rival-model-choice",
+    "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
     "well-crafted-tool-interfaces-rival-model-choice"
    ],
-   "text": "Model choice is the decision of which model to use for a task, treated alongside context and interface as a recommendation for agent workflows.",
+   "text": "Model choice is the decision of which model to use for a task, discussed alongside context and interface, with context and interface ranked ahead of it.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages treat model choice as a workflow recommendation alongside context and interface, involving swapping/running models per task."
+   "verifier_reason": "Passages treat model choice as a decision discussed with context and interface, ranked behind them."
   },
   "model-context-protocol": {
    "evidence_quote": "The Model Context Protocol replaces static, developer-controlled API integrations with dynamic, user-driven agent systems",
@@ -39830,6 +39924,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "multihop": {
+   "evidence_quote": "multihop from 19% to 52.8%",
+   "generated_at": "2026-12-06T20:27:20-05:00",
+   "input_hash": "cab0af06eb206d36",
+   "model": "inkling-2-mini",
+   "name": "multihop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga"
+   ],
+   "text": "Multihop is a metric scored on VAKRA.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage reports multihop as a VAKRA score, with percentages on first-run and final test sets."
+  },
   "multihop-rag": {
    "evidence_quote": "Hits@10 of 87.2% and MRR@10 of 0.635 on MultiHop-RAG",
    "generated_at": "2026-12-05T10:29:47-05:00",
@@ -39845,6 +39954,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages treat MultiHop-RAG as a retrieval benchmark where Hits@10 and MRR@10 are reported."
+  },
+  "multihop-success": {
+   "evidence_quote": "moved multihop success from 19% to 52.8%",
+   "generated_at": "2026-12-06T20:27:20-05:00",
+   "input_hash": "67701652e3408db1",
+   "model": "inkling-2-mini",
+   "name": "multihop success",
+   "prompt_version": "d4",
+   "source_notes": [
+    "held-constant-model-gains-from-harness-configuration-not-from-model-choice"
+   ],
+   "text": "Multihop success is a metric scored on VAKRA.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage reports multihop success as a VAKRA score moved from 19% to 52.8%."
   },
   "multimax": {
    "evidence_quote": "MultiMax replaces the softmax average with a hard max per head, reducing long-context false-negative rate to 1.7%",
@@ -40298,6 +40422,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states the portable core does not reach the native ceiling, leaving an ecosystem margin."
+  },
+  "native-function-calling": {
+   "evidence_quote": "Native function calling (one real call, examine the result, then pick the next call)",
+   "generated_at": "2026-12-06T20:26:18-05:00",
+   "input_hash": "5bb2084f40d048e8",
+   "model": "inkling-2-mini",
+   "name": "native function calling",
+   "prompt_version": "d4",
+   "source_notes": [
+    "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+    "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga"
+   ],
+   "text": "Native function calling is a harness configuration in which the agent makes one real call, examines the result, then picks the next call.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as a harness configuration: one real call, examine the result, then pick the next call."
   },
   "native-harness": {
    "evidence_quote": "native harnesses provide no consistent advantage",
@@ -64090,6 +64230,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe on-demand discovery with defer_loading, keeping few tools in context, cutting tokens and improving MCP accuracy."
   },
+  "tool-selection": {
+   "evidence_quote": "Tool Selection from 12% to 67.9% on VAKRA",
+   "generated_at": "2026-12-06T20:26:18-05:00",
+   "input_hash": "c12f23c041406abd",
+   "model": "inkling-2-mini",
+   "name": "Tool Selection",
+   "prompt_version": "d4",
+   "source_notes": [
+    "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+    "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga"
+   ],
+   "text": "Tool Selection is a VAKRA metric for the agent's tool-selection performance.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages present Tool Selection as a VAKRA score/metric for tool-selection performance, with percentages reported."
+  },
   "tool-selection-precision": {
    "evidence_quote": "teams must track hops per query, tool selection precision, redundant retrieval rate",
    "generated_at": "2026-12-05T13:37:35-05:00",
@@ -64107,19 +64263,20 @@
   },
   "tool-surface": {
    "evidence_quote": "a tool surface is the contract the agent programs against",
-   "generated_at": "2026-12-06T14:44:58-05:00",
-   "input_hash": "4aea9b543130b75f",
+   "generated_at": "2026-12-06T20:26:18-05:00",
+   "input_hash": "cd71d186d6e635f5",
    "model": "inkling-2-mini",
    "name": "tool surface",
    "prompt_version": "d4",
    "source_notes": [
+    "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
     "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
     "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org"
    ],
-   "text": "A tool surface is the contract an agent programs against, covering names, descriptions, parameter schemas, response shapes, and error text; it is curated to a small set of task-shaped tools.",
+   "text": "The tool surface is the contract and expressive layer an agent programs against, defining what the agent can do; it is curated as a small set of task-shaped tools and evaluated as its own artifact.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as the contract the agent programs against, with names, descriptions, schemas, response shapes, error text, and few task-shaped tools."
+   "verifier_reason": "Passages define it as the agent's expressive layer/contract, curated as few task-shaped tools and evaluated as its own artifact."
   },
   "tool-usage": {
    "generated_at": "2026-12-05T08:46:17-05:00",
@@ -66841,6 +66998,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages tie VAF to variance amplification and state high VAF is a capability signature, not instability."
   },
+  "vakra": {
+   "evidence_quote": "VAKRA enterprise-agent benchmark",
+   "generated_at": "2026-12-06T20:26:48-05:00",
+   "input_hash": "6925dcbbeb6f5340",
+   "model": "inkling-2-mini",
+   "name": "VAKRA",
+   "prompt_version": "d4",
+   "source_notes": [
+    "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+    "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga"
+   ],
+   "text": "VAKRA is an enterprise-agent benchmark used to measure multihop success and Tool Selection on test tasks.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages call VAKRA an enterprise-agent benchmark and report multihop success and Tool Selection measured on its test tasks."
+  },
   "validation-based-selection": {
    "evidence_quote": "Validation-based selection offers limited protection.",
    "generated_at": "2026-12-05T03:31:34-05:00",
@@ -69306,5 +69479,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-06T19:22:13-05:00"
+ "updated_at": "2026-12-06T20:27:51-05:00"
 }

@@ -1,0 +1,78 @@
+{
+ "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1334,
+ "completion_tokens": 1049,
+ "reasoning_tokens": 726,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.4,
+ "completion_tokens_all": 1049,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GPT-OSS-120B",
+   "relation": "evaluated_on",
+   "target": "VAKRA",
+   "verdict": "supported",
+   "reason": "GPT-OSS-120B is held frozen while metrics are reported on VAKRA."
+  },
+  {
+   "id": 1,
+   "source": "GPT-OSS-120B",
+   "relation": "measured_by",
+   "target": "multihop success",
+   "verdict": "supported",
+   "reason": "Multihop success is reported as a score moved for GPT-OSS-120B."
+  },
+  {
+   "id": 2,
+   "source": "GPT-OSS-120B",
+   "relation": "measured_by",
+   "target": "Tool Selection",
+   "verdict": "supported",
+   "reason": "Tool Selection is reported as a score moved for GPT-OSS-120B."
+  },
+  {
+   "id": 3,
+   "source": "CUGA team",
+   "relation": "uses",
+   "target": "native function calling",
+   "verdict": "supported",
+   "reason": "Native function calling is listed among configuration points changed."
+  },
+  {
+   "id": 4,
+   "source": "CUGA team",
+   "relation": "uses",
+   "target": "configurable shortlister",
+   "verdict": "supported",
+   "reason": "Configurable shortlister is listed among configuration points changed."
+  },
+  {
+   "id": 5,
+   "source": "CUGA team",
+   "relation": "uses",
+   "target": "final-answer pipeline",
+   "verdict": "supported",
+   "reason": "Final-answer pipeline is listed among configuration points changed."
+  },
+  {
+   "id": 6,
+   "source": "harness configuration",
+   "relation": "contrasts_with",
+   "target": "model choice",
+   "verdict": "supported",
+   "reason": "Harness configuration is set against model choice as the source of gains."
+  },
+  {
+   "id": 7,
+   "source": "CUGA team",
+   "relation": "evaluated_on",
+   "target": "VAKRA",
+   "verdict": "co_mention",
+   "reason": "VAKRA is where metrics are reported, not where the CUGA team is tested."
+  }
+ ]
+}

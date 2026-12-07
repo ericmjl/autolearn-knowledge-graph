@@ -1,0 +1,162 @@
+{
+ "note": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "49d6e97ab7ae7fa4",
+ "extracted_at": "2026-12-06T20:15:23-05:00",
+ "prompt_tokens": 1907,
+ "completion_tokens": 4932,
+ "reasoning_tokens": 3684,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 278.3,
+ "completion_tokens_all": 16932,
+ "entities": [
+  {
+   "name": "CUGA",
+   "type": "Tool",
+   "quote": "IBM Research reports how it improved the CUGA open-weight agent on the VAKRA enterprise-agent benchmark"
+  },
+  {
+   "name": "VAKRA",
+   "type": "Dataset",
+   "quote": "lifted multihop success from 19% to 52.8% and Tool Selection from 12% to 67.9% on VAKRA test tasks"
+  },
+  {
+   "name": "GPT-OSS-120B",
+   "type": "Tool",
+   "quote": "With GPT-OSS-120B held constant, the team changed the harness"
+  },
+  {
+   "name": "GPT-5.5",
+   "type": "Tool",
+   "quote": "GPT-5.5 with a ReAct agent scored 50.3%, 72.2% and 54.7%"
+  },
+  {
+   "name": "ReAct",
+   "type": "Method",
+   "quote": "GPT-5.5 with a ReAct agent scored 50.3%, 72.2% and 54.7% on capabilities 1 to 3"
+  },
+  {
+   "name": "multihop",
+   "type": "Metric",
+   "quote": "CUGA first-run scores were 12% on Tool Selection and 19% on multihop"
+  },
+  {
+   "name": "Tool Selection",
+   "type": "Metric",
+   "quote": "CUGA first-run scores were 12% on Tool Selection and 19% on multihop"
+  },
+  {
+   "name": "cuga-eval",
+   "type": "Tool",
+   "quote": "The core of CUGA contains no VAKRA-specific code, only an open adapter in cuga-eval."
+  },
+  {
+   "name": "harness",
+   "type": "Concept",
+   "quote": "An agent is a model plus a harness, and the harness controls what the model sees"
+  },
+  {
+   "name": "native function calling",
+   "type": "Method",
+   "quote": "Native function calling (one real call, examine the result, then pick the next call)"
+  },
+  {
+   "name": "final-answer pipeline",
+   "type": "Method",
+   "quote": "a final-answer pipeline (strict output format, deterministic cleanup, retry gates)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "CUGA",
+   "relation": "evaluated_on",
+   "target": "VAKRA",
+   "quote": "IBM Research reports how it improved the CUGA open-weight agent on the VAKRA enterprise-agent benchmark",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CUGA was improved on the VAKRA benchmark."
+  },
+  {
+   "source": "CUGA",
+   "relation": "uses",
+   "target": "GPT-OSS-120B",
+   "quote": "only capability 4 (33.4% vs 28.8%) is won by CUGA on GPT-OSS-120B",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CUGA won capability 4 on GPT-OSS-120B.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CUGA",
+   "relation": "contrasts_with",
+   "target": "GPT-5.5",
+   "quote": "GPT-5.5 with a ReAct agent scored 50.3%, 72.2% and 54.7% on capabilities 1 to 3, and only capability 4 (33.4% vs 28.8%) is won by CUGA on GPT-OSS-120B.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets GPT-5.5 scores against CUGA's win."
+  },
+  {
+   "source": "GPT-5.5",
+   "relation": "uses",
+   "target": "ReAct",
+   "quote": "GPT-5.5 with a ReAct agent scored 50.3%, 72.2% and 54.7% on capabilities 1 to 3",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says GPT-5.5 with a ReAct agent.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CUGA",
+   "relation": "measured_by",
+   "target": "multihop",
+   "quote": "CUGA first-run scores were 12% on Tool Selection and 19% on multihop",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports CUGA first-run score on multihop."
+  },
+  {
+   "source": "CUGA",
+   "relation": "measured_by",
+   "target": "Tool Selection",
+   "quote": "CUGA first-run scores were 12% on Tool Selection and 19% on multihop",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports CUGA first-run score on Tool Selection."
+  },
+  {
+   "source": "CUGA",
+   "relation": "uses",
+   "target": "cuga-eval",
+   "quote": "The core of CUGA contains no VAKRA-specific code, only an open adapter in cuga-eval.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CUGA has an open adapter in cuga-eval.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "VAKRA",
+   "relation": "measured_by",
+   "target": "multihop",
+   "quote": "lifted multihop success from 19% to 52.8% and Tool Selection from 12% to 67.9% on VAKRA test tasks",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions multihop success on VAKRA test tasks, not VAKRA measured by multihop."
+  },
+  {
+   "source": "VAKRA",
+   "relation": "measured_by",
+   "target": "Tool Selection",
+   "quote": "lifted multihop success from 19% to 52.8% and Tool Selection from 12% to 67.9% on VAKRA test tasks",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions Tool Selection on VAKRA test tasks, not VAKRA measured by it."
+  }
+ ]
+}

@@ -27489,6 +27489,72 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "cuga-team": {
+   "name": "CUGA team",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "vakra": {
+   "name": "VAKRA",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multihop-success": {
+   "name": "multihop success",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tool-selection": {
+   "name": "Tool Selection",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-configuration": {
+   "name": "harness configuration",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "native-function-calling": {
+   "name": "native function calling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "configurable-shortlister": {
+   "name": "configurable shortlister",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "final-answer-pipeline": {
+   "name": "final-answer pipeline",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cuga": {
+   "name": "CUGA",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multihop": {
+   "name": "multihop",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cuga-eval": {
+   "name": "cuga-eval",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -38734,6 +38800,26 @@
    "string": 0.828,
    "cosine": 0.867,
    "note": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Tool Selection",
+   "b": "tool selection precision",
+   "b_id": "tool-selection-precision",
+   "string": 0.737,
+   "cosine": 0.881,
+   "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "harness configuration",
+   "b": "misconfiguration",
+   "b_id": "misconfiguration",
+   "string": 0.757,
+   "cosine": 0.674,
+   "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1266,
+ "completion_tokens": 1767,
+ "reasoning_tokens": 1396,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.0,
+ "completion_tokens_all": 1767,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CUGA",
+   "relation": "evaluated_on",
+   "target": "VAKRA",
+   "verdict": "supported",
+   "reason": "Quote says CUGA was improved on the VAKRA benchmark."
+  },
+  {
+   "id": 1,
+   "source": "CUGA",
+   "relation": "uses",
+   "target": "GPT-OSS-120B",
+   "verdict": "supported",
+   "reason": "Quote says CUGA won capability 4 on GPT-OSS-120B."
+  },
+  {
+   "id": 2,
+   "source": "CUGA",
+   "relation": "contrasts_with",
+   "target": "GPT-5.5",
+   "verdict": "supported",
+   "reason": "Quote sets GPT-5.5 scores against CUGA's win."
+  },
+  {
+   "id": 3,
+   "source": "GPT-5.5",
+   "relation": "uses",
+   "target": "ReAct",
+   "verdict": "supported",
+   "reason": "Quote explicitly says GPT-5.5 with a ReAct agent."
+  },
+  {
+   "id": 4,
+   "source": "CUGA",
+   "relation": "measured_by",
+   "target": "multihop",
+   "verdict": "supported",
+   "reason": "Quote reports CUGA first-run score on multihop."
+  },
+  {
+   "id": 5,
+   "source": "CUGA",
+   "relation": "measured_by",
+   "target": "Tool Selection",
+   "verdict": "supported",
+   "reason": "Quote reports CUGA first-run score on Tool Selection."
+  },
+  {
+   "id": 6,
+   "source": "CUGA",
+   "relation": "uses",
+   "target": "cuga-eval",
+   "verdict": "supported",
+   "reason": "Quote says CUGA has an open adapter in cuga-eval."
+  },
+  {
+   "id": 7,
+   "source": "VAKRA",
+   "relation": "measured_by",
+   "target": "multihop",
+   "verdict": "co_mention",
+   "reason": "Quote mentions multihop success on VAKRA test tasks, not VAKRA measured by multihop."
+  },
+  {
+   "id": 8,
+   "source": "VAKRA",
+   "relation": "measured_by",
+   "target": "Tool Selection",
+   "verdict": "co_mention",
+   "reason": "Quote mentions Tool Selection on VAKRA test tasks, not VAKRA measured by it."
+  }
+ ]
+}

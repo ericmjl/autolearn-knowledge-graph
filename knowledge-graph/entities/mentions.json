@@ -11655,6 +11655,114 @@
   "how": "alias"
  },
  {
+  "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+  "kind": "evergreen",
+  "surface": "GPT-OSS-120B",
+  "type": "Tool",
+  "quote": "Holding GPT-OSS-120B frozen, the CUGA team moved multihop success from 19% to 52.8% and Tool Selection from 12% to 67.9% on VAKRA",
+  "id": "gpt-oss-120b",
+  "how": "alias"
+ },
+ {
+  "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+  "kind": "evergreen",
+  "surface": "CUGA team",
+  "type": "Organization",
+  "quote": "Holding GPT-OSS-120B frozen, the CUGA team moved multihop success from 19% to 52.8% and Tool Selection from 12% to 67.9% on VAKRA",
+  "id": "cuga-team",
+  "how": "new"
+ },
+ {
+  "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+  "kind": "evergreen",
+  "surface": "VAKRA",
+  "type": "Dataset",
+  "quote": "Holding GPT-OSS-120B frozen, the CUGA team moved multihop success from 19% to 52.8% and Tool Selection from 12% to 67.9% on VAKRA",
+  "id": "vakra",
+  "how": "new"
+ },
+ {
+  "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+  "kind": "evergreen",
+  "surface": "multihop success",
+  "type": "Metric",
+  "quote": "Holding GPT-OSS-120B frozen, the CUGA team moved multihop success from 19% to 52.8% and Tool Selection from 12% to 67.9% on VAKRA",
+  "id": "multihop-success",
+  "how": "new"
+ },
+ {
+  "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+  "kind": "evergreen",
+  "surface": "Tool Selection",
+  "type": "Metric",
+  "quote": "Holding GPT-OSS-120B frozen, the CUGA team moved multihop success from 19% to 52.8% and Tool Selection from 12% to 67.9% on VAKRA",
+  "id": "tool-selection",
+  "how": "new"
+ },
+ {
+  "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+  "kind": "evergreen",
+  "surface": "harness configuration",
+  "type": "Concept",
+  "quote": "Held-constant model gains from harness configuration, not from model choice",
+  "id": "harness-configuration",
+  "how": "new"
+ },
+ {
+  "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+  "kind": "evergreen",
+  "surface": "model choice",
+  "type": "Concept",
+  "quote": "Held-constant model gains from harness configuration, not from model choice",
+  "id": "model-choice",
+  "how": "alias"
+ },
+ {
+  "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+  "kind": "evergreen",
+  "surface": "native function calling",
+  "type": "Method",
+  "quote": "changing three configuration points: native function calling, a configurable shortlister, and a final-answer pipeline",
+  "id": "native-function-calling",
+  "how": "new"
+ },
+ {
+  "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+  "kind": "evergreen",
+  "surface": "configurable shortlister",
+  "type": "Method",
+  "quote": "changing three configuration points: native function calling, a configurable shortlister, and a final-answer pipeline",
+  "id": "configurable-shortlister",
+  "how": "new"
+ },
+ {
+  "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+  "kind": "evergreen",
+  "surface": "final-answer pipeline",
+  "type": "Method",
+  "quote": "changing three configuration points: native function calling, a configurable shortlister, and a final-answer pipeline",
+  "id": "final-answer-pipeline",
+  "how": "new"
+ },
+ {
+  "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+  "kind": "evergreen",
+  "surface": "tool surface",
+  "type": "Concept",
+  "quote": "The mechanism is that the tool surface is the agent's expressive layer",
+  "id": "tool-surface",
+  "how": "alias"
+ },
+ {
+  "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+  "kind": "evergreen",
+  "surface": "harness",
+  "type": "Concept",
+  "quote": "An agent is a model plus a harness",
+  "id": "harness",
+  "how": "alias"
+ },
+ {
   "note": "held-out-cases-are-finite-inventory-never-a-renewable-service",
   "kind": "evergreen",
   "surface": "held-out cases",
@@ -15180,7 +15288,7 @@
   "type": "Concept",
   "quote": "only when context pollution, parallelization, or specialization is the binding constraint",
   "id": "context-pollution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
@@ -15198,7 +15306,7 @@
   "type": "Concept",
   "quote": "Specialization helps when tool selection degrades",
   "id": "specialization",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
@@ -15207,7 +15315,7 @@
   "type": "Concept",
   "quote": "Context isolation pays when a subtask generates high-volume, mostly irrelevant context",
   "id": "context-isolation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
@@ -15216,7 +15324,7 @@
   "type": "Concept",
   "quote": "The Anthropic guidance adds a concrete failure mode for the verifier: the early victory",
   "id": "early-victory",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
@@ -15225,7 +15333,7 @@
   "type": "Concept",
   "quote": "a blackbox verifier needs only clear success criteria and no implementation history",
   "id": "blackbox-verifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
@@ -15234,7 +15342,7 @@
   "type": "Paper",
   "quote": "The Anthropic guidance adds a concrete failure mode for the verifier: the early victory",
   "id": "anthropic-guidance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
@@ -15243,7 +15351,7 @@
   "type": "Concept",
   "quote": "The shared synthesis is a measurement discipline: measure the single-agent baseline first",
   "id": "measurement-discipline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
@@ -15252,7 +15360,7 @@
   "type": "Concept",
   "quote": "a blackbox verifier needs only clear success criteria and no implementation history",
   "id": "clear-success-criteria",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "multi-path-reasoning-extends-chain-of-thought-to-planning",
@@ -28644,6 +28752,105 @@
   "type": "Method",
   "quote": "Agentic Harness Engineering (AHE) creates a closed loop with three observability pillars",
   "id": "agentic-harness-engineering",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
+  "kind": "source-note",
+  "surface": "CUGA",
+  "type": "Tool",
+  "quote": "IBM Research reports how it improved the CUGA open-weight agent on the VAKRA enterprise-agent benchmark",
+  "id": "cuga",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
+  "kind": "source-note",
+  "surface": "VAKRA",
+  "type": "Dataset",
+  "quote": "lifted multihop success from 19% to 52.8% and Tool Selection from 12% to 67.9% on VAKRA test tasks",
+  "id": "vakra",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
+  "kind": "source-note",
+  "surface": "GPT-OSS-120B",
+  "type": "Tool",
+  "quote": "With GPT-OSS-120B held constant, the team changed the harness",
+  "id": "gpt-oss-120b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
+  "kind": "source-note",
+  "surface": "GPT-5.5",
+  "type": "Tool",
+  "quote": "GPT-5.5 with a ReAct agent scored 50.3%, 72.2% and 54.7%",
+  "id": "gpt-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
+  "kind": "source-note",
+  "surface": "ReAct",
+  "type": "Method",
+  "quote": "GPT-5.5 with a ReAct agent scored 50.3%, 72.2% and 54.7% on capabilities 1 to 3",
+  "id": "react",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
+  "kind": "source-note",
+  "surface": "multihop",
+  "type": "Metric",
+  "quote": "CUGA first-run scores were 12% on Tool Selection and 19% on multihop",
+  "id": "multihop",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
+  "kind": "source-note",
+  "surface": "Tool Selection",
+  "type": "Metric",
+  "quote": "CUGA first-run scores were 12% on Tool Selection and 19% on multihop",
+  "id": "tool-selection",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
+  "kind": "source-note",
+  "surface": "cuga-eval",
+  "type": "Tool",
+  "quote": "The core of CUGA contains no VAKRA-specific code, only an open adapter in cuga-eval.",
+  "id": "cuga-eval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
+  "kind": "source-note",
+  "surface": "harness",
+  "type": "Concept",
+  "quote": "An agent is a model plus a harness, and the harness controls what the model sees",
+  "id": "harness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
+  "kind": "source-note",
+  "surface": "native function calling",
+  "type": "Method",
+  "quote": "Native function calling (one real call, examine the result, then pick the next call)",
+  "id": "native-function-calling",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
+  "kind": "source-note",
+  "surface": "final-answer pipeline",
+  "type": "Method",
+  "quote": "a final-answer pipeline (strict output format, deterministic cleanup, retry gates)",
+  "id": "final-answer-pipeline",
   "how": "alias"
  },
  {
@@ -48633,7 +48840,7 @@
   "type": "Method",
   "quote": "context-centric decomposition groups work by what context it requires",
   "id": "context-centric-decomposition",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
@@ -48642,7 +48849,7 @@
   "type": "Method",
   "quote": "Problem-centric decomposition splits work by type of work",
   "id": "problem-centric-decomposition",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
@@ -48651,7 +48858,7 @@
   "type": "Method",
   "quote": "Verification subagents succeed by needing minimal context.",
   "id": "verification-subagents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
@@ -48660,7 +48867,7 @@
   "type": "Concept",
   "quote": "Verification subagents succeed by needing minimal context.",
   "id": "minimal-context",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
@@ -48669,7 +48876,7 @@
   "type": "Concept",
   "quote": "the early-victory failure mode needs concrete criteria, comprehensive checks, negative tests, and explicit do-not-shortcut instructions.",
   "id": "early-victory-failure-mode",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",

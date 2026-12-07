@@ -1,0 +1,159 @@
+{
+ "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "eb21040fe95ae789",
+ "extracted_at": "2026-12-06T20:12:55-05:00",
+ "prompt_tokens": 1627,
+ "completion_tokens": 4653,
+ "reasoning_tokens": 3242,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 133.1,
+ "completion_tokens_all": 4653,
+ "entities": [
+  {
+   "name": "GPT-OSS-120B",
+   "type": "Tool",
+   "quote": "Holding GPT-OSS-120B frozen, the CUGA team moved multihop success from 19% to 52.8% and Tool Selection from 12% to 67.9% on VAKRA"
+  },
+  {
+   "name": "CUGA team",
+   "type": "Organization",
+   "quote": "Holding GPT-OSS-120B frozen, the CUGA team moved multihop success from 19% to 52.8% and Tool Selection from 12% to 67.9% on VAKRA"
+  },
+  {
+   "name": "VAKRA",
+   "type": "Dataset",
+   "quote": "Holding GPT-OSS-120B frozen, the CUGA team moved multihop success from 19% to 52.8% and Tool Selection from 12% to 67.9% on VAKRA"
+  },
+  {
+   "name": "multihop success",
+   "type": "Metric",
+   "quote": "Holding GPT-OSS-120B frozen, the CUGA team moved multihop success from 19% to 52.8% and Tool Selection from 12% to 67.9% on VAKRA"
+  },
+  {
+   "name": "Tool Selection",
+   "type": "Metric",
+   "quote": "Holding GPT-OSS-120B frozen, the CUGA team moved multihop success from 19% to 52.8% and Tool Selection from 12% to 67.9% on VAKRA"
+  },
+  {
+   "name": "harness configuration",
+   "type": "Concept",
+   "quote": "Held-constant model gains from harness configuration, not from model choice"
+  },
+  {
+   "name": "model choice",
+   "type": "Concept",
+   "quote": "Held-constant model gains from harness configuration, not from model choice"
+  },
+  {
+   "name": "native function calling",
+   "type": "Method",
+   "quote": "changing three configuration points: native function calling, a configurable shortlister, and a final-answer pipeline"
+  },
+  {
+   "name": "configurable shortlister",
+   "type": "Method",
+   "quote": "changing three configuration points: native function calling, a configurable shortlister, and a final-answer pipeline"
+  },
+  {
+   "name": "final-answer pipeline",
+   "type": "Method",
+   "quote": "changing three configuration points: native function calling, a configurable shortlister, and a final-answer pipeline"
+  },
+  {
+   "name": "tool surface",
+   "type": "Concept",
+   "quote": "The mechanism is that the tool surface is the agent's expressive layer"
+  },
+  {
+   "name": "harness",
+   "type": "Concept",
+   "quote": "An agent is a model plus a harness"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GPT-OSS-120B",
+   "relation": "evaluated_on",
+   "target": "VAKRA",
+   "quote": "Holding GPT-OSS-120B frozen, the CUGA team moved multihop success from 19% to 52.8% and Tool Selection from 12% to 67.9% on VAKRA",
+   "verifier": "supported",
+   "verifier_reason": "GPT-OSS-120B is held frozen while metrics are reported on VAKRA."
+  },
+  {
+   "source": "GPT-OSS-120B",
+   "relation": "measured_by",
+   "target": "multihop success",
+   "quote": "Holding GPT-OSS-120B frozen, the CUGA team moved multihop success from 19% to 52.8% and Tool Selection from 12% to 67.9% on VAKRA",
+   "verifier": "supported",
+   "verifier_reason": "Multihop success is reported as a score moved for GPT-OSS-120B."
+  },
+  {
+   "source": "GPT-OSS-120B",
+   "relation": "measured_by",
+   "target": "Tool Selection",
+   "quote": "Holding GPT-OSS-120B frozen, the CUGA team moved multihop success from 19% to 52.8% and Tool Selection from 12% to 67.9% on VAKRA",
+   "verifier": "supported",
+   "verifier_reason": "Tool Selection is reported as a score moved for GPT-OSS-120B."
+  },
+  {
+   "source": "CUGA team",
+   "relation": "uses",
+   "target": "native function calling",
+   "quote": "the CUGA team moved multihop success from 19% to 52.8% and Tool Selection from 12% to 67.9% on VAKRA by changing three configuration points: native function calling, a configurable shortlister, and a final-answer pipeline",
+   "verifier": "supported",
+   "verifier_reason": "Native function calling is listed among configuration points changed.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CUGA team",
+   "relation": "uses",
+   "target": "configurable shortlister",
+   "quote": "the CUGA team moved multihop success from 19% to 52.8% and Tool Selection from 12% to 67.9% on VAKRA by changing three configuration points: native function calling, a configurable shortlister, and a final-answer pipeline",
+   "verifier": "supported",
+   "verifier_reason": "Configurable shortlister is listed among configuration points changed.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CUGA team",
+   "relation": "uses",
+   "target": "final-answer pipeline",
+   "quote": "the CUGA team moved multihop success from 19% to 52.8% and Tool Selection from 12% to 67.9% on VAKRA by changing three configuration points: native function calling, a configurable shortlister, and a final-answer pipeline",
+   "verifier": "supported",
+   "verifier_reason": "Final-answer pipeline is listed among configuration points changed.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "harness configuration",
+   "relation": "contrasts_with",
+   "target": "model choice",
+   "quote": "Held-constant model gains from harness configuration, not from model choice",
+   "verifier": "supported",
+   "verifier_reason": "Harness configuration is set against model choice as the source of gains."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "CUGA team",
+   "relation": "evaluated_on",
+   "target": "VAKRA",
+   "quote": "the CUGA team moved multihop success from 19% to 52.8% and Tool Selection from 12% to 67.9% on VAKRA",
+   "verifier": "co_mention",
+   "verifier_reason": "VAKRA is where metrics are reported, not where the CUGA team is tested."
+  }
+ ]
+}
