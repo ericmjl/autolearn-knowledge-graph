@@ -20272,6 +20272,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh.md"
+    },
+    {
+      "id": "raw-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+      "type": "RawArticle",
+      "label": "Why Your Multi-Agent AI System Keeps Failing (And What the Research Actually Says) \u2014 Mark Laursen",
+      "title": "Why Your Multi-Agent AI System Keeps Failing (And What the Research Actually Says) \u2014 Mark Laursen",
+      "url": "https://marklaursen.com/blog/why-your-multi-agent-ai-system-keeps-failing",
+      "hash_sha256": "f3103cdb8f97bef0",
+      "fetched_at": "2026-12-07T20:02:32Z",
+      "fetch_status": "ok",
+      "domain": "marklaursen.com",
+      "path": "raw/why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark.md",
+      "created_at": "2026-12-07T20:10:46Z"
+    },
+    {
+      "id": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+      "type": "SourceNote",
+      "label": "Notes on: Why Your Multi-Agent AI System Keeps Failing (And What the Research Actually Says) \u2014 Mark Laursen",
+      "title": "Notes on: Why Your Multi-Agent AI System Keeps Failing (And What the Research Actually Says) \u2014 Mark Laursen",
+      "raw": "why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+      "url": "https://marklaursen.com/blog/why-your-multi-agent-ai-system-keeps-failing",
+      "created_at": "2026-12-07T20:03:10Z",
+      "updated_at": "2026-12-07T20:03:10Z",
+      "path": "source-notes/notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark.md"
+    },
+    {
+      "id": "coordination-pays-only-below-the-45-saturation-line",
+      "type": "EvergreenNote",
+      "label": "Coordination pays only below the 45% saturation line",
+      "title": "Coordination pays only below the 45% saturation line",
+      "slug": "coordination-pays-only-below-the-45-saturation-line",
+      "inputs": [
+        "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+        "task-properties-not-agent-count-decide-when-multi-agent-complexity-pays"
+      ],
+      "provenance_urls": [
+        "https://marklaursen.com/blog/why-your-multi-agent-ai-system-keeps-failing",
+        "https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://arxiv.org/abs/2407.01502",
+        "https://www.media.mit.edu/publications/capable-language-models-can-outgrow-the-benefits-of-collaboration/"
+      ],
+      "created_at": "2026-12-07T20:09:44Z",
+      "updated_at": "2026-12-07T20:09:44Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/coordination-pays-only-below-the-45-saturation-line.md"
     }
   ],
   "edges": [
@@ -29637,6 +29685,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -31333,6 +31395,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+      "target": "raw-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-wider-or-deeper-scaling-llm-inference-time-compute-with-adaptive-branching-tree-search",
       "target": "raw-wider-or-deeper-scaling-llm-inference-time-compute-with-adaptive-branching-tree-search"
     },
@@ -32535,6 +32602,16 @@
       "type": "SYNTHESIZES",
       "source": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
       "target": "the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "coordination-pays-only-below-the-45-saturation-line",
+      "target": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "coordination-pays-only-below-the-45-saturation-line",
+      "target": "task-properties-not-agent-count-decide-when-multi-agent-complexity-pays"
     },
     {
       "type": "SYNTHESIZES",
@@ -36528,15 +36605,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
-      "target": "eval-set",
+      "source": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+      "target": "multi-agent-coordination",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",
-      "target": "eval-set",
+      "source": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+      "target": "agent-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "coordination-pays-only-below-the-45-saturation-line",
+      "target": "single-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
