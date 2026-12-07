@@ -19626,6 +19626,30 @@
       "created_at": "2026-12-07T07:01:33Z",
       "updated_at": "2026-12-07T07:01:33Z",
       "path": "source-notes/notes-on-closing-the-loop-production-drift-detection-for-llm-evals.md"
+    },
+    {
+      "id": "raw-dataset-freshness-monitoring-in-the-federal-regulatory-data-hub",
+      "type": "RawArticle",
+      "label": "Dataset freshness monitoring in the Federal Regulatory Data Hub",
+      "title": "Dataset freshness monitoring in the Federal Regulatory Data Hub",
+      "url": "https://morvs.ai/writing/regulatory-staleness-monitoring/",
+      "hash_sha256": "f92c3a1b20a101fb",
+      "fetched_at": "2026-12-07T08:01:32Z",
+      "fetch_status": "ok",
+      "domain": "morvs.ai",
+      "path": "raw/dataset-freshness-monitoring-in-the-federal-regulatory-data-hub.md",
+      "created_at": "2026-12-07T08:02:10Z"
+    },
+    {
+      "id": "notes-on-dataset-freshness-monitoring-in-the-federal-regulatory-data-hub",
+      "type": "SourceNote",
+      "label": "Notes on: Dataset freshness monitoring in the Federal Regulatory Data Hub",
+      "title": "Notes on: Dataset freshness monitoring in the Federal Regulatory Data Hub",
+      "raw": "dataset-freshness-monitoring-in-the-federal-regulatory-data-hub",
+      "url": "https://morvs.ai/writing/regulatory-staleness-monitoring/",
+      "created_at": "2026-12-07T08:01:56Z",
+      "updated_at": "2026-12-07T08:01:56Z",
+      "path": "source-notes/notes-on-dataset-freshness-monitoring-in-the-federal-regulatory-data-hub.md"
     }
   ],
   "edges": [
@@ -28915,6 +28939,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-dat-dynamic-alpha-tuning-for-hybrid-retrieval-in-retrieval-augmented-generation",
       "target": "raw-dat-dynamic-alpha-tuning-for-hybrid-retrieval-in-retrieval-augmented-generation"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-dataset-freshness-monitoring-in-the-federal-regulatory-data-hub",
+      "target": "raw-dataset-freshness-monitoring-in-the-federal-regulatory-data-hub"
     },
     {
       "type": "SUMMARIZES",
