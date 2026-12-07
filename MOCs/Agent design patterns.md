@@ -45,6 +45,7 @@
 - [[notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani|The Bottleneck Moved. Most Teams Have Not. | Karim Bhalwani]]
 - [[notes-on-multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy|Multi-Hop RAG: When Decomposing Questions Beats Retrieving Once · Groundy]]
 - [[notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work|Building a pi-agent for Long-Horizon Tasks: Patterns That Actually Work]]
+- [[notes-on-when-to-use-multi-agent-systems-and-when-not-to|When to use multi-agent systems (and when not to)]]
 
 ## Notes
 
@@ -72,6 +73,7 @@
 - [[focused-agents-hold-together-through-artifacts-not-prose|Focused agents hold together through artifacts, not prose]]
 - [[multi-agent-graphs-bottleneck-at-coordination-not-at-decomposition|Multi-agent graphs bottleneck at coordination, not at decomposition]]
 - [[asi-dimension-weights-must-be-tuned-per-system-not-treated-as-a-universal-score|ASI dimension weights must be tuned per system, not treated as a universal score]]
+- [[multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single|Multi-agent wins when context pollution, parallelism, or specialization constrains a single agent]]
 
 ## Open questions
 

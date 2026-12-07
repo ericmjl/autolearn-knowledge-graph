@@ -19270,6 +19270,73 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range.md"
+    },
+    {
+      "id": "tool-selection",
+      "type": "Concept",
+      "label": "Tool Selection",
+      "created_at": "2026-12-07T00:05:55.486586Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "focused-agents-outperform-tool-heavy-monoliths",
+        "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+        "notes-on-introducing-advanced-tool-use-for-claude",
+        "notes-on-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision",
+        "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+        "sufficiency-gates-bound-multi-hop-retrieval-loops",
+        "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation",
+        "tool-evaluation-must-measure-more-than-accuracy"
+      ]
+    },
+    {
+      "id": "raw-when-to-use-multi-agent-systems-and-when-not-to",
+      "type": "RawArticle",
+      "label": "When to use multi-agent systems (and when not to)",
+      "title": "When to use multi-agent systems (and when not to)",
+      "url": "https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them",
+      "hash_sha256": "4c5e3ce528336bf0",
+      "fetched_at": "2026-12-07T00:01:38Z",
+      "fetch_status": "ok",
+      "domain": "claude.com",
+      "path": "raw/when-to-use-multi-agent-systems-and-when-not-to.md",
+      "created_at": "2026-12-07T00:05:55Z"
+    },
+    {
+      "id": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+      "type": "SourceNote",
+      "label": "Notes on: When to use multi-agent systems (and when not to)",
+      "title": "Notes on: When to use multi-agent systems (and when not to)",
+      "raw": "when-to-use-multi-agent-systems-and-when-not-to",
+      "url": "https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them",
+      "created_at": "2026-12-07T00:02:17Z",
+      "updated_at": "2026-12-07T00:02:17Z",
+      "path": "source-notes/notes-on-when-to-use-multi-agent-systems-and-when-not-to.md"
+    },
+    {
+      "id": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+      "type": "EvergreenNote",
+      "label": "Multi-agent wins when context pollution, parallelism, or specialization constrains a single agent",
+      "title": "Multi-agent wins when context pollution, parallelism, or specialization constrains a single agent",
+      "slug": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+      "inputs": [
+        "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+        "single-agent-reasoning-wins-on-matched-budgets-until-context-degrades"
+      ],
+      "provenance_urls": [
+        "https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them",
+        "https://arxiv.org/html/2604.02460v1",
+        "https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://arxiv.org/abs/2407.01502",
+        "https://www.media.mit.edu/publications/capable-language-models-can-outgrow-the-benefits-of-collaboration/"
+      ],
+      "created_at": "2026-12-07T00:04:53Z",
+      "updated_at": "2026-12-07T00:04:53Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single.md"
     }
   ],
   "edges": [
@@ -27886,6 +27953,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+      "target": "evolved-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -29449,6 +29537,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-when-the-ai-agent-can-edit-the-evidence-workos",
       "target": "raw-when-the-ai-agent-can-edit-the-evidence-workos"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+      "target": "raw-when-to-use-multi-agent-systems-and-when-not-to"
     },
     {
       "type": "SUMMARIZES",
@@ -32319,6 +32412,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+      "target": "notes-on-when-to-use-multi-agent-systems-and-when-not-to"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+      "target": "single-agent-reasoning-wins-on-matched-budgets-until-context-degrades"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "multi-path-reasoning-extends-chain-of-thought-to-planning",
       "target": "notes-on-chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al"
     },
@@ -34497,22 +34600,127 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
-      "target": "harness-evolution",
+      "source": "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
+      "target": "tool-selection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
-      "target": "harness-evolution",
+      "source": "notes-on-introducing-advanced-tool-use-for-claude",
+      "target": "tool-selection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
-      "target": "evolved-harness",
+      "source": "notes-on-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
+      "target": "parallelization",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agent-observability-is-a-lifecycle-not-a-dashboard",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "focused-agents-outperform-tool-heavy-monoliths",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "held-out-tool-tests-not-end-to-end-scores-prove-tool-selection-quality",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+      "target": "parallelization",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sufficiency-gates-bound-multi-hop-retrieval-loops",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-evaluation-must-measure-more-than-accuracy",
+      "target": "tool-selection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
