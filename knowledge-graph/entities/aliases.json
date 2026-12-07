@@ -28143,6 +28143,120 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "corpus-growth": {
+   "name": "Corpus growth",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fused-retriever": {
+   "name": "fused retriever",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "abstention-thresholds": {
+   "name": "abstention thresholds",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "slice-level-recall-gates": {
+   "name": "slice-level recall gates",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "citation-precision": {
+   "name": "citation precision",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "abstention-accuracy": {
+   "name": "abstention accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "labeled-slice-set": {
+   "name": "labeled slice set",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bulk-imports": {
+   "name": "bulk imports",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fused-stack": {
+   "name": "fused stack",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "berktug-berke-ates": {
+   "name": "Berktug Berke Ates",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "labeled-datasets": {
+   "name": "labeled datasets",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-conditioned-recall": {
+   "name": "task-conditioned recall",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "average-similarity": {
+   "name": "average similarity",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "online-metrics": {
+   "name": "online metrics",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "replay-harnesses": {
+   "name": "replay harnesses",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retrieval-traces": {
+   "name": "retrieval traces",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "regenerate-rate": {
+   "name": "regenerate rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fallback-to-search": {
+   "name": "fallback to search",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "corpus-size": {
+   "name": "corpus size",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -39838,6 +39952,56 @@
    "string": 0.829,
    "cosine": 0.893,
    "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "abstention thresholds",
+   "b": "Static thresholds",
+   "b_id": "static-thresholds",
+   "string": 0.778,
+   "cosine": 0.767,
+   "note": "corpus-growth-re-gates-a-fused-retriever",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "abstention accuracy",
+   "b": "attribution accuracy",
+   "b_id": "attribution-accuracy",
+   "string": 0.769,
+   "cosine": 0.789,
+   "note": "corpus-growth-re-gates-a-fused-retriever",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "labeled datasets",
+   "b": "labeled data",
+   "b_id": "labeled-data",
+   "string": 0.889,
+   "cosine": 0.89,
+   "note": "notes-on-measuring-retrieval-quality-without-vanity-metrics",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "online metrics",
+   "b": "naive metric",
+   "b_id": "naive-metric",
+   "string": 0.8,
+   "cosine": 0.725,
+   "note": "notes-on-measuring-retrieval-quality-without-vanity-metrics",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "retrieval traces",
+   "b": "retrieval stack",
+   "b_id": "retrieval-stack",
+   "string": 0.867,
+   "cosine": 0.832,
+   "note": "notes-on-measuring-retrieval-quality-without-vanity-metrics",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

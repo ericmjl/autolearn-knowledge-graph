@@ -1,0 +1,30 @@
+{
+ "note": "corpus-growth-re-gates-a-fused-retriever",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 908,
+ "completion_tokens": 604,
+ "reasoning_tokens": 499,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.1,
+ "completion_tokens_all": 604,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "fused retriever",
+   "relation": "uses",
+   "target": "abstention thresholds",
+   "verdict": "co_mention",
+   "reason": "Quote only possessively mentions the retriever's thresholds; no active use asserted."
+  },
+  {
+   "id": 1,
+   "source": "fused retriever",
+   "relation": "uses",
+   "target": "slice-level recall gates",
+   "verdict": "co_mention",
+   "reason": "Quote only possessively mentions the retriever's recall gates; no active use asserted."
+  }
+ ]
+}

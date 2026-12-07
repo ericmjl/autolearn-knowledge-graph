@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-measuring-retrieval-quality-without-vanity-metrics",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1073,
+ "completion_tokens": 845,
+ "reasoning_tokens": 643,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.0,
+ "completion_tokens_all": 845,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Berktug Berke Ates",
+   "relation": "uses",
+   "target": "labeled datasets",
+   "verdict": "co_mention",
+   "reason": "Quote argues for labeled datasets, not that Ates uses them."
+  },
+  {
+   "id": 1,
+   "source": "cosine similarity",
+   "relation": "contrasts_with",
+   "target": "abstention",
+   "verdict": "supported",
+   "reason": "Quote contrasts abstention handling with cosine similarity."
+  },
+  {
+   "id": 2,
+   "source": "task-conditioned recall",
+   "relation": "improves_on",
+   "target": "average similarity",
+   "verdict": "supported",
+   "reason": "Quote prefers task-conditioned recall over average similarity."
+  },
+  {
+   "id": 3,
+   "source": "replay harnesses",
+   "relation": "uses",
+   "target": "retrieval traces",
+   "verdict": "co_mention",
+   "reason": "Both appear, but no explicit use by replay harnesses."
+  },
+  {
+   "id": 4,
+   "source": "Berktug Berke Ates",
+   "relation": "uses",
+   "target": "abstention",
+   "verdict": "co_mention",
+   "reason": "Quote argues for abstention handling, not that Ates uses it."
+  }
+ ]
+}

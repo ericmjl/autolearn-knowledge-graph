@@ -1,0 +1,104 @@
+{
+ "note": "corpus-growth-re-gates-a-fused-retriever",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "50909d627e22f8d3",
+ "extracted_at": "2026-12-07T08:11:36-05:00",
+ "prompt_tokens": 1271,
+ "completion_tokens": 4008,
+ "reasoning_tokens": 3255,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 190.9,
+ "completion_tokens_all": 4008,
+ "entities": [
+  {
+   "name": "Corpus growth",
+   "type": "Concept",
+   "quote": "Corpus growth invalidates a fused retriever's abstention thresholds and its slice-level recall gates."
+  },
+  {
+   "name": "fused retriever",
+   "type": "Tool",
+   "quote": "Corpus growth invalidates a fused retriever's abstention thresholds and its slice-level recall gates."
+  },
+  {
+   "name": "abstention thresholds",
+   "type": "Concept",
+   "quote": "Corpus growth invalidates a fused retriever's abstention thresholds and its slice-level recall gates."
+  },
+  {
+   "name": "slice-level recall gates",
+   "type": "Concept",
+   "quote": "Corpus growth invalidates a fused retriever's abstention thresholds and its slice-level recall gates."
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "recall, citation precision, and abstention accuracy should gate merges against a frozen baseline"
+  },
+  {
+   "name": "citation precision",
+   "type": "Metric",
+   "quote": "recall, citation precision, and abstention accuracy should gate merges against a frozen baseline"
+  },
+  {
+   "name": "abstention accuracy",
+   "type": "Metric",
+   "quote": "recall, citation precision, and abstention accuracy should gate merges against a frozen baseline"
+  },
+  {
+   "name": "frozen baseline",
+   "type": "Concept",
+   "quote": "recall, citation precision, and abstention accuracy should gate merges against a frozen baseline"
+  },
+  {
+   "name": "labeled slice set",
+   "type": "Dataset",
+   "quote": "Re-run the labeled slice set after bulk imports and after chunking or embedding changes"
+  },
+  {
+   "name": "bulk imports",
+   "type": "Concept",
+   "quote": "Re-run the labeled slice set after bulk imports and after chunking or embedding changes"
+  },
+  {
+   "name": "per-query retrieval",
+   "type": "Method",
+   "quote": "the crossover where the wiki yields to per-query retrieval is a property of the fused stack"
+  },
+  {
+   "name": "fused stack",
+   "type": "Concept",
+   "quote": "the crossover where the wiki yields to per-query retrieval is a property of the fused stack"
+  }
+ ],
+ "relations": [],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "fused retriever",
+   "relation": "uses",
+   "target": "abstention thresholds",
+   "quote": "Corpus growth invalidates a fused retriever's abstention thresholds and its slice-level recall gates.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only possessively mentions the retriever's thresholds; no active use asserted."
+  },
+  {
+   "source": "fused retriever",
+   "relation": "uses",
+   "target": "slice-level recall gates",
+   "quote": "Corpus growth invalidates a fused retriever's abstention thresholds and its slice-level recall gates.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only possessively mentions the retriever's recall gates; no active use asserted."
+  }
+ ]
+}

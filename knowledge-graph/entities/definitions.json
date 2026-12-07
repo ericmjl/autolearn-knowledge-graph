@@ -940,21 +940,37 @@
    "verifier_reason": "Passage says the semantic judge must emit structured output with an explicit abstain state."
   },
   "abstention": {
-   "evidence_quote": "confidence is a routing decision among response, clarification, review, and abstention",
-   "generated_at": "2026-12-05T09:20:06-05:00",
-   "input_hash": "4a2b8056c29c09ad",
+   "evidence_quote": "questions whose correct behavior is abstention",
+   "generated_at": "2026-12-07T08:30:02-05:00",
+   "input_hash": "c24a23d467874aac",
    "model": "inkling-2-mini",
    "name": "abstention",
    "prompt_version": "d4",
    "source_notes": [
     "high-abstention-means-the-holdout-is-not-certifying-the-judge",
     "notes-on-deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context",
-    "notes-on-llm-confidence-scoring-and-abstention-a-practical-guide"
+    "notes-on-llm-confidence-scoring-and-abstention-a-practical-guide",
+    "notes-on-measuring-retrieval-quality-without-vanity-metrics"
    ],
-   "text": "Abstention is the decision not to answer, one of the routing outcomes alongside response, clarification and review; in RAG, adding context reduces abstention and increases hallucination.",
+   "text": "Abstention is the decision to not answer or not retrieve, used as the correct behavior for insufficient-context questions and as a gate for releases.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state abstention is a routing outcome alongside response, clarification and review, and that RAG reduces abstention while increasing hallucination."
+   "verifier_reason": "Passages describe abstention as correct behavior for insufficient-context questions and as a release gate."
+  },
+  "abstention-accuracy": {
+   "evidence_quote": "recall, citation precision, and abstention accuracy should gate merges against a frozen baseline",
+   "generated_at": "2026-12-07T08:30:33-05:00",
+   "input_hash": "5ff2edc326d326c7",
+   "model": "inkling-2-mini",
+   "name": "abstention accuracy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "corpus-growth-re-gates-a-fused-retriever"
+   ],
+   "text": "Abstention accuracy is a metric used to gate merges against a frozen baseline, alongside recall and citation precision, and is reported by tenant, language, content type and risk tier.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says recall, citation precision, and abstention accuracy should gate merges against a frozen baseline, slice-reported by tenant, language, content type, and risk tier."
   },
   "abstention-errors": {
    "evidence_quote": "abstention errors must be reported in both directions",
@@ -985,6 +1001,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage calls abstention share the canary for missing evidence/inputs and the falsifier of the holdout's claim."
+  },
+  "abstention-thresholds": {
+   "evidence_quote": "Corpus growth invalidates a fused retriever's abstention thresholds",
+   "generated_at": "2026-12-07T08:30:33-05:00",
+   "input_hash": "6af8dcf5f604e3e5",
+   "model": "inkling-2-mini",
+   "name": "abstention thresholds",
+   "prompt_version": "d4",
+   "source_notes": [
+    "corpus-growth-re-gates-a-fused-retriever"
+   ],
+   "text": "Abstention thresholds are the thresholds a fused retriever relies on to abstain; corpus growth can invalidate them, so a threshold tuned at 500 documents may over-retrieve at 50,000.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says corpus growth invalidates a fused retriever's abstention thresholds; a threshold tuned at 500 documents may over-retrieve at 50,000."
   },
   "abstention-with-no-recovery": {
    "generated_at": "2026-12-05T09:25:30-05:00",
@@ -5830,6 +5861,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes average relevance falling over days while quality holds, as a pre-quality-drift signal."
   },
+  "average-similarity": {
+   "evidence_quote": "prefer task-conditioned recall on labeled intents over average similarity when stakeholders want one number",
+   "generated_at": "2026-12-07T08:30:33-05:00",
+   "input_hash": "12f4e93c0b55ed07",
+   "model": "inkling-2-mini",
+   "name": "average similarity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-measuring-retrieval-quality-without-vanity-metrics"
+   ],
+   "text": "Average similarity is the one-number similarity measure that stakeholders should prefer task-conditioned recall on labeled intents over.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says stakeholders wanting one number should prefer task-conditioned recall on labeled intents over average similarity."
+  },
   "average-success": {
    "generated_at": "2026-12-05T22:26:18-05:00",
    "input_hash": "198ed4765cd7f16a",
@@ -6685,6 +6731,22 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage reports Ignore-Attack-Instruction degrades it from 97% to 4%; metric type is permitted by entity type."
+  },
+  "berktug-berke-ates": {
+   "candidate": "Berktug Berke Ates is a person who argues that retrieval quality should be measured against product promises with labeled datasets and abstention handling, not against cosine similarity.",
+   "evidence_quote": "Berktug Berke Ates argues that retrieval quality should be measured against product promises with labeled datasets and abstention handling, not against cosine similarity.",
+   "generated_at": "2026-12-07T08:31:00-05:00",
+   "input_hash": "5c2c75386ef4de8a",
+   "model": "inkling-2-mini",
+   "name": "Berktug Berke Ates",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-measuring-retrieval-quality-without-vanity-metrics"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage only reports his argument about measuring retrieval quality, not what kind of person/entity he is."
   },
   "berry-mingus": {
    "candidate": "Berry Mingus is a person who argues for routing decomposition by question structure: single-hop lookups go direct, comparisons go parallel, chained questions go sequential, and suspect decomposition falls back to direct retrieval.",
@@ -7947,6 +8009,20 @@
    ],
    "text": "",
    "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "bulk-imports": {
+   "generated_at": "2026-12-07T08:31:00-05:00",
+   "input_hash": "b6cd58be4ba030f3",
+   "model": "inkling-2-mini",
+   "name": "bulk imports",
+   "prompt_version": "d4",
+   "source_notes": [
+    "corpus-growth-re-gates-a-fused-retriever"
+   ],
+   "text": "",
+   "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -9871,6 +9947,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define citation drift as a claim no longer matching its cited source after rewrite, with citation still looking in place."
+  },
+  "citation-precision": {
+   "evidence_quote": "recall, citation precision, and abstention accuracy should gate merges against a frozen baseline",
+   "generated_at": "2026-12-07T08:31:00-05:00",
+   "input_hash": "3e0bc68f34b6b842",
+   "model": "inkling-2-mini",
+   "name": "citation precision",
+   "prompt_version": "d4",
+   "source_notes": [
+    "corpus-growth-re-gates-a-fused-retriever"
+   ],
+   "text": "Citation precision is a metric that, with recall and abstention accuracy, should gate merges against a frozen baseline.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage supports it as a metric used alongside recall and abstention accuracy to gate merges against a frozen baseline."
   },
   "citation-verification": {
    "generated_at": "2026-12-04T18:27:04-05:00",
@@ -14173,6 +14264,36 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "corpus-growth": {
+   "evidence_quote": "Corpus growth invalidates a fused retriever's abstention thresholds and its slice-level recall gates.",
+   "generated_at": "2026-12-07T08:31:00-05:00",
+   "input_hash": "c1c46e44c3502bc0",
+   "model": "inkling-2-mini",
+   "name": "Corpus growth",
+   "prompt_version": "d4",
+   "source_notes": [
+    "corpus-growth-re-gates-a-fused-retriever"
+   ],
+   "text": "Corpus growth is a condition that invalidates a fused retriever's abstention thresholds and slice-level recall gates by shifting the score distribution and the reference set of must-find documents.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states corpus growth invalidates abstention thresholds and slice-level recall gates via score-distribution shift and reference-set move."
+  },
+  "corpus-size": {
+   "evidence_quote": "thresholds must be re-evaluated when corpus size grows",
+   "generated_at": "2026-12-07T08:31:27-05:00",
+   "input_hash": "65b1d5ca6a1853a8",
+   "model": "inkling-2-mini",
+   "name": "corpus size",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-measuring-retrieval-quality-without-vanity-metrics"
+   ],
+   "text": "Corpus size is the amount of content in a retrieval index; as it grows, abstention thresholds must be re-evaluated.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties corpus size growth to re-evaluation of abstention thresholds and small/bulk-import indexes."
+  },
   "corpus-stratification": {
    "evidence_quote": "compile stable structural knowledge like architecture conventions and decision records, retrieve raw for authoritative documents like contracts and incident reports",
    "generated_at": "2026-12-05T18:27:34-05:00",
@@ -14286,20 +14407,21 @@
    "verifier_reason": "Passages define CORTEX as a post-hoc token-level hallucination detection method for RAG using paired internal-representation deltas."
   },
   "cosine-similarity": {
-   "evidence_quote": "Semantic similarity uses cosine similarity between embeddings of context and answer (1 minus the similarity as the hallucination score).",
-   "generated_at": "2026-12-06T01:22:21-05:00",
-   "input_hash": "f5b7cc4960d6b17e",
+   "evidence_quote": "Cosine similarity tells you the index retrieved something nearby in vector space",
+   "generated_at": "2026-12-07T08:30:02-05:00",
+   "input_hash": "e2b0d34f29029370",
    "model": "inkling-2-mini",
    "name": "cosine similarity",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-detect-hallucinations-for-rag-based-systems-amazon-web-services",
+    "notes-on-measuring-retrieval-quality-without-vanity-metrics",
     "the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal"
    ],
-   "text": "Cosine similarity is a metric used to score similarity between embeddings, such as context and answer for hallucination scoring and question and needle for measuring degradation.",
+   "text": "Cosine similarity is a metric that measures how close two embeddings are in vector space, used for hallucination scoring and to gauge question-needle alignment.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages describe cosine similarity scoring context/answer embeddings for hallucination and question/needle embeddings for degradation."
+   "verifier_reason": "Passages describe cosine similarity between embeddings, used for hallucination scoring and question-needle alignment."
   },
   "cost": {
    "evidence_quote": "dollar cost relative to accuracy is the construct that matters",
@@ -22280,6 +22402,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage says models distinguish the real trigger from fake triggers in multiple-choice settings, implying fake triggers are distractors there."
   },
+  "fallback-to-search": {
+   "generated_at": "2026-12-07T08:31:27-05:00",
+   "input_hash": "7325b01972a17c09",
+   "model": "inkling-2-mini",
+   "name": "fallback to search",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-measuring-retrieval-quality-without-vanity-metrics"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "false-accepts": {
    "evidence_quote": "with false accepts and false rejects tracked separately",
    "generated_at": "2026-12-05T22:28:08-05:00",
@@ -24739,18 +24875,19 @@
   },
   "frozen-baseline": {
    "evidence_quote": "stratified sampling of live traffic scored against a frozen baseline",
-   "generated_at": "2026-12-07T02:27:14-05:00",
-   "input_hash": "b4bb375ebaf9dd42",
+   "generated_at": "2026-12-07T08:30:02-05:00",
+   "input_hash": "e944118f8d8fc6b2",
    "model": "inkling-2-mini",
    "name": "frozen baseline",
    "prompt_version": "d4",
    "source_notes": [
+    "corpus-growth-re-gates-a-fused-retriever",
     "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest"
    ],
-   "text": "A frozen baseline is the reference against which stratified samples of live traffic are scored.",
+   "text": "A frozen baseline is a fixed reference set against which live traffic or merges are scored, used to detect drift and regressions.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passage says stratified live-traffic sampling is scored against a frozen baseline."
+   "verifier_reason": "Passages describe live traffic and merges scored against a frozen baseline to detect regressions and drift."
   },
   "frozen-calibration-set": {
    "evidence_quote": "Label a frozen calibration set of agent transcripts with the same rubric CI will use",
@@ -25188,6 +25325,37 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states HaluGate reuses function-calling tool results as ground truth instead of calling another LLM as a judge."
+  },
+  "fused-retriever": {
+   "evidence_quote": "Corpus growth invalidates a fused retriever's abstention thresholds and its slice-level recall gates.",
+   "generated_at": "2026-12-07T08:31:27-05:00",
+   "input_hash": "88eea1581492d7e2",
+   "model": "inkling-2-mini",
+   "name": "fused retriever",
+   "prompt_version": "d4",
+   "source_notes": [
+    "corpus-growth-re-gates-a-fused-retriever"
+   ],
+   "text": "A fused retriever is a retrieval tool whose abstention thresholds and slice-level recall gates are invalidated when the corpus grows.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states corpus growth invalidates its abstention thresholds and slice-level recall gates."
+  },
+  "fused-stack": {
+   "candidate": "The fused stack is the combined wiki and per-query retrieval setup whose crossover point, where the wiki yields to per-query retrieval, is a property of the stack rather than a token count.",
+   "evidence_quote": "the crossover where the wiki yields to per-query retrieval is a property of the fused stack",
+   "generated_at": "2026-12-07T08:31:27-05:00",
+   "input_hash": "26062ecc45053f98",
+   "model": "inkling-2-mini",
+   "name": "fused stack",
+   "prompt_version": "d4",
+   "source_notes": [
+    "corpus-growth-re-gates-a-fused-retriever"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passage says the wiki-to-per-query-retrieval crossover is a property of the fused stack, not token count."
   },
   "future-commit-leakage": {
    "evidence_quote": "Future-commit leakage hides reference fixes inside coding-agent benchmarks",
@@ -34316,6 +34484,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states re-calibrating a production judge starts with labeled data, not criteria."
   },
+  "labeled-datasets": {
+   "evidence_quote": "retrieval quality should be measured against product promises with labeled datasets and abstention handling",
+   "generated_at": "2026-12-07T08:31:56-05:00",
+   "input_hash": "03b2b8194230a563",
+   "model": "inkling-2-mini",
+   "name": "labeled datasets",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-measuring-retrieval-quality-without-vanity-metrics"
+   ],
+   "text": "Labeled datasets are used to measure retrieval quality against product promises, together with abstention handling, rather than against cosine similarity.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states labeled datasets are used to measure retrieval quality against product promises with abstention handling, not cosine similarity."
+  },
   "labeled-outcomes": {
    "evidence_quote": "scores must be calibrated against labeled outcomes",
    "generated_at": "2026-12-05T09:31:25-05:00",
@@ -34330,6 +34513,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage states scores must be calibrated against labeled outcomes."
+  },
+  "labeled-slice-set": {
+   "evidence_quote": "Re-run the labeled slice set after bulk imports and after chunking or embedding changes",
+   "generated_at": "2026-12-07T08:31:56-05:00",
+   "input_hash": "972ca701ec6a4c31",
+   "model": "inkling-2-mini",
+   "name": "labeled slice set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "corpus-growth-re-gates-a-fused-retriever"
+   ],
+   "text": "A labeled slice set is a set of labeled slices that is re-run after bulk imports and after chunking or embedding changes to confirm the abstention threshold still holds on the new index.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage says re-run the labeled slice set after bulk imports and chunking/embedding changes to confirm the abstention threshold holds on the new index."
   },
   "langchain": {
    "evidence_quote": "LangChain's checklist for building, running, and shipping agent evals.",
@@ -42567,6 +42765,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says it logs traces/answers, samples, watches drift, captures user signals, catching regressions the golden set misses."
   },
+  "online-metrics": {
+   "evidence_quote": "Online metrics must connect to outcomes.",
+   "generated_at": "2026-12-07T08:31:56-05:00",
+   "input_hash": "684860db5041675e",
+   "model": "inkling-2-mini",
+   "name": "online metrics",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-measuring-retrieval-quality-without-vanity-metrics"
+   ],
+   "text": "Online metrics connect to outcomes by instrumenting whether users complete the job after an AI answer, such as form submission, ticket deflection, checkout continuation, or explicit this-helped tied to the same session.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states online metrics connect to outcomes by instrumenting whether users complete the job after an AI answer, with examples."
+  },
   "online-monitoring": {
    "evidence_quote": "online monitoring on a traffic sample",
    "generated_at": "2026-12-04T17:36:38-05:00",
@@ -45408,19 +45621,21 @@
    "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passage directly states the wiki trades per-query RAG retrieval for a persistent cross-referenced artifact and that models can misread or ignore retrieved context."
   },
   "per-query-retrieval": {
+   "candidate": "Per-query retrieval is the retrieval approach that a compiled, interlinked wiki can beat by avoiding re-derivation and surfacing contradictions; the crossover where the wiki yields to it is a property of the fused stack.",
    "evidence_quote": "a compiled, interlinked wiki beats per-query retrieval by avoiding re-derivation and surfacing contradictions",
-   "generated_at": "2026-12-05T21:32:18-05:00",
-   "input_hash": "80bc5f7fdcc73b02",
+   "generated_at": "2026-12-07T08:30:33-05:00",
+   "input_hash": "6821288815bd34f8",
    "model": "inkling-2-mini",
    "name": "per-query retrieval",
    "prompt_version": "d4",
    "source_notes": [
+    "corpus-growth-re-gates-a-fused-retriever",
     "scale-sets-the-wiki-versus-rag-crossover"
    ],
-   "text": "Per-query retrieval is the retrieval approach that a compiled, interlinked wiki beats by avoiding re-derivation and surfacing contradictions.",
+   "text": "",
    "type": "Concept",
-   "verdict": "supported",
-   "verifier_reason": "Passage says a compiled, interlinked wiki beats per-query retrieval by avoiding re-derivation and surfacing contradictions."
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passages state a compiled wiki beats per-query retrieval by avoiding re-derivation and surfacing contradictions, and that the crossover is a property of the fused stack."
   },
   "per-question-lift": {
    "evidence_quote": "per-question verification lift is brittle even when aggregate recall looks solved",
@@ -51567,24 +51782,25 @@
    "verifier_reason": "Passages define recalibration as re-aligning a judge after model/prompt/product change or drift, with a caveat about in-sample scores."
   },
   "recall": {
-   "evidence_quote": "calibrates LLM judges against human-labeled reference sets with precision, recall, and coverage",
-   "generated_at": "2026-12-07T06:19:01-05:00",
-   "input_hash": "60b4f2537b0736fe",
+   "candidate": "Recall is a metric used to score how much relevant material a system finds or keeps, and it gates merges, calibrates judges, and guides compaction.",
+   "evidence_quote": "recall, citation precision, and abstention accuracy should gate merges against a frozen baseline",
+   "generated_at": "2026-12-07T08:30:02-05:00",
+   "input_hash": "344fbeaf372d26a5",
    "model": "inkling-2-mini",
    "name": "recall",
    "prompt_version": "d4",
    "source_notes": [
     "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+    "corpus-growth-re-gates-a-fused-retriever",
     "judges-need-recalibration-when-their-model-prompt-or-product-changes",
     "notes-on-detect-hallucinations-for-rag-based-systems-amazon-web-services",
     "notes-on-effective-context-engineering-for-ai-agents",
-    "notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents",
-    "notes-on-how-to-build-agent-evals-from-traces"
+    "notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents"
    ],
-   "text": "Recall is a metric used to measure how much relevant signal a judge, detector, or compaction step captures.",
+   "text": "",
    "type": "Metric",
-   "verdict": "supported",
-   "verifier_reason": "Passages use recall as a metric for judges, detectors, and compaction steps (e.g., 92% recall, 0.90 recall, maximize recall)."
+   "verdict": "unsupported",
+   "verifier_reason": "Passages support recall as a scoring metric gating merges and guiding compaction, but never say it calibrates judges."
   },
   "recall-5": {
    "generated_at": "2026-12-06T04:28:20-05:00",
@@ -52055,6 +52271,20 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage reports refusal-detection accuracy values, implying it measures accuracy of refusal detection."
+  },
+  "regenerate-rate": {
+   "generated_at": "2026-12-07T08:31:56-05:00",
+   "input_hash": "d6a349430cf5bc41",
+   "model": "inkling-2-mini",
+   "name": "regenerate rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-measuring-retrieval-quality-without-vanity-metrics"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "regex-or-llm-prompt-scanners": {
    "evidence_quote": "keep PromptGuard 2, Agent Alignment Checks, and CodeShield in the hot path with regex or LLM-prompt scanners",
@@ -52741,6 +52971,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages say validated tool answers are frozen into replay datasets the agent sees during the gate, tied to tool testing before the agent is involved."
+  },
+  "replay-harnesses": {
+   "evidence_quote": "Replay harnesses freeze generation and swap retrieval configs",
+   "generated_at": "2026-12-07T08:32:15-05:00",
+   "input_hash": "0571529097fc5e25",
+   "model": "inkling-2-mini",
+   "name": "replay harnesses",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-measuring-retrieval-quality-without-vanity-metrics"
+   ],
+   "text": "Replay harnesses are a method that freeze generation and swap retrieval configs, isolating retrieval changes from generation.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states they freeze generation and swap retrieval configs, separating retrieval from generation."
   },
   "replay-path": {
    "generated_at": "2026-12-05T19:33:28-05:00",
@@ -53469,6 +53714,21 @@
    "type": "Concept",
    "verdict": "rule_rejected",
    "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passage ties the wiki ceiling to the retrieval stack stacked on the wiki and says hybrid fusion lowers it by carrying exact-entity load."
+  },
+  "retrieval-traces": {
+   "evidence_quote": "retrieval traces (doc IDs, ACL filters, reranker drops)",
+   "generated_at": "2026-12-07T08:32:15-05:00",
+   "input_hash": "2100ce961d3c4e42",
+   "model": "inkling-2-mini",
+   "name": "retrieval traces",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-measuring-retrieval-quality-without-vanity-metrics"
+   ],
+   "text": "Retrieval traces are records of doc IDs, ACL filters and reranker drops that help fix the index instead of the prompt when retrieval misses a doc.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines them as doc IDs, ACL filters and reranker drops that help fix the index when retrieval misses."
   },
   "retry": {
    "evidence_quote": "A statistical trial is a deliberate independent observation; a retry is an operational attempt to complete one.",
@@ -59122,6 +59382,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists slice failure as one of three triggers for judge calibration re-baselining."
   },
+  "slice-level-recall-gates": {
+   "evidence_quote": "Corpus growth invalidates a fused retriever's abstention thresholds and its slice-level recall gates.",
+   "generated_at": "2026-12-07T08:32:15-05:00",
+   "input_hash": "e2fa037207258aab",
+   "model": "inkling-2-mini",
+   "name": "slice-level recall gates",
+   "prompt_version": "d4",
+   "source_notes": [
+    "corpus-growth-re-gates-a-fused-retriever"
+   ],
+   "text": "Slice-level recall gates are slice-specific recall checks for a fused retriever; corpus growth can invalidate them, and an average recall number can hide catastrophic regression in one high-risk slice.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says corpus growth invalidates them and average recall can hide catastrophic regression in a high-risk slice."
+  },
   "sliding-window-policy-packs": {
    "evidence_quote": "sliding-window policy packs that keep per-agent aggregate state to detect exactly this structuring",
    "generated_at": "2026-12-05T18:37:20-05:00",
@@ -63241,6 +63516,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage treats it as a measure lowered by unchecked agent drift, implying how well agents complete tasks."
+  },
+  "task-conditioned-recall": {
+   "evidence_quote": "prefer task-conditioned recall on labeled intents over average similarity when stakeholders want one number",
+   "generated_at": "2026-12-07T08:32:15-05:00",
+   "input_hash": "8532f2e80d11c5eb",
+   "model": "inkling-2-mini",
+   "name": "task-conditioned recall",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-measuring-retrieval-quality-without-vanity-metrics"
+   ],
+   "text": "Task-conditioned recall is a metric on labeled intents, preferred over average similarity when stakeholders want one number.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says prefer it on labeled intents over average similarity when stakeholders want one number."
   },
   "task-decomposition": {
    "evidence_quote": "Decomposing a long task into shorter independent segments improves expected completion from p_VL toward p_S",
@@ -70956,5 +71246,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-07T07:37:03-05:00"
+ "updated_at": "2026-12-07T08:32:39-05:00"
 }

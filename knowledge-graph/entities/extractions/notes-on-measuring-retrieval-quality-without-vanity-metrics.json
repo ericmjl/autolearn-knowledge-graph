@@ -1,0 +1,140 @@
+{
+ "note": "notes-on-measuring-retrieval-quality-without-vanity-metrics",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fe8be97cdd923fe5",
+ "extracted_at": "2026-12-07T08:12:55-05:00",
+ "prompt_tokens": 1441,
+ "completion_tokens": 6221,
+ "reasoning_tokens": 5205,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 269.6,
+ "completion_tokens_all": 6221,
+ "entities": [
+  {
+   "name": "Berktug Berke Ates",
+   "type": "Person",
+   "quote": "Berktug Berke Ates argues that retrieval quality should be measured against product promises with labeled datasets and abstention handling, not against cosine similarity."
+  },
+  {
+   "name": "cosine similarity",
+   "type": "Metric",
+   "quote": "Cosine similarity tells you the index retrieved something nearby in vector space; it does not tell whether the chunk contains the fact needed to finish the user job"
+  },
+  {
+   "name": "labeled datasets",
+   "type": "Concept",
+   "quote": "Berktug Berke Ates argues that retrieval quality should be measured against product promises with labeled datasets and abstention handling, not against cosine similarity."
+  },
+  {
+   "name": "abstention",
+   "type": "Concept",
+   "quote": "questions whose correct behavior is abstention"
+  },
+  {
+   "name": "task-conditioned recall",
+   "type": "Metric",
+   "quote": "prefer task-conditioned recall on labeled intents over average similarity when stakeholders want one number"
+  },
+  {
+   "name": "average similarity",
+   "type": "Metric",
+   "quote": "prefer task-conditioned recall on labeled intents over average similarity when stakeholders want one number"
+  },
+  {
+   "name": "online metrics",
+   "type": "Concept",
+   "quote": "Online metrics must connect to outcomes."
+  },
+  {
+   "name": "replay harnesses",
+   "type": "Method",
+   "quote": "Replay harnesses freeze generation and swap retrieval configs"
+  },
+  {
+   "name": "retrieval traces",
+   "type": "Concept",
+   "quote": "retrieval traces (doc IDs, ACL filters, reranker drops)"
+  },
+  {
+   "name": "regenerate rate",
+   "type": "Metric",
+   "quote": "tracked alongside regenerate rate and fallback to search"
+  },
+  {
+   "name": "fallback to search",
+   "type": "Concept",
+   "quote": "tracked alongside regenerate rate and fallback to search"
+  },
+  {
+   "name": "corpus size",
+   "type": "Concept",
+   "quote": "thresholds must be re-evaluated when corpus size grows"
+  }
+ ],
+ "relations": [
+  {
+   "source": "cosine similarity",
+   "relation": "contrasts_with",
+   "target": "abstention",
+   "quote": "Berktug Berke Ates argues that retrieval quality should be measured against product promises with labeled datasets and abstention handling, not against cosine similarity.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts abstention handling with cosine similarity."
+  },
+  {
+   "source": "task-conditioned recall",
+   "relation": "improves_on",
+   "target": "average similarity",
+   "quote": "prefer task-conditioned recall on labeled intents over average similarity when stakeholders want one number",
+   "verifier": "supported",
+   "verifier_reason": "Quote prefers task-conditioned recall over average similarity."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "abstention",
+    "relation": "depends_on",
+    "target": "corpus size",
+    "quote": "Systems that abstained correctly on a small index may over-retrieve after bulk imports; thresholds must be re-evaluated when corpus size grows."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Berktug Berke Ates",
+   "relation": "uses",
+   "target": "labeled datasets",
+   "quote": "Berktug Berke Ates argues that retrieval quality should be measured against product promises with labeled datasets and abstention handling, not against cosine similarity.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote argues for labeled datasets, not that Ates uses them."
+  },
+  {
+   "source": "replay harnesses",
+   "relation": "uses",
+   "target": "retrieval traces",
+   "quote": "Replay harnesses freeze generation and swap retrieval configs, and retrieval traces (doc IDs, ACL filters, reranker drops) make it possible to fix the index instead of the prompt when retrieval missed the doc.",
+   "verifier": "co_mention",
+   "verifier_reason": "Both appear, but no explicit use by replay harnesses."
+  },
+  {
+   "source": "Berktug Berke Ates",
+   "relation": "uses",
+   "target": "abstention",
+   "quote": "Berktug Berke Ates argues that retrieval quality should be measured against product promises with labeled datasets and abstention handling, not against cosine similarity.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote argues for abstention handling, not that Ates uses it."
+  }
+ ]
+}
