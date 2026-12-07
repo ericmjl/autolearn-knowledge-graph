@@ -993,6 +993,13 @@
   "publication": "eugeneyan.com",
   "date": "2026-11-19"
  },
+ "how-reward-hacking-detection-works-in-ari": {
+  "title": "How reward hacking detection works in Ari",
+  "url": "https://www.appliedcompute.com/platform/reward-hacking-detection-in-ari",
+  "authors": "Evan Ellis, Aniruddh Sriram",
+  "publication": "Applied Compute",
+  "date": "2026-10-01"
+ },
  "how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial": {
   "title": "How to align LLM judge with human labels: a hands-on tutorial",
   "url": "https://www.evidentlyai.com/blog/how-to-align-llm-judge-with-human-labels",
