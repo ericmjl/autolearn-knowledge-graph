@@ -1021,6 +1021,13 @@
   "publication": "arXiv",
   "date": "2023-03-30"
  },
+ "how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless": {
+  "title": "How to Detect Evaluation Drift in LLM Test Suites Before Your Scores Become Meaningless",
+  "url": "https://aitestingreviews.com/how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless/",
+  "authors": "Antoine Dubois",
+  "publication": "AI Testing Reviews",
+  "date": "2026-07-07"
+ },
  "how-to-evaluate-an-ai-agent-before-production": {
   "title": "How to evaluate an AI agent before production",
   "url": "https://pimento.cloud/en/blog/ai-agent-evaluation-before-production",
