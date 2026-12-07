@@ -3897,6 +3897,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it freezes inputs, candidate outputs, context, and adjudicated labels, versioned, with old/candidate judges on identical records."
   },
+  "anchor-set-calibration": {
+   "evidence_quote": "Paired with anchor-set calibration and trace visibility, detection splits into two layers",
+   "generated_at": "2026-12-07T06:19:49-05:00",
+   "input_hash": "d2476fdc62a06f20",
+   "model": "inkling-2-mini",
+   "name": "anchor-set calibration",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree"
+   ],
+   "text": "Anchor-set calibration is a calibration approach paired with trace visibility so detection can separate query-level movement from attribution to the judge rather than to traffic.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly pairs anchor-set calibration with trace visibility so detection separates query-level movement from attribution to judge vs traffic."
+  },
   "and-gate": {
    "evidence_quote": "two non-redundant signals in an AND-gate",
    "generated_at": "2026-12-05T18:31:23-05:00",
@@ -5833,18 +5848,20 @@
    "verifier_reason": "Passage says it exercises the admissibility rule against a lying agent, accepting authentic bundle and rejecting tamper classes."
   },
   "b-test": {
-   "generated_at": "2026-12-04T19:31:07-05:00",
-   "input_hash": "435e18fa04169ddd",
+   "evidence_quote": "the A/B test measures downstream business impact on real users",
+   "generated_at": "2026-12-07T06:19:01-05:00",
+   "input_hash": "472c5b3d43c7644b",
    "model": "inkling-2-mini",
    "name": "A/B test",
    "prompt_version": "d4",
    "source_notes": [
-    "golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases"
+    "golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases",
+    "notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each"
    ],
-   "text": "",
+   "text": "An A/B test is a method that measures downstream business impact on real users, used after deployment candidates pass frozen eval sets.",
    "type": "Method",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages state the A/B test measures downstream business impact on real users and runs after deployment candidates pass frozen eval sets."
   },
   "b-testing": {
    "evidence_quote": "A/B testing reserved for significant changes",
@@ -24597,6 +24614,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly describes labeling agent transcripts with CI's rubric and scoring a candidate judge under a fixed protocol."
   },
+  "frozen-calibration-slice": {
+   "evidence_quote": "A frozen calibration slice is the defense against silent judge drift.",
+   "generated_at": "2026-12-07T06:19:28-05:00",
+   "input_hash": "a9957d0b3736f6d7",
+   "model": "inkling-2-mini",
+   "name": "frozen calibration slice",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+    "notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each"
+   ],
+   "text": "A frozen calibration slice is a held-out slice of an eval set, kept for at least two quarters and never added to or tuned against, re-scored with the judge on upgrades or rubric changes to track judge drift.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as a frozen eval-set slice held at least two quarters, never added to or tuned against, re-scored with the judge to track drift."
+  },
   "frozen-canary-set": {
    "evidence_quote": "A fixed set of a few hundred inputs, never updated, re-run on a schedule with pinned questions.",
    "generated_at": "2026-12-05T12:43:43-05:00",
@@ -30088,6 +30121,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe human review of agent work: sampling generated explanations and reviewing every stage."
   },
+  "human-judge-agreement": {
+   "evidence_quote": "a downward trend in monthly human-judge agreement (5-10% of live verdicts re-graded by humans)",
+   "generated_at": "2026-12-07T06:19:49-05:00",
+   "input_hash": "154500fb66f18884",
+   "model": "inkling-2-mini",
+   "name": "human-judge agreement",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree"
+   ],
+   "text": "Human-judge agreement is a metric based on 5-10% of live verdicts re-graded by humans each month, used to spot a broken judge, a shifted task, or an aged-out rubric.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as monthly re-grading of 5-10% of live verdicts by humans, indicating broken judge, shifted task, or aged-out rubric."
+  },
   "human-judgment": {
    "generated_at": "2026-12-06T00:32:44-05:00",
    "input_hash": "8caf4e140010b561",
@@ -30244,6 +30292,22 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage lists it among early-warning trend watchers alongside confidence distribution, judge disagreement and abstention for slow leaks."
+  },
+  "human-panel": {
+   "evidence_quote": "the human panel measures whether humans see a difference on a weekly production sample",
+   "generated_at": "2026-12-07T06:19:28-05:00",
+   "input_hash": "8a1573f9e02010b0",
+   "model": "inkling-2-mini",
+   "name": "human panel",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+    "notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each"
+   ],
+   "text": "A human panel is an eval signal that measures whether humans see a difference on a weekly production sample.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state the human panel is an eval signal measuring whether humans see a difference on a weekly production sample."
   },
   "human-review": {
    "evidence_quote": "High-risk changes, including deleting claims, rewriting canonical pages, changing decision records, and resolving contradictions, should get human review.",
@@ -32811,24 +32875,24 @@
    "verifier_reason": "Passages support shape-not-truth and conventions not expressible, but do not mention date formats, ID conventions, nested structure usage or parameter correlations."
   },
   "judge": {
-   "evidence_quote": "an LLM judge is a measurement instrument, not a reliable oracle",
-   "generated_at": "2026-12-07T05:24:17-05:00",
-   "input_hash": "9fe080195af8435d",
+   "evidence_quote": "with judges calibrated against human labels",
+   "generated_at": "2026-12-07T06:19:01-05:00",
+   "input_hash": "452768c84bcd1104",
    "model": "inkling-2-mini",
    "name": "judge",
    "prompt_version": "d4",
    "source_notes": [
+    "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
     "notes-on-1-introduction",
     "notes-on-analyzing-ai-model-behavior-in-production",
     "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
     "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
-    "notes-on-verification-as-an-architectural-layer-for-llm-agents",
-    "notes-on-who-watches-the-judge-calibrating-llm-as-a-judge"
+    "notes-on-verification-as-an-architectural-layer-for-llm-agents"
    ],
-   "text": "A judge is an evaluator that scores or selects outputs, traces, or candidates, often an LLM, and must be calibrated against human labels and kept calibrated over time.",
+   "text": "A judge is an evaluation component that scores outputs or selects candidates using traces, proxy signals, or rubrics, and is calibrated against human labels.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe judges selecting candidates/scoring outputs and requiring calibration against human labels over time."
+   "verifier_reason": "Passages describe the judge as an evaluation component that scores outputs, selects candidates via traces/proxy signals, runs on rubrics, and is calibrated against human labels."
   },
   "judge-bench": {
    "evidence_quote": "JUDGE-BENCH across 20 NLP tasks and 11 judge models found the highest-valid-response models averaging only modest chance-corrected agreement",
@@ -32952,24 +33016,24 @@
    "verifier_reason": "Passage directly says to measure judge cost per interaction before choosing an eval stack."
   },
   "judge-drift": {
-   "evidence_quote": "Judge drift imitates product drift and needs paired replay.",
-   "generated_at": "2026-12-07T02:25:55-05:00",
-   "input_hash": "57b13d352607137f",
+   "evidence_quote": "a provider model update or a new prompt shifts the judge's scoring behavior before any aggregate metric moves",
+   "generated_at": "2026-12-07T06:19:01-05:00",
+   "input_hash": "3aafdcc01e65ddea",
    "model": "inkling-2-mini",
    "name": "judge drift",
    "prompt_version": "d4",
    "source_notes": [
+    "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
     "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
     "frozen-replay-and-falling-human-agreement-catch-judge-drift-the-score-cannot-see",
     "judge-drift-is-caught-by-strategic-sampling-over-component-level-traces",
     "notes-on-ai-evaluation-drift",
-    "notes-on-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring",
-    "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943"
+    "notes-on-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring"
    ],
-   "text": "Judge drift is a change in a judge's scoring behavior over time, such as after provider updates or prompt changes, that can decouple it from human agreement while aggregate scores look stable.",
+   "text": "Judge drift is a failure mode where a judge's scoring behavior shifts while application behavior stays constant, decoupling scores from human agreement.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe judge drift as scoring-behavior change after provider updates/prompt changes, decoupling from human agreement while aggregate scores look stable."
+   "verifier_reason": "Passages state judge drift is when judge scoring behavior shifts while application behavior stays constant, decoupling scores from human agreement."
   },
   "judge-ensemble": {
    "evidence_quote": "run as a 2-3 judge ensemble drawn from different families for high-stakes calls",
@@ -35978,6 +36042,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly defines bias as labels driving inflation of self-labeled and deflation of other-labeled selections, not output quality."
+  },
+  "llm-judge-golden-set": {
+   "evidence_quote": "The LLM-judge golden set measures improvement on a frozen hand-curated distribution",
+   "generated_at": "2026-12-07T06:19:28-05:00",
+   "input_hash": "782f8c458e0574ad",
+   "model": "inkling-2-mini",
+   "name": "LLM-judge golden set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+    "notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each"
+   ],
+   "text": "The LLM-judge golden set is an eval signal that measures improvement on a frozen hand-curated distribution.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state the LLM-judge golden set is an eval signal measuring improvement on a frozen hand-curated distribution."
   },
   "llm-misalignment-monitor": {
    "evidence_quote": "They train a probe on frozen Kimi K3 activations using the LLM misalignment monitor's labels",
@@ -40356,6 +40436,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage describes 5- or 7-point scales with effort on adjacent-rating boundaries, reducing throughput and consistency."
+  },
+  "multi-signal-eval-system": {
+   "evidence_quote": "A multi-signal eval system is a maintained property of evaluation infrastructure, not of the model or the prompt.",
+   "generated_at": "2026-12-07T06:19:49-05:00",
+   "input_hash": "bc7b094868d23079",
+   "model": "inkling-2-mini",
+   "name": "multi-signal eval system",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each"
+   ],
+   "text": "A multi-signal eval system is a maintained property of evaluation infrastructure that needs explicit contracts, written-down hierarchies, calibration anchors, drift detection, owned escalation paths, and a periodic review cadence.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines it as a maintained property of evaluation infrastructure needing contracts, hierarchies, anchors, drift detection, escalation paths, and review cadence."
   },
   "multi-stage-research-flow": {
    "evidence_quote": "Run a multi-stage research flow: identify the problem and craft a research-plan.md",
@@ -51203,24 +51298,24 @@
    "verifier_reason": "Passages define recalibration as re-aligning a judge after model/prompt/product change or drift, with a caveat about in-sample scores."
   },
   "recall": {
-   "evidence_quote": "Layer 0 uses lightweight activation probes tuned for high recall",
-   "generated_at": "2026-12-05T04:15:40-05:00",
-   "input_hash": "9bea4739666cf0cd",
+   "evidence_quote": "calibrates LLM judges against human-labeled reference sets with precision, recall, and coverage",
+   "generated_at": "2026-12-07T06:19:01-05:00",
+   "input_hash": "60b4f2537b0736fe",
    "model": "inkling-2-mini",
    "name": "recall",
    "prompt_version": "d4",
    "source_notes": [
+    "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
     "judges-need-recalibration-when-their-model-prompt-or-product-changes",
     "notes-on-detect-hallucinations-for-rag-based-systems-amazon-web-services",
     "notes-on-effective-context-engineering-for-ai-agents",
     "notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents",
-    "notes-on-how-to-build-agent-evals-from-traces",
-    "notes-on-how-we-detect-frontier-model-misalignment"
+    "notes-on-how-to-build-agent-evals-from-traces"
    ],
-   "text": "Recall is a metric used to score how much of the relevant cases are caught; it is used for judges, detectors, compaction, localization, and probes, often traded against precision.",
+   "text": "Recall is a metric used to measure how much relevant signal a judge, detector, or compaction step captures.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages report recall for judges, detectors, compaction, localization, and probes, often traded against precision."
+   "verifier_reason": "Passages use recall as a metric for judges, detectors, and compaction steps (e.g., 92% recall, 0.90 recall, maximize recall)."
   },
   "recall-5": {
    "generated_at": "2026-12-06T04:28:20-05:00",
@@ -64054,6 +64149,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says to track thumbs-up rate weekly for a five-percent drop; type metric is consistent."
   },
+  "thumbs-up-telemetry": {
+   "evidence_quote": "thumbs-up telemetry surfaces failures and abuse faster than any other signal",
+   "generated_at": "2026-12-07T06:19:49-05:00",
+   "input_hash": "4e2eb65bd1753b39",
+   "model": "inkling-2-mini",
+   "name": "thumbs-up telemetry",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each"
+   ],
+   "text": "Thumbs-up telemetry is an eval signal that surfaces failures and abuse faster than any other signal.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists it among eval signals and states it surfaces failures and abuse faster than any other signal."
+  },
   "tian-pan": {
    "candidate": "Tian Pan is a person who argues that an LLM product's quality dashboard sags after launch because users adapt, even when prompts, model version and retrieval index are unchanged.",
    "evidence_quote": "Tian Pan argues that an LLM product's quality dashboard sags after launch",
@@ -64085,12 +64195,13 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "tianpan.co": {
-   "generated_at": "2026-12-06T03:31:16-05:00",
-   "input_hash": "0218311ac25e5081",
+   "generated_at": "2026-12-07T06:19:28-05:00",
+   "input_hash": "96dee57d122d5042",
    "model": "inkling-2-mini",
    "name": "TianPan.co",
    "prompt_version": "d4",
    "source_notes": [
+    "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
     "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token"
    ],
    "text": "",
@@ -65414,6 +65525,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states manual trace review and open/axial coding derive a failure taxonomy."
+  },
+  "trace-visibility": {
+   "evidence_quote": "traces surface movement at the query level",
+   "generated_at": "2026-12-07T06:20:08-05:00",
+   "input_hash": "d7811cff251eb55a",
+   "model": "inkling-2-mini",
+   "name": "trace visibility",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree"
+   ],
+   "text": "Trace visibility is the property that lets traces surface movement at the query level, paired with anchor-set calibration so detection can split into two layers.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states trace visibility lets traces surface movement at query level and, paired with anchor-set calibration, splits detection into two layers."
   },
   "trace_level": {
    "evidence_quote": "The evaluator operates at TRACE_LEVEL and evaluates the most recent turn in the conversation",
@@ -69422,6 +69548,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "when-your-evals-disagree": {
+   "generated_at": "2026-12-07T06:20:08-05:00",
+   "input_hash": "2570e7d837aaab35",
+   "model": "inkling-2-mini",
+   "name": "When Your Evals Disagree",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "where-do-deep-research-agents-go-wrong-span-level-error-localization-in-agent-trajectories": {
    "generated_at": "2026-12-05T16:42:45-05:00",
    "input_hash": "55c746f85bc785bc",
@@ -69976,6 +70116,35 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines governance at team scale as superseded_by notes, history/, conflicts/, log.md appends, and weekly sampling/claim verification."
   },
+  "written-down-hierarchies": {
+   "generated_at": "2026-12-07T06:20:08-05:00",
+   "input_hash": "52f1779dcfde8b1c",
+   "model": "inkling-2-mini",
+   "name": "written-down hierarchies",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "written-signal-hierarchy": {
+   "evidence_quote": "A production eval system runs as a written signal hierarchy, not a single dashboard number",
+   "generated_at": "2026-12-07T06:20:08-05:00",
+   "input_hash": "8b3a1620ad4599a2",
+   "model": "inkling-2-mini",
+   "name": "written signal hierarchy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree"
+   ],
+   "text": "A written signal hierarchy is how a production eval system runs, with the LLM-judge golden set, human panel, A/B test, and thumbs-up telemetry each answering a different question on a different cadence, plus a written rule for which one wins under which conditions.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as how a production eval system runs, with four signals on different cadences and a written rule for which wins."
+  },
   "wrong-answer-key": {
    "evidence_quote": "A wrong answer key makes a correct answer look like an agent failure",
    "generated_at": "2026-12-04T16:14:20-05:00",
@@ -70400,5 +70569,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-07T05:26:10-05:00"
+ "updated_at": "2026-12-07T06:20:25-05:00"
 }

@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 952,
+ "completion_tokens": 451,
+ "reasoning_tokens": 341,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.7,
+ "completion_tokens_all": 451,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM-judge golden set",
+   "relation": "contrasts_with",
+   "target": "human panel",
+   "verdict": "supported",
+   "reason": "Quote sets the two measures against each other."
+  },
+  {
+   "id": 1,
+   "source": "A/B test",
+   "relation": "contrasts_with",
+   "target": "thumbs-up telemetry",
+   "verdict": "supported",
+   "reason": "Quote contrasts two different evaluation signals."
+  },
+  {
+   "id": 2,
+   "source": "frozen calibration slice",
+   "relation": "contrasts_with",
+   "target": "judge drift",
+   "verdict": "supported",
+   "reason": "Quote frames the slice as defense against drift."
+  }
+ ]
+}

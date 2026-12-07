@@ -27921,6 +27921,72 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "written-signal-hierarchy": {
+   "name": "written signal hierarchy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-judge-golden-set": {
+   "name": "LLM-judge golden set",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-panel": {
+   "name": "human panel",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-calibration-slice": {
+   "name": "frozen calibration slice",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-judge-agreement": {
+   "name": "human-judge agreement",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anchor-set-calibration": {
+   "name": "anchor-set calibration",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trace-visibility": {
+   "name": "trace visibility",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "when-your-evals-disagree": {
+   "name": "When Your Evals Disagree",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "thumbs-up-telemetry": {
+   "name": "thumbs-up telemetry",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-signal-eval-system": {
+   "name": "multi-signal eval system",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "written-down-hierarchies": {
+   "name": "written-down hierarchies",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -39466,6 +39532,56 @@
    "string": 0.769,
    "cosine": 0.76,
    "note": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human panel",
+   "b": "Human labels",
+   "b_id": "human-labels",
+   "string": 0.818,
+   "cosine": 0.826,
+   "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human-judge agreement",
+   "b": "human-versus-judge agreement",
+   "b_id": "human-versus-judge-agreement",
+   "string": 0.857,
+   "cosine": 0.947,
+   "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "anchor-set calibration",
+   "b": "re-calibration",
+   "b_id": "re-calibration",
+   "string": 0.778,
+   "cosine": 0.743,
+   "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "trace visibility",
+   "b": "score visibility",
+   "b_id": "score-visibility",
+   "string": 0.812,
+   "cosine": 0.836,
+   "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "written-down hierarchies",
+   "b": "written signal hierarchy",
+   "b_id": "written-signal-hierarchy",
+   "string": 0.766,
+   "cosine": 0.766,
+   "note": "notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

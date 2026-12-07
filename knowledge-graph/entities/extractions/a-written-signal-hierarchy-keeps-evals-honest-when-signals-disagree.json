@@ -1,0 +1,130 @@
+{
+ "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a0f8cd59dd4fdae2",
+ "extracted_at": "2026-12-07T06:08:09-05:00",
+ "prompt_tokens": 1406,
+ "completion_tokens": 4546,
+ "reasoning_tokens": 3481,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 100.7,
+ "completion_tokens_all": 4546,
+ "entities": [
+  {
+   "name": "written signal hierarchy",
+   "type": "Concept",
+   "quote": "A production eval system runs as a written signal hierarchy, not a single dashboard number"
+  },
+  {
+   "name": "LLM-judge golden set",
+   "type": "Concept",
+   "quote": "the LLM-judge golden set, the human panel, the A/B test, and the thumbs-up telemetry each answer a different question"
+  },
+  {
+   "name": "human panel",
+   "type": "Concept",
+   "quote": "the LLM-judge golden set, the human panel, the A/B test, and the thumbs-up telemetry each answer a different question"
+  },
+  {
+   "name": "judge",
+   "type": "Concept",
+   "quote": "the judge is the inner loop and must never override a human or A/B signal in the opposite direction"
+  },
+  {
+   "name": "judge drift",
+   "type": "Concept",
+   "quote": "where a +8 point judge lift against a flat human panel reads as judge drift rather than improvement"
+  },
+  {
+   "name": "frozen calibration slice",
+   "type": "Concept",
+   "quote": "The guardrail is a frozen calibration slice held for at least two quarters, never added to and never tuned against, re-scored with the judge on every model upgrade or rubric change"
+  },
+  {
+   "name": "human-judge agreement",
+   "type": "Metric",
+   "quote": "a downward trend in monthly human-judge agreement (5-10% of live verdicts re-graded by humans) means the judge is broken"
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "the tolerance is a recall number re-measured on every model swap and after drift"
+  },
+  {
+   "name": "anchor-set calibration",
+   "type": "Concept",
+   "quote": "Paired with anchor-set calibration and trace visibility, detection splits into two layers"
+  },
+  {
+   "name": "trace visibility",
+   "type": "Concept",
+   "quote": "Paired with anchor-set calibration and trace visibility, detection splits into two layers"
+  },
+  {
+   "name": "When Your Evals Disagree",
+   "type": "Paper",
+   "quote": "When Your Evals Disagree: A Signal Hierarchy for the Week the Numbers Contradict Each Other - TianPan.co"
+  },
+  {
+   "name": "TianPan.co",
+   "type": "Organization",
+   "quote": "When Your Evals Disagree: A Signal Hierarchy for the Week the Numbers Contradict Each Other - TianPan.co"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM-judge golden set",
+   "relation": "part_of",
+   "target": "written signal hierarchy",
+   "quote": "A production eval system runs as a written signal hierarchy, not a single dashboard number: the LLM-judge golden set, the human panel, the A/B test, and the thumbs-up telemetry each answer a different question",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists LLM-judge golden set as one component of the written signal hierarchy."
+  },
+  {
+   "source": "human panel",
+   "relation": "part_of",
+   "target": "written signal hierarchy",
+   "quote": "A production eval system runs as a written signal hierarchy, not a single dashboard number: the LLM-judge golden set, the human panel, the A/B test, and the thumbs-up telemetry each answer a different question",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists human panel as one component of the written signal hierarchy."
+  },
+  {
+   "source": "frozen calibration slice",
+   "relation": "uses",
+   "target": "judge",
+   "quote": "The guardrail is a frozen calibration slice held for at least two quarters, never added to and never tuned against, re-scored with the judge on every model upgrade or rubric change",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the frozen calibration slice is re-scored with the judge.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "human-judge agreement",
+   "quote": "a downward trend in monthly human-judge agreement (5-10% of live verdicts re-graded by humans) means the judge is broken",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties judge health to monthly human-judge agreement trend."
+  },
+  {
+   "source": "When Your Evals Disagree",
+   "relation": "proposed_by",
+   "target": "TianPan.co",
+   "quote": "When Your Evals Disagree: A Signal Hierarchy for the Week the Numbers Contradict Each Other - TianPan.co",
+   "verifier": "supported",
+   "verifier_reason": "Title is attributed to TianPan.co, indicating it introduced the work."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

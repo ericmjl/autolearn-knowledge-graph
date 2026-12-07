@@ -1,0 +1,54 @@
+{
+ "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1106,
+ "completion_tokens": 1004,
+ "reasoning_tokens": 800,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 35.2,
+ "completion_tokens_all": 1004,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM-judge golden set",
+   "relation": "part_of",
+   "target": "written signal hierarchy",
+   "verdict": "supported",
+   "reason": "Quote lists LLM-judge golden set as one component of the written signal hierarchy."
+  },
+  {
+   "id": 1,
+   "source": "human panel",
+   "relation": "part_of",
+   "target": "written signal hierarchy",
+   "verdict": "supported",
+   "reason": "Quote lists human panel as one component of the written signal hierarchy."
+  },
+  {
+   "id": 2,
+   "source": "frozen calibration slice",
+   "relation": "uses",
+   "target": "judge",
+   "verdict": "supported",
+   "reason": "Quote says the frozen calibration slice is re-scored with the judge."
+  },
+  {
+   "id": 3,
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "human-judge agreement",
+   "verdict": "supported",
+   "reason": "Quote ties judge health to monthly human-judge agreement trend."
+  },
+  {
+   "id": 4,
+   "source": "When Your Evals Disagree",
+   "relation": "proposed_by",
+   "target": "TianPan.co",
+   "verdict": "supported",
+   "reason": "Title is attributed to TianPan.co, indicating it introduced the work."
+  }
+ ]
+}

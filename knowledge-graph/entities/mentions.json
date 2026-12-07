@@ -1233,6 +1233,114 @@
   "how": "alias"
  },
  {
+  "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+  "kind": "evergreen",
+  "surface": "written signal hierarchy",
+  "type": "Concept",
+  "quote": "A production eval system runs as a written signal hierarchy, not a single dashboard number",
+  "id": "written-signal-hierarchy",
+  "how": "new"
+ },
+ {
+  "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+  "kind": "evergreen",
+  "surface": "LLM-judge golden set",
+  "type": "Concept",
+  "quote": "the LLM-judge golden set, the human panel, the A/B test, and the thumbs-up telemetry each answer a different question",
+  "id": "llm-judge-golden-set",
+  "how": "new"
+ },
+ {
+  "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+  "kind": "evergreen",
+  "surface": "human panel",
+  "type": "Concept",
+  "quote": "the LLM-judge golden set, the human panel, the A/B test, and the thumbs-up telemetry each answer a different question",
+  "id": "human-panel",
+  "how": "new"
+ },
+ {
+  "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+  "kind": "evergreen",
+  "surface": "judge",
+  "type": "Concept",
+  "quote": "the judge is the inner loop and must never override a human or A/B signal in the opposite direction",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+  "kind": "evergreen",
+  "surface": "judge drift",
+  "type": "Concept",
+  "quote": "where a +8 point judge lift against a flat human panel reads as judge drift rather than improvement",
+  "id": "judge-drift",
+  "how": "alias"
+ },
+ {
+  "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+  "kind": "evergreen",
+  "surface": "frozen calibration slice",
+  "type": "Concept",
+  "quote": "The guardrail is a frozen calibration slice held for at least two quarters, never added to and never tuned against, re-scored with the judge on every model upgrade or rubric change",
+  "id": "frozen-calibration-slice",
+  "how": "new"
+ },
+ {
+  "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+  "kind": "evergreen",
+  "surface": "human-judge agreement",
+  "type": "Metric",
+  "quote": "a downward trend in monthly human-judge agreement (5-10% of live verdicts re-graded by humans) means the judge is broken",
+  "id": "human-judge-agreement",
+  "how": "new"
+ },
+ {
+  "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+  "kind": "evergreen",
+  "surface": "recall",
+  "type": "Metric",
+  "quote": "the tolerance is a recall number re-measured on every model swap and after drift",
+  "id": "recall",
+  "how": "alias"
+ },
+ {
+  "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+  "kind": "evergreen",
+  "surface": "anchor-set calibration",
+  "type": "Concept",
+  "quote": "Paired with anchor-set calibration and trace visibility, detection splits into two layers",
+  "id": "anchor-set-calibration",
+  "how": "new"
+ },
+ {
+  "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+  "kind": "evergreen",
+  "surface": "trace visibility",
+  "type": "Concept",
+  "quote": "Paired with anchor-set calibration and trace visibility, detection splits into two layers",
+  "id": "trace-visibility",
+  "how": "new"
+ },
+ {
+  "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+  "kind": "evergreen",
+  "surface": "When Your Evals Disagree",
+  "type": "Paper",
+  "quote": "When Your Evals Disagree: A Signal Hierarchy for the Week the Numbers Contradict Each Other - TianPan.co",
+  "id": "when-your-evals-disagree",
+  "how": "new"
+ },
+ {
+  "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+  "kind": "evergreen",
+  "surface": "TianPan.co",
+  "type": "Organization",
+  "quote": "When Your Evals Disagree: A Signal Hierarchy for the Week the Numbers Contradict Each Other - TianPan.co",
+  "id": "tianpan.co",
+  "how": "alias"
+ },
+ {
   "note": "activation-probes-detect-proxy-reward-hacking-before-gold-outcomes-degrade",
   "kind": "evergreen",
   "surface": "probe",
@@ -34377,7 +34485,7 @@
   "type": "Concept",
   "quote": "output-only evaluation misses the failures in agents that execute dozens of tool calls, retrievals, and reasoning steps before answering",
   "id": "output-only-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
@@ -34386,7 +34494,7 @@
   "type": "Concept",
   "quote": "They recommend scoring the full trajectory across grounding and context use, user experience quality, and security and safety",
   "id": "full-trajectory",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
@@ -34395,7 +34503,7 @@
   "type": "Concept",
   "quote": "scoring the full trajectory across grounding and context use, user experience quality, and security and safety",
   "id": "grounding-and-context-use",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
@@ -34404,7 +34512,7 @@
   "type": "Concept",
   "quote": "scoring the full trajectory across grounding and context use, user experience quality, and security and safety",
   "id": "user-experience-quality",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
@@ -34413,7 +34521,7 @@
   "type": "Concept",
   "quote": "scoring the full trajectory across grounding and context use, user experience quality, and security and safety",
   "id": "security-and-safety",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
@@ -34440,7 +34548,7 @@
   "type": "Method",
   "quote": "plus a production-monitoring-to-dataset loop that turns live failures into regression tests",
   "id": "production-monitoring-to-dataset-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
@@ -34476,7 +34584,7 @@
   "type": "Method",
   "quote": "LLM-as-a-judge needs structured rubrics, multiple judge passes with aggregate scores",
   "id": "structured-rubrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
@@ -34485,7 +34593,7 @@
   "type": "Method",
   "quote": "RAG evaluation must separate retrieval metrics (context precision, recall) from response faithfulness",
   "id": "rag-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
@@ -34494,7 +34602,7 @@
   "type": "Metric",
   "quote": "RAG evaluation must separate retrieval metrics (context precision, recall) from response faithfulness",
   "id": "context-precision",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
@@ -34512,7 +34620,7 @@
   "type": "Concept",
   "quote": "RAG evaluation must separate retrieval metrics (context precision, recall) from response faithfulness",
   "id": "response-faithfulness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
@@ -34530,7 +34638,7 @@
   "type": "Metric",
   "quote": "Production monitoring tracks step-level metrics (tool call failures, retrieval degradation, reasoning errors)",
   "id": "step-level-metrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
@@ -34539,7 +34647,7 @@
   "type": "Metric",
   "quote": "thread-level outcomes that show whether complete conversations achieved their goals",
   "id": "thread-level-outcomes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-judge-bias-and-reliability-learnixo",
@@ -49725,6 +49833,78 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each",
+  "kind": "source-note",
+  "surface": "LLM-judge golden set",
+  "type": "Concept",
+  "quote": "The LLM-judge golden set measures improvement on a frozen hand-curated distribution",
+  "id": "llm-judge-golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each",
+  "kind": "source-note",
+  "surface": "human panel",
+  "type": "Concept",
+  "quote": "the human panel measures whether humans see a difference on a weekly production sample",
+  "id": "human-panel",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each",
+  "kind": "source-note",
+  "surface": "A/B test",
+  "type": "Method",
+  "quote": "the A/B test measures downstream business impact on real users",
+  "id": "b-test",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each",
+  "kind": "source-note",
+  "surface": "thumbs-up telemetry",
+  "type": "Concept",
+  "quote": "thumbs-up telemetry surfaces failures and abuse faster than any other signal",
+  "id": "thumbs-up-telemetry",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each",
+  "kind": "source-note",
+  "surface": "judge drift",
+  "type": "Concept",
+  "quote": "A +8% lift on the judge against a flat human panel is the most common signature of judge drift, not improvement.",
+  "id": "judge-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each",
+  "kind": "source-note",
+  "surface": "frozen calibration slice",
+  "type": "Concept",
+  "quote": "A frozen calibration slice is the defense against silent judge drift.",
+  "id": "frozen-calibration-slice",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each",
+  "kind": "source-note",
+  "surface": "multi-signal eval system",
+  "type": "Concept",
+  "quote": "A multi-signal eval system is a maintained property of evaluation infrastructure, not of the model or the prompt.",
+  "id": "multi-signal-eval-system",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each",
+  "kind": "source-note",
+  "surface": "written-down hierarchies",
+  "type": "Concept",
+  "quote": "It needs explicit contracts, written-down hierarchies, calibration anchors, drift detection, owned escalation paths, and a periodic review cadence",
+  "id": "written-down-hierarchies",
+  "how": "new"
+ },
+ {
   "note": "notes-on-where-do-deep-research-agents-go-wrong-span-level-error-localization-in-agent-trajectories",
   "kind": "source-note",
   "surface": "Where Do Deep-Research Agents Go Wrong? Span-Level Error Localization in Agent Trajectories",
@@ -62493,7 +62673,7 @@
   "type": "Concept",
   "quote": "Trace-level evaluation is the only check that sees a correct final answer hiding broken reasoning.",
   "id": "trace-level-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
@@ -62520,7 +62700,7 @@
   "type": "Concept",
   "quote": "while output-only checks suffice for single-turn apps, deterministic paths, and early prototypes.",
   "id": "output-only-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
@@ -62556,7 +62736,7 @@
   "type": "Concept",
   "quote": "LLM-as-a-judge needs structured rubrics, multiple judge passes with aggregate scores, calibration against human-labeled examples, and consistency monitoring to catch drift.",
   "id": "consistency-monitoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
